@@ -1,0 +1,40 @@
+Map data: data/warsaw.bin and data/warsaw.json
+==============================================
+
+Contains information from OpenStreetMap, which is made available under the
+Open Database License (ODbL) 1.0.
+© OpenStreetMap contributors, https://www.openstreetmap.org/copyright
+
+These two files are a Derivative Database of OpenStreetMap. They are made
+available under the same licence, the Open Database License 1.0:
+https://opendatacommons.org/licenses/odbl/1-0/
+Any rights in individual contents of the database are licensed under the
+Database Contents License: https://opendatacommons.org/licenses/dbcl/1-0/
+
+You may copy, share and adapt the files, provided you keep this notice, credit
+OpenStreetMap, and offer any adapted database under the ODbL.
+
+Posters made with the studio are Produced Works. You may sell or share them,
+as long as the credit printed at the foot of the poster stays readable.
+
+Source
+  Overpass API (overpass-api.de), three responses of 17 October 2026:
+  drivable streets, water, and parks with grass. File hashes and the exact
+  OpenStreetMap timestamps are in data/warsaw.json under "sources".
+  The responses held no contributor names or account details.
+
+What was changed
+  - clipped to a 40 x 40 km square centred on 52.2297 N, 21.0122 E
+  - tags dropped, except street names, which became a search index
+  - highway tags grouped into five classes (road0 to road4)
+  - lines merged and simplified by 1.2 m; areas dissolved and simplified by
+    1.5 m (water) and 2.5 m (parks and grass)
+  - water under 300 m2 and green areas under 1500 m2 left out
+  - coordinates turned into metres from the centre, in half-metre steps
+
+Format of warsaw.bin
+  Layers follow one another in the order of "layers" in warsaw.json. Each has
+  "count" shapes: varint ring count, then for each ring a varint point count
+  and that many zigzag varint pairs (dx, dy) in units of "step" metres. The pen
+  position runs on from shape to shape and restarts at 0,0 for each layer.
+  Longitude = origin.lon + x / mPerLon, latitude = origin.lat + y / mPerLat.

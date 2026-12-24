@@ -1,0 +1,11 @@
+{
+  "name": "Map Poster Studio",
+  "short_name": "Map Posters",
+  "description": "Warsaw street-map posters, made in your browser.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F8F4EA",
+  "theme_color": "#F8F4EA",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}

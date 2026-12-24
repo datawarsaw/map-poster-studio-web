@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' blob: data:; connect-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Map Poster Studio: Warsaw street-map posters</title>
+<meta name="description" content="Frame any part of Warsaw, set the title and colours, and download a print-ready PNG or PDF. Runs entirely in your browser.">
+<meta name="theme-color" content="#F8F4EA">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="styles.css">
+<script type="module" src="js/app.js"></script>
+</head>
+<body>
+<main class="studio" id="studio" aria-busy="true">
+  <section class="stage" aria-label="Poster preview">
+    <div class="wall" id="wall">
+      <div class="frame" id="frame" tabindex="0" role="group" aria-label="Map framing" aria-describedby="frame-help">
+        <canvas id="poster" role="img" aria-label="Poster preview, loading"></canvas>
+      </div>
+      <p class="loading" id="loading">Loading the streets of Warsaw…</p>
+    </div>
+    <div class="tools" role="group" aria-label="Move and zoom the map">
+      <button type="button" data-pan="-1,0" aria-label="Move west"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3 5 8l5 5"/></svg></button>
+      <button type="button" data-pan="0,1" aria-label="Move north"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m3 10 5-5 5 5"/></svg></button>
+      <button type="button" data-pan="0,-1" aria-label="Move south"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m3 6 5 5 5-5"/></svg></button>
+      <button type="button" data-pan="1,0" aria-label="Move east"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m6 3 5 5-5 5"/></svg></button>
+      <span class="gap"></span>
+      <button type="button" data-zoom="1.25" aria-label="Zoom out"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10"/></svg></button>
+      <button type="button" data-zoom="0.8" aria-label="Zoom in"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M8 3v10"/></svg></button>
+    </div>
+    <p class="help" id="frame-help">Drag to move, scroll or pinch to zoom. With the keyboard: arrow keys, plus and minus.</p>
+  </section>
+
+  <div class="panel" id="panel" inert>
+    <header>
+      <h1>Map Poster Studio</h1>
+      <p>Warsaw, street by street. Frame it, name it, print it.</p>
+    </header>
+
+    <form id="controls" autocomplete="off">
+      <section aria-labelledby="h-words">
+        <h2 id="h-words">Words</h2>
+        <label class="field"><span>Title</span><input id="title" type="text" maxlength="40" aria-describedby="glyph-note"></label>
+        <label class="field"><span>Line beneath</span><input id="subtitle" type="text" maxlength="60" aria-describedby="glyph-note"></label>
+        <p class="note warn" id="glyph-note" role="status"></p>
+        <fieldset class="segments-set"><legend>Lettering</legend><div class="segments" id="lettering"></div></fieldset>
+      </section>
+
+      <section aria-labelledby="h-place">
+        <h2 id="h-place">Location</h2>
+        <div class="field">
+          <label for="street">Find a street</label>
+          <div class="join">
+            <input id="street" type="search" list="street-list" enterkeyhint="go" placeholder="e.g. Marszałkowska" aria-describedby="street-note">
+            <button type="button" id="street-go">Go</button>
+          </div>
+          <datalist id="street-list"></datalist>
+          <p class="note" id="street-note" role="status"></p>
+        </div>
+        <label class="field"><span>Or a district</span><select id="place"><option value="">Custom framing</option></select></label>
+        <div class="field">
+          <div class="split"><label for="span">Map width</label><output id="span-out" for="span"></output></div>
+          <input id="span" type="range" min="0" max="100" step="0.5">
+        </div>
+        <label class="check"><input id="marker" type="checkbox"><span>Mark the centre with a dot</span></label>
+      </section>
+
+      <section aria-labelledby="h-colour">
+        <h2 id="h-colour">Colour</h2>
+        <fieldset><legend class="vh">Colour theme</legend><div class="swatches" id="themes"></div></fieldset>
+      </section>
+
+      <section aria-labelledby="h-paper">
+        <h2 id="h-paper">Paper</h2>
+        <label class="field"><span>Size</span><select id="size"></select></label>
+        <div class="checks">
+          <label class="check"><input id="landscape" type="checkbox"><span>Landscape</span></label>
+          <label class="check"><input id="border" type="checkbox"><span>Border around the map</span></label>
+        </div>
+        <label class="field"><span>PNG resolution</span><select id="dpi"></select></label>
+        <button type="button" class="quiet" id="reset">Start over</button>
+      </section>
+    </form>
+
+    <footer class="colophon">
+      <p>Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>, available under the <a href="https://opendatacommons.org/licenses/odbl/1-0/">Open Database License</a>. Snapshot of 17 October 2026.</p>
+      <p><a href="about.html">About, printing tips and licences</a></p>
+      <p id="offline"></p>
+    </footer>
+
+    <div class="export" role="group" aria-label="Export">
+      <button type="button" class="primary" id="png">Save PNG</button>
+      <button type="button" class="primary" id="pdf">Save PDF</button>
+      <button type="button" id="print">Print…</button>
+      <p id="status" role="status"></p>
+    </div>
+  </div>
+</main>
+<noscript><p class="noscript">Map Poster Studio draws the poster in your browser, so it needs JavaScript switched on.</p></noscript>
+<div id="sheet"></div>
+</body>
+</html>
