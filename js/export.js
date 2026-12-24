@@ -1,9 +1,10 @@
 // SPDX-License-Identifier: MIT
 // PNG, PDF and SVG writers. No libraries: CompressionStream('deflate') is exactly the
 // zlib stream both PNG IDAT and PDF FlateDecode expect.
-import { draw, layout, canvasPen, CREDIT, CREDIT_URL } from './scene.js';
+import { draw, layout, canvasPen, creditOf } from './scene.js';
 
 const enc = new TextEncoder();
+const notice = (data) => `${creditOf(data).text}, https://${creditOf(data).url}`;
 const breathe = () => new Promise((r) => setTimeout(r));
 
 export function pixelSize(state, dpi) {
@@ -73,7 +74,7 @@ export async function makePNG(state, data, dpi, onProgress = () => {}) {
   const phys = new DataView(new ArrayBuffer(9));
   const ppm = Math.round(dpi / 0.0254);
   phys.setUint32(0, ppm); phys.setUint32(4, ppm); phys.setUint8(8, 1);
-  const note = enc.encode(`Copyright\0\0\0\0\0${CREDIT}, https://${CREDIT_URL}`);
+  const note = enc.encode(`Copyright\0\0\0\0\0${notice(data)}`);
   return new Blob([
     new Uint8Array([137, 80, 78, 71, 13, 10, 26, 10]),
     chunk('IHDR', new Uint8Array(head.buffer)), chunk('sRGB', new Uint8Array([0])),
@@ -121,7 +122,7 @@ export async function makePDF(state, data) {
     ['<</Type/Pages/Kids[3 0 R]/Count 1>>'],
     [`<</Type/Page/Parent 2 0 R/MediaBox${page}/TrimBox${page}/Resources<<>>/Contents 4 0 R/Annots[${annots.join('')}]>>`],
     [`<</Length ${body.length}/Filter/FlateDecode>>\nstream\n`, body, '\nendstream'],
-    [`<</Title${utf16(state.title || 'Map poster')}/Subject${utf16(`${CREDIT}, https://${CREDIT_URL}`)}/Creator${utf16('Map Poster Studio, browser edition')}>>`],
+    [`<</Title${utf16(state.title || 'Map poster')}/Subject${utf16(notice(data))}/Creator${utf16('Map Poster Studio, browser edition')}>>`],
   ];
   const chunks = [], offsets = [];
   let size = 0;

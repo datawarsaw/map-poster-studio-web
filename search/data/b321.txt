@@ -1,0 +1,1333 @@
+#9b12d0181f73
+sao vicente	0	São Vicente	2677	32.79673	-17.04323	378
+	0	São Vicente	2689	37.81829	-25.66583	337
+	1	San Vicente	3260	13.64114	-88.78459	462
+	1	Araguatins	361	-5.65084	-48.11119	452
+	1	São Vicente Férrer	360	-7.59111	-35.49139	422
+	1	Alto Garças	382	-16.94389	-53.52806	414
+	1	São Vicente do Seridó	359	-6.93434	-36.4022	401
+	1	São Vicente do Sul	380	-29.69167	-54.67944	391
+sao vicente de minas	0	São Vicente de Minas	378	-21.7125	-44.44417	383
+sao vicente do araguaya	1	Araguatins	361	-5.65084	-48.11119	452
+sao vicente do paul	0	São Vicente do Paul	2670	39.34946	-8.62221	347
+sao vicente do serido	0	São Vicente do Seridó	359	-6.93434	-36.4022	401
+sao vicente do sul	0	São Vicente do Sul	380	-29.69167	-54.67944	391
+sao vicente ferreira	1	São Vicente	2689	37.81829	-25.66583	337
+sao vicente ferrer	0	São Vicente Ferrer	362	-2.89417	-44.88028	435
+	0	São Vicente Férrer	360	-7.59111	-35.49139	422
+	1	São Vicente de Minas	378	-21.7125	-44.44417	383
+sao vincente ferrer	1	São Vicente Ferrer	362	-2.89417	-44.88028	435
+sao visente	1	São Vicente	373	-23.96306	-46.39194	553
+sao visenti	1	São Vicente	373	-23.96306	-46.39194	553
+sao zhoao de meriti	1	São João de Meriti	377	-22.80389	-43.37222	567
+sao zhoao di meriti	1	São João de Meriti	377	-22.80389	-43.37222	567
+sao zhose	1	São José	374	-28.21344	-49.16383	530	Braço do Norte
+sao zhose de ribamar	1	São José de Ribamar	362	-2.55572	-44.05992	541
+sao zhose dos kampos	1	São José dos Campos	373	-23.17944	-45.88694	586
+sao zhose dos pinajs	1	São José dos Pinhais	376	-25.5302	-49.20836	554
+sao zhoze do rio preto	1	São José do Rio Preto	373	-20.81972	-49.37944	568
+sao zhoze dos kampos	1	São José dos Campos	373	-23.17944	-45.88694	586
+saobo biar	1	As Sab‘ Biyār	3269	33.77974	37.68357	100
+saoekorem	1	Saukorem	1302	-0.565	133.1527	100
+saoguan	1	Shaoguan	634	24.8	113.58333	601
+saoguanhu	1	So Kwun Wat	1210	22.37594	114.00682	416
+saoguanhucun	1	So Kwun Wat Tsuen	1210	22.3849	114.00448	371
+saojan	1	Shaoyang	623	27.23818	111.46214	588
+saokorem	1	Saukorem	1302	-0.565	133.1527	100
+saoltbiaergen	1	Salzbergen	754	52.3224	7.34599	388
+saoltbiargen	1	Salzbergen	754	52.3224	7.34599	388
+saona	1	Savona	1465	44.30905	8.47715	479
+saonara	0	Saonara	1462	45.36529	11.98481	330
+saone	0	Saône	1025	47.22311	6.11682	345
+	2	Chalon-sur-Saône	1025	46.78112	4.85372	467
+	2	Villefranche-sur-Saône	1020	45.98967	4.71961	452
+	2	Neuville-sur-Saône	1020	45.87615	4.84099	387
+	2	Fontaines-sur-Saône	1020	45.83572	4.8449	385
+	2	Montmerle-sur-Saône	1020	46.08333	4.76667	349
+	2	Port-sur-Saône	1025	47.68774	6.05011	345
+	2	Crêches-sur-Saône	1025	46.24475	4.78678	345
+	2	Albigny-sur-Saône	1020	45.86667	4.83333	345
+	2	Ouroux-sur-Saône	1025	46.72147	4.95262	340
+	2	Saint-Laurent-sur-Saône	1020	46.30532	4.84119	326
+	2	Pontailler-sur-Saône	1025	47.30455	5.41479	315
+	2	Fleurieu-sur-Saône	1020	45.86095	4.84633	314
+	2	Lamarche-sur-Saône	1025	47.26946	5.38589	310
+	2	Rochetaillée-sur-Saône	1020	45.85	4.85	308
+saone et saint albin	2	Scey-sur-Saône-et-Saint-Albin	1025	47.66398	5.97451	321
+saonek	0	Saonek	1302	-0.4379	130.7559	100
+saoner	0	Saoner	1369	21.3851	78.92155	451
+saonre	0	Saonré	259	12.2751	-1.57692	468
+saori	0	Sāori	1369	21.112	79.54562	394
+saosing	1	Shaoxing	629	30.00237	120.57864	636
+saotly	1	Saatlı	170	39.93214	48.36892	431
+saotron	1	Sautron	1021	47.26345	-1.67222	387
+saoua	1	Sahoua	569	5.06191	-6.25997	432
+	1	Sahoua	578	6.32204	-5.17464	329
+saouda	1	As Sawdā	3271	34.98151	35.94414	100
+saoudan	1	Soudan	1021	47.73805	-1.30589	334
+saoudi	1	Saoundi	567	7.7753	-5.26836	326
+saouftsi	1	Laimós	1133	40.83628	21.14061	229
+saouia	1	Saïoua	566	6.48535	-6.278	454
+saoula	0	Saoula	817	36.70456	3.02462	423
+saoundi	0	Saoundi	567	7.7753	-5.26836	326
+saouth norgount	1	South Norwood	1038	51.39944	-0.07469	392
+saouthampton	1	Southampton	1038	50.90395	-1.40428	543
+saouthnkeit	1	Southgate	1038	51.61667	-0.1	416
+saozma kala	1	Sōzmah Qal‘ah	19	36.09916	66.20823	100
+saozma qala	1	Sōzmah Qal‘ah	19	36.09916	66.20823	100
+saozon sevigneg	1	Cesson-Sévigné	1022	48.1212	-1.603	421
+sap	0	Sap	1369	17.58293	74.23291	349
+	0	Sáp	1272	47.25	21.36667	302
+	1	San Pedro Sula	1218	15.50585	-88.02588	590
+	1	Sapopemba	373	-23.59556	-46.52472	513
+	1	Dedinka pri Dunaji	3181	48.18215	17.35207	352
+	2	Núi Sập	3754	10.26478	105.26676	441
+	2	Šmarje–Sap	3017	45.97618	14.61177	318
+sap yai	0	Sap Yai	3377	15.63739	101.61671	100
+sapa	0	Sapa	2558	5.1544	120.3241	341
+	1	Sa Pa	3745	22.34023	103.84415	402
+sapad	0	Sapad	2554	7.85	123.83333	365
+	1	Sapadun	2558	7.48333	124.25	364
+sapade	1	Sappada	1464	46.56663	12.68421	314
+sapadun	0	Sapadun	2558	7.48333	124.25	364
+sapagan	1	Sa Bagan	2102	16.48863	96.06309	330
+sapai	1	Sápes	1134	41.02861	25.69306	365
+sapaioi	1	Chrysoúpolis	1134	40.98556	24.69389	395
+sapala	1	Zapala	123	-38.90056	-70.06674	450
+sapalache	0	Sapalache	2499	-5.15111	-79.43472	270
+sapallanga	0	Sapallanga	2508	-12.14122	-75.15785	100
+sapalpa	1	Sapulpa	3638	35.9987	-96.11417	431
+sapanca	0	Sapanca	3526	40.69141	30.26738	440
+sapang	0	Sapang	2549	15.7032	120.5245	406
+sapang bato	1	Sapang Buho	2549	15.59038	121.12454	352
+sapang buho	0	Sapang Buho	2549	15.59038	121.12454	352
+sapang dalaga	0	Sapang Dalaga	2552	8.5399	123.5624	344
+sapanta	0	Săpânţa	2771	47.96417	23.69998	351
+sapao	1	Santa Monica	2561	10.02	126.03833	336
+sapapan	1	Zapopan	2288	20.72111	-103.38742	617
+sapara	1	Sapporo	1551	43.06667	141.35	630
+sapareva banja	1	Sapareva Banya	296	42.28923	23.26313	366
+sapareva banya	0	Sapareva Banya	296	42.28923	23.26313	366
+saparmyrat tuerkmenbasy	0	Saparmyrat Türkmenbaşy	3415	42.37986	58.814	432
+saparmyrat tuerkmenbasy adyndaky	1	Saparmyrat Türkmenbaşy	3415	42.37986	58.814	432
+saparmyrat turkmenbasy	0	Saparmyrat Türkmenbaşy	3415	42.37986	58.814	432
+saparmyrat turkmenbasy adyndaky	1	Saparmyrat Türkmenbaşy	3415	42.37986	58.814	432
+saparoea	1	Saparua	1298	-3.573	128.65242	100
+saparua	0	Saparua	1298	-3.573	128.65242	100
+sapat	0	Sapat	1316	-0.3235	103.3101	100
+	2	Vadu Săpat	2772	45.03973	26.387	297
+sapatan	1	Altınsu	3449	37.32166	44.55212	370
+sapatgram	0	Sapatgrām	1386	26.33732	90.1236	409
+sapatloear	1	Sapat	1316	-0.3235	103.3101	100
+sapcote	0	Sapcote	1038	52.53707	-1.279	339
+sape	0	Sapé	359	-7.09639	-35.23278	471
+	0	Sape	1305	-8.56667	118.98333	370
+	1	Sapeaçu	369	-12.7275	-39.18194	424
+	1	Guidoval	378	-21.15194	-42.79667	385
+sapeacu	0	Sapeaçu	369	-12.7275	-39.18194	424
+sapecado	1	Divinolândia	373	-21.66139	-46.73917	405
+sapeh	1	Sape	1305	-8.56667	118.98333	370
+sapekan	1	Sapeken	1291	-7.00468	115.70619	100
+sapeken	0	Sapeken	1291	-7.00468	115.70619	100
+sapele	0	Sapele	2368	5.89405	5.67666	548
+saperna slobidka	0	Saperna Slobidka	3611	50.40077	30.5349	431
+sapernoe	1	Sapernoye	2826	60.71418	29.95525	352
+sapernoje	1	Sapernoye	2826	60.71418	29.95525	352
+sapernoye	0	Sapernoye	2826	60.71418	29.95525	352
+sapernyj	1	Sapërnyy	2778	59.77611	30.66139	314
+sapernyy	0	Sapërnyy	2778	59.77611	30.66139	314
+saperow	2	Rejon ulicy Saperów	2582	51.08614	17.0005	285
+sapes	0	Sápes	1134	41.02861	25.69306	365
+sapezal	0	Sapezal	382	-13.54209	-58.82011	450
+sapfan	1	Pirinçli	3465	37.46444	39.98318	338
+saph	0	Saph	569	5.13289	-6.72693	402
+saphaisree	1	Sāphāisri	249	24.1146	90.57447	354
+saphaisri	0	Sāphāisri	249	24.1146	90.57447	354
+saphan	2	Bang Saphan	3318	11.21259	99.51167	418
+saphan noi	2	Bang Saphan Noi	3318	11.07535	99.44152	100
+saphan sung	0	Saphan Sung	3357	13.77002	100.6848	495
+saphane	0	Şaphane	3480	39.0273	29.22218	371
+saphaya	1	Sapphaya	3341	15.14608	100.24161	100
+saphorin	2	Saint Saphorin	549	46.47329	6.79601	100
+saphung	2	Wang Saphung	3350	17.30097	101.7685	420
+sapia	0	Sapia	575	8.02704	-2.97762	337
+	0	Sapia	566	6.90055	-6.40278	322
+sapian	0	Sapian	2547	11.4943	122.6027	369
+sapillica	0	Sapillica	2499	-4.77872	-79.9822	292
+sapillica ciudad	1	Sapillica	2499	-4.77872	-79.9822	292
+sapin garahisar	1	Şebin Karahisar	3514	40.28833	38.42361	468
+sapina	1	Sabina	3627	39.48867	-83.63687	341
+sapington	1	Sappington	3634	38.537	-90.37984	388
+sapins	2	Serre-les-Sapins	1025	47.25	5.93333	320
+sapinta	1	Săpânţa	2771	47.96417	23.69998	351
+sapiori	1	Sapioris	2292	25.45255	-103.71606	327
+sapioris	0	Sapioris	2292	25.45255	-103.71606	327
+sapiranga	0	Sapiranga	380	-29.63806	-51.00694	488
+sapjornyj	1	Sapërnyy	2778	59.77611	30.66139	314
+sapli	0	Sapli	575	8.14477	-2.98627	391
+sapling grove	1	Bristol	3629	36.59511	-82.18874	443
+sapna	0	Sapna	234	44.5038	18.99818	100
+sapoapan	1	Zapoapan	2271	18.83926	-96.99205	344
+sapoapan de amapan	1	Zapoapan de Amapan	2271	18.23753	-95.18376	302
+sapoapan de kabanas	1	Zapoapan de Cabañas	2271	18.33327	-95.09713	314
+sapoca	0	Săpoca	2738	45.25	26.75	350
+sapoeloe	1	Sepulu	1291	-6.8976	112.9593	100
+sapol	0	Sapol	2549	13.365	121.1893	345
+sapolno	1	Sępólno Krajeńskie	2583	53.45198	17.53169	397
+sapolo	1	Sepulu	1291	-6.8976	112.9593	100
+saponara	0	Saponara	1458	38.19241	15.43442	317
+saponara marittima	0	Saponara Marittima	1458	38.23121	15.42621	321
+saponaradi grumento	1	Grumento Nova	1459	40.28281	15.88877	305
+sapone	0	Saponé	267	12.05356	-1.60491	100
+sapopan	1	Zapopan	2288	20.72111	-103.38742	617
+sapopan2	1	Zapopan2	2288	20.7167	-103.4	348
+sapopanas	1	Zapopan	2288	20.72111	-103.38742	617
+sapopano	1	Zapopan	2288	20.72111	-103.38742	617
+sapopema	0	Sapopema	376	-23.91083	-50.58028	383
+sapopemba	0	Sapopemba	373	-23.59556	-46.52472	513
+saporas	1	Sapporo	1551	43.06667	141.35	630
+saporischschja	1	Zaporizhzhya	3593	47.85167	35.11714	585	Zaporizhzhya Raion
+saporni	1	Sapërnyy	2778	59.77611	30.66139	314
+saporo	1	Sapporo	1551	43.06667	141.35	630
+saporoschje	1	Zaporizhzhya	3593	47.85167	35.11714	585	Zaporizhzhya Raion
+saporoshje	1	Zaporizhzhya	3593	47.85167	35.11714	585	Zaporizhzhya Raion
+saposoa	0	Saposoa	2495	-6.93395	-76.77158	417
+	2	Tingo de Saposoa	2495	-7.09385	-76.6417	284
+sapotan	1	Zapotán	2295	21.08789	-104.86268	305
+sapotanito	1	Zapotanito	2295	21.30514	-104.60931	305
+sapote de barakhas	1	Zapote de Barajas	2286	20.37548	-101.69991	303
+sapote de palomas	1	Zapote de Palomas	2286	20.58444	-101.115	305
+sapote de peralta	1	Zapote de Peralta	2286	20.45068	-101.39481	312
+sapote de sestau	1	Zapote de Cestau	2286	20.48372	-101.67539	305
+sapotilo de mogotes	1	Zapotillo de Mogotes	2286	20.37871	-101.24883	303
+sapotiltik	1	Zapotiltic	2288	19.62749	-103.41752	436
+sapotitan de idalgo	1	Zapotitán de Hidalgo	2288	20.3253	-103.47944	354
+sapotitlan	1	Zapotitlán	2272	18.3296	-97.47399	343
+	1	Zapotitlán	2272	20.00209	-97.71385	324	Zapotitlán de Méndez
+sapotitlan de vadilo	1	Zapotitlán de Vadillo	2288	19.5493	-103.81111	355
+sapotitlan lagunas	1	Zapotitlán Lagunas	2275	17.75621	-98.38958	317
+sapotitlan palmas	1	Zapotitlán Palmas	2275	17.88965	-97.8179	310
+sapotitlan tablas	1	Zapotitlán Tablas	2270	17.42417	-98.78056	324
+sapotlan	1	Zapotlán	2269	19.54667	-98.90306	346
+sapotlan de khuares	1	Zapotlán de Juárez	2273	19.97625	-98.86418	370
+sapotlan del rej	1	Zapotlán del Rey	2288	20.46639	-102.92611	352
+sapotlanekho	1	Zapotlanejo	2288	20.62268	-103.06813	451
+sapotra	0	Sapotra	1375	26.2928	76.7522	383
+sapoui	1	Sapouy	264	11.55444	-1.77361	442
+sapouy	0	Sapouy	264	11.55444	-1.77361	442
+sapozhok	0	Sapozhok	2779	53.94272	40.68286	363
+sapozjok	1	Sapozhok	2779	53.94272	40.68286	363
+sappa	1	Oberlin	3623	39.81834	-100.5282	325
+sappaac	0	Sappaac	2560	17.5119	120.6508	314
+sappada	0	Sappada	1464	46.56663	12.68421	314
+sappai	1	Sápes	1134	41.02861	25.69306	365
+sappemeer	0	Sappemeer	2414	53.16417	6.79028	392
+sapperton	0	Sapperton	467	49.22642	-122.89452	350
+sappey en chartreuse	2	Le Sappey-en-Chartreuse	1020	45.26235	5.77476	301
+sapphaya	0	Sapphaya	3341	15.14608	100.24161	100
+sapphire beach	0	Sapphire Beach	155	-30.22614	153.13628	304
+sappington	0	Sappington	3634	38.537	-90.37984	388
+	1	Gambrills	3626	39.081	-76.658	345
+sappington station	1	Gambrills	3626	39.081	-76.658	345
+sappling grove	1	Bristol	3619	36.59649	-82.18847	423
+sappo minulio	2	Terranova Sappo Minulio	1456	38.32175	16.00747	265
+sapporo	0	Sapporo	1551	43.06667	141.35	630
+sapporo chhi	1	Sapporo	1551	43.06667	141.35	630
+sapporo shi	1	Sapporo	1551	43.06667	141.35	630
+sapporoshi	1	Sapporo	1551	43.06667	141.35	630
+sapporum	1	Sapporo	1551	43.06667	141.35	630
+sapri	0	Sapri	1461	40.07464	15.63212	383
+sapronovo	1	Oktyabr’skiy	2779	54.22675	38.89402	378
+sapu	1	Sapu Padidu	2554	5.91722	125.26694	399
+sapu padido	1	Sapu Padidu	2554	5.91722	125.26694	399
+sapu padidu	0	Sapu Padidu	2554	5.91722	125.26694	399
+sapucahy mirim	1	Sapucaí-Mirim	378	-22.74778	-45.7425	380
+sapucai	0	Sapucaí	2711	-25.66652	-56.95215	329
+	2	Santa Rita do Sapucaí	378	-22.25222	-45.70333	461
+	2	São Gonçalo do Sapucaí	378	-21.89222	-45.59528	438
+	2	São Bento do Sapucaí	373	-22.68889	-45.73083	407
+sapucai mirim	0	Sapucaí-Mirim	378	-22.74778	-45.7425	380
+sapucaia	0	Sapucaia	377	-21.995	-42.91444	426
+	0	Sapucaia	363	-6.94722	-49.68222	377
+	1	Sapucaia do Sul	380	-29.81782	-51.14551	512
+	2	Coronel Sapucaia	375	-23.27346	-55.53135	100
+sapucaia do sul	0	Sapucaia do Sul	380	-29.81782	-51.14551	512
+sapucay	1	Sapucaí	2711	-25.66652	-56.95215	329
+sapui	1	Sapouy	264	11.55444	-1.77361	442
+sapuj	1	Sapouy	264	11.55444	-1.77361	442
+sapujo	1	Zapuyo	2268	21.35472	-98.92139	311
+sapukaja	1	Sapucaia do Sul	380	-29.81782	-51.14551	512
+sapul	1	Sapol	2549	13.365	121.1893	345
+sapulpa	0	Sapulpa	3638	35.9987	-96.11417	431
+sapulu	0	Sapulu	3784	-13.80472	-171.92229	309
+	1	Sepulu	1291	-6.8976	112.9593	100
+sapunara	1	Saponara	1458	38.19241	15.43442	317
+sapunari	0	Săpunari	2769	44.50141	26.83665	304
+saputara	0	Saputara	1378	20.57843	73.75066	347
+sapuyes	0	Sapuyes	650	1.03728	-77.62094	342
+sapwuafik	1	Ngatik	1007	5.78849	157.15954	281
+sapyranga	1	Sapiranga	380	-29.63806	-51.00694	488
+saq	0	Sāq	1427	35.09746	59.89814	377
+	1	Saky	3586	45.13424	33.59996	445
+	1	San Andros	390	25.06667	-78.05	389
+saqanis	1	Skanes	3421	35.7749	10.79464	481
+saqanliq	1	Seqānlīq	1434	35.0531	50.2746	302
+saqanluq	1	Seqānlīq	1434	35.0531	50.2746	302
+saqayn	0	Sāqayn	3815	16.877	43.52499	171
+saqez	1	Saqqez	1423	36.24992	46.2735	522
+saqikelayeh	1	Salmānshahr	1419	36.70338	51.1957	399
+saqiya	1	Or Yehuda	1336	32.02936	34.85281	461
+saqiyat ad dair	1	Sakiet ed Daier	3440	34.79435	10.80617	510
+saqiyat az zayt	1	Sakiet ez Zit	3440	34.80194	10.76361	500
+saqiyat sidi yusuf	1	Sakiet Sidi Youssef	3435	36.22292	8.35547	381
+saqiyyah	1	Or Yehuda	1336	32.02936	34.85281	461
+saqlabiyah	1	As Suqaylibīyah	3265	35.36674	36.39359	414
+saqota	1	Sek’ot’a	971	12.63056	39.03472	470
+saqqa	2	Pīr Saqqā	1438	36.33189	49.01472	328
+saqqez	0	Saqqez	1423	36.24992	46.2735	522
+saqqez 2	1	Saqqez	1423	36.24992	46.2735	522
+saqqiz	1	Saqqez	1423	36.24992	46.2735	522
+saqr	2	Kafr Şaqr	924	30.79336	31.62575	465
+	2	Awlād Şaqr	924	30.93055	31.69864	452
+saqravan	1	Sāghravan	1427	36.5245	59.32416	365
+saquarema	0	Saquarema	377	-22.89889	-42.46985	496
+saquel	1	Soquel	3656	36.98801	-121.95663	398
+saquena	0	Saquena	2493	-4.66667	-73.51667	364
+saquisili	0	Saquisilí	872	-0.8399	-78.667	358
+saqulia	0	Saq’ulia	1051	42.13674	42.55377	327
+saqulta	1	Sāqultah	913	26.65817	31.67137	454
+saqulta and el arab	1	Sāqultah	913	26.65817	31.67137	454
+saqultah	0	Sāqultah	913	26.65817	31.67137	454
+saqultah wa al arab	1	Sāqultah	913	26.65817	31.67137	454
+sar	0	Sār	300	26.19417	50.48194	378
+	1	Žďár nad Sázavou	739	49.56263	15.93924	431
+	1	Surskoye	2807	54.48042	46.72114	387
+	1	Sparta	3633	38.12311	-89.70177	365
+	1	Şaru Dornei	2734	47.28333	25.35	363
+	1	Sare	1015	43.31267	-1.58023	337
+	2	Angkor Sar	1626	11.25152	105.62256	399
+	2	Pareh Sar	1421	37.60041	49.07127	390
+	2	Khesht Sar	1419	36.61273	52.19817	343
+	2	Āb Bandān Sar	1419	36.55275	53.10979	331
+	2	Hta Min Ma Sar	2111	13.11676	98.63706	329
+	2	Lab-Sar	22	36.02634	66.83799	303
+sar asiab	1	Sar Āsīab-e Shesh	1439	30.53439	56.95994	330
+sar asiab e shesh	0	Sar Āsīab-e Shesh	1439	30.53439	56.95994	330
+sar asiab e shesh farsangi	1	Sar Āsīab-e Shesh	1439	30.53439	56.95994	330
+sar asiyab	1	Sar Āsīab-e Shesh	1439	30.53439	56.95994	330
+sar asyab e shesh	1	Sar Āsīab-e Shesh	1439	30.53439	56.95994	330
+sar bice	1	Sarbīsheh	1437	32.57566	59.79821	394
+sar bu taung	0	Sar Bu Taung	2102	17.21299	96.22972	414
+sar cakan	1	Sar Chakān	18	35.70177	65.23055	100
+sar chah	0	Sar Chāh	1435	31.99694	50.52731	322
+sar chahan	1	Sar Chāhān-e Janūbī	1443	28.06228	55.87759	335
+sar chahan e janubi	0	Sar Chāhān-e Janūbī	1443	28.06228	55.87759	335
+sar chakan	0	Sar Chakān	18	35.70177	65.23055	100
+sar dasht	1	Sardasht	1417	30.3277	50.219	384
+sar e bozorg	2	Kenār Sar-e Bozorg	1421	37.30913	49.79136	314
+sar e pol	1	Sar-e Pul	19	36.21544	65.93249	472
+sar e pol e zahab	1	Sarpol-e Z̄ahāb	1436	34.46109	45.86264	466
+sar e poul	1	Sar-e Pul	19	36.21544	65.93249	472
+sar e pul	0	Sar-e Pul	19	36.21544	65.93249	472
+sar e shijan	2	Dahaneh Sar-e Shījān	1421	37.42784	49.5751	301
+sar e tajgan	1	Sar-e Tayghān	37	33.50998	65.67632	100
+sar e tayghan	0	Sar-e Tayghān	37	33.50998	65.67632	100
+sar e teshniz	1	Sarteshnīz	1435	32.10868	50.88515	347
+sar eskand	1	Hashtrūd	1420	37.4779	47.0508	431
+sar eskand khan	1	Hashtrūd	1420	37.4779	47.0508	431
+sar eskandar	1	Hashtrūd	1420	37.4779	47.0508	431
+sar gol	0	Sar Gol	1418	35.38	51.668	320
+sar gurab	2	Aḩmad Sar Gūrāb	1421	37.1306	49.36521	333
+sar howzak	0	Sar Ḩowẕak	1427	35.26363	58.37686	316
+sar hpyu su	0	Sar Hpyu Su	2102	16.85313	95.94641	360
+sar i asiab	1	Sar Āsīab-e Shesh	1439	30.53439	56.95994	330
+sar i bazar	1	Māsāl	1421	37.3631	49.1329	425
+sar i pul	1	Sar-e Pul	19	36.21544	65.93249	472
+sar i pul zuhab	1	Sarpol-e Z̄ahāb	1436	34.46109	45.86264	466
+sar i tayghan	1	Sar-e Tayghān	37	33.50998	65.67632	100
+sar i tishniz	1	Sarteshnīz	1435	32.10868	50.88515	347
+sar jooeyeh	1	Sarjū’īyeh	1443	27.4374	57.2399	360
+sar kahuran	0	Sar Kahūrān	1447	27.16326	60.76654	316
+sar kani	0	Sar Kāṉī	39	34.79023	71.10962	100
+sar korreh	0	Sar Korreh	1440	29.1955	51.2094	332
+sar kuhuran	1	Sar Kahūrān	1447	27.16326	60.76654	316
+sar kureh	1	Sar Korreh	1440	29.1955	51.2094	332
+sar mashhad	0	Sar Mashhad	1441	29.29089	51.70306	345
+sar meshad	1	Sar Mashhad	1441	29.29089	51.70306	345
+sar poteri	1	Sars-Poteries	1016	50.16928	4.02676	317
+sar ras	1	Sarrās	1439	27.4893	57.5178	337
+sar rig	0	Sar Rīg	1443	27.12444	56.90306	318
+sar rigan	1	Sar Rīg	1443	27.12444	56.90306	318
+sar sarab	1	Sarāb	1425	33.755	46.3646	315
+sar ta lin	0	Sar Ta Lin	2102	17.06227	96.30805	366
+sar taing hmut	0	Sar Taing Hmut	2102	16.5366	96.24952	309
+sar teghan	1	Sar-e Tayghān	37	33.50998	65.67632	100
+sara	0	Sara	2547	11.2579	123.0138	361
+	1	Cheraw	3628	34.69766	-79.8834	376
+	1	Sciara	1458	37.91511	13.76177	342
+	1	Sare	1015	43.31267	-1.58023	337
+	2	Ṣowme‘eh Sarā	1421	37.30134	49.31504	467
+	2	Santa Rosa del Sara	347	-17.10805	-63.59967	372
+	2	Khoshk-e Sarā	1419	36.63225	51.45663	362
+	2	Villa Sara	3669	-33.2534	-54.41947	308
+	2	Kolkā Sarā	1421	37.12952	50.26538	305
+sara et	0	Sara-et	2547	10.13476	122.86432	332
+sara kaeo	1	Sa Kaeo	3370	13.81411	102.07222	445
+sara kunda	0	Sara Kunda	1103	13.53333	-15.41667	312
+sara ye khvajeh	1	Mīr Bachah Kōṯ	38	34.74999	69.11899	373
+sara ye khwajah	1	Mīr Bachah Kōṯ	38	34.74999	69.11899	373
+saraart	1	Sarahart	92	40.87043	44.21407	319
+sarab	0	Sarāb	1420	37.9408	47.5367	465
+	0	Sarāb	1425	33.755	46.3646	315
+sarab bagh	0	Sarāb Bāgh	1425	32.89813	47.57381	343
+sarab darreh	1	Sarāb-e Dūreh	1432	33.5639	48.0221	324
+sarab doreh	1	Sarāb-e Dūreh	1432	33.5639	48.0221	324
+sarab dowrah	1	Sarāb-e Dūreh	1432	33.5639	48.0221	324
+sarab dowreh	1	Sarāb-e Dūreh	1432	33.5639	48.0221	324
+sarab e do rah	1	Sarāb-e Dūreh	1432	33.5639	48.0221	324
+sarab e dowreh	1	Sarāb-e Dūreh	1432	33.5639	48.0221	324
+sarab e dureh	0	Sarāb-e Dūreh	1432	33.5639	48.0221	324
+sarab e eyvan	1	Sarāb	1425	33.755	46.3646	315
+sarab e hammam e darvishha	1	Sarāb Ḩammām	1432	33.11457	47.6934	361
+sarab e hamman	1	Sarāb Ḩammām	1432	33.11457	47.6934	361
+sarab e taveh	0	Sarāb-e Tāveh	1442	30.59808	51.57677	375
+sarab e taveh ye sofla	1	Sarāb-e Tāveh	1442	30.59808	51.57677	375
+sarab hammam	0	Sarāb Ḩammām	1432	33.11457	47.6934	361
+sarab hamman	1	Sarāb Ḩammām	1432	33.11457	47.6934	361
+sarab taveh ye pain	1	Sarāb-e Tāveh	1442	30.59808	51.57677	375
+sarabas	1	Sarabash	3587	47.7637	37.78904	301
+sarabasch	1	Sarabash	3587	47.7637	37.78904	301
+sarabash	0	Sarabash	3587	47.7637	37.78904	301
+sarabash kommunarovka	1	Sarabash	3587	47.7637	37.78904	301
+sarabdowreh	1	Sarāb-e Dūreh	1432	33.5639	48.0221	324
+sarabetsu	0	Sarabetsu	1551	42.656	143.18708	352
+sarabetsu mura	1	Sarabetsu	1551	42.656	143.18708	352
+sarabhi	1	Saraphi	3322	18.71417	99.03528	100
+sarabia	0	Sarabia	2286	20.52346	-101.06058	372
+	1	Paso Real de Sarabia	2275	17.07389	-95.04667	301
+	2	Francisco Sarabia	2274	16.94583	-93.01306	352	Soyaló
+	2	Francisco Sarabia	2274	16.15879	-92.10465	323	Comitán Municipality
+	2	Guadalupe Sarabia	2272	19.53096	-97.42752	318
+	2	Francisco Sarabia	2274	16.2475	-91.96278	318	La Independencia
+	2	Francisco Sarabia	2272	18.96417	-98.31389	312
+	2	Juan Sarabia	2279	18.50035	-88.48013	304
+sarabia cerrito pelon	2	Francisco Sarabia (Cerrito Pelón)	2294	20.03086	-102.70158	332
+sarabija	1	Sarabia	2286	20.52346	-101.06058	372
+sarableh	0	Sarābleh	1425	33.76772	46.56578	409
+sarabtaveh	1	Sarāb-e Tāveh	1442	30.59808	51.57677	375
+saraburgum	1	Sarrebourg	1018	48.73558	7.0572	417
+saraburi	0	Saraburi	3367	14.53333	100.91667	483
+sarabuz	1	Hvardiyske	3586	45.11692	34.02188	410
+saracalar	1	Saracalarçiftliği	3478	40.07388	32.9698	306
+saracalarciftligi	0	Saracalarçiftliği	3478	40.07388	32.9698	306
+saracena	0	Saracena	1456	39.77862	16.15913	354
+saraceno	2	Mercato Saraceno	1463	43.96274	12.19638	332
+sarachi	1	Sarachy	456	52.7867	28.0186	313
+sarachinesko	1	Saracinesco	1469	42.00332	12.95329	199
+sarachinista	1	Saraqinishtë	71	40.10528	20.22944	100
+sarachy	0	Sarachy	456	52.7867	28.0186	313
+sarachyneska	1	Saracinesco	1469	42.00332	12.95329	199
+saracinesco	0	Saracinesco	1469	42.00332	12.95329	199
+saracinescu	1	Saracinesco	1469	42.00332	12.95329	199
+saracinisco	2	San Biagio Saracinisco	1469	41.61322	13.92758	213
+saradisla	1	Săvădisla	2762	46.68333	23.45	365
+saraeva	1	Sarajevo	234	43.84864	18.35644	614
+saraevo	1	Sarajevo	234	43.84864	18.35644	614
+saraevo osh	1	Sarajevo	234	43.84864	18.35644	614
+saraeyn	0	Sara'eyn	1420	38.15022	48.07068	374
+sarafalva	1	Saravale	2767	46.06929	20.74085	339
+sarafand	0	Sarafand	1743	33.44948	35.29948	404
+sarafchekan	1	Salafchegān	1446	34.47752	50.45922	315
+sarafinesti	0	Sarafinești	2740	47.61708	26.6074	320
+sarafjagan	1	Salafchegān	1446	34.47752	50.45922	315
+sarafjakan	1	Salafchegān	1446	34.47752	50.45922	315
+sarafola	1	Saravale	2767	46.06929	20.74085	339
+sarafovo	0	Sarafovo	284	42.56079	27.52195	352
+sarafowo	1	Sarafovo	284	42.56079	27.52195	352
+saragaon	0	Sāragaon	1382	21.98651	82.75577	386
+saragebo	1	Sarajevo	234	43.84864	18.35644	614
+saragiebo	1	Sarajevo	234	43.84864	18.35644	614
+saragievo	1	Sarajevo	234	43.84864	18.35644	614
+saragoca	1	Zaragoza	956	41.65606	-0.87734	584
+saragosa	1	Zaragoza	956	41.65606	-0.87734	584
+	1	Zaragoza	2272	19.77097	-97.55506	422
+	1	Zaragoza	2285	28.4932	-100.9223	402
+	1	Zaragoza	2271	17.95783	-94.64231	398
+	1	Zaragoza de Guadalupe	2269	19.14809	-99.64612	373
+	1	Zaragoza	2282	19.31861	-98.26389	319
+	1	Zaragoza	2275	16.66923	-97.79322	314
+	1	Zaragoza	2274	17.00906	-91.64033	307
+saragosa la montana	1	Zaragoza la Montaña	2274	16.41653	-92.20512	310
+saragosa puehrto de medina	1	Zaragoza (Puerto de Medina)	2294	19.87389	-100.11778	314
+saragosae	1	Zaragoza	956	41.65606	-0.87734	584
+saragoso	1	Zaragoza	956	41.65606	-0.87734	584
+saragossa	1	Zaragoza	956	41.65606	-0.87734	584
+saragosse	1	Zaragoza	956	41.65606	-0.87734	584
+saragoza	1	Zaragoza	956	41.65606	-0.87734	584
+saragozza	1	Zaragoza	956	41.65606	-0.87734	584
+saragt	1	Sarahs	3413	36.52381	61.21477	450
+saragur	1	Sargūr	1370	11.99971	76.39611	406
+saraguro	0	Saraguro	876	-3.62459	-79.23919	100
+sarahan	0	Sarāhan	1368	31.50988	77.79395	318
+sarahart	0	Sarahart	92	40.87043	44.21407	319
+sarahs	0	Sarahs	3413	36.52381	61.21477	450
+	1	Sarakhs	1427	36.5449	61.1577	467
+sarahsville	1	Golconda	3633	37.36727	-88.48643	281
+sarai	1	Saray	206	40.53299	49.71681	458
+	1	Panj	3391	37.23634	69.09911	390
+	1	Sarayi	2779	53.72947	41.00219	381
+	1	Sarāy	1420	38.2252	46.9311	317
+	1	Saraiu	2760	44.71667	28.15	317
+	2	Dalsingh Sarai	1376	25.66795	85.83636	438
+	2	Neb Sarai	1393	28.50841	77.20063	419
+	2	Ekangar Sarai	1376	25.2234	85.22978	382
+sarai akil	0	Sarāi Ākil	1366	25.3789	81.51035	424
+sarai alamgir	0	Sarai Alamgir	2564	32.90495	73.75518	487
+sarai ekdil	0	Sarai Ekdil	1366	26.74442	79.09353	403
+sarai hamam	1	Sarāb Ḩammām	1432	33.11457	47.6934	361
+sarai kamar	1	Panj	3391	37.23634	69.09911	390
+sarai khas	0	Sarai Khas	1383	31.40898	75.51124	385
+sarai khwaja	1	Mīr Bachah Kōṯ	38	34.74999	69.11899	373
+sarai mir	0	Sarāi Mīr	1366	26.02705	82.91843	425
+sarai naurang	0	Sarai Naurang	2565	32.82581	70.78107	429
+sarai sidhu	0	Sarai Sidhu	2564	30.59476	71.9699	419
+saraian	1	Sarāyān	1437	33.86017	58.52166	414
+saraikela	0	Saraikela	1389	22.69963	85.93126	415
+saraipaili	1	Saraipali	1382	21.3153	83.00629	430
+saraipali	0	Saraipali	1382	21.3153	83.00629	430
+saraiu	0	Saraiu	2760	44.71667	28.15	317
+saraiul	1	Saraiu	2760	44.71667	28.15	317
+saraiya	0	Saraiya	1376	24.80118	84.0816	392
+	2	Hāt Saraiyā	1376	26.7946	84.48534	384
+saraj	0	Saraj	2028	42	21.32778	410
+	1	Saray	206	40.53299	49.71681	458
+	2	Jabal os Saraj	34	35.11833	69.23778	418
+sarajeva	1	Sarajevo	234	43.84864	18.35644	614
+sarajevas	1	Sarajevo	234	43.84864	18.35644	614
+sarajevo	0	Sarajevo	234	43.84864	18.35644	614
+sarajevs	1	Sarajevo	234	43.84864	18.35644	614
+sarajevu	1	Sarajevo	234	43.84864	18.35644	614
+sarajewo	1	Sarajevo	234	43.84864	18.35644	614
+sarajiq	0	Sarājīq	1407	34.02355	44.742	400
+sarajkoj	1	Sarayköy	3469	37.92448	28.92516	428
+sarajly kijat	1	Mirnoye	3586	44.9833	34.0616	397
+sarajynka	1	Sarazhinka	3591	48.08834	29.44918	305
+sarak	2	Dang Sarak	1419	36.79286	53.24696	302
+sarakagui	0	Sarakagui	569	5.81904	-6.80444	406
+sarakakro	0	Sarakakro	567	7.70328	-4.72828	309
+sarakeb	1	Saraqib	3275	35.86447	36.80591	453
+sarakham	2	Maha Sarakham	3346	16.18483	103.30067	471
+	2	Phanom Sarakham	3387	13.74872	101.34888	421
+sarakhart	1	Sarahart	92	40.87043	44.21407	319
+sarakhs	0	Sarakhs	1427	36.5449	61.1577	467
+	1	Sarahs	3413	36.52381	61.21477	450
+sarakinista	1	Saraqinishtë	71	40.10528	20.22944	100
+sarakosa	1	Zaragoza	956	41.65606	-0.87734	584
+saraktash	0	Saraktash	2827	51.7874	56.35987	424
+saraktasj	1	Saraktash	2827	51.7874	56.35987	424
+sarala	0	Sarala	567	8.61371	-4.63938	311
+saraland	0	Saraland	3617	30.82074	-88.07056	414
+saralandzh	1	Saralanj	86	40.62116	44.02041	311
+saralanj	0	Saralanj	86	40.62116	44.02041	311
+saralehnd	1	Saraland	3617	30.82074	-88.07056	414
+saralend	1	Saraland	3617	30.82074	-88.07056	414
+saralus	1	Yozgat	3463	39.82	34.80444	494
+saram	0	Sāram	1389	23.76254	85.83003	418
+sarambei	1	Septemvri	287	42.22016	24.11854	391
+sarambey	1	Septemvri	287	42.22016	24.11854	391
+saramec	1	Saramej	92	40.77487	44.2222	304
+saramech	1	Saramej	92	40.77487	44.2222	304
+saramej	0	Saramej	92	40.77487	44.2222	304
+saramiriza	0	Saramiriza	2493	-4.56556	-77.41583	100
+saramu keru	1	Salām Khēl	23	33.67067	69.32983	100
+saran	0	Saran	1706	49.80245	72.83186	463
+	0	Saran	1019	47.95013	1.87601	421
+	1	Saransk	2784	54.18485	45.17166	550
+	1	Sharan	26	33.17568	68.73045	334
+saran bey	1	Septemvri	287	42.22016	24.11854	391
+saran osh	1	Saransk	2784	54.18485	45.17166	550
+sarana	0	Sarana	2825	56.47728	57.72586	342
+saranac	0	Saranac	3644	42.92948	-85.21307	313
+saranac lake	0	Saranac Lake	3645	44.3295	-74.13127	372
+saranak	1	Saranac	3644	42.92948	-85.21307	313
+saranak lejk	1	Saranac Lake	3645	44.3295	-74.13127	372
+saranap	0	Saranap	3656	37.88492	-122.07607	372
+saranchuki	1	Saranchuky	3596	49.35326	24.98494	100
+saranchuky	0	Saranchuky	3596	49.35326	24.98494	100
+saranczuki	1	Saranchuky	3596	49.35326	24.98494	100
+saranczuky	1	Saranchuky	3596	49.35326	24.98494	100
+sarand	0	Sáránd	1272	47.4	21.63333	337
+saranda	1	Sarandë	70	39.87534	20.00477	435
+sarandaporon	1	Sarantáporo	1126	40.06783	22.05264	327
+sarandara	0	Sarandara	571	9.44363	-4.46108	323
+sarande	0	Sarandë	70	39.87534	20.00477	435
+sarandi	0	Sarandi	376	-23.44361	-51.87389	507
+	0	Sarandí	114	-34.68161	-58.34639	478
+	0	Sarandi	380	-27.94389	-52.92306	439
+	1	Sarandí Grande	3673	-33.73333	-56.33333	379
+sarandi del yi	0	Sarandí del Yi	3670	-33.35	-55.63333	386
+sarandi grande	0	Sarandí Grande	3673	-33.73333	-56.33333	379
+sarandsch	1	Zaranj	27	30.95962	61.86037	470
+saranevo	1	Septemvri	287	42.22016	24.11854	391
+sarang samut	2	Kota Sarang Samut	2299	5.94554	100.36453	365
+sarang semut	2	Taman Kota Sarang Semut	2299	5.97907	100.39993	365
+saranga	0	Saranga	1387	20.92552	85.26403	381
+sarangani	0	Sarangani	2556	5.40333	125.46361	388
+sarangarh	0	Sārangarh	1382	21.58614	83.0785	418
+sarangpore	0	Sarangpore	1378	21.63585	73.04752	422
+sarangpur	0	Sārangpur	1377	23.56651	76.47306	457
+saraniowo	1	Septemvri	287	42.22016	24.11854	391
+saranishte	1	Saraqinishtë	71	40.10528	20.22944	100
+saranjevo	1	Septemvri	287	42.22016	24.11854	391
+sarankhola	0	Sarankhola	253	22.31006	89.79113	456
+saranli	1	Sarauli	1366	28.49404	79.09177	432
+sarannah	1	Savannah	3632	32.08354	-81.09983	517
+saranosh	1	Saransk	2784	54.18485	45.17166	550
+saranovo	1	Septemvri	287	42.22016	24.11854	391
+saranovskiy	1	Sarany	2783	58.5	58.88333	309
+saranpaul	0	Saranpaul’	2841	64.26102	60.90233	348
+saransk	0	Saransk	2784	54.18485	45.17166	550
+saranska	1	Saransk	2784	54.18485	45.17166	550
+saranskas	1	Saransk	2784	54.18485	45.17166	550
+saransko	1	Saransk	2784	54.18485	45.17166	550
+saranta	1	Sarandë	70	39.87534	20.00477	435
+saranta ekklesiai	1	Kırklareli	3509	41.73508	27.22521	477
+sarantaporo	0	Sarantáporo	1126	40.06783	22.05264	327
+sarantaporon	1	Sarantáporo	1126	40.06783	22.05264	327
+sarany	0	Sarany	2783	58.5	58.88333	309
+saranyovo	1	Septemvri	287	42.22016	24.11854	391
+sarapaka	0	Sarapāka	1367	17.69129	80.86998	435
+sarapan	1	Shelkovskaya	2794	43.50774	46.33622	398
+saraphi	0	Saraphi	3322	18.71417	99.03528	100
+sarapo	1	Livramento	359	-7.37417	-36.94639	384
+sarapoel	1	Sarapul	2814	56.47633	53.79782	499
+sarapoul	1	Sarapul	2814	56.47633	53.79782	499
+sarapuhy	1	Sarapuí	373	-23.64056	-47.82472	402
+sarapui	0	Sarapuí	373	-23.64056	-47.82472	402
+sarapul	0	Sarapul	2814	56.47633	53.79782	499
+sarapulas	1	Sarapul	2814	56.47633	53.79782	499
+saraqeb	1	Saraqib	3275	35.86447	36.80591	453
+saraqib	0	Saraqib	3275	35.86447	36.80591	453
+saraqinisht	1	Saraqinishtë	71	40.10528	20.22944	100
+saraqinishta	1	Saraqinishtë	71	40.10528	20.22944	100
+saraqinishte	0	Saraqinishtë	71	40.10528	20.22944	100
+saraqosa	1	Zaragoza	956	41.65606	-0.87734	584
+saraquib	1	Saraqib	3275	35.86447	36.80591	453
+sararah	2	Aş Şarārah	3812	15.79449	43.86997	100
+sarare	0	Sarare	3727	9.78129	-69.1633	100
+sarasau	0	Sarasău	2771	47.9551	23.82874	339
+saraskand	1	Hashtrūd	1420	37.4779	47.0508	431
+sarasota	0	Sarasota	3621	27.33643	-82.53065	474
+	2	North Sarasota	3621	27.37393	-82.51843	384
+	2	South Sarasota	3621	27.28616	-82.53288	370
+	2	Lake Sarasota	3621	27.29255	-82.4376	367
+sarasota springs	0	Sarasota Springs	3621	27.30894	-82.47954	416
+sarat	2	Râmnicu Sărat	2738	45.38333	27.05	459
+	2	Glodeanu-Sărat	2738	44.86667	26.65	367
+	2	Lacu Sărat	2752	45.21867	27.88764	309
+sarat abidah	0	Sarāt ‘Abīdah	2872	18.089	43.132	430
+sarata	0	Sarata	3591	46.02056	29.66444	363
+	0	Sărata	2753	43.77436	24.03351	333
+	0	Sărata	2749	46.50249	26.86857	324
+saratabidah	1	Sarāt ‘Abīdah	2872	18.089	43.132	430
+saratak	0	Saratak	86	40.6709	43.87231	312
+saratamata	0	Saratamata	3779	-15.28625	167.99125	100
+saratau	1	Saratov	2823	51.54048	45.9901	593
+sarate	1	Zárate	114	-34.09584	-59.02423	500
+sarateni	0	Sărățeni	2754	46.56247	25.01331	321
+	0	Sărățeni	2768	44.63422	26.92686	315
+saratice	0	Šaratice	734	49.11746	16.80351	303
+saratlu	1	Khashtarak	91	40.93668	45.1821	326
+saratof	1	Saratov	2823	51.54048	45.9901	593
+saratoga	0	Saratoga	3656	37.26383	-122.02301	449
+	0	Saratoga	155	-33.47564	151.35207	328
+	0	Saratoga	3666	41.45496	-106.80643	323
+	1	Sanatoga	3639	40.2451	-75.59518	392
+	1	Schuylerville	3645	43.10008	-73.58178	314
+saratoga spgs	1	Saratoga Springs	3645	43.08313	-73.78457	444
+saratoga springs	0	Saratoga Springs	3645	43.08313	-73.78457	444
+	0	Saratoga Springs	3658	40.34912	-111.90466	441
+saratogo springz	1	Saratoga Springs	3645	43.08313	-73.78457	444
+saratok	0	Saratok	2309	1.73333	111.33333	428
+saratov	0	Saratov	2823	51.54048	45.9901	593
+saratov osh	1	Saratov	2823	51.54048	45.9901	593
+saratova	1	Saratov	2823	51.54048	45.9901	593
+saratovas	1	Saratov	2823	51.54048	45.9901	593
+saratovia	1	Saratov	2823	51.54048	45.9901	593
+saratovska	1	Saratovskaya	2821	44.70752	39.22156	379
+saratovskaia	1	Saratovskaya	2821	44.70752	39.22156	379
+saratovskaja	1	Saratovskaya	2821	44.70752	39.22156	379
+saratovskaya	0	Saratovskaya	2821	44.70752	39.22156	379
+saratovu	1	Saratov	2823	51.54048	45.9901	593
+saratow	1	Saratov	2823	51.54048	45.9901	593
+saratsi	1	Linfen	620	36.08889	111.51889	598
+	1	Salaqi	636	40.54139	110.51083	502
+saratsi ting	1	Salaqi	636	40.54139	110.51083	502
+saratu	1	Saratov	2823	51.54048	45.9901	593
+	1	Khashtarak	91	40.93668	45.1821	326
+saratuovs	1	Saratov	2823	51.54048	45.9901	593
+sarauad	0	Sărăuad	2773	47.47944	22.62559	304
+sarauli	0	Sarauli	1366	28.49404	79.09177	432
+sarauni	0	Sarauni	1389	24.81791	87.31404	370
+saraura kalan	0	Saraura Kalān	1366	27.41907	80.84117	372
+sarausa	1	Siracusa	1458	37.07542	15.28664	508
+saravale	0	Saravale	2767	46.06929	20.74085	339
+saravali	0	Saraváli	1125	38.19036	21.76244	367
+saravalion	1	Saraváli	1125	38.19036	21.76244	367
+saravan	0	Sarāvān	1447	27.37089	62.33096	478
+	0	Sarāvān	1421	37.06099	49.65647	374
+	1	Salavan	1726	15.71652	106.41744	374
+saravanampatti	1	Srvanampatti	1363	11.07643	77.00449	452
+saravane	1	Salavan	1726	15.71652	106.41744	374
+saravele	1	Saravale	2767	46.06929	20.74085	339
+saravena	0	Saravena	665	6.96319	-71.8823	100
+saravi alba	1	Sarralbe	1018	48.99858	7.03074	367
+saravia	1	Enrique B. Magalona	2547	10.87879	122.97707	481
+	2	Apolinario Saravia	134	-24.43232	-63.9956	398
+saravipons	1	Saarbrücken	758	49.23262	7.00982	526
+saravli	0	Saravli	1369	19.77703	72.7528	402
+saraw	1	Cheraw	3628	34.69766	-79.8834	376
+sarawan	1	Salavan	1726	15.71652	106.41744	374
+saraxevo	1	Sarajevo	234	43.84864	18.35644	614
+saray	0	Saray	206	40.53299	49.71681	458
+	0	Sarāy	1420	38.2252	46.9311	317
+	0	Saray	3492	38.64691	44.16116	100
+	0	Saray	3507	41.44249	27.92062	100
+	1	Eminönü	3503	41.01754	28.97101	444
+	2	Sangar Sarāy	20	34.40744	70.63937	100
+saray hammam	1	Sarāb Ḩammām	1432	33.11457	47.6934	361
+saray kamar	1	Panj	3391	37.23634	69.09911	390
+saray khvajah	1	Mīr Bachah Kōṯ	38	34.74999	69.11899	373
+saray khwaja	1	Mīr Bachah Kōṯ	38	34.74999	69.11899	373
+saray komar	1	Panj	3391	37.23634	69.09911	390
+saray makhle	1	Ruse	286	43.84872	25.9534	508
+saraya	0	Saraya	3207	12.83167	-11.75381	344
+sarayakpinar	1	Sırpsındığı	3521	41.78124	26.47888	100
+sarayan	0	Sarāyān	1437	33.86017	58.52166	414
+saraybosna	1	Sarajevo	234	43.84864	18.35644	614
+saraycik	0	Saraycık	3519	40.95017	35.11165	100
+sarayduezue	0	Saraydüzü	3524	41.32865	34.84686	100
+sarayduz	1	Saraydüzü	3524	41.32865	34.84686	100
+sarayduzu	0	Saraydüzü	3524	41.32865	34.84686	100
+sarayevo	1	Sarajevo	234	43.84864	18.35644	614
+sarayevu	1	Sarajevo	234	43.84864	18.35644	614
+sarayi	0	Sarayi	2779	53.72947	41.00219	381
+saraykent	0	Saraykent	3463	39.69361	35.51111	405
+saraykhodzha	1	Mīr Bachah Kōṯ	38	34.74999	69.11899	373
+saraykoey	0	Sarayköy	3469	37.92448	28.92516	428
+saraykoy	0	Sarayköy	3469	37.92448	28.92516	428
+sarayoenue	0	Sarayönü	3458	38.26201	32.40457	401
+sarayonu	0	Sarayönü	3458	38.26201	32.40457	401
+saraza	0	Saraza	2553	8.73556	117.78	341
+sarazhinka	0	Sarazhinka	3591	48.08834	29.44918	305
+sarban qaleh	1	Sangīn	29	32.07275	64.8359	413
+sarbana	1	Şenpazar	3525	41.8089	33.23135	100
+sarband	1	Levakant	3391	37.87136	68.92233	100
+sarbandan	0	Sarbandān	1418	35.6397	52.31403	353
+sarbaz	0	Sarbāz	1447	26.63228	61.25787	331
+sarbazan	0	Sarbazan	1015	44.0188	-0.31176	303
+sarbe	1	Sarebe	1299	-2.54796	133.82755	100
+sarbeko	1	Schaerbeek	257	50.86935	4.37737	512
+sarbeni	0	Sârbeni	2744	44.46667	25.38333	324
+sarbha ya	1	Sapphaya	3341	15.14608	100.24161	100
+sarbhang	1	Sarpang	425	26.86395	90.26745	402
+sarbhog	0	Sarbhog	1386	26.48932	90.88426	391
+sarbi	0	Sârbi	2740	47.94268	26.91818	310
+	0	Sârbi	2765	47.19315	22.12215	310
+	0	Sârbi	2771	47.76184	23.9449	302
+	2	Băleni Sârbi	2747	44.81667	25.63333	392
+	2	Domneşti-Sârbi	2764	44.38333	25.91667	351
+sarbi magura	1	Sârbii-Măgura	2733	44.55	24.71667	100
+sarbii magura	0	Sârbii-Măgura	2733	44.55	24.71667	100
+sarbisheh	0	Sarbīsheh	1437	32.57566	59.79821	394
+sarbo	1	Sorbo San Basile	1456	39.01939	16.5691	271
+sarbogard	0	Sárbogárd	1280	46.88692	18.62041	413
+sarbriken	1	Saarbrücken	758	49.23262	7.00982	526
+sarbriukenas	1	Saarbrücken	758	49.23262	7.00982	526
+sarbruch	1	Saarbrücken	758	49.23262	7.00982	526
+sarbrukeno	1	Saarbrücken	758	49.23262	7.00982	526
+sarburg	1	Saarburg	749	49.60641	6.54365	379
+sarca	1	Sutjeska	2776	45.38312	20.6962	333
+sarcano	1	Sartano	1456	39.51169	16.17915	322
+sarcapet	1	Sarchapet	92	41.196	44.38432	308
+sarcarsamakulam	1	Agrahāra Sāmakkulam	1363	11.15279	77.01104	401
+sarcasen	1	Sevan	85	40.548	44.95314	429
+sarcedo	0	Sarcedo	1462	45.70134	11.52963	356
+sarcelles	0	Sarcelles	1024	48.99739	2.37821	476
+sarcelles lochere	1	Sarcelles	1024	48.99739	2.37821	476
+sarchahan	1	Sar Chāhān-e Janūbī	1443	28.06228	55.87759	335
+sarchapet	0	Sarchapet	92	41.196	44.38432	308
+sarchi	0	Sarchí	674	10.0897	-84.34752	100
+sarchi norte	1	Sarchí	674	10.0897	-84.34752	100
+sarconi	0	Sarconi	1459	40.248	15.88837	304
+sarconium	1	Sarconi	1459	40.248	15.88837	304
+sarcoxie	0	Sarcoxie	3634	37.06923	-94.1166	312
+sard	0	Șard	2741	46.12814	23.5352	327
+	1	Sartmahmut	3452	38.49736	28.04239	367
+	2	Āb Sard	1418	35.62293	52.15323	403
+sard rood	1	Sardrūd	1420	38.02613	46.14763	447
+sardalas	1	Al ‘Awinat	1890	25.78123	10.56133	359
+sardalis	1	Al ‘Awinat	1890	25.78123	10.56133	359
+sardane	2	Aghbalou N Sardane	1896	32.67953	-5.29854	340
+sardang e komiz	0	Sardang-e Komīz	1443	27.3883	57.2282	314
+sardao	0	Sardão	2683	41.11838	-8.58765	400
+sardar	1	Fuzuli	184	39.60094	47.14529	440
+	2	‘Abbāsābād-e Sardār	1439	28.68295	59.07866	371
+sardar abad	1	Armavir	87	40.15553	44.0388	447	Armavir Municipality
+sardara	0	Sardara	1457	39.61465	8.82088	361
+sardarabad	1	Armavir	87	40.15553	44.0388	447	Armavir Municipality
+	1	Sardārān	1417	32.02095	48.7906	372
+sardarabad sardarapat	1	Armavir	87	40.15553	44.0388	447	Armavir Municipality
+sardaran	0	Sardārān	1417	32.02095	48.7906	372
+sardarapat	0	Sardarapat	87	40.13206	44.00969	382
+	1	Armavir	87	40.15553	44.0388	447	Armavir Municipality
+sardargarh	1	Lāwa Sardārgarh	1375	25.23922	73.98915	382
+sardari	1	Sardrūd	1420	38.02613	46.14763	447
+sardarpur	0	Sardārpur	1377	22.66553	74.97736	386
+sardarshahr	0	Sardārshahr	1375	28.44062	74.491	498
+sardarud	1	Sardrūd	1420	38.02613	46.14763	447
+sardasht	0	Sardasht	1422	36.1552	45.4788	467
+	0	Sardasht	1417	30.3277	50.219	384
+	0	Sardasht	1443	26.45574	57.90271	324
+sardasht e bashakerd	1	Sardasht	1443	26.45574	57.90271	324
+sardasht e zeydun	1	Sardasht	1417	30.3277	50.219	384
+sardeh e shahr deraz	1	Sarzeh	1447	27.2102	60.72031	336
+sardeis	1	Sartmahmut	3452	38.49736	28.04239	367
+sardes	1	Sartmahmut	3452	38.49736	28.04239	367
+sardeso	1	Sartmahmut	3452	38.49736	28.04239	367
+sardhana	0	Sardhana	1366	29.14551	77.61433	470
+sardhinia	1	Sardínia	1125	38.89003	21.20619	303
+sardhinina	1	Sardínia	1125	38.89003	21.20619	303
+sardi	1	Sartmahmut	3452	38.49736	28.04239	367
+	2	Alà dei Sardi	1457	40.65007	9.32783	327
+sardice	0	Šardice	734	48.96403	17.02812	333
+sardigliano	0	Sardigliano	1467	44.7524	8.89575	233
+sardina	2	Son Sardina	953	39.62035	2.65708	324
+	2	La Sardina	2286	20.88205	-101.66519	312
+	2	San Miguel la Sardina	2274	17.29417	-93.3525	305
+sardinal	0	Sardinal	675	10.51674	-85.64748	352
+sardinas	0	Sardinas	886	-0.38433	-77.83746	100
+sardinata	0	Sardinata	655	8.08289	-72.80071	390
+sardinia	0	Sardínia	1125	38.89003	21.20619	303
+sardinilla	0	Sardinilla	2485	9.30311	-79.63616	100
+sardis	0	Sardis	467	49.13333	-121.95	370
+	0	Sardis	3635	34.43705	-89.91592	322
+	0	Sardis	3632	32.79652	-84.63881	309
+	1	Sartmahmut	3452	38.49736	28.04239	367
+	1	Latta	3628	34.3371	-79.43116	313
+sardis city	0	Sardis City	3617	34.17426	-86.12275	325
+sardis crossroads	1	Sardis City	3617	34.17426	-86.12275	325
+sardis siti	1	Sardis City	3617	34.17426	-86.12275	325
+sardivan	1	Serdivan	3526	40.77376	30.38006	100
+sardivar	1	Serdivan	3526	40.77376	30.38006	100
+sardkhana	1	Sardhana	1366	29.14551	77.61433	470
+sardo	2	Bari Sardo	1457	39.84135	9.64606	353
+	2	Riola Sardo	1457	39.99361	8.54127	331
+	2	Meana Sardo	1457	39.94467	9.07355	326
+sardoa	0	Sardoá	378	-18.78361	-42.365	371
+sardoal	0	Sardoal	2670	39.53449	-8.16119	360
+sardokan e parud	1	Pārūd	1447	26.3698	61.2902	348
+sardon de duero	0	Sardón de Duero	959	41.60847	-4.43397	283
+sardon de los frailes	0	Sardón de los Frailes	959	41.21373	-6.27101	197
+sardrud	0	Sardrūd	1420	38.02613	46.14763	447
+sarduiyeh	1	Darb-e Behesht	1439	29.2359	57.33216	403
+sardulgarh	0	Sardulgarh	1383	29.69224	75.23608	428
+sardy	1	Sartmahmut	3452	38.49736	28.04239	367
+sardza	1	Sharjah	12	25.3342	55.41221	626
+sardzhent blaf	1	Sergeant Bluff	3648	42.40388	-96.35864	366
+sardzsa	1	Sharjah	12	25.3342	55.41221	626
+sare	0	Sare	1015	43.31267	-1.58023	337
+sare pri elsakh	1	Šmarje pri Jelšah	3016	46.22722	15.51917	325
+sare ram	1	Denton	1100	13.5	-14.93333	324
+sare yoba	1	Saré Yoba Diéga	3198	12.76583	-15.1075	355
+sare yoba diega	0	Saré Yoba Diéga	3198	12.76583	-15.1075	355
+sarebe	0	Sarebe	1299	-2.54796	133.82755	100
+sarebryken	1	Saarbrücken	758	49.23262	7.00982	526
+sarefovo	1	Sarafovo	284	42.56079	27.52195	352
+sarego	0	Sarego	1462	45.40769	11.4019	319
+saregos	1	Sariegos	959	42.65	-5.63333	356
+sarehncina	1	Sarentino	1468	46.64121	11.35411	336
+sarein	1	Sara'eyn	1420	38.15022	48.07068	374
+sarenal	0	s'Arenal	953	39.5	2.75	401
+sarendiweri	1	Sorendiweri	1301	-0.73389	135.73611	100
+sarentino	0	Sarentino	1468	46.64121	11.35411	336
+saretow	1	Saratov	2823	51.54048	45.9901	593
+sarevere	0	Särevere	903	58.79	25.42806	302
+sarevere asundus	1	Särevere	903	58.79	25.42806	302
+sarezzano	0	Sarezzano	1467	44.86878	8.91237	275
+sarezzo	0	Sarezzo	1466	45.66067	10.1969	412
+sarf siti	1	Surf City	3636	34.42711	-77.54608	334
+	1	Surf City	3637	39.66206	-74.16514	308
+sarfa	0	Şarfā	1502	31.32964	35.65439	369
+sarferaz kala	1	Sarfirāz Kalā	21	32.98333	67.96517	100
+sarfia	1	Blatné	3181	48.2666	17.41919	325
+sarfiraz kala	0	Sarfirāz Kalā	21	32.98333	67.96517	100
+sarfirazkala	1	Sarfirāz Kalā	21	32.98333	67.96517	100
+sarfirozi kˌalua	1	Sarfirāz Kalā	21	32.98333	67.96517	100
+sarfsajd	1	Surfside	3621	25.87843	-80.1256	378
+sarfsajd bich	1	Surfside Beach	3628	33.606	-78.97309	363
+sargackae	1	Sargatskoye	2840	55.61008	73.49869	392
+sargans	0	Sargans	541	47.04896	9.44103	379
+sargaon	0	Sargaon	1382	21.90086	81.97724	387
+sargata	1	Üch-Terek	1608	41.76222	73.20033	100
+sargatka	1	Sargatskoye	2840	55.61008	73.49869	392
+sargatski	1	Sargatskoye	2840	55.61008	73.49869	392
+sargatskoe	1	Sargatskoye	2840	55.61008	73.49869	392
+sargatskoje	1	Sargatskoye	2840	55.61008	73.49869	392
+sargatskoye	0	Sargatskoye	2840	55.61008	73.49869	392
+sargazy	0	Sargazy	2799	55.02064	61.24985	326
+sarge	1	Sargé-lès-le-Mans	1021	48.03466	0.23981	356
+	1	Sargé-sur-Braye	1019	47.92352	0.8534	301
+sarge les le mans	0	Sargé-lès-le-Mans	1021	48.03466	0.23981	356
+sarge sur braye	0	Sargé-sur-Braye	1019	47.92352	0.8534	301
+sargemin	1	Sarreguemines	1018	49.10995	7.06747	439
+sargenai	0	Sargėnai	1805	54.94933	23.88316	310
+sargenaj	1	Sargėnai	1805	54.94933	23.88316	310
+sargent bluff	1	Sergeant Bluff	3648	42.40388	-96.35864	366
+sargent park	0	Sargent Park	474	49.89951	-97.18269	348
+sargentes	1	Sargentes de la Lora	959	42.76917	-3.87278	233
+sargentes de la lora	0	Sargentes de la Lora	959	42.76917	-3.87278	233
+sargentillo	2	Lomas de Sargentillo	880	-1.88082	-80.08354	388
+sargento lopez 2da seccion el chuzo	0	Sargento López 2da. Sección (El Chuzo)	2281	18.19953	-93.29235	304
+sargetia	1	Deva	2751	45.88333	22.9	483
+sargezeh	0	Sargezeh	1420	37.4003	46.4087	311
+sarghieni	1	Serhiyi	3609	47.9883	25.15545	304
+sargiza	1	Sargezeh	1420	37.4003	46.4087	311
+sargizeh	1	Sargezeh	1420	37.4003	46.4087	311
+sargoda	1	Sargodha	2564	32.08586	72.67418	599
+sargodha	0	Sargodha	2564	32.08586	72.67418	599
+sargodkha	1	Sargodha	2564	32.08586	72.67418	599
+sargoinsvill	1	Surgoinsville	3629	36.47093	-82.85183	325
+sargon	1	Yeşilyurt	3499	40.32786	36.35144	384	Tokat
+sargun	1	Yeşilyurt	3499	40.32786	36.35144	384	Tokat
+sargur	0	Sargūr	1370	11.99971	76.39611	406
+sarh	0	Sarh	3292	9.14555	18.38331	514
+sarhad	2	Wadgaon Sarhad	1369	19.90355	76.48233	306
+sarhala	0	Sarhala	577	8.41789	-6.17147	376
+sarhatlu	1	Khashtarak	91	40.93668	45.1821	326
+sarhatu	1	Khashtarak	91	40.93668	45.1821	326
+sarhua	0	Sarhua	2511	-13.67292	-74.3199	100
+sari	0	Sari	1419	36.56332	53.06009	541
+	1	Surrey	467	49.10635	-122.82509	575
+	1	Dabas	1276	47.18594	19.31091	425
+	1	Sary	3595	50.3127	33.93036	323
+	1	Surrey	3650	48.2364	-101.13349	314
+	1	Saarenkylä	988	61.6494	29.75186	313
+	1	Sarigyugh	91	41.03531	45.14486	311
+	1	Sari-Solenzara	1017	41.83519	9.3747	306
+	1	Sarıköy	3465	37.35991	41.29933	303
+	1	Surry	3619	37.13793	-76.83524	238
+sari bash	1	Sary-Bash	3586	45.57142	33.78728	293
+sari bazar musar	1	Māsāl	1421	37.3631	49.1329	425
+sari chakˌon	1	Sar Chakān	18	35.70177	65.23055	100
+sari di porto vecchio	1	Sari-Solenzara	1017	41.83519	9.3747	306
+sari e sulinzara	1	Sari-Solenzara	1017	41.83519	9.3747	306
+sari i iran	1	Sari	1419	36.56332	53.06009	541
+sari i tayigani	1	Sar-e Tayghān	37	33.50998	65.67632	100
+sari kˌoni	1	Sar Kāṉī	39	34.79023	71.10962	100
+sari pul	1	Sar-e Pul	19	36.21544	65.93249	472
+	1	Sarpol-e Z̄ahāb	1436	34.46109	45.86264	466
+sari saban	1	Chrysoúpolis	1134	40.98556	24.69389	395
+sari sakliyeh	1	Sarıseki	3466	36.66944	36.21473	350
+sari solencara	1	Sari-Solenzara	1017	41.83519	9.3747	306
+sari solenzara	0	Sari-Solenzara	1017	41.83519	9.3747	306
+sari tajgon	1	Sar-e Tayghān	37	33.50998	65.67632	100
+sari yu ፑል	1	Sar-e Pul	19	36.21544	65.93249	472
+saria	0	Saria	1382	21.64009	83.36311	384
+	2	Barki Saria	1389	24.17594	85.88938	438
+sariabali	0	Sarıabalı	3450	36.95819	31.16893	303
+sariaya	0	Sariaya	2557	13.9624	121.5265	465
+saribas	1	Sary-Bash	3586	45.57142	33.78728	293
+saribelen	0	Sarıbelen	3450	36.26929	29.48202	304
+saribeyler	0	Sarıbeyler	3479	39.39833	27.57722	100
+saribudolok	0	Saribudolok	1289	2.9392	98.6107	100
+saribugday	0	Sarıbuğday	3519	40.74806	35.45972	254
+saribulat	1	Novotroyitske	3610	46.35088	34.33245	403
+saric	0	Sáric	2287	31.10309	-111.37926	296
+sarica	0	Sarıca	3459	38.17009	40.24745	328
+saricabuk	1	Sarıçubuk	3489	38.66631	39.12295	306
+saricah	1	Sarıçam	3453	37.15172	35.50769	392
+saricak	1	Sarıca	3459	38.17009	40.24745	328
+saricakaya	0	Sarıcakaya	3501	40.03686	30.62675	100
+saricam	0	Sarıçam	3453	37.15172	35.50769	392
+saricek	1	Sarıca	3459	38.17009	40.24745	328
+sarichioi	0	Sarichioi	2750	44.95	28.85	387
+saricik	1	Sarıca	3459	38.17009	40.24745	328
+saricubuk	0	Sarıçubuk	3489	38.66631	39.12295	306
+sarid	2	Ein Sarid	1333	32.27413	34.93408	318
+saridana	1	Sarıgül	3451	39.53718	44.09974	320
+saridibek	0	Sarıdibek	3518	41.10714	35.07438	340
+sariego	0	Sariego	965	43.4	-5.53333	314
+sariegos	0	Sariegos	959	42.65	-5.63333	356
+sariegu	1	Sariego	965	43.4	-5.53333	314
+sarier	1	Chrysavgí	1132	40.76478	23.08104	301
+sarigam	1	Sarigam INA	1378	20.28845	72.85029	430
+sarigam ina	0	Sarigam INA	1378	20.28845	72.85029	430
+sarigamis	1	Sarıkamış	3527	40.32769	42.58705	419
+sarigerme	0	Sarigerme	3470	36.71549	28.70436	420
+sarighial	1	Albeşti	2760	43.8	28.41667	354
+sarighiol	1	Albeşti	2760	43.8	28.41667	354
+sarighiol de vale	1	Valea Nucarilor	2750	45.03333	28.93333	360
+sarighoil	1	Albeşti	2760	43.8	28.41667	354
+sarigiar	1	Chrysavgí	1132	40.76478	23.08104	301
+sarigjukh	1	Sarigyugh	91	41.03531	45.14486	311
+sarigoel	0	Sarıgöl	3452	38.23953	28.69663	411
+	0	Sarıgöl	3505	40.94745	41.49477	100
+sarigol	0	Sarıgöl	3452	38.23953	28.69663	411
+	0	Sarıgöl	3505	40.94745	41.49477	100
+sariguel	0	Sarıgül	3451	39.53718	44.09974	320
+sariguh	1	Sarigyugh	91	41.03531	45.14486	311
+sarigul	0	Sarıgül	3451	39.53718	44.09974	320
+sarigyug	1	Sarigyugh	91	41.03531	45.14486	311
+sarigyugh	0	Sarigyugh	91	41.03531	45.14486	311
+sarigyukh	1	Sarigyugh	91	41.03531	45.14486	311
+sarigyux	1	Sarigyugh	91	41.03531	45.14486	311
+sarih	0	Sarih	1383	31.14159	75.56225	353
+sarihamzali	0	Sarıhamzalı	3453	36.9775	35.22533	408
+sarihanli	1	Saruhanlı	3452	38.73455	27.56811	411
+sarii	2	Valea Sării	2759	45.87686	26.79873	274
+sarik	1	Sáric	2287	31.10309	-111.37926	296
+sarika	1	Sharjah	12	25.3342	55.41221	626
+sarikamis	0	Sarıkamış	3527	40.32769	42.58705	419
+sarikaraman	0	Sarıkaraman	3472	38.77112	34.19515	302
+sarikavak	0	Sarıkavak	3484	36.58127	33.64299	100
+sarikaya	0	Sarıkaya	3463	39.49361	35.37694	100
+sarikei	0	Sarikei	2309	2.11667	111.51667	464
+sarikemer	0	Sarıkemer	3477	37.56609	27.3643	343
+sarikhosor	0	Sarikhosor	3391	38.53852	69.83077	377
+sarikioi	1	Sarichioi	2750	44.95	28.85	387
+sarikkhosor	1	Sarikhosor	3391	38.53852	69.83077	377
+sarikoey	0	Sarıköy	3465	37.35991	41.29933	303
+	0	Sarıköy	3479	40.2075	27.59611	100
+sarikonak	0	Sarıkonak	3498	38.24309	41.95933	100
+sarikoy	0	Sarıköy	3465	37.35991	41.29933	303
+	0	Sarıköy	3479	40.2075	27.59611	100
+	1	Şarköy	3507	40.61395	27.11563	100
+sarila	0	Sarīla	1366	25.77579	79.67535	390
+sarilamak	0	Sarilamak	1288	-0.1503	100.664	100
+sarilhos pequenos	0	Sarilhos Pequenos	2680	38.68176	-8.98231	331
+sarimatondang	0	Sarimatondang	1289	2.8641	98.9155	100
+sarimpur	0	Sarimpur	1376	25.58769	83.99333	390
+sarin njaga	1	Amdalai	1098	13.43194	-16.7225	310
+sarina	0	Sarina	154	-21.4191	149.21677	374
+sarinena	0	Sariñena	956	41.79128	-0.15804	361
+sarinsk	1	Zarinsk	2839	53.70821	84.94307	472
+sarioglan	0	Sarıoğlan	3474	39.07694	35.96671	373
+	1	Belören	3458	37.2148	32.55363	100
+	1	Sarıcakaya	3501	40.03686	30.62675	100
+sarioglanboyalisi	1	Belören	3458	37.2148	32.55363	100
+saripol	1	Sar-e Pul	19	36.21544	65.93249	472
+saripovo	1	Sharypovo	2838	55.54004	89.20062	463
+sariqol	1	Tashqorghan	611	37.77763	75.22478	395
+saris	1	Sari	1419	36.56332	53.06009	541
+	2	Veľký Šariš	3174	49.04114	21.1993	384
+sarisabar	1	Sarishābāri	251	24.75127	89.83126	491
+sarisabari	1	Sarishābāri	251	24.75127	89.83126	491
+sarisap	0	Sárisáp	1284	47.677	18.67933	347
+sarisberia	1	Salisbury	1038	51.06931	-1.79569	465
+	1	Salisbury	3626	38.36067	-75.59937	452
+sariseki	0	Sarıseki	3466	36.66944	36.21473	350
+sarishabari	0	Sarishābāri	251	24.75127	89.83126	491
+sarishagan	1	Saryshaghan	1706	46.11805	73.61336	364
+sarissky potok	1	Sárospatak	1271	48.3245	21.57383	408
+sarisu	0	Sarısu	3451	39.2172	42.85035	292
+sarita	0	Sarita	3618	27.22171	-97.78916	239
+saritschne	1	Zarichne	3588	48.73251	35.30929	379
+	1	Zarichne	3587	49.0234	37.93161	347
+saritschtschja	1	Zarichchia	3608	48.51828	24.64681	358
+sariveliler	0	Sarıveliler	3476	36.69759	32.61673	388
+sarivon	1	Sariwŏn-si	1663	38.50722	125.75583	549
+sarivone	1	Sariwŏn-si	1663	38.50722	125.75583	549
+sariwon	1	Sariwŏn-si	1663	38.50722	125.75583	549
+sariwon si	0	Sariwŏn-si	1663	38.50722	125.75583	549
+sariwon up	1	Sariwŏn-si	1663	38.50722	125.75583	549
+sariya	1	Saria	1382	21.64009	83.36311	384
+sariyahsi	0	Sarıyahşi	3472	38.98349	33.84136	394
+sariyar	1	Chrysavgí	1132	40.76478	23.08104	301
+sariyarvi	1	Saarijärvi	993	62.70486	25.25396	395
+sariyer	0	Sarıyer	3510	40.77254	31.31021	297
+sariyo	1	Sari	1419	36.56332	53.06009	541
+sariz	0	Sarız	3474	38.47917	36.49898	360
+sariነni	1	Sarnen	562	46.89611	8.24531	402
+sariፊraዝ kala	1	Sarfirāz Kalā	21	32.98333	67.96517	100
+sariፓniግ	1	Sarpang	425	26.86395	90.26745	402
+sariፕsiberiግ	1	Sarpsborg	2432	59.28391	11.10962	477
+sarja	1	Sharjah	12	25.3342	55.41221	626
+sarjamda	0	Sarjamda	1389	22.74759	86.22573	438
+sarjapur	0	Sarjāpur	1370	12.85985	77.78657	407
+sarjapura	1	Sarjāpur	1370	12.85985	77.78657	407
+sarjo	1	Sharjah	12	25.3342	55.41221	626
+sarjshagkhan	1	Saryshaghan	1706	46.11805	73.61336	364
+sarjuiyeh	0	Sarjū’īyeh	1443	27.4374	57.2399	360
+sarjuiyeh ye bala	1	Sarjū’īyeh	1443	27.4374	57.2399	360
+sarjunah	1	HaZor‘im	1331	32.7475	35.50283	308
+sarka ghat	0	Sarka Ghāt	1368	31.69887	76.73529	367
+sarkad	0	Sarkad	1269	46.75	21.38333	403
+sarkand	1	Sarqant	1714	45.41322	79.91713	489
+sarkani	1	Sar Kāṉī	39	34.79023	71.10962	100
+sarkanmuiza	1	Ulbroka	1838	56.9363	24.30387	377
+sarkanskaya	1	Sarqant	1714	45.41322	79.91713	489
+sarkanu	1	Sar Kāṉī	39	34.79023	71.10962	100
+sarkar periyapalaiyam	0	Sarkār Periyapālaiyam	1363	11.13149	77.40449	378
+sarkauscyna	1	Sharkovshchina	459	55.36807	27.46971	377
+sarkeresztur	0	Sárkeresztúr	1280	47.0054	18.54391	339
+sarkh	1	Sarh	3292	9.14555	18.38331	514
+sarkhej	0	Sarkhej	1378	22.98297	72.50196	448
+sarkhentes de la lora	1	Sargentes de la Lora	959	42.76917	-3.87278	233
+sarkhento lopes 2da sekson ehl chuso	1	Sargento López 2da. Sección (El Chuzo)	2281	18.19953	-93.29235	304
+sarkhon kalateh	1	Sarkhonkalāteh	1424	36.89149	54.56875	388
+sarkhonkalateh	0	Sarkhonkalāteh	1424	36.89149	54.56875	388
+sarki gonesera	1	Köprübaşı	3508	40.80692	40.11439	373
+sarki gonesra	1	Köprübaşı	3508	40.80692	40.11439	373
+sarki karahissar	1	Şebin Karahisar	3514	40.28833	38.42361	468
+sarkigunesera	1	Köprübaşı	3508	40.80692	40.11439	373
+sarkigunesere	1	Köprübaşı	3508	40.80692	40.11439	373
+sarkikaraagac	0	Şarkîkaraağaç	3460	38.07944	31.36639	452
+sarkimugayre	1	Güneren	3486	36.73417	39.08861	350
+sarkin pawa	0	Sarkin Pawa	2355	10.02094	7.11244	100
+sarkioi	1	Şarköy	3507	40.61395	27.11563	100
+sarkisalo	0	Särkisalo	987	60.11389	22.95	100
+sarkisla	0	Şarkışla	3456	39.35186	36.40976	438
+sarkoey	0	Şarköy	3507	40.61395	27.11563	100
+sarkoidiakro	1	Sankadiokro	568	6.86165	-3.48564	410
+sarkoksi	1	Sarcoxie	3634	37.06923	-94.1166	312
+sarkoni	1	Sarconi	1459	40.248	15.88837	304
+sarkorreh	1	Sar Korreh	1440	29.1955	51.2094	332
+sarkoy	0	Şarköy	3507	40.61395	27.11563	100
+sarkoz	1	Livada	2773	47.86667	23.13333	384
+sarkurreh	1	Sar Korreh	1440	29.1955	51.2094	332
+sarla la kaneda	1	Sarlat-la-Canéda	1015	44.88902	1.21656	405
+sarlardinge	1	Zarlardinge	255	50.76214	3.8285	301
+sarlat	1	Sarlat-la-Canéda	1015	44.88902	1.21656	405
+	1	Simón Sarlat	2281	18.34179	-92.80668	348
+sarlat e la canedat	1	Sarlat-la-Canéda	1015	44.88902	1.21656	405
+sarlat la caneda	0	Sarlat-la-Canéda	1015	44.88902	1.21656	405
+sarlatum	1	Sarlat-la-Canéda	1015	44.88902	1.21656	405
+sarleinsbach	0	Sarleinsbach	148	48.54525	13.90491	305
+sarlero	1	Charleroi	256	50.41136	4.44448	530
+sarleroua	1	Charleroi	256	50.41136	4.44448	530
+sarlerua	1	Charleroi	256	50.41136	4.44448	530
+sarlevil	1	Banatsko Veliko Selo	2776	45.81961	20.60772	352
+sarlevil mezyer	1	Charleville-Mézières	1018	49.7685	4.72487	472
+sarlevilis mezjeras	1	Charleville-Mézières	1018	49.7685	4.72487	472
+sarlevit	1	Banatsko Veliko Selo	2776	45.81961	20.60772	352
+sarli	1	Beşikdüzü	3508	41.05202	39.23294	457
+sarli makhdum	1	Sārlī Makhtūm	1424	37.28257	55.21704	323
+sarli makhtum	0	Sārlī Makhtūm	1424	37.28257	55.21704	323
+sarlieve	2	Pérignat-lès-Sarliève	1020	45.73657	3.1396	336
+sarlitza	1	Loutrópoli Thermís	1129	39.18019	26.48558	344
+sarljo	1	Saarlouis	758	49.31366	6.75154	458
+sarlot	1	Charlotte	3636	35.22709	-80.84313	596
+sarlot amali	1	Charlotte Amalie	3734	18.3419	-64.9307	460
+sarlota	1	Charlotte	3636	35.22709	-80.84313	596
+sarlote	1	Charlotte	3636	35.22709	-80.84313	596
+sarlote amalija	1	Charlotte Amalie	3734	18.3419	-64.9307	460
+sarlotetaunas	1	Charlottetown	472	46.23459	-63.1256	459
+sarloto	1	Charlotte	3636	35.22709	-80.84313	596
+sarlotsvilis	1	Charlottesville	3619	38.02931	-78.47668	467
+sarlott	1	Charlotte	3636	35.22709	-80.84313	596
+sarlotta amaliya	1	Charlotte Amalie	3734	18.3419	-64.9307	460
+sarlottaoun	1	Charlottetown	472	46.23459	-63.1256	459
+sarlottaun	1	Charlottetown	472	46.23459	-63.1256	459
+sarlouis	1	Saarlouis	758	49.31366	6.75154	458
+sarlrua	1	Charleroi	256	50.41136	4.44448	530
+sarluzky	1	Lužianky	3179	48.34908	18.029	352
+sarluzky kajsa	1	Lužianky	3179	48.34908	18.029	352
+sarlvil mezier	1	Charleville-Mézières	1018	49.7685	4.72487	472
+sarlvill mezyer	1	Charleville-Mézières	1018	49.7685	4.72487	472
+sarlyukovo	1	Sarmakovo	2804	43.74556	43.20028	398
+sarm es sejh	1	Sharm el-Sheikh	923	27.91582	34.32995	459
+sarm es seyh	1	Sharm el-Sheikh	923	27.91582	34.32995	459
+sarmakovo	0	Sarmakovo	2804	43.74556	43.20028	398
+sarman	1	Sarmanovo	2811	55.25439	52.58784	380
+sarmanovo	0	Sarmanovo	2811	55.25439	52.58784	380
+sarmansuyu	1	Edremit	3492	38.42069	43.25889	387
+sarmany	1	Sarmanovo	2811	55.25439	52.58784	380
+sarmas	0	Sărmaş	2748	46.8802	25.45462	361
+	1	Sărmaşu	2754	46.75	24.16667	387
+sarmasag	0	Şărmăşag	2745	47.35	22.83333	381
+sarmast	0	Sarmast	1443	26.99446	57.09138	317
+sarmasu	0	Sărmaşu	2754	46.75	24.16667	387
+sarmasu mare	1	Sărmaşu	2754	46.75	24.16667	387
+sarmasul	1	Sărmaşu	2754	46.75	24.16667	387
+	1	Sărmaş	2748	46.8802	25.45462	361
+sarmathura	1	Sir Muttra	1375	26.51501	77.37212	426
+sarmato	0	Sarmato	1463	45.05679	9.49683	343
+sarmede	0	Sarmede	1462	45.97625	12.38581	304
+sarmellek	0	Sármellék	1282	46.71221	17.16865	327
+sarmenstorf	0	Sarmenstorf	542	47.31109	8.2495	337
+sarmento	1	Sarmiento	136	-45.58687	-69.06894	392
+sarmeola	0	Sarmeola	1462	45.424	11.81674	389
+sarmi	0	Sarmi	1301	-1.85302	138.75093	415
+sarmiento	0	Sarmiento	136	-45.58687	-69.06894	392
+	2	Villa Paula de Sarmiento	122	-31.4933	-68.53838	428
+	2	Villa Sarmiento	114	-34.63364	-58.57047	424
+	2	Capitán Sarmiento	114	-34.1713	-59.79146	417
+sarmin	0	Sarmīn	3275	35.90403	36.72501	100
+sarmine	1	Sarmīn	3275	35.90403	36.72501	100
+sarmisakli	1	Bünyan	3474	38.8463	35.86033	411
+sarmisegethuza	1	Sarmizegetusa	2751	45.51667	22.78333	314
+sarmisegetuza	1	Sarmizegetusa	2751	45.51667	22.78333	314
+sarmizegetusa	0	Sarmizegetusa	2751	45.51667	22.78333	314
+sarmizegetuza	1	Sarmizegetusa	2751	45.51667	22.78333	314
+sarmjentas	1	Sarmiento	136	-45.58687	-69.06894	392
+sarmo	1	Sarmi	1301	-1.85302	138.75093	415
+sarmont	1	Thurmont	3626	39.62371	-77.41082	381
+sarmousakli	1	Rodhítsa	1127	38.88829	22.4641	355
+sarmsheim	2	Münster-Sarmsheim	749	49.94341	7.89426	347
+sarmusakli	1	Rodhítsa	1127	38.88829	22.4641	355
+sarmyento	1	Sarmiento	136	-45.58687	-69.06894	392
+sarn buri	1	Sankhaburi	3341	15.04733	100.16178	100
+sarna	0	Sarna	1383	32.26306	75.58308	377
+sarnagbyur	1	Sarnaghbyur	86	40.52368	43.91248	355
+sarnaghbyur	0	Sarnaghbyur	86	40.52368	43.91248	355
+sarnakhpjur	1	Sarnaghbyur	86	40.52368	43.91248	355
+sarnaki	0	Sarnaki	2572	52.31504	22.89044	308
+sarnaku valscius	1	Sarnaki	2572	52.31504	22.89044	308
+sarnano	0	Sarnano	1472	43.03475	13.29818	328
+sarnaxbyur	1	Sarnaghbyur	86	40.52368	43.91248	355
+sarnaxpyur	1	Sarnaghbyur	86	40.52368	43.91248	355
+sarndہ	1	Sarandë	70	39.87534	20.00477	435
+sarnen	0	Sarnen	562	46.89611	8.24531	402
+sarney	2	Presidente Sarney	362	-2.59139	-45.36417	424
+sarni	0	Sārni	1377	22.10317	78.17159	494
+	0	Sarni	2565	34.31713	73.04879	317
+	1	Sarny	3602	51.33898	26.60693	446
+sarnia	0	Sarnia	469	42.97866	-82.40407	486
+sarnica	1	Sarnitsa	287	41.73835	24.02435	355
+sarnico	0	Sarnico	1466	45.67099	9.96152	379
+sarnija	1	Sarnia	469	42.97866	-82.40407	486
+sarnitsa	0	Sarnitsa	287	41.73835	24.02435	355
+sarniza	1	Sarnitsa	287	41.73835	24.02435	355
+sarno	0	Sarno	1461	40.80748	14.62151	446
+	1	Sarnen	562	46.89611	8.24531	402
+	2	San Marzano sul Sarno	1461	40.77801	14.58006	398
+sarnonico	0	Sarnonico	1468	46.41941	11.14177	282
+sarnow	0	Sarnów	2579	50.3738	19.15061	326
+sarntal	1	Sarentino	1468	46.64121	11.35411	336
+sarnthein	1	Sarentino	1468	46.64121	11.35411	336
+sarnv	1	Sarny	3602	51.33898	26.60693	446
+sarny	0	Sarny	3602	51.33898	26.60693	446
+saro	0	Särö	2943	57.50577	11.9321	348
+	0	Saro	957	43.2597	-3.83607	272
+saro ozak	1	Saryozek	1714	44.36178	77.97279	414
+sarobi	0	Sarōbī	38	34.58962	69.76005	100
+	1	‘Alāqahdārī Saṟōbī	26	32.79331	69.0866	100
+saroda khadar	2	Chilla Saroda Khadar	1393	28.58761	77.30357	407
+sarokina	1	Sorokyne	3597	48.29329	39.7332	469
+sarolangoen	1	Sarolangun	1324	-2.3121	102.7271	100
+sarolangun	0	Sarolangun	1324	-2.3121	102.7271	100
+saroleh	0	Saroleh	1417	31.35278	49.85639	302
+saroma	1	Toppushi	1551	44.08905	143.80703	369
+saron	0	Saron	3842	-33.18078	19.00892	397
+saronggi	0	Saronggi	1291	-7.08299	113.82815	100
+saronida	0	Saronída	1130	37.74809	23.91059	354
+saronis	1	Saronída	1130	37.74809	23.91059	354
+saronno	0	Saronno	1466	45.62513	9.03517	458
+saros	1	Șaroș pe Târnave	2758	46.2	24.55	322
+	1	Deleni	2754	46.2634	24.34119	305
+saros pe tarnave	0	Șaroș pe Târnave	2758	46.2	24.55	322
+saros pe tirnave	1	Șaroș pe Târnave	2758	46.2	24.55	322
+sarosd	0	Sárosd	1280	47.04273	18.64357	354
+sarospatak	0	Sárospatak	1271	48.3245	21.57383	408
+sarosu sasesc	1	Șaroș pe Târnave	2758	46.2	24.55	322
+sarosul	1	Șaroș pe Târnave	2758	46.2	24.55	322
+sarosyan antiokia	1	Adana	3453	36.98615	35.32531	626
+sarou	1	Sarov	2810	54.94802	43.31521	494
+sarouhan	1	Manisa	3452	38.61202	27.42647	539
+sarov	0	Sarov	2810	54.94802	43.31521	494
+sarov osh	1	Sarov	2810	54.94802	43.31521	494
+sarova	1	Sarov	2810	54.94802	43.31521	494
+sarow	1	Sarov	2810	54.94802	43.31521	494
+sarowbi	1	Sarōbī	38	34.58962	69.76005	100
+sarozbah	1	Çavuşlu	3465	37.50018	41.25108	393
+sarpang	0	Sarpang	425	26.86395	90.26745	402
+sarpara	0	Sarpara	1386	26.09549	91.51844	382
+sarpatak	1	Glodeni	2754	46.65	24.6	357
+sarpi	0	Sarpi	1466	45.4827	9.17285	419
+sarpnګ	1	Sarpang	425	26.86395	90.26745	402
+sarpol	1	Sarpol-e Z̄ahāb	1436	34.46109	45.86264	466
+sarpol e zahab	0	Sarpol-e Z̄ahāb	1436	34.46109	45.86264	466
+sarpsborg	0	Sarpsborg	2432	59.28391	11.10962	477
+sarpsborgas	1	Sarpsborg	2432	59.28391	11.10962	477
+sarpsborgs kommun	1	Sarpsborg	2432	59.28391	11.10962	477
+sarpsbuorgs	1	Sarpsborg	2432	59.28391	11.10962	477
+sarpy	1	New Sarpy	3625	29.97817	-90.38963	317
+sarq ucu kandu	1	East End Village	67	18.23333	-63	283
+sarq ucue kandue	1	East End Village	67	18.23333	-63	283
+sarqan	1	Sarqant	1714	45.41322	79.91713	489
+sarqant	0	Sarqant	1714	45.41322	79.91713	489
+sarqi quds	1	East Jerusalem	2669	31.78336	35.23388	533
+sarr junion	1	Sarre-Union	1018	48.93818	7.09373	355
+sarr union	1	Sarre-Union	1018	48.93818	7.09373	355
+sarra	1	Şarrah	2669	32.2097	35.19147	345
+sarra kunda	1	Sara Kunda	1103	13.53333	-15.41667	312
+sarrabad	1	Sarvābād	1423	35.3126	46.3669	371
+sarracin	0	Sarracín	959	42.25813	-3.68608	250
+sarrah	0	Şarrah	2669	32.2097	35.19147	345
+sarralb	1	Sarralbe	1018	48.99858	7.03074	367
+sarralbe	0	Sarralbe	1018	48.99858	7.03074	367
+sarras	0	Sarrās	1439	27.4893	57.5178	337
+	0	Sarras	1020	45.18679	4.80004	329
+sarrat	0	Sarrat	2548	18.1574	120.647	377
+sarratella	0	Sarratella	949	40.31284	0.0315	201
+sarratt	0	Sarratt	1038	51.68458	-0.494	328
+sarraz	2	La Sarraz	549	46.65863	6.51077	324
+sarrbur	1	Sarrebourg	1018	48.73558	7.0572	417
+sarre	2	La Sarre	470	48.80019	-79.19964	389
+	2	Ville Sur Sarre	1474	45.73339	7.25857	158
+sarre union	0	Sarre-Union	1018	48.93818	7.09373	355
+sarreaus	0	Sarreaus	962	42.08784	-7.60348	325
+sarrebourc	1	Sarrebourg	1018	48.73558	7.0572	417
+sarrebourg	0	Sarrebourg	1018	48.73558	7.0572	417
+	1	Saarburg	749	49.60641	6.54365	379
+sarrebruck	1	Saarbrücken	758	49.23262	7.00982	526
+sarreguemines	0	Sarreguemines	1018	49.10995	7.06747	439
+sarrei	1	Surrey	3650	48.2364	-101.13349	314
+sarreinsmeing	1	Sarreinsming	1018	49.09121	7.11053	312
+sarreinsming	0	Sarreinsming	1018	49.09121	7.11053	312
+sarrelouis	1	Saarlouis	758	49.31366	6.75154	458
+sarrequemines	1	Sarreguemines	1018	49.10995	7.06747	439
+sarretudvari	0	Sárrétudvari	1272	47.23333	21.2	348
+sarrevailingue	1	Saarwellingen	758	49.3543	6.80487	413
+sarrewerden	0	Sarrewerden	1018	48.92261	7.08412	304
+sarrgemin	1	Sarreguemines	1018	49.10995	7.06747	439
+sarri	1	Surry	3643	44.49591	-68.50169	315
+	1	Surrey	3650	48.2364	-101.13349	314
+	1	Surry	3619	37.13793	-76.83524	238
+sarria	0	Sarria	962	42.78148	-7.41431	413
+	0	Sarrià	964	41.40269	2.1162	409
+	1	Sarrià-Sant Gervasi	964	41.40104	2.1394	487
+	2	Callosa d'En Sarrià	949	38.65	-0.11667	100
+sarria de ter	0	Sarrià de Ter	964	42.01667	2.83333	360
+sarria sant gervasi	0	Sarrià-Sant Gervasi	964	41.40104	2.1394	487
+sarria sant zhervasi	1	Sarrià-Sant Gervasi	964	41.40104	2.1394	487
+sarrian	1	Sarrians	1026	44.08312	4.97111	377
+sarrians	0	Sarrians	1026	44.08312	4.97111	377
+sarriguren	0	Sarriguren	958	42.81292	-1.59815	417
+sarrija	1	Sarria	962	42.78148	-7.41431	413
+sarrion	0	Sarrión	956	40.14175	-0.81533	303
+sarrjan	1	Sarrians	1026	44.08312	4.97111	377
+sarroca	2	Sant Martí Sarroca	964	41.38576	1.61121	350
+sarroch	0	Sarroch	1457	39.06577	9.00937	361
+sarrola	0	Sarrola	1017	42.02828	8.84241	328
+sarrola carcopino	1	Sarrola	1017	42.02828	8.84241	328
+sarrosa	1	La Sarrosa	1223	15.23333	-87.83333	334
+sarry	0	Sarry	1018	48.91852	4.40621	333
+sars	0	Sars	2783	56.55017	57.13658	373
+	2	As Sars	3435	36.0764	9.02117	408
+sars poteries	0	Sars-Poteries	1016	50.16928	4.02676	317
+sarsabari	1	Sarishābāri	251	24.75127	89.83126	491
+sarsabek	1	Sarchapet	92	41.196	44.38432	308
+sarsale	1	Sersale	1456	39.01013	16.7296	365
+sarsel	1	Sarcelles	1024	48.99739	2.37821	476
+sarshoni	1	Saršoni	1252	45.38828	14.40957	322
+sarsina	0	Sarsina	1463	43.91981	12.14255	323
+sarskaja myza	1	Pushkin	2778	59.71417	30.39642	497
+sarskoe selo	1	Pushkin	2778	59.71417	30.39642	497
+sarsoni	0	Saršoni	1252	45.38828	14.40957	322
+sarstedt	0	Sarstedt	754	52.23495	9.85411	427
+sarszentmihaly	0	Sárszentmihály	1280	47.15321	18.33879	345
+sarszentmiklos	1	Sárbogárd	1280	46.88692	18.62041	413
+sart	1	Sartmahmut	3452	38.49736	28.04239	367
+sart bernard	0	Sart-Bernard	256	50.40206	4.9593	312

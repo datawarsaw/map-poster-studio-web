@@ -1,0 +1,1181 @@
+#9b12d0181f73
+amphoe huai khot	1	Huai Khot	3333	15.29095	99.61661	377
+amphoe huai krachao	1	Huai Krachao	3319	14.3275	99.66767	100
+amphoe huai ling tok	1	Pho Thong	3366	14.66634	100.40871	409
+amphoe huai luang	1	Khao Yoi	3323	13.24025	99.82428	427
+amphoe huai mek	1	Huai Mek	3345	16.58975	103.23547	409
+amphoe huai nua	1	Khu Khan	3348	14.71358	104.19836	100
+amphoe huai phueng	1	Huai Phueng	3345	16.65038	103.91005	100
+amphoe huai rat	1	Huai Rat	3351	14.96039	103.18911	100
+amphoe huai thalaeng	1	Huai Thalaeng	3347	14.99701	102.64746	100
+amphoe huai thap than	1	Huai Thap Than	3348	15.05333	104.02754	100
+amphoe huai yot	1	Huai Yot	3325	7.78937	99.63469	422
+amphoe huaihnoea	1	Khu Khan	3348	14.71358	104.19836	100
+amphoe huay kaew	1	Ban Mi	3344	15.04397	100.53617	100
+amphoe in buri	1	In Buri	3382	15.00731	100.32529	393
+amphoe jaiburi	1	Bueng Kan	3383	18.36303	103.65194	399
+amphoe jieng dao	1	Chiang Dao	3322	19.36542	98.96453	100
+amphoe jieng gam	1	Chiang Kham	3324	19.52331	100.3	415
+amphoe jieng kan	1	Chiang Khan	3350	17.89382	101.65997	100
+amphoe jieng khohng	1	Chiang Khong	3326	20.26125	100.40461	416
+amphoe jienggan	1	Chiang Khan	3350	17.89382	101.65997	100
+amphoe kabang	1	Ka Bang	3365	6.41536	101.05456	100
+amphoe kabin buri	1	Kabin Buri	3385	13.95133	101.71739	515
+amphoe kae dam	1	Kae Dam	3346	16.02397	103.38444	100
+amphoe kaeng hang maeo	1	Kaeng Hang Maeo	3381	13.00721	101.90423	100
+amphoe kaeng khlo	1	Kaeng Khro	3377	16.10864	102.25808	446
+amphoe kaeng khoi	1	Kaeng Khoi	3367	14.58617	100.99758	448
+amphoe kaeng khro	1	Kaeng Khro	3377	16.10864	102.25808	446
+amphoe kaeng krachan	1	Kaeng Krachan	3323	12.90742	99.64795	100
+amphoe kaeng sanam nang	1	Kaeng Sanam Nang	3347	15.74954	102.25484	100
+amphoe kalasin	1	Kalasin	3345	16.43281	103.50658	474
+amphoe kamalasai	1	Kamalasai	3345	16.33839	103.57564	437
+amphoe kamphaeng phet	1	Rattaphum	3356	7.13478	100.25647	100
+amphoe kamphaeng saen	1	Kamphaeng Saen	3343	13.99966	99.98981	100
+amphoe kampong chehe	1	Tak Bai	3361	6.25947	102.05461	424
+amphoe kanchanadit	1	Kanchanadit	3314	9.16611	99.47014	100
+amphoe kantang	1	Kantang	3325	7.40542	99.51561	415
+amphoe kantharalak	1	Kantharalak	3348	14.64056	104.64992	456
+amphoe kanthararom	1	Kanthararom	3348	15.10323	104.57343	100
+amphoe kantharawichai	1	Kantharawichai	3346	16.32719	103.29864	100
+amphoe kanu	1	Khlong Khlung	3315	16.21633	99.71906	100
+amphoe kao liao	1	Kao Liao	3340	15.85053	100.07914	370
+amphoe kap choeng	1	Kap Choeng	3379	14.47486	103.59439	100
+amphoe kapoe	1	Kapoe	3337	9.58522	98.59611	100
+amphoe kapong	1	Kapong	3334	8.69697	98.40914	100
+amphoe kasem sima	1	Muang Sam Sip	3355	15.51307	104.72565	100
+amphoe kaset sombun	1	Kaset Sombun	3377	16.28053	101.95422	423
+amphoe kaset wisai	1	Kaset Wisai	3354	15.65558	103.58361	427
+amphoe kau chang	1	Laem Ngop	3376	12.17129	102.39472	424
+amphoe kau lanta	1	Ko Lanta	3320	7.53362	99.08647	379
+amphoe khaen dong	1	Khaen Dong	3351	15.32476	103.13343	100
+amphoe kham cha i	1	Khamcha-i	3372	16.57764	104.41956	100
+amphoe kham khuan kaeo	1	Kham Khuean Kaeo	3363	15.65233	104.30861	100
+amphoe kham muang	1	Kham Muang	3345	16.92902	103.63518	100
+amphoe kham sakae saeng	1	Kham Sakae Saeng	3347	15.33221	102.17278	404
+amphoe kham ta kla	1	Kham Ta Kla	3359	17.85231	103.75657	100
+amphoe kham thale so	1	Kham Thale So	3347	14.96083	101.94789	100
+amphoe khamong	1	Tha Mai	3381	12.62188	102.0048	435
+amphoe khan ngoen	1	Lang Suan	3331	9.94561	99.07847	421
+amphoe khanngeun	1	Lang Suan	3331	9.94561	99.07847	421
+amphoe khanu	1	Khlong Khlung	3315	16.21633	99.71906	100
+amphoe khanuworalak buri	1	Khanu Woralaksaburi	3315	16.0617	99.86058	434
+amphoe khao chai son	1	Khao Chaison	3336	7.46125	100.13372	100
+amphoe khao chakan	1	Khao Chakan	3370	13.65278	102.08763	100
+amphoe khao chamao	1	Khao Chamao	3374	12.97586	101.68511	100
+amphoe khao din	1	Ban Pho	3387	13.59845	101.0809	100
+amphoe khao khao	1	Huai Yot	3325	7.78937	99.63469	422
+amphoe khao khitchakut	1	Khao Khitchakut	3381	12.80481	102.11514	100
+amphoe khao phang krai	1	Hua Sai	3316	8.04408	100.30586	405
+amphoe khao phanom	1	Khao Phanom	3320	8.26549	99.05124	100
+amphoe khao saming	1	Khao Saming	3376	12.35369	102.43425	459
+amphoe khao wong	1	Khao Wong	3345	16.70008	104.09019	418
+amphoe khao yai	1	Pak Phli	3390	14.16308	101.26886	100
+amphoe khao yoi	1	Khao Yoi	3323	13.24025	99.82428	427
+amphoe khau khaw	1	Huai Yot	3325	7.78937	99.63469	422
+amphoe khemmarat	1	Khemarat	3355	16.04252	105.21836	100
+amphoe khemrat	1	Khemarat	3355	16.04252	105.21836	100
+amphoe khian sa	1	Khian Sa	3314	8.84295	99.19856	100
+amphoe khiri mat	1	Khiri Mat	3332	16.83333	99.8	405
+amphoe khiri rat nikhom	1	Tha Khanon	3314	9.0302	98.95286	386
+amphoe khlong cha un	1	Phanom	3314	8.85475	98.81267	100
+amphoe khlong hat	1	Khlong Hat	3370	13.45132	102.29924	100
+amphoe khlong hoi khong	1	Khlong Hoi Khong	3356	6.89865	100.38885	100
+amphoe khlong khlung	1	Khlong Khlung	3315	16.21633	99.71906	100
+amphoe khlong khuean	1	Khlong Khuean	3387	13.79021	101.16385	357
+amphoe khlong krachaeng	1	Phetchaburi	3323	13.11189	99.94467	467
+amphoe khlong lan	1	Khlong Lan	3315	16.20331	99.31997	100
+amphoe khlong luang	1	Khlong Luang	3380	14.06467	100.64578	507
+amphoe khlong phon	1	Khlong Thom	3320	7.9375	99.14457	100
+amphoe khlong san	1	Khlong San	3357	13.73008	100.50874	486
+amphoe khlong tan	1	Wiang Sa	3314	8.63585	99.3666	408
+	1	Si Samrong	3332	17.164	99.86222	100
+amphoe khlong thom	1	Khlong Thom	3320	7.9375	99.14457	100
+amphoe khlong yai	1	Khlong Yai	3376	11.77653	102.88728	458
+amphoe khlung	1	Khlung	3381	12.45487	102.22207	412
+amphoe kho wang	1	Kho Wang	3363	15.36998	104.35231	100
+amphoe khok charoen	1	Khok Charoen	3344	15.37917	100.81735	100
+amphoe khok khwai	1	Ban Rai	3333	15.08417	99.52108	100
+amphoe khok pho	1	Khok Pho	3364	6.73064	101.09619	100
+amphoe khok pho chai	1	Khok Pho Chai	3353	16.08375	102.399	100
+amphoe khok pip	1	Si Mahosot	3385	13.8878	101.40501	428
+amphoe khok samrong	1	Khok Samrong	3344	15.06646	100.72192	100
+amphoe khok si suphan	1	Khok Si Suphan	3359	17.04507	104.2756	100
+amphoe khok sung	1	Khok Sung	3370	13.83851	102.62232	100
+amphoe khon buri	1	Khon Buri	3347	14.52541	102.24591	427
+amphoe khon san	1	Khon San	3377	16.61286	101.91944	100
+amphoe khon sawan	1	Khon Sawan	3377	15.93192	102.28103	100
+amphoe khong	1	Rasi Salai	3348	15.34466	104.15476	100
+	1	Khong	3347	15.44393	102.32862	100
+amphoe khong chai	1	Khong Chai	3345	16.26025	103.45828	100
+amphoe khong chiam	1	Khong Chiam	3355	15.31856	105.49506	100
+amphoe khu mueang	1	Khu Mueang	3351	15.2716	103.00167	100
+amphoe khuan don	1	Khuan Don	3335	6.78758	100.07778	100
+amphoe khuan kalong	1	Khuan Kalong	3335	6.84538	100.07148	100
+amphoe khuan khanun	1	Khuan Khanun	3336	7.7347	100.00931	100
+amphoe khuan niang	1	Khuan Niang	3356	7.19138	100.35355	100
+amphoe khuang nai	1	Khueang Nai	3355	15.38989	104.55083	100
+amphoe khukhan	1	Khu Khan	3348	14.71358	104.19836	100
+amphoe khulu	1	Trakan Phut Phon	3355	15.61183	105.02147	100
+amphoe khun han	1	Khun Han	3348	14.61739	104.42506	100
+amphoe khun tan	1	Khun Tan	3326	19.83353	100.25858	100
+amphoe khun yuam	1	Khun Yuam	3321	18.82958	97.93347	100
+amphoe khwao sinarin	1	Khwao Sinarin	3379	15.00244	103.59154	100
+amphoe king tha chang	1	Tha Chang	3314	9.26418	99.19218	100
+amphoe klaeng	1	Klaeng	3374	12.78	101.64912	475
+amphoe klai	1	Tha Sala	3316	8.66733	99.93078	100
+amphoe klang mueang	1	Phatthalung	3336	7.61786	100.07792	464
+amphoe ko chan	1	Ko Chan	3384	13.41595	101.33489	100
+amphoe ko chang	1	Laem Ngop	3376	12.17129	102.39472	424
+	1	Ko Chang	3376	12.10448	102.35249	100	12.10° N 102.35° E
+amphoe ko kha	1	Ko Kha	3328	18.19225	99.39433	100
+amphoe ko kho khao	1	Khura Buri	3334	9.19397	98.41514	100
+amphoe ko kut	1	Ko Kut	3376	11.6579	102.54162	100
+amphoe ko lanta	1	Ko Lanta	3320	7.53362	99.08647	379
+amphoe ko pha ngan	1	Ko Pha Ngan	3314	9.71945	99.99511	100	9.72° N 100.00° E
+amphoe ko samui	1	Ko Samui	3314	9.53567	99.93567	470
+amphoe ko si chang	1	Ko Si Chang	3384	13.16389	100.80547	370
+amphoe ko yao	1	Ko Yao	3334	8.11013	98.59231	100
+amphoe koh sa mui	1	Ko Samui	3314	9.53567	99.93567	470
+amphoe kohjang	1	Laem Ngop	3376	12.17129	102.39472	424
+amphoe kohlanta	1	Ko Lanta	3320	7.53362	99.08647	379
+amphoe koksamui	1	Ko Samui	3314	9.53567	99.93567	470
+amphoe kong krai lat	1	Kong Krailat	3332	16.95197	99.97769	100
+amphoe kong ra	1	Kong Ra	3336	7.40272	99.94972	100
+amphoe kosamphi nakhon	1	Kosamphi Nakhon	3315	16.63131	99.34975	100
+amphoe kosum phisai	1	Kosum Phisai	3346	16.24858	103.06739	403
+amphoe kotabaru	1	Raman	3365	6.47862	101.42414	100
+amphoe kra buri	1	Kra Buri	3337	10.40429	98.77266	100
+amphoe kranuan	1	Kranuan	3353	16.70672	103.07878	413
+amphoe krasae sin	1	Krasae Sin	3356	7.61548	100.32842	100
+amphoe krasang	1	Krasang	3351	14.92375	103.30369	100
+amphoe krok phra	1	Krok Phra	3340	15.55589	100.07153	100
+amphoe krong pinang	1	Krong Pi Nang	3365	6.4112	101.27394	100
+amphoe krung kao	1	Phra Nakhon Si Ayutthaya	3373	14.35167	100.57739	471
+amphoe ku kaeo	1	Ku Kaeo	3352	17.17214	103.15303	100
+amphoe kuchinarai	1	Kuchinarai	3345	16.541	104.05004	431
+amphoe kui buri	1	Kui Buri	3318	12.08283	99.85431	428
+amphoe kukhan	1	Khu Khan	3348	14.71358	104.19836	100
+amphoe kumbhawapi	1	Ban Phan Don	3352	17.14272	102.97261	447
+amphoe kumphawapi	1	Ban Phan Don	3352	17.14272	102.97261	447
+	1	Kumphawapi	3352	17.10875	103.01487	100
+amphoe kusuman	1	Kusuman	3359	17.33259	104.33147	100
+amphoe kut bak	1	Kut Bak	3359	17.08882	103.81875	100
+amphoe kut chap	1	Kut Chap	3352	17.4257	102.56692	439
+amphoe kut chum	1	Kut Chum	3363	16.03289	104.33936	100
+amphoe kut kao	1	Mancha Khiri	3353	16.13048	102.53712	100
+amphoe kut khao	1	Mancha Khiri	3353	16.13048	102.53712	100
+amphoe kut khaopun	1	Kut Khaopun	3355	15.79267	104.99814	100
+amphoe kut rang	1	Kut Rang	3346	16.09398	103.00998	100
+amphoe la ngu	1	La-ngu	3335	6.88492	99.78836	100
+amphoe la un	1	La-Un	3337	10.11646	98.75	100
+amphoe lae	1	Thung Chang	3369	19.38786	100.87619	100
+amphoe laem ngop	1	Laem Ngop	3376	12.17129	102.39472	424
+amphoe laem sing	1	Laem Sing	3381	12.48164	102.07375	421
+amphoe lahan sai	1	Lahan Sai	3351	14.41142	102.85936	100
+amphoe lam luk ka	1	Lam Luk Ka	3380	13.93129	100.74928	100
+amphoe lam phraya	1	Bang Phae	3327	13.69157	99.92982	447
+amphoe lam plai mat	1	Lam Plai Mat	3351	15.0252	102.83894	100
+amphoe lam sonthi	1	Lam Sonthi	3344	15.3019	101.36434	100
+amphoe lam thamen chai	1	Lam Thamen Chai	3347	15.3535	102.91803	100
+amphoe lam thap	1	Lam Thap	3320	8.07228	99.29225	100
+amphoe lam thuan	1	Samut Songkhram	3342	13.41456	100.00264	454
+amphoe lamae	1	Lamae	3331	9.76789	99.09256	100
+amphoe lamduan	1	Lamduan	3379	14.72205	103.66934	100
+amphoe lampam	1	Phatthalung	3336	7.61786	100.07792	464
+amphoe lan krabue	1	Lan Krabue	3315	16.60003	99.84889	388
+amphoe lan saka	1	Lan Saka	3316	8.37097	99.80564	100
+amphoe lang suan	1	Lang Suan	3331	9.94561	99.07847	421
+amphoe lao khwan	1	Lao Khwan	3319	14.59522	99.77431	100
+amphoe lao suea kok	1	Lao Suea Kok	3355	15.4183	104.92363	100
+amphoe lap lae	1	Lap Lae	3375	17.65211	100.03892	100
+amphoe lat bua khao	1	Tha Maka	3319	13.92081	99.76553	100	13.92° N 99.77° E
+amphoe lat bua luang	1	Lat Bua Luang	3373	14.16512	100.30774	100
+amphoe lat hlumkeo	1	Lat Lum Kaeo	3380	14.03728	100.40486	100
+amphoe lat kabang	1	Lat Krabang	3357	13.72197	100.78473	521
+amphoe lat krabang	1	Lat Krabang	3357	13.72197	100.78473	521
+amphoe lat lum kaeo	1	Lat Lum Kaeo	3380	14.03728	100.40486	100
+amphoe lat yao	1	Lat Yao	3340	15.751	99.78925	424
+amphoe laung	1	Long	3339	18.07422	99.83073	407
+amphoe li	1	Li	3338	17.80269	98.95097	100
+amphoe loeng nok tha	1	Loeng Nok Tha	3363	16.2075	104.55528	100
+amphoe lom kao	1	Lom Kao	3368	16.88614	101.22894	100
+amphoe lom sak	1	Lom Sak	3368	16.77983	101.24225	424
+amphoe long	1	Long	3339	18.07422	99.83073	407
+amphoe lue amnat	1	Lue Amnat	3386	15.69476	104.64846	100
+amphoe lumphuk	1	Kham Khuean Kaeo	3363	15.65233	104.30861	100
+amphoe lup	1	Kalasin	3345	16.43281	103.50658	474
+amphoe ma yo	1	Mayo	3364	6.71864	101.40983	100
+amphoe mae chaem	1	Mae Chaem	3322	18.49926	98.36494	100
+amphoe mae chai	1	Mae Chai	3324	19.34597	99.814	371
+amphoe mae chan	1	Mae Chan	3326	20.14675	99.85256	458
+amphoe mae klong	1	Umphang	3330	16.01622	98.8627	100
+amphoe mae lan	1	Mae Lan	3364	6.66114	101.23958	100
+amphoe mae nam om	1	Pak Tho	3327	13.37263	99.83938	100
+amphoe mae on	1	Mae On	3322	18.77681	99.24861	100
+amphoe mae phrik	1	Mae Phrik	3328	17.44688	99.1142	100
+amphoe mae ramat	1	Mae Ramat	3330	16.98403	98.51665	424
+amphoe mae sai	1	Mae Sai	3326	20.43353	99.87617	444
+amphoe mae saut	1	Mae Sot	3330	16.71667	98.56667	465
+amphoe mae sot	1	Mae Sot	3330	16.71667	98.56667	465
+amphoe mae suai	1	Mae Suai	3326	19.65633	99.54367	100
+amphoe mae tha	1	Mae Tha	3338	18.46456	99.14026	400
+	1	Mae Tha	3328	18.13411	99.51389	100
+amphoe maha chana chai	1	Maha Chana Chai	3363	15.52935	104.23847	100
+amphoe maharat	1	Maha Rat	3373	14.53367	100.52672	100
+amphoe mai kaen	1	Mai Kaen	3364	6.60975	101.66686	100
+amphoe makham	1	Makham	3381	12.673	102.19617	100
+amphoe makok tai	1	Khuan Khanun	3336	7.7347	100.00931	100
+amphoe makrut	1	Khok Pho	3364	6.73064	101.09619	100
+amphoe manang	1	Manang	3335	6.99933	99.92161	100
+amphoe mancha khiri	1	Mancha Khiri	3353	16.13048	102.53712	100
+amphoe manorom	1	Manorom	3341	15.30997	100.08283	100
+amphoe mesoht	1	Mae Sot	3330	16.71667	98.56667	465
+amphoe min buri	1	Min Buri	3357	13.81339	100.73155	100
+amphoe moeang bha yao	1	Phayao	3324	19.19203	99.87883	432
+amphoe moeang bhang	1	Fang	3322	19.91689	99.2145	388
+amphoe moeang dheung	1	Thoeng	3326	19.68508	100.19456	100
+amphoe moeang jaiya	1	Chaiya	3314	9.38625	99.19861	409
+amphoe moeang lohng	1	Long	3339	18.07422	99.83073	407
+amphoe moeang nagorn dhai	1	Nakhon Thai	3371	17.10056	100.83739	409
+amphoe moeang ngao	1	Ngao	3328	18.75678	99.97814	100
+amphoe moeang thalang	1	Thalang	3317	8.03169	98.33408	100
+amphoe moeang theun	1	Thoen	3328	17.61289	99.21612	427
+amphoe moeangfhang	1	Fang	3322	19.91689	99.2145	388
+amphoe moeangthenn	1	Thoen	3328	17.61289	99.21612	427
+amphoe moei wadi	1	Moeiwadi	3354	16.38944	104.1572	375
+amphoe muang ang thong	1	Ang Thong	3366	14.58839	100.45283	414
+amphoe muang buriram	1	Buri Ram	3351	14.99433	103.10392	445
+amphoe muang chachoengsao	1	Chachoengsao	3387	13.6882	101.07156	470
+amphoe muang chainat	1	Chai Nat	3341	15.18636	100.12353	419
+amphoe muang chaiyaphum	1	Chaiyaphum	3377	15.81047	102.02881	477
+amphoe muang chanthaburi	1	Chanthaburi	3381	12.60961	102.10447	500
+amphoe muang chiang	1	Chiang Khan	3350	17.89382	101.65997	100
+amphoe muang chiang khan	1	Chiang Khan	3350	17.89382	101.65997	100
+amphoe muang chiang mai	1	Chiang Mai	3322	18.79038	98.98468	510
+amphoe muang chiang rai	1	Chiang Rai	3326	19.90858	99.8325	490
+amphoe muang chon buri	1	Chon Buri	3384	13.3622	100.98345	534
+amphoe muang chumphon	1	Chumphon	3331	10.4957	99.17971	475
+amphoe muang fang	1	Fang	3322	19.91689	99.2145	388
+amphoe muang gao	1	Ngao	3328	18.75678	99.97814	100
+amphoe muang in buri	1	In Buri	3382	15.00731	100.32529	393
+amphoe muang kalasin	1	Kalasin	3345	16.43281	103.50658	474
+amphoe muang kamphaeng phet	1	Kamphaeng Phet	3315	16.48344	99.52153	477
+amphoe muang khon kaen	1	Khon Kaen	3353	16.44671	102.833	506
+amphoe muang khong	1	Rasi Salai	3348	15.34466	104.15476	100
+amphoe muang krabi	1	Krabi	3320	8.07257	98.91052	449
+amphoe muang lampang	1	Lampang	3328	18.29232	99.49277	519
+amphoe muang lamphun	1	Lamphun	3338	18.58054	99.00745	464
+amphoe muang loei	1	Loei	3350	17.49052	101.72749	455
+amphoe muang long	1	Long	3339	18.07422	99.83073	407
+amphoe muang lop buri	1	Lop Buri	3344	14.79808	100.65397	476
+amphoe muang mae hong son	1	Mae Hong Son	3321	19.30029	97.96852	396
+amphoe muang maha sarakham	1	Maha Sarakham	3346	16.18483	103.30067	471
+amphoe muang nakawn tai	1	Nakhon Thai	3371	17.10056	100.83739	409
+amphoe muang nakhon nayok	1	Nakhon Nayok	3390	14.20463	101.21295	433
+amphoe muang nakhon pathom	1	Nakhon Pathom	3343	13.8196	100.04427	507
+amphoe muang nakhon phanom	1	Nakhon Phanom	3378	17.41081	104.77856	454
+amphoe muang nakhon ratchasima	1	Nakhon Ratchasima	3347	14.97066	102.10196	510
+amphoe muang nakhon sawan	1	Nakhon Sawan	3340	15.70472	100.13717	492
+amphoe muang nakhon si thammarat	1	Nakhon Si Thammarat	3316	8.43333	99.96667	501
+amphoe muang nakhon thai	1	Nakhon Thai	3371	17.10056	100.83739	409
+amphoe muang nakorn thai	1	Nakhon Thai	3371	17.10056	100.83739	409
+amphoe muang nam	1	Nan	3369	18.78378	100.77899	439
+amphoe muang ngao	1	Ngao	3328	18.75678	99.97814	100
+amphoe muang nong khai	1	Nong Khai	3358	17.87847	102.742	480
+amphoe muang pathum thani	1	Pathum Thani	3380	14.01346	100.53049	439
+amphoe muang phannanikhom	1	Phanna Nikhom	3359	17.35245	103.85032	100
+amphoe muang phatthalung	1	Phatthalung	3336	7.61786	100.07792	464
+amphoe muang phayao	1	Phayao	3324	19.19203	99.87883	432
+amphoe muang phet buri	1	Phetchaburi	3323	13.11189	99.94467	467
+amphoe muang phetchabun	1	Phetchabun	3368	16.41904	101.16056	470
+amphoe muang phichit	1	Phichit	3349	16.44184	100.34879	455
+amphoe muang phimai	1	Phimai	3347	15.22324	102.49473	412
+amphoe muang phitsanulok	1	Phitsanulok	3371	16.82481	100.25858	480
+amphoe muang phrae	1	Phrae	3339	18.14589	100.14103	459
+amphoe muang phuket	1	Phuket	3317	7.89059	98.3981	490
+amphoe muang pra yao	1	Phayao	3324	19.19203	99.87883	432
+amphoe muang prachin buri	1	Prachin Buri	3385	14.04992	101.36864	451
+amphoe muang ranong	1	Ranong	3337	9.96583	98.63476	439
+amphoe muang rat buri	1	Ratchaburi	3327	13.53671	99.81712	497
+amphoe muang sakhon nakhon	1	Sakon Nakhon	3359	17.16116	104.14725	488
+amphoe muang sam sip	1	Muang Sam Sip	3355	15.51307	104.72565	100
+amphoe muang sing buri	1	Sing Buri	3382	14.88786	100.40464	430
+amphoe muang sisaket	1	Si Sa Ket	3348	15.11481	104.32938	465
+amphoe muang songkhla	1	Songkhla	3356	7.19882	100.5951	479
+amphoe muang suang	1	Mueang Suang	3354	15.82192	103.72884	100
+amphoe muang sukhothai	1	Sukhothai	3332	17.00778	99.823	457
+amphoe muang suphan buri	1	Suphan Buri	3329	14.47418	100.12218	473
+amphoe muang surat thani	1	Surat Thani	3314	9.14011	99.33311	512
+amphoe muang thalang	1	Thalang	3317	8.03169	98.33408	100
+amphoe muang thoen	1	Thoen	3328	17.61289	99.21612	427
+amphoe muang trang	1	Trang	3325	7.55633	99.61141	482
+amphoe muang wapi pathum	1	Wapi Pathum	3346	15.84523	103.37678	401
+amphoe muang wapipthum	1	Wapi Pathum	3346	15.84523	103.37678	401
+amphoe muang yasothon	1	Yasothon	3363	15.79408	104.1451	434
+amphoe mueang buriram	1	Buri Ram	3351	14.99433	103.10392	445
+amphoe mueang chan	1	Mueang Chan	3348	15.15951	104.03615	100
+amphoe mueang kamphaeng phet	1	Kamphaeng Phet	3315	16.48344	99.52153	477
+amphoe mueang krabi	1	Krabi	3320	8.07257	98.91052	449
+amphoe mueang lampang	1	Lampang	3328	18.29232	99.49277	519
+amphoe mueang lamphun	1	Lamphun	3338	18.58054	99.00745	464
+amphoe mueang mukdahan	1	Mukdahan	3372	16.54531	104.72351	461
+amphoe mueang nam	1	Nan	3369	18.78378	100.77899	439
+amphoe mueang phangnga	1	Phang Nga	3334	8.45091	98.52985	399
+amphoe mueang phitsanulok	1	Phitsanulok	3371	16.82481	100.25858	480
+amphoe mueang phrae	1	Phrae	3339	18.14589	100.14103	459
+amphoe mueang phum	1	Bang Mun Nak	3349	16.02781	100.37917	419
+amphoe mueang sa kaeo	1	Sa Kaeo	3370	13.81411	102.07222	445
+amphoe mueang suang	1	Mueang Suang	3354	15.82192	103.72884	100
+amphoe mueang sukhothai	1	Sukhothai	3332	17.00778	99.823	457
+amphoe mueang tak	1	Tak	3330	16.86968	99.12898	438
+amphoe mueang takua pa	1	Khura Buri	3334	9.19397	98.41514	100
+amphoe mueang uttaradit	1	Uttaradit	3375	17.62557	100.09421	477
+amphoe mueang yala	1	Yala	3365	6.53995	101.28128	497
+amphoe mueang yang	1	Mueang Yang	3347	15.4206	102.89282	100
+amphoe mukdahan	1	Mukdahan	3372	16.54531	104.72351	461
+amphoe na bon	1	Na Bon	3316	8.26167	99.59472	100
+amphoe na chaluai	1	Na Chaluai	3355	14.52046	105.24478	100
+amphoe na chueak	1	Na Chueak	3346	15.79339	103.03184	100
+amphoe na di	1	Na Di	3385	14.11565	101.78211	476
+amphoe na dun	1	Na Dun	3346	15.71668	103.22781	100
+amphoe na haeo	1	Na Haeo	3350	17.48536	101.06808	100
+amphoe na kae	1	Na Kae	3378	16.94645	104.50081	100
+amphoe na khu	1	Na Khu	3345	16.76384	104.02626	100
+amphoe na mom	1	Na Mom	3356	6.95856	100.55683	388
+amphoe na mon	1	Na Mon	3345	16.57653	103.78711	100
+amphoe na muen	1	Na Muen	3369	18.18931	100.66047	100
+amphoe na noi	1	Na Noi	3369	18.32639	100.71417	100
+amphoe na pho	1	Na Pho	3351	15.64113	102.95462	100
+amphoe na tan	1	Na Tan	3355	15.89749	105.29318	100
+amphoe na thawi	1	Na Thawi	3356	6.74192	100.69139	100
+amphoe na thom	1	Na Thom	3378	17.78491	104.09082	100
+amphoe na wa	1	Na Wa	3378	17.4897	104.10056	411
+amphoe na wang	1	Na Wang	3362	17.32444	102.07829	100
+amphoe na yai am	1	Na Yai Am	3381	12.78165	101.82239	100
+amphoe na yang	1	Cha-am	3323	12.8	99.96667	469
+amphoe na yia	1	Na Yia	3355	15.06367	105.05994	100
+amphoe na yong	1	Na Yong	3325	7.56167	99.69483	100
+amphoe na yung	1	Na Yung	3352	17.89747	102.14981	100
+amphoe nakel	1	Na Kae	3378	16.94645	104.50081	100
+amphoe nakhon chai	1	Nakhon Chai Si	3343	13.80126	100.18451	100
+amphoe nakhon chai si	1	Nakhon Chai Si	3343	13.80126	100.18451	100
+amphoe nakhon klang	1	Nakhon Luang	3373	14.46335	100.60876	418
+amphoe nakhon luang	1	Nakhon Luang	3373	14.46335	100.60876	418
+amphoe nakhon luang nai	1	Bang Pahan	3373	14.46297	100.54464	100
+amphoe nakhon nayok	1	Nakhon Nayok	3390	14.20463	101.21295	433
+amphoe nakhon noi	1	Tha Ruea	3373	14.56739	100.72598	428
+amphoe nakhon thai	1	Nakhon Thai	3371	17.10056	100.83739	409
+amphoe naklua	1	Bang Lamung	3384	13.04704	100.92891	460
+amphoe nam khun	1	Nam Khun	3355	14.58386	104.92481	100
+amphoe nam kliang	1	Nam Kliang	3348	14.92731	104.51303	100
+amphoe nam nao	1	Nam Nao	3368	16.76753	101.66917	100
+amphoe nam om	1	Kantharalak	3348	14.64056	104.64992	456
+amphoe nam pat	1	Nam Pat	3375	17.72806	100.68433	100
+amphoe nam phong	1	Nam Phong	3353	16.70228	102.85569	100
+amphoe nam som	1	Nam Som	3352	17.77036	102.18947	429
+amphoe nam sum	1	Uthai Thani	3333	15.37939	100.0245	435
+amphoe nang buat	1	Sam Chuk	3329	14.75763	100.08992	100
+amphoe nang rong	1	Nang Rong	3351	14.6377	102.79138	434
+amphoe ngao	1	Ngao	3328	18.75678	99.97814	100
+amphoe nikhom kham soi	1	Nikhom Kham Soi	3372	16.37167	104.55147	100
+amphoe nikhom nam un	1	Nikhom Nam Un	3359	17.18314	103.71842	100
+amphoe nikhom phattana	1	Nikhom Phattana	3374	12.82743	101.2028	100
+amphoe noen kham	1	Noen Kham	3341	14.95044	99.93883	100
+amphoe noen maprang	1	Noen Maprang	3371	16.56667	100.63333	100
+amphoe noen sa nga	1	Noen Sa-nga	3377	15.56428	102.00128	100
+amphoe non daeng	1	Non Daeng	3347	15.41061	102.54025	100
+amphoe non din daeng	1	Non Din Daeng	3351	14.31353	102.74814	100
+amphoe non khun	1	Non Kho	3348	14.91666	104.72522	100
+amphoe non lao	1	Non Thai	3347	15.1958	102.07145	408
+amphoe non narai	1	Non Narai	3379	15.23764	103.91333	100
+amphoe non sa at	1	Non Sa-at	3352	16.97914	102.89369	100
+amphoe non sang	1	Non Sang	3362	16.8687	102.56642	407
+amphoe non sila	1	Non Sila	3353	15.97439	102.66983	100
+amphoe non sung	1	Non Sung	3347	15.18014	102.25695	427
+amphoe non suwan	1	Non Suwan	3351	14.58044	102.59689	100
+amphoe non thai	1	Non Thai	3347	15.1958	102.07145	408
+amphoe non wat	1	Non Sung	3347	15.18014	102.25695	427
+amphoe nong bua	1	Nong Bua	3340	15.86458	100.58581	415
+amphoe nong bua daeng	1	Nong Bua Daeng	3377	16.07978	101.80225	100
+amphoe nong bua lamphu	1	Nong Bua Lamphu	3362	17.20406	102.44068	454
+amphoe nong bua rawe	1	Nong Bua Rawe	3377	15.75314	101.76396	100
+amphoe nong buek	1	Nakhon Phanom	3378	17.41081	104.77856	454
+amphoe nong chang	1	Nong Chang	3333	15.39147	99.84147	100
+amphoe nong chik	1	Nong Chik	3364	6.84356	101.17803	406
+amphoe nong chok	1	Nong Chok	3357	13.85585	100.86216	520
+	1	Cha-am	3323	12.8	99.96667	469
+amphoe nong don	1	Nong Don	3367	14.68449	100.70944	100
+amphoe nong han	1	Nong Han	3352	17.36083	103.10533	100
+amphoe nong hi	1	Nong Hi	3354	15.61117	103.99484	100
+amphoe nong hin	1	Nong Hin	3350	17.12356	101.85789	100
+amphoe nong hong	1	Nong Hong	3351	14.84782	102.68401	100
+amphoe nong kha yang	1	Nong Kha Yang	3333	15.364	99.92939	100
+amphoe nong khae	1	Nong Khae	3367	14.34046	100.86693	461
+amphoe nong ki	1	Nong Ki	3351	14.68679	102.538	413
+amphoe nong mamong	1	Nong Mamong	3341	15.27598	99.86798	100
+amphoe nong muang	1	Nong Muang	3344	15.24574	100.65189	100
+amphoe nong muang khai	1	Nong Muang Khai	3339	18.26464	100.18967	100
+amphoe nong na kham	1	Nong Na Kham	3353	16.8043	102.33647	100
+amphoe nong phai	1	Nong Phai	3368	15.99025	101.06183	444
+amphoe nong pho	1	Pak Phli	3390	14.16308	101.26886	100
+amphoe nong phok	1	Nong Phok	3354	16.31006	104.20247	100
+amphoe nong prue	1	Nong Prue	3319	14.60784	99.45783	490
+amphoe nong ruea	1	Nong Ruea	3353	16.49333	102.43339	100
+amphoe nong saeng	1	Nong Saeng	3352	17.16739	102.78081	100
+	1	Nong Saeng	3367	14.49116	100.78492	100
+amphoe nong sua	1	Nong Suea	3380	14.13478	100.82503	100
+amphoe nong sun	1	Na Kae	3378	16.94645	104.50081	100
+amphoe nong sung	1	Nong Sung	3372	16.48299	104.34712	100
+amphoe nong wua so	1	Nong Wua So	3352	17.16261	102.57272	388
+amphoe nong ya plong	1	Nong Ya Plong	3323	13.16288	99.69723	100
+amphoe nong ya sai	1	Nong Yasai	3329	14.77988	99.91073	100
+amphoe nong yai	1	Nong Yai	3384	13.15415	101.37206	100
+amphoe nopphitam	1	Nopphitam	3316	8.72206	99.74878	100
+amphoe nuea	1	Phanom Thuan	3319	14.13031	99.69858	410
+amphoe nuea khlong	1	Nuea Khlong	3320	8.07143	98.99933	409
+amphoe omkoi	1	Om Koi	3322	17.80122	98.35933	329
+amphoe ongkharak	1	Ongkharak	3390	14.11985	101.00148	413
+amphoe pa bon	1	Pa Bon	3336	7.26942	100.17036	100
+amphoe pa mok	1	Pa Mok	3366	14.48989	100.44847	100
+amphoe pa phayom	1	Pa Phayom	3336	7.84031	99.91773	100
+amphoe pa sang	1	Pa Sang	3338	18.52617	98.93936	419
+amphoe pa tio	1	Pa Tio	3363	15.83281	104.38673	100
+amphoe pa tiu	1	Pa Tio	3363	15.83281	104.38673	100
+amphoe pachin udon	1	Khueang Nai	3355	15.38989	104.55083	100
+amphoe padhio	1	Pathio	3331	10.70908	99.3182	100
+amphoe pai	1	Pai	3322	19.36168	98.43973	336
+amphoe pak chom	1	Pak Chom	3350	18.02061	101.89828	100
+amphoe pak chong	1	Pak Chong	3347	14.70802	101.41614	469
+amphoe pak khat	1	Pak Khat	3383	18.30556	103.30441	100
+amphoe pak kret	1	Pak Kret	3389	13.91179	100.49774	528
+amphoe pak nam	1	Krabi	3320	8.07257	98.91052	449
+	1	Khura Buri	3334	9.19397	98.41514	100
+amphoe pak phanang	1	Pak Phanang	3316	8.35109	100.20195	440
+amphoe pak phayun	1	Pak Phayun	3336	7.34219	100.31747	100
+amphoe pak phli	1	Pak Phli	3390	14.16308	101.26886	100
+amphoe pak phra	1	Khuan Khanun	3336	7.7347	100.00931	100
+amphoe pak tho	1	Pak Tho	3327	13.37263	99.83938	100
+amphoe pak thong chai	1	Pak Thong Chai	3347	14.7226	102.02512	100
+amphoe pakdhongjai	1	Pak Thong Chai	3347	14.7226	102.02512	100
+amphoe pakham	1	Pakham	3351	14.43817	102.72558	100
+amphoe palian	1	Palian	3325	7.17237	99.68624	100
+amphoe panare	1	Panare	3364	6.86192	101.49103	100
+amphoe pang sila thong	1	Pang Sila Thong	3315	16.09631	99.48906	100
+amphoe pathio	1	Pathio	3331	10.70908	99.3182	100
+amphoe pathiu	1	Pathio	3331	10.70908	99.3182	100
+amphoe pathum rat	1	Pathum Rat	3354	15.6345	103.34325	100
+amphoe pathum thani	1	Pathum Thani	3380	14.01346	100.53049	439
+amphoe patilieu	1	Pathio	3331	10.70908	99.3182	100
+amphoe peiyua kiri	1	Phayuha Khiri	3340	15.45525	100.13533	409
+amphoe pha khao	1	Pha Khao	3350	17.06507	102.02965	100
+amphoe phachi	1	Phachi	3373	14.44968	100.72881	100
+amphoe phachim sisaket	1	Uthumphon Phisai	3348	15.11161	104.14011	100
+amphoe phai cham sin	1	Wiset Chaichan	3366	14.59524	100.33808	428
+amphoe phaisali	1	Phai Sali	3340	15.60003	100.64937	412
+amphoe phak hai	1	Phak Hai	3373	14.45682	100.36998	429
+amphoe phak phanom	1	Phanom	3314	8.85475	98.81267	100
+amphoe phakdi chumphon	1	Phakdi Chumphon	3377	15.90517	101.42228	100
+amphoe phan chana	1	Dan Khun Thot	3347	15.2085	101.77138	419
+amphoe phan thong	1	Phan Thong	3384	13.46997	101.0931	427
+amphoe phana	1	Phana	3386	15.68231	104.84603	100
+amphoe phana nikhon	1	Trakan Phut Phon	3355	15.61183	105.02147	100
+amphoe phanang tung	1	Khuan Khanun	3336	7.7347	100.00931	100
+amphoe phanat nikhom	1	Phanat Nikhom	3384	13.44655	101.18454	434
+amphoe phang khon	1	Phang Khon	3359	17.39051	103.71692	100
+amphoe phannanikhom	1	Phanna Nikhom	3359	17.35245	103.85032	100
+amphoe phannikhom	1	Phanna Nikhom	3359	17.35245	103.85032	100
+amphoe phanom	1	Phanom	3314	8.85475	98.81267	100
+amphoe phanom dong rak	1	Phanom Dong Rak	3379	14.44575	103.30508	100
+amphoe phanom phrai	1	Phanom Phrai	3354	15.67783	104.11025	100
+amphoe phanom sarakham	1	Phanom Sarakham	3387	13.74872	101.34888	421
+amphoe phanom thuan	1	Phanom Thuan	3319	14.13031	99.69858	410
+amphoe phasi charoen	1	Phasi Charoen	3357	13.71466	100.43691	509
+amphoe phato	1	Phato	3331	9.79089	98.77658	100
+amphoe phatthana nikhom	1	Phatthana Nikhom	3344	14.856	100.98893	100
+amphoe phayakkhaphum phisai	1	Phayakkhaphum Phisai	3346	15.51631	103.19367	401
+amphoe phayao	1	Phayao	3324	19.19203	99.87883	432
+amphoe phayu	1	Phayu	3348	14.90851	104.39101	100
+amphoe phayuhakhiri	1	Phayuha Khiri	3340	15.45525	100.13533	409
+amphoe phen	1	Phen	3352	17.69614	102.90689	100
+amphoe phibun mangsahan	1	Phibun Mangsahan	3355	15.24467	105.22908	430
+amphoe phibun rak	1	Phibun Rak	3352	17.55312	103.05794	100
+amphoe phichai	1	Phichai	3375	17.28764	100.0867	100
+amphoe phimai	1	Phimai	3347	15.22324	102.49473	412
+amphoe phimun mangahan	1	Phibun Mangsahan	3355	15.24467	105.22908	430
+amphoe phimun mangsahan	1	Phibun Mangsahan	3355	15.24467	105.22908	430
+amphoe phipun	1	Phipun	3316	8.56036	99.60703	100
+amphoe phlapphla chai	1	Phlapphla Chai	3351	14.73011	103.16728	100
+amphoe phlio	1	Laem Sing	3381	12.48164	102.07375	421
+amphoe phloi waen	1	Tha Mai	3381	12.62188	102.0048	435
+amphoe pho sai	1	Pho Sai	3355	15.82586	105.26064	100
+amphoe pho si suwan	1	Pho Si Suwan	3348	15.22929	104.0767	100
+amphoe pho tak	1	Pho Tak	3358	17.87486	102.40406	100
+amphoe pho thale	1	Pho Thale	3349	16.09269	100.26089	100
+amphoe pho thong	1	Pho Thong	3366	14.66634	100.40871	409
+amphoe pho wi	1	Tha Wung	3344	14.81196	100.50309	100
+amphoe phon	1	Phon	3353	15.816	102.59981	416
+amphoe phon charoen	1	Phon Charoen	3383	18.03143	103.70996	100
+amphoe phon na kaeo	1	Phon Na Kaeo	3359	17.22122	104.28995	100
+amphoe phon phisai	1	Phon Phisai	3358	18.02106	103.07664	100
+amphoe phon sai	1	Phon Sai	3354	15.48797	103.99642	100
+amphoe phon thong	1	Waeng	3354	16.30006	103.97786	412
+	1	Thawat Buri	3354	16.0385	103.74647	100
+amphoe phop phra	1	Phop Phra	3330	16.38461	98.69028	100
+amphoe photharam	1	Photharam	3327	13.69234	99.84969	456
+amphoe phra khanong	1	Phra Khanong	3357	13.70185	100.60157	496
+amphoe phra nakhon	1	Bangkok	3357	13.75398	100.50144	701
+amphoe phra nakhon si ayutthaya	1	Phra Nakhon Si Ayutthaya	3373	14.35167	100.57739	471
+amphoe phra padaeng	1	Phra Pradaeng	3360	13.65855	100.53362	529
+amphoe phra phrom	1	Phra Phrom	3316	8.33911	99.90092	100
+amphoe phra phutthabat	1	Phra Phutthabat	3367	14.72609	100.79584	476
+amphoe phra pradaeng	1	Phra Pradaeng	3360	13.65855	100.53362	529
+amphoe phra ratchawang	1	Bang Pa-in	3373	14.22783	100.57589	431
+amphoe phra saeng	1	Phrasaeng	3314	8.56781	99.24756	100
+amphoe phra samut chedi	1	Phra Samut Chedi	3360	13.60222	100.5721	100
+amphoe phra thaen	1	Tha Maka	3319	13.92081	99.76553	100	13.92° N 99.77° E
+amphoe phra thong kham	1	Phra Thong Kham	3347	15.306	101.983	100
+amphoe phra yuen	1	Phra Yuen	3353	16.3293	102.65182	100
+amphoe phrai bueng	1	Phrai Bueng	3348	14.74833	104.36261	406
+amphoe phralap	1	Khon Kaen	3353	16.44671	102.833	506
+amphoe phran kratai	1	Phran Kratai	3315	16.66511	99.58894	100
+amphoe phrom buri	1	Phrom Buri	3382	14.79058	100.45316	100
+amphoe phrom khiri	1	Phrom Khiri	3316	8.52333	99.82275	100
+amphoe phrom phiram	1	Phrom Phiram	3371	17.03352	100.2019	100
+amphoe phu kam yao	1	Phu Kam Yao	3324	19.2705	99.97011	100
+amphoe phu khieo	1	Phu Khiao	3377	16.3765	102.12853	423
+amphoe phu kradueng	1	Phu Kradueng	3350	16.88425	101.88467	421
+amphoe phu luang	1	Phu Luang	3350	17.1392	101.66392	100
+amphoe phu phiang	1	Phu Phiang	3369	18.74264	100.79951	100
+amphoe phu rua	1	Phu Ruea	3350	17.4538	101.36231	100
+amphoe phu sang	1	Phu Sang	3324	19.59903	100.32444	100
+amphoe phu sing	1	Phu Sing	3348	14.54744	104.13167	100
+amphoe phu wiang	1	Phu Wiang	3353	16.65259	102.37555	100
+amphoe phueai noi	1	Pueai Noi	3353	15.86978	102.90767	365
+amphoe phupa man	1	Phu Pha Man	3353	16.64888	101.90097	100
+amphoe phutthaisong	1	Phutthaisong	3351	15.54783	103.02467	100
+amphoe phutthamonthon	1	Salaya	3343	13.802	100.32111	100
+amphoe pla pak	1	Pla Pak	3378	17.18064	104.52606	100
+amphoe plaeng yao	1	Plaeng Yao	3387	13.58455	101.28585	100
+amphoe plai phraya	1	Plai Phraya	3320	8.53278	98.8637	100
+amphoe pluak daeng	1	Pluak Daeng	3374	12.97167	101.2147	100
+amphoe pon pi sai	1	Phon Phisai	3358	18.02106	103.07664	100
+amphoe pong	1	Pong	3324	19.14931	100.27522	416
+amphoe pong nam ron	1	Pong Nam Ron	3381	12.9046	102.26397	395
+amphoe prachak sinlapakhom	1	Ban Na Muang	3352	17.23824	103.00892	100
+amphoe prachantakham	1	Prachantakham	3385	14.06366	101.51554	478
+amphoe prakhon chai	1	Prakhon Chai	3351	14.60592	103.12081	419	14.61° N 103.12° E
+amphoe pralap	1	Khon Kaen	3353	16.44671	102.833	506
+amphoe pranburi	1	Pran Buri	3318	12.38487	99.90157	467
+amphoe prang ku	1	Prang Ku	3348	14.85672	104.03981	100
+amphoe prasat	1	Prasat	3379	14.64039	103.40447	100
+amphoe prathai	1	Prathai	3347	15.53319	102.72283	100
+amphoe pua	1	Pua	3369	19.17503	100.91622	100
+amphoe rahaeng	1	Lat Lum Kaeo	3380	14.03728	100.40486	100
+amphoe rako	1	Mayo	3364	6.71864	101.40983	100
+amphoe raman	1	Raman	3365	6.47862	101.42414	100
+amphoe rangae	1	Ra-ngae	3361	6.29678	101.72844	423
+amphoe ranot	1	Ranot	3356	7.77768	100.32134	430
+amphoe rasi saila	1	Rasi Salai	3348	15.34466	104.15476	100
+amphoe rasi salai	1	Rasi Salai	3348	15.34466	104.15476	100
+amphoe rat burana	1	Rat Burana	3357	13.68163	100.5059	494
+amphoe ratchasan	1	Ratchasan	3387	13.78335	101.28166	100
+amphoe ratsada	1	Ratsada	3325	7.97467	99.63353	100
+amphoe rattanaburi	1	Rattanaburi	3379	15.31788	103.84859	100
+amphoe rattanawapi	1	Rattanawapi	3358	18.21365	103.17967	100
+amphoe rattaphum	1	Rattaphum	3356	7.13478	100.25647	100
+amphoe renu nakhon	1	That Phanom	3378	16.93636	104.71039	416
+	1	Renu Nakhon	3378	17.05157	104.67709	100
+amphoe ron phibun	1	Ron Phibun	3316	8.17911	99.85425	443
+amphoe rong kham	1	Rong Kham	3345	16.26943	103.74689	100
+amphoe rong kwang	1	Rong Kwang	3339	18.33903	100.31736	408
+amphoe rop krung	1	Phra Nakhon Si Ayutthaya	3373	14.35167	100.57739	471
+amphoe rueso	1	Rueso	3361	6.39364	101.51847	100
+amphoe ruso	1	Rueso	3361	6.39364	101.51847	100
+amphoe sa	1	Wiang Sa	3369	18.59856	100.74103	100
+amphoe sa bot	1	Sa Bot	3344	15.21006	100.83076	100
+amphoe sa kaeo	1	Sa Kaeo	3370	13.81411	102.07222	445
+amphoe sa khrai	1	Sa Khrai	3358	17.67544	102.75069	100
+amphoe saba yoi	1	Saba Yoi	3356	6.6175	100.95189	100
+amphoe saen to	1	Nam Pat	3375	17.72806	100.68433	100
+amphoe sahatsakhan	1	Sahatsakhan	3345	16.71236	103.5202	100
+amphoe sai buri	1	Sai Buri	3364	6.70131	101.61675	416
+amphoe sai mun	1	Sai Mun	3363	15.94495	104.20812	100
+amphoe sai ngam	1	Sai Ngam	3315	16.46862	99.88843	100
+amphoe sai noi	1	Sai Noi	3389	13.97915	100.31209	100
+amphoe sai thong watthana	1	Thung Sai	3315	16.31489	99.83267	100
+amphoe sai yok	1	Sai Yok	3319	14.11899	99.142	100
+amphoe sak lek	1	Sak Lek	3349	16.50528	100.47103	100
+amphoe sam chai	1	Samran	3345	16.86322	103.54106	100
+amphoe sam chuk	1	Sam Chuk	3329	14.75763	100.08992	100
+amphoe sam khok	1	Sam Khok	3380	14.0655	100.52264	100
+amphoe sam ko	1	Samko	3366	14.60893	100.22006	100
+amphoe sam ngam	1	Sam Ngam	3349	16.50653	100.20497	100
+amphoe sam ngao	1	Sam Ngao	3330	17.24331	99.02256	100
+amphoe sam phran	1	Sam Phran	3343	13.72698	100.21526	457
+amphoe sam roi yot	1	Sam Roi Yot	3318	12.27081	99.87203	429
+amphoe sam sung	1	Sam Sung	3353	16.5432	103.07992	100
+amphoe samoeng	1	Samoeng	3322	18.84806	98.73242	100
+amphoe samrong	1	Samrong	3355	15.00781	104.78419	100
+amphoe samrong thap	1	Samrong Thap	3379	15.02258	103.93631	100
+amphoe san buri	1	Sankhaburi	3341	15.04733	100.16178	100
+amphoe san kamphaeng	1	San Kamphaeng	3322	18.74486	99.11953	452
+amphoe san pa tong	1	San Pa Tong	3322	18.62828	98.89572	425
+amphoe san sai	1	San Sai	3322	18.84792	99.04508	100
+amphoe san thia	1	Non Thai	3347	15.1958	102.07145	408
+amphoe sanam chaeng	1	Ban Mi	3344	15.04397	100.53617	100
+amphoe sanam chai khet	1	Sanam Chai Khet	3387	13.65864	101.43906	100
+amphoe sanam chan	1	Ban Pho	3387	13.59845	101.0809	100
+amphoe sang khom	1	Si That	3352	16.97361	103.21644	100
+	1	Sang Khom	3352	17.82649	103.09262	100
+amphoe sangkha	1	Sangkha	3379	14.6362	103.85278	100
+amphoe sangkhah	1	Sangkha	3379	14.6362	103.85278	100
+amphoe sangkhla buri	1	Sangkhla Buri	3319	15.15553	98.45361	400
+amphoe sangkhlaburi	1	Thong Pha Phum	3319	14.74345	98.63101	100
+amphoe sangkhom	1	Sangkhom	3358	18.06389	102.27364	359
+amphoe sangkla buri	1	Thong Pha Phum	3319	14.74345	98.63101	100
+amphoe sangu	1	La-ngu	3335	6.88492	99.78836	100
+amphoe sankhaburi	1	Sankhaburi	3341	15.04733	100.16178	100
+amphoe sanom	1	Sanom	3379	15.2036	103.76054	100
+amphoe santi suk	1	Santi Suk	3369	18.9137	100.94169	100
+amphoe sanzai	1	San Sai	3322	18.84792	99.04508	100
+amphoe sao hai	1	Sao Hai	3367	14.54981	100.84444	100
+amphoe sap yai	1	Sap Yai	3377	15.63739	101.61671	100
+amphoe sapphaya	1	Sapphaya	3341	15.14608	100.24161	100
+amphoe saraphi	1	Saraphi	3322	18.71417	99.03528	100
+amphoe sarn buri	1	Sankhaburi	3341	15.04733	100.16178	100
+amphoe sathing phra	1	Sathing Phra	3356	7.47303	100.43908	100
+amphoe sattahip	1	Sattahip	3384	12.66629	100.90179	482
+amphoe satuek	1	Satuek	3351	15.29703	103.29192	406
+amphoe satuk	1	Satuek	3351	15.29703	103.29192	406
+amphoe sawaeng ha	1	Sawaengha	3366	14.74635	100.32666	100
+amphoe sawang arom	1	Sawang Arom	3333	15.58394	99.86089	100
+amphoe sawang daen din	1	Sawang Daen Din	3359	17.47531	103.45753	423
+amphoe sawang wirawong	1	Sawang Wirawong	3355	15.24158	105.0922	389
+amphoe sawankhalok	1	Sawankhalok	3332	17.31597	99.83186	430
+amphoe sawi	1	Sawi	3331	10.23668	99.10938	100
+amphoe seka	1	Seka	3383	17.92851	103.95519	422
+amphoe selabhum	1	Selaphum	3354	16.02992	103.93826	100
+amphoe selaphum	1	Selaphum	3354	16.02992	103.93826	100
+amphoe selephum	1	Selaphum	3354	16.02992	103.93826	100
+amphoe sena	1	Sena	3373	14.32688	100.40522	100
+amphoe sena nai	1	Bang Ban	3373	14.37395	100.48528	422
+amphoe sena yai	1	Phak Hai	3373	14.45682	100.36998	429
+amphoe senangkhanikhom	1	Senangkhanikhom	3386	16.03972	104.66939	100
+amphoe shai buri	1	Bueng Kan	3383	18.36303	103.65194	399
+amphoe si banphot	1	Si Banphot	3336	7.72136	99.8843	100
+amphoe si bua thong	1	Khao Saming	3376	12.35369	102.43425	459
+amphoe si bun ruang	1	Si Bun Rueang	3362	16.96705	102.27607	411
+amphoe si chiang mai	1	Si Chiang Mai	3358	17.95639	102.58667	415
+amphoe si chomphu	1	Si Chomphu	3353	16.79878	102.18466	100
+amphoe si khiu	1	Sikhio	3347	14.89225	101.72314	100
+amphoe si khoraphum	1	Si Khoraphum	3379	14.94418	103.79704	100
+amphoe si koraphum	1	Si Khoraphum	3379	14.94418	103.79704	100
+amphoe si maha phot	1	Si Maha Phot	3385	13.96563	101.51352	500
+amphoe si mahosot	1	Si Mahosot	3385	13.8878	101.40501	428
+amphoe si muang mai	1	Si Mueang Mai	3355	15.49315	105.27624	100
+amphoe si muen	1	Bang Khon Thi	3342	13.46906	99.94021	100
+amphoe si nakhon	1	Si Nakhon	3332	17.34907	99.98563	100
+amphoe si narong	1	Si Narong	3379	14.76736	103.87392	100
+amphoe si prachan	1	Si Prachan	3329	14.61992	100.14483	100
+amphoe si racha	1	Si Racha	3384	13.17283	100.93159	525
+amphoe si rattana	1	Si Rattana	3348	14.79328	104.46922	100
+amphoe si sakhon	1	Si Sakhon	3361	6.23137	101.50048	100
+amphoe si samrong	1	Si Samrong	3332	17.164	99.86222	100
+amphoe si satchanalai	1	Si Satchanalai	3332	17.51692	99.75978	441
+amphoe si sawat	1	Si Sawat	3319	14.59922	99.11406	100
+amphoe si somdet	1	Si Somdet	3354	15.99797	103.48789	100
+amphoe si songkhram	1	Si Songkhram	3378	17.62745	104.25069	100
+amphoe si thep	1	Si Thep	3368	15.45214	101.06667	100
+amphoe sida	1	Sida	3347	15.54994	102.56675	100
+amphoe sikao	1	Sikao	3325	7.57158	99.34494	100
+amphoe sikhiu	0	Amphoe Sikhiu	3347	14.89944	101.70833	446
+amphoe sila lat	1	Sila Lat	3348	15.47156	104.07153	100
+amphoe sing	1	Bang Racham	3382	14.892	100.31728	419
+amphoe singhanakhon	1	Singhanakhon	3356	7.23903	100.55272	100
+amphoe sirindhorn	1	Sirindhorn	3355	15.20084	105.39222	100
+amphoe sisaket	1	Si Sa Ket	3348	15.11481	104.32938	465
+amphoe slephum	1	Selaphum	3354	16.02992	103.93826	100
+amphoe so phisai	1	So Phisai	3383	18.0772	103.4432	100
+amphoe soem ngam	1	Soem Ngam	3328	18.06506	99.24537	100
+amphoe soi dao	1	Soi Dao	3381	13.12894	102.21402	100
+amphoe somdet	1	Somdet	3345	16.70462	103.74935	100
+amphoe song	1	Song	3339	18.47204	100.18346	100
+amphoe song dao	1	Song Dao	3359	17.33628	103.47547	100
+amphoe song phi nong	1	Song Phi Nong	3329	14.22408	100.02094	100
+amphoe songkla buri	1	Thong Pha Phum	3319	14.74345	98.63101	100
+amphoe sop moei	1	Sop Moei	3321	17.96209	97.93288	100
+amphoe sop prap	1	Sop Prap	3328	17.88053	99.337	100
+amphoe srihohrabhum	1	Si Khoraphum	3379	14.94418	103.79704	100
+amphoe srikhohrabhum	1	Si Khoraphum	3379	14.94418	103.79704	100
+amphoe srikhonphum	1	Si Khoraphum	3379	14.94418	103.79704	100
+amphoe srinagarindra	1	Srinagarindra	3336	7.56991	99.94353	100
+amphoe suan phueng	1	Suan Phueng	3327	13.5429	99.33961	100
+amphoe suk samran	1	Suk Samran	3337	9.34458	98.42903	100
+amphoe sukhirin	1	Sukhirin	3361	5.93889	101.77077	100
+amphoe sukhodhai	1	Sukhothai	3332	17.00778	99.823	457
+amphoe sukhothai	1	Sukhothai	3332	17.00778	99.823	457
+amphoe sung men	1	Sung Men	3339	18.0494	100.11457	100
+amphoe sung noen	1	Sung Noen	3347	14.8992	101.82075	416
+amphoe sungai kolok	1	Su-ngai Kolok	3361	6.02977	101.96586	463
+amphoe sungai padi	1	Su-ngai Padi	3361	6.0857	101.87959	100
+amphoe suwan khu ha	1	Suwannakhuha	3362	17.56292	102.27989	100
+amphoe suwan warin	1	Sawang Wirawong	3355	15.24158	105.0922	389
+	1	Si Mueang Mai	3355	15.49315	105.27624	100
+amphoe suwanapum	1	Suwannaphum	3354	15.60348	103.80207	409
+amphoe suwannakhuha	1	Suwannakhuha	3362	17.56292	102.27989	100
+amphoe suwannaphum	1	Suwannaphum	3354	15.60348	103.80207	409
+amphoe suwannphum	1	Suwannaphum	3354	15.60348	103.80207	409
+amphoe suwarnbhum	1	Suwannaphum	3354	15.60348	103.80207	409
+amphoe ta khli	1	Takhli	3340	15.26336	100.34378	100
+amphoe ta luang	1	Phichit	3349	16.44184	100.34879	455
+amphoe ta phraya	1	Ta Phraya	3370	14.00527	102.80508	100
+amphoe tai	1	Tha Muang	3319	13.96118	99.64122	443
+amphoe tak bai	1	Tak Bai	3361	6.25947	102.05461	424
+amphoe taksin	1	Pak Phayun	3336	7.34219	100.31747	100
+amphoe takua thung	1	Takua Thung	3334	8.38373	98.45123	100
+amphoe takuadhung	1	Takua Thung	3334	8.38373	98.45123	100
+amphoe takuapa	1	Takua Pa	3334	8.8705	98.34383	468
+amphoe takuatung	1	Takua Thung	3334	8.38373	98.45123	100
+amphoe talad yai	1	Takua Pa	3334	8.8705	98.34383	468
+amphoe talat mai	1	Sam Phran	3343	13.72698	100.21526	457
+amphoe tale noi	1	Khuan Khanun	3336	7.7347	100.00931	100
+amphoe taling chan	1	Taling Chan	3357	13.77698	100.4567	502
+amphoe taluban	1	Sai Buri	3364	6.70131	101.61675	416
+amphoe talung	1	Prakhon Chai	3351	14.60592	103.12081	419	14.61° N 103.12° E
+amphoe tamot	1	Tamot	3336	7.33922	100.11167	100
+amphoe tan sum	1	Tan Sum	3355	15.31569	105.15464	100
+amphoe tao ngoi	1	Tao Ngoi	3359	16.99689	104.16672	100
+amphoe taphan hin	1	Taphan Hin	3349	16.22095	100.41978	434
+amphoe tawat buri	1	Thawat Buri	3354	16.0385	103.74647	100
+amphoe tha bo	1	Tha Bo	3358	17.85003	102.58139	455
+amphoe tha chana	1	Tha Chana	3314	9.57203	99.16586	100
+amphoe tha chang	1	Tha Chang	3314	9.26418	99.19218	100
+	1	Ban Lat	3323	13.0515	99.91701	100
+	1	Tha Chang	3382	14.76142	100.38989	100
+	1	Ban Na	3390	14.2611	101.07043	100
+amphoe tha khanon	1	Tha Khanon	3314	9.0302	98.95286	386
+amphoe tha khantho	1	Tha Khantho	3345	16.93953	103.24586	100
+amphoe tha li	1	Tha Li	3350	17.62355	101.42099	100
+amphoe tha luang	1	Phichit	3349	16.44184	100.34879	455
+	1	Tha Luang	3344	15.07066	101.09783	100
+	1	Makham	3381	12.673	102.19617	100
+amphoe tha mai	1	Tha Mai	3381	12.62188	102.0048	435
+amphoe tha maka	1	Tha Maka	3319	13.9	99.76667	472	13.90° N 99.77° E
+	1	Tha Maka	3319	13.92081	99.76553	100	13.92° N 99.77° E
+amphoe tha muang	1	Tha Muang	3319	13.96118	99.64122	443
+amphoe tha nat wat pradu	1	Pak Tho	3327	13.37263	99.83938	100
+amphoe tha phae	1	Tha Phae	3335	6.79014	99.97005	100
+amphoe tha pla	1	Tha Pla	3375	17.79112	100.37611	100
+amphoe tha rong	1	Wichian Buri	3368	15.65778	101.10603	459
+amphoe tha rua	1	Tha Ruea	3373	14.56739	100.72598	428
+amphoe tha sae	1	Tha Sae	3331	10.66461	99.17281	100
+amphoe tha sala	1	Tha Sala	3316	8.66733	99.93078	100
+amphoe tha song yang	1	Tha Song Yang	3330	17.22708	98.22572	100
+amphoe tha ta kut	1	Phan Thong	3384	13.46997	101.0931	427
+amphoe tha takiap	1	Tha Takiap	3387	13.44547	101.6098	100
+amphoe tha tako	1	Tha Tako	3340	15.64218	100.47839	100
+amphoe tha tum	1	Tha Tum	3379	15.3195	103.67542	100
+amphoe tha uthen	1	Tha Uthen	3378	17.57605	104.59906	100
+amphoe tha wa	1	Nam Phong	3353	16.70228	102.85569	100
+amphoe tha wang pha	1	Tha Wang Pha	3369	19.12189	100.81106	100
+amphoe tha wung	1	Tha Wung	3344	14.81196	100.50309	100
+amphoe tha yang	1	Tha Yang	3323	12.95772	99.90555	463
+amphoe thai charoen	1	Thai Charoen	3363	16.06645	104.44018	100
+amphoe thai muang	1	Thai Mueang	3334	8.39914	98.26061	100
+amphoe thaksin ubon	1	Warin Chamrap	3355	15.19319	104.8628	463
+amphoe thalang	1	Thalang	3317	8.03169	98.33408	100
+amphoe tham phannara	1	Tham Phannara	3316	8.42045	99.39517	385
+amphoe than to	1	Than To	3365	6.16739	101.18008	100
+amphoe thanyaburi	1	Thanyaburi	3380	14.02114	100.73433	100
+amphoe thap khlo	1	Thap Khlo	3349	16.16003	100.59656	419
+amphoe thap pot	1	Thap Put	3334	8.51625	98.63972	100
+amphoe thap put	1	Thap Put	3334	8.51625	98.63972	100
+amphoe thap sakae	1	Thap Sakae	3318	11.49964	99.6217	100
+amphoe thap than	1	Thap Than	3333	15.46063	99.89166	422
+amphoe that phanom	1	That Phanom	3378	16.93636	104.71039	416
+	1	Renu Nakhon	3378	17.05157	104.67709	100
+amphoe thawat buri	1	Thawat Buri	3354	16.0385	103.74647	100
+amphoe thep sathit	1	Thep Sathit	3377	15.39247	101.45061	100
+amphoe thepharak	1	Thepharak	3347	15.30868	101.55045	100
+amphoe thoen	1	Thoen	3328	17.61289	99.21612	427
+amphoe thoeng	1	Thoeng	3326	19.68508	100.19456	100
+amphoe thon buri	1	Thon Buri	3357	13.725	100.48511	508
+amphoe thong pha phum	1	Thong Pha Phum	3319	14.74345	98.63101	100
+amphoe thong saen khan	1	Thong Saen Khan	3375	17.47065	100.33146	100
+amphoe thung fon	1	Thung Fon	3352	17.47167	103.26033	100
+amphoe thung hua chang	1	Thung Hua Chang	3338	18.00301	99.0278	100
+amphoe thung khao luang	1	Thung Khao Luang	3354	15.99397	103.86264	100
+amphoe thung luang	1	Thanyaburi	3380	14.02114	100.73433	100
+amphoe thung saliam	1	Thung Saliam	3332	17.32106	99.56092	100
+amphoe thung si udom	1	Thung Si Udom	3355	14.73303	104.90897	100
+amphoe thung song	1	Thung Song	3316	8.16453	99.68039	445
+amphoe thung tako	1	Thung Tako	3331	10.11022	99.08306	100
+amphoe thung wa	1	Thung Wa	3335	7.10957	99.75586	100
+amphoe thung yai	1	Khao Saming	3376	12.35369	102.43425	459
+	1	Thung Yai	3316	8.30119	99.36611	100
+amphoe thung yang daeng	1	Thung Yang Daeng	3364	6.61822	101.4265	100
+amphoe tio	1	Pa Tio	3363	15.83281	104.38673	100
+amphoe trakan phuet phon	1	Khueang Nai	3355	15.38989	104.55083	100
+amphoe trakan phut phon	1	Trakan Phut Phon	3355	15.61183	105.02147	100
+amphoe tron	1	Tron	3375	17.48181	100.11281	100
+amphoe tu yong	1	Nong Chik	3364	6.84356	101.17803	406
+amphoe tungsong	1	Thung Song	3316	8.16453	99.68039	445
+amphoe tuyong	1	Nong Chik	3364	6.84356	101.17803	406
+amphoe u thai	1	Uthai	3373	14.36278	100.67203	100
+amphoe u thong	1	U Thong	3329	14.37514	99.89225	100
+amphoe ubolratana	1	Khuean Ubonrat	3353	16.75269	102.63245	100
+amphoe udhumbhornbhisai	1	Uthumphon Phisai	3348	15.11161	104.14011	100
+amphoe udon	1	Khuan Khanun	3336	7.7347	100.00931	100
+amphoe umphang	1	Umphang	3330	16.01622	98.8627	100
+amphoe utara ubon	1	Muang Sam Sip	3355	15.51307	104.72565	100
+amphoe uthai noi	1	Wang Noi	3373	14.22689	100.7155	420
+amphoe uthai yai	1	Uthai	3373	14.36278	100.67203	100
+amphoe uthumphon phisai	1	Uthumphon Phisai	3348	15.11161	104.14011	100
+amphoe waeng	1	Waeng	3361	5.928	101.88382	100
+amphoe waeng noi	1	Waeng Noi	3353	15.8035	102.41614	100
+amphoe waeng yai	1	Waeng Yai	3353	15.95547	102.5469	100
+amphoe wan yai	1	Wan Yai	3372	16.72229	104.74135	100
+amphoe wang chan	1	Wang Chan	3374	12.93646	101.52303	100
+amphoe wang chao	1	Wang Chao	3330	16.67441	99.26903	100
+amphoe wang chin	1	Wang Chin	3339	17.8802	99.6105	100
+amphoe wang hin	1	Wang Hin	3348	14.94783	104.23097	100
+amphoe wang ka	1	Sangkhla Buri	3319	15.15553	98.45361	400
+amphoe wang khanai	1	Tha Muang	3319	13.96118	99.64122	443
+amphoe wang muang	1	Wang Muang	3367	14.84177	101.12541	100
+amphoe wang nam khiao	1	Wang Nam Khiao	3347	14.41801	101.86113	100
+amphoe wang nam yen	1	Wang Nam Yen	3370	13.50476	102.18093	421
+amphoe wang noi	1	Wang Noi	3373	14.22689	100.7155	420
+amphoe wang nua	1	Wang Nuea	3328	19.14678	99.61933	100
+amphoe wang pong	1	Wang Pong	3368	16.34147	100.79317	100
+amphoe wang sai phun	1	Wang Sai Phun	3349	16.3885	100.53801	395
+amphoe wang sam mo	1	Wang Sam Mo	3352	16.95294	103.4365	100
+amphoe wang saphung	1	Wang Saphung	3350	17.30097	101.7685	420
+amphoe wang sombun	1	Wang Sombun	3370	13.36176	102.19105	100
+amphoe wang thong	1	Wang Thong	3371	16.82458	100.42936	100
+amphoe wang wiset	1	Wang Wiset	3325	7.73631	99.3987	100
+amphoe wangyang	1	Wang Yang	3378	17.05751	104.45333	100
+amphoe wanon niwat	1	Wanon Niwat	3359	17.63391	103.75241	100
+amphoe wapi pathum	1	Wapi Pathum	3346	15.84523	103.37678	401
+amphoe warin chamrap	1	Warin Chamrap	3355	15.19319	104.8628	463
+amphoe warinjamrap	1	Warin Chamrap	3355	15.19319	104.8628	463
+amphoe waritchaphum	1	Warichaphum	3359	17.29409	103.63816	420
+amphoe wat bot	1	Wat Bot	3371	16.98114	100.33195	100
+amphoe wat pa	1	Lom Sak	3368	16.77983	101.24225	424
+amphoe wat phleng	1	Wat Phleng	3327	13.45407	99.88637	100
+amphoe wat pradu	1	Wat Phleng	3327	13.45407	99.88637	100
+amphoe wat sing	1	Wat Sing	3341	15.25987	100.0404	100
+amphoe watthana nakhon	1	Watthana Nakhon	3370	13.7428	102.31839	100
+amphoe wiang kao	1	Wiang Kao	3353	16.68247	102.28511	100
+amphoe wiang pa pao	1	Wiang Pa Pao	3326	19.34778	99.50722	100
+amphoe wiang sa	1	Wiang Sa	3314	8.63585	99.3666	408
+amphoe wichian	1	Wichian Buri	3368	15.65778	101.10603	459
+amphoe wichian buri	1	Wichian Buri	3368	15.65778	101.10603	459
+amphoe wiengpapao	1	Wiang Pa Pao	3326	19.34778	99.50722	100
+amphoe wihan daeng	1	Wihan Daeng	3367	14.3416	100.99374	100
+amphoe wijiern	1	Wichian Buri	3368	15.65778	101.10603	459
+amphoe wiset chai chan	1	Wiset Chaichan	3366	14.59524	100.33808	428
+amphoe yaha	1	Yaha	3365	6.4797	101.132	100
+amphoe yala	1	Yala	3365	6.53995	101.28128	497
+amphoe yamu	1	Yaring	3364	6.86617	101.36894	449
+amphoe yan nawa	1	Bang Kho Laem	3357	13.69279	100.50135	436
+amphoe yan ta khao	1	Yan Ta Khao	3325	7.38622	99.66692	100
+amphoe yang chum noi	1	Yang Chum Noi	3348	15.26453	104.39769	100
+amphoe yang noeng	1	Saraphi	3322	18.71417	99.03528	100
+amphoe yang si surat	1	Yang Si Surat	3346	15.68361	103.10311	100
+amphoe yangtalat	1	Yang Talat	3345	16.39982	103.36785	413
+amphoe yarang	1	Yarang	3364	6.75986	101.29339	100
+amphoe yaring	1	Yaring	3364	6.86617	101.36894	449
+amphoe yarom	1	Betong	3365	5.77434	101.07231	447
+amphoe yasodhom	1	Yasothon	3363	15.79408	104.1451	434
+amphoe yasodhorn	1	Yasothon	3363	15.79408	104.1451	434
+amphoe yasothon	1	Yasothon	3363	15.79408	104.1451	434
+amphoe yingo	1	Yi-ngo	3361	6.40297	101.70625	100
+amphoe yong sata	1	Palian	3325	7.17237	99.68624	100
+amphor kathum baen	1	Krathum Baen	3388	13.6533	100.25972	486
+amphu bang raka	1	Bang Rakam	3371	16.75847	100.11742	423
+amphu bangspan	1	Bang Saphan	3318	11.21259	99.51167	418
+amphu deum bang	1	Doembang Nangbuat	3329	14.83333	100.1	417
+amphu krok pra	1	Krok Phra	3340	15.55589	100.07153	100
+amphu luang	1	Nakhon Luang	3373	14.46335	100.60876	418
+amphu lubla	1	Lap Lae	3375	17.65211	100.03892	100
+amphu me plick	1	Mae Phrik	3328	17.44688	99.1142	100
+amphu metar	1	Mae Tha	3338	18.46456	99.14026	400
+amphu nang buai	1	Sam Chuk	3329	14.75763	100.08992	100
+amphu panas nikom	1	Phanat Nikhom	3384	13.44655	101.18454	434
+amphu panom sarakam	1	Phanom Sarakham	3387	13.74872	101.34888	421
+amphu phak hai	1	Phak Hai	3373	14.45682	100.36998	429
+amphu piak puin pisai	1	Phayakkhaphum Phisai	3346	15.51631	103.19367	401
+amphu po ta ram	1	Photharam	3327	13.69234	99.84969	456
+amphu sao hai	1	Sao Hai	3367	14.54981	100.84444	100
+amphu sena	1	Sena	3373	14.32688	100.40522	100
+amphu sopwa	1	Sop Prap	3328	17.88053	99.337	100
+amphu sri maha raja	1	Si Racha	3384	13.17283	100.93159	525
+amphu sri sawas	1	Si Sawat	3319	14.59922	99.11406	100
+amphu tap tan	1	Thap Than	3333	15.46063	99.89166	422
+ampi	1	Ampuis	1020	45.48925	4.81001	337
+ampil	0	Ampil	1633	14.04652	103.54616	310
+	2	Banteay Ampil	1633	14.23663	103.12949	363
+ampil leu	1	Phumĭ Âmpĭl Leu	1635	12.00923	105.43409	421
+ampil pram daeum	0	Ampil Pram Daeum	1632	13.26005	102.76972	411
+ampil pram dem	1	Ampil Pram Daeum	1632	13.26005	102.76972	411
+ampitzan	1	Abidjan	579	5.35444	-4.00167	680
+ampjui	1	Ampuis	1020	45.48925	4.81001	337
+amplepi	1	Amplepuis	1020	45.9726	4.3303	372
+amplepjui	1	Amplepuis	1020	45.9726	4.3303	372
+amplepuis	0	Amplepuis	1020	45.9726	4.3303	372
+ampletium	1	Bovec	3154	46.33808	13.55245	322
+ampliacion colonia lazaro cardenas	1	Colonia Emiliano Zapata	2290	28.37134	-105.61172	391
+ampliacion la hincada	0	Ampliación la Hincada	2268	22.21528	-99.23611	327
+ampliacion piedras negras	1	Poblado Dos	2271	18.31852	-96.03958	338
+ampliacion san mateo	0	Ampliación San Mateo	2269	19.61639	-99.14722	421
+ampliacion san mateo colonia solidaridad	1	Ampliación San Mateo	2269	19.61639	-99.14722	421
+ampliacion santa rosa	2	Granjas Ampliación Santa Rosa	2269	19.59278	-98.96667	377
+ampliacion tezoyuca	0	Ampliación Tezoyuca	2269	19.58301	-98.92531	305
+ampliason la inkada	1	Ampliación la Hincada	2268	22.21528	-99.23611	327
+ampliason san mateo	1	Ampliación San Mateo	2269	19.61639	-99.14722	421
+ampliason tesojuka	1	Ampliación Tezoyuca	2269	19.58301	-98.92531	305
+amplicacion tezoyuca	1	Ampliación Tezoyuca	2269	19.58301	-98.92531	305
+ampolla	1	L'Ampolla	964	40.81235	0.71008	339
+ampolol	1	Hampolol	2284	19.92716	-90.38924	305
+amposta	0	Amposta	964	40.70995	0.57856	433
+	0	Amposta	963	40.42613	-3.62204	366
+amposungan	1	Ampusungan	2560	16.7804	120.7247	332
+ampou ntampi	1	Abu Dhabi	11	24.45118	54.39696	656
+ampou prey	1	Ampov Prey	1617	11.38712	104.87958	388
+ampouza	1	Abuja	2389	9.05785	7.49508	673
+ampov prey	0	Ampov Prey	1617	11.38712	104.87958	388
+amprompromou	1	Apron-Pronou	568	7.00129	-3.36017	374
+ampsin	0	Ampsin	256	50.54153	5.2779	355
+ampthill	0	Ampthill	1038	52.02694	-0.49567	430
+ampuan	1	Ampatuan	2558	6.86667	124.46667	360
+ampudia	0	Ampudia	959	41.91608	-4.78033	284
+ampuehro	1	Ampuero	957	43.34268	-3.41667	357
+ampuero	0	Ampuero	957	43.34268	-3.41667	357
+ampuis	0	Ampuis	1020	45.48925	4.81001	337
+ampur takbai	1	Tak Bai	3361	6.25947	102.05461	424
+ampusungan	0	Ampusungan	2560	16.7804	120.7247	332
+ampyڈradw	1	Empedrado	115	-27.95178	-58.80584	100
+amq	1	Ambon	1298	-3.69583	128.18333	554
+amqui	0	Amqui	470	48.46382	-67.43134	380
+amra	2	El Amra	3439	35.14795	9.28111	353
+amrah	2	Bayt ‘Amrah	2669	31.4502	35.04952	333
+amrala	0	Amrāla	1366	28.77998	77.60874	351
+amran	0	‘Amrān	3812	15.6594	43.94385	496
+amrane	2	Sidi Amrane	843	33.49885	6.00803	447
+	2	Beni Amrane	813	36.66774	3.59115	427
+	2	Oulad Amrane	1902	32.39313	-8.51993	330
+amrani	1	‘Amrān	3812	15.6594	43.94385	496
+amrao	1	‘Amrān	3812	15.6594	43.94385	496
+amras	0	Amras	149	47.26	11.429	345
+amravati	0	Amravati	1369	20.93333	77.75	581
+amreli	0	Amreli	1378	21.59983	71.21169	507
+amrelis	1	Amreli	1378	21.59983	71.21169	507
+amri	2	Borj el Amri	3429	36.71309	9.88246	381
+amria	2	El Amria	841	35.52439	-1.01577	442
+amricar	1	Amritsar	1383	31.62234	74.87534	606
+amrisvil	1	Amriswil	553	47.54699	9.29586	406
+amriswil	0	Amriswil	553	47.54699	9.29586	406
+amritsar	0	Amritsar	1383	31.62234	74.87534	606
+amritsara	1	Amritsar	1383	31.62234	74.87534	606
+amritsaras	1	Amritsar	1383	31.62234	74.87534	606
+amritszar	1	Amritsar	1383	31.62234	74.87534	606
+amroha	0	Amroha	1366	28.90314	78.46984	525
+amrokha	1	Amroha	1366	28.90314	78.46984	525
+amroli	0	Amroli	1378	21.25084	72.83878	423
+amron	1	‘Amrān	3812	15.6594	43.94385	496
+amrowabad	1	Manz̧arīyeh	1428	31.94509	51.87178	386
+amrujan	1	Borūjen	1435	31.96523	51.2873	476
+amrxan	1	Saratak	86	40.6709	43.87231	312
+amrytsar	1	Amritsar	1383	31.62234	74.87534	606
+amrڪwٽ	1	Umarkot	2566	25.36329	69.74184	516
+ams	1	Amsterdam	2409	52.37403	4.88969	617
+amschelberg	1	Kosova Hora	731	49.65414	14.47173	314
+amsdens corners	1	Bellevue	3627	41.27366	-82.84158	390
+amseutereudam	1	Amsterdam	2409	52.37403	4.88969	617
+amshheten	1	Amstetten	143	48.1229	14.87206	419
+amshinov	1	Mszczonów	2572	51.97415	20.52083	380
+amshteten	1	Amstetten	143	48.1229	14.87206	419
+	1	Amstetten	748	48.57876	9.87388	360
+amshtetten	1	Amstetten	143	48.1229	14.87206	419
+	1	Amstetten	748	48.57876	9.87388	360
+amstadem	1	Amsterdam	2409	52.37403	4.88969	617
+amstardam	1	Amsterdam	2409	52.37403	4.88969	617
+amstedam	1	Amsterdam	2409	52.37403	4.88969	617
+amstehrdam	1	Amsterdam	2409	52.37403	4.88969	617
+amstel	2	Ouderkerk aan de Amstel	2409	52.29504	4.90746	395
+amsteladamum	1	Amsterdam	2409	52.37403	4.88969	617
+amstelodamum	1	Amsterdam	2409	52.37403	4.88969	617
+amstelodhamon	1	Amsterdam	2409	52.37403	4.88969	617
+amstelveen	0	Amstelveen	2409	52.30083	4.86389	490
+amstelveldbuurt	0	Amstelveldbuurt	2409	52.364	4.89829	289
+amstelven	1	Amstelveen	2409	52.30083	4.86389	490
+amstelveyn	1	Amstelveen	2409	52.30083	4.86389	490
+amstelvin	1	Amstelveen	2409	52.30083	4.86389	490
+amstenrade	0	Amstenrade	2418	50.93917	5.92361	324
+amsterda	1	Amsterdam	2409	52.37403	4.88969	617
+amsterdam	0	Amsterdam	2409	52.37403	4.88969	617
+	0	Amsterdam	3645	42.93869	-74.18819	426
+	1	eMvelo	3846	-26.62455	30.66234	391
+	1	Daleville	3619	37.40986	-79.91254	341
+	2	New Amsterdam	1189	6.24924	-57.51578	454
+	2	Nieuw Amsterdam	3230	5.88573	-55.08871	369
+	2	Nieuw-Amsterdam	2413	52.71167	6.85556	368
+amsterdam centre	1	Amsterdam-Centrum	2409	52.37406	4.89938	464
+amsterdam centro	1	Amsterdam-Centrum	2409	52.37406	4.89938	464
+amsterdam centrum	0	Amsterdam-Centrum	2409	52.37406	4.89938	464
+amsterdam city centre	1	Amsterdam-Centrum	2409	52.37406	4.89938	464
+amsterdam duivendrecht	1	Duivendrecht	2409	52.32941	4.93964	375
+amsterdam east	1	Amsterdam-Oost	2409	52.35206	4.93353	483
+amsterdam new york usa	1	Amsterdam	3645	42.93869	-74.18819	426
+amsterdam nieuv vest	1	Amsterdam Nieuw-West	2409	52.3565	4.80636	488
+amsterdam nieuw west	0	Amsterdam Nieuw-West	2409	52.3565	4.80636	488
+amsterdam noord	1	Noord	2409	52.39079	4.90994	477
+amsterdam oost	0	Amsterdam-Oost	2409	52.35206	4.93353	483
+amsterdam stadtzentrum	1	Amsterdam-Centrum	2409	52.37406	4.89938	464
+amsterdam ust	1	Amsterdam-Oost	2409	52.35206	4.93353	483
+amsterdam vest	1	Amsterdam-West	2409	52.37761	4.86601	486
+amsterdam west	0	Amsterdam-West	2409	52.37761	4.86601	486
+amsterdam zuid	0	Amsterdam-Zuid	2409	52.34691	4.87683	486
+amsterdam zuidoost	0	Amsterdam-Zuidoost	2409	52.3075	4.97222	464
+amsterdama	1	Amsterdam	2409	52.37403	4.88969	617
+amsterdamas	1	Amsterdam	2409	52.37403	4.88969	617
+amsterdame	1	Amsterdam	2409	52.37403	4.88969	617
+amsterdami	1	Amsterdam	2409	52.37403	4.88969	617
+amsterdamo	1	Amsterdam	2409	52.37403	4.88969	617
+amsterdams	1	Amsterdam	2409	52.37403	4.88969	617
+amsterdamu	1	Amsterdam	2409	52.37403	4.88969	617
+amsterdan	1	Amsterdam	2409	52.37403	4.88969	617
+amsterntam	1	Amsterdam	2409	52.37403	4.88969	617
+amsterodam	1	Amsterdam	2409	52.37403	4.88969	617
+amstertam	1	Amsterdam	2409	52.37403	4.88969	617
+amsteta	1	Amstetten	143	48.1229	14.87206	419
+amstetten	0	Amstetten	143	48.1229	14.87206	419
+	0	Amstetten	748	48.57876	9.87388	360
+	2	Mauer bei Amstetten	143	48.09643	14.8006	338
+amstyerdam	1	Amsterdam	2409	52.37403	4.88969	617
+amstɛrɩdam	1	Amsterdam	2409	52.37403	4.88969	617
+amsuterudam	1	Amsterdam	2409	52.37403	4.88969	617
+amsydہ	1	Imsida	2196	35.8925	14.48278	414
+amszterdam	1	Amsterdam	2409	52.37403	4.88969	617
+amta	0	Āmta	1385	22.58344	88.01039	422
+	1	Zavetnoye	2786	47.11894	43.88945	383
+amtcell	1	Amtzell	748	47.7	9.75	355
+amtrfہ	1	Imtarfa	2195	35.89243	14.39819	342
+amtzell	0	Amtzell	748	47.7	9.75	355
+amu	1	Lamu	1558	-2.27169	40.90201	440
+amu gulang	1	Amgalang	636	48.25	118.2	100
+amu quhu	1	Amuquhu	613	34.81145	102.68685	410
+amu timan	1	Am Timan	3289	11.0433	20.28342	487
+amua	1	Hamois	256	50.3402	5.15619	382
+amuar	1	Hamoir	256	50.42675	5.53304	355
+amucao	0	Amucao	2549	15.46405	120.68643	340
+amuco de la reforma	0	Amuco de la Reforma	2270	18.29361	-100.63972	343
+amud	2	Al ‘Amūd	3805	14.72103	45.20676	100
+amuda	0	‘Āmūdā	3272	37.10417	40.93	443
+amudah	1	‘Āmūdā	3272	37.10417	40.93	443
+amudalavalasa	0	Amudālavalasa	1371	18.41025	83.90295	460
+amudat	0	Amudat	3613	1.95	34.95	418
+amude	1	‘Āmūdā	3272	37.10417	40.93	443
+amuer jingtao shequ	0	Amu’er Jingtao Shequ	638	52.86122	123.14895	403
+amufu	2	Eha Amufu	2374	6.65915	7.75961	485
+amugulang zhen	1	Amgalang	636	48.25	118.2	100
+amuguro	1	Amgalang	636	48.25	118.2	100
+amuko de la reforma	1	Amuco de la Reforma	2270	18.29361	-100.63972	343
+amul	1	Āmol	1419	36.46961	52.35072	538
+amulong	1	Amulung	2555	17.8357	121.72375	337
+amulung	0	Amulung	2555	17.8357	121.72375	337
+amun	1	Ammon	3661	43.46964	-111.96664	418
+amungan	0	Amuñgan	2549	15.3652	119.9582	409
+amungen	1	Amuñgan	2549	15.3652	119.9582	409
+amuntai	0	Amuntai	1320	-2.41773	115.24941	474
+amuquhu	0	Amuquhu	613	34.81145	102.68685	410
+amur	0	Āmūr	1367	18.79284	78.27666	481
+	2	Komsomolsk-on-Amur	2854	50.55034	137.00995	544
+amur nizhne dneprovsk	1	Nyzhnodniprovsk	3588	48.47546	35.1167	490
+amure	2	Nikolayevsk-on-Amure	2854	53.14657	140.72287	443
+amuri	0	Amuri	984	61.49957	23.74459	343
+amuri a	0	Amuri A	984	61.50094	23.74435	319
+amuri b	0	Amuri B	984	61.4989	23.74586	306
+amuria	0	Amuria	3616	2.00361	33.65111	100
+amurio	1	Amurrio	960	43.05	-3	401
+amurosievka	1	Blahodatne	3587	47.88121	38.48377	355	Donetsk Raion
+amurrio	0	Amurrio	960	43.05	-3	401
+amursk	0	Amursk	2854	50.23221	136.89703	467
+amurskas	1	Amursk	2854	50.23221	136.89703	467
+amurske	1	Amurskoye	3586	45.27822	34.12823	343
+amursko	1	Amursk	2854	50.23221	136.89703	467
+amurskoe	1	Amurskoye	3586	45.27822	34.12823	343
+amurskoye	0	Amurskoye	3586	45.27822	34.12823	343
+amuru	0	Amuru	3613	2.81388	31.93868	100
+amurzet	0	Amurzet	2855	47.69447	131.09603	372
+amusco	0	Amusco	959	42.17306	-4.47018	270
+amusgos	1	San Pedro Amuzgos	2275	16.65388	-98.09175	369
+amusitedan	1	Amsterdam	2409	52.37403	4.88969	617
+amusquillo	0	Amusquillo	959	41.74853	-4.30117	224
+amusuterudamu	1	Amsterdam	2409	52.37403	4.88969	617
+amutka	1	Çağlarca	3471	39.03732	39.13865	100
+amutninsk	1	Omutninsk	2789	58.67015	52.19313	440
+amuzgos	2	San Pedro Amuzgos	2275	16.65388	-98.09175	369
+amversa	1	Antwerp	255	51.22047	4.40026	572
+amvrosievka	1	Amvrosiyivka	3587	47.79062	38.47851	426
+amvrosiivka	1	Amvrosiyivka	3587	47.79062	38.47851	426
+amvrosiyevka	1	Amvrosiyivka	3587	47.79062	38.47851	426
+	1	Blahodatne	3587	47.88121	38.48377	355	Donetsk Raion
+amvrosiyivka	0	Amvrosiyivka	3587	47.79062	38.47851	426
+amw	1	Ames	3648	42.03471	-93.61994	481
+amwda	1	‘Āmūdā	3272	37.10417	40.93	443
+amwell	2	Little Amwell	1038	51.78333	-0.03333	342
+	2	Great Amwell	1038	51.79014	-0.01669	304
+amwtھya	1	Omuthiya	2333	-18.36463	16.58146	370
+amwythig	1	Shrewsbury	1038	52.71009	-2.75208	489
+amyen	1	Amiens	1016	49.9	2.3	516
+amygdaleon	1	Amygdaleónas	1134	40.96346	24.36007	344
+amygdaleonas	0	Amygdaleónas	1134	40.96346	24.36007	344
+amyndeo	1	Amýntaio	1133	40.68967	21.67974	357
+amyntaio	0	Amýntaio	1133	40.68967	21.67974	357
+amynګa	1	Aminga	129	-28.84771	-66.93024	100
+amyun	1	Amioûn	1741	34.3	35.80889	100
+amzacea	0	Amzacea	2760	43.95	28.4	342
+amzachiman	1	Margahovit	92	40.73381	44.68474	356
+amzalare	1	Zelenikovo	276	42.4	25.08333	100
+amzja	1	Amzya	2800	56.2346	54.385	369
+amzourhen khemis mrabten	1	Imzouren	1894	35.14637	-3.85063	460
+amzulare	1	Zelenikovo	276	42.4	25.08333	100
+amzya	0	Amzya	2800	56.2346	54.385	369
+an aghaidh mhor	1	Aviemore	1039	57.19553	-3.8259	350
+an aithin	1	Athens	1130	37.98376	23.72784	612
+an alre	1	Auray	1022	47.66692	-2.98421	409
+an arboras	1	Ann Arbor	3644	42.27756	-83.74088	507
+an arbur	1	Ann Arbor	3644	42.27756	-83.74088	507
+an ard ruigh	1	Airdrie	1039	55.86602	-3.98025	456
+an ardeven	1	Erdeven	1022	47.6422	-3.15662	344
+an arvor	1	Larmor-Plage	1022	47.70646	-3.38339	396
+an arvor baden	1	Larmor-Baden	1022	47.58724	-2.89723	301
+an arzhanaou	1	Arzano	1022	47.90116	-3.4404	315
+an ba	0	An Bá	3763	14.98333	108.85	352
+an baile meanach	1	Ballymena	1040	54.86357	-6.27628	446
+an baile nua	1	New Buildings	1040	54.9603	-7.35581	353
+	1	Newtown Trim	1329	53.55611	-6.77	353
+	1	Newtown Cunningham	1327	54.99639	-7.51917	303
+an bhlarna	1	Blarney	1328	51.93333	-8.56667	341
+an bhrataslaiv	1	Bratislava	3181	48.14816	17.10674	593
+an bhruiseil	1	Brussels	257	50.85045	4.34878	631
+an bien	0	An Biên	3754	9.81532	105.06366	100
+an bothar bui	1	Enfield	1329	53.41419	-6.83229	351
+an bun beag doiri beaga	1	Derrybeg	1327	55.08333	-8.28944	319
+an cabhan	1	Cavan	1327	53.99083	-7.36056	407
+an caislean nua	1	Newcastle	1040	54.21804	-5.88979	387
+	1	Newcastle West	1328	52.44917	-9.06111	382
+	1	Newcastle	1329	53.30111	-6.50222	343
+an caislean nua thiar	1	Newcastle West	1328	52.44917	-9.06111	382
+an caislean riabhach	1	Castlereagh	1040	54.5735	-5.88472	475
+	1	Castlerea	1330	53.77258	-8.50307	330
+an caisteal nuadh	1	Newcastle upon Tyne	1038	54.97328	-1.61396	548
+an cching	1	Anqing	617	30.51365	117.04723	591
+an ceide	1	Keady	1040	54.25	-6.7	350
+an chabrach	1	Cabra	1329	53.36694	-6.29444	364
+an charraig dhubh	1	Blackrock	1329	53.3015	-6.1778	395	Dún Laoghaire-Rathdown
+an chathair	1	Cahir	1328	52.37694	-7.92167	356
+an chau	0	An Châu	3758	21.33465	106.84934	100
+	0	An Châu	3754	10.44559	105.38622	100

@@ -1,0 +1,1288 @@
+#9b12d0181f73
+an chen	1	Qingyang	624	29.52743	107.20071	421
+an chi	1	Anxi	626	25.05706	118.18203	100
+an chi hsien	1	Anxi	626	25.05706	118.18203	100
+an chiang	1	Anjiang	623	27.31944	110.10306	474
+an chiang chen	1	Anjiang	623	27.31944	110.10306	474
+an chiang tun	1	Luanping	627	40.93966	117.33229	100
+an chiang ying	1	Luanping	627	40.93966	117.33229	100
+an chill	1	Kill	1329	53.25139	-6.59167	353
+an ching	1	Anqing	617	30.51365	117.04723	591
+an ching cheng	1	Anqing	617	30.51365	117.04723	591
+an ching shih	1	Anqing	617	30.51365	117.04723	591
+an chiu	1	Anqiu	622	36.43417	119.1925	556
+an chiu hsien	1	Anqiu	622	36.43417	119.1925	556
+an chorr chriochach	1	Cookstown	1040	54.64305	-6.74595	404
+an chorrchoill	1	Prosperous	1329	53.29028	-6.75389	335
+an chu	1	Anju	614	30.34956	105.45594	100
+an chu chen	1	Anju	624	29.99066	106.03186	432
+an chuil mhor	1	Culmore	1040	55.05	-7.26667	356
+an chulog	1	Coolock	1329	53.3887	-6.19998	312
+an cionn ban	1	Whitehead	1040	54.75371	-5.70933	357
+an clochan	1	Clifden	1330	53.48907	-10.0191	321
+an clochan liath	1	Dungloe	1327	54.95111	-8.35917	307
+an cobh	1	Cobh	1328	51.85046	-8.2948	415
+an comar	1	Comber	1040	54.54937	-5.74379	396
+an crois ghearr	1	Crossgar	1040	54.39675	-5.76061	322
+an daingean	1	Dingle	1328	52.14083	-10.26889	331
+	1	Daingean	1329	53.29611	-7.28944	302
+an damaisc	1	Damascus	3277	33.5102	36.29128	650
+an dinh	1	Đại Đồng	3766	15.87439	108.02133	403
+an don sray	1	Phumĭ Ândong Snay	1630	12.16682	104.66882	381
+an dosenneg	1	Les Touches	1021	47.44249	-1.43097	333
+an dreneg	1	Le Drennec	1022	48.5344	-4.37243	321
+an drinded karnag	1	La Trinité-sur-Mer	1022	47.58586	-3.0305	322
+an dschu	1	Anju	1661	39.61778	125.66472	470
+an dun	1	Macduff	1039	57.67012	-2.49686	361
+	1	Duns	1039	55.77704	-2.34575	343
+	1	Doune	1039	56.18995	-4.05288	325
+an duong	0	An Dương	3771	20.86382	106.6133	100
+	1	Anyang	619	36.096	114.38278	606	36.10° N 114.38° E
+an eaglais bhreac	1	Falkirk	1039	56.0021	-3.78535	455
+an elven	1	Elven	1022	47.73155	-2.59055	358
+an erdeven	1	Erdeven	1022	47.6422	-3.15662	344
+an erge vras	1	Ergué-Gabéric	1022	47.99657	-4.02438	387
+an eskevien	1	Esquibien	1022	48.02506	-4.56139	323
+an fear ban	1	Ferbane	1329	53.26944	-7.82694	307
+an fu chen	1	Anfu	624	29.35937	105.46742	461
+an fu hsien	1	Pingdu	635	27.3863	114.61018	100
+an geal ath	1	Galashiels	1039	55.61458	-2.80695	400
+an gearasdan	1	Fort William	1039	56.81648	-5.11208	420
+an geata ban	1	Whitegate	1328	51.83056	-8.22972	307
+an gort	1	Gort	1330	53.06639	-8.81667	348
+an ha	0	An Hà	3766	15.58333	108.48333	392
+an hae foazer	1	La Haie-Fouassière	1021	47.15546	-1.39927	361
+an hai	0	An Hải	3766	16.06667	108.23333	492
+an haig	1	The Hague	2408	52.07667	4.29861	568
+an havr nevez	1	Le Havre	1023	49.49346	0.10785	527
+an heizeg	1	Orgères	1022	47.99847	-1.66828	350
+an hoa	0	An Hòa	3757	10.29693	105.74435	403
+an hsi	1	Yuanquan	613	40.5	95.8	100
+	1	Anxi	626	25.05706	118.18203	100
+an hsi hsien	1	Yuanquan	613	40.5	95.8	100
+an hsiang	1	Shenliu	623	29.41369	112.16435	476
+an hsiang hsien	1	Shenliu	623	29.41369	112.16435	476
+an hua hsien	1	Dongping	623	28.37713	111.20753	100
+an i hsien	1	Yuncheng	620	35.02306	110.99278	583
+an ignel	1	Inguiniel	1022	47.97712	-3.282	331
+an inse	1	Laytown	1329	53.68194	-6.23917	404
+an intel	1	Étel	1022	47.65773	-3.20098	332
+an jang	1	Anyang	619	36.096	114.38278	606	36.10° N 114.38° E
+an jen	1	Jinjiang	635	28.40051	116.89983	469
+	1	Anren Chengguanzhen	623	26.71413	113.26726	100
+an jen hsien	1	Anren Chengguanzhen	623	26.71413	113.26726	100
+an kahe	1	An Khê	3755	13.95	108.655	491
+an kang hsien	1	Ankang	621	32.68	109.01722	594
+an khanh	1	Anqing	617	30.51365	117.04723	591
+an khe	0	An Khê	3755	13.95	108.655	491
+an kiu	1	Anqiu	622	36.43417	119.1925	556
+an kou	1	Kou’an	615	32.3082	119.87568	100
+an ku	1	Anguo	627	38.42009	115.32357	100
+an kuo	1	Anguo	627	38.42009	115.32357	100
+an kuo cheng	1	Anguo	627	38.42009	115.32357	100
+an kuo cheng kuan	1	Anguo	627	38.42009	115.32357	100
+an kuo hsien	1	Anguo	627	38.42009	115.32357	100
+an lao	0	An Lão	3755	14.61241	108.8899	100
+	0	An Lão	3771	20.82294	106.55575	100
+an leafcois	1	Nicosia	726	35.17284	33.35397	560
+an leargaidh ghallda	1	Largs	1039	55.79629	-4.86337	404
+an leathros	1	Strandhill	1330	54.27194	-8.59333	325
+an liu hsu	1	Anliu	634	23.69824	115.67953	506
+an loc	1	Bình Long	3748	11.64711	106.60586	418
+an longfort	1	Longford	1329	53.72536	-7.79823	404
+an lu	1	Zhongxiang	625	31.16611	112.58306	564
+an lu hsien	1	Anlu	625	31.2575	113.67833	485
+an lung	1	Anlong	616	25.1	105.51667	494
+an lung hsien	1	Anlong	616	25.1	105.51667	494
+an lung pu i tsu miao tsu tzu chih hsien	1	Anlong	616	25.1	105.51667	494
+an mairine	1	Marino	1329	53.37022	-6.23646	374
+an maqurah	1	An Nāqūrah	2669	32.26506	35.20135	319
+an men chen	1	Anmenkou	613	33.27783	105.6269	394
+an men kou chen	1	Anmenkou	613	33.27783	105.6269	394
+an mhagh	1	Eglinton	1040	55.01667	-7.18333	358
+an mota	1	Moate	1329	53.55	-7.71667	344	53.55° N 7.72° W
+	1	Moate	1329	53.39389	-7.71722	344	53.39° N 7.72° W
+an muileann gcearr	0	An Muileann gCearr	1329	53.52466	-7.3385	436
+an mullach	1	Mullagh	1327	53.81306	-6.95139	306
+an nabatiyah at tahta	1	Nabatîyé et Tahta	1746	33.37889	35.48389	508
+an nabi ilyas	0	An Nabī Ilyās	2669	32.18482	35.0176	307
+an nabk	0	An Nabk	3269	34.02403	36.72848	469
+	1	Qurayyat	2873	31.33176	37.34282	501
+an nabk abu nakhlah	1	Qurayyat	2873	31.33176	37.34282	501
+an nadir	1	An Naz̧īr	3815	16.90916	43.26226	100
+an nadirah	0	An Nādirah	3807	14.09628	44.47559	100
+an nadzaf	1	Najaf	1416	32.02594	44.34625	568
+an nadzhaf	1	Najaf	1416	32.02594	44.34625	568
+an nafidah	1	Enfidha	3420	36.13528	10.38083	405
+an nahud	1	An Nuhūd	2926	12.7	28.43333	503
+an naigin	1	Sallynoggin	1329	53.27917	-6.14058	384
+an najaf	1	Najaf	1416	32.02594	44.34625	568
+an najaf al ashraf	1	Najaf	1416	32.02594	44.34625	568
+an najaylah	0	An-Najaylah	911	31.4071	26.5832	430
+an najd	0	An Najd	3804	14.42152	45.29596	100
+an najdah	0	An Najdah	2469	20.85002	58.71789	325
+an najmah	0	An Najmah	2724	25.26704	51.54322	434
+an nakura	1	En Nâqoûra	1743	33.11806	35.13972	440
+an namah	1	Néma	2148	16.61702	-7.25649	478
+an naqura	1	An Nāqūrah	2669	32.26506	35.20135	319
+an naqurah	0	An Nāqūrah	2669	32.26506	35.20135	319
+	1	En Nâqoûra	1743	33.11806	35.13972	440
+an nas	1	Naas	1329	53.21583	-6.66694	432
+an nasariya	1	An Nāşirīyah	1889	32.63278	12.87361	432
+an nashabiyah	0	An Nashābīyah	3269	33.51051	36.48569	100
+an nashshabiyah	1	An Nashābīyah	3269	33.51051	36.48569	100
+an nasirah	0	An Nāşirah	3274	34.78769	36.28559	100
+	0	An Nāşirah	3812	15.77277	43.80902	100
+an nasiriya	1	Nasiriyah	1403	31.05799	46.25726	575
+an nasiriyah	0	An Nāşirīyah	921	27.20583	31.19639	435
+	0	An Nāşirīyah	1889	32.63278	12.87361	432
+	1	Nasiriyah	1403	31.05799	46.25726	575
+an nasr	0	An Naşr	2668	31.28137	34.30253	379
+an nassariyah	0	An Naşşārīyah	2669	32.23647	35.38711	320
+an nazi	1	Al ‘Annāzah	3271	35.19503	36.06571	100
+an nazir	0	An Naz̧īr	3815	16.90916	43.26226	100
+an nazla ash sharqiya	1	An Nazlah ash Sharqīyah	2669	32.41072	35.10916	318
+an nazlah	0	An Nazlah	2668	31.53333	34.48333	336
+an nazlah ash sharqiyah	0	An Nazlah ash Sharqīyah	2669	32.41072	35.10916	318
+an nazlat ash sharqiyah	1	An Nazlah ash Sharqīyah	2669	32.41072	35.10916	318
+an neidin	1	Kenmare	1328	51.88333	-9.58333	334
+an ngai	1	Xã An Ngãi	3746	10.48333	107.23333	376
+an nhon	0	An Nhơn	3755	13.88579	109.10823	549
+an nimas	0	An Nimas	2872	19.14547	42.12009	438
+an ning	1	Changning	614	28.57773	104.92087	491
+an ning chen	1	Changning	614	28.57773	104.92087	491
+an ning chiao	1	Changning	614	28.57773	104.92087	491
+an ning pu	1	Changning	614	28.57773	104.92087	491
+an nisab	1	Nişāb	3818	14.50743	46.49349	100
+an nkhon	1	An Nhơn	3755	13.88579	109.10823	549
+an nuayiah	1	Nu‘ayjah	2724	25.24617	51.53227	430
+an nubariyah	0	An Nūbārīyah	922	30.6687	30.07391	437
+an nubariyah al jadidah	1	An Nūbārīyah	922	30.6687	30.07391	437
+an nubariyyah	1	An Nūbārīyah	922	30.6687	30.07391	437
+an nuhud	0	An Nuhūd	2926	12.7	28.43333	503
+an numaniyah	0	An Nu‘mānīyah	1413	32.55621	45.41293	504
+an nuqdah	1	An Najdah	2469	20.85002	58.71789	325
+an nusayrat	0	An Nuşayrāt	2668	31.44861	34.3925	456
+an nuwayimah	0	An Nuway‘imah	2669	31.89212	35.43549	309
+an oghmagh	1	Omagh	1040	54.6	-7.3	432
+an omaigh	1	Omagh	1040	54.6	-7.3	432
+an onneg	1	La Fresnais	1022	48.59555	-1.84333	333
+an oriant	1	Lorient	1022	47.74817	-3.37177	476
+an ospital	1	Hôpital-Camfrout	1022	48.32854	-4.24185	325
+an pasaiste	1	Passage West	1328	51.87083	-8.3355	377
+an phointe	1	Warrenpoint	1040	54.10148	-6.25731	389
+an phu	0	An Phú	3754	10.81591	105.09038	100
+an ping cheng kuan	1	Anping	627	38.23143	115.51108	100
+an ping hsien	1	Anping	627	38.23143	115.51108	100
+an port nua	1	Newport	1328	52.71111	-8.40972	326
+an pu	1	Anbu	634	23.44895	116.68092	521
+an rath	1	Charleville	1328	52.35	-8.68333	359
+an rinn	1	Ringsend	1329	53.34194	-6.22639	361
+an roimh	1	Rome	1469	41.89193	12.51133	667
+an ros	0	An Ros	1329	53.52424	-6.10497	397
+an ruadh ghleann	1	Rutherglen	1039	55.82885	-4.21376	449
+an rubha	1	Rhu	1039	56.01667	-4.76667	327
+an san	1	Anshan	631	41.12361	122.99	652
+an san chhi	1	Anshan	631	41.12361	122.99	652
+an sciobairin	1	Skibbereen	1328	51.55	-9.26667	345
+an seanbhabhun	1	Oldbawn	1329	53.27556	-6.3675	399
+an seanchaislean	1	Oldcastle	1329	53.76648	-7.16284	314
+an seanmhullach	1	Castledawson	1040	54.77723	-6.56227	336
+an shan shih	1	Anshan	631	41.12361	122.99	652
+an shun hsien	1	Anshun	616	26.25	105.93333	588
+an shun hsien cheng	1	Anshun	616	26.25	105.93333	588
+an shun shih	1	Anshun	616	26.25	105.93333	588
+an son	1	Anshan	631	41.12361	122.99	652
+an sraidbhaile	1	Stradbally	1329	53.01556	-7.15278	313
+an srath ban	1	Strabane	1040	54.82373	-7.46916	415
+an sruthan fuar	1	Coldstream	1039	55.65111	-2.25295	327
+an ssu	1	Yansi	617	29.82365	118.33792	100
+an sun	1	Anshun	616	26.25	105.93333	588
+an sun chhi	1	Anshun	616	26.25	105.93333	588
+an t ard ruigh	1	Airdrie	1039	55.86602	-3.98025	456
+an t eilean ard	1	Lamlash	1039	55.53358	-5.12956	302
+an t oban	1	Oban	1039	56.41535	-5.47184	391
+an t seann chathair	1	Sanquhar	1039	55.36527	-3.9216	330
+an t sron	1	Troon	1039	55.54359	-4.66335	417
+an t sron reamhar	1	Stranraer	1039	54.90234	-5.02731	402
+an ta	1	Daqing	638	46.58333	125	621
+	1	Anda	638	46.44867	125.30161	526
+an ta chan	1	Anda	638	46.44867	125.30161	526
+an ta chen	1	Anda	638	46.44867	125.30161	526
+an ta hsien	1	Anda	638	46.44867	125.30161	526
+an ta shih	1	Daqing	638	46.58333	125	621
+	1	Anda	638	46.44867	125.30161	526
+an taonach	1	Nenagh	1328	52.86284	-8.19953	400
+an teampall mor	1	Templemore	1328	52.79472	-7.83389	329
+an thi	0	Ân Thi	3768	20.81835	106.09118	100
+an thoi	0	An Thới	3754	10.01914	104.01499	329
+an thuan	1	Anshun	616	26.25	105.93333	588
+an tilh	1	Le Theil-de-Bretagne	1022	47.91994	-1.42973	310
+an tinbhear mor	1	Arklow	1329	52.79443	-6.14958	413
+an ting	1	Dingxi	613	35.57088	104.62303	562
+	1	Wayaobu	621	37.13611	109.65972	506
+an ting hsien	1	Wayaobu	621	37.13611	109.65972	506
+an tiur	1	Newry	1040	54.17841	-6.33739	444
+an to	1	Pagnag	609	32.26986	91.68101	100
+an to mai ma	1	Pagnag	609	32.26986	91.68101	100
+an to mai ma chan	1	Pagnag	609	32.26986	91.68101	100
+an trach	0	An Trạch	3749	9.06861	105.39583	445
+an treou kerne	1	Le Trévoux	1022	47.89474	-3.64169	314
+an treou kernev	1	Le Trévoux	1022	47.89474	-3.64169	314
+an trevou	1	Trévou-Tréguignec	1022	48.81398	-3.35876	316
+an tse	1	Yueyang	620	36.2896	111.91454	100
+	1	Fucheng	620	36.14684	112.23351	100
+an tse cheng	1	Yueyang	620	36.2896	111.91454	100
+an tse hsien	1	Yueyang	620	36.2896	111.91454	100
+an tsionna	1	Shannon	1328	52.70389	-8.86417	401
+an tsu	1	Anci	627	39.4918	116.70358	100
+an tu	1	Antu	639	43.10247	128.90848	477
+an tu hsien	1	Antu	639	43.10247	128.90848	477
+an tu mai	1	Pagnag	609	32.26986	91.68101	100
+an tuc	1	An Khê	3755	13.95	108.655	491
+an tulach	1	Tullow	1329	52.80028	-6.73694	367
+an tung chieh	1	Andongwei	622	35.1294	119.276	100
+an tung hsien	1	Dandong	631	40.12917	124.39472	591
+	1	Xinxing	631	39.86694	124.12304	100
+an tung shih	1	Dandong	631	40.12917	124.39472	591
+an tung wei	1	Andongwei	622	35.1294	119.276	100
+an turball	1	La Turballe	1021	47.34569	-2.50699	364
+an tzu	1	Langfang	627	39.52079	116.71471	594
+	1	Anci	627	39.4918	116.70358	100
+an tzu hsien	1	Anci	627	39.4918	116.70358	100
+an uaimh	1	Navan	1329	53.65278	-6.68139	453
+an uav	1	Navan	1329	53.65278	-6.68139	453
+an uhelgoad	1	Huelgoat	1022	48.36439	-3.74614	325
+an veineis	1	Venice	1462	45.43713	12.33265	471
+an wen chen	1	Ānwén	629	29.05951	120.43768	472
+an wrwakhٹ	1	Onverwacht	3232	5.58983	-55.19462	333
+an yang hsien	1	Anyang	619	36.096	114.38278	606	36.10° N 114.38° E
+an yuan chen	1	Anyuan	613	34.88083	105.27639	461
+an yuan hsien	1	Xinshan	635	25.13784	115.38625	100
+an yuan tschon	1	Anyuan	613	34.88083	105.27639	461
+an ګyzam	1	In Guezzam	860	19.57361	5.76806	385
+ana	1	Anaheim	3656	33.83529	-117.9145	555
+	1	Anié	3310	7.75	1.2	457
+	1	‘Anah	1409	34.36857	41.98194	443
+	1	Anna	3618	33.349	-96.5486	406
+	1	Anna	3633	37.46033	-89.24703	364
+	2	Santa Ana	3656	33.74557	-117.86783	549
+	2	Santa Ana	3255	13.98827	-89.55685	525
+	2	Santa Ana	2549	15.0955	120.767	467
+	2	Santa Ana	3721	7.6429	-72.27636	455	7.64° N 72.28° W
+	2	Santa Ana	2503	-12.86667	-72.71667	440
+	2	Santa Ana	3708	11.06831	-63.92256	428
+	2	Santa Ana	663	9.32125	-74.56848	414
+	2	Santa Ana	2287	30.5412	-111.11882	407
+	2	Santa Ana	1152	16.80582	-89.82708	398
+	2	Santa Ana	678	9.9326	-84.18255	391
+	2	Santa Ana	116	-27.36924	-55.58167	385
+	2	Santa Ana Ixtlahuatzingo (Santa Ana)	2269	18.97056	-99.62361	383
+	2	Santa Ana	2555	18.46986	122.14775	380
+	2	Santa Ana	2552	8.51667	124.78333	376
+	2	Baba Ana	2772	44.96667	26.45	363
+	2	Santa Ana	1232	15.65	-87.06667	355
+	2	Santa Ana	2290	29.03081	-107.47201	348
+	2	Santa Ana	2561	9.19278	125.56444	339
+	2	Guadalupe Santa Ana	2272	18.0914	-98.12079	334
+	2	Santa Ana	117	-30.90069	-57.93194	332
+	2	Santa Ana	2286	21.05917	-101.67583	330	León
+	2	Santa Ana	2275	16.34071	-96.71604	328
+	2	El Cahulote de Santa Ana	2294	19.07611	-101.5825	328
+	2	Santa Ana	2269	18.9875	-99.41333	322
+	2	Arenal Santa Ana	2271	17.78951	-95.77075	319
+	2	Santa Ana	2275	17.05495	-95.08617	313	San Juan Guichicovi
+	2	Santa Ana	2294	19.58222	-100.46889	313
+	2	Molino de Santa Ana	2286	20.82731	-101.34768	310
+	2	Doña Ana	3657	32.38954	-106.8139	309
+	2	Valle de Santa Ana	948	38.36637	-6.7886	308
+	2	Santa Ana	2286	20.37306	-101.1125	306	Valle de Santiago
+	2	Santa Ana	1221	13.93167	-87.27139	303
+	2	Santa Ana	2289	22.39247	-101.47539	303
+	2	Santa Ana	948	39.30823	-5.99027	254
+	2	Santa Ana	2513	-13.0718	-75.14018	194
+	2	Santa Ana	3711	9.3056	-64.65478	100
+	2	Santa Ana	3721	8.11697	-72.02174	100	8.12° N 72.02° W
+ana acozautla	2	Santa Ana Acozautla	2272	18.95556	-98.38306	326
+ana ahuehuepan	2	Santa Ana Ahuehuepan	2273	20.12299	-99.34639	347
+ana amatlan	2	Santa Ana Amatlán	2294	19.1611	-102.53989	362
+ana arriba	2	Santa Ana Arriba	2486	7.93457	-80.36378	301
+ana atzcapotzaltongo	2	Santa Ana Atzcapotzaltongo	2273	19.94471	-99.38548	318
+ana batha	2	Santa Ana Batha	2273	20.37954	-99.19087	322
+ana chapitiro	2	Santa Ana Chapitiro	2294	19.52611	-101.6525	302
+ana chiautempan	2	Santa Ana Chiautempan	2282	19.30661	-98.18773	468
+ana coapan	2	Santa Ana Coapan	2272	18.83109	-97.89167	317
+ana coatepec	2	Santa Ana Coatepec	2272	18.83667	-98.43472	306
+ana de allende	2	Santa Ana de Allende	2273	21.125	-98.98584	320
+ana de guerrero el cascabel	2	Santa Ana de Guerrero (El Cascabel)	2294	19.27639	-100.44139	307
+ana de huaycahuacho	2	Santa Ana de Huaycahuacho	2511	-14.22671	-73.95684	287
+ana de pusa	2	Santa Ana de Pusa	951	39.76238	-4.70904	263
+ana de tusi	2	Santa Ana de Tusi	2509	-10.47201	-76.35526	100
+ana de vuelta larga	2	Santa Ana de Vuelta Larga	884	-1.20784	-80.37059	411
+ana de yacuma	2	Santa Ana de Yacuma	354	-13.74406	-65.42688	411
+ana de yusguare	2	Santa Ana de Yusguare	1234	13.30056	-87.11389	326
+ana del pilar	2	Santa Ana del Pilar	2285	25.70927	-103.30869	310
+ana del valle	2	Santa Ana del Valle	2275	16.99478	-96.47144	330
+ana hueytlalpan	2	Santa Ana Hueytlalpan	2273	20.17104	-98.31038	376
+ana huista	2	Santa Ana Huista	1144	15.68085	-91.82005	330
+ana ixtlahuaca santa ana ixtlahuacingo	2	Santa Ana Ixtlahuaca (Santa Ana Ixtlahuacingo)	2269	19.58472	-99.8875	366
+ana ixtlahuacingo	2	Santa Ana Ixtlahuaca (Santa Ana Ixtlahuacingo)	2269	19.58472	-99.8875	366
+ana ixtlahuatzingo santa ana	2	Santa Ana Ixtlahuatzingo (Santa Ana)	2269	18.97056	-99.62361	383
+ana jilotzingo	2	Santa Ana Jilotzingo	2269	19.45531	-99.48863	382	Otzolotepec
+	2	Santa Ana Jilotzingo	2269	19.5391	-99.39708	296	Jilotzingo
+ana khatun	0	Ānā Khātūn	1420	38.1533	46.2565	392
+ana la ladera	2	Santa Ana la Ladera	2269	19.59583	-99.87	351
+ana la real	2	Santa Ana la Real	947	37.86245	-6.72385	100
+ana mancera	2	Isaac Arriaga (Santa Ana Mancera)	2294	20.24583	-101.49361	334
+ana maria la rinconada	2	La Rinconada Ana Maria (La Rinconada)	2504	-14.63392	-69.44694	409
+ana marija	1	Anna Maria	3621	27.53115	-82.73343	323
+ana maya	2	Santa Ana Maya	2294	20.00743	-101.02079	385
+ana mayorazgo	2	Santa Ana Mayorazgo	2269	19.43003	-99.51299	353
+ana necoxtla	2	Santa Ana Necoxtla	2272	18.61312	-98.38307	303
+ana nextlalpan	2	Santa Ana Nextlalpan	2269	19.73996	-99.07317	417
+ana nichi ejido	2	Santa Ana Nichi Ejido	2269	19.58441	-99.98905	309
+ana nopalucan	2	Santa Ana Nopalucan	2282	19.2981	-98.33321	384
+ana pacueco	2	Santa Ana Pacueco	2286	20.34722	-102.01583	400
+ana sushi	1	Santa Clara Pueblo	3657	35.96558	-106.08863	301
+ana tlachihualpa	2	Santa Ana Tlachihualpa	2269	19.76729	-98.91091	376
+ana tlacotenco	2	Santa Ana Tlacotenco	2280	19.17569	-98.99788	403
+ana tlapacoyan	2	Santa Ana Tlapacoyan	2275	16.74335	-96.83664	302
+ana tzacuala	2	Santa Ana Tzacuala	2273	20.19712	-98.20304	362
+ana v slov goricah	2	Sv. Ana v Slov. Goricah	3004	46.64917	15.84417	222
+ana xalmimilulco	2	Santa Ana Xalmimilulco	2272	19.21287	-98.38207	421
+ana zegache	2	Santa Ana Zegache	2275	16.83751	-96.72754	342
+ana zicatecoyan	2	Santa Ana Zicatecoyan	2269	18.57167	-100.22	319
+ana zirosto	2	Santa Ana Zirosto	2294	19.53482	-102.32321	322
+anaaon	1	San Francisco	2561	9.77694	125.42472	100	9.78° N 125.42° E
+anaapa	1	Anapa	2821	44.89497	37.31623	473
+anaashash	1	Santa Clara Pueblo	3657	35.96558	-106.08863	301
+anaataskiaki	1	Grants	3657	35.1476	-107.85261	397
+anab	1	‘Aynab	3265	35.42843	36.24023	390
+anaba	1	Annaba	863	36.9	7.76667	553
+anabar	0	Anabar	2446	-0.50845	166.95326	259
+anaberg bukholc	1	Annaberg-Buchholz	745	50.57953	13.00627	436
+anabergas buchholcas	1	Annaberg-Buchholz	745	50.57953	13.00627	436
+anabolu	1	Náfplio	1123	37.56863	22.80691	416
+anabra	1	Anávra	1126	39.18996	22.09308	306
+anabrg bwkhhwlts	1	Annaberg-Buchholz	745	50.57953	13.00627	436
+anabta	0	‘Anabtā	2669	32.30792	35.11693	385
+anabtah	1	‘Anabtā	2669	32.30792	35.11693	385
+anaburg	1	Annaburg	752	51.73298	13.04729	355
+anacapri	0	Anacapri	1461	40.5517	14.21225	381
+anacetaba	1	São Gonçalo do Amarante	365	-3.60722	-38.96833	469
+anachaim	1	Anaheim	3656	33.83529	-117.9145	555
+anaclet de lessard	2	Saint-Anaclet-de-Lessard	470	48.46564	-68.41607	348
+anacleto canabal 2da seccion	0	Anacleto Canabal 2da. Sección	2281	17.97556	-93.02417	371
+anacleto canabal 3ra seccion	0	Anacleto Canabal 3ra. Sección	2281	18.0183	-92.98992	341
+anaco	0	Anaco	3711	9.42958	-64.46428	514
+anaconda	0	Anaconda	3664	46.12854	-112.94226	397
+anaconda deer lodge	1	Anaconda	3664	46.12854	-112.94226	397
+anaconda deer lodge county	1	Anaconda	3664	46.12854	-112.94226	397
+anacortes	0	Anacortes	3663	48.5126	-122.61267	426
+anacostia	0	Anacostia	3631	38.8665	-76.98386	407
+anadarko	0	Anadarko	3638	35.07256	-98.24366	383
+anadia	0	Anadia	366	-9.68444	-36.30417	424
+	0	Anadia	2685	40.43841	-8.43352	100
+	2	Limoeiro de Anadia	366	-9.74056	-36.50278	440
+anadie	1	Anadia	2685	40.43841	-8.43352	100
+anadija	1	Anadia	2685	40.43841	-8.43352	100
+anadir	1	Anadyr	2859	64.73424	177.5103	419
+anadira	1	Anadyr	2859	64.73424	177.5103	419
+anadirj	1	Anadyr	2859	64.73424	177.5103	419
+anado	1	Anadyr	2859	64.73424	177.5103	419
+anadol	1	Dolyns’ke	3591	45.46878	28.32553	343
+anadolka	1	Dolyns’ke	3591	45.46878	28.32553	343
+anadolu hissari	1	Anadoluhisarı	3503	41.08737	29.07094	312
+anadolu kavak	1	Anadolukavağı	3503	41.17418	29.08908	318
+anadoluhisari	0	Anadoluhisarı	3503	41.08737	29.07094	312
+anadolukavagi	0	Anadolukavağı	3503	41.17418	29.08908	318
+anadon	0	Anadón	956	40.98225	-0.98367	146
+anador	1	Anadyr	2859	64.73424	177.5103	419
+anadray	1	Anandravy	1992	-22.9	47.36667	360
+anadyr	0	Anadyr	2859	64.73424	177.5103	419
+anadyris	1	Anadyr	2859	64.73424	177.5103	419
+anadyrsk	1	Anadyr	2859	64.73424	177.5103	419
+anaes	1	Jokiniemi	989	60.5665	26.45833	380	Loviisa
+	1	Jokiniemi	989	60.29826	25.05677	314	Helsinki sub-region
+anafi	0	Anáfi	1128	36.35	25.76667	100
+	1	Casablanca	1902	33.58831	-7.61138	656
+anaflystos	1	Anávyssos	1130	37.73414	23.94389	379
+anag up	1	Anak	1663	38.51083	125.49417	430
+anage	0	Anagé	369	-14.61222	-41.13556	433
+anagni	0	Anagni	1469	41.7435	13.15542	396
+anagnia	1	Anagni	1469	41.7435	13.15542	396
+anagola	1	Anahola	3667	22.14226	-159.31388	335
+anah	0	‘Anah	1409	34.36857	41.98194	443
+anah al jadidah	1	‘Anah	1409	34.36857	41.98194	443
+anahadgarh	1	Barnāla	1383	30.37451	75.5487	507
+anahaima	1	Anaheim	3656	33.83529	-117.9145	555
+anahawan	0	Anahawan	2546	10.3429	124.8782	342	Province of Leyte
+	0	Anahawan	2546	10.27722	125.2625	100	Province of Southern Leyte
+anahaym	1	Anaheim	3656	33.83529	-117.9145	555
+anaheim	0	Anaheim	3656	33.83529	-117.9145	555
+anaheimas	1	Anaheim	3656	33.83529	-117.9145	555
+anahim lake	0	Anahim Lake	467	52.46652	-125.3066	318
+anahola	0	Anahola	3667	22.14226	-159.31388	335
+anahuac	0	Anáhuac	2276	27.24123	-100.13337	422
+	0	Anahuac	2271	22.20275	-97.85506	415
+	0	Anáhuac	2267	25.77676	-97.77591	356
+	0	Anahuac	3618	29.773	-94.6827	337
+	1	Colonia Anáhuac	2290	28.48395	-106.74535	400
+anahuac toriles	2	San Luis Anáhuac (Toriles)	2269	19.79679	-99.40029	319
+anahy	0	Anahy	376	-24.64417	-53.13472	347
+anaimalai	0	Anaimalai	1363	10.58303	76.93441	424
+anaimalais	1	Anaimalai	1363	10.58303	76.93441	424
+anaime	0	Anaime	653	4.39639	-75.445	441
+anaiyur	0	Ānaiyūr	1363	9.96152	78.1118	481
+anaiza	1	Al ‘Unayzah	2724	25.33759	51.50953	430
+anajas	0	Anajás	363	-0.98667	-49.94	447
+anajatuba	0	Anajatuba	362	-3.26444	-44.61972	440
+anajaz	1	Anajás	363	-0.98667	-49.94	447
+anaje	1	Anagé	369	-14.61222	-41.13556	433
+anak	0	Anak	1663	38.51083	125.49417	430
+	1	‘Inak	2869	26.51959	50.02715	430
+anak bukit	0	Anak Bukit	2953	1.34067	103.77301	436
+	0	Anak Bukit	2299	6.184	100.37752	422
+anak up	1	Anak	1663	38.51083	125.49417	430
+anaka	0	Anaka	3613	2.60114	31.94749	438
+	1	Anak	1663	38.51083	125.49417	430
+anakan	0	Anakan	2552	8.84778	125.15139	358
+anakao	0	Anakao	1978	-23.66667	43.65	348
+anakapalle	0	Anakapalle	1371	17.69134	83.00395	494
+anakaputhur	0	Anakaputhur	1363	12.9828	80.1264	438
+anakara	1	Ankara	3478	39.91987	32.85427	685
+anakasia	0	Anakasiá	1126	39.38112	22.97484	301
+anakhajm	1	Anaheim	3656	33.83529	-117.9145	555
+anakhatoon	1	Ānā Khātūn	1420	38.1533	46.2565	392
+anakhola	1	Anahola	3667	22.14226	-159.31388	335
+anakikro	0	Anakikro	575	7.56667	-3.33333	313
+anakleto kanabal 2da sekson	1	Anacleto Canabal 2da. Sección	2281	17.97556	-93.02417	371
+anakleto kanabal 3ra sekson	1	Anacleto Canabal 3ra. Sección	2281	18.0183	-92.98992	341
+anaklia	0	Anaklia	1050	42.39302	41.56227	312
+anaklija	1	Anaklia	1050	42.39302	41.56227	312
+anakliya	1	Anaklia	1050	42.39302	41.56227	312
+anako	1	Anaco	3711	9.42958	-64.46428	514
+anakonda	1	Anaconda	3664	46.12854	-112.94226	397
+anakortes	1	Anacortes	3663	48.5126	-122.61267	426
+anakortus	1	Anacortes	3663	48.5126	-122.61267	426
+anakostija	1	Anacostia	3631	38.8665	-76.98386	407
+anakriya	1	Anaklia	1050	42.39302	41.56227	312
+anaku	0	Anaku	2372	6.46875	6.92893	100
+analalava	0	Analalava	1988	-14.63333	47.75	402
+analandia	0	Analândia	373	-22.12639	-47.66306	367
+analaska	1	Unalaska	3662	53.87413	-166.53408	365
+analco	2	Santiago Analco	2269	19.33085	-99.45213	354
+	2	Analco de Ponciano Arriaga (Santa Cruz Analco)	2272	19.26444	-98.50028	340
+	2	Colonia Agrícola Analco	2269	19.34972	-99.475	324
+	2	Primera de Analco	2269	18.9025	-99.77556	319
+	2	San Miguel Analco	2272	19.18087	-98.33933	317
+analco de ponciano arriaga santa cruz analco	0	Analco de Ponciano Arriaga (Santa Cruz Analco)	2272	19.26444	-98.50028	340
+analko de ponsiano arriaga santa krus analko	1	Analco de Ponciano Arriaga (Santa Cruz Analco)	2272	19.26444	-98.50028	340
+anam	2	Batu Anam	2303	2.5825	102.711	434
+anama	0	Anamã	368	-3.57972	-61.40417	401
+anamakro	0	Anamakro	573	7.35949	-4.00119	310
+anamalai	1	Anaimalai	1363	10.58303	76.93441	424
+anamalainagar	1	Annāmalainagar	1363	11.4	79.73333	421
+anamalais	1	Anaimalai	1363	10.58303	76.93441	424
+anaman	1	Anamã	368	-3.57972	-61.40417	401
+anamas	0	Anamas	3460	37.76667	30.8	347
+anambongan	0	Anambongan	2548	15.86634	120.38858	340
+anamizu	0	Anamizu	1541	37.23333	136.9	425
+anamoros	0	Anamorós	3261	13.74056	-87.87361	343
+anamosa	0	Anamosa	3648	42.10834	-91.28516	374
+anamur	0	Anamur	3484	36.07508	32.83691	476
+anan	0	Anan	1527	33.91667	134.65	485
+	1	Annan	1039	54.98839	-3.25647	394
+	1	Awano	1545	35.35	137.8	363
+	2	Bayt ‘Anān	2669	31.85069	35.11248	360
+anan chhi	1	Anan	1527	33.91667	134.65	485
+ananas	0	Ananás	361	-6.36528	-48.07278	403
+ananbin	0	Ananbin	2102	16.91318	96.13335	393
+anand	0	Anand	1378	22.55251	72.9552	532
+anand nagar	0	Anand Nagar	1386	26.22405	90.22655	331
+ananda	0	Ananda	573	7.28333	-4.26667	358
+anandanagar	0	Anandanagar	1388	23.8087	91.31299	414
+anandapur	0	Ānandapur	249	23.83542	90.26073	398
+anandejl	1	Annandale	3619	38.83039	-77.19637	461
+	1	Annandale	3649	45.26274	-94.12443	352
+	1	Annandale	3637	40.64093	-74.88128	323
+anandnagar	0	Anandnagar	1366	27.10062	83.27156	405
+anandpar	0	Anandpar	1378	22.322	70.84556	413
+anandpur	0	Anandpur	1387	21.21411	86.12492	460
+	0	Anandpur	1383	31.23926	76.50253	421
+anandpur sahib	1	Anandpur	1383	31.23926	76.50253	421
+anandravj	1	Anandravy	1992	-22.9	47.36667	360
+anandravy	0	Anandravy	1992	-22.9	47.36667	360
+ananea	0	Ananea	2504	-14.67851	-69.53514	100
+ananev	1	Ananyiv	3591	47.71975	29.95711	389
+ananguie	0	Ananguié	578	6.22299	-3.77333	411
+ananias	2	Tenente Ananias	364	-6.46765	-38.1794	404
+ananindeua	0	Ananindeua	363	-1.36556	-48.37222	573
+ananiv	1	Ananyiv	3591	47.71975	29.95711	389
+ananjew	1	Ananyiv	3591	47.71975	29.95711	389
+anansha	1	Kommunizm	3416	37.61185	61.92482	323
+anansko	1	Añasco	2598	18.28273	-67.13962	379
+anantabati	0	Anantabati	1385	22.63688	88.14578	396
+anantapour	1	Anantapur	1371	14.67784	77.60813	543
+anantapur	0	Anantapur	1371	14.67784	77.60813	543
+anantapuram	0	Anantapuram	1363	12.11861	79.3822	384
+anantapuramu	1	Anantapur	1371	14.67784	77.60813	543
+anantapure	1	Anantapur	1371	14.67784	77.60813	543
+anantir	1	Anadyr	2859	64.73424	177.5103	419
+anantnag	0	Anantnag	1362	33.73068	75.15418	518
+anantnagas	1	Anantnag	1362	33.73068	75.15418	518
+anantpur	0	Anantpur	1369	19.93289	75.01235	379
+ananyiv	0	Ananyiv	3591	47.71975	29.95711	389
+anao	0	Anao	2549	15.1415	120.69136	367	Province of Pampanga
+	0	Anao	1165	13.5289	144.9182	338
+	0	Anao	2549	15.7291	120.6253	100	Province of Tarlac
+anaoan	1	San Francisco	2561	9.77694	125.42472	100	9.78° N 125.42° E
+anaoaon	1	San Francisco	2561	9.77694	125.42472	100	9.78° N 125.42° E
+anap	1	Anapa	2821	44.89497	37.31623	473
+anapa	0	Anapa	2821	44.89497	37.31623	473
+	1	Ayapa	2281	18.22315	-93.1121	375
+anapalis	1	Annapolis	3626	38.97859	-76.49184	461
+anapasso	1	Quicabo	98	-8.30899	13.83204	404
+anape	1	Anapa	2821	44.89497	37.31623	473
+	1	Annépé	578	5.90612	-3.76986	375
+anaphe	1	Anáfi	1128	36.35	25.76667	100
+anaphi	1	Anáfi	1128	36.35	25.76667	100
+anapia	0	Anapia	2504	-16.31381	-68.85291	100
+anapoima	0	Anapoima	641	4.55099	-74.53517	370
+anapoles	1	Annapolis	3626	38.97859	-76.49184	461
+anapoli	1	Annapolis	3626	38.97859	-76.49184	461
+anapolis	0	Anápolis	381	-16.32667	-48.95278	550
+	1	Simão Dias	371	-10.73833	-37.81111	463
+	1	Annapolis	3626	38.97859	-76.49184	461
+	1	Analândia	373	-22.12639	-47.66306	367
+anapolisa	1	Annapolis	3626	38.97859	-76.49184	461
+anapoliso	1	Annapolis	3626	38.97859	-76.49184	461
+anapskaja	1	Anapskaya	2821	44.89671	37.386	415
+anapskaya	0	Anapskaya	2821	44.89671	37.386	415
+anapu	0	Anapu	363	-3.47222	-51.19778	446
+anapurus	0	Anapurus	362	-3.67167	-43.11611	414
+anar	0	Anār	1439	30.87066	55.27025	419
+	1	Inari	985	68.90596	27.02881	385
+	2	Bāb Anār	1441	28.9752	53.21667	385
+anar dara	1	Anār Darah	33	32.7587	61.65397	400
+anar darah	0	Anār Darah	33	32.7587	61.65397	400
+anar darrah	1	Anār Darah	33	32.7587	61.65397	400
+anar darreh	1	Anār Darah	33	32.7587	61.65397	400
+anar drہ	1	Anār Darah	33	32.7587	61.65397	400
+anar e milas	2	Bāgh Anār-e Mīlās	1435	31.48247	50.76492	350
+anar marz	0	Anār Marz	1419	36.70582	52.85163	316
+anarak	0	Anārak	1428	33.31077	53.69947	328
+anarcs	0	Anarcs	1267	48.17642	22.11167	331
+anardara	1	Anār Darah	33	32.7587	61.65397	400
+anardarra	1	Anār Darah	33	32.7587	61.65397	400
+anarestan	0	Anārestān	1440	28.0307	52.06186	353
+anargyroi	2	Ágioi Anárgyroi	1130	38.03013	23.72379	453
+anari	2	Vale do Anari	384	-9.85744	-62.17576	406
+anarsa	1	Gürpınar	3503	40.992	28.603	447
+anaru dara	1	Anār Darah	33	32.7587	61.65397	400
+anas	1	Jokiniemi	989	60.5665	26.45833	380	Loviisa
+	1	Jokiniemi	989	60.29826	25.05677	314	Helsinki sub-region
+anasco	0	Añasco	2598	18.28273	-67.13962	379
+anasko	1	Añasco	2598	18.28273	-67.13962	379
+anast	1	Maure-de-Bretagne	1022	47.89159	-1.99248	343
+anastacio	0	Anastácio	375	-20.48361	-55.80694	438
+	2	Santo Anastácio	373	-21.97583	-51.65139	425
+anastacios	2	Los Anastacios	2483	8.53027	-82.42295	305
+anastaise	2	Besse-et-Saint-Anastaise	1020	45.51667	2.93333	322
+anastasavan	1	Aygezard	83	39.95436	44.60229	351
+anastasevskaya	1	Anastasiyevskaya	2821	45.21576	37.89258	405
+	1	Vievis	1809	54.77258	24.81129	366
+anastasie sur issole	2	Sainte-Anastasie-sur-Issole	1026	43.34266	6.12493	322
+anastasievka	1	Anastasiyevka	2786	47.56072	38.52837	323
+anastasievskaja	1	Anastasiyevskaya	2821	45.21576	37.89258	405
+anastasijevka	1	Anastasiyevka	2786	47.56072	38.52837	323
+anastasijevskaja	1	Anastasiyevskaya	2821	45.21576	37.89258	405
+anastasiopolis	1	Erzurum	3497	39.90861	41.27694	589
+anastasioupolis	1	Erzurum	3497	39.90861	41.27694	589
+anastasiyevka	0	Anastasiyevka	2786	47.56072	38.52837	323
+	1	Anastasiyevskaya	2821	45.21576	37.89258	405
+anastasiyevskaya	0	Anastasiyevskaya	2821	45.21576	37.89258	405
+anastassijewskaja	1	Anastasiyevskaya	2821	45.21576	37.89258	405
+anastassjewska	1	Anastasiyevka	2786	47.56072	38.52837	323
+anastasupolis	1	Erzurum	3497	39.90861	41.27694	589
+anastasyevka	1	Anastasiyevka	2786	47.56072	38.52837	323
+anat kama	1	Nizhnekamsk	2811	55.63794	51.81502	537
+anat maktama	1	Nizhnyaya Maktama	2811	54.86356	52.4281	403
+anata	0	‘Anātā	2669	31.80924	35.25902	408
+anatoli	0	Anatolí	1131	39.63531	20.86578	408
+	2	Néa Anatolí	1122	35.0092	25.6617	301
+anatoli kavagi	1	Anadolukavağı	3503	41.17418	29.08908	318
+anatoli kavak	1	Anadolukavağı	3503	41.17418	29.08908	318
+anatoliko	0	Anatolikó	1132	40.66152	22.7119	341
+anatoliko italiko ispaniko charlem	1	East Harlem	3645	40.79472	-73.9425	476
+anatolikon	1	Anatolikó	1132	40.66152	22.7119	341
+anatot	1	‘Anātā	2669	31.80924	35.25902	408
+	1	‘Almon	2669	31.83193	35.29687	314
+anatri tura	1	Nizhnyaya Tura	2825	58.62369	59.8523	435
+anatuja	1	Añatuya	130	-28.4602	-62.83354	431
+anatuya	0	Añatuya	130	-28.4602	-62.83354	431
+anatwot	1	‘Almon	2669	31.83193	35.29687	314
+anau	0	Anau	2521	-16.50148	-151.72135	315
+	1	Änew	3413	37.88754	58.51596	446
+	2	Te Anau	2462	-45.41667	167.71667	347
+anauak	1	Anáhuac	2276	27.24123	-100.13337	422
+	1	Anahuac	2271	22.20275	-97.85506	415
+	1	Anáhuac	2267	25.77676	-97.77591	356
+	1	Anahuac	3618	29.773	-94.6827	337
+anaud	1	Anand	1378	22.55251	72.9552	532
+anaurilandia	0	Anaurilândia	375	-22.1875	-52.71778	388
+anava	1	’Unābah	48	35.23251	69.37719	100
+anavak	1	Anahuac	3618	29.773	-94.6827	337
+anavank	1	Ohanavan	90	40.3485	44.38717	344
+anavissos	1	Anávyssos	1130	37.73414	23.94389	379
+anavra	0	Anávra	1126	39.18996	22.09308	306
+anavyssos	0	Anávyssos	1130	37.73414	23.94389	379
+anawa	1	’Unābah	48	35.23251	69.37719	100
+anawah	1	’Unābah	48	35.23251	69.37719	100
+anaya	0	Anaya	959	40.99184	-4.3095	217
+	2	Santiago de Anaya	2273	20.38252	-98.96404	335
+	2	General Pedro María Anaya	2273	20.15549	-99.34818	319
+	2	Colonia Pedro María Anaya	2286	20.52611	-100.87778	319
+anaya de alba	0	Anaya de Alba	959	40.72828	-5.49266	246
+anayazi	0	Anayazı	3466	36.32107	36.19061	338
+anaڈyr	1	Anadyr	2859	64.73424	177.5103	419
+anb	1	Anniston	3617	33.65983	-85.83163	435
+anbalsnes	1	Åndalsnes	2423	62.56749	7.68709	338
+anbar	1	Ambar	3459	37.85305	40.52798	371
+	2	Barf Anbār	1428	33.00315	50.19366	373
+anbar alum	0	Anbār Ālūm	1424	37.1331	54.61968	385
+anbar koyu	1	Ambar	3459	37.85305	40.52798	371
+anbar olom	1	Anbār Ālūm	1424	37.1331	54.61968	385
+anbar olum	1	Anbār Ālūm	1424	37.1331	54.61968	385
+anbarabad	0	‘Anbarābād	1439	28.4759	57.848	426
+anbaran	0	‘Anbarān	1431	38.4875	48.43194	376
+anbarci	1	Ambar	3459	37.85305	40.52798	371
+anbei	1	Anfu	624	29.35937	105.46742	461
+anberes	1	Antwerp	255	51.22047	4.40026	572
+anberg	1	Amberg	747	49.44287	11.86267	465	Upper Palatinate
+anbi	0	Anbī	1422	37.5162	44.7657	310
+anbon	1	Hennebont	1022	47.80479	-3.27812	416
+anbu	0	Anbu	634	23.44895	116.68092	521
+anbu zhen	1	Anbu	634	23.44895	116.68092	521
+anbyon	1	Anbyŏn-ŭp	1660	39.0425	127.52389	450
+anbyon up	0	Anbyŏn-ŭp	1660	39.0425	127.52389	450
+anc	1	Anchorage	3662	61.21806	-149.90028	546
+anca	0	Ançã	2688	40.27161	-8.5209	342
+ancahuasi	0	Ancahuasi	2503	-13.45737	-72.30042	100
+ancano del parko	1	Anzano del Parco	1466	45.77006	9.19752	321
+ancara	1	Ankara	3478	39.91987	32.85427	685
+ancarano	0	Ancarano	1471	42.83767	13.74662	298
+	1	Ankaran	3165	45.57902	13.73616	352
+ancaria	1	Ankaran	3165	45.57902	13.73616	352
+ancaster	0	Ancaster	469	43.21806	-79.98716	461
+	0	Ancaster	1038	52.98276	-0.53593	312
+ancasti	0	Ancasti	137	-28.81264	-65.50069	349
+ancell	1	Scott City	3634	37.21672	-89.52453	366
+ancenesium	1	Ancenis	1021	47.36667	-1.16667	389
+ancenis	0	Ancenis	1021	47.36667	-1.16667	389
+anceranana	1	Antsiranana	1986	-12.31732	49.29188	514
+ancerville	0	Ancerville	1018	48.63574	5.02091	344
+ancerville gue	1	Ancerville	1018	48.63574	5.02091	344
+anchang tung	1	Anhchanh Rung	1630	12.35209	104.42551	373
+anchanh bung	1	Anhchanh Rung	1630	12.35209	104.42551	373
+ancharakandy	0	Ancharakandy	1379	11.8841	75.48501	436
+anchau	0	Anchau	2356	10.96245	8.39233	419
+anchayacu	0	Anchayacu	874	0.95464	-79.05901	100
+anchekrak	1	Kamyanka	3601	46.81654	31.67286	316
+ancheto	1	Āreka	968	7.06667	37.7	493
+anchialo	1	Pomorie	284	42.56326	27.62986	414
+anchialos	1	Pomorie	284	42.56326	27.62986	414
+	2	Néa Anchiálos	1126	39.28015	22.81819	377
+anchiano	1	Anchione	1470	43.82612	10.75844	309
+anchieta	0	Anchieta	379	-20.80583	-40.64556	448
+	0	Anchieta	374	-26.53444	-53.33139	377
+	1	Piatã	369	-13.15194	-41.77278	423
+anchihuay	0	Anchihuay	2511	-12.86429	-73.58277	100
+anchijelo	1	Pomorie	284	42.56326	27.62986	414
+anchilejo	1	Pomorie	284	42.56326	27.62986	414
+anchione	0	Anchione	1470	43.82612	10.75844	309
+anchokrak	1	Bessarabske	3591	46.18757	29.14635	376
+anchonga	0	Anchonga	2513	-12.91307	-74.69135	246
+anchor point	0	Anchor Point	3662	59.77667	-151.83139	329
+anchorage	0	Anchorage	3662	61.21806	-149.90028	546
+	0	Anchorage	3624	38.26674	-85.53302	339
+anchovj	1	Anchovy	1495	18.4103	-77.93166	362
+anchovy	0	Anchovy	1495	18.4103	-77.93166	362
+anchovy station	1	Anchovy	1495	18.4103	-77.93166	362
+anchuelo	0	Anchuelo	963	40.46527	-3.26838	274
+anchuras	0	Anchuras	951	39.48059	-4.83381	100
+anci	0	Anci	627	39.4918	116.70358	100
+	1	Langfang	627	39.52079	116.71471	594
+anciaes	2	Carrazeda de Anciães	2676	41.24247	-7.30721	381
+anciao	1	Ansião	2678	39.91177	-8.43568	314
+ancien etablissement de fale	1	Fale old settlement	3396	-9.38516	-171.24675	211
+ancien prozi	0	Ancien-Prozi	566	7.66885	-6.96881	449
+ancient corinth	1	Arkhaía Kórinthos	1123	37.90953	22.88353	329
+ancient oaks	0	Ancient Oaks	3639	40.54732	-75.58935	382
+ancient olympia	1	Archaía Olympía	1125	37.64788	21.6271	405
+anciguacaro	1	Ansihuacuaro	2294	20.20085	-101.80627	307
+ancihuacaro	1	Ansihuacuaro	2294	20.20085	-101.80627	307
+ancin	0	Ancín	958	42.66047	-2.18885	261
+	1	Anqing	617	30.51365	117.04723	591
+ancing	1	Anqing	617	30.51365	117.04723	591
+	1	Anzing	747	48.15171	11.8533	355
+ancingas	1	Anqing	617	30.51365	117.04723	591
+ancio	1	Anzio	1469	41.45263	12.62157	466
+ancirabe	1	Antsirabe	1981	-19.86586	47.03333	542
+anciu	1	Anqiu	622	36.43417	119.1925	556
+anciyevskiy	1	Andzhiyevskiy	2805	44.23889	43.08556	383
+ancizes	2	Les Ancizes	1020	45.92524	2.81265	326
+ancizes comps	1	Les Ancizes	1020	45.92524	2.81265	326
+anco	1	La Esmeralda	2513	-12.68278	-74.58738	100
+ancoin	1	Saint-Paul-de-Varces	1020	45.07175	5.64247	330
+ancoisne	2	Houplin-Ancoisne	1016	50.56284	3.00251	357
+ancokhikhi	1	Antsohihy	1988	-14.87959	47.98751	461
+ancokhimbondrona	1	Antsohimbondrona	1986	-13.08333	48.85	451
+ancon	0	Ancón	2488	8.96015	-79.5514	432
+	2	San José de Ancón	893	-1.75991	-80.76901	100
+ancon xoconoxtle de arriba	2	El Recuerdo de Ancón (Xoconoxtle de Arriba)	2286	20.63806	-101.12694	338
+ancona	0	Ancona	1472	43.60717	13.5103	495
+	2	Le Grazie di Ancona	1472	43.60081	13.51529	351
+	2	Pinocchio di Ancona	1472	43.58986	13.49413	323
+ancone	0	Ancône	1020	44.58107	4.72711	302
+	1	Ancona	1472	43.60717	13.5103	495
+anconn a	1	Ancona	1472	43.60717	13.5103	495
+ancora	1	Vila Praia de Âncora	2686	41.81098	-8.85255	370
+ancoraria	1	Anchorage	3662	61.21806	-149.90028	546
+ancroft	0	Ancroft	1038	55.7	-2	100
+ancud	0	Ancud	594	-41.8707	-73.81622	461
+ancuya	0	Ancuya	650	1.2633	-77.51376	377
+ancy	1	Ancy-sur-Moselle	1018	49.05689	6.05775	317
+ancy le franc	0	Ancy-le-Franc	1025	47.77586	4.16361	304
+ancy sur moselle	0	Ancy-sur-Moselle	1018	49.05689	6.05775	317
+ancyra	1	Ankara	3478	39.91987	32.85427	685
+and	1	Anderson	3628	34.50344	-82.65013	444
+and a quarter	2	Mile and a Quarter	240	13.26597	-59.62207	314
+and belgravia	2	Knightsbridge and Belgravia	1038	51.5044	-0.16675	374
+and c	2	Avenue B and C	3655	32.71904	-114.66005	362
+and clyde	2	United Townships of Dysart – Dudley – Harcourt – Guilford – Harburn – Bruton – Havelock – Eyre and Clyde	469	45.2	-78.41667	386
+and country	2	Town and Country	3634	38.61228	-90.46345	405
+	2	Town and Country	3663	47.72739	-117.42161	369
+and east lealman	2	West and East Lealman	3621	27.81993	-82.68944	434
+and glass	2	Bottle and Glass	3707	13.24031	-61.2742	292
+and mango creek	2	Independence and Mango Creek	464	16.5344	-88.41878	369
+and queen court house	2	King and Queen Court House	3619	37.66986	-76.87746	198
+and rattray	2	Blairgowrie and Rattray	1039	56.59157	-3.34045	395
+and reach	2	Heath and Reach	1038	51.94517	-0.65697	313
+and science complex	2	Irvine Health and Science Complex	3656	33.65803	-117.76525	364
+and shoot	2	Cut and Shoot	3618	30.33327	-95.35799	305
+and snoreham	2	Latchingdon and Snoreham	1038	51.6716	0.72578	308
+anda	0	Anda	638	46.44867	125.30161	526
+	0	Anda	2548	16.2892	119.95	350
+	0	Anda	2550	9.746	124.5767	100
+	1	Daqing	638	46.58333	125	621
+anda shi	1	Anda	638	46.44867	125.30161	526
+anda zhen	1	Anda	638	46.44867	125.30161	526
+andabamba	0	Andabamba	2496	-6.66283	-78.8173	100
+andabil	0	Andabīl	1431	37.63325	48.54678	312
+andac	0	Andaç	3482	37.35537	43.26243	304
+andacolla	1	Andacollo	589	-30.23449	-71.08534	405
+andacollo	0	Andacollo	589	-30.23449	-71.08534	405
+	0	Andacollo	123	-37.17974	-70.66996	342
+andad	1	Andabīl	1431	37.63325	48.54678	312
+andada	0	Andada	1378	21.65588	73.02151	422
+andaet	2	Khsach Andaet	1624	12.2522	105.86726	352
+andaeuk haeb	0	Andaeuk Haeb	1632	12.85926	102.97177	369
+andagua	1	Andahua	2505	-15.49948	-72.35723	100
+andahua	0	Andahua	2505	-15.49948	-72.35723	100
+andahuailas	1	Andahuaylas	2510	-13.65556	-73.38722	424
+andahuailasas	1	Andahuaylas	2510	-13.65556	-73.38722	424
+andahuailillas	1	Andahuaylillas	2503	-13.6725	-71.67944	100
+andahuavlas	1	Andahuaylas	2510	-13.65556	-73.38722	424
+andahuaylas	0	Andahuaylas	2510	-13.65556	-73.38722	424
+andahuaylillas	0	Andahuaylillas	2503	-13.6725	-71.67944	100
+andaine	2	Juvigny-sous-Andaine	1023	48.55194	-0.50878	303
+andaj	1	Hendaye	1015	43.35809	-1.7744	416
+andajes	0	Andajes	2507	-10.79254	-76.90888	280
+andak	2	FELDA Taib Andak	2303	1.7336	103.64521	349
+andakoljas	1	Andacollo	589	-30.23449	-71.08534	405
+andakollo	1	Andacollo	123	-37.17974	-70.66996	342
+andakolo	1	Andacollo	589	-30.23449	-71.08534	405
+andalaly	1	Nozhay-Yurt	2794	43.09437	46.37582	371
+andalan	0	Andalan	2558	5.95944	121.39028	342
+andalely	1	Nozhay-Yurt	2794	43.09437	46.37582	371
+andalen	0	Andalen	2935	57.70039	11.76136	328
+andalfeld	1	Angyalföld	1277	47.54765	19.07973	449
+andalgala	0	Andalgalá	137	-27.58185	-66.31626	416
+andali	0	Andali	1456	39.01281	16.76926	288
+andalia	1	Antalya	3450	36.90812	30.69556	613
+andalmailillas	1	Andahuaylillas	2503	-13.6725	-71.67944	100
+andalo	0	Andalo	1468	46.16649	11.00432	301
+andalo valtellino	0	Andalo Valtellino	1466	46.13599	9.47384	275
+andalsnes	0	Åndalsnes	2423	62.56749	7.68709	338
+andalucia	0	Andalucía	643	4.16983	-76.16716	426
+	2	Fuentes de Andalucía	947	37.46409	-5.34615	387
+	2	La Roda de Andalucía	947	37.20381	-4.77802	363
+andalusia	0	Andalusia	3617	31.30808	-86.48243	396
+	0	Andalusia	3633	41.4392	-90.71764	308
+	1	Jan Kempdorp	3843	-27.92246	24.83051	413
+andalusija	1	Andalusia	3617	31.30808	-86.48243	396
+andaluz	2	Centenera de Andaluz	959	41.50679	-2.71813	152
+andaluzha	1	Andalusia	3617	31.30808	-86.48243	396
+andalyp	1	Yylanly	3415	41.83333	59.65	456
+andalګala	1	Andalgalá	137	-27.58185	-66.31626	416
+andamarca	0	Andamarca	2508	-11.72832	-74.80217	261
+	0	Andamarca	355	-18.77934	-67.50753	100
+	0	Andamarca	2511	-14.38722	-73.96083	100
+	2	Santa Cruz de Andamarca	2507	-11.19498	-76.63402	264
+andanca	1	Andance	1020	45.24059	4.79916	302
+andance	0	Andance	1020	45.24059	4.79916	302
+andancette	0	Andancette	1020	45.24858	4.8086	309
+andang	1	Andong	1670	36.56798	128.72972	519
+andania	0	Andanía	1123	37.26646	21.98478	326
+andankoil east	1	Chinna Āndānkovil	1363	10.9511	78.0681	430
+andankovil	2	Chinna Āndānkovil	1363	10.9511	78.0681	430
+andans	1	Andance	1020	45.24059	4.79916	302
+andanset	1	Andancette	1020	45.24858	4.8086	309
+andansett	1	Andancette	1020	45.24858	4.8086	309
+andapa	0	Andapa	1983	-14.65	49.65	456
+andaquies	2	Belén de los Andaquíes	658	1.41828	-75.87753	360
+andar	1	Andard	1021	47.45659	-0.39752	336
+andarab	0	Andarāb	1420	37.8856	47.518	336
+	1	Banū	46	35.63348	69.26019	100
+andarahy	1	Andaraí	369	-12.80722	-41.33139	412
+andarai	0	Andaraí	369	-12.80722	-41.33139	412
+andarak	0	Andarak	1604	39.76849	69.46398	390
+andarapa	0	Andarapa	2510	-13.52611	-73.36611	264
+andarax	2	Laujar de Andarax	947	36.99516	-2.89033	319
+andaray	0	Andaray	2505	-15.79667	-72.86056	256
+andard	0	Andard	1021	47.45659	-0.39752	336
+andarood	1	Andarvar	1419	36.58239	51.73466	321
+andarud	1	Andarvar	1419	36.58239	51.73466	321
+andarvar	0	Andarvar	1419	36.58239	51.73466	321
+andau	0	Andau	146	47.77441	17.03293	336
+andauajlas	1	Andahuaylas	2510	-13.65556	-73.38722	424
+andaung pech	1	Bar Kaev	1614	13.6862	107.21417	100
+andaung pich	1	Bar Kaev	1614	13.6862	107.21417	100
+andaung por	1	Phumĭ Ândong Poŭthĭ	1619	11.35975	105.80812	370
+andaung tuk	1	Andoung Tuek	1623	11.18369	103.46352	322
+andautonia	1	Zagreb	1245	45.81444	15.97798	612
+andaymarca	0	Andaymarca	2513	-12.31541	-74.63536	250
+ande	0	Andé	568	6.78176	-4.08517	421
+	0	Andé	578	6.04172	-3.95376	349
+	0	Andé	1023	49.23163	1.24088	302
+andecavis	1	Angers	1021	47.47156	-0.55202	523
+andechs	0	Andechs	747	47.97464	11.18279	350
+andehrson	1	Anderson	3634	36.65063	-94.44355	330
+andei	2	Mtito Andei	1557	-2.68987	38.16687	375
+andej	1	Hendaye	1015	43.35809	-1.7744	416
+andeks	1	Andechs	747	47.97464	11.18279	350
+andel	0	Andel	2412	51.78333	5.05833	341
+andeless	2	Galaat el Andeless	3436	37.0629	10.11829	426
+andelfingen	0	Andelfingen	543	47.59447	8.67826	313
+andeliacum	1	Les Andelys	1023	49.24557	1.41168	399
+andelle	2	Romilly-sur-Andelle	1023	49.3319	1.26127	345
+	2	Fleury-sur-Andelle	1023	49.36176	1.35599	330
+	2	Perriers-sur-Andelle	1023	49.41487	1.37098	327
+andelnans	0	Andelnans	1025	47.60267	6.86621	310
+andelsbuch	0	Andelsbuch	150	47.41167	9.89326	342
+andelsbukh	1	Andelsbuch	150	47.41167	9.89326	342
+andelst	0	Andelst	2411	51.90833	5.72917	348
+andelys	2	Les Andelys	1023	49.24557	1.41168	399
+andemaki	1	Antimácheia	1128	36.80888	27.09764	335
+anden	1	Andenne	256	50.48941	5.09513	438
+andene	1	Andenne	256	50.48941	5.09513	438
+andenes	0	Andenes	2427	69.31428	16.11939	343
+andenn	1	Andenne	256	50.48941	5.09513	438
+andenne	0	Andenne	256	50.48941	5.09513	438
+andenne bonneville	1	Bonneville	256	50.4728	5.03869	313
+andenne landenne	1	Landenne	256	50.51534	5.06684	341
+andenne sclayn	1	Sclayn	256	50.48979	5.02831	322
+andenne seilles	1	Seilles	256	50.50065	5.09268	377
+andenne vezin	1	Vezin	256	50.49623	5.00899	337
+andeol	2	Bourg-Saint-Andéol	1020	44.37338	4.64413	392
+andeol le chateau	2	Saint-Andéol-le-Château	1020	45.58597	4.69504	316
+andeol libre	1	Saint-Andéol-le-Château	1020	45.58597	4.69504	316
+anderabukani	1	Andéranboukan	2099	15.4275	3.0175	427
+anderamboukan	1	Andéranboukan	2099	15.4275	3.0175	427
+anderamboukane	1	Andéranboukan	2099	15.4275	3.0175	427
+anderanboukan	0	Andéranboukan	2099	15.4275	3.0175	427
+anderanboukane	1	Andéranboukan	2099	15.4275	3.0175	427
+anderanbukani	1	Andéranboukan	2099	15.4275	3.0175	427
+anderghen	1	Auderghem	257	50.81667	4.43333	453
+andergrove	0	Andergrove	154	-21.08333	149.18333	366
+anderlacum	1	Anderlecht	257	50.83619	4.31454	521
+anderlech	1	Anderlecht	257	50.83619	4.31454	521
+anderlecht	0	Anderlecht	257	50.83619	4.31454	521
+anderleht	1	Anderlecht	257	50.83619	4.31454	521
+anderlek	1	Anderlecht	257	50.83619	4.31454	521
+anderlekht	1	Anderlecht	257	50.83619	4.31454	521
+anderlihto	1	Anderlecht	257	50.83619	4.31454	521
+anderlju	1	Anderlues	256	50.40704	4.27136	406
+anderlues	0	Anderlues	256	50.40704	4.27136	406
+andermat	1	Andermatt	560	46.63565	8.59388	310
+andermatt	0	Andermatt	560	46.63565	8.59388	310
+andernach	0	Andernach	749	50.43109	7.40425	448
+andernachas	1	Andernach	749	50.43109	7.40425	448
+andernaho	1	Andernach	749	50.43109	7.40425	448
+andernakh	1	Andernach	749	50.43109	7.40425	448
+anderno le ben	1	Andernos-les-Bains	1015	44.74572	-1.10355	401
+andernos	1	Andernos-les-Bains	1015	44.74572	-1.10355	401
+andernos le ben	1	Andernos-les-Bains	1015	44.74572	-1.10355	401
+andernos les bains	0	Andernos-les-Bains	1015	44.74572	-1.10355	401
+andersloev	0	Anderslöv	2932	55.43836	13.31966	330
+anderslov	0	Anderslöv	2932	55.43836	13.31966	330
+anderson	0	Anderson	3622	40.10532	-85.68025	474
+	0	Anderson	3628	34.50344	-82.65013	444
+	0	Anderson	3656	40.44821	-122.29778	401
+	0	Anderson	3634	36.65063	-94.44355	330
+	0	Anderson	3618	30.48715	-95.9869	238
+	1	Garchitorena	2559	13.8804	123.6946	369
+anderson court house	1	Anderson	3628	34.50344	-82.65013	444
+anderson mil	1	Anderson Mill	3618	30.45492	-97.80584	364
+anderson mill	0	Anderson Mill	3618	30.45492	-97.80584	364
+andersons bay	0	Andersons Bay	2452	-45.89639	170.53107	310
+andersons falls	1	Keeseville	3645	44.50505	-73.48013	325
+andersonton	1	Anderson	3622	40.10532	-85.68025	474
+andersontown	1	Anderson	3622	40.10532	-85.68025	474
+andersonville	1	Jessup	3626	39.14927	-76.77525	385
+anderstorp	0	Anderstorp	2933	57.28333	13.63333	371
+	0	Anderstorp	2935	58.88333	14.28333	370
+andersun	1	Anderson	3656	40.44821	-122.29778	401
+anderten	0	Anderten	754	52.36292	9.85714	360
+anderten anderten misburg	1	Anderten	754	52.36292	9.85714	360
+anderten hannover	1	Anderten	754	52.36292	9.85714	360
+anderton	1	Cleveland	3617	33.99093	-86.57749	312
+andervud petersvil	1	Underwood-Petersville	3617	34.87695	-87.69717	351
+andervud pitersvill	1	Underwood-Petersville	3617	34.87695	-87.69717	351
+andes	0	Andes	644	5.65576	-75.87959	422
+	1	Los Andes	586	-32.83369	-70.59827	480
+	1	Cerese	1466	45.11814	10.78877	387
+	2	San Martín de los Andes	123	-40.15789	-71.35337	437
+	2	Junín de los Andes	123	-39.94931	-71.07543	403
+	2	Rinconada de Los Andes	586	-32.83316	-70.68841	395
+	2	Lake Andes	3646	43.15638	-98.54147	293
+	2	Los Andes	883	0.49808	-77.93833	100
+andevalo	2	El Cerro de Andévalo	947	37.73537	-6.93692	342
+andevenno	2	Castione Andevenno	1466	46.17279	9.80025	319
+andevil	1	Andeville	1016	49.26078	2.16427	349
+	1	Kovalı	3465	37.19123	40.25394	311
+andeville	0	Andeville	1016	49.26078	2.16427	349
+andevorante	1	Andovoranto	1971	-18.95443	49.1094	402
+andevoranto	1	Andovoranto	1971	-18.95443	49.1094	402
+andezeno	0	Andezeno	1467	45.03376	7.86607	324
+andeziti	2	Bak’urianis Andezit’i	1054	41.73371	43.47242	304
+andhania	1	Andanía	1123	37.26646	21.98478	326
+andhra paris	1	Thenali	1371	16.24253	80.63982	522
+andi	0	Andi	2819	42.78359	46.26171	373
+andianou	0	Andianou	573	7.02067	-4.47278	306
+andican	1	Andijon	3700	40.78338	72.35067	587
+andiciacum	1	Inzago	1466	45.53991	9.48343	390
+andidzhan	1	Andijon	3700	40.78338	72.35067	587
+andiesenhofen	1	Antiesenhofen	148	48.34484	13.39954	301
+andifli	1	Kaş	3450	36.20176	29.63766	389
+andijan	1	Andijon	3700	40.78338	72.35067	587
+andijk	0	Andijk	2409	52.74667	5.22222	387
+andijk oost	1	Andijk	2409	52.74667	5.22222	387
+andijon	0	Andijon	3700	40.78338	72.35067	587
+andik	1	Andijk	2409	52.74667	5.22222	387
+andikira	1	Antikyra	1127	38.38333	22.63333	319
+andilamena	0	Andilamena	1990	-17.01009	48.57313	460
+andili	0	Andili	2556	7.462	125.9701	364
+andilla	0	Andilla	949	39.83333	-0.8	260
+andille	2	Roches-Prémarie-Andillé	1015	46.48451	0.36979	321
+andilly	0	Andilly	1024	49.00935	2.3024	333
+	0	Andilly	1015	46.2533	-1.02736	327
+andilly les marais	1	Andilly	1015	46.2533	-1.02736	327
+andimakhia	1	Antimácheia	1128	36.80888	27.09764	335
+andimeshg	1	Andīmeshk	1417	32.4615	48.35368	513
+andimeshk	0	Andīmeshk	1417	32.4615	48.35368	513
+andimishk	1	Andīmeshk	1417	32.4615	48.35368	513
+andimus	1	Amden	541	47.14888	9.14233	320
+andin	1	Dingxi	613	35.57088	104.62303	562
+anding qu	1	Zhonghualu	613	35.60525	104.59668	100
+andiol	2	Saint-Andiol	1026	43.83484	4.94453	344
+andipalayam	0	Andipalayam	1363	11.09246	77.31225	441
+andiparos	1	Antíparos	1128	37.0394	25.08258	100
+andipatti jakkampatti	1	Āndippatti	1363	9.99797	77.62097	444
+andiphilo	1	Kaş	3450	36.20176	29.63766	389
+andippatti	0	Āndippatti	1363	9.99797	77.62097	444
+andira	0	Andirá	376	-23.05056	-50.22889	430
+andiran	1	Andırın	3481	37.57757	36.35492	394
+andirin	0	Andırın	3481	37.57757	36.35492	394
+andirio	1	Antirrio	1125	38.33014	21.76413	342
+andirrio	1	Antirrio	1125	38.33014	21.76413	342
+andirrion	1	Antirrio	1125	38.33014	21.76413	342
+andishe	1	Shahre Jadide Andisheh	1418	35.6803	51.0193	506
+andisheh	0	Andīsheh	1418	35.74708	51.27739	476
+	2	Shahre Jadide Andisheh	1418	35.6803	51.0193	506
+andisheh ye shomali	1	Andīsheh	1418	35.74708	51.27739	476
+andishekh	1	Andīsheh	1418	35.74708	51.27739	476
+andisjan	1	Andijon	3700	40.78338	72.35067	587
+andiyur	1	Anthiyur	1363	11.57506	77.59043	432
+andizan	1	Andijon	3700	40.78338	72.35067	587
+andizhan	1	Andijon	3700	40.78338	72.35067	587
+andizhan andijon	1	Andijon	3700	40.78338	72.35067	587
+andizhon	1	Andijon	3700	40.78338	72.35067	587
+andizjan	1	Andijon	3700	40.78338	72.35067	587
+andjuz	1	Anduze	1027	44.055	3.98495	352
+andkhoi	1	Andkhoy	18	36.95293	65.12376	458
+andkhoj	1	Andkhoy	18	36.95293	65.12376	458
+andkhoy	0	Andkhoy	18	36.95293	65.12376	458
+andkhui	1	Andkhoy	18	36.95293	65.12376	458
+andkhuj	1	Andkhoy	18	36.95293	65.12376	458
+andkhvoy	1	Andkhoy	18	36.95293	65.12376	458
+andlau	0	Andlau	1018	48.38607	7.41697	326
+andlersdorf	0	Andlersdorf	143	48.18333	16.66667	222
+andlo	1	Andlau	1018	48.38607	7.41697	326
+andloei	1	Andlau	1018	48.38607	7.41697	326
+andloi	1	Andlau	1018	48.38607	7.41697	326
+ando	1	Higashiando	1524	34.60945	135.7571	386
+ando la vyey	1	Andorra la Vella	3	42.50779	1.52109	461
+ando zume	0	Ando-Zumé	567	7.27319	-5.3474	318
+andoain	0	Andoain	960	43.21658	-2.0253	417
+andoani	1	Hell-Ville	1986	-13.39718	48.26663	473
+andoany	1	Hell-Ville	1986	-13.39718	48.26663	473
+andobo	0	Andobo	567	7.40299	-5.29987	317
+andocs	0	Andocs	1281	46.64828	17.92773	308
+andod	1	Andovce	3179	47.99337	18.10513	326
+andofoue	1	Andoufoué	567	7.38172	-5.23963	316
+andokro	0	Andokro	567	7.76098	-5.03847	307
+andol	0	Andol	1367	17.81458	78.07713	439
+andoliacum	1	Andouillé	1021	48.17686	-0.78434	334
+andolsheim	0	Andolsheim	1018	48.06179	7.41637	333
+andoluhisaru	1	Anadoluhisarı	3503	41.08737	29.07094	312
+andolukavagi	1	Anadolukavağı	3503	41.17418	29.08908	318
+andolukhisar	1	Anadoluhisarı	3503	41.08737	29.07094	312
+andolukhisaru	1	Anadoluhisarı	3503	41.08737	29.07094	312
+andon	1	Andong	1670	36.56798	128.72972	519
+andona	1	Andong	1670	36.56798	128.72972	519
+andong	0	Andong	1670	36.56798	128.72972	519
+	1	Dandong	631	40.12917	124.39472	591
+andong pouthi	2	Phumĭ Ândong Poŭthĭ	1619	11.35975	105.80812	370
+andong snay	2	Phumĭ Ândong Snay	1630	12.16682	104.66882	381
+andong tuk	1	Andoung Tuek	1623	11.18369	103.46352	322
+andongas	1	Andong	1670	36.56798	128.72972	519
+andongwei	0	Andongwei	622	35.1294	119.276	100
+	1	Lanshan	622	35.09789	119.34404	100
+andongwei jiedao	1	Andongwei	622	35.1294	119.276	100
+andoolo	0	Andoolo	1303	-4.3273	122.2522	100
+andop	0	Andop	2556	7.86111	125.75389	396
+andora	0	Andora	1465	43.95514	8.14121	383
+	1	Andorra la Vella	3	42.50779	1.52109	461
+	2	Marina di Andora	1465	43.95353	8.1546	370
+andora la vela	1	Andorra la Vella	3	42.50779	1.52109	461
+andora la velja	1	Andorra la Vella	3	42.50779	1.52109	461
+andora lja vehlja	1	Andorra la Vella	3	42.50779	1.52109	461
+andorf	0	Andorf	148	48.3713	13.57412	346
+andorinha	0	Andorinha	369	-10.34472	-39.83556	418
+andorinho	1	Vilar de Andorinho	2683	41.10574	-8.58622	428
+andornaktalya	0	Andornaktálya	1270	47.85	20.41667	342
+andorno cacciorna	0	Andorno Cacciorna	1467	45.61054	8.05589	348
+andorno micca	1	Andorno Cacciorna	1467	45.61054	8.05589	348
+andoro malnova	1	Andorra la Vella	3	42.50779	1.52109	461
+andorra	0	Andorra	956	40.97655	-0.44721	390
+	0	Andorra	3639	40.07261	-75.23129	312
+	1	Andorra la Vella	3	42.50779	1.52109	461
+andorra a velha	1	Andorra la Vella	3	42.50779	1.52109	461
+andorra a vella	1	Andorra la Vella	3	42.50779	1.52109	461
+andorra la biella	1	Andorra la Vella	3	42.50779	1.52109	461
+andorra la velja	1	Andorra la Vella	3	42.50779	1.52109	461
+andorra la vella	0	Andorra la Vella	3	42.50779	1.52109	461
+andorra la vielha	1	Andorra la Vella	3	42.50779	1.52109	461
+andorra la vielye	1	Andorra la Vella	3	42.50779	1.52109	461
+andorra tuan	1	Andorra la Vella	3	42.50779	1.52109	461
+andorre la vieille	1	Andorra la Vella	3	42.50779	1.52109	461
+andosilla	0	Andosilla	958	42.38144	-1.67305	344	42.38° N 1.67° W
+	0	Andosilla	958	42.37729	-1.94267	100	42.38° N 1.94° W
+andou mbato	1	Andou Mbatto	568	5.40489	-3.657	342
+andou mbatto	0	Andou Mbatto	568	5.40489	-3.657	342
+andoufoue	0	Andoufoué	567	7.38172	-5.23963	316
+andouille	0	Andouillé	1021	48.17686	-0.78434	334
+andouin	1	Audoin Santé	579	5.28995	-4.13712	363
+andoung	2	Ou Andoung	1634	12.93691	102.56242	361
+andoung khmaer	0	Andoung Khmaer	1629	10.60689	104.17419	372
+andoung khmer	1	Andoung Khmaer	1629	10.60689	104.17419	372
+andoung meas	0	Andoung Meas	1614	13.86724	107.29682	100
+andoung pou	0	Andoung Pou	1616	12.28309	105.12236	362
+andoung thma	0	Andoung Thma	1637	10.66993	103.79704	384
+andoung trabaek	0	Andoung Trabaek	1619	11.58003	105.76523	377
+andoung tuek	0	Andoung Tuek	1623	11.18369	103.46352	322
+andouvehr	1	Andover	3642	42.65843	-71.137	394
+andovce	0	Andovce	3179	47.99337	18.10513	326
+andovehr	1	Andover	3649	45.2333	-93.29134	451
+andover	0	Andover	1038	51.21135	-1.49393	463
+	0	Andover	3649	45.2333	-93.29134	451
+	0	Andover	3623	37.7139	-97.13643	411
+	0	Andover	3621	25.96843	-80.21283	400
+	0	Andover	3642	42.65843	-71.137	394
+	0	Andover	3652	43.43702	-71.82341	335
+	0	Andover	3627	41.60672	-80.5723	305
+	0	Andover	3645	42.15646	-77.79555	301
+	2	North Andover	3642	42.6987	-71.13506	445
+	2	Perth-Andover	477	46.73551	-67.70393	320
+andover centre	1	Andover	3642	42.65843	-71.137	394
+	1	Andover	3627	41.60672	-80.5723	305
+andover i hampshire	1	Andover	1038	51.21135	-1.49393	463
+andover septentrionalis	1	North Andover	3642	42.6987	-71.13506	445
+andover village	1	Andover	3642	42.65843	-71.137	394
+	1	Andover	3652	43.43702	-71.82341	335
+andovoranto	0	Andovoranto	1971	-18.95443	49.1094	402
+andra	0	Andra	2841	62.51472	65.88778	331
+	1	Andrate	1467	45.52633	7.88145	260
+	2	Sankt Andrä	147	46.76829	14.81991	313
+andra am zicksee	2	Sankt Andrä am Zicksee	146	47.7841	16.94195	314
+andra im lungau	2	Sankt Andrä im Lungau	144	47.15	13.78333	289
+andra vor dem hagenthale	2	Sankt Andrä vor dem Hagenthale	143	48.32202	16.20724	324
+andrabida	1	Andravída	1125	37.90588	21.26936	358
+andradas	0	Andradas	378	-22.06806	-46.56917	476
+andrade	2	Vila Andrade	373	-23.62623	-46.72828	493
+	2	Capitão Andrade	378	-19.07121	-41.86389	366
+andradina	0	Andradina	373	-20.89611	-51.37944	476
+	2	Nova Andradina	375	-22.23333	-53.34306	469
+andramasina	0	Andramasina	1984	-19.18785	47.59016	100
+andrano	0	Andrano	1460	39.98546	18.38232	352
+andrapa	1	İskilip	3523	40.73528	34.47389	430
+andrasesti	0	Andrăşeşti	2768	44.56667	27.13333	336
+andrasfoldje	1	Bačka Topola	2776	45.81516	19.6318	421
+andrate	0	Andrate	1467	45.52633	7.88145	260
+andratx	0	Andratx	953	39.57553	2.42017	407
+andravida	0	Andravída	1125	37.90588	21.26936	358
+andravidha	1	Andravída	1125	37.90588	21.26936	358
+andre	1	Prábis	1182	11.8025	-15.73889	351
+	2	Santo André	373	-23.66389	-46.53833	582
+	2	Saint-André	2732	-20.96333	55.65031	476
+	2	Santo André	2679	39.05532	-8.24414	405
+	2	Santo André	2680	38.06078	-8.7822	403
+	2	Morcellement Saint André	2233	-20.07199	57.56833	379
+	2	La Côte-Saint-André	1020	45.39447	5.25908	366
+	2	Pléneuf-Val-André	1022	48.59111	-2.54846	360
+	2	Cléry-Saint-André	1019	47.82218	1.75091	347
+	2	Santo André	359	-7.21833	-36.63306	342
+	2	Saint-André	1026	43.3563	5.34335	335
+	2	St-André	477	47.10103	-67.7592	326
+	2	Bioglio-Portula-Andrè	1467	45.61516	8.13602	271
+	2	Antey-Saint-Andrè	1474	45.80603	7.58666	241
+andre avellin	2	Saint-André-Avellin	470	45.7168	-75.06599	355
+andre da rocha	0	André da Rocha	380	-28.63056	-51.57167	306
+andre de corcy	2	Saint-André-de-Corcy	1020	45.9259	4.95166	353
+andre de la marche	2	Saint-André-de-la-Marche	1021	47.09952	-0.99441	343
+andre de la roche	2	Saint-André-de-la-Roche	1026	43.73333	7.28333	364
+andre de sangonis	2	Saint-André-de-Sangonis	1027	43.64972	3.5033	363
+andre de seignanx	2	Saint-André-de-Seignanx	1015	43.558	-1.35183	315
+andre des eaux	2	Saint-André-des-Eaux	1021	47.31401	-2.31122	359
+andre fernandes	1	Cachoeira de Pajeú	378	-15.96654	-41.49576	396
+andre le gaz	2	Saint-André-le-Gaz	1020	45.54546	5.52886	336
+andre le puy	2	Saint-André-le-Puy	1020	45.64763	4.25887	309
+andre les vergers	2	Saint-André-les-Vergers	1018	48.28527	4.0521	405
+andre lez lille	2	Saint-André-lez-Lille	1016	50.66667	3.05	404
+andre sur orne	2	Saint-André-sur-Orne	1023	49.11741	-0.38227	323
+andre sur vieux jonc	2	Saint-André-sur-Vieux-Jonc	1020	46.15855	5.14776	303
+andre treize voies	2	Saint-André-Treize-Voies	1021	46.93418	-1.41212	301
+andrea	1	Suşehri	3456	40.16005	38.08413	441
+andreapol	0	Andreapol’	2777	56.65087	32.264	396
+andreas	0	Andreas	1359	54.36667	-4.43333	100
+	1	Suşehri	3456	40.16005	38.08413	441
+	2	San Andreas	3656	38.19603	-120.68049	345
+	2	Ágios Andréas	1123	37.34519	22.76466	302
+andreasberg	2	Sankt Andreasberg	754	51.71004	10.51867	331
+andreashutte	1	Zawadzkie	2586	50.60503	18.48467	393
+andreashutte oberschlesien	1	Zawadzkie	2586	50.60503	18.48467	393
+andreazza	2	Ministro Andreazza	384	-11.07417	-61.51694	381
+andreeni	1	Andriivka	3591	46.22099	30.08481	308
+andreesti	0	Andreești	2766	44.78948	23.55099	299
+andreevka	1	Andriyivka	3598	49.53538	36.62635	399
+	1	Andreyevka	2788	55.98028	37.135	392
+	1	Andriyivka	3593	47.09351	36.58949	344
+	1	Zhelyabovka	3586	45.39877	34.75776	343
+	1	Andriyivka	3587	47.46044	37.65542	342	Volnovakha Raion
+	1	Andriyivka	3612	44.81663	33.56313	318
+	1	Sukhanivka	3587	48.81789	37.54977	313
+	1	Andriivka	3591	46.22099	30.08481	308
+andreevo	1	Andreyevo	2781	55.9465	41.1505	372
+andreevskoe	1	Andreyevskoye	2788	55.55487	37.92566	430
+andrei saguna	0	Andrei Șaguna	2746	46.2881	21.39175	326
+andreiasu de jos	0	Andreiaşu de Jos	2759	45.75	26.83333	330
+andreis	0	Andreis	1464	46.20146	12.61448	232
+andrejevac	1	Aradac	2776	45.38346	20.30137	358
+andrejevac aradac	1	Aradac	2776	45.38346	20.30137	358
+andrejevka	1	Andreyevka	2788	55.98028	37.135	392
+andrejevskoje	1	Andreyevskoye	2788	55.55487	37.92566	430
+andrejewka	1	Andriivka	3591	46.22099	30.08481	308
+andrelandia	0	Andrelândia	378	-21.73972	-44.30917	408
+andrelandija	1	Andrelândia	378	-21.73972	-44.30917	408
+andrema	1	Handréma	3826	-12.68112	45.09965	326
+andremeshl	1	Andīmeshk	1417	32.4615	48.35368	513
+andreotta	0	Andreotta	1456	39.3075	16.2177	383
+andrers	1	Andreis	1464	46.20146	12.61448	232
+andres	0	Andres	1016	50.86556	1.92094	317
+	1	Lu-uk	2558	5.9684	121.3122	398
+	1	Andrest	1027	43.31683	0.0612	311
+	2	San Andrés	668	12.57858	-81.69973	477
+	2	San Andrés	1228	14.21667	-88.55	413
+	2	San Andrés	1152	16.96863	-89.91181	386
+	2	San Andres	2557	14.05	121.21667	374	Province of Laguna
+	2	San Andres	2557	13.3227	122.6779	372	Province of Quezon
+	2	San Andres	2549	15.71928	120.77752	352
+	2	San Andrés	644	6.90333	-75.6825	350
+	2	San Andrés	645	6.81148	-72.84929	348
+	2	San Andres	2557	14.00353	121.15137	346	Province of Batangas
+	2	San Andrés	2272	19.79	-97.33889	336
+	2	San Andres	2559	13.2614	123.7795	335	Province of Albay
+	2	San Andrés	2288	20.9244	-104.0891	320
+	2	San Andrés	2273	20.05285	-99.38472	316	Tula de Allende
+	2	San Andres	462	18.38922	-88.40939	310
+	2	Colonia Arboledas (San Andrés)	2269	19.2025	-99.58083	309
+	2	San Andrés	2483	8.6022	-82.72449	307
+	2	San Andrés	2273	20.50259	-98.09608	306	San Bartolo Tutotepec
+	2	San Andrés	2290	28.54673	-106.5039	283
+	2	San Andres	2559	13.6	124.1	100	Province of Catanduanes
+	2	San Andrés	877	-1.59157	-78.70243	100
+	2	San Andrés	2512	-13.72904	-76.22087	100
+andres ahuashuatepec	2	San Andrés Ahuashuatepec	2282	19.37831	-98.10654	401
+andres alvarado aramburo	2	Villa Alberto Andrés Alvarado Arámburo	2297	27.64444	-113.38472	384
+andres azumiatla	2	San Andrés Azumiatla	2272	18.90417	-98.25278	393
+andres bonifacio	0	Andres Bonifacio	2547	10.91667	123.25	381
+andres cacaloapan	2	San Andrés Cacaloapan	2272	18.58364	-97.58711	351
+andres calpan	2	San Andrés Calpan	2272	19.10356	-98.46188	386
+andres chicahuaxtla	2	San Andrés Chicahuaxtla	2275	17.15698	-97.83703	305
+andres chichayotla	2	San Andrés (San Andrés Chichayotla)	2273	20.92667	-98.56333	311
+andres cholula	2	San Andrés Cholula	2272	19.05144	-98.29526	460
+andres cohamiata	2	San Andrés Cohamiata	2288	22.18944	-104.24083	312
+andres coru	2	San Andrés Coru	2294	19.46671	-101.9442	335
+andres cuauhtempan	2	Cuauhtempan (San Andrés Cuauhtempan)	2277	18.97472	-98.94639	312
+andres cuexcontitlan	2	San Andrés Cuexcontitlán	2269	19.35573	-99.62529	426
+andres de cutervo	2	San Andrés de Cutervo	2496	-6.2383	-78.71288	100
+andres de giles	2	San Andrés de Giles	114	-34.44738	-59.44442	414
+andres de la cal	2	San Andrés de la Cal	2277	18.95694	-99.11444	314
+andres de las peras	2	San Andrés de las Peras	2269	19.55608	-98.79139	306
+andres de los gama	2	San Andrés de los Gama	2269	19.03718	-99.9734	309
+andres de sotavento	2	San Andrés de Sotavento	660	9.14475	-75.50877	100
+andres del congosto	2	San Andrés del Congosto	951	40.99775	-3.02423	195
+andres del pedregal	2	San Andrés del Pedregal	2269	19.58121	-99.86835	332
+andres del rabanedo	2	San Andrés del Rabanedo	959	42.61174	-5.61671	449
+andres del rey	2	San Andrés del Rey	951	40.63837	-2.8202	175
+andres delgado	1	Valtierrilla	2286	20.53225	-101.12857	410
+andres dinicuiti	2	San Andrés Dinicuiti	2275	17.68809	-97.72661	301
+andres duraznal	2	San Andrés Duraznal	2274	17.13193	-92.80433	348
+andres enguaro	2	San Andrés Enguaro	2286	20.19472	-101.23639	314
+andres figueroa	2	General Andrés Figueroa	2288	20.3	-103.60728	334
+andres hidalgo	2	San Andrés Hidalgo	2275	18.13734	-96.80604	330
+andres huaxpaltepec	2	San Andrés Huaxpaltepec	2275	16.32951	-97.91624	362
+andres huayapam	2	San Andrés Huayápam	2275	17.10258	-96.66515	364
+andres hueyacatitla	2	San Andrés Hueyacatitla	2272	19.256	-98.53628	366
+andres itzapa	2	San Andrés Itzapa	1139	14.62222	-90.84314	440
+andres ixtlahuaca	2	San Andrés Ixtlahuaca	2275	17.07112	-96.82635	302
+andres ixtlan	2	San Andrés Ixtlán	2288	19.82044	-103.47028	372
+andres jose carlos mariategui	2	Paragsha- San Andres - Jose Carlos Mariategui	2509	-10.67147	-76.27098	380
+andres kintana roo	1	Andrés Quintana Roo	2281	17.70771	-93.01077	303
+andres metla	2	San Andrés Metla	2269	19.21697	-98.84187	321
+andres mixquic	2	San Andrés Mixquic	2280	19.22512	-98.96408	412
+andres mixtla	1	Mixtla de Altamirano	2271	18.59591	-96.99293	266
+andres nicolas bravo	2	San Andrés Nicolás Bravo	2269	18.76778	-99.46528	319
+andres ocotepec	2	San Andrés Ocotepec	2269	18.90361	-100.04667	324
+andres ocotlan	2	San Andrés Ocotlán	2269	19.19259	-99.58601	373
+andres paxtlan	2	San Andrés Paxtlán	2275	16.21621	-96.50783	308
+andres payuca	2	San Andrés Payuca	2272	19.52563	-97.61782	353
+andres playa encantada el podrido	2	San Andrés Playa Encantada (El Podrido)	2270	16.69222	-99.63389	313
+andres quintana roo	0	Andrés Quintana Roo	2281	17.70771	-93.01077	303
+andres sajcabaja	2	San Andrés Sajcabajá	1141	15.17603	-90.9422	330
+andres san andres chichayotla	2	San Andrés (San Andrés Chichayotla)	2273	20.92667	-98.56333	311
+andres semetabaj	2	San Andrés Semetabaj	1150	14.74497	-91.13344	342
+andres sinaxtla	2	San Andrés Sinaxtla	2275	17.46922	-97.28285	277
+andres solaga	2	San Andrés Solaga	2275	17.27106	-96.23659	282

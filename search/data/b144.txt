@@ -1,0 +1,1283 @@
+#9b12d0181f73
+huang shih	1	Huangshi	625	30.24706	115.04814	584
+huang shih shih	1	Huangshi	625	30.24706	115.04814	584
+huang tsao pa	1	Xingyi	616	25.09617	104.90639	551
+huang tsun	1	Daxing	637	39.74025	116.32693	502
+huang tsun chen	1	Daxing	637	39.74025	116.32693	502
+huang tu chai	1	Huangzhai	620	38.07514	112.65946	100
+huang tu chai chen	1	Huangzhai	620	38.07514	112.65946	100
+huang tu tang	1	Huangtukuang	623	26.91528	110.40778	330
+huang yuan hsien	1	Huangyuan Chengguanzhen	612	36.68749	101.27084	100
+huangala	0	Huangala	2499	-4.84147	-80.59948	357
+huangan	1	Hong’an Chengguanzhen	625	31.36208	114.63689	100
+huangascar	0	Huangascar	2507	-12.8996	-75.83113	250
+huangbai	0	Huangbai	624	30.91302	108.58249	404
+huangbei	1	Qianquan	625	30.87126	114.37258	100
+huangbei qu	1	Qianquan	625	30.87126	114.37258	100
+huangbo	1	Huangbai	624	30.91302	108.58249	404
+huangbo xiang	1	Huangbai	624	30.91302	108.58249	404
+huangcaoba	1	Xingyi	616	25.09617	104.90639	551
+huangcaotuo	0	Huangcaotuo	630	39.1794	117.32156	350
+huangchen	0	Huangchen	613	33.58312	105.60159	403
+huangcheng	1	Donglai	622	37.64707	120.5227	100
+huangchuan	0	Huangchuan	619	32.13902	115.04286	486
+huangcun	1	Daxing	637	39.74025	116.32693	502
+huangdi	0	Huangdi	611	38.80898	77.44861	454
+huanggang	0	Huanggang	625	30.45143	114.87035	556
+	0	Huanggang	634	23.67704	116.99961	535	Chaozhou Shi
+	0	Huanggang	634	22.51798	114.05815	370	Shenzhen
+	1	Huangzhou	625	30.45	114.8	509
+huanggang shi	1	Huanggang	625	30.45143	114.87035	556
+huanggang zhen	1	Huanggang	634	23.67704	116.99961	535	Chaozhou Shi
+huanggeping	1	Huixing	624	29.68403	106.61486	527
+huanghe	0	Huanghe	624	29.84003	108.36452	357
+huanghe xiang	1	Huanghe	624	29.84003	108.36452	357
+huanghua	0	Huanghua	622	35.88917	119.45778	482
+	0	Huanghua	627	38.37209	117.348	100
+huanghuadian	1	Huanghua	622	35.88917	119.45778	482
+huangji	0	Huangji	615	34.43333	116.98333	463
+huangjia	0	Huangjia	624	29.12396	108.05694	408
+huangjia zhen	1	Huangjia	624	29.12396	108.05694	408
+huangjinjing	0	Huangjinjing	623	27.58563	110.89133	324
+huanglong	0	Huanglong	623	26.54139	110.93444	329
+huanglongdong	1	Jinping	624	31.20842	109.93537	347
+huanglou	0	Huanglou	622	36.64709	118.60554	490
+huangmaoyuan	0	Huangmaoyuan	623	27.40417	110.47472	328
+huangmapu	0	Huangmapu	634	22.66965	113.85993	302
+huangmei	0	Huangmei	625	30.19235	116.02496	489
+huangmen	0	Huangmen	613	34.8448	106.17696	409
+huangnihe	0	Huangnihe	639	43.55833	128.02389	474
+huangpi	0	Huangpi	625	30.88453	114.37789	476
+huangpi qu	1	Huangpi	625	30.88453	114.37789	476
+huangping	0	Huangping	613	33.32155	105.3322	395
+huangpu	0	Huangpu	628	31.2378	121.4781	582
+	0	Huangpu	634	22.7152	113.83889	370	Shenzhen
+	0	Huangpu	634	23.10855	113.45654	100	Guangzhou Shi
+	1	Dasha	634	23.11037	113.4418	507
+huangqiao	0	Huangqiao	623	27.02194	110.84056	342
+huangsha	0	Huangsha	624	30.26364	107.37625	415
+huangsha xiang	1	Huangsha	624	30.26364	107.37625	415
+huangshan	0	Huangshan	617	29.71139	118.3125	566
+	0	Huangshan	610	26.82634	100.21906	430
+huangshan city	1	Huangshan	617	29.71139	118.3125	566
+huangshan shi	1	Huangshan	617	29.71139	118.3125	566
+huangshi	0	Huangshi	625	30.24706	115.04814	584
+huangshi shi	1	Huangshi	625	30.24706	115.04814	584
+huangshui	0	Huangshui	624	30.24487	108.38954	413
+huangshui zhen	1	Huangshui	624	30.24487	108.38954	413
+huangsi	1	Huangshi	625	30.24706	115.04814	584
+huangsji	1	Huangshi	625	30.24706	115.04814	584
+huangtian	0	Huangtian	634	22.62889	113.83889	389
+	0	Huangtian	626	26.43851	118.62398	345
+huangtian zhen	1	Huangtian	626	26.43851	118.62398	345
+huangtukan	1	Jukui	624	30.63588	107.59633	452
+huangtukeng	1	Huangtukuang	623	26.91528	110.40778	330
+huangtukuang	0	Huangtukuang	623	26.91528	110.40778	330
+huanguitio	0	Huanguitío	2294	19.39705	-100.48713	304
+huangxi	0	Huangxi	624	29.7678	108.59974	399
+huangxi zhen	1	Huangxi	624	29.7678	108.59974	399
+huangxian	1	Donglai	622	37.64707	120.5227	100
+huangxikou	0	Huangxikou	623	27.71889	110.385	325
+huangyan qu	1	Dongcheng	629	28.6473	121.27106	100	Taizhou Shi
+huangyangtan	0	Huangyangtan	632	38.25	105.98333	360
+huangying	0	Huangying	624	29.2139	107.68533	390
+huangying xiang	1	Huangying	624	29.2139	107.68533	390
+huangyuan	1	Huangyuan Chengguanzhen	612	36.68749	101.27084	100
+huangyuan chengguanzhen	0	Huangyuan Chengguanzhen	612	36.68749	101.27084	100
+huangyuan xian	1	Huangyuan Chengguanzhen	612	36.68749	101.27084	100
+huangzhai	0	Huangzhai	620	38.07514	112.65946	100
+huangzhai zhen	1	Huangzhai	620	38.07514	112.65946	100
+huangzhong	1	Lushar	612	36.48416	101.56328	483
+huangzhong xian	1	Lushar	612	36.48416	101.56328	483
+huangzhou	0	Huangzhou	625	30.45	114.8	509
+huangzhu	0	Huangzhu	613	33.96755	105.68266	396
+huangzhu zhen	1	Huangzhu	613	33.96755	105.68266	396
+huangzhuang	0	Huangzhuang	630	39.48167	117.51361	349	39.48° N 117.51° E
+	0	Huangzhuang	630	39.34284	117.05515	347	39.34° N 117.06° E
+	0	Huangzhuang	630	39.31472	117.05333	347	39.31° N 117.05° E
+huangzhuang jiedao	1	Huangzhuang	630	39.34284	117.05515	347	39.34° N 117.06° E
+huanhuaxi	1	Baidi	624	31.05761	109.59088	475
+huanica	2	La Huánica	2269	19.45728	-99.50312	310
+huanimaro	0	Huanímaro	2286	20.36794	-101.49877	374
+huaning	1	Ningzhou	610	24.1877	102.917	100
+huaning xian	1	Ningzhou	610	24.1877	102.917	100
+huanipaca	0	Huanipaca	2510	-13.49181	-72.93356	296
+huaniqueo	1	Huaniqueo de Morales	2294	19.89868	-101.50458	341
+huaniqueo de morales	0	Huaniqueo de Morales	2294	19.89868	-101.50458	341
+huanjiang	1	Si’en	633	24.84198	108.27162	100
+huankajus	1	Huancayo	2508	-12.06866	-75.21027	566
+huankavelika	1	Huancavelica	2513	-12.78691	-74.97298	470
+huankjane	1	Huancané	2504	-15.20054	-69.76314	388
+huankou	0	Huankou	615	34.87	116.66972	489
+huanoquite	0	Huanoquite	2503	-13.68278	-72.01667	100
+huanren	0	Huanren	631	41.26472	125.36667	536
+huanta	0	Huanta	2511	-12.93333	-74.25	427
+huantai	1	Suozhen	622	36.95389	118.10472	477
+huantan	0	Huantán	2507	-12.45669	-75.81208	275
+huantar	0	Huántar	2494	-9.45191	-77.17523	294
+huantepec	2	San Pablo Huantepec	2269	19.96844	-99.49187	355
+huantla	1	Huautepec	2275	18.1018	-96.79725	321
+huantuo	0	Huantuo	630	39.22634	117.3239	382
+huanuara	0	Huanuara	2515	-17.31362	-70.32221	288
+huanuco	0	Huánuco	2497	-9.92882	-76.23989	529
+huanukas	1	Huánuco	2497	-9.92882	-76.23989	529
+huanuni	0	Huanuni	355	-18.289	-66.83583	419
+huanuquite	1	Huanoquite	2503	-13.68278	-72.01667	100
+huanusco	0	Huanusco	2289	21.77229	-102.97223	323
+huanza	0	Huanza	2507	-11.65667	-76.50333	100
+huapacal 1ra seccion	0	Huapacal 1ra. Sección	2281	17.92667	-93.76639	307
+huapacal 2da seccion punta brava	0	Huapacal 2da. Sección (Punta Brava)	2281	18.19722	-93.17194	325
+huapacal primera seccion	1	Huapacal 1ra. Sección	2281	17.92667	-93.76639	307
+huapi	2	Dina Huapi	131	-41.07348	-71.16457	374
+huaping	1	Zhongxin	610	26.61667	101.27154	471
+	1	Xiangshui	632	35.47695	106.33112	100
+huapingba	1	Guojia	624	31.29528	108.48104	450
+huapinol	0	Huapinol	2281	17.92285	-92.9109	376
+huaqiao	0	Huaqiao	623	27.70806	110.14194	335
+huaqingbei	0	Huaqingbei	634	22.54706	114.08734	348
+huaqiu	0	Huaqiu	616	28.11665	106.60225	309
+huaqiu zhen	1	Huaqiu	616	28.11665	106.60225	309
+huaqiuba	1	Huaqiu	616	28.11665	106.60225	309
+huaquechula	0	Huaquechula	2272	18.77116	-98.5446	348
+huaquillas	0	Huaquillas	873	-3.47523	-80.23084	460
+huaquilpan	1	San Pedro Huaquilpan	2273	19.99142	-98.86761	365
+huaquirca	0	Huaquirca	2510	-14.33987	-72.89456	299
+huara	0	Huara	598	-19.99631	-69.77205	346
+huarache el guarache	2	El Huarache (El Guarache)	2292	25.52	-103.48667	343
+huaracondo	1	Huarocondo	2503	-13.41333	-72.20639	100
+huaral	0	Huaral	2507	-11.495	-77.20778	479
+huarancante	0	Huarancante	2505	-15.76803	-71.45952	367
+huaranchal	0	Huaranchal	2500	-7.68333	-78.45	100
+huarango	0	Huarango	2496	-5.27279	-78.77583	100
+huaras	1	Huaraz	2494	-9.52614	-77.52869	507
+huarasas	1	Huaraz	2494	-9.52614	-77.52869	507
+huaraz	0	Huaraz	2494	-9.52614	-77.52869	507
+huaresa	1	Ciudad Juárez	2290	31.72024	-106.46084	618
+huari	0	Huari	2494	-9.34718	-77.17072	365
+	1	Huara	598	-19.99631	-69.77205	346
+huariaca	0	Huariaca	2509	-10.44167	-76.19028	100
+huaribamba	0	Huaribamba	2513	-12.2795	-74.93822	290
+huarichancara	0	Huarichancara	2505	-15.63972	-71.06111	365
+huaricolca	0	Huaricolca	2508	-11.51168	-75.65222	100
+huaricori	1	Huajicori	2295	22.63667	-105.31972	348
+huarina	0	Huarina	352	-16.19066	-68.6009	321
+huaripampa	0	Huaripampa	2494	-8.9517	-77.81485	253
+	0	Huaripampa	2508	-11.80816	-75.47143	100
+huarirapeo la mesa de san lucas	2	San Lucas Huarirapeo (La Mesa de San Lucas)	2294	19.67861	-100.62389	313
+huarmaca	0	Huarmaca	2499	-5.56583	-79.52194	100
+huarmaco	1	Huarmaca	2499	-5.56583	-79.52194	100
+huarmei	1	Huarmey	2494	-10.06806	-78.15222	421
+huarmey	0	Huarmey	2494	-10.06806	-78.15222	421
+huaro	0	Huaro	2503	-13.68833	-71.63583	100
+huarocondo	0	Huarocondo	2503	-13.41333	-72.20639	100
+huarong	0	Huarong	625	30.53333	114.73333	100
+	1	Zhanghua	623	29.52965	112.5457	100
+huarong chengguanzhen	1	Zhanghua	623	29.52965	112.5457	100
+huarong xian	1	Zhanghua	623	29.52965	112.5457	100
+huarong zhen	1	Huarong	625	30.53333	114.73333	100
+huaros	0	Huaros	2507	-11.40661	-76.57546	255
+huarte	0	Huarte	958	42.83035	-1.59087	359
+huas	2	Huac Huas	2511	-14.13139	-74.94222	100
+huasabas	0	Huásabas	2287	29.90835	-109.30099	298
+huasahuasi	0	Huasahuasi	2508	-11.26527	-75.64722	371
+huasano	1	Riofrío	643	4.15751	-76.2884	397
+huasca	1	Huasca de Ocampo	2273	20.20389	-98.57601	274
+huasca de ocampo	0	Huasca de Ocampo	2273	20.20389	-98.57601	274
+huascaleca	1	Huaxcaleca	2272	19.23401	-97.07696	332
+huascato	0	Huáscato	2288	20.47973	-102.24713	320
+huasco	0	Huasco	590	-28.46599	-71.22276	395
+	1	Huasca de Ocampo	2273	20.20389	-98.57601	274
+huashan	0	Huashan	615	34.63	116.73583	485
+huashan qu	1	Jiefanglu	617	31.70886	118.50905	100
+huasicancha	0	Huasicancha	2508	-12.33186	-75.28217	285
+huasicanchi	1	Huasicancha	2508	-12.33186	-75.28217	285
+huaskas	1	Huasco	590	-28.46599	-71.22276	395
+huasmin	0	Huasmín	2496	-6.83762	-78.24501	235
+huaso	0	Huaso	2500	-8.22451	-78.41377	249
+huaspan	1	Waspán	2392	14.74189	-83.9717	381
+huasta	0	Huasta	2494	-10.12361	-77.14642	284
+huastecos	2	Ejido los Huastecos	2268	21.95917	-98.65028	314
+huastla	1	Huaxtla	2288	20.73231	-103.66203	331
+huata	0	Huata	2504	-15.61514	-69.97149	292
+	0	Huata	2494	-9.01611	-77.86083	238
+	1	Putina	2504	-15.47506	-69.43056	391	Moho
+huatabampo	0	Huatabampo	2287	26.82649	-109.64206	448
+huatai	0	Huatai	624	31.30537	109.65152	370
+huatai xiang	1	Huatai	624	31.30537	109.65152	370
+huatajata	0	Huatajata	352	-16.20886	-68.70041	357
+huatasani	0	Huatasani	2504	-15.05958	-69.80152	315
+huatecalco	0	Huatecalco	2277	18.67939	-99.14431	352
+huatian	0	Huatian	624	28.95383	108.70457	381
+huatian xiang	1	Huatian	624	28.95383	108.70457	381
+huating	1	Donghua	613	35.2152	106.653	100
+huating xian	1	Donghua	613	35.2152	106.653	100
+huatlatlahuac	1	Huatlatlauca	2272	18.68147	-98.05042	294
+huatlatlahuca	1	Huatlatlauca	2272	18.68147	-98.05042	294
+huatlatlauca	0	Huatlatlauca	2272	18.68147	-98.05042	294
+huatta	1	Huata	2504	-15.61514	-69.97149	292
+huatugou	0	Huatugou	612	38.25544	90.86792	443
+huatulco	1	Santa María Huatulco	2275	15.83288	-96.32076	387
+huatusco	0	Huatusco	2271	19.14876	-96.9676	450
+huatusco de chicuellar	1	Huatusco	2271	19.14876	-96.9676	450
+huatzindeo	2	Santo Tomás Huatzindeo	2286	20.22205	-100.92068	331
+huauchinango	0	Huauchinango	2272	20.17376	-98.05491	475
+huauclilla	2	Santiago Huauclilla	2275	17.45127	-97.07123	239
+huauco	1	Sucre	2496	-6.94266	-78.1357	100
+huaura	0	Huaura	2507	-11.07	-77.59944	432
+huautepec	0	Huautepec	2275	18.1018	-96.79725	321
+huautla	0	Huautla	2273	21.0314	-98.28725	358
+	1	Huautla de Jiménez	2272	18.1315	-96.84088	402
+	1	San Mateo Yoloxochitlán	2275	18.14346	-96.86856	342
+	1	Huautepec	2275	18.1018	-96.79725	321
+	2	San Miguel Huautla	2275	17.74028	-97.14306	271
+huautla de jimenez	0	Huautla de Jiménez	2272	18.1315	-96.84088	402
+huaxca	1	Huasca de Ocampo	2273	20.20389	-98.57601	274
+huaxcaleca	0	Huaxcaleca	2272	19.23401	-97.07696	332
+huaxian	1	Daokou	619	35.56895	114.51593	475
+	1	Huazhou	621	34.51523	109.75759	100
+huaxing	0	Huaxing	624	29.59977	106.06963	397
+huaxing zhen	1	Huaxing	624	29.59977	106.06963	397
+huaxolotipac	2	Santiago Huaxolotipac	2275	16.97383	-97.0861	305
+huaxpaltepec	1	San Andrés Huaxpaltepec	2275	16.32951	-97.91624	362
+huaxtho	2	El Huaxtho	2273	20.23444	-98.96222	345
+huaxtla	0	Huaxtla	2288	20.73231	-103.66203	331
+	1	Huahuaxtla	2272	19.91627	-97.63717	339
+huaxuco	1	El Huexco	2268	21.34075	-98.7535	301
+huaxyacac juarez	1	Oaxaca	2275	17.06025	-96.72544	541
+huay max	0	Huay Max	2279	20.04173	-88.52588	315
+huay pix	0	Huay-Pix	2279	18.51664	-88.42614	322
+huayabamba	1	Huayllabamba	2503	-13.33806	-72.06528	100
+huayacanes	0	Huayacanes	2271	17.91584	-95.27945	311
+huayacoco	1	Huayacocotla	2271	20.53671	-98.4808	372
+huayacocotla	0	Huayacocotla	2271	20.53671	-98.4808	372
+huayacundo arma	0	Huayacundo Arma	2513	-13.53404	-75.31467	241
+huayan	0	Huayan	624	30.25681	105.64234	378
+	0	Huayán	2494	-9.87507	-77.70815	264
+huayan zhen	1	Huayan	624	30.25681	105.64234	378
+huayana	0	Huayana	2510	-14.05071	-73.60933	274
+huayang	0	Huayang	617	30.07087	118.59032	100
+	0	Huayang	615	31.95165	119.16284	100
+huayang zhen	1	Huayang	617	30.07087	118.59032	100
+	1	Huayang	615	31.95165	119.16284	100
+huayapam	1	San Andrés Huayápam	2275	17.10258	-96.66515	364
+huayapan	1	Barrio de San Miguel	2277	18.88543	-98.69032	381
+	1	San Andrés Huayápam	2275	17.10258	-96.66515	364
+huaybey	1	Huaibei	617	33.97444	116.79167	605
+huaycahuacho	2	Santa Ana de Huaycahuacho	2511	-14.22671	-73.95684	287
+huayhuay	0	Huayhuay	2508	-11.72347	-75.90513	100
+huayin	0	Huayin	621	34.56528	110.06639	542
+huaying	1	Shuanghejiedao	614	30.37448	106.77266	100
+huaylas	0	Huaylas	2494	-8.87226	-77.89297	277
+huaylillas	0	Huaylillas	2500	-8.18679	-77.34485	278
+huayllabamba	0	Huayllabamba	2494	-8.53596	-77.56768	100
+	0	Huayllabamba	2503	-13.33806	-72.06528	100
+huayllacayan	0	Huayllacayán	2494	-10.24496	-77.43501	243
+huayllahuara	0	Huayllahuara	2513	-12.40947	-75.17827	277
+huayllan	0	Huayllán	2494	-8.85812	-77.43569	100
+huayllapampa	0	Huayllapampa	2494	-10.05525	-77.53523	284
+huayllati	0	Huayllati	2510	-13.92862	-72.48496	272
+huayllay	0	Huayllay	2509	-11.00367	-76.36452	100
+huayllay grande	0	Huayllay Grande	2513	-12.94239	-74.70182	100
+huayllo	0	Huayllo	2510	-14.1325	-73.26861	227
+huayna alcalde	0	Huayna Alcalde	2503	-14.26989	-71.09599	363
+huayopampa	1	San Agustin de Huayopampa	2507	-11.35322	-76.82398	278
+huayrapata	0	Huayrapata	2504	-15.32144	-69.34136	100
+huayu estate	0	Huayu Estate	634	22.71919	113.82619	340
+huayuan	0	Huayuan	635	28.28635	117.20656	487
+	0	Huayuan	623	26.91361	110.53583	319	Shaoyang County
+	0	Huayuan	625	31.31422	114.01775	100
+	0	Huayuan	623	28.58815	109.47578	100	Xiangxi Tujiazu Miaozu Zizhizhou
+	1	Xiangcheng	619	33.44658	114.89568	100	Zhoukou Shi
+huayuan xian	1	Huayuan	623	28.58815	109.47578	100	Xiangxi Tujiazu Miaozu Zizhizhou
+huayucachi	0	Huayucachi	2508	-12.13822	-75.22317	377
+huazangsi	0	Huazangsi	613	36.97653	103.13522	100
+huazantlan del rio	0	Huazantlán del Río	2275	16.21841	-95.12924	318
+huazantlan del rio cerro del marques	1	Huazantlán del Río	2275	16.21841	-95.12924	318
+huazhongcun	1	Yunji	624	29.91943	107.34041	444
+huazhou	0	Huazhou	634	21.63333	110.58333	496
+	0	Huazhou	621	34.51523	109.75759	100
+	1	Dengzhou	619	32.68273	112.08873	545
+huazhou zhen	1	Huazhou	621	34.51523	109.75759	100
+huazolotitlan	1	Santa María Huazolotitlán	2275	16.30258	-97.91293	368
+huazontla	1	Huazantlán del Río	2275	16.21841	-95.12924	318
+huazontlan	1	Huazantlán del Río	2275	16.21841	-95.12924	318
+huazulco	0	Huazulco	2277	18.75288	-98.77535	359
+huazuntlan	0	Huazuntlán	2271	18.15667	-94.79306	350
+hub	0	Hub	2568	25.02555	66.88534	529
+hub city	1	Hattiesburg	3635	31.32712	-89.29034	467
+hub of the valley	1	Harrisonburg	3619	38.44957	-78.86892	472
+hubar	1	Khobar	2869	26.27944	50.20833	522
+hubasan	1	Jubasan	2546	12.4844	124.2872	337
+hubballi	0	Hubballi	1370	15.34776	75.13378	597
+hubbard	0	Hubbard	3627	41.15645	-80.56924	388
+	0	Hubbard	3665	45.18234	-122.80787	352
+	0	Hubbard	3618	31.84849	-96.79721	314
+hubbard lake	0	Hubbard Lake	3644	44.75973	-83.54442	301
+hubbards rapids	1	Horicon	3647	43.45138	-88.63121	357
+hubbards town	1	Horicon	3647	43.45138	-88.63121	357
+hubbardston	0	Hubbardston	3642	42.4737	-72.00619	360
+hubbardston centre	1	Hubbardston	3642	42.4737	-72.00619	360
+hubbart	1	Santa María	116	-27.9349	-55.40742	323
+hubbathala	1	Vubatalai	1363	11.35974	76.76495	404
+hubbels falls	1	Essex Junction	3654	44.49061	-73.11096	401
+huber heights	0	Huber Heights	3627	39.84395	-84.12466	458
+huber ridge	0	Huber Ridge	3627	40.08867	-82.91657	366
+hubert	2	Saint-Hubert	470	45.50008	-73.41583	462
+	2	Saint-Hubert	256	50.02668	5.37401	374
+	2	Saint Hubert	2238	-20.36417	57.63833	362
+huberts island	2	St Huberts Island	155	-33.49562	151.34616	273
+hubin	0	Hubin	619	34.78253	111.19425	100
+hubiniha	1	Hubynykha	3588	48.808	35.25829	374
+hubley	0	Hubley	471	44.67343	-63.82215	302
+hubli	1	Hubballi	1370	15.34776	75.13378	597
+hubli city	1	Hubballi	1370	15.34776	75.13378	597
+hubo	1	Hobo	2559	13.5101	123.1792	353
+hubsugul sumu	1	Hövsgöl	2127	43.60639	109.63806	100
+huby	0	Huby	2582	51.08928	17.04113	427
+hubynycha	1	Hubynykha	3588	48.808	35.25829	374
+hubynykha	0	Hubynykha	3588	48.808	35.25829	374
+huc	1	Humacao	2600	18.14968	-65.82738	431
+hucand	1	Khujand	3392	40.28256	69.62216	528
+hucceti	1	Başaklı	3459	37.8257	40.45787	331
+hucheln	0	Hücheln	751	50.92689	6.8043	360
+hucheng	0	Hucheng	624	30.81479	107.5418	439
+hucheng zhen	1	Hucheng	624	30.81479	107.5418	439
+huchow	1	Huzhou	629	30.8703	120.0933	601
+huchowfu	1	Huzhou	629	30.8703	120.0933	601
+huchuan	0	Huchuan	613	34.92597	106.14722	418
+hucina	1	Guttau	745	51.25904	14.56132	324
+huckarde	0	Huckarde	751	51.53213	7.41508	393
+huckelhoven	0	Hückelhoven	751	51.0555	6.22658	460
+huckeswagen	0	Hückeswagen	751	51.14979	7.34471	421
+huckleberry swamp	1	Enfield	3636	36.18099	-77.66664	339
+hucknall	0	Hucknall	1038	53.03333	-1.2	447
+hucknall torkard	1	Hucknall	1038	53.03333	-1.2	447
+hucuares	2	Los Hucuares	2294	19.89752	-102.49584	306
+hud	1	Humboldt	3648	42.7208	-94.21524	366
+hudag	2	Ehen Hudag	636	39.21074	101.66898	423
+hudaiba	2	Al Hudaiba	7	25.24151	55.27805	359
+hudaida	1	Al Ḩudaydah	3817	14.79781	42.95452	587
+hudat	1	Xudat	196	41.63052	48.68161	413
+hudaybu	1	Hadibu	3822	12.64881	54.01895	393
+hudaydah	1	Al Ḩudaydah	3817	14.79781	42.95452	587
+huddersfield	0	Huddersfield	1038	53.64904	-1.78416	517
+huddinge	0	Huddinge	2944	59.23705	17.98192	496
+huddur	1	Xuddur	3210	4.12129	43.88945	410
+huddur hadama	1	Xuddur	3210	4.12129	43.88945	410
+huddur haddama	1	Xuddur	3210	4.12129	43.88945	410
+hude	0	Hude	754	53.10662	8.46784	419
+	0	Hüde	754	52.49545	8.35982	303
+hude oldenburg	1	Hude	754	53.10662	8.46784	419
+hudeira	1	Hadera	1335	32.44192	34.9039	503
+hudenisht	1	Udënisht	72	40.96333	20.63917	100
+hudenishta	1	Udënisht	72	40.96333	20.63917	100
+hudenishti	1	Udënisht	72	40.96333	20.63917	100
+huder	1	Bulagtay	2135	49.77594	107.51616	100
+hudesti	0	Hudeşti	2740	48.15	26.5	380
+hudesti lupeni	1	Hudeşti	2740	48.15	26.5	380
+hudesti mari	1	Hudeşti	2740	48.15	26.5	380
+hudi	0	Hudi	640	22.48184	113.90991	299
+hudicsovaldum	1	Hudiksvall	2947	61.72744	17.10558	421
+hudiksvall	0	Hudiksvall	2947	61.72744	17.10558	421
+hudiyuzi	0	Hudiyuzi	611	43.92551	81.41212	427
+hudkeshwar bk	1	Hudkeshwar Buzurg	1369	21.08235	79.12736	439
+hudkeshwar buzurg	0	Hudkeshwar Buzurg	1369	21.08235	79.12736	439
+hudlice	0	Hudlice	731	49.96096	13.97063	309
+hudlitz	1	Hudlice	731	49.96096	13.97063	309
+hudo	1	Ivančna Gorica	3024	45.93695	14.80529	335
+hudson	0	Hudson	3627	41.24006	-81.44067	435
+	0	Hudson	3642	42.39176	-71.56618	417
+	0	Hudson	3647	44.97469	-92.75687	413
+	0	Hudson	3621	28.36445	-82.69343	409
+	0	Hudson	3652	42.76481	-71.43979	387
+	0	Hudson	3645	42.25286	-73.79096	381
+	0	Hudson	470	45.45008	-74.14922	371
+	0	Hudson	3618	31.32268	-94.77826	368	Angelina County
+	0	Hudson	3618	29.90245	-95.50244	361	Harris County
+	0	Hudson	3636	35.84846	-81.49593	357
+	0	Hudson	3648	42.40665	-92.45547	338
+	0	Hudson	3644	41.85505	-84.35384	335
+	0	Hudson	3633	40.60587	-88.9873	327
+	0	Hudson	3659	40.07359	-104.64302	320
+	0	Hudson	3643	45.00118	-68.88059	316
+	0	Hudson	3639	41.2748	-75.83603	316
+	0	Hudson	468	53.60595	-113.55065	301
+	1	Jersey City	3637	40.72816	-74.07764	542
+	2	Croton-on-Hudson	3645	41.20843	-73.89125	392
+	2	Hastings-on-Hudson	3645	40.99454	-73.87875	390
+	2	North Hudson	3647	44.99302	-92.75687	358
+	2	Castleton-on-Hudson	3645	42.51841	-73.75123	317
+hudson bay	0	Hudson Bay	473	52.85003	-102.38425	318
+hudson bay park	0	Hudson Bay Park	473	52.14532	-106.6895	305
+hudson bend	0	Hudson Bend	3618	30.41714	-97.92918	348
+hudson falls	0	Hudson Falls	3645	43.30063	-73.58595	386
+hudson lake	0	Hudson Lake	3622	41.71032	-86.53419	312
+hudson oaks	0	Hudson Oaks	3618	32.75707	-97.7067	334
+hudson village	1	Hudson	3627	41.24006	-81.44067	435
+hudsons corner	1	Chesterland	3627	41.52227	-81.33789	340
+hudsonville	0	Hudsonville	3644	42.87086	-85.86504	387
+hudur	1	Xuddur	3210	4.12129	43.88945	410
+hudzand	1	Khujand	3392	40.28256	69.62216	528
+hudzon	1	Hudson	3627	41.24006	-81.44067	435
+hue	0	Huế	3770	16.4619	107.59546	614
+hue chau	1	Huizhou	634	23.11147	114.41523	646
+huebra	2	Berrocal de Huebra	959	40.71864	-6.00054	206
+hueca	2	Pahua Hueca	2271	19.96178	-97.05589	308
+huecahuasco	0	Huecahuasco	2277	18.93694	-98.7825	325
+huecas	0	Huecas	951	40.0123	-4.19541	273
+huecatitla	2	Santa María Huecatitla	2269	19.72511	-99.16911	352
+huecheln	0	Hücheln	751	50.92689	6.8043	360
+huecija	0	Huécija	947	36.96804	-2.60941	275
+hueckelhoven	0	Hückelhoven	751	51.0555	6.22658	460
+hueckeswagen	0	Hückeswagen	751	51.14979	7.34471	421
+huecu	2	El Huecú	123	-37.64491	-70.58102	315
+huede	1	Hüde	754	52.49545	8.35982	303
+huedin	0	Huedin	2762	46.86667	23.05	397
+huee	1	Hui	1372	28.53956	75.98054	320
+hueffelsheim	0	Hüffelsheim	749	49.81667	7.8	312
+huefingen	1	Hüfingen	748	47.92543	8.48831	389
+huefuf	1	Al Hufūf	2869	25.36467	49.58764	547
+huegelsheim	1	Hügelsheim	748	48.8	8.11667	367
+huehcauh cuauhtemallan	1	Antigua Guatemala	1149	14.55636	-90.7332	466
+huehoyucan	1	Huajoyuca	2272	18.5124	-97.93737	329
+huehuecalco	1	San Diego Huehuecalco	2269	19.09229	-98.76369	326
+huehuetan	0	Huehuetán	2274	15.01976	-92.38266	389
+	0	Huehuetán	2270	16.63583	-98.55889	328
+huehuetan estacion ffcc	0	Huehuetán Estación FFCC	2274	15.01108	-92.407	380
+huehuetenangas	1	Huehuetenango	1144	15.32097	-91.47001	490
+huehuetenango	0	Huehuetenango	1144	15.32097	-91.47001	490
+	2	San Sebastián Huehuetenango	1144	15.38768	-91.6153	312
+huehuetitlan	2	San Lorenzo Huehuetitlán	2269	19.13417	-99.48222	332
+huehuetla	0	Huehuetla	2273	20.46073	-98.07657	345
+	0	Huehuetla	2272	20.10578	-97.62517	325
+huehuetlan	0	Huehuetlán	2268	21.54649	-98.96768	276
+	1	Santo Domingo Huehuetlán	2272	18.7394	-98.16438	340
+	1	Huehuetla	2272	20.10578	-97.62517	325
+	1	San Francisco Huehuetlán	2275	18.19703	-96.94791	239
+huehuetlan el chico	0	Huehuetlan el Chico	2272	18.37347	-98.69002	368
+huehuetoca	0	Huehuetoca	2269	19.82819	-99.2037	408
+huei an	1	Luocheng	626	25.03231	118.79495	100
+huejonapa	1	Huejonapan	2272	18.46971	-97.92149	325
+huejonapan	0	Huejonapan	2272	18.46971	-97.92149	325
+huejonapan de aquiles serdan	1	Huejonapan	2272	18.46971	-97.92149	325
+huejotitan	0	Huejotitán	2288	20.35356	-103.48855	306
+	0	Huejotitán	2290	27.05613	-106.17815	240
+huejotitlan	1	Huejotitán	2290	27.05613	-106.17815	240
+huejotzingo	0	Huejotzingo	2272	19.15892	-98.40824	441
+huejucar	0	Huejúcar	2288	22.35888	-103.21083	356
+huejucar fraccionamiento popular fraccionamiento	2	Valle Huejúcar (Fraccionamiento Popular) [Fraccionamiento]	2298	21.83111	-102.75028	330
+huejuquilla	1	Huejuquilla el Alto	2288	22.62815	-103.89334	368
+huejuquilla el alto	0	Huejuquilla el Alto	2288	22.62815	-103.89334	368
+huejutla	1	Huejutla de Reyes	2273	21.14	-98.41944	460
+huejutla de reyes	0	Huejutla de Reyes	2273	21.14	-98.41944	460
+huelaga	0	Huélaga	948	40.05582	-6.61568	231
+huelago	0	Huélago	947	37.41972	-3.26226	267
+huelamo	0	Huélamo	951	40.27658	-1.80957	213
+huelamos	1	Huélamo	951	40.27658	-1.80957	213
+huelben	1	Hülben	748	48.51982	9.4079	346
+huelgoat	0	Huelgoat	1022	48.36439	-3.74614	325
+huellhorst	0	Hüllhorst	751	52.275	8.669	414
+huelma	0	Huelma	947	37.64784	-3.45985	379
+	2	Ventas de Huelma	947	37.0684	-3.81983	283
+huelo	0	Huelo	3667	20.90484	-156.22516	337
+huelo church	1	Huelo	3667	20.90484	-156.22516	337
+huelsede	1	Hülsede	754	52.24951	9.36147	304
+huelva	0	Huelva	947	37.26638	-6.94004	516
+huelves	0	Huelves	951	40.04282	-2.88444	183
+huemelulpam	1	San Martín Huamelúlpam	2275	17.39691	-97.60214	209
+huemetla	0	Huemetla	2269	19.715	-99.73583	308
+huems	1	Homs	3274	34.72405	36.72559	589
+huen tien	1	Huadian	639	42.97213	126.74107	514
+huendli zopf	1	Adliswil / Hündli-Zopf	543	47.31637	8.51888	289
+hueneja	0	Huéneja	947	37.1766	-2.95024	310
+hueneme	1	Port Hueneme	3656	34.14778	-119.19511	435
+huenenberg zg	1	Hünenberg	545	47.17536	8.42497	396
+huenfeld	0	Hünfeld	746	50.67966	9.76727	421
+huengchow	1	Zhuhai	634	22.27694	113.56778	634
+hueningen	1	Huningue	1018	47.60477	7.57782	381
+huentalaquen	1	Huentelauquén	589	-31.58442	-71.53425	281
+huentelauquen	0	Huentelauquén	589	-31.58442	-71.53425	281
+huenxe	0	Hünxe	751	51.63405	6.69741	414
+huepac	0	Huépac	2287	29.91292	-110.21185	287
+huepaco	0	Huepaco	2291	25.98417	-108.86056	314
+huepalcalco san miguel	0	Huepalcalco (San Miguel)	2277	18.90889	-98.75	304
+huepede	0	Hüpede	754	52.24394	9.73372	311
+huepetuhe	0	Huepetuhe	2516	-12.99475	-70.52508	361
+huepil	0	Huepil	584	-37.23943	-71.94161	396
+huercal de almeria	0	Huércal de Almería	947	36.88507	-2.4376	417
+huercal overa	0	Huercal-Overa	947	37.38918	-1.943	425
+huercanos	0	Huércanos	961	42.428	-2.69589	295
+hueremt	1	Hüremt	2132	48.66306	102.62278	100
+huerfano	2	El Huérfano	2271	19.74045	-96.74507	319
+huergano	2	Boca de Huérgano	959	42.97287	-4.92419	276
+huergo	2	Ingeniero Luis A. Huergo	131	-39.07146	-67.2379	381
+huerguina	0	Huérguina	951	40.03333	-1.6	202
+huerm	0	Hürm	143	48.15601	15.41262	295
+huermeces	0	Huérmeces	959	42.5225	-3.77072	214
+huermeces del cerro	0	Huérmeces del Cerro	951	41.05332	-2.79711	179
+huern	1	Hörden	754	51.66835	10.28372	306
+hueros	2	Los Hueros	963	40.4438	-3.34958	335
+huerremsehr	1	Khorramshahr	1417	30.44079	48.18428	552
+huerriyet	0	Hürriyet	3451	39.55663	44.07095	340	Doğubayazıt İlçesi
+	0	Hürriyet	3451	39.72363	43.05733	333	Ağrı
+	0	Hürriyet	3451	39.63743	43.37003	294	Taşlıçay İlçesi
+	0	Hürriyet	3451	39.80372	42.67832	289	Eleşkirt İlçesi
+huerta	0	Huerta	959	40.96843	-5.46769	100
+	1	Huerta de Valdecarábanos	951	39.86319	-3.61275	324
+	2	La Huerta	2288	19.48438	-104.64237	390
+	2	San Diego la Huerta	2269	19.14472	-99.63333	341
+	2	San Isidro Alta Huerta	2294	19.72472	-100.63889	325
+	2	La Huerta	3657	32.4429	-104.22106	310
+	2	Epitacio Huerta	2294	20.13527	-100.29292	309
+	2	Santa María de Huerta	959	41.26667	-2.16667	262
+huerta de arriba	0	Huerta de Arriba	959	42.11672	-3.08211	226
+huerta de la obispalia	0	Huerta de la Obispalía	951	39.98901	-2.47875	223
+huerta de maravatio	1	Maravatío del Encinal	2286	20.20536	-100.96538	353
+huerta de santa cruz	1	Santa Cruz	950	38.0218	-1.05749	340
+huerta de valdecarabanos	0	Huerta de Valdecarábanos	951	39.86319	-3.61275	324
+huerta del marquesado	0	Huerta del Marquesado	951	40.15	-1.68333	239
+huerta del rey	0	Huerta del Rey	959	41.8391	-3.34755	309
+huerta grande	0	Huerta Grande	128	-31.0752	-64.49063	375
+huerta nueva	0	Huerta Nueva	947	36.75301	-4.41846	300
+huertahernando	0	Huertahernando	951	40.82348	-2.28697	188
+huertas	0	Huertas	2508	-11.7602	-75.4694	284
+	0	Huertas	873	-3.60704	-79.63216	100
+	2	San Juan de las Huertas	2269	19.24642	-99.75666	409
+	2	Las Huertas	2269	19.97222	-99.55611	360
+	2	San Antonio de las Huertas	2269	19.56222	-99.97111	355
+	2	San Antonio de las Huertas	2270	18.28216	-100.51794	326
+	2	Nogal de las Huertas	959	42.39255	-4.64156	184
+huertas tercera seccion	2	Las Huertas Tercera Sección	2286	20.65278	-101.39306	310
+huerth	0	Hürth	751	50.87079	6.86761	474
+huerto	0	Huerto	956	41.93128	-0.16684	243
+huerup	1	Hürup	756	54.75	9.53333	308
+huerva	2	Cuarte de Huerva	956	41.59466	-0.93268	347
+	2	María de Huerva	956	41.5388	-0.99615	341
+	2	Villarreal de Huerva	956	41.19034	-1.28983	232
+	2	Ferreruela de Huerva	956	41.06325	-1.2335	192
+huesa	0	Huesa	947	37.76434	-3.07639	340
+huesa del comun	0	Huesa del Común	956	41.01053	-0.91882	207
+huesca	0	Huesca	956	42.13615	-0.4087	473
+	2	Casbas de Huesca	956	42.1555	-0.1399	249
+huesca del comun	1	Huesa del Común	956	41.01053	-0.91882	207
+huescar	0	Huéscar	947	37.81104	-2.54116	387
+huesem	1	Husum	756	54.4858	9.05239	432
+hueska	1	Huesca	956	42.13615	-0.4087	473
+hueso	2	Llano de las Flores (Barrio del Hueso)	2269	19.43583	-99.3225	302
+huet	1	Huete	951	40.14526	-2.69026	332
+huetamo	1	Huetamo de Núñez	2294	18.62602	-100.90004	434
+huetamo de munez	1	Huetamo de Núñez	2294	18.62602	-100.90004	434
+huetamo de nunez	0	Huetamo de Núñez	2294	18.62602	-100.90004	434
+huete	0	Huete	951	40.14526	-2.69026	332
+huetor santillan	0	Huétor Santillán	947	37.22091	-3.51634	323
+huetor tajar	0	Huétor-Tájar	947	37.19834	-4.04692	396
+huetor vega	0	Huétor Vega	947	37.14529	-3.56963	405
+huetschenhausen	1	Hütschenhausen	749	49.41667	7.48333	361
+huettau	0	Hüttau	144	47.4161	13.30775	262
+huettenberg	0	Hüttenberg	147	46.94139	14.55	246
+huettenrode	0	Hüttenrode	752	51.7688	10.90384	308
+huettenroe	1	Hüttenrode	752	51.7688	10.90384	308
+huettisheim	1	Hüttisheim	748	48.27965	9.94246	315
+huettlingen	1	Hüttlingen	748	48.89266	10.10064	375
+huettschlag	0	Hüttschlag	144	47.17635	13.23239	278
+hueva	0	Hueva	951	40.46221	-2.96039	219
+huevar	1	Huévar del Aljarafe	947	37.35517	-6.27735	353
+huevar del aljarafe	0	Huévar del Aljarafe	947	37.35517	-6.27735	353
+huexco	1	El Huexco	2268	21.34075	-98.7535	301
+huexoculco	2	Santa María Huexoculco	2269	19.25669	-98.81823	410
+huexotitla	0	Huexotitla	2271	20.76887	-98.08853	303
+huey	1	Hueytown	3617	33.45122	-86.99666	420
+hueyacatitla	1	San Andrés Hueyacatitla	2272	19.256	-98.53628	366
+hueyapa	0	Hueyapa	2273	21.08525	-98.68904	317
+hueyapan	0	Hueyapán	2272	19.88276	-97.44537	379
+	1	Barrio de San Miguel	2277	18.88543	-98.69032	381
+	1	Hueyapan de Ocampo	2271	18.14479	-95.14873	356
+	1	Hueyapa	2273	21.08525	-98.68904	317
+	2	San Bartolomé Hueyapan	2272	19.02528	-97.93056	327
+	2	San Juan Hueyapan	2273	20.03	-98.28194	313
+hueyapan de ocampo	0	Hueyapan de Ocampo	2271	18.14479	-95.14873	356
+hueycaitenango	1	Hueycantenango	2270	17.44886	-99.02447	325
+hueycantenango	0	Hueycantenango	2270	17.44886	-99.02447	325
+hueycatenango	1	Hueycantenango	2270	17.44886	-99.02447	325
+hueyimilpan	1	Huimilpan	2283	20.37199	-100.27737	319
+hueyitlalpan	0	Hueyitlalpan	2270	17.67528	-99.29556	321
+hueyotlipan	0	Hueyotlipan	2272	18.89148	-97.86575	371
+	0	Hueyotlipan	2282	19.47088	-98.34778	369
+hueyotlipan de hidalgo	1	Hueyotlipan	2282	19.47088	-98.34778	369
+hueypoxtla	0	Hueypoxtla	2269	19.91089	-99.07584	360
+hueytalpan	1	Hueytlalpan	2272	20.02707	-97.69694	331
+hueytamalco	0	Hueytamalco	2272	19.94029	-97.28848	373
+hueytepec	0	Hueytepec	2271	20.32661	-97.02658	338
+	1	Huitepec	2273	21.0546	-98.72331	315
+hueytlalpan	0	Hueytlalpan	2272	20.02707	-97.69694	331
+	2	Santa Ana Hueytlalpan	2273	20.17104	-98.31038	376
+hueytown	0	Hueytown	3617	33.45122	-86.99666	420
+hueyuek	0	Hüyük	3458	37.95388	31.59639	406
+hueyueklue	1	Huyuklu	3460	38.23778	31.12472	330
+huez	0	Huez	1020	45.0824	6.05878	326
+huf	1	Terre Haute	3622	39.4667	-87.41391	478
+hufeng	0	Hufeng	624	29.7155	106.11089	448
+hufeng zhen	1	Hufeng	624	29.7155	106.11089	448
+hufengchang	1	Hufeng	624	29.7155	106.11089	448
+huff	1	South Greensburg	3639	40.2784	-79.54476	331
+huffelsheim	0	Hüffelsheim	749	49.81667	7.8	312
+huffenhardt	0	Hüffenhardt	748	49.29194	9.08167	332
+huffenhartheim	1	Hüffenhardt	748	49.29194	9.08167	332
+hufingen	0	Hüfingen	748	47.92543	8.48831	389
+hufuf	1	Al Hufūf	2869	25.36467	49.58764	547
+hug	1	Huehuetenango	1144	15.32097	-91.47001	490
+hugelsheim	0	Hügelsheim	748	48.8	8.11667	367
+hugenote	0	Hugenote	3842	-33.90673	19.11792	311
+hugh town	0	Hugh Town	1038	49.91447	-6.31145	303
+hughenden	0	Hughenden	154	-20.84399	144.20035	310
+hughes	0	Hughes	158	-35.33269	149.09491	316
+	0	Hughes	3630	34.94926	-90.47149	312
+	1	Brighton	3659	39.98526	-104.82053	458
+hughes junction	1	Brighton	3659	39.98526	-104.82053	458
+hughes springs	0	Hughes Springs	3618	32.99846	-94.63076	325
+hughesburg	1	Hughesville	3639	41.24119	-76.72385	332
+hughesdale	0	Hughesdale	156	-37.9	145.08333	358
+hughesovka	1	Donetsk	3587	48.023	37.80224	596
+hughestown	0	Hughestown	3639	41.32702	-75.77325	315
+hughesville	0	Hughesville	3626	38.53262	-76.78386	334
+	0	Hughesville	3639	41.24119	-76.72385	332
+hughlets tavern	1	Heathsville	3619	37.91763	-76.47217	218
+hughletts indian field	1	Heathsville	3619	37.91763	-76.47217	218
+hughletts tavern	1	Heathsville	3619	37.91763	-76.47217	218
+hughson	0	Hughson	3656	37.59688	-120.86604	387
+hughsville	1	Hughesville	3626	38.53262	-76.78386	334
+huglfing	0	Huglfing	747	47.76667	11.16667	340
+hugli	0	Hugli	1385	22.90877	88.39674	525
+hugo	0	Hugo	3649	45.15997	-92.99327	416
+	0	Hugo	3638	34.01066	-95.50968	372
+	0	Hugo	3659	39.1361	-103.46994	287
+	1	Hugoton	3623	37.1753	-101.3496	360
+	2	Tio Hugo	380	-28.57972	-52.59917	352
+hugo napoleao	0	Hugo Napoleão	367	-5.98861	-42.55611	355
+hugoton	0	Hugoton	3623	37.1753	-101.3496	360
+huguan	1	Longquan	620	36.11736	113.18571	100	Changzhi Shi
+huguan xian	1	Longquan	620	36.11736	113.18571	100	Changzhi Shi
+huguenot	0	Huguenot	3645	40.53733	-74.19459	370
+huguley	0	Huguley	3617	32.83457	-85.22966	341
+huguo	0	Huguo	614	28.58626	105.36663	474
+huguochang	1	Huguo	614	28.58626	105.36663	474
+huguozhen	1	Huguo	614	28.58626	105.36663	474
+huh	1	Fare	2521	-16.7123	-151.03493	319
+huhe hoter	1	Hohhot	636	40.81056	111.65222	654
+huhehaote	1	Hohhot	636	40.81056	111.65222	654
+huhehot	1	Hohhot	636	40.81056	111.65222	654
+huhhot	1	Hohhot	636	40.81056	111.65222	654
+huhi	0	Huhi	2278	20.72603	-89.16072	368
+huhinghsien	1	Huzhou	629	30.8703	120.0933	601
+huhlyne	0	Huhlyne	3587	47.15687	37.57772	323
+hui	0	Hui	1372	28.53956	75.98054	320
+	1	Huế	3770	16.4619	107.59546	614
+	1	Huixian Chengguanzhen	613	33.76833	106.08083	460
+	1	Huixian	619	35.45827	113.79651	100
+	2	Yuen Long San Hui	1200	22.43333	114.03333	530
+	2	Yuen Long Kau Hui	1200	22.44831	114.03199	523
+	2	Tuen Mun San Hui	1210	22.39877	113.97596	429
+hui an hsien	1	Luocheng	626	25.03231	118.79495	100
+hui cheng	1	Huixian Chengguanzhen	613	33.76833	106.08083	460
+hui cheng chen	1	Huicheng	634	23.03845	116.28988	510
+	1	Huicheng	617	29.86925	118.43364	487
+hui chiu chhi	1	Huizhou	634	23.11147	114.41523	646
+hui chou	1	Huizhou	634	23.11147	114.41523	646
+	1	Huicheng	617	29.86925	118.43364	487
+hui chou chen	1	Huizhou	634	23.11147	114.41523	646
+hui chou cheng	1	Huizhou	634	23.11147	114.41523	646
+hui chun	1	Hunchun	639	42.86736	130.35689	489
+hui hsien	1	Huixian Chengguanzhen	613	33.76833	106.08083	460
+	1	Huixian	619	35.45827	113.79651	100
+hui hsien cheng	1	Huixian Chengguanzhen	613	33.76833	106.08083	460
+hui hsing	1	Sanmenxia	619	34.78081	111.19287	583
+hui lai hsien	1	Huicheng	634	23.03845	116.28988	510
+hui li hsien	1	Huili Chengguanzhen	614	26.66256	102.24392	100
+hui min	1	Binzhou	622	37.36667	118.01667	583
+hui nan chen	1	Huinan	639	42.6225	126.26139	482
+hui nan hsien	1	Huinan	639	42.6225	126.26139	482
+hui ning hsien	1	Huishi	613	35.69196	105.04858	100
+hui oh	1	Long	3339	18.07422	99.83073	407
+hui tse	1	Huize	610	26.41571	103.2931	100
+hui tse hsien	1	Huize	610	26.41571	103.2931	100
+hui tung	1	Pingshan	634	22.99376	114.71311	506
+	1	Lincheng	623	26.86932	109.66336	100
+	1	Huidong	614	26.63745	102.57568	100
+hui tung hsien	1	Lincheng	623	26.86932	109.66336	100
+hui yang	1	Huizhou	634	23.11147	114.41523	646
+huian	1	Luocheng	626	25.03231	118.79495	100
+huibergen	1	Huijbergen	2412	51.4325	4.37639	322
+huibrechts lille	2	Sint-Huibrechts-Lille	255	51.22266	5.49437	353
+huichang	0	Huichang	635	25.60074	115.77796	100
+	1	Mengzhou	619	34.90726	112.78488	100
+huichang xian	1	Huichang	635	25.60074	115.77796	100
+huichapan	0	Huichapan	2273	20.3763	-99.64911	396
+huicheng	0	Huicheng	634	23.03845	116.28988	510
+	0	Huicheng	617	29.86925	118.43364	487
+huicheng zhen	1	Huicheng	617	29.86925	118.43364	487
+huichihuayan	0	Huichihuayan	2268	21.48369	-98.9684	332
+huichou fu	1	Huizhou	634	23.11147	114.41523	646
+huicungo	0	Huicungo	2495	-7.3186	-76.77556	383
+huidero	2	El Huidero	2271	18.3875	-95.17917	301
+huidobro	2	Villa Huidobro	128	-34.83826	-64.58686	371
+huidong	0	Huidong	614	26.63745	102.57568	100
+	1	Pingshan	634	22.99376	114.71311	506
+huijbergen	0	Huijbergen	2412	51.4325	4.37639	322
+huiji	0	Huiji	619	34.86847	113.63268	100
+huikas	0	Huikas	984	61.4979	23.83835	277
+huila	0	Huila	111	-15.05041	13.54438	100
+huilacapixtla	0	Huilacapixtla	2272	20.21232	-98.08185	320
+huilai	1	Huicheng	634	23.03845	116.28988	510
+huilango	0	Huilango	2269	19.68056	-99.25639	424
+huilcabamba	1	Vilcabamba	2510	-14.07783	-72.62508	300
+huili	1	Huili Chengguanzhen	614	26.66256	102.24392	100
+huili chengguanzhen	0	Huili Chengguanzhen	614	26.66256	102.24392	100
+huillapima	0	Huillapima	137	-28.72602	-65.97879	345
+huillard	2	Chevillon-sur-Huillard	1019	47.96197	2.62601	308
+huilo	1	Huila	111	-15.05041	13.54438	100
+huiloac	1	Santa Anita Huiloac	2282	19.38841	-98.14362	386
+huiloapan	0	Huiloapan	2282	19.38679	-98.26992	346
+huiloapan de cuauhtemoc	0	Huiloapan de Cuauhtémoc	2271	18.81722	-97.15444	362
+huilonco	1	Córdoba	2271	18.8842	-96.92559	531
+huilong	0	Huilong	615	31.81111	121.655	487
+	0	Huilong	624	30.52956	107.48102	451	30.53° N 107.48° E
+	0	Huilong	624	29.72859	105.86289	411	29.73° N 105.86° E
+huilong zhen	1	Huilong	615	31.81111	121.655	487
+	1	Huilong	624	30.52956	107.48102	451	30.53° N 107.48° E
+	1	Huilong	624	29.72859	105.86289	411	29.73° N 105.86° E
+huilongchang	1	Caohui	624	30.39733	107.46953	432
+huilotepec	1	San Pedro Huilotepec	2275	16.24506	-95.1509	345
+	2	San Isidro Huilotepec	2272	18.88083	-98.38306	315
+huiluco	1	San Juan Huiluco	2272	18.78904	-98.44941	314
+huimanguillo	0	Huimanguillo	2281	17.83498	-93.38902	444
+huimilpan	0	Huimilpan	2283	20.37199	-100.27737	319
+huimin	0	Huimin	624	29.46194	106.70472	436
+	0	Huimin	610	22.26138	100.0829	424
+huimin zhen	1	Huimin	624	29.46194	106.70472	436
+huiming	1	Huimin	624	29.46194	106.70472	436
+huinan	0	Huinan	639	42.6225	126.26139	482
+	1	Chaoyang	639	42.66223	126.0263	488	Tonghua Shi
+huinanzhen	1	Huinan	639	42.6225	126.26139	482
+huinca renanco	0	Huinca Renancó	128	-34.84131	-64.3746	394
+huincul	2	Plaza Huincul	123	-38.93012	-69.20778	409
+huining	1	Huishi	613	35.69196	105.04858	100
+huinong	0	Huinong	632	39.23333	106.76944	514
+huinong qu	1	Beijie	632	39.22264	106.76579	100
+huipahuacha	1	Upahuacho	2511	-14.9072	-73.3978	230
+huipana	2	San José Huipana	2294	20.27857	-101.46898	353
+huipo	1	Hikpo / Xikpo	1089	6.04935	0.7297	370
+huipoca	0	Huipoca	2502	-8.97784	-75.44748	100
+huiptsche	1	Hüpede	754	52.24394	9.73372	311
+huiqu	0	Huiqu	622	36.27136	119.04903	477
+huiramangaro san juan tumbio	2	Santa María Huiramangaro (San Juan Tumbio)	2294	19.51306	-101.76528	341
+huiramba	0	Huiramba	2294	19.54606	-101.43651	348
+huirpacancha	1	San Juan de Huirpacancha	2513	-13.95641	-75.23868	277
+huis ter heide	0	Huis ter Heide	2416	52.1125	5.25556	311
+huisachal	1	Huizachal	2274	16.05133	-93.79963	316
+huisache	1	El Huizache	2286	20.41932	-100.96041	328
+huise	0	Huise	255	50.90059	3.59096	325
+huisen	1	Huissen	2411	51.93833	5.93333	430
+huish	0	Huish	1038	51.37114	-1.79266	100
+huishan qu	1	Yanqiao	615	31.68918	120.278	100
+huisheim	0	Huisheim	747	48.8251	10.70331	322
+huishi	0	Huishi	613	35.69196	105.04858	100
+huishi zhen	1	Huishi	613	35.69196	105.04858	100
+huismes	0	Huismes	1019	47.23319	0.25116	317
+huisne	2	Condé-sur-Huisne	1023	48.38103	0.85093	308
+huisseau	1	Huisseau-sur-Cosson	1019	47.59335	1.45333	330
+huisseau sur cosson	0	Huisseau-sur-Cosson	1019	47.59335	1.45333	330
+huisseau sur mauve	1	Huisseau-sur-Mauves	1019	47.89319	1.70274	324
+huisseau sur mauves	0	Huisseau-sur-Mauves	1019	47.89319	1.70274	324
+huisseaux sur cosson	1	Huisseau-sur-Cosson	1019	47.59335	1.45333	330
+huissen	0	Huissen	2411	51.93833	5.93333	430
+huissignies	0	Huissignies	256	50.56579	3.75561	311
+huista	2	Concepción Huista	1144	15.62378	-91.66521	395
+	2	San Antonio Huista	1144	15.6501	-91.77163	375
+	2	Santa Ana Huista	1144	15.68085	-91.82005	330
+huistan	1	Huixtán	2274	16.71069	-92.45399	324
+huistepec	1	Huixtepec	2270	16.65514	-98.30455	353
+huitan	0	Huitán	1138	15.0492	-91.63944	400
+huitchila	0	Huitchila	2277	18.63913	-98.92495	329
+huite	0	Huité	1142	14.92786	-89.71627	343
+huitel	0	Huitel	2273	20.1648	-99.27357	373
+huitepec	0	Huitepec	2273	21.0546	-98.72331	315
+	1	Huixtepec	2270	16.65514	-98.30455	353
+	1	San Antonio Huitepec	2275	16.92888	-97.1467	321
+	1	Margarita Huitepec	2275	16.93879	-95.66917	301
+huitiupan	0	Huitiupán	2274	17.17166	-92.68526	346
+huitlapaltepec	2	Santiago Huitlapaltepec	2269	19.28202	-100.20921	325
+huitong	1	Lincheng	623	26.86932	109.66336	100
+huitres	2	Baie aux Huîtres	2241	-19.69444	63.40833	340
+huitron	0	Huitrón	2292	25.85727	-103.34784	318
+huitsjou	1	Huizhou	634	23.11147	114.41523	646
+huittinen	0	Huittinen	996	61.18333	22.7	398
+huittineni linn	1	Huittinen	996	61.18333	22.7	398
+huitusi	2	El Huitusi	2291	25.50974	-108.77875	336
+huitzapula norte	2	San Pedro Huitzapula Norte (Huitzapula Norte)	2270	17.42642	-98.80588	312
+huitzapula norte huitzapula norte	2	San Pedro Huitzapula Norte (Huitzapula Norte)	2270	17.42642	-98.80588	312
+huitzatarito	0	Huitzatarito	2286	20.4982	-101.56716	329
+huitzila	0	Huitzila	2273	19.81201	-98.95584	371
+	0	Huitzila	2271	18.71898	-97.17033	308
+	1	San Lucas Huitzilhuacán	2269	19.58696	-98.88296	337
+	1	Huitchila	2277	18.63913	-98.92495	329
+	1	Huitzilac	2272	20.60669	-97.74207	308
+huitzilac	0	Huitzilac	2277	19.02887	-99.26775	366
+	0	Huitzilac	2272	20.60669	-97.74207	308
+	1	San Lucas Huitzilhuacán	2269	19.58696	-98.88296	337
+huitzilan	0	Huitzilan	2272	19.9675	-97.69441	355
+huitzilan de serdan	1	Huitzilan	2272	19.9675	-97.69441	355
+huitzilhuacan	2	San Lucas Huitzilhuacán	2269	19.58696	-98.88296	337
+huitzililla	0	Huitzililla	2277	18.69452	-98.89724	341
+huitziltepec	0	Huitziltepec	2270	17.75587	-99.47902	366
+	1	Santa Clara Huitziltepec	2272	18.7689	-97.88117	343
+	1	Santa Cruz Huitziltepec	2272	18.73318	-97.87599	321
+huitzilzingo	1	San Mateo Huitzilzingo	2269	19.22781	-98.92631	419
+huitzipan	1	Huexotitla	2271	20.76887	-98.08853	303
+huitzitlan	1	Huitzilan	2272	19.9675	-97.69441	355
+huitzitzilingo	0	Huitzitzilingo	2273	21.17291	-98.65645	359
+huitzizilapan	1	San Pedro Huitzizilapan	2269	19.40228	-99.47546	343
+	2	Santa Cruz Huitzizilapan	2269	19.39694	-99.44806	320
+	2	San Agustín Huitzizilapan	2269	19.42017	-99.46318	314
+	2	La Unidad Huitzizilapan	2269	19.42493	-99.39526	306
+huitzmaloc	0	Huitzmaloc	2272	18.45639	-96.94056	314
+huitznahuac	2	Jesús Huitznahuac	2282	19.34251	-98.12807	309
+huitzo	1	San Francisco Telixtlahuaca	2275	17.29627	-96.90478	403
+	1	San Pablo Huitzo	2275	17.27738	-96.88527	374
+huitzoltepec	0	Huitzoltepec	2269	18.76773	-99.80082	301
+huitzuco	1	Ciudad de Huitzuco	2270	18.30589	-99.33388	424
+huitzuco de los figueroa	1	Ciudad de Huitzuco	2270	18.30589	-99.33388	424
+huixaxtla	2	San Agustín Huixaxtla	2272	18.91778	-98.39694	303
+huixcolotla	0	Huixcolotla	2272	18.92073	-97.77166	408
+	0	Huixcolotla	2271	18.66556	-96.4975	311
+huixian	0	Huixian	619	35.45827	113.79651	100
+	1	Huixian Chengguanzhen	613	33.76833	106.08083	460
+huixian chengguanzhen	0	Huixian Chengguanzhen	613	33.76833	106.08083	460
+huixiltepec	1	Huitziltepec	2270	17.75587	-99.47902	366
+huixing	0	Huixing	624	29.68403	106.61486	527
+huixing jiedao	1	Huixing	624	29.68403	106.61486	527
+huixmi	1	El Huixmí	2273	20.07631	-98.82	341
+huixouilucan de degollado	1	Huixquilucan de Degollado	2269	19.36004	-99.35163	398
+huixquilucan	0	Huixquilucan	2269	19.35985	-99.35016	510
+	1	Huixquilucan de Degollado	2269	19.36004	-99.35163	398
+huixquilucan de degollado	0	Huixquilucan de Degollado	2269	19.36004	-99.35163	398
+huixtan	0	Huixtán	2274	16.71069	-92.45399	324
+huixtepec	0	Huixtepec	2270	16.65514	-98.30455	353
+	1	San Pablo Huixtepec	2275	16.82154	-96.78147	394
+huixtla	0	Huixtla	2274	15.13783	-92.46574	451
+huixtoco	2	San Marcos Huixtoco	2269	19.29546	-98.86429	409
+huiyang qu	1	Danshui	634	22.7984	114.46716	510
+huiyangshi	1	Danshui	634	22.7984	114.46716	510
+huizachal	0	Huizachal	2274	16.05133	-93.79963	316
+huizache	1	El Huizache	2286	20.41932	-100.96041	328
+	2	Entronque de Matehuala (El Huizache)	2268	22.925	-100.45889	317
+	2	Santa Rosa (El Huizache)	2298	21.935	-102.02194	303
+huizcolotla	1	Huixcolotla	2272	18.92073	-97.77166	408
+huize	0	Huize	610	26.41571	103.2931	100
+huizen	0	Huizen	2409	52.29917	5.24167	462
+huizhou	0	Huizhou	634	23.11147	114.41523	646
+	1	Yansi	617	29.82365	118.33792	100
+huizhou qu	1	Yansi	617	29.82365	118.33792	100
+huizingen	0	Huizingen	255	50.7465	4.27377	350
+huiznahuac	1	Jesús Huitznahuac	2282	19.34251	-98.12807	309
+huizuco	1	Ciudad de Huitzuco	2270	18.30589	-99.33388	424
+huizum	0	Huizum	2410	53.1917	5.81119	365
+huj	1	Hugo	3638	34.01066	-95.50968	372
+hujdzov	1	Huizhou	634	23.11147	114.41523	646
+huje	1	Huế	3770	16.4619	107.59546	614
+hujirt	0	Hujirt	2122	48.88199	101.23953	100
+	0	Hujirt	2129	46.6	104.58333	100
+hujirtay	1	Khujirt	2133	46.89704	102.76903	100
+hujjaj	2	Banī Ḩujjāj	3814	15.41683	43.3193	100
+hujra	1	Hujra Shah Muqim	2564	30.74168	73.82327	488
+hujra shah muqim	0	Hujra Shah Muqim	2564	30.74168	73.82327	488
+huk	1	Hukuntsi	437	-23.9988	21.77962	372
+huk sang	1	Foshan	634	23.02677	113.13148	696
+hukae	1	Fukuechō	1549	32.69732	128.84561	443
+hukagawa	1	Fukagawa	1551	43.70806	142.03917	442
+hukagawa chhi	1	Fukagawa	1551	43.70806	142.03917	442
+hukau	1	Hukou	635	29.74296	116.22426	100
+hukay	0	Hukay	2557	13.84519	120.70287	335
+hukeri	0	Hukeri	1370	16.23082	74.60244	436
+hukiv	0	Hukiv	3603	48.8457	26.23701	100
+hukkelhaove	1	Hückelhoven	751	51.0555	6.22658	460
+hukkyo ri	0	Hŭkkyo-ri	1663	38.79861	125.79194	441
+hukliva	1	Huklyvyi	3599	48.70925	23.24589	333
+huklive	1	Huklyvyi	3599	48.70925	23.24589	333
+huklivii	1	Huklyvyi	3599	48.70925	23.24589	333
+huklivij	1	Huklyvyi	3599	48.70925	23.24589	333
+huklivy	1	Huklyvyi	3599	48.70925	23.24589	333
+huklyvyi	0	Huklyvyi	3599	48.70925	23.24589	333
+huklyvyj	1	Huklyvyi	3599	48.70925	23.24589	333
+huklyvyy	1	Huklyvyi	3599	48.70925	23.24589	333
+huklywyj	1	Huklyvyi	3599	48.70925	23.24589	333
+hukmabad	1	Ḩokmābād	1427	36.6312	57.6007	358
+hukmakhedi	1	Ahīrkheri	1377	22.68	75.80482	401
+hukou	0	Hukou	635	29.74296	116.22426	100
+hukou xian	1	Hukou	635	29.74296	116.22426	100
+hukow	1	Hukou	635	29.74296	116.22426	100
+hukow hsien	1	Hukou	635	29.74296	116.22426	100
+hukrithi	1	Huckarde	751	51.53213	7.41508	393
+hukue	1	Fukuechō	1549	32.69732	128.84561	443
+hukumat e darweshan	2	Markaz-e Ḩukūmat-e Darwēshān	29	31.13231	64.1934	396
+hukumat e nad ali	0	Ḩukūmat-e Nād ‘Alī	29	31.64286	64.23982	100
+hukumat e shinkai	0	Ḩukūmat-e Shīnkaī	36	31.98303	67.33558	100
+hukumat e shinkay	1	Ḩukūmat-e Shīnkaī	36	31.98303	67.33558	100
+hukumat e sultan e bakwah	2	Markaz-e Ḩukūmat-e Sulţān-e Bakwāh	33	32.24139	62.94936	100
+hukumati azrah	0	Ḩukūmatī Azrah	47	34.17355	69.64573	410
+hukumati dahanah ye ghori	0	Ḩukūmatī Dahanah-ye Ghōrī	46	35.90617	68.48869	352
+hukumpeta	0	Hukumpeta	1371	16.98874	81.8017	423
+hukuntsi	0	Hukuntsi	437	-23.9988	21.77962	372
+hukuoka	1	Fukuoka	1520	33.6	130.41667	621
+hukura	1	Fukura	1510	34.25765	134.71535	427
+hukuroi chhi	1	Fukuroi	1538	34.75	137.91667	495
+hukusima	1	Fukushima	1535	37.75	140.46667	547
+	1	Fukushima	1551	41.48031	140.25267	364
+hukutiyama	1	Fukuchiyama	1523	35.3	135.11667	489
+hukuyama	1	Fukuyama	1540	34.48333	133.36667	567
+	1	Matsumae	1551	41.42732	140.10298	380
+hukuyama chhi	1	Fukuyama	1540	34.48333	133.36667	567
+hukvaldy	0	Hukvaldy	742	49.62381	18.22189	329
+hukwanhsien	1	Longquan	620	36.11736	113.18571	100	Changzhi Shi
+hul	1	Houlton	3643	46.12616	-67.8403	370
+hula	1	Kafr Lāhā	3274	34.89469	36.49582	434
+	1	Hāgere Selam	969	6.48333	38.51667	371
+hulan	0	Hulan	638	45.89326	126.57836	504
+hulan ergi	0	Hulan Ergi	638	47.20417	123.63333	542
+hulan ergi qu	1	Fula’erji	638	47.20923	123.62873	100
+hulben	0	Hülben	748	48.51982	9.4079	346
+hulboaca	0	Hulboaca	1912	47.11911	28.79755	326
+hulbuk	0	Hulbuk	3391	37.80542	69.64516	434
+hulczyn	1	Hlučín	742	49.89795	18.19196	412
+huld	1	Ulaanjirem	2128	45.05	105.56667	100
+hulda	0	H̱ulda	1333	31.83176	34.88231	312
+huldah	1	H̱ulda	1333	31.83176	34.88231	312
+huldenberg	0	Huldenberg	255	50.78939	4.5831	396
+huldenberg loonbeek	1	Loonbeek	255	50.80941	4.60971	305
+huldenberg neerijse	1	Neerijse	255	50.81722	4.62361	326
+huldenberg ottenburg	1	Ottenburg	255	50.75161	4.6164	337
+huldenberg sint agatha rode	1	Sint-Agatha-Rode	255	50.78597	4.63099	322
+hulha negra	0	Hulha Negra	380	-31.40417	-53.86944	378
+hulhumale	0	Hulhumale	2246	4.21169	73.54008	370
+huliai pole	1	Hulyaypole	3593	47.66685	36.25576	413
+huliaipole	1	Hulyaypole	3593	47.66685	36.25576	413
+	1	Hulyaypole	3588	48.11852	34.14854	307
+huliao	0	Huliao	634	24.35764	116.68663	100
+huliao zhen	1	Huliao	634	24.35764	116.68663	100
+huliaoxu	1	Huliao	634	24.35764	116.68663	100
+hulikal	0	Hulikal	1363	11.32078	76.77334	411
+hulin	0	Hulín	733	49.31689	17.46374	381
+	0	Hulin	638	45.76474	132.95999	100
+hulina	1	Hulín	733	49.31689	17.46374	381
+huliyar	0	Huliyār	1370	13.5836	76.5423	416
+huljajpole	1	Hulyaypole	3593	47.66685	36.25576	413
+hulk	2	Degema Hulk	2383	4.76145	6.74957	428
+hull	0	Hull	470	45.42761	-75.71056	450
+	0	Hull	3642	42.30204	-70.90782	401
+	0	Hull	3648	43.18859	-96.13363	335
+	1	Kingston upon Hull	1038	53.7446	-0.33525	550
+hullaqa	1	Juliaca	2504	-15.5	-70.13333	539
+hullein	1	Hulín	733	49.31689	17.46374	381
+hullhorst	0	Hüllhorst	751	52.275	8.669	414
+hullo	0	Hullo	901	58.99004	23.24441	206
+hulluch	0	Hulluch	1016	50.48961	2.81232	348
+hulme	0	Hulme	1038	53.46572	-2.24885	365
+	2	Cheadle Hulme	1038	53.3761	-2.1897	446
+hulna	1	Khulna	253	22.80979	89.56439	618
+hulo	1	Kingston upon Hull	1038	53.7446	-0.33525	550
+hulpana	1	Santa Fe	3657	35.68698	-105.9378	494
+hulpe	2	La Hulpe	256	50.73091	4.48577	387
+hulsberg	0	Hulsberg	2418	50.88917	5.85556	351
+hulsede	0	Hülsede	754	52.24951	9.36147	304
+hulses turnout	1	Calverton	3645	40.90649	-72.74343	381
+hulshout	0	Hulshout	255	51.07451	4.79081	354
+hulst	0	Hulst	2415	51.28	4.05278	315
+hulstay	0	Hulstay	2134	48.43333	114.86667	100
+hulste	0	Hulste	255	50.88217	3.29497	352
+hulton	2	Little Hulton	1038	53.53333	-2.41667	413
+hultschin	1	Hlučín	742	49.89795	18.19196	412
+hultsfred	0	Hultsfred	2937	57.48815	15.84357	374
+hulu	1	Ulu	1294	2.70363	125.39375	100
+	2	Kayan Hulu	1315	3.82572	115.86671	100
+hulu langat	0	Hulu Langat	2302	3.1137	101.8142	474
+hulu teris	1	Kampung Ulu Tris	2302	2.6677	101.6684	345
+hulu yam lama	0	Hulu Yam Lama	2302	3.4537	101.6413	431
+hulubesti	0	Hulubeşti	2747	44.83333	25.23333	354
+	0	Hulubești	2737	44.16748	25.94146	325
+hulud	1	Ulaanjirem	2128	45.05	105.56667	100
+huludao	0	Huludao	631	40.75243	120.83552	598
+hululuk	1	Gölgelikonak	3490	37.76834	42.1284	369
+hulunbuir	0	Hulunbuir	636	49.21141	119.75582	554
+hulw	2	Mashtá al Ḩulw	3271	34.87462	36.25099	100
+hulw al wardiyah	2	Bi’r al Ḩulw al Wardīyah	3272	36.69694	41.03528	100
+hulwah	2	Al Ḩulwah	2874	23.43902	46.7877	370
+hulwan	1	Ḩalwān	930	29.84144	31.30084	536
+hulyay pole	1	Hulyaypole	3593	47.66685	36.25576	413
+hulyaypole	0	Hulyaypole	3593	47.66685	36.25576	413
+	0	Hulyaypole	3588	48.11852	34.14854	307
+hulyot	1	Sde Neẖemya	1331	33.18791	35.62423	306
+hum	1	Houma	3625	29.59577	-90.71953	454
+	1	Hum na Sutli	1242	46.21139	15.69083	299
+	1	Breznički Hum	1255	46.10722	16.27667	262
+hum breznicki	1	Breznički Hum	1255	46.10722	16.27667	262
+hum na sutli	0	Hum na Sutli	1242	46.21139	15.69083	299
+huma	0	Huma	638	51.72711	126.65114	100
+huma xian	1	Huma	638	51.72711	126.65114	100
+huma zhen	1	Huma	638	51.72711	126.65114	100
+humacao	0	Humacao	2600	18.14968	-65.82738	431
+humacum	1	Umag	1241	45.43139	13.52389	383
+humada	0	Humada	959	42.66667	-4.08333	226
+humahuaca	0	Humahuaca	124	-23.20612	-65.34742	406
+humaita	0	Humaitá	368	-7.51651	-63.03105	475
+	0	Humaitá	380	-27.56306	-53.97417	367
+	1	Porto Walter	385	-8.26861	-72.74389	409
+humamarca	1	Umamarca	2510	-14.05302	-73.56603	287
+human	1	Uman	3594	48.7501	30.21944	491
+humanes	0	Humanes	951	40.82598	-3.15257	312
+humanes de madrid	0	Humanes de Madrid	963	40.25038	-3.83062	426
+humano nicolas de pierola	2	Asentamiento Humano Nicolas de Pierola	2507	-11.93573	-76.70611	376
+humansdorp	0	Humansdorp	3848	-34.02903	24.76912	454
+humansville	0	Humansville	3634	37.79448	-93.57798	302
+humatak	1	Umatac Village	1164	13.29843	144.66314	296
+humay	0	Humay	2512	-13.72253	-75.8866	283
+humaydat	2	Al Ḩumaydāt	3820	16.4844	44.42934	100
+humayta	1	Humaitá	368	-7.51651	-63.03105	475
+	1	Porto Walter	385	-8.26861	-72.74389	409
+humbbo xabala	1	Tebela	968	6.70608	37.76966	424
+humbe	0	Humbe	106	-16.6864	14.90317	456
+humbe mutano	1	Humbe	106	-16.6864	14.90317	456
+humbeek	0	Humbeek	255	50.96799	4.3796	365
+humber	0	Humber	1038	52.2	-2.66667	100
+	2	Barton upon Humber	1038	53.68915	-0.44377	404
+	2	Barrow upon Humber	1038	53.6755	-0.38062	345
+humber arm south	0	Humber Arm South	476	49.00912	-58.1348	319
+humber clairville	2	West Humber-Clairville	469	43.71619	-79.59636	422
+humber heights westmount	0	Humber Heights-Westmount	469	43.69223	-79.52242	374
+humber summit	0	Humber Summit	469	43.7579	-79.57501	379
+humber valley	2	Edenbridge-Humber Valley	469	43.67089	-79.52246	389
+humberio i	1	Umberto I	119	-30.86824	-61.34805	373
+humberlea	2	Pelmo Park-Humberlea	469	43.713	-79.528	373
+humbermede	0	Humbermede	469	43.7525	-79.54417	389
+humberston	0	Humberston	1038	53.53036	-0.02465	392
+humberstone	0	Humberstone	1038	52.64738	-1.08647	428
+	1	Humberston	1038	53.53036	-0.02465	392
+humberto de campos	0	Humberto de Campos	362	-2.59833	-43.46111	446
+humberto i	1	Umberto I	119	-30.86824	-61.34805	373
+humberto primo	1	Umberto I	119	-30.86824	-61.34805	373
+humble	0	Humble	3618	29.99883	-95.26216	420
+humbleton	0	Humbleton	1038	53.78333	-0.15	100
+humboldas	1	Humboldt	473	52.20005	-105.1255	368
+humboldt	0	Humboldt	3629	35.81979	-88.9159	392
+	0	Humboldt	473	52.20005	-105.1255	368
+	0	Humboldt	3648	42.7208	-94.21524	366
+	0	Humboldt	3623	37.8106	-95.43693	327
+	1	Big Lake	3649	45.33246	-93.74608	402
+	1	Dewey-Humboldt	3655	34.53	-112.24222	359
+	2	Alexander von Humboldt	2502	-8.82839	-75.05058	100
+humboldt gremberg	1	Humboldtkolonie	751	50.93182	6.99469	388
+humboldt hill	0	Humboldt Hill	3656	40.72596	-124.18978	353
+humboldtkolonie	0	Humboldtkolonie	751	50.93182	6.99469	388
+humbolt	1	Humboldt	3629	35.81979	-88.9159	392
+humbolta	1	Humboldt	473	52.20005	-105.1255	368
+humedad	2	La Humedad	2275	16.58222	-97.66724	316
+humele	0	Humele	2761	44.52612	24.97714	304
+humen	0	Humen	634	22.81899	113.67306	528
+humen zhen	1	Humen	634	22.81899	113.67306	528
+humence	2	Šajdíkove Humence	3177	48.65425	17.26762	304
+humenne	0	Humenné	3174	48.93707	21.91625	448
+humentsi	0	Humentsi	3603	48.76406	26.63049	100
+humewood cedarvale	0	Humewood-Cedarvale	469	43.69137	-79.42768	386
+humildes	1	Alto Longá	367	-5.25111	-42.21028	416
+humilladero	0	Humilladero	947	37.1139	-4.70298	346
+humk suk	1	Houmt Souk	3442	33.87576	10.85745	495
+humlebaek	0	Humlebæk	769	55.9618	12.5341	395
+hummaz	1	Çayyazı	3450	36.80591	31.45898	327
+hummelo	0	Hummelo	2411	52.00417	6.23333	301
+hummelo en keppel	1	Hummelo	2411	52.00417	6.23333	301
+hummels wharf	0	Hummels Wharf	3639	40.83175	-76.8358	313
+hummelsbuettel	0	Hummelsbüttel	757	53.64773	10.04149	394
+hummelsbuttel	0	Hummelsbüttel	757	53.64773	10.04149	394
+hummelstadt	1	Lewin Kłodzki	2582	50.40559	16.29101	308
+hummelstown	0	Hummelstown	3639	40.26537	-76.7083	366
+hummus	2	Abū Ḩummuş	922	31.09311	30.31418	479
+humniska	0	Humniska	2573	49.67507	22.05368	363
+humo	2	El Humo	2271	21.17458	-97.94126	326
+	2	Villar del Humo	951	39.86667	-1.63333	256
+humoreni	0	Humoreni	2734	47.65161	25.99192	302
+humorului	2	Gura Humorului	2734	47.55	25.9	420
+	2	Mănăstirea Humorului	2734	47.6	25.86667	355
+humosa	2	Los Santos de la Humosa	963	40.49968	-3.25332	317
+humpata	0	Humpata	111	-15.01036	13.37661	100
+humphrey	0	Humphrey	477	46.11987	-64.77797	391
+humphreys mills	0	Humphreys Mills	477	46.11237	-64.7589	368
+humphreysville	1	Seymour	3641	41.39676	-73.07594	422
+humphreyville	1	Seymour	3641	41.39676	-73.07594	422
+humpolec	0	Humpolec	739	49.54152	15.35932	406
+humpoleca	1	Humpolec	739	49.54152	15.35932	406
+humpoletz	1	Humpolec	739	49.54152	15.35932	406
+humppila	0	Humppila	983	60.93333	23.36667	332
+humpty doo	0	Humpty Doo	153	-12.575	131.103	335
+humr	2	Nadd al Ḩumr	7	25.20131	55.38388	383
+hums	1	Homs	3274	34.72405	36.72559	589
+humsas	1	Al Khums	1883	32.64861	14.26191	531
+humt ajim	1	Ajim	3442	33.72638	10.75664	439
+humt suk	1	Houmt Souk	3442	33.87576	10.85745	495
+humulani	0	Humulani	3846	-24.70959	31.34667	343
+humulesti	0	Humulești	2755	47.19846	26.35273	324
+humureni	1	Humoreni	2734	47.65161	25.99192	302
+humurgan	1	Sürmene	3508	40.90588	40.12792	430
+humus	1	Homs	3274	34.72405	36.72559	589
+humuya	0	Humuya	1229	14.25	-87.66667	312
+hun	0	Hūn	1879	29.12684	15.94772	439
+	1	Hualien City	3551	23.97694	121.60444	500
+hun chiang	1	Baishan	639	41.93853	126.41965	526
+hun chiang shih	1	Baishan	639	41.93853	126.41965	526
+hun chun chen	1	Hunchun	639	42.86736	130.35689	489
+hun chun hsien	1	Hunchun	639	42.86736	130.35689	489
+hun chung	1	Hunchun	639	42.86736	130.35689	489
+hun phu chhi	1	Yunfu	634	22.92787	112.03809	642
+hun yuan hsien	1	Yong’an	620	39.69571	113.68708	100	Datong Shi
+hunabasi	1	Honchō	1544	35.70129	139.98648	551
+hunabasi chhi	1	Honchō	1544	35.70129	139.98648	551
+hunapha	1	Bad Honnef	751	50.64336	7.2278	440
+hunasamaranahalli	0	Hunasamaranahalli	1370	13.14384	77.61695	413
+hunayn	2	Badr Ḩunayn	2866	23.78292	38.79047	444
+hunchun	0	Hunchun	639	42.86736	130.35689	489
+hunchun shi	1	Hunchun	639	42.86736	130.35689	489
+huncote	0	Huncote	1038	52.57306	-1.23639	325
+huncovce	0	Huncovce	3174	49.11501	20.37672	352
+hunde	1	Houndé	269	11.5	-3.51667	494
+hunderdorf	0	Hunderdorf	747	48.89162	12.67382	353
+hundeshagen	0	Hundeshagen	744	51.43333	10.28333	312
+hundested	0	Hundested	769	55.96397	11.85044	394
+hundheim	2	Offenbach-Hundheim	749	49.61729	7.55117	312
+hunding	0	Hunding	747	48.84227	13.17681	310
+hundleton	0	Hundleton	1037	51.66694	-4.94917	265
+hundli zopf	1	Adliswil / Hündli-Zopf	543	47.31637	8.51888	289
+hundling	0	Hundling	1018	49.1086	6.97989	316
+hundorf	1	Viişoara	2754	46.28333	24.6	322
+hundorp	0	Hundorp	2424	61.55523	9.94069	280
+hundred	2	Chafford Hundred	1038	51.4892	0.2944	383
+hundred eight nine left	2	Chak One Hundred Eight -Nine Left	2564	30.56043	73.09316	383
+hundred eighteen nine left	2	Chak One Hundred Eighteen Nine Left	2564	30.47779	73.056	380
+hundred eighty eight nine a left	2	Chak One Hundred Eighty-eight Nine A Left	2564	30.62234	72.96035	371
+hundred eighty five a nine left	2	Chak One Hundred Eighty-five A Nine Left	2564	30.56427	72.92878	389
+hundred eighty seven nine left	2	Chak One Hundred Eighty-seven Nine Left	2564	30.60569	72.95684	386
+hundred eighty six nine left	2	Chak One Hundred Eighty-six Nine Left	2564	30.58736	72.95292	390
+hundred fifty three nine left	2	Chak One Hundred Fifty-three -Nine Left	2564	30.44539	72.99238	373
+hundred forty nine left	2	Chak One Hundred Forty Nine Left	2564	30.4977	72.98525	375
+hundred forty one nine left	2	Chak One Hundred Forty-one Nine Left	2564	30.51562	72.96403	371
+hundred forty three nine left	2	Chak One Hundred Forty-three Nine Left	2564	30.52978	72.93996	372
+hundred forty two nine left	2	Chak One Hundred Forty-two Nine Left	2564	30.55177	72.94758	381
+hundred four nine left	2	Chak One Hundred Four -Nine Left	2564	30.59539	73.03006	374
+hundred four seven right	2	Chak One Hundred Four Seven Right	2564	30.61919	72.82404	368
+hundred nine left	2	Chak One Hundred -Nine Left	2564	30.59378	73.09016	378
+hundred ninety nine a left	2	Chak One Hundred Ninety Nine A Left	2564	30.62561	72.9248	392
+hundred one	2	Chak Hundred One	2564	30.64411	72.92556	374
+hundred seventeen nine left	2	Chak One Hundred Seventeen Nine Left	2564	30.49799	73.0799	372
+hundred seventy five	2	Chak Five Hundred Seventy-five	2564	31.54514	73.82891	449
+hundred six nine left	2	Chak One Hundred Six -Nine Left	2564	30.56919	73.05113	370
+hundred ten nine left	2	Chak One Hundred Ten -Nine Left	2564	30.56437	73.13949	376
+hundred thirty eight nine left	2	Chak One Hundred Thirty-eight Nine Left	2564	30.55988	72.96739	412
+hundred thirty nine nine left	2	Chak One Hundred Thirty-nine Nine Left	2564	30.52962	72.98869	380
+hundred thirty two nine left	2	Chak One Hundred Thirty-two -Nine Left	2564	30.62251	73.0127	371
+hundred three seven right	2	Chak One Hundred Three Seven Right	2564	30.61657	72.84482	382
+hundred twelve nine left	2	Chak One Hundred Twelve -Nine Left	2564	30.53561	73.13924	398
+hundred twenty fifteen left	2	Chak One Hundred Twenty -Fifteen Left	2564	30.36981	72.40351	380
+hundred twenty nine left	2	Chak One Hundred Twenty Nine Left	2564	30.42919	73.04522	438
+hundred twenty nine nine left	2	Chak One Hundred Twenty-nine -Nine Left	2564	30.56816	73.01283	386
+hundred twenty one nine left	2	Chak One Hundred Twenty-one Nine Left	2564	30.42899	73.00773	373
+hundsangen	0	Hundsangen	749	50.45	7.98333	332
+hundsheim	0	Hundsheim	143	48.11749	16.93581	283
+hunduan	1	Hungduan	2560	16.83566	121.00524	395
+hundzukani	0	Hundzukani	3845	-24.91919	31.41489	347
+hunedoara	0	Hunedoara	2751	45.75	22.9	484
+hunenberg	0	Hünenberg	545	47.17536	8.42497	396
+hunenberg zg	1	Hünenberg	545	47.17536	8.42497	396
+hunfeld	0	Hünfeld	746	50.67966	9.76727	421
+hung	2	Kiến Hưng	3739	20.95833	105.78972	485
+	2	Choi Hung	1205	22.33548	114.20638	417
+	2	Za Hung	3766	15.89226	107.67665	302
+	2	Đoan Hùng	3743	21.62254	105.18462	100
+	2	Đông Hưng	3768	20.55651	106.35532	100
+	2	Tân Hưng	3750	10.83476	105.66135	100
+	2	Vĩnh Hưng	3750	10.89067	105.78495	100
+hung an	1	Hong’an Chengguanzhen	625	31.36208	114.63689	100
+hung chao	1	Dahuaishu	620	36.26556	111.67528	100
+hung chao hsien	1	Dahuaishu	620	36.26556	111.67528	100
+hung chi chen	1	Bashan	635	27.76823	116.05017	502
+hung chiang	1	Hongjiang	623	27.11	109.99556	568
+hung chiang chen	1	Hongjiang	623	27.11	109.99556	568
+hung chiang shih	1	Hongjiang	623	27.11	109.99556	568
+hung chiao	1	Hongqiao	623	26.76837	112.10814	477
+hung chiao chen	1	Hongqiao	623	26.76837	112.10814	477
+hung chiao shih	1	Hongqiao	623	26.76837	112.10814	477
+hung chou	1	Hongzhou	616	26.12583	109.40889	433
+hung ciu	1	Xinzhou	620	38.40917	112.73333	574
+hung estate	2	Choi Hung Estate	1205	22.33636	114.20581	425
+hung ha	0	Hưng Hà	3768	20.5904	106.22445	100
+hung ho	1	Yisa	610	23.33231	102.44711	100
+hung hoa	0	Hưng Hóa	3743	21.25487	105.2953	100
+hung hom	0	Hung Hom	1207	22.30715	114.18532	414
+hung hom estate	0	Hung Hom Estate	1207	22.308	114.18929	383
+hung hu	1	Xindi	625	29.81667	113.46667	524
+hung kan	1	Hung Hom	1207	22.30715	114.18532	414
+hung kou	1	Hongkou	628	31.25	121.48917	584
+hung kou chu	1	Hongkou	628	31.25	121.48917	584
+hung lu	1	Honglu	624	29.35198	105.7268	434
+hung mao	1	Zhubei	3551	24.83833	121.00778	533
+hung my	0	Hưng Mỹ	3749	8.9	104.98333	459
+hung nguyen	0	Hưng Nguyên	3737	18.67165	105.62882	100
+hung pu	1	Yunfu	634	22.92787	112.03809	642
+hung quoc	2	Thị Trấn Hùng Quốc	3765	22.82898	106.32335	100
+hung shui	1	Yitiaoshan	613	37.1533	104.062	100
+	1	Hongshui	613	38.42457	100.7926	100
+hung shui kiu	0	Hung Shui Kiu	1200	22.43163	113.98815	407
+hung ssu pao	1	Hongsipu	632	37.39917	106.06028	100
+hung ssu pu	1	Hongsipu	632	37.39917	106.06028	100
+hung tang	1	Hongtang	626	26.07056	119.23083	303
+hung tung	1	Dahuaishu	620	36.26556	111.67528	100
+hung tung hsien	1	Dahuaishu	620	36.26556	111.67528	100
+hung wan ssu	1	Hongwansi	613	38.83514	99.59865	100
+hung yang	1	Hongyang	626	26.52861	119.4625	327
+hung yen	0	Hưng Yên	3768	20.64637	106.05112	507
+hung yuan	1	Qiongxi	614	32.79272	102.54293	100
+hungary station	1	Laurel	3619	37.64292	-77.50887	422
+hungbong ni	1	Hŭngnam	1664	39.84198	127.63206	554
+hungdogi dong	1	Hŭngnam	1664	39.84198	127.63206	554
+hungdogil tong	1	Hŭngnam	1664	39.84198	127.63206	554
+hungdok 2 dong	1	Hŭngnam	1664	39.84198	127.63206	554
+hungdok tong	1	Hŭngnam	1664	39.84198	127.63206	554
+hungdoki dong	1	Hŭngnam	1664	39.84198	127.63206	554
+hungdong ni	1	Hŭngnam	1664	39.84198	127.63206	554
+hungduan	0	Hungduan	2560	16.83566	121.00524	395
+hungen	0	Hungen	746	50.47368	8.89326	366
+hungerburg	1	Narva-Jõesuu	904	59.45889	28.04083	343
+hungerford	0	Hungerford	1038	51.41513	-1.51556	371
+hungerfords	1	Rockville	3626	39.084	-77.15276	483
+hungerfords tavern	1	Rockville	3626	39.084	-77.15276	483
+hunghae	1	Heunghae	1670	36.10945	129.34517	456
+hunghom	1	Hung Hom	1207	22.30715	114.18532	414
+hungiy	0	Hungiy	2119	48.51672	94.29428	100
+hungju dong	0	Hŭngju-dong	1668	40.99629	126.54756	100
+hungju ri	1	Hŭngju-dong	1668	40.99629	126.54756	100
+hungkiang	1	Hongjiang	623	27.11	109.99556	568
+hungkiao	1	Hongqiao	623	26.76837	112.10814	477
+hungnam	0	Hŭngnam	1664	39.84198	127.63206	554
+hungnam dong	1	Hŭngnam	1664	39.84198	127.63206	554
+hungnam ni	1	Hŭngnam	1664	39.84198	127.63206	554
+hungphun	1	Ukhrul	1373	25.11957	94.36417	443
+hungry hill	1	Robbinsville	3637	40.21455	-74.61932	348
+hungry hollow	1	Rome	3643	44.58506	-69.86922	301
+hungtschung	1	Hunchun	639	42.86736	130.35689	489
+hunguitio	1	Huanguitío	2294	19.39705	-100.48713	304
+hungund	0	Hungund	1370	16.06213	76.0586	432
+hungyam	1	Hŭngnam	1664	39.84198	127.63206	554
+hunia	0	Hunia	2753	44.05532	23.09893	328
+huningen	1	Huningue	1018	47.60477	7.57782	381
+huningue	0	Huningue	1018	47.60477	7.57782	381
+hunjiang	1	Baishan	639	41.93853	126.41965	526
+hunkuyi	0	Hunkuyi	2356	11.2668	7.64916	393
+hunmanby	0	Hunmanby	1038	54.17957	-0.32007	350
+hunndaidh	1	Huntly	1039	57.44741	-2.78608	366
+hunnebostrand	0	Hunnebostrand	2935	58.44127	11.3032	331
+hunnerberg	0	Hunnerberg	2411	51.84209	5.87876	358

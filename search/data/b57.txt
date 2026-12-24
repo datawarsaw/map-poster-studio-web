@@ -1,0 +1,1270 @@
+#9b12d0181f73
+campo	2	Vila Franca do Campo	2689	37.71603	-25.43225	370
+	2	San Francesco al Campo	1467	45.22732	7.65479	364
+	2	Estanislao del Campo	120	-25.05358	-60.09066	361
+	2	Paterna del Campo	947	37.41948	-6.40248	356
+	2	San Martino in Campo	1475	43.03608	12.40265	343
+	2	Monreal del Campo	956	40.788	-1.35541	338
+	2	San Lorenzo in Campo	1472	43.60149	12.94398	337
+	2	Escacena del Campo	947	37.40837	-6.3887	334
+	2	Cuevas del Campo	947	37.60755	-2.92938	331
+	2	Villas del Campo	2269	19.18028	-99.61222	323
+	2	Río Campo	1116	2.33812	9.82212	305
+	2	Villanueva del Campo	959	41.98492	-5.4066	303
+	2	Uleila del Campo	947	37.1846	-2.20491	298
+	2	Palomares del Campo	951	39.94664	-2.59776	297
+	2	Santa María del Campo	959	42.13304	-3.97283	284
+	2	Castilleja del Campo	947	37.38627	-6.33443	281
+	2	Villa del Campo	948	40.14223	-6.42679	280
+	2	Torrijo del Campo	956	40.82575	-1.33766	274
+	2	Bobadilla del Campo	959	41.20432	-5.02294	259
+	2	Villafranca del Campo	956	40.69545	-1.34722	257
+	2	Torrubia del Campo	951	39.89749	-2.96133	254
+	2	Santiago del Campo	948	39.6284	-6.36362	252
+	2	Torremocha del Campo	951	40.97819	-2.61881	242
+	2	Revilla del Campo	959	42.21081	-3.54289	220
+	2	Herguijuela del Campo	959	40.63102	-5.86398	210
+	2	Pozuel del Campo	956	40.77125	-1.50575	208
+	2	Villahermosa del Campo	956	41.10942	-1.24692	207
+	2	Villarroya del Campo	956	41.14309	-1.32416	196
+	2	Redecilla del Campo	959	42.46675	-3.11531	195
+	2	Cabrejas del Campo	959	41.68096	-2.26964	194
+	2	Cubillo del Campo	959	42.16854	-3.61025	192
+	2	Hinojosa del Campo	959	41.73844	-2.09946	170
+	2	Villar del Campo	959	41.78881	-2.14955	166
+	2	Pinilla del Campo	959	41.71691	-2.0835	149
+campo 35	2	Cerrillos (Campo 35)	2291	25.87806	-108.90139	343
+campo 47	2	Progreso (Campo 47)	2287	27.34028	-110.09361	307
+campo 60	1	Francisco Javier Mina	2287	27.46136	-110.1085	380
+campo 77	1	Primero de Mayo	2287	27.38861	-110.12219	335
+campo acosta	0	Campo Acosta	2288	19.7705	-105.24844	342
+campo alegre	0	Campo Alegre	366	-9.78194	-36.35083	451
+	0	Campo Alegre	374	-26.1925	-49.26556	410
+	0	Campo Alegre	653	3.18917	-75.70361	303
+	1	Campo Alegre de Lourdes	369	-9.51729	-43.01026	449
+	1	Campo Alegre do Fidalgo	367	-8.37682	-41.83698	367
+campo alegre de goias	0	Campo Alegre de Goiás	381	-17.63306	-47.77833	387
+campo alegre de lourdes	0	Campo Alegre de Lourdes	369	-9.51729	-43.01026	449
+campo alegre do fidalgo	0	Campo Alegre do Fidalgo	367	-8.37682	-41.83698	367
+campo alegre do mosquito	1	Campo Alegre	366	-9.78194	-36.35083	451
+campo aleman	1	Anaheim	3656	33.83529	-117.9145	555
+campo azul	0	Campo Azul	378	-16.50361	-44.81056	357
+campo balbuena	0	Campo Balbuena	2291	24.74646	-107.54934	317
+campo bello	1	Campo Belo	378	-20.89722	-45.27722	473
+	1	Itatiaia	377	-22.49611	-44.56333	451
+	1	Campo Belo do Sul	374	-27.89917	-50.76083	386
+campo belo	0	Campo Belo	378	-20.89722	-45.27722	473
+	0	Campo Belo	373	-23.62808	-46.66791	455
+	1	Itatiaia	377	-22.49611	-44.56333	451
+	1	Campo Belo do Sul	374	-27.89917	-50.76083	386
+	1	Campo Azul	378	-16.50361	-44.81056	357
+campo belo do sul	0	Campo Belo do Sul	374	-27.89917	-50.76083	386
+campo bisenzio	1	Campi Bisenzio	1470	43.8245	11.13027	452
+campo bom	0	Campo Bom	380	-29.67889	-51.05333	480
+campo bonito	0	Campo Bonito	376	-25.03111	-52.9925	361
+campo calabro	0	Campo Calabro	1456	38.21607	15.65919	360
+campo carretera	1	Campo Carretero	2287	30.77099	-110.85462	310
+campo carretero	0	Campo Carretero	2287	30.77099	-110.85462	310
+campo chico	0	Campo Chico	2271	18.83685	-97.02867	325
+campo cinco	2	Cuauhtémoc (Campo Cinco)	2287	27.43333	-110.01667	342
+	2	Plan de Ayala (Campo Cinco)	2291	25.7691	-109.04121	312
+campo de aguila	0	Campo de Águila	2271	18.0675	-94.98611	302
+campo de besteiros	0	Campo de Besteiros	2681	40.55655	-8.13432	317
+campo de caso	0	Campo de Caso	965	43.1831	-5.34476	332
+campo de criptana	0	Campo de Criptana	951	39.40463	-3.12492	418
+campo de esperanza	1	West Memphis	3630	35.14648	-90.18454	440
+campo de la cruz	0	Campo de la Cruz	661	10.37808	-74.88356	436
+campo de los franceses	1	French Camp	3656	37.88409	-121.27106	353
+campo de marte	1	Campo Marzio	1469	41.91112	12.47442	344
+campo de ourique	0	Campo De Ourique	2672	38.72134	-9.16738	405
+campo de san pedro	0	Campo de San Pedro	959	41.42992	-3.54599	256
+campo de villavidel	0	Campo de Villavidel	959	42.43906	-5.52808	245
+campo dei fiori	0	Campo dei Fiori	1466	45.5506	9.19939	100
+campo del rio pica	1	Río Pico	136	-44.17905	-71.36847	314
+campo di carne	0	Campo di Carne	1469	41.55265	12.64114	358
+campo di fiori	1	Brinzio	1466	45.88914	8.78683	294
+campo di giove	0	Campo di Giove	1471	42.01013	14.03941	292
+campo di marte	0	Campo di Marte	1470	43.77693	11.27707	465
+campo di trens	0	Campo di Trens	1468	46.87412	11.48605	293
+campo do brito	0	Campo do Brito	371	-10.73333	-37.49333	426
+campo do meio	0	Campo do Meio	378	-21.10667	-45.83028	406
+campo do tenente	0	Campo do Tenente	376	-25.97806	-49.68278	385
+campo elias	0	Campo Elías	3720	9.39458	-70.05872	100
+campo ere	0	Campo Erê	374	-26.39417	-53.07806	398
+campo faxinal	1	Campo Erê	374	-26.39417	-53.07806	398
+campo felice	1	Campofelice di Fitalia	1458	37.82686	13.48572	274
+campo florido	0	Campo Florido	378	-19.76056	-48.57222	393
+	0	Campo Florido	688	22.81222	-81.00167	392
+campo formosa	1	Orizona	381	-17.03139	-48.29583	420
+campo formoso	0	Campo Formoso	369	-10.5075	-40.32139	485
+	1	Orizona	381	-17.03139	-48.29583	420
+	1	Campo Florido	378	-19.76056	-48.57222	393
+campo gallo	0	Campo Gallo	130	-26.58395	-62.84705	374
+campo grande	0	Campo Grande	375	-20.44278	-54.64639	596
+	0	Campo Grande	373	-23.67463	-46.68751	476
+	0	Campo Grande	2672	38.75471	-9.16651	419
+	0	Campo Grande	364	-5.86389	-37.31	399
+	0	Campo Grande	116	-27.2077	-54.97977	397
+	0	Campo Grande	366	-10.23333	-36.5	392
+	0	Campo Grande	2271	18.82271	-97.01238	346
+	1	Guaraciaba do Norte	365	-4.16694	-40.7475	462
+	1	Mirante	369	-14.24194	-40.77833	401
+	1	Campo Grande do Piauí	367	-7.13366	-41.0376	378
+campo grande do piaui	0	Campo Grande do Piauí	367	-7.13366	-41.0376	378
+campo ibarra	1	Ibarra	960	43.13127	-2.06487	100
+campo jemini	0	Campo Jemini	1469	41.62716	12.51258	307
+campo la arrocera	0	Campo la Arrocera	2291	25.845	-108.91833	324
+campo largo	0	Campo Largo	376	-25.45955	-49.53014	516
+	0	Campo Largo	121	-26.80031	-60.83903	403
+	1	Araçoiaba da Serra	373	-23.50528	-47.61417	453
+	1	Campo Largo do Piauí	367	-3.81079	-42.62896	387
+campo largo do piaui	0	Campo Largo do Piauí	367	-3.81079	-42.62896	387
+campo ligure	0	Campo Ligure	1465	44.53658	8.69896	345
+campo limpido favale	0	Campo Limpido-Favale	1469	41.96732	12.77016	355
+campo limpo	0	Campo Limpo	373	-23.63634	-46.76565	507
+	1	Campo Limpo Paulista	373	-23.20554	-46.7838	489
+	1	Campo Limpo de Goiás	381	-16.29345	-49.09083	391
+	1	Amorinópolis	381	-16.61917	-51.09361	348
+campo limpo de goias	0	Campo Limpo de Goiás	381	-16.29345	-49.09083	391
+campo limpo paulista	0	Campo Limpo Paulista	373	-23.20554	-46.7838	489
+campo lindo	1	Campo Limpo de Goiás	381	-16.29345	-49.09083	391
+campo magro	0	Campo Magro	376	-25.36861	-49.45139	447
+campo maior	0	Campo Maior	367	-4.82778	-42.16861	467
+	0	Campo Maior	2679	39.01774	-7.06497	392
+campo marzio	0	Campo Marzio	1469	41.91112	12.47442	344
+campo michoacano	1	Colonia Michoacana	2291	24.72474	-107.6329	309
+campo mistico	1	Bueno Brandão	378	-22.44083	-46.35083	404
+campo mourao	0	Campo Mourão	376	-24.04309	-52.37929	502
+campo mystico	1	Bueno Brandão	378	-22.44083	-46.35083	404
+campo nellelba	0	Campo nell'Elba	1470	42.74802	10.23332	362
+campo novo	0	Campo Novo	380	-27.67528	-53.80333	370
+	1	Quedas do Iguaçu	376	-25.45303	-52.90464	449
+campo novo de rondonia	0	Campo Novo de Rondônia	384	-10.59694	-63.61222	395	10.60° S 63.61° W
+	0	Campo Novo de Rondônia	384	-10.57091	-63.62018	100	10.57° S 63.62° W
+campo novo do parecis	0	Campo Novo do Parecis	382	-13.67528	-57.89194	456	13.68° S 57.89° W
+	0	Campo Novo do Parecis	382	-13.6511	-57.89897	100	13.65° S 57.90° W
+campo nuevo	2	Tierra Larga (Campo Nuevo)	2277	18.86444	-98.94806	303
+campo pequeno	0	Campo Pequeno	2672	38.74299	-9.14421	395
+campo pequeno lisboa	1	Campo Pequeno	2672	38.74299	-9.14421	395
+campo pequeno lisbon portugal	1	Campo Pequeno	2672	38.74299	-9.14421	395
+campo pesquero el colorado	1	El Colorado	2291	25.75866	-109.31508	346
+campo plata	1	Gustavo Díaz Ordaz	2291	25.26723	-108.09559	308
+campo quijano	0	Campo Quijano	134	-24.90872	-65.6402	413
+campo ramon	0	Campo Ramón	116	-27.4549	-55.02122	400
+campo real	0	Campo Real	963	40.33333	-3.38333	383
+	0	Campo Real	2288	20.78722	-103.44306	331
+campo redondo	0	Campo Redondo	364	-6.24139	-36.1825	401
+campo rico	0	Campo Rico	2609	18.33717	-65.89794	351
+campo romero	2	Lo de Jesús (Campo Romero)	2291	24.68	-107.54556	305
+campo rus	2	Santa María del Campo Rus	951	39.55942	-2.42306	289
+campo san martino	0	Campo San Martino	1462	45.54868	11.82809	357
+campo san piero	1	Camposampiero	1462	45.56368	11.93534	394
+campo sesenta	1	Francisco Javier Mina	2287	27.46136	-110.1085	380
+campo setenta y siete	1	Primero de Mayo	2287	27.38861	-110.12219	335
+campo siete	1	Ejido Benito Juárez	2291	25.77424	-109.03252	318
+campo tizzoro	0	Campo Tizzoro	1470	44.03994	10.85237	343
+campo tures	0	Campo Tures	1468	46.90844	11.96036	331
+campo veinte nueve	1	Mora Villalobos	2287	27.51153	-110.05588	305
+campo veintinueve	1	Mora Villalobos	2287	27.51153	-110.05588	305
+campo verde	0	Campo Verde	382	-15.54667	-55.16889	466
+	0	Campo Verde	375	-20.41667	-54.06667	436
+	0	Campo Verde	2502	-8.47562	-74.8063	395
+campo viera	0	Campo Viera	116	-27.33271	-55.05651	397
+campo wilson	1	Estación Bamoa	2291	25.7075	-108.31311	383
+campoalegre	0	Campoalegre	649	2.68489	-75.32311	435
+campobass	1	Campobasso	1473	41.55947	14.66737	469
+campobasso	0	Campobasso	1473	41.55947	14.66737	469
+campobello di licata	0	Campobello di Licata	1458	37.25759	13.91811	400
+campobello di mazara	0	Campobello di Mazara	1458	37.63464	12.74946	400
+campobello di mazzara	1	Campobello di Mazara	1458	37.63464	12.74946	400
+campocavallo	0	Campocavallo	1472	43.4612	13.49679	318
+campochiaro	0	Campochiaro	1473	41.44827	14.50828	280
+campochiesa	0	Campochiesa	1465	44.07069	8.19712	310
+campodarsego	0	Campodarsego	1462	45.49815	11.92194	408
+campodenno	0	Campodenno	1468	46.25791	11.03317	264
+campodimele	0	Campodimele	1469	41.38822	13.53081	254
+campodipietra	0	Campodipietra	1473	41.5574	14.74445	303
+campodolcino	0	Campodolcino	1466	46.4029	9.35185	282
+campodoro	0	Campodoro	1462	45.48947	11.75268	309
+campofelice	1	Campofelice di Roccella	1458	37.9927	13.87648	377
+campofelice di fitalia	0	Campofelice di Fitalia	1458	37.82686	13.48572	274
+campofelice di roccella	0	Campofelice di Roccella	1458	37.9927	13.87648	377
+campofelice roccella	1	Campofelice di Roccella	1458	37.9927	13.87648	377
+campofilone	0	Campofilone	1472	43.081	13.82153	291
+campofiorenzo california	0	Campofiorenzo-California	1466	45.66768	9.31708	312
+campofiorito	0	Campofiorito	1458	37.75374	13.26875	309
+campoformido	0	Campoformido	1464	46.01952	13.1575	338
+campoformio	1	Campoformido	1464	46.01952	13.1575	338
+campofranco	0	Campofranco	1458	37.51208	13.71213	344
+campofrio	0	Campofrío	947	37.76652	-6.57363	100
+campogalliano	0	Campogalliano	1463	44.68874	10.84705	380
+campohermoso	0	Campohermoso	642	5.03132	-73.10327	285
+campokpok	1	Kampokpok	2546	11.2962	124.405	376
+campolara	0	Campolara	959	42.11953	-3.4274	203
+campolattaro	0	Campolattaro	1461	41.28693	14.73043	272
+campoleone	0	Campoleone	1469	41.6457	12.64826	311
+campoli appennino	0	Campoli Appennino	1469	41.73539	13.68326	299
+campoli del monte taburno	0	Campoli del Monte Taburno	1461	41.13074	14.64649	294
+campoli panetta	2	Case Campoli-Panetta	1469	41.67296	13.4717	321
+campolide	0	Campolide	2672	38.72946	-9.16486	417
+campolieto	0	Campolieto	1473	41.63336	14.76694	281
+campolongo al torre	0	Campolongo al Torre	1464	45.86389	13.39667	286
+campolongo al torre cavenzano	0	Campolongo al Torre-Cavenzano	1464	45.86306	13.38944	289
+campolongo maggiore	0	Campolongo Maggiore	1462	45.32352	12.04391	100
+campolongo maggiore liettoli	0	Campolongo Maggiore Liettoli	1462	45.33944	12.02417	355
+campolongo sul brenta	0	Campolongo sul Brenta	1462	45.8271	11.7008	281
+campolongo tapogliano	1	Campolongo al Torre	1464	45.86389	13.39667	286
+campolovasto	1	La Punt Chamues-ch	544	46.57887	9.92015	100
+campomaggiore	0	Campomaggiore	1459	40.5659	16.0725	293
+campomaggiore san luca	2	Grunuovo-Campomaggiore San Luca	1469	41.27228	13.80684	359
+campomarino	0	Campomarino	1473	41.95692	15.03546	366
+campomolino	0	Campomolino	1467	44.40883	7.21192	153
+campomon	1	Campomorone	1465	44.50954	8.88502	367
+campomorone	0	Campomorone	1465	44.50954	8.88502	367
+camponaraya	0	Camponaraya	959	42.57799	-6.66709	355
+camponogara	0	Camponogara	1462	45.37954	12.08638	403
+campoo	2	Aguilar de Campoo	959	42.79452	-4.25892	386
+campor	0	Campor	1291	-6.9729	112.8851	100
+campora	0	Campora	1461	40.30541	15.29236	260
+campora san giovanni	0	Campora San Giovanni	1456	39.06798	16.09566	348
+campora san giuann	1	Campora San Giovanni	1456	39.06798	16.09566	348
+campora sancte iohannes	1	Campora San Giovanni	1456	39.06798	16.09566	348
+camporeale	0	Camporeale	1458	37.88612	13.10107	353
+camporgiano	0	Camporgiano	1470	44.15927	10.333	274
+camporosso	0	Camporosso	1465	43.8131	7.62829	363
+camporotondo di fiastrone	0	Camporotondo di Fiastrone	1472	43.13203	13.26632	243
+camporotondo etneo	0	Camporotondo Etneo	1458	37.56565	15.00319	345
+camporreal	1	Campo Real	963	40.33333	-3.38333	383
+camporredondo	0	Camporredondo	959	41.47333	-4.50503	232
+camporrells	0	Camporrells	956	41.95856	0.52136	237
+camporrobles	0	Camporrobles	949	39.65	-1.4	314
+camporrobres	1	Camporrobles	949	39.65	-1.4	314
+camportaccio	2	Prata Camportaccio	1466	46.30719	9.39524	344
+campos	0	Campos	953	39.43099	3.01935	399
+	1	Tobias Barreto	371	-11.18389	-37.99833	471
+	1	General Campos	117	-31.52341	-58.4058	348
+	2	São José dos Campos	373	-23.17944	-45.88694	586
+	2	São Miguel dos Campos	366	-9.78111	-36.09361	479
+	2	São Gonçalo dos Campos	369	-12.43394	-38.95057	460
+	2	Humberto de Campos	362	-2.59833	-43.46111	446
+	2	Mojuí dos Campos	363	-2.68333	-54.64278	437
+	2	Siqueira Campos	376	-23.68889	-49.83389	433
+	2	Mário Campos	378	-20.05639	-44.18833	420
+	2	Martinho Campos	378	-19.33167	-45.23694	415
+	2	Bernardino de Campos	373	-23.01306	-49.47417	407
+	2	Capitão de Campos	367	-4.45667	-41.9425	405
+	2	Lima Campos	362	-4.51667	-44.46667	405
+	2	Dores de Campos	378	-21.10889	-44.02306	400
+	2	Américo de Campos	373	-20.29917	-49.73167	378
+	2	Monte Alegre dos Campos	380	-28.68306	-50.78278	350
+	2	Villalón de Campos	959	42.09994	-5.0344	331
+	2	Becerril de Campos	959	42.10841	-4.64152	301
+	2	General Manuel J. Campos	127	-37.46145	-63.58576	301
+	2	Monzón de Campos	959	42.11604	-4.49283	284
+	2	Villarrín de Campos	959	41.79522	-5.63898	276
+	2	Villamayor de Campos	959	41.8987	-5.35963	269
+	2	San Cebrián de Campos	959	42.20063	-4.53127	266
+	2	Villagarcía de Campos	959	41.78032	-5.19242	263
+	2	Castroverde de Campos	959	41.97049	-5.31434	262
+	2	Bolaños de Campos	959	42.0068	-5.28428	262
+	2	Cerecinos de Campos	959	41.90017	-5.48605	260
+	2	Aguilar de Campos	959	41.98375	-5.18117	253
+	2	Piña de Campos	959	42.21326	-4.43657	246
+	2	Grajal de Campos	959	42.32073	-5.01938	245
+	2	Ceinos de Campos	959	42.03284	-5.15007	245
+	2	Cuenca de Campos	959	42.05927	-5.05539	242
+	2	Autillo de Campos	959	42.08725	-4.83376	231
+	2	Herrín de Campos	959	42.12476	-4.95239	229
+	2	Revenga de Campos	959	42.28401	-4.48218	228
+	2	Ribas de Campos	959	42.15249	-4.51649	227
+	2	Población de Campos	959	42.26994	-4.44744	226
+	2	Morales de Campos	959	41.86068	-5.17252	226
+	2	Santervás de Campos	959	42.2182	-5.10027	219
+	2	Meneses de Campos	959	41.94142	-4.91927	218
+	2	Villamartín de Campos	959	42.01598	-4.66414	214
+	2	Valverde de Campos	959	41.8351	-5.03674	211
+	2	Pedraza de Campos	959	41.98419	-4.73524	210
+	2	Villafrades de Campos	959	42.07853	-4.97125	205
+	2	Villacid de Campos	959	42.0825	-5.12498	205
+	2	Tamariz de Campos	959	41.97706	-5.02335	202
+	2	San Mamés de Campos	959	42.35512	-4.56565	200
+	2	Villamuriel de Campos	959	41.9469	-5.20717	197
+	2	Guaza de Campos	959	42.13365	-4.90949	190
+	2	Escobar de Campos	959	42.31337	-4.96573	190
+	2	Marcilla de Campos	959	42.3177	-4.3967	186
+	2	Bárcena de Campos	959	42.48428	-4.49875	184
+	2	Villalán de Campos	959	42.01484	-5.23642	179
+	2	Villabaruz de Campos	959	42.01099	-4.99624	178
+	2	Gatón de Campos	959	42.04984	-4.98078	172
+	2	Requena de Campos	959	42.30796	-4.34304	169
+	2	Belmonte de Campos	959	41.94255	-4.98659	163
+	2	Baquerín de Campos	959	42.016	-4.78185	152
+	2	Boada de Campos	959	41.98957	-4.8773	151
+	2	Villarmentero de Campos	959	42.29777	-4.49992	141
+campos altos	0	Campos Altos	378	-19.69611	-46.17139	411
+campos bellos	1	Campos Belos	381	-13.03667	-46.77167	426
+	1	Belo Campo	369	-15.03833	-41.25972	423
+campos belos	0	Campos Belos	381	-13.03667	-46.77167	426
+campos borges	0	Campos Borges	380	-28.88611	-52.99861	356
+campos de julio	0	Campos de Júlio	382	-13.89944	-59.1475	398	13.90° S 59.15° W
+	0	Campos de Júlio	382	-13.72454	-59.26034	100	13.72° S 59.26° W
+campos del rio	0	Campos del Río	950	38.03966	-1.35306	332
+campos do jordao	0	Campos do Jordão	373	-22.73944	-45.59139	472
+campos do meio	1	Campo do Meio	378	-21.10667	-45.83028	406
+campos dos goitacazes	1	Campos dos Goytacazes	377	-21.75227	-41.33044	568
+campos dos goytacazes	0	Campos dos Goytacazes	377	-21.75227	-41.33044	568
+campos geraes	1	Campos Gerais	378	-21.235	-45.75861	442
+campos gerais	0	Campos Gerais	378	-21.235	-45.75861	442
+campos lindos	0	Campos Lindos	361	-7.99389	-46.86806	395
+campos novos	0	Campos Novos	374	-27.40167	-51.225	457
+	1	Tamoios	377	-22.71667	-42.03111	485
+	1	Quedas do Iguaçu	376	-25.45303	-52.90464	449
+	1	Campo Novo	380	-27.67528	-53.80333	370
+	1	Campos Novos Paulista	373	-22.60306	-50.0025	369
+campos novos do paranapanema	1	Campos Novos Paulista	373	-22.60306	-50.0025	369
+campos novos paulista	0	Campos Novos Paulista	373	-22.60306	-50.0025	369
+campos sales	0	Campos Sales	365	-7.07444	-40.37611	444
+	1	Batalha	367	-4.025	-42.075	442
+campos salles	1	Campos Sales	365	-7.07444	-40.37611	444
+campos verdes	0	Campos Verdes	381	-14.25778	-49.6575	360
+camposampiero	0	Camposampiero	1462	45.56368	11.93534	394
+camposano	0	Camposano	1461	40.95242	14.52991	373
+camposanto	0	Camposanto	1463	44.79009	11.14049	340
+camposong	1	Campusong	2550	10.81583	124.03222	334
+campospinoso	0	Campospinoso	1466	45.09403	9.24585	300
+campotejar	0	Campotéjar	947	37.48235	-3.61771	315
+campotosto	0	Campotosto	1471	42.55884	13.36799	240
+campoverde	1	Campo Verde	2502	-8.47562	-74.8063	395
+campoyo	0	Campoyo	2550	9.6564	123.1479	345
+camppendut	1	Capendu	1027	43.18704	2.55618	319
+camppoint	1	Camp Point	3633	40.03921	-91.0693	305
+camprodon	0	Camprodon	964	42.31185	2.36506	339
+camproviin	0	Camproviín	961	42.35387	-2.72294	100
+camps	1	Camps-la-Source	1026	43.38626	6.09607	315
+camps la source	0	Camps-la-Source	1026	43.38626	6.09607	315
+camps les brignols	1	Camps-la-Source	1026	43.38626	6.09607	315
+camps store	1	Gaston	3636	36.50043	-77.64498	303
+campsall	0	Campsall	1038	53.61917	-1.18002	329
+campsas	0	Campsas	1027	43.89591	1.32677	302
+campsie	0	Campsie	155	-33.9125	151.10279	409
+	2	Milton of Campsie	1039	55.9612	-4.16508	360
+campt kridi	0	Campt Kridi	565	6.32278	-7.51687	354
+campti	0	Campti	3625	31.8935	-93.11822	302
+campton	0	Campton	3624	37.73425	-83.54741	264
+campton hills	1	Village of Campton Hills	3633	41.9366	-88.3975	413
+camptown	1	Irvington	3637	40.73232	-74.23487	479
+campubbassu	1	Campobasso	1473	41.55947	14.66737	469
+campubbeddu	1	Campobello di Mazara	1458	37.63464	12.74946	400
+	1	Campobello di Licata	1458	37.25759	13.91811	400
+campubeddu	1	Campobello di Licata	1458	37.25759	13.91811	400
+campuciurutu	1	Campofiorito	1458	37.75374	13.26875	309
+campufilici di fitalia	1	Campofelice di Fitalia	1458	37.82686	13.48572	274
+campufrancu	1	Campofranco	1458	37.51208	13.71213	344
+campului	2	Capu Câmpului	2734	47.50822	25.97959	336
+	2	Vârfu Câmpului	2740	47.84566	26.33056	333
+campulung	0	Câmpulung	2761	45.26667	25.05	100
+	1	Câmpulung Moldovenesc	2734	47.53333	25.56667	430
+campulung la tisa	0	Câmpulung la Tisa	2771	47.98651	23.77263	340
+campulung moldovenesc	0	Câmpulung Moldovenesc	2734	47.53333	25.56667	430
+campulung muscel	1	Câmpulung	2761	45.26667	25.05	100
+campulung pe ceremus	1	Dovhopillya	3609	48.07154	24.98021	309
+campulung pe tisa	1	Câmpulung la Tisa	2771	47.98651	23.77263	340
+campulungul moldov	1	Câmpulung Moldovenesc	2734	47.53333	25.56667	430
+campulungul moldovenesc	1	Câmpulung Moldovenesc	2734	47.53333	25.56667	430
+campum magdalenae	1	Campo Calabro	1456	38.21607	15.65919	360
+campurdarat	0	Campurdarat	1291	-8.1652	111.8535	100
+campurelu	0	Câmpurelu	2737	44.23392	26.18719	319
+campuri	0	Câmpuri	2759	46.01535	26.78802	336
+campuri de jos	1	Câmpurile de Jos	2759	46.01667	26.78333	330
+campuriali	1	Camporeale	1458	37.88612	13.10107	353
+campurile	1	Câmpurile de Jos	2759	46.01667	26.78333	330
+campurile de jos	0	Câmpurile de Jos	2759	46.01667	26.78333	330
+campus	2	VA Boston Healthcare System – Brockton Campus	3642	42.36638	-71.05896	374
+campus bassus	1	Campobasso	1473	41.55947	14.66737	469
+campus magnus	1	Campo Grande	375	-20.44278	-54.64639	596
+campus martius	1	Marietta	3627	39.41535	-81.45484	414
+	1	Campo Marzio	1469	41.91112	12.47442	344
+campus torrentis	1	Campo di Trens	1468	46.87412	11.48605	293
+campusong	0	Campusong	2550	10.81583	124.03222	334
+campuyo	1	Campoyo	2550	9.6564	123.1479	345
+campverde	1	Camp Verde	3655	34.56364	-111.85432	405
+camraan	1	‘Amrān	3812	15.6594	43.94385	496
+camrate	1	Camarate	2672	38.80358	-9.12809	431
+camrose	0	Camrose	468	53.01684	-112.83525	431
+	0	Camrose	1037	51.84139	-5.01	100
+cams	1	Zams	149	47.15844	10.5897	353
+camsidpur	1	Jamshedpur	1389	22.80278	86.18545	613
+camuca	1	Borborema	359	-6.80333	-35.58	363
+camucia monsigliolo	0	Camucia-Monsigliolo	1470	43.25926	11.97114	378
+camucuio	0	Camucuio	108	-14.11382	13.24061	482
+camudmud	0	Camudmud	2556	7.17611	125.69333	334
+camugnano	0	Camugnano	1463	44.1711	11.08828	266
+camuhaguin	1	Camohaguin	2557	13.9089	122.1666	364
+camuine	0	Camuine	112	-13.75981	14.34239	100
+camulemba	2	Capenda Camulemba	94	-9.41818	18.43533	100
+camulodunum	1	Colchester	1038	51.88921	0.90421	511
+camunas	0	Camuñas	951	39.42704	-3.45503	326
+camuno	2	Pian Camuno	1466	45.84186	10.14181	355
+	2	Cividate Camuno	1466	45.94087	10.2661	343
+camurin	1	Camorino	556	46.16483	9.00547	337
+camusia	1	Chamoson	547	46.20275	7.22319	342
+camutanga	0	Camutanga	360	-7.40694	-35.27444	390
+camuy	0	Camuy	2615	18.48383	-66.8449	363
+camyolu	1	Kestel	3450	36.50861	32.08278	419
+camyuva	0	Çamyuva	3450	36.55361	30.55957	378
+camza	1	Kamëz	80	41.38167	19.76028	404
+can	0	Çan	3467	40.03328	27.05236	442
+	0	Çan	3489	39.14833	40.20348	100
+	1	Guangzhou	634	23.11667	113.25	727
+	1	Caen	1023	49.18585	-0.35912	504
+	2	Năm Căn	3749	8.75899	104.99285	448
+	2	X-Cán	2278	20.85715	-87.66915	372
+	2	Tiểu Cần	3751	9.81166	106.19067	100
+can asujan	0	Can-asujan	2550	10.1299	123.6574	385
+can avid	0	Can-Avid	2546	11.99528	125.44722	377
+can baro	0	Can Baró	964	41.41677	2.16242	365
+can bay	2	Tin Can Bay	154	-25.91914	153.0032	338
+can duoc	0	Cần Đước	3750	10.50966	106.60308	470
+	1	Cần Giuộc	3750	10.60857	106.67135	518
+can gio	0	Cần Giờ	3746	10.41115	106.95474	474
+can gioc	1	Cần Giuộc	3750	10.60857	106.67135	518
+can giuoc	0	Cần Giuộc	3750	10.60857	106.67135	518
+can gjuoc	0	Cần Đước	3750	10.50966	106.60308	470
+can pastilla	0	Can Pastilla	953	39.53615	2.71766	373
+can peguera	0	Can Peguera	964	41.43487	2.16646	306
+can pfumo	1	Maputo	2324	-25.96553	32.58322	640
+can picafort	0	Can Picafort	953	39.76567	3.15488	386
+can thanh	1	Cần Giờ	3746	10.41115	106.95474	474
+can tho	0	Cần Thơ	3753	10.03711	105.78825	618
+cana	0	Čaňa	3175	48.60994	21.32622	379
+	0	Cana	3619	36.58958	-80.67173	310
+	1	Qâna	1743	33.20899	35.29932	400
+	1	Zahna	752	51.9141	12.78561	356
+	1	Caney	3623	37.01146	-95.93526	332
+	2	Punta Cana	797	18.58182	-68.40431	500
+	2	Cerro Caña	2489	8.34883	-81.61539	252
+	2	Potrero de Caña	2489	8.29102	-81.69698	100
+cana brava	1	Taquarana	366	-9.645	-36.49722	429
+	1	São João da Canabrava	367	-6.81674	-41.34592	100
+cana brava dos pais	1	Taquarana	366	-9.645	-36.49722	429
+cana chapeton	0	Cana Chapetón	784	19.60703	-71.25734	325
+cana do reino	1	Carvalhópolis	378	-21.77851	-45.84103	353
+cana verde	0	Cana Verde	378	-21.02083	-45.18194	372
+canaa	0	Canaã	378	-20.68583	-42.61972	367
+	1	Uiraúna	359	-6.51833	-38.41222	417
+	1	Parapuã	373	-21.78339	-50.7915	402
+	2	Nova Canaã	369	-14.79417	-40.1425	414
+	2	São Roque do Canaã	379	-19.7393	-40.65784	100
+canaa do norte	2	Nova Canaã do Norte	382	-10.63778	-55.70911	407
+canaa dos carajas	0	Canaã dos Carajás	363	-6.52392	-49.85167	458
+canaa paulista	2	Nova Canaã Paulista	373	-20.38583	-50.94917	331
+canaan	0	Canaan	3643	44.76173	-69.56144	332
+	0	Canaan	3641	42.02731	-73.32928	309
+	2	New Canaan	3641	41.14676	-73.49484	430
+canaan depot	1	Canaan	3641	42.02731	-73.32928	309
+canaan village	1	Canaan	3641	42.02731	-73.32928	309
+canabal 2da seccion	2	Anacleto Canabal 2da. Sección	2281	17.97556	-93.02417	371
+canabal 3ra seccion	2	Anacleto Canabal 3ra. Sección	2281	18.0183	-92.98992	341
+canabarro	1	Nova Bréscia	380	-29.21444	-52.0275	348
+	2	David Canabarro	380	-28.38881	-51.84703	364
+canabrava	1	Wanderley	369	-12.12	-43.8875	411
+	2	São João da Canabrava	367	-6.81674	-41.34592	100
+canabrava de santa teresa de jesus dos quiriris	1	Ribeira do Pombal	369	-10.83444	-38.53583	473
+canabrava do goncalo	1	Uibaí	369	-11.33694	-42.1325	413
+canabrava do miranda	1	Canarana	369	-11.68472	-41.76889	442
+canabrava do norte	0	Canabrava do Norte	382	-11.05444	-51.83139	365
+canacassala	0	Canacassala	98	-8.16263	14.11663	432
+canach	0	Canach	1820	49.60694	6.32583	324
+canacona	0	Canacona	1370	14.9959	74.05056	409
+	1	Kānkon	1374	15.02698	74.04617	410
+canad	1	Cenad	2767	46.13333	20.58333	363
+canada	0	Cañada	2273	20.17489	-99.18799	308
+	0	Cañada	949	38.6739	-0.8133	100
+	1	La Cañada	2283	20.60639	-100.33114	402
+	1	San Antonio Cañada	2272	18.51604	-97.29412	335
+	1	La Cañada	2273	19.99642	-99.24133	315
+	1	Cañada de Calatrava	951	38.85429	-4.02103	206
+	2	Villanueva de la Cañada	963	40.44689	-4.00428	423
+	2	Little Canada	3649	45.02691	-93.08772	401
+	2	Morelos Cañada	2272	18.73549	-97.42068	362
+	2	Pozo-Cañada	951	38.80333	-1.73532	343
+	2	Manzana Quinta (La Cañada)	2269	19.54222	-99.6025	338
+	2	Little Canada	476	47.59552	-52.71685	320
+	2	La Cañada	2269	19.48639	-99.59889	318
+	2	La Cañada	2272	19.49898	-97.734	303
+	2	La Cañada	2275	17.07	-96.77806	302
+	2	Almendral de la Cañada	951	40.18456	-4.74173	259
+	2	Torrijo de la Cañada	956	41.47304	-1.87441	254
+	2	Cervera de la Cañada	956	41.43301	-1.73568	253
+	2	Zapardiel de la Cañada	959	40.60648	-5.33791	222
+	2	La Cañada	130	-27.70951	-63.77255	100
+canada bay	0	Canada Bay	155	-33.86483	151.11425	279
+canada de benatanduz	0	Cañada de Benatanduz	956	40.57934	-0.53682	189
+canada de bustos	0	Cañada de Bustos	2286	20.90554	-101.31302	352
+canada de calatrava	0	Cañada de Calatrava	951	38.85429	-4.02103	206
+canada de caracheo	0	Cañada de Caracheo	2286	20.37451	-100.948	333
+canada de cisneros	0	Cañada de Cisneros	2269	19.69553	-99.3361	353
+canada de gomez	0	Cañada de Gómez	119	-32.82033	-61.39513	456
+canada de guadarrama	0	Cañada de Guadarrama	2269	19.31256	-99.79009	315
+canada de la magdalena	2	Mesón Nuevo (Cañada de la Magdalena)	2294	19.81474	-101.16597	313
+canada de los negros	1	Cañada de Negros	2286	20.92688	-101.92056	314
+canada de luque	0	Cañada de Luque	128	-30.73524	-63.72404	303
+canada de madero	0	Cañada de Madero	2273	19.96528	-99.39389	329
+canada de madero hidalgo	1	Cañada de Madero	2273	19.96528	-99.39389	329
+canada de negros	0	Cañada de Negros	2286	20.92688	-101.92056	314
+canada de ramirez	0	Cañada de Ramírez	2294	20.29709	-101.96311	312
+canada del hoyo	0	Cañada del Hoyo	951	39.96667	-1.9	252
+canada del tabaco	0	Cañada del Tabaco	2295	21.70972	-105.35417	322
+canada del tobaco	1	Cañada del Tabaco	2295	21.70972	-105.35417	322
+canada flintridge	2	La Cañada Flintridge	3656	34.19917	-118.18785	431
+canada morelos	1	Morelos Cañada	2272	18.73549	-97.42068	362
+canada rosal	0	Cañada Rosal	947	37.59924	-5.21016	349
+canada san antonio	1	San Antonio Cañada	2272	18.51604	-97.29412	335
+canada vellida	0	Cañada Vellida	956	40.70811	-0.91489	178
+canada verde	1	Villa Huidobro	128	-34.83826	-64.58686	371
+canadas	1	Cañadas de Obregón	2288	21.14925	-102.68735	342
+	2	Las Cañadas	2294	20.2975	-101.97806	335
+	2	Paseo de las Cañadas	2288	20.62139	-103.19778	330
+canadas de cisneros	1	Cañada de Cisneros	2269	19.69553	-99.3361	353
+canadas de obregon	0	Cañadas de Obregón	2288	21.14925	-102.68735	342
+canadaway	1	Fredonia	3645	42.44006	-79.33171	403
+canadensis	0	Canadensis	3639	41.19204	-75.25129	334
+canadian	0	Canadian	3618	35.91282	-100.38208	348
+	0	Canadian	156	-37.57606	143.87742	324
+canadian lakes	0	Canadian Lakes	3644	43.57919	-85.3017	344
+canadon leon	1	Gobernador Gregores	126	-48.75057	-70.24741	373
+canafistola	1	Caucasia	644	7.98654	-75.19349	476
+canafistulo	2	El Cañafístulo	2486	7.62097	-80.23161	218
+canaggale	1	Çanakkale	3467	40.15552	26.41271	516
+canagua	0	Canaguá	3713	8.12489	-71.46041	100
+	1	San Rafael de Canaguá	3712	8.02667	-70.00861	100
+canajoharie	0	Canajoharie	3645	42.90563	-74.57181	334
+canakale	1	Çanakkale	3467	40.15552	26.41271	516
+canakca	0	Çanakça	3503	41.24666	28.49518	345
+canakci	0	Çanakçı	3514	40.91139	38.98813	100
+canakkale	0	Çanakkale	3467	40.15552	26.41271	516
+canal	1	João Dourado	369	-11.34484	-41.66317	440
+	1	Violet	3625	29.89576	-89.89784	370
+	1	Canale	1467	44.79532	7.99373	365
+	2	Petit-Canal	1113	16.37913	-61.48716	393
+	2	South Canal	3627	41.17728	-80.98676	305
+canal belt west	1	Grachtengordel West	2409	52.37618	4.88777	351
+canal de sao simao	1	São Simão	381	-18.99111	-50.54361	432
+canal dover	1	Dover	3627	40.52062	-81.47401	411
+canal dover village	1	Dover	3627	40.52062	-81.47401	411
+canal fulton	0	Canal Fulton	3627	40.88978	-81.59762	374
+canal harang	1	Larose	3625	29.57244	-90.38175	387
+canal san bovo	0	Canal San Bovo	1468	46.15667	11.72998	262
+canal winchester	0	Canal Winchester	3627	39.84284	-82.80462	389
+canal wnchstr	1	Canal Winchester	3627	39.84284	-82.80462	389
+canala	0	Canala	2342	-21.52393	165.97097	355
+canale	0	Canale	1467	44.79532	7.99373	365
+	1	Kanal	3113	46.08741	13.63488	311
+canale dagordo	0	Canale d'Agordo	1462	46.35693	11.91429	286
+canale disonzo	1	Kanal	3113	46.08741	13.63488	311
+canale monterano	0	Canale Monterano	1469	42.13598	12.10284	332
+canalejas	0	Canalejas	2269	19.97622	-99.60756	353
+	1	El Magueyal	2269	19.92473	-99.58049	303
+	1	Canalejas del Arroyo	951	40.3685	-2.49408	261
+canalejas de penafiel	0	Canalejas de Peñafiel	959	41.52513	-4.11546	250
+canalejas del arroyo	0	Canalejas del Arroyo	951	40.3685	-2.49408	261
+canalejas magueyal	1	El Magueyal	2269	19.92473	-99.58049	303
+canalejo	1	Corralejo de Arriba	2286	20.89667	-100.65444	302
+canales	0	Canales	959	41.00331	-4.90163	181
+	1	Canales de la Sierra	961	42.14233	-3.02458	200
+	2	Villa Canales	1143	14.48285	-90.53425	519
+	2	Llera de Canales	2267	23.31772	-99.02543	362
+	2	Chozas de Canales	951	40.10014	-4.04333	328
+	2	Barrio de Canales	2269	19.37333	-99.37556	318
+canales de la sierra	0	Canales de la Sierra	961	42.14233	-3.02458	200
+canalete	0	Canalete	660	8.67611	-76.20417	417	8.68° N 76.20° W
+	0	Canalete	660	8.78558	-76.24065	100	8.79° N 76.24° W
+canalicchio	0	Canalicchio	1458	37.54097	15.09645	387
+canals	0	Canals	949	38.96251	-0.58443	414
+	0	Canals	128	-33.56224	-62.88509	392
+canals de canolas	1	Canals	949	38.96251	-0.58443	414
+canaman	0	Canaman	2559	13.648	123.1699	348
+canamaque	0	Cañamaque	959	41.44453	-2.23792	172
+canamares	0	Cañamares	951	40.45203	-2.23983	280
+canamera	1	Cañamero	948	39.37995	-5.38857	321
+canamero	0	Cañamero	948	39.37995	-5.38857	321
+canamos	2	Santa Cruz de los Cáñamos	951	38.63759	-2.86618	281
+canan	1	Canan Norte	2548	15.90986	120.47763	345
+canan norte	0	Canan Norte	2548	15.90986	120.47763	345
+canandaigua	0	Canandaigua	3645	42.87423	-77.28804	402
+cananea	0	Cananea	2287	30.98352	-110.29758	450
+	1	Cananéia	373	-25.01472	-47.92667	409
+cananeia	0	Cananéia	373	-25.01472	-47.92667	409
+cananga	1	Kananya	2546	11.1867	124.5601	388
+cananli	1	Jānān Lū	1420	39.12112	46.88188	324
+cananor	1	Kannur	1379	11.86752	75.35763	480
+canaoalan	0	Canaoalan	2548	16.02902	120.29641	360
+canape capatarida	0	Canape Capatárida	3716	11.1755	-70.62072	100
+canapi	0	Canapi	366	-9.11694	-37.60222	419
+	1	Ganapi	2555	17.20174	121.86524	345
+canapolis	0	Canápolis	378	-18.725	-49.20444	403
+	0	Canápolis	369	-13.07132	-44.20161	401
+canaqqala	1	Çanakkale	3467	40.15552	26.41271	516
+canar	0	Cañar	888	-2.55941	-78.93808	400
+	0	Cáñar	947	36.92684	-3.42808	254
+canara	1	Ovidiu	2760	44.258	28.56083	412
+canaral	1	Chañaral	590	-26.34298	-70.61648	100
+canarana	0	Canarana	369	-11.68472	-41.76889	442
+	0	Canarana	382	-13.55222	-52.26833	441
+canares	1	Cañaris	2501	-6.045	-79.26482	252
+canaria	0	Canaria	2511	-13.92139	-73.90528	100
+	2	Las Palmas de Gran Canaria	952	28.10178	-15.41573	558
+	2	Valsequillo de Gran Canaria	952	27.98562	-15.49725	394
+canaries	0	Canaries	1757	13.90224	-61.06459	327
+canario	2	Pedro Canário	379	-18.03028	-40.15056	433
+	2	El Canario	2286	20.15694	-101.33556	307
+	2	Pedro Canário	379	-18.29664	-39.95299	100	Conceição da Barra
+canaris	0	Cañaris	2501	-6.045	-79.26482	252
+canaro	0	Canaro	1462	44.93394	11.67541	318
+canarsie	0	Canarsie	3645	40.64372	-73.90069	464
+canary wharf	0	Canary Wharf	1038	51.50519	-0.02085	457
+canas	0	Cañas	675	10.43105	-85.09825	431
+	0	Canas	373	-22.70361	-45.05528	369
+	0	Cañas	2289	23.74234	-103.24468	315
+	0	Cañas	2486	7.44808	-80.26276	252
+	0	Cañas	961	42.3924	-2.84649	218
+	1	Cannes	1026	43.55135	7.01275	487
+	1	Canas de Senhorim	2681	40.50012	-7.89874	355
+	1	Las Cañas	2294	18.56583	-101.97611	304
+	2	Villa Cañás	119	-34.00406	-61.60685	397
+	2	Amatlán de Cañas	2295	20.80779	-104.40521	350
+	2	Isla de Cañas	134	-22.89914	-64.6652	319
+	2	Las Cañas	2286	20.29517	-101.41844	304
+	2	Villar de Cañas	951	39.7786	-2.56428	269
+canas abajo	2	Río Cañas Abajo	2596	18.0383	-66.46767	308
+canas de senhorim	0	Canas de Senhorim	2681	40.50012	-7.89874	355
+canas de senhorin	1	Canas de Senhorim	2681	40.50012	-7.89874	355
+canas gordas	0	Cañas Gordas	2483	8.74716	-82.9172	258
+canasava	1	Kanazawa	1541	36.6	136.61667	567
+canasayab uno	1	Maya Tecún I	2284	19.15292	-90.50641	310
+canasgordas	0	Cañasgordas	644	6.74989	-76.02539	413
+canastota	0	Canastota	3645	43.07951	-75.75074	367
+canatlan	0	Canatlán	2292	24.52653	-104.77397	406
+canauay	0	Canauay	2550	9.0651	123.0524	357
+canavaccio	0	Canavaccio	1472	43.69376	12.69863	303
+canavate	2	Atalaya del Cañavate	951	39.51864	-2.25175	210
+canaveral	0	Cañaveral	1218	14.98401	-88.02486	333
+	0	Cañaveral	948	39.79198	-6.3913	311
+	0	Cañaveral	2484	8.51667	-80.43044	292
+	0	Cañaveral	2492	-3.94167	-80.65083	256
+	2	Cape Canaveral	3621	28.40584	-80.60477	400
+canaveral de leon	0	Cañaveral de León	947	38.01667	-6.51667	100
+canaverales	1	Cañaveral	1218	14.98401	-88.02486	333
+canaveras	0	Cañaveras	951	40.35994	-2.39611	261
+canaveruelas	0	Cañaveruelas	951	40.40024	-2.63719	232
+canavese	2	Rivarolo Canavese	1467	45.32829	7.7211	404
+	2	San Benigno Canavese	1467	45.22617	7.78427	372
+	2	Forno Canavese	1467	45.34287	7.58951	354
+	2	San Giusto Canavese	1467	45.31535	7.81001	353
+	2	Pavone Canavese	1467	45.44193	7.85294	353
+	2	Pont Canavese	1467	45.42138	7.60024	352
+	2	San Carlo Canavese	1467	45.24455	7.60572	348
+	2	Romano Canavese	1467	45.39925	7.86885	345
+	2	San Giorgio Canavese	1467	45.33557	7.79823	335
+	2	Candia Canavese	1467	45.32734	7.88429	307
+	2	Villanova Canavese	1467	45.24355	7.55212	300
+	2	Fiorano Canavese	1467	45.46776	7.83372	292
+	2	Orio Canavese	1467	45.32883	7.85991	291
+	2	Palazzo Canavese	1467	45.45962	7.97776	286
+	2	Rocca Canavese	1467	45.3087	7.57875	279
+	2	Barone Canavese	1467	45.32576	7.87342	275
+	2	Torre Canavese	1467	45.39206	7.75982	272
+	2	San Martino Canavese	1467	45.39453	7.81622	269
+	2	Perosa Canavese	1467	45.39706	7.83082	269
+	2	Salerano Canavese	1467	45.45806	7.85112	266
+	2	Vico Canavese	1467	45.49342	7.77887	264
+	2	Cossano Canavese	1467	45.38776	7.99152	254
+	2	Baldissero Canavese	1467	45.41026	7.74422	232
+	2	Ronco Canavese	1467	45.50081	7.54702	227
+canavese superiore	2	Vauda Canavese Superiore	1467	45.27947	7.61945	296
+canavezes	2	Marco de Canavezes	2683	41.18389	-8.14864	396
+canavieira	0	Canavieira	367	-7.68806	-43.72056	353
+canavieiras	0	Canavieiras	369	-15.675	-38.94722	451
+canavio	1	Can-Avid	2546	11.99528	125.44722	377
+canaway	1	Canauay	2550	9.0651	123.0524	357
+canaxqele	1	Çanakkale	3467	40.15552	26.41271	516
+canayan	0	Canayan	2552	8.19556	125.14472	367
+canayre	0	Canayre	2511	-12.28106	-74.02574	100
+canazas	0	Cañazas	2479	8.32004	-81.21152	351
+canazei	0	Canazei	1468	46.47627	11.76929	300
+canazei di fassa	1	Canazei	1468	46.47627	11.76929	300
+canberra	0	Canberra	158	-35.28346	149.12807	587
+canberra city	0	Canberra City	158	-35.28125	149.12927	343
+canberrah	1	Canberra	158	-35.28346	149.12807	587
+canby	0	Canby	3665	45.2629	-122.69259	424
+	0	Canby	3649	44.70885	-96.27643	324
+canbys ferry	1	New Hope	3639	40.36427	-74.95128	340
+cancabchen	1	Kancabchén	2279	19.71492	-88.86211	304
+cancale	0	Cancale	1022	48.6766	-1.85216	376
+cancas	0	Cancas	2492	-3.94667	-80.94167	100
+cancelaria	1	Candelaria	952	28.3548	-16.37268	439
+cancellara	0	Cancellara	1459	40.73068	15.9247	312
+cancello	1	Cancello-Arnone	1461	41.0734	14.02542	333
+	2	San Felice A Cancello	1461	41.01702	14.48736	422
+cancello arnone	0	Cancello-Arnone	1461	41.0734	14.02542	333
+cancello e arnone	1	Cancello-Arnone	1461	41.0734	14.02542	333
+cancello ed arnone	0	Cancello ed Arnone	1461	41.07301	14.02714	100
+	1	Cancello-Arnone	1461	41.0734	14.02542	333
+cancelo	0	Cancelo	707	15.149	-23.567	326
+cancha	2	Mosoc Cancha	2503	-14.28514	-71.08773	365
+canchabamba	0	Canchabamba	2497	-8.88485	-77.1233	273
+canchaillo	1	Canchayllo	2508	-11.80191	-75.71777	288
+canchaque	0	Canchaque	2499	-5.37601	-79.60983	294
+canchaqui	1	Canchaque	2499	-5.37601	-79.60983	294
+canchayllo	0	Canchayllo	2508	-11.80191	-75.71777	288
+canchesda	2	Santa María Canchesdá	2269	19.85937	-100.0482	325
+canchungo	0	Canchungo	1181	12.43333	-16.08333	414	12.43° N 16.08° W
+	0	Canchungo	1181	12.06722	-16.03333	384	12.07° N 16.03° W
+canchzhou	1	Cangzhou	627	38.31124	116.85334	572
+cancilayan	1	Cansilayan	2547	10.55976	123.0184	358
+cancon	0	Cancon	1015	44.53602	0.62512	314
+cancor	1	Cancon	1015	44.53602	0.62512	314
+cancre	1	Carcare	1465	44.35465	8.29039	374
+cancuc	0	Cancuc	2274	16.91667	-92.48333	370
+	2	San Juan Cancuc	2274	16.8928	-92.36973	380
+cancun	0	Cancún	2279	21.17429	-86.84656	595
+	1	Changchun	639	43.88	125.32278	676
+cancuna	1	Changchun	639	43.88	125.32278	676
+canda	0	Canda	1462	45.03608	11.50331	282
+	2	Serra de Canda	102	-6.29888	14.78761	100
+candaba	0	Candaba	2549	15.0956	120.8267	468
+candabong	0	Candabong	2550	9.73376	124.53616	338
+	1	Kandabong	2550	9.6859	123.0728	338
+candahar	1	Kandahār	25	31.61332	65.71013	572
+candal	2	Hato Candal	2606	18.37439	-65.78711	339
+candal bayi	1	Chandal Bā’ī	38	34.58469	68.95524	100
+candala	1	Qandala	3217	11.47197	49.87282	429
+candalbai	1	Chandal Bā’ī	38	34.58469	68.95524	100
+candaleda	1	Candeleda	959	40.15521	-5.24045	371
+candanagar	1	Chandannagar	1385	22.86225	88.36796	526
+candanagaro	1	Chandannagar	1385	22.86225	88.36796	526
+candangolandia	0	Candangolândia	383	-15.85205	-47.94729	415
+candarave	0	Candarave	2515	-17.26778	-70.24944	353
+candarli	0	Çandarlı	3454	38.93503	26.934	369
+candarnagar	1	Chandannagar	1385	22.86225	88.36796	526
+candas	0	Candás	965	43.58922	-5.76735	386
+candasnos	0	Candasnos	956	41.50213	0.06425	266
+candating	0	Candating	2549	15.15056	120.81847	364
+candawaga	1	Conduaga	2553	8.862	117.4893	371
+candaya	1	Daanbantayan	2550	11.24681	124.01462	498
+cande	0	Candé	1021	47.56077	-1.03739	344
+	1	Candé-sur-Beuvron	1019	47.49499	1.25937	310
+cande sur beuvron	0	Candé-sur-Beuvron	1019	47.49499	1.25937	310
+candeal	0	Candeal	369	-11.80806	-39.11917	389
+	1	Cordeiros	369	-15.03861	-41.93472	388
+candeial	1	Cordeiros	369	-15.03861	-41.93472	388
+candeias	0	Candeias	369	-12.66778	-38.55056	486
+	0	Candeias	378	-20.76694	-45.27639	415
+candeias do jamari	0	Candeias do Jamari	384	-8.80972	-63.69556	435
+candela	0	Candela	1460	41.13601	15.51537	334
+	0	Candela	2285	26.8384	-100.6663	318
+candelaria	0	Candelaria	2557	13.93111	121.42333	514
+	0	Candelária	380	-29.66917	-52.78889	446
+	0	Candelaria	952	28.3548	-16.37268	439
+	0	Candelaria	643	3.40807	-76.34804	438
+	0	Candelaria	2614	18.40411	-66.20878	425
+	0	Candelaria	661	10.45912	-74.8797	419
+	0	Candelaria	690	22.73851	-82.95954	410
+	0	Candelaria	116	-27.4617	-55.7449	404
+	0	Candelaria	2284	18.18688	-91.04009	399
+	0	Candelaria	133	-32.06124	-65.82482	336
+	0	Candelaria	2547	11.2893	122.5228	334
+	1	Candelaria de La Frontera	3255	14.11667	-89.65	380
+	1	Nova Candelária	380	-27.61054	-54.10618	349
+	1	Candelaria Loxicha	2275	15.92659	-96.49193	332
+	1	La Candelaria	2274	16.74289	-92.52156	329
+	1	Nueva Libertad	2274	15.75655	-92.20145	313	Frontera Comalapa
+	1	La Candelaria	134	-26.12734	-65.05132	100
+	2	La Candelaria	2275	17.21833	-95.93306	322
+	2	El Rincón de la Candelaria	2269	19.79	-99.84306	321
+candelaria arenas	0	Candelaria Arenas	2614	18.41717	-66.21739	377
+candelaria de la frontera	0	Candelaria de La Frontera	3255	14.11667	-89.65	380
+candelaria loxicha	0	Candelaria Loxicha	2275	15.92659	-96.49193	332
+candelaria portezuelo	0	Candelaria Portezuelo	2272	19.04194	-97.70083	301
+candelaria teotlalpan	2	La Candelaria Teotlalpan	2282	19.33306	-98.22556	320
+candelaria tlapala	2	La Candelaria Tlapala	2269	19.2404	-98.84741	374
+candelario	0	Candelario	959	40.36806	-5.74499	302
+	1	Candelaria de La Frontera	3255	14.11667	-89.65	380
+candeleda	0	Candeleda	959	40.15521	-5.24045	371
+candelero arriba	0	Candelero Arriba	2600	18.10191	-65.83683	313
+candelo	0	Candelo	1467	45.54093	8.10659	389
+candeloria	1	Candelaria Loxicha	2275	15.92659	-96.49193	332
+candelu	0	Candelù	1462	45.73499	12.37224	303
+candesti	0	Cândeşti	2740	47.93333	26.2	100
+	0	Cândeşti	2755	46.71667	26.58333	100
+	1	Cândeşti Vale	2747	45.08333	25.21667	100
+candesti vale	0	Cândeşti Vale	2747	45.08333	25.21667	100
+candi	1	Tsandi	2334	-17.74292	14.88575	303
+candi prambanan	0	Candi Prambanan	1295	-7.75	110.49417	465
+candia	0	Candia	3652	43.07786	-71.27673	364
+	1	Irákleion	1122	35.32787	25.14341	514
+	1	Chaniá	1122	35.51124	24.02921	473
+	1	Candia Lomellina	1466	45.1767	8.5955	318
+	1	Candia Canavese	1467	45.32734	7.88429	307
+candia canavese	0	Candia Canavese	1467	45.32734	7.88429	307
+candia lomellina	0	Candia Lomellina	1466	45.1767	8.5955	318
+candiac	0	Candiac	470	45.38338	-73.51587	420
+	2	Vestric-et-Candiac	1027	43.74067	4.25861	316
+candiana	0	Candiana	1462	45.22184	11.99256	305
+candianum	1	Candiana	1462	45.22184	11.99256	305
+candiba	0	Candiba	369	-14.41083	-42.86722	416
+candida	0	Candida	1461	40.94148	14.8723	302
+candide	0	Candide	1462	46.58913	12.51476	293
+candido	2	Paula Cândido	378	-20.87417	-42.98028	394
+	2	San Candido	1468	46.7324	12.27855	336
+candido de abreu	0	Cândido de Abreu	376	-24.56694	-51.33333	417
+candido godoi	0	Cândido Godói	380	-27.95194	-54.75194	380
+candido mendes	0	Cândido Mendes	362	-1.4532	-45.72831	430
+candido mota	0	Cândido Mota	373	-22.74639	-50.38694	447
+candido motta	1	Cândido Mota	373	-22.74639	-50.38694	447
+candido rodrigues	0	Cândido Rodrigues	373	-21.32528	-48.63083	346
+candido rondon	2	Marechal Cândido Rondon	376	-24.55611	-54.05667	473
+candido sales	0	Cândido Sales	369	-15.505	-41.23917	440
+candidoni	0	Candidoni	1456	38.50548	16.0863	244
+candidoni vald	1	Candidoni	1456	38.50548	16.0863	244
+candidonum	1	Candidoni	1456	38.50548	16.0863	244
+candie	1	Irákleion	1122	35.32787	25.14341	514
+candieul	1	Candiolo	1467	44.95858	7.59812	374
+candigarchas	1	Chandigarh	1396	30.73629	76.7884	599
+candigarh	1	Chandigarh	1396	30.73629	76.7884	599
+candiis	0	Candiis	2552	8.97028	125.18417	337
+candijay	0	Candijay	2550	9.8182	124.4977	362
+candilechera	1	Candilichera	959	41.70434	-2.30123	232
+candilichera	0	Candilichera	959	41.70434	-2.30123	232
+candillargues	0	Candillargues	1027	43.62049	4.06832	311
+candin	0	Candín	959	42.81695	-6.72848	261
+candiolo	0	Candiolo	1467	44.95858	7.59812	374
+candioni	1	Candidoni	1456	38.50548	16.0863	244
+candiota	0	Candiota	380	-31.55806	-53.6725	399
+candioti	0	Candioti	119	-31.40079	-60.74849	301
+candir	0	Çandır	3463	39.24446	35.51396	100
+	0	Çandır	3478	40.25717	33.46868	100
+candler	1	Chandler	3655	33.30616	-111.84125	542
+candler mcafee	0	Candler-McAfee	3632	33.72672	-84.27246	436
+candler mcafee cdp	1	Candler-McAfee	3632	33.72672	-84.27246	436
+candlera	1	Chandler	3655	33.30616	-111.84125	542
+candleris	1	Chandler	3655	33.30616	-111.84125	542
+cando	0	Cando	3650	48.48667	-99.20986	305
+candoeira	1	Luando	109	-11.61512	18.46716	100
+candoi	0	Candói	376	-25.57056	-52.0512	418
+candola	0	Candola	1374	15.52053	73.96422	373
+candolim	0	Candolim	1374	15.51807	73.76259	396
+candon	0	Candon	2548	17.19472	120.45167	405
+candon lakanbalen	1	Candon	2548	17.19472	120.45167	405
+candoni	0	Candoni	2547	9.817	122.6043	379
+candoso	0	Candoso	2682	41.42768	-8.32166	359
+candosti	1	Cândeşti Vale	2747	45.08333	25.21667	100
+candoyoc	2	Jaltepec de Candoyoc	2275	17.35447	-95.4142	325
+candrapur	1	Chānda	1369	19.95076	79.29523	552
+candrapura	1	Chānda	1369	19.95076	79.29523	552
+candrapuras	1	Chānda	1369	19.95076	79.29523	552
+candrenilor	2	Dorna Cândrenilor	2734	47.35	25.25	367
+candryps	1	Gantiadi	1053	43.38111	40.07944	371
+candrypsh	1	Gantiadi	1053	43.38111	40.07944	371
+candt	1	Zandt	747	49.15	12.73333	328
+candundo	2	Nana Candundo	96	-11.5158	23.01579	100
+candzhou	1	Cangzhou	627	38.31124	116.85334	572
+cane	0	Cane	1224	14.27933	-87.65794	359
+	2	Bayou Cane	3625	29.6241	-90.7512	429
+cane savannah	0	Cane Savannah	3628	33.898	-80.427	305
+canea	1	Chaniá	1122	35.51124	24.02921	473
+canebrake	1	Atlanta	3632	33.749	-84.38798	571
+canecas	0	Caneças	2672	38.81321	-9.22679	404
+caneda	2	Sarlat-la-Canéda	1015	44.88902	1.21656	405
+canedo	2	Senador Canedo	381	-16.70806	-49.09306	524
+canegrate	0	Canegrate	1466	45.56825	8.92689	409
+canej	1	Canelli	1467	44.72084	8.29282	395
+canejan	0	Canéjan	1015	44.763	-0.65443	374
+canejean	1	Canéjan	1015	44.763	-0.65443	374
+canela	0	Canela	380	-29.35622	-50.81357	466
+	0	Canela	589	-31.58333	-70.85	396
+	1	La Canela	789	19.47341	-70.81629	361
+canelas	0	Canelas	2683	41.08333	-8.6	415
+	0	Canelas	2292	25.12452	-106.54644	287
+canelinha	0	Canelinha	374	-27.265	-48.76778	411
+canella	1	Canela	380	-29.35622	-50.81357	466
+canelli	0	Canelli	1467	44.72084	8.29282	395
+canelones	0	Canelones	3678	-34.52381	-56.28215	438
+canelos	2	Los Canelos	2490	8.12217	-80.70526	299
+canena	0	Canena	947	38.0493	-3.4831	332
+canencia	0	Canencia	963	40.90728	-3.73523	266
+canepii	2	Valea Cânepii	2752	45.07504	27.80232	313
+canepina	0	Canepina	1469	42.38315	12.23179	347
+canes	1	Cannes	1026	43.55135	7.01275	487
+	2	Norton Canes	1038	52.67142	-1.96262	387
+	2	Zorita de los Canes	951	40.33052	-2.88764	204
+canesti	0	Căneşti	2738	45.4	26.6	304
+canet	0	Canet	1027	43.22842	2.8469	326
+	1	Le Canet	1026	43.32611	5.3723	357
+canet de berenguer	1	Canet d'En Berenguer	949	39.68333	-0.21667	357
+canet de mar	0	Canet de Mar	964	41.59054	2.58116	415
+canet de rosselhon	1	Canet-en-Roussillon	1027	42.7	3.01667	405
+canet de rossello	1	Canet-en-Roussillon	1027	42.7	3.01667	405
+canet den berenguer	0	Canet d'En Berenguer	949	39.68333	-0.21667	357
+canet en roussillon	0	Canet-en-Roussillon	1027	42.7	3.01667	405
+canet lo roig	0	Canet lo Roig	949	40.55142	0.24308	296
+canete	0	Cañete	584	-37.8	-73.38333	450	37.80° S 73.38° W
+	0	Cañete	584	-37.80128	-73.39616	400	37.80° S 73.40° W
+	0	Cañete	951	40.05	-1.65	295
+	1	San Vicente de Cañete	2507	-13.07556	-76.38528	441
+canete de las torres	0	Cañete de las Torres	947	37.86717	-4.31835	351
+canete la real	0	Cañete la Real	947	36.95154	-5.0244	332
+canetuck	1	Northport	3617	33.22901	-87.57723	439
+canetum	1	Canet-en-Roussillon	1027	42.7	3.01667	405
+caneva	0	Caneva	1464	45.97078	12.45261	379
+caneva di sacile	1	Caneva	1464	45.97078	12.45261	379
+canewdon	0	Canewdon	1038	51.61759	0.74458	303
+canewelon	1	Canewdon	1038	51.61759	0.74458	303
+caney	0	Caney	3623	37.01146	-95.93526	332
+	2	New Caney	3618	30.15522	-95.21132	430
+	2	El Caney	685	21.3	-78.48333	366
+caneyville	1	Caney	3623	37.01146	-95.93526	332
+canfanarium	1	Kanfanar	1241	45.12194	13.83917	269
+canfanaro	1	Kanfanar	1241	45.12194	13.83917	269
+canfield	0	Canfield	3627	41.02506	-80.76091	387
+canford heath	0	Canford Heath	1038	50.751	-1.96862	386
+canfran	1	Canfranc	956	42.71628	-0.52563	278
+canfranc	0	Canfranc	956	42.71628	-0.52563	278
+cang chai	2	Mù Cang Chải	3745	21.85125	104.08954	100
+cang cou	1	Zhangzhou	626	24.51333	117.65556	577
+cang jie	1	Zhangye	613	38.93417	100.45167	571
+cang tia kchou	1	Zhangjiakou	627	40.78341	114.87139	584
+cang tia tie	1	Zhangjiajie	623	29.12944	110.47833	565
+cangahua	0	Cangahua	878	-0.06304	-78.16718	100
+cangaiba	0	Cangaiba	373	-23.49696	-46.52045	485
+cangallo	0	Cangallo	2511	-13.62861	-74.14389	100
+	2	Pampa Cangallo	2511	-13.55917	-74.19528	100
+cangamba	0	Cangamba	96	-13.69775	19.85962	100
+cangandala	0	Cangandala	99	-9.78333	16.43333	472
+cangarafa	0	Çangarâfa	2157	17.592	-12.8365	368
+cangas	1	Cangas do Morrazo	962	42.26413	-8.78463	441
+	1	Cangas del Narcea	965	43.18333	-6.55	416
+cangas de onis	0	Cangas de Onís	965	43.3514	-5.12916	382
+cangas de tineo	1	Cangas del Narcea	965	43.18333	-6.55	416
+cangas del narcea	0	Cangas del Narcea	965	43.18333	-6.55	416
+cangas do morrazo	0	Cangas do Morrazo	962	42.26413	-8.78463	441
+cangbawa	1	Zangbawa	613	34.87725	103.8617	391
+cangberg	1	Zangberg	747	48.2748	12.42311	301
+cangcun	1	Changchun	639	43.88	125.32278	676
+cangcunas	1	Changchun	639	43.88	125.32278	676
+cangcuno	1	Changchun	639	43.88	125.32278	676
+cangde	1	Changde	623	29.03205	111.69844	616
+cangdzi	1	Changzhi	620	36.18389	113.10528	608	Changzhi Shi
+cangdzou	1	Changzhou	615	31.77359	119.95401	652
+	1	Cangzhou	627	38.31124	116.85334	572
+cangdzov	1	Changzhou	615	31.77359	119.95401	652
+cangema	1	Kangema	1582	-0.68553	36.96463	381
+cangey	0	Cangey	1019	47.46718	1.06051	302
+canggou	0	Canggou	624	29.44655	107.96998	393
+canggou xiang	1	Canggou	624	29.44655	107.96998	393
+canggouo	1	Changzhou	615	31.77359	119.95401	652
+cangi	1	Changzhi	620	36.18389	113.10528	608	Changzhi Shi
+cangkat jering	2	Kampung Cangkat Jering	2301	4.78333	100.71667	384
+cangkat jong	0	Cangkat Jong	2301	3.9851	101.1237	441
+cangkat keruing	2	Kampung Cangkat Keruing	2301	4.3775	100.6891	307
+canglang qu	1	Shuangta	615	31.30408	120.62968	100
+cangling	0	Cangling	624	29.00159	108.59957	410
+cangling zhen	1	Cangling	624	29.00159	108.59957	410
+canglun	1	Changloon	2299	6.43422	100.43133	428
+cangmaya	1	Canmaya Diot	2550	9.9384	124.0942	342
+cango	1	General Artigas	2716	-26.93461	-56.22214	361
+cangola	0	Cangola	101	-7.95934	15.86431	100
+	2	Cateco Cangola	99	-8.45986	15.82614	100
+cangombe	0	Cangombe	96	-14.43524	20.03532	100
+cangonama	0	Cangonamá	876	-3.96526	-79.70275	100
+cangote	0	Cangote	109	-12.7313	16.63138	100
+cangou	1	Cangzhou	627	38.31124	116.85334	572
+cangsa	1	Changsha	623	28.19874	112.97087	649
+cangshan	1	Bianzhuang	622	34.84861	118.04472	482
+canguaretama	0	Canguaretama	364	-6.38	-35.12889	447
+cangucu	0	Canguçu	380	-31.395	-52.67556	475
+cangues donis	1	Cangas de Onís	965	43.3514	-5.12916	382
+cangumbe	0	Cangumbe	96	-11.95662	19.20339	100
+cangunga	1	Caiongo	101	-7.73927	15.91288	100
+cangussu	1	Canguçu	380	-31.395	-52.67556	475
+cangva	0	Cangva	2110	22.26844	93.83891	338
+cangvonas	1	Changwon	1678	35.22806	128.68111	601
+cangvono	1	Changwon	1678	35.22806	128.68111	601
+cangwat khukhan	1	Si Sa Ket	3348	15.11481	104.32938	465
+cangwu	0	Cangwu	633	23.84788	111.53931	100
+	1	Longxu	633	23.41667	111.23333	100
+cangxi	1	Lingjiang	614	31.7346	105.93162	100
+cangyuan	1	Mengdong	610	23.16152	99.20226	100
+cangzcenh	1	Changchun	639	43.88	125.32278	676
+cangzhou	0	Cangzhou	627	38.31124	116.85334	572
+cangzou	1	Cangzhou	627	38.31124	116.85334	572
+cangzsah	1	Changsha	623	28.19874	112.97087	649
+canh	2	Vân Canh	3755	13.61945	108.99805	100
+	2	Hương Canh	3743	21.27882	105.64697	100
+canh nang	0	Cành Nàng	3756	20.34803	105.22881	100
+canha de mar	1	Cagnes-sur-Mer	1026	43.66352	7.1479	467
+canhameira	1	Koonimedu	1363	12.08519	79.88925	388
+canhamela	0	Canhamela	112	-13.25761	14.08789	100
+canhandugan	0	Canhandugan	2546	11.135	124.77972	333
+canhas	0	Canhas	2677	32.69465	-17.1127	358
+canhaway	0	Canhaway	2550	9.7501	124.4722	350
+canhoba	0	Canhoba	371	-10.13833	-36.98472	358
+canhoca	0	Canhoca	97	-9.25	14.68333	100
+canhotinho	0	Canhotinho	360	-8.88222	-36.19111	440
+cani	1	Chany	2842	55.31193	76.76024	395
+caniangu	1	Cariamba	97	-8.59871	15.19786	100
+caniapiscau	0	Caniapiscau	470	54.86692	-69.91548	359
+canicado	0	Caniçado	2315	-24.41703	32.94287	382
+canical	0	Caniçal	2677	32.73834	-16.73836	359
+canicatti	0	Canicattì	1458	37.35842	13.84786	452
+canicattini	1	Canicattini Bagni	1458	37.03171	15.06388	384
+canicattini bagni	0	Canicattini Bagni	1458	37.03171	15.06388	384
+canico	0	Caniço	2677	32.65078	-16.83749	437
+canicopolis	1	Kilkenny	1329	52.65417	-7.25222	433
+canicosa	1	Canicosa de la Sierra	959	41.93673	-3.04089	276
+canicosa de la sierra	0	Canicosa de la Sierra	959	41.93673	-3.04089	276
+canidaል bayi	1	Chandal Bā’ī	38	34.58469	68.95524	100
+canidello	1	Canidelo	2683	41.12314	-8.64654	442
+canidelo	0	Canidelo	2683	41.12314	-8.64654	442
+caniezza	0	Caniezza	1462	45.85274	11.899	325
+canik	1	Timar	3492	38.82865	43.4333	100
+canikli	1	Çinik	3518	41.18994	36.46976	310
+caniles	0	Caniles	947	37.43671	-2.72482	361
+canilla	0	Canillá	1141	15.16549	-90.85256	323
+canillas	0	Canillas	963	40.46396	-3.63625	430
+	1	Canillas de Aceituno	947	36.87303	-4.08254	335
+canillas de abajo	0	Canillas de Abajo	959	40.92266	-5.92905	205
+canillas de aceituna	1	Canillas de Aceituno	947	36.87303	-4.08254	335
+canillas de aceituno	0	Canillas de Aceituno	947	36.87303	-4.08254	335
+canillas de albaida	0	Canillas de Albaida	947	36.84665	-3.98678	291
+canillas de esgueva	0	Canillas de Esgueva	959	41.75464	-4.12502	206
+canillas de rio tuerto	0	Canillas de Río Tuerto	961	42.3995	-2.84091	100
+canillejas	0	Canillejas	963	40.44838	-3.60849	416
+	2	San Blas-Canillejas	963	40.43893	-3.61537	490
+canillo	0	Canillo	1	42.5676	1.59756	352
+caninae	1	Canindé	365	-4.35889	-39.31167	489
+caninde	0	Canindé	365	-4.35889	-39.31167	489
+	1	Canindé de São Francisco	371	-9.66	-37.78944	443
+	2	Conceição do Canindé	367	-7.87778	-41.59694	369
+caninde de sao francisco	0	Canindé de São Francisco	371	-9.66	-37.78944	443
+caningay	0	Caningay	2547	9.8297	122.6442	352
+caninium	1	Canino	1469	42.46592	11.75294	369
+canino	0	Canino	1469	42.46592	11.75294	369
+caninu	1	Canino	1469	42.46592	11.75294	369
+canis	0	Canis	2494	-10.3383	-77.17112	283
+canis cio	1	Canischio	1467	45.37485	7.59621	245
+canischio	0	Canischio	1467	45.37485	7.59621	245
+canisikek	1	Athens	3645	42.26036	-73.80957	321
+canisteo	0	Canisteo	3645	42.27035	-77.60582	335
+canistro inferiore	0	Canistro Inferiore	1471	41.94101	13.41194	287
+canita	0	Cañita	2488	9.22236	-78.89509	281
+canitar	0	Canitar	373	-23.00639	-49.78333	380
+canitas	1	Cañitas de Felipe Pescador	2289	23.60684	-102.72627	379
+canitas de felipe pescador	0	Cañitas de Felipe Pescador	2289	23.60684	-102.72627	379
+caniya	1	Canillá	1141	15.16549	-90.85256	323
+canizal	0	Cañizal	959	41.16654	-5.36828	278
+canizar	0	Cañizar	951	40.76763	-3.06399	206
+canizar del olivar	0	Cañizar del Olivar	956	40.81622	-0.64567	208
+canizares	0	Cañizares	951	40.5187	-2.19201	278
+canizo	0	Cañizo	959	41.76955	-5.50199	251
+caniግcuni	1	Changchun	639	43.88	125.32278	676
+caniግsha	1	Changsha	623	28.19874	112.97087	649
+caniግwoni	1	Changwon	1678	35.22806	128.68111	601
+canjala	0	Canjala	112	-12.00961	13.96989	100
+canjam	1	Ganjām	1387	19.38705	85.05079	407
+canjaralis	1	Chañaral	590	-26.34298	-70.61648	100
+canjayar	0	Canjáyar	947	37.00959	-2.73943	320
+canje	2	Acuitzio del Canje	2294	19.49639	-101.33294	383
+canjulao	0	Canjulao	2550	9.6605	124.3532	343
+canka	1	Geghanist	86	40.68467	44.02333	309
+cankaya	0	Çankaya	3478	39.9179	32.86268	590
+canki tapa	1	Geghanist	86	40.68467	44.02333	309
+cankiri	0	Çankırı	3515	40.59995	33.6153	496
+cankli	1	Çengilli	3527	40.12434	42.915	312
+cankoey	1	Dzhankoy	3586	45.7131	34.39273	462
+cankova	0	Cankova	3150	46.72028	16.02245	266
+cankoy	1	Dzhankoy	3586	45.7131	34.39273	462
+cankt peterburg	1	Saint Petersburg	2778	59.93863	30.31413	673
+cankuzo	0	Cankuzo	311	-3.2186	30.5528	375
+canlaon	0	Canlaon	2550	10.38697	123.2227	465
+canlaon city	1	Canlaon	2550	10.38697	123.2227	465
+canley heights	0	Canley Heights	155	-33.88262	150.92408	374
+canley vale	0	Canley Vale	155	-33.88657	150.94802	371
+canmaya	1	Canmaya Diot	2550	9.9384	124.0942	342
+canmaya diot	0	Canmaya Diot	2550	9.9384	124.0942	342
+canmore	0	Canmore	468	51.08335	-115.35206	415
+canna	0	Canna	1456	40.09484	16.50378	289
+canna brava	1	Ribeira do Pombal	369	-10.83444	-38.53583	473
+	1	Taquarana	366	-9.645	-36.49722	429
+canna brava do miranda	1	Canarana	369	-11.68472	-41.76889	442
+canna verde	1	Cana Verde	378	-21.02083	-45.18194	372
+cannabrava dos goncalves	1	Uibaí	369	-11.33694	-42.1325	413
+cannalonga	0	Cannalonga	1461	40.24461	15.29325	299
+cannanore	1	Kannur	1379	11.86752	75.35763	480
+cannapatna	1	Channapatna	1370	12.65143	77.20672	486
+cannara	0	Cannara	1475	42.9954	12.58202	346
+cannas de senhorin	1	Canas de Senhorim	2681	40.50012	-7.89874	355
+cannat	2	Saint-Cannat	1026	43.62132	5.2981	369
+cannavieiras	1	Canavieiras	369	-15.675	-38.94722	451
+cannawurf	1	Kannawurf	744	51.26667	11.13333	271
+cannekonkan	1	New Castle	3620	39.65948	-75.56359	373
+cannelsburg	1	Cannelton	3622	37.91144	-86.74443	318
+cannelton	0	Cannelton	3622	37.91144	-86.74443	318
+cannelton heights	1	Cannelton	3622	37.91144	-86.74443	318
+canner	2	Kédange-sur-Canner	1018	49.30887	6.33805	306
+cannero	1	Cannero Riviera	1467	46.022	8.67933	297
+cannero riviera	0	Cannero Riviera	1467	46.022	8.67933	297
+cannes	0	Cannes	1026	43.55135	7.01275	487
+cannes brulees	1	Kenner	3625	29.99409	-90.24174	483
+cannes ecluse	0	Cannes-Écluse	1024	48.36303	2.98748	346
+cannet	1	Le Cannet	1026	43.57662	7.01912	464
+cannet des maures	1	Le Cannet-des-Maures	1026	43.39236	6.33966	360
+canneto	0	Canneto	1458	38.49505	14.96037	332
+	0	Canneto	1466	45.05116	9.28101	261
+	1	Canneto sull'Oglio	1466	45.15163	10.38282	360
+canneto pavese	0	Canneto Pavese	1466	45.05046	9.27876	313
+canneto sulloglio	0	Canneto sull'Oglio	1466	45.15163	10.38282	360
+canning	0	Canning	1385	22.31399	88.66508	462
+	0	Canning	114	-34.86398	-58.50242	416
+canning town	0	Canning Town	1038	51.51363	0.01948	463
+	1	Canning	1385	22.31399	88.66508	462
+canning vale	0	Canning Vale	151	-32.05799	115.91814	424
+cannington	0	Cannington	151	-32.01625	115.93648	347
+	2	East Cannington	151	-32.0098	115.95503	343
+cannizzaro favara	0	Cannizzaro-Favara	1458	38.06163	13.27167	311
+cannobio	0	Cannobio	1467	46.06233	8.69628	365
+cannock	0	Cannock	1038	52.69045	-2.03085	494
+cannole	0	Cannole	1460	40.16592	18.36456	322
+cannon air force base	0	Cannon Air Force Base	3657	34.39689	-103.32444	335
+cannon air force base cdp	1	Cannon Air Force Base	3657	34.39689	-103.32444	335
+cannon beach	0	Cannon Beach	3665	45.89177	-123.96153	323
+cannon falls	0	Cannon Falls	3649	44.50691	-92.90548	361
+cannon hill	0	Cannon Hill	154	-27.47237	153.09475	344
+cannonberry	1	Canonsburg	3639	40.26257	-80.18728	395
+cannonburg	1	Canonsburg	3639	40.26257	-80.18728	395
+cannons creek	0	Cannons Creek	2456	-41.13992	174.86655	367
+cannonsboro	1	Canonsburg	3639	40.26257	-80.18728	395
+cannonsburg	1	Canonsburg	3639	40.26257	-80.18728	395
+cannonsburgh	1	Murfreesboro	3629	35.84562	-86.39027	522
+cannonvale	0	Cannonvale	154	-20.27681	148.69759	379
+cano	0	Cano	2679	38.96234	-7.75896	303
+	1	Kano	2360	12.00012	8.51672	669
+	2	Túxpam de Rodríguez Cano	2271	20.95777	-97.40805	493
+	2	Rincón del Cano	2286	21.05927	-100.24141	313
+	2	El Caño	2484	8.40784	-80.51722	306
+	2	Aldea del Cano	948	39.28874	-6.31806	288
+canoa	0	Canoa	2489	8.43858	-81.77933	349
+	0	Canoa	791	18.35499	-71.15851	338
+	0	Canoa	884	-0.4638	-80.4545	100
+	1	San Miguel Canoa	2272	19.15194	-98.10306	417
+	2	Capão da Canoa	380	-29.74556	-50.00972	480
+	2	Lagoa da Canoa	366	-9.82972	-36.73778	428
+	2	Paso Canoa	2275	18.01274	-96.23786	307
+canoa saquina	1	Nuevo Lima	2495	-7.09958	-76.47195	100
+canoalan	1	Canaoalan	2548	16.02902	120.29641	360
+canoan	1	Larena	2550	9.24528	123.59389	100
+canoas	0	Canoas	380	-29.91778	-51.18361	552
+	0	Canoas	676	8.53305	-82.83844	366
+canoas arriba	2	Paso Canoas Arriba	2483	8.56516	-82.82214	304
+canobbio	0	Canobbio	556	46.03592	8.96605	327
+canobi	1	Canobbio	556	46.03592	8.96605	327
+canocotan	1	Corocotan	2556	7.3998	125.7727	396
+canoe	0	Canoe	467	50.75	-119.23333	304
+canoebi	1	Canobbio	556	46.03592	8.96605	327
+canoes	1	Canohès	1027	42.65192	2.83418	368
+canoga park	0	Canoga Park	3656	34.20112	-118.59814	448
+canogan	1	Clarin	2550	9.9616	124.0252	351
+canohes	0	Canohès	1027	42.65192	2.83418	368
+canoinhas	0	Canoinhas	374	-26.17722	-50.39	474
+canokia	1	Cahokia	3633	38.57088	-90.19011	416
+canolo	0	Canolo	1456	38.31497	16.1999	236
+canomoy	0	Canomoy	2559	12.15735	123.27011	344
+canon	0	Canon	1023	49.0738	-0.09219	369
+	1	Black Canyon City	3655	34.07087	-112.15071	345
+canon city	0	Cañon City	3659	38.44098	-105.24245	422
+canon ridge	0	Canon Ridge	468	53.57873	-113.37889	301
+canonbury	0	Canonbury	1038	51.54339	-0.0912	378
+canones	2	Panales Jamaica (Cañones)	2286	20.29556	-100.82306	335
+canonica	0	Canonica	1466	45.65587	9.28749	327
+canonica dadda	0	Canonica d'Adda	1466	45.57568	9.54165	361
+canonja	2	La Canonja	964	41.1211	1.18065	377
+canonsburg	0	Canonsburg	3639	40.26257	-80.18728	395
+canora	0	Canora	473	51.63328	-102.43425	331
+	0	Canora	468	53.54167	-113.58333	322
+canos	2	Los Caños	2298	21.78167	-102.4675	306
+	2	Samir de los Caños	959	41.6728	-6.16415	236
+	2	Matilla de los Caños	959	41.54818	-4.96761	209
+canos a madrazo	1	Carlos A. Madrazo	2279	18.50172	-88.52508	326
+canos del rio	2	Matilla de los Caños del Río	959	40.82539	-5.94276	284
+canosa de pulla	1	Canosa di Puglia	1460	41.21954	16.06768	448
+canosa di puglia	0	Canosa di Puglia	1460	41.21954	16.06768	448
+canosa sannita	0	Canosa Sannita	1471	42.29629	14.30514	296
+canosio	0	Canosio	1467	44.45583	7.08272	171
+canossa	0	Canossa	468	53.634	-113.52036	321
+canourgue	2	La Canourgue	1027	44.43252	3.21439	333
+canova san zeno	0	Canova-San Zeno	1466	45.72116	9.4003	369
+canovanas	0	Canovanas	2609	18.3751	-65.89934	393
+canove di roana	0	Canove di Roana	1462	45.8635	11.4735	311
+canovellas	1	Canovelles	964	41.61667	2.28333	421
+canovelles	0	Canovelles	964	41.61667	2.28333	421
+canoves	1	Cànoves i Samalús	964	41.68333	2.35	338
+canoves i samalus	0	Cànoves i Samalús	964	41.68333	2.35	338
+canowindra	0	Canowindra	155	-33.56247	148.66434	336
+canquintu	1	Kankintú	2489	8.84627	-81.81272	309
+canredondo	0	Canredondo	951	40.81257	-2.49377	211
+canrobert	1	Oum el Bouaghi	851	35.87541	7.11353	483
+canroma	0	Canroma	2547	10.3606	122.879	334
+cansa	1	Changsha	623	28.19874	112.97087	649
+cansahcab	0	Cansahcab	2278	21.158	-89.10214	363
+cansalongon	1	Cansolungon	2547	10.151	122.9978	338
+cansancao	0	Cansanção	369	-10.66722	-39.49917	457
+cansano	0	Cansano	1471	42.0035	14.01341	246
+cansecos	2	Heroica San Martín de los Cansecos	2275	16.65647	-96.7287	292
+cansilayan	0	Cansilayan	2547	10.55976	123.0184	358
+cansler	1	Sulligent	3617	33.90177	-88.13448	327
+cansolungon	0	Cansolungon	2547	10.151	122.9978	338
+cansuje	0	Cansuje	2550	9.92314	123.49629	339
+cansulungon hacienda	1	Cansolungon	2547	10.151	122.9978	338
+cant	1	Zandt	747	49.15	12.73333	328
+canta	0	Cantá	372	2.61028	-60.5975	427
+	0	Çanta	3503	41.07897	28.08323	374
+	0	Canta	2507	-11.46722	-76.62417	100
+cantabrana	0	Cantabrana	959	42.73422	-3.46704	167
+cantabria	0	Cantabria	2294	19.83867	-101.72644	329
+cantabrigia	1	Cambridge	1038	52.2	0.11667	516
+	1	Cambridge	3642	42.3751	-71.10561	504
+cantagallo	0	Cantagallo	646	7.37926	-73.9155	384
+	0	Cantagallo	959	40.37239	-5.8189	241
+	0	Cantagallo	1470	44.02205	11.07971	185
+	1	Cantagalo	377	-21.98111	-42.36806	430
+cantagallo vald	1	Cantagallo	1470	44.02205	11.07971	185
+cantagallus	1	Cantagallo	1470	44.02205	11.07971	185
+cantagalo	0	Cantagalo	377	-21.98111	-42.36806	430
+	0	Cantagalo	376	-25.37444	-52.12639	413
+	0	Cantagalo	378	-18.52583	-42.62694	360
+	1	Cantagallo	1470	44.02205	11.07971	185
+cantagnenuova	1	Catenanuova	1458	37.56876	14.69076	365
+cantagrillo casalguidi	0	Cantagrillo-Casalguidi	1470	43.86937	10.91386	382
+cantakoy	1	Çanta	3503	41.07897	28.08323	374
+cantalapiedra	0	Cantalapiedra	959	41.1263	-5.18351	309
+cantalejo	0	Cantalejo	959	41.2576	-3.92791	357
+cantalice	0	Cantalice	1469	42.46458	12.90461	271
+cantallops	0	Cantallops	964	42.42216	2.92524	245
+cantalojas	0	Cantalojas	951	41.23472	-3.24629	218
+cantalojos	1	Cantalejo	959	41.2576	-3.92791	357
+cantalpino	0	Cantalpino	959	41.05341	-5.33045	303
+cantalupa	0	Cantalupa	1467	44.94594	7.33032	332
+cantalupo	0	Cantalupo	1466	45.57813	8.98261	343
+	1	Cantalupo in Sabina	1469	42.30689	12.64513	311
+cantalupo del sannio	1	Cantalupo nel Sannio	1473	41.52182	14.39292	234
+cantalupo in sabina	0	Cantalupo in Sabina	1469	42.30689	12.64513	311
+cantalupo ligure	0	Cantalupo Ligure	1467	44.71811	9.04575	229
+cantalupo nel sannio	0	Cantalupo nel Sannio	1473	41.52182	14.39292	234
+cantalupo sabino	1	Cantalupo in Sabina	1469	42.30689	12.64513	311
+cantaluva	1	Cantalupa	1467	44.94594	7.33032	332
+cantamayec	0	Cantamayec	2278	20.47008	-89.08144	323
+cantamayeco	1	Cantamayec	2278	20.47008	-89.08144	323
+cantanhede	0	Cantanhede	362	-3.63333	-44.37667	434
+	0	Cantanhede	2688	40.34671	-8.59419	387
+cantanyans	1	Kittanning	3639	40.81645	-79.52199	359
+cantao	1	Guangzhou	634	23.11667	113.25	727

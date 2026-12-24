@@ -1,0 +1,1344 @@
+#9b12d0181f73
+garden	1	Hawarden	3648	42.99582	-96.48531	341
+	2	Winter Garden	3621	28.56528	-81.58618	461
+	2	Whampoa Garden	1207	22.30534	114.18936	448
+	2	Serangoon Garden	2950	1.36389	103.8575	426
+	2	City Garden	1209	22.28997	114.19259	418
+	2	Charming Garden	1204	22.31382	114.1647	405
+	2	Tsui Chuk Garden	1205	22.34639	114.18766	400
+	2	Fullview Garden	1209	22.26251	114.25191	396
+	2	Rhythm Garden	1205	22.33617	114.20272	395
+	2	Anle Garden	634	22.58182	113.89905	395
+	2	Aldrich Garden	1209	22.28082	114.22857	394
+	2	Karbala Tea Garden	1385	26.7938	89.07049	390
+	2	Harmony Garden	1209	22.26573	114.2487	383
+	2	Grand View Garden	1205	22.34132	114.20779	382
+	2	Banyan Garden	1202	22.3346	114.14797	381
+	2	Kornhill Garden	1209	22.2853	114.21601	375
+	2	Tasti Tea Garden	1385	26.64818	89.1465	375
+	2	Old Fig Garden	3656	36.79885	-119.80515	373
+	2	Cheerful Garden	1209	22.263	114.25063	373
+	2	Weisi Science & Technology Garden	634	22.68472	113.7823	370
+	2	Pleasant Garden	3636	35.96208	-79.76225	367
+	2	New Jade Garden	1209	22.26376	114.23685	365
+	2	Prosperous Garden	1204	22.31009	114.16829	361
+	2	Bedford Garden	1209	22.28962	114.20454	360
+	2	Kai Tak Garden	1205	22.3378	114.19461	360
+	2	Fortress Garden	1209	22.28744	114.19411	359
+	2	Academy Garden	3639	40.06178	-74.99628	344
+	2	Spring Garden	471	44.64155	-63.58249	335
+	2	Home Garden	3656	36.30328	-119.63624	325
+	2	Cambridge Garden	476	47.54469	-52.7576	317
+	2	Zhongshang Garden	634	22.5551	113.9002	308
+garden acres	0	Garden Acres	3656	37.96381	-121.22939	403
+garden city	0	Garden City	3644	42.32559	-83.33104	443
+	0	Garden City	3623	37.97169	-100.87266	443
+	0	Garden City	3645	40.72677	-73.6343	435
+	0	Garden City	3661	43.62211	-116.23817	406
+	0	Garden City	3628	33.59295	-79.00865	396
+	0	Garden City	3632	32.11437	-81.154	395
+	0	Garden City	467	49.16711	-123.12178	347
+	0	Garden City	3634	38.56112	-94.19133	321
+	0	Garden City	3618	31.86402	-101.48123	254
+	0	Garden City	2919	15.6108	32.5653	100
+	1	Singapore	2953	1.28967	103.85007	705
+	1	Ḩadā’iq al Qubbah	930	30.08843	31.28351	523
+	1	Welwyn Garden City	1038	51.80174	-0.20691	471
+	1	Challis	3661	44.50464	-114.23173	302
+	2	Letchworth Garden City	1038	51.97938	-0.22664	453
+	2	East Garden City	3645	40.73083	-73.59806	379
+garden city park	0	Garden City Park	3645	40.74093	-73.66263	389
+garden city south	0	Garden City South	3645	40.71232	-73.66096	361
+garden court	0	Garden Court	3639	39.95309	-75.22141	316
+garden creek	0	Garden Creek	477	45.96397	-66.70717	284
+garden ejkers	1	Garden Acres	3656	37.96381	-121.22939	403
+garden goum vitford	1	Garden Home-Whitford	3665	45.464	-122.75891	383
+garden grouv	1	Garden Grove	3656	33.77391	-117.94145	524
+garden grov	1	Garden Grove	3656	33.77391	-117.94145	524
+garden grovas	1	Garden Grove	3656	33.77391	-117.94145	524
+garden grove	0	Garden Grove	3656	33.77391	-117.94145	524
+garden home whitford	0	Garden Home-Whitford	3665	45.464	-122.75891	383
+garden home whitford cdp	1	Garden Home-Whitford	3665	45.464	-122.75891	383
+garden homes	2	Parkway Garden Homes	3633	41.77782	-87.61703	300
+garden island	0	Garden Island	151	-32.24264	115.69505	320
+garden khoum vitford	1	Garden Home-Whitford	3665	45.464	-122.75891	383
+garden koart	1	Garden Court	3639	39.95309	-75.22141	316
+garden ridge	0	Garden Ridge	3618	29.63467	-98.30529	359
+	2	Walsh Acres-Lakeridge-Garden Ridge	473	50.49703	-104.65663	382
+garden ridz	1	Garden Ridge	3618	29.63467	-98.30529	359
+garden ridzh	1	Garden Ridge	3618	29.63467	-98.30529	359
+garden siti	1	Garden City	3644	42.32559	-83.33104	443
+	1	Garden City	3623	37.97169	-100.87266	443
+	1	Garden City	3645	40.72677	-73.6343	435
+	1	Garden City	3661	43.62211	-116.23817	406
+	1	Garden City	3628	33.59295	-79.00865	396
+	1	Garden City	3632	32.11437	-81.154	395
+	1	Garden City	3634	38.56112	-94.19133	321
+	1	Garden City	3618	31.86402	-101.48123	254
+garden siti park	1	Garden City Park	3645	40.74093	-73.66263	389
+garden siti saut	1	Garden City South	3645	40.71232	-73.66096	361
+garden suburb	0	Garden Suburb	155	-32.94368	151.68085	298
+garden view	0	Garden View	3639	41.25424	-77.04608	340
+garden village	0	Garden Village	467	49.23333	-123	370
+garden vju	1	Garden View	3639	41.25424	-77.04608	340
+garden vuju	1	Garden View	3639	41.25424	-77.04608	340
+gardena	0	Gardena	3656	33.88835	-118.30896	478
+	2	Ponte Gardena	1468	46.59712	11.53088	222
+gardenberg	1	Hardenberg	2407	52.57583	6.61944	476
+gardendale	0	Gardendale	3617	33.6601	-86.81277	414
+	0	Gardendale	3618	32.0204	-102.38015	320	Ector County
+	0	Gardendale	3618	28.51693	-99.21614	310	La Salle County
+gardendejl	1	Gardendale	3617	33.6601	-86.81277	414
+	1	Gardendale	3618	32.0204	-102.38015	320	Ector County
+	1	Gardendale	3618	28.51693	-99.21614	310	La Salle County
+gardengrove	1	Garden Grove	3656	33.77391	-117.94145	524
+gardens	2	Miami Gardens	3621	25.94204	-80.2456	505	Miami-Dade County
+	2	Palm Beach Gardens	3621	26.82339	-80.13865	472
+	2	Bell Gardens	3656	33.96529	-118.15146	463
+	2	Hialeah Gardens	3621	25.8651	-80.3245	438
+	2	South Portland Gardens	3643	43.63897	-70.31533	438
+	2	Winter Gardens	3656	32.83116	-116.93336	431
+	2	Bayshore Gardens	3621	27.42532	-82.59038	421
+	2	Springfield Gardens	3645	40.66312	-73.76221	418
+	2	Hawaiian Gardens	3656	33.8314	-118.07284	416
+	2	Bradley Gardens	3637	40.56288	-74.6546	415
+	2	Home Gardens	3656	33.87807	-117.52088	406
+	2	North Andrews Gardens	3621	26.19147	-80.14421	400
+	2	Kew Gardens	3645	40.71427	-73.83097	398
+	2	Cypress Gardens	3621	27.99391	-81.69008	395
+	2	Omega Gardens	1693	19.29239	-81.32675	393
+	2	Parafield Gardens	152	-34.78254	138.61077	393
+	2	Tropical Gardens	1693	19.29124	-81.34894	388
+	2	Venice Gardens	3621	27.07311	-82.4076	385
+	2	Chong Chien Court - Wyler Gardens	1207	22.31811	114.19205	383
+	2	Mountain View Gardens	1486	17.98559	-76.76714	371
+	2	Norman Gardens	154	-23.33044	150.52747	370
+	2	Stanhope Gardens	155	-33.72206	150.92597	366
+	2	Central Gardens	3618	29.99549	-94.01406	364
+	2	University Gardens	3645	40.77732	-73.72263	363
+	2	Armistead Gardens	3626	39.30177	-76.54941	358
+	2	Amity Gardens	3639	40.27426	-75.73519	353
+	2	Eastlawn Gardens	3639	40.75065	-75.29573	352
+	2	Kiniski Gardens	468	53.47503	-113.40121	352
+	2	Aspendale Gardens	156	-38.02277	145.11798	351
+	2	Fulham Gardens	152	-34.91483	138.51324	348
+	2	Pokfulam Gardens	1201	22.25776	114.13751	348
+	2	Tea Gardens	155	-32.66351	152.15404	345
+	2	Windsor Gardens	152	-34.86538	138.64703	342
+	2	Healthy Gardens	1209	22.29153	114.20387	341
+	2	Virginia Gardens	3621	25.81038	-80.30227	340
+	2	Roosevelt Gardens	3621	26.14087	-80.18027	339
+	2	Dalworthington Gardens	3618	32.70291	-97.15529	338
+	2	Dalton Gardens	3661	47.72963	-116.77019	338
+	2	Mission Gardens	474	49.89012	-97.03957	334
+	2	Acacia Gardens	155	-33.73159	150.91636	328
+	2	Royal Gardens	468	53.47917	-113.52778	324
+	2	Colonel Light Gardens	152	-34.98628	138.59746	321
+	2	Victory Gardens	3637	40.87593	-74.54238	319
+	2	Seacombe Gardens	152	-35.02336	138.5458	317
+	2	Dover Gardens	152	-35.024	138.53695	315
+	2	Miami Gardens	3621	25.97981	-80.20255	313	Broward County
+	2	Toorak Gardens	152	-34.93478	138.63639	312
+	2	Boulevard Gardens	3621	26.12326	-80.17997	311
+	2	Brander Gardens	468	53.49583	-113.57778	309
+	2	Novar Gardens	152	-34.96626	138.53256	309
+	2	Great Neck Gardens	3645	40.79722	-73.72389	308
+	2	Birmingham Gardens	155	-32.89368	151.69009	308
+	2	Kensington Gardens	152	-34.92582	138.66145	308
+	2	Woodville Gardens	152	-34.86788	138.54798	308
+	2	Belgian Gardens	154	-19.24507	146.79455	306
+	2	Weeki Wachee Gardens	3621	28.53361	-82.62954	306
+	2	Clarence Gardens	152	-34.97539	138.57983	306
+	2	Cambridge Gardens	155	-33.73801	150.72075	300
+	2	Allenby Gardens	152	-34.89766	138.55425	297
+	2	Evanston Gardens	152	-34.62323	138.72166	297
+	2	Aspen Gardens	468	53.475	-113.54444	292
+	2	Lake Gardens	156	-37.54632	143.81653	291
+	2	Hampstead Gardens	152	-34.87448	138.62881	284
+	2	Trinity Gardens	152	-34.91438	138.64141	279
+gardens hills	2	Kew Gardens Hills	3645	40.73002	-73.8234	427
+gardens lakeside	2	Ednor Gardens-Lakeside	3626	39.33314	-76.5967	339
+gardenurbo	1	Garden City	3644	42.32559	-83.33104	443
+garder	1	Gardere	3625	30.34575	-91.14011	402
+gardere	0	Gardere	3625	30.34575	-91.14011	402
+garderen	0	Garderen	2411	52.23083	5.71389	312
+garders	1	Gardere	3625	30.34575	-91.14011	402
+gardesstaden	1	Kaartinkaupunki	989	60.16501	24.94692	282
+gardeyz	1	Gardez	23	33.59744	69.22592	502
+gardez	0	Gardez	23	33.59744	69.22592	502
+gardgajm	1	Hardheim	748	49.61194	9.47194	388
+gardhiki	1	Pelasgía	1127	38.94813	22.8398	338
+gardhiwala	1	Garhdiwāla	1383	31.74147	75.75567	388
+gardi	1	Garður	1451	64.07055	-22.6513	315
+gardien	2	L'Ange-Gardien	470	46.91976	-71.08253	356
+	2	Ange-Gardien	470	45.35008	-72.93244	339
+gardigiano	2	Peseggia-Gardigiano	1462	45.56167	12.17944	368
+gardiki	1	Pelasgía	1127	38.94813	22.8398	338
+	1	Kardhiq	71	40.12167	20.0275	100
+gardina	1	Gardena	3656	33.88835	-118.30896	478
+gardinas	1	Hrodna	454	53.6758	23.82887	556
+gardinehr	1	Gardiner	3643	44.23007	-69.77532	375
+gardiner	0	Gardiner	3643	44.23007	-69.77532	375
+	1	Gardner	3633	41.18559	-88.30978	316
+gardiners meadowbrook	0	Gardiners/Meadowbrook	469	44.2459	-76.56203	355
+garding	0	Garding	756	54.33056	8.78056	349
+gardinivci	1	Gardinovci	2776	45.20359	20.13558	318
+gardinovacz	1	Gardinovci	2776	45.20359	20.13558	318
+gardinovaz	1	Gardinovci	2776	45.20359	20.13558	318
+gardinovce	1	Gardinovci	2776	45.20359	20.13558	318
+gardinovci	0	Gardinovci	2776	45.20359	20.13558	318
+gardinovcze	1	Gardinovci	2776	45.20359	20.13558	318
+gardiole	2	Vic-la-Gardiole	1027	43.4908	3.7975	344
+gardivill	1	Hardeeville	3628	32.28714	-81.08067	373
+gardiz	1	Gardez	23	33.59744	69.22592	502
+gardnehr	1	Gardner	3642	42.57509	-71.99813	431
+gardnehrvill	1	Gardnerville	3660	38.9413	-119.74962	375
+gardner	0	Gardner	3623	38.81084	-94.92719	432
+	0	Gardner	3642	42.57509	-71.99813	431
+	0	Gardner	3633	41.18559	-88.30978	316
+	2	Glen Gardner	3637	40.69677	-74.94072	322
+gardner centre	1	Gardner	3642	42.57509	-71.99813	431
+gardners station	1	Garner	3636	35.71126	-78.61417	445
+gardnertaun	1	Gardnertown	3645	41.53509	-74.07014	364
+gardnertown	0	Gardnertown	3645	41.53509	-74.07014	364
+gardnervil	1	Gardnerville	3660	38.9413	-119.74962	375
+gardnervill	1	Gardnerville	3660	38.9413	-119.74962	375
+gardnervill ranchos	1	Gardnerville Ranchos	3660	38.88824	-119.74129	405
+gardnerville	0	Gardnerville	3660	38.9413	-119.74962	375
+gardnerville ranchos	0	Gardnerville Ranchos	3660	38.88824	-119.74129	405
+gardola	0	Gardola	1466	45.7418	10.71871	280
+gardon	1	Gurdon	3630	33.92094	-93.15406	333
+	1	Gardonne	1015	44.83629	0.33259	318
+	2	Les Salles-du-Gardon	1027	44.20675	4.03469	345
+gardona	1	Gardonne	1015	44.83629	0.33259	318
+	1	Gordona	1466	46.29176	9.367	316
+gardone riviera	0	Gardone Riviera	1466	45.62396	10.56682	332
+gardone val trompia	0	Gardone Val Trompia	1466	45.69137	10.18635	401
+gardonn	1	Gardonne	1015	44.83629	0.33259	318
+gardonne	0	Gardonne	1015	44.83629	0.33259	318
+gardony	0	Gárdony	1280	47.20942	18.63607	391
+gardouch	0	Gardouch	1027	43.39073	1.68406	305
+gardsbacka	1	Kontula	989	60.23764	25.08393	385
+gardsten	0	Gårdsten	2935	57.8048	12.02883	390
+gardun grouv	1	Garden Grove	3656	33.77391	-117.94145	524
+gardun siti	1	Garden City	3661	43.62211	-116.23817	406
+gardur	0	Garður	1451	64.07055	-22.6513	315
+gardutanjak	0	Gardutanjak	1322	-6.3133	106.1013	100
+gardzdai	1	Gargždai	1806	55.70951	21.39441	422
+gardziec	1	Gartz	753	53.20829	14.39226	340
+gare	0	Gare	1024	48.83337	2.37513	488
+	0	Gare	1818	49.60175	6.12971	376
+	2	Souza Gare	602	4.2344	9.6164	440
+	2	Yapo-Gare	578	5.79742	-4.13774	335
+	2	Capdenac-Gare	1027	44.57567	2.08079	304
+gareh mosalla	1	Qarah Moşallá	1445	37.55941	56.87765	312
+garein	1	Seyah Cheshmeh	1422	39.06508	44.38416	425
+garejp	1	Garyp	2410	53.16667	5.96667	327
+garel	1	Garrel	754	52.95483	8.02635	409
+garelo	1	Goth Garelo	2566	27.43521	68.07572	384
+garelochhead	0	Garelochhead	1039	56.08203	-4.82909	333
+garenna columbae	1	La Garenne-Colombes	1024	48.90472	2.2469	442
+garenne	2	Villeneuve-la-Garenne	1024	48.93935	2.31478	434
+garenne colombes	2	La Garenne-Colombes	1024	48.90472	2.2469	442
+garennes	1	Garennes-sur-Eure	1023	48.91116	1.43836	326
+garennes sur eure	0	Garennes-sur-Eure	1023	48.91116	1.43836	326
+gareoult	0	Garéoult	1026	43.32833	6.04616	372
+garer quartier	1	Gare	1818	49.60175	6.12971	376
+gares	1	Puente la Reina	958	42.67291	-1.81412	341
+gareshnica	1	Garešnica	1240	45.57444	16.94139	352
+gareshnicja	1	Garešnica	1240	45.57444	16.94139	352
+gareshnitsa	1	Garešnica	1240	45.57444	16.94139	352
+garesnica	0	Garešnica	1240	45.57444	16.94139	352
+garesnicza	1	Garešnica	1240	45.57444	16.94139	352
+garessio	0	Garessio	1467	44.20705	8.01778	342
+garetson	1	Garretson	3646	43.71747	-96.50282	308
+garetsvil	1	Garrettsville	3627	41.28422	-81.09649	337
+gareu	1	Garéoult	1026	43.32833	6.04616	372
+gareud	1	Garéoult	1026	43.32833	6.04616	372
+gareut	1	Garéoult	1026	43.32833	6.04616	372
+garewal	2	Kot Garewāl	1383	31.15216	75.84044	302
+garfagnana	2	Castelnuovo di Garfagnana	1470	44.1126	10.40518	370
+	2	San Romano in Garfagnana	1470	44.16945	10.3469	316
+	2	Castiglione di Garfagnana	1470	44.15248	10.41212	269
+garfett	2	Sebt Bni Garfett	1894	35.25796	-5.83334	405
+garfield	0	Garfield	3637	40.88149	-74.1132	450
+	0	Garfield	156	-38.08985	145.67502	324
+	0	Garfield	3618	30.18744	-97.55778	323
+garfield heights	0	Garfield Heights	3627	41.417	-81.60596	445
+garfield hts	1	Garfield Heights	3627	41.417	-81.60596	445
+garfield park	2	East Garfield Park	3633	41.88087	-87.70283	402
+	2	West Garfield Park	3633	41.88059	-87.72922	395
+garfild	1	Garfield	3637	40.88149	-74.1132	450
+	1	Garfield	156	-38.08985	145.67502	324
+	1	Garfield	3618	30.18744	-97.55778	323
+garfild gajts	1	Garfield Heights	3627	41.417	-81.60596	445
+garfild khajgs	1	Garfield Heights	3627	41.417	-81.60596	445
+garfild khajts	1	Garfield Heights	3627	41.417	-81.60596	445
+garfild khehjts	1	Garfield Heights	3627	41.417	-81.60596	445
+garforth	0	Garforth	1038	53.79173	-1.38067	417
+gargaccone	1	Gargazzone	1468	46.58456	11.20156	316
+gargacconeh	1	Gargazzone	1468	46.58456	11.20156	316
+gargacone	1	Gargazzone	1468	46.58456	11.20156	316
+gargagac	1	Kırkağaç	3452	39.10638	27.66925	434
+gargaj	1	Karkaj	1420	38.0364	46.4316	393
+gargalacul mic	1	Corbu	2760	44.38333	28.65	372
+gargaliani	1	Gargaliánoi	1123	37.06518	21.63809	384
+gargalianoi	0	Gargaliánoi	1123	37.06518	21.63809	384
+gargalic mic	1	Corbu	2760	44.38333	28.65	372
+gargaliku mik	1	Corbu	2760	44.38333	28.65	372
+gargallo	0	Gargallo	1467	45.72877	8.42533	327
+	0	Gargallo	956	40.83583	-0.58442	207
+	2	Priolo Gargallo	1458	37.15512	15.18248	407
+gargan	2	Livry-Gargan	1024	48.9193	2.54305	460
+garganbuy	1	Qānqarmeh	1424	37.01311	54.50634	334
+garganico	2	San Nicandro Garganico	1460	41.83844	15.56535	420
+	2	Rodi Garganico	1460	41.92745	15.88217	349
+	2	Rignano Garganico	1460	41.67934	15.58835	330
+gargano	2	Vico del Gargano	1460	41.89661	15.95682	386
+garganta	1	Tenente Ananias	364	-6.46765	-38.1794	404
+garganta de los montes	0	Garganta de los Montes	963	40.91992	-3.68375	257
+garganta del villar	0	Garganta del Villar	959	40.44965	-5.1042	181
+garganta la olla	0	Garganta la Olla	948	40.11049	-5.77665	307
+gargantilla	0	Gargantilla	948	40.24835	-5.92068	266
+gargantillo	0	Gargantillo	2288	20.01701	-105.3452	304
+gargantilo	1	Gargantillo	2288	20.01701	-105.3452	304
+gargar	0	Gargar	92	40.9577	44.44161	315
+gargaraw	1	Gagarawa	2379	12.40848	9.52881	406
+gargarawa	1	Gagarawa	2379	12.40848	9.52881	406
+gargas	0	Gargas	1026	43.90196	5.35814	350
+gargayo	1	Gargallo	956	40.83583	-0.58442	207
+gargazon	1	Gargazzone	1468	46.58456	11.20156	316
+gargazzone	0	Gargazzone	1468	46.58456	11.20156	316
+gargenville	0	Gargenville	1024	48.98802	1.81176	384
+garges	1	Garges-lès-Gonesse	1024	48.96791	2.39781	460
+garges les gonesse	0	Garges-lès-Gonesse	1024	48.96791	2.39781	460
+gargeswari	0	Gargeswari	1370	12.23921	76.89453	373
+gargezanum	1	Gargazzone	1468	46.58456	11.20156	316
+gargheghe	1	Cargeghe	1457	40.66894	8.61521	279
+gargnano	0	Gargnano	1466	45.68586	10.65869	335
+gargoor	1	Gargūr	1440	28.8712	51.0472	301
+gargrave	0	Gargrave	1038	53.98353	-2.10459	325
+garguera	0	Gargüera	948	40.0613	-5.92781	223
+gargur	0	Gargūr	1440	28.8712	51.0472	301
+gargur e meyan	1	Gargūr	1440	28.8712	51.0472	301
+gargur e mian	1	Gargūr	1440	28.8712	51.0472	301
+gargzdai	0	Gargždai	1806	55.70951	21.39441	422
+gargzdi	1	Gargždai	1806	55.70951	21.39441	422
+gargzdu	1	Gargždai	1806	55.70951	21.39441	422
+gargzhdaj	1	Gargždai	1806	55.70951	21.39441	422
+gargzhday	1	Gargždai	1806	55.70951	21.39441	422
+garh	2	Parādīp Garh	1387	20.31641	86.6085	493
+	2	Rakh Gadi Garh	1362	32.66923	74.83887	388
+garh maharaja	0	Garh Maharaja	2564	30.83383	71.90491	446
+garha brahman	0	Garha Brahman	1377	23.86873	77.35731	301
+garhakota	0	Garhākota	1377	23.7791	79.14321	452
+garhchiroh	1	Garhchiroli	1369	20.18061	80.00522	473
+garhchiroli	0	Garhchiroli	1369	20.18061	80.00522	473
+garhdiwala	0	Garhdiwāla	1383	31.74147	75.75567	388
+garhi	0	Garhi	1377	25.04486	79.68818	413
+	0	Garhi	1375	23.59014	74.14818	372
+	1	Garhi Pūkhta	1366	29.5498	77.30881	413
+	2	Maidan Garhi	1393	28.5003	77.20558	405
+garhi dupatta	0	Garhi Dupatta	2567	34.2256	73.6154	390
+garhi harsaru	0	Garhi Harsāru	1372	28.44515	76.93947	390
+garhi khairo	0	Garhi Khairo	2566	28.05717	67.97898	529
+garhi mahan singh	0	Garhi Māhān Singh	1383	31.11395	75.87873	309
+garhi pukhta	0	Garhi Pūkhta	1366	29.5498	77.30881	413
+garhi yasin	1	Garhiyasin	2566	27.90631	68.5121	417
+garhiyasin	0	Garhiyasin	2566	27.90631	68.5121	417
+garhmuktesar	0	Garhmuktesar	1366	28.78732	78.10214	457
+garho	1	Gharo	2566	24.74182	67.58534	429
+garhshankar	0	Garhshankar	1383	31.21537	76.14149	423
+garhwa	0	Garhwa	1389	24.16002	83.80755	466
+garhwal	1	Dugadda	1381	29.80673	78.61109	345
+gari	0	Gari	2825	59.43134	62.35038	350
+	1	Zaprudnya	2788	56.56667	37.43333	410
+gari yasin	1	Garhiyasin	2566	27.90631	68.5121	417
+garia	1	Wādrupnagar	1382	23.76644	83.20644	378
+gariaband	0	Gariāband	1382	20.63323	82.06221	402
+gariadhar	0	Gariadhar	1378	21.53889	71.57737	455
+garian	1	Gharyan	1881	32.17222	13.02028	456
+gariao	1	Gharyan	1881	32.17222	13.02028	456
+garibaldi	0	Garibaldi	380	-29.25611	-51.53361	455
+	1	Belmont	3636	35.24292	-81.0373	402
+	1	Anita Garibaldi	374	-27.68917	-51.13	392
+	2	Porto Garibaldi	1463	44.68123	12.23678	368
+garibaldi repubblica	0	Garibaldi Repubblica	1466	45.48292	9.19093	347
+garibuldi	1	Belmont	3636	35.24292	-81.0373	402
+gariche	2	Aserrío de Gariché	2483	8.48641	-82.78932	326
+garidech	0	Garidech	1027	43.71076	1.56036	303
+garideit	1	Garidech	1027	43.71076	1.56036	303
+garidesh	1	Garidech	1027	43.71076	1.56036	303
+garideዝ	1	Gardez	23	33.59744	69.22592	502
+gariep dam	0	Gariep Dam	3844	-30.60093	25.49501	328
+gariep damm	1	Gariep Dam	3844	-30.60093	25.49501	328
+gariepy	0	Gariepy	468	53.49167	-113.62083	298
+garies	0	Garies	3849	-30.56223	17.98905	100
+garigara	1	Carigara	2546	11.29811	124.67895	424
+garigliano	2	Sant'Ambrogio sul Garigliano	1469	41.39423	13.86891	280
+	2	Sant'Andrea del Garigliano	1469	41.36868	13.84198	272
+garigniacum	1	Guérigny	1025	47.08703	3.20182	340
+garijvill	1	Garyville	3625	30.05604	-90.61926	345
+garimellapadu	0	Garimellapadu	1367	17.53895	80.62246	380
+garimpo	1	Claraval	378	-20.4014	-47.28499	367
+garimpo das canoas	1	Claraval	378	-20.4014	-47.28499	367
+garin cebu	1	Cebu City	2550	10.31672	123.89071	598
+garin cockburn	1	City of Cockburn	151	-32.10261	115.84422	100
+garin imeong	1	Imeong Hamlet	2694	7.53134	134.52713	215
+garin melekeok	1	Melekeok Village	2692	7.49567	134.63671	245
+garin nangere	2	Sabon Garin Nangere	2382	11.84945	11.0733	100
+garin ngchesar	1	Ngchesar Hamlet	2695	7.46932	134.60991	249
+garin sonsorol	1	Sonsorol Village	2700	5.32608	132.21943	160
+garin tobi	1	Tobi Village	2699	3.00488	131.12168	173
+garino	0	Garino	1467	44.97325	7.61728	356
+garinoain	0	Garínoain	958	42.60036	-1.64434	267
+garinskoye	1	Gari	2825	59.43134	62.35038	350
+garipas	1	Garyp	2410	53.16667	5.96667	327
+garipce	0	Garipçe	3457	38.77072	30.35058	306
+garisa	1	Garissa	1598	-0.45275	39.64601	521
+garison	1	Garrison	3626	39.40594	-76.76053	395
+	1	Garrison	3650	47.65222	-101.41572	319
+garissa	0	Garissa	1598	-0.45275	39.64601	521
+garita	2	La Garita	2288	19.77538	-103.12213	303
+garivil	1	Garyville	3625	30.05604	-90.61926	345
+gariyadhar	1	Gariadhar	1378	21.53889	71.57737	455
+garjan	1	Gharyan	1881	32.17222	13.02028	456
+garjp	1	Garyp	2410	53.16667	5.96667	327
+garjvile	1	Garyville	3625	30.05604	-90.61926	345
+garkalne	0	Garkalne	1838	57.04486	24.41951	100
+garkema	1	Harkema	2410	53.18333	6.13333	364
+garkers ajlend	1	Harkers Island	3636	34.69516	-76.55937	309
+garkevand	1	Karkevand	1428	32.34244	51.44584	385
+garkhi khairo	1	Garhi Khairo	2566	28.05717	67.97898	529
+garkhing	1	Garching	747	48.24896	11.65101	425
+garkhing an der alc	1	Garching an der Alz	747	48.13451	12.58152	394
+garkhing baj mjunkhen	1	Garching	747	48.24896	11.65101	425
+garkhing kod minkhena	1	Garching	747	48.24896	11.65101	425
+garkhing na alce	1	Garching an der Alz	747	48.13451	12.58152	394
+garki	0	Garki	2379	12.43456	9.19028	100
+garko	0	Garko	2380	10.17506	11.16458	433
+	0	Garko	2360	11.64974	8.80328	100
+garkum	1	Gorinchem	2408	51.83652	4.97243	454
+garkushinci	1	Harkushyntsi	3595	49.93211	33.57207	315
+garkushintsy	1	Harkushyntsi	3595	49.93211	33.57207	315
+garla	1	Gardelegen	752	52.5252	11.39523	407
+garla mare	0	Gârla-Mare	2763	44.20917	22.775	372
+garlae	1	Gardelegen	752	52.5252	11.39523	407
+garlan	1	Harlan	3622	41.19616	-84.91969	322
+garland	0	Garland	3618	32.91262	-96.63888	537
+	0	Garland	3658	41.74104	-112.16162	339
+	0	Garland	3643	45.0384	-69.16032	302
+garland i texas	1	Garland	3618	32.91262	-96.63888	537
+garlanda	1	Garland	3618	32.91262	-96.63888	537
+garlandas	1	Garland	3618	32.91262	-96.63888	537
+garlasch	1	Garlasco	1466	45.1954	8.92314	394
+garlasco	0	Garlasco	1466	45.1954	8.92314	394
+garlascum	1	Garlasco	1466	45.1954	8.92314	394
+garlasko	1	Garlasco	1466	45.1954	8.92314	394
+garlate	0	Garlate	1466	45.81208	9.39964	342
+garlava	1	Garliava	1805	54.82139	23.8713	399
+garlele gazarii	1	Găzărie	2749	46.48928	26.51877	304
+garlem	1	Haarlem	2409	52.38084	4.63683	521
+	1	Harlem	3645	40.80788	-73.94542	477
+	1	Harlem	3621	26.73757	-80.9509	343
+garlem gajts	1	Harlem Heights	3621	26.51619	-81.92787	330
+garlem khajts	1	Harlem Heights	3621	26.51619	-81.92787	330
+garlen	1	Garlin	1015	43.56079	-0.27182	310
+garlend	1	Garland	3618	32.91262	-96.63888	537
+	1	Garland	3658	41.74104	-112.16162	339
+garlenda	0	Garlenda	1465	44.03325	8.09546	299
+garleni	0	Gârleni	2749	46.66667	26.8	324
+garlenii de sus	0	Gârlenii de Sus	2749	46.65414	26.79491	321
+garleva	1	Garliava	1805	54.82139	23.8713	399
+garli	1	Harleigh	3639	40.98064	-75.97131	305
+garliava	0	Garliava	1805	54.82139	23.8713	399
+garliavos	1	Garliava	1805	54.82139	23.8713	399
+garliciu	0	Gârliciu	2760	44.76667	28.08333	326
+garliciul	1	Gârliciu	2760	44.76667	28.08333	326
+garlin	0	Garlin	1015	43.56079	-0.27182	310
+garlingen	1	Harlingen	3618	26.19063	-97.6961	482
+	1	Harlingen	2410	53.17477	5.42244	421
+garlitos	0	Garlitos	948	38.88022	-5.04759	286
+garljava	1	Garliava	1805	54.82139	23.8713	399
+garlov	1	Harlow	1038	51.77655	0.11158	497
+garlstorf	0	Garlstorf	754	53.23728	10.10137	303
+garlyava	1	Garliava	1805	54.82139	23.8713	399
+garm	1	Rasht	3393	39.02871	70.37446	403
+	1	Ghurayd Gharamē	24	36.5222	70.79063	100
+garm darreh	0	Garm Darreh	1435	32.68887	50.81567	312
+	1	Garmdarreh	1430	35.74803	51.06865	436
+garmak	1	Ghormach	40	35.73062	63.78264	448
+garmasch partakurch	1	Garmisch-Partenkirchen	747	47.49209	11.09576	442
+garmaseh	1	Shorūdān	1428	32.5391	51.4892	349
+garmdarreh	0	Garmdarreh	1430	35.74803	51.06865	436
+	1	Garm Darreh	1435	32.68887	50.81567	312
+garmdarreh ye pain	1	Garmdarreh	1430	35.74803	51.06865	436
+garmeh	0	Garmeh	1445	36.987	56.28942	100
+garmen	0	Garmen	279	41.6	23.81667	327
+garmi	1	Germī	1431	39.0215	48.0801	446
+garmi ejarood	1	Germī	1431	39.0215	48.0801	446
+garmisa partenkirhene	1	Garmisch-Partenkirchen	747	47.49209	11.09576	442
+garmisas partenkirchenas	1	Garmisch-Partenkirchen	747	47.49209	11.09576	442
+garmisch partenkirchen	0	Garmisch-Partenkirchen	747	47.49209	11.09576	442
+garmish partehnkirkhen	1	Garmisch-Partenkirchen	747	47.49209	11.09576	442
+garmish partenkirkhen	1	Garmisch-Partenkirchen	747	47.49209	11.09576	442
+garmon	1	Midland	3636	35.22737	-80.50062	353
+garmoseh	1	Shorūdān	1428	32.5391	51.4892	349
+garmsar	0	Garmsār	1426	35.21824	52.34085	469
+	2	Īstgāh-e Rāh Āhan-e Garmsār	1426	35.23455	52.30942	469
+garmzkilisa	1	Sarnaghbyur	86	40.52368	43.91248	355
+garnache	2	La Garnache	1021	46.89176	-1.83163	358
+garnastajpil	1	Hornostaypil	3606	51.06899	30.25149	302
+garnay	0	Garnay	1019	48.70489	1.33706	302
+garneau	0	Garneau	468	53.52083	-113.5125	368
+garnech	1	Garnich	1826	49.61667	5.9525	292
+garnenke	1	Vozdvyzhivka	3593	47.75203	36.08023	313
+garner	0	Garner	3636	35.71126	-78.61417	445
+	0	Garner	3648	43.10246	-93.60188	349
+garnet	0	Garnet	3656	33.927	-116.477	388
+	1	Garnett	3623	38.28058	-95.24192	351
+garnett	0	Garnett	3623	38.28058	-95.24192	351
+garni	0	Garni	88	40.11931	44.73442	392
+garnic	0	Gârnic	2735	44.753	21.791	317
+garnich	0	Garnich	1826	49.61667	5.9525	292
+garniga nuova	0	Garniga Nuova	1468	46.0031	11.08738	237
+garnisse	1	Carnisse	2408	51.88932	4.47758	405
+garnsee	1	Gardeja	2581	53.61125	18.94687	340
+garoafa	0	Garoafa	2759	45.78333	27.2	367
+garobo	0	Garobo	566	6.76646	-6.85808	356
+garodnja	1	Hrodna	454	53.6758	23.82887	556
+garoe	1	Garoowe	3225	8.40207	48.48284	476
+garoet	1	Garut	1297	-7.245	107.921	512
+garoka	1	Goroka	2545	-6.085	145.38667	427
+garokhau	1	Horokhiv	3604	50.50224	24.75681	393
+garolfo	2	Busto Garolfo	1466	45.54809	8.88298	413
+garon	1	Garons	1027	43.7682	4.42849	361
+garonne	2	Portet-sur-Garonne	1027	43.52317	1.40511	399
+	2	Verdun-sur-Garonne	1027	43.85446	1.23425	352
+	2	Gagnac-sur-Garonne	1027	43.6999	1.37535	327
+	2	Meilhan-sur-Garonne	1015	44.52145	0.03328	316
+	2	Fourques-sur-Garonne	1015	44.44857	0.15838	310
+garons	0	Garons	1027	43.7682	4.42849	361
+garoowe	0	Garoowe	3225	8.40207	48.48284	476
+garopaba	0	Garopaba	374	-28.02333	-48.61333	437
+garopada	1	Garopaba	374	-28.02333	-48.61333	437
+garot	0	Garot	1377	24.32342	75.65204	418
+garoth	1	Garot	1377	24.32342	75.65204	418
+garoua	0	Garoua	604	9.30143	13.39771	454
+garoua boulai	0	Garoua Boulaï	600	5.88333	14.55	467
+garoueh	1	Garoowe	3225	8.40207	48.48284	476
+garove	1	Garoowe	3225	8.40207	48.48284	476
+garoveh	1	Garoowe	3225	8.40207	48.48284	476
+garoway	1	Garoowe	3225	8.40207	48.48284	476
+garowe	1	Garoowe	3225	8.40207	48.48284	476
+garper	1	Harper	3623	37.28669	-98.02589	315
+	1	Harper	3618	30.29992	-99.24421	308
+garper vuds	1	Harper Woods	3644	42.43309	-82.92408	414
+garphyttan	0	Garphyttan	2938	59.30429	14.94623	321
+garpkhjtan	1	Garphyttan	2938	59.30429	14.94623	321
+garra	0	Garrā	1377	21.80921	80.14108	374
+garrabet	2	Mercus-Garrabet	1027	42.8779	1.629	303
+garrafao do norte	0	Garrafão do Norte	363	-1.93417	-47.0525	442
+garrafe	1	Garrafe de Torío	959	42.73285	-5.5236	305
+garrafe de torio	0	Garrafe de Torío	959	42.73285	-5.5236	305
+garraj	1	Garray	959	41.81617	-2.44592	271
+garrakhov	1	Harrachov	741	50.77209	15.43141	315
+garralda	0	Garralda	958	42.94818	-1.28624	230
+garran	0	Garran	158	-35.34206	149.10846	332
+garrapata	1	La Libertad	2267	23.79097	-99.19073	314
+garray	0	Garray	959	41.81617	-2.44592	271
+garrecon	1	Garretson	3646	43.71747	-96.50282	308
+garrel	0	Garrel	754	52.95483	8.02635	409
+garretson	0	Garretson	3646	43.71747	-96.50282	308
+garretsville	1	Garrettsville	3627	41.28422	-81.09649	337
+garrett	0	Garrett	3622	41.34949	-85.13553	380
+	0	Garrett	3663	46.05208	-118.40275	316
+garrett park	0	Garrett Park	3626	39.03816	-77.09303	302
+garrettesville	1	Garrettsville	3627	41.28422	-81.09649	337
+garrettsville	0	Garrettsville	3627	41.28422	-81.09649	337
+garrettsville village	1	Garrettsville	3627	41.28422	-81.09649	337
+garric	2	Le Garric	1027	44.0097	2.16243	308
+garriga	2	la Garriga	964	41.68333	2.28333	418
+garrigas	0	Garrigàs	964	42.19343	2.95438	253
+garrigolas	1	Garrigoles	964	42.1	3.03333	100
+garrigoles	0	Garrigoles	964	42.1	3.03333	100
+garriguella	0	Garriguella	964	42.34392	3.06506	287
+garrikejn	1	Hurricane	3640	38.43259	-82.02014	381
+garrimen	1	Harriman	3629	35.93396	-84.55244	379
+garrington	1	Harrington	3620	38.92372	-75.5777	357
+garris	1	Harris	3649	45.58635	-92.97466	305
+garris gill	1	Harris Hill	3645	42.96478	-78.67753	374
+garrisberg	1	Harrisburg	3639	40.2737	-76.88442	470
+	1	Harrisburg	3636	35.32395	-80.65784	416
+	1	Harrisburg	3633	37.73838	-88.54061	395
+	1	Harrisburg	3646	43.43137	-96.69727	374
+	1	Harrisburg	3665	44.27401	-123.17065	357
+	1	Harrisburg	3630	35.56425	-90.71678	336
+	1	Harrisburg	3651	41.55636	-103.73856	204
+garrisburg	1	Harrisburg	3633	37.73838	-88.54061	395
+	1	Harrisburg	3646	43.43137	-96.69727	374
+	1	Harrisburg	3665	44.27401	-123.17065	357
+garrismit	1	Harrismith	3844	-28.27276	29.12946	452
+garrison	0	Garrison	3626	39.40594	-76.76053	395
+	0	Garrison	3650	47.65222	-101.41572	319
+	1	Harrison	3637	40.74649	-74.15626	419
+	1	Harrison	3630	36.22979	-93.10768	412
+	1	New Rockford	3650	47.68	-99.1379	315
+	2	Catterick Garrison	1038	54.37748	-1.72232	377
+	2	Ajab Shir Military Garrison	1420	37.49129	45.92604	374
+	2	Callaway-Garrison	3626	39.33156	-76.67963	290
+garrison green	0	Garrison Green	468	51.00304	-114.12421	293
+garrison woods	0	Garrison Woods	468	51.01332	-114.11353	316
+garrisons landing	1	Bladensburg	3626	38.93928	-76.93386	398
+	1	Colmar Manor	3626	38.93317	-76.94581	317
+garrisonvill	1	Harrisonville	3634	38.65334	-94.34884	400
+garrisvill	1	Harrisville	3658	41.28133	-111.98828	379
+garrits	1	Garrettsville	3627	41.28422	-81.09649	337
+garrits mill	1	Garrettsville	3627	41.28422	-81.09649	337
+garrni	1	Garni	88	40.11931	44.73442	392
+garrochales	0	Garrochales	2604	18.45356	-66.56628	309
+garrogejt	1	Harrogate	3629	36.5823	-83.65686	364
+garrote	1	Puerto Lindo	2485	9.60539	-79.58564	100
+garrotes	2	Santana dos Garrotes	359	-7.38389	-37.98583	382
+garrovilla	2	La Garrovilla	948	38.91961	-6.47747	338
+garrovillas	0	Garrovillas	948	39.71082	-6.55034	331
+garrovillas de alconetar	1	Garrovillas	948	39.71082	-6.55034	331
+garru	1	Garū	1427	37.03149	59.68662	324
+garrucha	0	Garrucha	947	37.18141	-1.82252	384
+garrucho	1	Garrucha	947	37.18141	-1.82252	384
+garruchos	0	Garruchos	380	-28.18361	-55.63889	343
+	0	Garruchos	115	-28.17208	-55.65406	307
+garry	2	Fort Garry	474	49.81341	-97.17605	470
+garrygala	1	Magtymguly	3412	38.43637	56.28401	419
+gars	0	Gars	747	48.15386	12.27767	358
+	1	Kars	3527	40.59825	43.08548	499
+	1	Kadirli	3488	37.37389	36.09611	485
+	1	Gars am Kamp	143	48.59769	15.66073	327
+gars am kamp	0	Gars am Kamp	143	48.59769	15.66073	327
+gars bazar	1	Kadirli	3488	37.37389	36.09611	485
+gars pazar	1	Kadirli	3488	37.37389	36.09611	485
+gars ziwlgatrie	1	Kadirli	3488	37.37389	36.09611	485
+gars zyulgadrie	1	Kadirli	3488	37.37389	36.09611	485
+garsa	1	Garza	130	-28.15294	-63.53887	100
+garsden	1	Gargždai	1806	55.70951	21.39441	422
+garsehir	1	Kırşehir	3502	39.14583	34.16389	518
+garsen	0	Garsen	1597	-2.26645	40.10975	386
+garsey	1	Mashpee	3642	41.64844	-70.48114	417
+garsh	1	Garches	1024	48.84226	2.18232	428
+garshankar	1	Garhshankar	1383	31.21537	76.14149	423
+garsif	1	Guercif	1899	34.22568	-3.35361	500
+garsington	0	Garsington	1038	51.71623	-1.16129	313
+garsnas	0	Gärsnäs	2932	55.54949	14.17923	304
+garson siti	1	Carson City	3644	43.17698	-84.84639	304
+garstang	0	Garstang	1038	53.90081	-2.77417	398
+garstedt	0	Garstedt	754	53.28467	10.16137	317
+garsten	0	Garsten	148	48.0224	14.40747	335
+	1	Windischgarsten	148	47.72223	14.32755	337
+garston	0	Garston	1038	53.33333	-2.9	433	Liverpool
+	0	Garston	1038	51.689	-0.39512	386	Hertfordshire
+garswood	0	Garswood	1038	53.48878	-2.67224	379
+gart	1	Hart	3618	34.38507	-102.11574	302
+gartcosh	0	Gartcosh	1039	55.88841	-4.0817	333
+gartempe	2	Bessines-sur-Gartempe	1015	46.10888	1.36831	345
+garten	2	Viewegs Garten	754	52.25847	10.5381	323
+gartenstadt	0	Gartenstadt	749	49.45937	8.40377	395
+	0	Gartenstadt	756	54.09265	9.96966	373
+	0	Gartenstadt	754	52.23469	10.50574	300
+gartford	1	Hartford	3641	41.76371	-72.68509	508
+	1	Hartford	3647	43.31778	-88.37899	416
+	1	Hartford	3646	43.62303	-96.94255	348
+	1	Hartford	3617	31.1024	-85.69688	342
+	1	Hartford	3644	42.20671	-86.16669	342
+gartli	1	Hartley	3656	38.41713	-121.94691	340
+	1	Hartley	3648	43.17997	-95.47695	321
+gartog	0	Gartog	609	29.68451	98.59473	100
+gartov	1	Gartow	754	53.0247	11.462	315
+gartow	0	Gartow	754	53.0247	11.462	315
+gartringen	0	Gärtringen	748	48.64176	8.90073	407
+gartsell	1	Hartselle	3617	34.44343	-86.93528	416
+gartsgorn	1	Hartshorne	3638	34.8451	-95.55748	331
+gartsvill	1	Hartsville	3628	34.37404	-80.0734	389
+gartz	0	Gartz	753	53.20829	14.39226	340
+gartz an der oder	1	Gartz	753	53.20829	14.39226	340
+garu	0	Garū	1427	37.03149	59.68662	324
+	1	Garūk	1443	26.58824	57.09361	360
+garua	1	Garoua	604	9.30143	13.39771	454
+garuape	1	Garuhapé	116	-26.82116	-54.95774	392
+garuginourasukoe	1	Dolinsk	2857	47.32837	142.79626	408
+garuhape	0	Garuhapé	116	-26.82116	-54.95774	392
+garuk	0	Garūk	1443	26.58824	57.09361	360
+garum malam	1	Garun Malam	2360	11.68566	8.36986	100
+garum mallam	1	Garun Malam	2360	11.68566	8.36986	100
+garun malam	0	Garun Malam	2360	11.68566	8.36986	100
+garupa	0	Garupá	116	-27.48315	-55.82924	446
+garuq	1	Garūk	1443	26.58824	57.09361	360
+garut	0	Garut	1297	-7.245	107.921	512
+garuva	0	Garuva	374	-26.02667	-48.855	427
+garuve	1	Garoowe	3225	8.40207	48.48284	476
+garva	1	Garoua	604	9.30143	13.39771	454
+garvagh	0	Garvagh	1040	54.98333	-6.66667	314
+garvan	0	Garvăn	2750	45.3471	28.16187	316
+garvard	1	Harvard	3633	42.42224	-88.61371	396
+garvehr	1	Carver	3642	41.88344	-70.76254	407
+garvest	1	Harvest	3617	34.85564	-86.75083	372
+garvi	1	Harvey	3633	41.61003	-87.64671	440
+	1	Harvey	3650	47.76972	-99.9354	325
+	1	Harvey	3644	46.49466	-87.35431	315
+garvich port	1	Harwich Port	3642	41.66678	-70.07863	322
+garvich senter	1	Harwich Center	3642	41.69235	-70.06938	326
+garvijn ouks	1	Garwyn Oaks	3626	39.31785	-76.67933	283
+garvin	0	Garvín	948	39.71984	-5.34678	206
+	1	Central	3628	34.72427	-82.78125	371
+garvolin	1	Garwolin	2572	51.89747	21.61466	420
+garvolina	1	Garwolin	2572	51.89747	21.61466	420
+garvud	1	Garwood	3637	40.65177	-74.32293	364
+garwa	1	Garhwa	1389	24.16002	83.80755	466
+garwolin	0	Garwolin	2572	51.89747	21.61466	420
+garwood	0	Garwood	3637	40.65177	-74.32293	364
+garwyn oaks	0	Garwyn Oaks	3626	39.31785	-76.67933	283
+garxing	1	Garching	747	48.24896	11.65101	425
+gary	0	Gary	3622	41.59337	-87.34643	489
+garyan	1	Gharyan	1881	32.17222	13.02028	456
+garyp	0	Garyp	2410	53.16667	5.96667	327
+garysberg	1	Harrisburg	3639	40.2737	-76.88442	470
+garyville	0	Garyville	3625	30.05604	-90.61926	345
+garz	0	Garz	750	54.31843	13.35125	330
+garz ruegen	1	Garz	750	54.31843	13.35125	330
+garz rugen	1	Garz	750	54.31843	13.35125	330
+garza	0	Garza	130	-28.15294	-63.53887	100
+	2	San Nicolás de los Garza	2276	25.74167	-100.30222	562
+	2	Jesús María Garza	2274	16.39669	-93.29368	383
+garza garcia	1	San Pedro Garza García	2276	25.66158	-100.4034	512
+garzan	1	Yanarsu	3490	38.03641	41.55227	100
+garzdai	1	Gargždai	1806	55.70951	21.39441	422
+garze	1	Ganzi	614	31.62744	99.99413	100
+garzeno	0	Garzeno	1466	46.13409	9.24964	282
+garzevinkel	1	Harsewinkel	751	51.96224	8.22766	438
+garzh le gones	1	Garges-lès-Gonesse	1024	48.96791	2.39781	460
+garzh le goness	1	Garges-lès-Gonesse	1024	48.96791	2.39781	460
+garzhanvil	1	Gargenville	1024	48.98802	1.81176	384
+garziachus	1	Garches	1024	48.84226	2.18232	428
+garzigliana	0	Garzigliana	1467	44.83724	7.37442	245
+garzon	0	Garzón	649	2.19593	-75.62777	447
+garzon granjas familiares	2	Alfonso Garzón [Granjas Familiares]	2293	32.54667	-116.61722	308
+garzona	2	San José la Garzona	2275	16.68029	-96.63853	320
+gas	1	Garissa	1598	-0.45275	39.64601	521
+gas city	0	Gas City	3622	40.48726	-85.61303	378
+gas point	1	Janesville	3656	40.29656	-120.52411	315
+gas siti	1	Gas City	3622	40.48726	-85.61303	378
+gasa	0	Gasa	432	27.90372	89.72689	275
+	1	Gaza	2668	31.50161	34.46672	561
+gasa dzong	1	Gasa	432	27.90372	89.72689	275
+gasalkent	1	G‘azalkent	3694	41.55806	69.77083	433
+gasan	0	Gasan	2553	13.32372	121.84675	335
+	1	Hassan	1370	13.00715	76.0962	519
+gasan aspag	1	Vyshneve	3591	45.48163	29.04625	331	Izmail Raion
+gasan kuli	1	Esenguly	3412	37.46797	53.97951	411
+gasanabad	1	Sovetabad	175	39.33667	49.21414	364
+gasankend	1	Shatin	82	39.83612	45.30292	324
+gasapa	1	Turgutlu	3452	38.49533	27.6997	501
+	1	Kazımkarabekir	3476	37.23028	32.95889	355
+gasawa	0	Gąsawa	2583	52.76757	17.75579	315
+gasca	0	Gasca	2286	20.60444	-100.85639	327
+	2	Cerrito de Gasca	2286	20.61863	-101.06311	309
+gascesti	1	Pădureni	2737	44.34576	25.80469	321
+gascheri	1	Gescher	751	51.954	7.00481	423
+gaschurn	0	Gaschurn	150	46.98584	10.02702	307
+gascoigne	0	Gascoigne	1038	51.53241	0.08295	374
+gascones	0	Gascones	963	41.01843	-3.64217	227
+gascuena	0	Gascueña	951	40.29937	-2.51856	220
+gascuena de bornova	0	Gascueña de Bornova	951	41.14243	-3.01924	181
+gasekhaolelo	0	GaSekhaolelo	3845	-23.95524	28.98335	372
+gaselterneivenas	1	Gasselternijveen	2413	52.98833	6.85278	325
+gasen	0	Gasen	145	47.38333	15.56667	215
+	1	Houssen	1018	48.12579	7.37735	322
+gasfurt	1	Haßfurt	747	50.03521	10.5156	413
+gasgeri	1	Gescher	751	51.954	7.00481	423
+gashi	2	Mado Gashi	1598	0.73112	39.17388	407
+gashpar	1	Hashtpar	1421	37.79658	48.90521	466
+gasht	0	Gasht	1421	37.1825	49.28441	327
+	1	Gosht	1447	27.78749	61.95492	370
+gashua	0	Gashua	2382	12.87398	11.04057	510
+gashurn	1	Gaschurn	150	46.98584	10.02702	307
+gasi	1	Gazi	1565	-4.42402	39.50588	372
+gasim ismayilov	1	Aghlavashli	208	40.81243	46.25938	329
+gaska	1	Gasca	2286	20.60444	-100.85639	327
+gaskar	1	Zeyābar	1421	37.4261	49.2459	356
+gaskarka	1	Kalochóri	1132	40.64189	22.85734	367
+gaskell	1	Haskell	3630	34.50148	-92.63655	365
+gaskioy	1	Kran	295	42.66667	25.38333	345
+gaskosago	1	Rochester	3645	43.15478	-77.61556	532
+gaslakh im kincigtal	1	Haslach im Kinzigtal	748	48.27773	8.08941	384
+gaslett	1	Haslett	3644	42.74698	-84.40108	428
+gaslokh	1	Hasloch	747	49.79194	9.49361	315
+gasmersgajm	1	Haßmersheim	748	49.3	9.15	369
+gasny	0	Gasny	1023	49.09184	1.60336	349
+gasocin	0	Gąsocin	2572	52.73754	20.7118	310
+gaspar	0	Gaspar	374	-26.93139	-48.95889	486
+	0	Gaspar	686	21.73956	-78.54449	100
+	2	Frei Gaspar	378	-18.06611	-41.42944	375
+	2	Cliserio Alanís (San Gaspar)	2277	18.86111	-99.16	332
+	2	San Gaspar	2269	18.7775	-99.54861	328	Zumpahuacán
+	2	San Gaspar	2269	18.95192	-99.70118	318	Villa Guerrero
+gaspar hernandez	0	Gaspar Hernández	792	19.62748	-70.27772	381
+gaspar ixchil	2	San Gaspar Ixchil	1144	15.38796	-91.72564	275
+gaspar martins	1	Arroio do Meio	380	-29.40111	-51.945	434
+gaspar tlahuelilpan	2	San Gaspar Tlahuelilpan	2269	19.24292	-99.54703	393
+gaspar tonatico	2	San Gaspar Tonatico	2269	18.80671	-99.66917	388
+gasparian	2	Comendador Levy Gasparian	377	-22.02861	-43.205	396
+gasparillo	0	Gasparillo	3531	10.31704	-61.42603	400
+gasparillo village	1	Gasparillo	3531	10.31704	-61.42603	400
+gaspe	0	Gaspé	470	48.83341	-64.48194	417
+gasper	1	Russellville	3624	36.84532	-86.88722	385
+gasperich	0	Gasperich	1818	49.58556	6.12306	371
+gasperina	0	Gasperina	1456	38.74039	16.50666	326
+gaspoltshofen	0	Gaspoltshofen	148	48.14324	13.73643	316
+gaspoltskhofen	1	Gaspoltshofen	148	48.14324	13.73643	316
+gasport	0	Gasport	3645	43.19922	-78.57614	310
+gaspra	1	Haspra	3586	44.43633	34.1125	401
+gasprae	1	Haspra	3586	44.43633	34.1125	401
+gaspro	1	Haspra	3586	44.43633	34.1125	401
+gasr beni ulid	1	Bani Walid	1878	31.74554	13.98354	466
+gasr cambut	1	Kambūt	1870	31.90434	24.4784	384
+gasr chiar	1	Qaşr Khiyār	1884	32.69677	13.84634	422
+gasr el garabulli	1	Qaşr al Qarabūllī	1884	32.74506	13.71467	470
+gasr el gharabulli	1	Qaşr al Qarabūllī	1884	32.74506	13.71467	470
+gasr gambut	1	Kambūt	1870	31.90434	24.4784	384
+gasr garabulli	1	Qaşr al Qarabūllī	1884	32.74506	13.71467	470
+gasr garian	1	Gharyan	1881	32.17222	13.02028	456
+gasr gefara	1	Qaşr Khiyār	1884	32.69677	13.84634	422
+gasr iefren	1	Yafran	1881	32.06329	12.52859	436
+gasr kiar	1	Qaşr Khiyār	1884	32.69677	13.84634	422
+gasr tarhuna	1	Tarhuna	1883	32.43501	13.6332	472
+gasr zaafran	1	Sirte	1886	31.20892	16.58866	503
+gassan kuli	1	Esenguly	3412	37.46797	53.97951	411
+gasselt	1	Hasselt	255	50.93106	5.33781	489
+gasselte	0	Gasselte	2413	52.97167	6.79444	318
+gasselternejven	1	Gasselternijveen	2413	52.98833	6.85278	325
+gasselternijeveen	1	Gasselternijveen	2413	52.98833	6.85278	325
+gasselternijveen	0	Gasselternijveen	2413	52.98833	6.85278	325
+gassen	1	Jasień	2580	51.75142	15.01419	364
+gassendorf	1	Ulychne	3590	49.23164	23.64612	357
+gassin	0	Gassin	1026	43.22882	6.58549	347
+gassino	1	Gassino Torinese	1467	45.12907	7.82934	391
+gassino torinese	0	Gassino Torinese	1467	45.12907	7.82934	391
+gassner	1	Bretstein	145	47.33333	14.41667	249
+gasso	1	Gassino Torinese	1467	45.12907	7.82934	391
+gassol	0	Gassol	2357	8.53535	10.44615	416
+gasson gajts	1	Hasson Heights	3639	41.44895	-79.677	313
+gassvill	1	Gassville	3630	36.28312	-92.49405	333
+gassville	0	Gassville	3630	36.28312	-92.49405	333
+gast	2	Montreuil-le-Gast	1022	48.24685	-1.72682	325
+gastagayevskaya	1	Gostagayevskaya	2821	45.02284	37.50511	395
+gastagayka	1	Vinogradnyy	2821	45.0561	37.32125	351
+gastampol	1	Kastamonu	3525	41.37805	33.77528	510
+gastao vidigal	0	Gastão Vidigal	373	-20.79861	-50.18694	351
+gastein	1	Bad Gastein	144	47.11547	13.13467	359
+gasteiz	1	Gasteiz / Vitoria	960	42.84998	-2.67268	541
+gasteiz vitoria	0	Gasteiz / Vitoria	960	42.84998	-2.67268	541
+gastel	2	Oud Gastel	2412	51.58667	4.45972	373
+gastello	0	Gastello	2857	49.10193	142.94386	302
+gastelum	2	Agua Caliente Grande (De Gastélum)	2291	26.53762	-108.34814	319
+gastemuni	1	Kastamonu	3525	41.37805	33.77528	510
+gastern	0	Gastern	143	48.89446	15.22027	254
+gasti	1	Pădureni	2737	44.34576	25.80469	321
+gastin	1	Gustine	3656	37.25772	-120.99882	376
+gastines	2	Saint-Denis-de-Gastines	1021	48.34205	-0.85763	325
+gastings	1	Hastings	1038	50.85568	0.58009	497
+	1	Hastings	3651	40.58612	-98.38839	440
+	1	Hastings	3649	44.7433	-92.85243	435
+gaston	0	Gaston	3628	33.8171	-81.10093	322
+	0	Gaston	3636	36.50043	-77.64498	303
+gastonia	0	Gastonia	3636	35.26208	-81.1873	487
+	2	South Gastonia	3636	35.2193	-81.20563	373
+gastonija	1	Gastonia	3636	35.26208	-81.1873	487
+gastonvil	1	Gastonville	3639	40.25729	-79.99588	345
+gastonvill	1	Gastonville	3639	40.25729	-79.99588	345
+gastonville	0	Gastonville	3639	40.25729	-79.99588	345
+gastor	2	El Gastor	947	36.85478	-5.32334	329
+gastorf	1	Hošťka	738	50.48859	14.335	317
+gastos	1	Slavsk	2795	55.0425	21.67704	372
+gastouni	0	Gastoúni	1125	37.85	21.25	391
+gastown	0	Gastown	467	49.28513	-123.11168	371
+gastre	0	Gastre	136	-42.26186	-69.22112	100
+gastres	1	Gastre	136	-42.26186	-69.22112	100
+gastrے	1	Gastre	136	-42.26186	-69.22112	100
+gastuni	1	Gastoúni	1125	37.85	21.25	391
+gasuba	0	Gasuba	968	6.71667	37.56667	444
+gasuubba	1	Gasuba	968	6.71667	37.56667	444
+gasvil	1	Gassville	3630	36.28312	-92.49405	333
+gasvil uazem	1	Gasville-Oisème	1019	48.46973	1.53843	308
+gasvile	1	Gassville	3630	36.28312	-92.49405	333
+gasville oiseme	0	Gasville-Oisème	1019	48.46973	1.53843	308
+gaszowice	0	Gaszowice	2579	50.10858	18.43042	346
+gat	1	Kiryat Gat	1334	31.60998	34.76422	486
+	1	Gap	1026	44.55858	6.07868	463
+	1	Ghat	1890	24.96334	10.18003	417
+	1	Hat	3599	48.32149	22.63812	350
+gat carmel	1	Jatt	1335	32.39805	35.03804	408
+gat karmel	1	Jatt	1335	32.39805	35.03804	408
+gata	0	Gata	948	40.23758	-6.59684	325
+	1	Gata de Gorgos	949	38.77443	0.08538	372
+	2	Villasbuenas de Gata	948	40.17879	-6.62641	270
+	2	Robledillo de Gata	948	40.32234	-6.47129	220
+gata de gorgos	0	Gata de Gorgos	949	38.77443	0.08538	372
+gatab	0	Gatāb	1419	36.43277	52.65867	387
+gatab e pain	1	Gatāb	1419	36.43277	52.65867	387
+gatagokro	1	Ngata Kokokro	573	7.13993	-4.50396	317
+gataia	0	Gătaia	2767	45.43111	21.43	390
+gataivai	0	Gataivai	3785	-13.7736	-172.38802	306
+gataja	1	Gătaia	2767	45.43111	21.43	390
+gatak	0	Gatak	1295	-7.59083	110.70444	469
+gatakokro	1	Ngata Kokokro	573	7.13993	-4.50396	317
+gatalja	1	Gătaia	2767	45.43111	21.43	390
+gatarinenfelt	1	Bolnisi	1057	41.45124	44.53835	393
+gatasaquo	1	Catasauqua	3639	40.65482	-75.47463	382
+gatava	1	Hatava	456	53.7829	27.6407	390
+gatbo	0	Gatbo	2559	13.58333	123.38333	338
+	1	Gabao	2559	12.9924	124.0169	337	12.99° N 124.02° E
+gatchina	0	Gatchina	2826	59.57639	30.12833	495
+gatchinson	1	Hutchinson	3649	44.88774	-94.36971	414
+gatchyna	1	Gatchina	2826	59.57639	30.12833	495
+gatcina	1	Gatchina	2826	59.57639	30.12833	495
+gatcsina	1	Gatchina	2826	59.57639	30.12833	495
+gatczyna	1	Gatchina	2826	59.57639	30.12833	495
+gate	2	South Gate	3656	33.95474	-118.21202	498
+	2	South Gate	3626	39.129	-76.6258	447
+	2	Golden Gate	3621	26.18787	-81.69509	438
+	2	West Gate	3619	38.78289	-77.49749	391
+	2	West Gate	3621	26.70257	-80.0981	390
+	2	Lancaster Gate	1038	51.51318	-0.18541	374
+	2	Southeast Gate	634	22.58532	113.88342	356
+	2	Vails Gate	3645	41.45426	-74.05764	353
+	2	Upper Hell's Gate	356	17.643	-63.22649	345
+	2	Ocean Gate	3637	39.92679	-74.13375	331
+	2	Shotley Gate	1038	51.95789	1.26877	318
+	2	West Gate	634	22.57278	113.90544	318	22.57° N 113.91° E
+	2	Lions Gate	467	49.32643	-123.12201	313
+	2	West Gate	634	22.51825	114.05652	301	22.52° N 114.06° E
+	2	Haihua Park (Southwest gate)	634	22.56371	113.88745	301
+	2	Lingzhi (Northwest Gate)	634	22.56766	113.90685	272
+gate city	0	Gate City	3619	36.63788	-82.58099	329
+gate estates	2	Gulf Gate Estates	3621	27.25173	-82.51471	404
+gate fulford	1	Fulford	1038	53.93333	-1.06667	100
+gate pa	0	Gate Pa	2463	-37.71601	176.13891	332
+gate ridge	2	South Gate Ridge	3621	27.28644	-82.49676	376
+gateacre	0	Gateacre	1038	53.38301	-2.86121	369
+gatenberg	1	Guttenberg	3637	40.79205	-74.00375	407
+gater	1	Gattières	1026	43.75951	7.17574	357
+gatersleben	0	Gatersleben	752	51.82215	11.28661	341
+gates	1	Gates Mills	3627	41.51755	-81.40345	335
+	2	Gates-North Gates	3645	43.16547	-77.70066	418
+	2	North Gates	3645	43.17645	-77.70139	398
+gates courthouse	1	Gatesville	3636	36.40349	-76.75301	249
+gates mill	1	Gates Mills	3627	41.51755	-81.40345	335
+gates mills	0	Gates Mills	3627	41.51755	-81.40345	335
+gates nord gates	1	Gates-North Gates	3645	43.16547	-77.70066	418
+gates north gates	0	Gates-North Gates	3645	43.16547	-77.70066	418
+gates north gates cdp	1	Gates-North Gates	3645	43.16547	-77.70066	418
+gateshead	0	Gateshead	1038	54.96209	-1.60168	489
+	0	Gateshead	155	-32.98208	151.69188	321
+gateshead on tyne	1	Gateshead	1038	54.96209	-1.60168	489
+gatesvill	1	Gatesville	3618	31.43516	-97.74391	420
+	1	Gatesville	3636	36.40349	-76.75301	249
+gatesville	0	Gatesville	3618	31.43516	-97.74391	420
+	0	Gatesville	3636	36.40349	-76.75301	249
+gateway	0	Gateway	3621	26.57757	-81.75036	392
+	0	Gateway	3662	61.57278	-149.24083	375
+	2	Capitol Gateway	3631	38.89113	-76.91851	387
+	2	Southern Gateway	3619	38.34507	-77.50352	345
+gateway city	1	La Crosse	3647	43.80136	-91.23958	472
+gatho	1	Gatbo	2559	13.58333	123.38333	338
+gati	1	Gatteo-Sant'Angelo	1463	44.11194	12.39139	375
+gatica	1	Gatika	960	43.36313	-2.87294	314
+gatien des bois	2	Saint-Gatien-des-Bois	1023	49.35	0.18333	309
+gatieras	1	Gattières	1026	43.75951	7.17574	357
+gatifla	0	Gatifla	566	7.37244	-6.51464	328
+gatika	0	Gatika	960	43.36313	-2.87294	314
+gatinais	2	Beaumont-du-Gâtinais	1024	48.1386	2.47913	304
+gatinaria	1	Gattinara	1467	45.61309	8.36463	390
+gatineau	0	Gatineau	470	45.47723	-75.70164	548
+gatineaux	2	Armenonville-les-Gâtineaux	1019	48.54365	1.6475	309
+gatinera	1	Gattinara	1467	45.61309	8.36463	390
+gatinho	1	Alto Paraguai	382	-14.51361	-56.4825	389
+gatino	1	Gatineau	470	45.47723	-75.70164	548
+gatlinberg	1	Gatlinburg	3629	35.71453	-83.51189	362
+gatlinburg	0	Gatlinburg	3629	35.71453	-83.51189	362
+gatlinburgh	1	Gatlinburg	3629	35.71453	-83.51189	362
+gatnac	1	Gannat	1020	46.09987	3.19842	379
+gatnat	1	Gannat	1020	46.09987	3.19842	379
+gatne	1	Hatne	3606	50.35444	30.37497	410	50.35° N 30.37° E
+	1	Hatne	3606	50.35579	30.40582	100	50.36° N 30.41° E
+gatnoe	1	Hatne	3606	50.35444	30.37497	410	50.35° N 30.37° E
+	1	Hatne	3606	50.35579	30.40582	100	50.36° N 30.41° E
+gatnoye	1	Hatne	3606	50.35579	30.40582	100	50.36° N 30.41° E
+gato	2	Loma de Gato	2549	14.78869	120.99889	434
+	2	Quinta do Gato	2685	40.62988	-8.62125	391
+	2	Palo Seco (El Gato)	2268	22.35417	-100.19194	311
+gato colorado	0	Gato Colorado	119	-28.02219	-61.18663	315
+gaton	1	Gatón de Campos	959	42.04984	-4.98078	172
+gaton de campos	0	Gatón de Campos	959	42.04984	-4.98078	172
+gatooma	1	Kadoma	3866	-18.33328	29.91534	507
+gatos	1	Ipecaetá	369	-12.31577	-39.30745	414
+	2	Los Gatos	3656	37.22661	-121.97468	449
+	2	Lagoa dos Gatos	360	-8.65833	-35.9	415
+gatouo i	0	Gatouo I	565	6.75178	-8.30086	331
+gatovo	1	Hatava	456	53.7829	27.6407	390
+gatow	0	Gatow	755	52.48324	13.18285	324
+gatri	1	Guthrie	3638	35.87894	-97.42532	405
+	1	Guthrie	3624	36.64838	-87.16639	316
+	1	Guthrie	3618	33.62064	-100.32289	223
+gatri center	1	Guthrie Center	3648	41.67721	-94.5033	318
+gatri senter	1	Guthrie Center	3648	41.67721	-94.5033	318
+gatschina	1	Gatchina	2826	59.57639	30.12833	495
+gatsjina	1	Gatchina	2826	59.57639	30.12833	495
+gatsu	1	Gōtsuchō	1533	35.00856	132.2257	438
+gattaj	1	Gătaia	2767	45.43111	21.43	390
+gattaja	1	Gătaia	2767	45.43111	21.43	390
+gattaran	0	Gattaran	2555	18.06157	121.6441	356
+gattatico	2	Praticello di Gattatico	1463	44.80486	10.47461	100
+gattehnberg	1	Guttenberg	3637	40.79205	-74.00375	407
+gattenberg	1	Guttenberg	3648	42.78582	-91.09957	327
+gattendorf	0	Gattendorf	146	48.01667	16.98333	319
+	0	Gattendorf	747	50.32207	11.99776	309
+gatteo	1	Gatteo-Sant'Angelo	1463	44.11194	12.39139	375
+gatteo a mare	0	Gatteo a Mare	1463	44.17069	12.43549	328
+gatteo mare	1	Gatteo a Mare	1463	44.17069	12.43549	328
+gatteo santangelo	0	Gatteo-Sant'Angelo	1463	44.11194	12.39139	375
+gattico	0	Gattico	1467	45.70717	8.52003	347
+gattieres	0	Gattières	1026	43.75951	7.17574	357
+gattikon	0	Gattikon	543	47.28439	8.5483	333
+gattinara	0	Gattinara	1467	45.61309	8.36463	390
+gattjina	1	Gatchina	2826	59.57639	30.12833	495
+gatto	2	Osteria del Gatto	1475	43.28504	12.74504	315
+gatton	0	Gatton	154	-27.55873	152.27618	385
+gattschina	1	Gatchina	2826	59.57639	30.12833	495
+gattsina	1	Gatchina	2826	59.57639	30.12833	495
+gattsjina	1	Gatchina	2826	59.57639	30.12833	495
+gatu	0	Gatú	2479	8.52817	-80.95721	100
+gatumba	0	Gatumba	308	-3.33333	29.25	426
+gatun	0	Gatún	2485	9.2891	-79.76799	319
+gatuncillo	0	Gatuncillo	2485	9.24475	-79.64588	366
+	1	Gatú	2479	8.52817	-80.95721	100
+gatuncito	1	Gatú	2479	8.52817	-80.95721	100
+gatundu	0	Gatundu	1567	-1.05	36.9	390
+gatuo	1	Gartog	609	29.68451	98.59473	100
+gatuo zhen	1	Gartog	609	29.68451	98.59473	100
+gatvand	1	Gotvand	1417	32.24585	48.81315	438
+gatyana	1	Willowvale	3848	-32.26588	28.50727	348
+gatzaga	1	Leintz-Gatzaga	960	42.98684	-2.56851	100
+gatzar	1	Ghajar	1331	33.27094	35.62334	344
+gau	1	Guwahati	1386	26.1844	91.7458	598
+	2	Berg im Gau	747	48.63333	11.25	308
+gau algesheim	0	Gau-Algesheim	749	49.95669	8.01569	382
+gau algeskhajm	1	Gau-Algesheim	749	49.95669	8.01569	382
+gau bickelheim	0	Gau-Bickelheim	749	49.83528	8.02056	333
+gau bischofsheim	0	Gau-Bischofsheim	749	49.91583	8.27278	330
+gau dak	1	Oakfield	3645	43.06589	-78.26974	325
+gau odernheim	0	Gau-Odernheim	749	49.78472	8.19417	357
+gau odernkhajm	1	Gau-Odernheim	749	49.78472	8.19417	357
+gaua	1	Gaoua	270	10.33137	-3.18202	466
+gauani	1	Gawanē	974	10.16658	40.64689	405
+gaube	2	Grand Gaube	2234	-20.00639	57.66083	389
+gaubitsch	0	Gaubitsch	143	48.65	16.38333	263
+gaubretiere	2	La Gaubretière	1021	46.94275	-1.06482	343
+gauburge sainte colombe	2	Sainte-Gauburge-Sainte-Colombe	1023	48.71722	0.43126	310
+gaucenberg	1	Hauzenberg	747	48.64957	13.62645	410
+gaucha	1	São Miguel do Iguaçu	376	-25.34806	-54.23778	444
+	2	Cidade Gaúcha	376	-23.38028	-52.94472	411
+	2	Chapada Gaúcha	378	-15.30556	-45.61833	409
+	2	Vista Gaúcha	380	-27.2891	-53.70297	345
+gaucha do norte	0	Gaúcha do Norte	382	-13.24222	-53.07972	396	13.24° S 53.08° W
+	0	Gaúcha do Norte	382	-13.17965	-53.25395	100	13.18° S 53.25° W
+gauche	2	Bayou Gauche	3625	29.78743	-90.41314	332
+gaucher	2	La Ferté-Gaucher	1024	48.7831	3.30678	366
+gauchos	2	Porto dos Gaúchos	382	-11.53528	-57.41444	376
+gauchy	0	Gauchy	1016	49.82765	3.27371	375
+gaucin	0	Gaucín	947	36.51784	-5.31581	327
+gauda	1	Gouda	2408	52.01667	4.70833	486
+gaudanum	1	Gouda	2408	52.01667	4.70833	486
+gaude	2	La Gaude	1026	43.72209	7.15296	382
+gaudens	2	Saint-Gaudens	1027	43.10813	0.72318	409
+gaudiacum	1	Jouy-aux-Arches	1018	49.06148	6.07925	321
+gauehr	1	Gower	3634	39.61083	-94.5994	318
+gauer	1	Gower	3634	39.61083	-94.5994	318
+gaugesun	1	Haugesund	2425	59.41378	5.268	461
+gauharpur	0	Gauharpur	1376	25.54287	85.23476	343
+gauhati	1	Guwahati	1386	26.1844	91.7458	598
+gaui berg	1	Berg im Gau	747	48.63333	11.25	308
+gauibidanur	1	Gauribidanur	1370	13.61072	77.51738	458
+gaujani	0	Găujani	2737	43.73333	25.7	344
+gauk taw	2	Wa Gauk Taw	2102	16.43114	95.95239	324
+gauka	1	Antsla	896	57.82556	26.54056	100
+gaukenigsgofen	1	Gaukönigshofen	747	49.63333	10	337
+gaukenigskhofen	1	Gaukönigshofen	747	49.63333	10	337
+gaukhaneh	1	Gāv Khāneh	1434	34.14556	49.72449	352
+gaukhati	1	Guwahati	1386	26.1844	91.7458	598
+gaukjonigskhofen	1	Gaukönigshofen	747	49.63333	10	337
+gaukoenigshofen	1	Gaukönigshofen	747	49.63333	10	337
+gaukonigshofen	0	Gaukönigshofen	747	49.63333	10	337
+gaular	1	Govlar	195	40.94595	45.73175	419
+gaulend	1	Howland	3643	45.23867	-68.66364	304
+gaulend senter	1	Howland Center	3627	41.25117	-80.74536	380
+gaulervejk	1	Haulerwijk	2410	53.06468	6.33453	347
+gault	2	Quelaines-Saint-Gault	1021	47.93333	-0.8	326
+gaultier	2	Saint-Gaultier	1019	46.63518	1.41289	330
+gaumarkt	1	Gakovo	2776	45.90078	19.06138	333
+gaumberg	0	Gaumberg	148	48.28085	14.26935	291
+gaundorf	1	Haundorf	747	49.17598	10.77124	344
+gaunersdorf	1	Gaweinstal	143	48.48003	16.5879	322
+gaunsgajm	1	Haunsheim	747	48.59977	10.37401	321
+gaupne	0	Gaupne	2422	61.40472	7.29458	310
+gaur	0	Gaur	2437	26.76371	85.27659	444
+	1	Le Havre	1023	49.49346	0.10785	527
+gaura	1	Gaur	2437	26.76371	85.27659	444
+	1	Valea Chioarului	2771	47.43333	23.48333	335
+gaurain ramecroix	0	Gaurain-Ramecroix	256	50.58923	3.48798	356
+gaurama	0	Gaurama	380	-27.58417	-52.09417	375
+gaurdak	1	Magdanly	3418	37.80725	66.05688	465
+gaurdakstroy	1	Magdanly	3418	37.80725	66.05688	465
+gaurdstroi	1	Magdanly	3418	37.80725	66.05688	465
+gaurdstroy	1	Magdanly	3418	37.80725	66.05688	465
+gaurela	0	Gaurela	1382	22.75449	81.90107	426
+gaurella	1	Gaurela	1382	22.75449	81.90107	426
+gaureni	1	Brazi	2751	45.48716	22.8404	311
+gauriaguet	0	Gauriaguet	1015	45.04261	-0.39658	301
+gauribidanur	0	Gauribidanur	1370	13.61072	77.51738	458
+gauriciu	1	Izvoarele	2744	43.81667	25.38333	341
+gaurigandzh	1	Gauriganj	1366	26.20809	81.69294	559
+gauriganj	0	Gauriganj	1366	26.20809	81.69294	559
+gauripur	0	Gauripur	1386	26.08334	89.96118	440
+gaurnadi	0	Gaurnadi	254	22.97372	90.22376	461
+gauserium	1	Jausiers	1026	44.41705	6.72947	302
+gautaborg	1	Gothenburg	2935	57.70716	11.96679	578
+gautampura	0	Gautampura	1377	22.98664	75.51921	416
+gauthier	2	La Chapelle-Gauthier	1024	48.54947	2.89776	314
+gautier	0	Gautier	3635	30.38575	-88.61169	427
+	2	Pleumeur-Gautier	1022	48.80234	-3.15737	308
+gauting	0	Gauting	747	48.06919	11.37703	428
+gautjum	1	Goutum	2410	53.17734	5.8037	354
+gauverneur	1	Gouverneur	3645	44.33673	-75.46299	358
+gauzakh	1	Hausach	748	48.28426	8.17602	376
+gauzatonik	1	Housatonic	3642	42.25425	-73.36622	305
+gauzervill	1	Houserville	3639	40.82395	-77.82889	326
+gav khaneh	0	Gāv Khāneh	1434	34.14556	49.72449	352
+gav nan	1	Kāvīān	1428	32.47226	51.50539	319
+gava	0	Gavà	964	41.30605	2.00123	466
+	1	Gaoua	270	10.33137	-3.18202	466
+gavainak	1	Jā’īnak	1440	28.7879	51.0691	338
+gavajan biches	1	Hawaiian Beaches	3667	19.54306	-154.91583	363
+gavajan ehjkers	1	Hawaiian Acres	3667	19.53806	-155.05222	343
+gavajan gardens	1	Hawaiian Gardens	3656	33.8314	-118.07284	416
+gavajan oushen vju	1	Hawaiian Ocean View	3667	19.06861	-155.765	365
+gavajan paradajz park	1	Hawaiian Paradise Park	3667	19.59333	-154.97306	406
+gavajjan gardens	1	Hawaiian Gardens	3656	33.8314	-118.07284	416
+gavajjan paradajz park	1	Hawaiian Paradise Park	3667	19.59333	-154.97306	406
+gavajnstal	1	Gaweinstal	143	48.48003	16.5879	322
+gavalou	0	Gavaloú	1125	38.52903	21.53226	301
+gavalu	1	Gavaloú	1125	38.52903	21.53226	301
+gavan	2	Sovetskaya Gavan’	2854	48.97215	140.28881	447
+gavan gubernatora	1	Governor’s Harbour	402	25.16667	-76.23333	100
+gavan saint pavla	1	Kodiak	3662	57.78852	-152.40533	380
+gavana	1	Havana	684	23.13302	-82.38304	664
+	1	Havana	3621	30.62381	-84.41463	323
+gavanae	1	Havana	684	23.13302	-82.38304	664
+gavane	1	Havana	684	23.13302	-82.38304	664
+gavanesti	0	Găvănești	2738	45.08825	27.06499	309
+	0	Găvănești	2733	44.41724	24.01654	293
+gavangen	1	Hawangen	747	47.96667	10.26667	310
+gavanskoe	1	Unalaska	3662	53.87413	-166.53408	365
+gavanskoe selenie	1	Unalaska	3662	53.87413	-166.53408	365
+gavanskoi	1	Unalaska	3662	53.87413	-166.53408	365
+gavao peixoto	1	Gavião Peixoto	373	-21.83889	-48.49472	367
+gavar	0	Gavar	85	40.35398	45.12386	428
+gavaravaram	0	Gavaravaram	1371	16.71632	81.08308	400
+gavarbaad	1	Gūrband	1443	27.3264	56.9795	343
+gavarband	1	Gūrband	1443	27.3264	56.9795	343
+gavarda	0	Gavarda	949	39.08333	-0.55	307
+gavardo	1	Gavardo-Sopraponte	1466	45.58939	10.44257	392
+gavardo sopraponte	0	Gavardo-Sopraponte	1466	45.58939	10.44257	392
+gavareshg	1	Govāreshk	1427	36.57193	59.50362	302
+gavareshk	1	Govāreshk	1427	36.57193	59.50362	302
+gavarishk	1	Govāreshk	1427	36.57193	59.50362	302
+gavarno rinnovata	0	Gavarno Rinnovata	1466	45.72454	9.76318	307
+gavarno tribulina	0	Gavarno-Tribulina	1466	45.71734	9.77512	324
+gavarret	1	Gabarret	1015	43.98583	0.01072	320
+gavart	0	Gavart	1428	32.65688	51.81818	338
+gavazzana	0	Gavazzana	1467	44.77585	8.88595	198
+gavbandi	1	Pārsiān	1443	27.2083	53.0361	426
+gavelian	1	Havelian	2565	34.05348	73.15993	457
+gavello	0	Gavello	1462	45.02469	11.91368	299
+gaven	0	Gaven	154	-27.95651	153.33453	289
+gaver de gras	1	Havre de Grace	3626	39.54928	-76.09162	413
+gavere	0	Gavere	255	50.92917	3.66184	408
+gaverina terme	0	Gaverina Terme	1466	45.75578	9.88666	257
+gavet	2	Livet-et-Gavet	1020	45.10782	5.93333	317
+gavgan	1	Gūgān	1420	37.7831	45.904	407
+gavi	0	Gavi	1467	44.68627	8.80717	337
+	1	Hāwī	3667	20.24122	-155.83351	304
+gavia	2	La Gavia	2286	20.39386	-100.88131	316
+gavia de rionda	0	Gavia de Rionda	2286	20.83283	-101.61719	320
+gaviao	0	Gavião	369	-11.47056	-39.78389	364
+	0	Gavião	2679	39.46443	-7.93449	362
+gaviao peixoto	0	Gavião Peixoto	373	-21.83889	-48.49472	367
+gavignano	0	Gavignano	1469	41.69891	13.05032	292
+gavija de rionda	1	Gavia de Rionda	2286	20.83283	-101.61719	320
+gavilan de allende	1	Allende	2271	18.15401	-94.39425	437
+gavilanes	0	Gavilanes	959	40.27791	-4.85321	284
+	2	Los Gavilanes	2288	20.56949	-103.45405	309
+	2	Lucio Blanco (Los Gavilanes)	2286	21.11528	-101.55111	309
+gavilend	1	Haviland	3645	41.76676	-73.90152	356
+gavino monreale	2	San Gavino Monreale	1457	39.55008	8.79065	394
+gaviotas	2	Las Gaviotas	591	-39.86653	-73.18834	288
+gaviotas sur ehl sedral	1	Gaviotas Sur (El Cedral)	2281	17.95373	-92.89071	318
+gaviotas sur el cedral	0	Gaviotas Sur (El Cedral)	2281	17.95373	-92.89071	318
+gavirate	0	Gavirate	1466	45.83707	8.72619	396
+gaviria	1	Gabiria	960	43.04934	-2.27962	100
+gavirsov	1	Havířov	742	49.77984	18.43688	492
+gavirzhau	1	Havířov	742	49.77984	18.43688	492
+gavirzhov	1	Havířov	742	49.77984	18.43688	492
+gavkan	1	Gūgān	1420	37.7831	45.904	407
+gavle	0	Gävle	2947	60.67452	17.14174	487
+gavlichkov brod	1	Havlíčkův Brod	739	49.6069	15.57937	437
+gavlichkuv brod	1	Havlíčkův Brod	739	49.6069	15.57937	437
+gavlok	1	Havelock	3636	34.87905	-76.90133	431
+gavmishabad	0	Gāvmīshābād	1417	32.01435	48.84784	376
+gavmishabad e sharqi	0	Gāvmīshābād-e Sharqī	1417	32.3655	48.3714	341
+gavnan	1	Kāvīān	1428	32.47226	51.50539	319
+gavoi	0	Gavoi	1457	40.1613	9.19462	344
+gavojdia	0	Gavojdia	2767	45.61667	22.01667	350
+gavorrano	0	Gavorrano	1470	42.92526	10.90681	288
+gavr	1	Le Havre	1023	49.49346	0.10785	527
+	1	Le Gâvre	1021	47.52061	-1.74815	302
+gavr deh grehjs	1	Havre de Grace	3626	39.54928	-76.09162	413
+gavra	1	Fındıklı	3528	41.269	41.14002	100
+gavray	0	Gavray	1023	48.91108	-1.35059	319
+gavre	1	Gavray	1023	48.91108	-1.35059	319
+	1	Le Gâvre	1021	47.52061	-1.74815	302
+gavriago	1	Cavriago	1463	44.69457	10.52591	395
+gavrilivka	1	Havrylivka	3593	47.07117	34.70785	304
+gavrilov jam	1	Gavrilov-Yam	2829	57.30259	39.85263	424
+gavrilov posad	0	Gavrilov Posad	2815	56.55894	40.12039	384
+gavrilov yam	0	Gavrilov-Yam	2829	57.30259	39.85263	424
+gavrilovka	1	Taldykorgan	1714	45.01556	78.37389	507
+	1	Havrylivka	3593	47.07117	34.70785	304
+gavrilovka vtoraja	1	Gavrilovka Vtoraya	2796	52.8766	42.77127	343
+gavrilovka vtoraya	0	Gavrilovka Vtoraya	2796	52.8766	42.77127	343
+gavrilovski posad	1	Gavrilov Posad	2815	56.55894	40.12039	384
+gavrilovskoye	1	Taldykorgan	1714	45.01556	78.37389	507
+gavurkoey	1	Koprulu	3453	37.01331	35.33546	308
+gavurkoy	1	Koprulu	3453	37.01331	35.33546	308
+gavzan e torkaman	1	‘Aţāābād	1424	36.98069	54.62096	373
+gaw	2	Diga gaw	3212	5.69935	48.4664	336
+gawan	0	Gawān	1366	28.41969	78.35186	394
+gawana	1	Barlig	2560	17.03725	121.10384	379
+gawane	0	Gawanē	974	10.16658	40.64689	405
+gawani	1	Gawanē	974	10.16658	40.64689	405
+gawanogeh	1	Grand Island	3645	43.03311	-78.96254	432
+gawar	1	Gavar	85	40.35398	45.12386	428
+gaweinstal	0	Gaweinstal	143	48.48003	16.5879	322
+gawenodowanneh	1	Grand Island	3645	43.03311	-78.96254	432
+gawers	0	Gäwers	3413	37.79405	58.72702	353
+gawler	0	Gawler	152	-34.60251	138.74902	430
+gawler east	0	Gawler East	152	-34.59889	138.7632	342
+gawler south	0	Gawler South	152	-34.60712	138.74445	309
+gawlے	1	Gävle	2947	60.67452	17.14174	487
+gawo	1	Gao	2101	16.27167	-0.04472	512
+gaworzyce	0	Gaworzyce	2582	51.62773	15.88198	318
+gawso	1	Goaso	1088	6.80355	-2.5172	434
+gawu	1	Gawu Babangida	2355	9.27827	6.99335	100
+gawu babangida	0	Gawu Babangida	2355	9.27827	6.99335	100
+gawza	1	Havza	3518	40.97056	35.66222	433
+gax	1	Gamba	1029	-2.65	10	410
+gaxaoua	1	Gazaoua	2348	13.52578	7.91398	430
+gaxenbax	1	Gachenbach	747	48.5	11.23333	337
+gay	0	Gay	2827	51.47274	58.45155	462
+	0	Gay	87	40.08444	44.30528	357
+	1	Isfahan	1428	32.65246	51.67462	619
+	1	Gaya	1376	24.79686	85.00385	568
+	2	Aleksandrov Gay	2823	50.14197	48.56904	400
+	2	Posëlok Zelënyy Gay	2796	52.95528	40.39639	304
+gay city	1	Hebron	3641	41.65788	-72.36592	397
+gay shamrock	2	Mount Gay-Shamrock	3640	37.83857	-82.0297	325
+gay street	0	Gay Street	3626	39.30123	-76.59683	294
+gaya	0	Gaya	1376	24.79686	85.00385	568
+	0	Gaya	2344	11.88435	3.44919	479
+	0	Gaya	2360	11.86064	9.0027	432
+	1	Kyjov	734	49.01018	17.12253	402
+	2	Bodh Gaya	1376	24.69808	84.9869	458
+	2	Gounou Gaya	3303	9.6294	15.5132	447
+gayam	0	Gayam	1291	-7.1636	114.331	100
+gayaman	0	Gayaman	2548	16.01402	120.30757	358
+gayan	1	Stêr Giyān	26	32.97704	69.37308	100
+gayara	1	Al Qayyārah	1402	35.79933	43.29447	100
+gaydar	1	Gaidar	1910	46.10836	28.76617	341
+gaydary	1	Gaidar	1910	46.10836	28.76617	341
+gayduk	0	Gayduk	2821	44.78489	37.7005	386
+gayeri	0	Gayéri	268	12.64824	0.49314	418
+gayetano germosen	1	Cayetano Germosén	792	19.34413	-70.48342	340
+gayhurst	0	Gayhurst	1038	52.11362	-0.76278	100
+gayiyaniግ	1	Guiyang	616	26.58333	106.71667	665
+gayle	0	Gayle	1492	18.32642	-77.00971	352
+gayle village	1	Gayle	1492	18.32642	-77.00971	352
+gaylord	0	Gaylord	3644	45.02751	-84.67475	356
+	0	Gaylord	3649	44.55302	-94.22053	335
+gaylryҧsh	1	Zemo Gulripshi	1053	42.94916	41.13684	305
+gaymershaym	1	Gaimersheim	747	48.80705	11.36801	404
+gayndah	0	Gayndah	154	-25.62522	151.61144	331
+gayni	1	Gayny	2783	60.30443	54.32413	364
+gayny	0	Gayny	2783	60.30443	54.32413	364
+gayo ri	1	Ayang-ni	1659	38.24719	125.79476	421
+gayong	1	Santo Niño	2559	13.1043	123.9682	331
+gaypur	1	Jājpur	1387	20.84852	86.33729	462
+gayring	1	Gajary	3181	48.46667	16.93333	351
+gaysax	1	Gaißach	747	47.75	11.58333	348
+gayseri	1	Kayseri	3474	38.73222	35.48528	616
+gaythorne	0	Gaythorne	154	-27.41667	152.98333	316
+gayvoron	1	Hayvoron	3600	48.34323	29.86592	416
+gayzelbax	1	Geiselbach	747	50.12329	9.19664	333
+gayzelvind	1	Geiselwind	747	49.77356	10.47063	338
+gayzenfeld	1	Geisenfeld	747	48.68426	11.61233	399
+gayzenhauzen	1	Geisenhausen	747	48.47609	12.25817	380
+gayے bndھa	1	Gaibandha	247	25.3297	89.5435	100
+gaz	1	Gaza	2668	31.50161	34.46672	561
+	1	Gaz-e Borkhar	1428	32.80482	51.62087	439
+	1	Gaz-e Gharbī	1424	36.74064	53.9594	328
+	1	Jazan	1426	36.20895	54.39491	326
+	2	Bandar-e Gaz	1424	36.77409	53.94798	432
+	2	Boneh Gaz	1440	28.94646	51.11415	351
+	2	Saint-André-le-Gaz	1020	45.54546	5.52886	336
+gaz achak	1	Gazojak	3418	41.18746	61.4036	432
+gaz e borkhar	0	Gaz-e Borkhar	1428	32.80482	51.62087	439
+gaz e gharbi	0	Gaz-e Gharbī	1424	36.74064	53.9594	328
+gaza	0	Gaza	2668	31.50161	34.46672	561
+	1	Gasa	432	27.90372	89.72689	275
+gaza by	1	Gaza	2668	31.50161	34.46672	561
+gaza city	1	Gaza	2668	31.50161	34.46672	561
+gaza urbo	1	Gaza	2668	31.50161	34.46672	561
+gazadzhak	1	Gazojak	3418	41.18746	61.4036	432
+gazae	1	Gaza	2668	31.50161	34.46672	561
+gazahio	0	Gazahio	570	6.24409	-6.35457	371
+gazajak	1	Gazojak	3418	41.18746	61.4036	432
+gazakh	0	Gazakh	193	41.09246	45.36561	432
+gazalgoc	1	Ashotsk	86	41.0377	43.85843	352
+gazalkent	0	G‘azalkent	3694	41.55806	69.77083	433
+gazan	1	Jizan	2865	16.88917	42.55111	502
+	1	Khalīlābād	1421	36.80905	49.41486	402
+gazanak	0	Gazanak	1419	35.90364	52.22517	252
+	1	Korang	1426	37.22209	55.76874	304
+gazanci	1	Meghrashen	86	40.67017	43.95652	309
+gazandzhyk	1	Bereket	3412	39.24463	55.51536	439
+gazanjyk	1	Bereket	3412	39.24463	55.51536	439
+gazanla	1	Kazanlı	3484	36.81565	34.75761	100
+gazaoua	0	Gazaoua	2348	13.52578	7.91398	430
+gazar	1	Ghajar	1331	33.27094	35.62334	344
+gazarabad	1	Isahakyan	86	40.61564	43.72643	302
+gazaran	1	Ja‘farīyeh	1446	34.7747	50.5169	397
+gazarapat	1	Isahakyan	86	40.61564	43.72643	302
+gazarie	0	Găzărie	2749	46.48928	26.51877	304
+gazaville	0	Gazaville	570	5.76	-5.32103	318
+gazawa	1	Gazaoua	2348	13.52578	7.91398	430
+gazax	1	Gazakh	193	41.09246	45.36561	432
+gazayo	1	Gazahio	570	6.24409	-6.35457	371
+gaze	1	Gazi	1565	-4.42402	39.50588	372
+	2	Sané-Gazé	570	6.4586	-5.80163	371

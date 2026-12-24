@@ -1,0 +1,1302 @@
+#9b12d0181f73
+khas	2	Kanīna Khās	1372	28.33093	76.31099	411
+	2	Satrod Khas	1372	29.13076	75.79165	404
+	2	Sarai Khas	1383	31.40898	75.51124	385
+	2	Chuāri Khās	1368	32.43058	76.01428	358
+	2	Air Khās	1366	25.93237	79.51456	358
+	2	Pandori Khās	1383	31.09951	75.44267	331
+khas nagrota	1	Nagrota Bagwān	1368	32.10721	76.37657	377
+khasab	0	Khasab	2473	26.17993	56.24774	425
+khasabad	0	Khāşābād	1420	37.9066	45.9369	314
+khasaka	1	Al Ḩasakah	3272	36.50237	40.74772	563
+khasan	1	Hassan	1370	13.00715	76.0962	519
+khasan aspaga	1	Vyshneve	3591	45.48163	29.04625	331	Izmail Raion
+khasan batir	1	Vynohradne	3591	45.80776	28.99473	333	Bolhrad Raion
+khasan batur	1	Vynohradne	3591	45.80776	28.99473	333	Bolhrad Raion
+khasanbej	1	Hasanbey	3479	40.12902	27.64228	316
+khasankejf	1	Hasankeyf	3462	37.70612	41.4048	357
+khasankeye	1	Hasankeyf	3462	37.70612	41.4048	357
+khasanrud	1	Ḩasan Rūd	1421	37.44637	49.62161	317
+khasav	1	Khasavyurt	2819	43.24872	46.58571	510
+khasav jurt	1	Khasavyurt	2819	43.24872	46.58571	510
+khasavjurt	1	Khasavyurt	2819	43.24872	46.58571	510
+khasavyurt	0	Khasavyurt	2819	43.24872	46.58571	510
+khasba	2	Kalaat Khasba	3435	35.66259	8.58577	341
+khasbajja	1	Hasbaya	1746	33.39778	35.685	100
+khasbergen	1	Hasbergen	754	52.23754	7.96114	404
+khasbrouk khehjts	1	Hasbrouck Heights	3637	40.85816	-74.0807	409
+khaseban	1	Khāşābād	1420	37.9066	45.9369	314
+khaseke	1	Al Ḩasakah	3272	36.50237	40.74772	563
+khaselfelde	1	Hasselfelde	752	51.69051	10.85373	350
+khaselt	1	Hasselt	255	50.93106	5.33781	489
+	1	Hasselt	2407	52.59267	6.09527	384
+khasfurt	1	Haßfurt	747	50.03521	10.5156	413
+khash	0	Khāsh	1447	28.22107	61.21582	484
+	0	Khāsh	27	31.52919	62.79055	418
+khash al qirbah	1	Khashm al Qirbah	2925	14.96667	35.91667	463
+khasha al qirbah	1	Khashm al Qirbah	2925	14.96667	35.91667	463
+khasha upper	2	AL-khashā upper	3818	14.34044	46.71365	305
+khashaat	1	Bayan	2122	47.45	103.15	100
+khashat	1	Hushaat	2135	49.5	105.61667	100
+khashcal	1	Hashtsāl	1393	28.63406	77.05771	525
+khashdala	1	Jomboy Shahri	3691	39.69889	67.09333	416
+khashdirak	1	Khashtarak	91	40.93668	45.1821	326
+khashiatu somon	1	Bayan	2122	47.45	103.15	100
+khashim al qirba	1	Khashm al Qirbah	2925	14.96667	35.91667	463
+khashiyantu	1	Bayan	2122	47.45	103.15	100
+khashm al qirbah	0	Khashm al Qirbah	2925	14.96667	35.91667	463
+khashm ehl kirba	1	Khashm al Qirbah	2925	14.96667	35.91667	463
+khashm el girba	1	Khashm al Qirbah	2925	14.96667	35.91667	463
+khashmar	1	Kāshmar	1427	35.23831	58.46558	512
+khasht	0	Khasht	1441	27.2346	53.4352	398
+khashtarak	0	Khashtarak	91	40.93668	45.1821	326
+khashtarakh	1	Khashtarak	91	40.93668	45.1821	326
+khashufah	2	Ra’s al Khashūfah	3271	34.82653	36.05167	100
+khashur	1	Khashuri	1058	41.99733	43.59905	438
+khashuri	0	Khashuri	1058	41.99733	43.59905	438
+khashymin	1	Ho Chi Minh City	3746	10.82302	106.62965	715
+khasi mesaud	1	Hassi Messaoud	848	31.68041	6.07286	465
+khasia	1	Fylí	1130	38.10235	23.66901	468
+khasib	2	Abī al Khaşīb	1399	30.44636	47.97813	100
+khasienda khajts	1	Hacienda Heights	3656	33.99307	-117.96868	473
+khasilpur	1	Hasilpur	2564	29.69221	72.54566	523
+khasima	1	Hashima	1518	35.329	136.68051	483
+khasimoto	1	Hashimoto	1508	34.31667	135.61667	479
+khaskava	1	Haskovo	292	41.93415	25.55557	481
+khaskej	1	Hasköy	3517	40.99292	42.8842	100
+khaskel	1	Haskell	3630	34.50148	-92.63655	365
+khaskell	1	Haskell	3637	41.02843	-74.29598	369
+	1	Haskell	3630	34.50148	-92.63655	365
+	1	Haskell	3618	33.1576	-99.7337	351
+	1	Haskell	3638	35.82038	-95.67415	330
+khaskins	1	Haskins	3627	41.46477	-83.70605	309
+khaskovo	1	Haskovo	292	41.93415	25.55557	481
+khaskovski bani	1	Mineralni Bani	292	41.91667	25.35	314
+khaskovski mineralni bani	1	Mineralni Bani	292	41.91667	25.35	314
+khaslakh	1	Haslach im Kinzigtal	748	48.27773	8.08941	384
+khaslakh an der mjul	1	Haslach an der Mühl	148	48.5757	14.03984	325
+khaslakh im kincigtal	1	Haslach im Kinzigtal	748	48.27773	8.08941	384
+khaslakh na mjule	1	Haslach an der Mühl	148	48.5757	14.03984	325
+khasle	1	Hasle	548	46.97787	8.05326	324
+khasleben	1	Haßleben	744	51.10878	10.99637	303
+khaslet	1	Haslett	3644	42.74698	-84.40108	428
+	1	Haslet	3618	32.97485	-97.3478	325
+khaslett	1	Haslett	3644	42.74698	-84.40108	428
+khaslev	1	Haslev	767	55.32346	11.96389	408
+khaslo	1	Hasloh	756	53.69471	9.91682	354
+khaslokh	1	Haßloch	749	49.36278	8.25806	432
+	1	Hasloch	747	49.79194	9.49361	315
+khasm el gerba	1	Khashm al Qirbah	2925	14.96667	35.91667	463
+khasm el qirba	1	Khashm al Qirbah	2925	14.96667	35.91667	463
+khasmerskhajm	1	Haßmersheim	748	49.3	9.15	369
+khasnahzan	0	Khasnahzān	1405	36.2009	44.14235	517
+khasnakhzan	1	Khasnahzān	1405	36.2009	44.14235	517
+khason khajts	1	Hasson Heights	3639	41.44895	-79.677	313
+khasselfelde	1	Hasselfelde	752	51.69051	10.85373	350
+khasselt	1	Hasselt	255	50.93106	5.33781	489
+	1	Hasselt	2407	52.59267	6.09527	384
+khassi messaud	1	Hassi Messaoud	848	31.68041	6.07286	465
+khassut	1	Kran	295	42.66667	25.38333	345
+khastings	1	Hastings	3651	40.58612	-98.38839	440
+	1	Hastings	3644	42.64587	-85.29084	386
+khastings on khadson	1	Hastings-on-Hudson	3645	40.99454	-73.87875	390
+khastisford	1	Hustisford	3647	43.34611	-88.60066	305
+khastovichi	1	Khvastovichi	2801	53.46814	35.09294	366
+khasuri	1	Khashuri	1058	41.99733	43.59905	438
+khasut	1	Kran	295	42.66667	25.38333	345
+khat	2	Pi La Khat	2102	16.46168	96.26459	362	16.46° N 96.26° E
+	2	Pi La Khat	2102	16.64245	96.3777	314	16.64° N 96.38° E
+	2	Pak Khat	3383	18.30556	103.30441	100
+khat hti ya	1	Khat Hti Ya Ywar Thit	2102	16.88498	95.8456	367
+khat hti ya ywar thit	0	Khat Hti Ya Ywar Thit	2102	16.88498	95.8456	367
+khat jai	1	Hat Yai	3356	7.00836	100.47668	528
+khat kone gyi	2	Kya Khat Kone Gyi	2102	16.39038	96.17691	337
+khat kone lay	2	Min Ga Lun Kya Khat Kone Lay	2102	16.35896	96.12545	334
+khatan bulak	1	Ergel	2127	43.15	109.13333	346
+khatanbulag	1	Ergel	2127	43.15	109.13333	346
+khatanga	0	Khatanga	2838	71.98002	102.47111	351
+khatanpjaja	1	Hatanpää	984	61.48293	23.76253	316
+khatassy	0	Khatassy	2851	61.90638	129.63302	357
+khatauli	0	Khatauli	1366	29.27844	77.73302	481
+khatazari	1	Hāthazāri	248	22.50515	91.81339	570
+khatboro	1	Hatboro	3639	40.17428	-75.10684	387
+khatch	1	Hatch	3657	32.66536	-107.15307	321
+khatchinson	1	Hutchinson	3623	38.06084	-97.92977	462
+	1	Hutchinson	3649	44.88774	-94.36971	414
+khatchinson islehnd saus	1	Hutchinson Island South	3621	27.29949	-80.22045	372
+khategaon	0	Khātegaon	1377	22.59573	76.9133	441
+khaten	1	Hà Tiên	3754	10.3831	104.48753	500
+khatenga	1	Khatanga	2838	71.98002	102.47111	351
+khatezhino	1	Khatsyezhyna	456	53.9094	27.3069	306
+khatfild	1	Hatfield	1038	51.76338	-0.22419	462	Hertfordshire
+	1	Hatfield	3639	40.27983	-75.29934	352
+	1	Hatfield	3642	42.37092	-72.59814	312
+khatiguda	0	Khatiguda	1387	19.23752	82.78812	380
+khatima	0	Khatīma	1381	28.92134	79.97075	420
+khatimantaj	1	Hachimantai	1554	39.89979	141.12989	440
+khatin	1	Hà Tĩnh	3738	18.34282	105.90569	543
+khatingen	1	Hattingen	751	51.39894	7.18557	475
+khatiodzi	1	Hachiōji	1528	35.65583	139.32389	576
+khatisberg	1	Hattiesburg	3635	31.32712	-89.29034	467
+khativa	1	Xàtiva	949	38.99042	-0.51852	447
+khatkhatik	1	Doğankavak	3462	37.96265	41.22675	333
+khatkhras	1	Hāthras	1366	27.59551	78.05201	510
+khatmandu	1	Kathmandu	2439	27.70169	85.3206	646
+khato major del rej	1	Hato Mayor del Rey	802	18.76575	-69.25579	456
+khaton bulag sumu	1	Ergel	2127	43.15	109.13333	346
+khaton buluk sume	1	Ergel	2127	43.15	109.13333	346
+khatra	0	Khātra	1385	22.97617	86.85462	422
+khatsapetovka	1	Vuhlehirsk	3587	48.31488	38.27179	386
+khatsepetovka	1	Vuhlehirsk	3587	48.31488	38.27179	386
+khatshtedt	1	Hattstedt	756	54.52811	9.02222	338
+khatshtet	1	Hattstedt	756	54.52811	9.02222	338
+khatssy	1	Khatassy	2851	61.90638	129.63302	357
+khatsyezhyna	0	Khatsyezhyna	456	53.9094	27.3069	306
+khatta	1	Hatta	1377	24.13406	79.60119	451
+khattak	2	Akora Khattak	2565	34.00337	72.12561	447
+khattfelldal	1	Hattfjelldal	2427	65.59736	13.98791	100
+khattiesburg	1	Hattiesburg	3635	31.32712	-89.29034	467
+khattingen	1	Hattingen	751	51.39894	7.18557	475
+khattisberg	1	Hattiesburg	3635	31.32712	-89.29034	467
+khatto	1	Hutto	3618	30.5427	-97.54667	436
+khattusa	1	Boğazkale	3523	40.02191	34.60947	100
+khattusas	1	Boğazkale	3523	40.02191	34.60947	100
+khatujaj	1	Hat Yai	3356	7.00836	100.47668	528
+khatukaj	1	Khatukay	2831	45.19074	39.6632	366
+khatukay	0	Khatukay	2831	45.19074	39.6632	366
+khatun	2	Ānā Khātūn	1420	38.1533	46.2565	392
+khatun bulak	1	Ergel	2127	43.15	109.13333	346
+khatun bulak somon	1	Ergel	2127	43.15	109.13333	346
+khatunabad	0	Khātūnābād	1439	30.008	55.421	374
+	0	Khātūnābād	1428	32.66086	51.78895	331
+khatvan	1	Hatvan	1270	47.66667	19.68333	431
+khatyn bulak somon	1	Ergel	2127	43.15	109.13333	346
+khauajun garduns	1	Hawaiian Gardens	3656	33.8314	-118.07284	416
+khauard	1	Howard	3647	44.5436	-88.08816	428
+	1	Howard	3646	44.01081	-97.52674	290
+	1	Howard	3623	37.47031	-96.26361	280
+khauard bich	1	Howard Beach	3645	40.65788	-73.83625	412
+khauard lejk	1	Howard Lake	3649	45.0608	-94.07331	331
+khauard park	1	Howard Park	3626	39.33122	-76.69469	370
+khauard siti	1	Howard City	3644	43.39558	-85.46782	326
+khaucenberg	1	Hauzenberg	747	48.64957	13.62645	410
+khauehll	1	Howell	3644	42.60726	-83.9294	398
+khauesvill	1	Hawesville	3624	37.90006	-86.75499	301
+khaugesun	1	Haugesund	2425	59.41378	5.268	461
+khaugezund	1	Haugesund	2425	59.41378	5.268	461
+khauha	1	Al Khawkhah	3817	13.8071	43.2493	100
+khaukha	1	Jauja	2508	-11.77584	-75.49656	432
+	1	Jauja	2292	25.92893	-103.37449	305
+khaukhan	1	Al Khawkhah	3817	13.8071	43.2493	100
+khaukho	1	Hauho	983	61.17255	24.56303	358
+khaukilakhti	1	Haukilahti	989	60.15889	24.77057	377
+khaukiluoma	1	Haukiluoma	984	61.51848	23.60413	301
+khaukipudas	1	Haukipudas	981	65.17654	25.35233	424
+khaukivuori	1	Haukivuori	991	62.01753	27.21906	336
+khaula de abakho	1	Jaula de Abajo	2289	22.02853	-101.58916	313
+khauland senter	1	Howland Center	3627	41.25117	-80.74536	380
+khaulong	1	Howlong	155	-35.98197	146.63248	343
+khaumantorp	1	Hovmantorp	2934	56.78685	15.14023	349
+khaumave	1	Jaumave	2267	23.40638	-99.37618	375
+khaundorf	1	Haundorf	747	49.17598	10.77124	344
+khaunskhajm	1	Haunsheim	747	48.59977	10.37401	321
+khaur	0	Khaur	1362	32.6027	74.80918	383
+khaur al mahanidah	1	Al Khawr	2731	25.68389	51.50583	428
+khaur shaqiq	1	Al Khawr	2731	25.68389	51.50583	428
+khaurah	1	Khawrah	3818	14.43201	46.15435	100
+khauregi	1	Jáuregui	2286	20.59301	-100.72054	314
+khausatonik	1	Housatonic	3642	42.25425	-73.36622	305
+khauslajten	1	Hausleiten	143	48.38333	16.1	319
+khausmannshtetten	1	Hausmannstätten	145	46.99111	15.51139	354
+khauston	1	Houston	3635	33.89845	-88.99923	355
+khausujarvi	1	Hausjärvi	983	60.78333	24.93333	390
+khausvil	1	Houserville	3639	40.82395	-77.82889	326
+khauton	1	Houghton	3644	47.12187	-88.56901	390
+khauz khan	1	Deňizhan	3416	37.23554	61.24546	367
+khauzakh	1	Hausach	748	48.28426	8.17602	376
+khav river	1	Haw River	3636	36.09153	-79.36419	338
+khava	2	Verkhnyaya Khava	2780	51.84242	39.93845	390
+khavaj kin	1	Khvāchekīn	1421	37.37754	49.64959	309
+khavajan gardens	1	Hawaiian Gardens	3656	33.8314	-118.07284	416
+khavajan paradajs park	1	Hawaiian Paradise Park	3667	19.59333	-154.97306	406
+khavajian paradajs park	1	Hawaiian Paradise Park	3667	19.59333	-154.97306	406
+khavalli	1	Ḩawallī	1688	29.33278	48.02861	522
+khavana	1	Havana	684	23.13302	-82.38304	664
+	1	Havana	3633	40.30004	-90.06095	349
+	1	Havana	3621	30.62381	-84.41463	323
+khavangen	1	Hawangen	747	47.96667	10.26667	310
+khavansar	1	Khānsār	1428	33.22052	50.31497	434
+khavant	1	Havant	1038	50.8567	-0.98559	466
+khavar shahr	0	Khāvar Shahr	1418	35.55597	51.55892	412
+khavardehn	1	Hawarden	3648	42.99582	-96.48531	341
+khavarden	1	Hawarden	1037	53.18478	-3.02578	441
+	1	Hawarden	3648	42.99582	-96.48531	341
+khavari	1	Chávari	1125	37.84842	21.38403	301
+khavarion	1	Chávari	1125	37.84842	21.38403	301
+khaveh	0	Khāveh	1418	35.20693	51.72848	301
+khavehrkhill	1	Haverhill	3652	44.03451	-72.06398	366
+khaveli lakha	1	Haveli Lakha	2564	30.45097	73.69371	509
+khavelian	1	Havelian	2565	34.05348	73.15993	457
+khaven	1	Haven	3623	37.8989	-97.78283	309
+khaver	1	Havre	3664	48.55	-109.68409	399
+khaver de grejs	1	Havre de Grace	3626	39.54928	-76.09162	413
+khaverforduehst	1	Haverfordwest	1037	51.80169	-4.96914	416
+khaverkhill	1	Haverhill	3642	42.7762	-71.07728	480
+	1	Haverhill	3652	44.03451	-72.06398	366
+	1	Haverhill	3621	26.69118	-80.12004	331
+khaverstrav	1	Haverstraw	3645	41.19759	-73.96458	409
+khavesund	1	Haugesund	2425	59.41378	5.268	461
+khavesunn	1	Ávanuorri	2419	70.99634	24.66217	306
+khaveys	1	Khovīs	1417	32.02887	48.27383	355
+khavi	1	Hāwī	3667	20.24122	-155.83351	304
+khavier rokho gomes	1	Javier Rojo Gómez	2273	20.06972	-98.41778	379
+	1	Javier Rojo Gómez	2279	18.27389	-88.68111	347
+	1	Javier Rojo Gómez	2291	25.49472	-108.3775	316
+khaviksbek	1	Havixbeck	751	51.98333	7.41667	408
+khaviland	1	Haviland	3645	41.76676	-73.90152	356
+khavirzhov	1	Havířov	742	49.77984	18.43688	492
+khavlanjan	1	Zibashahr	1428	32.38244	51.56779	401
+khavlehj	1	Hawley	3649	46.88079	-96.31673	334
+khavli	1	Hawley	3639	41.47592	-75.18212	307
+khavlok	1	Havelock	3636	34.87905	-76.90133	431
+khavors	1	Haworth	3637	40.96093	-73.99014	354
+khavort	1	Haworth	3637	40.96093	-73.99014	354
+khavr	1	Havre	3664	48.55	-109.68409	399
+khavr de grejs	1	Havre de Grace	3626	39.54928	-76.09162	413
+khavr deh grehjs	1	Havre de Grace	3626	39.54928	-76.09162	413
+khavur	1	Le Havre	1023	49.49346	0.10785	527
+	1	Havre	3664	48.55	-109.68409	399
+khavurforduest	1	Haverfordwest	1037	51.80169	-4.96914	416
+khavza	1	Havza	3518	40.97056	35.66222	433
+khawaja arif	1	Chak One Hundred Eighteen Nine Left	2564	30.47779	73.056	380
+khawaneej 1	2	Al Khawaneej 1	7	25.24882	55.48545	379
+khawasa	0	Khawāsa	1377	21.70467	79.43767	351
+khaweh	1	Khāveh	1418	35.20693	51.72848	301
+khawhai	0	Khawhai	1390	23.37807	93.12797	341
+khawkhah	2	Al Khawkhah	3817	13.8071	43.2493	100
+khawr	2	Al Khawr	2731	25.68389	51.50583	428
+khawr al fakkan	1	Khawr Fakkān	12	25.33132	56.34199	461
+khawr fakkan	0	Khawr Fakkān	12	25.33132	56.34199	461
+khawr maksar	0	Khawr Maksar	3823	12.81227	45.03337	100
+khawr shaqiq	1	Al Khawr	2731	25.68389	51.50583	428
+khawrah	0	Khawrah	3818	14.43201	46.15435	100
+khawzawl	0	Khawzawl	1390	23.51771	93.18886	404
+khaya	2	Kyzyl-Khaya	2848	50.04986	89.87821	361
+	2	Dzhebariki-Khaya	2851	62.21084	135.84876	332
+khaya mnandi	0	Khaya Mnandi	3848	-33.82628	25.45378	374
+khaybar	0	Khaybar	2866	25.71344	39.28031	100
+khaybulino	1	Akyar	2800	51.85905	58.22136	374
+khaybullino	1	Akyar	2800	51.85905	58.22136	374
+khaychen	1	Sanhe	632	36.5641	105.639	100
+khaydarkan	1	Aydarken	1604	39.94319	71.34184	407
+khaydarken	1	Aydarken	1604	39.94319	71.34184	407
+khayega	0	Khayega	1580	0.20888	34.77078	359
+khayligenbayl	1	Mamonovo	2795	54.46427	19.93801	386
+khaymah	2	Shubrā al Khaymah	914	30.12511	31.25053	609
+khaynrikhsvalde	1	Slavsk	2795	55.0425	21.67704	372
+khayr	2	Ribat Al Khayr	1899	33.81518	-4.40717	426
+khayr kot	0	Khayr Kōṯ	26	32.85355	68.44971	100
+	1	Zarghūn Shahr	26	32.84734	68.44573	414
+khayr kut	1	Zarghūn Shahr	26	32.84734	68.44573	414
+khayrakan	1	El’-Bazhi	2848	51.56414	93.13454	327
+khayran	0	Khayrān	3813	16.02191	43.37859	100
+khayredin	1	Hayredin	283	43.60193	23.66135	335
+khayrikhsvalde	1	Slavsk	2795	55.0425	21.67704	372
+khayriyah	2	Al Qanāţir al Khayrīyah	914	30.19327	31.13703	492
+khayrkhan	1	Uubulan	2122	48.60885	101.93424	100
+khayrkhan dulan	1	Mardzad	2133	45.95	102.05	100
+khayrkhan somon	1	Uubulan	2122	48.60885	101.93424	100
+khayrkot	1	Khayr Kōṯ	26	32.85355	68.44971	100
+khayyrakan	1	El’-Bazhi	2848	51.56414	93.13454	327
+khayyuan	1	Sanhe	632	36.5641	105.639	100
+khaz zebbug	1	Haz-Zebbug	2168	35.87194	14.44111	404
+khazagh	1	Khozāq	1428	34.0314	51.3149	313
+khazak	1	İdil	3482	37.33481	41.88944	436
+khazanchi	1	Qazānchī	1436	34.44163	47.02407	344
+khazar	0	Khazar	2819	41.9974	48.33325	357
+	1	Hazar	3412	39.4036	53.126	417
+khazarapat	1	Isahakyan	86	40.61564	43.72643	302
+khazarasp	1	Hazorasp	3699	41.31944	61.07417	425
+khazard	1	Hazard	3624	37.24954	-83.19323	373
+khazardvill	1	Hazardville	3641	41.98732	-72.54481	366
+khazaribag	1	Hazāribāgh	1389	23.99241	85.36162	519
+khazel grin	1	Hazel Green	3617	34.93231	-86.57194	356
+	1	Hazel Green	3647	42.53278	-90.43457	310
+khazel krest	1	Hazel Crest	3633	41.5717	-87.69449	415
+khazel park	1	Hazel Park	3644	42.46254	-83.10409	422
+khazelau	1	Haselau	756	53.66181	9.6201	305
+khazeline	1	Haselünne	754	52.67308	7.48675	410
+khazeljunne	1	Haselünne	754	52.67308	7.48675	410
+khazelvud	1	Hazelwood	3634	38.77144	-90.37095	441
+	1	Hazelwood	3636	35.46871	-83.00403	322
+khazen	1	Hazen	3650	47.29445	-101.62266	340
+	1	Hazen	3630	34.78093	-91.58097	315
+khazha	1	Kaz̲h̲ah	20	34.24088	70.18274	100
+khazhi khel	1	Ḩājī Khēl	32	35.10922	69.43341	100
+khazhzha	1	Ḩajjah	3813	15.69425	43.60582	464
+khazlekharst	1	Hazlehurst	3632	31.86963	-82.5943	362
+	1	Hazlehurst	3635	31.86044	-90.39593	359
+khazlov	1	Hazlov	735	50.15634	12.27238	318
+khazlton	1	Hazleton	3639	40.95842	-75.97465	440
+khazlzurst	1	Hazlehurst	3635	31.86044	-90.39593	359
+khaznah	1	Khaznah Tabah	1402	36.36306	43.35824	415
+khaznah tabah	0	Khaznah Tabah	1402	36.36306	43.35824	415
+khaznah tappeh	1	Khaznah Tabah	1402	36.36306	43.35824	415
+khazratsho	1	Hazratishoh	3698	41.39465	71.78903	377
+khazret sha	1	Hazratishoh	3698	41.39465	71.78903	377
+khaҷikˌabul	1	Hacıqabul	214	40.03874	48.94286	436
+khb	1	Karbala	1404	32.61603	44.02488	609
+khbarovsk	1	Khabarovsk	2854	48.46204	135.0971	579
+khc	1	Kerch	3586	45.35675	36.47542	517
+khchas	2	Damnak Khchas	1615	13.49644	103.40992	381
+khchau	1	Phumĭ Khchau	1635	11.91556	105.13711	394
+khd	1	Khorramabad	1432	33.48778	48.35583	552
+khe	1	Kherson	3610	46.63695	32.61458	482
+	2	Thanh Khê	3766	16.0706	108.19102	530
+	2	An Khê	3755	13.95	108.655	491
+	2	Thị Trấn Mạo Khê	3761	21.05858	106.59255	486
+	2	Mỹ Khê	3763	15.15	108.9	438
+	2	Thị Trấn Thất Khê	3759	22.25525	106.47359	430
+	2	Hương Khê	3738	18.17669	105.70019	403
+	2	Thị Trấn Đông Khê	3765	22.42939	106.43194	396
+khe sanh	0	Khe Sanh	3747	16.62825	106.73884	414
+khe tre	0	Khe Tre	3770	16.1691	107.71793	100
+khealdton	1	Healdton	3638	34.23315	-97.4878	344
+khearn	1	Hearne	3618	30.87852	-96.59303	365
+khearne	1	Hearne	3618	30.87852	-96.59303	365
+kheas	1	Heath	3627	40.02284	-82.4446	402
+	1	Heath	3618	32.83651	-96.47499	391
+kheavener	1	Heavener	3638	34.88927	-94.60078	353
+kheb	1	Cheb	735	50.07963	12.37392	452
+khebagodi	1	Hebbagodi	1370	12.82632	77.68085	454
+khebbronvill	1	Hebbronville	3618	27.30688	-98.68032	366
+khebda	0	Khebda	2819	42.44539	46.55161	344
+kheber overgaard	1	Heber-Overgaard	3655	34.41414	-110.56956	345
+kheber siti	1	Heber City	3658	40.5069	-111.41324	396
+khebertsfelden	1	Hebertsfelden	747	48.40596	12.82259	358
+khebertskhauzen	1	Hebertshausen	747	48.28959	11.46526	371
+khebi	1	Hebi	619	35.73231	114.28616	580
+	1	Heby	2931	59.93815	16.86217	344
+khebibchevo	1	Lyubimets	292	41.84432	26.08115	391
+khebju	1	Heby	2931	59.93815	16.86217	344
+khebn	1	Höfn	1450	64.25388	-15.21212	323
+khebron	1	Hebron	2669	31.52935	35.0938	521
+	1	Hebron	3624	39.06589	-84.70106	377
+	1	Hebron	3622	41.31865	-87.20031	357
+	1	Hebron	3627	39.96173	-82.49127	338
+	1	Hebron	3651	40.16639	-97.58588	319
+	1	Hebron	3639	40.33898	-76.3994	312
+	1	Hebron	3633	42.47169	-88.43232	308
+	1	Hebron	3626	38.42012	-75.68771	304
+	1	Hebron	3643	44.19813	-70.40645	304
+khebron ehstehjts	1	Hebron Estates	3624	38.04951	-85.66607	306
+khebron estejts	1	Hebron Estates	3624	38.04951	-85.66607	306
+khece	1	Heze	622	35.23929	115.47358	613
+khechi	1	Hechi	633	24.69285	108.08376	552
+khechna	2	Khemis el Khechna	813	36.64997	3.3308	467
+khechzhen	1	Hezheng Chengguanzhen	613	35.42999	103.35725	100
+khechzhou	1	Linxia Chengguanzhen	613	35.60028	103.20639	544
+khecles	1	Hetzles	747	49.63333	11.13333	311
+kheczjan	1	Hejiang	614	28.81161	105.83359	514
+khed	0	Khed	1369	17.71888	73.39693	423	Ratnagiri
+	0	Khed	1369	18.33811	73.84677	387	Pune Division
+khed of vestport	1	Head of Westport	3642	41.62094	-71.06199	417
+khed of ze kharbor	1	Head of the Harbor	3645	40.90343	-73.15789	317
+kheda	0	Kheda	1378	22.75218	72.68533	441
+khedbrahma	0	Khedbrahma	1378	24.0299	73.04632	447
+khedda	2	Draa Ben Khedda	823	36.73436	3.96223	447
+kheddache	2	Beni Kheddache	3442	33.25279	10.19883	347
+kheddeskhajm	1	Heddesheim	748	49.50556	8.60361	406
+khede	1	Hede	615	33.7722	120.26176	495
+khedemura	1	Hedemora	2941	60.27973	15.98855	387
+khederah	1	Hadera	1335	32.44192	34.9039	503
+khedersleben mansfeld	1	Hedersleben	752	51.54891	11.64983	301	51.55° N 11.65° E
+khedersleben mansfeld zidkharc	1	Hedersleben	752	51.54891	11.64983	301	51.55° N 11.65° E
+khedeskhajm	1	Heddesheim	748	49.50556	8.60361	406
+khedfark	1	Baranyntsi	3599	48.57561	22.32729	321
+khedingen	1	Hedingen	543	47.29794	8.44833	345
+khedland	1	Headland	3617	31.35128	-85.34216	368
+khedlend	1	Headland	3617	31.35128	-85.34216	368
+khedun	1	Hedong	634	23.9196	115.7801	501	Meizhou Shi
+khedvig viladzh	1	Hedwig Village	3618	29.77745	-95.51716	311
+khedvig vilidz	1	Hedwig Village	3618	29.77745	-95.51716	311
+kheemskerk	1	Heemskerk	2409	52.51108	4.67165	459
+kheerlen	1	Heerlen	2418	50.88365	5.98154	497
+khefej	1	Hefei	617	31.86389	117.28083	698
+khefen	1	Heffen	255	51.04722	4.41599	334
+kheflin	1	Heflin	3617	33.64899	-85.58746	355
+khefziba	1	Hephzibah	3632	33.31403	-82.09679	360
+khegan	1	Hegang	638	47.34727	130.29033	587
+kheganes	1	Höganäs	2932	56.19971	12.55795	417
+khegang	1	Hegang	638	47.34727	130.29033	587
+khegendorf	1	Hägendorf	546	47.33497	7.84133	364
+kheggenshvil	1	Häggenschwil	541	47.49462	9.34487	309
+kheglingen	1	Hägglingen	542	47.38851	8.25285	334
+khehbi	1	Hebi	619	35.73231	114.28616	580
+khehbron	1	Hebron	3641	41.65788	-72.36592	397
+khehchuan	1	Hechuan	624	29.99228	106.26461	558
+khehchzhou	1	Hezhou	633	24.40357	111.56675	600
+khehczeh	1	Heze	622	35.23929	115.47358	613
+khehda	1	Heda	1538	34.96277	138.78543	357
+khehdli	1	Hadley	3645	43.31729	-73.84818	301
+khehdzhu	1	Haeju	1659	38.04056	125.71472	535
+khehfehj	1	Hefei	617	31.86389	117.28083	698
+	1	Luzhou	614	28.8903	105.42575	600
+khehgan	1	Hegang	638	47.34727	130.29033	587
+khehjburn	1	Heyburn	3661	42.55852	-113.7639	351
+khehjden	1	Hayden	3659	40.49529	-107.25729	327
+	1	Hyden	3624	37.16093	-83.37324	256
+khehjfild	1	Hayfield	3649	43.89052	-92.84769	312
+khehjkheh	1	Heihe	638	50.24413	127.49016	535
+khehjldon	1	Haledon	3637	40.93565	-74.18626	393
+khehjuan	1	Heyuan	634	23.73333	114.68333	567
+khehjzehl park	1	Hazel Park	3644	42.46254	-83.10409	422
+khehjzlvud	1	Hazelwood	3634	38.77144	-90.37095	441
+khehktor	1	Hector	3649	44.74385	-94.71555	304
+khehlena	1	Helena	3664	46.59271	-112.03611	451
+khehllouehll	1	Hallowell	3643	44.2859	-69.79088	337
+khehlm	1	Chełm	2571	51.14312	23.4716	478
+khehlmna	1	Chełmno	2583	53.34855	18.4251	431
+khehlper	1	Helper	3658	39.68413	-110.85461	333
+khehlune	1	Helong	639	42.53974	128.99722	493
+khehmilton	1	Hamilton	3627	39.3995	-84.56134	480
+	1	Hamilton	3664	46.24687	-114.16037	366
+	1	Hamilton	3634	39.74362	-93.99827	324
+khehmpsted	1	Hampstead	3652	42.87453	-71.18117	394
+	1	Hampstead	470	45.48075	-73.6467	385
+	1	Hampstead	3626	39.60483	-76.84998	380
+	1	Hampstead	3636	34.36767	-77.71053	361
+	1	Hampstead	2451	-43.90834	171.75011	317
+khehmpton	1	Hampton	3619	37.02987	-76.34522	514
+	1	Hampton	3652	42.93759	-70.83894	399
+	1	Hampton	3632	33.38706	-84.28298	387
+	1	Hampton	3626	39.42288	-76.58469	370
+	1	Hampton	3648	42.74192	-93.20242	363
+	1	Hampton	3628	32.87794	-81.12761	343
+	1	Hampton	3633	41.55587	-90.4093	327
+	1	Hampton	3637	40.70704	-74.956	314
+	1	Hampton	3630	33.53789	-92.46988	311
+khehmpton behjs	1	Hampton Bays	3645	40.86899	-72.51759	413
+khehmton	1	Hampton	3652	42.93759	-70.83894	399
+khehmton fols	1	Hampton Falls	3652	42.9162	-70.86366	330
+khehnford	1	Hanford	3656	36.32745	-119.64568	475
+khehnkok	1	Hancock	3643	44.52924	-68.25363	335
+khehnniker	1	Henniker	3652	43.1798	-71.8223	324
+khehnshan	1	Hengshan	638	45.20837	130.89808	522
+khehnshuj	1	Hengshui	627	37.73908	115.68348	572
+khehnson	1	Hanson	3642	42.0751	-70.88004	401
+khehnujan	1	Hengyang	623	26.88946	112.61888	603
+khehpo	1	Hepo	634	23.43077	115.82991	512
+khehpu	1	Hepu	633	21.65921	109.20011	529
+khehrkulaneum	1	Herculaneum	3634	38.26839	-90.38012	360
+khehrmann	1	Hermann	3634	38.70421	-91.43738	338
+khehrmantaun	1	Hermantown	3649	46.80689	-92.23825	399
+khehrmiston	1	Hermiston	3665	45.84041	-119.28946	424
+khehslekhalm	1	Hässleholm	2932	56.15905	13.76638	429
+khehvlok	1	Havelock	3636	34.87905	-76.90133	431
+kheidelberg	1	Heidelberg	3618	26.19702	-97.88028	324
+	1	Heidelberg	3639	40.39229	-80.09089	309
+kheikinlaakso	1	Heikinlaakso	989	60.26873	25.07379	348
+kheikinlakso	1	Heikinlaakso	989	60.26873	25.07379	348
+kheimara	1	Himarë	70	40.10167	19.74472	366
+kheir	2	Mers El Kheir	1903	33.86262	-6.92964	424
+kheivani	0	Kheivani	1053	43.3841	40.04364	349
+khej	1	Hay	155	-34.50903	144.84306	338
+khejbarn	1	Heyburn	3661	42.55852	-113.7639	351
+khejbeliada	1	Heybeliada	3503	40.8759	29.0894	365
+khejbern	1	Heyburn	3661	42.55852	-113.7639	351
+khejburn	1	Heyburn	3661	42.55852	-113.7639	351
+khejden	1	Hayden	3661	47.76602	-116.78658	415
+	1	Hayden	3659	40.49529	-107.25729	327
+khejdun	1	Hayden	3661	47.76602	-116.78658	415
+	1	Hayden	3659	40.49529	-107.25729	327
+khejfild	1	Hayfield	3619	38.75178	-77.13581	359
+	1	Hayfield	3649	43.89052	-92.84769	312
+khejgerstaun	1	Hagerstown	3626	39.64176	-77.71999	461
+khejl	1	Hayle	1038	50.18392	-5.42137	391
+khejli	1	Hailey	3661	43.51963	-114.31532	391
+khejling	1	Hayling Island	1038	50.7838	-0.96869	423
+khejlivil	1	Haleyville	3617	34.22649	-87.62141	361
+khejlivill	1	Haleyville	3617	34.22649	-87.62141	361
+khejlsajt	1	Halesite	3645	40.88843	-73.4154	340
+khejlsoven	1	Halesowen	1038	52.44859	-2.04938	478
+khejmarket	1	Haymarket	3619	38.81206	-77.63638	330
+khejnjavesi	1	Heinävesi	997	62.43333	28.6	347
+khejnola	1	Heinola	998	61.20564	26.03811	425
+khejns	1	Haines	3662	59.23595	-135.44533	324
+khejns siti	1	Haines City	3621	28.1145	-81.62009	436
+khejnvil	1	Hayneville	3617	32.18403	-86.58025	294
+khejnvill	1	Hayneville	3617	32.18403	-86.58025	294
+khejpvil	1	Hapeville	3632	33.66011	-84.4102	382
+khejs	1	Hays	3623	38.87918	-99.32677	432
+khejst op den berg	1	Heist-op-den-Berg	255	51.07537	4.72827	458
+khejstings	1	Hastings	1038	50.85568	0.58009	497
+	1	Hastings	2465	-39.6381	176.84918	495
+	1	Hastings	3651	40.58612	-98.38839	440
+	1	Hastings	3649	44.7433	-92.85243	435
+	1	Hastings	3644	42.64587	-85.29084	386
+	1	Hastings	3639	40.66507	-78.71225	309
+khejstings na khadsonu	1	Hastings-on-Hudson	3645	40.99454	-73.87875	390
+khejti	1	Hayti	3634	36.23368	-89.74953	345
+khejton	1	Huyton	1038	53.4115	-2.83935	474
+khejurd	1	Hayward	3656	37.66882	-122.0808	520
+khejuurd	1	Hayward	3647	46.01301	-91.48462	336
+khejuurds khijt	1	Haywards Heath	1038	50.99769	-0.10313	453
+khejvard	1	Hayward	3656	37.66882	-122.0808	520
+	1	Hayward	3647	46.01301	-91.48462	336
+khejven	1	Haven	3623	37.8989	-97.78283	309
+khejverkhil	1	Haverhill	3621	26.69118	-80.12004	331
+khejverstro	1	Haverstraw	3645	41.19759	-73.96458	409
+khejvertaun	1	Havertown	3639	39.98095	-75.30852	470
+khejvors	1	Heyworth	3633	40.31337	-88.97369	346
+khejvril	1	Haverhill	3642	42.7762	-71.07728	480
+khejvud	1	Heywood	156	-38.13294	141.62949	322
+khejvurkhil	1	Haverhill	3652	44.03451	-72.06398	366
+khejz	1	Hays	3623	38.87918	-99.32677	432
+	1	Hays	3636	36.24985	-81.11564	327
+khejzel del	1	Hazel Dell	3663	45.67151	-122.66288	429
+khejzel krest	1	Hazel Crest	3633	41.5717	-87.69449	415
+khejzel park	1	Hazel Park	3644	42.46254	-83.10409	422
+khejzelkherst	1	Hazlehurst	3632	31.86963	-82.5943	362
+	1	Hazlehurst	3635	31.86044	-90.39593	359
+khejzelton	1	Hazleton	3639	40.95842	-75.97465	440
+khejzelvud	1	Hazelwood	3634	38.77144	-90.37095	441
+khejzen	1	Hazen	3630	34.78093	-91.58097	315
+khejzin	1	Hazen	3650	47.29445	-101.62266	340
+	1	Hazen	3630	34.78093	-91.58097	315
+khejzlton	1	Hazleton	3639	40.95842	-75.97465	440
+khejzlvud	1	Hazelwood	3634	38.77144	-90.37095	441
+khejzulkhurst	1	Hazlehurst	3635	31.86044	-90.39593	359
+khejzvil	1	Haysville	3623	37.56446	-97.35227	405
+	1	Hayesville	3636	35.0462	-83.81795	257
+khejzvill	1	Hayesville	3665	44.98595	-122.98287	430
+	1	Hayesville	3636	35.0462	-83.81795	257
+khekhberg	1	Höchberg	747	49.78446	9.88223	397
+khekhenkirkhen zigertsbrun	1	Höhenkirchen-Siegertsbrunn	747	48.01932	11.71906	398
+khekhenshvand	1	Höchenschwand	748	47.73333	8.16667	340
+khekhingen	1	Hechingen	748	48.35149	8.96317	429
+khekhkhajm	1	Höchheim	747	50.36667	10.45	312
+khekho	1	Heho	2108	20.72315	96.82278	497
+khekhshtat an der ajsh	1	Höchstadt an der Aisch	747	49.70617	10.81329	414
+khekhshtet na dunavu	1	Höchstädt an der Donau	747	48.61124	10.56816	383
+khekhst im odenvald	1	Höchst im Odenwald	746	49.79972	8.99944	401
+khekhtauzen	1	Hechthausen	754	53.64041	9.23942	356
+khekhtkhauzen	1	Hechthausen	754	53.64041	9.23942	356
+khekinan	1	Hekinan	1547	34.88333	136.98333	486
+kheklingen	1	Hecklingen	752	51.84705	11.53416	360
+khekopako	1	Jecopaco	2287	27.19824	-109.76956	308
+khekra	0	Khekra	1366	28.86586	77.2841	463
+kheksem	1	Hexham	1038	54.96986	-2.104	406
+khekster	1	Höxter	751	51.77501	9.38155	451
+khektor	1	Hector	3649	44.74385	-94.71555	304
+khekun	1	Hecun	627	36.53333	114.11111	569
+khel	1	Hel	2581	54.60384	18.80351	362
+	2	Daud Khel	2564	32.87533	71.57118	442
+	2	Abdul Khel	2565	32.39967	70.91311	408
+	2	Datta Khel	2565	32.90849	69.74477	302
+	2	Yaḩyá Khēl	26	32.93742	68.64622	100
+	2	Māmā Khēl	20	34.24494	69.9968	100
+	2	Khudāydād Khēl	42	35.17835	67.68758	100
+	2	Jānī Khēl	26	32.76315	68.39722	100
+	2	Ḩājī Khēl	32	35.10922	69.43341	100
+	2	‘Alī Khēl	23	33.94253	69.71908	100
+	2	‘Alāqahdārī Yōsuf Khēl	26	33.05195	68.65	100
+	2	Salām Khēl	23	33.67067	69.32983	100
+khel bazar	2	Musa Khel Bazar	2568	30.85944	69.82208	100
+khela	1	Khonsa	1365	27.01667	95.56667	401
+	2	Bat Khela	2565	34.6178	71.97247	487
+	2	Dursh Khela	2565	35.00028	72.45217	450
+khelal	1	Hilal	3482	37.47337	42.78923	342
+khelari	1	Khalāri	1389	23.65063	85.00744	430
+khelat	1	Kalat	2568	29.02663	66.59361	443
+khelbra	1	Helbra	752	51.55	11.5	368
+kheldikhiroj	1	Alkhazurovo	2794	43.0639	45.65134	374
+kheldikhiroy	1	Alkhazurovo	2794	43.0639	45.65134	374
+kheldo	1	Geldo	949	39.83333	-0.46667	287
+kheldrungen	1	Heldrungen	744	51.30208	11.21816	336
+kheleforsh	1	Hällefors	2938	59.78388	14.52197	365
+khelemano	1	Helemano	3667	21.53602	-158.01894	341
+khelen	1	Hehlen	754	51.98858	9.47004	334
+khelena	1	Helena	3664	46.59271	-112.03611	451
+	1	Helena	3617	33.29622	-86.8436	426
+	1	Helena	3630	34.52955	-90.59177	374
+	1	Helena	3632	32.07379	-82.91459	346
+	1	Helena	3638	36.54614	-98.27007	316
+	1	Helena	3635	30.49464	-88.49585	308
+khelena vali sautist	1	Helena Valley Southeast	3664	46.61527	-111.92156	392
+khelena vehlli nordist	1	Helena Valley Northeast	3664	46.69882	-111.95207	348
+khelena vehlli nordvest	1	Helena Valley Northwest	3664	46.72894	-112.06275	354
+khelena vehlli vest central	1	Helena Valley West Central	3664	46.66291	-112.06044	390
+khelena vest khelena	1	Helena-West Helena	3630	34.5291	-90.59	405
+khelena vest sajd	1	Helena West Side	3664	46.59672	-112.11304	322
+khelena zapadna khelena	1	Helena-West Helena	3630	34.5291	-90.59	405
+khelensboro	1	Helensburgh	1039	56.00614	-4.72648	412
+khelensburg	1	Helensburgh	1039	56.00614	-4.72648	412
+	1	Helensburgh	155	-34.17836	150.99522	349
+khelental	1	Hellenthal	751	50.48333	6.43333	393
+khelevutslojs	1	Hellevoetsluis	2408	51.83333	4.13333	434
+khelgoland	1	Helgoland	756	54.18143	7.8863	313
+kheli	1	Pórto Chéli	1123	37.32786	23.14384	342
+khelidon	1	Helidon	154	-27.55316	152.12398	303
+khelina	1	Helena	3617	33.29622	-86.8436	426
+	1	Helena	3630	34.52955	-90.59177	374
+khelingen	1	Hellingen	744	50.25	10.68333	276
+kheljulja	1	Khelyulya	2820	61.739	30.689	349
+khellental	1	Hellenthal	751	50.48333	6.43333	393
+khellerau	1	Hellerau	745	51.11667	13.75	350
+khellertaun	1	Hellertown	3639	40.57954	-75.34073	377
+khellevutsljojs	1	Hellevoetsluis	2408	51.83333	4.13333	434
+khellingen	1	Hellingen	744	50.25	10.68333	276
+khelm	1	Chełm	2571	51.14312	23.4716	478
+khelmbrekhts	1	Helmbrechts	747	50.23557	11.71589	398
+khelmec	1	Chełmiec	2574	49.63051	20.66425	343
+khelmehtta	1	Helmetta	3637	40.37677	-74.4246	335
+khelmek	1	Chełmek	2574	50.10163	19.24801	396
+khelmet	1	Tõrva	900	58.00278	25.935	343
+khelmeta	1	Helmetta	3637	40.37677	-74.4246	335
+khelmetta	1	Helmetta	3637	40.37677	-74.4246	335
+khelmno	1	Chełmno	2583	53.34855	18.4251	431
+khelmond	1	Helmond	2412	51.48167	5.66111	487
+khelmonzjodt	1	Hellmonsödt	148	48.43333	14.3	323
+khelmshhet	1	Helmstedt	754	52.2279	11.00985	441
+khelmshtadt	1	Helmstadt	747	49.7618	9.70803	341
+khelmshtat	1	Helmstadt	747	49.7618	9.70803	341
+khelmshtedt	1	Helmstedt	754	52.2279	11.00985	441
+khelmshteht	1	Helmstedt	754	52.2279	11.00985	441
+khelmshtet	1	Helmstedt	754	52.2279	11.00985	441
+khelmzha	1	Chełmża	2583	53.18463	18.60466	419
+khelotes	1	Helotes	3618	29.57801	-98.68975	393
+khelper	1	Helper	3658	39.68413	-110.85461	333
+khelpsen	1	Helpsen	754	52.31131	9.11676	330
+khelpur	1	Helper	3658	39.68413	-110.85461	333
+khelpzen	1	Helpsen	754	52.31131	9.11676	330
+khelsa	1	Helsa	746	51.25981	9.68872	377
+khelset	1	Hjelset	2423	62.7805	7.49277	300
+khelsinborg	1	Helsingborg	2932	56.04673	12.69437	502
+khelsingbarg	1	Helsingborg	2932	56.04673	12.69437	502
+khelsingborg	1	Helsingborg	2932	56.04673	12.69437	502
+khelsingbori	1	Helsingborg	2932	56.04673	12.69437	502
+khelsinge	1	Helsinge	769	56.02283	12.19752	394
+khelsinger	1	Helsingør	769	56.03606	12.6136	454
+khelsingjor	1	Helsingør	769	56.03606	12.6136	454
+khelsinki	1	Helsinki	989	60.16952	24.93545	612
+khelsinki osh	1	Helsinki	989	60.16952	24.93545	612
+kheluan	1	Ḩalwān	930	29.84144	31.30084	536
+khelunsburg	1	Helensburgh	1039	56.00614	-4.72648	412
+khelvachauri	0	Khelvachauri	1049	41.58452	41.6731	100
+khelviken	1	Höllviken	2932	55.40982	12.9558	417
+khelyulya	0	Khelyulya	2820	61.739	30.689	349
+khelza	1	Helsa	746	51.25981	9.68872	377
+khelzinki	1	Helsinki	989	60.16952	24.93545	612
+khem	2	Kaa-Khem	2848	51.69435	94.57021	402
+	2	Toora-Khem	2848	52.46863	96.12031	335
+khem belder	1	Kyzyl	2848	51.71108	94.43776	507
+khem karan	0	Khem Karan	1383	31.14443	74.55938	413
+khemam	1	Khomām	1421	37.39016	49.65846	432
+khemarak phoumin	1	Koh Kong	1623	11.61531	102.9838	452
+khemarak phoumin ville	1	Koh Kong	1623	11.61531	102.9838	452
+khemarat	0	Khemarat	3355	16.04252	105.21836	100
+khemareah phumint	1	Koh Kong	1623	11.61531	102.9838	452
+khemau	1	Hemau	747	49.05399	11.78195	394
+khembi bridzh	1	Hemby Bridge	3636	35.10371	-80.62798	323
+khemel khempsted	1	Hemel Hempstead	1038	51.75368	-0.44975	498
+khemenlina	1	Hämeenlinna	983	60.99596	24.46434	484
+khemer	1	Hemer	751	51.38707	7.77019	457
+khemet	1	Hemet	3656	33.74761	-116.97307	492
+khemfill	1	Hemphill	3618	31.34074	-93.84685	309
+khemichet	1	Khenichet-sur Ouerrha	1903	34.44041	-5.67879	405
+khemingshtet	1	Hemmingstedt	756	54.1547	9.08063	348
+khemis des zemamra	1	Zemamra	1902	32.62287	-8.70227	416
+khemis du sahel	1	Khemis Sahel	1894	35.25344	-6.0796	383
+khemis el khechma	1	Khemis el Khechna	813	36.64997	3.3308	467
+khemis el khechna	0	Khemis el Khechna	813	36.64997	3.3308	467
+khemis miliana	0	Khemis Miliana	855	36.26104	2.22015	491
+khemis sahel	0	Khemis Sahel	1894	35.25344	-6.0796	383
+khemisset	0	Khemisset	1903	33.82404	-6.06627	516
+khemkhofen	1	Hemhofen	747	49.68333	10.93333	373
+khemlok	1	Hemlock	3644	43.41475	-84.23054	317
+khemlok farms	1	Hemlock Farms	3639	41.32676	-75.03656	352
+khemmarat	1	Khemarat	3355	16.04252	105.21836	100
+khemmingshtedt	1	Hemmingstedt	756	54.1547	9.08063	348
+khemmis	1	Akhmīm	913	26.5622	31.74566	518
+khemmor	1	Hemmoor	754	53.68844	9.15241	395
+khemnic	1	Chemnitz	745	50.8357	12.92922	539
+khemor	1	Hemmoor	754	53.68844	9.15241	395
+khempsted	1	Hempstead	3645	40.70621	-73.61874	474
+	1	Hempstead	3618	30.09744	-96.07829	385
+khempton	1	Hampton	3619	37.02987	-76.34522	514
+	1	Hampton	3652	42.93759	-70.83894	399
+	1	Hampton	3632	33.38706	-84.28298	387
+	1	Hampton	3626	39.42288	-76.58469	370
+	1	Hampton	3648	42.74192	-93.20242	363
+	1	Hampton	3628	32.87794	-81.12761	343
+	1	Hampton	3637	40.70704	-74.956	314
+	1	Hampton	3630	33.53789	-92.46988	311
+khemsbakh	1	Hemsbach	748	49.59075	8.64779	409
+khemse	1	Hemse	2936	57.23788	18.37443	322
+khemsedal	1	Hemsedal	2426	60.86293	8.55337	328
+khemsen	1	Heemsen	754	52.7045	9.2632	323
+khemstede	1	Heemstede	2409	52.34992	4.62301	441
+khemzen	1	Heemsen	754	52.7045	9.2632	323
+khen	1	Höhn	749	50.61667	7.98333	351
+	2	Bang Khen	3357	13.87741	100.6255	100
+	2	Mường Khến	3743	20.61441	105.27948	100
+khenagar	1	Henagar	3617	34.63508	-85.76719	337
+khenaro ehstrada	1	Genaro Estrada	2291	25.93611	-108.39639	353
+khenaro kodina	1	Genaro Codina	2289	22.48703	-102.45648	317
+khenchela	0	Khenchela	859	35.43583	7.14333	506
+khencheshti	1	Hînceşti	1930	46.83089	28.58999	423
+khencini	1	Chęciny	2575	50.80021	20.46229	363
+khenciny	1	Chęciny	2575	50.80021	20.46229	363
+khendehrsan	1	Henderson	3660	36.0397	-114.98194	546
+khenderson	1	Henderson	3660	36.0397	-114.98194	546
+	1	Henderson	3624	37.83615	-87.59001	446
+	1	Henderson	3636	36.32959	-78.39916	418
+	1	Henderson	3618	32.15322	-94.79938	413
+	1	Henderson	114	-36.29818	-61.71856	399
+	1	Henderson	3629	35.43924	-88.64144	382
+	1	Henderson	3625	30.31325	-91.79039	324
+	1	Henderson	3632	32.00813	-81.25887	322
+khendersonvil	1	Hendersonville	3629	36.30477	-86.62	475
+	1	Hendersonville	3636	35.31873	-82.46095	414
+khendersun	1	Henderson	3660	36.0397	-114.98194	546
+khendon	1	Hendon	1038	51.6	-0.21667	100
+khendrik ido ambakht	1	Hendrik-Ido-Ambacht	2408	51.84417	4.63889	432
+khendron	1	Hendron	3624	37.0395	-88.62922	367
+khendungen	1	Hendungen	747	50.39462	10.35204	301
+khenef	1	Hennef (Sieg)	751	50.77555	7.28308	468
+khenefos	1	Hønefoss	2426	60.16804	10.25647	414
+khenejin	0	Khenejīn	1434	34.75638	49.53208	351
+kheneral	1	General Roca	131	-39.03333	-67.58333	486
+kheneral alatriste san khoakin	1	General Alatriste (San Joaquín)	2271	18.84028	-96.79361	305
+kheneral andres figeroa	1	General Andrés Figueroa	2288	20.3	-103.60728	334
+kheneral ankhel flores la palma	1	General Ángel Flores (La Palma)	2291	24.81917	-107.65667	399
+kheneral bravo	1	General Bravo	2276	25.79301	-99.18024	360
+kheneral ehnrike ehstrada	1	General Enrique Estrada	2289	22.99658	-102.74281	359
+kheneral ehnrike martines	1	General Enrique Martínez	3672	-33.20388	-53.80524	316
+kheneral felipe ankheles los ankheles	1	General Felipe Ángeles (Los Ángeles)	2273	19.8975	-98.92611	358
+kheneral francisko villa	1	General Francisco Villa	2294	18.74412	-102.24968	312
+kheneral ignasio saragosa	1	General Ignacio Zaragoza	2298	21.88168	-102.46459	321
+kheneral kaliksto kontreras	1	General Calixto Contreras	2292	24.42957	-104.04575	335
+kheneral khuan khose bas san khose del korral	1	General Juan José Baz (San José del Corral)	2271	18.82167	-96.81806	306
+kheneral khuan khose rios	1	General Juan José Ríos	2289	24.32639	-103.40568	307
+kheneral lasaro kardenas	1	General Lázaro Cárdenas	2283	20.56192	-100.24492	366
+	1	General Lázaro Cárdenas	2292	25.29425	-103.99782	329
+kheneral lasaro kardenas ehl kolorado	1	General Lázaro Cárdenas (El Colorado)	2283	20.56389	-100.24389	364
+kheneral lauro g kaloka ehl raskon	1	General Lauro G. Caloca (El Rascón)	2289	22.37806	-102.0575	305
+kheneral luis felipe dominges suares	1	General Luis Felipe Domínguez Suárez	2281	17.65639	-91.53667	302
+kheneral migel aleman	1	General Miguel Alemán	2271	18.8921	-96.79665	416
+kheneral pacheko	1	General Pacheco	114	-34.45256	-58.64312	464
+kheneral panfilo natera	1	General Pánfilo Natera	2289	22.66495	-102.10981	366
+kheneral paskual fentes	1	General Pascual Fentes	2275	16.43472	-94.2627	304
+kheneral pedro marija anaja	1	General Pedro María Anaya	2273	20.15549	-99.34818	319
+kheneral saragosa	1	General Zaragoza	2276	23.97269	-99.77265	329
+kheneral sepeda	1	General Cepeda	2285	25.37767	-101.47571	364
+kheneral simon bolivar	1	General Simón Bolívar	2292	24.68771	-103.22572	312
+kheneral suasua	1	General Zuazua	2276	25.89598	-100.1078	400
+kheneral teran	1	Ciudad General Terán	2276	25.25902	-99.68276	380
+kheneral trevino	1	General Treviño	2276	26.22314	-99.48471	301
+kheneral vilegas	1	General Villegas	114	-35.03264	-63.01484	435
+khenford	1	Hanford	3656	36.32745	-119.64568	475
+khengersberg	1	Hengersberg	747	48.77255	13.05485	388
+khengjang	1	Hengyang	623	26.88946	112.61888	603
+khengsberg	1	Hengsberg	145	46.8692	15.4505	240
+khengshuej	1	Hengshui	627	37.73908	115.68348	572
+khenichet	1	Khenichet-sur Ouerrha	1903	34.44041	-5.67879	405
+khenichet sur ouerrha	0	Khenichet-sur Ouerrha	1903	34.44041	-5.67879	405
+khenifra	0	Khenifra	1898	32.93492	-5.66167	511
+	1	Kenitra	1903	34.26101	-6.5802	567
+khenigsdorf	1	Hennigsdorf	753	52.63598	13.20419	442
+kheniker	1	Henniker	3652	43.1798	-71.8223	324
+khenikhen	1	Hähnichen	745	51.3654	14.86098	319
+khenis	1	Khunays	3421	35.71667	10.81667	411
+khenj	1	Khinj	48	35.42898	69.73482	100
+khenjan	1	Khinjān	46	35.58908	68.90093	100
+khenjin	1	Khenejīn	1434	34.75638	49.53208	351
+khenkok	1	Hancock	3644	47.12687	-88.58096	366
+	1	Hancock	3626	39.69898	-78.17973	319
+khenndorf am vallerze	1	Henndorf am Wallersee	144	47.9	13.18333	372
+khenndorf am vallerzee	1	Henndorf am Wallersee	144	47.9	13.18333	372
+khennef	1	Hennef (Sieg)	751	50.77555	7.28308	468
+khennepin	1	Hennepin	3633	41.2542	-89.34231	285
+khennessei	1	Hennessey	3638	36.1092	-97.89867	334
+khennigsdorf	1	Hennigsdorf	753	52.63598	13.20419	442
+khenniker	1	Henniker	3652	43.1798	-71.8223	324
+khenri	1	Henry	3633	41.11142	-89.35648	337
+khenri fork	1	Henry Fork	3619	36.96625	-79.87031	309
+khenriehtta	1	Henryetta	3638	35.43983	-95.98194	376
+khenrietta	1	Henrietta	3645	43.05923	-77.61222	463
+	1	Henryetta	3638	35.43983	-95.98194	376
+	1	Henrietta	3618	33.81732	-98.19532	348
+khenrijeta	1	Henrietta	3618	33.81732	-98.19532	348
+khenrijvill	1	Henryville	3622	38.54173	-85.76774	328
+khenrjeta	1	Henryetta	3638	35.43983	-95.98194	376
+khenshuy	1	Hengshui	627	37.73908	115.68348	572
+khensvil	1	Hanceville	3617	34.06065	-86.7675	352
+khenttaa	1	Henttaa	989	60.19027	24.72696	359
+khenvajler	1	Hennweiler	749	49.81667	7.43333	313
+kheoviljas laureles del kampanario	1	Geovillas Laureles del Campanario	2288	21.33056	-101.92361	325
+khepfingen	1	Höpfingen	748	49.6025	9.42861	352
+khepner	1	Heppner	3665	45.35318	-119.5578	311
+khepnur	1	Heppner	3665	45.35318	-119.5578	311
+kheppnehr	1	Heppner	3665	45.35318	-119.5578	311
+kheppner	1	Heppner	3665	45.35318	-119.5578	311
+kher grenckhauzen	1	Höhr-Grenzhausen	749	50.43474	7.66903	399
+khera	1	Khaira	1393	28.59417	76.97011	356
+	2	Bawāni Khera	1372	28.94919	76.03108	431
+	2	Nal Khera	1377	23.83602	76.24316	422
+	2	Rāni Khera	1393	28.70604	77.02584	422
+khera kalan	0	Khera Kalān	1393	28.77445	77.11718	392
+khera khurd	0	Khera Khurd	1393	28.77555	77.09967	399
+kheragarh	1	Khairāgarh	1366	26.94352	77.81816	430
+kheraibi	1	An Nāşirah	3274	34.78769	36.28559	100
+kheraji	1	Kharājī	1443	27.40267	57.23705	367
+	1	Kharājī	1435	32.09346	50.83098	346
+kherald	1	Herald	3656	38.29575	-121.24439	308
+kherald kharbor	1	Herald Harbor	3626	39.05372	-76.56913	342
+kheralu	0	Kherālu	1378	23.88534	72.61869	434
+kherameh	0	Kherāmeh	1441	29.49896	53.31199	427
+kherat	1	Herāt	17	34.34817	62.19967	576
+kherbertingen	1	Herbertingen	748	48.06667	9.43333	369
+kherbet al souk	1	Khuraybat as Sūq	1499	31.87913	35.92098	527
+kherbolckhajm	1	Herbolzheim	748	48.21884	7.77746	398
+kherborn	1	Herborn	746	50.68135	8.30369	431
+kherbrekhtingen	1	Herbrechtingen	748	48.62173	10.176	412
+kherbshtajn	1	Herbstein	746	50.56105	9.34592	372
+kherbsleben	1	Herbsleben	744	51.11667	10.83333	350
+khercberg	1	Herzberg am Harz	754	51.65546	10.33938	411
+	1	Herzberg	753	51.68692	13.22016	404
+khercberg am kharc	1	Herzberg am Harz	754	51.65546	10.33938	411
+kherceg novi	1	Herceg Novi	1962	42.45306	18.5375	429
+kherceg novij	1	Herceg Novi	1962	42.45306	18.5375	429
+khercegkhalom	1	Herceghalom	1276	47.5031	18.75062	345
+kherclake	1	Herzlake	754	52.6853	7.59946	361
+khercogenaurakh	1	Herzogenaurach	747	49.56798	10.88565	438
+khercogenbukhze	1	Herzogenbuchsee	540	47.18795	7.7062	374
+khercogenbukse	1	Herzogenbuchsee	540	47.18795	7.7062	374
+khercogenburg	1	Herzogenburg	143	48.28137	15.69431	351
+khercogenrat	1	Herzogenrath	751	50.86874	6.09317	468
+khercogsdorf	1	Herzogsdorf	148	48.43011	14.1128	271
+kherdeke	1	Herdecke	751	51.39999	7.43584	441
+kherdekke	1	Herdecke	751	51.39999	7.43584	441
+kherdi	0	Kherdi	1369	17.5189	73.55656	409
+kherdorf	1	Herdorf	749	50.77704	7.95366	386
+kherdt	1	Hördt	749	49.16583	8.32639	338
+kherdvangen shenakh	1	Herdwangen-Schönach	748	47.85	9.2	351
+kherdvangen shjonakh	1	Herdwangen-Schönach	748	47.85	9.2	351
+khere	1	Heere	754	52.06667	10.25	309
+khereford	1	Hereford	1038	52.05684	-2.71482	478
+khereforde	1	Hereford	1038	52.05684	-2.71482	478
+kherehs deh la frantehra	1	Jerez de la Frontera	947	36.68645	-6.13606	533
+kherekuaro	1	Jerécuaro	2286	20.15112	-100.51052	389
+kherenberg	1	Herrenberg	748	48.59523	8.86648	453
+	1	's-Heerenberg	2411	51.8767	6.25877	367
+kherend	1	Herend	1279	47.13333	17.75	353
+kherent	1	Herent	255	50.90861	4.67056	428
+kherentals	1	Herentals	255	51.17655	4.83248	441
+kherenven	1	Heerenveen	2410	52.95929	5.91854	463
+kheres de garsija salinas	1	Jerez de García Salinas	2289	22.6497	-102.98979	463
+kheres de la frontera	1	Jerez de la Frontera	947	36.68645	-6.13606	533
+kheres de los kabaleros	1	Jerez de los Caballeros	948	38.32063	-6.7726	401
+kherez de la frontera	1	Jerez de la Frontera	947	36.68645	-6.13606	533
+kherford	1	Herford	751	52.11457	8.67343	481
+	1	Hereford	3618	34.81521	-102.39932	418
+khergensvajler	1	Hergensweiler	747	47.61667	9.78333	324
+khergertskhauzen	1	Hörgertshausen	747	48.55	11.86667	329
+khergisvil	1	Hergiswil	551	46.98429	8.30944	374
+kheri	0	Kheri	1366	27.90354	80.79754	442
+kheri nangal	0	Kheri Nāngal	1372	29.35436	76.97737	426
+kheri sampla	0	Kheri Sāmpla	1372	28.7781	76.7756	404
+kheriden	1	Herrieden	747	49.23779	10.5035	389
+kherika	1	Jérica	949	39.91667	-0.56667	319
+kheriko	1	Jericó	2274	16.28803	-92.96669	339
+kheriks	1	Herricks	3645	40.75538	-73.6668	363
+kheriman	1	Herriman	3658	40.51411	-112.03299	449
+kherin	1	Herrin	3633	37.80311	-89.02757	411
+kheringen	1	Heringen	746	50.88798	10.00717	385
+kherington	1	Herington	3623	38.67112	-96.94251	338
+kherisau	1	Herisau	554	47.38615	9.27916	420
+kherishrid	1	Herrischried	748	47.66667	8	344
+kheritidz khils	1	Heritage Hills	3645	41.33954	-73.69735	360
+kheritidz krik	1	Heritage Creek	3624	38.12368	-85.71968	304
+kheritidz lejk	1	Heritage Lake	3633	40.54745	-89.32581	318
+kheritidzh khills	1	Heritage Hills	3645	41.33954	-73.69735	360
+kheritidzh krik	1	Heritage Creek	3624	38.12368	-85.71968	304
+kheritidzh lejk	1	Heritage Lake	3622	39.72779	-86.71022	346
+	1	Heritage Lake	3633	40.54745	-89.32581	318
+kheritidzh pajns	1	Heritage Pines	3621	28.42522	-82.62111	333
+kheritidzh viladzh	1	Heritage Village	3641	41.48565	-73.23789	357
+kherizau	1	Herisau	554	47.38615	9.27916	420
+kherja	1	Kharjā	1496	32.65988	35.88782	374
+kherjunga	1	Herrljunga	2935	58.07739	13.02662	360
+kherkhjugovard	1	Heerhugowaard	2409	52.67144	4.84862	468
+kherkimer	1	Herkimer	3645	43.02563	-74.98599	388
+kherkjulejnijum	1	Herculaneum	3634	38.26839	-90.38012	360
+kherkjuliz	1	Hercules	3656	38.01714	-122.28858	440
+kherle	1	Heerle	2412	51.51917	4.35972	312
+kherle uclanka	1	Krasnaya Polyana	2821	43.67952	40.20403	361	Sochi City
+kherlen	1	Herlen	2126	47.3	110.56667	100
+kherleskhauzen	1	Herleshausen	746	51.00629	10.16731	351
+kherli	0	Kherli	1375	27.27359	76.98613	425
+	1	Hurley	3635	30.66103	-88.49418	319
+	1	Hurley	3647	46.44967	-90.18656	318
+kherliberg	1	Herrliberg	543	47.29064	8.61464	370
+kherliganj	0	Kherlīganj	1375	24.88078	76.66821	385
+khermagor	1	Hermagor	147	46.62722	13.36722	320
+khermanni	1	Hermanni	989	60.19439	24.97005	352
+khermansburg	1	Hermannsburg	754	52.83254	10.08957	394
+khermansverk	1	Hermansverk	2422	61.18461	6.85016	333
+khermantaun	1	Hermantown	3649	46.80689	-92.23825	399
+khermaringen	1	Hermaringen	748	48.59544	10.26065	336
+khermersberg	1	Hermersberg	749	49.31667	7.63333	324
+khermeskajl	1	Hermeskeil	749	49.65528	6.94407	376
+khermiston	1	Hermiston	3665	45.84041	-119.28946	424
+khermitidz	1	Hermitage	3639	41.23339	-80.44868	421
+khermon	1	Hermon	3643	44.81007	-68.91337	369
+khermosa bich	1	Hermosa Beach	3656	33.86224	-118.39952	430
+khermosa bijch	1	Hermosa Beach	3656	33.86224	-118.39952	430
+khermsdorf	1	Hermsdorf	744	50.89694	11.85549	389
+khern	1	Hearne	3618	30.87852	-96.59303	365
+khernad	1	Hernád	1276	47.16238	19.43295	362
+khernando	1	Hernando	3635	34.82399	-89.9937	419
+	1	Hernando	3621	28.89998	-82.37454	396
+khernando bich	1	Hernando Beach	3621	28.46944	-82.65927	336
+kherndon	1	Herndon	3619	38.96955	-77.3861	439
+kherne	1	Herne	751	51.5388	7.22572	524
+kherneh	1	Herne	751	51.5388	7.22572	524
+khernesand	1	Härnösand	2942	62.63228	17.93794	440
+kherngirsdorf	1	Herrngiersdorf	747	48.78863	12.072	305
+kherning	1	Herning	770	56.13615	8.97662	470
+khernjosand	1	Härnösand	2942	62.63228	17.93794	440
+khernkhut	1	Herrnhut	745	51.01624	14.74381	345
+khernosand	1	Härnösand	2942	62.63228	17.93794	440
+khernshtajn	1	Hernstein	143	47.89465	16.10561	269
+kheroldsbakh	1	Heroldsbach	747	49.69342	10.99882	370
+kheroldsberg	1	Heroldsberg	747	49.53247	11.15551	387
+kherona	1	Girona	964	41.98311	2.82493	500
+kherrenberg	1	Herrenberg	748	48.59523	8.86648	453
+kherriden	1	Herrieden	747	49.23779	10.5035	389
+kherriks	1	Herricks	3645	40.75538	-73.6668	363
+kherrishrid	1	Herrischried	748	47.66667	8	344
+khersbruk	1	Hersbruck	747	49.51083	11.43151	409
+kherscher	1	Herscher	3633	41.0492	-88.09783	319
+kherselgau	1	Hörselgau	744	50.91988	10.58444	312
+khershajd	1	Herscheid	751	51.17901	7.74355	388
+khershi	1	Hershey	3639	40.28592	-76.65025	415
+khershing am amerze	1	Herrsching am Ammersee	747	47.99888	11.17679	400
+khershing am ammerze	1	Herrsching am Ammersee	747	47.99888	11.17679	400
+khershvajler peterskhajm	1	Herschweiler-Pettersheim	749	49.48333	7.35	314
+khershvajler petterskhajm	1	Herschweiler-Pettersheim	749	49.48333	7.35	314
+kherskholm	1	Hørsholm	769	55.88098	12.50111	468
+kherso	1	Chérso	1132	41.08921	22.78067	332
+kherson	0	Kherson	3610	46.63695	32.61458	482
+	1	Chérso	1132	41.08921	22.78067	332
+khersonisou	2	Limín Khersonísou	1122	35.32297	25.39275	347
+khersonskuju	1	Kherson	3610	46.63695	32.61458	482
+khersovon	1	Chérso	1132	41.08921	22.78067	332
+kherst	1	Hurst	3618	32.82346	-97.17057	459
+	1	Hearst	469	49.68351	-83.66654	368
+kherstal	1	Herstal	256	50.66415	5.62346	456
+kherstborn	1	Hurstbourne	3624	38.23813	-85.58829	364
+kherstbridzh	1	Hurstbridge	156	-37.64157	145.19408	323
+kherstel	1	Hörstel	751	52.29801	7.58544	430
+kherten	1	Herten	751	51.59638	7.14387	482
+khertford	1	Hertford	1038	51.79588	-0.07854	441
+khertogenbos	1	's-Hertogenbosch	2412	51.69917	5.30417	521
+khertsa	1	Hertsa	3609	48.14752	26.26186	333
+khertsborn	1	Hurstbourne Acres	3624	38.22118	-85.58913	328
+kherttoniemenranta	1	Herttoniemenranta	989	60.19065	25.0369	367
+kherusalen	1	Jerusalén	2274	17.36806	-92.06083	306
+khervanta	1	Hervanta	984	61.44792	23.85301	410
+khervanta etelja	1	Etelä-Hervanta	984	61.44422	23.8565	366
+khervanta kaakko	1	Hervanta kaakko	984	61.44576	23.86724	298
+khervanta koillinen	1	Hervanta koillinen	984	61.45617	23.86104	336
+khervanta lounas	1	Hervanta lounas	984	61.4402	23.84479	356
+khervanta luode	1	Hervanta luode	984	61.4507	23.83526	376
+khervanta pokhjoinen	1	Pohjois-Hervanta	984	61.45347	23.84744	391
+khervantajarvi	1	Hervantajärvi	984	61.43869	23.87318	297
+kherwara	0	Kherwāra	1375	23.98588	73.59493	388
+kherwara chhaoni	1	Kherwāra	1375	23.98588	73.59493	388
+kherzelgau	1	Hörselgau	744	50.91988	10.58444	312
+khes	1	Heesch	2412	51.73362	5.52672	411
+khesbakh	1	Hösbach	747	50.00646	9.20765	412
+khesdorf	1	Heßdorf	747	49.62728	10.91002	354
+khesel	1	Hesel	754	53.30618	7.5935	362
+kheshan	1	Keshan	638	48.03153	125.86726	100
+kheshepinge	1	Hököpinge	2932	55.49411	13.00782	307
+khesht	1	Khasht	1441	27.2346	53.4352	398
+khesht sar	0	Khesht Sar	1419	36.61273	52.19817	343
+kheshterek	1	Ortaca	3465	37.47417	41.55596	342
+kheshun	1	Yixing	620	37.3376	113.53926	100
+khesigkhajm	1	Hessigheim	748	48.99407	9.18629	334
+khesish likhtenau	1	Hessisch Lichtenau	746	51.19954	9.71857	412
+khesish oldendorf	1	Hessisch Oldendorf	754	52.17269	9.24913	430
+kheskhajm	1	Heßheim	749	49.54583	8.30778	348
+kheslekholm	1	Hässleholm	2932	56.15905	13.76638	429
+kheslingen	1	Heeslingen	754	53.31667	9.33333	368
+khespirija	1	Hesperia	3656	34.42639	-117.30088	497
+khessendorf	1	Langau	143	48.83207	15.7156	280
+khesseng	1	Hesseng	2419	69.68754	29.99676	322
+khessigkhajm	1	Hessigheim	748	48.99407	9.18629	334
+khessish likhtenau	1	Hessisch Lichtenau	746	51.19954	9.71857	412
+khessish oldendorf	1	Hessisch Oldendorf	754	52.17269	9.24913	430
+khesston	1	Hesston	3623	38.13834	-97.43143	358
+kheston	1	Hesston	3623	38.13834	-97.43143	358
+khesus marija	1	Jesús María	128	-30.98153	-64.09424	456
+khet	2	Mai Khet	3385	14.10881	101.32717	406
+	2	Sanam Chai Khet	3387	13.65864	101.43906	100
+khet bang khae	1	Bang Khae	3357	13.69301	100.40755	529
+khet bangkok noi	1	Bangkok Noi	3357	13.76266	100.47798	507
+khet lat krabang	1	Lat Krabang	3357	13.72197	100.78473	521
+khet rop mueang	0	Khet Rop Mueang	3385	14.06244	101.36066	379
+khet sathon	1	Sathon	3357	13.7085	100.52619	493
+khetafe	1	Getafe	963	40.30571	-3.73295	527
+khetafeh	1	Getafe	963	40.30571	-3.73295	527
+khetal	2	Majhauli Khetal	1376	26.11016	85.36642	383
+khetauda	1	Hetauda	2439	27.42839	85.03219	529
+khetenlajdelkhajm	1	Hettenleidelheim	749	49.53556	8.07361	349
+khetenskhauzen	1	Hettenshausen	747	48.5	11.5	329
+khetensleben	1	Hötensleben	752	52.11974	11.02238	339
+khetia	0	Khetia	1369	21.67124	74.58535	420
+khetin	1	Hetin	2776	45.66202	20.79138	306
+khetingen	1	Hettingen	748	48.21601	9.23169	332
+	1	Höttingen	747	49.06262	11.0053	311
+khetlingen	1	Hetlingen	756	53.60712	9.63718	311
+khetri	0	Khetri	1375	28.00069	75.78644	426
+khetsamsenok	0	Khetsamsenok	3357	13.79284	100.58298	428
+khetshtadt	1	Hettstadt	747	49.79944	9.815	358
+khetshtat	1	Hettstadt	747	49.79944	9.815	358
+khetshtedt	1	Hettstedt	752	51.6503	11.51146	420
+khetshtet	1	Hettstedt	752	51.6503	11.51146	420
+khetszin	1	Hejing	611	42.31069	86.39103	467
+khetszyan	1	Hejian	627	38.43918	116.09559	100
+khett batdambang	1	Battambang	1632	13.10271	103.19822	508
+khett siem reab	1	Siem Reap	1615	13.36179	103.86056	514
+khettenlajdelkhajm	1	Hettenleidelheim	749	49.53556	8.07361	349
+khettenskhauzen	1	Hettenshausen	747	48.5	11.5	329
+khettingen	1	Hettingen	748	48.21601	9.23169	332
+khettinger	1	Hettinger	3650	46.00139	-102.63682	310
+kheurbet el maaze	1	Khirbat al Ma‘azzah	3271	34.80454	36.00077	100
+kheurbet el qabou	1	Al Qabw	3274	34.84324	36.45493	100
+kheurbet es saouda	1	Qabbāsīn	3273	36.30774	38.15598	408
+kheurbet et tine	1	Khirbat Tīn Nūr	3274	34.70122	36.55658	100
+kheurbet ett tine	1	Khirbat Tīn Nūr	3274	34.70122	36.55658	100
+kheurbet nasriye	1	Talldaww	3274	34.87632	36.524	100
+kheurbet rhazale	1	Khirbat Ghazālah	3270	32.73376	36.20455	100
+kheurbet tine naduar	1	Khirbat Tīn Nūr	3274	34.70122	36.55658	100
+kheurbet tine naour	1	Khirbat Tīn Nūr	3274	34.70122	36.55658	100
+kheuron	1	Hebron	2669	31.52935	35.0938	521
+khevelkhof	1	Hövelhof	751	51.81667	8.65	420
+khevener	1	Heavener	3638	34.88927	-94.60078	353
+khevesh	1	Heves	1270	47.6	20.28333	405
+khevitt	1	Hewitt	3618	31.46239	-97.19584	415
+kheviz	1	Hévíz	1282	46.79031	17.18408	365
+khevizdjork	1	Hévízgyörk	1276	47.63333	19.51667	353
+khevlett	1	Hewlett	3645	40.64316	-73.69569	383
+khevlett kharbor	1	Hewlett Harbor	3645	40.63621	-73.68152	311
+khevossalmi	1	Hevossalmi	989	60.1657	25.04655	293
+khevron	1	Hebron	2669	31.52935	35.0938	521
+khewitt	1	Hewitt	3618	31.46239	-97.19584	415
+khewra	0	Khewra	2564	32.6491	73.01059	490
+kheyav	1	Meshgīn Shahr	1431	38.399	47.682	496
+kheybar	2	Shahrak-e Kheybar	1417	32.15191	48.52958	336
+kheybi	1	Bāghān	1440	28.21	51.88186	320
+kheykhe	1	Nagqu	609	31.47678	92.05729	448	31.48° N 92.06° E
+kheyl	2	Kūhī Kheyl	1419	36.68916	52.91333	335
+kheyligenbeyl	1	Mamonovo	2795	54.46427	19.93801	386
+kheylsberg	1	Lidzbark Warmiński	2578	54.12588	20.57954	422
+kheynioki	1	Veshchevo	2826	60.73107	29.18305	352
+kheynola	1	Heinola	998	61.20564	26.03811	425
+kheynyoki	1	Veshchevo	2826	60.73107	29.18305	352
+kheyr	2	Bū ol Kheyr	1440	28.53091	51.09609	335
+	2	Deh Kheyr	1418	35.53223	51.466	335
+kheyr kut	1	Khayr Kōṯ	26	32.85355	68.44971	100
+kheyr rud kenar	0	Kheyr Rūd Kenār	1419	36.61273	51.56001	330
+kheyrabad	0	Kheyrābād	1434	34.13953	50.00966	336
+	0	Kheyrābād	1441	29.6655	52.1811	320
+	1	Khabarābād	1418	35.54263	51.14813	424
+	1	Chūbīn Dar	1429	36.22842	49.94955	391
+kheyrud kenar	1	Kheyr Rūd Kenār	1419	36.61273	51.56001	330
+kheyvi	1	Bāghān	1440	28.21	51.88186	320
+khezel	1	Hesel	754	53.30618	7.5935	362
+khezer	2	Qareh Kheẕer	1420	37.02643	46.16407	326
+khezerlu	0	Kheẕerlū	1420	37.4305	45.9587	355
+khezrlu	1	Kheẕerlū	1420	37.4305	45.9587	355
+khg	1	Kashgar	611	39.46718	75.98675	570
+khh	1	Kaohsiung	3554	22.61626	120.31333	644
+khi	1	Karachi	2566	24.8608	67.0104	707
+khi lik	2	Nang Khi Lik	1625	13.30353	107.15407	342
+khialeakh gardens	1	Hialeah Gardens	3621	25.8651	-80.3245	438
+khian sa	0	Khian Sa	3314	8.84295	99.19856	100
+khiao	2	Phu Khiao	3377	16.3765	102.12853	423
+	2	Wang Nam Khiao	3347	14.41801	101.86113	100
+khiar	2	Beni Khiar	3423	36.46917	10.78222	434
+khiatska	1	Khriatska	3609	48.1655	26.18714	330
+khiatsvill	1	Hyattsville	3626	38.95594	-76.94553	427
+khiau chhu su	1	George Town	2305	5.41123	100.33543	520
+khiav	1	Meshgīn Shahr	1431	38.399	47.682	496
+khiavassi	1	Hiawassee	3632	34.94926	-83.75739	296
+khibbing	1	Hibbing	3649	47.42715	-92.93769	421
+khibemba	1	Chibemba	111	-15.75313	14.07631	100
+khiber	1	Heber City	3658	40.5069	-111.41324	396
+	1	Heber	3656	32.73089	-115.52972	363
+khiber overgard	1	Heber-Overgaard	3655	34.41414	-110.56956	345
+khiber springs	1	Heber Springs	3630	35.49147	-92.03126	386
+khibia	1	Chibia	111	-15.18315	13.69909	400
+khibing	1	Hibbing	3649	47.42715	-92.93769	421
+khibinogorsk	1	Kirovsk	2812	67.61475	33.67274	447
+khibraleon	1	Gibraleón	947	37.37628	-6.96895	409
+khibron	1	Hebron	3624	39.06589	-84.70106	377
+khibur siti	1	Heber City	3658	40.5069	-111.41324	396
+khicaker	1	Hitzacker	754	53.15254	11.04418	371
+khickirkh	1	Hitzkirch	548	47.22403	8.26425	334
+khid a vej lejk	1	Hide-A-Way Lake	3635	30.56492	-89.6402	327
+khidaka	1	Hidaka	1525	35.91664	139.36233	474
+khidalgo	1	Hidalgo	3618	26.10035	-98.26307	414
+khidas	1	Hidas	1283	46.2568	18.4954	336
+khidden khills	1	Hidden Hills	3656	34.16028	-118.65231	329
+khidden medous	1	Hidden Meadows	3656	33.22531	-117.11253	354
+khidden spring	1	Hidden Spring	3661	43.72216	-116.25093	336
+khidden vehlli	1	Hidden Valley	3622	39.16228	-84.84301	373
+khidden vehlli lejk	1	Hidden Valley Lake	3656	38.80796	-122.55832	375
+khiddenkhauzen	1	Hiddenhausen	751	52.16667	8.61667	432
+khideavej	1	Hideaway	3618	32.49042	-95.45746	349
+khiden vali lejk	1	Hidden Valley Lake	3656	38.80796	-122.55832	375
+khidenkhauzen	1	Hiddenhausen	751	52.16667	8.61667	432
+khiekkis	1	Hiekkaharju	989	60.30357	25.04411	373
+khiem ich	1	Cai Lậy	3757	10.4	106.11667	516
+khiesarat	1	Qestorat	71	40.1175	20.19972	100
+khietalakhti	1	Hietalahti	982	63.0848	21.61716	337
+khifelskhajm	1	Hüffelsheim	749	49.81667	7.8	312
+khifenkhardt	1	Hüffenhardt	748	49.29194	9.08167	332
+khifingen	1	Hüfingen	748	47.92543	8.48831	389
+khiflau	1	Hieflau	145	47.60639	14.74503	270
+khigashikhiroshima	1	Higashihiroshima	1540	34.40861	132.73682	529
+khigashikurume	1	Higashikurume	1528	35.75202	139.51169	507
+khigashiosaka	1	Higashiosaka	1534	34.66667	135.58333	569
+khigasi jamato	1	Higashiyamato	1528	35.76298	139.44575	492	Higashi-murayama-shi
+khigasi naybut	1	Uglezavodsk	2857	47.32415	142.6326	321
+khigasijamato	1	Higashiyamato	1528	35.76298	139.44575	492	Higashi-murayama-shi
+khigasimurajama	1	Higashimurayama	1528	35.75459	139.46852	518
+khigasine	1	Higashine	1514	38.43889	140.40056	468
+khigelskhajm	1	Hügelsheim	748	48.8	8.11667	367
+khigganum	1	Higganum	3641	41.49704	-72.55703	323
+khigginsvill	1	Higginsville	3634	39.07251	-93.71716	367
+khiginsvil	1	Higginsville	3634	39.07251	-93.71716	367
+khiima	1	Khima	2794	42.65484	45.85267	100
+khiironen	1	Hiironen	981	64.98416	25.52246	302
+khijbla vehlli	1	Hybla Valley	3619	38.74761	-77.08303	420
+khijdesvill	1	Hydesville	3656	40.54763	-124.09727	310
+khijldsburg	1	Healdsburg	3656	38.61047	-122.86916	407
+khijpolukso	1	Hypoluxo	3621	26.56646	-80.05337	344
+khijsham	1	Hysham	3664	46.29277	-107.23423	250
+khikajan de tovar	1	Jicayán de Tovar	2270	17.12662	-98.23649	315
+khikaltepek autopan	1	Jicaltepec Autopan	2269	19.37167	-99.64083	372
+khikaltepek kuekskontitlan	1	Jicaltepec Cuexcontitlán	2269	19.37306	-99.6275	364
+khikam fild	1	Hickam Field	3667	21.33967	-157.96018	384
+khikarero	1	Jicarero	2277	18.6144	-99.22343	306
+khikari	1	Hikari	1536	33.955	131.95	471
+khikelkhoven	1	Hückelhoven	751	51.0555	6.22658	460
+khikesvagen	1	Hückeswagen	751	51.14979	7.34471	421
+khikhifo	1	Hihifo	3448	-15.9544	-173.79616	249
+khikhon	1	Gijón	965	43.53573	-5.66152	543
+khikilijo	1	Jiquilillo	2394	12.74593	-87.4516	362
+khikilpan	1	Jiquilpan	2288	19.77996	-103.77711	326
+khikilpan de khuares	1	Jiquilpan de Juárez	2294	19.99173	-102.71843	438
+khikilpan stancija bonansa	1	Jiquilpan (Estación Bonanza)	2274	15.34194	-92.7475	305
+khikipilas	1	Jiquipilas	2274	16.66806	-93.64667	400
+khikipilko	1	Jiquipilco	2269	19.55761	-99.60824	329
+khikkaduva	1	Hikkaduwa	1770	6.1407	80.1012	312
+khikman	1	Hickman	3624	36.57117	-89.18618	334
+	1	Hickman	3651	40.62	-96.62918	332
+khiko	1	Xico	2269	19.27875	-98.94329	558
+	1	Xico	2271	19.42178	-97.00819	427
+	1	Hico	3618	31.98293	-98.03365	313
+khikolapa	1	Jicolapa	2272	19.96596	-97.97345	350
+khikoneh	1	Hikone	1531	35.25	136.25	506
+khikori	1	Hickory	3636	35.73319	-81.3412	461
+khikori khills	1	Hickory Hills	3635	30.45687	-88.63919	349
+khikori khils	1	Hickory Hills	3633	41.72559	-87.82506	415
+khikori krik	1	Hickory Creek	3618	33.12234	-97.04306	362	Denton County
+	1	Hickory Creek	3618	31.37879	-95.32133	349	Houston County
+khikori vis	1	Hickory Withe	3629	35.24398	-89.58869	347
+khikotepek de khuares	1	Xicotepec de Juárez	2272	20.27605	-97.96111	460
+khiksvil	1	Hicksville	3645	40.76843	-73.52513	462
+khiksvilla	1	Hicksville	3645	40.76843	-73.52513	462
+	1	Hicksville	3627	41.29311	-84.7619	354
+khil kantri vilidz	1	Hill Country Village	3618	29.58245	-98.49085	273
+khila	1	Al Hillah	1408	32.46367	44.41963	566
+khila bend	1	Gila Bend	3655	32.94782	-112.71683	331
+khilben	1	Hülben	748	48.51982	9.4079	346
+khilbert	1	Hilbert	3647	44.14027	-88.16399	305
+khilberto kamacho	1	Gilberto Camacho	2272	20.37365	-97.88546	322
+khilchian	0	Khilchiān	1383	31.55211	75.17236	366
+khilchipur	0	Khilchipur	1377	24.03943	76.578	428
+khilcingen	1	Hilzingen	748	47.76667	8.78333	392
+khilda	1	Ḩayy Khildā	1499	31.99202	35.84002	510
+khildardo magana los ankheles	1	Gildardo Magaña (Los Ángeles)	2294	19.54889	-102.45861	317
+khildburgkhauzen	1	Hildburghausen	744	50.42553	10.73184	407
+khildebran	1	Hildebran	3636	35.71402	-81.42203	330
+khildejl	1	Hildale	3658	37.0036	-112.96688	347
+	1	Hilldale	3639	41.28925	-75.83631	310
+khilden	1	Hilden	751	51.16818	6.93093	475
+khilders	1	Hilders	746	50.5719	10.00297	370
+khildeskhajm	1	Hildesheim	754	52.15077	9.95112	501
+khildrickhauzen	1	Hildrizhausen	748	48.62423	8.96605	354
+khildsberg	1	Healdsburg	3656	38.61047	-122.86916	407
+khildton	1	Healdton	3638	34.23315	-97.4878	344
+khilehnd park	1	Hiland Park	3621	30.20103	-85.62687	305
+khilek	2	Dong Khilek	3385	14.08383	101.42711	398
+khilerstorp	1	Hillerstorp	2933	57.31293	13.88437	324
+khilgermisen	1	Hilgermissen	754	52.84461	9.15319	335
+khilgermissen	1	Hilgermissen	754	52.84461	9.15319	335
+khilgertskhauzen tandern	1	Hilgertshausen-Tandern	747	48.4296	11.35428	351
+khili	1	Healy	3662	63.85694	-148.96611	301
+khiliomodhi	0	Khiliomódhi	1123	37.81016	22.86972	318
+khiliomodhion	1	Khiliomódhi	1123	37.81016	22.86972	318
+khiliomodi	1	Khiliomódhi	1123	37.81016	22.86972	318
+khiliomodion	1	Khiliomódhi	1123	37.81016	22.86972	318
+khilita	1	Gilita	2285	25.39363	-103.20032	311
+khilitla	1	Xilitla	2268	21.38681	-98.99009	382
+khilkhenbakh	1	Hilchenbach	751	50.99687	8.11062	422
+khilkhorst	1	Hüllhorst	751	52.275	8.669	414
+khilkrest	1	Hillcrest	3633	41.95114	-89.06454	311
+khilkrest khajts	1	Hillcrest Heights	3626	38.83289	-76.95942	422
+khill	1	Hill	3652	43.52424	-71.70091	303
+khill ehjr fors bejs	1	Hill Air Force Base	3658	41.11118	-111.97712	354
+khill kantri viladzh	1	Hill Country Village	3618	29.58245	-98.49085	273
+khill n dejl	1	Hill 'n Dale	3621	28.51972	-82.29926	329
+khill siti	1	Hill City	3623	39.36473	-99.84206	317
+khill top	1	Hill Top	155	-34.34792	150.4955	342
+khilla	1	Al Hillah	1408	32.46367	44.41963	566
+khillandehjl	1	Hillandale	3626	39.0265	-76.97414	378
+khilldejl	1	Hilldale	3639	41.28925	-75.83631	310
+khillen	1	Hillen	3626	39.34187	-76.59019	303
+khiller	1	Hiller	3639	40.01035	-79.90088	307
+khillerjod	1	Hillerød	769	55.92791	12.30081	455
+khillerod	1	Hillerød	769	55.92791	12.30081	455
+khillerstorp	1	Hillerstorp	2933	57.31293	13.88437	324
+khillerөd	1	Hillerød	769	55.92791	12.30081	455
+khilli	1	Xıllı	175	39.43012	49.10166	359
+khilliard	1	Hilliard	3627	40.0334	-83.15825	453
+	1	Hilliard	3621	30.69107	-81.91733	350
+khillkrehst khehjts	1	Hillcrest Heights	3626	38.83289	-76.95942	422
+khillkrest	1	Hillcrest	3631	38.86206	-76.95803	401
+	1	Hillcrest	3645	41.12787	-74.04097	388
+khillsajd	1	Hillside	3637	40.70121	-74.23015	435
+	1	Hillside	3645	40.70788	-73.7868	409
+	1	Hillside	3633	41.87781	-87.90284	391
+khillsajd lejk	1	Hillside Lake	3645	41.61482	-73.79819	304
+khillsboro	1	Hillsboro	3665	45.52289	-122.98983	501
+	1	Hillsboro	3618	32.01099	-97.13001	392
+	1	Hillsboro	3627	39.20229	-83.61159	382
+	1	Hillsboro	3633	39.16128	-89.4954	376
+	1	Hillsboro	3634	38.23228	-90.5629	349
+	1	Hillsboro	3623	38.35196	-97.20447	346
+	1	Hillsboro	3650	47.40387	-97.06203	320
+	1	Hillsboro	3647	43.6522	-90.34402	316
+khillsboro bich	1	Hillsboro Beach	3621	26.29397	-80.07893	330
+khillsborou	1	Hillsboro	3665	45.52289	-122.98983	501
+khillsdejl	1	Hillsdale	3637	41.0026	-74.04042	402
+	1	Hillsdale	3644	41.92005	-84.63051	391
+	1	Hillsdale	3634	38.68338	-90.284	318

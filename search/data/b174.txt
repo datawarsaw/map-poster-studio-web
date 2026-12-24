@@ -1,0 +1,1231 @@
+#9b12d0181f73
+king amphoe ko chan	1	Ko Chan	3384	13.41595	101.33489	100
+king amphoe ko chang	1	Ko Chang	3376	12.10448	102.35249	100	12.10° N 102.35° E
+king amphoe ko kho khao	1	Khura Buri	3334	9.19397	98.41514	100
+king amphoe ko kut	1	Ko Kut	3376	11.6579	102.54162	100
+king amphoe ko si chang	1	Ko Si Chang	3384	13.16389	100.80547	370
+king amphoe ko yao	1	Ko Yao	3334	8.11013	98.59231	100
+king amphoe kong ra	1	Kong Ra	3336	7.40272	99.94972	100
+king amphoe kosamphi nakhon	1	Kosamphi Nakhon	3315	16.63131	99.34975	100
+king amphoe kranuan	1	Kranuan	3353	16.70672	103.07878	413
+king amphoe krasae sin	1	Krasae Sin	3356	7.61548	100.32842	100
+king amphoe krasang	1	Krasang	3351	14.92375	103.30369	100
+king amphoe krong pinang	1	Krong Pi Nang	3365	6.4112	101.27394	100
+king amphoe ku kaeo	1	Ku Kaeo	3352	17.17214	103.15303	100
+king amphoe ku rae	1	Thung Yai	3316	8.30119	99.36611	100
+king amphoe kui buri	1	Kui Buri	3318	12.08283	99.85431	428
+king amphoe kusuman	1	Kusuman	3359	17.33259	104.33147	100
+king amphoe kut bak	1	Kut Bak	3359	17.08882	103.81875	100
+king amphoe kut chap	1	Kut Chap	3352	17.4257	102.56692	439
+king amphoe kut chum	1	Kut Chum	3363	16.03289	104.33936	100
+king amphoe kut khaopun	1	Kut Khaopun	3355	15.79267	104.99814	100
+king amphoe kut rang	1	Kut Rang	3346	16.09398	103.00998	100
+king amphoe la ngu	1	La-ngu	3335	6.88492	99.78836	100
+king amphoe la un	1	La-Un	3337	10.11646	98.75	100
+king amphoe lahan sai	1	Lahan Sai	3351	14.41142	102.85936	100
+king amphoe lam plai mat	1	Lam Plai Mat	3351	15.0252	102.83894	100
+king amphoe lam sonthi	1	Lam Sonthi	3344	15.3019	101.36434	100
+king amphoe lam thamen chai	1	Lam Thamen Chai	3347	15.3535	102.91803	100
+king amphoe lam thap	1	Lam Thap	3320	8.07228	99.29225	100
+king amphoe lamae	1	Lamae	3331	9.76789	99.09256	100
+king amphoe lamduan	1	Lamduan	3379	14.72205	103.66934	100
+king amphoe lampam	1	Khao Chaison	3336	7.46125	100.13372	100
+king amphoe lan krabue	1	Lan Krabue	3315	16.60003	99.84889	388
+king amphoe lan saka	1	Lan Saka	3316	8.37097	99.80564	100
+king amphoe langu	1	La-ngu	3335	6.88492	99.78836	100
+king amphoe lao khwan	1	Lao Khwan	3319	14.59522	99.77431	100
+king amphoe lao suea kok	1	Lao Suea Kok	3355	15.4183	104.92363	100
+king amphoe lat bua luang	1	Lat Bua Luang	3373	14.16512	100.30774	100
+king amphoe loeng nok tha	1	Loeng Nok Tha	3363	16.2075	104.55528	100
+king amphoe lue amnat	1	Lue Amnat	3386	15.69476	104.64846	100
+king amphoe mae chaem	1	Mae Chaem	3322	18.49926	98.36494	100
+king amphoe mae chai	1	Mae Chai	3324	19.34597	99.814	371
+king amphoe mae la noi	1	Mae La Noi	3321	18.38181	97.94372	100
+king amphoe mae lan	1	Mae Lan	3364	6.66114	101.23958	100
+king amphoe mae on	1	Mae On	3322	18.77681	99.24861	100
+king amphoe mae ramat	1	Mae Ramat	3330	16.98403	98.51665	424
+king amphoe mae sai	1	Mae Sai	3326	20.43353	99.87617	444
+king amphoe mae tha	1	Mae Tha	3338	18.46456	99.14026	400
+king amphoe mai kaen	1	Mai Kaen	3364	6.60975	101.66686	100
+king amphoe manang	1	Manang	3335	6.99933	99.92161	100
+king amphoe manorom	1	Manorom	3341	15.30997	100.08283	100
+king amphoe moei wadi	1	Moeiwadi	3354	16.38944	104.1572	375
+king amphoe muang songkhla	1	Sathing Phra	3356	7.47303	100.43908	100
+king amphoe mueang chan	1	Mueang Chan	3348	15.15951	104.03615	100
+king amphoe mueang suang	1	Mueang Suang	3354	15.82192	103.72884	100
+king amphoe mueang yang	1	Mueang Yang	3347	15.4206	102.89282	100
+king amphoe na bon	1	Na Bon	3316	8.26167	99.59472	100
+king amphoe na chaluai	1	Na Chaluai	3355	14.52046	105.24478	100
+king amphoe na chueak	1	Na Chueak	3346	15.79339	103.03184	100
+king amphoe na di	1	Na Di	3385	14.11565	101.78211	476
+king amphoe na dun	1	Na Dun	3346	15.71668	103.22781	100
+king amphoe na haeo	1	Na Haeo	3350	17.48536	101.06808	100
+king amphoe na kae	1	Na Kae	3378	16.94645	104.50081	100
+king amphoe na khu	1	Na Khu	3345	16.76384	104.02626	100
+king amphoe na mom	1	Na Mom	3356	6.95856	100.55683	388
+king amphoe na mon	1	Na Mon	3345	16.57653	103.78711	100
+king amphoe na muen	1	Na Muen	3369	18.18931	100.66047	100
+king amphoe na pho	1	Na Pho	3351	15.64113	102.95462	100
+king amphoe na tan	1	Na Tan	3355	15.89749	105.29318	100
+king amphoe na thawi	1	Na Thawi	3356	6.74192	100.69139	100
+king amphoe na thom	1	Na Thom	3378	17.78491	104.09082	100
+king amphoe na wa	1	Na Wa	3378	17.4897	104.10056	411
+king amphoe na wang	1	Na Wang	3362	17.32444	102.07829	100
+king amphoe na yai am	1	Na Yai Am	3381	12.78165	101.82239	100
+king amphoe na yia	1	Na Yia	3355	15.06367	105.05994	100
+king amphoe na yong	1	Na Yong	3325	7.56167	99.69483	100
+king amphoe na yung	1	Na Yung	3352	17.89747	102.14981	100
+king amphoe nadhawi	1	Na Thawi	3356	6.74192	100.69139	100
+king amphoe nam khun	1	Nam Khun	3355	14.58386	104.92481	100
+king amphoe nam kliang	1	Nam Kliang	3348	14.92731	104.51303	100
+king amphoe nam nao	1	Nam Nao	3368	16.76753	101.66917	100
+king amphoe nam som	1	Nam Som	3352	17.77036	102.18947	429
+king amphoe nang khaem	1	Nong Khaem	3357	13.70594	100.34918	518
+king amphoe nikhom kham soi	1	Nikhom Kham Soi	3372	16.37167	104.55147	100
+king amphoe nikhom nam un	1	Nikhom Nam Un	3359	17.18314	103.71842	100
+king amphoe nikhom phattana	1	Nikhom Phattana	3374	12.82743	101.2028	100
+king amphoe noen kham	1	Noen Kham	3341	14.95044	99.93883	100
+king amphoe noen maprang	1	Noen Maprang	3371	16.56667	100.63333	100
+king amphoe noen sa nga	1	Noen Sa-nga	3377	15.56428	102.00128	100
+king amphoe non daeng	1	Non Daeng	3347	15.41061	102.54025	100
+king amphoe non din daeng	1	Non Din Daeng	3351	14.31353	102.74814	100
+king amphoe non khun	1	Non Kho	3348	14.91666	104.72522	100
+king amphoe non narai	1	Non Narai	3379	15.23764	103.91333	100
+king amphoe non sa at	1	Non Sa-at	3352	16.97914	102.89369	100
+king amphoe non sang	1	Non Sang	3362	16.8687	102.56642	407
+king amphoe non sila	1	Non Sila	3353	15.97439	102.66983	100
+king amphoe non suwan	1	Non Suwan	3351	14.58044	102.59689	100
+king amphoe nong bua daeng	1	Nong Bua Daeng	3377	16.07978	101.80225	100
+king amphoe nong bua rawe	1	Nong Bua Rawe	3377	15.75314	101.76396	100
+king amphoe nong don	1	Nong Don	3367	14.68449	100.70944	100
+king amphoe nong hi	1	Nong Hi	3354	15.61117	103.99484	100
+king amphoe nong hin	1	Nong Hin	3350	17.12356	101.85789	100
+king amphoe nong hong	1	Nong Hong	3351	14.84782	102.68401	100
+king amphoe nong ki	1	Nong Ki	3351	14.68679	102.538	413
+king amphoe nong mamong	1	Nong Mamong	3341	15.27598	99.86798	100
+king amphoe nong mu	1	Wihan Daeng	3367	14.3416	100.99374	100
+king amphoe nong muang	1	Nong Muang	3344	15.24574	100.65189	100
+king amphoe nong muang khai	1	Nong Muang Khai	3339	18.26464	100.18967	100
+king amphoe nong na kham	1	Nong Na Kham	3353	16.8043	102.33647	100
+king amphoe nong phai	1	Nong Phai	3368	15.99025	101.06183	444
+king amphoe nong phok	1	Nong Phok	3354	16.31006	104.20247	100
+king amphoe nong prue	1	Nong Prue	3319	14.60784	99.45783	490
+king amphoe nong ruea	1	Nong Ruea	3353	16.49333	102.43339	100
+king amphoe nong saeng	1	Nong Saeng	3352	17.16739	102.78081	100
+	1	Nong Saeng	3367	14.49116	100.78492	100
+king amphoe nong sung	1	Nong Sung	3372	16.48299	104.34712	100
+king amphoe nong wua so	1	Nong Wua So	3352	17.16261	102.57272	388
+king amphoe nong ya plong	1	Nong Ya Plong	3323	13.16288	99.69723	100
+king amphoe nong ya sai	1	Nong Yasai	3329	14.77988	99.91073	100
+king amphoe nong yai	1	Nong Yai	3384	13.15415	101.37206	100
+king amphoe nopphitam	1	Nopphitam	3316	8.72206	99.74878	100
+king amphoe nuea khlong	1	Nuea Khlong	3320	8.07143	98.99933	409
+king amphoe pa bon	1	Pa Bon	3336	7.26942	100.17036	100
+king amphoe pa phayom	1	Pa Phayom	3336	7.84031	99.91773	100
+king amphoe pa tio	1	Pa Tio	3363	15.83281	104.38673	100
+king amphoe pak chom	1	Pak Chom	3350	18.02061	101.89828	100
+king amphoe pak chong	1	Pak Chong	3347	14.70802	101.41614	469
+king amphoe pak khat	1	Pak Khat	3383	18.30556	103.30441	100
+king amphoe pakham	1	Pakham	3351	14.43817	102.72558	100
+king amphoe pang sila thong	1	Pang Sila Thong	3315	16.09631	99.48906	100
+king amphoe pathum rat	1	Pathum Rat	3354	15.6345	103.34325	100
+king amphoe pha khao	1	Pha Khao	3350	17.06507	102.02965	100
+king amphoe phaisali	1	Phai Sali	3340	15.60003	100.64937	412
+king amphoe phakdi chumphon	1	Phakdi Chumphon	3377	15.90517	101.42228	100
+king amphoe phana	1	Phana	3386	15.68231	104.84603	100
+king amphoe phang khon	1	Phang Khon	3359	17.39051	103.71692	100
+king amphoe phanom	1	Phanom	3314	8.85475	98.81267	100
+king amphoe phanom dong rak	1	Phanom Dong Rak	3379	14.44575	103.30508	100
+king amphoe phato	1	Phato	3331	9.79089	98.77658	100
+king amphoe phatthana nikhom	1	Phatthana Nikhom	3344	14.856	100.98893	100
+king amphoe phayu	1	Phayu	3348	14.90851	104.39101	100
+king amphoe phibun rak	1	Phibun Rak	3352	17.55312	103.05794	100
+king amphoe phipun	1	Phipun	3316	8.56036	99.60703	100
+king amphoe phlapphla chai	1	Phlapphla Chai	3351	14.73011	103.16728	100
+king amphoe pho sai	1	Pho Sai	3355	15.82586	105.26064	100
+king amphoe pho si suwan	1	Pho Si Suwan	3348	15.22929	104.0767	100
+king amphoe pho tak	1	Pho Tak	3358	17.87486	102.40406	100
+king amphoe phon charoen	1	Phon Charoen	3383	18.03143	103.70996	100
+king amphoe phon na kaeo	1	Phon Na Kaeo	3359	17.22122	104.28995	100
+king amphoe phon ngam	1	Buntharik	3355	14.75639	105.41147	100
+king amphoe phon sai	1	Phon Sai	3354	15.48797	103.99642	100
+king amphoe phop phra	1	Phop Phra	3330	16.38461	98.69028	100
+king amphoe phra phrom	1	Phra Phrom	3316	8.33911	99.90092	100
+king amphoe phra phutthabat	1	Phra Phutthabat	3367	14.72609	100.79584	476
+king amphoe phra samut chedi	1	Phra Samut Chedi	3360	13.60222	100.5721	100
+king amphoe phra thong kham	1	Phra Thong Kham	3347	15.306	101.983	100
+king amphoe phra yuen	1	Phra Yuen	3353	16.3293	102.65182	100
+king amphoe phrai bueng	1	Phrai Bueng	3348	14.74833	104.36261	406
+king amphoe phrasaeng	1	Phrasaeng	3314	8.56781	99.24756	100
+king amphoe phrom khiri	1	Phrom Khiri	3316	8.52333	99.82275	100
+king amphoe phu kam yao	1	Phu Kam Yao	3324	19.2705	99.97011	100
+king amphoe phu kradueng	1	Phu Kradueng	3350	16.88425	101.88467	421
+king amphoe phu luang	1	Phu Luang	3350	17.1392	101.66392	100
+king amphoe phu phan	1	Phu Phan	3359	16.99891	103.97347	100
+king amphoe phu rua	1	Phu Ruea	3350	17.4538	101.36231	100
+king amphoe phu sang	1	Phu Sang	3324	19.59903	100.32444	100
+king amphoe phu sing	1	Phu Sing	3348	14.54744	104.13167	100
+king amphoe phueai noi	1	Pueai Noi	3353	15.86978	102.90767	365
+king amphoe phupa man	1	Phu Pha Man	3353	16.64888	101.90097	100
+king amphoe phutthamonthon	1	Salaya	3343	13.802	100.32111	100
+king amphoe pla pak	1	Pla Pak	3378	17.18064	104.52606	100
+king amphoe plaeng yao	1	Plaeng Yao	3387	13.58455	101.28585	100
+king amphoe plai phraya	1	Plai Phraya	3320	8.53278	98.8637	100
+king amphoe pluak daeng	1	Pluak Daeng	3374	12.97167	101.2147	100
+king amphoe pong nam ron	1	Pong Nam Ron	3381	12.9046	102.26397	395
+king amphoe prachak sinlapakhom	1	Ban Na Muang	3352	17.23824	103.00892	100
+king amphoe prang ku	1	Prang Ku	3348	14.85672	104.03981	100
+king amphoe prasong	1	Tha Chana	3314	9.57203	99.16586	100
+king amphoe prathai	1	Prathai	3347	15.53319	102.72283	100
+king amphoe ratchasan	1	Ratchasan	3387	13.78335	101.28166	100
+king amphoe ratsada	1	Ratsada	3325	7.97467	99.63353	100
+king amphoe rattanawapi	1	Rattanawapi	3358	18.21365	103.17967	100
+king amphoe rattaphum	1	Rattaphum	3356	7.13478	100.25647	100
+king amphoe renu nakhon	1	Renu Nakhon	3378	17.05157	104.67709	100
+king amphoe rong kham	1	Rong Kham	3345	16.26943	103.74689	100
+king amphoe rong kwang	1	Rong Kwang	3339	18.33903	100.31736	408
+king amphoe rueso	1	Rueso	3361	6.39364	101.51847	100
+king amphoe sa bot	1	Sa Bot	3344	15.21006	100.83076	100
+king amphoe sa kaeo	1	Sa Kaeo	3370	13.81411	102.07222	445
+king amphoe sa khrai	1	Sa Khrai	3358	17.67544	102.75069	100
+king amphoe saba yoi	1	Saba Yoi	3356	6.6175	100.95189	100
+king amphoe sai mun	1	Sai Mun	3363	15.94495	104.20812	100
+king amphoe sai ngam	1	Sai Ngam	3315	16.46862	99.88843	100
+king amphoe sai noi	1	Sai Noi	3389	13.97915	100.31209	100
+king amphoe sai thong watthana	1	Thung Sai	3315	16.31489	99.83267	100
+king amphoe sai yok	1	Sai Yok	3319	14.11899	99.142	100
+king amphoe sak lek	1	Sak Lek	3349	16.50528	100.47103	100
+king amphoe sam chai	1	Samran	3345	16.86322	103.54106	100
+	1	Sam Chai	3345	16.86322	103.54106	100
+king amphoe sam ko	1	Samko	3366	14.60893	100.22006	100
+king amphoe sam roi yot	1	Sam Roi Yot	3318	12.27081	99.87203	429
+king amphoe sam sung	1	Sam Sung	3353	16.5432	103.07992	100
+king amphoe samoeng	1	Samoeng	3322	18.84806	98.73242	100
+king amphoe samrong	1	Samrong	3355	15.00781	104.78419	100
+king amphoe samrong thap	1	Samrong Thap	3379	15.02258	103.93631	100
+king amphoe sanam chai	1	Sanam Chai Khet	3387	13.65864	101.43906	100
+king amphoe sanam chai khet	1	Sanam Chai Khet	3387	13.65864	101.43906	100
+king amphoe sang khom	1	Si That	3352	16.97361	103.21644	100
+	1	Sang Khom	3352	17.82649	103.09262	100
+king amphoe sangkhla	1	Sangkhla Buri	3319	15.15553	98.45361	400
+	1	Thong Pha Phum	3319	14.74345	98.63101	100
+king amphoe sangkhla buri	1	Sangkhla Buri	3319	15.15553	98.45361	400
+king amphoe sangkhlaburi	1	Thong Pha Phum	3319	14.74345	98.63101	100
+king amphoe sangkhom	1	Sangkhom	3358	18.06389	102.27364	359
+king amphoe sanom	1	Sanom	3379	15.2036	103.76054	100
+king amphoe santi suk	1	Santi Suk	3369	18.9137	100.94169	100
+king amphoe sap yai	1	Sap Yai	3377	15.63739	101.61671	100
+king amphoe sattahip	1	Sattahip	3384	12.66629	100.90179	482
+king amphoe satuek	1	Satuek	3351	15.29703	103.29192	406
+king amphoe sawaeng ha	1	Sawaengha	3366	14.74635	100.32666	100
+king amphoe sawang arom	1	Sawang Arom	3333	15.58394	99.86089	100
+king amphoe sawang wirawong	1	Sawang Wirawong	3355	15.24158	105.0922	389
+king amphoe seka	1	Seka	3383	17.92851	103.95519	422
+king amphoe senangkhanikhom	1	Senangkhanikhom	3386	16.03972	104.66939	100
+king amphoe si banphot	1	Si Banphot	3336	7.72136	99.8843	100
+king amphoe si bun rueang	1	Si Bun Rueang	3362	16.96705	102.27607	411
+king amphoe si chomphu	1	Si Chomphu	3353	16.79878	102.18466	100
+king amphoe si nakhon	1	Si Nakhon	3332	17.34907	99.98563	100
+king amphoe si narong	1	Si Narong	3379	14.76736	103.87392	100
+king amphoe si rattana	1	Si Rattana	3348	14.79328	104.46922	100
+king amphoe si sakhon	1	Si Sakhon	3361	6.23137	101.50048	100
+king amphoe si sawat	1	Si Sawat	3319	14.59922	99.11406	100
+king amphoe si somdet	1	Si Somdet	3354	15.99797	103.48789	100
+king amphoe si songkhram	1	Si Songkhram	3378	17.62745	104.25069	100
+king amphoe si thep	1	Si Thep	3368	15.45214	101.06667	100
+king amphoe sida	1	Sida	3347	15.54994	102.56675	100
+king amphoe sila lat	1	Sila Lat	3348	15.47156	104.07153	100
+king amphoe singhanakhon	1	Singhanakhon	3356	7.23903	100.55272	100
+king amphoe so phisai	1	So Phisai	3383	18.0772	103.4432	100
+king amphoe soem ngam	1	Soem Ngam	3328	18.06506	99.24537	100
+king amphoe soi dao	1	Soi Dao	3381	13.12894	102.21402	100
+king amphoe somdet	1	Somdet	3345	16.70462	103.74935	100
+king amphoe song dao	1	Song Dao	3359	17.33628	103.47547	100
+king amphoe sop moei	1	Sop Moei	3321	17.96209	97.93288	100
+king amphoe sop prap	1	Sop Prap	3328	17.88053	99.337	100
+king amphoe srinagarindra	1	Srinagarindra	3336	7.56991	99.94353	100
+king amphoe su ngai kolok	1	Su-ngai Kolok	3361	6.02977	101.96586	463
+king amphoe suan phueng	1	Suan Phueng	3327	13.5429	99.33961	100
+king amphoe suk samran	1	Suk Samran	3337	9.34458	98.42903	100
+king amphoe sukhirin	1	Sukhirin	3361	5.93889	101.77077	100
+king amphoe suwannakhuha	1	Suwannakhuha	3362	17.56292	102.27989	100
+king amphoe suwannaphum	1	Suwannaphum	3354	15.60348	103.80207	409
+king amphoe ta phraya	1	Ta Phraya	3370	14.00527	102.80508	100
+king amphoe taluban	1	Kapho	3364	6.55968	101.53426	100
+king amphoe tamot	1	Tamot	3336	7.33922	100.11167	100
+king amphoe tan sum	1	Tan Sum	3355	15.31569	105.15464	100
+king amphoe tanyong mat	1	Rueso	3361	6.39364	101.51847	100
+king amphoe tao ngoi	1	Tao Ngoi	3359	16.99689	104.16672	100
+king amphoe taphan hin	1	Taphan Hin	3349	16.22095	100.41978	434
+king amphoe tha chana	1	Tha Chana	3314	9.57203	99.16586	100
+king amphoe tha chang	1	Tha Chang	3314	9.26418	99.19218	100
+	1	Tha Chang	3382	14.76142	100.38989	100
+	1	Chakkarat	3347	15.01353	102.41289	100
+king amphoe tha khanon	1	Tha Khanon	3314	9.0302	98.95286	386
+king amphoe tha khantho	1	Tha Khantho	3345	16.93953	103.24586	100
+king amphoe tha luang	1	Tha Luang	3344	15.07066	101.09783	100
+king amphoe tha phae	1	Tha Phae	3335	6.79014	99.97005	100
+king amphoe tha sae	1	Tha Sae	3331	10.66461	99.17281	100
+king amphoe tha song yang	1	Tha Song Yang	3330	17.22708	98.22572	100
+king amphoe tha takiap	1	Tha Takiap	3387	13.44547	101.6098	100
+king amphoe tha yang	1	Thung Yai	3316	8.30119	99.36611	100
+king amphoe thai charoen	1	Thai Charoen	3363	16.06645	104.44018	100
+king amphoe tham phannara	1	Tham Phannara	3316	8.42045	99.39517	385
+king amphoe than to	1	Than To	3365	6.16739	101.18008	100
+king amphoe thap khlo	1	Thap Khlo	3349	16.16003	100.59656	419
+king amphoe thap sakae	1	Thap Sakae	3318	11.49964	99.6217	100
+king amphoe thep sathit	1	Thep Sathit	3377	15.39247	101.45061	100
+king amphoe thepharak	1	Thepharak	3347	15.30868	101.55045	100
+king amphoe thong pha phum	1	Thong Pha Phum	3319	14.74345	98.63101	100
+king amphoe thong saen khan	1	Thong Saen Khan	3375	17.47065	100.33146	100
+king amphoe thung fon	1	Thung Fon	3352	17.47167	103.26033	100
+king amphoe thung hua chang	1	Thung Hua Chang	3338	18.00301	99.0278	100
+king amphoe thung khao luang	1	Thung Khao Luang	3354	15.99397	103.86264	100
+king amphoe thung saliam	1	Thung Saliam	3332	17.32106	99.56092	100
+king amphoe thung si udom	1	Thung Si Udom	3355	14.73303	104.90897	100
+king amphoe thung song	1	Thung Yai	3316	8.30119	99.36611	100
+king amphoe thung tako	1	Thung Tako	3331	10.11022	99.08306	100
+king amphoe thung wa	1	Thung Wa	3335	7.10957	99.75586	100
+king amphoe thung yang daeng	1	Thung Yang Daeng	3364	6.61822	101.4265	100
+king amphoe ubolratana	1	Khuean Ubonrat	3353	16.75269	102.63245	100
+king amphoe umphang	1	Umphang	3330	16.01622	98.8627	100
+king amphoe waeng	1	Waeng	3361	5.928	101.88382	100
+king amphoe waeng noi	1	Waeng Noi	3353	15.8035	102.41614	100
+king amphoe waeng yai	1	Waeng Yai	3353	15.95547	102.5469	100
+king amphoe wan yai	1	Wan Yai	3372	16.72229	104.74135	100
+king amphoe wang chan	1	Wang Chan	3374	12.93646	101.52303	100
+king amphoe wang chao	1	Wang Chao	3330	16.67441	99.26903	100
+king amphoe wang chin	1	Wang Chin	3339	17.8802	99.6105	100
+king amphoe wang hin	1	Wang Hin	3348	14.94783	104.23097	100
+king amphoe wang muang	1	Wang Muang	3367	14.84177	101.12541	100
+king amphoe wang nam khiao	1	Wang Nam Khiao	3347	14.41801	101.86113	100
+king amphoe wang nam yen	1	Wang Nam Yen	3370	13.50476	102.18093	421
+king amphoe wang pong	1	Wang Pong	3368	16.34147	100.79317	100
+king amphoe wang sai phun	1	Wang Sai Phun	3349	16.3885	100.53801	395
+king amphoe wang sam mo	1	Wang Sam Mo	3352	16.95294	103.4365	100
+king amphoe wang sombun	1	Wang Sombun	3370	13.36176	102.19105	100
+king amphoe wang wiset	1	Wang Wiset	3325	7.73631	99.3987	100
+king amphoe wangyang	1	Wang Yang	3378	17.05751	104.45333	100
+king amphoe waritchaphum	1	Warichaphum	3359	17.29409	103.63816	420
+king amphoe wat bot	1	Wat Bot	3371	16.98114	100.33195	100
+king amphoe wat phleng	1	Wat Phleng	3327	13.45407	99.88637	100
+king amphoe watthana nakhon	1	Watthana Nakhon	3370	13.7428	102.31839	100
+king amphoe wiang haeng	1	Wiang Haeng	3322	19.557	98.6425	100
+king amphoe wiang kao	1	Wiang Kao	3353	16.68247	102.28511	100
+king amphoe wiang nong long	1	Wiang Nong Long	3338	18.42043	98.74967	100
+king amphoe wiang sa	1	Wiang Sa	3314	8.63585	99.3666	408
+king amphoe yan ta khao	1	Yan Ta Khao	3325	7.38622	99.66692	100
+king amphoe yang chum noi	1	Yang Chum Noi	3348	15.26453	104.39769	100
+king amphoe yang si surat	1	Yang Si Surat	3346	15.68361	103.10311	100
+king amphoe yang thung song	1	Thung Yai	3316	8.30119	99.36611	100
+king amphoe yarang	1	Yarang	3364	6.75986	101.29339	100
+king and kvin koart khaus	1	King and Queen Court House	3619	37.66986	-76.87746	198
+king and queen	1	West Point	3619	37.53153	-76.79635	352
+	1	King and Queen Court House	3619	37.66986	-76.87746	198
+king and queen church	1	King and Queen Court House	3619	37.66986	-76.87746	198
+king and queen court house	0	King and Queen Court House	3619	37.66986	-76.87746	198
+king and quenn	1	King and Queen Court House	3619	37.66986	-76.87746	198
+king bang kathum	1	Bang Krathum	3371	16.57831	100.30034	428
+king bau phloi	1	Bo Phloi	3319	14.32517	99.51467	423
+king bo phloi	1	Bo Phloi	3319	14.32517	99.51467	423
+king cha thing phra	1	Sathing Phra	3356	7.47303	100.43908	100
+king chom bung	1	Chom Bueng	3327	13.62	99.59169	418
+king chon daen	1	Chon Daen	3368	16.18953	100.85958	424
+king city	0	King City	3656	36.21274	-121.12603	414
+	0	King City	469	43.92856	-79.52694	392
+	0	King City	3665	45.391	-122.81578	357
+	0	King City	3634	40.05138	-94.52412	301
+	1	Le Roy	3633	40.35198	-88.76424	356
+king ciu	1	Qinzhou	633	21.98247	108.65061	611
+king cove	0	King Cove	3662	55.06087	-162.31853	301
+king cove cannery	1	King Cove	3662	55.06087	-162.31853	301
+king creek	0	King Creek	155	-31.49237	152.75658	289
+king dzhordzh	1	King George	3619	38.26818	-77.18442	365
+king east	0	King East	469	43.44436	-80.47321	301
+king edward	0	King Edward	474	49.88461	-97.21331	349
+king edward park	0	King Edward Park	468	53.51572	-113.45753	333
+king faisal military city	0	King Faisal Military City	2869	28.45	45.96667	481
+king george	0	King George	3619	38.26818	-77.18442	365
+	0	King George	473	52.11782	-106.68577	302
+king george courthouse	1	King George	3619	38.26818	-77.18442	365
+king khalid military city	0	King Khalid Military City	2869	27.90509	45.55326	440
+king khlong yai	1	Khlong Yai	3376	11.77653	102.88728	458
+king ko yao	1	Ko Yao	3334	8.11013	98.59231	100
+king kouv	1	King Cove	3662	55.06087	-162.31853	301
+king mae tha	1	Mae Tha	3338	18.46456	99.14026	400
+king mansion	2	Mei King Mansion	1207	22.31606	114.19047	354
+king men chow	1	Jingmen	625	31.03361	112.20472	580
+king monn	1	Jingmen	625	31.03361	112.20472	580
+king mountain	1	Kings Mountain	3636	35.24513	-81.34119	403
+king of prussia	0	King of Prussia	3639	40.08927	-75.39602	430
+king ov prasha	1	King of Prussia	3639	40.08927	-75.39602	430
+king park vest	1	Kings Park West	3619	38.81443	-77.29582	413
+king phra phutthabat	1	Phra Phutthabat	3367	14.72609	100.79584	476
+king shan court	0	King Shan Court	1205	22.34195	114.21019	360
+king si sawat	1	Si Sawat	3319	14.59922	99.11406	100
+king siti	1	King City	3656	36.21274	-121.12603	414
+	1	King City	469	43.92856	-79.52694	392
+	1	King City	3665	45.391	-122.81578	357
+	1	King City	3634	40.05138	-94.52412	301
+king srisawat	1	Si Sawat	3319	14.59922	99.11406	100
+king tha chang	1	Tha Chang	3314	9.26418	99.19218	100
+king tha sae	1	Tha Sae	3331	10.66461	99.17281	100
+king tha yang	1	Thung Yai	3316	8.30119	99.36611	100
+king um phang	1	Umphang	3330	16.01622	98.8627	100
+king villiam	1	King William	3619	37.68736	-77.01358	242
+king wan	2	Lei King Wan	1209	22.28389	114.22328	381
+king waritchaphum	1	Warichaphum	3359	17.29409	103.63816	420
+king william	0	King William	3619	37.68736	-77.01358	242
+king william court house	1	King William	3619	37.68736	-77.01358	242
+king william estates	0	King William Estates	476	47.6116	-52.69615	323
+king williams town	1	Qonce	3848	-32.88076	27.39377	497
+kinganhsien	1	Hengfeng	635	28.41145	117.59547	100
+kingaroy	0	Kingaroy	154	-26.53994	151.8373	401
+kingcheng	1	Qing’an	638	46.87784	127.50114	100
+kingchow	1	Jingzhou	625	30.35028	112.19028	602
+	1	Jingzhou	627	37.69098	116.25447	100
+kingchowfu	1	Jingzhou	625	30.35028	112.19028	602
+kingersheim	0	Kingersheim	1018	47.791	7.32647	410
+kingfield	0	Kingfield	3643	44.95922	-70.15395	306
+kingfild	1	Kingfield	3643	44.95922	-70.15395	306
+kingfisher	0	Kingfisher	3638	35.86143	-97.93172	369
+kingfu	1	Xin Xian	619	31.63325	114.87402	100
+kingfu hsien	1	Qingfu	614	28.43701	104.51622	475
+kinghisepp	1	Kingisepp	2826	59.37627	28.61409	470
+kinghorn	0	Kinghorn	1039	56.06896	-3.17607	346
+kinghsien	1	Jingzhou	627	37.69098	116.25447	100
+	1	Jingchuan	617	30.68916	118.40431	100
+kingi	2	Kafia Kingi	3241	9.27345	24.41701	420
+kingisep	1	Kingisepp	2826	59.37627	28.61409	470
+kingisepa	1	Kingisepp	2826	59.37627	28.61409	470
+kingisepp	0	Kingisepp	2826	59.37627	28.61409	470
+	1	Kuressaare	905	58.25382	22.49217	410
+kingiseppu	1	Kingisepp	2826	59.37627	28.61409	470
+kingissepa	1	Kuressaare	905	58.25382	22.49217	410
+kingissepp	1	Kingisepp	2826	59.37627	28.61409	470
+	1	Kuressaare	905	58.25382	22.49217	410
+kingku	1	Weiyuan	610	23.46831	100.68354	100
+kingkuhsien	1	Weiyuan	610	23.46831	100.68354	100
+kinglake	0	Kinglake	156	-37.53291	145.33964	317
+kinglake west	0	Kinglake West	156	-37.46667	145.23333	275
+kinglassie	0	Kinglassie	1039	56.17371	-3.24241	326
+kinglejk	1	Kinglake	156	-37.53291	145.33964	317
+kingling	1	Jingzhou	625	30.35028	112.19028	602
+kingman	0	Kingman	3655	35.18944	-114.05301	446
+	0	Kingman	3623	37.64585	-98.11367	349
+kingman butler	2	New Kingman-Butler	3655	35.26504	-114.03226	408
+kingmen	1	Jingmen	625	31.03361	112.20472	580
+	1	Kingman	3655	35.18944	-114.05301	446
+	1	Kingman	3623	37.64585	-98.11367	349
+kingmen hsien	1	Jingmen	625	31.03361	112.20472	580
+kingmun	1	Kingman	3655	35.18944	-114.05301	446
+kingori	0	Kingori	3567	-3.28333	36.98333	436
+kingpeng	1	Jingpeng	636	43.25	117.51667	100
+kingri	1	Pir Jo Goth	2566	27.59178	68.61848	473
+kings	1	Montevallo	3617	33.10067	-86.86416	382
+	2	Charlton Kings	1038	51.88374	-2.04239	407
+	2	Three Kings	2454	-36.8982	174.75019	333
+kings bay base	0	Kings Bay Base	3632	30.79836	-81.56589	325
+kings bay base cdp	1	Kings Bay Base	3632	30.79836	-81.56589	325
+kings beach	0	Kings Beach	3656	39.23768	-120.02658	358
+	0	Kings Beach	154	-26.80166	153.14261	322
+kings behj bejs	1	Kings Bay Base	3632	30.79836	-81.56589	325
+kings bej bejs	1	Kings Bay Base	3632	30.79836	-81.56589	325
+kings bich	1	Kings Beach	3656	39.23768	-120.02658	358
+kings bridge	0	Kings Bridge	3645	40.87871	-73.90514	458
+kings bridzh	1	Kings Bridge	3645	40.87871	-73.90514	458
+kings cabin	1	King	3636	36.28069	-80.35922	385
+kings city	1	King City	3656	36.21274	-121.12603	414
+kings clipstone	0	King's Clipstone	1038	53.1769	-1.10129	354
+kings corners	1	New London	3627	41.08505	-82.39989	338
+kings county	1	Brooklyn	3645	40.6501	-73.94958	644
+kings cove	1	King Cove	3662	55.06087	-162.31853	301
+kings cross	0	King's Cross	1038	51.53067	-0.12308	415
+kings fort	1	Kaufman	3618	32.58902	-96.30887	386
+kings grant	0	Kings Grant	3636	34.26295	-77.8636	392
+kings hill	0	Kings Hill	1038	51.27437	0.40237	342
+kings lake east	1	Kinglake	156	-37.53291	145.33964	317
+kings langley	0	Kings Langley	1038	51.71395	-0.45044	386
+	0	Kings Langley	155	-33.75005	150.93542	367
+kings lin	1	King's Lynn	1038	52.75172	0.39516	466
+kings linas	1	King's Lynn	1038	52.75172	0.39516	466
+kings lynn	0	King's Lynn	1038	52.75172	0.39516	466
+kings maunten	1	Kings Mountain	3636	35.24513	-81.34119	403
+kings mauntin	1	Kings Mountain	3636	35.24513	-81.34119	403
+kings meadows	0	Kings Meadows	157	-41.47041	147.16196	326
+kings mills	0	Kings Mills	3627	39.35561	-84.24855	312
+kings mils	1	Kings Mills	3627	39.35561	-84.24855	312
+kings mount	1	Kings Mountain	3636	35.24513	-81.34119	403
+kings mountain	0	Kings Mountain	3636	35.24513	-81.34119	403
+kings park	0	Kings Park	3645	40.88621	-73.25734	424
+	0	Kings Park	3619	38.80622	-77.24332	364
+	0	Kings Park	156	-37.73397	144.77766	361
+	0	Kings Park	155	-33.7432	150.90761	323
+kings park vest	1	Kings Park West	3619	38.81443	-77.29582	413
+kings park west	0	Kings Park West	3619	38.81443	-77.29582	413
+kings point	0	Kings Point	3621	26.44535	-80.13977	409
+	0	Kings Point	3645	40.81982	-73.73513	371
+kings pojnt	1	Kings Point	3621	26.44535	-80.13977	409
+kings port	1	Kingsport	3629	36.54843	-82.56182	472
+kings river switch	1	Kingsburg	3656	36.51384	-119.55402	407
+kings siti	1	King City	3656	36.21274	-121.12603	414
+kings station	1	King City	3656	36.21274	-121.12603	414
+kings sutton	0	Kings Sutton	1038	52.02313	-1.27613	333
+kings tavern	1	Kingsville	3626	39.44872	-76.41774	364
+kings town	1	Kingstown	3626	39.20483	-76.05133	324
+	1	Kingston	3637	40.37538	-74.61349	318
+kings towne	1	North Kingstown	3653	41.5501	-71.46617	445
+	1	Kingston	3653	41.48038	-71.52256	384
+kings tree	1	Kingstree	3628	33.66766	-79.83063	350
+kings worthy	0	Kings Worthy	1038	51.08862	-1.2978	364
+kingsbari	1	Kingsbury	3660	38.97713	-119.90685	333
+kingsberg	1	Kingsburg	3656	36.51384	-119.55402	407
+kingsberi	1	Kingsbury	3660	38.97713	-119.90685	333
+kingsberry	1	Hayfork	3656	40.55431	-123.18308	338
+kingsbjuri	1	Kingsbury	3660	38.97713	-119.90685	333
+kingsboro	1	Kaufman	3618	32.58902	-96.30887	386
+kingsbridge	0	Kingsbridge	1038	50.28451	-3.77638	379
+kingsbridzh	1	Kingsbridge	1038	50.28451	-3.77638	379
+kingsburg	0	Kingsburg	3656	36.51384	-119.55402	407
+kingsburgh	1	Kingsburg	3656	36.51384	-119.55402	407
+kingsbury	0	Kingsbury	1038	52.56106	-1.67936	357
+	0	Kingsbury	3660	38.97713	-119.90685	333
+	0	Kingsbury	156	-37.71406	145.03509	324
+	1	Hudson Falls	3645	43.30063	-73.58595	386
+kingsclear	0	Kingsclear	477	45.88437	-66.90853	345
+kingsclere	0	Kingsclere	1038	51.32487	-1.24339	350
+kingscliff	0	Kingscliff	155	-28.25983	153.57816	360
+kingscote	0	Kingscote	152	-35.6559	137.6393	328
+kingscourt	0	Kingscourt	469	44.24694	-76.50389	370
+	0	Kingscourt	1327	53.90806	-6.80556	340
+kingsdown	2	West Kingsdown	1038	51.34281	0.26127	374
+kingsessing	0	Kingsessing	3639	39.93678	-75.22963	399
+kingsey falls	0	Kingsey Falls	470	45.85007	-72.0658	317
+kingsfishehr	1	Kingfisher	3638	35.86143	-97.93172	369
+kingsford	0	Kingsford	155	-33.92399	151.22749	389
+	0	Kingsford	3644	45.79496	-88.07207	371
+kingsford heights	0	Kingsford Heights	3622	41.4806	-86.69169	316
+kingsford khajts	1	Kingsford Heights	3622	41.4806	-86.69169	316
+kingsford terrace	0	Kingsford Terrace	1205	22.34031	114.21125	376
+kingsgate	0	Kingsgate	3663	47.72704	-122.17957	382
+kingsgejt	1	Kingsgate	3663	47.72704	-122.17957	382
+kingsgrove	0	Kingsgrove	155	-33.93932	151.09928	379
+kingshan	1	Xinshi	625	31.04704	113.14098	499
+kingshanhsien	1	Xinshi	625	31.04704	113.14098	499
+kingsitija	1	King City	3656	36.21274	-121.12603	414
+kingskerswell	0	Kingskerswell	1038	50.49915	-3.58195	367
+kingskettle	0	Kingskettle	1039	56.26215	-3.11693	301
+kingskort	1	Kingscourt	1327	53.90806	-6.80556	340
+kingskot	1	Kingscote	152	-35.6559	137.6393	328
+kingsland	0	Kingsland	3632	30.79996	-81.68983	422
+	0	Kingsland	3618	30.65824	-98.44058	378
+	0	Kingsland	468	50.98988	-114.0786	339
+	0	Kingsland	2454	-36.87267	174.72592	325
+	0	Kingsland	1038	52.24911	-2.81542	268
+	1	Washington	3654	44.10562	-72.4326	302
+kingslehnd	1	Kingsland	3618	30.65824	-98.44058	378
+kingsley	0	Kingsley	151	-31.81036	115.80077	382
+	0	Kingsley	1038	53.26667	-2.66667	320
+	0	Kingsley	3644	44.58473	-85.5359	320
+	0	Kingsley	3648	42.58832	-95.96752	315
+kingsli	1	Kingsley	3644	44.58473	-85.5359	320
+	1	Kingsley	3648	42.58832	-95.96752	315
+kingslinn	1	King's Lynn	1038	52.75172	0.39516	466
+kingsport	0	Kingsport	3629	36.54843	-82.56182	472
+kingstan	1	Kingston	469	44.22976	-76.48098	512
+kingstaun	1	Kingstown	3705	13.15527	-61.22742	469
+	1	Kingstown	3626	39.20483	-76.05133	324
+kingstauna	1	Kingstown	3705	13.15527	-61.22742	469
+kingstaunas	1	Kingstown	3705	13.15527	-61.22742	469
+kingstauno	1	Kingstown	3705	13.15527	-61.22742	469
+kingsteignton	0	Kingsteignton	1038	50.55	-3.58333	406
+kingsthorpe	0	Kingsthorpe	154	-27.47558	151.81409	326
+kingston	0	Kingston	1493	17.99702	-76.79358	627
+	0	Kingston	469	44.22976	-76.48098	512
+	0	Kingston	3645	41.92704	-73.99736	437
+	0	Kingston	3639	41.26175	-75.89686	411
+	0	Kingston	3642	41.99455	-70.72448	409
+	0	Kingston	3653	41.48038	-71.52256	384
+	0	Kingston	3652	42.93648	-71.05339	379
+	0	Kingston	3629	35.88091	-84.50854	377
+	0	Kingston	154	-27.66667	153.11667	372
+	0	Kingston	157	-42.97638	147.30351	371
+	0	Kingston	471	44.99185	-64.94092	354
+	0	Kingston	158	-35.31525	149.14658	333
+	0	Kingston	3663	47.7985	-122.49806	332
+	0	Kingston	2352	-29.05459	167.96628	325
+	0	Kingston	3638	33.99871	-96.71972	322
+	0	Kingston	3637	40.37538	-74.61349	318
+	0	Kingston	152	-34.23333	140.35	316
+	0	Kingston	3633	42.09975	-88.75898	307
+	0	Kingston	3627	39.47395	-82.91073	301
+	0	Kingston	3634	39.64417	-94.03855	254
+	1	West Lafayette	3622	40.42587	-86.90807	466
+	1	Conway	3628	33.836	-79.04781	432
+	1	Kingston upon Thames	1038	51.41259	-0.2974	400
+	1	Tipton	3622	40.28226	-86.0411	371
+	1	Pawling	3645	41.56204	-73.60263	336
+	1	Kingstown	3626	39.20483	-76.05133	324
+	1	Kingston South East	152	-36.83073	139.8522	312
+	2	New Kingston	1486	18.00747	-76.78319	547
+	2	East Kingston	3652	42.92564	-71.01672	328
+	2	CFB Kingston	469	44.24379	-76.4472	291
+	2	Collingbourne Kingston	1038	51.30105	-1.65876	272
+kingston apon khall	1	Kingston upon Hull	1038	53.7446	-0.33525	550
+kingston apon tems	1	Kingston upon Thames	1038	51.41259	-0.2974	400
+kingston bagpuize	0	Kingston Bagpuize	1038	51.6815	-1.42041	337
+kingston beach	0	Kingston Beach	157	-42.98021	147.31941	299
+kingston ehstejts	1	Kingston Estates	3637	39.92372	-74.98795	376
+kingston estates	0	Kingston Estates	3637	39.92372	-74.98795	376
+kingston estejts	1	Kingston Estates	3637	39.92372	-74.98795	376
+kingston lisle	1	Kingston	3645	41.92704	-73.99736	437
+kingston na temzi	1	Kingston upon Thames	1038	51.41259	-0.2974	400
+kingston pa norfolkoya	1	Kingston	2352	-29.05459	167.96628	325
+kingston saut ist	1	Kingston South East	152	-36.83073	139.8522	312
+kingston se	1	Kingston South East	152	-36.83073	139.8522	312
+kingston seymour	0	Kingston Seymour	1038	51.39833	-2.86111	260
+kingston south east	0	Kingston South East	152	-36.83073	139.8522	312
+kingston springs	0	Kingston Springs	3629	36.102	-87.11501	344
+kingston upon hull	0	Kingston upon Hull	1038	53.7446	-0.33525	550
+kingston upon thames	0	Kingston upon Thames	1038	51.41259	-0.2974	400
+kingstona	1	Kingston	2352	-29.05459	167.96628	325
+kingstonas	1	Kingston	469	44.22976	-76.48098	512
+	1	Kingston	3639	41.26175	-75.89686	411
+	1	Kingston	2352	-29.05459	167.96628	325
+kingstone	0	Kingstone	1038	52.01667	-2.83333	100
+kingstonium ad tamesim	1	Kingston upon Thames	1038	51.41259	-0.2974	400
+kingstono	1	Kingston	1493	17.99702	-76.79358	627
+	1	Kingston	2352	-29.05459	167.96628	325
+kingstown	0	Kingstown	3705	13.15527	-61.22742	469
+	0	Kingstown	3626	39.20483	-76.05133	324
+	1	Dún Laoghaire	1329	53.29395	-6.13586	449
+	1	Kingston	3653	41.48038	-71.52256	384
+	1	Kingston	3637	40.37538	-74.61349	318
+	1	Kingston	3627	39.47395	-82.91073	301
+	2	South Kingstown	3653	41.44718	-71.52494	449
+	2	North Kingstown	3653	41.5501	-71.46617	445
+kingstree	0	Kingstree	3628	33.66766	-79.83063	350
+kingstri	1	Kingstree	3628	33.66766	-79.83063	350
+kingstun	1	Kingston	469	44.22976	-76.48098	512
+	1	Kingston	3645	41.92704	-73.99736	437
+	1	Kingston	2352	-29.05459	167.96628	325
+kingsview village the westway	0	Kingsview Village-The Westway	469	43.69899	-79.54786	404
+kingsvil	1	Kingsville	3618	27.51587	-97.85611	442
+	1	Kingsville	469	42.10009	-82.73312	434
+	1	Kingsville	3626	39.44872	-76.41774	364
+kingsvill	1	Kingsville	3626	39.44872	-76.41774	364
+kingsville	0	Kingsville	3618	27.51587	-97.85611	442
+	0	Kingsville	469	42.10009	-82.73312	434
+	0	Kingsville	3626	39.44872	-76.41774	364
+	0	Kingsville	156	-37.80819	144.87911	329
+	1	Lincoln	3617	33.61316	-86.11831	382
+	1	Troy	3643	44.66479	-69.24088	300
+	2	North Kingsville	3627	41.90589	-80.69036	345
+	2	South Kingsville	156	-37.83018	144.8709	299
+kingsville station	1	North Kingsville	3627	41.90589	-80.69036	345
+kingsvud	1	Kingswood	1038	51.45278	-2.50833	461	South Gloucestershire
+kingsway beresford	0	Kingsway-Beresford	467	49.22482	-122.96403	357
+kingsway south	0	Kingsway South	469	43.65352	-79.51058	367
+kingswell	0	Kingswell	2462	-46.43842	168.36009	305
+kingswells	0	Kingswells	1039	57.15798	-2.22426	368
+kingswinford	0	Kingswinford	1038	52.49755	-2.16889	430
+kingswood	0	Kingswood	1038	51.45278	-2.50833	461	South Gloucestershire
+	0	Kingswood	1038	51.29477	-0.21428	384	Surrey
+	0	Kingswood	1038	51.62583	-2.36722	310	Gloucestershire
+	2	Lower Kingswood	1038	51.26968	-0.2123	325
+kingswood park	0	Kingswood Park	155	-33.76651	150.7144	377
+kingtechen	1	Jingdezhen	635	29.2947	117.20789	568
+kingteh	1	Jingdezhen	635	29.2947	117.20789	568
+kingtehchen	1	Jingdezhen	635	29.2947	117.20789	568
+kingtehchin	1	Jingdezhen	635	29.2947	117.20789	568
+kingti	1	Yongshan	610	28.23571	103.63388	100
+kington	0	Kington	1038	52.20408	-3.02553	342	Herefordshire
+	0	Kington	1038	52.2	-2.01667	342	Worcestershire
+kington i herefordshire	1	Kington	1038	52.20408	-3.02553	342	Herefordshire
+kingtung hsien	1	Jinping	610	24.43374	100.81989	100	Pu'er City
+kingtungsin	1	Jinping	610	24.43374	100.81989	100	Pu'er City
+kingtungting	1	Jinping	610	24.43374	100.81989	100	Pu'er City
+kinguissepp	1	Kingisepp	2826	59.37627	28.61409	470
+kingussie	0	Kingussie	1039	57.07996	-4.05231	317
+kingvud	1	Kingwood	3640	39.47176	-79.68339	347
+kingwood	0	Kingwood	3640	39.47176	-79.68339	347
+kingyang	1	Jinggan	621	34.53	108.83417	100
+kingyuan	1	Yizhou	633	24.5	108.66667	519
+	1	Songyuan	629	27.62167	119.05917	100
+kingyuanhsien	1	Songyuan	629	27.62167	119.05917	100
+kinh chau	1	Jingzhou	625	30.35028	112.19028	602
+kinh mon	0	Kinh Môn	3771	20.98962	106.5551	100
+	1	Jingmen	625	31.03361	112.20472	580
+kinhsien	1	Jinzhou	631	39.1	121.71667	533	Dalian Shi
+kinhwa	1	Jinhua	629	29.10678	119.64421	617
+kinhwa hsien	1	Jinhua	629	29.10678	119.64421	617
+kinhwafu	1	Jinhua	629	29.10678	119.64421	617
+kini	0	Kini	2278	21.13557	-89.31691	320
+	1	Keene	3652	42.93369	-72.27814	437
+kinigi	0	Kinigi	2861	-1.4426	29.5902	416
+kinigi hill	1	Kinigi	2861	-1.4426	29.5902	416
+kinik	0	Kınık	3454	39.08722	27.38333	403
+kinikan	1	Osmaniye	3488	37.07417	36.24778	531
+kinikuena	1	Quinicuena	2275	16.53101	-97.52385	303
+kinil	0	Kinil	2278	20.32389	-89.13322	306
+kiniski gardens	0	Kiniski Gardens	468	53.47503	-113.40121	352
+kinjer	1	Kinrooi	255	51.14543	5.74207	408
+kink	1	Kīnak	1435	31.61608	50.78603	310
+kinkai	1	Kimhae	1678	35.23417	128.88111	573
+kinkaid	1	Kincaid	3633	39.58866	-89.41454	316
+kinkala	0	Kinkala	532	-4.35859	14.76465	409
+kinkali	1	Kigali	2864	-1.94995	30.05885	635
+kinkardin	1	Kincardine	469	44.18339	-81.63307	383
+kinkene	2	Toro-Kinkéné	571	8.86358	-4.4208	338
+kinki	1	Xiugu	635	27.91132	116.77637	491
+kinkihsien	1	Xiugu	635	27.91132	116.77637	491
+kinkinkaha	0	Kinkinkaha	571	9.48883	-5.0594	337
+kinkizi	1	Kanungu	3615	-0.9575	29.78972	422
+kinko	1	Shiromoto	1522	31.24082	130.78855	384
+kinkoua	0	Kinkoua	575	7.86667	-2.88333	307
+kinkowho	1	Hepingyizu	614	29.24693	103.08249	100
+kinla	1	Cunlhat	1020	45.63198	3.55927	315
+kinlani	1	Flagstaff	3655	35.19807	-111.65127	485
+kinlitsosinili	1	Church Rock	3657	35.53391	-108.5998	306
+kinlock	1	Berkeley	3634	38.7545	-90.33123	396
+kinlokh	1	Kinlough	1330	54.45	-8.28333	302
+kinloss	0	Kinloss	1039	57.63494	-3.57012	310
+kinlough	0	Kinlough	1330	54.45	-8.28333	302
+kinlougkh	1	Kinlough	1330	54.45	-8.28333	302
+kinlungkiang	1	Yunjinghong	610	22.01479	100.79843	531
+kinmen	1	Jincheng	3553	24.43415	118.31712	457
+kinmparana	0	Kinmparana	2095	12.84217	-4.9245	378
+kinmu	1	Kin	1512	26.45222	127.91778	405
+kinn	1	Florø	2422	61.59957	5.0328	396
+kinna	0	Kinna	2935	57.50728	12.69463	418
+	0	Kinna	1596	0.31883	38.20499	405
+kinnegad	0	Kinnegad	1329	53.455	-7.103	343
+kinnegad cionn atha gad	1	Kinnegad	1329	53.455	-7.103	343
+kinnegod	1	Kinnegad	1329	53.455	-7.103	343
+kinnehlon	1	Kinnelon	3637	41.00176	-74.3671	402
+kinnelon	0	Kinnelon	3637	41.00176	-74.3671	402
+kinnersley	0	Kinnersley	1038	52.13333	-2.95	100
+kinneu	1	Kenneu	565	7.2012	-8.10437	325
+kinngait	0	Kinngait	475	64.23378	-76.54372	315
+kinnickinnic	1	River Falls	3647	44.86136	-92.62381	418
+kinnkoua	1	Kinkoua	575	7.86667	-2.88333	307
+kinnkstaoun	1	Kingstown	3705	13.15527	-61.22742	469
+kinnkston	1	Kingston	1493	17.99702	-76.79358	627
+kinnsibba	0	Kinnsibbā	3276	35.7441	36.164	100
+kinnsibbah	1	Kinnsibbā	3276	35.7441	36.164	100
+kinnula	0	Kinnula	993	63.38333	24.95	318	63.38° N 24.95° E
+	0	Kinnula	993	63.36667	24.96667	100	63.37° N 24.97° E
+kino	1	Cugnaux	1027	43.53635	1.34428	419
+	1	Bahía de Kino	2287	28.82278	-111.94083	378
+	2	Magdalena de Kino	2287	30.62681	-110.96151	443
+kino viejo	1	Bahía de Kino	2287	28.82278	-111.94083	378
+kinoenishi	0	Kinoenishi	1515	32.22326	130.82155	401
+kinogitan	0	Kinogitan	2552	8.98556	124.79278	100
+kinoi	0	Kinoi	1562	-1.6558	37.37454	464
+kinokava	1	Kinokawa	1508	34.26973	135.41045	478
+kinokawa	0	Kinokawa	1508	34.26973	135.41045	478
+kinokawa chhi	1	Kinokawa	1508	34.26973	135.41045	478
+kinonai	1	Kikonai	1551	41.68283	140.43032	365
+kinoni	0	Kinoni	3615	-0.70111	30.49389	429
+kinopiastai	1	Kynopiástes	1124	39.56785	19.88362	303
+kinopiastais	1	Kynopiástes	1124	39.56785	19.88362	303
+kinoshita	0	Kinoshita	1545	35.90059	137.98777	440
+kinping	1	Sanjiang	616	26.6749	109.196	100
+kinping hsien	1	Sanjiang	616	26.6749	109.196	100
+kinpinghsien	1	Liping	616	26.23111	109.13139	492
+kinpingsiang	1	Sanjiang	616	26.6749	109.196	100
+kinqstaun	1	Kingstown	3705	13.15527	-61.22742	469
+kinqston	1	Kingston	2352	-29.05459	167.96628	325
+kinrara	1	Bandar Kinrara	2302	3.04926	101.64153	497
+kinrooi	0	Kinrooi	255	51.14543	5.74207	408
+kinrooi molenbeersel	1	Molenbeersel	255	51.17041	5.73761	355
+kinross	0	Kinross	3846	-26.41663	29.08668	426
+	0	Kinross	1039	56.20466	-3.42138	369
+	0	Kinross	151	-31.71868	115.73839	353
+kinroy	1	Kinrooi	255	51.14543	5.74207	408
+kinsale	0	Kinsale	1328	51.7075	-8.53056	372
+kinsaley	1	Kinsealy-Drinan	1329	53.44395	-6.20334	377
+kinsan	1	Kinzan	1677	36.10306	127.48889	440
+kinsao	1	Quinzau	102	-6.86869	12.7572	100
+kinsarvik	0	Kinsarvik	2422	60.37567	6.71948	267
+kinsas	1	Kinshasa	505	-4.32758	15.31357	750
+kinsasa	1	Kinshasa	505	-4.32758	15.31357	750
+kinsaso	1	Kinshasa	505	-4.32758	15.31357	750
+kinsburg	1	Keansburg	3637	40.44177	-74.12986	399
+kinsealy	1	Kinsealy-Drinan	1329	53.44395	-6.20334	377
+kinsealy drinan	0	Kinsealy-Drinan	1329	53.44395	-6.20334	377
+kinseilis	1	Kinsale	1328	51.7075	-8.53056	372
+kinsejl	1	Kinsale	1328	51.7075	-8.53056	372
+kinseo	1	Quinceo	2294	19.5944	-101.99945	343
+kinsey	0	Kinsey	3617	31.29906	-85.34438	334
+kinsey city	1	Kremmling	3659	40.05887	-106.38892	317
+kinseyville	1	Pennsville	3637	39.65345	-75.51659	408
+kinsha	1	Jinsha	615	32.08982	121.07355	498
+kinsham	0	Kinsham	1038	52.28333	-2.93333	100
+kinshan	1	Zhujing	628	30.901	121.15966	508
+kinshasa	0	Kinshasa	505	-4.32758	15.31357	750
+kinshase	1	Kinshasa	505	-4.32758	15.31357	750
+kinshi	0	Kinshi	1528	35.69885	139.81418	343
+	1	Cuinchy	1016	50.5175	2.7488	323
+kinshicho	1	Kinshi	1528	35.69885	139.81418	343
+kinshperk na okhri	1	Kynšperk nad Ohří	735	50.11893	12.53027	366
+kinshperk nad ogrzhi	1	Kynšperk nad Ohří	735	50.11893	12.53027	366
+kinshu	1	Jinzhou	631	39.1	121.71667	533	Dalian Shi
+kinsi	1	Kinsey	3617	31.29906	-85.34438	334
+kinsiang	1	Jinxiang	629	27.43265	120.60625	493
+kinsiba	1	Kinnsibbā	3276	35.7441	36.164	100
+kinsibba	1	Kinnsibbā	3276	35.7441	36.164	100
+kinsiu	1	Jinxiu	633	24.13344	110.18453	100
+kinsjasa	1	Kinshasa	505	-4.32758	15.31357	750
+kinski rozdori	1	Kinski Rozdory	3593	47.41181	36.42267	349
+kinski rozdory	0	Kinski Rozdory	3593	47.41181	36.42267	349
+kinsley	0	Kinsley	3623	37.92307	-99.40984	316
+kinsley ranch	1	Arivaca Junction	3655	31.72731	-111.0612	304
+kinsleys corners	1	New London	3627	41.08505	-82.39989	338
+kinsli	1	Kinsley	3623	37.92307	-99.40984	316
+kinspork	1	Königsbrück	745	51.26451	13.9054	368
+kinston	0	Kinston	3636	35.26266	-77.58164	433
+kinsyu	1	Jinzhou	631	39.1	121.71667	533	Dalian Shi
+kinszasa	1	Kinshasa	505	-4.32758	15.31357	750
+kinta	1	Jinta	613	39.98333	98.86667	100
+	2	Ulu Kinta	2301	4.66667	101.21667	399
+kinta de tilkoko	1	Quinta de Tilcoco	593	-34.3555	-70.96527	388
+kinta del sedro	1	Quinta del Cedro	2293	32.4375	-117.06583	376
+kintal	1	Kidal	2097	18.44345	1.40921	460
+kintampo	0	Kintampo	1076	8.05627	-1.73058	473
+kintana redonda	1	Quintana Redonda	959	41.63905	-2.61449	276
+kintana roo	1	Ejido Quintana Roo	2293	32.46862	-115.08412	337
+	1	Quintana Roo	2274	16.60667	-93.56194	310
+	1	Quintana Roo	2278	20.86885	-88.63114	298
+kintanilja de onsonija	1	Quintanilla de Onsoña	959	42.46937	-4.66385	236
+kintanilja de onsonja	1	Quintanilla de Onsoña	959	42.46937	-4.66385	236
+kintbury	0	Kintbury	1038	51.39958	-1.44865	332
+kinteel	1	Aztec	3657	36.82223	-107.99285	379
+kintei	1	Kimje	1675	35.80167	126.88889	465
+kintero	1	Quintero	586	-32.78588	-71.53222	435
+	1	Quintero	2267	22.66281	-99.03629	321
+kintiarina	2	Villa Kintiarina	2503	-12.91861	-73.52824	100
+kintin	1	Quintin	1022	48.4033	-2.91019	348
+kintin araus	1	Quintín Arauz	2281	18.36725	-93.21419	371
+kintinian	0	Kintinian	1110	11.6	-9.38333	445
+kintiniou	1	Kintinian	1110	11.6	-9.38333	445
+kintinku	0	Kintinku	3574	-5.88333	35.23333	390
+kinto barrio obshhina kauakan	1	Quinto Barrio (Ejido Cahuacán)	2269	19.62222	-99.41806	376
+kintore	0	Kintore	1039	57.23721	-2.3454	367
+kintschou	1	Jinzhou	631	41.10778	121.14167	618	Jinzhou Shi
+kintsing	1	Jinjing	626	24.575	118.59722	385
+kintus	1	Salym	2841	60.0625	71.47889	375
+kintzheim	0	Kintzheim	1018	48.2548	7.39491	320
+kinugawa	1	Kinugawa Onsen	1539	36.84352	139.71935	326
+kinugawa onsen	0	Kinugawa Onsen	1539	36.84352	139.71935	326
+kinugawaonsen	1	Kinugawa Onsen	1539	36.84352	139.71935	326
+kinungi	0	Kinungi	1572	-0.80415	36.53133	341
+kinvat	1	Kinwat	1369	19.62557	78.1987	445
+kinver	1	Kinvere	1038	52.45	-2.23333	368
+kinvere	0	Kinvere	1038	52.45	-2.23333	368
+kinwat	0	Kinwat	1369	19.62557	78.1987	445
+kinxasa	1	Kinshasa	505	-4.32758	15.31357	750
+kinyasano	1	Rukungiri	3615	-0.84111	29.94194	457
+kinzan	0	Kinzan	1677	36.10306	127.48889	440
+kinzao	1	Quinzau	102	-6.86869	12.7572	100
+kinzau	1	Quinzau	102	-6.86869	12.7572	100
+kinze	1	Kintzheim	1018	48.2548	7.39491	320
+kinzheim	1	Kintzheim	1018	48.2548	7.39491	320
+kinziana	1	Cynthiana	3624	38.39035	-84.2941	381
+kinzigtal	2	Haslach im Kinzigtal	748	48.27773	8.08941	384
+kio new town	2	Ang Mo Kio New Town	2954	1.38028	103.83972	520
+kiodzha	1	Chioggia	1462	45.21857	12.27774	467
+kioge	1	Køge	767	55.45802	12.18214	458
+kiohnawen en	1	North Tonawanda	3645	43.03867	-78.8642	449
+kiokhudza	1	Venets	282	43.55	26.93333	316
+kiokiachen	1	Gaojia	624	30.02035	107.86	464
+kiokong	1	Quezon	2552	7.73028	125.09889	506
+kiokuk	1	Keokuk	3648	40.39727	-91.38487	403
+kiolns	1	Köln	751	50.93333	6.95	601
+kiomboi	0	Kiomboi	3574	-4.26667	34.36667	437
+kione beih	1	Birkenhead	1038	53.39337	-3.01479	551
+kione droghad	1	Onchan	1346	54.17329	-4.45324	100
+kione sailley	1	Kinsale	1328	51.7075	-8.53056	372
+kionpgio	1	Kyonpyaw	2104	17.30132	95.19833	438
+kiopeki	1	Skoútari	1132	41.01871	23.51971	367
+kiordamir	1	Kyurdarmir	223	40.34257	48.15649	428
+kios	1	Gemlik	3483	40.43094	29.15969	485
+	2	Néa Kíos	1123	37.59023	22.74342	345
+kioshan	1	Panlong	619	32.80684	114.02412	100
+kioshan hsien	1	Panlong	619	32.80684	114.02412	100
+kiotas	1	Kyoto	1523	35.02107	135.75385	617
+kioto	1	Kyoto	1523	35.02107	135.75385	617
+kiougou kandaga	0	Kiougou-Kandaga	268	11.79258	0.07531	324
+kioumpran	1	Cwmbran	1037	51.65446	-3.02281	469
+kioupkioi	1	Próti	1132	40.94411	24.00118	307
+kiourka	1	Afidnés	1130	38.20332	23.83982	357
+kioustendil	1	Kyustendil	296	42.28314	22.69224	467
+kioustentil	1	Kyustendil	296	42.28314	22.69224	467
+kioutacheia	1	Kütahya	3480	39.42417	29.98333	527
+kiouza	1	Chiusa	1468	46.64001	11.56573	340
+kiova	1	Kyiv	3611	50.45466	30.5238	677
+	1	Kiowa	3659	39.34721	-104.46441	288
+kiovia	1	Kyiv	3611	50.45466	30.5238	677
+kiowa	0	Kiowa	3623	37.01725	-98.48535	301
+	0	Kiowa	3659	39.34721	-104.46441	288
+	1	Bennett	3659	39.75887	-104.42746	340
+	2	Lake Kiowa	3618	33.57705	-97.01306	328
+kip mei	2	Shek Kip Mei	1202	22.33146	114.16799	426
+kip mei estate	2	Shek Kip Mei Estate	1202	22.33412	114.16531	441
+kipalbig	0	Kipalbig	2554	6.41056	124.9264	371
+kipamba	0	Kipamba	489	-8.20591	26.42036	467
+kiparissia	1	Kyparissía	1123	37.25111	21.67361	370
+kipcax	1	Harich	86	40.60947	44.00308	307
+kipchag	1	Harich	86	40.60947	44.00308	307
+kipekyuezi	0	Kipekyüzi	611	43.94973	81.38951	384
+kipekyuzi	0	Kipekyüzi	611	43.94973	81.38951	384
+kipekyuzi xiang	1	Kipekyüzi	611	43.94973	81.38951	384
+kipen	0	Kipen’	2826	59.67407	29.84977	349
+kipenkhajm	1	Kippenheim	748	48.29564	7.8251	370
+kiperchany	1	Chiperceni	1921	47.52197	28.83799	315
+kiperchen	1	Chiperceni	1921	47.52197	28.83799	315
+kipercheni	1	Chiperceni	1921	47.52197	28.83799	315
+kipercheny	1	Chiperceni	1921	47.52197	28.83799	315
+kiperunda	1	Kyperoúnta	724	34.93815	32.97551	320
+kiphire	0	Kiphire	1364	25.86785	94.78572	422
+kipikawi	1	Racine	3647	42.72613	-87.78285	489
+kipini	0	Kipini	1597	-2.52565	40.5262	362
+kipit	0	Kipit	2551	8.04611	122.53222	337
+kipkelion	0	Kipkelion	1575	-0.19982	35.46735	347
+kipling	2	Rexdale-Kipling	469	43.72373	-79.56623	372
+kipolu	1	Cacolo	93	-10.14503	19.26598	413
+kiport	1	Keyport	3637	40.43316	-74.19959	385
+kipot	1	Quipot	2557	13.77911	121.39722	344	Province of Batangas
+kipoupolis	1	Petroúpolis	1130	38.04187	23.68494	477
+kippa ring	0	Kippa-Ring	154	-27.22586	153.0835	369
+kippax	0	Kippax	1038	53.76687	-1.37099	420
+kippen	0	Kippen	1039	56.12673	-4.17083	305
+kippengajm	1	Kippenheim	748	48.29564	7.8251	370
+kippenheim	0	Kippenheim	748	48.29564	7.8251	370
+kippenkhajm	1	Kippenheim	748	48.29564	7.8251	370
+kippens	0	Kippens	476	48.55001	-58.6318	327
+kipregue	1	Kribléguhé	566	6.79354	-6.2409	351
+kiprinos	1	Kyprínos	1134	41.57542	26.22905	304
+kipseli	0	Kipséli	1130	38.00288	23.73755	302
+	1	Kypséli	1130	37.76021	23.45448	333
+kipti	0	Kipti	3607	51.05656	31.15338	100
+kipuche	1	Kypuche	3597	48.44061	38.732	386
+kipushi	0	Kipushi	486	-11.76097	27.25135	523
+kipusis	1	Kipushi	486	-11.76097	27.25135	523
+kiputat	1	Ciputat	1297	-6.2375	106.69556	532
+kiqali	1	Kigali	2864	-1.94995	30.05885	635
+kir bajljar	1	Leninskoye	3586	45.26844	34.05023	324	Kurman Raion
+kir bzovan	1	Azatavan	83	39.98608	44.50568	348
+kir dhayrik	1	Al Mālikīyah	3272	37.17701	42.14006	442
+kir moab	1	Qīr Moāv	1498	31.18248	35.69999	435
+kir yet lunga	1	Chiriet-Lunga	1910	46.20924	28.94521	310
+kir zerik	1	Al Mālikīyah	3272	37.17701	42.14006	442
+kira	0	Kira	3614	0.4	32.63333	567
+kira vrisi	1	Kyrás Vrýsi	1123	37.91295	22.98651	306
+kiracikoy	1	Athíenou	727	35.06183	33.54166	372
+kirakat	0	Kirākat	1366	25.63745	82.91596	415
+kirakira	0	Kirakira	2886	-10.45442	161.92045	333
+kirakweው	1	Kraków	2574	50.06143	19.93658	591
+kiraly helmec	1	Kráľovský Chlmec	3175	48.42336	21.97944	387
+kiraly helmecz	1	Kráľovský Chlmec	3175	48.42336	21.97944	387
+kiralyerdo	1	Csepel-Királyerdő	1277	47.40253	19.09182	390
+kiralyfa	1	Kráľová pri Senci	3181	48.19621	17.45019	336
+kiralyfia karcsa	1	Kráľovičove Kračany	3177	47.98532	17.55063	305
+kiralyhaza	1	Korolevo	3599	48.15731	23.13769	402
+kiralyhelmec	1	Kráľovský Chlmec	3175	48.42336	21.97944	387
+kiralyhida	1	Bruckneudorf	146	48.0197	16.778	345
+kiralyi	1	Horná Kráľová	3179	48.24531	17.91311	328
+kiralymajor	1	Csepel-Királymajor	1277	47.42501	19.08867	326
+kiralymezo	1	Ust-Chorna	3599	48.32472	23.93439	319
+kiralytelekpuszta	1	Nyírtelek	1267	48.01667	21.63333	385
+kiraman	0	Kirāmān	48	35.2973	69.68125	100
+kirambo	0	Kirambo	2863	-2.3155	29.1415	461
+kiramisse	0	Kiramissé	575	8.22181	-3.44671	371
+kiramon	1	Kirāmān	48	35.2973	69.68125	100
+kiran wa munjan	1	Kuran wa Munjan	24	36.02866	70.77258	100
+kirando	0	Kirando	3571	-7.41667	30.6	452
+kirandul	0	Kirandul	1382	18.63649	81.25827	428
+kiranur	0	Kīranūr	1363	10.56988	78.78682	407	Pudukkottai
+	0	Kīranūr	1363	10.59395	77.50315	381	Dindigul
+	1	Ulundurpet	1363	11.69099	79.2873	438
+kiraoli	0	Kiraoli	1366	27.13768	77.78516	432
+kirari sulemannagar	0	Kirāri Sulemānnagar	1393	28.69736	77.0648	545
+kiras vrisi	1	Kyrás Vrýsi	1123	37.91295	22.98651	306
+kiratpur	0	Kīratpur	1366	29.50671	78.20613	478
+kiratu	0	Kiratu	3567	-3.33333	35.66667	430
+kirau	1	Kirov	2789	58.59809	49.65783	571
+kiraugrad	1	Kirovgrad	2825	57.43134	60.06172	436
+kirausk	1	Kirovsk	2812	67.61475	33.67274	447
+	1	Kirovsk	2826	59.88002	30.99549	439
+	1	Kirovsk	458	53.27003	29.47064	389
+kirauski	1	Kirovskiy	2808	45.84639	48.12472	335
+kirava chapeck	1	Kirovo-Chepetsk	2789	58.55091	50.031	496
+kiravagrad	1	Kropyvnytskyi	3600	48.50834	32.26618	534
+kirawsk	1	Kirovsk	458	53.27003	29.47064	389
+kiraz	0	Kiraz	3454	38.23056	28.20444	407
+kirazli	0	Kirazlı	3483	40.09964	29.04163	343
+	0	Kirazlı	3467	40.04176	26.7009	212
+kirazli koy	1	Kirazlı	3467	40.04176	26.7009	212
+kirazliyayla	0	Kirazlıyayla	3469	36.97833	29.20278	308
+kirbasi	0	Kırbaşı	3478	40.01378	31.83197	100
+kirbat al karmil	1	Al Karmil	2669	31.42301	35.13278	357
+kirbi	1	Kirby	3618	29.46329	-98.38557	363
+kirby	0	Kirby	3618	29.46329	-98.38557	363
+	1	West Kirby	1038	53.37302	-3.18417	389
+	2	Horton Kirby	1038	51.39481	0.24483	310
+kirby moorside	1	Kirkbymoorside	1038	54.27014	-0.93218	344
+kirby muxloe	0	Kirby Muxloe	1038	52.63025	-1.22755	399
+kirby underdale	0	Kirby Underdale	1038	54.01715	-0.77102	100
+kirbyville	0	Kirbyville	3618	30.66048	-93.89268	333
+kirca	0	Kırca	3457	38.50816	31.22743	309
+kircaali	1	Kardzhali	298	41.64502	25.36578	464
+kircal	1	Dikmen	3524	41.65	35.26667	100
+kircali	1	Dikmen	3524	41.65	35.26667	100
+kircasalih	0	Kırcasalih	3521	41.39019	26.79496	100
+kirch uster	1	Uster / Kirch-Uster	543	47.34579	8.71839	372
+kirchanschoring	0	Kirchanschöring	747	47.95303	12.83435	348
+kirchardt	0	Kirchardt	748	49.205	8.99167	375
+kirchbach	0	Kirchbach	147	46.6416	13.18454	272
+	1	Kirchbach in Steiermark	145	46.93167	15.66194	294
+kirchbach im gailtal	1	Kirchbach	147	46.6416	13.18454	272
+kirchbach in steiermark	0	Kirchbach in Steiermark	145	46.93167	15.66194	294
+kirchberg	0	Kirchberg	745	50.6219	12.52449	397	50.62° N 12.52° E
+	0	Kirchberg	541	47.41159	9.0402	391
+	0	Kirchberg	540	47.08538	7.58288	373
+	0	Kirchberg	1818	49.62389	6.14944	373
+	0	Kirchberg	747	48.90006	13.182	363
+	0	Kirchberg	749	49.94395	7.407	358
+	0	Kirchberg	745	50.76141	12.76481	327	50.76° N 12.76° E
+	1	Kirchberg in Tirol	149	47.44539	12.31602	372
+	1	Kirchberg an der Jagst	748	49.20056	9.98226	365
+	1	Kirchberg an der Murr	748	48.94297	9.34083	356
+	1	Kirchberg an der Iller	748	48.13333	10.08333	328
+	1	Kirchberg am Wechsel	143	47.60738	15.99103	327
+	1	Kirchberg am Wagram	143	48.43182	15.89692	318
+	1	Kirchberg an der Pielach	143	48.0269	15.42875	310
+	1	Kirchberg an der Raab	145	46.98583	15.76694	304
+	1	Kirchberg am Walde	143	48.72477	15.08826	270
+	1	Kirchberg ob der Donau	148	48.4444	13.93805	261
+	1	Cerkvenjak	3148	46.56796	15.94374	216
+kirchberg am wagram	0	Kirchberg am Wagram	143	48.43182	15.89692	318
+kirchberg am walde	0	Kirchberg am Walde	143	48.72477	15.08826	270
+kirchberg am wechsel	0	Kirchberg am Wechsel	143	47.60738	15.99103	327
+kirchberg an der iller	0	Kirchberg an der Iller	748	48.13333	10.08333	328
+kirchberg an der jagst	0	Kirchberg an der Jagst	748	49.20056	9.98226	365
+kirchberg an der murr	0	Kirchberg an der Murr	748	48.94297	9.34083	356
+kirchberg an der pielach	0	Kirchberg an der Pielach	143	48.0269	15.42875	310
+kirchberg an der raab	0	Kirchberg an der Raab	145	46.98583	15.76694	304
+kirchberg be	1	Kirchberg	540	47.08538	7.58288	373
+kirchberg hunsruck	1	Kirchberg	749	49.94395	7.407	358
+kirchberg hunsrueck	1	Kirchberg	749	49.94395	7.407	358
+kirchberg i bern	1	Kirchberg	540	47.08538	7.58288	373
+kirchberg im wald	1	Kirchberg	747	48.90006	13.182	363
+kirchberg in tirol	0	Kirchberg in Tirol	149	47.44539	12.31602	372
+kirchberg ob der donau	0	Kirchberg ob der Donau	148	48.4444	13.93805	261
+kirchberg plateau	1	Kirchberg	1818	49.62389	6.14944	373
+kirchberg sg	1	Kirchberg	541	47.41159	9.0402	391
+kirchbichi	1	Kirchbichl	149	47.51743	12.09629	379
+kirchbichl	0	Kirchbichl	149	47.51743	12.09629	379
+kirchbrak	0	Kirchbrak	754	51.96585	9.5751	307
+kirchderne	0	Kirchderne	751	51.55333	7.50919	360
+kirchdorf	0	Kirchdorf	748	48.07667	10.12629	357
+	0	Kirchdorf	747	48.45942	11.65438	343	48.46° N 11.65° E
+	0	Kirchdorf	754	52.59523	8.8349	331
+	0	Kirchdorf	747	48.17542	12.19646	311	48.18° N 12.20° E
+	1	Wolfurt	150	47.46667	9.75	396
+	1	Hörbranz	150	47.55	9.75	383
+	1	Kirchdorf am Inn	747	48.24755	12.98453	373
+	1	Kirchdorf an der Krems	148	47.90558	14.12228	370
+	1	Kirchdorf in Tirol	149	47.55626	12.44511	347
+	1	Kirchdorf im Wald	747	48.91048	13.26614	334
+kirchdorf ad cremisam	1	Kirchdorf an der Krems	148	47.90558	14.12228	370
+kirchdorf am inn	0	Kirchdorf am Inn	747	48.24755	12.98453	373
+kirchdorf an da grems	1	Kirchdorf an der Krems	148	47.90558	14.12228	370
+kirchdorf an der amper	1	Kirchdorf	747	48.45942	11.65438	343	48.46° N 11.65° E
+kirchdorf an der krems	0	Kirchdorf an der Krems	148	47.90558	14.12228	370
+kirchdorf en tyrol	1	Kirchdorf in Tirol	149	47.55626	12.44511	347
+kirchdorf im wald	0	Kirchdorf im Wald	747	48.91048	13.26614	334
+kirchdorf in tirol	0	Kirchdorf in Tirol	149	47.55626	12.44511	347
+kirche	1	Hirschegg	150	47.34813	10.17137	315
+kirchehrenbach	0	Kirchehrenbach	747	49.73333	11.15	336
+kircheimbolanden	1	Kirchheimbolanden	749	49.66249	8.01513	390
+kircheiselfing	1	Eiselfing	747	48.04114	12.24272	347
+kirchellen	1	Kirchhellen	751	51.60468	6.92323	405
+kirchen	0	Kirchen	749	50.80849	7.88634	397
+	2	Efringen-Kirchen	748	47.65	7.56667	392
+kirchen an der sieg	1	Kirchen	749	50.80849	7.88634	397
+kirchenarnbach	2	Obernheim-Kirchenarnbach	749	49.35	7.58333	327
+kirchenlamitz	0	Kirchenlamitz	747	50.1519	11.94831	360
+kirchenpingarten	0	Kirchenpingarten	747	49.93333	11.78333	315
+kirchensikenbach	1	Kirchensittenbach	747	49.55601	11.42226	335
+kirchensittenbach	0	Kirchensittenbach	747	49.55601	11.42226	335
+kirchensittenpach	1	Kirchensittenbach	747	49.55601	11.42226	335
+kirchentellinsfurt	0	Kirchentellinsfurt	748	48.53315	9.14732	373
+kirchenthumbach	0	Kirchenthumbach	747	49.74866	11.72542	354
+kirchenviertel	0	Kirchenviertel	145	47.13124	15.34764	348
+kirchgellersen	0	Kirchgellersen	754	53.23113	10.29319	333
+kirchhain	0	Kirchhain	746	50.8272	8.92806	421
+	2	Doberlug-Kirchhain	753	51.62578	13.56232	401
+kirchham	0	Kirchham	747	48.34638	13.26719	339
+kirchhaslach	0	Kirchhaslach	747	48.1504	10.31015	311
+kirchheim	0	Kirchheim	746	50.83333	9.56667	359
+	0	Kirchheim	747	48.1749	10.47461	341	Swabia
+	0	Kirchheim	747	49.65607	9.85783	334	Regierungsbezirk Unterfranken
+	0	Kirchheim	744	50.88333	11.01667	279
+	1	Kirchheim unter Teck	748	48.64683	9.45378	460
+	1	Kirchheim bei München	747	48.17656	11.75563	378
+	1	Kirchheim am Neckar	748	49.045	9.14222	372
+	1	Kirchheim am Ries	748	48.87922	10.40028	333
+	1	Kirchheim an der Weinstraße	749	49.53722	8.18083	324
+kirchheim am neckar	0	Kirchheim am Neckar	748	49.045	9.14222	372
+kirchheim am ries	0	Kirchheim am Ries	748	48.87922	10.40028	333
+kirchheim an der eck	1	Kirchheim an der Weinstraße	749	49.53722	8.18083	324
+kirchheim an der weinstrasse	0	Kirchheim an der Weinstraße	749	49.53722	8.18083	324
+kirchheim bei muenchen	0	Kirchheim bei München	747	48.17656	11.75563	378
+kirchheim bei munchen	0	Kirchheim bei München	747	48.17656	11.75563	378
+kirchheim hessen	1	Kirchheim	746	50.83333	9.56667	359
+kirchheim unter teck	0	Kirchheim unter Teck	748	48.64683	9.45378	460
+kirchheimbolanden	0	Kirchheimbolanden	749	49.66249	8.01513	390
+kirchhellen	0	Kirchhellen	751	51.60468	6.92323	405
+kirchholm	1	Salaspils	1850	56.86014	24.36544	425
+kirchhundem	0	Kirchhundem	751	51.08556	8.08893	411
+kirchhunden	1	Kirchhundem	751	51.08556	8.08893	411
+kirchlauter	0	Kirchlauter	747	50.0443	10.71776	316
+kirchleerau	0	Kirchleerau	542	47.27579	8.06581	100
+kirchlengern	0	Kirchlengern	751	52.2	8.63333	421
+kirchlindach	0	Kirchlindach	540	46.99965	7.41735	341
+kirchlinde	0	Kirchlinde	751	51.52647	7.36669	405
+kirchlinteln	0	Kirchlinteln	754	52.94236	9.31811	402
+kircholm	1	Salaspils	1850	56.86014	24.36544	425
+kirchrath	1	Kerkrade	2418	50.86583	6.0625	470
+kirchreit	1	Unterreit	747	48.11667	12.33333	323
+kirchroa	1	Kerkrade	2418	50.86583	6.0625	470
+kirchrode	0	Kirchrode	754	52.35988	9.83036	378
+kirchroth	0	Kirchroth	747	48.95	12.55	357
+kirchschlag	0	Kirchschlag	143	48.39345	15.22285	241
+	1	Kirchschlag bei Linz	148	48.41149	14.27656	294
+kirchschlag bei linz	0	Kirchschlag bei Linz	148	48.41149	14.27656	294
+kirchschlag in da buckling woeid	1	Kirchschlag in der Buckligen Welt	143	47.503	16.297	317
+kirchschlag in da buckling woid	1	Kirchschlag in der Buckligen Welt	143	47.503	16.297	317
+kirchschlag in der buckligen welt	0	Kirchschlag in der Buckligen Welt	143	47.503	16.297	317
+kirchseelte	0	Kirchseelte	754	52.95	8.68333	310
+kirchseeon	0	Kirchseeon	747	48.07143	11.88875	396
+kirchsteigfeld	0	Kirchsteigfeld	753	52.36171	13.13524	340
+kirchstetten	0	Kirchstetten	143	48.18333	15.81667	291
+kirchtimke	0	Kirchtimke	754	53.25198	9.15213	301
+kirchwald	0	Kirchwald	749	50.36667	7.15	302
+kirchwalsede	0	Kirchwalsede	754	53.02073	9.39584	313
+kirchweidach	0	Kirchweidach	747	48.08575	12.6453	336
+kirchwelver	1	Welver	751	51.61667	7.96667	370
+kirchwerder	0	Kirchwerder	757	53.41972	10.20156	371
+kirchworbis	0	Kirchworbis	744	51.41122	10.39625	318
+kirchzarten	0	Kirchzarten	748	47.96667	7.95	399
+kirchzell	0	Kirchzell	747	49.618	9.17785	339
+kircova	1	Kičevo	2023	41.51274	20.95867	449
+kircubbin	0	Kircubbin	1040	54.48739	-5.53385	310
+kircudbright	1	Kirkcudbright	1039	54.8383	-4.04908	353
+kirdaha	1	Al Qardāḩah	3276	35.45644	36.05909	100
+kirdasa	1	Kirdāsah	931	30.03103	31.11109	514
+kirdasah	0	Kirdāsah	931	30.03103	31.11109	514
+kirdatcha	1	Al Qardāḩah	3276	35.45644	36.05909	100
+kirdidzhan	1	Karkijahan	169	39.80271	46.73642	336
+kirdimi	0	Kirdimi	3305	18.15223	18.5385	397
+kirdjalu	1	Kardzhali	298	41.64502	25.36578	464
+kirdzali	1	Kardzhali	298	41.64502	25.36578	464
+kirdzalu	1	Kardzhali	298	41.64502	25.36578	464
+kirdzhali	1	Kardzhali	298	41.64502	25.36578	464
+kirec	0	Kireç	3479	39.55517	28.36506	191
+	1	Şalpazarı	3508	40.93826	39.19006	401
+kirec kjoj	1	Asvestochóri	1132	40.64125	23.02528	382
+kirecocagi	0	Kireçocağı	3453	37.05	35.23333	466
+kirecocagi koyu	1	Kireçocağı	3453	37.05	35.23333	466
+kireevka	1	Kireyevsk	2806	53.9297	37.92148	441
+kireevsk	1	Kireyevsk	2806	53.9297	37.92148	441
+kireh	1	Qīrah	2669	32.12214	35.17173	306
+kirehnsk	1	Kirensk	2844	57.7756	108.11535	412
+kireievsk	1	Kireyevsk	2806	53.9297	37.92148	441
+kirejevsk	1	Kireyevsk	2806	53.9297	37.92148	441
+kirejewsk	1	Kireyevsk	2806	53.9297	37.92148	441
+kireka	0	Kireka	3614	0.3475	32.64917	425
+kiremit al arakiyyin	2	Al Kiremit al ‘Arakiyyīn	2914	14.3476	32.9437	399
+kirenia	1	Kyrenia	729	35.33634	33.31729	443
+kirenija	1	Kyrenia	729	35.33634	33.31729	443
+kirensk	0	Kirensk	2844	57.7756	108.11535	412
+kirenskaj	1	Kirensk	2844	57.7756	108.11535	412
+kirenszk	1	Kirensk	2844	57.7756	108.11535	412
+kireshi	0	Kireshi	3599	48.18472	23.34255	315
+kiresun	1	Giresun	3514	40.91698	38.38741	510
+kirets kioi	1	Asvestochóri	1132	40.64125	23.02528	382
+kireyevka	1	Kireyevsk	2806	53.9297	37.92148	441
+kireyevsk	0	Kireyevsk	2806	53.9297	37.92148	441
+kirfi	0	Kirfi	2359	10.40556	10.40451	100
+kirfin kasa	1	Kirfi	2359	10.40556	10.40451	100
+kirgali	1	Yolboyu	3459	37.89764	40.00086	100
+kirgili	1	Kirguli	3693	40.43553	71.76721	431
+kirgis sume	1	Bugat	2120	49.53333	93.81667	100
+kirgiz kyshtak	1	Kyrgyz-Kyshtak	1604	40.31055	71.34966	100
+kirgiz mayaki	1	Kirgiz-Miyaki	2800	53.63123	54.80422	389
+kirgiz mijaki	1	Kirgiz-Miyaki	2800	53.63123	54.80422	389
+kirgiz miyaki	0	Kirgiz-Miyaki	2800	53.63123	54.80422	389
+kirguli	0	Kirguli	3693	40.43553	71.76721	431
+kiri	1	Kiryū	1526	36.4	139.33333	504
+	2	Chum Kiri	1629	10.92522	104.42185	100
+kiri buru	0	Kiri Buru	1387	22.08333	85.35	399
+kiri kasama	1	Kiri Kasamma	2379	12.69273	10.25456	100
+kiri kasamma	0	Kiri Kasamma	2379	12.69273	10.25456	100
+kiri vongs	0	Kiri Vongs	1618	10.63781	104.87319	100
+kiria	1	Kýria	1134	41.099	24.28915	319
+kiriaini	0	Kiriaini	1582	-0.87917	36.88736	358
+kiriaki	1	Kyriáki	1127	38.35365	22.78841	326
+kiriakion	1	Kyriáki	1127	38.35365	22.78841	326
+kiriao	1	Kiryao	565	7.38704	-7.34171	353
+kiriat smona	1	Qiryat Shmona	1331	33.21204	35.57044	439
+kiric	1	Kyritz	753	52.94212	12.39704	401
+kirichi	1	Kirishi	2826	59.47417	32.04007	475
+kiricy	1	Kiritsy	2779	54.2862	40.3572	310
+kiriego	1	Quiriego	2287	27.51947	-109.25248	303
+kiriejewsk	1	Kireyevsk	2806	53.9297	37.92148	441
+kiriet lunga	1	Chiriet-Lunga	1910	46.20924	28.94521	310
+kirifi	0	Kirifi	568	6.80645	-3.50866	349
+	1	Kirfi	2359	10.40556	10.40451	100
+kirik	0	Kırık	3497	40.32794	40.91863	100
+kirikale	1	Kırıkkale	3493	39.84528	33.50639	527
+kirikasama	1	Kiri Kasamma	2379	12.69273	10.25456	100
+kirikasamma	1	Kiri Kasamma	2379	12.69273	10.25456	100
+kirikdag	0	Kırıkdağ	3449	37.5565	43.94783	311
+kirikhan	0	Kırıkhan	3466	36.49939	36.35755	478
+kirikiriroa	1	Hamilton	2453	-37.78333	175.28333	528
+kirikivka	1	Kyrykivka	3589	50.3639	35.11484	351
+kirikkale	0	Kırıkkale	3493	39.84528	33.50639	527
+kirikos	1	Agios Kirykos	1129	37.61472	26.29444	328
+kirikovka	1	Kyrykivka	3589	50.3639	35.11484	351
+kirikweፕ	1	Kirkop	2208	35.84233	14.48557	338
+kirilivka	1	Kyrylivka	3593	46.37179	35.3701	354
+	1	Shevchenkove	3594	49.19181	31.08993	345
+kirillov	0	Kirillov	2790	59.86299	38.38128	387
+kirillovka	1	Kyrylivka	3593	46.37179	35.3701	354
+	1	Shevchenkove	3594	49.19181	31.08993	345
+kirilovka	1	Shevchenkove	3594	49.19181	31.08993	345
+kirimari	1	Embu	1579	-0.53987	37.45743	481
+kirimbi	0	Kirimbi	2863	-2.26469	29.19644	441
+kirimjuur	1	Kirriemuir	1039	56.67398	-3.00343	379
+kirin	1	Jilin	639	43.84652	126.5608	628
+kirinija	1	Kyrenia	729	35.33634	33.31729	443
+kiripolec	1	Kostolište	3181	48.45	16.98333	338
+kirippatti	0	Kīrippatti	1363	11.53573	78.48967	401
+kiris	0	Kiriş	3450	36.5757	30.58115	304
+kirisai	1	Kirishi	2826	59.47417	32.04007	475
+kirischi	1	Kirishi	2826	59.47417	32.04007	475
+kirisciler	0	Kirişçiler	3450	37.04361	30.70028	309
+kirishchiler	1	Kirişçiler	3450	37.04361	30.70028	309
+kirishi	0	Kirishi	2826	59.47417	32.04007	475
+kirishima	0	Kirishima	1522	31.74087	130.76288	509
+kirisi	1	Kirishi	2826	59.47417	32.04007	475
+kirisji	1	Kirishi	2826	59.47417	32.04007	475
+kiristonguaeu	1	Digora	2797	43.15666	44.15629	408
+kiriszy	1	Kirishi	2826	59.47417	32.04007	475
+kiritsy	0	Kiritsy	2779	54.2862	40.3572	310
+kiriu	1	Kiryū	1526	36.4	139.33333	504
+kiriva ፓlanika	1	Kriva Palanka	2075	42.20197	22.33385	432
+kirivograd	1	Kropyvnytskyi	3600	48.50834	32.26618	534
+kiriyet lunga	1	Chiriet-Lunga	1910	46.20924	28.94521	310

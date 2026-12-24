@@ -1,0 +1,1200 @@
+#9b12d0181f73
+la concepcion	1	La Concepción Coatipac (La Conchita)	2269	19.18188	-99.56833	334
+	1	La Concha (La Concepción)	2291	22.5325	-105.4525	315
+	1	Ex-hacienda la Concepción	2271	18.84855	-96.82437	313
+	1	Cárdenas	2397	11.19639	-85.5089	308
+	1	Concepción	883	0.6054	-78.12651	100
+la concepcion coatipac	1	La Concepción Coatipac (La Conchita)	2269	19.18188	-99.56833	334
+la concepcion coatipac la conchita	0	La Concepción Coatipac (La Conchita)	2269	19.18188	-99.56833	334
+la concepcion de hidalgo	0	La Concepción de Hidalgo	2269	19.45036	-99.53017	336
+la concepcion de los banos	0	La Concepción de los Baños	2269	19.68329	-99.86095	386
+la concepcion enyege	0	La Concepción Enyege	2269	19.56472	-99.84139	334
+la concepcion hidalgo	1	La Concepción de Hidalgo	2269	19.45036	-99.53017	336
+la concepcion jolalpan	1	Concepción Jolalpan	2269	19.58456	-98.84564	376
+la concepcion la concha	0	La Concepción (La Concha)	2270	18.76778	-99.6925	306
+la concepcion los banos	1	La Concepción de los Baños	2269	19.68329	-99.86095	386
+la concepcion xochicuautla	0	La Concepción Xochicuautla	2269	19.38058	-99.44204	335
+la conception	0	La Conception	1026	43.29174	5.39391	368
+	0	La Conception	470	46.15009	-74.69925	311
+la concha	0	La Concha	2285	25.63593	-103.37848	358
+la concha la concepcion	0	La Concha (La Concepción)	2291	22.5325	-105.4525	315
+la concorde	1	Saint-Sauveur-d'Aunis	1015	46.2157	-0.88753	319
+	1	Ars-en-Ré	1015	46.20799	-1.51595	316
+la concordia	0	La Concordia	2274	16.11799	-92.69089	388
+	0	La Concordia	2396	13.19528	-86.16659	335
+	0	La Concordia	2270	16.90583	-98.97583	301
+	0	La Concordia	892	0.00801	-79.39462	100
+	1	Puerto Concordia	652	2.62206	-72.75724	391
+la condamine	0	La Condamine	1905	43.73439	7.42024	379
+la conquista	0	La Conquista	2402	11.73426	-86.19279	297
+la constancia	1	Constancia	2291	25.96588	-108.9034	381
+la constitucion	1	Constitución	2290	29.92106	-106.79615	343
+la constitucion toltepec	0	La Constitución Toltepec	2269	19.34861	-99.54917	381
+la consulata	1	La Consulta	132	-33.73385	-69.11988	398
+la consulta	0	La Consulta	132	-33.73385	-69.11988	398
+la cooperativa	1	Emiliano Zapata	2278	20.22722	-89.46738	313
+la coquille	0	La Coquille	1015	45.54216	0.97627	315
+la corogne	1	A Coruña	962	43.37135	-8.396	540
+la coronada	0	La Coronada	948	38.92045	-5.66978	334
+la coronha	1	A Coruña	962	43.37135	-8.396	540
+la corregidora	0	La Corregidora	2295	21.44417	-104.81222	304
+	1	El Pueblito	2283	20.54006	-100.44093	485
+la coruna	1	A Coruña	962	43.37135	-8.396	540
+la coste	0	La Coste	3618	29.31079	-98.81003	305
+la cote	1	La Rochelle	1015	46.16308	-1.15222	489
+la cote des vignes	1	Saint-Thibault-des-Vignes	1024	48.87111	2.68041	382
+la cote francaise	1	French Settlement	3625	30.29599	-90.7963	306
+la cote saint andre	0	La Côte-Saint-André	1020	45.39447	5.25908	366
+la coterie	1	Quatre Soeurs	2237	-20.29917	57.77056	355
+la couarde	1	La Couarde-sur-Mer	1015	46.19416	-1.42615	311
+la couarde sur mer	0	La Couarde-sur-Mer	1015	46.19416	-1.42615	311
+la courneuve	0	La Courneuve	1024	48.92805	2.39627	457
+la couronne	0	La Couronne	1015	45.61128	0.09948	388
+la courtine	0	La Courtine	1015	45.70102	2.26341	306
+la couture	0	La Couture	1016	50.58212	2.7071	341
+	1	La Couture-Boussey	1023	48.89581	1.40491	332
+la couture boussey	0	La Couture-Boussey	1023	48.89581	1.40491	332
+la crau	0	La Crau	1026	43.14962	6.07399	425
+la crau dieras	1	La Crau	1026	43.14962	6.07399	425
+la creche	0	La Crèche	1015	46.36667	-0.3	369
+la crescent	0	La Crescent	3649	43.82802	-91.30403	368
+la crescenta montrose	0	La Crescenta-Montrose	3656	34.23216	-118.23529	429
+la crescenta montrose cdp	1	La Crescenta-Montrose	3656	34.23216	-118.23529	429
+la cretaz roisan	0	La Cretaz-Roisan	1474	45.78396	7.3131	287
+la crete	0	La Crête	468	58.18348	-116.40268	347
+la criba	0	La Criba	1235	13.45361	-87.41333	300
+la criolla	0	La Criolla	117	-31.26909	-58.10892	327
+la croft	0	La Croft	3627	40.6459	-80.59785	306
+la croix	1	La Croix-Valmer	1026	43.20755	6.56796	349
+	1	La Croix-en-Touraine	1019	47.34031	0.99024	332
+la croix en touraine	0	La Croix-en-Touraine	1019	47.34031	0.99024	332
+la croix rouge	0	La Croix-Rouge	1026	43.33329	5.45403	350
+la croix saint ouen	1	Lacroix-Saint-Ouen	1016	49.35685	2.78803	367
+la croix valmer	0	La Croix-Valmer	1026	43.20755	6.56796	349
+la crosse	0	La Crosse	3647	43.80136	-91.23958	472
+	0	La Crosse	3623	38.5314	-99.30872	310
+la crotz e falgarda	1	Lacroix-Falgarde	1027	43.50033	1.40996	323
+la cruz	0	La Cruz	586	-32.82748	-71.22634	424
+	0	La Cruz	2291	23.92126	-106.8925	419
+	0	La Cruz	650	1.60221	-76.9713	394
+	0	La Cruz	115	-29.17625	-56.64262	393
+	0	La Cruz	675	11.07377	-85.63272	364
+	0	La Cruz	2286	20.45694	-100.79583	325
+	0	La Cruz	2273	20.17573	-99.24171	324
+	0	La Cruz	2290	27.8634	-105.1971	323
+	0	La Cruz	2285	26.99286	-101.49699	323
+	1	Abrego	655	8.08202	-73.22135	403
+	1	La Cruz de Río Grande	2405	13.1129	-84.18588	323
+	1	Santa Cruz de Bárcenas	2288	20.66894	-104.00139	319
+	1	La Cruz de Taratara	3716	11.06302	-69.71287	100
+la cruz de elota	1	La Cruz	2291	23.92126	-106.8925	419
+la cruz de huanacaxtle	1	Cruz de Huanacaxtle	2295	20.75415	-105.37734	350
+la cruz de loreto	0	La Cruz de Loreto	2288	20.0075	-105.45524	328
+la cruz de rio grande	0	La Cruz de Río Grande	2405	13.1129	-84.18588	323
+la cruz de tarara	1	La Cruz de Taratara	3716	11.06302	-69.71287	100
+la cruz de taratara	0	La Cruz de Taratara	3716	11.06302	-69.71287	100
+la cruz del palmar	0	La Cruz del Palmar	2286	20.96836	-100.84424	301
+la cruz y carrizal	0	La Cruz y Carrizal	2269	19.82745	-99.41797	301
+la cuadrilla de centeno	1	Rincón de Centeno	2286	20.66133	-100.88489	341
+la cuchilla	1	Río Branco	3675	-32.59802	-53.38583	416
+la cuchilla extramuros de tesistan	0	La Cuchilla (Extramuros de Tesistán)	2288	20.78	-103.46222	324
+la cuesta	0	La Cuesta	959	41.0828	-3.96017	370
+	0	La Cuesta	2271	18.79028	-97.16806	332
+	0	La Cuesta	2500	-7.91892	-78.705	193
+	1	Zierbena	960	43.35	-3.08333	397
+la cuesta ciervana	1	Zierbena	960	43.35	-3.08333	397
+la cuesta de penones	0	La Cuesta de Peñones	2286	21.08291	-100.23487	309
+la cuesta de pinones	1	La Cuesta de Peñones	2286	21.08291	-100.23487	309
+la cueva	0	La Cueva	2283	20.48387	-100.43884	327
+	1	Santa Bárbara de la Cueva	2283	20.29625	-99.96628	332
+la cuevita	0	La Cuevita	2286	20.33869	-100.58056	329
+la cui	1	Lishui	629	28.46042	119.91029	565
+la cumbe	1	La Cumbre	643	3.65059	-76.56954	100
+la cumbre	0	La Cumbre	128	-30.98225	-64.49074	386
+	0	La Cumbre	643	3.7225	-76.02083	339	El Cerrito
+	0	La Cumbre	643	3.65059	-76.56954	100
+la curva	0	La Curva	2281	17.86819	-92.48835	375
+	0	La Curva	2553	12.40484	121.04591	353
+	0	La Curva	2505	-17.14447	-71.82133	100
+la cygne	0	La Cygne	3623	38.35002	-94.76135	305
+la d	0	La D	2283	20.43969	-100.15441	363
+la dagener	1	La Daguenière	1021	47.41934	-0.43128	312
+la dagotiere	1	Dagotière	2231	-20.24476	57.56188	387
+la dagueniere	0	La Daguenière	1021	47.41934	-0.43128	312
+la dalia	0	La Dalia	2400	13.13652	-85.73738	100
+la decharge	1	Fort Kent	3643	47.25865	-68.58949	340
+la defensa	0	La Defensa	2271	20.10483	-96.96065	319
+la defense	0	La Defense	1024	48.89198	2.23881	400
+la delorme	0	La Delorme	1026	43.34405	5.37251	348
+la demacracia	1	La Democracia	1144	15.62544	-91.8867	100
+la democracia	0	La Democracia	1151	14.22919	-90.94806	413
+	0	La Democracia	1144	15.62544	-91.8867	100
+la descubierta	0	La Descubierta	807	18.57053	-71.72967	374
+la despensa	0	La Despensa	2291	25.9917	-109.27234	316
+la destroca	1	La Destrousse	1026	43.37505	5.6056	342
+la destrousse	0	La Destrousse	1026	43.37505	5.6056	342
+la destrus	1	La Destrousse	1026	43.37505	5.6056	342
+la detruss	1	La Destrousse	1026	43.37505	5.6056	342
+la dicha	0	La Dicha	2551	7.676	123.0023	344
+	0	La Dicha	2270	16.76801	-99.01037	308
+la dig	1	La Digue	2892	-4.35544	55.83527	360
+la digue	0	La Digue	2892	-4.35544	55.83527	360
+la dih	1	La Digue	2892	-4.35544	55.83527	360
+la doce	1	Miguel Alemán (La Doce)	2287	28.84028	-111.4775	449
+la dolorasa del priorato	0	La Dolorasa del Priorato	882	0.38479	-78.10934	100
+la dolores	0	La Dolores	2606	18.3755	-65.85572	355
+la dolorita	0	La Dolorita	3728	10.4883	-66.78608	445
+la dominelais	0	La Dominelais	1022	47.76229	-1.68796	305
+la dorada	0	La Dorada	651	5.44783	-74.66311	491
+	0	La Dorada	657	0.34314	-76.91124	386
+la dormida	0	La Dormida	132	-33.34672	-67.91713	355
+la draperie	1	Saint-Prouant	1021	46.75765	-0.95637	315
+la duliba	1	Sagna	2755	46.98333	27.01667	387
+la dzhanta	1	La Junta	3659	37.98501	-103.54383	384
+la dzhoja	1	La Joya	3618	26.24702	-98.48141	363
+la e dju pjui	1	La Haye-du-Puits	1023	49.28973	-1.54324	326
+la e fuaser	1	La Haie-Fouassière	1021	47.15546	-1.39927	361
+la e penel	1	La Haye-Pesnel	1023	48.79561	-1.39655	314
+la eduvigis	0	La Eduvigis	121	-26.83607	-59.06211	358
+la ehnkarnason	1	La Encarnación	2294	19.41193	-100.39194	324
+la ehrmita	1	La Ermita	2286	21.15194	-101.73306	429
+la ehrmita nuehva kherusalen	1	La Ermita (Nueva Jerusalén)	2294	19.07444	-101.50667	341
+la ehrradura	1	La Herradura	2268	23.02823	-101.74547	334	Villa de Ramos
+	1	La Herradura	2268	21.4425	-98.94917	310	Xilitla
+	1	La Erradura	2275	15.83402	-96.33478	304
+	1	La Herradura	2269	19.04	-99.58472	303
+la ehskalera	1	La Escalera	2281	17.84361	-92.52556	331
+la ehskina	1	La Esquina	2273	20.54616	-99.70693	318
+la ehskondida	1	La Escondida	2286	21.68898	-101.53505	331
+	1	La Escondida	2298	22.03476	-102.25699	312
+la ehsmeralda	1	La Esmeralda	2285	27.28689	-103.66327	305
+la ehsperansa	1	La Esperanza	2274	16.15191	-91.86874	341	La Trinitaria
+	1	La Esperanza	2270	17.76007	-99.24813	337
+	1	La Esperanza	2268	22.00788	-100.76496	331
+	1	La Esperanza	2291	25.34843	-108.18699	320
+	1	La Esperanza	2269	19.68166	-99.51454	317	Villa del Carbón
+	1	La Esperanza	2269	19.82505	-99.55651	316	Chapa de Mota
+	1	La Esperanza	2285	25.56629	-103.28042	316
+	1	La Esperanza	2294	20.05528	-102.4108	309
+	1	La Esperanza	2274	15.45076	-93.16324	302	Pijijiapan
+la ehsperansa ehl sapotal	1	La Esperanza (El Zapotal)	2274	15.44917	-93.16417	302
+la ehsperansa grankhas familiares	1	La Esperanza [Granjas Familiares]	2293	32.46278	-117.105	307
+la ehstakada	1	La Estacada	2283	20.8218	-100.40776	330
+la ehstansija	1	La Estancia	2283	20.42156	-100.06817	378
+	1	La Estancia	2273	20.29889	-98.68944	317	Atotonilco el Grande
+	1	La Estancia	2273	20.31452	-98.90496	313	Actopan
+	1	La Estancia	2273	20.38951	-99.20497	312	Chilcuautla
+la ehstansija de ameskua	1	La Estancia de Amezcua	2294	20.00693	-102.24664	316
+la ehstansija de san khose del karmen	1	La Estancia de San José del Carmen	2286	20.29603	-100.8605	309
+la ehstansija sektor uno la ehstansija	1	La Estancia Sector Uno (La Estancia)	2269	19.87056	-99.79167	304
+la ehstansuela	1	La Estanzuela	2289	21.20955	-103.46466	336
+	1	La Estanzuela	2288	20.6686	-103.82575	334
+	1	La Estanzuela	2273	20.178	-98.75848	327
+la ehstrada	1	A Estrada	962	42.68911	-8.48842	432
+la ehstrelja	1	La Estrella	644	6.15769	-75.64317	469
+	1	La Estrella	2286	20.39078	-101.92119	338
+	1	La Estrella	2281	18.60365	-92.58077	304
+la eliana	1	L'Eliana	949	39.56667	-0.53333	426
+la encantada	0	La Encantada	2485	9.09705	-80.19306	100
+la encarnacion	0	La Encarnación	2294	19.41193	-100.39194	324
+	0	La Encarnación	1225	14.66676	-89.08751	317
+	1	Sacaton	3655	33.07672	-111.7393	343
+la enea	0	La Enea	2486	7.83227	-80.27314	305
+la ensenada	0	La Ensenada	594	-41.20746	-72.5384	282
+	0	La Ensenada	2488	8.36618	-78.84606	202
+la entrada	0	La Entrada	1230	15.06381	-88.74627	417
+	0	La Entrada	804	19.55367	-69.90762	305
+la ercarnacion	1	La Encarnación	1225	14.66676	-89.08751	317
+la ermita	0	La Ermita	2286	21.15194	-101.73306	429
+	0	La Ermita	1221	14.46667	-87.06667	340
+	0	La Ermita	2480	8.46071	-80.07105	264
+	1	Ermita de Guadalupe	2289	22.58658	-103.0324	337
+la ermita nueva jerusalen	0	La Ermita (Nueva Jerusalén)	2294	19.07444	-101.50667	341
+la erradura	0	La Erradura	2275	15.83402	-96.33478	304
+la escala	1	l'Escala	964	42.12562	3.13261	402
+la escalera	0	La Escalera	2281	17.84361	-92.52556	331
+la escondida	0	La Escondida	121	-27.10554	-59.44603	360
+	0	La Escondida	2286	21.68898	-101.53505	331
+	0	La Escondida	2298	22.03476	-102.25699	312
+la esmeralda	0	La Esmeralda	2285	27.28689	-103.66327	305
+	0	La Esmeralda	2488	8.26817	-78.9246	273
+	0	La Esmeralda	3729	3.17453	-65.54517	100
+	0	La Esmeralda	2513	-12.68278	-74.58738	100
+	1	Esmeralda	685	21.85207	-78.11694	431
+la esperanz	1	La Esperanza	1220	15.63333	-85.76667	331
+la esperanza	0	La Esperanza	1138	14.87169	-91.5614	422
+	0	La Esperanza	1226	14.30158	-88.16725	373
+	0	La Esperanza	124	-24.2247	-64.83807	370
+	0	La Esperanza	655	8.21043	-72.46399	344	Cúcuta
+	0	La Esperanza	2274	16.15191	-91.86874	341	La Trinitaria
+	0	La Esperanza	2270	17.76007	-99.24813	337
+	0	La Esperanza	1220	15.63333	-85.76667	331
+	0	La Esperanza	2268	22.00788	-100.76496	331
+	0	La Esperanza	2483	8.40608	-82.79014	328
+	0	La Esperanza	2291	25.34843	-108.18699	320
+	0	La Esperanza	2269	19.68166	-99.51454	317	Villa del Carbón
+	0	La Esperanza	2269	19.82505	-99.55651	316	Chapa de Mota
+	0	La Esperanza	2285	25.56629	-103.28042	316
+	0	La Esperanza	2294	20.05528	-102.4108	309
+	0	La Esperanza	2274	15.45076	-93.16324	302	Pijijiapan
+	0	La Esperanza	2496	-6.59265	-78.89544	228
+	0	La Esperanza	882	0.29791	-78.11935	100
+	0	La Esperanza	2500	-8.0764	-79.04371	100
+	0	La Esperanza	655	7.64059	-73.32762	100
+	0	La Esperanza	2515	-17.99481	-70.24797	100
+	0	La Esperanza	881	-0.96615	-79.42283	100
+	1	Esperanza	687	22.44649	-80.09644	402
+	1	Puerto Esperanza	683	22.76879	-83.73159	352
+	1	Lázaro Cárdenas	2291	26.04949	-108.7978	335
+la esperanza el zapotal	0	La Esperanza (El Zapotal)	2274	15.44917	-93.16417	302
+la esperanza granjas familiares	0	La Esperanza [Granjas Familiares]	2293	32.46278	-117.105	307
+la esperenza	1	Puerto Esperanza	683	22.76879	-83.73159	352
+la espigadilla	0	La Espigadilla	2486	7.88778	-80.38893	307
+la esquina	0	La Esquina	2273	20.54616	-99.70693	318
+la estacada	0	La Estacada	2283	20.8218	-100.40776	330
+la estacion	0	La Estación	2270	16.76724	-99.66624	314
+	1	Colima	678	9.95532	-84.08235	390
+la estancia	0	La Estancia	2283	20.42156	-100.06817	378
+	0	La Estancia	1223	15.28333	-87.55	322
+	0	La Estancia	1219	15.05	-86.35	318
+	0	La Estancia	2273	20.29889	-98.68944	317	Atotonilco el Grande
+	0	La Estancia	2273	20.31452	-98.90496	313	Actopan
+	0	La Estancia	2273	20.38951	-99.20497	312	Chilcuautla
+la estancia de amezcua	0	La Estancia de Amezcua	2294	20.00693	-102.24664	316
+la estancia de san jose del carmen	0	La Estancia de San José del Carmen	2286	20.29603	-100.8605	309
+la estancia sector uno la estancia	0	La Estancia Sector Uno (La Estancia)	2269	19.87056	-99.79167	304
+la estanzuela	0	La Estanzuela	2289	21.20955	-103.46466	336
+	0	La Estanzuela	2288	20.6686	-103.82575	334
+	0	La Estanzuela	2273	20.178	-98.75848	327
+	1	Estanzuela	2271	19.46081	-96.85819	365
+la estrada	1	A Estrada	962	42.68911	-8.48842	432
+la estrella	0	La Estrella	644	6.15769	-75.64317	469
+	0	La Estrella	2286	20.39078	-101.92119	338
+	0	La Estrella	2281	18.60365	-92.58077	304
+	0	La Estrella	2483	8.51814	-82.67039	295
+la esunisiyoni	1	La Asunción	3708	11.03333	-63.86278	455
+la falda	0	La Falda	128	-31.09321	-64.48448	418
+la far lez olive	1	La Fare-les-Oliviers	1026	43.55104	5.1943	382
+la fara	1	La Fare-les-Oliviers	1026	43.55104	5.1943	382
+la fara deis oliviers	1	La Fare-les-Oliviers	1026	43.55104	5.1943	382
+la fare	1	La Fare-les-Oliviers	1026	43.55104	5.1943	382
+la fare les oliviers	0	La Fare-les-Oliviers	1026	43.55104	5.1943	382
+la farlade	1	La Farlède	1026	43.16866	6.04323	384
+la farlede	0	La Farlède	1026	43.16866	6.04323	384
+la fatarella	0	la Fatarella	964	41.16667	0.48333	100
+la fauga	1	Le Fauga	1027	43.39666	1.29413	317
+la fayette	1	Lafayette	3625	30.22409	-92.01984	508
+	1	Lafayette	3622	40.4167	-86.87529	485
+	1	Lafayette	3656	37.88576	-122.11802	441
+	1	LaFayette	3632	34.7048	-85.2819	386
+	1	Lafayette	3629	36.52116	-86.02637	370	Macon County
+	1	Lafayette	3617	32.89985	-85.40106	348
+	1	Knightstown	3622	39.7956	-85.52636	333
+la fe	0	La Fe	2285	25.84785	-103.20066	308
+la felguera	0	La Felguera	965	43.3075	-5.69092	432
+la fer	1	La Fère	1016	49.66286	3.36631	346
+la fere	0	La Fère	1016	49.66286	3.36631	346
+la feria	0	La Feria	3618	26.15896	-97.82389	387
+la ferija	1	La Feria	3618	26.15896	-97.82389	387
+la fermina	0	La Fermina	2611	18.17551	-65.8535	350
+la ferrier oz etan	1	La Ferrière-aux-Étangs	1023	48.66227	-0.51955	323
+la ferriere	0	La Ferrière	1021	46.71392	-1.31481	364
+	1	La Ferrière-aux-Étangs	1023	48.66227	-0.51955	323
+la ferriere aux etangs	0	La Ferrière-aux-Étangs	1023	48.66227	-0.51955	323
+la ferte	1	La Ferté-sous-Jouarre	1024	48.9514	3.12724	398
+la ferte alais	0	La Ferté-Alais	1024	48.48306	2.34802	361
+la ferte ale	1	La Ferté-Alais	1024	48.48306	2.34802	361
+la ferte bernar	1	La Ferté-Bernard	1021	48.18723	0.65247	401
+la ferte bernard	0	La Ferté-Bernard	1021	48.18723	0.65247	401
+la ferte cosson	1	La Ferté-Saint-Aubin	1019	47.71695	1.93904	386
+la ferte embo	1	La Ferté-Imbault	1019	47.38467	1.95344	303
+la ferte gaucher	0	La Ferté-Gaucher	1024	48.7831	3.30678	366
+la ferte goshe	1	La Ferté-Gaucher	1024	48.7831	3.30678	366
+la ferte imbault	0	La Ferté-Imbault	1019	47.38467	1.95344	303
+la ferte les pres	1	La Ferté-Bernard	1021	48.18723	0.65247	401
+la ferte mace	0	La Ferté-Macé	1023	48.58999	-0.358	387
+la ferte mase	1	La Ferté-Macé	1023	48.58999	-0.358	387
+la ferte milon	0	La Ferté-Milon	1016	49.17453	3.12885	337
+la ferte saint aubin	0	La Ferté-Saint-Aubin	1019	47.71695	1.93904	386
+la ferte sent oben	1	La Ferté-Saint-Aubin	1019	47.71695	1.93904	386
+la ferte sous jouarre	0	La Ferté-sous-Jouarre	1024	48.9514	3.12724	398
+la ferte su zhuarr	1	La Ferté-sous-Jouarre	1024	48.9514	3.12724	398
+la ferte sur huisne	1	La Ferté-Bernard	1021	48.18723	0.65247	401
+la ferte sur marne	1	La Ferté-sous-Jouarre	1024	48.9514	3.12724	398
+la ferte sur morin	1	La Ferté-Gaucher	1024	48.7831	3.30678	366
+la ferte sur ourcq	1	La Ferté-Milon	1016	49.17453	3.12885	337
+la feuillie	0	La Feuillie	1023	49.46415	1.51463	305
+la finca	0	La Finca	2269	18.89047	-99.64028	323
+la finka	1	La Finca	2269	18.89047	-99.64028	323
+la flamengrie	0	La Flamengrie	1016	50.00175	3.92081	305
+la flecha	0	La Flecha	1231	15.29237	-88.48953	333
+la fleche	0	La Flèche	1021	47.69815	-0.07553	427
+la flesh	1	La Flèche	1021	47.69815	-0.07553	427
+la flocelliere	0	La Flocellière	1021	46.83162	-0.86102	330
+la flor	0	La Flor	2292	25.6807	-103.36914	320
+la floresta	0	La Floresta	2274	16.50915	-92.31251	324
+	0	La Floresta	3678	-34.75572	-55.68141	305
+la florida	0	La Florida	650	1.29851	-77.40614	346
+	0	La Florida	2285	25.76907	-103.32405	325
+	0	La Florida	2289	23.80474	-103.07648	305
+	0	La Florida	2496	-6.86901	-79.12253	278
+	1	Florida	685	21.5264	-78.22553	480
+	1	Florida	643	3.32401	-76.23436	467
+	1	Florida	584	-36.82399	-72.66097	395
+	1	La Libertad	1144	15.51421	-91.86944	381
+	1	Río Florido	2289	23.34539	-102.99052	360
+la florida village	0	La Florida village	644	6.33545	-74.95669	100
+la flot	1	La Flotte	1015	46.18649	-1.32666	347
+la flott	1	La Flotte	1015	46.18649	-1.32666	347
+la flotte	0	La Flotte	1015	46.18649	-1.32666	347
+la foa	0	La Foa	2340	-21.71079	165.82764	347
+la font de la figuera	0	La Font de la Figuera	949	38.8	-0.88333	331
+la font de la guatlla	0	la Font de la Guatlla	964	41.36978	2.14486	372
+la font de la reina	1	Fuente la Reina	949	40.06667	-0.6	172
+la font den fargues	0	la Font d'en Fargues	964	41.42461	2.16526	368
+la font le vieux	1	Saint-Privat-des-Vieux	1027	44.14435	4.12885	365
+la fontaine	1	’Aïn Deheb	830	34.84218	1.54697	456
+	1	Saint-Maurice-de-Beynost	1020	45.8344	4.9775	364
+	1	Levroux	1019	46.9786	1.61243	347
+la force	0	La Force	1015	44.86872	0.3753	340
+la fore fuenan	1	La Forêt-Fouesnant	1022	47.90884	-3.97911	347
+la fore landerno	1	La Forest-Landerneau	1022	48.4278	-4.31565	323
+la fore sjur sevr	1	La Forêt-sur-Sèvre	1015	46.76978	-0.64945	337
+la forest	1	La Forest-Landerneau	1022	48.4278	-4.31565	323
+la forest landerneau	0	La Forest-Landerneau	1022	48.4278	-4.31565	323
+la foret	1	La Forêt-Fouesnant	1022	47.90884	-3.97911	347
+	1	La Forêt-sur-Sèvre	1015	46.76978	-0.64945	337
+la foret fouesnant	0	La Forêt-Fouesnant	1022	47.90884	-3.97911	347
+la foret sur sevre	0	La Forêt-sur-Sèvre	1015	46.76978	-0.64945	337
+la forma	0	La Forma	1469	41.83449	13.09092	318
+la fortuna	0	La Fortuna	674	10.47089	-84.64535	348
+	0	La Fortuna	2552	8.27972	125.00139	340
+	0	La Fortuna	675	10.67434	-85.19962	325
+	0	La Fortuna	2295	21.55285	-104.95077	302
+la fouillade	0	La Fouillade	1027	44.23121	2.04158	304
+la fouillouse	0	La Fouillouse	1020	45.50462	4.31524	364
+la fourche	1	Donaldsonville	3625	30.10114	-90.99412	389
+la fourragere	0	La Fourragère	1026	43.30382	5.43138	358
+la francesa	1	Lafrançaise	1027	44.1276	1.24049	345
+la francheville	0	La Francheville	1018	49.72923	4.71273	320
+la francia	0	La Francia	128	-31.40644	-62.63327	355
+la franshvil	1	La Francheville	1018	49.72923	4.71273	320
+la fraternite	1	Petit-Couronne	1023	49.38333	1.01667	394
+	1	Saint-Pantaléon-de-Larche	1015	45.14122	1.44652	359
+	1	Saint-Cyr-sur-Morin	1024	48.90664	3.18016	326
+	1	La Couarde-sur-Mer	1015	46.19416	-1.42615	311
+	1	La Remuée	1023	49.52773	0.40283	309
+la fraternite sur indre	1	Buzançais	1019	46.88877	1.4195	366
+la fresnais	0	La Fresnais	1022	48.59555	-1.84333	333
+la freta na seni	1	La Frette-sur-Seine	1024	48.98057	2.17866	367
+la frett sjur sen	1	La Frette-sur-Seine	1024	48.98057	2.17866	367
+la frette	1	La Frette-sur-Seine	1024	48.98057	2.17866	367
+la frette sur seine	0	La Frette-sur-Seine	1024	48.98057	2.17866	367
+la fria	0	La Fría	3721	8.21523	-72.24888	479
+la frontera	0	La Frontera	951	40.40161	-2.21699	233
+	1	Frontera	952	27.75404	-18.00367	360
+la fuencaliente	1	Fuencaliente	951	39.18624	-4.02576	310	39.19° N 4.03° W
+la fuente	0	La Fuente	2283	20.55226	-100.0364	363
+la fuente de san esteban	0	La Fuente de San Esteban	959	40.80161	-6.25852	317
+la fuliola	0	La Fuliola	964	41.71358	1.01746	310
+la fundicion	1	Tinyahuarco	2509	-10.76771	-76.27523	371
+la fundicion quinta manzana	0	La Fundición (Quinta Manzana)	2294	19.45528	-100.30361	324
+la fundison kinta mansana	1	La Fundición (Quinta Manzana)	2294	19.45528	-100.30361	324
+la gabra	1	La Habra	3656	33.93196	-117.94617	479
+la gabra gajts	1	La Habra Heights	3656	33.96085	-117.95062	374
+la gacilly	0	La Gacilly	1022	47.76532	-2.13208	339
+la galarza	0	La Galarza	2272	18.66778	-98.45528	361
+la galiniere negrel	1	Châteauneuf-le-Rouge	1026	43.48936	5.56921	333
+la gangosa	1	La Gangosa Vistasol	947	36.80581	-2.62174	399
+la gangosa vistasol	0	La Gangosa Vistasol	947	36.80581	-2.62174	399
+la garan kolomb	1	La Garenne-Colombes	1024	48.90472	2.2469	442
+la garceana	0	La Garceana	2479	7.94061	-81.01511	198
+la gard ademar	1	La Garde-Adhémar	1020	44.39699	4.75759	307
+la gard frene	1	La Garde-Freinet	1026	43.3171	6.46946	325
+la garda daimar	1	La Garde-Adhémar	1020	44.39699	4.75759	307
+la garde	0	La Garde	1026	43.12468	6.01033	445
+la garde adhemar	0	La Garde-Adhémar	1020	44.39699	4.75759	307
+la garde freinet	0	La Garde-Freinet	1026	43.3171	6.46946	325
+la garde pres toulon	1	La Garde	1026	43.12468	6.01033	445
+la gardela de lesa	1	Lagardelle-sur-Lèze	1027	43.41247	1.38828	339
+la gardia	1	La Guardia	951	39.78795	-3.47604	337
+	1	Laguardia	960	42.55461	-2.58528	318
+	1	Guardia Piemontese	1456	39.46572	15.9997	262
+la gardia de grimaud	1	La Garde-Freinet	1026	43.3171	6.46946	325
+la gardia frainet	1	La Garde-Freinet	1026	43.3171	6.46946	325
+la garenn kolomb	1	La Garenne-Colombes	1024	48.90472	2.2469	442
+la garenne	1	La Garenne-Colombes	1024	48.90472	2.2469	442
+la garenne colombes	0	La Garenne-Colombes	1024	48.90472	2.2469	442
+la garita	0	La Garita	2288	19.77538	-103.12213	303
+la garnache	0	La Garnache	1021	46.89176	-1.83163	358
+la garnash	1	La Garnache	1021	46.89176	-1.83163	358
+la garp	1	La Harpe	3633	40.58337	-90.96931	308
+la garriga	0	la Garriga	964	41.68333	2.28333	418
+la garrovilla	0	La Garrovilla	948	38.91961	-6.47747	338
+la garrucha	1	Garrucha	947	37.18141	-1.82252	384
+la garzona	1	San José la Garzona	2275	16.68029	-96.63853	320
+la gasca	1	Cerrito de Gasca	2286	20.61863	-101.06311	309
+la gasii	1	La Gacilly	1022	47.76532	-2.13208	339
+la gasiji	1	La Gacilly	1022	47.76532	-2.13208	339
+la gaubretiere	0	La Gaubretière	1021	46.94275	-1.06482	343
+la gauda	1	La Gaude	1026	43.72209	7.15296	382
+la gaude	0	La Gaude	1026	43.72209	7.15296	382
+la gaudiniere	1	La Guérinière	1021	46.96667	-2.23333	320
+la gavia	0	La Gavia	2286	20.39386	-100.88131	316
+la gavija	1	La Gavia	2286	20.39386	-100.88131	316
+la gazelle	1	Rawad	3436	36.89479	10.18604	498
+la genetouze	0	La Génétouze	1021	46.73333	-1.51667	317
+la gerbe	1	Saint-Jean-de-Liversay	1015	46.26912	-0.87549	326
+la gerinjaro	1	La Guérinière	1021	46.96667	-2.23333	320
+la gersh de bretan	1	La Guerche-de-Bretagne	1022	47.94166	-1.2309	366
+la ghi	1	La Gi	3752	10.65993	107.77206	521
+la gi	0	La Gi	3752	10.65993	107.77206	521
+la ginebrosa	0	La Ginebrosa	956	40.86991	-0.13525	239
+la gineta	0	La Gineta	951	39.11452	-1.99603	333
+la gjuioner	1	La Guyonnière	1021	46.96476	-1.25059	342
+la glacerie	0	La Glacerie	1023	49.60517	-1.58185	371
+la glaseri	1	La Glacerie	1023	49.60517	-1.58185	371
+la gleize	0	La Gleize	256	50.41074	5.84699	309
+la glod	1	Glod	2747	45.24163	25.44994	311
+la gloria	0	La Gloria	659	8.61954	-73.80212	418
+	0	La Gloria	2271	19.42631	-96.40211	350	Ursulo Galván
+	0	La Gloria	2271	19.39561	-97.28246	340	Perote
+	0	La Gloria	2274	15.96389	-91.965	328	La Trinitaria
+	0	La Gloria	2274	16.14875	-94.09326	326	Arriaga
+	0	La Gloria	2274	17.44232	-92.95376	317	Ixtapangajoya
+	1	La Joya	2293	32.44363	-117.00371	443
+la glorieta	0	La Glorieta	2269	19.41154	-99.38562	311
+la glorija	1	La Gloria	2271	19.42631	-96.40211	350	Ursulo Galván
+	1	La Gloria	2271	19.39561	-97.28246	340	Perote
+	1	La Gloria	2274	15.96389	-91.965	328	La Trinitaria
+	1	La Gloria	2274	16.14875	-94.09326	326	Arriaga
+	1	La Gloria	2274	17.44232	-92.95376	317	Ixtapangajoya
+la god	1	La Gaude	1026	43.72209	7.15296	382
+la goleta	0	La Goleta	2294	19.73914	-101.08294	326
+	1	La Goulette	3431	36.81919	10.30646	466
+la goletta	1	La Goulette	3431	36.81919	10.30646	466
+la goma	0	La Goma	2292	25.48494	-103.68829	319
+la gomera	0	La Gomera	1151	14.08213	-91.05383	438
+la gomeros san sebastianas	1	San Sebastián de la Gomera	952	28.09163	-17.11331	395
+la gong	1	Lijiang	610	26.86879	100.22072	532	Lijiang Shi
+la gorda	1	Bayou Vista	3625	29.68965	-91.27094	367
+la gorg	1	La Gorgue	1016	50.6379	2.71502	373
+la gorgue	0	La Gorgue	1016	50.6379	2.71502	373
+la gotera	0	La Gotera	2283	20.86536	-100.37569	355
+la gouardia	1	Guardia Piemontese	1456	39.46572	15.9997	262
+la gouesniere	0	La Gouesnière	1022	48.60445	-1.89516	307
+la gouletta	1	La Goulette	3431	36.81919	10.30646	466
+la goulette	0	La Goulette	3431	36.81919	10.30646	466
+la gralla	1	La Grulla	3618	26.26951	-98.64725	323
+la grama	0	La Grama	2496	-7.46442	-78.12946	274
+la granada	0	La Granada	964	41.37816	1.71902	320
+la granadella	0	la Granadella	964	41.35	0.66667	290
+la grand	1	La Grande	3665	45.32458	-118.08772	412
+la grand croix	0	La Grand-Croix	1020	45.50383	4.55915	370
+la grand mott	1	La Grande-Motte	1027	43.56076	4.08482	387
+la grande	0	La Grande	3665	45.32458	-118.08772	412
+la grande anse	1	Beauséjour	1113	16.30413	-61.07375	324
+la grande motte	0	La Grande-Motte	1027	43.56076	4.08482	387
+la grande paroisse	0	La Grande-Paroisse	1024	48.38682	2.90157	340
+la grande pointe	1	Cecilia	3625	30.33714	-91.85317	330
+la grandesa	1	La Grandeza	2274	15.51078	-92.22603	302
+la grandeza	0	La Grandeza	2274	15.51078	-92.22603	302
+la grange	0	La Grange	3633	41.80503	-87.86923	420
+	0	La Grange	3624	38.40757	-85.37885	394
+	0	La Grange	3618	29.9055	-96.87665	367
+	0	La Grange	3636	35.30683	-77.78803	345
+	1	LaGrange	3632	33.03929	-85.03133	447
+	1	Lagrange	3622	41.64172	-85.41665	344
+	1	Lagrange	3627	41.23728	-82.11987	332
+	1	Brilliant	3627	40.26479	-80.62619	317
+la grange centre	1	Lagrange	3627	41.23728	-82.11987	332
+la grange park	0	La Grange Park	3633	41.83475	-87.86173	413
+la granja	0	La Granja	2547	10.4082	122.9898	372
+	0	La Granja	128	-31.00865	-64.26789	338
+	1	Allen	2546	12.5006	124.2849	388
+	1	San Ildefonso	959	40.90182	-4.00685	374
+la granja de san ildefonso	1	San Ildefonso	959	40.90182	-4.00685	374
+la granja descarp	0	la Granja d'Escarp	964	41.41667	0.36667	100
+la granja experimental farm	1	La Granja	2547	10.4082	122.9898	372
+la grau du roi	1	Le Grau-du-Roi	1027	43.53881	4.13559	380
+la grave bec du tarn	1	Saint-Nicolas-de-la-Grave	1027	44.06412	1.02252	333
+la grave du bec	1	Saint-Nicolas-de-la-Grave	1027	44.06412	1.02252	333
+la gravette	1	Gravette	3630	36.42202	-94.45355	351
+la grejndzh	1	LaGrange	3632	33.03929	-85.03133	447
+	1	La Grange	3633	41.80503	-87.86923	420
+	1	La Grange	3624	38.40757	-85.37885	394
+	1	La Grange	3618	29.9055	-96.87665	367
+	1	La Grange	3636	35.30683	-77.78803	345
+	1	Lagrange	3622	41.64172	-85.41665	344
+	1	Lagrange	3627	41.23728	-82.11987	332
+la grejndzh park	1	La Grange Park	3633	41.83475	-87.86173	413
+la griega	0	La Griega	2283	20.66632	-100.23999	362
+la griega vieja	1	La Griega	2283	20.66632	-100.23999	362
+la grigonnais	0	La Grigonnais	1021	47.52704	-1.66749	312
+la grita	0	La Grita	3721	8.13316	-71.9839	457
+la grulla	0	La Grulla	3618	26.26951	-98.64725	323
+la guacamaya	0	La Guacamaya	1223	15.25	-87.8	340
+la guadalupana	0	La Guadalupana	2269	19.56105	-99.89521	306
+la guadalupe	0	La Guadalupe	2271	20.69815	-97.63984	310	Castillo de Teayo
+	0	La Guadalupe	2271	20.37271	-96.91877	310	Tecolutla
+	0	La Guadalupe	2270	16.68838	-98.26198	306
+	0	La Guadalupe	2271	18.23097	-96.15853	306	Tres Valles
+	1	El Cocuite	2271	18.71813	-96.08713	323
+la guadeloupe	0	La Guadeloupe	470	45.96108	-70.93975	100
+la guaira	0	La Guaira	3730	10.60156	-66.93293	440
+la guajra	1	La Guaira	3730	10.60156	-66.93293	440
+la guama	0	La Guama	1218	14.88647	-87.93703	310
+la guancha	0	La Guancha	952	28.3732	-16.65158	374
+la guardia	0	La Guardia	3708	10.99742	-64.0181	454
+	0	La Guardia	951	39.78795	-3.47604	337
+	1	La Guardia de Jaén	947	37.74303	-3.69312	361
+	1	A Guarda	962	41.90131	-8.87423	100
+la guardia de jaen	0	La Guardia de Jaén	947	37.74303	-3.69312	361
+la guardija	1	La Guardia	951	39.78795	-3.47604	337
+la guardija de khaen	1	La Guardia de Jaén	947	37.74303	-3.69312	361
+la guasima	0	La Guásima	2295	22.40579	-105.38804	302
+	0	La Guásima	2271	20.54015	-97.25104	301
+la guata	0	La Guata	1219	15.08333	-86.38333	408
+la guayra	1	La Guaira	3730	10.60156	-66.93293	440
+la guerche	1	La Guerche-de-Bretagne	1022	47.94166	-1.2309	366
+la guerche de bretagne	0	La Guerche-de-Bretagne	1022	47.94166	-1.2309	366
+la gueriniere	0	La Guérinière	1021	46.96667	-2.23333	320
+la guinea	0	La Guinea	2488	8.34267	-78.93	197
+la guineueta	0	la Guineueta	964	41.43884	2.16893	388
+la guingueta dix	0	la Guingueta d'Ix	1027	42.43416	1.94391	308
+la gulet	1	La Goulette	3431	36.81919	10.30646	466
+la guyonniere	0	La Guyonnière	1021	46.96476	-1.25059	342
+la gvaira	1	La Guaira	3730	10.60156	-66.93293	440
+la gvardia de khaehn	1	La Guardia de Jaén	947	37.74303	-3.69312	361
+la ha	1	Tư Nghĩa	3763	15.08451	108.826	100
+la haba	0	La Haba	948	38.91929	-5.80034	310
+la habana	1	Havana	684	23.13302	-82.38304	664
+la habana del este	1	Ciudad Camilo Cienfuegos	684	23.16076	-82.32798	495
+la habana vieja	0	La Habana Vieja	684	23.13028	-82.35306	468
+la habra	0	La Habra	3656	33.93196	-117.94617	479
+la habra haits	1	La Habra Heights	3656	33.96085	-117.95062	374
+la habra heights	0	La Habra Heights	3656	33.96085	-117.95062	374
+la hacienda	0	La Hacienda	2550	9.8815	124.3923	357
+	1	Guadalupe	2276	24.89438	-99.47238	314	Linares
+	1	Gargantillo	2288	20.01701	-105.3452	304
+la hacienda de guadalupe	1	Guadalupe	2276	24.89438	-99.47238	314	Linares
+la hacienda de santa rosa	1	Santa Rosa	2288	20.41507	-103.23504	311
+la haciendita de cabanas	1	Hacienda de Cabañas	2270	17.09738	-100.47202	331
+la hai	1	Đồng Xuân	3762	13.37732	109.10807	100
+la haia	1	The Hague	2408	52.07667	4.29861	568
+la haie fouassiere	0	La Haie-Fouassière	1021	47.15546	-1.39927	361
+la harpe	0	La Harpe	3633	40.58337	-90.96931	308
+la haute saint charles	0	La Haute-Saint-Charles	470	46.89028	-71.37222	465
+la hauteur	1	Criquetot-l'Esneval	1023	49.64555	0.26571	336
+la havana	1	Havana	684	23.13302	-82.38304	664
+la havane	1	Havana	684	23.13302	-82.38304	664
+la havro	1	Le Havre	1023	49.49346	0.10785	527
+la haya	1	The Hague	2408	52.07667	4.29861	568
+la haye	1	The Hague	2408	52.07667	4.29861	568
+la haye descartes	1	Descartes	1019	46.96667	0.7	359
+la haye du puits	0	La Haye-du-Puits	1023	49.28973	-1.54324	326
+la haye libre	1	La Haye-Pesnel	1023	48.79561	-1.39655	314
+la haye malherbe	0	La Haye-Malherbe	1023	49.22553	1.06774	318
+la haye pesnel	0	La Haye-Pesnel	1023	48.79561	-1.39655	314
+la hebra heights	1	La Habra Heights	3656	33.96085	-117.95062	374
+la hencha	1	Hencha	3440	35.12226	10.74219	388
+la herradura	0	La Herradura	947	36.73491	-3.7376	363
+	0	La Herradura	2480	8.85182	-79.80612	350
+	0	La Herradura	2268	23.02823	-101.74547	334	Villa de Ramos
+	0	La Herradura	2268	21.4425	-98.94917	310	Xilitla
+	0	La Herradura	2269	19.04	-99.58472	303
+	1	La Erradura	2275	15.83402	-96.33478	304
+la hestre	0	La Hestre	256	50.47556	4.24739	369
+la higuara	1	La Higuera	589	-29.51195	-71.2019	363
+la higuera	0	La Higuera	589	-29.51195	-71.2019	363
+	0	La Higuera	2288	19.42279	-103.40892	310
+	1	Higuera de los Vega	2291	25.655	-107.95778	310
+la higuerilla los lirios	0	La Higuerilla (Los Lirios)	2294	19.9225	-100.27639	305
+la higuerita colonia san rafael	0	La Higuerita (Colonia San Rafael)	2294	19.61861	-102.48444	314
+la homa	0	La Homa	3618	26.25007	-98.36363	408
+la horadada	1	Torre de la Horadada	949	37.8697	-0.7584	343
+la hormiga	0	La Hormiga	657	0.4258	-76.90558	100
+	1	Valle del Guamuez	657	0.4525	-76.91917	400
+la horqueta	1	La Horqueta (Poblado Doce)	2271	17.21012	-94.20249	318
+la horqueta poblado doce	0	La Horqueta (Poblado Doce)	2271	17.21012	-94.20249	318
+la hougue	1	Saint-Vaast-la-Hougue	1023	49.58613	-1.26443	333
+la houssaye	1	La Houssaye-en-Brie	1024	48.75381	2.86552	320
+la houssaye en brie	0	La Houssaye-en-Brie	1024	48.75381	2.86552	320
+la huaca	0	La Huaca	2499	-4.91167	-80.96	393
+la huacana	0	La Huacana	2294	18.96222	-101.80786	397
+la huacas	1	Las Huacas	2479	7.9033	-81.14002	228
+la huangala	1	Huangala	2499	-4.84147	-80.59948	357
+la huangala hacienda	1	Huangala	2499	-4.84147	-80.59948	357
+la huanica	0	La Huánica	2269	19.45728	-99.50312	310
+la huerta	0	La Huerta	2288	19.48438	-104.64237	390
+	0	La Huerta	3657	32.4429	-104.22106	310
+la huesa	1	La Bueso	1218	15.61689	-87.85688	306
+la hulpe	0	La Hulpe	256	50.73091	4.48577	387
+la humedad	0	La Humedad	2275	16.58222	-97.66724	316
+la hure	1	Saint-Symphorien	1015	44.42833	-0.49023	318	Gironde
+la i	1	La Y	2269	19.39806	-99.58972	321
+la iberica la gotera	0	La Ibérica (La Gotera)	2294	19.16472	-101.91611	312
+la iberika la gotera	1	La Ibérica (La Gotera)	2294	19.16472	-101.91611	312
+la iesa	1	La Yesa	949	39.88333	-0.95	241
+la igera	1	La Higuera	2288	19.42279	-103.40892	310
+la igerilja los lirios	1	La Higuerilla (Los Lirios)	2294	19.9225	-100.27639	305
+la igerita kolonija san rafael	1	La Higuerita (Colonia San Rafael)	2294	19.61861	-102.48444	314
+la iglesuela	1	La Iglesuela del Cid	956	40.48312	-0.31938	272
+la iglesuela del cid	0	La Iglesuela del Cid	956	40.48312	-0.31938	272
+la iguala	0	La Iguala	1228	14.61667	-88.46667	443
+la independencia	0	La Independencia	2274	16.25275	-92.02426	348
+la independencia las pilas	0	La Independencia (Las Pilas)	2274	16.6775	-93.24944	307
+la independensija	1	La Independencia	2274	16.25275	-92.02426	348
+la independensija las pilas	1	La Independencia (Las Pilas)	2274	16.6775	-93.24944	307
+la india jicaral	1	El Jicaral	2401	12.72676	-86.38057	316
+la iruela	0	La Iruela	947	37.91986	-2.99659	329
+la isabela	1	Villa Isabela	788	19.81564	-71.06056	359
+la isla	0	La Isla	2271	18.6	-96.15	439
+	0	La Isla	2288	20.4879	-102.34908	303
+	1	Isla de Bejucal	881	-1.6775	-79.64494	100
+la isla de chapachapa	0	La Isla de Chapachapa	2271	20.12186	-96.88208	301
+la isla kilometro 10	0	La Isla (Kilómetro 10)	2271	20.60806	-97.50139	306
+la isla km 10	0	La Isla Km 10	2271	20.60677	-97.4995	355
+la islita	0	La Islita	588	-33.75	-70.86667	384
+la jagua	1	La Jagua de Ibirico	659	9.56228	-73.33405	433
+	1	La Jagua del Pilar	656	10.51023	-73.07176	296
+la jagua de ibirico	0	La Jagua de Ibirico	659	9.56228	-73.33405	433
+la jagua del pilar	0	La Jagua del Pilar	656	10.51023	-73.07176	296
+la jalca	0	La Jalca	2498	-6.48611	-77.81528	100
+la jarne	0	La Jarne	1015	46.12778	-1.07197	335
+la jarrie	0	La Jarrie	1015	46.12888	-1.00955	346
+	1	La Jarne	1015	46.12778	-1.07197	335
+la jeska	1	La Yesca	2295	21.31889	-104.00972	274
+la jicaral	1	El Jicaral	2401	12.72676	-86.38057	316
+la joliette	0	La Joliette	1026	43.30496	5.36608	364
+la jolla	0	La Jolla	3656	32.84727	-117.2742	433
+la jonction	1	Arnaudville	3625	30.3977	-91.93151	303
+la jonquera	0	la Jonquera	964	42.41728	2.87363	100
+la joya	0	La Joya	2293	32.44363	-117.00371	443
+	0	La Joya	2277	18.89054	-99.12493	414	Yautepec
+	0	La Joya	2277	18.66667	-99.46667	412	Coatlán del Río
+	0	La Joya	3618	26.24702	-98.48141	363
+	0	La Joya	2269	19.27639	-99.75889	358	Zinacantepec
+	0	La Joya	2292	23.8375	-103.99861	326
+	0	La Joya	2269	18.9725	-99.65278	315	Villa Guerrero
+	0	La Joya	2271	19.60986	-97.02589	314
+	0	La Joya	2284	19.48028	-90.67333	301
+	0	La Joya	2505	-16.4238	-71.81834	100
+	1	La Jolla	3656	32.84727	-117.2742	433
+	1	San Pedro la Joya	2272	19.06528	-97.83806	324
+	1	Green Valley	3656	34.62165	-118.41397	302	Los Angeles County
+la joya de calvillo	0	La Joya de Calvillo	2286	20.74813	-101.60831	309
+la joya de los sachas	0	La Joya de Los Sachas	885	-0.29394	-76.85573	100
+la jubaudiere	0	La Jubaudière	1021	47.17202	-0.89215	307
+la julia	0	La Julia	790	18.46667	-69.93333	410
+la julp	1	La Hulpe	256	50.73091	4.48577	387
+la jumeliere	1	La Jumellière	1021	47.27976	-0.72952	305
+la jumelliere	0	La Jumellière	1021	47.27976	-0.72952	305
+la junion	1	La Union	3657	31.95066	-106.66166	305
+la junta	0	La Junta	2290	28.47921	-107.32972	395
+	0	La Junta	3659	37.98501	-103.54383	384
+	0	La Junta	2275	18.49107	-96.65592	301
+	0	La Junta	2275	17.82778	-97.74556	301	Heroica Ciudad de Huajuapan de León
+	0	La Junta	597	-43.97434	-72.40554	278
+	1	Gilberto Camacho	2272	20.37365	-97.88546	322
+la jutosa	0	La Jutosa	1218	15.64166	-87.99201	362
+la kabesera	1	La Cabecera	2269	19.35611	-99.74806	382
+la kabesera konsepson	1	La Cabecera Concepción	2269	19.70361	-99.94111	323
+la kakha	1	La Caja	2286	20.71084	-101.4368	319
+la kaldera	1	La Caldera	134	-24.60477	-65.38181	355
+la kale	1	La Calle	2286	20.28577	-101.63684	320
+la kalera	1	La Calera	586	-32.78676	-71.19795	470
+	1	La Calera	2286	20.80119	-101.33232	367	Irapuato
+	1	La Calera	2288	20.45109	-103.25286	336
+	1	La Calera	2286	20.15659	-101.3393	327	Yuriria
+	1	La Calera	2286	20.30176	-100.84567	303	Salvatierra
+la kalera nasimientos	1	La Calera (Nacimientos)	2294	20.27528	-101.57556	312
+la kalڈyra	1	La Caldera	134	-24.60477	-65.38181	355
+la kamelija	1	La Camelia	2271	20.89699	-97.773	334
+la kampanilja	1	La Campanilla	2269	19.50983	-99.9423	326
+la kanada	1	La Cañada	2283	20.60639	-100.33114	402
+	1	La Cañada	2269	19.48639	-99.59889	318
+	1	La Cañada	2273	19.99642	-99.24133	315
+	1	La Cañada	2272	19.49898	-97.734	303
+	1	La Cañada	2275	17.07	-96.77806	302
+	1	La Cañada	130	-27.70951	-63.77255	100
+la kandelarija	1	La Candelaria	2274	16.74289	-92.52156	329
+	1	La Candelaria	2275	17.21833	-95.93306	322
+la kandelarija teotlalpan	1	La Candelaria Teotlalpan	2282	19.33306	-98.22556	320
+la kandelarija tlapala	1	La Candelaria Tlapala	2269	19.2404	-98.84741	374
+la kandelarja	1	La Candelaria	134	-26.12734	-65.05132	100
+la kang gahtawng	1	Lakang	2113	24.66051	97.18923	493
+la kanjada flintridz	1	La Cañada Flintridge	3656	34.19917	-118.18785	431
+la kanjada flintridzh	1	La Cañada Flintridge	3656	34.19917	-118.18785	431
+la kanondzha	1	La Canonja	964	41.1211	1.18065	377
+la kantera	1	La Cantera	2294	19.86411	-102.40832	361
+	1	La Cantera	2295	21.50163	-104.82088	307
+la kapel	1	La Capelle	1016	49.97752	3.91792	333
+la kapel le bulon	1	La Capelle-lès-Boulogne	1016	50.73302	1.70147	320
+la kapilja	1	La Capilla	2289	22.68618	-102.23733	319
+	1	La Capilla	2286	20.55665	-101.30044	319
+	1	La Capilla	2271	18.89418	-96.24186	316
+la karbonera	1	La Carbonera	2283	20.80649	-100.17293	311
+la karidad	1	La Caridad	2269	19.94778	-99.83694	313
+la karlota	1	La Carlota	2547	10.4242	122.9212	483
+	1	La Carlota	947	37.67359	-4.93122	412
+	1	La Carlota	128	-33.42012	-63.2975	406
+la karunja	1	A Coruña	962	43.37135	-8.396	540
+la kavalri	1	La Cavalerie	1027	44.00961	3.1584	302
+la kaልdera	1	La Caldera	134	-24.60477	-65.38181	355
+la ke an bri	1	La Queue-en-Brie	1024	48.7852	2.58112	407
+la ke lez ivelin	1	La Queue-les-Yvelines	1024	48.8	1.76667	329
+la ke lez ivlin	1	La Queue-les-Yvelines	1024	48.8	1.76667	329
+la kemada	1	La Quemada	2290	28.84638	-107.02061	311
+	1	La Quemada	2288	20.97197	-104.04833	310
+la khabra	1	La Habra	3656	33.93196	-117.94617	479
+la khabra khajts	1	La Habra Heights	3656	33.96085	-117.95062	374
+la kharp	1	La Harpe	3633	40.58337	-90.96931	308
+la khoja	1	La Joya	2293	32.44363	-117.00371	443
+	1	La Jolla	3656	32.84727	-117.2742	433
+	1	La Joya	2277	18.89054	-99.12493	414	Yautepec
+	1	La Joya	2277	18.66667	-99.46667	412	Coatlán del Río
+	1	La Joya	3618	26.24702	-98.48141	363
+	1	La Joya	2269	19.27639	-99.75889	358	Zinacantepec
+	1	La Joya	2292	23.8375	-103.99861	326
+	1	La Joya	2269	18.9725	-99.65278	315	Villa Guerrero
+	1	La Joya	2271	19.60986	-97.02589	314
+	1	La Joya	2284	19.48028	-90.67333	301
+la khoja de kalvilo	1	La Joya de Calvillo	2286	20.74813	-101.60831	309
+la khojja	1	La Jolla	3656	32.84727	-117.2742	433
+la kholja	1	La Jolla	3656	32.84727	-117.2742	433
+la khoma	1	La Homa	3618	26.25007	-98.36363	408
+la khuenta	1	La Junta	3659	37.98501	-103.54383	384
+la khuerta	1	La Huerta	3657	32.4429	-104.22106	310
+la khunta	1	La Junta	2290	28.47921	-107.32972	395
+	1	La Junta	3659	37.98501	-103.54383	384
+	1	La Junta	2275	18.49107	-96.65592	301
+	1	La Junta	2275	17.82778	-97.74556	301	Heroica Ciudad de Huajuapan de León
+la kiaka	1	La Quiaca	124	-22.10448	-65.59646	417
+la kinta	1	La Quinta	3656	33.66336	-116.31001	461
+la kiruዝ	1	La Cruz	115	-29.17625	-56.64262	393
+la kjaka	1	La Quiaca	124	-22.10448	-65.59646	417
+la kocha	1	La Cocha	125	-27.76927	-65.58711	385
+la kol sjur lu	1	La Colle-sur-Loup	1026	43.68648	7.10376	384
+la kolonija	1	La Colonia	132	-33.09894	-68.4805	405
+	1	La Colonia	2273	20.05472	-98.77028	348
+	1	La Colonia	2267	22.43825	-98.01711	318
+	1	La Colonia	2269	19.14444	-98.78667	308
+la kolonija guadalupe	1	La Colonia Guadalupe	2271	20.34387	-97.62223	314
+la kolorada	1	La Colorada	2287	28.80371	-110.57956	245
+la kompanija	1	La Compañia	2272	18.9708	-97.7228	340
+	1	La Compañía	2286	20.37498	-101.1573	304
+	1	Cerro Colorado	2269	19.16388	-100.08282	304
+la kompetensija	1	La Competencia	2274	17.23588	-92.75718	306
+la komunidad	1	La Comunidad	2269	20.02111	-99.57611	341
+la koncha	1	La Concha	2285	25.63593	-103.37848	358
+la koncha la konsepson	1	La Concha (La Concepción)	2291	22.5325	-105.4525	315
+la kondamin	1	La Condamine	1905	43.73439	7.42024	379
+la konkepkion	1	La Concepción	3726	10.61919	-71.83814	508
+la konkordija	1	La Concordia	2274	16.11799	-92.69089	388
+	1	La Concordia	2270	16.90583	-98.97583	301
+la konsepson	1	La Concepción	2271	19.60656	-96.90207	357	Jilotepec
+	1	La Concepción	2288	20.35119	-102.33018	323
+	1	La Concepción	2270	16.87796	-99.65184	317
+	1	La Concepción	2271	20.64971	-97.40294	317	Tihuatlán
+	1	La Concepción	2289	22.51578	-102.26493	317
+	1	La Concepción	2298	22.03495	-102.29955	317
+	1	La Concepción	2269	19.69611	-99.30028	317	Tepotzotlán
+	1	La Concepción	2271	20.86337	-97.67933	306	Álamo Temapache
+	1	La Concepción	2291	23.39494	-106.16874	303
+la konsepson de idalgo	1	La Concepción de Hidalgo	2269	19.45036	-99.53017	336
+la konsepson de los banos	1	La Concepción de los Baños	2269	19.68329	-99.86095	386
+la konsepson ehnjekhe	1	La Concepción Enyege	2269	19.56472	-99.84139	334
+la konsepson koatipak la konchita	1	La Concepción Coatipac (La Conchita)	2269	19.18188	-99.56833	334
+la konsepson ksochikuautla	1	La Concepción Xochicuautla	2269	19.38058	-99.44204	335
+la konsepson la koncha	1	La Concepción (La Concha)	2270	18.76778	-99.6925	306
+la konstituson toltepek	1	La Constitución Toltepec	2269	19.34861	-99.54917	381
+la konsulta	1	La Consulta	132	-33.73385	-69.11988	398
+la korrekhidora	1	La Corregidora	2295	21.44417	-104.81222	304
+la koruna	1	A Coruña	962	43.37135	-8.396	540
+la korunja	1	A Coruña	962	43.37135	-8.396	540
+la korunya	1	A Coruña	962	43.37135	-8.396	540
+la kost	1	La Coste	3618	29.31079	-98.81003	305
+la kosta	1	La Cuesta	959	41.0828	-3.96017	370
+la kot sent andre	1	La Côte-Saint-André	1020	45.39447	5.25908	366
+la krehssent	1	La Crescent	3649	43.82802	-91.30403	368
+la kremlen bisetr	1	Le Kremlin-Bicêtre	1024	48.81471	2.36073	445
+la kresent	1	La Crescent	3649	43.82802	-91.30403	368
+la kresenta montrouz	1	La Crescenta-Montrose	3656	34.23216	-118.23529	429
+la kresh	1	La Crèche	1015	46.36667	-0.3	369
+la kressent	1	La Crescent	3649	43.82802	-91.30403	368
+la kressenta montros	1	La Crescenta-Montrose	3656	34.23216	-118.23529	429
+la kro	1	La Crau	1026	43.14962	6.07399	425
+la kroft	1	La Croft	3627	40.6459	-80.59785	306
+la kros	1	La Crosse	3647	43.80136	-91.23958	472
+	1	La Crosse	3623	38.5314	-99.30872	310
+la kross	1	La Crosse	3647	43.80136	-91.23958	472
+	1	La Crosse	3623	38.5314	-99.30872	310
+la krus	1	La Cruz	2286	20.45694	-100.79583	325
+	1	La Cruz	2273	20.17573	-99.24171	324
+	1	La Cruz	2290	27.8634	-105.1971	323
+	1	La Cruz	2285	26.99286	-101.49699	323
+la krus de ehlota	1	La Cruz	2291	23.92126	-106.8925	419
+la krus de loreto	1	La Cruz de Loreto	2288	20.0075	-105.45524	328
+la krus del palmar	1	La Cruz del Palmar	2286	20.96836	-100.84424	301
+la krus i karrisal	1	La Cruz y Carrizal	2269	19.82745	-99.41797	301
+la kruz	1	La Cruz	2291	23.92126	-106.8925	419
+	1	La Cruz	115	-29.17625	-56.64262	393
+la kuchilja ehkstramuros de tesistan	1	La Cuchilla (Extramuros de Tesistán)	2288	20.78	-103.46222	324
+la kuesta	1	La Cuesta	2271	18.79028	-97.16806	332
+la kuesta de penones	1	La Cuesta de Peñones	2286	21.08291	-100.23487	309
+la kueva	1	La Cueva	2283	20.48387	-100.43884	327
+la kuevita	1	La Cuevita	2286	20.33869	-100.58056	329
+la kuinta	1	La Quinta	3656	33.66336	-116.31001	461
+la kurnev	1	La Courneuve	1024	48.92805	2.39627	457
+la kurnjov	1	La Courneuve	1024	48.92805	2.39627	457
+la kurva	1	La Curva	2281	17.86819	-92.48835	375
+la kvinta	1	La Quinta	3656	33.66336	-116.31001	461
+la kwenisuልta	1	La Consulta	132	-33.73385	-69.11988	398
+la kynyڈa	1	La Cañada	130	-27.70951	-63.77255	100
+la kynڈylarya	1	La Candelaria	134	-26.12734	-65.05132	100
+la labor	0	La Labor	1225	14.48625	-89.00272	399
+	0	La Labor	2295	21.37183	-104.71935	344
+	0	La Labor	2298	21.96428	-102.69616	330
+	0	La Labor	2286	20.53349	-100.70187	320
+	1	Labor de Peralta	2286	20.40869	-101.40918	315
+	1	Higinio Olivo	2268	21.98012	-99.57935	308
+la laborcita	0	La Laborcita	2286	21.10688	-101.55199	320
+la laborsita	1	La Laborcita	2286	21.10688	-101.55199	320
+la laguna	0	La Laguna	952	28.4853	-16.32014	518
+	0	La Laguna	2273	19.73372	-98.49995	325
+	0	La Laguna	2272	18.79944	-97.73667	316
+	0	La Laguna	2274	16.69357	-91.94929	309
+	0	La Laguna	2271	19.48198	-96.93313	305
+	0	La Laguna	2289	24.21401	-103.18335	303
+	0	La Laguna	2480	9.04426	-79.83907	251	Distrito de La Chorrera
+	0	La Laguna	2480	8.60598	-80.04721	242	Distrito de San Carlos
+	0	La Laguna	2479	8.34088	-80.72931	179
+	1	Lagunas	2493	-5.22694	-75.67528	396
+	1	Guadalupe	2480	8.86064	-79.81184	382
+	1	La Laguna y Monte del Castillo	2271	18.98334	-96.07806	329
+la laguna de la concepcion	1	Santa Barbara	3656	34.42083	-119.69819	496
+la laguna del marquesado	1	Laguna del Marquesado	951	40.17749	-1.67167	192
+la laguna i monte del kastilo	1	La Laguna y Monte del Castillo	2271	18.98334	-96.07806	329
+la laguna y monte del castillo	0	La Laguna y Monte del Castillo	2271	18.98334	-96.07806	329
+la laguneta	1	Laguneta	2271	18.34148	-95.15294	306
+la lagunilja	1	La Lagunilla	2273	20.06743	-98.47853	319
+la lagunilla	0	La Lagunilla	2273	20.06743	-98.47853	319
+la laja	0	La Laja	2288	20.58023	-103.12157	349
+	0	La Laja	2286	20.5294	-100.76233	332
+	0	La Laja	2283	20.57399	-99.97921	306
+	0	La Laja	2486	7.73378	-80.25069	259
+	1	Laja	584	-37.28415	-72.71105	405
+la lakha	1	La Laja	2288	20.58023	-103.12157	349
+	1	La Laja	2286	20.5294	-100.76233	332
+	1	La Laja	2283	20.57399	-99.97921	306
+la land patri	1	La Lande-Patry	1023	48.76202	-0.59876	326
+la lande	1	La Lande-de-Fronsac	1015	44.97972	-0.38149	331
+	1	La Lande-Patry	1023	48.76202	-0.59876	326
+la lande de fronsac	0	La Lande-de-Fronsac	1015	44.97972	-0.38149	331
+la lande patry	0	La Lande-Patry	1023	48.76202	-0.59876	326
+la lang	1	Sơn Hà	3763	15.04193	108.46973	100
+la lantejuela	0	La Lantejuela	947	37.3535	-5.22477	358
+la lastrilla	0	La Lastrilla	959	40.96817	-4.10468	337
+la latina	0	La Latina	963	40.41316	-3.70927	373
+la lecheria	1	Lecherías	3711	10.19167	-64.69207	468
+la legua	1	La Legua - San Jacinto	2499	-5.23584	-80.65928	388
+la legua hacienda	1	La Legua - San Jacinto	2499	-5.23584	-80.65928	388
+la legua san jacinto	0	La Legua - San Jacinto	2499	-5.23584	-80.65928	388
+la lentejuela	1	La Lantejuela	947	37.3535	-5.22477	358
+la leonesa	0	La Leonesa	121	-27.03751	-58.70498	400
+la liberdad	1	La Libertad	1228	14.81132	-88.58715	316
+la liberlao	1	La Libertad	2550	10.0266	123.2335	375
+la libertad	0	La Libertad	880	-2.233	-80.91039	488
+	0	La Libertad	3249	13.48833	-89.32222	423
+	0	La Libertad	1152	16.7885	-90.11698	394
+	0	La Libertad	1144	15.51421	-91.86944	381
+	0	La Libertad	2550	10.0266	123.2335	375
+	0	La Libertad	2556	7.48028	125.64722	373
+	0	La Libertad	1229	14.75792	-87.60759	367
+	0	La Libertad	2274	14.59229	-92.19276	365	Suchiate
+	0	La Libertad	2393	12.21635	-85.16595	350
+	0	La Libertad	2272	19.75583	-97.60722	347
+	0	La Libertad	2287	29.91313	-112.69179	345
+	0	La Libertad	2274	17.68697	-91.72061	331
+	0	La Libertad	2295	21.59212	-105.17419	320
+	0	La Libertad	2284	18.56952	-90.51344	317
+	0	La Libertad	1228	14.81132	-88.58715	316
+	0	La Libertad	2267	23.79097	-99.19073	314
+	0	La Libertad	2271	20.05303	-96.97191	312
+	0	La Libertad	883	0.65325	-77.94381	100
+	0	La Libertad	2505	-16.37967	-71.5691	100
+	1	Colonia Libertad	2271	19.67748	-97.21312	352
+	1	Changaimina	876	-4.22216	-79.52404	100
+la libertad de pallan	0	La Libertad de Pallán	2496	-6.72353	-78.28233	100
+la liberte	1	Graçay	1019	47.14371	1.84733	319
+la ligua	0	La Ligua	586	-32.45242	-71.23106	451
+la ligva	1	La Ligua	586	-32.45242	-71.23106	451
+la lima	0	La Lima	1218	15.43333	-87.91667	466
+	0	La Lima	2281	17.91056	-92.93389	375
+	0	La Lima	2268	21.92722	-99.10278	320
+la limouziniere	0	La Limouzinière	1021	46.99346	-1.59726	318
+la limuziner	1	La Limouzinière	1021	46.99346	-1.59726	318
+la linda	1	Lalinde	1015	44.8368	0.73777	350
+la linea	0	La Línea	2274	16.13078	-94.03563	316
+	1	La Línea de la Concepción	947	36.16809	-5.34777	481
+la linea de la concepcion	0	La Línea de la Concepción	947	36.16809	-5.34777	481
+la linea de la konsepsjon	1	La Línea de la Concepción	947	36.16809	-5.34777	481
+la linea de la konsepson	1	La Línea de la Concepción	947	36.16809	-5.34777	481
+la linea deh la kansepsjon	1	La Línea de la Concepción	947	36.16809	-5.34777	481
+la lingurari	1	Mironeasa	2739	46.96667	27.41667	364
+la lira	0	La Lira	2283	20.47619	-100.16282	381
+la lisa	1	Balcón de la Lisa	684	23.05346	-82.4476	487
+la ljave	1	La Llave	2283	20.46628	-99.99373	374
+la llagosta	0	La Llagosta	964	41.51435	2.19297	414
+la llanada	0	La Llanada	650	1.4731	-77.58024	344
+la llave	0	La Llave	2283	20.46628	-99.99373	374
+la lobera	0	La Lobera	2286	20.35895	-101.54058	322
+la loggia	0	La Loggia	1467	44.95495	7.66864	393
+la logia	1	La Loggia	1467	44.95495	7.66864	393
+la loma	0	La Loma	2292	25.46406	-103.67331	361
+	0	La Loma	2484	8.1664	-80.63617	319
+	0	La Loma	2269	20.02017	-100.01169	311
+	0	La Loma	2283	20.6	-100.23889	311
+	0	La Loma	2273	20.1692	-99.37613	305
+	1	Coahuayana de Hidalgo	2294	18.70358	-103.66271	386
+	1	Lomas de San Sebastián	2269	19.37913	-98.92526	379
+	1	Juan Gil Preciado	2288	20.37268	-103.72764	336
+	1	Bellavista	647	6.55645	-76.88389	315
+	1	La Loma (La Loma de Quila)	2291	24.38061	-107.22649	314
+	1	Quebro	2479	7.43867	-80.88592	208
+la loma cuexcontitlan	0	La Loma Cuexcontitlán	2269	19.38	-99.64889	304
+la loma de guamuchil	1	Loma de Guamúchil	2287	27.61063	-109.98763	306
+la loma de los negritos	0	La Loma de los Negritos	2298	21.87056	-102.35	318
+la loma kuekskontitlan	1	La Loma Cuexcontitlán	2269	19.38	-99.64889	304
+la loma la loma de kila	1	La Loma (La Loma de Quila)	2291	24.38061	-107.22649	314
+la loma la loma de quila	0	La Loma (La Loma de Quila)	2291	24.38061	-107.22649	314
+la lond le mor	1	La Londe-les-Maures	1026	43.13839	6.23362	398
+la londa	1	La Londe-les-Maures	1026	43.13839	6.23362	398
+la londa dei mauras	1	La Londe-les-Maures	1026	43.13839	6.23362	398
+la londe	1	La Londe-les-Maures	1026	43.13839	6.23362	398
+la londe les maures	0	La Londe-les-Maures	1026	43.13839	6.23362	398
+la longueville	0	La Longueville	1016	50.28939	3.85672	336
+la longvil	1	La Longueville	1016	50.28939	3.85672	336
+la loubiere	0	La Loubière	1027	44.37118	2.66739	310
+la loupe	0	La Loupe	1019	48.4732	1.01585	359
+la louviere	0	La Louvière	256	50.48657	4.18785	488
+la lucha	0	La Lucha	2281	18.18139	-93.32265	330
+la luisa	0	La Luisa	2650	18.44884	-66.50989	346
+la luisana	1	La Luisiana	947	37.52602	-5.24883	365
+la luisiana	0	La Luisiana	947	37.52602	-5.24883	365
+la lup	1	La Loupe	1019	48.4732	1.01585	359
+la lus	1	La Luz	2294	20.15236	-102.48475	352
+	1	La Luz	2275	16.11471	-97.59521	339
+	1	La Luz	2285	25.72594	-103.24413	339
+	1	La Luz	2286	20.55393	-101.18062	337	Salamanca
+	1	La Luz	3657	32.97787	-105.94193	323
+	1	La Luz	2283	20.86804	-100.43873	322
+	1	La Luz	2286	20.28682	-100.91592	313	Salvatierra
+	1	La Luz	2292	25.63472	-103.61076	311
+	1	La Luz	2289	22.88	-102.31028	310
+la lus de khuares	1	La Luz de Juárez	2270	17.535	-98.34833	310
+la luver	1	La Louvière	256	50.48657	4.18785	488
+la luvjer	1	La Louvière	256	50.48657	4.18785	488
+la luvjeras	1	La Louvière	256	50.48657	4.18785	488
+la luz	0	La Luz	2294	20.15236	-102.48475	352
+	0	La Luz	2275	16.11471	-97.59521	339
+	0	La Luz	2285	25.72594	-103.24413	339
+	0	La Luz	2286	20.55393	-101.18062	337	Salamanca
+	0	La Luz	3657	32.97787	-105.94193	323
+	0	La Luz	2283	20.86804	-100.43873	322
+	0	La Luz	2286	20.28682	-100.91592	313	Salvatierra
+	0	La Luz	2292	25.63472	-103.61076	311
+	0	La Luz	2289	22.88	-102.31028	310
+	0	La Luz	3712	8.39419	-69.82358	100
+	1	Mineral de la Luz	2286	21.06414	-101.33793	302
+la luz de juarez	0	La Luz de Juárez	2270	17.535	-98.34833	310
+la ma ku lieh miao	1	Uliastai	636	45.55	116.83333	100
+la ma ku lien miao	1	Uliastai	636	45.55	116.83333	100
+la ma ku lun miao	1	Uliastai	636	45.55	116.83333	100
+la macana	1	la Massana	6	42.54499	1.51483	386
+la macarena	0	La Macarena	652	2.18266	-73.7871	354
+la machine	0	La Machine	1025	46.89226	3.46426	356
+la maddalena	0	La Maddalena	1457	41.21424	9.40833	401	Gallura Nord-Est Sardegna
+	0	La Maddalena	1457	39.14429	9.01223	390	Provincia di Cagliari
+la madeleine	0	La Madeleine	1016	50.64603	3.07585	437
+	0	La Madeleine	1026	43.71298	7.2241	380
+	1	La Madeleine-de-Nonancourt	1023	48.77298	1.20253	307
+la madeleine de nonancourt	0	La Madeleine-de-Nonancourt	1023	48.77298	1.20253	307
+la madeleine de nonencourt	1	La Madeleine-de-Nonancourt	1023	48.77298	1.20253	307
+la madeleine les lille	1	La Madeleine	1016	50.64603	3.07585	437
+la magdalena	0	La Magdalena	2269	19.94834	-100.00062	365
+	0	La Magdalena	2272	20.25698	-98.27534	320
+	1	La Magdalena Tetela Morelos	2272	19.04922	-97.94131	381
+	1	Magdalena	890	-1.66364	-79.06802	100
+la magdalena atlicpac	0	La Magdalena Atlicpac	2269	19.37025	-98.95508	412
+la magdalena atlipac	1	La Magdalena Atlicpac	2269	19.37025	-98.95508	412
+la magdalena chichicaspa	1	Magdalena Chichicaspa	2269	19.41694	-99.32542	409
+la magdalena de araceo	1	Magdalena de Araceo	2286	20.30969	-101.18086	326
+la magdalena de los rejes la magdalena	1	La Magdalena de los Reyes (La Magdalena)	2269	19.18972	-99.41	316
+la magdalena de los reyes la magdalena	0	La Magdalena de los Reyes (La Magdalena)	2269	19.18972	-99.41	316
+la magdalena jankuitlalpan	1	La Magdalena Yancuitlalpan	2272	18.91083	-98.58944	335
+la magdalena la palma	1	La Magdalena	2269	19.94834	-100.00062	365
+la magdalena tenekspan	1	La Magdalena Tenexpan	2269	19.46333	-99.58861	311
+la magdalena tenexpan	0	La Magdalena Tenexpan	2269	19.46333	-99.58861	311
+la magdalena tetela morelos	0	La Magdalena Tetela Morelos	2272	19.04922	-97.94131	381
+la magdalena tlaltelulco	0	La Magdalena Tlaltelulco	2282	19.28287	-98.19609	423
+la magdalena tlaltelulko	1	La Magdalena Tlaltelulco	2282	19.28287	-98.19609	423
+la magdalena yancuitlalpan	0	La Magdalena Yancuitlalpan	2272	18.91083	-98.58944	335
+la magdalena yancuitlapan	1	La Magdalena Yancuitlalpan	2272	18.91083	-98.58944	335
+la magdeleine	0	La Magdeleine	1474	45.80996	7.61871	200
+la mailleraye	1	La Mailleraye-sur-Seine	1023	49.48308	0.7703	328
+la mailleraye sur seine	0	La Mailleraye-sur-Seine	1023	49.48308	0.7703	328
+la maison blanche	1	Dar el Beïda	817	36.71333	3.2125	457
+la malbaie	0	La Malbaie	470	47.654	-70.15268	395
+la malbe	1	La Malbaie	470	47.654	-70.15268	395
+la mambrol sjur longne	1	La Membrolle-sur-Longuenée	1021	47.5606	-0.67337	319
+la mana	0	La Maná	872	-0.94096	-79.22655	422
+la manga	1	La Manga del Mar Menor	950	37.64129	-0.71651	400
+la manga 2da seccion el jobal	0	La Manga 2da. Sección (El Jobal)	2281	18.01917	-92.86944	311
+la manga 2da sekson ehl khobal	1	La Manga 2da. Sección (El Jobal)	2281	18.01917	-92.86944	311
+la manga del mar menor	0	La Manga del Mar Menor	950	37.64129	-0.71651	400
+la manouba	1	Manouba	3429	36.81006	10.09557	451
+la manoumpa	1	Manouba	3429	36.81006	10.09557	451
+la mansanilja	1	La Manzanilla	2288	19.28127	-104.78773	312
+la mansanilja de la pas	1	La Manzanilla de la Paz	2288	20.00538	-103.15427	341
+la manzanila	1	La Manzanilla	2288	19.28127	-104.78773	312
+la manzanilla	0	La Manzanilla	2288	19.28127	-104.78773	312
+la manzanilla de la paz	0	La Manzanilla de la Paz	2288	20.00538	-103.15427	341
+la maquina	0	La Máquina	693	20.19141	-74.22702	100
+	0	La Máquina	1137	14.30189	-91.56703	100
+la mare	0	La Mare	2732	-20.8978	55.53264	334
+la mare usine	1	La Mare	2732	-20.8978	55.53264	334
+la margarita	1	Las Margaritas	2488	9.19181	-79.08672	362
+la marina de port	0	la Marina de Port	964	41.36	2.13986	418
+la marina del prat vermell	0	la Marina del Prat Vermell	964	41.33937	2.14262	276
+la mariscala	1	Mariscala	3681	-34.04085	-54.77732	321
+la mark	1	La Marque	3618	29.36857	-94.97131	420
+la markve	1	La Marque	3618	29.36857	-94.97131	420
+la marque	0	La Marque	3618	29.36857	-94.97131	420
+la marsa	0	La Marsa	3431	36.87818	10.32466	497
+la martella	0	La Martella	1459	40.66251	16.53551	328
+la maruja	0	La Maruja	127	-35.67383	-64.94017	315
+la masica	0	La Masica	1232	15.61667	-87.11667	361
+la massana	0	la Massana	6	42.54499	1.51483	386
+la massimina casal lumbroso	0	La Massimina-Casal Lumbroso	1469	41.87332	12.35694	405
+la mastra	1	Lamastre	1020	44.98672	4.57975	343
+la mata	1	Las Matas	963	40.55779	-3.89173	415
+la mata de santa cruz	1	Las Matas de Santa Cruz	784	19.67119	-71.50471	401
+la matansa de asentekho	1	La Matanza de Acentejo	952	28.45242	-16.4472	389
+la matanza	0	La Matanza	2499	-5.21334	-80.09149	377
+la matanza de acentejo	0	La Matanza de Acentejo	952	28.45242	-16.4472	389
+la maternitat i sant ramon	0	la Maternitat i Sant Ramon	964	41.38125	2.11744	408
+la meauffe	0	La Meauffe	1023	49.17643	-1.11119	303
+la meaugon	0	La Méaugon	1022	48.49827	-2.84151	307
+la meca	1	Makkah	2871	21.42664	39.82563	620
+la mecca	1	Makkah	2871	21.42664	39.82563	620
+la mecque	1	Makkah	2871	21.42664	39.82563	620
+la meignanne	0	La Meignanne	1021	47.517	-0.66861	333
+la meilleraie	1	La Meilleraie-Tillay	1021	46.74108	-0.84603	321
+la meilleraie tillay	0	La Meilleraie-Tillay	1021	46.74108	-0.84603	321
+la meilleraye	1	La Meilleraye-de-Bretagne	1021	47.55965	-1.40187	305
+la meilleraye de bretagne	0	La Meilleraye-de-Bretagne	1021	47.55965	-1.40187	305
+la mejeanne	1	Saint-Arnoult-en-Yvelines	1024	48.57111	1.9395	376
+la membrolle	1	La Membrolle-sur-Choisille	1019	47.43719	0.63163	349
+	1	La Membrolle-sur-Longuenée	1021	47.5606	-0.67337	319
+la membrolle sur choisille	0	La Membrolle-sur-Choisille	1019	47.43719	0.63163	349
+la membrolle sur longuenee	0	La Membrolle-sur-Longuenée	1021	47.5606	-0.67337	319
+la mendieta	0	La Mendieta	124	-24.31391	-64.96651	358
+la menitre	0	La Ménitré	1021	47.40254	-0.26857	331
+la menjann	1	La Meignanne	1021	47.517	-0.66861	333
+la meogon	1	La Méaugon	1022	48.49827	-2.84151	307
+la merced	0	La Merced	134	-24.96688	-65.48909	403	Departamento de Cerrillos
+	0	La Merced	666	5.40194	-75.88472	359
+	0	La Merced	134	-22.23396	-62.68018	339
+	0	La Merced	137	-28.15441	-65.65944	332
+	0	La Merced	2513	-12.78824	-74.359	282
+	0	La Merced	2494	-9.7354	-77.61653	250
+	0	La Merced	878	-0.29286	-78.39977	100
+	0	La Merced	2508	-11.06146	-75.33505	100
+	0	La Merced	651	5.39915	-75.5472	100
+la merced de buenos aires	0	La Merced de Buenos Aires	882	0.61765	-78.3175	100
+la merced del encon	1	La Merced	134	-24.96688	-65.48909	403	Departamento de Cerrillos
+la merced del potrero	1	Merced del Potrero	2275	16.04679	-96.07048	334
+la mercy	0	La Mercy	3847	-29.63918	31.13106	349
+la mersed	1	La Merced	137	-28.15441	-65.65944	332
+la mesa	0	La Mesa	3656	32.76783	-117.02308	478
+	0	La Mesa	641	5.26667	-73.91667	443
+	0	La Mesa	2287	31.15972	-110.97444	348
+	0	La Mesa	2479	8.14947	-81.18427	332
+	0	La Mesa	2269	19.58877	-100.17634	323
+	0	La Mesa	2488	9.17573	-79.27235	316
+	0	La Mesa	2491	9.49587	-82.67534	310
+	0	La Mesa	2486	7.66161	-80.61902	260
+	1	Las Mesas	2270	17.00755	-99.45736	343
+la mesa de chosto	0	La Mesa de Chosto	2269	19.8525	-99.89028	334
+la mesa de los conejos	0	La Mesa de los Conejos	2268	22.10316	-101.05309	303
+la mesa de los konekhos	1	La Mesa de los Conejos	2268	22.10316	-101.05309	303
+la mesa heights	1	La Mesa	3656	32.76783	-117.02308	478
+la mesa la mesa de cedano	0	La Mesa (La Mesa de Cedano)	2294	19.44861	-100.32722	311
+la mesa la mesa de sedano	1	La Mesa (La Mesa de Cedano)	2294	19.44861	-100.32722	311
+la mesa springs	1	La Mesa	3656	32.76783	-117.02308	478
+la mesilja	1	La Mesilla	2273	20.48641	-99.67548	320
+la mesilla	0	La Mesilla	3657	35.94836	-106.07058	325
+	0	La Mesilla	2273	20.48641	-99.67548	320
+	1	Mesilla	3657	32.27009	-106.80084	328
+la meskiana	1	Meskiana	851	35.63058	7.66606	448
+la meskitera	1	La Mezquitera	2288	20.55833	-103.1125	303
+la methouia	1	Métouia	3419	33.95918	9.99619	432
+la mezer	1	La Mézière	1022	48.21834	-1.7546	358
+la meziere	0	La Mézière	1022	48.21834	-1.7546	358
+la mezquitera	0	La Mezquitera	2288	20.55833	-103.1125	303
+la miel	0	La Miel	2486	7.56022	-80.32736	205
+la milesse	0	La Milesse	1021	48.06473	0.1357	338
+la millere	0	La Millère	1026	43.28128	5.49804	314
+la milliere	1	La Millère	1026	43.28128	5.49804	314
+la mina	0	La Mina	1223	15.31667	-87.83333	343
+	0	La Mina	2275	17.98689	-96.09978	317
+la minerve	0	La Minerve	470	46.25009	-74.93257	309
+la mintsita pedra dura	1	La Mintzita (Piedra Dura)	2294	19.65194	-101.2775	302
+la mintzita piedra dura	0	La Mintzita (Piedra Dura)	2294	19.65194	-101.2775	302
+la mira	0	La Mira	2294	18.03658	-102.32586	413
+la mirada	0	La Mirada	3656	33.91724	-118.01201	469
+la misere	1	Grand'Anse	2891	-4.66667	55.46667	362
+la mision	0	La Misión	2267	23.80318	-99.17108	301
+	0	La Misión	2273	21.09922	-99.12287	271
+	1	San Francisco de Laishi	120	-26.24399	-58.62962	364
+la mision san francisco de laishi	1	San Francisco de Laishi	120	-26.24399	-58.62962	364
+la mission	1	Fonds Verrettes	1261	18.39566	-71.85634	345
+la mitra	0	La Mitra	2480	8.84261	-79.78445	376
+la mjulater	1	La Mulatière	1020	45.72818	4.81213	386
+la mjur	1	La Mure	1020	44.90145	5.78874	372
+la mobila	1	Mobile	3617	30.69436	-88.04305	526
+la mobile	1	Mobile	3617	30.69436	-88.04305	526
+la moff	1	La Meauffe	1023	49.17643	-1.11119	303
+la mohammedia	0	La Mohammedia	3431	36.67446	10.15633	482
+la mohonera	0	La Mohonera	2270	17.63839	-99.20222	326
+la mojonera	0	La Mojonera	947	37.29233	-2.4373	389
+	0	La Mojonera	2294	19.70297	-101.83403	315
+la mokhonera	1	La Mojonera	2294	19.70297	-101.83403	315
+la molay	1	Le Molay-Littry	1023	49.24265	-0.87238	345
+la molina	0	La Molina	2507	-12.08333	-76.95	100
+la moncada	0	La Moncada	2286	20.28323	-100.8055	364
+la mongia e sent martin	1	Lamonzie	1015	44.84723	0.39103	334
+la monja	0	La Monja	2283	20.84102	-100.49758	307
+la monkada	1	La Moncada	2286	20.28323	-100.8055	364
+la monkha	1	La Monja	2283	20.84102	-100.49758	307
+la monnerie le montel	0	La Monnerie-le-Montel	1020	45.87106	3.6011	333
+la mont	1	La Monte	3634	38.77418	-93.42521	306
+la montagne	0	La Montagne	2732	-20.88877	55.42267	408
+	0	La Montagne	1021	47.18987	-1.68395	378
+	1	Chalon-sur-Saône	1025	46.78112	4.85372	467
+	1	Lourdes	1027	43.09461	-0.04611	420
+	1	Saint-Martin-Boulogne	1016	50.72691	1.61864	409
+	1	Cambo-les-Bains	1015	43.35798	-1.40174	368
+	1	Saint-Georges-lès-Baillargeaux	1015	46.67095	0.39842	353
+	1	Saint-Benoît-de-Carmaux	1027	44.05203	2.12911	338
+	1	Saint-Aubin-sur-Gaillon	1023	49.14701	1.32914	318
+	1	Saint-Trojan-les-Bains	1015	45.8415	-1.20813	317
+la montagne cherie	1	Saint-Cloud	1024	48.84598	2.20289	446
+la montagne de conches	1	Conches-en-Ouche	1023	48.95768	0.94052	365
+la montagne du puy	1	Saint-Germain-du-Puy	1019	47.1	2.48333	370
+la montagne sur somme	1	Saint-Valery-sur-Somme	1016	50.18333	1.63333	344
+la montagne sur sorgue	1	Saint-Affrique	1027	43.95575	2.88915	393
+la montana	1	The Mountain	668	13.37432	-81.36144	338
+la montanita	0	La Montañita	658	1.48016	-75.43664	352

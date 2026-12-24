@@ -1,0 +1,1337 @@
+#9b12d0181f73
+dover	0	Dover	3621	27.99419	-82.21953	357
+	0	Dover	3642	42.24593	-71.28283	336
+	0	Dover	3639	40.00176	-76.85025	330
+	0	Dover	3629	36.48783	-87.83836	317
+	0	Dover	3654	42.94369	-72.80399	316
+	0	Dover	3630	35.40147	-93.11434	315
+	1	Westlake	3627	41.45532	-81.91792	451
+	1	Camden	3627	39.62894	-84.64856	330	Preble County
+	1	Dalton	3627	40.79894	-81.69541	327
+dover base housing	0	Dover Base Housing	3620	39.11763	-75.48393	354
+dover base housing cdp	1	Dover Base Housing	3620	39.11763	-75.48393	354
+dover bay	1	Bay Village	3627	41.48477	-81.92208	419
+dover bay park station	1	Bay Village	3627	41.48477	-81.92208	419
+dover beaches north	0	Dover Beaches North	3637	39.99123	-74.06375	310
+dover beaches south	0	Dover Beaches South	3637	39.95567	-74.0743	309
+dover bejs khausing	1	Dover Base Housing	3620	39.11763	-75.48393	354
+dover biches nord	1	Dover Beaches North	3637	39.99123	-74.06375	310
+dover biches nort	1	Dover Beaches North	3637	39.99123	-74.06375	310
+dover biches saus	1	Dover Beaches South	3637	39.95567	-74.0743	309
+dover biches saut	1	Dover Beaches South	3637	39.95567	-74.0743	309
+dover center	1	Westlake	3627	41.45532	-81.91792	451
+	1	Dover	3654	42.94369	-72.80399	316
+dover centre	1	Westlake	3627	41.45532	-81.91792	451
+	1	Dover	3642	42.24593	-71.28283	336
+dover chapel	1	Bayville	3637	39.90929	-74.15486	431
+dover common	1	Dover	3654	42.94369	-72.80399	316
+dover fokskroft	1	Dover-Foxcroft	3643	45.18339	-69.22699	340
+dover foxcroft	0	Dover-Foxcroft	3643	45.18339	-69.22699	340
+dover gardens	0	Dover Gardens	152	-35.024	138.53695	315
+dover heights	0	Dover Heights	155	-33.87083	151.27917	328
+dover i delaware	1	Dover	3620	39.15817	-75.52437	460
+dover i new hampshire	1	Dover	3652	43.19786	-70.87367	449
+dover plains	0	Dover Plains	3645	41.74121	-73.57652	312
+dover plejns	1	Dover Plains	3645	41.74121	-73.57652	312
+dover station	1	Bay Village	3627	41.48477	-81.92208	419
+dover village	1	Bay Village	3627	41.48477	-81.92208	419
+dovera	0	Dovera	1466	45.36428	9.54445	356
+	1	Dover	3620	39.15817	-75.52437	460
+dovercourt	0	Dovercourt	468	53.57409	-113.55885	301
+	0	Dovercourt	1038	51.93649	1.27831	300
+dovercourt wallace emerson junction	0	Dovercourt-Wallace Emerson-Junction	469	43.66568	-79.43854	426
+doveres	1	Dover	3620	39.15817	-75.52437	460
+doveridge	0	Doveridge	1038	52.90526	-1.8248	321
+doveris	1	Dover	3620	39.15817	-75.52437	460
+doverlandia	0	Doverlândia	381	-16.72028	-52.31944	384
+dovero	1	Dover	1038	51.12598	1.31257	462
+	1	Dover	3627	40.52062	-81.47401	411
+	1	Dover	3630	35.40147	-93.11434	315
+doveton	0	Doveton	156	-37.99346	145.23891	368
+doveyreh	0	Doveyreh	1440	29.07284	51.0696	361
+dovge	1	Dovhe	3599	48.36651	23.28107	382
+dovgopillja	1	Dovhopillya	3609	48.07154	24.98021	309
+dovhe	0	Dovhe	3599	48.36651	23.28107	382
+dovhopillia	1	Dovhopillya	3609	48.07154	24.98021	309
+dovhopillya	0	Dovhopillya	3609	48.07154	24.98021	309
+dovil	1	Deauville	1023	49.357	0.06995	367
+dovio	2	El Dovio	643	4.50799	-76.23644	390
+dovlen	1	Devin	272	41.74327	24.40003	387
+dovletabad	1	Dowlatābād	1420	38.4544	45.8277	359
+dovletli	1	Döwletli	3418	38.01102	65.56839	369
+dovnievill	1	Downieville	3656	39.55934	-120.82689	247
+dovntaun	1	Downtown	3667	21.30249	-157.85837	379
+	1	Downtown	3626	39.29107	-76.61518	356
+dovntaun bruklin	1	Downtown Brooklyn	3645	40.69371	-73.98596	355
+dovntaun dc	1	Downtown DC	3631	38.8935	-77.01991	472
+dovolenskoye	1	Dovol’noye	2842	54.49457	79.66766	383
+dovolnoe	1	Dovol’noye	2842	54.49457	79.66766	383
+dovolnoje	1	Dovol’noye	2842	54.49457	79.66766	383
+dovolnoye	0	Dovol’noye	2842	54.49457	79.66766	383
+dovom shahr	1	Dom Shahr	1443	27.2704	57.0128	326
+dovr foxcroft	1	Dover-Foxcroft	3643	45.18339	-69.22699	340
+dovra	1	Asprángeloi	1131	39.82328	20.72862	224
+dovrados	1	Dourados	375	-22.22111	-54.80556	542
+dovre	0	Dovre	2424	61.9875	9.25556	265
+dovsett khajlands	1	Dowsett Highlands	3667	21.33735	-157.83382	373
+dovsk	1	Dowsk	457	53.1571	30.4601	327
+dovur fokskroft	1	Dover-Foxcroft	3643	45.18339	-69.22699	340
+dovurak	2	Ak-Dovurak	2848	51.17524	90.59782	410
+dovzhansk	0	Dovzhansk	3597	48.07615	39.64744	480
+dovzhok	0	Dovzhok	3609	48.34201	26.33066	301
+dow ab	1	Şamşāmī	1435	32.16731	50.27478	308
+dow ab e shah pasand	1	Dūāb	41	35.56277	67.82191	100
+dow asb	1	Do Asb	1438	36.7086	48.56577	344
+dow gonbadan	1	Dogonbadan	1442	30.3586	50.7981	499
+dow kuhak	1	Do Kūhak	1441	29.79239	52.41634	365
+dow rud	1	Dorūd	1432	33.49218	49.0616	509
+dow saran	1	Dūst-e Īrān	1441	29.78507	51.78415	339
+dowa	0	Dowa	2266	-13.65399	33.93754	391
+	1	Duoba	612	36.65795	101.53374	482
+dowaai	1	Douai	1016	50.37069	3.07922	467
+dowagiac	0	Dowagiac	3644	41.98421	-86.10862	377
+dowban	1	Dabīrān	1441	28.40612	54.18797	414
+dowbaran	1	Dabīrān	1441	28.40612	54.18797	414
+dowbeneh	1	Do Boneh	1439	28.57394	57.792	351
+dowbeyreh	1	Doveyreh	1440	29.07284	51.0696	361
+dowboran	1	Dabīrān	1441	28.40612	54.18797	414
+dowbysch	1	Dovbysh	3605	50.37131	27.9883	362
+dowdej	0	Dowdej	1441	29.54277	52.97614	306
+dowji	2	Gerī Dowjī	1424	37.08009	54.72637	345
+dowlat shah	0	Dowlat Shāh	43	34.9504	70.07102	100
+dowlat shoh	1	Dowlat Shāh	43	34.9504	70.07102	100
+dowlat yar	1	Dowlatyār	30	34.55132	65.79302	100
+dowlatabad	0	Dowlatābād	1428	32.79978	51.69553	453	32.80° N 51.70° E
+	0	Dowlatābād	1439	28.60098	57.8082	362	Jīroft
+	0	Dowlatābād	1420	38.4544	45.8277	359
+	0	Dowlatābād	1439	28.3191	56.6398	349
+	0	Dowlatābād	1428	32.9154	50.75644	325	32.92° N 50.76° E
+	0	Dowlatābād	1427	35.28219	59.51972	100
+	0	Dowlatābād	22	36.98821	66.82069	100
+	0	Dowlatābād	18	36.43259	64.92071	100
+	1	Malāyer	1433	34.30158	48.82166	523
+	1	Dowlatābād-e Esfandaqeh	1439	28.7164	57.1419	369
+	1	Dowlatābād-e Anşārī	1439	28.9308	58.458	345
+dowlatabad arzooeyeh	1	Dowlatābād	1439	28.3191	56.6398	349
+dowlatabad e ansari	0	Dowlatābād-e Anşārī	1439	28.9308	58.458	345
+dowlatabad e arzutabad e	1	Dowlatābād	1439	28.3191	56.6398	349
+dowlatabad e esfandaqeh	0	Dowlatābād-e Esfandaqeh	1439	28.7164	57.1419	369
+dowlatabad esfandaqeh	1	Dowlatābād	1439	28.3191	56.6398	349
+dowlati	1	Choghāmīsh	1417	32.20917	48.54568	331
+dowlatobod	1	Dowlatābād	22	36.98821	66.82069	100
+	1	Dowlatābād	18	36.43259	64.92071	100
+dowlatyar	0	Dowlatyār	30	34.55132	65.79302	100
+dowleswaram	0	Dowleswaram	1371	16.94761	81.77987	465
+dowletli	0	Döwletli	3418	38.01102	65.56839	369
+dowletli sahercesi	1	Döwletli	3418	38.01102	65.56839	369
+dowling	0	Dowling	469	46.59111	-81.33917	317
+dowlins mill	1	Ruidoso	3657	33.33175	-105.67304	389
+dowmandi	1	Dwah Manḏay	15	33.28159	69.58531	100
+down	2	Crawley Down	1038	51.12061	-0.0773	363
+downer	0	Downer	158	-35.24457	149.14468	325
+downers grove	0	Downers Grove	3633	41.80892	-88.01117	470
+downey	0	Downey	3656	33.94001	-118.13257	506
+downeyville	1	Downieville	3656	39.55934	-120.82689	247
+downham market	0	Downham Market	1038	52.60714	0.38375	404
+downieville	0	Downieville	3656	39.55934	-120.82689	247
+downings town	1	Downingtown	3639	40.0065	-75.70327	390
+downingtown	0	Downingtown	3639	40.0065	-75.70327	390
+downpatrick	0	Downpatrick	1040	54.32814	-5.71529	402
+downs	2	Carrum Downs	156	-38.09968	145.17248	404
+	2	Murrumba Downs	154	-27.26733	153.01053	372
+	2	Sippy Downs	154	-26.71793	153.05475	371
+	2	Keilor Downs	156	-37.72337	144.80839	370
+	2	Wattle Downs	2454	-37.0382	174.89019	369
+	2	Roxby Downs	152	-30.56305	136.89546	367
+	2	Bridgeman Downs	154	-27.35538	152.99432	362
+	2	Wembley Downs	151	-31.91169	115.77358	349
+	2	Botany Downs	2454	-36.90596	174.91788	347
+	2	Salisbury Downs	152	-34.76772	138.6221	347
+	2	Christie Downs	152	-35.12999	138.49633	342
+	2	Ruidoso Downs	3657	33.32897	-105.60443	341
+	2	Elizabeth Downs	152	-34.69982	138.69132	340
+	2	Kiama Downs	155	-34.63341	150.85456	339
+	2	University Downs	469	43.48488	-80.49465	331
+	2	Karana Downs	154	-27.54857	152.80728	328
+	2	Noarlunga Downs	152	-35.1504	138.50395	328
+	2	Surrey Downs	152	-34.79951	138.71154	321
+	2	Werrington Downs	155	-33.74206	150.72779	321
+	2	Seaview Downs	152	-35.03698	138.53796	312
+	2	Alton Downs	154	-23.3	150.35	309
+	2	Regency Downs	154	-27.53359	152.44049	306
+	2	Crofton Downs	2456	-41.25729	174.76218	294
+	2	Windsor Downs	155	-33.65857	150.81079	278
+	2	Darling Downs	151	-32.19442	115.99187	277
+downs station	2	Suffolk Downs Station	3642	42.38982	-70.99783	418
+downside	0	Downside	1038	51.31001	-0.41186	382
+downsview roding cfb	0	Downsview-Roding-CFB	469	43.73329	-79.49049	424
+downton	0	Downton	1038	50.99366	-1.75129	344	Wiltshire
+	0	Downton	1038	52.36667	-2.83333	100	Herefordshire
+downtown	0	Downtown	468	53.54021	-113.49907	379
+	0	Downtown	3667	21.30249	-157.85837	379
+	0	Downtown	3626	39.29107	-76.61518	356
+	0	Downtown	1397	-7.26229	72.37676	348
+	0	Downtown	473	52.12636	-106.66369	324
+	1	Śródmieście	2572	52.22904	21.01644	500
+	2	Victoria-Downtown	467	48.4277	-123.36104	437
+	2	Chilliwack-Downtown	467	49.1643	-121.95907	420
+	2	Historic Downtown	467	49.05141	-122.29335	370
+	2	Springfield Downtown	3637	40.70491	-74.31723	318
+	2	Napanee Downtown	469	44.24832	-76.95069	288
+downtown baltimora	1	Downtown	3626	39.29107	-76.61518	356
+downtown baltimore	1	Downtown	3626	39.29107	-76.61518	356
+downtown brooklyn	0	Downtown Brooklyn	3645	40.69371	-73.98596	355
+downtown cambridge	0	Downtown Cambridge	469	43.36215	-80.3128	320
+downtown charlottetown	0	Downtown Charlottetown	472	46.23253	-63.12734	344
+downtown commercial core	0	Downtown Commercial Core	468	51.0472	-114.06996	362
+downtown dartmouth	0	Downtown Dartmouth	471	44.66684	-63.56595	350
+downtown dc	0	Downtown DC	3631	38.8935	-77.01991	472
+downtown dieppe	0	Downtown Dieppe	477	46.09521	-64.74371	353
+downtown dubai	0	Downtown Dubai	7	25.19408	55.2781	382
+downtown east village	1	East Village	468	51.04647	-114.0519	320
+downtown eastside	0	Downtown Eastside	467	49.2818	-123.09351	397
+downtown edmonton	1	Downtown	468	53.54021	-113.49907	379
+downtown fredericton	0	Downtown Fredericton	477	45.96201	-66.64047	342
+downtown halifax	0	Downtown Halifax	471	44.64826	-63.57762	411
+downtown honolulu	1	Downtown	3667	21.30249	-157.85837	379
+downtown moncton	0	Downtown Moncton	477	46.09231	-64.78535	359
+downtown saskatoon	1	Downtown	473	52.12636	-106.66369	324
+downtown st johns	0	Downtown St. John's	476	47.56075	-52.711	368
+downtown vancouver	0	Downtown Vancouver	467	49.28277	-123.11935	449
+downtown victoria	1	Victoria-Downtown	467	48.4277	-123.36104	437
+downtown west end	0	Downtown West End	468	51.04696	-114.08832	315
+downtown winnipeg	0	Downtown Winnipeg	474	49.89201	-97.14887	454
+dowr e rabat	0	Dowr-e Rabāţ	44	36.69132	68.79093	100
+dowrahak	0	Dowrāhak	1440	27.94693	51.96059	369
+dowrudgah	1	Dorūdgāh	1440	29.3347	51.1125	345
+dowruna	1	Dorūneh	1427	35.17828	57.41494	321
+dows	1	McKinleyville	3656	40.94652	-124.10062	418
+dowsett	1	Dowsett Highlands	3667	21.33735	-157.83382	373
+dowsett highlands	0	Dowsett Highlands	3667	21.33735	-157.83382	373
+dowshi	1	Dōshī	46	35.60918	68.68473	100
+dowshkharat	1	Do Shakhkharāţ	1428	33.14869	50.44626	319
+dowsiran	1	Dūst-e Īrān	1441	29.78507	51.78415	339
+dowsk	0	Dowsk	457	53.1571	30.4601	327
+dowzdab	1	Zahedan	1447	29.4963	60.8629	574
+dowzeyn	0	Dowzeyn	1424	37.12614	55.57906	376
+dox	1	Dongara	151	-29.238	114.927	315
+doxey	0	Doxey	2273	20.09086	-99.24242	385
+doxhey	1	Doxey	2273	20.09086	-99.24242	385
+doxhicho	0	Doxhicho	2269	19.89999	-99.55727	330
+doxolum	1	Dosolo	1466	44.95259	10.6355	322
+doxteje barrio primero	0	Doxteje Barrio Primero	2269	19.95972	-99.95861	301
+doxteje centro	0	Doxtejé Centro	2269	19.97207	-99.95237	305
+	0	Doxteje Centro	2269	19.97528	-99.95472	305
+doy	1	Dongying	622	37.46271	118.49165	600
+doyaonsen	1	Tōyako-onsemmachi	1551	42.56667	140.81667	393
+doyet	0	Doyet	1020	46.33558	2.79718	308
+doyle town	1	Doylestown	3639	40.31011	-75.12989	392
+doyleston	1	Doylestown	3627	40.97005	-81.69652	349
+doylestown	0	Doylestown	3639	40.31011	-75.12989	392
+	0	Doylestown	3627	40.97005	-81.69652	349
+doyltown	1	Doylestown	3639	40.31011	-75.12989	392
+doymushlar	1	Sitovo	289	44.0273	27.01982	306
+doyong	0	Doyong	2548	15.97224	120.35386	353
+doyong malabago	1	Doyong	2548	15.97224	120.35386	353
+dozera	1	Donzère	1020	44.44246	4.71134	367
+dozeyn	1	Dowzeyn	1424	37.12614	55.57906	376
+dozil	1	Dozulé	1023	49.23132	-0.04454	323
+dozin	1	Dowzeyn	1424	37.12614	55.57906	376
+dozjule	1	Dozulé	1023	49.23132	-0.04454	323
+dozolo	1	Dosolo	1466	44.95259	10.6355	322
+dozon	0	Dozón	962	42.58333	-8.01667	331
+dozsa gyorgy	1	Gheorghe Doja	2754	46.46667	24.5	345
+dozule	0	Dozulé	1023	49.23132	-0.04454	323
+dozza	0	Dozza	1463	44.36195	11.63547	306
+doልነni	1	Dolneni	2020	41.42459	21.45455	406
+doውlatabadi	1	Dowlatābād	22	36.98821	66.82069	100
+	1	Dowlatābād	18	36.43259	64.92071	100
+doውlati shahi	1	Dowlat Shāh	43	34.9504	70.07102	100
+doውlatiyari	1	Dowlatyār	30	34.55132	65.79302	100
+doውri i rabati	1	Dowr-e Rabāţ	44	36.69132	68.79093	100
+dpb	1	Cámeron	596	-53.63988	-69.64693	100
+dpe	1	Dieppe	1023	49.9216	1.07772	455
+dpk	1	Deer Park	3645	40.76177	-73.32929	444
+dpl	1	Dipolog	2551	8.56697	123.33471	497
+dpo	1	Devonport	157	-41.17695	146.35152	442
+dpp	1	Datia	1377	25.67312	78.45908	500
+dps	1	Denpasar	1310	-8.65	115.21667	583
+dpt	1	Deputatsky	2851	69.30958	139.97571	354
+dqa	1	Daqing	638	46.58333	125	621
+dr	1	Dar‘ā	3270	32.61889	36.10213	499
+dr petru groza	1	Ștei	2765	46.53333	22.45	382
+dr phillips	1	Doctor Phillips	3621	28.44945	-81.49229	404
+dra	1	Dar‘ā	3270	32.61889	36.10213	499
+dra ben khedda	1	Draa Ben Khedda	823	36.73436	3.96223	447
+dra ehl mizan	1	Draa el Mizan	823	36.53628	3.8334	462
+dra el mizan	1	Draa el Mizan	823	36.53628	3.8334	462
+dra el mizane	1	Draa el Mizan	823	36.53628	3.8334	462
+draa ben kheda	1	Draa Ben Khedda	823	36.73436	3.96223	447
+draa ben khedda	0	Draa Ben Khedda	823	36.73436	3.96223	447
+draa ben kredda	1	Draa Ben Khedda	823	36.73436	3.96223	447
+draa el mizan	0	Draa el Mizan	823	36.53628	3.8334	462
+draa esmar	0	Draâ Esmar	846	36.27354	2.71695	387
+draa klalouche	0	Draa Klalouche	827	35.79234	5.97706	370
+draai	0	Draai	2409	52.66333	4.86667	370
+drabble	1	José Enrique Rodó	3680	-33.69618	-57.53153	333
+drabeshi	1	Drabeši	1836	57.24316	25.27748	337
+drabesi	0	Drabeši	1836	57.24316	25.27748	337
+drabesu muiza	1	Drabeši	1836	57.24316	25.27748	337
+drabeta turnu severyn	1	Drobeta-Turnu Severin	2763	44.62693	22.65288	490
+drabinivka	1	Drabynivka	3595	49.26867	34.60396	307
+drabinovka	1	Drabynivka	3595	49.26867	34.60396	307
+drabiu	1	Drabiv	3594	49.95891	32.15028	380
+drabiv	0	Drabiv	3594	49.95891	32.15028	380
+drabiw	1	Drabiv	3594	49.95891	32.15028	380
+drable	1	José Enrique Rodó	3680	-33.69618	-57.53153	333
+drabov	1	Drabiv	3594	49.95891	32.15028	380
+drabove bariatynske	0	Drabove-Bariatynske	3594	49.94389	32.29065	333
+drabove barjatinske	1	Drabove-Bariatynske	3594	49.94389	32.29065	333
+drabove baryatynske	1	Drabove-Bariatynske	3594	49.94389	32.29065	333
+drabynivka	0	Drabynivka	3595	49.26867	34.60396	307
+drac	1	Durrës	81	41.32355	19.45469	529
+	2	Champ-sur-Drac	1020	45.0694	5.73151	355
+dracea	0	Dracea	2744	43.84914	25.05194	322
+dracena	0	Dracena	373	-21.4825	-51.53278	466
+draceni	1	Slatina	2734	47.45	26.01667	372
+draceve	1	Dračevo	2028	41.93667	21.52167	403
+dracevo	0	Dračevo	2028	41.93667	21.52167	403
+drach	1	Durrës	81	41.32355	19.45469	529
+drachenburg	1	Kozje	3106	46.07333	15.55989	281
+drachevo	1	Dračevo	2028	41.93667	21.52167	403
+drachinci	1	Drachyntsi	3609	48.31649	25.70064	337
+drachincy	1	Drachyntsi	3609	48.31649	25.70064	337
+drachinets	1	Drachyntsi	3609	48.31649	25.70064	337
+drachintsi	1	Drachyntsi	3609	48.31649	25.70064	337
+drachintsy	1	Drachyntsi	3609	48.31649	25.70064	337
+drachselsried	0	Drachselsried	747	49.10759	13.01185	337
+drachster compaghnie	1	Drachtstercompagnie	2410	53.13462	6.14153	310
+drachten	0	Drachten	2410	53.11254	6.0989	466
+drachtster kompenije	1	Drachtstercompagnie	2410	53.13462	6.14153	310
+drachtstercompagnie	0	Drachtstercompagnie	2410	53.13462	6.14153	310
+drachyntsi	0	Drachyntsi	3609	48.31649	25.70064	337
+draco	1	Dragoni	1461	41.27619	14.30368	333
+dracsani	0	Drăcşani	2744	44.21667	24.98333	356
+	0	Dracșani	2740	47.62945	26.93029	321
+dracsenei	0	Drăcșenei	2744	44.22676	24.98542	290
+	1	Drăcşani	2744	44.21667	24.98333	356
+draculea	1	Trudove	3591	45.61865	29.39804	318
+dracut	0	Dracut	3642	42.67037	-71.30201	446
+dracut centre	1	Dracut	3642	42.67037	-71.30201	446
+dracy	1	Dracy-le-Fort	1025	46.7975	4.76215	310
+dracy le fort	0	Dracy-le-Fort	1025	46.7975	4.76215	310
+drafi	1	Dhráfi	1130	38.02375	23.90788	348
+draft	2	Stuarts Draft	3619	38.03014	-79.03364	397
+drag	1	Dragu	2745	47.01667	23.4	319
+draga	2	Mošćenička Draga	1252	45.23778	14.25222	266
+draga santa marina	1	Mošćenička Draga	1252	45.23778	14.25222	266
+draga val santamarina	1	Mošćenička Draga	1252	45.23778	14.25222	266
+dragabartfalva	1	Dorobratovo	3599	48.35336	22.90329	325
+dragaesti ungureni	0	Drăgăești Ungureni	2747	44.94557	25.31048	306
+dragaestii ungurenii	1	Drăgăești Ungureni	2747	44.94557	25.31048	306
+dragalci	1	Dragalić	1249	45.24417	17.28861	267
+dragalic	0	Dragalić	1249	45.24417	17.28861	267
+dragalich	1	Dragalić	1249	45.24417	17.28861	267
+dragalina	0	Dragalina	2769	44.43333	27.31667	394
+	1	Tutova	2736	46.11667	27.55	375
+draganasti	1	Drăgăneşti-Vlaşca	2744	44.10139	25.59806	368
+draganeasa	0	Drăgăneasa	2772	45.10467	25.68138	307
+draganesti	0	Drăgăneşti	2770	45.78333	27.46667	377
+	0	Drăgăneşti	2772	44.81667	26.3	371
+	0	Drăgăneşti	2765	46.61667	22.38333	346
+	0	Drăgănești	2755	47.30886	26.40551	285
+	1	Drăgăneşti-Vlaşca	2744	44.10139	25.59806	368
+	1	Drăgăneşti de Vede	2744	44.13333	25.05	335
+draganesti de vede	0	Drăgăneşti de Vede	2744	44.13333	25.05	335
+draganesti olt	0	Drăgăneşti-Olt	2733	44.16667	24.53333	408
+draganesti vlasca	0	Drăgăneşti-Vlaşca	2744	44.10139	25.59806	368
+draganfalva	1	Drăgăneşti	2765	46.61667	22.38333	346
+draganic	1	Draganići	1244	45.6	15.6	341
+draganichi	1	Draganići	1244	45.6	15.6	341
+draganici	0	Draganići	1244	45.6	15.6	341
+draganu olteni	0	Drăganu-Olteni	2761	44.93333	24.71667	329
+dragas	1	Dragash	3797	42.0265	20.65333	454
+dragasani	0	Drăgăşani	2742	44.65	24.26667	431
+dragash	0	Dragash	3797	42.0265	20.65333	454
+dragashi	1	Dragash	3797	42.0265	20.65333	454
+drage	0	Drage	754	53.41372	10.26308	356
+dragesti	0	Drăgeşti	2765	46.88333	22.13333	340
+draghiceni	0	Drăghiceni	2733	44.13333	24.25	328
+draghici	0	Drăghici	2761	45.12865	25.04508	308
+draghiciul	1	Drăghici	2761	45.12865	25.04508	308
+draghinesti	0	Drăghinești	2744	44.43093	25.42608	311
+dragichyn	1	Drogichin	455	52.1874	25.1597	417
+draginai	2	Troina / Draginai	1458	37.78437	14.59605	396
+draginan	1	Draguignan	1026	43.53692	6.46458	459
+dragine	1	Draginje	2775	44.53302	19.7625	328
+draginja	1	Draginje	2775	44.53302	19.7625	328
+draginjan	1	Draguignan	1026	43.53692	6.46458	459
+draginje	0	Draginje	2775	44.53302	19.7625	328
+dragjor	1	Dragør	769	55.5928	12.67221	409
+dragodana	0	Dragodana	2747	44.73333	25.35	384
+dragodanesti	0	Dragodănești	2747	45.05552	25.23631	317
+dragoer	1	Dragør	769	55.5928	12.67221	409
+dragoesti	0	Drăgoeşti	2742	44.81667	24.3	338
+	0	Drăgoești	2768	44.56786	26.5395	298
+dragoesti maeni	1	Drăgoești	2768	44.56786	26.5395	298
+dragoesti snagov	0	Drăgoeşti-Snagov	2768	44.56667	26.53333	306
+dragoesti znagov	1	Drăgoeşti-Snagov	2768	44.56667	26.53333	306
+dragoestii maeni	1	Drăgoești	2768	44.56786	26.5395	298
+dragoestii snagov	1	Drăgoeşti-Snagov	2768	44.56667	26.53333	306
+dragoiesti	0	Drăgoiești	2734	47.55	26.08333	321
+dragoma	1	Dragoman	273	42.92191	22.93109	358
+dragoman	0	Dragoman	273	42.92191	22.93109	358
+dragomanci	1	Ápsalos	1132	40.8924	22.05709	305
+dragomanitsa	1	Ápsalos	1132	40.8924	22.05709	305
+dragomer	0	Dragomer	3095	46.01609	14.3843	316
+dragomerfalu	1	Dragomireşti	2771	47.66839	24.29111	349
+dragomerfalva	1	Dragomireşti	2771	47.66839	24.29111	349
+dragomir	0	Dragomir	2749	46.41373	26.63163	330
+dragomiresti	0	Dragomireşti	2747	44.91667	25.33333	391
+	0	Dragomireşti	2736	46.63333	27.35	369
+	0	Dragomireşti	2771	47.66839	24.29111	349
+	0	Dragomireşti	2755	47.01667	26.53333	339
+dragomiresti deal	0	Dragomirești-Deal	2764	44.4624	25.94478	335
+dragomiresti din deal	1	Dragomirești-Deal	2764	44.4624	25.94478	335
+dragomiresti din vale	1	Dragomireşti-Vale	2764	44.475	25.935	364
+dragomiresti vale	0	Dragomireşti-Vale	2764	44.475	25.935	364
+dragomirestii din deal	1	Dragomirești-Deal	2764	44.4624	25.94478	335
+dragomirestii din vale	1	Dragomireşti-Vale	2764	44.475	25.935	364
+dragomirnei	2	Mitocu Dragomirnei	2734	47.73333	26.25	360
+dragomirosti	1	Dragomireşti	2755	47.01667	26.53333	339
+dragomirovo	1	Proletar	3392	40.16713	69.50163	422
+dragonea	0	Dragonea	1461	40.67917	14.71094	325
+dragones	0	Dragones	134	-23.24895	-63.33934	337
+dragoni	0	Dragoni	1461	41.27619	14.30368	333
+dragoni vald	1	Dragoni	1461	41.27619	14.30368	333
+dragonyesd	1	Drăgăneşti	2765	46.61667	22.38333	346
+dragonyest	1	Drăgăneşti	2765	46.61667	22.38333	346
+dragor	0	Dragør	769	55.5928	12.67221	409
+dragos voda	0	Dragoș Vodă	2769	44.43333	27.15	336
+dragoslavele	0	Dragoslavele	2761	45.34801	25.16925	340
+dragoslaveni	1	Dragosloveni	2759	46	26.66667	344
+dragosloveni	0	Dragosloveni	2759	46	26.66667	344
+dragotesti	0	Drăgoteşti	2766	44.8	23.16667	343
+	0	Drăgoteşti	2753	44.25	24.1	340
+dragovo	1	Drahovo	3599	48.23519	23.55183	363
+dragsfjaerd	0	Dragsfjärd	987	60.06667	22.48333	352
+dragsfjaerdi vald	1	Dragsfjärd	987	60.06667	22.48333	352
+dragsfjard	0	Dragsfjärd	987	60.06667	22.48333	352
+dragsfjardi vald	1	Dragsfjärd	987	60.06667	22.48333	352
+dragu	0	Dragu	2745	47.01667	23.4	319
+dragugesti	0	Drăgugești	2749	46.36796	26.77433	336
+draguignan	0	Draguignan	1026	43.53692	6.46458	459
+draguinhan	1	Draguignan	1026	43.53692	6.46458	459
+dragul	1	Dragu	2745	47.01667	23.4	319
+dragului	2	Valea Dragului	2737	44.21222	26.30361	351
+dragus	0	Drăguș	2743	45.76146	24.77906	308
+dragusen	1	Drăguşeni	2770	45.96667	27.75	372
+draguseni	0	Drăguşeni	2770	45.96667	27.75	372
+	0	Drăguşeni	2740	48.01667	26.81667	344
+	0	Drăguşeni	2734	47.28333	26.48333	343
+	0	Drăgușeni	2773	47.90541	23.0778	309
+	0	Drăgușeni	2739	46.90116	27.5126	294
+dragusenii	1	Drăguşeni	2740	48.01667	26.81667	344
+	1	Drăgușeni	2739	46.90116	27.5126	294
+draguta	1	Vânători-Neamţ	2755	47.2	26.31667	386
+dragutesti	0	Drăguţeşti	2766	44.96667	23.23333	371
+dragutinovo	1	Novo Miloševo	2776	45.71916	20.30364	389
+	1	Banatski Karlovac	2776	45.04987	21.018	380
+draham	2	Aïne Draham	3428	36.77873	8.68735	399
+drahanovice	0	Drahanovice	732	49.57856	17.07701	326
+drahanowitz	1	Drahanovice	732	49.57856	17.07701	326
+drahichyn	1	Drogichin	455	52.1874	25.1597	417
+drahicyn	1	Drogichin	455	52.1874	25.1597	417
+drahove	1	Drahovo	3599	48.23519	23.55183	363
+drahovo	0	Drahovo	3599	48.23519	23.55183	363
+drahutel	1	Vânători-Neamţ	2755	47.2	26.31667	386
+draighnean	1	Kinsealy-Drinan	1329	53.44395	-6.20334	377
+draijat	1	Drijat	1334	31.30069	35.07632	308
+draikich	1	Ad Duraykīsh	3271	34.89514	36.14303	408
+drain	0	Drain	1021	47.33655	-1.20773	325
+	0	Drain	3665	43.65873	-123.3187	307
+drains	1	Drain	3665	43.65873	-123.3187	307
+drait	2	De Drait	2410	53.09743	6.06791	350
+draj ran	1	Dry Run	3627	39.10423	-84.33049	386
+draj ridz	1	Dry Ridge	3627	39.25922	-84.61911	345
+	1	Dry Ridge	3624	38.68201	-84.58994	335
+draj ridzh	1	Dry Ridge	3627	39.25922	-84.61911	345
+	1	Dry Ridge	3624	38.68201	-84.58994	335
+drajajkh	1	Dreieich	746	50.01997	8.69611	462
+drajden	1	Dryden	3619	36.77759	-82.94155	309
+drajna	1	Drajna de Jos	2772	45.21667	26.05	375
+drajna de jos	0	Drajna de Jos	2772	45.21667	26.05	375
+drajna de sus	0	Drajna de Sus	2772	45.25709	26.07388	308
+drajna noua	0	Drajna Nouă	2769	44.42262	27.38007	316
+drajs	1	Dreis	749	49.9409	6.81845	314
+drakat	1	Dracut	3642	42.67037	-71.30201	446
+drake eye	1	Enterprise	3617	31.31517	-85.85522	445
+drakenburg	0	Drakenburg	754	52.68689	9.21083	324
+drakes	1	Holland	3627	41.62172	-83.7116	323
+drakhselsrid	1	Drachselsried	747	49.10759	13.01185	337
+drakhten	1	Drachten	2410	53.11254	6.0989	466
+drakino	0	Drakino	2780	51.13898	39.40215	349
+drakselsrid	1	Drachselsried	747	49.10759	13.01185	337
+drakulja	1	Trudove	3591	45.61865	29.39804	318
+drakut	1	Dracut	3642	42.67037	-71.30201	446
+dram pojnt	1	Drum Point	3626	38.32679	-76.42606	344
+drama	0	Dráma	1134	41.15283	24.1473	465
+dramal	1	Dramalj	1252	45.19326	14.66851	314
+dramalj	0	Dramalj	1252	45.19326	14.66851	314
+dramanekro	0	Dramanekro	568	6.7112	-3.61916	314
+dramburg	1	Drawsko Pomorskie	2585	53.53056	15.80967	405
+dramen	1	Drammen	2426	59.74389	10.20449	503
+dramenas	1	Drammen	2426	59.74389	10.20449	503
+dramens	1	Drammen	2426	59.74389	10.20449	503
+dramesi	1	Paralía Avlídhos	1127	38.38002	23.62842	349
+dramhelerio nederlingosios zemes	1	Drumheller	468	51.46171	-112.71011	393
+dramkheler	1	Drumheller	468	51.46171	-112.71011	393
+dramkondra	1	Drumcondra	1329	53.37058	-6.25298	365
+drammen	0	Drammen	2426	59.74389	10.20449	503
+drammondvill	1	Drummondville	470	45.88336	-72.48241	477
+drammonvil	1	Drummondville	470	45.88336	-72.48241	477
+dramondvil	1	Drummondville	470	45.88336	-72.48241	477
+dramrajt	1	Drumright	3638	35.9884	-96.60113	346
+dramrigkht	1	Drumright	3638	35.9884	-96.60113	346
+dranak	1	Le Drennec	1022	48.5344	-4.37243	321
+dranceni	0	Drânceni	2736	46.80146	28.13264	265
+	2	Băile Drânceni	2736	46.8151	28.10222	367
+dranceni sat	1	Băile Drânceni	2736	46.8151	28.10222	367
+dranceni targ	1	Drânceni	2736	46.80146	28.13264	265
+drancy	0	Drancy	1024	48.92578	2.44533	480
+dranda	0	Dranda	1053	42.87167	41.15333	351
+drandi	1	Dranda	1053	42.87167	41.15333	351
+drandy	1	Dranda	1053	42.87167	41.15333	351
+dranes tavern	1	Dranesville	3619	39.00067	-77.34582	408
+dranesvill	1	Dranesville	3619	39.00067	-77.34582	408
+dranesville	0	Dranesville	3619	39.00067	-77.34582	408
+drang	2	Ea Drăng	3762	13.2045	108.21029	431
+drango	1	Xindou	614	31.39648	100.67847	100
+drangouine	0	Drangouiné	565	7.45393	-7.80126	338
+drangshtedt	1	Drangstedt	754	53.61359	8.75576	317
+drangshtet	1	Drangstedt	754	53.61359	8.75576	317
+drangst	1	Drangstedt	754	53.61359	8.75576	317
+drangstedt	0	Drangstedt	754	53.61359	8.75576	317
+dranic	0	Drănic	2753	44.05519	23.84678	312
+dranica	1	Dranytsya	3609	48.22735	26.53286	328
+dranicja	1	Dranytsya	3609	48.22735	26.53286	328
+dranicu	1	Drănic	2753	44.05519	23.84678	312
+dranicul	1	Drănic	2753	44.05519	23.84678	312
+dranoc	0	Dranoc	3798	42.51556	20.29222	330
+dranovatu	0	Dranovățu	2733	44.43619	24.27894	307
+dranovatul	1	Dranovățu	2733	44.43619	24.27894	307
+dransfeld	0	Dransfeld	754	51.4991	9.76179	365
+dransi	1	Drancy	1024	48.92578	2.44533	480
+dranske	0	Dranske	750	54.63084	13.22985	319
+dranytsia	1	Dranytsya	3609	48.22735	26.53286	328
+dranytsya	0	Dranytsya	3609	48.22735	26.53286	328
+drap	0	Drap	1026	43.75508	7.32152	365
+drapecona	1	Drapetsóna	1130	37.94988	23.62309	414
+draper	0	Draper	3658	40.52467	-111.86382	467
+	1	Eden	3636	36.48847	-79.7667	419
+draper meadows	1	Blacksburg	3619	37.22957	-80.41394	465
+drapers meadow	1	Blacksburg	3619	37.22957	-80.41394	465
+drapers meadows	1	Blacksburg	3619	37.22957	-80.41394	465
+draperstown	0	Draperstown	1040	54.8	-6.76667	324
+drapersville	1	Kingsburg	3656	36.51384	-119.55402	407
+drapetsona	0	Drapetsóna	1130	37.94988	23.62309	414
+drapia	0	Drapia	1456	38.66612	15.91122	233
+drar	2	Bni Drar	1895	34.86005	-1.98979	408
+drarga	2	My Drarga	1901	30.37733	-9.47342	475
+draschen	0	Draschen	147	46.76909	14.06758	126
+drasena	1	Dracena	373	-21.4825	-51.53278	466
+drasenhofen	0	Drasenhofen	143	48.75	16.65	276
+drasov	0	Drásov	734	49.33183	16.47798	332
+drasow	1	Drásov	734	49.33183	16.47798	332
+drassburg	0	Drassburg	146	47.74645	16.48679	311
+drassling	2	Sankt Nikolai ob Draßling	145	46.80841	15.66054	287
+dratzig	1	Drawsko	2584	52.85421	16.03125	322
+drau	2	Spittal an der Drau	147	46.8	13.5	411
+	2	Feistritz an der Drau	147	46.70157	13.66479	322
+draulsen	1	Drolshagen	751	51.02358	7.77355	409
+drauska pamorske	1	Drawsko Pomorskie	2585	53.53056	15.80967	405
+draut	0	Drauț	2746	46.26048	21.80924	305
+drautal	2	Dellach im Drautal	147	46.7375	13.07833	284
+	2	Berg im Drautal	147	46.74915	13.13536	100
+drauti	1	Drauț	2746	46.26048	21.80924	305
+dravaszentes	1	Barcs	1281	45.96	17.45861	408
+dravaszentmihaly	1	Mihovljan	1253	46.40586	16.44627	315
+dravavasarhely	1	Nedelišće	1253	46.37583	16.3875	359
+draveil	0	Draveil	1024	48.68466	2.41418	447
+dravej	1	Draveil	1024	48.68466	2.41418	447
+dravi	2	Radlje ob Dravi	3048	46.61527	15.22472	345
+	2	Bistrica ob Dravi	3034	46.55419	15.54855	314
+	2	Selnica ob Dravi	3168	46.55176	15.49289	313
+	2	Središče ob Dravi	3007	46.39417	16.26806	300
+draviskos	0	Dravískos	1132	40.92393	23.87119	318
+dravno	1	Drawno	2585	53.21986	15.75946	339
+dravograd	0	Dravograd	3134	46.58846	15.01874	352
+dravosburg	0	Dravosburg	3639	40.35063	-79.88616	325
+dravskem polju	2	Miklavž na Dravskem Polju	3085	46.50613	15.69704	359
+dravsko	1	Drawsko	2584	52.85421	16.03125	322
+dravsko pomorske	1	Drawsko Pomorskie	2585	53.53056	15.80967	405
+dravsko pomorskje	1	Drawsko Pomorskie	2585	53.53056	15.80967	405
+dravsko pomorsko	1	Drawsko Pomorskie	2585	53.53056	15.80967	405
+drawno	0	Drawno	2585	53.21986	15.75946	339
+	1	Drawsko Pomorskie	2585	53.53056	15.80967	405
+drawsko	0	Drawsko	2584	52.85421	16.03125	322
+	1	Drawsko Pomorskie	2585	53.53056	15.80967	405
+drawsko kreuz	1	Drawsko	2584	52.85421	16.03125	322
+drawsko pomorskie	0	Drawsko Pomorskie	2585	53.53056	15.80967	405
+draxini	0	Draxini	2740	47.65	26.81667	326
+draycott	0	Draycott	1038	51.25615	-2.75116	303
+draykikh	1	Ad Duraykīsh	3271	34.89514	36.14303	408
+drayo	0	Drayo	570	6.25898	-6.04026	380
+drayssah	2	Burri Al Drayssah	2919	15.6037	32.5668	100
+drayton	0	Drayton	154	-27.60011	151.90109	292
+	1	Jacksonville	3617	33.81382	-85.7613	409
+	2	West Drayton	1038	51.5	-0.46667	416
+	2	Market Drayton	1038	52.90538	-2.49012	407
+drayton thiar	1	West Drayton	1038	51.5	-0.46667	416
+drayton valley	0	Drayton Valley	468	53.21682	-114.98544	379
+draz	0	Draž	1248	45.84222	18.78861	256
+drazdany	1	Dresden	745	51.05089	13.73832	575
+drazenkhofen	1	Drasenhofen	143	48.75	16.65	276
+drazgany	1	Dresden	745	51.05089	13.73832	575
+drazice	0	Dražice	1252	45.39083	14.47028	332
+draګwman	1	Dragoman	273	42.92191	22.93109	358
+drb	1	Derby	151	-17.30295	123.62864	361
+drc	1	Dirico	95	-17.98378	20.77762	100
+dre	1	Dreux	1019	48.73649	1.36566	449
+drean	0	Drean	862	36.68482	7.75111	474
+drebach	0	Drebach	745	50.67583	13.0162	341
+drebak	1	Drøbak	2428	59.66239	10.62801	406
+drebakh	1	Drebach	745	50.67583	13.0162	341
+drebenko	1	Drezdenko	2580	52.83831	15.83079	402
+drebkau	0	Drebkau	753	51.65412	14.22316	380
+drebkau drjowk	1	Drebkau	753	51.65412	14.22316	380
+dreetz	0	Dreetz	753	52.80297	12.45961	310
+drefeak	1	Drefféac	1021	47.476	-2.05783	316
+dreffeac	0	Drefféac	1021	47.476	-2.05783	316
+dreffeak	1	Drefféac	1021	47.476	-2.05783	316
+dregan	1	Dregun	2565	34.5981	73.58658	303
+dreghorn	0	Dreghorn	1039	55.60807	-4.62226	356
+dregun	0	Dregun	2565	34.5981	73.58658	303
+drehgehshani	1	Drăgăşani	2742	44.65	24.26667	431
+drehjn	1	Drain	3665	43.65873	-123.3187	307
+drehzdehn	1	Dresden	745	51.05089	13.73832	575
+drehzna	1	Drezna	2788	55.74208	38.84753	406
+dreieich	0	Dreieich	746	50.01997	8.69611	462
+dreierwalde	0	Dreierwalde	751	52.33194	7.50333	343
+dreihacken	1	Tři Sekery	735	49.94216	12.61663	303
+dreikich	1	Ad Duraykīsh	3271	34.89514	36.14303	408
+dreikirchen	0	Dreikirchen	749	50.43333	7.95	302
+dreilini	0	Dreiliņi	1852	56.9438	24.24253	355
+dreis	0	Dreis	749	49.9409	6.81845	314
+dreisen	0	Dreisen	749	49.60333	8.01056	302
+dreispitz	1	Şagu	2746	46.05	21.28333	358
+drejlini	1	Dreiliņi	1852	56.9438	24.24253	355
+drejn	1	Drain	3665	43.65873	-123.3187	307
+drejnsvil	1	Dranesville	3619	39.00067	-77.34582	408
+drejnsvill	1	Dranesville	3619	39.00067	-77.34582	408
+drejper	1	Draper	3658	40.52467	-111.86382	467
+drejpur	1	Draper	3658	40.52467	-111.86382	467
+drejton vali	1	Drayton Valley	468	53.21682	-114.98544	379
+drejton valli	1	Drayton Valley	468	53.21682	-114.98544	379
+dreksel	1	Drexel	3627	39.74645	-84.28661	332
+	1	Drexel	3636	35.75791	-81.60426	327
+dreksel gill	1	Drexel Hill	3639	39.94706	-75.29213	445
+dreksel khajts	1	Drexel Heights	3655	32.14119	-111.02843	444
+dreksel khil	1	Drexel Hill	3639	39.94706	-75.29213	445
+dreksel khill	1	Drexel Hill	3639	39.94706	-75.29213	445
+drekuha	0	Drékuha	566	6.45828	-6.7407	351
+drelow	0	Drelów	2571	51.91219	22.87165	296
+drelsdorf	0	Drelsdorf	756	54.60548	9.04449	312
+drembo	0	Drembo	567	7.71539	-5.39453	302
+dremiglava	1	Drymós	1132	40.78099	22.95889	356
+dremil	1	Drémil-Lafage	1027	43.59624	1.60117	346
+dremil lafage	0	Drémil-Lafage	1027	43.59624	1.60117	346
+drena	0	Drena	1468	45.96926	10.9454	262
+drenas	1	Glogovac	3799	42.62833	20.89389	477
+drenasi	1	Glogovac	3799	42.62833	20.89389	477
+drene	1	Drenje	1248	45.38111	18.28194	267
+drengfurth	1	Srokowo	2578	54.21416	21.52282	315
+drenje	0	Drenje	1248	45.38111	18.28194	267
+drennec	1	Le Drennec	1022	48.5344	-4.37243	321
+drenoc	1	Dranoc	3798	42.51556	20.29222	330
+drenoci	1	Dranoc	3798	42.51556	20.29222	330
+drenova	0	Drenova	1252	45.35	14.43028	358
+	1	Dryanovo	291	42.97897	25.4785	392
+	1	Drenovë	72	40.58333	20.79222	100
+	1	Drenovë	79	40.60056	19.70083	100
+drenovac	0	Drenovac	2775	44.86649	19.70943	342
+	1	Dranoc	3798	42.51556	20.29222	330
+drenovci	0	Drenovci	1237	44.92056	18.91222	315
+drenove	0	Drenovë	72	40.58333	20.79222	100
+	0	Drenovë	79	40.60056	19.70083	100
+drenovic	1	Drenovicë	76	40.79183	19.7685	328
+drenovica	1	Drenovicë	76	40.79183	19.7685	328
+	1	Novo Virje	1247	46.09139	17.15167	302
+drenovice	0	Drenovicë	76	40.79183	19.7685	328
+drenovo	1	Dryanovo	291	42.97897	25.4785	392
+	1	Drenova	1252	45.35	14.43028	358
+	1	Drenovë	72	40.58333	20.79222	100
+drenowo	1	Dryanovo	291	42.97897	25.4785	392
+drenshtajnfurt	1	Drensteinfurt	751	51.79535	7.73815	418
+drenstaynfurt	1	Drensteinfurt	751	51.79535	7.73815	418
+drensteinfurt	0	Drensteinfurt	751	51.79535	7.73815	418
+drentvede	1	Drentwede	754	52.74388	8.56504	303
+drentwede	0	Drentwede	754	52.74388	8.56504	303
+drenye	1	Drenje	1248	45.38111	18.28194	267
+drepano	1	Drépanon	1123	37.53888	22.89323	311
+drepanon	0	Drépanon	1123	37.53888	22.89323	311
+drepanou	1	Drépanon	1123	37.53888	22.89323	311
+drepanum	1	Trapani	1458	38.0176	12.53617	483
+dresan	1	Dresano	1466	45.37297	9.35785	347
+dresano	0	Dresano	1466	45.37297	9.35785	347
+dresda	1	Dresden	745	51.05089	13.73832	575
+dresde	1	Dresden	745	51.05089	13.73832	575
+dresden	0	Dresden	745	51.05089	13.73832	575
+	0	Dresden	3629	36.29145	-88.70811	346
+	0	Dresden	3627	40.12146	-82.01069	323
+dresden usa	1	Dresden	3627	40.12146	-82.01069	323
+dresdenas	1	Dresden	745	51.05089	13.73832	575
+dresdeno	1	Dresden	745	51.05089	13.73832	575
+dresdn	1	Dresden	745	51.05089	13.73832	575
+dresher	0	Dresher	3639	40.14094	-75.16684	375
+dreshertown	1	Dresher	3639	40.14094	-75.16684	375
+dreslincourt	0	Dreslincourt	1016	49.52809	2.92699	364
+dresna	1	Drezna	2788	55.74208	38.84753	406
+dreta de leixample	0	Dreta de l'Eixample	964	41.39606	2.16688	434
+dreuil	1	Dreuil-lès-Amiens	1016	49.91483	2.22893	318
+dreuil les amiens	0	Dreuil-lès-Amiens	1016	49.91483	2.22893	318
+dreumel	0	Dreumel	2411	51.84917	5.43333	355
+dreux	0	Dreux	1019	48.73649	1.36566	449
+drev	1	Drew	3635	33.80956	-90.52648	325
+drevnici	2	Želechovice nad Dřevnicí	733	49.21736	17.74477	327
+drevohostice	0	Dřevohostice	732	49.42594	17.59204	316
+drevokhostice	1	Dřevohostice	732	49.42594	17.59204	316
+drew	0	Drew	3635	33.80956	-90.52648	325
+	2	Stanton Drew	1038	51.36749	-2.58646	100
+drewitz	0	Drewitz	753	52.36155	13.12626	356
+drewohostitz	1	Dřevohostice	732	49.42594	17.59204	316
+drews station	1	Chesterfield	3634	38.66311	-90.57707	468
+drewvale	0	Drewvale	154	-27.64768	153.05458	335
+drexel	0	Drexel	3627	39.74645	-84.28661	332
+	0	Drexel	3636	35.75791	-81.60426	327
+drexel heights	0	Drexel Heights	3655	32.14119	-111.02843	444
+drexel hill	0	Drexel Hill	3639	39.94706	-75.29213	445
+drexel park	1	Drexel	3627	39.74645	-84.28661	332
+dreyerton	1	Kopuaranga	2456	-40.83333	175.66667	306
+dreyga	2	Oum Dreyga	939	24.10094	-13.2965	350
+drezano	1	Dresano	1466	45.37297	9.35785	347
+drezda	1	Dresden	745	51.05089	13.73832	575
+drezden	1	Dresden	745	51.05089	13.73832	575
+drezdene	1	Dresden	745	51.05089	13.73832	575
+drezdenkas	1	Drezdenko	2580	52.83831	15.83079	402
+drezdenko	0	Drezdenko	2580	52.83831	15.83079	402
+drezery	2	Saint-Drézéry	1027	43.73203	3.97809	330
+drezna	0	Drezna	2788	55.74208	38.84753	406
+dreznica	0	Drežnica	234	43.52891	17.2812	359
+drezno	1	Dresden	745	51.05089	13.73832	575
+drg	1	Dorog	1284	47.72095	18.73641	410
+drh	1	Dabra	1301	-3.2453	138.5878	100
+dri	1	DeRidder	3625	30.84631	-93.28905	404
+dri ran	1	Dry Run	3627	39.10423	-84.33049	386
+dri ridzh	1	Dry Ridge	3627	39.25922	-84.61911	345
+	1	Dry Ridge	3624	38.68201	-84.58994	335
+driana	1	Daryānah	1873	32.34751	20.30933	388
+driaredja	1	Driyorejo	1291	-7.3659	112.6219	443
+dribin	1	Drybin	458	54.12063	31.09037	346
+driburg	2	Bad Driburg	751	51.73297	9.01969	429
+dridorf	1	Driedorf	746	50.63333	8.18333	372
+dridu	0	Dridu	2768	44.7	26.45	371
+dridu movile	1	Dridu	2768	44.7	26.45	371
+dridul	1	Dridu	2768	44.7	26.45	371
+driebergen rijsenburg	0	Driebergen-Rijsenburg	2416	52.05333	5.28056	427
+driebes	0	Driebes	951	40.24498	-3.04165	257
+driebruggen	0	Driebruggen	2408	52.04417	4.8	317
+driedorf	0	Driedorf	746	50.63333	8.18333	372
+driefontein	0	Driefontein	3846	-26.96501	30.43571	445
+driehoekbuurt	0	Driehoekbuurt	2409	52.38121	4.88384	314
+driehuis	0	Driehuis	2409	52.44667	4.6375	309
+driehuis nh	1	Driehuis	2409	52.44667	4.6375	309
+driehuizen	0	Driehuizen	2411	52.20879	5.94442	336
+driekoppies	0	Driekoppies	3846	-25.69776	31.564	427
+driel	0	Driel	2411	51.95917	5.81389	347
+driemanspolder	0	Driemanspolder	2408	52.05176	4.48504	350
+driemond	0	Driemond	2409	52.30583	5.01667	323
+drien rampak	0	Drien Rampak	1290	4.3105	95.958	100
+driene	2	Klein Driene	2407	52.26935	6.81613	287
+drienove	2	Plevník-Drienové	3180	49.16667	18.5	322
+driesen	1	Drezdenko	2580	52.83831	15.83079	402
+drieslinter	0	Drieslinter	255	50.84573	5.05045	320
+drietoma	0	Drietoma	3180	48.89421	17.95205	334
+driezna	1	Drezna	2788	55.74208	38.84753	406
+driffield	0	Driffield	1038	54.00613	-0.44495	412
+driftwood village	0	Driftwood Village	1693	19.35339	-81.24647	400
+driggs	0	Driggs	3661	43.72325	-111.11133	323
+drighlington	0	Drighlington	1038	53.75592	-1.66443	100
+drightlington	1	Drighlington	1038	53.75592	-1.66443	100
+driglington	1	Drighlington	1038	53.75592	-1.66443	100
+drigs	1	Driggs	3661	43.72325	-111.11133	323
+drijat	0	Drijat	1334	31.30069	35.07632	308
+drijden	1	Dryden	3645	42.49091	-76.29716	332
+drijoredjo	1	Driyorejo	1291	-7.3659	112.6219	443
+drikouaifla	0	Drikouaïfla	566	7.4267	-6.00803	307
+driloni	1	Dubova (Driloni)	3800	42.71194	20.36972	303
+drimades	1	Dhërmi	70	40.15139	19.63889	326
+drimbo	1	Drembo	567	7.71539	-5.39453	302
+drimiglava	1	Drymós	1132	40.78099	22.95889	356
+drinago	1	Brăila	2752	45.27152	27.97429	519
+drinan	1	Kinsealy-Drinan	1329	53.44395	-6.20334	377
+drinapoly	1	Edirne	3521	41.67719	26.55597	526
+drinceni	1	Drânceni	2736	46.80146	28.13264	265
+drinceni sat	1	Băile Drânceni	2736	46.8151	28.10222	367
+drinceni tirg	1	Drânceni	2736	46.80146	28.13264	265
+dringelborg	1	Trendelburg	746	51.57408	9.42095	376
+drinic	0	Drinić	233	44.50671	16.46699	100
+drinich	1	Drinić	233	44.50671	16.46699	100
+drinici	1	Drinić	233	44.50671	16.46699	100
+drinopolje	1	Edirne	3521	41.67719	26.55597	526
+drinovcai	1	Drinovci	234	43.35454	17.32536	358
+drinovci	0	Drinovci	234	43.35454	17.32536	358
+drioredja	1	Driyorejo	1291	-7.3659	112.6219	443
+drioredjo	1	Driyorejo	1291	-7.3659	112.6219	443
+driorejo	1	Driyorejo	1291	-7.3659	112.6219	443
+driouch	0	Driouch	1895	34.97705	-3.37902	421
+driping springs	1	Dripping Springs	3618	30.19021	-98.08668	340
+dripka	1	Darībekeh	1422	36.7318	45.1785	330
+dripping spgs	1	Dripping Springs	3618	30.19021	-98.08668	340
+dripping springs	0	Dripping Springs	3618	30.19021	-98.08668	340
+drisca	1	Derecske	1272	47.35	21.56667	396
+drisina	1	Dertsen	3599	48.33647	22.68258	345
+driss zerhoun	2	Moulay Driss Zerhoun	1899	34.05555	-5.52132	410
+drissa	1	Verkhnedvinsk	459	55.77655	27.93657	383
+drissasso	0	Drissasso	577	8.00277	-6.80107	324
+dristra	1	Silistra	289	44.1171	27.26056	447
+drisy	0	Dřísy	731	50.25599	14.64355	305
+dritaj	1	Drenovicë	76	40.79183	19.7685	328
+driten	0	Dřiteň	736	49.1428	14.34596	315
+drive	2	Margaret Drive	2953	1.29682	103.80839	408
+	2	Holland Drive	2953	1.31001	103.79289	378
+	2	Massey Drive	476	48.93331	-57.8984	321
+drive in	2	Ocean Drive-In	3847	-29.58971	31.14713	312
+driver	0	Driver	153	-12.48602	130.97539	316
+driyanah	1	Daryānah	1873	32.34751	20.30933	388
+driyorejo	0	Driyorejo	1291	-7.3659	112.6219	443
+drizenko	1	Drezdenko	2580	52.83831	15.83079	402
+drizzona	0	Drizzona	1466	45.14217	10.35028	258
+drjanovo	1	Dryanovo	291	42.97897	25.4785	392
+drjenovo	1	Dryanovo	291	42.97897	25.4785	392
+drjezdzany	1	Dresden	745	51.05089	13.73832	575
+drjezna	1	Drezna	2788	55.74208	38.84753	406
+drjo	1	Dreux	1019	48.73649	1.36566	449
+drjobak	1	Drøbak	2428	59.66239	10.62801	406
+drjowk	1	Drebkau	753	51.65412	14.22316	380
+drju	1	Drew	3635	33.80956	-90.52648	325
+drjumetta klarafon	1	Drumettaz	1020	45.66136	5.92191	333
+drjuzenajm	1	Drusenheim	1018	48.76207	7.95326	370
+drmanas	1	Dërmënas	79	40.74556	19.49389	100
+drmdy	1	Ramadi	1409	33.42056	43.30778	535
+drmyany jzyrہ	1	Middle Island	1647	17.3259	-62.81055	337
+drne	1	Drnje	1247	46.20694	16.91694	291
+drnholec	0	Drnholec	734	48.85746	16.48586	323
+drnhuolecos	1	Drnholec	734	48.85746	16.48586	323
+drnis	0	Drniš	1254	43.8625	16.15556	344
+drnish	1	Drniš	1254	43.8625	16.15556	344
+drnje	0	Drnje	1247	46.20694	16.91694	291
+drnkholec	1	Drnholec	734	48.85746	16.48586	323
+drnoholec	1	Drnholec	734	48.85746	16.48586	323
+drnova	1	Drenovë	79	40.60056	19.70083	100
+drnovice	0	Drnovice	734	49.2763	16.95146	338	Okres Vyškov
+	0	Drnovice	734	49.46931	16.54223	315	Okres Blansko
+drnowitz	1	Drnovice	734	49.2763	16.95146	338	Okres Vyškov
+	1	Drnovice	734	49.46931	16.54223	315	Okres Blansko
+drnہ	1	Darnah	1871	32.76704	22.63669	501
+dro	0	Dro	1468	45.96121	10.91201	341
+	1	Durango	3659	37.27528	-107.88007	426
+drobak	0	Drøbak	2428	59.66239	10.62801	406
+drobeta	1	Drobeta-Turnu Severin	2763	44.62693	22.65288	490
+drobeta turnu severin	0	Drobeta-Turnu Severin	2763	44.62693	22.65288	490
+drobeta turnu severinas	1	Drobeta-Turnu Severin	2763	44.62693	22.65288	490
+drobin	0	Drobin	2572	52.73775	19.98928	347
+drobina	1	Drobin	2572	52.73775	19.98928	347
+drobyschewe	1	Drobysheve	3587	49.0416	37.72962	356
+drobysheve	0	Drobysheve	3587	49.0416	37.72962	356
+drobyshevo	1	Drobysheve	3587	49.0416	37.72962	356
+drocae	1	Dreux	1019	48.73649	1.36566	449
+drochaid a chota	1	Coatbridge	1039	55.86216	-4.02469	464
+drochaid an chota	1	Coatbridge	1039	55.86216	-4.02469	464
+drochia	0	Drochia	1929	48.03686	27.81242	421
+drochters	1	Drochtersen	754	53.71015	9.38463	409
+drochtersen	0	Drochtersen	754	53.71015	9.38463	409
+drocourt	0	Drocourt	1016	50.39002	2.92425	350
+droeda	1	Drogheda	1329	53.71889	-6.34778	464
+droegeham	1	Drogeham	2410	53.20213	6.11183	323
+droehda	1	Drogheda	1329	53.71889	-6.34778	464
+droesem	1	Drusenheim	1018	48.76207	7.95326	370
+droesing	0	Drösing	143	48.539	16.90264	294
+drofine	1	Drofino	3586	45.28629	34.61589	290
+drofino	0	Drofino	3586	45.28629	34.61589	290
+drogeda	1	Drogheda	1329	53.71889	-6.34778	464
+drogegam	1	Drogeham	2410	53.20213	6.11183	323
+drogeham	0	Drogeham	2410	53.20213	6.11183	323
+drogekham	1	Drogeham	2410	53.20213	6.11183	323
+drogenbos	0	Drogenbos	255	50.78733	4.31471	369
+drogenbosch	1	Drogenbos	255	50.78733	4.31471	369
+droghad aah	1	Drogheda	1329	53.71889	-6.34778	464
+drogheda	0	Drogheda	1329	53.71889	-6.34778	464
+drogichin	0	Drogichin	455	52.1874	25.1597	417
+drogobich	1	Drohobych	3590	49.35196	23.51121	487
+drogobych	1	Drohobych	3590	49.35196	23.51121	487
+drogobycz	1	Drohobych	3590	49.35196	23.51121	487
+drogomysl	0	Drogomyśl	2579	49.86964	18.75727	332
+droheda	1	Drogheda	1329	53.71889	-6.34778	464
+drohiczyn	0	Drohiczyn	2577	52.40011	22.65853	332
+	1	Drogichin	455	52.1874	25.1597	417
+drohiczyn nad bugiem	1	Drohiczyn	2577	52.40011	22.65853	332
+drohobic	1	Drohobych	3590	49.35196	23.51121	487
+drohobico	1	Drohobych	3590	49.35196	23.51121	487
+drohobics	1	Drohobych	3590	49.35196	23.51121	487
+drohobitsch	1	Drohobych	3590	49.35196	23.51121	487
+drohobyc	1	Drohobych	3590	49.35196	23.51121	487
+drohobych	0	Drohobych	3590	49.35196	23.51121	487
+drohobycz	1	Drohobych	3590	49.35196	23.51121	487
+drohobytsch	1	Drohobych	3590	49.35196	23.51121	487
+drohobytsj	1	Drohobych	3590	49.35196	23.51121	487
+droichead abhann o gcearnaigh	1	Sixmilebridge	1328	52.74139	-8.77417	342
+droichead an aonaigh	1	Nenagh Bridge	1328	52.88167	-8.19583	382
+droichead an chaisleain	1	Castlebridge	1329	52.38639	-6.44944	327
+droichead atha	1	Drogheda	1329	53.71889	-6.34778	464
+droichead chaislean loiste	1	Rochfortbridge	1329	53.41417	-7.29611	318
+droichead na bandan	1	Bandon	1328	51.74694	-8.7425	384
+droichead na bandon	1	Bandon	1328	51.74694	-8.7425	384
+droichead na banna	1	Banbridge	1040	54.35	-6.28333	421
+droichead nua	0	Droichead Nua	1329	53.18194	-6.79667	436
+droichead nuadh	1	Droichead Nua	1329	53.18194	-6.79667	436
+droida	1	Drogheda	1329	53.71889	-6.34778	464
+droim conrach	1	Drumcondra	1329	53.37058	-6.25298	365
+droim ineasclainn	1	Dromiskin	1329	53.92538	-6.40292	311
+droim mor	1	Dromore	1040	54.41374	-6.14908	381	Armagh City Banbridge and Craigavon
+	1	Dromore	1040	54.51331	-7.45886	375	Fermanagh and Omagh
+droitwich	0	Droitwich	1038	52.26667	-2.15	438
+drojsig	1	Droyßig	752	51.04247	12.0259	328
+drokhichin	1	Drohiczyn	2577	52.40011	22.65853	332
+drokhtersen	1	Drochtersen	754	53.71015	9.38463	409
+drokhterzen	1	Drochtersen	754	53.71015	9.38463	409
+drokija	1	Drochia	1929	48.03686	27.81242	421
+drokiya	1	Drochia	1929	48.03686	27.81242	421
+drokiya sat	1	Drochia	1929	48.03686	27.81242	421
+drolsgagen	1	Drolshagen	751	51.02358	7.77355	409
+drolshagen	0	Drolshagen	751	51.02358	7.77355	409
+drolskhagen	1	Drolshagen	751	51.02358	7.77355	409
+dromana	0	Dromana	156	-38.33375	144.96458	345
+drome	2	Livron-sur-Drôme	1020	44.77689	4.8418	393
+	2	Loriol-sur-Drôme	1020	44.74703	4.81719	376
+dromgeler	1	Drumheller	468	51.46171	-112.71011	393
+dromiskin	0	Dromiskin	1329	53.92538	-6.40292	311
+dromolaksia	1	Dhromolaxia	727	34.87551	33.58684	384
+dromolaxia	1	Dhromolaxia	727	34.87551	33.58684	384
+dromor	1	Dromore	1040	54.41374	-6.14908	381	Armagh City Banbridge and Craigavon
+dromore	0	Dromore	1040	54.41374	-6.14908	381	Armagh City Banbridge and Craigavon
+	0	Dromore	1040	54.51331	-7.45886	375	Fermanagh and Omagh
+drone	1	Dronero	1467	44.46476	7.36242	374
+dronero	0	Dronero	1467	44.46476	7.36242	374
+dronfield	0	Dronfield	1038	53.30221	-1.47507	432
+drongan	0	Drongan	1039	55.43498	-4.45551	350
+drongen	0	Drongen	255	51.05067	3.65649	411
+drongouine	0	Drongouiné	565	7.20085	-8.08631	335
+dronninglund	0	Dronninglund	766	57.16035	10.29287	358
+dronningmolle	0	Dronningmølle	769	56.09492	12.38523	317
+dronrijp	1	Dronryp	2410	53.2	5.65	353
+dronryp	0	Dronryp	2410	53.2	5.65	353
+dronten	0	Dronten	2417	52.525	5.71806	445
+drontheim	1	Trondheim	2429	63.43049	10.39506	534
+droogeham	1	Drogeham	2410	53.20213	6.11183	323
+droogenbosch	1	Drogenbos	255	50.78733	4.31471	369
+dropleu	0	Dropleu	565	7.24132	-7.99556	341
+dropt	2	Gironde-sur-Dropt	1015	44.58333	-0.08333	305
+dror	2	Bne Dror	1333	32.26221	34.89919	313
+drosau	1	Strážov	740	49.30326	13.24623	313
+drosem	1	Drusenheim	1018	48.76207	7.95326	370
+drosia	0	Drosiá	1130	38.11977	23.86428	389
+	1	Dhrosiá	1127	38.48413	23.54774	370
+drosia evvoias	1	Dhrosiá	1127	38.48413	23.54774	370
+drosing	0	Drösing	143	48.539	16.90264	294
+droskininka	1	Druskininkai	1812	54.01573	23.98703	408
+drosopigi	1	Voulgaréli	1131	39.37194	21.18333	278
+dross	0	Droß	143	48.46393	15.57561	300
+drossen	1	Ośno Lubuskie	2580	52.4536	14.87549	357
+drossia	1	Dhrosiá	1127	38.48413	23.54774	370
+drostdorf	1	Dorog	1284	47.72095	18.73641	410
+drotinci	1	Drotyntsi	3599	48.10786	22.98708	330
+drotintsy	1	Drotyntsi	3599	48.10786	22.98708	330
+drotyntsi	0	Drotyntsi	3599	48.10786	22.98708	330
+drouais	2	Vert-en-Drouais	1019	48.76029	1.2946	304
+	2	Mézières-en-Drouais	1019	48.72413	1.4244	304
+droue	0	Droué	1019	48.04023	1.07534	306
+	1	Droue-sur-Drouette	1019	48.60053	1.70113	307
+droue sur drouette	0	Droue-sur-Drouette	1019	48.60053	1.70113	307
+drouette	2	Droue-sur-Drouette	1019	48.60053	1.70113	307
+drouin	0	Drouin	156	-38.13658	145.85838	408
+droujba	1	Druzhba	3596	49.36996	25.6381	328
+droumor	1	Dromore	1040	54.41374	-6.14908	381	Armagh City Banbridge and Craigavon
+drouyanaya	1	Drovyanaya	2850	51.5803	113.04478	349
+drovjanaja	1	Drovyanaya	2850	51.5803	113.04478	349
+drovyanaya	0	Drovyanaya	2850	51.5803	113.04478	349
+drowned meadow	1	Port Jefferson	3645	40.94649	-73.06927	389
+drowned meadows	1	Port Jefferson	3645	40.94649	-73.06927	389
+drowning	1	Icard	3636	35.72735	-81.47065	343
+droylesden	1	Droylsden	1038	53.48005	-2.14543	437
+droylsden	0	Droylsden	1038	53.48005	-2.14543	437
+droyssig	0	Droyßig	752	51.04247	12.0259	328
+drozhzhannoye	1	Staroye Drozhzhanoye	2811	54.72384	47.55652	352
+drozhzhanovo	1	Staroye Drozhzhanoye	2811	54.72384	47.55652	352
+drozhzhanoye	1	Staroye Drozhzhanoye	2811	54.72384	47.55652	352
+drozhzhino	0	Drozhzhino	2788	55.52376	37.58948	451
+drp	1	Daraga	2559	13.1483	123.7124	382
+drs	1	Dresden	745	51.05089	13.73832	575
+drseg	1	Dsegh	92	40.9617	44.65003	333
+drsegh	1	Dsegh	92	40.9617	44.65003	333
+drsekh	1	Dsegh	92	40.9617	44.65003	333
+drt	1	Del Rio	3618	29.36273	-100.89676	456
+dru	1	Drew	3635	33.80956	-90.52648	325
+dru sjur druett	1	Droue-sur-Drouette	1019	48.60053	1.70113	307
+drubeck	0	Drübeck	752	51.8582	10.71839	320
+drubeta	1	Drobeta-Turnu Severin	2763	44.62693	22.65288	490
+drubiaglio grangia	0	Drubiaglio-Grangia	1467	45.09552	7.4194	330
+druckne	1	Fivepointville	3639	40.18287	-76.05106	307
+drudgah	1	Dorūdgāh	1440	29.3347	51.1125	345
+drue	1	Droué	1019	48.04023	1.07534	306
+druebeck	0	Drübeck	752	51.8582	10.71839	320
+druelle	0	Druelle	1027	44.36006	2.50505	325
+druent	1	Druento	1467	45.13306	7.57512	392
+druento	0	Druento	1467	45.13306	7.57512	392
+drug	1	Durg	1382	21.19147	81.27619	543
+drug mulla	0	Drug Mulla	1362	34.48535	74.28709	411
+drugie	2	Kostomłoty Drugie	2575	50.92684	20.56529	319
+	2	Zdziechowice Drugie	2573	50.78478	22.10999	304
+drugij mikrorajon	1	Mikrorayon II	3598	48.88163	36.28534	334
+drugij zanasip	1	Druhyi Zanasyp	3595	49.07336	33.43691	304
+drugovo	0	Drugovo	2023	41.4849	20.92636	350
+druha	2	Znamyanka Druha	3600	48.71157	32.59655	370
+	2	Hvozdavka Druha	3591	47.88979	30.08836	304
+	2	Myrohoshcha Druha	3602	50.42335	25.85499	100
+druhe	2	Kryve Ozero Druhe	3601	47.93038	30.34883	344
+	2	Yasenove Druhe	3591	47.89931	30.01188	329
+druhyi mikroraion	1	Mikrorayon II	3598	48.88163	36.28534	334
+druhyi mikrorayon	1	Mikrorayon II	3598	48.88163	36.28534	334
+druhyi zanasyp	0	Druhyi Zanasyp	3595	49.07336	33.43691	304
+druid city	1	Tuscaloosa	3617	33.20984	-87.56917	505
+druid heights	0	Druid Heights	3626	39.3083	-76.63708	281
+druid hill	1	Druid Hills	3632	33.78038	-84.33604	416
+druid hills	0	Druid Hills	3632	33.78038	-84.33604	416
+	2	North Druid Hills	3632	33.81677	-84.31326	428
+druid khajts	1	Druid Heights	3626	39.3083	-76.63708	281
+druid khills	1	Druid Hills	3632	33.78038	-84.33604	416
+druitt	2	Mount Druitt	155	-33.76667	150.81667	392
+druja	0	Druja	459	55.7906	27.4505	318
+drujba	1	Druzhba	3699	41.22222	61.30667	423
+drujinino	1	Druzhinino	2825	56.78945	59.51428	346
+drulingen	0	Drulingen	1018	48.86804	7.18956	320
+drum	2	Fort Drum	3645	44.05843	-75.76189	411
+drum point	0	Drum Point	3626	38.32679	-76.42606	344
+	2	Chesapeake Ranch Estates-Drum Point	3626	38.35022	-76.41889	406
+drumcondra	0	Drumcondra	1329	53.37058	-6.25298	365
+drumeta cllarafond	1	Drumettaz	1020	45.66136	5.92191	333
+drumettaz	0	Drumettaz	1020	45.66136	5.92191	333
+drumettaz clarafond	1	Drumettaz	1020	45.66136	5.92191	333
+drumheller	0	Drumheller	468	51.46171	-112.71011	393
+drummond	0	Drummond	3847	-29.75575	30.68977	326
+	1	Accomac	3619	37.71957	-75.66548	270
+drummond cove	0	Drummond Cove	151	-28.67379	114.6128	285
+drummondtown	1	Accomac	3619	37.71957	-75.66548	270
+drummondville	0	Drummondville	470	45.88336	-72.48241	477
+drummoyne	0	Drummoyne	155	-33.85237	151.15491	377
+drumnadrochit	0	Drumnadrochit	1039	57.33438	-4.47989	306
+drumpt	0	Drumpt	2411	51.897	5.41043	303
+drumrajt	1	Drumright	3638	35.9884	-96.60113	346
+drumright	0	Drumright	3638	35.9884	-96.60113	346
+drumrigkht	1	Drumright	3638	35.9884	-96.60113	346
+drumso	1	Lauttasaari	989	60.15896	24.86797	400
+drumsoe	1	Lauttasaari	989	60.15896	24.86797	400
+drumt	1	Drumpt	2411	51.897	5.41043	303
+drumtochty	1	Due West	3628	34.33345	-82.3879	310
+drunen	0	Drunen	2412	51.68583	5.13333	426
+drunken indian	1	Concord	3656	37.97798	-122.03107	511
+druogno	0	Druogno	1467	46.13421	8.43276	276
+drury	0	Drury	2454	-37.1	174.95	327
+druschba	1	Khutir-Mykhaylivskyi	3589	52.04769	33.94534	372
+druschinino	1	Druzhinino	2825	56.78945	59.51428	346
+druschkiwka	1	Druzhkivka	3587	48.61995	37.52537	356
+drusenheim	0	Drusenheim	1018	48.76207	7.95326	370
+drushkininkaj	1	Druskininkai	1812	54.01573	23.98703	408
+drushkowka	1	Oleksiyevo-Druzhkivka	3587	48.57909	37.60941	390
+druskeniki	1	Druskininkai	1812	54.01573	23.98703	408
+druskieniki	1	Druskininkai	1812	54.01573	23.98703	408
+druskiniki	1	Druskininkai	1812	54.01573	23.98703	408
+druskininkai	0	Druskininkai	1812	54.01573	23.98703	408
+druskininkaj	1	Druskininkai	1812	54.01573	23.98703	408
+druskininkay	1	Druskininkai	1812	54.01573	23.98703	408
+druskininki	1	Druskininkai	1812	54.01573	23.98703	408
+druskininkаy	1	Druskininkai	1812	54.01573	23.98703	408
+druten	0	Druten	2411	51.88833	5.60556	380
+druya	1	Druja	459	55.7906	27.4505	318
+druzba	1	Druzhba	3596	49.36996	25.6381	328
+druzbaki wyzny	1	Vyšné Ružbachy	3174	49.30387	20.56558	316
+druzbice	0	Drużbice	2576	51.46369	19.39404	273
+druzhba	0	Druzhba	3699	41.22222	61.30667	423
+	0	Druzhba	2788	55.88603	37.74267	361
+	0	Druzhba	2819	42.242	48.00145	356
+	0	Druzhba	2813	44.1953	42.017	350
+	0	Druzhba	1714	45.25332	82.48044	347
+	0	Druzhba	3596	49.36996	25.6381	328
+	1	Khutir-Mykhaylivskyi	3589	52.04769	33.94534	372
+	1	Trybukhivtsi	3596	49.04601	25.44693	320
+druzhinino	0	Druzhinino	2825	56.78945	59.51428	346
+druzhkivka	0	Druzhkivka	3587	48.61995	37.52537	356
+	2	Oleksiyevo-Druzhkivka	3587	48.57909	37.60941	390
+druzhkovka	1	Oleksiyevo-Druzhkivka	3587	48.57909	37.60941	390
+	1	Druzhkivka	3587	48.61995	37.52537	356
+druzhnaja gorka	1	Druzhnaya Gorka	2826	59.28018	30.12709	357
+druzhnaya gorka	0	Druzhnaya Gorka	2826	59.28018	30.12709	357
+druzhny	0	Druzhny	456	53.6238	27.8977	395
+druzhnyy	1	Druzhny	456	53.6238	27.8977	395
+druzhovka	1	Oleksiyevo-Druzhkivka	3587	48.57909	37.60941	390
+druzhynina	1	Druzhinino	2825	56.78945	59.51428	346
+druzinino	1	Druzhinino	2825	56.78945	59.51428	346
+druzjinino	1	Druzhinino	2825	56.78945	59.51428	346
+druzjnaja gorka	1	Druzhnaya Gorka	2826	59.28018	30.12709	357
+druzkivka	1	Druzhkivka	3587	48.61995	37.52537	356
+druzstevna pri hornade	0	Družstevná pri Hornáde	3175	48.79221	21.24084	346
+druzynino	1	Druzhinino	2825	56.78945	59.51428	346
+drvar	0	Drvar	234	44.37389	16.38083	357
+drw	1	Darwin	153	-12.46113	130.84185	515
+dry	0	Dry	1019	47.79612	1.7133	310
+dry creek	1	Rio Linda	3656	38.69101	-121.44857	418
+	1	White Sulphur Springs	3640	37.79651	-80.29757	339
+	1	Healy	3662	63.85694	-148.96611	301
+dry creek cross roads	1	Cleveland	3617	33.99093	-86.57749	312
+dry creek crossroads	1	Cleveland	3617	33.99093	-86.57749	312
+dry diggings	1	Placerville	3656	38.72963	-120.79855	403
+dry diggins	1	Placerville	3656	38.72963	-120.79855	403
+dry harbor	1	Discovery Bay	1490	18.45873	-77.39997	392
+dry harbour	1	Discovery Bay	1490	18.45873	-77.39997	392
+dry pond	1	Toccoa	3632	34.57732	-83.33239	392
+	1	Denver	3636	35.53125	-81.0298	337
+dry ridge	0	Dry Ridge	3627	39.25922	-84.61911	345
+	0	Dry Ridge	3624	38.68201	-84.58994	335
+dry run	0	Dry Run	3627	39.10423	-84.33049	386
+dry valley	1	Red Bank	3629	35.11229	-85.29413	407
+dryanovo	0	Dryanovo	291	42.97897	25.4785	392
+dryassa	1	Verkhnedvinsk	459	55.77655	27.93657	383
+drybin	0	Drybin	458	54.12063	31.09037	346
+drybrook	0	Drybrook	1038	51.8555	-2.51681	322
+dryden	0	Dryden	469	49.78334	-92.75032	391
+	0	Dryden	3645	42.49091	-76.29716	332
+	0	Dryden	3619	36.77759	-82.94155	309
+drydorf	1	Driedorf	746	50.63333	8.18333	372
+dryfort	1	Srokowo	2578	54.21416	21.52282	315
+drygt	1	Drijat	1334	31.30069	35.07632	308
+dryjat	1	Drijat	1334	31.30069	35.07632	308
+drylts	1	IJlst	2410	53.01009	5.62312	346
+drymos	0	Drymós	1132	40.78099	22.95889	356
+drynam	1	Kinsealy-Drinan	1329	53.44395	-6.20334	377
+drysa	1	Verkhnedvinsk	459	55.77655	27.93657	383
+drysdale	0	Drysdale	156	-38.17237	144.56988	362
+drysina	1	Dertsen	3599	48.33647	22.68258	345
+drytown	1	Mechanicsburg	3639	40.21426	-77.00859	395
+drzetowo grabowo	0	Drzetowo-Grabowo	2585	53.44888	14.5792	406
+drzewica	0	Drzewica	2576	51.45085	20.47701	360
+drzovice	0	Držovice	732	49.49104	17.13404	323
+drzowitz	1	Držovice	732	49.49104	17.13404	323
+drzycim	0	Drzycim	2583	53.5052	18.3094	308
+drێsdn	1	Dresden	745	51.05089	13.73832	575
+dsa	1	Sheffield	1038	53.38297	-1.4659	575
+	1	Doncaster	1038	53.52285	-1.13116	506
+dsabkhan sume	1	Sharbulag	2120	48.81667	93.1	100
+dsag baidarag	1	Dzag	2124	46.94229	99.16689	100
+dsan	1	Dzan	2278	20.38988	-89.46849	369
+dsc	1	Dschang	605	5.44397	10.05332	500
+dschabla	1	Jablah	3276	35.36211	35.92759	482
+dschalalabad	1	Jalālābād	20	34.42647	70.45153	543
+dschalalabat	1	Manas	1608	40.94498	72.99313	509
+dschang	0	Dschang	605	5.44397	10.05332	500
+dschankoj	1	Dzhankoy	3586	45.7131	34.39273	462
+dscharamana	1	Jaramānā	3269	33.4862	36.34614	500
+dschebariki chaja	1	Dzhebariki-Khaya	2851	62.21084	135.84876	332
+dschenin	1	Janīn	2669	32.45943	35.30086	454
+dschermuk	1	Jermuk	82	39.83948	45.67112	361
+dschibuti	1	Djibouti	761	11.58901	43.14503	610
+dschidda	1	Jeddah	2871	21.49012	39.18624	667
+dschidschiga	1	Jijiga	966	9.35	42.8	568
+dschizak	1	Jizzax	3689	40.13351	67.82956	525
+dschuba	1	Juba	3238	4.85165	31.58247	595
+dschubail	1	Byblos	1747	34.12111	35.64806	432
+dschuryn	1	Dzhuryn	3592	48.67969	28.28491	100
+dschwari	1	Jvari	1050	42.71693	42.052	306
+dse	1	Kombolcha	971	11.08155	39.74339	512
+dseg	1	Dsegh	92	40.9617	44.65003	333
+dsegh	0	Dsegh	92	40.9617	44.65003	333
+dsekh	1	Dsegh	92	40.9617	44.65003	333
+dsemul	1	Dzemul	2278	21.21116	-89.30937	351
+dserschinsk	1	Dzerzhinsk	2810	56.24422	43.45543	537
+dserschynsk	1	Toretsk	3587	48.39477	37.8478	449
+dsershinsk	1	Romaniv	3605	50.14733	27.9314	386
+dsex	1	Dsegh	92	40.9617	44.65003	333
+dshami machala	1	Tervel	293	43.74789	27.40911	383
+dshankoi	1	Dzhankoy	3586	45.7131	34.39273	462
+dshijinskoje	1	Dzhiginka	2821	45.133	37.33825	361
+dsht qlh	1	Dasht-e Qal‘ah	28	37.1539	69.4435	462
+	1	Dasht-e Qal‘ah	33	33.02978	63.8395	100
+dsht qlہ	1	Dasht-e Qal‘ah	28	37.1539	69.4435	462
+	1	Dasht-e Qal‘ah	33	33.02978	63.8395	100
+dshtt qlt	1	Dasht-e Qal‘ah	28	37.1539	69.4435	462
+	1	Dasht-e Qal‘ah	33	33.02978	63.8395	100
+dshubga	1	Dzhubga	2821	44.3211	38.7073	373
+dshugeli	1	Zestaponi	1051	42.10752	43.03291	431
+dsi	1	Destin	3621	30.39353	-86.49578	413
+dsibalchen	1	Dzibalchén	2284	19.45816	-89.73208	337
+dsilam de bravo	1	Dzilam de Bravo	2278	21.3917	-88.89421	338
+dsilam gonsales	1	Dzilam González	2278	21.28106	-88.92977	377
+dsitas	1	Dzitás	2278	20.84	-88.52793	346
+dsitja	1	Dzityá	2278	21.05128	-89.68025	321
+dsitnup	1	Dzitnup	2278	20.64752	-88.24451	310
+dsiuche	1	Dziuche	2279	19.89744	-88.80949	346
+dsjarschynsk	1	Dzyarzhynsk	456	53.68477	27.13171	447
+dsk	1	Dera Ismail Khan	2565	31.83129	70.9017	588
+dsm	1	Des Moines	3648	41.60054	-93.60911	533
+dsn	1	Ordos	636	39.6086	109.78157	633
+	1	Dongsheng	636	39.81609	109.97763	576
+dsonkauich	1	Dzoncauich	2278	21.12887	-88.89068	337
+dsonot karretero	1	Dzonot Carretero	2278	21.40255	-87.878	334
+dss	1	Thiès	3200	14.78944	-16.92602	550
+dsula	1	Dzula	2279	19.60328	-88.41566	309
+dsulafehervaru	1	Alba Iulia	2741	46.06667	23.58333	481
+dsununkan	1	Dzununcán	2278	20.86521	-89.65345	326
+dsv	1	Dansville	3645	42.5609	-77.69611	366
+dta	1	Delta	3658	39.35218	-112.57717	354
+dtb	1	Siborong-Borong	1289	2.21251	98.97291	100
+dte	1	Daet	2559	14.1122	122.9553	489
+dtehshuh	1	Haines	3662	59.23595	-135.44533	324
+dtes	1	Downtown Eastside	467	49.2818	-123.09351	397
+dth khېl	1	Datta Khel	2565	32.90849	69.74477	302
+dti	1	Diamantina	378	-18.24692	-43.60345	468
+dtl	1	Detroit Lakes	3649	46.81718	-95.84533	395
+dtm	1	Dortmund	751	51.51494	7.466	577
+dtt	1	Detroit	3644	42.33143	-83.04575	581
+dtwng	1	Datong	620	40.09361	113.29139	649
+dtx	1	McKinney	3618	33.19762	-96.61527	521
+du	0	Đu	3742	21.73847	105.70388	100
+	1	Doue	1024	48.86641	3.16269	302
+du bois	1	DuBois	3639	41.11923	-78.76003	388
+du boisville	1	Newton Falls	3627	41.18839	-80.97815	367
+du ciu	1	Chuzhou	617	32.32194	118.29778	589
+du gunbadan	1	Dogonbadan	1442	30.3586	50.7981	499
+du kala	1	Dū Qal‘ah	33	32.14237	61.4469	100
+du kale	1	Dū Qal‘ah	33	32.14237	61.4469	100
+du kˌala	1	Dū Qal‘ah	33	32.14237	61.4469	100
+du lainah	0	Dū Laīnah	30	34.15599	64.78566	100
+du lajnakh	1	Dū Laīnah	30	34.15599	64.78566	100
+du lam	1	Yulinshi	621	38.29181	109.73753	496
+du mandah	1	Dwah Manḏay	15	33.28159	69.58531	100
+du phodrang	1	Wangdue Phodrang	417	27.48615	89.89915	395
+du pont	1	DuPont	3663	47.09676	-122.63124	397
+du pree	1	Buda	3618	30.08521	-97.84028	414
+du qala	1	Dū Qal‘ah	33	32.14237	61.4469	100
+du qalah	0	Dū Qal‘ah	33	32.14237	61.4469	100
+du quoin	0	Du Quoin	3633	38.01144	-89.23619	378
+du quoin city	1	Du Quoin	3633	38.01144	-89.23619	378
+du san pya	0	Du-San Pya	2102	17.03819	96.14	304
+du san pya ward	1	Du-San Pya	2102	17.03819	96.14	304
+du shamba bazar	1	Xinhe	611	41.5468	82.6096	100
+du shi an kyana	1	Dulce	3657	36.93362	-106.99893	344
+du vest	1	Due West	3628	34.33345	-82.3879	310
+dua	1	Durant	3638	33.99399	-96.37082	424
+	2	Ô Chợ Dừa	3739	21.02146	105.82464	456
+	2	Sungai Dua	2305	5.44266	100.42972	445
+	2	Bejubang Dua	1324	-1.7923	103.3167	390
+	2	Nusa Dua	1310	-8.80047	115.23341	340
+	2	Naisano Dua	1296	-9.59806	123.77028	337
+	2	Muara Dua	1311	-4.53178	104.07397	100
+	2	Thị Trấn Ngan Dừa	3749	9.56703	105.45019	100
+duab	0	Dūāb	41	35.56277	67.82191	100
+	1	Şamşāmī	1435	32.16731	50.27478	308
+duabi	1	Dūāb	41	35.56277	67.82191	100
+duaca	0	Duaca	3727	10.28554	-69.16244	460
+duaci	0	Duacı	3450	36.97413	30.65174	345
+duacum	1	Douai	1016	50.37069	3.07922	467
+duadzhi	1	Duacı	3450	36.97413	30.65174	345
+duagbo	0	Duagbo	570	6.46494	-5.72467	302
+duajt	1	Dwight	3633	41.09448	-88.42506	361
+duako	1	Douako	1110	9.73333	-10.18333	437
+dual	1	Douala	602	4.04827	9.70428	613
+duala	1	Douala	602	4.04827	9.70428	613
+	1	Dualla	577	8.12398	-6.54099	340
+dualao	1	Douala	602	4.04827	9.70428	613
+dualchi	0	Dualchi	1457	40.22935	8.89723	283
+dualing	0	Dualing	2554	7.15167	124.56833	337
+dualla	0	Dualla	577	8.12398	-6.54099	340
+duan	0	Du’an	633	23.93422	108.10111	100
+duancun	1	Fengzhou	620	36.84278	112.85417	100
+duanle	1	Dewelē	966	11.03472	42.63139	353
+duar	2	Alīpur Duār	1385	26.4835	89.52286	481
+duare	1	Zadvarje	1236	43.43139	16.88972	248
+duari	1	Zadvarje	1236	43.43139	16.88972	248
+duarnene	1	Douarnenez	1022	48.09542	-4.32904	422
+duarnenez	1	Douarnenez	1022	48.09542	-4.32904	422
+duarte	0	Duarte	3656	34.13945	-117.97729	434
+	0	Duarte	2286	21.08714	-101.52397	380
+	2	Lima Duarte	378	-21.8425	-43.79306	424
+duarti	1	Duarte	3656	34.13945	-117.97729	434
+duartina	0	Duartina	373	-22.41444	-49.40389	409
+duas barras	0	Duas Barras	377	-22.05111	-42.52167	406
+duas estradas	0	Duas Estradas	359	-6.68861	-35.4169	352
+duas mogili	1	Dve Mogili	286	43.59258	25.87486	366
+duas pontes	2	São João das Duas Pontes	373	-20.38944	-50.37806	341
+duasb	1	Do Asb	1438	36.7086	48.56577	344
+duash	1	Doische	256	50.13356	4.73545	344
+duayaw nkwanta	0	Duayaw-Nkwanta	1088	7.17487	-2.09961	423
+dub	1	Dublin	1329	53.33306	-6.24889	631
+	1	Dub nad Moravou	732	49.48249	17.27723	317
+	2	Český Dub	741	50.66054	14.99617	343
+dub nad moravou	0	Dub nad Moravou	732	49.48249	17.27723	317
+duba	0	Duba	2868	27.35134	35.69014	434
+	0	Dubá	741	50.54034	14.54023	325
+	0	Duba	3608	48.84722	24.15637	306
+duba ivano frankovskaja oblast	1	Duba	3608	48.84722	24.15637	306
+duba jurt	1	Duba-Yurt	2794	43.03534	45.73046	376
+duba yurt	0	Duba-Yurt	2794	43.03534	45.73046	376
+dubab	1	Dhubāb	3809	12.94305	43.41025	100
+dubac varsan	0	Dubac-Varsan	1250	44.61541	14.81603	120
+dubae	1	Dubai	7	25.07725	55.30927	658
+dubah	1	Z̧abah	3808	14.49052	44.13108	100
+dubai	0	Dubai	7	25.07725	55.30927	658
+	0	Dubai	1366	27.0843	82.93179	333	Siddharthnagar
+	0	Dubai	1366	26.31205	80.75172	330	District Unnao
+	0	Dubai	1366	27.08365	81.75133	304	Gonda
+	2	Bur Dubai	7	25.26038	55.29891	427
+	2	Downtown Dubai	7	25.19408	55.2781	382
+dubai city	1	Dubai	7	25.07725	55.30927	658
+dubai emiraat	1	Dubai	7	25.07725	55.30927	658
+dubai festival city	0	Dubai Festival City	7	25.22177	55.35733	459
+dubai international city	1	International City	7	25.16383	55.40987	478
+dubai international financial centre	0	Dubai International Financial Centre	7	25.2106	55.27787	426
+dubai internet city	0	Dubai Internet City	7	25.09538	55.16171	408
+dubai investmenc park	1	Dubai Investments Park	7	25.00827	55.15682	490
+dubai investments park	0	Dubai Investments Park	7	25.00827	55.15682	490
+dubai marina	0	Dubai Marina	7	25.08525	55.14646	478
+dubai motor city	0	Dubai Motor City	7	25.04593	55.24102	393
+dubai silicon oasis	0	Dubai Silicon Oasis	7	25.11985	55.38718	465
+dubai sports city	0	Dubai Sports City	7	25.03878	55.21725	388
+dubaija	1	Dubai	7	25.07725	55.30927	658
+dubaj	1	Dubai	7	25.07725	55.30927	658
+dubaj marina	1	Dubai Marina	7	25.08525	55.14646	478
+dubaja jakthaveno	1	Dubai Marina	7	25.08525	55.14646	478
+dubajo	1	Dubai	7	25.07725	55.30927	658
+dubajus	1	Dubai	7	25.07725	55.30927	658
+dubaruba	1	Dbarwa	945	15.09683	38.83331	369
+dubasar	1	Dubăsari	1906	47.26562	29.16667	437
+dubasari	0	Dubăsari	1906	47.26562	29.16667	437
+dubaso	0	Dubaso	566	7.59997	-6.30358	307
+dubasso	1	Dubaso	566	7.59997	-6.30358	307
+dubauti	1	Dubivtsi	3609	48.35422	25.71385	309
+dubaveh	1	Dubove	3599	48.17473	23.88693	400
+dubay	1	Dubai	7	25.07725	55.30927	658
+dubayy	1	Dubai	7	25.07725	55.30927	658

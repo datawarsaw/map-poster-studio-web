@@ -1,0 +1,1310 @@
+#9b12d0181f73
+leeds centre	1	Leeds	3643	44.3034	-70.1195	332
+leeds village	1	Elkins	3640	38.92594	-79.84673	386
+leedsville	1	Elkins	3640	38.92594	-79.84673	386
+	1	Linwood	3637	39.33984	-74.57516	384
+	1	Lincroft	3637	40.33067	-74.12097	379
+	1	Galena	3623	37.0759	-94.63967	347
+leefdaal	0	Leefdaal	255	50.84759	4.58936	365
+leefdael	1	Leefdaal	255	50.84759	4.58936	365
+leegebruch	0	Leegebruch	753	52.7234	13.19304	382
+leeheim	0	Leeheim	746	49.85667	8.43944	364
+leek	0	Leek	1038	53.10434	-2.02207	429
+	0	Leek	2414	53.1625	6.37639	429
+leek i staffordshire	1	Leek	1038	53.10434	-2.02207	429
+leek wootton	0	Leek Wootton	1038	52.31782	-1.57933	301
+leeland heights	1	Lehigh Acres	3621	26.62535	-81.6248	494
+leeming	0	Leeming	151	-32.07511	115.86613	374
+leendaal	1	Lilienthal	754	53.14193	8.90338	426
+leende	0	Leende	2412	51.35083	5.55417	354
+leendert	2	Tanki Leendert	159	12.53914	-70.02004	433
+leens	0	Leens	2414	53.36	6.37917	323
+leepaja	1	Liepāja	1860	56.50474	21.01085	483
+leer	0	Leer	754	53.23157	7.461	453
+	0	Leer	3245	8.30306	30.14056	425
+	1	Leers	1016	50.68217	3.24429	399
+leerbeek	0	Leerbeek	255	50.77788	4.11936	309
+leerdam	0	Leerdam	2416	51.89333	5.09167	432
+leerkrans	0	Leerkrans	3849	-28.406	21.52342	322
+leermoos	1	Lermoos	149	47.40358	10.8807	303
+leerne	2	Bachte-Maria-Leerne	255	51.01132	3.58145	330
+	2	Sint-Martens-Leerne	255	51.01605	3.5813	304
+leerne saint martin	1	Sint-Martens-Leerne	255	51.01605	3.5813	304
+leernes	0	Leernes	256	50.39812	4.33239	353
+leers	0	Leers	1016	50.68217	3.24429	399
+leers nord	0	Leers-Nord	256	50.68748	3.27023	318
+leersum	0	Leersum	2416	52.01167	5.42778	381
+lees	0	Lees	1038	53.53794	-2.07302	410
+	1	Lesce	3046	46.36111	14.15778	345
+lees cove	1	Helena	3617	33.29622	-86.8436	426
+lees hill	1	Chestnut Hill	3642	42.33065	-71.16616	437
+lees summit	0	Lee's Summit	3634	38.91084	-94.38217	498
+leesburg	0	Leesburg	3619	39.11566	-77.5636	471
+	0	Leesburg	3621	28.81082	-81.87786	434
+	0	Leesburg	3632	31.73212	-84.17074	348
+	0	Leesburg	3627	39.34506	-83.55297	312
+	0	Leesburg	3617	34.17982	-85.76136	301
+	1	Ellisville	3635	31.60405	-89.19561	366
+	1	Cameron	3625	29.79772	-93.32515	262
+leesburg florida	1	Leesburg	3621	28.81082	-81.87786	434
+leesburg virginia	1	Leesburg	3619	39.11566	-77.5636	471
+leesburgh	1	Leesburg	3619	39.11566	-77.5636	471
+	1	Leesburg	3632	31.73212	-84.17074	348
+	1	Leesburg	3627	39.34506	-83.55297	312
+	1	Leesburg	3617	34.17982	-85.76136	301
+leese	0	Leese	754	52.50484	9.11546	325
+leesport	0	Leesport	3639	40.44704	-75.96632	328
+leest	0	Leest	2412	51.60983	5.54312	345
+	0	Leest	255	51.03319	4.4153	344
+leesten	0	Leesten	2411	52.1279	6.23217	370
+leeston	0	Leeston	2451	-43.76667	172.3	340
+leeston town district	1	Leeston	2451	-43.76667	172.3	340
+leesville	0	Leesville	3625	31.14352	-93.261	380
+	0	Leesville	3628	33.91653	-81.51344	335
+	1	Rahway	3637	40.60816	-74.27765	447
+	1	Batesburg-Leesville	3628	33.91014	-81.53733	374
+leeswood	0	Leeswood	1037	53.13347	-3.09466	336
+leeton	0	Leeton	155	-34.55105	146.40483	394
+leetonia	0	Leetonia	3627	40.87728	-80.75536	328
+leetsdale	0	Leetsdale	3639	40.56312	-80.20839	308
+leetsili	1	La Luz	3657	32.97787	-105.94193	323
+leeu gamka	0	Leeu-Gamka	3842	-32.77423	21.9786	352
+leeudoorn mine	0	Leeudoorn Mine	3841	-26.44244	27.57278	331
+leeudoringstad	0	Leeudoringstad	3843	-27.23712	26.23514	421
+leeupoort	0	Leeupoort	3845	-24.91651	27.73154	309
+leeuw	2	Sint-Pieters-Leeuw	255	50.77926	4.24355	448
+leeuw saint pierre	1	Sint-Pieters-Leeuw	255	50.77926	4.24355	448
+leeuwarden	0	Leeuwarden	2410	53.20271	5.80973	510
+leeuwdoornsstad	1	Leeudoringstad	3843	-27.23712	26.23514	421
+leeuwdoornstad	1	Leeudoringstad	3843	-27.23712	26.23514	421
+leeuwen	0	Leeuwen	2418	51.21032	5.99862	304
+	1	Boven-Leeuwen	2411	51.885	5.55278	335
+	2	Beneden-Leeuwen	2411	51.8825	5.51528	384
+leeuwenbeneden	1	Beneden-Leeuwen	2411	51.8825	5.51528	384
+leeuwergem	0	Leeuwergem	255	50.888	3.831	325
+leeuwfontein c	0	Leeuwfontein-C	3846	-25.17046	28.90361	369
+leeuwpoort	1	Leeupoort	3845	-24.91651	27.73154	309
+leeva	1	Leava	3780	-14.29333	-178.15833	269
+leewarden	1	Leeuwarden	2410	53.20271	5.80973	510
+leeyitlool	1	Alpaugh	3656	35.88773	-119.48734	302
+leeyito	1	Lemoore	3656	36.30078	-119.78291	441
+	1	Artesia	3657	32.84233	-104.4033	408
+leeyito hatsoh	1	Cypress	3656	33.81696	-118.03729	469
+leez	2	Grand-Leez	256	50.58389	4.7751	337
+leezdorf	0	Leezdorf	754	53.54787	7.29574	329
+leezen	0	Leezen	750	53.66265	11.49874	335
+	0	Leezen	756	53.86532	10.25438	323
+lefebre	1	Tatamy	3639	40.74093	-75.25712	306
+lefevre	2	Parque Lefevre	2488	9.02266	-79.47864	427
+leffe	0	Leffe	1466	45.79793	9.88426	365
+leffinge	0	Leffinge	255	51.17576	2.87576	339
+leffingen	1	Löffingen	748	47.88405	8.34384	390
+leffinghe	1	Leffinge	255	51.17576	2.87576	339
+leffingwell	1	Orwell	3627	41.53506	-80.86814	321
+leffrenkuk	1	Leffrinckoucke	1016	51.03457	2.46452	371
+leffrinckoucke	0	Leffrinckoucke	1016	51.03457	2.46452	371
+leffrinkhoeke	1	Leffrinckoucke	1016	51.03457	2.46452	371
+leffrinkhoucke	1	Leffrinckoucke	1016	51.03457	2.46452	371
+leffrinkoeke	1	Leffrinckoucke	1016	51.03457	2.46452	371
+lefingen	1	Löffingen	748	47.88405	8.34384	390
+lefka	0	Léfka	726	35.11199	32.84997	389
+lefkada	0	Lefkáda	1124	38.83036	20.70442	394
+lefkados	1	Lefkáda	1124	38.83036	20.70442	394
+lefkas	1	Lefkáda	1124	38.83036	20.70442	394
+lefke	1	Osmaneli	3500	40.35722	30.01417	420
+	1	Léfka	726	35.11199	32.84997	389
+lefke karadag	1	Léfka	726	35.11199	32.84997	389
+lefkimmi	0	Lefkímmi	1124	39.42336	20.07094	375
+lefkon	1	Lefkónas	1132	41.10029	23.49658	355
+lefkonas	0	Lefkónas	1132	41.10029	23.49658	355
+lefkoniko	1	Lefkónoiko	723	35.2598	33.73189	350
+lefkonikon	1	Lefkónoiko	723	35.2598	33.73189	350
+lefkonoiko	0	Lefkónoiko	723	35.2598	33.73189	350
+lefkonuk	1	Lefkónoiko	723	35.2598	33.73189	350
+lefkosa	1	Nicosia	726	35.17284	33.35397	560
+lefkosha	1	Nicosia	726	35.17284	33.35397	560
+lefkosia	1	Nicosia	726	35.17284	33.35397	560
+lefkosian	1	Nicosia	726	35.17284	33.35397	560
+lefo	1	Lehtisaari	989	60.17972	24.85167	280
+lefore	1	Leforest	1016	50.43866	3.0648	384
+lefores	1	Leforest	1016	50.43866	3.0648	384
+leforest	0	Leforest	1016	50.43866	3.0648	384
+lefortovo	0	Lefortovo	2782	55.76667	37.7	466
+left	2	Chak Thirty-one -Eleven Left	2564	30.42388	72.69737	466
+	2	Chak One Hundred Twenty Nine Left	2564	30.42919	73.04522	438
+	2	Chak One Hundred Thirty-eight Nine Left	2564	30.55988	72.96739	412
+	2	Chak One Hundred Twelve -Nine Left	2564	30.53561	73.13924	398
+	2	Chak Ninety-eight -Nine Left	2564	30.595	73.11335	398
+	2	Chak One Hundred Ninety Nine A Left	2564	30.62561	72.9248	392
+	2	Chak Ninety-nine -Nine Left	2564	30.61742	73.12186	391
+	2	Chak One Hundred Eighty-six Nine Left	2564	30.58736	72.95292	390
+	2	Chak One Hundred Eighty-five A Nine Left	2564	30.56427	72.92878	389
+	2	Chak One Hundred Eighty-seven Nine Left	2564	30.60569	72.95684	386
+	2	Chak One Hundred Twenty-nine -Nine Left	2564	30.56816	73.01283	386
+	2	Chak One Hundred Eight -Nine Left	2564	30.56043	73.09316	383
+	2	Chak One Hundred Forty-two Nine Left	2564	30.55177	72.94758	381
+	2	Chak One Hundred Thirty-nine Nine Left	2564	30.52962	72.98869	380
+	2	Chak One Hundred Eighteen Nine Left	2564	30.47779	73.056	380
+	2	Chak One Hundred Twenty -Fifteen Left	2564	30.36981	72.40351	380
+	2	Chak One Hundred -Nine Left	2564	30.59378	73.09016	378
+	2	Chak One Hundred Ten -Nine Left	2564	30.56437	73.13949	376
+	2	Chak One Hundred Forty Nine Left	2564	30.4977	72.98525	375
+	2	Chak Three Ten Left	2564	30.58218	72.88106	375
+	2	Chak One Hundred Four -Nine Left	2564	30.59539	73.03006	374
+	2	Chak One Hundred Fifty-three -Nine Left	2564	30.44539	72.99238	373
+	2	Chak One Hundred Twenty-one Nine Left	2564	30.42899	73.00773	373
+	2	Chak One Hundred Forty-three Nine Left	2564	30.52978	72.93996	372
+	2	Chak One Hundred Seventeen Nine Left	2564	30.49799	73.0799	372
+	2	Chak One Hundred Forty-one Nine Left	2564	30.51562	72.96403	371
+	2	Chak One Hundred Eighty-eight Nine A Left	2564	30.62234	72.96035	371
+	2	Chak One Hundred Thirty-two -Nine Left	2564	30.62251	73.0127	371
+	2	Chak One Hundred Six -Nine Left	2564	30.56919	73.05113	370
+leg	1	Aleg	2157	17.05314	-13.91312	428
+	1	Lehnice	3177	48.05577	17.46337	349
+legacy	0	Legacy	468	50.85603	-114.00486	360
+	2	Tustin Legacy	3656	33.70006	-117.82588	403
+legalite	1	Saint-Rogatien	1015	46.15061	-1.07092	329
+	1	Angerville-l'Orcher	1023	49.58833	0.28191	316
+	1	Saint-Hilaire-de-Villefranche	1015	45.85053	-0.52966	306
+legamar	1	Leganés	963	40.32718	-3.7635	528
+legana	0	Legana	157	-41.36572	147.04584	360
+leganes	0	Leganés	963	40.32718	-3.7635	528
+	0	Leganes	2547	10.78722	122.58917	339
+	2	Valverde de Leganés	948	38.67059	-6.98036	359
+leganesas	1	Leganés	963	40.32718	-3.7635	528
+leganiel	0	Leganiel	951	40.16568	-2.94966	240
+legarda	0	Legarda	958	42.71183	-1.76846	213
+	1	Legrada	2551	7.6333	123.3045	360
+legarda 1	1	Legrada	2551	7.6333	123.3045	360
+legardo	1	Legrada	2551	7.6333	123.3045	360
+legaria	0	Legaria	958	42.64924	-2.17392	212
+legaspi	0	Legaspi	2559	13.14125	123.74073	525
+legaspi city	1	Legaspi	2559	13.14125	123.74073	525
+legau	0	Legau	747	47.85628	10.12981	351
+legavin	1	Léguevin	1027	43.60028	1.23236	384
+legazpi	0	Legazpi	963	40.38884	-3.68715	399
+	0	Legazpi	960	43.05319	-2.33689	100
+	1	Legaspi	2559	13.14125	123.74073	525
+legazpi city	1	Legaspi	2559	13.14125	123.74073	525
+legazpia	0	Legazpi	960	43.05319	-2.33689	100
+legbre	1	Lébré	566	6.32826	-6.31162	346
+legden	0	Legden	751	52.03333	7.1	383
+lege	0	Legé	1021	46.88523	-1.59876	359
+legebrukh	1	Leegebruch	753	52.7234	13.19304	382
+legebrux	1	Leegebruch	753	52.7234	13.19304	382
+legefeld	0	Legefeld	744	50.9329	11.29446	331
+legefeld holzdorf	1	Legefeld	744	50.9329	11.29446	331
+legen	0	Legen	3012	46.50651	15.14424	302
+legend lake	0	Legend Lake	3647	44.89095	-88.54406	319
+legend lake cdp	1	Legend Lake	3647	44.89095	-88.54406	319
+legend lejk	1	Legend Lake	3647	44.89095	-88.54406	319
+leger	0	Leger	468	53.45796	-113.57629	311
+	2	Boissy-Saint-Léger	1024	48.75149	2.51163	420
+	2	Trith-Saint-Léger	1016	50.31667	3.48333	380
+	2	Saint-Léger	256	49.61196	5.65688	349
+leger de montbrun	2	Saint-Léger-de-Montbrun	1015	47	-0.13333	307
+leger des bois	2	Saint-Léger-des-Bois	1021	47.4606	-0.71017	317
+leger des vignes	2	Saint-Léger-des-Vignes	1025	46.84063	3.45488	332
+leger du bourg denis	2	Saint-Léger-du-Bourg-Denis	1023	49.43345	1.15803	351
+leger en yvelines	2	Saint-Léger-en-Yvelines	1024	48.72173	1.76638	315
+leger la dheune	1	Saint-Léger-sur-Dheune	1025	46.84548	4.63607	312
+leger les domart	2	Saint-Léger-lès-Domart	1016	50.05208	2.14067	325
+leger les rebais	1	Saint-Léger-sur-Dheune	1025	46.84548	4.63607	312
+leger les vignes	2	Saint-Léger-les-Vignes	1021	47.13576	-1.73166	310
+leger sous cholet	2	Saint-Léger-sous-Cholet	1021	47.09339	-0.91031	345
+leger sur dheune	2	Saint-Léger-sur-Dheune	1025	46.84548	4.63607	312
+leger sur roanne	2	Saint-Léger-sur-Roanne	1020	46.04174	3.99644	301
+legeven	1	Léguevin	1027	43.60028	1.23236	384
+legged cross	2	Three Legged Cross	1038	50.85	-1.88333	318
+leggiuno	0	Leggiuno	1466	45.87588	8.62063	348
+legh	2	High Legh	1038	53.35139	-2.4538	306
+leghorn	1	Livorno	1470	43.54427	10.32615	520
+legian	0	Legian	1310	-8.70415	115.17028	400
+legianum	1	Laion	1468	46.60809	11.56559	294
+legier la chiesaz	2	St-Légier-La Chiésaz	549	46.47227	6.87366	100
+legiin goliin horshoo	1	Hatansuudal	2124	44.54595	100.82788	100
+legin	1	Riđica	2776	45.99088	19.10635	350
+legin golin khorsho	1	Hatansuudal	2124	44.54595	100.82788	100
+legin golin yurt	1	Hatansuudal	2124	44.54595	100.82788	100
+legionari	2	Ronchi dei Legionari	1464	45.82735	13.50417	408
+legionovas	1	Legionowo	2572	52.40149	20.92664	471
+legionovo	1	Legionowo	2572	52.40149	20.92664	471
+legionowo	0	Legionowo	2572	52.40149	20.92664	471
+leglemal	2	Tocob Leglemal	2274	17.23389	-92.37833	332
+leglijhe	1	Léglise	256	49.79985	5.53652	359
+leglise	0	Léglise	256	49.79985	5.53652	359
+legliz	1	Léglise	256	49.79985	5.53652	359
+legnago	0	Legnago	1462	45.19365	11.30227	434
+legnano	0	Legnano	1466	45.59788	8.91506	476
+	2	San Giorgio Su Legnano	1466	45.57377	8.91374	383
+legnaro	0	Legnaro	1462	45.34238	11.96482	383
+legneg	1	Ligné	1021	47.41148	-1.37796	351
+legnica	0	Legnica	2582	51.21006	16.1619	503
+legnicja	1	Legnica	2582	51.21006	16.1619	503
+legnickie pole	0	Legnickie Pole	2582	51.14419	16.24208	312
+legno	2	Ponte di Legno	1466	46.25896	10.51048	312
+legokgwe	1	Oakley	3846	-24.92682	31.22888	408
+legonda	1	Winfield	3623	37.23975	-96.99559	409
+legonovo	1	Legionowo	2572	52.40149	20.92664	471
+legorreta	0	Legorreta	960	43.08464	-2.15017	314
+legowo	0	Łęgowo	2581	54.22641	18.64277	346
+legrad	0	Legrad	1247	46.2975	16.85667	294
+legrada	0	Legrada	2551	7.6333	123.3045	360
+legua	2	Media Legua	963	40.41189	-3.65682	394
+	2	Ixtahuiata (La Legua)	2272	19.84389	-97.33556	312
+legua reynoso	2	Carmen De La Legua Reynoso	2514	-12.05354	-77.09802	462
+legua san jacinto	2	La Legua - San Jacinto	2499	-5.23584	-80.65928	388
+legueito	1	Lequeitio	2285	25.84631	-103.27897	328
+leguevin	0	Léguevin	1027	43.60028	1.23236	384
+leguizamo	1	Puerto Leguízamo	657	-0.19337	-74.78189	430
+leguzzano	2	San Vito di Leguzzano	1462	45.68494	11.38872	351
+leh	0	Leh	1361	34.16504	77.58402	457
+	1	Le Havre	1023	49.49346	0.10785	527
+leh mars	1	Le Mars	3648	42.79416	-96.16558	399
+leh sjuur	1	Le Sueur	3649	44.46135	-93.91524	360
+leha	1	Leh	1361	34.16504	77.58402	457
+lehacenii tautului	1	Prypruttya	3609	48.25521	26.16782	335
+lehageshamah	1	Shoresh	1332	31.79711	35.06525	315
+lehagshama	1	Shoresh	1332	31.79711	35.06525	315
+lehaj	1	Lékhaio	1123	37.93279	22.85002	343
+lehaja	1	Lékhaio	1123	37.93279	22.85002	343
+lehap	1	Lchap	85	40.45569	45.07507	306
+lehavim	0	Lehavim	1334	31.37284	34.81619	381
+lehavot haviva	1	Lahavot H̱aviva	1335	32.39466	35.0088	301
+lehawim	1	Lehavim	1334	31.37284	34.81619	381
+lehbab	1	Lahbab	7	25.03763	55.59135	473
+lehbanon	1	Lebanon	3634	37.6806	-92.66379	417
+	1	Lebanon	3637	40.64177	-74.836	323
+lehe	0	Lehe	756	54.34143	9.02374	307
+lehe kol	1	Detern	754	53.21144	7.66269	343
+lehempti	1	Nek’emtē	967	9.08333	36.55	519
+lehesten	0	Lehesten	744	50.98333	11.58333	332	50.98° N 11.58° E
+	0	Lehesten	744	50.47427	11.45215	317	50.47° N 11.45° E
+lehewtown	1	Front Royal	3619	38.91817	-78.19444	418
+lehi	0	Lehi	3658	40.39162	-111.85077	477
+lehi city	1	Lehi	3658	40.39162	-111.85077	477
+lehi junction	1	Lehi	3658	40.39162	-111.85077	477
+lehigh	1	Lehigh Acres	3621	26.62535	-81.6248	494
+	1	Palmerton	3639	40.8014	-75.6119	373
+lehigh acres	0	Lehigh Acres	3621	26.62535	-81.6248	494
+lehigh valley	1	Coplay	3639	40.6701	-75.49546	351
+lehighton	0	Lehighton	3639	40.8337	-75.7138	373
+lehjjan	1	Leiyang	623	26.40238	112.85908	511
+lehjk arbor	1	Lake Arbor	3626	38.90789	-76.82969	399
+lehjk dzhehksan	1	Lake Jackson	3618	29.03386	-95.43439	444
+lehjk dzhekso	1	Lake Jackson	3618	29.03386	-95.43439	444
+lehjk ehlmo	1	Lake Elmo	3649	44.9958	-92.87938	393
+lehjk komo	1	Lake Como	3637	40.15984	-74.02819	325
+lehjk kristal	1	Lake Crystal	3649	44.1058	-94.21885	340
+lehjk lotavana	1	Lake Lotawana	3634	38.92306	-94.24411	331
+lehjk mills	1	Lake Mills	3648	43.4194	-93.53327	332
+lehjk ozark	1	Lake Ozark	3634	38.19864	-92.6388	325
+lehjk park	1	Lake Park	3648	43.45552	-95.32083	306
+lehjk shor	1	Lake Shore	3626	39.10705	-76.48496	429
+	1	Lake Shore	3649	46.48552	-94.36056	301
+lehjk siti	1	Lake City	3649	44.44968	-92.2682	370
+	1	Lake City	3648	42.26748	-94.73387	323
+	1	Lake City	3659	38.03	-107.31533	258
+lehjk telemark	1	Lake Telemark	3637	40.95677	-74.49793	310
+lehjk vju	1	Lake View	3648	42.31165	-95.05332	305
+lehjkfild	1	Lakefield	3649	43.67746	-95.17166	322
+lehjkkhjorst	1	Lakehurst	3637	40.01456	-74.31126	343
+lehjkland	1	Lakeland	3649	44.95636	-92.76576	327
+lehjklehnd	1	Lakeland	3621	28.03947	-81.9498	502
+lehjksajd	1	Lakeside	3665	43.57567	-124.17511	324
+lehjkshair	1	Lakeshire	3634	38.53866	-90.33512	316
+lehjkvill	1	Lakeville	3649	44.64969	-93.24272	478
+lehjkvju	1	Lakeview	3665	42.18877	-120.34579	336
+lehjkvud	1	Lakewood	3659	39.70471	-105.08137	518
+	1	Lakewood	3637	40.09789	-74.21764	473
+	1	Lakewood	3627	41.48199	-81.79819	470
+lehjnsborou	1	Lanesborough	3642	42.51731	-73.22816	348
+lehjnsburg	1	Laingsburg	3644	42.89031	-84.35136	311
+lehjsehstehr	1	Leicester	3642	42.24593	-71.90868	404
+lehjsur noll	1	Leisure Knoll	3637	40.01901	-74.29209	340
+lehjsur villadzh	1	Leisure Village	3637	40.04262	-74.18486	364
+lehjsur villadzh ist	1	Leisure Village East	3637	40.03012	-74.16431	363
+lehjsur villadzh vehst pajn lehjk park	1	Leisure Village West-Pine Lake Park	3637	40.00416	-74.26629	354
+lehjsurtaun	1	Leisuretowne	3637	39.89234	-74.7021	356
+lehjtchfild	1	Leitchfield	3624	37.48005	-86.29386	384
+lehklend ehjr fors bejs	1	Lackland Air Force Base	3618	29.38663	-98.61797	370
+lehksajd park	1	Lakeside Park	3624	39.03562	-84.56911	345
+lehliu	0	Lehliu	2769	44.46667	26.81667	347
+	1	Lehliu-Gară	2769	44.43333	26.85	382
+lehliu gara	0	Lehliu-Gară	2769	44.43333	26.85	382
+lehliul	1	Lehliu	2769	44.46667	26.81667	347
+lehman	2	Mount Lehman	467	49.11667	-122.38333	320
+lehmen	0	Lehmen	749	50.28333	7.45	317
+lehmkuhlen	0	Lehmkuhlen	756	54.23333	10.36667	317
+lehndorf	0	Lehndorf	754	52.27625	10.47924	339
+	2	Alt - Lehndorf	754	52.26856	10.48035	282
+lehng lehng	1	Lang Lang	156	-38.26605	145.5621	289
+lehngli park	1	Langley Park	3626	38.98872	-76.98136	427
+lehngston	1	Langston	3638	35.94505	-97.25531	326
+lehnice	0	Lehnice	3177	48.05577	17.46337	349
+	1	Legnica	2582	51.21006	16.1619	503
+lehnkhem	1	Lanham	3626	38.96875	-76.8634	401
+lehnoks	1	Lenox	3648	40.88165	-94.56191	314
+lehnshujczjan	1	Lengshuijiang	623	27.68806	111.42944	530
+lehnsing	1	Lansing	3644	42.73253	-84.55553	505
+lehon	0	Léhon	1022	48.44432	-2.04578	343
+lehonium	1	Léhon	1022	48.44432	-2.04578	343
+lehota	0	Lehota	3179	48.31157	17.98948	335
+	2	Mnichova Lehota	3180	48.83565	18.06074	309
+lehota pod vtacnikom	0	Lehota pod Vtáčnikom	3180	48.69138	18.59944	358
+lehragaga	0	Lehragaga	1383	29.94265	75.80144	435
+lehrberg	0	Lehrberg	747	49.34568	10.51101	349
+lehre	0	Lehre	754	52.32793	10.66899	407
+lehrensteinsfeld	0	Lehrensteinsfeld	748	49.13111	9.32722	330
+lehrte	0	Lehrte	754	52.37193	9.97919	464
+lehshan	1	Leshan	614	29.56227	103.76386	582
+lehslaj	1	Leslie	3644	42.45143	-84.43247	327
+lehster prehjraj	1	Lester Prairie	3649	44.88385	-94.04164	323
+lehtisaari	0	Lehtisaari	989	60.17972	24.85167	280
+lehuntze	1	Lahonce	1015	43.4825	-1.39112	331
+lehurutshe	0	Lehurutshe	3843	-25.4812	25.96508	392
+lehututu	0	Lehututu	437	-23.915	21.83	329
+lehviston	1	Lewiston	3649	43.98441	-91.86932	320
+lei	0	Lei	1457	40.30641	8.91858	274
+	1	Almería	947	36.83814	-2.45974	529
+	2	Shek Lei	1211	22.36613	114.13982	450
+lei chau estate	2	Ap Lei Chau Estate	1201	22.24473	114.15052	408
+lei cheng uk estate	0	Lei Cheng Uk Estate	1202	22.33937	114.15921	405
+lei chou	1	Leizhou	634	20.91932	110.07885	100
+lei chou chen	1	Leizhou	634	20.91932	110.07885	100
+lei king wan	0	Lei King Wan	1209	22.28389	114.22328	381
+lei palus	1	Althen-des-Paluds	1026	44.00405	4.95861	333
+lei pei	1	Lianjiang	634	21.64673	110.28172	613	Zhanjiang Shi
+	1	Suicheng	634	21.37951	110.25052	100
+lei penas	1	Les Pennes-Mirabeau	1026	43.41012	5.30838	430
+lei penas de mirabeu	1	Les Pennes-Mirabeau	1026	43.41012	5.30838	430
+lei po	1	Jincheng	614	28.26648	103.56838	100	Liangshan Yizu Zizhizhou
+lei po hsien	1	Jincheng	614	28.26648	103.56838	100	Liangshan Yizu Zizhizhou
+lei santas	1	Saintes-Maries-de-la-Mer	1026	43.45214	4.42913	337
+lei santei marias de la mar	1	Saintes-Maries-de-la-Mer	1026	43.45214	4.42913	337
+lei talhadas	1	Taillades	1026	43.83762	5.08951	328
+lei to chi	1	Racaka	609	31.4	96.51667	100
+lei tung	0	Lei Tung	1201	22.24052	114.15757	442
+lei tung estate	0	Lei Tung Estate	1201	22.24115	114.15523	427
+lei wu chi	1	Racaka	609	31.4	96.51667	100
+lei wu chi tsung	1	Racaka	609	31.4	96.51667	100
+lei wu tsung	1	Racaka	609	31.4	96.51667	100
+lei yang hsien	1	Leiyang	623	26.40238	112.85908	511
+lei yue mun	0	Lei Yue Mun	634	22.51872	113.89708	392
+leiah	1	Layyah	2564	30.96128	70.93904	518
+leianokladi	1	Lianokládhion	1127	38.91655	22.30336	304
+leianovergi	1	Lianovérgi	1132	40.63526	22.5082	313
+leianovergion	1	Lianovérgi	1132	40.63526	22.5082	313
+leiauny	1	Leipalingis	1812	54.09091	23.8587	319
+leiba	0	Leiba	613	33.79086	105.03795	397
+leiben	0	Leiben	143	48.24628	15.2746	289
+leibertingen	0	Leibertingen	748	48.04263	9.01308	336
+leibitz	1	Ľubica	3174	49.11667	20.45	366
+leiblfing	0	Leiblfing	747	48.77565	12.51793	359
+leibnitz	0	Leibnitz	145	46.78161	15.53836	398
+leibnitz stiria	1	Leibnitz	145	46.78161	15.53836	398
+leibnitz styria	1	Leibnitz	145	46.78161	15.53836	398
+leibo	1	Jincheng	614	28.26648	103.56838	100	Liangshan Yizu Zizhizhou
+leibstadt	0	Leibstadt	542	47.5879	8.17611	311
+leicester	0	Leicester	1038	52.6386	-1.13169	557
+	0	Leicester	3642	42.24593	-71.90868	404
+	0	Leicester	3654	43.86673	-73.10789	305
+leicester center	1	Leicester	3642	42.24593	-71.90868	404
+leicester corners	1	Leicester	3654	43.86673	-73.10789	305
+leicester forest east	0	Leicester Forest East	1038	52.62497	-1.21827	414
+leicester four corners	1	Leicester	3654	43.86673	-73.10789	305
+leicesti	0	Leicești	2761	45.09586	24.86108	302
+leicestria	1	Leicester	1038	52.6386	-1.13169	557
+leicheng	0	Leicheng	634	20.91558	110.08371	100
+	1	Leizhou	634	20.91932	110.07885	100
+leicheng jiedao	1	Leicheng	634	20.91558	110.08371	100
+leichhardt	0	Leichhardt	155	-33.88341	151.15625	386
+	0	Leichhardt	154	-27.62279	152.73373	329
+leichlinga	1	Leichlingen	751	51.10628	7.01873	445
+leichlingen	0	Leichlingen	751	51.10628	7.01873	445
+leida	1	Leiden	2408	52.15833	4.49306	508
+leiden	0	Leiden	2408	52.15833	4.49306	508
+leidenas	1	Leiden	2408	52.15833	4.49306	508
+leidene	1	Leiden	2408	52.15833	4.49306	508
+leiderdorp	0	Leiderdorp	2408	52.15833	4.52917	441
+leidersbach	0	Leidersbach	747	49.90139	9.22167	370
+leidong	0	Leidong	616	25.91396	109.34042	396
+leidsche rijn	0	Leidsche Rijn	2416	52.09497	5.04613	439
+leidsebuurt noordoost	0	Leidsebuurt-Noordoost	2409	52.36312	4.885	275
+leie	1	Leiden	2408	52.15833	4.49306	508
+	2	Petegem-aan-de-Leie	255	50.96667	3.53333	401
+	2	Beveren-Leie	255	50.87538	3.34034	373
+	2	Machelen-aan-de-Leie	255	50.95973	3.49046	362
+leien	1	Leiden	2408	52.15833	4.49306	508
+leifear	0	Leifear	1327	54.83194	-7.48361	321
+leifeng	0	Leifeng	623	28.2	112.84611	445
+leifer	1	Leiferde	754	52.20445	10.50842	328
+leiferde	0	Leiferde	754	52.20445	10.50842	328
+leifers	1	Laives	1468	46.42679	11.33841	403
+leifors	1	Laives	1468	46.42679	11.33841	403
+leigh	0	Leigh	1038	53.49642	-2.51973	464	Borough of Wigan
+	0	Leigh	2454	-36.28333	174.81667	355
+	0	Leigh	1038	51.61667	-1.9	100	Wiltshire
+	1	Leigh-on-Sea	1038	51.54297	0.64905	100
+	2	North Leigh	1038	51.81432	-1.44144	319
+leigh i stor manchester	1	Leigh	1038	53.49642	-2.51973	464	Borough of Wigan
+leigh on sea	0	Leigh-on-Sea	1038	51.54297	0.64905	100
+leighs	2	Great Leighs	1038	51.82761	0.5064	343
+leighton buzzard	0	Leighton Buzzard	1038	51.91722	-0.65802	463
+leighton hill	0	Leighton Hill	1208	22.2761	114.18398	446
+leignon	0	Leignon	256	50.26861	5.11045	335
+leigoi	1	Leipsoí	1128	37.28333	26.76667	100
+leihof muehlebach	1	Wädenswil / Leihof-Mühlebach	543	47.22364	8.67149	296
+leihof muhlebach	1	Wädenswil / Leihof-Mühlebach	543	47.22364	8.67149	296
+leik	2	Man Ga leik	2102	16.48219	95.9649	344
+leik plesidas	1	Lake Placid	3645	44.27962	-73.98198	339
+leikgount	1	Lakewood	3627	41.48199	-81.79819	470
+leiklandas	1	Lakeland	3621	28.03947	-81.9498	502
+leiklande	1	Lakeland	3621	28.03947	-81.9498	502
+leiklant	1	Lakeland	3621	28.03947	-81.9498	502
+leikplesida	1	Lake Placid	3645	44.27962	-73.98198	339
+leikslipas	1	Leixlip	1329	53.36583	-6.49556	419
+leikvuda ohaio stats	1	Lakewood	3627	41.48199	-81.79819	470
+leilani ehstejts	1	Leilani Estates	3667	19.46972	-154.91778	320
+leilani estates	0	Leilani Estates	3667	19.46972	-154.91778	320
+leim an bhradain	1	Leixlip	1329	53.36583	-6.49556	419
+leim an mhadaidh	1	Limavady	1040	55.05045	-6.95074	405
+leimatua	0	Leimātu'a	3447	-18.59964	-173.98121	316
+leimbach	0	Leimbach	744	50.81667	10.2	328
+	2	Zürich (Kreis 2) / Unter-Leimbach	543	47.33362	8.51433	315
+	2	Zürich (Kreis 2) / Mittel-Leimbach	543	47.32538	8.51391	298
+leimen	0	Leimen	748	49.34737	8.68733	443
+leimersheim	0	Leimersheim	749	49.12421	8.34531	342
+leimuiden	0	Leimuiden	2408	52.22417	4.66944	302
+leinburg	0	Leinburg	747	49.45167	11.31	381
+leinefelde worbis	0	Leinefelde-Worbis	744	51.38796	10.3262	414
+leinesfjorden	0	Leinesfjorden	2427	67.77548	15.01545	100
+leinfelden echterdingen	0	Leinfelden-Echterdingen	748	48.69406	9.16809	461
+leingarten	0	Leingarten	748	49.14639	9.11694	402
+leinhausen	0	Leinhausen	754	52.39854	9.67054	326
+leini	0	Leini	1467	45.18275	7.71422	414
+leinito	1	Lemito	1314	0.5424	121.5713	100
+leinola	0	Leinola	984	61.487	23.916	302
+leinshan	1	Lianshan	631	40.76432	120.85327	550
+leinster	0	Leinster	151	-27.92028	120.6967	313
+leinten	1	Leiden	2408	52.15833	4.49306	508
+leintz gatzaga	0	Leintz-Gatzaga	960	42.98684	-2.56851	100
+leinzell	0	Leinzell	748	48.84941	9.8775	335
+leioa	0	Leioa	960	43.32686	-2.98884	449
+leipalinges	1	Leipalingis	1812	54.09091	23.8587	319
+leipalingio	1	Leipalingis	1812	54.09091	23.8587	319
+leipalingis	0	Leipalingis	1812	54.09091	23.8587	319
+leipciga	1	Leipzig	745	51.33962	12.37129	570
+leipcigas	1	Leipzig	745	51.33962	12.37129	570
+leipheim	0	Leipheim	747	48.45004	10.22278	383
+leipoting	1	Jincheng	614	28.26648	103.56838	100	Liangshan Yizu Zizhizhou
+leipsia	1	Leipzig	745	51.33962	12.37129	570
+leipsic	0	Leipsic	3627	41.09838	-83.98467	331
+leipsic station	1	Cheswold	3620	39.21928	-75.58576	315
+leipsig	1	Leipsic	3627	41.09838	-83.98467	331
+leipsoi	0	Leipsoí	1128	37.28333	26.76667	100
+leipzig	0	Leipzig	745	51.33962	12.37129	570
+	1	Serpneve	3591	46.30452	29.01519	325
+leirado	2	Quintela de Leirado	962	42.13967	-8.10126	291
+leirbeart	1	Larbert	1039	56.02246	-3.82872	398
+leirbert	1	Larbert	1039	56.02246	-3.82872	398
+leiri	0	Leiri	988	61.05583	28.17787	306
+leiria	0	Leiria	2678	39.74362	-8.80705	511
+	2	Vieira de Leiria	2678	39.86945	-8.93238	376
+leirsund	0	Leirsund	2428	59.99682	11.08746	307
+leirvik	0	Leirvik	2422	59.77977	5.50051	415
+	0	Leirvík	1009	62.20992	-6.69284	302
+	1	Lerwick	1039	60.15339	-1.14427	383
+leirvikas	1	Leirvík	1009	62.20992	-6.69284	302
+leisach	0	Leisach	149	46.8125	12.74861	274
+leiscester	1	Leicester	1038	52.6386	-1.13169	557
+leisnig	0	Leisnig	745	51.15743	12.9279	384
+leisniga	1	Leisnig	745	51.15743	12.9279	384
+leissling	0	Leißling	752	51.1826	11.90954	319
+leiston	0	Leiston	1038	52.20611	1.57757	381
+leisur knoll	1	Leisure Knoll	3637	40.01901	-74.29209	340
+leisur vorld	1	Leisure World	3626	39.1023	-77.06898	394
+leisure city	0	Leisure City	3621	25.49539	-80.42922	442
+leisure knoll	0	Leisure Knoll	3637	40.01901	-74.29209	340
+leisure village	0	Leisure Village	3637	40.04262	-74.18486	364
+leisure village east	0	Leisure Village East	3637	40.03012	-74.16431	363
+leisure village west pine lake park	0	Leisure Village West-Pine Lake Park	3637	40.00416	-74.26629	354
+leisure village west pine lake park cdp	1	Leisure Village West-Pine Lake Park	3637	40.00416	-74.26629	354
+leisure world	0	Leisure World	3626	39.1023	-77.06898	394
+	1	Rossmoor	3656	33.78557	-118.08506	401
+leisure world cdp	1	Leisure World	3626	39.1023	-77.06898	394
+leisure world census designated place	1	Leisure World	3626	39.1023	-77.06898	394
+leisure world of maryland	1	Leisure World	3626	39.1023	-77.06898	394
+leisuretaune	1	Leisuretowne	3637	39.89234	-74.7021	356
+leisuretowne	0	Leisuretowne	3637	39.89234	-74.7021	356
+leitao	2	Mato Leitão	380	-29.52444	-52.12861	369
+	2	Achada Leitão	714	15.097	-23.618	301
+leitaunas	1	Laytown	1329	53.68194	-6.23917	404
+leitchfield	0	Leitchfield	3624	37.48005	-86.29386	384
+leitchfild	1	Leitchfield	3624	37.48005	-86.29386	384
+leitchs station	1	Cold Spring	3624	39.02173	-84.43994	379
+leite	2	Benedito Leite	362	-7.22278	-44.55833	374
+	2	Fruta de Leite	378	-16.11695	-42.52811	367
+leitendorf	0	Leitendorf	145	47.36667	15.08333	316
+leitersdorf	1	Leitersdorf im Raabtal	145	46.94182	15.93365	288
+leitersdorf im raabtal	0	Leitersdorf im Raabtal	145	46.94182	15.93365	288
+leith hatfield	0	Leith-Hatfield	3639	39.87744	-79.73133	341
+leith hatfield cdp	1	Leith-Hatfield	3639	39.87744	-79.73133	341
+leitha	2	Bruck an der Leitha	143	48.0242	16.7757	389
+	2	Neufeld an der Leitha	146	47.86558	16.37856	356
+	2	Wimpassing an der Leitha	146	47.91667	16.43333	323
+	2	Götzendorf an der Leitha	143	48.01667	16.58333	322
+	2	Trautmannsdorf an der Leitha	143	48.02357	16.63266	298
+leithaberge	2	Hof am Leithaberge	143	47.95	16.58333	323
+	2	Au am Leithaberge	143	47.92296	16.55794	299
+leithagebirge	2	Mannersdorf am Leithagebirge	143	47.96667	16.6	355
+	2	Sankt Georgen am Leithagebirge	146	47.85	16.55	315
+leithaprodersdorf	0	Leithaprodersdorf	146	47.93348	16.47915	310
+leitir ceanainn	1	Letterkenny	1327	54.95	-7.73333	435
+leitmeritz	1	Litoměřice	738	50.53348	14.1318	439
+leitomischl	1	Litomyšl	743	49.86809	16.31298	402
+leitonstooun	1	Leytonstone	1038	51.56856	0.00768	444
+leitora	1	Lectoure	1027	43.93431	0.62116	366
+leitowitz	1	Litvínovice	736	48.96207	14.45146	345
+leitring	0	Leitring	145	46.77957	15.55915	357
+leitza	0	Leitza	958	43.08333	-1.91667	100
+leitzersdorf	0	Leitzersdorf	143	48.41918	16.24513	279
+leitzkau	0	Leitzkau	752	52.05818	11.95203	306
+leiva	0	Leiva	650	1.93497	-77.30634	391
+	0	Leiva	961	42.50281	-3.04701	245
+	1	Villa de Leyva	642	5.63413	-73.52438	371
+leivadia	1	Livadeiá	1127	38.43616	22.87665	433
+	1	Livádia	727	34.95515	33.62734	373
+leivanɔː ipa	1	Liebenau	754	52.60362	9.09719	360
+leivi	0	Leivi	1465	44.35344	9.31074	335
+leivinstoun	1	Livingston	1039	55.90288	-3.52261	475
+leivonmaeki	0	Leivonmäki	993	61.91198	26.12796	306
+leivonmaki	0	Leivonmäki	993	61.91198	26.12796	306
+leivuons	1	Līvāni	1859	56.35431	26.17579	383
+leiwang	0	Leiwang	613	34.05084	105.14418	405
+leiwen	0	Leiwen	749	49.81667	6.88333	317
+leiwuqi xian	1	Racaka	609	31.4	96.51667	100
+leixample	1	Eixample	964	41.38896	2.16179	513
+	2	la Nova Esquerra de l'Eixample	964	41.38309	2.149	446
+	2	Dreta de l'Eixample	964	41.39606	2.16688	434
+	2	l'Antiga Esquerra de l'Eixample	964	41.38939	2.15517	432
+leixlip	0	Leixlip	1329	53.36583	-6.49556	419
+leiyang	0	Leiyang	623	26.40238	112.85908	511
+	0	Leiyang	617	30.12043	116.68292	100
+leiza	1	Leitza	958	43.08333	-1.91667	100
+leizbingz	1	Laibin	633	23.74743	109.22222	596
+leizhou	0	Leizhou	634	20.91932	110.07885	100
+lej	1	Leipzig	745	51.33962	12.37129	570
+	1	Lei	1457	40.30641	8.91858	274
+lejakh	1	Layyah	2564	30.96128	70.93904	518
+lejamani	0	Lejamaní	1229	14.36681	-87.7072	376
+lejanias	0	Lejanías	652	3.52762	-74.02335	402
+lejda	1	Leiden	2408	52.15833	4.49306	508
+lejdehn	1	Leiden	2408	52.15833	4.49306	508
+lejden	1	Leiden	2408	52.15833	4.49306	508
+lejdeni	1	Leiden	2408	52.15833	4.49306	508
+lejderdorp	1	Leiderdorp	2408	52.15833	4.52917	441
+lejderdorpe	1	Leiderdorp	2408	52.15833	4.52917	441
+lejdi lejk	1	Lady Lake	3621	28.91749	-81.92286	417
+lejdismit	1	Ladysmith	467	48.99016	-123.81699	393
+	1	Ladysmith	3647	45.46302	-91.10404	350
+lejgill	1	Layhill	3626	39.09233	-77.04442	371
+lejk alfred	1	Lake Alfred	3621	28.09196	-81.72341	374
+lejk andes	1	Lake Andes	3646	43.15638	-98.54147	293
+lejk arbor	1	Lake Arbor	3626	38.90789	-76.82969	399
+lejk aroukhed	1	Lake Arrowhead	3656	34.24834	-117.18921	409
+	1	Lake Arrowhead	3643	43.66369	-70.73478	349
+lejk arsur	1	Lake Arthur	3625	30.08076	-92.67153	344
+lejk barkroft	1	Lake Barcroft	3619	38.84789	-77.15581	398
+lejk barrington	1	Lake Barrington	3633	42.21252	-88.15258	370
+lejk batler	1	Lake Butler	3621	28.501	-81.568	419	Orange County
+	1	Lake Butler	3621	30.02274	-82.33956	327	Union County
+lejk belveder estejts	1	Lake Belvedere Estates	3621	26.68923	-80.13338	352
+lejk belveder istejts	1	Lake Belvedere Estates	3621	26.68923	-80.13338	352
+lejk belvidir estejts	1	Lake Belvedere Estates	3621	26.68923	-80.13338	352
+lejk blaf	1	Lake Bluff	3633	42.27891	-87.83424	375
+lejk blaff	1	Lake Bluff	3633	42.27891	-87.83424	375
+lejk braunvud	1	Lake Brownwood	3618	31.824	-99.099	319
+lejk charls	1	Lake Charles	3625	30.21309	-93.2044	488
+lejk charlz	1	Lake Charles	3625	30.21309	-93.2044	488
+lejk dabi	1	Lake Darby	3627	39.95728	-83.2288	366
+lejk dalas	1	Lake Dallas	3618	33.11929	-97.02556	390
+lejk dalekarlia	1	Lake Dalecarlia	3622	41.33087	-87.39476	314
+lejk dalekarlija	1	Lake Dalecarlia	3622	41.33087	-87.39476	314
+lejk dallas	1	Lake Dallas	3618	33.11929	-97.02556	390
+lejk danlap	1	Lake Dunlap	3618	29.67578	-98.07223	329
+lejk darbi	1	Lake Darby	3627	39.95728	-83.2288	366
+lejk delton	1	Lake Delton	3647	43.60109	-89.79374	347
+lejk dzekson	1	Lake Jackson	3618	29.03386	-95.43439	444
+lejk dzenova	1	Lake Geneva	3647	42.59168	-88.43343	389
+lejk dzhaksun	1	Lake Jackson	3618	29.03386	-95.43439	444
+lejk dzhekson	1	Lake Jackson	3618	29.03386	-95.43439	444
+lejk dzheniva	1	Lake Geneva	3647	42.59168	-88.43343	389
+lejk dzhunalaska	1	Lake Junaluska	3636	35.52788	-82.95958	344
+lejk ehlmo	1	Lake Elmo	3649	44.9958	-92.87938	393
+lejk ehlsinor	1	Lake Elsinore	3656	33.66808	-117.32726	479
+lejk ehrroukhed	1	Lake Arrowhead	3656	34.24834	-117.18921	409
+	1	Lake Arrowhead	3643	43.66369	-70.73478	349
+lejk elmo	1	Lake Elmo	3649	44.9958	-92.87938	393
+lejk elsinor	1	Lake Elsinore	3656	33.66808	-117.32726	479
+lejk elzinor	1	Lake Elsinore	3656	33.66808	-117.32726	479
+lejk eri bich	1	Lake Erie Beach	3645	42.62423	-79.06698	359
+lejk errouged	1	Lake Arrowhead	3656	34.24834	-117.18921	409
+	1	Lake Arrowhead	3643	43.66369	-70.73478	349
+lejk fenton	1	Lake Fenton	3644	42.84614	-83.70773	375
+lejk forehst	1	Lake Forest	3656	33.64697	-117.68922	492
+lejk forest	1	Lake Forest	3656	33.64697	-117.68922	492
+	1	Lake Forest	3633	42.25863	-87.84063	429
+lejk forest park	1	Lake Forest Park	3663	47.75676	-122.28096	412
+lejk forist	1	Lake Forest	3633	42.25863	-87.84063	429
+lejk gavasu siti	1	Lake Havasu City	3655	34.4839	-114.32245	473
+lejk gelen	1	Lake Helen	3621	28.98082	-81.23339	343
+lejk geritedzh	1	Lake Heritage	3639	39.80954	-77.18387	313
+lejk golidej	1	Lake Holiday	3633	41.61292	-88.67209	368
+lejk grouv	1	Lake Grove	3645	40.85288	-73.11511	405
+lejk in ze khills	1	Lake in the Hills	3633	42.18169	-88.33036	446
+lejk isabella	1	Lake Isabella	3656	35.61801	-118.47314	354
+	1	Lake Isabella	3644	43.64364	-84.99725	322
+lejk izabela	1	Lake Isabella	3656	35.61801	-118.47314	354
+lejk karmel	1	Lake Carmel	3645	41.46148	-73.67096	392
+lejk katerin	1	Lake Catherine	3633	42.47919	-88.13342	314
+lejk katrin	1	Lake Katrine	3645	41.98565	-73.98819	338
+	1	Lake Catherine	3633	42.47919	-88.13342	314
+lejk kemelot	1	Lake Camelot	3633	40.63065	-89.7421	323
+lejk khajavata	1	Lake Hiawatha	3637	40.8826	-74.38154	397
+lejk khalli	1	Lake Hallie	3647	44.87579	-91.44071	382
+lejk khamilton	1	Lake Hamilton	3630	34.42453	-93.09518	333
+	1	Lake Hamilton	3621	28.04446	-81.62785	313
+lejk khavasu siti	1	Lake Havasu City	3655	34.4839	-114.32245	473
+lejk khelen	1	Lake Helen	3621	28.98082	-81.23339	343
+lejk kheritidz	1	Lake Heritage	3639	39.80954	-77.18387	313
+lejk kheritidzh	1	Lake Heritage	3639	39.80954	-77.18387	313
+lejk kholidai	1	Lake Holiday	3633	41.61292	-88.67209	368
+lejk kholidej	1	Lake Holiday	3633	41.61292	-88.67209	368
+lejk khopatkong	1	Lake Hopatcong	3637	40.94843	-74.6171	396
+lejk kiova	1	Lake Kiowa	3618	33.57705	-97.01306	328
+lejk klark shors	1	Lake Clarke Shores	3621	26.64534	-80.07588	355
+lejk komo	1	Lake Como	3637	40.15984	-74.02819	325
+lejk koshkonong	1	Lake Koshkonong	3647	42.90973	-88.91955	308
+lejk kristal	1	Lake Crystal	3649	44.1058	-94.21885	340
+lejk lakengren	1	Lake Lakengren	3627	39.68843	-84.69347	353
+lejk latonka	1	Lake Latonka	3639	41.29039	-80.18129	301
+lejk lorejn	1	Lake Lorraine	3621	30.44159	-86.56523	385
+lejk lorrejn	1	Lake Lorraine	3621	30.44159	-86.56523	385
+lejk los andzeles	1	Lake Los Angeles	3656	34.61249	-117.82812	409
+lejk los andzheles	1	Lake Los Angeles	3656	34.61249	-117.82812	409
+lejk lotavana	1	Lake Lotawana	3634	38.92306	-94.24411	331
+lejk lur	1	Lake Lure	3636	35.4279	-82.20483	308
+lejk lusern	1	Lake Lucerne	3621	25.96509	-80.24144	396
+lejk luzern	1	Lake Luzerne	3645	43.31285	-73.83484	309
+lejk magdalin	1	Lake Magdalene	3621	28.07418	-82.47176	446
+lejk mak forest gills	1	Lake Mack-Forest Hills	3621	29.00074	-81.42397	301
+lejk mak forest khills	1	Lake Mack-Forest Hills	3621	29.00074	-81.42397	301
+lejk mak forist khils	1	Lake Mack-Forest Hills	3621	29.00074	-81.42397	301
+lejk mari	1	Lake Mary	3621	28.75888	-81.31784	420
+lejk mari ov richland	1	Lake Murray of Richland	3628	34.12048	-81.2645	374
+lejk marsel stillvater	1	Lake Marcel-Stillwater	3663	47.69263	-121.91513	311
+lejk marsel stillvoter	1	Lake Marcel-Stillwater	3663	47.69263	-121.91513	311
+lejk marsel stilvoter	1	Lake Marcel-Stillwater	3663	47.69263	-121.91513	311
+lejk mead	1	Lake Meade	3639	39.9851	-77.0372	341
+lejk meri	1	Lake Mary	3621	28.75888	-81.31784	420
+lejk michigan bich	1	Lake Michigan Beach	3644	42.22087	-86.36947	309
+lejk mid	1	Lake Meade	3639	39.9851	-77.0372	341
+lejk mills	1	Lake Mills	3647	43.08139	-88.91177	376
+	1	Lake Mills	3648	43.4194	-93.53327	332
+lejk mils	1	Lake Mills	3647	43.08139	-88.91177	376
+lejk mjurrej of richland	1	Lake Murray of Richland	3628	34.12048	-81.2645	374
+lejk mokhegan	1	Lake Mohegan	3645	41.31787	-73.84625	378
+lejk mokhigan	1	Lake Mohegan	3645	41.31787	-73.84625	378
+lejk mokhok	1	Lake Mohawk	3637	41.01843	-74.66016	400
+	1	Lake Mohawk	3627	40.66673	-81.19927	322
+lejk montezuma	1	Lake Montezuma	3655	34.63224	-111.77793	367
+lejk montisello	1	Lake Monticello	3619	37.9232	-78.33473	400
+lejk montiselo	1	Lake Monticello	3619	37.9232	-78.33473	400
+lejk morton beridejl	1	Lake Morton-Berrydale	3663	47.33251	-122.10286	401
+lejk morton berridejl	1	Lake Morton-Berrydale	3663	47.33251	-122.10286	401
+lejk morton berrijdejl	1	Lake Morton-Berrydale	3663	47.33251	-122.10286	401
+lejk nasimiento	1	Lake Nacimiento	3656	35.7283	-120.87963	338
+lejk nebagamon	1	Lake Nebagamon	3647	46.51494	-91.69991	303
+lejk norman of katavba	1	Lake Norman of Catawba	3636	35.5868	-80.95952	371
+lejk odessa	1	Lake Odessa	3644	42.78476	-85.13834	331
+lejk of te vuds	1	Lake of the Woods	3633	40.20642	-88.36867	347
+lejk of ze pajns	1	Lake of the Pines	3656	39.03962	-121.05661	359
+lejk of ze vuds	1	Lake of the Woods	3619	38.33422	-77.75969	386
+	1	Lake of the Woods	3655	34.16393	-109.98955	361
+	1	Lake of the Woods	3633	40.20642	-88.36867	347
+lejk orion	1	Lake Orion	3644	42.78448	-83.23966	349
+lejk osuego	1	Lake Oswego	3665	45.42067	-122.67065	459
+lejk osuehgo	1	Lake Oswego	3665	45.42067	-122.67065	459
+lejk osvigo	1	Lake Oswego	3665	45.42067	-122.67065	459
+lejk ov vuds	1	Lake of the Woods	3633	40.20642	-88.36867	347
+lejk ozark	1	Lake Ozark	3634	38.19864	-92.6388	325
+lejk panasoffki	1	Lake Panasoffkee	3621	28.777	-82.12	355
+lejk panorama	1	Lake Panorama	3648	41.71105	-94.39059	312
+lejk park	1	Lake Park	3621	26.80034	-80.06643	393
+	1	Lake Park	3636	35.08626	-80.63507	358
+	1	Lake Park	3648	43.45552	-95.32083	306
+lejk perdi	1	Lake Purdy	3617	33.43011	-86.68054	390
+lejk plehsid	1	Lake Placid	3645	44.27962	-73.98198	339
+	1	Lake Placid	3621	27.29834	-81.37124	334
+lejk plesant	1	Lake Pleasant	3645	43.4709	-74.41265	289
+lejk plesid	1	Lake Placid	3645	44.27962	-73.98198	339
+	1	Lake Placid	3621	27.29834	-81.37124	334
+lejk pokotopog	1	Lake Pocotopaug	3641	41.59843	-72.51037	354
+lejk providens	1	Lake Providence	3625	32.80499	-91.17098	357
+lejk ridz	1	Lake Ridge	3619	38.68789	-77.29776	461
+lejk ridzh	1	Lake Ridge	3619	38.68789	-77.29776	461
+lejk ripli	1	Lake Ripley	3647	43.00583	-88.98622	325
+lejk ronkonkoma	1	Lake Ronkonkoma	3645	40.8351	-73.13122	430
+lejk saksess	1	Lake Success	3645	40.77066	-73.71763	349
+lejk samerset	1	Lake Summerset	3633	42.45446	-89.38956	331
+lejk sammerset	1	Lake Summerset	3633	42.45446	-89.38956	331
+lejk san markos	1	Lake San Marcos	3656	33.12615	-117.20837	335
+lejk sarasota	1	Lake Sarasota	3621	27.29255	-82.4376	367
+lejk sent kroiks bich	1	Lake Saint Croix Beach	3649	44.9208	-92.76687	303
+lejk sent luis	1	Lake Saint Louis	3634	38.79755	-90.78568	416
+lejk seseshen	1	Lake Secession	3628	34.28455	-82.59457	304
+lejk sesession	1	Lake Secession	3628	34.28455	-82.59457	304
+lejk shor	1	Lake Shore	3626	39.10705	-76.48496	429
+	1	Lake Shore	3663	45.69067	-122.69093	382
+	1	Lake Shore	3649	46.48552	-94.36056	301
+lejk siseshon	1	Lake Secession	3628	34.28455	-82.59457	304
+lejk siti	1	Lake City	3621	30.18968	-82.63929	409
+	1	Lake City	3628	33.871	-79.75535	383
+	1	Lake City	3649	44.44968	-92.2682	370
+	1	Lake City	3639	42.01422	-80.34534	347
+	1	Lake City	3632	33.6065	-84.3352	344
+	1	Lake City	3630	35.81619	-90.43427	337
+	1	Rocky Top	3629	36.21786	-84.15465	325
+	1	Lake City	3648	42.26748	-94.73387	323
+	1	Lake City	3644	44.33529	-85.21505	293
+	1	Lake City	3659	38.03	-107.31533	258
+lejk stejshen	1	Lake Station	3622	41.57504	-87.23892	408
+lejk stikni	1	Lake Stickney	3663	47.87655	-122.26214	389
+lejk stivens	1	Lake Stevens	3663	48.0151	-122.06374	449
+lejk stivuns	1	Lake Stevens	3663	48.0151	-122.06374	449
+lejk sukses	1	Lake Success	3645	40.77066	-73.71763	349
+lejk tansi	1	Lake Tansi	3629	35.87285	-85.0544	358
+lejk telemark	1	Lake Telemark	3637	40.95677	-74.49793	310
+lejk uajli	1	Lake Wylie	3628	35.10848	-81.04285	395
+lejk uehjls	1	Lake Wales	3621	27.90141	-81.58591	419
+lejk uehrt korridor	1	Lake Worth Corridor	3621	26.61649	-80.10102	431
+lejk uoker	1	Lake Walker	3626	39.36961	-76.60434	299
+lejk vajldvud	1	Lake Wildwood	3656	39.23295	-121.20051	370
+lejk vakkamav	1	Lake Waccamaw	3636	34.31906	-78.50001	317
+lejk vazicha	1	Lake Wazeecha	3647	44.37108	-89.75651	343
+lejk vejls	1	Lake Wales	3621	27.90141	-81.58591	419
+lejk vijnonakh	1	Lake Wynonah	3639	40.59926	-76.16383	342
+lejk vildvud	1	Lake Wildwood	3656	39.23295	-121.20051	370
+lejk vilidz	1	Lake Village	3630	33.32873	-91.28178	341
+lejk villa	1	Lake Villa	3633	42.41697	-88.07397	395
+lejk villidzh	1	Lake Village	3630	33.32873	-91.28178	341
+lejk vinebago	1	Lake Winnebago	3634	38.8314	-94.35856	306
+lejk vinnebago	1	Lake Winnebago	3634	38.8314	-94.35856	306
+lejk viskonsin	1	Lake Wisconsin	3647	43.3736	-89.57568	362
+lejk visota	1	Lake Wissota	3647	44.92635	-91.30099	344
+lejk vissota	1	Lake Wissota	3647	44.92635	-91.30099	344
+lejk vju	1	Lake View	3617	33.28067	-87.1375	333
+	1	Lake View	3648	42.31165	-95.05332	305
+lejk vors	1	Lake Worth	3618	32.80485	-97.44502	368
+lejk vors bich	1	Lake Worth Beach	3621	26.61708	-80.07231	457
+lejk vort	1	Lake Worth Beach	3621	26.61708	-80.07231	457
+lejk zheneva	1	Lake Geneva	3647	42.59168	-88.43343	389
+lejk zurik	1	Lake Zurich	3633	42.19697	-88.09341	430
+lejkfild	1	Lakefield	3649	43.67746	-95.17166	322
+lejkgills	1	Lakehills	3618	29.60467	-98.94309	371
+lejkkhils	1	Lakehills	3618	29.60467	-98.94309	371
+lejkkhurst	1	Lakehurst	3637	40.01456	-74.31126	343
+lejkland	1	Lakeland	3621	28.03947	-81.9498	502
+	1	Lakeland	3629	35.23064	-89.74036	410
+	1	Lakeland	3632	31.04104	-83.07515	352
+	1	Lakeland	3645	43.09034	-76.24048	345
+	1	Lakeland	3649	44.95636	-92.76576	327
+lejkland khajlands	1	Lakeland Highlands	3621	27.95975	-81.95008	404
+lejkland nort	1	Lakeland North	3663	47.33343	-122.27695	411
+lejkland saut	1	Lakeland South	3663	47.27843	-122.28326	406
+lejkland vilidz	1	Lakeland Village	3656	33.63863	-117.34393	406
+lejklehnd	1	Lakeland	3629	35.23064	-89.74036	410
+	1	Lakeland	3626	39.25816	-76.6508	369
+	1	Lakeland	3632	31.04104	-83.07515	352
+	1	Lakeland	3645	43.09034	-76.24048	345
+lejklehnd saus	1	Lakeland South	3663	47.27843	-122.28326	406
+lejklehnd viladzh	1	Lakeland Village	3656	33.63863	-117.34393	406
+lejklend	1	Lakeland	3621	28.03947	-81.9498	502
+	1	Lakeland	3629	35.23064	-89.74036	410
+	1	Lakeland	3645	43.09034	-76.24048	345
+	1	Lakeland	3649	44.95636	-92.76576	327
+lejklend gajlends	1	Lakeland Highlands	3621	27.95975	-81.95008	404
+lejklend khajlends	1	Lakeland Highlands	3621	27.95975	-81.95008	404
+lejklend nort	1	Lakeland North	3663	47.33343	-122.27695	411
+lejklend saut	1	Lakeland South	3663	47.27843	-122.28326	406
+lejklend villedzh	1	Lakeland Village	3656	33.63863	-117.34393	406
+lejkon	1	Lacon	3633	41.02476	-89.4112	326
+lejkport	1	Lakeport	3656	39.04295	-122.91583	368
+lejks	1	Lakes	3662	61.60713	-149.30861	392
+lejks bi ze behj	1	Lakes by the Bay	3621	25.57233	-80.32533	406
+lejks ehntrans	1	Lakes Entrance	156	-37.86679	148.00159	369
+lejks of te for sizons	1	Lakes of the Four Seasons	3622	41.41032	-87.21309	385
+lejks of ze for seasons	1	Lakes of the Four Seasons	3622	41.41032	-87.21309	385
+lejksajd	1	Lakeside	3621	30.12996	-81.76815	449
+	1	Lakeside	3656	32.85727	-116.92225	432
+	1	Lakeside	3619	37.60765	-77.47693	407
+	1	Lakeside	3664	48.01939	-114.22457	343
+	1	Lakeside	3665	43.57567	-124.17511	324
+	1	Lakeside	3618	32.82235	-97.49335	314
+lejksajd park	1	Lakeside Park	3624	39.03562	-84.56911	345
+lejksajt	1	Lakesite	3629	35.20868	-85.1269	327
+lejkshir	1	Lakeshire	3634	38.53866	-90.33512	316
+lejkslip	1	Leixlip	1329	53.36583	-6.49556	419
+lejkud	1	Lakewood	3659	39.70471	-105.08137	518
+	1	Lakewood	3656	33.85363	-118.13396	491
+	1	Lakewood	3663	47.17176	-122.51846	478
+lejkvej	1	Lakeway	3618	30.36377	-97.97959	415
+lejkvil	1	Lakeville	3649	44.64969	-93.24272	478
+lejkvill	1	Lakeville	3649	44.64969	-93.24272	478
+lejkvju	1	Lakeview	3665	42.18877	-120.34579	336
+	1	Lakeview	3656	33.83863	-117.11809	333
+lejkvju estejts	1	Lakeview Estates	3632	33.70678	-84.03158	343
+lejkvud	1	Lakewood	3659	39.70471	-105.08137	518
+	1	Lakewood	3656	33.85363	-118.13396	491
+	1	Lakewood	3663	47.17176	-122.51846	478
+	1	Lakewood	3637	40.09789	-74.21764	473
+	1	Lakewood	3627	41.48199	-81.79819	470
+	1	Lakewood	3633	42.22919	-88.35509	359
+	1	Lakewood	3628	33.84683	-80.35008	348
+	1	Lakewood	3645	42.10422	-79.3331	347
+	1	Lakewood	3629	36.24311	-86.63555	336
+lejkvud park	1	Lakewood Park	3621	27.54309	-80.40227	405
+lejkvuju	1	Lakeview	3656	33.83863	-117.11809	333
+lejkvuju estejts	1	Lakeview Estates	3632	33.70678	-84.03158	343
+lejlani estejts	1	Leilani Estates	3667	19.46972	-154.91778	320
+lejm dir	1	Lame Deer	3664	45.62305	-106.6667	331
+lejmantaun	1	Laymantown	3619	37.36569	-79.85754	330
+lejmentaun	1	Laymantown	3619	37.36569	-79.85754	330
+lejngsburg	1	Laingsburg	3644	42.89031	-84.35136	311
+lejnsboro	1	Lanesborough	3642	42.51731	-73.22816	348
+lejoa	1	Leioa	960	43.32686	-2.98884	449
+lejona	1	Leioa	960	43.32686	-2.98884	449
+lejone	0	Lejone	1794	-29.10853	28.48807	334
+lejpalingis	1	Leipalingis	1812	54.09091	23.8587	319
+lejpcig	1	Leipzig	745	51.33962	12.37129	570
+lejpcyg	1	Leipzig	745	51.33962	12.37129	570
+lejpuny	1	Leipalingis	1812	54.09091	23.8587	319
+lejre	0	Lejre	767	55.60461	11.97477	354
+lejrija	1	Leiria	2678	39.74362	-8.80705	511
+lejsi	1	Lacey	3663	47.03426	-122.82319	467
+lejtanstoun	1	Leytonstone	1038	51.56856	0.00768	444
+lejtaun	1	Laytown	1329	53.68194	-6.23917	404
+lejton	1	Layton	3658	41.06022	-111.97105	487
+	1	Laton	3656	36.43328	-119.6868	326
+lejtonstoun	1	Leytonstone	1038	51.56856	0.00768	444
+lejtonvil	1	Laytonville	3656	39.68821	-123.48279	309
+lejtrep villedzh	1	Lathrup Village	3644	42.49642	-83.22271	362
+lejtrop	1	Lathrop	3656	37.8227	-121.27661	432
+	1	Lathrop	3634	39.54834	-94.32995	331
+lejtrup	1	Lathrup Village	3644	42.49642	-83.22271	362
+lejtun	1	Layton	3658	41.06022	-111.97105	487
+lejvon	1	Lavon	3618	33.02762	-96.43415	346
+lejvonmjaki	1	Leivonmäki	993	61.91198	26.12796	306
+lek	1	Labé	1108	11.31823	-12.28332	503
+	1	Leek	2414	53.1625	6.37639	429
+	2	Ban Hat Lek	3376	11.6557	102.907	374
+	2	Sak Lek	3349	16.50528	100.47103	100
+	2	Muak Lek	3367	14.65293	101.20037	100
+lek buang cui	1	Liupanshui	616	26.59444	104.83333	612
+lek soela	1	Leksula	1298	-3.7731	126.538	100
+lek yuen	2	Siu Lek Yuen	1206	22.38174	114.21256	476
+leka	1	Lockenhaus	146	47.40753	16.41623	305
+leka opatowska	0	Łęka Opatowska	2584	51.21231	18.1071	287
+lekaj	0	Lekaj	80	41.11444	19.60972	100
+lekana	0	Lékana	531	-2.32528	14.6	377
+lekania	1	Lékana	531	-2.32528	14.6	377
+lekanto	1	Lecanto	3621	28.85165	-82.4876	377
+lekarstvennoe	1	Likarstvenne	3586	44.94194	33.82229	310
+lekas	0	Lekas	72	40.60222	20.5125	100
+lekasi	1	Lekas	72	40.60222	20.5125	100
+lekat	1	Leucate	1027	42.91056	3.02944	355
+lekavanna	1	Lackawanna	3645	42.82561	-78.82337	425
+lekawica	0	Łękawica	2579	49.72209	19.26496	334
+lekbibaj	0	Lekbibaj	75	42.29472	19.93167	100
+leke	0	Leke	255	51.10022	2.89098	307
+lekebai	0	Lekebai	1296	-8.712	122.0762	100
+lekeitio	0	Lekeitio	960	43.36417	-2.50492	386
+	1	Lequeitio	2285	25.84631	-103.27897	328
+lekempti	1	Nek’emtē	967	9.08333	36.55	519
+lekemt	1	Nek’emtē	967	9.08333	36.55	519
+lekemte	1	Nek’emtē	967	9.08333	36.55	519
+lekemti	1	Nek’emtē	967	9.08333	36.55	519
+lekenik	0	Lekenik	1251	45.58556	16.21139	323
+lekh	1	Leh	1361	34.16504	77.58402	457
+	1	Tegh	84	39.55826	46.48054	337
+	1	Lech	150	47.20797	10.14184	319
+lekhaena	1	Lechainá	1125	37.93333	21.26667	357
+lekhaina	1	Lechainá	1125	37.93333	21.26667	357
+lekhaio	0	Lékhaio	1123	37.93279	22.85002	343
+lekhaion	1	Lékhaio	1123	37.93279	22.85002	343
+lekhavim	1	Lehavim	1334	31.37284	34.81619	381
+lekhden	1	Lähden	754	52.74547	7.57036	365
+lekhe	1	Lehi	3658	40.39162	-111.85077	477
+lekheo	1	Lékhaio	1123	37.93279	22.85002	343
+lekheon	1	Lékhaio	1123	37.93279	22.85002	343
+lekhgau	1	Löchgau	748	49.00361	9.10639	373
+lekhona	1	Leioa	960	43.32686	-2.98884	449
+lekhonia	1	Káto Lekhónia	1126	39.33091	23.03957	325
+	2	Áno Lekhónia	1126	39.32763	23.05395	309
+lekhtisaari	1	Lehtisaari	989	60.17972	24.85167	280
+leki	0	Łęki	2573	49.80996	21.66023	304
+leki dolne	0	Łęki Dolne	2573	49.97386	21.24739	318
+leki dukielskie	0	Łęki Dukielskie	2573	49.59959	21.67663	320
+leki gorne	0	Łęki Górne	2573	49.97386	21.17426	323
+leki strzyzowskie	1	Łęki	2573	49.80996	21.66023	304
+leki szlacheckie	0	Łęki Szlacheckie	2576	51.18774	19.79796	266
+lekikouadiokro	1	Déki-Kouadiokro	573	7.17284	-4.13461	330
+lekikro	0	Lékikro	573	7.16394	-4.10865	353
+lekindrof	1	Neckenmarkt	146	47.59964	16.5467	318
+lekinioch	1	Lukunor	1005	5.507	153.8205	100
+lekken	1	Løkken	766	57.37047	9.71466	395
+lekkerland	2	Nieuw-Lekkerland	2408	51.88915	4.68653	398
+lekki	0	Lekki	2381	6.44632	3.47717	560
+lekki peninsula	1	Lekki	2381	6.44632	3.47717	560
+lekko	1	Lecco	1466	45.85589	9.39704	467
+lekler	1	Laklār	1420	37.10709	46.08386	368
+leknes	0	Leknes	2427	68.14746	13.61151	355
+	0	Leknes	2429	65.1	11.7	100
+leknica	0	Łęknica	2580	51.54148	14.73584	341
+leknice	1	Łęknica	2580	51.54148	14.73584	341
+lekompt	1	Lecompte	3625	31.09463	-92.40041	308
+lekoni	0	Lékoni	1035	-1.58431	14.25905	395
+lekro	2	Kouamé-Lékro	573	7.31551	-4.073	320
+leksand	0	Leksand	2941	60.7303	14.99994	379
+lekseiba	1	Lexeiba Un	2152	16.22506	-13.14089	406
+leksington	1	Lexington	3624	37.98869	-84.47772	551
+	1	Lexington-Fayette	3624	38.0498	-84.45855	550
+	1	Lexington	3642	42.44732	-71.2245	450
+	1	Lexington	3628	33.98154	-81.23621	430
+	1	Lexington	3636	35.82403	-80.25338	429
+	1	Lexington	3651	40.78084	-99.7415	400
+	1	Lexington	3629	35.6509	-88.39338	389
+	1	Lexington	3619	37.78402	-79.44282	386
+	1	Lexington	3627	40.67867	-82.58239	368
+	1	Lexington	3634	39.18473	-93.87994	366
+	1	Lexington	3638	35.01479	-97.33558	334
+	1	Lexington	3633	40.64142	-88.7834	332
+	1	Lexington	3649	45.14247	-93.16328	331
+	1	Lexington	3635	33.11318	-90.05314	321
+	1	Lexington	3618	30.4191	-97.01165	308
+	1	Lexington	3644	43.26808	-82.53076	306
+	1	Lexington	3632	33.86984	-83.11182	237
+leksington khills	1	Lexington Hills	3656	37.16467	-121.97301	339
+leksington park	1	Lexington Park	3626	38.26679	-76.45384	407
+	1	Lexington Park	3639	40.05344	-75.04628	333
+leksingtona	1	Lexington	3624	37.98869	-84.47772	551
+leksingtonas	1	Lexington	3624	37.98869	-84.47772	551
+leksingtono	1	Lexington	3624	37.98869	-84.47772	551
+leksingtun	1	Lexington	3624	37.98869	-84.47772	551
+	1	Lexington	3634	39.18473	-93.87994	366
+leksinqton	1	Lexington	3624	37.98869	-84.47772	551
+leksoela	1	Leksula	1298	-3.7731	126.538	100
+leksula	0	Leksula	1298	-3.7731	126.538	100
+leksura	1	Lentekhi	1060	42.78888	42.72228	301
+lektur	1	Lectoure	1027	43.93431	0.62116	366
+leku	0	Leku	969	6.87309	38.44425	450
+lekunberri	0	Lekunberri	958	43.0005	-1.89257	100
+lel	2	Ah Lel	2102	16.9224	96.06344	437
+	2	Baw Lel	2102	17.16021	95.78879	348
+lel nay yar cha htar ye	2	Pyan Lel Nay Yar Cha Htar Ye	2102	16.97189	96.1274	412
+lela	0	Lela	1296	-8.7289	122.1726	100
+leland	0	Leland	3636	34.25628	-78.04471	425
+	0	Leland	3635	33.40539	-90.8976	362
+	0	Leland	2427	66.06406	12.94325	286
+	0	Leland	3644	45.02305	-85.75981	259
+leland grove	0	Leland Grove	3633	39.777	-89.67927	319
+lelanga	0	Lelanga	1382	22.39197	83.58078	391
+lelant	1	Uny Lelant	1038	50.18298	-5.44047	303
+lelayiti ሐyi	1	Sunshine Coast	154	-26.65682	153.07955	560
+lelchicy	1	Lel’chitsy	457	51.78613	28.32824	100
+lelchitsy	0	Lel’chitsy	457	51.78613	28.32824	100
+lelchycy	1	Lel’chitsy	457	51.78613	28.32824	100
+lele	1	Lahaina	3667	20.87526	-156.67982	407
+leleasca	0	Leleasca	2733	44.78333	24.43333	326
+leleble	0	Léléblé	578	6.23311	-5.22341	384
+lelebore	1	Léléblé	578	6.23311	-5.22341	384
+lelebovy	1	Léléblé	578	6.23311	-5.22341	384
+lelefiru	0	Lelefiru	2528	-8.08444	146.062	307
+lelehameris	1	Lillehammer	2424	61.11514	10.46628	446
+leleke	1	Leleque	136	-42.41295	-71.07115	100
+lelekovice	0	Lelekovice	734	49.29144	16.57874	331
+lelekowitz	1	Lelekovice	734	49.29144	16.57874	331
+leleni	0	Leleni	2091	12.38944	-5.24528	100
+leleque	0	Leleque	136	-42.41295	-71.07115	100
+leles	0	Leles	1297	-7.1099	107.8986	100
+lelese	0	Lelese	2751	45.73333	22.7	271
+lelesti	0	Leleşti	2766	45.1	23.2	329
+leli	1	Lely	3621	26.10065	-81.72842	354
+	1	Tianlin	633	24.2973	106.22484	100
+leli resort	1	Lely Resort	3621	26.08093	-81.69786	367
+leli rezort	1	Lely Resort	3621	26.08093	-81.69786	367
+leliana	0	L'Eliana	949	39.56667	-0.53333	426
+leliceni	0	Leliceni	2748	46.34713	25.84782	245
+lelidoriፕ	1	Lelydorp	3234	5.7	-55.23333	426
+lelidorp	1	Lelydorp	3234	5.7	-55.23333	426
+leliegracht en omgeving	0	Leliegracht en omgeving	2409	52.37546	4.8872	296
+leling	0	Leling	622	37.73472	117.22028	100
+lelistad	1	Lelystad	2417	52.50833	5.475	490
+leliukhivka	0	Leliukhivka	3595	49.35215	34.2973	315
+lelj	1	Lely	3621	26.10065	-81.72842	354
+leljukhivka	1	Leliukhivka	3595	49.35215	34.2973	315
+leljukhovka	1	Leliukhivka	3595	49.35215	34.2973	315
+lelkovo	1	Lelkowo	2578	54.32458	20.2248	304
+lelkowo	0	Lelkowo	2578	54.32458	20.2248	304
+lellman	1	Lealman	3621	27.82114	-82.67927	430
+lellman station	1	Lealman	3621	27.82114	-82.67927	430
+lellza	1	Qelëz	78	42.08972	19.895	100
+lelodorf	1	Lolodorf	608	3.23333	10.73333	435
+lelogama	0	Lelogama	1296	-9.7114	123.954	100
+lelouma	0	Lélouma	1108	11.42383	-12.68183	373
+lelow	0	Lelów	2579	50.68335	19.62562	333
+lelu	0	Lelu	1006	5.33359	163.02248	318
+lelu town	1	Lelu	1006	5.33359	163.02248	318
+lely	0	Lely	3621	26.10065	-81.72842	354
+lely resort	0	Lely Resort	3621	26.08093	-81.69786	367
+lelydorp	0	Lelydorp	3234	5.7	-55.23333	426
+lelystad	0	Lelystad	2417	52.50833	5.475	490
+lelyukhivka	1	Leliukhivka	3595	49.35215	34.2973	315
+lelyukhovka	1	Leliukhivka	3595	49.35215	34.2973	315
+lem	1	Leme	373	-22.18556	-47.39028	501
+	1	Lemmon	3646	45.94083	-102.15932	309
+	2	Achada Lem	710	15.13867	-23.67775	327
+lem cachorro	0	Lem Cachorro	698	14.93229	-23.50644	294
+lem ferreira	0	Lem Ferreira	698	14.92181	-23.50224	279
+lem ngop	1	Laem Ngop	3376	12.17129	102.39472	424
+lema	0	Léma	565	7.69832	-7.61275	304
+	1	Lima	3645	42.90479	-77.61139	332
+lemahpoetih	1	Lemahputih	1297	-7.0099	108.1698	100
+lemahputih	0	Lemahputih	1297	-7.0099	108.1698	100
+lemaj	1	Lemay	3634	38.53339	-90.27928	422
+lemal	2	Kampung Lemal	2308	6.03021	102.14126	100
+leman	2	Anthy-sur-Léman	1020	46.35534	6.42735	328
+	2	Chens-sur-Léman	1020	46.32459	6.27075	315
+	2	Maxilly-sur-Léman	1020	46.39828	6.63113	306
+lemana	1	Le Mans	1021	48.0021	0.20251	516
+lemati	1	Cottage Grove	3665	43.79762	-123.05952	400
+lemay	0	Lemay	3634	38.53339	-90.27928	422
+lemba	0	Lemba	99	-8.77452	17.2435	100
+lembach	0	Lembach	1018	49.00362	7.78986	326
+	1	Lembach im Mühlkreis	148	48.49517	13.89513	314
+lembach im muehlkreis	0	Lembach im Mühlkreis	148	48.49517	13.89513	314
+lembach im muhlkreis	0	Lembach im Mühlkreis	148	48.49517	13.89513	314
+lembaersch	1	Lviv	3590	49.83826	24.02324	599
+lembah sungai	1	River Valley	2953	1.29606	103.83608	400
+lembakh	1	Lembach im Mühlkreis	148	48.49517	13.89513	314
+lembakh im mjulkrajs	1	Lembach im Mühlkreis	148	48.49517	13.89513	314
+lembang	0	Lembang	1297	-6.81167	107.6175	526
+lembang 1	1	Lembang	1297	-6.81167	107.6175	526
+lembange	1	Lembang	1297	-6.81167	107.6175	526
+lembar	0	Lembar	1305	-8.7264	116.0744	400
+lembarsch	1	Lviv	3590	49.83826	24.02324	599
+lembecq	1	Lembeek	255	50.7157	4.21832	389
+lembed	1	Efkarpía	1132	40.68797	22.95348	419
+lembeek	0	Lembeek	255	50.7157	4.21832	389
+lembeke	0	Lembeke	255	51.19487	3.63333	357
+lembeni	0	Lembeni	3565	-3.78333	37.61667	420
+lemberg	0	Lemberg	749	49.17309	7.65111	364
+	0	Lemberg	1018	49.00199	7.37889	318
+	1	Lviv	3590	49.83826	24.02324	599
+lemberge	0	Lemberge	255	50.97629	3.77054	383
+lembet	1	Efkarpía	1132	40.68797	22.95348	419
+lembing	2	Sungai Lembing	2300	3.9178	103.0361	370
+lemboa	0	Lêmboa	101	-6.84977	14.91941	100
+lembois	1	Lempäälä	984	61.31667	23.75	440
+lembork	1	Lębork	2581	54.53921	17.75012	455
+lemborka	1	Lębork	2581	54.53921	17.75012	455
+lemborkas	1	Lębork	2581	54.53921	17.75012	455
+lembr	1	Lumbres	1016	50.70693	2.12081	361
+lembras	0	Lembras	1015	44.88468	0.52363	312
+lembron	2	Saint-Germain-Lembron	1020	45.45793	3.23973	323
+lembu	2	Muara Lembu	1316	-0.3808	101.3395	100
+lembulavataka	1	Vemalwāda	1367	18.46523	78.86894	453
+lemburg	1	Lviv	3590	49.83826	24.02324	599
+lemdiyyet	1	Médéa	846	36.26417	2.75393	516
+leme	0	Leme	373	-22.18556	-47.39028	501
+	0	Leme	377	-22.9621	-43.16831	410
+	2	Mateus Leme	378	-19.98639	-44.42778	458
+leme do prado	0	Leme do Prado	378	-17.08333	-42.6925	364
+lemej	1	Lemay	3634	38.53339	-90.27928	422
+lemen	1	Lehmen	749	50.28333	7.45	317
+lemenster	1	Leominster	3642	42.52509	-71.75979	462
+lemery	0	Lemery	2547	11.2258	122.9275	351
+	0	Lemery	2557	13.8809	120.91389	100
+lemeshenskiy	1	Orgtrud	2781	56.1832	40.6149	364
+lemesos	1	Limassol	724	34.68406	33.03794	519
+lemessus	1	Limassol	724	34.68406	33.03794	519
+lemferde	1	Lemförde	754	52.46554	8.37591	347
+lemfjorde	1	Lemförde	754	52.46554	8.37591	347
+lemfoerde	0	Lemförde	754	52.46554	8.37591	347
+lemforde	0	Lemförde	754	52.46554	8.37591	347
+lemforde flecken	1	Lemförde	754	52.46554	8.37591	347
+lemge	1	Lemgo	751	52.02786	8.89901	462
+lemgo	0	Lemgo	751	52.02786	8.89901	462
+lemhaya	0	Lemhaya	1899	33.97716	-5.251	380
+lemheny	1	Lemnia	2757	46.05	26.26667	353
+lemhpa	1	Linhpa	2105	25.80948	95.53347	314
+lemi	0	Lemi	988	61.06244	27.80571	346
+	1	Leme	373	-22.18556	-47.39028	501
+lemie	0	Lemie	1467	45.22866	7.29248	200
+lemina	2	San Pietro Val Lemina	1467	44.90654	7.31092	310
+lemington	1	Royal Leamington Spa	1038	52.2852	-1.52	471
+lemington spa	1	Royal Leamington Spa	1038	52.2852	-1.52	471
+leminster	1	Leominster	3642	42.52509	-71.75979	462
+	1	Leominster	1038	52.22583	-2.74491	404
+lemito	0	Lemito	1314	0.5424	121.5713	100
+lemkulen	1	Lehmkuhlen	756	54.23333	10.36667	317
+lemland	0	Lemland	161	60.07178	20.08472	326
+lemlanti	1	Lemland	161	60.07178	20.08472	326
+lemme	1	Lame	2359	10.44154	9.23955	383
+lemmer	0	Lemmer	2410	52.84618	5.70912	400
+lemmi	0	Lemmi	1365	27.14665	93.24643	100
+	1	Lame	2359	10.44154	9.23955	383
+lemmijoki	1	Lakselv	2419	70.05133	24.97182	336
+lemmon	0	Lemmon	3646	45.94083	-102.15932	309
+lemmon valley	0	Lemmon Valley	3660	39.63602	-119.84325	370
+lemmon vehlli	1	Lemmon Valley	3660	39.63602	-119.84325	370
+lemna	0	Lemna	1466	45.85808	9.15986	247
+lemnia	0	Lemnia	2757	46.05	26.26667	353
+lemo	1	Lemu	987	60.56667	21.96667	324
+lemoine point	0	Lemoine Point	469	44.23154	-76.59932	283
+lemojez	1	Limoges	1015	45.83362	1.24759	515
+lemojn	1	Lemoyne	3639	40.2412	-76.89414	367
+lemon	1	Walnut	3656	34.02029	-117.86534	448
+	1	Limon	2546	11.2889	124.5671	332
+	1	Lemmon	3646	45.94083	-102.15932	309
+lemon grouv	1	Lemon Grove	3656	32.74255	-117.03142	443
+lemon grov	1	Lemon Grove	3656	32.74255	-117.03142	443
+lemon grove	0	Lemon Grove	3656	32.74255	-117.03142	443
+lemon tree passage	0	Lemon Tree Passage	155	-32.73047	152.03859	311
+lemongrove	1	Lemon Grove	3656	32.74255	-117.03142	443
+lemont	0	Lemont	3633	41.67364	-88.00173	423
+	0	Lemont	3639	40.81062	-77.81833	336
+lemoore	0	Lemoore	3656	36.30078	-119.78291	441
+lemoore station	0	Lemoore Station	3656	36.26326	-119.90476	387
+lemoore station cdp	1	Lemoore Station	3656	36.26326	-119.90476	387
+lemor	1	Lemoore	3656	36.30078	-119.78291	441
+lemoriciere	1	Ouled Mimoun	822	34.90472	-1.03394	440
+lemos	0	Lemos	3247	0.29922	6.69847	306
+	1	La Unión	643	4.53314	-76.10337	461
+	1	Limonlu	3484	36.57005	34.23839	347
+	2	Monforte de Lemos	962	42.52165	-7.51422	429
+	2	Faria Lemos	378	-20.80587	-42.01194	350
+lemos do prado	1	Leme do Prado	378	-17.08333	-42.6925	364
+lemotges	1	Limoges	1015	45.83362	1.24759	515
+lemoyne	0	Lemoyne	3639	40.2412	-76.89414	367
+	1	Le Moyne	470	45.50008	-73.49361	339
+lempa	2	Villa Lempa	1471	42.79345	13.64433	304
+lempaala	0	Lempäälä	984	61.31667	23.75	440
+lempaala vald	1	Lempäälä	984	61.31667	23.75	440
+lempaeaelae	0	Lempäälä	984	61.31667	23.75	440
+lempaeaelae vald	1	Lempäälä	984	61.31667	23.75	440
+lempdes	0	Lempdes	1020	45.77097	3.19356	392
+lempdes sur allagnon	0	Lempdes-sur-Allagnon	1020	45.38333	3.28333	316
+lemperk	1	Lviv	3590	49.83826	24.02324	599
+lempet	1	Efkarpía	1132	40.68797	22.95348	419
+lempeu	1	Lampleu	565	7.50673	-8.31891	329
+lempira	2	Puerto Lempira	1227	15.26566	-83.77436	370
+lempit	2	Kampung Olak Lempit	2302	2.83558	101.59472	378
+lempjaalja	1	Lempäälä	984	61.31667	23.75	440
+lemplon	1	Leblon	377	-22.98444	-43.22315	458
+lempokasi	0	Lempokasi	1293	-3.4557	120.3661	100
+lemps	2	Le Grand-Lemps	1020	45.39646	5.4201	341
+lempster	0	Lempster	3652	43.23841	-72.21064	302
+lemsahl mellingstedt	0	Lemsahl-Mellingstedt	757	53.68998	10.09648	382
+lemsal	1	Limbaži	1851	57.51287	24.71941	381
+lemsalu	1	Limbaži	1851	57.51287	24.71941	381
+lemseid	1	Lemsid	938	26.53914	-13.83876	307
+lemseied	1	Messeïed	1900	28.01506	-10.81399	318
+lemsid	0	Lemsid	938	26.53914	-13.83876	307
+lemta	0	Lemta	3421	35.66667	10.88333	376
+lemu	0	Lemu	987	60.56667	21.96667	324
+	0	Lemu	2355	9.39637	6.02791	100
+lemulavada	1	Vemalwāda	1367	18.46523	78.86894	453
+lemun grouv	1	Lemon Grove	3656	32.74255	-117.03142	443
+lemur	1	Lemoore	3656	36.30078	-119.78291	441
+lemur stejshen	1	Lemoore Station	3656	36.26326	-119.90476	387
+lemvig	0	Lemvig	770	56.54856	8.31019	387
+lemwerder	0	Lemwerder	754	53.16281	8.61495	385
+lemzal	1	Limbaži	1851	57.51287	24.71941	381
+len	1	León	959	42.60003	-5.57032	510
+	1	Leh	1361	34.16504	77.58402	457
+	2	Bang Len	3343	14.02188	100.17183	425
+lena	0	Lena	3633	42.37946	-89.82234	345
+	0	Lena	2424	60.67391	10.81317	310
+	1	Tifton	3632	31.45046	-83.5085	422
+	1	Pola de Lena	965	43.16089	-5.82878	405
+	1	Lenna	1466	45.94273	9.67876	272
+lenaarts	2	Sint-Lenaarts	255	51.34868	4.68009	383
+lenagare	1	Nagabaré	575	8.08901	-3.19674	307
+lenah valley	0	Lenah Valley	157	-42.87146	147.27514	347
+lenanggoear	1	Lenangguar	1305	-8.7356	117.3653	100
+lenangguar	0	Lenangguar	1305	-8.7356	117.3653	100
+lenape heights	0	Lenape Heights	3639	40.76423	-79.5206	307
+lenapi khajts	1	Lenape Heights	3639	40.76423	-79.5206	307
+lenard	1	Leonard	3618	33.37955	-96.24748	330
+lenart	1	Lenart v Slovenskih Goricah	3102	46.57676	15.83172	352
+lenart v slovenske goricah	1	Lenart v Slovenskih Goricah	3102	46.57676	15.83172	352
+lenart v slovenskih goricah	0	Lenart v Slovenskih Goricah	3102	46.57676	15.83172	352
+lenart v slovenskikh goricakh	1	Lenart v Slovenskih Goricah	3102	46.57676	15.83172	352
+lenartov	0	Lenartov	3174	49.31043	21.02144	308
+lenaugajm	1	Lenauheim	2767	45.87194	20.79944	375
+lenauheim	0	Lenauheim	2767	45.87194	20.79944	375
+lenaukhejm	1	Lenauheim	2767	45.87194	20.79944	375
+lenbe	0	Lenbe	1264	19.70603	-72.40336	451
+lenberg	1	Löhnberg	746	50.51299	8.27202	365
+lenc	1	Lents	3665	45.47984	-122.56731	400
+lencauti	1	Lenkivtsi	3609	48.50738	26.75856	334
+lencburg	1	Lenzburg	542	47.38853	8.17503	402
+lencburgo	1	Lenzburg	542	47.38853	8.17503	402
+lencerkhajde	1	Lenzerheide	544	46.72215	9.55905	342
+lencero	2	El Lencero	2271	19.48897	-96.81622	328
+lenchica	1	Łęczyca	2576	52.05959	19.19972	419
+lenchice	1	Łęczyce	2581	54.59405	17.85931	319
+lenchicja	1	Łęczyca	2576	52.05959	19.19972	419
+lenchna	1	Łęczna	2571	51.30121	22.88135	434
+lenchwe le tau	0	Lenchwe Le Tau	441	-24.38333	25.85	370
+lencica	1	Łęczyca	2576	52.05959	19.19972	419
+lenckirkh	1	Lenzkirch	748	47.86832	8.20211	371
+lencloitre	0	Lencloître	1015	46.81434	0.32796	338
+lencna	1	Łęczna	2571	51.30121	22.88135	434
+lencoes	1	Lençóis Paulista	373	-22.59861	-48.80028	484
+	1	Lençóis	369	-12.56306	-41.39	406
+lencois	0	Lençóis	369	-12.56306	-41.39	406
+	1	Lençóis Paulista	373	-22.59861	-48.80028	484
+lencois paulista	0	Lençóis Paulista	373	-22.59861	-48.80028	484
+lencoran	1	Lankaran	178	38.75428	48.85062	495
+lencoup	2	Montigny-Lencoup	1024	48.45162	3.06503	313
+lencze	0	Leńcze	2574	49.89895	19.73539	315
+lencze gorne	1	Leńcze	2574	49.89895	19.73539	315
+lend	0	Lend	145	47.08256	15.41589	419
+	0	Lend	144	47.29856	13.05176	273
+lendak	0	Lendak	3174	49.23441	20.35646	376
+lendava	0	Lendava	3101	46.56494	16.45091	350
+lende	1	Lempdes	1020	45.77097	3.19356	392
+lende e marmilhac	1	Lempdes	1020	45.77097	3.19356	392
+lendeh	1	Landeh	1442	30.98215	50.4206	411
+lendekro	0	Lendékro	573	7.77413	-4.01688	347
+lendelede	0	Lendelede	255	50.88626	3.23747	373
+lendelin	2	Saint-Sauveur-Lendelin	1023	49.12988	-1.41405	316
+lender	1	Lander	3666	42.83301	-108.73067	389
+lendinara	0	Lendinara	1462	45.08301	11.60318	387
+lendlee	1	Lendelede	255	50.88626	3.23747	373
+lendmark	1	Landmark	3630	34.6112	-92.3196	355
+lendo	1	Liendo	957	43.4008	-3.37029	100
+lendorf	0	Lendorf	147	46.83528	13.43028	300
+lendover	1	Landover	3626	38.934	-76.89664	436
+lendram	1	Landrum	3628	35.17511	-82.18928	340
+lendrum place	0	Lendrum Place	468	53.49499	-113.52207	298
+lendur	1	Lander	3666	42.83301	-108.73067	389
+lendva	1	Lendava	3101	46.56494	16.45091	350
+lendvarozsavoelgy	1	Gančani	3100	46.6325	16.25111	302
+lendvarozsavolgy	1	Gančani	3100	46.6325	16.25111	302
+lendzhazat	1	Lanjazat	83	40.06102	44.57544	317
+lendzhini	1	Lędziny	2579	50.14264	19.13149	421
+lendzini	1	Lędziny	2579	50.14264	19.13149	421

@@ -1,0 +1,1089 @@
+#9b12d0181f73
+santo tomas	0	Santo Tomas	2561	8.18583	125.80389	349
+	0	Santo Tomas	2555	17.39972	121.76455	344
+	0	Santo Tomas	2557	14.18333	121.5	339	Province of Laguna
+	0	Santo Tomás	2273	19.90431	-98.56816	334
+	0	Santo Tomás	2275	18.04194	-96.51389	318
+	0	Santo Tomás	2294	19.84524	-102.08553	314
+	0	Santo Tomás	2483	8.39702	-82.64769	282
+	0	Santo Tomas	2548	16.2798	120.3792	100
+	0	Santo Tomas	2549	15.0333	120.8	100	Province of Pampanga
+	0	Santo Tomas	2556	7.53361	125.62333	100
+	0	Santo Tomás	2496	-6.15136	-78.6823	100
+	1	Hueyotlipan	2272	18.89148	-97.86575	371
+	1	Santo Tomás Atzingo	2269	19.17176	-98.77944	333
+	1	Santo Tomás Tamazulapam	2275	16.27064	-96.58193	320
+	1	San Tadeo	2298	21.9188	-102.701	318
+	1	Santo Tomás de los Plátanos	2269	19.1831	-100.25999	289
+	1	Santo Tomás del Norte	2394	13.1861	-86.92267	279
+santo tomas atzingo	0	Santo Tomás Atzingo	2269	19.17176	-98.77944	333
+santo tomas chautla	1	Chautla	2272	18.96573	-98.15288	382
+santo tomas chichicastenango	1	Chichicastenango	1141	14.94333	-91.11116	515
+santo tomas chiconautla	0	Santo Tomás Chiconautla	2269	19.63894	-99.00755	390
+santo tomas chikonautla	1	Santo Tomás Chiconautla	2269	19.63894	-99.00755	390
+santo tomas de los platanos	0	Santo Tomás de los Plátanos	2269	19.1831	-100.25999	289
+santo tomas de nance	1	Santo Tomás del Norte	2394	13.1861	-86.92267	279
+santo tomas de pata	0	Santo Tomás de Pata	2513	-13.11299	-74.41884	275
+santo tomas del norte	0	Santo Tomás del Norte	2394	13.1861	-86.92267	279
+santo tomas huatzindeo	0	Santo Tomás Huatzindeo	2286	20.22205	-100.92068	331
+santo tomas hueyotlipan	1	Hueyotlipan	2272	18.89148	-97.86575	371
+santo tomas jalieza	0	Santo Tomás Jalieza	2275	16.84403	-96.67089	305
+santo tomas khaliesa	1	Santo Tomás Jalieza	2275	16.84403	-96.67089	305
+santo tomas la concordia	0	Santo Tomás la Concordia	2282	19.22917	-98.31944	345
+santo tomas la konkordija	1	Santo Tomás la Concordia	2282	19.22917	-98.31944	345
+santo tomas la union	0	Santo Tomás La Unión	1137	14.63219	-91.41075	385
+santo tomas mazaltepec	1	Mazaltepec	2275	17.17224	-96.87359	337
+santo tomas platanos	1	Santo Tomás de los Plátanos	2269	19.1831	-100.25999	289
+santo tomas tamasulapam	1	Santo Tomás Tamazulapam	2275	16.27064	-96.58193	320
+santo tomas tamazulapam	0	Santo Tomás Tamazulapam	2275	16.27064	-96.58193	320
+santo tomas tamazulapan	1	Santo Tomás Tamazulapam	2275	16.27064	-96.58193	320
+santo tomas uatsindeo	1	Santo Tomás Huatzindeo	2286	20.22205	-100.92068	331
+santo tome	0	Santo Tomé	119	-31.66274	-60.7653	477
+	0	Santo Tomé	115	-28.55104	-56.04125	435
+	0	Santo Tomé	947	38.02861	-3.10092	336
+	1	São Tomé	3247	0.33756	6.7299	503
+santo tome de guayana	1	Ciudad Guayana	3723	8.35122	-62.64102	599
+santo tome de zabarcos	0	Santo Tomé de Zabarcos	959	40.78726	-4.91048	209
+santo tomo	1	Ciudad Guayana	3723	8.35122	-62.64102	599
+santo toribio	0	Santo Toribio	2494	-8.86455	-77.91438	100
+santo toribio xicohtzinco	1	Xicohtzinco	2282	19.17371	-98.23377	409
+santo toribio xicohtzingo	1	Xicohtzinco	2282	19.17371	-98.23377	409
+santo toribio xicotzinco	1	Xicohtzinco	2282	19.17371	-98.23377	409
+santok	0	Santok	2580	52.73785	15.41021	290
+santokgarh	1	Santokhgarh	1368	31.35205	76.31775	397
+santokhgarh	0	Santokhgarh	1368	31.35205	76.31775	397
+santokhpur unwan	0	Santokhpur Unwan	1366	26.94932	79.11388	359
+santol	0	Santol	2549	15.16222	120.5675	548
+	0	Santol	2547	10.1725	122.9947	381
+	0	Santol	2548	16.772	120.4604	100
+	1	Santor	2557	14.09549	121.10874	354
+	2	Pulung Santol	2549	15.04574	120.56188	375
+santolaria de galligo	1	Santa Eulalia de Gállego	956	42.287	-0.76065	216
+santolaya	1	Santa Eulalia	965	43.41621	-5.41128	303
+santombe	0	Santombe	3848	-30.81595	29.36159	312
+santome	1	São Tomé	3247	0.33756	6.7299	503
+santomenna	0	Santomenna	1461	40.80685	15.32639	268
+santomera	0	Santomera	950	38.06147	-1.04877	419
+santomero	0	Sant'Omero	1471	42.79011	13.78906	320
+santomobono terme	0	Sant'Omobono Terme	1466	45.80838	9.53625	350
+santon	0	Santon	1340	54.11667	-4.58333	100
+santona	0	Santoña	957	43.44386	-3.45757	406
+santonija	1	Santoña	957	43.44386	-3.45757	406
+santonja	1	Santoña	957	43.44386	-3.45757	406
+santonofrio	0	Sant'Onofrio	1456	38.69752	16.14755	340
+santopadre	0	Santopadre	1469	41.60193	13.63548	261
+santopolis do aguapei	0	Santópolis do Aguapeí	373	-21.6375	-50.50028	359
+santor	0	Santor	2557	14.09549	121.10874	354
+santorcaz	0	Santorcaz	963	40.47176	-3.23462	287
+santoreste	0	Sant'Oreste	1469	42.23298	12.51507	345
+santorso	0	Santorso	1462	45.73383	11.38785	372
+santorsola	0	Sant'Orsola	1468	46.10901	11.30201	248
+santorsola terme	0	Sant'Orsola Terme	1468	46.10881	11.30238	296
+santoru do furakku	1	Centre de Flacq	2237	-20.18972	57.71444	425
+santos	0	Santos	373	-23.96083	-46.33361	562
+	1	Strathmore	3656	36.14551	-119.06066	345
+	2	General Santos	2554	6.11278	125.17167	586
+	2	Urbano Santos	362	-3.20778	-43.40361	452
+	2	Francisco Santos	367	-6.99278	-41.13778	392
+	2	Los Santos	2486	7.93445	-80.41218	378
+	2	Brejo dos Santos	359	-6.37667	-37.82472	376
+	2	Felício dos Santos	378	-18.07722	-43.24694	371
+	2	Xochitlan Todos Santos	2272	18.70395	-97.77609	371
+	2	Todos Santos	2297	23.44688	-110.22308	371
+	2	Los Santos	645	7.17	-73.09306	312	Bucaramanga
+	2	Los Santos	645	6.75343	-73.10473	100
+santos apostoles san simon y judas	1	Gila Bend	3655	32.94782	-112.71683	331
+santos cosme e damiao	1	Pereiro	365	-6.04167	-38.45972	418
+santos cosme e damiao da serra do pereiro	1	Pereiro	365	-6.04167	-38.45972	418
+santos cuchumatan	2	Todos Santos Cuchumatán	1144	15.50846	-91.60382	352
+santos de la humosa	2	Los Santos de la Humosa	963	40.49968	-3.25332	317
+santos de maimona	2	Los Santos de Maimona	948	38.45	-6.38333	391
+santos dumont	0	Santos Dumont	378	-21.45667	-43.5525	463
+	1	Itamarati	368	-6.425	-68.25333	389
+santos justo y pastor	1	Avión	962	42.37506	-8.2512	344
+santos lugares	0	Santos Lugares	114	-34.60306	-58.54074	457
+santos o velho	0	Santos-o-Velho	2672	38.7069	-9.15611	330
+santos rejes nopala	1	Santos Reyes Nopala	2275	16.10694	-97.14435	372
+santos rejes papalo	1	Santos Reyes Pápalo	2275	17.80488	-96.86113	335
+santos rejes tepekhilo	1	Santos Reyes Tepejillo	2275	17.43794	-97.93828	306
+santos reyes nopala	0	Santos Reyes Nopala	2275	16.10694	-97.14435	372
+santos reyes papalo	0	Santos Reyes Pápalo	2275	17.80488	-96.86113	335
+santos reyes tepejillo	0	Santos Reyes Tepejillo	2275	17.43794	-97.93828	306
+santosas	1	Santos	373	-23.96083	-46.33361	562
+santoshpur unwa	1	Santokhpur Unwan	1366	26.94932	79.11388	359
+santou	1	Shantou	634	23.35489	116.67876	658
+santouo	1	Shantou	634	23.35489	116.67876	658
+santov	1	Shantou	634	23.35489	116.67876	658
+	1	Pilisszántó	1276	47.66909	18.88762	344
+santovenia	0	Santovenia	959	41.87857	-5.71003	256
+santovenia de pisuerga	0	Santovenia de Pisuerga	959	41.69457	-4.69029	343
+santovo	1	Hercegszántó	1275	45.95	18.93917	337
+santoyo	0	Santoyo	959	42.21473	-4.34296	243
+santpedor	0	Santpedor	964	41.78309	1.84673	100
+santpoort	1	Santpoort-Noord	2409	52.43357	4.64224	386
+santpoort noord	0	Santpoort-Noord	2409	52.43357	4.64224	386
+santpoort zuid	0	Santpoort-Zuid	2409	52.42083	4.63056	353
+santpur	0	Sāntpur	1375	24.47052	72.7703	396
+santpur rural	1	Sāntpur	1375	24.47052	72.7703	396
+santrampur	0	Santrampur	1378	23.19019	73.89526	429
+sants	0	Sants	964	41.37426	2.13826	431
+sants badal	0	Sants - Badal	964	41.37471	2.12775	409
+sants montjuic	0	Sants-Montjuïc	964	41.37263	2.1546	496
+sants montjuic distritu	1	Sants-Montjuïc	964	41.37263	2.1546	496
+sants montjuіc	1	Sants-Montjuïc	964	41.37263	2.1546	496
+sants montzhuik	1	Sants-Montjuïc	964	41.37263	2.1546	496
+santsjursk	1	Sanchursk	2789	56.9412	47.24951	374
+santu	1	Mayhan	2133	46.09121	103.83951	100
+santu amaru	1	Santo Amaro	369	-12.54667	-38.71194	478
+santu andre	1	Santo André	373	-23.66389	-46.53833	582
+santu andzhelo	1	Santo Ângelo	380	-28.29917	-54.26306	489
+santu antoniu da platina	1	Santo Antônio da Platina	376	-23.295	-50.07722	465
+santu antonju	1	Santo António	3248	1.63943	7.41951	307
+santu anzhelu	1	Santo Ângelo	380	-28.29917	-54.26306	489
+santu calojaru	1	San Calogero	1456	38.57447	16.01933	356
+santu conu	1	San Cono	1458	37.28992	14.36709	343
+santu fili	1	San Fili	1456	39.33971	16.14448	311
+santu luca	1	San Luca	1456	38.14672	16.06625	357
+santu lussurgiu	0	Santu Lussurgiu	1457	40.1411	8.65539	338
+santu mauru	1	San Mauro Castelverde	1458	37.91478	14.18961	319
+santu niculaiu di moriani	1	San-Nicolao	1017	42.36993	9.51443	317
+santu pietru de tiriuolu	1	San Pietro Apostolo	1456	39.00413	16.46783	317
+santu somon	1	Mayhan	2133	46.09121	103.83951	100
+santu stefanu quisquina	1	Santo Stefano Quisquina	1458	37.62606	13.48976	361
+santu sumu	1	Mayhan	2133	46.09121	103.83951	100
+santuario	0	Santuario	644	6.13833	-75.26417	425
+	0	Santuario	666	5.073	-75.96344	407
+	2	Tenería del Santuario	2286	20.59909	-100.79851	368
+santuario de la patna	1	Lares	2653	18.29467	-66.87712	386
+santuchu	1	Santutxu	960	43.25347	-2.9161	478
+santullan	2	Barruelo de Santullán	959	42.90641	-4.28593	320
+santurce	1	Santurtzi	960	43.32842	-3.03248	467
+santurce antiguo	1	Santurtzi	960	43.32842	-3.03248	467
+santurdejo	0	Santurdejo	961	42.37696	-2.95437	227
+santurtzi	0	Santurtzi	960	43.32842	-3.03248	467
+santus	1	Santos	373	-23.96083	-46.33361	562
+santus dumont	1	Santos Dumont	378	-21.45667	-43.5525	463
+santus khot	1	Santos	373	-23.96083	-46.33361	562
+santusa	1	Santos	373	-23.96083	-46.33361	562
+santutxu	0	Santutxu	960	43.25347	-2.9161	478
+santviken	1	Sandviken	2947	60.61667	16.76667	439
+santw dwmynګw asth	1	Santo Domingo Este	811	18.48511	-69.84757	585
+santw ٹwmے	1	Santo Tomé	115	-28.55104	-56.04125	435
+santw ټwmې	1	Santo Tomé	115	-28.55104	-56.04125	435
+santw ڈwmngw aysٹے	1	Santo Domingo Este	811	18.48511	-69.84757	585
+santw ڈwmngw ڈy lws kwlwradws	1	Santo Domingo de los Colorados	892	-0.25368	-79.17628	566
+santw ډwmynګw ډy lws kwlwradws	1	Santo Domingo de los Colorados	892	-0.25368	-79.17628	566
+santyago de kuba	1	Santiago de Cuba	691	20.02287	-75.82171	574
+santyagw ڈے kywba	1	Santiago de Cuba	691	20.02287	-75.82171	574
+santyagw ډې wyraګwas	1	Santiago de Veraguas	2479	8.1	-80.98333	466
+santyaqo de kuba	1	Santiago de Cuba	691	20.02287	-75.82171	574
+santyaګw dy lws kabalyrws	1	Santiago de los Caballeros	789	19.45036	-70.69085	608
+santyaګw ډy kywba	1	Santiago de Cuba	691	20.02287	-75.82171	574
+santyoku	0	Santyoku	1672	37.44056	129.17083	462
+sanub	1	Sinop	3524	42.02683	35.16253	454
+sanuda	1	Semuda	1321	-2.8617	112.9732	100
+sanuh	1	Gökbudak	3490	37.90319	42.64881	303
+sanuki	0	Sanuki	1511	34.26686	134.22958	100
+	1	Shido	1511	34.32333	134.17333	467
+sanungewage	1	Mount Morris	3645	42.72562	-77.87417	346
+sanur	0	Sanur	1310	-8.675	115.26111	417
+	0	Şānūr	2669	32.35608	35.24537	362
+sanuru	0	Sānūru	1370	13.17474	74.99173	384
+sanvarden	1	Sanvordem	1374	15.26269	74.11965	371
+sanvi	1	San Vicent del Raspeig	949	38.3964	-0.5255	475
+sanvignes	1	Sanvignes-les-Mines	1025	46.66444	4.29188	364
+	2	Saint-Berain-sous-Sanvignes	1025	46.70678	4.29405	301
+sanvignes les mines	0	Sanvignes-les-Mines	1025	46.66444	4.29188	364
+sanvika	1	Sandvika	2428	59.89073	10.52774	100
+sanvincenti	1	Svetvinčenat	1241	45.08806	13.88361	241
+sanvordem	0	Sanvordem	1374	15.26269	74.11965	371
+sanwei	0	Sanwei	634	22.613	113.84534	374
+sanweicun	0	Sanweicun	634	22.61433	113.84864	311
+sanwer	0	Sānwer	1377	22.97415	75.8271	421
+sanxay	1	Shanghai	628	31.22222	121.45806	740
+sanxenxo	0	Sanxenxo	962	42.39996	-8.80698	424
+sanxi	0	Sanxi	624	31.13202	110.09403	428
+	0	Sanxi	624	30.06387	107.45359	405	Chongqing
+sanxi xiang	1	Sanxi	624	31.13202	110.09403	428
+	1	Sanxi	624	30.06387	107.45359	405	Chongqing
+sanxia	0	Sanxia	3552	24.93448	121.37139	506
+sanxia district	1	Sanxia	3552	24.93448	121.37139	506
+sanxia zhen	1	Sanxia	3552	24.93448	121.37139	506
+sanxing	0	Sanxing	624	29.89661	108.10776	389
+sanxing xiang	1	Sanxing	624	29.89661	108.10776	389
+sanya	0	Sanya	618	18.25435	109.50947	601
+sanyang	0	Sanyang	1098	13.26752	-16.76022	418
+sanyi	0	Sanyi	624	29.72446	108.38262	371	29.72° N 108.38° E
+	0	Sanyi	624	30.14801	108.27627	347	30.15° N 108.28° E
+sanyi xiang	1	Sanyi	624	29.72446	108.38262	371	29.72° N 108.38° E
+	1	Sanyi	624	30.14801	108.27627	347	30.15° N 108.28° E
+sanyo	2	Baqulo Sanyo	968	6.83128	37.62125	100
+sanyo onoda	1	Sanyōonoda	1536	34.03246	131.16028	478
+sanyoonoda	0	Sanyōonoda	1536	34.03246	131.16028	478
+sanytsh	1	Saanich	467	48.54964	-123.36931	507
+sanyu	0	Sanyu	613	33.69928	105.02014	375
+sanyuan	0	Sanyuan	624	30.10461	107.65182	411
+sanyuan chengguanzhen	0	Sanyuan Chengguanzhen	621	34.61472	108.92833	100
+sanyuan zhen	1	Sanyuan	624	30.10461	107.65182	411
+sanywyl kalyfrnya	1	Sunnyvale	3656	37.36883	-122.03635	519
+sanza	0	Sanza	1461	40.24389	15.55416	335
+	1	Sanza Pombo	101	-7.31473	16.0024	436
+sanza pombo	0	Sanza Pombo	101	-7.31473	16.0024	436
+sanzaihluang	1	San Sai	3322	18.84792	99.04508	100
+sanzeno	0	Sanzeno	1468	46.36614	11.07559	254
+sanzharivka	1	Poltavka	3593	47.71764	36.48343	305
+sanzharovka	1	Poltavka	3593	47.71764	36.48343	305
+sanzharovskiy	1	Poltavka	3593	47.71764	36.48343	305
+sanzhary	2	Novi Sanzhary	3595	49.33379	34.31496	391
+	2	Stari Sanzhary	3595	49.4249	34.45333	311
+sanzhi	0	Sanzhi	3552	25.25782	121.50182	437
+sanzhi destrict	1	Sanzhi	3552	25.25782	121.50182	437
+sanzhi district	1	Sanzhi	3552	25.25782	121.50182	437
+sanzhuang	0	Sanzhuang	622	35.50333	119.17167	472
+sanzieni	0	Sânzieni	2757	46.05	26.13333	367
+sanzoles	0	Sanzoles	959	41.43235	-5.5671	281
+sanzyo	1	Sanjō	1513	37.61667	138.95	498
+sanzyo chhi	1	Sanjō	1513	37.61667	138.95	498
+sao	1	São Paulo	373	-23.5475	-46.63611	709
+sao antonio	1	Soyo	102	-6.1349	12.36894	535
+	1	Santo António	3248	1.63943	7.41951	307
+sao atan	0	Sao-Atan	2560	17.5738	120.6202	308
+sao bartholomeu	1	São Bartolomeu	2689	38.67491	-27.29349	330
+sao bartolomeo de messines	1	São Bartolomeu de Messines	2675	37.25648	-8.28672	392
+sao bartolomeu	0	São Bartolomeu	2689	38.67491	-27.29349	330
+	0	São Bartolomeu	2672	39.27511	-9.27885	302
+sao bartolomeu de messines	0	São Bartolomeu de Messines	2675	37.25648	-8.28672	392
+sao benedicto	1	São Benedito	365	-4.04861	-40.865	468
+	1	São Benedito do Rio Preto	362	-3.33361	-43.52833	427
+	1	São Benedito do Sul	360	-8.80728	-35.93348	412
+sao benedito	0	São Benedito	365	-4.04861	-40.865	468
+	1	São Benedito do Rio Preto	362	-3.33361	-43.52833	427
+	1	São Benedito do Sul	360	-8.80728	-35.93348	412
+sao benedito do rio preto	0	São Benedito do Rio Preto	362	-3.33361	-43.52833	427
+sao benedito do sul	0	São Benedito do Sul	360	-8.80728	-35.93348	412
+sao benito dos perizes	1	São Bento	362	-2.69583	-44.82139	466
+sao bentinho	0	São Bentinho	359	-6.89056	-37.7259	364
+sao bento	0	São Bento	362	-2.69583	-44.82139	466
+	0	São Bento	359	-6.28333	-37.75	451
+	1	São Bento do Sul	374	-26.25028	-49.37861	492
+	1	São Bento do Una	360	-8.52278	-36.44444	469
+	1	Amontada	365	-3.36167	-39.83167	464
+	1	São Bento do Tocantins	361	-6.02028	-47.90222	377
+	1	Serra de São Bento	364	-6.41722	-35.70444	376
+	1	São Bentinho	359	-6.89056	-37.7259	364
+	1	Aldeia Nova	2671	37.92603	-7.40804	361
+	1	São Bento do Trairi	364	-6.34167	-36.08722	358
+	1	São Bento do Norte	364	-5.06639	-36.03806	352
+	1	Fernando Pedroza	364	-5.69722	-36.53111	347
+	2	Pinhal de São Bento	376	-26.03028	-53.48306	344
+sao bento abade	0	São Bento Abade	378	-21.58392	-45.07227	367
+sao bento da amontada	1	Amontada	365	-3.36167	-39.83167	464
+sao bento damontada	1	Amontada	365	-3.36167	-39.83167	464
+sao bento das perdizes	1	São Bento	362	-2.69583	-44.82139	466
+sao bento do norte	0	São Bento do Norte	364	-5.06639	-36.03806	352
+sao bento do sapucahy	1	São Bento do Sapucaí	373	-22.68889	-45.73083	407
+sao bento do sapucai	0	São Bento do Sapucaí	373	-22.68889	-45.73083	407
+sao bento do sul	0	São Bento do Sul	374	-26.25028	-49.37861	492
+sao bento do tocantins	0	São Bento do Tocantins	361	-6.02028	-47.90222	377
+sao bento do trairi	0	São Bento do Trairi	364	-6.34167	-36.08722	358
+sao bento do una	0	São Bento do Una	360	-8.52278	-36.44444	469
+sao bento dos perizes	1	São Bento	362	-2.69583	-44.82139	466
+sao bernardino	0	São Bernardino	374	-26.47	-52.96444	343
+sao bernardo	0	São Bernardo	362	-3.36139	-42.41778	443
+	1	São Bernardo do Campo	373	-23.69389	-46.565	592
+	1	Araioses	362	-2.89	-41.90306	459
+sao bernardo das russas	1	Russas	365	-4.94028	-37.97583	490
+sao bernardo do campo	0	São Bernardo do Campo	373	-23.69389	-46.565	592
+sao bernardo do parnahyba	1	São Bernardo	362	-3.36139	-42.41778	443
+sao bernardo do parnaiba	1	Araioses	362	-2.89	-41.90306	459
+sao boaventura dagua bella	1	Águas Formosas	378	-17.08222	-40.93583	427
+sao bonifacio	0	São Bonifácio	374	-27.90139	-48.92917	347
+sao borja	0	São Borja	380	-28.66056	-56.00444	478
+sao bras	0	São Brás	366	-10.12778	-36.90056	382
+	1	São Braz do Piauí	367	-9.06416	-42.99892	364
+sao bras de alportel	0	São Brás de Alportel	2675	37.1531	-7.88751	405
+sao bras do suacui	0	São Brás do Suaçuí	378	-20.625	-43.94917	360
+sao bras do suassui	1	São Brás do Suaçuí	378	-20.625	-43.94917	360
+sao braz	1	São Brás de Alportel	2675	37.1531	-7.88751	405
+	1	São Brás	366	-10.12778	-36.90056	382
+	1	São Braz do Piauí	367	-9.06416	-42.99892	364
+sao braz dalportel	1	São Brás de Alportel	2675	37.1531	-7.88751	405
+sao braz de aportel	1	São Brás de Alportel	2675	37.1531	-7.88751	405
+sao braz do piaui	0	São Braz do Piauí	367	-9.06416	-42.99892	364
+sao braz do suassuhy	1	São Brás do Suaçuí	378	-20.625	-43.94917	360
+sao caetano	1	São Caitano	360	-8.32583	-36.14278	457
+sao caetano da raposa	1	São Caitano	360	-8.32583	-36.14278	457
+sao caetano de odivelas	0	São Caetano de Odivelas	363	-0.75	-48.02	426
+sao caetano de odivellas	1	São Caetano de Odivelas	363	-0.75	-48.02	426
+sao caetano do sul	0	São Caetano do Sul	373	-23.62306	-46.55111	524
+sao caitano	0	São Caitano	360	-8.32583	-36.14278	457
+sao carlos	0	São Carlos	373	-22.0175	-47.89083	543
+	0	São Carlos	374	-27.0775	-53.00389	401
+sao carlos do caiua	1	São Carlos do Ivaí	376	-23.31528	-52.47583	382
+sao carlos do ivai	0	São Carlos do Ivaí	376	-23.31528	-52.47583	382
+sao carlos do pinhal	1	São Carlos	373	-22.0175	-47.89083	543
+sao christovao	1	São Cristóvão	371	-11.01472	-37.20639	501
+sao conrado	0	São Conrado	377	-22.99708	-43.26994	399
+sao cristovao	0	São Cristóvão	371	-11.01472	-37.20639	501
+	1	Selho	2682	41.41938	-8.34599	401
+sao cristovao do sul	0	São Cristovão do Sul	374	-27.26667	-50.44056	378
+sao desiderio	0	São Desidério	369	-12.36333	-44.97333	453
+sao domingos	0	Sao Domingos	373	-23.49337	-46.74761	465
+	0	São Domingos	371	-10.79139	-37.56778	401
+	0	São Domingos	381	-13.39833	-46.31833	399
+	0	São Domingos	374	-26.55806	-52.53167	397
+	0	São Domingos	369	-11.46556	-39.52611	393
+	0	São Domingos	1181	12.40194	-16.20056	378
+	0	São Domingos	705	15.02438	-23.5625	347
+	0	São Domingos	359	-6.81569	-37.94232	342
+	1	São Domingos de Rana	2672	38.70194	-9.34083	467
+	1	São Domingos do Norte	379	-19.14455	-40.62213	393
+	1	São Domingos do Azeitão	362	-6.81279	-44.64415	390
+	1	São Domingos do Sul	380	-28.53083	-51.88778	344
+	1	Minas de São Domingos	2671	37.67322	-7.49765	340
+	2	Vale de São Domingos	382	-15.29781	-59.067	346
+sao domingos da boa vista	1	São Domingos do Capim	363	-1.67417	-47.77111	451
+sao domingos da prata	1	São Domingos do Prata	378	-19.865	-42.96833	424
+sao domingos das dores	0	São Domingos das Dores	378	-19.52694	-42.01139	375
+sao domingos de rana	0	São Domingos de Rana	2672	38.70194	-9.34083	467
+sao domingos do aracuai	1	Virgem da Lapa	378	-16.80444	-42.34306	407
+sao domingos do araguaia	0	São Domingos do Araguaia	363	-5.53778	-48.73333	432
+sao domingos do arassuahy	1	Virgem da Lapa	378	-16.80444	-42.34306	407
+sao domingos do arassuai	1	Virgem da Lapa	378	-16.80444	-42.34306	407
+sao domingos do azeitao	0	São Domingos do Azeitão	362	-6.81279	-44.64415	390
+sao domingos do capim	0	São Domingos do Capim	363	-1.67417	-47.77111	451
+sao domingos do cariri	0	São Domingos do Cariri	359	-7.63611	-36.43278	341
+sao domingos do guapore	0	São Domingos do Guaporé	384	-12.07522	-64.02692	100
+sao domingos do maranhao	0	São Domingos do Maranhão	362	-5.57583	-44.38528	454
+sao domingos do norte	0	São Domingos do Norte	379	-19.14455	-40.62213	393
+sao domingos do prata	0	São Domingos do Prata	378	-19.865	-42.96833	424
+sao domingos do rio do peixe	1	Dom Joaquim	378	-18.96722	-43.25583	369
+sao domingos do sul	0	São Domingos do Sul	380	-28.53083	-51.88778	344
+sao faustino	1	Vizela	2682	41.39096	-8.26389	100
+sao feliks do ksingu	1	São Félix do Xingu	363	-6.64472	-51.995	512
+sao felipe	0	São Felipe	369	-12.84722	-39.08944	431
+	0	São Felipe	369	-14.84011	-41.39483	398	Caraíbas
+	1	Eirunepé	368	-6.66028	-69.87361	455
+sao felipe de benguela	1	Benguela	112	-12.57674	13.40268	574
+sao felipe doeste	0	São Felipe d'Oeste	384	-11.9025	-61.50222	372
+sao felippe	1	Eirunepé	368	-6.66028	-69.87361	455
+	1	São Felipe	369	-12.84722	-39.08944	431
+sao felix	0	São Félix	369	-12.60472	-38.97222	404
+	1	São Félix do Xingu	363	-6.64472	-51.995	512
+	1	São Félix de Minas	378	-18.59078	-41.488	351
+	1	São Félix do Piauí	367	-5.9325	-42.11389	346
+	2	Camocim de São Félix	360	-8.35861	-35.76194	426
+	2	Salgado de São Félix	359	-7.35694	-35.44056	408
+sao felix da marinha	0	São Félix da Marinha	2683	41.03555	-8.62259	407
+sao felix das balsas	1	São Félix de Balsas	362	-7.08278	-44.81306	364
+sao felix de balsas	0	São Félix de Balsas	362	-7.08278	-44.81306	364
+sao felix de minas	0	São Félix de Minas	378	-18.59078	-41.488	351
+sao felix do araguaia	0	São Félix do Araguaia	382	-11.61722	-50.66944	416
+sao felix do coribe	0	São Félix do Coribe	369	-13.40056	-44.19472	418
+sao felix do paraguassu	1	São Félix	369	-12.60472	-38.97222	404
+sao felix do piaui	0	São Félix do Piauí	367	-5.9325	-42.11389	346
+sao felix do tocantins	0	São Félix do Tocantins	361	-10.16833	-46.65944	328
+sao felix do xingu	0	São Félix do Xingu	363	-6.64472	-51.995	512
+sao feliz	1	São Félix	369	-12.60472	-38.97222	404
+sao fernando	0	São Fernando	364	-6.37639	-37.18444	354
+	1	San Fernando	3656	34.28195	-118.43897	410
+sao fidelis	0	São Fidélis	377	-21.64611	-41.74694	461
+sao filipe	0	São Filipe	704	14.8961	-24.49556	400
+	1	Eirunepé	368	-6.66028	-69.87361	455
+sao filipe praia	0	São Filipe Praia	698	14.95606	-23.51585	359
+sao filippe	1	São Felipe	369	-14.84011	-41.39483	398	Caraíbas
+sao francisca da paulo	1	São Francisco de Paula	380	-29.44806	-50.58361	434
+sao francisco	0	São Francisco	378	-15.94861	-44.86444	475
+	0	São Francisco	371	-10.33333	-36.88778	351
+	0	São Francisco	359	-6.61889	-38.09444	350
+	0	São Francisco	373	-20.35917	-50.69667	342
+	0	São Francisco	698	14.97888	-23.4926	307
+	1	San Francisco	3656	37.77493	-122.41942	592
+	1	Penedo	366	-10.29028	-36.58639	478
+	1	Itapagé	365	-3.68667	-39.58611	472
+	1	São Francisco do Sul	374	-26.24333	-48.63806	472
+	1	Barra de São Francisco	379	-18.755	-40.89083	463
+	1	São Francisco do Conde	369	-12.6275	-38.68	459
+	1	São Francisco do Maranhão	362	-6.25123	-42.86977	409
+	1	Brejo Grande	371	-10.42944	-36.46611	389
+	1	São Francisco do Piauí	367	-7.25139	-42.54333	373
+	1	Olivedos	359	-6.99056	-36.24417	356
+	2	Canindé de São Francisco	371	-9.66	-37.78944	443
+	2	Belém de São Francisco	360	-8.75389	-38.96583	427
+	2	Muquém do São Francisco	369	-12.06597	-43.54934	402
+	2	Santana do São Francisco	371	-10.29111	-36.60806	387
+	2	Lagoa de São Francisco	367	-4.39308	-41.60054	380
+	2	Amparo do São Francisco	371	-10.13389	-36.92972	334
+sao francisco da gloria	1	São Francisco do Glória	378	-20.78944	-42.2675	368
+sao francisco das chagas	1	Rio Paranaíba	378	-19.19361	-46.24722	416
+	1	São Francisco de Goiás	381	-15.93056	-49.26111	381
+sao francisco de aguiar	1	Aguiar	359	-7.09194	-38.17056	370
+sao francisco de assis	0	São Francisco de Assis	380	-29.55028	-55.13111	426
+sao francisco de assis do piaui	0	São Francisco de Assis do Piauí	367	-8.23778	-41.68611	375
+sao francisco de goias	0	São Francisco de Goiás	381	-15.93056	-49.26111	381
+sao francisco de itabapoana	0	São Francisco de Itabapoana	377	-21.30194	-40.96139	468	21.30° S 40.96° W
+	0	São Francisco de Itabapoana	377	-21.47745	-41.10784	100	21.48° S 41.11° W
+sao francisco de paula	0	São Francisco de Paula	380	-29.44806	-50.58361	434
+	0	São Francisco de Paula	378	-20.71	-44.98528	379
+	1	Pelotas	380	-31.76997	-52.34101	553
+sao francisco de sales	0	São Francisco de Sales	378	-19.86278	-49.77417	376
+sao francisco de salles	1	São Francisco de Sales	378	-19.86278	-49.77417	376
+sao francisco do brejao	0	São Francisco do Brejão	362	-5.12278	-47.38583	396
+sao francisco do conde	0	São Francisco do Conde	369	-12.6275	-38.68	459
+sao francisco do gloria	0	São Francisco do Glória	378	-20.78944	-42.2675	368
+sao francisco do guapore	0	São Francisco do Guaporé	384	-12.05222	-63.5675	421
+sao francisco do maranhao	0	São Francisco do Maranhão	362	-6.25123	-42.86977	409
+sao francisco do oeste	0	São Francisco do Oeste	364	-5.975	-38.15167	362	5.97° S 38.15° W
+	0	São Francisco do Oeste	364	-5.99928	-38.17077	100	6.00° S 38.17° W
+sao francisco do para	0	São Francisco do Pará	363	-1.16944	-47.79528	417
+sao francisco do piaui	0	São Francisco do Piauí	367	-7.25139	-42.54333	373
+sao francisco do sul	0	São Francisco do Sul	374	-26.24333	-48.63806	472
+sao francisco do uruburetama	1	Itapagé	365	-3.68667	-39.58611	472
+sao francisco xavier	1	Luhuan	2141	22.11806	113.55194	456
+sao gabriel	0	São Gabriel	380	-30.33639	-54.32	477
+	0	São Gabriel	369	-11.22871	-41.87649	427
+	1	São Gabriel da Cachoeira	368	-0.1181	-67.08527	471
+	1	San Gabriel	3656	34.09611	-118.10583	461
+	1	São Gabriel da Palha	379	-19.01809	-40.5373	451
+	1	Mantena	378	-18.78167	-40.98028	444
+sao gabriel da cachoeira	0	São Gabriel da Cachoeira	368	-0.1181	-67.08527	471
+sao gabriel da palha	0	São Gabriel da Palha	379	-19.01809	-40.5373	451
+sao gabriel do oeste	0	São Gabriel do Oeste	375	-19.39528	-54.56639	447
+sao geraldo	0	São Geraldo	378	-20.92416	-42.83462	401
+	1	Goianira	381	-16.49611	-49.42639	466
+sao geraldo da piedade	0	São Geraldo da Piedade	378	-18.83611	-42.28806	352
+sao geraldo do araguaia	0	São Geraldo do Araguaia	363	-6.40056	-48.555	439
+sao geraldo do baixio	0	São Geraldo do Baixio	378	-18.9	-41.36	350
+sao geraldo do central	1	Central de Minas	378	-18.76194	-41.30639	379
+sao goncalo	0	São Gonçalo	377	-22.82694	-43.05389	546
+	0	São Gonçalo	2677	32.65772	-16.87088	376
+	1	São Gonçalo do Amarante	364	-5.79333	-35.32944	506
+	1	Araripina	360	-7.57611	-40.49833	496
+	1	São Gonçalo do Amarante	365	-3.60722	-38.96833	469
+	1	São Gonçalo dos Campos	369	-12.43394	-38.95057	460
+	1	São Gonçalo do Sapucaí	378	-21.89222	-45.59528	438
+	1	Amarante	367	-6.24316	-42.84544	424
+	1	Serra Dourada	369	-12.76073	-43.94998	423
+sao goncalo do abaete	0	São Gonçalo do Abaeté	378	-18.33833	-45.83333	387
+sao goncalo do amarante	0	São Gonçalo do Amarante	364	-5.79333	-35.32944	506
+	0	São Gonçalo do Amarante	365	-3.60722	-38.96833	469
+sao goncalo do gurgueia	0	São Gonçalo do Gurguéia	367	-10.03028	-45.30278	347
+sao goncalo do para	0	São Gonçalo do Pará	378	-19.98278	-44.85889	407
+sao goncalo do piaui	0	São Gonçalo do Piauí	367	-5.99333	-42.70278	369
+sao goncalo do rio abaixo	0	São Gonçalo do Rio Abaixo	378	-19.82611	-43.36222	407
+sao goncalo do rio preto	0	São Gonçalo do Rio Preto	378	-18.00325	-43.37972	348
+sao goncalo do sapucai	0	São Gonçalo do Sapucaí	378	-21.89222	-45.59528	438
+sao goncalo dos campos	0	São Gonçalo dos Campos	369	-12.43394	-38.95057	460
+sao gonkalo do amarante	1	São Gonçalo do Amarante	364	-5.79333	-35.32944	506
+sao gonsalo	1	São Gonçalo	377	-22.82694	-43.05389	546
+sao gotardo	0	São Gotardo	378	-19.31111	-46.04889	461
+sao gothardo	1	São Gotardo	378	-19.31111	-46.04889	461
+sao hai	0	Sao Hai	3367	14.54981	100.84444	100
+sao ho	1	Chaohu	617	31.6	117.86667	514
+sao jang	1	Shaoyang	623	27.23818	111.46214	588
+sao januaria	1	Humpata	111	-15.01036	13.37661	100
+sao januario da humpata	1	Humpata	111	-15.01036	13.37661	100
+sao jao	1	São João dos Angolares	3247	0.13417	6.64944	100
+sao jeronimo	0	São Jerônimo	380	-29.95917	-51.72222	439
+	1	São Jerônimo da Serra	376	-23.7159	-50.74147	404
+sao jeronimo da serra	0	São Jerônimo da Serra	376	-23.7159	-50.74147	404
+sao jeronymo	1	São Jerônimo	380	-29.95917	-51.72222	439
+	1	São Jerônimo da Serra	376	-23.7159	-50.74147	404
+sao joao	0	São João	360	-8.87556	-36.36667	438
+	0	São João	376	-25.82778	-52.72528	401
+	0	São João	2685	40.86802	-8.60672	383
+	1	Itapororoca	359	-6.82972	-35.24722	427
+	1	São João do Araguaia	363	-5.35833	-48.79139	415
+	1	São João do Oeste	374	-27.09905	-53.59203	380
+	1	São João do Manteninha	378	-18.72139	-41.16028	373
+	1	São João da Urtiga	380	-27.82028	-51.8275	365
+	1	São João da Varjota	367	-6.91506	-41.86422	364
+	1	Itajá	381	-19.0675	-51.54444	364
+	1	São João dos Angolares	3247	0.13417	6.64944	100
+	2	Mata de São João	369	-12.53028	-38.29917	467
+	2	Cedro de São João	371	-10.25167	-36.88444	373
+sao joao baptista	1	São João Batista	374	-27.27611	-48.84944	459
+	1	Esmeralda	380	-28.05361	-51.19028	351
+sao joao baptista da gloria	1	São João Batista do Glória	378	-20.64139	-46.50556	388
+sao joao baptista de ajuda	1	Ouidah	319	6.36307	2.08506	468
+sao joao batista	0	São João Batista	374	-27.27611	-48.84944	459
+	0	São João Batista	362	-2.95528	-44.80694	432
+sao joao batista do gloria	0	São João Batista do Glória	378	-20.64139	-46.50556	388
+sao joao batista do meia ponte	1	Brazabrantes	381	-16.43056	-49.38917	360
+sao joao da baliza	0	São João da Baliza	372	0.95	-59.91181	395
+sao joao da barra	0	São João da Barra	377	-21.64028	-41.05111	459
+sao joao da boa vista	0	São João da Boa Vista	373	-21.96917	-46.79806	496
+sao joao da canabrava	0	São João da Canabrava	367	-6.81674	-41.34592	100
+sao joao da dourado	1	Dourado	373	-22.1	-48.3175	391
+sao joao da foz	1	Foz do Douro	2683	41.15119	-8.67125	374
+sao joao da fronteira	0	São João da Fronteira	367	-3.95556	-41.2575	374
+sao joao da lagoa	0	São João da Lagoa	378	-16.85306	-44.35194	368
+sao joao da madeira	0	São João da Madeira	2685	40.9007	-8.4902	434
+sao joao da madeiro	1	São João da Madeira	2685	40.9007	-8.4902	434
+sao joao da mata	0	São João da Mata	378	-21.93	-45.92889	347
+sao joao da ocalina	1	São João do Ivaí	376	-23.99376	-51.8188	403
+sao joao da parauna	0	São João da Paraúna	381	-16.81472	-50.41	325
+sao joao da parnahiba	1	Parnaíba	367	-2.90472	-41.77667	523
+sao joao da pesqueira	0	São João da Pesqueira	2681	41.14805	-7.40489	390
+sao joao da ponta	0	São João da Ponta	363	-0.84972	-47.92	365
+sao joao da ponte	0	São João da Ponte	378	-15.92917	-44.00778	438
+sao joao da serra	0	São João da Serra	367	-5.51417	-41.89917	379
+sao joao da talha	0	São João da Talha	2672	38.82378	-9.09719	428
+sao joao da urtiga	0	São João da Urtiga	380	-27.82028	-51.8275	365
+sao joao da varjota	0	São João da Varjota	367	-6.91506	-41.86422	364
+sao joao da vila nova	1	Anagé	369	-14.61222	-41.13556	433
+sao joao dalianca	0	São João d'Aliança	381	-14.70556	-47.52472	415
+sao joao das duas pontes	0	São João das Duas Pontes	373	-20.38944	-50.37806	341
+sao joao das lampas	0	São João das Lampas	2672	38.87376	-9.39842	402
+sao joao das missoes	0	São João das Missões	378	-14.883	-44.0828	100
+sao joao de areias	0	São João de Areias	2681	40.38722	-8.06783	329
+sao joao de barra	1	São João da Barra	377	-21.64028	-41.05111	459
+sao joao de camaquam	1	Camaquã	380	-30.85111	-51.81222	482
+sao joao de campos	1	Mirandiba	360	-8.12028	-38.72944	416
+sao joao de iracema	0	São João de Iracema	373	-20.51333	-50.35222	327
+sao joao de itatinga	1	Itatinga	373	-23.10167	-48.61583	428
+sao joao de madeira	1	São João da Madeira	2685	40.9007	-8.4902	434
+sao joao de meriti	0	São João de Meriti	377	-22.80389	-43.37222	567
+sao joao de muquy	1	Muqui	379	-20.95167	-41.34583	414
+sao joao de pau dalho	1	São João do Pau d'Alho	373	-21.26806	-51.66583	335
+sao joao de pirabas	0	São João de Pirabas	363	-0.77472	-47.17722	437
+sao joao de sabugy	1	São João do Sabugi	364	-6.71833	-37.20056	378
+sao joao de uruburetama	1	Uruburetama	365	-3.625	-39.50833	431
+sao joao de ver	0	São João de Ver	2685	40.95527	-8.55117	398
+sao joao de vigia	1	Almenara	378	-16.18361	-40.69444	461
+sao joao del rei	0	São João del Rei	378	-21.13556	-44.26167	498
+sao joao do araguaia	0	São João do Araguaia	363	-5.35833	-48.79139	415
+sao joao do araguaya	1	São João do Araguaia	363	-5.35833	-48.79139	415
+sao joao do arraial	0	São João do Arraial	367	-3.81484	-42.45241	391
+sao joao do caiua	0	São João do Caiuá	376	-22.85194	-52.33694	375
+sao joao do cariri	0	São João do Cariri	359	-7.39083	-36.53278	363
+sao joao do cariry	1	São João do Cariri	359	-7.39083	-36.53278	363
+sao joao do caru	0	São João do Carú	362	-3.55444	-46.25583	409
+sao joao do itaperiu	0	São João do Itaperiú	374	-26.61778	-48.76806	365
+sao joao do itatinga	1	Itatinga	373	-23.10167	-48.61583	428
+sao joao do ivai	0	São João do Ivaí	376	-23.99376	-51.8188	403
+sao joao do jaguaribe	0	São João do Jaguaribe	365	-5.27111	-38.27361	377
+sao joao do manhuacu	0	São João do Manhuaçu	378	-20.39361	-42.15139	405
+sao joao do manteninha	0	São João do Manteninha	378	-18.72139	-41.16028	373
+sao joao do matipo	1	Matipó	378	-20.28389	-42.34111	427
+sao joao do monte negro	1	Montenegro	380	-29.68861	-51.46111	481
+sao joao do muqui	1	Muqui	379	-20.95167	-41.34583	414
+sao joao do oeste	0	São João do Oeste	374	-27.09905	-53.59203	380
+sao joao do oriente	0	São João do Oriente	378	-19.33861	-42.15778	385
+sao joao do pacui	0	São João do Pacuí	378	-16.54194	-44.51611	360
+sao joao do paraiso	0	São João do Paraíso	378	-15.31361	-42.01444	438
+	0	São João do Paraíso	362	-6.46111	-47.0575	400
+sao joao do paraizo	1	São João do Paraíso	378	-15.31361	-42.01444	438
+sao joao do pau dalho	0	São João do Pau d'Alho	373	-21.26806	-51.66583	335
+sao joao do piauhy	1	São João do Piauí	367	-8.35806	-42.24667	433
+sao joao do piaui	0	São João do Piauí	367	-8.35806	-42.24667	433
+sao joao do polesine	0	São João do Polêsine	380	-29.61389	-53.44556	342
+sao joao do rio do peixe	0	São João do Rio do Peixe	359	-6.72917	-38.44889	426
+sao joao do sabugi	0	São João do Sabugi	364	-6.71833	-37.20056	378
+sao joao do sabuji	1	São João do Sabugi	364	-6.71833	-37.20056	378
+sao joao do soter	0	São João do Soter	362	-5.11389	-43.81	423
+sao joao do sul	0	São João do Sul	374	-29.22333	-49.81	394
+sao joao do tigre	0	São João do Tigre	359	-8.07917	-36.84778	363
+sao joao do triumpho	1	São João do Triunfo	376	-25.68333	-50.29722	418
+sao joao do triunfo	0	São João do Triunfo	376	-25.68333	-50.29722	418
+sao joao dos angolares	0	São João dos Angolares	3247	0.13417	6.64944	100
+sao joao dos inhamuns	0	São João dos Inhamuns	365	-6	-40.28333	447
+sao joao dos missoes	1	São João das Missões	378	-14.883	-44.0828	100
+sao joao dos montes	0	São João dos Montes	2672	38.93944	-9.01892	368
+sao joao dos patos	0	São João dos Patos	362	-6.495	-43.70222	442
+sao joao dos paulistas	1	Paulistas	378	-18.4275	-42.86833	364
+sao joao dos pombos	1	Pombos	360	-8.14139	-35.39583	444
+sao joao evangelista	0	São João Evangelista	378	-18.54778	-42.76333	419
+sao joao nepomuceno	0	São João Nepomuceno	378	-21.54	-43.01056	441
+sao joaquim	0	São Joaquim	374	-28.29389	-49.93167	443
+	1	São Joaquim da Barra	373	-20.58139	-47.85472	469
+	1	São Joaquim do Monte	360	-8.4325	-35.80444	431
+	1	Barro Preto	369	-14.80972	-39.47139	377
+	1	Tabaí	380	-29.64306	-51.68222	365
+	2	Novo São Joaquim	382	-14.90583	-53.01833	386
+sao joaquim da barra	0	São Joaquim da Barra	373	-20.58139	-47.85472	469
+sao joaquim da costa da serra	1	São Joaquim	374	-28.29389	-49.93167	443
+sao joaquim de bicas	0	São Joaquim de Bicas	378	-20.04917	-44.27389	454
+sao joaquim do catupi	1	Tabaí	380	-29.64306	-51.68222	365
+sao joaquim do monte	0	São Joaquim do Monte	360	-8.4325	-35.80444	431
+sao jorge	0	São Jorge	380	-28.50056	-51.70361	347
+	0	São Jorge	2677	32.81667	-16.9	317
+	1	São Jorge do Ivaí	376	-23.43278	-52.29306	371
+	1	Vizela	2683	41.38242	-8.24887	361
+sao jorge da mina	1	Elmina	1077	5.0847	-1.35093	454
+sao jorge de arroios	0	São Jorge de Arroios	2672	38.7289	-9.13806	406
+sao jorge do ivai	0	São Jorge do Ivaí	376	-23.43278	-52.29306	371
+sao jorge do patrocinio	0	São Jorge do Patrocínio	376	-23.76194	-53.87889	381
+sao jorge doeste	0	São Jorge d'Oeste	376	-25.70556	-52.91833	397
+sao jorge dos ilheos	1	Ilhéus	369	-14.79909	-39.03228	528
+sao jose	0	São José	374	-27.61528	-48.6275	547
+	0	São José	374	-28.21344	-49.16383	530	Braço do Norte
+	1	São José do Vale do Rio Preto	377	-22.15214	-42.92335	436
+	1	Jaguapitã	376	-23.11278	-51.53194	414
+	1	Ibiraiaras	380	-28.37	-51.63639	383
+	1	São José da Boa Vista	376	-23.91583	-49.65222	378
+	1	São José dos Ramos	359	-7.24864	-35.37859	377
+	1	São José da Vitória	369	-15.08104	-39.33832	373
+	1	Amaral Ferrador	380	-30.87833	-52.2575	373
+	1	São José do Hortêncio	380	-29.53056	-51.24806	365
+	1	Rodolfo Fernandes	364	-5.78806	-38.06	363
+	1	São José de Espinharas	359	-6.84722	-37.32583	361
+	1	São José de Princesa	359	-7.74223	-38.09892	353
+	1	São José do Inhacorá	380	-27.72472	-54.12917	338
+	1	São José das Missões	380	-27.77733	-53.11711	338
+	1	Saint Joseph	773	15.4061	-61.42374	334
+	1	São José do Divino	367	-3.81044	-41.83309	100
+sao jose cocais	1	Nossa Senhora do Livramento	382	-15.775	-56.34556	407
+sao jose da barra	0	São José da Barra	378	-20.71806	-46.31139	389
+sao jose da bela vista	0	São José da Bela Vista	373	-20.59306	-47.64	388
+sao jose da bella vista	1	São José da Bela Vista	373	-20.59306	-47.64	388
+sao jose da boa vista	0	São José da Boa Vista	376	-23.91583	-49.65222	378
+	1	São José da Bela Vista	373	-20.59306	-47.64	388
+sao jose da casa nova	1	Casa Nova	369	-9.17419	-40.97514	486
+sao jose da coroa grande	0	São José da Coroa Grande	360	-8.89778	-35.14778	429
+sao jose da gameleira	1	Pindaí	369	-14.4925	-42.68722	421
+sao jose da ingazeira	1	São José do Egito	360	-7.47889	-37.27444	449
+sao jose da lage	1	São José da Laje	366	-9.00972	-36.05833	433
+sao jose da lagoa	1	Nova Era	378	-19.75	-43.0375	424
+sao jose da lagoa tapada	0	São José da Lagoa Tapada	359	-6.94056	-38.16222	385
+sao jose da laje	0	São José da Laje	366	-9.00972	-36.05833	433
+sao jose da lapa	0	São José da Lapa	378	-19.70027	-43.9602	442
+sao jose da safira	0	São José da Safira	378	-18.32444	-42.14333	358
+sao jose da tapera	0	São José da Tapera	366	-9.55833	-37.38111	449
+sao jose da varginha	0	São José da Varginha	378	-19.70972	-44.55694	366
+sao jose da villa nova	1	Anagé	369	-14.61222	-41.13556	433
+sao jose da vitoria	0	São José da Vitória	369	-15.08104	-39.33832	373
+sao jose das aguas belas	1	Águas Formosas	378	-17.08222	-40.93583	427
+sao jose das matas	1	Coxe	98	-8.47825	14.7902	369
+sao jose das missoes	0	São José das Missões	380	-27.77733	-53.11711	338
+sao jose das palmeiras	0	São José das Palmeiras	376	-24.8375	-54.06361	360
+sao jose das pombas	1	Parari	359	-7.32056	-36.65556	324
+sao jose das queimadas	1	São José do Egito	360	-7.47889	-37.27444	449
+sao jose de areal	0	São José de Areal	1374	15.25465	74.01464	401
+sao jose de bissau	1	Bissau	1183	11.86357	-15.59767	594
+sao jose de caiana	0	São José de Caiana	359	-7.24861	-38.30083	370
+sao jose de cambira	1	Cambira	376	-23.60078	-51.58034	398
+sao jose de espinharas	0	São José de Espinharas	359	-6.84722	-37.32583	361
+sao jose de lagoa tapada	1	São José da Lagoa Tapada	359	-6.94056	-38.16222	385
+sao jose de mipibu	0	São José de Mipibu	364	-6.07472	-35.23778	467
+sao jose de piranhas	0	São José de Piranhas	359	-7.12056	-38.50194	431
+sao jose de princesa	0	São José de Princesa	359	-7.74223	-38.09892	353
+sao jose de ribamar	0	São José de Ribamar	362	-2.55572	-44.05992	541
+sao jose de serido	1	São José do Seridó	364	-6.44917	-36.87778	366
+sao jose de tocantins	1	Niquelândia	381	-14.47389	-48.45972	454
+sao jose de uba	0	São José de Ubá	377	-21.3575	-41.9425	386
+sao jose del rey	1	São João del Rei	378	-21.13556	-44.26167	498
+sao jose do alegre	0	São José do Alegre	378	-22.32861	-45.52639	362
+sao jose do barreiro	0	São José do Barreiro	373	-22.645	-44.57778	359
+sao jose do barroso	1	Paula Cândido	378	-20.87417	-42.98028	394
+sao jose do belmonte	0	São José do Belmonte	360	-7.86139	-38.75972	454
+sao jose do bonfim	0	São José do Bonfim	359	-7.1625	-37.30889	351
+sao jose do brejo do cruz	0	São José do Brejo do Cruz	359	-6.21278	-37.35222	323
+sao jose do calcado	0	São José do Calçado	379	-21.02528	-41.65444	404
+sao jose do cambira	1	Cambira	376	-23.60078	-51.58034	398
+sao jose do campestre	0	São José do Campestre	364	-6.31556	-35.71389	405
+sao jose do cedro	0	São José do Cedro	374	-26.455	-53.49417	415
+sao jose do cerrito	0	São José do Cerrito	374	-27.66306	-50.58	394
+sao jose do corrego danta	1	Córrego Danta	378	-19.82361	-45.90444	347
+sao jose do divino	0	São José do Divino	378	-18.47861	-41.38944	354
+	0	São José do Divino	367	-3.81044	-41.83309	100
+sao jose do duro	1	Dianópolis	361	-11.62778	-46.82056	435
+sao jose do egito	0	São José do Egito	360	-7.47889	-37.27444	449
+sao jose do egypto	1	São José do Egito	360	-7.47889	-37.27444	449
+sao jose do goiabal	0	São José do Goiabal	378	-19.92861	-42.705	373
+sao jose do herval	0	São José do Herval	380	-29.04417	-52.29528	328
+sao jose do hortencio	0	São José do Hortêncio	380	-29.53056	-51.24806	365
+sao jose do inhacora	0	São José do Inhacorá	380	-27.72472	-54.12917	338
+sao jose do itamonte	1	Itamonte	378	-22.28389	-44.87	417
+sao jose do jacuipe	0	São José do Jacuípe	369	-11.50389	-40.02222	401	11.50° S 40.02° W
+	0	São José do Jacuípe	369	-11.42316	-39.88503	100	11.42° S 39.89° W
+sao jose do jacuri	0	São José do Jacuri	378	-18.27528	-42.67028	379
+sao jose do jacury	1	São José do Jacuri	378	-18.27528	-42.67028	379
+sao jose do mantimento	0	São José do Mantimento	378	-20.00528	-41.74472	344
+sao jose do mipibu	1	São José de Mipibu	364	-6.07472	-35.23778	467
+sao jose do norte	0	São José do Norte	380	-32.01472	-52.04167	444
+sao jose do ouro	0	São José do Ouro	380	-27.76944	-51.59444	384
+sao jose do pampan	1	Fronteira dos Vales	378	-16.88975	-40.92532	364
+sao jose do patrocinio	1	Amaral Ferrador	380	-30.87833	-52.2575	373
+sao jose do peixe	0	São José do Peixe	367	-7.49361	-42.56361	352
+sao jose do piaui	0	São José do Piauí	367	-6.87167	-41.47528	382
+sao jose do picu	1	Itamonte	378	-22.28389	-44.87	417
+sao jose do povo	0	São José do Povo	382	-16.465	-54.25472	345
+sao jose do ribamar	1	São José de Ribamar	362	-2.55572	-44.05992	541
+sao jose do rio claro	0	São José do Rio Claro	382	-13.44667	-56.72139	417
+sao jose do rio pardo	0	São José do Rio Pardo	373	-21.59556	-46.88861	474
+sao jose do rio preto	0	São José do Rio Preto	373	-20.81972	-49.37944	568
+	1	São José do Vale do Rio Preto	377	-22.15214	-42.92335	436
+sao jose do sabugi	0	São José do Sabugi	359	-6.77556	-36.79889	362
+sao jose do serido	0	São José do Seridó	364	-6.44917	-36.87778	366
+sao jose do serrito	1	São José do Cerrito	374	-27.66306	-50.58	394
+sao jose do sul	0	São José do Sul	380	-29.53857	-51.48468	338
+sao jose do tocantins	1	Niquelândia	381	-14.47389	-48.45972	454
+sao jose do vale do rio preto	0	São José do Vale do Rio Preto	377	-22.15214	-42.92335	436
+sao jose do xingu	0	São José do Xingu	382	-10.80444	-52.74417	379
+sao jose dos ausentes	0	São José dos Ausentes	380	-28.74806	-50.06357	362
+sao jose dos basilios	0	São José dos Basílios	362	-5.05111	-44.58389	384
+sao jose dos botelhos	1	Botelhos	378	-21.63333	-46.395	417
+sao jose dos campos	0	São José dos Campos	373	-23.17944	-45.88694	586
+sao jose dos cocais	1	Nossa Senhora do Livramento	382	-15.775	-56.34556	407
+sao jose dos cordeiros	0	São José dos Cordeiros	359	-7.39083	-36.80778	353
+sao jose dos matoes	1	Matões	362	-5.51889	-43.19889	453
+sao jose dos mattoes	1	Matões	362	-5.51889	-43.19889	453
+sao jose dos paulistas	1	Paulistas	378	-18.4275	-42.86833	364
+sao jose dos pinhaes	1	São José dos Pinhais	376	-25.5302	-49.20836	554
+sao jose dos pinhais	0	São José dos Pinhais	376	-25.5302	-49.20836	554
+sao jose dos quatro marcos	0	São José dos Quatro Marcos	382	-15.62139	-58.17639	425
+sao jose dos ramos	0	São José dos Ramos	359	-7.24864	-35.37859	377
+sao jose espinharas	1	São José de Espinharas	359	-6.84722	-37.32583	361
+sao juliao	0	São Julião	367	-7.08472	-40.82556	378
+	0	São Julião	2679	39.32268	-7.31106	100
+	1	São Julião do Tojal	2672	38.86032	-9.12773	359
+sao juliao do tojal	0	São Julião do Tojal	2672	38.86032	-9.12773	359
+sao karlos	1	São Carlos	373	-22.0175	-47.89083	543
+sao konrado	1	São Conrado	377	-22.99708	-43.26994	399
+sao kuan	1	Shaoguan	634	24.8	113.58333	601
+sao lazaro	0	São Lázaro	634	22.1999	113.54895	452
+sao leopoldo	0	São Leopoldo	380	-29.76028	-51.14722	532
+sao longuilho	1	Autazes	368	-3.57972	-59.13056	461
+sao louis	1	São Luís	362	-2.52972	-44.30278	596
+sao lourenco	0	São Lourenço	634	22.18851	113.53488	471
+	0	São Lourenço	378	-22.11639	-45.05444	466
+	1	São Lourenço da Mata	360	-8.00222	-35.01833	507
+	1	São Lourenço do Sul	380	-31.36528	-51.97833	464
+	1	São Lourenço do Oeste	374	-26.35917	-52.85111	439
+	1	Divino de São Lourenço	379	-20.62023	-41.68323	371
+	1	São Lourenço do Piauí	367	-9.17236	-42.54213	365
+sao lourenco da mata	0	São Lourenço da Mata	360	-8.00222	-35.01833	507
+sao lourenco da matta	1	São Lourenço da Mata	360	-8.00222	-35.01833	507
+sao lourenco da serra	0	São Lourenço da Serra	373	-23.8525	-46.9425	421
+sao lourenco do oeste	0	São Lourenço do Oeste	374	-26.35917	-52.85111	439
+sao lourenco do piaui	0	São Lourenço do Piauí	367	-9.17236	-42.54213	365
+sao lourenco do sul	0	São Lourenço do Sul	380	-31.36528	-51.97833	464
+sao lucas	0	Sao Lucas	373	-23.59468	-46.54359	484
+sao ludgero	0	São Ludgero	374	-28.32583	-49.17667	413
+sao luis	0	São Luís	362	-2.52972	-44.30278	596
+	0	São Luis	2671	37.71556	-8.66472	301
+	1	Iomerê	374	-27.00417	-51.24222	346
+	1	São Luis do Piauí	367	-6.8264	-41.32332	100
+	2	Jardim Sao Luis	373	-23.68073	-46.7394	511
+sao luis de caceres	1	Cáceres	382	-16.07056	-57.67889	495
+sao luis de montes belos	0	São Luís de Montes Belos	381	-16.525	-50.37222	453
+sao luis do curu	0	São Luís do Curu	365	-3.67	-39.24333	412
+sao luis do maranhao	1	São Luís	362	-2.52972	-44.30278	596
+sao luis do paraguai	1	Cáceres	382	-16.07056	-57.67889	495
+sao luis do paraitinga	0	São Luís do Paraitinga	373	-23.22167	-45.31	401
+sao luis do piaui	0	São Luis do Piauí	367	-6.8264	-41.32332	100
+sao luis do quitunde	0	São Luís do Quitunde	366	-9.31833	-35.56111	450
+sao luis gonzaga do maranhao	0	São Luís Gonzaga do Maranhão	362	-4.3788	-44.67112	426
+sao luisi	1	São Luís	362	-2.52972	-44.30278	596
+sao luiz	0	São Luiz	372	1.01039	-60.04286	386
+	1	São Luís	362	-2.52972	-44.30278	596
+	1	São Luiz Gonzaga	380	-28.40833	-54.96083	452
+	1	São Luis	2671	37.71556	-8.66472	301
+sao luiz de caceres	1	Cáceres	382	-16.07056	-57.67889	495
+sao luiz de maranhao	1	São Luís	362	-2.52972	-44.30278	596
+sao luiz de quitunde	1	São Luís do Quitunde	366	-9.31833	-35.56111	450
+sao luiz do anaua	1	São Luiz	372	1.01039	-60.04286	386
+sao luiz do maranhao	1	São Luís	362	-2.52972	-44.30278	596
+sao luiz do norte	0	São Luiz do Norte	381	-14.8625	-49.32944	369
+sao luiz do parahytinga	1	São Luís do Paraitinga	373	-23.22167	-45.31	401
+sao luiz do paraitinga	1	São Luís do Paraitinga	373	-23.22167	-45.31	401
+sao luiz do puruna balsa nova	1	Balsa Nova	376	-25.58389	-49.63556	413
+sao luiz do quitunde	1	São Luís do Quitunde	366	-9.31833	-35.56111	450
+sao luiz gonzaga	0	São Luiz Gonzaga	380	-28.40833	-54.96083	452
+sao lukas	1	Sao Lucas	373	-23.59468	-46.54359	484
+sao luzia do itanhi	1	Santa Luzia do Itanhy	371	-11.35525	-37.44943	413
+sao mamede	0	São Mamede	359	-6.92667	-37.09556	387
+	0	São Mamede	2672	38.7125	-9.14306	343
+	1	São Mamede de Infesta	2683	41.19183	-8.61105	441
+sao mamede da infesta	1	São Mamede de Infesta	2683	41.19183	-8.61105	441
+sao mamede de infesta	0	São Mamede de Infesta	2683	41.19183	-8.61105	441
+sao manoel	1	Eugenópolis	378	-21.09861	-42.18667	403
+	1	São Manoel do Paraná	376	-23.39567	-52.64664	333
+sao manoel do mutum	1	Mutum	378	-19.8	-41.43833	444
+sao manoel do paraizo	1	São Manuel	373	-22.73111	-48.57056	457
+sao manoel do parana	0	São Manoel do Paraná	376	-23.39567	-52.64664	333
+sao manoel du mutum	1	Mutum	378	-19.8	-41.43833	444
+sao manuel	0	São Manuel	373	-22.73111	-48.57056	457
+	1	Eugenópolis	378	-21.09861	-42.18667	403
+sao manuel do mutum	1	Mutum	378	-19.8	-41.43833	444
+sao marcal	0	São Marçal	3247	0.31917	6.72608	316
+sao marcos	0	São Marcos	380	-28.97111	-51.06806	432
+sao marcos da serra	0	São Marcos da Serra	2675	37.361	-8.37764	313
+sao marecas	1	São Marcos	380	-28.97111	-51.06806	432
+sao marino	1	San Marino	3188	43.93667	12.44639	395
+sao martinho	0	São Martinho	2677	32.6448	-16.93843	442
+	0	São Martinho	380	-27.70722	-53.96861	374
+	0	São Martinho	374	-28.16472	-48.97944	353
+	1	Vila Frescainha	2682	41.53846	-8.63971	361
+	1	São Martinho do Porto	2678	39.51444	-9.13111	346
+	1	São Martinho da Serra	380	-29.53358	-53.85429	346
+sao martinho da serra	0	São Martinho da Serra	380	-29.53358	-53.85429	346
+sao martinho de porto	1	São Martinho do Porto	2678	39.51444	-9.13111	346
+sao martinho do bispo	0	São Martinho do Bispo	2688	40.21021	-8.45692	419
+sao martinho do capivaras	1	São Martinho	374	-28.16472	-48.97944	353
+sao martinho do porto	0	São Martinho do Porto	2678	39.51444	-9.13111	346
+sao martinho pequeno	0	São Martinho Pequeno	698	14.94526	-23.5628	334
+sao martinho vila frescainha	1	Vila Frescainha	2682	41.53846	-8.63971	361
+sao mateus	0	São Mateus	379	-18.72011	-39.85891	513
+	0	São Mateus	373	-23.60583	-46.47889	489
+	0	São Mateus	2689	38.6563	-27.26935	358
+	1	São Mateus do Sul	376	-25.87417	-50.38278	467
+	1	Jucás	365	-6.52528	-39.5275	440
+sao mateus da calheta	1	São Mateus	2689	38.6563	-27.26935	358
+sao mateus do maranhao	0	São Mateus do Maranhão	362	-4.04167	-44.475	459
+sao mateus do sul	0	São Mateus do Sul	376	-25.87417	-50.38278	467
+sao matheus	1	São Mateus	379	-18.72011	-39.85891	513
+	1	São Mateus do Sul	376	-25.87417	-50.38278	467
+	1	Jucás	365	-6.52528	-39.5275	440
+	1	São Mateus	2689	38.6563	-27.26935	358
+sao matheus da calheta	1	São Mateus	2689	38.6563	-27.26935	358
+sao migel do gvapore	1	São Miguel do Guaporé	384	-11.69361	-62.71139	434
+sao miguel	0	São Miguel	373	-23.49417	-46.43222	461
+	0	São Miguel	364	-6.21194	-38.49694	437
+	0	São Miguel	364	-5.46667	-35.36667	411	Maxaranguape
+	1	São Miguel dos Campos	366	-9.78111	-36.09361	479
+	1	São Miguel do Tapuio	367	-5.50361	-41.32333	425
+	1	Jucurutu	364	-6.03389	-37.02028	425
+	1	São Miguel das Matas	369	-13.04778	-39.45556	407
+	1	Sairé	360	-8.3275	-35.70556	405
+	1	Caldas de Vizela	2682	41.38212	-8.3089	401
+	1	São Miguel do Gostoso	364	-5.12279	-35.63684	401
+	1	São Miguel das Missões	380	-28.56278	-54.55417	385
+	1	Barra de São Miguel	359	-7.75111	-36.31806	377
+	1	São Miguel do Fidalgo	367	-7.58369	-42.3706	345
+	1	Luvemba	107	-11.9557	15.44431	100
+	1	São Miguel do Passa Quatro	381	-17.05747	-48.66395	100
+	2	Barra de São Miguel	366	-9.84	-35.90778	391
+	2	Calheta de São Miguel	715	15.18613	-23.59228	380
+sao miguel arcanjo	0	São Miguel Arcanjo	373	-23.87833	-47.99722	451
+sao miguel archanjo	1	São Miguel Arcanjo	373	-23.87833	-47.99722	451
+sao miguel da baixa grande	0	São Miguel da Baixa Grande	367	-5.86497	-42.18686	336
+sao miguel da boa vista	0	São Miguel da Boa Vista	374	-26.69028	-53.25139	325
+sao miguel da ponte nova	1	Nova Ponte	378	-19.1525	-47.67472	416
+sao miguel das matas	0	São Miguel das Matas	369	-13.04778	-39.45556	407
+sao miguel das milagres	1	São Miguel dos Milagres	366	-9.26556	-35.37306	394
+sao miguel das missoes	0	São Miguel das Missões	380	-28.56278	-54.55417	385
+sao miguel de campos	1	São Miguel dos Campos	366	-9.78111	-36.09361	479
+sao miguel de jequitinhonha	1	Jequitinhonha	378	-16.43389	-41.00333	438
+sao miguel de jucurutu	1	Jucurutu	364	-6.03389	-37.02028	425
+sao miguel de rio torto	0	São Miguel de Rio Torto	2670	39.43333	-8.21667	369
+sao miguel de taipu	0	São Miguel de Taipu	359	-7.24972	-35.20972	385
+sao miguel do aleixo	0	São Miguel do Aleixo	371	-10.38806	-37.38111	354
+sao miguel do anta	0	São Miguel do Anta	378	-20.70722	-42.71889	380
+sao miguel do araguaia	0	São Miguel do Araguaia	381	-13.275	-50.16278	434
+sao miguel do couto	0	São Miguel do Couto	2683	41.33167	-8.46185	373
+sao miguel do fidalgo	0	São Miguel do Fidalgo	367	-7.58369	-42.3706	345
+sao miguel do gostoso	0	São Miguel do Gostoso	364	-5.12279	-35.63684	401
+sao miguel do guama	0	São Miguel do Guamá	363	-1.62667	-47.48333	478
+sao miguel do guapore	0	São Miguel do Guaporé	384	-11.69361	-62.71139	434
+sao miguel do iguacu	0	São Miguel do Iguaçu	376	-25.34806	-54.23778	444
+sao miguel do oeste	1	São Miguel d'Oeste	374	-26.72528	-53.51806	465
+sao miguel do passa quatro	0	São Miguel do Passa Quatro	381	-17.05747	-48.66395	100
+sao miguel do tapuio	0	São Miguel do Tapuio	367	-5.50361	-41.32333	425
+sao miguel do tocantins	0	São Miguel do Tocantins	361	-5.55196	-47.57811	409
+sao miguel doeste	0	São Miguel d'Oeste	374	-26.72528	-53.51806	465
+sao miguel dos campos	0	São Miguel dos Campos	366	-9.78111	-36.09361	479
+sao miguel dos milagres	0	São Miguel dos Milagres	366	-9.26556	-35.37306	394
+sao miguel e almas	1	Almas	361	-11.57361	-47.17028	382
+sao moritz	1	St. Moritz	544	46.49937	9.84327	370
+sao nicolao	1	São Nicolau	380	-28.1825	-55.26722	371
+sao nicolau	0	São Nicolau	380	-28.1825	-55.26722	371
+	1	Bentiaba	108	-14.25812	12.39075	100
+	2	Tarrafal de São Nicolau	701	16.56622	-24.35793	364
+sao paio	1	Merelim	2682	41.58568	-8.46555	373
+sao paolo	1	São Paulo	373	-23.5475	-46.63611	709
+sao paolo de loanda	1	Luanda	100	-8.83682	13.23432	674
+sao patricio	0	São Patrício	381	-15.35028	-49.81778	333
+sao paulo	0	São Paulo	373	-23.5475	-46.63611	709
+	0	São Paulo	706	16.60249	-22.90311	351
+	0	São Paulo	2672	38.7125	-9.14306	314
+	1	Frei Paulo	371	-10.54944	-37.53444	416
+	1	Diamante	359	-7.42778	-38.26417	380
+	1	Caatiba	369	-14.97667	-40.4075	379
+	1	Ibarama	380	-29.41944	-53.13472	357
+sao paulo capital	1	São Paulo	373	-23.5475	-46.63611	709
+sao paulo da assuncao de luanda	1	Luanda	100	-8.83682	13.23432	674
+sao paulo das missoes	0	São Paulo das Missões	380	-28.02139	-54.93611	377
+sao paulo de frades	0	São Paulo de Frades	2688	40.24678	-8.39402	423
+sao paulo de loanda	1	Luanda	100	-8.83682	13.23432	674
+sao paulo de luanda	1	Luanda	100	-8.83682	13.23432	674
+sao paulo de olivenca	0	São Paulo de Olivença	368	-3.37833	-68.8725	460
+sao paulo do potengi	0	São Paulo do Potengi	364	-5.895	-35.76278	423
+sao pedro	0	São Pedro	373	-22.54861	-47.91389	458
+	0	São Pedro	377	-22.42313	-42.96612	431
+	0	São Pedro	364	-5.89806	-35.63444	376
+	0	São Pedro	703	16.82895	-25.06578	303
+	1	Pindaré-Mirim	362	-3.60833	-45.34333	450
+	1	Caririaçu	365	-7.04222	-39.28361	443
+	1	São Pedro do Sul	380	-29.62056	-54.17889	419
+	1	São Pedro do Piauí	367	-5.92944	-42.71861	416
+	1	Dom Pedro de Alcântara	380	-29.36944	-49.84972	341
+	2	Águas de São Pedro	373	-22.59944	-47.87611	345
+sao pedro biscoutos	1	Biscoitos	2689	38.78333	-27.25	316
+sao pedro da afurada	1	Afurada de Baixo	2683	41.14389	-8.64639	454
+sao pedro da agua branca	0	São Pedro da Água Branca	362	-5.085	-48.42917	416
+sao pedro da aldeia	0	São Pedro da Aldeia	377	-22.83917	-42.10278	504
+sao pedro da cachoeirinha	1	Parambu	365	-6.21111	-40.69444	450
+sao pedro da cadeira	0	São Pedro da Cadeira	2672	39.06983	-9.37174	365
+sao pedro da chibia	1	Chibia	111	-15.18315	13.69909	400
+sao pedro da cipa	0	São Pedro da Cipa	382	-16.00056	-54.92139	363
+sao pedro da cova	0	São Pedro da Cova	2683	41.14331	-8.50033	423
+sao pedro da quilemba	0	São Pedro da Quilemba	97	-9.68346	14.79116	100
+sao pedro da serra	0	São Pedro da Serra	380	-29.42111	-51.51333	355
+sao pedro da uniao	0	São Pedro da União	378	-21.12667	-46.61528	369
+sao pedro dalcantara	1	Ibiá	378	-19.47833	-46.53889	435
+sao pedro daldeia	1	São Pedro da Aldeia	377	-22.83917	-42.10278	504
+sao pedro das lajes	1	Itapetim	360	-7.37833	-37.19028	414
+sao pedro das missoes	0	São Pedro das Missões	380	-27.77167	-53.255	325
+sao pedro de alcantara	0	São Pedro de Alcântara	374	-27.56611	-48.80528	376
+	1	Ibiporã	376	-23.26917	-51.04806	471
+	1	Pindaré-Mirim	362	-3.60833	-45.34333	450
+	1	Simão Pereira	378	-21.96361	-43.31194	347
+sao pedro de alva	0	São Pedro de Alva	2688	40.30044	-8.16623	326
+sao pedro de chibia	1	Chibia	111	-15.18315	13.69909	400
+sao pedro de ferros	1	São Pedro dos Ferros	378	-20.17028	-42.52389	386
+sao pedro de malet	1	Mallet	376	-25.87778	-50.82111	414
+sao pedro de mallet	1	Mallet	376	-25.87778	-50.82111	414
+sao pedro de suacui	1	São Pedro do Suaçuí	378	-18.36583	-42.6025	371
+sao pedro de suassuhy	1	São Pedro do Suaçuí	378	-18.36583	-42.6025	371
+sao pedro do avai	1	São Pedro do Ivaí	376	-23.86528	-51.85639	394
+sao pedro do butia	0	São Pedro do Butiá	380	-28.12444	-54.88722	349
+sao pedro do cariri	1	Caririaçu	365	-7.04222	-39.28361	443
+sao pedro do iguacu	0	São Pedro do Iguaçu	376	-24.93556	-53.85528	376
+sao pedro do ivai	0	São Pedro do Ivaí	376	-23.86528	-51.85639	394
+sao pedro do parana	0	São Pedro do Paraná	376	-22.82389	-53.22	343
+sao pedro do piaui	0	São Pedro do Piauí	367	-5.92944	-42.71861	416
+sao pedro do rio grande do sul	1	Rio Grande	380	-32.035	-52.09861	530
+sao pedro do suacui	0	São Pedro do Suaçuí	378	-18.36583	-42.6025	371
+sao pedro do suassui	1	São Pedro do Suaçuí	378	-18.36583	-42.6025	371
+sao pedro do sul	0	São Pedro do Sul	380	-29.62056	-54.17889	419
+	0	São Pedro do Sul	2681	40.75537	-8.07265	374
+sao pedro do turvo	0	São Pedro do Turvo	373	-22.74694	-49.73972	386
+sao pedro dos crentes	0	São Pedro dos Crentes	362	-6.82639	-46.53194	376
+sao pedro dos ferros	0	São Pedro dos Ferros	378	-20.17028	-42.52389	386
+sao pedro dos lages	1	Itapetim	360	-7.37833	-37.19028	414
+sao pedro latada	0	São Pedro Latada	698	14.93839	-23.52406	337
+sao petersburgo	1	Saint Petersburg	2778	59.93863	30.31413	673
+	1	Saint Peters	2162	16.7727	-62.21729	100
+sao phelippe	1	Eirunepé	368	-6.66028	-69.87361	455
+sao rafael	0	Sao Rafael	373	-23.62821	-46.45395	487
+	0	São Rafael	364	-5.80191	-36.88675	389
+	1	San Rafael	3656	37.97353	-122.53109	477
+sao raimundo das mangabeiras	0	São Raimundo das Mangabeiras	362	-7.02194	-45.48111	428
+sao raimundo do doca bezerra	0	São Raimundo do Doca Bezerra	362	-5.10472	-45.07722	375
+sao raimundo nonato	0	São Raimundo Nonato	367	-9.01528	-42.69944	459
+sao raphael	1	São Rafael	364	-5.80191	-36.88675	389
+sao raymundo do rio neves	1	São Raimundo das Mangabeiras	362	-7.02194	-45.48111	428
+sao raymundo nonato	1	São Raimundo Nonato	367	-9.01528	-42.69944	459
+sao roberto	0	São Roberto	362	-5.02111	-44.99083	366
+sao romao	0	São Romão	378	-16.36861	-45.06944	401
+	0	São Romão	2687	40.40118	-7.71464	381
+	1	Arões	2682	41.45553	-8.21419	369
+sao romao do coronado	1	Coronado	2683	41.28544	-8.5632	394
+sao roque	0	São Roque	373	-23.52917	-47.13528	490
+	0	São Roque	2677	32.66667	-16.91667	397
+	0	São Roque	2685	40.87216	-8.47149	375
+	0	São Roque	2689	37.75418	-25.64127	369
+	1	Tamarana	376	-23.72333	-51.09722	418
+	1	Dom Macedo Costa	369	-12.905	-39.1925	365
+	1	Jaborá	374	-27.17583	-51.73361	364
+	1	São Roque do Pico	2689	38.51631	-28.30752	357
+	1	São Roque do Canaã	379	-19.7393	-40.65784	100
+	2	Boa Ventura de São Roque	376	-24.88132	-51.54454	381
+sao roque de minas	0	São Roque de Minas	378	-20.24528	-46.36583	385
+sao roque do canaa	0	São Roque do Canaã	379	-19.7393	-40.65784	100
+sao roque do pico	0	São Roque do Pico	2689	38.51631	-28.30752	357
+sao salvador	1	Salvador	369	-12.97563	-38.49096	643
+	1	Mbanza Kongo	102	-6.26667	14.23833	517
+sao salvador do congo	1	Mbanza Kongo	102	-6.26667	14.23833	517
+sao salvador do tocantins	0	São Salvador do Tocantins	361	-12.74361	-48.23556	338
+sao salvador dos campos	1	Campos dos Goytacazes	377	-21.75227	-41.33044	568
+sao sebastiao	0	São Sebastião	383	-15.90287	-47.77613	499
+	0	São Sebastião	373	-23.76	-45.40972	491
+	0	São Sebastião	366	-9.93361	-36.55417	451
+	0	São Sebastião	2689	38.66584	-27.08976	332
+	1	Donostia / San Sebastián	960	43.31283	-1.97499	527
+	1	São Sebastião do Passé	369	-12.5125	-38.49528	465
+	1	Tanhaçu	369	-14.02139	-41.24806	431
+	1	Faxinal	376	-24.00028	-51.31944	421
+	1	Governador Dix-Sept Rosado	364	-5.45889	-37.52083	408
+	1	São Sebastião do Uatumã	368	-2.56497	-57.87259	407
+	1	Ibiassucê	369	-14.25944	-42.25694	396
+	1	Caturama	369	-13.32944	-42.29056	395
+	1	São Sebastião do Tocantins	361	-5.25722	-48.2	362
+	1	São Sebastião do Umbuzeiro	359	-8.15222	-37.01028	352
+sao sebastiao da amoreira	0	São Sebastião da Amoreira	376	-23.46528	-50.76111	391
+sao sebastiao da anta	1	São Sebastião do Anta	378	-19.49778	-41.98153	100
+sao sebastiao da bela vista	0	São Sebastião da Bela Vista	378	-22.15917	-45.75417	381
+sao sebastiao da boa vista	0	São Sebastião da Boa Vista	363	-1.71464	-49.53152	443
+sao sebastiao da estrela	1	Estrela Dalva	378	-21.74194	-42.46111	334
+sao sebastiao da estrella	1	Estrela Dalva	378	-21.74194	-42.46111	334
+sao sebastiao da grama	0	São Sebastião da Grama	373	-21.71056	-46.82083	402
+sao sebastiao da pedreira	0	São Sebastião da Pedreira	2672	38.7344	-9.15389	350
+sao sebastiao da vargem alegre	0	São Sebastião da Vargem Alegre	378	-21.07178	-42.63785	100
+sao sebastiao de lagoa de roca	0	São Sebastião de Lagoa de Roça	359	-7.10552	-35.86855	404
+sao sebastiao do alto	0	São Sebastião do Alto	377	-21.95722	-42.13472	390
+sao sebastiao do anta	0	São Sebastião do Anta	378	-19.49778	-41.98153	100
+sao sebastiao do cahy	1	São Sebastião do Caí	380	-29.58667	-51.37556	439
+sao sebastiao do cai	0	São Sebastião do Caí	380	-29.58667	-51.37556	439
+sao sebastiao do erval	1	Erval Velho	374	-27.27556	-51.44194	369
+sao sebastiao do maranhao	0	São Sebastião do Maranhão	378	-18.08444	-42.57139	400
+sao sebastiao do oeste	0	São Sebastião do Oeste	378	-20.27556	-45.005	395
+sao sebastiao do paraiso	0	São Sebastião do Paraíso	378	-20.91694	-46.99139	486
+sao sebastiao do paraizo	1	São Sebastião do Paraíso	378	-20.91694	-46.99139	486
+sao sebastiao do passe	0	São Sebastião do Passé	369	-12.5125	-38.49528	465
+sao sebastiao do rio de janeiro	1	Rio de Janeiro	377	-22.90642	-43.18223	683
+sao sebastiao do rio preto	0	São Sebastião do Rio Preto	378	-19.29194	-43.17389	310
+sao sebastiao do rio verde	0	São Sebastião do Rio Verde	378	-22.21833	-44.97611	336
+sao sebastiao do salto grande	1	Salto da Divisa	378	-16.00278	-39.94694	379
+sao sebastiao do sem peixe	1	Sem-Peixe	378	-20.10917	-42.83944	339
+sao sebastiao do tocantins	0	São Sebastião do Tocantins	361	-5.25722	-48.2	362
+sao sebastiao do uatuma	0	São Sebastião do Uatumã	368	-2.56497	-57.87259	407
+sao sebastiao do umbuzeiro	0	São Sebastião do Umbuzeiro	359	-8.15222	-37.01028	352
+sao sebastiao dos franciscos	1	Capitólio	378	-20.61528	-46.05	402
+sao sebastiao paraiso	1	São Sebastião do Paraíso	378	-20.91694	-46.99139	486
+sao sepe	0	São Sepé	380	-30.16056	-53.56528	423
+sao serafim	1	Saloá	360	-8.97583	-36.6875	415
+	1	Calumbi	360	-7.94139	-38.15	373
+sao simao	0	São Simão	381	-18.99111	-50.54361	432
+	0	São Simão	373	-21.47917	-47.55083	413
+	1	Simonésia	378	-20.12389	-42.00139	430
+	1	Japaraíba	378	-20.14139	-45.50333	365
+sao sing	1	Shaoxing	629	30.00237	120.57864	636
+sao teotonio	0	São Teotónio	2671	37.51282	-8.70708	369
+sao theotonio	1	São Teotónio	2671	37.51282	-8.70708	369
+sao thiago	1	São Tiago	378	-20.91306	-44.50917	405
+sao thome	1	São Tomé	3247	0.33756	6.7299	503
+	1	Sumé	359	-7.67167	-36.88	423
+	1	São Tomé	364	-5.9725	-36.07528	400
+sao thome das letras	0	São Thomé das Letras	378	-21.72222	-44.98528	384
+sao thome das lettras	1	São Thomé das Letras	378	-21.72222	-44.98528	384
+sao thong	2	Ban Khlong Bang Sao Thong	3360	13.64172	100.83272	449
+	2	Bang Sao Thong	3360	13.59539	100.8305	100
+sao tiago	0	São Tiago	378	-20.91306	-44.50917	405
+	1	Divino de São Lourenço	379	-20.62023	-41.68323	371
+sao tiago de cacem	1	Santiago do Cacém	2680	38.01693	-8.69475	389
+sao tiago de custoias	0	São Tiago de Custoias	2683	41.2	-8.63333	428
+sao tiago do cacem	1	Santiago do Cacém	2680	38.01693	-8.69475	389
+sao tomas de aquinho	1	São Tomás de Aquino	378	-20.78444	-47.09806	383
+sao tomas de aquino	0	São Tomás de Aquino	378	-20.78444	-47.09806	383
+sao tomaz de aquino	1	São Tomás de Aquino	378	-20.78444	-47.09806	383
+sao tome	0	São Tomé	3247	0.33756	6.7299	503
+	0	São Tomé	364	-5.9725	-36.07528	400
+	0	São Tomé	376	-23.53778	-52.59083	372
+	1	Sumé	359	-7.67167	-36.88	423
+	1	Negrelos	2683	41.34946	-8.40145	382
+sao tome das letras	1	São Thomé das Letras	378	-21.72222	-44.98528	384
+sao tomee	1	São Tomé	3247	0.33756	6.7299	503
+sao tomeo	1	São Tomé	3247	0.33756	6.7299	503
+sao valentim	0	São Valentim	380	-27.55833	-52.52361	352
+	1	São Valentim do Sul	380	-29.05097	-51.76791	335
+sao valentim do sul	0	São Valentim do Sul	380	-29.05097	-51.76791	335
+sao valerio	1	Valério	361	-11.63333	-48.23333	366
+sao valerio do sul	0	São Valério do Sul	380	-27.78722	-53.93694	341
+sao vang	2	Thị Trấn Sao Vàng	3756	19.88862	105.46189	465
+sao vendelino	0	São Vendelino	380	-29.36889	-51.37694	335
+sao verdolino	1	São Vendelino	380	-29.36889	-51.37694	335
+sao vicente	0	São Vicente	373	-23.96306	-46.39194	553
+	0	São Vicente	364	-6.21722	-36.68444	380

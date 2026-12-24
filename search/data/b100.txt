@@ -1,0 +1,1323 @@
+#9b12d0181f73
+ehl sitio	1	El Sitio	2289	21.96316	-101.58811	316
+ehl siviral	1	El Siviral	2287	27.10076	-109.50341	301
+ehl siviral khikhika	1	El Siviral (Jigica)	2287	27.10222	-109.50083	301
+ehl soberbio	1	El Soberbio	116	-27.29662	-54.19811	429
+ehl suchil	1	El Súchil	2270	17.22694	-100.63917	384
+ehl susto	1	El Susto	2273	20.05935	-98.4954	311
+ehl tamarindo	1	El Tamarindo	2295	21.95778	-105.2322	319
+ehl taraf	1	El Tarf	862	36.7672	8.31377	413
+ehl tarter	1	El Tarter	1	42.57952	1.65362	301
+ehl tekeskite	1	El Tequesquite	2294	20.30128	-102.28811	307
+ehl tekhar	1	El Tejar	2271	19.07497	-96.16089	405
+ehl tekhokote	1	El Tejocote	2283	20.61918	-100.03486	343
+	1	El Tejocote	2270	17.329	-98.65839	302
+ehl tekhokote ehl domingo	1	El Tejocote (El Domingo)	2286	21.67611	-100.915	313
+ehl tekolote	1	El Tecolote	2286	20.88434	-101.92468	315
+ehl tekuan	1	El Tecuán	2288	21.68199	-102.02196	338
+ehl temblo	1	El Tiemblo	959	40.41533	-4.50156	359
+ehl tepe	1	El Tephé	2273	20.44861	-99.175	343
+ehl tepejak	1	El Tepeyac	2273	20.05107	-98.31085	321
+ehl tepetatal	1	El Tepetatal	2269	19.34581	-99.77086	317
+ehl tepetate	1	El Tepetate	2268	22.01344	-101.24195	314
+ehl terrero	1	El Terrero	2290	29.18107	-107.38658	342
+	1	El Terrero	2270	18.12818	-100.31954	318	San Miguel Totolapan
+	1	El Terrero	2269	18.79028	-99.64528	311
+	1	El Terrero	2271	19.5375	-96.79978	310
+	1	El Terrero	2270	17.12248	-99.34753	303	Juan R. Escudero
+ehl tigre	1	El Tigre	3711	8.88902	-64.2527	535
+	1	El Tigre	2281	18.10194	-92.94194	335
+ehl tigre segunda mansana de kressensio morales	1	El Tigre (Segunda Manzana de Crescencio Morales)	2294	19.47361	-100.24417	302
+ehl tikui	1	El Ticui	2270	17.21639	-100.44472	353
+ehl tintal	1	El Tintal	2279	20.89194	-87.46611	304
+ehl tisate	1	El Tizate	2295	21.80184	-105.11681	315
+ehl toboso	1	El Toboso	951	39.51333	-2.99726	334
+ehl tokujo	1	El Tocuyo	3727	9.78709	-69.79294	487
+ehl trapiche	1	El Trapiche	2296	19.27766	-103.66155	346
+ehl triunfo	1	El Triunfo	2281	17.92264	-91.17056	375
+	1	El Triunfo	2274	16.202	-91.85916	374	La Independencia
+	1	El Triunfo	2274	15.34973	-92.54625	344	Escuintla
+	1	El Triunfo	2271	19.42125	-97.21981	329
+ehl triunfo 1ra sekson kardona	1	El Triunfo 1ra. Sección (Cardona)	2274	17.60778	-93.23306	306
+ehl triunfo de las tres maraviljas	1	El Triunfo de las Tres Maravillas	2274	15.64694	-92.15639	312
+ehl tsaj	1	El Tzay	2274	16.86361	-92.31222	321
+ehl tuito	1	El Tuito	2288	20.31957	-105.32423	351
+ehl tular	1	El Tular	2281	18.15038	-93.33517	336
+ehl tule	1	El Tule	2288	20.02774	-105.24385	318
+	1	El Tule	2289	22.64016	-102.03818	314
+	1	El Tule	2298	22.08438	-102.091	308
+	1	El Tule	2290	27.05356	-106.26598	291
+ehl tulin	1	El Tulín	2271	18.24648	-94.95399	312
+ehl tumbo	1	El Tumbo	2274	17.07779	-91.62595	302
+ehl tunal	1	El Tunal	2286	20.5691	-100.62131	314
+ehl uakhote	1	El Huajote	2291	23.12889	-106.05889	306
+ehl uako	1	El Huaco	2294	19.06695	-102.05714	308
+ehl uaksto	1	El Huaxtho	2273	20.23444	-98.96222	345
+ehl ualamo	1	El Walamo	2291	23.14065	-106.24555	349
+ehl uarache ehl guarache	1	El Huarache (El Guarache)	2292	25.52	-103.48667	343
+ehl uehd	1	El Oued	849	33.35608	6.86319	527
+ehl uehku	1	El Huecú	123	-37.64491	-70.58102	315
+ehl ueksko	1	El Huexco	2268	21.34075	-98.7535	301
+ehl uerfano	1	El Huérfano	2271	19.74045	-96.74507	319
+ehl uidero	1	El Huidero	2271	18.3875	-95.17917	301
+ehl uiksmi	1	El Huixmí	2273	20.07631	-98.82	341
+ehl uisache	1	El Huizache	2286	20.41932	-100.96041	328
+ehl uitusi	1	El Huitusi	2291	25.50974	-108.77875	336
+ehl umo	1	El Humo	2271	21.17458	-97.94126	326
+ehl vakf	1	Al Waqf	927	26.08657	32.42265	454
+ehl valleh deh arrojo sehko	1	El Valle de Arroyo Seco	3657	35.9628	-106.02947	316
+ehl varal	1	El Varal	2286	20.34926	-101.60302	305
+ehl varal san sebastjan numero uno	1	El Varal (San Sebastián Número Uno)	2291	25.64278	-108.425	343
+ehl vekhil	1	El Vegil	2283	20.43111	-100.35024	340
+ehl vekho	1	El Viejo	2394	12.66348	-87.16663	473
+ehl veladero	1	El Veladero	2272	18.96421	-97.48289	308
+ehl venado	1	El Venado	2273	20.06499	-98.75945	321
+	1	El Venado	2295	21.94429	-105.00245	314
+ehl verde	1	El Verde	2291	23.3643	-106.13543	310
+ehl verkhel	1	El Vergel	2292	25.63823	-103.52043	336
+	1	El Vergel	2274	16.57951	-92.08148	307
+ehl vikario	1	El Vicario	2286	20.58186	-100.67126	308
+ehl vikhija	1	El Vigía	3713	8.6135	-71.65702	521
+ehl volador	1	El Volador	2271	20.64294	-97.24885	337
+ehlaj	1	Ely	3660	39.24744	-114.88863	362
+	1	Ely	3649	47.90324	-91.86709	353
+	1	Ely	3648	41.87362	-91.58518	332
+ehlajria	1	Elyria	3627	41.36838	-82.10765	473
+ehlar	1	Abovyan	88	40.2717	44.63342	470
+ehlazyg	1	Elazığ	3489	38.67431	39.22321	565
+ehlba	1	Elba	3617	31.41461	-86.06772	359
+ehlban	1	El’ban	2854	50.09534	136.50106	401
+ehlbani	1	Albany	3665	44.63651	-123.10593	472
+	1	Albany	3649	45.62996	-94.57	342
+ehlbasan	1	Elbasan	74	41.11138	20.08224	500
+ehlbern	1	Elburn	3633	41.89225	-88.4723	376
+ehlberton	1	Elberton	3632	34.11159	-82.86863	365
+ehlbigenalp	1	Elbigenalp	149	47.29041	10.43607	258
+ehlbingerode	1	Elbingerode	752	51.77039	10.80557	362
+ehlbion	1	Albion	3644	42.2431	-84.75303	392
+	1	Albion	3645	43.24645	-78.19363	378
+	1	Albion	3622	41.3956	-85.42442	337
+	1	Albion	3643	44.53229	-69.44254	331
+	1	Albion	3639	40.95895	-78.94698	319	Jefferson County
+	1	Albion	3639	41.89061	-80.36645	317	Erie County
+ehlbistan	1	Elbistan	3481	38.20591	37.1983	491
+ehlbjof	1	Elbeuf	1023	49.28669	1.00288	424
+ehlbljong	1	Elbląg	2578	54.1522	19.40884	511
+ehlblong	1	Elbląg	2578	54.1522	19.40884	511
+ehlbron djurn	1	Ölbronn-Dürrn	748	48.96667	8.75	356
+ehlbrus	1	El’brus	2804	43.25771	42.64435	352
+ehlburg	1	Elburg	2411	52.4475	5.84306	434
+ehlc	1	Elz	746	50.41667	8.03333	390
+ehlcakh	1	Elzach	748	48.17247	8.06992	385
+ehlce	1	Elze	754	52.12263	9.73595	398	52.12° N 9.74° E
+ehlch	1	Elche	949	38.26218	-0.70107	537
+ehlche	1	Elche	949	38.26218	-0.70107	537
+ehlda	1	Elda	949	38.47783	-0.79157	474
+ehlde	1	Oelde	751	51.8289	8.14724	447
+	1	Eelde	2413	53.13583	6.5625	381
+ehldehrsburg	1	Eldersburg	3626	39.40371	-76.95026	448
+ehldena	1	Eldena	750	53.23191	11.41804	316
+ehlderejdo	1	Eldorado	3633	37.81366	-88.4381	361
+ehldersburg	1	Eldersburg	3626	39.40371	-76.95026	448
+ehldingen	1	Eldingen	754	52.68438	10.34443	337
+ehldon	1	Eldon	3634	38.34836	-92.58158	367
+ehldora	1	Eldora	3648	42.36082	-93.09965	343
+ehldorado	1	Eldorado	116	-26.40453	-54.61847	473
+	1	Eldorado	2291	24.32444	-107.36722	412
+ehldoret	1	Eldoret	1566	0.52036	35.26993	568
+ehldridzh	1	Eldridge	3648	41.65809	-90.58458	380
+ehldzhin	1	Elgin	3633	42.03725	-88.28119	505
+	1	Elgin	3649	44.13024	-92.25156	303
+ehldzhyn	1	Elgin	3633	42.03725	-88.28119	505
+ehleftere	1	Eleftherés	1134	40.84666	24.25431	394
+ehlek	1	Alikovo	2830	55.73827	46.75493	346
+ehlekmonar	1	Elekmonar	2847	51.45889	85.98778	320
+ehlektra	1	Electra	3618	34.02926	-98.91896	343
+ehlektragorsk	1	Elektrogorsk	2788	55.88431	38.7864	432
+ehlektravugli	1	Elektrougli	2788	55.72445	38.20908	430
+ehlektrehnaj	1	Elektrėnai	1809	54.78544	24.66302	413
+ehlektrenaj	1	Elektrėnai	1809	54.78544	24.66302	413
+ehlektrik siti	1	Electric City	3663	47.93237	-119.03808	301
+ehlektrogorsk	1	Elektrogorsk	2788	55.88431	38.7864	432
+ehlektrostal	1	Elektrostal’	2788	55.78647	38.45713	516
+ehlektrougli	1	Elektrougli	2788	55.72445	38.20908	430
+ehlfers	1	Elfers	3621	28.21668	-82.72232	415
+ehlferskhauzen	1	Elfershausen	747	50.14743	9.96151	348
+ehlfo	1	Helfaut	1016	50.69783	2.24234	325
+ehlg	1	Elgg	543	47.49715	8.86523	352
+ehlgersburg	1	Elgersburg	744	50.70603	10.8531	309
+ehlgin	1	Elgin	1039	57.64947	-3.31843	440
+	1	Elgin	3618	30.34965	-97.37027	396
+	1	Elgin	3638	34.78035	-98.29227	347
+	1	Elgin	3665	45.56486	-117.91743	324
+	1	Elgin	3649	44.13024	-92.25156	303
+ehli	1	Ely	3660	39.24744	-114.88863	362
+	1	Ely	3649	47.90324	-91.86709	353
+	1	Ely	3648	41.87362	-91.58518	332
+ehlidou	1	Aledo	3618	32.69596	-97.60225	353
+ehlikesik	1	Elikesik	3450	36.59473	31.93041	333
+ehlimjaki	1	Elimäki	992	60.71667	26.46667	394
+ehlin	1	Hellín	951	38.5106	-1.70096	449
+ehlin jurt	1	Elin-Yurt	2794	43.67306	44.95889	386
+ehline	1	Hellín	951	38.5106	-1.70096	449
+ehlio garsija alfaro	1	Helio García Alfaro	2271	17.25968	-94.28849	322
+ehlirija	1	Elyria	3627	41.36838	-82.10765	473
+ehlis	1	Alice	3848	-32.78749	26.8344	426
+ehlis taun	1	Alice Town	413	25.728	-79.29721	298
+ehlisburg	1	Elysburg	3639	40.86453	-76.55246	334
+ehlishama	1	Elishama‘	1333	32.15235	34.92828	309
+ehliskhan jurt	1	Ilaskhan-Yurt	2794	43.2791	46.10229	365
+ehlista	1	Elista	2828	46.30794	44.25537	503
+ehlitnyj	1	Elitnyy	2842	54.9118	82.9539	320
+ehlizabeht	1	Elizabeth	3637	40.66399	-74.2107	511
+ehlizabet	1	Elizabeth	3637	40.66399	-74.2107	511
+	1	Elizabeth	3639	40.26924	-79.88977	318
+	1	Elizabeth	3659	39.36027	-104.59691	315
+	1	Elizabeth	3640	39.06341	-81.39512	293
+ehlizabettaun	1	Elizabethtown	3624	37.69395	-85.85913	447
+	1	Elizabethtown	3639	40.15287	-76.60275	406
+	1	Elizabethtown	3636	34.62934	-78.60529	356
+	1	Elizabethtown	3633	37.44588	-88.30504	247
+ehljakhin	1	Elyakhin	1333	32.4081	34.92499	359
+ehljazyg	1	Elazığ	3489	38.67431	39.22321	565
+ehlk	1	Ełk	2578	53.82824	22.36469	475
+ehlk grov	1	Elk Grove	3656	38.4088	-121.37162	522
+ehlk ran gajts	1	Elk Run Heights	3648	42.46693	-92.25657	306
+ehlk ran khehjts	1	Elk Run Heights	3648	42.46693	-92.25657	306
+ehlk rapids	1	Elk Rapids	3644	44.89556	-85.41646	321
+ehlk ridzh	1	Elk Ridge	3658	40.01134	-111.67687	350
+ehlk riveh	1	Elk River	3649	45.30385	-93.56718	438
+ehlk river	1	Elk River	3649	45.30385	-93.56718	438
+ehlk siti	1	Elk City	3638	35.41199	-99.40426	410
+ehlkadehr	1	Elkader	3648	42.85387	-91.40542	309
+ehlkgart	1	Elkhart	3622	41.68199	-85.97667	472
+ehlkhas	1	Eljas	948	40.21648	-6.84616	305
+ehlkhofen	1	Ellhofen	748	49.14667	9.32194	352
+ehlkhotovo	1	Elkhotovo	2797	43.3395	44.20486	100
+ehlkins	1	Elkins	3640	38.92594	-79.84673	386
+ehlkkhart	1	Elkhart	3622	41.68199	-85.97667	472
+	1	Elkhart	3623	37.00808	-101.89017	331
+	1	Elkhart	3618	31.62517	-95.5794	312
+ehlko	1	Elko	3660	40.83242	-115.76312	431
+ehlko nju market	1	Elko New Market	3649	44.56472	-93.32694	367
+ehlkridzh	1	Elkridge	3626	39.21261	-76.71358	419
+ehlkton	1	Elkton	3626	39.60678	-75.83327	420
+ehlla	1	Ella Town	1771	6.8756	81.0463	370
+ehllaehns	1	Alliance	3627	40.91534	-81.10593	434
+ehllce	1	Ellzee	747	48.33971	10.31891	307
+ehllenton	1	Ellenton	3621	27.52171	-82.5276	363
+ehllerbek	1	Ellerbek	756	53.65817	9.86991	364
+ehllershtadt	1	Ellerstadt	749	49.46167	8.25944	336
+ehllikot siti	1	Ellicott City	3626	39.26733	-76.79831	482
+ehllingen	1	Ellingen	747	49.06076	10.96783	357
+ehllington	1	Ellington	3641	41.90399	-72.46981	417
+ehllinvud	1	Ellinwood	3623	38.35557	-98.58091	332
+ehlliott kheds	1	Elliott Heads	154	-24.91622	152.48988	309
+ehllis	1	Ellis	3623	38.93807	-99.56067	332
+ehllison	1	Allison	3648	42.75275	-92.79519	302
+ehllison park	1	Allison Park	3639	40.55951	-79.95867	433
+ehllisvil	1	Ellisville	3635	31.60405	-89.19561	366
+ehllisvill	1	Ellisville	3634	38.59255	-90.58707	397
+ehlljos	1	Ellös	2935	58.18333	11.46667	302
+ehllsvors	1	Ellsworth	3643	44.54341	-68.41946	390
+ehlma	1	Alma	3644	43.37892	-84.65973	396
+	1	Elma	3663	47.00343	-123.40877	348
+ehlmaly	1	Elmalı	3450	36.73583	29.91775	422
+ehlmant	1	Almonte	469	45.22993	-76.19585	370
+ehlmau	1	Ellmau	149	47.51378	12.29937	347
+ehlmen	1	Elmen	149	47.34039	10.54318	254
+ehlmendorf	1	Elmendorf	3618	29.25607	-98.33279	323
+ehlmenkhorst	1	Elmenhorst	756	53.76632	10.26438	335
+ehlmer	1	Elmer	3637	39.59511	-75.17018	313
+ehlmgerst	1	Elmhurst	3633	41.89947	-87.94034	466
+ehlmina	1	Elmina	1077	5.0847	-1.35093	454
+ehlmira	1	Elmira	3645	42.0898	-76.80773	445
+ehlmkherst	1	Elmhurst	3633	41.89947	-87.94034	466
+ehlmkherst kuins	1	Elmhurst	3645	40.73649	-73.87791	475
+ehlmont	1	Elmont	3645	40.70094	-73.71291	452
+ehlmor	1	Elmore	3617	32.53874	-86.31497	311
+ehlmshtajn	1	Elmstein	749	49.36667	7.93333	345
+ehlmskhorn	1	Elmshorn	756	53.74912	9.66176	469
+ehlmvud	1	Elmwood	3639	39.91789	-75.22796	393
+	1	Elmwood	3625	29.95659	-90.1898	367
+	1	Elmwood	3633	40.77782	-89.9665	332
+ehlmvud park	1	Elmwood Park	3637	40.90399	-74.11848	431
+ehlmvud plejs	1	Elmwood Place	3627	39.18728	-84.488	334
+ehloksochitlan	1	Eloxochitlán	2272	18.49993	-96.95366	326
+	1	Eloxochitlán	2273	20.74653	-98.80815	279
+ehloksochitlan de flores magon	1	Eloxochitlán de Flores Magón	2275	18.1769	-96.8758	291
+ehlotepek	1	Elotepec	2271	19.18823	-97.03768	328
+ehlrikh	1	Ellrich	744	51.58656	10.66326	381
+ehlsberri	1	Elsberry	3634	39.16672	-90.78096	330
+ehlsbeten	1	Elsbethen	144	47.76464	13.08104	341
+ehlscheid	0	Ehlscheid	749	50.51448	7.46655	310
+ehlsflet	1	Elsfleth	754	53.23748	8.45664	397
+ehlsnig	1	Elsnig	745	51.61024	12.92833	323
+ehlst	1	Elista	2828	46.30794	44.25537	503
+ehlsterberg	1	Elsterberg	745	50.60841	12.16787	371
+ehlstertrebnic	1	Elstertrebnitz	745	51.15	12.23333	319
+ehlsterverda	1	Elsterwerda	753	51.46043	13.52001	399
+ehlstra	1	Elstra	745	51.22172	14.13201	350
+ehlsuort	1	Ellsworth	3643	44.54341	-68.41946	390
+	1	Ellsworth	3647	44.73219	-92.48741	351
+ehlsuort ehjr fors bejs	1	Ellsworth Air Force Base	3646	44.14395	-103.07507	390
+ehlterlajn	1	Elterlein	745	50.57663	12.86836	352
+ehltman	1	Eltmann	747	49.97148	10.66712	375
+ehlton	1	El’ton	2802	49.1273	46.84703	356
+	1	Alton	3648	42.98749	-96.01057	311
+ehlunda	1	Eloúnda	1122	35.265	25.72127	334
+ehluru	1	Eluru	1371	16.71311	81.10437	534
+ehlva	1	Elva	902	58.2225	26.42111	375
+ehlva osh	1	Elva	902	58.2225	26.42111	375
+ehlvangen	1	Ellwangen	748	48.96164	10.13173	440
+ehlverum	1	Elverum	2424	60.88191	11.56231	410
+ehlvesija	1	Helvecia	119	-31.10066	-60.08805	100
+ehlvin	1	Alvin	3618	29.42385	-95.2441	441
+ehlvud	1	Elwood	3622	40.27698	-85.84192	393
+	1	Elwood	3623	39.75555	-94.87247	308
+ehlzel	1	Ellezelles	256	50.73512	3.67985	375
+ehlzenfeld	1	Elsenfeld	747	49.84289	9.16355	394
+ehm	1	Aime	1020	45.55559	6.65042	355
+ehmalakhleni	1	Emalahleni	3846	-25.87133	29.23323	557
+ehmansipason ketsalapa	1	Emancipación Quetzalapa	2272	19.17333	-97.39203	302
+ehmba	1	Embu das Artes	373	-23.64889	-46.85222	541
+	1	Embu	1579	-0.53987	37.45743	481
+	1	Embi	1703	48.82981	58.15042	427
+ehmbrakh	1	Embrach	543	47.50561	8.59406	385
+ehmbu	1	Embu	1579	-0.53987	37.45743	481
+ehmbzen	1	Embsen	754	53.17606	10.34625	340
+ehmdehn	1	Emden	754	53.36592	7.20846	471
+ehmden	1	Emden	754	53.36592	7.20846	471
+ehmerald	1	Emerald	154	-23.52296	148.15784	417
+	1	Emerald	156	-37.93167	145.44093	347
+ehmerivill	1	Emeryville	3656	37.83132	-122.28525	407
+ehmerson	1	Emerson	3637	40.97621	-74.02625	389
+	1	Emerson	3632	34.12704	-84.75549	319
+ehmerson khill	1	Emerson Hill	3645	40.60872	-74.09598	389
+ehmeryvil	1	Emeryville	3656	37.83132	-122.28525	407
+ehmerzakker	1	Emersacker	747	48.48965	10.6738	316
+ehmet	1	Emet	3480	39.343	29.25847	438
+ehmett	1	Emmett	3661	43.8735	-116.4993	382
+ehmgerst	1	Amherst	3642	42.36723	-72.51852	460
+	1	Amherst	3627	41.39782	-82.22238	408
+ehmiliano sapata	1	Emiliano Zapata	2277	18.84103	-99.18373	469
+	1	Emiliano Zapata	2269	19.34361	-98.97472	440
+	1	Emiliano Zapata	2281	17.74058	-91.76635	430
+	1	Emiliano Zapata	2273	19.6545	-98.54379	394
+	1	Emiliano Zapata	2276	25.91028	-100.28056	379
+	1	Emiliano Zapata	2293	30.75417	-116.00306	376
+	1	Emiliano Zapata	2294	19.99177	-102.61429	357
+	1	Emiliano Zapata	2274	16.17222	-94.06423	353	Arriaga
+	1	Emiliano Zapata	2298	22.10562	-102.2998	348
+	1	Emiliano Zapata	2282	19.55861	-97.91667	346
+	1	Emiliano Zapata	2281	17.9946	-92.96296	342	Centro
+	1	Emiliano Zapata	2289	23.71643	-103.19396	331	Río Grande
+	1	Emiliano Zapata	2292	24.44291	-103.88928	331
+	1	Emiliano Zapata	2271	20.54841	-97.525	330	Tihuatlán
+	1	Emiliano Zapata	2289	23.5726	-103.30137	327	Sain Alto
+	1	Emiliano Zapata	2295	21.36457	-104.91369	323
+	1	Emiliano Zapata	2274	16.72669	-93.81033	318	Cintalapa
+	1	Emiliano Zapata	2274	16.1617	-93.26164	318	Villa Corzo
+	1	Emiliano Zapata	2271	20.37944	-97.18429	318	Papantla
+	1	Emiliano Zapata	2268	21.92149	-100.91358	317
+	1	Emiliano Zapata	2271	20.86343	-97.72138	315	Álamo Temapache
+	1	Emiliano Zapata	2294	19.33823	-101.93549	314	Taretan
+	1	Emiliano Zapata	2278	20.22722	-89.46738	313
+	1	Emiliano Zapata	2288	19.38466	-104.96582	313
+	1	Emiliano Zapata	2274	16.18198	-91.9678	309	La Independencia
+	1	Emiliano Zapata	2274	15.66917	-92.23861	309	Bella Vista
+	1	Emiliano Zapata	2274	16.28917	-90.62083	304	Marqués de Comillas
+ehmiliano sapata ehl ranchito	1	Emiliano Zapata (El Ranchito)	2288	19.24394	-104.71863	327
+ehmiliano sapata kasauates	1	Emiliano Zapata (Casahuates)	2277	18.93056	-98.95889	305
+ehmiliano sapata san khose bata	1	Emiliano Zapata (San José Bata)	2269	19.91111	-99.00667	335
+ehmiliano sapata santo domingo	1	Emiliano Zapata (Santo Domingo)	2269	19.57972	-99.78806	387
+ehmilio karransa	1	Emilio Carranza	2289	24.10319	-103.66714	327
+ehmilio karransa santa krus	1	Emilio Carranza (Santa Cruz)	2272	19.71278	-97.65278	319
+ehmilio portes khil	1	Emilio Portes Gil	2269	19.64444	-99.91667	357
+	1	Emilio Portes Gil	2272	19.30751	-97.51027	348
+ehminbej	1	Eminbey	3517	41.54755	42.78199	216
+ehminens	1	Eminence	3624	38.37007	-85.18051	341
+ehminjonju	1	Eminönü	3503	41.01754	28.97101	444
+ehmirdag	1	Emirdağ	3457	39.01972	31.15	430
+ehmirdogan	1	Emirdoğan	3477	37.86285	27.9453	312
+ehmiti	1	Amity	3665	45.11567	-123.20733	322
+ehmkendorf	1	Emkendorf	756	54.26263	9.84738	319
+ehmlikhgajm	1	Emlichheim	754	52.61122	6.85059	383
+ehmlikhkhajm	1	Emlichheim	754	52.61122	6.85059	383
+ehmmaus	1	Emmaus	3639	40.53954	-75.49685	406
+	1	Emmaus	2777	56.775	36.126	353
+ehmmauss	1	Emmaus	2777	56.775	36.126	353
+ehmmelord	1	Emmeloord	2417	52.71083	5.74861	467
+ehmmelskhauzen	1	Emmelshausen	749	50.15484	7.55185	369
+ehmmen	1	Emmen	2413	52.77917	6.90694	476
+	1	Emmen	548	47.07819	8.27331	449
+ehmmerikh	1	Emmerich	751	51.83933	6.24792	450
+ehmmerikh am rajn	1	Emmerich	751	51.83933	6.24792	450
+ehmmersdorf an der donau	1	Emmersdorf an der Donau	143	48.2414	15.33721	288
+ehmmertsburg	1	Emmetsburg	3648	43.11274	-94.68304	358
+ehmmetten	1	Emmetten	551	46.95658	8.51467	309
+ehmmingen liptingen	1	Emmingen-Liptingen	748	47.93333	8.88333	366
+ehmmitsburg	1	Emmitsburg	3626	39.70454	-77.32693	348
+ehmpake tarriba	1	Empaque Tarriba	2291	23.90028	-106.93111	311
+ehmpalme	1	Empalme	2287	27.96166	-110.81411	463
+ehmpalme ehskobedo	1	Empalme Escobedo	2286	20.67174	-100.74892	413
+ehmpedrado	1	Empedrado	115	-27.95178	-58.80584	100
+ehmpfingen	1	Empfingen	748	48.39258	8.71036	362
+ehmpuriabrava	1	Empuriabrava	964	42.24691	3.12059	390
+ehmsbjuren	1	Emsbüren	754	52.39354	7.30379	398
+ehmsdetten	1	Emsdetten	751	52.1734	7.52781	455
+ehmskirkhen	1	Emskirchen	747	49.55282	10.71278	379
+ehmstek	1	Emstek	754	52.83404	8.15716	405
+ehmtingkhauzen	1	Emtinghausen	754	52.93333	8.96667	323
+ehmtmansberg	1	Emtmannsberg	747	49.89231	11.64466	306
+ehmu park	1	Emu Park	154	-23.2568	150.82679	336
+ehn nadzhaf	1	Najaf	1416	32.02594	44.34625	568
+ehn nakura	1	En Nâqoûra	1743	33.11806	35.13972	440
+ehn nukhud	1	An Nuhūd	2926	12.7	28.43333	503
+ehn nuumanija	1	An Nu‘mānīyah	1413	32.55621	45.41293	504
+ehna	1	Ena	1518	35.44722	137.38332	469
+ehna khishka	1	Sernovodsk	2794	43.31277	45.15969	400
+ehnand	1	Esnandes	1015	46.24992	-1.1159	329
+ehnbon	1	Hennebont	1022	47.80479	-3.27812	416
+ehncersdorf an der fisha	1	Enzersdorf an der Fischa	143	48.08502	16.60832	334
+ehnch	1	Encs	1271	48.33067	21.11169	384
+ehnchjoping	1	Enköping	2931	59.63607	17.07768	435
+ehnckljosterle	1	Enzklösterle	748	48.66638	8.47083	311
+ehndimeshk	1	Andīmeshk	1417	32.4615	48.35368	513
+ehndingen	1	Endingen	542	47.53742	8.29036	329
+ehndirej	1	Endirey	2819	43.16316	46.65401	384
+ehndr	1	Indre	1021	47.2	-1.66667	359
+ehndrefalva	1	Endrefalva	1286	48.12705	19.57715	306
+ehndrjus	1	Andrews	3628	33.45128	-79.5609	346
+	1	Andrews	3636	35.20175	-83.82407	325
+	1	Andrews	3622	40.86254	-85.60165	306
+ehndrjus ehjr fors bejs	1	Andrews Air Force Base	3626	38.80531	-76.8746	347
+ehne le shato	1	Ainay-le-Château	1020	46.71125	2.69238	308
+ehnehrgadar	1	Enerhodar	3593	47.49048	34.66199	472
+ehnem	1	Enem	2831	44.9264	38.90584	425
+ehnen bomon	1	Hénin-Beaumont	1016	50.41359	2.96485	440
+ehnergeticheskij	1	Otegen Batyra	1718	43.41845	77.02187	428
+ehnergetik	1	Energetik	2827	51.7445	58.7934	396
+ehnergetikov	1	Enyerhyetykaw	456	53.5871	27.0535	339
+ehnergetykau	1	Enyerhyetykaw	456	53.5871	27.0535	339
+ehnergodar	1	Enerhodar	3593	47.49048	34.66199	472
+ehnevetak	1	Enewetak	2000	11.34735	162.33733	100
+ehnfild	1	Enfield Town	1038	51.65147	-0.08497	520
+	1	Enfield	3641	41.97621	-72.59176	466
+ehngadin	1	Engadine	155	-34.06564	151.01266	393
+ehngaru	1	Engaru	1551	44.0481	143.54548	428
+ehngel jurt	1	Engel’-Yurt	2794	43.32633	46.36048	374
+ehngelberg	1	Engelberg	562	46.82107	8.40133	362
+ehngelkhartshtetten	1	Engelhartstetten	143	48.1816	16.88367	299
+ehngels	1	Engels	2823	51.48389	46.10528	529
+ehngels jurt	1	Engel’-Yurt	2794	43.32633	46.36048	374
+ehngelsbrand	1	Engelsbrand	748	48.83333	8.65	364
+ehngelskirkhen	1	Engelskirchen	751	50.98854	7.41391	432
+ehngeltal	1	Engelthal	747	49.47181	11.39943	304
+ehngen	1	Engen	748	47.85534	8.77342	383
+ehnger	1	Enger	751	52.14063	8.55772	430
+ehngerdal	1	Engerdal	2424	61.75904	11.95937	100
+ehngervicdorf	1	Engerwitzdorf	148	48.34507	14.44204	285
+ehnglevud	1	Englewood	3659	39.64777	-104.98776	452
+ehnglsi	1	Anglesea	156	-38.4073	144.18587	339
+ehnglvud	1	Englewood	3659	39.64777	-104.98776	452
+	1	Englewood	3637	40.89288	-73.97264	446
+	1	Englewood	3627	39.87756	-84.30217	413
+	1	Englewood	3633	41.77976	-87.64588	412
+	1	Englewood	3629	36.36673	-89.15479	321	Obion County
+	1	Englewood	3629	35.42452	-84.48743	319	McMinn County
+ehnglvud kliffs	1	Englewood Cliffs	3637	40.88538	-73.95236	373
+ehngure	1	Engure	1843	57.16061	23.22527	321
+ehnid	1	Enid	3638	36.39559	-97.87839	471
+ehningen	0	Ehningen	748	48.65882	8.94124	388
+	1	Öhningen	748	47.66186	8.88674	358
+ehningen unter akhalm	1	Eningen unter Achalm	748	48.48686	9.25946	403
+ehnion	1	Union	3624	38.9459	-84.6805	376
+ehnjo	1	Esneux	256	50.53596	5.56775	413
+ehnkam	1	Encamp	0	42.53474	1.58014	405
+ehnkamp	1	Encamp	0	42.53474	1.58014	405
+ehnkarnason	1	Encarnación	2716	-27.33176	-55.86662	488
+ehnkarnason de dias	1	Encarnación de Díaz	2288	21.52631	-102.24024	440
+ehnkhtal	1	Enhtal	2135	49.2475	105.37361	100
+ehnkirkh	1	Enkirch	749	49.98434	7.12997	322
+ehnkrusikhada 3ra sekson las kalsadas	1	Encrucijada 3ra. Sección (Las Calzadas)	2281	18.25491	-93.55619	318
+ehnn arbor	1	Ann Arbor	3644	42.27756	-83.74088	507
+ehnna	1	Enna	1458	37.5655	14.27433	436
+ehnnepetal	1	Ennepetal	751	51.29848	7.3629	451
+ehnnetbjurgen	1	Ennetbürgen	551	46.98423	8.41003	363
+ehnnigerlo	1	Ennigerloh	751	51.83843	8.03093	432
+ehnnis	1	Ennis	1328	52.84361	-8.98639	445
+	1	Ennis	3618	32.32931	-96.62527	428
+ehnniskerri	1	Enniskerry	1329	53.1925	-6.16917	328
+ehnniskillen	1	Enniskillen	1040	54.34615	-7.64133	416
+ehnniskorti	1	Enniscorthy	1329	52.50083	-6.55778	399
+ehnnistimon	1	Ennistimon	1328	52.94472	-9.29222	302
+ehno	1	Eno	997	62.80511	30.15422	384
+ehnonkoski	1	Enonkoski	991	62.08333	28.93333	311
+ehnontekijo	1	Enontekiö	985	68.38573	23.63215	325
+ehnpin	1	Encheng	634	22.18659	112.30424	505
+ehnramadas	1	Enramadas	2268	21.88316	-100.78204	314
+ehnrike ehstrada	1	Enrique Estrada	2268	22.2403	-100.88869	331
+ehnsenada	1	Ensenada	2293	31.87149	-116.60071	565
+	1	Ensenada	114	-34.86074	-57.91238	481
+	1	La Ensenada	594	-41.20746	-72.5384	282
+ehnsh	1	Hinche	1260	19.1409	-72.01194	427
+ehnshi	1	Enshi	625	30.3	109.48333	545
+ehnsinal kolorado	1	Encinal Colorado	2275	17.00995	-95.10732	305
+ehnsinitas	1	Encinitas	3656	33.03699	-117.29198	480
+ehnsino	1	Encino	3656	34.15917	-118.50119	435
+ehnsisajm	1	Ensisheim	1018	47.86584	7.35052	384
+ehnsiso	1	Enciso	961	42.14946	-2.26953	220
+ehnskhede	1	Enschede	2407	52.21833	6.89583	519
+ehnskhedeh	1	Enschede	2407	52.21833	6.89583	519
+ehnsli	1	Ensley	3621	30.51881	-87.27275	431
+ehntabladero	1	Entabladero	2271	20.27597	-97.54931	352
+ehntavi	1	Enthavi	2269	19.50496	-99.57353	368
+ehntebbe	1	Entebbe	3614	0.05621	32.47949	501
+ehnterprajz	1	Enterprise	3660	36.02525	-115.24194	504
+	1	Enterprise	3617	31.31517	-85.85522	445
+	1	Enterprise	3665	45.42626	-117.27878	328
+	1	Enterprise	3658	37.57359	-113.71913	326
+ehntiat	1	Entiat	3663	47.67596	-120.20841	308
+ehntoni	1	Anthony	3657	32.00399	-106.60583	397
+	1	Anthony	3618	31.99927	-106.60555	374
+	1	Anthony	3623	37.15336	-98.03117	335
+ehntrans	1	The Entrance	155	-33.33876	151.4978	331
+ehntrena	1	Entrena	961	42.38782	-2.53066	318
+ehntronke de mateuala ehl uisache	1	Entronque de Matehuala (El Huizache)	2268	22.925	-100.45889	317
+ehntronke laredo salinas viktorija	1	Entronque Laredo-Salinas Victoria	2276	25.855	-100.24722	344
+ehnugu	1	Enugu	2374	6.44132	7.49883	598
+ehnvigado	1	Envigado	644	6.17591	-75.59174	521
+ehnzingen	1	Oensingen	546	47.28764	7.71612	366
+eholie	0	Eholié	568	5.45312	-3.11525	336
+ehor	0	Ehor	2371	6.6155	5.98238	100
+ehouassabo	0	Ehouassabo	568	5.38464	-3.20669	312
+ehouman	0	Ehouman	578	6.00128	-4.74083	302
+ehpalejkin	1	Apalachin	3645	42.06952	-76.15465	306
+ehpasojukan	1	Epazoyucan	2273	20.01811	-98.63585	350
+ehpe	1	Epe	2381	6.58412	3.98336	493
+	1	Epe	2411	52.3475	5.98333	452
+ehpedz	1	Ekpedz	2278	20.31704	-88.43015	314
+ehperne	1	Épernay	1018	49.04	3.95922	443
+ehpfenbakh	1	Epfenbach	748	49.33917	8.90778	340
+ehpfendorf	1	Epfendorf	748	48.25	8.6	355
+ehpfingen	1	Öpfingen	748	48.28636	9.80259	337
+ehpigmenio gonsales	1	Epigmenio González	2283	20.55055	-100.16494	350
+ehpila	1	Épila	956	41.60045	-1.28007	362
+ehpinal	1	Épinal	1018	48.18324	6.45304	460
+ehpine sjur sen	1	Épinay-sur-Seine	1024	48.9535	2.31514	466
+ehpitasio uerta	1	Epitacio Huerta	2294	20.13527	-100.29292	309
+ehpl krik	1	Apple Creek	3627	40.75172	-81.8393	308
+ehpl mauntin lejk	1	Apple Mountain Lake	3619	38.92428	-78.10139	315
+ehpl vehlli	1	Apple Valley	3656	34.50083	-117.18588	486
+	1	Apple Valley	3627	40.4389	-82.35391	370
+ehpl velli	1	Apple Valley	3649	44.73191	-93.21772	471
+ehppelborn	1	Eppelborn	758	49.4	6.96667	426
+ehppelkhajm	1	Eppelheim	748	49.4019	8.63644	415
+ehppenbrun	1	Eppenbrunn	749	49.11667	7.56667	319
+ehppenshtajn	1	Schwarzenbach	143	47.63547	16.35109	297
+ehppertskhauzen	1	Eppertshausen	746	49.95056	8.85389	377
+ehpping	1	Epping	1038	51.69815	0.11055	403
+ehppingen	1	Eppingen	748	49.13645	8.91229	433
+ehppiskhauzen	1	Eppishausen	747	48.16667	10.51667	326
+ehpplton siti	1	Appleton City	3634	38.19058	-94.02939	304
+ehpron	1	Épron	1023	49.22174	-0.37085	327
+ehpshtajn	1	Eppstein	746	50.14277	8.39231	413
+ehpsom	1	Epsom	1038	51.3305	-0.27011	450
+ehpuehrt	1	Epworth	3868	-17.89	31.1475	501
+ehpvors	1	Epworth	3648	42.445	-90.93208	329
+ehpvort	1	Epworth	3648	42.445	-90.93208	329
+ehr	1	Ayr	1039	55.46273	-4.63393	467
+ehr la vil	1	Aire-la-Ville	558	46.19057	6.04287	305
+ehr rabba	1	Ar Rabbah	1502	31.26923	35.73829	363
+ehr rakhad	1	Ar Rahad	2917	12.71667	30.65	456
+ehr ramadi	1	Ramadi	1409	33.42056	43.30778	535
+ehr ramta	1	Ar Ramthā	1496	32.55873	36.00816	519
+ehr rashidija	1	Errachidia	1896	31.9314	-4.42663	500
+ehr rijad	1	Riyadh	2874	24.68773	46.72185	692
+ehr rosejres	1	Er Roseires	2924	11.8659	34.3869	477
+ehr ryjad	1	Riyadh	2874	24.68773	46.72185	692
+ehr sjur la lis	1	Aire-sur-la-Lys	1016	50.63871	2.39876	402
+ehrak	1	Arāk	1434	34.09493	49.69809	570
+ehrandio	1	Erandio	960	43.30438	-2.97352	439
+ehrandol	1	Erandol	1369	20.92206	75.32641	449
+ehrang	0	Ehrang	749	49.81606	6.69823	396
+ehravure	1	Eravur Town	1773	7.7782	81.6038	436
+ehrba	1	Erbaa	3499	40.66889	36.5675	472
+ehrbakh	1	Erbach	746	49.66148	8.99402	414
+ehrbana	1	Urbana	3633	40.11059	-88.20727	463
+ehrbendorf	1	Erbendorf	747	49.83983	12.04593	373
+ehrbet	1	Irbit	2825	57.66863	63.07072	462
+ehrbil	1	Erbil	1405	36.19117	44.00943	621
+ehrbjomon	1	Herbeumont	256	49.78086	5.2358	321
+ehrbjukhus	1	Örbyhus	2931	60.22407	17.70138	331
+ehrble	1	Herblay-sur-Seine	1024	48.98994	2.1699	440
+ehrbottjan	1	Őrbottyán	1276	47.68711	19.28239	393
+ehrcen	1	Aerzen	754	52.04953	9.25856	403
+ehrckhauzen	1	Erzhausen	746	49.95528	8.6475	386
+ehrd	1	Érd	1276	47.39489	18.91361	486
+ehrdehneh bulgan	1	Eg-Uur	2123	50.10944	101.57528	100
+ehrdehneh mandal	1	Öldziyt	2122	48.52843	101.37394	100
+ehrdehneht	1	Erdenet	2137	49.03333	104.08333	499
+ehrdehneht khot	1	Erdenet	2137	49.03333	104.08333	499
+ehrdemli	1	Erdemli	3484	36.60498	34.30836	467
+ehrdenet	1	Erdenet	2137	49.03333	104.08333	499
+ehrding	1	Erding	747	48.30603	11.90686	453
+ehrdjokertesh	1	Erdőkertes	1276	47.67261	19.30786	400
+ehrdmannkhauzen	1	Erdmannhausen	748	48.94256	9.29615	369
+ehrdveg	1	Erdweg	747	48.3318	11.30339	375
+ehrebru	1	Örebro	2938	59.27412	15.2066	519
+ehrebuni	1	Erebuni	89	40.13309	44.53009	481
+ehredia	1	Heredia	680	9.99872	-84.11587	434
+ehredija	1	Heredia	680	9.99872	-84.11587	434
+ehregli	1	Ereğli	3458	37.51333	34.04672	519
+	1	Ereğli	3504	41.28261	31.41806	495
+ehrehbru	1	Örebro	2938	59.27412	15.2066	519
+ehrehn khoto	1	Erenhot	636	43.6475	111.97667	422
+ehrel	1	Oerel	754	53.48261	9.06142	327
+ehren	1	Airaines	1016	49.96826	1.94266	333
+ehrenberg	0	Ehrenberg	3655	33.60419	-114.52523	317
+	0	Ehrenberg	744	50.95692	12.45918	301
+ehrenburg	0	Ehrenburg	754	52.7465	8.70595	323
+ehrendingen	0	Ehrendingen	542	47.5025	8.34729	366
+ehrenforst	1	Sławięcice	2586	50.37207	18.32176	314
+ehrenfridersdorf	1	Ehrenfriedersdorf	745	50.64934	12.97009	373
+ehrenfriedersdorf	0	Ehrenfriedersdorf	745	50.64934	12.97009	373
+ehrenhausen	0	Ehrenhausen	145	46.72417	15.58667	306
+ehreshin	1	Erechim	380	-27.63461	-52.2754	498
+ehretrija	1	Erétria	1127	38.40097	23.8022	362
+ehreze	1	Érezée	256	50.29292	5.55815	347
+ehrezing	1	Eresing	747	48.087	11.02388	324
+ehrftshtadt	1	Erftstadt	751	50.81481	6.79387	471
+ehrfud	1	Arfoud	1896	31.4353	-4.23258	450
+ehrfurt	1	Erfurt	744	50.97734	11.03536	534
+ehrgli	1	Ērgļi	1858	56.89752	25.63668	334
+ehrgolding	1	Ergolding	747	48.57654	12.17102	406
+ehrgoldsbakh	1	Ergoldsbach	747	48.69263	12.20442	387
+ehri	1	Erie	3639	42.12922	-80.08506	500
+	1	Erie	3659	40.05026	-105.04998	433
+	1	Erie	3633	41.65642	-90.07929	319
+	1	Erie	3623	37.56811	-95.24331	305
+ehriberto valdes romero ehl guajabo	1	Heriberto Valdez Romero (El Guayabo)	2291	25.94056	-109.13722	332
+ehriche	1	Erice	1458	38.03785	12.58778	276
+ehrik	1	Erick	3638	35.21533	-99.86649	304
+ehring	1	Ering	747	48.29921	13.15029	328
+ehringen	1	Öhringen	748	49.19884	9.5072	436
+ehringsdorf	0	Ehringsdorf	744	50.9588	11.34177	378
+ehringshausen	0	Ehringshausen	746	50.6	8.38333	398
+ehringskhauzen	1	Ehringshausen	746	50.6	8.38333	398
+ehriskirkh	1	Eriskirch	748	47.62479	9.54197	364
+ehrisvil	1	Eriswil	540	47.07816	7.85149	315
+ehrivan	1	Yerevan	89	40.17765	44.5126	636
+ehrkek	1	Agarak	92	41.01072	44.46845	309
+ehrkelenc	1	Erkelenz	751	51.07947	6.31531	465
+ehrkelin	1	Erquelinnes	256	50.30688	4.11129	397
+ehrken	1	Örkény	1276	47.12991	19.43324	369
+ehrken shakhar	1	Erken-Shakhar	2813	44.3778	41.9584	100
+ehrkenbrekhtsvajler	1	Erkenbrechtsweiler	748	48.55656	9.43211	333
+ehrkerode	1	Erkerode	754	52.20485	10.70982	303
+ehrkhүү khot	1	Irkutsk	2844	52.29566	104.29076	580
+ehrkhүү khoto	1	Irkutsk	2844	52.29566	104.29076	580
+ehrki	1	Yerky	3594	48.98606	30.99579	359
+	1	Erquy	1022	48.63126	-2.46507	357
+ehrkin port	1	Freeport	397	26.53333	-78.7	443
+ehrkkhajm	1	Erkheim	747	48.0373	10.3357	349
+ehrkner	1	Erkner	753	52.42	13.75437	407
+ehrkrat	1	Erkrath	751	51.22235	6.90831	468
+ehrkules	1	Hércules	2285	28.04306	-103.79111	359
+ehrl	1	Earle	3630	35.27509	-90.46677	336
+ehrla	1	Ärla	2939	59.27983	16.67896	311
+ehrlabrunn	1	Erlabrunn	747	49.85972	9.84417	320
+ehrlakh	1	Bad Erlach	143	47.72722	16.21444	344
+	1	Erlach	540	47.0422	7.09728	305
+ehrlangen	1	Erlangen	747	49.59099	11.00783	501
+ehrlanger	1	Erlanger	3624	39.01673	-84.60078	427
+ehrlbakh kirkhberg	1	Kirchberg	745	50.76141	12.76481	327	50.76° N 12.76° E
+ehrlem	1	Earlham	3648	41.49193	-94.12412	315
+ehrlen	1	Erlen	553	47.54814	9.23415	349
+ehrlenbakh	1	Oerlenbach	747	50.15	10.13333	373
+	1	Erlenbach	543	47.30298	8.59743	366
+	1	Erlenbach im Simmental	540	46.66021	7.55445	324
+ehrlenbakh im zimmental	1	Erlenbach im Simmental	540	46.66021	7.55445	324
+ehrlenbakh na majne	1	Erlenbach am Main	747	49.80341	9.16311	399
+ehrlenze	1	Erlensee	746	50.16304	8.97823	410
+ehrli	1	Early	3618	31.7421	-98.94561	345
+ehrli bich	1	Airlie Beach	154	-20.26751	148.71471	312
+ehrligkhajm	1	Erligheim	748	49.0225	9.09722	343
+ehrlingford	1	Urlingford	1329	52.72056	-7.5825	302
+ehrlingkhauzen	1	Oerlinghausen	751	51.95453	8.6622	424
+ehrlington	1	Earlington	3624	37.27421	-87.51194	315
+ehrlisajm pre kolmar	1	Herrlisheim-près-Colmar	1018	48.01835	7.32668	321
+ehrmanos sedilo	1	Hermanos Cedillo	2271	17.25325	-94.61284	309
+ehrmanvil sjur mer	1	Hermanville-sur-Mer	1023	49.28464	-0.31544	345
+ehrmatingen	1	Ermatingen	553	47.67057	9.08573	339
+ehrmelo	1	Ermelo	3846	-26.53333	29.98333	500
+	1	Ermelo	2411	52.29833	5.62222	401
+ehrmenekhildo galeana	1	Hermenegildo Galeana	2274	15.5527	-93.00685	307	Pijijiapan
+	1	Hermenegildo Galeana	2274	16.57722	-93.35944	303	Ocozocoautla de Espinosa
+	1	Hermenegildo Galeana	2272	18.25667	-98.10222	302
+	1	Hermenegildo Galeana	2290	30.11348	-107.61632	100
+ehrmenekhildo galeana 2da sekson	1	Hermenegildo Galeana 2da. Sección	2281	18.17054	-93.13508	328
+ehrmenekhildo kh aldana	1	Hermenegildo J. Aldana	2271	18.00611	-94.61222	337
+ehrmezinde	1	Ermesinde	2683	41.21653	-8.55318	460
+ehrmigua	1	Hermigua	952	28.16766	-17.19051	334
+ehrmita de guadalupe	1	Ermita de Guadalupe	2289	22.58658	-103.0324	337
+ehrmitazh	1	Hermitage	3629	36.19617	-86.6225	458
+	1	Hermitage	3639	41.23339	-80.44868	421
+	1	Hermitage	3634	37.94142	-93.31631	267
+ehrmon	1	Ermont	1024	48.99004	2.25804	445
+ehrmosa	1	Hermosa	2549	14.8314	120.5081	453
+ehrmosa bich	1	Hermosa Beach	3656	33.86224	-118.39952	430
+ehrmosilo	1	Hermosillo	2287	29.08874	-110.96677	591
+	1	Ejido Hermosillo	2293	32.51158	-114.92304	371
+ehrmoso kampo	1	Hermoso Campo	121	-27.61005	-61.34421	387
+ehrmua	1	Ermua	960	43.18725	-2.50261	421
+ehrnan peres	1	Hernán-Pérez	948	40.21246	-6.46479	271
+ehrnani	1	Hernani	960	43.26615	-1.97615	431
+ehrndtebrjuk	1	Erndtebrück	751	50.98927	8.25288	389
+ehrnsgaden	1	Ernsgaden	747	48.73333	11.58333	316
+ehrnshehldsvik	1	Örnsköldsvik	2942	63.29091	18.71525	451
+ehrnshjoldsvik	1	Örnsköldsvik	2942	63.29091	18.71525	451
+ehrnstbrun	1	Ernstbrunn	143	48.528	16.362	323
+ehrnstbrunn	1	Ernstbrunn	143	48.528	16.362	323
+ehrnstkhofen	1	Ernsthofen	143	48.12915	14.48058	336
+ehrnstofen	1	Ernsthofen	143	48.12915	14.48058	336
+ehroes de chapultepek	1	Héroes de Chapultepec	2274	16.0692	-92.28621	307
+ehroes de chapultepek rodeo de san antonio	1	Héroes de Chapultepec (Rodeo de San Antonio)	2294	20.31111	-101.5025	322
+ehroika puehbla deh saragosa	1	Puebla	2272	19.04778	-98.20723	623
+ehrolckhajm	1	Erolzheim	748	48.09001	10.073	350
+ehrongarikuaro	1	Erongarícuaro	2294	19.5887	-101.72052	341
+ehrpel	1	Erpel	749	50.58333	7.23333	342
+ehrpeli	1	Erpeli	2819	42.80584	46.97732	356
+ehrpolckhajm	1	Erpolzheim	749	49.48917	8.22472	309
+ehrrameljuri	1	Herramélluri	961	42.50295	-3.01954	215
+ehrrameluri	1	Herramélluri	961	42.50295	-3.01954	215
+ehrrera	1	Herrera	947	37.36396	-4.84979	380
+	1	Herrera	130	-28.48291	-63.06624	100
+ehrrera de pisuehrga	1	Herrera de Pisuerga	959	42.59492	-4.33034	339
+ehrrera de sorija	1	Herrera de Soria	959	41.76269	-3.01243	148
+ehrrera del duke	1	Herrera del Duque	948	39.1684	-5.05049	356
+ehrroutaun	1	Arrowtown	2452	-44.93837	168.81007	333
+ehrseka	1	Ersekë	72	40.33778	20.67889	390
+ehrshekvadkert	1	Érsekvadkert	1286	47.99619	19.20231	358
+ehrsta	1	Ørsta	2423	62.19983	6.12904	380
+ehrstal	1	Herstal	256	50.66415	5.62346	456
+ehrstfeld	1	Erstfeld	560	46.81885	8.65052	359
+ehrsundsbro	1	Örsundsbro	2931	59.73333	17.3	312
+ehrt	1	Earth	3618	34.23314	-102.41075	301
+ehrtil	1	Ertil’	2780	51.83818	40.80169	410
+ehrtingen	1	Ertingen	748	48.1	9.46667	374
+ehrukh	1	Eruh	3490	37.7491	42.17964	390
+ehruvil sen kler	1	Hérouville-Saint-Clair	1023	49.21088	-0.30653	439
+ehrv	1	Herve	256	50.64083	5.79353	422
+ehrvald	1	Ehrwald	149	47.4	10.91667	342
+ehrvas	1	Hervás	948	40.27081	-5.86721	358
+ehrvin	1	Irvine	1039	55.6194	-4.65508	453
+	1	Erwin	3629	36.14511	-82.41681	378
+	1	Erwin	3636	35.32683	-78.67613	367
+ehrvitte	1	Erwitte	751	51.6127	8.3384	421
+ehrwald	0	Ehrwald	149	47.4	10.91667	342
+ehrzigen	1	Ersigen	540	47.09368	7.59507	318
+ehrzin	1	Erzin	3466	36.95348	36.19839	442
+	1	Erzin	2848	50.26	95.1623	347
+ehrzindzhan	1	Erzincan	3494	39.73919	39.49015	518
+ehrzinzhan	1	Erzincan	3494	39.73919	39.49015	518
+ehrzorum	1	Erzurum	3497	39.90861	41.27694	589
+ehrzurum	1	Erzurum	3497	39.90861	41.27694	589
+ehs sanamejn	1	Aş Şanamayn	3270	33.07186	36.18316	441
+ehs sib	1	Seeb	2472	23.67027	58.18911	567
+ehs sidzhn	1	Al Mazra‘ah	3267	32.78152	36.47838	100
+ehs sinbillavejn	1	As Sinbillāwayn	915	30.88251	31.46275	509
+ehs suvejda	1	As-Suwayda	3267	32.70896	36.56951	477
+ehs suvejra	1	Essaouira	1897	31.5125	-9.77	493
+ehsasi	1	Esashi	1551	44.93528	142.58472	393	Esashi Gun
+ehsberg	1	Esbjerg	768	55.47028	8.45187	486
+ehsehn	1	Essen	751	51.45657	7.01228	577
+ehseisa	1	Ezeiza	114	-34.8544	-58.52474	506
+ehsekiel montes	1	Ezequiel Montes	2283	20.6657	-99.89872	415
+ehselchakan	1	Hecelchakán	2284	20.17659	-90.13427	401
+ehsem	1	Iḩsim	3275	35.72078	36.55631	100
+ehsen ehki	1	Pushkino	3586	45.20373	34.97642	304
+ehsenler	1	Esenler	3503	41.0435	28.87619	572
+ehsfuersos unidos	1	Esfuerzos Unidos	2292	24.82142	-104.99022	304
+ehsh	1	Aesch	539	47.47104	7.5973	401
+ehsh grouv	1	Ash Grove	3634	37.31533	-93.5852	317
+ehsh shatra	1	Ash Shaţrah	1403	31.40906	46.1727	526
+ehsh sjur alzet	1	Esch-sur-Alzette	1825	49.49583	5.98056	456
+ehsh sjur alzett	1	Esch-sur-Alzette	1825	49.49583	5.98056	456
+ehsh sjur alzette	1	Esch-sur-Alzette	1825	49.49583	5.98056	456
+ehsh sjur sjur	1	Esch-sur-Sûre	1816	49.91139	5.93639	254
+ehshample	1	Eixample	964	41.38896	2.16179	513
+ehshau	1	Eschau	747	49.81889	9.2592	362
+ehshberngem	1	Ashburnham	3642	42.6362	-71.90785	375
+ehshborn	1	Eschborn	746	50.14328	8.57111	435
+ehsheburg	1	Escheburg	756	53.4671	10.30945	348
+ehshede	1	Eschede	754	52.73494	10.2354	359
+ehshelbronn	1	Eschelbronn	748	49.31944	8.86528	341
+ehshelon	1	Echelon	3637	39.84845	-74.99572	403
+ehshen	1	Eschen	1765	47.21071	9.52223	365
+ehshenbakh	1	Eschenbach	541	47.23981	8.92156	396
+ehshenc	1	Eschenz	553	47.64793	8.87472	318
+ehsher	1	Esher	1038	51.36969	-0.36693	472
+ehshera	1	Eshera	1053	43.04056	40.93583	333
+ehsherskhauzen	1	Eschershausen	754	51.92664	9.64282	358
+ehshford	1	Ashford	1038	51.14648	0.87376	480	Kent
+ehshirol	1	Échirolles	1020	45.14603	5.71441	452
+ehshkene	1	Kostochkovka	3586	45.31747	34.67418	296
+ehshland	1	Ashland	3624	38.47841	-82.63794	432
+	1	Ashland	3651	41.03916	-96.36835	341
+	1	Ashland	3652	43.69535	-71.63063	310
+ehshlehnd	1	Ashland	3665	42.19458	-122.70948	432
+	1	Ashland	3627	40.86867	-82.31822	431
+	1	Ashland	3634	38.77448	-92.25713	359
+ehshlend	1	Ashland	3656	37.69465	-122.11385	434
+	1	Ashland	3634	38.77448	-92.25713	359
+	1	Ashland	3651	41.03916	-96.36835	341
+ehshlikon	1	Eschlikon	553	47.46361	8.96381	354
+ehshlkam	1	Eschlkam	747	49.29883	12.91573	355
+ehshno la melin	1	Échenoz-la-Méline	1025	47.60086	6.13544	345
+ehsholcmat	1	Escholzmatt	548	46.9135	7.93426	351
+ehshpinju	1	Espinho	2685	41.00763	-8.64125	452
+ehshtabula	1	Ashtabula	3627	41.86505	-80.78981	426
+ehshtarrezha	1	Estarreja	2685	40.75648	-8.57207	100
+ehshton	1	Ashton	3661	44.07158	-111.44829	303
+ehshton ander lajn	1	Ashton-under-Lyne	1038	53.48876	-2.0989	464
+ehshtoril	1	Estoril	2672	38.70571	-9.39773	437
+ehshtrejtu da kaleta	1	Estreito da Calheta	2677	32.73704	-17.18674	321
+ehshvajler	1	Eschweiler	751	50.81854	6.27184	475
+ehshvege	1	Eschwege	746	51.18386	10.05329	433
+ehshvill	1	Asheville	3636	35.60095	-82.55402	498
+ehsikha	1	Écija	947	37.5422	-5.0826	460
+ehsilda pauler	1	Ecilda Paullier	3683	-34.35778	-57.04883	341
+ehsiroglu	1	Esiroğlu	3508	40.87331	39.68829	100
+ehsk	1	Esk	154	-27.23895	152.42223	324
+ehskaldes ehndzhordani	1	les Escaldes	5	42.50729	1.53414	420
+ehskaldes ehngordani	1	les Escaldes	5	42.50729	1.53414	420
+ehskalerilja lagunas	1	Escalerilla Lagunas	2270	17.37806	-98.84667	308
+ehskaleriljas	1	Escalerillas	2268	22.11167	-101.07305	368
+ehskamiljas	1	Escamillas	2291	23.27217	-106.2467	304
+ehskanaba	1	Escanaba	3644	45.74525	-87.06458	409
+ehskandyda	1	Escondido	3656	33.11921	-117.08642	518
+ehskaraj	1	Ezcaray	961	42.32536	-3.01309	333
+ehskarsega	1	Escárcega	2284	18.60891	-90.74544	447
+ehskeda	1	Esqueda	2287	30.7275	-109.58781	383
+ehskel	1	Esquel	136	-42.91147	-71.31947	445
+ehskhar	1	Eskhar	3598	49.79736	36.59025	373
+ehski alikech	1	Alekseyevka	3586	45.58194	33.6298	297
+ehskiarab	1	Eskiarab	3693	40.36972	71.41861	394
+ehskifordjur	1	Eskifjörður	1450	65.07306	-14.01525	302
+ehskifordur	1	Eskifjörður	1450	65.07306	-14.01525	302
+ehskilstuna	1	Eskilstuna	2939	59.36661	16.5077	483
+ehskina	1	Esquina	115	-30.01476	-59.5289	442
+ehskishehkhir	1	Eskişehir	3501	39.77667	30.52056	596
+ehskishekhir	1	Eskişehir	3501	39.77667	30.52056	596
+ehskobares	1	Escobares	3618	26.41062	-98.96253	339
+ehskobedo	1	Escobedo	2285	27.23372	-101.41314	273
+ehskodevr	1	Escaudœuvres	1016	50.2	3.26667	353
+ehskolastikas	1	Escolásticas	2283	20.42789	-100.21216	340
+ehskolin de olarte	1	Escolín de Olarte	2271	20.49823	-97.42298	303
+ehskondido	1	Escondido	3656	33.11921	-117.08642	518
+ehskopon	1	Escautpont	1016	50.41875	3.55341	364
+ehskoriasa	1	Eskoriatza	960	43.01829	-2.52598	360
+ehskuadron dossientos uno	1	Escuadrón Doscientos Uno	2285	25.67463	-103.349	303
+ehskuinapa de idalgo	1	Escuinapa de Hidalgo	2291	22.83474	-105.77766	449
+ehskuintla	1	Escuintla	1151	14.30097	-90.78816	519
+	1	Escuintla	2274	15.31944	-92.65833	398
+ehslarn	1	Eslarn	747	49.58345	12.52156	350
+ehslingen am nekkar	1	Esslingen	748	48.73961	9.30473	497
+ehsljov	1	Eslöv	2932	55.83928	13.30393	427
+ehsloeh	1	Eslohe	751	51.25369	8.16949	397
+ehsmeralda	1	Esmeralda	685	21.85207	-78.11694	431
+	1	Esmeralda	2292	25.74254	-103.4308	335
+ehsmeraldas	1	Esmeraldas	874	0.9592	-79.65397	534
+	1	Esmeraldas	378	-19.7625	-44.31389	493
+ehsna	1	Esna	927	25.29336	32.55402	567
+ehspalon	1	Espalion	1027	44.52237	2.76265	367
+ehspanita	1	Españita	2282	19.46286	-98.42434	339
+ehspanola	1	Española	3657	35.99113	-106.08058	401
+ehspargush	1	Espargos	706	16.75524	-22.9446	439
+ehsparragosa de lares	1	Esparragosa de Lares	948	38.97517	-5.26968	303
+ehspekha de san marselino	1	Espeja de San Marcelino	959	41.80227	-3.2223	239
+ehspekhon	1	Espejón	959	41.83023	-3.25936	232
+ehspelet	1	Espelette	1015	43.34052	-1.44798	331
+ehspelkamp	1	Espelkamp	751	52.38141	8.62303	442
+ehspenau	1	Espenau	746	51.39664	9.47021	369
+ehspenkhajn	1	Espenhain	745	51.18926	12.47885	346
+ehsperans	1	Esperance	151	-33.85919	121.89164	414
+ehsperansa	1	Esperanza	2287	27.58046	-109.93119	459
+	1	Esperanza	119	-31.44957	-60.93153	456
+	1	Esperanza	2272	18.85853	-97.37641	389
+	1	Esperanza	2283	20.64565	-100.11097	341
+ehsperaza	1	Espéraza	1027	42.93503	2.22082	334
+ehspinal	1	Espinal	653	4.14924	-74.88429	475
+	1	Espinal	2271	20.25817	-97.40028	343
+ehspinosa de los monteros	1	Espinosa de los Monteros	959	43.07754	-3.55365	330
+ehspita	1	Espita	2278	21.01062	-88.30672	406
+ehspoo	1	Espoo	989	60.2052	24.6522	551
+ehsse le nansi	1	Essey-lès-Nancy	1018	48.705	6.22691	391
+ehssehks	1	Essex	3626	39.30927	-76.47496	459
+ehssehksvill	1	Essexville	3644	43.6153	-83.84192	353
+ehsseks	1	Essex	3626	39.30927	-76.47496	459
+	1	Essex	469	42.17509	-82.82483	392
+	1	Essex	3642	42.63204	-70.78283	317
+ehsseks fehlls	1	Essex Fells	3637	40.82454	-74.28459	334
+ehsseksvill	1	Essexville	3644	43.6153	-83.84192	353
+ehsselbakh	1	Esselbach	747	49.85528	9.52583	331
+ehssen	1	Essen	751	51.45657	7.01228	577
+	1	Essen	754	52.7228	7.93721	391
+ehssenbakh	1	Essenbach	747	48.61332	12.21833	404
+ehssenkhajm	1	Essenheim	749	49.93056	8.15556	350
+ehssing	1	Essing	747	48.93467	11.78972	301
+ehssingen	1	Essingen	748	48.80859	10.02773	381
+ehsso	1	Esso	2856	55.92736	158.70731	330
+ehssojla	1	Essoyla	2820	61.86983	33.14901	352
+ehssuehjra	1	Essaouira	1897	31.5125	-9.77	493
+ehstakada	1	Estacada	3665	45.28957	-122.3337	350
+ehstal	1	Esthal	749	49.38333	7.98333	320
+ehstansija de animas	1	Estancia de Ánimas	2289	22.49131	-101.99261	342
+ehstansija de guadalupe	1	Estancia de Guadalupe	2289	22.28207	-101.65819	324
+ehstansija del ljano	1	Estancia del Llano	2286	20.51093	-100.72672	327
+ehstansuela	1	Estanzuela	2271	19.46081	-96.85819	365
+	1	Estanzuela	2268	22.26889	-101.00806	314
+ehstansuela de romero	1	Estanzuela de Romero	2286	20.18398	-100.50374	318
+ehstapilja	1	Estapilla	2281	17.54451	-91.4058	304
+ehstason kreehl	1	Creel	2290	27.75281	-107.63472	370
+ehste	1	Este	1462	45.22338	11.66379	423
+ehsteh	1	Este	1462	45.22338	11.66379	423
+ehstehll manor	1	Estell Manor	3637	39.41206	-74.74239	324
+ehstehrsund	1	Östersund	2946	63.1792	14.63566	470
+ehstejts of fort lauderdejl khistorikal	1	Estates of Fort Lauderdale (historical)	3621	26.0522	-80.17939	326
+ehsteli	1	Estelí	2403	13.09291	-86.35589	498
+ehstelja	1	Estella-Lizarra	958	42.67182	-2.03226	415
+ehstempjui	1	Estaimpuis	256	50.70485	3.26785	397
+ehstenfeld	1	Estenfeld	747	49.82896	10.00588	369
+ehstepa	1	Estepa	947	37.29263	-4.87896	410
+ehstepona	1	Estepona	947	36.42764	-5.14589	483
+ehster	1	Estaires	1016	50.64574	2.72782	378
+	1	Ester	3662	64.84722	-148.01444	339
+ehstergom	1	Esztergom	1284	47.7928	18.74148	446
+ehstermalm	1	Östermalm	2944	59.33879	18.08487	426
+ehstero de milpas	1	Estero de Milpas	2271	21.25433	-97.45031	319
+ehstero del idolo	1	Estero del Ídolo	2271	20.89022	-97.65877	358
+ehsteros	1	Esteros	2267	22.5201	-98.12637	335
+ehstersund	1	Östersund	2946	63.1792	14.63566	470
+ehstervegen	1	Esterwegen	754	52.99288	7.63327	372
+ehstervill	1	Estherville	3648	43.40163	-94.83276	378
+ehstes park	1	Estes Park	3659	40.37721	-105.52167	380
+ehstevan	1	Estevan	473	49.13337	-102.98422	405
+ehstipak	1	Estipac	2288	20.36238	-103.72282	342
+ehstor	1	Astor	3621	29.16248	-81.52535	319
+ehstrablen	1	Estrablin	1020	45.51546	4.96173	354
+ehstrada	1	Estrada	2286	20.5295	-100.86564	324
+ehstre sen deni	1	Estrées-Saint-Denis	1016	49.42602	2.64293	358
+ehstrelja de belen	1	Estrella de Belén	2274	17.38722	-91.95861	306
+ehstremos	1	Extremoz	364	-5.70556	-35.30722	479
+ehstringen	1	Östringen	748	49.21911	8.71192	411
+eht	1	East Hartford	3641	41.78232	-72.61203	471
+eht taif	1	Ta’if	2871	21.27028	40.41583	584
+eht tell ehl abjad	1	Tall Abyaḑ	3266	36.69648	38.95382	100
+eht tukba	1	Thuqbah	2869	26.26022	50.20486	510
+ehtabl sjur mer	1	Étables-sur-Mer	1022	48.63333	-2.83333	342
+ehtakh	1	Etah	1366	27.55879	78.65692	512
+ehtamp	1	Étampes	1024	48.43507	2.16233	436
+ehtanjak	1	Étagnac	1015	45.89498	0.77871	301
+ehtapl	1	Étaples	1016	50.52194	1.63319	406
+ehtavakh	1	Etāwah	1366	26.77615	79.02133	541
+ehtc	1	Oetz	149	47.2	10.9	339
+ehtcelvang	1	Etzelwang	747	49.5276	11.58603	320
+ehtchokhoa	1	Etchojoa	2287	26.91065	-109.62549	399
+ehtchoropo	1	Etchoropo	2287	26.77045	-109.68325	307
+ehtehlbruk	1	Ettelbruck	1819	49.8475	6.10417	380
+ehtigkhajm	1	Ötigheim	748	48.89085	8.23442	364
+ehtiskhajm	1	Ötisheim	748	48.96667	8.8	368
+ehtjup	1	Étupes	1025	47.50525	6.87075	354
+ehtmar	1	Atmore	3617	31.02379	-87.49387	400
+ehtoka	1	Etoka	2805	43.913	43.037	350
+ehtova	1	Etowah	3629	35.32341	-84.52493	355
+ehtre	1	Aytré	1015	46.13417	-1.11826	392
+ehtreta	1	Étretat	1023	49.70669	0.20523	322
+ehtringen	1	Ettringen	747	48.1	10.65	353
+ehtsatlan	1	Etzatlán	2288	20.76652	-104.07899	413
+ehttelbrjuk	1	Ettelbruck	1819	49.8475	6.10417	380
+ehttenkhajm	1	Ettenheim	748	48.25696	7.81247	408
+ehtterbek	1	Etterbeek	257	50.83272	4.38835	468
+ehttingen	1	Ettingen	539	47.48225	7.54654	370
+ehttingen in bajern	1	Oettingen in Bayern	747	48.95274	10.60465	373
+ehttisvil	1	Ettiswil	548	47.15031	8.01759	326
+ehttlboro	1	Attleboro	3642	41.94454	-71.28561	465
+ehttlingen	1	Ettlingen	748	48.94094	8.40763	459
+ehtukuaro	1	Etúcuaro	2294	19.89219	-102.13073	310	Tangancícuaro
+	1	Etúcuaro	2294	19.41927	-101.21474	306	Madero
+ehtumbi	1	Etoumbi	528	0.02889	14.90556	405
+ehu	1	Ezhou	625	30.4	114.83333	529
+ehuan	1	Euán	2278	20.99694	-89.34051	308
+ehuasso	0	Ehuasso	568	6.32597	-3.44403	376
+ehudora	1	Eudora	3630	33.10957	-91.26206	332
+ehufaula	1	Eufaula	3638	35.28722	-95.5825	347
+ehugbo	1	Afikpo	2388	5.89258	7.93534	486
+ehuikro	0	Ehuikro	568	6.53086	-4.41667	325
+ehuklid	1	Euclid	3627	41.5931	-81.52679	468
+ehupora	1	Eupora	3635	33.54068	-89.26701	333
+ehura	1	Eura	996	61.13333	22.13333	405
+ehure	1	Aure	2423	63.2679	8.52913	353
+ehureka	1	Eureka	3634	38.50255	-90.6279	403
+ehureka de medija luna ehureka	1	Eureka de Media Luna (Eureka)	2292	25.79889	-103.37361	308
+ehureka i belen	1	Eureka y Belén	2281	17.55968	-92.92899	318
+ehusebio	1	Eusébio	365	-3.89	-38.45056	487
+ehustevoll	1	Austevoll	2422	60.10952	5.16246	372
+ehvaj	1	Aywaille	256	50.47411	5.67684	403
+ehvalon	1	Avalon	3637	39.10122	-74.71766	311
+ehvan baj zeh si	1	Avon-by-the-Sea	3637	40.19234	-74.01597	326
+ehvans	1	Evans	3659	40.37637	-104.69219	433
+ehvans siti	1	Evans City	3639	40.76923	-80.06284	325
+ehvansdehjl	1	Evansdale	3648	42.46915	-92.28102	368
+ehvansdejl	1	Evansdale	3648	42.46915	-92.28102	368
+ehvanstan	1	Evanston	3633	42.04114	-87.69006	488
+ehvanston	1	Evanston	3633	42.04114	-87.69006	488
+	1	Evanston	3666	41.26828	-110.96324	408
+ehvansvil	1	Evansville	3622	37.97476	-87.55585	508
+ehvansvill	1	Evansville	3622	37.97476	-87.55585	508
+	1	Evansville	3647	42.78028	-89.29928	372
+	1	Evansville	3666	42.85997	-106.26836	347
+ehvanton	1	Evanton	1039	57.66385	-4.34004	315
+ehvart	1	Evart	3644	43.90058	-85.2581	327
+ehvaz	1	Ahvaz	1417	31.31901	48.6842	592
+ehvelehs	1	Eveleth	3649	47.46243	-92.53991	357
+ehven jekhuda	1	Even Yehuda	1333	32.27162	34.88563	419
+ehven malmezon	1	Évin-Malmaison	1016	50.43923	3.03139	368
+ehvensk	1	Evensk	2858	61.91732	159.23302	331
+ehvenskaj	1	Evensk	2858	61.91732	159.23302	331
+ehvere	1	Evere	257	50.87441	4.39905	462
+ehverett	1	Everett	3663	47.97898	-122.20208	503
+	1	Everett	3642	42.40843	-71.05366	466
+	1	Everett	3639	40.01147	-78.37335	325
+ehvergem	1	Evergem	255	51.11306	3.70976	450
+ehvergrin	1	Evergreen	3617	31.4335	-86.95692	358
+ehvermen	1	Everman	3618	32.63097	-97.28918	380
+ehverson	1	Everson	3663	48.92012	-122.34266	342
+ehversvinkel	1	Everswinkel	751	51.92595	7.8469	398
+ehverturneo	1	Övertorneå	2930	66.38778	23.65425	328
+ehverze	1	Oeversee	756	54.7	9.43333	330
+ehvijarvi	1	Evijärvi	986	63.36667	23.48333	336
+ehvilar	1	Evilard	540	47.15046	7.23895	337
+ehvjan le ben	1	Évian-les-Bains	1020	46.40111	6.58793	391
+ehvlet	1	Eveleth	3649	47.46243	-92.53991	357
+ehvo	1	Ewo	536	-0.87465	14.81648	407
+ehvo le ben	1	Évaux-les-Bains	1015	46.17475	2.48546	320
+ehvon	1	Avon	3627	41.45171	-82.03542	435
+	1	Avon	3641	41.80982	-72.83065	428
+ehvon lehjk	1	Avon Lake	3627	41.50532	-82.0282	437
+ehvondejl	1	Avondale	3655	33.4356	-112.3496	491
+ehvora	1	Évora	2673	38.56587	-7.90405	473
+ehvresi	1	Évrecy	1023	49.09904	-0.50421	314
+ehvrika	1	Eureka	3656	40.80207	-124.16367	443
+	1	Eureka	3634	38.50255	-90.6279	403
+	1	Eureka	3633	40.72143	-89.27286	373
+	1	Eureka	3623	37.82392	-96.28917	339
+	1	Eureka	3664	48.87996	-115.0535	304
+ehvrjo	1	Évreux	1023	49.02414	1.15082	476
+ehvropos	1	Evropós	1132	40.89703	22.55277	358
+ehvtara	1	Avtury	2794	43.16345	46.00152	426
+ehwia	1	Ahwiaa	1082	6.76051	-1.59402	451	Kwabre District
+ehwiaa	1	Ahwiaa	1082	6.76051	-1.59402	451	Kwabre District
+ehz	1	Èze	1026	43.72799	7.36194	342
+ehz zakazik	1	Zagazig	924	30.58768	31.502	563
+ehz zallak	1	Az Zallāq	301	26.0475	50.48639	396
+ehz zarka	1	Zarqa	1505	32.07275	36.08796	590
+ehz zavija	1	Az Zāwīyah	1887	32.7571	12.72764	530
+	1	Zawiya	1887	32.75222	12.72778	527
+ehz zintan	1	Zintan	1881	31.93155	12.25291	452
+ehz zubajr	1	Az Zubayr	1399	30.39213	47.70175	509
+ehzanvil	1	Ézanville	1024	49.02794	2.36787	395
+ehzena	1	Athena	3665	45.8118	-118.49053	306
+ehzens	1	Esens	754	53.64866	7.61267	384
+ehzharehlis	1	Ežerėlis	1805	54.88315	23.60396	331
+ehzhehrelis	1	Ežerėlis	1805	54.88315	23.60396	331
+ehzherelis	1	Ežerėlis	1805	54.88315	23.60396	331
+ehzhva	1	Ezhva	2803	61.81281	50.72834	475
+ehzi	1	Jesi	1472	43.52142	13.24368	457
+ehzjnepazary	1	Aydınca	3519	40.56972	36.13917	100
+eian	1	Hwasŏng	1666	41.25556	129.49278	500
+eib	1	Eisenach	744	50.9807	10.31522	461
+eibar	0	Eibar	960	43.18493	-2.47158	444
+eibau	0	Eibau	745	50.98272	14.66214	371
+eibelstadt	0	Eibelstadt	747	49.72392	9.99962	346
+eibeng	1	Aubange	256	49.56652	5.80492	417
+eibenschitz	1	Ivančice	734	49.10144	16.37752	400
+eibenstock	0	Eibenstock	745	50.49431	12.59978	383
+eibenstoka	1	Eibenstock	745	50.49431	12.59978	383
+eibergen	0	Eibergen	2411	52.1	6.64861	422
+eibiswald	0	Eibiswald	145	46.68667	15.24722	313
+	2	Sankt Oswald ob Eibiswald	145	46.70833	15.14667	247
+eich	0	Eich	548	47.15116	8.16695	321
+	0	Eich	1818	49.62889	6.13194	318
+	2	Hegnau / Sunnebüel-Eich	543	47.39246	8.6791	321
+eich am sempachersee	1	Eich	548	47.15116	8.16695	321
+eich i sveits	1	Eich	548	47.15116	8.16695	321
+eich lu	1	Eich	548	47.15116	8.16695	321
+eichberg	0	Eichberg	541	47.34374	9.5314	310
+	0	Eichberg	145	47.38188	15.97356	263
+eiche	0	Eiche	753	52.40467	12.98841	366
+eichelwang	0	Eichelwang	149	47.59951	12.18633	271
+eichem	2	Appelterre-Eichem	255	50.81597	3.97808	348
+eichenau	0	Eichenau	747	48.16667	11.31667	407
+eichenbarleben	0	Eichenbarleben	752	52.16688	11.40125	307
+eichenberg	0	Eichenberg	150	47.53333	9.78333	262
+eichenbruck	1	Wągrowiec	2584	52.80842	17.19961	441
+eichenbuhl	0	Eichenbühl	747	49.70556	9.32917	344
+eichendorf	0	Eichendorf	747	48.63266	12.85586	382
+eichenried	0	Eichenried	747	48.27748	11.78206	331
+eichenried bei erding	1	Eichenried	747	48.27748	11.78206	331
+eichenzell	0	Eichenzell	746	50.49536	9.69672	404
+eichfeld	0	Eichfeld	145	46.72528	15.76806	253
+eichgraben	0	Eichgraben	143	48.17204	15.98391	242
+eichigt	0	Eichigt	745	50.35	12.16667	313
+eichliacker	1	Töss (Kreis 4) / Eichliacker	543	47.48727	8.7074	326
+eichlinghofen	0	Eichlinghofen	751	51.47926	7.4086	391
+eichsen	2	Mühlen Eichsen	750	53.75775	11.25006	304
+eichstaett	0	Eichstätt	747	48.88854	11.19675	412
+eichstatt	0	Eichstätt	747	48.88854	11.19675	412
+eichstetten	0	Eichstetten	748	48.09427	7.74244	350
+eichwald	1	Dubí	738	50.68558	13.78561	391
+	1	Chalampé	1018	47.82019	7.54113	301
+eichwalde	0	Eichwalde	753	52.36667	13.61667	377
+eichweid	1	Wädenswil / Eichweid	543	47.21847	8.6744	280
+eichwiesen	1	Dietlikon / Eichwiesen	543	47.4191	8.62078	284
+eickau	1	Ajka	1279	47.10196	17.55892	450
+eickendorf	0	Eickendorf	752	51.94765	11.67538	309
+eickendorf boerdeland	1	Eickendorf	752	51.94765	11.67538	309
+eickendorf bordeland	1	Eickendorf	752	51.94765	11.67538	309
+eickendorf landkreis schoenebeck	1	Eickendorf	752	51.94765	11.67538	309
+eickendorf landkreis schonebeck	1	Eickendorf	752	51.94765	11.67538	309
+eicklingen	0	Eicklingen	754	52.55075	10.1854	352
+eid	1	Edd	944	13.93088	41.6938	405
+eidas	1	Ydes	1020	45.34722	2.43727	330
+eide	0	Eide	2423	62.91735	7.44669	307
+	1	Eiði	1009	62.2993	-7.09245	281
+eide kommun	1	Eide	2423	62.91735	7.44669	307
+eide pa nordmore	1	Eide	2423	62.91735	7.44669	307
+eideann na seachd muir	1	Edinburgh of the Seven Seas	2958	-37.06757	-12.31155	346
+eidelstedt	0	Eidelstedt	757	53.60697	9.90538	425
+eidelstee	1	Eydelstedt	754	52.69241	8.54668	329
+eidenberg	0	Eidenberg	148	48.39439	14.23313	297
+eidfjord	0	Eidfjord	2422	60.4675	7.07193	276
+eidfjord i hardanger	1	Eidfjord	2422	60.4675	7.07193	276
+eidfjords kommun	1	Eidfjord	2422	60.4675	7.07193	276
+eidgah	1	Eidghah	2569	35.34712	74.85632	100
+eidghah	0	Eidghah	2569	35.34712	74.85632	100
+eidhi	1	Eiði	1009	62.2993	-7.09245	281
+eidi	0	Eiði	1009	62.2993	-7.09245	281
+eidis	1	Eiði	1009	62.2993	-7.09245	281
+eidis bygdasavn	1	Eiði	1009	62.2993	-7.09245	281
+eidlitz	1	Údlice	738	50.4406	13.45738	302
+eido	1	Yeongdong	1673	36.175	127.77639	464
+eidson road	0	Eidson Road	3618	28.6772	-100.48702	395
+eidsvaag	1	Eidsvåg	2422	60.43677	5.31032	350
+	1	Eidsvåg	2423	62.77656	8.0655	295
+eidsvag	0	Eidsvåg	2422	60.43677	5.31032	350
+	0	Eidsvåg	2423	62.77656	8.0655	295
+eidsvold	1	Eidsvoll	2428	60.3311	11.26264	100
+eidsvoll	0	Eidsvoll	2428	60.3311	11.26264	100
+eidsvoll kommun	1	Eidsvoll	2428	60.3311	11.26264	100
+eidun	1	Aydūn	1496	32.50528	35.85809	396
+eie	1	Yeniseysk	2838	58.45073	92.17243	430
+eielson air force base	0	Eielson Air Force Base	3662	64.66327	-147.05442	342
+eielson air force base cdp	1	Eielson Air Force Base	3662	64.66327	-147.05442	342
+eielson ehjr fors bejs	1	Eielson Air Force Base	3662	64.66327	-147.05442	342
+eifuku	0	Eifuku	1528	35.6755	139.63992	390
+eigeltingen	0	Eigeltingen	748	47.85802	8.89784	354
+eigenbilzen	0	Eigenbilzen	255	50.87491	5.57582	336
+eigenbrakel	1	Braine-l'Alleud	256	50.68363	4.36784	457
+eight ash green	0	Eight Ash Green	1038	51.89587	0.8228	305
+eight four right	2	Chak Sixty-eight-Four Right	2564	30.75228	73.20257	375
+eight mile plains	0	Eight Mile Plains	154	-27.58333	153.1	389
+eight mile rock	0	Eight Mile Rock	386	26.51667	-78.78333	398
+eight nine a left	2	Chak One Hundred Eighty-eight Nine A Left	2564	30.62234	72.96035	371
+eight nine left	2	Chak One Hundred Thirty-eight Nine Left	2564	30.55988	72.96739	412
+	2	Chak Ninety-eight -Nine Left	2564	30.595	73.11335	398
+	2	Chak One Hundred Eight -Nine Left	2564	30.56043	73.09316	383
+eight six right	2	Chak Eighty-eight -Six Right	2564	30.71727	73.08187	372
+eighteen nine left	2	Chak One Hundred Eighteen Nine Left	2564	30.47779	73.056	380
+eighty eight nine a left	2	Chak One Hundred Eighty-eight Nine A Left	2564	30.62234	72.96035	371
+eighty eight six right	2	Chak Eighty-eight -Six Right	2564	30.71727	73.08187	372
+eighty five a nine left	2	Chak One Hundred Eighty-five A Nine Left	2564	30.56427	72.92878	389
+eighty seven nine left	2	Chak One Hundred Eighty-seven Nine Left	2564	30.60569	72.95684	386
+eighty six nine left	2	Chak One Hundred Eighty-six Nine Left	2564	30.58736	72.95292	390
+eighty three twelve l	2	Chak Eighty Three Twelve L	2564	30.28068	72.50178	334
+eigias	1	Igis	544	46.94531	9.57218	383
+eiguliai	0	Eiguliai	1805	54.93133	23.93243	431
+eiheiji	1	Iijima	1519	36.09005	136.35994	428
+eij	1	Īj	1441	29.0214	54.2459	380
+eijitsu	1	Yeonil	1670	36.00446	129.3185	454
+eijsden	0	Eijsden	2418	50.78	5.7177	407
+eik	1	Yeysk	2821	46.69263	38.27907	494
+	1	Ceek	3218	8.99907	45.35824	364
+eike	0	Eike	2425	59.39833	5.36389	315
+eikeln	1	Eicklingen	754	52.55075	10.1854	352
+eiken	0	Eiken	542	47.53361	7.98801	329
+eikendorf	1	Eickendorf	752	51.94765	11.67538	309
+eiko	1	Yingkou	631	40.66472	122.23176	577
+eil	0	Eil	751	50.89362	7.07967	395
+	1	Eyl	3225	7.9803	49.8164	428
+eil wak	1	El Wak	1585	2.80922	40.92885	478
+eilabun	0	‘Eilabun	1331	32.83675	35.40083	377
+eilanden	2	Westelijke Eilanden	2409	52.38735	4.88758	317
+eilao	1	Illano	965	43.33385	-6.8656	276
+eilat	0	Eilat	1334	29.55805	34.94821	475
+eilbeck	1	Eilbek	757	53.56776	10.04718	405
+eilbek	0	Eilbek	757	53.56776	10.04718	405
+eilean	1	Ellon	1039	57.36405	-2.07313	400
+eilean a chroinn	1	Burntisland	1039	56.05865	-3.23664	380
+eilean arainn	1	Isle of Arran	1039	55.58145	-5.21233	370
+eilean bharraigh	1	Barra	1039	56.98035	-7.45731	304
+eilean leodhais	1	Isle of Lewis	1039	58.21901	-6.38803	427
+eilenburg	0	Eilenburg	745	51.45984	12.63338	422
+eilenburga	1	Eilenburg	745	51.45984	12.63338	422
+eilenburgum	1	Eilenburg	745	51.45984	12.63338	422
+eilginn	1	Elgin	1039	57.64947	-3.31843	440
+eilon	1	Elon	1331	33.06325	35.22014	310
+eilsberis	1	Aylesbury	1038	51.81665	-0.81458	487
+eilsen	1	Bad Eilsen	754	52.24215	9.09822	336
+eilsleben	0	Eilsleben	752	52.14708	11.21035	336
+eimannsruh	1	Sivac	2776	45.70446	19.38267	384
+eimbuddel	1	Eimsbüttel	757	53.57416	9.95679	513
+eimbueddel	1	Eimsbüttel	757	53.57416	9.95679	513
+eime	0	Eime	754	52.07449	9.72118	346
+eimeldingen	0	Eimeldingen	748	47.63333	7.6	334
+eimen	0	Eimen	754	51.88333	9.78333	307
+eimeo	0	Eimeo	154	-21.03766	149.1763	318
+eimke	0	Eimke	754	52.96601	10.31324	301
+eimoren	1	Imzouren	1894	35.14637	-3.85063	460
+eimsbuettel	0	Eimsbüttel	757	53.57416	9.95679	513
+eimsbuttel	0	Eimsbüttel	757	53.57416	9.95679	513
+ein	1	Eindhoven	2412	51.44083	5.47778	537
+ein aiyala	1	‘En Ayyala	1335	32.62899	34.94483	310
+ein ajala	1	‘En Ayyala	1335	32.62899	34.94483	310
+ein al arab	1	‘Ayn al ‘Arab	3273	36.89095	38.35347	470
+ein al basha	1	‘Ayn al Bāshā	1497	32.05726	35.83109	100
+ein arik	1	‘Ayn ‘Arīk	2669	31.90613	35.14254	319
+ein ayala	1	‘En Ayyala	1335	32.62899	34.94483	310
+ein ayalah	1	‘En Ayyala	1335	32.62899	34.94483	310
+ein dor	1	‘En Dor	1331	32.65683	35.41642	307
+ein el bayda	1	‘Ayn al Bayḑā	3276	35.65599	35.88871	100
+ein el sokhna	1	Al ‘Ayn as Sukhnah	936	29.58902	32.33597	466
+ein gannim	1	Janīn	2669	32.45943	35.30086	454
+ein mahel	1	‘Ein Māhil	1331	32.72325	35.35298	415
+ein mahil	0	‘Ein Māhil	1331	32.72325	35.35298	415
+ein nakube	1	‘Ein Naqūbā	1332	31.79366	35.12064	359
+ein nakuebe	1	‘Ein Naqūbā	1332	31.79366	35.12064	359
+ein naqquba	1	‘Ein Naqūbā	1332	31.79366	35.12064	359
+ein naquba	0	‘Ein Naqūbā	1332	31.79366	35.12064	359
+ein quniya	0	‘Ein Qunīya	1331	33.2378	35.73114	332
+ein rafa	0	‘Ein Rāfa	1332	31.7902	35.11528	315
+ein sarid	0	Ein Sarid	1333	32.27413	34.93408	318
+ein sokhna	1	Al ‘Ayn as Sukhnah	936	29.58902	32.33597	466
+ein vared	1	Ein Vered	1333	32.26667	34.93333	323
+ein vered	0	Ein Vered	1333	32.26667	34.93333	323
+ein wered	1	Ein Vered	1333	32.26667	34.93333	323
+ein yaakov	1	‘En Ya‘aqov	1331	33.00986	35.2308	306
+ein yaaqov	1	‘En Ya‘aqov	1331	33.00986	35.2308	306
+ein yabrud	1	‘Ayn Yabrūd	2669	31.94918	35.25122	347
+einabus	1	‘Aynabūs	2669	32.14706	35.24513	337
+einbeck	0	Einbeck	754	51.82018	9.86961	447
+eind	2	Someren-Eind	2412	51.3575	5.73333	344
+eindhout	0	Eindhout	255	51.10385	4.9999	352
+eindhove	1	Eindhoven	2412	51.44083	5.47778	537
+eindhoven	0	Eindhoven	2412	51.44083	5.47778	537
+eindhovena	1	Eindhoven	2412	51.44083	5.47778	537
+eindhovenas	1	Eindhoven	2412	51.44083	5.47778	537
+eindhoveno	1	Eindhoven	2412	51.44083	5.47778	537
+eindje	1	Someren-Eind	2412	51.3575	5.73333	344
+eindovia	1	Eindhoven	2412	51.44083	5.47778	537
+eine	0	Eine	255	50.86726	3.61815	317
+einersheim	1	Markt Einersheim	747	49.68663	10.29155	308
+einfeld	0	Einfeld	756	54.12112	9.98902	379
+eingdorf	1	Eugendorf	144	47.86765	13.12609	386
+einhausen	0	Einhausen	746	49.67667	8.54833	377
+einighausen	0	Einighausen	2418	51.00167	5.82778	313
+eins	2	Altenhagen Eins	754	52.17083	9.51553	306
+	2	Hanstedt Eins	754	53.04642	10.37444	301
+einsiedel	1	Mníšek	741	50.83163	15.0563	326
+einsiedel an der gollnitz	1	Mníšek nad Hnilcom	3175	48.80409	20.80476	327
+einsiedeln	0	Einsiedeln	550	47.12849	8.74735	420
+einville	1	Einville-au-Jard	1018	48.65569	6.48447	310
+einville au jard	0	Einville-au-Jard	1018	48.65569	6.48447	310
+einzoren	1	Imzouren	1894	35.14637	-3.85063	460
+einzorene	1	Imzouren	1894	35.14637	-3.85063	460
+eioundiou	1	Dioundiou	2344	12.61677	3.54427	391
+eipel	1	Úpice	730	50.51237	16.01607	374
+eira	0	Eira	989	60.15646	24.93704	273
+eiragola	1	Ariogala	1805	55.262	23.477	356
+eiras	0	Eiras	2688	40.24827	-8.41549	423
+eirdnburg	1	Aardenburg	2415	51.27333	3.44722	330
+eireavan	1	Yerevan	89	40.17765	44.5126	636
+eirinoupoli	0	Eirinoúpoli	1132	40.67806	22.19278	354
+eirol	0	Eirol	2685	40.61075	-8.53687	379
+eirunepe	0	Eirunepé	368	-6.66028	-69.87361	455
+eisbach	0	Eisbach	145	47.11667	15.26667	298
+eischen	0	Eischen	1826	49.68556	5.87861	335
+eisden	0	Eisden	255	50.98463	5.71433	401
+	1	Eijsden	2418	50.78	5.7177	407
+eisdorf	1	Eisdorf am Harz	754	51.76152	10.17591	326
+eisdorf am harz	0	Eisdorf am Harz	754	51.76152	10.17591	326
+eisdorf uber herzberg	1	Eisdorf am Harz	754	51.76152	10.17591	326
+eisdorp	1	Eisdorf am Harz	754	51.76152	10.17591	326
+eiselfing	0	Eiselfing	747	48.04114	12.24272	347
+eisen	0	Eisen	1670	35.9675	128.93083	475
+	1	Yeongju	1670	36.82167	128.63083	493
+eisenach	0	Eisenach	744	50.9807	10.31522	461
+eisenas	1	Eischen	1826	49.68556	5.87861	335
+eisenbach	0	Eisenbach	748	47.96117	8.26802	335
+eisenberg	0	Eisenberg	744	50.9686	11.90207	406
+	0	Eisenberg	749	49.55859	8.07199	400
+	1	Moritzburg	745	51.15922	13.68021	391
+	2	Deutsch Schützen-Eisenberg	146	47.16667	16.45	306
+eisenberg an der march	1	Ruda nad Moravou	732	49.981	16.87782	340
+eisenberg an der morava	1	Ruda nad Moravou	732	49.981	16.87782	340
+eisenbrod	1	Železný Brod	741	50.64274	15.25408	381
+eisenburg	0	Eisenburg	747	48.01404	10.2087	318
+	1	Vasvár	1285	47.04928	16.79954	366
+eisenerz	0	Eisenerz	145	47.543	14.887	352
+eisenharz	0	Eisenharz	748	47.68866	9.95772	323
+eisenheim	1	Issenheim	1018	47.90357	7.25235	354
+eisenhuettenstadt	0	Eisenhüttenstadt	753	52.15	14.65	451
+eisenhuttenstadt	0	Eisenhüttenstadt	753	52.15	14.65	451
+eisenstadt	0	Eisenstadt	146	47.84565	16.52327	402
+eisenstadtl	1	Železnice	730	50.47274	15.38459	304
+eisenstein	1	Železná Ruda	740	49.13743	13.2352	320
+	2	Bayerisch Eisenstein	747	49.11667	13.2	312
+eisenstein markt	1	Železná Ruda	740	49.13743	13.2352	320
+eiseskes	1	Eišiškės	1809	54.17414	24.99917	353
+eisfeld	0	Eisfeld	744	50.42648	10.90695	377
+eisgarn	0	Eisgarn	143	48.91675	15.1032	258
+eisgrub	1	Lednice	734	48.79992	16.80339	334
+eishu	1	Yeongju	1670	36.82167	128.63083	493
+eisingen	0	Eisingen	748	48.95	8.66667	364
+	0	Eisingen	747	49.75972	9.83111	355
+eisiskes	0	Eišiškės	1809	54.17414	24.99917	353
+eisk	1	Yeysk	2821	46.69263	38.27907	494
+eisleben	1	Eisleben Lutherstadt	752	51.52754	11.54835	435
+	1	Eilsleben	752	52.14708	11.21035	336
+eisleben lutherstadt	0	Eisleben Lutherstadt	752	51.52754	11.54835	435
+eislingen	0	Eislingen	748	48.69515	9.70676	435
+eislingen fils	1	Eislingen	748	48.69515	9.70676	435
+eisnstod	1	Eisenstadt	146	47.84565	16.52327	402
+eissalabra	1	Chalabre	1027	42.98401	2.00611	310
+eissendorf	0	Eißendorf	757	53.45222	9.95138	410
+eissiduelh	1	Excideuil	1015	45.33699	1.04938	316
+	1	Exideuil-sur-Vienne	1015	45.88619	0.67385	303
+eissleben a 1650	1	Eisleben Lutherstadt	752	51.52754	11.54835	435
+eist	1	Heist	255	51.33867	3.23882	411
+eiszyski	1	Eišiškės	1809	54.17414	24.99917	353
+eita village	0	Eita Village	1638	1.36154	173.08113	336
+eitape	1	Aitape	2527	-3.13697	142.34913	374
+eitdorf	1	Eitorf	751	50.76667	7.45	430
+eitekebija	1	Novokazalinsk	1708	45.84806	62.15254	456
+eitelborn	0	Eitelborn	749	50.37806	7.72333	341
+eiten	1	Oyten	754	53.05498	9.01995	418
+eiterfeld	0	Eiterfeld	746	50.76667	9.8	388
+eitoku	1	Yeongdeok	1670	36.41366	129.37	100
+eitorf	0	Eitorf	751	50.76667	7.45	430
+eitting	0	Eitting	747	48.35957	11.8911	335
+eivindvik	0	Eivindvik	2422	60.98133	5.07497	100
+eivinvik	1	Eivindvik	2422	60.98133	5.07497	100

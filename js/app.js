@@ -1,13 +1,14 @@
 // SPDX-License-Identifier: MIT
 import {
   SIZES, THEMES, LETTERING, MIN_HALF, loadData, layout, clampView, draw, canvasPen,
-  toLatLon, fromLatLon, missingGlyphs, scaleOf,
+  toLatLon, fromLatLon, missingGlyphs, scaleOf, coordinates, simplify,
 } from './scene.js';
 import { makePNG, makePDF, makeSVG, pixelSize } from './export.js';
+import { loadWorld, covers, atHome, carry, explain, mountWorldPicker } from './world.js';
 
 const $ = (id) => document.getElementById(id);
 const BASE = new URL('../', import.meta.url);
-const STORE = 'map-poster-studio-web:v1';
+const STORE = 'map-poster-studio-world:v1';
 const PLACES = [ // name, lat, lon, half width in metres
   ['Śródmieście', 52.2330, 21.0160, 3000], ['Stare Miasto', 52.2497, 21.0125, 1100],
   ['Praga', 52.2535, 21.0400, 1900], ['Saska Kępa', 52.2325, 21.0560, 1500],
@@ -21,7 +22,9 @@ const DEFAULTS = {
   size: 'a3', landscape: false, border: true, marker: false, dpi: 300, lat: 52.2330, lon: 21.0160, half: 3000,
 };
 
-let data, state, exporting = false;
+// home: the packaged Warsaw map, always there. data: the map on screen, null while there is none.
+// place: the live place being shown or fetched, null for Warsaw. Only one of the two maps is ever drawn.
+let home, data = null, place = null, state, picker, exporting = false;
 
 /* ---------- state ---------- */
 
@@ -34,23 +37,29 @@ function restore() {
   if (!Object.hasOwn(THEMES, s.theme)) s.theme = DEFAULTS.theme;
   if (!Object.hasOwn(LETTERING, s.lettering)) s.lettering = DEFAULTS.lettering;
   if (![150, 300].includes(s.dpi)) s.dpi = DEFAULTS.dpi;
+  const p = saved.place;
+  if (p && Number.isFinite(p.lat) && Number.isFinite(p.lon) && Math.abs(p.lat) <= 90 && Math.abs(p.lon) <= 180) {
+    place = { lat: p.lat, lon: p.lon, label: String(p.label ?? ''), country: String(p.country ?? '') };
+  }
   return s;
 }
 
 const withXY = ({ lat, lon, ...s }) => {
-  const [cx, cy] = fromLatLon(data.meta.origin, lat, lon);
+  const [cx, cy] = fromLatLon(home.meta.origin, lat, lon);
   return { ...s, cx, cy };
 };
 
 function save() {
-  const { cx, cy, ...rest } = state, [lat, lon] = toLatLon(data.meta.origin, cx, cy);
-  try { localStorage.setItem(STORE, JSON.stringify({ ...rest, lat, lon })); } catch { /* still usable unsaved */ }
+  const { cx, cy, ...rest } = state, [lat, lon] = data ? toLatLon(data.meta.origin, cx, cy) : [aim.lat, aim.lon];
+  try { localStorage.setItem(STORE, JSON.stringify({ ...rest, lat, lon, place })); } catch { /* still usable unsaved */ }
 }
 
 /** Apply a change, keep the framing inside the data, refresh what depends on it. */
 function set(change, { moving = false } = {}) {
   Object.assign(state, change);
-  const v = clampView(state, data.meta.half);
+  if (!data) { syncOutputs(); save(); return; } // words and colours can be set while a map is on its way
+  if (moving) stuck = false;
+  const v = clampView(state, data.meta);
   Object.assign(state, { half: v.half, cx: v.cx, cy: v.cy });
   if (moving) $('place').value = $('street-note').textContent = '';
   syncOutputs(v.max);
@@ -58,13 +67,15 @@ function set(change, { moving = false } = {}) {
 }
 
 function syncOutputs(max) {
+  syncExport();
+  $('span').disabled = !data;
   const km = (state.half * 2) / 1000, text = `${km < 10 ? km.toFixed(1) : Math.round(km)} km`;
-  $('span').value = (100 * Math.log(state.half / MIN_HALF)) / Math.log(max / MIN_HALF);
+  if (data) $('span').value = (100 * Math.log(state.half / MIN_HALF)) / Math.log(max / MIN_HALF);
   $('span').setAttribute('aria-valuetext', text);
   $('span-out').textContent = `${text} · 1:${scaleOf(state).toLocaleString('en-GB')}`;
-  const [lat, lon] = toLatLon(data.meta.origin, state.cx, state.cy);
-  $('poster').setAttribute('aria-label', `Poster preview: “${state.title}”, ${THEMES[state.theme].name} theme, ${text} of streets around ${lat.toFixed(4)}° N, ${lon.toFixed(4)}° E`);
-  const bad = missingGlyphs(data.type, state.title + state.subtitle);
+  const [lat, lon] = data ? toLatLon(data.meta.origin, state.cx, state.cy) : [0, 0];
+  $('poster').setAttribute('aria-label', !data ? 'Poster preview, no map loaded' : `Poster preview: “${state.title}”, ${THEMES[state.theme].name} theme, ${text} of streets around ${coordinates(lat, lon, ', ')}`);
+  const bad = missingGlyphs(home.type, state.title + state.subtitle);
   const note = bad.length ? `The poster typefaces have no ${bad.map((c) => `“${c}”`).join(', ')}, so ${bad.length > 1 ? 'they are' : 'it is'} left out. Latin letters, including Polish, all work.` : '';
   if ($('glyph-note').textContent !== note) $('glyph-note').textContent = note;
   for (const o of $('dpi').options) {
@@ -97,6 +108,7 @@ function fit() {
 }
 
 function render(quick) {
+  if (!data) return;
   const { L, scale } = fit();
   if (quick && cached && cached.scale === scale) {
     // While the map is moving, slide the last full drawing; redraw when it rests.
@@ -123,6 +135,12 @@ function render(quick) {
   cost = performance.now() - t;
   cached = { scale, half: state.half, cx: state.cx, cy: state.cy };
   save();
+  clearTimeout(wait);
+  if (covers(data, state)) { if (gap) describe(); } else if (!stuck) {
+    gap = true;
+    mapNote('Loading the rest of the map…');
+    wait = setTimeout(extend, 350);
+  }
 }
 
 function schedule(moving) {
@@ -133,13 +151,141 @@ function schedule(moving) {
   frame = requestAnimationFrame(() => render(quick));
 }
 
+/* ---------- live maps ---------- */
+
+let loader = null, wait = 0, stuck = false, gap = false, aim = DEFAULTS;
+
+const button = (text, act) => {
+  const b = Object.assign(document.createElement('button'), { type: 'button', textContent: text });
+  b.addEventListener('click', act);
+  return b;
+};
+
+/** Empty the stage and say why. No map, old or partial, is left on screen or in the export. */
+function blank(text, ...buttons) {
+  data = cached = null;
+  clearTimeout(wait); clearTimeout(settle); cancelAnimationFrame(frame);
+  canvas.width = canvas.height = cache.width = cache.height = 1;
+  $('stage').classList.add('blank');
+  const p = Object.assign(document.createElement('p'), { textContent: text }), row = document.createElement('div');
+  row.append(...buttons);
+  const held = $('loading').contains(document.activeElement);
+  $('loading').replaceChildren(p, row);
+  if (held) buttons[0]?.focus();
+  $('loading').hidden = false;
+  mapNote('');
+  syncOutputs();
+}
+
+function showMap(map) {
+  data = map;
+  cached = null; stuck = false;
+  $('stage').classList.remove('blank');
+  $('loading').hidden = true;
+  $('home-tools').hidden = !!map.meta.live;
+  $('go-home').hidden = !map.meta.live;
+}
+
+function mapNote(text, ...more) {
+  const note = $('map-note');
+  if (note.textContent !== text || more.length) note.replaceChildren(text, ...more);
+}
+
+function describe() {
+  gap = false;
+  const { live, snapshot, hasStreets } = data.meta;
+  if (!live) return mapNote('');
+  if (hasStreets === false) return mapNote('No streets are mapped here, so the poster shows only land and water.');
+  const day = snapshot && new Date(`${snapshot}T00:00Z`).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+  mapNote(day ? `Streets as mapped on ${day}.` : '');
+}
+
+function stopLoading() { loader?.abort(); loader = null; clearTimeout(wait); }
+
+/** Show a live place from scratch. Resolves when it is on screen, replaced or has failed. */
+async function goLive(next, lat = next.lat, lon = next.lon) {
+  stopLoading();
+  const job = loader = new AbortController();
+  place = next; aim = { lat, lon };
+  $('home-tools').hidden = true; $('go-home').hidden = false;
+  const name = next.label || 'this place';
+  blank(`Loading the streets of ${name}…`, button('Back to Warsaw', leave));
+  save();
+  try {
+    const map = await loadWorld({ lat, lon, view: state, signal: job.signal });
+    if (loader !== job) return;
+    loader = null;
+    showMap({ ...map, type: home.type });
+    set({ cx: 0, cy: 0 });
+    describe();
+  } catch (err) {
+    if (loader !== job) return;
+    loader = null;
+    console.warn('Map not loaded:', err);
+    blank(`The map of ${name} could not be loaded. ${explain(err)}`, button('Try again', () => goLive(next, lat, lon)), button('Back to Warsaw', leave));
+  }
+}
+
+/** The frame moved past the loaded part of a live map: fetch around the new centre, then swap. */
+async function extend() {
+  if (loader || stuck || !data || covers(data, state)) return;
+  const job = loader = new AbortController(), [lat, lon] = toLatLon(data.meta.origin, state.cx, state.cy);
+  try {
+    const map = await loadWorld({ lat, lon, view: state, signal: job.signal });
+    if (loader !== job) return;
+    loader = null;
+    const at = carry(state, data.meta.origin, map.meta.origin); // it may have moved on meanwhile
+    showMap({ ...map, type: home.type });
+    set(at);
+    if (covers(data, state)) describe();
+  } catch (err) {
+    if (loader !== job) return;
+    loader = null; stuck = true;
+    console.warn('Map not extended:', err);
+    mapNote(`Part of the frame has no map yet. ${explain(err)} `, button('Try again', () => { stuck = false; extend(); }));
+    syncExport();
+  }
+}
+
+function showHome(lat, lon) {
+  stopLoading();
+  place = null;
+  showMap(home);
+  const [cx, cy] = fromLatLon(home.meta.origin, lat, lon);
+  set({ cx, cy });
+  describe();
+}
+
+function goHome() {
+  const { title, subtitle, autoSubtitle, half, lat, lon } = DEFAULTS;
+  Object.assign(state, { title, subtitle, autoSubtitle, half });
+  syncInputs();
+  picker.clear(); picker.show(null);
+  $('place').value = '0'; $('street').value = $('street-note').textContent = '';
+  showHome(lat, lon);
+}
+
+const leave = () => { goHome(); $('frame').focus({ preventScroll: true }); }; // the button just used is gone
+
+/** A new place starts afresh: its own name and the starting width. Colours, lettering and paper stay. */
+function choosePlace(next) {
+  const neat = (s, max) => [...simplify(home.type, s)].slice(0, max).join('').trim();
+  Object.assign(state, { title: neat(next.label, 40), subtitle: neat(next.country, 60), autoSubtitle: true, half: DEFAULTS.half });
+  syncInputs();
+  $('place').value = $('street').value = $('street-note').textContent = '';
+  say('');
+  if (atHome(home, next.lat, next.lon, state)) showHome(next.lat, next.lon);
+  else goLive(next);
+}
+
 /* ---------- framing by hand ---------- */
 
-function pan(dx, dy) { set({ cx: state.cx + dx * state.half, cy: state.cy + dy * state.half }, { moving: true }); }
+function pan(dx, dy) { if (data) set({ cx: state.cx + dx * state.half, cy: state.cy + dy * state.half }, { moving: true }); }
 
 /** Zoom by a factor, keeping the point (fx, fy), in map half-widths from the centre, where it is. */
 function zoom(factor, fx = 0, fy = 0) {
-  const old = state.half, { max } = clampView(state, data.meta.half);
+  if (!data) return;
+  const old = state.half, { max } = clampView(state, data.meta);
   const half = Math.min(max, Math.max(MIN_HALF, old * factor));
   set({ half, cx: state.cx + fx * (old - half), cy: state.cy + fy * (old - half) }, { moving: true });
 }
@@ -202,9 +348,9 @@ function goTo(name, x, y, half) {
 }
 
 function setupStreets() {
-  const raw = data.meta.streets, seen = new Map();
+  const raw = home.meta.streets, seen = new Map();
   for (const [name] of raw) seen.set(name, (seen.get(name) || 0) + 1);
-  const [ox, oy] = fromLatLon(data.meta.origin, DEFAULTS.lat, DEFAULTS.lon);
+  const [ox, oy] = fromLatLon(home.meta.origin, DEFAULTS.lat, DEFAULTS.lon);
   const wind = ['E', 'NE', 'N', 'NW', 'W', 'SW', 'S', 'SE'];
   const streets = raw.map(([name, x, y]) => {
     const dx = x - ox, dy = y - oy, d = Math.hypot(dx, dy);
@@ -285,19 +431,19 @@ function setupControls() {
   for (const id of ['landscape', 'border', 'marker']) $(id).addEventListener('change', (e) => set({ [id]: e.target.checked }));
   for (const id of ['themes', 'lettering']) $(id).addEventListener('change', (e) => set({ [e.target.name]: e.target.value }));
   $('span').addEventListener('input', (e) => {
-    const { max } = clampView(state, data.meta.half);
+    if (!data) return;
+    const { max } = clampView(state, data.meta);
     set({ half: MIN_HALF * (max / MIN_HALF) ** (e.target.value / 100) }, { moving: true });
   });
   $('place').addEventListener('change', (e) => {
     if (e.target.value === '') return;
     const [name, lat, lon, half, line] = PLACES[e.target.value];
-    goTo(line || name, ...fromLatLon(data.meta.origin, lat, lon), half);
+    goTo(line || name, ...fromLatLon(home.meta.origin, lat, lon), half);
   });
+  $('go-home').addEventListener('click', leave);
   $('reset').addEventListener('click', () => {
     state = withXY(DEFAULTS);
-    syncInputs();
-    $('place').value = '0'; $('street').value = ''; $('street-note').textContent = '';
-    set({});
+    goHome();
     say('Back to the starting poster.');
   });
 }
@@ -311,14 +457,28 @@ function fileName(ext, extra = '') {
   return `${slug}-${state.size}${state.landscape ? '-landscape' : ''}${extra}.${ext}`;
 }
 
+/** Why the poster cannot be saved right now, or ''. */
+function notReady() {
+  if (!data) return 'There is no map to save yet.';
+  if (!covers(data, state)) return stuck ? 'Part of the frame has no map yet. Try loading it again, or move back.' : 'The rest of the map is still loading. Try again in a moment.';
+  return '';
+}
+
+function syncExport() {
+  const busy = exporting || !!notReady();
+  for (const id of ['png', 'pdf', 'print']) $(id).setAttribute('aria-disabled', busy);
+}
+
 async function exportFile(kind, name, make) {
   if (exporting) return;
-  const mark = (busy) => { exporting = busy; for (const id of ['png', 'pdf', 'print']) $(id).setAttribute('aria-disabled', busy); };
+  if (notReady()) return say(notReady());
+  const map = data, view = structuredClone(state); // both fixed now, whatever happens on screen
+  const mark = (busy) => { exporting = busy; syncExport(); };
   mark(true);
   say(`Preparing the ${kind}…`);
   try {
     await new Promise((r) => setTimeout(r, 30)); // let the message paint
-    const blob = await make(structuredClone(state));
+    const blob = await make(view, map);
     const a = document.createElement('a');
     a.href = URL.createObjectURL(blob);
     a.download = name;
@@ -335,6 +495,7 @@ async function exportFile(kind, name, make) {
 
 let pageRule;
 function fillSheet() {
+  if (notReady()) return;
   const { w, h } = layout(state), { sheet } = document.querySelector('link[rel=stylesheet]');
   $('sheet').innerHTML = makeSVG(state, data);
   document.body.classList.add('has-sheet');
@@ -349,10 +510,10 @@ function setupExport() {
   }
   $('png').addEventListener('click', () => {
     const { dpi } = state;
-    exportFile('PNG', fileName('png', `-${dpi}dpi`), (s) => makePNG(s, data, dpi, (p) => say(`Drawing the PNG, ${Math.floor(p * 5) * 20}%`)));
+    exportFile('PNG', fileName('png', `-${dpi}dpi`), (s, map) => makePNG(s, map, dpi, (p) => say(`Drawing the PNG, ${Math.floor(p * 5) * 20}%`)));
   });
-  $('pdf').addEventListener('click', () => exportFile('PDF', fileName('pdf'), (s) => makePDF(s, data)));
-  $('print').addEventListener('click', () => { if (!exporting) window.print(); });
+  $('pdf').addEventListener('click', () => exportFile('PDF', fileName('pdf'), makePDF));
+  $('print').addEventListener('click', () => { if (notReady()) say(notReady()); else if (!exporting) window.print(); });
   window.addEventListener('beforeprint', fillSheet); // also covers Ctrl+P
   window.addEventListener('afterprint', () => { $('sheet').replaceChildren(); document.body.classList.remove('has-sheet'); });
 }
@@ -362,7 +523,7 @@ async function setupOffline() {
   try {
     await navigator.serviceWorker.register(new URL('sw.js', BASE), { scope: BASE });
     await navigator.serviceWorker.ready;
-    $('offline').textContent = 'Saved on this device. The studio now works without a connection.';
+    $('offline').textContent = 'Saved on this device. Warsaw now works without a connection; other places need one.';
   } catch (err) { console.warn('Offline copy not available:', err); }
 }
 
@@ -370,34 +531,33 @@ async function setupOffline() {
 
 async function start() {
   const offerRetry = (text) => {
-    const b = Object.assign(document.createElement('button'), { type: 'button', textContent: 'Try again' });
-    b.addEventListener('click', () => location.reload());
-    $('loading').replaceChildren(`${text} `, b);
+    $('loading').replaceChildren(`${text} `, button('Try again', () => location.reload()));
   };
   const slow = setTimeout(offerRetry, 15000, 'Still loading. The connection may be slow.');
   try {
-    data = await loadData(BASE);
+    home = await loadData(BASE);
   } catch (err) {
     console.error(err);
-    offerRetry('The map could not be loaded.');
+    offerRetry('The studio could not be loaded.');
     return;
   } finally {
     clearTimeout(slow);
   }
   buildControls();
-  state = withXY(restore());
+  const saved = restore();
+  state = withXY(saved);
   syncInputs();
-  const here = PLACES.findIndex(([, lat, lon, half]) => {
-    const [x, y] = fromLatLon(data.meta.origin, lat, lon);
+  const here = place ? -1 : PLACES.findIndex(([, lat, lon, half]) => {
+    const [x, y] = fromLatLon(home.meta.origin, lat, lon);
     return Math.hypot(x - state.cx, y - state.cy) < 5 && Math.abs(half - state.half) < 1;
   });
   $('place').value = here < 0 ? '' : here;
   setupControls(); setupFraming(); setupStreets(); setupExport();
-  $('loading').hidden = true;
+  picker = mountWorldPicker($('picker'), choosePlace);
   $('panel').inert = false;
   $('studio').removeAttribute('aria-busy');
-  set({});
-  new ResizeObserver(() => schedule(false)).observe($('wall'));
+  if (place) { picker.show(place); goLive(place, saved.lat, saved.lon); } else { showMap(home); set({}); }
+  new ResizeObserver(() => { if (data) schedule(false); }).observe($('wall'));
   setupOffline();
 }
 start();

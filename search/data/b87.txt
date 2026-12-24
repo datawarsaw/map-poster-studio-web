@@ -1,0 +1,1297 @@
+#9b12d0181f73
+del sureste	2	Ixhuatlán del Sureste	2271	18.02137	-94.3886	401
+del surutu	2	San Juan del Surutú	347	-17.48333	-63.7	357
+del tabaco	2	Cañada del Tabaco	2295	21.70972	-105.35417	322
+del tachira	2	San Antonio del Táchira	3721	7.8112	-72.44437	482
+del tala	2	Rosario del Tala	117	-32.30073	-59.13928	414
+del tambo	2	San José del Tambo	890	-1.95606	-79.23633	100
+del tapanco	2	San José del Tapanco	2268	21.77097	-99.90847	323
+del teide	2	Santiago del Teide	952	28.294	-16.81618	408
+del tejar	2	Cimanes del Tejar	959	42.61789	-5.80506	295
+del tejocote	2	Ejido del Tejocote	2269	19.48474	-99.27847	317
+del tepozan	2	Calzada del Tepozán	2286	20.73839	-101.88247	305
+del tequendama	2	San Antonio del Tequendama	641	4.61617	-74.352	301
+del terri	2	Cornellà del Terri	964	42.08333	2.81667	100
+del teul	2	Jiménez del Teul	2289	23.25416	-103.79856	322
+del tigre	2	Delta del Tigre	3683	-34.76488	-56.3645	425
+	2	Pozo del Tigre	120	-24.89755	-60.32391	360
+	2	Llano del Tigre	2295	22.12752	-105.30497	302
+del tio	2	Villa Concepción del Tío	128	-31.32212	-62.81399	320
+del tio blas el barrancon	2	El Barrancón del Tío Blas (El Barrancón)	2267	25.01556	-97.71694	303
+del toachi	2	Santa María del Toachi	892	-0.64004	-79.22955	100
+del tomba	2	Cavaso del Tomba	1462	45.86071	11.8984	343
+del toro	2	Bocas del Toro	2491	9.34031	-82.24204	373
+	2	Paso del Toro	2271	19.03129	-96.1358	372
+del torreon	2	San José del Torreón	2286	21.47444	-101.47056	306
+del totoral	2	Villa del Totoral	128	-30.81667	-63.71667	385
+del tozo	2	Basconcillos del Tozo	959	42.70236	-3.98937	257
+del trabuco	2	Villanueva del Trabuco	947	37.02832	-4.33891	371
+del tremedal	2	Orihuela del Tremedal	956	40.55	-1.65	278
+del trigno	2	Bagnoli del Trigno	1473	41.70217	14.45861	278
+del tronto	2	San Benedetto del Tronto	1472	42.9568	13.87676	466
+	2	Colli del Tronto	1472	42.8769	13.74745	311
+	2	Appignano del Tronto	1472	42.89805	13.6622	302
+	2	Civitella del Tronto	1471	42.77298	13.67626	285
+	2	Monsampolo del Tronto	1472	42.89749	13.79349	272
+	2	Arquata del Tronto	1472	42.7717	13.29389	203
+del tule	2	Santa María del Tule	2275	17.0468	-96.63629	388
+	2	Santa Clara del Tule	2294	19.82389	-100.82694	313
+del tunal	2	San José del Tunal	2269	19.79056	-99.84	320
+del tunal nenaxi	2	Ejido del Tunal Nenaxi	2269	19.74389	-99.90889	329
+del turgnano	2	Muzzana del Turgnano	1464	45.81799	13.12751	338
+del turia	2	Ribarroja del Turia	949	39.54595	-0.57069	434
+del tuy	2	Santa Teresa del Tuy	3728	10.23291	-66.66474	545
+	2	Ocumare del Tuy	3728	10.1182	-66.77513	522
+del tuyu	2	Mar del Tuyú	114	-36.57429	-56.6939	492
+	2	San Clemente del Tuyú	114	-36.35419	-56.72568	405
+	2	San Bernardo del Tuyú	114	-36.69733	-56.68293	384
+del uruguay	2	Concepción del Uruguay	117	-32.48463	-58.23217	483
+del val	2	Castrillo del Val	959	42.31401	-3.58501	272
+	2	Santa María del Val	951	40.50439	-2.04115	203
+	2	Santibáñez del Val	959	41.97354	-3.48142	191
+del valle	2	Colonia del Valle	2280	19.38611	-99.16204	510
+	2	Fuentes del Valle	2269	19.6325	-99.13861	487
+	2	San José del Valle	2295	20.76376	-105.22813	435
+	2	Terrazas del Valle	2293	32.4875	-116.82667	431
+	2	Santa Cruz del Valle	2288	20.53333	-103.43333	417
+	2	Aristóbulo del Valle	116	-27.09571	-54.89344	416
+	2	San Francisco del Valle	1225	14.43542	-88.95608	399
+	2	Fraccionamiento Misión del Valle	2294	19.76556	-101.12167	394
+	2	Alcalá del Valle	947	36.90448	-5.1724	373
+	2	Amatenango del Valle	2274	16.52722	-92.43472	367
+	2	Teotitlán del Valle	2275	17.02963	-96.51956	364
+	2	Santa María del Valle	2288	20.87858	-102.38	362
+	2	Tafí del Valle	125	-26.85195	-65.71069	361
+	2	Abasolo del Valle	2271	17.78306	-95.54556	357
+	2	San Miguel del Valle	2275	17.02083	-96.41727	345
+	2	Serranillos del Valle	963	40.20211	-3.88187	343
+	2	Fraccionamiento Rinconada del Valle	2269	19.41111	-99.57417	342
+	2	Cabezuela del Valle	948	40.19364	-5.8065	334
+	2	Santa Ana del Valle	2275	16.99478	-96.47144	330
+	2	Fraccionamiento Real del Valle	2275	16.93278	-96.76778	326
+	2	San Carlos del Valle	951	38.84399	-3.24148	309
+	2	Colonia Rincón Villa del Valle	2269	19.20966	-100.11917	306
+	2	Fraccionamiento del Valle	2293	31.91139	-116.26056	303
+	2	San Esteban del Valle	959	40.2751	-4.98215	294
+	2	Hinojosa del Valle	948	38.48333	-6.18333	276
+	2	Cuevas del Valle	959	40.29418	-5.00938	276
+	2	Santa Cruz del Valle	959	40.2516	-5.00133	270
+	2	Villarejo del Valle	959	40.28638	-4.99674	269
+	2	Trigueros del Valle	959	41.83049	-4.65179	255
+	2	Pobladura del Valle	959	42.10257	-5.73333	254
+	2	Alameda del Valle	963	40.9187	-3.84243	236
+	2	Pinilla del Valle	963	40.92448	-3.81688	224
+	2	San Adrián del Valle	959	42.13033	-5.72905	214
+	2	San Pedro del Valle	959	41.03332	-5.86025	213
+	2	San Vicente del Valle	959	42.33756	-3.1621	185
+	2	Santa María del Valle	2497	-9.86305	-76.16945	100
+	2	San José del Valle	947	36.60554	-5.79895	100
+del valle el paraiso fraccionamiento	2	Real del Valle (El Paraíso) [Fraccionamiento]	2288	20.54556	-103.36972	414
+del valle fraccionamiento	2	Paseos del Valle [Fraccionamiento]	2288	20.52222	-103.33333	305
+del valle urbion	2	Santa Cruz del Valle Urbión	959	42.30558	-3.2214	209
+del valles	2	Sant Cugat del Vallès	964	41.47063	2.08611	490
+	2	Cerdanyola del Vallès	964	41.49109	2.14079	477
+	2	Mollet del Vallès	964	41.54026	2.21306	472
+	2	Barberà del Vallès	964	41.5159	2.12457	449
+	2	Castellar del Vallès	964	41.61667	2.08333	438
+	2	Sant Quirze del Vallès	964	41.53333	2.08333	427
+	2	Parets del Vallès	964	41.57481	2.23306	425
+	2	Montornès del Vallès	964	41.54206	2.26748	419
+	2	La Roca del Vallès	964	41.58333	2.33333	401
+	2	L'Ametlla del Vallès	964	41.66667	2.26667	387
+	2	Llinars del Vallès	964	41.63333	2.4	100
+	2	Les Franqueses del Vallès	964	41.61929	2.29829	100
+del vallo	2	Mazara del Vallo	1458	37.65535	12.58986	471
+	2	San Lorenzo del Vallo	1456	39.66739	16.29866	338
+del vallo di lauro	2	Pago del Vallo di Lauro	1461	40.89721	14.60764	319
+del vaz	1	Delvār	1440	28.7626	51.0697	365
+del vegon de nutrias	2	Las Casitas del Vegon de Nutrias	3712	8.23704	-69.4183	100
+del venado i	2	Rinconadas del Venado I	2273	20.06361	-98.76333	303
+del ventoso	2	Valencia del Ventoso	948	38.26667	-6.46667	335
+del vercol	2	Corneilla-del-Vercol	1027	42.62454	2.95171	322
+del verde	2	Palmito del Verde	2291	22.65861	-105.77111	318
+del vergel	2	San Francisco del Vergel	875	-4.67844	-79.0455	100
+del vidre	2	Palau-del-Vidre	1027	42.57237	2.96106	337
+del viento	2	San Bernardo del Viento	660	9.3533	-75.95244	395
+del villar	2	Cabezas del Villar	959	40.71557	-5.20956	263
+	2	Garganta del Villar	959	40.44965	-5.1042	181
+del vino	2	Caldaro sulla Strada del Vino	1468	46.41326	11.24616	379
+	2	Morales del Vino	959	41.44736	-5.7307	334
+	2	Moraleja del Vino	959	41.46385	-5.65631	313
+	2	Magrè sulla Strada del Vino	1468	46.28791	11.21068	302
+	2	Cortaccia sulla Strada del Vino	1468	46.31401	11.22388	297
+	2	Cortina sulla Strada del Vino	1468	46.26941	11.22188	281
+del volcan	2	Tetela del Volcán	2277	18.89306	-98.72972	401
+del yi	2	Sarandí del Yi	3670	-33.35	-55.63333	386
+del yuma	2	San Rafael del Yuma	797	18.42993	-68.6739	372
+del yuna	2	Agua Santa del Yuna	786	19.15072	-69.80069	326
+del zulia	1	San Carlos del Zulia	3726	9.00098	-71.92683	510
+delabole	0	Delabole	1038	50.62347	-4.7319	322
+delacombe	0	Delacombe	156	-37.58911	143.81472	349
+delafield	0	Delafield	3647	43.06084	-88.40371	386
+delafild	1	Delafield	3647	43.06084	-88.40371	386
+delagozde	1	Delogožda	2032	41.25728	20.7218	393
+delahey	0	Delahey	156	-37.7198	144.77732	362
+delamarina	2	Victor Vlad Delamarina	2767	45.64056	21.89278	346
+delanco	0	Delanco	3637	40.05067	-74.9535	351
+deland	0	DeLand	3621	29.02832	-81.30312	448
+	2	West DeLand	3621	29.01582	-81.33312	355
+	2	North DeLand	3621	29.04943	-81.29812	316
+delaneys creek	0	Delaneys Creek	154	-27.00021	152.79553	273
+delanggoe	1	Delanggu	1295	-7.61667	110.68333	439
+delanggu	0	Delanggu	1295	-7.61667	110.68333	439
+delangu	1	Delanggu	1295	-7.61667	110.68333	439
+delanko	1	Delanco	3637	40.05067	-74.9535	351
+delano	0	Delano	3656	35.76884	-119.24705	472
+	0	Delano	3649	45.04191	-93.78913	377
+delap uliga djarrit	1	Dalap-Uliga-Dorrit	1997	7.087	171.377	431
+delareyville	0	Delareyville	3843	-26.68638	25.45907	411
+delatin	1	Delyatyn	3608	48.5248	24.62566	392
+delatyn	1	Delyatyn	3608	48.5248	24.62566	392
+delauangon	1	Dalwangan	2552	8.20056	125.04056	369
+delaval	2	Seaton Delaval	1038	55.07196	-1.52609	397
+delavan	0	Delavan	3647	42.63307	-88.64371	392
+	0	Delavan	3633	40.37254	-89.54732	322
+delavan lake	0	Delavan Lake	3647	42.58418	-88.6326	342
+delavan lejk	1	Delavan Lake	3647	42.58418	-88.6326	342
+delavarskij	1	Delaware	3627	40.29867	-83.06797	458
+delavehr siti	1	Delaware City	3620	39.57775	-75.58945	324
+delaven	1	Delavan	3647	42.63307	-88.64371	392
+	1	Delavan	3633	40.37254	-89.54732	322
+delaver	1	Delaware	3627	40.29867	-83.06797	458
+delaver siti	1	Delaware City	3620	39.57775	-75.58945	324
+delaware	0	Delaware	3627	40.29867	-83.06797	458
+	0	Delaware	469	42.91679	-81.41646	340
+	1	West Point	3619	37.53153	-76.79635	352
+delaware city	0	Delaware City	3620	39.57775	-75.58945	324
+delaware town	1	Coshocton	3627	40.27202	-81.85958	405
+	1	New Castle	3620	39.65948	-75.56359	373
+	1	West Point	3619	37.53153	-76.79635	352
+delay	1	Statham	3632	33.96511	-83.59655	342
+delbar	1	Delvār	1440	28.7626	51.0697	365
+delbaran	0	Delbarān	1423	35.2461	47.9859	383
+delbrik	1	Delbrück	751	51.76503	8.56223	448
+delbrjuk	1	Delbrück	751	51.76503	8.56223	448
+delbrook	0	Delbrook	467	49.34554	-123.08327	310
+	2	Upper Delbrook	467	49.35258	-123.07666	278
+delbruck	0	Delbrück	751	51.76503	8.56223	448
+delbrueck	0	Delbrück	751	51.76503	8.56223	448
+delcambre	0	Delcambre	3625	29.94826	-91.98873	327
+delcevo	0	Delcevo	2085	41.96722	22.76944	424
+delchev	2	Gotse Delchev	279	41.56667	23.73333	431
+delchevo	1	Delcevo	2085	41.96722	22.76944	424
+delchi	1	Delhi	1393	28.65195	77.23149	704
+delden	0	Delden	2407	52.26	6.71111	384
+deldoul	0	Deldoul	819	28.76802	0.0534	325
+deleatin	1	Delyatyn	3608	48.5248	24.62566	392
+delebi	1	Delebio	1466	46.13648	9.46157	351
+delebio	0	Delebio	1466	46.13648	9.46157	351
+delebo	1	Delebio	1466	46.13648	9.46157	351
+deledkhaza	1	Délegyháza	1276	47.24135	19.09019	379
+delefi	1	Dieulefit	1020	44.52563	5.0618	351
+deleg	0	Déleg	888	-2.7725	-78.91913	100
+delegacion cuajimalpa de morelos	0	Delegación Cuajimalpa de Morelos	2280	19.3692	-99.29089	521
+delegacion de ixtacalco	1	Iztacalco	2280	19.39528	-99.09778	558
+delegacion gustavo a madero	1	Gustavo Adolfo Madero	2280	19.49392	-99.11075	607
+delegacion iztapalapa	1	Iztapalapa	2280	19.35529	-99.06224	626
+delegacion miguel hidalgo	1	Miguel Hidalgo	2280	19.43411	-99.20024	557
+delegacion tlahuac	1	Tláhuac	2280	19.28689	-99.00507	548
+delegacion tlalpan	1	Tlalpan	2280	19.29513	-99.16206	576
+delegacion xochimilco	1	Xochimilco	2280	19.25465	-99.10356	565
+delegakion kuakhimalpa de morelos	1	Delegación Cuajimalpa de Morelos	2280	19.3692	-99.29089	521
+delegazione iztapalapa	1	Iztapalapa	2280	19.35529	-99.06224	626
+deleger khangai somon	1	Hashaat	2128	45.24323	104.80511	100
+delegyhaza	0	Délegyháza	1276	47.24135	19.09019	379
+deleitosa	0	Deleitosa	948	39.64359	-5.64576	293
+	2	Campillo de Deleitosa	948	39.70297	-5.57436	213
+delejno	1	Delano	3656	35.76884	-119.24705	472
+	1	Delano	3649	45.04191	-93.78913	377
+delekovec	0	Ðelekovec	1247	46.24861	16.86667	300
+delele	1	Ndelele	600	4.04065	14.92501	370
+delemon	1	Delémont	557	47.36493	7.34453	410
+delemonas	1	Delémont	557	47.36493	7.34453	410
+delemons	1	Delémont	557	47.36493	7.34453	410
+delemont	0	Delémont	557	47.36493	7.34453	410
+delemonto	1	Delémont	557	47.36493	7.34453	410
+delen	0	Delen	3591	45.91525	29.19656	332
+	1	Deleni	2749	46.3536	26.77628	328
+deleni	0	Deleni	2739	47.46667	26.88333	402
+	0	Deleni	2736	46.55	27.75	342
+	0	Deleni	2760	44.1	28.01667	340
+	0	Deleni	2749	46.3536	26.77628	328
+	0	Deleni	2754	46.2634	24.34119	305
+	1	Grumăzeşti	2755	47.13333	26.36667	373
+	1	Delen	3591	45.91525	29.19656	332
+deleni patak	1	Deleni	2754	46.2634	24.34119	305
+delenii	1	Deleni	2754	46.2634	24.34119	305
+deleon	1	De Leon Springs	3621	29.11989	-81.35286	342
+	1	De Leon	3618	32.11097	-98.53588	333
+deleon springs	1	De Leon Springs	3621	29.11989	-81.35286	342
+delesti	0	Deleşti	2736	46.7	27.55	371
+delevan	0	Delevan	3645	42.48923	-78.48085	303
+deleware town	1	West Point	3619	37.53153	-76.79635	352
+deleya	1	Diléya	566	6.74406	-6.94578	355
+delfi	1	Delphi	3622	40.58754	-86.67501	346
+	1	Delphi	1127	38.47942	22.49357	338
+delfi khils	1	Delhi Hills	3627	39.09284	-84.61272	372
+delfim moreira	0	Delfim Moreira	378	-22.50917	-45.28	390
+delfin albano	1	Magsaysay	2555	17.30813	121.77755	100
+delfino victoria santa fe	0	Delfino Victoria (Santa Fe)	2271	19.2075	-96.27333	359
+delfino viktorija santa fe	1	Delfino Victoria (Santa Fe)	2271	19.2075	-96.27333	359
+delfinopolis	0	Delfinópolis	378	-20.34389	-46.85389	392
+delfoi	1	Delphi	1127	38.47942	22.49357	338
+delford	1	Oradell	3637	40.95871	-74.03681	392
+delfos	1	Delphos	3627	40.84338	-84.34162	385
+	1	Delphi	1127	38.47942	22.49357	338
+delfshaven	0	Delfshaven	2408	51.90488	4.45315	356
+delft	0	Delft	2408	52.00667	4.35556	498
+delfy	1	Delphi	1127	38.47942	22.49357	338
+delfzejl	1	Delfzijl	2414	53.33	6.91806	446
+delfzijl	0	Delfzijl	2414	53.33	6.91806	446
+delfzyl	1	Delfzijl	2414	53.33	6.91806	446
+delgada	2	Ponta Delgada	2689	37.73952	-25.66874	430
+delgado	0	Delgado	3254	13.72171	-89.16874	485
+	2	Rafael Delgado	2271	18.81014	-97.07172	398
+	2	General José María Delgado	2716	-27.09046	-56.52474	319
+delgado de abajo	0	Delgado de Abajo	2286	20.71759	-100.89317	307
+delgado de abakho	1	Delgado de Abajo	2286	20.71759	-100.89317	307
+delgado de arriba	0	Delgado de Arriba	2286	20.72282	-100.90304	331
+delgaj	1	Delhi	3656	37.43216	-120.77854	403
+delgaj gills	1	Delhi Hills	3627	39.09284	-84.61272	372
+delger	1	Hongor	2127	45.8	111.2	325
+	1	Taygan	2121	46.35356	97.36633	100
+delger haan suma	1	Hujirt	2129	46.6	104.58333	100
+	1	Avraga	2126	47.17851	109.18968	100
+delger han	1	Hujirt	2129	46.6	104.58333	100
+	1	Avraga	2126	47.17851	109.18968	100
+delger han sumu	1	Hujirt	2129	46.6	104.58333	100
+	1	Avraga	2126	47.17851	109.18968	100
+delger hangay suma	1	Hashaat	2128	45.24323	104.80511	100
+delger hangay sumu	1	Hashaat	2128	45.24323	104.80511	100
+delger khaigay somon	1	Hashaat	2128	45.24323	104.80511	100
+delger khan	1	Hujirt	2129	46.6	104.58333	100
+	1	Avraga	2126	47.17851	109.18968	100
+delger khan somon	1	Hujirt	2129	46.6	104.58333	100
+	1	Avraga	2126	47.17851	109.18968	100
+delger khan sumu	1	Hujirt	2129	46.6	104.58333	100
+delger khangai	1	Hashaat	2128	45.24323	104.80511	100
+delger khangay	1	Hashaat	2128	45.24323	104.80511	100
+delger khangay somon	1	Hashaat	2128	45.24323	104.80511	100
+delger khid somon	1	Hongor	2127	45.8	111.2	325
+delger somon	1	Hongor	2127	45.8	111.2	325
+	1	Taygan	2121	46.35356	97.36633	100
+	1	Hujirt	2129	46.6	104.58333	100
+delger suma	1	Hongor	2127	45.8	111.2	325
+	1	Taygan	2121	46.35356	97.36633	100
+delger sumu	1	Taygan	2121	46.35356	97.36633	100
+delger tsogto	1	Amardalay	2128	46.12572	106.37426	100
+delger tsogto suma	1	Amardalay	2128	46.12572	106.37426	100
+delger tsogtu	1	Amardalay	2128	46.12572	106.37426	100
+delger tsogtu somon	1	Amardalay	2128	46.12572	106.37426	100
+delger tsogtu sumu	1	Amardalay	2128	46.12572	106.37426	100
+delger tsogtuin khure	1	Amardalay	2128	46.12572	106.37426	100
+delgereh	1	Hongor	2127	45.8	111.2	325
+delgerehe suma	1	Hongor	2127	45.8	111.2	325
+delgerehu	1	Hongor	2127	45.8	111.2	325
+delgerehu sumu	1	Hongor	2127	45.8	111.2	325
+delgerekh	1	Hongor	2127	45.8	111.2	325
+delgerekhu sume	1	Hongor	2127	45.8	111.2	325
+delgerhaan	0	Delgerhaan	2135	50.08578	106.18578	100
+	1	Hujirt	2129	46.6	104.58333	100
+	1	Avraga	2126	47.17851	109.18968	100
+delgerhangay	1	Hashaat	2128	45.24323	104.80511	100
+delgerkhaan	1	Hujirt	2129	46.6	104.58333	100
+	1	Avraga	2126	47.17851	109.18968	100
+delgerkhan sume	1	Avraga	2126	47.17851	109.18968	100
+delgermoron	0	Delgermörön	2124	46.40946	98.28712	100
+delgertsogt	1	Amardalay	2128	46.12572	106.37426	100
+delgir somon	1	Hongor	2127	45.8	111.2	325
+delgopol	1	Dalgopol	271	43.05	27.35	372
+delgosha	0	Delgoshā	1425	33.4057	46.5948	326
+delgur	1	Çakırkaya	3459	37.65178	40.16817	308
+delhi	0	Delhi	1393	28.65195	77.23149	704
+	0	Delhi	3656	37.43216	-120.77854	403
+	0	Delhi	469	42.8501	-80.49968	373
+	0	Delhi	3645	42.27814	-74.91599	350
+	0	Delhi	3625	32.45764	-91.49317	346
+	1	Dili	3403	-8.55861	125.57361	548
+	1	Delingha	612	37.376	97.37457	100
+	2	New Delhi	1393	28.62137	77.2148	580
+delhi cantonment	0	Delhi Cantonment	1393	28.6	77.13333	504
+delhi hills	0	Delhi Hills	3627	39.09284	-84.61272	372
+delhi louisiana	1	Delhi	3625	32.45764	-91.49317	346
+delhio	1	Delhi	1393	28.65195	77.23149	704
+deli	1	Delhi	1393	28.65195	77.23149	704
+	1	Labuhan Deli	1289	3.879	98.633	470
+deli tua	0	Deli Tua	1289	3.5078	98.6839	445
+delia	0	Delia	1458	37.35796	13.92867	362
+delianova	1	Delianuova	1456	38.23587	15.91714	354
+delianuova	0	Delianuova	1456	38.23587	15.91714	354
+deliatyn	1	Delyatyn	3608	48.5248	24.62566	392
+delibi	1	Ad Dālīyah	3276	35.23605	36.14371	100
+delic	1	Delitzsch	745	51.52546	12.34284	441
+delica	1	Delitzsch	745	51.52546	12.34284	441
+delicay	0	Deliçay	3492	39.08163	43.48552	100
+delice	0	Delice	3493	39.95371	34.02587	409
+deliceto	0	Deliceto	1460	41.22289	15.38447	356
+delich	1	Delitzsch	745	51.52546	12.34284	441
+delicia	2	Puerto Delicia	116	-26.1872	-54.59174	309
+delicias	0	Delicias	956	41.64928	-0.90757	474
+	0	Delicias	963	40.39673	-3.68996	416
+	0	Delicias	3721	7.56552	-72.4479	100
+	1	Ciudad Delicias	2290	28.19013	-105.47012	517
+	2	Las Delicias	2293	32.40889	-116.94361	419
+	2	Las Delicias	2274	15.96861	-91.86297	333
+	2	Cantón las Delicias	2274	15.10152	-92.50117	303
+deliciosa	1	São Miguel do Tapuio	367	-5.50361	-41.32333	425
+delicioso	1	Daliciasao	2547	9.9859	122.7618	336
+deligsen	1	Delligsen	754	51.9412	9.80272	395
+delihlitas	1	Deliktaş	3456	39.34157	37.20378	100
+deliin	1	Rashaant	2118	47.86587	90.69863	100
+delijan	0	Delījān	1434	33.9905	50.6838	453
+	1	Dilijan	91	40.74037	44.86344	420
+delikias	1	Delicias	956	41.64928	-0.90757	474
+delikta	1	Deliktaş	3456	39.34157	37.20378	100
+deliktas	0	Deliktaş	3454	38.98897	26.92737	318
+	0	Deliktaş	3456	39.34157	37.20378	100
+delilia de crose	1	Montréal-la-Cluse	1020	46.18333	5.58333	360
+deliminnet	1	Atalar	3484	36.85	34.85	321
+delingat	1	Ad Dilinjāt	922	30.82796	30.53552	484
+delingha	0	Delingha	612	37.376	97.37457	100
+delingsdorf	0	Delingsdorf	756	53.70615	10.25196	330
+delis	1	Delhi	1393	28.65195	77.23149	704
+	1	Dellys	813	36.91716	3.91311	442
+delishan	1	Dilijan	91	40.74037	44.86344	420
+delisijas	1	Ciudad Delicias	2290	28.19013	-105.47012	517
+delisijasa	1	Ciudad Delicias	2290	28.19013	-105.47012	517
+delisijasas	1	Ciudad Delicias	2290	28.19013	-105.47012	517
+delisjas	1	Ciudad Delicias	2290	28.19013	-105.47012	517
+delisle	0	Delisle	473	51.9236	-107.13518	301
+delitium	1	Delitzsch	745	51.52546	12.34284	441
+delitoea	1	Deli Tua	1289	3.5078	98.6839	445
+delitzsch	0	Delitzsch	745	51.52546	12.34284	441
+delivrande	2	Douvres-la-Délivrande	1023	49.29472	-0.38039	372
+delizan	1	Dilijan	91	40.74037	44.86344	420
+delizhan	1	Dilijan	91	40.74037	44.86344	420
+delizia	2	Casarsa della Delizia	1464	45.95091	12.8425	392
+deljatin	1	Delyatyn	3608	48.5248	24.62566	392
+deljaton	1	Delyatyn	3608	48.5248	24.62566	392
+deljatyn	1	Delyatyn	3608	48.5248	24.62566	392
+deljiler	1	Delzhyler	3591	45.83973	29.48718	361
+deljyler	1	Delzhyler	3591	45.83973	29.48718	361
+delkambr	1	Delcambre	3625	29.94826	-91.98873	327
+delkashad	1	Delgoshā	1425	33.4057	46.5948	326
+delkern	1	Greenfield	3656	35.26885	-119.00288	360	Kern County
+delkhaj	1	Delhi	3656	37.43216	-120.77854	403
+delkhi	1	Delhi	1393	28.65195	77.23149	704
+	1	Delhi	3645	42.27814	-74.91599	350
+	1	Delhi	3625	32.45764	-91.49317	346
+delkhi kantonment	1	Delhi Cantonment	1393	28.6	77.13333	504
+dell	2	Hazel Dell	3663	45.67151	-122.66288	429
+	2	Rio Dell	3656	40.4993	-124.10644	353
+dell city	1	Del City	3638	35.44201	-97.44087	434
+	1	Dell Rapids	3646	43.82608	-96.70616	357
+dell haven	1	Kennewick	3663	46.21125	-119.13723	490
+dell rapids	0	Dell Rapids	3646	43.82608	-96.70616	357
+della battaglia	2	Nervesa della Battaglia	1462	45.81232	12.19837	364
+	2	San Fermo della Battaglia	1466	45.80868	9.04744	362
+	2	Sernaglia della Battaglia	1462	45.87147	12.13302	359
+	2	San Martino della Battaglia	1466	45.43832	10.60053	323
+	2	Moriago della Battaglia	1462	45.86589	12.10077	312
+della campania	2	Nuova Conza della Campania	1461	40.8586	15.33645	285
+	2	Conca della Campania	1461	41.33174	13.99142	240
+della chiana	2	Foiano della Chiana	1470	43.25318	11.81647	379
+	2	Marciano della Chiana	1470	43.30494	11.78644	344
+della chiesa	2	Feroleto della Chiesa	1456	38.46609	16.07012	324
+	2	Gorgo della Chiesa	1462	45.78747	12.5627	321
+della cima	2	San Biagio della Cima	1465	43.81784	7.65133	297
+della civitella pellare	2	Moio della Civitella-Pellare	1461	40.2471	15.26886	321
+della daunia	2	Castelnuovo della Daunia	1460	41.58139	15.11796	315
+della delizia	2	Casarsa della Delizia	1464	45.95091	12.8425	392
+della fonte	2	Sant'Eufemia della Fonte	1466	45.52131	10.28264	355
+della lucania	2	Vallo della Lucania	1461	40.22786	15.26635	384
+della luna	2	Roverè della Luna	1468	46.25008	11.17233	320
+della nora	2	Carpineto della Nora	1471	42.33365	13.86062	227
+della paganella	2	Fai della Paganella	1468	46.17801	11.0695	295
+della pescaia	2	Castiglione della Pescaia	1470	42.76854	10.87746	359
+della pieve	2	Città della Pieve	1475	42.95934	12.00696	353
+della presolana	2	Castione della Presolana	1466	45.91471	10.0554	352
+della richinvelda	2	San Giorgio della Richinvelda	1464	46.04778	12.86867	288
+della riviera	2	Calvagese della Riviera	1466	45.53922	10.44605	287
+della rocca	2	Alessandria della Rocca	1458	37.56767	13.45343	348
+della scala	2	Isola della Scala	1462	45.26943	11.00824	392
+della sila	2	Spezzano della Sila	1456	39.30033	16.33923	354
+della torre	2	Val della Torre	1467	45.15515	7.44501	355
+	2	Albaretto della Torre	1467	44.59624	8.06464	199
+della valle	2	Crosio della Valle	1466	45.75997	8.77043	279
+della venturina	2	Ponte della Venturina	1463	44.13042	10.99113	316
+della verna	2	Chiusi della Verna	1470	43.69745	11.93504	269
+della versa	2	Santa Maria della Versa	1466	44.98757	9.29976	319
+dellach	0	Dellach	147	46.66175	13.07965	277
+	1	Dellach im Drautal	147	46.7375	13.07833	284
+dellach im drautal	0	Dellach im Drautal	147	46.7375	13.07833	284
+dellach im drautale	1	Dellach im Drautal	147	46.7375	13.07833	284
+dellach im gailtale	1	Dellach	147	46.66175	13.07965	277
+dellacqua	2	Madonna dell'Acqua	1470	43.74264	10.37513	321
+	2	Castello dell'Acqua	1466	46.14549	10.01582	194
+dellakh	1	Dellach im Drautal	147	46.7375	13.07833	284
+dellakh im drautal	1	Dellach im Drautal	147	46.7375	13.07833	284
+dellalbero	2	Madonna Dell'Albero	1463	44.38115	12.20044	317
+dellalto	2	San Nicola dell'Alto	1456	39.29094	16.97179	296
+dellangelo	2	Valle dell'Angelo	1461	40.34381	15.36846	246
+dellaso	2	Montefiore dell'Aso	1472	43.05276	13.75518	311
+delle	0	Delle	1025	47.50797	6.99975	379
+delle abbadesse	2	Grumolo delle Abbadesse	1462	45.51692	11.67198	335
+delle badesse santeufemia	2	Borgoricco-San Michele delle Badesse-Sant'Eufemia	1462	45.5352	11.94111	378
+delle camere	2	San Pio delle Camere	1471	42.28423	13.6557	255
+delle corti	2	Monchio delle Corti	1463	44.41172	10.1237	238
+delle femmine	2	Isola delle Femmine	1458	38.19123	13.24691	385
+delle fonti	2	Acquaviva delle Fonti	1460	40.89704	16.8433	431
+delle furie	2	Castanea delle Furie	1458	38.26165	15.52178	328
+delle langhe	2	Sale delle Langhe	1467	44.39523	8.08014	252
+delle lanze	2	Castagnole delle Lanze	1467	44.74988	8.14966	338
+delle marche	2	Montalto delle Marche	1472	42.98964	13.6082	283
+delle monache	2	Fontana delle Monache	1470	44.11386	10.27943	244
+delle murge	2	Cassano delle Murge	1460	40.89112	16.76531	409
+delle pertiche	2	San Giorgio delle Pertiche	1462	45.541	11.89401	385
+delle segnate	2	San Giacomo delle Segnate	1466	44.97418	11.03434	311
+delle stiviere	2	Castiglione delle Stiviere	1466	45.3902	10.48619	427
+dellelce	2	Ponton dell'Elce	1469	42.0227	12.23505	324
+dellemilia	2	Anzola dell'Emilia	1463	44.54197	11.20548	395
+	2	Ozzano dell'Emilia	1463	44.44427	11.47552	395
+dellemilia e viadagola	2	Granarolo dell'Emilia e Viadagola	1463	44.55327	11.44291	375
+dellfeld	0	Dellfeld	749	49.23397	7.47399	317
+delligsen	0	Delligsen	754	51.9412	9.80272	395
+delligzen	1	Delligsen	754	51.9412	9.80272	395
+dellium	1	Delhi	1393	28.65195	77.23149	704
+dellium novum	1	New Delhi	1393	28.62137	77.2148	580
+dello	0	Dello	1466	45.41916	10.07621	351
+dello ionio	2	Sant'Andrea Apostolo dello Ionio	1456	38.62165	16.53048	289
+	2	Santa Caterina dello Ionio	1456	38.53324	16.52176	287
+	2	Sant'Ilario dello Ionio	1456	38.21914	16.19517	255
+dello ionio marina	2	Santa Caterina dello Ionio Marina	1456	38.52736	16.57071	312
+dello stella	2	Palazzolo dello Stella	1464	45.79823	13.08776	341
+dellok	0	Dellok	2115	16.04072	97.91773	330
+dellolio	2	Ponte dell'Olio	1463	44.86762	9.64433	360
+dells	2	Wisconsin Dells	3647	43.62748	-89.77096	343
+dellumbria	2	Giano dell'Umbria	1475	42.83384	12.57777	353
+	2	Calvi dell'Umbria	1475	42.40421	12.56771	275
+dellvud	1	Dellwood	3634	38.7495	-90.28567	370
+	1	Dellwood	3649	45.08997	-92.97244	304
+dellwood	0	Dellwood	3634	38.7495	-90.28567	370
+	0	Dellwood	3649	45.08997	-92.97244	304
+dellys	0	Dellys	813	36.91716	3.91311	442
+delma	1	Delmas	1261	18.54478	-72.30036	560
+delmar	0	Delmar	3645	42.62202	-73.83262	391
+	0	Delmar	3620	38.45651	-75.57715	324
+delmas	0	Delmas	1261	18.54478	-72.30036	560
+	0	Delmas	3846	-26.1466	28.68322	496
+delmenhorst	0	Delmenhorst	754	53.0511	8.63091	488
+delmenkhorst	1	Delmenhorst	754	53.0511	8.63091	488
+delmiro	1	Delmiro Gouveia	366	-9.38861	-37.99917	472
+delmiro gouveia	0	Delmiro Gouveia	366	-9.38861	-37.99917	472
+delmona	2	Gadesco-Pieve Delmona	1466	45.15767	10.11567	322
+delmont	0	Delmont	3639	40.41312	-79.57032	342
+delni wujezd	1	Uhyst	745	51.36469	14.506	307
+delnice	0	Delnice	1252	45.40083	14.79972	359
+delnicza	1	Delnice	1252	45.40083	14.79972	359
+delobly	0	Délobly	565	6.8805	-7.41623	347
+delogozda	0	Delogožda	2032	41.25728	20.7218	393
+delogozdi	1	Delogožda	2032	41.25728	20.7218	393
+delogozhda	1	Delogožda	2032	41.25728	20.7218	393
+delogozhdi	1	Delogožda	2032	41.25728	20.7218	393
+delong	0	Delong	624	28.91167	107.26137	372
+delong xiang	1	Delong	624	28.91167	107.26137	372
+deloraine	0	Deloraine	157	-41.52477	146.65701	345
+	0	Deloraine	474	49.19082	-100.49477	303
+delorme	2	La Delorme	1026	43.34405	5.37251	348
+delovoye	1	Dilove	3599	47.93563	24.17129	353
+delozh	1	Desloge	3634	37.87088	-90.52735	369
+delph	0	Delph	1038	53.56667	-2.01667	328
+delphes	1	Delphi	1127	38.47942	22.49357	338
+delphi	0	Delphi	3622	40.58754	-86.67501	346
+	0	Delphi	1127	38.47942	22.49357	338
+delphoi	1	Delphi	1127	38.47942	22.49357	338
+delphos	0	Delphos	3627	40.84338	-84.34162	385
+delpsburg	1	East Bangor	3639	40.87954	-75.18379	320
+delpsburgh	1	East Bangor	3639	40.87954	-75.18379	320
+delranco	1	Delanco	3637	40.05067	-74.9535	351
+delray beach	0	Delray Beach	3621	26.46146	-80.07282	482
+delrej bich	1	Delray Beach	3621	26.46146	-80.07282	482
+delrio	1	Del Rio	3618	29.36273	-100.89676	456
+dels agudells	2	Sant Genís dels Agudells	964	41.42541	2.13019	354
+dels alforins	2	Fontanars dels Alforins	949	38.78423	-0.78667	300
+dels arcs	2	Vilalba dels Arcs	964	41.11667	0.41667	100
+dels aspres	2	Banyuls-dels-Aspres	1027	42.56611	2.86607	305
+dels domenys	2	Sant Jaume dels Domenys	964	41.3	1.56667	100
+dels horts	2	Sant Vicenç dels Horts	964	41.39317	2.00689	445
+dels monts	2	Vilallonga dels Monts	1027	42.52557	2.90434	311
+dels sorells	2	Albalat dels Sorells	949	39.54358	-0.3456	354
+dels tarongers	2	Albalat dels Tarongers	949	39.7	-0.33333	291
+delsa	2	Colle di Val d'Elsa	1470	43.42107	11.12739	422
+	2	Barberino Val d'Elsa	1470	43.53987	11.17178	310
+	2	Casole d'Elsa	1470	43.34115	11.04794	301
+delsberg	1	Delémont	557	47.36493	7.34453	410
+delsbo	0	Delsbo	2947	61.80104	16.55571	334
+delschyler	1	Delzhyler	3591	45.83973	29.48718	361
+delshtet	1	Döllstädt	744	51.08333	10.81667	310
+delson	0	Delson	470	45.36678	-73.54917	387
+delta	0	Delta	467	49.08917	-123.05322	501
+	0	Delta	378	-19.97667	-47.77111	402
+	0	Delta	3659	38.74221	-108.06896	394
+	0	Delta	2293	32.3545	-115.19639	372
+	0	Delta	3658	39.35218	-112.57717	354
+	0	Delta	3627	41.57366	-84.00522	350
+	1	Waitsburg	3663	46.27042	-118.15329	308
+	2	North Delta	467	49.16667	-122.91667	448
+delta barrage	1	Al Qanāţir al Khayrīyah	914	30.19327	31.13703	492
+delta barrage station	1	Al Qanāţir al Khayrīyah	914	30.19327	31.13703	492
+delta del tigre	0	Delta del Tigre	3683	-34.76488	-56.3645	425
+deltana	0	Deltana	3662	63.87217	-145.21773	335
+deltana cdp	1	Deltana	3662	63.87217	-145.21773	335
+deltavil	1	Deltaville	3619	37.55486	-76.33689	305
+deltavill	1	Deltaville	3619	37.55486	-76.33689	305
+deltaville	0	Deltaville	3619	37.55486	-76.33689	305
+deltebre	0	Deltebre	964	40.71944	0.70835	407
+delton	0	Delton	468	53.57814	-113.48173	301
+	2	Lake Delton	3647	43.60109	-89.79374	347
+deltona	0	Deltona	3621	28.90054	-81.26367	495
+delureni	1	Beznea	2765	46.95967	22.61954	321
+deluun	1	Rashaant	2118	47.86587	90.69863	100
+delvada	0	Delvāda	1378	20.77544	71.04646	408
+delvar	0	Delvār	1440	28.7626	51.0697	365
+delvina	1	Delvinë	70	39.95111	20.09778	379
+delvinaki	0	Delvináki	1131	39.93408	20.46461	321
+delvinakion	1	Delvináki	1131	39.93408	20.46461	321
+delvine	0	Delvinë	70	39.95111	20.09778	379
+delvino	1	Delvinë	70	39.95111	20.09778	379
+delvinon	1	Delvinë	70	39.95111	20.09778	379
+delvud	1	Dellwood	3649	45.08997	-92.97244	304
+delwara	0	Delwāra	1375	24.77567	73.74633	365
+delwood	0	Delwood	468	53.5949	-113.45615	323
+delyatin	1	Delyatyn	3608	48.5248	24.62566	392
+delyatyn	0	Delyatyn	3608	48.5248	24.62566	392
+delzhiler	1	Delzhyler	3591	45.83973	29.48718	361
+delzhyler	0	Delzhyler	3591	45.83973	29.48718	361
+delzyler	1	Delzhyler	3591	45.83973	29.48718	361
+dem	1	Dembī Dolo	967	8.53333	34.8	479
+dem hagenthale	2	Sankt Andrä vor dem Hagenthale	143	48.32202	16.20724	324
+dema	0	Déma	566	7.30833	-6.48194	390
+demacusa	0	Demacușa	2734	47.69717	25.50499	301
+demak	0	Demak	1295	-6.8909	110.6396	444
+demakusza	1	Demacușa	2734	47.69717	25.50499	301
+demarchi	2	Alfredo Demarchi	114	-35.29238	-61.40573	327
+demarehst	1	Demarest	3637	40.95732	-73.96347	370
+demarest	0	Demarest	3637	40.95732	-73.96347	370
+demark	1	Demak	1295	-6.8909	110.6396	444
+demarsi	2	Magliano De'Marsi	1471	42.09153	13.36379	350
+demavend	1	Damāvand	1418	35.71842	52.06958	446
+demba	0	Demba	495	-5.49573	22.26962	435
+	0	Dèmba	575	7.20322	-3.10616	341
+demba chio	0	Demba Chio	98	-9.85234	14.03739	100
+demba kunda	0	Demba Kunda	1101	13.25	-14.26667	368
+dembadu	1	Sukuta	1098	13.41033	-16.70815	475
+dembancane	1	Dembankané	3201	15.08893	-12.6998	372
+dembankane	0	Dembankané	3201	15.08893	-12.6998	372
+dembeccia	1	Dembech’a	971	10.55	37.48333	447
+dembecha	0	Dembech’a	971	10.55	37.48333	447
+dembechia	1	Dembech’a	971	10.55	37.48333	447
+dembeguina	1	Indabaguna	970	13.94944	38.18417	433
+dembegwina	1	Indabaguna	970	13.94944	38.18417	433
+dembeni	0	Dembeni	3828	-12.8436	45.18436	401
+	0	Dembéni	1642	-11.87361	43.39778	343
+dembi doilo	1	Dembī Dolo	967	8.53333	34.8	479
+dembi dolo	0	Dembī Dolo	967	8.53333	34.8	479
+dembica	1	Dębica	2573	50.05146	21.41141	468
+dembicja	1	Dębica	2573	50.05146	21.41141	468
+dembidollo	1	Dembī Dolo	967	8.53333	34.8	479
+dembilollo	1	Dembī Dolo	967	8.53333	34.8	479
+dembits	1	Dębica	2573	50.05146	21.41141	468
+dembitsa	1	Dębica	2573	50.05146	21.41141	468
+dembitz	1	Dębica	2573	50.05146	21.41141	468
+dembiza	1	Dębica	2573	50.05146	21.41141	468
+demblin	1	Dęblin	2571	51.55912	21.84829	425
+demblina	1	Dęblin	2571	51.55912	21.84829	425
+dembno	1	Dębno	2585	52.73901	14.698	414
+	1	Dębno	2573	50.19811	22.51837	318
+dembos	2	Quilombo dos Dembos	97	-8.91023	14.7248	100
+dembowiec	1	Dębowiec	2573	49.68374	21.46068	330
+demecher	1	Demecser	1267	48.11648	21.92624	362
+demecser	0	Demecser	1267	48.11648	21.92624	362
+demen	0	Demen	750	53.62967	11.76639	312
+demensk	2	Spas-Demensk	2801	54.41222	34.02257	371
+demerara	1	Georgetown	1191	6.80448	-58.15527	567
+demerdzhi	1	Luchyste	3586	44.73646	34.40063	308
+demerval lobao	0	Demerval Lobão	367	-5.35833	-42.67639	421
+demet	0	Démèt	3205	16.56442	-14.28065	348
+demetrio corone	2	San Demetrio Corone	1456	39.5699	16.36149	336
+demetrio ne vestini	2	San Demetrio Ne' Vestini	1471	42.28963	13.55519	324
+demette	0	Demette	3205	16.56759	-14.2796	348
+demi lune	2	Tassin-la-Demi-Lune	1020	45.75499	4.78812	423
+demic	1	Dömitz	750	53.1408	11.25017	340
+demic tumic	1	Demitz-Thumitz	745	51.14149	14.24719	350
+demica	1	Dömitz	750	53.1408	11.25017	340
+demidivka	1	Demydivka	3602	50.42785	25.33565	340
+demidov	0	Demidov	2824	55.27022	31.51632	393
+demidova	1	Demydove	3591	47.26454	30.67488	302
+demidove	1	Demydove	3591	47.26454	30.67488	302
+demidovka	1	Demydivka	3602	50.42785	25.33565	340
+	1	Demydove	3591	47.26454	30.67488	302
+demidovo	1	Demydove	3591	47.26454	30.67488	302
+demidow	1	Demidov	2824	55.27022	31.51632	393
+demiduvka	1	Demydivka	3602	50.42785	25.33565	340
+demievka	1	Demiyivka	3611	50.40206	30.51564	417
+demigny	0	Demigny	1025	46.93048	4.83381	319
+demiivka	1	Demiyivka	3611	50.40206	30.51564	417
+demikhova	1	Demikhovo	2788	55.79685	38.88404	374
+demikhovo	0	Demikhovo	2788	55.79685	38.88404	374
+demin	1	Demmin	750	53.90762	13.03142	410
+deming	0	Deming	3657	32.2687	-107.75864	416
+demino	1	Demmin	750	53.90762	13.03142	410
+demir chisaras	1	Demir Hisar	2050	41.22029	21.20405	336
+demir hisar	0	Demir Hisar	2050	41.22029	21.20405	336
+demir hisari	1	Demir Hisar	2050	41.22029	21.20405	336
+demir kapici	1	Demir Kapija	2084	41.40633	22.24305	365
+demir kapija	0	Demir Kapija	2084	41.40633	22.24305	365
+demir kapiya	1	Demir Kapija	2084	41.40633	22.24305	365
+demir khisar	1	Demir Hisar	2050	41.22029	21.20405	336
+demir khisor	1	Demir Hisar	2050	41.22029	21.20405	336
+demirci	0	Demirci	3452	39.04607	28.65889	433
+	0	Demirci	3483	39.8	29.01667	417
+	0	Demirci	3486	37.41269	39.76838	100
+demircidere	1	Karpuzlu	3477	37.55861	27.83528	334
+demircikoy	1	Çal	3469	38.08361	29.39889	100
+demirciler	0	Demirciler	3450	36.7918	31.50941	313
+demirdoeven	0	Demirdöven	3497	40.03661	41.7364	302
+demirdoven	0	Demirdöven	3497	40.03661	41.7364	302
+demirdzhi	1	Demirci	3483	39.8	29.01667	417
+demirdzhiler	1	Demirciler	3450	36.7918	31.50941	313
+demire	1	Bağrıbütün	3465	37.12925	40.28599	303
+demirezen	1	Demirdöven	3497	40.03661	41.7364	302
+demirezju	1	Demirözü	3529	40.16023	39.89239	328
+demiri kaፒja	1	Demir Kapija	2084	41.40633	22.24305	365
+demirkent	0	Demirkent	3505	40.88598	41.73835	246
+demirkoeprue	0	Demirköprü	3454	38.46804	27.09867	354
+	0	Demirköprü	3466	36.24951	36.35267	301
+demirkopru	0	Demirköprü	3454	38.46804	27.09867	354
+	0	Demirköprü	3466	36.24951	36.35267	301
+demirkopru koyu	1	Demirköprü	3466	36.24951	36.35267	301
+demirle	1	Demirli	3465	37.40458	39.9708	306
+demirli	0	Demirli	3465	37.40458	39.9708	306
+	1	Reşadiye	3457	38.42231	30.16778	301
+demiroezue	0	Demirözü	3529	40.16023	39.89239	328
+demirozu	0	Demirözü	3529	40.16023	39.89239	328
+demirtas	0	Demirtaş	3483	40.27194	29.09833	383
+	0	Demirtaş	3450	36.42611	32.1925	354
+demiryol	0	Demiryol	3462	37.91751	41.14984	315
+demitriovia	1	Dmitrov	2788	56.34485	37.52041	479
+demitz thumitz	0	Demitz-Thumitz	745	51.14149	14.24719	350
+demiyivka	0	Demiyivka	3611	50.40206	30.51564	417
+demjanovo	1	Dem’yanovo	2789	60.35111	47.08417	379
+demjansk	1	Demyansk	2817	57.64456	32.46568	376
+demmin	0	Demmin	750	53.90762	13.03142	410
+demmine	1	Demmin	750	53.90762	13.03142	410
+demnat	1	Demnate	1898	31.73443	-7.00505	451
+demnate	0	Demnate	1898	31.73443	-7.00505	451
+demnia	1	Demnya	3590	49.56738	23.94607	321
+demninskoye	1	Domna	2850	51.89376	113.15237	382
+demnja	1	Demnya	3590	49.56738	23.94607	321
+demnot	1	Demnate	1898	31.73443	-7.00505	451
+demnya	0	Demnya	3590	49.56738	23.94607	321
+demo	1	Diémoz	1020	45.59099	5.08884	339
+democracia	1	La Democracia	1151	14.22919	-90.94806	413
+	2	Rancho Viejo (Rancho Nuevo de la Democracia)	2270	17.03257	-98.22389	304
+	2	La Democracia	1144	15.62544	-91.8867	100
+democrat	1	Sumiton	3617	33.75566	-87.05	339
+demoina	1	Des Moines	3648	41.60054	-93.60911	533
+demonte	0	Demonte	1467	44.31646	7.29808	308
+demopolis	0	Demopolis	3617	32.51764	-87.8364	385
+demorest	0	Demorest	3632	34.5651	-83.54517	331
+demoso	1	Dimawso	2116	19.54982	97.15604	375
+demost	1	Delmenhorst	754	53.0511	8.63091	488
+demott	1	DeMotte	3622	41.19504	-87.19864	358
+demotte	0	DeMotte	3622	41.19504	-87.19864	358
+demouville	0	Démouville	1023	49.18001	-0.26947	351
+demoz	1	Diémoz	1020	45.59099	5.08884	339
+dempasar	1	Denpasar	1310	-8.65	115.21667	583
+dempassar	1	Denpasar	1310	-8.65	115.21667	583
+demporda	2	la Bisbal d'Empordà	964	41.95	3.05	402
+	2	la Tallada d'Empordà	964	42.0802	3.05583	100
+dempuries	2	Castelló d'Empúries	964	42.25673	3.07446	408
+demra	0	Demra	249	23.71	90.482	514
+demre	0	Demre	3450	36.24444	29.985	416
+	1	Gyömrő	1276	47.42733	19.40133	431
+demsa	0	Demsa	2362	9.45566	12.15249	100
+demshed	1	Dömsöd	1276	47.09005	19.01106	377
+demsus	1	Densuş	2751	45.58333	22.8	325
+demta	0	Demta	1301	-2.3589	140.1473	100
+demurchi	1	Darbnik	83	40.10828	44.37793	306
+demyanovka	1	Uzynköl	1712	54.03782	65.3354	100
+demyanovo	0	Dem’yanovo	2789	60.35111	47.08417	379
+demyansk	0	Demyansk	2817	57.64456	32.46568	376
+demydivka	0	Demydivka	3602	50.42785	25.33565	340
+demydove	0	Demydove	3591	47.26454	30.67488	302
+den	1	Denver	3659	39.73915	-104.9847	586
+	2	Den Den	3429	36.80753	10.11061	413
+	2	Măng Đen	3763	14.60064	108.29088	384
+den bas	2	Sant Esteve d'en Bas	964	42.11809	2.45682	316
+den berenguer	2	Canet d'En Berenguer	949	39.68333	-0.21667	357
+den berg	2	Heist-op-den-Berg	255	51.07537	4.72827	458
+	2	Nederhorst den Berg	2409	52.26333	5.04444	373
+den bos	2	Kapelle-op-den-Bos	255	51.0097	4.36303	395
+den bosch	1	's-Hertogenbosch	2412	51.69917	5.30417	521
+den briel	1	Brielle	2408	51.90167	4.1625	344
+den burg	0	Den Burg	2409	53.05417	4.79722	381
+den chai	0	Den Chai	3339	17.98372	100.05217	423
+den den	0	Den Den	3429	36.80753	10.11061	413
+den dolder	0	Den Dolder	2416	52.13917	5.23889	365
+den dungen	0	Den Dungen	2412	51.665	5.37222	354
+den en chofu	1	Den’enchōfu	1528	35.59548	139.66535	428
+den fargues	2	la Font d'en Fargues	964	41.42461	2.16526	368
+den fildern	2	Neuhausen auf den Fildern	748	48.68333	9.28333	406
+den grassot i gracia nova	2	el Camp d'en Grassot i Gràcia Nova	964	41.40634	2.16503	424
+den haag	1	The Hague	2408	52.07667	4.29861	568
+den haan	1	De Haan	255	51.27261	3.03446	407
+den hagu	1	The Hague	2408	52.07667	4.29861	568
+den ham	0	Den Ham	2407	52.46583	6.49583	326
+den haut	2	Chermignon-d'en Haut	547	46.28844	7.47487	344
+den helder	0	Den Helder	2409	52.95988	4.75933	478
+den hoef	2	Egmond aan den Hoef	2409	52.62333	4.65278	353
+den ijssel	2	Capelle aan den IJssel	2408	51.92917	4.57778	481
+	2	Krimpen aan den IJssel	2408	51.91667	4.60278	446
+	2	Nieuwerkerk aan den IJssel	2408	51.96833	4.60972	400
+	2	Ouderkerk aan den IJssel	2408	51.93417	4.63611	361
+den khelder	1	Den Helder	2409	52.95988	4.75933	478
+den oever	0	Den Oever	2409	52.93353	5.03079	333
+den rabassa	2	Coll d'en Rabassa	953	39.55083	2.69468	372
+den rijn	2	Alphen aan den Rijn	2408	52.12917	4.65546	485
+	2	Katwijk aan den Rijn	2408	52.19417	4.42222	377
+	2	Nieuwerbrug aan den Rijn	2408	52.07833	4.81389	326
+den sarria	2	Callosa d'En Sarrià	949	38.65	-0.11667	100
+den sjur oron	1	Dun-sur-Auron	1019	46.8849	2.57345	358
+den texbuurt	0	Den Texbuurt	2409	52.35965	4.89102	274
+den uver	1	Den Oever	2409	52.93353	5.03079	333
+dena	1	Elmina	1077	5.0847	-1.35093	454
+	1	Pasadena	3626	39.119	-76.57108	439
+denai alam	0	Denai Alam	2302	3.16027	101.51501	454
+denain	0	Denain	1016	50.3293	3.3943	433
+	2	Wavrechain-sous-Denain	1016	50.33224	3.41252	325
+denair	0	Denair	3656	37.52632	-120.79687	364
+denam springs	1	Denham Springs	3625	30.4874	-90.95753	401
+denan	0	Denan	565	6.53798	-8.2772	340
+	1	Denov	3692	38.26746	67.89886	489
+denau	1	Denov	3692	38.26746	67.89886	489
+denbecha	1	Dembech’a	971	10.55	37.48333	447
+denbenfu	1	Dien Bien Phu	3764	21.38602	103.02301	493
+denber	1	Denver	3659	39.73915	-104.9847	586
+denbi	1	Denbigh	1037	53.18333	-3.41667	393
+denbigh	0	Denbigh	1037	53.18333	-3.41667	393
+denby dale	0	Denby Dale	1038	53.57228	-1.65895	348
+denchen	1	Gyamotang	609	31.53333	95.43333	100
+denchin	1	Gyamotang	609	31.53333	95.43333	100
+denclingen	1	Denzlingen	748	48.06667	7.88333	413
+dencvill	1	Dentsville	3628	34.06404	-80.95815	415
+denderbelle	0	Denderbelle	255	51.00139	4.09069	333
+denderhautem	1	Denderhoutem	255	50.87234	4.01821	378
+denderhoutem	0	Denderhoutem	255	50.87234	4.01821	378
+denderleeuw	0	Denderleeuw	255	50.88506	4.07601	423
+dendermonde	0	Dendermonde	255	51.02869	4.10106	466
+	2	Sint-Gillis-bij-Dendermonde	255	51.01905	4.11146	411
+denderwindeke	0	Denderwindeke	255	50.79731	4.02512	359
+dendes	1	Gyöngyös	1270	47.78257	19.928	452
+dendesh	1	Gyöngyös	1270	47.78257	19.928	452
+dendi	1	Dundee	3621	28.02252	-81.61924	361
+dendra	2	Kalá Déndra	1132	41.09941	23.42396	306
+dendridzh	1	Dandridge	3629	36.01537	-83.41489	347
+dendron	0	Dendron	3845	-23.36669	29.32371	369
+denee	0	Denée	1021	47.37869	-0.60758	317
+denejr	1	Denair	3656	37.52632	-120.79687	364
+denek	1	Keskin	3493	39.67306	33.61361	470
+denekamp	0	Denekamp	2407	52.3775	7.00694	396
+denekmadeni	1	Keskin	3493	39.67306	33.61361	470
+denem springs	1	Denham Springs	3625	30.4874	-90.95753	401
+denemonc	1	Enemonzo-Quinis	1464	46.40833	12.87944	300
+denen	1	Denain	1016	50.3293	3.3943	433
+denenchofu	0	Den’enchōfu	1528	35.59548	139.66535	428
+dener	1	Denair	3656	37.52632	-120.79687	364
+deneral jankovic	1	Hani i Elezit	3796	42.15	21.29667	397
+deneri	1	Dennery	1755	13.91409	-60.89132	410
+denevita	1	Svetlîi	1910	46.01743	28.56822	302
+denevitsa	1	Svetlîi	1910	46.01743	28.56822	302
+deneysville	0	Deneysville	3844	-26.8908	28.09707	437
+deng chiong	1	Tongchuanshi	621	35.07474	109.08495	535
+deng uang	1	Dongguan	634	23.01797	113.74866	698
+dengam springs	1	Denham Springs	3625	30.4874	-90.95753	401
+denganthza	1	Dengantzha	2273	20.27257	-99.12235	324
+dengantsa	1	Dengantzha	2273	20.27257	-99.12235	324
+dengantzha	0	Dengantzha	2273	20.27257	-99.12235	324
+dengas	1	Dungas	2346	13.06153	9.34342	413
+dengbe	0	Dengbé	578	5.70761	-4.28986	314
+dengbu	0	Dengbu	635	28.2084	116.81717	480
+denge	1	Dange	2367	12.85313	5.34572	409
+dengesarak	1	Dang Sarak	1419	36.79286	53.24696	302
+dengesarak e yek	1	Dang Sarak	1419	36.79286	53.24696	302
+dengfeng	1	Songyang	619	34.45549	113.03194	480
+denghien	2	Écaussinnes-d'Enghien	256	50.56822	4.1658	399
+dengi	0	Dengi	2364	9.36872	9.96223	380
+	1	Denhy	3594	49.60416	32.16077	313
+dengizkhan	1	Deňizhan	3416	37.23554	61.24546	367
+dengjia	0	Dengjia	624	30.84215	110.05314	356
+dengjiapu	0	Dengjiapu	623	26.90444	110.92	344
+dengkil	0	Dengkil	2302	2.86	101.6806	389
+dengouen	1	Dingouin	565	7.66277	-7.60603	342
+dengqen	1	Gyamotang	609	31.53333	95.43333	100
+	1	Dingqing	609	31.41153	95.58418	100
+dengtalu	1	Anyang	619	36.096	114.38278	606	36.10° N 114.38° E
+denguera	1	Danguira	578	5.67033	-3.76763	406
+denguin	0	Denguin	1015	43.36261	-0.50834	320
+denguira	1	Danguira	578	5.67033	-3.76763	406
+dengxian	1	Dengzhou	619	32.68273	112.08873	545
+dengying	1	Qiandengyingcun	622	36.13889	120.57417	362
+dengyingcun	1	Qiandengyingcun	622	36.13889	120.57417	362
+dengyuantai	0	Dengyuantai	623	26.68806	110.54222	334
+dengzhou	0	Dengzhou	619	32.68273	112.08873	545
+	0	Dengzhou	622	37.80822	120.75908	493
+dengzhou jiedao	1	Dengzhou	622	37.80822	120.75908	493
+denham	0	Denham	1038	51.56667	-0.5	316
+	2	New Denham	1038	51.5541	-0.48901	328
+denham court	0	Denham Court	155	-33.98307	150.84606	300
+denham springs	0	Denham Springs	3625	30.4874	-90.95753	401
+denham springsas	1	Denham Springs	3625	30.4874	-90.95753	401
+denhams town	1	Bethel	3627	38.96368	-84.08077	344	Clermont County
+denhamspringsa	1	Denham Springs	3625	30.4874	-90.95753	401
+denhamsville	1	Bethel	3627	38.96368	-84.08077	344	Clermont County
+denholme	0	Denholme	1038	53.80189	-1.89503	344
+denhy	0	Denhy	3594	49.60416	32.16077	313
+denia	0	Denia	949	38.84078	0.10574	462
+denice	0	Denicé	1020	46.00158	4.64555	314
+	0	Denice	1467	44.59884	8.33315	172
+denigomodu	0	Denigomodu	2449	-0.52574	166.91259	326
+denija	1	Denia	949	38.84078	0.10574	462
+denijs	2	Sint-Denijs	255	50.75198	3.36627	340
+denijs westrem	2	Sint-Denijs-Westrem	255	51.02135	3.67202	381
+deniliquin	0	Deniliquin	155	-35.53245	144.95364	389
+denis	1	Dennis	3642	41.73539	-70.19391	308
+	2	Saint-Denis	2732	-20.88231	55.4504	549
+	2	Saint-Denis	1024	48.93564	2.35387	498
+	2	Vert-Saint-Denis	1024	48.56818	2.62007	392
+	2	Porte Saint-Denis	1024	48.87363	2.35197	388
+	2	L'Île-Saint-Denis	1024	48.93666	2.33944	385
+	2	Le Mesnil-Saint-Denis	1024	48.74485	1.95594	384
+	2	Châtel-Saint-Denis	555	46.52691	6.90083	371
+	2	Estrées-Saint-Denis	1016	49.42602	2.64293	358
+	2	Saint-Léger-du-Bourg-Denis	1023	49.43345	1.15803	351
+	2	Saint-Denis	256	50.4905	4.02048	321	Province du Hainaut
+	2	Gregoria Pérez de Denis	119	-28.22702	-61.52705	320
+	2	Champdeniers-Saint-Denis	1015	46.48333	-0.4	319
+	2	Saint-Denis	256	50.53567	4.78278	313	Province de Namur
+	2	Selles-Saint-Denis	1019	47.38695	1.92295	310
+	2	Saint-Denis	1474	45.75256	7.55531	202
+denis de brompton	2	Saint-Denis-de-Brompton	470	45.45778	-72.0803	366
+denis de cabanne	2	Saint-Denis-de-Cabanne	1020	46.17249	4.21447	312
+denis de gastines	2	Saint-Denis-de-Gastines	1021	48.34205	-0.85763	325
+denis de pile	2	Saint-Denis-de-Pile	1015	44.9915	-0.20607	366
+denis doleron	2	Saint-Denis-d'Oléron	1015	46.03422	-1.37834	307
+denis en bugey	2	Saint-Denis-en-Bugey	1020	45.94963	5.32773	333
+denis en val	2	Saint-Denis-en-Val	1019	47.87321	1.96601	388
+denis la chevasse	2	Saint-Denis-la-Chevasse	1021	46.82254	-1.35877	325
+denis les bourg	2	Saint-Denis-lès-Bourg	1020	46.20217	5.18924	369
+denis les ponts	2	Saint-Denis-les-Ponts	1019	48.06692	1.29764	321
+denis port	1	Dennis Port	3642	41.65845	-70.12863	350
+denis sur richelieu	2	Saint-Denis-sur-Richelieu	470	45.78338	-73.14915	303
+denis sur sarthon	2	Saint-Denis-sur-Sarthon	1023	48.4532	-0.0472	304
+denise	0	Denise	382	-14.74	-57.05389	383
+denishenkhagen	1	Dänischenhagen	756	54.42775	10.12596	353
+denishi	1	Denyshi	3605	50.21415	28.40395	307
+denisli	1	Denizli	3469	37.77417	29.0875	550
+denislu	1	Denizli	3469	37.77417	29.0875	550
+denison	0	Denison	3618	33.75566	-96.53666	436
+	0	Denison	3648	42.01777	-95.35528	392
+	1	Dennison	3627	40.3934	-81.33372	342
+	1	Port Denison	151	-29.27367	114.92068	318
+denisov	1	Denisovka	1712	52.44772	61.74942	369
+denisovka	0	Denisovka	1712	52.44772	61.74942	369
+denisovski	1	Denisovka	1712	52.44772	61.74942	369
+denistone	0	Denistone	155	-33.79835	151.09051	328
+denistone east	0	Denistone East	155	-33.796	151.0974	304
+denizciler	0	Denizciler	3466	36.6411	36.21418	424
+denizdzhiler	1	Denizciler	3466	36.6411	36.21418	424
+denizgiren	1	Küçükbahçe	3454	38.55734	26.39305	100
+denizhan	0	Deňizhan	3416	37.23554	61.24546	367
+denizli	0	Denizli	3469	37.77417	29.0875	550
+denizlis	1	Denizli	3469	37.77417	29.0875	550
+denizlu	1	Denizli	3469	37.77417	29.0875	550
+deniዝli	1	Denizli	3469	37.77417	29.0875	550
+denj	2	Bulagiyn Denj	2122	47.31869	101.11576	100
+denjhi	0	Denjhi	2269	19.92442	-99.53516	310
+denji	1	Denjhi	2269	19.92442	-99.53516	310
+denkanikota	0	Denkanikota	1363	12.5301	77.78887	438
+denkanikottai	1	Denkanikota	1363	12.5301	77.78887	438
+denkendorf	0	Denkendorf	748	48.69555	9.31675	402
+denkendorf kr esslingen	1	Denkendorf	748	48.69555	9.31675	402
+denkerk	1	Dunkirk	1016	51.0344	2.37681	494
+denkerka	1	Dunkirk	1016	51.0344	2.37681	494
+denkham springs	1	Denham Springs	3625	30.4874	-90.95753	401
+denkhi	1	Denjhi	2269	19.92442	-99.53516	310
+denkingen	0	Denkingen	748	48.1111	8.7382	340
+denklingen	0	Denklingen	747	47.91667	10.85	339
+denman	0	Denman	155	-32.38788	150.68935	326
+denman island	0	Denman Island	467	49.53294	-124.8195	301
+denman island trust area	0	Denman Island Trust Area	467	49.55189	-124.79881	307
+denmark	0	Denmark	3628	33.32265	-81.14232	352
+	0	Denmark	151	-34.96067	117.35321	342
+	0	Denmark	3647	44.34777	-87.82732	334
+	0	Denmark	3643	43.97035	-70.8034	302
+denmead	0	Denmead	1038	50.90395	-1.06744	379
+dennebronn	1	Tennenbronn	748	48.19041	8.35176	357
+dennemont	2	Follainville-Dennemont	1024	49.02194	1.71331	331
+dennery	0	Dennery	1755	13.91409	-60.89132	410
+dennevic	1	Pryamobalka	3591	45.89069	29.30175	304
+dennewitz	1	Pryamobalka	3591	45.89069	29.30175	304
+dennheritz	0	Dennheritz	745	50.81412	12.46519	317
+dennington	0	Dennington	156	-38.35519	142.43361	327
+dennis	0	Dennis	3642	41.73539	-70.19391	308
+	2	Saint Dennis	3624	38.1884	-85.8458	396
+	2	Mount Dennis	469	43.68694	-79.48917	383
+	2	South Dennis	3642	41.68956	-70.15641	356
+	2	East Dennis	3642	41.74261	-70.16196	344
+	2	Saint Dennis	1038	50.38333	-4.88333	335
+	2	West Dennis	3642	41.66456	-70.1728	335
+dennis port	0	Dennis Port	3642	41.65845	-70.12863	350
+dennison	0	Dennison	3627	40.3934	-81.33372	342
+	1	Denison	3618	33.75566	-96.53666	436
+dennisport	1	Dennis Port	3642	41.65845	-70.12863	350
+denno	0	Denno	1468	46.27424	11.04913	308
+denny	0	Denny	1039	56.0235	-3.90812	390
+dennyloanhead	0	Dennyloanhead	1039	55.99886	-3.91306	319
+denocestria	1	Doncaster	1038	53.52285	-1.13116	506
+denov	0	Denov	3692	38.26746	67.89886	489
+denow	1	Denov	3692	38.26746	67.89886	489
+denpasar	0	Denpasar	1310	-8.65	115.21667	583
+denpasar bali	1	Denpasar	1310	-8.65	115.21667	583
+denpasaras	1	Denpasar	1310	-8.65	115.21667	583
+denrock	1	Dalhart	3618	36.05948	-102.51325	392
+densajm sjur brjush	1	Dinsheim-sur-Bruche	1018	48.54258	7.42727	316
+densbjuren	1	Densbüren	542	47.4526	8.0533	289
+densbueren	0	Densbüren	542	47.4526	8.0533	289
+densburen	0	Densbüren	542	47.4526	8.0533	289
+denshanger	1	Deanshanger	1038	52.04996	-0.88663	358
+densibojay	1	Dantzibojay	2273	20.43712	-99.58709	301
+densus	0	Densuş	2751	45.58333	22.8	325
+dent	0	Dent	3627	39.18589	-84.65134	402
+	1	Cordova	3617	33.75983	-87.18333	331
+denta	0	Denta	2767	45.35389	21.24917	350
+dentdale	1	Barrington	3637	39.86484	-75.05517	383
+dentera	1	Dorp Antriol	358	12.16631	-68.27042	358
+dentergem	0	Dentergem	255	50.96429	3.41617	342
+denterghem	1	Dentergem	255	50.96429	3.41617	342
+denterhem	1	Dentergem	255	50.96429	3.41617	342
+dentlajn am forst	1	Dentlein am Forst	747	49.14772	10.42309	340
+dentlaym am forst	1	Dentlein am Forst	747	49.14772	10.42309	340
+dentlein	1	Dentlein am Forst	747	49.14772	10.42309	340
+dentlein a forst	1	Dentlein am Forst	747	49.14772	10.42309	340
+dentlein am forst	0	Dentlein am Forst	747	49.14772	10.42309	340
+dentljajn	1	Dentlein am Forst	747	49.14772	10.42309	340
+denton	0	Denton	3618	33.21484	-97.13307	512
+	0	Denton	1038	53.45678	-2.11822	444	Borough of Tameside
+	0	Denton	3626	38.88456	-75.82716	364
+	0	Denton	1100	13.5	-14.93333	324
+	0	Denton	3636	35.63347	-80.11588	322
+	0	Denton	1038	54.56667	-1.66667	100	Darlington
+denton holme	0	Denton Holme	1038	54.885	-2.941	351
+dentonas	1	Denton	3618	33.21484	-97.13307	512
+dentono	1	Denton	3618	33.21484	-97.13307	512
+dentro	2	Conceição do Mato Dentro	378	-19.03722	-43.425	436
+	2	Cacimba de Dentro	359	-6.64167	-35.79	424
+	2	Selvazzano Dentro	1462	45.38764	11.79232	390
+	2	Lagoa de Dentro	359	-6.67333	-35.37889	389
+	2	Curral de Dentro	378	-15.9375	-41.84444	387
+	2	Corujeira de Dentro	2677	32.66667	-16.91667	375
+	2	Itambé do Mato Dentro	378	-19.41444	-43.32111	333
+dents	1	Dentsville	3628	34.06404	-80.95815	415
+dents station	1	Dentsville	3628	34.06404	-80.95815	415
+dentsville	0	Dentsville	3628	34.06404	-80.95815	415
+dentun	1	Denton	3618	33.21484	-97.13307	512
+denver	0	Denver	3659	39.73915	-104.9847	586
+	0	Denver	3639	40.23315	-76.13717	359
+	0	Denver	3636	35.53125	-81.0298	337
+	0	Denver	3648	42.67137	-92.3374	327
+	1	Denver City	3618	32.96455	-102.8291	369
+denver city	0	Denver City	3618	32.96455	-102.8291	369
+denver county	1	Denver	3659	39.73915	-104.9847	586
+denver siti	1	Denver City	3618	32.96455	-102.8291	369
+denvera	1	Denver	3659	39.73915	-104.9847	586
+denveres	1	Denver	3659	39.73915	-104.9847	586
+denveris	1	Denver	3659	39.73915	-104.9847	586
+denverium	1	Denver	3659	39.73915	-104.9847	586
+denvero	1	Denver	3659	39.73915	-104.9847	586
+denvers	1	Danvers	3642	42.57509	-70.93005	442
+	1	Danvers	3633	40.52948	-89.17731	306
+denvill	1	Denville	3637	40.89232	-74.47738	422
+denville	0	Denville	3637	40.89232	-74.47738	422
+denvr	1	Denver	3659	39.73915	-104.9847	586
+denwer	1	Denver	3659	39.73915	-104.9847	586
+denxhi	1	Denjhi	2269	19.92442	-99.53516	310
+denxhi centro	2	San Pedro Denxhi Centro	2269	20.25026	-99.96731	305
+denyenchofu	1	Den’enchōfu	1528	35.59548	139.66535	428
+denyshi	0	Denyshi	3605	50.21415	28.40395	307
+denysville	1	Deneysville	3844	-26.8908	28.09707	437
+denza	2	Sant'Ilario d'Enza	1463	44.7589	10.44737	391
+	2	San Polo d'Enza	1463	44.6269	10.42667	362
+	2	Ciano d'Enza	1463	44.59982	10.4104	337
+denzhi sen kler	1	Dingy-Saint-Clair	1020	45.90664	6.22554	301
+denzlingen	0	Denzlingen	748	48.06667	7.88333	413
+deo	2	Núi Đèo	3771	20.91569	106.6744	100
+deoband	0	Deoband	1366	29.69505	77.67964	495
+deobande	1	Deoband	1366	29.69505	77.67964	495
+deodapolis	0	Deodápolis	375	-22.27556	-54.165	414
+deodar	1	Diyodar	1378	24.10871	71.77401	417
+deodora	0	Deodora	1377	22.61487	80.36165	400
+deodoro	2	Marechal Deodoro	366	-9.71028	-35.895	479
+deogar	1	Deoghar	1389	24.48983	86.69902	531
+deogarh	0	Deogarh	1387	21.53827	84.73337	435
+	1	Deoghar	1389	24.48983	86.69902	531
+	1	Devgarh	1375	25.52533	73.90812	425
+deogarkh	1	Deoghar	1389	24.48983	86.69902	531
+deoghar	0	Deoghar	1389	24.48983	86.69902	531
+deogiri	0	Deogiri	1369	20.31875	77.79602	392
+deohra	0	Deohra	1377	23.14272	81.59611	399
+deokar	0	Deokar	1382	21.56667	81.31667	380
+deokjin	0	Deokjin	1674	34.81951	126.69688	100
+deol	1	Déols	1019	46.82934	1.70428	394
+deolali	0	Deolāli	1369	19.94404	73.83441	473
+	0	Deolali	1369	19.47393	74.62063	449
+deolali cantonment	1	Deolāli	1369	19.94404	73.83441	473
+deoli	0	Deoli	1393	28.50254	77.23117	523
+	0	Deoli	1375	25.75728	75.37991	434
+	0	Deoli	1369	20.6492	78.48023	429
+deolimet	0	Deolimet	1369	21.15799	78.9679	416
+deols	0	Déols	1019	46.82934	1.70428	394
+deomali	0	Deomali	1365	27.1931	95.46719	382
+deon nin	1	Déhouninké	569	4.7517	-7.39323	315
+deonegano	1	Caledonia	3645	42.97312	-77.85278	333
+deoraby	1	Derby	1038	52.92277	-1.47663	543
+deorania	1	Deoraniān	1366	28.62989	79.47648	430
+deoranian	0	Deoraniān	1366	28.62989	79.47648	430
+deore	1	Deori Khās	1377	23.39017	79.0163	441
+deorha	1	Jubbal	1368	31.10923	77.65085	322
+deori	0	Deori	1382	22.09901	82.2664	424	Bilāspur
+	0	Deorī	1369	21.06765	80.36746	416
+	0	Deori	1382	21.45	82.61667	409	Baloda Bazar
+	1	Deori Khās	1377	23.39017	79.0163	441
+deori khas	0	Deori Khās	1377	23.39017	79.0163	441
+deoria	0	Deoria	1366	26.50167	83.77936	511
+deorija	1	Deoria	1366	26.50167	83.77936	511
+deosar	2	Patha Deōsar	1362	33.63401	75.07186	399
+deou	0	Déou	266	14.60084	-0.71901	100
+deouhin	1	Déhouninké	569	4.7517	-7.39323	315
+deoule	0	Déoulé	565	7.50267	-7.50796	324
+dep	1	Dieppe	1023	49.9216	1.07772	455
+	1	Dieppe	477	46.07844	-64.68735	444
+	1	Daporijo	1365	27.99114	94.22955	413
+depa	0	Dépa	566	6.44583	-6.54944	303
+depale	1	Gjepalaj	81	41.33306	19.57806	100
+depalpur	0	Depālpur	1377	22.85095	75.54224	424
+	1	Dipalpur	2564	30.66984	73.65306	500
+depapre	0	Depapre	1301	-2.4869	140.3711	100
+deparati	0	Deparați	2744	44.28116	25.22151	287
+deparijo	1	Daporijo	1365	27.99114	94.22955	413
+deparizo	1	Daporijo	1365	27.99114	94.22955	413
+department	2	Fara Department	263	11.52941	-2.76797	431
+departure bay	0	Departure Bay	467	49.20207	-123.97618	352
+depere	1	De Pere	3647	44.44888	-88.06038	439
+depev	1	Depew	3645	42.90395	-78.69225	418
+depew	0	Depew	3645	42.90395	-78.69225	418
+depierre	1	De Pere	3647	44.44888	-88.06038	439
+depingo	0	Dépingo	575	8.55144	-3.56969	302
+depiro	2	Santa Sofia d'Epiro	1456	39.54597	16.32815	310
+depju	1	Depew	3645	42.90395	-78.69225	418
+depo bej	1	Depoe Bay	3665	44.80845	-124.06317	316
+depoe bay	0	Depoe Bay	3665	44.80845	-124.06317	316
+depoe behj	1	Depoe Bay	3665	44.80845	-124.06317	316
+depoeh behj	1	Depoe Bay	3665	44.80845	-124.06317	316
+depok	0	Depok	1297	-6.4	106.81861	634
+	0	Depok	1292	-7.7625	110.43167	502
+depok kutha	1	Depok	1297	-6.4	106.81861	634
+depokas	1	Depok	1297	-6.4	106.81861	634
+deposit	0	Deposit	3645	42.06008	-75.42	321
+	2	Fort Deposit	3617	31.98459	-86.57859	310
+depot	2	Suffield Depot	3641	41.98121	-72.64981	313
+depot bay	1	Depoe Bay	3665	44.80845	-124.06317	316
+depot hill	0	Depot Hill	154	-23.39024	150.52102	271
+depot springs	1	Cheney	3663	47.48739	-117.57576	406
+depot station	1	Wells Beach Station	3643	43.32397	-70.59144	401
+depot village	1	Northfield	3654	44.15117	-72.6565	332
+depp behj taun	1	Dieppe Bay Town	1646	17.41473	-62.8139	278
+depressa	0	Depressa	1460	39.95908	18.36174	318
+dept	2	Sugarcreek Police Dept	3627	40.50253	-81.64176	335
+deptford	1	East Greenwich	3653	41.66038	-71.45589	414
+depue	0	Depue	3633	41.3242	-89.30675	327
+deputado irapuan pinheiro	0	Deputado Irapuan Pinheiro	365	-5.91694	-39.26778	395
+deputatskaj	1	Deputatsky	2851	69.30958	139.97571	354
+deputatski	1	Deputatsky	2851	69.30958	139.97571	354
+deputatskij	1	Deputatsky	2851	69.30958	139.97571	354
+deputatskis	1	Deputatsky	2851	69.30958	139.97571	354
+deputatskiy	1	Deputatsky	2851	69.30958	139.97571	354
+deputatsky	0	Deputatsky	2851	69.30958	139.97571	354
+deq	1	Deqing	629	30.54485	119.9599	494
+deqe	1	Gengqing	614	31.81668	98.5806	495
+deqen	0	Dêqên	609	29.96178	90.71875	480
+deqin	1	Shengping	610	28.48563	98.91139	100
+deqing	0	Deqing	629	30.54485	119.9599	494
+	1	Dêqên	609	29.96178	90.71875	480
+	1	Dagzê	609	29.67329	91.34531	451
+	1	Decheng	634	23.14315	111.77995	100
+deqing xian	1	Deqing	629	30.54485	119.9599	494
+dequeen	1	De Queen	3630	34.03789	-94.34132	383
+dequincy	0	DeQuincy	3625	30.45048	-93.43322	350
+der	1	Győr	1287	47.68333	17.63512	511
+	1	Dyer	3622	41.4942	-87.52171	421
+	1	Dyer	3629	36.06673	-88.99395	336
+	1	Albayrak	3492	38.14252	44.2012	100
+	2	Montier-en-Der	1018	48.47823	4.77073	331
+der aare	2	Wangen an der Aare	540	47.23208	7.65253	329
+der aisch	2	Höchstadt an der Aisch	747	49.70617	10.81329	414
+	2	Neustadt an der Aisch	747	49.57953	10.61126	410
+der aist	2	Wartberg ob der Aist	148	48.34792	14.50796	311
+der alsenz	2	Münchweiler an der Alsenz	749	49.55	7.88333	311
+der alz	2	Trostberg an der Alz	747	48.02802	12.55804	407
+	2	Burgkirchen an der Alz	747	48.16753	12.7325	404
+	2	Garching an der Alz	747	48.13451	12.58152	394
+der amper	2	Haag an der Amper	747	48.4584	11.82796	347
+der au markt	2	Sankt Peter in der Au Markt	143	48.044	14.62182	329
+der bergstrasse	2	Heppenheim an der Bergstrasse	746	49.64145	8.63206	441
+	2	Hirschberg an der Bergstraße	748	49.5071	8.65693	397
+der bilz	2	Michelbach an der Bilz	748	49.07028	9.7625	353
+der brenz	2	Heidenheim an der Brenz	748	48.67798	10.15162	470
+	2	Giengen an der Brenz	748	48.62219	10.24312	431
+	2	Sontheim an der Brenz	748	48.55235	10.29097	375
+	2	Bächingen an der Brenz	747	48.54627	10.31281	312
+der buckligen welt	2	Kirchschlag in der Buckligen Welt	143	47.503	16.297	317
+der donau	2	Neuburg an der Donau	747	48.73218	11.18709	445
+	2	Dillingen an der Donau	747	48.58153	10.49527	427
+	2	Krems an der Donau	143	48.40921	15.61415	418
+	2	Neustadt an der Donau	747	48.80705	11.76952	417
+	2	Hainburg an der Donau	143	48.14627	16.94504	385
+	2	Vohburg an der Donau	747	48.76977	11.61845	385
+	2	Höchstädt an der Donau	747	48.61124	10.56816	383
+	2	Wörth an der Donau	747	49.00093	12.40539	366
+	2	Ybbs an der Donau	143	48.16667	15.08333	365
+	2	Mühlheim an der Donau	748	48.03122	8.88361	356
+	2	Fridingen an der Donau	748	48.01955	8.92322	352
+	2	Orth an der Donau	143	48.14524	16.70089	335
+	2	Aschach an der Donau	148	48.36458	14.02044	329
+	2	Luftenberg an der Donau	148	48.27462	14.41303	319
+	2	Muckendorf an der Donau	143	48.33183	16.1554	309
+	2	Feldkirchen an der Donau	148	48.34524	14.05134	304
+	2	Stein an der Donau	143	48.40163	15.58102	301
+	2	Emmersdorf an der Donau	143	48.2414	15.33721	288
+	2	Kirchberg ob der Donau	148	48.4444	13.93805	261
+	2	Mannsdorf an der Donau	143	48.152	16.66506	254
+	2	Marbach an der Donau	143	48.21667	15.15	248
+der drau	2	Spittal an der Drau	147	46.8	13.5	411
+	2	Feistritz an der Drau	147	46.70157	13.66479	322
+der dumme	2	Bergen an der Dumme	754	52.89109	10.95629	320
+der ebene	2	Oberndorf in der Ebene	143	48.2704	15.68985	331
+der eger	2	Hohenberg an der Eger	747	50.09501	12.22008	320
+der ehmes	1	Pravda	3586	45.77903	33.84649	317
+der el bela	1	Dayr al Balaḩ	2668	31.41834	34.34933	477
+der elster	2	Crossen an der Elster	744	50.97494	11.9781	318
+der emes	1	Pravda	3586	45.77903	33.84649	317
+der enz	2	Vaihingen an der Enz	748	48.93563	8.96045	446
+	2	Eutingen an der Enz	748	48.91246	8.74898	375
+	2	Höfen an der Enz	748	48.8	8.58333	324
+der erms	2	Dettingen an der Erms	748	48.53077	9.34458	397
+der ezzor	1	Deir ez-Zor	3268	35.33588	40.14084	543
+der feistritz	2	Gersdorf an der Feistritz	145	47.162	15.854	279
+der fils	2	Ebersbach an der Fils	748	48.716	9.5236	420
+	2	Reichenbach an der Fils	748	48.71011	9.46429	391
+	2	Gingen an der Fils	748	48.65979	9.78092	364
+der fischa	2	Mitterndorf an der Fischa	143	47.99739	16.47357	350
+	2	Enzersdorf an der Fischa	143	48.08502	16.60832	334
+der fulda	2	Rotenburg an der Fulda	746	50.99556	9.72838	411
+der gail	2	Feistritz an der Gail	147	46.5775	13.60667	282
+der glan	2	Sankt Veit an der Glan	147	46.76806	14.36028	402
+der golsen	2	Rohrbach an der Gölsen	143	48.04699	15.74169	307
+	2	Sankt Veit an der Gölsen	143	48.0432	15.66942	288
+der grossglocknerstrasse	2	Bruck an der Großglocknerstraße	144	47.28494	12.8231	369
+der gusen	2	Sankt Georgen an der Gusen	148	48.27183	14.44951	362
+der haide	2	Holzhausen an der Haide	749	50.21855	7.90973	311
+	2	Sankt Johann in der Haide	145	47.2808	16.02579	299
+der hallertau	2	Au in der Hallertau	747	48.55838	11.74138	374
+der havel	2	Brandenburg an der Havel	753	52.41667	12.55	478
+der helder	1	Den Helder	2409	52.95988	4.75933	478
+der hohe	2	Bad Homburg vor der Höhe	746	50.22683	8.61816	471
+	2	Rosbach vor der Höhe	746	50.30332	8.68976	407
+der hohne	2	Bei der Höhne	754	53.51351	9.11191	326
+der horst	2	Auf der Horst	754	52.41943	9.60248	355
+der iller	2	Kirchberg an der Iller	748	48.13333	10.08333	328
+der ilm	2	Pfaffenhofen an der Ilm	747	48.53053	11.505	437
+der isar	2	Landau an der Isar	747	48.67249	12.69316	417
+	2	Wörth an der Isar	747	48.623	12.33944	338
+der jagst	2	Kirchberg an der Jagst	748	49.20056	9.98226	365
+der kainach	2	Rosental an der Kainach	145	47.05192	15.122	322
+der kotz	2	Rieden an der Kötz	747	48.38499	10.25711	351
+der krems	2	Neuhofen an der Krems	148	48.13866	14.22764	384
+	2	Kirchdorf an der Krems	148	47.90558	14.12228	370
+	2	Kematen an der Krems	148	48.1115	14.19391	328
+	2	Wartberg an der Krems	148	47.98909	14.11863	315
+der laaber	2	Rottenburg an der Laaber	747	48.70233	12.02717	389
+der lafnitz	2	Rohrbach an der Lafnitz	145	47.38333	16	297
+	2	Neustift an der Lafnitz	146	47.36667	16.03333	292
+	2	Wörth an der Lafnitz	145	47.21368	16.08081	257
+der lahn	2	Marburg an der Lahn	746	50.80904	8.77069	490
+	2	Limburg an der Lahn	746	50.3836	8.0503	453
+	2	Allendorf an der Lahn	746	50.55109	8.62008	362
+der laming	2	Sankt Katharein an der Laming	145	47.47069	15.16319	246
+der lassnitz	2	Freidorf an der Laßnitz	145	46.81667	15.25	311
+	2	Tillmitsch Links der Laßnitz	145	46.80955	15.52394	272
+der leitha	2	Bruck an der Leitha	143	48.0242	16.7757	389
+	2	Neufeld an der Leitha	146	47.86558	16.37856	356
+	2	Wimpassing an der Leitha	146	47.91667	16.43333	323
+	2	Götzendorf an der Leitha	143	48.01667	16.58333	322
+	2	Trautmannsdorf an der Leitha	143	48.02357	16.63266	298
+der leys	2	Sankt Georgen an der Leys	143	48.03149	15.22722	268
+der lumda	2	Allendorf an der Lumda	746	50.67746	8.82149	361
+der mank	2	Kirnberg an der Mank	143	48.07246	15.32232	305
+der march	2	Hohenau an der March	143	48.6042	16.9047	344
+	2	Angern an der March	143	48.37778	16.82806	318
+der melk	2	Oberndorf an der Melk	143	48.063	15.219	348
+der muhl	2	Haslach an der Mühl	148	48.5757	14.03984	325
+der mur	2	Bruck an der Mur	145	47.406	15.258	395
+	2	Kraubath an der Mur	145	47.3	14.93333	305
+	2	Pernegg an der Mur	145	47.35979	15.34236	285
+	2	Stadl an der Mur	145	47.08333	13.96667	262
+der murr	2	Steinheim an der Murr	748	48.96821	9.27708	406
+	2	Sulzbach an der Murr	748	49.00303	9.5003	374
+	2	Kirchberg an der Murr	748	48.94297	9.34083	356
+der murz	2	Neuberg an der Mürz	145	47.66423	15.57226	100
+der nordbahn	2	Strasshof an der Nordbahn	143	48.31667	16.66667	409
+der nordheide	2	Buchholz in der Nordheide	754	53.33038	9.86596	461
+der oberpfalz	2	Neumarkt in der Oberpfalz	747	49.28028	11.46278	460
+der orla	2	Neustadt an der Orla	744	50.7364	11.74619	386
+der oste	2	Neuhaus an der Oste	754	53.79919	9.0321	311
+der pegnitz	2	Lauf an der Pegnitz	747	49.51386	11.28247	442
+	2	Röthenbach an der Pegnitz	747	49.48301	11.24116	409
+	2	Neuhaus an der Pegnitz	747	49.62799	11.55066	347
+der pfalz	2	Landau in der Pfalz	749	49.19844	8.11692	462
+der pielach	2	Markersdorf an der Pielach	143	48.18333	15.5	316
+	2	Kirchberg an der Pielach	143	48.0269	15.42875	310
+	2	Rabenstein an der Pielach	143	48.06535	15.46772	292
+	2	Schwarzenbach an der Pielach	143	47.93333	15.38333	255
+der pinka	2	Rotenturm an der Pinka	146	47.25	16.25	299
+der pram	2	Zell an der Pram	148	48.31625	13.62923	308
+der queich	2	Offenbach an der Queich	749	49.19546	8.19779	379
+der raab	2	Sankt Ruprecht an der Raab	145	47.15336	15.66256	316
+	2	Sankt Margarethen an der Raab	145	47.05	15.75	312
+	2	Kirchberg an der Raab	145	46.98583	15.76694	304
+	2	Sankt Martin an der Raab	146	46.92022	16.13379	277
+	2	Hofstätten an der Raab	145	47.075	15.745	277
+	2	Hohenau an der Raab	145	47.3	15.55	266
+	2	Mitterdorf an der Raab	145	47.16667	15.6	237
+der rabnitz	2	Mannersdorf an der Rabnitz	146	47.42815	16.52678	277
+der rax	2	Reichenau an der Rax	143	47.69509	15.84572	310
+der rems	2	Böbingen an der Rems	748	48.81955	9.9213	367
+der rhon	2	Bischofsheim in der Rhön	747	50.40239	10.00751	372
+	2	Sondheim vor der Rhön	747	50.4651	10.15675	301
+der riedmark	2	Ried in der Riedmark	148	48.27114	14.52796	314

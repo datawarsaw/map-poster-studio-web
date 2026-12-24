@@ -1,0 +1,1319 @@
+#9b12d0181f73
+qiongshan	0	Qiongshan	618	20.00864	110.35384	494
+qiongshan qu	1	Qiongshan	618	20.00864	110.35384	494
+qiongxi	0	Qiongxi	614	32.79272	102.54293	100
+qiongzhong	1	Yinggen	618	19.03833	109.84	462
+qiongzhong lizu miaozu zizhixian	1	Yinggen	618	19.03833	109.84	462
+qiongzhou	1	Qiongshan	618	20.00864	110.35384	494
+qipan	0	Qipan	615	34.24469	118.22113	482
+qipancun	1	Qipan	615	34.24469	118.22113	482
+qiq	1	Rio Claro	373	-22.41139	-47.56139	530
+qiqihaer	1	Qiqihar	638	47.33922	123.96154	595
+qiqihaer shi	1	Qiqihar	638	47.33922	123.96154	595
+qiqihar	0	Qiqihar	638	47.33922	123.96154	595
+qiqihar chhi	1	Qiqihar	638	47.33922	123.96154	595
+qiqihar shi	1	Qiqihar	638	47.33922	123.96154	595
+qir	0	Qīr	1441	28.4825	53.0346	430
+	1	Irbid	1496	32.55556	35.85	576
+	2	Abū Qīr	935	31.31104	30.06121	458
+qir moav	0	Qīr Moāv	1498	31.18248	35.69999	435
+qir va karzin	1	Qīr	1441	28.4825	53.0346	430
+qira	1	Qīrah	2669	32.12214	35.17173	306
+	1	Chira	611	36.99996	80.78957	100
+qira zhen	1	Chira	611	36.99996	80.78957	100
+qirah	0	Qīrah	1885	27.58595	14.35375	385
+	0	Qīrah	2669	32.12214	35.17173	306
+qirbah	2	Khashm al Qirbah	2925	14.96667	35.91667	463
+qire	1	Qīrah	2669	32.12214	35.17173	306
+qireyat eqerwon	1	Qiryat ‘Eqron	1333	31.86119	34.82275	405
+qireyat maleakiy	1	Qiryat Mal’akhi	1334	31.72888	34.74632	445
+qireyat tibewon	1	Qiryat Tiv‘on	1335	32.71217	35.12505	428
+qireyat wonwo	1	Kiryat Ono	1336	32.06124	34.85618	465
+qireyat yeariym	1	Qiryat Ye‘arim	1332	31.803	35.102	389
+qirgiz qishtak	1	Kyrgyz-Kyshtak	1604	40.31055	71.34966	100
+qirim massivi	1	Krymskyi	3586	45.05418	35.37374	381
+qirixqele	1	Kırıkkale	3493	39.84528	33.50639	527
+qirmisin	1	Kermanshah	1436	34.31417	47.065	579
+qirmizi samux	1	Garaaghajli	212	40.93972	46.37889	321
+qirnadah	0	Qirnādah	1872	32.73174	21.9035	362
+qirqqala	1	Kırıkkale	3493	39.84528	33.50639	527
+qirseher	1	Kırşehir	3502	39.14583	34.16389	518
+qirxlareli	1	Kırklareli	3509	41.73508	27.22521	477
+qiryat ata	0	Qiryat Ata	1335	32.81149	35.11323	480
+qiryat atta	1	Qiryat Ata	1335	32.81149	35.11323	480
+qiryat beyaliq	1	Qiryat Bialik	1335	32.8275	35.08583	467
+qiryat bialik	0	Qiryat Bialik	1335	32.8275	35.08583	467
+qiryat bialiq	1	Qiryat Bialik	1335	32.8275	35.08583	467
+qiryat chemona	1	Qiryat Shmona	1331	33.21204	35.57044	439
+qiryat eqron	0	Qiryat ‘Eqron	1333	31.86119	34.82275	405
+qiryat gat	1	Kiryat Gat	1334	31.60998	34.76422	486
+qiryat hayovel	0	Qiryat HaYovel	1332	31.76667	35.16667	440
+qiryat karmiel	1	Karmi’el	1331	32.90951	35.29768	468
+qiryat malachi	1	Qiryat Mal’akhi	1334	31.72888	34.74632	445
+qiryat malaji	1	Qiryat Mal’akhi	1334	31.72888	34.74632	445
+qiryat malakhi	0	Qiryat Mal’akhi	1334	31.72888	34.74632	445
+qiryat motskin	1	Qiryat Motsqin	1335	32.83706	35.0776	471
+qiryat motsqin	0	Qiryat Motsqin	1335	32.83706	35.0776	471
+qiryat motzkin	1	Qiryat Motsqin	1335	32.83706	35.0776	471
+qiryat mozqin	1	Qiryat Motsqin	1335	32.83706	35.0776	471
+qiryat nasrat	1	Naẕerat ‘Illit	1331	32.70816	35.32469	466
+qiryat shemona	1	Qiryat Shmona	1331	33.21204	35.57044	439
+qiryat shemonah	1	Qiryat Shmona	1331	33.21204	35.57044	439
+qiryat shmona	0	Qiryat Shmona	1331	33.21204	35.57044	439
+qiryat tivon	0	Qiryat Tiv‘on	1335	32.71217	35.12505	428
+qiryat xemona	1	Qiryat Shmona	1331	33.21204	35.57044	439
+qiryat yam	0	Qiryat Yam	1335	32.84966	35.06973	462
+qiryat yearim	0	Qiryat Ye‘arim	1332	31.803	35.102	389
+qiryat yearim institute	1	Qiryat Ye‘arim	1332	31.803	35.102	389
+qiryat yearim mosad	1	Qiryat Ye‘arim	1332	31.803	35.102	389
+qiryath eqron	1	Qiryat ‘Eqron	1333	31.86119	34.82275	405
+qisha	0	Qisha	633	21.57503	108.47898	465
+qishan	0	Qishan	617	29.84431	117.71937	474
+	0	Qishan	615	34.63333	116.8	471
+	0	Qishan	613	34.23323	105.39512	417
+	1	Fengming	621	34.44139	107.61778	100
+qishan zhen	1	Qishan	617	29.84431	117.71937	474
+qishlaq	1	Garmsār	1426	35.21824	52.34085	469
+	1	Qeshlāq-e Charkhlū	1429	35.80054	49.80102	314
+qishlogi	2	G’oliblar Qishlog’i	3689	40.49528	67.87594	409
+	2	Toyloq Qishlog’i	3691	39.60139	67.09083	100
+	2	Yangibozor Qishlog’i	3688	40.03839	64.38587	100
+	2	Uchtepa Qishlog’i	3689	40.20447	67.90396	100
+qishm	1	Qeshm	1443	26.9492	56.2691	440
+qishn	0	Qishn	3802	15.42409	51.67836	100
+qishuyan qu	1	Lucheng	615	31.76324	120.04588	100
+qism al manakh	1	Al-Manākh	934	31.26786	32.28464	463
+qit	1	Itapetinga	369	-15.24889	-40.24778	489
+qitai	0	Qitai	636	41.54944	113.53389	100
+qitai zhen	1	Qitai	636	41.54944	113.53389	100
+qitaihe	0	Qitaihe	638	45.768	130.9953	554
+qitang	0	Qitang	624	29.77851	106.28512	433
+qitena	2	Al Qiţena	2915	14.8648	32.3668	426
+qittayn	2	Umm al Qiţţayn	1500	32.31449	36.62826	363
+qiu	1	Ciutadella	953	40.00112	3.84144	446
+qiu ze ding	1	Kajikazawa	1546	35.55	138.45	415
+qiubei	1	Jinping	610	24.03054	104.22702	100	Wenshan Zhuangzu Miaozu Zizhizhou
+qiuji	0	Qiuji	615	33.8	118	488
+qiushan	0	Qiushan	613	34.35521	104.89759	401
+qiuxi	1	Yuexi	624	30.91127	108.15926	468
+qiuxian	1	Xinmatou	627	36.81512	115.1714	100
+qiv	1	Ismailia	933	30.60427	32.27225	563
+qivraq	1	Givrag	164	39.39939	45.11513	381
+qixia	1	Zhuangyuan	622	37.30553	120.82747	490
+qixia qu	1	Yaohua	615	32.12152	118.8717	100
+qixia shi	1	Zhuangyuan	622	37.30553	120.82747	490
+qixian	1	Zhaoge	619	35.60795	114.19363	100
+	1	Zhaoyu	620	37.35528	112.31667	100
+qixing	0	Qixing	624	30.68041	107.48195	389
+	0	Qixing	633	25.255	110.31371	100
+qixing zhen	1	Qixing	624	30.68041	107.48195	389
+qiyang	1	Wuxi	623	26.5844	111.859	482
+qiyin shartnoma	1	Hard Bargain	401	26.31667	-77.56667	100
+qiz	1	Bizerte	3426	37.27442	9.87391	514
+qiz yar	1	Melitopol	3593	46.84735	35.38196	517
+qizan	1	Jizan	2865	16.88917	42.55111	502
+qizhou	1	Anguo	627	38.42009	115.32357	100
+qizil	1	Kyzyl	2848	51.71108	94.43776	507
+qizil buloq	1	Kyzyl-Bulak	1604	40.0517	71.73726	336
+qizil cay	1	Cherven Bryag	297	43.27884	24.08251	411
+qizil qala	1	Panji Poyon	3391	37.19443	68.57721	373
+qizilcha	0	Qizilcha	3697	40.7107	66.13671	353
+qizilhacili	1	Gizilhajili	222	40.57723	46.85776	388
+qizilorda	1	Qyzylorda	1708	44.85278	65.50917	555
+qizilqach	1	Ashotsk	86	41.0377	43.85843	352
+qizilqiya	1	Kyzyl-Kyya	1604	40.25684	72.12793	451
+qiziltas	1	Krasnokamyanka	3586	44.92446	35.0754	306	Feodosiya Raion
+qiziltepa	0	Qiziltepa	3697	40.03306	64.85	409
+qiziltepa shahri	0	Qiziltepa Shahri	3697	40.0254	64.82885	100
+qizilzhar	1	Petropavl	1716	54.87343	69.15065	530
+qjd	1	Jindabyne	155	-36.41745	148.62254	382
+qjk	1	Ajaokuta	2387	7.56229	6.65497	418
+qju	1	Jalandhar	1383	31.32556	75.57917	594
+qjv	1	Skagen	766	57.72093	10.58394	386
+qjw	1	Kjellerup	770	56.28581	9.43528	366
+qjx	1	Nong Khai	3358	17.87847	102.742	480
+qkc	1	Karaj	1430	35.83266	50.99155	616
+qke	1	Kabwe	3857	-14.4469	28.44644	546
+qkf	1	Krefeld	751	51.33645	6.55381	538
+qki	1	Kielce	2575	50.87033	20.62752	528
+qkj	1	Khenchela	859	35.43583	7.14333	506
+qkk	1	Kárášjohka	2419	69.47187	25.51122	327
+qkm	1	Gumi	1670	36.1136	128.336	561
+qkn	1	Kairouan	3438	35.6781	10.09633	514
+qkq	1	Anklam	750	53.85637	13.68965	417
+qkr	1	Kourou	1062	5.16281	-52.64265	438
+qkx	1	Kautokeino	2419	69.01247	23.04116	330
+qkz	1	Konstanz	748	47.66033	9.17582	491
+qladzor	1	Gladzor	82	39.7807	45.34729	340
+qlazqo	1	Glasgow	1039	55.86515	-4.25763	580
+qlc	1	Gliwice	2579	50.29761	18.67658	530
+qld	1	Blida	837	36.47004	2.8277	552
+qle	1	Leeton	155	-34.55105	146.40483	394
+qlen kov	1	Glen Cove	3645	40.86232	-73.63374	444
+qlendeyl	1	Glendale	3655	33.53865	-112.18599	538
+qlenrots	1	Glenrothes	1039	56.19514	-3.17316	458
+qlens fals	1	Glens Falls	3645	43.30952	-73.64401	416
+qlf	1	Lahti	998	60.98267	25.66151	509
+qlfghan	1	Kalafgān	28	36.77226	69.94489	100
+qlg	1	Landshut	747	48.52961	12.16179	486
+qlh	1	Kelsterbach	746	50.06135	8.52916	414
+qlh farsy	1	Qal‘ah-ye Fārsī	17	33.78529	63.24735	100
+qlh hsn khan	1	Qods	1418	35.7214	51.109	549
+qlh jwq	1	Qal‘eh Jīq	1420	37.1732	46.16073	327
+qlh khnh	1	Qal‘ah-ye Kuhnah	33	32.61591	63.66681	100
+qlh khwajh	1	Qal‘eh-ye Khvājeh	1417	32.20622	49.44526	100
+qlh kwf	1	Qal‘ah-ye Kūf	24	38.04119	70.47298	100
+qlh mrdan	1	Eshkāvand	1428	32.57883	51.75915	341
+qlh naw	1	Qala i Naw	40	34.98735	63.12891	395
+qlh nw khalsh	1	Qal‘eh Now Khāleseh	1418	35.5125	51.5154	373
+qlh nym	1	Qal‘ah-ye Na‘īm	38	34.39951	69.16705	100
+qlh yh shahy	1	Qal‘ah-ye Shāhī	20	34.64921	70.5914	100
+qlhasya	1	Galaosiyo Shahri	3688	39.85721	64.44641	410
+qli	1	Limassol	724	34.68406	33.03794	519
+qlk	1	El Kala	862	36.89556	8.44333	455
+qlmyy	1	Kolomyya	3608	48.52496	25.03712	478
+qln	1	Sulmona	1471	42.04945	13.92578	432
+qlnswt	1	Qalansuwa	1333	32.28493	34.98106	423
+qlp	1	La Spezia	1465	44.103	9.82375	497
+qlr	1	Leiria	2678	39.74362	-8.80705	511
+qls	1	Lausanne	549	46.516	6.63282	514
+qlt	1	Latina	1469	41.46614	12.9043	488
+qlt alshahy	1	Qal‘ah-ye Shāhī	20	34.64921	70.5914	100
+qlt bysht	1	Bīshah	2872	20.00054	42.6052	506
+qlt naw	1	Qala i Naw	40	34.98735	63.12891	395
+qlt nym	1	Qal‘ah-ye Na‘īm	38	34.39951	69.16705	100
+qlv	1	Olivos	114	-34.50872	-58.48026	100
+qlwwqn	1	Caloocan	2562	14.64953	120.96788	623
+qlwz npwqh	1	Cluj-Napoca	2762	46.76667	23.6	546
+qlx	1	Lauterach	150	47.47572	9.72941	403
+qly	1	Playa Blanca	952	28.86426	-13.82814	400
+qlz	1	Ikast	770	56.13883	9.15768	417
+qlہ farsy	1	Qal‘ah-ye Fārsī	17	33.78529	63.24735	100
+qlہ kwf	1	Qal‘ah-ye Kūf	24	38.04119	70.47298	100
+qlہ kہnہ	1	Qal‘ah-ye Kuhnah	33	32.61591	63.66681	100
+qlہ naw	1	Qala i Naw	40	34.98735	63.12891	395
+qlہ nym	1	Qal‘ah-ye Na‘īm	38	34.39951	69.16705	100
+qlہ yې shahy	1	Qal‘ah-ye Shāhī	20	34.64921	70.5914	100
+qlہ yے shaہy	1	Qal‘ah-ye Shāhī	20	34.64921	70.5914	100
+qlە nw	1	Qala i Naw	40	34.98735	63.12891	395
+qma	1	Matanzas	688	23.04388	-81.58284	517
+qmc	1	Mairiporã	373	-23.31861	-46.58667	501
+qme	1	Messina	1458	38.19394	15.55256	534
+qmf	1	Mafra	374	-26.11139	-49.80528	475
+qmg	1	Maghnia	822	34.84969	-1.72753	494
+qmh	1	Oum el Bouaghi	851	35.87541	7.11353	483
+qmm	1	Marina di Massa	1470	44.0038	10.10674	428
+qmn	1	Mbabane	3281	-26.31667	31.13333	518
+qmpw grndh	1	Campo Grande	375	-20.44278	-54.64639	596
+qmq	1	Murzuk	1880	25.91552	13.91839	448
+qmr	1	Marsala	1458	37.7992	12.4367	489
+qmshl	1	Al Qāmishlī	3272	37.05215	41.23142	527
+qmv	1	Montvale	3637	41.04676	-74.02292	393
+qmw	1	Mohammadia	829	35.58861	0.06861	480
+qmx	1	Naperville	3633	41.78586	-88.14729	517
+qmy	1	Grayslake	3633	42.34447	-88.04175	432
+qnaitra	1	Al Qunayţirah	3278	33.12595	35.82461	456
+qnaytra	1	Al Qunayţirah	3278	33.12595	35.82461	456
+qnb	1	Anand	1378	22.55251	72.9552	532
+qnc	1	Neuchâtel	559	46.99179	6.931	452
+qnd	1	Novi Sad	2776	45.25167	19.83694	533
+qndhr	1	Kandahār	25	31.61332	65.71013	572
+qndہar	1	Kandahār	25	31.61332	65.71013	572
+qne	1	Rio Negrinho	374	-26.25444	-49.51833	459
+qnf	1	Faridabad	1372	28.41124	77.31316	615
+qni	1	Onitsha	2372	6.14978	6.78569	619
+qnj	1	Annemasse	1020	46.19439	6.23775	445
+qnk	1	Nsukka	2374	6.85783	7.39577	505
+qnl	1	Neuilly-sur-Seine	1024	48.8846	2.26965	479
+qnm	1	Namur	256	50.4669	4.86746	505
+qnngh	1	Kananga	495	-5.89624	22.41659	610
+qno	1	Ascoli Piceno	1472	42.85351	13.57395	462
+qnp	1	Ayia Napa	723	34.98213	34.00183	367
+qnq	1	Nijmegen	2411	51.8425	5.85278	525
+qns	1	Canoas	380	-29.91778	-51.18361	552
+qnu	1	Nuoro	1457	40.31991	9.32568	456
+qnw	1	Nawanshahr	1383	31.1245	76.11613	466
+qnx	1	Mâcon	1025	46.31407	4.82823	455
+qoa	1	Mococa	373	-21.46778	-47.00472	483
+qob	1	Ansbach	747	49.30481	10.5931	450
+qobda	0	Qobda	1703	50.14928	55.66889	100
+qobu	1	Gobu	206	40.40472	49.71306	425
+qobustan	0	Qobustan	190	40.08238	49.41205	413
+	1	Gobustan	221	40.5336	48.92819	400
+qoc	1	Osasco	373	-23.5325	-46.79167	586
+qocanghi	1	Quchanghī	37	34.06183	66.27801	100
+qocangli	1	Quchanghī	37	34.06183	66.27801	100
+qochanghi	1	Quchanghī	37	34.06183	66.27801	100
+qochangi	1	Quchanghī	37	34.06183	66.27801	100
+qochqor ota	1	Kochkor-Ata	1608	41.03709	72.4832	424
+qods	0	Qods	1418	35.7214	51.109	549
+	2	Shahrak-e Qods	1418	35.75936	51.37601	417
+qoe	1	Nörvenich	751	50.80604	6.63952	406
+qogham	0	Qogham	1717	42.82774	68.28074	336
+qohpayeh	1	Kūhpāyeh	1428	32.71511	52.43892	374
+qol	2	Qaram Qōl	18	36.83006	65.04299	100
+qoler	1	Gawler	152	-34.60251	138.74902	430
+qoli akhund	2	Moḩammad Qolī Ākhūnd	1424	37.28412	55.24844	307
+qoli hajji	1	Polī Ḩājjī	1424	37.26677	55.18972	349
+qom	0	Qom	1446	34.6401	50.8764	595
+qomisheh	1	Shahreẕā	1428	32.00877	51.86407	513
+qomsheh	1	Shahreẕā	1428	32.00877	51.86407	513
+	1	Komeshcheh	1428	32.9054	51.8098	371
+qomul	1	Hami	611	42.83393	93.50601	539
+qon	1	Arlon	256	49.68333	5.81667	442
+qonayev	1	Konayev	1718	43.86681	77.06304	463
+qonce	0	Qonce	3848	-32.88076	27.39377	497
+qonduz	1	Kunduz	44	36.72895	68.857	521
+qongirot shahri	0	Qo‘ng‘irot Shahri	3687	43.05207	58.84596	100
+qongkur	0	Qongkur	611	48.12222	87.1125	407
+qonia	1	Konya	3458	37.87135	32.48464	616
+qonya	1	Konya	3458	37.87135	32.48464	616
+qonye	1	Konya	3458	37.87135	32.48464	616
+qop	1	Codroipo	1464	45.96469	12.97985	411
+qoqek	1	Tacheng	611	46.74535	82.95847	521
+qoqon	0	Qo‘qon	3693	40.52861	70.9425	541
+qora	1	Kara	3313	9.55111	1.18611	502
+qora bak	1	Kara-Bak	1604	40.16169	70.81959	100
+qora dyobyo	1	Kara-Dëbë	1604	40.24428	72.04475	100
+qora jigach	1	Kara-Dzhygach	1604	40.12209	72.09271	100
+qora nuqta	1	Black Point	411	24.09045	-76.39134	263
+qora suu	1	Kara Suu	1605	40.7046	72.86666	443
+qorakol shahri	0	Qorako‘l Shahri	3688	39.50699	63.84884	100
+qorakul	1	Karakul’	3688	39.53333	63.83333	435
+	1	Qorako‘l Shahri	3688	39.50699	63.84884	100
+qoraozak	0	Qorao‘zak	3687	43.02207	60.01701	100
+qoraqol	1	Karakol	1606	42.49047	78.39197	493
+qorashina	0	Qorashina	3690	38.34185	66.56342	100
+qorasuv	0	Qorasuv	3700	40.72782	72.88577	452
+qorasuw	1	Qorasuv	3700	40.72782	72.88577	452
+qorauzak	1	Qorao‘zak	3687	43.02207	60.01701	100
+qorban akhund	1	Moḩammad Qolī Ākhūnd	1424	37.28412	55.24844	307
+qorbatov	1	Gorbatov	2810	56.1311	43.06363	329
+qoreyole	1	Qoryooley	3213	1.78784	44.52999	471
+qorghalzhyn	0	Qorghalzhyn	1709	50.58371	70.0189	100
+qorghan	1	Qurghān	18	36.91939	65.0649	100
+qorghas	1	Qarasu	611	44.20276	80.41639	485
+	1	Khorgos	1714	44.22335	80.38522	306
+qorgontepa	0	Qo‘rg‘ontepa	3700	40.73192	72.76177	441
+qorgori	1	Qorqorī	1447	31.2675	61.715	313
+qorlivka	1	Horlivka	3587	48.29986	38.01709	538
+qormi	0	Qormi	2189	35.87601	14.472	423
+qornozavodsk	1	Gornozavodsk	2783	58.37314	58.32607	411
+qorodets	1	Gorodets	2810	56.65497	43.47269	450
+qorof	0	Qorof	966	6.58222	46.43333	457
+qoroq	0	Qoroq	1419	36.59053	53.05488	403
+	0	Qoroq	1424	36.88998	54.71254	383
+	1	Qorūq	1421	37.82863	48.95782	309
+qoroq e bala	1	Qoroq	1424	36.88998	54.71254	383
+qoroq e olya	1	Qoroq	1424	36.88998	54.71254	383
+qorovul	0	Qorovul	3699	41.55384	60.58232	100
+qorovulbozor	0	Qorovulbozor	3688	39.50056	64.79361	396
+qorovulbozor shahri	0	Qorovulbozor Shahri	3688	39.50308	64.81142	100
+qorowul	1	Qorovul	3699	41.55384	60.58232	100
+qorowulbozor	1	Qorovulbozor	3688	39.50056	64.79361	396
+qorowulbozor shahri	1	Qorovulbozor Shahri	3688	39.50308	64.81142	100
+qorqi	2	Ḩoseynābād-e Qorqī	1427	36.39961	59.67709	414
+qorqi ye sofla	0	Qorqī-ye Soflá	1427	36.39276	59.67332	408
+qorqori	0	Qorqorī	1447	31.2675	61.715	313
+qorrof	1	Qorof	966	6.58222	46.43333	457
+qoruq	0	Qorūq	1421	37.82863	48.95782	309
+	1	Qūrūq	1422	38.4641	44.9301	317
+qorveh	0	Qorveh	1423	35.1664	47.80564	494
+	1	Qorveh-ye Dargazīn	1433	35.30954	49.10023	398
+qorveh ye dargazin	0	Qorveh-ye Dargazīn	1433	35.30954	49.10023	398
+qoryolay	1	Qoryooley	3213	1.78784	44.52999	471
+qoryooley	0	Qoryooley	3213	1.78784	44.52999	471
+qosacay	1	Mīāndoāb	1422	36.96667	46.10961	513
+qosair	1	Al Quşayr	3274	34.5078	36.58029	461
+qoshkopir	0	Qo’shko’pir	3699	41.53275	60.34698	425
+qoshrabod	0	Qo’shrabod	3691	40.25363	66.68849	100
+qosier	1	Al Quşayr	912	26.10611	34.27716	439
+qosseir	1	Al Quşayr	912	26.10611	34.27716	439
+qosshy	1	Koshi	1709	50.97075	71.35311	100
+qostanai	1	Kostanay	1712	53.21435	63.62463	532
+qostanaj	1	Kostanay	1712	53.21435	63.62463	532
+qostanay	1	Kostanay	1712	53.21435	63.62463	532
+qostiq	1	Kostik	611	47.78682	87.33078	364
+qot	1	Otaru	1551	43.18944	141.00222	506
+qotbabad	0	Qoţbābād	1441	28.64124	53.63835	387
+qotur	1	Quţūr	910	30.97225	30.95614	451
+qoturbulaq	1	Ttujur	85	40.64644	45.31586	301
+qou	1	Oued Rhiou	818	35.96124	0.91896	474
+qoubbassine	1	Kabbasin	3273	36.43274	37.56857	471
+qoubour el bid	1	Al Qaḩţānīyah	3272	37.029	41.54596	100
+qouneitra	1	Al Qunayţirah	3278	33.12595	35.82461	456
+qous	1	Qūş	927	25.91544	32.76287	493
+qoussair	1	Al Quşayr	3274	34.5078	36.58029	461
+qov	1	Providencia	588	-33.43107	-70.60454	100
+qovlar	1	Govlar	195	40.94595	45.73175	419
+qow	1	Owerri	2373	5.48363	7.03325	574
+qowmsheh	1	Shahreẕā	1428	32.00877	51.86407	513
+qoytur	1	Getap	82	39.76392	45.30829	338
+qoz	1	Oued Zenati	852	36.31611	7.16364	444
+	1	Sonyachna Dolyna	3586	44.87185	35.10622	319
+qozon	1	Kazan	2811	55.78874	49.12214	609
+qozonketkan	0	Qozonketkan	3687	43.01907	59.36425	100
+qpa	1	Padua	1462	45.40797	11.88586	531
+qpb	1	Campobasso	1473	41.55947	14.66737	469
+qpc	1	Płock	2572	52.54682	19.70638	511
+qpd	1	Palau	1457	41.17936	9.3819	346
+qph	1	Palapye	439	-22.54605	27.12507	472
+qpk	1	Strausberg	753	52.57859	13.88741	443
+qpm	1	Opole	2586	50.67119	17.92604	511
+qpo	1	Potenza	1459	40.64175	15.80794	475
+qpq	1	Pinamar	114	-37.11108	-56.86523	459
+qps	1	Pirassununga	373	-21.99611	-47.42583	489
+qpt	1	Rhenen	2416	51.95917	5.56806	426
+qpx	1	Lubang	2553	13.85835	120.12402	376
+qpz	1	Piacenza	1463	45.05242	9.69342	502
+qqd	1	Dover	1038	51.12598	1.31257	462
+qqh	1	Harwich	1038	51.94194	1.28437	432
+qqr	1	Ramsgate	1038	51.33568	1.41797	462
+qquea	0	Qquea	2503	-14.18273	-71.35774	354
+qqx	1	Bath	1038	51.3751	-2.36172	501
+qqy	1	York	1038	53.95763	-1.08271	519
+qranada	1	Granada	947	37.18817	-3.60667	537
+qrand preri	1	Grande Prairie	468	55.16667	-118.80271	485
+qras	1	Graz	145	47.06733	15.44197	548
+qrb	1	Ravensburg	748	47.78198	9.61062	469
+qrc	1	Rancagua	593	-34.1691	-70.74053	533
+qre	1	Carazinho	380	-28.28389	-52.78639	479
+qrendi	0	Qrendi	2188	35.83446	14.45783	350
+qrenlandiya	1	Greenland	237	13.25808	-59.57763	280
+qrf	1	Bragado	114	-35.11557	-60.48965	459
+qrg	1	Ragusa	1458	36.92574	14.72443	487
+qrghہ ay	1	Qarghah’ī	43	34.55402	70.24292	100
+qri	1	Rize	3528	41.02083	40.52194	508
+qrin	1	Green	3665	43.16039	-123.36785	388
+qrinic	1	Greenwich	1038	51.47785	-0.01176	419
+qrinok	1	Greenock	1039	55.94838	-4.76121	462
+qrinsboro	1	Greensboro	3636	36.07264	-79.79198	546
+qrj	1	Cariacica	379	-20.26389	-40.42	558
+qrk	1	Arcos	378	-20.28194	-45.53944	464
+qrl	1	Marbella	947	36.51543	-4.88583	519
+qrm	1	Narromine	155	-32.23121	148.24052	366
+qrmn	1	Bilhorod-Dnistrovskyi	3591	46.19484	30.34827	468
+qrmtwrsq	1	Kramatorsk	3587	48.73106	37.56779	453
+qrn	1	Muroran	1551	42.31722	140.98806	498
+qro	1	Santiago de Querétaro	2283	20.58806	-100.38806	620
+qroenobl	1	Grenoble	1020	45.17869	5.71479	520
+qroningen	1	Groningen	2414	53.21917	6.56667	539
+qronobl	1	Grenoble	1020	45.17869	5.71479	520
+qross puent	1	Grosse Pointe	3644	42.38615	-82.91186	372
+qrozni	1	Grozny	2794	43.31195	45.68895	547
+qrp	1	Gramado	380	-29.37861	-50.87389	460
+qrq	1	Marmaris	3470	36.855	28.27417	453
+qrr	1	Warren	155	-31.70224	147.83392	313
+qrs	1	Reşiţa	2735	45.30083	21.88917	491
+qrsnwznmnsq	1	Krasnoznamensk	2788	55.59525	37.05235	453
+qrt	1	Rieti	1469	42.40476	12.85735	459
+qru	1	Rio do Sul	374	-27.21417	-49.64306	486
+qruyer	1	Gruyères	555	46.58338	7.08207	322
+qrv	1	Arras	1016	50.29301	2.78186	467
+qrw	1	Warri	2368	5.51737	5.75006	596
+qrx	1	Narooma	155	-36.21783	150.13247	342
+qrykhan	1	Kırıkhan	3466	36.49939	36.35755	478
+qryotviken	1	Grytviken	1136	-54.28111	-36.5092	138
+qryt albyda	1	Al Bayḑā’	1872	32.76272	21.75506	511
+qryt alnab	1	Abū Ghaush	1332	31.80592	35.1093	395
+qryt qrwn	1	Qiryat ‘Eqron	1333	31.86119	34.82275	405
+qryt wnw	1	Kiryat Ono	1336	32.06124	34.85618	465
+qryww	1	Kurów	2571	51.38941	22.18637	345
+qryyt bylyq	1	Qiryat Bialik	1335	32.8275	35.08583	467
+qryyt t	1	Qiryat Ata	1335	32.81149	35.11323	480
+qryyt wnw	1	Kiryat Ono	1336	32.06124	34.85618	465
+qrz	1	Resende	377	-22.46889	-44.44667	514
+qrzy	1	Karachi	2566	24.8608	67.0104	707
+qs lh bn	1	Aix-les-Bains	1020	45.69173	5.90863	444
+qsa	1	Sabadell	964	41.54329	2.10942	533
+qsb	1	São Bernardo do Campo	373	-23.69389	-46.565	592
+qsc	1	São Carlos	373	-22.0175	-47.89083	543
+qsf	1	Sétif	845	36.19112	5.41373	540
+qsi	1	Moshi	3565	-3.35	37.33333	535
+qsiba	1	Al Qā’im	1409	34.39251	40.98945	487
+qsk	1	Souk Ahras	838	36.28639	7.95111	519
+qsl	1	Surulere	2381	6.50153	3.35808	528
+qsm	1	Uetersen	756	53.68878	9.66197	425
+qsn	1	San Nicolás de Bari	692	22.78444	-81.91333	417
+qsnww	1	Chisinau	1912	47.00902	28.85938	610
+qso	1	Sousse	3420	35.82539	10.63699	535
+qsour essaf	1	Ksour Essaf	3425	35.41808	10.99475	458
+qsq	1	Sidon	1743	33.55751	35.37148	521
+qsr	1	Salerno	1461	40.67545	14.79328	510
+qsryn	1	Katzrin	1337	32.99194	35.69139	385
+qss	1	Sassari	1457	40.72586	8.55552	496
+qstntynہ	1	Constantine	814	36.365	6.61472	565
+	1	Constanţa	2760	44.18073	28.63432	550
+qstywn dh lh plnh	1	Castelló de la Plana	949	39.98567	-0.04935	526
+qsv	1	Sovata	2754	46.58333	25.06667	406
+qsw	1	As-Suwayda	3267	32.70896	36.56951	477
+qswyyrw dh ytpmyryn	1	Cachoeiro de Itapemirim	379	-20.84889	-41.11278	530
+qsx	1	New Amsterdam	1189	6.24924	-57.51578	454
+qsy	1	Rüdesheim am Rhein	746	49.9789	7.92442	400
+qsz	1	Shache	611	38.41667	77.24056	511
+qt8	1	Quartiere Otto	1466	45.48607	9.13917	331
+qta	1	Atibaia	373	-23.11694	-46.55028	520
+qtaife	1	Al Quţayfah	3269	33.73848	36.60071	421
+qtailbiye	1	Al Quţaylibīyah	3276	35.29203	36.01592	100
+qtara	1	Qidron	1333	31.81405	34.79714	324
+qtg	1	Tupi Paulista	373	-21.38111	-51.57056	420
+qti	1	Termini Imerese	1458	37.98225	13.69729	436
+qtj	1	Chartres	1019	48.44685	1.48925	464
+qtl	1	Caratinga	378	-19.78972	-42.13917	496
+qtm	1	Tomakomai	1551	42.63694	141.60333	524
+qtn	1	San Antonio	586	-33.59473	-71.60746	494
+qtu	1	Itu	373	-23.26417	-47.29917	524
+qtw	1	Daejeon	1671	36.35022	127.3848	616
+qtwbh	1	Aktobe	1703	50.27969	57.20718	570
+qtz	1	Coatzacoalcos	2271	18.14905	-94.4447	549
+qu	0	Qu	614	30.84071	106.96898	100
+qua	1	Oua	565	7.44692	-8.16526	308
+quaam	1	Caen	1023	49.18585	-0.35912	504
+quack	1	Portland	3643	43.65737	-70.2589	483
+quad cities	1	Moline	3633	41.5067	-90.51513	463
+	1	Rock Island	3633	41.50948	-90.57875	459
+	1	Muscle Shoals	3617	34.74481	-87.66753	414
+quadda	1	Ouadda	510	8.07771	22.40075	374
+quaderers camp	1	Barron	3647	45.40135	-91.84906	352
+quaderni	0	Quaderni	1462	45.32915	10.78951	321
+quades corners	1	Ransomville	3645	43.23867	-78.90976	316
+quadix	1	Guadix	947	37.29932	-3.13922	427
+quadra	0	Quadra	373	-23.29944	-48.05472	353
+	2	Hillside-Quadra	467	48.44473	-123.35598	360
+quadrelle	0	Quadrelle	1461	40.94851	14.63934	328
+quadri	0	Quadri	1471	41.92402	14.28768	293
+quadrigellae	1	Charolles	1025	46.43451	4.27527	352
+quadrilatero	0	Quadrilatero	1467	45.07563	7.67223	388
+quadrilatero romano	1	Quadrilatero	1467	45.07563	7.67223	388
+quadrivio	0	Quadrivio	1461	40.62494	15.10353	378
+quadros	2	Presidente Jânio Quadros	369	-14.68944	-41.67833	409
+quadruvium	1	Carouge	558	46.18096	6.13921	429
+quaedmechelen	1	Kwaadmechelen	255	51.10099	5.14478	375
+quaedypre	0	Quaëdypre	1016	50.93527	2.45445	305
+quagliuzzo	0	Quagliuzzo	1467	45.42654	7.78101	240
+quail creek	0	Quail Creek	3618	28.7764	-97.08232	321
+quail hill	0	Quail Hill	3656	33.65114	-117.77551	358
+quail ridge	0	Quail Ridge	3621	28.34905	-82.55532	302
+quail valley	0	Quail Valley	3656	33.70697	-117.24504	289
+quairo	1	Cuero	3618	29.09387	-97.28916	385
+quakenbruck	0	Quakenbrück	754	52.67397	7.94904	411
+quakenbrueck	0	Quakenbrück	754	52.67397	7.94904	411
+quaker settlement	1	Philadelphia	3645	44.1545	-75.70882	309
+quaker street	1	Clintondale	3645	41.69482	-74.05125	316
+quakers hill	0	Quakers Hill	155	-33.73333	150.88333	413
+quakertown	0	Quakertown	3639	40.44177	-75.34157	395
+	1	Vincentown	3637	39.934	-74.74849	439
+quakytown	1	Vincentown	3637	39.934	-74.74849	439
+qualiano	0	Qualiano	1461	40.91899	14.15352	438
+qualicum beach	0	Qualicum Beach	467	49.34783	-124.44231	397
+qualidia	1	Oualidia	1902	32.73372	-9.03059	393
+quamila	0	Quamila	2272	20.16632	-97.91855	305
+quammruddin nagar	1	Kamaruddinnagar	1393	28.67695	77.05372	440
+quan	2	Liên Quan	3739	21.05723	105.57919	395
+	2	Văn Quan	3759	21.86516	106.53925	100
+	2	Nho Quan	3740	20.32279	105.75189	100
+quan 1	1	Quận Một	3746	10.78069	106.69944	100
+quan 10	1	Quận Mười	3746	10.76823	106.66632	560
+quan 11	1	Quận Mười Một	3746	10.76383	106.64355	552
+quan 2	1	Quận Hai	3746	10.79156	106.74948	100
+quan 3	1	Quận Ba	3746	10.77494	106.68628	534
+quan 4	1	Quận Bốn	3746	10.76684	106.70574	530
+quan 5	1	Quận Năm	3746	10.75567	106.66745	527
+quan 6	1	Quận Sáu	3746	10.7468	106.64903	543
+quan 7	1	Quận Bảy	3746	10.7118	106.73643	100
+quan 9	1	Quận Chín	3746	10.8397	106.77093	100
+quan ba	0	Quận Ba	3746	10.77494	106.68628	534
+quan ba duc	1	Bù Đốp	3748	11.95486	106.80018	100
+quan balkh	1	Balkh	22	36.75635	66.8972	506
+quan bay	0	Quận Bảy	3746	10.7118	106.73643	100
+quan binh thanh	0	Quận Bình Thạnh	3746	10.80325	106.69666	100
+quan bo duc	1	Bù Đốp	3748	11.95486	106.80018	100
+quan bon	0	Quận Bốn	3746	10.76684	106.70574	530
+quan chin	0	Quận Chín	3746	10.8397	106.77093	100
+quan dak to	1	Đắk Tô	3763	14.66092	107.8389	100
+quan dau tieng	1	Dầu Tiếng	3746	11.2741	106.35879	100
+quan duc thinh	0	Quận Đức Thịnh	3772	10.30989	105.73855	512
+quan gjuc thinh	0	Quận Đức Thịnh	3772	10.30989	105.73855	512
+quan hai	0	Quận Hai	3746	10.79156	106.74948	100
+quan hanh	0	Quán Hành	3737	18.77927	105.64597	371
+quan hau	0	Quán Hàu	3747	17.40438	106.64072	456
+quan hoa	0	Quan Hóa	3756	20.38481	105.10024	100
+quan ix	1	Ferencváros	1277	47.47754	19.09081	447
+quan lao	0	Quán Lào	3756	19.97153	105.65106	100
+quan lap vo	0	Quận Lấp Vò	3757	10.35554	105.58125	100
+quan long	1	Cà Mau	3749	9.17682	105.15242	535
+quan maymana	1	Maymana	18	35.92139	64.78361	488
+quan mot	0	Quận Một	3746	10.78069	106.69944	100
+quan muoi	0	Quận Mười	3746	10.76823	106.66632	560
+quan muoi mot	0	Quận Mười Một	3746	10.76383	106.64355	552
+quan nam	0	Quận Năm	3746	10.75567	106.66745	527
+quan phu	1	Thọ Xuân	3756	19.93133	105.52179	100
+quan phu nhuan	0	Quận Phú Nhuận	3746	10.79475	106.6763	100
+quan sau	0	Quận Sáu	3746	10.7468	106.64903	543
+quan son	0	Quan Sơn	3756	20.25909	104.94521	100
+quan st james	1	St James's	1038	51.5073	-0.13982	372
+quan tan phu	0	Quận Tân Phú	3746	10.78379	106.63704	100
+quan vii	1	Erzsébetváros	1277	47.50207	19.07218	449
+quan x	1	Kőbánya	1277	47.48427	19.13913	459
+quan xiv	1	Zugló	1277	47.51758	19.10549	481
+quanah	0	Quanah	3618	34.29785	-99.74037	339
+quanamenthe	1	Ouanaminthe	1258	19.54934	-71.72475	401
+quancheum	1	Guangzhou	634	23.11667	113.25	727
+quancjou	1	Guangzhou	634	23.11667	113.25	727
+quang	2	Bắc Quang	3741	22.48333	104.86667	507
+	2	Tuyên Quang	3741	21.82356	105.21424	502
+	2	Thị Trấn Việt Quang	3741	22.41509	104.80682	421
+	2	Đại Quang	3766	15.86667	108.05	403
+	2	Vũ Quang	3738	18.38385	105.5059	339
+	2	Thị Trấn Vinh Quang	3741	22.74085	104.67956	100
+quang chau	1	Guangzhou	634	23.11667	113.25	727
+quang duc	1	Gia Nghĩa	3752	12.00423	107.69074	493
+quang ha	0	Quảng Hà	3761	21.4506	107.75592	100
+quang loc	0	Quang Lộc	3738	18.40362	105.76944	378
+quang long	1	Cà Mau	3749	9.17682	105.15242	535
+quang minh	0	Quang Minh	3739	21.18884	105.77269	440
+quang nam	1	Điện Bàn	3766	15.88853	108.25447	536
+quang ngai	0	Quảng Ngãi	3763	15.12047	108.79232	544
+quang nguyen	1	Guangyuan	614	32.44201	105.823	571
+quang nham	0	Quảng Nhâm	3770	16.231	107.18371	366
+quang ninh	1	Quán Hàu	3747	17.40438	106.64072	456
+quang phu	0	Quảng Phú	3762	12.81965	108.07738	443
+quang trach	1	Ba Đồn	3747	17.75353	106.42355	503
+quang tri	1	thị xã Quảng Trị	3747	16.75083	107.18278	437
+quang uyen	1	Thị Trấn Quảng Uyên	3765	22.69499	106.44235	100
+quang xuong	0	Quảng Xương	3756	19.72948	105.78273	100
+quang yen	0	Quảng Yên	3761	20.9421	106.8027	100
+quango	1	Ouango	508	4.31325	22.55524	364
+quanjiang	0	Quanjiang	635	26.30955	114.51292	100
+quankou	0	Quankou	612	37.35222	101.7393	426
+quannan xian	1	Chengxiang	635	24.74676	114.52543	100
+quansua	1	Gwangju	1684	35.15472	126.91556	615
+quantigua	1	Quatiguá	376	-23.56722	-49.91361	391
+quantsjou	1	Quanzhou	626	24.91389	118.58583	617
+quanzhou	0	Quanzhou	626	24.91389	118.58583	617
+	0	Quanzhou	633	25.93545	111.06752	100
+quao	0	Qu’ao	613	35.39397	102.92422	346
+	2	Gò Quao	3754	9.7332	105.27393	100
+quappelle	2	Fort Qu'Appelle	473	50.76677	-103.80103	330
+quaraci	1	Coaraci	369	-14.64083	-39.55111	422
+quarahim	1	Barra do Quaraí	380	-30.20722	-57.55472	363
+quarahy	1	Quaraí	380	-30.3875	-56.45139	435
+quarai	0	Quaraí	380	-30.3875	-56.45139	435
+	1	Barra do Quaraí	380	-30.20722	-57.55472	363
+quaram	1	Korem	970	12.50583	39.52278	455
+quaranbaliyah	1	Grombalia	3423	36.59894	10.50032	444
+quarante	0	Quarante	1027	43.34665	2.96265	318
+quaranti	0	Quaranti	1467	44.75095	8.44914	217
+quarantoli	0	Quarantoli	1463	44.91954	11.10324	303
+quarata	0	Quarata	1470	43.49859	11.82742	311
+quaravedes	1	Grabs	541	47.18248	9.44395	381
+quarawat bani zeid	1	Qarāwat Banī Zayd	2669	32.0547	35.12908	343
+quardor	1	Oradour-sur-Vayres	1015	45.73189	0.86677	324
+quaregna	0	Quaregna	1467	45.58116	8.16372	311
+quaregnon	0	Quaregnon	256	50.44067	3.8653	427
+quaresimo	2	Codemondo-Quaresimo	1463	44.69082	10.55098	310
+quargla	1	Ouargla	848	31.94932	5.32502	523
+quargnent	1	Quargnento	1467	44.94566	8.48821	302
+quargnento	0	Quargnento	1467	44.94566	8.48821	302
+quari	1	Coari	368	-4.085	-63.14139	493
+quarkin	1	Qarqīn	35	37.41853	66.04358	418
+quarna sopra	0	Quarna Sopra	1467	45.87307	8.37355	248
+quarna sotto	0	Quarna Sotto	1467	45.86917	8.36332	263
+quarnbek	0	Quarnbek	756	54.33042	9.98522	326
+quarona	0	Quarona	1467	45.76044	8.26749	355
+quaropas	1	White Plains	3645	41.03399	-73.76291	477
+quarouble	0	Quarouble	1016	50.38634	3.62306	353
+quarrata	0	Quarrata	1470	43.84837	10.97888	399
+quarry	2	Granite Quarry	3636	35.61236	-80.44673	348
+quarry bay	0	Quarry Bay	1209	22.28768	114.2135	405
+quarry hill	0	Quarry Hill	156	-36.77646	144.28024	306
+quarryville	0	Quarryville	3639	39.89705	-76.16357	344
+	0	Quarryville	477	46.8334	-65.78205	302
+quart	0	Quart	1474	45.74096	7.4152	349
+	1	Quart d'Onyar	964	41.94047	2.84079	356
+quart de poblet	0	Quart de Poblet	949	39.48139	-0.43937	441
+quart donyar	0	Quart d'Onyar	964	41.94047	2.84079	356
+quartara	2	Torrion Quartara	1467	45.41819	8.61472	326
+quarteira	0	Quarteira	2675	37.06946	-8.10064	439
+quartel geral	0	Quartel Geral	378	-19.27361	-45.55722	350
+quartell	0	Quartell	949	39.73751	-0.26458	315
+quarten	0	Quarten	541	47.107	9.24199	344
+quarter	2	Lower Prince’s Quarter	3263	18.04987	-63.03789	390
+	2	Upper Prince’s Quarter	3263	18.03277	-63.03075	361
+	2	Mile and a Quarter	240	13.26597	-59.62207	314
+	2	Dobrynin Quarter	3606	51.52176	30.769	300
+	2	Chernihiv Quarter	3606	51.51692	30.76514	300
+	2	Vilnius Quarter	3606	51.52931	30.75371	296
+	2	Kyiv Quarter	3606	51.52019	30.75008	296
+	2	Pechersk Quarter	3606	51.5282	30.76729	288
+	2	Polesian Quarter	3606	51.52248	30.76137	288
+	2	Tallinn Quarter	3606	51.52531	30.75021	288
+	2	Riga Quarter	3606	51.52807	30.75288	288
+	2	Dnipro Quarter	3606	51.52733	30.76169	278
+	2	Desna Quarter	3606	51.525	30.76108	278
+	2	Geroskípou (quarter)	725	34.75581	32.44915	100
+	2	The Quarter	58	18.20799	-63.04178	100
+quarters	2	Bowleys Quarters	3626	39.328	-76.394	383
+	2	Cypress Quarters	3621	27.25199	-80.81395	309
+quartesana	0	Quartesana	1463	44.8049	11.73873	303
+quartesana balbo	1	Quartesana	1463	44.8049	11.73873	303
+quartesolo	2	Torri di Quartesolo	1462	45.51901	11.62469	393
+quartiano	0	Quartiano	1466	45.358	9.4176	315
+quartier de bercy	1	Bercy	1024	48.83828	2.38167	386
+quartier de colombier	1	Colombier	1969	18.07193	-63.0601	352
+quartier de la montagne	1	Sainte-Foy-lès-Lyon	1020	45.73375	4.80259	434
+quartier de mont boron	0	Quartier de Mont-Boron	1026	43.69361	7.30258	299
+quartier dorleans	0	Quartier d’Orléans	1969	18.06912	-63.03542	353
+quartier du colombier	1	Colombier	1969	18.07193	-63.0601	352
+quartier du port	0	Quartier du Port	1026	43.70018	7.28528	386
+quartier gothique	1	Barri Gòtic	964	41.38364	2.17628	409
+quartier latin	0	Quartier Latin	2340	-22.27538	166.44651	306
+quartier militaire	0	Quartier Militaire	2231	-20.2479	57.59737	381
+quartier morin	0	Quartier Morin	1264	19.69696	-72.15712	312
+quartiere bovisasca	1	Bovisasca	1466	45.51676	9.15708	356
+quartiere campo dei fiori	1	Campo dei Fiori	1466	45.5506	9.19939	100
+quartiere cristo	1	Cristo	1467	44.90058	8.60314	358
+quartiere europa	1	Europa	1467	44.90032	8.62154	349
+quartiere gallaratese	1	Gallaratese	1466	45.49592	9.11206	421
+quartiere orti	1	Orti	1467	44.9282	8.62379	331
+quartiere otto	0	Quartiere Otto	1466	45.48607	9.13917	331
+quartiere pista	1	Pista	1467	44.90476	8.6187	333
+quartiere triennale 8	1	Quartiere Otto	1466	45.48607	9.13917	331
+quartieri spagnoli	0	Quartieri Spagnoli	1461	40.8409	14.24645	385
+quartieri spagnuoli	1	Quartieri Spagnoli	1461	40.8409	14.24645	385
+quarto	0	Quarto	1461	40.87822	14.14352	458
+quarto cagnino	0	Quarto Cagnino	1466	45.47117	9.10982	369
+quarto centenario	0	Quarto Centenário	376	-24.27944	-53.07639	362
+quarto daltino	0	Quarto d'Altino	1462	45.57944	12.37333	377
+quarto inferiore	0	Quarto Inferiore	1463	44.5309	11.41679	323
+	0	Quarto Inferiore	1467	44.90814	8.28506	300
+quarto oggiaro	0	Quarto Oggiaro	1466	45.51314	9.14343	496
+quarto santelena	1	Quartu Sant'Elena	1457	39.22935	9.25004	482
+quartsite	1	Quartzsite	3655	33.66391	-114.22995	356
+quartu santelena	0	Quartu Sant'Elena	1457	39.22935	9.25004	482
+quartuccio	1	Quartucciu	1457	39.25262	9.17764	406
+quartucciu	0	Quartucciu	1457	39.25262	9.17764	406
+quartus	1	Quarten	541	47.107	9.24199	344
+quartz hill	0	Quartz Hill	3656	34.64526	-118.21813	404
+quartzite	1	Quartzsite	3655	33.66391	-114.22995	356
+quartzsite	0	Quartzsite	3655	33.66391	-114.22995	356
+quarzite	1	Quartzsite	3655	33.66391	-114.22995	356
+quasani	1	Quasano	1460	40.96724	16.57354	250
+quasano	0	Quasano	1460	40.96724	16.57354	250
+quassolo	0	Quassolo	1467	45.52294	7.83305	256
+quata	0	Quatá	373	-22.2475	-50.69833	412
+quatigua	0	Quatiguá	376	-23.56722	-49.91361	391
+quatipi	1	São Domingos do Sul	380	-28.53083	-51.88778	344
+quatipuru	0	Quatipuru	363	-0.89694	-47.00528	414
+quatis	0	Quatis	377	-22.40722	-44.25806	415
+quatordi	1	Quattordio	1467	44.89877	8.40495	307
+quatre bornes	0	Quatre Bornes	2232	-20.26381	57.4791	489
+quatre cocos	0	Quatre Cocos	2237	-20.20151	57.77448	376
+quatre soeurs	0	Quatre Soeurs	2237	-20.29917	57.77056	355
+quatre soeurs br	1	Quatre Soeurs	2237	-20.29917	57.77056	355
+quatretonda	0	Quatretonda	949	38.95	-0.4	340
+quatrieme kilometre	0	Quatrième Kilomètre	2340	-22.24616	166.46159	306
+quatro	2	Santa Rita do Passa Quatro	373	-21.71028	-47.47806	440
+	2	Passa Quatro	378	-22.39028	-44.96667	419
+	2	São Miguel do Passa Quatro	381	-17.05747	-48.66395	100
+quatro barras	0	Quatro Barras	376	-25.36556	-49.07694	438
+quatro irmaos	0	Quatro Irmãos	380	-27.82833	-52.41417	319
+quatro marcos	2	São José dos Quatro Marcos	382	-15.62139	-58.17639	425
+quatro pontes	0	Quatro Pontes	376	-24.575	-53.97694	365
+quattordio	0	Quattordio	1467	44.89877	8.40495	307
+quattro castella	0	Quattro Castella	1463	44.63496	10.47429	345
+quattro strade	0	Quattro Strade	1466	45.6955	9.37681	328
+	0	Quattro Strade	1470	43.70936	10.65824	313	Province of Pisa
+	0	Quattro Strade	1470	43.74148	11.0807	309	Province of Florence
+quattromiglia	0	Quattromiglia	1456	39.34474	16.23802	436
+quattromiglia di rende	1	Quattromiglia	1456	39.34474	16.23802	436
+quay	1	Winter Beach	3621	27.7192	-80.42061	332
+	2	New Quay	1037	52.21515	-4.35887	285
+	2	Saint Andrews Quay	1038	53.72722	-0.37618	204
+quay perros	2	Saint-Quay-Perros	1022	48.79227	-3.44649	318
+quay portrieux	2	Saint-Quay-Portrieux	1022	48.65165	-2.83178	348
+quayama	1	Guayama	2627	17.98413	-66.11378	433
+quayatein	1	Al Qaryatayn	3274	34.22956	37.24066	450
+quazzane	1	Ouezzane	1894	34.79584	-5.57849	481
+qub	1	Ubari	1891	26.59034	12.77511	453
+quba	0	Quba	213	41.36108	48.51341	435
+qubadli	0	Qubadlı	173	39.34441	46.58183	384
+qubadly	1	Qubadlı	173	39.34441	46.58183	384
+quballat	1	Goubellat	3422	36.54178	9.66334	362
+qubaxa	1	Gubakha	2783	58.83862	57.55325	443
+qubaybah	2	Al Qubaybah	2669	31.83886	35.13678	330
+qubba garden city	1	Ḩadā’iq al Qubbah	930	30.08843	31.28351	523
+qubba gardens	1	Ḩadā’iq al Qubbah	930	30.08843	31.28351	523
+qubbah	2	Ḩadā’iq al Qubbah	930	30.08843	31.28351	523
+	2	Al Qubbah	1871	32.75684	22.24106	439
+qubbah gardens	1	Ḩadā’iq al Qubbah	930	30.08843	31.28351	523
+qubeiba	1	Al Qubaybah	2669	31.83886	35.13678	330
+qubkin	1	Gubkin	2816	51.28375	37.5351	494
+qubo saeed khan	0	Qubo Saeed Khan	2566	27.87437	67.70886	500
+qubo saeed khan tehsil	1	Qubo Saeed Khan	2566	27.87437	67.70886	500
+qubodiyon	0	Qubodiyon	3391	37.40973	68.18644	100
+qubur al bid	1	Al Qaḩţānīyah	3272	37.029	41.54596	100
+qucan	1	Qūchān	1427	37.106	58.50955	505
+quchak	1	Kuchak	90	40.51915	44.39119	332
+quchan	0	Qūchān	1427	37.106	58.50955	505
+quchanghi	0	Quchanghī	37	34.06183	66.27801	100
+quchapampa	1	Cochabamba	351	-17.38195	-66.15995	592
+quchi	0	Quchi	624	31.03628	109.74886	411
+quchi xiang	1	Quchi	624	31.03628	109.74886	411
+qucranvala	1	Gujranwala	2564	32.15567	74.18705	640
+qud	2	Kafr Qūd	2669	32.45661	35.22649	306
+qud jan	1	Qūdejān	1428	33.28248	50.31621	317
+quda	1	Gouda	2408	52.01667	4.70833	486
+qudauta	1	Gudauta	1053	43.10191	40.62245	394
+quddus	1	Jerusalem	1332	31.76904	35.21633	599
+qudejan	0	Qūdejān	1428	33.28248	50.31621	317
+qudermes	1	Gudermes	2794	43.35082	46.10095	452
+quds	1	Jerusalem	1332	31.76904	35.21633	599
+qudsayya	1	Qadsayyā	3269	33.54832	36.21563	100
+qudsiya	1	Qadsayyā	3269	33.54832	36.21563	100
+qudus	1	Jerusalem	1332	31.76904	35.21633	599
+que	0	Quế	3740	20.58064	105.87266	100
+que lam	1	Guilin	633	25.28022	110.29639	620
+que phong	1	Kim Sơn	3737	19.60409	104.91903	100
+que que	1	Kwekwe	3862	-18.92809	29.81486	508
+que son	1	Đông Phú	3766	15.67356	108.2201	453
+que vegetable village	2	Tra Que Vegetable Village	3766	15.90223	108.33884	400
+queanbeyan	0	Queanbeyan	155	-35.35493	149.232	380
+queanbeyan east	0	Queanbeyan East	155	-35.34625	149.24596	331
+queanbeyan west	0	Queanbeyan West	155	-35.35497	149.20412	319
+quebachal	2	El Quebachal	134	-25.333	-64.01784	393
+quebdani	1	Dar Kebdani	1895	35.12237	-3.33148	360
+quebec	0	Québec	470	46.81228	-71.21454	573
+	1	New Britain	3641	41.66121	-72.77954	486
+	2	Venise-en-Québec	470	45.08338	-73.13245	319
+quebec ceety	1	Québec	470	46.81228	-71.21454	573
+quebec chhi	1	Québec	470	46.81228	-71.21454	573
+quebec city	1	Québec	470	46.81228	-71.21454	573
+quebec hiria	1	Québec	470	46.81228	-71.21454	573
+quebec llaqta	1	Québec	470	46.81228	-71.21454	573
+quebec su	1	Québec	470	46.81228	-71.21454	573
+quebecborg	1	Québec	470	46.81228	-71.21454	573
+quebecceaster	1	Québec	470	46.81228	-71.21454	573
+quebecstad	1	Québec	470	46.81228	-71.21454	573
+quebecum urbs	1	Québec	470	46.81228	-71.21454	573
+quebek	1	New Britain	3641	41.66121	-72.77954	486
+quebo	0	Quebo	1184	11.33333	-14.93333	385
+quebrachal	2	El Quebrachal	134	-25.28333	-64.06667	401
+quebracho	0	Quebracho	3684	-31.93526	-57.9014	346
+quebrada	0	Quebrada	2615	18.35662	-66.83212	306
+	2	La Quebrada	3720	9.15522	-70.57702	100
+quebrada arena	1	Quebrada de Arena	1220	15.76667	-85.91667	344
+quebrada bonita adentro	0	Quebrada Bonita Adentro	2485	9.29648	-79.70628	335
+quebrada canoa	1	Canoa	2489	8.43858	-81.77933	349
+quebrada de arena	0	Quebrada de Arena	1220	15.76667	-85.91667	344
+quebrada de loro	0	Quebrada de Loro	2489	8.35442	-81.91803	100
+quebrada de oro	0	Quebrada de Oro	2479	8.03548	-81.38692	192
+quebrada de piedra	0	Quebrada de Piedra	2483	8.0954	-81.68291	267
+quebrada del rosario	0	Quebrada del Rosario	2490	7.71238	-80.74222	212
+	1	Quebrada del Rosario Arriba	2490	7.71758	-80.73888	100
+quebrada del rosario arriba	0	Quebrada del Rosario Arriba	2490	7.71758	-80.73888	100
+quebrada grande	1	Arosemena	2480	8.97343	-79.96527	214
+quebrada honda	0	Quebrada Honda	2503	-12.68178	-72.27768	100
+quebrada larga	0	Quebrada Larga	1222	14.1	-86.36667	309
+quebrada loro	1	Quebrada de Loro	2489	8.35442	-81.91803	100
+quebrada piedra	1	Quebrada de Piedra	2483	8.0954	-81.68291	267
+quebrada seca	0	Quebrada Seca	1218	15.66065	-87.9493	335
+	0	Quebrada Seca	3712	8.70015	-70.31941	100
+quebrada tula	0	Quebrada Tula	2489	8.83988	-81.9974	247
+quebradanegra	0	Quebradanegra	641	5.11737	-74.47944	288
+quebradas	0	Quebradas	1221	14.5	-87.35	315
+	2	Tres Quebradas	2486	7.84018	-80.4074	286
+quebradillas	0	Quebradillas	2613	18.47383	-66.93851	375
+quebradora	2	El Capulo (La Quebradora)	2272	18.94944	-98.26889	301
+quebrangulo	0	Quebrangulo	366	-9.31889	-36.47111	405
+quebrantadero	0	Quebrantadero	2277	18.52429	-98.79108	336
+quebriac	0	Québriac	1022	48.34504	-1.82735	306
+quebro	0	Quebro	2479	7.43867	-80.88592	208
+quechehueca	1	Quetchehueca	2287	27.2641	-109.94982	348
+quecholac	0	Quecholac	2272	18.95471	-97.65858	401
+	1	Quechulac	2272	19.37273	-97.34783	325
+quechulac	0	Quechulac	2272	19.37273	-97.34783	325
+quechultenango	0	Quechultenango	2270	17.4147	-99.2419	376
+quedas	2	Sete Quedas	375	-23.97028	-55.03556	404
+quedas do iguacu	0	Quedas do Iguaçu	376	-25.45303	-52.90464	449
+queddelnborg	1	Quedlinburg	752	51.78843	11.15006	436
+quedillac	0	Quédillac	1022	48.25001	-2.14225	304
+quedlimburgo	1	Quedlinburg	752	51.78843	11.15006	436
+quedlinbourg	1	Quedlinburg	752	51.78843	11.15006	436
+quedlinburg	0	Quedlinburg	752	51.78843	11.15006	436
+quedlinburgum	1	Quedlinburg	752	51.78843	11.15006	436
+queds	1	Jerusalem	1332	31.76904	35.21633	599
+queen	2	De Queen	3630	34.03789	-94.34132	383
+queen alexandra	0	Queen Alexandra	468	53.50833	-113.50833	337
+queen anne	0	Queen Anne	3626	38.89872	-76.6783	311
+queen city	0	Queen City	3618	33.14874	-94.15019	317
+	1	Cincinnati	3627	39.12711	-84.51439	549
+	1	Burlington	3654	44.47588	-73.21207	463
+queen city of the coosa	1	Gadsden	3617	34.01434	-86.00639	456
+queen city of the delta	1	Yazoo City	3635	32.85513	-90.40565	405
+queen city of the plains	1	Denver	3659	39.73915	-104.9847	586
+queen city of the west	1	Cincinnati	3627	39.12711	-84.51439	549
+queen court house	2	King and Queen Court House	3619	37.66986	-76.87746	198
+queen creek	0	Queen Creek	3655	33.24866	-111.6343	454
+queen elizabeth	0	Queen Elizabeth	473	52.10454	-106.65678	315
+queen mary park	0	Queen Mary Park	468	53.55479	-113.51718	357
+queen of the hebrides	1	Isle of Islay	1039	55.78526	-6.23886	354
+queen of the sierra	1	Murphys	3656	38.13762	-120.46105	335
+queen square	0	Queen Square	477	45.95566	-66.63922	271
+queen victoria	0	Queen Victoria	2237	-20.22	57.7075	348
+queen village	0	Queen Village	3639	39.93428	-75.14851	348
+queenapick	1	New Haven	3641	41.30815	-72.92816	512
+queenborough	0	Queenborough	1038	51.4176	0.74441	355
+queenland	0	Queenland	3626	38.80524	-76.79126	329
+queenland census designated place	1	Queenland	3626	38.80524	-76.79126	329
+queens	0	Queens	3645	40.68149	-73.83652	636
+	0	Queen's	469	44.23022	-76.49559	287
+	1	Queens Village	3645	40.72677	-73.74152	442
+	2	Norwood Queens	467	49.34098	-123.07799	314
+queens county	1	Queens	3645	40.68149	-73.83652	636
+queens park	0	Queen's Park	1038	51.52949	-0.20868	381
+	0	Queens Park	151	-32.00314	115.94621	351
+	0	Queens Park	155	-33.89946	151.24724	318
+	0	Queens Park	467	49.21563	-122.90658	315
+queens terrace	0	Queen's Terrace	1215	22.28702	114.14723	341
+queens village	0	Queens Village	3645	40.72677	-73.74152	442
+queensborough	0	Queensborough	467	49.18333	-122.93333	374
+	1	West Stockbridge	3642	42.34592	-73.36622	316
+queensbury	0	Queensbury	3645	43.37729	-73.61317	444
+	0	Queensbury	1038	53.76657	-1.84912	395
+queenscliff	0	Queenscliff	155	-33.78278	151.28495	322
+	0	Queenscliff	156	-38.26789	144.66193	310
+queensdale	0	Queensdale	3848	-31.87101	26.97862	430
+queensferry	0	Queensferry	1039	55.99089	-3.39847	395
+	0	Queensferry	1037	53.2	-3.03333	100
+	2	North Queensferry	1039	56.00899	-3.39134	303
+queensland	0	Queensland	468	50.93889	-114.02222	336
+queenstown	0	Queenstown	3848	-31.89756	26.87533	507
+	0	Queenstown	2452	-45.03023	168.66271	402
+	0	Queenstown	1038	51.47807	-0.14716	389
+	0	Queenstown	157	-42.0805	145.55646	326
+	0	Queenstown	152	-34.86091	138.51048	297
+	1	Queenstown Estate	2950	1.29417	103.8025	501
+	1	Cobh	1328	51.85046	-8.2948	415
+	1	Pennington	3637	40.32844	-74.79072	342
+	1	Saint Andrews	156	-37.60151	145.27235	278
+queenstown estate	0	Queenstown Estate	2950	1.29417	103.8025	501
+queenstown new town	1	Queenstown Estate	2950	1.29417	103.8025	501
+queenstown pa new zealand	1	Queenstown	2452	-45.03023	168.66271	402
+queensway	2	Stonegate-Queensway	469	43.63552	-79.50113	410
+queenswood heights	0	Queenswood Heights	469	45.47083	-75.50556	408
+queenton	0	Queenton	154	-20.07453	146.2817	281
+queenwood	0	Queenwood	2453	-37.74861	175.26562	312
+quehue	0	Quehue	2503	-14.38	-71.455	243
+queich	2	Offenbach an der Queich	749	49.19546	8.19779	379
+queidersbach	0	Queidersbach	749	49.36667	7.63333	345
+queijas	0	Queijas	2672	38.71925	-9.26255	395
+queimada	1	Queimadas	359	-7.35833	-35.89833	468
+	1	Marmelópolis	378	-22.44934	-45.165	351
+queimada guincho	0	Queimada Guincho	711	15.04132	-24.33426	308
+queimada nova	0	Queimada Nova	367	-8.57944	-41.41944	394
+queimadas	0	Queimadas	359	-7.35833	-35.89833	468
+	0	Queimadas	369	-10.97833	-39.62639	441
+	1	São José do Egito	360	-7.47889	-37.27444	449
+	1	Orobó	360	-7.745	-35.60222	435
+	1	Ortigueira	376	-24.20833	-50.94944	434
+queimado	2	Rancho Queimado	374	-27.6725	-49.02167	352
+	2	Mato Queimado	380	-28.2575	-54.615	326
+queimados	0	Queimados	377	-22.71611	-43.55528	517
+	1	Marmelópolis	378	-22.44934	-45.165	351
+queimondo	1	Marmelópolis	378	-22.44934	-45.165	351
+queiroz	0	Queiroz	373	-21.79889	-50.24028	352
+queis	0	Queis	752	51.47626	12.13455	318
+queiyanga	1	Guiyang	616	26.58333	106.71667	665
+quel	0	Quel	961	42.22979	-2.05196	331
+quela	0	Quela	99	-9.2625	17.07148	100
+	1	Queula	1374	15.39011	73.98557	384
+quelaines saint gault	0	Quelaines-Saint-Gault	1021	47.93333	-0.8	326
+quelele	0	Quelele	1183	11.86667	-15.63333	446
+quelfes	0	Quelfes	2675	37.06003	-7.82158	424
+quelimane	0	Quelimane	2320	-17.87861	36.88833	554
+quelite	1	El Quelite	2291	23.55862	-106.46809	324
+quelites	1	Santa María Quelites	2273	19.85411	-99.34787	333
+quellendorf	0	Quellendorf	752	51.74916	12.12796	302
+quellon	0	Quellón	594	-43.11819	-73.61661	434
+quellouno	0	Quellouno	2503	-12.63667	-72.55944	100
+quelo	0	Quêlo	102	-6.44463	12.7411	100
+quelove	0	Quelové	2275	15.98273	-96.6789	302
+queluz	0	Queluz	2672	38.75657	-9.25451	501
+	0	Queluz	373	-22.53857	-44.77393	396
+queluz i portugal	1	Queluz	2672	38.75657	-9.25451	501
+queluzito	0	Queluzito	378	-20.74	-43.88444	325
+quem	2	Quem-Quem	378	-16.00361	-43.53306	328
+quem quem	0	Quem-Quem	378	-16.00361	-43.53306	328
+quemada	0	Quemada	959	41.70073	-3.57476	243
+	2	Casa Quemada	1218	15.11667	-88.08333	348
+	2	Cruz Quemada	2270	16.99713	-99.1794	323
+	2	Colonia Abraham González (La Quemada)	2290	28.20667	-105.4075	315
+	2	La Quemada	2290	28.84638	-107.02061	311
+	2	La Quemada	2288	20.97197	-104.04833	310
+	2	Casa Quemada	1231	15.26667	-88.55	302
+quemado	2	Puerta de Corral Quemado	137	-27.22761	-66.93282	307
+	2	Cerro Quemado	2275	18.15417	-96.575	305
+	2	Tambo Quemado	2511	-14.72803	-74.67015	254
+	2	Jaramillo Quemado	959	42.08568	-3.35868	140
+	2	Monte Quemado	130	-25.80357	-62.83013	100
+quemado de gueines	0	Quemado de Güines	687	22.78849	-80.25275	411
+quemado de guines	0	Quemado de Güines	687	22.78849	-80.25275	411
+quemazones	2	Las Quemazones	2291	25.68631	-108.45197	312
+quemeneven	0	Quéménéven	1022	48.11357	-4.12152	307
+quemong	0	Qümong	614	32.97771	98.09795	100
+quemoy	1	Jincheng	3553	24.43415	118.31712	457
+quemoyhsien	1	Jincheng	3553	24.43415	118.31712	457
+quemper guezennac	1	Quemper-Guézennec	1022	48.70421	-3.10595	304
+quemper guezennec	0	Quemper-Guézennec	1022	48.70421	-3.10595	304
+quemu	2	Quemú Quemú	127	-36.05483	-63.56594	361
+quemu quemu	0	Quemú Quemú	127	-36.05483	-63.56594	361
+quenast	0	Quenast	256	50.66959	4.15661	351
+quenbeyan	1	Queanbeyan	155	-35.35493	149.232	380
+quend	0	Quend	1016	50.31584	1.63609	310
+quend le jeune	1	Quend	1016	50.31584	1.63609	310
+quenha	0	Quenha	104	-10.14586	15.45353	100
+queniboro	1	Queniborough	1038	52.70591	-1.04749	336
+queniborough	0	Queniborough	1038	52.70591	-1.04749	336
+queniquea	0	Queniquea	3721	7.91849	-72.01612	100
+quenstedt	2	Groß Quenstedt	752	51.93333	11.11667	303
+quentar	0	Quéntar	947	37.19253	-3.46653	301
+quente	2	Rio Quente	381	-17.77417	-48.7725	359	17.77° S 48.77° W
+	2	Rio Quente	381	-17.80856	-48.76069	100	17.81° S 48.76° W
+quentin	2	Saint-Quentin	1016	49.84889	3.28757	474
+	2	Saint-Quentin	477	47.51326	-67.39288	333
+	2	Écourt-Saint-Quentin	1016	50.25226	3.07331	325
+quentin de baron	2	Saint-Quentin-de-Baron	1015	44.81814	-0.28714	302
+quentin en mauges	2	Saint-Quentin-en-Mauges	1021	47.2913	-0.91191	302
+quentin en yvelines	2	Saint-Quentin-en-Yvelines	1024	48.77186	2.01891	517
+quentin fallavier	2	Saint-Quentin-Fallavier	1020	45.64335	5.11266	380
+quentin la poterie	1	Saint-Quentin-la-Poterie	1027	44.0454	4.44112	348
+quentin sur isere	2	Saint-Quentin-sur-Isère	1020	45.27843	5.54463	313
+quentin sur le homme	2	Saint-Quentin-sur-le-Homme	1023	48.64751	-1.31806	305
+quenza	1	Ouenza	833	35.95333	8.12917	468
+quepem	0	Quepem	1374	15.2128	74.0772	417
+quepem town	1	Quepem	1374	15.2128	74.0772	417
+quepos	0	Quepos	676	9.43063	-84.16231	389
+quequena	0	Quequeña	2505	-16.5574	-71.45132	297
+quequenakee	1	Philadelphia	3639	39.95238	-75.16362	620
+quer	0	Quer	951	40.60532	-3.2753	301
+queralt	2	Santa Coloma de Queralt	964	41.53333	1.38333	100
+querceta ponterosso	2	Ripa-Pozzi-Querceta-Ponterosso	1470	43.97806	10.20372	399
+quercianella	0	Quercianella	1470	43.45959	10.36757	302
+quercianella sonnino	1	Quercianella	1470	43.45959	10.36757	302
+querco	0	Querco	2513	-13.98039	-74.9765	271
+quercupolis	1	Oakland	3656	37.80437	-122.2708	562
+quercus	1	Chêne-Bourg	558	46.19534	6.19406	390
+quercy	2	Montaigu-de-Quercy	1027	44.3397	1.01793	319
+	2	Montpezat-de-Quercy	1027	44.23876	1.47682	317
+	2	Monclar-de-Quercy	1027	43.96643	1.58457	313
+	2	Le Vigan-en-Quercy	1027	44.74146	1.43884	311
+querebalo	1	Querévalo	2483	8.37236	-82.51989	295
+quereccoto	1	Querocoto	2496	-6.35931	-79.03453	263
+querecotillo	0	Querecotillo	2499	-4.83778	-80.64556	440
+	1	Querocotillo	2496	-6.27356	-79.03816	296
+querecoto	1	Querocoto	2496	-6.35931	-79.03453	263
+querenburg	0	Querenburg	751	51.45218	7.26628	403
+querencia	0	Querência	382	-12.59694	-52.19972	425
+querencia do norte	0	Querência do Norte	376	-23.08361	-53.48444	409
+querendaro	0	Queréndaro	2294	19.81007	-100.88508	396
+	2	San Lorenzo Queréndaro	2294	19.6675	-100.48861	341
+querendas	0	Querendas	2270	18.3425	-100.63444	319
+queretaro	0	Querétaro	2274	15.83791	-92.75854	334
+	1	Santiago de Querétaro	2283	20.58806	-100.38806	620
+queretaro city	1	Santiago de Querétaro	2283	20.58806	-100.38806	620
+queretarum	1	Santiago de Querétaro	2283	20.58806	-100.38806	620
+querevalo	0	Querévalo	2483	8.37236	-82.51989	295
+querevalos	1	Querévalo	2483	8.37236	-82.51989	295
+querfurt	0	Querfurt	752	51.38124	11.60047	396
+quern	0	Quern	756	54.75859	9.72109	313
+quernheim	2	Stift Quernheim	751	52.24341	8.62743	370
+quero	0	Quero	1462	45.92094	11.93151	326
+	0	Quero	951	39.51111	-3.24741	310
+	0	Quero	879	-1.38068	-78.6083	100
+	2	San José de Quero	2508	-12.08544	-75.53626	259
+querobabi	0	Querobabi	2287	30.05075	-111.02811	330
+querobal	1	Querobabi	2287	30.05075	-111.02811	330
+querobamba	0	Querobamba	2511	-14.01333	-73.83972	100
+querocotillo	0	Querocotillo	2496	-6.27356	-79.03816	296
+querocoto	0	Querocoto	2496	-6.35931	-79.03453	263
+querol	0	Querol	964	41.42293	1.39684	253
+queromarca	0	Queromarca	2503	-14.18391	-71.38343	354
+queropalca	0	Queropalca	2497	-10.18191	-76.80332	294
+querquetula	1	Corcolle	1469	41.90421	12.73654	376
+querqueville	0	Querqueville	1023	49.66251	-1.69119	375
+querrien	0	Querrien	1022	47.9595	-3.53705	323
+querum wabenkamp	0	Querum - Wabenkamp	754	52.29462	10.56841	330
+querumer forst	0	Querumer Forst	754	52.30453	10.56407	305
+quesa	0	Quesa	949	39.1197	-0.74	288
+quesada	0	Quesada	674	10.3266	-84.432	444
+	0	Quesada	947	37.84338	-3.06561	378
+	0	Quesada	1140	14.27028	-90.04028	335
+	1	Ciudad Quesada	949	38.06499	-0.71669	407
+quesailica	1	Quezailica	1230	14.87652	-88.72714	305
+quesalguaque	1	Quezalguaque	2401	12.50683	-86.90292	330
+queseria	0	Quesería	2296	19.38605	-103.57391	394
+queshan	1	Panlong	619	32.80684	114.02412	100
+quesna	1	Quwaysinā	918	30.56482	31.15777	482
+quesnel	0	Quesnel	467	52.97842	-122.4931	400
+quesnoy	2	Le Quesnoy	1016	50.24797	3.63656	369
+quesnoy sur deule	0	Quesnoy-sur-Deûle	1016	50.71359	2.99996	381
+quespala	1	Joaquín Miguel Gutiérrez	2274	15.81416	-91.94852	323	Frontera Comalapa
+quessoy	0	Quessoy	1022	48.42141	-2.65873	356
+quessua	0	Quêssua	99	-9.47115	16.29262	100
+questa	0	Questa	3657	36.70391	-105.59501	325
+questelles	0	Questelles	3702	13.17619	-61.24893	307
+questembert	0	Questembert	1022	47.661	-2.45323	381
+quetame	0	Quetame	641	4.33234	-73.86141	314
+quetarre	1	Quetame	641	4.33234	-73.86141	314
+quetchehueca	0	Quetchehueca	2287	27.2641	-109.94982	348
+quetigny	0	Quetigny	1025	47.31667	5.11667	402
+quetta	0	Quetta	2568	30.18414	67.00141	619
+quettehou	0	Quettehou	1023	49.59308	-1.30352	318
+quettreville	1	Quettreville-sur-Sienne	1023	48.96802	-1.46782	310
+quettreville sur sienne	0	Quettreville-sur-Sienne	1023	48.96802	-1.46782	310
+quetzal	1	El Quetzal	1147	14.76865	-91.81757	408
+quetzalapa	0	Quetzalapa	2270	16.78565	-98.50284	322
+	0	Quetzalapa	2269	18.94056	-99.59694	304
+	1	Emancipación Quetzalapa	2272	19.17333	-97.39203	302
+quetzalapa emancipacion	1	Emancipación Quetzalapa	2272	19.17333	-97.39203	302
+quetzalcoapan	1	San Juan Quetzalcoapan	2282	19.37947	-98.07113	310
+quetzalcoatl	2	Amatlán de Quetzalcóatl	2277	18.97912	-99.03617	302
+quetzaltenanco	1	Quetzaltenango	1138	14.84462	-91.52316	526
+quetzaltenango	0	Quetzaltenango	1138	14.84462	-91.52316	526
+quetzaltepec	1	San Miguel Quetzaltepec	2275	16.97553	-95.76209	359
+quetzaltepeque	1	Quezaltepeque	1157	14.63553	-89.44241	362
+queue du bois	0	Queue-du-Bois	256	50.63759	5.67993	339
+queue en brie	2	La Queue-en-Brie	1024	48.7852	2.58112	407
+queue les yvelines	2	La Queue-les-Yvelines	1024	48.8	1.76667	329
+queue tortue	1	Rayne	3625	30.23493	-92.26846	390
+queula	0	Queula	1374	15.39011	73.98557	384
+quevaucamps	0	Quevaucamps	256	50.51888	3.68128	352
+quevauvillers	0	Quevauvillers	1016	49.82376	2.08431	302
+quevedo	0	Quevedo	881	-1.02881	-79.46264	533
+	2	Rodrigo M. Quevedo	2290	29.92056	-107.52062	314
+quevedos	0	Quevedos	380	-29.3525	-54.07167	340
+queven	0	Quéven	1022	47.78887	-3.41616	397
+quevert	0	Quévert	1022	48.46391	-2.08663	352
+quevillon	2	Lebel-sur-Quévillon	470	49.05018	-76.98273	352
+quevilly	2	Le Grand-Quevilly	1023	49.40076	1.04582	442
+	2	Le Petit-Quevilly	1023	49.41338	1.06155	436
+quevilly le grand	1	Le Grand-Quevilly	1023	49.40076	1.04582	442
+quevilly le petit	1	Le Petit-Quevilly	1023	49.41338	1.06155	436
+quevy le petit	0	Quévy-le-Petit	256	50.36879	3.93602	389
+quexaltenango	1	Quetzaltenango	1138	14.84462	-91.52316	526
+queyrieres	2	Saint-Martin-de-Queyrières	1026	44.82319	6.57901	301
+quezada	1	Quesada	1140	14.27028	-90.04028	335
+quezailaca	1	Quezailica	1230	14.87652	-88.72714	305
+quezailica	0	Quezailica	1230	14.87652	-88.72714	305
+quezalguaque	0	Quezalguaque	2401	12.50683	-86.90292	330
+quezaltenango	1	Quetzaltenango	1138	14.84462	-91.52316	526
+quezaltepec	1	San Miguel Quetzaltepec	2275	16.97553	-95.76209	359
+quezaltepeque	0	Quezaltepeque	3249	13.83124	-89.27221	446
+	0	Quezaltepeque	1157	14.63553	-89.44241	362
+quezaltepque	1	Quezaltepeque	3249	13.83124	-89.27221	446
+quezon	0	Quezon	2552	7.73028	125.09889	506
+	0	Quezon	2549	15.5512	120.8147	427
+	0	Quezon	2547	10.43617	123.2604	407
+	0	Quezon	2555	17.31303	121.60654	398	Province of Isabela
+	0	Quezon	2553	9.24111	118.03139	390
+	0	Quezon	2557	14.0057	122.1838	383
+	0	Quezon	2555	16.5	121.26667	371	Province of Nueva Vizcaya
+	0	Quezon	2559	12.6	123.95	334
+	1	Quezon City	2562	14.6488	121.0509	649
+	2	Guinayangan – Fourth District of Quezon	2557	13.9002	122.44808	344
+quezon city	0	Quezon City	2562	14.6488	121.0509	649
+quezon stadt	1	Quezon City	2562	14.6488	121.0509	649
+quffin	1	Qaffīn	2669	32.43274	35.08266	393
+quft	1	Qifţ	927	25.99845	32.81808	438
+qufu	0	Qufu	622	35.59667	116.99111	493
+qug	1	Chichester	1038	50.83673	-0.78003	450
+qugaona	0	Qugaona	613	33.43322	104.62708	406
+quhele	1	Maxton	3636	34.73516	-79.34893	339
+qui chau	1	Quỳ Châu	3737	19.55206	105.09387	100
+qui dat	1	Quy Đạt	3747	17.80459	105.97044	100
+qui hop	1	Quỳ Hợp	3737	19.32546	105.18251	100
+qui nhan	1	Qui Nhon	3755	13.77648	109.22367	572
+qui nhon	0	Qui Nhon	3755	13.77648	109.22367	572
+quia puto	2	Quilombo quía Puto	97	-9.08299	14.71292	100
+quiaca	0	Quiaca	2504	-14.4223	-69.34498	258
+	2	La Quiaca	124	-22.10448	-65.59646	417
+quiage	0	Quiage	98	-8.50671	14.94982	375
+quiahije	1	San Juan Quiahue	2275	16.3022	-97.31729	333
+quiahue	2	San Juan Quiahue	2275	16.3022	-97.31729	333
+quiahuitzlan	1	Los Reyes Quiahuixtlan	2282	19.33955	-98.25155	337
+quiahuixtlan	2	Los Reyes Quiahuixtlan	2282	19.33955	-98.25155	337
+quialana	2	San Bartolomé Quialana	2275	16.90189	-96.50139	338
+	2	San Nicolás Quialana	2275	16.84292	-96.77882	302
+quiamolapan	1	Quiamoloapan	2271	18.05936	-94.99531	320
+quiamoloapan	0	Quiamoloapan	2271	18.05936	-94.99531	320
+quiamolopan	1	Quiamoloapan	2271	18.05936	-94.99531	320
+quiane	1	Santa Catarina Quiané	2275	16.88041	-96.7405	326
+quiangombe	0	Quiangombe	97	-9.07712	15.25318	100
+quiapo	0	Quiapo	2562	14.6	120.9833	421
+quiapo district	1	Quiapo	2562	14.6	120.9833	421
+quiatoni	1	San Pedro Quiatoni	2275	16.7832	-96.03133	345
+quiavicusas	1	Santiago Quiavicuzas	2275	16.86303	-95.71756	317
+quiavicuzas	2	Santiago Quiavicuzas	2275	16.86303	-95.71756	317
+quiavini	1	San Lucas Quiaviní	2275	16.8952	-96.46856	324
+quiaxini	1	San Lucas Quiaviní	2275	16.8952	-96.46856	324
+quibal	0	Quibal	2555	17.7159	121.81135	338
+quibala	0	Quibala	104	-10.73366	14.97995	443
+quibala loge	1	Quibala Norte	102	-7.18714	13.86032	100
+quibala norte	0	Quibala Norte	102	-7.18714	13.86032	100
+quibango	1	Quimbango	99	-10.96384	17.57469	100
+quibaxe	0	Quibaxe	98	-8.50055	14.58589	392
+quibaxi	1	Quibaxe	98	-8.50055	14.58589	392
+quibdo	0	Quibdó	647	5.69188	-76.65835	511
+quiberon	0	Quiberon	1022	47.48368	-3.11986	374
+	2	Saint-Pierre-Quiberon	1022	47.52072	-3.13346	337
+quibocolo	0	Quibocolo	101	-6.27441	15.06746	100
+quibolongongo	1	Bolongongo	97	-8.46448	15.2482	100
+quibor	0	Quíbor	3727	9.92866	-69.6201	471
+quibumbe	1	Zala	98	-7.83837	14.06028	409
+quicabo	0	Quicabo	98	-8.30899	13.83204	404
+quicacha	0	Quicacha	2505	-15.62564	-73.79844	251
+quicacha pueblo	1	Quicacha	2505	-15.62564	-73.79844	251
+quicama	1	Quissamã	377	-22.10667	-41.47222	436
+quicena	0	Quicena	956	42.14797	-0.36049	245
+quiceque	1	Quisseque	101	-7.87903	15.21566	100
+quiche	2	Santa Cruz del Quiché	1141	15.02995	-91.14876	489
+quiches	0	Quiches	2494	-8.39506	-77.49075	280
+quiches heights	1	Quiches	2494	-8.39506	-77.49075	280
+quichinche	1	San José de Quichinche	882	0.23677	-78.28883	100
+quichuas	0	Quichuas	2513	-12.46944	-74.77148	283
+quichuay	0	Quichuay	2508	-11.88982	-75.28571	100
+quick station	1	Forest Park	3632	33.62205	-84.36909	429
+quick step	1	Quickstep	1482	18.25268	-77.7044	100
+quickborn	0	Quickborn	756	53.72821	9.91078	431
+quickstep	0	Quickstep	1482	18.25268	-77.7044	100
+quicoche	1	Coxe	98	-8.47825	14.7902	369
+quicolo	1	Kikolo	100	-8.7815	13.33384	586
+quicolunga	1	Quiculungo	97	-8.51929	15.31155	100
+quicolungo	1	Quiculungo	97	-8.51929	15.31155	100
+quicombo	0	Quicombo	104	-11.31944	13.81671	100
+quiculongo	1	Bolongongo	97	-8.46448	15.2482	100
+quiculungo	0	Quiculungo	97	-8.51929	15.31155	100
+	1	Bolongongo	97	-8.46448	15.2482	100
+quicunza	1	Quicunzo	98	-8.18193	14.45127	414
+quicunzo	0	Quicunzo	98	-8.18193	14.45127	414
+quidamba	1	Banza Damba	101	-6.88831	15.01522	408
+quidi vidi	0	Quidi Vidi	476	47.58039	-52.6825	291
+quiechapa	1	San Pedro Mártir Quiechapa	2275	16.41476	-96.24598	288
+quiege	1	Quiage	98	-8.50671	14.94982	375
+quiegolani	1	Santa María Quiegolani	2275	16.27737	-96.05187	292
+quienha	1	Quenha	104	-10.14586	15.45353	100
+quiers	1	Chieri	1467	45.01054	7.82133	457
+	1	Quiers-sur-Bézonde	1019	47.99615	2.44141	302
+quiers sur bezonde	0	Quiers-sur-Bézonde	1019	47.99615	2.44141	302
+quierschied	0	Quierschied	758	49.31667	7.05	416
+quievrain	0	Quiévrain	256	50.40737	3.68351	382
+quievrechain	0	Quiévrechain	1016	50.39172	3.66815	379
+quievy	0	Quiévy	1016	50.16804	3.42834	325
+quifangondo	0	Quifangondo	100	-8.76514	13.4331	100
+quiganjo	1	Kiganjo	1570	-0.39626	37.00006	360
+quigui	1	Santo Domingo Pueblo	3657	35.51476	-106.36586	339
+quihita	0	Quihita	111	-15.38022	13.96436	100
+quihuhu	0	Quihuhu	99	-7.75371	16.59221	100
+quiindy	0	Quiindy	2711	-25.97606	-57.23353	371
+quijana	1	Campo Quijano	134	-24.90872	-65.6402	413
+quijano	1	Campo Quijano	134	-24.90872	-65.6402	413
+quijarro	2	Puerto Quijarro	347	-17.78333	-57.76667	402
+quije	2	Las Huacas del Quije	2484	8.46702	-80.75089	266
+	2	San Salvador de Quije	2511	-13.96843	-73.73458	256
+quijingue	0	Quijingue	369	-10.7525	-39.20917	444
+quijorna	0	Quijorna	963	40.42763	-4.05683	333
+quila	0	Quilá	2291	24.42273	-107.22139	376
+	2	La Loma (La Loma de Quila)	2291	24.38061	-107.22649	314
+quilaco	0	Quilaco	584	-37.68371	-71.99948	359
+quilahuani	0	Quilahuani	2515	-17.31802	-70.25848	350
+quilali	0	Quilalí	2391	13.56695	-86.026	375
+quilandi	1	Koyilandy	1379	11.4381	75.69306	486
+quilandy	1	Koyilandy	1379	11.4381	75.69306	486
+quilca	0	Quilca	2505	-16.71686	-72.42549	234
+quilcapuncu	0	Quilcapuncu	2504	-14.89299	-69.73024	100
+quilcas	0	Quilcas	2508	-11.93581	-75.25959	100
+quilcata	0	Quilcata	2511	-15.24585	-73.45141	283
+quilchena	0	Quilchena	467	49.24341	-123.1508	346
+quilehtla	2	Santa Cruz Quilehtla	2282	19.21525	-98.22178	365
+quilemba	1	São Pedro da Quilemba	97	-9.68346	14.79116	100
+quilenda	0	Quilenda	104	-11.46667	14.13333	414	11.47° S 14.13° E
+	0	Quilenda	104	-10.64116	14.33579	100	10.64° S 14.34° E
+quilenges	1	Quilengues	111	-14.07526	14.07642	100
+quilengues	0	Quilengues	111	-14.07526	14.07642	100
+quilhan	1	Quillan	1027	42.87549	2.18142	359
+quiliano	0	Quiliano	1465	44.29215	8.41406	345
+quilichao	1	Santander de Quilichao	654	3.00975	-76.48499	500
+quilicura	0	Quilicura	588	-33.36799	-70.71388	532
+quilimba	1	São Pedro da Quilemba	97	-9.68346	14.79116	100
+quiling	0	Quiling	2548	18.06833	120.54389	355
+	1	Guiling	2548	15.84295	120.61513	346
+quilino	0	Quilino	128	-30.21417	-64.49937	366
+quill	2	Blue Quill	468	53.45755	-113.52654	336
+quill estates	2	Blue Quill Estates	468	53.45783	-113.54048	282
+quilla	1	Barranquilla	661	10.96854	-74.78132	608
+	1	Quilá	2291	24.42273	-107.22139	376
+quillabamba	0	Quillabamba	2503	-12.86334	-72.69306	440
+quillacollo	0	Quillacollo	351	-17.39228	-66.27838	524
+quillan	0	Quillan	1027	42.87549	2.18142	359
+quillebeuf	1	Quillebeuf-sur-Seine	1023	49.46934	0.52793	303
+quillebeuf sur seine	0	Quillebeuf-sur-Seine	1023	49.46934	0.52793	303
+quilleco	0	Quilleco	584	-37.47023	-71.98157	331
+quillipiack	1	New Haven	3641	41.30815	-72.92816	512
+quillmana	1	Quilmaná	2507	-12.9486	-76.38112	381
+quillo	0	Quillo	2494	-9.3289	-78.04198	278
+quillon	0	Quillón	583	-36.74553	-72.47481	424
+quillota	0	Quillota	586	-32.88341	-71.24882	483
+quilly	0	Quilly	1021	47.46182	-1.95411	300
+quilmana	0	Quilmaná	2507	-12.9486	-76.38112	381
+quilmes	0	Quilmes	114	-34.72065	-58.25454	542
+quilo	2	Quilo-quilo	2557	13.8638	121.2209	385
+quilo quilo	0	Quilo-quilo	2557	13.8638	121.2209	385
+quilombo	0	Quilombo	374	-26.72611	-52.72056	404
+	1	Quilombo dos Dembos	97	-8.91023	14.7248	100
+quilombo dos dembos	0	Quilombo dos Dembos	97	-8.91023	14.7248	100
+quilombo quia puto	0	Quilombo quía Puto	97	-9.08299	14.71292	100
+quilomboquia	1	Quilombo quía Puto	97	-9.08299	14.71292	100
+quilon	1	Kollam	1379	8.88113	76.58469	556
+quilpue	0	Quilpué	586	-33.04752	-71.44249	511
+quima quieza	1	Kima Kieza	100	-8.83411	13.29517	563
+quimbango	0	Quimbango	99	-10.96384	17.57469	100
+	1	Capunda	99	-10.67751	17.36834	100
+quimbaya	0	Quimbaya	669	4.62406	-75.7627	455
+quimbel	1	Quimbele	101	-6.52334	16.21625	100
+quimbele	0	Quimbele	101	-6.52334	16.21625	100
+quimbelo	1	Quimbele	101	-6.52334	16.21625	100
+quimbianda	1	Buenga-Sul	101	-6.94804	15.86225	100
+quimbombe	1	Zala	98	-7.83837	14.06028	409
+quimbumbe	1	Zala	98	-7.83837	14.06028	409
+quimbundo	2	Mona Quimbundo	93	-9.91642	20.01095	100
+quime	0	Quime	352	-16.98333	-67.21667	338
+quimiac	0	Quimiac	1021	47.40583	-2.48118	330
+	1	Quimiag	877	-1.658	-78.56737	100
+quimiag	0	Quimiag	877	-1.658	-78.56737	100
+quimicas del rey	2	Laguna del Rey (Químicas del Rey)	2285	27.03056	-103.36667	343
+quimichis	0	Quimichis	2295	22.36075	-105.53883	353
+quimili	0	Quimilí	130	-27.64615	-62.41655	404
+quimistan	0	Quimistán	1231	15.34752	-88.4052	468
+quimoh	0	Quimoh	1362	33.72154	75.08562	412
+quimper	0	Quimper	1022	47.99597	-4.09795	481
+quimperle	0	Quimperlé	1022	47.87215	-3.54994	409
+quimperlium	1	Quimperlé	1022	47.87215	-3.54994	409
+quinabigan	0	Quinabigan	2553	12.9936	121.47812	341
+quinagaringan	0	Quinagaringan	2547	11.1222	122.5875	334
+quinalaglagan	1	Kinalaglagan	2557	14.00149	121.09772	338
+quinalaglagon	1	Kinalaglagan	2557	14.00149	121.09772	338
+quinalansan	1	Kinalansan	2559	13.7036	123.5531	333
+quinapondan	1	Quinapundan	2546	11.15833	125.52194	354
+quinapundan	0	Quinapundan	2546	11.15833	125.52194	354
+quinarayan	0	Quinarayan	2548	17.4441	120.4722	341
+quinatacutan	1	Kinatakutan	2557	13.955	122.4678	343
+quincampoix	0	Quincampoix	1023	49.5271	1.18849	345
+quincau	1	Quinzau	102	-6.86869	12.7572	100
+quincay les plaisirs	1	Saint-Benoît	1015	46.55025	0.34177	388
+quince	2	San José del Quince	2288	20.5417	-103.28416	395
+	2	Brissac-Quincé	1021	47.35575	-0.44924	341
+quince letras	2	Los Dolores (Las Quince Letras)	2286	21.31778	-100.56583	325
+quince mil	0	Quince Mil	2503	-13.23069	-70.75446	100
+quinceo	0	Quinceo	2294	19.5944	-101.99945	343
+quincey	0	Quincey	1025	47.61165	6.18556	304

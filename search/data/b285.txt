@@ -1,0 +1,1193 @@
+#9b12d0181f73
+pueblo east end	1	East End Village	67	18.23333	-63	283
+pueblo el hatillo	1	El Hatillo	3728	10.42411	-66.82581	476
+pueblo ganado	1	Ganado	3655	35.7114	-109.54205	309
+pueblo guarani	1	Guaraní	116	-27.52323	-55.16077	366
+pueblo hidalgo	0	Pueblo Hidalgo	2270	16.95184	-98.65566	357
+	0	Pueblo Hidalgo	2273	21.11379	-98.67779	308
+pueblo isla cabellos	1	Baltasar Brum	3677	-30.71905	-57.32596	341
+pueblo jaral del progreso	1	Jaral del Progreso	2286	20.37205	-101.06419	431
+pueblo joaquin suarez	1	Joaquín Suárez	3678	-34.73501	-56.0347	382
+pueblo juan l lacaze	1	Juan L. Lacaze	3674	-34.41888	-57.45285	411
+pueblo juarez la magdalena	0	Pueblo Juárez (La Magdalena)	2296	19.16722	-103.93111	340
+pueblo la charqueada	1	General Enrique Martínez	3672	-33.20388	-53.80524	316
+pueblo la resurreccion	1	La Resurrección	2272	19.10279	-98.13013	396
+pueblo la sabana	1	Las Sabanas	2390	13.34302	-86.62184	310
+pueblo libertador	0	Pueblo Libertador	115	-30.22009	-59.38978	360
+pueblo libre	0	Pueblo Libre	2494	-9.11075	-77.80181	100
+pueblo llano	0	Pueblo Llano	3713	8.9152	-70.65919	100
+pueblo los angelos	1	Los Angeles	3656	34.05223	-118.24368	658
+pueblo madero el playon	0	Pueblo Madero (El Playón)	2270	17.12611	-99.6725	302
+pueblo matthew	1	Matthew Town	393	20.94982	-73.67346	266
+pueblo mayo	0	Pueblo Mayo	2287	27.20361	-109.555	341
+pueblo moyuta	1	Moyuta	1140	14.03861	-90.08083	391
+pueblo north hill	1	North Hill Village	64	18.20542	-63.07847	100
+pueblo nueva	1	Tallahassee	3621	30.43826	-84.28073	530
+	1	Pueblo Nuevo	2512	-14.12806	-75.70667	100
+pueblo nuevo	0	Pueblo Nuevo	963	40.42629	-3.63546	450
+	0	Pueblo Nuevo	2292	23.38359	-105.37084	429
+	0	Pueblo Nuevo	3716	11.94788	-69.92306	427
+	0	Pueblo Nuevo	2501	-5.71667	-79.88333	410
+	0	Pueblo Nuevo	2274	17.15996	-92.899	400
+	0	Pueblo Nuevo	660	8.2411	-74.95815	396	Ayapel
+	0	Pueblo Nuevo	2500	-7.18806	-79.51528	376
+	0	Pueblo Nuevo	2403	13.37984	-86.48075	366
+	0	Pueblo Nuevo	2269	19.93696	-99.91501	365	Acambay de Ruíz Castañeda
+	0	Pueblo Nuevo	2269	19.67404	-99.61715	360	Villa del Carbón
+	0	Pueblo Nuevo	2286	20.52554	-101.37161	357
+	0	Pueblo Nuevo	1218	15.34655	-87.99041	355
+	0	Pueblo Nuevo	1137	14.64709	-91.53946	349
+	0	Pueblo Nuevo	2291	23.99111	-106.95639	324	Elota
+	0	Pueblo Nuevo	2291	24.59359	-107.35295	319	Culiacán
+	0	Pueblo Nuevo	2269	18.94806	-99.58417	314	Tenancingo
+	0	Pueblo Nuevo	2276	25.48641	-99.76218	310
+	0	Pueblo Nuevo	2273	20.45887	-99.16045	310
+	0	Pueblo Nuevo	2277	18.70076	-99.15267	306
+	0	Pueblo Nuevo	2489	8.8807	-82.22411	305
+	0	Pueblo Nuevo	1230	15	-88.75	303
+	0	Pueblo Nuevo	2269	19.14083	-99.42639	301	Tianguistenco
+	0	Pueblo Nuevo	884	-1.20888	-80.06888	100
+	0	Pueblo Nuevo	660	8.50122	-75.508	100
+	0	Pueblo Nuevo	2481	8.15362	-78.24442	100
+	0	Pueblo Nuevo	2497	-9.07926	-76.06328	100
+	0	Pueblo Nuevo	2512	-14.12806	-75.70667	100
+	0	Pueblo Nuevo	2506	-17.615	-71.33833	100
+	1	Pueblo Nuevo El Chivo	3726	8.96249	-71.60754	462
+	1	San Vicente de Cañete	2507	-13.07556	-76.38528	441
+	1	Tiquisate	1151	14.28356	-91.36063	426
+	1	Villa Comaltitlán	2274	15.21292	-92.57606	386
+	1	Concepción de Buenos Aires	2288	19.97844	-103.26055	368
+	1	Pueblo Nuevo Viñas	1148	14.22576	-90.47613	363
+	1	General Lázaro Cárdenas	2292	25.29425	-103.99782	329
+	1	Pueblo Nuevo de las Raíces	2281	17.84496	-92.878	325
+	1	Santa Cruz Pueblo Nuevo	2269	19.09905	-99.65721	322
+	1	Tenería	2269	18.97291	-100.09253	314
+	1	San Juan Lachao	2275	16.15891	-97.12449	308
+	1	Ocoña	2505	-16.43306	-73.10778	100
+	2	San Jorge Pueblo Nuevo	2269	19.25417	-99.62778	436
+	2	San Juan Pueblo Nuevo	2269	19.77553	-99.01885	334
+	2	Laguna Chica (Pueblo Nuevo)	2271	18.54306	-96.73306	329
+	2	San Felipe Pueblo Nuevo	2269	19.76778	-99.75833	326
+	2	Santa Cruz Pueblo Nuevo (Pueblo Nuevo)	2269	19.1	-99.65806	322
+pueblo nuevo comaltitlan	1	Villa Comaltitlán	2274	15.21292	-92.57606	386
+pueblo nuevo de colan	2	San Lucas ( Pueblo Nuevo de Colan)	2499	-4.90874	-81.05686	399
+pueblo nuevo de ildefonso	1	Pueblo Nuevo	2500	-7.18806	-79.51528	376
+pueblo nuevo de las raices	0	Pueblo Nuevo de las Raíces	2281	17.84496	-92.878	325
+pueblo nuevo de morelos	0	Pueblo Nuevo de Morelos	2277	19.76245	-99.05385	309
+pueblo nuevo de san ildefonso	1	Pueblo Nuevo	2500	-7.18806	-79.51528	376
+pueblo nuevo el chivo	0	Pueblo Nuevo El Chivo	3726	8.96249	-71.60754	462
+pueblo nuevo jolistahuacan	1	Pueblo Nuevo	2274	17.15996	-92.899	400
+pueblo nuevo pueblo nuevo	2	Santa Cruz Pueblo Nuevo (Pueblo Nuevo)	2269	19.1	-99.65806	322
+pueblo nuevo sitala	1	Nuevo Sitalá	2274	17.13936	-92.48287	332
+pueblo nuevo solistahuacan	1	Pueblo Nuevo	2274	17.15996	-92.899	400
+pueblo nuevo tiquisate	1	Tiquisate	1151	14.28356	-91.36063	426
+pueblo nuevo tlalmimilolpan	0	Pueblo Nuevo Tlalmimilolpan	2269	19.39222	-99.50167	327
+pueblo nuevo vinas	0	Pueblo Nuevo Viñas	1148	14.22576	-90.47613	363
+pueblo olimar	1	Santa Clara de Olimar	3669	-32.92254	-54.94447	337
+pueblo quintana	1	Lonquimay	127	-36.46641	-63.62362	323
+pueblo rico	0	Pueblo Rico	666	5.22205	-76.03043	416
+pueblo rincon de tamayo	1	Rincón de Tamayo	2286	20.42348	-100.75555	401
+pueblo san jose	1	San Jose Village	2143	14.96823	145.61998	418
+pueblo sandy ground	1	Sandy Ground Village	62	18.20118	-63.08998	245
+pueblo sequeira	0	Pueblo Sequeira	3677	-30.9892	-56.87044	306
+pueblo south hill	1	South Hill Village	61	18.19201	-63.08779	100
+pueblo tarucane	1	Tarucani	2505	-16.18347	-71.06158	249
+pueblo velazquez	1	Velázquez	3672	-34.03631	-54.28054	301
+pueblo viejo	0	Pueblo Viejo	781	18.4	-70.76765	362
+	0	Pueblo Viejo	2291	25.61413	-108.41581	322
+	0	Pueblo Viejo	2270	17.09742	-99.98797	319	Coyuca de Benítez
+	0	Pueblo Viejo	2275	17.90773	-96.05698	315
+	0	Pueblo Viejo	2270	17.53864	-100.11776	307	General Heliodoro Castillo
+	0	Pueblo Viejo	2281	18.2013	-93.08638	305
+	0	Pueblo Viejo	2483	8.25081	-81.66259	302
+	0	Pueblo Viejo	2294	19.77641	-100.81494	302
+	0	Pueblo Viejo	881	-1.55069	-79.53362	100
+	1	Puebloviejo	663	10.99376	-74.28439	453
+	1	Anahuac	2271	22.20275	-97.85506	415
+	1	Ciudad Cuauhtémoc	2271	22.18439	-97.83472	399
+	1	Pueblo Bello	659	10.41706	-73.5804	100
+pueblo viejo sul	1	Pueblo Bello	659	10.41706	-73.5804	100
+pueblo west	0	Pueblo West	3659	38.35	-104.72275	447
+pueblo west end	1	West End Village	56	18.17191	-63.14941	100
+pueblo yaqui	0	Pueblo Yaqui	2287	27.35515	-110.034	415
+pueblonuevo	1	Polonuevo	661	10.77697	-74.85344	429
+	2	Peñarroya-Pueblonuevo	947	38.3	-5.26667	408
+pueblonuevo de miramontes	0	Pueblonuevo de Miramontes	948	40.0606	-5.37832	100
+pueblonuevo del terrible	1	Peñarroya-Pueblonuevo	947	38.3	-5.26667	408
+pueblorico	1	Pueblorrico	644	5.79176	-75.84101	373
+pueblorrico	0	Pueblorrico	644	5.79176	-75.84101	373
+	1	Pueblo Rico	666	5.22205	-76.03043	416
+pueblos	2	Dos Pueblos	2499	-5.45	-80.76667	100
+pueblos unidos	0	Pueblos Unidos	2291	24.2925	-107.15139	336
+puebloviejo	0	Puebloviejo	663	10.99376	-74.28439	453
+	1	Aquitania	642	5.51858	-72.88387	376
+	1	Pueblo Viejo	881	-1.55069	-79.53362	100
+puebo	1	Pouébo	2342	-20.39201	164.57931	338
+pueg ericon	1	Puissalicon	1027	43.45814	3.23555	302
+puegbonieu	1	Pechbonnieu	1027	43.70403	1.46654	353
+pueglobier	1	Puyloubier	1026	43.52522	5.6765	322
+puegnago sul garda	0	Puegnago sul Garda	1466	45.56679	10.50977	344
+puegnier	1	Peynier	1026	43.44837	5.64139	349
+puegoulen	1	Piolenc	1026	44.17765	4.76157	366
+puegpin	1	Peypin	1026	43.38503	5.57788	371
+puegserguier	1	Puisserguier	1027	43.36798	3.04069	343
+puehbla	1	Puebla	2272	19.04778	-98.20723	623
+	1	Puebla	2293	32.56645	-115.35387	418
+puehbla de alkoser	1	Puebla de Alcocer	948	38.98648	-5.25633	308
+puehbla de almenara	1	Puebla de Almenara	951	39.7844	-2.81435	268
+puehbla de asaba	1	Puebla de Azaba	959	40.44732	-6.74616	242
+puehbla de san migel	1	Puebla de San Miguel	949	40.05	-1.13333	189
+puehbla de sanabria	1	Puebla de Sanabria	959	42.05401	-6.6335	321
+puehbla de saragosa	1	Puebla	2272	19.04778	-98.20723	623
+puehblae de saragosae	1	Puebla	2272	19.04778	-98.20723	623
+puehblo	1	Pueblo	3659	38.25445	-104.60914	504
+puehblo benito garsija	1	Pueblo Benito García	2293	30.51583	-115.93278	302
+puehblo idalgo	1	Pueblo Hidalgo	2270	16.95184	-98.65566	357
+	1	Pueblo Hidalgo	2273	21.11379	-98.67779	308
+puehblo jaki	1	Pueblo Yaqui	2287	27.35515	-110.034	415
+puehblo khuares la magdalena	1	Pueblo Juárez (La Magdalena)	2296	19.16722	-103.93111	340
+puehblo madero ehl plajon	1	Pueblo Madero (El Playón)	2270	17.12611	-99.6725	302
+puehblo majo	1	Pueblo Mayo	2287	27.20361	-109.555	341
+puehblo nuehvo	1	Pueblo Nuevo	2274	17.15996	-92.899	400
+	1	Pueblo Nuevo	2269	19.93696	-99.91501	365	Acambay de Ruíz Castañeda
+	1	Pueblo Nuevo	2269	19.67404	-99.61715	360	Villa del Carbón
+	1	Pueblo Nuevo	2286	20.52554	-101.37161	357
+	1	Pueblo Nuevo	2291	23.99111	-106.95639	324	Elota
+	1	Pueblo Nuevo	2291	24.59359	-107.35295	319	Culiacán
+	1	Pueblo Nuevo	2269	18.94806	-99.58417	314	Tenancingo
+	1	Pueblo Nuevo	2276	25.48641	-99.76218	310
+	1	Pueblo Nuevo	2273	20.45887	-99.16045	310
+	1	Pueblo Nuevo	2277	18.70076	-99.15267	306
+	1	Pueblo Nuevo	2269	19.14083	-99.42639	301	Tianguistenco
+puehblo nuehvo de las raises	1	Pueblo Nuevo de las Raíces	2281	17.84496	-92.878	325
+puehblo nuehvo de morelos	1	Pueblo Nuevo de Morelos	2277	19.76245	-99.05385	309
+puehblo nuehvo tlalmimilolpan	1	Pueblo Nuevo Tlalmimilolpan	2269	19.39222	-99.50167	327
+puehblo vekho	1	Pueblo Viejo	2291	25.61413	-108.41581	322
+	1	Pueblo Viejo	2270	17.09742	-99.98797	319	Coyuca de Benítez
+	1	Pueblo Viejo	2275	17.90773	-96.05698	315
+	1	Pueblo Viejo	2270	17.53864	-100.11776	307	General Heliodoro Castillo
+	1	Pueblo Viejo	2281	18.2013	-93.08638	305
+	1	Pueblo Viejo	2294	19.77641	-100.81494	302
+puehblo vest	1	Pueblo West	3659	38.35	-104.72275	447
+puehlches	1	Puelches	127	-38.1463	-65.91404	100
+puehnt a pitr	1	Pointe-à-Pitre	1113	16.23638	-61.53459	418
+puehnt mishel	1	Pointe Michel	778	15.25976	-61.37452	308
+puehnt nuar	1	Pointe-Noire	530	-4.77609	11.86352	601
+puehnte alto	1	Puente Alto	588	-33.61169	-70.57577	575
+puehnte de istla	1	Puente de Ixtla	2277	18.61472	-99.31806	432
+puehnte la rejna	1	Puente la Reina	958	42.67291	-1.81412	341
+puehnte vesgo	1	Puente Viesgo	957	43.29815	-3.96817	341
+puehret	0	Pühret	148	48.03488	13.72252	181
+puehrta maldanada	1	Puerto Maldonado	2516	-12.58946	-69.19948	493
+puehrta uiljams	1	Puerto Williams	596	-54.93355	-67.60963	330
+puehrto adolfo lopes mateos	1	Puerto Adolfo López Mateos	2297	25.19241	-112.1104	335
+puehrto ajakucho	1	Puerto Ayacucho	3729	5.66049	-67.58343	510
+puehrto ankhel	1	Puerto Ángel	2275	15.6686	-96.49176	342
+puehrto asis	1	Puerto Asís	657	0.50514	-76.49571	447
+puehrto aventuras	1	Puerto Aventuras	2279	20.50075	-87.22647	378
+puehrto bakeriso moreno	1	Puerto Baquerizo Moreno	894	-0.90172	-89.61021	386
+puehrto barrios	1	Puerto Barrios	1158	15.72724	-88.59787	500
+puehrto de agirre	1	Puerto de Aguirre	2283	20.80694	-100.4329	343
+puehrto de buenavista lasaro kardenas	1	Puerto de Buenavista (Lázaro Cárdenas)	2294	19.68806	-101.12722	347
+puehrto de chikiuite	1	Puerto de Chiquihuite	2283	20.70083	-99.83528	301
+puehrto de karrosa	1	Puerto de Carroza	2286	20.8974	-100.41133	310
+puehrto de la krus	1	Puerto de la Cruz	952	28.41686	-16.55085	451
+puehrto de nieto	1	Puerto de Nieto	2286	20.89079	-100.53789	312
+puehrto de providensija	1	Puerto de Providencia	2268	22.36528	-101.06556	311
+puehrto del karmen	1	Puerto del Carmen	952	28.92313	-13.66579	448
+puehrto del rosario	1	Puerto del Rosario	952	28.50038	-13.86272	455
+puehrto deseado	1	Puerto Deseado	126	-47.75131	-65.89674	422
+puehrto ehskondido	1	Puerto Escondido	2275	15.86275	-97.06835	448
+puehrto ehskondido tepeolulko puehrto ehskondido	1	Puerto Escondido (Tepeolulco Puerto Escondido)	2269	19.55194	-99.09806	403
+puehrto ehsmeralda	1	Puerto Esmeralda	2271	18.14778	-94.51778	358
+puehrto ehsperansa	1	Puerto Esperanza	116	-26.02267	-54.61356	419
+	1	Puerto Esperanza	683	22.76879	-83.73159	352
+puehrto fransisko de oreljana	1	Puerto Francisco de Orellana	885	-0.44967	-76.99724	468
+puehrto iguasu	1	Puerto Iguazú	116	-25.59912	-54.57355	451
+puehrto kabelo	1	Puerto Cabello	3710	10.47306	-68.0125	524
+puehrto kabesas	1	Puerto Cabezas	2392	14.03507	-83.38882	453
+puehrto karreno	1	Puerto Carreño	667	6.19041	-67.48391	432
+puehrto kortes	1	Puerto Cortez	1218	15.82562	-87.92968	515
+puehrto la krus	1	Puerto La Cruz	3711	10.21382	-64.6328	557
+puehrto la kruz	1	Puerto La Cruz	3711	10.21382	-64.6328	557
+puehrto legisamo	1	Puerto Leguízamo	657	-0.19337	-74.78189	430
+puehrto limon	1	Limón	679	9.99074	-83.03596	480
+puehrto lumbreras	1	Puerto Lumbreras	950	37.56329	-1.80974	418
+puehrto madero	1	Puerto Madero	2274	14.72076	-92.42146	398
+puehrto madrin	1	Puerto Madryn	136	-42.76848	-65.03827	481
+puehrto maldonado	1	Puerto Maldonado	2516	-12.58946	-69.19948	493
+puehrto mont	1	Puerto Montt	594	-41.4693	-72.94237	539
+puehrto natales	1	Puerto Natales	596	-51.72987	-72.50603	427
+puehrto padre	1	Puerto Padre	695	21.19594	-76.60351	489
+puehrto palomas de villa	1	Puerto Palomas de Villa	2290	31.77781	-107.6351	375
+puehrto penjasko	1	Puerto Peñasco	2287	31.31716	-113.53799	480
+puehrto plata	1	Puerto Plata	788	19.79344	-70.6884	516
+puehrto prinsesa	1	Puerto Princesa	2553	9.73917	118.73528	535
+puehrto real	1	Puerto Real	947	36.52819	-6.19011	460
+puehrto riko	1	Puerto Rico	116	-26.8089	-55.02147	424
+puehrto san khulian	1	Puerto San Julián	126	-49.30696	-67.7298	379
+puehrto santa krus	1	Puerto Santa Cruz	126	-50.01922	-68.52378	373
+puehrto seiba	1	Puerto Ceiba	2281	18.41084	-93.17856	345
+puehrto suares	1	Puerto Suárez	347	-18.96722	-57.80127	410
+puehrto tirol	1	Puerto Tirol	121	-27.37382	-59.08927	399
+puehrto uiljams	1	Puerto Williams	596	-54.93355	-67.60963	330
+puehrto valjarta	1	Puerto Vallarta	2288	20.617	-105.23018	535
+puehrto varas	1	Puerto Varas	594	-41.31946	-72.98538	457
+puehrto villamil	1	Puerto Villamil	894	-0.95542	-90.96654	334
+puehrtoljano	1	Puertollano	951	38.68712	-4.10734	471
+puehrtomarin	1	Portomarín	962	42.8062	-7.61644	100
+puei de lescar	1	Poey-de-Lescar	1015	43.35072	-0.46957	322
+puei gut e pluviers	1	Piégut-Pluviers	1015	45.62288	0.68955	315
+pueiagut de perigord	1	Piégut-Pluviers	1015	45.62288	0.68955	315
+pueiguillaume	1	Puy-Guillaume	1020	45.96036	3.47405	344
+puela	0	Puela	877	-1.51507	-78.50744	100
+puelay	0	Puelay	2548	15.88683	120.57358	384
+puelches	0	Puelches	127	-38.1463	-65.91404	100
+puelo	2	Lago Puelo	136	-42.06684	-71.60384	361
+puembo	0	Puembo	878	-0.17755	-78.35876	100
+puembut	1	Pouembout	2342	-21.13333	164.9	318
+pueni	1	Puieni	2737	44.07675	26.19114	305
+puent a pitr	1	Pointe-à-Pitre	1113	16.23638	-61.53459	418
+puent de la reina	1	Puente la Reina	958	42.67291	-1.81412	341
+puent nuaras	1	Pointe-Noire	530	-4.77609	11.86352	601
+puente	1	La Puente	3656	34.02001	-117.94951	461
+	2	Pinos Puente	947	37.25109	-3.74967	413
+	2	San José del Puente	2269	19.72056	-99.19667	326
+	2	El Puente	1234	13.28333	-87.11667	313
+	2	Colonia Fraccionamiento el Puente	2286	20.52361	-100.89667	304
+	2	San Antonio del Puente	2269	19.41815	-99.61759	301
+	2	Villabuena del Puente	959	41.38074	-5.40787	295
+	2	Castejón del Puente	956	41.96179	0.15883	266
+	2	Quintana del Puente	959	42.08471	-4.20649	240
+puente aguaytia	1	Aguaytía	2502	-9.03778	-75.50906	426
+puente alto	0	Puente Alto	588	-33.61169	-70.57577	575
+	1	Puerto Alto	1218	15.7	-87.86667	314
+puente de camotlan	0	Puente de Camotlán	2288	21.6987	-104.07996	336
+puente de chao	1	Chao	2500	-8.54306	-78.67917	100
+puente de domingo florez	0	Puente de Domingo Flórez	959	42.41166	-6.82077	326
+puente de doria	2	Río Seco Puente de Doria	2273	20.21094	-98.50077	309
+puente de genave	0	Puente de Génave	947	38.35544	-2.8032	332
+puente de hierro	0	Puente de Hierro	132	-32.86555	-68.67362	407
+puente de istla	1	Puente de Ixtla	2277	18.61472	-99.31806	432
+puente de ixtla	0	Puente de Ixtla	2277	18.61472	-99.31806	432
+puente de kamotlan	1	Puente de Camotlán	2288	21.6987	-104.07996	336
+puente de la reina	1	Puente la Reina	958	42.67291	-1.81412	341
+puente de pedra	1	Puente de Piedra	2271	20.60652	-97.197	309
+puente de piedra	0	Puente de Piedra	2271	20.60652	-97.197	309
+puente de valekas	1	Puente de Vallecas	963	40.39354	-3.662	509
+puente de vallecas	0	Puente de Vallecas	963	40.39354	-3.662	509
+puente de vallecas distritu	1	Puente de Vallecas	963	40.39354	-3.662	509
+puente del arzobispo	1	El Puente del Arzobispo	951	39.80174	-5.17178	317
+puente del congosto	0	Puente del Congosto	959	40.49041	-5.52628	245
+puente genave	1	Puente de Génave	947	38.35544	-2.8032	332
+puente genil	0	Puente-Genil	947	37.38943	-4.76686	448
+puente grande	0	Puente Grande	2288	20.56832	-103.15627	375
+puente jula	0	Puente Jula	2271	19.20065	-96.34863	336
+puente khula	1	Puente Jula	2271	19.20065	-96.34863	336
+puente la reina	0	Puente la Reina	958	42.67291	-1.81412	341
+puente la reina de jaca	0	Puente la Reina de Jaca	956	42.55908	-0.78759	244
+puente la reina gares	1	Puente la Reina	958	42.67291	-1.81412	341
+puente la rejna	1	Puente la Reina	958	42.67291	-1.81412	341
+puente nacional	0	Puente Nacional	645	5.87739	-73.6781	410
+puente nuevo	0	Puente Nuevo	962	43.34948	-7.19458	351
+puente tocinos	0	Puente Tocinos	950	37.99337	-1.10247	410
+puente tula	1	Puente Jula	2271	19.20065	-96.34863	336
+puente valley	2	West Puente Valley	3656	34.05168	-117.9684	435
+puente vesgo	1	Puente Viesgo	957	43.29815	-3.96817	341
+puente viejo	2	Paseo Puente Viejo	2288	20.56917	-103.19056	343
+puente viesgo	0	Puente Viesgo	957	43.29815	-3.96817	341
+puente viru	0	Puente Viru	2500	-8.42513	-78.78097	395
+puentecillas	0	Puentecillas	2286	20.93169	-101.2786	345
+	0	Puentecillas	2269	20.02346	-99.96349	327
+	2	Barrio de Puentecillas	2269	19.53558	-99.98463	302
+puentecillas tercera manzana de zirahuato	0	Puentecillas (Tercera Manzana de Zirahuato)	2294	19.505	-100.405	302
+puentecillos	1	Puentecillas	2286	20.93169	-101.2786	345
+puentedura	0	Puentedura	959	42.04134	-3.58227	210
+puentes grandes	0	Puentes Grandes	684	23.1	-82.4	347
+puentesiljas	1	Puentecillas	2286	20.93169	-101.2786	345
+	1	Puentecillas	2269	20.02346	-99.96349	327
+puentesiljas tersera mansana de sirauato	1	Puentecillas (Tercera Manzana de Zirahuato)	2294	19.505	-100.405	302
+puer	0	Pu'er	610	22.78863	100.97481	547
+	1	Ning’er	610	23.04053	101.03683	521
+puera	1	Pura	556	45.98647	8.86877	303
+puerco	2	Cabecera de Cerro Puerco	2489	8.30678	-81.7555	100
+puerhfu	1	Ning’er	610	23.04053	101.03683	521
+puerhtsin	1	Burqin	611	47.70283	86.86375	431
+puerres	0	Puerres	650	1.19374	-77.26661	358	Pasto
+	0	Puerres	650	0.88371	-77.50324	100
+puers	1	Puurs	255	51.07409	4.28844	420
+puerta	1	Puerta de Palmillas	2283	20.31309	-99.91874	334
+	1	Puerta de Corral Quemado	137	-27.22761	-66.93282	307
+	2	La Puerta	128	-30.8928	-63.2546	344
+	2	Llano de la Puerta	2270	16.74279	-99.52684	312
+	2	La Puerta	137	-28.15635	-65.79387	100
+puerta bonita	0	Puerta Bonita	963	40.37966	-3.73909	427
+puerta de corral quemado	0	Puerta de Corral Quemado	137	-27.22761	-66.93282	307
+puerta de la vega	2	San Antonio Puerta de la Vega	2288	20.59053	-103.89798	304
+puerta de mangos	0	Puerta de Mangos	2295	21.71843	-105.33585	323
+puerta de palmiljas	1	Puerta de Palmillas	2283	20.31309	-99.91874	334
+puerta de palmillas	0	Puerta de Palmillas	2283	20.31309	-99.91874	334
+puerta de san jose	0	Puerta de San José	137	-27.54759	-67.00563	303
+puerta de segura	2	La Puerta de Segura	947	38.35293	-2.73956	343
+puerta del angel	0	Puerta del Angel	963	40.40969	-3.73181	434
+puerta del ljano	1	Puerta del Llano	2288	20.78528	-103.46139	309
+puerta del llano	0	Puerta del Llano	2288	20.78528	-103.46139	309
+puerta del monte	0	Puerta del Monte	2286	20.25878	-101.02541	306
+puerta del pilar	2	La Puerta del Pilar	2269	19.45648	-100.01359	347
+puerta del rey	1	Huerta del Rey	959	41.8391	-3.34755	309
+puerta muonts	1	Puerto Montt	594	-41.4693	-72.94237	539
+puerta princesa	1	Puerto Princesa	2553	9.73917	118.73528	535
+puertas	0	Puertas	959	41.09681	-6.28752	197
+puertecito de la virgen	0	Puertecito de la Virgen	2298	21.96028	-102.26889	330
+puertesito de la virkhen	1	Puertecito de la Virgen	2298	21.96028	-102.26889	330
+puerto	1	El Puerto de Santa María	947	36.59389	-6.23298	495
+	2	Felipe Carrillo Puerto	2279	19.5775	-88.04529	441
+	2	Supe Puerto	2507	-10.80135	-77.74333	406
+	2	Felipe Carrillo Puerto	2294	19.16108	-102.70687	401	Buenavista
+	2	San Juan del Puerto	947	37.31667	-6.84139	384
+	2	Chicxulub Puerto	2278	21.29618	-89.59867	378
+	2	Santisteban del Puerto	947	38.24829	-3.20762	368
+	2	Felipe Carrillo Puerto	2271	20.13735	-96.95238	359
+	2	Lucena del Puerto	947	37.30396	-6.72926	353
+	2	El Puerto	798	18.78333	-69.46667	352
+	2	Carrillo Puerto	2284	19.094	-90.52279	345
+	2	Carrillo Puerto	2274	15.01109	-92.19541	343
+	2	Carrillo Puerto	2267	22.43139	-97.96417	338
+	2	Felipe Carrillo Puerto	2292	24.33283	-104.01083	331
+	2	Telchac Puerto	2278	21.34087	-89.26452	324
+	2	Carrillo Puerto	2271	20.41862	-97.1787	323
+	2	Sabana del Puerto	801	19.06667	-70.41667	309
+	2	Felipe Carrillo Puerto	2295	21.1322	-104.86082	307
+	2	Felipe Carrillo Puerto	2282	19.39922	-97.8552	304
+	2	El Puerto	2274	16.42575	-92.43059	304
+	2	Felipe Carrillo Puerto	2294	19.89711	-101.0379	302	Álvaro Obregón
+	2	Perales del Puerto	948	40.15596	-6.68192	299
+	2	San Miguel del Puerto	2275	15.92189	-96.17481	290
+	2	Aragüés del Puerto	956	42.70641	-0.66999	218
+	2	Narros del Puerto	959	40.54131	-4.99291	172
+	2	San Nicolás del Puerto	947	38	-5.65	100
+	2	El Puerto	2483	8.2152	-81.81001	100
+puerto acajutla	1	Acajutla	3257	13.59278	-89.8275	436
+puerto adolfo lopez mateos	0	Puerto Adolfo López Mateos	2297	25.19241	-112.1104	335
+puerto aguirre	1	Puerto Iguazú	116	-25.59912	-54.57355	451
+puerto aisen	1	Puerto Aysén	597	-45.40303	-72.69184	423
+puerto ajakucas	1	Puerto Ayacucho	3729	5.66049	-67.58343	510
+puerto alegre	1	Porto Alegre	380	-30.03283	-51.23019	617
+puerto alto	0	Puerto Alto	1218	15.7	-87.86667	314
+	1	Pepillo Salcedo	784	19.69841	-71.74513	359
+puerto alvaro obregon	1	Frontera	2281	18.53467	-92.64628	436
+puerto angel	0	Puerto Ángel	2275	15.6686	-96.49176	342
+puerto ankhel	1	Puerto Ángel	2275	15.6686	-96.49176	342
+puerto antequera	1	Antequera	2712	-24.08526	-57.20221	343
+puerto archentinas stenlis	1	Stanley	1004	-51.69382	-57.85701	365
+puerto argentino	1	Stanley	1004	-51.69382	-57.85701	365
+puerto armuelles	0	Puerto Armuelles	2483	8.27775	-82.86206	407
+puerto asis	0	Puerto Asís	657	0.50514	-76.49571	447
+puerto augusta	1	Port Augusta	152	-32.49597	137.77281	411
+puerto aventuras	0	Puerto Aventuras	2279	20.50075	-87.22647	378
+puerto ayacucho	0	Puerto Ayacucho	3729	5.66049	-67.58343	510
+puerto ayakucho	1	Puerto Ayacucho	3729	5.66049	-67.58343	510
+puerto ayora	0	Puerto Ayora	894	-0.74018	-90.3138	410
+puerto aysen	0	Puerto Aysén	597	-45.40303	-72.69184	423
+puerto bahia negra	0	Puerto Bahía Negra	2719	-20.22966	-58.16857	341
+puerto bakeriso morenas	1	Puerto Baquerizo Moreno	894	-0.90172	-89.61021	386
+puerto bakeriso moreno	1	Puerto Baquerizo Moreno	894	-0.90172	-89.61021	386
+puerto baquerizo	1	Puerto Baquerizo Moreno	894	-0.90172	-89.61021	386
+puerto baquerizo moreno	0	Puerto Baquerizo Moreno	894	-0.90172	-89.61021	386
+puerto barijosas	1	Puerto Barrios	1158	15.72724	-88.59787	500
+puerto barios	1	Puerto Barrios	1158	15.72724	-88.59787	500
+puerto barrios	0	Puerto Barrios	1158	15.72724	-88.59787	500
+puerto bello	0	Puerto Bello	2546	10.9733	124.5351	346
+	1	Portobelo	2485	9.55303	-79.65693	315
+puerto beni	1	Puerto Villarroel	351	-16.84286	-64.79996	325
+puerto bermejo	0	Puerto Bermejo	121	-26.92739	-58.50917	327
+puerto berrio	0	Puerto Berrío	644	6.49156	-74.40326	471
+puerto bogota	0	Puerto Bogotá	641	5.19994	-74.72733	308
+puerto bolivar	0	Puerto Bolívar	873	-3.26649	-79.99749	392
+puerto boyaca	0	Puerto Boyacá	642	5.976	-74.58516	444
+puerto bueno	1	Discovery Bay	1490	18.45873	-77.39997	392
+puerto caballo	1	Puerto Cortez	1218	15.82562	-87.92968	515
+puerto cabello	0	Puerto Cabello	3710	10.47306	-68.0125	524
+puerto cabezas	0	Puerto Cabezas	2392	14.03507	-83.38882	453
+puerto cabras	1	Puerto del Rosario	952	28.50038	-13.86272	455
+puerto caicedo	0	Puerto Caicedo	657	0.68362	-76.60439	100
+puerto caimito	0	Puerto Caimito	2480	8.87392	-79.71572	362
+puerto calero	1	Puerto Galera	2553	13.50223	120.95166	352
+puerto callao	0	Puerto Callao	2502	-8.35806	-74.57361	100
+puerto capax	1	Jebha	1894	35.20549	-4.66524	361
+puerto capaz	1	Jebha	1894	35.20549	-4.66524	361
+puerto caraguatay	1	Caraguatay	116	-26.60587	-54.78093	352
+puerto cardon	1	Punta Cardón	3716	11.65806	-70.215	506
+puerto carreno	0	Puerto Carreño	667	6.19041	-67.48391	432
+puerto carroza	1	Puerto de Carroza	2286	20.8974	-100.41133	310
+puerto casma	0	Puerto Casma	2494	-9.46129	-78.38328	260
+	1	Casma	2494	-9.47472	-78.30167	100
+puerto castilla	0	Puerto Castilla	1220	16.01667	-85.96667	309
+	0	Puerto Castilla	959	40.288	-5.62366	219
+puerto castillo	1	Puerto Castilla	1220	16.01667	-85.96667	309
+puerto cayo	1	Puerto de Cayo	884	-1.34858	-80.73908	100
+puerto cayo moa	1	Moa	689	20.65776	-74.95075	497
+puerto ceiba	0	Puerto Ceiba	2281	18.41084	-93.17856	345
+puerto chacabuco	0	Puerto Chacabuco	597	-45.46667	-72.81667	280
+puerto chala	1	Chala	2505	-15.86583	-74.24694	100
+puerto champerico	1	Champerico	1153	14.29206	-91.91339	400
+puerto chico	1	Puerto Baquerizo Moreno	894	-0.90172	-89.61021	386
+puerto chicxulub	1	Chicxulub Puerto	2278	21.29618	-89.59867	378
+puerto chilca	1	Pucusana	2507	-12.48333	-76.8	100
+puerto chinatas	1	Puerto Lleras	652	3.02225	-73.4044	371	3.02° N 73.40° W
+puerto chorrera	1	Puerto Caimito	2480	8.87392	-79.71572	362
+puerto cisnes	0	Puerto Cisnes	597	-44.74736	-72.69695	376
+puerto cobija	1	Cobija	348	-11.02671	-68.76918	442
+puerto colombia	0	Puerto Colombia	661	10.98778	-74.95472	442
+puerto colotepec	1	Santa María Colotepec	2275	15.89794	-96.93848	314
+puerto concordia	0	Puerto Concordia	652	2.62206	-72.75724	391
+puerto corral	1	Corral	591	-39.8873	-73.43101	371
+puerto cortes	0	Puerto Cortés	676	8.96171	-83.52463	359
+	1	Puerto Cortez	1218	15.82562	-87.92968	515
+puerto cortez	0	Puerto Cortez	1218	15.82562	-87.92968	515
+puerto cruz	1	Puerto La Cruz	3711	10.21382	-64.6328	557
+puerto cumarebo	0	Puerto Cumarebo	3716	11.48614	-69.35319	450
+puerto de aguirre	0	Puerto de Aguirre	2283	20.80694	-100.4329	343
+puerto de arinaga	1	Cruce de Arinaga	952	27.87656	-15.42798	343
+puerto de bejar	0	Puerto de Béjar	959	40.35052	-5.83756	264
+puerto de belen	1	Belen	2493	-3.76016	-73.2497	446
+puerto de buenavista lazaro cardenas	0	Puerto de Buenavista (Lázaro Cárdenas)	2294	19.68806	-101.12722	347
+puerto de caballos	1	Puerto Cortez	1218	15.82562	-87.92968	515
+puerto de cabras	1	Puerto del Rosario	952	28.50038	-13.86272	455
+puerto de carroza	0	Puerto de Carroza	2286	20.8974	-100.41133	310
+puerto de casma	1	Puerto Casma	2494	-9.46129	-78.38328	260
+puerto de cayo	0	Puerto de Cayo	884	-1.34858	-80.73908	100
+puerto de chamba	1	La Chamba	653	4.02649	-74.86844	385
+puerto de champerico	1	Champerico	1153	14.29206	-91.91339	400
+puerto de chiquihuite	0	Puerto de Chiquihuite	2283	20.70083	-99.83528	301
+puerto de chorrera	1	Puerto Caimito	2480	8.87392	-79.71572	362
+puerto de esperanza	1	Puerto Esperanza	683	22.76879	-83.73159	352
+puerto de huarmey	1	Huarmey	2494	-10.06806	-78.15222	421
+puerto de isla	1	Island Harbour	65	18.25601	-63.0102	100
+puerto de iztapa	1	Iztapa	1151	13.93333	-90.7075	361
+puerto de la chorrera	1	Puerto Caimito	2480	8.87392	-79.71572	362
+puerto de la cruz	0	Puerto de la Cruz	952	28.41686	-16.55085	451
+	1	Puerto La Cruz	3711	10.21382	-64.6328	557
+puerto de la krus	1	Puerto de la Cruz	952	28.41686	-16.55085	451
+puerto de la krusas	1	Puerto de la Cruz	952	28.41686	-16.55085	451
+puerto de la libertad	1	La Libertad	2287	29.91313	-112.69179	345
+puerto de la paloma	1	La Paloma	3672	-34.66268	-54.16452	354
+puerto de la plaza	1	Presidencia de la Plaza	121	-27.00213	-59.84476	409
+puerto de lomas	0	Puerto de Lomas	2505	-15.56891	-74.85034	100
+puerto de luperon	1	Luperón	788	19.89131	-70.96204	364
+puerto de manta	1	Manta	884	-0.94937	-80.73137	542
+puerto de medina	2	Zaragoza (Puerto de Medina)	2294	19.87389	-100.11778	314
+puerto de nieto	0	Puerto de Nieto	2286	20.89079	-100.53789	312
+puerto de nutrias	0	Puerto de Nutrias	3712	8.07281	-69.30246	100
+puerto de ocos	1	Ocós	1147	14.50998	-92.19298	365
+puerto de pacasmayo	1	Pacasmayo	2500	-7.40056	-79.57139	447
+puerto de palmas	1	Xichú	2286	21.29921	-100.05766	320
+puerto de pedernales	1	Pedernales	808	18.03562	-71.7467	404
+puerto de pollensa	1	Port de Pollença	953	39.9075	3.0814	377
+puerto de providencia	0	Puerto de Providencia	2268	22.36528	-101.06556	311
+puerto de salaverry	1	Salaverry	2500	-8.221	-78.97698	400
+puerto de san benito	1	Puerto Madero	2274	14.72076	-92.42146	398
+puerto de san jose	1	Puerto San José	1151	13.92216	-90.81906	438
+puerto de san vicente	0	Puerto de San Vicente	951	39.52283	-5.11407	247
+puerto de santa cruz	0	Puerto de Santa Cruz	948	39.31631	-5.85875	262
+puerto de santa maria	1	El Puerto de Santa María	947	36.59389	-6.23298	495
+puerto de santa marija	1	El Puerto de Santa María	947	36.59389	-6.23298	495
+puerto de soller	1	Port de Sóller	953	39.79699	2.69618	347
+puerto del carmen	0	Puerto del Carmen	952	28.92313	-13.66579	448
+puerto del rosario	0	Puerto del Rosario	952	28.50038	-13.86272	455
+puerto del triunfo	1	Puerto El Triunfo	3252	13.28333	-88.55	428
+puerto delicia	0	Puerto Delicia	116	-26.1872	-54.59174	309
+puerto deseadas	1	Puerto Deseado	126	-47.75131	-65.89674	422
+puerto deseado	0	Puerto Deseado	126	-47.75131	-65.89674	422
+puerto el tamarindo	1	Puerto Sandino	2401	12.19566	-86.76005	364
+puerto el triunfo	0	Puerto El Triunfo	3252	13.28333	-88.55	428
+puerto elizabeth	1	Gqeberha	3848	-33.96109	25.61494	602
+puerto escondido	0	Puerto Escondido	2275	15.86275	-97.06835	448
+	0	Puerto Escondido	2485	9.19419	-80.09566	409
+	0	Puerto Escondido	660	9.01811	-76.26413	348
+	2	Puerto Escondido (Tepeolulco Puerto Escondido)	2269	19.55194	-99.09806	403
+puerto escondido tepeolulco puerto escondido	0	Puerto Escondido (Tepeolulco Puerto Escondido)	2269	19.55194	-99.09806	403
+puerto escondito	1	Puerto Escondido	660	9.01811	-76.26413	348
+puerto esmeralda	0	Puerto Esmeralda	2271	18.14778	-94.51778	358
+puerto espana	1	Port of Spain	3538	10.66668	-61.51889	499
+puerto esperanza	0	Puerto Esperanza	116	-26.02267	-54.61356	419
+	0	Puerto Esperanza	683	22.76879	-83.73159	352
+puerto francisco de orellana	0	Puerto Francisco de Orellana	885	-0.44967	-76.99724	468
+puerto gaitan	0	Puerto Gaitán	652	4.31328	-72.08157	377
+puerto galera	0	Puerto Galera	2553	13.50223	120.95166	352
+puerto galilea	0	Puerto Galilea	2498	-4.01512	-77.75835	100
+puerto gallegos	1	Río Gallegos	126	-51.6253	-69.25229	498
+puerto gallera	1	Puerto Galera	2553	13.50223	120.95166	352
+puerto general peraza	1	Isabela de Sagua	687	22.93871	-80.01214	350
+puerto golfito	1	Golfito	676	8.60327	-83.11342	383
+puerto guzman	0	Puerto Guzmán	657	0.97028	-76.58583	361	Villagarzón
+	0	Puerto Guzmán	657	0.96454	-76.40795	100
+puerto ibanez	1	Pailón	347	-17.66395	-62.71804	397
+puerto ibicuy	0	Puerto Ibicuy	117	-33.75305	-59.17762	365
+puerto iguasu	1	Puerto Iguazú	116	-25.59912	-54.57355	451
+puerto iguazu	0	Puerto Iguazú	116	-25.59912	-54.57355	451
+puerto igvasu	1	Puerto Iguazú	116	-25.59912	-54.57355	451
+puerto inca	0	Puerto Inca	2497	-9.377	-74.96564	100
+puerto inirida	1	Inírida	670	3.86528	-67.92389	386
+puerto iradier	1	Cogo	1116	1.08425	9.693	366
+puerto iztapa	1	Iztapa	1151	13.93333	-90.7075	361
+puerto jeli	0	Puerto Jelí	873	-3.41444	-79.99503	100
+puerto kabeljas	1	Puerto Cabello	3710	10.47306	-68.0125	524
+puerto kabeljo	1	Puerto Cabello	3710	10.47306	-68.0125	524
+puerto kabello	1	Puerto Cabello	3710	10.47306	-68.0125	524
+puerto kabezas	1	Puerto Cabezas	2392	14.03507	-83.38882	453
+puerto la concordia	1	Puerto Concordia	652	2.62206	-72.75724	391
+puerto la cruz	0	Puerto La Cruz	3711	10.21382	-64.6328	557
+puerto la esperanza	1	Puerto Esperanza	683	22.76879	-83.73159	352
+puerto la krus	1	Puerto La Cruz	3711	10.21382	-64.6328	557
+puerto la krusas	1	Puerto La Cruz	3711	10.21382	-64.6328	557
+puerto la libertad	1	La Libertad	3249	13.48833	-89.32222	423
+puerto lapice	0	Puerto Lápice	951	39.3236	-3.48148	300
+puerto las conchas	1	San José de Las Conchas	1234	13.32528	-87.39556	304
+puerto lebu	1	Lebu	584	-37.60825	-73.65356	435
+puerto leguizamo	0	Puerto Leguízamo	657	-0.19337	-74.78189	430
+puerto lempira	0	Puerto Lempira	1227	15.26566	-83.77436	370
+puerto leoni	0	Puerto Leoni	116	-26.98762	-55.16569	312
+puerto libertad	0	Puerto Libertad	116	-25.91958	-54.58229	379
+	1	La Libertad	2287	29.91313	-112.69179	345
+puerto libertador	0	Puerto Libertador	660	7.8894	-75.67015	100
+puerto libertador general san martin	1	Puerto Rico	116	-26.8089	-55.02147	424
+puerto libre	0	Puerto Libre	887	0.19132	-77.48802	100
+puerto limon	0	Puerto Limón	892	-0.3881	-79.37325	100
+	1	Limón	679	9.99074	-83.03596	480
+puerto limones	1	Limones	2483	8.10094	-82.86591	251
+puerto lindo	0	Puerto Lindo	2485	9.60539	-79.58564	100
+puerto lleras	0	Puerto Lleras	652	3.02225	-73.4044	371	3.02° N 73.40° W
+	0	Puerto Lleras	652	3.26942	-73.37537	100	3.27° N 73.38° W
+puerto lomas	1	Puerto de Lomas	2505	-15.56891	-74.85034	100
+puerto lopez	0	Puerto López	652	4.09912	-72.95647	422
+	0	Puerto López	884	-1.55873	-80.80931	100
+puerto los pinares	1	Puerto Pinares	116	-26.42734	-54.68296	344
+puerto louis	1	Port Louis	2239	-20.16194	57.49889	549
+puerto lucena	1	Porto Lucena	380	-27.85611	-55.01639	364
+puerto lumas	1	Puerto de Lomas	2505	-15.56891	-74.85034	100
+puerto lumbreras	0	Puerto Lumbreras	950	37.56329	-1.80974	418
+puerto madero	0	Puerto Madero	2274	14.72076	-92.42146	398
+puerto madrinas	1	Puerto Madryn	136	-42.76848	-65.03827	481
+puerto madryn	0	Puerto Madryn	136	-42.76848	-65.03827	481
+puerto magu	0	Puerto Magú	2269	19.68413	-99.37595	354
+puerto maldonadas	1	Puerto Maldonado	2516	-12.58946	-69.19948	493
+puerto maldonado	0	Puerto Maldonado	2516	-12.58946	-69.19948	493
+puerto masachapa	1	Masachapa	2395	11.78687	-86.51416	370
+puerto mayor otano	0	Puerto Mayor Otaño	2716	-26.4	-54.7	367
+puerto meluk	0	Puerto Meluk	647	5.19305	-76.95045	100
+puerto mexico	1	Coatzacoalcos	2271	18.14905	-94.4447	549
+puerto momotombo	1	Momotombo	2401	12.40491	-86.61548	349
+puerto mont	1	Puerto Montt	594	-41.4693	-72.94237	539
+puerto montas	1	Puerto Montt	594	-41.4693	-72.94237	539
+puerto montecarlo	1	Montecarlo	116	-26.56849	-54.7579	435
+puerto montt	0	Puerto Montt	594	-41.4693	-72.94237	539
+puerto morazan	0	Puerto Morazán	2394	12.85079	-87.172	389
+puerto moresby	1	Port Moresby	2531	-9.47723	147.15089	575
+puerto morrito	1	Morrito	2404	11.62118	-85.08052	314
+puerto mutis	1	Bahía Solano	647	6.22622	-77.40439	397
+puerto napo	0	Puerto Napo	886	-1.04231	-77.7939	100
+puerto narino	0	Puerto Nariño	664	-3.78889	-70.35584	333
+puerto natales	0	Puerto Natales	596	-51.72987	-72.50603	427
+puerto natalesa	1	Puerto Natales	596	-51.72987	-72.50603	427
+puerto natalesas	1	Puerto Natales	596	-51.72987	-72.50603	427
+puerto nelson	1	Port Nelson	391	23.64967	-74.84157	200
+puerto nieto	1	Puerto de Nieto	2286	20.89079	-100.53789	312
+puerto nutrias	1	Puerto de Nutrias	3712	8.07281	-69.30246	100
+puerto obaldia	0	Puerto Obaldía	2487	8.66632	-77.41922	273
+puerto obregon	1	Frontera	2281	18.53467	-92.64628	436
+puerto ocapa	1	Puerto Ocopa	2508	-11.14457	-74.30817	297
+puerto ocopa	0	Puerto Ocopa	2508	-11.14457	-74.30817	297
+puerto padre	0	Puerto Padre	695	21.19594	-76.60351	489
+puerto paila	1	Puerto Pailas	347	-17.66783	-62.79025	343
+puerto pailas	0	Puerto Pailas	347	-17.66783	-62.79025	343
+puerto palomas	1	Puerto Palomas de Villa	2290	31.77781	-107.6351	375
+puerto palomas de villa	0	Puerto Palomas de Villa	2290	31.77781	-107.6351	375
+puerto panambi	1	Panambí	116	-27.72199	-54.91486	378
+puerto parra	0	Puerto Parra	645	6.65149	-74.05734	316
+puerto pechiche	0	Puerto Pechiche	881	-1.42602	-79.56037	100
+puerto pedregal	1	Pedregal	2483	8.37698	-82.42947	424
+puerto penasco	0	Puerto Peñasco	2287	31.31716	-113.53799	480
+puerto piedras	1	Punta de Piedra	3712	7.61759	-71.49164	100
+puerto pilon	0	Puerto Pilón	2485	9.36316	-79.79333	394
+puerto pinares	0	Puerto Pinares	116	-26.42734	-54.68296	344
+puerto pirapo	1	Pirapó	2716	-26.85842	-55.54414	325
+puerto piray	0	Puerto Piray	116	-26.46937	-54.70736	393
+puerto piritu	0	Puerto Píritu	3711	10.05896	-65.03698	458
+puerto pizarro	1	Pizarro	647	4.95499	-77.36409	427
+puerto plata	0	Puerto Plata	788	19.79344	-70.6884	516
+puerto pollensa	1	Port de Pollença	953	39.9075	3.0814	377
+puerto presidente franco	1	Presidente Franco	2718	-25.56384	-54.61097	473
+puerto presidente stroessner	1	Ciudad del Este	2718	-25.5036	-54.65067	548
+puerto princesa	0	Puerto Princesa	2553	9.73917	118.73528	535
+puerto princesa city	1	Puerto Princesa	2553	9.73917	118.73528	535
+puerto princesa lakanbalen	1	Puerto Princesa	2553	9.73917	118.73528	535
+puerto principe	1	Port-au-Prince	1261	18.54349	-72.33881	639
+	1	Camagüey	685	21.38083	-77.91694	554
+puerto prinsesa	1	Puerto Princesa	2553	9.73917	118.73528	535
+puerto quellon	1	Quellón	594	-43.11819	-73.61661	434
+puerto quepos	1	Quepos	676	9.43063	-84.16231	389
+puerto quijarro	0	Puerto Quijarro	347	-17.78333	-57.76667	402
+puerto quito	0	Puerto Quito	878	0.12123	-79.25399	100
+puerto real	0	Puerto Real	947	36.52819	-6.19011	460
+	0	Puerto Real	2610	18.07496	-67.18712	379
+	1	Real	2557	14.66397	121.60412	396
+	2	Rozas de Puerto Real	963	40.31667	-4.48333	100
+puerto real de la cruz	1	Campo de la Cruz	661	10.37808	-74.88356	436
+puerto rendon	1	Puerto Rondón	665	6.28048	-71.1	357
+puerto rico	0	Puerto Rico	658	1.90999	-75.15931	453
+	0	Puerto Rico	116	-26.8089	-55.02147	424
+	0	Puerto Rico	952	27.78943	-15.71045	404
+	0	Puerto Rico	2495	-6.99222	-76.41917	100
+	1	San Juan	2636	18.46633	-66.10572	592
+	1	Puerto Yuca	652	2.93833	-73.20833	370
+puerto riko	1	Puerto Rico	116	-26.8089	-55.02147	424
+puerto rio gallegos	1	Río Gallegos	126	-51.6253	-69.25229	498
+puerto rondon	0	Puerto Rondón	665	6.28048	-71.1	357
+puerto rosario	0	Puerto Rosario	2712	-24.44127	-57.14272	371
+	1	Puerto del Rosario	952	28.50038	-13.86272	455
+puerto rosario de laberinto	0	Puerto Rosario de Laberinto	2516	-12.71732	-69.58694	356
+puerto saavedra	1	Saavedra	587	-38.78702	-73.39713	406
+puerto sacta	1	Puerto Villarroel	351	-16.84286	-64.79996	325
+puerto said	1	Port Said	934	31.26531	32.3019	589
+puerto saiz	1	Puerto Lleras	652	3.02225	-73.4044	371	3.02° N 73.40° W
+puerto salgar	0	Puerto Salgar	641	5.46304	-74.65436	418
+puerto samanco	1	Samanco	2494	-9.26167	-78.49611	100
+puerto san alberto	1	Puerto Rico	116	-26.8089	-55.02147	424
+puerto san antonio	0	Puerto San Antonio	2513	-12.21648	-74.48994	100
+puerto san antonio oeste	1	San Antonio Oeste	131	-40.73193	-64.94769	423
+puerto san bartolome	1	Bahía Tortugas	2297	27.69132	-114.8948	343
+puerto san carlos	0	Puerto San Carlos	2297	24.78874	-112.10504	374
+puerto san chose	1	Puerto San José	1151	13.92216	-90.81906	438
+puerto san jose	0	Puerto San José	1151	13.92216	-90.81906	438
+puerto san juan	1	San Juan	2512	-15.36528	-75.16222	411
+puerto san julian	0	Puerto San Julián	126	-49.30696	-67.7298	379
+puerto san karlos	1	Puerto San Carlos	2297	24.78874	-112.10504	374
+puerto san lorenzo	1	San Lorenzo de Esmeraldas	874	1.28626	-78.83514	431
+puerto sandino	0	Puerto Sandino	2401	12.19566	-86.76005	364
+puerto santa	0	Puerto Santa	2494	-8.98979	-78.64603	415
+puerto santa cruz	0	Puerto Santa Cruz	126	-50.01922	-68.52378	373
+puerto santa krusas	1	Puerto Santa Cruz	126	-50.01922	-68.52378	373
+puerto santander	0	Puerto Santander	655	8.36361	-72.4063	421
+puerto seguro	0	Puerto Seguro	959	40.82718	-6.76109	204
+puerto serrano	0	Puerto Serrano	947	36.92209	-5.54304	385
+puerto solano	1	Solano	658	0.69937	-75.25353	401
+puerto somoza	1	Masachapa	2395	11.78687	-86.51416	370
+	1	Puerto Sandino	2401	12.19566	-86.76005	364
+puerto stanley	1	Stanley	1004	-51.69382	-57.85701	365
+puerto suares	1	Puerto Suárez	347	-18.96722	-57.80127	410
+puerto suaresas	1	Puerto Suárez	347	-18.96722	-57.80127	410
+puerto suarez	0	Puerto Suárez	347	-18.96722	-57.80127	410
+puerto sucre	1	Guayaramerín	354	-10.8258	-65.3581	456
+puerto sudan	1	Port Sudan	2921	19.61745	37.21644	569
+puerto supe	1	Supe Puerto	2507	-10.80135	-77.74333	406
+puerto talara	1	Talara	2499	-4.57722	-81.27194	500
+puerto talbot	1	Port Talbot	1037	51.59241	-3.78019	100
+puerto tejada	0	Puerto Tejada	654	3.23229	-76.41784	466
+puerto tirol	0	Puerto Tirol	121	-27.37382	-59.08927	399
+puerto triunfo	0	Puerto Triunfo	644	5.87259	-74.6405	424
+puerto valarta	1	Puerto Vallarta	2288	20.617	-105.23018	535
+puerto valjarta	1	Puerto Vallarta	2288	20.617	-105.23018	535
+puerto vallarta	0	Puerto Vallarta	2288	20.617	-105.23018	535
+puerto valle mi	1	Puerto Vallemí	2710	-22.15755	-57.95125	373
+puerto vallemi	0	Puerto Vallemí	2710	-22.15755	-57.95125	373
+puerto valyarta	1	Puerto Vallarta	2288	20.617	-105.23018	535
+puerto varas	0	Puerto Varas	594	-41.31946	-72.98538	457
+puerto varasas	1	Puerto Varas	594	-41.31946	-72.98538	457
+puerto vidal	0	Puerto Vidal	2479	8.04934	-81.60454	271
+puerto viejo	1	Pueblo Viejo	2270	17.53864	-100.11776	307	General Heliodoro Castillo
+puerto vijamil	1	Puerto Villamil	894	-0.95542	-90.96654	334
+puerto vilelas	0	Puerto Vilelas	121	-27.51083	-58.94179	393
+puerto viljamilis	1	Puerto Villamil	894	-0.95542	-90.96654	334
+puerto viljams	1	Puerto Williams	596	-54.93355	-67.60963	330
+puerto viljamsas	1	Puerto Williams	596	-54.93355	-67.60963	330
+puerto villa del rosario	1	Puerto Rosario	2712	-24.44127	-57.14272	371
+puerto villamil	0	Puerto Villamil	894	-0.95542	-90.96654	334
+puerto villar	1	Zorritos	2492	-3.68046	-80.67819	409
+puerto villareal	1	Puerto Villarroel	351	-16.84286	-64.79996	325
+puerto villaroel	1	Puerto Villarroel	351	-16.84286	-64.79996	325
+puerto villarroel	0	Puerto Villarroel	351	-16.84286	-64.79996	325
+puerto vivas	0	Puerto Vivas	3712	7.50005	-71.84446	100
+puerto wilches	0	Puerto Wilches	645	7.34828	-73.89601	450
+puerto williams	0	Puerto Williams	596	-54.93355	-67.60963	330
+puerto yacup	1	Pie de Pató	647	5.51619	-76.97433	351
+puerto yerua	0	Puerto Yeruá	117	-31.53328	-58.015	319
+puerto yuca	0	Puerto Yuca	652	2.93833	-73.20833	370
+puertojano	1	Puertollano	951	38.68712	-4.10734	471
+puertolano	1	Puertollano	951	38.68712	-4.10734	471
+puertolas	0	Puértolas	956	42.54748	0.13214	237
+puertollano	0	Puertollano	951	38.68712	-4.10734	471
+puertolyano	1	Puertollano	951	38.68712	-4.10734	471
+puertomarin	1	Portomarín	962	42.8062	-7.61644	100
+puertomingalvo	0	Puertomingalvo	956	40.2643	-0.45756	232
+puertomonta	1	Puerto Montt	594	-41.4693	-72.94237	539
+puertomonto	1	Puerto Montt	594	-41.4693	-72.94237	539
+puertos de altagracia	2	Los Puertos de Altagracia	3726	10.71492	-71.52168	501
+puertovalarta	1	Puerto Vallarta	2288	20.617	-105.23018	535
+puertu montt	1	Puerto Montt	594	-41.4693	-72.94237	539
+pueruto ayakucho	1	Puerto Ayacucho	3729	5.66049	-67.58343	510
+pueruto esukondido	1	Puerto Escondido	2275	15.86275	-97.06835	448
+pueruto esuperansa	1	Puerto Esperanza	116	-26.02267	-54.61356	419
+pueruto marudonado	1	Puerto Maldonado	2516	-12.58946	-69.19948	493
+pueruto tiroru	1	Puerto Tirol	121	-27.37382	-59.08927	399
+puespoekhatvan	0	Püspökhatvan	1276	47.7758	19.36276	314
+puesti	1	Puieşti	2736	46.42867	27.48976	370
+puesti de jos	1	Puieștii de Jos	2738	45.40267	27.22013	318
+puesti tirg	1	Puieşti	2736	46.42867	27.48976	370
+puestii de jos	1	Puieștii de Jos	2738	45.40267	27.22013	318
+puestii targ	1	Puieşti	2736	46.42867	27.48976	370
+puesto	2	El Puesto	2288	21.62389	-101.96484	324
+	2	El Puesto	2286	20.46887	-100.83031	310
+puesto de attacapas	1	Saint Francisville	3625	30.7799	-91.3765	325
+puesto de ouachitta	1	Monroe	3625	32.50931	-92.1193	470
+puesto de pailas	1	Puerto Pailas	347	-17.66783	-62.79025	343
+puettlingen	0	Püttlingen	758	49.2855	6.88723	432
+puetuerge	0	Pütürge	3464	38.19923	38.86296	100
+pueu	0	Pueu	2522	-17.73831	-149.22376	330
+pueuensi	0	Püünsi	899	59.54696	24.80206	311
+pueyo	0	Pueyo	958	42.56506	-1.64826	252
+pueyo de santa cruz	0	Pueyo de Santa Cruz	956	41.85799	0.1566	253
+puf	1	Pau	1015	43.31117	-0.35583	492
+pufesti	0	Pufeşti	2759	46	27.2	362
+pufestii	1	Pufeşti	2759	46	27.2	362
+puflash nuqta qishlogi	1	Blowing Point Village	68	18.17648	-63.09375	298
+pug	1	Port Augusta	152	-32.49597	137.77281	411
+pug mill	1	Pugmil	361	-10.4247	-48.898	335
+pugachev	0	Pugachëv	2823	52.01664	48.79895	462
+pugachjov	1	Pugachëv	2823	52.01664	48.79895	462
+pugalur	0	Pugalūr	1363	11.07401	78.02095	437
+pugalur agraharam	0	Pugalūr Agrahāram	1363	11.08832	78.00647	375
+pugatschew	1	Pugachëv	2823	52.01664	48.79895	462
+pugatsjev	1	Pugachëv	2823	52.01664	48.79895	462
+pugchen mumuntic	0	Pugchén Mumuntic	2274	16.86389	-92.82361	302
+pugchen mumuntik	1	Pugchén Mumuntic	2274	16.86389	-92.82361	302
+puge	1	Puji	614	27.38019	102.54126	100	Liangshan Yizu Zizhizhou
+puger	0	Puger	1291	-8.3702	113.4752	100
+puger kulon	1	Puger	1291	-8.3702	113.4752	100
+puget	1	Puget-sur-Argens	1026	43.45576	6.68519	384
+	1	Puget-Ville	1026	43.28958	6.13612	352
+puget sur argens	0	Puget-sur-Argens	1026	43.45576	6.68519	384
+puget theniers	0	Puget-Théniers	1026	43.95598	6.89378	327
+puget vila	1	Puget-Ville	1026	43.28958	6.13612	352
+puget ville	0	Puget-Ville	1026	43.28958	6.13612	352
+puggiu cresianova	1	Poggio di Chiesanuova	3189	43.90451	12.42142	298
+pugi	1	Puhi	3667	21.96888	-159.40012	346
+puginate	0	Puginate	1466	45.71095	9.05772	305
+puglia	2	Gravina in Puglia	1460	40.81748	16.41915	463
+	2	Canosa di Puglia	1460	41.21954	16.06768	448
+	2	Ruvo di Puglia	1460	41.11758	16.48421	438
+	2	San Ferdinando di Puglia	1460	41.30263	16.07046	414
+	2	Orsara di Puglia	1460	41.28163	15.26765	340
+	2	Sant'Agata di Puglia	1460	41.15127	15.37968	325
+	2	Casalvecchio di Puglia	1460	41.5947	15.10999	321
+	2	San Giuliano di Puglia	1473	41.68796	14.96231	301
+	2	Anzano di Puglia	1460	41.12162	15.28688	297
+	2	Monteleone di Puglia	1460	41.16711	15.25822	296
+puglianello	0	Puglianello	1461	41.22179	14.45023	279
+pugliano	0	Pugliano	1461	40.67876	14.94543	302
+	2	Montecorvino Pugliano	1461	40.67921	14.94475	389
+pugmil	0	Pugmil	361	-10.4247	-48.898	335
+pugnac	0	Pugnac	1015	45.08204	-0.49628	332
+pugo	0	Pugo	2548	16.3221	120.467	337
+puh	1	San Pedro Pochutla	2275	15.74555	-96.4657	414
+puhaczow	1	Puchaczów	2571	51.3105	22.9737	292
+puhe	1	Puhechang	624	28.9525	106.83111	321
+puhechang	0	Puhechang	624	28.9525	106.83111	321
+puheriu	1	Pallagorio	1456	39.30764	16.90816	313
+puhi	0	Puhi	3667	21.96888	-159.40012	346
+puhipandan	1	Pulupandan	2547	10.51784	122.80259	444
+puhja	0	Puhja	902	58.34194	26.31472	303
+puho	1	Púchov	3180	49.12494	18.32597	423
+puhov	1	Púchov	3180	49.12494	18.32597	423
+puhova	1	Púchov	3180	49.12494	18.32597	423
+puhret	0	Pühret	148	48.03488	13.72252	181
+pui	0	Pui	2751	45.51667	23.1	367
+pui o	0	Pui O	1199	22.24597	113.97817	370
+pui o kau tsuen	1	Pui O	1199	22.24597	113.97817	370
+pui o san tsuen	1	Pui O	1199	22.24597	113.97817	370
+pui sjur luar	1	Pouilly-sur-Loire	1025	47.28377	2.95442	325
+puia villanova	0	Puia-Villanova	1464	45.86222	12.57139	334
+puianello	0	Puianello	1463	44.6263	10.5642	316
+puica	1	Puyca	2505	-15.05927	-72.69152	284
+puicheric	0	Puichéric	1027	43.22405	2.62404	305
+puicheric daude	1	Puichéric	1027	43.22405	2.62404	305
+puicherie daude	1	Puichéric	1027	43.22405	2.62404	305
+puidemoros	1	Pueyo de Santa Cruz	956	41.85799	0.1566	253
+puidoux	0	Puidoux	549	46.50093	6.78249	338
+puieni	0	Puieni	2737	44.07675	26.19114	305
+puiesti	0	Puieşti	2736	46.42867	27.48976	370
+puiestii de jos	0	Puieștii de Jos	2738	45.40267	27.22013	318
+puiflijk	0	Puiflijk	2411	51.87833	5.59028	305
+puig	0	Puig	949	39.58869	-0.30333	390
+puig de santa maria	1	Puig	949	39.58869	-0.30333	390
+puig reig	0	Puig-reig	964	41.96667	1.88333	100
+puigcerda	0	Puigcerdà	964	42.4316	1.92819	395
+puigpelat	0	Puigpelat	964	41.27899	1.29713	289
+puigpunyent	0	Puigpunyent	953	39.62514	2.52759	318
+puigreig	1	Puig-reig	964	41.96667	1.88333	100
+puigventos	2	Avinyonet de Puigventós	964	42.24984	2.91509	100
+puilboreau	0	Puilboreau	1015	46.18563	-1.11804	369
+puimayen	0	Puimayen	3681	-33.77411	-53.40925	313
+puiracu	1	São José da Coroa Grande	360	-8.89778	-35.14778	429
+puirassu	1	São José da Coroa Grande	360	-8.89778	-35.14778	429
+puisaye	2	Saint-Amand-en-Puisaye	1025	47.52913	3.074	315
+puiseaux	0	Puiseaux	1019	48.09234	2.05967	351
+puiseux	1	Puiseux-en-France	1024	49.05552	2.50035	349
+puiseux en france	0	Puiseux-en-France	1024	49.05552	2.50035	349
+puiseux les louvres	1	Puiseux-en-France	1024	49.05552	2.50035	349
+puissalicon	0	Puissalicon	1027	43.45814	3.23555	302
+puisserguier	0	Puisserguier	1027	43.36798	3.04069	343
+puistola	0	Puistola	989	60.27115	25.04703	353
+puits	2	La Haye-du-Puits	1023	49.28973	-1.54324	326
+puits damour	1	Château-Thierry	1016	49.04636	3.40304	420
+puits foret	1	Saint-Aubin-sur-Gaillon	1023	49.14701	1.32914	318
+puits la montagne	1	Châteauneuf-en-Thymerais	1019	48.58112	1.24085	340
+puj	1	Punta Cana	797	18.58182	-68.40431	500
+pujal coy	0	Pujal-Coy	2268	22.176	-98.50512	353
+pujali	0	Pujali	1385	22.46787	88.14524	457
+pujallap	1	Puyallup	3663	47.18538	-122.2929	460
+pujalt	0	Pujalt	964	41.7171	1.42088	232
+pujan	1	Puyang	629	29.45679	119.88872	656
+	1	Puyang	619	35.75641	115.04363	582
+pujang	1	Puyang	619	35.75641	115.04363	582
+pujang chehnguanzhen	1	Puyang Chengguanzhen	619	35.70622	115.0279	502
+pujas	1	Puyo	891	-1.49156	-78.00337	440
+pujaudran	0	Pujaudran	1027	43.59087	1.14911	309
+pujaut	0	Pujaut	1027	44.00479	4.77466	358
+pujehun	0	Pujehun	3182	7.35806	-11.72083	390
+pujerra	0	Pujerra	947	36.61274	-5.14979	251
+pujeueh	1	Puyehue	591	-40.65944	-72.60172	330
+pujhelo	1	Pwllheli	1037	52.8899	-4.41451	361
+puji	0	Puji	622	36.13194	119.72111	472
+	0	Puji	614	32.23908	106.45478	330	Guangyuan Shi
+	0	Puji	614	27.38019	102.54126	100	Liangshan Yizu Zizhizhou
+puji zhen	1	Puji	614	32.23908	106.45478	330	Guangyuan Shi
+pujiang	1	Puyang	629	29.45679	119.88872	656
+pujichang	1	Puji	614	32.23908	106.45478	330	Guangyuan Shi
+pujido	2	El Chinaco (El Pujido)	2286	20.52222	-100.91972	319
+pujili	0	Pujilí	872	-0.95759	-78.69636	421
+pujiltic	1	San Francisco Pujiltic	2274	16.27922	-92.45319	385
+pujio	2	Tío Pujio	128	-32.28752	-63.3549	338
+pujlo	1	Piylo	3608	49.00321	24.30969	333
+pujo	1	Buyeo	1677	36.27472	126.90906	478
+	1	Puyo	891	-1.49156	-78.00337	440
+pujocucho	0	Pujocucho	2515	-17.15364	-70.35651	362
+pujol	2	Juan Pujol	115	-30.41934	-57.85598	318
+pujols	0	Pujols	1015	44.39424	0.6881	360
+pujou	1	Puyoô	1015	43.52586	-0.91201	305
+pujungan	2	Long Pujungan	1315	2.58769	115.79478	100
+puka	1	Pukë	78	42.04444	19.89972	381
+puka katund	1	Pukë	78	42.04444	19.89972	381
+pukalani	0	Pukalani	3667	20.83667	-156.33667	388
+pukallpa	1	Pucallpa	2502	-8.37915	-74.55387	551
+pukalpa	1	Pucallpa	2502	-8.37915	-74.55387	551
+pukalpae	1	Pucallpa	2502	-8.37915	-74.55387	551
+pukang	1	Bofeng	611	44.15568	87.98301	100
+pukchang	1	Pukchin-rodongjagu	1658	40.20194	125.74833	415
+pukchil lodongjagu	1	Pukchin-rodongjagu	1658	40.20194	125.74833	415
+pukchin	1	Pukchin-rodongjagu	1658	40.20194	125.74833	415
+pukchin nodongjagu	1	Pukchin-rodongjagu	1658	40.20194	125.74833	415
+pukchin rodongjagu	0	Pukchin-rodongjagu	1658	40.20194	125.74833	415
+puke	0	Pukë	78	42.04444	19.89972	381
+	2	Te Puke	2463	-37.77822	176.33021	402
+pukekohe east	0	Pukekohe East	2454	-37.2	174.95	433
+pukerua bay	0	Pukerua Bay	2456	-41.03333	174.9	330
+puketo	1	Phuket	3317	7.89059	98.3981	490
+pukh khallajn	1	Puch bei Hallein	144	47.71536	13.09296	362
+pukhal koj	1	Pujal-Coy	2268	22.176	-98.50512	353
+pukhavichy	1	Puchavičy	456	53.5297	28.2467	345
+pukhberg am shneberg	1	Puchberg am Schneeberg	143	47.78709	15.91352	343
+pukhberg am shneeberg	1	Puchberg am Schneeberg	143	47.78709	15.91352	343
+pukhenau	1	Puchenau	148	48.31214	14.23614	343
+pukhenshtuben	1	Puchenstuben	143	47.92819	15.28748	223
+pukhgajm	1	Puchheim	747	48.15	11.35	429
+pukhi	1	Puhi	3667	21.96888	-159.40012	346
+pukhivka	0	Pukhivka	3606	50.6097	30.7177	330
+pukhiya	1	Puhja	902	58.34194	26.31472	303
+pukhja	1	Puhja	902	58.34194	26.31472	303
+pukhkhajm	1	Puchheim	747	48.15	11.35	429
+pukhov	1	Púchov	3180	49.12494	18.32597	423
+pukhovichi	1	Puchavičy	456	53.5297	28.2467	345
+pukhovka	1	Pukhivka	3606	50.6097	30.7177	330
+pukhrayan	0	Pukhrāyān	1366	26.22375	79.83739	435
+pukhta	2	Garhi Pūkhta	1366	29.5498	77.30881	413
+pukhya	1	Puhja	902	58.34194	26.31472	303
+pukiang	1	Puyang	629	29.45679	119.88872	656
+pukianghsien	1	Puyang	629	29.45679	119.88872	656
+pukinmaeki	0	Pukinmäki	989	60.2448	24.989	363
+pukinmaki	0	Pukinmäki	989	60.2448	24.989	363
+pukipsij	1	Poughkeepsie	3645	41.70037	-73.92097	448
+pukiura	1	Pucyura	2503	-13.47889	-72.11167	100
+pukiv	0	Pukiv	3608	49.39545	24.696	303
+pukkila	0	Pukkila	989	60.644	25.5821	324
+pukking	1	Pucking	148	48.18886	14.18824	326
+pukkod	0	Pūkkōd	1379	10.62363	76.04262	397
+pukon	1	Pucón	587	-39.28223	-71.95427	443
+pukonas	1	Pucón	587	-39.28223	-71.95427	443
+pukonci	1	Puconci	3052	46.70465	16.15726	281
+pukou	0	Pukou	623	26.52222	109.55583	329
+pukou xiang	1	Pukou	623	26.52222	109.55583	329
+pukov	1	Pukiv	3608	49.39545	24.696	303
+pukow	1	Pukiv	3608	49.39545	24.696	303
+pukra	1	Bugry	2826	60.07121	30.39225	379
+pukskatan	1	Puxcatán	2281	17.45075	-92.68686	311
+puksoosero	1	Puksoozero	2822	62.5903	40.6066	332
+puksoozero	0	Puksoozero	2822	62.5903	40.6066	332
+pukstla	1	Puxtla	2277	18.81	-98.9825	317
+puksu	1	Pukinmäki	989	60.2448	24.989	363
+pukte	1	Pucté	2279	18.23237	-88.6676	327
+pukuroi	1	Fukuroi	1538	34.75	137.91667	495
+pukutin	1	Pukchin-rodongjagu	1658	40.20194	125.74833	415
+pukuv	1	Pukiv	3608	49.39545	24.696	303
+pukіv	1	Pukiv	3608	49.39545	24.696	303
+pul	0	Pūl	1419	36.39511	51.59376	350
+	1	Poole	1038	50.71429	-1.98458	518
+	1	Pula	1241	44.86833	13.84806	472
+	1	Poulsbo	3663	47.73593	-122.64654	400
+	1	Poulx	1027	43.90891	4.417	360
+	2	Taj Pul	1393	28.49482	77.30587	484
+	2	Sar-e Pul	19	36.21544	65.93249	472
+	2	Tīr Pul	17	34.59431	61.26895	384
+	2	Pas Pul	24	37.47355	70.61617	100
+pul dasht	1	Poldasht	1422	39.348	45.071	463
+pul e alam	0	Pul-e ‘Alam	47	33.99529	69.02274	412
+pul e alem	1	Pul-e ‘Alam	47	33.99529	69.02274	412
+pul e hisar	0	Pul-e Ḩişār	46	35.61794	69.47134	100
+pul e khisar	1	Pul-e Ḩişār	46	35.61794	69.47134	100
+pul e khumri	0	Pul-e Khumrī	46	35.94458	68.71512	475
+pul e sangi	0	Pul-e Sangī	38	34.59972	69.25993	100
+pul i alam	1	Pul-e ‘Alam	47	33.99529	69.02274	412
+pul i dukhtar	1	Poldokhtar	1432	33.15249	47.71014	442
+pul i khomri	1	Pul-e Khumrī	46	35.94458	68.71512	475
+pul i khumri	1	Pul-e Khumrī	46	35.94458	68.71512	475
+pul i loshan	1	Lowshān	1421	36.62981	49.51282	412
+pul i vargan	1	Falāvarjān	1428	32.5553	51.50973	458
+pul pehlad	0	Pul Pehlad	1393	28.49938	77.29104	484
+pula	0	Pula	1241	44.86833	13.84806	472
+	0	Pula	1457	39.00727	9.00223	369
+pulacha	1	Bülach	543	47.52197	8.54049	431
+pulad e qasemi	0	Pūlād-e Qāsemī	1443	27.13096	57.05665	315
+pulad shahr	1	Fūlād Shahr	1428	32.48664	51.39673	495
+pulai	0	Pulai	2299	5.65489	100.89541	428
+	1	Mukim Pulai	2303	1.53333	103.66667	570
+	1	Kampung Kangkar Pulai	2303	1.5591	103.5863	342
+	2	Kampung Simpang Pulai	2301	5.71057	100.99651	391
+	2	Kampung Pulai	2299	5.65838	100.89172	379
+pulai chondong	0	Pulai Chondong	2308	5.87133	102.23177	100
+pulai chongdong	1	Pulai Chondong	2308	5.87133	102.23177	100
+pulai condong	1	Pulai Chondong	2308	5.87133	102.23177	100
+pulakh im izartal	1	Pullach im Isartal	747	48.06122	11.52148	393
+pulakkod	0	Pūlakkōd	1379	11.30975	75.94995	448
+pulambadi	0	Pulāmbādi	1363	11.41239	78.71411	403
+pulampatti	0	Pūlāmpatti	1363	11.65733	77.76584	398
+pulan	1	Burang	609	30.29559	81.17511	370
+	1	Santa Catalina de Pulán	2496	-6.7388	-78.92044	100
+pulan xian	1	Burang	609	30.29559	81.17511	370
+pulandian	0	Pulandian	631	39.39528	121.96694	502
+pulandjak	1	Bulancak	3514	40.93805	38.23148	464
+pulandjan	1	Pulandian	631	39.39528	121.96694	502
+pulang pisau	0	Pulang Pisau	1321	-2.7671	114.2406	100
+pulangbato	0	Pulangbato	2557	13.75387	121.39266	337
+pulangpisau	1	Pulang Pisau	1321	-2.7671	114.2406	100
+pulangudi	0	Pūlāngudi	1363	10.72665	78.80731	413
+pulankinar	0	Pūlānkinar	1363	10.59146	77.19721	369
+pulap	0	Pulap	1005	7.6366	149.42878	100
+pulas	1	Poole	1038	50.71429	-1.98458	518
+pulaski	0	Pulaski	3619	37.0479	-80.77979	395
+	0	Pulaski	3629	35.1998	-87.03084	388
+	0	Pulaski	3647	44.67222	-88.2426	355
+	0	Pulaski	3645	43.56701	-76.1277	337
+	2	Mount Pulaski	3633	40.01088	-89.28231	318
+pulaski city	1	Pulaski	3619	37.0479	-80.77979	395
+pulaski station	1	Pulaski	3619	37.0479	-80.77979	395
+pulathane	1	Akçaabat	3508	41.02121	39.57146	465
+pulatli	1	Dazkırı	3457	37.91861	29.86056	381
+pulaty	1	Po‘loti	3690	39.03413	65.72918	386
+pulau	2	Balik Pulau	2305	5.34916	100.23938	437
+pulau blakang mati	1	Sentosa	2953	1.24969	103.83119	299
+pulau harapan	0	Pulau Harapan	1306	-5.65329	106.57872	332
+pulau kelapa	0	Pulau Kelapa	1306	-5.65403	106.56911	375
+pulau ketam	2	Bagan Pulau Ketam	2302	3.01667	101.26667	330
+pulau kijang	0	Pulau Kijang	1316	-0.6868	103.1841	100
+pulau komodo	1	Komodo	1296	-8.5895	119.4913	330
+pulau panggang	0	Pulau Panggang	1306	-5.73848	106.60121	371
+pulau panggung	1	Pulaupanggung	1308	-5.31812	104.74152	100
+pulau pramuka	0	Pulau Pramuka	1306	-5.74583	106.61389	100
+pulau punjung	0	Pulau Punjung	1288	-0.959	101.5002	100
+pulau rab	1	Rab	1252	44.75694	14.76083	257
+pulau sebang	0	Pulau Sebang	2311	2.455	102.2329	408
+pulau temiang	0	Pulau Temiang	1324	-1.22495	102.24228	100
+pulau tidung	0	Pulau Tidung	1306	-5.79776	106.49799	362
+pulau tiga	0	Pulau Tiga	1290	4.12685	97.8776	100
+pulau untung jawa	0	Pulau Untung Jawa	1306	-5.97778	106.70667	324
+pulauberingin	0	Pulauberingin	1311	-4.49982	103.63662	100
+pulaukidjang	1	Pulau Kijang	1316	-0.6868	103.1841	100
+pulaupanggung	0	Pulaupanggung	1308	-5.31812	104.74152	100
+pulaupinang	0	Pulaupinang	1311	-3.89106	103.52023	100
+pulaupunjung	1	Pulau Punjung	1288	-0.959	101.5002	100
+pulautemiang	1	Pulau Temiang	1324	-1.22495	102.24228	100
+pulauuntungjawa	1	Pulau Untung Jawa	1306	-5.97778	106.70667	324
+pulavai	1	Puławy	2571	51.41655	21.96939	470
+pulavi	1	Puławy	2571	51.41655	21.96939	470
+pulavy	1	Puławy	2571	51.41655	21.96939	470
+pulawom	1	Pulwama	1362	33.87405	74.89955	430
+pulawy	0	Puławy	2571	51.41655	21.96939	470
+pulberry	0	Pulberry	474	49.83201	-97.1245	337
+pulborough	0	Pulborough	1038	50.95753	-0.5128	360
+pulcalla	1	Pucallpa	2502	-8.37915	-74.55387	551
+pulce	0	Pulce	1463	44.44909	11.41153	319
+pulcini	1	Polcenigo	1464	46.03822	12.50321	317
+pulderbos	0	Pulderbos	255	51.2171	4.69357	345
+pulderbosch	1	Pulderbos	255	51.2171	4.69357	345
+pulderga	1	Pouldergat	1022	48.04307	-4.32737	313
+puldrezik	1	Pouldreuzic	1022	47.9549	-4.36049	328
+pule	0	Pule	1291	-8.1238	111.5614	100	Kabupaten Trenggalek
+	0	Pule	1291	-8.0482	113.1404	100	Kabupaten Lumajang
+	1	Puji	614	27.38019	102.54126	100	Liangshan Yizu Zizhizhou
+pule alam	1	Pul-e ‘Alam	47	33.99529	69.02274	412
+pule hesar	1	Pul-e Ḩişār	46	35.61794	69.47134	100
+pule humri	1	Pul-e Khumrī	46	35.94458	68.71512	475
+pule khumri	1	Pul-e Khumrī	46	35.94458	68.71512	475
+pule sangi	1	Pul-e Sangī	38	34.59972	69.25993	100
+pulei	0	Pulei	2115	16.06243	97.8828	330
+puler	1	Pooler	3632	32.11548	-81.24706	436
+pulfar	1	Pulfero	1464	46.17376	13.48363	209
+pulfero	0	Pulfero	1464	46.17376	13.48363	209
+pulgajm	1	Pulheim	751	50.99965	6.80632	473
+pulgaon	0	Pulgaon	1369	20.72204	78.32056	455
+pulgar	0	Pulgar	951	39.69383	-4.15233	315
+pulgon	0	Pulgon	1604	40.14724	71.72962	348
+pulheim	0	Pulheim	751	50.99965	6.80632	473
+puli	0	Puli	3551	23.96639	120.96952	494
+	0	Pulí	641	4.68116	-74.71406	278
+puli khumri	1	Pul-e Khumrī	46	35.94458	68.71512	475
+puli olam	1	Pul-e ‘Alam	47	33.99529	69.02274	412
+puli sangi	1	Pul-e Sangī	38	34.59972	69.25993	100
+puli xumri	1	Pul-e Khumrī	46	35.94458	68.71512	475
+pulia	1	Polia	1456	38.75118	16.3122	250
+pulian	0	Pulian	624	31.30082	109.56035	398
+pulian xiang	1	Pulian	624	31.30082	109.56035	398
+pulianas	0	Pulianas	947	37.22302	-3.60832	369
+pulilan	0	Pulilan	2549	14.90167	120.84917	505
+pulin	1	Pulyny	3605	50.46745	28.27	371
+pulini	1	Pulyny	3605	50.46745	28.27	371
+pulini sen per	1	Pouligny-Saint-Pierre	1019	46.68095	1.03877	301
+pulini sen perr	1	Pouligny-Saint-Pierre	1019	46.68095	1.03877	301
+puliny	1	Pulyny	3605	50.46745	28.27	371
+pulivendla	0	Pulivendla	1371	14.42139	78.22502	482
+puliyampatti	2	Punjai Puliyampatti	1363	11.35163	77.16671	428
+puliyangudi	1	Puliyankudi	1363	9.17489	77.39799	482
+puliyankannu	0	Puliyankannu	1363	12.93922	79.30787	430
+puliyankudi	0	Puliyankudi	1363	9.17489	77.39799	482
+puliyoorsalai	0	Puliyoorsalai	1363	8.41966	77.19716	380
+puliyur	0	Puliyūr	1363	10.94991	78.1453	410	Karur
+	0	Puliyūr	1363	10.63375	78.84139	405	Pudukkottai
+pulj	1	Pula	1241	44.86833	13.84806	472
+pulkau	0	Pulkau	143	48.70484	15.86031	298
+pulkhajm	1	Pulheim	751	50.99965	6.80632	473
+pulkheli	1	Pwllheli	1037	52.8899	-4.41451	361
+pulkilla	1	Pulkkila	981	64.26667	25.86667	322
+pulkkila	0	Pulkkila	981	64.26667	25.86667	322
+pullach	1	Pullach im Isartal	747	48.06122	11.52148	393
+pullach im isartal	0	Pullach im Isartal	747	48.06122	11.52148	393
+pullakh	1	Pullach im Isartal	747	48.06122	11.52148	393
+pullakh im izartal	1	Pullach im Isartal	747	48.06122	11.52148	393
+pullambadi	0	Pullambādi	1363	10.9411	78.91041	401
+pullampadi	1	Pullambādi	1363	10.9411	78.91041	401
+pullan sjur mer	1	Poullan-sur-Mer	1022	48.08064	-4.41412	325
+pullauan	1	Poullaouen	1022	48.34013	-3.64237	314
+pulle	0	Pulle	255	51.20317	4.71434	345
+pullem	1	Pulheim	751	50.99965	6.80632	473
+pullenreuth	0	Pullenreuth	747	49.93333	12	328
+pullens hope	0	Pullens Hope	3846	-26.02036	29.59486	362
+pullenvale	0	Pullenvale	154	-27.52283	152.88651	319
+pulligny	0	Pulligny	1018	48.53893	6.14426	308
+pullman	0	Pullman	3663	46.73127	-117.17962	452
+pullo	0	Pullo	2511	-15.21029	-73.82664	276
+pulloch im isartoi	1	Pullach im Isartal	747	48.06122	11.52148	393
+pulloxhill	0	Pulloxhill	1038	51.99487	-0.45316	276
+pullur	0	Pullur	1379	10.34504	76.24446	410
+pully	0	Pully	549	46.51027	6.66183	421
+pullyur	1	Puliyūr	1363	10.94991	78.1453	410	Karur
+pulman	1	Pullman	3663	46.73127	-117.17962	452
+pulnoy	0	Pulnoy	1018	48.70343	6.25765	369
+pulo	0	Pulo	2549	15.246	120.9285	403	Province of Nueva Ecija
+	0	Pulo	2549	14.9622	121.0147	350	Province of Bulacan
+	0	Pulo	2557	14.71462	121.63293	336
+pulo batal	0	Pulo Batal	1290	2.22532	97.23413	100
+pulo condore	1	Côn Sơn	3746	8.68641	106.60824	383
+pulo ie	0	Pulo Ie	1290	3.28192	97.35545	100
+pulodua	1	Kawthoung	2111	9.98238	98.55034	476
+pulong gubat	0	Pulong Gubat	2549	14.85938	120.90599	367
+pulong sampaloc	1	Pulong Sampalok	2549	14.9611	121.0609	337
+pulong sampalok	0	Pulong Sampalok	2549	14.9611	121.0609	337
+pulong sampoloc	1	Pulong Sampalok	2549	14.9611	121.0609	337
+pulong santa cruz	0	Pulong Santa Cruz	2557	14.27324	121.07643	510
+pulong santa kruz	1	Pulong Santa Cruz	2557	14.27324	121.07643	510
+pulong santa rosa	1	Pulong Santa Cruz	2557	14.27324	121.07643	510
+pulong santol	1	Pulung Santol	2549	15.04574	120.56188	375
+pulongubat	1	Pulong Gubat	2549	14.85938	120.90599	367
+pulopaya	0	Pulopaya	1290	2.87349	97.65178	100
+pulosari	0	Pulosari	1297	-7.0091	108.0174	100
+pulot	0	Pulot	2560	17.7341	120.7118	310
+puloypuloy	0	Puloypuloy	2554	6.63517	124.096	371
+pulpi	0	Pulpí	947	37.41154	-1.74496	398
+pulpis	2	Santa Magdalena de Pulpis	949	40.35625	0.30258	293
+pulque	2	San Agustín del Pulque	2294	19.96165	-101.07321	355
+	2	San Lucas del Pulque	2269	19.10139	-100.02806	319
+pulsano	0	Pulsano	1460	40.38109	17.35612	396
+pulshnic	1	Pulsnitz	745	51.1832	14.01416	386
+pulsnic	1	Pulsnitz	745	51.1832	14.01416	386
+pulsnica	1	Pulsnitz	745	51.1832	14.01416	386
+pulsnitz	0	Pulsnitz	745	51.1832	14.01416	386
+pulsvil	1	Poolesville	3626	39.14594	-77.41693	372
+pultava	1	Poltava	3595	49.58925	34.55367	545
+pultusk	0	Pułtusk	2572	52.7025	21.08276	428
+pultuska	1	Pułtusk	2572	52.7025	21.08276	428
+pulu	0	Pulü	624	29.81796	106.15927	436
+pulu zhen	1	Pulü	624	29.81796	106.15927	436
+puluchang	1	Pulü	624	29.81796	106.15927	436
+pulue	0	Pulü	624	29.81796	106.15927	436
+pulumer	0	Pulumer	3471	39.48449	39.89532	325
+pulumur	1	Pulumer	3471	39.48449	39.89532	325
+pulung lakanbalen garden ning samal	1	Samal	2556	7.07444	125.70833	464
+pulung santol	0	Pulung Santol	2549	15.04574	120.56188	375
+pulungmasle	0	Pulungmasle	2549	15.0004	120.55774	397
+pulupandan	0	Pulupandan	2547	10.51784	122.80259	444
+pulur	1	Ovacık	3471	39.35259	39.2089	381
+	1	Enginalan	3461	39.96115	44.03146	349
+	1	Demirözü	3529	40.16023	39.89239	328
+puluvappatti	0	Pūluvappatti	1363	10.96303	76.81577	411
+pulva	1	Põlva	907	58.06028	27.06944	371
+pulversheim	0	Pulversheim	1018	47.83753	7.30119	338
+pulwama	0	Pulwama	1362	33.87405	74.89955	430
+pulyny	0	Pulyny	3605	50.46745	28.27	371
+pum	1	Poum	2342	-20.23333	164.01667	315
+puma	0	Puma	3574	-5	34.73333	423
+pumahuasi	0	Pumahuasi	2497	-9.18457	-75.9528	100
+pumala	1	Puumala	991	61.52728	28.17495	343
+pumenengo	0	Pumenengo	1466	45.48002	9.86775	310
+pumgustuck	1	Yarmouth	3643	43.80064	-70.18672	377
+pumiao	1	Yongning	633	22.76101	108.48359	479
+pumiao zhen	1	Yongning	633	22.76101	108.48359	479
+pumorske drawsko	1	Drawsko Pomorskie	2585	53.53056	15.80967	405
+pump	2	Short Pump	3619	37.65042	-77.61249	439
+pump hill	0	Pump Hill	468	50.96667	-114.1	287
+pumphrey	0	Pumphrey	3626	39.21733	-76.63719	373
+pumpkin capital of the world	1	Morton	3633	40.61282	-89.45926	421
+pumpkin center	0	Pumpkin Center	3636	34.79155	-77.37246	335	Onslow County
+	0	Pumpkin Center	3636	35.5193	-81.14119	333	Lincoln County
+pumpkinsville	1	Phoenix	3655	33.44838	-112.07404	622
+pumpkintown	1	Athens	3629	35.44285	-84.59299	414
+pumptown	1	Hebron	3641	41.65788	-72.36592	397
+pumpuapa cereso	2	Nuevo Pumpuapa (Cereso)	2274	14.92562	-92.36533	316
+pumreang	1	Chaiya	3314	9.38625	99.19861	409
+pumriang	1	Chaiya	3314	9.38625	99.19861	409
+pumroy	1	Clinton	3627	40.92672	-81.6304	309
+pumuani	1	Pumwani	1569	-1.28316	36.84725	417
+pumuch	1	Pomuch	2284	20.13749	-90.17436	394
+pumunkey town	1	West Point	3619	37.53153	-76.79635	352
+pumwani	0	Pumwani	1569	-1.28316	36.84725	417
+pun	1	Pune	1369	18.51957	73.85535	649
+	2	Sai Ying Pun	1215	22.28998	114.14223	413
+pun khe chhi	1	Benxi	631	41.28861	123.765	594

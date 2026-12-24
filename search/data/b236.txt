@@ -1,0 +1,1280 @@
+#9b12d0181f73
+mueang surin	1	Surin	3379	14.88181	103.49364	467
+mueang tha bo	1	Tha Bo	3358	17.85003	102.58139	455
+mueang tha chin	1	Samut Sakhon	3388	13.54753	100.27362	480
+mueang tha sae	1	Tha Sae	3331	10.66461	99.17281	100
+mueang tha uthen	1	Tha Uthen	3378	17.57605	104.59906	100
+mueang thalang	1	Thalang	3317	8.03169	98.33408	100
+mueang thanyaburi	1	Thanyaburi	3380	14.02114	100.73433	100
+mueang tra	1	Kra Buri	3337	10.40429	98.77266	100
+mueang ubon ratchathani	1	Ubon Ratchathani	3355	15.23844	104.84866	509
+mueang udon thani	1	Udon Thani	3352	17.41567	102.78589	512
+mueang uthai thani	1	Uthai Thani	3333	15.37939	100.0245	435
+mueang uthumphon phisai	1	Kantharalak	3348	14.64056	104.64992	456
+	1	Uthumphon Phisai	3348	15.11161	104.14011	100
+mueang wang mai khon	1	Sawankhalok	3332	17.31597	99.83186	430
+mueang wapi pathum	1	Wapi Pathum	3346	15.84523	103.37678	401
+mueang wiang lo	1	Chun	3324	19.33695	100.13478	100
+mueang wiang sa	1	Wiang Sa	3314	8.63585	99.3666	408
+mueang yala	1	Yala	3365	6.53995	101.28128	497
+mueang yang	0	Mueang Yang	3347	15.4206	102.89282	100
+mueang yasothon	1	Yasothon	3363	15.79408	104.1451	434
+muebarak el kebir	1	Mubārak al Kabīr	1692	29.18979	48.08716	100
+muec	1	Moggio Udinese	1464	46.41083	13.20139	332
+muecheln	0	Mücheln	752	51.29688	11.80759	381
+muecka mikow	1	Mücka	745	51.31667	14.7	311
+muecka vald	1	Mücka	745	51.31667	14.7	311
+mueda	0	Mueda	2321	-11.66278	39.55056	444
+mueden	1	Müden	754	52.52771	10.36011	375
+mueden aller	1	Müden	754	52.52771	10.36011	375
+mueftueselim	0	Müftüselim	3451	39.79409	42.67863	296
+muegeln	0	Mügeln	745	51.23619	13.04567	369
+mueglitz	1	Mohelnice	732	49.77698	16.91946	400
+muehl	1	Muel	956	41.46633	-1.08503	306
+muehl rosin	0	Mühl Rosin	750	53.76383	12.21388	307
+muehlacker	0	Mühlacker	748	48.94754	8.83675	443
+muehlanger	0	Mühlanger	752	51.85	12.75	317
+muehlau	0	Mühlau	149	47.28333	11.4	375
+	1	Mühlau	745	50.9	12.76667	337
+muehlbach	1	Sebeş	2741	45.95646	23.571	444
+	1	Rio di Pusteria	1468	46.79658	11.66754	306
+muehlbach am hochkoenig	0	Mühlbach am Hochkönig	144	47.37746	13.12926	311
+muehlbach im pustertal	1	Rio di Pusteria	1468	46.79658	11.66754	306
+muehlbachl	0	Mühlbachl	149	47.13333	11.45	183
+muehlberg	0	Mühlberg	753	51.43453	13.22177	368
+muehlberg elbe	1	Mühlberg	753	51.43453	13.22177	368
+muehlberg ved elben	1	Mühlberg	753	51.43453	13.22177	368
+muehldorf	0	Mühldorf	747	48.2467	12.52155	425
+	0	Mühldorf	148	47.89689	13.95049	320
+	0	Mühldorf	147	46.86028	13.35361	298
+	0	Mühldorf	143	48.37432	15.34672	250
+muehldorf bei feldbach	0	Mühldorf bei Feldbach	145	46.93861	15.9075	330
+muehlebach	1	Zürich (Kreis 8) / Mühlebach	543	47.35727	8.55744	345
+muehleberg be	1	Mühleberg	540	46.95466	7.26102	344
+muehlehalde	0	Mühlehalde	543	47.28306	8.53386	309
+muehlen	0	Mühlen	145	47.03071	14.50848	248
+muehlen eichsen	0	Mühlen Eichsen	750	53.75775	11.25006	304
+muehlen in taufers	0	Mühlen in Taufers	1468	46.89926	11.94317	314
+muehlenbach	1	Muhlenbach	1818	49.63167	6.11917	310
+muehlenberg	0	Mühlenberg	754	52.34349	9.69084	387
+muehlethurnen	0	Mühlethurnen	540	46.81345	7.50881	311
+muehlgraben	0	Mühlgraben	146	46.8871	16.0386	259
+muehlhausen	0	Mühlhausen	744	51.20896	10.45275	458
+	1	Stuttgart Mühlhausen	748	48.84232	9.23028	412
+	1	Milevsko	736	49.45089	14.36	397
+	1	Mühlhausen	748	49.24861	8.72667	391	Karlsruhe Region
+muehlhausen ehingen	1	Mühlhausen-Ehingen	748	47.81102	8.81224	357
+muehlhausen thueringen	1	Mühlhausen	744	51.20896	10.45275	458
+muehlheim	1	Mühlheim am Main	746	50.11667	8.83333	446
+	1	Mühlheim am Bach	748	48.37863	8.69735	354
+muehlheim am main	0	Mühlheim am Main	746	50.11667	8.83333	446
+muehlheim an der donau	0	Mühlheim an der Donau	748	48.03122	8.88361	356
+muehltroff	0	Mühltroff	745	50.53919	11.92828	325
+muehlwald	1	Selva dei Molini	1468	46.89031	11.85832	269
+muehn	1	Muhen	542	47.33578	8.05536	354
+muehng nontһaburi	1	Mueang Nonthaburi	3389	13.86075	100.51477	541
+mueiga	1	Mweiga	1570	-0.31977	36.90194	356
+mueihausn	1	Mulhouse	1018	47.75205	7.32866	505
+mueka	1	Mweka	484	-4.85187	21.5595	491
+muel	0	Muel	956	41.46633	-1.08503	306
+muela	2	La Muela	956	41.58014	-1.11719	374
+	2	Castellar de la Muela	951	40.81902	-1.75932	171
+muelas de los caballeros	0	Muelas de los Caballeros	959	42.12843	-6.33719	241
+muelhausen	1	Mulhouse	1018	47.75205	7.32866	505
+muelheim	0	Mülheim	751	51.43218	6.87967	524	Düsseldorf District
+	0	Mülheim	751	50.96639	7.00384	432	Regierungsbezirk Köln
+muelheim am rhein	1	Mülheim	751	50.96639	7.00384	432	Regierungsbezirk Köln
+muelheim an der ruhr	1	Mülheim	751	51.43218	6.87967	524	Düsseldorf District
+muelheim kaerlich	0	Mülheim-Kärlich	749	50.3851	7.4989	402
+muelheim ruhr	1	Mülheim	751	51.43218	6.87967	524	Düsseldorf District
+muelle de los bueyes	0	Muelle de los Bueyes	2405	12.06999	-84.53503	356
+muellendorf	0	Müllendorf	146	47.83943	16.46258	319
+	0	Müllendorf	1818	49.68028	6.13	310
+muellerwis seilerwis	1	Greifensee / Müllerwis / Seilerwis	543	47.37042	8.68151	273
+muellheim	1	Müllheim	748	47.8082	7.63035	426
+muellheim dorf	1	Müllheim	553	47.60195	9.00357	340
+muellheim feldberg	0	Müllheim-Feldberg	748	47.77435	7.64142	327
+muellheim i sveits	1	Müllheim	553	47.60195	9.00357	340
+muellheim tg	1	Müllheim	553	47.60195	9.00357	340
+muellrose	0	Müllrose	753	52.24736	14.41794	365
+muelsen	1	Mülsen	745	50.75	12.56667	410
+muen	2	Na Muen	3369	18.18931	100.66047	100
+muenbic	1	Manbij	3273	36.52815	37.95495	500
+muenchberg	1	Münchberg	747	50.18952	11.78823	406
+muencheberg	0	Müncheberg	753	52.50704	14.13716	386
+muenchen	1	Munich	747	48.13743	11.57549	618
+muenchen gladbach	1	Mönchengladbach	751	51.18539	6.44172	542
+muenchenbernsdorf	0	Münchenbernsdorf	744	50.82114	11.93226	354
+muenchendorf	0	Münchendorf	143	48.03333	16.38333	351
+muenchengraetz	1	Mnichovo Hradiště	731	50.5272	14.97134	396
+muenchenwiler	0	Münchenwiler	540	46.91334	7.12556	100
+muenchhausen	0	Münchhausen	746	50.96081	8.71837	356
+muenchhausen am christenberg	1	Münchhausen	746	50.96081	8.71837	356
+muenchsteinach	0	Münchsteinach	747	49.63937	10.59502	317
+muenchweiler an der rodalb	0	Münchweiler an der Rodalb	749	49.21798	7.70295	348
+muenchwilen	0	Münchwilen	553	47.47719	8.99677	375
+muenchwilen i thurgau	1	Münchwilen	553	47.47719	8.99677	375
+muenchwilen tg	1	Münchwilen	553	47.47719	8.99677	375
+muenden	1	Hannoversch Münden	754	51.41505	9.65046	440
+muenegh	1	Munich	747	48.13743	11.57549	618
+mueng mukdahan	1	Mukdahan	3372	16.54531	104.72351	461
+muenhen	1	Munich	747	48.13743	11.57549	618
+muenih	1	Munich	747	48.13743	11.57549	618
+muenkendorf	1	Mekinje	3018	46.23333	14.61667	320
+muennerstadt	1	Münnerstadt	747	50.24636	10.20187	390
+muensing	1	Münsing	747	47.9	11.36667	361
+muensingen	1	Münsingen	748	48.41126	9.49704	416
+muenster	0	Münster	751	51.96236	7.62571	549
+	0	Münster	149	47.42164	11.83356	356
+	0	Muenster	3618	33.65177	-97.37641	321
+	1	Münster	746	49.92278	8.86778	415
+	1	Minster	3627	40.3931	-84.37606	346
+muenster nordrhein westf	1	Münster	751	51.96236	7.62571	549
+muenster sarmsheim	0	Münster-Sarmsheim	749	49.94341	7.89426	347
+muensterberg	1	Ziębice	2582	50.60122	17.04065	397
+muensterhausen	1	Münsterhausen	747	48.30973	10.455	332
+muensterlingen tg	1	Münsterlingen	553	47.63197	9.23271	339
+muenstermaifeld	0	Münstermaifeld	749	50.24638	7.36208	354
+muenstertal	1	Münstertal/Schwarzwald	748	47.85472	7.78417	372
+muenstertal black forest	1	Münstertal/Schwarzwald	748	47.85472	7.78417	372
+muenstertal schwarzwald	0	Münstertal/Schwarzwald	748	47.85472	7.78417	372
+muentschemier	0	Müntschemier	540	46.99548	7.14626	313
+muenzbach	0	Münzbach	148	48.26737	14.71009	306
+muenzenberg	0	Münzenberg	746	50.45346	8.7743	375
+muenzkirchen	0	Münzkirchen	148	48.48333	13.56667	328
+muer	0	Mu’er	624	29.80601	106.64439	436
+	0	Mu’er	613	34.56612	103.58545	397	Gannan Zangzu Zizhizhou
+	0	Mu’er	613	34.25702	104.34245	376	Longnan Shi
+muer xiang	1	Mu’er	613	34.56612	103.58545	397	Gannan Zangzu Zizhizhou
+muer zhen	1	Mu’er	624	29.80601	106.64439	436
+mueralt	1	Muralto	556	46.17323	8.80219	345
+muereasca	0	Muereasca	2742	45.18739	24.31562	342
+muereasca de jos	1	Muereasca	2742	45.18739	24.31562	342
+muermos	1	Los Muermos	594	-41.39556	-73.46237	390
+muersitali	0	Mürşitali	3461	40.02529	44.1328	318
+muersitpinar	0	Mürşitpınar	3486	36.903	38.34746	100
+muerto	1	Ignacio Pérez	2283	20.52043	-100.11233	325
+	2	San Ignacio Río Muerto	2287	27.41611	-110.24468	389
+	2	Fraile Muerto	3675	-32.51667	-54.53333	350
+muertos	2	Barrio Nuevo de los Muertos	2270	16.89278	-99.54389	307
+muerxiang	1	Mu’er	613	34.25702	104.34245	376	Longnan Shi
+muerzhofen	0	Mürzhofen	145	47.48333	15.38333	301
+muerzsteg	0	Mürzsteg	145	47.67556	15.49145	206
+muerzzuschlag	0	Mürzzuschlag	145	47.6066	15.67226	373
+muetarovo	1	Rupite	279	41.44245	23.24168	302
+muettersholz	1	Muttersholtz	1018	48.26761	7.53567	327
+muetzig	1	Mutzig	1018	48.53974	7.45594	380
+muey	2	El Muey	2288	20.50278	-103.22083	320
+muezaffarabad	1	Muzaffarābād	2567	34.37002	73.47082	586
+muezerskij	1	Muyezerskiy	2820	63.95758	31.98738	359
+muff	0	Muff	1327	55.06667	-7.26667	309
+muftuselim	0	Müftüselim	3451	39.79409	42.67863	296
+mufulira	0	Mufulira	3858	-12.54982	28.24071	523
+mufulire	1	Mufulira	3858	-12.54982	28.24071	523
+mufuma	0	Mufuma	99	-9.10708	17.04883	100
+mufumando dara	1	Muhmand Dara	20	34.24749	70.87218	384
+mufumbwe	0	Mufumbwe	3853	-13.13701	25.00653	441	13.14° S 25.01° E
+	0	Mufumbwe	3853	-13.68333	24.8	379	13.68° S 24.80° E
+mug	1	Mulegé	2297	26.89141	-111.9826	359
+muga	2	Sant Llorenç de la Muga	964	42.31976	2.78888	100
+muga de sayago	0	Muga de Sayago	959	41.38779	-6.19777	267
+mugadiccu	1	Mogadishu	3219	2.03711	45.34375	671
+mugadishu	1	Mogadishu	3219	2.03711	45.34375	671
+mugadiss	1	Mogadishu	3219	2.03711	45.34375	671
+mugala	0	Mugala	611	36.8545	81.66425	448
+mugala zhen	1	Mugala	611	36.8545	81.66425	448
+mugalivakkam	0	Mugalivakkam	1363	13.02054	80.16528	440
+mugan	1	Mughan	214	40.09902	48.81886	365
+	1	Hovtamej	87	40.18249	44.25383	301
+mugango	0	Mugango	3569	-1.68333	33.7	402
+mugardos	0	Mugardos	962	43.4604	-8.25507	374
+mugeda	1	Moheda	2934	57	14.56667	328
+mugello	2	Barberino di Mugello	1470	43.9993	11.23676	376
+	2	Luco Mugello	1470	44.00032	11.39611	315
+mugeln	0	Mügeln	745	51.23619	13.04567	369
+mugeni	0	Mugeni	2748	46.25	25.21667	376
+mugenshturm	1	Muggensturm	748	48.86667	8.28333	380
+muger	1	Mouguerre	1015	43.46874	-1.41655	364
+mugerr	1	Mouguerre	1015	43.46874	-1.41655	364
+mugerre	1	Mouguerre	1015	43.46874	-1.41655	364
+muggelheim	0	Müggelheim	755	52.41137	13.66403	351
+muggendorf	0	Muggendorf	143	47.91059	15.93533	255
+muggenshturm	1	Muggensturm	748	48.86667	8.28333	380
+muggensturm	0	Muggensturm	748	48.86667	8.28333	380
+muggia	0	Muggia	1464	45.60419	13.76754	404
+muggiano	0	Muggiano	1466	45.45073	9.07198	319
+muggiasca	2	Colla-Muggiasca	1466	45.98343	9.62277	273
+muggio	0	Muggiò	1466	45.58878	9.22784	437
+	1	Muggia	1464	45.60419	13.76754	404
+muggleswick	0	Muggleswick	1038	54.83333	-1.93333	100
+mughaiyir	1	Al Mughayyir	2669	32.0192	35.34783	337	32.02° N 35.35° E
+	1	Al Mughayyir	2669	32.42228	35.38476	334	32.42° N 35.38° E
+	1	Al Mughayyir	1502	31.40634	35.77083	100
+mughal bhim	1	Jati	2566	24.35492	68.26732	396
+mughal sarai	1	Pandit Deen Dayal Upadhyaya Nagar	1366	25.28307	83.11968	504
+mughalabad	0	Mughalabad	2564	33.89731	73.42545	370
+mughalbhin	1	Jati	2566	24.35492	68.26732	396
+mughalla	1	Mugala	611	36.8545	81.66425	448
+mughan	0	Mughan	214	40.09902	48.81886	365
+mughar	1	Maghār	1331	32.88888	35.40831	437
+mughayyir	1	Al Mughayyir	1502	31.40634	35.77083	100
+	2	Al Mughayyir	2669	32.0192	35.34783	337	32.02° N 35.35° E
+	2	Al Mughayyir	2669	32.42228	35.38476	334	32.42° N 35.38° E
+mughla	1	Muğla	3470	37.21807	28.3665	497
+mughlah	1	Muğla	3470	37.21807	28.3665	497
+mughlon	1	Mug‘lon Shahar	3690	38.91878	65.41217	100
+mughni	0	Mughni	90	40.31198	44.36671	308
+mughraqah	2	Al Mughrāqah	2668	31.46587	34.41208	381
+mugi	0	Mugi	2819	42.29944	47.42077	353
+	1	Mugiura	1527	33.66585	134.42293	357
+mugia	0	Mugia	962	43.10414	-9.21791	368
+mugina	0	Mugina	2862	-2.1057	29.9417	427
+muginis	1	Mougins	1026	43.60068	6.99523	428
+mugiqui	1	Prata	359	-7.69083	-37.08028	359
+mugiura	0	Mugiura	1527	33.66585	134.42293	357
+mugkhalsarai	1	Pandit Deen Dayal Upadhyaya Nagar	1366	25.28307	83.11968	504
+mugla	0	Muğla	3470	37.21807	28.3665	497
+muglad	1	Al Mijlad	2926	11.03333	27.73333	461
+muglish	1	Maglizh	295	42.6	25.55	356
+muglitz	1	Mohelnice	732	49.77698	16.91946	400
+mugliz	1	Maglizh	295	42.6	25.55	356
+muglizh	1	Maglizh	295	42.6	25.55	356
+muglon	1	Mug‘lon Shahar	3690	38.91878	65.41217	100
+muglon shahar	0	Mug‘lon Shahar	3690	38.91878	65.41217	100
+mugma	0	Mugma	1389	23.77015	86.72746	351
+mugnano del cardinale	0	Mugnano del Cardinale	1461	40.94248	14.6361	373
+mugnano di napoli	0	Mugnano di Napoli	1461	40.90936	14.20984	453
+mugnano e napule	1	Mugnano di Napoli	1461	40.90936	14.20984	453
+mugni	1	Mughni	90	40.31198	44.36671	308
+mugnone	2	Pian di Mugnone	1470	43.8181	11.29585	307
+mugon	1	Mougon	1015	46.29527	-0.28708	323
+mugongomanga	0	Mugongomanga	308	-3.4693	29.5451	351
+mugron	0	Mugron	1015	43.74982	-0.75239	318
+muguatsyao	1	Xiyan	623	26.61639	110.47361	349
+mugueta	1	Villa Mugueta	119	-33.31129	-61.05515	345
+mugumu	0	Mugumu	3569	-1.85	34.7	446
+mugun	0	Mugun	2844	54.47143	100.24831	312
+mugur aksy	0	Mugur-Aksy	2848	50.38072	90.43739	360
+muh	1	Marsá Maţrūḩ	911	31.3529	27.23725	525
+muh hasan	0	Mūḩ Ḩasan	3268	35.23349	40.3166	100
+muha	1	Mocha	3809	13.31814	43.24991	423
+muhacir	1	Doğanşehir	3464	38.08574	37.87116	417
+muhacirkoy	1	Yenidoğan	3477	37.72144	27.38987	369
+muhajiran	1	Mohājerān	1433	35.07624	48.61632	387
+muhalich	1	Karacabey	3483	40.21323	28.3612	465
+muhambal	0	Muḩambal	3275	35.78735	36.4721	100
+muhamma	0	Muhamma	1379	9.60886	76.36083	441
+muhammad	2	Usta Muhammad	2568	28.17723	68.04367	481
+	2	Umm Şalāl Muḩammad	2725	25.41524	51.40647	447
+	2	Kot Ghulam Muhammad	2564	32.33311	74.54694	432
+muhammad agha	1	Muḩammad Āghah Wuluswālī	47	34.21422	69.10026	100
+muhammad aghah wuluswali	0	Muḩammad Āghah Wuluswālī	47	34.21422	69.10026	100
+muhammad khan	2	Tando Muhammad Khan	2566	25.12384	68.53677	506
+muhammad moryal sahito jo goth	0	Muhammad Moryal Sahito Jo Goth	2566	27.16825	68.40328	318
+muhammad pur	0	Muhammad Pur	2564	30.71015	73.01782	415
+muhammad sa adi	1	Moḩammad Şāleḩī	1440	29.6453	50.6113	318
+muhammad saaid	1	Moḩammad Şāleḩī	1440	29.6453	50.6113	318
+muhammad salehi	1	Moḩammad Şāleḩī	1440	29.6453	50.6113	318
+muhammadabad	0	Muhammadābād	1366	25.61907	83.75576	452	Ghazipur
+	0	Muhammadābād	1366	26.03404	83.38114	438	Mau
+	0	Muhammadābād	1366	27.30895	79.43252	435	Ferrukhabad
+	1	Dargaz	1427	37.44447	59.10809	457
+	1	Moḩammadābād	1439	28.66877	59.07341	100
+	1	Moḩammadābād	1447	30.88546	61.46303	100
+muhammadi	1	Moḩammadī	1447	27.3167	62.3796	375
+muhammadiar	1	Moḩammad Yār	1422	36.9861	45.5169	397
+muhammadiyeh	1	Moḩammadīyeh	1428	32.81999	51.00345	314
+muhammadpur	1	Mohammadpur	252	24.89843	88.52844	572
+muhammed ali barrage	1	Al Qanāţir al Khayrīyah	914	30.19327	31.13703	492
+muhammediye	1	Mohammedia	1902	33.68607	-7.38298	536
+muhammerah	1	Khorramshahr	1417	30.44079	48.18428	552
+muhanbal	1	Muḩambal	3275	35.78735	36.4721	100
+muhanga	0	Muhanga	2862	-2.02269	29.70691	492
+muhange	1	Muhanga	2862	-2.02269	29.70691	492
+muhanmado aga vurosuwari	1	Muḩammad Āghah Wuluswālī	47	34.21422	69.10026	100
+muhanundp	1	Daulatpur	1385	25.32605	88.32989	388
+muhardeh	1	Maharda	3265	35.2479	36.5725	425
+muharrak	1	Al Muharraq	302	26.25722	50.61194	525
+muharram	1	Mukharram al Fawqānī	3274	34.81521	37.08677	396
+muharraq	1	Al Muharraq	302	26.25722	50.61194	525
+muharraq town	1	Al Muharraq	302	26.25722	50.61194	525
+muharrem	1	Mukharram al Fawqānī	3274	34.81521	37.08677	396
+muharremsah	0	Muharremşah	3504	41.3635	32.19567	303
+muhasan	1	Mūḩ Ḩasan	3268	35.23349	40.3166	100
+muhassan	1	Mūḩ Ḩasan	3268	35.23349	40.3166	100
+muhdal	0	Muhdal	1383	31.68644	74.95124	359
+muhe	0	Muhe	613	35.02337	106.13488	422
+muhen	0	Muhen	542	47.33578	8.05536	354
+muherr	1	Fushë-Muhurr	73	41.67972	20.33139	100
+muheza	0	Muheza	3570	-5.16667	38.78333	430
+muhinga	1	Muyinga	316	-2.8451	30.3414	417
+muhl	2	Haslach an der Mühl	148	48.5757	14.03984	325
+muhl rosin	0	Mühl Rosin	750	53.76383	12.21388	307
+muhlacker	0	Mühlacker	748	48.94754	8.83675	443
+muhlanger	0	Mühlanger	752	51.85	12.75	317
+muhlau	0	Mühlau	149	47.28333	11.4	375
+	0	Mühlau	745	50.9	12.76667	337
+muhlbach	1	Sebeş	2741	45.95646	23.571	444
+	1	Mühlbach am Hochkönig	144	47.37746	13.12926	311
+	1	Rio di Pusteria	1468	46.79658	11.66754	306
+	2	Rieschweiler-Mühlbach	749	49.23333	7.5	334
+muhlbach am hochkonig	0	Mühlbach am Hochkönig	144	47.37746	13.12926	311
+muhlbach im pustertal	1	Rio di Pusteria	1468	46.79658	11.66754	306
+muhlbachl	0	Mühlbachl	149	47.13333	11.45	183
+muhlberg	0	Mühlberg	753	51.43453	13.22177	368
+muhlberg elbe	1	Mühlberg	753	51.43453	13.22177	368
+muhlberg ved elben	1	Mühlberg	753	51.43453	13.22177	368
+muhldorf	0	Mühldorf	747	48.2467	12.52155	425
+	0	Mühldorf	148	47.89689	13.95049	320
+	0	Mühldorf	147	46.86028	13.35361	298
+	0	Mühldorf	143	48.37432	15.34672	250
+	1	Mühldorf bei Feldbach	145	46.93861	15.9075	330
+muhldorf am inn	1	Mühldorf	747	48.2467	12.52155	425
+muhldorf bei feldbach	0	Mühldorf bei Feldbach	145	46.93861	15.9075	330
+muhlebach	1	Zürich (Kreis 8) / Mühlebach	543	47.35727	8.55744	345
+	2	Wädenswil / Leihof-Mühlebach	543	47.22364	8.67149	296
+muhleberg	0	Mühleberg	540	46.95466	7.26102	344
+muhleberg be	1	Mühleberg	540	46.95466	7.26102	344
+muhlehalde	0	Mühlehalde	543	47.28306	8.53386	309
+muhlen	0	Mühlen	145	47.03071	14.50848	248
+muhlen eichsen	0	Mühlen Eichsen	750	53.75775	11.25006	304
+muhlen in taufers	0	Mühlen in Taufers	1468	46.89926	11.94317	314
+muhlenbach	0	Mühlenbach	748	48.25	8.11667	323
+	0	Muhlenbach	1818	49.63167	6.11917	310
+muhlenberg	0	Mühlenberg	754	52.34349	9.69084	387
+muhlenberg park	0	Muhlenberg Park	3639	40.38482	-75.94132	316
+muhlethurnen	0	Mühlethurnen	540	46.81345	7.50881	311
+muhlgraben	0	Mühlgraben	146	46.8871	16.0386	259
+muhlhausen	0	Mühlhausen	744	51.20896	10.45275	458
+	0	Mühlhausen	748	49.24861	8.72667	391	Karlsruhe Region
+	0	Mühlhausen	747	49.75443	10.77563	324
+	0	Mühlhausen	748	48.57661	9.65733	302	Regierungsbezirk Stuttgart
+	1	Stuttgart Mühlhausen	748	48.84232	9.23028	412
+	1	Milevsko	736	49.45089	14.36	397
+	1	Nelahozeves	731	50.26148	14.29881	335
+	1	Młynary	2578	54.1869	19.72149	326
+muhlhausen ehingen	0	Mühlhausen-Ehingen	748	47.81102	8.81224	357
+muhlhausen thuringen	1	Mühlhausen	744	51.20896	10.45275	458
+muhlheim	1	Mühlheim am Main	746	50.11667	8.83333	446
+	1	Mühlheim an der Donau	748	48.03122	8.88361	356
+	1	Mühlheim am Bach	748	48.37863	8.69735	354
+muhlheim am bach	0	Mühlheim am Bach	748	48.37863	8.69735	354
+muhlheim am main	0	Mühlheim am Main	746	50.11667	8.83333	446
+muhlheim an der donau	0	Mühlheim an der Donau	748	48.03122	8.88361	356
+muhlhofen	2	Uhldingen-Mühlhofen	748	47.73333	9.25	390
+muhlingen	0	Mühlingen	748	47.91667	9.01667	338
+muhlkreis	2	Hagenberg im Mühlkreis	148	48.36788	14.51689	328
+	2	Aigen im Mühlkreis	148	48.64578	13.97109	327
+	2	Lembach im Mühlkreis	148	48.49517	13.89513	314
+	2	Sankt Martin im Mühlkreis	148	48.41553	14.03821	312
+	2	Neumarkt im Mühlkreis	148	48.42818	14.48444	311
+	2	Rainbach im Mühlkreis	148	48.55758	14.47449	302
+	2	Reichenau im Mühlkreis	148	48.45704	14.34875	294
+	2	Allerheiligen im Mühlkreis	148	48.30215	14.65061	262
+	2	Sankt Gotthard im Mühlkreis	148	48.3802	14.13185	252
+	2	Ottenschlag im Mühlkreis	148	48.46632	14.38471	232
+	2	Haibach im Mühlkreis	148	48.44429	14.34411	190
+	2	Sonnberg im Mühlkreis	148	48.4608	14.31167	100
+muhltroff	0	Mühltroff	745	50.53919	11.92828	325
+muhlwald	1	Selva dei Molini	1468	46.89031	11.85832	269
+muhmand dara	0	Muhmand Dara	20	34.24749	70.87218	384
+muhoroni	0	Muhoroni	1586	-0.15816	35.19645	418
+muhororo	0	Muhororo	3615	0.93806	30.75944	320
+muhorro	0	Muhorro	3615	0.91513	30.75078	444
+muhos	0	Muhos	981	64.80798	25.99314	392	64.81° N 25.99° E
+	0	Muhos	981	64.76667	26.1	100	64.77° N 26.10° E
+muhospera	1	Muhos	981	64.76667	26.1	100	64.77° N 26.10° E
+muhr	0	Muhr	144	47.09893	13.49756	100
+	1	Muhr am See	747	49.15445	10.71845	334
+muhr am see	0	Muhr am See	747	49.15445	10.71845	334
+muhradah	1	Maharda	3265	35.2479	36.5725	425
+muhtolovo	1	Mukhtolovo	2810	55.46751	43.19973	366
+muhu	1	Liiva	905	58.60194	23.24694	100
+muhur	1	Fushë-Muhurr	73	41.67972	20.33139	100
+muhuri	1	Fushë-Muhurr	73	41.67972	20.33139	100
+muhurr	1	Fushë-Muhurr	73	41.67972	20.33139	100
+muhurraq	1	Al Muharraq	302	26.25722	50.61194	525
+muhuru	0	Muhuru	1584	-0.99862	34.09614	369
+mui	1	Mouy	1016	49.31535	2.31954	375
+mui chiu chhi	1	Meizhou	634	24.28859	116.11768	600
+mui ciu	1	Meizhou	634	24.28859	116.11768	600
+mui ne	0	Mui Ne	3752	10.93314	108.28327	470
+mui wo	1	Mui Wo Kau Tsuen	1199	22.26886	113.98609	374
+mui wo kau tsuen	0	Mui Wo Kau Tsuen	1199	22.26886	113.98609	374
+muiden	0	Muiden	2409	52.33	5.06944	387
+muiderberg	0	Muiderberg	2409	52.32583	5.12083	324
+muides	1	Muides-sur-Loire	1019	47.66958	1.52694	308
+muides sur loire	0	Muides-sur-Loire	1019	47.66958	1.52694	308
+muie	0	Muié	96	-14.35605	20.41184	100
+muiga	1	Mweiga	1570	-0.31977	36.90194	356
+muihausn	1	Mulhouse	1018	47.75205	7.32866	505
+muika	1	Muikamachi	1513	37.06667	138.88333	446
+muikamachi	0	Muikamachi	1513	37.06667	138.88333	446
+muile	1	Isle Of Mull	1039	56.44703	-5.77404	343
+muileann an tsiain	1	Sion Mills	1040	54.78752	-7.47276	335
+muileann dhaibhidh	1	Milngavie	1039	55.94071	-4.32311	411
+muileann gcearr	2	An Muileann gCearr	1329	53.52466	-7.3385	436
+muileann na buaise	1	Bushmills	1040	55.20493	-6.51918	312
+muiluk	1	Wuchuan	634	21.45713	110.76591	596
+muimans	1	Moimacco	1464	46.09145	13.3727	311
+muinak	1	Mŭynoq	3687	43.76833	59.02139	413
+muinchille	1	Cootehill	1327	54.0725	-7.08194	327
+muine bheag	1	Bagenalstown	1329	52.70031	-6.96181	345
+muineachan	1	Monaghan	1327	54.24589	-6.97098	390
+muinebeag	1	Bagenalstown	1329	52.70031	-6.96181	345
+muinha	0	Muinha	109	-11.86434	17.51437	100
+muinos	1	San Pedro de Muiños	962	41.95359	-7.97805	329
+muir	2	Head of Muir	1039	56.00623	-3.91358	324
+muir of ord	0	Muir of Ord	1039	57.51976	-4.45939	342
+muirhead	0	Muirhead	1039	56.5	-3.06667	319	Angus
+	0	Muirhead	1039	55.89803	-4.1058	315	North Lanarkshire
+	0	Muirhead	153	-12.35863	130.89352	308
+muirhead of liff	1	Muirhead	1039	56.5	-3.06667	319	Angus
+muirkirk	0	Muirkirk	1039	55.52272	-4.06551	319
+muisne	0	Muisne	874	0.61045	-80.0186	413
+muitos capoes	0	Muitos Capões	380	-28.31417	-51.18167	346
+muizen	0	Muizen	255	51.01111	4.51427	373
+muizenberg	0	Muizenberg	3842	-34.09702	18.47969	457
+muizon	0	Muizon	1018	49.27499	3.89083	337
+muja	1	Mga	2826	59.75	31.06667	398
+mujash	1	Mūchesh	1423	35.05726	47.15235	353
+mujejaervi	1	Muyezerskiy	2820	63.95758	31.98738	359
+mujejarvi	1	Muyezerskiy	2820	63.95758	31.98738	359
+mujeres	1	Isla Mujeres	2279	21.23114	-86.73105	410
+	2	Zona Urbana Ejido Isla Mujeres	2279	21.22472	-86.85361	343
+	2	Punta de Mujeres	952	29.1466	-13.44761	305
+mujezerskij	1	Muyezerskiy	2820	63.95758	31.98738	359
+mujia	0	Mujia	610	22.991	99.63453	421
+mujiauesi	1	Djoyézi	1640	-12.30587	43.77425	332
+mujiayingzi	0	Mujiayingzi	636	42.11667	118.78333	478
+mujib city	1	Dhaka	249	23.7104	90.40744	732
+mujiliv	1	Muzhyliv	3596	49.3068	25.09994	318
+mujinga	1	Muyinga	316	-2.8451	30.3414	417
+mujiqui	1	Prata	359	-7.69083	-37.08028	359
+mujnak	1	Mŭynoq	3687	43.76833	59.02139	413
+mujne	1	Mui Ne	3752	10.93314	108.28327	470
+mujnokˌ	1	Mŭynoq	3687	43.76833	59.02139	413
+mujron le kaptif	1	Mouilleron-le-Captif	1021	46.72034	-1.45937	358
+mujum	1	Muchun	3392	39.88148	69.18219	444
+mujungan	1	Munjungan	1291	-8.3031	111.5786	100
+mujur	0	Mujur	1305	-8.7617	116.3548	100
+mujyliv	1	Muzhyliv	3596	49.3068	25.09994	318
+muk	1	Mukdahan	3372	16.54531	104.72351	461
+muka	1	Mukō	1523	34.96545	135.70415	475
+	1	Mukah	2309	2.89435	112.09145	452
+mukaceve	1	Mukachevo	3599	48.44248	22.718	493
+mukacevo	1	Mukachevo	3599	48.44248	22.718	493
+mukacheve	1	Mukachevo	3599	48.44248	22.718	493
+mukachevo	0	Mukachevo	3599	48.44248	22.718	493
+mukaczewo	1	Mukachevo	3599	48.44248	22.718	493
+mukah	0	Mukah	2309	2.89435	112.09145	452
+mukai awagasaki	0	Mukai-awagasaki	1541	36.63246	136.63726	442
+mukaiengaru	1	Engaru	1551	44.0481	143.54548	428
+mukairas	1	Mukayrās	3804	13.94427	45.67074	100
+mukala	1	Mukalla	3803	14.54248	49.12424	577
+mukalla	0	Mukalla	3803	14.54248	49.12424	577
+mukamira	0	Mukamira	2863	-1.61112	29.49687	428
+mukamura	1	Mukamira	2863	-1.61112	29.49687	428
+mukand pur	1	Mukandpur	1393	28.73944	77.18315	476
+mukandgarh	0	Mukandgarh	1375	27.95208	75.22431	427
+mukandpur	0	Mukandpur	1393	28.73944	77.18315	476
+mukar	1	Muqêr	21	32.82009	67.76934	100
+mukarov	0	Mukařov	731	49.99115	14.74155	312
+mukarramatpur	1	Sikhera	1366	28.86172	77.57077	370
+mukarschow	1	Mukařov	731	49.99115	14.74155	312
+mukasi pidariyur	0	Mukāsi Pidāriyūr	1363	11.19554	77.60271	415
+mukatschewe	1	Mukachevo	3599	48.44248	22.718	493
+mukatschewo	1	Mukachevo	3599	48.44248	22.718	493
+mukawa	0	Mukawa	1551	42.57194	141.92639	388
+mukayras	0	Mukayrās	3804	13.94427	45.67074	100
+mukayris	1	Mukayrās	3804	13.94427	45.67074	100
+mukdahan	0	Mukdahan	3372	16.54531	104.72351	461
+mukdaharn	1	Mukdahan	3372	16.54531	104.72351	461
+mukdakhan	1	Mukdahan	3372	16.54531	104.72351	461
+mukdatarn	1	Mukdahan	3372	16.54531	104.72351	461
+mukden	1	Shenyang	631	41.79222	123.43278	696
+mukeibileh	1	Muqeibila	1331	32.51423	35.29622	367
+mukeiras	1	Mukayrās	3804	13.94427	45.67074	100
+mukella	1	Mukalla	3803	14.54248	49.12424	577
+muken	1	Muquén	2274	16.80641	-92.61006	317
+muker	1	Muqêr	21	32.82009	67.76934	100
+mukerian	0	Mukeriān	1383	31.95394	75.61716	447
+mukes	1	Umm Qays	1496	32.65348	35.68457	363
+mukh kampul	0	Mukh Kampul	1617	11.73577	104.97713	100
+mukha	1	Mocha	3809	13.31814	43.24991	423
+mukhalii	1	Kiten	271	43.08333	27.31667	305
+mukhammad aga volosvali	1	Muḩammad Āghah Wuluswālī	47	34.21422	69.10026	100
+mukhammad agaly volosvali	1	Muḩammad Āghah Wuluswālī	47	34.21422	69.10026	100
+mukhan	1	Tsovazard	85	40.4751	45.05011	331
+mukharram al fawqani	0	Mukharram al Fawqānī	3274	34.81521	37.08677	396
+mukharram fawqani	1	Mukharram al Fawqānī	3274	34.81521	37.08677	396
+mukharram fokani	1	Mukharram al Fawqānī	3274	34.81521	37.08677	396
+mukhayam yarmouk	1	al-Yarmūk	3277	33.4699	36.3018	500
+mukhayla	0	Mukhaylá	1871	32.16005	22.27845	325
+mukhayyam al yarmuk	1	al-Yarmūk	3277	33.4699	36.3018	500
+mukheda	1	Moheda	2934	57	14.56667	328
+mukhen	0	Mukhen	2854	48.19781	136.12428	367
+mukher	0	Mukher	1369	18.70636	77.36795	446
+mukhi	2	Jawāla Mukhi	1368	31.87456	76.32013	373
+mukhiguda	0	Mukhiguda	1387	19.44019	82.85051	379
+mukhija	1	Mugia	962	43.10414	-9.21791	368
+mukhili	1	Mukhaylá	1871	32.16005	22.27845	325
+mukhmand dara	1	Muhmand Dara	20	34.24749	70.87218	384
+mukhmas	1	Mikhmās	2669	31.8721	35.27596	317
+mukhmel pur	1	Mukmelpur	1393	28.79177	77.16296	369
+mukhmerpur	1	Mukmelpur	1393	28.79177	77.16296	369
+mukho	1	Namsa	1675	35.93333	127.05	437
+mukhor shibar	1	Mukhorshibir’	2849	51.04986	107.82997	374
+mukhor shibir	1	Mukhorshibir’	2849	51.04986	107.82997	374
+mukhor shigir	1	Mukhorshibir’	2849	51.04986	107.82997	374
+mukhorshibir	0	Mukhorshibir’	2849	51.04986	107.82997	374
+mukhos	1	Muhos	981	64.80798	25.99314	392	64.81° N 25.99° E
+	1	Muhos	981	64.76667	26.1	100	64.77° N 26.10° E
+mukht	1	Mokht	1447	26.15027	60.10385	322
+mukht e pain	1	Mokht	1447	26.15027	60.10385	322
+mukhtar	2	Qaryat ‘Umar al Mukhtār	1872	32.62978	21.67651	391
+mukhtariyat	1	Muxtariyyat	208	40.81866	46.10508	349
+mukhtolava	1	Mukhtolovo	2810	55.46751	43.19973	366
+mukhtolovo	0	Mukhtolovo	2810	55.46751	43.19973	366
+mukhtuya	1	Lensk	2851	60.72383	114.93447	437
+mukilteo	0	Mukilteo	3663	47.94454	-122.30458	433
+mukim 1	1	Kampung Pantai Aceh	2305	5.41569	100.19585	363
+mukim 10	1	Relau	2305	5.33096	100.28296	427
+mukim 11	1	Kampung Teluk Kumbar	2305	5.289	100.247	433
+mukim 12	1	Bayan Lepas	2305	5.29992	100.26052	512
+mukim 13	1	Paya Terubong	2305	5.37278	100.27972	536
+mukim 2	1	Teluk Bahang	2305	5.45834	100.21541	341
+mukim 3	1	Kampung Sungai Rusa	2305	5.38193	100.21729	329
+mukim 4	1	Batu Hitam	2305	5.38961	100.23262	355
+mukim 5	1	Balik Pulau	2305	5.34916	100.23938	437
+mukim 6	1	Kampung Pondok Upih	2305	5.33733	100.23247	389
+mukim 6 daerah barat daya	1	Kampung Pondok Upih	2305	5.33733	100.23247	389
+mukim 8	1	Kampung Pasir Panjang	2305	5.29823	100.18454	316
+mukim 8 bukit pasir panjang	1	Kampung Pasir Panjang	2305	5.29823	100.18454	316
+mukim 9	1	Bukit Gemuroh	2305	5.29775	100.21147	424
+mukim b	1	Kampong Sungai Rusa	2305	5.38333	100.21667	345
+mukim c	1	Permatang Pasir	2305	5.41628	100.43864	339
+	1	Kampung Permatang Pasir	2305	5.37237	100.21089	339
+mukim penyabong	1	Penyabong	2303	1.63109	104.1469	309
+mukim pulai	0	Mukim Pulai	2303	1.53333	103.66667	570
+mukim tioman	0	Mukim Tioman	2303	2.7825	104.17	328
+mukingo	0	Mukingo	2861	-1.5394	29.5558	420
+mukiwa	1	Moquegua	2506	-17.19747	-70.93587	484
+mukkudal	0	Mukkūdal	1363	8.74312	77.5225	418
+mukkuvartura	2	Manakkudi Mukkuvartura	1363	8.09006	77.48141	361
+mukmelpur	0	Mukmelpur	1393	28.79177	77.16296	369
+muko	0	Mukō	1523	34.96545	135.70415	475
+mukolla	1	Mukalla	3803	14.54248	49.12424	577
+mukomuko	0	Mukomuko	1323	-2.5689	101.1118	100
+mukonda	1	Muconda	93	-10.59236	21.31805	390
+mukondapalli	0	Mūkondapalli	1363	12.75142	77.80169	459
+mukono	0	Mukono	3614	0.35333	32.75528	528
+mukope	1	Mucope	106	-16.38632	14.88779	100
+mukpo	1	Namsa	1675	35.93333	127.05	437
+mukran	1	Großräschen	753	51.5876	14.01093	406
+mukronas	1	Mouscron	256	50.74497	3.20639	472
+muks	1	Bahçesaray	3492	38.1246	42.79825	357
+muksha kitajgorodska	1	Muksha Kytaihorodska	3603	48.6701	26.61628	334
+muksha kitaygorod	1	Muksha Kytaihorodska	3603	48.6701	26.61628	334
+muksha kitaygorodskaya	1	Muksha Kytaihorodska	3603	48.6701	26.61628	334
+muksha kytaihorodska	0	Muksha Kytaihorodska	3603	48.6701	26.61628	334
+mukshy	1	Mokshan	2809	53.4365	44.61322	407
+muksi	1	Mouxy	1020	45.68399	5.93538	293
+muksupip	1	Muxupip	2278	21.04295	-89.3297	338
+muktadija	1	Al Miqdādīyah	1407	33.97861	44.93694	519
+muktafi billah shah	2	Bandar Al-Muktafi Billah Shah	2304	4.6111	103.2092	377
+muktagacha	0	Muktāgācha	251	24.76484	90.25698	439
+muktagachha	1	Muktāgācha	251	24.76484	90.25698	439
+muktsar	0	Muktsar	1383	30.47426	74.5166	507
+mukuba	1	Mocuba	2320	-16.8375	36.98556	529
+mukuki	1	Keringet	1572	-0.46758	35.68185	368
+mukultio	1	Mukilteo	3663	47.94454	-122.30458	433
+mukur	1	Fushë-Muhurr	73	41.67972	20.33139	100
+	1	Muqêr	21	32.82009	67.76934	100
+mukuri	1	Mucuri	369	-18.08639	-39.55083	463
+mukurwe ini	0	Mukurwe-ini	1570	-0.56092	37.04759	381
+mukus	1	Umm Qays	1496	32.65348	35.68457	363
+	1	Bahçesaray	3492	38.1246	42.79825	357
+mukusso	1	Mucusso	95	-18.02078	21.42566	100
+mukusu	1	Mucusso	95	-18.02078	21.42566	100
+mukwamba	1	Cuamba	2323	-14.80306	36.53722	496
+mukwonago	0	Mukwonago	3647	42.86668	-88.33343	389
+mul	0	Mūl	1369	20.06987	79.67826	441
+mula	0	Mula	950	38.04095	-1.49014	423
+	2	La Mula	3712	8.57084	-70.37524	100
+muladbucad	0	Muladbucad	2559	13.2389	123.6057	360
+muladbukad	1	Muladbucad	2559	13.2389	123.6057	360
+mulagumudu	1	Mulakumūd	1363	8.26809	77.28599	429
+mulaguntapadu	0	Mūlaguntapādu	1371	15.26405	80.01956	385
+mulaidja	1	Mulayjah	2869	27.27103	48.42419	372
+mulaija	1	Mulayjah	2869	27.27103	48.42419	372
+mulaikaraipatti	1	Mūlaikkaraippatti	1363	8.54541	77.76792	405
+mulaikkaraippatti	0	Mūlaikkaraippatti	1363	8.54541	77.76792	405
+mulakuddu	0	Mulakuddu	1371	17.91609	83.4488	366
+mulakumud	0	Mulakumūd	1363	8.26809	77.28599	429
+mulala	1	Molalla	3665	45.14734	-122.57703	395
+mulalo	0	Mulaló	872	-0.78064	-78.57534	100
+mulambin	0	Mulambin	154	-23.18755	150.78933	303
+mulamthuruthy	0	Mulamthuruthy	1379	9.90032	76.38701	441
+mulan	0	Mulan	638	45.94711	128.03727	100
+mulan xian	1	Mulan	638	45.94711	128.03727	100
+mulanay	0	Mulanay	2557	13.52222	122.40417	388
+mulanje	0	Mulanje	2265	-16.03163	35.5	422
+mulanpur	0	Mulānpur	1383	30.79997	76.74358	379
+mulanur	0	Mūlanūr	1363	10.79426	77.7115	418
+mulappilangad	1	Muluppilagadu	1379	11.79788	75.45111	438
+mulappilangal	1	Muluppilagadu	1379	11.79788	75.45111	438
+mulas	2	Mansilla de las Mulas	959	42.49886	-5.41738	327
+mulatiere	2	La Mulatière	1020	45.72818	4.81213	386
+mulato	2	Jardim do Mulato	367	-6.09889	-42.63028	362
+	2	Palo Mulato	2281	18.02114	-93.7764	315
+mulatos	2	Oriente 6ta. Sección (Los Mulatos)	2281	18.16722	-93.23583	315
+mulatupo	0	Mulatupo	2487	8.94672	-77.7508	312
+mulatupo sasardi	1	Mulatupo	2487	8.94672	-77.7508	312
+mulauin	0	Mulauin	2557	13.86667	121.01667	342
+mulaut	2	Kampong Mulaut	345	4.86667	114.83333	378
+mulavukad	0	Mulavukad	1379	10.0136	76.26306	434
+mulawin	1	Mulauin	2557	13.86667	121.01667	342
+mulayda	2	Al Mulaydā’	2867	26.31781	43.78527	384
+mulayh	0	Mulayḩ	1504	31.58517	35.80716	100
+mulayhah	1	Al Mulayḩah	3269	33.48522	36.37561	100
+mulayjah	0	Mulayjah	2869	27.27103	48.42419	372
+mulazzano	0	Mulazzano	1466	45.37237	9.39765	350
+mulazzo	0	Mulazzo	1470	44.31564	9.89101	232
+mulazzo lunigania	1	Mulazzo	1470	44.31564	9.89101	232
+mulbagal	0	Mulbāgal	1370	13.16352	78.39346	476
+mulbarton	0	Mulbarton	1038	52.55913	1.23327	352
+mulberi	1	Mulberry	3621	27.8953	-81.97342	360
+mulberry	0	Mulberry	3621	27.8953	-81.97342	360
+	0	Mulberry	3627	39.19339	-84.24216	352
+	0	Mulberry	3636	36.23958	-81.18064	337
+	0	Mulberry	3630	35.50064	-94.05159	322
+	0	Mulberry	3622	40.34448	-86.66528	310
+mulberry fields	1	North Wilkesboro	3636	36.15847	-81.14758	363
+	1	Wilkesboro	3636	36.14596	-81.16064	355
+mulchen	0	Mulchén	584	-37.71893	-72.24099	444
+mulda	0	Mulda	745	50.80789	13.41477	347
+mulda randeck	1	Mulda	745	50.80789	13.41477	347
+mulda sachsen	1	Mulda	745	50.80789	13.41477	347
+muldenstein	0	Muldenstein	752	51.67192	12.34548	334
+muldersdriseloop	0	Muldersdriseloop	3841	-26.03673	27.83798	318
+muldia	1	Multia	993	62.41667	24.78333	314
+muldrow	0	Muldrow	3638	35.4062	-94.59883	352
+mule camp springs	1	Gainesville	3632	34.29788	-83.82407	459
+muleba	0	Muleba	3575	-1.83972	31.65444	406
+mulebbis	1	Petaẖ Tiqva	1333	32.0888	34.88666	543
+mulede	1	Mouleydier	1015	44.85537	0.59513	305
+mulege	0	Mulegé	2297	26.89141	-111.9826	359
+mulei	1	Mori	611	43.83013	90.27983	100
+muleih	1	Mulayḩ	1504	31.58517	35.80716	100
+muleiha	1	Al Mulayḩah	3269	33.48522	36.37561	100
+muleje	1	Mulegé	2297	26.89141	-111.9826	359
+mulekhe	1	Mulegé	2297	26.89141	-111.9826	359
+mulemba	1	Malemba	499	-10.37812	24.54516	464
+mulen anzhilber	1	Moulins-Engilbert	1025	46.98821	3.81084	320
+muleng shi	1	Muling	638	44.91647	130.51707	482
+mulenvos	0	Mulenvos	100	-8.86695	13.3344	595
+mulero	1	Vicente Guerrero	2292	23.73267	-103.98247	420
+muleros	1	Vicente Guerrero	2292	23.73267	-103.98247	420
+mules crossing	1	Gainesville	3632	34.29788	-83.82407	459
+mules junction	1	Gainesville	3632	34.29788	-83.82407	459
+muleshoe	0	Muleshoe	3618	34.22647	-102.72383	372
+	1	Jal	3657	32.11318	-103.19351	334
+muletarovo	1	Rupite	279	41.44245	23.24168	302
+muley yacub	1	Moulay Yacoub	1899	34.08793	-5.18171	370
+mulfingen	0	Mulfingen	748	49.34028	9.80083	359
+mulgoa	0	Mulgoa	155	-33.838	150.64963	297
+mulgrave	0	Mulgrave	156	-37.92845	145.17708	400
+mulgund	0	Mulgund	1370	15.2807	75.52132	428
+mulhausen	1	Mulhouse	1018	47.75205	7.32866	505
+mulheim	0	Mülheim	751	51.43218	6.87967	524	Düsseldorf District
+	0	Mülheim	751	50.96639	7.00384	432	Regierungsbezirk Köln
+	1	Müllheim	748	47.8082	7.63035	426
+mulheim am rhein	1	Mülheim	751	50.96639	7.00384	432	Regierungsbezirk Köln
+mulheim an der ruhr	1	Mülheim	751	51.43218	6.87967	524	Düsseldorf District
+mulheim karlich	0	Mülheim-Kärlich	749	50.3851	7.4989	402
+mulheim on ruhr	1	Mülheim	751	51.43218	6.87967	524	Düsseldorf District
+mulheim ruhr	1	Mülheim	751	51.43218	6.87967	524	Düsseldorf District
+mulhouse	0	Mulhouse	1018	47.75205	7.32866	505
+mulhousen	1	Mulhouse	1018	47.75205	7.32866	505
+mulhuddart	0	Mulhuddart	1329	53.40361	-6.40111	359
+mulhurddart	1	Mulhuddart	1329	53.40361	-6.40111	359
+mulhusa thuringorum	1	Mühlhausen	744	51.20896	10.45275	458
+mulhusia	1	Mulhouse	1018	47.75205	7.32866	505
+muli	0	Muli	2256	2.92167	73.58111	301
+	1	Vysokogornyy	2854	50.09889	139.12342	360
+	1	Qiaowa	614	27.93079	101.27781	100
+mulia	0	Mulia	1307	-3.71472	137.98528	456
+muliang	0	Muliang	624	29.2162	107.02229	383
+muliang xiang	1	Muliang	624	29.2162	107.02229	383
+mulifanua	0	Mulifanua	3792	-13.83183	-172.03602	365
+mulilo	2	Katima Mulilo	2328	-17.50467	24.27574	453
+mulin	1	Moulins	1020	46.56459	3.33243	436
+mulina	1	Mulino	2810	56.28923	42.92005	406
+mulina de leder	1	Molina di Ledro	1468	45.87095	10.77408	303
+mulinao	1	Malinao	2554	7.56029	124.70839	363
+muling	0	Muling	638	44.91647	130.51707	482
+mulini	2	San Martino dei Mulini	1463	44.03182	12.46396	307
+mulino	0	Mulino	2810	56.28923	42.92005	406
+	0	Mulino	3665	45.22151	-122.58203	332
+	0	Mulino	1463	44.49257	11.04667	332
+mulino del piano	1	Molino del Piano	1470	43.81098	11.39992	316
+muliterno	0	Muliterno	380	-28.32944	-51.7675	324
+muliፋnuwa	1	Mulifanua	3792	-13.83183	-172.03602	365
+mulk	1	Şahinbey	3468	36.907	37.20414	334	36.91° N 37.20° E
+mulki	0	Mūlki	1370	13.09101	74.79353	424
+mulkovo	1	Mil’kovo	2856	54.69469	158.61884	392
+mull	2	Isle Of Mull	1039	56.44703	-5.77404	343
+mulla	2	Drug Mulla	1362	34.48535	74.28709	411
+mulla sani	1	Mollās̄ānī	1417	31.5847	48.88587	100
+mullach eadrad	1	Mulhuddart	1329	53.40361	-6.40111	359
+mullach ide	1	Malahide	1329	53.45083	-6.15444	422
+mullagh	0	Mullagh	1327	53.81306	-6.95139	306
+mullaitivu	1	Mullaittivu	1772	9.268	80.815	446
+mullaittivu	0	Mullaittivu	1772	9.268	80.815	446
+mullaloo	0	Mullaloo	151	-31.77896	115.73676	376
+mullanpur	0	Mūllānpur	1383	30.85457	75.66089	421
+mullanpur dakha	1	Mūllānpur	1383	30.85457	75.66089	421
+mullanpur garib dass	1	Mulānpur	1383	30.79997	76.74358	379
+mullanwala	0	Mullānwāla	1383	31.06189	74.82277	421
+mullassery	1	Mullasshēri	1379	10.53328	76.08585	409
+mullassheri	0	Mullasshēri	1379	10.53328	76.08585	409
+mullen	0	Mullen	3651	42.04278	-101.04266	271
+	1	Müllheim	748	47.8082	7.63035	426
+mullendorf	0	Müllendorf	146	47.83943	16.46258	319
+	0	Müllendorf	1818	49.68028	6.13	310
+mullens	0	Mullens	3640	37.58317	-81.38038	317
+muller	2	Lauro Müller	374	-28.39278	-49.39667	416
+mulleriyawa	0	Mulleriyawa	1769	6.933	79.9297	453
+mullerstadt	1	Woodstock	3619	38.88178	-78.50584	372
+mullerwis seilerwis	1	Greifensee / Müllerwis / Seilerwis	543	47.37042	8.68151	273
+mullheim	0	Müllheim	748	47.8082	7.63035	426
+	0	Müllheim	553	47.60195	9.00357	340
+mullheim dorf	1	Müllheim	553	47.60195	9.00357	340
+mullheim feldberg	0	Müllheim-Feldberg	748	47.77435	7.64142	327
+mullheim i sveits	1	Müllheim	553	47.60195	9.00357	340
+mullheim tg	1	Müllheim	553	47.60195	9.00357	340
+mullica hill	0	Mullica Hill	3637	39.73928	-75.22407	360
+mullikin	1	Mitchellville	3626	38.92	-76.808	404
+mullikin station	1	Mitchellville	3626	38.92	-76.808	404
+mullingar	1	An Muileann gCearr	1329	53.52466	-7.3385	436
+mullins	0	Mullins	3628	34.20572	-79.25449	366
+	1	Mullens	3640	37.58317	-81.38038	317
+mullintu	1	Mollendo	2505	-17.02306	-72.01472	446
+mullion	0	Mullion	1038	50.02706	-5.24248	329
+mullippattu	0	Mullippattu	1363	12.67014	79.25876	370
+mullovka	0	Mullovka	2807	54.2	49.4	381
+mullovki	1	Mullovka	2807	54.2	49.4	381
+mullrose	0	Müllrose	753	52.24736	14.41794	365
+mullsjo	0	Mullsjö	2933	57.9171	13.87831	375
+mullsjoe	0	Mullsjö	2933	57.9171	13.87831	375
+mullumbimby	0	Mullumbimby	155	-28.55236	153.49956	356
+mulmain	1	Mawlamyine	2107	16.49051	97.62825	564
+mulmejn	1	Mawlamyine	2107	16.49051	97.62825	564
+mulombo	1	Mulongo	489	-7.83486	26.99852	495
+mulondo	0	Mulondo	111	-15.64289	15.19739	100
+mulongo	0	Mulongo	489	-7.83486	26.99852	495
+mulot	0	Mulot	1574	-0.93752	35.42162	350
+mulsanne	0	Mulsanne	1021	47.91151	0.24826	368
+mulsen	0	Mülsen	745	50.75	12.56667	410
+multai	0	Multai	1377	21.77463	78.25756	448
+multaj	1	Multai	1377	21.77463	78.25756	448
+multan	0	Multan	2564	30.19679	71.47824	634
+multanas	1	Multan	2564	30.19679	71.47824	634
+multano	1	Multan	2564	30.19679	71.47824	634
+multe	0	Multé	2281	17.68758	-91.37893	320
+multee	1	Molteno	1466	45.77819	9.30386	340
+multia	0	Multia	993	62.41667	24.78333	314
+multisilta	0	Multisilta	984	61.43829	23.75143	308
+multroff	1	Mühltroff	745	50.53919	11.92828	325
+mulu	0	Mulu	2309	1.68333	111.38333	343
+mulu prey	1	Mlu Prey Muoy	1631	13.80958	105.27604	352
+mulua	1	Santa Cruz Muluá	1153	14.58153	-91.62441	343
+mulugu	0	Mulugu	1367	18.191	79.943	547
+mulukuku	0	Mulukukú	2392	13.17611	-84.95522	100
+mululaba	1	Mooloolaba	154	-26.68164	153.11925	368
+mulum	1	Villa Poma	1466	45.00238	11.1145	321
+muluncay	0	Muluncay	873	-3.63625	-79.63615	100
+mulungu	0	Mulungu	365	-4.30556	-38.99639	402
+	0	Mulungu	359	-7.02444	-35.46194	394
+	1	Mulungu do Morro	369	-11.96611	-41.63889	403
+mulungu do morro	0	Mulungu do Morro	369	-11.96611	-41.63889	403
+muluppilagadu	0	Muluppilagadu	1379	11.79788	75.45111	438
+mulur	0	Mulur	1370	12.93984	74.92761	374
+muluzo	1	Mulhouse	1018	47.75205	7.32866	505
+mulvane	0	Mulvane	3623	37.47446	-97.24393	380
+mulvejn	1	Mulvane	3623	37.47446	-97.24393	380
+mulwala	0	Mulwala	155	-35.98536	146.00534	336
+mulya	2	Wiralaga Mulya	1308	-3.84278	105.49389	100
+mulyosari	0	Mulyosari	1295	-7.50735	108.78593	100
+mum	1	Muli	2256	2.92167	73.58111	301
+mumbai	0	Mumbai	1369	19.07283	72.88261	710
+	2	Navi Mumbai	1369	19.03681	73.01582	611
+mumbaj	1	Mumbai	1369	19.07283	72.88261	710
+mumbaja	1	Mumbai	1369	19.07283	72.88261	710
+mumbajo	1	Mumbai	1369	19.07283	72.88261	710
+mumbajus	1	Mumbai	1369	19.07283	72.88261	710
+mumbay	1	Mumbai	1369	19.07283	72.88261	710
+mumbondo	0	Mumbondo	98	-10.19916	14.12037	100
+mumbuca	1	Mombuca	373	-22.92917	-47.56611	357
+mumbue	0	Mumbué	109	-13.89541	17.2974	100
+mumbwa	0	Mumbwa	3857	-14.98293	27.0619	469
+mumcu	2	Uğur Mumcu	3454	38.525	27.044	349
+mumcular	1	Karaova	3470	37.10699	27.66578	100
+mumdshikioi	1	General Toshevo	293	43.70123	28.03787	389
+mumford	0	Mumford	1077	5.26176	-0.75897	415
+mumfort	1	Mumford	1077	5.26176	-0.75897	415
+mumias	0	Mumias	1580	0.33474	34.48796	466
+mumin	2	Kot Mumin	2564	32.18843	73.02987	471
+muminabad	1	Mŭ’minobod	3391	38.10714	70.03213	408
+muminobod	0	Mŭ’minobod	3391	38.10714	70.03213	408
+mumor	1	Lenti	1282	46.62403	16.53863	392
+mumpf	0	Mumpf	542	47.54563	7.92123	316
+mumra	0	Mumra	2808	45.77251	47.65398	338
+mumtreekhlagamute	1	Bethel	3662	60.79222	-161.75583	381
+mumtrekhlagamute	1	Bethel	3662	60.79222	-161.75583	381
+mumtrekkhlogamute	1	Bethel	3662	60.79222	-161.75583	381
+mumtrelega	1	Bethel	3662	60.79222	-161.75583	381
+mumtrelegamut	1	Bethel	3662	60.79222	-161.75583	381
+mumungan	1	Mamungan	2552	8.11722	124.21861	389
+mumuntic	2	Pugchén Mumuntic	2274	16.86389	-92.82361	302
+mumynabad	1	Mŭ’minobod	3391	38.10714	70.03213	408
+mun	1	Maturín	3722	9.74569	-63.18323	581
+	1	Moone	1329	52.97556	-6.815	308
+	1	Memorial University of Newfoundland	476	47.5735	-52.73355	293
+	2	Tuen Mun	1210	22.39175	113.97157	571
+	2	Lei Yue Mun	634	22.51872	113.89708	392
+	2	Ye Mun	2102	17.14281	96.28308	370
+	2	Sai Mun	3363	15.94495	104.20812	100
+mun doc	2	Tal I Mun Doc	2549	15.2121	120.6849	359
+mun nak	2	Bang Mun Nak	3349	16.02781	100.37917	419
+mun san hui	2	Tuen Mun San Hui	1210	22.39877	113.97596	429
+muna	0	Muna	2278	20.48831	-89.71441	406
+munachi	1	Moonachie	3637	40.84121	-74.04514	345
+munaemi	1	Paju	1676	37.761	126.77272	567	37.76° N 126.77° E
+munai	0	Munai	2552	7.97583	124.06361	333
+munajshi	1	Munayshy	1702	43.49988	52.09745	361
+munajshj	1	Munayshy	1702	43.49988	52.09745	361
+munajshy	1	Munayshy	1702	43.49988	52.09745	361
+munajsji	1	Munayshy	1702	43.49988	52.09745	361
+munakata	0	Munakata	1520	33.7957	130.55895	499
+munamgan	1	Mamungan	2552	8.11722	124.21861	389
+munana	0	Muñana	959	40.59042	-5.01447	273
+munango	1	Munhango	109	-12.15846	18.5555	100
+munani	0	Muñani	2504	-14.76794	-69.9526	100
+munastir	1	Monastir	3421	35.77799	10.82617	497
+munay	1	Munai	2552	7.97583	124.06361	333
+munayrah	1	Al Munīrah	3817	15.32251	42.93005	100
+munayshi	1	Munayshy	1702	43.49988	52.09745	361
+munayshy	0	Munayshy	1702	43.49988	52.09745	361
+munayzilah	2	Al Munayzilah	2869	25.38333	49.66667	421
+munbic	1	Manbij	3273	36.52815	37.95495	500
+muncang	0	Muncang	1322	-6.5443	106.2911	100
+muncar	0	Muncar	1291	-8.43333	114.33333	481
+muncelu de sus	0	Muncelu de Sus	2739	47.12384	26.73518	335
+muncelul de sus	1	Muncelu de Sus	2739	47.12384	26.73518	335
+muncey town	1	Muncie	3622	40.19338	-85.38636	485
+munchberg	0	Münchberg	747	50.18952	11.78823	406
+muncheberg	0	Müncheberg	753	52.50704	14.13716	386
+munchen	1	Munich	747	48.13743	11.57549	618
+	2	Ottobrunn bei München	747	48.06489	11.66327	428
+	2	Grafing bei München	747	48.04596	11.96797	414
+	2	Kirchheim bei München	747	48.17656	11.75563	378
+munchenbernsdorf	0	Münchenbernsdorf	744	50.82114	11.93226	354
+munchenbuchsee	0	Münchenbuchsee	540	47.02175	7.45036	399
+munchendorf	0	Münchendorf	143	48.03333	16.38333	351
+munchengratz	1	Mnichovo Hradiště	731	50.5272	14.97134	396
+munchenstein	0	Münchenstein	539	47.51848	7.60966	407
+munchenwiler	0	Münchenwiler	540	46.91334	7.12556	100
+munchhausen	0	Münchhausen	746	50.96081	8.71837	356
+	1	Munchhouse	1018	47.8693	7.45233	318
+munchhausen am christenberg	1	Münchhausen	746	50.96081	8.71837	356
+munchhouse	0	Munchhouse	1018	47.8693	7.45233	318
+munchsmunster	0	Münchsmünster	747	48.76667	11.68333	347
+munchsteinach	0	Münchsteinach	747	49.63937	10.59502	317
+munchweiler	1	Münchweiler an der Rodalb	749	49.21798	7.70295	348
+	1	Münchweiler an der Alsenz	749	49.55	7.88333	311
+	1	Glan-Münchweiler	749	49.47222	7.44204	308
+munchweiler alsenz	1	Münchweiler an der Alsenz	749	49.55	7.88333	311
+munchweiler an der alsenz	0	Münchweiler an der Alsenz	749	49.55	7.88333	311
+munchweiler an der rodalb	0	Münchweiler an der Rodalb	749	49.21798	7.70295	348
+munchweiler an der rodalbe	1	Münchweiler an der Rodalb	749	49.21798	7.70295	348
+munchweiler rodalb	1	Münchweiler an der Rodalb	749	49.21798	7.70295	348
+munchwilen	0	Münchwilen	553	47.47719	8.99677	375
+munchwilen i thurgau	1	Münchwilen	553	47.47719	8.99677	375
+munchwilen tg	1	Münchwilen	553	47.47719	8.99677	375
+muncie	0	Muncie	3622	40.19338	-85.38636	485
+muncilebbri	1	Montelepre	1458	38.09026	13.17518	368
+munckzwalm	1	Munkzwalm	255	50.87676	3.73503	332
+muncular	1	Karaova	3470	37.10699	27.66578	100
+muncurlu	0	Muncurlu	3510	40.81599	31.25804	315
+muncusun	1	Güneşli	3474	38.90253	35.62743	100
+muncy	0	Muncy	3639	41.20564	-76.78552	339
+munda	0	Munda	2881	-8.32799	157.26652	350
+	1	Montilla	947	37.58627	-4.63805	436
+munda nusa roviana	1	Munda	2881	-8.32799	157.26652	350
+mundaca	1	Mundaka	960	43.40804	-2.69852	328
+mundaco	1	Santa Cruz Nundaco	2275	17.17235	-97.72394	255
+mundahu mirim	1	Santana do Mundaú	366	-9.16806	-36.22222	406
+mundaka	0	Mundaka	960	43.40804	-2.69852	328
+mundali	0	Mundāli	1366	28.86977	77.82658	409
+mundamarai	0	Mundamarai	1387	19.63928	84.60133	363
+mundar jurt	1	Znamenskoye	2794	43.67669	45.12751	398
+mundar yurt	1	Znamenskoye	2794	43.67669	45.12751	398
+mundargi	0	Mundargi	1370	15.20677	75.8839	440
+mundaring	0	Mundaring	151	-31.9021	116.16757	317
+mundathikod	0	Mundathikōd	1379	10.64457	76.19528	389
+mundau	2	Santana do Mundaú	366	-9.16806	-36.22222	406
+mundau mirim	1	Santana do Mundaú	366	-9.16806	-36.22222	406
+munday	0	Munday	3618	33.44926	-99.62286	313
+mundelein	0	Mundelein	3633	42.26308	-88.00397	450
+mundelse	1	Mundolsheim	1018	48.64215	7.71378	375
+mundelsgajm	1	Mundelsheim	748	49.00083	9.20778	351
+mundelsheim	0	Mundelsheim	748	49.00083	9.20778	351
+mundelskhajm	1	Mundelsheim	748	49.00083	9.20778	351
+mundemba	0	Mundemba	606	4.9479	8.8724	408
+munden	1	Hannoversch Münden	754	51.41505	9.65046	440
+mundenba	1	Mundemba	606	4.9479	8.8724	408
+mundeok	0	Mundeok	1674	34.92966	127.17236	100
+munder	1	Munder Buiten	3231	5.84116	-55.18247	394
+munder am deister	1	Bad Münder am Deister	754	52.19551	9.46421	427
+munder buiten	0	Munder Buiten	3231	5.84116	-55.18247	394
+munderfing	0	Munderfing	148	48.07039	13.18162	315
+munderi	0	Munderi	1379	11.93028	75.44546	434
+munderkingen	0	Munderkingen	748	48.23568	9.64398	371
+mundersley	1	Mundesley	1038	52.87842	1.4297	344
+mundesley	0	Mundesley	1038	52.87842	1.4297	344
+mundeville	2	Coatham Mundeville	1038	54.58002	-1.55645	100
+mundford	0	Mundford	1038	52.5093	0.64991	327
+mundgod	0	Mundgod	1370	14.97144	75.03658	428
+mundi	0	Mundi	1377	22.06693	76.49326	411
+mundijong	0	Mundijong	151	-32.29217	115.98564	278
+mundingburra	0	Mundingburra	154	-19.29851	146.79352	325
+mundinglaut	1	Manding	1291	-6.953	113.8717	100
+mundju	1	Moundou	3296	8.57437	16.07722	529
+mundjungan	1	Munjungan	1291	-8.3031	111.5786	100
+mundka	0	Mūndka	1393	28.68012	77.02975	474
+mundo	2	Novo Mundo	382	-9.95028	-55.19833	381	9.95° S 55.20° W
+	2	Salvador do Mundo	1374	15.53036	73.83629	381
+	2	Novo Mundo	382	-9.97571	-55.17757	100	9.98° S 55.18° W
+mundo novo	0	Mundo Novo	369	-11.85889	-40.4725	443
+	0	Mundo Novo	381	-13.77611	-50.28111	379
+	1	Três Coroas	380	-29.51694	-50.77778	439
+	1	Urupês	373	-21.20167	-49.29	414
+mundo nuehvo	1	Mundo Nuevo	2271	18.08755	-94.38881	393
+mundo nuevo	0	Mundo Nuevo	2271	18.08755	-94.38881	393
+mundol	1	Mandōl	45	35.28403	70.17017	100
+mundolsheim	0	Mundolsheim	1018	48.64215	7.71378	375
+mundoolun	0	Mundoolun	154	-27.8994	153.0715	288
+mundra	0	Mundra	1378	22.83918	69.7219	431
+mundragone	1	Mondragone	1461	41.11399	13.89157	446
+mundu	1	Moundou	3296	8.57437	16.07722	529
+mundubbera	0	Mundubbera	154	-25.59266	151.30225	313
+munduberra	1	Mundubbera	154	-25.59266	151.30225	313
+munduk	0	Munduk	1310	-8.26866	115.07947	379
+mundul	1	Mandōl	45	35.28403	70.17017	100
+mundundo	0	Mundundo	107	-13.02247	15.07358	100
+mundwa	0	Mūndwa	1375	27.0631	73.82304	424
+mundy pond	0	Mundy Pond	476	47.5491	-52.74648	351
+mundybash	0	Mundybash	2836	53.211	87.2983	377
+mundybasj	1	Mundybash	2836	53.211	87.2983	377
+mundys corner	0	Mundys Corner	3639	40.44479	-78.84113	322
+munebrega	0	Munébrega	956	41.25203	-1.70557	265
+munedowk	1	Manitowoc	3647	44.08861	-87.65758	452
+munegh	1	Munich	747	48.13743	11.57549	618
+munegrande	1	Muñogrande	959	40.82181	-4.92223	201
+munegu	1	Monaco	1905	43.73718	7.42145	482
+muneine	1	Monein	1015	43.32049	-0.57975	366
+munemi	1	Paju	1676	37.761	126.77272	567	37.76° N 126.77° E
+munende	1	Mussende	104	-10.5143	16.0199	453
+munenga	0	Munenga	104	-10.02337	14.63706	100
+munera	0	Munera	951	39.04217	-2.48068	360
+	1	Al Munīrah	3817	15.32251	42.93005	100
+munford	0	Munford	3629	35.44925	-89.81508	379
+	0	Munford	3617	33.52983	-85.9508	310
+munford station	1	Munford	3617	33.52983	-85.9508	310
+munfordville	0	Munfordville	3624	37.27228	-85.89108	322
+mung vapi phia thum	1	Wapi Pathum	3346	15.84523	103.37678	401
+mungaa	0	Mungaa	3574	-4.96667	34.88333	422
+mungajik	1	Mingajik	35	37.0279	66.12817	100
+mungalum	1	Mangalam	1363	9.76473	78.64037	406	Sivaganga
+mungaoli	0	Mungaoli	1377	24.40837	78.09588	442
+mungeli	0	Mungeli	1382	22.06566	81.68543	456
+mungen mort	1	Bulag	2129	48.2	108.48333	100
+munger	0	Munger	1376	25.37459	86.47455	533
+mungia	0	Mungia	960	43.35461	-2.84524	421
+mungiuffi	1	Mongiuffi Melia	1458	37.90336	15.27539	290
+mungjon	1	Mungyeong	1670	36.59458	128.19946	489	36.59° N 128.20° E
+mungjong	1	Mungyeong	1670	36.59458	128.19946	489	36.59° N 128.20° E
+mungkid	0	Mungkid	1295	-7.5925	110.21889	100
+mungkuruyam	0	Mungkuruyam	1320	-2.2668	115.5759	100
+mungo	0	Mungo	107	-11.83268	16.23613	434
+	0	Mungo	2555	17.72412	121.47096	366
+mungrasana	1	Mongrassano	1456	39.52644	16.11225	276
+mungrol	1	Māngrol	1378	21.12268	70.11484	484
+mungu	1	Mongu	3856	-15.24835	23.12741	505
+	2	Ombala yo Mungu	106	-17.08305	15.12694	100
+mungui	0	Mungui	2505	-15.18278	-72.90556	236
+munguia	1	Mungia	960	43.35461	-2.84524	421
+mungun moritu	1	Bulag	2129	48.2	108.48333	100
+mungun moritu somon	1	Bulag	2129	48.2	108.48333	100
+mungun moritu sumu	1	Bulag	2129	48.2	108.48333	100
+mungwi	0	Mungwi	3852	-10.1732	31.36942	410
+mungyeong	0	Mungyeong	1670	36.59458	128.19946	489	36.59° N 128.20° E
+	0	Mungyeong	1670	36.73528	128.10833	100	36.74° N 128.11° E
+mungyeong gun	1	Mungyeong	1670	36.59458	128.19946	489	36.59° N 128.20° E
+mungyong	1	Mungyeong	1670	36.59458	128.19946	489	36.59° N 128.20° E
+	1	Mungyeong	1670	36.73528	128.10833	100	36.74° N 128.11° E
+mungyong gun	1	Mungyeong	1670	36.59458	128.19946	489	36.59° N 128.20° E
+munhall	0	Munhall	3639	40.39229	-79.90005	405
+munhango	0	Munhango	109	-12.15846	18.5555	100
+munhe hairuhan	1	Tsenher	2117	46.91667	92.11667	100
+munhen	1	Munich	747	48.13743	11.57549	618
+munhongo	1	Munhango	109	-12.15846	18.5555	100
+munhoz	0	Munhoz	378	-22.61306	-46.36056	387
+munhoz de melo	0	Munhoz de Melo	376	-23.14806	-51.77389	360
+muni isa	1	Mount Isa	154	-20.72523	139.49727	426
+munic	1	Munich	747	48.13743	11.57549	618
+munich	0	Munich	747	48.13743	11.57549	618
+munich ed baviera	1	Munich	747	48.13743	11.57549	618
+municipal building	2	Tonoas Municipal Building	1005	7.37597	151.88433	100
+municipalidad de bayog	1	Bayog	2551	7.86667	123.06667	363
+municipalidad de dumingag	1	Dumingag	2551	8.16917	123.35056	382
+municipalidad de labangan	1	Labangan	2551	7.8654	123.5123	403
+municipalidad de manukan	1	Manukan	2551	8.53333	123.1	406
+municipalidad de midsalip	1	Midsalip	2551	8	123.26667	361
+municipalita di kalmar	1	Kalmar	2937	56.66157	16.36163	458
+municipalite de balti	1	Bălţi	1907	47.76291	27.92854	510
+municipality	2	Ures municipality	2287	29.42708	-110.3876	359
+	2	Garcia de Hevia Municipality	3721	8.3172	-72.2517	100
+municipality government	2	Madolenihm Municipality Government	1007	6.83493	158.2987	100
+municipality o kostel	1	Kostel	3171	45.5084	14.9092	281
+municipality of isabela	1	City of Isabela	2558	6.70407	121.97117	483
+municipality of kostel	1	Kostel	3171	45.5084	14.9092	281
+municipality of monroeville	1	Monroeville	3639	40.42118	-79.7881	445
+municipality of pandan	1	Pandan	2547	11.74479	122.10027	457	11.74° N 122.10° E
+municipality of siasi	1	Siasi	2558	5.5462	120.8145	410
+municipality of talavera	1	Talavera	2549	15.5883	120.9192	481
+municipi dalbertslund	1	Albertslund	769	55.65691	12.36381	448
+municipi dallerod	1	Allerød	769	55.87035	12.35737	441
+municipi de ballerup	1	Ballerup	769	55.73165	12.36328	460
+municipi de glostrup	1	Glostrup	769	55.6666	12.40377	436
+municipi de rodovre	1	Rødovre	769	55.68062	12.45373	461
+municipi de struer	1	Struer	770	56.49205	8.59397	405
+municipi de vejen	1	Vejen	768	55.48117	9.13795	393
+municipio ameca	1	Ameca	2288	20.54783	-104.0461	456
+municipio atlacomulco	1	Atlacomulco de Fabela	2269	19.79983	-99.8744	436
+municipio chacao	1	Chacao	3728	10.49581	-66.85367	481
+municipio da praia	1	Praia	698	14.93152	-23.51254	544
+municipio de abington	1	Abington	3639	40.12067	-75.11795	474
+municipio de arauquita	1	Arauquita	665	7.02917	-71.42806	400
+municipio de barnet	1	Barnet	1038	51.65	-0.2	448
+municipio de bensalem	1	Bensalem	3639	40.10455	-74.95128	478
+municipio de colts neck	1	Colts Neck	3637	40.28761	-74.17237	401
+municipio de copacabana	1	Copacabana	644	6.34633	-75.50888	469
+municipio de east brunswick	1	East Brunswick	3637	40.42788	-74.41598	469
+municipio de edgewater park	1	Edgewater Park	3637	40.06817	-74.90072	387
+municipio de fortul	1	Fortul	665	6.79261	-71.77596	366
+municipio de jor	1	Al Khawr	2731	25.68389	51.50583	428
+municipio de kennedy	1	Kennedy Township	3639	40.47763	-80.10313	394
+municipio de koscielec	1	Kościelec	2584	52.17425	18.57067	296
+municipio de krosnice	1	Krośnice	2582	51.47641	17.35917	326
+municipio de lakewood	1	Lakewood	3637	40.09789	-74.21764	473
+municipio de malangas	1	Malangas	2551	7.63028	123.03167	393
+municipio de maple shade	1	Maple Shade	3637	39.95261	-74.99239	428
+municipio de metepec	1	Metepec	2269	19.25195	-99.60473	445
+municipio de middletown	1	Middletown	3637	40.39428	-74.11709	482
+municipio de novaci	1	Novaci	2067	41.04197	21.45866	337
+municipio de pisba	1	Pisba	642	5.72396	-72.48646	250
+municipio de san luis de palenque	1	San Luis de Palenque	648	5.42139	-71.73167	331
+municipio de springfield	1	Springfield	3639	39.92788	-75.33614	440	39.93° N 75.34° W
+	1	Springfield	3637	40.69932	-74.32593	423
+municipio de tervel	1	Tervel	293	43.74789	27.40911	383
+municipio de voorhees	1	Voorhees	3637	40.4795	-74.49062	318
+municipio de wandsworth	1	Wandsworth	1038	51.4577	-0.20784	100
+municipio de west bloomfield	1	West Bloomfield Township	3644	42.56891	-83.38356	481
+municipio de whitehall	1	Whitehall Township	3639	40.66676	-75.49991	440
+municipio de xiririca	1	Eldorado	373	-24.52	-48.10806	412
+municipio el hatillo	1	El Hatillo	3728	10.42411	-66.82581	476
+municipio fuente de oro	1	Fuente de Oro	652	3.46263	-73.62162	356
+municipio hato corozal	0	Municipio Hato Corozal	648	6.15676	-71.76372	406
+municipio juan de arama	1	San Juan de Arama	652	3.36985	-73.87267	342
+municipio la piedad	1	La Piedad de Cabadas	2294	20.34107	-102.02251	492
+municipio metepec	1	Metepec	2269	19.25195	-99.60473	445
+municipio naucalpan de juarez	1	Naucalpan de Juárez	2269	19.47851	-99.23963	592
+municipio paz de ariporo	1	Paz de Ariporo	648	5.88148	-71.89167	454
+municipio pore	1	Pore	648	5.72792	-71.99266	362
+municipio tequila	1	Tequila	2288	20.88205	-103.83599	447
+municipio tovar	1	Tovar	3713	8.33015	-71.75277	468
+municipio trinidad	1	Trinidad	648	5.40849	-71.66196	407
+municipium aelium hadrianum napoca	1	Cluj-Napoca	2762	46.76667	23.6	546
+munico	0	Muñico	959	40.70678	-5.02717	213
+muniella	1	Munilla	961	42.189	-2.29506	213
+muniesa	0	Muniesa	956	41.03308	-0.81141	286
+munih	1	Munich	747	48.13743	11.57549	618
+munij	1	Stepnoye	3586	45.65212	33.77441	317
+munike	1	Munich	747	48.13743	11.57549	618
+munilia	1	Munilla	961	42.189	-2.29506	213
+munilja	1	Munilla	961	42.189	-2.29506	213
+munilla	0	Munilla	961	42.189	-2.29506	213
+munimeri	1	Bad Münder am Deister	754	52.19551	9.46421	427
+munique	1	Munich	747	48.13743	11.57549	618
+munirabad	0	Munirābād	1370	15.30928	76.3383	394
+munirabad project area	1	Munirābād	1370	15.30928	76.3383	394
+munirah	2	Al Munīrah	3817	15.32251	42.93005	100
+munising	0	Munising	3644	46.4112	-86.64926	336
+munisipalidad sa danao	1	Danao	2550	9.55421	123.75648	431	9.55° N 123.76° E
+munisipalitas albertslund	1	Albertslund	769	55.65691	12.36381	448
+munisipalitas allerod	1	Allerød	769	55.87035	12.35737	441
+munisipalitas ballerup	1	Ballerup	769	55.73165	12.36328	460
+munisipalitas glostrup	1	Glostrup	769	55.6666	12.40377	436
+munisipalitas herning	1	Herning	770	56.13615	8.97662	470
+munisipalitas rodovre	1	Rødovre	769	55.68062	12.45373	461
+munisipalitas sonderborg	1	Sønderborg	768	54.90896	9.78917	444
+munisipalitas struer	1	Struer	770	56.49205	8.59397	405
+munisipalitas vejen	1	Vejen	768	55.48117	9.13795	393
+munisipaliti albertslund	1	Albertslund	769	55.65691	12.36381	448
+munisipaliti allerod	1	Allerød	769	55.87035	12.35737	441
+munisipaliti ballerup	1	Ballerup	769	55.73165	12.36328	460
+munisipaliti herning	1	Herning	770	56.13615	8.97662	470
+munistri	1	Münster	751	51.96236	7.62571	549
+munitepec	1	Munitepec de Madero	2273	20.12897	-99.19925	340
+munitepec de madero	0	Munitepec de Madero	2273	20.12897	-99.19925	340
+munitepek de madero	1	Munitepec de Madero	2273	20.12897	-99.19925	340
+munix	1	Munich	747	48.13743	11.57549	618
+muniz	0	Muñiz	114	-34.55622	-58.70739	443
+	0	Muniz	3618	26.25646	-98.08945	314
+muniz ferreira	0	Muniz Ferreira	369	-13.00278	-39.11	386
+muniz ferreiro	1	Muniz Ferreira	369	-13.00278	-39.11	386
+muniz freire	0	Muniz Freire	379	-20.46417	-41.41306	426
+munjan	2	Kuran wa Munjan	24	36.02866	70.77258	100
+munjango	1	Munhango	109	-12.15846	18.5555	100
+munjungan	0	Munjungan	1291	-8.3031	111.5786	100
+munka ljungby	0	Munka-Ljungby	2932	56.25	12.96667	350
+munkacevo	1	Mukachevo	3599	48.44248	22.718	493
+munkacs	1	Mukachevo	3599	48.44248	22.718	493
+munkatsch	1	Mukachevo	3599	48.44248	22.718	493
+munkbrarup	0	Munkbrarup	756	54.80273	9.56503	303
+munkebo	0	Munkebo	768	55.45553	10.55433	374
+munkedal	0	Munkedal	2935	58.46634	11.67345	359
+munkendorf	1	Mekinje	3018	46.23333	14.61667	320
+munkeno	1	Munich	747	48.13743	11.57549	618
+munkfors	0	Munkfors	2948	59.83856	13.54361	345
+munkh khan	1	Bayasgalant	2130	46.98333	112.05	100
+munkh khany somon	1	Bayasgalant	2130	46.98333	112.05	100
+munkhe khayrkhan sumu	1	Tsenher	2117	46.91667	92.11667	100
+munkhen	1	Munich	747	48.13743	11.57549	618
+munkholmen	1	Munkkisaari	989	60.157	24.92792	278
+munkhu khanoy somon	1	Bayasgalant	2130	46.98333	112.05	100
+munkhu khany	1	Bayasgalant	2130	46.98333	112.05	100
+munkhu khanyy somon	1	Bayasgalant	2130	46.98333	112.05	100
+munkhu khayrkhan	1	Tsenher	2117	46.91667	92.11667	100
+munkhu khayrkhan somon	1	Tsenher	2117	46.91667	92.11667	100
+munkka	1	Munkkiniemi	989	60.19861	24.87772	394
+munkkiniemi	0	Munkkiniemi	989	60.19861	24.87772	394
+	2	Vanha munkkiniemi	989	60.19801	24.87604	367
+munkkisaari	0	Munkkisaari	989	60.157	24.92792	278
+munkkivuori	0	Munkkivuori	989	60.2058	24.87597	340
+munkojn	1	Mooncoin	1329	52.28944	-7.24833	307
+munksa	1	Munxar	2194	36.03048	14.23469	323
+munkshojden	1	Munkkivuori	989	60.2058	24.87597	340
+munksnaes	1	Munkkiniemi	989	60.19861	24.87772	394
+munksnas	1	Munkkiniemi	989	60.19861	24.87772	394
+munku khan	1	Bayasgalant	2130	46.98333	112.05	100
+munku khan somon	1	Bayasgalant	2130	46.98333	112.05	100
+munku khanoy somon	1	Bayasgalant	2130	46.98333	112.05	100
+munku khanyy somon	1	Bayasgalant	2130	46.98333	112.05	100
+munkyong mining region	1	Mungyeong	1670	36.59458	128.19946	489	36.59° N 128.20° E
+munkzwalm	0	Munkzwalm	255	50.87676	3.73503	332
+munmorah	2	Lake Munmorah	155	-33.19716	151.5824	341
+munnar	0	Munnar	1379	10.08818	77.06239	483
+	1	Manor	1369	19.7244	72.90966	402
+munneref	1	Mondorf-les-Bains	1820	49.505	6.28111	349
+munnerstadt	0	Münnerstadt	747	50.24636	10.20187	390
+munningen	0	Munningen	747	48.91667	10.6	326
+munno para	0	Munno Para	152	-34.66792	138.70149	327
+munno para west	0	Munno Para West	152	-34.657	138.671	347
+munnuru	0	Munnūru	1370	12.86163	75.01855	395
+muno	2	Avellanosa de Muñó	959	41.98349	-3.82553	218
+	2	Olmillos de Muñó	959	42.20322	-3.93911	169
+	2	Barrio de Muñó	959	42.17584	-4.00715	162
+	2	Palazuelos de Muñó	959	42.19692	-3.98984	100
+munogalindo	0	Muñogalindo	959	40.60324	-4.89895	265
+munogrande	0	Muñogrande	959	40.82181	-4.92223	201
+munomer del peco	0	Muñomer del Peco	959	40.85878	-4.87992	212
+munopedro	0	Muñopedro	959	40.88804	-4.47213	259
+munopepe	0	Muñopepe	959	40.63408	-4.81876	205
+munos	1	Muñoz	2282	19.47458	-98.20963	331
+munosancho	0	Muñosancho	959	40.92097	-5.03559	218
+munotello	0	Muñotello	959	40.54236	-5.04187	206
+munoveros	0	Muñoveros	959	41.17234	-3.95161	231
+munoz	0	Muñoz	2549	15.71611	120.90306	493
+	0	Muñoz	2282	19.47458	-98.20963	331
+	1	Muñoz East	2555	17.15754	121.61354	372
+	1	San Muñoz	959	40.78334	-6.12758	251
+	2	Pedro Muñoz	951	39.40285	-2.94664	389
+	2	El Muñoz	2486	7.67623	-80.32063	223
+	2	Gutierre-Muñoz	959	40.98295	-4.63839	211
+	2	Hoyos de Miguel Muñoz	959	40.39237	-5.06713	178
+munoz arenas de domingo	1	Muñoz	2282	19.47458	-98.20963	331
+munoz de la dehesa	2	Martín Muñoz de la Dehesa	959	41.06652	-4.68676	229
+munoz de las posadas	2	Martín Muñoz de las Posadas	959	40.99546	-4.59672	263
+munoz east	0	Muñoz East	2555	17.15754	121.61354	372
+munoztla	1	San Pedro Muñoztla	2282	19.28167	-98.16693	353
+munqu	1	Mongo	3300	12.18514	18.6884	473
+munroe	1	Munroe Falls	3627	41.1445	-81.43983	370
+munroe falls	0	Munroe Falls	3627	41.1445	-81.43983	370
+munros neck	1	Larchmont	3645	40.92788	-73.7518	379
+munruben	0	Munruben	154	-27.74635	153.03119	315
+munsan	0	Munsan	1676	37.85944	126.785	464
+munsan ni	1	Munsan	1676	37.85944	126.785	464
+munscia	1	Monza	1466	45.58005	9.27246	509
+munse	0	Munse	1303	-4.0967	123.2519	100
+munseetown	1	Muncie	3622	40.19338	-85.38636	485
+munsey	1	Muncie	3622	40.19338	-85.38636	485
+munsey park	0	Munsey Park	3645	40.79871	-73.67985	344
+munshaat abu umar	0	Munsha‘at Abū ‘Umar	924	30.90711	32.02341	435
+munshah abu umar	1	Munsha‘at Abū ‘Umar	924	30.90711	32.02341	435
+munshah ali agha	1	Munshāt ‘Alī Āghā	920	31.15791	30.70177	359
+munshar	1	Munxar	2194	36.03048	14.23469	323
+munshat ali agha	0	Munshāt ‘Alī Āghā	920	31.15791	30.70177	359
+munshinagar	1	Ramnagar	249	23.7772	90.17604	348
+munsinagar	1	Ramnagar	249	23.7772	90.17604	348
+munsing	0	Münsing	747	47.9	11.36667	361
+munsingen	0	Münsingen	748	48.41126	9.49704	416
+	0	Münsingen	540	46.87298	7.561	404
+munsons corners	0	Munsons Corners	3645	42.58229	-76.2091	344
+munste	1	Munster	754	52.98538	10.08993	425
+munster	0	Münster	751	51.96236	7.62571	549
+	0	Munster	3622	41.56448	-87.51254	436
+	0	Munster	754	52.98538	10.08993	425
+	0	Münster	746	49.92278	8.86778	415
+	0	Munster	1018	48.04048	7.13933	371
+	0	Münster	149	47.42164	11.83356	356
+	0	Munster	151	-32.142	115.798	334
+	0	Munster	469	45.16476	-75.9396	306
+	0	Münster	747	48.22904	10.63623	304
+	1	Beromünster	548	47.20612	8.19265	346
+munster am stein ebernburg	2	Bad Münster am Stein-Ebernburg	749	49.81159	7.84523	330
+munster nordrhein westf	1	Münster	751	51.96236	7.62571	549
+munster sarmsheim	0	Münster-Sarmsheim	749	49.94341	7.89426	347
+munsterberg	1	Ziębice	2582	50.60122	17.04065	397
+munsterbilsen	1	Munsterbilzen	255	50.88939	5.52647	365
+munsterbilzen	0	Munsterbilzen	255	50.88939	5.52647	365
+munsterdorf	0	Münsterdorf	756	53.90232	9.54123	329
+munstereifel	1	Bad Münstereifel	751	50.55667	6.76424	371
+munstergelaen	1	Munstergeleen	2418	50.975	5.86389	366
+munstergeleen	0	Munstergeleen	2418	50.975	5.86389	366
+munsterhausen	0	Münsterhausen	747	48.30973	10.455	332
+munsterlingen	0	Münsterlingen	553	47.63197	9.23271	339
+munsterlingen tg	1	Münsterlingen	553	47.63197	9.23271	339
+munstermaifeld	0	Münstermaifeld	749	50.24638	7.36208	354
+munstertal	1	Münstertal/Schwarzwald	748	47.85472	7.78417	372
+munstertal black forest	1	Münstertal/Schwarzwald	748	47.85472	7.78417	372
+munstertal schwarzwald	0	Münstertal/Schwarzwald	748	47.85472	7.78417	372
+munt	2	Arenys de Munt	964	41.61424	2.53972	395
+muntafik	1	Nasiriyah	1403	31.05799	46.25726	575
+muntagnariali	1	Montagnareale	1458	38.13216	14.94658	272
+muntalcinu	1	Montalcino	1470	43.05397	11.48853	333
+muntallegru	1	Montallegro	1458	37.39121	13.35179	337
+muntanyola	0	Muntanyola	964	41.88333	2.18333	100

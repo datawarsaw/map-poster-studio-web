@@ -1,0 +1,1329 @@
+#9b12d0181f73
+old bridge	2	South Old Bridge	3637	40.40816	-74.35432	437
+old bridzh	1	Old Bridge	3637	40.41483	-74.36543	438
+old brighton	1	Beaver Falls	3639	40.75201	-80.31923	394
+old brookville	0	Old Brookville	3645	40.83204	-73.60485	335
+old brukvill	1	Old Brookville	3645	40.83204	-73.60485	335
+old busumbala	1	Busumbala	1098	13.33917	-16.6875	446
+old cambridge	1	Cambridge	3642	42.3751	-71.10561	504
+old carmen	1	Cogan	2550	10.59306	124.01778	478
+old channel	1	Little Rock	3630	34.74648	-92.28959	531
+old channel little river	1	Little Rock	3630	34.74648	-92.28959	531
+old chillicothe	1	Frankfort	3627	39.40145	-83.18074	303
+old city	0	Old City	2669	31.77667	35.23417	426
+	0	Old City	3639	39.9465	-75.14684	349
+	1	Cidade Velha	717	14.91531	-23.60527	352
+old city center sao filipe	1	Centro Histórico	704	14.89544	-24.49911	318
+old city centre sao filipe	1	Centro Histórico	704	14.89544	-24.49911	318
+old corinth	1	Arkhaía Kórinthos	1123	37.90953	22.88353	329
+old delhi	1	Delhi	1393	28.65195	77.23149	704
+old dry diggings	1	Placerville	3656	38.72963	-120.79855	403
+old dry diggins	1	Placerville	3656	38.72963	-120.79855	403
+old dzeferson	1	Old Jefferson	3625	30.38269	-91.01705	384
+old dzhamestaun	1	Old Jamestown	3634	38.83494	-90.28511	428
+old dzhefferson	1	Old Jefferson	3625	30.38269	-91.01705	384
+old east york	0	Old East York	469	43.69678	-79.33549	367
+old erowal bay	0	Old Erowal Bay	155	-35.0846	150.64568	302
+old factory	1	Sparta	3632	33.2757	-82.97626	311
+old faliron	1	Palaió Fáliro	1130	37.92812	23.70105	481
+old farmwell	1	Ashburn	3619	39.04372	-77.48749	464
+old fes	1	Fès al Bali	1899	34.0701	-4.95473	489
+old field town	1	Tallahassee	3621	30.43826	-84.28073	530
+old fields	1	Prince Frederick	3626	38.5404	-76.5844	341
+old fields of toe	1	Newland	3636	36.08735	-81.92734	284
+old fig garden	0	Old Fig Garden	3656	36.79885	-119.80515	373
+old forg	1	Old Forge	3639	41.37119	-75.73491	391
+old forge	0	Old Forge	3639	41.37119	-75.73491	391
+	1	Boonton	3637	40.9026	-74.4071	393
+old fort	1	Gila Bend	3655	32.94782	-112.71683	331
+old fort george	1	Janjanbureh	1100	13.54039	-14.76374	366
+old fort schuyler	1	Utica	3645	43.1009	-75.23266	479
+old fort tyson	1	Quartzsite	3655	33.66391	-114.22995	356
+old french store	1	Chattanooga	3629	35.04563	-85.30968	526
+old goa	1	Goa Velha	1374	15.44384	73.88572	375
+old greenville presbyterian church	1	Greenville	3632	33.02874	-84.71298	294
+old greenwich	0	Old Greenwich	3641	41.02287	-73.56485	382
+old greenwood	1	Greenwood	3628	34.1954	-82.16179	437
+old grinuich	1	Old Greenwich	3641	41.02287	-73.56485	382
+old grinvich	1	Old Greenwich	3641	41.02287	-73.56485	382
+old guildford	0	Old Guildford	155	-33.86429	150.98395	313
+old gwaram	1	Gwaram	2379	11.27727	9.88385	420
+old harbor	1	Old Harbour	1487	17.94144	-77.10898	442
+	1	New Shoreham	3653	41.17233	-71.55783	302
+old harbour	0	Old Harbour	1487	17.94144	-77.10898	442
+old harbour bay	0	Old Harbour Bay	1487	17.90918	-77.09718	390
+old harbour reach	1	Lancefield	156	-37.27733	144.73596	339
+old harlow	0	Old Harlow	1038	51.78353	0.13381	384
+old harrytown	1	Manchester	3652	42.99564	-71.45479	504
+old hickory	1	Lakewood	3629	36.24311	-86.63555	336
+	1	Creston	3627	40.987	-81.89375	334
+old hood	1	Pine Mountain	3632	32.86485	-84.8541	314	Harris County
+old isaacs	1	East End	1698	19.3	-81.11667	327
+old jamestown	0	Old Jamestown	3634	38.83494	-90.28511	428
+old jask	1	Jāsk-e Kohneh	1443	25.74292	57.7728	308
+old jefferson	0	Old Jefferson	3625	30.38269	-91.01705	384
+old jeshwang	1	Old Jeswang	1102	13.45861	-16.66333	396
+old jeswang	0	Old Jeswang	1102	13.45861	-16.66333	396
+old kaintuck mill	1	Locust Valley	3645	40.87593	-73.59707	353
+old kilcullen	0	Old Kilcullen	1329	53.10639	-6.76528	333
+old killingworth	1	Clinton	3641	41.27871	-72.52759	353
+old kilpatrick	0	Old Kilpatrick	1039	55.92241	-4.45567	369
+old kyiv	1	Stare Misto	3611	50.44759	30.52635	432
+old leake	0	Old Leake	1038	53.03108	0.09873	310
+old lick	1	Roanoke	3619	37.27097	-79.94143	500
+old liwonde boma	1	Liwonde	2265	-15.06665	35.22543	461
+old long bridge	1	Lumberton	3637	39.96595	-74.80516	410
+old main post office	1	Washington Street Courthouse Annex	3617	34.80264	-86.97298	100
+old malden	1	Worcester Park	1038	51.37992	-0.24445	421
+old man bay	0	Old Man Bay	1693	19.34419	-81.17652	399
+old man village	1	Old Man Bay	1693	19.34419	-81.17652	399
+old mans	1	Mount Sinai	3645	40.94704	-73.02955	408
+old mans harbor	1	Mount Sinai	3645	40.94704	-73.02955	408
+old markt	1	Altenmarkt im Pongau	144	47.38333	13.41667	367
+old mcdonald ranch	1	Palm Desert	3656	33.72255	-116.37697	471
+old meldrum	1	Oldmeldrum	1039	57.33492	-2.3199	351
+old mesilla	1	Mesilla	3657	32.27009	-106.80084	328
+old mijstik	1	Old Mystic	3641	41.39149	-71.96174	355
+old montrose	0	Old Montrose	3705	13.16679	-61.22891	276
+old mystic	0	Old Mystic	3641	41.39149	-71.96174	355
+old nine	1	Waycross	3632	31.21368	-82.3557	415
+old noarlunga	0	Old Noarlunga	152	-35.18209	138.50138	285
+old ochard	1	Old Orchard	3639	40.65788	-75.26212	339
+old ochard bich	1	Old Orchard Beach	3643	43.51731	-70.37755	394
+old orchard	0	Old Orchard	3639	40.65788	-75.26212	339
+	1	Old Orchard Beach	3643	43.51731	-70.37755	394
+old orchard beach	0	Old Orchard Beach	3643	43.51731	-70.37755	394
+old orchard bich	1	Old Orchard Beach	3643	43.51731	-70.37755	394
+old orcherd	1	Old Orchard	3639	40.65788	-75.26212	339
+old ottawa east	0	Old Ottawa East	469	45.40857	-75.67767	363
+old pekin	1	New Pekin	3622	38.50506	-86.01692	314
+old rexdale	2	Elms-Old Rexdale	469	43.72152	-79.54898	368
+old reynella	0	Old Reynella	152	-35.10353	138.53365	323
+old river vinfri	1	Old River-Winfree	3618	29.86828	-94.8327	311
+old river winfree	0	Old River-Winfree	3618	29.86828	-94.8327	311
+old road	1	Old Road Town	1647	17.32215	-62.80337	322
+old road town	0	Old Road Town	1647	17.32215	-62.80337	322
+old rosario	1	Rosario	2557	13.84544	121.20478	100	13.85° N 121.20° E
+old roud taun	1	Old Road Town	1647	17.32215	-62.80337	322
+old sajbruk	1	Old Saybrook	3641	41.29177	-72.3762	403
+old saluda town	1	Saluda	3628	34.00152	-81.77205	356
+old santa lucia	1	Santa Lucia	2549	15.48184	120.77456	361	Province of Nueva Ecija
+old saratoga	1	Schuylerville	3645	43.10008	-73.58178	314
+old saybrook	0	Old Saybrook	3641	41.29177	-72.3762	403
+old saybrook center	0	Old Saybrook Center	3641	41.29123	-72.37176	331
+old saybrook center cdp	1	Old Saybrook Center	3641	41.29123	-72.37176	331
+old sehjbruk	1	Old Saybrook	3641	41.29177	-72.3762	403
+old sejbruk senter	1	Old Saybrook Center	3641	41.29123	-72.37176	331
+old settlement	2	Fale old settlement	3396	-9.38516	-171.24675	211
+old seventynine	1	Millen	3632	32.80405	-81.94928	347
+old shinyanga	0	Old Shinyanga	3568	-3.55	33.4	438
+old siccum	1	Sylvania	3632	32.75044	-81.63678	341
+old simferopol	1	Stare misto	3586	44.94677	34.10905	440
+old siti	1	Old City	3639	39.9465	-75.14684	349
+old society	1	Winchester Center	3641	41.9001	-73.13483	404
+old sterling	1	Sterling	3619	39.00622	-77.4286	444
+old store	1	Pageland	3628	34.77321	-80.39173	344
+old stores	0	Old Stores	1693	19.39273	-81.39358	348
+old swan	0	Old Swan	1038	53.41392	-2.90889	419
+old tafo	1	Tafo	1082	6.73156	-1.6137	470
+old tapan	1	Old Tappan	3637	41.01065	-73.99125	378
+old tappan	0	Old Tappan	3637	41.01065	-73.99125	378
+old taun	1	Old Town	3643	44.93423	-68.64531	388
+	1	Old Town	3626	39.294	-76.60719	308
+old toongabbie	0	Old Toongabbie	155	-33.78763	150.96897	319
+old town	0	Old Town	3643	44.93423	-68.64531	388
+	0	Old Town	3626	39.294	-76.60719	308
+	1	Las Vegas	3660	36.17497	-115.13722	581
+	1	Baltimore	3626	39.29038	-76.61219	577
+	1	Winchester	3619	39.18566	-78.16333	444
+	1	Stare misto	3586	44.94677	34.10905	440
+	1	Staré Mesto	3181	48.15039	17.09002	436
+	1	Stare Misto	3611	50.44759	30.52635	432
+	1	Harrodsburg	3624	37.7623	-84.84329	392
+	1	Staré Město	737	50.087	14.42024	380
+	1	Lake City	3630	35.81619	-90.43427	337
+	1	McConnelsville	3627	39.64868	-81.85319	326
+	1	Gamla Stan	2944	59.32627	18.07251	318
+	1	Rockford	3627	40.68783	-84.64663	305	Mercer County
+	1	Frankfort	3627	39.40145	-83.18074	303
+	2	Dali Old Town	610	25.68863	100.15894	492
+	2	Teshi Old Town	1081	5.58365	-0.10722	486
+old trafford	0	Old Trafford	1038	53.45756	-2.28818	403
+old tung chung hang	1	San Tung Chung Hang	1199	22.27875	113.94307	506
+old tuxedo	0	Old Tuxedo	474	49.87142	-97.21323	331
+old tye	1	Dover	3637	40.88399	-74.5621	426
+old uniontown	1	Anacostia	3631	38.8665	-76.98386	407
+old valdez	1	Valdez	3662	61.13083	-146.34833	359
+old vansville	1	Beltsville	3626	39.03483	-76.90747	422
+old vestberi	1	Old Westbury	3645	40.78871	-73.59957	367
+old virum	1	Gammel Virum	769	55.78997	12.46958	418
+old west end	0	Old West End	476	47.54879	-52.72651	278
+old westbury	0	Old Westbury	3645	40.78871	-73.59957	367
+old windsor	0	Old Windsor	1038	51.45807	-0.58674	386
+old woking	0	Old Woking	1038	51.30215	-0.54163	321
+old yundum	0	Old Yundum	1098	13.3625	-16.68611	408
+oldabari	1	Odlābāri	1385	26.83644	88.62943	409
+oldam	1	Oldham	1038	53.54051	-2.1183	537
+oldamas	1	Oldham	1038	53.54051	-2.1183	537
+oldbawn	0	Oldbawn	1329	53.27556	-6.3675	399
+oldberis	1	Oldbury	1038	52.5	-2.01667	404
+oldboro	1	Aldeburgh	1038	52.15492	1.60215	337
+oldbridge	1	Old Bridge	3637	40.41483	-74.36543	438
+oldbridzh	1	Old Beach	157	-42.77758	147.26659	327
+oldbury	0	Oldbury	1038	52.5	-2.01667	404
+oldbury smethwick	1	Oldbury	1038	52.5	-2.01667	404
+oldcastle	0	Oldcastle	1329	53.76648	-7.16284	314
+olde	1	Oelde	751	51.8289	8.14724	447
+oldeberkoop	0	Oldeberkoop	2410	52.93788	6.13089	308
+oldeberkop	1	Oldeberkoop	2410	52.93788	6.13089	308
+oldeboorn	1	Aldeboarn	2410	53.05	5.9	318
+oldebroek	0	Oldebroek	2411	52.445	5.90139	352
+oldebruk	1	Oldebroek	2411	52.445	5.90139	352
+oldehaske	1	Oudehaske	2410	52.95709	5.87095	327
+oldehnburg	1	Oldenburg	754	53.14039	8.21479	520
+oldehove	0	Oldehove	2414	53.30333	6.39583	313
+oldem	1	Oldham	1038	53.54051	-2.1183	537
+oldema	1	Oldham	1038	53.54051	-2.1183	537
+oldemarkt	0	Oldemarkt	2407	52.82083	5.975	339
+oldemburgh	1	Oldenburg	754	53.14039	8.21479	520
+oldemburgo	1	Oldenburg	754	53.14039	8.21479	520
+	1	Oldenburg in Holstein	756	54.29498	10.89043	400
+oldenboerj	1	Oldenburg	754	53.14039	8.21479	520
+oldenborj	1	Oldenburg	754	53.14039	8.21479	520
+oldenbourg	1	Oldenburg	754	53.14039	8.21479	520
+oldenbourg en holstein	1	Oldenburg in Holstein	756	54.29498	10.89043	400
+oldenburg	0	Oldenburg	754	53.14039	8.21479	520
+	1	Oldenburg in Holstein	756	54.29498	10.89043	400
+oldenburg in holstein	0	Oldenburg in Holstein	756	54.29498	10.89043	400
+oldenburg in kholshtajn	1	Oldenburg in Holstein	756	54.29498	10.89043	400
+oldenburg oldenburg	1	Oldenburg	754	53.14039	8.21479	520
+oldenburg vo kholshtajn	1	Oldenburg in Holstein	756	54.29498	10.89043	400
+oldenburgas	1	Oldenburg	754	53.14039	8.21479	520
+oldenburgo	1	Oldenburg	754	53.14039	8.21479	520
+oldenburgum	1	Oldenburg	754	53.14039	8.21479	520
+	1	Oldenburg in Holstein	756	54.29498	10.89043	400
+oldendorf	0	Oldendorf	754	53.59068	9.25325	345	53.59° N 9.25° E
+	0	Oldendorf	756	53.95341	9.45858	309
+	0	Oldendorf	754	53.15613	10.21532	301	53.16° N 10.22° E
+	2	Hessisch Oldendorf	754	52.17269	9.24913	430
+	2	Preußisch Oldendorf	751	52.30589	8.49341	413
+oldendorf luhe	1	Oldendorf	754	53.15613	10.21532	301	53.16° N 10.22° E
+oldenhagen a 1247	1	Altenhagen Eins	754	52.17083	9.51553	306
+oldenhove	1	Oldehove	2414	53.30333	6.39583	313
+oldenico	0	Oldenico	1467	45.40276	8.38103	236
+oldensvort	1	Oldenswort	756	54.37243	8.93996	311
+oldenswort	0	Oldenswort	756	54.37243	8.93996	311
+oldenzaal	0	Oldenzaal	2407	52.31333	6.92917	450
+oldenzal	1	Oldenzaal	2407	52.31333	6.92917	450
+olderbroek	1	Oldebroek	2411	52.445	5.90139	352
+olderdal	1	Olderdalen	2420	69.60407	20.53272	252
+olderdalen	0	Olderdalen	2420	69.60407	20.53272	252
+olderet	1	Eldoret	1566	0.52036	35.26993	568
+oldershot	1	Aldershot	1038	51.24827	-0.76389	460
+oldersotas	1	Aldershot	1038	51.24827	-0.76389	460
+oldersum	0	Oldersum	754	53.32764	7.34216	319
+olderton	1	Alderton	3663	47.16955	-122.22928	346
+oldesloe	2	Bad Oldesloe	756	53.81167	10.37417	439
+oldham	0	Oldham	1038	53.54051	-2.1183	537
+oldisleben	0	Oldisleben	744	51.30975	11.17112	340
+oldmars	1	Oldsmar	3621	28.03418	-82.6651	415
+oldmeldrum	0	Oldmeldrum	1039	57.33492	-2.3199	351
+oldridzas	1	Aldridge	1038	52.60549	-1.91715	443
+oldrisov	0	Oldřišov	742	49.9913	17.96074	316
+oldriver winfrees	1	Old River-Winfree	3618	29.86828	-94.8327	311
+oldrzyszow	1	Oldřišov	742	49.9913	17.96074	316
+olds	0	Olds	468	51.78341	-114.10199	396
+oldsmar	0	Oldsmar	3621	28.03418	-82.6651	415
+oldtown	1	Baltimore	3626	39.29038	-76.61219	577
+	1	Old Town	3643	44.93423	-68.64531	388
+	1	Edgartown	3642	41.38901	-70.51336	364
+	1	Lake City	3630	35.81619	-90.43427	337
+	1	Old Town	3626	39.294	-76.60719	308
+	1	Frankfort	3627	39.40145	-83.18074	303
+oldum	1	Oldham	1038	53.54051	-2.1183	537
+oldzeyte	1	Sangiyn Dalay	2133	46.65	103.31667	100
+	1	Höshööt	2122	48.1009	102.55686	100
+oldzeyte suma	1	Sangiyn Dalay	2133	46.65	103.31667	100
+oldzeytu	1	Ulaan-Uul	2124	46.0674	100.81724	100
+	1	Sangiyn Dalay	2133	46.65	103.31667	100
+oldziit	1	Ulaan-Uul	2124	46.0674	100.81724	100
+	1	Sangiyn Dalay	2133	46.65	103.31667	100
+	1	Höshööt	2122	48.1009	102.55686	100
+oldzit	1	Rashaant	2128	45.3	106.2	100
+oldziyt	0	Öldziyt	2122	48.52843	101.37394	100
+	0	Öldziyt	2127	44.68333	109.01667	100
+	1	Ulaan-Uul	2124	46.0674	100.81724	100
+	1	Sangiyn Dalay	2133	46.65	103.31667	100
+	1	Rashaant	2128	45.3	106.2	100
+	1	Höshööt	2122	48.1009	102.55686	100
+	2	Bat-Öldziyt	2129	48.21552	104.77318	100
+ole	1	Olean	3645	42.07756	-78.42974	414
+	1	Oleh	2368	5.46186	6.20624	100
+olea	0	Olea	2548	15.86237	120.49366	339
+olea de boedo	0	Olea de Boedo	959	42.6099	-4.4504	172
+olean	0	Olean	3645	42.07756	-78.42974	414
+olean point	1	Olean	3645	42.07756	-78.42974	414
+olearys	0	O'Leary's	476	47.56237	-52.77263	330
+olec	1	Stari Lec	2776	45.28401	20.96433	313
+olechky	1	Oleshky	3610	46.62553	32.72426	439
+oleckie	2	Kowale Oleckie	2578	54.16354	22.41666	335
+olecko	0	Olecko	2578	54.03374	22.50704	420
+olecz	1	Stari Lec	2776	45.28401	20.96433	313
+oledi jalaል	1	Ouled Djellal	839	34.43	5.06139	477
+olegario	2	Presidente Olegário	378	-18.41778	-46.41806	427
+oleggio	0	Oleggio	1467	45.59674	8.64213	410
+oleggio castello	0	Oleggio Castello	1467	45.74887	8.52713	327
+olegueira	1	Ulgueira	2672	38.78642	-9.47594	315
+oleh	0	Oleh	2368	5.46186	6.20624	100
+olehn park	1	Allen Park	3644	42.25754	-83.21104	444
+olehntaun	1	Allentown	3637	40.17789	-74.58349	326
+olehnzhehjl	1	Allendale	3637	41.04149	-74.12903	383
+olehsari	0	Olehsari	1291	-8.2158	114.3193	100
+oleiros	0	Oleiros	962	43.33333	-8.31667	455
+	0	Oleiros	2674	39.91893	-7.9137	376
+olejros	1	Oleiros	962	43.33333	-8.31667	455
+olejt	1	Olathe	3623	38.8814	-94.81913	513
+olejte	1	Olathe	3623	38.8814	-94.81913	513
+olejua	0	Olejua	958	42.62329	-2.14202	181
+olekminsk	1	Olyokminsk	2851	60.3743	120.4203	395
+oleksandirvka	1	Oleksandrivka	3591	46.32868	30.63562	388	46.33° N 30.64° E
+oleksandriia	1	Oleksandriya	3600	48.67466	33.11761	488
+	1	Oleksandriya	3602	50.73472	26.34675	338
+oleksandriiske	1	Oleksandriyske	3600	48.60444	32.98851	367
+oleksandrija	1	Oleksandriya	3600	48.67466	33.11761	488
+	1	Skole	3590	49.03767	23.51359	381
+	1	Oleksandriya	3602	50.73472	26.34675	338
+oleksandrijske	1	Oleksandriyske	3600	48.60444	32.98851	367
+oleksandrivka	0	Oleksandrivka	3600	48.968	32.23968	393
+	0	Oleksandrivka	3591	46.32868	30.63562	388	46.33° N 30.64° E
+	0	Oleksandrivka	3587	48.70744	36.9127	376	Kramatorskyi Raion
+	0	Oleksandrivka	3587	47.92073	37.57872	376	Donetsk Raion
+	0	Oleksandrivka	3601	47.69009	31.27756	372	Voznesensk Raion
+	0	Oleksandrivka	3591	46.61147	30.86444	356	46.61° N 30.86° E
+	0	Oleksandrivka	3591	45.89067	28.94747	339	Bolhrad Raion
+	0	Oleksandrivka	3599	48.13446	23.50949	336
+	0	Oleksandrivka	3591	46.44254	29.45463	327	Bilhorod-Dnistrovskyy Raion
+	0	Oleksandrivka	3601	46.83786	32.76344	313	Bashtanka Raion
+	0	Oleksandrivka	3610	46.11732	33.47793	304
+	0	Oleksandrivka	3593	46.5367	35.48685	302
+	1	Donetsk	3587	48.023	37.80224	596
+	1	Oleksandrivskyi	3587	47.96788	37.80335	470
+	1	Aleksandrovka	3586	45.57654	34.09947	312
+	2	Velyka Oleksandrivka	3610	47.31888	33.29059	382
+	2	Lozno-Oleksandrivka	3597	49.83976	38.74114	306
+oleksandrivka district	1	Oleksandrivskyi	3587	47.96788	37.80335	470
+oleksandrivsk	0	Oleksandrivsk	3597	48.58611	39.18946	381
+	1	Zaporizhzhya	3593	47.85167	35.11714	585	Zaporizhzhya Raion
+oleksandrivska slobidka	0	Oleksandrivska Slobidka	3611	50.41827	30.47807	423
+oleksandrivska sloboda	1	Polski Filvarky	3603	48.67641	26.56849	331
+oleksandrivskij	1	Oleksandrivskyi	3587	47.96788	37.80335	470
+oleksandrivskij rajon	1	Oleksandrivskyi	3587	47.96788	37.80335	470
+oleksandrivskyi	0	Oleksandrivskyi	3587	47.96788	37.80335	470
+oleksandrivskyi district	1	Oleksandrivskyi	3587	47.96788	37.80335	470
+oleksandrivskyi rayon	1	Oleksandrivskyi	3587	47.96788	37.80335	470
+oleksandriwka	1	Oleksandrivka	3591	46.32868	30.63562	388	46.33° N 30.64° E
+	1	Oleksandrivka	3591	46.44254	29.45463	327	Bilhorod-Dnistrovskyy Raion
+	1	Oleksandrivka	3601	46.83786	32.76344	313	Bashtanka Raion
+oleksandriya	0	Oleksandriya	3600	48.67466	33.11761	488
+	0	Oleksandriya	3602	50.73472	26.34675	338
+	1	Skole	3590	49.03767	23.51359	381
+oleksandriyske	0	Oleksandriyske	3600	48.60444	32.98851	367
+oleksandrovka	1	Oleksandrivka	3599	48.13446	23.50949	336
+oleksandrtal	1	Brytivka	3591	46.17409	30.28009	345
+oleksieve leonove	1	Chystyakove	3587	48.03876	38.59685	473
+oleksievka	1	Oleksiivka	3591	46.12058	30.06219	323
+	1	Oleksiivka	3610	46.28827	32.23882	302
+oleksievo druzhkivka	1	Oleksiyevo-Druzhkivka	3587	48.57909	37.60941	390
+oleksiievo druzhkivka	1	Oleksiyevo-Druzhkivka	3587	48.57909	37.60941	390
+oleksiivka	0	Oleksiivka	3598	49.39838	36.28664	326
+	0	Oleksiivka	3591	46.12058	30.06219	323
+	0	Oleksiivka	3610	46.28827	32.23882	302
+	1	Chystyakove	3587	48.03876	38.59685	473
+	1	Oleksiyivka	3598	50.04516	36.19322	470
+	1	Oleksiyvka	3609	48.41	27.26302	306
+	1	Alekseyevka	3586	45.58194	33.6298	297
+oleksiyevo druzhkivka	0	Oleksiyevo-Druzhkivka	3587	48.57909	37.60941	390
+oleksiyivka	0	Oleksiyivka	3598	50.04516	36.19322	470
+	1	Oleksiivka	3598	49.39838	36.28664	326
+	1	Oleksiivka	3591	46.12058	30.06219	323
+	1	Oleksiivka	3610	46.28827	32.23882	302
+oleksiyvka	0	Oleksiyvka	3609	48.41	27.26302	306
+olem	1	Olemps	1027	44.34638	2.5514	351
+olemps	0	Olemps	1027	44.34638	2.5514	351
+olen	0	Olen	255	51.14391	4.8598	351
+	0	Ølen	2425	59.60437	5.80799	295
+olenaya guba base	1	Snezhnogorsk	2812	69.19333	33.25314	408
+olenegorsk	0	Olenegorsk	2812	68.1432	33.25287	437
+olenegorsk i murmansk oblast	1	Olenegorsk	2812	68.1432	33.25287	437
+olenegorskas	1	Olenegorsk	2812	68.1432	33.25287	437
+olenek	1	Olenyok	2851	68.50472	112.4485	336
+olenekskaya kultbaza	1	Olenyok	2851	68.50472	112.4485	336
+oleneqorsk	1	Olenegorsk	2812	68.1432	33.25287	437
+olenevka	0	Olenevka	3586	45.38333	32.53333	316
+olengarbsen	1	Garbsen	754	52.41961	9.6033	480
+olenguruone	0	Olenguruone	1572	-0.5861	35.68769	345
+oleniegorsk	1	Olenegorsk	2812	68.1432	33.25287	437
+olenine	1	Olenyne	3604	51.53693	25.31017	303
+olenino	0	Olenino	2777	56.20917	33.48888	371
+	1	Olenyne	3604	51.53693	25.31017	303
+olenivka	0	Olenivka	3587	47.8272	37.65982	366
+olenivski kareri	1	Dokuchayevsk	3587	47.7522	37.67761	436
+olenivski kariery	1	Dokuchayevsk	3587	47.7522	37.67761	436
+olenivski karyery	1	Dokuchayevsk	3587	47.7522	37.67761	436
+olenjegorsk	1	Olenegorsk	2812	68.1432	33.25287	437
+olenjok	1	Olenyok	2851	68.50472	112.4485	336
+olenok	1	Olenyok	2851	68.50472	112.4485	336
+olenovka	1	Olenivka	3587	47.8272	37.65982	366
+olenskaya kultbaza	1	Olenyok	2851	68.50472	112.4485	336
+olenyne	0	Olenyne	3604	51.53693	25.31017	303
+olenyok	0	Olenyok	2851	68.50472	112.4485	336
+oleo	0	Óleo	373	-22.94139	-49.34194	340
+oler	2	Kelpen-Oler	2418	51.21817	5.82602	307
+oles	1	‘Olesh	1333	32.33199	34.98558	314
+olesa	1	Olesa de Montserrat	964	41.54372	1.89407	437
+olesa de bonesvall	1	Olesa de Bonesvalls	964	41.35435	1.84907	315
+olesa de bonesvalls	0	Olesa de Bonesvalls	964	41.35435	1.84907	315
+olesa de montserrat	0	Olesa de Montserrat	964	41.54372	1.89407	437
+oleschky	1	Oleshky	3610	46.62553	32.72426	439
+olesesti	0	Oleșești	2759	45.84781	27.10097	300
+olesh	0	‘Olesh	1333	32.33199	34.98558	314
+olesha	0	Olesha	3608	48.83357	25.13621	100
+oleshin	1	Oleshyn	3603	49.47055	26.93801	337
+oleshki	1	Oleshky	3610	46.62553	32.72426	439
+oleshky	0	Oleshky	3610	46.62553	32.72426	439
+oleshnica	1	Oleśnica	2582	51.21338	17.38986	457
+oleshnice	1	Olešnice	734	49.55755	16.42169	321
+oleshnik	1	Oleshnyk	3599	48.16532	22.96249	367
+oleshnya	1	Vilshana	3589	50.8201	34.02267	100
+oleshnyk	0	Oleshnyk	3599	48.16532	22.96249	367
+oleshyn	0	Oleshyn	3603	49.47055	26.93801	337
+olesiundas	1	Ålesund	2423	62.47225	6.15492	472
+oleski	1	Oleshky	3610	46.62553	32.72426	439
+oleskiw	0	Oleskiw	468	53.49777	-113.60726	318
+olesko	0	Olesko	3590	49.96233	24.89336	315
+	2	Březová-Oleško	731	49.91293	14.41412	317
+olesna	0	Olešná	3178	49.4236	18.67624	329
+olesnica	0	Oleśnica	2582	51.21338	17.38986	457
+	0	Oleśnica	2575	50.45357	21.06457	326
+olesnice	0	Olešnice	734	49.55755	16.42169	321
+	1	Oleśnica	2582	51.21338	17.38986	457
+olesnice na morave	1	Olešnice	734	49.55755	16.42169	321
+olesnicja	1	Oleśnica	2582	51.21338	17.38986	457
+olesno	0	Olesno	2586	50.87698	18.42094	401
+	0	Olesno	2574	50.20152	20.92578	324
+olesun	1	Ålesund	2423	62.47225	6.15492	472
+olesund	1	Ålesund	2423	62.47225	6.15492	472
+olesunn	1	Ålesund	2423	62.47225	6.15492	472
+oleszko	1	Olesko	3590	49.96233	24.89336	315
+oleszyce	0	Oleszyce	2573	50.1675	23.03481	372
+oletta	0	Oletta	1017	42.62991	9.35431	313
+	1	Genet	967	9.06667	38.5	468
+oletzko	1	Olecko	2578	54.03374	22.50704	420
+olevano	1	Olevano Romano	1469	41.85869	13.03601	375
+olevano di lomellina	0	Olevano di Lomellina	1466	45.21322	8.7175	288
+olevano romano	0	Olevano Romano	1469	41.85869	13.03601	375
+olevano sul tusciano	0	Olevano sul Tusciano	1461	40.65721	15.02305	381
+olevsk	0	Olevsk	3605	51.22482	27.65228	400
+olexandriwka	1	Oleksandrivka	3591	46.32868	30.63562	388	46.33° N 30.64° E
+	1	Oleksandrivka	3601	46.83786	32.76344	313	Bashtanka Raion
+oley	0	Oley	3639	40.38759	-75.78964	311
+oleye	0	Oleye	256	50.71396	5.28133	315
+olf	1	Wolf Point	3664	48.09057	-105.64056	346
+olfen	0	Olfen	751	51.70787	7.37893	408
+olga	0	Ol’ga	2852	43.74667	135.29419	364
+	0	Olga	3621	26.71896	-81.7123	329
+	1	Alga	1604	40.2363	71.49899	100
+olgapol	1	Olhopil	3592	48.17961	29.48856	359
+olgiate	1	Olgiate Comasco	1466	45.78436	8.96816	403
+olgiate calco	1	Olgiate Molgora	1466	45.73028	9.40335	380
+olgiate comasco	0	Olgiate Comasco	1466	45.78436	8.96816	403
+olgiate molgora	0	Olgiate Molgora	1466	45.73028	9.40335	380
+olgiate novocomense	1	Olgiate Comasco	1466	45.78436	8.96816	403
+olgiate olona	0	Olgiate Olona	1466	45.63706	8.88147	409
+olgii	0	Ölgii	2118	48.96833	89.9625	445
+	1	Har-Us	2120	49.03333	92.03333	100
+olgin	1	Holguín	689	20.88722	-76.26306	550
+olginate	0	Olginate	1466	45.79126	9.41869	384
+olginka	0	Ol’ginka	2821	44.2075	38.89111	326
+	1	Olhynka	3587	47.69527	37.50895	347
+olgino	0	Ol’gino	2826	59.83702	29.92266	388
+	0	Ol’gino	2778	60.00928	30.11559	329
+	1	Moskalënki	2840	54.93824	71.93575	395
+olginskaja	1	Ol’ginskaya	2786	47.18732	39.95187	372
+	1	Ol’ginskaya	2821	45.9461	38.54864	365
+olginskaya	0	Ol’ginskaya	2786	47.18732	39.95187	372
+	0	Ol’ginskaya	2821	45.9461	38.54864	365
+olginskoe	1	Olhynka	3587	47.69527	37.50895	347
+olginskoye	1	Olhynka	3587	47.69527	37.50895	347
+olgivka	1	Olhivka	3610	46.79243	33.19597	311
+olgiy	1	Ölgii	2118	48.96833	89.9625	445
+	1	Har-Us	2120	49.03333	92.03333	100
+olgod	0	Ølgod	768	55.80682	8.62859	357
+olgopil	1	Olhopil	3592	48.17961	29.48856	359
+olgopol	1	Olhopil	3592	48.17961	29.48856	359
+olgovka	1	Olhivka	3610	46.79243	33.19597	311
+olgueira	1	Ulgueira	2672	38.78642	-9.47594	315
+olgun	0	Olgun	3459	38.08786	39.84779	304
+olhalvo	0	Olhalvo	2672	39.09893	-9.06545	326
+olhao	0	Olhão	2675	37.0286	-7.8411	447
+olhava	1	Volkhov	2826	59.92335	32.33966	466
+olhivka	0	Olhivka	3610	46.79243	33.19597	311
+olho dagua	0	Olho d'Água	359	-7.22778	-37.75056	378
+	1	Ouro Branco	366	-9.16667	-37.35667	406
+olho dagua das cunhas	0	Olho d’Água das Cunhãs	362	-4.13873	-45.11881	425
+olho dagua das flores	0	Olho d'Água das Flores	366	-9.53611	-37.29389	433
+olho dagua do borges	0	Olho d'Água do Borges	364	-5.95639	-37.70556	359
+olho dagua do casado	0	Olho d'Água do Casado	366	-9.50194	-37.83389	393
+olho dagua do piaui	0	Olho d'Água do Piauí	367	-5.84139	-42.575	342
+olho dagua dos borges	1	Olho d'Água do Borges	364	-5.95639	-37.70556	359
+olho dagua grande	0	Olho d'Água Grande	366	-10.05833	-36.81667	364
+olho marinho	0	Olho Marinho	2678	39.32791	-9.23179	307
+olhopil	0	Olhopil	3592	48.17961	29.48856	359
+olhos dagua	0	Olhos d'Água	378	-17.39694	-43.57333	373
+	1	Ipuã	373	-20.43806	-48.01222	416
+	1	Olhos de Água	2675	37.09024	-8.19168	412
+olhos dagua do acioli	1	Igaci	366	-9.53694	-36.63361	441
+olhos de agua	0	Olhos de Água	2675	37.09024	-8.19168	412
+olhynka	0	Olhynka	3587	47.69527	37.50895	347
+oli	1	Oley	3639	40.38759	-75.78964	311
+	1	Ólafsvík	1453	64.89429	-23.70918	301
+oli atna	1	Bol’shaya Atnya	2811	56.25059	49.45161	100
+oli kaybic	1	Bol’shiye Kaybitsy	2811	55.40331	48.18552	100
+olia speciosa	0	Olia Speciosa	1457	39.27806	9.525	254
+oliana	0	Oliana	964	42.06895	1.31353	325
+olians	1	Alliance	3627	40.91534	-81.10593	434
+	1	Alliance	3651	42.10163	-102.87215	393
+olias del rey	0	Olías del Rey	951	39.94436	-3.98684	373
+olibeira nto ospital	1	Oliveira do Hospital	2688	40.3618	-7.86014	367
+olibribouo	0	Olibribouo	570	6.0151	-5.874	325
+olica	1	Olyka	3604	50.72272	25.81208	349
+oliena	0	Oliena	1457	40.27617	9.40193	386
+oliete	0	Oliete	956	40.99791	-0.67429	268
+oligbe	0	Oligbé	570	5.56463	-5.24677	349
+oligicus	1	Olite-Erriberri	958	42.47971	-1.65196	354
+oligitum	1	Olite-Erriberri	958	42.47971	-1.65196	354
+olijan	1	Olean	3645	42.07756	-78.42974	414
+olijfant	1	Olyphant	3639	41.46841	-75.60297	371
+olik	1	Olyka	3604	50.72272	25.81208	349
+olika	1	Olyka	3604	50.72272	25.81208	349
+olimar	2	Santa Clara de Olimar	3669	-32.92254	-54.94447	337
+olimar santa clara	1	Santa Clara de Olimar	3669	-32.92254	-54.94447	337
+olimbia arkhaia	1	Archaía Olympía	1125	37.64788	21.6271	405
+olimpeje	1	Olympia	3663	47.04491	-122.90169	475
+olimpi	1	Olympia	3663	47.04491	-122.90169	475
+olimpia	0	Olímpia	373	-20.73722	-48.91472	474
+	1	Olympia	3663	47.04491	-122.90169	475
+	2	Nova Olímpia	382	-14.79722	-57.28806	421
+	2	Nova Olímpia	376	-23.47194	-53.08861	377
+olimpica del poblenou	2	la Vila Olímpica del Poblenou	964	41.39074	2.19679	367
+olimpie selva	2	Lamie di Olimpie-Selva	1460	40.81714	17.33478	343
+olimpija	1	Olympia	3663	47.04491	-122.90169	475
+	1	Olímpia	373	-20.73722	-48.91472	474
+	1	Archaía Olympía	1125	37.64788	21.6271	405
+olimpija fields	1	Olympia Fields	3633	41.51337	-87.67421	370
+olimpija filds	1	Olympia Fields	3633	41.51337	-87.67421	370
+olimpija khajts	1	Olympia Heights	3621	25.72677	-80.35533	413
+olimpino	2	Monte Olimpino	1466	45.82617	9.04948	344
+olimpio	2	Matias Olímpio	367	-3.71583	-42.55556	404
+olimpio noronha	0	Olímpio Noronha	378	-22.06778	-45.26389	341
+olimpiya	1	Olympia	3663	47.04491	-122.90169	475
+olimpo	0	Olimpo	2627	18.00191	-66.10822	340
+	1	Pedro Osório	380	-31.86557	-52.82718	387
+	1	Fuerte Olimpo	2722	-21.04153	-57.87377	340
+olina	2	Ko Olina	3667	21.33993	-158.12562	326
+olina do marnhao	2	Nova Olina do Marnhao	362	-2.84206	-45.69789	100
+olina honokai hale	2	Ko ʻOlina-Honokai Hale	3667	21.33731	-158.11729	346
+olinala	0	Olinalá	2270	17.77841	-98.73937	376
+olinda	0	Olinda	360	-8.00889	-34.85528	556
+	0	Olinda	156	-37.85	145.36667	295
+	1	Olinda – CDP	3667	20.82368	-156.29236	308
+	2	Nova Olinda	365	-7.09167	-39.68056	419
+	2	Nova Olinda	361	-7.63167	-48.4225	408
+	2	Nova Olinda	359	-7.47972	-38.04222	376
+	2	Jardim Olinda	376	-22.54972	-52.03639	313
+olinda cdp	0	Olinda – CDP	3667	20.82368	-156.29236	308
+olinda do maranhao	2	Nova Olinda do Maranhão	362	-2.80966	-45.70295	416
+olinda do norte	2	Nova Olinda do Norte	368	-3.89174	-59.09542	458
+olinda house lots	1	Olinda – CDP	3667	20.82368	-156.29236	308
+olinda kdp	1	Olinda – CDP	3667	20.82368	-156.29236	308
+olinda nova do maranhao	0	Olinda Nova do Maranhão	362	-2.99806	-44.99694	413
+olindina	0	Olindina	369	-11.36667	-38.33333	445
+olinf	1	Ólynthos	1132	40.29147	23.34205	305
+olinfos	1	Ólynthos	1132	40.29147	23.34205	305
+olingan	0	Olingan	2551	8.5381	123.3216	389
+olino	1	Ol’gino	2826	59.83702	29.92266	388
+olint	1	Ólynthos	1132	40.29147	23.34205	305
+olintepec	0	Olintepec	2277	18.74056	-98.98722	326
+olintepek	1	Olintepec	2277	18.74056	-98.98722	326
+olintepeque	0	Olintepeque	1138	14.88605	-91.51472	100
+olintla	0	Olintla	2272	20.10196	-97.68427	328
+olinto	1	Ólynthos	1132	40.29147	23.34205	305
+	2	Antônio Olinto	376	-25.98611	-50.19722	385
+olio	1	Kirtland	3657	36.73417	-108.3598	390
+oliolas	1	Ollioules	1026	43.1399	5.84766	414
+olischewka	1	Olyshivka	3607	51.21862	31.33582	326
+olisevka	1	Olyshivka	3607	51.21862	31.33582	326
+olishevka	1	Olyshivka	3607	51.21862	31.33582	326
+olishivka	1	Olyshivka	3607	51.21862	31.33582	326
+olisipo	1	Lisbon	2672	38.72509	-9.1498	601
+olisivka	1	Olyshivka	3607	51.21862	31.33582	326
+olissipo	1	Lisbon	2672	38.72509	-9.1498	601
+olit	1	Olite-Erriberri	958	42.47971	-1.65196	354
+olita	1	Alytus	1812	54.39574	24.03885	469
+olite	1	Olite-Erriberri	958	42.47971	-1.65196	354
+olite erriberri	0	Olite-Erriberri	958	42.47971	-1.65196	354
+oliulas	1	Ollioules	1026	43.1399	5.84766	414
+olius	0	Olius	964	42.01035	1.5646	281
+oliv branch	1	Olive Branch	3635	34.96176	-89.82953	456
+oliv brehnch	1	Olive Branch	3635	34.96176	-89.82953	456
+oliv gill	1	Olive Hill	3624	38.30008	-83.17407	321
+oliv khil	1	Olive Hill	3624	38.30008	-83.17407	321
+oliv khill	1	Olive Hill	3624	38.30008	-83.17407	321
+oliva	0	Oliva	949	38.91971	-0.11935	445
+	0	Oliva	128	-32.03823	-63.57063	411
+	1	La Oliva	952	28.61052	-13.92912	441
+	1	Olivet	1019	47.86219	1.8991	435
+	1	Oliwa	2581	54.40723	18.55363	417
+	1	Olivia	2237	-20.28778	57.73097	360
+	1	Oliva de Plasencia	948	40.11227	-6.08648	243
+	2	Santa Oliva	964	41.25357	1.55086	344
+oliva de frontera	1	Oliva de la Frontera	948	38.27595	-6.91873	376
+oliva de jerez	1	Oliva de la Frontera	948	38.27595	-6.91873	376
+oliva de la frontera	0	Oliva de la Frontera	948	38.27595	-6.91873	376
+oliva de merida	0	Oliva de Mérida	948	38.79051	-6.12402	328
+oliva de plasencia	0	Oliva de Plasencia	948	40.11227	-6.08648	243
+oliva gessi	0	Oliva Gessi	1466	45.00597	9.17317	146
+olivadi	0	Olivadi	1456	38.72558	16.4237	271
+olivaes	1	Olivais	2672	38.76994	-9.10674	453
+olivais	0	Olivais	2672	38.76994	-9.10674	453
+	2	Santo António dos Olivais	2688	40.21805	-8.40523	461
+olival	0	Olival	2672	38.77079	-9.25015	463
+	0	Olival	2683	41.05024	-8.54416	376
+olival basto	0	Olival Basto	2672	38.79079	-9.16621	378
+olivana	2	Fara Olivana	1466	45.49508	9.74906	260
+olivar	0	Olivar	593	-34.20968	-70.81944	342
+	2	El Olivar	1218	15.08333	-87.88333	311
+	2	Cañizar del Olivar	956	40.81622	-0.64567	208
+olivar alto	1	Olivar	593	-34.20968	-70.81944	342
+olivares	0	Olivares	947	37.41802	-6.15603	394
+	1	Olivarez	3618	26.22841	-97.99223	358
+	1	Olivares de Júcar	951	39.76101	-2.35589	271
+olivares de duero	0	Olivares de Duero	959	41.63755	-4.36547	253
+olivares de jucar	0	Olivares de Júcar	951	39.76101	-2.35589	271
+olivarez	0	Olivarez	3618	26.22841	-97.99223	358
+olivas	2	Cinco Olivas	956	41.33966	-0.37116	212
+olive	2	Mount Olive	3636	35.19655	-78.06638	368
+	2	Mount Olive	3617	33.67094	-86.8561	361
+	2	Mount Olive	3633	39.07227	-89.72731	331
+olive branch	0	Olive Branch	3635	34.96176	-89.82953	456
+olive hill	0	Olive Hill	3624	38.30008	-83.17407	321
+olive silverstone jamestown	2	Mount Olive-Silverstone-Jamestown	469	43.74687	-79.58726	422
+olivedos	0	Olivedos	359	-6.99056	-36.24417	356
+oliveht	1	Olivet	3644	42.44143	-84.92415	321
+olivehtt	1	Olivette	3634	38.66533	-90.37595	390
+olivehurst	0	Olivehurst	3656	39.09545	-121.55219	414
+oliveira	0	Oliveira	378	-20.69639	-44.82722	461
+	0	Oliveira	2682	41.47819	-8.46965	379
+	2	Sales Oliveira	373	-20.77194	-47.83806	406
+	2	Senhora de Oliveira	378	-20.79389	-43.34444	374
+	2	Capitão Gervásio Oliveira	367	-8.49028	-41.81972	360
+oliveira de azemeis	0	Oliveira de Azemeis	2685	40.84101	-8.47555	407
+oliveira de bairro	1	Oliveira do Bairro	2685	40.5146	-8.49386	380
+oliveira de fatima	0	Oliveira de Fátima	361	-10.70778	-48.90667	309
+oliveira de frades	0	Oliveira de Frades	2681	40.73357	-8.17481	100
+oliveira do bairro	0	Oliveira do Bairro	2685	40.5146	-8.49386	380
+oliveira do brejinho	1	Oliveira dos Brejinhos	369	-12.31694	-42.89611	434
+oliveira do douro	0	Oliveira do Douro	2683	41.12466	-8.58463	439
+oliveira do hospital	0	Oliveira do Hospital	2688	40.3618	-7.86014	367
+oliveira do mondego	0	Oliveira do Mondego	2688	40.32305	-8.22367	304
+oliveira dos brejinhos	0	Oliveira dos Brejinhos	369	-12.31694	-42.89611	434
+oliveira fortes	0	Oliveira Fortes	378	-21.33889	-43.45639	331
+oliveirinha	0	Oliveirinha	2685	40.60715	-8.59198	370
+	2	Marco da Oliveirinha	2685	40.6146	-8.61944	372
+olivejra	1	Oliveira	378	-20.69639	-44.82722	461
+olivejra di azemejsh	1	Oliveira de Azemeis	2685	40.84101	-8.47555	407
+olivejra du oshpital	1	Oliveira do Hospital	2688	40.3618	-7.86014	367
+olivella	0	Olivella	964	41.31667	1.81667	336
+olivenca	0	Olivença	366	-9.51861	-37.19056	407
+	1	Olivenza	948	38.68269	-7.10046	408
+	2	São Paulo de Olivença	368	-3.37833	-68.8725	460
+olivenca a nova	1	Capunda Cavilongo	111	-14.96667	13.98333	100
+olivensa	1	Olivenza	948	38.68269	-7.10046	408
+olivenza	0	Olivenza	948	38.68269	-7.10046	408
+olivenza olivenca	1	Olivenza	948	38.68269	-7.10046	408
+oliver	0	Oliver	467	49.18306	-119.5524	371
+	0	Oliver	3639	39.91869	-79.71782	341
+	0	Oliver	3626	39.30802	-76.5993	328
+	1	Wîhkwêntôwin	468	53.54306	-113.52222	396
+	2	Mount Oliver	3639	40.41424	-79.98783	353
+oliver springs	0	Oliver Springs	3629	36.04452	-84.34437	351
+oliver valdefierro	0	Oliver-Valdefierro	956	41.64454	-0.93349	418
+olivera	1	Oliveira	378	-20.69639	-44.82722	461
+oliveri	0	Oliveri	1458	38.12515	15.06068	334
+olivers	1	Oliver Springs	3629	36.04452	-84.34437	351
+olives	2	Les Olives	1026	43.32393	5.4584	388
+olivet	0	Olivet	1019	47.86219	1.8991	435
+	0	Olivet	3644	42.44143	-84.92415	321
+	0	Olivet	3637	39.54817	-75.15463	315
+	0	Olivet	3629	35.21425	-88.20031	313
+	0	Olivet	3646	43.24082	-97.67534	192
+	1	Olivette	3634	38.66533	-90.37595	390
+	2	Mount Olivet	3624	38.53146	-84.03687	255
+oliveto	2	San Marzano Oliveto	1467	44.75445	8.29534	236
+oliveto citra	0	Oliveto Citra	1461	40.69039	15.23346	331
+oliveto lario	1	Vassena	1466	45.92998	9.28399	257
+oliveto lucano	0	Oliveto Lucano	1459	40.53554	16.18547	268
+olivett	1	Olivette	3634	38.66533	-90.37595	390
+olivetta san michele	0	Olivetta San Michele	1465	43.87872	7.51504	239
+olivette	0	Olivette	3634	38.66533	-90.37595	390
+olivia	0	Olivia	2237	-20.28778	57.73097	360
+	0	Olivia	3649	44.77635	-94.98972	337
+	1	Oliva	128	-32.03823	-63.57063	411
+	2	Caleta Olivia	126	-46.44785	-67.52274	475
+oliviers	2	La Fare-les-Oliviers	1026	43.55104	5.1943	382
+olivkherst	1	Olivehurst	3656	39.09545	-121.55219	414
+olivo	2	Fraccionamiento Monte Olivo	2294	19.98472	-102.25111	329
+	2	Higinio Olivo	2268	21.98012	-99.57935	308
+olivola	0	Olivola	1467	45.03725	8.36784	201
+olivos	0	Olivos	114	-34.50872	-58.48026	100
+	2	Los Olivos	2288	20.43917	-103.23778	388	Ixtlahuacán de los Membrillos
+	2	Los Olivos	3656	34.66776	-120.11487	306
+	2	Los Olivos	2288	19.20778	-102.86194	303	Jilotlán de los Dolores
+	2	Los Olivos	2486	7.91852	-80.48801	280
+olivosi	1	Olivos	114	-34.50872	-58.48026	100
+oliwa	0	Oliwa	2581	54.40723	18.55363	417
+olixdorf	1	Oelixdorf	756	53.92738	9.56383	324
+oliziriboue	2	Zozo Oliziriboué	570	5.73133	-5.67773	347
+oliምፒya	1	Olympia	3663	47.04491	-122.90169	475
+oljantaintambas	1	Ollantaytambo	2503	-13.25722	-72.26306	330
+oljantajtambo	1	Ollantaytambo	2503	-13.25722	-72.26306	330
+oljavidovo	1	Ol'yavidovo	2788	56.5033	37.7516	302
+oljenin	1	Olenino	2777	56.20917	33.48888	371
+oljokminsk	1	Olyokminsk	2851	60.3743	120.4203	395
+oljoro orok	1	Ol Joro Orok	1573	-0.07473	36.36288	333
+oljudeniz	1	Ölüdeniz	3470	36.56674	29.14467	344
+oljul	1	Ollioules	1026	43.1399	5.84766	414
+olk	1	Fuerte Olimpo	2722	-21.04153	-57.87377	340
+olka	1	Holcá	2278	20.75704	-88.92834	330
+olka sara	1	Kolkā Sarā	1421	37.12952	50.26538	305
+olkahinen	0	Olkahinen	984	61.52526	23.94325	297
+olkakhinen	1	Olkahinen	984	61.52526	23.94325	297
+olkhazar kiotar	1	Alkhazurovo	2794	43.0639	45.65134	374
+olkhazaran kiotar	1	Alkhazurovo	2794	43.0639	45.65134	374
+olkhing	1	Olching	747	48.2	11.33333	438
+olkhov	1	Vilkhivka	3598	49.98769	36.51372	310
+olkhovatka	0	Ol’khovatka	2780	50.27927	39.29357	361
+	1	Vilkhuvatka	3598	50.1865	37.51511	312
+olkhovatyy	1	Vilkhovatyi	3599	48.01245	24.17047	314
+olkhovchik	1	Vilkhivchyk	3599	48.12813	23.7362	316
+olkhovcy	1	Vilkhivtsi	3599	48.10658	23.74842	353
+olkhovec	1	Vilkhovets	3594	49.03626	30.8877	349
+olkhovets	1	Vilkhovets	3594	49.03626	30.8877	349
+olkhovka	0	Ol’khovka	2802	49.85921	44.56234	100
+	1	Vilkhivka	3599	48.26513	23.06739	327
+olkhovskij	1	Artemovsk	2838	54.34833	93.43556	334
+olkhovskiy	1	Artemovsk	2838	54.34833	93.43556	334
+olkhovtsy	1	Vilkhivtsi	3599	48.10658	23.74842	353
+olkhovtsy lazy	1	Vilkhivtsi-Lazy	3599	48.12813	23.69231	351
+olkino	1	Ol’gino	2778	60.00928	30.11559	329
+olkot	1	Olcott	3645	43.33783	-78.71476	310
+olkott	1	Olcott	3645	43.33783	-78.71476	310
+olkuatitan	1	Olcuatitán	2281	18.19031	-92.96128	324
+olkusa	1	Olkusz	2574	50.2813	19.56503	458
+olkusas	1	Olkusz	2574	50.2813	19.56503	458
+olkush	1	Olkusz	2574	50.2813	19.56503	458
+olkusz	0	Olkusz	2574	50.2813	19.56503	458
+oll	1	Olombo	531	-1.2653	15.89996	389
+olla	0	Olla	3625	31.90294	-92.24319	314
+	2	Garganta la Olla	948	40.11049	-5.77665	307
+	2	Colonia la Calzada (La Olla)	2286	20.50278	-100.95889	301
+ollachea	0	Ollachea	2504	-13.79403	-70.4722	100
+ollainville	0	Ollainville	1024	48.59081	2.21936	369
+ollantaitambo	1	Ollantaytambo	2503	-13.25722	-72.26306	330
+ollantaytambo	0	Ollantaytambo	2503	-13.25722	-72.26306	330
+ollaraya	2	San Miguel de Ollaraya	2504	-16.21956	-68.99086	100
+ollas	2	Las Ollas	2635	18.014	-66.421	329
+	2	Las Ollas	2274	16.78146	-92.55278	307
+ollas arriba	1	Las Ollas Arriba	2480	8.81282	-79.90055	100
+ollastra	0	Ollastra	1457	39.95095	8.73423	309
+ollastra usellus	1	Albagiara	1457	39.78724	8.86184	246
+ollauri	0	Ollauri	961	42.54256	-2.83448	249
+olle	2	Raillencourt-Sainte-Olle	1016	50.18333	3.16667	339
+ollem	1	Olm	1818	49.65722	6.00028	325
+olleo	0	Olléo	571	9.60842	-5.78626	361
+olleria	1	L'Olleria	949	38.91667	-0.55	388
+olleros	0	Olleros	2498	-6.04861	-77.64583	206
+	0	Olleros	2494	-9.66682	-77.46563	100
+	1	Santo Domingo de Los Olleros	2507	-12.21489	-76.51213	200
+ollersdorf	1	Ollersdorf im Burgenland	146	47.18333	16.16667	299
+ollersdorf burgenland	1	Ollersdorf im Burgenland	146	47.18333	16.16667	299
+ollersdorf im burgenland	0	Ollersdorf im Burgenland	146	47.18333	16.16667	299
+ollieres	1	Saint-Genis-les-Ollières	1020	45.7571	4.72625	370
+ollignies	0	Ollignies	256	50.68794	3.86229	319
+ollila	1	Solnechnoye	2778	60.15612	29.94753	314
+ollio ilio	1	Ilioilio	2548	15.9616	119.7658	333
+ollioules	0	Ollioules	1026	43.1399	5.84766	414
+olliul	1	Ollioules	1026	43.1399	5.84766	414
+ollnborg	1	Oldenburg	754	53.14039	8.21479	520
+ollolai	0	Ollolai	1457	40.16805	9.17776	313
+ollombo	1	Olombo	531	-1.2653	15.89996	389
+ollomont	0	Ollomont	1474	45.84976	7.3106	186
+ollon	0	Ollon	549	46.29524	6.99314	382
+	2	Villars-sur-Ollon	549	46.29832	7.05631	340
+ollon vd	1	Ollon	549	46.29524	6.99314	382
+olloniego	0	Olloniego	965	43.29878	-5.82357	302
+olm	0	Olm	1818	49.65722	6.00028	325
+	1	Olympia	3663	47.04491	-122.90169	475
+	2	Nieder-Olm	749	49.91166	8.20533	393
+	2	Ober-Olm	749	49.93722	8.18889	362
+olmalik	1	Olmaliq	3694	40.84472	69.59833	513
+olmaliq	0	Olmaliq	3694	40.84472	69.59833	513
+olmazor	1	Zafar	3694	40.98333	68.9	439
+olmeca	2	Fraccionamiento Ciudad Olmeca	2271	18.15056	-94.5525	421
+olmeda	2	Capiago-Intimiano-Olmeda	1466	45.76898	9.12764	372
+olmeda de cobeta	0	Olmeda de Cobeta	951	40.85971	-2.1828	209
+olmeda de la cuesta	0	Olmeda de la Cuesta	951	40.31088	-2.47592	172
+olmeda del rey	0	Olmeda del Rey	951	39.8	-2.08333	235
+olmedilla de alarcon	0	Olmedilla de Alarcón	951	39.61667	-2.1	219
+olmedilla de eliz	0	Olmedilla de Eliz	951	40.30232	-2.41952	160
+olmedillo de roa	0	Olmedillo de Roa	959	41.78362	-3.93419	229
+olmedo	0	Olmedo	1457	40.65156	8.38021	356
+	0	Olmedo	959	41.28706	-4.68878	355
+	0	Olmedo	876	-3.93435	-79.64646	100
+	0	Olmedo	884	-1.39527	-80.2108	100
+	2	Llano de Olmedo	959	41.26727	-4.61386	195
+olmedo de camaces	0	Olmedo de Camaces	959	40.87967	-6.6236	217
+olmedo perdomo	1	Quingue	874	0.71788	-80.0944	100
+olmedo perdomo franco	1	Quingue	874	0.71788	-80.0944	100
+olmen	0	Olmen	255	51.14228	5.14999	358
+olmeneta	0	Olmeneta	1466	45.2354	10.02318	297
+olmeto	0	Olmeto	1017	41.71724	8.91783	307
+olmi	1	Vignole-Olmi	1470	43.86696	10.99045	316
+	2	San Floriano-Olmi	1462	45.67349	12.33039	357
+olmic	1	Olomouc	732	49.59552	17.25175	500
+olmillos de castro	0	Olmillos de Castro	959	41.73179	-5.96791	258
+olmillos de muno	0	Olmillos de Muñó	959	42.20322	-3.93911	169
+olmito	0	Olmito	3618	26.02174	-97.53415	309
+olmo	1	Olmo al Brembo	1466	45.97006	9.65034	262
+	2	Villar del Olmo	963	40.33468	-3.23399	327
+	2	Quintanilla del Olmo	959	41.90561	-5.40726	176
+olmo al brembo	0	Olmo al Brembo	1466	45.97006	9.65034	262
+olmo de fuentiduena	2	Fuente el Olmo de Fuentidueña	959	41.37929	-4.00086	210
+olmo gentile	0	Olmo Gentile	1467	44.58574	8.24694	138
+olmos	0	Olmos	2501	-5.98472	-79.74528	399
+	1	Empalme Olmos	3678	-34.69753	-55.89268	362
+olmos de esgueva	0	Olmos de Esgueva	959	41.68815	-4.52255	234
+olmos de ojeda	0	Olmos de Ojeda	959	42.72274	-4.42446	247
+olmos de penafiel	0	Olmos de Peñafiel	959	41.57142	-4.04316	195
+olmos park	0	Olmos Park	3618	29.47884	-98.48752	308
+olmpani	1	Albany	3645	42.65258	-73.75623	501
+	1	Albany	2454	-36.71667	174.7	411
+olmpany	1	Albany	3656	37.88687	-122.29775	430
+olmstead	1	Olmsted Falls	3627	41.37505	-81.90819	395
+olmsted	1	Olmsted Falls	3627	41.37505	-81.90819	395
+	2	North Olmsted	3627	41.4156	-81.92347	451
+olmsted falls	0	Olmsted Falls	3627	41.37505	-81.90819	395
+olmsted folls	1	Olmsted Falls	3627	41.37505	-81.90819	395
+olmsted fols	1	Olmsted Falls	3627	41.37505	-81.90819	395
+olmstehd folls	1	Olmsted Falls	3627	41.37505	-81.90819	395
+olmue	0	Olmué	586	-32.99577	-71.19136	410
+olmuetz	1	Olomouc	732	49.59552	17.25175	500
+olmutz	1	Olomouc	732	49.59552	17.25175	500
+oln	1	Sarmiento	136	-45.58687	-69.06894	392
+	1	Olne	256	50.58994	5.74662	359
+olna	1	Aulnat	1020	45.79929	3.16743	367
+olnanum	1	Serravalle	3187	43.96897	12.48167	397
+olne	0	Olne	256	50.58994	5.74662	359
+olne sir moldr	1	Aulnay-sur-Mauldre	1024	48.9295	1.84113	307
+olne sjur moldr	1	Aulnay-sur-Mauldre	1024	48.9295	1.84113	307
+olne su boa	1	Aulnay-sous-Bois	1024	48.93814	2.49402	491
+olne su bua	1	Aulnay-sous-Bois	1024	48.93814	2.49402	491
+olnehj	1	Olney	3626	39.15316	-77.06692	453
+olnei	1	Olney	3639	40.04122	-75.12379	429
+olney	0	Olney	3626	39.15316	-77.06692	453
+	0	Olney	3639	40.04122	-75.12379	429
+	0	Olney	3633	38.73088	-88.08532	395
+	0	Olney	1038	52.15345	-0.70201	381
+	0	Olney	3618	33.37066	-98.75284	350
+olney i buckinghamshire	1	Olney	1038	52.15345	-0.70201	381
+olni	1	Olney	3626	39.15316	-77.06692	453
+	1	Olney	3633	38.73088	-88.08532	395
+	1	Olney	3618	33.37066	-98.75284	350
+olnoa emeri	1	Aulnoye-Aymeries	1016	50.20141	3.83844	397
+olnoa le valansijen	1	Aulnoy-lez-Valenciennes	1016	50.33333	3.53333	391
+olnt nkrinouits	1	Old Greenwich	3641	41.02287	-73.56485	382
+olntam	1	Oldham	1038	53.54051	-2.1183	537
+olnua emeri	1	Aulnoye-Aymeries	1016	50.20141	3.83844	397
+olnua le valansen	1	Aulnoy-lez-Valenciennes	1016	50.33333	3.53333	391
+olnua le valansenn	1	Aulnoy-lez-Valenciennes	1016	50.33333	3.53333	391
+olo	1	Olomouc	732	49.59552	17.25175	500
+olocau	0	Olocau	949	39.7	-0.53333	306
+olocau del rei	1	Olocau del Rey	949	40.63775	-0.34041	215
+olocau del rey	0	Olocau del Rey	949	40.63775	-0.34041	215
+olocuilta	0	Olocuilta	3250	13.56972	-89.11722	380
+olodio	0	Olodio	569	4.71589	-7.46696	375
+olofstorp	0	Olofstorp	2935	57.80444	12.17131	357	Göteborgs stad
+	0	Olofstorp	2935	58.25	14	345	Tidaholms kommun
+olofstroem	0	Olofström	2949	56.2773	14.53402	388
+olofstrom	0	Olofström	2949	56.2773	14.53402	388
+ologeni	0	Ologeni	2772	44.7337	25.95059	329
+ologey	1	Ölgii	2118	48.96833	89.9625	445
+ologhjat	1	Oxunboboyev	3700	40.71984	72.64282	100
+ologi	1	Crângu	2744	43.84611	25.0735	310
+oloitokitok	0	Oloitokitok	1578	-2.92724	37.5103	402
+olok	1	Phumĭ Âu Lœ̆k	1616	13.52018	105.07261	318
+olokau del rej	1	Olocau del Rey	949	40.63775	-0.34041	215
+oloksandrija	1	Alexandria	935	31.20176	29.91582	672
+olololonga	1	Olulung’a	1588	-1.00268	35.66336	375
+olom	2	Tsagaan-Olom	2121	46.71327	96.52588	100
+olomana	0	Olomana	3667	21.37725	-157.75602	282
+olombo	0	Olombo	531	-1.2653	15.89996	389
+olombrada	0	Olombrada	959	41.41492	-4.16071	290
+olomouc	0	Olomouc	732	49.59552	17.25175	500
+olomouca	1	Olomouc	732	49.59552	17.25175	500
+olomoucas	1	Olomouc	732	49.59552	17.25175	500
+olomouch	1	Olomouc	732	49.59552	17.25175	500
+olomouts	1	Olomouc	732	49.59552	17.25175	500
+olomoውki	1	Olomouc	732	49.59552	17.25175	500
+olomucan	1	Olomučany	734	49.33087	16.67169	304
+olomucany	0	Olomučany	734	49.33087	16.67169	304
+olomucium	1	Olomouc	732	49.59552	17.25175	500
+olomuniec	1	Olomouc	732	49.59552	17.25175	500
+olona	2	Olgiate Olona	1466	45.63706	8.88147	409
+	2	Induno Olona	1466	45.84571	8.84056	401
+	2	San Vittore Olona	1466	45.58577	8.94134	392
+	2	Castiglione Olona	1466	45.75256	8.87278	385
+	2	Vedano Olona	1466	45.7757	8.88771	383
+	2	Solbiate Olona	1466	45.65028	8.88198	373
+	2	Gornate Olona	1466	45.74157	8.85994	322
+olona bergoro	2	Fagnano Olona-Bergoro	1466	45.66977	8.85994	408
+olonec	1	Olonets	2820	60.98106	32.97261	400
+olonets	0	Olonets	2820	60.98106	32.97261	400
+olonez	1	Olonets	2820	60.98106	32.97261	400
+olongapo	0	Olongapo	2549	14.82917	120.28278	534
+olongapo city	1	Olongapo	2549	14.82917	120.28278	534
+olongapo lakanbalen	1	Olongapo	2549	14.82917	120.28278	534
+oloniec	1	Olonets	2820	60.98106	32.97261	400
+olonikinibiyeni	1	Olonkinbyen	3173	70.9221	-8.7187	138
+olonjec	1	Olonets	2820	60.98106	32.97261	400
+olonkin city	1	Olonkinbyen	3173	70.9221	-8.7187	138
+olonkinbienas	1	Olonkinbyen	3173	70.9221	-8.7187	138
+olonkinbiene	1	Olonkinbyen	3173	70.9221	-8.7187	138
+olonkinbjuehn	1	Olonkinbyen	3173	70.9221	-8.7187	138
+olonkinbjuen	1	Olonkinbyen	3173	70.9221	-8.7187	138
+olonkinbyen	0	Olonkinbyen	3173	70.9221	-8.7187	138
+olonkinbүehn	1	Olonkinbyen	3173	70.9221	-8.7187	138
+olonkinstad	1	Olonkinbyen	3173	70.9221	-8.7187	138
+olonn sjur mer	1	Olonne-sur-Mer	1021	46.53524	-1.77293	405
+olonne	1	Olonne-sur-Mer	1021	46.53524	-1.77293	405
+olonne sur mer	0	Olonne-sur-Mer	1021	46.53524	-1.77293	405
+olonzac	0	Olonzac	1027	43.28383	2.7303	322
+olopa	0	Olopa	1157	14.69229	-89.35003	323
+olor	1	Olur	3497	40.82165	42.13055	355
+oloriz	0	Olóriz	958	42.63522	-1.61276	235
+oloroe donamaria	1	Oloron-Sainte-Marie	1015	43.19441	-0.61069	410
+oloron	1	Oloron-Sainte-Marie	1015	43.19441	-0.61069	410
+oloron sainte marie	0	Oloron-Sainte-Marie	1015	43.19441	-0.61069	410
+oloron sent mari	1	Oloron-Sainte-Marie	1015	43.19441	-0.61069	410
+oloron ste marie	1	Oloron-Sainte-Marie	1015	43.19441	-0.61069	410
+olorut	1	Berd	91	40.88066	45.38901	384
+olost	0	Olost	964	41.9854	2.09457	308
+olot	0	Olot	964	42.18096	2.49012	453
+olot shahri	0	Olot Shahri	3688	39.415	63.80333	412
+olotepec	1	San Pedro Huilotepec	2275	16.24506	-95.1509	345
+olovannaya	1	Olovyannaya	2850	50.94627	115.57553	392
+olovi	0	Oloví	735	50.25113	12.55877	321
+olovjanna	1	Olovyannaya	2850	50.94627	115.57553	392
+olovjannaja	1	Olovyannaya	2850	50.94627	115.57553	392
+olovjanni	1	Olovyannaya	2850	50.94627	115.57553	392
+olovo	0	Olovo	234	44.1277	18.58065	352
+olovyannaya	0	Olovyannaya	2850	50.94627	115.57553	392
+olovyanraya	1	Olovyannaya	2850	50.94627	115.57553	392
+olowiannaja	1	Olovyannaya	2850	50.94627	115.57553	392
+olowjannaja	1	Olovyannaya	2850	50.94627	115.57553	392
+olpad	0	Olpād	1378	21.33649	72.75161	415
+olpe	0	Olpe	751	51.02899	7.85139	441
+olper	0	Ölper	754	52.28638	10.49924	287
+olpiny	0	Ołpiny	2574	49.80686	21.20464	339
+olpret	1	Bobâlna	2762	47.14385	23.64461	278
+olry	2	Port-Olry	3776	-15.04175	167.07265	312
+ols	1	Oleśnica	2582	51.21338	17.38986	457
+	1	Nogales	3655	31.34038	-110.93425	431
+	1	Oulx	1467	45.03641	6.83372	336
+olsana	1	Vilshana	3594	49.21708	31.2177	347
+olsany	0	Olšany	732	49.96509	16.85894	305
+olsany u prostejova	0	Olšany u Prostějova	732	49.53635	17.16494	327
+olsbakh	1	Ohlsbach	748	48.43222	7.99384	350
+olsberg	0	Olsberg	751	51.35613	8.48899	420
+olsbrucken	0	Olsbrücken	749	49.53884	7.65857	308
+olsbruecken	0	Olsbrücken	749	49.53884	7.65857	308
+olschan	1	Olšany u Prostějova	732	49.53635	17.16494	327
+olsdorf	1	Ohlsdorf	148	47.96073	13.79145	313
+olsene	0	Olsene	255	50.93422	3.46389	360
+olshan	1	Hal’shany	454	54.2585	26.0144	370
+olshana	1	Vilshana	3594	49.21708	31.2177	347
+	1	Vilshana	3589	50.8201	34.02267	100
+olshani	1	Vilshany	3598	50.0544	35.88233	383
+olshanka	1	Vilshanka	3600	48.23421	30.87285	366
+	1	Vilshanka	3605	50.01948	28.14347	100
+	1	Mala Vilshanka	3606	49.69729	30.07788	100
+olshanske	0	Olshanske	3601	47.1724	31.76498	356
+olshanskiy	1	Olshanske	3601	47.1724	31.76498	356
+olshanskoe	1	Olshanske	3601	47.1724	31.76498	356
+olshany	1	Vilshany	3598	50.0544	35.88233	383
+	1	Hal’shany	454	54.2585	26.0144	370
+	1	Vilshany	3599	48.33863	23.61407	305
+olshtadt	1	Ohlstadt	747	47.63333	11.23333	353
+olshtat	1	Ohlstadt	747	47.63333	11.23333	353
+olshtin	1	Olsztyn	2578	53.78376	20.49272	523
+olshtinek	1	Olsztynek	2578	53.58374	20.28471	388
+olshtyn	1	Olsztyn	2578	53.78376	20.49272	523
+olshtynek	1	Olsztynek	2578	53.58374	20.28471	388
+olsip	1	Alsip	3633	41.66892	-87.73866	429
+olsnitz	1	Murska Sobota	3044	46.66264	16.16643	405
+olst	0	Olst	2407	52.3375	6.10972	368
+olstad	1	Ohlstadt	747	47.63333	11.23333	353
+olsted	0	Ølsted	769	55.92318	12.07071	329
+olstin	1	Olsztyn	2578	53.78376	20.49272	523
+olstineka	1	Olsztynek	2578	53.58374	20.28471	388
+olstorp	0	Olstorp	2939	58.81667	16.63333	301
+	0	Olstorp	2935	57.82277	12.27696	301
+olstykke	0	Ølstykke	769	55.79567	12.15509	373
+olstyn	1	Olsztyn	2578	53.78376	20.49272	523
+olstynas	1	Olsztyn	2578	53.78376	20.49272	523
+olstynekas	1	Olsztynek	2578	53.58374	20.28471	388
+olszana	0	Olszana	2574	49.56748	20.52126	305
+olszanica	0	Olszanica	2573	49.47741	22.44382	305
+	0	Olszanica	2582	51.20672	15.8004	305
+olszanka	0	Olszanka	2586	50.79514	17.4789	266
+	1	Olszana	2574	49.56748	20.52126	305
+olszowka	0	Olszówka	2574	49.61455	20.02885	316
+	0	Olszówka	2584	52.1903	18.86258	265
+olsztyn	0	Olsztyn	2578	53.78376	20.49272	523
+	0	Olsztyn	2579	50.75185	19.26737	337
+olsztynek	0	Olsztynek	2578	53.58374	20.28471	388
+olszyna	0	Olszyna	2582	51.0671	15.37228	368
+olszynka	0	Olszynka	2581	54.33747	18.66732	318
+olt	2	Drăgăneşti-Olt	2733	44.16667	24.53333	408
+	2	Piatra Olt	2733	44.36667	24.26667	380
+olta	0	Olta	129	-30.63024	-66.26671	100
+oltaszyn	0	Ołtaszyn	2582	51.06176	17.02869	384
+olteanca	0	Olteanca	2744	43.83047	24.79597	309
+olteanca din deal	1	Olteanca	2744	43.83047	24.79597	309
+oltedal	0	Oltedal	2425	58.8286	6.03687	301
+olten	0	Olten	546	47.34999	7.90329	426
+oltenesti	0	Olteneşti	2736	46.58333	27.9	348
+olteni	0	Olteni	2744	44.18333	25.28333	353
+	0	Olteni	2764	44.39307	25.95021	301
+	2	Drăganu-Olteni	2761	44.93333	24.71667	329
+oltenice	1	Olteniţa	2769	44.08333	26.63333	435
+oltenita	0	Olteniţa	2769	44.08333	26.63333	435
+oltenitao	1	Olteniţa	2769	44.08333	26.63333	435
+olteret	1	Eldoret	1566	0.52036	35.26993	568
+oltetu	2	Băbeni-Oltețu	2742	44.61404	23.97798	302
+oltheviz	1	Cuciulata	2743	45.94389	25.27541	309
+olti	1	Oltu	3497	40.53945	41.98722	437
+oltiariq	0	Oltiariq	3693	40.39194	71.47417	441
+oltina	0	Oltina	2760	44.16667	27.66667	348
+oltinemel	1	Altynemel	1714	44.33574	78.44751	302
+oltinkol	0	Oltinko‘l	3687	43.06874	58.90372	477
+	0	Oltinko‘l	3700	40.80104	72.17306	100
+oltinkul	1	Oltinko‘l	3687	43.06874	58.90372	477
+	1	Oltinko‘l	3700	40.80104	72.17306	100
+oltintopkan	0	Oltintopkan	3392	40.65425	69.59811	368
+olto	0	Olto	2498	-6.1025	-77.95944	271
+olton	0	Olton	3618	34.18341	-102.13463	333
+	1	Alton	3633	38.8906	-90.18428	443
+	1	Alton	3618	26.28729	-98.31335	420
+	1	Alton	3648	42.98749	-96.01057	311
+oltre	1	Preko	1246	44.08111	15.1875	310
+oltre brenta	0	Oltre Brenta	1462	45.41207	11.99803	323
+oltre il colle	0	Oltre Il Colle	1466	45.88949	9.76925	271
+oltressenda alta	0	Oltressenda Alta	1466	45.91519	9.94486	231
+oltrona di san mamette	0	Oltrona di San Mamette	1466	45.75578	8.97673	334
+oltsi	1	Olari	989	60.17239	24.72713	393
+oltsu	1	Olari	989	60.17239	24.72713	393
+oltu	0	Oltu	3497	40.53945	41.98722	437
+oltun	1	Alton	1038	51.14931	-0.97469	429
+olty	1	Oltu	3497	40.53945	41.98722	437
+oltza	0	Oltza	958	42.85	-1.76667	313
+olu	1	Columbus	3651	41.42973	-97.36838	436
+olu koy	1	Bahate	3591	45.40718	28.94254	360
+olublo	1	Stará Ľubovňa	3174	49.29859	20.6862	420
+oludeniz	0	Ölüdeniz	3470	36.56674	29.14467	344
+oluji	2	Ile-Oluji	2386	7.21309	4.86902	100
+olukhlu	1	Dzithankov	86	40.50848	43.82092	309
+oluklu	1	Büyük Oluklu	3527	40.30754	42.88443	304
+olula	1	Olula del Río	947	37.35445	-2.29754	380
+	1	Olula de Castro	947	37.17475	-2.4743	220
+olula de castro	0	Olula de Castro	947	37.17475	-2.4743	220
+olula del rio	0	Olula del Río	947	37.35445	-2.29754	380
+olulunga	0	Olulung’a	1588	-1.00268	35.66336	375
+olulunsalo	1	Oulunsalo	981	64.93456	25.41121	398
+oluna	1	Oltina	2760	44.16667	27.66667	348
+olupona	0	Olupona	2385	7.60039	4.19264	498
+olupono	1	Olupona	2385	7.60039	4.19264	498
+olur	0	Olur	3497	40.82165	42.13055	355
+olusjerd	0	Olūsjerd	1434	34.95758	50.34409	321
+olusvali behsowd	1	Wulêswālī Bihsūd	16	34.3436	67.90567	100
+oluswali alingar	1	Wuluswālī ‘Alīngār	43	34.83529	70.3593	100
+oluswali behsud	1	Wulêswālī Bihsūd	16	34.3436	67.90567	100
+oluta	0	Oluta	2271	17.92972	-94.89662	410
+olutanga	0	Olutanga	2551	7.31056	122.84639	385
+oluxlu	1	Dzithankov	86	40.50848	43.82092	309
+olv	1	Olive Branch	3635	34.96176	-89.82953	456
+olvan	0	Olvan	964	42.06667	1.9	100
+olvega	0	Olvega	959	41.77901	-1.98391	353
+olvera	0	Olvera	947	36.93418	-5.26678	393
+	2	San José de los Olvera	2283	20.55257	-100.41511	427
+	2	Los Olvera	2283	20.53349	-100.40901	355
+	2	El Olvera	2273	20.27	-99.02556	303
+olves	0	Olvés	956	41.23965	-1.64647	215
+olveston	0	Olveston	1038	51.58032	-2.5775	301
+olvia pontiki	1	Parutyne	3601	46.70538	31.89709	330
+olvija	1	Parutyne	3601	46.70538	31.89709	330
+olviopol	1	Pervomaysk	3601	48.04478	30.84784	480
+olwiopol	1	Pervomaysk	3601	48.04478	30.84784	480
+olxazar khotar	1	Alkhazurovo	2794	43.0639	45.65134	374
+olxazaran khotar	1	Alkhazurovo	2794	43.0639	45.65134	374
+olxing	1	Olching	747	48.2	11.33333	438
+oly	1	Olney	3633	38.73088	-88.08532	395
+oly kajbych	1	Bol’shiye Kaybitsy	2811	55.40331	48.18552	100
+olya	2	Dīzaj-e ‘Olyā	1420	38.3996	45.7794	347
+	2	Zanjīreh-ye ‘Olyā	1425	33.8085	46.5673	344
+	2	Gorjī-ye 'Olyā	1427	36.36493	59.64541	338
+	2	Shādbād-e ‘Olyā	1420	37.9824	46.4207	335
+	2	Masjed-e ‘Olyā	1433	35.54309	48.26367	327
+	2	Shabīlū-ye ‘Olyā	1422	37.0039	46.1502	318
+	2	Ebrāhīmābād-e ‘Olyā	1426	36.41542	55.72389	311
+	2	Karf-e ‘Olyā	1435	31.5209	50.71155	308
+	2	Chavān-e ‘Olyā	1420	37.5099	46.1908	306
+	2	Konarak-e ‘Olyā	1435	31.79905	51.14901	303
+	2	Khāneqāh-e ‘Olyā	1434	34.2542	49.3496	302
+olyavidovo	0	Ol'yavidovo	2788	56.5033	37.7516	302
+olychivka	1	Olyshivka	3607	51.21862	31.33582	326
+olyka	0	Olyka	3604	50.72272	25.81208	349
+olym	0	Olym	2791	51.682	38.17652	350
+olymbia	1	Archaía Olympía	1125	37.64788	21.6271	405
+olympia	0	Olympia	3663	47.04491	-122.90169	475
+	1	Olímpia	373	-20.73722	-48.91472	474
+	1	Archaía Olympía	1125	37.64788	21.6271	405
+	1	Lýmpia	726	34.99889	33.46175	336
+olympia fields	0	Olympia Fields	3633	41.51337	-87.67421	370
+olympia heights	0	Olympia Heights	3621	25.72677	-80.35533	413
+olympic	0	Olympic	1204	22.31939	114.15736	429
+olympic heights	1	Olympia Heights	3621	25.72677	-80.35533	413
+olympic park	2	Sydney Olympic Park	155	-33.84983	151.06828	306
+olympic village	0	Olympic Village	467	49.26997	-123.11185	367
+olympie	1	Archaía Olympía	1125	37.64788	21.6271	405
+olympus	2	Mount Olympus	3658	40.6855	-111.78854	383
+olymskij	1	Olym	2791	51.682	38.17652	350
+olymskiy	1	Olym	2791	51.682	38.17652	350
+olynth	1	Ólynthos	1132	40.29147	23.34205	305
+olynthe	1	Ólynthos	1132	40.29147	23.34205	305
+olynthos	0	Ólynthos	1132	40.29147	23.34205	305
+olynthus	1	Ólynthos	1132	40.29147	23.34205	305
+olyokminsk	0	Olyokminsk	2851	60.3743	120.4203	395
+olyphant	0	Olyphant	3639	41.46841	-75.60297	371
+olyschiwka	1	Olyshivka	3607	51.21862	31.33582	326
+olyshivka	0	Olyshivka	3607	51.21862	31.33582	326
+olysivka	1	Olyshivka	3607	51.21862	31.33582	326
+olysziwka	1	Olyshivka	3607	51.21862	31.33582	326
+olz	1	Olyokminsk	2851	60.3743	120.4203	395
+olza	0	Olza	2579	49.95393	18.3391	323
+	1	Oltza	958	42.85	-1.76667	313
+olzai	0	Olzai	1457	40.18238	9.14679	296
+olzheras	1	Mezhdurechensk	2836	53.68993	88.06221	500
+om koi	0	Om Koi	3322	17.80122	98.35933	329
+oma	0	Ōma	1552	41.52728	140.9109	371
+	0	Oma	2489	8.34565	-81.79827	274
+	1	Omaha	3651	41.25626	-95.94043	569
+	1	Omagh	1040	54.6	-7.3	432
+omacha	0	Omacha	2503	-14.07139	-71.73972	261
+	1	Omaha	3651	41.25626	-95.94043	569
+omachi	0	Ōmachi	1545	36.5	137.86667	444
+	0	Ōmachi	1543	33.21882	130.11966	380
+omachi cho	1	Ōmachi	1543	33.21882	130.11966	380
+omaedzaki	1	Omaezaki	1538	34.59882	138.21934	449
+omaehdzaki	1	Omaezaki	1538	34.59882	138.21934	449
+omaesaki	1	Omaezaki	1538	34.59882	138.21934	449
+omaezaki	0	Omaezaki	1538	34.59882	138.21934	449
+omaezaki chhi	1	Omaezaki	1538	34.59882	138.21934	449
+omaganhan	1	Umaganhan	2546	11.3292	124.377	331
+omagari	0	Ōmagari	1550	39.45	140.48333	459
+	1	Horonobe	1551	45.01694	141.85139	338
+omagh	0	Omagh	1040	54.6	-7.3	432
+omaha	0	Omaha	3651	41.25626	-95.94043	569
+omak	0	Omak	3663	48.41099	-119.52755	369
+omakha	1	Omaha	3651	41.25626	-95.94043	569
+omal	1	Aumale	1023	49.76985	1.75587	343
+omalur	0	Omalur	1363	11.74099	78.04559	421
+omama	1	Ōmamachō-ōmama	1526	36.43181	139.27534	433
+omamacho omama	0	Ōmamachō-ōmama	1526	36.43181	139.27534	433
+omanjska	0	Omanjska	234	44.69831	17.95757	115
+omao	0	‘Ōma‘o	3667	21.92581	-159.48818	312
+omao kukuiula	0	Omao-Kukuiula	3667	21.90097	-159.48594	355
+omar	1	‘Omer	1334	31.26489	34.84766	388
+	1	Mikoma	3635	33.95039	-90.28398	309
+omari	1	‘Āmerī	1440	28.5084	51.1002	341
+omarska	0	Omarska	233	44.8917	16.89814	381
+omaruru	0	Omaruru	2332	-21.42403	15.94611	406
+omas	0	Omas	2507	-12.51667	-76.28333	241
+omate	0	Omate	2506	-16.68333	-70.98333	100
+omati	1	Ōmachi	1545	36.5	137.86667	444
+omati chhi	1	Ōmachi	1545	36.5	137.86667	444
+omatoyac	1	Wieselburg	143	48.13333	15.13333	370
+omb	1	Omboué	1029	-1.57464	9.26184	338
+ombala yo mungo	1	Ombala yo Mungu	106	-17.08305	15.12694	100
+ombala yo mungu	0	Ombala yo Mungu	106	-17.08305	15.12694	100
+ombalantu	1	Outapi	2334	-17.50375	14.98383	388
+ombar	1	Aravissós	1132	40.84352	22.30178	318
+ombe	1	Ambès	1015	45.01127	-0.53219	349
+omberju on buzhi	1	Ambérieu-en-Bugey	1020	45.95932	5.3516	412
+ombes de lavale	1	Ombúes de Lavalle	3674	-33.93783	-57.80959	353
+ombesa	0	Ombésa	599	4.6	11.25	327
+ombessa	1	Ombésa	599	4.6	11.25	327
+ombjerl	1	Ambierle	1020	46.10558	3.89323	325
+omblanvij	1	Amblainville	1016	49.20443	2.12242	325
+ombleni	1	Ambleny	1016	49.38079	3.18447	309
+ombletez	1	Ambleteuse	1016	50.81041	1.60876	331
+ombo	2	Kom Ombo	932	24.47669	32.94626	561
+omboi	1	Kom Ombo	932	24.47669	32.94626	561
+ombos	1	Kom Ombo	932	24.47669	32.94626	561
+omboue	0	Omboué	1029	-1.57464	9.26184	338
+ombre	2	Bel Ombre	2894	-4.61667	55.41667	362
+	2	Bel Ombre	2236	-20.50222	57.40611	339
+ombriake	1	Omvriakí	1127	39.10118	22.27106	309
+ombrone	1	Ambronay	1020	46.00467	5.36273	335
+ombues de lavalle	0	Ombúes de Lavalle	3674	-33.93783	-57.80959	353
+ombur o	1	Hombourg-Haut	1018	49.12819	6.77066	399
+ombur ot	1	Hombourg-Haut	1018	49.12819	6.77066	399
+omby	1	Omsk	2840	54.99244	73.36859	607
+omc	1	Ormoc	2546	11.00639	124.6075	538
+omchug	2	Ust’-Omchug	2858	61.13672	149.63259	366
+omd	1	Oranjemund	2331	-28.55153	16.42728	393
+omden	1	Ohmden	748	48.64599	9.52698	324
+omdoerman	1	Omdurman	2919	15.64453	32.47773	627
+omdourman	1	Omdurman	2919	15.64453	32.47773	627
+omdoy	1	Ondoy	2547	11.81917	122.12611	331
+omdurman	0	Omdurman	2919	15.64453	32.47773	627
+omdurmana	1	Omdurman	2919	15.64453	32.47773	627
+omdurmanas	1	Omdurman	2919	15.64453	32.47773	627
+ome	0	Ōme	1528	35.78389	139.24306	513
+	0	Ome	1466	45.62728	10.12137	344
+	1	Nome	3662	64.50111	-165.40639	358
+ome chhi	1	Ōme	1528	35.78389	139.24306	513
+ome vald	1	Ome	1466	45.62728	10.12137	344
+omealca	0	Omealca	2271	18.74732	-96.7852	358
+omealco	1	Omealca	2271	18.74732	-96.7852	358
+omealka	1	Omealca	2271	18.74732	-96.7852	358
+omec	1	Aumetz	1018	49.41787	5.94418	336
+omee town	1	Fort Wayne	3622	41.1306	-85.12886	542
+omega	0	Omega	3632	31.34102	-83.5935	309
+omega gardens	0	Omega Gardens	1693	19.29239	-81.32675	393
+omegna	0	Omegna	1467	45.88002	8.40665	417
+omego	1	Aubrey	3618	33.30428	-96.98612	353
+omekur	1	Homécourt	1018	49.22071	5.99242	384
+omeljanivka	1	Yemelyanovka	3586	45.53287	34.89624	314
+omelnik	1	Omelnyk	3595	49.20826	33.54679	326
+omelnyk	0	Omelnyk	3595	49.20826	33.54679	326
+omeme	1	Omemee	469	44.29897	-78.55989	312
+omemee	0	Omemee	469	44.29897	-78.55989	312
+omenja	1	Omegna	1467	45.88002	8.40665	417
+omer	0	‘Omer	1334	31.26489	34.84766	388
+	2	Saint-Omer	1016	50.74834	2.26091	426
+omer en chaussee	2	Saint-Omer-en-Chaussée	1016	49.53142	2.00335	310
+omerin	1	Dicle	3482	37.28869	42.06721	323
+omerkhan daira	1	Umarkhāngūda	1367	17.2655	78.67281	373
+omerkoy	0	Ömerköy	3479	39.83063	28.06682	100
+	1	Ömerli	3479	40.3125	28.04833	370
+omerli	0	Ömerli	3465	37.39903	40.95442	386
+	0	Ömerli	3479	40.3125	28.04833	370
+ometepec	0	Ometepec	2270	16.68613	-98.40474	438
+	0	Ometepec	2272	18.85439	-97.8535	357
+	1	Santa María Chicometepec	2275	16.17408	-97.96461	317
+ometepek	1	Ometepec	2270	16.68613	-98.40474	438
+	1	Ometepec	2272	18.85439	-97.8535	357
+omey	1	Omagh	1040	54.6	-7.3	432
+omeyr	1	Jangīyeh	1417	31.23999	48.62322	367
+omeyreh	1	Jangīyeh	1417	31.23999	48.62322	367
+omf	1	Mafraq	1500	32.34289	36.20804	476
+omgeving	2	Langestraat en omgeving	2409	52.37835	4.88981	298
+	2	Leliegracht en omgeving	2409	52.37546	4.8872	296
+omh	1	Orūmīyeh	1422	37.55274	45.07605	576
+omi	0	Omi	1545	36.45	138.05	344
+omi khachiman	1	Ōmihachiman	1531	35.12861	136.0976	492
+omi mura	1	Omi	1545	36.45	138.05	344
+omia	0	Omia	2498	-6.46778	-77.39608	279
+omidcheh	0	Omīdcheh	1431	38.28667	48.14139	324
+omidiyeh	0	Omīdīyeh	1417	30.76277	49.70226	483
+omidiyeh sherkat e naft	1	Omīdīyeh	1417	30.76277	49.70226	483
+omigawa	0	Omigawa	1544	35.85	140.61667	441
+omignano	0	Omignano	1461	40.24932	15.08406	264
+omihachiman	0	Ōmihachiman	1531	35.12861	136.0976	492
+omihachiman shi	1	Ōmihachiman	1531	35.12861	136.0976	492
+omihatiman chhi	1	Ōmihachiman	1531	35.12861	136.0976	492
+omikawa	1	Omigawa	1544	35.85	140.61667	441
+omikhatiman	1	Ōmihachiman	1531	35.12861	136.0976	492
+omir	2	Zhana-Omir	1705	51.05998	51.56722	348
+omirzaq	1	Umirzak	1702	43.59762	51.24094	328
+omis	0	Omiš	1236	43.44472	16.68861	378
+omisalj	0	Omišalj	1252	45.21134	14.55495	328
+omisawa	1	Misawa	1552	40.68682	141.38969	463
+omissy	0	Omissy	1016	49.8776	3.31235	304
+omitama	0	Omitama	1521	36.25449	140.37962	469
+omitlan	1	Omitlán de Juárez	2273	20.16937	-98.6487	302
+omitlan de juarez	0	Omitlán de Juárez	2273	20.16937	-98.6487	302
+omitlan de khuares	1	Omitlán de Juárez	2273	20.16937	-98.6487	302
+omium	1	Omsk	2840	54.99244	73.36859	607
+omiya	0	Ōmiya	1521	36.55	140.41667	444
+	0	Ōmiya	1539	36.73333	139.86667	402
+	1	Fujinomiya	1538	35.21667	138.61667	512
+omk	1	Omak	3663	48.41099	-119.52755	369
+omka	2	Nizhnyaya Omka	2840	55.43372	74.94035	372
+omkareshwar	0	Omkareshwar	1377	22.24245	76.15044	400
+omli	1	Åmli	2421	58.76566	8.48392	276
+omm e tomayr	1	Ām Ālṭamīr	1417	31.25026	48.55545	370
+omm ol tomeyr	1	Ām Ālṭamīr	1417	31.25026	48.55545	370
+omm ot tomeyr	1	Ām Ālṭamīr	1417	31.25026	48.55545	370
+omman	0	‘Ommān	1433	35.33393	49.11004	336
+ommaney	2	Mount Ommaney	154	-27.54609	152.93219	308
+ommatlar	0	Ommatlar	1433	35.4365	48.96694	333
+ommelanderwijk	0	Ommelanderwijk	2414	53.08917	6.90556	303
+ommen	0	Ommen	2407	52.52083	6.42083	407
+ommoord	0	Ommoord	2408	51.95951	4.54533	410
+omn	1	Dharashiv	1369	18.18158	76.03889	505
+	1	Zomin Shaharchasi	3689	39.96056	68.39583	443
+omna	1	Ōmnah	26	32.90029	68.79627	100
+omnah	0	Ōmnah	26	32.90029	68.79627	100
+omnakh	1	Ōmnah	26	32.90029	68.79627	100
+omnodelger	1	Bayanbulag	2126	47.86667	109.91667	100
+omnogovi	1	Namir	2120	49.10641	91.71782	100
+omnogow	1	Namir	2120	49.10641	91.71782	100
+omo	1	Mostar	234	43.34333	17.80806	502
+omoa	0	Omoa	1218	15.77603	-88.03833	476
+	1	Omoha	2274	14.8376	-92.22651	306
+omoba	0	Omoba	2375	5.24268	7.40623	100
+omoha	0	Omoha	2274	14.8376	-92.22651	306
+omoko	1	Omoku	2383	5.34388	6.65684	407
+omokoroa	0	Omokoroa	2463	-37.64849	176.03497	378
+omoku	0	Omoku	2383	5.34388	6.65684	407
+omol	1	Åmål	2935	59.051	12.70492	397
+omolgasr	1	Umm Qaşr	1399	30.0362	47.91951	503
+omon	1	Hautmont	1016	50.25077	3.92143	419
+omon obrak	1	Aumont-Aubrac	1027	44.72237	3.28385	305
+omono delger	1	Bayanbulag	2126	47.86667	109.91667	100
+omono delger suma	1	Bayanbulag	2126	47.86667	109.91667	100
+omono gobi	1	Namir	2120	49.10641	91.71782	100
+omono gobi suma	1	Namir	2120	49.10641	91.71782	100
+omono gobi sume	1	Namir	2120	49.10641	91.71782	100
+omono gobi sumu	1	Namir	2120	49.10641	91.71782	100
+omorate	1	Lobuni	968	4.83333	36.1	353
+omorfo	1	Mórfou	726	35.19869	32.99338	438
+omori	1	Ōmorinaka	1528	35.56667	139.73333	373
+omorimachi	1	Ōmorinaka	1528	35.56667	139.73333	373
+omorinaka	0	Ōmorinaka	1528	35.56667	139.73333	373
+omortag	1	Omurtag	290	43.1	26.41667	396
+omosassa	1	Homosassa	3621	28.78137	-82.6151	341
+omositoli	1	Gunungsitoli	1289	1.2888	97.6143	514
+omosocho	1	Mosocho	1571	-0.58864	34.73379	358

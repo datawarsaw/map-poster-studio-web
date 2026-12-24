@@ -1,0 +1,1058 @@
+#9b12d0181f73
+san ignasio de san khose parangeo	1	San Ignacio de San José Parangueo	2286	20.41395	-101.2979	310
+san ignasio de velaskas	1	San Ignacio de Velasco	347	-16.37767	-60.96472	437
+san ignasio kajo	1	San Ignacio	463	17.1588	-89.0696	433
+san ignasio nopala	1	San Ignacio Nopala	2273	19.83528	-99.34556	319
+san ignasio rio muerto	1	San Ignacio Río Muerto	2287	27.41611	-110.24468	389
+san ignasio serro gordo	1	San Ignacio Cerro Gordo	2288	20.74322	-102.53658	399
+san igunashio de sabaneta	1	San Ignacio de Sabaneta	800	19.47837	-71.33932	421
+san ildefonso	0	San Ildefonso	2549	15.0809	120.941	482
+	0	San Ildefonso	959	40.90182	-4.00685	374
+	0	San Ildefonso	2273	19.99684	-99.36975	365
+	0	San Ildefonso	2269	19.56111	-99.78583	364	Ixtlahuaca
+	0	San Ildefonso	2283	20.56719	-100.17197	338
+	0	San Ildefonso	2269	19.34904	-100.13822	307	Villa de Allende
+	0	San Ildefonso	2548	17.62222	120.39667	100
+	1	Cauayan	2549	15.15149	120.67166	381
+	1	Hueyotlipan	2282	19.47088	-98.34778	369
+	1	Ixtahuacán	1144	15.41688	-91.76927	357
+	1	San Ildefonso Tultepec	2283	20.1443	-99.95821	351
+	1	San Ildefonso Villa Alta	2275	17.33848	-96.15286	312
+	1	San Ildefonso Amatlán	2275	16.3339	-96.4916	295
+	1	Montevideo	2498	-6.61825	-77.82315	280
+san ildefonso amatlan	0	San Ildefonso Amatlán	2275	16.3339	-96.4916	295
+san ildefonso hueyotlipan	1	Hueyotlipan	2282	19.47088	-98.34778	369
+san ildefonso ixtahuacan	1	Ixtahuacán	1144	15.41688	-91.76927	357
+san ildefonso tultepec	0	San Ildefonso Tultepec	2283	20.1443	-99.95821	351
+san ildefonso tultepek	1	San Ildefonso Tultepec	2283	20.1443	-99.95821	351
+san ildefonso villa alta	0	San Ildefonso Villa Alta	2275	17.33848	-96.15286	312
+san inasyu	1	San Ignacio de Velasco	347	-16.37767	-60.96472	437
+san ioanni	1	San Juan	2636	18.46633	-66.10572	592
+san ipolito	1	San Hipólito	2272	18.94069	-97.87322	395
+san ipolito chimalpa	1	San Hipólito Chimalpa	2282	19.31963	-98.25004	341
+san isidoro	1	San Ysidro	3657	32.35093	-106.81112	332
+san isidrio	1	Las Piedras	3678	-34.7302	-56.21915	484
+san isidro	0	San Isidro	2507	-12.09655	-77.04258	483
+	0	San Isidro	114	-34.46971	-58.52111	466
+	0	San Isidro	678	9.3674	-83.69713	454
+	0	San Isidro	2269	19.33972	-98.95056	453
+	0	San Isidro	137	-28.45775	-65.72498	450
+	0	San Isidro	963	40.3966	-3.72833	431
+	0	San Isidro	952	28.07617	-16.558	429
+	0	San Isidro	2550	9.91667	123.88333	396	9.92° N 123.88° E
+	0	San Isidro	2609	18.39217	-65.88544	391
+	0	San Isidro	2549	15.02116	120.82019	379	15.02° N 120.82° E
+	0	San Isidro	2546	11.4062	124.3521	369	11.41° N 124.35° E
+	0	San Isidro	2552	8.25833	124.59306	363
+	0	San Isidro	2549	15.4425	120.72565	362	Province of Tarlac
+	0	San Isidro	2549	15.23507	120.64134	361	15.24° N 120.64° E
+	0	San Isidro	2557	13.6325	122.2428	354	Province of Quezon
+	0	San Isidro	2290	31.54736	-106.28032	354
+	0	San Isidro	2557	14.03353	121.1095	353	14.03° N 121.11° E
+	0	San Isidro	2557	14.2086	121.3983	351	Province of Laguna
+	0	San Isidro	2559	12.97417	123.85722	349
+	0	San Isidro	2557	13.7686	121.2308	348	13.77° N 121.23° E
+	0	San Isidro	2546	10.9629	124.4304	344	10.96° N 124.43° E
+	0	San Isidro	2272	19.79639	-97.38361	340	Chignautla
+	0	San Isidro	2550	10.5508	123.7335	339	Province of Cebu
+	0	San Isidro	2550	9.7712	124.2527	338	9.77° N 124.25° E
+	0	San Isidro	2271	18.89111	-97.12583	334	Ixhuatlancillo
+	0	San Isidro	2483	8.53368	-82.83086	322
+	0	San Isidro	2274	15.74385	-93.35323	321
+	0	San Isidro	2291	25.97722	-109.25111	321
+	0	San Isidro	2271	19.48241	-96.37944	320	Actopan
+	0	San Isidro	2294	19.73861	-102.29802	318	Los Reyes
+	0	San Isidro	2272	19.96452	-97.22581	317
+	0	San Isidro	2288	20.79111	-103.35111	316
+	0	San Isidro	2273	19.78845	-98.59094	307
+	0	San Isidro	2268	23.866	-100.77506	307
+	0	San Isidro	2294	19.76806	-100.20361	306	Tlalpujahua
+	0	San Isidro	2560	17.465	120.6035	100
+	0	San Isidro	2555	16.73333	121.61667	100
+	0	San Isidro	2546	12.38806	124.33139	100	Province of Northern Samar
+	0	San Isidro	2561	9.93694	126.08861	100
+	0	San Isidro	2400	12.92957	-86.19521	100
+	0	San Isidro	883	0.60215	-77.98673	100
+	0	San Isidro	884	-0.379	-80.18561	100
+	0	San Isidro	949	38.17249	-0.83874	100
+	1	Batobato	2556	6.82522	126.08458	399
+	1	Sampaloc	2557	14.1627	121.6396	383	Province of Quezon
+	1	Talugtug	2549	15.7778	120.8111	380
+	1	San Isidro Mazatepec	2288	20.52245	-103.61301	356
+	1	Laug	2549	15.04659	120.75149	350
+	1	Tomas Oppus	2546	10.25056	124.98306	339
+	1	San Isidro de la Concepción	2286	20.62818	-100.78545	331
+	1	San Isidro Buenavista	2283	20.78819	-100.4491	320
+	1	Doctor Montes de Oca	2271	20.93455	-97.55558	310
+	1	San Isidro de Patulú	877	-1.58565	-78.69001	100
+	2	Colonia San Isidro	2282	19.41167	-98.11278	339
+	2	San Bartolo del Llano (San Isidro)	2269	19.30528	-99.8275	337
+	2	Barrio de San Isidro	2269	19.52139	-99.95861	307
+	2	Manuel Edgardo Ávalos (San Isidro)	2272	19.06778	-97.39194	303
+	2	Buenos Aires (San Isidro)	2271	20.84028	-97.60139	302
+	2	Arroyo San Isidro	2271	18.48667	-95.41333	302
+san isidro alta huerta	0	San Isidro Alta Huerta	2294	19.72472	-100.63889	325
+san isidro alta uerta	1	San Isidro Alta Huerta	2294	19.72472	-100.63889	325
+san isidro apango	0	San Isidro Apango	2275	15.80952	-96.35856	302
+san isidro boksipe	1	San Isidro Boxipe	2269	19.60111	-99.89083	341
+san isidro boxipe	0	San Isidro Boxipe	2269	19.60111	-99.89083	341
+san isidro buen suceso	0	San Isidro Buen Suceso	2282	19.15489	-98.10492	394
+san isidro buen suseso	1	San Isidro Buen Suceso	2282	19.15489	-98.10492	394
+san isidro buenavista	0	San Isidro Buenavista	2283	20.78819	-100.4491	320
+san isidro buensuceso	1	San Isidro Buen Suceso	2282	19.15489	-98.10492	394
+san isidro de albatera	1	San Isidro	949	38.17249	-0.83874	100
+san isidro de curuguaty	0	San Isidro de Curuguaty	2709	-24.47184	-55.69227	405
+san isidro de el cheneral	1	San Isidro	678	9.3674	-83.69713	454
+san isidro de el general	1	San Isidro	678	9.3674	-83.69713	454
+san isidro de gamboa	0	San Isidro de Gamboa	2286	20.39459	-100.52654	306
+san isidro de la concepcion	0	San Isidro de la Concepción	2286	20.62818	-100.78545	331
+san isidro de la ehstakada	1	San Isidro de la Estacada	2286	21.14746	-100.68473	303
+san isidro de la estacada	0	San Isidro de la Estacada	2286	21.14746	-100.68473	303
+san isidro de la konsepson	1	San Isidro de la Concepción	2286	20.62818	-100.78545	331
+san isidro de los sauces	0	San Isidro de los Sauces	2286	21.02069	-101.53661	323
+san isidro de los sauses	1	San Isidro de los Sauces	2286	21.02069	-101.53661	323
+san isidro de lules	1	Lules	125	-26.9282	-65.33852	100
+san isidro de mazatepec	1	San Isidro Mazatepec	2288	20.52245	-103.61301	356
+san isidro de patulu	0	San Isidro de Patulú	877	-1.58565	-78.69001	100
+san isidro del general	1	San Isidro	678	9.3674	-83.69713	454
+san isidro ehl berro	1	San Isidro el Berro	2271	18.92722	-97.20556	309
+san isidro ehl reservado	1	San Isidro (El Reservado)	2269	19.30694	-99.77889	332
+san isidro el berro	0	San Isidro el Berro	2271	18.92722	-97.20556	309
+san isidro el reservado	0	San Isidro (El Reservado)	2269	19.30694	-99.77889	332
+san isidro galinero ehl galinero	1	San Isidro Gallinero (El Gallinero)	2270	16.88139	-99.71417	337
+san isidro gallinero el gallinero	0	San Isidro Gallinero (El Gallinero)	2270	16.88139	-99.71417	337
+san isidro huilotepec	0	San Isidro Huilotepec	2272	18.88083	-98.38306	315
+san isidro ksoteapan san isidro tekskaltitan	1	San Isidro Xoteapan (San Isidro Texcaltitán)	2271	18.46778	-95.23806	310
+san isidro labrador	1	Labrador	2548	16.02812	120.14424	333
+san isidro las banderas	0	San Isidro las Banderas	2274	17.23028	-93.06028	312
+san isidro laug	1	Laug	2549	15.04659	120.75149	350
+san isidro masatepek	1	San Isidro Mazatepec	2288	20.52245	-103.61301	356
+san isidro matancillas	2	Matancillas (San Isidro Matancillas)	2288	21.89036	-101.65059	368
+san isidro mazatepec	0	San Isidro Mazatepec	2288	20.52245	-103.61301	356
+san isidro miranda	0	San Isidro Miranda	2283	20.56924	-100.32267	358
+san isidro monjas	0	San Isidro Monjas	2275	17.00167	-96.74861	320
+san isidro monkhas	1	San Isidro Monjas	2275	17.00167	-96.74861	320
+san isidro monterrosas	0	San Isidro Monterrosas	2272	18.85667	-97.57528	315
+san isidro palotal	0	San Isidro Palotal	2271	18.94417	-96.96583	304
+san isidro texcaltitan	2	San Isidro Xoteapan (San Isidro Texcaltitán)	2271	18.46778	-95.23806	310
+san isidro uilotepek	1	San Isidro Huilotepec	2272	18.88083	-98.38306	315
+san isidro urena	1	San Isidro	678	9.3674	-83.69713	454
+san isidro vista ehrmosa	1	San Isidro Vista Hermosa	2272	18.50556	-97.40028	350
+san isidro vista hermosa	0	San Isidro Vista Hermosa	2272	18.50556	-97.40028	350
+san isidro xoteapan san isidro texcaltitan	0	San Isidro Xoteapan (San Isidro Texcaltitán)	2271	18.46778	-95.23806	310
+san isidroso	1	San Isidro Buen Suceso	2282	19.15489	-98.10492	394
+san ja	1	Sanya	618	18.25435	109.50947	601
+san jacinto	0	San Jacinto	3656	33.78391	-116.95864	467
+	0	San Jacinto	646	9.82767	-75.1217	437
+	0	San Jacinto	2548	16.0726	120.4383	402
+	0	San Jacinto	2559	12.5677	123.7337	388
+	0	San Jacinto	3678	-34.54465	-55.87151	360
+	0	San Jacinto	2549	15.54496	120.66959	344
+	0	San Jacinto	2298	22.34861	-102.23361	337
+	0	San Jacinto	2269	19.362	-99.32421	335
+	0	San Jacinto	2288	20.39739	-103.05785	324
+	0	San Jacinto	2292	25.48024	-103.73755	322
+	0	San Jacinto	1157	14.67687	-89.50272	318
+	0	San Jacinto	2499	-4.84333	-80.87639	100
+	0	San Jacinto	2492	-3.64194	-80.4475	100
+	1	Catigbian	2550	9.8501	123.9994	100
+	1	San Jacinto del Cauca	646	8.24976	-74.72079	100
+	2	La Legua - San Jacinto	2499	-5.23584	-80.65928	388
+san jacinto amilpas	0	San Jacinto Amilpas	2275	17.10188	-96.76228	414
+san jacinto de achi	1	San Jacinto del Cauca	646	8.24976	-74.72079	100
+san jacinto de bua	0	San Jacinto de Bua	892	-0.14753	-79.39442	100
+san jacinto de buena fe	0	San Jacinto de Buena Fé	881	-0.89409	-79.48985	100
+san jacinto del cauca	0	San Jacinto del Cauca	646	8.24976	-74.72079	100
+san jacinto hacienda	1	San Jacinto	2499	-4.84333	-80.87639	100
+san jacopo al girone	0	San Jacopo al Girone	1470	43.76956	11.34032	319
+san jaime dels domenys	1	Sant Jaume dels Domenys	964	41.3	1.56667	100
+san jan	1	San Juan	2483	8.27962	-81.99544	100
+san jasinto	1	San Jacinto	3656	33.78391	-116.95864	467
+san javier	0	San Javier	585	-35.5952	-71.72924	460
+	0	San Javier	950	37.80626	-0.83736	450
+	0	San Javier	119	-30.58072	-59.92962	419
+	0	San Javier	116	-27.87398	-55.13485	411
+	0	San Javier	2283	20.75225	-99.71709	327
+	0	San Javier	3668	-32.66523	-58.1332	325
+	0	San Javier	2286	20.66763	-101.42941	317
+	0	San Javier	2287	28.59588	-109.73966	267
+	1	San Javier de Alpabamba	2511	-15.0566	-73.32242	195
+	2	Fraccionamiento Misión de San Javier	2276	25.74556	-100.15194	343
+	2	Paseo de San Javier	2276	25.73972	-100.13444	318
+	2	Vicente Guerrero (San Javier)	2273	19.94991	-98.90135	305
+san javier de alpabamba	0	San Javier de Alpabamba	2511	-15.0566	-73.32242	195
+san javier de loncomilla	1	San Javier	585	-35.5952	-71.72924	460
+san jean de portorico	1	San Juan	2636	18.46633	-66.10572	592
+san jemini	1	San Gemini	1475	42.61378	12.54528	353
+san jenezio ed yuniti	1	San Genesio ed Uniti	1466	45.23414	9.17997	348
+san jeranimo amanalco	1	San Jerónimo Amanalco	2269	19.51796	-98.76158	381
+san jermani	1	San Germán	2665	18.08163	-67.0449	408
+san jeronimito	0	San Jeronimito	2270	17.56708	-101.34476	384
+san jeronimo	0	San Jerónimo	644	6.44344	-75.72815	412
+	0	San Jerónimo	1156	15.06032	-90.2405	391
+	0	San Jerónimo	2510	-13.65138	-73.36388	375
+	0	San Jerónimo	2289	22.65371	-102.49275	349
+	0	San Jerónimo	2269	19.24255	-100.02224	339
+	0	San Jerónimo	1234	13.17667	-87.13639	338
+	0	San Jerónimo	1229	14.62674	-87.60671	326
+	0	San Jerónimo	1230	14.96667	-88.86667	302
+	1	San Jerónimo Chicahualco	2269	19.28139	-99.59437	412
+	1	San Jeronimo De Tunan	2508	-11.95591	-75.28411	394
+	1	San Jerónimo de Juárez	2270	17.13663	-100.46924	386
+	1	San Jeronimito	2270	17.56708	-101.34476	384
+	1	San Jerónimo Tlacochahuaya	2275	17.00829	-96.5817	336
+	1	Nóvita	647	4.95548	-76.607	328
+	1	San Jerónimo Purenchécuaro	2294	19.67907	-101.61207	326
+	1	Santa Lucía	2275	16.1886	-96.61404	321
+	1	San Jerónimo Totoltepec	2269	19.31482	-100.20274	314
+	1	San Jerónimo Xayacatlán	2272	18.22034	-97.91288	307
+	1	El Arenal	2292	24.06035	-104.43126	301
+	1	San Jerónimo Coatlán	2275	16.23173	-96.8693	299
+	1	San Jerónimo Silacayoapilla	2275	17.81051	-97.84477	296
+	1	Paclas	2498	-6.06222	-77.97667	257
+	1	San Jerónimo Sosola	2275	17.36674	-97.03317	202
+	2	Fraccionamiento Riberas de San Jerónimo	2275	17.1125	-96.77722	308
+san jeronimo acazulco	0	San Jerónimo Acazulco	2269	19.26532	-99.41493	368
+san jeronimo almoloya	0	San Jerónimo Almoloya	2272	18.94111	-98.01056	340
+san jeronimo amanalco	0	San Jerónimo Amanalco	2269	19.51796	-98.76158	381
+san jeronimo araceo	1	San Jerónimo de Araceo	2286	20.32551	-101.18197	329
+san jeronimo axochitlan	0	San Jerónimo Axochitlán	2272	18.27833	-97.26278	304
+san jeronimo bonchete	0	San Jerónimo Bonchete	2269	19.63106	-99.94949	341
+san jeronimo chicahualco	0	San Jerónimo Chicahualco	2269	19.28139	-99.59437	412
+san jeronimo coaltepec	0	San Jerónimo Coaltepec	2272	20.00389	-97.86639	316
+san jeronimo coatlan	0	San Jerónimo Coatlán	2275	16.23173	-96.8693	299
+san jeronimo coyula	0	San Jerónimo Coyula	2272	18.89438	-98.51706	382
+san jeronimo cuatro vientos	0	San Jerónimo Cuatro Vientos	2269	19.29306	-98.84167	457
+san jeronimo de aldama	1	Juan Aldama	2290	28.83778	-105.91232	427
+san jeronimo de araceo	0	San Jerónimo de Araceo	2286	20.32551	-101.18197	329
+san jeronimo de buenavista	1	Montería	660	8.75081	-75.87823	569
+san jeronimo de juarez	0	San Jerónimo de Juárez	2270	17.13663	-100.46924	386
+san jeronimo de los jarros	0	San Jerónimo de los Jarros	2269	19.87861	-99.92333	341
+san jeronimo de sayan	1	Sayán	2507	-11.13333	-77.1946	379
+san jeronimo de tunan	0	San Jeronimo De Tunan	2508	-11.95591	-75.28411	394
+san jeronimo el espino	1	San Jerónimo	1229	14.62674	-87.60671	326
+san jeronimo el grande	0	San Jerónimo el Grande	2270	18.21167	-100.50179	317
+san jeronimo ixtapantongo	0	San Jerónimo Ixtapantongo	2269	19.53981	-99.76851	354
+san jeronimo ocotitla	0	San Jerónimo Ocotitla	2272	19.03127	-97.96359	368
+san jeronimo ocotitlan	1	San Jerónimo Ocotitla	2272	19.03127	-97.96359	368
+san jeronimo purenchecuaro	0	San Jerónimo Purenchécuaro	2294	19.67907	-101.61207	326
+san jeronimo silacayoapilla	0	San Jerónimo Silacayoapilla	2275	17.81051	-97.84477	296
+san jeronimo sosola	0	San Jerónimo Sosola	2275	17.36674	-97.03317	202
+san jeronimo tabiche	1	San Jerónimo Taviche	2275	16.71378	-96.59372	323
+san jeronimo taviche	0	San Jerónimo Taviche	2275	16.71378	-96.59372	323
+san jeronimo tecoatl	0	San Jerónimo Tecóatl	2275	18.16666	-96.91253	294
+san jeronimo tecuanipan	1	Tecuanipan	2272	19.01316	-98.39843	334
+san jeronimo tecuanipen	1	Tecuanipan	2272	19.01316	-98.39843	334
+san jeronimo tianguismanalco	1	Tianguismanalco	2272	19.24124	-98.42288	368	San Martín Texmelucan
+san jeronimo tlacochahuaya	0	San Jerónimo Tlacochahuaya	2275	17.00829	-96.5817	336
+san jeronimo totoltepec	0	San Jerónimo Totoltepec	2269	19.31482	-100.20274	314
+san jeronimo tulija	0	San Jerónimo Tulijá	2274	17.22361	-91.78972	327
+san jeronimo xayacatlan	0	San Jerónimo Xayacatlán	2272	18.22034	-97.91288	307
+san jeronimo yahuiche	0	San Jerónimo Yahuiche	2275	17.10861	-96.76972	325
+san jeronimo zacualpan	0	San Jerónimo Zacualpan	2282	19.24083	-98.26139	354
+san joan de vilatorrada	1	Sant Joan de Vilatorrada	964	41.74549	1.80476	403
+san joaquin	0	San Joaquín	3710	10.26061	-67.79348	484
+	0	San Joaquin	2547	10.588	122.1397	369
+	0	San Joaquin	2546	12.16697	124.43003	365
+	0	San Joaquin	3656	36.60662	-120.18904	361
+	0	San Joaquin	2557	14.04695	121.21864	355
+	0	San Joaquín	2283	20.91562	-99.5652	330
+	0	San Joaquín	2708	-25.02853	-56.0428	324
+	0	San Joaquin	462	18.35271	-88.44199	319
+	0	San Joaquín	2273	20.50563	-99.77516	309
+	0	San Joaquín	1230	15.06053	-88.91193	306
+	0	San Joaquín	645	6.43004	-72.86768	293
+	0	San Joaquín	2507	-12.28436	-76.1464	243
+	1	Santa Ana	2549	15.0955	120.767	467
+	1	San Joaquín Coapango	2269	19.54109	-98.83046	383
+	2	General Alatriste (San Joaquín)	2271	18.84028	-96.79361	305
+san joaquin coapango	0	San Joaquín Coapango	2269	19.54109	-98.83046	383
+san joaquin del monte	0	San Joaquín del Monte	2269	19.41662	-99.90419	318
+san joaquin el junco	2	Barrio San Joaquín el Junco	2269	19.56417	-99.77333	347
+san joaquin hills	0	San Joaquin Hills	3656	33.61169	-117.83672	320
+san joaquin zorrillos	0	San Joaquín Zorrillos	2288	20.62117	-103.01741	301
+san jordi desvalls	1	Sant Jordi Desvalls	964	42.06667	2.95	100
+san jorge	0	San Jorge	119	-31.89706	-61.85993	423
+	0	San Jorge	2397	11.45584	-85.80308	386
+	0	San Jorge	2546	11.98083	124.82389	100
+	0	San Jorge	1142	14.92588	-89.58875	100
+	1	Camariñas	962	43.13115	-9.18172	381
+	1	Sant Jordi	949	40.50982	0.33208	281
+san jorge de oyapoque	1	Saint-Georges	1062	3.88857	-51.80243	344
+san jorge nuchita	0	San Jorge Nuchita	2275	17.6567	-98.10315	327
+san jorge pueblo nuevo	0	San Jorge Pueblo Nuevo	2269	19.25417	-99.62778	436
+san jorge tezoquipan	0	San Jorge Tezoquipan	2282	19.32094	-98.31319	365
+san jorjo in bosko	1	San Giorgio in Bosco	1462	45.58863	11.80736	334
+san jose	0	San Jose	3656	37.33939	-121.89496	600
+	0	San José	678	9.93388	-84.08489	583
+	0	San Jose	2553	12.35275	121.06761	516	Occidental Mindoro
+	0	San Jose	2559	13.35	123.55	455	13.35° N 123.55° E
+	0	San José	674	10.95192	-85.13572	450
+	0	San Jose	2561	10.18	125.56833	443
+	0	San José	137	-28.38756	-65.70087	410	Departamento de Fray Mamerto Esquiú
+	0	San Jose	2549	15.0333	120.7833	387
+	0	San José	2501	-6.73813	-79.8275	387
+	0	San José	116	-27.76916	-55.78033	381
+	0	San Jose	2552	7.73667	125.07028	380
+	0	San Jose	2553	9.80056	118.75694	378	Province of Palawan
+	0	San Jose	2555	17.15	121.6	377	Province of Isabela
+	0	San Jose	2555	17.89269	121.87125	366	Province of Cagayan
+	0	San José	137	-26.802	-66.067	359	Departamento de Santa María
+	0	San Jose	2547	10.77028	122.53389	358	Province of Iloilo
+	0	San Jose	2546	10.98889	125.03528	357	Province of Leyte
+	0	San Jose	461	18.1958	-88.57121	355
+	0	San José	2614	18.39828	-66.25572	352
+	0	San Jose	2559	13.24629	123.37136	345	13.25° N 123.37° E
+	0	San Jose	2557	13.85209	120.94951	337	13.85° N 120.95° E
+	0	San José	2269	19.0081	-99.66303	331
+	0	San José	2480	8.92703	-79.73359	330	Distrito de Arraiján
+	0	San José	2272	19.80306	-97.33389	330
+	0	San José	2502	-8.33542	-74.59605	329
+	0	San José	1223	15.31667	-87.16667	328
+	0	San José	1230	14.90235	-88.72063	326
+	0	San José	650	1.69659	-78.24482	325	Roberto Payán
+	0	San José	651	5.08066	-75.79168	324
+	0	San José	1224	14.24809	-87.95951	317
+	0	San José	2480	8.53542	-79.92357	316	Distrito de San Carlos
+	0	San José	1152	16.98333	-89.9	308
+	0	San José	2273	21.06917	-98.59444	306
+	0	San José	947	36.76048	-2.10912	301
+	0	San José	2486	7.67704	-80.24339	273
+	0	San José	2479	8.46578	-80.80365	197	Distrito de Calobre
+	0	San Jose	2557	13.8784	121.1045	100	13.88° N 121.10° E
+	0	San Jose	2559	13.6993	123.5178	100	Province of Camarines Sur
+	0	San Jose	2546	12.5296	124.4875	100	Province of Northern Samar
+	0	San Jose	2547	10.745	121.9415	100	Province of Antique
+	0	San Jose	2550	9.41194	123.23806	100
+	0	San José	650	1.47446	-77.08144	100	Albán
+	0	San José	2479	8.37052	-81.41527	100	Distrito de Cañazas
+	0	San José	2505	-16.61847	-72.73667	100
+	0	San José	2504	-14.682	-70.15905	100
+	0	San José	873	-3.62781	-79.65517	100
+	1	San José de Mayo	3683	-34.33898	-56.71339	456
+	1	Puerto San José	1151	13.92216	-90.81906	438
+	1	San José de Barlovento	3728	10.30125	-65.99053	435
+	1	San Jose Village	2143	14.96823	145.61998	418
+	1	Ciudad de Nanacamilpa	2282	19.49339	-98.53665	409
+	1	Maria Aurora	2549	15.7967	121.4737	383
+	1	San José Xicohténcatl	2282	19.3544	-97.83081	376
+	1	San Jose de Lourdes	2289	23.27645	-103.00973	373
+	1	San José de los Arroyos	2708	-25.5331	-56.73233	371
+	1	San José Chiapa	2272	19.24105	-97.76642	368
+	1	San José de Bácum	2287	27.51468	-110.14434	364
+	1	San José de Llanos	2286	20.85459	-101.3102	357
+	1	San José Tzal	2278	20.82294	-89.66062	355
+	1	Tabacao	2549	15.64973	120.94066	354
+	1	San José Chiltepec	2275	17.94678	-96.16869	354
+	1	Tuzuapan	2272	18.9011	-97.66693	353
+	1	Agcogon	2553	12.06146	121.95911	348
+	1	San José del Progreso	2275	16.68673	-96.68472	345
+	1	San José de la Montaña	644	6.85028	-75.68333	345
+	1	Alchichica	2272	19.43433	-97.38992	340
+	1	Sant Josep de sa Talaia	953	38.92239	1.29437	337
+	1	Quebrantadero	2277	18.52429	-98.79108	336
+	1	San José de los Remates	2399	12.5975	-85.76174	333
+	1	El Contadero de Matamoros	2269	19.23635	-99.80981	332
+	1	San José de Viñedo	2292	25.64917	-103.40055	330
+	1	San José Lachiguiri	2275	16.37821	-96.33587	317
+	1	Tacubaya	2285	25.68361	-103.06861	316
+	1	San José Villa de Allende	2269	19.37501	-100.14922	313
+	1	San José de Zaragoza	2292	25.22736	-103.4678	312
+	1	San José Solís	2269	19.99996	-100.05355	308
+	1	San José Tenango	2275	18.15113	-96.71731	304
+	1	San José Corral Blanco	2272	19.90884	-98.17811	304
+	1	San José de Río Tinto	1219	14.93333	-85.7	303
+	1	San José del Progreso	2269	18.93449	-99.79122	302
+	1	San José Estancia Grande	2275	16.36474	-98.25095	299
+	1	San José de Pare	642	6.01746	-73.54703	298
+	1	San José Chacayá	1150	14.77096	-91.21564	293
+	1	San José de Aerocuar	3717	10.59973	-63.32852	100
+	1	San José de Ancón	893	-1.75991	-80.76901	100
+	2	Bajío de San José	2288	21.67525	-102.11606	363
+	2	Estación San José	2289	23.18972	-102.78472	354
+	2	El Pedregal de San José	2273	20.0658	-98.40988	344
+	2	Loma de San José	2269	19.64222	-99.32778	341
+	2	Valle de San José	645	6.4475	-73.14361	340
+	2	Zahuatlán de Morelos (San José)	2272	18.98333	-97.8675	330
+	2	Colonia Agrícola de Ocotepec (Colonia San José)	2272	18.92972	-98.54444	328
+	2	Cuautotolapan (San José)	2272	18.43299	-97.12091	324
+	2	José María Morelos (San José)	2273	19.6825	-98.57639	310
+	2	Puerta de San José	137	-27.54759	-67.00563	303
+	2	Molino de San José	2286	21.57083	-101.26389	303
+san jose acatempa	0	San José Acatempa	1140	14.26528	-90.12694	380
+san jose acateno	0	San José Acateno	2272	20.13067	-97.20997	353
+san jose agua azul	0	San José Agua Azul	2286	20.48567	-100.65639	371
+san jose alchichica	1	Alchichica	2272	19.43433	-97.38992	340
+san jose allende	1	San José Villa de Allende	2269	19.37501	-100.14922	313
+san jose amixtlan	1	Amixtlán	2272	20.04778	-97.79918	340
+san jose animas	1	El Arenal	2292	24.06035	-104.43126	301
+san jose arada	1	San José La Arada	1157	14.72266	-89.58599	337
+san jose atlan	0	San José Atlán	2273	20.33851	-99.67113	355
+san jose atoyatenco	0	San José Atoyatenco	2282	19.25083	-98.35528	323
+san jose axalco	2	El Recodo de San José Axalco	2269	19.20278	-98.90278	302
+san jose axusco	1	Axuxco	2272	18.23045	-97.20739	321
+san jose axuxco	1	Axuxco	2272	18.23045	-97.20739	321
+san jose ayala	1	San José de Ayala	2286	20.387	-101.44227	315
+san jose ayuquila	0	San José Ayuquila	2275	17.94209	-97.96858	298
+san jose aztatla	0	San José Aztatla	2282	19.31004	-98.12655	341
+san jose barbabosa	0	San José Barbabosa	2269	19.27583	-99.72	301
+san jose bata	2	Emiliano Zapata (San José Bata)	2269	19.91111	-99.00667	335
+san jose bellavista	2	Bellavista de Victoria (San José Bellavista)	2272	18.87639	-97.54389	340
+san jose boqui	0	San José Boqui	2269	19.70167	-99.72861	309
+san jose boxay	0	San José Boxay	2273	20.26236	-99.10085	302
+san jose buena vista	0	San José Buena Vista	2272	18.40528	-97.26833	303
+san jose buenavista	0	San José Buenavista	2272	18.65951	-97.57911	334
+	0	San José Buenavista	2283	20.73486	-100.41029	319
+	1	San José Buenavista el Grande	2269	19.41109	-99.58029	336
+	1	Epitacio Huerta	2294	20.13527	-100.29292	309
+	2	Juan Marcos (San José Buenavista)	2271	19.72917	-97.19667	345
+san jose buenavista el grande	0	San José Buenavista el Grande	2269	19.41109	-99.58029	336
+san jose camotinchan	1	Camotinchan	2275	16.55873	-98.12433	302
+san jose carpinteros	0	San José Carpinteros	2272	18.99472	-97.91167	337
+san jose casas caidas	0	San José Casas Caídas	2288	20.42108	-102.44066	332
+san jose cdp	1	San Jose Village	2143	14.96823	145.61998	418
+san jose celayita	1	Celayita	2269	20.2406	-99.86074	305
+san jose chacalapa	0	San José Chacalapa	2275	15.82957	-96.4639	331
+san jose chacaya	0	San José Chacayá	1150	14.77096	-91.21564	293
+san jose chalmita	0	San José Chalmita	2269	18.85862	-99.54831	307
+san jose chapayal	0	San José Chapayal	2274	17.30056	-92.89028	332
+san jose chiapa	0	San José Chiapa	2272	19.24105	-97.76642	368
+san jose chicharras	1	San José las Chicharras	2274	15.6435	-92.20689	304
+san jose chiltepec	0	San José Chiltepec	2275	17.94678	-96.16869	354
+san jose cholul	1	Cholul Cantón	2278	21.01078	-89.29147	367
+san jose colinas	1	San José de Colinas	1231	15.04101	-88.30186	427
+san jose comalco	0	San José Comalco	2269	19.46892	-99.62592	329
+san jose comayagua	1	San José de Comayagua	1229	14.73333	-88.03333	390
+san jose corral blanco	0	San José Corral Blanco	2272	19.90884	-98.17811	304
+san jose cuamantzingo	0	San José Cuamantzingo	2282	19.51555	-98.25373	310
+san jose cuamatzingo	1	San José Cuamantzingo	2282	19.51555	-98.25373	310
+san jose cuaro	0	San José Cuaro	2294	19.98833	-101.25194	317
+san jose cuyachapa	0	San José Cuyachapa	2272	18.85466	-97.31398	306
+san jose de abajo	0	San José de Abajo	2271	18.77583	-96.77722	314
+san jose de abajo unidad habitacional	0	San José de Abajo [Unidad Habitacional]	2271	18.91972	-96.96361	310
+san jose de achuapa	1	Achuapa	2401	13.0537	-86.59004	352
+san jose de aerocuar	0	San José de Aerocuar	3717	10.59973	-63.32852	100
+san jose de agua azul	1	San José Agua Azul	2286	20.48567	-100.65639	371
+san jose de alvarado	1	San Jose	3656	37.33939	-121.89496	600
+san jose de ancon	0	San José de Ancón	893	-1.75991	-80.76901	100
+san jose de areocuar	1	San José de Aerocuar	3717	10.59973	-63.32852	100
+san jose de areoeuar	1	San José de Aerocuar	3717	10.59973	-63.32852	100
+san jose de aura	0	San José de Aura	2285	27.58778	-101.3725	309
+san jose de ayala	0	San José de Ayala	2286	20.387	-101.44227	315
+san jose de bacum	0	San José de Bácum	2287	27.51468	-110.14434	364
+san jose de barlovento	0	San José de Barlovento	3728	10.30125	-65.99053	435
+san jose de bernalejo el guayabo	0	San José de Bernalejo (El Guayabo)	2286	20.64	-101.40139	308
+san jose de bocay	0	San José de Bocay	2396	13.54204	-85.53942	338
+san jose de bolivar	0	San José de Bolívar	3721	7.91242	-71.97251	100
+san jose de buan	0	San Jose de Buan	2546	12.0529	125.0251	345
+san jose de buenavista	1	San José Buenavista	2283	20.73486	-100.41029	319
+	1	San Jose	2547	10.745	121.9415	100	Province of Antique
+san jose de casas caidas	1	San José Casas Caídas	2288	20.42108	-102.44066	332
+san jose de castellanos	0	San José de Castellanos	2289	22.10979	-101.55289	322
+san jose de cervera	0	San José de Cervera	2286	20.96778	-101.3025	321
+san jose de chaltura	0	San José de Chaltura	882	0.35367	-78.19501	100
+san jose de chamanga	1	Chamanga	874	0.26879	-79.95519	100
+san jose de chazo	0	San José de Chazo	877	-1.53032	-78.55303	100
+san jose de colinas	0	San José de Colinas	1231	15.04101	-88.30186	427
+san jose de comayagua	0	San José de Comayagua	1229	14.73333	-88.03333	390
+san jose de copan	1	San José	1230	14.90235	-88.72063	326
+san jose de costa rica	1	San José	678	9.93388	-84.08489	583
+san jose de cucuta	1	Cúcuta	655	7.90745	-72.5049	589
+san jose de cusmapa	0	San José de Cusmapa	2390	13.28841	-86.65539	316
+san jose de david	1	David	2483	8.42729	-82.43085	492
+san jose de duran los troncoso	0	San José de Durán (Los Troncoso)	2286	21.06306	-101.67417	308
+san jose de feliciano	0	San José de Feliciano	117	-30.38546	-58.75025	405
+san jose de fray mamerto esquiu	1	San José	137	-28.38756	-65.70087	410	Departamento de Fray Mamerto Esquiú
+san jose de garcia	1	San José de Gracia	2298	22.14734	-102.41531	369
+san jose de gracia	0	San José de Gracia	2294	19.98959	-103.02148	398
+	0	San José de Gracia	2288	20.67474	-102.56989	372
+	0	San José de Gracia	2298	22.14734	-102.41531	369
+	0	San José de Gracia	2292	24.47499	-104.74137	310
+	0	San José de Gracia	2272	18.64342	-97.84729	309
+	0	San José de Gracia	2295	22.48112	-105.37788	302
+	1	Manuel León	2271	18.85242	-96.8703	336
+san jose de gracia ajuchitlan	1	Ajuchitlán	2283	20.70751	-100.02093	374
+san jose de guacimal	1	Cúcuta	655	7.90745	-72.5049	589
+san jose de guadalupe	1	San Jose	3656	37.33939	-121.89496	600
+	1	San Jose de Lourdes	2289	23.27645	-103.00973	373
+san jose de guanajuato	0	San José de Guanajuato	2286	20.55646	-100.89294	340
+san jose de guanipa	0	San José de Guanipa	3711	8.88724	-64.16512	492
+san jose de guaribe	0	San José de Guaribe	3714	9.86025	-65.81306	100
+san jose de guatemala	1	Puerto San José	1151	13.92216	-90.81906	438
+san jose de guaymas	0	San José de Guaymas	2287	27.98673	-110.87976	304
+san jose de isnos	1	Isnos	649	1.92874	-76.21104	100	1.93° N 76.21° W
+san jose de iturbide	1	San José Iturbide	2286	21.00022	-100.3858	437
+san jose de jachal	0	San José de Jáchal	122	-30.24162	-68.74662	414
+san jose de jimani	1	Jimaní	807	18.48775	-71.85148	382
+san jose de la atalaya	1	Sant Josep de sa Talaia	953	38.92239	1.29437	337
+san jose de la dormida	0	San José de la Dormida	128	-30.35628	-63.95038	376
+san jose de la era	0	San José de la Era	2289	22.85073	-102.42239	310
+san jose de la isla	1	Genaro Codina	2289	22.48703	-102.45648	317
+san jose de la laguna	1	Laguna	3657	35.03671	-107.38282	310
+san jose de la laja	0	San José de la Laja	2283	20.61847	-99.97562	334
+san jose de la mariquina	0	San José de la Mariquina	591	-39.53635	-72.9657	370
+san jose de la montana	0	San José de la Montaña	644	6.85028	-75.68333	345
+	0	San José de la Montaña	2286	20.60042	-101.07302	309
+san jose de la paz	0	San José de la Paz	2288	20.55046	-102.05877	305
+san jose de laguna	1	Laguna	3657	35.03671	-107.38282	310
+san jose de las conchas	0	San José de Las Conchas	1234	13.32528	-87.39556	304
+san jose de las flores	0	San José de las Flores	2288	20.64825	-102.96655	307
+	0	San José de las Flores	2275	17.35005	-95.3991	302
+san jose de las lajas	0	San José de las Lajas	692	22.96121	-82.15151	474
+san jose de las lomas	1	San José las Lomas	2269	19.47936	-99.67052	316
+san jose de las matas	0	San José de Las Matas	789	19.33915	-70.93819	399
+san jose de las moras	1	Moras	2288	20.32622	-102.59254	309
+san jose de las pilas	0	San José de las Pilas	2286	20.6525	-101.04535	301
+san jose de llanos	0	San José de Llanos	2286	20.85459	-101.3102	357
+san jose de los arroyos	0	San José de los Arroyos	2708	-25.5331	-56.73233	371
+san jose de los cerrillos	0	San José de los Cerrillos	134	-24.89715	-65.48445	458
+san jose de los llanos	1	Los Llanos	798	18.62035	-69.49581	374
+san jose de los matas	1	San José de Las Matas	789	19.33915	-70.93819	399
+san jose de los olvera	0	San José de los Olvera	2283	20.55257	-100.41511	427
+san jose de los remates	0	San José de los Remates	2399	12.5975	-85.76174	333
+san jose de los reynoso	0	San José de los Reynoso	2288	21.0725	-102.28468	309
+san jose de lourdes	0	San Jose de Lourdes	2289	23.27645	-103.00973	373
+	0	San José de Lourdes	2496	-5.10535	-78.91355	100
+san jose de maipo	0	San José de Maipo	588	-33.63912	-70.35318	375
+san jose de mayo	0	San José de Mayo	3683	-34.33898	-56.71339	456
+san jose de mendoza	0	San José de Mendoza	2286	20.6888	-101.21449	339
+san jose de metan	0	San José de Metán	134	-25.49711	-64.97106	454
+san jose de miranda	0	San José de Miranda	645	6.6587	-72.73344	304
+san jose de mojarras	0	San José de Mojarras	2295	21.42522	-104.60916	319
+san jose de ocoa	0	San José de Ocoa	799	18.54685	-70.50692	433
+san jose de paiwas	1	Bocana de Paiwas	2405	12.78571	-85.12269	390
+san jose de pare	0	San José de Pare	642	6.01746	-73.54703	298
+san jose de pore	1	San José de Pare	642	6.01746	-73.54703	298
+san jose de progreso	1	San José del Progreso	2269	18.93449	-99.79122	302
+san jose de quero	0	San José de Quero	2508	-12.08544	-75.53626	259
+san jose de quichinche	0	San José de Quichinche	882	0.23677	-78.28883	100
+san jose de raices	0	San José de Raíces	2276	24.5703	-100.24013	338
+san jose de rancho nuevo los arrieros	0	San José de Rancho Nuevo (Los Arrieros)	2286	21.59639	-101.00389	307
+san jose de rio tinto	0	San José de Río Tinto	1219	14.93333	-85.7	303
+san jose de secce	0	San José de Secce	2511	-12.76573	-74.25303	280
+san jose de sisa	0	San Jose De Sisa	2495	-6.61375	-76.69309	382
+	1	Sisa	2495	-6.61085	-76.69302	398
+san jose de tapia	0	San José de Tapia	2271	18.84722	-96.95389	324
+san jose de tarros	0	San José de Tarros	1231	15.3	-88.7	322
+san jose de ure	0	San José de Uré	660	7.78637	-75.5337	100
+san jose de ushua	0	San José de Ushua	2511	-15.22477	-73.22673	214
+san jose de vinedo	0	San José de Viñedo	2292	25.64917	-103.40055	330
+san jose de yacuambi	1	Veintiocho de Mayo	875	-3.63617	-78.92654	100
+san jose de zaragoza	0	San José de Zaragoza	2292	25.22736	-103.4678	312
+san jose del alto	0	San José del Alto	2496	-5.46506	-79.01759	100
+san jose del boqueron	0	San José del Boquerón	1218	15.51856	-87.89786	316
+san jose del cabo	0	San José del Cabo	2297	23.05406	-109.70367	513
+san jose del caliche el caliche	0	San José del Caliche (El Caliche)	2288	21.12528	-101.93	306
+san jose del carmen	2	La Estancia de San José del Carmen	2286	20.29603	-100.8605	309
+	2	El Salvador (Ranchito San José del Carmen)	2286	20.2875	-100.87722	308
+san jose del castillo	0	San José del Castillo	2288	20.51167	-103.23689	459
+san jose del cerrito de camargo	0	San José del Cerrito de Camargo	2286	20.41917	-101.04222	330
+san jose del corral	2	General Juan José Baz (San José del Corral)	2271	18.82167	-96.81806	306
+san jose del fragua	0	San José del Fragua	658	1.33196	-75.97409	100
+san jose del golfo	0	San José del Golfo	1143	14.76414	-90.37228	369
+san jose del guaviare	0	San José del Guaviare	672	2.56799	-72.63972	472
+san jose del jagueey	0	San José del Jagüey	2283	20.73722	-99.92444	324
+san jose del jaguey	0	San José del Jagüey	2283	20.73722	-99.92444	324
+san jose del llano	1	Estancia del Llano	2286	20.51093	-100.72672	327
+san jose del monte	0	San Jose del Monte	2549	14.81389	121.04528	555
+san jose del monte city	1	San Jose del Monte	2549	14.81389	121.04528	555
+san jose del monte lakanbalen	1	San Jose del Monte	2549	14.81389	121.04528	555
+san jose del palmar	0	San José del Palmar	647	4.89575	-76.23444	338
+san jose del potrero	0	San José del Potrero	2286	21.12793	-101.59787	320
+	0	San José del Potrero	1229	14.83999	-87.28405	304
+san jose del progreso	0	San José del Progreso	2275	16.09614	-97.69703	361	Villa de Tututepec de Melchor Ocampo
+	0	San José del Progreso	2275	16.68673	-96.68472	345
+	0	San José del Progreso	2269	18.93449	-99.79122	302
+san jose del puente	0	San José del Puente	2269	19.72056	-99.19667	326
+san jose del quince	0	San José del Quince	2288	20.5417	-103.28416	395
+san jose del rincon	0	San José del Rincón	119	-31.60426	-60.56761	415
+	1	San José del Rincón Centro	2269	19.66108	-100.15213	322
+san jose del rincon centro	0	San José del Rincón Centro	2269	19.66108	-100.15213	322
+san jose del rio tinto	1	San José de Río Tinto	1219	14.93333	-85.7	303
+san jose del rodeo	0	San José del Rodeo	2286	20.92083	-101.21639	305
+san jose del sitio	0	San José del Sitio	2269	19.60317	-99.66914	314
+san jose del tambo	0	San José del Tambo	890	-1.95606	-79.23633	100
+san jose del tapanco	0	San José del Tapanco	2268	21.77097	-99.90847	323
+san jose del torreon	0	San José del Torreón	2286	21.47444	-101.47056	306
+san jose del tunal	0	San José del Tunal	2269	19.79056	-99.84	320
+san jose del valle	0	San José del Valle	2295	20.76376	-105.22813	435
+	0	San José del Valle	947	36.60554	-5.79895	100
+	1	La Unión del Cuatro	2288	20.52989	-103.36978	359
+san jose el alto	0	San José el Alto	2283	20.65345	-100.38221	415
+san jose el contadero	1	El Contadero de Matamoros	2269	19.23635	-99.80981	332
+san jose el contento	2	Patria Nueva (San José el Contento)	2274	16.92778	-92.11361	311
+san jose el cuartel	0	San José el Cuartel	2269	18.95972	-99.57722	369
+san jose el golfo	1	San José del Golfo	1143	14.76414	-90.37228	369
+san jose el idolo	0	San José El Ídolo	1137	14.45016	-91.42222	338
+san jose el llanito	0	San José el Llanito	2269	19.30227	-99.47946	313
+san jose el nuevo	0	San José el Nuevo	2286	20.44389	-100.77194	310
+san jose el palmito	1	El Palmito	2269	19.91793	-99.68184	312
+san jose el quince	1	San José del Quince	2288	20.5417	-103.28416	395
+san jose el saladillo el saladillo	0	San José el Saladillo (El Saladillo)	2289	22.685	-102.03778	344
+san jose el verde	0	San José el Verde	2288	20.55541	-103.27837	358
+san jose el vidrio	0	San José el Vidrio	2269	19.65333	-99.38417	372
+san jose estancia grande	0	San José Estancia Grande	2275	16.36474	-98.25095	299
+san jose galindo	1	Galindo	2283	20.39725	-100.0984	349
+san jose gida	1	San Jose Village	2143	14.96823	145.61998	418
+san jose guadalupe otzacatipan	0	San José Guadalupe Otzacatipan	2269	19.34472	-99.59194	450
+san jose guaymas	1	San José de Guaymas	2287	27.98673	-110.87976	304
+san jose gunyo	2	Gunyo Poniente (San José Gunyo)	2269	20.11149	-99.83861	333
+san jose hills	2	South San Jose Hills	3656	34.01279	-117.90478	431
+san jose hueymac	1	San José Corral Blanco	2272	19.90884	-98.17811	304
+san jose huipana	0	San José Huipana	2294	20.27857	-101.46898	353
+san jose i california	1	San Jose	3656	37.33939	-121.89496	600
+san jose i costa rica	1	San José	678	9.93388	-84.08489	583
+san jose independencia	0	San José Independencia	2271	18.75583	-96.945	303
+	1	Nuevo San José Independencia	2271	18.38949	-96.06116	308
+san jose itho	0	San José Ithó	2283	20.16419	-100.12709	320
+san jose ito	1	San José Ithó	2283	20.16419	-100.12709	320
+san jose iturbide	0	San José Iturbide	2286	21.00022	-100.3858	437
+san jose ixjoyon	1	San José Ojetenam	1147	15.23443	-91.97317	100
+san jose ixjoyon ojetenan	1	San José Ojetenam	1147	15.23443	-91.97317	100
+san jose ixtapa	1	Ixtapa	2272	18.71599	-97.4594	358
+san jose ixtapa barrio viejo	0	San José Ixtapa (Barrio Viejo)	2270	17.70222	-101.61944	394
+san jose kandu	1	San Jose Village	2143	14.96823	145.61998	418
+san jose kandue	1	San Jose Village	2143	14.96823	145.61998	418
+san jose koeyue	1	San Jose Village	2143	14.96823	145.61998	418
+san jose koyu	1	San Jose Village	2143	14.96823	145.61998	418
+san jose la arada	0	San José La Arada	1157	14.72266	-89.58599	337
+san jose la garzona	0	San José la Garzona	2275	16.68029	-96.63853	320
+san jose la hacienda	0	San José la Hacienda	2270	16.97944	-99.06667	323
+san jose la laja	1	San José de la Laja	2283	20.61847	-99.97562	334
+san jose la maquina	1	La Máquina	1137	14.30189	-91.56703	100
+san jose lachiguiri	0	San José Lachiguiri	2275	16.37821	-96.33587	317
+san jose las chicharras	0	San José las Chicharras	2274	15.6435	-92.20689	304
+san jose las lomas	0	San José las Lomas	2269	19.47936	-99.67052	316
+san jose las palmas	0	San José las Palmas	2269	19.36769	-98.93397	361
+san jose malino	1	Malino	2549	15.12695	120.67431	370
+san jose manzanitos	0	San José Manzanitos	2272	19.26111	-97.21472	304
+san jose mezapa seccion i	0	San José Mezapa Sección I	2269	19.16306	-99.455	301
+san jose miahuatlan	1	Miahuatlán	2272	18.29163	-97.28789	390	San José Miahuatlán
+san jose monte chiquito	0	San José Monte Chiquito	2272	18.49611	-97.43806	332
+san jose neria	0	San José Neria	2271	18.99333	-96.99917	323
+san jose ocotillos	0	San José Ocotillos	2273	20.20758	-98.61425	302
+san jose ojetenam	0	San José Ojetenam	1147	15.23443	-91.97317	100
+san jose ojetenan	0	San José Ojetenán	1147	15.21667	-91.96667	311
+	1	San José Ojetenam	1147	15.23443	-91.97317	100
+san jose ozumba	0	San José Ozumba	2272	19.23306	-97.72833	319
+san jose palmar	0	San Jose Palmar	461	18.06204	-88.5635	333
+san jose palmer	1	San Jose Palmar	461	18.06204	-88.5635	333
+san jose parangueo	2	San Ignacio de San José Parangueo	2286	20.41395	-101.2979	310
+san jose pathe	0	San José Pathé	2269	19.43528	-99.63111	317
+san jose piedras negras	0	San José Piedras Negras	2275	15.83637	-96.59094	306
+san jose pinula	0	San José Pinula	1143	14.546	-90.41288	490
+san jose poaquil	0	San José Poaquil	1139	14.81808	-90.91248	378
+san jose poliutla	0	San José Poliutla	2270	18.27293	-100.39115	349
+san jose potrero	1	San José del Potrero	1229	14.83999	-87.28405	304
+san jose qishlogi	1	San Jose Village	2143	14.96823	145.61998	418
+san jose rio manso	1	San José Río Manzo	2275	17.66989	-95.87916	327
+san jose rio manzo	0	San José Río Manzo	2275	17.66989	-95.87916	327
+san jose soccoths	0	San Jose Soccoths	463	17.08454	-89.13007	339
+san jose solis	0	San José Solís	2269	19.99996	-100.05355	308
+san jose succotz	1	San Jose Soccoths	463	17.08454	-89.13007	339
+san jose suchil	0	San José Súchil	2271	18.88778	-97.23722	323
+san jose teacalco	0	San José Teacalco	2282	19.33558	-98.06455	373
+	2	Teacalco de Dorantes (San José Teacalco)	2272	18.80444	-98.50722	318
+san jose tejamanil	0	San José Tejamanil	2269	19.43139	-99.35889	341
+san jose temascatio	0	San José Temascatío	2286	20.69183	-101.26028	377
+san jose tenango	0	San José Tenango	2275	18.15113	-96.71731	304
+san jose tenejapa	0	San José Tenejapa	2271	19.01556	-96.84306	329
+san jose teneria teneria	0	San José Tenería (Tenería)	2269	18.95028	-99.54306	338
+san jose tepeyahualco	0	San José Tepeyahualco	2282	19.59944	-98.26889	304
+san jose tepuzas	0	San José Tepuzas	2283	20.35417	-100.37528	302
+san jose tetel	0	San José Tetel	2282	19.43313	-98.15948	377
+san jose tilapa	0	San José Tilapa	2272	18.16361	-97.10137	332
+san jose tlacotitlan	0	San José Tlacotitlán	2269	18.98583	-98.80611	317
+san jose tlacuitlalpan	1	San José Tlacuitlapan	2272	18.70763	-97.62538	301
+san jose tlacuitlapan	0	San José Tlacuitlapan	2272	18.70763	-97.62538	301
+san jose toxi	0	San José Toxi	2269	19.86813	-99.93351	324
+san jose tuzuapan	1	Tuzuapan	2272	18.9011	-97.66693	353
+san jose tzal	0	San José Tzal	2278	20.82294	-89.66062	355
+san jose viborillas	0	San José Viborillas	2286	20.56778	-100.63361	313
+san jose villa de allende	0	San José Villa de Allende	2269	19.37501	-100.14922	313
+san jose village	0	San Jose Village	2143	14.96823	145.61998	418
+san jose villarreal	0	San José Villarreal	2282	19.53278	-97.8975	316
+san jose vista hermosa	0	San José Vista Hermosa	2277	18.65459	-99.26554	365
+san jose xicohtencatl	0	San José Xicohténcatl	2282	19.3544	-97.83081	376
+san jose xicotencatl	1	San José Xicohténcatl	2282	19.3544	-97.83081	376
+san jose xilatzen	2	Ejido San José Xilatzén	2268	21.67472	-98.9275	311
+san jose xoconoxtle	1	Xoconoxtle el Grande	2286	20.93891	-100.98101	301
+san jose yashitinin	0	San José Yashitinín	2274	16.65472	-92.445	305
+san jose yocnajab	0	San José Yocnajab	2274	16.25383	-92.08698	326
+san josecito	0	San Josecito	3721	7.66106	-72.22009	474
+	0	San Josecito	680	10.01265	-84.1075	409
+san joseo	1	San Jose	3656	37.33939	-121.89496	600
+	1	San José	678	9.93388	-84.08489	583
+san joseo de la monto	1	San Jose del Monte	2549	14.81389	121.04528	555
+san josesito	1	San Josecito	3721	7.66106	-72.22009	474
+san joze	1	San José	678	9.93388	-84.08489	583
+san jsٹw	1	San Justo	114	-34.68107	-58.56379	502
+	1	San Justo	119	-30.78991	-60.59276	434
+san jsټw	1	San Justo	114	-34.68107	-58.56379	502
+san juan	0	San Juan	2636	18.46633	-66.10572	592
+	0	San Juan	2562	14.6	121.0333	513
+	0	San Juan	2557	14.5641	121.1343	513	Province of Rizal
+	0	San Juan	122	-31.53726	-68.52568	504
+	0	San Juan	2493	-3.77611	-73.28139	489	3.78° S 73.28° W
+	0	San Juan	3618	26.18924	-98.15529	456
+	0	San Juan	678	9.96188	-84.07876	442
+	0	San Juan	881	-1.66667	-79.76667	411	Vinces
+	0	San Juan	2512	-15.36528	-75.16222	411
+	0	San Juan	674	10.10248	-84.31694	389
+	0	San Juan	2549	15.2897	120.0648	370	Province of Zambales
+	0	San Juan	2549	15.0231	120.67714	355	Province of Pampanga
+	0	San Juan	2557	14.05715	121.22931	351	Province of Laguna
+	0	San Juan	2548	17.74222	120.45833	350	Province of Ilocos Sur
+	0	San Juan	2269	19.24896	-100.03347	347
+	0	San Juan	2547	10.3865	122.8651	346
+	0	San Juan	2557	13.5232	122.5813	342	Province of Quezon
+	0	San Juan	2555	17.40562	121.74745	340
+	0	San Juan	2546	11.00056	124.53917	332	Province of Leyte
+	0	San Juan	2502	-8.32281	-74.60409	319
+	0	San Juan	2276	25.54201	-99.84116	317
+	0	San Juan	464	16.56232	-88.51528	302
+	0	San Juan	2496	-7.29176	-78.49761	296
+	0	San Juan	2511	-14.66019	-74.2022	286
+	0	San Juan	2479	8.3032	-81.01346	231
+	0	San Juan	2513	-13.20347	-75.63455	219
+	0	San Juan	2560	17.6829	120.7324	100
+	0	San Juan	2548	16.66861	120.34139	100	Province of La Union
+	0	San Juan	2557	13.83379	121.3982	100	Province of Batangas
+	0	San Juan	2546	10.26694	125.17556	100	Province of Southern Leyte
+	0	San Juan	2550	9.1603	123.4926	100
+	0	San Juan	881	-1.62709	-79.56001	100	Puebloviejo
+	0	San Juan	877	-1.63384	-78.78255	100
+	0	San Juan	2483	8.27962	-81.99544	100
+	0	San Juan	2493	-3.885	-73.56722	100	3.88° S 73.57° W
+	1	San Juan Bautista	3708	11.01243	-63.94412	496
+	1	San Juan de la Maguana	793	18.8064	-71.22626	486
+	1	San Juan Nepomuceno	646	9.95157	-75.08198	453
+	1	San Juan de Urabá	644	8.75924	-76.52969	430
+	1	Poio	962	42.44775	-8.68594	423	42.45° N 8.69° W
+	1	San Juan de las Huertas	2269	19.24642	-99.75666	409
+	1	San Juan Tezompa	2269	19.20654	-98.96061	407
+	1	Totolac	2282	19.3258	-98.25834	385
+	1	San Juan del Puerto	947	37.31667	-6.84139	384
+	1	San Juan Bautista	2512	-14.01083	-75.73583	384
+	1	San Juan Cosalá	2288	20.28756	-103.34109	384
+	1	Ixtenco	2282	19.25146	-97.89412	383
+	1	San Juan Pueblo	1232	15.58333	-87.23333	376
+	1	Meaño	962	42.44661	-8.78122	374
+	1	Tierra Nueva	2268	21.66904	-100.57287	372
+	1	El Bosque	2274	17.06247	-92.721	371
+	1	Sant Joan de Labritja	953	39.07891	1.51397	369
+	1	Touro	962	42.86812	-8.30764	366
+	1	San Juan La Laguna	1150	14.69453	-91.28666	366
+	1	San Juan Tuxtepec	2269	19.8584	-99.63238	363
+	1	San Juan Guichicovi	2275	16.96231	-95.09418	363
+	1	San Juan de Río Coco	2390	13.54476	-86.16499	358
+	1	San Juan Cotzocón	2275	17.16373	-95.78259	357
+	1	San Juan Tetla	2272	19.2155	-98.50481	353
+	1	Coles	962	42.40071	-7.83526	349
+	1	San Juan Guelavía	2275	16.95509	-96.54375	348
+	1	San Juan Teacalco	2269	19.80406	-98.8533	347
+	1	San Juan Pan de Arriba	2286	21.4724	-100.91939	346
+	1	San Juan Bautista	1137	14.42274	-91.17904	343
+	1	San Juan de Arama	652	3.36985	-73.87267	342
+	1	San Juan del Estado	2275	17.27401	-96.79945	341
+	1	San Juan Totolcintla	2270	17.90667	-99.32694	337
+	1	San Juan Quiahue	2275	16.3022	-97.31729	333
+	1	San Juan Epatlán	2272	18.64272	-98.3725	333
+	1	San Juan de Oriente	2398	11.90624	-86.07343	333
+	1	San Juan Atzingo	2272	18.29862	-97.38614	330
+	1	San Juan Atenco	2272	19.0867	-97.54074	330
+	1	San Juan Bautista	3656	36.84551	-121.538	329
+	1	San Juan Mazatlán	2275	17.02988	-95.44606	325
+	1	San Juan Solís	2273	20.15738	-98.93124	323
+	1	San Juan Juquila Mixes	2275	16.93582	-95.91821	322
+	1	San Juan de la Virgen	2492	-3.62717	-80.43066	320
+	1	San Juan Tizahuapan	2273	20.05061	-98.66627	317
+	1	San Juan de los Cués	2275	18.04674	-97.06005	317
+	1	San Juan Atepec	2275	17.42742	-96.53936	317
+	1	San Juan Atezcapan	2269	19.16776	-100.18552	317
+	1	Moeche	962	43.55	-8.01667	316
+	1	San Juan Chilateca	2275	16.83026	-96.6694	316
+	1	San Juan de los Plátanos	2294	19.13648	-102.43898	311
+	1	San Juan Cuautla	2272	18.24416	-96.95673	310
+	1	San Juan Diuxi	2275	17.28214	-97.37342	309
+	1	San Juan del Río	2275	16.88292	-96.16075	309
+	1	San Juan Coatzospam	2275	18.04998	-96.76304	309
+	1	Tzicatlacoyan	2272	18.84071	-98.0484	308
+	1	Murra	2391	13.7585	-86.01843	308
+	1	San Juan Jaltepec	2275	17.3528	-95.66172	305
+	1	San Juan Bautista Coixtlahuaca	2275	17.72483	-97.32379	305
+	1	San Juan Ozolotepec	2275	16.13309	-96.25918	280
+	1	San Juan Ihualtepec	2275	17.73994	-98.28858	262
+	1	Santa María Yucuhiti	2275	17.01828	-97.76975	242
+	1	San Juan Achiutla	2275	17.34449	-97.50853	219
+	1	San Juan de los Cayos	3716	11.17203	-68.4128	100
+	1	San Juanito	652	4.46103	-73.68048	100
+	1	San Juan de Rioseco	641	4.84778	-74.62148	100
+	2	Alcázar de San Juan	951	39.39011	-3.20827	449
+	2	Las Cabezas de San Juan	947	36.9838	-5.93933	421
+	2	Paseos de San Juan	2269	19.78194	-99.0175	400
+	2	Río San Juan	804	19.64385	-70.07635	395
+	2	Playa de San Juan	952	28.18159	-16.81689	385
+	2	Navas de San Juan	947	38.18382	-3.31598	371
+	2	Villarta de San Juan	951	39.23785	-3.42333	349
+	2	Prados de San Juan	2269	19.63998	-98.97519	349
+	2	Lomas de San Juan	2270	16.98518	-99.80376	338
+	2	El Viso de San Juan	951	40.14154	-3.91817	330
+	2	Nuevo San Juan	2485	9.22552	-79.66559	318
+	2	Barrio de San Juan	2269	19.4142	-99.53717	318
+	2	Valle de San Juan	653	4.19869	-75.11733	317
+	2	Palmillas de San Juan	2286	20.76951	-100.86381	317
+	2	Villanueva de San Juan	947	37.04955	-5.1754	316
+	2	Colonia San Juan	2273	20.19028	-99.28278	312
+	2	Arenas de San Juan	951	39.21861	-3.50211	304
+	2	Paradinas de San Juan	959	40.98325	-5.15418	276
+	2	Alberite de San Juan	956	41.82009	-1.47063	205
+	2	Estepa de San Juan	959	41.92661	-2.33322	132
+san juan acateno	1	San Acateno	2272	19.87527	-97.36686	365
+san juan acatzingo	1	Acatzingo	2272	18.98196	-97.78363	441
+san juan achichilco	0	San Juan Achichilco	2273	20.17886	-99.31303	332
+san juan achiutla	0	San Juan Achiutla	2275	17.34449	-97.50853	219
+san juan ahuehueco	0	San Juan Ahuehueco	2273	21.04167	-98.90694	319
+san juan ahuehueyo	0	San Juan Ahuehueyo	2277	18.715	-98.93278	337
+san juan alotenango	1	Alotenango	1149	14.48585	-90.80437	438
+san juan amatitlan	1	Amatitlán	1143	14.4774	-90.63489	486
+san juan amecac	0	San Juan Amecac	2272	18.83469	-98.65909	360
+san juan atenco	0	San Juan Atenco	2272	19.0867	-97.54074	330
+san juan atepec	0	San Juan Atepec	2275	17.42742	-96.53936	317
+san juan atezcapa	1	San Juan Atezcapan	2269	19.16776	-100.18552	317
+san juan atezcapan	0	San Juan Atezcapan	2269	19.16776	-100.18552	317
+san juan atitan	0	San Juan Atitán	1144	15.42886	-91.62398	328
+san juan atitlan	1	San Juan Atitán	1144	15.42886	-91.62398	328
+san juan atzingo	0	San Juan Atzingo	2272	18.29862	-97.38614	330
+san juan atzompa	0	San Juan Atzompa	2272	18.74497	-98.02451	295
+	1	San Gregorio Atzompa	2272	19.02349	-98.34822	364
+san juan atzompan	1	San Juan Atzompa	2272	18.74497	-98.02451	295
+san juan b cuautlancingo	1	Cuautlancingo	2272	19.08995	-98.27319	440
+san juan batista de puerto rico	1	San Juan	2636	18.46633	-66.10572	592
+san juan baustista valle nacional	1	San Juan Bautista Valle Nacional	2275	17.7754	-96.3039	374
+san juan bautista	0	San Juan Bautista	3708	11.01243	-63.94412	496
+	0	San Juan Bautista	2715	-26.67028	-57.14073	422
+	0	San Juan Bautista	2490	7.96466	-80.41622	407
+	0	San Juan Bautista	2512	-14.01083	-75.73583	384
+	0	San Juan Bautista	963	40.45069	-3.65636	380
+	0	San Juan Bautista	1137	14.42274	-91.17904	343
+	0	San Juan Bautista	3656	36.84551	-121.538	329
+	0	San Juan Bautista	2295	22.14525	-105.09721	313
+	0	San Juan Bautista	114	-34.80896	-58.27623	100
+	0	San Juan Bautista	2511	-13.16372	-74.22179	100
+	1	Tuxtepec	2275	18.0883	-96.12535	520
+	1	Santa Lucía	3678	-34.45333	-56.39056	422
+	1	San Juan Bautista Valle Nacional	2275	17.7754	-96.3039	374
+	1	Sant Joan de Labritja	953	39.07891	1.51397	369
+	1	San Juan Bautista Tlachichilco	2275	17.62229	-98.34318	287
+	2	Santiuste de San Juan Bautista	959	41.15593	-4.57202	288
+san juan bautista animas trujano	1	Ánimas Trujano	2275	16.98913	-96.71358	355
+san juan bautista cacalote	0	San Juan Bautista Cacalote	2286	20.34806	-100.78833	310
+san juan bautista coixtlahuaca	0	San Juan Bautista Coixtlahuaca	2275	17.72483	-97.32379	305
+san juan bautista cuicatlan	1	Cuicatlan	2275	17.80272	-96.95939	359
+san juan bautista de bayaguana	1	Bayaguana	782	18.75031	-69.63525	432
+san juan bautista del teul	1	Teúl de González Ortega	2289	21.46381	-103.46098	353
+san juan bautista jayacatlan	0	San Juan Bautista Jayacatlán	2275	17.42326	-96.82278	317
+san juan bautista la raya	0	San Juan Bautista la Raya	2275	16.98617	-96.72472	338
+san juan bautista lo de soto	0	San Juan Bautista Lo de Soto	2275	16.51197	-98.34772	328
+san juan bautista teacalco	1	San Juan Teacalco	2269	19.80406	-98.8533	347
+san juan bautista tlachichilco	0	San Juan Bautista Tlachichilco	2275	17.62229	-98.34318	287
+san juan bautista tlacoatzintepec	0	San Juan Bautista Tlacoatzintepec	2275	17.85961	-96.58627	305
+san juan bautista tochtepec	1	Tuxtepec	2275	18.0883	-96.12535	520
+san juan bautista tuxtepec	1	Tuxtepec	2275	18.0883	-96.12535	520
+san juan bautista tuxtla	1	Tuxtepec	2275	18.0883	-96.12535	520
+san juan bautista valle nacional	0	San Juan Bautista Valle Nacional	2275	17.7754	-96.3039	374
+san juan bautistade de puerto rico	1	San Juan	2636	18.46633	-66.10572	592
+san juan bei alicante	1	Sant Joan d'Alacant	949	38.40148	-0.43623	434
+san juan benito juarez san juan tararameo	0	San Juan Benito Juárez (San Juan Tararameo)	2294	19.91694	-101.12861	342
+san juan bosco	0	San Juan Bosco	871	-3.11905	-78.53089	100
+san juan cabeza de rio	1	San Juan Cabeza del Río	2275	16.75285	-97.8824	320
+san juan cabeza del rio	0	San Juan Cabeza del Río	2275	16.75285	-97.8824	320
+san juan cacahuatepec	0	San Juan Cacahuatepec	2275	16.61532	-98.15501	363
+san juan calmeca	1	Calmeca	2272	18.63501	-98.63414	367
+san juan cancuc	0	San Juan Cancuc	2274	16.8928	-92.36973	380
+san juan capistrano	0	San Juan Capistrano	3656	33.50169	-117.66255	456
+	1	Sacaton	3655	33.07672	-111.7393	343
+san juan chamelco	0	San Juan Chamelco	1145	15.42433	-90.33044	412
+san juan chamollan	1	Chamula	2274	16.78416	-92.68959	352
+san juan chamula	1	Chamula	2274	16.78416	-92.68959	352
+	2	Nuevo San Juan Chamula	2274	16.14426	-91.44379	323
+san juan chilateca	0	San Juan Chilateca	2275	16.83026	-96.6694	316
+san juan chinameca	1	Chinameca	2277	18.6229	-98.99794	346
+san juan chiquihuitlan	1	Chiquihuitlán de Benito Juárez	2275	17.99522	-96.74443	328
+san juan citlaltepec	1	San Juan Zitlaltepec	2269	19.8103	-99.14733	429
+san juan city	1	San Juan	2562	14.6	121.0333	513
+san juan coajomulco	0	San Juan Coajomulco	2269	19.75306	-99.96861	371
+san juan coatzopan	1	San Juan Coatzospam	2275	18.04998	-96.76304	309
+san juan coatzospam	0	San Juan Coatzospam	2275	18.04998	-96.76304	309
+san juan coatzospan	1	San Juan Coatzospam	2275	18.04998	-96.76304	309
+san juan colbrado	1	San Juan Colorado	2275	16.46066	-97.95431	375
+san juan colon	0	San Juan Colón	2272	18.57722	-98.55833	313
+san juan colorado	0	San Juan Colorado	2275	16.46066	-97.95431	375
+san juan cosala	0	San Juan Cosalá	2288	20.28756	-103.34109	384
+san juan coscomatepec	1	Coscomatepec de Bravo	2271	19.07275	-97.04685	418
+san juan cote ejido	0	San Juan Cote Ejido	2269	19.60516	-99.95913	309
+san juan cotzal	0	San Juan Cotzal	1141	15.43368	-91.03481	404
+san juan cotzocon	0	San Juan Cotzocón	2275	17.16373	-95.78259	357
+san juan coxtocan	0	San Juan Coxtocan	2269	19.13858	-98.84708	326
+san juan cuauhtemoc	0	San Juan Cuauhtémoc	2272	19.38845	-98.59764	329
+san juan cuautla	0	San Juan Cuautla	2272	18.24416	-96.95673	310
+san juan cuautlancingo	1	Cuautlancingo	2272	19.08995	-98.27319	440
+san juan daxhi	1	San Juan Daxthi	2269	20.09838	-99.52599	304
+san juan daxthi	0	San Juan Daxthi	2269	20.09838	-99.52599	304
+san juan de abajo	0	San Juan de Abajo	2295	20.81501	-105.19303	402
+	0	San Juan de Abajo	2286	21.05551	-101.63403	366
+san juan de alicante	1	Sant Joan d'Alacant	949	38.40148	-0.43623	434
+san juan de ambato	1	Ambato	879	-1.24908	-78.61675	559
+san juan de arama	0	San Juan de Arama	652	3.36985	-73.87267	342
+san juan de aznalfarache	0	San Juan de Aznalfarache	947	37.35813	-6.03731	432
+san juan de bayaguana	1	Bayaguana	782	18.75031	-69.63525	432
+san juan de betulia	0	San Juan de Betulia	662	9.27345	-75.24103	396
+san juan de cacrillo	1	San Juan	2513	-13.20347	-75.63455	219
+san juan de capillas	1	Capillas	2513	-13.29308	-75.54236	100
+san juan de castrovirreyna	1	San Juan	2513	-13.20347	-75.63455	219
+san juan de cesar	1	San Juan del Cesar	656	10.77107	-73.00314	460
+san juan de chacna	0	San Juan de Chacña	2510	-13.92399	-73.18186	278
+san juan de changuillo	1	Changuillo	2512	-14.66417	-75.22333	241
+san juan de cienaga	1	Ciénaga	663	11.00703	-74.24765	495
+san juan de colon	1	Colón	3721	8.03125	-72.26053	480
+san juan de cutervo	0	San Juan de Cutervo	2496	-6.16335	-78.59788	100
+san juan de cuturapi	0	San Juan de Cuturapi	2504	-16.27012	-69.17751	100
+san juan de dios	0	San Juan de Dios	678	9.87812	-84.08438	419
+	0	San Juan de Dios	2484	8.55119	-80.22623	261
+san juan de dios naranjas de dios	0	San Juan de Dios (Naranjas de Dios)	2270	18.54972	-99.55583	317
+san juan de enova	0	San Juan de Énova	949	39.07104	-0.48705	260
+san juan de flores	0	San Juan de Flores	1221	14.26667	-87.03333	421
+san juan de guadalupe	0	San Juan de Guadalupe	2292	24.63219	-102.78128	324
+san juan de huirpacancha	0	San Juan de Huirpacancha	2513	-13.95641	-75.23868	277
+san juan de iluman	0	San Juan de Ilumán	882	0.27297	-78.23363	100
+san juan de iris	0	San Juan de Iris	2507	-11.68322	-76.52495	300
+san juan de iscos	1	Iscos	2508	-12.09832	-75.29333	285
+san juan de jarpa	1	Jarpa	2508	-12.12622	-75.43554	100
+san juan de la arena	0	San Juan de la Arena	965	43.559	-6.07432	316
+san juan de la concordia	1	San Juan del Sur	2397	11.25292	-85.87049	389
+san juan de la encinilla	0	San Juan de la Encinilla	959	40.8302	-4.83957	212
+san juan de la ermita	1	San Juan Ermita	1157	14.76471	-89.43014	321
+san juan de la frontera	1	San Juan	122	-31.53726	-68.52568	504
+san juan de la huerta	1	San Juan de las Huertas	2269	19.24642	-99.75666	409
+san juan de la maguana	0	San Juan de la Maguana	793	18.8064	-71.22626	486
+san juan de la nava	0	San Juan de la Nava	959	40.4788	-4.68238	280
+san juan de la punta	1	Cuitláhuac	2271	18.81429	-96.72281	414
+san juan de la rambla	0	San Juan de la Rambla	952	28.39276	-16.65015	370
+san juan de la vaqueria	0	San Juan de la Vaquería	2285	25.25353	-101.21656	304
+san juan de la vega	0	San Juan de la Vega	2286	20.6242	-100.76087	398
+san juan de la virgen	0	San Juan de la Virgen	2492	-3.62717	-80.43066	320
+san juan de lanca	0	San Juan de Lanca	2507	-11.87515	-76.54499	209
+san juan de las huertas	0	San Juan de las Huertas	2269	19.24642	-99.75666	409
+san juan de las manzanas	0	San Juan de las Manzanas	2269	19.55111	-99.83833	359
+san juan de limay	0	San Juan de Limay	2403	13.17603	-86.61234	370
+san juan de los arcos	0	San Juan de los Arcos	2288	20.60479	-103.71923	322
+san juan de los cayos	0	San Juan de los Cayos	3716	11.17203	-68.4128	100
+san juan de los cedros	1	Cedros	2289	24.67845	-101.77236	301
+san juan de los cues	0	San Juan de los Cués	2275	18.04674	-97.06005	317
+san juan de los jarros	0	San Juan de los Jarros	2269	19.86194	-99.91611	338
+san juan de los lagos	0	San Juan de los Lagos	2288	21.24893	-102.33036	469
+san juan de los llanos	1	Libres	2272	19.46574	-97.68737	419
+san juan de los moros	1	San Juan de los Morros	3714	9.91246	-67.35398	521
+san juan de los morros	0	San Juan de los Morros	3714	9.91246	-67.35398	521
+san juan de los platanos	0	San Juan De Los Platanos	2294	19.1371	-102.43929	330
+	0	San Juan de los Plátanos	2294	19.13648	-102.43898	311
+san juan de los remedios	1	Remedios	687	22.49493	-79.54536	453
+san juan de los reyes luis valenzuela	0	San Juan de los Reyes (Luis Valenzuela)	2271	18.51778	-95.44889	322
+san juan de los virgenes	1	San Juan de la Virgen	2492	-3.62717	-80.43066	320
+san juan de luz	1	Saint-Jean-de-Luz	1015	43.38871	-1.66267	416
+san juan de luze	1	Saint-Jean-de-Luz	1015	43.38871	-1.66267	416
+san juan de manapiare	0	San Juan de Manapiare	3729	5.32665	-66.05402	100
+san juan de marcona	1	San Juan	2512	-15.36528	-75.16222	411
+san juan de miraflores	1	San Juan	2493	-3.77611	-73.28139	489	3.78° S 73.28° W
+san juan de mollet	1	Sant Joan de Mollet	964	42.05	2.95	100
+san juan de moro	0	San Juan de Moró	949	40.0599	-0.13691	329
+san juan de murra	1	Murra	2391	13.7585	-86.01843	308
+san juan de nicaragua	1	Grey Town	2404	10.94684	-83.73467	281
+san juan de opoa	0	San Juan de Opoa	1230	14.779	-88.69641	399
+san juan de oriente	0	San Juan de Oriente	2398	11.90624	-86.07343	333
+san juan de oro	1	San Juan del Oro	2504	-14.221	-69.15444	100
+san juan de otates	0	San Juan de Otates	2286	21.11204	-101.5601	346
+san juan de pasto	1	Pasto	650	1.21456	-77.27846	559
+san juan de pastocalle	0	San Juan de Pastocalle	872	-0.72692	-78.63548	100
+san juan de payara	0	San Juan de Payara	3732	7.64636	-67.6072	100
+san juan de planes	0	San Juan de Planes	1230	14.93333	-88.78333	302
+san juan de puerto rico	1	San Juan	2636	18.46633	-66.10572	592
+san juan de puntallana	1	Puntallana	952	28.73333	-17.73333	338
+san juan de rambla	1	San Juan de la Rambla	952	28.39276	-16.65015	370
+san juan de rio	1	San Juan del Rio del Centauro del Norte	2292	24.77824	-104.45833	347
+san juan de rio coco	0	San Juan de Río Coco	2390	13.54476	-86.16499	358
+san juan de rioseco	0	San Juan de Rioseco	641	4.84778	-74.62148	100
+san juan de rontoy	0	San Juan de Rontoy	2494	-9.17521	-77.00253	100
+san juan de sabinas	0	San Juan de Sabinas	2285	27.92893	-101.30381	315
+san juan de salinas	0	San Juan de Salinas	2504	-14.99113	-70.10572	228
+san juan de tantaranche	0	San Juan de Tantaranche	2507	-12.11347	-76.18255	252
+san juan de taravillas	1	Felipe Carrillo Puerto	2292	24.33283	-104.01083	331
+san juan de telpaneca	1	San Juan de Río Coco	2390	13.54476	-86.16499	358
+san juan de tena	1	Tena	886	-0.9961	-77.81315	424
+san juan de terranova	1	St. John's	476	47.56494	-52.70931	504
+san juan de tocache	1	Tocache	2495	-8.1877	-76.52046	446
+san juan de tumuhuaco	1	Villanueva	646	10.44361	-75.27306	411
+san juan de uraba	0	San Juan de Urabá	644	8.75924	-76.52969	430
+san juan de vina	0	San Juan de Viña	2294	19.34412	-101.47858	302
+san juan de virundo	0	San Juan de Virundo	2510	-14.25055	-72.68109	100
+san juan de yanac	1	Yanac	2512	-13.20761	-75.78405	100
+san juan del cesar	0	San Juan del Cesar	656	10.77107	-73.00314	460
+san juan del estado	0	San Juan del Estado	2275	17.27401	-96.79945	341
+san juan del llanito	0	San Juan del Llanito	2286	20.51289	-100.54066	357
+san juan del mezquita	1	Juan Aldama	2289	24.29072	-103.39339	419
+san juan del mezquital	1	Juan Aldama	2289	24.29072	-103.39339	419
+san juan del molinillo	0	San Juan del Molinillo	959	40.45909	-4.81711	251
+san juan del monte	0	San Juan del Monte	959	41.68313	-3.52337	225
+	1	San Juan	2562	14.6	121.0333	513
+san juan del norte	1	Grey Town	2404	10.94684	-83.73467	281
+san juan del oro	0	San Juan del Oro	2504	-14.221	-69.15444	100
+san juan del parana	0	San Juan del Paraná	2716	-27.30264	-55.96387	318
+san juan del puerto	0	San Juan del Puerto	947	37.31667	-6.84139	384
+san juan del rio	0	San Juan del Río	2283	20.38897	-99.99637	514
+	0	San Juan del Río	2275	16.88292	-96.16075	309
+	0	San Juan del Río	2275	17.49278	-95.76028	307	Santiago Choápam
+	1	San Juan del Rio del Centauro del Norte	2292	24.77824	-104.45833	347
+san juan del rio coco	1	San Juan de Río Coco	2390	13.54476	-86.16499	358
+san juan del rio del centauro del norte	0	San Juan del Rio del Centauro del Norte	2292	24.77824	-104.45833	347
+san juan del sur	0	San Juan del Sur	2397	11.25292	-85.87049	389
+san juan del surutu	0	San Juan del Surutú	347	-17.48333	-63.7	357
+san juan diuxi	0	San Juan Diuxi	2275	17.28214	-97.37342	309
+san juan el grande	1	San Juan Grande	2286	20.37628	-101.52719	302
+san juan el real	1	Campo de Caso	965	43.1831	-5.34476	332
+san juan epatlan	0	San Juan Epatlán	2272	18.64272	-98.3725	333
+san juan ermita	0	San Juan Ermita	1157	14.76471	-89.43014	321
+san juan evangelista	0	San Juan Evangelista	2271	17.88615	-95.13961	361
+san juan evangelista zacapala	1	Zacapala	2272	18.59415	-98.06583	303
+san juan flores	1	San Juan de Flores	1221	14.26667	-87.03333	421
+san juan grande	0	San Juan Grande	2286	20.37628	-101.52719	302
+san juan guarita	0	San Juan Guarita	1228	14.18333	-88.81667	343
+san juan guelavia	0	San Juan Guelavía	2275	16.95509	-96.54375	348
+san juan guichicovi	0	San Juan Guichicovi	2275	16.96231	-95.09418	363
+san juan huactzinco	0	San Juan Huactzinco	2282	19.23342	-98.25259	383
+san juan hualula	1	Hualula	2273	20.70869	-98.83622	302
+san juan huanaco	1	San Juan	2513	-13.20347	-75.63455	219
+san juan hueyapan	0	San Juan Hueyapan	2273	20.03	-98.28194	313
+san juan huiluco	0	San Juan Huiluco	2272	18.78904	-98.44941	314
+san juan igualtepec	1	San Juan Ihualtepec	2275	17.73994	-98.28858	262
+san juan ihualtepec	0	San Juan Ihualtepec	2275	17.73994	-98.28858	262
+san juan ixcaquixtla	0	San Juan Ixcaquixtla	2272	18.46067	-97.83103	369
+san juan ixcoy	0	San Juan Ixcoy	1144	15.60022	-91.44639	341
+san juan ixtayopan	0	San Juan Ixtayopan	2280	19.23187	-98.99867	438
+san juan ixtenco	1	Ixtenco	2282	19.25146	-97.89412	383
+san juan jalpa centro	0	San Juan Jalpa Centro	2269	19.69806	-99.93	343
+san juan jaltepec	0	San Juan Jaltepec	2275	17.3528	-95.66172	305
+san juan jaripeo	0	San Juan Jaripeo	2286	20.00528	-100.76112	307
+san juan jicayan	0	San Juan Jicayán	2275	16.47583	-98.0125	329
+san juan jiquipilco	1	Jiquipilco	2269	19.55761	-99.60824	329
+san juan jucuita	1	Santa María Yucuhiti	2275	17.01828	-97.76975	242
+san juan juquila	1	San Juan Juquila Mixes	2275	16.93582	-95.91821	322
+	1	San Juan Juquila Vijanos	2275	17.35466	-96.30335	279
+san juan juquila mixes	0	San Juan Juquila Mixes	2275	16.93582	-95.91821	322
+san juan juquila vijanos	0	San Juan Juquila Vijanos	2275	17.35466	-96.30335	279
+san juan la isla	0	San Juan la Isla	2269	19.12947	-99.5705	335
+san juan la laguna	0	San Juan La Laguna	1150	14.69453	-91.28666	366
+	1	San Juan Lagunas	2275	16.99748	-97.93066	316
+san juan lachao	0	San Juan Lachao	2275	16.15891	-97.12449	308
+san juan lachigalla	0	San Juan Lachigalla	2275	16.59181	-96.54844	304
+san juan laguna	1	San Juan Lagunas	2275	16.99748	-97.93066	316

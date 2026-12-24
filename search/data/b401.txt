@@ -1,0 +1,1379 @@
+#9b12d0181f73
+yenipazar	0	Yenipazar	3463	39.46361	35.08306	100
+	1	Novi Pazar	2775	43.13667	20.51222	493
+yenipinar	0	Yenipınar	3462	37.84291	41.30137	305
+yenirabat	1	Yangirabot	3697	40.02539	65.96095	423
+yenisaia	1	Genisséa	1134	41.06165	24.96248	329
+yenisakran	0	Yenişakran	3454	38.88639	27.06694	355
+yenisarbademli	0	Yenişarbademli	3460	37.70778	31.38639	372
+yenisea	1	Genisséa	1134	41.06165	24.96248	329
+yenisehir	0	Yenişehir	3483	40.26444	29.65306	446
+	0	Yenişehir	3527	40.58334	43.09487	402
+	0	Yenişehir	3459	37.94146	40.13801	100
+	1	Lárisa	1126	39.62847	22.42112	517
+yeniseisk	1	Yeniseysk	2838	58.45073	92.17243	430
+yeniseyevo	1	Yeniseysk	2838	58.45073	92.17243	430
+yeniseysk	0	Yeniseysk	2838	58.45073	92.17243	430
+yeniseyskiy	2	Severo-Yeniseyskiy	2838	60.37552	93.03017	382
+yenisu	0	Yenisu	3485	38.75201	40.87571	100
+yenitsa	1	Giannitsá	1132	40.79194	22.4075	444
+yeniugou	0	Yeniugou	612	38.42731	99.51866	344
+yeniugou xiang	1	Yeniugou	612	38.42731	99.51866	344
+yeniyol	1	Borçka	3505	41.35792	41.66579	400
+yenje	2	Ould Yenjé	2147	15.54038	-11.71467	370
+yenje karasu	1	Genisséa	1134	41.06165	24.96248	329
+yenki	1	Yanqi	611	42.06321	86.57185	450
+yenking	1	Yanqing	637	40.46093	115.9715	100
+yenkwan	1	Yanguan	613	34.26389	105.46389	465
+yenmdo	1	Yanduo	609	30.65722	97.5731	100
+yennadhi	1	Gennadi	1128	36.02361	27.92326	309
+yennadhion	1	Gennadi	1128	36.02361	27.92326	309
+yennadon	0	Yennadon	467	49.23297	-122.5859	355
+yenne	0	Yenne	1020	45.7042	5.75795	345
+yennecock	1	Southold	3645	41.06482	-72.4262	376
+yennora	0	Yennora	155	-33.86173	150.96865	291
+yenon	1	Yinnon	1334	31.74199	34.78229	310
+yenotayevka	0	Yenotayevka	2808	47.24332	47.02898	390
+yenotayevsk	1	Yenotayevka	2808	47.24332	47.02898	390
+yenping	1	Nanping	626	26.645	118.17361	567
+yenping fu	1	Nanping	626	26.645	118.17361	567
+yensze	1	Yansi	617	29.82365	118.33792	100
+yentsing	1	Yanjin	610	28.11221	104.23251	100
+yentsing hsien	1	Yanjin	610	28.11221	104.23251	100
+yenugonda	0	Yenugonda	1367	16.75667	78.03573	403
+yenumalapalle	0	Yenumalapalle	1371	14.14424	77.81685	402
+yenzhou	1	Yanzhou	622	35.55278	116.82861	557
+yeochimdong	1	Yŏch’im-dong	1668	40.36174	126.65852	468
+yeoju	0	Yeoju	1676	37.29583	127.63389	505
+yeoju si	1	Yeoju	1676	37.29583	127.63389	505
+yeola	0	Yeola	1369	20.0424	74.48944	470
+yeomju	1	Yŏmju	1658	39.89297	124.59756	398
+yeomjueup	1	Yŏmju	1658	39.89297	124.59756	398
+yeomsan	0	Yeomsan	1674	35.21831	126.37194	100
+yeoncheon	0	Yeoncheon	1676	38.10113	127.07727	100
+yeongam	0	Yeongam	1674	34.80059	126.69669	471
+yeongdeok	0	Yeongdeok	1670	36.41366	129.37	100
+yeongdong	0	Yeongdong	1673	36.175	127.77639	464
+yeonggwang	0	Yeonggwang	1674	35.27814	126.51181	471
+yeongi	1	Sejong	1686	36.59245	127.29223	560
+yeongju	0	Yeongju	1670	36.82167	128.63083	493
+yeonil	0	Yeonil	1670	36.00446	129.3185	454
+yeorgousioi	1	Chalkiádes	1131	39.15981	20.93292	311
+yeosu	0	Yeosu	1674	34.76062	127.66215	543	34.76° N 127.66° E
+	0	Yeosu	1674	34.71932	127.74849	100	34.72° N 127.75° E
+yeotmal	1	Yavatmāl	1369	20.39324	78.13201	511
+yeouli	0	Yéouli	569	4.52293	-7.5577	302
+yeovil	0	Yeovil	1038	50.94159	-2.63211	470
+yepe	1	Iepê	373	-22.66056	-51.07611	388
+yepes	0	Yepes	951	39.90199	-3.62517	368
+	2	Villasequilla de Yepes	951	39.87582	-3.7311	340
+	2	Cabañas de Yepes	951	39.89051	-3.53502	246
+yepifan	0	Yepifan’	2806	53.82526	38.55181	337
+yepinfan	1	Yepifan’	2806	53.82526	38.55181	337
+yepleu	0	Yépleu	565	7.7191	-7.82147	351	7.72° N 7.82° W
+	0	Yépleu	565	7.23882	-8.2685	310	7.24° N 8.27° W
+yepocapa	0	Yepocapa	1139	14.50195	-90.95396	454
+yeppoon	0	Yeppoon	154	-23.12683	150.74406	385
+yeppoon city centre	0	Yeppoon city centre	154	-23.1295	150.73639	351
+yerakarou	1	Gerakaroú	1132	40.62666	23.21566	304
+yeraki	1	Geráki	1123	36.99227	22.70663	312
+yerakion	1	Geráki	1123	36.99227	22.70663	312
+yerali	1	Fáros	1127	38.39959	23.62275	307
+yeralion	1	Fáros	1127	38.39959	23.62275	307
+yeraliyev	1	Kuryk	1702	43.18032	51.68116	407
+yeraliyevo	1	Kuryk	1702	43.18032	51.68116	407
+yeraly	1	Kuryk	1702	43.18032	51.68116	407
+yeranion	1	Geráni	1122	35.51721	23.87818	100
+yeranos	0	Yeranos	85	40.20428	45.19209	373
+yerapetra	1	Ierápetra	1122	35.01186	25.74234	409
+yeraskhahun	0	Yeraskhahun	87	40.07233	44.21948	325
+yeraskhaun	1	Yeraskhahun	87	40.07233	44.21948	325
+yerasxahun	1	Yeraskhahun	87	40.07233	44.21948	325
+yerazgavors	0	Yerazgavors	86	40.70288	43.77649	314
+yerba buena	0	Yerba Buena	125	-26.81298	-65.29543	471
+	1	San Francisco	3656	37.77493	-122.41942	592
+yerbabuena	0	Yerbabuena	2286	20.96319	-101.27448	392
+	0	Yerbabuena	2268	21.68586	-100.76728	305
+	2	Loma de Yerbabuena	2286	21.06056	-101.44944	303
+yerbal viejo	1	Oberá	116	-27.48683	-55.11994	475
+yerbas buenas	0	Yerbas Buenas	585	-35.74816	-71.5853	350
+yerbero	0	Yerbero	874	0.58543	-79.48398	100
+yerbitas aserradero	2	Las Yerbitas [Aserradero]	2290	26.08025	-106.77969	308
+yerbogachen	0	Yerbogachen	2844	61.28016	108.01535	331
+yercaud	0	Yercaud	1363	11.77599	78.20927	406
+yerebaye	0	Yérébaye	575	8.34553	-2.81344	363
+yerebodi	1	Yorobodi	575	8.11913	-3.68191	377
+yerekaye	1	Yérébaye	575	8.34553	-2.81344	363
+yereski	1	Yaresky	3595	49.83822	33.9126	360
+yeretiele	0	Yérétiélé	577	9.12295	-6.36463	318
+yeretyele	1	Yérétiélé	577	9.12295	-6.36463	318
+yerevan	0	Yerevan	89	40.17765	44.5126	636
+yereymentau	0	Yereymentau	1709	51.62364	73.10265	415
+yergenyevka	1	Yevhenivka	3601	47.08707	32.90293	307
+yergoegue	1	Giurgiu	2737	43.88664	25.9627	474
+yergogu	1	Giurgiu	2737	43.88664	25.9627	474
+yeri	1	Géri	726	35.1056	33.41977	399
+yeriho	1	Jericho	2669	31.86667	35.45	430
+	2	Miẕpé Yeriẖo	1332	31.81672	35.39405	339
+yerikele	1	Yérétiélé	577	9.12295	-6.36463	318
+yerikho	1	Jericho	2669	31.86667	35.45	430
+yeriko	1	Jericho	2669	31.86667	35.45	430
+yerim	1	Yarīm	3807	14.29804	44.37795	452
+yerington	0	Yerington	3660	38.98575	-119.16293	349
+yerkesik	0	Yerkesik	3470	37.13625	28.28403	100
+yerkhera	0	Yerkhera	1369	21.21649	79.18545	420
+yerki	1	Yerky	3594	48.98606	30.99579	359
+yerkoey	0	Yerköy	3463	39.63806	34.46722	455
+yerkoy	0	Yerköy	3463	39.63806	34.46722	455
+yerkutsk	1	Yakutsk	2851	62.03114	129.72288	537
+yerky	0	Yerky	3594	48.98606	30.99579	359
+yermak	1	Aksu	1713	52.04023	76.92748	465
+yermakovo	0	Yermakovo	3586	45.85364	34.48644	296
+yermakovskoe	1	Yermakovskoye	2838	53.27533	92.40035	395
+yermakovskoye	0	Yermakovskoye	2838	53.27533	92.40035	395
+yermasoya	1	Germasógeia	724	34.72073	33.08447	424
+yermasoyia	1	Germasógeia	724	34.72073	33.08447	424
+yermekeyevo	0	Yermekeyevo	2800	54.07262	53.6749	363
+yermentau	1	Yereymentau	1709	51.62364	73.10265	415
+yermikeyevo	1	Yermekeyevo	2800	54.07262	53.6749	363
+yermish	0	Yermish’	2779	54.76847	42.26738	366
+yermolayevka	1	Yermolayevo	2800	52.70438	55.8206	380
+yermolayevo	0	Yermolayevo	2800	52.70438	55.8206	380
+yermolino	0	Yermolino	2801	55.19489	36.59513	400
+	0	Yermolino	2788	56.14887	37.49112	313
+yermolovka	1	Kheivani	1053	43.3841	40.04364	349
+yermolovo	1	Seredeyskiy	2801	54.05071	35.23183	329
+yerofei pavlovich	1	Yerofey Pavlovich	2853	53.96108	121.95763	373
+yerofey pavlovic	1	Yerofey Pavlovich	2853	53.96108	121.95763	373
+yerofey pavlovich	0	Yerofey Pavlovich	2853	53.96108	121.95763	373
+yeroham	0	Yeroẖam	1334	30.98822	34.93176	408
+yeronga	0	Yeronga	154	-27.51571	153.01642	350
+yeroo durii jidhaala fale	1	Fale old settlement	3396	-9.38516	-171.24675	211
+yerosibo	1	Geroskípou (quarter)	725	34.75581	32.44915	100
+yerosibu	1	Geroskípou (quarter)	725	34.75581	32.44915	100
+yeroskipos	1	Geroskípou (quarter)	725	34.75581	32.44915	100
+yerqa	1	Yarqā	1497	31.97583	35.69638	368
+yerrabalem	0	Yerrabalem	1371	13.7046	80.0186	389
+yerraguntla	1	Erraguntla	1371	14.63853	78.53974	451
+yerres	0	Yerres	1024	48.71785	2.49338	446
+yerri	0	Yerri	958	42.70161	-1.93806	316
+yerrinbool	0	Yerrinbool	155	-34.36884	150.53848	306
+yerseke	0	Yerseke	2415	51.4925	4.05	382
+yershichi	0	Yershichi	2824	53.6727	32.75484	351
+yershov	0	Yershov	2823	51.35595	48.27269	437
+yershovo	0	Yershovo	2788	55.76911	36.85929	397
+	1	Yershov	2823	51.35595	48.27269	437
+yersov	1	Yershov	2823	51.35595	48.27269	437
+yertarkoye	1	Yertarskiy	2825	56.79016	64.29952	321
+yertarskiy	0	Yertarskiy	2825	56.79016	64.29952	321
+yertarskoye	1	Yertarskiy	2825	56.79016	64.29952	321
+yertsevo	0	Yertsevo	2822	60.7966	40.086	359
+yerua	2	Puerto Yeruá	117	-31.53328	-58.015	319
+yeruham	1	Yeroẖam	1334	30.98822	34.93176	408
+yerusalem	1	Jerusalem	1332	31.76904	35.21633	599
+yerusalem timur	1	East Jerusalem	2669	31.78336	35.23388	533
+yerusalem wetan	1	East Jerusalem	2669	31.78336	35.23388	533
+yerusalemi	1	Jerusalem	1332	31.76904	35.21633	599
+yerusalemu	1	Jerusalem	1332	31.76904	35.21633	599
+yerusalemu ya mashariki	1	East Jerusalem	2669	31.78336	35.23388	533
+yerusalim	1	Jerusalem	1332	31.76904	35.21633	599
+yerushalayim	1	Jerusalem	1332	31.76904	35.21633	599
+yerushalayim oryentala	1	East Jerusalem	2669	31.78336	35.23388	533
+yervandavan	1	Yerevan	89	40.17765	44.5126	636
+yerville	0	Yerville	1023	49.6672	0.89594	335
+yeryeri	1	Gérgeri	1122	35.13281	24.94963	313
+yerzhar	1	Gagarin Shahri	3689	40.66473	68.16768	440
+yerznka	1	Erzincan	3494	39.73919	39.49015	518
+	2	Nor Yerznka	90	40.30011	44.38892	327
+yerzovka	0	Yërzovka	2802	48.93655	44.64554	379
+yes	1	Yasuj	1442	30.66824	51.58796	499
+yesa	0	Yesa	958	42.62025	-1.2036	243
+	1	La Yesa	949	39.88333	-0.95	241
+yesagyo	0	Yesagyo	2106	21.63241	95.24619	437
+yesan	0	Yesan	1677	36.67756	126.84272	460
+yesaqi	0	Yesāqī	1424	36.82925	54.24217	361
+yesashi	1	Esashi	1551	44.93528	142.58472	393	Esashi Gun
+yesca	2	La Yesca	2295	21.31889	-104.00972	274
+yesero	0	Yésero	956	42.61911	-0.2502	193
+yeshera	1	Eshera	1053	43.04056	40.93583	333
+yeshil	1	Kakavadzor	90	40.35406	44.05435	310
+yesik	1	Esik	1718	43.3552	77.45245	452
+yesikuyu	1	Yeşiltepe	3484	36.84424	34.89437	333
+yesil	1	Esil	1709	51.95453	66.40772	413
+yesil cimen	0	Yeşil Çimen	3451	39.24358	42.88321	316
+yesilalan	0	Yeşilalan	3465	37.46319	40.78723	358
+yesilbag	0	Yeşilbağ	3459	37.7092	40.01297	304
+yesilcay	1	Ağva	3503	41.13806	29.85667	394
+yesilce	0	Yeşilce	3511	40.53577	37.79566	100
+yesildere	0	Yeşildere	3468	36.982	37.498	343
+	0	Yeşildere	3476	37.15668	33.51447	291
+yesilgolcuk	1	Gölcük	3475	38.23119	34.77671	100
+yesilhisar	0	Yeşilhisar	3474	38.35232	35.08873	416
+	0	Yeşilhisar	3457	38.67444	29.94056	318
+yesilkent	1	Erzin	3466	36.95348	36.19839	442
+yesilkoey	0	Yeşilköy	3453	36.67449	35.49263	318
+	0	Yeşilköy	3460	37.99222	30.99666	305
+yesilkoy	0	Yeşilköy	3453	36.67449	35.49263	318
+	0	Yeşilköy	3460	37.99222	30.99666	305
+yesilli	0	Yeşilli	3465	37.33813	40.81739	451
+yesiloba	1	Yeşilova	3453	38.15566	36.25758	418
+yesiloez	0	Yeşilöz	3450	36.38897	32.21094	311
+yesilova	0	Yeşilova	3453	38.15566	36.25758	418
+	0	Yeşilova	3473	37.50806	29.75472	383
+	0	Yeşilova	3472	38.4095	33.83804	100
+	1	Sorgun	3463	39.81012	35.18596	480
+yesilovacik	0	Yeşilovacık	3484	36.1882	33.66225	359
+yesiloz	0	Yeşilöz	3450	36.38897	32.21094	311
+yesiltepe	0	Yeşiltepe	3484	36.84424	34.89437	333
+yesiluezuemlue	0	Yeşilüzümlü	3470	36.73361	29.23333	100
+yesiluzumlu	0	Yeşilüzümlü	3470	36.73361	29.23333	100
+yesilvadi	0	Yeşilvadi	3503	41.123	29.47696	100
+yesilyayla	0	Yeşilyayla	3450	37.2527	30.23149	318
+yesilyazi	0	Yeşilyazı	3471	39.33473	39.08122	100
+yesilyurt	0	Yeşilyurt	3464	38.29602	38.24526	414
+	0	Yeşilyurt	3499	40.32786	36.35144	384	Tokat
+	0	Yeşilyurt	3468	36.89252	36.56323	359
+	0	Yeşilyurt	3452	38.33972	28.66444	100
+	0	Yeşilyurt	3470	37.19324	28.27537	100
+	0	Yeşilyurt	3499	40.0064	36.22069	100	Yeşilyurt İlçesi
+yesilyuva	0	Yeşilyuva	3469	37.57459	29.4286	356
+yesman	1	Esman	3589	51.76966	34.06517	326
+yesonisoroል getheri	1	Sonsorol Village	2700	5.32608	132.21943	160
+yessentaki	1	Yessentuki	2805	44.04826	42.85638	491
+yessentuki	0	Yessentuki	2805	44.04826	42.85638	491
+yessentukskaya	0	Yessentukskaya	2805	44.02583	42.87491	430
+yesso	1	Esso	2856	55.92736	158.70731	330
+yessod hammaalah	1	Yesud HaMa‘ala	1331	33.05876	35.60807	324
+yestael	1	Gestel	1022	47.80339	-3.44479	338
+yeste	0	Yeste	951	38.36852	-2.31756	356
+yestinieg	1	Gétigné	1021	47.07584	-1.24978	352
+yesud ham maala	1	Yesud HaMa‘ala	1331	33.05876	35.60807	324
+yesud hamaala	0	Yesud HaMa‘ala	1331	33.05876	35.60807	324
+yesud hamaalah	1	Yesud HaMa‘ala	1331	33.05876	35.60807	324
+yesuj	1	Yasuj	1442	30.66824	51.58796	499
+yeswd hamaala	1	Yesud HaMa‘ala	1331	33.05876	35.60807	324
+yeswd hamaalah	1	Yesud HaMa‘ala	1331	33.05876	35.60807	324
+yet	1	Edson	468	53.58345	-116.43559	390
+yet duong	1	Jieyang	634	23.5418	116.36581	628
+yet kone	2	Tha Yet Kone	2113	24.82763	96.36492	334
+yet la mi	2	Ga Yet La Mi	2102	16.63475	95.85423	357
+yet pin chaung	2	Tha Yet Pin Chaung	2102	16.9132	96.33854	346
+yet taw	2	Tha Yet Taw	2102	16.50637	96.26349	311
+yetkul	0	Yetkul’	2799	54.8231	61.5838	379
+yetla	0	Yetla	2270	16.99314	-100.00333	314
+yetla de juarez	0	Yetla de Juárez	2275	17.66559	-97.99124	310
+yetlancingo	0	Yetlancingo	2270	17.71987	-99.1162	307
+yetminster	0	Yetminster	1038	50.89579	-2.57959	305
+yetti dengiz edinburgi	1	Edinburgh of the Seven Seas	2958	-37.06757	-12.31155	346
+yeung	2	Luk Yeung	1198	22.37371	114.11917	415
+yeung uk	1	Yeung Uk Tsuen	1198	22.45	114.01667	421
+yeung uk tsuen	0	Yeung Uk Tsuen	1198	22.45	114.01667	421
+yeungchun	1	Yangchun	634	22.16667	111.78333	519
+yeungkong	1	Yangjiang	634	21.85563	111.96272	611
+yeungkong hsien	1	Yangjiang	634	21.85563	111.96272	611
+yev	1	Inuvik	478	68.36166	-133.72817	351
+yevadi	1	Yeşilce	3511	40.53577	37.79566	100
+yevale	1	Yeola	1369	20.0424	74.48944	470
+yevdokimovskoye	1	Krasnogvardeyskoye	2805	45.84493	41.51745	421
+yevgard	1	Yeghvard	88	40.32293	44.48418	412
+yevgenyevka	1	Yevhenivka	3601	47.08707	32.90293	307
+yevhenivka	0	Yevhenivka	3601	47.08707	32.90293	307
+yevla	1	Yeola	1369	20.0424	74.48944	470
+yevlakh	0	Yevlakh	194	40.61832	47.15014	511
+yevlax	1	Yevlakh	194	40.61832	47.15014	511
+yevpatoria	1	Yevpatoriya	3586	45.20091	33.36655	503
+yevpatoriya	0	Yevpatoriya	3586	45.20091	33.36655	503
+yevre	2	Mehun-sur-Yèvre	1019	47.13782	2.21105	386
+yevres	0	Yèvres	1019	48.21078	1.18717	325
+yevreyskaya koloniya lvovo	1	Lvove	3610	46.7939	33.15471	341
+yevsug	1	Yevsuh	3597	49.2056	39.31354	324
+yevsuh	0	Yevsuh	3597	49.2056	39.31354	324
+yevye	1	Vievis	1809	54.77258	24.81129	366
+yew	1	Maltby	3663	47.8051	-122.11318	404
+yew tee	0	Yew Tee	2951	1.39665	103.74738	459
+yew tee village	1	Yew Tee	2951	1.39665	103.74738	459
+yewalewadi	1	Māngvādi	1369	18.43135	73.86002	389
+yewle	1	Yeola	1369	20.0424	74.48944	470
+yexegnadzor	1	Yeghegnadzor	82	39.7644	45.33268	386
+yexegnavan	1	Yeghegnavan	83	39.83893	44.61951	320
+yexegnut	1	Yeghegnut	87	40.08893	44.16669	338
+yextla	0	Yextla	2270	17.60494	-99.93379	351
+yexvard	1	Yeghvard	88	40.32293	44.48418	412
+yey	1	Yei	3238	4.09444	30.67639	542
+	1	Amos	470	48.56688	-78.11624	425
+yeyshyshki	1	Eišiškės	1809	54.17414	24.99917	353
+yeysk	0	Yeysk	2821	46.69263	38.27907	494
+yeyskoye ukrepleniye	0	Yeyskoye Ukrepleniye	2821	46.70675	38.61348	330
+yeyuan	0	Yeyuan	622	36.41667	118.5	499
+yezagyo	1	Yesagyo	2106	21.63241	95.24619	437
+yezd	1	Yazd	1444	31.89722	54.3675	568
+yezd i khast	1	Īzad Khvāst	1441	31.51966	52.12799	377
+yezerna	1	Ozerna	3596	49.62823	25.33118	354
+yezhou	0	Yezhou	625	30.60369	109.72333	502
+yezhovo cherkessk	1	Cherkessk	2813	44.22375	42.04624	509
+yezimala	0	Yézimala	575	8.20664	-2.94812	354
+yeznas	1	Jieznas	1805	54.59937	24.17593	302
+yezoupil	1	Yezupil	3608	49.04154	24.78102	345
+yezovka	1	Yërzovka	2802	48.93655	44.64554	379
+yezu	1	Ye Su	2102	17.0556	96.12869	393
+yezupil	0	Yezupil	3608	49.04154	24.78102	345
+yfb	1	Iqaluit	475	63.74697	-68.51727	387
+yfc	1	Fredericton	477	45.94541	-66.66558	480
+yfe	1	Forestville	470	48.73808	-69.08478	337
+yffiniac	0	Yffiniac	1022	48.48479	-2.67757	364
+yfo	1	Flin Flon	474	54.76703	-101.87433	377
+yfs	1	Fort Simpson	478	61.86269	-121.35159	305
+yft	1	Taipa	2139	22.15583	113.55694	505
+yfy	1	Yāfā	1331	32.68923	35.27832	428
+yfya	1	Yāfā	1331	32.68923	35.27832	428
+ygatimi	1	Villa Ygatimí	2709	-24.12371	-55.64418	345
+ygc	1	Grande Cache	468	53.88335	-119.13585	352
+ygg	1	Ganges	467	48.85342	-123.50032	378
+ygj	1	Yonago	1517	35.43333	133.33333	517
+ygk	1	Kingston	469	44.22976	-76.48098	512
+ygm	1	Gimli	474	50.63362	-96.99066	335
+ygos	1	Ygos-Saint-Saturnin	1015	43.97651	-0.7378	309
+ygos saint saturnin	0	Ygos-Saint-Saturnin	1015	43.97651	-0.7378	309
+ygp	1	Gaspé	470	48.83341	-64.48194	417
+ygq	1	Geraldton	469	49.72667	-86.94842	325
+ygt	1	Igloolik	475	69.37771	-81.79991	331
+yguazu	0	Yguazú	2718	-25.46096	-55.00489	353
+ygv	1	Havre-Saint-Pierre	470	50.24342	-63.60264	354
+ygx	1	Gillam	474	56.34745	-94.70808	301
+yhb	1	Hudson Bay	473	52.85003	-102.38425	318
+yhd	1	Dryden	469	49.78334	-92.75032	391
+yhe	1	Hope	467	49.38299	-121.44144	383
+yhf	1	Hearst	469	49.68351	-83.66654	368
+yhk	1	Gjoa Haven	475	68.62602	-95.87836	313
+yhl	1	Sátoraljaújhely	1271	48.39492	21.65871	426
+yhn	1	Hornepayne	469	49.21451	-84.77617	303
+yhs	1	Sechelt	467	49.47512	-123.75903	395
+yhu	0	Yhú	2708	-25.05784	-55.92267	332
+yhud	1	Yehud Monosson	1333	32.0325	34.8884	441
+yhy	1	Hay River	478	60.81555	-115.79993	355
+yhz	1	Halifax	471	44.64269	-63.57688	567
+yi kin van	1	Discovery Bay	1199	22.3	114.01667	429
+yi ngau	1	Yi-ngo	3361	6.40297	101.70625	100
+yi ngo	0	Yi-ngo	3361	6.40297	101.70625	100
+yi po su	1	Ipoh	2301	4.5841	101.0829	588
+yi xian	0	Yi Xian	627	39.35372	115.49601	100
+	1	Biyang	617	29.92885	117.94638	457
+yia	2	Na Yia	3355	15.06367	105.05994	100
+yiakinia	1	Askós	1132	40.74946	23.38755	301
+yialos	1	Sámi	1124	38.25081	20.64686	313
+yialousa	1	Aigialoúsa	723	35.53513	34.18944	325
+yialoussa	1	Aigialoúsa	723	35.53513	34.18944	325
+yian	0	Yi’an	638	47.89116	125.2996	100
+yian xian	1	Yi’an	638	47.89116	125.2996	100
+yian zhen	1	Yi’an	638	47.89116	125.2996	100
+yiang	1	Yiyang	619	34.51711	112.18713	100
+yiannadhi	1	Gennadi	1128	36.02361	27.92326	309
+yiannissa	1	Ágios Geórgios	1132	40.60215	22.1943	325
+yiannitsa	1	Giannitsá	1132	40.79194	22.4075	444
+yiannouli	1	Giánnouli	1126	39.66717	22.39597	409
+yiarmena	1	Folói	1125	37.78978	21.71975	336
+yib	1	Atikokan	469	48.75667	-91.62409	344
+yibeljoj	0	Yibeljoj	2274	16.9575	-92.50361	311
+yibin	0	Yibin	614	28.7593	104.63994	592
+	1	Baixi	614	28.6997	104.54917	495
+yibin shi	1	Yibin	614	28.7593	104.63994	592
+yibin xian	1	Baixi	614	28.6997	104.54917	495
+yibuti	1	Djibouti	761	11.58901	43.14503	610
+yic	1	Yichun	635	27.83333	114.4	602
+yichang	0	Yichang	625	30.71444	111.28472	613
+	1	Xiaoxita	625	30.77135	111.32146	100
+yichang xian	1	Xiaoxita	625	30.77135	111.32146	100
+yicheng	0	Yicheng	625	31.70472	112.25611	479
+	0	Yicheng	619	32.98861	114.0249	100
+	1	Yixing	615	31.36059	119.82016	611
+	1	Zhenzhou	615	32.28034	119.16999	525
+	1	Tangxing	620	35.74521	111.69872	100
+yicheng jiedao	1	Yixing	615	31.36059	119.82016	611
+	1	Yicheng	625	31.70472	112.25611	479
+yicheng xian	1	Tangxing	620	35.74521	111.69872	100
+yichenghsien	1	Tangxing	620	35.74521	111.69872	100
+yichow	1	Linyi	622	35.06306	118.34278	644
+	1	Yi Xian	627	39.35372	115.49601	100
+yichuan	0	Yichuan	619	34.42004	112.42594	100
+yichuan chengguanzhen	1	Yichuan	619	34.42004	112.42594	100
+yichun	0	Yichun	635	27.83333	114.4	602
+	0	Yichun	638	47.72143	128.87529	519
+yichun i heilongjiang	1	Yichun	638	47.72143	128.87529	519
+yichun i jiangxi	1	Yichun	635	27.83333	114.4	602
+yichun qu	1	Xuri	638	47.72685	128.89994	100
+yichun shi	1	Yichun	635	27.83333	114.4	602
+yida	1	Jeddah	2871	21.49012	39.18624	667
+yidda	1	Jeddah	2871	21.49012	39.18624	667
+yidha	1	Alexándreia	1132	40.62667	22.44417	414
+yidhas	1	Alexándreia	1132	40.62667	22.44417	414
+yidu	0	Yidu	622	36.77121	118.42454	502
+	1	Qingzhou	622	36.69667	118.47972	537
+yie	1	Wenquan	636	47.1756	119.94809	451
+yiesk	1	Yeysk	2821	46.69263	38.27907	494
+yifat	0	Yif‘at	1331	32.67683	35.22346	313
+yifrus	1	Yufrus	3809	13.45529	43.94704	100
+yigaierqi	0	Yigai'erqi	611	38.34075	77.46915	443
+yigaiqi	1	Yigai'erqi	611	38.34075	77.46915	443
+yigeva	1	Jõgeva	908	58.74667	26.39389	381
+yigilca	0	Yığılca	3510	40.95983	31.44355	100
+yiginli	0	Yığınlı	3468	37.21946	37.24363	315
+yigit cavus	1	Yiğitçavuş	3459	37.9436	40.29569	337
+yigitaliler	1	Yiğitler	3467	39.8675	26.61111	204
+yigitcavus	0	Yiğitçavuş	3459	37.9436	40.29569	337
+yigitler	0	Yiğitler	3467	39.8675	26.61111	204
+yigityolu	0	Yiğityolu	3466	35.99563	36.26004	100
+yigo village	0	Yigo Village	1165	13.53605	144.88855	431
+yigou	0	Yigou	619	35.81139	114.31667	477
+yigu	1	Yigo Village	1165	13.53605	144.88855	431
+yih	1	Yichang	625	30.71444	111.28472	613
+yihe	0	Yihe	624	29.73734	107.21918	457	29.74° N 107.22° E
+	0	Yihe	624	31.15734	108.08256	442	31.16° N 108.08° E
+yihe hete suma	1	Bayan	2127	46.25	110.16667	100
+yihe hiid	1	Bayan	2127	46.25	110.16667	100
+yihe hiid suma	1	Bayan	2127	46.25	110.16667	100
+yihe jirgalanta suma	1	Orgil	2123	48.58722	99.35083	100
+yihe tamiriin suma	1	Dzaanhoshuu	2122	47.49331	100.87801	100
+yihe uula suma	1	Bayan-Uhaa	2119	48.71906	98.79181	100
+	1	Selenge	2123	49.43333	101.46667	100
+yihe zhen	1	Yihe	624	29.73734	107.21918	457	29.74° N 107.22° E
+	1	Yihe	624	31.15734	108.08256	442	31.16° N 108.08° E
+yihhiya kxeል	1	Yaḩyá Khēl	26	32.93742	68.64622	100
+yihuang	1	Fenggang	635	27.54566	116.21456	481
+yihuang xian	1	Fenggang	635	27.54566	116.21456	481
+yihvi	1	Jõhvi	904	59.35917	27.42111	401
+yijiang	0	Yijiang	617	31.31546	118.36053	100
+	1	Yiyang	635	28.39096	117.43976	100
+yijiang qu	1	Yijiang	617	31.31546	118.36053	100
+yijing	0	Yijing	620	37.83556	113.60194	100
+yijing jiedao	1	Yijing	620	37.83556	113.60194	100
+yiju	0	Yiju	624	28.87656	108.5911	413
+yiju xiang	1	Yiju	624	28.87656	108.5911	413
+yil	2	Yüzüncü Yıl	3451	39.70278	43.03899	376
+yilan	0	Yilan	3551	24.757	121.753	497
+	0	Yilan	638	46.3223	129.56081	485
+yilan city	1	Yilan	3551	24.757	121.753	497
+yilan xian	1	Yilan	638	46.3223	129.56081	485
+yilan zhen	1	Yilan	638	46.3223	129.56081	485
+yilanli	0	Yılanlı	3451	39.5272	43.99553	334
+yilanlica	1	Ortakent	3456	40.39367	38.01028	100
+yildirim	0	Yıldırım	3483	40.18851	29.10974	100
+yildiz	0	Yıldız	3503	41.04997	29.01644	343
+yildizeli	0	Yıldızeli	3456	39.86639	36.59889	381
+yildizli	0	Yıldızlı	3508	41.00122	39.60731	413
+yildiztepe	1	Boztepe	3499	40.18778	35.8875	100
+yili	1	Ghulja	611	43.91515	81.32151	543
+yili hasake zizhizhou	1	Ghulja	611	43.91515	81.32151	543
+yiliang	1	Kuangyuan	610	24.91379	103.14789	100
+	1	Jiaokui	610	27.59414	104.00478	100
+yiliang hsien	1	Jiaokui	610	27.59414	104.00478	100
+yiliang xian	1	Kuangyuan	610	24.91379	103.14789	100
+yillarca	0	Yıllarca	3459	37.73779	40.14397	307
+yilmazkoey	0	Yılmazköy	3477	37.85781	27.88971	301
+yilmazkoy	0	Yılmazköy	3477	37.85781	27.88971	301
+yilong	0	Yilong	610	23.69137	102.48701	100
+yima	0	Yima	619	34.73806	111.88389	517
+	1	Qianqiu	619	34.7423	111.872	100
+yimen	1	Longquan	610	24.67193	102.1613	496
+yimen xian	1	Longquan	610	24.67193	102.1613	496
+yimna	1	Akrolímni	1132	40.6802	22.2645	315
+yimnon	0	Yimnón	1127	38.44048	23.884	330
+yin	1	Yining	611	43.97799	81.51804	100
+	2	U Yin	2102	16.61378	96.4154	317
+yin chiang	1	Eling	616	28.00045	108.40093	100
+yin chiang hsien	1	Eling	616	28.00045	108.40093	100
+yin chuan shih	1	Yinchuan	632	38.46806	106.27306	646
+yin chuang tzu	1	Weiwangzhuang	630	39.025	117.44083	335
+yin ging	1	Beijing	637	39.9075	116.39723	758
+yin hsien	1	Ningbo	629	29.87819	121.54945	657
+yin ka lay	2	Boe Yin Ka Lay	2102	17.03633	96.25929	348
+yin ko khi	1	Yingge	3552	24.95608	121.3507	494
+yin ngu	2	Kan Yin Ngu	2102	16.61519	95.92787	325
+yin ping	1	Encheng	634	22.18659	112.30424	505
+yin shang	1	Yingshang Chengguanzhen	617	32.62945	116.27013	479
+yin siao ting	1	Yunling	626	23.95384	117.33603	100
+yin te erh	1	Inder	636	46.7	122.93333	100
+yin tham su	1	Yingtan	635	28.23333	117	533
+yinan	1	Jiehu	622	35.54278	118.455	484
+yincheng	1	Dexing	635	28.95364	117.57281	100
+yinchuan	0	Yinchuan	632	38.46806	106.27306	646
+yinchuan shi	1	Yinchuan	632	38.46806	106.27306	646
+yindeer	1	Inder	636	46.7	122.93333	100
+yindeer zhen	1	Inder	636	46.7	122.93333	100
+yindu	0	Yindu	619	36.11205	114.30332	100
+ying	1	Yingxian	620	39.55912	113.18554	100
+	2	Kam Ying	1206	22.42285	114.23664	422
+ying cheng hsien	1	Chengzhong	625	30.94454	113.55284	542
+ying chi ho sha erh	1	Yengisar	611	38.92583	76.17139	449
+ying chi sha	1	Yengisar	611	38.92583	76.17139	449
+ying chi sha chen	1	Yengisar	611	38.92583	76.17139	449
+ying chi sha erh	1	Yengisar	611	38.92583	76.17139	449
+ying chi sha hsien	1	Yengisar	611	38.92583	76.17139	449
+ying chiang	1	Yingjiang	610	24.71022	97.93671	491
+ying chiang hsien	1	Yingjiang	610	24.71022	97.93671	491
+ying chou	1	Fuyang	617	32.9	115.81667	625
+ying estate	2	Hoi Ying Estate	1202	22.32853	114.14825	354
+ying hsien	1	Yingxian	620	39.55912	113.18554	100
+	1	Wenquan	625	30.84928	115.6991	100
+ying ken	1	Yinggen	618	19.03833	109.84	462
+ying ken chen	1	Yinggen	618	19.03833	109.84	462
+ying ken pu	1	Yinggen	618	19.03833	109.84	462
+ying ko	1	Yingge	3552	24.95608	121.3507	494
+ying ko chen	1	Yingge	3552	24.95608	121.3507	494
+ying kou hsien	1	Yingkou	631	40.66472	122.23176	577
+ying kou shih	1	Yingkou	631	40.66472	122.23176	577
+ying nei	1	Yingdu	626	24.97167	118.24417	370
+ying pan	1	Huidong	614	26.63745	102.57568	100
+ying pan chieh	1	Yingpan	610	26.45	99.15	457
+ying pun	2	Sai Ying Pun	1215	22.28998	114.14223	413
+ying shan hsien	1	Wenquan	625	30.84928	115.6991	100
+	1	Langchi	614	31.07952	106.56514	100
+ying shang hsien	1	Yingshang Chengguanzhen	617	32.62945	116.27013	479
+ying shou ying	1	Yingshouyingzi	627	40.54842	117.65393	100
+ying shou ying tsun	1	Yingshouyingzi	627	40.54842	117.65393	100
+ying shou ying tzi	1	Yingshouyingzi	627	40.54842	117.65393	100
+ying shou ying tzu	1	Yingshouyingzi	627	40.54842	117.65393	100
+ying tan chen	1	Yingtan	635	28.23333	117	533
+ying te	1	Yingcheng	634	24.16588	113.41267	100
+ying te hsien	1	Yingcheng	634	24.16588	113.41267	100
+ying tu	1	Yingdu	626	24.97167	118.24417	370
+ying xian	1	Yingxian	620	39.55912	113.18554	100
+ying yang	1	Xingyang	619	34.7883	113.39345	100
+yingairike	0	Ying'airike	611	37.25468	79.90014	401
+yingawati	0	Ying’awati	611	37.29875	79.83031	437
+yingbage	1	Yengibag	611	36.96583	81.67833	396
+yingbage xiang	1	Yengibag	611	36.96583	81.67833	396
+yingbazha	0	Yingbazha	611	41.16454	80.26327	100
+yingcheng	0	Yingcheng	634	24.16588	113.41267	100
+	1	Chengzhong	625	30.94454	113.55284	542
+yingchow	1	Fuyang	617	32.9	115.81667	625
+	1	Yingxian	620	39.55912	113.18554	100
+yingchow fu	1	Fuyang	617	32.9	115.81667	625
+yingchuan	1	Yuzhou	619	34.15474	113.46811	494
+yingde	1	Yingcheng	634	24.16588	113.41267	100
+yingdu	0	Yingdu	626	24.97167	118.24417	370
+yingge	0	Yingge	3552	24.95608	121.3507	494
+yingge district	1	Yingge	3552	24.95608	121.3507	494
+yingge districto	1	Yingge	3552	24.95608	121.3507	494
+yingge distrito	1	Yingge	3552	24.95608	121.3507	494
+yingge zhen	1	Yingge	3552	24.95608	121.3507	494
+yinggen	0	Yinggen	618	19.03833	109.84	462
+yinggen zhen	1	Yinggen	618	19.03833	109.84	462
+yingjiang	0	Yingjiang	610	24.71022	97.93671	491
+yingjisha	1	Yengisar	611	38.92583	76.17139	449
+yingkiong	0	Yingkiong	1365	28.61037	95.04753	382
+yingkisha	1	Yengisar	611	38.92583	76.17139	449
+yingkou	0	Yingkou	631	40.66472	122.23176	577
+	1	Dashiqiao	631	40.63732	122.50251	490
+yingkou shi	1	Yingkou	631	40.66472	122.23176	577
+yingkow	1	Yingkou	631	40.66472	122.23176	577
+yingli	0	Yingli	622	37.065	118.81029	476
+yinglin	0	Yinglin	626	24.63222	118.58056	362
+yingpan	0	Yingpan	610	26.45	99.15	457
+yingqiu	0	Yingqiu	622	36.52663	118.99285	497
+yingshan	1	Wenquan	625	30.84928	115.6991	100
+	1	Langchi	614	31.07952	106.56514	100
+yingshang	1	Yingshang Chengguanzhen	617	32.62945	116.27013	479
+yingshang chengguanzhen	0	Yingshang Chengguanzhen	617	32.62945	116.27013	479
+yingshouyingzi	0	Yingshouyingzi	627	40.54842	117.65393	100
+yingshouyingzi zhen	1	Yingshouyingzi	627	40.54842	117.65393	100
+yingtaihsien	1	Xingtai	627	37.06217	114.49272	590
+yingtak	1	Yingcheng	634	24.16588	113.41267	100
+yingtak hsien	1	Yingcheng	634	24.16588	113.41267	100
+yingtamu	1	Yengitam	611	43.74583	81.65694	439
+yingtamu xiang	1	Yengitam	611	43.74583	81.65694	439
+yingtan	0	Yingtan	635	28.23333	117	533
+yingwusitang	0	Yingwusitang	611	38.31368	77.22775	402
+yingwusitangcun	0	Yingwusitangcun	611	38.17883	85.41506	380
+yingxian	0	Yingxian	620	39.55912	113.18554	100
+yingyeer	0	Yingye'er	611	37.37312	79.77745	406
+yingze qu	1	Liuxiang	620	37.87143	112.56054	100
+yingzhong	1	Zhongxiang	625	31.16611	112.58306	564
+yinhai	0	Yinhai	633	21.4513	109.13571	100
+yining	0	Yining	611	43.97799	81.51804	100
+	0	Yining	635	29.03009	114.54001	100
+	1	Ghulja	611	43.91515	81.32151	543
+yining shi	1	Ghulja	611	43.91515	81.32151	543
+	1	Herembagh	611	43.90845	81.33299	100
+yining xian	1	Jelilyüzi	611	43.9749	81.53555	457
+	1	Yining	611	43.97799	81.51804	100
+yining zhen	1	Yining	635	29.03009	114.54001	100
+yinjiang	1	Eling	616	28.00045	108.40093	100
+yinjiang tujiazu miaozu zizhixian	1	Eling	616	28.00045	108.40093	100
+yinki	1	Yanqi	611	42.06321	86.57185	450
+yinkiang hsien	1	Eling	616	28.00045	108.40093	100
+yinla	0	Yinla	609	29.5773	94.48301	100
+yinla zhen	1	Yinla	609	29.5773	94.48301	100
+yinliu	0	Yinliu	630	39.9825	117.39639	301
+yinma	0	Yinma	622	36.66083	119.4625	492
+yinnon	0	Yinnon	1334	31.74199	34.78229	310
+yinon	1	Yinnon	1334	31.74199	34.78229	310
+yinpangkai	1	Yingpan	610	26.45	99.15	457
+yinping	0	Yinping	624	30.54197	107.57518	427
+yinping zhen	1	Yinping	624	30.54197	107.57518	427
+yinqiao zhen	0	Yinqiao Zhen	610	25.75429	100.12346	445
+yintai	0	Yintai	621	35.11524	109.09702	534
+yinxingshu	0	Yinxingshu	613	33.80497	106.03793	417
+yinying	0	Yinying	620	37.93694	113.5575	100
+yinying zhen	1	Yinying	620	37.93694	113.5575	100
+yinzconh	1	Yinchuan	632	38.46806	106.27306	646
+yinzhu	0	Yinzhu	622	35.87861	119.97528	488
+yio	1	Pond Inlet	475	72.6992	-77.9595	319
+yio chu kang	0	Yio Chu Kang	2950	1.39111	103.85139	445
+yio chu kang village	1	Yio Chu Kang	2950	1.39111	103.85139	445
+yipeat	1	Yif‘at	1331	32.67683	35.22346	313
+yiprak	0	Yıprak	3457	38.33278	30.46333	320
+yirapetra	1	Ierápetra	1122	35.01186	25.74234	409
+yireka	1	Yirkā	1331	32.95435	35.21197	424
+yirga alem	0	Yirga ‘Alem	969	6.75	38.41667	491
+yirga chefe	0	Yirga Ch’efē	968	6.16667	38.2	461
+yirgalem	1	Yirga ‘Alem	969	6.75	38.41667	491
+yirihu	1	Jericho	2669	31.86667	35.45	430
+yiriwan	1	Yerevan	89	40.17765	44.5126	636
+yirka	0	Yirkā	1331	32.95435	35.21197	424
+yirol	0	Yirol	3237	6.5525	30.49806	407
+yirushalayim	1	Jerusalem	1332	31.76904	35.21633	599
+yisa	0	Yisa	610	23.33231	102.44711	100
+yisa zhen	1	Yisa	610	23.33231	102.44711	100
+yisha	1	Yisa	610	23.33231	102.44711	100
+yishan	0	Yishan	622	36.22107	118.69663	489
+	0	Yishan	615	34.29944	119.25417	100
+	1	Yizhou	633	24.5	108.66667	519
+yishan zhen	1	Yishan	615	34.29944	119.25417	100
+yishay	2	Ramat Yishay	1331	32.70104	35.16433	390
+yishi	0	Yishi	620	35.16497	110.74598	100
+yishi zhen	1	Yishi	620	35.16497	110.74598	100
+yishikuli	0	Yishikuli	611	38.48889	77.20145	448
+yishui	0	Yishui	622	35.78472	118.62806	600
+yishun	1	Yishun New Town	2951	1.43333	103.83111	536
+yishun new town	0	Yishun New Town	2951	1.43333	103.83111	536
+yisiganda	1	Iskandar Puteri	2303	1.39324	103.62322	576
+yisilamuawati	0	Yisilamu'awati	611	37.58491	80.18401	430
+yisud hamaale	1	Yesud HaMa‘ala	1331	33.05876	35.60807	324
+yisuhe	0	Yisuhe	623	27.76544	112.92683	100
+yitang	0	Yitang	615	34.25833	117.88889	445
+yithio	1	Gýtheio	1123	36.755	22.56417	363
+yithion	1	Gýtheio	1123	36.755	22.56417	363
+yitiaoshan	0	Yitiaoshan	613	37.1533	104.062	100
+yitong	0	Yitong	639	43.33966	125.29815	100
+yitshaq	2	Tel Yitsẖaq	1333	32.25316	34.86891	303
+	2	Bet Yitsẖaq	1333	32.32753	34.89071	293
+yitshaq shaar hefer	2	Bet Yitsẖaq Sha’ar H̱efer	1333	32.33445	34.89009	336
+yitu	1	Qingzhou	622	36.69667	118.47972	537
+yitzhar	1	Yiẕhar	2669	32.16744	35.23875	322
+yiu tung estate	0	Yiu Tung Estate	1209	22.27849	114.22299	418
+yiungninghsien	1	Luoning	619	34.38562	111.65242	100
+yiw	1	Yiwu	629	29.31506	120.07676	617
+yiwa	0	Yiwa	613	34.13744	103.16894	367
+yiwu	0	Yiwu	629	29.31506	120.07676	617
+	0	Yiwu	611	43.24968	94.68801	100
+yiwuhsien	1	Yiwu	629	29.31506	120.07676	617
+yixian	1	Laizhou	622	37.18073	119.94217	527
+	1	Yi Xian	627	39.35372	115.49601	100
+yixing	0	Yixing	615	31.36059	119.82016	611
+	0	Yixing	620	37.3376	113.53926	100
+yixing shi	1	Yixing	615	31.36059	119.82016	611
+yixing zhen	1	Yixing	620	37.3376	113.53926	100
+yiyang	0	Yiyang	619	34.51711	112.18713	100
+	0	Yiyang	635	28.39096	117.43976	100
+	0	Yiyang	623	26.38893	112.37925	100
+	1	Heshan	623	28.56938	112.34733	610
+yiyang chengguanzhen	1	Yiyang	619	34.51711	112.18713	100
+yiyang hsien	1	Heshan	623	28.56938	112.34733	610
+yiyang shi	1	Heshan	623	28.56938	112.34733	610
+yiyel	1	Jijel	815	36.821	5.76352	512
+yiyuan	1	Nanma	622	36.18478	118.15486	487
+yizhang	1	Yizhang Chengguanzhen	623	25.38323	112.97897	100
+yizhang chengguanzhen	0	Yizhang Chengguanzhen	623	25.38323	112.97897	100
+yizhar	0	Yiẕhar	2669	32.16744	35.23875	322
+yizheng shi	1	Zhenzhou	615	32.28034	119.16999	525
+yizhivtsi	0	Yizhivtsi	3609	48.02526	25.64626	378
+yizhou	0	Yizhou	633	24.5	108.66667	519
+	0	Yizhou	611	42.82352	93.51632	100
+	1	Yi Xian	627	39.35372	115.49601	100
+yizhuang	0	Yizhuang	615	34.15651	117.59367	454
+yja	1	Jasper	468	52.87946	-118.08041	360
+yjn	1	Saint-Jean-sur-Richelieu	470	45.30713	-73.26259	499
+yjp	1	Hinton	468	53.40009	-117.58567	400
+yjt	1	Stephenville	476	48.55001	-58.5818	382
+yka	1	Kamloops	467	50.66648	-120.3192	502
+ykd	1	Kincardine	469	44.18339	-81.63307	383
+ykf	1	Kitchener	469	43.42537	-80.5112	541
+	1	Waterloo	469	43.4668	-80.51639	502
+ykh	1	Yingkou	631	40.66472	122.23176	577
+ykm	1	Yakima	3663	46.60207	-120.5059	497
+ykn	1	Yankton	3646	42.87111	-97.39728	416
+yko	1	Yüksekova	3449	37.57362	44.28716	486
+yks	1	Yakutsk	2851	62.03114	129.72288	537
+ykskyla	1	Ikšķile	1857	56.83399	24.49679	387
+ykskylae	1	Ikšķile	1857	56.83399	24.49679	387
+yku	1	Chisasibi	470	53.78333	-78.9	373
+ykx	1	Kirkland Lake	469	48.14461	-80.03767	389
+yky	1	Kindersley	473	51.46681	-109.16818	363
+yla malmi	0	Ylä-Malmi	989	60.25425	25.00858	382
+yla osselki	1	Verkhniye Osel’ki	2826	60.24948	30.44938	272
+yla pispala	0	Ylä-Pispala	984	61.50152	23.71763	293
+yla tuuloma	1	Verkhnetulomskiy	2812	68.60727	31.79621	328
+ylae malmi	0	Ylä-Malmi	989	60.25425	25.00858	382
+ylae osselki	1	Verkhniye Osel’ki	2826	60.24948	30.44938	272
+ylae pispala	0	Ylä-Pispala	984	61.50152	23.71763	293
+ylae tuuloma	1	Verkhnetulomskiy	2812	68.60727	31.79621	328
+ylaemaa	0	Ylämaa	988	60.8	28	315
+ylaene	0	Yläne	987	60.88333	22.41667	333
+ylaestoe	0	Ylästö	989	60.28417	24.9139	374
+ylajarvi	1	Ylöjärvi	984	61.55632	23.59606	453
+ylamaa	0	Ylämaa	988	60.8	28	315
+ylane	0	Yläne	987	60.88333	22.41667	333
+ylasto	0	Ylästö	989	60.28417	24.9139	374
+ylava	1	Iława	2578	53.59601	19.56849	451
+	1	Bagrationovsk	2795	54.38714	20.64372	386
+ylave	1	Ilave	2504	-16.08333	-69.66667	435
+ylaya	1	Ilaya	2554	5.81528	125.22667	351
+	1	Ilaya	2551	8.5459	123.4308	350
+ylb	1	Lac La Biche	468	54.7669	-111.96861	337
+ylbwn	1	‘Eilabun	1331	32.83675	35.40083	377
+yld	1	Chapleau	469	47.84053	-83.4034	329
+yli	1	Ylivieska	981	64.08333	24.55	419
+yli ii	0	Yli-Ii	981	65.37181	25.8458	335
+yli maaria	0	Yli-maaria	987	60.55015	22.3089	318
+ylihaermae	0	Ylihärmä	986	63.15	22.78333	345
+yliharma	0	Ylihärmä	986	63.15	22.78333	345
+ylikainuu	1	Överkalix	2930	66.32754	22.84414	302
+ylikiiminki	0	Ylikiiminki	981	65.08333	26.25	353
+yliskyla	0	Yliskylä	989	60.1767	25.05358	383
+yliskylae	0	Yliskylä	989	60.1767	25.05358	383
+ylitornio	0	Ylitornio	985	66.30893	23.67734	357
+	1	Övertorneå	2930	66.38778	23.65425	328
+ylitornio vald	1	Ylitornio	985	66.30893	23.67734	357
+ylivieska	0	Ylivieska	981	64.08333	24.55	419
+ylj	1	Meadow Lake	473	54.13348	-108.43471	372
+ylk	1	Barrie	469	44.40011	-79.66634	517
+yll	1	Lloydminster	468	53.27237	-110.02256	450
+yln	1	Yilan	638	46.3223	129.56081	485
+ylo	1	Shilo	474	49.80551	-99.64634	316
+yloejaervi	0	Ylöjärvi	984	61.55632	23.59606	453
+ylojarvi	0	Ylöjärvi	984	61.55632	23.59606	453
+ylopango	1	Ilopango	3254	13.70167	-89.10944	459
+ylpyں	1	Yelpin	82	39.80832	45.10985	310
+ylq	1	La Tuque	470	47.43337	-72.7824	404
+yls	1	Lebel-sur-Quévillon	470	49.05018	-76.98273	352
+ylt	1	Eilat	1334	29.55805	34.94821	475
+ylv	1	Yevlakh	194	40.61832	47.15014	511
+ylw	1	Kelowna	467	49.88307	-119.48568	516
+ylwknyfے	1	Yellowknife	478	62.45411	-114.37248	431
+ylwt	1	‘Ilūṭ	1331	32.71763	35.25986	396
+ylx	1	Yulin	633	22.6305	110.14686	602	22.63° N 110.15° E
+yly	1	Langley	467	49.10107	-122.65883	512
+ylzh	1	Iłża	2572	51.16313	21.23979	371
+ymaarugle	1	Yamarugley	966	6.80768	46.08482	456
+yman	1	Ajman	13	25.40177	55.47878	569
+ymare	0	Ymare	1023	49.3506	1.17938	303
+ymb	1	Merritt	467	50.11225	-120.7942	385
+yme	1	Matane	470	48.82857	-67.52197	417
+ymetto	1	Ymittos	1130	37.95342	23.74897	374
+ymg	1	Manitouwadge	469	49.12152	-85.8403	324
+ymishte e gurit	1	Ujmisht	75	41.90833	20.34694	306
+ymittos	0	Ymittos	1130	37.95342	23.74897	374
+ymittos attikis	1	Ymittos	1130	37.95342	23.74897	374
+ymj	1	Moose Jaw	473	50.40005	-105.53445	453
+ymk	1	Mys-Kamennyy	2845	68.45972	73.59028	324
+yml	1	La Malbaie	470	47.654	-70.15268	395
+ymm	1	Fort McMurray	468	56.72676	-111.38103	482
+ymo	1	Moosonee	469	51.27931	-80.6345	315
+ymp	1	Port McNeill	467	50.59	-127.08638	335
+ymq	1	Montréal	470	45.50884	-73.58781	625
+yms	1	Yurimaguas	2493	-5.90181	-76.12234	462
+ymt	1	Chibougamau	470	49.91684	-74.36586	388
+ymuiden	1	IJmuiden	2409	52.4603	4.61048	450
+ymw	1	Maniwaki	470	46.38341	-75.96605	363
+yn albraht	1	Ain AlBaraha	2874	24.75806	43.77389	318
+yn albydt	1	‘Ayn al Bayḑā	3276	35.65599	35.88871	100
+yn aldfly	1	Aïn Defla	855	36.26405	1.9679	474
+yn altmr	1	‘Ayn Tamr	1404	32.56687	43.48815	100
+yn altrk	1	’Aïn el Turk	840	35.74381	-0.7693	456
+yn arnat	1	Aïn Arnat	845	36.18683	5.31347	440
+yn bsam	1	Aïn Bessem	836	36.29333	3.67319	451
+yn bwsyf	1	’Aïn Boucif	846	35.89123	3.1585	408
+yn cavan	1	Cavan	1327	53.99083	-7.36056	407
+yn chaayr	1	Chester	1038	53.1905	-2.89189	496
+yn dein	1	Dingle	1328	52.14083	-10.26889	331
+yn dfly	1	Aïn Defla	855	36.26405	1.9679	474
+yn drahm	1	Aïne Draham	3428	36.77873	8.68735	399
+yn euar	1	Newry	1040	54.17841	-6.33739	444
+yn mahl	1	‘Ein Māhil	1331	32.72325	35.35298	415
+yn nqwba	1	‘Ein Naqūbā	1332	31.79366	35.12064	359
+yn ooig	1	Wick	1039	58.43906	-3.09424	385
+yn ooive	1	Navan	1329	53.65278	-6.68139	453
+yn qzam	1	In Guezzam	860	19.57361	5.76806	385
+yn rafa	1	‘Ein Rāfa	1332	31.7902	35.11528	315
+yn raft	1	‘Ein Rāfa	1332	31.7902	35.11528	315
+yn rph	1	‘Ein Rāfa	1332	31.7902	35.11528	315
+yn salh	1	In Salah	870	27.19678	2.47913	451
+yn shqaq	1	‘Ayn Shiqāq	3276	35.39441	36.03012	100
+yn smart	1	Aïn Smara	814	36.2674	6.50135	451
+yn sryd	1	Ein Sarid	1333	32.27413	34.93408	318
+yn tayt	1	Aïn Taya	817	36.79333	3.28694	453
+yn tmwshnt	1	Aïn Temouchent	841	35.29749	-1.14037	485
+yn wrd	1	Ein Vered	1333	32.26667	34.93333	323
+yn wsart	1	Aïn Oussera	857	35.45139	2.90583	499
+ynaګwa	1	Yenagoa	2363	4.92675	6.26764	556
+ynb	1	Yanbu	2866	24.08954	38.0618	530
+ynda syllase	1	Inda Silasē	970	14.10307	38.28289	500
+yne	1	Norway House	474	53.98214	-97.83265	376
+ynez	2	Santa Ynez	3656	34.61443	-120.07987	365
+ynf	1	Corner Brook	476	48.95001	-57.95202	429
+yng	1	Youngstown	3627	41.09978	-80.64952	481
+yngstwn	1	Youngstown	3627	41.09978	-80.64952	481
+yngyrbat	1	Yangirabot	3697	40.02539	65.96095	423
+ynj	1	Yanji	639	42.88825	129.50241	551
+ynl	1	Beigang	3551	23.5701	120.30162	452
+ynm	1	Matagami	470	49.76326	-77.62735	330
+ynskedee	1	Enschede	2407	52.21833	6.89583	519
+ynt	1	Yantai	622	37.47649	121.44081	685
+ynty	1	Yantai	622	37.47649	121.44081	685
+ynwh gt	1	Yanuh-Jat	1331	32.98515	35.2491	382
+ynysybwl	0	Ynysybwl	1037	51.63922	-3.36036	355
+ynz	1	Yancheng	615	33.3575	120.1573	621
+ynzell	1	Inzell	747	47.76302	12.75146	364
+yo chih	1	Jiulong	614	30.53534	106.44902	100
+yo creek	0	Yo Creek	461	18.09098	-88.64607	328
+yo ling	1	Yulin	633	22.6305	110.14686	602	22.63° N 110.15° E
+yo na	1	Yona Village	1166	13.40974	144.77697	381
+yo pu hu	1	Yuepuhu	611	39.23503	76.76819	100
+yoakum	0	Yoakum	3618	29.28775	-97.15193	378
+yoal	1	Youghal	1328	51.95	-7.85056	390
+yoba diega	2	Saré Yoba Diéga	3198	12.76583	-15.1075	355
+yobain	0	Yobain	2278	21.23435	-89.11488	326
+yoboki	0	Yoboki	760	11.51139	42.10639	350
+yoboue nzue	0	Yoboué-N'Zué	567	7.59147	-5.47954	313
+yoboueagui	0	Yobouéagui	569	5.30081	-6.64875	324
+yobouessou	0	Yobouessou	573	6.92748	-4.04531	348
+yochau	1	Yueyang	623	29.37455	113.09481	600	29.37° N 113.09° E
+yochih hsien	1	Jiulong	614	30.53534	106.44902	100
+yochim dong	0	Yŏch’im-dong	1668	40.36174	126.65852	468
+yochon	1	Yeosu	1674	34.76062	127.66215	543	34.76° N 127.66° E
+yochow	1	Yueyang	623	29.37455	113.09481	600	29.37° N 113.09° E
+yocnajab	1	San José Yocnajab	2274	16.25383	-92.08698	326
+yocoboue	1	Yokoboué	570	5.26933	-5.10658	381
+yocon	0	Yocón	1219	15.01667	-86.7	409
+yod	1	Cold Lake	468	54.46525	-110.18154	406
+yodocono	1	Magdalena Yodocono de Porfirio Díaz	2275	17.38508	-97.35522	294
+yodocono de porfirio diaz	1	Magdalena Yodocono de Porfirio Díaz	2275	17.38508	-97.35522	294
+yodohino	2	Santo Domingo Yodohino	2275	17.61677	-97.68293	257
+yodolo	0	Yodolo	571	8.90354	-4.23518	315
+yoe	0	Yoe	3639	39.90899	-76.63691	301
+	2	Byauk Yoe	2102	16.78312	96.05259	323
+yoe gwa	0	Yoe Gwa	2102	16.95817	95.96383	301
+yoe taung	2	Ah Shey Ah Yoe Taung	2102	16.6306	95.96894	358
+yoensu	1	Joensuu	997	62.60118	29.76316	489
+yoezer	1	Alei Zahav	2669	32.07213	35.06327	363
+yof	1	Yoff	3197	14.74671	-17.49003	495
+yoff	0	Yoff	3197	14.74671	-17.49003	495
+yofre	1	Felipe Yofré	115	-29.10339	-58.34124	329
+yoga	0	Yōga	1528	35.6253	139.63891	390
+yogana	0	Yogana	2275	16.4616	-96.78842	311
+yogeva	1	Jõgeva	908	58.74667	26.39389	381
+yoglinz	1	Yulin	633	22.6305	110.14686	602	22.63° N 110.15° E
+yogonon	0	Yogonon	566	7.67433	-6.43261	357
+yogun	0	Yoğun	3459	38.09906	39.51321	100
+yoguntas	0	Yoğuntaş	3509	41.83081	27.06971	100
+yogwa	1	Yoe Gwa	2102	16.95817	95.96383	301
+yogyakarta	0	Yogyakarta	1292	-7.80139	110.36472	557
+yoh	1	Oxford House	474	54.94853	-95.26598	329
+yohanan	2	Ramat Yoẖanan	1335	32.79308	35.12226	301
+yohaniskirxen	1	Johanniskirchen	747	48.53333	12.95	339
+yohannesburg	1	Johannesburg	3841	-26.20227	28.04363	697
+yohannesburq	1	Johannesburg	3841	-26.20227	28.04363	697
+yohay	2	Bar Yoẖay	1331	32.99783	35.448	307
+yoho	0	Yoho	566	6.92297	-5.57969	336
+yoi	2	Khao Yoi	3323	13.24025	99.82428	427
+	2	Saba Yoi	3356	6.6175	100.95189	100
+yoichi	0	Yoichi	1551	43.20389	140.77028	428
+yoichicho	1	Yoichi	1551	43.20389	140.77028	428
+yoiti	1	Yoichi	1551	43.20389	140.77028	428
+yoj	1	High Level	468	58.51688	-117.13605	350
+yojoa	2	Santa Cruz de Yojoa	1218	14.98086	-87.89091	499
+	2	San Francisco de Yojoa	1218	15.01442	-87.9716	439
+yoju	1	Yeoju	1676	37.29583	127.63389	505
+yoju si	1	Yeoju	1676	37.29583	127.63389	505
+yok	1	Yokohama	1509	35.43333	139.65	658
+	2	Sai Yok	3319	14.11899	99.142	100
+yok hon ni su pau	1	Johannesburg	3841	-26.20227	28.04363	697
+yokadouma	0	Yokadouma	600	3.51667	15.05	452
+yokaichi shi	1	Youkaichi	1531	35.11626	136.19768	505
+yokaichiba	0	Yōkaichiba	1544	35.7	140.55	451
+yokaichiba shi	1	Yōkaichiba	1544	35.7	140.55	451
+yokaichicho	1	Youkaichi	1531	35.11626	136.19768	505
+yokanga	1	Ostrovnoy	2812	68.05445	39.51213	368
+yokhary salakhly	1	Yuxarı Salahlı	193	41.24347	45.26685	353
+yokhvi	1	Jõhvi	904	59.35917	27.42111	401
+yokine	0	Yokine	151	-31.90113	115.85319	380
+yokkaichi	0	Yokkaichi	1529	34.96667	136.61667	548
+	0	Yokkaichi	1530	33.53537	131.32808	472
+	1	Youkaichi	1531	35.11626	136.19768	505
+yokkaiti	1	Yokkaichi	1529	34.96667	136.61667	548
+yokkaiti chhi	1	Yokkaichi	1529	34.96667	136.61667	548
+yokkaitsi	1	Yokkaichi	1529	34.96667	136.61667	548
+yokneam	1	Yoqneam	1331	32.65497	35.11381	315
+yokneam illit	1	Yoqne‘am ‘Illit	1331	32.64661	35.09202	440
+yoko	0	Yoko	599	5.53333	12.31667	372
+yokoboue	0	Yokoboué	570	5.26933	-5.10658	381
+yokogawabashi	1	Yokokawa	1528	35.70484	139.8156	364
+yokohama	0	Yokohama	1509	35.43333	139.65	658
+	0	Yokohama	1552	41.08333	141.25	365
+yokohama shi	1	Yokohama	1509	35.43333	139.65	658
+yokohamashi	1	Yokohama	1509	35.43333	139.65	658
+yokokawa	0	Yokokawa	1528	35.70484	139.8156	364
+yokokawabashi	1	Yokokawa	1528	35.70484	139.8156	364
+yokorea ii	0	Yokoréa II	566	6.7029	-6.64593	357
+yokoria ii	1	Yokoréa II	566	6.7029	-6.64593	357
+yokoruda	1	Yakoruda	279	42.02528	23.68417	378
+yokose	0	Yokose	1527	33.93333	134.48333	369
+yokoshiba	0	Yokoshiba	1544	35.65	140.48333	434
+yokoshibahikari	1	Yokoshiba	1544	35.65	140.48333	434
+yokosuka	0	Yokosuka	1509	35.28361	139.66722	561
+yokosuka chhi	1	Yokosuka	1509	35.28361	139.66722	561
+yokota	0	Yokota	1528	35.75	139.38333	484
+yokote	0	Yokote	1550	39.31691	140.55034	493
+yokotemachi	1	Yokote	1550	39.31691	140.55034	493
+yokoze	0	Yokoze	1525	35.9845	139.0946	360
+yokun	1	Lenox	3642	42.35648	-73.28483	323
+yokun town	1	Richmond	3642	42.37314	-73.36761	322
+yokuts valley	0	Yokuts Valley	3656	36.74023	-119.24679	350
+yol	0	Yol	1368	32.16423	76.19622	405
+	1	Yola	2362	9.20839	12.48146	566
+yol cantonment	0	Yol Cantonment	1368	32.18446	76.38158	408
+	1	Yol	1368	32.16423	76.19622	405
+yol tong	1	Phumĭ Yoŭl Toŭng	1618	11.28233	104.73796	465
+	1	Phumĭ Yoŭl Toŭng	1624	12.88339	105.86107	316
+yola	0	Yola	2362	9.20839	12.48146	566
+yolagzi	0	Yolağzı	3462	37.5248	41.35308	342
+yolbasi	0	Yolbaşı	3465	37.38736	41.3166	373
+	1	Alparslan	3519	40.80722	36.34222	305
+yolboyu	0	Yolboyu	3459	37.89764	40.00086	100
+yoleu	0	Yoleu	565	7.19543	-8.18102	333
+yolmeh khandan	0	Yolmeh Khandān	1424	37.02042	54.4991	312
+yolmeh khandan e pain	1	Yolmeh Khandān	1424	37.02042	54.4991	312
+yolmeh salian	0	Yolmeh Sālīān	1424	37.18456	54.73264	361
+yolmeh saliyan	1	Yolmeh Sālīān	1424	37.18456	54.73264	361
+yolo city	1	Woodland	3656	38.67852	-121.7733	477
+yoloeten	0	Yolöten	3416	37.29886	62.35975	458
+yolombo	0	Yolombó	644	6.59841	-75.0114	378
+yolomecatl	1	Santiago Yolomécatl	2275	17.47176	-97.5697	328
+yolotan	1	Yolöten	3416	37.29886	62.35975	458
+yoloten	0	Yolöten	3416	37.29886	62.35975	458
+yolotepec	0	Yolotepec	2273	20.38975	-99.07754	340
+yolox	1	San Pedro Yólox	2275	17.589	-96.55192	289
+yoloxochil	1	Yoloxóchitl	2270	16.81598	-98.68625	351
+yoloxochitl	0	Yoloxóchitl	2270	16.81598	-98.68625	351
+yoloxochitlan	2	San Mateo Yoloxochitlán	2275	18.14346	-96.86856	342
+yolustu	1	Koloni	725	34.74858	32.46565	244
+yomakouaipla	1	Yoman Kouahipla	577	7.92166	-5.77963	307
+yomakrou	0	Yomakrou	575	7.51627	-3.51582	310
+yomala	0	Yomala	161	60.16689	19.93341	376
+yoman kouahipla	0	Yoman Kouahipla	577	7.92166	-5.77963	307
+yomi	2	Shi Yomi	1365	28.52999	94.37322	412
+yomian kouadiokro	0	Yomian Kouadiokro	567	7.83302	-5.165	327
+yomidji	0	Yomidji	578	5.53894	-4.53322	345
+yomien kouadiokro	1	Yomian Kouadiokro	567	7.83302	-5.165	327
+yomitan	0	Yomitan	1512	26.40167	127.74503	462
+yomitan son	1	Yomitan	1512	26.40167	127.74503	462
+yomju	0	Yŏmju	1658	39.89297	124.59756	398
+yomju up	1	Yŏmju	1658	39.89297	124.59756	398
+yomogita	0	Yomogita	1552	40.98015	140.65455	344
+yomogita mura	1	Yomogita	1552	40.98015	140.65455	344
+yomou	0	Yomou	1106	7.56748	-9.26283	394
+yomra	0	Yomra	3508	40.95326	39.85546	430
+yomya	0	Yomya	575	7.81667	-2.93333	316
+yon	1	Trashigang	422	27.3331	91.55424	295
+	2	La Roche-sur-Yon	1021	46.66974	-1.42757	477
+	2	Boissy-sous-Saint-Yon	1024	48.55379	2.21212	358
+	2	Dompierre-sur-Yon	1021	46.73861	-1.38785	354
+	2	Ti Law Kar Yon	2102	17.04137	96.12676	321
+yon dong	1	Iyang	1674	34.88953	126.98778	100
+yon sun	2	War Yon Sun	2102	17.08466	96.34039	337
+yona	1	Yona Village	1166	13.40974	144.77697	381
+	1	Iona	108	-16.88318	12.57034	100
+	2	Kfar Yona	1333	32.31517	34.9357	447
+yona village	0	Yona Village	1166	13.40974	144.77697	381
+yonabaru	0	Yonabaru	1512	26.20437	127.75267	429
+yonabaru cho	1	Yonabaru	1512	26.20437	127.75267	429
+yonago	0	Yonago	1517	35.43333	133.33333	517
+yonago chhi	1	Yonago	1517	35.43333	133.33333	517
+yonaguni	1	Yonakuni	1512	24.46667	123	323
+yonahara	1	Yonabaru	1512	26.20437	127.75267	429
+yonakuni	0	Yonakuni	1512	24.46667	123	323
+yonan	1	Yŏnan-ŭp	1659	37.90889	126.16111	436
+yonan up	0	Yŏnan-ŭp	1659	37.90889	126.16111	436
+yonango	0	Yonango	575	7.44031	-3.0641	336
+yonava	1	Jonava	1805	55.08014	24.27544	442
+yonawa	1	Jonava	1805	55.08014	24.27544	442
+	1	Yonabaru	1512	26.20437	127.75267	429
+yoncali	0	Yoncalı	3464	39.00913	38.2532	100
+yoncalla	0	Yoncalla	3665	43.59845	-123.28342	303
+yonchon	1	Yeoncheon	1676	38.10113	127.07727	100
+yonckers	1	Yonkers	3645	40.9304	-73.89789	530
+yonde	2	Tchimporo-Yonde	106	-16.32056	16.69633	100
+yondo	0	Yondó	644	7.00621	-73.90972	425
+yondoku	1	Yeongdeok	1670	36.41366	129.37	100
+yondolo	1	Yodolo	571	8.90354	-4.23518	315
+yonedacho sendo	0	Yonedacho Sendo	1510	34.7756	134.82551	348
+yonesawa	1	Yonezawa	1514	37.91	140.11667	498
+yonezawa	0	Yonezawa	1514	37.91	140.11667	498
+yonezawa chhi	1	Yonezawa	1514	37.91	140.11667	498
+yong	2	Na Yong	3325	7.56167	99.69483	100
+yong dong	1	Yeongdong	1673	36.175	127.77639	464
+yong kong su	1	Yangjiang	634	21.85563	111.96272	611
+yong peng	0	Yong Peng	2303	2.0136	103.0659	443
+yongan	0	Yong’an	624	31.01894	109.45949	516	31.02° N 109.46° E
+	0	Yong’an	624	30.3531	107.51289	442	30.35° N 107.51° E
+	0	Yong’an	626	25.96367	117.36025	100
+	0	Yong’an	620	39.69571	113.68708	100	Datong Shi
+	0	Yong’an	620	36.65762	111.56643	100	Linfen Shi
+	0	Yongan	1675	36.11962	126.95283	100
+	1	Hwasŏng	1666	41.25556	129.49278	500
+yongan shi	1	Yong’an	626	25.96367	117.36025	100
+yongan up	1	Hwasŏng	1666	41.25556	129.49278	500
+yongan zhen	1	Yong’an	624	31.01894	109.45949	516	31.02° N 109.46° E
+	1	Yong’an	624	30.3531	107.51289	442	30.35° N 107.51° E
+	1	Yong’an	620	39.69571	113.68708	100	Datong Shi
+	1	Yong’an	620	36.65762	111.56643	100	Linfen Shi
+yongbei	0	Yongbei	610	26.64623	100.78073	478
+yongbyon	0	Yŏngbyŏn	1658	39.81333	125.80417	398
+yongbyon up	1	Yŏngbyŏn	1658	39.81333	125.80417	398
+yongchang	0	Yongchang	614	31.66574	104.43726	100
+	1	Yongchuan	624	29.35376	105.89392	529
+	1	Yongchang Chengguanzhen	613	38.27053	102.02017	100
+yongchang chengguanzhen	0	Yongchang Chengguanzhen	613	38.27053	102.02017	100
+yongchang xian	1	Yongchang Chengguanzhen	613	38.27053	102.02017	100
+yongcheng	0	Yongcheng	624	29.02133	106.82012	425
+yongcheng zhen	1	Yongcheng	624	29.02133	106.82012	425
+yongchon	1	Eisen	1670	35.9675	128.93083	475
+yongchuan	0	Yongchuan	624	29.35376	105.89392	529
+yongchuan qu	1	Zhongshanlu	624	29.35695	105.90435	100
+yongchun	0	Yongchun	626	25.32493	118.28982	100
+yongcong	0	Yongcong	616	26.04222	109.13139	414
+yongde	1	Dedang	610	24.0118	99.23964	100
+yongdeng	1	Yongdeng Chengguanzhen	613	36.73361	103.25931	100
+yongdeng chengguanzhen	0	Yongdeng Chengguanzhen	613	36.73361	103.25931	100
+yongdeng xian	1	Yongdeng Chengguanzhen	613	36.73361	103.25931	100
+yongding	0	Yongding	610	26.04122	101.68642	100	Chuxiong Yizu Zizhizhou
+	0	Yongding	610	25.1986	102.46189	100	Kunming Shi
+	1	Zhangjiajie	623	29.12944	110.47833	565
+	1	Fengcheng	626	24.72365	116.72429	100
+yongding qu	1	Zhangjiajie	623	29.12944	110.47833	565
+yongding xian	1	Fengcheng	626	24.72365	116.72429	100
+yongdok	1	Yeongdeok	1670	36.41366	129.37	100
+yongdong	0	Yongdong	624	28.61108	109.12219	388
+yongdong xiang	1	Yongdong	624	28.61108	109.12219	388
+yonge corridor	2	Church-Yonge Corridor	469	43.65965	-79.37902	420
+yonge eglinton	0	Yonge-Eglinton	469	43.70469	-79.40359	377
+yonge st clair	0	Yonge-St.Clair	469	43.68786	-79.39787	380
+yongfeng	0	Yongfeng	623	27.45493	112.16943	485
+yongfeng xian	1	Enjiang	635	27.32177	115.42925	100
+yongfu	0	Yongfu	633	24.99204	109.99167	100
+yonggang	1	Ryonggang-ŭp	1657	38.85611	125.42444	413
+yonggang up	1	Ryonggang-ŭp	1657	38.85611	125.42444	413
+yonggwang	1	Yeonggwang	1674	35.27814	126.51181	471
+yonggwang up	0	Yŏnggwang-ŭp	1664	40.01833	127.45472	434
+yonghe	0	Yonghe	630	39.07528	117.47556	311
+	1	Zhihe	620	36.77996	110.63956	100
+yonghe xian	1	Zhihe	620	36.77996	110.63956	100
+yonghecun	1	Yonghe	630	39.07528	117.47556	311
+yonghwa	0	Yonghwa	1673	36.0213	127.7665	100
+yonghwa ri	1	Yonghwa	1673	36.0213	127.7665	100
+yongji	0	Yongji	620	34.86611	110.44028	566
+	1	Kouqian	639	43.66479	126.49894	100
+yongji shi	1	Yongji	620	34.86611	110.44028	566
+yongjia	0	Yongjia	624	29.5719	106.00134	435
+	1	Wenzhou	629	27.99942	120.66682	642
+yongjia xian	1	Shangtang	629	28.15541	120.6882	100
+yongjia zhen	1	Yongjia	624	29.5719	106.00134	435
+yongjian	0	Yongjian	610	25.42543	100.21244	473
+yongjing	0	Yongjing	3551	23.92148	120.54594	455
+	1	Liujiaxia	613	35.934	103.31831	100
+yongjing xian	1	Liujiaxia	613	35.934	103.31831	100
+yongju	1	Yeongju	1670	36.82167	128.63083	493
+yongkang	0	Yongkang	3551	23.02444	120.25556	537
+	1	Guli	629	28.88162	120.03308	598
+yongkang district	1	Yongkang	3551	23.02444	120.25556	537
+yongkang shi	1	Dongcheng	629	28.89381	120.04024	100	Jinhua Shi
+yongle	0	Yongle	624	31.01048	109.50479	435
+	0	Yongle	614	33.26465	104.23278	100
+yongle zhen	1	Yongle	624	31.01048	109.50479	435
+yongnian	1	Linmingguan	627	36.77715	114.4894	100
+yongning	0	Yongning	633	22.76101	108.48359	479
+	0	Yongning	610	27.83333	100.66667	432
+	0	Yongning	613	33.83956	106.18865	400
+	0	Yongning	626	24.68	118.69	393
+	0	Yongning	635	28.52449	114.36576	100
+	1	Xuyong	614	28.16992	105.43452	503
+	1	Yanghe	632	38.27852	106.24776	483
+yongning xian	1	Yanghe	632	38.27852	106.24776	483
+yongning zhen	1	Yongning	635	28.52449	114.36576	100
+yongning zhou	1	Lishi	620	37.51556	111.13417	100
+yongono	1	Yogonon	566	7.67433	-6.43261	357
+yongping	0	Yongping	613	34.28994	105.27225	426
+	0	Yongping	624	30.15108	107.43452	401
+	1	Bonan	610	25.46335	99.52826	475
+	1	Yong Peng	2303	2.0136	103.0659	443
+yongqing	0	Yongqing	613	34.74806	106.12694	475
+	0	Yongqing	627	39.3107	116.49181	100
+yongren	1	Yongding	610	26.04122	101.68642	100	Chuxiong Yizu Zizhizhou
+yongrong	0	Yongrong	624	29.33898	105.65778	416
+yongrong zhen	1	Yongrong	624	29.33898	105.65778	416
+yongsan	0	Yongsan	1673	36.2603	127.8285	100
+yongsan dong	0	Yongsan-dong	1683	37.5445	126.9837	410
+yongshan	0	Yongshan	610	28.23571	103.63388	100
+yongshan xian	1	Yongshan	610	28.23571	103.63388	100
+yongsheng	1	Yongbei	610	26.64623	100.78073	478
+yongshou	1	Jianjun	621	34.69139	108.13972	100
+yongshun	1	Lingxi	623	29.005	109.84472	100
+yongshun xian	1	Lingxi	623	29.005	109.84472	100
+yongtai	0	Yongtai	626	25.8713	118.9277	100
+yongwang	1	Yŏnggwang-ŭp	1664	40.01833	127.45472	434
+yongwol	1	Neietsu	1672	37.18447	128.46821	441
+yongxi	0	Yongxi	624	29.73853	105.97941	418
+yongxi zhen	1	Yongxi	624	29.73853	105.97941	418
+yongxin	0	Yongxin	624	28.96667	106.53333	470
+	1	Hechuan	635	26.93613	114.22778	100
+yongxin xian	1	Hechuan	635	26.93613	114.22778	100
+yongxin zhen	1	Yongxin	624	28.96667	106.53333	470
+yongxinchang	1	Yongxin	624	28.96667	106.53333	470
+yongxing	0	Yongxing	624	28.98968	106.17612	451
+	0	Yongxing	613	34.20778	105.32889	434
+	1	Yongxing Chengguanzhen	623	26.12408	113.12852	100
+yongxing chengguanzhen	0	Yongxing Chengguanzhen	623	26.12408	113.12852	100
+yongxing xian	1	Yongxing Chengguanzhen	623	26.12408	113.12852	100
+yongxing zhen	1	Yongxing	624	28.98968	106.17612	451
+yongxingchang	1	Yongxing	624	28.98968	106.17612	451
+	1	Yongrong	624	29.33898	105.65778	416
+yongxiu	1	Tubu	635	29.04532	115.81267	100
+yongyang	0	Yongyang	615	31.65811	119.02772	100
+yongzhou	0	Yongzhou	623	26.42389	111.61306	601
+yonibana	0	Yonibana	3183	8.44347	-12.23929	356
+yonil	1	Yeonil	1670	36.00446	129.3185	454
+yonishkis	1	Joniškis	1808	56.23939	23.61541	405
+yonjontsuon	1	Longjing	639	42.77131	129.42307	507
+yonkers	0	Yonkers	3645	40.9304	-73.89789	530
+yonmu	0	Yŏnmu	1677	36.12944	127.1	440
+yonne	2	Montereau-Fault-Yonne	1024	48.38333	2.95	423
+	2	Villeneuve-sur-Yonne	1025	48.08247	3.29688	375
+	2	Pont-sur-Yonne	1025	48.28297	3.20198	352
+	2	Champs-sur-Yonne	1025	47.73333	3.6	320
+	2	Courlon-sur-Yonne	1025	48.33927	3.1666	302
+yono	0	Yono	1525	35.88333	139.63333	501
+	0	Yono	1534	34.92194	135.4952	426
+yonsa	1	Yŏnsa-ŭp	1666	41.90806	129.01111	458
+yonsa up	0	Yŏnsa-ŭp	1666	41.90806	129.01111	458
+yoo	1	Oshawa	469	43.90012	-78.84957	524
+yooc	1	Yook	2553	13.22608	121.964	345
+yoogali	0	Yoogali	155	-34.29944	146.08443	310
+yook	0	Yook	2553	13.22608	121.964	345
+yoolgai	1	Superior	3655	33.29395	-111.09623	347
+yooto	1	Santa Fe	3657	35.68698	-105.9378	494
+yoouda	1	Yaouda	570	6.49151	-5.55185	340
+yopahua	1	Yopohua	570	6.39596	-5.82952	372
+yopal	0	Yopal	648	5.33573	-72.3939	523
+yopi	0	Yopi	2272	19.82667	-97.38028	302
+yopohua	0	Yopohua	570	6.39596	-5.82952	372
+yopugha	1	Yuepuhu	611	39.23503	76.76819	100
+yopurga	1	Yuepuhu	611	39.23503	76.76819	100
+yopurgha	1	Yuepuhu	611	39.23503	76.76819	100
+yopurƣa	1	Yuepuhu	611	39.23503	76.76819	100
+yoqneam	0	Yoqneam	1331	32.65497	35.11381	315
+yoqneam illit	0	Yoqne‘am ‘Illit	1331	32.64661	35.09202	440
+yoran	1	Didim	3477	37.38496	27.25643	442
+yorba linda	0	Yorba Linda	3656	33.88863	-117.81311	483
+yorcholli	1	Naberezhnyye Chelny	2811	55.73718	52.41961	571
+yordaneshty	0	Yordaneshty	3609	48.10486	25.80992	336
+yorii	0	Yorii	1525	36.11567	139.19429	452
+	0	Yorii	1527	33.96667	134.35	367
+yorito	0	Yorito	1223	15.06667	-87.28333	430
+york	0	York	1038	53.95763	-1.08271	519
+	0	York	3639	39.9626	-76.72774	464
+	0	York	3628	34.9943	-81.24202	390
+	0	York	3651	40.86807	-97.592	390
+	0	York	151	-31.88809	116.7678	339
+	0	York	3617	32.48625	-88.29642	338
+	0	York	468	53.60371	-113.42757	329
+	1	Warner Robins	3632	32.61574	-83.62664	487
+	1	Bellevue	3627	41.27366	-82.84158	390
+	1	New Carlisle	3627	39.93617	-84.02549	376
+	2	East New York	3645	40.66677	-73.88236	494
+	2	West New York	3637	40.78788	-74.01431	473
+	2	Nyu-York	3587	48.33027	37.84114	399
+	2	East York	3639	39.97371	-76.68636	394
+	2	Danforth East York	469	43.68947	-79.3314	394
+	2	Central York	477	46.0051	-66.90803	384
+	2	Old East York	469	43.69678	-79.33549	367
+	2	West York	3639	39.9526	-76.75136	366
+	2	North York	3639	39.97815	-76.73302	331
+york beach	0	York Beach	3643	43.17148	-70.60894	411
+york berri	1	New York City	3645	40.71427	-74.00597	694
+york bluff	1	Sheffield	3617	34.76509	-87.69864	396
+york city	2	New York City	3645	40.71427	-74.00597	694
+york cross roads	1	Bellevue	3627	41.27366	-82.84158	390
+york england	1	York	1038	53.95763	-1.08271	519
+york harbor	0	York Harbor	3643	43.13676	-70.64561	348
+york harbour	1	York Harbor	3643	43.13676	-70.64561	348
+york mills	2	Bridle Path-Sunnybrook-York Mills	469	43.73101	-79.37891	367
+	2	New York Mills	3645	43.10535	-75.29128	352
+	2	New York Mills	3649	46.51802	-95.37615	309
+york south	2	Sunbury-York South	477	45.83776	-66.60984	387
+york station	1	York	3617	32.48625	-88.29642	338
+york university heights	0	York University Heights	469	43.76574	-79.48888	414
+yorkdale glen park	0	Yorkdale-Glen Park	469	43.71467	-79.45711	387
+yorketown	0	Yorketown	3637	40.30789	-74.33765	382
+yorkeys knob	0	Yorkeys Knob	154	-16.80278	145.72083	316
+yorkeys knob beach	1	Yorkeys Knob	154	-16.80278	145.72083	316
+yorklyn	0	Yorklyn	3639	39.99232	-76.64635	328
+yorks crossing	1	Bellevue	3627	41.27366	-82.84158	390
+yorkshire	0	Yorkshire	3619	38.79317	-77.44777	388
+	0	Yorkshire	3645	42.53006	-78.4728	308
+yorkshire center	1	Delevan	3645	42.48923	-78.48085	303
+yorkshire corners	1	Yorkshire	3645	42.53006	-78.4728	308
+yorkton	0	Yorkton	473	51.2167	-102.46766	421
+yorktown	0	Yorktown	3622	40.17365	-85.49414	405
+	0	Yorktown	3639	39.97345	-75.15296	347
+	0	Yorktown	3618	28.98109	-97.50277	333
+	0	Yorktown	3619	37.23858	-76.50894	231
+	2	Jefferson Valley-Yorktown	3645	41.31797	-73.80066	415
+yorktown heights	0	Yorktown Heights	3645	41.27093	-73.77763	325
+yorktown i virginia	1	Yorktown	3619	37.23858	-76.50894	231
+yorkville	0	Yorkville	3633	41.64114	-88.44729	427
+	0	Yorkville	3645	43.11285	-75.271	342
+	0	Yorkville	3627	40.15452	-80.71036	302
+	1	York	3628	34.9943	-81.24202	390
+yoro	0	Yoro	1223	15.13824	-87.12838	420
+	1	Takada	1518	35.3	136.56667	443
+yorobodi	0	Yorobodi	575	8.11913	-3.68191	377
+yoroboudi	1	Yorobodi	575	8.11913	-3.68191	377
+yorodougou	0	Yorodougou	565	7.78356	-7.88024	378
+yorofoula	2	Médina-Yorofoula	3198	13.3	-14.71667	348
+yoron	1	Chabana	1522	27.04873	128.4182	371
+yoron cho	1	Chabana	1522	27.04873	128.4182	371
+yorongos	0	Yorongos	2495	-6.13972	-77.14389	100
+yoroo khoroo	1	Bugant	2135	49.58333	106.85	100
+yoroohoroo	1	Bugant	2135	49.58333	106.85	100
+yorosso	0	Yorosso	2091	12.35811	-4.77688	424
+yorre	2	Saint-Yorre	1020	46.06598	3.4643	346
+yoruk	1	Yürük	3507	40.93553	27.06631	100
+yos	1	Owen Sound	469	44.56717	-80.94349	433
+yosan	1	Yesan	1677	36.67756	126.84272	460
+yosano	1	Yotsutsuji	1523	35.53333	135.1	430
+yosef	2	Karmé Yosef	1333	31.84833	34.92024	324
+yosemite lakes	0	Yosemite Lakes	3656	37.19106	-119.77265	370
+yosemite valley	0	Yosemite Valley	3656	37.74075	-119.57788	302
+yosemite valley cdp	1	Yosemite Valley	3656	37.74075	-119.57788	302
+yoshib	0	Yoshib	2274	16.84528	-92.44611	357
+yoshida	1	Sumiyoshi	1538	34.75	138.25	446
+	1	Yoshida-kasugachō	1513	37.68333	138.88333	441
+	2	Fuji-yoshida	1546	35.48486	138.81123	100
+yoshida kasugacho	0	Yoshida-kasugachō	1513	37.68333	138.88333	441
+yoshii	0	Yoshii	1526	36.25	138.98333	441
+yoshika	1	Okugano	1533	34.41667	131.83333	378
+yoshikawa	0	Yoshikawa	1525	35.89232	139.84184	486
+yoshimi	1	Ōgushi	1525	36.02234	139.4664	426
+yoshin	1	Ongjin	1659	37.93472	125.36194	481
+yoshino	0	Yoshino	1516	33.31667	133.13333	378
+yoshino cho	0	Yoshino-chō	1524	34.39611	135.85768	395
+yoshinogari	1	Ishinari	1543	33.36154	130.40476	421
+yoshinogawa	0	Yoshinogawa	1527	34.03858	134.29207	459
+yoshioka	0	Yoshioka	1553	38.44139	140.87639	446
+	1	Ogura	1526	36.4569	138.99513	434
+yoshitomi	0	Yoshitomi	1520	33.60247	131.17599	384
+yoshkar ola	0	Yoshkar-Ola	2787	56.63877	47.89078	543
+yosonbulag	1	Altai	2121	46.37222	96.25833	425
+yosondua	1	Santiago Yosondúa	2275	16.87601	-97.57607	310
+yosonoua	1	Santiago Yosondúa	2275	16.87601	-97.57607	310
+yosowilangun	0	Yosowilangun	1291	-8.2391	113.3136	100
+yosphi	0	Yosphí	2283	20.17083	-99.95222	314
+yosu	1	Yeosu	1674	34.76062	127.66215	543	34.76° N 127.66° E
+yosuf khel	1	‘Alāqahdārī Yōsuf Khēl	26	33.05195	68.65	100
+yosypivka	0	Yosypivka	3600	48.35938	30.21216	322
+	0	Yosypivka	3591	46.407	30.43552	316
+yot	2	Sam Roi Yot	3318	12.27081	99.87203	429
+	2	Huai Yot	3325	7.78937	99.63469	422
+yotenere	0	Yoténéré	575	9.54522	-3.3252	306
+yotholin	0	Yotholin	2278	20.32786	-89.45429	336
+yotoco	0	Yotoco	643	3.86009	-76.38301	392
+yotoku	1	Sangsŏng-ni	1661	39.16944	126.88556	400
+yotqo	1	Santa Fe	3657	35.68698	-105.9378	494
+yotsuji	1	Yotsutsuji	1523	35.53333	135.1	430
+yotsukaido	0	Yotsukaidō	1544	35.65	140.16667	498
+yotsutsuji	0	Yotsutsuji	1523	35.53333	135.1	430
+yotsuya	0	Yotsuya	1528	35.68972	139.71641	457
+you xian	1	Youxian Chengguanzhen	623	26.99168	113.36062	100
+youampleu	0	Youampleu	565	6.79954	-8.28196	335
+youbou	0	Youbou	467	48.86632	-124.20271	312
+youboulil	1	Youhoulil	578	5.4234	-4.48806	359
+youcef	2	Zighout Youcef	814	36.53307	6.71237	446
+youchi	1	Yew Tee	2951	1.39665	103.74738	459
+youchou	0	Youchou	624	28.96346	109.14147	425
+	1	Yueyang	623	29.37455	113.09481	600	29.37° N 113.09° E
+youchou zhen	1	Youchou	624	28.96346	109.14147	425
+youchow	1	Yueyang	623	29.37455	113.09481	600	29.37° N 113.09° E
+youd	1	Kandoeng	1618	11.29163	104.84103	453
+youdian	0	Youdian	610	24.82894	99.59232	100
+youdo	1	Yaouda	570	6.49151	-5.55185	340
+youfangpo	1	Yongxi	624	29.73853	105.97941	418
+youganning	0	Youganning	612	34.73564	101.61141	100
+youganning zhen	1	Youganning	612	34.73564	101.61141	100
+yough glades	1	Oakland	3626	39.40787	-79.40671	328
+youghal	0	Youghal	1328	51.95	-7.85056	390
+yougono	1	Yogonon	566	7.67433	-6.43261	357
+yougu	0	Yougu	2569	35.18434	76.15882	378
+youguzhuang	0	Youguzhuang	630	39.90583	117.24611	317
+youhao	0	Youhao	638	47.85306	128.83565	489
+youhao jiedao	1	Youhao	638	47.85306	128.83565	489
+youhao qu	1	Youhao	638	47.85306	128.83565	489
+youhoulil	0	Youhoulil	578	5.4234	-4.48806	359
+youjiang	0	Youjiang	633	23.90427	106.61552	100
+youjne	1	Pivdenne	3591	46.62472	31.10182	451
+youjnooukrainsk	1	Pivdennoukrainsk	3601	47.82879	31.17513	459
+youjynets	1	Yuzhynets	3609	48.53812	25.66149	306
+youkadouma	1	Yokadouma	600	3.51667	15.05	452
+youkaichi	0	Youkaichi	1531	35.11626	136.19768	505
+youkou	0	Youkou	569	5.27423	-7.31232	330
+youkounkoun	0	Youkounkoun	1105	12.5311	-13.1224	390
+youks les bains	1	Hammamet	833	35.44862	7.95184	446
+youks les banins	1	Hammamet	833	35.44862	7.95184	446
+youl toung	2	Phumĭ Yoŭl Toŭng	1618	11.28233	104.73796	465
+	2	Phumĭ Yoŭl Toŭng	1624	12.88339	105.86107	316
+youlgreave	0	Youlgreave	1038	53.17399	-1.69044	301
+youmadi	1	Yau Ma Tei	1204	22.3138	114.16857	447
+youndouo	0	Youndouo	575	8.82541	-2.95745	367
+young	0	Young	3668	-32.69844	-57.62693	422
+	0	Young	155	-34.3135	148.30107	401
+young america	1	Norwood Young America	3649	44.77357	-93.92163	357
+young harris	0	Young Harris	3632	34.93315	-83.84712	313
+youngmanstown	1	Mifflinburg	3639	40.91758	-77.04775	355
+youngs	1	Somerset	3656	38.64768	-120.68576	356
+	1	Maysville	3636	34.90488	-77.23134	301
+youngs cross roads	1	Maysville	3636	34.90488	-77.23134	301
+youngs crossing	0	Youngs Crossing	477	45.96681	-66.59888	288
+youngs point	1	Newark	3637	40.73566	-74.17237	545
+youngs town	1	Youngstown	3627	41.09978	-80.64952	481
+youngstown	0	Youngstown	3627	41.09978	-80.64952	481
+	0	Youngstown	3621	30.36436	-85.43826	364
+	0	Youngstown	3645	43.24728	-79.05005	329
+	1	Pleasant Hill	3648	41.58388	-93.51994	397
+	1	Youngtown	3655	33.59393	-112.30294	382
+	1	Mount Gilead	3627	40.54923	-82.8274	356
+	2	Britannia Youngstown	468	53.54722	-113.6	338
+youngsville	0	Youngsville	3625	30.09965	-91.99012	408
+	0	Youngsville	3639	40.78121	-75.47685	324	Northampton County
+	0	Youngsville	3639	41.85228	-79.31866	322	Warren County
+	0	Youngsville	3636	36.02487	-78.47444	309
+	1	Alexander City	3617	32.94401	-85.95385	417
+youngtown	0	Youngtown	3655	33.59393	-112.30294	382
+	0	Youngtown	157	-41.48332	147.17067	329
+youngwood	0	Youngwood	3639	40.24035	-79.57671	347
+yountville	0	Yountville	3656	38.40158	-122.36081	348
+youoredoula	0	Youorédoula	566	7.31758	-6.71288	365
+youri	1	Youri Kourtéré	2347	13.3342	2.2475	450
+youri kourtere	0	Youri Kourtéré	2347	13.3342	2.2475	450
+yourivka	1	Yuryivka	3588	48.74323	36.01692	334
+yourkivtsi	1	Yurkivtsi	3609	48.50197	25.93335	327
+youshuihe	1	Houxi	624	28.89259	109.12722	405
+youshuihe zhen	1	Houxi	624	28.89259	109.12722	405

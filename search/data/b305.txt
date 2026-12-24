@@ -1,0 +1,1167 @@
+#9b12d0181f73
+saint pierre	1	Saint-Pierre-des-Échaubrognes	1015	46.98922	-0.74444	311
+	1	Saint-Pierre-en-Val	1023	50.02168	1.44707	303
+	2	Haine-Saint-Pierre	256	50.45747	4.20659	388
+	2	Havre-Saint-Pierre	470	50.24342	-63.60264	354
+	2	Béthisy-Saint-Pierre	1016	49.30482	2.79636	352
+	2	Labastide-Saint-Pierre	1027	43.91887	1.36736	351
+	2	Villaz-Saint-Pierre	555	46.72074	6.95638	304
+	2	Pont-Saint-Pierre	1023	49.33561	1.27601	304
+	2	Pouligny-Saint-Pierre	1019	46.68095	1.03877	301
+	2	Bournoncle-Saint-Pierre	1020	45.34351	3.3183	301
+saint pierre cappelle	1	Sint-Pieters-Kapelle	255	50.70758	3.98999	316
+saint pierre chandieu	1	Saint-Pierre-de-Chandieu	1020	45.64625	5.01481	364
+saint pierre daurillac	0	Saint-Pierre-d'Aurillac	1015	44.57177	-0.19186	312
+saint pierre de boeuf	0	Saint-Pierre-de-Bœuf	1020	45.38372	4.74601	313
+saint pierre de bonsecours	1	Cauville-sur-Mer	1023	49.6	0.13333	314
+saint pierre de chandieu	0	Saint-Pierre-de-Chandieu	1020	45.64625	5.01481	364
+saint pierre de feric	0	Saint-Pierre-de-Féric	1026	43.71535	7.23839	360
+saint pierre de plesguen	0	Saint-Pierre-de-Plesguen	1022	48.44699	-1.91369	334
+saint pierre de varengeville	0	Saint-Pierre-de-Varengeville	1023	49.5024	0.93118	337
+saint pierre des corps	0	Saint-Pierre-des-Corps	1019	47.38623	0.74849	418
+saint pierre des echaubrognes	0	Saint-Pierre-des-Échaubrognes	1015	46.98922	-0.74444	311
+saint pierre des fleurs	0	Saint-Pierre-des-Fleurs	1023	49.25	0.96667	313
+saint pierre des nids	0	Saint-Pierre-des-Nids	1021	48.39932	-0.09958	326
+saint pierre dirube	0	Saint-Pierre-d'Irube	1015	43.47392	-1.45263	377
+saint pierre doleron	0	Saint-Pierre-d'Oléron	1015	45.94374	-1.3059	383
+saint pierre du bois parish	0	Saint Pierre du Bois Parish	1074	49.45399	-2.63808	330
+saint pierre du chemin	0	Saint-Pierre-du-Chemin	1021	46.69548	-0.70168	318
+saint pierre du mont	0	Saint-Pierre-du-Mont	1015	43.88453	-0.52185	388
+saint pierre du perray	0	Saint-Pierre-du-Perray	1024	48.61064	2.49429	379
+saint pierre du regard	0	Saint-Pierre-du-Regard	1023	48.84286	-0.54631	311
+saint pierre du vauvray	0	Saint-Pierre-du-Vauvray	1023	49.23208	1.22125	315
+saint pierre eglise	0	Saint-Pierre-Église	1023	49.66848	-1.40358	326
+saint pierre en val	0	Saint-Pierre-en-Val	1023	50.02168	1.44707	303
+saint pierre la cour	0	Saint-Pierre-la-Cour	1021	48.11479	-1.02649	324
+saint pierre la palud	0	Saint-Pierre-la-Palud	1020	45.79092	4.61177	333
+saint pierre le moutier	0	Saint-Pierre-le-Moûtier	1025	46.79277	3.11657	331
+saint pierre les becquets	0	Saint-Pierre-les-Becquets	470	46.50005	-72.1991	100
+saint pierre les elbeuf	0	Saint-Pierre-lès-Elbeuf	1023	49.27901	1.04305	394
+saint pierre les nemours	0	Saint-Pierre-lès-Nemours	1024	48.26733	2.67966	381
+saint pierre montlimard	1	Saint-Pierre-Montlimart	1021	47.26976	-1.02738	351
+saint pierre montlimart	0	Saint-Pierre-Montlimart	1021	47.26976	-1.02738	351
+saint pierre port	1	Saint Peter Port	1066	49.45981	-2.53527	452
+saint pierre quiberon	0	Saint-Pierre-Quiberon	1022	47.52072	-3.13346	337
+saint pierre saint paul	1	Ouled Moussa	813	36.68394	3.36661	461
+saint pierre sur dives	0	Saint-Pierre-sur-Dives	1023	49.01667	-0.03333	356
+saint pierre village	1	Saint Pierre	2231	-20.2215	57.53431	422
+saint placide	0	Saint-Placide	470	45.53338	-74.19923	325
+saint planchers	0	Saint-Planchers	1023	48.82269	-1.52598	307
+saint po dsu mer	1	Saint-Pol-sur-Mer	1016	51.03116	2.33983	437
+saint po su ternoese	1	Saint-Pol-sur-Ternoise	1016	50.38113	2.33407	375
+saint poelten	1	Sankt Pölten	143	48.20762	15.63725	439
+saint pol	1	Saint Paul	3649	44.94441	-93.09327	548
+	1	Saint-Pol-sur-Mer	1016	51.03116	2.33983	437
+	1	Saint-Pol-sur-Ternoise	1016	50.38113	2.33407	375
+saint pol de leon	0	Saint-Pol-de-Léon	1022	48.68494	-3.98764	388
+saint pol sur mer	0	Saint-Pol-sur-Mer	1016	51.03116	2.33983	437
+saint pol sur ternoise	0	Saint-Pol-sur-Ternoise	1016	50.38113	2.33407	375
+saint polten	1	Sankt Pölten	143	48.20762	15.63725	439
+saint polycarpe	0	Saint-Polycarpe	470	45.30009	-74.29924	100
+saint pons de thomieres	0	Saint-Pons-de-Thomières	1027	43.48333	2.76667	345
+saint porchaire	0	Saint-Porchaire	1015	45.82101	-0.78414	316
+saint porquier	0	Saint-Porquier	1027	44.00469	1.17697	304
+saint pouange	0	Saint-Pouange	1018	48.22656	4.03979	304
+saint pourcain	1	Saint-Pourçain-sur-Sioule	1020	46.30748	3.28931	374
+saint pourcain sur sioule	0	Saint-Pourçain-sur-Sioule	1020	46.30748	3.28931	374
+saint prest	0	Saint-Prest	1019	48.49107	1.53034	338
+saint prex	0	Saint-Prex	549	46.47963	6.45992	365
+saint priest	0	Saint-Priest	1020	45.69651	4.94385	462	Rhône
+	0	Saint-Priest	1020	44.71648	4.54627	307	Ardèche
+	1	Saint-Priest-en-Jarez	1020	45.4739	4.37678	377
+	1	Saint-Priest-Taurion	1015	45.88659	1.39989	343
+	1	Saint-Priest-sous-Aixe	1015	45.81731	1.09986	318
+saint priest en jarez	0	Saint-Priest-en-Jarez	1020	45.4739	4.37678	377
+saint priest sous aixe	0	Saint-Priest-sous-Aixe	1015	45.81731	1.09986	318
+saint priest taurion	0	Saint-Priest-Taurion	1015	45.88659	1.39989	343
+saint prime	0	Saint-Prime	470	48.59242	-72.33555	301
+saint privat	0	Saint-Privat	1020	44.62859	4.41489	318
+	0	Saint-Privat	1015	45.13831	2.09902	305
+	1	Saint-Privat-des-Vieux	1027	44.14435	4.12885	365
+	1	Saint-Privat-la-Montagne	1018	49.18768	6.03874	315
+saint privat des vieux	0	Saint-Privat-des-Vieux	1027	44.14435	4.12885	365
+saint privat la montagne	0	Saint-Privat-la-Montagne	1018	49.18768	6.03874	315
+saint prix	0	Saint-Prix	1024	49.01667	2.26667	386
+saint projet	0	Saint-Projet	1015	45.73794	0.36083	302
+saint projet saint constant	1	Saint-Projet	1015	45.73794	0.36083	302
+saint prosper	0	Saint-Prosper	470	46.2117	-70.48056	356
+saint prouant	0	Saint-Prouant	1021	46.75765	-0.95637	315
+saint pryve	1	Saint-Pryvé-Saint-Mesmin	1019	47.88177	1.8695	373
+saint pryve saint mesmin	0	Saint-Pryvé-Saint-Mesmin	1019	47.88177	1.8695	373
+saint python	0	Saint-Python	1016	50.19001	3.48027	302
+saint quay	1	Saint-Quay-Portrieux	1022	48.65165	-2.83178	348
+	1	Saint-Quay-Perros	1022	48.79227	-3.44649	318
+saint quay perros	0	Saint-Quay-Perros	1022	48.79227	-3.44649	318
+saint quay portrieux	0	Saint-Quay-Portrieux	1022	48.65165	-2.83178	348
+saint quentin	0	Saint-Quentin	1016	49.84889	3.28757	474
+	0	Saint-Quentin	477	47.51326	-67.39288	333
+	1	Saint-Quentin-Fallavier	1020	45.64335	5.11266	380
+	1	San Quintín	2293	30.57228	-115.94607	368
+	1	Saint-Quentin-la-Poterie	1027	44.0454	4.44112	348
+	1	Saint-Quentin-sur-Isère	1020	45.27843	5.54463	313
+	1	Saint-Quentin-sur-le-Homme	1023	48.64751	-1.31806	305
+	1	Saint-Quentin-en-Mauges	1021	47.2913	-0.91191	302
+	1	Saint-Quentin-de-Baron	1015	44.81814	-0.28714	302
+	2	Écourt-Saint-Quentin	1016	50.25226	3.07331	325
+saint quentin de baron	0	Saint-Quentin-de-Baron	1015	44.81814	-0.28714	302
+saint quentin en mauges	0	Saint-Quentin-en-Mauges	1021	47.2913	-0.91191	302
+saint quentin en yvelines	0	Saint-Quentin-en-Yvelines	1024	48.77186	2.01891	517
+saint quentin fallavier	0	Saint-Quentin-Fallavier	1020	45.64335	5.11266	380
+saint quentin la poterie	0	Saint-Quentin-la-Poterie	1027	44.0454	4.44112	348
+saint quentin sur isere	0	Saint-Quentin-sur-Isère	1020	45.27843	5.54463	313
+saint quentin sur le homme	0	Saint-Quentin-sur-le-Homme	1023	48.64751	-1.31806	305
+saint rambert	1	Saint-Rambert-en-Bugey	1020	45.94734	5.4363	334
+	2	Saint-Just-Saint-Rambert	1020	45.49973	4.24141	416
+saint rambert en bugey	0	Saint-Rambert-en-Bugey	1020	45.94734	5.4363	334
+saint raphael	0	Saint-Raphaël	1264	19.43877	-72.1991	458
+	0	Saint-Raphaël	1026	43.42332	6.7735	454
+	0	Saint-Raphaël	470	46.796	-70.75576	339	Chaudière-Appalaches
+	0	Saint-Raphaël	470	46.25011	-76.01605	305	Outaouais
+saint raphell	1	Saint-Raphaël	1026	43.42332	6.7735	454
+saint raymond	0	Saint-Raymond	470	46.8901	-71.83415	405	Capitale-Nationale
+	0	Saint-Raymond	470	45.46698	-73.60948	351	Montréal
+saint raymond de portneuf	1	Saint-Raymond	470	46.8901	-71.83415	405	Capitale-Nationale
+	1	Saint-Raymond	470	45.46698	-73.60948	351	Montréal
+saint regis park	0	Saint Regis Park	3624	38.22674	-85.61663	317
+saint remi	0	Saint-Rémi	470	45.26678	-73.61588	384
+saint remi de tingwick	0	Saint-Rémi-de-Tingwick	470	45.86677	-71.81581	100
+saint remi sur avre	1	Saint-Rémy-sur-Avre	1019	48.76143	1.24532	357
+saint remy	0	Saint-Rémy	1025	46.76334	4.83928	378
+	0	Saint-Remy	256	50.69564	5.70405	305
+	0	Saint-Rémy	1023	48.94007	-0.50344	303
+	1	Saint-Rémy-de-Provence	1026	43.78848	4.83167	402
+	1	Saint-Rémy-lès-Chevreuse	1024	48.70708	2.07692	391
+	1	Saint-Rémy-sur-Avre	1019	48.76143	1.24532	357
+	1	Saint-Rémy-sur-Durolle	1020	45.88815	3.59257	326
+	1	Saint-Rémy-en-Rollat	1020	46.1833	3.39106	317
+	1	Saint-Rémy-en-Mauges	1021	47.27202	-1.07499	312
+	2	Neuville-Saint-Rémy	1016	50.18618	3.22404	357
+	2	Lathus-Saint-Rémy	1015	46.33444	0.95813	314
+	2	Lens-Saint-Remy	256	50.65077	5.1319	308
+	2	Pouru-Saint-Remy	1018	49.68333	5.08333	307
+saint remy avre	1	Saint-Rémy-sur-Avre	1019	48.76143	1.24532	357
+saint remy de maurienne	0	Saint-Rémy-de-Maurienne	1020	45.4	6.26667	302
+saint remy de provence	0	Saint-Rémy-de-Provence	1026	43.78848	4.83167	402
+saint remy en mauges	0	Saint-Rémy-en-Mauges	1021	47.27202	-1.07499	312
+saint remy en rollat	0	Saint-Rémy-en-Rollat	1020	46.1833	3.39106	317
+saint remy les chevreuse	0	Saint-Rémy-lès-Chevreuse	1024	48.70708	2.07692	391
+saint remy provence	1	Saint-Rémy-de-Provence	1026	43.78848	4.83167	402
+saint remy sur avre	0	Saint-Rémy-sur-Avre	1019	48.76143	1.24532	357
+saint remy sur durolle	0	Saint-Rémy-sur-Durolle	1020	45.88815	3.59257	326
+saint renan	0	Saint-Renan	1022	48.43114	-4.62168	386
+saint restitut	0	Saint-Restitut	1020	44.32446	4.79282	313
+saint rhemy	0	Saint-Rhémy	1474	45.83553	7.18393	126
+saint riquier	0	Saint-Riquier	1016	50.13235	1.94755	309
+saint ritchier	1	Saint-Riquier	1016	50.13235	1.94755	309
+saint robert	0	Saint Robert	3634	37.8281	-92.17767	364
+	0	Saint-Robert	470	45.97223	-73.0001	326
+saint roch	0	Saint-Roch	1026	43.71486	7.29195	397
+saint roch de lachigan	0	Saint-Roch-de-l'Achigan	470	45.85921	-73.58959	374
+saint rogatien	0	Saint-Rogatien	1015	46.15061	-1.07092	329
+saint romain	1	Saint-Romain-de-Colbosc	1023	49.53093	0.35719	361
+	1	Saint-Romain-de-Jalionas	1020	45.75677	5.21741	347
+	1	Saint-Romain-le-Puy	1020	45.55837	4.12296	346
+	1	Saint-Romain-en-Gal	1020	45.53255	4.8619	319
+	1	Saint-Romain-de-Benet	1015	45.6916	-0.84706	317
+	1	Saint-Romain-la-Motte	1020	46.0815	3.99076	316
+	1	Saint-Romain-sur-Cher	1019	47.31877	1.39956	313
+	1	Saint-Romain-de-Popey	1020	45.84725	4.53118	313
+	2	Dangé-Saint-Romain	1015	46.93333	0.6	353
+saint romain de benet	0	Saint-Romain-de-Benet	1015	45.6916	-0.84706	317
+saint romain de colbosc	0	Saint-Romain-de-Colbosc	1023	49.53093	0.35719	361
+saint romain de jalionas	0	Saint-Romain-de-Jalionas	1020	45.75677	5.21741	347
+saint romain de popey	0	Saint-Romain-de-Popey	1020	45.84725	4.53118	313
+saint romain en gal	0	Saint-Romain-en-Gal	1020	45.53255	4.8619	319
+saint romain la motte	0	Saint-Romain-la-Motte	1020	46.0815	3.99076	316
+saint romain le puy	0	Saint-Romain-le-Puy	1020	45.55837	4.12296	346
+saint romain sur cher	0	Saint-Romain-sur-Cher	1019	47.31877	1.39956	313
+saint roman	0	Saint-Roman	1905	43.7489	7.43423	318
+saint romans	0	Saint-Romans	1020	45.11278	5.32239	319
+saint romuald	0	Saint Romuald	470	46.75818	-71.23921	407
+saint rose	0	Saint Rose	3625	29.94687	-90.32313	391
+saint saens	0	Saint-Saëns	1023	49.67302	1.28525	342
+saint sampson	0	Saint Sampson	1065	49.48389	-2.52333	395
+saint sampsons	1	Saint Sampson	1065	49.48389	-2.52333	395
+saint samson	1	Saint-Samson-sur-Rance	1022	48.49232	-2.02929	309
+saint samson sur rance	0	Saint-Samson-sur-Rance	1022	48.49232	-2.02929	309
+saint saphorin	0	Saint Saphorin	549	46.47329	6.79601	100
+saint satur	0	Saint-Satur	1019	47.33914	2.83734	326
+saint saturnin	0	Saint-Saturnin	1021	48.06461	0.16007	336
+	0	Saint-Saturnin	1015	45.66063	0.04415	308
+	0	Saint-Saturnin	1020	45.65956	3.09232	304
+	1	Saint-Saturnin-lès-Avignon	1026	43.95501	4.92548	361
+	1	Saint-Saturnin-lès-Apt	1026	43.93333	5.38333	340
+	1	Saint-Saturnin-sur-Loire	1021	47.39438	-0.43565	311
+	2	Ygos-Saint-Saturnin	1015	43.97651	-0.7378	309
+saint saturnin les apt	0	Saint-Saturnin-lès-Apt	1026	43.93333	5.38333	340
+saint saturnin les avignon	0	Saint-Saturnin-lès-Avignon	1026	43.95501	4.92548	361
+saint saturnin sur loire	0	Saint-Saturnin-sur-Loire	1021	47.39438	-0.43565	311
+saint saulve	0	Saint-Saulve	1016	50.37141	3.55612	405
+saint sauvant	0	Saint-Sauvant	1015	46.36111	0.0562	314
+saint sauvant la plaine	1	Saint-Sauvant	1015	46.36111	0.0562	314
+saint sauves	1	Saint-Sauves-d'Auvergne	1020	45.60679	2.68768	305
+saint sauves dauvergne	0	Saint-Sauves-d'Auvergne	1020	45.60679	2.68768	305
+saint sauveur	0	Saint-Sauveur	470	45.88686	-74.17943	396
+	0	Saint-Sauveur	1025	47.8053	6.38583	340
+	0	Saint-Sauveur	256	50.70604	3.59782	327
+	0	Saint-Sauveur	1020	45.15335	5.3528	326
+	0	Saint-Sauveur	1016	49.31857	2.78321	325	Oise
+	0	Saint-Sauveur	1016	49.93792	2.21162	319	Somme
+	0	Saint-Sauveur	1027	43.74891	1.39969	318
+	0	Saint-Sauveur	1015	45.2022	-0.835	312	Gironde
+	0	Saint-Sauveur	1015	46.8083	0.62336	301	Vienne
+	1	Saint-Sauveur-le-Vicomte	1023	49.38547	-1.5331	336
+	1	Saint-Sauveur-d'Aunis	1015	46.2157	-0.88753	319
+	1	Saint-Sauveur-de-Montagut	1020	44.82142	4.57993	313
+	1	Saint-Sauveur-des-Landes	1022	48.34241	-1.31308	310
+	1	Saint-Sauveur-en-Rue	1020	45.26981	4.49512	308
+	1	Saint-Sauveur-sur-École	1024	48.4975	2.54711	307
+	2	Chevigny-Saint-Sauveur	1025	47.29908	5.13367	403
+	2	La Rivière-Saint-Sauveur	1023	49.40821	0.2703	322
+	2	Luz-Saint-Sauveur	1027	42.87229	-0.00311	304
+	2	Varennes-Saint-Sauveur	1025	46.48226	5.24349	301
+saint sauveur daunis	0	Saint-Sauveur-d'Aunis	1015	46.2157	-0.88753	319
+saint sauveur de montagut	0	Saint-Sauveur-de-Montagut	1020	44.82142	4.57993	313
+saint sauveur des landes	0	Saint-Sauveur-des-Landes	1022	48.34241	-1.31308	310
+saint sauveur des monts	0	Saint-Sauveur-des-Monts	470	45.90008	-74.16591	390
+saint sauveur en rue	0	Saint-Sauveur-en-Rue	1020	45.26981	4.49512	308
+saint sauveur le vicomte	0	Saint-Sauveur-le-Vicomte	1023	49.38547	-1.5331	336
+saint sauveur lendelin	0	Saint-Sauveur-Lendelin	1023	49.12988	-1.41405	316
+saint sauveur sur ecole	0	Saint-Sauveur-sur-École	1024	48.4975	2.54711	307
+saint savin	0	Saint-Savin	1020	45.62776	5.30856	348
+	0	Saint-Savin	1015	45.13874	-0.44853	336	Gironde
+	0	Saint-Savin	1015	46.56605	0.86381	303	Vienne
+saint savin de blay	1	Saint-Savin	1015	45.13874	-0.44853	336	Gironde
+saint savin sur gartempe	1	Saint-Savin	1015	46.56605	0.86381	303	Vienne
+saint savinien	0	Saint-Savinien	1015	45.8782	-0.68015	343
+saint saviour	0	Saint Saviour	1068	49.45694	-2.63583	100
+saint savournin	0	Saint-Savournin	1026	43.40848	5.5269	343
+saint sebastien	1	Donostia / San Sebastián	960	43.31283	-1.97499	527
+	1	Saint-Sébastien-sur-Loire	1021	47.20768	-1.50332	447
+	1	Saint-Sébastien-de-Morsent	1023	49.01096	1.0873	363
+saint sebastien de morsent	0	Saint-Sébastien-de-Morsent	1023	49.01096	1.0873	363
+saint sebastien sur loire	0	Saint-Sébastien-sur-Loire	1021	47.20768	-1.50332	447
+saint sebastion de morsent	1	Saint-Sébastien-de-Morsent	1023	49.01096	1.0873	363
+saint selve	0	Saint-Selve	1015	44.67087	-0.48077	325
+saint senier	1	Saint-Senier-sous-Avranches	1023	48.68399	-1.33126	303
+saint senier sous avranches	0	Saint-Senier-sous-Avranches	1023	48.68399	-1.33126	303
+saint senoux	0	Saint-Senoux	1022	47.90485	-1.78847	307
+saint sepulchre	2	Neuvy-Saint-Sépulchre	1019	46.59781	1.80601	321
+saint sernin	0	Saint-Sernin	1020	44.57147	4.39186	309
+	1	Saint-Sernin-du-Bois	1025	46.84074	4.43271	325
+	2	Labastide-Saint-Sernin	1027	43.73743	1.46985	318
+saint sernin du bois	0	Saint-Sernin-du-Bois	1025	46.84074	4.43271	325
+saint servais	0	Saint-Servais	256	50.4763	4.83656	398
+saint seurin	1	Saint-Seurin-sur-l'Isle	1015	45.01411	-0.00199	342
+saint seurin sur lisle	0	Saint-Seurin-sur-l'Isle	1015	45.01411	-0.00199	342
+saint sever	0	Saint-Sever	1015	43.75726	-0.57181	369
+	1	Saint-Sever-Calvados	1023	48.84035	-1.04773	317
+saint sever calvados	0	Saint-Sever-Calvados	1023	48.84035	-1.04773	317
+saint sever sur ladour	1	Saint-Sever	1015	43.75726	-0.57181	369
+saint simeon	0	Saint-Siméon	470	47.84431	-69.87837	312	Capitale-Nationale
+	0	Saint-Siméon	470	48.07108	-65.56835	309	Gaspésie-Îles-de-la-Madeleine
+	1	Saint-Siméon-de-Bressieux	1020	45.3385	5.26591	344
+	2	Houtain-Saint-Siméon	256	50.74026	5.6123	330
+saint simeon de bressieux	0	Saint-Siméon-de-Bressieux	1020	45.3385	5.26591	344
+saint simon	0	Saint-Simon	470	45.73448	-72.8729	315
+	0	Saint-Simon	1020	44.9632	2.48994	302
+saint simon island	1	Saint Simons Island	3632	31.15051	-81.36954	411
+saint simon mills	0	Saint Simon Mills	3632	31.17079	-81.40732	414
+saint simons	1	Saint Simons Island	3632	31.15051	-81.36954	411
+saint simons island	0	Saint Simons Island	3632	31.15051	-81.36954	411
+saint simons mills	1	Saint Simon Mills	3632	31.17079	-81.40732	414
+saint simons village	1	Saint Simons Island	3632	31.15051	-81.36954	411
+saint sorlin	1	Saint-Sorlin-en-Valloire	1020	45.28774	4.94903	323
+	1	Saint-Sorlin-en-Bugey	1020	45.88576	5.36688	303
+saint sorlin en bugey	0	Saint-Sorlin-en-Bugey	1020	45.88576	5.36688	303
+saint sorlin en valloire	0	Saint-Sorlin-en-Valloire	1020	45.28774	4.94903	323
+saint souplet	0	Saint-Souplet	1016	50.05639	3.53179	313
+saint soupplets	0	Saint-Soupplets	1024	49.03866	2.80723	352
+saint stanislas de kostka	0	Saint-Stanislas-de-Kostka	470	45.18144	-74.13096	327
+saint stephen	0	Saint Stephen	1038	50.34469	-4.89973	335
+	0	Saint Stephen	3628	33.40433	-79.92174	323
+	1	St. Stephen	477	45.18044	-67.29529	365
+saint stephens	0	Saint Stephens	3636	35.76458	-81.27314	394
+	1	Saint Stephen	3628	33.40433	-79.92174	323
+saint stephens depot	1	Saint Stephen	3628	33.40433	-79.92174	323
+saint sulpice	0	Saint-Sulpice	1015	44.91272	-0.39576	363
+	0	Saint-Sulpice	1016	49.35049	2.12314	306
+	1	Paris 06 Luxembourg	1024	48.8493	2.33	461
+	1	Saint-Sulpice-la-Pointe	1027	43.775	1.68511	383
+	1	Saint-Sulpice-de-Royan	1015	45.67162	-1.01218	339
+	1	Saint-Sulpice-le-Guérétois	1015	46.20028	1.82868	329
+	1	Saint-Sulpice-sur-Lèze	1027	43.32888	1.32227	327
+	1	Saint-Sulpice-de-Faleyrens	1015	44.87454	-0.19045	326
+	1	Saint-Sulpice-sur-Risle	1023	48.78063	0.65739	320
+	1	Saint-Sulpice-la-Forêt	1022	48.21769	-1.57961	316
+	1	Saint-Sulpice-les-Feuilles	1015	46.31826	1.36753	310
+	1	Saint-Sulpice-de-Cognac	1015	45.76024	-0.38223	309
+saint sulpice de cognac	0	Saint-Sulpice-de-Cognac	1015	45.76024	-0.38223	309
+saint sulpice de faleyren	1	Saint-Sulpice-de-Faleyrens	1015	44.87454	-0.19045	326
+saint sulpice de faleyrens	0	Saint-Sulpice-de-Faleyrens	1015	44.87454	-0.19045	326
+saint sulpice de pommeray	0	Saint-Sulpice-de-Pommeray	1019	47.6	1.26667	329
+saint sulpice de royan	0	Saint-Sulpice-de-Royan	1015	45.67162	-1.01218	339
+saint sulpice et cameyrac	1	Saint-Sulpice	1015	44.91272	-0.39576	363
+saint sulpice la foret	0	Saint-Sulpice-la-Forêt	1022	48.21769	-1.57961	316
+saint sulpice la pointe	0	Saint-Sulpice-la-Pointe	1027	43.775	1.68511	383
+saint sulpice le gueretois	0	Saint-Sulpice-le-Guérétois	1015	46.20028	1.82868	329
+saint sulpice les feuilles	0	Saint-Sulpice-les-Feuilles	1015	46.31826	1.36753	310
+saint sulpice sur leze	0	Saint-Sulpice-sur-Lèze	1027	43.32888	1.32227	327
+saint sulpice sur rile	1	Saint-Sulpice-sur-Risle	1023	48.78063	0.65739	320
+saint sulpice sur rille	1	Saint-Sulpice-sur-Risle	1023	48.78063	0.65739	320
+saint sulpice sur risle	0	Saint-Sulpice-sur-Risle	1023	48.78063	0.65739	320
+saint suzanne de cap blanc	1	Wellfleet	3642	41.93761	-70.0328	345
+saint sylvain	0	Saint-Sylvain	1023	49.05624	-0.21758	310
+saint sylvestre	0	Saint-Sylvestre	1026	43.72254	7.24991	387
+	0	Saint-Sylvestre	470	46.36336	-71.22689	301
+	1	Saint-Sylvestre-sur-Lot	1015	44.39871	0.80474	334
+	1	Pragoulin	1020	46.05425	3.39346	306
+saint sylvestre cappel	0	Saint-Sylvestre-Cappel	1016	50.77625	2.55622	305
+saint sylvestre pragoulin	1	Pragoulin	1020	46.05425	3.39346	306
+saint sylvestre sur lot	0	Saint-Sylvestre-sur-Lot	1015	44.39871	0.80474	334
+saint symphorien	0	Saint-Symphorien	256	50.43903	4.00726	353
+	0	Saint-Symphorien	1015	46.26442	-0.4922	320	Deux-Sèvres
+	0	Saint-Symphorien	1015	44.42833	-0.49023	318	Gironde
+	1	Saint-Symphorien-sur-Coise	1020	45.6322	4.45709	352
+	1	Saint-Symphorien-de-Lay	1020	45.94772	4.21318	316
+saint symphorien de lay	0	Saint-Symphorien-de-Lay	1020	45.94772	4.21318	316
+saint symphorien sur coise	0	Saint-Symphorien-sur-Coise	1020	45.6322	4.45709	352
+saint thegonnec	0	Saint-Thégonnec	1022	48.52039	-3.94611	338
+saint thibault	1	Saint-Thibault-des-Vignes	1024	48.87111	2.68041	382
+saint thibault des vignes	0	Saint-Thibault-des-Vignes	1024	48.87111	2.68041	382
+saint thibery	0	Saint-Thibéry	1027	43.39622	3.41811	340
+saint thomas	0	Saint-Thomas	470	46.01677	-73.34915	351
+	1	Charlotte Amalie	3734	18.3419	-64.9307	460
+	1	St. Thomas	469	42.77361	-81.18038	459
+	2	Mount Saint Thomas	155	-34.44333	150.87222	287
+saint thomas city	1	Charlotte Amalie	3734	18.3419	-64.9307	460
+saint thomas de montmagny	1	Montmagny	470	46.98043	-70.55493	407
+saint thomas mount	0	Saint Thomas Mount	1363	13.00334	80.19614	464
+saint thomass mount	1	Saint Thomas Mount	1363	13.00334	80.19614	464
+saint thonan	0	Saint-Thonan	1022	48.47993	-4.33669	310
+saint thurial	0	Saint-Thurial	1022	48.02898	-1.93207	325
+saint thuriau	0	Saint-Thuriau	1022	48.01698	-2.95048	330
+saint tite	0	Saint-Tite	470	46.73336	-72.56581	359
+saint trivier	1	Saint-Trivier-sur-Moignans	1020	46.07233	4.89721	323
+	1	Saint-Trivier-de-Courtes	1020	46.4598	5.07762	301
+saint trivier de courtes	0	Saint-Trivier-de-Courtes	1020	46.4598	5.07762	301
+saint trivier sur moignans	0	Saint-Trivier-sur-Moignans	1020	46.07233	4.89721	323
+saint trojan	1	Saint-Trojan-les-Bains	1015	45.8415	-1.20813	317
+	2	Boutiers-Saint-Trojan	1015	45.71297	-0.29912	316
+saint trojan les bains	0	Saint-Trojan-les-Bains	1015	45.8415	-1.20813	317
+saint tronc	0	Saint-Tronc	1026	43.27093	5.42285	386
+saint trond	1	Sint-Truiden	255	50.81679	5.18647	458
+	2	Thorembais-Saint-Trond	256	50.63485	4.78406	324
+saint tropez	0	Saint-Tropez	1026	43.26764	6.64049	377
+saint ubald	1	Saint-Ubalde	470	46.75006	-72.2658	317
+saint ubalde	0	Saint-Ubalde	470	46.75006	-72.2658	317
+saint ulric	0	Saint-Ulric	470	48.78698	-67.70226	320
+saint urbain	0	Saint-Urbain	1022	48.39996	-4.22733	311
+	0	Saint-Urbain	1021	46.87664	-2.00924	305
+saint ursin	2	La Chapelle-Saint-Ursin	1019	47.06248	2.32447	351
+saint usage	0	Saint-Usage	1025	47.11009	5.26044	302
+saint usuge	0	Saint-Usuge	1025	46.679	5.25089	303
+saint uze	0	Saint-Uze	1020	45.18409	4.86	323
+saint vaast	0	Saint-Vaast	256	50.45426	4.16041	380
+	1	Saint-Vaast-la-Hougue	1023	49.58613	-1.26443	333
+	2	Biache-Saint-Vaast	1016	50.30869	2.94777	360
+	2	Neuville-Saint-Vaast	1016	50.35756	2.76261	316
+saint vaast la hougue	0	Saint-Vaast-la-Hougue	1023	49.58613	-1.26443	333
+saint valere	0	Saint-Valère	470	46.06676	-72.09909	305
+saint valerien	0	Saint-Valérien	1025	48.17805	3.09523	321
+saint valery	1	Saint-Valery-en-Caux	1023	49.86667	0.73333	370
+	1	Saint-Valery-sur-Somme	1016	50.18333	1.63333	344
+saint valery en caux	0	Saint-Valery-en-Caux	1023	49.86667	0.73333	370
+saint valery sur somme	0	Saint-Valery-sur-Somme	1016	50.18333	1.63333	344
+saint vallery en caux	1	Saint-Valery-en-Caux	1023	49.86667	0.73333	370
+saint vallier	0	Saint-Vallier	1025	46.64107	4.37107	399
+	0	Saint-Vallier	1020	45.17154	4.81758	361
+	1	Saint-Vallier-de-Thiey	1026	43.69841	6.84779	337
+saint vallier de thiey	0	Saint-Vallier-de-Thiey	1026	43.69841	6.84779	337
+saint vandrille	1	Saint-Wandrille-Rançon	1023	49.52658	0.76497	308
+saint varent	0	Saint-Varent	1015	46.88955	-0.23243	341
+saint vaury	0	Saint-Vaury	1015	46.20424	1.7557	331
+saint venant	0	Saint-Venant	1016	50.61955	2.53946	353
+saint venera	1	Santa Venera	2178	35.88998	14.47291	388
+saint verand	0	Saint-Vérand	1020	45.17344	5.33261	320	Isère
+	0	Saint-Vérand	1020	45.91902	4.52761	302	Rhône
+saint viance	0	Saint-Viance	1015	45.2176	1.45263	317
+saint viatre	0	Saint-Viâtre	1019	47.52438	1.93276	308
+saint viaud	0	Saint-Viaud	1021	47.25626	-2.01859	330
+saint victor	0	Saint-Victor	470	46.15043	-70.90172	337	Chaudière-Appalaches
+	0	Saint-Victor	1020	46.39506	2.60819	330
+	0	Saint-Victor	470	45.61118	-73.51527	309	Montréal
+	1	Saint-Victor-de-Cessieu	1020	45.54113	5.39098	326
+	1	Saint-Victor-la-Coste	1027	44.06197	4.64221	322
+	2	La Chaussée-Saint-Victor	1019	47.61621	1.36765	363
+	2	Marseille Saint-Victor	1026	43.28955	5.36845	354
+	2	Challand-Saint-Victor	1474	45.69046	7.70471	278
+saint victor de cessieu	0	Saint-Victor-de-Cessieu	1020	45.54113	5.39098	326
+saint victor la coste	0	Saint-Victor-la-Coste	1027	44.06197	4.64221	322
+saint victoret	0	Saint-Victoret	1026	43.41957	5.23396	385
+saint victurnien	0	Saint-Victurnien	1015	45.8777	1.01301	319
+saint vigor	1	Saint-Vigor-le-Grand	1023	49.28242	-0.68579	329
+saint vigor le grand	0	Saint-Vigor-le-Grand	1023	49.28242	-0.68579	329
+saint vincent	0	Saint-Vincent	1474	45.75082	7.64815	360
+	1	Saint-Vincent-de-Tyrosse	1015	43.66071	-1.30428	377
+	1	Saint-Vincent-de-Mercuze	1020	45.37215	5.95424	317
+	1	Saint-Vincent-des-Landes	1021	47.65578	-1.49547	316
+	1	Saint-Vincent-sur-Oust	1022	47.69996	-2.1469	308
+	1	Saint-Vincent-sur-Graon	1021	46.51723	-1.38956	306
+	1	Saint-Vincent-de-Paul	1015	44.95421	-0.46887	306	Gironde
+	2	Jonquières-Saint-Vincent	1027	43.82809	4.56327	347
+	2	Pont-Saint-Vincent	1018	48.60519	6.0985	333
+	2	Cambron-Saint-Vincent	256	50.58493	3.92186	301
+saint vincent de mercuse	1	Saint-Vincent-de-Mercuze	1020	45.37215	5.95424	317
+saint vincent de mercuze	0	Saint-Vincent-de-Mercuze	1020	45.37215	5.95424	317
+saint vincent de paul	0	Saint-Vincent-de-Paul	470	45.61678	-73.64918	418
+	0	Saint-Vincent de Paul	1024	48.88075	2.35513	401
+	0	Saint-Vincent-de-Paul	1015	43.74431	-1.00662	342	Landes
+	0	Saint-Vincent-de-Paul	1015	44.95421	-0.46887	306	Gironde
+saint vincent de tyrosse	0	Saint-Vincent-de-Tyrosse	1015	43.66071	-1.30428	377
+saint vincent des landes	0	Saint-Vincent-des-Landes	1021	47.65578	-1.49547	316
+saint vincent saint martin	2	Nil-Saint-Vincent-Saint-Martin	256	50.64331	4.68172	336
+saint vincent sur graon	0	Saint-Vincent-sur-Graon	1021	46.51723	-1.38956	306
+saint vincent sur oust	0	Saint-Vincent-sur-Oust	1022	47.69996	-2.1469	308
+saint vit	0	Saint-Vit	1025	47.18333	5.81667	366
+saint vite	0	Saint-Vite	1015	44.47333	0.94004	312
+saint vith	0	Saint-Vith	256	50.28146	6.12724	396
+saint vith recht	1	Recht	256	50.33801	6.04883	312
+saint vivien	1	Saint-Vivien-de-Médoc	1015	45.43062	-1.0358	321
+saint vivien de medoc	0	Saint-Vivien-de-Médoc	1015	45.43062	-1.0358	321
+saint vlas	1	Sveti Vlas	284	42.7136	27.75867	359
+saint voy	2	Mazet-Saint-Voy	1020	45.04696	4.24414	304
+saint vrain	0	Saint-Vrain	1024	48.54302	2.33331	345
+saint wandrille	1	Saint-Wandrille-Rançon	1023	49.52658	0.76497	308
+saint wandrille rancon	0	Saint-Wandrille-Rançon	1023	49.52658	0.76497	308
+saint wary	1	Saint-Valery-sur-Somme	1016	50.18333	1.63333	344
+saint witz	0	Saint-Witz	1024	49.091	2.57122	337
+saint xandre	0	Saint-Xandre	1015	46.20425	-1.10394	365
+saint yan	0	Saint-Yan	1025	46.41147	4.03876	305
+saint ympalnt	1	Saint-Ubalde	470	46.75006	-72.2658	317
+saint yon	2	Boissy-sous-Saint-Yon	1024	48.55379	2.21212	358
+saint yorre	0	Saint-Yorre	1020	46.06598	3.4643	346
+saint yrieix	1	Saint-Yrieix-la-Perche	1015	45.5145	1.20329	390
+	1	Saint-Yrieix-sur-Charente	1015	45.67521	0.12706	384
+saint yrieix la perche	0	Saint-Yrieix-la-Perche	1015	45.5145	1.20329	390
+saint yrieix sobre charenta	1	Saint-Yrieix-sur-Charente	1015	45.67521	0.12706	384
+saint yrieix sur charente	0	Saint-Yrieix-sur-Charente	1015	45.67521	0.12706	384
+saint yvi	0	Saint-Yvi	1022	47.96751	-3.93465	344
+saint yvy	1	Saint-Yvi	1022	47.96751	-3.93465	344
+saint yzan	1	Saint-Yzan-de-Soudiac	1015	45.14054	-0.4109	322
+saint yzan de soudiac	0	Saint-Yzan-de-Soudiac	1015	45.14054	-0.4109	322
+saint zacharie	0	Saint-Zacharie	1026	43.38521	5.70808	365
+saint zotique	0	Saint-Zotique	470	45.25009	-74.24924	383
+saintcatherinearea	1	Sānt Kātrīnā	923	28.56199	33.95005	100
+sainte	1	Saint-Étienne	1020	45.43389	4.39	525
+sainte adele	0	Sainte-Adèle	470	45.95008	-74.13251	403
+sainte adresse	0	Sainte-Adresse	1023	49.5089	0.08446	385
+sainte agathe	1	Sainte-Agathe-de-Lotbinière	470	46.38365	-71.40924	302
+	2	Berchem-Sainte-Agathe	257	50.86567	4.29557	440
+sainte agathe de lotbiniere	0	Sainte-Agathe-de-Lotbinière	470	46.38365	-71.40924	302
+sainte agathe des monts	0	Sainte-Agathe-des-Monts	470	46.05009	-74.28252	401
+sainte agnes	0	Sainte-Agnès	1026	43.80054	7.4615	306
+sainte aldegonde	2	Mont-Sainte-Aldegonde	256	50.43006	4.23263	318
+sainte anastasie	1	Sainte-Anastasie-sur-Issole	1026	43.34266	6.12493	322
+sainte anastasie sur issole	0	Sainte-Anastasie-sur-Issole	1026	43.34266	6.12493	322
+sainte angele de monnoir	0	Sainte-Angèle-de-Monnoir	470	45.38922	-73.11272	326
+sainte anne	0	Sainte-Anne	1113	16.22564	-61.38098	436
+	0	Sainte-Anne	1026	43.2572	5.39377	370
+	0	Sainte-Anne	2145	14.43452	-60.88078	364
+	1	Santa Ana	116	-27.36924	-55.58167	385
+	1	Sainte-Anne-sur-Brivet	1021	47.46071	-2.00415	332
+	1	Saint Anne	3633	41.02503	-87.71392	310
+	2	Baie Sainte Anne	2898	-4.31997	55.75338	371
+	2	Ellignies-Sainte-Anne	256	50.56176	3.6727	309
+	2	Lavault-Sainte-Anne	1020	46.30999	2.60027	308
+sainte anne dauray	0	Sainte-Anne-d'Auray	1022	47.70354	-2.95388	337
+sainte anne daurey	1	Sainte-Anne-d'Auray	1022	47.70354	-2.95388	337
+sainte anne de bellevue	0	Sainte-Anne-de-Bellevue	470	45.40618	-73.9456	372
+sainte anne de campbon	1	Sainte-Anne-sur-Brivet	1021	47.46071	-2.00415	332
+sainte anne de la perade	0	Sainte-Anne-de-la-Pérade	470	46.58335	-72.1991	331
+sainte anne de sabrevois	0	Sainte-Anne-de-Sabrevois	470	45.20699	-73.22985	332
+sainte anne de sorel	0	Sainte-Anne-de-Sorel	470	46.05232	-73.07049	344
+sainte anne des lacs	0	Sainte-Anne-des-Lacs	470	45.85366	-74.13745	359
+sainte anne des monts	0	Sainte-Anne-des-Monts	470	49.12402	-66.49243	375
+sainte anne des plaines	0	Sainte-Anne-des-Plaines	470	45.76468	-73.81156	403
+sainte anne sur brivet	0	Sainte-Anne-sur-Brivet	1021	47.46071	-2.00415	332
+sainte barbe	0	Sainte-Barbe	470	45.1632	-74.19462	321
+sainte baume	2	Saint-Maximin-la-Sainte-Baume	1026	43.44813	5.86081	418
+	2	Plan-d'Aups-Sainte-Baume	1026	43.33333	5.71667	307
+sainte bazeille	0	Sainte-Bazeille	1015	44.53051	0.09388	346
+sainte beatrix	0	Sainte-Béatrix	470	46.20007	-73.61587	327
+sainte benoite	2	Origny-Sainte-Benoite	1016	49.83333	3.5	325
+sainte catharine	1	St. Catharines	469	43.17126	-79.24267	514
+sainte catherine	0	Sainte-Catherine	470	45.40008	-73.58248	422	Montérégie
+	0	Sainte-Catherine	470	46.31836	-72.56632	421	Mauricie
+	0	Sainte-Catherine	1016	50.30757	2.76404	349
+sainte catherine de la jacques cartier	0	Sainte Catherine de la Jacques Cartier	470	46.85244	-71.62056	370
+sainte catherine lez arras	1	Sainte-Catherine	1016	50.30757	2.76404	349
+sainte cecile	0	Sainte-Cécile	1021	46.74339	-1.11421	316
+	1	Sainte-Cécile-les-Vignes	1026	44.24542	4.88613	336
+sainte cecile de milton	0	Sainte-Cécile-de-Milton	470	45.48291	-72.74429	334
+sainte cecile les vignes	0	Sainte-Cécile-les-Vignes	1026	44.24542	4.88613	336
+sainte claire	0	Sainte-Claire	470	46.60134	-70.86319	355
+sainte clotilde	0	Sainte-Clotilde	470	45.15008	-73.68249	342
+sainte clotilde de horton	0	Sainte-Clotilde-de-Horton	470	45.98336	-72.2324	320
+sainte colombe	0	Sainte-Colombe	1020	45.52531	4.86664	329
+	0	Sainte-Colombe	1024	48.53047	3.25517	327
+	1	Sainte-Colombe-en-Bruilhois	1015	44.17806	0.51527	315
+	2	Sainte-Gauburge-Sainte-Colombe	1023	48.71722	0.43126	310
+sainte colombe de laplume	1	Sainte-Colombe-en-Bruilhois	1015	44.17806	0.51527	315
+sainte colombe en bruilhois	0	Sainte-Colombe-en-Bruilhois	1015	44.17806	0.51527	315
+sainte consorce	0	Sainte-Consorce	1020	45.77585	4.69033	326
+sainte croix	0	Sainte-Croix	549	46.82203	6.50283	363
+	0	Sainte-Croix	470	46.62361	-71.73337	337	Chaudière-Appalaches
+	0	Sainte-Croix	470	45.13368	-72.80083	315	Estrie
+	1	Saint Croix	3735	17.72751	-64.74698	470
+	1	Sint-Kruis	255	51.21399	3.24949	420
+	1	Sainte-Croix-aux-Mines	1018	48.26249	7.22739	333
+sainte croix aux mines	0	Sainte-Croix-aux-Mines	1018	48.26249	7.22739	333
+sainte croix en plaine	0	Sainte-Croix-en-Plaine	1018	48.00876	7.38556	338
+sainte croix i sveits	1	Sainte-Croix	549	46.82203	6.50283	363
+sainte croix vd	1	Sainte-Croix	549	46.82203	6.50283	363
+sainte egreve	1	Saint-Égrève	1020	45.23313	5.68154	420
+sainte elisabeth	0	Sainte-Élisabeth	470	46.09502	-73.35176	320
+sainte eulalie	0	Sainte-Eulalie	1015	44.9081	-0.47316	366
+sainte euphemie	0	Sainte-Euphémie	1020	45.97101	4.79853	309
+sainte famille des kaoquias	1	Cahokia	3633	38.57088	-90.19011	416
+sainte fereole	0	Sainte-Féréole	1015	45.22932	1.58248	322
+sainte feyre	0	Sainte-Feyre	1015	46.13904	1.91525	337
+sainte flaive	1	Sainte-Flaive-des-Loups	1021	46.61208	-1.57978	328
+sainte flaive des loups	0	Sainte-Flaive-des-Loups	1021	46.61208	-1.57978	328
+sainte florine	0	Sainte-Florine	1020	45.40519	3.31732	352
+sainte fortunade	0	Sainte-Fortunade	1015	45.20691	1.77117	326
+sainte foy	0	Sainte-Foy	470	46.78139	-71.29217	475
+	0	Sainte-Foy	1021	46.5455	-1.67527	316
+	1	Sainte-Foy-lès-Lyon	1020	45.73375	4.80259	434
+	1	Sainte-Foy-la-Grande	1015	44.84073	0.2172	351
+	1	Sainte-Foy-de-Peyrolières	1027	43.49312	1.14588	321
+	1	Sainte-Foy-l'Argentière	1020	45.70823	4.47025	311
+sainte foy de peyrolieres	0	Sainte-Foy-de-Peyrolières	1027	43.49312	1.14588	321
+sainte foy de peyrolleres	1	Sainte-Foy-de-Peyrolières	1027	43.49312	1.14588	321
+sainte foy de peyrollieres	1	Sainte-Foy-de-Peyrolières	1027	43.49312	1.14588	321
+sainte foy et ponchapt	2	Port-Sainte-Foy-et-Ponchapt	1015	44.84428	0.2096	341
+sainte foy la grande	0	Sainte-Foy-la-Grande	1015	44.84073	0.2172	351
+sainte foy largentiere	0	Sainte-Foy-l'Argentière	1020	45.70823	4.47025	311
+sainte foy les lyon	0	Sainte-Foy-lès-Lyon	1020	45.73375	4.80259	434
+sainte foy lez lyon	1	Sainte-Foy-lès-Lyon	1020	45.73375	4.80259	434
+sainte foy sillery cap rouge	0	Sainte-Foy–Sillery–Cap-Rouge	470	46.75756	-71.3491	475
+sainte gauburge	1	Sainte-Gauburge-Sainte-Colombe	1023	48.71722	0.43126	310
+sainte gauburge sainte colombe	0	Sainte-Gauburge-Sainte-Colombe	1023	48.71722	0.43126	310
+sainte gemme	1	Sainte-Gemmes-sur-Loire	1021	47.4229	-0.55684	362
+	1	Sainte-Gemme-la-Plaine	1021	46.48372	-1.1122	329
+sainte gemme la plaine	0	Sainte-Gemme-la-Plaine	1021	46.48372	-1.1122	329
+sainte gemmes sur loire	0	Sainte-Gemmes-sur-Loire	1021	47.4229	-0.55684	362
+sainte genevieve	0	Sainte Genevieve	3634	37.98144	-90.04178	365
+	0	Sainte-Geneviève	1016	49.2892	2.19904	343
+	1	Sainte-Geneviève-des-Bois	1024	48.64682	2.31965	453
+	1	Sainte-Geneviève-des-Bois	1019	47.81777	2.81652	304
+	1	Sainte-Geneviève-sur-Argence	1027	44.80311	2.7581	301
+	2	L'Île-Bizard–Sainte-Geneviève	470	45.49391	-73.8956	430
+sainte genevieve de batiscan	0	Sainte-Geneviève-de-Batiscan	470	46.53005	-72.33881	302
+sainte genevieve de berthier	0	Sainte-Geneviève-de-Berthier	470	46.09174	-73.21196	335
+sainte genevieve des bois	0	Sainte-Geneviève-des-Bois	1024	48.64682	2.31965	453
+	0	Sainte-Geneviève-des-Bois	1019	47.81777	2.81652	304
+sainte genevieve sur argence	0	Sainte-Geneviève-sur-Argence	1027	44.80311	2.7581	301
+sainte helene	0	Sainte-Hélène	1015	44.96542	-0.88423	329
+	0	Sainte-Hélène	1022	47.71958	-3.20463	303
+	1	Sainte-Hélène-sur-Isère	1020	45.61434	6.32052	304
+sainte helene sur isere	0	Sainte-Hélène-sur-Isère	1020	45.61434	6.32052	304
+sainte henedine	0	Sainte-Hénédine	470	46.55861	-70.98427	316
+sainte hermine	0	Sainte-Hermine	1021	46.55605	-1.05564	339
+sainte honorine	1	Sainte-Honorine-du-Fay	1023	49.07775	-0.49295	306
+	2	Conflans-Sainte-Honorine	1024	49.00158	2.09694	456
+sainte honorine du fay	0	Sainte-Honorine-du-Fay	1023	49.07775	-0.49295	306
+sainte jamme	1	Sainte-Jamme-sur-Sarthe	1021	48.14213	0.1672	324
+sainte jamme sur sarthe	0	Sainte-Jamme-sur-Sarthe	1021	48.14213	0.1672	324
+sainte jammes sur sarthe	1	Sainte-Jamme-sur-Sarthe	1021	48.14213	0.1672	324
+sainte jean de porto rico	1	San Juan	2636	18.46633	-66.10572	592
+sainte jeanne	1	Sainte-Jamme-sur-Sarthe	1021	48.14213	0.1672	324
+sainte jeanne darc	0	Sainte-Jeanne-d'Arc	470	48.86673	-72.08221	305	Saguenay/Lac-Saint-Jean
+	0	Sainte-Jeanne-d'Arc	470	48.49568	-67.95956	305	Bas-Saint-Laurent
+sainte julie	0	Sainte-Julie	470	45.58338	-73.33246	446
+sainte julienne	0	Sainte-Julienne	470	45.96677	-73.71587	351
+sainte lary soulan	1	Saint-Lary-Soulan	1027	42.81713	0.32238	303
+sainte laurent	1	Saint-Laurent-du-Maroni	1062	5.50153	-54.02916	439
+sainte libiaire	2	Condé-Sainte-Libiaire	1024	48.89695	2.83904	317
+sainte livrade	1	Sainte-Livrade-sur-Lot	1015	44.39824	0.58931	381
+sainte livrade sur lot	0	Sainte-Livrade-sur-Lot	1015	44.39824	0.58931	381
+sainte lizaigne	0	Sainte-Lizaigne	1019	47.00695	2.02266	307
+sainte luce	0	Sainte-Luce	2145	14.46848	-60.92138	396
+	1	Sainte-Luce-sur-Loire	1021	47.25508	-1.48269	412
+sainte luce sur loire	0	Sainte-Luce-sur-Loire	1021	47.25508	-1.48269	412
+sainte lucie	1	Santa Lucía	115	-28.98984	-59.10076	415
+sainte lucie de moriani	1	Santa-Lucia-di-Moriani	1017	42.38212	9.52242	304
+sainte madeleine	0	Sainte-Madeleine	470	45.60008	-73.09914	329
+sainte marguerite	0	Sainte-Marguerite	1024	48.85232	2.38932	426
+	0	Sainte-Marguerite	1026	43.26196	5.40125	400
+	0	Sainte-Marguerite	1018	48.26735	6.98439	337
+	0	Sainte-Marguerite	470	46.51212	-70.93961	307
+	1	Sainte-Marguerite-sur-Duclair	1023	49.50852	0.84362	319
+sainte marguerite du lac masson	0	Sainte-Marguerite-du-Lac-Masson	470	46.03338	-74.0659	353
+sainte marguerite sur duclair	0	Sainte-Marguerite-sur-Duclair	1023	49.50852	0.84362	319
+sainte marie	0	Sainte-Marie	2732	-20.89686	55.55056	454
+	0	Sainte-Marie	2145	14.78352	-60.99227	431
+	0	Sainte-Marie	470	46.43401	-71.01168	413
+	0	Sainte-Marie	1022	47.69401	-2.00082	329
+	1	St. Marys	3632	30.73051	-81.54649	425
+	1	Sainte-Marie-aux-Chênes	1018	49.19262	6.0015	354
+	1	Sainte-Marie-de-Ré	1015	46.15023	-1.31084	345
+	1	Sainte-Marie-sur-Semois	256	49.67124	5.5638	320
+	1	Sainte-Marie-des-Champs	1023	49.6212	0.77904	320
+	1	Sainte-Marie-de-Gosse	1015	43.55	-0.23333	301
+	2	Oloron-Sainte-Marie	1015	43.19441	-0.61069	410
+	2	Pont-Sainte-Marie	1018	48.31848	4.09447	371
+	2	Port-Sainte-Marie	1015	44.25091	0.39283	329
+	2	Longueil-Sainte-Marie	1016	49.35723	2.71844	318
+sainte marie aux chenes	0	Sainte-Marie-aux-Chênes	1018	49.19262	6.0015	354
+sainte marie aux mains	1	Sainte-Marie-aux-Mines	1018	48.24649	7.18385	379
+sainte marie aux mines	0	Sainte-Marie-aux-Mines	1018	48.24649	7.18385	379
+sainte marie de gosse	0	Sainte-Marie-de-Gosse	1015	43.55	-0.23333	301
+sainte marie de re	0	Sainte-Marie-de-Ré	1015	46.15023	-1.31084	345
+sainte marie des champs	0	Sainte-Marie-des-Champs	1023	49.6212	0.77904	320
+sainte marie kerque	0	Sainte-Marie-Kerque	1016	50.89917	2.13664	316
+sainte marie plage	0	Sainte-Marie-Plage	1027	42.72498	3.03751	360
+sainte marie salome	0	Sainte-Marie-Salomé	470	45.9316	-73.49732	309
+sainte marie sur semois	0	Sainte-Marie-sur-Semois	256	49.67124	5.5638	320
+sainte marthe	0	Sainte-Marthe	1026	43.33449	5.39112	328
+sainte marthe sur le lac	0	Sainte-Marthe-sur-le-Lac	470	45.53338	-73.9325	405
+sainte martine	0	Sainte-Martine	470	45.25008	-73.79919	341
+sainte maure	0	Sainte-Maure	1018	48.34729	4.05962	322
+	1	Sainte-Maure-de-Touraine	1019	47.1113	0.62236	361
+sainte maure de touraine	0	Sainte-Maure-de-Touraine	1019	47.1113	0.62236	361
+sainte maxence	2	Pont-Sainte-Maxence	1016	49.30168	2.60467	414
+sainte maxime	0	Sainte-Maxime	1026	43.30907	6.63849	413
+sainte maxime sur mer	1	Sainte-Maxime	1026	43.30907	6.63849	413
+sainte menehould	0	Sainte-Menehould	1018	49.09008	4.89733	372
+sainte mere eglise	0	Sainte-Mère-Église	1023	49.41	-1.31726	321
+sainte monique	0	Sainte-Monique	470	48.73339	-71.84911	415
+sainte ode	0	Sainte-Ode	256	50.01723	5.51926	337
+sainte olle	2	Raillencourt-Sainte-Olle	1016	50.18333	3.16667	339
+sainte pazanne	0	Sainte-Pazanne	1021	47.10355	-1.81045	357
+sainte perpetue	0	Sainte-Perpétue	470	47.06416	-69.92935	324
+sainte petronille	0	Sainte-Pétronille	470	46.85217	-71.13419	303
+sainte radegonde	0	Sainte-Radegonde	1015	46.98333	-0.25	330
+	0	Sainte-Radegonde	1027	44.33794	2.6269	316
+	2	Baignes-Sainte-Radegonde	1015	45.38451	-0.23625	311
+sainte radegonde des pommiers	1	Sainte-Radegonde	1015	46.98333	-0.25	330
+sainte radegonde vrines	1	Sainte-Radegonde	1015	46.98333	-0.25	330
+sainte reine	1	Sainte-Reine-de-Bretagne	1021	47.44071	-2.19393	326
+sainte reine de bretagne	0	Sainte-Reine-de-Bretagne	1021	47.44071	-2.19393	326
+sainte reparade	2	Le Puy-Sainte-Réparade	1026	43.66393	5.43493	370
+sainte rose	0	Sainte-Rose	1113	16.33264	-61.6969	431
+	0	Sainte-Rose	2732	-21.12858	55.79616	385
+	1	Grande Rivière du Nord	1264	19.57744	-72.16872	395
+sainte savine	0	Sainte-Savine	1018	48.29637	4.04642	405
+sainte sigolene	0	Sainte-Sigolène	1020	45.24329	4.23343	376
+sainte solange	0	Sainte-Solange	1019	47.13628	2.55019	313
+sainte sophie	0	Sainte-Sophie	470	45.81678	-73.89919	322
+sainte soulle	0	Sainte-Soulle	1015	46.18851	-1.01588	345
+sainte suzanne	0	Sainte-Suzanne	2732	-20.90616	55.60788	439
+	0	Sainte-Suzanne	1025	47.50017	6.76775	315
+	0	Sainte-Suzanne	1021	48.09809	-0.35499	303
+sainte terre	0	Sainte-Terre	1015	44.82835	-0.11289	325
+sainte thecle	0	Sainte-Thècle	470	46.81676	-72.49911	313
+sainte therese	0	Sainte-Thérèse	470	45.63922	-73.82757	440
+sainte tulle	0	Sainte-Tulle	1026	43.78619	5.76513	353
+sainte ursule	0	Sainte-Ursule	470	46.28058	-73.02374	314
+sainte verge	0	Sainte-Verge	1015	47.00755	-0.21093	314
+saintes	0	Saintes	1015	45.74742	-0.63489	447
+	0	Saintes	256	50.70499	4.16006	345
+	2	Nieul-lès-Saintes	1015	45.76041	-0.73215	303
+saintes maries	1	Saintes-Maries-de-la-Mer	1026	43.45214	4.42913	337
+saintes maries de la mer	0	Saintes-Maries-de-la-Mer	1026	43.45214	4.42913	337
+saintfield	0	Saintfield	1040	54.46046	-5.83065	352
+sainthia	0	Sainthia	1385	23.94826	87.68045	464
+saintonge	2	Saint-Genis-de-Saintonge	1015	45.48219	-0.56832	304
+saintrelle	1	Central Falls	3653	41.89066	-71.39228	429
+saintry	1	Saintry-sur-Seine	1024	48.5964	2.49515	373
+saintry sur seine	0	Saintry-sur-Seine	1024	48.5964	2.49515	373
+saints	0	Saints	1024	48.76066	3.04645	311
+	2	All Saints	53	17.06671	-61.79303	340
+	2	Wainfleet All Saints	1038	53.1057	0.23583	324
+	2	Longpré-les-Corps-Saints	1016	50.01239	1.99287	320
+	2	Saint-Michel-des-Saints	470	46.67702	-73.91881	306
+sainyabuli	0	Sainyabuli	1733	19.25756	101.71032	413
+saio	1	Dembī Dolo	967	8.53333	34.8	479
+saioua	0	Saïoua	566	6.48535	-6.278	454
+saipan	0	Saipan	2144	15.21233	145.7545	498
+	1	Sapian	2547	11.4943	122.6027	369
+saipres	1	Cypress	3656	33.81696	-118.03729	469
+saiqyn	1	Saykhin	1705	48.85611	46.83361	368	48.86° N 46.83° E
+sair	0	Sa‘īr	2669	31.57855	35.14017	425
+sairach	1	Žiri	2961	46.04405	14.10736	356
+sairam	1	Sayram	1717	42.3025	69.75758	100
+sairang	0	Sairang	1390	23.81034	92.65226	378
+sairano	0	Sairano	1466	45.13672	9.05162	313
+saire	0	Sairé	360	-8.3275	-35.70556	405
+saireavo	1	Sarajevo	234	43.84864	18.35644	614
+sairt	1	Siirt	3490	37.9293	41.94134	506
+saisa	1	Saysa	2511	-14.93972	-74.41639	100
+saishu	1	Jeju City	1679	33.50972	126.52194	569
+saissan	1	Zaysan	1707	47.46657	84.87144	425
+saisyu	1	Jeju City	1679	33.50972	126.52194	569
+saisyu yu	1	Jeju City	1679	33.50972	126.52194	569
+sait lake	1	Pananaw	2558	5.98111	121.21472	100
+saitama	0	Saitama	1525	35.90807	139.65657	612
+	2	Misato – Saitama	1525	35.84373	139.88347	515
+saiteli	1	Kadınhanı	3458	38.23972	32.21139	419
+saitlaw	0	Sāitlaw	1390	23.97187	92.57454	404
+saito	0	Saito	1548	32.08199	131.39957	447
+saitual	0	Saitual	1390	23.68307	92.96712	407
+	1	Sāitlaw	1390	23.97187	92.57454	404
+saitz	1	Zaječí	734	48.87295	16.76646	320
+saive	0	Saive	256	50.65316	5.68517	368
+saivres	0	Saivres	1015	46.43263	-0.23682	309
+saiwaicho	2	Yanagawamachi-saiwaichō	1535	37.85	140.6	432
+saix	0	Saïx	1027	43.58109	2.18267	355
+saiyad ul ajaib	0	Saiyad-ul-ajaib	1393	28.51923	77.20352	425
+saiyan	1	Sayyān	3811	15.17177	44.32442	484
+saiyid	1	Şayād	19	36.13529	65.8297	100
+saiyid haji	1	Seyyed Tāj od Dīn	1422	38.3614	45.0382	342
+saiyid sadiq	1	Seyid Sadiq	1406	35.35278	45.86682	489
+saiyidabad	1	Seyyedābād	1427	36.74818	58.95588	373
+saiyidan shah	1	Choa Saidan Shah	2564	32.71962	72.98625	460
+saiyidpur	1	Saidpur	2570	33.74188	73.07046	418
+saizburg	1	Salzburg	144	47.79941	13.04399	520
+saizerais	0	Saizerais	1018	48.7925	6.0447	311
+saizyo	1	Saijō	1542	33.91667	133.18333	502
+saizyo chhi	1	Saijō	1542	33.91667	133.18333	502
+saj	1	Sirajganj	252	24.45771	89.70802	511
+saj su kuzan	1	Sail-sous-Couzan	1020	45.73482	3.96898	301
+saj utes	1	Say-Otes	1702	44.32787	53.53216	320
+saja	0	Sāja	1382	21.66667	81.31667	372
+	1	Sizovka	3586	45.34892	33.87669	326
+sajaah	2	Al Sajaah	12	25.31532	55.63211	473
+sajad	1	Şayād	19	36.13529	65.8297	100
+sajagaz	1	Sāyagaz	36	32.56521	67.03324	100
+sajakˌ	1	Sayaq	1706	47	77.26667	366
+sajalonga	1	Sayalonga	947	36.79819	-4.01325	314
+sajama	1	Sayama	1525	35.85295	139.41212	521
+sajambre	2	Oseja de Sajambre	959	43.13671	-5.03786	253
+sajan	0	Sajan	2776	45.84227	20.27815	322
+sajanan	1	Sejenane	3426	37.05722	9.23806	376
+sajanogorsk	1	Sayanogorsk	2846	53.09975	91.40736	470
+sajansk	1	Sayansk	2844	54.11287	102.17773	464
+	1	Sayansk	2838	54.15	91.885	360
+sajanskij	1	Sayansk	2838	54.15	91.885	360
+sajat nova	1	Sayat-Nova	83	40.07507	44.40008	338
+sajazarra	0	Sajazarra	961	42.58884	-2.96124	212
+sajbag	1	Saybag	611	37.14972	79.65833	451
+sajbruk mehnor	1	Saybrook Manor	3641	41.28538	-72.39897	303
+sajcabaja	2	San Andrés Sajcabajá	1141	15.17603	-90.9422	330
+sajda	1	Sidon	1743	33.55751	35.37148	521
+	1	Saïda	847	34.83033	0.15171	515
+sajdikove humence	0	Šajdíkove Humence	3177	48.65425	17.26762	304
+sajdzho	1	Saijō	1542	33.91667	133.18333	502
+sajdzjo	1	Saijō	1542	33.91667	133.18333	502
+sajehr	1	Thayer	3634	36.52451	-91.5382	335
+sajenas	1	Cheyenne	3666	41.13998	-104.82025	481
+sajeno	1	Cheyenne	3666	41.13998	-104.82025	481
+sajens	1	Cheyenne	3666	41.13998	-104.82025	481
+sajf riveh fols	1	Thief River Falls	3649	48.11914	-96.18115	394
+sajgechit	1	Saygeçit	3453	37.24957	35.62554	305
+sajgon	1	Ho Chi Minh City	3746	10.82302	106.62965	715
+saji dong	1	Yŏnsa-ŭp	1666	41.90806	129.01111	458
+saji sjur la lis	1	Sailly-sur-la-Lys	1016	50.6582	2.76872	360
+sajia	0	Sajia	609	28.91667	88.05	100
+sajin	1	Al Mazra‘ah	3267	32.78152	36.47838	100
+sajipanadu	0	Sajipanadu	1370	12.85398	74.99572	377
+sajipyong	1	Yŏnsa-ŭp	1666	41.90806	129.01111	458
+sajir	0	Sājir	2874	25.18251	44.59964	407
+	0	Sajir	1322	-6.5068	106.0858	100
+sajiryong	1	Yŏnsa-ŭp	1666	41.90806	129.01111	458
+sajjalonga	1	Sayalonga	947	36.79819	-4.01325	314
+sajkas	0	Šajkaš	2776	45.27315	20.09051	355
+sajkasgyorgye	1	Ðurđevo	2776	45.32591	20.06532	367
+sajkaska	1	Šajkaš	2776	45.27315	20.09051	355
+sajkaski sveti ivan	1	Šajkaš	2776	45.27315	20.09051	355
+sajkaslak	1	Lok	2776	45.21583	20.21222	318
+sajkasszentivan	1	Šajkaš	2776	45.27315	20.09051	355
+sajkhan	1	Hüremt	2132	48.66306	102.62278	100
+sajkhin	1	Saykhin	1705	48.85611	46.83361	368	48.86° N 46.83° E
+	1	Saykhin	1705	48.81441	46.76946	100	48.81° N 46.77° E
+sajkston	1	Sikeston	3634	36.87672	-89.58786	422
+sajksvil	1	Sykesville	3626	39.37371	-76.96776	365
+sajksvill	1	Sykesville	3626	39.37371	-76.96776	365
+sajkˌyn	1	Saykhin	1705	48.85611	46.83361	368	48.86° N 46.83° E
+sajla	1	Saylac	3215	11.3539	43.4731	427
+sajler siti	1	Siler City	3636	35.72347	-79.46224	392
+sajlom springs	1	Siloam Springs	3630	36.18814	-94.5405	421
+sajlorsburg	1	Saylorsburg	3639	40.89565	-75.32352	306
+sajlorvill	1	Saylorville	3648	41.6786	-93.62966	352
+sajlts	1	Siletz	3665	44.72178	-123.92011	309
+sajmonton lejk	1	Simonton Lake	3622	41.75422	-85.975	367
+sajnan	1	Sejenane	3426	37.05722	9.23806	376
+sajnin	1	Sakhnīn	1331	32.86506	35.29771	453
+sajnjabuli	1	Sainyabuli	1733	19.25756	101.71032	413
+sajnovshchina	1	Sakhnovshchyna	3598	49.15022	35.87268	385
+sajnshand	1	Saynshand	2127	44.88239	110.11631	430
+sajobabony	0	Sajóbábony	1271	48.16667	20.73333	349
+sajod	1	Şayād	19	36.13529	65.8297	100
+sajogaz	1	Sāyagaz	36	32.56521	67.03324	100
+sajokaza	0	Sajókaza	1271	48.28333	20.58333	354
+sajokazinc	1	Kazincbarcika	1271	48.25	20.63333	451
+sajolad	0	Sajólád	1271	48.04027	20.90247	348
+sajomezo	1	Poienile Izei	2771	47.7	24.11667	301
+sajooeroes	0	Sajóörös	1271	47.95	21.03333	308
+sajooros	0	Sajóörös	1271	47.95	21.03333	308
+sajopetri	0	Sajópetri	1271	48.03512	20.88791	316
+sajosset	1	Syosset	3645	40.82621	-73.50207	428
+sajoszentpeter	0	Sajószentpéter	1271	48.21667	20.71667	407
+sajoszoged	0	Sajószöged	1271	47.95	21	336
+sajotodejl	1	Sciotodale	3627	38.7548	-82.86878	304
+sajovamos	0	Sajóvámos	1271	48.18171	20.83149	335
+sajovarkony	1	Ózd	1271	48.21667	20.3	448
+sajpan	1	Saipan	2144	15.21233	145.7545	498
+sajpres	1	Cypress	3656	33.81696	-118.03729	469
+sajpres kvorters	1	Cypress Quarters	3621	27.25199	-80.81395	309
+sajpres lejk	1	Cypress Lake	3621	26.53813	-81.89925	407
+sajpress	1	Cypress	3656	33.81696	-118.03729	469
+sajpress gardens	1	Cypress Gardens	3621	27.99391	-81.69008	395
+sajpress khills	1	Cypress Hills	3645	40.67705	-73.89125	444
+sajpress kvorters	1	Cypress Quarters	3621	27.25199	-80.81395	309
+sajpress lejk	1	Cypress Lake	3621	26.53813	-81.89925	407
+sajpress viladzh	1	Cypress Village	3656	33.68787	-117.75916	368
+sajpris kvarters	1	Cypress Quarters	3621	27.25199	-80.81395	309
+sajpris lejk	1	Cypress Lake	3621	26.53813	-81.89925	407
+sajprus	1	Cypress	3656	33.81696	-118.03729	469
+sajr	1	Sayre	3639	41.97896	-76.5155	374
+	1	Sayre	3638	35.29116	-99.6401	368
+sajram	1	Sayram	1717	42.3025	69.75758	100
+sajrensester	1	Cirencester	1038	51.71927	-1.97145	431
+sajrevill dzhankshen	1	Sayreville Junction	3637	40.46538	-74.33043	463
+sajrunsestur	1	Cirencester	1038	51.71927	-1.97145	431
+sajteny	1	Şeitin	2746	46.1	20.85	347
+sajtin	1	Şeitin	2746	46.1	20.85	347
+sajula	1	Sayula	2288	19.88372	-103.60073	443
+sajula de aleman	1	Sayula de Alemán	2271	17.88191	-94.95986	415
+sajulilja	1	Sayulilla	2295	22.43885	-105.39072	336
+sajulita	1	Sayulita	2295	20.86651	-105.43945	336
+sajur	0	Sājūr	1331	32.94285	35.34161	363
+	1	Sahurs	1023	49.35863	0.94256	306
+sajvill	1	Sayville	3645	40.73593	-73.08206	423
+sajwr	1	Sājūr	1331	32.94285	35.34161	363
+sajzi	1	Sagzī	1428	32.6907	52.1243	371
+sajөtec	1	Say-Otes	1702	44.32787	53.53216	320
+sak	1	Sauðárkrókur	1449	65.74611	-19.63944	342
+	2	Lom Sak	3368	16.77983	101.24225	424
+	2	Lan Sak	3333	15.45289	99.57606	414
+	2	Don Sak	3314	9.31676	99.69184	409
+sak lek	0	Sak Lek	3349	16.50528	100.47103	100
+sak mun khi	1	Shimen	3552	25.29035	121.56623	410
+sak sampov	0	Sak Sampov	1613	11.45777	104.85942	354
+sak siti	1	Sac City	3648	42.4222	-94.98971	333
+sak tang khi	1	Shiding	3552	24.99301	121.65546	387
+saka	0	Saka	1540	34.33333	132.51667	412
+	2	Lan Saka	3316	8.37097	99.80564	100
+saka cho	1	Saka	1540	34.33333	132.51667	412
+sakaba	0	Sakaba	2353	11.06513	5.5961	100
+	1	Sacaba	351	-17.39799	-66.03825	526
+	1	Sahcaba	2278	20.79174	-89.18138	329
+sakado	0	Sakado	1525	35.95694	139.38889	500
+sakado chhi	1	Sakado	1525	35.95694	139.38889	500
+sakae	0	Sakae	1547	35.17045	136.90753	373
+	0	Sakae	1545	36.9876	138.57742	322
+	1	Sakaiminato	1517	35.53774	133.23094	456
+	1	Ajiki	1544	35.83333	140.23333	430
+	2	Ban Khlong Sakae	3357	13.73131	100.62217	335
+	2	Thap Sakae	3318	11.49964	99.6217	100
+sakae saeng	2	Kham Sakae Saeng	3347	15.33221	102.17278	404
+sakaeo	1	Sa Kaeo	3370	13.81411	102.07222	445
+sakahogi	0	Sakahogi	1518	35.42666	136.98546	391
+sakahouo	1	Sakaouo	570	6.46381	-5.69083	376
+sakai	0	Sakai	1534	34.58216	135.46653	592
+	0	Sakai	1519	36.1473	136.19408	496
+	0	Sakai	1521	36.1	139.8	438
+	0	Sakai	1537	34.95535	133.9117	412
+	0	Sakai	1509	35.35323	139.21012	397
+	0	Sakai	1528	35.70571	139.54381	389
+	1	Sakaiminato	1517	35.53774	133.23094	456
+	1	Sakai-nakajima	1526	36.26667	139.25	450
+	1	Saky	3586	45.13424	33.59996	445
+	1	Sakaki	1545	36.46667	138.18333	418
+sakai nakajima	0	Sakai-nakajima	1526	36.26667	139.25	450
+sakaide	1	Sakaidechō	1511	34.32278	133.8356	476
+sakaide cho	1	Sakaidechō	1511	34.32278	133.8356	476
+sakaidecho	0	Sakaidechō	1511	34.32278	133.8356	476
+sakaiminatas	1	Sakaiminato	1517	35.53774	133.23094	456
+sakaiminato	0	Sakaiminato	1517	35.53774	133.23094	456
+sakaiminato chhi	1	Sakaiminato	1517	35.53774	133.23094	456
+sakaj minato	1	Sakaiminato	1517	35.53774	133.23094	456
+sakaka	1	Sakakah	2873	29.96974	40.20641	511
+sakakah	0	Sakakah	2873	29.96974	40.20641	511
+sakaki	0	Sakaki	1545	36.46667	138.18333	418
+sakakita	0	Sakakita	1545	36.42567	138.01661	362
+sakakojuka	1	Zacacoyuca	2270	18.25057	-99.52776	319
+sakakuautla	1	Zacacuautla	2273	20.21586	-98.22885	312
+sakala	1	Sarhala	577	8.41789	-6.17147	376
+sakalaka	1	Zacalaca	2279	20.0624	-88.59606	301
+sakalakhti	1	Sahalahti	984	61.4746	24.32652	333
+sakalapie	1	Saclepea	1781	6.9625	-8.84056	432
+sakalum	1	Sacalum	2278	20.49647	-89.59033	357
+sakalun	1	Sacalum	2278	20.49647	-89.59033	357
+sakamensk	1	Zakamensk	2849	50.37627	103.28706	409
+sakamikstle	1	Zacamixtle	2271	21.24759	-97.72191	310
+sakamoto	0	Sakamoto	1553	37.91667	140.9	408
+sakampa	1	Sacaba	351	-17.39799	-66.03825	526
+sakamulpa	1	Zacamulpa	2269	19.35668	-99.3304	385
+	1	Zacamulpa	2273	20.00583	-99.25694	302
+sakamulpa tlalmimilolpan	1	Zacamulpa Tlalmimilolpan	2269	19.3886	-99.4458	325
+sakan jurt	1	Zakan-Yurt	2794	43.26224	45.42307	369
+sakango	1	Zacango	2269	18.95611	-99.69806	356
+sakanoue	0	Sakanoue	1551	41.91506	140.28757	356
+sakaola	1	Zacaola	2272	18.88099	-97.84762	345
+sakaou	1	Sakaouo	570	6.46381	-5.69083	376
+sakaoue	1	Shakawe	438	-18.36536	21.84219	403
+sakaouo	0	Sakaouo	570	6.46381	-5.69083	376
+sakapa	1	Zacapa	1142	14.96867	-89.52732	478
+sakapala	1	Zacapala	2272	18.59415	-98.06583	303
+sakapalko	1	Zacapalco	2277	18.63917	-98.95944	324
+sakapechpan	1	Zacapechpan	2272	19.05441	-98.35109	384
+sakapoastla	1	Zacapoaxtla	2272	19.87271	-97.58899	392
+sakapu	1	Zacapu	2294	19.81523	-101.79198	470
+sakapuato	1	Zacapuato	2270	18.66871	-100.60664	327
+sakar	1	Sakgar	3412	38.43158	56.39387	311
+sakar chaga	1	Sakarçäge	3416	37.66351	61.66007	408
+sakara	2	Zeda Sakara	1051	42.1439	43.06559	332
+sakara verkhnyaya	1	Zeda Sakara	1051	42.1439	43.06559	332
+sakaraha	0	Sakaraha	1978	-22.9	44.53333	434
+sakaray	1	Sakaraha	1978	-22.9	44.53333	434
+sakarcaege	0	Sakarçäge	3416	37.66351	61.66007	408
+sakarcage	0	Sakarçäge	3416	37.66351	61.66007	408
+sakarchage	1	Sakarçäge	3416	37.66351	61.66007	408
+sakardzhkhage	1	Sakarçäge	3416	37.66351	61.66007	408
+sakari	1	Sakrī	1382	22.1054	82.08209	411
+sakaridani	0	Sakaridani	1540	34.27	132.91667	386
+sakarja	1	Adapazarı	3526	40.78056	30.40333	546
+sakarkaya	0	Sakarkaya	3481	37.64514	37.40378	303
+sakarkaya koyu	1	Sakarkaya	3481	37.64514	37.40378	303
+sakartvelos kheoba	1	K’olkhida	1053	43.25778	40.28766	349
+sakarya	1	Adapazarı	3526	40.78056	30.40333	546
+sakaryaakhisar	1	Pamukova	3526	40.5081	30.16732	417
+sakaryaakhisari	1	Pamukova	3526	40.5081	30.16732	417
+sakaryahisar	1	Pamukova	3526	40.5081	30.16732	417
+sakasonapan	1	Zacazonapan	2269	19.07354	-100.25668	347
+sakasso	1	Sakassou	567	7.45462	-5.29263	423
+sakassou	0	Sakassou	567	7.45462	-5.29263	423
+	1	Toumodi Sakassou	567	7.39866	-5.56448	350
+	2	Yakpabo-Sakassou	573	6.92752	-4.8869	317
+	2	Ngata Sakassou	567	7.82411	-5.06684	312
+	2	Kouadio-Sakassou	567	7.48224	-5.57569	312
+	2	Tano Sakassou	567	7.46587	-5.09067	301
+sakassou toumodi	1	Toumodi Sakassou	567	7.39866	-5.56448	350
+sakassu	1	Sakassou	567	7.45462	-5.29263	423
+	1	Toumodi Sakassou	567	7.39866	-5.56448	350
+sakat	1	Blerim	78	42.16056	20.19194	100
+sakat kullumbri	1	Blerim	78	42.16056	20.19194	100
+sakata	0	Sakata	1514	38.91667	139.855	500
+	1	Jakarta	1306	-6.21462	106.84513	723
+sakata chhi	1	Sakata	1514	38.91667	139.855	500
+sakatal	1	Zacatal	2275	16.93982	-95.20312	306
+sakataly	1	Zaqatala	192	41.6316	46.64479	451
+sakate	1	Sakaidechō	1511	34.32278	133.8356	476
+sakate kolorado	1	Zacate Colorado	2271	20.49771	-97.52534	360
+sakate kolorado segundo fraternidad	1	Zacate Colorado Segundo (Fraternidad)	2271	18.68333	-95.97111	304
+sakatekas	1	Zacatecas	2289	22.76843	-102.58141	511
+sakatekoluka	1	Zacatecoluca	3250	13.50872	-88.87017	460
+sakatepek	1	Zacatepec	2272	19.26631	-97.5328	401
+	1	Zacatepec	2275	16.76369	-97.99028	369	Santa María Zacatepec
+	1	Zacatepec	2275	17.16005	-95.91455	333	Santiago Zacatepec
+sakatepek de idalgo	1	Zacatepec de Hidalgo	2277	18.65337	-99.19117	433
+sakati	1	Blerim	78	42.16056	20.19194	100
+sakatla	1	Zacatla	2271	19.00554	-97.13512	326
+sakatlan	1	Zacatlán	2272	19.9355	-97.96125	453
+sakaton	1	Sacaton	3655	33.07672	-111.7393	343
+sakatonal de khuares	1	Zacatonal de Juárez	2274	17.27097	-92.79936	314
+sakatula	1	Zacatula	2270	18.00733	-102.1784	312
+sakavain	1	Sacavém	2672	38.79202	-9.10801	425
+sakavem	1	Sacavém	2672	38.79202	-9.10801	425
+sakaven	1	Sacavém	2672	38.79202	-9.10801	425
+sakavena	1	Sacavém	2672	38.79202	-9.10801	425
+sakavenas	1	Sacavém	2672	38.79202	-9.10801	425
+sakavi	1	Mercimekkale	3487	38.92945	41.50325	100
+sakaw	0	Sakaw	468	53.44028	-113.43056	332
+sakawa	0	Sakawa	1516	33.50744	133.28478	412
+	1	Sacaba	351	-17.39799	-66.03825	526
+sakawa cho	1	Sakawa	1516	33.50744	133.28478	412
+sakcagoez	0	Sakçagöz	3468	37.17152	36.91632	359
+sakcagoz	0	Sakçagöz	3468	37.17152	36.91632	359
+sakcagoze	1	Sakçagöz	3468	37.17152	36.91632	359
+sakcagozu	1	Sakçagöz	3468	37.17152	36.91632	359
+sakchu	1	Sakchu-ŭp	1658	40.38944	125.04667	426
+sakchu up	0	Sakchu-ŭp	1658	40.38944	125.04667	426
+sake	0	Sake	485	-1.57386	29.04339	423
+sakegawa	1	Sado	1514	38.79842	140.21994	359
+saken seifullin	1	Zharyk	1706	48.85692	72.83598	347
+saken seyfullin	1	Zharyk	1706	48.85692	72.83598	347
+sakete	0	Sakété	327	6.73618	2.65866	464
+saketi	0	Saketi	1322	-6.401	105.992	100
+sakez	1	Saqqez	1423	36.24992	46.2735	522
+sakezabad	1	Saggez Ābād	1429	35.77326	49.93691	374
+sakezo	1	Saqqez	1423	36.24992	46.2735	522
+sakgar	0	Sakgar	3412	38.43158	56.39387	311
+sakhab	1	Saḩāb	1499	31.87032	36.00479	460
+sakhalinsk	2	Yuzhno-Sakhalinsk	2857	46.9543	142.73559	530
+sakhalinskiy	2	Aleksandrovsk-Sakhalinskiy	2857	50.89632	142.16337	408
+sakhalyan	1	Heihe	638	50.24413	127.49016	535
+sakhangyi	1	Sa Khan Gyi	2102	17.12323	96.22	333
+sakharanpur	1	Sahāranpur	1366	29.9679	77.54522	569
+sakharkherda	0	Sakharkherda	1369	20.20563	76.39756	417
+sakharna	1	Saharna	1927	47.69107	28.97458	338
+sakharna golovka	1	Sakharna Holovka	3612	44.58362	33.64383	362
+sakharna holovka	0	Sakharna Holovka	3612	44.58362	33.64383	362
+sakharnaja golovka	1	Sakharna Holovka	3612	44.58362	33.64383	362
+sakharovo	0	Sakharovo	2777	56.89949	36.05015	358
+sakharsa	1	Saharsa	1376	25.87498	86.59611	519
+sakhaspur	1	Sahaspur	1366	29.12125	78.62273	439
+sakhbuz	1	Shahbuz	164	39.40722	45.57389	366
+sakhe bataar	1	Haylaastay	2130	46.77076	113.88248	100
+sakhinbej	1	Şahinbey	3468	37.04836	37.34371	100	37.05° N 37.34° E
+sakhipur	0	Sakhipur	249	24.31988	90.16943	461
+sakhival	1	Sahiwal	2564	30.66595	73.10186	573	Sahiwal District
+sakhivale	1	Sahiwal	2564	31.97386	72.33109	537	Sargodha District
+sakhnin	0	Sakhnīn	1331	32.86506	35.29771	453
+sakhnivci	1	Sakhnivtsi	3603	49.97105	26.85348	100
+sakhnivtsi	0	Sakhnivtsi	3603	49.97105	26.85348	100
+sakhnoushchyna	1	Sakhnovshchyna	3598	49.15022	35.87268	385
+sakhnovchtchyna	1	Sakhnovshchyna	3598	49.15022	35.87268	385
+sakhnovshchina	1	Sakhnovshchyna	3598	49.15022	35.87268	385
+sakhnovshchyna	0	Sakhnovshchyna	3598	49.15022	35.87268	385
+sakhnovshhina	1	Sakhnovshchyna	3598	49.15022	35.87268	385
+sakhnovsxina	1	Sakhnovshchyna	3598	49.15022	35.87268	385
+sakhnovtsy	1	Sakhnivtsi	3603	49.97105	26.85348	100
+sakhon	2	Samut Sakhon	3388	13.54753	100.27362	480
+	2	Si Sakhon	3361	6.23137	101.50048	100
+sakhon nakhon	1	Sakon Nakhon	3359	17.16116	104.14725	488
+sakhra	1	Şakhrah	1503	32.37087	35.84267	403
+sakhrah	0	Şakhrah	1503	32.37087	35.84267	403
+sakht sar	1	Rāmsar	1419	36.91796	50.64802	456
+sakhuarita	1	Sahuarita	3655	31.95758	-110.95565	441
+saki	0	Saki	2378	8.66762	3.39393	525
+	0	Saki	1529	34.29776	136.39308	389
+	1	Sheki	211	41.19194	47.17056	484
+	1	Saky	3586	45.13424	33.59996	445
+sakiai	0	Šakiai	1810	54.95339	23.04779	370
+sakiare	0	Sakiaré	569	5.38051	-6.64379	359
+sakib	0	Sakib	1501	32.28431	35.80909	406
+sakib el salam	1	Segev Shalom	1334	31.19918	34.83956	422
+sakiet ed daier	0	Sakiet ed Daier	3440	34.79435	10.80617	510
+sakiet ed dair	1	Sakiet ed Daier	3440	34.79435	10.80617	510
+sakiet ez zit	0	Sakiet ez Zit	3440	34.80194	10.76361	500
+sakiet sidi youssef	0	Sakiet Sidi Youssef	3435	36.22292	8.35547	381
+sakiet sidi youssof	1	Sakiet Sidi Youssef	3435	36.22292	8.35547	381
+sakit	0	Sakīt	1366	27.43463	78.77903	389
+sakita	1	Bungku	1312	-2.5471	121.972	441
+sakits kharbor	1	Sackets Harbor	3645	43.94617	-76.11909	318
+sakiu	1	Šakiai	1810	54.95339	23.04779	370
+sakiz	1	Saqqez	1423	36.24992	46.2735	522
+	1	Chios	1129	38.36875	26.13718	438
+sakizagaci	1	Yeşilköy	3453	36.67449	35.49263	318
+sakkasanna	1	Succasunna	3637	40.86843	-74.64044	396
+sakkimangalam	0	Sakkimangalam	1363	9.88119	78.19245	404
+sakkiz	1	Saqqez	1423	36.24992	46.2735	522
+sakkyryr	1	Batagay-Alyta	2851	67.7986	130.40363	322
+sakla	1	Saclas	1024	48.35845	2.12349	327
+saklamanton	1	Saclamantón	2274	16.78833	-92.635	313
+saklape	1	Saclepea	1781	6.9625	-8.84056	432
+saklaspur	1	Sakleshpur	1370	12.94119	75.78467	440
+sakle	1	Saclay	1024	48.7326	2.16923	349
+sakleshpur	0	Sakleshpur	1370	12.94119	75.78467	440
+sakmanni parao	1	Tsamkanī	23	33.80298	69.81671	100
+sakmara	0	Sakmara	2827	51.98438	55.3338	366
+sakmora	1	Sakmara	2827	51.98438	55.3338	366
+saknepalli	0	Saknepalli	1367	18.92862	79.45712	451
+saknin	1	Sakhnīn	1331	32.86506	35.29771	453
+sako	1	Saky	3586	45.13424	33.59996	445
+	1	Saco	3643	43.50092	-70.44283	428
+sakoalko de torres	1	Zacoalco de Torres	2288	20.22627	-103.56981	426
+sakoalpan	1	Zacoalpan	2270	16.74317	-98.28827	369
+sakobosubani	1	Tsnori	1056	41.618	45.979	368
+sakol	1	Sakon Nakhon	3359	17.16116	104.14725	488
+sakol nagorn	1	Sakon Nakhon	3359	17.16116	104.14725	488
+sakol nakorn	1	Sakon Nakhon	3359	17.16116	104.14725	488
+sakolau padljaski	1	Sokołów Podlaski	2572	52.40677	22.25307	426
+sakoli	0	Sākoli	1369	21.08705	79.99145	417
+sakoma	1	Sacomã	373	-23.63083	-46.59817	512
+sakon nakawn	1	Sakon Nakhon	3359	17.16116	104.14725	488
+sakon nakhaun	1	Sakon Nakhon	3359	17.16116	104.14725	488
+sakon nakhon	0	Sakon Nakhon	3359	17.16116	104.14725	488
+sakon nakkhon	1	Sakon Nakhon	3359	17.16116	104.14725	488
+sakon nakorn	1	Sakon Nakhon	3359	17.16116	104.14725	488
+sakor	2	Botum Sakor	1623	11.1872	103.47117	100
+sakosch	1	Sacoșu Mare	2767	45.58503	21.72958	309
+sakota	0	Sakota	570	5.90378	-5.19264	307
+	1	Sek’ot’a	971	12.63056	39.03472	470
+sakotan	1	Boshnyakovo	2857	49.65108	142.17612	318
+sakoua	1	Sahoua	569	5.06191	-6.25997	432
+sakouelle	0	Sakouéllé	571	9.22978	-6.01903	341
+sakoun kaha	1	Sékonkaha	571	9.90482	-5.82072	306
+sakpele	1	Sakouéllé	571	9.22978	-6.01903	341
+sakpenwa	1	Saakpenwa	2383	4.71677	7.263	100
+sakpouele	1	Sakouéllé	571	9.22978	-6.01903	341
+sakra	0	Sakra	1305	-8.6831	116.462	100
+sakramenta	1	Sacramento	3656	38.58157	-121.4944	572
+sakramentas	1	Sacramento	3656	38.58157	-121.4944	572
+sakramento	1	Sacramento	3656	38.58157	-121.4944	572
+	1	Sacramento	2285	27.00264	-101.72463	336
+sakramento koloniyasi	1	Colonia del Sacramento	3674	-34.46262	-57.83976	451
+sakraments	1	Sacramento	3656	38.58157	-121.4944	572
+sakramentu	1	Sacramento	378	-19.86528	-47.44	443
+sakraminto	1	Sacramento	3656	38.58157	-121.4944	572
+sakran	0	Sakran	2568	25.06369	66.95828	437
+sakrand	0	Sakrand	2566	26.13845	68.27444	486
+sakrano	1	Sakrand	2566	26.13845	68.27444	486
+sakrawat	2	Nangli Sakrawat	1393	28.62169	76.9923	428
+sakre	0	Sakré	565	5.68166	-7.39172	368
+sakreb	1	Zagreb	1245	45.81444	15.97798	612
+sakri	0	Sakri	1369	20.99104	74.31475	434
+	0	Sakrī	1382	22.1054	82.08209	411
+sakripie	1	Saclepea	1781	6.9625	-8.84056	432
+sakriple	1	Saclepea	1781	6.9625	-8.84056	432
+sakro	2	Mirpur Sakro	2566	24.54692	67.62797	392
+saks	0	Saks	3617	33.69871	-85.83969	403
+saksagan	1	Saksahan	3588	48.3442	33.84175	342
+saksahan	0	Saksahan	3588	48.3442	33.84175	342
+saksan jaanila	1	Yanino-1	2826	59.94808	30.55914	365
+saksapago	1	Saxapahaw	3636	35.94736	-79.32196	322
+saksapakhav	1	Saxapahaw	3636	35.94736	-79.32196	322
+saksaulskaya	1	Saksaul’skiy	1708	47.08152	61.15239	397
+saksaulskij	1	Saksaul’skiy	1708	47.08152	61.15239	397
+saksaulskiy	0	Saksaul’skiy	1708	47.08152	61.15239	397
+saksaulskoye	1	Saksaul’skiy	1708	47.08152	61.15239	397
+saksauly	1	Saksaul’skiy	1708	47.08152	61.15239	397
+saksi	1	Sachse	3618	32.97623	-96.59527	439
+sakskjobing	1	Sakskøbing	767	54.7997	11.62599	366
+sakskobing	0	Sakskøbing	767	54.7997	11.62599	366
+sakson	1	Saxon	3628	34.96123	-81.96733	354
+saksonburg	1	Saxonburg	3639	40.75395	-79.81005	318
+saktasanala	0	Saktasanala	1378	22.78736	70.8033	376
+sakti	0	Saktī	1382	22.02662	82.96091	434
+saku	0	Saku	1545	36.21667	138.48333	500
+	0	Saku	899	59.30354	24.66382	366
+saku chhi	1	Saku	1545	36.21667	138.48333	500
+saku kommune	1	Saku	899	59.30354	24.66382	366
+saku pairish	1	Saku	899	59.30354	24.66382	366
+saku parish	1	Saku	899	59.30354	24.66382	366
+saku vald	1	Saku	899	59.30354	24.66382	366
+sakua	0	Sakua	570	6.01418	-5.91965	303
+sakualpa	1	Zacualpa	2274	15.16831	-92.62694	304
+sakualpan	1	Zacualpan	2295	21.24808	-105.1658	369
+	1	Zacualpan	2269	18.71896	-99.7759	347
+	1	Zacualpan	2270	17.08933	-100.3264	340
+	1	Zacualpan	2296	19.3637	-103.82331	328
+	1	Zacualpan	2271	20.43332	-98.3483	281
+sakualpan de amilpas	1	Zacualpan de Amilpas	2277	18.78389	-98.76583	354
+sakualtipan	1	Zacualtipán	2273	20.64538	-98.654	436
+sakualtipanito	1	Zacualtipanito	2273	21.15381	-98.79943	318
+sakuho	1	Takanomachi	1545	36.16518	138.48301	401
+sakula	1	Sakule	2776	45.14667	20.48619	336
+sakule	0	Sakule	2776	45.14667	20.48619	336
+sakulia	1	Saq’ulia	1051	42.13674	42.55377	327
+sakulie	1	Saq’ulia	1051	42.13674	42.55377	327
+sakulka	1	Sokółka	2577	53.40715	23.50228	428
+sakulya	1	Saq’ulia	1051	42.13674	42.55377	327
+sakumona	0	Sakumona	1081	5.62135	-0.05193	452
+sakumono estates	1	Sakumona	1081	5.62135	-0.05193	452

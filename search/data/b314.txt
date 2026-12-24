@@ -1,0 +1,1140 @@
+#9b12d0181f73
+san ramon de la nueva oranas	1	San Ramón de la Nueva Orán	134	-23.13705	-64.32426	494
+san ramon triquis	2	Colonia Lomas de San Ramón (Triquis)	2293	30.70167	-116.00278	358
+san raymundo	1	San Raimundo	1143	14.76462	-90.59493	394
+san raymundo jalpam	1	San Raymundo Jalpan	2275	16.97064	-96.75648	328
+san raymundo jalpan	0	San Raymundo Jalpan	2275	16.97064	-96.75648	328
+san remigio	0	San Remigio	2550	11.0809	123.9381	358
+	0	San Remigio	2556	6.92306	125.77583	333
+	0	San Remigio	2547	10.83278	122.0875	100
+san remo	0	San Remo	155	-33.21469	151.52102	334
+	0	San Remo	156	-38.52547	145.37616	311
+	1	Sanremo	1465	43.81725	7.7772	467
+san ricardo	0	San Ricardo	2549	15.5959	120.9727	340
+	0	San Ricardo	2546	9.9128	125.2767	100
+san roberto	0	San Roberto	1456	38.21114	15.73594	251
+san rocco	0	San Rocco	1470	43.82316	10.86121	364
+	0	San Rocco	1467	44.39653	7.4723	308
+	0	San Rocco	1471	42.24294	14.12891	285
+	0	San Rocco	1466	45.00945	9.16191	243
+	1	Marina di Grosseto	1470	42.71908	10.98138	333
+	2	Nave San Rocco	1468	46.16771	11.10508	303
+	2	Adrara San Rocco	1466	45.71578	9.95906	291
+san rocco al porto	0	San Rocco al Porto	1466	45.08197	9.69717	346
+san rogue	1	San Roque	2550	10.0919	124.32262	341	Bohol
+san rok	1	San Roque	115	-28.57385	-58.7095	100
+san roke	1	San Roque	2286	20.59897	-101.34126	375
+	1	San Roque	2275	15.78682	-96.46342	319
+	1	San Roque	2269	19.48028	-99.96056	311
+san roke de montes	1	San Roque de Montes	2286	21.01	-101.81083	327
+san roke de torres	1	San Roque de Torres	2286	20.97105	-101.85299	315
+san roke du piku	1	São Roque do Pico	2689	38.51631	-28.30752	357
+san roman	0	San Román	962	42.86932	-7.06261	330
+	1	San Ramón	2508	-11.12417	-75.35733	417
+	1	San Roman Village	464	16.65281	-88.47416	334
+	1	San Román de Hornija	959	41.48131	-5.28454	265
+	2	Peraleda de San Román	948	39.7413	-5.38726	255
+san roman de cameros	0	San Román de Cameros	961	42.23255	-2.47436	221
+san roman de hornija	0	San Román de Hornija	959	41.48131	-5.28454	265
+san roman de kameros	1	San Román de Cameros	961	42.23255	-2.47436	221
+san roman de la cuba	0	San Román de la Cuba	959	42.26257	-4.85724	207
+san roman de la hornija	1	San Román de Hornija	959	41.48131	-5.28454	265
+san roman village	0	San Roman Village	464	16.65281	-88.47416	334
+san romano	0	San Romano	1470	43.68922	10.769	309	Province of Pisa
+	0	San Romano	1470	44.17044	10.34618	247	Provincia di Lucca
+	1	Saint-Roman	1905	43.7489	7.43423	318
+san romano in garfagnana	0	San Romano in Garfagnana	1470	44.16945	10.3469	316
+san roque	0	San Roque	947	36.20983	-5.38452	447
+	0	San Roque	132	-33.02887	-68.59729	401
+	0	San Roque	644	6.48511	-75.0196	375
+	0	San Roque	2286	20.59897	-101.34126	375
+	0	San Roque	2549	15.00946	120.93831	369	Province of Bulacan
+	0	San Roque	2559	13.2837	123.7422	367	13.28° N 123.74° E
+	0	San Roque	2546	11.05	125.01667	345	Province of Leyte
+	0	San Roque	2550	10.0919	124.32262	341	Bohol
+	0	San Roque	2559	13.15472	123.75417	336	13.15° N 123.75° E
+	0	San Roque	2559	12.7393	124.0839	335	Province of Sorsogon
+	0	San Roque	2549	15.26146	120.65183	334	Province of Pampanga
+	0	San Roque	2550	10.6043	123.7441	334	Province of Cebu
+	0	San Roque	2275	15.78682	-96.46342	319
+	0	San Roque	2269	19.48028	-99.96056	311
+	0	San Roque	2546	12.53333	124.86667	100	Province of Northern Samar
+	0	San Roque	115	-28.57385	-58.7095	100
+	0	San Roque	873	-3.72748	-79.66866	100
+	0	San Roque	882	0.30201	-78.23332	100
+	1	Carpinteria	3656	34.39888	-119.51846	414
+	1	San Roque Dau First	2549	14.97711	120.57688	398
+	1	Sampaloc	2557	14.1627	121.6396	383	Province of Quezon
+	1	São Roque do Pico	2689	38.51631	-28.30752	357
+	1	San Roque de Torres	2286	20.97105	-101.85299	315
+san roque dau	1	San Roque Dau First	2549	14.97711	120.57688	398
+san roque dau first	0	San Roque Dau First	2549	14.97711	120.57688	398
+san roque dau primero	1	San Roque Dau First	2549	14.97711	120.57688	398
+san roque de montes	0	San Roque de Montes	2286	21.01	-101.81083	327
+san roque de torres	0	San Roque de Torres	2286	20.97105	-101.85299	315
+san roque el prieto	2	Fracción San Roque (El Prieto)	2269	19.68722	-99.17222	309
+san rosa	1	Santa Rosa	879	-1.28199	-78.66371	100
+san rubertu	1	San Roberto	1456	38.21114	15.73594	251
+san rufo	0	San Rufo	1461	40.43451	15.46366	283
+san rufu	1	San Rufo	1461	40.43451	15.46366	283
+san saba	0	San Saba	3618	31.19572	-98.7181	348
+	0	San Saba	1469	41.8764	12.49497	323
+san sadurnino	0	San Sadurniño	962	43.53333	-8.06667	100
+san sai	0	San Sai	3322	18.84792	99.04508	100
+san sai hluang	1	San Sai	3322	18.84792	99.04508	100
+san sai luang	1	San Sai	3322	18.84792	99.04508	100
+san saiv	1	San Sai	3322	18.84792	99.04508	100
+san salbador	1	San Salvador	3254	13.68935	-89.18718	602
+san salvado	1	San Salvador	3254	13.68935	-89.18718	602
+san salvador	0	San Salvador	3254	13.68935	-89.18718	602
+	0	San Salvador	117	-31.62494	-58.50517	407
+	0	San Salvador	2547	11.00278	122.83528	345
+	0	San Salvador	2273	20.28492	-99.01497	303
+	0	San Salvador	959	41.6206	-5.08713	100
+	0	San Salvador	2503	-13.49223	-71.77847	100
+	1	Mbanza Kongo	102	-6.26667	14.23833	517
+	1	Fene	962	43.45	-8.15	415
+	1	Bergondo	962	43.31667	-8.23333	381
+	1	Atoyatempan	2272	18.81925	-97.9139	379
+	1	Lama	962	42.4	-8.43333	346
+	1	San Salvador el Verde	2272	19.27002	-98.51648	344
+	1	Acajete	2271	19.58646	-97.00995	322
+	1	El Salvador	2289	24.52062	-100.86743	301
+	1	Poio	962	42.42929	-8.66075	100	42.43° N 8.66° W
+san salvador acajete	1	Acajete	2271	19.58646	-97.00995	322
+san salvador atenco	0	San Salvador Atenco	2269	19.5517	-98.91867	423
+san salvador atenko	1	San Salvador Atenco	2269	19.5517	-98.91867	423
+san salvador cuauhtenco	0	San Salvador Cuauhtenco	2280	19.19276	-99.08983	414
+san salvador de chuchujus	1	San Salvador de Jujuy	124	-24.1928	-65.29342	541
+san salvador de jujuy	0	San Salvador de Jujuy	124	-24.1928	-65.29342	541
+san salvador de khukhuj	1	San Salvador de Jujuy	124	-24.1928	-65.29342	541
+san salvador de quije	0	San Salvador de Quije	2511	-13.96843	-73.73458	256
+san salvador de xuxuy	1	San Salvador de Jujuy	124	-24.1928	-65.29342	541
+san salvador de zhuzhuj	1	San Salvador de Jujuy	124	-24.1928	-65.29342	541
+san salvador deh zhuzhuj	1	San Salvador de Jujuy	124	-24.1928	-65.29342	541
+san salvador ehl seko	1	San Salvador El Seco	2272	19.13325	-97.64167	424
+san salvador ehl verde	1	San Salvador el Verde	2272	19.27002	-98.51648	344
+san salvador el seco	0	San Salvador El Seco	2272	19.13325	-97.64167	424
+san salvador el verde	0	San Salvador el Verde	2272	19.27002	-98.51648	344
+san salvador huixcolotla	1	Huixcolotla	2272	18.92073	-97.77166	408
+san salvador kuautenko	1	San Salvador Cuauhtenco	2280	19.19276	-99.08983	414
+san salvador naranjillo	0	San Salvador (Naranjillo)	2272	19.83139	-97.315	338
+san salvador narankhilo	1	San Salvador (Naranjillo)	2272	19.83139	-97.315	338
+san salvador tisatlali	1	San Salvador Tizatlalli	2269	19.26028	-99.59083	479
+san salvador tizatlalli	0	San Salvador Tizatlalli	2269	19.26028	-99.59083	479
+san salvador torrecillas	0	San Salvador Torrecillas	2286	20.5592	-100.9584	314
+san salvador torresiljas	1	San Salvador Torrecillas	2286	20.5592	-100.9584	314
+san salvador tzompantepec	1	Tzompantepec	2282	19.37608	-98.09014	327
+san salvador tzompatepec	1	Tzompantepec	2282	19.37608	-98.09014	327
+san salvadoras	1	San Salvador	3254	13.68935	-89.18718	602
+san salvadore	1	El Salvador	2289	24.52062	-100.86743	301
+san salvadori	1	San Salvador	3254	13.68935	-89.18718	602
+san salvadoro	1	San Salvador	3254	13.68935	-89.18718	602
+san salvario	0	San Salvario	1467	45.05288	7.67979	425
+san salvatore	0	San Salvatore	1465	44.33098	9.35479	362
+	1	San Salvatore di Fitalia	1458	38.06841	14.77799	285
+	2	Abbadia San Salvatore	1470	42.8812	11.6722	380
+	2	Almenno San Salvatore	1466	45.74971	9.59699	375
+san salvatore di fitalia	0	San Salvatore di Fitalia	1458	38.06841	14.77799	285
+san salvatore monferrato	0	San Salvatore Monferrato	1467	44.99489	8.56639	352
+san salvatore telesino	0	San Salvatore Telesino	1461	41.23537	14.49832	334
+san salvo	0	San Salvo	1471	42.04413	14.73335	423
+san salvo marina	0	San Salvo Marina	1471	42.07037	14.76597	324
+san salwador	1	San Salvador	3254	13.68935	-89.18718	602
+san savino	2	Monte San Savino	1470	43.33213	11.72663	353
+san sebascjan deh la gamera	1	San Sebastián de la Gomera	952	28.09163	-17.11331	395
+san sebashtian da pedrejra	1	São Sebastião da Pedreira	2672	38.7344	-9.15389	350
+san sebastian	0	Donostia / San Sebastián	960	43.31283	-1.97499	527
+	0	San Sebastián	1153	14.56177	-91.64865	447
+	0	San Sebastián	2649	18.33662	-66.99018	406
+	0	San Sebastián	1228	14.25	-88.5	404
+	0	San Sebastián	3260	13.73333	-88.83333	387
+	0	San Sebastián	2269	19.78292	-99.05525	377	19.78° N 99.06° W
+	0	San Sebastián	2272	19.85502	-97.37061	360
+	0	San Sebastian	2548	17.62327	120.36352	345
+	0	San Sebastián	2294	19.57223	-102.4809	334
+	0	San Sebastian	2559	13.7283	123.5939	332
+	0	San Sebastian	2546	11.71	125.01806	331
+	0	San Sebastián	2269	19.23245	-99.53963	331	19.23° N 99.54° W
+	0	San Sebastián	2269	19.75002	-99.21337	329	Teoloyucan
+	0	San Sebastián	1229	14.24582	-87.63981	317
+	0	San Sebastián	2271	21.21664	-98.13193	310
+	0	San Sebastián	654	1.83861	-76.77189	297
+	0	San Sebastián	3718	9.94108	-67.17183	100
+	0	San Sebastián	2503	-13.53138	-71.93143	100
+	1	Zinacatepec	2272	18.33516	-97.24621	419
+	1	San Sebastián el Grande	2288	20.53279	-103.42938	415
+	1	San Sebastián de la Gomera	952	28.09163	-17.11331	395
+	1	Villanueva	2272	19.06085	-97.71935	384
+	1	San Zenón	663	9.24217	-74.50037	381
+	1	San Sebastián Buenos Aires	2269	19.72722	-99.60361	347
+	1	Tecomaxtlahuaca	2275	17.34721	-98.03167	338
+	1	San Sebastián Tenochtitlán	2273	20.28024	-99.68811	334
+	1	San Sebastián Etla	2275	17.16437	-96.78343	330
+	1	San Sebastián Teitipac	2275	16.95086	-96.61445	324
+	1	San Sebastián Huehuetenango	1144	15.38768	-91.6153	312
+	1	San Sebastián Coatlán	2275	16.20167	-96.82669	310
+	1	San Sebastián de las Barrancas Sur	2283	20.26607	-99.93631	307
+	1	San Sebastián Río Hondo	2275	16.1838	-96.46535	301
+	1	San Sebastián del Oeste	2288	20.76183	-104.85273	283
+	1	San Sebastián de Yuluc	876	-3.37078	-79.43836	100
+	1	San Sebastián de Buenavista	663	9.23778	-74.35166	100
+	1	San Sebastián del Sur	2288	19.79446	-103.47427	100
+	2	Lomas de San Sebastián	2269	19.37913	-98.92526	379
+	2	Jardines de San Sebastián	2288	20.51889	-103.42222	355
+san sebastian abasolo	0	San Sebastián Abasolo	2275	16.99436	-96.58694	317
+san sebastian alcomunga	0	San Sebastián Alcomunga	2272	18.43705	-97.02683	324
+san sebastian buenos aires	0	San Sebastián Buenos Aires	2269	19.72722	-99.60361	347
+san sebastian chimalpa	0	San Sebastián Chimalpa	2269	19.38135	-98.95274	381
+san sebastian coatan	0	San Sebastián Coatán	1144	15.73584	-91.56285	291
+san sebastian coatlan	0	San Sebastián Coatlán	2275	16.20167	-96.82669	310
+san sebastian de acoyapa	1	Acoyapa	2393	11.97028	-85.17113	402
+san sebastian de aparicio	0	San Sebastián de Aparicio	2272	19.10333	-98.16083	382
+san sebastian de buenavista	0	San Sebastián de Buenavista	663	9.23778	-74.35166	100
+san sebastian de la balsa	1	Alcalá	643	4.67468	-75.78188	396
+san sebastian de la barranca	1	San Sebastián de las Barrancas Sur	2283	20.26607	-99.93631	307
+san sebastian de la gomera	0	San Sebastián de la Gomera	952	28.09163	-17.11331	395
+san sebastian de las barrancas	1	San Sebastián de las Barrancas Sur	2283	20.26607	-99.93631	307
+san sebastian de las barrancas sur	0	San Sebastián de las Barrancas Sur	2283	20.26607	-99.93631	307
+san sebastian de los ballesteros	0	San Sebastián de los Ballesteros	947	37.65376	-4.82409	294
+san sebastian de los rejes	1	San Sebastián de los Reyes	963	40.55555	-3.62733	488
+san sebastian de los rejesas	1	San Sebastián de los Reyes	963	40.55555	-3.62733	488
+san sebastian de los reyes	0	San Sebastián de los Reyes	963	40.55555	-3.62733	488
+san sebastian de mariquita	0	San Sebastián de Mariquita	653	5.19889	-74.89295	452
+san sebastian de salitre	1	San Sebastián del Salitre	2286	21.10012	-100.48118	327
+san sebastian de yali	0	San Sebastián de Yalí	2396	13.3054	-86.18641	366
+san sebastian de yulo	1	San Sebastián de Yuluc	876	-3.37078	-79.43836	100
+san sebastian de yuluc	0	San Sebastián de Yuluc	876	-3.37078	-79.43836	100
+san sebastian del coca	0	San Sebastián del Coca	885	-0.33909	-77.00571	100
+san sebastian del monte	0	San Sebastián del Monte	2275	17.67778	-98.02194	319
+san sebastian del oeste	0	San Sebastián del Oeste	2288	20.76183	-104.85273	283
+san sebastian del salitre	0	San Sebastián del Salitre	2286	21.10012	-100.48118	327
+san sebastian del sur	0	San Sebastián del Sur	2288	19.79446	-103.47427	100
+san sebastian el grande	0	San Sebastián el Grande	2288	20.53279	-103.42938	415
+san sebastian este	1	San Sebastian	2548	17.62327	120.36352	345
+san sebastian etla	0	San Sebastián Etla	2275	17.16437	-96.78343	330
+san sebastian ex diez canton	1	San Sebastián del Oeste	2288	20.76183	-104.85273	283
+san sebastian fraccionamiento	0	San Sebastián [Fraccionamiento]	2298	21.82139	-102.27111	327
+san sebastian huehuetenango	0	San Sebastián Huehuetenango	1144	15.38768	-91.6153	312
+san sebastian ixcapa	1	Ixcapa	2275	16.54548	-98.14478	313
+san sebastian nicanandula	1	San Sebastián Nicananduta	2275	17.51767	-97.68324	313
+san sebastian nicananduta	0	San Sebastián Nicananduta	2275	17.51767	-97.68324	313
+san sebastian nopalera	1	Nopalera	2275	16.9431	-97.77793	304
+san sebastian numero uno	2	El Varal (San Sebastián Número Uno)	2291	25.64278	-108.425	343
+san sebastian rio hondo	0	San Sebastián Río Hondo	2275	16.1838	-96.46535	301
+san sebastian sobre loira	1	Saint-Sébastien-sur-Loire	1021	47.20768	-1.50332	447
+san sebastian tecomaxtlahuaca	1	Tecomaxtlahuaca	2275	17.34721	-98.03167	338
+san sebastian teitipac	0	San Sebastián Teitipac	2275	16.95086	-96.61445	324
+san sebastian teitipal	1	San Sebastián Teitipac	2275	16.95086	-96.61445	324
+san sebastian tenochtitlan	0	San Sebastián Tenochtitlán	2273	20.28024	-99.68811	334
+san sebastian tenoxtitlan	1	San Sebastián Tenochtitlán	2273	20.28024	-99.68811	334
+san sebastian teteles	0	San Sebastián Teteles	2272	19.03241	-97.79021	338
+san sebastian tutla	0	San Sebastián Tutla	2275	17.05834	-96.67604	366
+san sebastian villanueva	1	Villanueva	2272	19.06085	-97.71935	384
+san sebastian xolalpa	0	San Sebastián Xolalpa	2269	19.68261	-98.83714	373
+san sebastian zinacatepec	1	Zinacatepec	2272	18.33516	-97.24621	419
+san sebastiano	0	San Sebastiano	1466	45.65192	10.25681	437
+	1	San Sebastiano Curone	1467	44.78633	9.06446	268
+san sebastiano al vesuvio	0	San Sebastiano al Vesuvio	1461	40.84344	14.36428	396
+san sebastiano curone	0	San Sebastiano Curone	1467	44.78633	9.06446	268
+san sebastiano da po	0	San Sebastiano da Po	1467	45.16755	7.95723	275
+san sebastiao	1	San Sebastián	2649	18.33662	-66.99018	406
+san sebastijan de los rejes	1	San Sebastián de los Reyes	963	40.55555	-3.62733	488
+san sebastjan	1	Donostia / San Sebastián	960	43.31283	-1.97499	527
+	1	São Sebastião	373	-23.76	-45.40972	491
+	1	São Sebastião	366	-9.93361	-36.55417	451
+	1	San Sebastián	2649	18.33662	-66.99018	406
+	1	San Sebastián	2269	19.78292	-99.05525	377	19.78° N 99.06° W
+	1	San Sebastián	2272	19.85502	-97.37061	360
+	1	San Sebastián	2294	19.57223	-102.4809	334
+	1	San Sebastián	2269	19.23245	-99.53963	331	19.23° N 99.54° W
+	1	San Sebastián	2269	19.75002	-99.21337	329	Teoloyucan
+	1	San Sebastián	2271	21.21664	-98.13193	310
+san sebastjan abasolo	1	San Sebastián Abasolo	2275	16.99436	-96.58694	317
+san sebastjan alkomunga	1	San Sebastián Alcomunga	2272	18.43705	-97.02683	324
+san sebastjan buenos aires	1	San Sebastián Buenos Aires	2269	19.72722	-99.60361	347
+san sebastjan de aparisio	1	San Sebastián de Aparicio	2272	19.10333	-98.16083	382
+san sebastjan de la gomera	1	San Sebastián de la Gomera	952	28.09163	-17.11331	395
+san sebastjan de las barrankas sur	1	San Sebastián de las Barrancas Sur	2283	20.26607	-99.93631	307
+san sebastjan de los rees	1	San Sebastián de los Reyes	963	40.55555	-3.62733	488
+san sebastjan del monte	1	San Sebastián del Monte	2275	17.67778	-98.02194	319
+san sebastjan del oeste	1	San Sebastián del Oeste	2288	20.76183	-104.85273	283
+san sebastjan del salitre	1	San Sebastián del Salitre	2286	21.10012	-100.48118	327
+san sebastjan del sur	1	San Sebastián del Sur	2288	19.79446	-103.47427	100
+san sebastjan du paraiso	1	São Sebastião do Paraíso	378	-20.91694	-46.99139	486
+san sebastjan du paraizu	1	São Sebastião do Paraíso	378	-20.91694	-46.99139	486
+san sebastjan ehtla	1	San Sebastián Etla	2275	17.16437	-96.78343	330
+san sebastjan koatlan	1	San Sebastián Coatlán	2275	16.20167	-96.82669	310
+san sebastjan ksolalpa	1	San Sebastián Xolalpa	2269	19.68261	-98.83714	373
+san sebastjan massiv	1	San Sebastián [Fraccionamiento]	2298	21.82139	-102.27111	327
+san sebastjan nikananduta	1	San Sebastián Nicananduta	2275	17.51767	-97.68324	313
+san sebastjan rio ondo	1	San Sebastián Río Hondo	2275	16.1838	-96.46535	301
+san sebastjan teitipak	1	San Sebastián Teitipac	2275	16.95086	-96.61445	324
+san sebastjan tenochtitlan	1	San Sebastián Tenochtitlán	2273	20.28024	-99.68811	334
+san sebastjan teteles	1	San Sebastián Teteles	2272	19.03241	-97.79021	338
+san sebastjan tutla	1	San Sebastián Tutla	2275	17.05834	-96.67604	366
+san sebatian nopalera	1	Nopalera	2275	16.9431	-97.77793	304
+san secondo	0	San Secondo	1475	43.40468	12.23389	308
+	2	Villa San Secondo	1467	45.00513	8.13462	239
+san secondo di pinerolo	0	San Secondo di Pinerolo	1467	44.86644	7.29842	316
+san secondo parmense	0	San Secondo Parmense	1463	44.92218	10.23038	363
+san servan	2	Arroyo de San Serván	948	38.85443	-6.45402	361
+san severino	1	San Severino Lucano	1459	40.02021	16.1386	287
+	2	Mercato San Severino	1461	40.78468	14.75369	406
+san severino lucano	0	San Severino Lucano	1459	40.02021	16.1386	287
+san severino marche	0	San Severino Marche	1472	43.23028	13.1799	394
+san severino rota	1	Mercato San Severino	1461	40.78468	14.75369	406
+san severo	0	San Severo	1460	41.68564	15.38148	472
+san shan chieh	1	Sanshan	617	31.22319	118.22448	100
+san shiro	1	San Siro	1466	45.47815	9.12609	381	Città metropolitana di Milano
+san shui	1	Xunyi Chengguanzhen	621	35.11732	108.31275	100
+san sidro	1	San Isidro	2483	8.53368	-82.83086	322
+san silvestre	0	San Silvestre	3712	8.27585	-70.11027	100
+	2	Encina de San Silvestre	959	41.01442	-6.09268	212
+san silvestre de cochan	0	San Silvestre de Cochán	2496	-6.97773	-78.77406	100
+san silvestre de guzman	0	San Silvestre de Guzmán	947	37.3877	-7.34908	280
+san siman	1	São Simão	373	-21.47917	-47.55083	413
+san simeon	1	Cambria	3656	35.56414	-121.08075	378
+san simeon ksipetsingo	1	San Simeón Xipetzingo	2282	19.48004	-98.29284	346
+san simeon xipetzingo	0	San Simeón Xipetzingo	2282	19.48004	-98.29284	346
+san simon	0	San Simon	2549	14.9996	120.7808	446
+	0	San Simón	2272	18.96733	-97.71197	370
+	0	San Simón	3721	8.35018	-71.85114	332
+	0	San Simón	2281	18.23697	-93.03395	306
+	0	San Simón	890	-1.64114	-78.99012	100
+	1	Yehualtepec	2272	18.79518	-97.6616	384
+	1	San Simón de la Laguna	2269	19.28988	-100.08434	370
+san simon almolongas	0	San Simón Almolongas	2275	16.40652	-96.71902	311
+san simon atsitsintla	1	San Simón Atzitzintla	2272	19.26336	-98.47584	353
+san simon atzitzintla	0	San Simón Atzitzintla	2272	19.26336	-98.47584	353
+san simon de bravo	1	San Simón	2272	18.96733	-97.71197	370
+san simon de gerrero	1	San Simón de Guerrero	2269	19.02317	-100.00767	301
+san simon de guerrero	0	San Simón de Guerrero	2269	19.02317	-100.00767	301
+san simon de la laguna	0	San Simón de la Laguna	2269	19.28988	-100.08434	370
+san simon de laguna	1	San Simón de la Laguna	2269	19.28988	-100.08434	370
+san simon ehl alto	1	San Simón el Alto	2269	18.99545	-99.50402	342
+san simon el alto	0	San Simón el Alto	2269	18.99545	-99.50402	342
+san simon tlatlahuquitepec	0	San Simón Tlatlahuquitepec	2282	19.39842	-98.22396	345
+san simon tlatlauhquitepec	1	San Simón Tlatlahuquitepec	2282	19.39842	-98.22396	345
+san simon tlatlaukitepek	1	San Simón Tlatlahuquitepec	2282	19.39842	-98.22396	345
+san simon y judas	1	Gila Bend	3655	32.94782	-112.71683	331
+san simonito	0	San Simonito	2269	18.99139	-99.54	331
+san sir	1	San Siro	1466	46.06573	9.26877	324	Provincia di Como
+san sira	1	San Siro	1466	46.06573	9.26877	324	Provincia di Como
+san siro	0	San Siro	1466	45.47815	9.12609	381	Città metropolitana di Milano
+	0	San Siro	1466	46.06573	9.26877	324	Provincia di Como
+	2	Borgo San Siro	1466	45.23506	8.91334	286
+san siro de akosta	1	San Ciro de Acosta	2268	21.65072	-99.81916	385
+san siti	1	Sun City	3655	33.59754	-112.27182	457
+	1	Sun City	3656	33.70919	-117.19726	399
+san siti senter	1	Sun City Center	3621	27.71809	-82.35176	428
+san siti vest	1	Sun City West	3655	33.66198	-112.34127	439
+san slwaڈwr	1	San Salvador	117	-31.62494	-58.50517	407
+san slwaډwr	1	San Salvador	117	-31.62494	-58.50517	407
+san slwaډwr dې jwjwy	1	San Salvador de Jujuy	124	-24.1928	-65.29342	541
+san sossio baronia	0	San Sossio Baronia	1461	41.07081	15.20122	298
+san sostene	0	San Sostene	1456	38.63733	16.48751	268
+san sosti	0	San Sosti	1456	39.65879	16.02958	311
+san sperate	0	San Sperate	1457	39.35758	9.00814	386
+san stefano	1	Santo Stefano di Cadore	1462	46.55827	12.54956	309
+	1	Santo Stefano in Aspromonte	1456	38.16909	15.78983	289
+san stefano al mare	1	Santo Stefano al Mare	1465	43.83855	7.89728	327
+san steva daveto	1	Santo Stefano d'Aveto	1465	44.54677	9.45325	271
+san stin	1	San Stino di Livenza	1462	45.72559	12.68971	385
+san stino di livenza	0	San Stino di Livenza	1462	45.72559	12.68971	385
+san ta kin	1	Sandakan	2306	5.8402	118.1179	564
+san tadeo	0	San Tadeo	2298	21.9188	-102.701	318
+	1	Huiloapan	2282	19.38679	-98.26992	346
+san tadeo huiloapan	1	Huiloapan	2282	19.38679	-98.26992	346
+san tai hsien	1	Tongchuan	614	31.09407	105.08731	477	Mianyang Shi
+san tameh	1	São Tomé	3247	0.33756	6.7299	503
+san tammaro	0	San Tammaro	1461	41.07588	14.23105	369
+san tan valley	0	San Tan Valley	3655	33.1911	-111.528	491
+san tan vehlli	1	San Tan Valley	3655	33.1911	-111.528	491
+san tao ho	1	Sandaohezi	611	44.32597	85.62009	478
+san tao ho tzu	1	Sandaohezi	611	44.32597	85.62009	478
+san tao ho tzu chen	1	Sandaohezi	611	44.32597	85.62009	478
+san tao ho tzu hsiang	1	Sandaohezi	611	44.32597	85.62009	478
+san tao kang	1	Youyi	638	46.76499	131.80022	100
+san tao kou	1	Helong	639	42.53974	128.99722	493
+san tau	1	Shantou	634	23.35489	116.67876	658
+san tchou	1	Shantou	634	23.35489	116.67876	658
+san telmo de abajo	1	Licenciado Gustavo Díaz Ordaz	2293	30.97506	-116.15565	315
+san teodoro	0	San Teodoro	2553	13.43784	121.01961	368
+	0	San Teodoro	1457	40.77354	9.66929	328
+	0	San Teodoro	1458	37.84797	14.69878	316
+san teotonio	1	São Teotónio	2671	37.51282	-8.70708	369
+san terenziano	0	San Terenziano	1475	42.86731	12.47319	307
+san terenzo	0	San Terenzo	1465	44.08543	9.89662	308
+san theu su	1	Shantou	634	23.35489	116.67876	658
+san tianguistenco	1	Santiago Tianguistenco de Galeana	2269	19.18075	-99.46762	412
+san timoteo	0	San Timoteo	3726	9.7901	-71.07084	491
+san tin	0	San Tin	1200	22.50166	114.06932	429
+	0	San Tin	1206	22.37193	114.18385	422
+san tin wai	1	San Tin	1206	22.37193	114.18385	422
+san tirso de abres	0	San Tirso de Abres	965	43.40873	-7.14317	100
+san tomas	1	São Tomé	3247	0.33756	6.7299	503
+san tomaso agordino	2	Celat-San Tomaso Agordino	1462	46.38072	11.97439	195
+san tome	1	Ciudad Guayana	3723	8.35122	-62.64102	599
+	1	São Tomé	3247	0.33756	6.7299	503
+san tome de guayana	1	Ciudad Guayana	3723	8.35122	-62.64102	599
+san tominaso	1	Celat-San Tomaso Agordino	1462	46.38072	11.97439	195
+san tommaso	1	Celat-San Tomaso Agordino	1462	46.38072	11.97439	195
+san tommaso tre archi	0	San Tommaso Tre Archi	1472	43.22771	13.77503	331
+san torcuato	0	San Torcuato	961	42.48219	-2.88923	212
+san trope	1	Saint-Tropez	1026	43.26764	6.64049	377
+san tso ta	1	Chaoyang	631	41.57028	120.45861	561
+san tsun	1	Pui O	1199	22.24597	113.97817	370
+san tu ho tzu	1	Sandaohezi	611	44.32597	85.62009	478
+san tung chung hang	0	San Tung Chung Hang	1199	22.27875	113.94307	506
+san tung chung khang	1	San Tung Chung Hang	1199	22.27875	113.94307	506
+san tzasinto	1	San Jacinto	3656	33.78391	-116.95864	467
+san uakin	1	San Joaquin	3656	36.60662	-120.18904	361
+san urbano	1	Melincué	119	-33.66087	-61.45654	100
+san vakin	1	San Joaquin	3656	36.60662	-120.18904	361
+san valentino	0	San Valentino	1464	45.79039	13.41236	352
+	1	San Valentino in Abruzzo Citeriore	1471	42.23304	13.98561	302
+san valentino dabruzzo	1	San Valentino in Abruzzo Citeriore	1471	42.23304	13.98561	302
+san valentino di fiumicello	1	San Valentino	1464	45.79039	13.41236	352
+san valentino in abruzzo citeriore	0	San Valentino in Abruzzo Citeriore	1471	42.23304	13.98561	302
+san valentino torio	0	San Valentino Torio	1461	40.79109	14.60333	397
+san vali	1	Sun Valley	3660	39.5963	-119.77602	429
+	1	Sun Valley	3639	40.98203	-75.46602	338	40.98° N 75.47° W
+	1	Sun Valley	3661	43.69713	-114.35172	316
+san vallehj	1	Sun Valley	3660	39.5963	-119.77602	429
+	1	Sun Valley	3661	43.69713	-114.35172	316
+san valli	1	Sun Valley	3661	43.69713	-114.35172	316
+san vehli	1	Sun Valley	3661	43.69713	-114.35172	316
+san vehlli	1	Sun Valley	3660	39.5963	-119.77602	429
+	1	Sun Valley	3639	40.98203	-75.46602	338	40.98° N 75.47° W
+	1	Sun Valley	3639	41.0112	-75.46963	338	41.01° N 75.47° W
+	1	Sun Valley	3655	34.2542	-111.26125	325
+san velli	1	Sun Valley	3660	39.5963	-119.77602	429
+	1	Sun Valley	3639	40.98203	-75.46602	338	40.98° N 75.47° W
+san venanco	1	San Venanzo	1475	42.86886	12.26853	300
+san venanzio	0	San Venanzio	1463	44.74517	11.43727	322
+san venanzo	0	San Venanzo	1475	42.86886	12.26853	300
+san venanzu	1	San Venanzo	1475	42.86886	12.26853	300
+san vendemiano	0	San Vendemiano	1462	45.88732	12.35164	394
+san vendemiano fossamerlo	0	San Vendemiano-Fossamerlo	1462	45.8918	12.32992	378
+san vero milis	0	San Vero Milis	1457	40.01377	8.59833	332
+san vi	1	Shanwei	634	22.78199	115.3475	569
+san vicenc de torello	1	Sant Vicenç de Torelló	964	42.06328	2.27279	318
+san vicent del raspeig	0	San Vicent del Raspeig	949	38.3964	-0.5255	475
+san vicente	0	San Vicente	114	-35.0249	-58.42409	495
+	0	San Vicente	3260	13.64114	-88.78459	462
+	0	San Vicente	116	-26.61667	-54.13333	458	Departamento de San Pedro
+	0	San Vicente	678	9.96194	-84.0494	454
+	0	San Vicente	116	-26.99627	-54.47697	447	Departamento de Guaraní
+	0	San Vicente	644	6.28535	-75.33385	426
+	0	San Vicente	2549	15.2921	120.65498	421	Province of Tarlac
+	0	San Vicente	2295	20.74888	-105.25012	416	Bahía de Banderas
+	0	San Vicente	593	-34.43333	-71.08333	405
+	0	San Vicente	2488	9.11541	-79.59929	385
+	0	San Vicente	2549	15.21324	120.81901	384	Province of Nueva Ecija
+	0	San Vicente	2549	14.94594	120.74852	381	Province of Pampanga
+	0	San Vicente	2559	14.1061	122.8733	366	Province of Camarines Norte
+	0	San Vicente	2553	10.53033	119.25423	366
+	0	San Vicente	2295	21.95036	-105.29726	366	Rosamorada
+	0	San Vicente	2293	31.32621	-116.24827	364
+	0	San Vicente	2559	13.4081	123.4188	363	13.41° N 123.42° E
+	0	San Vicente	2559	13.4527	123.3729	353	13.45° N 123.37° E
+	0	San Vicente	2555	18.50746	122.15035	352
+	0	San Vicente	2554	6.45375	124.78005	351
+	0	San Vicente	2557	13.8967	122.2047	350
+	0	San Vicente	2559	13.5737	123.0533	346	13.57° N 123.05° E
+	0	San Vicente	2559	13.7	123.2	343	13.70° N 123.20° E
+	0	San Vicente	2546	12.27111	124.1	340	Province of Northern Samar
+	0	San Vicente	2559	13.2615	123.4334	337	Province of Albay
+	0	San Vicente	2552	7.65111	125.03444	337
+	0	San Vicente	2546	11.1183	124.5657	332	Province of Leyte
+	0	San Vicente	2559	12.97806	123.82222	331	Province of Sorsogon
+	0	San Vicente	2270	17.51324	-99.68381	328
+	0	San Vicente	2286	20.82813	-101.34163	323
+	0	San Vicente	2288	20.42805	-102.65518	304	Ocotlán
+	0	San Vicente	2288	19.64942	-103.25087	302	Tamazula de Gordiano
+	0	San Vicente	2548	17.59694	120.37361	100
+	0	San Vicente	2556	7.83333	125.81667	100
+	0	San Vicente	884	-0.58998	-80.40704	100
+	0	San Vicente	887	-0.30394	-76.53565	100
+	1	San Vicent del Raspeig	949	38.3964	-0.5255	475
+	1	San Vicente de Tagua Tagua	593	-34.43859	-71.07751	464
+	1	San Vicente de Chucurí	645	6.881	-73.40977	405
+	1	Silver City	3657	32.77007	-108.28033	400
+	1	San Vicente Pacaya	1151	14.41466	-90.63613	386
+	1	San Vicente Tancuayalab	2268	21.71886	-98.58769	381
+	1	Mondoñedo	962	43.4	-7.4	369	43.40° N 7.40° W
+	1	San Vicente de la Barquera	957	43.38509	-4.39934	362
+	1	San Vicente Coatlán	2275	16.38898	-96.84404	356
+	1	San Vicente Centenario	1231	14.89045	-88.28534	356
+	1	San Vincente	2549	13.4068	121.175	344
+	1	San Vicente Ferrer	2283	20.72703	-100.34584	334
+	1	Sabtang	2555	20.33566	121.87157	323
+	1	San Vicente el Alto	2283	20.56845	-100.16486	316
+	1	San Vicente de Juárez	2277	18.68329	-98.9842	314
+	1	San Vicente Lachixío	2275	16.70437	-97.01881	312
+	1	San Vicente Coyotepec	2272	18.40439	-97.82924	312
+	1	San Vicente de la Sonsierra	961	42.56321	-2.76071	309
+	1	San Vicente Nuñú	2275	17.4565	-97.4429	254
+	1	San Vicente del Caguán	658	2.12172	-74.76614	100
+	2	Laguna de San Vicente	2268	21.94603	-100.85926	344
+	2	El Real de San Vicente	951	40.13561	-4.69095	303
+	2	Hinojosa de San Vicente	951	40.10463	-4.72269	270
+	2	Puerto de San Vicente	951	39.52283	-5.11407	247
+san vicente barrio 6	1	San Vicente	2554	6.45375	124.78005	351
+san vicente boqueron	0	San Vicente Boquerón	2272	18.27984	-98.0554	343
+san vicente calpulalpan tercera manzana	0	San Vicente (Calpulalpan Tercera Manzana)	2269	20.03722	-99.64167	308
+san vicente centenario	0	San Vicente Centenario	1231	14.89045	-88.28534	356
+san vicente chicoloapan	1	Chicoloapan de Juárez	2269	19.41671	-98.90183	524
+san vicente chiloloapan	1	Chicoloapan de Juárez	2269	19.41671	-98.90183	524
+san vicente chimalhuacan	0	San Vicente Chimalhuacán	2269	19.02461	-98.80178	342
+san vicente chimalhuacan chalco	1	San Vicente Chimalhuacán	2269	19.02461	-98.80178	342
+san vicente coatlan	0	San Vicente Coatlán	2275	16.38898	-96.84404	356
+san vicente coyotepec	0	San Vicente Coyotepec	2272	18.40439	-97.82924	312
+san vicente de alcantara	0	San Vicente de Alcántara	948	39.36132	-7.13766	100
+san vicente de arevalo	0	San Vicente de Arévalo	959	40.96773	-4.80194	237
+san vicente de baracaldo	1	Barakaldo	960	43.29639	-2.98813	500
+san vicente de bique	0	San Vicente de Bique	2480	8.91605	-79.67227	295
+san vicente de caguan	1	San Vicente del Caguán	658	2.12172	-74.76614	100
+san vicente de canete	0	San Vicente de Cañete	2507	-13.07556	-76.38528	441
+san vicente de castellet	1	Sant Vicenç de Castellet	964	41.66667	1.86667	391
+san vicente de castillos	1	Castillos	3672	-34.19871	-53.85919	388
+san vicente de chucuri	0	San Vicente de Chucurí	645	6.881	-73.40977	405
+san vicente de flores	0	San Vicente de Flores	2286	20.62215	-101.25375	300
+san vicente de juarez	0	San Vicente de Juárez	2277	18.68329	-98.9842	314
+san vicente de la barquera	0	San Vicente de la Barquera	957	43.38509	-4.39934	362
+san vicente de la cabeza	0	San Vicente de la Cabeza	959	41.80696	-6.24993	274
+san vicente de la cienaga	1	Silver City	3657	32.77007	-108.28033	400
+san vicente de la labor vieja	1	San Vicente	2288	20.42805	-102.65518	304	Ocotlán
+san vicente de la sonsierra	0	San Vicente de la Sonsierra	961	42.56321	-2.76071	309
+san vicente de laguna	1	Laguna de San Vicente	2268	21.94603	-100.85926	344
+san vicente de mont alt	1	Sant Vicenç de Montalt	964	41.57853	2.50879	378
+san vicente de moravia	0	San Vicente de Moravia	678	9.96164	-84.0488	454
+san vicente de pusir	0	San Vicente de Pusir	883	0.49348	-78.04609	100
+san vicente de tagua tagua	0	San Vicente de Tagua Tagua	593	-34.43859	-71.07751	464
+san vicente de taguatagua	1	San Vicente de Tagua Tagua	593	-34.43859	-71.07751	464
+san vicente del caguan	0	San Vicente del Caguán	658	2.12172	-74.76614	100
+san vicente del centenario	1	San Vicente Centenario	1231	14.89045	-88.28534	356
+san vicente del palacio	0	San Vicente del Palacio	959	41.21901	-4.85158	238
+san vicente del raspeig	1	San Vicent del Raspeig	949	38.3964	-0.5255	475
+san vicente del valle	0	San Vicente del Valle	959	42.33756	-3.1621	185
+san vicente el alto	0	San Vicente el Alto	2283	20.56845	-100.16486	316
+san vicente ferrer	0	San Vicente Ferrer	2283	20.72703	-100.34584	334
+san vicente flores	1	San Vicente de Flores	2286	20.62215	-101.25375	300
+san vicente la barquera	1	San Vicente de la Barquera	957	43.38509	-4.39934	362
+san vicente la mesilla	0	San Vicente la Mesilla	2274	16.17861	-92.29333	347
+san vicente lachixio	0	San Vicente Lachixío	2275	16.70437	-97.01881	312
+san vicente lachixlo	1	San Vicente Lachixío	2275	16.70437	-97.01881	312
+	1	Santa María Lachixío	2275	16.72694	-97.01889	304
+san vicente martir	1	San Vicente Pacaya	1151	14.41466	-90.63613	386
+san vicente nunu	0	San Vicente Nuñú	2275	17.4565	-97.4429	254
+san vicente pacaya	0	San Vicente Pacaya	1151	14.41466	-90.63613	386
+san vicente palapa	0	San Vicente Palapa	2270	18.32442	-99.40983	306
+san vicente pinas	0	San Vicente Piñas	2275	16.78527	-98.06041	301
+san vicente tancuayalab	0	San Vicente Tancuayalab	2268	21.71886	-98.58769	381
+san vicente xiloxochitla	1	Santa Isabel Xiloxoxtla	2282	19.26786	-98.21399	365
+san vicente zoyatlan	0	San Vicente Zoyatlán	2270	17.3225	-98.36417	328
+san vicenzo	1	A Baña	962	42.9618	-8.75784	355
+san vicino	2	Poggio San Vicino	1472	43.37466	13.07964	215
+san victor	0	San Victor	462	18.25864	-88.57601	304
+	1	San Víctor Arriba	792	19.47741	-70.53585	375
+san victor arriba	0	San Víctor Arriba	792	19.47741	-70.53585	375
+san vigilio	0	San Vigilio	1466	45.60808	10.19442	353
+	0	San Vigilio	1468	46.69884	11.93104	316
+san viladzh	1	Sun Village	3656	34.55952	-117.95676	406
+san vilidz	1	Sun Village	3656	34.55952	-117.95676	406
+san village	2	Lam San Village	2950	1.37694	103.73139	352
+san villedzh	1	Sun Village	3656	34.55952	-117.95676	406
+san vincent	1	San Vicente	2555	18.50746	122.15035	352
+san vincente	0	San Vincente	2549	13.4068	121.175	344
+	1	San Vicente	3260	13.64114	-88.78459	462
+	1	San Vicente	2559	13.4527	123.3729	353	13.45° N 123.37° E
+	1	San Vicente	2555	18.50746	122.15035	352
+	1	Sabtang	2555	20.33566	121.87157	323
+	1	San Vicente	2548	17.59694	120.37361	100
+san vincente de la sonsierra	1	San Vicente de la Sonsierra	961	42.56321	-2.76071	309
+san vincenti distria	1	Svetvinčenat	1241	45.08806	13.88361	241
+san vincenzo	0	San Vincenzo	1470	43.09061	10.54246	379
+	0	San Vincenzo	1463	44.73878	11.43668	329
+	1	San Vincenzo la Costa	1456	39.36544	16.1511	284
+	2	Castel San Vincenzo	1473	41.65543	14.06178	265
+san vincenzo della fonte	1	Saint-Vincent	1474	45.75082	7.64815	360
+san vincenzo la costa	0	San Vincenzo la Costa	1456	39.36544	16.1511	284
+san vincenzo valle roveto	0	San Vincenzo Valle Roveto	1471	41.84452	13.53566	235
+san visente	1	São Vicente	373	-23.96306	-46.39194	553
+	1	San Vicente	114	-35.0249	-58.42409	495
+	1	San Vicente	3260	13.64114	-88.78459	462
+	1	San Vicente	2295	20.74888	-105.25012	416	Bahía de Banderas
+	1	São Vicente	2677	32.79673	-17.04323	378
+	1	San Vicente	2295	21.95036	-105.29726	366	Rosamorada
+	1	San Vicente	2293	31.32621	-116.24827	364
+	1	San Vicente	2270	17.51324	-99.68381	328
+	1	San Vicente	2286	20.82813	-101.34163	323
+	1	San Vicente	2288	20.42805	-102.65518	304	Ocotlán
+	1	San Vicente	2288	19.64942	-103.25087	302	Tamazula de Gordiano
+san visente bokeron	1	San Vicente Boquerón	2272	18.27984	-98.0554	343
+san visente chimaluakan	1	San Vicente Chimalhuacán	2269	19.02461	-98.80178	342
+san visente de flores	1	San Vicente de Flores	2286	20.62215	-101.25375	300
+san visente de khuares	1	San Vicente de Juárez	2277	18.68329	-98.9842	314
+san visente de la barkera	1	San Vicente de la Barquera	957	43.38509	-4.39934	362
+san visente de la sonserra	1	San Vicente de la Sonsierra	961	42.56321	-2.76071	309
+san visente de la sonsiera	1	San Vicente de la Sonsierra	961	42.56321	-2.76071	309
+san visente ehl alto	1	San Vicente el Alto	2283	20.56845	-100.16486	316
+san visente ferrer	1	San Vicente Ferrer	2283	20.72703	-100.34584	334
+san visente kalpulalpan tersera mansana	1	San Vicente (Calpulalpan Tercera Manzana)	2269	20.03722	-99.64167	308
+san visente koatlan	1	San Vicente Coatlán	2275	16.38898	-96.84404	356
+san visente kojotepek	1	San Vicente Coyotepec	2272	18.40439	-97.82924	312
+san visente la mesilja	1	San Vicente la Mesilla	2274	16.17861	-92.29333	347
+san visente lachiksio	1	San Vicente Lachixío	2275	16.70437	-97.01881	312
+san visente nunu	1	San Vicente Nuñú	2275	17.4565	-97.4429	254
+san visente palapa	1	San Vicente Palapa	2270	18.32442	-99.40983	306
+san visente pinas	1	San Vicente Piñas	2275	16.78527	-98.06041	301
+san visente sojatlan	1	San Vicente Zoyatlán	2270	17.3225	-98.36417	328
+san visente tankuajalab	1	San Vicente Tancuayalab	2268	21.71886	-98.58769	381
+san visenti	1	São Vicente	373	-23.96306	-46.39194	553
+	1	São Vicente	2677	32.79673	-17.04323	378
+san visenti di minas	1	São Vicente de Minas	378	-21.7125	-44.44417	383
+san vit dal tiliment	1	San Vito al Tagliamento	1464	45.9168	12.85945	410
+san vit de tor	1	San Vito al Torre	1464	45.89587	13.37588	304
+san vit di feagne	1	San Vito di Fagagna	1464	46.09103	13.06569	299
+san vitale	1	Megliadino San Vitale	1462	45.19577	11.52402	318
+	2	Riva San Vitale	556	45.90123	8.97167	338
+san vitaliano	0	San Vitaliano	1461	40.92442	14.47463	378
+san vitero	0	San Vitero	959	41.7774	-6.34877	283
+san vito	0	San Vito	676	8.82079	-82.97092	360
+	0	San Vito	1457	39.44142	9.54065	353
+	0	San Vito	1462	46.46278	12.20608	319	Provincia di Belluno
+	0	San Vito	1462	45.75514	11.91553	319	Provincia di Treviso
+	0	San Vito	1463	44.55822	10.97432	304
+	0	San Vito	1462	45.41875	11.96211	304	Provincia di Padova
+	1	San Vito Romano	1469	41.88001	12.97793	352
+	1	San Vito Lo Capo	1458	38.17395	12.73599	344
+	1	San Vito Sullo Ionio	1456	38.70749	16.40862	321
+	2	Bagnolo San Vito	1466	45.08892	10.87747	330
+	2	Monte San Vito	1472	43.60056	13.26817	317
+	2	Marina di San Vito	1471	42.30514	14.44844	308
+	2	Celle di San Vito	1460	41.32593	15.18104	227
+san vito al mantico	0	San Vito al Mantico	1462	45.47163	10.89243	314
+san vito al tagliamento	0	San Vito al Tagliamento	1464	45.9168	12.85945	410
+san vito al torre	0	San Vito al Torre	1464	45.89587	13.37588	304
+san vito cerreto	0	San Vito-Cerreto	1470	44.023	10.17212	312
+san vito chietino	0	San Vito Chietino	1471	42.29014	14.4427	331
+san vito de java	1	San Vito	676	8.82079	-82.97092	360
+san vito de normanni	1	San Vito dei Normanni	1460	40.65642	17.70814	425
+san vito dei normanni	0	San Vito dei Normanni	1460	40.65642	17.70814	425
+san vito del cadore	1	San Vito	1462	46.46278	12.20608	319	Provincia di Belluno
+san vito di cadore	1	San Vito	1462	46.46278	12.20608	319	Provincia di Belluno
+san vito di fagagna	0	San Vito di Fagagna	1464	46.09103	13.06569	299
+san vito di leguzzano	0	San Vito di Leguzzano	1462	45.68494	11.38872	351
+san vito lo cape	1	San Vito Lo Capo	1458	38.17395	12.73599	344
+san vito lo capo	0	San Vito Lo Capo	1458	38.17395	12.73599	344
+san vito romano	0	San Vito Romano	1469	41.88001	12.97793	352
+san vito sul ionio	1	San Vito Sullo Ionio	1456	38.70749	16.40862	321
+san vito sulljonio	1	San Vito Sullo Ionio	1456	38.70749	16.40862	321
+san vito sullo ionio	0	San Vito Sullo Ionio	1456	38.70749	16.40862	321
+san vittore	0	San Vittore	1466	46.30799	9.3831	323
+san vittore del lazio	0	San Vittore del Lazio	1469	41.46212	13.93367	298
+san vittore olona	0	San Vittore Olona	1466	45.58577	8.94134	392
+san vittoria	1	Santa Vittoria in Matenano	1472	43.01975	13.49618	275
+san wej	1	Shanwei	634	22.78199	115.3475	569
+san wysntې	1	San Vicente	114	-35.0249	-58.42409	495
+san wysntے	1	San Vicente	114	-35.0249	-58.42409	495
+	1	San Vicente	3260	13.64114	-88.78459	462
+san xiao ancorados	1	Marín	962	42.39145	-8.70136	441
+san xoan	1	San Juan	2636	18.46633	-66.10572	592
+san xose	1	San Jose	3656	37.33939	-121.89496	600
+	1	San José	678	9.93388	-84.08489	583
+	1	San José	137	-28.38756	-65.70087	410	Departamento de Fray Mamerto Esquiú
+san xose de jachal	1	San José de Jáchal	122	-30.24162	-68.74662	414
+san xose de mayo	1	San José de Mayo	3683	-34.33898	-56.71339	456
+san xose del quavyare	1	San José del Guaviare	672	2.56799	-72.63972	472
+san xuan	1	San Juan	2636	18.46633	-66.10572	592
+	1	San Juan	122	-31.53726	-68.52568	504
+	1	Saint John’s	51	17.12096	-61.84329	501
+san xuan kapistrano	1	San Juan Capistrano	3656	33.50169	-117.66255	456
+san xurxo	1	Camariñas	962	43.13115	-9.18172	381
+san ya chen	1	Sanya	618	18.25435	109.50947	601
+san ya chiang	1	Sanya	618	18.25435	109.50947	601
+san ya chiang shih	1	Sanya	618	18.25435	109.50947	601
+san yrieix sobre charenta	1	Saint-Yrieix-sur-Charente	1015	45.67521	0.12706	384
+san ysidro	0	San Ysidro	3657	32.35093	-106.81112	332
+san yuan	1	Sanming	626	26.24861	117.61861	578
+san yuan hsien	1	Sanming	626	26.24861	117.61861	578
+	1	Sanyuan Chengguanzhen	621	34.61472	108.92833	100
+san ywa	1	San	2102	16.69835	96.01162	340
+san ywar	1	San	2102	16.69835	96.01162	340
+san zeno	0	San Zeno	1462	45.63381	10.73046	303
+	2	Canova-San Zeno	1466	45.72116	9.4003	369
+san zeno di montagna	0	San Zeno di Montagna	1462	45.63749	10.73218	310
+san zeno naviglio	0	San Zeno Naviglio	1466	45.49258	10.21847	365
+san zeno san giuseppe	0	San Zeno-San Giuseppe	1462	45.75727	11.76208	397
+san zenon	0	San Zenón	663	9.24217	-74.50037	381
+	1	Buenavista	663	9.21433	-74.31363	364
+san zenone	0	San Zenone	1466	45.64169	10.14685	264
+san zenone al lambro	0	San Zenone al Lambro	1466	45.32681	9.35598	351
+san zenone al po	0	San Zenone al Po	1466	45.10856	9.36176	278
+san zenone degli ezzelini	0	San Zenone degli Ezzelini	1462	45.7804	11.8372	381
+san zhermen	1	San Germán	2665	18.08163	-67.0449	408
+san zheronimu da serra	1	São Jerônimo da Serra	376	-23.7159	-50.74147	404
+san zhoze	1	São José	374	-27.61528	-48.6275	547
+san zhoze da boa vista	1	São José da Boa Vista	376	-23.91583	-49.65222	378
+san zhoze du riu pretu	1	São José do Rio Preto	373	-20.81972	-49.37944	568
+san zhoze dus kampus	1	São José dos Campos	373	-23.17944	-45.88694	586
+san zhoze dus pinjajs	1	São José dos Pinhais	376	-25.5302	-49.20836	554
+san zhuan da barra	1	São João da Barra	377	-21.64028	-41.05111	459
+san zhuan da madejra	1	São João da Madeira	2685	40.9007	-8.4902	434
+san zhuan del rej	1	São João del Rei	378	-21.13556	-44.26167	498
+san zhuan di meriti	1	São João de Meriti	377	-22.80389	-43.37222	567
+san zhuan du piaui	1	São João do Piauí	367	-8.35806	-42.24667	433
+san zhuan dy meryty	1	São João de Meriti	377	-22.80389	-43.37222	567
+san zhuan nepomuseno	1	São João Nepomuceno	378	-21.54	-43.01056	441
+san zorc de richinvelde	1	San Giorgio della Richinvelda	1464	46.04778	12.86867	288
+san zorc di nuiar	1	San Giorgio di Nogaro	1464	45.82745	13.21088	379
+san zoze do rio pretas	1	São José do Rio Preto	373	-20.81972	-49.37944	568
+san zoze dos kamposas	1	São José dos Campos	373	-23.17944	-45.88694	586
+san zuan dal nadison	1	San Giovanni al Natisone	1464	45.97079	13.40182	361
+san zuan de meritis	1	São João de Meriti	377	-22.80389	-43.37222	567
+sana	0	Saña	2501	-6.91888	-79.582	459
+	0	Şanā’	3803	15.4	47.76667	100
+	1	Sanaa	3821	15.35452	44.20646	659
+	1	Sano	1539	36.31667	139.58333	507
+	1	Sanski Most	234	44.7667	16.667	413
+	2	Tirabin al-Sana	1334	31.34479	34.73867	306
+sana a yandrosa	1	San Andros	390	25.06667	-78.05	389
+sana ati	1	Baghlān	46	36.13068	68.70829	504
+sana nikolasa de lasa a yarayosa	1	San Nicolás de los Arroyos	114	-33.33425	-60.2108	513
+sana pharnando di a yapuyara	1	San Fernando de Apure	3732	7.88963	-67.47181	536
+sanaa	0	Sanaa	3821	15.35452	44.20646	659
+sanaabad	1	Mashhad	1427	36.29807	59.60567	636
+sanaati	1	Baghlān	46	36.13068	68.70829	504
+sanaba	0	Sanaba	574	9.61241	-6.96927	319
+sanabis	0	Sanābis	299	26.22722	50.55083	382
+sanabria	2	Puebla de Sanabria	959	42.05401	-6.6335	321
+	2	Palacios de Sanabria	959	42.05901	-6.52362	252
+sanachali	1	Sanqaçal	190	40.16991	49.46394	362
+sanachgan	0	Sanachgan	2494	-8.80636	-77.27945	100
+sanad	0	Sanad	2776	45.97596	20.10816	320
+	2	As Sanad	3430	34.4628	9.26404	398
+sanadat	1	Senada	1894	35.07452	-4.21583	100
+sanagasta	1	Villa Bustos	129	-29.28636	-67.02067	334
+sanagochi	0	Sanagōchi	1527	33.9931	134.45328	332
+sanah	1	Sanaa	3821	15.35452	44.20646	659
+sanahat	1	Sanahcat	2278	20.77131	-89.2141	321
+sanahcat	0	Sanahcat	2278	20.77131	-89.2141	321
+sanaica	1	Sañayca	2510	-14.20467	-73.34717	275
+sanaison	1	Saanichton	467	48.6	-123.41667	320
+sanakat	1	Sanahcat	2278	20.77131	-89.2141	321
+sanakham	1	Muang Sanakham	1734	17.91006	101.67348	100
+sanalona	0	Sanalona	2291	24.80222	-107.14	304
+sanam	1	Sanom	3379	15.2036	103.76054	100
+sanam chai khet	0	Sanam Chai Khet	3387	13.65864	101.43906	100
+sanam nang	2	Kaeng Sanam Nang	3347	15.74954	102.25484	100
+sanamayn	1	Aş Şanamayn	3270	33.07186	36.18316	441
+sanamein	1	Aş Şanamayn	3270	33.07186	36.18316	441
+sanameine	1	Aş Şanamayn	3270	33.07186	36.18316	441
+sanana	0	Sanana	1300	-2.05853	125.97786	447
+sanand	0	Sānand	1378	22.99227	72.38177	498
+sanandac	1	Sanandaj	1423	35.31495	46.99883	554
+sanandadsch	1	Sanandaj	1423	35.31495	46.99883	554
+sanandadz	1	Sanandaj	1423	35.31495	46.99883	554
+sanandago	1	Sanandaj	1423	35.31495	46.99883	554
+sanandaj	0	Sanandaj	1423	35.31495	46.99883	554
+sanandere	1	Santander	957	43.46589	-3.80493	524
+sanandij	1	Sanandaj	1423	35.31495	46.99883	554
+sanandrei	0	Sânandrei	2767	45.85306	21.16806	373
+sananduva	0	Sananduva	380	-27.94972	-51.80667	421
+sananferedougou	0	Sananférédougou	574	10.04874	-7.53261	305
+sanankoro	0	Sanankoro	577	8.47782	-5.95405	352
+sanantonio	1	San Antonio	3618	29.42412	-98.49363	618
+sanantonio de pare	1	San Antonio de Palé	1115	-1.4068	5.63198	365
+sananwele	0	Sananwélé	571	10.22554	-6.33586	319
+sanao	1	Sanaa	3821	15.35452	44.20646	659
+sanaquelli	1	Sanniquellie	1781	7.36215	-8.71326	425
+sanarate	0	Sanarate	1154	14.78828	-90.19876	420
+sanare	0	Sanare	3727	9.75209	-69.6524	455
+	1	Sarare	3727	9.78129	-69.1633	100
+sanari sjur mer	1	Sanary-sur-Mer	1026	43.11985	5.80155	428
+sanarica	0	Sanarica	1460	40.08908	18.34803	314
+sanarskoye	1	Samarskoye	2786	46.93611	39.68255	403
+sanary	1	Sanary-sur-Mer	1026	43.11985	5.80155	428
+sanary sur mer	0	Sanary-sur-Mer	1026	43.11985	5.80155	428
+sanasar	1	Qubadlı	173	39.34441	46.58183	384
+sanaswadi	0	Sanaswadi	1369	18.66445	74.10939	413
+sanata lucia	1	Santa Lucía	2269	19.74799	-98.98117	356	Zumpango
+sanata lusija	1	Santa Lucía	2269	19.74799	-98.98117	356	Zumpango
+sanatas	1	Sannat	2181	36.02451	14.24283	323
+sanatoga	0	Sanatoga	3639	40.2451	-75.59518	392
+sanaubar	1	Şenowbar	1427	35.41868	59.13232	342
+sanaur	0	Sanaur	1383	30.30182	76.45786	433
+sanavad	1	Sanāwad	1377	22.17391	76.06993	459
+sanawad	0	Sanāwad	1377	22.17391	76.06993	459
+sanaxy	0	Sanaxy	1740	15.02207	107.26016	100
+sanayca	0	Sañayca	2510	-14.20467	-73.34717	275
+sanayi	0	Sanayi	3451	39.5526	44.05651	345	Doğubayazıt İlçesi
+	0	Sanayi	3451	39.23796	42.83105	306	Patnos İlçesi
+sanba	0	Sanba	624	29.67238	107.75841	403
+sanba xiang	1	Sanba	624	29.67238	107.75841	403
+sanbawang	1	Sembawang Estate	2950	1.45083	103.82861	504
+sanberi	1	Sunbury	156	-37.57742	144.72607	429
+	1	Sunbury	3639	40.86259	-76.79441	399
+	1	Sunbury	3627	40.24256	-82.85907	371
+sanbi	1	Barakaldo	960	43.29639	-2.98813	500
+sanborn	0	Sanborn	3645	43.13672	-78.88476	322
+	0	Sanborn	3648	43.18164	-95.65557	314
+sanbornton	0	Sanbornton	3652	43.48924	-71.5823	344
+sanbornton bridge	1	Tilton	3652	43.4423	-71.58896	356
+sanbornton square	1	Sanbornton	3652	43.48924	-71.5823	344
+sanbornvil	1	Sanbornville	3652	43.55425	-71.0309	303
+sanbornvill	1	Sanbornville	3652	43.55425	-71.0309	303
+sanbornville	0	Sanbornville	3652	43.55425	-71.0309	303
+sanbu	1	Changsha	634	22.38124	112.68492	584
+sancak	0	Sancak	3485	39.09222	40.38753	100
+sancaktepe	0	Sancaktepe	3503	41.00244	29.23187	569
+sancang	0	Sancang	613	33.01378	105.11507	411
+sance	0	Sancé	1025	46.33926	4.83049	327
+sancedo	0	Sancedo	959	42.66666	-6.63456	100
+sancel	0	Sâncel	2741	46.2	23.95	344
+sancerre	0	Sancerre	1019	47.32889	2.83447	327
+	2	Savigny-en-Sancerre	1019	47.44142	2.80953	304
+sancey le grand	0	Sancey-le-Grand	1025	47.29489	6.58287	304
+sancha	0	Sancha	613	34.5875	103.76139	338
+sanchaba	0	Sanchaba	1098	13.42222	-16.70972	440
+sanchahe	0	Sanchahe	616	28.49528	106.42833	325
+	1	Fuyu	639	44.98336	126.03386	100	44.98° N 126.03° E
+sanchajus	1	Shanghai	628	31.22222	121.45806	740
+sanchakou	0	Sanchakou	630	39.78444	117.31861	342
+sanchaung	1	San Chaung	2102	17.0953	96.0992	500
+	1	Sangyoung	2102	16.80607	96.13355	495
+sanchazi	0	Sanchazi	639	42.08167	126.60028	482
+sanches	1	Sánchez	2268	21.78709	-100.69615	301
+sanchez	0	Sánchez	796	19.2281	-69.6137	406
+	0	Sánchez	2268	21.78709	-100.69615	301
+	2	Soledad de Graciano Sánchez	2268	22.18912	-100.93792	552
+	2	Tempoal de Sánchez	2271	21.51998	-98.38829	410
+	2	Platón Sánchez	2271	21.27182	-98.37456	403
+	2	Graciano Sánchez	2267	22.65439	-98.55484	365
+	2	Florencio Sánchez	3674	-33.87785	-57.37166	357
+	2	Pedro Sánchez	795	18.86375	-69.10868	321
+	2	Rosa Sanchez	2626	18.06163	-65.9135	309
+sanchez estacion techa	2	Potrero de los Sánchez (Estación Techa)	2291	25.11	-107.90111	308
+sanchez mira	0	Sanchez-Mira	2555	18.56163	121.23189	442
+sanchez roman	1	Tlaltenango de Sánchez Román	2289	21.78129	-103.30436	422
+sanchez taboada	2	Rodolfo Sánchez Taboada	2293	31.72294	-116.57196	436
+sanchi	0	Sānchi	1377	23.48646	77.7378	392
+	1	Sanji	1679	33.51667	126.53333	395
+sanchiangkou	1	Hanjiang	626	25.47047	119.10348	100
+sanchidrian	0	Sanchidrián	959	40.89347	-4.58132	289
+sancho	2	Villamartín de Don Sancho	959	42.56943	-5.06056	228
+sancho perez	2	Puebla de Sancho Pérez	948	38.4	-6.4	346
+sanchoku	1	Santyoku	1672	37.44056	129.17083	462
+sanchon	1	P’yŏngsŏng	1661	39.24639	125.87194	500
+sanchon de la ribera	0	Sanchón de la Ribera	959	41.08844	-6.41314	208
+sanchon de la rivera	1	Sanchón de la Ribera	959	41.08844	-6.41314	208
+sanchon de la sagrada	0	Sanchón de la Sagrada	959	40.74287	-6.02502	177
+sanchonuno	0	Sanchonuño	959	41.32325	-4.30531	293
+sanchor	0	Sānchor	1375	24.75361	71.7728	452
+sanchore	1	Sānchor	1375	24.75361	71.7728	452
+sanchorreja	0	Sanchorreja	959	40.66475	-4.91494	217
+sanchotello	0	Sanchotello	959	40.43812	-5.75394	247
+sanchuan	0	Sanchuan	610	26.75041	100.65894	475
+sanchursk	0	Sanchursk	2789	56.9412	47.24951	374
+sancler	1	Saint Clears	1037	51.81989	-4.49783	321
+sanclerlandia	0	Sanclerlândia	381	-16.1975	-50.31444	390
+sancoale	0	Sancoale	1374	15.37794	73.90352	434
+sancoins	0	Sancoins	1019	46.83314	2.92238	355
+sancos	0	Sancos	2511	-15.06256	-73.95193	273
+sancraeni	1	Sâncrăieni	2748	46.31439	25.83941	379
+sancrai	0	Sâncrai	2748	46.36667	25.31667	305
+	0	Sâncrai	2741	46.29394	23.75209	301
+	1	Sâncraiu	2762	46.83333	22.98333	326
+sancraiem	1	Sâncrăieni	2748	46.31439	25.83941	379
+sancraieni	0	Sâncrăieni	2748	46.31439	25.83941	379
+sancraiu	0	Sâncraiu	2762	46.83333	22.98333	326
+sancraiu de mures	0	Sâncraiu de Mureş	2754	46.55119	24.52663	379
+sancraiul	1	Sâncraiu	2762	46.83333	22.98333	326
+sancraiul de mures	1	Sâncraiu de Mureş	2754	46.55119	24.52663	379
+sanct croix	1	Saint Croix	3735	17.72751	-64.74698	470
+sanct georgen	1	Đurđevac	1247	46.04111	17.06972	377
+sanct georgius	1	Svätý Jur	3181	48.25216	17.21539	378
+sanct thomas	1	Charlotte Amalie	3734	18.3419	-64.9307	460
+sancta crux	1	Saint Croix	3735	17.72751	-64.74698	470
+sancta crux nivariae	1	Santa Cruz de Tenerife	952	28.46824	-16.25462	533
+sancta manechildis	1	Sainte-Menehould	1018	49.09008	4.89733	372
+sancta monica	1	Santa Monica	3656	34.01949	-118.49138	497
+sancta pisenia	1	Sainte-Pazanne	1021	47.10355	-1.81045	357
+sancta radegundis de golena	1	Haute-Goulaine	1021	47.19904	-1.43012	372
+sancta rosa	1	Santa Rosa	127	-36.61617	-64.28991	501
+sanctae fidei fanum	1	Santa Fe	3657	35.68698	-105.9378	494
+sancti spiritus	0	Sancti Spíritus	681	21.93429	-79.4398	510
+sanctiacobi	1	Santiago	588	-33.45694	-70.64827	698
+sanctis	2	Morra de Sanctis	1461	40.92902	15.24285	277
+sanctogallum	1	Sankt Gallen	541	47.42391	9.37477	488
+sanctorium	1	Sanctorum	2272	19.09917	-98.25417	445
+	1	Sanctórum	2282	19.49333	-98.47156	368
+sanctorum	0	Sanctorum	2272	19.09917	-98.25417	445
+	0	Sanctórum	2282	19.49333	-98.47156	368
+sanctuary	2	Eco Sanctuary	2302	2.93703	101.53527	377
+sanctuary point	0	Sanctuary Point	155	-35.10361	150.62667	385
+sanctus albinus de castris	1	Saint-Aubin-des-Châteaux	1021	47.72024	-1.48654	315
+sanctus antonius	1	San Antonio	3618	29.42412	-98.49363	618
+sanctus brevenus	1	Saint-Brevin-les-Pins	1021	47.24693	-2.16647	402
+sanctus briacus	1	Saint-Briac-sur-Mer	1022	48.62048	-2.13348	329
+sanctus bricius de coglesio	1	Saint-Brice-en-Coglès	1022	48.41085	-1.36655	342
+sanctus bricius de golena	1	Basse-Goulaine	1021	47.2151	-1.46598	391
+sanctus clodoaldus	1	Saint-Cloud	1024	48.84598	2.20289	446
+sanctus deodatus	1	Saint-Dié-des-Vosges	1018	48.28429	6.94921	439
+sanctus desiderius	1	Saint-Dizier	1018	48.63773	4.94892	450
+sanctus dionysius	1	Sydney	155	-33.86785	151.20732	675
+	1	Saint-Denis	1024	48.93564	2.35387	498
+sanctus genesius de comolacio	1	Saint-Geniès-de-Comolas	1027	44.06471	4.72207	327
+sanctus georgius renistembaldi	1	Saint-Georges-de-Reintembault	1022	48.50897	-1.24313	327
+sanctus germanus in laya	1	Saint-Germain-en-Laye	1024	48.89643	2.0904	461
+sanctus gildasius ruiensis	1	Saint-Gildas-de-Rhuys	1022	47.50052	-2.8389	319
+sanctus hermelandus	1	Saint-Herblon	1021	47.40818	-1.09575	329
+sanctus iacobus ad uligines	1	Santiago del Estero	130	-27.80047	-64.26285	540
+sanctus iacobus de landis	1	Saint-Jacques-de-la-Lande	1022	48.0647	-1.72088	393
+sanctus iacutus pinis	1	Saint-Jacut-les-Pins	1022	47.68543	-2.21473	323
+sanctus ioannes a cuio	1	San Juan	122	-31.53726	-68.52568	504
+sanctus ioannes terrae novae	1	St. John's	476	47.56494	-52.70931	504
+sanctus iulianus de concellis	1	Saint-Julien-de-Concelles	1021	47.2536	-1.38568	383
+sanctus leodegarius in acquilina	1	Saint-Léger-en-Yvelines	1024	48.72173	1.76638	315
+sanctus ludovicus	1	San Luis	133	-33.2914	-66.32467	523
+sanctus madulfus	1	Saint-Molf	1021	47.39157	-2.42556	346
+sanctus mandetus	1	Saint-Mandé	1024	48.83864	2.41579	433
+sanctus mevennus	1	Saint-Méen-le-Grand	1022	48.18977	-2.1925	361
+sanctus michael tucumanensis	1	San Miguel de Tucumán	125	-26.81601	-65.21051	574
+sanctus paulus tricastinorum	1	Saint-Paul-Trois-Châteaux	1020	44.34594	4.76356	391
+sanctus petrus	1	Saint-Père-en-Retz	1021	47.20703	-2.04497	359
+sanctus philibertus de grandi lacu	1	Saint-Philbert-de-Grand-Lieu	1021	47.03573	-1.64088	383
+sanctus portianus	1	Saint-Pourçain-sur-Sioule	1020	46.30748	3.28931	374
+sanctus salvator soteriae	1	San Salvador de Jujuy	124	-24.1928	-65.29342	541
+sanctus sebastianus regum	1	San Sebastián de los Reyes	963	40.55555	-3.62733	488
+sanctus stephanus de furano	1	Saint-Étienne	1020	45.43389	4.39	525
+sanctus stephanus de monteluci	1	Saint-Étienne-de-Montluc	1021	47.27622	-1.78013	383
+sanctus sulpicius de abbatia	1	Saint-Sulpice-la-Forêt	1022	48.21769	-1.57961	316
+sand	0	Sand	747	49.98585	10.5862	350
+	0	Sand	2425	59.48468	6.25109	310
+	0	Sand	1018	48.38319	7.61233	306
+	0	Sand	2424	60.3922	11.5403	298
+	1	Sandur	1014	61.8425	-6.80778	279
+	2	Neunkirchen am Sand	747	49.52464	11.31955	368
+sand bay	1	Sandy Bay	1233	16.32923	-86.56446	303
+sand beach	1	Harbor Beach	3644	43.84474	-82.65132	322
+sand bluff	0	Sand Bluff	1693	19.31788	-81.08802	365
+sand cut	1	Aromas	3656	36.88856	-121.643	342
+sand ford	1	Derby	3623	37.54557	-97.26893	437
+sand game reserve	2	Sabi-Sand Game Reserve	3846	-24.79855	31.49851	310
+sand gill	1	Sand Hill	3639	40.35954	-76.43163	340
+sand hill	0	Sand Hill	3639	40.35954	-76.43163	340
+	0	Sand Hill	465	17.64038	-88.36828	334
+	1	Yardville	3637	40.18122	-74.66432	386
+	1	Prospect	3624	38.34507	-85.61552	369
+sand hills	1	Yardville	3637	40.18122	-74.66432	386
+sand hole	1	Palm Desert	3656	33.72255	-116.37697	471
+sand in taufers	1	Campo Tures	1468	46.90844	11.96036	331
+sand khil	1	Sand Hill	3639	40.35954	-76.43163	340
+sand lake	0	Sand Lake	3644	44.31918	-83.6847	315
+	2	West Sand Lake	3645	42.64341	-73.60873	343
+sand lejk	1	Sand Lake	3644	44.31918	-83.6847	315
+sand pits	0	Sand Pits	476	47.56659	-52.73134	281
+sand point	0	Sand Point	3662	55.33597	-160.50071	303
+sand pojnt	1	Sand Point	3662	55.33597	-160.50071	303
+sand springs	0	Sand Springs	3638	36.13981	-96.10889	430
+	1	Jamestown	3629	36.42757	-84.93189	329
+sand town	1	Cusseta	3632	32.30543	-84.7727	405
+sanda	0	Sanda	1510	34.94716	135.21389	100
+	1	Sandachō	1510	34.88444	135.22694	512
+sandacho	0	Sandachō	1510	34.88444	135.22694	512
+sandafe	1	Sendafa	967	9.15203	39.02335	441
+sandakan	0	Sandakan	2306	5.8402	118.1179	564
+sandakan town	1	Sandakan	2306	5.8402	118.1179	564
+sandala	0	Ṣandala	1331	32.52242	35.32391	326
+sandalfoot cove	0	Sandalfoot Cove	3621	26.33863	-80.1869	422
+sandalfoot cove cdp	1	Sandalfoot Cove	3621	26.33863	-80.1869	422
+sandalfut kov	1	Sandalfoot Cove	3621	26.33863	-80.1869	422
+sandall	2	Kirk Sandall	1038	53.56211	-1.06876	413
+sandamargatsa	1	Holboo	2119	48.58876	95.43257	100
+sandamargatsa somon	1	Holboo	2119	48.58876	95.43257	100
+sandamargatsa suma	1	Holboo	2119	48.58876	95.43257	100
+sandamargatsa sumu	1	Holboo	2119	48.58876	95.43257	100
+sandamu	0	Sandamu	2358	12.96163	8.36017	100
+sandan	0	Sandan	1616	13.10459	105.25407	100
+sandando	1	Léua	96	-11.65753	20.44772	371
+sandane	0	Sandane	2422	61.77277	6.21496	339
+sandanski	0	Sandanski	279	41.56667	23.28333	446
+sandaohezi	0	Sandaohezi	611	44.32597	85.62009	478
+sandaohezi zhen	1	Sandaohezi	611	44.32597	85.62009	478
+sandaoling lutiankuang wuqi nongchang	0	Sandaoling Lutiankuang Wuqi Nongchang	611	43.01478	92.88279	448
+sandaraca	1	Zonguldak	3504	41.45139	31.79305	501
+sandared	0	Sandared	2935	57.70992	12.79238	348
+sandarli	1	Çandarlı	3454	38.93503	26.934	369
+sandarne	0	Sandarne	2947	61.25893	17.15284	323
+sandaski	1	Sandusky	3627	41.44894	-82.70796	440
+	1	Sandusky	3644	43.4203	-82.82966	342
+sandata	0	Sandata	2786	46.27081	41.75834	361
+sandau	0	Sandau	752	52.78968	12.04582	304
+	1	Píšť	742	49.97857	18.19349	333
+	1	Žandov	741	50.71394	14.39623	328
+sandaun	1	Sandown	1038	50.65158	-1.16103	430
+	1	Sundown	3618	33.45621	-102.48936	316
+sandavagur	0	Sandavágur	1013	62.05372	-7.14982	290
+sandavaguras	1	Sandavágur	1013	62.05372	-7.14982	290
+sandavoavur	1	Sandavágur	1013	62.05372	-7.14982	290
+sandayong	1	Sandayong Sur	2550	10.49583	123.99889	353
+sandayong norte	1	Sandayong Sur	2550	10.49583	123.99889	353
+sandayong sur	0	Sandayong Sur	2550	10.49583	123.99889	353
+sandbach	0	Sandbach	1038	53.14515	-2.36251	425
+sandbank	0	Sandbank	1039	55.98203	-4.94973	314
+sandberg	0	Sandberg	747	50.34824	10.00814	346
+sandby	2	Södra Sandby	2932	55.71677	13.34659	380
+	2	Södra Sandby	2937	56.56667	16.61667	377
+sanddalah	1	Ṣandala	1331	32.52242	35.32391	326
+sanddrif	0	Sanddrif	3848	-33.98298	23.99581	361
+sande	0	Sande	754	53.50489	8.01418	397
+	0	Sande	2682	41.7019	-8.39246	389
+	0	Sande	2431	59.58679	10.20809	315
+	0	Sande	109	-12.30569	17.35035	100
+	2	Hvide Sande	770	55.99866	8.12605	346
+sande i vestfold	1	Sande	2431	59.58679	10.20809	315
+sande kommun	1	Sande	2431	59.58679	10.20809	315
+sande kommune i vestfold	1	Sande	2431	59.58679	10.20809	315
+sande vald	1	Sande	2431	59.58679	10.20809	315
+sandefjord	0	Sandefjord	2431	59.13118	10.21665	481
+sandefjord kommuna	1	Sandefjord	2431	59.13118	10.21665	481
+sandefjordas	1	Sandefjord	2431	59.13118	10.21665	481
+sandefjordi vald	1	Sandefjord	2431	59.13118	10.21665	481
+sandegue	0	Sandégué	575	7.95376	-3.58012	359
+sandehns	1	Sundance	3666	44.40637	-104.37578	311
+sandekou	0	Sandékou	567	8.08446	-4.41745	314
+sandene	1	Sandane	2422	61.77277	6.21496	339
+sandens	1	Sundance	3666	44.40637	-104.37578	311
+sanderbolt	1	Thunderbolt	3632	32.03354	-81.04983	342
+sanderegue	1	Sandrégué	571	10.0504	-5.8187	330
+sanderland	1	Sunderland	1038	54.90465	-1.38222	523
+sanderlandas	1	Sunderland	1038	54.90465	-1.38222	523
+sanderlehnd	1	Sunderland	3642	42.24454	-71.77174	359
+sanderlend	1	Sunderland	1038	54.90465	-1.38222	523
+sanderlenda	1	Sunderland	1038	54.90465	-1.38222	523
+sanders	1	Fairfax	3628	32.95905	-81.2365	326
+	1	Rehobeth	3617	31.12296	-85.45271	316
+	2	Smithville-Sanders	3622	39.05969	-86.51077	350
+sandersdorf	0	Sandersdorf	752	51.62841	12.26492	382
+sandersleben	0	Sandersleben	752	51.67745	11.56795	332
+sanderson	0	Sanderson	3618	30.14241	-102.39403	293
+sanderstead	0	Sanderstead	1038	51.33591	-0.07778	411
+sandersvil	1	Sandersville	3632	32.98154	-82.81014	376
+sandersville	0	Sandersville	3632	32.98154	-82.81014	376
+sandesneben	0	Sandesneben	756	53.68879	10.48662	321
+sandevaag	1	Sandavágur	1013	62.05372	-7.14982	290
+sandevag	1	Sandavágur	1013	62.05372	-7.14982	290
+sandevo	2	Chucher-Sandevo	2087	42.10361	21.38222	394
+sandford	0	Sandford	1038	51.33228	-2.83122	333
+	0	Sandford	157	-42.93333	147.5	327
+sandfords corners	1	Calcium	3645	44.02173	-75.84604	354
+sandgate	0	Sandgate	154	-27.32198	153.06951	339
+sandgerdi	0	Sandgerði	1451	64.03762	-22.70799	321
+sandgerdis	1	Sandgerði	1451	64.03762	-22.70799	321
+sandhakion	1	Andanía	1123	37.26646	21.98478	326
+sandhani	1	Andanía	1123	37.26646	21.98478	326
+sandhausen	0	Sandhausen	748	49.34278	8.65917	416
+sandhill	1	Sand Hill	465	17.64038	-88.36828	334
+sandhills	1	Walthourville	3632	31.7741	-81.63261	360
+sandhocken	1	New Castle	3620	39.65948	-75.56359	373
+sandhubel	1	Písečná	732	50.27303	17.25373	303
+sandhurst	0	Sandhurst	1038	51.34675	-0.78655	432
+	0	Sandhurst	156	-38.081	145.20767	339
+sandhybl	1	Písečná	732	50.27303	17.25373	303
+sandi	0	Sāndi	1366	27.28867	79.9519	440
+	1	Sandy	3658	40.59161	-111.8841	494
+	1	Sandy	3665	45.39734	-122.26148	403
+	1	Sandy	3639	41.10784	-78.77114	316
+sandi khills	1	Sandy Hills	3658	40.58106	-111.85077	465
+sandi khuk	1	Sandy Hook	3624	38.08647	-83.12628	281
+sandi springs	1	Sandy Springs	3632	33.92427	-84.37854	502
+sandi vehlli	1	Sandy Valley	3660	35.81692	-115.63223	331
+sandia	0	Sandia	2504	-14.32141	-69.4654	357
+	2	Plan Guanajuato (La Sandía)	2286	20.92167	-101.69694	333
+sandia heights	0	Sandia Heights	3657	35.17699	-106.49141	351
+sandia khajts	1	Sandia Heights	3657	35.17699	-106.49141	351
+sandia knolls	0	Sandia Knolls	3657	35.16393	-106.31141	309
+sandiat	1	Sandiat Centro	2555	17.07295	121.63752	369
+sandiat centro	0	Sandiat Centro	2555	17.07295	121.63752	369
+sandiford	1	Sandyford	1329	53.2747	-6.2253	435
+sandighano	1	Sandigliano	1467	45.52204	8.0766	322
+sandigliano	0	Sandigliano	1467	45.52204	8.0766	322
+sandijon	1	Sandillon	1019	47.8451	2.03155	356
+sandikli	0	Sandıklı	3457	38.46472	30.26946	463
+	0	Sandıklı	3477	37.84508	27.73267	358
+sandila	0	Sandīla	1366	27.06989	80.51497	473
+sandillon	0	Sandillon	1019	47.8451	2.03155	356
+sandilon	1	Sandillon	1019	47.8451	2.03155	356
+sandim	0	Sandim	2683	41.03508	-8.507	381
+sandino	1	Puerto Sandino	2401	12.19566	-86.76005	364
+	2	Ciudad Sandino	2395	12.15889	-86.34417	470
+	2	Villa Sandino	2393	12.0483	-84.99362	389
+sandjego	1	San Diego	3656	32.71571	-117.16472	615
+sandjford	1	Sandyford	1329	53.2747	-6.2253	435
+sandkherst	1	Sandhurst	1038	51.34675	-0.78655	432
+sandkulla	1	Hiekkaharju	989	60.30357	25.04411	373
+sandnes	0	Sandnes	2425	58.85244	5.73521	493
+sandnes kommun	1	Sandnes	2425	58.85244	5.73521	493
+sandnessheen	1	Sandnessjøen	2427	66.02166	12.63158	376
+sandnessjoen	0	Sandnessjøen	2427	66.02166	12.63158	376
+sando	0	Sando	959	40.96773	-6.11136	240
+	1	Sanjō	1513	37.61667	138.95	498
+	2	Santa María de Sando	959	40.97909	-6.12904	223
+sandolandia	0	Sandolândia	361	-12.53722	-49.925	359
+sandolo	1	Sandolot	2550	9.10472	123.01944	356
+sandolot	0	Sandolot	2550	9.10472	123.01944	356
+sandomer	1	Sandomierz	2575	50.68265	21.74898	440
+sandomeza	1	Sandomierz	2575	50.68265	21.74898	440
+sandomezh	1	Sandomierz	2575	50.68265	21.74898	440
+sandomieras	1	Sandomierz	2575	50.68265	21.74898	440
+sandomierski	2	Baranów Sandomierski	2573	50.49912	21.54204	316
+sandomierz	0	Sandomierz	2575	50.68265	21.74898	440
+sandominic	0	Sândominic	2748	46.584	25.78028	380
+sandomir	1	Sandomierz	2575	50.68265	21.74898	440
+sandomiria	1	Sandomierz	2575	50.68265	21.74898	440
+sandomjezh	1	Sandomierz	2575	50.68265	21.74898	440
+sandona	0	Sandoná	650	1.28626	-77.46921	402
+sandonakaha	1	Sandonokaha	571	8.94219	-5.6957	312
+sandonghe	1	Dashu	624	31.21093	109.32154	434
+sandonokaha	0	Sandonokaha	571	8.94219	-5.6957	312
+sandorfalva	0	Sándorfalva	1273	46.36087	20.09889	389
+sandorhaza	1	Şandra	2767	45.925	20.89028	100
+sandorovac	1	Šandrovac	1240	45.90556	17.02111	280
+sandou	1	Sandu	618	19.7894	109.215	489
+sandougou	0	Sandougou	573	7.68639	-4.21806	311
+	1	Sandougou Soba	565	7.60098	-7.47919	340
+sandougou soba	0	Sandougou Soba	565	7.60098	-7.47919	340
+sandoval	0	Sandoval	3633	38.6156	-89.11423	309
+	1	Corrales	3657	35.23782	-106.60669	393
+sandovalina	0	Sandovalina	373	-22.45611	-51.76306	356
+sandovn	1	Sundown	3618	33.45621	-102.48936	316
+sandovo	0	Sandovo	2777	58.46418	36.4153	358
+sandoway	1	Thandwe	2112	18.46537	94.36563	513
+sandown	0	Sandown	1038	50.65158	-1.16103	430
+	0	Sandown	3652	42.9287	-71.18701	377
+	0	Sandown	3841	-26.10581	28.06183	350
+sandpits	0	Sandpits	1092	36.13973	-5.35619	301
+sandpoint	0	Sandpoint	3661	48.27659	-116.55325	389
+	1	Sand Point	3662	55.33597	-160.50071	303
+sandpojnt	1	Sandpoint	3661	48.27659	-116.55325	389
+sandr	1	Le Cendre	1020	45.7224	3.18711	371
+sandra	0	Sandrà	1462	45.46067	10.78686	335
+	0	Şandra	2767	45.925	20.89028	100
+sandra di castelnuovo del garda	1	Sandrà	1462	45.46067	10.78686	335
+sandregue	0	Sandrégué	571	10.0504	-5.8187	330
+sandridge	0	Sandridge	1038	51.7809	-0.30521	318
+	1	Port Melbourne	156	-37.83961	144.94228	395
+sandrigo	0	Sandrigo	1462	45.66083	11.58921	380
+sandringham	0	Sandringham	2454	-36.8882	174.73019	381
+	0	Sandringham	156	-37.95218	145.01129	374
+	0	Sandringham	155	-33.99447	151.13913	280
+	1	Hampton	156	-37.95	145	383
+sandrovac	0	Šandrovac	1240	45.90556	17.02111	280
+sands	1	Stanley	3619	38.5754	-78.50251	322
+	2	Bolton le Sands	1038	54.09632	-2.80017	385
+	2	Tannum Sands	154	-23.94749	151.36749	372
+	2	Woburn Sands	1038	52.01579	-0.64982	371
+	2	Grange-over-Sands	1038	54.18508	-2.92488	368

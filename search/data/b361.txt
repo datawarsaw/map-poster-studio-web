@@ -1,0 +1,1342 @@
+#9b12d0181f73
+thornlands	0	Thornlands	154	-27.55751	153.26481	386
+thornleigh	0	Thornleigh	155	-33.73228	151.07895	362
+thornley	0	Thornley	1038	54.75	-1.43333	339
+thornlie	0	Thornlie	151	-32.06003	115.955	407
+thornliebank	0	Thornliebank	1039	55.80454	-4.31746	362
+thornport	0	Thornport	3627	39.91312	-82.41099	301
+thornton	0	Thornton	3659	39.86804	-104.97192	513
+	0	Thornton	1038	53.79044	-1.85197	377	Bradford
+	0	Thornton	155	-32.78333	151.63333	360
+	0	Thornton	3633	41.56809	-87.6081	340
+	0	Thornton	1039	56.16667	-3.15	333
+	0	Thornton	3652	43.89285	-71.67591	330
+	0	Thornton	3656	38.22603	-121.42467	306
+	0	Thornton	1038	53.9	-0.85	100	East Riding of Yorkshire
+	0	Thornton	1038	53.5	-3	100	Sefton
+	1	Lewisville	3636	36.09708	-80.41922	413
+	1	Union Point	3632	33.61568	-83.0746	324
+thornton cleveleys	0	Thornton-Cleveleys	1038	53.87389	-3.02244	449
+thornton dale	0	Thornton Dale	1038	54.23528	-0.72016	325
+thornton heath	0	Thornton Heath	1038	51.39884	-0.09872	417
+thornton le dale	1	Thornton Dale	1038	54.23528	-0.72016	325
+thornton station	1	Reston	3619	38.96872	-77.3411	477
+thorntons	1	Union Point	3632	33.61568	-83.0746	324
+thorntons cross roads	1	Union Point	3632	33.61568	-83.0746	324
+thorntons crossroads	1	Union Point	3632	33.61568	-83.0746	324
+thorntons station	1	Reston	3619	38.96872	-77.3411	477
+thorntown	0	Thorntown	3622	40.12948	-86.60667	317
+thornville station	1	Thornport	3627	39.91312	-82.41099	301
+thornwood	0	Thornwood	3645	41.12343	-73.77902	358
+thorold	0	Thorold	469	43.11682	-79.19958	427
+thoronet	2	Le Thoronet	1026	43.45174	6.30391	322
+thorp	0	Thorp	3647	44.96108	-90.79986	321
+thorp arch	0	Thorp Arch	1038	53.91584	-1.3198	318
+thorpe	0	Thorpe	1038	51.40595	-0.53567	374
+	1	Thorpe Hamlet	1038	52.6277	1.31175	361
+	2	Jim Thorpe	3639	40.87592	-75.73241	367
+thorpe arch	1	Thorp Arch	1038	53.91584	-1.3198	318
+thorpe hamlet	0	Thorpe Hamlet	1038	52.6277	1.31175	361
+thorpe le soken	0	Thorpe le Soken	1038	51.85603	1.1658	315
+thorrur	1	Torūr	1367	17.5835	79.65857	428
+thorsby	0	Thorsby	3617	32.91568	-86.71582	331
+thorshavn	1	Tórshavn	1011	62.00973	-6.77164	442
+thorshoefn	1	Tórshavn	1011	62.00973	-6.77164	442
+thorshofn	1	Tórshavn	1011	62.00973	-6.77164	442
+thorso	0	Thorsø	770	56.29953	9.78916	325
+thorunium	1	Toruń	2583	53.01375	18.59814	529
+thospia	1	Van	3492	38.49457	43.38323	572
+thostalawiama	1	San Felipe Pueblo	3657	35.43392	-106.44669	338
+thot	2	Dan Khun Thot	3347	15.2085	101.77138	419
+thot binh	1	Thới Bình	3749	9.35584	105.09929	458
+thot not	0	Thốt Nốt	3753	10.27213	105.5338	520
+thottada	0	Thottada	1379	11.83851	75.4208	461
+thottipalayam	1	Boyampālaiyam	1363	11.14875	77.35368	461
+thottiyam	0	Thottiyam	1363	10.98998	78.33411	417
+thou	2	Le Thou	1015	46.08424	-0.91732	310
+thouarault	2	La Chapelle-Thouarault	1022	48.12409	-1.86609	333
+thouarce	0	Thouarcé	1021	47.26715	-0.50091	325
+thouare	1	Thouaré-sur-Loire	1021	47.26957	-1.44354	386
+thouare sur loire	0	Thouaré-sur-Loire	1021	47.26957	-1.44354	386
+thouars	0	Thouars	1015	46.9815	-0.21175	406
+	2	Saint-Jean-de-Thouars	1015	46.96392	-0.21161	315
+thouarsais	2	Mauzé-Thouarsais	1015	46.97611	-0.27846	332
+thoubal	0	Thoubāl	1373	24.63881	93.99639	466
+thouberville	2	Saint-Ouen-de-Thouberville	1023	49.35726	0.88848	326
+thouet	2	Châtillon-sur-Thouet	1015	46.66256	-0.23855	346
+thoune	1	Thun	540	46.75118	7.62166	464
+thouria	0	Thouría	1123	37.08356	22.04891	343
+thouront	1	Torhout	255	51.0656	3.10085	428
+thourotte	0	Thourotte	1016	49.47591	2.8821	375
+thourout	1	Torhout	255	51.0656	3.10085	428
+thousand oaks	0	Thousand Oaks	3656	34.17056	-118.83759	511
+thousand palms	0	Thousand Palms	3656	33.82002	-116.39029	389
+thozhur	1	Tolūr	1363	13.1308	79.95797	376
+thp	1	Thermopolis	3666	43.64607	-108.21204	347
+thpong	0	Thpong	1628	11.75375	104.42743	100
+thq	1	Tianshui	613	34.57952	105.74238	608
+thr	1	Tehran	1418	35.69439	51.42151	715
+thrakomakedones	0	Thrakomakedónes	1130	38.12964	23.75751	386
+thrandheimur	1	Trondheim	2429	63.43049	10.39506	534
+thrapsano	1	Thrapsanón	1122	35.18798	25.28091	320
+thrapsanon	0	Thrapsanón	1122	35.18798	25.28091	320
+thrapsanos	1	Thrapsanón	1122	35.18798	25.28091	320
+thrapston	0	Thrapston	1038	52.39675	-0.5392	385
+thrashers store	1	Lovettsville	3619	39.2726	-77.63666	329
+thre	1	Varin	1615	13.86886	103.82987	323	13.87° N 103.83° E
+thread city	1	Willimantic	3641	41.71065	-72.20813	425
+three castles	1	Khomeynī Shahr	1428	32.6856	51.53609	544
+three crosses	0	Three Crosses	1037	51.62865	-4.06263	320
+three forks	0	Three Forks	3664	45.89243	-111.55219	329
+	1	Pullman	3663	46.73127	-117.17962	452
+	1	Big Stone Gap	3619	36.88176	-82.7471	375
+	1	Grafton	3640	39.34092	-80.01897	371
+	1	Watertown	3629	36.10034	-86.13193	318
+three forks creek	1	Grafton	3640	39.34092	-80.01897	371
+three hills	0	Three Hills	468	51.70012	-113.26863	349
+three kings	0	Three Kings	2454	-36.8982	174.75019	333
+three lakes	0	Three Lakes	3621	25.64205	-80.39839	418
+	0	Three Lakes	3663	47.94482	-122.01152	350
+three lanes end	1	Richlandtown	3639	40.4701	-75.32046	312
+three legged cross	0	Three Legged Cross	1038	50.85	-1.88333	318
+three nine left	2	Chak One Hundred Fifty-three -Nine Left	2564	30.44539	72.99238	373
+	2	Chak One Hundred Forty-three Nine Left	2564	30.52978	72.93996	372
+three notches	1	Tillmans Corner	3617	30.589	-88.182	424
+three oaks	0	Three Oaks	3621	26.47008	-81.79397	356
+	0	Three Oaks	3644	41.79865	-86.61058	320
+three points	0	Three Points	3655	32.07675	-111.31371	375
+three river rifts	1	Phoenix	3645	43.23118	-76.30076	337
+three rivers	0	Three Rivers	472	46.1845	-62.5679	390
+	0	Three Rivers	3644	41.94394	-85.63249	389
+	0	Three Rivers	477	45.91178	-65.15228	360
+	0	Three Rivers	3665	43.82012	-121.46919	348
+	0	Three Rivers	3642	42.1812	-72.36064	346
+	0	Three Rivers	3656	36.43884	-118.90454	334
+	0	Three Rivers	3618	28.46027	-98.18251	330
+three seven right	2	Chak One Hundred Three Seven Right	2564	30.61657	72.84482	382
+three ten left	2	Chak Three Ten Left	2564	30.58218	72.88106	375
+three twelve l	2	Chak Eighty Three Twelve L	2564	30.28068	72.50178	334
+three way	0	Three Way	3629	35.7759	-88.8595	323
+threerivers	1	Three Rivers	3656	36.43884	-118.90454	334
+thrikkadavoor	1	Tirkadavūr	1379	8.92398	76.59101	459
+thrikkaruva	1	Karuva	1379	8.95003	76.59861	441
+thrikkovilvattom	1	Trikonavattam	1379	8.88987	76.66588	462
+thrippunithura	1	Tripunittura	1379	9.94283	76.33331	484
+thrissur	0	Thrissur	1379	10.51667	76.21667	550
+thrithala	1	Trittāla	1379	10.80303	76.12885	444
+throckmorton	0	Throckmorton	3618	33.17872	-99.17758	291
+throgs neck	0	Throgs Neck	3645	40.8226	-73.81958	423
+throop	0	Throop	3639	41.45147	-75.61185	360
+throtmenni	1	Dortmund	751	51.51494	7.466	577
+thruxton	0	Thruxton	1038	52	-2.81667	100
+ths	1	Sukhothai	3332	17.00778	99.823	457
+tht	1	Tamchekett	2151	17.24475	-10.66983	350
+thu	2	Vũ Thư	3768	20.43671	106.29116	100
+thu dau mot	0	Thủ Dầu Một	3746	10.9804	106.6519	557
+thu dau mot city	1	Thủ Dầu Một	3746	10.9804	106.6519	557
+thu duc	0	Thủ Đức	3746	10.84863	106.77209	572
+thu gjuc	0	Thủ Đức	3746	10.84863	106.77209	572
+thu kone	2	Taung Thu Kone	2102	16.89815	96.11018	399
+thu lam	1	Shulin	3552	24.99085	121.42199	526
+thu muoi mot	0	Thứ Mười Một	3754	9.61144	104.9465	100
+thu thua	0	Thủ Thừa	3750	10.60232	106.40207	100
+thua	0	Thứa	3758	21.01937	106.20044	100
+	2	Thủ Thừa	3750	10.60232	106.40207	100
+thua duc	1	Chengde	627	40.9519	117.95883	596
+thua gjuc	1	Chengde	627	40.9519	117.95883	596
+thuan	2	Phanom Thuan	3319	14.13031	99.69858	410
+	2	Vĩnh Thuận	3754	9.50802	105.25747	100
+thuan an	0	Thuận An	3746	10.9239	106.71428	577
+	1	Mỹ Lại	3763	15.18764	108.88904	438
+thuan chau	1	Thị Trấn Thuận Châu	3744	21.43849	103.69	518
+thuan nam	0	Thuận Nam	3752	10.85004	107.87864	100
+thuan thanh	0	Thuận Thanh	3758	21.046	106.079	530
+thuan thien	0	Thuần Thiện	3738	18.47422	105.78691	390
+thubelihle	0	Thubelihle	3846	-26.21551	29.29164	420
+thubruq	1	Tobruk	1870	32.08963	23.95385	515
+thudiyalur	1	Tudiyalūr	1363	11.08159	76.94464	453
+thuellin	0	Thuellin	1020	45.63964	5.5084	321
+thuengen	1	Thüngen	747	49.9414	9.8586	314
+thuengersheim	1	Thüngersheim	747	49.87833	9.84917	344
+thuer	0	Thür	749	50.35692	7.27689	316
+thueringen	0	Thüringen	150	47.2	9.76667	337
+thueyts	0	Thueyts	1020	44.67628	4.22146	303
+thuile	2	La Thuile	1474	45.71366	6.95099	289
+thuillies	0	Thuillies	256	50.29899	4.33269	330
+thuin	0	Thuin	256	50.33933	4.28604	417
+thuin biercee	1	Biercée	256	50.3242	4.25943	305
+thuin gozee	1	Gozée	256	50.33461	4.35273	361
+thuin thuillies	1	Thuillies	256	50.29899	4.33269	330
+thuine	0	Thuine	754	52.49825	7.48982	329
+thuir	0	Thuir	1027	42.6322	2.75577	390
+thuiscoburgum	1	Duisburg	751	51.43247	6.76516	570
+thuit signol	2	Le Thuit-Signol	1023	49.26487	0.9391	327
+thul	0	Thul	2566	28.2403	68.7755	495
+	1	Toli	611	45.93267	83.60413	100
+thul sind	1	Thul	2566	28.2403	68.7755	495
+thulamahashe	0	Thulamahashe	3846	-24.72455	31.21181	413
+thulamahashi	0	Thulamahashi	3845	-24.72459	31.19939	420
+thulani	0	Thulani	3845	-24.63847	31.41237	319
+thuli	0	Thuli	3846	-26.37087	28.91521	331
+thulin	0	Thulin	256	50.43006	3.74007	341
+thulth	2	Kafr Thulth	2669	32.1533	35.04698	363
+thulusdhoo	0	Thulusdhoo	2246	4.37421	73.65269	326
+thum	0	Thum	745	50.67081	12.95091	377
+	2	Koah Thum	1617	11.12421	105.05722	100
+	2	Angkor Thum	1615	13.48339	103.87413	100
+thumamah khamsun	2	Ath Thumāmah Khamsūn	2724	25.21958	51.55323	405
+thumamah sabah wa arbaun	2	Ath Thumāmah Sab‘ah wa Arba‘ūn	2724	25.23903	51.56333	405
+thumamah sittah wa arbaun	2	Ath Thumāmah Sittah wa Arba‘ūn	2724	25.23404	51.54053	405
+thumana	1	Thumanë	81	41.5475	19.67778	403
+thumane	0	Thumanë	81	41.5475	19.67778	403
+thumani	1	Thumanë	81	41.5475	19.67778	403
+thumbe	1	Tumbe	1370	12.86801	74.98845	380
+thumeries	0	Thumeries	1016	50.47662	3.055	354
+thumersbach	0	Thumersbach	144	47.32952	12.81675	303
+thumesnil	2	Faches-Thumesnil	1016	50.58333	3.06667	421
+thumitz	2	Demitz-Thumitz	745	51.14149	14.24719	350
+thummalamenta	0	Thummalamenta	1371	15.02765	78.02347	409
+thun	0	Thun	540	46.75118	7.62166	464
+	1	Thun-Saint-Amand	1016	50.47276	3.45115	303
+thun saint amand	0	Thun-Saint-Amand	1016	50.47276	3.45115	303
+thunder bay	0	Thunder Bay	469	48.38202	-89.25018	504
+thunder bay east end	1	East End	469	48.3956	-89.22692	286
+thunder bolt	1	Thunderbolt	3632	32.03354	-81.04983	342
+thunderbolt	0	Thunderbolt	3632	32.03354	-81.04983	342
+thundorf	0	Thundorf	553	47.54594	8.96358	308
+	1	Thundorf in Unterfranken	747	50.20097	10.31906	308
+thundorf i sveits	1	Thundorf	553	47.54594	8.96358	308
+thundorf i ufr	1	Thundorf in Unterfranken	747	50.20097	10.31906	308
+thundorf i unterfranken	1	Thundorf in Unterfranken	747	50.20097	10.31906	308
+thundorf in unterfranken	0	Thundorf in Unterfranken	747	50.20097	10.31906	308
+thundorf tg	1	Thundorf	553	47.54594	8.96358	308
+thune	0	Thune	754	52.33261	10.51048	319
+thuneri	1	Tūnēri	1379	11.69699	75.63491	437
+thung	2	Takua Thung	3334	8.38373	98.45123	100
+thung chang	0	Thung Chang	3369	19.38786	100.87619	100
+thung fon	0	Thung Fon	3352	17.47167	103.26033	100
+thung hua chang	0	Thung Hua Chang	3338	18.00301	99.0278	100
+thung khao luang	0	Thung Khao Luang	3354	15.99397	103.86264	100
+thung khru	0	Thung Khru	3357	13.62849	100.50952	507
+thung klang	2	Ban Thung Klang	3369	19.01986	100.93503	390
+thung liau su	1	Tongliao	636	43.6125	122.26528	542
+thung sai	0	Thung Sai	3315	16.31489	99.83267	100
+thung saliam	0	Thung Saliam	3332	17.32106	99.56092	100
+thung salian	1	Thung Saliam	3332	17.32106	99.56092	100
+thung sang	1	Thung Yai	3316	8.30119	99.36611	100
+thung si udom	0	Thung Si Udom	3355	14.73303	104.90897	100
+thung song	0	Thung Song	3316	8.16453	99.68039	445
+	1	Thung Yai	3316	8.30119	99.36611	100
+thung tako	0	Thung Tako	3331	10.11022	99.08306	100
+thung wa	0	Thung Wa	3335	7.10957	99.75586	100
+thung yai	0	Thung Yai	3316	8.30119	99.36611	100
+thung yang daeng	0	Thung Yang Daeng	3364	6.61822	101.4265	100
+thungen	0	Thüngen	747	49.9414	9.8586	314
+thungersheim	0	Thüngersheim	747	49.87833	9.84917	344
+thunreshaefen	1	Tórshavn	1011	62.00973	-6.77164	442
+thunzini	0	Thunzini	3279	-25.95764	31.7274	328
+thuong	1	Bắc Giang	3758	21.27307	106.1946	565
+	2	Phú Thương	3739	21.08734	105.80671	459
+	2	Láng Thượng	3739	21.02374	105.8036	450
+	2	Cao Thượng	3758	21.38707	106.12931	379
+	2	Hồng Thượng	3770	16.18567	107.26085	323
+	2	Yên Thượng	3737	18.88333	105.28333	311
+thuong cat	0	Thượng Cát	3739	21.09342	105.73188	494
+thuong chau	1	Changzhou	615	31.77359	119.95401	652
+	1	Cangzhou	627	38.31124	116.85334	572
+	1	Sơn Dương	3741	21.69676	105.39901	100
+thuong duc	1	Changde	623	29.03205	111.69844	616
+thuong gjuc	1	Changde	623	29.03205	111.69844	616
+thuong hai	1	Shanghai	628	31.22222	121.45806	740
+thuong hutt	1	Upper Hutt	2456	-41.13827	175.0502	468
+thuong loc	0	Thượng Lộc	3738	18.39099	105.69995	370
+thuong nga	0	Thường Nga	3738	18.45	105.66667	368
+thuong ngo	1	Thường Nga	3738	18.45	105.66667	368
+thuong nhieu	1	Shangrao	635	28.45179	117.94287	605
+thuong thach	1	Hương Khê	3738	18.17669	105.70019	403
+thuong tin	0	Thường Tín	3739	20.86874	105.86125	100
+thuong xuan	0	Thường Xuân	3756	19.90294	105.34723	100
+thuot	2	Buôn Ma Thuột	3762	12.66747	108.03775	564
+thuqba	1	Thuqbah	2869	26.26022	50.20486	510
+thuqbah	0	Thuqbah	2869	26.26022	50.20486	510
+thur	0	Thür	749	50.35692	7.27689	316
+	1	El-Tor	923	28.24168	33.6222	458
+thuraiyur	0	Thuraiyur	1363	11.14805	78.59911	451
+thurayur	0	Thurayur	1379	11.52802	75.67089	415
+thure	0	Thuré	1015	46.8317	0.45938	345
+thurgel	1	Türi	903	58.80861	25.4325	371
+thurgoona	0	Thurgoona	155	-36.03626	146.99609	362
+thurial	2	Saint-Thurial	1022	48.02898	-1.93207	325
+thuriau	2	Saint-Thuriau	1022	48.01698	-2.95048	330
+thurin	1	Costa Mesa	3656	33.64113	-117.91867	505
+thuringen	0	Thüringen	150	47.2	9.76667	337
+thurins	0	Thurins	1020	45.68179	4.64079	342
+thurins le francais	1	Thurins	1020	45.68179	4.64079	342
+thurlby	0	Thurlby	1038	52.73879	-0.37868	334
+thurles	0	Thurles	1328	52.68194	-7.80222	390
+thurlton	0	Thurlton	1038	52.52881	1.55617	304
+thurmansbang	0	Thurmansbang	747	48.76627	13.3155	339
+thurmond	0	Thurmond	3636	36.36652	-80.92841	321
+thurmont	0	Thurmont	3626	39.62371	-77.41082	381
+thurn	0	Thurn	149	46.85056	12.76861	250
+thurnau	0	Thurnau	747	50.02542	11.39348	365
+thuro	1	Thurø By	768	55.0474	10.66385	353
+thuro by	0	Thurø By	768	55.0474	10.66385	353
+thurrock	2	West Thurrock	1038	51.47828	0.27672	389
+thursa	1	Thurso	1039	58.59271	-3.52594	387
+thursday	1	Thursday Island	154	-10.58257	142.21949	345
+thursday island	0	Thursday Island	154	-10.58257	142.21949	345
+thurso	0	Thurso	1039	58.59271	-3.52594	387
+	0	Thurso	470	45.6001	-75.24931	340
+thurston	0	Thurston	1038	52.25244	0.80749	347
+thury	1	Thury-Harcourt	1023	48.98434	-0.47519	328
+thury harcourt	0	Thury-Harcourt	1023	48.98434	-0.47519	328
+thusang	0	Thusang	3845	-24.62123	29.04054	312
+thusby	1	Tuusula	989	60.40368	25.02638	463
+thusis	0	Thusis	544	46.69724	9.43938	341
+thusuros	1	Tozeur	3433	33.91968	8.13352	457
+thuvakudi	1	Tuvāgudi	1363	10.74725	78.82133	459
+thuwal	0	Thuwal	2871	22.28272	39.11245	443
+thuy	2	Bình Thủy	3753	10.07431	105.73974	506
+	2	Hương Thủy	3770	16.42184	107.63999	498
+	2	Bến Thủy	3737	18.65	105.7	423
+	2	Sơn Thủy	3770	16.25282	107.27268	339
+	2	Cẩm Thủy	3756	20.20866	105.4695	100
+	2	Thanh Thủy	3743	21.17548	105.28388	100
+thuy hoa	1	Tuy Hòa	3762	13.09546	109.32094	519
+thuy phuong	0	Thụy Phương	3739	21.08333	105.78333	414
+thv	1	York	3639	39.9626	-76.72774	464
+thwi wathna	1	Thawi Watthana	3357	13.78316	100.37805	488
+thwing	0	Thwing	1038	54.11547	-0.3895	100
+thx	1	Turukhansk	2838	65.7968	87.96766	368
+thy	1	Thohoyandou	3845	-22.94564	30.48497	503
+	1	Hurup	766	56.74944	8.41953	344
+	2	Baisy-Thy	256	50.59708	4.47598	350
+thy le chateau	0	Thy-le-Château	256	50.28205	4.42955	339
+thyatira	1	Akhisar	3452	38.91852	27.84006	493
+thyatmyo	1	Thayetmyo	2106	19.32076	95.18272	499
+thyboron	0	Thyborøn	770	56.69846	8.21238	324
+thycattusserry	1	Thaikkattussery	1379	9.77147	76.34385	432
+	1	Thaikattussery	1379	10.46011	76.24357	389
+thyen an	1	Cheonan	1677	36.8065	127.1522	582
+thyez	0	Thyez	1020	46.08249	6.53777	373
+thymerais	2	Châteauneuf-en-Thymerais	1019	48.58112	1.24085	340
+thymiana	0	Thymianá	1129	38.31439	26.13259	320
+thyolo	0	Thyolo	2265	-16.06775	35.14046	395
+thyrnau	0	Thyrnau	747	48.61667	13.53333	361
+thysdrus	1	El Jem	3425	35.3	10.71667	433
+thystad	1	Mbanza-Ngungu	501	-5.25837	14.85838	515
+	1	Thisted	766	56.95523	8.69491	413
+thysville	1	Mbanza-Ngungu	501	-5.25837	14.85838	515
+thz	1	Tahoua	2345	14.8888	5.2692	520
+ti	1	Tea	3646	43.44637	-96.83588	369
+	1	Tye	3618	32.45762	-99.87148	310
+ti an der ra	1	Unadilla	3645	42.32536	-75.3124	304
+ti gardens	1	Tea Gardens	155	-32.66351	152.15404	345
+ti hua	1	Ürümqi	611	43.80096	87.60046	661
+ti hua cheng	1	Ürümqi	611	43.80096	87.60046	661
+ti hua hsien	1	Ürümqi	611	43.80096	87.60046	661
+ti hua shih	1	Ürümqi	611	43.80096	87.60046	661
+ti law kar yon	0	Ti Law Kar Yon	2102	17.04137	96.12676	321
+ti law kar yon ward	1	Ti Law Kar Yon	2102	17.04137	96.12676	321
+ti lin	1	Jilin	639	43.84652	126.5608	628
+ti lung	1	Keelung	3551	25.13089	121.74094	556
+ti n akof	1	Tin-Akoff	266	14.96549	-0.16335	100
+ti n essako	0	Ti-n-Essako	2097	18.45059	2.48795	100
+ti nan	1	Jinan	622	36.66833	116.99722	692
+ti ning	1	Jining	622	35.405	116.58139	609
+ti port de paix	0	Ti Port-de-Paix	1265	19.93333	-72.83333	454
+ti rocher	0	Ti Rocher	1751	13.81661	-60.93019	314
+ti si	1	Jixi	638	45.29322	130.96217	561
+ti tao	1	Didao	638	45.34725	130.83693	504
+	1	Taoyang	613	35.40135	103.85325	100
+ti tran tuan chau	1	Thị Trấn Thuận Châu	3744	21.43849	103.69	518
+ti tran zai tu	1	Thị Trấn Đại Từ	3742	21.63384	105.63766	525
+ti tran zong trieu	1	Thị Trấn Đông Triều	3761	21.08242	106.5138	540
+tia	1	Tirana	80	41.32744	19.81866	592
+	2	Dan Makham Tia	3319	13.85339	99.41042	100
+tia ju kuan	1	Jiayuguan	613	39.81121	98.28618	537
+tia juana	0	Tía Juana	3726	10.25927	-71.36343	438
+	1	Tijuana	2293	32.5027	-117.00371	628
+tia jue kuan	1	Jiayuguan	613	39.81121	98.28618	537
+tia mar	1	Tia Mare	2733	43.86667	24.63333	369
+tia mare	0	Tia Mare	2733	43.86667	24.63333	369
+tia mu s	1	Jiamusi	638	46.79711	130.31118	574
+tia sing	1	Jiaxing	629	30.7522	120.75	607
+tia tao	1	Chaturaphak Phiman	3354	15.84572	103.55719	100
+tiab	2	Pozm-e Tīāb	1447	25.3573	60.3165	347
+tiabaya	0	Tiabaya	2505	-16.45	-71.59	100
+tiachivka	0	Tiachivka	3599	48.03926	23.5868	319
+tiacziw	1	Tyachiv	3599	48.01092	23.57168	396
+tiadaye	1	Thiadiaye	3200	14.42038	-16.70258	430
+tiadiaje	1	Thiadiaye	3200	14.42038	-16.70258	430
+tiadiay	1	Thiadiaye	3200	14.42038	-16.70258	430
+tiadiaye	1	Thiadiaye	3200	14.42038	-16.70258	430
+tiagba	0	Tiagba	578	5.26028	-4.72333	361
+tiagbe	1	Tiagba	578	5.26028	-4.72333	361
+tiago	2	São Tiago	378	-20.91306	-44.50917	405
+tiago de custoias	2	São Tiago de Custoias	2683	41.2	-8.63333	428
+tiaha	0	Tiaha	578	5.29427	-4.48319	311
+tiahouo	0	Tiahouo	566	7.48796	-6.50595	349
+tiahuanaco	0	Tiahuanaco	352	-16.55228	-68.67953	348
+tiahynka	0	Tiahynka	3610	46.7809	33.05594	100
+tiakur	0	Tiakur	1298	-8.15	127.795	372
+tiana	0	Tiana	964	41.48201	2.26702	385
+	0	Tiana	1457	40.06746	9.14817	273
+tianba	0	Tianba	624	31.40108	108.86312	398
+tianba xiang	1	Tianba	624	31.40108	108.86312	398
+tianchang	0	Tianchang	627	37.99806	114.01556	479
+	0	Tianchang	617	32.68497	119.00932	100
+tianchang jiedao	1	Tianchang	617	32.68497	119.00932	100
+tianchang shi	1	Tianchang	617	32.68497	119.00932	100
+tianchang zhen	1	Tianchang	627	37.99806	114.01556	479
+tiancheng	0	Tiancheng	624	30.86761	108.36969	462
+	0	Tiancheng	625	29.54022	114.04155	100
+tiancheng zhen	1	Tiancheng	624	30.86761	108.36969	462
+	1	Tiancheng	625	29.54022	114.04155	100
+tianchi	0	Tianchi	613	33.22442	104.75163	379
+	0	Tianchi	614	30.28112	105.02346	100
+tiandeng	0	Tiandeng	633	23.08409	107.13946	100
+tianderah	1	Unadilla	3645	42.32536	-75.3124	304
+tiandiba	0	Tiandiba	614	27.70178	103.24806	100
+tiandong	0	Tiandong	633	23.59985	107.12255	100
+tiandu city	1	Tianducheng	629	30.38866	120.24258	418
+tianducheng	0	Tianducheng	629	30.38866	120.24258	418
+tiandzinas	1	Tianjin	630	39.14222	117.17667	714
+tiane	0	Tian’e	633	24.9933	107.1691	100
+tianeti	0	Tianeti	1052	42.10987	44.96784	355
+tianety	1	Tianeti	1052	42.10987	44.96784	355
+tianfu	0	Tianfu	622	37.26366	122.05228	506
+	0	Tianfu	624	29.87405	106.49816	449
+	1	Chengdu	614	30.66667	104.06667	732
+tianfu jiedao	1	Tianfu	622	37.26366	122.05228	506
+tianfu zhen	1	Tianfu	624	29.87405	106.49816	449
+tiang	2	Bagan Tiang	2301	5.11667	100.41667	413
+tiang men	1	Jiangmen	634	22.58333	113.08333	625
+tiangismanalko	1	Tianguismanalco	2272	18.97624	-98.44861	372
+	1	Tianguismanalco	2272	19.24124	-98.42288	368	San Martín Texmelucan
+tiangistengo	1	Tianguistengo	2273	20.72792	-98.63235	321
+tiangistengo la romera	1	Tianguistengo (La Romera)	2273	19.91417	-99.32583	366
+tiangistongo	1	Tianguistongo	2269	20.00408	-99.03868	331
+tiangua	0	Tianguá	365	-3.73222	-40.99167	488
+tianguan	0	Tianguan	624	28.83882	108.46026	394
+tianguismanalco	0	Tianguismanalco	2272	18.97624	-98.44861	372
+	0	Tianguismanalco	2272	19.24124	-98.42288	368	San Martín Texmelucan
+	2	La Trinidad Tianguismanalco	2272	18.89417	-98.0325	321
+tianguistenco	1	Santiago Tianguistenco de Galeana	2269	19.18075	-99.46762	412
+	2	San Miguel Tianguistenco	2272	19.29389	-98.53083	352
+tianguistenco de galeana	1	Santiago Tianguistenco de Galeana	2269	19.18075	-99.46762	412
+tianguistengo	0	Tianguistengo	2273	20.72792	-98.63235	321
+	1	Santiago Tianguistenco de Galeana	2269	19.18075	-99.46762	412
+tianguistengo la romera	0	Tianguistengo (La Romera)	2273	19.91417	-99.32583	366
+tianguistongo	0	Tianguistongo	2269	20.00408	-99.03868	331
+tianguizolco	2	San Miguel Tianguizolco	2272	19.15861	-98.44083	338
+tianhe	0	Tianhe	624	31.28761	108.19341	417
+tianhe xiang	1	Tianhe	624	31.28761	108.19341	417
+tianjhong	1	Tianzhong	3551	23.85808	120.5857	454
+tianjia	0	Tianjia	624	30.08963	105.85665	421
+tianjiacun	1	Xinhua	624	29.32363	108.60395	385
+tianjiao	0	Tianjiao	636	39.82553	109.99953	100
+tianjiao jiedao	1	Tianjiao	636	39.82553	109.99953	100
+tianjin	0	Tianjin	630	39.14222	117.17667	714
+tianjin eco city	2	Sino-Singapore Tianjin Eco-city	630	39.15314	117.78352	470
+tianjin shi	1	Tianjin	630	39.14222	117.17667	714
+tianjing	1	Tianjin	630	39.14222	117.17667	714
+tianjun	1	Xinyuan	612	37.3	99	100
+tianjun xian	1	Xinyuan	612	37.3	99	100
+tianlin	0	Tianlin	633	24.2973	106.22484	100
+tianliu	0	Tianliu	622	37	118.78333	483
+tianmen	0	Tianmen	625	30.65888	113.15369	100
+	1	Jingling	625	30.65	113.1	535
+tianning	0	Tianning	620	37.54722	112.16053	100
+tianning zhen	1	Tianning	620	37.54722	112.16053	100
+tianpeng	0	Tianpeng	614	30.98664	103.93933	478
+tianshan	0	Tianshan	636	43.88737	120.09336	100
+	1	Dabancheng	611	43.35623	88.30464	100
+	1	Xingfulu	611	43.7852	87.63545	100
+tianshan qu	1	Xingfulu	611	43.7852	87.63545	100
+tianshan zhen	1	Tianshan	636	43.88737	120.09336	100
+tianshui	0	Tianshui	613	34.57952	105.74238	608
+	1	Beidao	613	34.56861	105.89333	487
+	1	Qincheng	613	34.58028	105.72722	100
+tianshui shi	1	Qincheng	613	34.58028	105.72722	100
+tianshui wei	1	Tin Shui Wai	1200	22.45679	114.00234	546
+tianshuizhen	1	Qincheng	613	34.58028	105.72722	100
+tiantai	1	Tiantai Chengguanzhen	629	29.13633	121.02958	100
+	1	Tiandiba	614	27.70178	103.24806	100
+tiantai chengguanzhen	0	Tiantai Chengguanzhen	629	29.13633	121.02958	100
+tiantan	0	Tiantan	620	35.96611	111.84167	100
+tiantan zhen	1	Tiantan	620	35.96611	111.84167	100
+tiantang	0	Tiantang	617	30.85	116.35	100
+tiantzin	1	Tianjin	630	39.14222	117.17667	714
+tianwei	0	Tianwei	3551	23.8927	120.524	442
+tianxin qu	1	Qingyuan	623	28.1172	112.99846	100
+tianxing	0	Tianxing	624	31.47085	109.5399	350
+tianxing xiang	1	Tianxing	624	31.47085	109.5399	350
+tianxingsi	0	Tianxingsi	624	29.35151	106.76093	392
+tianyang	1	Tianzhou	633	23.74137	106.91311	100
+tianyi	0	Tianyi	636	41.56667	119.33333	100
+tianyi zhen	1	Tianyi	636	41.56667	119.33333	100
+tianyuan	0	Tianyuan	624	31.58832	109.20576	375
+tianzhen	1	Yuquan	620	40.44259	113.97442	100
+tianzhen xian	1	Yuquan	620	40.44259	113.97442	100
+tianzhong	0	Tianzhong	3551	23.85808	120.5857	454
+tianzhou	0	Tianzhou	633	23.74137	106.91311	100
+tianzhu zangzu zizhixian	1	Huazangsi	613	36.97653	103.13522	100
+tianzhuang	0	Tianzhuang	622	36.79583	119.73667	481
+tiao cuo	1	Jiaozuo	619	35.23925	113.23914	594
+tiao shih	1	Tiaoshi	624	29.27722	106.6425	446
+tiaojingling	1	Tiu Keng Leng	1203	22.29853	114.25115	471
+tiaong	0	Tiaong	2557	13.96383	121.32121	370
+tiaoshi	0	Tiaoshi	624	29.27722	106.6425	446
+tiaouo	1	Tiahouo	566	7.48796	-6.50595	349
+tiaple	0	Tiaplé	571	10.098	-5.38939	362
+tiapole	1	Tieupleu	565	7.04069	-8.15318	400
+tiapoum	0	Tiapoum	568	5.13622	-3.02308	377
+tiarei	0	Tiarei	2523	-17.53333	-149.33333	345
+tiaret	0	Tiaret	830	35.37103	1.31699	525
+tiaretas	1	Tiaret	830	35.37103	1.31699	525
+tiarlevo	1	Tyarlevo	2778	59.70777	30.44543	319
+tias	0	Tías	952	28.96108	-13.64502	430
+tiassale	0	Tiassalé	578	5.89839	-4.82293	455
+tiasso	0	Tiasso	571	9.71112	-6.25528	355
+tiatchiv	1	Tyachiv	3599	48.01092	23.57168	396
+tiatiebe	1	Tchintchébé	568	5.31097	-3.5572	335
+tiau kheng chhi	1	Zhaoqing	634	23.04893	112.46091	619
+tiavanaku	1	Tiahuanaco	352	-16.55228	-68.67953	348
+tib	1	Tibú	655	8.63895	-72.73583	413
+tiba	1	Chiba	1544	35.6	140.11667	599
+	1	Thepha	3356	6.82936	100.96431	100
+tibabar	1	Tambunan	2306	5.71667	116.4	447
+tibacuy	0	Tibacuy	641	4.35111	-72.45639	302	4.35° N 72.46° W
+	0	Tibacuy	641	4.35	-74.45179	100	4.35° N 74.45° W
+tibaes	2	Mire de Tibães	2682	41.55602	-8.47902	337
+tibagi	0	Tibagi	376	-24.50944	-50.41361	431
+tibagon	0	Tibagon	2556	7.2327	125.8628	359
+tibagy	1	Tibagi	376	-24.50944	-50.41361	431
+tibaji	1	Tibagi	376	-24.50944	-50.41361	431
+tibal og	1	Santo Tomas	2556	7.53361	125.62333	100
+tibaldi	0	Tibaldi	1466	45.43968	9.18081	376
+tibana	0	Ţibana	2739	46.98333	27.33333	385
+	0	Tibaná	642	5.31728	-73.39655	326
+tibanban	1	Tibanbang	2556	6.63153	126.10548	389
+tibanbang	0	Tibanbang	2556	6.63153	126.10548	389
+tibanesti	0	Ţibăneşti	2739	46.91667	27.33333	388
+tibasosa	0	Tibasosa	642	5.75	-73	355
+tibati	0	Tibati	607	6.46504	12.62843	455
+tibau	0	Tibau	364	-4.83722	-37.2525	373
+	1	Tibau do Sul	364	-6.18667	-35.09194	423
+tibau do sul	0	Tibau do Sul	364	-6.18667	-35.09194	423
+	1	Tibau	364	-4.83722	-37.2525	373
+tibau du sul	1	Tibau do Sul	364	-6.18667	-35.09194	423
+tibbat al imam	1	Ţayyibat al Imām	3265	35.26592	36.71219	447
+tibbetts turn	0	Tibbetts Turn	1693	19.73345	-79.78374	312
+tibbi jay singh	0	Tibbi Jay Singh	2564	30.87699	73.21607	398
+tibbi jaye singh	1	Tibbi Jay Singh	2564	30.87699	73.21607	398
+tibeita	0	Tibéita	566	7.18271	-5.82323	339
+tiben	1	Nagréongo	258	12.47847	-1.20129	100
+tibeni	0	Țibeni	2734	47.81618	26.02438	310
+tibeniግ miyanice	1	Tbeng Meanchey	1631	13.80731	104.98046	439
+tiberiada	1	Tiberias	1331	32.79396	35.53152	472
+tiberiade	1	Tiberias	1331	32.79396	35.53152	472
+tiberiades	1	Tiberias	1331	32.79396	35.53152	472
+tiberiado	1	Tiberias	1331	32.79396	35.53152	472
+tiberias	0	Tiberias	1331	32.79396	35.53152	472
+tiberija	1	Tiberias	1331	32.79396	35.53152	472
+tiberijada	1	Tiberias	1331	32.79396	35.53152	472
+tiberijas	1	Tiberias	1331	32.79396	35.53152	472
+tiberina	2	Torrita Tiberina	1469	42.23821	12.61633	275
+	2	Monte Santa Maria Tiberina	1475	43.43688	12.1622	198
+tiberiya	1	Tiberias	1331	32.79396	35.53152	472
+tiberon	1	Tiburon	3656	37.87354	-122.45664	396
+tiberya	1	Tiberias	1331	32.79396	35.53152	472
+tibeskert	1	Biskra	816	34.85038	5.72805	531
+tibet iman	1	Ţayyibat al Imām	3265	35.26592	36.71219	447
+tibi	0	Tibi	949	38.53072	-0.57776	318
+tibi jay singh	1	Tibbi Jay Singh	2564	30.87699	73.21607	398
+tibiao	0	Tibiao	2547	11.29152	122.03541	357
+tibidabo i les planes	2	Vallvidrera – el Tibidabo i les Planes	964	41.4197	2.08911	337
+tibigan	0	Tibigan	2550	9.9518	123.9622	405
+tibilisi	1	Tbilisi	1059	41.69143	44.83412	642
+tibillo	0	Tibillo	2512	-14.09306	-75.17194	227
+tibin	1	Nagréongo	258	12.47847	-1.20129	100
+tibingen	1	Tübingen	748	48.52266	9.05222	497
+tibingene	1	Tübingen	748	48.52266	9.05222	497
+tibiri	0	Tibiri	2348	13.56271	7.04848	454
+	0	Tibiri	2344	13.10575	3.99774	394
+tibirita	0	Tibirita	641	5.05227	-73.50459	297
+tibissa	1	Tébessa	833	35.40417	8.12417	529
+tiblauan	1	Tiblawan	2556	6.47834	126.10828	346
+tiblawan	0	Tiblawan	2556	6.47834	126.10828	346
+tiblesului	2	Groșii Țibleșului	2771	47.48983	24.06368	336
+tiblisi	1	Tbilisi	1059	41.69143	44.83412	642
+tiblissi	1	Tbilisi	1059	41.69143	44.83412	642
+tiblow	1	Bonner Springs	3623	39.05973	-94.88358	388
+tibna	1	Tibnah	1496	32.47521	35.73056	372
+tibnah	0	Tibnah	1496	32.47521	35.73056	372
+	1	At Tibnī	3268	35.6117	39.8181	100
+tibne	1	Tibnah	1496	32.47521	35.73056	372
+	1	At Tibnī	3268	35.6117	39.8181	100
+tibni	1	Tibnah	1496	32.47521	35.73056	372
+	2	At Tibnī	3268	35.6117	39.8181	100
+tibnin	1	Tebnine	1746	33.19399	35.40967	370
+tibnine	1	Tebnine	1746	33.19399	35.40967	370
+tibodo	1	Thibodaux	3625	29.79576	-90.82287	416
+tibolon	0	Tibolón	2278	20.6658	-88.93993	322
+tibou do sul	1	Tibau	364	-4.83722	-37.2525	373
+tiboura	1	Tivoli	1469	41.95952	12.8016	434
+tibri	0	Tibri	1383	32.00312	75.45052	407
+tibro	0	Tibro	2935	58.42453	14.16162	392
+tibshelf	0	Tibshelf	1038	53.14436	-1.34056	358
+tibu	0	Tibú	655	8.63895	-72.73583	413
+tibucani	0	Ţibucani	2755	47.1	26.53333	364
+tibucani de sus	1	Ţibucani	2755	47.1	26.53333	364
+tibucanii de sus	1	Ţibucani	2755	47.1	26.53333	364
+tibugagmanok	1	Tubigagmanoc	2550	10.6282	123.7489	359
+tibuliv	1	Tsybuliv	3594	49.07185	29.84459	354
+tibur	1	Tivoli	1469	41.95952	12.8016	434
+tiburon	0	Tiburon	3656	37.87354	-122.45664	396
+	0	Tiburon	1259	18.32589	-74.39598	349
+tibyasa	1	Eymirli	3465	37.16967	40.6859	301
+tibyat	1	Eymirli	3465	37.16967	40.6859	301
+tic	1	Titz	751	51.00619	6.42477	393
+tic ti	2	Colonia Río Lerma (Tic Ti)	2269	19.80556	-99.89722	337
+ticaco	0	Ticaco	2515	-17.44828	-70.0466	288
+ticala an	0	Ticala-an	2552	8.03528	124.62083	353
+tican	1	Caticlan	2547	11.93337	121.95981	363
+ticapampa	0	Ticapampa	2494	-9.75661	-77.44534	100
+ticchiena	1	Tecchiena	1469	41.68822	13.34538	370
+ticcusul vechiu	1	Ticuşu Vechi	2743	45.93333	25.1	293
+tice	0	Tice	3621	26.67479	-81.81508	365
+ticehurst	0	Ticehurst	1038	51.04652	0.4086	323
+ticengo	0	Ticengo	1466	45.36927	9.82766	258
+tich chi	1	Xizhi	3552	25.06615	121.65985	531
+ticha	0	Tichá	742	49.56999	18.22148	320
+tichau	1	Tychy	2579	50.13717	18.96641	511
+	1	Tichá	742	49.56999	18.22148	320
+tiche	2	Audun-le-Tiche	1018	49.47217	5.9555	377
+tichi	2	Ahuacachahue (Ndog'yo Itún Tichi)	2270	16.82861	-98.98556	312
+tichigan	0	Tichigan	3647	42.8289	-88.19759	371
+tichilesti	0	Tichileşti	2752	45.11667	27.9	363
+tichilla	1	Testour	3422	36.5513	9.44307	413
+tichin	1	Tyczyn	2573	49.96384	22.03398	353
+tichit	0	Tîchît	2150	18.44134	-9.49394	320
+tichitt	1	Tîchît	2150	18.44134	-9.49394	320
+tichla	0	Tichla	939	21.5837	-14.97222	378
+tichoreck	1	Tikhoretsk	2821	45.85307	40.11874	481
+tichoretsk	1	Tikhoretsk	2821	45.85307	40.11874	481
+tichorezk	1	Tikhoretsk	2821	45.85307	40.11874	481
+tichorieck	1	Tikhoretsk	2821	45.85307	40.11874	481
+tichouana	1	Tijuana	2293	32.5027	-117.00371	628
+tichuana	1	Tijuana	2293	32.5027	-117.00371	628
+tichvin	1	Tikhvin	2826	59.63924	33.52555	479
+tichvina	1	Tikhvin	2826	59.63924	33.52555	479
+tichwin	1	Tikhvin	2826	59.63924	33.52555	479
+ticina	1	Tyczyn	2573	49.96384	22.03398	353
+ticinese	0	Ticinese	1466	45.44981	9.18166	400
+ticineto	0	Ticineto	1467	45.09627	8.55315	313
+ticinium	1	Knin	1254	44.04063	16.19662	392
+ticino	0	Ticino	128	-32.69328	-63.43646	328
+	2	Castelletto Sopra Ticino	1467	45.72002	8.63362	396
+	2	Santo Stefano Ticino	1466	45.48635	8.91582	367
+	2	Borgo Ticino	1467	45.68931	8.60448	360
+	2	Boffalora Sopra Ticino	1466	45.46735	8.83095	360
+	2	Bernate Ticino	1466	45.47873	8.81834	324
+	2	Marano Ticino	1467	45.62783	8.63155	318
+	2	Carbonara al Ticino	1466	45.16374	9.0649	313
+	2	Vizzola Ticino	1466	45.62615	8.69651	152
+ticinum	1	Pavia	1466	45.19205	9.15917	482
+tick e ack gou ga	1	Buffalo	3645	42.88645	-78.87837	541
+tickencote	0	Tickencote	1038	52.67503	-0.53696	100
+tickhill	0	Tickhill	1038	53.43194	-1.10859	370
+tickton	0	Tickton	1038	53.86233	-0.3833	324
+ticktown	1	Jeffersonville	3624	37.97369	-83.84186	323
+	1	Elmer	3637	39.59511	-75.17018	313
+ticky bin	1	Vardaman	3635	33.87567	-89.17729	312
+ticlacayan	0	Ticlacayán	2509	-10.53448	-76.16407	309
+ticlan	1	Caticlan	2547	11.93337	121.95981	363
+ticleni	0	Ţicleni	2766	44.88333	23.4	372
+ticllas	0	Ticllas	2511	-13.1325	-74.33278	225
+ticllos	0	Ticllos	2494	-10.25237	-77.19115	279
+ticonderoga	0	Ticonderoga	3645	43.84867	-73.42345	353
+ticonic falls	1	Waterville	3643	44.55201	-69.63171	421
+ticopo	0	Ticopó	2278	20.88929	-89.43992	322
+ticrapo	0	Ticrapo	2513	-13.3818	-75.43255	100
+ticropo	1	Ticrapo	2513	-13.3818	-75.43255	100
+ticuantepe	0	Ticuantepe	2395	12.02263	-86.20493	412
+ticuch	1	Tikuch	2278	20.70273	-88.11273	313
+ticui	2	El Ticui	2270	17.21639	-100.44472	353
+ticul	0	Ticul	2278	20.39875	-89.53493	452
+ticuman	0	Ticumán	2277	18.75989	-99.11937	359
+ticusu vechi	0	Ticuşu Vechi	2743	45.93333	25.1	293
+ticusul	1	Ticuşu Vechi	2743	45.93333	25.1	293
+ticusul vechi	1	Ticuşu Vechi	2743	45.93333	25.1	293
+ticusul vechiu	1	Ticuşu Vechi	2743	45.93333	25.1	293
+ticvaniu mare	0	Ticvaniu Mare	2735	45.13528	21.63806	328
+ticvaniul mare	1	Ticvaniu Mare	2735	45.13528	21.63806	328
+ticvanul mare	1	Ticvaniu Mare	2735	45.13528	21.63806	328
+tid	1	Tiaret	830	35.37103	1.31699	525
+tida	1	San Pedro Tidaá	2275	17.3405	-97.37709	292
+tidaa	1	San Pedro Tidaá	2275	17.3405	-97.37709	292
+tidagolm	1	Tidaholm	2935	58.18035	13.95824	391
+tidaholm	0	Tidaholm	2935	58.18035	13.95824	391
+tidakholm	1	Tidaholm	2935	58.18035	13.95824	391
+tidangpala	1	Tideng Pale	1315	3.60815	116.90668	100
+tidavur	0	Tidāvūr	1363	11.49399	78.69745	392
+tidbury green	0	Tidbury Green	1038	52.38092	-1.85617	100
+tiddas	0	Tiddas	1903	33.56955	-6.26594	359
+tiddim	1	Tedim	2110	23.37583	93.65389	413
+tiddische	0	Tiddische	754	52.51754	10.80757	311
+tiddishe	1	Tiddische	754	52.51754	10.80757	311
+tideng pale	0	Tideng Pale	1315	3.60815	116.90668	100
+tidengpale	1	Tideng Pale	1315	3.60815	116.90668	100
+tideswell	0	Tideswell	1038	53.27807	-1.77292	322
+tidili mesfioua	0	Tidili Mesfioua	1897	31.46586	-7.61199	100
+tidishe	1	Tiddische	754	52.51754	10.80757	311
+tidji	1	Tījī	1882	32.01493	11.35461	384
+tidjikdja	1	Tidjikja	2150	18.55644	-11.42715	413
+tidjikja	0	Tidjikja	2150	18.55644	-11.42715	413
+tidmaine	0	Tidmaine	820	27.08272	-0.10861	365
+tidman	0	Tidman	2561	8.29861	126.33889	350
+tidnish	0	Tidnish	471	45.99367	-64.00949	313
+tidone	2	Pianello Val Tidone	1463	44.94666	9.40516	327
+tidung	2	Pulau Tidung	1306	-5.79776	106.49799	362
+tidung pala	1	Tideng Pale	1315	3.60815	116.90668	100
+tidworth	0	Tidworth	1038	51.23142	-1.66324	408
+tidzhdikdzha	1	Tidjikja	2150	18.55644	-11.42715	413
+tidzu	1	Chizu	1517	35.26667	134.23333	385
+tie	1	Tēpī	973	7.2	35.45	482
+tie ine	0	Tié-Iné	565	6.90141	-7.59785	391
+tie jang	1	Jieyang	634	23.5418	116.36581	628
+tie ndiekro	0	Tié-N'Diékro	573	7.42775	-4.76586	350
+tiebi	0	Tiébi	571	10.34391	-6.4023	317
+tiebiessou	0	Tiébiéssou	578	5.3525	-4.89056	399
+tiebila	0	Tiébila	571	9.74425	-5.82722	310
+tiebissou	0	Tiébissou	573	7.15772	-5.2248	439
+tiebissu	1	Tiébissou	573	7.15772	-5.2248	439
+tiebli	1	Tiobly	565	6.5332	-8.50041	310
+tiebly	0	Tiébly	565	7.49445	-7.20816	339
+tiebo	0	Tiébo	3199	14.63333	-16.23333	500
+tiecun	1	Nanzhushan	624	29.23785	107.18342	388
+tiecun xiang	1	Nanzhushan	624	29.23785	107.18342	388
+tiedepuisto	2	Viikin Tiedepuisto	989	60.22498	25.01408	281
+tiedio	0	Tiédio	575	7.88338	-3.28255	349
+tiedong	0	Tiedong	639	43.16228	124.40967	100
+tiedra	0	Tiedra	959	41.65239	-5.26688	260
+tiedrou	0	Tiédrou	565	7.41002	-7.39767	321
+tiefenbach	0	Tiefenbach	747	48.5	12.1	355	Lower Bavaria
+	0	Tiefenbach	747	49.18525	12.32337	335	Upper Palatinate
+	0	Tiefenbach	143	47.5354	16.21346	148
+tiefenbronn	0	Tiefenbronn	748	48.82398	8.80129	375
+tiefencastel	0	Tiefencastel	544	46.66014	9.57883	240
+tiefeng	0	Tiefeng	624	30.96768	108.39532	390
+	0	Tiefeng	638	47.33717	124.00493	100
+tiefeng qu	1	Tiefeng	638	47.33717	124.00493	100
+tiefeng xiang	1	Tiefeng	624	30.96768	108.39532	390
+tiefenort	0	Tiefenort	744	50.83946	10.16604	363
+tiefgraben	0	Tiefgraben	148	47.87385	13.30591	320
+tiefindougou	1	Tyéfindougou	577	8.15411	-5.73176	314
+tiefinzo	0	Tiefinzo	574	10.3986	-7.48291	303
+tiefosi	1	Tiefu	615	34.53333	118.03333	494
+tiefthal	0	Tiefthal	744	51.02257	10.94834	301
+tiefu	0	Tiefu	615	34.53333	118.03333	494
+tiegana	1	Tyégana	571	9.20199	-5.70862	336
+tiegang	0	Tiegang	634	22.60391	113.88241	383
+tieganlike	0	Tieganlike	638	39.02909	88.1903	371
+tieganlike xiang	1	Tieganlike	638	39.02909	88.1903	371
+tiegba	0	Tiégba	570	6.2328	-5.65306	405
+	1	Tiagba	578	5.26028	-4.72333	361
+tiegbahio	1	Tiégbayo	570	6.46946	-5.97681	352
+tiegbayo	0	Tiégbayo	570	6.46946	-5.97681	352
+tiegem	0	Tiegem	255	50.80901	3.47479	319
+tiegenhof	1	Nowy Dwór Gdański	2581	54.21305	19.11771	399
+tieghem	1	Tiegem	255	50.80901	3.47479	319
+tieh fo ssu	1	Tiefu	615	34.53333	118.03333	494
+tieh li	1	Tieli	638	46.97544	128.04804	503
+tieh li chen	1	Tieli	638	46.97544	128.04804	503
+tieh li hsien	1	Tieli	638	46.97544	128.04804	503
+tieh ling	1	Tieling	631	42.29306	123.84139	566
+tieh ling hsien	1	Tieling	631	42.29306	123.84139	566
+tieh shan pao	1	Tieli	638	46.97544	128.04804	503
+tieh so chiao	1	Tieqiao	624	31.04001	108.13362	462
+tieh tzu tien	1	Ulashan	636	40.665	108.74472	100
+tiejianggou	1	Tiekuang	624	29.23969	107.43815	351
+tiekane	1	Tékane	2149	16.60175	-15.34866	434
+tiekha marta	1	Achkhoy-Martan	2794	43.19219	45.28345	423
+tiekou carrefour	0	Tiékou-Carrefour	573	6.35872	-4.28598	392
+tiekpoloupleu	0	Tièkpoloupleu	565	7.23555	-8.16404	303
+tiekuang	0	Tiekuang	624	29.23969	107.43815	351
+tiekuang xiang	1	Tiekuang	624	29.23969	107.43815	351
+tiel	0	Tiel	2411	51.88667	5.42917	461
+tielen	0	Tielen	255	51.24295	4.89956	360
+tieli	0	Tieli	638	46.97544	128.04804	503
+tieli shi	1	Tieli	638	46.97544	128.04804	503
+tieli zhen	1	Tieli	638	46.97544	128.04804	503
+tieling	0	Tieling	631	42.29306	123.84139	566
+tielivogo	1	Tyélivogo	571	9.52229	-5.733	314
+tielmes	0	Tielmes	963	40.24652	-3.31461	337
+tielou	0	Tielou	613	32.90665	104.46445	392
+tielou zangzuxiang	1	Tielou	613	32.90665	104.46445	392
+tielouma	1	Tiérouma	577	7.88644	-5.97115	304
+tielrode	0	Tielrode	255	51.11303	4.17707	358
+tielt	0	Tielt	255	50.99931	3.32707	429	Provincie West-Vlaanderen
+	0	Tielt	255	50.9421	4.90505	370	Provincie Vlaams-Brabant
+tielt brabant	1	Tielt	255	50.9421	4.90505	370	Provincie Vlaams-Brabant
+tielt winge	0	Tielt-Winge	255	50.91743	4.88368	403
+tielt winge meensel kiezegem	1	Meensel-Kiezegem	255	50.89621	4.92496	308
+tielt winge tielt	1	Tielt	255	50.9421	4.90505	370	Provincie Vlaams-Brabant
+tiem sa chuy	1	Tsim Sha Tsui	1207	22.3	114.16667	439
+tiema	0	Tiéma	577	8.02044	-6.10892	350
+tiemaike	1	Temeke	611	47.22244	89.74276	366
+tiemaike xiang	1	Temeke	611	47.22244	89.74276	366
+tiemasoba	1	Tyémasoba	577	7.81532	-6.45253	301
+tiemassoba	1	Tyémasoba	577	7.81532	-6.45253	301
+tiematie	1	Tchamatché	569	5.28356	-6.05983	308
+tiemba	1	Tiinba	574	9.48893	-7.19808	304
+tiemblo	2	El Tiemblo	959	40.41533	-4.50156	359
+tieme	0	Tiéme	574	9.54452	-7.31778	391
+tiemelekro	0	Tiémélékro	568	6.49214	-4.61985	404
+tiemen	0	Tiemen	624	30.50249	107.71074	372
+tiemen xiang	1	Tiemen	624	30.50249	107.71074	372
+tiemnikow	1	Temnikov	2784	54.63059	43.21918	392
+tiemorokaha	1	Tyémorokaha	567	8.49923	-5.20325	308
+tiemou	1	Kiémou	571	9.0605	-5.54983	371
+tiempaka	1	Cempaka	1311	-3.73235	104.66759	100
+tiemu	1	Kiémou	571	9.0605	-5.54983	371
+tien	0	Tien	1617	11.44015	104.84615	349
+	2	Hà Tiên	3754	10.3831	104.48753	500
+tien chang	1	Tianchang	617	32.68497	119.00932	100
+tien chang chen	1	Tianchang	617	32.68497	119.00932	100
+tien chang cheng	1	Tianchang	617	32.68497	119.00932	100
+tien chang hsien	1	Tianchang	617	32.68497	119.00932	100
+tien chen	1	Yuquan	620	40.44259	113.97442	100
+tien chen hsien	1	Yuquan	620	40.44259	113.97442	100
+tien chen hsien cheng	1	Yuquan	620	40.44259	113.97442	100
+tien chia chen	1	Wuxue Shi	625	29.91525	115.41432	100
+tien chia pu	1	Wuxue Shi	625	29.91525	115.41432	100
+tien chiang	1	Guixi	624	30.33355	107.34545	528
+tien chiang hsien	1	Guixi	624	30.33355	107.34545	528
+tien chiang hsien cheng	1	Guixi	624	30.33355	107.34545	528
+tien chin	1	Tianjin	630	39.14222	117.17667	714
+tien ching	1	Tianjin	630	39.14222	117.17667	714
+	1	Xianshuigu	630	38.985	117.38278	487
+tien ching hsien	1	Xianshuigu	630	38.985	117.38278	487
+tien ching shih	1	Tianjin	630	39.14222	117.17667	714
+tien chou	1	Tianzhou	633	23.74137	106.91311	100
+tien chou chen	1	Tianzhou	633	23.74137	106.91311	100
+tien chou hsu	1	Tianzhou	633	23.74137	106.91311	100
+tien chun	1	Xinyuan	612	37.3	99	100
+tien chung	1	Tianzhong	3551	23.85808	120.5857	454
+tien chung chuang	1	Tianzhong	3551	23.85808	120.5857	454
+tien fou	1	Dianbu	617	31.87308	117.45803	100
+tien fou chen	1	Dianbu	617	31.87308	117.45803	100
+tien hai	0	Tiền Hải	3768	20.40557	106.50365	100
+tien hsun	1	Xinyuan	612	37.3	99	100
+tien i	1	Tianyi	636	41.56667	119.33333	100
+tien i hao	1	Tianyi	636	41.56667	119.33333	100
+tien ky	1	Tiên Phước	3766	15.48819	108.30736	100
+tien lang	0	Tiên Lãng	3771	20.72464	106.55391	100
+tien lin	1	Tianlin	633	24.2973	106.22484	100
+tien liu	1	Tianliu	622	37	118.78333	483
+tien loc	0	Tiến Lộc	3738	18.42942	105.79552	357
+tien men	1	Jingling	625	30.65	113.1	535
+tien men hsien	1	Jingling	625	30.65	113.1	535
+tien o	1	Tian’e	633	24.9933	107.1691	100
+tien oula	0	Tién Oula	565	6.74177	-7.04076	357
+tien oula ii	1	Tién Oula	565	6.74177	-7.04076	357
+tien pai	1	Shuidong	634	21.5134	111.00184	100
+tien pao	1	Debao	633	23.3228	106.61125	100
+tien pao hsien	1	Debao	633	23.3228	106.61125	100
+tien pao hsien cheng	1	Debao	633	23.3228	106.61125	100
+tien phuoc	0	Tiên Phước	3766	15.48819	108.30736	100
+tien pu	1	Dianbu	617	31.87308	117.45803	100
+tien shan	1	Tianshan	636	43.88737	120.09336	100
+tien shui	1	Beidao	613	34.56861	105.89333	487
+	1	Qincheng	613	34.58028	105.72722	100
+tien shui chen	1	Qincheng	613	34.58028	105.72722	100
+tien tai	1	Tiantai Chengguanzhen	629	29.13633	121.02958	100
+tien tai hsien	1	Tiantai Chengguanzhen	629	29.13633	121.02958	100
+tien tan ai	1	Ruidian	610	25.53171	98.40855	446
+tien teng	1	Tiandeng	633	23.08409	107.13946	100
+tien teng chen	1	Tiandeng	633	23.08409	107.13946	100
+tien teng hsiang	1	Tiandeng	633	23.08409	107.13946	100
+tien ti pa	1	Tiandiba	614	27.70178	103.24806	100
+tien tra	1	Trà My	3766	15.33965	108.22065	382
+tien tsao kang	1	Zhaodong	638	46.05223	125.9552	519
+tien tung	1	Tiandong	633	23.59985	107.12255	100
+tien wei	1	Tianwei	3551	23.8927	120.524	442
+tien wei tsun	1	Tianwei	3551	23.8927	120.524	442
+tien yang	1	Tianzhou	633	23.74137	106.91311	100
+tien yen	1	Thị Trấn Tiên Yên	3761	21.33133	107.40533	435
+tien yer	1	Thị Trấn Tiên Yên	3761	21.33133	107.40533	435
+tienan	1	Thị Trấn Tiên Yên	3761	21.33133	107.40533	435
+tienchow	1	Tianzhou	633	23.74137	106.91311	100
+tiencin	1	Tianjin	630	39.14222	117.17667	714
+tiencsin	1	Tianjin	630	39.14222	117.17667	714
+tiendorf	1	Thiendorf	745	51.29375	13.74124	336
+tiendt	1	Kièndi	575	8.16925	-2.77586	318
+tiendzin	1	Tianjin	630	39.14222	117.17667	714
+tiene	2	Niangourala-Tiéné	577	8.26534	-5.82049	321
+tienen	0	Tienen	255	50.80745	4.9378	450
+tienen bost	1	Bost	255	50.78879	4.94076	320
+tienen goetsenhoven	1	Goetsenhoven	255	50.76882	4.95157	317
+tienen oorbeek	1	Oorbeek	255	50.7991	4.89235	307
+tienen oplinter	1	Oplinter	255	50.83023	4.99002	337
+tienevlie	1	Tenafly	3637	40.92538	-73.96292	417
+tienevly	1	Tenafly	3637	40.92538	-73.96292	417
+tienfow	1	Dianbu	617	31.87308	117.45803	100
+tieng	2	A Tiêng	3766	15.90577	107.49077	341
+	2	Dầu Tiếng	3746	11.2741	106.35879	100
+tiengala	1	Tyengala	567	8.33971	-5.12556	342
+tiengen	2	Waldshut-Tiengen	748	47.62323	8.21717	435
+tienguedougou	0	Tienguédougou	567	8.39199	-4.74843	335
+tienigbe	1	Tiéningboué	577	8.17838	-5.72147	399
+	2	Bobosso-Tiénigbé	577	8.45183	-5.78737	405
+tieningboue	0	Tiéningboué	577	8.17838	-5.72147	399
+tieningbue	1	Tiéningboué	577	8.17838	-5.72147	399
+tieningoue	1	Tyénigoué	577	7.84819	-6.10421	344
+tienkeachin	1	Wuxue Shi	625	29.91525	115.41432	100
+tienkiachen	1	Wuxue Shi	625	29.91525	115.41432	100
+tienkiang	1	Guixi	624	30.33355	107.34545	528
+tienkiang hsien	1	Guixi	624	30.33355	107.34545	528
+tienko	0	Tienko	574	10.22472	-7.4825	360
+tienkouakrou	0	Tienkouakrou	575	7.21892	-3.06483	333
+tienkoula	1	Tchinkoula	565	6.12211	-7.48855	346
+tienloula	1	Tchinkoula	565	6.12211	-7.48855	346
+tienpanshan	1	Weichang	627	41.94763	117.75785	100
+tienpaoshan	1	Weichang	627	41.94763	117.75785	100
+tienraai	1	Tienray	2418	51.495	6.09306	302
+tienray	0	Tienray	2418	51.495	6.09306	302
+tientsin	1	Tianjin	630	39.14222	117.17667	714
+tienvolokaha	0	Tienvolokaha	577	8.76177	-6.38725	319
+tieny seably	0	Tiény-Séably	565	7.37758	-7.4544	337
+tieouleoula	0	Tiéouléoula	565	5.73615	-7.4018	352
+tiep	0	Tiep	2548	16.2382	119.8609	334
+tiepa	0	Tiépa	570	6.23694	-5.92107	320
+tiepleu	1	Tieupleu	565	7.04069	-8.15318	400
+tiepli	0	Tiépli	567	7.54151	-5.0055	310
+tiepo	1	Chiépo	570	5.69519	-5.06251	384
+tiepolo	2	Ca' Tiepolo	1462	44.94861	12.33917	357
+tieqiao	0	Tieqiao	624	31.04001	108.13362	462
+tieqiao zhen	1	Tieqiao	624	31.04001	108.13362	462
+tierachern	1	Thierachern	540	46.75319	7.57442	331
+tierce	0	Tiercé	1021	47.6157	-0.46787	360
+tiergarten	0	Tiergarten	755	52.51667	13.36667	387
+tieri	0	Tieri	154	-23.03829	148.34463	323
+tierlitzko	1	Horní Těrlicko	742	49.75177	18.4829	362
+tiermes	2	Montejo de Tiermes	959	41.36838	-3.20016	241
+tiern	1	Thiers	1020	45.85654	3.54758	414
+tierouma	0	Tiérouma	577	7.88644	-5.97115	304
+tierp	0	Tierp	2931	60.34269	17.51812	377
+tierra	2	Madre Tierra	891	-1.5423	-78.03471	100
+tierra alta	1	Tierralta	660	8.17361	-76.05917	442
+tierra amarilla	0	Tierra Amarilla	590	-27.46633	-70.26255	411
+	0	Tierra Amarilla	3657	36.70029	-106.54976	259
+tierra blanca	0	Tierra Blanca	2271	18.44771	-96.35912	468
+	0	Tierra Blanca	2283	20.7795	-100.37956	347
+	0	Tierra Blanca	2289	22.34904	-102.06498	337	Loreto
+	0	Tierra Blanca	2286	21.10038	-100.15961	332
+	0	Tierra Blanca	2271	21.15967	-97.91962	324	Tepetzintla
+	0	Tierra Blanca	2269	19.50667	-99.58389	314	Temoaya
+	0	Tierra Blanca	2289	23.82722	-103.07667	314	Río Grande
+	0	Tierra Blanca	2269	18.97222	-99.59194	310	Tenancingo
+	0	Tierra Blanca	2271	20.875	-97.46	307	Tuxpan
+	0	Tierra Blanca	2287	27.18773	-109.34514	303
+	2	Doctor Rodulfo Figueroa (Tierra Blanca)	2274	15.85083	-92.06222	335
+tierra blanca booxter	0	Tierra Blanca Booxter	2271	20.9942	-97.71764	321
+tierra blanca boxtel	1	Tierra Blanca Booxter	2271	20.9942	-97.71764	321
+tierra blanca boxter	1	Tierra Blanca Booxter	2271	20.9942	-97.71764	321
+tierra buena	0	Tierra Buena	3656	39.14878	-121.66691	346
+tierra colorada	0	Tierra Colorada	2270	17.16547	-99.52558	406	Juan R. Escudero
+	0	Tierra Colorada	2271	19.22571	-96.36921	311
+	0	Tierra Colorada	2270	18.26937	-99.47794	305	Tepecoacuilco de Trujano
+tierra fria	0	Tierra Fría	2286	20.46135	-101.03994	353
+tierra larga campo nuevo	0	Tierra Larga (Campo Nuevo)	2277	18.86444	-98.94806	303
+tierra negra	0	Tierra Negra	2272	20.24333	-97.95667	304
+tierra nueva	0	Tierra Nueva	2268	21.66904	-100.57287	372
+	0	Tierra Nueva	2271	19.93918	-97.01645	309	Atzalan
+	0	Tierra Nueva	2271	18.21012	-95.02108	307	Hueyapan de Ocampo
+tierra verde	0	Tierra Verde	3621	27.69197	-82.72343	357
+tierra y libertad	0	Tierra y Libertad	2274	16.37889	-93.86056	342
+	2	Unión Ejidal Tierra y Libertad	2282	19.6575	-98.3375	335
+tierrablanca	1	Tierra Blanca	2286	21.10038	-100.15961	332
+tierralta	0	Tierralta	660	8.17361	-76.05917	442
+tierranueva	1	Tierra Nueva	2268	21.66904	-100.57287	372
+tierras coloradas	0	Tierras Coloradas	2288	20.72889	-102.86083	319
+tierras coloradas san pedro	0	Tierras Coloradas (San Pedro)	2294	19.71889	-100.64639	305
+tierras koloradas	1	Tierras Coloradas	2288	20.72889	-102.86083	319
+tierras koloradas san pedro	1	Tierras Coloradas (San Pedro)	2294	19.71889	-100.64639	305
+tierras nuevas poniente	0	Tierras Nuevas Poniente	2650	18.46189	-66.4885	338
+tiers	1	Tires	1468	46.46817	11.52704	262
+tierz	0	Tierz	956	42.13356	-0.35489	251
+tierzo	0	Tierzo	951	40.74925	-1.93069	178
+ties	1	Thiès	3200	14.78944	-16.92602	550
+ties nones	1	Thiès Nones	3200	14.78333	-16.96667	540
+tiesa	2	Torrecillas de la Tiesa	948	39.56837	-5.74238	308
+tieschan	1	Těšany	734	49.03956	16.77003	312
+tieschen	0	Tieschen	145	46.78611	15.94222	245
+tieshan	0	Tieshan	624	29.68947	105.501	420
+tieshan zhen	1	Tieshan	624	29.68947	105.501	420
+tieshangang	0	Tieshangang	633	21.53305	109.4168	100
+tiesi	1	Thiesi	1457	40.52398	8.72001	347
+tiesserila	1	Tyésérila	574	9.94282	-7.64458	330
+tiessou	0	Tiéssou	567	7.51764	-5.65598	302
+tietar	0	Tiétar	948	40.02945	-5.48192	100
+	2	Tejeda de Tiétar	948	40.0179	-5.86953	300
+tiete	0	Tietê	373	-23.10194	-47.71472	458
+	2	Igaraçu do Tietê	373	-22.50917	-48.55778	436
+	2	Mineiros do Tietê	373	-22.40944	-48.45056	405
+tietjerk	1	Tytsjerk	2410	53.21343	5.90961	321
+tieton	0	Tieton	3663	46.70207	-120.75535	310
+tieu can	0	Tiểu Cần	3751	9.81166	106.19067	100
+tieu tac	1	Jiaozuo	619	35.23925	113.23914	594
+tieum	1	Filyos	3504	41.55383	32.02389	100
+tieupleu	0	Tieupleu	565	7.04069	-8.15318	400
+tievopleu	1	Tiévopleu I	565	7.0802	-8.13699	323
+tievopleu i	0	Tiévopleu I	565	7.0802	-8.13699	323
+tiexi	0	Tiexi	639	43.14569	124.3448	100
+	1	Nanshan	638	47.31284	130.27956	100
+tiexi jiedao	1	Nanshan	638	47.31284	130.27956	100
+tif	1	Ta’if	2871	21.27028	40.41583	584
+tif river fols	1	Thief River Falls	3649	48.11914	-96.18115	394
+tifarita	1	Tifariti	938	26.1579	-10.55889	348
+tifariti	0	Tifariti	938	26.1579	-10.55889	348
+tifaritis	1	Tifariti	938	26.1579	-10.55889	348
+tifauges	1	Tiffauges	1021	47.01288	-1.11173	316
+tifay	1	Titay	2551	7.8125	122.53444	406
+tifenbron	1	Tiefenbronn	748	48.82398	8.80129	375
+tifenbronn	1	Tiefenbronn	748	48.82398	8.80129	375
+tifenkastel	1	Tiefencastel	544	46.66014	9.57883	240
+tifenort	1	Tiefenort	744	50.83946	10.16604	363
+tifernina	2	Petrella Tifernina	1473	41.69135	14.69751	304
+tifernum tiberinum	1	Città di Castello	1475	43.46556	12.2375	435
+tifesti	0	Ţifeşti	2759	45.85	27.1	372
+tiffany	1	East Brooklyn	3641	41.79677	-71.89729	322
+tiffauges	0	Tiffauges	1021	47.01288	-1.11173	316
+tiffin	0	Tiffin	3627	41.1145	-83.17797	425
+	0	Tiffin	3648	41.70585	-91.66295	343
+tiffozh	1	Tiffauges	1021	47.01288	-1.11173	316
+tifgraben	1	Tiefgraben	148	47.87385	13.30591	320
+tifin	1	Tiffin	3627	41.1145	-83.17797	425
+tiflet	0	Tiflet	1903	33.89469	-6.30649	498
+tiflis	1	Tbilisi	1059	41.69143	44.83412	642
+tiflisskaya	1	Tbilisskaya	2821	45.36452	40.19679	439
+tifni	0	Tifni	1898	31.62777	-6.94093	100
+tifra	0	Tifrā	1382	22.06312	82.13129	418
+tifrah	0	Tifraẖ	1334	31.32657	34.67689	334
+tifton	0	Tifton	3632	31.45046	-83.5085	422
+tig	1	Teague	3618	31.62711	-96.28386	355
+tiga	2	Kawasan Penempatan Ulu Benut Tiga	2303	1.7497	103.277	451
+	2	Batu Tiga	2302	3.078	101.547	373
+	2	Pulau Tiga	1290	4.12685	97.8776	100
+tiga redelong	2	Simpang Tiga Redelong	1290	4.722	96.8743	100
+tiganasi	0	Ţigănaşi	2739	47.33333	27.46667	363
+tiganesti	0	Ţigăneşti	2744	43.9	25.36667	373
+	1	Ţigănaşi	2739	47.33333	27.46667	363
+tigania	1	Mihai Vodă	2737	44.43916	25.81957	331
+tiganian	1	Pythagóreio	1129	37.69102	26.94341	388
+tiganion	1	Pythagóreio	1129	37.69102	26.94341	388
+tigao	0	Tigao	2561	9.20889	126.17611	332
+tigaon	0	Tigaon	2559	13.6331	123.4968	410
+tigaraksa	0	Tigaraksa	1322	-6.22806	106.51389	100
+tigard	0	Tigard	3665	45.43123	-122.77149	471
+tigareni	1	Pădureni	2762	46.59316	24.027	316
+tigarunggu	0	Tigarunggu	1289	2.8965	98.7226	100
+tigasaki	1	Chigasaki	1509	35.33638	139.40434	539
+tigasaki chhi	1	Chigasaki	1509	35.33638	139.40434	539
+tigbao	0	Tigbao	2559	12.5546	123.3389	336
+	0	Tigbao	2551	7.42833	122.3275	335
+	1	Tigbaw	2559	12.1483	123.5909	350
+tigbauan	0	Tigbauan	2547	10.67466	122.3776	410
+	1	Plaridel	2546	10.5667	124.7645	359
+tigbaw	0	Tigbaw	2559	12.1483	123.5909	350
+	1	Tigbao	2559	12.5546	123.3389	336
+tigbinan	0	Tigbinan	2559	14.18648	122.46923	345
+tigbuan	1	Tigbauan	2547	10.67466	122.3776	410
+tigel kochubeyevka	1	Kochubeivka	3610	47.49596	33.21099	100
+tigemmi tamellalt	1	Casablanca	1902	33.58831	-7.61138	656
+tiger point	0	Tiger Point	3621	30.37853	-87.05552	349
+tiger town	1	Macon	3632	32.84069	-83.6324	496
+tigertown	1	Bennington	3654	42.87813	-73.19677	396
+tigervill	1	Tigerville	3628	35.06845	-82.36845	312
+tigerville	0	Tigerville	3628	35.06845	-82.36845	312
+tigery	0	Tigery	1024	48.64257	2.50779	315
+tiggiano	0	Tiggiano	1460	39.90284	18.36501	345
+tighassaline	1	Tirhassaline	1898	32.7822	-5.65282	398
+tigheglo	1	Tayeeglow	3210	4.01897	44.51111	333
+tighenif	0	Tighenif	829	35.41722	0.32982	460
+tighennif	1	Tighenif	829	35.41722	0.32982	460
+tighes hill	0	Tighes Hill	155	-32.90732	151.7509	292
+tighina	1	Bender	1941	46.83158	29.47671	504
+tighri	0	Tighri	1393	28.51225	77.24083	467
+tighza	0	Tighza	1898	33.18739	-5.62436	329
+tigi	0	Tigi	1307	-3.96667	136.26667	100
+	1	Tījī	1882	32.01493	11.35461	384
+tigieglo	1	Tayeeglow	3210	4.01897	44.51111	333
+tigil	0	Tigil’	2856	57.76114	158.6837	330
+tigina	1	Bender	1941	46.83158	29.47671	504
+tigiui	1	Tigui	2553	13.2681	122.0415	341
+tiglauigan	0	Tiglauigan	2547	10.9527	123.3575	384
+tiglawigan	1	Tiglauigan	2547	10.9527	123.3575	384
+tiglieto	0	Tiglieto	1465	44.52324	8.61925	279
+tigliole	0	Tigliole	1467	44.88625	8.07663	221
+tignapalan	0	Tignapalan	2552	8.26389	124.57472	361
+tignapoloan	1	Tignapalan	2552	8.26389	124.57472	361
+tignere	0	Tignère	607	7.36667	12.65	364
+tignes	0	Tignes	1020	45.49604	6.92463	338
+tignes sur boisses	1	Tignes	1020	45.49604	6.92463	338
+tignet	2	Le Tignet	1026	43.63979	6.84625	347
+tignieu	0	Tignieu	1020	45.75164	5.18911	372
+tignieu jameyzieu	1	Tignieu	1020	45.75164	5.18911	372
+tignoan	0	Tignoan	2557	14.56522	121.61786	362
+tignuan	1	Tignoan	2557	14.56522	121.61786	362
+tigpalay	0	Tigpalay	2551	7.49479	122.34496	374
+tigra	2	La Tigra	121	-27.11054	-60.58785	365
+tigrah	1	Petaẖ Tiqva	1333	32.0888	34.88666	543
+tigranakert	1	Diyarbakır	3459	37.91363	40.21721	626
+tigre	0	Tigre	114	-34.42603	-58.57962	449
+	1	Paraipaba	365	-3.43944	-39.14833	451
+	1	Arroio do Tigre	380	-29.33278	-53.09333	413
+	1	São João do Tigre	359	-8.07917	-36.84778	363
+	1	El Tigre	1218	14.93333	-87.98333	316
+	2	El Tigre	3711	8.88902	-64.2527	535
+	2	Delta del Tigre	3683	-34.76488	-56.3645	425
+	2	Pozo del Tigre	120	-24.89755	-60.32391	360
+	2	Juan Aldama (El Tigre)	2291	24.93972	-107.82083	346
+	2	El Tigre	2281	18.10194	-92.94194	335
+	2	Llano del Tigre	2295	22.12752	-105.30497	302
+tigre segunda manzana de crescencio morales	2	El Tigre (Segunda Manzana de Crescencio Morales)	2294	19.47361	-100.24417	302
+tigres san marcos	2	Los Tigres (San Marcos)	2271	17.89056	-95.34944	354
+tigri	1	Tighri	1393	28.51225	77.24083	467
+tigrilla	2	La Tigrilla	2274	15.98729	-92.85196	337
+tigrinhos	0	Tigrinhos	374	-26.68778	-53.15806	337
+tigtabon	0	Tigtabon	2551	6.89556	122.16694	355
+tiguha	0	Tiguha	2551	7.70444	123.21139	333
+tigui	0	Tigui	2553	13.2681	122.0415	341
+tiguib	0	Tiguib	2550	9.8008	123.1352	341
+tiguilillo	1	Jiquilillo	2394	12.74593	-87.4516	362
+tiguillaca	1	Tiquillaca	2504	-15.79738	-70.18687	243
+tiguina	1	San Pablo de Tiquina	352	-16.21795	-68.8428	351
+tiguion	0	Tiguion	2553	13.3347	121.861	348
+	1	Tigui	2553	13.2681	122.0415	341
+tiguisan	0	Tiguisan	2553	12.83941	121.46052	340
+tiguit	1	Valea Largă	2754	46.62257	24.07758	328
+tigum	0	Tigum	2547	10.78333	122.56667	334
+tigurd	1	Tigard	3665	45.43123	-122.77149	471
+tigvav	1	Tigwav	1261	18.43117	-72.86521	507
+tigveni	0	Tigveni	2761	45.13333	24.58333	356
+tigwav	0	Tigwav	1261	18.43117	-72.86521	507
+tigwi	1	Tigui	2553	13.2681	122.0415	341
+tigy	0	Tigy	1019	47.79365	2.19767	332
+tiha	1	Tiha Bârgăului	2756	47.23333	24.76667	364
+tiha barg	1	Tiha Bârgăului	2756	47.23333	24.76667	364
+tiha bargaului	0	Tiha Bârgăului	2756	47.23333	24.76667	364
+tiha birgaului	1	Tiha Bârgăului	2756	47.23333	24.76667	364
+tihange	0	Tihange	256	50.52974	5.26176	350
+tihany	0	Tihany	1279	46.91369	17.88918	316
+tihau	0	Tihău	2745	47.22724	23.32964	305
+tihhoretsk	1	Tikhoretsk	2821	45.85307	40.11874	481
+tihi	1	Tychy	2579	50.13717	18.96641	511
+tiholop	0	Tiholop	2278	20.33182	-88.68922	317
+tihoreck	1	Tikhoretsk	2821	45.85307	40.11874	481
+tihoretk	1	Tikhoretsk	2821	45.85307	40.11874	481
+tihoro	1	Tehoru	1298	-3.4432	129.5434	100
+tihosuco	0	Tihosuco	2279	20.19642	-88.37361	370
+tihovo	1	Tychowo	2585	53.92774	16.25771	340
+tihran	1	Tīrān	1428	32.70328	51.15381	434
+tihu	0	Tihu	1386	26.47584	91.26686	366
+tihua	1	Santo Domingo Pueblo	3657	35.51476	-106.36586	339
+tihuana	1	Tijuana	2293	32.5027	-117.00371	628
+tihuatlan	0	Tihuatlan	2271	20.71449	-97.53335	416
+tihvin	1	Tikhvin	2826	59.63924	33.52555	479
+tihvina	1	Tikhvin	2826	59.63924	33.52555	479
+tihvinae	1	Tikhvin	2826	59.63924	33.52555	479
+tihwa	1	Ürümqi	611	43.80096	87.60046	661
+tihwafu	1	Ürümqi	611	43.80096	87.60046	661
+tii	1	Tarinkot	31	32.62998	65.87806	400
+tii sjur sel	1	Tilly-sur-Seulles	1023	49.17598	-0.62605	312
+tiilst	1	Tilst	770	56.19376	10.11283	419
+tiinba	0	Tiinba	574	9.48893	-7.19808	304
+tiis ahaah iiahi	1	Dos Palos	3656	36.98606	-120.62657	371
+tiis bikooh	1	Fairview	3658	39.62635	-111.43963	310
+tiis daalkizhi nastlah	1	Newman	3656	37.31383	-121.02076	404
+tiis sia	1	Poplar-Cotton Center	3656	36.05635	-119.14919	339
+tiisbai bikooh	1	Enterprise	3658	37.57359	-113.71913	326
+tiisbainli	1	Orangeville	3658	39.22719	-111.0535	315
+tiishchiitah	1	Denair	3656	37.52632	-120.79687	364
+tiista	1	Alamo	3660	37.36496	-115.16446	304
+tiistah hozhoonii	1	Pleasant Grove	3658	40.36412	-111.73854	458
+tiistohi	1	Ferron	3658	39.09358	-111.13322	320
+tiistsooitah yili	1	Huntington	3658	39.32664	-110.96461	330
+tiistsooz ndeeshgizh	1	Crownpoint	3657	35.67808	-108.15118	336
+tiistsooz nideeshgizh	1	Crownpoint	3657	35.67808	-108.15118	336
+tiisyaakin	1	Holbrook	3655	34.90225	-110.15818	370
+tiisyaazh lani	1	Los Alamitos	3656	33.80307	-118.07256	406
+tij	1	Tijuana	2293	32.5027	-117.00371	628
+	2	Abū Tīj	921	27.04514	31.31845	502
+tijara	0	Tijāra	1375	27.93411	76.85541	439
+tijarafe	0	Tijarafe	952	28.7	-17.95	342
+tijarat	1	Tiaret	830	35.37103	1.31699	525
+tijera	1	Tijeras	2483	8.46926	-82.54838	306
+	2	La Tijera	2288	20.58167	-103.44056	409
+tijera amarila	1	Tierra Amarilla	3657	36.70029	-106.54976	259
+tijeras	0	Tijeras	2483	8.46926	-82.54838	306
+	2	Limón de Tijeras	2490	7.82269	-80.91598	182
+tijesno	1	Tisno	1254	43.80417	15.64333	308
+tiji	0	Tījī	1882	32.01493	11.35461	384
+tiji sjur sjol	1	Tilly-sur-Seulles	1023	49.17598	-0.62605	312
+tiji uzu	1	Tizi Ouzou	823	36.71182	4.04591	502
+tijikja	1	Tidjikja	2150	18.55644	-11.42715	413
+tijkhi	1	Tyhee	3661	42.95158	-112.46637	305
+tijlertaun	1	Tylertown	3635	31.11601	-90.14203	318
+tijlt	1	Tielt	255	50.99931	3.32707	429	Provincie West-Vlaanderen
+tijndall	1	Tyndall	3646	42.99333	-97.86285	302
+tijndall ehjr fors bejs	1	Tyndall Air Force Base	3621	30.08535	-85.60731	348
+tijnen	1	Tienen	255	50.80745	4.9378	450
+tijnje	0	Tijnje	2410	53.03058	5.99193	320
+tijola	0	Tíjola	947	37.34606	-2.43326	357
+tijoretsk	1	Tikhoretsk	2821	45.85307	40.11874	481
+tijron	1	Tyrone	3632	33.47123	-84.59715	386
+	1	Tyrone	3639	40.67062	-78.23862	373
+tijuana	0	Tijuana	2293	32.5027	-117.00371	628
+tijuano	1	Tijuana	2293	32.5027	-117.00371	628
+tijuca	2	Barra da Tijuca	377	-22.99835	-43.36545	562
+tijucal	1	Presidente Kubitschek	378	-18.61518	-43.56169	100
+tijucas	0	Tijucas	374	-27.24139	-48.63361	471
+	1	Tijucas do Sul	376	-25.92842	-49.18008	425
+tijucas do sul	0	Tijucas do Sul	376	-25.92842	-49.18008	425
+tijvin	1	Tikhvin	2826	59.63924	33.52555	479
+tik	1	Thika	1569	-1.03326	37.06933	540
+tikadi	0	Tikādi	1369	21.25765	79.22605	414
+tikaitnagar	0	Tikaitnagar	1366	26.94612	81.56583	395
+tikakro	0	Tikakro	567	7.84246	-5.16909	326
+tikalaan	1	Ticala-an	2552	8.03528	124.62083	353
+tikam batu	0	Tikam Batu	2299	5.58718	100.44018	392
+tikamgarh	0	Tīkamgarh	1377	24.74327	78.83061	490
+tikanli	0	Tikanlı	201	41.02106	47.75538	327
+tikanly	1	Tikanlı	201	41.02106	47.75538	327
+tikappunai	1	Otrada	2857	44.06832	145.86454	351
+tikappunay	1	Otrada	2857	44.06832	145.86454	351
+tikapur	0	Ṭikāpur	2436	28.52819	81.11828	465
+tikarapara	0	Tikarapāra	1387	19.62392	83.49543	392
+tikari	1	Tekāri	1376	24.94253	84.84265	433
+tikarpada	1	Tikarapāra	1387	19.62392	83.49543	392
+tikhan	1	Tihany	1279	46.91369	17.88918	316
+tikheron	1	Tycheró	1134	41.02878	26.29455	331
+tikhi	1	Tychy	2579	50.13717	18.96641	511
+tikhion	1	Tycheró	1134	41.02878	26.29455	331
+tikhola	1	Tíjola	947	37.34606	-2.43326	357
+tikhonkaya stantsiya	1	Birobidzhan	2855	48.793	132.92033	487
+tikhookeanskij	1	Fokino	2852	42.97096	132.41035	441
+tikhookeanskiy	1	Fokino	2852	42.97096	132.41035	441
+tikhoreck	1	Tikhoretsk	2821	45.85307	40.11874	481
+	1	Parkovyy	2821	45.83306	40.14556	366
+tikhoretsk	0	Tikhoretsk	2821	45.85307	40.11874	481
+tikhoretskiy	1	Parkovyy	2821	45.83306	40.14556	366
+tikhosuko	1	Tihosuco	2279	20.19642	-88.37361	370
+tikhoukaya stantsiya	1	Birobidzhan	2855	48.793	132.92033	487
+tikhovo	1	Tychowo	2585	53.92774	16.25771	340
+tikhtla de gerrero	1	Tixtla de Guerrero	2270	17.56732	-99.39799	436
+tikhua	1	Ürümqi	611	43.80096	87.60046	661
+tikhuana	1	Tijuana	2293	32.5027	-117.00371	628
+tikhuanae	1	Tijuana	2293	32.5027	-117.00371	628
+tikhva	1	Ürümqi	611	43.80096	87.60046	661
+tikhvin	0	Tikhvin	2826	59.63924	33.52555	479
+tikhvine	1	Tikhvin	2826	59.63924	33.52555	479
+tikhvinu	1	Tikhvin	2826	59.63924	33.52555	479
+tiki island	0	Tiki Island	3618	29.29709	-94.91709	302
+tiki islehnd	1	Tiki Island	3618	29.29709	-94.91709	302
+tikicheo	1	Tiquicheo	2294	18.90155	-100.73682	351
+tikil dingai	1	Tikil Dingay	971	12.98417	37.04417	445
+tikil dingay	0	Tikil Dingay	971	12.98417	37.04417	445
+tikinmul	0	Tikinmul	2284	19.76611	-90.22306	322
+tikipaya	1	Tiquipaya	351	-17.33801	-66.21579	480
+tikipunga	0	Tikipunga	2459	-35.68818	174.32018	363
+tikiw	0	Tikiw	2549	15.31193	120.86116	345
+tikjanly	1	Tikanlı	201	41.02106	47.75538	327
+tikkanbankad	0	Tikkanbankad	1363	8.2216	77.27335	415
+tikkotti	0	Tikkotti	1379	11.48333	75.61667	443
+tikkurila	0	Tikkurila	989	60.29349	25.03758	395
+tiko	0	Tiko	606	4.075	9.36005	498
+tikocin	1	Tykocin	2577	53.20567	22.77457	328
+tikocina	1	Tykocin	2577	53.20567	22.77457	328
+tikocinas	1	Tykocin	2577	53.20567	22.77457	328
+tikoe	1	Tiku	1288	-0.3958	99.92307	100
+tikok	2	Lido Tikok	1386	27.288	95.73579	371
+tikonderoga	1	Ticonderoga	3645	43.84867	-73.42345	353
+tikopo	1	Ticopó	2278	20.88929	-89.43992	322
+tikor	1	Digor	3527	40.36896	43.40997	336
+tikotti	1	Tikkotti	1379	11.48333	75.61667	443
+tikret	1	Tikrīt	1400	34.61581	43.67861	463
+tikri	0	Tīkri	1366	29.2291	77.35479	414
+tikri kalan	0	Tikri Kalān	1393	28.68355	76.97007	391
+tikri khurd	0	Tīkri Khurd	1393	28.83539	77.1195	414
+tikrit	0	Tikrīt	1400	34.61581	43.67861	463
+tikritas	1	Tikrīt	1400	34.61581	43.67861	463
+tiksi	0	Tiksi	2851	71.69075	128.86524	376
+tiksii	1	Tiksi	2851	71.69075	128.86524	376
+tiksis	1	Tiksi	2851	71.69075	128.86524	376
+tikskakalkupul	1	Tixcacalcupul	2278	20.53692	-88.26998	354
+tikskakaltujub	1	Tixcacaltuyub	2278	20.49257	-88.9163	333
+tikskankal	1	Tixcancal	2278	21.03534	-87.85077	334
+tiksmadekhe chikito	1	Tixmadeje Chiquito	2269	19.96556	-99.91444	314
+tiksmeuak	1	Tixmehuac	2278	20.23608	-89.10716	338
+tikspeual	1	Tixpéhual	2278	20.97742	-89.44222	354
+tikstlansingo	1	Tixtlancingo	2270	17.05707	-99.96137	356
+tiksualaktun	1	Tixhualactún	2278	20.64403	-88.14308	320
+tiku	0	Tiku	1288	-0.3958	99.92307	100
+tikuch	0	Tikuch	2278	20.70273	-88.11273	313
+tikul	1	Ticul	2278	20.39875	-89.53493	452
+tikuma	1	Chikuma	1545	36.52715	138.08943	477
+tikuma chhi	1	Chikuma	1545	36.52715	138.08943	477
+tikuman	1	Ticumán	2277	18.75989	-99.11937	359
+tikurila	1	Tikkurila	989	60.29349	25.03758	395
+tikusei chhi	1	Chikusei	1521	36.316	139.98238	500
+tikusej	1	Chikusei	1521	36.316	139.98238	500
+tikusino	1	Chikushino-shi	1520	33.49631	130.5156	501
+tikva	2	Ganei Tikva	1333	32.05971	34.8732	441
+tikvaniul mare	1	Ticvaniu Mare	2735	45.13528	21.63806	328
+tikves	1	Kavadarci	2033	41.43344	22.01218	459
+tikyanly	1	Tikanlı	201	41.02106	47.75538	327
+til	0	Tīl	1420	38.24845	45.46182	352
+	1	Tiel	2411	51.88667	5.42917	461
+	1	Tulle	1015	45.26582	1.77233	423
+	1	Korkut	3487	38.7339	41.78396	391
+	1	Till	2669	32.20068	35.21293	366
+til armen	1	Kızıltepe	3465	37.18836	40.57723	518
+til hamdun	1	Toprakkale	3488	37.06855	36.14661	393
+til hamtanoy	1	Toprakkale	3488	37.06855	36.14661	393
+tila	0	Tila	2274	17.30032	-92.42595	386
+tilagne tokossel	1	Tilogne Tokossel	3201	15.96667	-13.6	402
+tilali	1	Titili	2504	-15.51469	-69.34815	221
+tilalo	1	Karaçalı	3459	37.95444	40.31696	328
+tilalu	1	Karaçalı	3459	37.95444	40.31696	328
+tilamoeta	1	Tilamuta	1314	0.5273	122.3463	100
+tilamuk	1	Tillamook	3665	45.4564	-123.84553	370
+tilamuta	0	Tilamuta	1314	0.5273	122.3463	100
+tilang pur kotla	0	Tilang Pur Kotla	1393	28.64956	77.02724	413
+tilantongo	1	Santiago Tilantongo	2275	17.28379	-97.3396	268
+tilapa	0	Tilapa	2272	18.59717	-98.55156	344
+	1	San José Tilapa	2272	18.16361	-97.10137	332
+	1	Santiago Tilapa	2270	17.25889	-98.26107	303
+	2	Santiago Tílapa	2269	19.18953	-99.42089	400
+	2	San Juan Tilapa	2269	19.22167	-99.65977	393
+tilapan	0	Tilapan	2271	18.34917	-95.32806	326
+tilaran	0	Tilarán	675	10.46701	-84.96775	386
+tilau	1	Tülau	754	52.57578	10.87818	318
+tilberja	1	Tillberga	2945	59.68333	16.61667	333
+tilbesin	1	Tepebağ	3465	37.33876	40.27018	332
+tilburch	1	Tilburg	2412	51.55551	5.0913	535
+tilburg	0	Tilburg	2412	51.55551	5.0913	535
+tilburga	1	Tilburg	2412	51.55551	5.0913	535
+tilburgas	1	Tilburg	2412	51.55551	5.0913	535
+tilburgo	1	Tilburg	2412	51.55551	5.0913	535
+tilbury	0	Tilbury	1038	51.46248	0.35856	415
+	0	Tilbury	469	42.26679	-82.43311	367
+	2	East Tilbury	1038	51.48053	0.41714	374
+tilbury fort	1	Tilbury	1038	51.46248	0.35856	415
+tilcajete	1	San Martín Tilcajete	2275	16.85991	-96.69547	324
+tilcara	0	Tilcara	124	-23.57817	-65.39516	375
+tilcoco	2	Quinta de Tilcoco	593	-34.3555	-70.96527	388
+tilcuatla	1	San Juan Tilcuautla	2273	20.15675	-98.80144	342
+tilcuautla	1	San Juan Tilcuautla	2273	20.15675	-98.80144	342

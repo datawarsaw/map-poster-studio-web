@@ -1,0 +1,1239 @@
+#9b12d0181f73
+jouvil	1	Yeovil	1038	50.94159	-2.63211	470
+jouvilis	1	Yeovil	1038	50.94159	-2.63211	470
+joux	1	Joux-la-Ville	1025	47.62241	3.86217	305
+	2	Saint-Paul-Cap-de-Joux	1027	43.64695	1.97543	301
+joux la ville	0	Joux-la-Ville	1025	47.62241	3.86217	305
+jouy	0	Jouy	1019	48.51005	1.54501	328
+	1	Jouy-le-Moutier	1024	49.01068	2.04028	428
+	1	Jouy-en-Josas	1024	48.75909	2.16966	392
+	1	Jouy-sur-Morin	1024	48.795	3.27238	333
+	1	Jouy-aux-Arches	1018	49.06148	6.07925	321
+	1	Jouy-le-Châtel	1024	48.66651	3.13036	319
+	1	Jouy-le-Potier	1019	47.74553	1.81115	315
+jouy aux arches	0	Jouy-aux-Arches	1018	49.06148	6.07925	321
+jouy en josas	0	Jouy-en-Josas	1024	48.75909	2.16966	392
+jouy le chatel	0	Jouy-le-Châtel	1024	48.66651	3.13036	319
+jouy le moutier	0	Jouy-le-Moutier	1024	49.01068	2.04028	428
+jouy le peuple	1	Jouy-en-Josas	1024	48.75909	2.16966	392
+jouy le potier	0	Jouy-le-Potier	1019	47.74553	1.81115	315
+jouy sur morin	0	Jouy-sur-Morin	1024	48.795	3.27238	333
+jovalium	1	Valpovo	1248	45.66083	18.41861	380
+jovallanos	1	Jovellanos	688	22.80454	-81.19177	467
+jovellanos	0	Jovellanos	688	22.80454	-81.19177	467
+jovellar	0	Jovellar	2559	13.0695	123.5999	360
+	0	Jovellar	2556	7.0635	126.45558	337
+jovellari	1	Jovellar	2556	7.0635	126.45558	337
+jovencan	0	Jovencan	1474	45.71486	7.2726	280
+jovensuu	1	Joensuu	997	62.60118	29.76316	489
+jovero	1	Miches	795	18.98364	-69.0476	397
+jovertorneo	1	Övertorneå	2930	66.38778	23.65425	328
+joveyn	1	Lāsh-e Juwayn	33	31.71382	61.62272	100
+jovi	1	Khalaf-e Mosallam	1417	32.1171	48.24232	330
+jovi ye majid	1	Khalaf-e Mosallam	1417	32.1171	48.24232	330
+joviania	0	Joviânia	381	-17.80583	-49.61278	386
+jovik	1	Gjøvik	2424	60.79574	10.69155	425
+jovikas	1	Gjøvik	2424	60.79574	10.69155	425
+joviles	1	Juviles	947	36.94879	-3.22586	231
+jovim	0	Jovim	2683	41.11102	-8.51903	385
+jovita	0	Jovita	128	-34.51886	-63.94404	361
+jovon	1	Yovon	3391	38.31408	69.03784	424
+jovti vodi	1	Zhovti Vody	3588	48.34518	33.49743	462
+jovti vody	1	Zhovti Vody	3588	48.34518	33.49743	462
+jow kar	1	Jowkār	1433	34.43259	48.68542	336
+jowai	0	Jowai	1384	25.43596	92.19132	445
+jowand	1	Jawand	40	35.06361	64.14917	100
+jowhar	1	Jawhar	3220	2.78087	45.50048	467
+jowhavey	1	Mādavān	1442	30.71525	51.54131	396
+jowkar	0	Jowkār	1433	34.43259	48.68542	336
+jowlarestan	0	Jowlarestān	1428	32.57648	51.54999	339
+jowraqan	1	Jūraqān	1433	34.8849	48.55444	397
+jowrshar	1	Lasht-e Neshā	1421	37.36124	49.86108	402
+jowrshar sarbazar	1	Lasht-e Neshā	1421	37.36124	49.86108	402
+jowsheqan e estark	1	Jūsheqān-e Estark	1428	34.04533	51.22279	331
+jowsheqan estark	1	Jūsheqān-e Estark	1428	34.04533	51.22279	331
+jowvi	1	Khalaf-e Mosallam	1417	32.1171	48.24232	330
+jowzdan	0	Jowzdān	1428	32.55605	51.37297	385
+joy	1	Troy	3643	44.66479	-69.24088	300
+	2	Mount Joy	3639	40.10982	-76.5033	391
+	2	‘Alāqahdārī Shāh Jōy	36	32.52154	67.41315	100
+joya	2	La Joya	2293	32.44363	-117.00371	443
+	2	La Joya	2277	18.89054	-99.12493	414	Yautepec
+	2	La Joya	2277	18.66667	-99.46667	412	Coatlán del Río
+	2	La Joya	3618	26.24702	-98.48141	363
+	2	La Joya	2269	19.27639	-99.75889	358	Zinacantepec
+	2	La Joya	2292	23.8375	-103.99861	326
+	2	San Pedro la Joya	2272	19.06528	-97.83806	324
+	2	Ejido la Joya	2286	21.14325	-101.73922	320
+	2	La Joya	2269	18.9725	-99.65278	315	Villa Guerrero
+	2	La Joya	2271	19.60986	-97.02589	314
+	2	Barrio la Joya	2269	19.42	-100.09972	310
+	2	La Joya	2284	19.48028	-90.67333	301
+	2	La Joya	2505	-16.4238	-71.81834	100
+joya de calvillo	1	La Joya de Calvillo	2286	20.74813	-101.60831	309
+joya de los sachas	2	La Joya de Los Sachas	885	-0.29394	-76.85573	100
+joya de rodriguez	2	San Lorenzo Joya de Rodríguez	2272	19.05444	-97.85333	321
+joya rizos del saucillo	2	Rizos de la Joya (Rizos del Saucillo)	2286	21.14861	-101.76194	343
+joyabaj	0	Joyabaj	1141	14.99311	-90.80161	412
+joyali	1	Khojaly	181	39.91361	46.79213	376
+joyambaz	1	Hojambaz	3418	38.11635	65.00347	413
+joyce	2	Burton Joyce	1038	52.98825	-1.03407	358
+joydebpur	1	Gazipur	249	23.99844	90.42234	643
+joydeypur	1	Gazipur	249	23.99844	90.42234	643
+joyeuse	0	Joyeuse	1020	44.47951	4.23778	320
+joynagar	1	Jaynagar Majilpur	1385	22.1752	88.42008	441
+joynagar majilpur	1	Jaynagar Majilpur	1385	22.1752	88.42008	441
+joynagar mazilpur	1	Jaynagar Majilpur	1385	22.1752	88.42008	441
+joynagar mojilpur	1	Jaynagar Majilpur	1385	22.1752	88.42008	441
+joynagar mozilpur	1	Jaynagar Majilpur	1385	22.1752	88.42008	441
+joyner	0	Joyner	154	-27.27613	152.94471	315
+joyo	0	Jōyō	1523	34.84396	135.80561	487
+joypur hat	0	Joypur Hāt	252	25.10147	89.02734	486
+joypurhat	1	Joypur Hāt	252	25.10147	89.02734	486
+joz	2	Wadi al-Joz	2669	31.78991	35.23664	411
+jozefgrod	1	Balta	3591	47.93596	29.62225	427
+jozefoslaw	0	Józefosław	2572	52.1005	21.04629	365
+jozefov	1	Józefów	2572	52.13707	21.23589	425	Powiat otwocki
+	1	Józefów	2571	50.48119	23.05404	339
+jozefow	0	Józefów	2572	52.13707	21.23589	425	Powiat otwocki
+	0	Józefów	2571	50.48119	23.05404	339
+	0	Józefów	2572	52.19446	20.69592	325	Powiat warszawski zachodni
+jozefow nad wisla	0	Józefów nad Wisłą	2571	51.04183	21.83018	302
+jozgat	1	Yozgat	3463	39.82	34.80444	494
+jozgatas	1	Yozgat	3463	39.82	34.80444	494
+jozini	0	Jozini	3847	-27.4296	32.06658	100
+jozsa	1	Debrecen	1272	47.53167	21.62444	531
+jozsef attila lakotelep	0	József Attila-lakótelep	1277	47.46413	19.11681	378
+jozsefvaros	0	Józsefváros	1277	47.48938	19.07292	459
+	1	Timişoara	2767	45.75372	21.22571	540
+	1	Budapest VIII. kerület	1277	47.48919	19.07012	462
+jpa	1	João Pessoa	359	-7.115	-34.86306	591
+jpd	1	Pasadena	3656	34.14778	-118.14452	515
+jpe	1	Paragominas	363	-2.99565	-47.35488	502
+jpo	1	Patos	359	-7.02444	-37.28	497
+jpr	1	Ji Paraná	384	-10.88528	-61.95167	515
+jpy	1	Paraty	377	-23.21778	-44.71306	418
+jqe	1	Jaqué	2481	7.51826	-78.16343	317
+jqj	1	Qianjiang	625	30.421	112.8919	525
+jrahovit	0	Jrahovit	83	40.0473	44.4751	304
+jraifia	0	Jraifia	939	24.91219	-14.82118	314
+jrajws	1	Jarājūs	927	25.87198	32.75585	431
+jrakan	1	Jabrayil	185	39.39917	47.02835	398
+jrarat	0	Jrarat	87	40.07214	44.27137	349
+	0	Jrarat	86	40.73817	44.02776	302
+jrarbi	0	Jrarbi	87	40.08738	44.23995	324
+jrarrat	1	Jrarat	87	40.07214	44.27137	349
+jrasen	1	Jrashen	92	40.79028	44.18664	357
+	1	Jrashen	83	40.05275	44.51259	324
+jrashen	0	Jrashen	92	40.79028	44.18664	357
+	0	Jrashen	83	40.05275	44.51259	324
+jrds albyd	1	Jardas al ‘Abīd	1874	32.30337	20.98615	383
+jre	1	Jaguare	373	-23.54382	-46.74871	444
+jrf	1	Kapolei	3667	21.33555	-158.0582	418
+jrg	1	Jharsuguda	1387	21.85531	84.00698	499
+jrh	1	Jorhat	1386	26.75751	94.20306	510
+jridani	2	Ailet Jridani	3438	35.10051	10.03425	323
+jrjtawn	1	Georgetown	1191	6.80448	-58.15527	567
+jrjtawn karwlynay jnwby	1	Georgetown	3628	33.37683	-79.2945	396
+jrjtawn klradw	1	Georgetown	3659	39.7061	-105.6975	302
+jrjtawn kntaky	1	Georgetown	3624	38.2098	-84.55883	451
+jrjtawn tgzas	1	Georgetown	3618	30.63269	-97.67723	480
+jrn	1	Juruena	382	-10.31806	-58.35889	401	10.32° S 58.36° W
+jrobe	1	O Grove	962	42.49444	-8.86502	403
+jrs	1	Jerusalem	1332	31.76904	35.21633	599
+jrt	1	Juruti	363	-2.15222	-56.09222	477
+jrvej	1	Jrvezh	88	40.18889	44.62414	384
+jrvez	1	Jrvezh	88	40.18889	44.62414	384
+jrvezh	0	Jrvezh	88	40.18889	44.62414	384
+jrwfsky ڈwl	1	Jurovski Dol	3115	46.60667	15.78464	260
+jrwkn pwdkrpkkyy swbہ	1	Jarocin	2573	50.56459	22.32121	312
+jsa	1	Jaisalmer	1375	26.91763	70.90387	483
+jsb	1	São Benedito	365	-4.04861	-40.865	468
+jsh	1	Sitia	1122	35.20783	26.10467	394
+jsi	1	Skiáthos	1126	39.16227	23.49089	369
+jsk	1	Jask	1443	25.64533	57.77552	422
+jsm	1	José de San Martín	136	-44.05139	-70.46955	317
+jsmailly	1	Ismayilli	225	40.78485	48.15141	444
+jso	1	Sobral	365	-3.68611	-40.34972	534
+	1	Södertälje	2944	59.19554	17.62525	485
+jsp	1	Seogwipo	1679	33.25333	126.56181	525
+jsr	1	Jessore	253	23.16971	89.21371	539
+jssil kui	1	Isil’kul’	2840	54.91214	71.27184	430
+jst	1	Johnstown	3639	40.32674	-78.92197	430
+jsu	1	Maniitsoq	1094	65.41506	-52.89822	341
+jt	1	Jatt	1335	32.39805	35.03804	408
+jta	1	Tauá	365	-6.00306	-40.29278	477
+jtc	1	Bauru	373	-22.31472	-49.06056	559
+jti	1	Jataí	381	-17.87939	-51.72166	502
+jtn	1	Itanhaém	373	-24.18306	-46.78889	505
+jtown	1	Jamestown	3624	36.98479	-85.06301	326
+jtr	1	Firá	1128	36.42107	25.43087	338
+jty	1	Astypálaia	1128	36.55	26.35	306
+ju	1	Hjo	2935	58.30133	14.28784	379
+ju cheng	1	Rucheng Chengguanzhen	623	25.53641	113.71547	100
+ju cheng chen	1	Rucheng	615	32.38833	120.55528	100
+ju cheng hsien	1	Rucheng Chengguanzhen	623	25.53641	113.71547	100
+ju chou	1	Ruzhou	619	34.16167	112.82972	100
+ju gompa	1	Qümong	614	32.97771	98.09795	100
+ju ju klu	1	Parahat	3416	37.51151	61.03786	340
+ju kao	1	Yuyao	629	30.05	121.14944	506
+	1	Rucheng	615	32.38833	120.55528	100
+ju kao cheng	1	Rucheng	615	32.38833	120.55528	100
+ju kao hsien	1	Rucheng	615	32.38833	120.55528	100
+ju kuei	1	Rucheng Chengguanzhen	623	25.53641	113.71547	100
+ju lin	1	Yulin	633	22.6305	110.14686	602	22.63° N 110.15° E
+	1	Yulinshi	621	38.29181	109.73753	496
+ju lin chen	1	Rulin	623	26.34704	110.26627	100
+ju nan	1	Runan	619	33.00016	114.34587	478
+ju nan hsien	1	Runan	619	33.00016	114.34587	478
+ju si	1	Yuxi	610	24.355	102.54222	502
+ju tung	1	Juegang	615	32.31737	121.18552	487
+ju yang	1	Ruyang	619	34.15191	112.46731	100
+jua	0	Jua	1374	15.5307	73.95047	374
+	1	Juara	382	-11.255	-57.51972	455
+jua dos vieiras	0	Juá dos Vieiras	365	-3.53333	-41.3	379
+juacaba	1	Joaçaba	374	-27.17806	-51.50472	448
+juachin	1	Joachín	2271	18.63791	-96.23501	342
+juai	0	Juai	1320	-2.3044	115.5622	100
+jualata	1	Taos Pueblo	3657	36.43864	-105.54445	306
+juam	0	Juam	1674	35.07733	127.23496	100
+juama	1	Kingisepp	2826	59.37627	28.61409	470
+juamave	0	Juamave	2267	23.40578	-99.38044	100
+juan	1	Juan-les-Pins	1026	43.56945	7.11309	478
+	2	San Juan	2636	18.46633	-66.10572	592
+	2	San Juan	2562	14.6	121.0333	513
+	2	San Juan	2557	14.5641	121.1343	513	Province of Rizal
+	2	San Juan	122	-31.53726	-68.52568	504
+	2	San Juan	2493	-3.77611	-73.28139	489	3.78° S 73.28° W
+	2	San Juan	3618	26.18924	-98.15529	456
+	2	Alcázar de San Juan	951	39.39011	-3.20827	449
+	2	San Juan	678	9.96188	-84.07876	442
+	2	Las Cabezas de San Juan	947	36.9838	-5.93933	421
+	2	San Juan	881	-1.66667	-79.76667	411	Vinces
+	2	San Juan	2512	-15.36528	-75.16222	411
+	2	Paseos de San Juan	2269	19.78194	-99.0175	400
+	2	Río San Juan	804	19.64385	-70.07635	395
+	2	San Juan	674	10.10248	-84.31694	389
+	2	Playa de San Juan	952	28.18159	-16.81689	385
+	2	Navas de San Juan	947	38.18382	-3.31598	371
+	2	San Juan	2549	15.2897	120.0648	370	Province of Zambales
+	2	Valencia de Don Juan	959	42.29374	-5.5172	362
+	2	San Juan	2549	15.0231	120.67714	355	Province of Pampanga
+	2	San Juan	2557	14.05715	121.22931	351	Province of Laguna
+	2	San Juan	2548	17.74222	120.45833	350	Province of Ilocos Sur
+	2	Villarta de San Juan	951	39.23785	-3.42333	349
+	2	Prados de San Juan	2269	19.63998	-98.97519	349
+	2	San Juan	2269	19.24896	-100.03347	347
+	2	San Juan	2547	10.3865	122.8651	346
+	2	San Juan	2557	13.5232	122.5813	342	Province of Quezon
+	2	San Juan	2555	17.40562	121.74745	340
+	2	Don Juan	782	18.82774	-69.94629	338
+	2	Lomas de San Juan	2270	16.98518	-99.80376	338
+	2	Cama Juan	2549	15.39223	120.76848	337
+	2	San Juan	2546	11.00056	124.53917	332	Province of Leyte
+	2	El Viso de San Juan	951	40.14154	-3.91817	330
+	2	San Juan	2502	-8.32281	-74.60409	319
+	2	Nuevo San Juan	2485	9.22552	-79.66559	318
+	2	Barrio de San Juan	2269	19.4142	-99.53717	318
+	2	San Juan	2276	25.54201	-99.84116	317
+	2	Valle de San Juan	653	4.19869	-75.11733	317
+	2	Palmillas de San Juan	2286	20.76951	-100.86381	317
+	2	Villanueva de San Juan	947	37.04955	-5.1754	316
+	2	Colonia San Juan	2273	20.19028	-99.28278	312
+	2	Arenas de San Juan	951	39.21861	-3.50211	304
+	2	San Juan	464	16.56232	-88.51528	302
+	2	San Juan	2496	-7.29176	-78.49761	296
+	2	San Juan	2511	-14.66019	-74.2022	286
+	2	Paradinas de San Juan	959	40.98325	-5.15418	276
+	2	Castrillo de Don Juan	959	41.79086	-4.07031	249
+	2	San Juan	2479	8.3032	-81.01346	231
+	2	San Juan	2513	-13.20347	-75.63455	219
+	2	Alberite de San Juan	956	41.82009	-1.47063	205
+	2	Estepa de San Juan	959	41.92661	-2.33322	132
+	2	San Juan	2560	17.6829	120.7324	100
+	2	San Juan	2548	16.66861	120.34139	100	Province of La Union
+	2	San Juan	2557	13.83379	121.3982	100	Province of Batangas
+	2	San Juan	2546	10.26694	125.17556	100	Province of Southern Leyte
+	2	San Juan	2550	9.1603	123.4926	100
+	2	San Juan	881	-1.62709	-79.56001	100	Puebloviejo
+	2	San Juan	877	-1.63384	-78.78255	100
+	2	San Juan	2483	8.27962	-81.99544	100
+	2	San Juan	2493	-3.885	-73.56722	100	3.88° S 73.57° W
+juan a pradere	0	Juan A. Pradere	114	-39.60154	-62.65199	302
+juan abad	2	Torre de Juan Abad	951	38.58417	-3.05994	313
+juan achichilco	2	San Juan Achichilco	2273	20.17886	-99.31303	332
+juan achiutla	2	San Juan Achiutla	2275	17.34449	-97.50853	219
+juan adrian	0	Juan Adrián	801	18.76365	-70.33732	314
+juan ahuehueco	2	San Juan Ahuehueco	2273	21.04167	-98.90694	319
+juan ahuehueyo	2	San Juan Ahuehueyo	2277	18.715	-98.93278	337
+juan aldama	0	Juan Aldama	2290	28.83778	-105.91232	427
+	0	Juan Aldama	2289	24.29072	-103.39339	419
+	0	Juan Aldama	2281	17.6088	-93.02779	355
+juan aldama el tigre	0	Juan Aldama (El Tigre)	2291	24.93972	-107.82083	346
+juan aldian	1	Juan Adrián	801	18.76365	-70.33732	314
+juan amecac	2	San Juan Amecac	2272	18.83469	-98.65909	360
+juan atenco	2	San Juan Atenco	2272	19.0867	-97.54074	330
+juan atepec	2	San Juan Atepec	2275	17.42742	-96.53936	317
+juan atezcapan	2	San Juan Atezcapan	2269	19.16776	-100.18552	317
+juan atitan	2	San Juan Atitán	1144	15.42886	-91.62398	328
+juan atzingo	2	San Juan Atzingo	2272	18.29862	-97.38614	330
+juan atzompa	2	San Juan Atzompa	2272	18.74497	-98.02451	295
+juan b alberdi	1	Juan Bautista Alberdi	114	-34.43851	-61.81212	354
+juan b vela	1	Juan Benigno Vela	879	-1.30173	-78.69407	100
+juan bautista	1	San Juan Bautista	2512	-14.01083	-75.73583	384
+	2	San Juan Bautista	3708	11.01243	-63.94412	496
+	2	San Juan Bautista	2715	-26.67028	-57.14073	422
+	2	San Juan Bautista	2490	7.96466	-80.41622	407
+	2	San Juan Bautista	963	40.45069	-3.65636	380
+	2	San Juan Bautista	1137	14.42274	-91.17904	343
+	2	San Juan Bautista	3656	36.84551	-121.538	329
+	2	San Juan Bautista	2295	22.14525	-105.09721	313
+	2	Santiuste de San Juan Bautista	959	41.15593	-4.57202	288
+	2	San Juan Bautista	114	-34.80896	-58.27623	100
+	2	San Juan Bautista	2511	-13.16372	-74.22179	100
+juan bautista aguirre	1	Padre Juan Bautista Aguirre	880	-1.87691	-79.86209	100
+juan bautista alberdi	0	Juan Bautista Alberdi	114	-34.43851	-61.81212	354
+juan bautista cacalote	2	San Juan Bautista Cacalote	2286	20.34806	-100.78833	310
+juan bautista coixtlahuaca	2	San Juan Bautista Coixtlahuaca	2275	17.72483	-97.32379	305
+juan bautista jayacatlan	2	San Juan Bautista Jayacatlán	2275	17.42326	-96.82278	317
+juan bautista la raya	2	San Juan Bautista la Raya	2275	16.98617	-96.72472	338
+juan bautista lo de soto	2	San Juan Bautista Lo de Soto	2275	16.51197	-98.34772	328
+juan bautista tlachichilco	2	San Juan Bautista Tlachichilco	2275	17.62229	-98.34318	287
+juan bautista tlacoatzintepec	2	San Juan Bautista Tlacoatzintepec	2275	17.85961	-96.58627	305
+juan bautista valle nacional	2	San Juan Bautista Valle Nacional	2275	17.7754	-96.3039	374
+juan benigno vela	0	Juan Benigno Vela	879	-1.30173	-78.69407	100
+juan benito juarez san juan tararameo	2	San Juan Benito Juárez (San Juan Tararameo)	2294	19.91694	-101.12861	342
+juan bosco	2	San Juan Bosco	871	-3.11905	-78.53089	100
+juan caballero	2	Pedro Juan Caballero	2721	-22.54925	-55.7387	488
+juan cabeza del rio	2	San Juan Cabeza del Río	2275	16.75285	-97.8824	320
+juan cacahuatepec	2	San Juan Cacahuatepec	2275	16.61532	-98.15501	363
+juan cancuc	2	San Juan Cancuc	2274	16.8928	-92.36973	380
+juan capistrano	2	San Juan Capistrano	3656	33.50169	-117.66255	456
+juan chamelco	2	San Juan Chamelco	1145	15.42433	-90.33044	412
+juan chamula	2	Nuevo San Juan Chamula	2274	16.14426	-91.44379	323
+juan chilateca	2	San Juan Chilateca	2275	16.83026	-96.6694	316
+juan coajomulco	2	San Juan Coajomulco	2269	19.75306	-99.96861	371
+juan coatzospam	2	San Juan Coatzospam	2275	18.04998	-96.76304	309
+juan colon	2	San Juan Colón	2272	18.57722	-98.55833	313
+juan colorado	2	San Juan Colorado	2275	16.46066	-97.95431	375
+juan cosala	2	San Juan Cosalá	2288	20.28756	-103.34109	384
+juan cote ejido	2	San Juan Cote Ejido	2269	19.60516	-99.95913	309
+juan cotzal	2	San Juan Cotzal	1141	15.43368	-91.03481	404
+juan cotzocon	2	San Juan Cotzocón	2275	17.16373	-95.78259	357
+juan couste	0	Juan Cousté	114	-38.89446	-63.14113	331
+juan coxtocan	2	San Juan Coxtocan	2269	19.13858	-98.84708	326
+juan cuauhtemoc	2	San Juan Cuauhtémoc	2272	19.38845	-98.59764	329
+juan cuautla	2	San Juan Cuautla	2272	18.24416	-96.95673	310
+juan daxthi	2	San Juan Daxthi	2269	20.09838	-99.52599	304
+juan de abajo	2	San Juan de Abajo	2295	20.81501	-105.19303	402
+	2	San Juan de Abajo	2286	21.05551	-101.63403	366
+juan de acosta	0	Juan de Acosta	661	10.8293	-75.03346	428
+juan de arama	2	San Juan de Arama	652	3.36985	-73.87267	342
+juan de ayolas	1	Ayolas	2715	-27.38421	-56.83953	408
+juan de aznalfarache	2	San Juan de Aznalfarache	947	37.35813	-6.03731	432
+juan de betulia	2	San Juan de Betulia	662	9.27345	-75.24103	396
+juan de chacna	2	San Juan de Chacña	2510	-13.92399	-73.18186	278
+juan de cutervo	2	San Juan de Cutervo	2496	-6.16335	-78.59788	100
+juan de cuturapi	2	San Juan de Cuturapi	2504	-16.27012	-69.17751	100
+juan de dios	1	San Juan de Dios	678	9.87812	-84.08438	419
+	2	San Juan de Dios	2484	8.55119	-80.22623	261
+juan de dios naranjas de dios	2	San Juan de Dios (Naranjas de Dios)	2270	18.54972	-99.55583	317
+juan de enova	2	San Juan de Énova	949	39.07104	-0.48705	260
+juan de flores	2	San Juan de Flores	1221	14.26667	-87.03333	421
+juan de guadalupe	2	San Juan de Guadalupe	2292	24.63219	-102.78128	324
+juan de herrera	0	Juan de Herrera	793	18.87402	-71.2383	374
+juan de huirpacancha	2	San Juan de Huirpacancha	2513	-13.95641	-75.23868	277
+juan de iluman	2	San Juan de Ilumán	882	0.27297	-78.23363	100
+juan de iris	2	San Juan de Iris	2507	-11.68322	-76.52495	300
+juan de la arena	2	San Juan de la Arena	965	43.559	-6.07432	316
+juan de la cruz	1	Llano de La Cruz	2490	7.95634	-80.64061	230
+juan de la encinilla	2	San Juan de la Encinilla	959	40.8302	-4.83957	212
+juan de la granja	0	Juan de la Granja	2272	19.22118	-97.80884	316
+juan de la luz enriquez	1	Santiago Tuxtla	2271	18.46576	-95.3006	419
+juan de la maguana	2	San Juan de la Maguana	793	18.8064	-71.22626	486
+juan de la nava	2	San Juan de la Nava	959	40.4788	-4.68238	280
+juan de la rambla	2	San Juan de la Rambla	952	28.39276	-16.65015	370
+juan de la vaqueria	2	San Juan de la Vaquería	2285	25.25353	-101.21656	304
+juan de la vega	2	San Juan de la Vega	2286	20.6242	-100.76087	398
+juan de la virgen	2	San Juan de la Virgen	2492	-3.62717	-80.43066	320
+juan de lanca	2	San Juan de Lanca	2507	-11.87515	-76.54499	209
+juan de las huertas	2	San Juan de las Huertas	2269	19.24642	-99.75666	409
+juan de las manzanas	2	San Juan de las Manzanas	2269	19.55111	-99.83833	359
+juan de limay	2	San Juan de Limay	2403	13.17603	-86.61234	370
+juan de los arcos	2	San Juan de los Arcos	2288	20.60479	-103.71923	322
+juan de los cayos	2	San Juan de los Cayos	3716	11.17203	-68.4128	100
+juan de los cues	2	San Juan de los Cués	2275	18.04674	-97.06005	317
+juan de los jarros	2	San Juan de los Jarros	2269	19.86194	-99.91611	338
+juan de los lagos	2	San Juan de los Lagos	2288	21.24893	-102.33036	469
+juan de los morros	2	San Juan de los Morros	3714	9.91246	-67.35398	521
+juan de los platanos	2	San Juan De Los Platanos	2294	19.1371	-102.43929	330
+	2	San Juan de los Plátanos	2294	19.13648	-102.43898	311
+juan de los reyes luis valenzuela	2	San Juan de los Reyes (Luis Valenzuela)	2271	18.51778	-95.44889	322
+juan de manapiare	2	San Juan de Manapiare	3729	5.32665	-66.05402	100
+juan de moro	2	San Juan de Moró	949	40.0599	-0.13691	329
+juan de opoa	2	San Juan de Opoa	1230	14.779	-88.69641	399
+juan de oriente	2	San Juan de Oriente	2398	11.90624	-86.07343	333
+juan de otates	2	San Juan de Otates	2286	21.11204	-101.5601	346
+juan de pastocalle	2	San Juan de Pastocalle	872	-0.72692	-78.63548	100
+juan de payara	2	San Juan de Payara	3732	7.64636	-67.6072	100
+juan de planes	2	San Juan de Planes	1230	14.93333	-88.78333	302
+juan de rambla	1	San Juan de la Rambla	952	28.39276	-16.65015	370
+juan de rio coco	2	San Juan de Río Coco	2390	13.54476	-86.16499	358
+juan de rioseco	2	San Juan de Rioseco	641	4.84778	-74.62148	100
+juan de rontoy	2	San Juan de Rontoy	2494	-9.17521	-77.00253	100
+juan de sabinas	2	San Juan de Sabinas	2285	27.92893	-101.30381	315
+juan de salinas	2	San Juan de Salinas	2504	-14.99113	-70.10572	228
+juan de tantaranche	2	San Juan de Tantaranche	2507	-12.11347	-76.18255	252
+juan de uraba	2	San Juan de Urabá	644	8.75924	-76.52969	430
+juan de vina	2	San Juan de Viña	2294	19.34412	-101.47858	302
+juan de virundo	2	San Juan de Virundo	2510	-14.25055	-72.68109	100
+juan del cesar	2	San Juan del Cesar	656	10.77107	-73.00314	460
+juan del estado	2	San Juan del Estado	2275	17.27401	-96.79945	341
+juan del grijalva	0	Juan del Grijalva	2274	16.72806	-92.9775	316
+	2	Nuevo Juan del Grijalva	2274	17.42722	-93.37222	321
+juan del llanito	2	San Juan del Llanito	2286	20.51289	-100.54066	357
+juan del molinillo	2	San Juan del Molinillo	959	40.45909	-4.81711	251
+juan del monte	2	San Juan del Monte	959	41.68313	-3.52337	225
+juan del oro	2	San Juan del Oro	2504	-14.221	-69.15444	100
+juan del parana	2	San Juan del Paraná	2716	-27.30264	-55.96387	318
+juan del puerto	1	San Juan del Puerto	947	37.31667	-6.84139	384
+juan del rio	2	San Juan del Río	2283	20.38897	-99.99637	514
+	2	San Juan del Río	2275	16.88292	-96.16075	309
+	2	San Juan del Río	2275	17.49278	-95.76028	307	Santiago Choápam
+juan del rio del centauro del norte	2	San Juan del Rio del Centauro del Norte	2292	24.77824	-104.45833	347
+juan del sur	2	San Juan del Sur	2397	11.25292	-85.87049	389
+juan del surutu	2	San Juan del Surutú	347	-17.48333	-63.7	357
+juan diaz	0	Juan Díaz	2488	9.04059	-79.44083	500
+	0	Juan Díaz	2484	8.46069	-80.28532	329
+juan diaz covarrubias	0	Juan Díaz Covarrubias	2271	18.15964	-95.18675	379
+juan diuxi	2	San Juan Diuxi	2275	17.28214	-97.37342	309
+juan e garcia	0	Juan E. García	2292	25.49203	-103.6917	339
+juan e martinez	2	Gobernador Juan E. Martínez	115	-28.91161	-58.93594	355
+juan el garcia	1	Juan E. García	2292	25.49203	-103.6917	339
+juan epatlan	2	San Juan Epatlán	2272	18.64272	-98.3725	333
+juan ermita	2	San Juan Ermita	1157	14.76471	-89.43014	321
+juan escutia	1	Juan Escutia (Borbollón)	2295	21.16741	-104.86698	301
+juan escutia borbollon	0	Juan Escutia (Borbollón)	2295	21.16741	-104.86698	301
+juan eulogio estigarribia	1	Doctor Juan Eulogio Estigarribia	2708	-25.37184	-55.70457	459
+juan evangelista	2	San Juan Evangelista	2271	17.88615	-95.13961	361
+juan gil preciado	0	Juan Gil Preciado	2288	20.37268	-103.72764	336
+juan grande	2	San Juan Grande	2286	20.37628	-101.52719	302
+juan griego	0	Juan Griego	3708	11.08172	-63.96549	445
+juan guarita	2	San Juan Guarita	1228	14.18333	-88.81667	343
+juan guelavia	2	San Juan Guelavía	2275	16.95509	-96.54375	348
+juan guerra	0	Juan Guerra	2495	-6.58278	-76.33	100
+juan guichicovi	2	San Juan Guichicovi	2275	16.96231	-95.09418	363
+juan huactzinco	2	San Juan Huactzinco	2282	19.23342	-98.25259	383
+juan hueyapan	2	San Juan Hueyapan	2273	20.03	-98.28194	313
+juan huiluco	2	San Juan Huiluco	2272	18.78904	-98.44941	314
+juan ihualtepec	2	San Juan Ihualtepec	2275	17.73994	-98.28858	262
+juan ixcaquixtla	2	San Juan Ixcaquixtla	2272	18.46067	-97.83103	369
+juan ixcoy	2	San Juan Ixcoy	1144	15.60022	-91.44639	341
+juan ixtayopan	2	San Juan Ixtayopan	2280	19.23187	-98.99867	438
+juan jacobo torres bodega de totontepec	0	Juan Jacobo Torres [Bodega de Totontepec]	2271	18.33645	-95.26033	324
+juan jalpa centro	2	San Juan Jalpa Centro	2269	19.69806	-99.93	343
+juan jaltepec	2	San Juan Jaltepec	2275	17.3528	-95.66172	305
+juan jaripeo	2	San Juan Jaripeo	2286	20.00528	-100.76112	307
+juan jicayan	2	San Juan Jicayán	2275	16.47583	-98.0125	329
+juan jose baz san jose del corral	2	General Juan José Baz (San José del Corral)	2271	18.82167	-96.81806	306
+juan jose castelli	0	Juan José Castelli	121	-25.9466	-60.62008	456
+juan jose rios	0	Juan José Ríos	2291	25.75714	-108.8242	437
+	2	General Juan José Ríos	2289	24.32639	-103.40568	307
+juan juquila mixes	2	San Juan Juquila Mixes	2275	16.93582	-95.91821	322
+juan juquila vijanos	2	San Juan Juquila Vijanos	2275	17.35466	-96.30335	279
+juan l lacaze	0	Juan L. Lacaze	3674	-34.41888	-57.45285	411
+juan la cruz	1	Llano de La Cruz	2490	7.95634	-80.64061	230
+juan la isla	2	San Juan la Isla	2269	19.12947	-99.5705	335
+juan la laguna	2	San Juan La Laguna	1150	14.69453	-91.28666	366
+juan lacaze	1	Juan L. Lacaze	3674	-34.41888	-57.45285	411
+juan lachao	2	San Juan Lachao	2275	16.15891	-97.12449	308
+juan lachigalla	2	San Juan Lachigalla	2275	16.59181	-96.54844	304
+juan lagunas	2	San Juan Lagunas	2275	16.99748	-97.93066	316
+juan le pen	1	Juan-les-Pins	1026	43.56945	7.11309	478
+juan leon mallorquin	2	Doctor Juan León Mallorquín	2718	-25.43053	-55.25412	387
+juan les pins	0	Juan-les-Pins	1026	43.56945	7.11309	478
+juan lopez abajo	0	Juan López Abajo	792	19.43333	-70.5	319
+juan m fruto	1	Doctor Juan Manuel Frutos	2708	-25.3838	-55.83215	368
+juan madariaga	2	General Juan Madariaga	114	-37.00196	-57.13584	433
+juan manuel frutos	2	Doctor Juan Manuel Frutos	2708	-25.3838	-55.83215	368
+juan marcos san jose buenavista	0	Juan Marcos (San José Buenavista)	2271	19.72917	-97.19667	345
+juan martin	0	Juan Martín	2286	20.46912	-100.74872	345
+juan mazatlan	2	San Juan Mazatlán	2275	17.02988	-95.44606	325
+juan metaltepec	2	San Juan Metaltepec	2275	17.17563	-95.91174	310
+juan mixtepec	2	San Juan Mixtepec	2275	17.30539	-97.83158	100
+juan mixtepec distrito veintiseis	2	San Juan Mixtepec Distrito Veintiséis	2275	16.27743	-96.30011	100
+juan morales	0	Juan Morales	2277	18.81139	-98.92194	411
+juan n mendez	0	Juan N. Méndez	2272	18.54347	-97.77195	326
+juan nepomuceno	2	San Juan Nepomuceno	646	9.95157	-75.08198	453
+	2	San Juan Nepomuceno	2706	-26.11229	-55.93861	390
+juan numi	2	San Juan Ñumí	2275	17.39785	-97.70614	235
+juan nunez	2	Casas de Juan Núñez	951	39.1019	-1.55821	312
+juan opico	2	San Juan Opico	3249	13.87611	-89.35972	385
+juan ortiz	1	Capitán Bermúdez	119	-32.82262	-60.71852	443
+juan ostuncalco	2	San Juan Ostuncalco	1138	14.87328	-91.6897	100
+juan ozolotepec	2	San Juan Ozolotepec	2275	16.13309	-96.25918	280
+juan pan de arriba	2	San Juan Pan de Arriba	2286	21.4724	-100.91939	346
+juan pancoac	2	San Juan Pancoac	2272	19.14917	-98.44194	317
+juan parangaricutiro	2	Nuevo San Juan Parangaricutiro	2294	19.41751	-102.13064	417
+juan petlapa	2	San Juan Petlapa	2275	17.46942	-96.03604	294
+juan pradere	1	Juan A. Pradere	114	-39.60154	-62.65199	302
+juan pueblo	2	San Juan Pueblo	1232	15.58333	-87.23333	376
+juan pueblo nuevo	2	San Juan Pueblo Nuevo	2269	19.77553	-99.01885	334
+juan pujol	0	Juan Pujol	115	-30.41934	-57.85598	318
+juan quetzalcoapan	2	San Juan Quetzalcoapan	2282	19.37947	-98.07113	310
+juan quiahue	2	San Juan Quiahue	2275	16.3022	-97.31729	333
+juan quiotepec	2	San Juan Quiotepec	2275	17.60052	-96.58836	313
+juan raboso	2	San Juan Raboso	2272	18.57153	-98.43962	356
+juan rodriguez clara	0	Juan Rodríguez Clara	2271	17.99283	-95.40099	417
+juan sacatepequez	2	San Juan Sacatepéquez	1143	14.71889	-90.64417	514
+juan santiago	0	Juan Santiago	805	18.70342	-71.58971	319
+juan sarabia	0	Juan Sarabia	2279	18.50035	-88.48013	304
+juan sautla	2	San Juan Sautla	2275	17.858	-96.67445	310
+juan sayultepec	2	San Juan Sayultepec	2275	17.45305	-97.28495	271
+juan seco de valencia	2	San Juan Seco de Valencia	2271	18.3088	-95.15541	310
+juan sola	1	Coronel Juan Solá	134	-23.46667	-62.88333	377
+juan solis	2	San Juan Solís	2273	20.15738	-98.93124	323
+juan tabaa	2	San Juan Tabaá	2275	17.30505	-96.20728	312
+juan tahitic	2	San Juan Tahitic	2272	19.93605	-97.55082	342
+juan tararameo	2	San Juan Benito Juárez (San Juan Tararameo)	2294	19.91694	-101.12861	342
+juan teacalco	2	San Juan Teacalco	2269	19.80406	-98.8533	347
+juan tecomatlan	2	San Juan Tecomatlán	2288	20.32824	-103.1008	329
+juan tecuaco	2	San Juan Tecuaco	1148	14.08361	-90.26649	335
+juan tehuixtitlan	2	San Juan Tehuixtitlán	2269	19.05479	-98.76952	383
+juan teitipac	2	San Juan Teitipac	2275	16.92956	-96.60644	341
+juan tejaluca	2	San Juan Tejaluca	2272	18.89917	-98.40472	302
+juan tepa	2	San Juan Tepa	2273	20.21584	-99.06553	377
+juan tepecoculco	2	San Juan Tepecoculco	2269	18.98306	-98.7875	358
+juan tepulco	2	San Juan Tepulco	2272	19.11709	-97.98847	392
+juan tetla	2	San Juan Tetla	2272	19.2155	-98.50481	353
+juan texcalpan	2	San Juan Texcalpan	2277	18.93583	-98.92889	307
+juan tezompa	2	San Juan Tezompa	2269	19.20654	-98.96061	407
+juan tezongo	2	San Juan Tezongo	2272	19.84472	-97.36389	306
+juan tilapa	2	San Juan Tilapa	2269	19.22167	-99.65977	393
+juan tilcuautla	2	San Juan Tilcuautla	2273	20.15675	-98.80144	342
+juan tizahuapan	2	San Juan Tizahuapan	2273	20.05061	-98.66627	317
+juan tlacotompa tlacotompa	2	San Juan Tlacotompa (Tlacotompa)	2269	18.94111	-98.79056	308
+juan tomasquillo herradura	2	San Juan Tomasquillo Herradura	2269	19.17222	-99.40389	312
+juan totolapan	2	San Juan Totolapan	2269	19.53041	-98.72723	317
+juan totolcintla	2	San Juan Totolcintla	2270	17.90667	-99.32694	337
+juan tumbio	2	Santa María Huiramangaro (San Juan Tumbio)	2294	19.51306	-101.76528	341
+juan tuxco	2	San Juan Tuxco	2272	19.25942	-98.45166	379
+juan tuxtepec	2	San Juan Tuxtepec	2269	19.8584	-99.63238	363
+juan volador	2	San Juan Volador	2271	18.2634	-94.65106	324
+juan xiutetelco	2	San Juan Xiutetelco	2272	19.79563	-97.32578	392
+juan xochiaca	2	San Juan Xochiaca	2269	19.01176	-99.53972	355
+juan xoconusco	2	San Juan Xoconusco	2269	19.31215	-100.25845	348
+	2	Barrio de Arriba de San Juan Xoconusco	2269	19.31953	-100.26958	309
+juan y martinez	2	San Juan y Martínez	683	22.27953	-83.84009	100
+juan yaee	2	San Juan Yaeé	2275	17.42994	-96.2836	291
+juan yatzona	2	San Juan Yatzona	2275	17.40194	-96.1692	264
+juan yautepec	2	San Juan Yautepec	2269	19.34796	-99.34235	364
+juan yucuita	2	San Juan Yucuita	2275	17.51174	-97.27036	272
+juan zapotitlan	2	San Juan Zapotitlán	2275	17.80528	-96.60639	303
+juan zitacuaro	2	Colonia Emiliano Zapata (San Juan Zitácuaro)	2294	19.44778	-100.30583	328
+juan zitlaltepec	2	San Juan Zitlaltepec	2269	19.8103	-99.14733	429
+juana	1	Juwana	1295	-6.715	111.1514	460
+	1	Juancho	808	17.85782	-71.29311	321
+	2	Tía Juana	3726	10.25927	-71.36343	438
+	2	Santa Juana	584	-37.1751	-72.9433	412
+	2	Santa Juana	2294	19.42918	-101.56178	329
+juana centro	2	Santa Juana Centro	2269	19.42518	-99.75358	334
+juana diaz	0	Juana Díaz	2596	18.05246	-66.50656	397
+juana ines de la cruz	2	Nepantla de Sor Juana Inés de la Cruz	2269	18.98028	-98.84083	337
+juana mendez	1	Ouanaminthe	1258	19.54934	-71.72475	401
+juana primera seccion	2	Santa Juana Primera Sección	2269	19.38791	-99.74875	330
+juanacatlan	0	Juanacatlán	2288	20.50873	-103.16761	396
+	0	Juanacatlán	2288	20.03207	-103.6854	348	Tapalpa
+juancheng	0	Juancheng	622	35.56157	115.50134	100
+juancho	0	Juancho	808	17.85782	-71.29311	321
+juanico	0	Juanicó	3678	-34.59454	-56.25334	312
+juanico sector uno	2	San Juanico Sector Uno	2269	19.93699	-99.76809	304
+juanita	1	Mentone	3618	31.70513	-103.59935	146
+	2	Estación Juanita	2271	17.80889	-95.2175	358
+juanito	2	San Juanito	2290	27.97213	-107.60107	402
+	2	San Juanito	652	4.46103	-73.68048	100
+juanito de escobedo	2	San Juanito de Escobedo	2288	20.79816	-104.00162	373
+juanito itzicuaro	2	San Juanito Itzícuaro	2294	19.67227	-101.25391	331
+juanjui	0	Juanjuí	2495	-7.17697	-76.72774	458
+juankoski	0	Juankoski	994	63.06475	28.32917	374
+juankoski linn	1	Juankoski	994	63.06475	28.32917	374
+juanlin	1	Qianjiang	625	30.421	112.8919	525
+	1	Yuanlin	3551	23.95671	120.57608	510
+juanpin	1	Yuanping	620	38.71528	112.7575	572
+juanru	1	Javānrūd	1436	34.8067	46.4913	474
+juanshui	0	Juanshui	625	29.30307	113.88676	100
+juara	0	Juara	382	-11.255	-57.51972	455
+juarez	0	Juárez	2274	17.60747	-93.19253	386
+	0	Juárez	2285	27.60747	-100.72664	295
+	1	Ciudad Juárez	2290	31.72024	-106.46084	618
+	1	Ciudad Benito Juárez	2276	25.6466	-100.09142	549
+	1	Ciudad Mante	2267	22.74277	-98.97172	493
+	1	Benito Juárez	114	-37.67188	-59.80653	420
+	1	Colonia Juárez	2269	19.28561	-99.46587	312	Ocoyoacac
+	1	Colonia Juárez	2290	30.30869	-108.07587	302
+	1	Juárez Hidalgo	2273	20.78558	-98.82852	100
+	2	Naucalpan de Juárez	2269	19.47851	-99.23963	592
+	2	Acapulco de Juárez	2270	16.84942	-99.90891	582
+	2	Benito Juarez	2280	19.3984	-99.15766	555
+	2	Benito Juárez	2280	19.3727	-99.1564	529
+	2	Chicoloapan de Juárez	2269	19.41671	-98.90183	524
+	2	Xicotepec de Juárez	2272	20.27605	-97.96111	460
+	2	Mixquiahuala de Juárez	2273	20.23	-99.2143	441
+	2	Marcos Juárez	128	-32.6978	-62.10672	438
+	2	Jiquilpan de Juárez	2294	19.99173	-102.71843	438
+	2	Licenciado Benito Juárez	2291	24.65667	-107.545	438
+	2	Los Reyes de Juárez	2272	18.94918	-97.80379	422
+	2	Benito Juárez	2271	22.20261	-97.84015	418	Pueblo Viejo
+	2	Benito Juárez	2281	17.83316	-92.5302	416	Macuspana
+	2	Villa Juárez	2287	27.12981	-109.83707	414
+	2	Ingeniero Guillermo N. Juárez	120	-23.89861	-61.85502	402
+	2	Acatlán de Juárez	2288	20.42238	-103.59098	402
+	2	San Jerónimo de Juárez	2270	17.13663	-100.46924	386
+	2	Villa Juárez	2292	25.49203	-103.59389	385
+	2	Benito Juárez	2290	29.75058	-107.93517	379	Ignacio Zaragoza
+	2	Cofradía de Juárez	2296	18.96128	-103.95559	379
+	2	Río Frío de Juárez	2269	19.35418	-98.67067	376
+	2	Ejido Benito Juárez	2290	30.14937	-106.88362	376
+	2	Benito Juárez	2282	19.5859	-98.42827	375
+	2	Jungapeo de Juárez	2294	19.45857	-100.4945	371
+	2	Zapotlán de Juárez	2273	19.97625	-98.86418	370
+	2	Villa Juárez	2298	22.09445	-102.06985	369
+	2	Benito Juárez	2282	19.37391	-97.909	368	Huamantla
+	2	Lo de Juárez	2286	20.76833	-101.34111	364
+	2	Teltipán de Juárez	2273	20.11544	-99.20204	363
+	2	Benito Juárez	2293	32.56803	-114.99634	362
+	2	Valle de Juárez	2288	19.93232	-102.94366	360
+	2	Santa Clara de Juárez	2269	19.72172	-99.6088	359
+	2	Benito Juárez	2272	19.0091	-97.85718	358	Los Reyes de Juárez
+	2	Benito Juárez	2294	19.31248	-100.43438	356	Juárez
+	2	Benito Juárez	2274	16.42751	-93.32188	355	Villaflores
+	2	Villa Juárez	2268	22.32617	-100.26689	354
+	2	Benemérito Juárez	2275	18.11944	-96.00194	350
+	2	San Pedro Benito Juárez	2272	18.94722	-98.55139	350
+	2	Villa de Almoloya de Juárez	2269	19.36973	-99.75866	349
+	2	Benito Juárez	2294	19.23333	-100.46667	349	Susupuato
+	2	Villa Juárez	2295	21.68917	-105.38972	348
+	2	Colonia Juárez	2275	16.20967	-95.02722	345
+	2	Benito Juárez	2273	19.89112	-98.80695	345	Villa de Tezontepec
+	2	Ixtlán de Juárez	2275	17.33156	-96.48756	344
+	2	Benito Juárez	2274	16.04313	-92.81906	344	La Concordia
+	2	Unión Juárez	2274	15.0628	-92.08081	342
+	2	Topilco de Juárez	2282	19.42095	-98.1999	337
+	2	Benito Juárez	2269	19.43765	-99.85384	337
+	2	Benito Juárez	2281	18.42573	-92.80285	334	Centla
+	2	Chulum Juárez	2274	17.33194	-92.53389	333
+	2	Mariscala de Juárez	2275	17.85972	-98.14083	331
+	2	Benito Juárez	2290	29.16428	-106.95586	330	Namiquipa
+	2	Progreso de Juárez	2272	18.96167	-97.75556	330
+	2	Chiquihuitlán de Benito Juárez	2275	17.99522	-96.74443	328
+	2	San Antonio Juárez	2272	18.79379	-97.98964	328
+	2	Buenavista de Juárez	2272	18.945	-97.82778	328
+	2	Texcalapa de Juárez	2272	18.0649	-97.98876	325
+	2	Coamilpa de Juárez	2269	19.19778	-99.44361	325
+	2	Benito Juárez	2274	16.88349	-93.18912	318	San Fernando
+	2	Ejido Benito Juárez	2291	25.77424	-109.03252	318
+	2	Benito Juárez	2274	15.055	-92.19111	317	Cacahoatán
+	2	Loma de Juárez	2269	19.43519	-100.09052	316
+	2	Benito Juárez	2271	20.88635	-98.20594	315
+	2	San Vicente de Juárez	2277	18.68329	-98.9842	314
+	2	Chila de Juárez	2272	20.28113	-98.20937	314
+	2	Buenavista de Benito Juárez	2272	18.46034	-98.63735	314
+	2	Zacatonal de Juárez	2274	17.27097	-92.79936	314
+	2	Aputzio de Juárez	2294	19.34098	-100.34797	314
+	2	Benito Juárez	2272	19.81654	-97.79108	313	Tetela de Ocampo
+	2	Colonia Juárez	2269	19.99583	-99.14944	313	Apaxco
+	2	Benito Juárez	2275	15.88178	-96.32405	312
+	2	Yetla de Juárez	2275	17.66559	-97.99124	310
+	2	La Luz de Juárez	2270	17.535	-98.34833	310
+	2	Benito Juárez	2273	20.16105	-98.82631	308	Mineral del Chico
+	2	Benito Juárez	2274	17.14081	-93.24979	307	Copainalá
+	2	Valle de Juárez	2276	25.63778	-100.15833	305
+	2	Unión Juárez	2274	16.12833	-91.93312	303	La Trinitaria
+	2	Omitlán de Juárez	2273	20.16937	-98.6487	302
+	2	Santa Cruz de Juárez	2275	18.15045	-96.83541	301
+	2	Presidente Juárez	2279	19.32836	-88.56164	301
+	2	Unión Juárez	2274	17.28083	-92.39972	301	Tila
+	2	Moyotepec (Moyotepec de Juárez)	2270	17.33167	-98.68556	301
+juarez coronaco	0	Juárez Coronaco	2272	19.36056	-98.525	350
+juarez garcia	2	Poblado C-21 Licenciado Benito Juárez García	2281	18.06778	-93.56139	336
+juarez hidalgo	0	Juárez Hidalgo	2273	20.78558	-98.82852	100
+juarez ii san martin	2	Benito Juárez II (San Martín)	2275	18.14056	-96.46139	319
+juarez la magdalena	2	Pueblo Juárez (La Magdalena)	2296	19.16722	-103.93111	340
+juarez la playita	2	Benito Juárez (La Playita)	2281	17.93231	-93.36472	316
+juarez san juan tararameo	2	San Juan Benito Juárez (San Juan Tararameo)	2294	19.91694	-101.12861	342
+juarez tavora	0	Juarez Távora	359	-7.17167	-35.58333	389
+juarez uno	2	Benito Juárez Uno	2284	18.27578	-91.09901	311
+juarez vinateria	2	Benito Juárez (Vinatería)	2291	25.97376	-108.87315	332
+juarez xicotepec	1	Xicotepec de Juárez	2272	20.27605	-97.96111	460
+juarezo	1	Ciudad Juárez	2290	31.72024	-106.46084	618
+juarina	0	Juarina	361	-8.11944	-49.06472	336
+juarros	2	Ibeas de Juarros	959	42.33088	-3.53519	311
+	2	Cerratón de Juarros	959	42.42227	-3.37347	182
+	2	San Adrián de Juarros	959	42.27427	-3.47551	179
+juarros de voltoya	0	Juarros de Voltoya	959	41.03097	-4.51922	245
+juatuba	0	Juatuba	378	-19.95194	-44.34278	449
+juay	0	Juay	2483	8.2869	-81.94759	100
+juaymah	2	Al Ju‘aymah	2869	26.75007	49.90469	374
+juayua	0	Juayúa	3257	13.84139	-89.74556	400
+juazeiro	0	Juazeiro	369	-9.41167	-40.49861	541
+	1	Juazeiro do Norte	365	-7.21306	-39.31528	549
+	1	Juazeiro do Piauí	367	-5.17373	-41.70763	372
+juazeiro do norte	0	Juazeiro do Norte	365	-7.21306	-39.31528	549
+juazeiro do piaui	0	Juazeiro do Piauí	367	-5.17373	-41.70763	372
+jub	1	Juba	3238	4.85165	31.58247	595
+jub shahr	1	Shīrāvand	1425	33.7602	47.0888	315
+juba	0	Juba	3238	4.85165	31.58247	595
+juba siti	1	Yuba City	3656	39.14045	-121.61691	483
+jubail	1	Al Jubayl	2869	27.0174	49.62251	538
+jubail al bahri	1	Al Jubayl	2869	27.0174	49.62251	538
+jubaila	1	Al Jubaylah	2874	24.91116	46.4465	390
+jubakh palenberg	1	Übach-Palenberg	751	50.91775	6.12336	441
+jubaljana	1	Ljubljana	3098	46.05108	14.50513	573
+juban	0	Juban	2559	12.84778	123.98778	361
+	0	Juban	3806	14.01164	44.8746	100
+	2	Azabu-jūban	1528	35.65597	139.73534	381
+jubari	1	Yūbari	1551	43.03778	141.95778	387
+jubasan	0	Jubasan	2546	12.4844	124.2872	337
+jubaudiere	2	La Jubaudière	1021	47.17202	-0.89215	307
+jubaville	1	Marysville	3656	39.14573	-121.59135	409
+jubayhah	2	Al Jubayhah	1499	32.01071	35.89802	467
+jubayl	1	Al Jubayl	2869	27.0174	49.62251	538
+	1	Byblos	1747	34.12111	35.64806	432
+	2	Al Jubayl	2869	25.4	49.65	396	Al Aḩsā’
+jubayl al bahri	1	Al Jubayl	2869	27.0174	49.62251	538
+jubayl aynayw	1	Al Jubayl	2869	27.0174	49.62251	538
+jubayl biblus	1	Byblos	1747	34.12111	35.64806	432
+jubaylah	2	Al Jubaylah	2874	24.91116	46.4465	390
+jubaylbiblus	1	Byblos	1747	34.12111	35.64806	432
+jubayt	0	Jubayt	2921	18.9533	36.8336	449
+jubb al jarrah	0	Jubb al Jarrāḩ	3274	34.83444	37.32396	100
+jubb jannin	1	Joubb Jannîne	1742	33.62694	35.78417	100
+jubb ramlah	0	Jubb Ramlah	3265	35.20922	36.43104	100
+jubbal	0	Jubbal	1368	31.10923	77.65085	322
+jubbega	0	Jubbega	2410	53.00396	6.12183	351
+jubbl	1	Jubbal	1368	31.10923	77.65085	322
+jubbulpore	1	Jabalpur	1377	23.16697	79.95006	603
+jubeiha	1	Al Jubayhah	1499	32.01071	35.89802	467
+jubek	0	Jübek	756	54.55709	9.39773	341
+juben	0	Jūben	1421	36.87229	49.48468	317
+jubera	2	Lagunilla del Jubera	961	42.33414	-2.32117	277
+jubergern	1	Überherrn	758	49.24187	6.6984	408
+juberlingen	1	Überlingen	748	47.76977	9.17136	433
+jubilee	0	Jubilee	467	48.43034	-123.32833	342
+jubilee pocket	0	Jubilee Pocket	154	-20.28809	148.72938	301
+jubilee town	1	Qiryat HaYovel	1332	31.76667	35.16667	440
+jubileiny	1	Yubileyny	2788	55.93333	37.83333	451
+jubileinyi	1	Yubileyny	2788	55.93333	37.83333	451
+jubilejnaj	1	Yubileyny	2788	55.93333	37.83333	451
+jubilejni	1	Yubileyny	2788	55.93333	37.83333	451
+jubilejnij	1	Yubileyny	2788	55.93333	37.83333	451
+jubilejnoe	1	Yuvileyne	3610	46.48739	33.21514	320
+jubilejny	1	Yubileyny	2788	55.93333	37.83333	451
+	1	Yubilyeyny	456	53.8191	27.5215	348
+jubilejnyj	1	Yubileyny	2788	55.93333	37.83333	451
+	1	Yubileynyy	2783	58.7794	57.7822	322
+jubilejnyj i moskva oblast	1	Yubileyny	2788	55.93333	37.83333	451
+jubiles	1	Juviles	947	36.94879	-3.22586	231
+jubin dar	1	Chūbīn Dar	1429	36.22842	49.94955	391
+jubmalai	1	Ban Huai Malai	3319	15.15344	98.35217	308
+jubn	1	Juban	3806	14.01164	44.8746	100
+jubrique	0	Jubrique	947	36.56475	-5.2156	287
+jubun	1	Juban	3806	14.01164	44.8746	100
+juc	1	Yutz	1018	49.35571	6.1926	420
+	2	Jan Juc	156	-38.34455	144.29518	326
+juca	1	Yutsa	2805	43.95639	43.01278	394
+	1	Catingueira	359	-7.12556	-37.60889	365
+juca neto	1	São José de Ubá	377	-21.3575	-41.9425	386
+jucar	2	Alcalá del Júcar	951	39.19313	-1.43017	315
+	2	Valverde de Júcar	951	39.71866	-2.22135	314
+	2	Villagordo del Júcar	951	39.3	-2.06667	305
+	2	Olivares de Júcar	951	39.76101	-2.35589	271
+jucara	1	Jussara	369	-11.04404	-41.97102	421
+	1	Jussara	376	-23.62139	-52.46944	383
+jucari	1	Jussari	369	-15.19139	-39.49528	377
+jucas	0	Jucás	365	-6.52528	-39.5275	440
+jucatacato	1	Jucutácato	2294	19.37654	-102.07963	316
+jucati	0	Jucati	360	-8.70639	-36.48889	408
+juce	1	Uetze	754	52.46511	10.20467	388
+jucha	1	Stare Juchy	2578	53.92198	22.17367	326
+juchaltengo	1	San Pedro Juchaltengo	2275	16.3453	-97.08954	315
+juchatengo	1	San Pedro Juchaltengo	2275	16.3453	-97.08954	315
+juche	1	Jüchen	751	51.1	6.5	435
+juchen	0	Jüchen	751	51.1	6.5	435
+juchenas	1	Jüchen	751	51.1	6.5	435
+juchipila	0	Juchipila	2289	21.41091	-103.11686	378
+juchique de ferrer	0	Juchique de Ferrer	2271	19.83985	-96.69463	344
+juchitan	0	Juchitán	2270	16.62742	-98.63697	353
+	1	Heroica Ciudad de Juchitán de Zaragoza	2275	16.43375	-95.02181	495
+	1	Ajuchitlán	2283	20.70751	-100.02093	374
+juchitan de zaragoza	1	Heroica Ciudad de Juchitán de Zaragoza	2275	16.43375	-95.02181	495
+juchitepec	1	Juchitepec de Mariano Rivapalacio	2269	19.10165	-98.88069	420
+juchitepec de mariano riva palacio	1	Juchitepec de Mariano Rivapalacio	2269	19.10165	-98.88069	420
+juchitepec de mariano rivapalacio	0	Juchitepec de Mariano Rivapalacio	2269	19.10165	-98.88069	420
+juchitlan	0	Juchitlán	2288	20.08428	-104.09783	354
+	1	Ajuchitlán	2283	20.70751	-100.02093	374
+juchsen	0	Jüchsen	744	50.47993	10.50183	320
+juchy	2	Stare Juchy	2578	53.92198	22.17367	326
+juci	1	Yuci	620	37.68028	112.73194	507
+juciape	1	Jussiape	369	-13.51667	-41.5925	387
+jucica noua	1	Nova Zhuchka	3609	48.34173	25.95964	307
+jucuapa	0	Jucuapa	3252	13.51667	-88.38333	403
+jucuaran	0	Jucuarán	3252	13.25389	-88.24778	322
+jucuitiba	1	Juquitiba	373	-23.93167	-47.06833	444
+jucul	0	Jucul	2507	-10.94861	-76.745	239
+jucurucu	0	Jucuruçu	369	-16.84278	-40.15889	399
+jucurutu	0	Jucurutu	364	-6.03389	-37.02028	425
+jucutacato	0	Jucutácato	2294	19.37654	-102.07963	316
+judaberg	0	Judaberg	2425	59.17204	5.87617	276
+judah	1	Jeddah	2871	21.49012	39.18624	667
+judaydah	0	Judaydah	3805	15.07512	45.29962	100
+	1	Judeida Makr	1331	32.9282	35.15705	431
+	1	Al Judayyidah	2669	32.33541	35.30107	367
+judaydah al matn	1	Jdaidet el Matn	1747	33.89056	35.56639	100
+judayrah	1	Al Judayrah	2669	31.85587	35.19706	332
+judayta	1	Judita	1496	32.40792	35.70802	430
+judayyidah	2	Al Judayyidah	2669	32.33541	35.30107	367
+judd city	1	Citrus City	3618	26.32646	-98.3853	337
+judd hafs	1	Jidd Ḩafş	299	26.21861	50.54778	482
+juddah	1	Jeddah	2871	21.49012	39.18624	667
+judds meadow	1	Naugatuck	3641	41.48593	-73.05066	450
+judea	0	Judea	2463	-37.6953	176.14406	340
+judeida	1	Judeida Makr	1331	32.9282	35.15705	431
+	1	Al Judayyidah	2669	32.33541	35.30107	367
+judeida makr	0	Judeida Makr	1331	32.9282	35.15705	431
+judeira	1	Al Judayrah	2669	31.85587	35.19706	332
+judeita	1	Judita	1496	32.40792	35.70802	430
+judeitta	1	Judita	1496	32.40792	35.70802	430
+judem	1	Uedem	751	51.6652	6.27371	394
+judenbach	0	Judenbach	744	50.39591	11.22099	344
+judenbakh	1	Judenbach	744	50.39591	11.22099	344
+judenburg	0	Judenburg	145	47.16667	14.66667	390
+	2	Sankt Georgen ob Judenburg	145	47.20744	14.49736	259
+	2	Sankt Peter ob Judenburg	145	47.18417	14.58639	256
+judendorf	0	Judendorf	145	47.4	15.1	341	Politischer Bezirk Leoben
+	0	Judendorf	145	47.11667	15.35	323	Politischer Bezirk Graz-Umgebung
+	1	Oktyabr’skoye	3586	45.65531	33.94918	308
+	2	Warmbad-Judendorf	147	46.60126	13.82241	306
+judendorf warmbad	1	Warmbad-Judendorf	147	46.60126	13.82241	306
+judeu	2	Porto Judeu	2689	38.64814	-27.11944	340
+judgeford	0	Judgeford	2456	-41.11667	174.93333	304
+judian	0	Judian	610	27.30612	99.6491	433
+judibana	0	Judibana	3716	11.75908	-70.18418	437
+judica	2	Castel di Judica	1458	37.49475	14.64744	325
+judira	1	Al Judayrah	2669	31.85587	35.19706	332
+judirah	1	Al Judayrah	2669	31.85587	35.19706	332
+judita	0	Judita	1496	32.40792	35.70802	430
+judivana	1	Judibana	3716	11.75908	-70.18418	437
+judomari	1	Yudomari	1522	30.2347	130.47942	331
+judora	1	Eudora	3623	38.94334	-95.09858	381
+	1	Eudora	3630	33.10957	-91.26206	332
+judson	0	Judson	3628	34.83317	-82.42762	331
+	2	North Judson	3622	41.21504	-86.77585	324
+judsonia	0	Judsonia	3630	35.27009	-91.63986	331
+judys ferry	1	Riverton	3633	39.84422	-89.53954	354
+judzava	1	Yuzawa	1550	39.16667	140.5	465
+	1	Yuzawa	1513	36.93804	138.81331	390
+judzhijn	1	Eugene	3665	44.05207	-123.08675	525
+judzhin	1	Eugene	3665	44.05207	-123.08675	525
+judzhyn	1	Eugene	3665	44.05207	-123.08675	525
+judzin	1	Eugene	3665	44.05207	-123.08675	525
+judzinas	1	Eugene	3665	44.05207	-123.08675	525
+jue jang	1	Yueyang	623	29.37455	113.09481	600	29.37° N 113.09° E
+jue lin	1	Yulin	633	22.6305	110.14686	602	22.63° N 110.15° E
+	1	Yulinshi	621	38.29181	109.73753	496
+jue si	1	Yuxi	610	24.355	102.54222	502
+juean le pen	1	Juan-les-Pins	1026	43.56945	7.11309	478
+juebek	0	Jübek	756	54.55709	9.39773	341
+juechen	1	Jüchen	751	51.1	6.5	435
+juechsen	0	Jüchsen	744	50.47993	10.50183	320
+juee jang	1	Yueyang	623	29.37455	113.09481	600	29.37° N 113.09° E
+juegang	0	Juegang	615	32.31737	121.18552	487
+juegang zhen	1	Juegang	615	32.31737	121.18552	487
+juegangzhen	1	Juegang	615	32.31737	121.18552	487
+juehjan	1	Yueyang	623	29.37455	113.09481	600	29.37° N 113.09° E
+juehnde	0	Jühnde	754	51.46667	9.8	304
+juejang	1	Yueyang	623	29.37455	113.09481	600	29.37° N 113.09° E
+juelgoa	1	Huelgoat	1022	48.36439	-3.74614	325
+juelich	0	Jülich	751	50.92149	6.36267	453
+juelsminde	0	Juelsminde	770	55.70876	10.01668	357
+juen ccheng	1	Yuncheng	620	35.02306	110.99278	583
+juen fu	1	Yunfu	634	22.92787	112.03809	642
+juen long	1	Yuen Long	1200	22.44518	114.02621	530
+juen long kau khui	1	Yuen Long Kau Hui	1200	22.44831	114.03199	523
+juen long san khui	1	Yuen Long San Hui	1200	22.43333	114.03333	530
+juengersdorf	0	Jüngersdorf	751	50.81172	6.37335	325
+juenkerath	0	Jünkerath	749	50.34412	6.58138	326
+juepu	1	Yuepu	628	31.42694	121.42139	514
+juergenshagen	0	Jürgenshagen	750	53.95417	11.89665	309
+jueri	0	Jüri	899	59.35738	24.89714	357
+juery	2	Saint-Juéry	1027	43.94838	2.20913	385
+juery les azalate	1	Saint-Juéry	1027	43.94838	2.20913	385
+jueterbog	0	Jüterbog	753	51.99607	13.07979	412
+juevaeskuelae	1	Jyväskylä	993	62.24147	25.72088	517
+juexi	0	Juexi	614	28.9241	104.26154	464
+juexizhen	1	Juexi	614	28.9241	104.26154	464
+juffolc	1	Uffholtz	1018	47.82082	7.17785	316
+jufola	1	Eufaula	3617	31.89127	-85.14549	410
+	1	Eufaula	3638	35.28722	-95.5825	347
+jug	1	Yug	2783	57.7293	56.172	338
+jug tavern	1	Winder	3632	33.99261	-83.72017	419
+jug tavern crossroads	1	Winder	3632	33.99261	-83.72017	419
+juga	1	Julfa	164	38.95397	45.62961	414
+	1	Juuka	997	63.23333	29.25	362
+juganec	1	Yuganets	2810	56.2508	43.23069	348
+juganets	1	Yuganets	2810	56.2508	43.23069	348
+jugani	1	Iugani	2739	47.04431	26.82891	332
+jugary kyjgy	1	Verkhniye Kigi	2800	55.40772	58.60131	384
+jugary oslan	1	Verkhniy Uslon	2811	55.768	48.9776	363
+jugary pyshma	1	Verkhnyaya Pyshma	2825	56.97047	60.58219	477
+jugary sally	1	Verkhnyaya Salda	2825	58.045	60.551	469
+jugary syrga	1	Verkhniye Sergi	2825	56.64694	59.55556	381
+jugas	1	Tugas	2547	11.613	122.3822	332
+jugenheim	0	Jugenheim	749	49.89362	8.08468	323
+	2	Seeheim-Jugenheim	746	49.765	8.65194	421
+jugeva	1	Jõgeva	908	58.74667	26.39389	381
+jugha	1	Julfa	164	38.95397	45.62961	414
+jugial	0	Jugiāl	1383	32.36839	75.67819	418
+juglasciems	1	Berģi	1852	56.98639	24.29917	347
+jugno	0	Jugno	2550	9.4683	123.2038	358
+jugo kamskij	1	Yugo-Kamskiy	2783	57.7026	55.5904	389
+jugok	1	Pivdennyi Hirnycho-Zbahachuvalnyi Kombinat	3588	47.83981	33.343	353
+jugon	2	Plénée-Jugon	1022	48.36451	-2.40015	338
+jugon les lacs	0	Jugon-les-Lacs	1022	48.41667	-2.33333	315
+jugorsk	1	Yugorsk	2841	61.31226	63.33067	449
+jugow	0	Jugów	2582	50.62758	16.51812	357
+jugsalai	0	Jugsālai	1389	22.77668	86.18351	440
+jugtown	1	Eddington	3639	40.08456	-74.94489	328
+jugu	1	Djougou	328	9.70853	1.66598	498
+jugur	0	Jugur	2761	45.19255	25.08493	313
+jugure	1	Jugureni	2772	45.1	26.45	287
+jugureanu	0	Jugureanu	2752	44.94313	27.27878	313
+jugureanul	1	Jugureanu	2752	44.94313	27.27878	313
+jugureni	0	Jugureni	2772	45.1	26.45	287
+juguru	1	Jugur	2761	45.19255	25.08493	313
+juh	1	Chizhou	617	30.66134	117.47783	579
+juhannuskyla	0	Juhannuskylä	984	61.50239	23.76935	277
+juhannuskylae	0	Juhannuskylä	984	61.50239	23.76935	277
+juhaynah	0	Juhaynah	913	26.67418	31.49686	488
+juhel	2	Villaines-la-Juhel	1021	48.34486	-0.27962	352
+juhnde	0	Jühnde	754	51.46667	9.8	304
+juhor ad dik	1	Juḩr ad Dīk	2668	31.45571	34.43719	346
+juhr ad dik	0	Juḩr ad Dīk	2668	31.45571	34.43719	346
+jui	1	Huy	256	50.51894	5.23284	430
+	1	Juist	754	53.67787	6.99575	325
+jui an	1	Rui’an	629	27.77605	120.65859	605
+jui an hsien	1	Rui’an	629	27.77605	120.65859	605
+jui an hsien cheng	1	Rui’an	629	27.77605	120.65859	605
+jui cheng	1	Guwei	620	34.71034	110.6571	100
+jui cheng hsien	1	Guwei	620	34.71034	110.6571	100
+jui chin	1	Xianghu	635	25.8	116	100
+jui chin hsien	1	Xianghu	635	25.8	116	100
+jui chou	1	Junyang	635	28.41298	115.37668	100
+jui li	1	Mengmao	610	24.00139	97.86499	505
+jui tien	1	Ruidian	610	25.53171	98.40855	446
+juia	0	Juià	964	42.01667	2.91667	100
+juichow	1	Junyang	635	28.41298	115.37668	100
+juichowfu	1	Junyang	635	28.41298	115.37668	100
+juigalpa	0	Juigalpa	2393	12.10591	-85.36549	470
+juigne	0	Juigné	1021	47.71878	-0.39405	385
+	1	Juigné sur Loire	1021	47.4075	-0.4761	338
+juigne sur loire	0	Juigné sur Loire	1021	47.4075	-0.4761	338
+juigne sur sarthe	0	Juigné-sur-Sarthe	1021	47.86388	-0.28667	309
+juikin	1	Xianghu	635	25.8	116	100
+juikin hsien	1	Xianghu	635	25.8	116	100
+juile	1	El Juile	2271	17.74297	-94.98901	308
+juillac	0	Juillac	1015	45.31808	1.32257	306
+juillan	0	Juillan	1027	43.20072	0.02326	358
+juilly	0	Juilly	1024	49.01375	2.70563	334
+juim	1	Huismes	1019	47.23319	0.25116	317
+juina	0	Juína	382	-11.42047	-58.75488	461
+juine	2	Janville-sur-Juine	1024	48.51352	2.27064	329
+	2	Bouray-sur-Juine	1024	48.51981	2.30001	329
+juing	1	Ewing	3637	40.26983	-74.79988	456
+juinta	1	Uintah	3658	41.14411	-111.92327	313
+juisso sjur mov	1	Huisseau-sur-Mauves	1019	47.89319	1.70274	324
+juist	0	Juist	754	53.67787	6.99575	325
+juiz de fora	0	Juiz de Fora	378	-21.76417	-43.35028	573
+juj	1	San Salvador de Jujuy	124	-24.1928	-65.29342	541
+juja	0	Juja	1567	-1.10148	37.0132	519
+jujan	1	Alfredo Baquerizo Moreno	880	-1.91667	-79.51667	410
+jujao	1	Yuyao	629	30.05	121.14944	506
+jujchehn	1	Yucheng	622	34.92889	116.46528	480	Jining Shi
+jujdun	1	Yudong	624	29.385	106.51944	491
+jujil	0	Jūjīl	1428	32.56571	51.48512	380
+jujlin	1	Yulin	633	22.6305	110.14686	602	22.63° N 110.15° E
+	1	Yulinshi	621	38.29181	109.73753	496
+jujno kurilsk	1	Yuzhno-Kurilsk	2857	44.02734	145.86146	389
+jujno sahalinsk	1	Yuzhno-Sakhalinsk	2857	46.9543	142.73559	530
+jujno suhokumsk	1	Yuzhno-Sukhokumsk	2819	44.66033	45.6475	403
+jujo	1	Jūjō-nakahara	1528	35.76811	139.71898	378
+	1	Yuseong	1671	36.35389	127.33667	100
+jujo nakahara	0	Jūjō-nakahara	1528	35.76811	139.71898	378
+jujshu	1	Yushu	639	44.82751	126.54063	510
+jujsi	1	Yuxi	610	24.355	102.54222	502
+jujul	1	Jucul	2507	-10.94861	-76.745	239
+jujurieux	0	Jujurieux	1020	46.04122	5.40855	327
+jujutla	0	Jujutla	3253	13.78694	-89.85722	331
+jujuvadi	0	Jūjūvādi	1363	12.76794	77.79184	451
+jujuy	1	San Salvador de Jujuy	124	-24.1928	-65.29342	541
+	2	San Pedro de Jujuy	124	-24.23127	-64.86614	477
+juka	1	Juuka	997	63.23333	29.25	362
+juka vali	1	Yucca Valley	3656	34.11417	-116.43224	433
+jukaja	1	Ukiah	3656	39.15017	-123.20778	420
+jukajpa	1	Yucaipa	3656	34.03363	-117.04309	473
+jukamenskoe	1	Yukamenskoye	2814	57.8878	52.245	363
+jukamenskoje	1	Yukamenskoye	2814	57.8878	52.245	363
+jukanzh	1	Uckange	1018	49.30304	6.1492	387
+jukary gerede	1	Gökçekent	3456	40.28644	38.11771	100
+jukary lori	1	Beşpınar	3462	37.83709	41.60219	309
+jukel	1	Uccle	257	50.80225	4.33943	492
+jukhanedal	1	Johannedal	2942	62.43424	17.37273	342
+jukhary salakhly	1	Yuxarı Salahlı	193	41.24347	45.26685	353
+jukhnov	1	Yukhnov	2801	54.74403	35.23233	390
+jukhtelgauzen	1	Üchtelhausen	747	50.09184	10.26861	361
+jukhvi	1	Jõhvi	904	59.35917	27.42111	401
+juki	1	Yūki	1521	36.3	139.88333	470
+jukipa	1	Yucaipa	3656	34.03363	-117.04309	473
+jukka vehlli	1	Yucca Valley	3656	34.11417	-116.43224	433
+juklid	1	Euclid	3627	41.5931	-81.52679	468
+juklulet	1	Ucluelet	467	48.94153	-125.54635	332
+juko shehiri	1	Zhoukou	619	33.61473	114.64986	570
+jukon	1	Yukon	3638	35.50672	-97.76254	441
+	1	Ucon	3661	43.5963	-111.96386	306
+juksekova	1	Yüksekova	3449	37.57362	44.28716	486
+juksene	1	Uxegney	1018	48.19652	6.36971	329
+jukui	0	Jukui	624	30.63588	107.59633	452
+jukui zhen	1	Jukui	624	30.63588	107.59633	452
+jukukhashi	1	Yukuhashi	1520	33.72873	130.983	485
+jukukhasi	1	Yukuhashi	1520	33.72873	130.983	485
+jukˌori doshkˌesan	1	Dashkasan	198	40.52393	46.08186	403
+jul	1	Juliaca	2504	-15.5	-70.13333	539
+jula	1	Gyula	1269	46.65	21.28333	451
+	2	Puente Jula	2271	19.20065	-96.34863	336
+julaijilah	1	Julayjilah	2869	25.5	49.6	373
+julamerk	1	Hakkâri	3449	37.57444	43.74083	489
+julana	1	Shādīpur Julāna	1372	29.12368	76.40516	427
+julana shadipur	1	Shādīpur Julāna	1372	29.12368	76.40516	427
+julara	1	Yulara	153	-25.2406	130.9889	335
+julatten	0	Julatten	154	-16.6072	145.34118	304
+julau	0	Julau	2309	2.01667	111.91667	419
+julayjilah	0	Julayjilah	2869	25.5	49.6	373
+julbach	0	Julbach	747	48.2543	12.95793	337
+julcamarca	0	Julcamarca	2513	-13.01447	-74.44467	292
+julcan	0	Julcan	2508	-11.75956	-75.43564	293
+julcuy	0	Julcuy	884	-1.47698	-80.62584	100
+julenurme	1	Ülenurme	902	58.3162	26.72517	302
+jules	1	Euless	3618	32.83707	-97.08195	473
+julesburg	0	Julesburg	3659	40.98833	-102.26435	310
+julev	1	Yul’yevka	1712	52.11775	64.27539	100
+julevka	1	Yul’yevka	1712	52.11775	64.27539	100
+julfa	0	Julfa	164	38.95397	45.62961	414
+	0	Julfa	1420	38.93788	45.63329	395
+	1	Ras Al Khaimah	10	25.78953	55.9432	555
+julfeld	1	Uehlfeld	747	49.67085	10.72017	347
+julhan	1	Juillan	1027	43.20072	0.02326	358
+juli	0	Juli	2504	-16.21667	-69.45	393
+	0	Juli	1290	5.10782	96.71058	100
+	1	Yulee	3621	30.6319	-81.60649	406
+	2	Hato Julí	2489	8.35259	-81.84839	100
+juli maaria	1	Yli-maaria	987	60.55015	22.3089	318
+julia	1	Plovdiv	276	42.15387	24.75001	552
+	2	La Julia	790	18.46667	-69.93333	410
+julia augusta taurinorum	1	Turin	1467	45.07049	7.68682	593
+julia de cerdanyola	2	Sant Julià de Cerdanyola	964	42.2235	1.89308	309
+julia de loria	2	Sant Julià de Lòria	2	42.46372	1.49129	390
+julia de ramis	2	Sant Julià de Ramis	964	42.02932	2.85338	100
+julia de vilatorta	2	Sant Julià de Vilatorta	964	41.92189	2.32447	100
+julia molina	1	Nagua	804	19.3832	-69.8474	453
+juliaca	0	Juliaca	2504	-15.5	-70.13333	539
+	1	Juli	2504	-16.21667	-69.45	393
+julian	0	Julian	3656	33.07866	-116.60196	318
+	2	San Julián	2288	21.01035	-102.17967	411
+	2	San Julian	347	-17.78333	-62.86667	389	17.78° S 62.87° W
+	2	Puerto San Julián	126	-49.30696	-67.7298	379
+	2	San Julian	2546	11.75361	125.45583	349
+	2	Norte 1ra. Sección (San Julián)	2281	18.30139	-93.20944	318
+	2	San Julián	2271	19.25404	-96.26423	314
+	2	Sankt Julian	749	49.61667	7.51667	310
+	2	San Julian	347	-17.80623	-62.89536	100	17.81° S 62.90° W
+julian blanco dos caminos	0	Julián Blanco (Dos Caminos)	2270	17.21889	-99.52472	329
+julian city	1	Julian	3656	33.07866	-116.60196	318
+julian de muskiz	2	San Julián de Muskiz	960	43.33333	-3.1	100
+julian grajales	0	Julián Grajales	2274	16.48709	-92.96932	338	Chiapa de Corzo
+	0	Julián Grajales	2274	16.42917	-93.71417	311	Jiquipilas
+julian haab	1	Qaqortoq	1096	60.71839	-46.03561	351
+julian villagran	0	Julián Villagrán	2273	20.39693	-99.10421	312
+juliana	2	Santa Juliana	378	-19.30861	-47.52528	420
+	2	Santa Juliana	2549	15.32826	120.42863	347
+julianadorp	0	Julianadorp	2409	52.89	4.74028	419
+julianehaab	1	Qaqortoq	1096	60.71839	-46.03561	351
+julianehab	1	Qaqortoq	1096	60.71839	-46.03561	351
+juliao	2	São Julião	367	-7.08472	-40.82556	378
+	2	Ribeira de Julião	703	16.8631	-24.98392	306
+	2	São Julião	2679	39.32268	-7.31106	100
+juliao do tojal	2	São Julião do Tojal	2672	38.86032	-9.12773	359
+juliapa	1	Jutiapa	1140	14.28491	-89.88798	516
+julich	0	Jülich	751	50.92149	6.36267	453
+julichas	1	Jülich	751	50.92149	6.36267	453
+julie	2	Sainte-Julie	470	45.58338	-73.33246	446
+julien	1	Saint Julien	2237	-20.208	57.676	350
+	2	Saint-Julien	1026	43.31334	5.44935	370	Bouches-du-Rhône
+	2	Saint-Julien	1022	48.45219	-2.81462	328
+	2	Saint-Julien	1026	43.691	5.90719	322	Var
+	2	Saint-Julien	1025	47.40029	5.14163	311
+julien chapteuil	2	Saint-Julien-Chapteuil	1020	45.03486	4.0611	328
+julien de concelles	2	Saint-Julien-de-Concelles	1021	47.2536	-1.38568	383
+julien de peyrolas	2	Saint-Julien-de-Peyrolas	1027	44.2882	4.56487	308
+julien des landes	2	Saint-Julien-des-Landes	1021	46.64058	-1.71425	308
+julien du sault	2	Saint-Julien-du-Sault	1025	48.03188	3.29556	338
+julien en born	2	Saint-Julien-en-Born	1015	44.06287	-1.22579	316
+julien en genevois	2	Saint-Julien-en-Genevois	1020	46.14434	6.08256	401
+julien en saint alban	2	Saint-Julien-en-Saint-Alban	1020	44.75417	4.69678	304
+julien les metz	2	Saint-Julien-lès-Metz	1018	49.13288	6.2024	351
+julien les rosiers	2	Saint-Julien-les-Rosiers	1027	44.17445	4.10803	343
+julien les villas	2	Saint-Julien-les-Villas	1018	48.27127	4.09901	382
+julien molin molette	2	Saint-Julien-Molin-Molette	1020	45.32148	4.61692	307
+julienne	2	Sainte-Julienne	470	45.96677	-73.71587	351
+juliers	1	Jülich	751	50.92149	6.36267	453
+juliet	1	Joliet	3633	41.52519	-88.0834	517
+	2	Mount Juliet	3629	36.20005	-86.51861	450
+julikh	1	Jülich	751	50.92149	6.36267	453
+julikhjarmja	1	Ylihärmä	986	63.15	22.78333	345
+julimes	0	Julimes	2290	28.42363	-105.42818	326
+julingen birkendorf	1	Ühlingen-Birkendorf	748	47.71667	8.31667	372
+julio	2	Nueve de Julio	114	-35.44394	-60.88463	462
+	2	Campos de Júlio	382	-13.89944	-59.1475	398	13.90° S 59.15° W
+	2	Unidad Minera 11 de Julio	2273	20.10472	-98.72278	376
+	2	Nueve de Julio	122	-31.6692	-68.39013	374
+	2	Nueve de Julio	115	-28.84081	-58.83019	343
+	2	San Julio	2292	25.93639	-103.42083	302
+	2	Siete de Julio	887	-0.18574	-76.78229	100
+	2	Campos de Júlio	382	-13.72454	-59.26034	100	13.72° S 59.26° W
+julio borges	0	Júlio Borges	367	-10.32739	-44.23939	373
+julio de castilhos	0	Júlio de Castilhos	380	-29.22694	-53.68167	426
+julio do castilhos	1	Júlio de Castilhos	380	-29.22694	-53.68167	426
+julio kilometro 20	2	Nueve de Julio Kilómetro 20	116	-26.41472	-54.49586	337
+julio mesquita	0	Júlio Mesquita	373	-22.00889	-49.78722	363
+julio moreno	1	Simón Bolívar	880	-2.18471	-80.35916	100	2.18° S 80.36° W
+julis	0	Jūlis	1331	32.94267	35.18278	381
+julisiz	1	Ulysses	3623	37.58141	-101.35517	379
+juliskjulja	1	Yliskylä	989	60.1767	25.05358	383
+julita	0	Julita	2546	10.97472	124.96167	348
+julitornio	1	Ylitornio	985	66.30893	23.67734	357
+juliusburg	1	Dobroszyce	2582	51.26776	17.34205	338
+julja malmi	1	Ylä-Malmi	989	60.25425	25.00858	382
+julja pispala	1	Ylä-Pispala	984	61.50152	23.71763	293
+juljamaa	1	Ylämaa	988	60.8	28	315
+juljane	1	Yläne	987	60.88333	22.41667	333
+juljojarvi	1	Ylöjärvi	984	61.55632	23.59606	453
+julli sen zhorzh	1	Ully-Saint-Georges	1016	49.27914	2.28094	328
+julljush	1	Hulluch	1016	50.48961	2.81232	348
+jullouville	0	Jullouville	1023	48.77576	-1.56366	318
+julloville	1	Jullouville	1023	48.77576	-1.56366	318
+jullundur	1	Jalandhar	1383	31.32556	75.57917	594
+	1	Shāhkot	1383	31.08173	75.33708	416
+jullundur cantonment	1	Jalandhar Cantonment	1383	31.29421	75.61974	468
+jullundur city	1	Jalandhar	1383	31.32556	75.57917	594
+julouville les pins	1	Jullouville	1023	48.77576	-1.56366	318
+julsburg	1	Julesburg	3659	40.98833	-102.26435	310
+julser ola	1	Volzhsk	2787	55.86661	48.35931	476
+julu	0	Julu	627	37.21563	115.03106	100
+julun	0	Julun	620	37.9074	112.55774	100
+julun jiedao	1	Julun	620	37.9074	112.55774	100
+julves	1	Giulvăz	2767	45.54889	20.98444	348
+jum	1	Jumla	2438	29.27472	82.18383	396
+juma	1	Yuma	3655	32.72532	-114.6244	498
+	1	Juma Shahri	3691	39.71611	66.66417	433
+	1	Yuma	3659	40.12221	-102.72521	356
+juma shahri	0	Juma Shahri	3691	39.71611	66.66417	433
+jumaguzino	1	Yumaguzino	2800	52.90412	56.39329	373
+jumah	2	Al Jum‘ah	3808	14.73779	43.96489	100
+jumaira	1	Jumayrā	7	25.20795	55.24969	429
+jumairah	1	Jumayrā	7	25.20795	55.24969	429
+jumang	1	Qümong	614	32.97771	98.09795	100
+jumatila	1	Umatilla	3665	45.91735	-119.34252	385
+	1	Umatilla	3621	28.92943	-81.66563	357
+jumatilla	1	Umatilla	3665	45.91735	-119.34252	385
+	1	Umatilla	3621	28.92943	-81.66563	357
+jumaya	1	Irákleia	1132	41.18217	23.28243	358
+jumayl	2	Al Jumayl	1877	32.85286	12.0612	501
+jumayliyah	2	Al Jumaylīyah	2727	25.61068	51.09108	325
+jumayra	0	Jumayrā	7	25.20795	55.24969	429
+jumayrah	1	Jumayrā	7	25.20795	55.24969	429
+jumba	1	Mumford	1077	5.26176	-0.75897	415
+jumbel	1	Yumbel	584	-37.0982	-72.56084	405
+jumbhorn	1	Chumphon	3331	10.4957	99.17971	475
+jumbor	1	Chumphon	3331	10.4957	99.17971	475
+jumeaux	2	Saint-Jean-les-Deux-Jumeaux	1024	48.9514	3.01959	313
+jumeira	1	Jumayrā	7	25.20795	55.24969	429
+jumeirah	1	Jumayrā	7	25.20795	55.24969	429
+	2	The Palm Jumeirah	7	25.11607	55.13506	441
+jumeiseh	1	Aş Şuwayrah	1413	32.92556	44.77583	489
+jumella	1	Jumilla	950	38.47917	-1.325	441
+jumelles	0	Jumelles	1021	47.43517	-0.10371	387
+jumelliere	2	La Jumellière	1021	47.27976	-0.72952	305
+jumet	0	Jumet	256	50.4422	4.43745	439
+jumiardev	1	Jāmai	1377	22.19644	78.59191	435
+jumieges	0	Jumièges	1023	49.43324	0.81918	325
+jumilhac	1	Jumilhac-le-Grand	1015	45.4945	1.06398	313
+jumilhac le grand	0	Jumilhac-le-Grand	1015	45.4945	1.06398	313
+jumilhac lo grand	1	Jumilhac-le-Grand	1015	45.4945	1.06398	313
+jumilhac lu grand	1	Jumilhac-le-Grand	1015	45.4945	1.06398	313
+jumilla	0	Jumilla	950	38.47917	-1.325	441
+jumiltepec	0	Jumiltepec	2277	18.91379	-98.77657	359
+jumirim	0	Jumirim	373	-23.08667	-47.78417	349
+jumla	0	Jumla	2438	29.27472	82.18383	396
+jump off joe	1	Merlin	3665	42.51734	-123.41979	321
+jumpangdua	0	Jumpangdua	1290	5.19669	96.78445	100
+jumpers flat	1	Waterville	3663	47.64708	-120.07118	307
+jumprava	0	Jumprava	1857	56.67613	24.9721	334
+jumri tilaiya	1	Jhumri Telaiya	1389	24.4349	85.52951	494
+jumum	1	Al Jumūm	2871	21.61951	39.69659	435
+jumunjin	0	Jumunjin	1672	37.89139	128.82583	431
+jumvu	1	Jomvu	1594	-3.98623	39.6082	521
+jun	0	Jun	947	37.22083	-3.59407	100
+jun ccheng	1	Yuncheng	620	35.02306	110.99278	583
+jun fu	1	Yunfu	634	22.92787	112.03809	642
+jun song	1	Runsong	616	26.87	109.097	305
+juna	1	Jāsk-e Kohneh	1443	25.74292	57.7728	308
+junagad	1	Jūnāgadh	1378	21.51966	70.45981	550
+junagadh	0	Jūnāgadh	1378	21.51966	70.45981	550
+junagarh	0	Jūnāgarh	1382	19.85993	82.93385	429
+	1	Jūnāgadh	1378	21.51966	70.45981	550
+junaghur	1	Jūnāgadh	1378	21.51966	70.45981	550
+junakivka	1	Yunakivka	3589	51.12262	35.0385	324
+junakovka	1	Yunakivka	3589	51.12262	35.0385	324
+junaluska	1	Lake Junaluska	3636	35.52788	-82.95958	344
+junan	1	Shizilu	622	35.17111	118.82889	494
+	1	Sunan	1662	39.20323	125.69312	456
+junaqan	1	Jūnqān	1435	32.15145	50.6875	416
+junara	1	Junnar	1369	19.20815	73.8752	442
+junaynah	2	Al-Junaynah	2927	13.45262	22.44725	521
+junaynat raslan	0	Junaynat Raslān	3271	34.92789	36.124	100
+juncal	0	Juncal	2678	39.60243	-8.89928	316
+	0	Juncal	2649	18.31384	-66.91907	307
+	1	El Juncal	1223	15.5006	-86.4308	311
+juncalito	1	Juncalito Abajo	789	19.2199	-70.81905	309
+juncalito abajo	0	Juncalito Abajo	789	19.2199	-70.81905	309
+junchehn	1	Yuncheng	620	35.02306	110.99278	583
+juncheng	1	Yuncheng	620	35.02306	110.99278	583
+junchii	1	Kýmina	1132	40.61354	22.69278	351
+junchzhou	1	Yongzhou	623	26.42389	111.61306	601
+junciana	0	Junciana	959	40.41076	-5.55698	196
+junco	1	Junco do Seridó	359	-6.99667	-36.71306	383
+	1	Granjeiro	365	-6.88833	-39.21778	369
+	2	Lago do Junco	362	-4.60587	-45.05433	398
+	2	Barrio San Joaquín el Junco	2269	19.56417	-99.77333	347
+junco do maranhao	0	Junco do Maranhão	362	-1.87854	-46.07151	371
+junco do serido	0	Junco do Seridó	359	-6.99667	-36.71306	383
+juncos	0	Juncos	2634	18.22746	-65.921	395
+juncosa	0	Juncosa	964	41.37033	0.7765	100
+junction	0	Junction	3618	30.48936	-99.77201	339
+	0	Junction	3658	38.23748	-112.21993	229
+	1	West Chicago	3633	41.88475	-88.20396	444
+	1	Junction City	3623	39.02861	-96.8314	439
+	1	Fort George G Mead Junction	3626	39.12594	-76.78914	398
+	1	Junction City	3665	44.21929	-123.20565	377
+	1	Junction City	3624	37.58674	-84.79384	336
+	2	Tempe Junction	3655	33.41421	-111.94348	520
+	2	Grand Junction	3659	39.06387	-108.55065	478

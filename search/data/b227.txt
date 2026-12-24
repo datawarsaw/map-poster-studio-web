@@ -1,0 +1,1302 @@
+#9b12d0181f73
+millstream	0	Millstream	154	-17.65318	145.41401	278
+millstreet	0	Millstreet	1328	52.05935	-9.06031	319
+millsville	1	Twinsburg	3627	41.31256	-81.44011	428
+millswood	0	Millswood	152	-34.95505	138.58888	302
+milltaun	1	Milltown	3637	40.45622	-74.44321	385
+millthorpe	0	Millthorpe	155	-33.44601	149.18539	309
+milltimber	0	Milltimber	1039	57.10424	-2.24099	343
+milltown	0	Milltown	3637	40.45622	-74.44321	385
+	0	Milltown	1329	53.31301	-6.2453	331
+	1	Flagstaff	3655	35.19807	-111.65127	485
+	1	Patchogue	3645	40.76565	-73.01511	410
+	1	Downingtown	3639	40.0065	-75.70327	390
+	1	Amelia	3627	39.0284	-84.21771	369
+	1	Lakeland	3632	31.04104	-83.07515	352
+millud	1	Millwood	3663	47.68128	-117.28271	325
+millval	1	Millvale	3639	40.48007	-79.97839	357
+millvale	0	Millvale	3639	40.48007	-79.97839	357
+millview	0	Millview	471	44.70934	-63.67035	366
+millvill	1	Millville	3637	39.40206	-75.03934	445
+	1	Millville	3642	42.02788	-71.5809	344
+	1	Millville	3658	41.6816	-111.823	330
+millville	0	Millville	3637	39.40206	-75.03934	445
+	0	Millville	3642	42.02788	-71.5809	344
+	0	Millville	3658	41.6816	-111.823	330
+	1	Delaware	3627	40.29867	-83.06797	458
+	1	Millburn	3637	40.72482	-74.30404	430
+	1	Yaphank	3645	40.83677	-72.91705	377
+	1	Colonial Beach	3619	38.25457	-76.96358	356
+	2	Nackawic-Millville	477	46.07831	-67.23335	358
+millvud	1	Millwood	3663	47.68128	-117.28271	325
+millwood	0	Millwood	3663	47.68128	-117.28271	325
+	1	Millington	3629	35.34147	-89.89731	404
+	1	Sheridan	3622	40.13504	-86.22055	347
+milly	1	Milly-la-Forêt	1024	48.404	2.47015	369
+	1	Milly-sur-Thérain	1016	49.5024	1.99605	321
+milly la foret	0	Milly-la-Forêt	1024	48.404	2.47015	369
+milly sur therain	0	Milly-sur-Thérain	1016	49.5024	1.99605	321
+milmarcos	0	Milmarcos	951	41.08622	-1.87652	210
+milmersdorf	0	Milmersdorf	753	53.11185	13.6415	326
+milmort	0	Milmort	256	50.69037	5.59323	340
+milna	0	Milna	1236	43.32667	16.45083	289
+milnathort	0	Milnathort	1039	56.22688	-3.4193	328
+milnes	1	Shenandoah	3619	38.48512	-78.62502	337
+milngavie	0	Milngavie	1039	55.94071	-4.32311	411
+milngevi	1	Milngavie	1039	55.94071	-4.32311	411
+milnrow	0	Milnrow	1038	53.61115	-2.11266	397
+milnthorpe	0	Milnthorpe	1038	54.22785	-2.76939	334
+milo	0	Milo	3643	45.25366	-68.98587	327
+	0	Milo	1458	37.7245	15.11554	280
+	1	Milot	1264	19.60837	-72.21319	374
+	1	Mílos	1128	36.74536	24.4265	292
+milo aki	1	Milwaukee	3647	43.0389	-87.90647	575
+milo village	1	Milo	3643	45.25366	-68.98587	327
+milocca	1	Milena	1458	37.47133	13.73613	345
+milomlin	1	Miłomłyn	2578	53.76449	19.838	337
+milomlina	1	Miłomłyn	2578	53.76449	19.838	337
+milomlyn	0	Miłomłyn	2578	53.76449	19.838	337
+milon	2	La Ferté-Milon	1016	49.17453	3.12885	337
+miloradove	1	Myloradove	3595	49.82238	34.75309	303
+miloradovo	1	Myloradove	3595	49.82238	34.75309	303
+miloradz	0	Miłoradz	2581	54.01392	18.91846	305
+miloraz	1	Müllrose	753	52.24736	14.41794	365
+milos	0	Mílos	1128	36.74536	24.4265	292
+	1	Megalochóri	1130	37.71051	23.34659	276
+milosesti	0	Miloşeşti	2768	44.73333	27.23333	349
+milosevo	1	Novo Miloševo	2776	45.71916	20.30364	389
+miloslau	1	Miłosław	2584	52.20318	17.48955	355
+miloslav	1	Miłosław	2584	52.20318	17.48955	355
+miloslava	1	Miłosław	2584	52.20318	17.48955	355
+miloslavov	0	Miloslavov	3181	48.10585	17.29997	385
+miloslavskoe	1	Miloslavskoye	2779	53.58121	39.4476	367
+miloslavskoje	1	Miloslavskoye	2779	53.58121	39.4476	367
+miloslavskoye	0	Miloslavskoye	2779	53.58121	39.4476	367
+miloslaw	0	Miłosław	2584	52.20318	17.48955	355
+milot	0	Milot	1264	19.60837	-72.21319	374
+	0	Milot	77	41.68389	19.71556	334
+miloti	1	Milot	77	41.68389	19.71556	334
+milotice	0	Milotice	734	48.95528	17.14241	329
+milotopos	1	Néos Mylótopos	1132	40.81872	22.35489	345
+milouagui	1	Milwaukee	3647	43.0389	-87.90647	575
+milouakik	1	Milwaukee	3647	43.0389	-87.90647	575
+milove	0	Milove	3597	49.37615	40.13647	373
+	1	Mylove	3610	47.06562	33.62979	303
+milovice	0	Milovice	731	50.22596	14.88863	416
+milovicium	1	Milevsko	736	49.45089	14.36	397
+milovoye	1	Mylove	3610	47.06562	33.62979	303
+milowages	1	Milwaukee	3647	43.0389	-87.90647	575
+milowitz	1	Milovice	731	50.22596	14.88863	416
+milowka	0	Milówka	2579	49.5554	19.09072	365
+milpa alta	0	Milpa Alta	2280	19.19251	-99.02317	426
+milpac	1	Milpuc	2498	-6.49361	-77.435	260
+milpas	2	Estero de Milpas	2271	21.25433	-97.45031	319
+milpas altas	2	Santa Lucía Milpas Altas	1149	14.57655	-90.67632	409
+	2	Magdalena Milpas Altas	1149	14.54801	-90.67477	407
+	2	San Bartolomé Milpas Altas	1149	14.6069	-90.67807	380
+milpas viejas	0	Milpas Viejas	2295	22.3654	-105.47521	324
+milpas viekhas	1	Milpas Viejas	2295	22.3654	-105.47521	324
+milperra	0	Milperra	155	-33.93934	150.98148	330
+milpiljas	1	Milpillas	2288	20.50144	-102.53418	326
+	1	Milpillas	2290	27.20455	-108.64491	301
+milpillas	0	Milpillas	2288	20.50144	-102.53418	326
+	0	Milpillas	2290	27.20455	-108.64491	301
+	1	Capilla de Milpillas	2288	20.66362	-102.84302	339
+	1	San Bernardino de Milpillas Chico	2292	23.38291	-105.15094	312
+	2	Fracción Milpillas	2268	22.22778	-100.96417	319
+milpillas chico	1	San Bernardino de Milpillas Chico	2292	23.38291	-105.15094	312
+milpitas	0	Milpitas	3656	37.42827	-121.90662	489
+milpito	1	Milpitas	3656	37.42827	-121.90662	489
+milpuc	0	Milpuc	2498	-6.49361	-77.435	260
+milrofa	1	Mitrofani	2742	44.73268	24.2091	294
+milroi	1	Milroy	3639	40.71396	-77.59055	318
+milroj	1	Milroy	3639	40.71396	-77.59055	318
+milrose	1	Müllrose	753	52.24736	14.41794	365
+milroy	0	Milroy	3639	40.71396	-77.59055	318
+	1	Oxford	3622	40.51976	-87.24779	306
+milroze	1	Müllrose	753	52.24736	14.41794	365
+mils	1	Mils bei Solbad Hall	149	47.28333	11.53333	364
+	1	Mils bei Imst	149	47.20616	10.67485	284
+mils bei imst	0	Mils bei Imst	149	47.20616	10.67485	284
+mils bei solbad hall	0	Mils bei Solbad Hall	149	47.28333	11.53333	364
+milsbeek	0	Milsbeek	2418	51.725	5.94861	331
+milsbeek bij gennep	1	Milsbeek	2418	51.725	5.94861	331
+milsboro	1	Millsboro	3620	38.5915	-75.2913	363
+milse	0	Milse	751	52.05988	8.61671	350
+milshtatt	1	Millstatt	147	46.80417	13.58056	295
+milson	0	Milson	2455	-40.32825	175.61021	353
+milsons point	0	Milsons Point	155	-33.846	151.21192	304
+milston	0	Milston	1038	51.20621	-1.76901	100
+milstrit	1	Millstreet	1328	52.05935	-9.06031	319
+miltach	0	Miltach	747	49.16196	12.76843	337
+miltakh	1	Miltach	747	49.16196	12.76843	337
+miltan	1	Milton	469	43.51681	-79.88294	512
+miltaun	1	Milltown	3637	40.45622	-74.44321	385
+miltenberg	0	Miltenberg	747	49.70452	9.26725	398
+miltepec	1	Niltepec	2275	16.56401	-94.61373	352
+	1	Santiago Miltepec	2275	17.98463	-97.6905	254
+milton	0	Milton	469	43.51681	-79.88294	512
+	0	Milton	3632	34.13216	-84.30067	457
+	0	Milton	3642	42.24954	-71.06616	443
+	0	Milton	3621	30.63241	-87.03969	398
+	0	Milton	3663	47.24816	-122.3129	394
+	0	Milton	3639	41.01203	-76.84774	384
+	0	Milton	3647	42.77556	-88.944	375
+	0	Milton	3645	43.03369	-73.85262	349	Saratoga County
+	0	Milton	3625	30.10381	-92.07651	348
+	0	Milton	3620	38.77761	-75.30991	345
+	0	Milton	3640	38.43453	-82.13236	342
+	0	Milton	2452	-46.12083	169.96944	331
+	0	Milton	3654	44.63977	-73.11041	327
+	0	Milton	155	-35.31644	150.4361	321
+	0	Milton	3645	41.65982	-73.95708	315	Ulster County
+	0	Milton	154	-27.47039	153.00312	306
+	1	Kansas City	3634	39.09973	-94.57857	568
+	1	Saint Helens	3665	45.864	-122.80649	411
+	1	Milton-Freewater	3665	45.93263	-118.38774	385
+	1	Amelia	3627	39.0284	-84.21771	369
+	1	West Milton	3627	39.96255	-84.328	367
+	1	Joanna	3628	34.41491	-81.8124	319
+	2	New Milton	1038	50.75601	-1.6658	441
+	2	East Milton	3621	30.61519	-87.02163	404
+	2	Sainte-Cécile-de-Milton	470	45.48291	-72.74429	334
+milton apper mills	1	Milton Upper Mills	3642	42.26121	-71.09533	383
+milton brandao	0	Milton Brandão	367	-4.70257	-41.4486	382
+milton bryan	0	Milton Bryan	1038	51.95	-0.58333	100
+milton center	0	Milton Center	3642	42.25427	-71.08005	376
+milton centr	1	Milton Center	3642	42.25427	-71.08005	376
+milton falls	1	Milton	3654	44.63977	-73.11041	327
+milton freewater	0	Milton-Freewater	3665	45.93263	-118.38774	385
+milton friuateh	1	Milton-Freewater	3665	45.93263	-118.38774	385
+milton frivater	1	Milton-Freewater	3665	45.93263	-118.38774	385
+milton frivoter	1	Milton-Freewater	3665	45.93263	-118.38774	385
+milton keinsas	1	Milton Keynes	1038	52.04172	-0.75583	541
+milton keynes	0	Milton Keynes	1038	52.04172	-0.75583	541
+milton kins	1	Milton Keynes	1038	52.04172	-0.75583	541
+milton kinz	1	Milton Keynes	1038	52.04172	-0.75583	541
+milton lower mills	1	Milton Village	3642	42.26677	-71.07172	371
+milton mills village	1	Milton Village	3642	42.26677	-71.07172	371
+milton montford	0	Milton-Montford	3626	39.30062	-76.58312	274
+milton of campsie	0	Milton of Campsie	1039	55.9612	-4.16508	360
+milton of leys	0	Milton of Leys	1039	57.45125	-4.17592	324
+milton old field	1	Walker	3625	30.48797	-90.86149	380
+milton on the mud	1	Milton	3640	38.43453	-82.13236	342
+milton parc	0	Milton-Parc	470	45.51004	-73.57455	374
+milton station	1	Rittman	3627	40.97811	-81.78208	382
+milton upper mills	0	Milton Upper Mills	3642	42.26121	-71.09533	383
+milton viladzh	1	Milton Village	3642	42.26677	-71.07172	371
+milton village	0	Milton Village	3642	42.26677	-71.07172	371
+	1	Milton	3654	44.63977	-73.11041	327
+miltrof	1	Mühltroff	745	50.53919	11.92828	325
+miltun	1	Milton	3642	42.24954	-71.06616	443
+	1	Milton	3663	47.24816	-122.3129	394
+miltun frijuotur	1	Milton-Freewater	3665	45.93263	-118.38774	385
+miltzow	1	Groß Miltzow	750	53.53561	13.59432	311
+milu	1	Milo	1458	37.7245	15.11554	280
+milud	1	Millwood	3663	47.68128	-117.28271	325
+milunga	0	Milunga	101	-6.92489	16.34934	100
+miluo	0	Miluo	623	28.80798	113.06896	100
+miluo chengguanzhen	1	Miluo	623	28.80798	113.06896	100
+miluo shi	1	Miluo	623	28.80798	113.06896	100
+miluoki	1	Milwaukee	3647	43.0389	-87.90647	575
+	1	Milwaukie	3665	45.44623	-122.63926	432
+milursburg	1	Millersburg	3665	44.68095	-123.06148	319
+miluvatka	0	Miluvatka	3597	49.33989	38.16781	345
+miluz	1	Mulhouse	1018	47.75205	7.32866	505
+miluza	1	Mulhouse	1018	47.75205	7.32866	505
+milvauchia	1	Milwaukee	3647	43.0389	-87.90647	575
+milvauki	1	Milwaukie	3665	45.44623	-122.63926	432
+milvejl	1	Millvale	3639	40.48007	-79.97839	357
+milverton	0	Milverton	1038	51.02333	-3.25222	305
+milvil	1	Millville	3637	39.40206	-75.03934	445
+	1	Millville	3658	41.6816	-111.823	330
+milvoki	1	Milwaukee	3647	43.0389	-87.90647	575
+	1	Milwaukie	3665	45.44623	-122.63926	432
+milvokio	1	Milwaukee	3647	43.0389	-87.90647	575
+milvokis	1	Milwaukee	3647	43.0389	-87.90647	575
+	1	Milwaukie	3665	45.44623	-122.63926	432
+milvud	1	Millwood	3663	47.68128	-117.28271	325
+milwacky	1	Milwaukee	3647	43.0389	-87.90647	575
+milwahkie	1	Milwaukee	3647	43.0389	-87.90647	575
+milwalka	1	Milwaukee	3647	43.0389	-87.90647	575
+milwalky	1	Milwaukee	3647	43.0389	-87.90647	575
+milwarck	1	Milwaukee	3647	43.0389	-87.90647	575
+milwarik	1	Milwaukee	3647	43.0389	-87.90647	575
+milwaucki	1	Milwaukee	3647	43.0389	-87.90647	575
+milwaukee	0	Milwaukee	3647	43.0389	-87.90647	575
+	1	Milwaukie	3665	45.44623	-122.63926	432
+	2	South Milwaukee	3647	42.91057	-87.86064	433
+	2	West Milwaukee	3647	43.01251	-87.97259	363
+milwaukee city	1	Milwaukie	3665	45.44623	-122.63926	432
+milwaukie	0	Milwaukie	3665	45.44623	-122.63926	432
+	1	Milwaukee	3647	43.0389	-87.90647	575
+milyach	1	Myliach	3602	51.6746	26.74409	100
+milyang	1	Miryang	1678	35.49333	128.74889	473
+milyenko	1	Melekyne	3587	46.95648	37.3933	314
+milyutinskaya	0	Milyutinskaya	2786	48.62823	41.66941	344
+milz	0	Milz	744	50.3776	10.53757	304
+milzano	0	Milzano	1466	45.27358	10.19927	325
+milzen	1	Mülsen	745	50.75	12.56667	410
+milеhah	1	Sha'biyyat Milе̄hah	12	25.13518	55.8843	368
+mim	0	Mim	1088	6.90412	-2.56114	456
+	1	Merimbula	155	-36.88901	149.90961	360
+	1	Meeme	3647	43.92055	-87.83148	319
+mima	0	Mima	1527	34.05493	134.13963	445
+mimana	1	Maymana	18	35.92139	64.78361	488
+mimarsinan	0	Mimarsinan	3503	41.01488	28.56085	449
+mimasaka	0	Mimasaka	1537	35.04138	134.22443	100
+	1	Hayashino	1537	35	134.15	441
+mimata	1	Mochibaru	1548	31.75506	131.12977	441
+mimbaste	0	Mimbaste	1015	43.64887	-0.97383	304
+mimbres	1	San Agustín Mimbres	2269	19.45371	-99.55553	360
+mime	1	Mimet	1026	43.41427	5.50579	365
+mimenisiniግ	1	Mymensingh	251	24.75636	90.40646	535
+mimet	0	Mimet	1026	43.41427	5.50579	365
+mimia	0	Mimia	566	6.65042	-6.51316	339
+mimiapan	1	San Miguel Mimiapan	2269	19.4397	-99.47172	370
+mimico	0	Mimico	469	43.61616	-79.51269	423
+miming	1	Mieming	149	47.3	10.98333	100
+mimizan	0	Mimizan	1015	44.20135	-1.22873	382
+mimon	0	Mimoň	741	50.65869	14.72474	380
+mimongo	0	Mimongo	1036	-1.61952	11.60675	352
+mimonjecy	1	Mimoň	741	50.65869	14.72474	380
+mimosa poggio verde nuova comunita	0	Mimosa-Poggio Verde-Nuova Comunità	1473	41.53871	14.66879	311
+mimosas	2	Bormes-les-Mimosas	1026	43.15169	6.3422	384
+mimoso	1	Mimoso do Sul	379	-21.06417	-41.36639	439
+	1	Mimoso de Goiás	381	-15.0585	-48.1617	100
+mimoso de goias	0	Mimoso de Goiás	381	-15.0585	-48.1617	100
+mimoso do sul	0	Mimoso do Sul	379	-21.06417	-41.36639	439
+mimot	1	Mémót	1621	11.82883	106.18206	423
+mimoun	2	Ouled Mimoun	822	34.90472	-1.03394	440
+mimouna	2	Lalla Mimouna	1903	34.84606	-6.06645	424
+mimozu du sul	1	Mimoso do Sul	379	-21.06417	-41.36639	439
+mims	0	Mims	3621	28.66527	-80.84478	385
+mimvoul	1	Minvoul	1031	2.15161	12.132	365
+min	1	Chengjiao Chengguanzhen	613	34.43583	104.03056	100
+min an chen	1	Min’ancun	626	26.05022	119.50002	370
+min buri	0	Min Buri	3357	13.81339	100.73155	100
+min chan	2	Tha Min Chan	2102	16.48772	96.23757	302
+min chin	1	Sanlei	613	38.62639	103.08833	100
+min ching	1	Minqing	626	26.22482	118.85968	100
+min ching hsien	1	Minqing	626	26.22482	118.85968	100
+min ching hsien cheng	1	Minqing	626	26.22482	118.85968	100
+min chuan	1	Minquan Chengguanzhen	619	34.66449	115.13299	100
+min chuan hsien	1	Minquan Chengguanzhen	619	34.66449	115.13299	100
+min chuen	2	Jat Min Chuen	1206	22.37609	114.1914	397
+min feng cheng	1	Niya	611	37.06543	82.68041	100
+min feng hsien	1	Niya	611	37.06543	82.68041	100
+min feng she chih chu	1	Niya	611	37.06543	82.68041	100
+min ga lar don zay	0	Min Ga Lar Don Zay	2102	16.92316	96.11643	407
+min ga lar don zay ward	1	Min Ga Lar Don Zay	2102	16.92316	96.11643	407
+min ga lun	0	Min Ga Lun	2102	16.57786	96.4619	372
+min ga lun kya khat kone lay	0	Min Ga Lun Kya Khat Kone Lay	2102	16.35896	96.12545	334
+min hang chen	1	Minhang	628	31.10881	121.37471	643
+min hou	1	Fuzhou	626	26.06139	119.30611	661	26.06° N 119.31° E
+min hou hsien	1	Fuzhou	626	26.06139	119.30611	661	26.06° N 119.31° E
+min hou hsien cheng	1	Fuzhou	626	26.06139	119.30611	661	26.06° N 119.31° E
+min hsien	1	Fuzhou	626	26.06139	119.30611	661	26.06° N 119.31° E
+	1	Chengjiao Chengguanzhen	613	34.43583	104.03056	100
+min kone	0	Min Kone	2102	17.3519	96.2103	408
+min lo	1	Hongshui	613	38.42457	100.7926	100
+min lo hsien	1	Hongshui	613	38.42457	100.7926	100
+min ma sar	2	Hta Min Ma Sar	2111	13.11676	98.63706	329
+min ni a po li su	1	Minneapolis	3649	44.97997	-93.26384	561
+min ramadan	2	Al ‘Āshir min Ramaḑān	924	30.29636	31.74633	539
+min sin	1	Minsin	2105	25.52972	95.37909	326
+min tsing hsien	1	Minqing	626	26.22482	118.85968	100
+min xian	1	Chengjiao Chengguanzhen	613	34.43583	104.03056	100
+min xian chengjiao chengguanzhen	1	Chengjiao Chengguanzhen	613	34.43583	104.03056	100
+min yan aung	0	Min Yan Aung	2108	21.82417	98.64245	314
+mina	0	Mina	2276	26.0011	-100.52988	365
+	0	Mina	2547	10.9313	122.5745	343
+	1	Minot	3650	48.23251	-101.29627	469
+	1	Mino	1518	35.53333	136.91667	432
+	1	Minot	3643	44.08563	-70.32006	337
+	2	Francisco Javier Mina	2287	27.46136	-110.1085	380
+	2	Chipilo de Francisco Javier Mina	2272	19.00611	-98.33056	354
+	2	La Mina	1223	15.31667	-87.83333	343
+	2	Santa Cruz Tacache de Mina	2275	17.82898	-98.15297	333
+	2	La Mina	2275	17.98689	-96.09978	317
+	2	Colonia Francisco Javier Mina	2286	20.97944	-101.41639	307
+	2	Haneș Mină	2741	46.12398	23.09054	100
+mina 2da seccion barrial	2	Paso de la Mina 2da. Sección (Barrial)	2281	17.95278	-93.69083	315
+mina 3ra seccion	2	Paso de la Mina 3ra. Sección	2281	17.96335	-93.66582	304
+mina clavero	0	Mina Clavero	128	-31.72945	-65.00501	384
+mina daba	0	Mīnā’ Dabā	2473	25.65056	56.26516	399
+mina de sao domingos	1	Minas de São Domingos	2671	37.67322	-7.49765	340
+mina do leao	1	Minas do Leão	380	-30.14022	-52.04513	388
+mina do loao	1	Minas do Leão	380	-30.14022	-52.04513	388
+mina hassan tani	1	Kenitra	1903	34.26101	-6.5802	567
+mina marcona	1	Minas de Marcona	2512	-15.21194	-75.11028	419
+mina mekhiko	1	Mina México	2269	19.41124	-99.72983	354
+mina mexico	0	Mina México	2269	19.41124	-99.72983	354
+mina sancti georgii	1	Elmina	1077	5.0847	-1.35093	454
+mina vieja	0	Mina Vieja	2269	19.5525	-99.94389	325
+mina viekha	1	Mina Vieja	2269	19.5525	-99.94389	325
+minaabad	1	Mīnābād	1431	38.4661	48.51769	306
+minab	0	Mīnāb	1443	27.13104	57.08716	499
+minabad	0	Mīnābād	1431	38.4661	48.51769	306
+minabamba	1	Ninabamba	2496	-6.65014	-78.78756	100
+minabe	0	Minabe	1508	33.76857	135.31845	410
+minabo	0	Minabo	567	7.97247	-5.45366	316
+minacu	0	Minaçu	381	-13.53306	-48.22	446
+minad	0	Mīnād	1379	8.85031	76.69516	447
+minador do negrao	0	Minador do Negrão	366	-9.30528	-36.86472	369
+minador do negro	1	Minador do Negrão	366	-9.30528	-36.86472	369
+minaj	1	Mynai	3599	48.5888	22.27502	347
+minakami	0	Minakami	1526	36.68818	138.98632	426
+minakshinayakkanpatti	0	Mīnākshināyakkanpatti	1363	10.37593	77.95703	379
+minakshipuram	0	Mīnākshipuram	1363	9.9908	77.37085	390
+minakuchi	1	Minakuchichō-matoba	1531	34.96667	136.16667	459
+minakuchicho matoba	0	Minakuchichō-matoba	1531	34.96667	136.16667	459
+minal	1	Mina	2547	10.9313	122.5745	343
+minalabac	0	Minalabac	2559	13.5687	123.1838	368
+minalin	0	Minalin	2549	14.9676	120.6828	413
+minallo	0	Minallo	2555	16.98685	121.85394	340
+minalur	0	Minalur	1379	10.62495	76.22147	379
+minamata	0	Minamata	1515	32.21667	130.4	447
+minamata chhi	1	Minamata	1515	32.21667	130.4	447
+minami	1	Hiwasaura	1527	33.73255	134.53743	379
+	2	Asagaya-minami	1528	35.70206	139.63745	428
+	2	Memuro-minami	1551	42.90717	143.0365	426
+	2	Sekimachi-minami	1528	35.72138	139.58077	422
+	2	Ichikawa-minami	1544	35.72634	139.90392	100
+minami alps	0	Minami-Alps	1546	35.616	138.46344	486
+minami aoyama	0	Minami-aoyama	1528	35.66463	139.71547	388
+minami ashigara	1	Minamiashigara	1509	35.31947	139.1096	461
+minami asigara	1	Minamiashigara	1509	35.31947	139.1096	461
+minami daito	1	Zaisho	1512	25.83158	131.23039	311
+minami nayoshi	1	Shebunino	2857	46.42839	141.85778	307
+minami nayosi	1	Shebunino	2857	46.42839	141.85778	307
+minami oi	0	Minami-ōi	1528	35.59283	139.73367	413
+minami otari	1	Dorosaki	1545	36.76955	137.90358	342
+minami rinkan	1	Minamirinkan	1509	35.49527	139.44279	535
+minami rinkan yamato	1	Minamirinkan	1509	35.49527	139.44279	535
+minami soma	0	Minami-Sōma	1535	37.62908	140.97868	477
+minami ura	1	Minamiura	1530	33.72256	131.64696	324
+minamiaizu	1	Mizunashi	1535	37.1824	139.80061	416
+minamiaoyama	1	Minami-aoyama	1528	35.66463	139.71547	388
+minamiarupusu	0	Minamiarupusu	1546	35.60855	138.46473	484
+minamiashigara	0	Minamiashigara	1509	35.31947	139.1096	461
+minamiasigara	1	Minamiashigara	1509	35.31947	139.1096	461
+minamiasigara chhi	1	Minamiashigara	1509	35.31947	139.1096	461
+minamiaso	1	Nakamatsu	1515	32.83523	131.04527	399
+minamiawaji	0	Minamiawaji	1510	34.27396	134.77512	466
+minamiboso	0	Minamibōsō	1544	35.03126	139.92651	455
+minamichita	0	Minamichita	1547	34.67644	137.00522	422
+minamida	0	Minamida	1554	40.21516	141.41845	373
+minamidaito	0	Minamidaito	1512	25.82987	131.23234	308
+minamiechizen	1	Yunoo	1519	35.79324	136.19614	400
+minamifurano	1	Ikutora	1551	43.15556	142.57056	338
+minamiise	0	Minamiise	1529	34.34967	136.69945	404
+minamiizu	1	Minato	1538	34.63771	138.89164	390
+minamikyushu	0	Minamikyushu	1522	31.34689	130.45612	452
+minamimaki	1	Uminokuchi	1545	36	138.5	351
+minamiminowa	0	Minamiminowa	1545	35.87291	137.97503	420
+minaminagareyama	0	Minaminagareyama	1544	35.8401	139.89864	423
+minamino	0	Minamino	1528	35.62594	139.31956	368
+minamioguni	1	Akababa	1515	33.09969	131.07385	358
+minamioi	1	Minami-ōi	1528	35.59283	139.73367	413
+minamiosumi	1	Nejime-kawaminan	1522	31.21131	130.77849	381
+minamirinkan	0	Minamirinkan	1509	35.49527	139.44279	535
+minamisanriku	0	Minamisanriku	1553	38.67807	141.44314	409
+minamisanriku cho	1	Minamisanriku	1553	38.67807	141.44314	409
+minamisatsuma	0	Minamisatsuma	1522	31.38999	130.28343	452
+minamishibetsucho	0	Minamishibetsuchō	1551	44.15399	142.37307	430
+minamishimabara	0	Minamishimabara	1549	32.67334	130.26747	463
+minamitane	1	Nakanokami	1522	30.41472	130.9056	374
+minamiuonuma	0	Minamiuonuma	1513	37.08259	138.87413	474
+minamiura	0	Minamiura	1530	33.72256	131.64696	324
+minamiyamashiro	1	Kitaōgawara	1523	34.77428	135.99786	338
+minan	0	Min’an	623	29.4595	109.437	100
+	1	Min’ancun	626	26.05022	119.50002	370
+minan zhen	1	Min’an	623	29.4595	109.437	100
+minancun	0	Min’ancun	626	26.05022	119.50002	370
+minanga	1	Minanga Norte	2555	17.45233	121.78533	334	Province of Isabela
+	1	Minanga Norte	2555	17.7604	121.72944	333	Province of Cagayan
+minanga norte	0	Minanga Norte	2555	17.45233	121.78533	334	Province of Isabela
+	0	Minanga Norte	2555	17.7604	121.72944	333	Province of Cagayan
+minank	1	Minonk	3633	40.90448	-89.03452	331
+minano	0	Minano	1525	36.07356	139.09994	398
+minano machi	1	Minano	1525	36.07356	139.09994	398
+minante	1	Minante Segundo	2555	16.9022	121.76191	383
+minante ii	1	Minante Segundo	2555	16.9022	121.76191	383
+minante segundo	0	Minante Segundo	2555	16.9022	121.76191	383
+minapa a	1	Allen	2546	12.5006	124.2849	388
+minapan	0	Minapan	2554	6.815	124.85861	349
+minapasoc	0	Minapasoc	2547	10.69885	123.349	384
+minapasuk	1	Minapasoc	2547	10.69885	123.349	384
+minar	1	Dilektepe	3490	38.07517	41.82717	239
+minare	0	Minare	3486	36.93083	39.00444	310
+minare chiflik	1	Sitagroí	1134	41.11067	24.02755	351
+minaret de mansuria	1	El Mansouria	1902	33.74643	-7.30194	434
+minaret de skhirat	1	Skhirate	1903	33.8527	-7.03171	481
+minari	0	Minari	1533	35.2	133	407
+minarimachi	1	Minari	1533	35.2	133	407
+minas	0	Minas	3681	-34.37589	-55.23771	459
+	0	Minas	685	21.48764	-77.6094	432
+	1	Santa Catarina Minas	2275	16.77924	-96.61507	324
+	2	Patos de Minas	378	-18.57889	-46.51806	520
+	2	Pará de Minas	378	-19.86028	-44.60833	499
+	2	Brasília de Minas	378	-16.20639	-44.43333	451
+	2	Rio Pardo de Minas	378	-15.60972	-42.53972	445
+	2	Monte Santo de Minas	378	-21.18972	-46.98028	432
+	2	Monte Alegre de Minas	378	-18.87056	-48.88083	430
+	2	Carmópolis de Minas	378	-20.54139	-44.635	426
+	2	Brasilândia de Minas	378	-17.01037	-46.00851	418
+	2	Entre Rios de Minas	378	-20.67083	-44.06556	417
+	2	Itaú de Minas	378	-20.73944	-46.75222	416
+	2	Carmo de Minas	378	-22.12222	-45.12917	414
+	2	Cachoeira de Minas	378	-22.355	-45.77889	408
+	2	Icaraí de Minas	378	-16.21824	-44.90273	403
+	2	Bonito de Minas	378	-15.32254	-44.75744	401
+	2	Bela Vista de Minas	378	-19.83028	-43.09111	401
+	2	Novo Oriente de Minas	378	-17.41528	-41.21528	401
+	2	Morada Nova de Minas	378	-18.60444	-45.35667	396
+	2	Santa Cruz de Minas	378	-21.11972	-44.22333	391
+	2	Iraí de Minas	378	-18.98389	-47.46139	386
+	2	São Roque de Minas	378	-20.24528	-46.36583	385
+	2	Imbé de Minas	378	-19.59806	-41.96969	384
+	2	Varjão de Minas	378	-18.37778	-46.03167	384
+	2	São Vicente de Minas	378	-21.7125	-44.44417	383
+	2	Santa Rita de Minas	378	-19.87432	-42.13221	383
+	2	Bom Jardim de Minas	378	-21.94722	-44.19111	383
+	2	Divinolândia de Minas	378	-18.80204	-42.61499	381
+	2	Central de Minas	378	-18.76194	-41.30639	379
+	2	Jenipapo de Minas	378	-17.08278	-42.25833	379
+	2	Santa Helena de Minas	378	-16.93858	-40.68278	377
+	2	Ouro Verde de Minas	378	-18.07056	-41.26972	376
+	2	Soledade de Minas	378	-22.06	-45.045	375
+	2	Bonfinópolis de Minas	378	-16.56632	-45.9866	374
+	2	Bocaina de Minas	378	-22.1675	-44.39472	373
+	2	Villanueva del Río y Minas	947	37.65502	-5.71369	372
+	2	Madre de Deus de Minas	378	-21.4825	-44.33028	372
+	2	New Minas	471	45.0691	-64.46958	367
+	2	Serranópolis de Minas	378	-15.81143	-42.87099	364
+	2	Taquaraçu de Minas	378	-19.67005	-43.68858	363
+	2	Couto de Magalhães de Minas	378	-18.07401	-43.47329	363
+	2	Alvorada de Minas	378	-18.73611	-43.36528	362
+	2	Santa Efigênia de Minas	378	-18.82507	-42.43846	361
+	2	José Gonçalves de Minas	378	-16.90694	-42.60361	360
+	2	Serra Azul de Minas	378	-18.36343	-43.16996	358
+	2	União de Minas	378	-19.5288	-50.3342	358
+	2	Itamarati de Minas	378	-21.41659	-42.81649	357
+	2	Conceição da Barra de Minas	378	-21.1287	-44.47304	355
+	2	Santa Fé de Minas	378	-16.69453	-45.41321	355
+	2	Fortaleza de Minas	378	-20.84917	-46.71806	354
+	2	Maripá de Minas	378	-21.69695	-42.96263	353
+	2	Ibitiúra de Minas	378	-22.06226	-46.43977	353
+	2	Uruana de Minas	378	-16.06417	-46.25417	352
+	2	São Félix de Minas	378	-18.59078	-41.488	351
+	2	Fortuna de Minas	378	-19.56139	-44.44727	349
+	2	Rochedo de Minas	378	-21.62972	-43.01972	336
+	2	Antônio Prado de Minas	378	-21.01813	-42.1101	319
+	2	Concepción Las Minas	1157	14.52173	-89.45717	312
+	2	San Carlos Minas	128	-31.1764	-65.10248	309
+	2	Las Minas	2490	7.79947	-80.74573	295
+	2	Las Minas	2484	8.6421	-80.40036	275
+	2	Las Minas	2271	19.69091	-97.14597	239
+	2	Valle de Las Minas	2483	8.66405	-82.22196	100
+minas de barroteran	0	Minas de Barroterán	2285	27.65241	-101.28365	389
+minas de buey arriba	1	Buey Arriba	682	20.17153	-76.75647	100
+minas de cala	1	Cala	947	37.96667	-6.31667	100
+minas de corrales	0	Minas de Corrales	3671	-31.57375	-55.47075	358
+minas de hierro moa	1	Moa	689	20.65776	-74.95075	497
+minas de korrales	1	Minas de Corrales	3671	-31.57375	-55.47075	358
+minas de la reunion	1	Villanueva del Río y Minas	947	37.65502	-5.71369	372
+minas de marcona	0	Minas de Marcona	2512	-15.21194	-75.11028	419
+minas de matahambre	0	Minas de Matahambre	683	22.58692	-83.94567	454
+minas de oro	0	Minas de Oro	1229	14.79611	-87.34654	413
+minas de sao domingos	0	Minas de São Domingos	2671	37.67322	-7.49765	340
+minas do leao	0	Minas do Leão	380	-30.14022	-52.04513	388
+minas do rio de contas	1	Rio de Contas	369	-13.5853	-41.81624	411
+minas novas	0	Minas Novas	378	-17.21861	-42.59028	439
+minasas	1	Minas	3681	-34.37589	-55.23771	459
+minase	0	Minase	1534	34.87724	135.6651	449
+minastirea	1	Mânăstirea	2769	44.21667	26.9	379
+	1	Mănăstirea	2739	46.95	27.2	302
+minastirea casin	1	Mânăstirea Caşin	2749	46.15	26.68333	100
+minastirea humorului	1	Mănăstirea Humorului	2734	47.6	25.86667	355
+minastireni	1	Mânăstireni	2762	46.76667	23.08333	325
+minatitlan	0	Minatitlán	2271	18.00011	-94.5569	505
+	0	Minatitlán	2296	19.36667	-104.06667	367	19.37° N 104.07° W
+	0	Minatitlán	2296	19.3875	-104.0493	366	19.39° N 104.05° W
+minato	0	Minato	1508	34.2152	135.1501	557
+	0	Minato	1538	34.63771	138.89164	390
+	1	Minato City	1528	35.6581	139.7515	542
+	2	Ryōtsu-minato	1513	38.07817	138.43939	421
+minato city	0	Minato City	1528	35.6581	139.7515	542
+minatomachi	1	Yoichi	1551	43.20389	140.77028	428
+minatomirai	0	Minatomirai	1509	35.45958	139.6303	395
+minau	1	Mânău	2771	47.48179	23.26247	308
+minavar	1	Mīnābād	1431	38.4661	48.51769	306
+minawa	0	Minawa	1509	35.52278	139.31944	460
+minay	1	Mynai	3599	48.5888	22.27502	347
+minaya	0	Minaya	951	39.27052	-2.32176	323
+minazla	1	Al Munayzilah	2869	25.38333	49.66667	421
+minbej	1	Manbij	3273	36.52815	37.95495	500
+minbu	0	Minbu	2106	20.18059	94.87595	476
+minca	1	Munich	747	48.13743	11.57549	618
+mincenberg	1	Münzenberg	746	50.45346	8.7743	375
+mincevan	1	Mincivan	166	39.03023	46.72329	380
+minch	2	Arba Minch	968	6.03333	37.55	530
+minchau	0	Minchau	468	53.46806	-113.40833	319
+minche	1	Munich	747	48.13743	11.57549	618
+minchi	1	Mianchi	619	34.76727	111.75871	100
+minchianabad	1	Minchinabad	2564	30.16356	73.56858	483
+minchinabad	0	Minchinabad	2564	30.16356	73.56858	483
+minchinbury	0	Minchinbury	155	-33.78724	150.82956	345
+minchinhampton	0	Minchinhampton	1038	51.70675	-2.18502	340
+minchow	1	Chengjiao Chengguanzhen	613	34.43583	104.03056	100
+mincio	2	Valeggio sul Mincio	1462	45.35333	10.73635	394
+	2	Ponti sul Mincio	1466	45.41208	10.68508	309
+mincivan	0	Mincivan	166	39.03023	46.72329	380
+minco	0	Minco	3638	35.31284	-97.94449	322
+mind	1	Minde	2670	39.51631	-8.68799	352
+mindak	2	Al Mindak	2877	20.1588	41.28337	397
+mindarie	0	Mindarie	151	-31.68932	115.70698	387
+mindaval	1	Çamoluk	3514	40.12732	38.73006	100
+minde	0	Minde	2670	39.51631	-8.68799	352
+mindehn	1	Minden	3651	40.49863	-98.94786	348
+	1	Minden	3660	38.95407	-119.76573	348
+mindelas	1	Mindelo	703	16.89014	-24.98042	484
+mindelgajm	1	Mindelheim	747	48.04578	10.49222	415
+mindelhaym	1	Mindelheim	747	48.04578	10.49222	415
+mindelheim	0	Mindelheim	747	48.04578	10.49222	415
+mindelhemium	1	Mindelheim	747	48.04578	10.49222	415
+mindelkhajm	1	Mindelheim	747	48.04578	10.49222	415
+mindello	1	Mindelo	703	16.89014	-24.98042	484
+mindelo	0	Mindelo	703	16.89014	-24.98042	484
+	0	Mindelo	2683	41.31527	-8.72124	354
+	2	City Center of Mindelo	703	16.88599	-24.98772	277
+mindelo city centre	1	City Center of Mindelo	703	16.88599	-24.98772	277
+mindelu	1	Mindelo	703	16.89014	-24.98042	484
+minden	0	Minden	751	52.28953	8.91455	492
+	0	Minden	3625	32.61543	-93.28684	410
+	0	Minden	3651	40.49863	-98.94786	348
+	0	Minden	3660	38.95407	-119.76573	348
+	0	Minden	154	-27.55965	152.54493	309
+mindeno	1	Minden	751	52.28953	8.91455	492
+minderhout	0	Minderhout	255	51.41709	4.76292	363
+mindif	0	Mindif	601	10.39812	14.43635	402
+mindilogli	1	Mindilóglion	1125	38.18387	21.70133	337
+mindiloglion	0	Mindilóglion	1125	38.18387	21.70133	337
+mindiptana	0	Mindiptana	1325	-5.86386	140.69253	100
+mindjak	1	Mindyak	2800	54.0231	58.7891	347
+mindo	0	Mindo	878	-0.05201	-78.77633	100
+mindo kitilli	1	Mindo	878	-0.05201	-78.77633	100
+mindoro	2	Centro1 – Santa. Rosa 1 – Baco – Oriental Mindoro	2553	13.37442	121.06289	333
+mindouli	0	Mindouli	537	3.10278	18.51111	432
+mindra	1	Mândra	2743	45.81667	25.05	346
+mindresti	0	Mîndreşti	1920	47.50525	28.27687	397
+	1	Mândrești	2770	45.88333	27.7	305
+	1	Mândrești	2740	47.73333	26.48333	302
+mindruloc	1	Mândruloc	2746	46.14863	21.4657	305
+mindshewan	1	Mincivan	166	39.03023	46.72329	380
+mindszent	0	Mindszent	1273	46.52362	20.19038	386
+	1	Poproč	3175	48.71169	20.97524	342
+	1	Misentea	2748	46.32714	25.89506	302
+mindupok	0	Mindupok	2554	6.09056	124.42333	354
+minduri	0	Minduri	378	-21.68194	-44.60389	357
+mindyak	0	Mindyak	2800	54.0231	58.7891	347
+mindzhan	1	Myingyan	2109	21.46002	95.3884	515
+mindzhevan	1	Mincivan	166	39.03023	46.72329	380
+mindzhivan	1	Mincivan	166	39.03023	46.72329	380
+mindzhyvan	1	Mincivan	166	39.03023	46.72329	380
+mindzivan	1	Mincivan	166	39.03023	46.72329	380
+mindzivanas	1	Mincivan	166	39.03023	46.72329	380
+mine	0	Mine	1536	34.18681	131.21624	437
+	2	Mhangura Mine	3866	-16.89196	30.15902	347
+	2	Elsburg Gold Mine	3841	-26.40967	27.68114	333
+	2	Atlantic Mine	3644	47.09715	-88.62762	332
+	2	Leeudoorn Mine	3841	-26.44244	27.57278	331
+	2	Kamativi Mine	3861	-18.31563	27.05729	320
+mine a breton	1	Potosi	3634	37.93644	-90.78791	342
+mine creek	1	Nashville	3630	33.94567	-93.84713	365
+mine lick	1	Baxter	3629	36.15367	-85.64359	314
+mine oksans	1	Migné	1015	46.62756	0.31483	379
+mineapalis	1	Minneapolis	3649	44.97997	-93.26384	561
+mineapoli	1	Minneapolis	3649	44.97997	-93.26384	561
+mineapolis	1	Minneapolis	3649	44.97997	-93.26384	561
+	1	Minneapolis	3623	39.12194	-97.7067	330
+mineapolisa	1	Minneapolis	3649	44.97997	-93.26384	561
+mineciu	1	Măneciu-Ungureni	2772	45.31667	25.98333	338
+mineciu ungureni	1	Măneciu-Ungureni	2772	45.31667	25.98333	338
+minedosa	1	Minnedosa	474	50.24532	-99.84364	339
+minehama menagata	0	Minehama-menagata	1550	40.31744	140.04065	382
+minehead	0	Minehead	1038	51.20452	-3.48284	407
+mineira	2	Jamba Mineira	111	-14.68733	16.03419	100
+mineiro	1	Frutuoso Gomes	364	-6.15964	-37.84218	362
+mineiros	0	Mineiros	381	-17.56944	-52.55111	485
+	1	Mineiros do Tietê	373	-22.40944	-48.45056	405
+mineiros do tiete	0	Mineiros do Tietê	373	-22.40944	-48.45056	405
+mineo	0	Mineo	1458	37.26494	14.69381	366
+mineola	0	Mineola	3645	40.74927	-73.64068	428
+	0	Mineola	3618	32.66319	-95.48829	367
+mineota	1	Minneota	3649	44.55885	-95.98559	314
+minera 11 de julio	2	Unidad Minera 11 de Julio	2273	20.10472	-98.72278	376
+mineral city	1	Ponte Vedra Beach	3621	30.23969	-81.38564	455
+	1	Big Stone Gap	3619	36.88176	-82.7471	375
+	1	Ehrenberg	3655	33.60419	-114.52523	317
+mineral de angangeo	1	Mineral de Angangueo	2294	19.62056	-100.28436	366
+mineral de angangueo	0	Mineral de Angangueo	2294	19.62056	-100.28436	366
+mineral de la lus	1	Mineral de la Luz	2286	21.06414	-101.33793	302
+mineral de la luz	0	Mineral de la Luz	2286	21.06414	-101.33793	302
+mineral del chico	0	Mineral del Chico	2273	20.21498	-98.73097	269
+mineral del chiko	1	Mineral del Chico	2273	20.21498	-98.73097	269
+mineral del monte	0	Mineral del Monte	2273	20.13896	-98.67473	404
+mineral del real del monte	1	Mineral del Monte	2273	20.13896	-98.67473	404
+mineral point	0	Mineral Point	3647	42.86	-90.17985	340
+mineral pojnt	1	Mineral Point	3647	42.86	-90.17985	340
+mineral rapids	1	Dayton	3660	39.23714	-119.59295	395
+mineral ridge	0	Mineral Ridge	3627	41.14006	-80.76897	359
+mineral ridz	1	Mineral Ridge	3627	41.14006	-80.76897	359
+mineral ridzh	1	Mineral Ridge	3627	41.14006	-80.76897	359
+mineral springs	0	Mineral Springs	3636	34.93793	-80.66868	347
+	0	Mineral Springs	3630	33.87512	-93.9138	307
+	1	Williamston	3628	34.61845	-82.47791	362
+	2	Warm Mineral Springs	3621	27.05978	-82.26009	371
+mineral springs city	1	Houston	3634	37.32616	-91.95599	332
+mineral vells	1	Mineral Wells	3640	39.178	-81.51207	329
+mineral vels	1	Mineral Wells	3618	32.80846	-98.11282	417
+mineral waters	1	Mineralnye Vody	2805	44.21028	43.13528	488
+mineral wells	0	Mineral Wells	3618	32.80846	-98.11282	417
+	0	Mineral Wells	3640	39.178	-81.51207	329
+mineralized veded	1	Mineralnye Vody	2805	44.21028	43.13528	488
+mineralne	2	Uherce Mineralne	2573	49.46455	22.39829	315
+mineralne wody	1	Mineralnye Vody	2805	44.21028	43.13528	488
+mineralni bani	0	Mineralni Bani	292	41.91667	25.35	314
+mineralni bani haskovo	1	Mineralni Bani	292	41.91667	25.35	314
+mineralni vodi	1	Mineralnye Vody	2805	44.21028	43.13528	488
+mineralnie vodi	1	Mineralnye Vody	2805	44.21028	43.13528	488
+mineralnie vody	1	Mineralnye Vody	2805	44.21028	43.13528	488
+mineralnije vodi	1	Mineralnye Vody	2805	44.21028	43.13528	488
+mineralniye vodi	1	Mineralnye Vody	2805	44.21028	43.13528	488
+mineralnoje vodo	1	Mineralnye Vody	2805	44.21028	43.13528	488
+mineralny vody	1	Mineralnye Vody	2805	44.21028	43.13528	488
+mineralnye vody	0	Mineralnye Vody	2805	44.21028	43.13528	488
+mineralnyja vody	1	Mineralnye Vody	2805	44.21028	43.13528	488
+mineralnyje vody	1	Mineralnye Vody	2805	44.21028	43.13528	488
+mineralnyje wody	1	Mineralnye Vody	2805	44.21028	43.13528	488
+mineralnyye vody	1	Mineralnye Vody	2805	44.21028	43.13528	488
+mineralpoint	1	Mineral Point	3647	42.86	-90.17985	340
+mineralridge	1	Mineral Ridge	3627	41.14006	-80.76897	359
+mineralville	1	Appalachia	3619	36.90676	-82.78183	323
+mineralwells	1	Mineral Wells	3618	32.80846	-98.11282	417
+	1	Mineral Wells	3640	39.178	-81.51207	329
+minerarinuie vuodoi	1	Mineralnye Vody	2805	44.21028	43.13528	488
+minerbe	0	Minerbe	1462	45.23198	11.35249	362
+minerbio	0	Minerbio	1463	44.61811	11.47257	369
+mineri	0	Mineri	2750	45.16472	28.71573	318
+mineros	0	Mineros	347	-17.11918	-63.23226	416
+miners rest	0	Miners Rest	156	-37.4808	143.80107	348
+minershtat	1	Münnerstadt	747	50.24636	10.20187	390
+minersvill	1	Minersville	3639	40.69065	-76.26217	363
+minersville	0	Minersville	3639	40.69065	-76.26217	363
+	1	Dodgeville	3647	42.96027	-90.13012	367
+	1	Oronogo	3634	37.18839	-94.47023	339
+minerva	0	Minerva	3627	40.72978	-81.10538	357
+	2	Guadalupe Minerva	2273	20.12583	-98.71389	330
+minerva lake	1	Minerva Park	3627	40.07645	-82.94379	312
+minerva park	0	Minerva Park	3627	40.07645	-82.94379	312
+minerve	2	La Minerve	470	46.25009	-74.93257	309
+minervino di lecce	0	Minervino di Lecce	1460	40.09025	18.42139	336
+minervino murge	0	Minervino Murge	1460	41.08264	16.07861	397
+minervois	2	Rieux-Minervois	1027	43.28221	2.58691	335
+	2	Caunes-Minervois	1027	43.32771	2.52679	320
+	2	Laure-Minervois	1027	43.27136	2.52008	307
+	2	Peyriac-Minervois	1027	43.29091	2.56591	303
+	2	Bize-Minervois	1027	43.31843	2.87078	303
+mines	2	Cẩm Phả Mines	3761	21.01667	107.3	513
+	2	Thetford-Mines	470	46.09371	-71.30539	441
+	2	Montceau-les-Mines	1025	46.66667	4.36667	431
+	2	Sydney Mines	471	46.23669	-60.21767	409
+	2	Nœux-les-Mines	1016	50.48333	2.66667	408
+	2	Bully-les-Mines	1016	50.4438	2.72703	408
+	2	Douchy-les-Mines	1016	50.3008	3.3927	401
+	2	Sainte-Marie-aux-Mines	1018	48.24649	7.18385	379
+	2	Marles-les-Mines	1016	50.50478	2.50882	379
+	2	Saint-Éloy-les-Mines	1020	46.16051	2.83379	366
+	2	Auchy-les-Mines	1016	50.51349	2.78283	366
+	2	Sanvignes-les-Mines	1025	46.66444	4.29188	364
+	2	Brassac-les-Mines	1020	45.41407	3.329	355
+	2	Blaye-les-Mines	1027	44.03072	2.13129	352
+	2	Reserve Mines	471	46.18033	-60.01962	338
+	2	Cagnac-les-Mines	1027	43.9852	2.14131	334
+	2	Sainte-Croix-aux-Mines	1018	48.26249	7.22739	333
+	2	Sourcieux-les-Mines	1020	45.80606	4.62254	327
+	2	Volmerange-les-Mines	1018	49.44326	6.08062	325
+	2	Sion-les-Mines	1021	47.73512	-1.59201	317
+	2	Buxières-les-Mines	1020	46.46807	2.95994	308
+	2	Hargarten-aux-Mines	1018	49.22436	6.61459	307
+	2	Plancher-les-Mines	1025	47.7615	6.74308	304
+minette	2	Bay Minette	3617	30.88296	-87.77305	396
+minetti	2	Villa Minetti	119	-28.62231	-61.62725	378
+minetto	0	Minetto	3645	43.39812	-76.47744	303
+minety	0	Minety	1038	51.61667	-1.95	294
+mineur	2	Saint-Jacques-le-Mineur	470	45.28338	-73.41587	323
+minevill	1	Mineville	3645	44.09283	-73.51818	311
+mineville	0	Mineville	3645	44.09283	-73.51818	311
+	0	Mineville	471	44.69163	-63.37466	303
+minewaki	1	Milwaukee	3647	43.0389	-87.90647	575
+minfeld	0	Minfeld	749	49.07167	8.14528	322
+minfeng	1	Niya	611	37.06543	82.68041	100
+minfeng xian	1	Niya	611	37.06543	82.68041	100
+minfla	0	Minfla	566	7.52299	-6.04404	375
+ming chi	1	Mingxi	626	26.35885	117.19694	100
+ming chi hsien	1	Mingxi	626	26.35885	117.19694	100
+ming chiang	1	Minggang	619	32.45861	114.04861	483
+ming feng	1	Niya	611	37.06543	82.68041	100
+ming hang	1	Minhang	628	31.10881	121.37471	643
+ming hsi	1	Mingxi	626	26.35885	117.19694	100
+ming kang	1	Minggang	619	32.45861	114.04861	483
+ming kuang	1	Mingguang	617	32.78017	117.96378	581
+ming kuang chen	1	Mingguang	617	32.78017	117.96378	581
+ming long	1	Minh Long	3763	14.93218	108.70328	100
+ming shui chen	1	Mingshui	622	36.71667	117.5	506
+	1	Mingshui	638	47.17944	125.90284	477
+ming shui hsien	1	Mingshui	638	47.17944	125.90284	477
+ming tung ching	1	Mingtong	624	31.77319	108.54104	381
+ming wah dai ha	0	Ming Wah Dai Ha	1209	22.27778	114.23108	373
+ming yu chen	1	Mingyu	624	29.3069	107.11792	408
+ming yueh chen	1	Antu	639	43.10247	128.90848	477
+ming yueh kou	1	Antu	639	43.10247	128.90848	477
+ming yueh kou chen	1	Antu	639	43.10247	128.90848	477
+minga	1	Munich	747	48.13743	11.57549	618
+minga pora	0	Minga Porá	2718	-24.87544	-54.93395	325
+mingacevir	1	Mingachevir	219	40.76422	47.06227	503
+mingachevir	0	Mingachevir	219	40.76422	47.06227	503
+mingacik	1	Mingajik	35	37.0279	66.12817	100
+mingadzhik	1	Mingajik	35	37.0279	66.12817	100
+mingaecevir	1	Mingachevir	219	40.76422	47.06227	503
+mingajek	1	Mingajik	35	37.0279	66.12817	100
+mingajik	0	Mingajik	35	37.0279	66.12817	100
+mingala tangnjunt	1	Mingala Tangnyunt	2102	16.78855	96.17234	512
+mingala tangnyunt	0	Mingala Tangnyunt	2102	16.78855	96.17234	512
+mingaladon	0	Mingaladon	2102	16.92406	96.09768	513
+mingalun	1	Min Ga Lun	2102	16.57786	96.4619	372
+mingantu	0	Ming’antu	636	42.30278	114.99333	100
+mingantu zhen	1	Ming’antu	636	42.30278	114.99333	100
+mingaora	1	Mingora	2565	34.7795	72.36265	556
+mingat suma	1	Bayanhoshuu	2117	48.23333	91.91667	100
+mingazhik	1	Mingajik	35	37.0279	66.12817	100
+mingcun	0	Mingcun	622	36.75361	119.64083	473
+mingda	0	Mingda	624	30.7263	107.65726	436
+mingda zhen	1	Mingda	624	30.7263	107.65726	436
+mingechaur	1	Mingachevir	219	40.76422	47.06227	503
+mingechaurges	1	Mingachevir	219	40.76422	47.06227	503
+mingeczaur	1	Mingachevir	219	40.76422	47.06227	503
+mingelchaur	1	Mingachevir	219	40.76422	47.06227	503
+mingfeng	0	Mingfeng	625	31.06167	111.64278	100
+minggang	0	Minggang	619	32.45861	114.04861	483
+mingguang	0	Mingguang	617	32.78017	117.96378	581
+	0	Mingguang	610	25.49314	98.54153	460
+minghi	1	Arba Minch	968	6.03333	37.55	530
+mingkiang	1	Minggang	619	32.45861	114.04861	483
+mingkwang	1	Mingguang	617	32.78017	117.96378	581
+minglanilja	1	Minglanilla	951	39.53333	-1.6	336
+minglanilla	0	Minglanilla	2550	10.24498	123.7964	479
+	0	Minglanilla	951	39.53333	-1.6	336
+minglanillo	1	Minglanilla	951	39.53333	-1.6	336
+mingo	1	Mingo Junction	3627	40.32174	-80.6098	352
+mingo dzhankshen	1	Mingo Junction	3627	40.32174	-80.6098	352
+mingo junction	0	Mingo Junction	3627	40.32174	-80.6098	352
+mingo station	1	Mingo Junction	3627	40.32174	-80.6098	352
+mingo town	1	Steubenville	3627	40.36979	-80.63396	426
+mingon	1	Min Kone	2102	17.3519	96.2103	408
+mingora	0	Mingora	2565	34.7795	72.36265	556
+mingorria	0	Mingorría	959	40.75192	-4.66583	268
+mingoyo	0	Mingoyo	3584	-10.10526	39.61859	402
+mingren	1	Taobei	639	45.61863	122.82934	100
+mingshan	0	Mingshan	624	29.87832	107.69921	460
+mingshui	0	Mingshui	622	36.71667	117.5	506
+	0	Mingshui	638	47.17944	125.90284	477
+mingshui xian	1	Mingshui	638	47.17944	125.90284	477
+mingshui zhen	1	Mingshui	638	47.17944	125.90284	477
+mingtong	0	Mingtong	624	31.77319	108.54104	381
+mingtong zhen	1	Mingtong	624	31.77319	108.54104	381
+mingtongjing	1	Mingtong	624	31.77319	108.54104	381
+minguan	1	Mingguang	617	32.78017	117.96378	581
+mingusville	1	Wibaux	3664	46.98501	-104.18827	283
+mingxi	0	Mingxi	626	26.35885	117.19694	100
+mingxing	0	Mingxing	620	37.42639	112.54417	100
+mingxing zhen	1	Mingxing	620	37.42639	112.54417	100
+mingyu	0	Mingyu	624	29.3069	107.11792	408
+mingyu zhen	1	Mingyu	624	29.3069	107.11792	408
+mingyue	1	Antu	639	43.10247	128.90848	477
+mingyuegou	1	Antu	639	43.10247	128.90848	477
+mingzhong	0	Mingzhong	624	31.73313	108.81515	362
+mingzhong xiang	1	Mingzhong	624	31.73313	108.81515	362
+mingzhou	0	Mingzhou	627	36.98013	115.26199	100
+mingǝcevir	1	Mingachevir	219	40.76422	47.06227	503
+minh	2	Bình Minh	3751	10.06821	105.82221	498
+	2	Quang Minh	3739	21.18884	105.77269	440
+	2	Thị Trấn Bình Minh	3740	19.99096	106.06268	396
+	2	U Minh	3749	9.41286	104.97353	394
+	2	Thị Trấn Yên Minh	3741	23.11792	105.14159	391
+minh chau	2	Dương Minh Châu	3750	11.38414	106.23078	455
+minh city	2	Ho Chi Minh City	3746	10.82302	106.62965	715
+minh duc	1	Cái Nhum	3751	10.17412	106.11051	100
+minh hoa	1	Minh Lương	3754	9.90248	105.1595	100
+minh long	0	Minh Long	3763	14.93218	108.70328	100
+minh luong	0	Minh Lương	3754	9.90248	105.1595	100
+minhang	0	Minhang	628	31.10881	121.37471	643
+minhen	1	Munich	747	48.13743	11.57549	618
+minhene	1	Munich	747	48.13743	11.57549	618
+minho	2	Vieira do Minho	2682	41.63292	-8.14252	323
+minhoto	2	Cova do Minhoto	698	14.90517	-23.52967	313
+minhow	1	Fuzhou	626	26.06139	119.30611	661	26.06° N 119.31° E
+minhow hsien	1	Fuzhou	626	26.06139	119.30611	661	26.06° N 119.31° E
+minia	1	Minya	925	28.09193	30.75813	545
+miniac	1	Miniac-Morvan	1022	48.51425	-1.89976	349
+miniac morvan	0	Miniac-Morvan	1022	48.51425	-1.89976	349
+miniacum	1	Ménéac	1022	48.13967	-2.46132	326
+miniailivka	1	Minyaylivka	3591	46.37824	29.52021	322
+miniaki	1	Milwaukee	3647	43.0389	-87.90647	575
+miniato	2	San Miniato	1470	43.67954	10.84975	423
+miniato basso	2	San Miniato Basso	1470	43.69332	10.84119	442
+minichi poudour	1	Le Minihic-sur-Rance	1022	48.57659	-2.01221	312
+minicoy	0	Minicoy	1395	8.28899	73.0617	402
+minieg morvan	1	Miniac-Morvan	1022	48.51425	-1.89976	349
+minieh	1	Minya	925	28.09193	30.75813	545
+minien	1	Minien East	2548	15.97723	120.48127	379
+minien east	0	Minien East	2548	15.97723	120.48127	379
+minien este	1	Minien East	2548	15.97723	120.48127	379
+minier	0	Minier	3633	40.43365	-89.31315	309
+miniera bacu abis	1	Bacu Abis	1457	39.24301	8.46491	323
+miniera di bacu abis	1	Bacu Abis	1457	39.24301	8.46491	323
+minieri	0	Minieri	2772	44.98372	25.76083	317
+minignan	0	Minignan	574	9.99744	-7.83593	395
+minihic sur rance	2	Le Minihic-sur-Rance	1022	48.57659	-2.01221	312
+minihy treguier	0	Minihy-Tréguier	1022	48.77543	-3.22877	306
+minii trege	1	Minihy-Tréguier	1022	48.77543	-3.22877	306
+minii tregie	1	Minihy-Tréguier	1022	48.77543	-3.22877	306
+minilos	1	Minolos	2550	10.1019	123.4727	337
+minin el kombo	1	Minyā al Qamḩ	924	30.51552	31.34629	500
+mining lease	2	Dorowa Mining Lease	3865	-19.06667	31.75	323
+miniola	1	Mineola	3645	40.74927	-73.64068	428
+	1	Minneola	3621	28.57444	-81.74619	403
+minioure	1	Mignouré	566	7.4875	-6.78821	426
+ministe	1	Mlinište	1239	42.9925	17.61583	242
+minister	1	Minster	3627	40.3931	-84.37606	346
+ministro andreazza	0	Ministro Andreazza	384	-11.07417	-61.51694	381
+ministro pistarini	1	Ezeiza	114	-34.8544	-58.52474	506
+ministro r mexia	1	Ministro Ramos Mexía	131	-40.50704	-67.26062	305
+ministro ramos mejia	1	Ministro Ramos Mexía	131	-40.50704	-67.26062	305
+ministro ramos mexia	0	Ministro Ramos Mexía	131	-40.50704	-67.26062	305
+minitonka	1	Minnetonka	3649	44.9133	-93.50329	471
+minitrista	1	Minnetrista	3649	44.9383	-93.71774	386
+miniu	1	Mineo	1458	37.26494	14.69381	366
+minj	0	Minj	2537	-5.90752	144.69159	100
+minjajlivka	1	Minyaylivka	3591	46.37824	29.52021	322
+minjak morvan	1	Miniac-Morvan	1022	48.51425	-1.89976	349
+minjalu bovuar	1	Mignaloux-Beauvoir	1015	46.54311	0.4145	358
+minjar	1	Min’yar	2799	55.07333	57.555	392
+	1	Al Buţayḩah	1331	32.90871	35.63199	100
+minjeralnyje wody	1	Mineralnye Vody	2805	44.21028	43.13528	488
+minjevan	1	Mincivan	166	39.03023	46.72329	380
+minjian	0	Minjian	614	28.84622	103.54575	100
+minjibir	0	Minjibir	2360	12.17765	8.65782	100
+minjivan	1	Mincivan	166	39.03023	46.72329	380
+minjur	0	Mīnjūr	1363	13.27951	80.25815	445
+minkendorf	1	Mekinje	3018	46.23333	14.61667	320
+minkhan	1	Minhang	628	31.10881	121.37471	643
+minkhauzen	1	Münchhausen	746	50.96081	8.71837	356
+minkhberg	1	Münchberg	747	50.18952	11.78823	406
+minkheberg	1	Müncheberg	753	52.50704	14.13716	386
+minkhen	1	Munich	747	48.13743	11.57549	618
+minkhenbernsdorf	1	Münchenbernsdorf	744	50.82114	11.93226	354
+minkhshtajnakh	1	Münchsteinach	747	49.63937	10.59502	317
+minkhsminster	1	Münchsmünster	747	48.76667	11.68333	347
+minkhvajler na anlsenci	1	Münchweiler an der Alsenz	749	49.55	7.88333	311
+minkivci	1	Mynkivtsi	3603	48.85358	27.10879	317
+minkler	0	Minkler	3656	36.72384	-119.45818	301
+minko	1	Minco	3638	35.31284	-97.94449	322
+minkovci	1	Mynkivtsi	3603	48.85358	27.10879	317
+minkovtsy	1	Mynkivtsi	3603	48.85358	27.10879	317
+minlagas	0	Minlagas	2552	8.87833	125.03889	363
+minlaton	0	Minlaton	152	-34.77101	137.59576	303
+minle	1	Hongshui	613	38.42457	100.7926	100
+minle chengguanzhen	1	Hongshui	613	38.42457	100.7926	100
+minle xian	1	Hongshui	613	38.42457	100.7926	100
+minlerchik	1	Zhuravlyovka	3586	45.1768	33.9968	314
+minmandar	1	Doğankent	3453	36.84432	35.34396	371
+minn	1	Minden	751	52.28953	8.91455	492
+minna	0	Minna	2355	9.61524	6.54776	563
+minnampalli	0	Minnampalli	1363	11.00054	78.11805	396
+minnawack	1	Milwaukee	3647	43.0389	-87.90647	575
+minne ka tah	1	Hot Springs	3646	43.43165	-103.47436	355
+minne kahta	1	Hot Springs	3646	43.43165	-103.47436	355
+minneapolis	0	Minneapolis	3649	44.97997	-93.26384	561
+	0	Minneapolis	3623	39.12194	-97.7067	330
+minnedosa	0	Minnedosa	474	50.24532	-99.84364	339
+minneha	1	Andover	3623	37.7139	-97.13643	411
+minnehaha	0	Minnehaha	3663	45.65901	-122.6271	399
+minnekah	1	Ninnekah	3638	34.94785	-97.92393	302
+minnekhakha	1	Minnehaha	3663	45.65901	-122.6271	399
+minneola	0	Minneola	3621	28.57444	-81.74619	403
+minneota	0	Minneota	3649	44.55885	-95.98559	314
+minnertsga	0	Minnertsga	2410	53.25104	5.59513	324
+minnertsgea	1	Minnertsga	2410	53.25104	5.59513	324
+minnesota	1	Minneota	3649	44.55885	-95.98559	314
+minnetonka	0	Minnetonka	3649	44.9133	-93.50329	471
+	0	Minnetonka	474	49.82012	-97.1283	332
+	1	Minnetonka Mills	3649	44.94107	-93.4419	470
+minnetonka mills	0	Minnetonka Mills	3649	44.94107	-93.4419	470
+minnetrista	0	Minnetrista	3649	44.9383	-93.71774	386
+minnevaukan	1	Minnewaukan	3650	48.07139	-99.25236	237
+minnewakon	1	Minnewaukan	3650	48.07139	-99.25236	237
+minnewaukan	0	Minnewaukan	3650	48.07139	-99.25236	237
+minnie wabba	1	White Sulphur Springs	3664	46.54828	-110.90216	296
+minning	0	Minning	632	38.2487	105.97068	439
+minnjar	1	Al Buţayḩah	1331	32.90871	35.63199	100
+minnkaora	1	Mingora	2565	34.7795	72.36265	556
+minnkatsebir	1	Mingachevir	219	40.76422	47.06227	503
+mino	0	Mino	1518	35.53333	136.91667	432
+	0	Miño	962	43.35	-8.2	371
+	2	Salvatierra de Miño	962	42.08333	-8.5	398
+	2	Castrelo de Miño	962	42.28463	-8.10627	331
+mino de san esteban	0	Miño de San Esteban	959	41.53584	-3.34579	193
+mino kamo	1	Minokamo	1518	35.48199	137.02166	476
+mino shi	1	Minoh	1534	34.82691	135.47057	514
+minoa	0	Minoa	3645	43.07618	-76.00075	355
+minobu	1	Iitomi	1546	35.43333	138.43333	403
+minoesinsk	1	Minusinsk	2838	53.70117	91.70797	486
+minoh	0	Minoh	1534	34.82691	135.47057	514
+minoh city	1	Minoh	1534	34.82691	135.47057	514
+minokamo	0	Minokamo	1518	35.48199	137.02166	476
+minokamo chhi	1	Minokamo	1518	35.48199	137.02166	476
+minolos	0	Minolos	2550	10.1019	123.4727	337
+minomachi	1	Mino	1518	35.53333	136.91667	432
+minomoni	1	Menomonie	3647	44.87552	-91.91934	421
+minonk	0	Minonk	3633	40.90448	-89.03452	331
+minoo	1	Minoh	1534	34.82691	135.47057	514
+minooka	0	Minooka	3633	41.45531	-88.26173	405
+minoprio	2	Vertemate Con Minoprio	1466	45.72518	9.073	359
+minor	0	Minor	3617	33.53733	-86.94055	304
+minor lane heights	1	Heritage Creek	3624	38.12368	-85.71968	304
+minorca	0	Minorca	3625	31.57933	-91.48179	337
+minore	2	Gorla Minore	1466	45.64117	8.90264	392
+minori	0	Minori	1461	40.6503	14.62684	345
+minorka	1	Minorca	3625	31.57933	-91.48179	337
+minorsville	1	McKinleyville	3656	40.94652	-124.10062	418
+minorville	1	McKinleyville	3656	40.94652	-124.10062	418
+minot	0	Minot	3650	48.23251	-101.29627	469
+	0	Minot	3643	44.08563	-70.32006	337
+minot air force base	0	Minot Air Force Base	3650	48.42087	-101.33914	374
+minot air force base cdp	1	Minot Air Force Base	3650	48.42087	-101.33914	374
+minot ehjr fors bejs	1	Minot Air Force Base	3650	48.42087	-101.33914	374
+minoussinsk	1	Minusinsk	2838	53.70117	91.70797	486
+minowa	1	Kinoshita	1545	35.90059	137.98777	440
+minoyan	1	Minuyan	2547	10.51366	123.1049	389
+minozzo	2	Villa Minozzo	1463	44.3648	10.46545	308
+minqin	1	Sanlei	613	38.62639	103.08833	100
+minqin xian	1	Sanlei	613	38.62639	103.08833	100
+minqing	0	Minqing	626	26.22482	118.85968	100
+minqora	1	Mingora	2565	34.7795	72.36265	556
+minquan	1	Minquan Chengguanzhen	619	34.66449	115.13299	100
+minquan chengguanzhen	0	Minquan Chengguanzhen	619	34.66449	115.13299	100
+minsapan	1	Minzapan	2271	18.13664	-94.72622	328
+minsc	1	Minsk	460	53.90019	27.56653	654
+minscum	1	Minsk	460	53.90019	27.56653	654
+minshah	2	Al Minshāh	913	26.4775	31.80394	496
+minshat abu omar	1	Munsha‘at Abū ‘Umar	924	30.90711	32.02341	435
+minshat abu umar	1	Munsha‘at Abū ‘Umar	924	30.90711	32.02341	435
+minshuj	1	Mingshui	622	36.71667	117.5	506
+minsin	0	Minsin	2105	25.52972	95.37909	326
+minsing	1	Münsing	747	47.9	11.36667	361
+minsingen	1	Münsingen	748	48.41126	9.49704	416
+minsk	0	Minsk	460	53.90019	27.56653	654
+	1	Mińsk Mazowiecki	2572	52.17935	21.57251	457
+minsk mazavecki	1	Mińsk Mazowiecki	2572	52.17935	21.57251	457
+minsk mazovecki	1	Mińsk Mazowiecki	2572	52.17935	21.57251	457
+minsk mazoveckij	1	Mińsk Mazowiecki	2572	52.17935	21.57251	457
+minsk mazovetskiy	1	Mińsk Mazowiecki	2572	52.17935	21.57251	457
+minsk mazovjecki	1	Mińsk Mazowiecki	2572	52.17935	21.57251	457
+minsk mazowiecki	0	Mińsk Mazowiecki	2572	52.17935	21.57251	457
+minsk osh	1	Minsk	460	53.90019	27.56653	654
+minska	1	Minsk	460	53.90019	27.56653	654
+minska mazovecka	1	Mińsk Mazowiecki	2572	52.17935	21.57251	457
+minskaj	1	Minsk	460	53.90019	27.56653	654
+minskas	1	Minsk	460	53.90019	27.56653	654
+minski masiu	1	Minskyi Masyv	3611	50.51815	30.46238	422
+minskij masiv	1	Minskyi Masyv	3611	50.51815	30.46238	422
+minsko	1	Minsk	460	53.90019	27.56653	654
+minskyi masyv	0	Minskyi Masyv	3611	50.51815	30.46238	422
+minskyy masyv	1	Minskyi Masyv	3611	50.51815	30.46238	422
+minsminsta	1	Münchsmünster	747	48.76667	11.68333	347
+minster	0	Minster	3627	40.3931	-84.37606	346
+	1	Münster	751	51.96236	7.62571	549
+	1	Rotthalmünster	747	48.35825	13.20162	371
+	2	Wimborne Minster	1038	50.78333	-1.98333	419
+minster lovell	0	Minster Lovell	1038	51.79274	-1.5483	310
+minstere	1	Münster	751	51.96236	7.62571	549
+minsterkhauzen	1	Münsterhausen	747	48.30973	10.455	332
+minsterley	0	Minsterley	1038	52.63989	-2.92807	319
+minstermajfeld	1	Münstermaifeld	749	50.24638	7.36208	354
+minsyan	1	Chengjiao Chengguanzhen	613	34.43583	104.03056	100
+minszk	1	Minsk	460	53.90019	27.56653	654
+mint hill	0	Mint Hill	3636	35.17959	-80.64729	441
+mint khill	1	Mint Hill	3636	35.17959	-80.64729	441
+minta	0	Minta	599	4.58333	12.8	369
+mintarn	1	Minturn	3659	39.58637	-106.43086	302
+mintelmpourch	1	Middelburg	2415	51.5	3.61389	467
+mintelo	1	Mindelo	703	16.89014	-24.98042	484
+mintern	1	Minturn	3659	39.58637	-106.43086	302
+mintilogli	1	Mindilóglion	1125	38.18387	21.70133	337
+mintiu gherlii	0	Mintiu Gherlii	2762	47.05	23.95	358
+mintiul gherlei	1	Mintiu Gherlii	2762	47.05	23.95	358
+mintl ailant	1	Middle Island	3645	40.88427	-72.93733	402
+mintlaw	0	Mintlaw	1039	57.52414	-2.00099	344
+mintlesmpro	1	Middlesbrough	1038	54.57623	-1.23483	515
+mintlmpernk chaits	1	Middleburg Heights	3627	41.36144	-81.81291	420
+mintltaoun	1	Middletown	3641	41.56232	-72.65065	467
+minto	0	Minto	155	-34.03333	150.85	380
+	0	Minto	474	49.88909	-97.18445	347
+	0	Minto	477	46.08483	-66.06217	335
+mintraching	0	Mintraching	747	48.95357	12.24209	367
+mintrakhing	1	Mintraching	747	48.95357	12.24209	367
+mintsin	1	Sanlei	613	38.62639	103.08833	100
+mintsing	1	Minqing	626	26.22482	118.85968	100
+mintszyan	1	Minggang	619	32.45861	114.04861	483
+minturn	0	Minturn	3659	39.58637	-106.43086	302
+minturno	0	Minturno	1469	41.26294	13.74583	421
+mintzita piedra dura	2	La Mintzita (Piedra Dura)	2294	19.65194	-101.2775	302
+minuacan	1	San Antonio Mihuacán	2272	19.15333	-98.30472	383
+minucciano	0	Minucciano	1470	44.17	10.20807	212
+minudasht	0	Mīnūdasht	1424	37.23015	55.37211	448
+minues	1	Minusio	556	46.17769	8.81473	382
+minuf	1	Munūf	918	30.46597	30.93199	510
+minuka	1	Minooka	3633	41.45531	-88.26173	405
+minulio	2	Terranova Sappo Minulio	1456	38.32175	16.00747	265
+minungo	1	Cucumbi	93	-10.27971	19.05018	100
+minure	1	Minori	1461	40.6503	14.62684	345
+minuri	0	Minuri	2555	16.53233	121.85532	341
+minus	1	Minusio	556	46.17769	8.81473	382
+minushahr	0	Mīnūshahr	1417	30.35225	48.22217	335
+minusinka	1	Minusinsk	2838	53.70117	91.70797	486
+minusinsk	0	Minusinsk	2838	53.70117	91.70797	486
+minusinskas	1	Minusinsk	2838	53.70117	91.70797	486
+minusinsko	1	Minusinsk	2838	53.70117	91.70797	486
+minusio	0	Minusio	556	46.17769	8.81473	382
+minussinsk	1	Minusinsk	2838	53.70117	91.70797	486
+minuwangoda	0	Minuwangoda	1769	7.1663	79.9533	389
+minuyan	0	Minuyan	2547	10.51366	123.1049	389
+minuzio	1	Minusio	556	46.17769	8.81473	382
+minvar	1	Mīnābād	1431	38.4661	48.51769	306
+minvod	1	Mineralnye Vody	2805	44.21028	43.13528	488
+minvoul	0	Minvoul	1031	2.15161	12.132	365
+minvul	1	Minvoul	1031	2.15161	12.132	365
+minwakh	0	Minwakh	3803	16.80035	48.10854	100
+minxian	1	Chengjiao Chengguanzhen	613	34.43583	104.03056	100
+minya	0	Minya	925	28.09193	30.75813	545
+minya al jadidah	2	Al-Minyā al-Jadīdah	925	28.08639	30.81464	424
+minya al qamh	0	Minyā al Qamḩ	924	30.51552	31.34629	500
+minya el qamh	1	Minyā al Qamḩ	924	30.51552	31.34629	500
+minyak	2	Kampung Tanjung Minyak	2311	2.2666	102.2004	436
+minyak beku	1	Kampung Minyak Beku	2303	1.7954	102.8971	429
+minyama	0	Minyama	154	-26.69573	153.12353	310
+minyanis	1	Gündeş	3449	37.30695	43.44689	312
+minyanysh	1	Gündeş	3449	37.30695	43.44689	312
+minyapolis	1	Minneapolis	3649	44.97997	-93.26384	561
+minyar	0	Min’yar	2799	55.07333	57.555	392
+minyat an nasr	0	Minyat an Naşr	915	31.12624	31.64313	492
+minyaylivka	0	Minyaylivka	3591	46.37824	29.52021	322
+minyet el nasr	1	Minyat an Naşr	915	31.12624	31.64313	492
+minyet el qamh	1	Minyā al Qamḩ	924	30.51552	31.34629	500
+minyininba	0	Minyininba	577	8.80694	-6.81361	301
+minyoure	1	Mignouré	566	7.4875	-6.78821	426
+minzala	1	Menzelinsk	2811	55.72792	53.1022	423
+minzalesti	1	Mânzăleşti	2738	45.5	26.65	100
+minzapan	0	Minzapan	2271	18.13664	-94.72622	328
+minzele	1	Menzelinsk	2811	55.72792	53.1022	423
+minzhu	0	Minzhu	634	22.72111	113.77722	386
+	0	Minzhu	624	29.36306	107.16714	385
+	1	Jiaohe	639	43.72133	127.33473	509
+minzhu xiang	1	Minzhu	624	29.36306	107.16714	385
+minzhucun	0	Minzhucun	634	22.72679	113.78212	301
+mio	0	Mio	3644	44.65224	-84.12973	326
+	1	Miami	3638	36.87451	-94.87746	413
+mioglia	0	Mioglia	1465	44.49214	8.41435	247
+miokovicevo	1	Ðulovac	1240	45.66611	17.43333	291
+miola di pine	0	Miola di Pinè	1468	46.12668	11.2485	302
+miolbis	1	Mjölby	2940	58.32595	15.12365	411
+miolndalas	1	Mölndal	2935	57.6554	12.01378	477
+miolnlike	1	Mölnlycke	2935	57.65893	12.11792	425
+miolnliuke	1	Mölnlycke	2935	57.65893	12.11792	425
+mionica	0	Mionica	234	44.86646	18.46603	394
+	0	Mionica	2775	44.25194	20.08167	100
+mionica donja	1	Mionica	234	44.86646	18.46603	394
+mionnay	0	Mionnay	1020	45.89824	4.92808	336
+mions	0	Mions	1020	45.66302	4.95292	406
+mioonkh tuk	1	East Haven	3641	41.27621	-72.86843	447
+miorcani	0	Miorcani	2740	48.20223	26.85279	335
+miory	0	Miory	459	55.6222	27.6281	389
+mios	0	Mios	1015	44.6056	-0.93721	370
+mioveni	0	Mioveni	2761	44.95905	24.94198	446
+mip	1	Mitzpe Ramon	1334	30.60944	34.80111	377
+mipibu	2	São José de Mipibu	364	-6.07472	-35.23778	467
+mipur sakro	1	Mirpur Sakro	2566	24.54692	67.62797	392
+miqapaka	1	Mecapaca	352	-16.66829	-68.01808	412
+miqdadiyah	2	Al Miqdādīyah	1407	33.97861	44.93694	519
+miquel de campmajor	2	Sant Miquel de Campmajor	964	42.13333	2.68333	100
+miquel de fluvia	2	Sant Miquel de Fluvià	964	42.172	2.99259	100
+miquelon	0	Miquelon	2588	47.0975	-56.38139	306
+miquetla	1	Mequetla	2271	20.79604	-97.68873	318
+miquihuana	0	Miquihuana	2267	23.57618	-99.75313	320
+mir	0	Mir	454	53.4544	26.467	335
+	1	Monastir	3421	35.77799	10.82617	497
+	2	Sarāi Mīr	1366	26.02705	82.91843	425
+	2	Khūsheh Mehr-e Khūjeh Mīr	1420	37.3097	46.14	355
+	2	Deh Mīr	1447	27.19417	60.42389	345
+mir bacha kot	1	Mīr Bachah Kōṯ	38	34.74999	69.11899	373
+mir bachah kot	0	Mīr Bachah Kōṯ	38	34.74999	69.11899	373
+mir bachcheh kowt	1	Mīr Bachah Kōṯ	38	34.74999	69.11899	373
+mir bachcheh kut	1	Mīr Bachah Kōṯ	38	34.74999	69.11899	373
+mir bachchen kut	1	Mīr Bachah Kōṯ	38	34.74999	69.11899	373
+mir bacheh kowt	1	Mīr Bachah Kōṯ	38	34.74999	69.11899	373
+mir bacheh kut	1	Mīr Bachah Kōṯ	38	34.74999	69.11899	373
+mir baga kot	1	Mīr Bachah Kōṯ	38	34.74999	69.11899	373
+mir basha kot	1	Mīr Bachah Kōṯ	38	34.74999	69.11899	373
+mir basha kˌot	1	Mīr Bachah Kōṯ	38	34.74999	69.11899	373
+mir bashir	1	Tartar	202	40.34201	46.93161	431
+mir basir	1	Tartar	202	40.34201	46.93161	431
+mir dacha kote	1	Mīr Bachah Kōṯ	38	34.74999	69.11899	373
+mir pur turk	0	Mir Pur Turk	1393	28.70493	77.26424	428
+mir talam saheb ziarat	1	Mehtar Lām	43	34.67139	70.20944	424
+mira	0	Mira	2688	40.42892	-8.73746	389
+	0	Mira	2678	39.54315	-8.71505	358
+	0	Mira	951	39.71667	-1.43333	309
+	0	Mira	883	0.55069	-78.04034	100
+	1	Mira Taglio	1462	45.4346	12.12942	452
+	1	Mir	454	53.4544	26.467	335
+	2	Sanchez-Mira	2555	18.56163	121.23189	442
+	2	La Mira	2294	18.03658	-102.32586	413
+	2	Alto Mira	712	17.1	-25.217	301
+mira bhayandar	1	Bhayandar	1369	19.30157	72.85107	591
+mira daire	1	Mira	2678	39.54315	-8.71505	358
+mira estrela	0	Mira Estrela	373	-19.97944	-50.13722	350
+mira loma	1	Jurupa Valley	3656	33.99251	-117.51644	434
+mira mar	0	Mira Mar	151	-35.01517	117.90096	292
+mira mesa	0	Mira Mesa	3656	32.9156	-117.14392	455
+mira mont	1	Mira Monte	3656	34.43361	-119.28511	384
+mira monte	0	Mira Monte	3656	34.43361	-119.28511	384
+mira sol	1	Mirassol	373	-20.81917	-49.52111	478
+mira taglio	0	Mira Taglio	1462	45.4346	12.12942	452
+mirabad	0	Mīrābād	27	30.43624	61.8383	415
+	0	Mīrābād	1422	36.4053	45.372	378	36.41° N 45.37° E
+	0	Mīrābād	1428	32.86325	51.04615	344
+	0	Mīrābād	1422	36.9871	45.0158	303	36.99° N 45.02° E
+mirabad e mohammad akbar	1	Mīrābād	27	30.43624	61.8383	415
+mirabeau	1	Draa Ben Khedda	823	36.73436	3.96223	447
+	2	Les Pennes-Mirabeau	1026	43.41012	5.30838	430
+mirabedda mbaccari	1	Mirabella Imbaccari	1458	37.32702	14.44605	371
+mirabel	0	Mirabel	470	45.65008	-74.08251	454
+	0	Mirabel	948	39.8623	-6.23274	288
+	1	Mirabel-aux-Baronnies	1020	44.31002	5.09962	316
+	1	Mirabello Monferrato	1467	45.03496	8.52385	310
+mirabel aux baronnies	0	Mirabel-aux-Baronnies	1020	44.31002	5.09962	316
+mirabel o baronni	1	Mirabel-aux-Baronnies	1020	44.31002	5.09962	316
+mirabela	0	Mirabela	378	-16.26278	-44.16444	414
+mirabella eclano	0	Mirabella Eclano	1461	41.04496	15.00022	338
+mirabella imbaccari	0	Mirabella Imbaccari	1458	37.32702	14.44605	371
+mirabella pianopantano	2	Passo di Mirabella-Pianopantano	1461	41.05468	15.01649	336
+mirabello	0	Mirabello	1463	44.82295	11.45669	352
+	1	Mirabello Monferrato	1467	45.03496	8.52385	310
+mirabello monferrato	0	Mirabello Monferrato	1467	45.03496	8.52385	310
+mirabello sannitice	1	Mirabello Sannitico	1473	41.51628	14.67315	319
+mirabello sannitico	0	Mirabello Sannitico	1473	41.51628	14.67315	319
+mirabellum	1	Mirebeau	1015	46.78541	0.18184	338
+mirabetxe	1	Miraveche	959	42.67396	-3.19947	205
+mirabeu	1	Mirabel-aux-Baronnies	1020	44.31002	5.09962	316
+mirabueno	0	Mirabueno	951	40.94479	-2.72438	206
+miracatu	0	Miracatu	373	-24.28139	-47.45972	429
+miracema	0	Miracema	377	-21.41222	-42.19667	445
+	1	Miracema do Tocantins	361	-9.56722	-48.39167	425
+miracema do norte	1	Miracema do Tocantins	361	-9.56722	-48.39167	425
+miracema do tocantins	0	Miracema do Tocantins	361	-9.56722	-48.39167	425
+miracoli	2	Casalbordino-Miracoli	1471	42.15354	14.59912	370
+miracosta	0	Miracosta	2496	-6.40477	-79.28382	228
+mirada	2	La Mirada	3656	33.91724	-118.01201	469
+	2	East La Mirada	3656	33.92446	-117.98895	399
+miradolo	1	Miradolo Terme	1466	45.17094	9.44442	343
+miradolo terme	0	Miradolo Terme	1466	45.17094	9.44442	343
+mirador	0	Mirador	362	-6.37083	-44.36306	432
+	0	Mirador	376	-23.2575	-52.77639	335
+	1	Machupicchu	2503	-13.15549	-72.52416	365
+	1	El Mirador	2271	21.01184	-97.94427	313
+	2	Paraje el Mirador	2269	19.39944	-99.32694	342
+	2	El Mirador	2272	19.82474	-97.51643	341	Tlatlauquitepec
+	2	El Mirador	2273	20.03	-98.81056	327
+	2	El Mirador	2277	18.77139	-99.34139	315
+	2	El Mirador	2272	19.55694	-97.77194	308	Ixtacamaxtitlán
+	2	Colonia el Mirador	2269	19.67167	-99.35722	307
+mirador llano del ejido	2	Colonia el Mirador (Llano del Ejido)	2294	19.67583	-100.55361	302
+mirador saltillo	1	Saltillo	2271	18.15893	-94.85325	306
+miradores	1	Maclovio Herrera	2267	22.50103	-98.08582	319
+miradouro	0	Miradouro	378	-20.89056	-42.3425	395
+mirafiori nord	0	Mirafiori Nord	1467	45.04248	7.6276	432
+mirafiori north	1	Mirafiori Nord	1467	45.04248	7.6276	432
+mirafiori south	1	Mirafiori Sud	1467	45.02125	7.62314	423
+mirafiori sud	0	Mirafiori Sud	1467	45.02125	7.62314	423
+mirafiori sued	1	Mirafiori Sud	1467	45.02125	7.62314	423
+miraflores	0	Miraflores	2507	-12.11331	-77.03274	497	Lima
+	0	Miraflores	642	5.19608	-73.14504	392
+	0	Miraflores	672	1.33667	-71.95111	370
+	0	Miraflores	137	-28.59924	-65.90366	325
+	0	Miraflores	2297	23.36975	-109.77436	314
+	0	Miraflores	2507	-12.27417	-75.85024	252	Provincia de Yauyos
+	0	Miraflores	2497	-9.49396	-76.8187	100
+	0	Miraflores	2505	-16.39809	-71.51987	100
+	1	San Mateo Tezoquipan Miraflores	2269	19.22301	-98.81171	400
+	2	Camotlán de Miraflores	2296	19.22039	-104.23463	325
+	2	Ejido Miraflores	2269	19.57	-99.3975	301
+miraflores de la sierra	0	Miraflores de la Sierra	963	40.8155	-3.76213	385
+mirafuentes	0	Mirafuentes	958	42.62297	-2.27966	185
+	1	Capulhuac de Mirafuentes	2269	19.19312	-99.46467	432
+mirage	2	El Mirage	3655	33.61309	-112.3246	453
+	2	Rancho Mirage	3656	33.73974	-116.41279	426
+miraglo	1	Milagro	958	42.2416	-1.76588	348
+miragoane	0	Miragoâne	1266	18.44599	-73.08957	495
+miraguai	0	Miraguaí	380	-27.49417	-53.68611	365
+mirahy	1	Miraí	378	-21.19528	-42.61417	413
+mirai	0	Miraí	378	-21.19528	-42.61417	413
+miraima	0	Miraíma	365	-3.56944	-39.97	414
+miraj	1	Mīray	21	33.32462	68.44068	100
+miral	1	Bansalan	2556	6.78611	125.21333	433
+miralcamp	0	Miralcamp	964	41.60516	0.87987	312
+miralrio	0	Miralrío	951	40.88901	-2.9434	189
+miram	1	Miran Shah	2565	33.00059	70.07117	362
+miram shah	1	Miran Shah	2565	33.00059	70.07117	362
+miram shah post	1	Miran Shah	2565	33.00059	70.07117	362
+mirama	1	Miramas	1026	43.58508	5.00268	438
+miramar	0	Miramar	3621	25.98731	-80.23227	514
+	0	Miramar	2267	22.36094	-97.89997	507
+	0	Miramar	114	-38.27161	-57.8389	454
+	0	Miramar	2500	-8.17945	-78.99381	398
+	0	Miramar	676	10.0925	-84.72978	382
+	0	Miramar	2683	41.06775	-8.65045	373
+	0	Miramar	128	-30.91508	-62.67504	330
+	0	Miramar	949	38.95036	-0.14007	323
+	0	Miramar	2491	8.9975	-82.24344	255
+	0	Miramar	2485	9.57544	-79.33573	221
+	1	El Harhoura	1903	33.94483	-6.93106	422
+	2	Santa Gertrudis Miramar	2275	16.06359	-95.39279	311
+miramar beach	0	Miramar Beach	3621	30.37437	-86.35856	379
+miramar bich	1	Miramar Beach	3621	30.37437	-86.35856	379
+miramas	0	Miramas	1026	43.58508	5.00268	438
+miramas gare	1	Miramas	1026	43.58508	5.00268	438
+mirambeau	0	Mirambeau	1015	45.37332	-0.57078	317
+mirambel	0	Mirambel	956	40.58733	-0.34266	215
+mirambell	1	Mirambel	956	40.58733	-0.34266	215
+	2	Bonrepòs i Mirambell	949	39.51667	-0.36667	100
+miramichi	0	Miramichi	477	47.02895	-65.50186	424
+	2	Upper Miramichi	477	46.46603	-66.41116	334
+	2	Nelson-Miramichi	477	46.9786	-65.54061	307
+miramichi river valley	0	Miramichi River Valley	477	46.61496	-65.90167	330
+miramishi	1	Miramichi	477	47.02895	-65.50186	424
+miramont	1	Miramont-de-Guyenne	1015	44.60182	0.36078	351
+miramont de guyenne	0	Miramont-de-Guyenne	1015	44.60182	0.36078	351
+miramontes	2	Pueblonuevo de Miramontes	948	40.0606	-5.37832	100
+miramszah	1	Miran Shah	2565	33.00059	70.07117	362
+miran	0	Mīrān	16	34.22037	68.31259	100

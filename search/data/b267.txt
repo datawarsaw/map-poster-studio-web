@@ -1,0 +1,1297 @@
+#9b12d0181f73
+park street	0	Park Street	1038	51.71667	-0.33333	346
+park swansea	2	High Park-Swansea	469	43.64506	-79.46787	408
+park township	2	South Park Township	3639	40.29864	-79.99405	413
+park view	0	Park View	3631	38.93206	-77.02359	427
+	0	Park View	3648	41.6942	-90.54569	338
+park vju	1	Park View	3631	38.93206	-77.02359	427
+	1	Park View	3648	41.6942	-90.54569	338
+park way	0	Park Way	383	-15.90852	-47.94053	435
+park west	2	Kings Park West	3619	38.81443	-77.29582	413
+	2	Clayton Park West	471	44.65759	-63.66887	392
+	2	Holland Park West	154	-27.52625	153.06046	350
+park windsor hills	2	View Park-Windsor Hills	3656	33.99551	-118.34835	374
+parkala	1	Pargolovo	2778	60.0812	30.27626	408
+parkallen	0	Parkallen	468	53.5	-113.51667	305
+parkan	1	Štúrovo	3179	47.79495	18.7175	397
+parkano	0	Parkano	984	62.01667	23.01667	379
+parkano linn	1	Parkano	984	62.01667	23.01667	379
+parkany	1	Štúrovo	3179	47.79495	18.7175	397
+parkbar	1	Farkhor	3391	37.49219	69.40356	434
+parkchester	0	Parkchester	3645	40.83899	-73.86041	452
+parkcity	2	Desa Parkcity	2312	3.18611	101.62875	422
+parkdale	0	Parkdale	156	-37.99187	145.08128	379
+	0	Parkdale	468	53.56738	-113.47366	321	Edmonton
+	0	Parkdale	472	46.25202	-63.11809	313
+	0	Parkdale	468	51.06011	-114.13745	306	Calgary
+	0	Parkdale	469	48.3859	-89.30696	285
+	2	South Parkdale	469	43.6367	-79.43934	404
+parkdejl	1	Parksdale	3656	36.94717	-120.02294	342
+parke de poblamiento solidaridad	1	Parque de Poblamiento Solidaridad	2273	21.15194	-98.38611	324
+parke urbano napateko	1	Parque Urbano Napateco	2273	20.14278	-98.34083	379
+parkehrs prehjraj	1	Parkers Prairie	3649	46.15302	-95.32892	301
+parkent	0	Parkent	3694	41.29444	69.67639	478
+parkentas	1	Parkent	3694	41.29444	69.67639	478
+parkentin	2	Bartenshagen-Parkentin	750	54.08116	11.97849	311
+parker	0	Parker	3659	39.5186	-104.76136	470
+	0	Parker	3628	34.85067	-82.45346	406
+	0	Parker	3621	30.13104	-85.60326	366
+	0	Parker	3618	33.0554	-96.62194	364
+	0	Parker	3655	34.15002	-114.28912	349
+	0	Parker	3646	43.39748	-97.13645	300
+	1	Blackwell	3638	36.80448	-97.28282	384
+	1	Parker City	3622	40.18893	-85.20413	314
+	2	Mount Parker	1209	22.26638	114.21833	409
+parker city	0	Parker City	3622	40.18893	-85.20413	314
+parker siti	1	Parker City	3622	40.18893	-85.20413	314
+parkers ajron springs	1	Landmark	3630	34.6112	-92.3196	355
+parkers iron springs	1	Landmark	3630	34.6112	-92.3196	355
+parkers landing	1	Washougal	3663	45.58262	-122.35342	418
+parkers prairie	0	Parkers Prairie	3649	46.15302	-95.32892	301
+parkers preri	1	Parkers Prairie	3649	46.15302	-95.32892	301
+parkersberg	1	Parkersburg	3640	39.26674	-81.56151	449
+	1	Parkersburg	3648	42.57748	-92.78686	329
+parkersburg	0	Parkersburg	3640	39.26674	-81.56151	449
+	0	Parkersburg	3648	42.57748	-92.78686	329
+parkersburgh	1	Parkersburg	3640	39.26674	-81.56151	449
+parkerstown	1	Mendon	3654	43.65198	-72.9278	302
+parkersville	1	Little Silver	3637	40.33678	-74.04708	377
+parkertown	1	Highlands	3637	40.40372	-73.99153	369
+parkerville	0	Parkerville	151	-31.87472	116.138	305
+parkes	0	Parkes	155	-33.1372	148.1759	399
+parkesburg	0	Parkesburg	3639	39.95872	-75.91939	357
+parkfalls	1	Park Falls	3647	45.9344	-90.44155	337
+parkhar	1	Farkhor	3391	37.49219	69.40356	434
+parkhehm	1	Parham	53	17.09682	-61.77046	299
+parkhill	0	Parkhill	469	43.15993	-81.68464	324
+	0	Parkhill	468	51.01737	-114.06993	295
+parkhim	1	Parchim	750	53.42631	11.84875	428
+parkhomenko	1	Makariv Yar	3597	48.57722	39.71693	317
+parkhomivka	0	Parkhomivka	3598	50.12305	35.00563	357
+parkhomovka	1	Parkhomivka	3598	50.12305	35.00563	357
+parkhurst	0	Parkhurst	154	-23.3	150.51667	341
+parkin	0	Parkin	3630	35.26342	-90.57122	305
+parkinson	0	Parkinson	154	-27.6434	153.02975	373
+parklan	1	Parklane	3626	39.34268	-76.66224	296
+parkland	0	Parkland	3663	47.15538	-122.43401	455
+	0	Parkland	3621	26.31008	-80.23727	448
+	0	Parkland	468	50.9147	-114.01869	324
+parklands	0	Parklands	2451	-43.47833	172.69013	373
+	1	Bandar Parklands	2302	2.97457	101.45721	395
+parklands city	1	Bandar Parklands	2302	2.97457	101.45721	395
+parklane	0	Parklane	3626	39.34268	-76.66224	296
+parklea	0	Parklea	155	-33.72439	150.9182	324
+parklehnd	1	Parkland	3663	47.15538	-122.43401	455
+parklend	1	Parkland	3621	26.31008	-80.23727	448
+parkola	1	Pargolovo	2778	60.0812	30.27626	408
+parkovyj	1	Parkovyy	2821	45.83306	40.14556	366
+parkovyy	0	Parkovyy	2821	45.83306	40.14556	366
+parkridge	0	Parkridge	473	52.12421	-106.75116	344
+	1	Park Ridge	3633	42.01114	-87.84062	458
+	1	Park Ridge	3637	41.0376	-74.0407	395
+parks	0	Parks	3655	35.26057	-111.94877	308
+parks at walter reed	2	The Parks At Walter Reed	3631	38.97399	-77.02956	392
+parks city	1	Park City	3629	35.08203	-86.57111	339
+parks flats	1	Newport	3654	44.93644	-72.2051	365
+	1	Newfane	3654	42.98564	-72.65593	209
+parksajd	1	Parkside	3656	37.74197	-122.4863	393
+	1	Parkside	3639	39.86428	-75.37853	337	Delaware County
+	1	Parkside	3639	41.1012	-75.25046	335	Monroe County
+parksdale	0	Parksdale	3656	36.94717	-120.02294	342
+parksdejl	1	Parksdale	3656	36.94717	-120.02294	342
+parkside	0	Parkside	3656	37.74197	-122.4863	393
+	0	Parkside	152	-34.94512	138.61304	367
+	0	Parkside	3639	39.86428	-75.37853	337	Delaware County
+	0	Parkside	3639	41.1012	-75.25046	335	Monroe County
+	0	Parkside	2451	-44.40291	171.25458	310
+	0	Parkside	154	-20.7377	139.48865	288
+	1	North Melbourne	156	-37.79798	144.94512	389
+parkstad	1	Puistola	989	60.27115	25.04703	353
+parkstein	0	Parkstein	747	49.72921	12.06755	336
+parkstetten	0	Parkstetten	747	48.91667	12.6	348
+parkston	0	Parkston	3646	43.39888	-97.98368	318
+parkstone	0	Parkstone	1038	50.72994	-1.94492	398
+parksvil	1	Parksville	467	49.31947	-124.31575	408
+parksvill	1	Parkville	3634	39.195	-94.68218	380
+parksville	0	Parksville	467	49.31947	-124.31575	408
+parkton	0	Parkton	477	46.08553	-64.79536	384
+parkur	1	Parker	3659	39.5186	-104.76136	470
+	1	Parker	3655	34.15002	-114.28912	349
+parkursburg	1	Parkersburg	3640	39.26674	-81.56151	449
+parkvej	1	Parkway	3656	38.49602	-121.45884	417
+parkvej garden khomes	1	Parkway Garden Homes	3633	41.77782	-87.61703	300
+parkview	0	Parkview	468	53.52442	-113.56855	322
+	1	Park View	3648	41.6942	-90.54569	338
+	2	O'Connor-Parkview	469	43.7068	-79.31223	397
+parkview woodbrook	0	Parkview/Woodbrook	3626	39.3168	-76.64805	291
+parkvil	1	Parkville	3634	39.195	-94.68218	380
+parkvill	1	Parkville	3626	39.37733	-76.53969	449
+	1	Parkville	3639	39.78121	-76.96331	383
+	1	Parkville	3634	39.195	-94.68218	380
+	1	Parkville	3649	47.53104	-92.57907	340
+parkville	0	Parkville	3626	39.37733	-76.53969	449
+	0	Parkville	3639	39.78121	-76.96331	383
+	0	Parkville	3634	39.195	-94.68218	380
+	0	Parkville	156	-37.78333	144.95	355
+	0	Parkville	3649	47.53104	-92.57907	340
+	1	Newfane	3654	42.98564	-72.65593	209
+parkvud	1	Parkwood	3663	47.532	-122.599	385
+	1	Parkwood	3656	36.92689	-120.04461	336
+parkvud mehnor	1	Parkwood Manor	3639	40.09344	-74.96795	393
+parkway	0	Parkway	3656	38.49602	-121.45884	417
+	0	Parkway	2456	-41.24827	174.92019	331
+	0	Parkway	467	49.31463	-122.97484	291
+parkway garden homes	0	Parkway Garden Homes	3633	41.77782	-87.61703	300
+parkwood	0	Parkwood	3663	47.532	-122.599	385
+	0	Parkwood	154	-27.95461	153.36304	364
+	0	Parkwood	151	-32.04913	115.91838	347
+	0	Parkwood	3656	36.92689	-120.04461	336
+parkwood manor	0	Parkwood Manor	3639	40.09344	-74.96795	393
+parkwoods donalda	0	Parkwoods-Donalda	469	43.75503	-79.33018	424
+parla	0	Parla	963	40.23604	-3.76752	506
+parlaba	1	Parlavà	964	42.02163	3.03197	100
+parlasco	0	Parlasco	1466	46.01789	9.34494	215
+parlava	0	Parlavà	964	42.02163	3.03197	100
+parler	1	Parlier	3656	36.61162	-119.52707	418
+parley street	1	Braman Corners	3645	42.80869	-74.21874	300
+parli	1	Parli Vaijnāth	1369	18.85057	76.53163	498
+parli vaijnath	0	Parli Vaijnāth	1369	18.85057	76.53163	498
+parlier	0	Parlier	3656	36.61162	-119.52707	418
+parlier street	1	Braman Corners	3645	42.80869	-74.21874	300
+parlilitan	0	Parlilitan	1289	2.324	98.4571	100
+parlir	1	Parlier	3656	36.61162	-119.52707	418
+parlita	1	Cuza Vodă	2752	44.92513	27.73273	320	Comuna Stăncuţa
+parliur	1	Parlier	3656	36.61162	-119.52707	418
+parlli part	0	Parlli Part	1386	26.09949	91.54026	376
+parlor street	1	Braman Corners	3645	42.80869	-74.21874	300
+parma	0	Parma	1463	44.79935	10.32618	530
+	0	Parma	3627	41.40477	-81.72291	490
+	0	Parma	3661	43.78516	-116.94321	332
+	0	Parma	2803	66	57.7	312
+	1	Parma Heights	3627	41.39005	-81.75958	431
+	2	Tizzano Val Parma	1463	44.51931	10.19819	258
+parma chaits	1	Parma Heights	3627	41.39005	-81.75958	431
+parma di muntichiaru	1	Palma di Montechiaro	1458	37.19066	13.76603	436
+parma gejts	1	Parma Heights	3627	41.39005	-81.75958	431
+parma heights	0	Parma Heights	3627	41.39005	-81.75958	431
+parma khajts	1	Parma Heights	3627	41.39005	-81.75958	431
+parma khehjts	1	Parma Heights	3627	41.39005	-81.75958	431
+parmain	0	Parmain	1024	49.11247	2.21487	375
+parmakkurdu	0	Parmakkurdu	3484	36.97253	34.66544	301
+parme	1	Parma	1463	44.79935	10.32618	530
+parmelia	0	Parmelia	151	-32.25784	115.82208	347
+parmen	1	Parmain	1024	49.11247	2.21487	375
+parmense	2	San Secondo Parmense	1463	44.92218	10.23038	363
+	2	Polesine Parmense	1463	45.01682	10.09015	285
+	2	Pellegrino Parmense	1463	44.7295	9.9324	263
+parmezzana calzana	0	Parmezzana Calzana	1466	45.6335	10.0954	353
+parmigiano	2	Bosco Ex Parmigiano	1466	45.10697	10.0387	310
+parmley	1	Paragould	3630	36.0584	-90.49733	445
+parmonangan	0	Parmonangan	1289	2.397	99.0515	411	Kabupaten Toba Samosir
+	0	Parmonangan	1289	2.1046	98.7637	100	Kabupaten Tapanuli Utara
+parmonga	1	Paramonga	2507	-10.66667	-77.83333	444
+parnagua	0	Parnaguá	367	-10.2275	-44.63917	400
+parnahiba	1	Parnaíba	367	-2.90472	-41.77667	523
+parnahyba	1	Parnaíba	367	-2.90472	-41.77667	523
+	1	Santana de Parnaíba	373	-23.44417	-46.91778	521
+parnaiba	0	Parnaíba	367	-2.90472	-41.77667	523
+	1	Santana de Parnaíba	373	-23.44417	-46.91778	521
+	2	Alto Parnaíba	362	-9.11083	-45.92972	405
+parnaimpa	1	Parnaíba	367	-2.90472	-41.77667	523
+parnamae	0	Pärnamäe	899	59.50186	24.85864	330
+parnamirim	0	Parnamirim	364	-5.91556	-35.26278	543
+	0	Parnamirim	360	-8.09056	-39.57833	428
+parnamirin	1	Parnamirim	364	-5.91556	-35.26278	543
+parnarama	0	Parnarama	362	-5.68167	-43.09333	454
+parnas	0	Parnas	2826	60.06964	30.3487	452
+parnau	1	Painan	1288	-1.35172	100.57383	100
+parnawa	1	Pärnu	895	58.38588	24.49711	460
+parndorf	0	Parndorf	146	47.99963	16.86049	373
+parnell	0	Parnell	2454	-36.86667	174.78333	389
+parnera	0	Parnera	1378	20.56101	72.94846	409
+	2	Pardi Parnera	1378	20.57089	72.9506	374
+parni	1	Mets Parni	92	40.83472	44.11108	331
+	1	Anushavan	86	40.65008	43.98053	331
+parni geg	1	Mets Parni	92	40.83472	44.11108	331
+parni sjur so	1	Pargny-sur-Saulx	1018	48.76866	4.83758	334
+parni sultan	1	Anushavan	86	40.65008	43.98053	331
+parni sur so	1	Pargny-sur-Saulx	1018	48.76866	4.83758	334
+parnou	2	Suchá nad Parnou	3177	48.41104	17.48696	337
+	2	Hrnčiarovce nad Parnou	3177	48.34261	17.56767	334
+parntoumpitse	1	Pardubice	743	50.04075	15.77659	495
+parnu	0	Pärnu	895	58.38588	24.49711	460
+parnu jaagupi	0	Pärnu-Jaagupi	895	58.61052	24.50689	313
+parnu jakobi	1	Pärnu-Jaagupi	895	58.61052	24.50689	313
+parnu linn	1	Pärnu	895	58.38588	24.49711	460
+parnumia	1	Pernumia	1462	45.25899	11.78721	337
+paro	0	Paro	428	27.4305	89.41334	406
+paro dzong	1	Paro	428	27.4305	89.41334	406
+paroasa	1	Lunca Prahovei	2772	45.04714	25.77161	305
+parobamba	0	Parobamba	2494	-8.69586	-77.42999	274
+parobe	0	Parobé	380	-29.62861	-50.83472	472
+parodi cascinagrossa	2	Litta Parodi-Cascinagrossa	1467	44.87336	8.71246	327
+parodi ligure	0	Parodi Ligure	1467	44.66975	8.75865	216
+paroeng	1	Parung	1297	-6.42139	106.73306	511
+	1	Cibalong	1297	-7.5148	108.1812	100
+paroi	1	Kampung Baharu Paroi	2310	2.7241	102.0007	358
+paroi new village	1	Kampung Baharu Paroi	2310	2.7241	102.0007	358
+paroikia	1	Páros	1128	37.08333	25.15	372
+paroisse	2	La Grande-Paroisse	1024	48.38682	2.90157	340
+	2	Maizières-la-Grande-Paroisse	1018	48.51012	3.78573	319
+paroisse st paul	1	St. Paul Parish	50	17.0234	-61.76928	391
+paroki kuusalu	1	Kuusalu	899	59.44389	25.44139	381
+paroki raasiku	1	Raasiku	899	59.36639	25.18306	371
+paroki rae	1	Rae	899	59.38723	24.85003	318
+paroki saku	1	Saku	899	59.30354	24.66382	366
+paroki st paul	1	St. Paul Parish	50	17.0234	-61.76928	391
+parol	0	Parol	1362	32.34598	75.43441	389
+	1	Parole	3626	38.981	-76.545	420
+parola	0	Parola	1369	20.88098	75.11937	458
+	0	Parola	983	61.04624	24.35463	100
+paroldo	0	Paroldo	1467	44.43204	8.07244	190
+parole	0	Parole	3626	38.981	-76.545	420
+	1	Parol	1362	32.34598	75.43441	389
+parolise	0	Parolise	1461	40.93045	14.88172	274
+paromov	1	Poromiv	3604	50.75249	24.08366	293
+paron	0	Paron	1025	48.17888	3.25075	366
+parona	0	Parona	1462	45.47882	10.94414	349
+	0	Parona	1466	45.28165	8.75055	325
+	1	Fındık	3482	37.51317	41.96418	100
+parona di valpolicella	1	Parona	1462	45.47882	10.94414	349
+paropo	0	Paropo	1289	2.8663	98.5211	421
+paroquia de sao paulo	1	St. Paul Parish	50	17.0234	-61.76928	391
+paros	0	Páros	1128	37.08333	25.15	372
+paroseni	1	Jiu-Paroșeni	2751	45.36175	23.26044	304
+paroseni jiu	1	Jiu-Paroșeni	2751	45.36175	23.26044	304
+parou	1	Paraw	3412	39.03174	56.06065	303
+parouan	1	Parowan	3658	37.8422	-112.828	347
+paroutyne	1	Parutyne	3601	46.70538	31.89709	330
+parovan	1	Parowan	3658	37.8422	-112.828	347
+parowan	0	Parowan	3658	37.8422	-112.828	347
+parpi	0	Parpi	90	40.32231	44.31141	335
+parpodi	1	Parpori	1382	21.5869	81.20783	357
+parpori	0	Parpori	1382	21.5869	81.20783	357
+parque das nacoes	0	Parque das Nações	2672	38.76908	-9.09632	435
+parque de poblamiento solidaridad	0	Parque de Poblamiento Solidaridad	2273	21.15194	-98.38611	324
+parque do carmo	0	Parque Do Carmo	373	-23.57595	-46.46298	457
+parque industrial ciudad mitras	0	Parque Industrial Ciudad Mitras	2276	25.78861	-100.44778	426
+parque lefevre	0	Parque Lefevre	2488	9.02266	-79.47864	427
+parque lefrevre	1	Parque Lefevre	2488	9.02266	-79.47864	427
+parque nossa senhora do carmo	2	Bairro Parque Nossa Senhora do Carmo	373	-23.40598	-46.31611	454
+parque urbano napateco	0	Parque Urbano Napateco	2273	20.14278	-98.34083	379
+parques	2	Los Parques	2276	25.79073	-100.46992	325
+parra	2	Sabana de Parra	3715	10.12111	-69.03639	439
+	2	San Mateo Parra	2272	18.99139	-97.86167	335
+	2	La Parra	948	38.5212	-6.6226	316
+	2	Puerto Parra	645	6.65149	-74.05734	316
+parral	0	Parral	585	-36.14311	-71.82605	443
+	1	Hidalgo del Parral	2290	26.92987	-105.66618	502
+	2	El Parral	2274	16.37117	-93.004	404
+	2	De Parral	2286	20.45611	-101.00778	305
+parralja	1	Parral	585	-36.14311	-71.82605	443
+parramatta	0	Parramatta	155	-33.8178	151.00348	448
+	2	North Parramatta	155	-33.79351	151.00124	383
+parramatta park	0	Parramatta Park	154	-16.92598	145.76643	325
+parramos	0	Parramos	1139	14.60891	-90.80303	398
+parrano	0	Parrano	1475	42.86624	12.11026	254
+parras	1	Parras de la Fuente	2285	25.44185	-102.17808	453
+parras de la fuente	0	Parras de la Fuente	2285	25.44185	-102.17808	453
+parre	0	Parre	1466	45.87459	9.89086	343
+parrearra	0	Parrearra	154	-26.71152	153.12197	334
+parreiras	1	Caldas	378	-21.92361	-46.38611	415
+parres	0	Parres	965	43.35	-5.15	376
+parres aux tertres	2	Saint-Parres-aux-Tertres	1018	48.2978	4.11752	343
+parri saund	1	Parry Sound	469	45.34732	-80.03527	380
+parrilja	1	Parrilla	2281	17.91297	-92.91752	399
+parrilja ii	1	Parrilla II	2281	17.87702	-92.92468	404
+parrilla	0	Parrilla	2281	17.91297	-92.91752	399
+	2	San Lorenzo de la Parrilla	951	39.85129	-2.36079	312
+parrilla ii	0	Parrilla II	2281	17.87702	-92.92468	404
+parrillas	0	Parrillas	951	40.06225	-5.0639	262
+parrish	1	Kosciusko	3635	33.058	-89.58956	386
+parrishes choice	1	Shady Side	3626	38.84178	-76.51218	376
+parrita	0	Parrita	676	9.52166	-84.32289	357
+parroquia de san pablo	1	St. Paul Parish	50	17.0234	-61.76928	391
+parroquia vieja	1	Cunday	653	4.06004	-74.69212	398
+parrs spring ridge	1	Mount Airy	3626	39.37621	-77.1547	397
+parrsboro	0	Parrsboro	471	45.40567	-64.32585	317
+parry sound	0	Parry Sound	469	45.34732	-80.03527	380
+parsabad	0	Pārsābād	1431	39.6482	47.9174	501
+parsadzhin	1	Fārsījīn	1429	36.02777	49.42368	327
+parsau	0	Parsau	754	52.53471	10.8902	330
+parsberg	0	Parsberg	747	49.16074	11.71834	383
+parschlug	0	Parschlug	145	47.4809	15.28645	306
+parscov	0	Pârscov	2738	45.28333	26.55	378
+parscoveni	0	Pârşcoveni	2733	44.3	24.23333	100
+parscovu	1	Pârscov	2738	45.28333	26.55	378
+parscovul	1	Pârscov	2738	45.28333	26.55	378
+parse le pen	1	Parçay-les-Pins	1021	47.43668	0.16312	303
+parsel	1	Purcell	3638	35.01368	-97.36114	380
+parsell	1	Purcell	3638	35.01368	-97.36114	380
+parselona	1	Barcelona	964	41.38879	2.15899	623
+parshadepur	0	Parshādepur	1366	26.07354	81.49207	403
+parshal	1	Parchal	2675	37.13827	-8.51703	370
+	1	Parshall	3650	47.95335	-102.13489	310
+parshall	0	Parshall	3650	47.95335	-102.13489	310
+parshell	1	Parshall	3650	47.95335	-102.13489	310
+parsia	0	Parsia	1366	26.41821	83.74406	306
+parsian	0	Pārsiān	1443	27.2083	53.0361	426
+	1	Tāzīān	1443	27.3173	56.1753	363
+	1	Fārsīyān	1429	36.16018	49.93391	354
+parsippani	1	Parsippany	3637	40.85788	-74.42599	471
+parsippany	0	Parsippany	3637	40.85788	-74.42599	471
+parsiyan	1	Fārsīyān	1429	36.16018	49.93391	354
+parsk	1	Königs Wusterhausen	753	52.30141	13.633	451
+parskholl	1	Parshall	3650	47.95335	-102.13489	310
+parsloes	0	Parsloes	1038	51.55018	0.13497	388
+parsonfield	1	Parsonsfield	3643	43.72702	-70.92868	322
+parsons	0	Parsons	3623	37.34034	-95.26108	400
+	0	Parsons	3629	35.64979	-88.1267	337
+	0	Parsons	3640	39.09649	-79.6809	316
+parsons city	1	Parsons	3623	37.34034	-95.26108	400
+parsons flats	1	Parsons	3629	35.64979	-88.1267	337
+parsonsfield	0	Parsonsfield	3643	43.72702	-70.92868	322
+parsonsfild	1	Parsonsfield	3643	43.72702	-70.92868	322
+parsonstown	1	Birr	1329	53.09139	-7.91333	376
+parsopant	1	Ner	1369	20.48971	77.86632	447
+part	2	Parlli Part	1386	26.09949	91.54026	376
+	2	Pierre Part	3625	29.9652	-91.20316	350
+part i	2	Uttar Krishnapur Part-I	1386	24.79064	92.7934	384
+part ii	2	Kanakpur Part-II	1386	24.80029	92.8036	398
+part v	2	Durga Nagar Part-V	1386	24.88149	92.88213	396
+part x	2	Ambikapur Part-X	1386	24.79925	92.79196	416
+	2	Silchar Part-X	1386	24.81725	92.81355	380
+parta	0	Parța	2767	45.62888	21.13877	316
+partabgarh	1	Pratāpgarh	1375	24.03215	74.78162	462
+partabgarh city	1	Pratāpgarh	1366	25.89509	81.9424	414
+partabpur	0	Partābpur	1377	21.83426	75.63728	377
+	0	Partābpur	1382	23.48514	83.21006	375
+partabpura	0	Partābpura	1383	31.04417	75.71117	344
+partaloa	0	Partaloa	947	37.40764	-2.22526	277
+partanna	0	Partanna	1458	37.7268	12.88917	401
+partap singhwala	1	Pratāp Singhwāla	1383	30.92824	75.7786	404
+partapgarh	1	Bela	1366	25.92058	81.99629	487
+	1	Pratāpgarh	1375	24.03215	74.78162	462
+	1	Pratāpgarh	1366	25.89509	81.9424	414
+partapor	1	Partāpur	1375	23.59276	74.17396	403
+partappura	1	Partābpura	1383	31.04417	75.71117	344
+partapur	0	Partāpur	1375	23.59276	74.17396	403
+partauekha	1	Portoviejo	884	-1.05764	-80.45145	551
+partav	1	Barda	230	40.37577	47.12619	462
+partaw	1	Barda	230	40.37577	47.12619	462
+partchi	1	Parychy	457	52.8042	29.4176	336
+parte centro	2	Manzana Sexta Parte Centro	2269	19.5275	-99.60528	325
+partehnit	1	Partenit	3586	44.578	34.34464	379
+partene	1	Parthenay	1015	46.64832	-0.24672	406
+partenheim	0	Partenheim	749	49.88389	8.08222	320
+partenit	0	Partenit	3586	44.578	34.34464	379
+partenito	1	Partenit	3586	44.578	34.34464	379
+partenkirchen	2	Garmisch-Partenkirchen	747	47.49209	11.09576	442
+partenshtajn	1	Partenstein	747	50.04176	9.51991	346
+partenstein	0	Partenstein	747	50.04176	9.51991	346
+partes	1	Partesh	3795	42.40194	21.43361	325
+partesh	0	Partesh	3795	42.40194	21.43361	325
+parteshi	1	Partesh	3795	42.40194	21.43361	325
+partestii de jos	0	Părteştii de Jos	2734	47.63333	25.96667	348
+parthenay	0	Parthenay	1015	46.64832	-0.24672	406
+parthenium	1	Bartın	3522	41.63583	32.3375	491
+parthenope	1	Naples	1461	40.85216	14.26811	596
+parthibanur	1	Pārtibanūr	1363	9.5855	78.45452	392
+parthiniacum	1	Parthenay	1015	46.64832	-0.24672	406
+partibanur	0	Pārtibanūr	1363	9.5855	78.45452	392
+partida	2	La Partida	2285	25.59125	-103.29974	360
+partido	0	Partido	806	19.48403	-71.5473	334
+partille	0	Partille	2935	57.7395	12.10642	446
+partington	0	Partington	1038	53.41884	-2.42815	390
+partinico	0	Partinico	1458	38.04657	13.11785	446
+partisansk	1	Partizansk	2852	43.11992	133.12316	463
+partizan	0	Partizan	2806	53.95017	38.09801	339
+partizani	1	Rykove	3610	46.33067	34.74855	355
+	1	Partyzany	3586	45.14373	35.15509	318
+partizanii	1	Ştefăneşti	2761	44.86506	24.94961	411
+partizansk	0	Partizansk	2852	43.11992	133.12316	463
+partizanska voda	1	Zlatibor	2775	43.729	19.70029	337
+partizanske	0	Partizánske	3180	48.62861	18.38455	432
+	1	Orilske	3588	48.58649	34.81417	342
+	1	Partizanskoye	3586	44.83379	34.08465	332
+partizanske vode	1	Zlatibor	2775	43.729	19.70029	337
+partizanske vode sa palisadom	1	Zlatibor	2775	43.729	19.70029	337
+partizanskoe	1	Partizanskoye	2838	55.49713	94.39648	359
+	1	Partizanskoye	3586	44.83379	34.08465	332
+partizanskoje	1	Partizanskoye	2838	55.49713	94.39648	359
+partizanskoye	0	Partizanskoye	2838	55.49713	94.39648	359
+	0	Partizanskoye	3586	44.83379	34.08465	332
+	1	Orilske	3588	48.58649	34.81417	342
+partizany	1	Rykove	3610	46.33067	34.74855	355
+	1	Partyzany	3586	45.14373	35.15509	318
+partridge green	0	Partridge Green	1038	50.9594	-0.30796	337
+partsa	0	Partsa	2784	54.3653	42.8617	349
+partschendorf	1	Bartošovice	742	49.66884	18.05461	321
+partschins	1	Parcines	1468	46.68422	11.07337	309
+partur	0	Partūr	1369	19.59925	76.21541	456
+partyizanszk	1	Partizansk	2852	43.11992	133.12316	463
+partynice	0	Partynice	2582	51.06798	17.01394	300
+	2	Krzyki-Partynice	2582	51.06413	17.00186	433
+partyzansk	1	Partizansk	2852	43.11992	133.12316	463
+partyzanske	1	Partizánske	3180	48.62861	18.38455	432
+	1	Orilske	3588	48.58649	34.81417	342
+partyzany	0	Partyzany	3586	45.14373	35.15509	318
+	1	Rykove	3610	46.33067	34.74855	355
+paru	1	Fārūq	1441	29.96352	53.04509	377
+	1	Forūd	1441	29.22897	52.73574	331
+parua	2	Santa Luzia do Paruá	362	-2.54389	-45.77546	439
+parubcan	1	Parabcan	2559	13.7088	123.745	365
+parud	0	Pārūd	1447	26.3698	61.2902	348
+parullena	1	Purullena	947	37.31763	-3.19056	335
+parului	2	Vadu Părului	2772	44.93132	26.2094	334
+	2	Valea Părului	2738	45.36374	26.77706	311
+	2	Valea Părului	2744	43.91727	25.46589	303
+parun	0	Pārūn	45	35.42064	70.92261	300
+parung	0	Parung	1297	-6.42139	106.73306	511
+	1	Cibalong	1297	-7.5148	108.1812	100
+parur	0	Parūr	1379	10.1477	76.23	450
+paruro	0	Paruro	2503	-13.76333	-71.84944	100
+parus	1	Coloneşti	2749	46.56667	27.3	334
+parutine	1	Parutyne	3601	46.70538	31.89709	330
+parutino	1	Parutyne	3601	46.70538	31.89709	330
+parutyne	0	Parutyne	3601	46.70538	31.89709	330
+paruzzaro	0	Paruzzaro	1467	45.74818	8.51486	330
+parva	0	Parva	2756	47.4	24.55	342
+	2	Glen Parva	1038	52.58527	-1.17062	424
+parva angia	1	Lettelingen	256	50.68333	4.08333	382
+parva i	0	Parva I	1390	22.08556	92.64658	318
+parvatipur	1	Parbatipur	247	25.66369	88.93093	468
+parvatipuram	0	Pārvatipuram	1371	18.78392	83.42569	473
+parvatsar	0	Parvatsar	1375	26.88604	74.76602	419
+parvenir	1	Porvenir	596	-53.296	-70.36629	383
+parvomay	0	Parvomay	276	42.1	25.21667	423
+parvomaytsi	0	Parvomaytsi	274	43.15	25.65	346
+parvum forum	1	Marazion	1038	50.12556	-5.47505	313
+parvus marcius	1	Petit-Mars	1021	47.39439	-1.45492	342
+parwan	1	Jabal os Saraj	34	35.11833	69.23778	418
+parwanoo	0	Parwanoo	1368	30.83716	76.96143	394
+parwijs	2	Zoerle-Parwijs	255	51.08969	4.87108	336
+parwں	1	Pārūn	45	35.42064	70.92261	300
+parxem	0	Parxem	1374	15.67512	73.77991	367
+paryab	1	Fāryāb	1439	28.0987	57.23181	369
+parychy	0	Parychy	457	52.8042	29.4176	336
+parycy	1	Parychy	457	52.8042	29.4176	336
+parys	0	Parys	3844	-26.9033	27.45727	485
+	1	Paris	1024	48.85341	2.3488	663
+parysow	0	Parysów	2572	51.97584	21.68006	305
+paryur	1	Peraiyur	1363	9.73579	77.78955	402
+paryz	1	Paris	1024	48.85341	2.3488	663
+paryzh	1	Paris	1024	48.85341	2.3488	663
+paryzius	1	Paris	1024	48.85341	2.3488	663
+parzanica	0	Parzanica	1466	45.73873	10.03518	239
+parzau	1	Parsau	754	52.53471	10.8902	330
+parzeczew	0	Parzęczew	2576	51.94855	19.20608	283
+parہym	1	Parham	53	17.09682	-61.77046	299
+pas	2	The Pas	474	53.82159	-101.24488	374
+	2	Vega de Pas	957	43.15692	-3.78316	298
+pas aparan	1	Aparan	90	40.59297	44.35945	379
+pas bandar	1	Pasābandar	1447	25.06704	61.41216	304
+pas de la casa	0	Pas de la Casa	0	42.54277	1.73361	348
+pas de la kasa	1	Pas de la Casa	0	42.54277	1.73361	348
+pas du roc	1	Saint-Michel-de-Maurienne	1020	45.22011	6.46868	350
+pas krischan	1	Pass Christian	3635	30.31575	-89.24754	374
+pas pol	1	Pas Pul	24	37.47355	70.61617	100
+pas pul	0	Pas Pul	24	37.47355	70.61617	100
+pasa	1	Faza	1558	-2.05604	41.11184	346
+	1	Pasābandar	1447	25.06704	61.41216	304
+	2	Mahmut Şevket Paşa	3503	41.15281	29.18968	326
+pasa bandar	1	Pasābandar	1447	25.06704	61.41216	304
+pasa kuatro	1	Passa Quatro	378	-22.39028	-44.96667	419
+pasa kuatru	1	Passa Quatro	378	-22.39028	-44.96667	419
+pasabahce	0	Paşabahçe	3503	41.1124	29.09652	327
+pasaband	0	Pasāband	30	33.68956	64.8531	100
+pasabandar	0	Pasābandar	1447	25.06704	61.41216	304
+pasacao	0	Pasacao	2559	13.5118	123.0426	402
+pasacayiri	0	Paşaçayırı	3527	40.58956	43.04746	304
+pasaco	0	Pasaco	1140	13.97722	-90.20639	327
+pasaconsol	2	Villaverde y Pasaconsol	951	39.77099	-2.26552	263
+pasada	1	Posada	1457	40.63203	9.71904	331
+pasadehna	1	Pasadena	3656	34.14778	-118.14452	515
+pasadena	0	Pasadena	3618	29.69106	-95.2091	519
+	0	Pasadena	3656	34.14778	-118.14452	515
+	0	Pasadena	3626	39.119	-76.57108	439
+	0	Pasadena	476	49.01671	-57.59837	356
+	0	Pasadena	152	-35.00274	138.58862	317
+	2	South Pasadena	3656	34.11612	-118.15035	442
+	2	East Pasadena	3656	34.13814	-118.07384	379
+	2	South Pasadena	3621	27.75503	-82.7376	371
+pasadena hills	0	Pasadena Hills	3621	28.28001	-82.22438	388
+pasadena khills	1	Pasadena Hills	3621	28.28001	-82.22438	388
+pasadina	1	Pasadena	3618	29.69106	-95.2091	519
+	1	Pasadena	3656	34.14778	-118.14452	515
+pasaguina	1	Pasaquina	3261	13.58444	-87.84111	333
+pasaia	0	Pasaia	960	43.3253	-1.92707	420
+pasaj	1	Pasay	2562	14.53748	121.00144	562
+pasaja	1	Pasaia	960	43.3253	-1.92707	420
+pasaje	0	Pasaje	873	-3.32561	-79.80697	465
+	0	Pasaje	2292	24.92797	-103.80747	317
+pasajeros	2	Aguada de Pasajeros	694	22.3852	-80.84792	437
+pasajes	1	Pasaia	960	43.3253	-1.92707	420
+pasak	1	Pasak-e Soflá	1422	38.5613	44.8022	333
+pasak e pain	1	Pasak-e Soflá	1422	38.5613	44.8022	333
+pasak e sofla	0	Pasak-e Soflá	1422	38.5613	44.8022	333
+pasakhe	1	Pasaje	2292	24.92797	-103.80747	317
+pasakhes	1	Pasaia	960	43.3253	-1.92707	420
+pasakioj	1	Bolyarovo	278	42.14868	26.81022	314
+pasali	1	Zaritap	82	39.63892	45.51111	314
+pasamandira	0	Paşamandıra	3503	41.18471	29.24934	311
+pasan	0	Pasān	1382	22.84412	82.19823	449
+	0	Pasan	1377	23.16485	81.92859	445
+pasanaoeri	1	Pasanauri	1052	42.3506	44.68912	306
+pasanaur	1	Pasanauri	1052	42.3506	44.68912	306
+pasanauri	0	Pasanauri	1052	42.3506	44.68912	306
+pasangahan	1	Pagsañgahan	2557	13.21583	122.54306	413
+pasanggrahan	0	Pasanggrahan	1322	-6.6052	105.9045	100
+pasantina	1	Pasadena	3656	34.14778	-118.14452	515
+pasanuri	1	Pasanauri	1052	42.3506	44.68912	306
+pasaquina	0	Pasaquina	3261	13.58444	-87.84111	333
+pasar	2	Cempa Pasar	1293	-3.7486	119.5842	100
+pasar baharoe	1	Pasarbaru	1288	-1.3051	100.50995	100
+pasar hadakewa	1	Hadakewa	1296	-8.3698	123.5473	100
+pasar pantu	1	Pantu	2309	1.13968	111.11771	399
+pasar singkil	1	Singkil	1290	2.2874	97.7884	467
+pasar wajo	0	Pasar Wajo	1303	-5.4957	122.8447	100
+pasararba	0	Pasararba	1320	-2.2591	115.3166	100
+pasaraya	0	Pasaraya	2495	-6.76539	-76.81464	100
+pasarbandingagoeng	1	Banding Agung	1311	-4.80947	103.92443	100
+pasarbandingagung	1	Banding Agung	1311	-4.80947	103.92443	100
+pasarbaroe	1	Pasarbaru	1288	-1.3051	100.50995	100
+pasarbaru	0	Pasarbaru	1288	-1.3051	100.50995	100
+pasardschik	1	Pazardzhik	287	42.19934	24.33318	474
+pasardshik	1	Pazardzhik	287	42.19934	24.33318	474
+pasareni	0	Păsăreni	2754	46.48333	24.7	328
+pasargad	0	Pāsārgād	1441	30.20194	53.18	447
+pasarkemis	0	Pasarkemis	1297	-6.17028	106.53028	542
+pasarkuok	0	Pasarkuok	1288	-1.4414	100.622	100
+pasarofca	1	Požarevac	2775	44.62133	21.18782	462
+pasarujungbatu	0	Pasarujungbatu	1289	1.03596	99.9484	100
+pasarwadjo	1	Pasar Wajo	1303	-5.4957	122.8447	100
+pasarwajo	1	Pasar Wajo	1303	-5.4957	122.8447	100
+pasatempo	1	Pasatiempo	3656	37.00439	-122.0258	302
+pasatiempo	0	Pasatiempo	3656	37.00439	-122.0258	302
+pasau	1	Passau	747	48.5665	13.43122	470
+pasaur	0	Pāsaur	1372	28.57292	76.77588	312
+pasavenk	1	Pınarlar	3471	38.87424	39.47263	100
+pasavia	1	Passau	747	48.5665	13.43122	470
+pasavik	1	Páchni	1134	41.30506	24.89438	305
+pasawa	1	Passau	747	48.5665	13.43122	470
+pasay	0	Pasay	2562	14.53748	121.00144	562
+pasay city	1	Pasay	2562	14.53748	121.00144	562
+pasaz vestas	1	Passage West	1328	51.87083	-8.3355	377
+pasca	0	Pasca	641	4.30722	-74.30056	350
+pascacio gamboa	2	Rafael Pascacio Gamboa	2274	17.91818	-93.26833	306
+pascack	1	Spring Valley	3645	41.11315	-74.04375	451
+	1	Park Ridge	3637	41.0376	-74.0407	395
+	1	Woodcliff Lake	3637	41.02343	-74.06653	377
+pascagoula	0	Pascagoula	3635	30.36576	-88.55613	435
+pascal	1	Salah Bey	845	35.85451	5.29053	437
+	2	Saint-Pascal	470	47.51813	-69.80301	354
+pascala del oro	0	Pascala del Oro	2270	17.05472	-98.80972	309
+pascanas	0	Pascanas	128	-33.12458	-63.04022	341
+pascani	0	Paşcani	2739	47.2469	26.72291	465
+pascarola	0	Pascarola	1461	40.97643	14.305	346
+pascataquack	1	Portsmouth	3652	43.07704	-70.75766	433
+	1	Rye	3652	43.01342	-70.77089	372
+pascauti	1	Pashkivtsi	3609	48.39409	26.48164	302
+paschall	0	Paschall	3639	39.92428	-75.23852	380
+paschalville	1	Elmwood	3639	39.91789	-75.22796	393
+paschim chhagalnaiya	1	Chhāgalnāiya	248	23.02475	91.51091	459
+paschim nageswari	1	Nageswari	247	25.96817	89.69153	469
+pasching	0	Pasching	148	48.25931	14.20369	345
+paschkowskaja	1	Pashkovskiy	2821	45.02366	39.10436	434
+paschmaklii	1	Smolyan	272	41.57439	24.71204	449
+pasci	1	Pasci Donji	234	44.50304	18.65451	304
+pasci donji	0	Pasci Donji	234	44.50304	18.65451	304
+pasco	0	Pasco	3663	46.23958	-119.10057	484
+	0	Pasco	128	-32.74683	-63.34162	303
+	2	Cerro de Pasco	2509	-10.66577	-76.25309	477
+	2	West Pasco	3663	46.24541	-119.18279	357
+pasco robles	1	Paso Robles	3656	35.62664	-120.691	443
+pascoag	0	Pascoag	3653	41.95565	-71.70229	366
+pascoage	1	Pascoag	3653	41.95565	-71.70229	366
+pascoe vale	0	Pascoe Vale	156	-37.73333	144.93333	396
+pascoe vale south	0	Pascoe Vale South	156	-37.73973	144.94615	370
+pascoli	2	San Mauro Pascoli	1463	44.1089	12.41953	392
+pascua	2	Valle de La Pascua	3714	9.21554	-66.00734	519
+pascual	2	San Pascual	2557	13.81045	121.022	460
+	2	San Pascual	963	40.44286	-3.65346	396
+	2	San Pascual	2559	13.12888	122.97709	377
+	2	San Pascual	2550	9.9538	124.4287	353
+	2	San Pascual	2549	15.50152	120.66718	339
+	2	San Pascual	959	40.88141	-4.75612	176
+pascual fentes	2	General Pascual Fentes	2275	16.43472	-94.2627	304
+pascual fuentes	1	General Pascual Fentes	2275	16.43472	-94.2627	304
+pascuala	2	Constancio Farfán (La Pascuala)	2277	18.74194	-98.95389	329
+pascualcobo	0	Pascualcobo	959	40.65637	-5.27733	100
+pasean	0	Pasean	1291	-6.8932	113.5805	100
+pasechna	1	Pasichna	3608	48.94337	24.70013	422	Ivano-Frankivskyi Raion
+	1	Pasichna	3608	48.56995	24.41545	366	Nadvirna Raion
+pasechnaja	1	Pasichna	3608	48.94337	24.70013	422	Ivano-Frankivskyi Raion
+	1	Pasichna	3608	48.56995	24.41545	366	Nadvirna Raion
+pasechnaya	1	Pasichna	3608	48.94337	24.70013	422	Ivano-Frankivskyi Raion
+	1	Pasichna	3608	48.56995	24.41545	366	Nadvirna Raion
+pasedena	1	Pasadena	3656	34.14778	-118.14452	515
+paseecharoen	1	Phasi Charoen	3357	13.71466	100.43691	509
+pasegovo	0	Pasegovo	2789	58.50602	49.51383	345
+paseh	0	Paseh	1297	-7.068	107.794	510
+paseha	1	Paseka	732	49.79644	17.22276	311
+pasejik siti	1	Passaic	3637	40.85677	-74.12848	485
+paseka	0	Paseka	732	49.79644	17.22276	311
+	1	Pasika	3599	48.53027	22.90551	308
+pasekh	1	Paseh	1297	-7.068	107.794	510
+pasekhan	1	Pāskhan	1441	28.79	54.3218	319
+pasen	1	Pasinler	3497	39.97975	41.66997	439
+pasendale	1	Passendale	255	50.89979	3.02133	349
+paseo de las canadas	0	Paseo de las Cañadas	2288	20.62139	-103.19778	330
+paseo de las kanadas	1	Paseo de las Cañadas	2288	20.62139	-103.19778	330
+paseo de las torres	2	Fraccionamiento Paseo de las Torres	2286	21.16833	-101.75806	328
+paseo de san javier	0	Paseo de San Javier	2276	25.73972	-100.13444	318
+paseo de san khavier	1	Paseo de San Javier	2276	25.73972	-100.13444	318
+paseo del prado	0	Paseo del Prado	2288	20.56444	-103.38917	367
+paseo puente vekho	1	Paseo Puente Viejo	2288	20.56917	-103.19056	343
+paseo puente viejo	0	Paseo Puente Viejo	2288	20.56917	-103.19056	343
+paseos de itsinkab	1	Paseos de Itzincab	2278	20.91644	-89.69823	370
+paseos de itzincab	0	Paseos de Itzincab	2278	20.91644	-89.69823	370
+paseos de la pradera	0	Paseos de la Pradera	2273	19.89111	-99.23806	306
+paseos de la providencia fraccionamiento	0	Paseos de la Providencia [Fraccionamiento]	2298	22.02425	-102.27711	327
+paseos de la providensija massiv	1	Paseos de la Providencia [Fraccionamiento]	2298	22.02425	-102.27711	327
+paseos de las asiendas massiv	1	Paseos de las Haciendas [Fraccionamiento]	2298	21.99222	-102.34361	321
+paseos de las haciendas fraccionamiento	0	Paseos de las Haciendas [Fraccionamiento]	2298	21.99222	-102.34361	321
+paseos de san juan	0	Paseos de San Juan	2269	19.78194	-99.0175	400
+paseos de san khuan	1	Paseos de San Juan	2269	19.78194	-99.0175	400
+paseos del markes	1	Paseos del Marqués	2283	20.60389	-100.24028	313
+paseos del marques	0	Paseos del Marqués	2283	20.60389	-100.24028	313
+paseos del pedregal	0	Paseos del Pedregal	2283	20.66417	-100.39806	339
+paseos del vale massiv	1	Paseos del Valle [Fraccionamiento]	2288	20.52222	-103.33333	305
+paseos del valle fraccionamiento	0	Paseos del Valle [Fraccionamiento]	2288	20.52222	-103.33333	305
+paser	2	Tana Paser	1309	-1.9051	116.1913	100
+pasera	2	La Pasera	2486	7.798	-80.30438	276
+pasesupiai	1	Marijampolė	1810	54.55787	23.35004	454
+pasewalk	0	Pasewalk	750	53.50627	13.98997	408
+pash aparan	1	Aparan	90	40.59297	44.35945	379
+pasha	0	Pasha	2826	60.39546	33.04308	357
+pasha koy	1	Bolyarovo	278	42.14868	26.81022	314
+pasha kyoy	1	Bolyarovo	278	42.14868	26.81022	314
+pashaghu	1	Zaritap	82	39.63892	45.51111	314
+pashakioy	1	Bolyarovo	278	42.14868	26.81022	314
+pashalu	1	Zaritap	82	39.63892	45.51111	314
+pasham	1	Fasham	1418	35.9306	51.5266	384
+pashbeshauke	1	Old Saybrook	3641	41.29177	-72.3762	403
+pashdal bar	2	Harina Pashdal Bar	1385	21.9021	87.7062	318
+pashija	1	Pashiya	2783	58.4324	58.2562	362
+pashing	1	Pasching	148	48.25931	14.20369	345
+pashiya	0	Pashiya	2783	58.4324	58.2562	362
+pashkan	1	Paşcani	2739	47.2469	26.72291	465
+pashkhan	1	Pāskhan	1441	28.79	54.3218	319
+pashkivci	1	Pashkivtsi	3609	48.39409	26.48164	302
+pashkivtsi	0	Pashkivtsi	3609	48.39409	26.48164	302
+pashkovcy	1	Pashkivtsi	3609	48.39409	26.48164	302
+pashkovo	1	Peshkovo	2786	47.01659	39.39156	356
+pashkovskaya	1	Pashkovskiy	2821	45.02366	39.10436	434
+pashkovskij	1	Pashkovskiy	2821	45.02366	39.10436	434
+pashkovskiy	0	Pashkovskiy	2821	45.02366	39.10436	434
+pashmakla	1	Smolyan	272	41.57439	24.71204	449
+pashmakli	1	Smolyan	272	41.57439	24.71204	449
+pashman	1	Pašman	1246	43.9575	15.385	255
+pashmol	1	Pāshmūl	25	31.5572	65.4343	100
+pashmul	0	Pāshmūl	25	31.5572	65.4343	100
+pashteten	1	Pastetten	747	48.19911	11.94368	336
+pashtetten	1	Pastetten	747	48.19911	11.94368	336
+pasi	1	Passi	1294	0.7655	124.2982	100
+pasian	0	Pasian	2556	7.92806	126.06722	363
+	1	Pasean	1291	-6.8932	113.5805	100
+pasian di prat	1	Pasian di Prato	1464	46.04667	13.1878	374
+pasian di prato	0	Pasian di Prato	1464	46.04667	13.1878	374
+pasiano	0	Pasiano	1464	45.84972	12.62722	340
+	1	Pusiano	1466	45.81478	9.28217	313
+pasiano di pordenon	1	Pasiano	1464	45.84972	12.62722	340
+pasibe west	1	Pasibi West	2548	15.8587	120.37935	351
+pasibi	1	Pasibi West	2548	15.8587	120.37935	351
+pasibi sur	1	Pasibi West	2548	15.8587	120.37935	351
+pasibi west	0	Pasibi West	2548	15.8587	120.37935	351
+pasiceli	1	Pasytsely	3591	47.83015	29.68384	314
+pasicevo	1	Zmajevo	2776	45.45408	19.6905	366
+pasichna	0	Pasichna	3608	48.94337	24.70013	422	Ivano-Frankivskyi Raion
+	0	Pasichna	3608	48.56995	24.41545	366	Nadvirna Raion
+pasicina	1	Pasichna	3608	48.56995	24.41545	366	Nadvirna Raion
+pasicna	1	Pasichna	3608	48.56995	24.41545	366	Nadvirna Raion
+pasidzh uest	1	Passage West	1328	51.87083	-8.3355	377
+pasieczna	1	Pasichna	3608	48.94337	24.70013	422	Ivano-Frankivskyi Raion
+	1	Pasichna	3608	48.56995	24.41545	366	Nadvirna Raion
+pasifik	1	Pacific	3634	38.482	-90.74152	386
+	1	Pacific	3663	47.26455	-122.25012	385
+pasifik grouv	1	Pacific Grove	3656	36.61774	-121.91662	420
+pasifik grov	1	Pacific Grove	3656	36.61774	-121.91662	420
+pasifik pehlisejds	1	Pacific Palisades	3656	34.04806	-118.52647	406
+	1	Pacific Palisades	3667	21.42562	-157.95349	385
+pasifik siti	1	Pacific City	3665	45.20233	-123.96289	302
+pasifika	1	Pacifica	3656	37.61383	-122.48692	459
+pasig	1	Pasig City	2562	14.58691	121.0614	593
+	2	Manibaug Pasig	2549	15.09621	120.56445	439
+pasig city	0	Pasig City	2562	14.58691	121.0614	593
+pasiga	0	Pásiga	2488	8.94079	-78.90895	194
+pasighat	0	Pāsighāt	1365	28.06631	95.32678	441
+pasii	2	Vadu Paşii	2738	45.16667	26.9	396
+pasika	0	Pasika	3599	48.53027	22.90551	308
+	2	Tur'ya Pasika	3599	48.68507	22.68368	353
+pasil	0	Pasil	2560	17.38333	121.13333	401
+	0	Pasil	2547	10.8378	122.6098	336
+pasila	0	Pasila	989	60.19897	24.93218	381
+	2	Itä-Pasila	989	60.19884	24.94008	356
+	2	Länsi-Pasila	989	60.19863	24.92309	343
+pasilaiciai	0	Pašilaičiai	1809	54.73429	25.21912	422
+pasim	1	Pasym	2578	53.65069	20.79188	341
+pasima	1	Pasym	2578	53.65069	20.79188	341
+pasing	0	Pasing	747	48.14146	11.45599	425
+pasingas	1	Pasching	148	48.25931	14.20369	345
+pasingkan	0	Pasingkan	1320	-2.686	115.2105	100
+pasinler	0	Pasinler	3497	39.97975	41.66997	439
+pasio	1	Pásion	1123	38.01294	22.72814	312
+pasion	0	Pásion	1123	38.01294	22.72814	312
+pasir	2	Kampong Potong Pasir	2950	1.33333	103.86667	377
+	2	Permatang Pasir	2305	5.41628	100.43864	339
+	2	Kampung Permatang Pasir	2305	5.37237	100.21089	339
+	2	Ujong Pasir	2311	2.18914	102.27262	321
+	2	Patipi Pasir	1299	-2.71212	132.12756	100
+pasir gudang	0	Pasir Gudang	2303	1.462	103.9053	573
+pasir gudang baru	2	Kampung Pasir Gudang Baru	2303	1.4726	103.878	516
+pasir mas	0	Pasir Mas	2308	6.04934	102.13987	536
+pasir pangaraian	1	Pasir Pengaraian	1316	0.86459	100.29547	100
+pasir panjang	0	Pasir Panjang	2310	2.4322	101.9352	392
+	0	Pasir Panjang	2950	1.29278	103.77083	336
+	0	Pasir Panjang	1290	2.67455	98.00057	100
+	2	Kampung Pasir Panjang	2305	5.29823	100.18454	316
+pasir panjang village	1	Pasir Panjang	2950	1.29278	103.77083	336
+pasir pengaraian	0	Pasir Pengaraian	1316	0.86459	100.29547	100
+pasir puteh	0	Pasir Puteh	2308	5.83333	102.4	514
+pasir putekh	1	Pasir Puteh	2308	5.83333	102.4	514
+pasir putih	1	Pasir Puteh	2308	5.83333	102.4	514
+pasir raja	1	Kemajuan Tanah Pasir Raja	2303	1.7578	103.6742	317
+pasir ris	1	Kampong Pasir Ris	2950	1.37833	103.93194	516
+	1	Pasir Ris New Town	2955	1.37222	103.94778	444
+pasir ris new town	0	Pasir Ris New Town	2955	1.37222	103.94778	444
+pasir ris village	1	Pasir Ris New Town	2955	1.37222	103.94778	444
+pasirgeleng	0	Pasirgeleng	1322	-6.80253	106.01285	100
+pasirian	0	Pasirian	1291	-8.2137	113.1146	100
+pasirluhur	0	Pasirluhur	1297	-7.104	107.9546	100
+pasirpanjang	0	Pasirpanjang	1317	1.12595	103.35005	100
+pasirpengarajan	1	Pasir Pengaraian	1316	0.86459	100.29547	100
+pasirpengarayan	1	Pasir Pengaraian	1316	0.86459	100.29547	100
+pasitsjna	1	Pasichna	3608	48.56995	24.41545	366	Nadvirna Raion
+pasitsna	1	Pasichna	3608	48.56995	24.41545	366	Nadvirna Raion
+pasja vas	1	Dekani	3003	45.54972	13.81361	320
+pasjia	1	Pashiya	2783	58.4324	58.2562	362
+pasjkovskij	1	Pashkovskiy	2821	45.02366	39.10436	434
+pasjolak abilejks	1	Abbeyleix	1329	52.91331	-7.34456	325
+pasjolak afrykanda	1	Afrikanda	2812	67.44289	32.78279	326
+pasjolak alofi	1	Alofi	2450	-19.05294	-169.91957	310
+pasjolak bjazljudauka	1	Bezliudivka	3598	49.86787	36.28347	397
+pasjolak erafej paulavich	1	Yerofey Pavlovich	2853	53.96108	121.95763	373
+pasjolak imja marozava	1	Imeni Morozova	2826	59.97572	31.03762	403
+pasjolak kingstan	1	Kingston	2352	-29.05459	167.96628	325
+pasjolak shaumjanausk	1	Ashaghi Aghjakand	222	40.41792	46.56478	305
+paskack	1	Park Ridge	3637	41.0376	-74.0407	395
+paskagula	1	Pascagoula	3635	30.36576	-88.55613	435
+paskala del oro	1	Pascala del Oro	2270	17.05472	-98.80972	309
+paskallavik	0	Påskallavik	2937	57.16667	16.45	304
+paskau	1	Paskov	742	49.73179	18.29037	359
+paskeoy	1	Başköy	3527	40.08237	42.60896	314
+paskhan	0	Pāskhan	1441	28.79	54.3218	319
+paskhoage	1	Pascoag	3653	41.95565	-71.70229	366
+paskkholl	1	Paschall	3639	39.92428	-75.23852	380
+pasko	1	Pasco	3663	46.23958	-119.10057	484
+paskoag	1	Pascoag	3653	41.95565	-71.70229	366
+paskou	1	Pasco	3663	46.23958	-119.10057	484
+paskov	0	Paskov	742	49.73179	18.29037	359
+paskuhan	0	Paskūhān	1438	36.07814	48.53537	308
+paskuqan	0	Paskuqan	80	41.35389	19.80667	100
+paskuqani	1	Paskuqan	80	41.35389	19.80667	100
+pasla	0	Pāsla	1383	31.10192	75.68528	346
+paslek	0	Pasłęk	2578	54.0616	19.65932	409
+paslenk	1	Pasłęk	2578	54.0616	19.65932	409
+paslenka	1	Pasłęk	2578	54.0616	19.65932	409
+paslenkas	1	Pasłęk	2578	54.0616	19.65932	409
+pasler	1	Paslières	1020	45.92889	3.49736	316
+paslieres	0	Paslières	1020	45.92889	3.49736	316
+pasly	0	Pasly	1016	49.40167	3.29631	301
+pasmakli	1	Smolyan	272	41.57439	24.71204	449
+pasmakly	1	Smolyan	272	41.57439	24.71204	449
+pasman	0	Pašman	1246	43.9575	15.385	255
+pasmul	1	Pāshmūl	25	31.5572	65.4343	100
+pasnaj	1	Pasnay	19	35.76664	65.76486	100
+pasnay	0	Pasnay	19	35.76664	65.76486	100
+pasnej	1	Pasnay	19	35.76664	65.76486	100
+pasni	0	Pasni	2568	25.26302	63.46921	464
+pasnې	1	Pasnay	19	35.76664	65.76486	100
+pasnے	1	Pasnay	19	35.76664	65.76486	100
+paso	1	El Paso	952	28.65007	-17.88274	388
+	1	Pásion	1123	38.01294	22.72814	312
+	1	Passo	1298	-3.63011	128.25237	100
+	2	El Paso	3618	31.75872	-106.48693	583
+	2	El Paso	659	9.65724	-73.74685	380
+	2	El Paso	3633	40.7392	-89.01646	345
+	2	San Antonio el Paso	2273	20.14722	-98.61611	313
+paso blanco	0	Paso Blanco	2298	21.97361	-102.31694	324
+	0	Paso Blanco	2268	22.20611	-101.07056	301
+	1	Guadalupe de Paso Blanco	2286	20.7541	-101.40294	303
+paso blanco de guadalupe	1	Guadalupe de Paso Blanco	2286	20.7541	-101.40294	303
+paso blanco fraccionamiento	2	Arboledas Paso Blanco [Fraccionamiento]	2298	21.96361	-102.30194	352
+paso blanko	1	Paso Blanco	2298	21.97361	-102.31694	324
+	1	Paso Blanco	2268	22.20611	-101.07056	301
+paso bonito	0	Paso Bonito	2268	22.32528	-101.26167	311
+paso canoa	0	Paso Canoa	2275	18.01274	-96.23786	307
+paso canoas arriba	0	Paso Canoas Arriba	2483	8.56516	-82.82214	304
+paso carretas	0	Paso Carretas	2272	18.91993	-97.25153	304
+paso de alamos	2	Paso de Hidalgo (Paso de Álamos)	2294	20.27278	-102.54528	352
+paso de arena	0	Paso de Arena	2270	18.30333	-100.84639	336
+paso de carrasco	0	Paso de Carrasco	3678	-34.86028	-56.05222	419
+paso de cuarenta	0	Paso de Cuarenta	2288	21.50412	-101.75249	357
+paso de hidalgo paso de alamos	0	Paso de Hidalgo (Paso de Álamos)	2294	20.27278	-102.54528	352
+paso de idalgo paso de alamos	1	Paso de Hidalgo (Paso de Álamos)	2294	20.27278	-102.54528	352
+paso de indios	0	Paso de Indios	136	-43.86439	-69.04659	304
+paso de indiosu	1	Paso de Indios	136	-43.86439	-69.04659	304
+paso de kuarenta	1	Paso de Cuarenta	2288	21.50412	-101.75249	357
+paso de la mina 2da seccion barrial	0	Paso de la Mina 2da. Sección (Barrial)	2281	17.95278	-93.69083	315
+paso de la mina 2da sekson barrial	1	Paso de la Mina 2da. Sección (Barrial)	2281	17.95278	-93.69083	315
+paso de la mina 3ra seccion	0	Paso de la Mina 3ra. Sección	2281	17.96335	-93.66582	304
+paso de la mina 3ra sekson	1	Paso de la Mina 3ra. Sección	2281	17.96335	-93.66582	304
+paso de la mina segunda seccion	1	Paso de la Mina 3ra. Sección	2281	17.96335	-93.66582	304
+paso de la patria	0	Paso de la Patria	115	-27.31738	-58.57264	377
+paso de los indios	1	Paso de Indios	136	-43.86439	-69.04659	304
+paso de los libres	0	Paso de los Libres	115	-29.71251	-57.08771	464
+paso de los toros	0	Paso de los Toros	3679	-32.81667	-56.51667	411
+paso de los torosas	1	Paso de los Toros	3679	-32.81667	-56.51667	411
+paso de mata	0	Paso de Mata	2283	20.34222	-99.92724	367
+paso de mendes	1	Paso de Méndez	2289	22.51611	-102.46827	301
+paso de mendez	0	Paso de Méndez	2289	22.51611	-102.46827	301
+paso de nunes buenavista	1	Paso de Núñez (Buenavista)	2294	18.89472	-100.94667	310
+paso de nunez buenavista	0	Paso de Núñez (Buenavista)	2294	18.89472	-100.94667	310
+paso de ovejas	0	Paso de Ovejas	2271	19.2845	-96.44037	387
+paso de ovekhas	1	Paso de Ovejas	2271	19.2845	-96.44037	387
+paso de pirules	0	Paso de Pirules	2286	20.95028	-101.29972	308
+paso de robles	1	Paso Robles	3656	35.62664	-120.691	443
+paso de rosu riburesu	1	Paso de los Libres	115	-29.71251	-57.08771	464
+paso de sotos	1	Villa Hidalgo	2288	21.67616	-102.58803	418
+paso de valencia	0	Paso de Valencia	2271	20.27091	-97.33498	308
+paso de valensija	1	Paso de Valencia	2271	20.27091	-97.33498	308
+paso del correo	0	Paso del Correo	2271	20.31515	-97.2721	309
+paso del korreo	1	Paso del Correo	2271	20.31515	-97.2721	309
+paso del macho	0	Paso del Macho	2271	18.97098	-96.72419	413
+paso del norte	1	Ciudad Juárez	2290	31.72024	-106.46084	618
+paso del rio	1	Arroyo Salado	804	19.5	-69.9	330
+paso del toro	0	Paso del Toro	2271	19.03129	-96.1358	372
+paso del viento	1	Elorza	3732	7.06088	-69.49765	444
+paso hondo	0	Paso Hondo	2274	15.68393	-92.01857	356
+	1	Norias del Paso Hondo	2298	21.8616	-102.20677	341
+paso kanoa	1	Paso Canoa	2275	18.01274	-96.23786	307
+paso karretas	1	Paso Carretas	2272	18.91993	-97.25153	304
+paso largo	1	Felipe Carrillo Puerto	2271	20.13735	-96.95238	359
+	2	La Unión Paso Largo	2271	20.14267	-96.99916	302
+paso morelos	0	Paso Morelos	2270	18.22094	-99.20958	305
+paso nacional	0	Paso Nacional	2271	18.76639	-95.74861	328
+	0	Paso Nacional	2292	25.26391	-104.01868	314
+	0	Paso Nacional	2272	19.14385	-97.35769	308
+paso nasional	1	Paso Nacional	2271	18.76639	-95.74861	328
+	1	Paso Nacional	2292	25.26391	-104.01868	314
+	1	Paso Nacional	2272	19.14385	-97.35769	308
+paso nazareno chichicazapa	2	Nuevo Paso Nazareno (Chichicazapa)	2275	18.29667	-96.34722	334
+paso nte los toros	1	Paso de los Toros	3679	-32.81667	-56.51667	411
+paso ondo	1	Paso Hondo	2274	15.68393	-92.01857	356
+paso real de cua	1	El Cuá	2396	13.36844	-85.67335	100
+paso real de sarabia	0	Paso Real de Sarabia	2275	17.07389	-95.04667	301
+paso real de sarabija	1	Paso Real de Sarabia	2275	17.07389	-95.04667	301
+paso real del cua	1	El Cuá	2396	13.36844	-85.67335	100
+paso rio de mayo	1	Río Mayo	136	-45.68618	-70.25664	347
+paso rio mayo	1	Río Mayo	136	-45.68618	-70.25664	347
+paso robles	0	Paso Robles	3656	35.62664	-120.691	443
+paso tranqueras	1	Tranqueras	3671	-31.2	-55.75	386
+pasoeroean	1	Pasuruan	1291	-7.6453	112.9075	533
+pasokhan	1	Pāskhan	1441	28.79	54.3218	319
+pasong kawayan	1	Pasong Kawayan Primero	2557	14.34317	120.88157	385
+pasong kawayan i	1	Pasong Kawayan Primero	2557	14.34317	120.88157	385
+pasong kawayan primero	0	Pasong Kawayan Primero	2557	14.34317	120.88157	385
+pasongcawayan	1	Pasong Kawayan Primero	2557	14.34317	120.88157	385
+pasongsongan	0	Pasongsongan	1291	-6.889	113.657	100
+pasos	1	Pazos	2513	-12.259	-75.07039	100
+pasos nte phereira	1	Paços de Ferreira	2683	41.27657	-8.37617	383
+pasov	1	Passau	747	48.5665	13.43122	470
+paspardo	0	Paspardo	1466	46.03225	10.36879	282
+pasqu qullu	1	Cerro de Pasco	2509	-10.66577	-76.25309	477
+pasqu urqu	1	Cerro de Pasco	2509	-10.66577	-76.25309	477
+pasqual	2	San Pasqual	3656	33.09171	-116.95392	301
+pasquali merenzata	2	Tivolille Pasquali-Merenzata	1456	39.27953	16.20738	364
+pasrur	0	Pasrur	2564	32.26286	74.66327	501
+pass	2	Grants Pass	3665	42.43933	-123.33067	457
+	2	Ferry Pass	3621	30.5102	-87.21247	446
+	2	Eagle Pass	3618	28.70914	-100.49952	446
+	2	Aransas Pass	3618	27.90947	-97.14999	393
+pass christian	0	Pass Christian	3635	30.31575	-89.24754	374
+pass estate	2	Sha Tin Pass Estate	1205	22.34981	114.19515	349
+pass krischian	1	Pass Christian	3635	30.31575	-89.24754	374
+pass krishtian	1	Pass Christian	3635	30.31575	-89.24754	374
+passa e fica	0	Passa e Fica	364	-6.43556	-35.64333	404
+passa quatro	0	Passa Quatro	378	-22.39028	-44.96667	419
+	2	Santa Rita do Passa Quatro	373	-21.71028	-47.47806	440
+	2	São Miguel do Passa Quatro	381	-17.05747	-48.66395	100
+passa sete	0	Passa Sete	380	-29.45333	-52.96139	360
+passa tempo	0	Passa Tempo	378	-20.65056	-44.49556	393
+passa vinte	0	Passa Vinte	378	-22.20944	-44.23444	335
+passabem	0	Passabém	378	-19.35333	-43.13639	321
+passadhes	1	Pikérmi	1130	38.00161	23.94075	389
+passage	1	Le Passage	1015	44.2014	0.60347	398
+	1	Passage West	1328	51.87083	-8.3355	377
+	2	Eastern Passage	471	44.61685	-63.48199	407
+	2	Lemon Tree Passage	155	-32.73047	152.03859	311
+passage dagen	1	Le Passage	1015	44.2014	0.60347	398
+passage west	0	Passage West	1328	51.87083	-8.3355	377
+passagem	0	Passagem	364	-6.27889	-35.3775	349
+	0	Passagem	359	-7.1375	-37.04944	339
+	1	Passabém	378	-19.35333	-43.13639	321
+passagem dos afogados	1	Afogados da Ingazeira	360	-7.75083	-37.63917	463
+passagem franca	0	Passagem Franca	362	-6.17972	-43.78361	424
+passagem franca do piaui	0	Passagem Franca do Piauí	367	-5.85833	-42.43972	362
+passaggio	0	Passaggio	1475	43.02239	12.50781	305
+passaic	0	Passaic	3637	40.85677	-74.12848	485
+passaik	1	Passaic	3637	40.85677	-74.12848	485
+passail	0	Passail	145	47.28333	15.51667	319
+passajl	1	Passail	145	47.28333	15.51667	319
+passamainti	1	Passamainty	3824	-12.80201	45.20818	393
+passamainty	0	Passamainty	3824	-12.80201	45.20818	393
+passanaouri	1	Pasanauri	1052	42.3506	44.68912	306
+passanauri	1	Pasanauri	1052	42.3506	44.68912	306
+passaou	1	Passau	747	48.5665	13.43122	470
+passapatansy	1	Passapatanzy	3619	38.29735	-77.31415	311
+passapatanzi	1	Passapatanzy	3619	38.29735	-77.31415	311
+passapatanzy	0	Passapatanzy	3619	38.29735	-77.31415	311
+passarella	0	Passarella	1462	45.59436	12.60537	305
+passart	0	Passart	2418	50.92389	5.94674	301
+passatge	1	Pasaia	960	43.3253	-1.92707	420
+passau	0	Passau	747	48.5665	13.43122	470
+passavia	1	Passau	747	48.5665	13.43122	470
+passawatomie	1	Glade Spring	3619	36.79122	-81.77123	317
+passchendaele	1	Passendale	255	50.89979	3.02133	349
+passchendale	1	Passendale	255	50.89979	3.02133	349
+passchendoale	1	Passendale	255	50.89979	3.02133	349
+passcogue	1	Pascoag	3653	41.95565	-71.70229	366
+passe	2	São Sebastião do Passé	369	-12.5125	-38.49528	465
+	2	La Passe	2892	-4.34808	55.83269	100
+passek	1	Paseka	732	49.79644	17.22276	311
+passendale	0	Passendale	255	50.89979	3.02133	349
+passenheim	1	Pasym	2578	53.65069	20.79188	341
+passerano marmorito	0	Passerano Marmorito	1467	45.05585	8.01873	266
+passeri	2	Torre de' Passeri	1471	42.24324	13.9333	350
+passerini	2	Terranova dei Passerini	1466	45.21527	9.66186	286
+passero	2	Portopalo di Capo Passero	1458	36.68219	15.13378	353
+passi	0	Passi	2547	11.10778	122.64194	463
+	0	Passi	1294	0.7655	124.2982	100
+	1	Paris 16 Passy	1024	48.8637	2.2769	520
+	1	Passy	3204	13.98587	-16.26179	410
+passidzh uehst	1	Passage West	1328	51.87083	-8.3355	377
+passignano	1	Passignano sul Trasimeno	1475	43.19043	12.13535	365
+passignano sul trasimeno	0	Passignano sul Trasimeno	1475	43.19043	12.13535	365
+passira	0	Passira	360	-7.995	-35.58056	445
+passirana	0	Passirana	1466	45.54792	9.04412	343
+passirano	0	Passirano	1466	45.59673	10.06986	374
+passiria	2	San Martino in Passiria	1468	46.78392	11.22727	325
+	2	San Leonardo in Passiria	1468	46.81282	11.24577	323
+	2	Moso in Passiria	1468	46.83154	11.16708	252
+passirium	1	San Martino in Passiria	1468	46.78392	11.22727	325
+passitschna	1	Pasichna	3608	48.56995	24.41545	366	Nadvirna Raion
+passo	0	Passo	1298	-3.63011	128.25237	100
+passo de camaragibe	0	Passo de Camaragibe	366	-9.23833	-35.49333	415
+passo de torres	0	Passo de Torres	374	-29.32111	-49.72429	411
+passo di mirabella pianopantano	0	Passo di Mirabella-Pianopantano	1461	41.05468	15.01649	336
+passo di treia	0	Passo di Treia	1472	43.28647	13.33246	338
+passo di treja	1	Passo di Treia	1472	43.28647	13.33246	338
+passo do certao	1	São João do Sul	374	-29.22333	-49.81	394
+passo do feijo	1	Alvorada	380	-30.00018	-51.07632	527
+passo do sobrado	0	Passo do Sobrado	380	-29.74806	-52.27472	378
+passo fundo	0	Passo Fundo	380	-28.26278	-52.40667	533
+passo quatro	1	Passa Quatro	378	-22.39028	-44.96667	419
+passo ripe	0	Passo Ripe	1472	43.65567	13.12196	315
+passo sertao	1	São João do Sul	374	-29.22333	-49.81	394
+passons	0	Passons	1464	46.06889	13.18917	342
+passos	0	Passos	378	-20.71889	-46.60972	507
+	2	Três Passos	380	-27.45556	-53.93194	441
+passos maia	0	Passos Maia	374	-26.78026	-52.0606	361
+passoscuro	0	Passoscuro	1469	41.90209	12.15723	362
+passover	1	Mountain City	3632	34.91815	-83.38544	303
+passpatansy	1	Passapatanzy	3619	38.29735	-77.31415	311
+passus	1	El Paso	3618	31.75872	-106.48693	583
+passy	0	Passy	3204	13.98587	-16.26179	410
+	0	Passy	1020	45.92341	6.69562	407
+	1	Paris 16 Passy	1024	48.8637	2.2769	520
+passytsely	1	Pasytsely	3591	47.83015	29.68384	314
+passyunk square	1	Bella Vista	3639	39.93539	-75.15712	349
+pasta	0	Pasta	1467	45.01131	7.55243	330
+pastas	1	Pasto	650	1.21456	-77.27846	559
+pastavi	1	Pastavy	459	55.11676	26.83263	427
+pastavy	0	Pastavy	459	55.11676	26.83263	427
+pastawy	1	Pastavy	459	55.11676	26.83263	427
+paste	0	Pasté	2274	16.7042	-92.74111	358
+pastelera	0	Pastelera	2289	23.74514	-103.09806	306
+pastena	0	Pastena	1469	41.46842	13.49111	266
+pastene	2	Capitán Pastene	587	-38.19356	-72.99253	312
+pasteria lapide	0	Pasteria-Lapide	1458	37.81012	15.22818	304
+pastetten	0	Pastetten	747	48.19911	11.94368	336
+pasteur	0	Pasteur	1026	43.72106	7.28294	413
+pasteur roquebilliere	1	Pasteur	1026	43.72106	7.28294	413
+pasthal	0	Pasthal	1369	19.82018	72.72959	426
+pastilla	2	Can Pastilla	953	39.53615	2.71766	373
+pastillo	2	Potala Pastillo	2596	17.99135	-66.49656	358
+pastle	1	Paxtle	2286	21.0587	-101.40414	304
+pasto	0	Pasto	650	1.21456	-77.27846	559
+	1	Pásztó	1286	47.92019	19.69829	401
+pasto da mata	1	Posto da Mata	369	-17.88608	-39.85887	435
+pastocalle	1	San Juan de Pastocalle	872	-0.72692	-78.63548	100
+pastor	2	el Bon Pastor	964	41.437	2.20182	381
+pastor boulix	1	Pastor Rovaix	2292	25.6823	-103.51019	343
+pastor ortis	1	Pastor Ortiz	2294	20.3026	-101.59699	382
+pastor ortiz	0	Pastor Ortiz	2294	20.3026	-101.59699	382
+pastor rovaiks	1	Pastor Rovaix	2292	25.6823	-103.51019	343
+pastor rovaix	0	Pastor Rovaix	2292	25.6823	-103.51019	343
+pastora	0	Pastora	2268	22.13595	-100.05691	301
+	1	Cardeal da Silva	369	-11.94167	-37.94861	392
+	2	Divina Pastora	371	-10.68861	-37.14833	364
+pastorano	0	Pastorano	1461	41.18082	14.19823	341
+pastores	0	Pastores	1149	14.59433	-90.75473	410
+	0	Pastores	959	40.51508	-6.51018	175
+pastoria	0	Pastoría	2289	22.48313	-102.08133	304
+	2	La Pastoría	2269	19.54306	-98.91111	371
+pastorija	1	Pastoría	2289	22.48313	-102.08133	304
+pastoriza	0	Pastoriza	962	43.33333	-8.46667	354
+pastos	0	Pastos	2597	18.11774	-66.25878	319
+pastos bons	0	Pastos Bons	362	-6.60167	-44.07667	427
+pastovys	1	Pastavy	459	55.11676	26.83263	427
+pastrana	0	Pastrana	2546	11.13667	124.88556	344
+	0	Pastrana	951	40.41902	-2.92256	304
+pastraveni	0	Păstrăveni	2755	47.16667	26.56667	358
+pastrengo	0	Pastrengo	1462	45.49588	10.79897	329
+pastur	1	Pasturo	1466	45.95168	9.44414	328
+pasturana	0	Pasturana	1467	44.75085	8.74925	296
+pasture	2	Horse Pasture	3619	36.62847	-79.95087	335
+pasturium	1	Pasturo	1466	45.95168	9.44414	328
+pasturo	0	Pasturo	1466	45.95168	9.44414	328
+pasu fundu	1	Passo Fundo	380	-28.26278	-52.40667	533
+pasu puru	1	Pas Pul	24	37.47355	70.61617	100
+pasua	1	Changhua	3551	24.0692	120.5512	536
+pasubio	2	Valli del Pasubio	1462	45.7403	11.26354	297
+pasuca sotoensis	1	Pachuca de Soto	2273	20.11697	-98.73329	541
+pasuiap	1	Pojoaque	3657	35.8928	-106.02308	328
+pasuo	1	Basuo	618	19.10267	108.66565	565
+pasuquin	0	Pasuquin	2548	18.3328	120.6177	376
+pasur	0	Pāsūr	1363	11.23042	77.86071	357
+	1	Pasrur	2564	32.26286	74.66327	501
+	1	Kulp	3459	38.49754	41.00668	442
+pasuruan	0	Pasuruan	1291	-7.6453	112.9075	533
+	0	Pasuruan	1308	-5.7463	105.67707	100
+pasus	1	Passos	378	-20.71889	-46.60972	507
+pasvalio	1	Pasvalys	1814	56.06251	24.39965	380
+pasvalis	1	Pasvalys	1814	56.06251	24.39965	380
+pasvalys	0	Pasvalys	1814	56.06251	24.39965	380
+pasw ڈy lws lybrys	1	Paso de los Libres	115	-29.71251	-57.08771	464
+pasw ڈے anڈyws	1	Paso de Indios	136	-43.86439	-69.04659	304
+pasw ډy lws lybrys	1	Paso de los Libres	115	-29.71251	-57.08771	464
+pasw ډې anډyws	1	Paso de Indios	136	-43.86439	-69.04659	304
+pasym	0	Pasym	2578	53.65069	20.79188	341
+pasytsely	0	Pasytsely	3591	47.83015	29.68384	314
+paszab	0	Paszab	1267	48.15	21.68333	307
+paszowice	0	Paszowice	2582	51.01078	16.15273	316
+pasztavi	1	Pastavy	459	55.11676	26.83263	427
+paszto	0	Pásztó	1286	47.92019	19.69829	401
+pasٹw	1	Pasto	650	1.21456	-77.27846	559
+pat	0	Pat	1377	23.54087	75.9169	326
+	1	Patna	1376	25.59408	85.13563	623
+	1	Páty	1276	47.51709	18.82851	395
+	2	Ban I Pat	3381	12.54303	102.30475	388
+	2	Nam Pat	3375	17.72806	100.68433	100
+pat heung	0	Pat Heung	1200	22.4461	114.09226	461
+	2	Shap Pat Heung	1200	22.4248	114.03581	489
+pat pat	1	Patpāt	1389	22.84065	85.80987	306
+pat tek khu	1	Bade	3551	24.92981	121.28372	532
+pat tet khi	1	Bade	3551	24.92981	121.28372	532
+pata	0	Pata	3177	48.27746	17.82298	351
+	0	Pata	3198	13.43333	-14.95	350
+	0	Pata	2555	17.7152	121.5018	335
+	2	Santo Tomás de Pata	2513	-13.11299	-74.41884	275
+pata tare	1	Panare	3364	6.86192	101.49103	100
+patabog	0	Patabog	2557	13.4432	122.4557	350
+patacamaya	0	Patacamaya	352	-17.23611	-67.91443	409
+patacmaya	1	Patacamaya	352	-17.23611	-67.91443	409
+patacs	1	Pécs	1283	46.07617	18.22814	516
+patagones	1	Carmen de Patagones	114	-40.80255	-62.98349	441
+patah	2	Gelang Patah	2303	1.4484	103.5873	481
+pataias	0	Pataias	2678	39.66978	-8.9958	374
+pataili	0	Pataili	1376	25.78717	85.83162	409
+pataium	1	Patay	1019	48.04833	1.695	333
+pataja	1	Pattaya	3384	12.93333	100.88333	507
+patak am bodrog	1	Sárospatak	1271	48.3245	21.57383	408
+patakamaya	1	Patacamaya	352	-17.23611	-67.91443	409
+patakata	2	Ayla Patakata	254	22.21726	90.20959	430
+patakbehandang	1	Petakbehandang	1321	-2.0775	113.4364	100
+patal	1	Viişoara	2765	47.38333	22.45	313
+patal mare	1	Viişoara	2765	47.38333	22.45	313
+pataliputra housing colony	0	Pataliputra Housing Colony	1376	25.62679	85.10711	355
+patalo	1	Juan Benigno Vela	879	-1.30173	-78.69407	100
+patalung	1	Phatthalung	3336	7.61786	100.07792	464
+patambo	0	Patambo	2270	18.22372	-100.87418	305
+patambuco	0	Patambuco	2504	-14.35972	-69.61889	267
+patamda	0	patamda	1389	24.3	85.41667	403
+patampar	1	Pālampur	1368	32.11453	76.55681	362
+patamudai	1	Patāmundai	1387	20.57806	86.56063	456
+patamundai	0	Patāmundai	1387	20.57806	86.56063	456
+patan	0	Pātan	2439	27.67658	85.31417	548
+	0	Pātan	1378	23.8507	72.12963	513
+	0	Pātan	1377	23.28636	79.68962	417
+	0	Pātan	1369	17.37513	73.90143	414
+	0	Pātan	1382	21.03333	81.53333	401
+	0	Patan	2565	35.10964	73.00781	100
+	1	Jhālrapātan	1375	24.54205	76.17242	457
+	1	Pattan	1362	34.16125	74.55634	429
+	2	Keshorai Pātan	1375	25.29275	75.93948	439
+patan bori	1	Borī	1369	20.91208	79.0045	408
+patancheroo	1	Patancheru	1367	17.53334	78.2645	467
+patancheru	0	Patancheru	1367	17.53334	78.2645	467
+patani	0	Patani	2368	5.22885	6.19139	387
+	1	Pattani	3364	6.86814	101.25009	464
+patao	0	Patao	2550	11.2202	123.6925	378
+pataong	1	Liloy	2551	8.11444	122.65944	368
+pataounti	1	Pataudi	1372	28.32547	76.77858	431
+patapa	1	Pátapo	2501	-6.73315	-79.6359	418
+patape	1	Pátapo	2501	-6.73315	-79.6359	418
+patapo	0	Pátapo	2501	-6.73315	-79.6359	418
+patar char	2	Bara Pātār Char	254	22.9498	90.39094	301
+patarlagele	0	Pătârlagele	2738	45.32081	26.36134	343
+patarra	0	Patarrá	678	9.88059	-84.03551	438
+pataskala	0	Pataskala	3627	39.99562	-82.67433	418
+patate urco	1	Sucre	879	-1.26369	-78.4947	100
+patate urcu	1	Sucre	879	-1.26369	-78.4947	100
+patauag	1	Patawag	2551	8.10639	122.62083	336
+pataudi	0	Pataudi	1372	28.32547	76.77858	431
+pataveh	0	Pātāveh	1442	30.95483	51.26867	336
+pataveh fatemizadeh	1	Pātāveh	1442	30.95483	51.26867	336
+patavium	1	Padua	1462	45.40797	11.88586	531
+patawag	0	Patawag	2551	8.10639	122.62083	336
+pataweh	1	Pātāveh	1442	30.95483	51.26867	336
+patay	0	Patay	1019	48.04833	1.695	333
+	2	Gines-Patay	2547	10.9357	122.4932	340
+patayac	0	Patayac	2548	15.963	120.42251	340
+patayak	1	Patayac	2548	15.963	120.42251	340
+pataypampa	0	Pataypampa	2510	-14.17746	-72.67223	240
+patch	2	The Patch	156	-37.89187	145.40216	271
+patch chakan	1	Patchchacan	462	18.40056	-88.4715	318
+patchacan	1	Patchchacan	462	18.40056	-88.4715	318
+patchakan	1	Patchchacan	462	18.40056	-88.4715	318
+patchchacan	0	Patchchacan	462	18.40056	-88.4715	318
+patchinville	1	Wayland	3645	42.56784	-77.58971	326
+patchogue	0	Patchogue	3645	40.76565	-73.01511	410
+	2	East Patchogue	3645	40.76704	-72.99622	435
+	2	North Patchogue	3645	40.782	-73.019	386
+patdi	0	Patdi	1378	23.19602	71.79171	425
+pate	1	Patay	1019	48.04833	1.695	333
+	1	Pateh Sam	1100	13.61667	-15.06667	307
+	1	Pathé	2269	19.92711	-99.83921	305
+	2	Le Plessis-Pâté	1024	48.61078	2.32318	361
+patea	0	Patea	2466	-39.75833	174.48333	311
+pategi	1	Patigi	2365	8.72851	5.75561	445
+pateh sam	0	Pateh Sam	1100	13.61667	-15.06667	307
+patehrson	1	Paterson	3637	40.91677	-74.17181	517
+patein	1	Pathein	2104	16.77919	94.73212	537
+patejn	1	Pathein	2104	16.77919	94.73212	537
+pateley bridge	0	Pateley Bridge	1038	54.08616	-1.75981	316
+pateniemi	0	Pateniemi	981	65.07936	25.40889	335
+patenniemi	1	Pateniemi	981	65.07936	25.40889	335
+patenora	2	Vairano-Patenora	1461	41.33702	14.13112	347
+patensie	0	Patensie	3848	-33.76007	24.81383	380
+patentie	1	Patensie	3848	-33.76007	24.81383	380
+patenzen	1	Pattensen	754	52.26448	9.76436	414
+pater	1	Pembroke Dock	1037	51.69161	-4.94036	399
+paterchurch	1	Pembroke Dock	1037	51.69161	-4.94036	399
+paterna	0	Paterna	949	39.50263	-0.44079	481
+paterna de la rivera	1	Paterna de Rivera	947	36.52246	-5.86578	373
+paterna de rivera	0	Paterna de Rivera	947	36.52246	-5.86578	373
+paterna del camino	1	Paterna del Campo	947	37.41948	-6.40248	356
+paterna del campo	0	Paterna del Campo	947	37.41948	-6.40248	356
+paterna del madera	0	Paterna del Madera	951	38.59751	-2.34421	268
+paterna del rio	0	Paterna del Río	947	37.02222	-2.95343	263
+paterne	2	Saint-Paterne	1021	48.41654	0.11108	322
+paterne racan	2	Saint-Paterne-Racan	1019	47.60213	0.48478	320
+paternella	2	Agliandroni-Paternella	1458	38.1328	13.06884	317
+paternion	0	Paternion	147	46.71417	13.63611	283
+paterno	0	Paternò	1458	37.56675	14.90254	466
+	0	Paterno	1459	40.37507	15.7351	345
+	1	Paterno Calabro	1456	39.22849	16.26489	290
+paterno calabro	0	Paterno Calabro	1456	39.22849	16.26489	290
+paternopoli	0	Paternopoli	1461	40.97268	15.03242	324
+paternoster	0	Paternoster	3842	-32.81016	17.89118	337
+pateros	0	Pateros	2562	14.544	121.067	481
+patersdorf	0	Patersdorf	747	49.01667	12.98333	326
+paterson	0	Paterson	3637	40.91677	-74.17181	517
+	0	Paterson	3848	-33.44064	25.9741	383
+	1	Patterson	3656	37.4716	-121.12966	433
+paterson trakt	1	Patterson Tract	3656	36.37952	-119.2956	325
+patersonia	1	Launceston	157	-41.43876	147.13467	496
+patersun	1	Paterson	3637	40.91677	-74.17181	517
+	1	Patterson	3656	37.4716	-121.12966	433
+paterswolde	0	Paterswolde	2413	53.145	6.56528	356
+patesti	1	Unirea	2759	45.7402	27.10741	318
+patetere	1	Tokoroa	2453	-38.23333	175.86667	416
+patfalu	1	Podersdorf am See	146	47.85412	16.83706	333
+path	2	Honea Path	3628	34.4465	-82.39151	357
+path sunnybrook york mills	2	Bridle Path-Sunnybrook-York Mills	469	43.73101	-79.37891	367
+patha deosar	0	Patha Deōsar	1362	33.63401	75.07186	399
+pathalgaon	0	Pathalgaon	1382	22.55656	83.46355	422
+pathanamthitta	0	Pathanāmthitta	1379	9.26667	76.78333	458
+pathankot	0	Pathānkot	1383	32.27484	75.65287	524
+pathar	0	Pathar	1387	19.64213	85.16736	378
+	2	Takhlibilar Pathar	1386	26.50036	90.93524	382
+pathardi	0	Pāthardi	1369	19.17279	75.17425	443
+pathardih	0	Pāthardih	1389	23.6658	86.43166	466
+pathardihi	1	Pāthardih	1389	23.6658	86.43166	466
+pathargaon	1	Pathalgaon	1382	22.55656	83.46355	422
+patharia	0	Patharia	1377	23.89921	79.19393	432
+	0	Patharia	1382	22.01847	81.83512	380
+pathariya	1	Patharia	1382	22.01847	81.83512	380
+pathe	0	Pathé	2269	19.92711	-99.83921	305
+	2	San José Pathé	2269	19.43528	-99.63111	317
+pathein	0	Pathein	2104	16.77919	94.73212	537
+patheinas	1	Pathein	2104	16.77919	94.73212	537
+pather	2	Pub - Dhaniram Pather	1386	26.01377	92.87166	380
+pathio	0	Pathio	3331	10.70908	99.3182	100
+pathirappally	0	Pathirappally	1379	9.53539	76.32205	444
+pathiriyad	1	Patiriyat	1379	11.84896	75.51473	426
+pathiu	1	Pathio	3331	10.70908	99.3182	100
+pathiyoor	1	Pattiyūrgrāmam	1379	9.17744	76.50115	437
+pathmos	0	Pathmos	2407	52.21397	6.87555	302
+pathom	2	Nakhon Pathom	3343	13.8196	100.04427	507
+pathorgarh	1	Pithorāgarh	1381	29.58349	80.20947	468
+pathri	0	Pāthri	1369	19.2588	76.43412	458
+pathsala	0	Pathsala	1386	26.51143	91.18017	405
+pathum	2	Wapi Pathum	3346	15.84523	103.37678	401
+pathum rani	1	Pathum Thani	3380	14.01346	100.53049	439
+pathum rat	0	Pathum Rat	3354	15.6345	103.34325	100
+pathum ratchawongsa	0	Pathum Ratchawongsa	3386	15.89224	104.90563	100
+pathum thani	0	Pathum Thani	3380	14.01346	100.53049	439
+pathum wan	0	Pathum Wan	3357	13.73698	100.52329	473
+pathumthani	1	Pathum Thani	3380	14.01346	100.53049	439
+pathus	2	Saint-Pathus	1024	49.07136	2.79886	372
+pati	0	Pati	1295	-6.7559	111.038	503
+pati du alferis	1	Paty do Alferes	377	-22.42861	-43.41861	447
+patia	0	Patía	654	2.06895	-77.05273	458
+	1	Patiya	248	22.29543	91.979	471
+	1	El Bordo	654	2.11696	-76.98214	408
+patiala	0	Patiāla	1383	30.33625	76.3922	565
+patiali	0	Patiāli	1366	27.69086	78.99823	413
+patiapampa	1	Pataypampa	2510	-14.17746	-72.67223	240
+paticui	1	Patique	2547	10.237	122.8993	344
+patierno	2	San Pietro a Patierno	1461	40.88566	14.29008	394
+patigi	0	Patigi	2365	8.72851	5.75561	445
+patigno	0	Patigno	1470	44.35316	9.76297	234
+patikul	0	Patikul	2558	6.08917	121.10528	100
+patilas	1	Patillas	2652	18.00635	-66.01572	363
+patiljas	1	Patillas	2652	18.00635	-66.01572	363

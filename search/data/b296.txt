@@ -1,0 +1,1308 @@
+#9b12d0181f73
+rio lerma tic ti	2	Colonia Río Lerma (Tic Ti)	2269	19.80556	-99.89722	337
+rio leza	2	Murillo de Río Leza	961	42.40099	-2.32464	309
+	2	Leza de Río Leza	961	42.32952	-2.40606	190
+rio limpio	0	Río Limpio	805	19.24513	-71.53077	314
+rio linda	0	Rio Linda	3656	38.69101	-121.44857	418
+rio lindo	0	Río Lindo	1218	15.0462	-87.98632	354
+rio luis	0	Río Luís	2479	8.68267	-81.21948	100
+rio maior	0	Rio Maior	2670	39.33732	-8.93906	408
+rio majo	1	Río Mayo	136	-45.68618	-70.25664	347
+rio manso	0	Rio Manso	378	-20.26528	-44.30778	375
+rio manzo	2	San José Río Manzo	2275	17.66989	-95.87916	327
+rio maranon	1	Marañón	958	42.62941	-2.43931	186
+rio maria	0	Rio Maria	363	-7.31056	-50.04833	426
+rio marina	0	Rio Marina	1470	42.81395	10.426	309
+rio martin	1	Martil	1894	35.61662	-5.27522	485
+	2	Vivel del Río Martín	956	40.87091	-0.93889	197
+rio martine	1	Martil	1894	35.61662	-5.27522	485
+rio mau	0	Rio Mau	2683	41.40422	-8.67994	343	Vila do Conde
+	0	Rio Mau	2683	41.05542	-8.36891	315	Penafiel
+rio mayo	0	Río Mayo	136	-45.68618	-70.25664	347
+rio meao	0	Rio Meão	2685	40.95775	-8.57818	368
+rio medio cuatro	2	Lomas de Río Medio Cuatro	2271	19.19333	-96.21056	346
+rio medio granja	0	Río Medio [Granja]	2271	19.20972	-96.20889	346
+rio medio grankha	1	Río Medio [Granja]	2271	19.20972	-96.20889	346
+rio mendoza	1	San José de Mendoza	2286	20.6888	-101.21449	339
+rio muerto	1	San Ignacio Río Muerto	2287	27.41611	-110.24468	389
+rio negra	1	Hulha Negra	380	-31.40417	-53.86944	378
+rio negrinho	0	Rio Negrinho	374	-26.25444	-49.51833	459
+rio negro	0	Rio Negro	376	-26.10583	-49.7975	454
+	0	Rio Negro	375	-19.44944	-54.98694	369
+	0	Río Negro	594	-40.79644	-73.21546	358
+	0	Río Negro	2508	-11.20916	-74.65917	100
+	1	Hulha Negra	380	-31.40417	-53.86944	378
+	1	Crisólita	378	-17.23722	-40.91194	372
+	2	Santa Isabel do Rio Negro	368	-0.41389	-65.01917	441
+	2	Aparecida do Rio Negro	361	-9.95167	-47.97222	371
+	2	San Carlos de Río Negro	3729	1.92027	-67.06089	100
+rio nellelba	0	Rio nell'Elba	1470	42.81169	10.40085	290
+rio novo	0	Rio Novo	378	-21.47703	-43.12589	393
+	1	Ipiaú	369	-14.13449	-39.73948	461
+	1	Rio Novo do Sul	379	-20.8625	-40.93639	404
+	1	Alto Rio Novo	379	-19.05611	-41.01667	387
+	1	Aratiba	380	-27.39417	-52.30028	381
+rio novo do sul	0	Rio Novo do Sul	379	-20.8625	-40.93639	404
+rio nte tzaneiro	1	Rio de Janeiro	377	-22.90642	-43.18223	683
+rio ondo	1	Rio Hondo	3618	26.23535	-97.58193	339
+rio pachine	0	Río Pachiñe	2275	16.9687	-95.06533	311
+rio paranahyba	1	Rio Paranaíba	378	-19.19361	-46.24722	416
+rio paranaiba	0	Rio Paranaíba	378	-19.19361	-46.24722	416
+rio pardo	0	Rio Pardo	380	-29.98972	-52.37806	454
+	1	Iúna	379	-20.34583	-41.53583	447
+	1	Rio Pardo de Minas	378	-15.60972	-42.53972	445
+	1	Ribas do Rio Pardo	375	-20.44306	-53.75917	436
+	2	São José do Rio Pardo	373	-21.59556	-46.88861	474
+	2	Santa Cruz do Rio Pardo	373	-22.89889	-49.6325	467
+	2	Vargem Grande do Rio Pardo	378	-15.40278	-42.3075	367
+rio pardo de minas	0	Rio Pardo de Minas	378	-15.60972	-42.53972	445
+rio pasiga	1	Pásiga	2488	8.94079	-78.90895	194
+rio pekeno	1	Rio Pequeno	373	-23.57139	-46.75887	482
+rio pequeno	0	Rio Pequeno	373	-23.57139	-46.75887	482
+rio pica	1	Río Pico	136	-44.17905	-71.36847	314
+rio pico	0	Río Pico	136	-44.17905	-71.36847	314
+rio piedras	0	Río Piedras	134	-25.31433	-64.91038	328
+rio piracicaba	0	Rio Piracicaba	378	-19.92917	-43.17417	417
+rio pomba	0	Rio Pomba	378	-21.27472	-43.17917	424
+rio preto	0	Rio Preto	378	-22.08917	-43.82778	371
+	1	São José do Rio Preto	373	-20.81972	-49.37944	568
+	1	Santa Rita de Cássia	369	-11.00861	-44.51944	444
+	1	Teolândia	369	-13.60234	-39.49241	419
+	1	Dores do Rio Preto	379	-20.68889	-41.84528	384
+	2	Formosa do Rio Preto	369	-11.04833	-45.19306	441
+	2	São José do Vale do Rio Preto	377	-22.15214	-42.92335	436
+	2	São Benedito do Rio Preto	362	-3.33361	-43.52833	427
+	2	São Gonçalo do Rio Preto	378	-18.00325	-43.37972	348
+	2	São Sebastião do Rio Preto	378	-19.29194	-43.17389	310
+rio preto da eva	0	Rio Preto da Eva	368	-2.69795	-59.70172	453
+rio primeiro	1	Caarapó	375	-22.63417	-54.82222	449
+rio primero	0	Río Primero	128	-31.3339	-63.61856	406
+	2	Santa Rosa de Río Primero	128	-31.15353	-63.39938	383
+rio quente	0	Rio Quente	381	-17.77417	-48.7725	359	17.77° S 48.77° W
+	0	Rio Quente	381	-17.80856	-48.76069	100	17.81° S 48.76° W
+rio quito	1	Paimandó	647	5.48312	-76.73988	100
+rio rancho	0	Rio Rancho	3657	35.23338	-106.66447	494
+rio rancho estates	1	Rio Rancho	3657	35.23338	-106.66447	494
+rio real	0	Rio Real	369	-11.48472	-37.93278	461
+rio rico	0	Rio Rico	3655	31.47148	-110.97648	428
+rio riko	1	Rio Rico	3655	31.47148	-110.97648	428
+rio rita	0	Río Rita	2485	9.30854	-79.79096	309
+rio rufino	0	Rio Rufino	374	-27.86056	-49.77917	338
+rio salado	1	El Malah	841	35.39137	-1.09238	429
+rio sali	2	Banda del Río Salí	125	-26.84031	-65.16285	100
+rio saliceto	0	Rio Saliceto	1463	44.81147	10.80414	371
+rio salso case bernardi	0	Rio Salso-Case Bernardi	1472	43.83439	12.69031	316
+rio san juan	0	Río San Juan	804	19.64385	-70.07635	395
+rio seco	1	Villa de María	128	-29.90651	-63.7226	378
+	2	San Rafael Río Seco	2271	18.87581	-96.88123	317
+rio seco 2da seccion santiaguito	0	Río Seco 2da. Sección (Santiaguito)	2281	18.1375	-93.27583	306
+rio seco puente de doria	0	Río Seco Puente de Doria	2273	20.21094	-98.50077	309
+rio seco y puente de doria	1	Río Seco Puente de Doria	2273	20.21094	-98.50077	309
+rio segundo	0	Río Segundo	128	-31.6501	-63.91165	435
+	0	Río Segundo	674	10.2398	-84.3171	399
+rio seko 2da sekson santiagito	1	Río Seco 2da. Sección (Santiaguito)	2281	18.1375	-93.27583	306
+rio seko puente de dorija	1	Río Seco Puente de Doria	2273	20.21094	-98.50077	309
+rio senguer	2	Alto Río Senguer	136	-45.04188	-70.82338	323
+rio sereno	0	Río Sereno	2483	8.81952	-82.86044	314
+rio sono	0	Rio Sono	361	-9.34361	-47.90194	368
+rio sul	1	Rio do Sul	374	-27.21417	-49.64306	486
+rio tavares	0	Rio Tavares	374	-27.64529	-48.47486	342
+rio tercero	0	Río Tercero	128	-32.17675	-64.11295	473
+rio terrace	0	Rio Terrace	468	53.50831	-113.58812	282
+rio tinto	0	Rio Tinto	2683	41.17872	-8.55953	470
+	0	Rio Tinto	359	-6.80306	-35.08056	439
+	1	San José de Río Tinto	1219	14.93333	-85.7	303
+rio tinto i portugal	1	Rio Tinto	2683	41.17872	-8.55953	470
+rio tiron	2	Cuzcurrita de Río Tirón	961	42.54151	-2.96421	100
+	2	Cerezo de Río Tirón	959	42.4914	-3.136	100
+rio tobia	2	Baños de Río Tobía	961	42.33533	-2.76099	323
+rio torto	2	São Miguel de Rio Torto	2670	39.43333	-8.21667	369
+rio tuba	0	Rio Tuba	2553	8.50613	117.43169	395
+rio tuerto	2	Canillas de Río Tuerto	961	42.3995	-2.84091	100
+rio turbio	0	Río Turbio	126	-51.53587	-72.33673	382
+	1	Yacimientos Río Turbio	126	-51.53642	-72.33786	382
+rio turvo	1	Espírito Santo do Turvo	373	-22.69222	-49.43028	362
+rio upano	1	Zuña	871	-2.18781	-78.35907	100
+rio valiente	1	Guadalupe Libertad	2272	19.18789	-97.38744	317
+rio vekho primera sekson	1	Río Viejo Primera Sección	2281	17.93913	-92.98022	383
+rio verd	1	Rio Verde	3655	33.72254	-111.67569	326
+rio verde	0	Rio Verde	381	-17.79806	-50.92806	538
+	0	Rio Verde	3655	33.72254	-111.67569	326
+	0	Río Verde	2276	24.901	-99.544	305
+	0	Río Verde	874	1.07282	-79.41255	100
+	1	Rio Verde de Mato Grosso	375	-18.91806	-54.84417	430
+	2	Lucas do Rio Verde	382	-13.07127	-55.91479	497
+	2	Conceição do Rio Verde	378	-21.88083	-45.08528	410
+	2	Carmo do Rio Verde	381	-15.35361	-49.7075	399
+	2	São Sebastião do Rio Verde	378	-22.21833	-44.97611	336
+rio verde arriba	0	Río Verde Arriba	794	19.31583	-70.56643	356
+rio verde de mato grosso	0	Rio Verde de Mato Grosso	375	-18.91806	-54.84417	430
+rio vermelho	0	Rio Vermelho	378	-18.29361	-43.00917	410
+rio viejo	0	Río Viejo	646	8.58863	-73.83972	391
+	1	Río Viejo Primera Sección	2281	17.93913	-92.98022	383
+rio viejo 1ra seccion	1	Río Viejo Primera Sección	2281	17.93913	-92.98022	383
+rio viejo primera seccion	0	Río Viejo Primera Sección	2281	17.93913	-92.98022	383
+rio vista	0	Rio Vista	3656	38.16389	-121.69583	392
+rio y minas	2	Villanueva del Río y Minas	947	37.65502	-5.71369	372
+rio zambeze	1	Zambezi	3853	-13.54323	23.10467	443
+rio zeballos	1	Río Ceballos	128	-31.1697	-64.3175	392
+rioacha	1	Riohacha	656	11.54444	-72.90722	527
+riobamba	0	Riobamba	877	-1.66506	-78.65887	542
+rioblanco	0	Rioblanco	653	3.52973	-75.64525	428
+riocabado de la sierra	1	Riocavado de la Sierra	959	42.15209	-3.19759	191
+riocavado de la sierra	0	Riocavado de la Sierra	959	42.15209	-3.19759	191
+riochacha	1	Riohacha	656	11.54444	-72.90722	527
+riochico	0	Ríochico	884	-0.99506	-80.41655	100
+riodeva	0	Riodeva	956	40.11667	-1.15	231
+riodezaneiro	1	Rio de Janeiro	377	-22.90642	-43.18223	683
+rioeng	1	Riung	1296	-8.4213	121.0256	100
+riofreddo	0	Riofreddo	1469	42.05875	12.99661	287
+riofrio	0	Riofrío	643	4.15751	-76.2884	397
+	1	Ríofrío de Aliste	959	41.81724	-6.17741	301
+	1	Taquil	876	-3.89018	-79.28906	100
+	2	Linares de Riofrío	959	40.58338	-5.92091	301
+	2	Vallejera de Riofrío	959	40.4091	-5.71943	190
+riofrio de aliste	0	Ríofrío de Aliste	959	41.81724	-6.17741	301
+riofrio de riaza	1	Riaza	959	41.27826	-3.47787	331
+riogordo	0	Ríogordo	947	36.91727	-4.29318	343
+riogrande	1	Rio Grande City	3618	26.37979	-98.8203	416
+	1	Rio Grande	3637	39.01456	-74.88156	343
+riohacha	0	Riohacha	656	11.54444	-72.90722	527
+rioja	0	Rioja	2495	-6.05675	-77.16651	440
+	0	Rioja	947	36.94508	-2.46302	313
+	1	La Rioja	129	-29.41328	-66.85637	525
+	2	Castañares de Rioja	961	42.51248	-2.93148	262
+	2	Villalba de Rioja	961	42.60967	-2.88687	226
+	2	Manzanares de Rioja	961	42.3961	-2.8959	204
+	2	Baños de Rioja	961	42.5123	-2.94635	201
+	2	Villalobar de Rioja	961	42.49123	-2.96404	200
+	2	Villaverde de Rioja	961	42.32051	-2.8137	194
+	2	Viloria de Rioja	959	42.42608	-3.10056	185
+	2	Daroca de Rioja	961	42.37115	-2.58187	100
+riojas de colosio	2	Colonia Diana Laura Riojas de Colosio	2285	26.97722	-101.48083	328
+riojun	1	Lüshun	631	38.8	121.26667	492
+riokha	1	La Rioja	129	-29.41328	-66.85637	525
+riol	0	Riol	749	49.79301	6.79211	306
+riola	0	Riola	949	39.2	-0.33333	323
+	1	Riola Sardo	1457	39.99361	8.54127	331
+riola sardo	0	Riola Sardo	1457	39.99361	8.54127	331
+riolandia	0	Riolândia	373	-19.98083	-49.68194	402
+riolo dei bagni	1	Riolo Terme	1463	44.27609	11.72722	364
+riolo terme	0	Riolo Terme	1463	44.27609	11.72722	364
+riolobos	0	Ríolobos	948	39.92074	-6.30397	310
+riolunato	0	Riolunato	1463	44.23102	10.6531	260
+riom	0	Riom	1020	45.89362	3.11264	430
+	1	Riom-ès-Montagnes	1020	45.28206	2.65973	346
+	1	Riyom	2364	9.63681	8.75694	100
+	2	Saint-Bonnet-près-Riom	1020	45.92972	3.1131	323
+riom de las montanhas	1	Riom-ès-Montagnes	1020	45.28206	2.65973	346
+riom es montagne	1	Riom-ès-Montagnes	1020	45.28206	2.65973	346
+riom es montagnes	0	Riom-ès-Montagnes	1020	45.28206	2.65973	346
+riomaggiore	0	Riomaggiore	1465	44.09979	9.73869	303
+rion	1	Riom	1020	45.89362	3.11264	430
+	1	Río	1125	38.29558	21.78504	415
+	1	Rion-des-Landes	1015	43.93449	-0.92388	338
+rion des landes	0	Rion-des-Landes	1015	43.93449	-0.92388	338
+rion les landes	1	Rion-des-Landes	1015	43.93449	-0.92388	338
+rionda	2	Gavia de Rionda	2286	20.83283	-101.61719	320
+rione	1	Rønne	769	55.10091	14.70664	414
+rione di trastevere	1	Trastevere	1469	41.88333	12.46667	381
+rione vomero	1	Vomero	1461	40.84282	14.23075	435
+rionegro	0	Rionegro	644	6.15515	-75.37371	511
+	0	Rionegro	645	7.26456	-73.15012	100
+rionero	1	Rionero Sannitico	1473	41.71219	14.13917	295
+rionero in vulture	0	Rionero in Vulture	1459	40.92328	15.6711	410
+rionero sannitico	0	Rionero Sannitico	1473	41.71219	14.13917	295
+rions	0	Rions	1015	44.66385	-0.35221	320
+riopar	0	Riópar	951	38.5	-2.45	318
+riorges	0	Riorges	1020	46.04378	4.04255	403
+riorzh	1	Riorges	1020	46.04378	4.04255	403
+rios	0	Riós	962	41.97457	-7.28234	332
+	2	Três Rios	377	-22.11667	-43.20917	491
+	2	Entre Rios	369	-11.94194	-38.08444	458
+	2	Ocho Rios	1490	18.4076	-77.10312	442
+	2	Sete Rios	2672	38.74134	-9.16133	437
+	2	Juan José Ríos	2291	25.75714	-108.8242	437
+	2	Tres Ríos	677	9.90692	-83.98789	402
+	2	Desterro de Entre Rios	378	-20.66	-44.3325	388
+	2	Grandes Rios	376	-24.14639	-51.50639	375
+	2	Dos Ríos	2271	18.94628	-97.02894	368	Atzacan
+	2	Los Ríos	787	18.52131	-71.59106	365
+	2	Dos Ríos	2269	19.37418	-99.34407	363
+	2	Entre Rios	374	-26.72361	-52.56056	353
+	2	Entre Ríos	350	-21.52661	-64.17299	343
+	2	Dos Ríos	2271	19.48417	-96.79944	312	Emiliano Zapata
+	2	General Juan José Ríos	2289	24.32639	-103.40568	307
+	2	San Antonio de los Ríos	2298	22.16085	-102.47079	302
+	2	Dos Ríos	2483	8.53316	-82.3848	100
+rios de minas	2	Entre Rios de Minas	378	-20.67083	-44.06556	417
+rios do oeste	2	Entre Rios do Oeste	376	-24.70602	-54.24508	366
+rios do sul	2	Entre Rios do Sul	380	-27.52806	-52.7325	343
+rios rosas	0	Rios Rosas	963	40.44239	-3.69773	413
+rioseco	2	Medina de Ríoseco	959	41.88327	-5.04405	370
+	2	San Juan de Rioseco	641	4.84778	-74.62148	100
+riosinho	1	Riozinho	380	-29.64111	-50.4525	365
+riosucio	0	Riosucio	651	5.42126	-75.70271	428
+	0	Riosucio	647	7.44348	-77.11964	386
+riotord	0	Riotord	1020	45.23159	4.40208	309
+riotorto	0	Ríotorto	962	43.343	-7.26083	323
+	2	Vignale Riotorto	1470	42.97998	10.68471	316
+riottier	2	Jassans-Riottier	1020	45.98134	4.7614	377
+rioverde	0	Rioverde	2268	21.93115	-99.99488	473
+	1	Río Verde	874	1.07282	-79.41255	100
+rioviejo	1	Río Viejo	646	8.58863	-73.83972	391
+riowoche	1	Racaka	609	31.4	96.51667	100
+rioz	0	Rioz	1025	47.42521	6.06598	320
+riozinho	0	Riozinho	380	-29.64111	-50.4525	365
+riozzo	0	Riozzo	1466	45.34622	9.32168	340
+rip	2	Nioro du Rip	3206	13.75	-15.8	432
+rip city	1	Portland	3665	45.52345	-122.67621	581
+ripa	0	Ripa	1469	41.88068	12.48073	310
+ripa doglio	2	Scandolara Ripa d'Oglio	1466	45.22171	10.15717	276
+ripa pozzi querceta ponterosso	0	Ripa-Pozzi-Querceta-Ponterosso	1470	43.97806	10.20372	399
+ripa sessitum	1	Riva Valdobbia	1467	45.83097	7.95661	219
+ripa teatina	0	Ripa Teatina	1471	42.36603	14.24441	327
+ripabottoni	0	Ripabottoni	1473	41.68996	14.80866	264
+ripacandida	0	Ripacandida	1459	40.91256	15.72597	318
+ripalimosani	0	Ripalimosani	1473	41.61064	14.66306	324
+ripalimosano	1	Ripalimosani	1473	41.61064	14.66306	324
+ripalta	1	Ripalta Nuova	1466	45.33203	9.69244	326
+ripalta arpina	0	Ripalta Arpina	1466	45.30187	9.72896	301
+ripalta cremasca	1	Ripalta Nuova	1466	45.33203	9.69244	326
+ripalta guerina	0	Ripalta Guerina	1466	45.30607	9.70396	272
+ripalta nuova	0	Ripalta Nuova	1466	45.33203	9.69244	326
+ripalta sul trigno	1	Mafalda	1473	41.94308	14.7161	300
+ripan	1	Ripanj	2775	44.63864	20.52136	404
+ripang	1	Conner	2560	17.79639	121.3275	338
+ripanj	0	Ripanj	2775	44.63864	20.52136	404
+ripar	1	Ribe	768	55.33051	8.76966	392
+riparbella	0	Riparbella	1470	43.36417	10.59799	293
+ripatransone	0	Ripatransone	1472	43.00015	13.76203	323
+ripe	0	Ripe	1472	43.66906	13.10586	312
+	1	Ripe San Ginesio	1472	43.14202	13.36724	223
+	2	Passo Ripe	1472	43.65567	13.12196	315
+ripe san ginesio	0	Ripe San Ginesio	1472	43.14202	13.36724	223
+ripi	0	Ripi	1469	41.61366	13.424	325
+ripiceni	0	Ripiceni	2740	47.95	27.13333	336
+ripiceni fabrica	1	Ripiceni	2740	47.95	27.13333	336
+ripin	1	Rypin	2583	53.06603	19.40941	422
+ripina	1	Rypin	2583	53.06603	19.40941	422
+ripki	1	Ripky	3607	51.80165	31.08578	382
+ripky	0	Ripky	3607	51.80165	31.08578	382
+riplej	1	Ripley	3635	34.72982	-88.95062	373
+ripley	0	Ripley	1038	53.03333	-1.4	432	Derbyshire
+	0	Ripley	3629	35.74536	-89.5298	391
+	0	Ripley	3635	34.72982	-88.95062	373
+	0	Ripley	3640	38.8187	-81.71069	351
+	0	Ripley	3627	38.74563	-83.84492	324
+	0	Ripley	1038	51.29907	-0.49164	313	Surrey
+	2	Lake Ripley	3647	43.00583	-88.98622	325
+ripley i derbyshire	1	Ripley	1038	53.03333	-1.4	432	Derbyshire
+ripley landing	1	Ripley	3640	38.8187	-81.71069	351
+ripleys	1	Ripley	3640	38.8187	-81.71069	351
+ripli	1	Ripley	1038	53.03333	-1.4	432	Derbyshire
+	1	Ripley	3629	35.74536	-89.5298	391
+	1	Ripley	3635	34.72982	-88.95062	373
+	1	Ripley	3640	38.8187	-81.71069	351
+	1	Ripley	3627	38.74563	-83.84492	324
+ripolet	1	Ripollet	964	41.49686	2.15739	458
+ripoli	2	Bagno a Ripoli	1470	43.75115	11.32252	371
+ripoll	0	Ripoll	964	42.20064	2.19033	404
+ripollet	0	Ripollet	964	41.49686	2.15739	458
+ripolyet	1	Ripollet	964	41.49686	2.15739	458
+ripomarancium	1	Pomarance	1470	43.29592	10.87223	349
+ripon	0	Ripon	1038	54.13579	-1.52826	421
+	0	Ripon	3656	37.74159	-121.12438	418
+	0	Ripon	3647	43.8422	-88.83594	389
+	0	Ripon	470	45.7834	-75.09929	324
+ripona	1	Ripon	1038	54.13579	-1.52826	421
+riponas	1	Ripon	1038	54.13579	-1.52826	421
+riposto	0	Riposto	1458	37.73183	15.20576	407
+ripostu	1	Riposto	1458	37.73183	15.20576	407
+rippeysville	1	Wilkinsburg	3639	40.44174	-79.88199	420
+ripple	2	Broad Ripple	3622	39.86671	-86.14165	423
+rippoldsau schapbach	2	Bad Rippoldsau-Schapbach	748	48.42883	8.32584	337
+ripponden	0	Ripponden	1038	53.67449	-1.94183	367
+ripponlea	0	Ripponlea	156	-37.878	144.995	289
+rippowams	1	Stamford	3641	41.05343	-73.53873	511
+ripton	1	Shelton	3641	41.31649	-73.09316	462
+ripublik	1	Republic	3663	48.64822	-118.73781	303
+ripulet	1	Ripollet	964	41.49686	2.15739	458
+ripum	1	Ripon	1038	54.13579	-1.52826	421
+ripun	1	Ripon	1038	54.13579	-1.52826	421
+	1	Ripon	3656	37.74159	-121.12438	418
+riqa	1	Riga	1852	56.946	24.10589	617
+riqab	0	Riqāb	3817	14.88597	43.46491	100
+riqama	1	Ar Riqāmā	3274	34.53879	36.91909	100
+riqamah	1	Ar Riqāmā	3274	34.53879	36.91909	100
+riqdalin	1	Sīdī Bin Zīnah	1877	32.88718	11.98729	450
+riqqah	2	Ar Riqqah	1690	29.14583	48.09472	472
+	2	Ar Riqqah	7	25.26797	55.31272	362
+riquewihr	0	Riquewihr	1018	48.16672	7.29707	311
+riqueza	0	Riqueza	374	-27.06694	-53.32167	368
+riquier	0	Riquier	1026	43.70507	7.28714	376
+	2	Saint-Riquier	1016	50.13235	1.94755	309
+riri	1	Iksan	1675	35.94389	126.95444	549
+ririwai	0	Ririwai	2360	10.74025	8.74128	100
+rironi	0	Rironi	1567	-1.15116	36.63555	374
+riruwai	1	Ririwai	2360	10.74025	8.74128	100
+ris	1	Ris-Orangis	1024	48.6511	2.41406	440
+	1	Rishiri Town	1551	45.15928	141.19629	343
+	1	Reese	3644	43.45058	-83.69635	315
+	2	Kampong Pasir Ris	2950	1.37833	103.93194	516
+ris new town	2	Pasir Ris New Town	2955	1.37222	103.94778	444
+ris orangis	0	Ris-Orangis	1024	48.6511	2.41406	440
+ris oranzhis	1	Ris-Orangis	1024	48.6511	2.41406	440
+risal	1	Rizal	2561	8.92917	125.39861	345	Province of Agusan del Norte
+risalpur	1	Risalpur Cantonment	2565	34.06048	71.99276	456
+risalpur cantonment	0	Risalpur Cantonment	2565	34.06048	71.99276	456
+risama	0	Risāmā	1369	21.36453	80.37108	384
+risan	0	Risan	1951	42.515	18.69556	332
+risanas	1	Risan	1951	42.515	18.69556	332
+risani	1	Reçani	1896	31.28318	-4.26565	431
+	1	Risan	1951	42.515	18.69556	332
+risano	1	Risan	1951	42.515	18.69556	332
+risaralda	0	Risaralda	651	5.16436	-75.76686	373
+risawariru	1	Desaguadero	352	-16.56834	-69.03415	394
+risborough	2	Princes Risborough	1038	51.72549	-0.83144	392
+risby	1	Rieseby	756	54.5414	9.81689	341
+risca	0	Risca	1037	51.60799	-3.10081	431
+	1	Râşca	2734	47.36667	26.23333	100
+risca peste vale	1	Râşca	2734	47.36667	26.23333	100
+riscani	0	Rîşcani	1928	47.94829	27.56669	411
+rischon lezion	1	Rishon LeTsiyyon	1333	31.97102	34.78939	541
+riscle	0	Riscle	1027	43.65695	-0.08764	326
+risco	1	Valle de Riscó	2491	9.23118	-82.42969	307
+risco punta de mita	2	Corral del Risco (Punta de Mita)	2295	20.77361	-105.51667	336
+riscone	0	Riscone	1468	46.77685	11.95149	321
+risdon	1	Fostoria	3627	41.157	-83.41687	412
+risdon park	0	Risdon Park	152	-33.19661	137.99399	327
+risdon park south	0	Risdon Park South	152	-33.21104	137.99498	303
+risdon vale	0	Risdon Vale	157	-42.81242	147.35654	316
+rise	1	Bangkit	2953	1.37982	103.77251	402
+	2	Istead Rise	1038	51.40556	0.35076	354
+	2	Seaford Rise	152	-35.19296	138.48172	348
+	2	Smoke Rise	3617	33.89177	-86.82027	326
+risel	1	Lille	1016	50.63391	3.05512	538
+	1	Riesel	3618	31.47489	-96.92333	301
+riseley	0	Riseley	1038	52.25213	-0.47928	311
+riselsheima	1	Rüsselsheim am Main	746	49.98955	8.42251	478
+riselskhajm	1	Rüsselsheim am Main	746	49.98955	8.42251	478
+risem lonham	1	Risum-Lindholm	756	54.75802	8.86906	356
+risen	1	Rissen	757	53.58306	9.75708	391
+risesti	1	Râșești	2736	46.77219	28.14273	324
+rishabhdeo	1	Rakhabh Dev	1375	24.07564	73.69304	396
+rishah	2	Ar Rīshah	1507	30.22435	35.21671	100
+rishdan	1	Rishton	3693	40.35667	71.28472	454
+rishele	1	Richelieu	1019	47.01389	0.32406	336
+risheljo	1	Richelieu	1019	47.01389	0.32406	336
+rishibakto	1	Richibucto	477	46.68073	-64.88044	315
+rishikesh	0	Rishīkesh	1381	30.10778	78.29255	482
+rishiri	1	Rishiri Town	1551	45.15928	141.19629	343
+rishiri town	0	Rishiri Town	1551	45.15928	141.19629	343
+rishirifuji	1	Oshidomari	1551	45.24188	141.21078	339
+rishkan	1	Rîşcani	1928	47.94829	27.56669	411
+rishon le cion	1	Rishon LeTsiyyon	1333	31.97102	34.78939	541
+rishon le siyon	1	Rishon LeTsiyyon	1333	31.97102	34.78939	541
+rishon le zion	1	Rishon LeTsiyyon	1333	31.97102	34.78939	541
+rishon le ziyon	1	Rishon LeTsiyyon	1333	31.97102	34.78939	541
+rishon letsiyon	1	Rishon LeTsiyyon	1333	31.97102	34.78939	541
+rishon letsiyyon	0	Rishon LeTsiyyon	1333	31.97102	34.78939	541
+rishon lezion	1	Rishon LeTsiyyon	1333	31.97102	34.78939	541
+rishon leziyyon	1	Rishon LeTsiyyon	1333	31.97102	34.78939	541
+rishon lsiyon	1	Rishon LeTsiyyon	1333	31.97102	34.78939	541
+rishpon	0	Rishpon	1333	32.20068	34.82413	317
+rishra	0	Rishra	1385	22.72394	88.34563	507
+rishtan	1	Rishton	3693	40.35667	71.28472	454
+rishton	0	Rishton	3693	40.35667	71.28472	454
+	0	Rishton	1038	53.76806	-2.41444	382
+rishu	1	Yeoju	1676	37.29583	127.63389	505
+rishvajler milbakh	1	Rieschweiler-Mühlbach	749	49.23333	7.5	334
+rishvajler mjulbakh	1	Rieschweiler-Mühlbach	749	49.23333	7.5	334
+rishviller	1	Richwiller	1018	47.77995	7.28067	353
+rising san	1	Rising Sun	3622	38.9495	-84.85384	335
+rising san lebanon	1	Rising Sun-Lebanon	3620	39.09977	-75.50488	353
+rising sun	0	Rising Sun	3626	39.69789	-76.06273	346
+	0	Rising Sun	3622	38.9495	-84.85384	335
+	1	Marlton	3637	39.89122	-74.92183	401
+rising sun lebanon	0	Rising Sun-Lebanon	3620	39.09977	-75.50488	353
+rising sun lebanon cdp	1	Rising Sun-Lebanon	3620	39.09977	-75.50488	353
+risingen	1	Russange	1018	49.48283	5.95204	305
+risingsun	1	Rising Sun	3626	39.69789	-76.06273	346
+	1	Rising Sun	3622	38.9495	-84.85384	335
+risinium	1	Risan	1951	42.515	18.69556	332
+risipere	1	Riisipere	899	59.11417	24.31056	303
+risipiti	1	Milcovul	2759	45.65	27.25	393
+	1	Unirea	2753	44.15	23.18333	363
+risjon letsion	1	Rishon LeTsiyyon	1333	31.97102	34.78939	541
+risjor	1	Risør	2421	58.72057	9.23422	366
+rislane	0	Rislane	1895	34.76987	-2.46034	100
+rislane thata	1	Rislane	1895	34.76987	-2.46034	100
+risle	2	Saint-Sulpice-sur-Risle	1023	48.78063	0.65739	320
+	2	Corneville-sur-Risle	1023	49.34128	0.58628	307
+	2	Manneville-sur-Risle	1023	49.35173	0.54526	304
+risley	1	Hillsboro	3623	38.35196	-97.20447	346
+	1	Estell Manor	3637	39.41206	-74.74239	324
+risleytown	1	Pleasantville	3637	39.38984	-74.52404	432
+rismil	1	Yeşilli	3465	37.33813	40.81739	451
+risnov	1	Râşnov	2743	45.58333	25.45	418
+risnovce	0	Rišňovce	3179	48.36857	17.89328	331
+riso de oro	1	Rizo de Oro	2274	15.97075	-92.48283	316
+risod	0	Risod	1369	19.97671	76.78799	453
+rison	0	Rison	3630	33.95843	-92.19015	311
+rison le ciono	1	Rishon LeTsiyyon	1333	31.97102	34.78939	541
+risor	0	Risør	2421	58.72057	9.23422	366
+risori vald	1	Risør	2421	58.72057	9.23422	366
+risors kommun	1	Risør	2421	58.72057	9.23422	366
+risorta	2	Calvi Risorta	1461	41.21598	14.13092	374
+risos de la khoja risos del sausilo	1	Rizos de la Joya (Rizos del Saucillo)	2286	21.14861	-101.76194	343
+rispampa	1	Riobamba	877	-1.66506	-78.65887	542
+rispon	1	Rishpon	1333	32.20068	34.82413	317
+riss	2	Biberach an der Riß	748	48.09345	9.79053	451
+rissa	0	Rissa	2429	63.58368	9.95989	100
+rissani	1	Reçani	1896	31.28318	-4.26565	431
+rissen	0	Rissen	757	53.58306	9.75708	391
+risset	2	Allières-et-Risset	1020	45.09934	5.67924	383
+risshoffe	1	Reichshoffen	1018	48.93287	7.66561	374
+rissin	1	Çınaraltı	3465	37.3851	40.86039	313
+rissing	0	Rissing	2548	16.8752	120.4345	333
+ristan	1	Rishton	3693	40.35667	71.28472	454
+ristanas	1	Rishton	3693	40.35667	71.28472	454
+riste	1	Rieste	754	52.48479	8.01146	351
+ristiina	0	Ristiina	991	61.50579	27.24643	371
+ristijaervi	0	Ristijärvi	990	64.5	28.21667	307
+ristijarvi	0	Ristijärvi	990	64.5	28.21667	307
+ristikyla	1	Ol’gino	2826	59.83702	29.92266	388
+ristikylae	1	Ol’gino	2826	59.83702	29.92266	388
+ristimaeki	0	Ristimäki	984	61.50377	23.64187	311
+ristimaki	0	Ristimäki	984	61.50377	23.64187	311
+ristimjaki	1	Ristimäki	984	61.50377	23.64187	311
+ristina	1	Ristiina	991	61.50579	27.24643	371
+ristinarkku	0	Ristinarkku	984	61.48986	23.8496	322
+ristinummi	0	Ristinummi	982	63.09192	21.72297	318
+ristitaipale	1	Korsnäs	982	62.78333	21.2	330
+risum lindholm	0	Risum-Lindholm	756	54.75802	8.86906	356
+risum lindkholm	1	Risum-Lindholm	756	54.75802	8.86906	356
+riszon le cijjon	1	Rishon LeTsiyyon	1333	31.97102	34.78939	541
+rit	2	Aye Ka Rit	2102	17.04957	96.13839	309
+rita	2	Santa Rita	359	-7.11389	-34.97806	518
+	2	Santa Rita	362	-3.13901	-44.32519	457
+	2	Santa Rita	3726	10.53642	-71.51104	450
+	2	Nova Santa Rita	380	-29.8522	-51.27696	446
+	2	Santa Rita	1223	15.2	-87.88333	433
+	2	Villa Santa Rita	118	-34.61082	-58.481	423
+	2	Santa Rita	1467	45.04593	7.64451	417
+	2	Santa Rita	362	-3.86358	-43.85999	412	Vargem Grande
+	2	Santa Rita	1223	15.16667	-87.28333	411	Yoro
+	2	Santa Rita	2718	-25.79632	-55.08847	407
+	2	Santa Rita	2549	14.9993	120.6117	370	Province of Pampanga
+	2	Santa Rita	2546	11.4502	124.9425	364
+	2	Nova Santa Rita	367	-8.07429	-42.05014	362
+	2	Santa Rita	2549	15.61923	120.86962	351	Province of Nueva Ecija
+	2	Laguna de Santa Rita	2268	22.11449	-100.84713	342
+	2	Santa Rita	2288	20.4415	-102.39016	342
+	2	Santa Rita	347	-17.97974	-63.37084	339
+	2	Santa Rita	116	-27.51871	-54.72859	336
+	2	Santa Rita	1231	14.91667	-88.21667	323
+	2	Santa Rita	2272	20.3641	-97.81689	318
+	2	Santa Rita	2274	16.13167	-91.975	315
+	2	Santa Rita	2289	22.91194	-102.41833	312	Vetagrande
+	2	Río Rita	2485	9.30854	-79.79096	309
+	2	Santa Rita	2268	21.98168	-99.84412	307
+	2	Santa Rita	2289	23.94355	-102.91749	304	General Francisco R. Murguía
+	2	Santa Rita	2271	19.16661	-96.25985	303
+	2	Santa Rita	2480	8.85968	-79.88039	300
+	2	Santa Rita	647	5.18583	-76.47232	100
+	2	Santa Rita	2484	8.49613	-80.19038	100
+	2	Santa Rita	3718	10.2054	-67.55948	100
+rita aplaya	2	Santa Rita Aplaya	2557	13.77173	121.03492	369
+rita arriba	2	Santa Rita Arriba	2485	9.33263	-79.79159	329
+rita copan	2	Santa Rita – Copan	1230	14.86748	-89.1	343
+rita de caldas	2	Santa Rita de Caldas	378	-22.02861	-46.33667	393
+rita de cassia	2	Santa Rita de Cássia	369	-11.00861	-44.51944	444
+rita de ibitipoca	2	Santa Rita de Ibitipoca	378	-21.56278	-43.91472	352
+rita de jacutinga	2	Santa Rita de Jacutinga	378	-22.14944	-44.095	368
+rita de minas	2	Santa Rita de Minas	378	-19.87432	-42.13221	383
+rita de siguas	2	Santa Rita de Siguas	2505	-16.49555	-72.08667	360
+rita do araguaia	2	Santa Rita do Araguaia	381	-17.32556	-53.20528	377
+rita do itueto	2	Santa Rita do Itueto	378	-19.35972	-41.38	377
+rita do novo destino	2	Santa Rita do Novo Destino	381	-15.13528	-49.12028	343
+rita do pardo	2	Santa Rita do Pardo	375	-21.30156	-52.82879	100
+rita do passa quatro	2	Santa Rita do Passa Quatro	373	-21.71028	-47.47806	440
+rita do sapucai	2	Santa Rita do Sapucaí	378	-22.25222	-45.70333	461
+rita do tocantins	2	Santa Rita do Tocantins	361	-10.8646	-48.90796	100
+rita do trivelato	2	Santa Rita do Trivelato	382	-13.81506	-55.27561	354
+rita doeste	2	Santa Rita d'Oeste	373	-20.14361	-50.83	344
+rita tlahuapan	2	Santa Rita Tlahuapan	2272	19.33211	-98.57688	393
+rita village	2	Santa Rita Village	1160	13.38608	144.67226	388
+ritaebang	0	Ritaebang	1296	-8.5308	122.8836	100
+ritaldi	2	Castel Ritaldi	1475	42.82247	12.6742	276
+ritapiret	0	Ritapiret	1296	-8.6718	122.1746	100
+ritapolis	0	Ritápolis	378	-21.02563	-44.32373	370
+ritberg	1	Rietberg	751	51.80924	8.42841	448
+ritchie	0	Ritchie	3849	-29.03801	24.60278	400
+	0	Ritchie	468	53.51276	-113.4795	332
+	2	Al Ritchie	473	50.44248	-104.58496	360
+ritchie court house	1	Harrisville	3640	39.20952	-81.05178	325
+riten	1	Rüthen	751	51.4909	8.43596	405
+ritene	1	Retinne	256	50.63084	5.69821	366
+riterkhude	1	Ritterhude	754	53.18289	8.7355	415
+riti	0	Riti	2357	7.90844	9.61688	384
+ritikhovka	1	Rettikhovka	2852	44.16995	132.77007	343
+ritin	1	Ruthin	1037	53.11368	-3.31782	374
+ritis	1	Leeds	1038	53.79648	-1.54785	573
+ritka	0	Řitka	731	49.89451	14.29923	314
+ritkhajm vajlkhajm	1	Rietheim-Weilheim	748	48.01667	8.76667	342
+ritman	1	Rittman	3627	40.97811	-81.78208	382
+rito	0	Rito	110	-16.69198	19.08834	100
+ritopek	0	Ritopek	2775	44.73849	20.65499	342
+ritopele	1	Ritopek	2775	44.73849	20.65499	342
+ritovel	1	Ritopek	2775	44.73849	20.65499	342
+ritslant	1	Richland	3663	46.28569	-119.28446	473
+ritsmont	1	Richmond	3619	37.55376	-77.46026	536
+	1	Richmond	3656	37.93576	-122.34775	504
+ritsvil	1	Ritzville	3663	47.12755	-118.37999	322
+rittana	0	Rittana	1467	44.35103	7.39843	220
+rittberg	1	Tormac	2767	45.52083	21.49361	343
+ritten	1	Renon	1468	46.54152	11.45728	385
+rittenhouse	0	Rittenhouse	3639	39.94845	-75.17212	403
+	1	Queen Creek	3655	33.24866	-111.6343	454
+rittenhouse square	1	Rittenhouse	3639	39.94845	-75.17212	403
+rittenkhaus	1	Rittenhouse	3639	39.94845	-75.17212	403
+ritterhude	0	Ritterhude	754	53.18289	8.7355	415
+ritterkhude	1	Ritterhude	754	53.18289	8.7355	415
+rittersdorf	0	Rittersdorf	749	50	6.5	312
+rittersgruen	0	Rittersgrün	745	50.48031	12.79336	328
+rittersgrun	0	Rittersgrün	745	50.48031	12.79336	328
+rittikhovka	1	Rettikhovka	2852	44.16995	132.77007	343
+rittium	1	Surduk	2776	45.07118	20.3251	313
+rittman	0	Rittman	3627	40.97811	-81.78208	382
+rittman station	1	Rittman	3627	40.97811	-81.78208	382
+rittmen	1	Rittman	3627	40.97811	-81.78208	382
+ritto	0	Rittō	1531	35.02745	135.99971	485
+rittschein	2	Breitenfeld an der Rittschein	145	47.03035	15.95753	258
+ritu	0	Ritu	609	33.38423	79.72982	100
+	1	Rifu	1553	38.33092	140.97691	456
+	1	Rutog	609	33.41844	79.63919	100
+ritu xian	1	Ritu	609	33.38423	79.72982	100
+ritzing	0	Ritzing	146	47.61316	16.49546	297
+ritzville	0	Ritzville	3663	47.12755	-118.37999	322
+riu	2	Santa Eulària des Riu	953	38.98457	1.53409	450
+	2	Castellar del Riu	964	42.12299	1.77378	100
+riu branco	1	Rio Branco	385	-9.97472	-67.81	562
+riu branku	1	Rio Branco	385	-9.97472	-67.81	562
+riu branku du sul	1	Rio Branco do Sul	376	-25.19	-49.31417	451
+riu brilianti	1	Rio Brilhante	375	-21.80194	-54.54639	458
+riu briljanti	1	Rio Brilhante	375	-21.80194	-54.54639	458
+riu de cerdanya	0	Riu de Cerdanya	964	42.34541	1.82631	100
+riu de janeiro	1	Rio de Janeiro	377	-22.90642	-43.18223	683
+riu de janeiru	1	Rio de Janeiro	377	-22.90642	-43.18223	683
+riu de mori	1	Râu de Mori	2751	45.48333	22.85	355
+riu du sul	1	Rio do Sul	374	-27.21417	-49.64306	486
+riu klaru	1	Rio Claro	377	-22.72306	-44.13556	425
+riu pardu	1	Rio Pardo	380	-29.98972	-52.37806	454
+riu sadului	1	Râu Sadului	2758	45.61667	24.06667	280
+riu tintu	1	Rio Tinto	2683	41.17872	-8.55953	470
+riu verdi	1	Rio Verde	381	-17.79806	-50.92806	538
+riubranku	1	Rio Branco	385	-9.97472	-67.81	562
+riubregos	2	Torà de Riubregós	964	41.81667	1.4	310
+	2	Castellfollit de Riubregós	964	41.76667	1.43333	100
+riucorb	2	Vallfogona de Riucorb	964	41.5628	1.23691	100
+riudarenas	1	Riudarenes	964	41.81667	2.71667	100
+riudarenes	0	Riudarenes	964	41.81667	2.71667	100
+riudebitlles	2	Sant Pere de Riudebitlles	964	41.45	1.7	333
+riudecanas	1	Riudecanyes	964	41.13333	0.96667	100
+riudecanyes	0	Riudecanyes	964	41.13333	0.96667	100
+riudecols	0	Riudecols	964	41.169	0.97625	304
+riudellots de la selva	0	Riudellots de la Selva	964	41.89327	2.80452	325
+riudoms	0	Riudoms	964	41.13333	1.05	376
+riudors	1	Riudoms	964	41.13333	1.05	376
+riufiska	1	Rufisque	3197	14.71542	-17.27334	547
+riufiskas	1	Rufisque	3197	14.71542	-17.27334	547
+riumas	1	Rieumes	1027	43.41231	1.11763	348
+riumors	0	Riumors	964	42.22726	3.0419	221
+riung	0	Riung	1296	-8.4213	121.0256	100
+rius	1	Rieux-Volvestre	1027	43.25784	1.1964	333
+riuszad	1	Râu Sadului	2758	45.61667	24.06667	280
+riv de zhe	1	Rive-de-Gier	1020	45.52755	4.61589	417
+riva	0	Riva	3626	38.95206	-76.57802	361
+	0	Riva	1467	44.89252	7.38189	318
+	1	Riva del Garda	1468	45.88577	10.84117	424
+	1	Villa Riva	786	19.18069	-69.91319	376
+	1	Riva Presso Chieri	1467	44.98338	7.87313	352
+	1	Çayağzı	3503	41.22436	29.21824	346
+	1	Riva San Vitale	556	45.90123	8.97167	338
+	2	Santa Teresa di Riva	1458	37.94635	15.36671	390
+riva del garda	0	Riva del Garda	1468	45.88577	10.84117	424
+riva di chieri	1	Riva Presso Chieri	1467	44.98338	7.87313	352
+riva di solto	0	Riva di Solto	1466	45.77418	10.03941	288
+riva koy	1	Çayağzı	3503	41.22436	29.21824	346
+riva ligure	0	Riva Ligure	1465	43.83883	7.87935	340
+riva palacio	1	San Andrés	2290	28.54673	-106.5039	283
+riva presso chieri	0	Riva Presso Chieri	1467	44.98338	7.87313	352
+riva san vitale	0	Riva San Vitale	556	45.90123	8.97167	338
+riva santo stefano	1	Santo Stefano al Mare	1465	43.83855	7.89728	327
+riva sul garda	1	Riva del Garda	1468	45.88577	10.84117	424
+riva valdobbia	0	Riva Valdobbia	1467	45.83097	7.95661	219
+riva valdobbija	1	Riva Valdobbia	1467	45.83097	7.95661	219
+riva valdobia	1	Riva Valdobbia	1467	45.83097	7.95661	219
+rivadavia	0	Rivadavia	132	-33.19097	-68.4622	454
+	0	Rivadavia	122	-31.53245	-68.59731	100
+	0	Rivadavia	134	-24.18552	-62.88535	100
+	2	Comodoro Rivadavia	136	-45.86256	-67.494	515
+rivadavija	1	Rivadavia	132	-33.19097	-68.4622	454
+	1	Rivadavia	122	-31.53245	-68.59731	100
+	1	Rivadavia	134	-24.18552	-62.88535	100
+rivalba	0	Rivalba	1467	45.11669	7.88811	254
+rivalt	1	Rivesaltes	1027	42.76929	2.87378	395
+rivalta	0	Rivalta	1462	45.65714	10.89336	274
+rivalta bormida	0	Rivalta Bormida	1467	44.70975	8.55175	307
+rivalta di torino	0	Rivalta di Torino	1467	45.03268	7.52042	402
+rivamonte agordino	0	Rivamonte Agordino	1462	46.25226	12.02303	261
+rivanazzano	0	Rivanazzano	1466	44.92908	9.01368	367
+rivanazzano terme	1	Rivanazzano	1466	44.92908	9.01368	367
+rivapalacio	2	Juchitepec de Mariano Rivapalacio	2269	19.10165	-98.88069	420
+rivara	0	Rivara	1467	45.33042	7.649	333
+rivareul	1	Rivarolo Canavese	1467	45.32829	7.7211	404
+rivarolo canavese	0	Rivarolo Canavese	1467	45.32829	7.7211	404
+rivarolo del re	0	Rivarolo del Re	1466	45.03116	10.47253	310
+rivarolo del re ed uniti	1	Rivarolo del Re	1466	45.03116	10.47253	310
+rivarolo mantovano	0	Rivarolo Mantovano	1466	45.07272	10.43713	332
+rivarone	0	Rivarone	1467	44.97686	8.71565	256
+rivarossa	0	Rivarossa	1467	45.24954	7.71953	297
+rivas	0	Rivas	2397	11.43977	-85.82749	448
+	1	Villa Riva	786	19.18069	-69.91319	376
+	2	San Antonio de Rivas	2288	20.34994	-102.4276	336
+	2	San Francisco de Rivas	2288	20.34092	-102.57194	315
+	2	Santa Rosa de Rivas	2286	20.78095	-101.53674	314
+rivas vaciamadrid	0	Rivas-Vaciamadrid	963	40.32605	-3.51089	484
+rivasajd	1	Riverside	3648	41.47974	-91.58128	302
+rivdu plazh	1	Rivedoux-Plage	1015	46.15854	-1.27093	328
+rive	0	Rive	1467	45.21364	8.41701	268
+	2	Belle Rive	468	53.62347	-113.47598	330
+rive civique	1	Montauban	1027	44.01759	1.3542	472
+rive darcano	0	Rive d'Arcano	1464	46.12722	13.03222	281
+rive de gier	0	Rive-de-Gier	1020	45.52755	4.61589	417
+rivedoux	1	Rivedoux-Plage	1015	46.15854	-1.27093	328
+rivedoux plage	0	Rivedoux-Plage	1015	46.15854	-1.27093	328
+riveh ehdzh	1	River Edge	3637	40.92871	-74.03986	407
+riveh roudzh	1	River Rouge	3644	42.27337	-83.13437	388
+rivehdehjl	1	Riverdale	3637	40.99399	-74.30348	363
+rivehdejl park	1	Riverdale Park	3626	38.96344	-76.93164	386
+rivehrsajd	1	Riverside	3634	39.1775	-94.61301	350	Platte County
+rivehsajd	1	Riverside	3627	39.77978	-84.1241	440
+rivehton	1	Riverton	3637	40.0115	-75.01489	344
+rivehvju	1	Riverview	3644	42.17421	-83.17937	409
+riveira	1	Santa Uxía de Ribeira	962	42.55352	-8.99094	443
+rivel	2	Curry Rivel	1038	51.02306	-2.86753	327
+rivello	0	Rivello	1459	40.07821	15.75798	287
+river	2	Fall River	3642	41.70149	-71.15505	497
+	2	Toms River	3637	39.95373	-74.19792	495
+	2	Athi River	1562	-1.4563	36.97826	491
+	2	Kuils River	3842	-33.94208	18.70663	467
+	2	West Little River	3621	25.85704	-80.23699	454
+	2	Campbell River	467	50.01634	-125.24459	452
+	2	White River	3846	-25.33177	31.01166	441
+	2	Middle River	3626	39.33427	-76.43941	440
+	2	Eagle River	3662	61.32139	-149.56778	439
+	2	Elk River	3649	45.30385	-93.56718	438
+	2	Mooi River	3847	-29.20824	29.9946	434
+	2	Usa River	3567	-3.36667	36.85	432
+	2	Rocky River	3627	41.4756	-81.8393	431
+	2	South River	3637	40.44649	-74.38598	422
+	2	Pearl River	3645	41.05899	-74.02181	420
+	2	New River	3655	33.91587	-112.13599	417
+	2	High River	468	50.58341	-113.86867	416
+	2	Powell River	467	49.83278	-124.52368	412
+	2	Green River	3666	41.52858	-109.46625	410
+	2	Fall River	471	44.81685	-63.6154	406
+	2	Wood River	3633	38.86116	-90.09761	401
+	2	Belle River	469	42.29264	-82.71192	398
+	2	Little River	3628	33.87323	-78.61418	395
+	2	Upper Saddle River	3637	41.05843	-74.09848	392
+	2	Gold River	3656	38.62629	-121.24662	390
+	2	Wading River	3645	40.95038	-72.8426	389
+	2	Margaret River	151	-33.95504	115.07599	388
+	2	Hood River	3665	45.7054	-121.52146	388
+	2	Mills River	3636	35.38845	-82.56679	386
+	2	Peace River	468	56.23715	-117.29176	384
+	2	Southern River	151	-32.10658	115.95896	381
+	2	Slim River	2301	3.83333	101.4	380
+	2	Forked River	3637	39.83984	-74.19014	372
+	2	Flat River	3634	37.85005	-90.51679	371
+	2	Black River	1488	18.02636	-77.84873	363
+	2	Deep River	469	46.10012	-77.49949	363
+	2	English River	2888	-4.61365	55.45475	363
+	2	Swan River	474	52.1058	-101.26759	362
+	2	North Great River	3645	40.759	-73.172	360
+	2	South Toms River	3637	39.94206	-74.20431	357
+	2	Pearl River	3635	32.78347	-89.22784	356
+	2	Hay River	478	60.81555	-115.79993	355
+	2	Blind River	469	46.18336	-82.95817	354
+	2	Saddle River	3637	41.03176	-74.10209	351
+	2	Oxoboxo River	3641	41.44391	-72.12502	350
+	2	Crystal River	3621	28.90248	-82.5926	349
+	2	Iron River	3644	46.09273	-88.64235	346
+	2	Pearl River	3625	30.37603	-89.7484	340
+	2	Haw River	3636	36.09153	-79.36419	338
+	2	Current River	469	48.46948	-89.18734	338
+	2	Rogue River	3665	42.43595	-123.172	335
+	2	Indian River	3644	45.41251	-84.61254	329
+	2	Indian River	467	49.32262	-122.96117	327
+	2	Priest River	3661	48.18097	-116.91157	325
+	2	Fall River	3647	43.38443	-89.04511	323
+	2	Great River	3645	40.72121	-73.15761	318
+	2	Oyster River	467	49.86667	-125.13333	318
+	2	Chase River	467	49.13333	-123.91667	316
+	2	Park River	3650	48.3986	-97.7412	314
+	2	Wood River	3651	40.82057	-98.60007	314
+	2	Eagle River	3647	45.91718	-89.2443	314
+	2	Black River	3645	44.01256	-75.79437	313
+	2	Big River	3656	34.14002	-114.36134	313
+	2	Gold River	467	49.78091	-126.05013	310
+	2	Clyde River	475	70.47233	-68.58987	308
+	2	Alice River	154	-19.33437	146.61391	308
+	2	Spirit River	468	55.78327	-118.83607	307
+	2	Shediac Bridge-Shediac River	477	46.26886	-64.60047	307
+	2	Funny River	3662	60.50194	-150.76222	305
+	2	South River	469	45.8334	-79.38293	305
+	2	Chalk River	469	46.01682	-77.44948	301
+	2	Maroochy River	154	-26.57767	153.01884	287
+	2	Black River	154	-19.22517	146.61787	287
+	2	Little River	156	-37.96667	144.5	283
+	2	Stambaugh – Iron River	3644	46.08107	-88.62708	279
+	2	White River	3646	43.56805	-100.74542	277
+	2	Mission River	154	-12.59509	141.9576	277
+	2	Eagle River	3644	47.41381	-88.29566	191
+	2	Oji River	2374	6.25563	7.27025	100
+river academy	2	Little River-Academy	3618	30.98629	-97.35861	329
+river atuwara	0	River Atuwara	2377	6.68194	3.14306	420
+river aux ecorces	1	Ecorse	3644	42.24448	-83.14576	397
+river bank	1	Bay Village	3627	41.48477	-81.92208	419
+river bend	0	River Bend	3636	35.06905	-77.1469	350
+river center	2	Deep River Center	3641	41.38221	-72.43862	340
+river cess	0	River Cess	1785	5.45683	-9.58167	356
+river cess settlement	1	River Cess	1785	5.45683	-9.58167	356
+river city	1	Portland	3665	45.52345	-122.67621	581
+river clair mel	2	Palm River-Clair Mel	3621	27.92386	-82.37939	432
+river crossing	2	Eel River Crossing	477	48.0159	-66.422	327
+river des anguilles	1	Rivière des Anguilles	2236	-20.493	57.563	400
+river dez angij	1	Rivière des Anguilles	2236	-20.493	57.563	400
+river dju lju	1	Rivière-du-Loup	470	47.82699	-69.54243	427
+river dju lu	1	Rivière-du-Loup	470	47.82699	-69.54243	427
+river dju post	1	Rivière du Poste	2236	-20.42417	57.56694	334
+river dju rempar	1	Rivière du Rempart	2234	-20.10306	57.68472	403
+river du poste station	1	Rivière du Poste	2236	-20.42417	57.56694	334
+river dzhon	1	River John	471	45.75015	-63.04866	338
+river east	0	River East	474	49.93647	-97.06675	464
+	2	Cataraqui River East	469	44.2536	-76.45769	321
+river edge	0	River Edge	3637	40.92871	-74.03986	407
+river edz	1	River Edge	3637	40.92871	-74.03986	407
+river estates	2	Indian River Estates	3621	27.36449	-80.30977	379
+river falls	0	River Falls	3647	44.86136	-92.62381	418
+	2	Thief River Falls	3649	48.11914	-96.18115	394
+	2	Black River Falls	3647	44.29468	-90.85153	355
+river folls	1	River Falls	3647	44.86136	-92.62381	418
+river fols	1	River Falls	3647	44.86136	-92.62381	418
+river forest	0	River Forest	3633	41.89781	-87.81395	405
+river forist	1	River Forest	3633	41.89781	-87.81395	405
+river gajts	1	River Heights	3658	41.7216	-111.82133	329
+river gbe	1	River Gbeh	1783	5.21194	-7.66806	386
+river gbeh	0	River Gbeh	1783	5.21194	-7.66806	386
+river grouv	1	River Grove	3633	41.92586	-87.83589	401
+river grove	0	River Grove	3633	41.92586	-87.83589	401
+	2	Fox River Grove	3633	42.20086	-88.21453	367
+river hardwicke	2	Black River-Hardwicke	477	47.02116	-65.20756	303
+river head	1	Old Mystic	3641	41.39149	-71.96174	355
+river heads	0	River Heads	154	-25.41551	152.91315	317
+river heights	0	River Heights	474	49.86737	-97.15953	446
+	0	River Heights	473	52.16254	-106.63422	337
+	0	River Heights	3658	41.7216	-111.82133	329
+	2	North River Heights	474	49.86854	-97.18435	343
+	2	Central River Heights	474	49.86015	-97.18526	321
+	2	South River Heights	474	49.85327	-97.18652	312
+river hills	0	River Hills	3647	43.17418	-87.92425	321
+	2	Shark River Hills	3637	40.194	-74.04875	357
+river john	0	River John	471	45.75015	-63.04866	338
+river junction	1	Chattahoochee	3621	30.70546	-84.84574	350
+	2	White River Junction	3654	43.64896	-72.31926	336
+river junction va medical center	2	White River Junction VA Medical Center	3654	42.83049	-72.56786	336
+river khajts	1	River Heights	3658	41.7216	-111.82133	329
+river khills	1	River Hills	3647	43.17418	-87.92425	321
+river north	2	Grand River North	469	43.45947	-80.43193	338
+river oaks	0	River Oaks	3618	32.77707	-97.39446	389
+river osborne	0	River-Osborne	474	49.88023	-97.13939	340
+river ouks	1	River Oaks	3618	32.77707	-97.39446	389
+river park	0	River Park	3621	27.31421	-80.34727	372
+river park south	0	River Park South	474	49.81064	-97.10633	383
+river pilot	1	Rivière-Pilote	2145	14.48738	-60.90257	413
+river raisin settlement	1	Monroe	3644	41.91643	-83.39771	430
+river ridge	0	River Ridge	3625	29.9602	-90.21563	413
+river ridz	1	River Ridge	3625	29.9602	-90.21563	413
+river ridzh	1	River Ridge	3625	29.9602	-90.21563	413
+river road	0	River Road	3636	35.50683	-76.99078	364
+river roud	1	River Road	3636	35.50683	-76.99078	364
+river rouge	0	River Rouge	3644	42.27337	-83.13437	388
+river ruzh	1	River Rouge	3644	42.27337	-83.13437	388
+river sess	1	River Cess	1785	5.45683	-9.58167	356
+river shores	2	Indian River Shores	3621	27.7167	-80.38422	362
+	2	North River Shores	3621	27.21755	-80.26977	349
+river side	1	Riverside	3627	39.77978	-84.1241	440
+river south	2	Grand River South	469	43.45043	-80.40432	368
+river springs	0	River Springs	467	49.28333	-122.76667	337
+river turna	1	Turnasuyu	3511	40.975	37.991	338
+river vale	0	River Vale	3637	40.99538	-74.01208	398
+river valley	0	River Valley	2953	1.29606	103.83608	400
+	2	Miramichi River Valley	477	46.61496	-65.90167	330
+river vejl	1	River Vale	3637	40.99538	-74.01208	398
+river view	1	Valley	3617	32.81874	-85.17939	398
+river view park	0	River View Park	3639	40.39259	-75.95882	353
+river vju park	1	River View Park	3639	40.39259	-75.95882	353
+river west park	0	River West Park	474	49.86666	-97.31834	285
+river winfree	2	Old River-Winfree	3618	29.86828	-94.8327	311
+river woods	2	Deschutes River Woods	3665	43.99151	-121.35836	371
+rivera	0	Rivera	3671	-30.90534	-55.55076	493
+	0	Rivera	649	2.77717	-75.25642	436
+	1	Pico Rivera	3656	33.98307	-118.09673	481
+	2	Paterna de Rivera	947	36.52246	-5.86578	373
+	2	Almese-Rivera	1467	45.11915	7.40111	370
+	2	Guadalupe de Rivera	2286	20.60563	-101.46798	314
+	2	Colonia Morelos de Guadalupe de Rivera	2286	20.59556	-101.44833	306
+rivera beach	1	Riviera Beach	3626	39.16678	-76.50802	410
+rivera colon	2	H. Rivera Colon	2642	18.34773	-66.27378	338
+rivera ojo de agua	2	San Ignacio de Rivera (Ojo de Agua)	2286	20.55926	-101.46127	301
+riverbank	0	Riverbank	3656	37.73604	-120.93549	438
+riverbend	0	Riverbend	468	50.975	-114.01389	366
+	0	Riverbend	3663	47.46649	-121.75039	333
+rivercess	1	River Cess	1785	5.45683	-9.58167	356
+riverdale	0	Riverdale	3632	33.57261	-84.41326	420
+	0	Riverdale	3633	41.63337	-87.6331	413
+	0	Riverdale	3658	41.17689	-112.00383	394
+	0	Riverdale	3645	40.90056	-73.90639	366
+	0	Riverdale	3637	40.99399	-74.30348	363
+	0	Riverdale	3656	36.43106	-119.85958	350
+	0	Riverdale	468	53.54367	-113.47023	300
+	1	Glendale	3656	34.14251	-118.25508	530
+	1	Riverdale Park	3626	38.96344	-76.93164	386
+	2	East Riverdale	3626	38.958	-76.911	419
+	2	South Riverdale	469	43.64929	-79.33565	415
+	2	North Riverdale	469	43.672	-79.35126	378
+riverdale on hudson	1	Riverdale	3645	40.90056	-73.90639	366
+riverdale park	0	Riverdale Park	3626	38.96344	-76.93164	386
+	0	Riverdale Park	3656	37.61	-121.041	306
+riverdejl	1	Riverdale	3632	33.57261	-84.41326	420
+	1	Riverdale	3633	41.63337	-87.6331	413
+	1	Riverdale	3658	41.17689	-112.00383	394
+	1	Riverdale	3645	40.90056	-73.90639	366
+	1	Riverdale	3637	40.99399	-74.30348	363
+	1	Riverdale	3656	36.43106	-119.85958	350
+riverdejl park	1	Riverdale Park	3626	38.96344	-76.93164	386
+	1	Riverdale Park	3656	37.61	-121.041	306
+riveredge	1	River Edge	3637	40.92871	-74.03986	407
+riveredzh	1	River Edge	3637	40.92871	-74.03986	407
+riverehdzh	1	River Edge	3637	40.92871	-74.03986	407
+riverfront	2	Capitol Riverfront	3631	38.87796	-77.00314	428
+rivergaro	0	Rivergaro	1463	44.915	9.60443	358
+rivergrove	1	River Grove	3633	41.92586	-87.83589	401
+riverhead	0	Riverhead	3645	40.91704	-72.66204	412
+	0	Riverhead	2454	-36.75	174.6	357
+	1	Millburn	3637	40.72482	-74.30404	430
+riverhills	0	Riverhills	154	-27.55928	152.91106	330
+riveri	1	Rivery	1016	49.90328	2.32235	354
+riverie	2	Saint-Didier-sous-Riverie	1020	45.59627	4.6065	309
+riverkhed	1	Riverhead	3645	40.91704	-72.66204	412
+rivers	0	Rivers	474	50.03081	-100.24029	310
+	2	Two Rivers	3647	44.15388	-87.56925	405
+	2	Three Rivers	472	46.1845	-62.5679	390
+	2	Three Rivers	3644	41.94394	-85.63249	389
+	2	Twin Rivers	3637	40.264	-74.49126	387
+	2	Three Rivers	477	45.91178	-65.15228	360
+	2	Five Rivers	477	46.55684	-64.90456	353
+	2	Three Rivers	3665	43.82012	-121.46919	348
+	2	Three Rivers	3642	42.1812	-72.36064	346
+	2	Three Rivers	3656	36.43884	-118.90454	334
+	2	Three Rivers	3618	28.46027	-98.18251	330
+riversaida	1	Riverside	3656	33.95335	-117.39616	550
+riversaint	1	Riverside	3656	33.95335	-117.39616	550
+riversajd	1	Riverside	3656	33.95335	-117.39616	550
+	1	Riverside	3627	39.77978	-84.1241	440
+	1	Riverside	3633	41.83503	-87.82284	395
+	1	Riverside	3641	41.03371	-73.57818	393
+	1	Riverside	3626	39.47372	-76.24134	381	Harford County
+	1	Riverside	3626	39.17344	-76.88525	381	Howard County
+	1	Riverside	3626	39.27252	-76.60688	352	City of Baltimore
+	1	Riverside	3634	39.1775	-94.61301	350	Platte County
+	1	Riverside	3634	38.28672	-90.38012	347	Jefferson County
+	1	Riverside	3645	40.911	-72.655	347
+	1	Riverside	3617	33.60621	-86.20442	336
+	1	Riverside	3639	40.95536	-76.62885	328
+	1	Riverside	3648	41.47974	-91.58128	302
+riversayd	1	Riverside	3656	33.95335	-117.39616	550
+riversdal	1	Riversdale	3842	-34.09345	21.25725	429
+riversdale	0	Riversdale	3842	-34.09345	21.25725	429
+	0	Riversdale	1487	18.16586	-76.96417	361
+	0	Riversdale	473	52.12504	-106.67867	314
+riverside	0	Riverside	3656	33.95335	-117.39616	550
+	0	Riverside	3627	39.77978	-84.1241	440
+	0	Riverside	3633	41.83503	-87.82284	395
+	0	Riverside	3641	41.03371	-73.57818	393
+	0	Riverside	3626	39.47372	-76.24134	381	Harford County
+	0	Riverside	3626	39.17344	-76.88525	381	Howard County
+	0	Riverside	3626	39.27252	-76.60688	352	City of Baltimore
+	0	Riverside	3634	39.1775	-94.61301	350	Platte County
+	0	Riverside	157	-41.42105	147.05086	350
+	0	Riverside	3634	38.28672	-90.38012	347	Jefferson County
+	0	Riverside	3645	40.911	-72.655	347
+	0	Riverside	3617	33.60621	-86.20442	336
+	0	Riverside	3639	40.95536	-76.62885	328
+	0	Riverside	3648	41.47974	-91.58128	302
+	1	River Edge	3637	40.92871	-74.03986	407
+	1	Kohler	3647	43.73916	-87.78175	333	Sheboygan County
+	1	Marks	3635	34.25683	-90.27298	320
+	1	Barranco	2491	9.51984	-82.70424	315
+	2	Bangkok Riverside	3357	13.7549	100.51716	438
+	2	North Riverside	3633	41.84281	-87.82311	382
+	2	Barking Riverside	1038	51.52017	0.1158	370
+	2	Bonner-West Riverside	3664	46.87669	-113.88678	322
+riverside valley home gardens	1	Home Gardens	3656	33.87807	-117.52088	406
+riverstone	0	Riverstone	155	-33.68333	150.86667	356
+riverstone terraces	0	Riverstone Terraces	2456	-41.10827	175.0402	299
+riversul	0	Riversul	373	-23.82856	-49.4332	375
+riverton	0	Riverton	3658	40.52189	-111.9391	462
+	0	Riverton	3666	43.02496	-108.3801	404
+	0	Riverton	3663	47.48427	-122.29457	381
+	0	Riverton	3633	39.84422	-89.53954	354
+	0	Riverton	3637	40.0115	-75.01489	344
+	0	Riverton	151	-32.03468	115.89856	344
+	0	Riverton	2462	-46.35	168.01667	323
+rivertown	1	Portsmouth	3652	43.07704	-70.75766	433
+rivervale	0	Rivervale	151	-31.95546	115.91306	374
+riverview	0	Riverview	3621	27.86614	-82.32648	485
+	0	Riverview	477	46.05455	-64.81597	431
+	0	Riverview	3644	42.17421	-83.17937	409
+	0	Riverview	3634	38.27586	-93.06964	348	Morgan County
+	0	Riverview	3634	38.74783	-90.2115	345	Saint Louis County
+	0	Riverview	3620	39.0265	-75.51076	339
+	0	Riverview	474	49.86525	-97.12532	333
+	0	Riverview	155	-33.82465	151.16243	323
+	0	Riverview	154	-27.6	152.85	318
+	1	Riva	3626	38.95206	-76.57802	361
+	1	Essondale	467	49.22972	-122.81111	305
+	2	Mount Riverview	155	-33.73074	150.63532	317
+riverview gardens	1	Riverview	3634	38.74783	-90.2115	345	Saint Louis County
+rivervju	1	Riverview	3621	27.86614	-82.32648	485
+	1	Riverview	477	46.05455	-64.81597	431
+	1	Riverview	3644	42.17421	-83.17937	409
+	1	Riverview	3634	38.27586	-93.06964	348	Morgan County
+	1	Riverview	3634	38.74783	-90.2115	345	Saint Louis County
+	1	Riverview	3620	39.0265	-75.51076	339
+rivervuds	1	Riverwoods	3633	42.16753	-87.89701	356
+rivervuju	1	Riverview	3620	39.0265	-75.51076	339
+riverwood	0	Riverwood	155	-33.94725	151.04973	378
+	0	Riverwood	467	49.25579	-122.73579	366
+riverwoods	0	Riverwoods	3633	42.16753	-87.89701	356
+rivery	0	Rivery	1016	49.90328	2.32235	354
+rives	0	Rives	1020	45.35326	5.50084	378
+rives sur fure	1	Rives	1020	45.35326	5.50084	378
+rivesaltes	0	Rivesaltes	1027	42.76929	2.87378	395
+rivet	1	Meftah	837	36.6204	3.22248	461
+rivett	0	Rivett	158	-35.34709	149.0379	319
+rivi	1	Rieux-Volvestre	1027	43.25784	1.1964	333
+rivier zonder end	1	Riviersonderend	3842	-34.14981	19.91429	380
+riviera	0	Riviera	556	46.13085	8.71715	363
+	1	Riviera Beach	3621	26.77534	-80.0581	453
+	2	La Riviera	3656	38.56685	-121.3569	403
+	2	Clear Lake Riviera	3656	38.95406	-122.72082	349
+	2	Gardone Riviera	1466	45.62396	10.56682	332
+	2	Magnano in Riviera	1464	46.22369	13.19483	325
+	2	Carzago Riviera	1466	45.5244	10.46052	307
+	2	Cannero Riviera	1467	46.022	8.67933	297
+	2	Calvagese della Riviera	1466	45.53922	10.44605	287
+riviera beach	0	Riviera Beach	3621	26.77534	-80.0581	453
+	0	Riviera Beach	3626	39.16678	-76.50802	410
+riviera bich	1	Riviera Beach	3621	26.77534	-80.0581	453
+	1	Riviera Beach	3626	39.16678	-76.50802	410
+riviere	0	Rivière	1016	50.23316	2.692	307
+	0	Rivière	1015	43.67958	-1.15164	301
+	2	Petite Rivière	2235	-20.19551	57.44592	373
+	2	Saint-Clément-de-Rivière	1027	43.68333	3.83333	372
+	2	Grande-Riviere	470	48.40026	-64.50108	353
+	2	Pézilla-la-Rivière	1027	42.69488	2.77018	348
+	2	Tourville-la-Rivière	1023	49.32782	1.10551	337
+	2	Moisdon-la-Rivière	1021	47.62143	-1.37275	326
+	2	Villeneuve-de-Rivière	1027	43.12082	0.66626	319
+	2	Corneilla-la-Rivière	1027	42.69736	2.73007	319
+	2	Labarthe-Rivière	1027	43.08026	0.67178	310
+	2	Villeneuve-la-Rivière	1027	42.69376	2.8014	307
+	2	Saint-Pardoux-la-Rivière	1015	45.4944	0.74588	306
+	2	Saint-Joseph-de-Rivière	1020	45.37572	5.69643	305
+	2	Grande Rivière	1753	14.03252	-60.95331	305
+riviere bleue	0	Riviere-Bleue	470	47.43407	-69.04283	310
+riviere de corps	2	La Rivière-de-Corps	1018	48.2884	4.01947	350
+riviere de nippes	2	Petite Rivière de Nippes	1266	18.47611	-73.23495	326
+riviere des anguilles	0	Rivière des Anguilles	2236	-20.493	57.563	400
+riviere des prairies pointe auks trembles	1	Rivière-des-Prairies–Pointe-aux-Trembles	470	45.64064	-73.58463	506
+riviere des prairies pointe aux trembles	0	Rivière-des-Prairies–Pointe-aux-Trembles	470	45.64064	-73.58463	506
+riviere du loup	0	Rivière-du-Loup	470	47.82699	-69.54243	427
+riviere du nord	0	Rivière-du-Nord	477	47.72309	-65.1839	355
+	2	Grande Rivière du Nord	1264	19.57744	-72.16872	395
+riviere du post	1	Rivière du Poste	2236	-20.42417	57.56694	334
+riviere du poste	0	Rivière du Poste	2236	-20.42417	57.56694	334
+riviere du poste station	1	Rivière du Poste	2236	-20.42417	57.56694	334
+riviere du rempart	0	Rivière du Rempart	2234	-20.10306	57.68472	403
+riviere du sud	2	Saint-François-de-la-Rivière-du-Sud	470	46.88664	-70.71465	320
+riviere la paix	1	Peace River	468	56.23715	-117.29176	384
+riviere noire	1	Grande Rivière Noire	2235	-20.361	57.373	337
+riviere pilote	0	Rivière-Pilote	2145	14.48738	-60.90257	413
+riviere rouge	0	Rivière-Rouge	470	46.41679	-74.86596	367
+riviere saas	1	Rivière	1015	43.67958	-1.15164	301
+riviere saas et gourby	1	Rivière	1015	43.67958	-1.15164	301
+riviere saint sauveur	2	La Rivière-Saint-Sauveur	1023	49.40821	0.2703	322
+riviere salee	0	Rivière-Salée	2340	-22.23144	166.46421	354
+riviere seche	2	Bel Air Rivière Sèche	2237	-20.25777	57.74976	426
+riviere sud est	2	Grande Rivière Sud Est	2237	-20.289	57.784	339
+rivierenkwartier	0	Rivierenkwartier	2411	52.18914	5.97665	317
+rivieres	0	Rivières	1015	45.75311	0.36104	328
+	2	Trois-Rivières	470	46.34515	-72.5477	516
+	2	Les Rivières	470	46.81847	-71.272	459
+	2	Trois-Rivières	1113	15.97595	-61.64492	395
+	2	Vallée-des-Rivières	477	47.21512	-67.96074	363
+	2	Les Hautes-Rivières	1018	49.88595	4.84186	329
+riviersonderend	0	Riviersonderend	3842	-34.14981	19.91429	380
+riviethe de janvyi	1	Rio de Janeiro	377	-22.90642	-43.18223	683
+rivignan	1	Rivignano	1464	45.87575	13.0419	355
+rivignano	0	Rivignano	1464	45.87575	13.0419	355
+rivijera bich	1	Riviera Beach	3621	26.77534	-80.0581	453
+rivilla de barajas	0	Rivilla de Barajas	959	40.9021	-4.98836	100
+rivinusa	1	Ravanusa	1458	37.26659	13.96834	408
+rivipolli	1	Ripoll	964	42.20064	2.19033	404
+rivipullo	1	Ripoll	964	42.20064	2.19033	404
+rivis darcjan	1	Rive d'Arcano	1464	46.12722	13.03222	281
+rivisondoli	0	Rivisondoli	1471	41.87023	14.06671	282
+riviur	1	Revere	3642	42.40843	-71.01199	473
+riviyeri du reምፓri	1	Rivière du Rempart	2234	-20.10306	57.68472	403
+rivjer di lu	1	Rivière-du-Loup	470	47.82699	-69.54243	427
+rivjer ruzh	1	Rivière-Rouge	470	46.41679	-74.86596	367
+rivne	0	Rivne	3602	50.62036	26.23695	539
+	0	Rivne	3600	48.24274	31.75808	372
+	0	Rivne	3591	46.01753	29.1398	318
+	0	Rivne	3604	51.2359	23.8156	100
+	1	Serne	3599	48.36489	22.4484	330
+	1	Rovnoye	3586	45.35134	34.3523	315
+rivne selo	1	Ravno Selo	2776	45.44967	19.62097	355
+rivno	1	Rivne	3602	50.62036	26.23695	539
+rivoche	1	Racaka	609	31.4	96.51667	100
+rivodutri	0	Rivodutri	1469	42.51684	12.85595	238
+rivoire	2	Haute-Rivoire	1020	45.71559	4.39633	310
+rivoli	0	Rivoli	1467	45.07073	7.51465	469
+rivoli torinese	1	Rivoli	1467	45.07073	7.51465	469
+rivoli veronese	0	Rivoli Veronese	1462	45.57249	10.81178	280
+rivolta	1	Rivolta d'Adda	1466	45.46962	9.51251	386
+rivolta dada	1	Rivolta d'Adda	1466	45.46962	9.51251	386
+rivolta dadda	0	Rivolta d'Adda	1466	45.46962	9.51251	386
+rivoni	0	Rivoni	3846	-24.7375	31.0298	316
+rivotorto	0	Rivotorto	1475	43.04406	12.62069	316
+rivroe	1	Rivery	1016	49.90328	2.32235	354
+rivulus angularis	1	Corner Brook	476	48.95001	-57.95202	429
+rivulus dominarum	1	Baia Mare	2771	47.65729	23.56808	504
+rivungo	0	Rivungo	95	-16.33422	22.03579	100
+rivur khajts	1	River Heights	3658	41.7216	-111.82133	329
+rivurbank	1	Riverbank	3656	37.73604	-120.93549	438
+rivurdejl	1	Riverdale	3658	41.17689	-112.00383	394
+rivursajd	1	Riverside	3656	33.95335	-117.39616	550
+rivurtun	1	Riverton	3658	40.52189	-111.9391	462
+	1	Riverton	3666	43.02496	-108.3801	404
+riw	1	Riverton	3666	43.02496	-108.3801	404
+riwne	1	Rivne	3602	50.62036	26.23695	539
+riwoche	1	Racaka	609	31.4	96.51667	100
+riwoqe	1	Racaka	609	31.4	96.51667	100
+rix	1	Riga	1852	56.946	24.10589	617
+rixensart	0	Rixensart	256	50.71229	4.52529	433
+rixensart genval	1	Genval	256	50.72162	4.49375	392
+rixensart rosieres	1	Rosières	256	50.73097	4.54473	334
+rixheim	0	Rixheim	1018	47.7497	7.40203	413
+rixs mills	1	Ripley	3627	38.74563	-83.84492	324
+rixtel	2	Aarle-Rixtel	2412	51.50976	5.63839	371
+riy	1	Mukalla	3803	14.54248	49.12424	577
+riyad	1	Riyadh	2874	24.68773	46.72185	692
+	2	Ar Riyāḑ	920	31.24193	30.94504	438
+	2	Ar Riyāḑ	1401	35.26964	43.91067	100
+riyad al khabra	0	Riyāḑ al Khabrā’	2867	26.06672	43.55344	441
+riyadh	0	Riyadh	2874	24.68773	46.72185	692
+	0	Riyadh	2919	15.5834	32.5677	100
+	1	Ar Riyāḑ	1401	35.26964	43.91067	100
+riyeh	1	Reyeh	1418	35.48429	51.15711	319
+riyo ግranide	1	Río Grande	135	-53.78773	-67.70975	472
+	1	Río Grande	2606	18.38023	-65.83127	413
+riyobaምba	1	Riobamba	877	-1.66506	-78.65887	542
+riyom	0	Riyom	2364	9.63681	8.75694	100
+riyzipere	1	Riisipere	899	59.11417	24.31056	303
+riz	0	Rīz	1440	28.0525	52.0725	352
+	1	Rizhao	622	35.41414	119.52908	582
+	1	Zarrīn Shahr	1428	32.39057	51.37654	475
+	1	Pārīz	1439	29.87214	55.74964	390
+riz ab	1	Shahrak-e Emam	1441	28.85262	55.01557	359
+riz e lanjan	1	Zarrīn Shahr	1428	32.39057	51.37654	475
+riz oranzhis	1	Ris-Orangis	1024	48.6511	2.41406	440
+riza	1	Rize	3528	41.02083	40.52194	508
+	1	Riesa	745	51.30777	13.29168	447
+rizaiyeh	1	Orūmīyeh	1422	37.55274	45.07605	576
+rizal	0	Rizal	2549	15.7118	121.1061	442
+	0	Rizal	2559	12.97722	123.91417	388	12.98° N 123.91° E
+	0	Rizal	2557	14.10944	121.3936	370	Province of Laguna
+	0	Rizal	2546	11.17639	124.57944	358
+	0	Rizal	2547	10.8807	123.4178	358	Province of Negros Occidental
+	0	Rizal	2557	13.95	122.28333	346	Province of Quezon
+	0	Rizal	2555	16.71861	121.55528	345	Province of Isabela
+	0	Rizal	2557	13.8765	121.159	345	Province of Batangas
+	0	Rizal	2561	8.92917	125.39861	345	Province of Agusan del Norte
+	0	Rizal	2559	12.8864	124.1343	344	12.89° N 124.13° E
+	0	Rizal	2561	9.7804	125.4643	344	Province of Surigao del Norte
+	0	Rizal	2547	10.68333	122.63333	339	Province of Guimaras
+	0	Rizal	2547	11.4454	122.8607	334	Province of Capiz
+	0	Rizal	2555	17.8486	121.3466	100	Province of Cagayan
+	0	Rizal	2553	12.46667	120.96667	100
+	1	Jose Rizal	2553	8.87722	117.50415	477
+	1	Liwan	2560	17.5191	121.632	372
+rizam	2	Umm ar Rizam	1871	32.53332	23.00904	394
+rizaralda	1	Risaralda	651	5.16436	-75.76686	373
+rizdvjanka	1	Syvaske	3610	46.38503	34.54683	363
+rize	0	Rize	3528	41.02083	40.52194	508
+rizebi	1	Rieseby	756	54.5414	9.81689	341
+rizeh	1	Rize	3528	41.02083	40.52194	508
+	2	Mashhad Rīzeh	1427	34.7922	60.505	400
+rizel	1	Rizal	2549	15.7118	121.1061	442
+	1	Riesel	3618	31.47489	-96.92333	301
+rizenska provincie	1	Rize	3528	41.02083	40.52194	508
+rizerv	1	Reserve	3625	30.05381	-90.55175	399
+	1	Reserve	3657	33.71311	-108.75784	245
+rizeshoው	1	Rzeszów	2573	50.04132	21.99901	530
+rizgari	1	Ibrāhīm al Khalīl	1398	37.13963	42.56995	100
+rizhao	0	Rizhao	622	35.41414	119.52908	582
+rizhao shi	1	Rizhao	622	35.41414	119.52908	582
+rizhskoye vzmorye	1	Jūrmala	1863	56.968	23.77038	472
+rizhuang	0	Rizhuang	622	36.95083	120.38306	464
+riziconum	1	Rizziconi	1456	38.40994	15.95974	361
+rizipere	1	Riisipere	899	59.11417	24.31056	303
+rizkij kvartal	1	Riga Quarter	3606	51.52807	30.75288	288
+rizo	0	Rizó	1132	40.73331	22.13674	305
+rizo de oro	0	Rizo de Oro	2274	15.97075	-92.48283	316
+	2	Nueva Tenochtitlán (Rizo de Oro)	2274	16.47639	-94.08056	322
+rizokarpaso	0	Rizokárpaso	723	35.59719	34.37916	372
+rizokarpason	1	Rizokárpaso	723	35.59719	34.37916	372
+rizokarpasso	1	Rizokárpaso	723	35.59719	34.37916	372
+rizomata	0	Rizómata	1132	40.35061	22.21079	307
+rizomilos	1	Rizómylos	1126	39.42763	22.74717	317
+rizomylos	0	Rizómylos	1126	39.42763	22.74717	317
+rizon	1	Rizó	1132	40.73331	22.13674	305
+rizos de la joya rizos del saucillo	0	Rizos de la Joya (Rizos del Saucillo)	2286	21.14861	-101.76194	343
+rizos del saucillo	2	Rizos de la Joya (Rizos del Saucillo)	2286	21.14861	-101.76194	343
+rizounta	1	Rize	3528	41.02083	40.52194	508
+rizovon	1	Rizó	1132	40.73331	22.13674	305
+rizum lindkholm	1	Risum-Lindholm	756	54.75802	8.86906	356
+rizvand	1	Reẕvānshahr	1421	37.54947	49.13736	429
+rizwan	1	Reẕvān	1443	27.5738	56.0755	371
+rizwand	1	Reẕvānshahr	1421	37.54947	49.13736	429
+rizza	2	Isola Rizza	1462	45.29228	11.199	338
+rizzardi	2	Cassina Rizzardi	1466	45.75228	9.02454	341
+rizziconi	0	Rizziconi	1456	38.40994	15.95974	361
+rizzicuni	1	Rizziconi	1456	38.40994	15.95974	361
+rizztconi	1	Rizziconi	1456	38.40994	15.95974	361
+rizzuto	2	Isola di Capo Rizzuto	1456	38.95844	17.09242	404
+	2	Capo Rizzuto	1456	38.90412	17.09872	302
+riዝ	1	Rize	3528	41.02083	40.52194	508
+rja	1	Rajamahendravaram	1371	17.00517	81.77784	558
+rjaakkjulja	1	Rääkkylä	997	62.31667	29.61667	327
+rjabovo	1	Ryabovo	2826	59.4	31.13333	352
+rjajsk	1	Ryazhsk	2779	53.70588	40.08045	434
+rjantek	1	Riantec	1022	47.71167	-3.31005	370
+rjapina	1	Räpina	907	58.09806	27.46361	332
+rjasan	1	Ryazan’	2779	54.62696	39.70415	573
+rjaschsk	1	Ryazhsk	2779	53.70588	40.08045	434
+rjashiv	1	Rzeszów	2573	50.04132	21.99901	530
+rjaske	1	Riaske	3595	49.18263	34.91201	308
+rjasskoe	1	Riaske	3595	49.18263	34.91201	308
+rjavinti	1	Rzhavyntsi	3609	48.50659	26.07725	349
+rjavyntsi	1	Rzhavyntsi	3609	48.50659	26.07725	349
+rjawau spanktown	1	Rahway	3637	40.60816	-74.27765	447
+rjazan	1	Ryazan’	2779	54.62696	39.70415	573
+rjazanj	1	Ryazan’	2779	54.62696	39.70415	573
+rjazanska	1	Ryazanskaya	2821	44.95528	39.58894	371
+rjazanskaja	1	Ryazanskaya	2821	44.95528	39.58894	371
+rjazanskij	1	Ryazanskiy	2782	55.73333	37.76667	470
+rjazhsk	1	Ryazhsk	2779	53.70588	40.08045	434
+rjazjsk	1	Ryazhsk	2779	53.70588	40.08045	434
+rjazsk	1	Ryazhsk	2779	53.70588	40.08045	434
+rjb	1	Rājbirāj	2437	26.53968	86.74796	484
+rjeshov	1	Rzeszów	2573	50.04132	21.99901	530
+rjeutov	1	Reutov	2788	55.76273	37.86303	489
+rjeutow	1	Reutov	2788	55.76273	37.86303	489
+rjev	1	Rzhev	2777	56.26289	34.3289	479
+rjh	1	Rajshahi	252	24.374	88.60114	588
+rjk	1	Rijeka	1252	45.32673	14.44241	503
+	1	Krk	1252	45.02744	14.57542	360
+rjl	1	Logroño	961	42.46615	-2.45115	518
+rjn	1	Rafsanjān	1439	30.4067	55.9939	517
+rjo	1	Rioz	1025	47.42521	6.06598	320
+rjoc	1	Rötz	747	49.34316	12.52963	355
+rjodelzee	1	Rödelsee	747	49.7284	10.2436	319
+rjodental	1	Rödental	747	50.29516	11.04122	414
+rjodingkhauzen	1	Rödinghausen	751	52.25	8.48333	400
+rjodvig	1	Rødvig	767	55.2554	12.37936	325
+rjofingen	1	Röfingen	747	48.42442	10.44268	308
+rjol	1	Rœulx	1016	50.3	3.33333	355
+rjolbakh	1	Röllbach	747	49.77306	9.24611	324
+rjom	1	Rieumes	1027	43.41231	1.11763	348
+rjom e montan	1	Riom-ès-Montagnes	1020	45.28206	2.65973	346
+rjomersvil	1	Römerswil	548	47.16881	8.24528	328
+rjomkhild	1	Römhild	744	50.39639	10.53889	328
+rjon	1	Rions	1015	44.66385	-0.35221	320
+rjonne	1	Rønne	769	55.10091	14.70664	414
+rjormos	1	Röhrmoos	747	48.32966	11.44672	379
+rjornbakh	1	Röhrnbach	747	48.73859	13.52271	366
+rjort	1	Rheurdt	751	51.46667	6.46667	382
+rjorus	1	Røros	2429	62.57468	11.3842	375
+rjorvik	1	Rørvik	2429	64.86201	11.23734	342
+rjoshenc	1	Röschenz	539	47.42366	7.48024	325
+rjoslau	1	Röslau	747	50.08333	11.98333	338
+rjosrat	1	Rösrath	751	50.89559	7.18175	443
+rjota	1	Rötha	745	51.19783	12.41447	362
+rjotenbakh	1	Röthenbach	747	47.62303	9.97387	325
+rjotenbakh an der pegnic	1	Röthenbach an der Pegnitz	747	49.48301	11.24116	409
+rjotgen	1	Roetgen	751	50.65	6.2	391
+rjotgesbjuttel	1	Rötgesbüttel	754	52.41651	10.53313	335
+rjotlajn	1	Röthlein	747	49.98333	10.21667	369
+rjottingen	1	Röttingen	747	49.50969	9.97082	323
+rjoukkja	1	Röykkä	989	60.48767	24.64937	321
+rjov	1	Rzhev	2777	56.26289	34.3289	479
+rjoverskhagen	1	Rövershagen	750	54.17668	12.24276	340
+rju sjur mozel	1	Rupt-sur-Moselle	1018	47.92271	6.66291	357
+rjudebjok	1	Rydebäck	2932	55.96667	12.76667	377
+rjudesgajm am rajn	1	Rüdesheim am Rhein	746	49.9789	7.92442	400
+rjudeskhajm	1	Rüdesheim	749	49.84546	7.81452	338
+rjudeskhajm am rajn	1	Rüdesheim am Rhein	746	49.9789	7.92442	400
+rjudeskhajm na rejne	1	Rüdesheim am Rhein	746	49.9789	7.92442	400
+rjudnic	1	Rüdnitz	753	52.72137	13.62502	328
+rjueggisberg	1	Rüeggisberg	540	46.82216	7.4389	329
+rjuehggisberg	1	Rüeggisberg	540	46.82216	7.4389	329
+rjuehj malmezon	1	Rueil-Malmaison	1024	48.8765	2.18967	488
+rjuehl sjur tuvr	1	Ruelle-sur-Touvre	1015	45.67976	0.22925	388
+rjuehn	1	Rühen	754	52.4856	10.88642	365
+rjuej malmezon	1	Rueil-Malmaison	1024	48.8765	2.18967	488
+rjuel sjur tuvr	1	Ruelle-sur-Touvre	1015	45.67976	0.22925	388
+rjufisk	1	Rufisque	3197	14.71542	-17.27334	547
+rjugasaki	1	Ryūgasaki	1521	35.9	140.18333	493
+rjugge	1	Rygge	2432	59.37762	10.75034	341
+rjugl	1	Rugles	1023	48.82212	0.70979	343
+rjugland	1	Rügland	747	49.4	10.58333	310
+rjukan	0	Rjukan	2430	59.87891	8.59411	355
+rjum	1	Rumes	256	50.5545	3.30535	369
+rjumbeke	1	Rumbeke	255	50.93248	3.16716	415
+rjumengem	1	Ruminghem	1016	50.85922	2.15838	308
+rjumii an kambrezi	1	Rumilly-en-Cambrésis	1016	50.12691	3.21874	319
+rjumjattjulja	1	Rymättylä	987	60.37658	21.94184	330
+rjumlang	1	Rümlang	543	47.45041	8.52993	371
+rjummelskhajm	1	Rümmelsheim	749	49.93307	7.85977	316
+rjummingen	1	Rümmingen	748	47.6412	7.64198	318
+rjupelmonde	1	Rupelmonde	255	51.12931	4.29434	350
+rjusheg	1	Rüschegg	540	46.77977	7.39167	323

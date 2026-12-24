@@ -1,0 +1,1329 @@
+#9b12d0181f73
+ku cheng	1	Gucheng Chengguanzhen	625	32.26604	111.63476	487
+	1	Guxian	622	36.7341	120.22558	465
+	1	Zhengkou	627	37.34986	115.9574	100
+	1	Yutai	622	35.00337	116.64503	100
+ku cheng hsien	1	Gucheng Chengguanzhen	625	32.26604	111.63476	487
+ku chi	1	Củ Chi	3746	10.97333	106.49325	488
+ku chi ku	1	Tahe	638	52.32148	124.69761	478
+ku chia chen	1	Gucun	628	31.34933	121.39341	538
+ku chiu	1	Gejiu	610	23.36085	103.15372	513
+ku chiu chhi	1	Quzhou	629	28.95944	118.86861	596
+ku erh chi	1	Jiagedaqi	636	50.41667	124.11667	514
+ku erh ko la wu su	1	Wusu	611	44.43105	84.67623	486
+ku erh le	1	Korla	611	41.76055	86.15231	574
+ku erh lo	1	Korla	611	41.76055	86.15231	574
+ku erh lo chen	1	Korla	611	41.76055	86.15231	574
+ku erh lo hsien	1	Korla	611	41.76055	86.15231	574
+ku erh lo she chih chu	1	Korla	611	41.76055	86.15231	574
+ku fen	1	Gufeng	626	26.90833	118.98194	397
+ku fen chen	1	Gufeng	626	26.90833	118.98194	397
+ku feng chen	1	Gufeng	626	26.90833	118.98194	397
+ku hsi	1	Guxi	624	30.33026	105.87208	454
+ku hsia	1	Gufeng	626	26.90833	118.98194	397
+ku hsien	1	Guxian	622	36.7341	120.22558	465
+	1	Yueyang	620	36.2896	111.91454	100
+ku huang lung fu	1	Nong’an	639	44.4261	125.16791	100
+ku i	1	Sanjiang	633	25.78818	109.60929	100
+ku i chen	1	Sanjiang	633	25.78818	109.60929	100
+ku kaeo	0	Ku Kaeo	3352	17.17214	103.15303	100
+ku lang	1	Gulang	613	37.46657	102.89428	100
+ku lang hsien	1	Gulang	613	37.46657	102.89428	100
+ku lao pei	1	Gulaobei	625	30.51941	111.42664	100
+ku lar gyi su	1	Kalagyisu	2102	16.88268	96.0304	417
+ku lieh pai sa ho lin	1	Dzegstey	2122	47.66805	102.54999	100
+ku lien	1	Gulian	638	52.95186	122.34126	319
+ku lin	1	Gulin	614	28.04223	105.81038	507
+ku lin hsien	1	Gulin	614	28.04223	105.81038	507
+ku lo	1	Miluo	623	28.80798	113.06896	100
+ku lu chi	1	Jiagedaqi	636	50.41667	124.11667	514
+ku lun	1	Ulan Bator	2131	47.90771	106.88324	623
+	1	Kulun	636	42.73056	121.77556	100
+ku lun chen	1	Kulun	636	42.73056	121.77556	100
+ku lun chi	1	Kulun	636	42.73056	121.77556	100
+ku lun chieh	1	Kulun	636	42.73056	121.77556	100
+ku ma	1	Guma	611	37.59929	78.27545	100
+ku man	1	Guma	611	37.59929	78.27545	100
+ku mu	1	Hom	611	48.56472	87.42056	332
+ku pei	1	Gupi	615	34.11389	117.88278	469
+ku pei chen	1	Gupi	615	34.11389	117.88278	469
+ku pei chou	1	Gupi	615	34.11389	117.88278	469
+ku shih	1	Gushi Chengguanzhen	619	32.16208	115.66989	100
+ku shih hsien	1	Gushi Chengguanzhen	619	32.16208	115.66989	100
+ku sung	1	Gusong	614	28.3133	105.2377	494
+ku sung hsien	1	Gusong	614	28.3133	105.2377	494
+ku tien	1	Gutian	626	26.58701	118.73581	100
+ku tien hsien	1	Gutian	626	26.58701	118.73581	100
+ku tien hsien cheng	1	Gutian	626	26.58701	118.73581	100
+ku ting	1	Yutai	622	35.00337	116.64503	100
+ku ting chen	1	Yutai	622	35.00337	116.64503	100
+ku tsing fu	1	Qujing	610	25.48333	103.78333	615
+ku tun	1	Jianjun	621	34.69139	108.13972	100
+ku tung	1	Gudong	610	25.34165	98.48297	466
+ku tung chieh	1	Gudong	610	25.34165	98.48297	466
+ku tung kai	1	Gudong	610	25.34165	98.48297	466
+ku yang	1	Jinshan	636	41.03349	110.05205	100	Baotou Shi
+ku yang cheng kuan chen	1	Jinshan	636	41.03349	110.05205	100	Baotou Shi
+ku yang hsien	1	Jinshan	636	41.03349	110.05205	100	Baotou Shi
+ku yangdok	1	Sangsŏng-ni	1661	39.16944	126.88556	400
+ku yeh	1	Guye	627	39.74083	118.45069	462
+ku yu shu	1	Yushu	639	44.82751	126.54063	510
+ku yuan	1	Guyuan	632	36.00667	106.28083	561
+	1	Pingdingbu	627	41.66528	115.69778	100
+ku yuan hsien	1	Guyuan	632	36.00667	106.28083	561
+kua	1	Kuantan	2300	3.8077	103.326	574
+	1	Cúa	3728	10.16245	-66.88248	526
+kua cheng tzu	1	Changchun	639	43.88	125.32278	676
+kua kuame krou	1	Kouakouamékrou	575	7.26087	-3.05376	346
+kua la fore	1	Coye-la-Forêt	1016	49.14233	2.47038	359
+kua loc	1	Thái Bình	3768	20.45	106.34002	472
+kua rao	1	Hòa Bình	3737	19.26393	104.47232	100
+kuacjok	0	Kuacjok	3243	8.30278	27.98	489
+kuadrilja de dolores	1	Cuadrilla de Dolores	2269	19.14	-100.06944	309
+kuadrilja viekha	1	Cuadrilla Vieja	2269	19.51205	-99.98692	301
+kuadzhok	1	Kuacjok	3243	8.30278	27.98	489
+kuagramanmarash	1	Kahramanmaraş	3481	37.5847	36.92641	559
+kuah	0	Kuah	2299	6.32649	99.8432	448
+kuai huo ku	1	Happy Valley	1208	22.26912	114.18619	412
+kuaian	0	Kuai’an	626	26.03417	119.41639	348
+kuajnsi	1	Quincy	3642	42.25288	-71.00227	497
+kuajok	1	Kuacjok	3243	8.30278	27.98	489
+kuakh	1	Kuah	2299	6.32649	99.8432	448
+kuakhinikuilapa	1	Cuajinicuilapa	2270	16.47102	-98.41388	401
+kuakhoga fols	1	Cuyahoga Falls	3627	41.13394	-81.48456	469
+kuakini	0	Kuakini	3667	21.32129	-157.85567	331
+kuaknopalan	1	Cuacnopalan	2272	18.81758	-97.51116	393
+kuaksokspan	1	Cuaxoxpan	2272	19.80806	-97.34583	316
+kuaksomulko	1	Cuaxomulco	2282	19.35264	-98.0967	344
+kuaksukspa	1	Cuaxuxpa	2272	18.46211	-97.03556	325
+kuakuila	1	Cuacuila	2272	20.17205	-98.0315	349
+kuala balah	1	Kampung Kuala Balah	2308	5.41667	101.91667	401
+kuala baram	0	Kuala Baram	2309	4.5855	113.98974	342
+kuala baru	0	Kuala Baru	1290	2.24731	97.78697	100
+kuala baru sungai	0	Kuala Baru Sungai	1290	2.40779	97.74047	100
+kuala belait	0	Kuala Belait	343	4.58361	114.2312	449
+kuala belajt	1	Kuala Belait	343	4.58361	114.2312	449
+kuala besut	0	Kuala Besut	2304	5.83303	102.55514	338
+	1	Kampung Kuala Besut	2304	5.83297	102.55061	338
+kuala bhee	0	Kuala Bhee	1290	4.3855	96.0471	100
+kuala bintang	0	Kuala Bintang	1290	4.575	96.96282	100
+kuala cenake	1	Kuala Cenaku	1316	-0.47084	102.68268	385
+kuala cenaku	0	Kuala Cenaku	1316	-0.47084	102.68268	385
+kuala dungun	1	Dungun	2304	4.775	103.4162	454
+kuala endau	1	Padang Endau	2303	2.65568	103.61504	416
+kuala geris	0	Kuala Geris	2308	5.38333	102.06667	330
+kuala gris	1	Kuala Geris	2308	5.38333	102.06667	330
+kuala gula	1	Kampung Gula	2301	4.93333	100.46667	326
+kuala kangsa	1	Kuala Kangsar	2301	4.76667	100.93333	459
+kuala kangsar	0	Kuala Kangsar	2301	4.76667	100.93333	459
+kuala kangsaro apskritis	1	Kuala Kangsar	2301	4.76667	100.93333	459
+kuala kedah	0	Kuala Kedah	2299	6.1	100.3	428
+kuala kedakh	1	Kuala Kedah	2299	6.1	100.3	428
+kuala kelawang	1	Kuala Klawang	2310	2.9395	102.0704	352
+kuala kerai	1	Kuala Krai	2308	5.5313	102.19925	502
+kuala kerteh	1	Kertih	2304	4.5141	103.4483	439
+kuala ketil	0	Kuala Ketil	2299	5.6	100.65	428
+kuala klawang	0	Kuala Klawang	2310	2.9395	102.0704	352
+kuala krai	0	Kuala Krai	2308	5.5313	102.19925	502
+kuala krail	1	Kuala Krai	2308	5.5313	102.19925	502
+kuala kuantan	1	Kuantan	2300	3.8077	103.326	574
+kuala kuatan	1	Kuantan	2300	3.8077	103.326	574
+kuala kubu	1	Kuala Kubu Baharu	2302	3.5638	101.6581	529
+kuala kubu baharu	0	Kuala Kubu Baharu	2302	3.5638	101.6581	529
+kuala kubu bahru	1	Kuala Kubu Baharu	2302	3.5638	101.6581	529
+kuala kubu bakharu	1	Kuala Kubu Baharu	2302	3.5638	101.6581	529
+kuala kubu baru	1	Kuala Kubu Baharu	2302	3.5638	101.6581	529
+kuala kubu bharu	1	Kuala Kubu Baharu	2302	3.5638	101.6581	529
+kuala kura	1	Kuala Kurau	2301	5.01821	100.42824	449
+kuala kurau	0	Kuala Kurau	2301	5.01821	100.42824	449
+kuala lebir	1	Kuala Krai	2308	5.5313	102.19925	502
+kuala linggi	1	Kampung Kuala Linggi	2311	2.38527	101.97311	344
+kuala lipis	0	Kuala Lipis	2300	4.1842	102.0468	419
+	1	Kuala Pilah	2310	2.7389	102.2487	429
+kuala lumpor	1	Kuala Lumpur	2312	3.1412	101.68653	646
+kuala lumpur	0	Kuala Lumpur	2312	3.1412	101.68653	646
+kuala lumpuro	1	Kuala Lumpur	2312	3.1412	101.68653	646
+kuala marang	1	Marang	2304	5.2056	103.2059	433
+kuala matu	1	Kampung Kuala Matu	2309	2.71667	111.46667	339
+kuala muda	1	Kampung Kuala Muda	2305	5.5744	100.33984	366
+	2	Kota Kuala Muda	2299	5.58822	100.37085	574
+kuala nerang	0	Kuala Nerang	2299	6.25844	100.61264	389
+kuala nerus	0	Kuala Nerus	2304	5.37293	103.02053	497
+kuala pahang	0	Kuala Pahang	2300	3.5321	103.4619	410
+kuala pegang	0	Kuala Pegang	2299	5.63623	100.80913	339
+kuala pembuang	0	Kuala Pembuang	1321	-3.39228	112.55049	100
+kuala penyu	0	Kuala Penyu	2306	5.5714	115.5984	438
+kuala pergau	1	Dabong	2308	5.37676	102.00968	349
+kuala periang	1	Kuala Teriang	2299	6.36377	99.71532	348
+kuala perlis	0	Kuala Perlis	2313	6.4	100.13333	414
+kuala peyu	1	Kuala Penyu	2306	5.5714	115.5984	438
+kuala pilah	0	Kuala Pilah	2310	2.7389	102.2487	429
+kuala rompin	0	Kuala Rompin	2300	2.81667	103.48333	402
+kuala sanglang	0	Kuala Sanglang	2299	6.26116	100.19644	327
+kuala selama	2	Kampung Kuala Selama	2299	5.23816	100.68297	321
+kuala selangor	0	Kuala Selangor	2302	3.35	101.25	475
+kuala sepetang	1	Kampung Kuala Sepetang	2301	4.5429	100.6597	311
+kuala sungai baharu	1	Kuala Sungai Baru	2311	2.3594	102.0353	409
+kuala sungai baru	0	Kuala Sungai Baru	2311	2.3594	102.0353	409
+kuala terenganu	1	Kuala Terengganu	2304	5.3302	103.1408	563
+kuala terengganu	0	Kuala Terengganu	2304	5.3302	103.1408	563
+kuala teriang	0	Kuala Teriang	2299	6.36377	99.71532	348
+kuala trenganu	1	Kuala Terengganu	2304	5.3302	103.1408	563
+kuala trengganu	1	Kuala Terengganu	2304	5.3302	103.1408	563
+kuala tua	1	Kuala Tuha	1290	4.05927	96.24452	100
+kuala tuha	0	Kuala Tuha	1290	4.05927	96.24452	100
+kuala tungkal	0	Kuala Tungkal	1324	-0.81623	103.46111	453
+kualabee	1	Kuala Bhee	1290	4.3855	96.0471	100
+kualabhee	1	Kuala Bhee	1290	4.3855	96.0471	100
+kualacenako	1	Kuala Cenaku	1316	-0.47084	102.68268	385
+kualacenaku	1	Kuala Cenaku	1316	-0.47084	102.68268	385
+kualae lumpur	1	Kuala Lumpur	2312	3.1412	101.68653	646
+kualak	1	Cualác	2270	17.74311	-98.66021	326
+kualakangsara	1	Kuala Kangsar	2301	4.76667	100.93333	459
+kualakapuas	0	Kualakapuas	1321	-3.00913	114.38759	455
+kualalumpura	1	Kuala Lumpur	2312	3.1412	101.68653	646
+kualapembuang	1	Kuala Pembuang	1321	-3.39228	112.55049	100
+kualapuu	0	Kualapu‘u	3667	21.15306	-157.03677	331
+kualatjenako	1	Kuala Cenaku	1316	-0.47084	102.68268	385
+kualatjenaku	1	Kuala Cenaku	1316	-0.47084	102.68268	385
+kualatungkal	1	Kuala Tungkal	1324	-0.81623	103.46111	453
+kualedzhik	1	Kalecik	3478	40.09722	33.40833	411
+kualla merang	1	Marang	2304	5.2056	103.2059	433
+kualok	1	Kola	2812	68.88138	33.01769	403
+kuamila	1	Quamila	2272	20.16632	-97.91855	305
+kuamio	1	Cuamio	2294	20.03322	-101.14993	334
+kuan	1	Kuah	2299	6.32649	99.8432	448
+	1	Guancheng	622	36.48031	115.4351	100
+kuan ba	1	Quận Ba	3746	10.77494	106.68628	534
+kuan bon	1	Quận Bốn	3746	10.76684	106.70574	530
+kuan chieh	1	Huadian	639	42.97213	126.74107	514
+kuan chieng	1	Kuancheng	627	40.60708	118.4849	100
+kuan chuang	1	Guanzhuang	622	36.26333	119.19389	471
+kuan hsien	1	Guancheng	622	36.48031	115.4351	100
+kuan hsien cheng	1	Guancheng	622	36.48031	115.4351	100
+kuan hu	1	Guanhu	615	34.42528	117.99528	499
+kuan hu chen	1	Guanhu	615	34.42528	117.99528	499
+kuan muoi	1	Quận Mười	3746	10.76823	106.66632	560
+kuan muoi mot	1	Quận Mười Một	3746	10.76383	106.64355	552
+kuan nam	1	Quận Năm	3746	10.75567	106.66745	527
+kuan sau	1	Quận Sáu	3746	10.7468	106.64903	543
+kuan shan	1	Guanshan	3551	23.04778	121.16278	391
+kuan shan chen	1	Guanshan	3551	23.04778	121.16278	391
+kuan tang	1	Kwun Tong	1203	22.31184	114.22176	422
+kuan tao	1	Guantao	627	36.5405	115.28132	100
+kuan tien	1	Kuandian	631	40.72861	124.78472	485
+kuan tien chen	1	Kuandian	631	40.72861	124.78472	485
+kuan tien hsien	1	Kuandian	631	40.72861	124.78472	485
+kuan ting	1	Guanting	613	33.81652	104.53227	400
+kuan tou	1	Guantou	626	26.13593	119.56162	376
+kuan tsun	1	Togrog Ul	636	40.7867	113.205	100
+kuan tu	1	Guandu	624	30.95589	109.84697	463	30.96° N 109.85° E
+	1	Guandu	624	30.08101	106.42897	440	30.08° N 106.43° E
+	1	Guandu	616	28.56833	106.10255	332
+kuan tu chang	1	Guandu	616	28.56833	106.10255	332
+kuan yang	1	Guanyang	633	25.4916	111.15541	100
+kuan yang chen	1	Guanyang	633	25.4916	111.15541	100
+kuan yang hsien	1	Guanyang	633	25.4916	111.15541	100
+kuan yin chen	1	Guanyin	614	29.09926	104.39416	480
+kuan yuan	1	Guangyuan	614	32.44201	105.823	571
+kuan yun	1	Yishan	615	34.29944	119.25417	100
+kuan yun hsien	1	Yishan	615	34.29944	119.25417	100
+kuan zuk tinkh	1	Quận Đức Thịnh	3772	10.30989	105.73855	512
+kuanakakstitlan	1	Cuanacaxtitlán	2270	16.79957	-98.63973	350
+kuanakho	1	Cuanajo	2294	19.48546	-101.50879	368
+kuanala	1	Cuanalá	2272	19.10917	-98.32788	376
+kuancheng	0	Kuancheng	627	40.60708	118.4849	100
+	0	Kuancheng	639	43.94256	125.32002	100
+kuanchuan	0	Kuanchuan	613	34.16639	105.54111	444
+kuanda	0	Kuanda	2850	56.32691	116.09313	398
+kuandakhu	1	Qandax	192	41.47546	46.54128	322
+kuandang	1	Kwandang	1314	0.8348	122.915	100
+kuandian	0	Kuandian	631	40.72861	124.78472	485
+kuandyk	1	Kuvandyk	2827	51.48481	57.35788	446
+kuandzhu	1	Gwangju	1684	35.15472	126.91556	615
+kuaner	1	Coignières	1024	48.7501	1.92082	365
+kuanfatu	0	Kuanfatu	1296	-10.0236	124.448	100
+kuang	0	Kuang	2302	3.2594	101.5541	433
+kuang an	1	Guang’an	614	30.47413	106.63696	593
+kuang an hsien	1	Guang’an	614	30.47413	106.63696	593
+kuang chang	1	Xujiang	635	26.83945	116.32011	494
+kuang chang hsien	1	Xujiang	635	26.83945	116.32011	494
+kuang chi	1	Wuxue	625	29.85058	115.5525	534
+kuang chi hsien	1	Wuxue	625	29.85058	115.5525	534
+kuang chou	1	Guangzhou	634	23.11667	113.25	727
+	1	Huangchuan	619	32.13902	115.04286	486
+kuang chou shih	1	Guangzhou	634	23.11667	113.25	727
+kuang han	1	Luocheng	614	30.98021	104.28081	100	Deyang Shi
+kuang han hsien	1	Luocheng	614	30.98021	104.28081	100	Deyang Shi
+kuang ho	1	Guanghe Chengguanzhen	613	35.48153	103.57604	100
+kuang hsi	1	Zhongshu	610	24.51667	103.76667	496	Honghe Hanizu Yizu Zizhizhou
+kuang hua	1	Laohekou	625	32.38583	111.66778	538
+kuang i kuei	1	Jinshan	636	41.03349	110.05205	100	Baotou Shi
+kuang jao	1	Guangrao	622	37.05286	118.3991	100	37.05° N 118.40° E
+kuang jao hsien	1	Guangrao	622	37.05286	118.3991	100	37.05° N 118.40° E
+kuang juan	1	Guangyuan	614	32.44201	105.823	571
+kuang juean	1	Guangyuan	614	32.44201	105.823	571
+kuang kai	1	Huadian	639	42.97213	126.74107	514
+kuang ling	1	Huquan	620	39.79538	114.18303	100
+kuang ling hsien	1	Huquan	620	39.79538	114.18303	100
+kuang nan	1	Liancheng	610	24.05192	105.07497	100
+kuang nan hsien	1	Liancheng	610	24.05192	105.07497	100
+kuang ngaj	1	Quảng Ngãi	3763	15.12047	108.79232	544
+kuang ning	1	Beining	631	41.59556	121.79278	518
+	1	Nanjie	634	23.63414	112.43478	100
+kuang ning chen	1	Beining	631	41.59556	121.79278	518
+kuang ning hsien	1	Nanjie	634	23.63414	112.43478	100
+kuang ping	1	Guangping	627	36.47896	114.9431	100
+kuang ping cheng kuan	1	Guangping	627	36.47896	114.9431	100
+kuang ping hsien	1	Guangping	627	36.47896	114.9431	100
+kuang shan	1	Guangshan	619	32.0107	114.89998	100
+kuang shan hsien	1	Guangshan	619	32.0107	114.89998	100
+kuang shui	1	Guangshui	625	31.6199	113.9978	519
+kuang shui chen	1	Guangshui	625	31.6199	113.9978	519
+kuang shui shih	1	Guangshui	625	31.6199	113.9978	519
+kuang shun chang	1	Guangshun	624	29.37483	105.52653	469
+kuang tao	1	Guangrao	622	37.05286	118.3991	100	37.05° N 118.40° E
+kuang te	1	Taozhou	617	30.90641	119.40865	517
+	1	Guangze	626	27.54347	117.33161	100
+kuang te hsien	1	Taozhou	617	30.90641	119.40865	517
+kuang tse	1	Guangze	626	27.54347	117.33161	100
+kuang tse hsien	1	Guangze	626	27.54347	117.33161	100
+kuang tsung	1	Guangzong	627	37.07378	115.13927	100
+kuang tsung cheng kuan	1	Guangzong	627	37.07378	115.13927	100
+kuang tsung hsien	1	Guangzong	627	37.07378	115.13927	100
+kuang tung	1	Guanghe Chengguanzhen	613	35.48153	103.57604	100
+kuang tung hui tsu tzu chi hsien	1	Guanghe Chengguanzhen	613	35.48153	103.57604	100
+kuang yuan	1	Guangyuan	614	32.44201	105.823	571
+kuang yuan hsien	1	Guangyuan	614	32.44201	105.823	571
+kuangar	1	Cuangar	110	-17.61055	18.62157	100
+kuanghsin	1	Shangrao	635	28.45179	117.94287	605
+kuangju	1	Gwangju	1684	35.15472	126.91556	615
+kuangjuo	1	Gwangju	1684	35.15472	126.91556	615
+kuangngaj	1	Quảng Ngãi	3763	15.12047	108.79232	544
+kuango	1	Kouango	513	4.99337	19.96186	456
+kuangshi	0	Kuangshi	627	38.0725	114.04611	444
+kuangshizhen	1	Kuangshi	627	38.0725	114.04611	444
+kuangula	1	Caungula	94	-8.4223	18.63557	100
+kuangyuan	0	Kuangyuan	610	24.91379	103.14789	100
+kuanos	0	Kuanos	2550	10.28298	123.78	335
+kuanrmunda	1	Kumārmunda	1387	22.3	84.78333	396
+kuantan	0	Kuantan	2300	3.8077	103.326	574
+	2	Teluk Kuantan	1316	-0.5283	101.581	100
+kuapakstitla	1	Cuapaxtitla	2273	21.13267	-98.55209	306
+kuapiakstla	1	Cuapiaxtla	2282	19.29588	-97.7688	392
+kuapiakstla de madero	1	Cuapiaxtla de Madero	2272	18.91544	-97.82382	385
+kuapinolito asulilo	1	Cuapinolito (Azulillo)	2275	15.82194	-96.31833	310
+kuarachaj shakhar	1	Karachayevsk	2813	43.77233	41.91366	431
+kuarai	1	Quaraí	380	-30.3875	-56.45139	435
+kuarajus	1	Quaraí	380	-30.3875	-56.45139	435
+kuarakurio	1	Cuaracurio	2294	20.06102	-101.14774	321
+kuaraman	1	Karaman	3476	37.18111	33.215	524
+kuarasta	1	Lomonosov	2778	59.90612	29.77253	463
+kuarasuvbazar	1	Bilohirsk	3586	45.05679	34.60386	422
+kuarcha kuala	1	Karachayevsk	2813	43.77233	41.91366	431
+kuarcsajt	1	Quartzsite	3655	33.66391	-114.22995	356
+kuarejm	1	Cuareim	3677	-30.22519	-57.56802	301
+kuaro	0	Kuaro	1309	-1.8198	116.0797	100
+kuars	1	Kars	3527	40.59825	43.08548	499
+kuart de poblet	1	Quart de Poblet	949	39.48139	-0.43937	441
+kuarta brigada	1	Cuarta Brigada	2286	20.62194	-101.28001	347
+kuartal	1	The Quarter	58	18.20799	-63.04178	100
+kuartel la mesa ehl asoleadero	1	Cuartel la Mesa (El Asoleadero)	2294	19.56972	-100.28694	302
+kuarto oggiaro	1	Quarto Oggiaro	1466	45.51314	9.14343	496
+kuas	1	Kosh	90	40.29995	44.15252	350
+kuasauatl	1	Cuazáhuatl	2273	21.01624	-98.88643	302
+kuash	1	Kaş	3450	36.20176	29.63766	389
+kuasi navoua	1	Kouassi-Nawa	575	8.11848	-2.91086	333
+kuaspi	1	Kaspi	1058	41.92776	44.42355	409
+kuassi navoua	1	Kouassi-Nawa	575	8.11848	-2.91086	333
+kuatolol	1	Cuatolol	2273	21.12026	-98.82563	324
+kuatro kaminos	1	Cuatro Caminos	2272	18.4913	-97.12901	310
+	1	Cuatro Caminos	2294	18.98775	-102.10294	308
+kuatro kastela	1	Cuveglio	1466	45.90608	8.73333	348
+kuatro sienegas de karransa	1	Cuatro Ciénegas de Carranza	2285	26.98542	-102.06386	401
+kuatsokitengo	1	Cuatzoquitengo	2270	17.28822	-98.61523	329
+kuauchichinola	1	Cuauchichinola	2277	18.66389	-99.37583	338
+kuaukhtemok	1	Cuauhtémoc	2280	19.44506	-99.14612	573
+kuautamasako	1	Cuauhtamazaco	2272	20.025	-97.48722	305
+kuautamingo	1	Cuauhtamingo	2271	19.76472	-97.31417	315
+kuautemok	1	Cuauhtémoc	2290	28.4063	-106.86667	523
+	1	Ciudad Cuauhtémoc	2271	22.18439	-97.83472	399
+	1	Cuauhtémoc	2296	19.32886	-103.60199	394
+	1	Cuauhtémoc	2267	22.54501	-98.15139	375
+	1	Cuauhtémoc	2274	16.31449	-93.21049	349	Villaflores
+	1	Cuauhtémoc	2292	24.2905	-103.8087	348
+	1	Ciudad Cuauhtémoc	2274	15.66598	-92.00451	337
+	1	Cuauhtémoc	2275	17.10149	-94.88532	336
+	1	Cuauhtémoc	2272	19.22306	-97.33833	314
+	1	Cuauhtémoc	2274	16.55	-93.71611	312	Jiquipilas
+kuautemok kampo sinko	1	Cuauhtémoc (Campo Cinco)	2287	27.43333	-110.01667	342
+kuautempan	1	Cuautempan	2272	19.9138	-97.79498	304
+kuautempan san andres kuautempan	1	Cuauhtempan (San Andrés Cuauhtempan)	2277	18.97472	-98.94639	312
+kuautenango	1	Cuauhtenango	2270	17.54698	-99.20584	303
+kuautepek	1	Cuautepec	2273	20.0356	-98.30982	428
+	1	Cuautepec	2270	16.74945	-99.00289	355
+kuautinchan	1	Cuautinchán	2272	18.95463	-98.01566	339
+kuautitlan	1	Cuautitlán	2269	19.66536	-99.17883	525
+	1	Cuautitlán	2288	19.45189	-104.35846	342
+kuautitlan iskali	1	Cuautitlán Izcalli	2269	19.64388	-99.21598	574
+kuautla	1	Cuautla	2277	18.81302	-98.95513	520
+	1	Cuautla	2288	20.20139	-104.4075	310
+kuautlansingo	1	Cuautlancingo	2272	19.08995	-98.27319	440
+kuautlapan	1	Cuautlapán	2271	18.87747	-97.02291	388
+kuautlasingo	1	Cuautlacingo	2269	19.69333	-98.78477	354
+kuautotola	1	Cuautotola	2272	20.06841	-97.79806	301
+kuautotolapan san khose	1	Cuautotolapan (San José)	2272	18.43299	-97.12091	324
+kuaydinah	0	Ku‘aydinah	3813	15.82104	43.3372	100
+kuaz sen zhan pe gote	1	Coise	1020	45.52822	6.14389	301
+kuazan	1	Kazan	2811	55.78874	49.12214	609
+	1	Kahramankazan	3478	40.23167	32.68389	438
+kuazvin	1	Qazvin	1429	36.26877	50.0041	552
+kub	1	Kuala Belait	343	4.58361	114.2312	449
+	2	Kolā Kūb	1427	36.43335	59.62719	311
+kuba	1	Cubatão	373	-23.895	-46.42528	506
+	1	Quba	213	41.36108	48.51341	435
+	1	Cuba	3634	38.06282	-91.40348	353
+	1	Cuba	3645	42.21757	-78.27529	319
+	1	Cuba	3633	42.18391	-88.19091	314	Lake County
+	1	Cuba	3633	40.49282	-90.19068	309	Fulton County
+kuba siti	1	Cuba City	3647	42.60555	-90.42985	331
+kuba taba	0	Kuba-Taba	2804	43.77611	43.44278	350
+kuba tapa	1	Kuba-Taba	2804	43.77611	43.44278	350
+kubachi	0	Kubachi	2819	42.08598	47.60338	348
+kubadin	1	Loznitsa	277	43.36667	26.6	347
+kubadli	1	Qubadlı	173	39.34441	46.58183	384
+kubadly	1	Qubadlı	173	39.34441	46.58183	384
+kubal	1	Cubal	112	-13.03865	14.2455	496
+kubalan	1	Qabalān	2669	32.10182	35.28938	385
+kuban	0	Kuban’	2821	45.3539	40.4105	341
+kubang semang	0	Kubang Semang	2305	5.40375	100.45745	443
+kubango	1	Cuvango	111	-14.46571	16.29246	100
+kubani	2	Slavyansk-na-Kubani	2821	45.25145	38.12129	481
+kubanskij	1	Kubanskiy	2821	45.92917	40.58056	351
+kubanskiy	0	Kubanskiy	2821	45.92917	40.58056	351
+kubanskoye	2	Otrado-Kubanskoye	2821	45.24417	40.84083	357
+kubar	0	Kūbar	2669	31.98722	35.15788	355
+kubasay	1	Quvasoy	3693	40.29721	71.98026	499
+kubatao	1	Cubatão	373	-23.895	-46.42528	506
+kubatie	1	Qabāţīyah	2669	32.41035	35.28087	428
+kubatiya	1	Qabāţīyah	2669	32.41035	35.28087	428
+kubatli	1	Qubadlı	173	39.34441	46.58183	384
+kubatlu	1	Qubadlı	173	39.34441	46.58183	384
+kubatly	1	Qubadlı	173	39.34441	46.58183	384
+kubatsji	1	Kubachi	2819	42.08598	47.60338	348
+kubei	1	Kubey	3591	45.79131	28.74455	382
+kubej	1	Kubey	3591	45.79131	28.74455	382
+kubelberg	2	Schönenberg-Kübelberg	749	49.4074	7.37233	378
+kuber pedi	1	Coober Pedy	152	-29.01415	134.75495	333
+kubey	0	Kubey	3591	45.79131	28.74455	382
+kubha	1	Kabul	38	34.52813	69.17233	695
+kubin	1	Kovin	2776	44.7475	20.97611	415
+	2	Dolný Kubín	3178	49.20983	19.30341	425
+kubinka	0	Kubinka	2788	55.57957	36.70392	441
+kubinow	1	Skoroszyce	2586	50.59648	17.38243	315
+kubiri de portelas	1	Cubiri de Portelas	2291	25.78651	-108.26044	332
+kubitschek	2	Presidente Kubitschek	378	-18.61518	-43.56169	100
+kublank	1	Kobylanka	2585	53.34492	14.87143	286
+kublanka	1	Kobylanka	2585	53.34492	14.87143	286
+kublevi	1	Coublevie	1020	45.35856	5.61146	360
+kubo de la solana	1	Cubo de la Solana	959	41.60224	-2.42179	237
+kuboni	1	Tchamba	3311	9.03333	1.41667	441
+kubos santjagas	1	Santiago de Cuba	691	20.02287	-75.82171	574
+kubra	2	Al Maḩallah al Kubrá	910	30.97063	31.1669	577
+kubrat	0	Kubrat	277	43.79658	26.50063	395
+kubron	1	Coubron	1024	48.91667	2.58333	368
+kubschuetz kubsicy	1	Kubschütz	745	51.16667	14.5	347
+kubschutz	0	Kubschütz	745	51.16667	14.5	347
+kubschutz kubsicy	1	Kubschütz	745	51.16667	14.5	347
+kubshic	1	Kubschütz	745	51.16667	14.5	347
+kubshjuc	1	Kubschütz	745	51.16667	14.5	347
+kubsicy	1	Kubschütz	745	51.16667	14.5	347
+kubu	0	Kubu	1310	-8.2524	115.5666	100
+	0	Kubu	1313	-0.48576	109.35513	100
+kubu baharu	2	Kuala Kubu Baharu	2302	3.5638	101.6581	529
+kubustan	1	Gobustan	221	40.5336	48.92819	400
+kubuta	0	Kubuta	3282	-26.88026	31.48097	331
+kuc	0	Kuç	78	42.03972	19.52528	100
+kuca berdjanka	1	Azovs'ke	3593	46.80373	36.67938	339
+kucala	1	Koutiala	2091	12.38723	-5.46507	534
+kucan gornji	0	Kućan Gornji	1255	46.27778	16.385	301
+kucan marof	0	Kućan Marof	1255	46.28944	16.37222	311
+kuce	0	Kuče	1238	45.67618	16.14265	314
+kucevo	0	Kučevo	2775	44.4775	21.67	100
+kucevolivka	1	Kutsevolivka	3600	48.87194	33.81889	310
+kucevolovka	1	Kutsevolivka	3600	48.87194	33.81889	310
+kuch bihar	1	Koch Bihār	1385	26.32539	89.44508	490
+kuch i isfahan	1	Kūcheşfahān	1421	37.27818	49.77169	400
+kuch oloch	1	Cuch Holoch	2278	20.43572	-90.09765	331
+kucha	1	Xincheng	611	41.71497	82.93249	501
+kuchago	1	Cucciago	1466	45.73928	9.09294	353
+kuchai	1	Kuchai Lama	2312	3.08469	101.69086	470
+kuchai lama	0	Kuchai Lama	2312	3.08469	101.69086	470
+kuchaiburi	1	Rairangpur	1387	22.26675	86.17385	454
+kuchak	0	Kuchak	90	40.51915	44.39119	332
+	2	Qāsemābād-e Kūchak	1430	35.9118	50.6722	328
+	2	Ravesht-e Kūchak	1420	37.3806	46.07	319
+	2	Tūtlī-ye Kūchak	1424	37.28863	55.22935	312
+kuchaman	0	Kuchāman	1375	27.14745	74.85655	479
+kuchaman city	1	Kuchāman	1375	27.14745	74.85655	479
+kuchan	1	Qūchān	1427	37.106	58.50955	505
+kuchanghi	1	Quchanghī	37	34.06183	66.27801	100
+kuchangi	1	Quchanghī	37	34.06183	66.27801	100
+kuchanur	1	Kujjanūr	1363	9.87434	77.37467	385
+kuchar	1	Xincheng	611	41.71497	82.93249	501
+kucharas	1	Cucharas	2271	21.61741	-97.66186	321
+kuchawampa	1	Cochabamba	351	-17.38195	-66.15995	592
+kuchawan	1	Kuchāman	1375	27.14745	74.85655	479
+kuchchago	1	Cucciago	1466	45.73928	9.09294	353
+kuchchiago	1	Cucciago	1466	45.73928	9.09294	353
+kuche	1	Xincheng	611	41.71497	82.93249	501
+	1	Kuchl	144	47.62647	13.1448	332
+kuche xian	1	Xincheng	611	41.71497	82.93249	501
+kuchel	1	Xincheng	611	41.71497	82.93249	501
+kuchelna	1	Chuchelná	742	49.98664	18.11656	311
+kuchen	0	Kuchen	748	48.63583	9.79989	376
+kucher	1	Kuchera	1375	26.98747	73.97108	437
+kuchera	0	Kuchera	1375	26.98747	73.97108	437
+kuchesfahan	0	Kūcheşfahān	1421	37.27818	49.77169	400
+kuchevo	1	Kučevo	2775	44.4775	21.67	100
+kucheyer	1	Cocieri	1913	47.3017	29.11755	362
+kuchi	1	Xincheng	611	41.71497	82.93249	501
+	1	Cuchi	110	-14.64978	16.89929	418
+	2	Kahi Kuchi	1386	26.10122	91.59902	400
+kuchi bandar	1	Kochi	1379	9.93988	76.26022	580
+kuchian	1	Kutchan	1551	42.90111	140.74056	420
+kuchijo ko	1	Cuchillo Có	127	-38.33368	-64.64225	100
+kuchikuato	1	Cuchicuato	2286	20.66064	-101.46205	346
+kuchilo ko	1	Cuchillo Có	127	-38.33368	-64.64225	100
+kuchinarai	0	Kuchinarai	3345	16.541	104.05004	431
+kuchinda	0	Kuchinda	1387	21.74356	84.34848	419
+kuchine	1	Kučine	1236	43.5325	16.53083	304
+kuching	0	Kuching	2309	1.55	110.33333	561
+	2	Permatang Kuching	2305	5.46339	100.38144	443
+kuchiyer	1	Cocieri	1913	47.3017	29.11755	362
+kuchiyery	1	Cocieri	1913	47.3017	29.11755	362
+kuchka	0	Kuchka	1405	37.03583	43.85025	343
+kuchkar ata	1	Kochkor-Ata	1608	41.03709	72.4832	424
+kuchki nalud	1	Kishk-e Nakhūd	25	31.62519	65.05511	100
+kuchkoveni	1	Pérasma	1133	40.75289	21.46765	354
+kuchl	0	Kuchl	144	47.62647	13.1448	332
+kuchlagh	0	Kuchlagh	2568	30.35218	66.94017	504
+kuchlak	1	Kuchlagh	2568	30.35218	66.94017	504
+kuchmin jar	1	Kuchmyn Yar	3611	50.42962	30.48451	316
+kuchmyn yar	0	Kuchmyn Yar	3611	50.42962	30.48451	316
+kuchnay razay	1	Rāẕay Balochi	27	31.46404	62.69955	330
+kuchnay razi	1	Rāẕay Balochi	27	31.46404	62.69955	330
+kuchongpyongnae	1	Cheongpyeong	1676	37.7355	127.4174	100
+kuchova	1	Kuçovë	76	40.80028	19.91667	449
+kuchow	1	Quzhou	627	36.77414	114.95044	100
+kuchu	1	Xincheng	611	41.71497	82.93249	501
+kuchuguri	1	Kuchugury	2821	45.40702	36.95586	339
+kuchugury	0	Kuchugury	2821	45.40702	36.95586	339
+kuchuk alkaly	1	Zavet-Leninskiy	3586	45.86258	34.3916	335
+kuchuk chekmejeh	1	Küçükçekmece	3503	40.99104	28.77123	590
+kuchuk tatligeak	1	Dulcești	2760	43.90506	28.54796	312
+kuchuk uzen	1	Malorichenske	3586	44.75888	34.55789	312
+kuchukurgan	1	Kuchurhan	3591	46.72193	29.97757	357
+kuchulumtik	1	Cuchulumtic	2274	16.77722	-92.70417	311
+kuchung	1	Kujang-ŭp	1658	39.86722	126.03028	429
+kuchurgan	1	Kuchurhan	3591	46.72193	29.97757	357
+kuchurhan	0	Kuchurhan	3591	46.72193	29.97757	357
+kuchuriv	2	Velykyy Kuchuriv	3609	48.1901	25.89593	316
+	2	Malyy Kuchuriv	3609	48.46485	25.90726	311
+kuchurjan	1	Kuchurhan	3591	46.72193	29.97757	357
+kuchurmik	1	Malyy Kuchuriv	3609	48.46485	25.90726	311
+kuchyna	0	Kuchyňa	3181	48.406	17.15727	326
+kuci	1	Kuç	78	42.03972	19.52528	100
+kucine	0	Kučine	1236	43.5325	16.53083	304
+kucingas	1	Kuching	2309	1.55	110.33333	561
+kuciniግ	1	Kuching	2309	1.55	110.33333	561
+kucir	0	Kucir	1299	-1.97867	133.40691	100
+kuciurhan	1	Kuchurhan	3591	46.72193	29.97757	357
+kuckau	2	Panschwitz-Kuckau	745	51.23395	14.19791	335
+kuckuk derbend	1	Mikró Déreio	1134	41.31564	26.09982	327
+kucopodion	1	Koutsopódi	1123	37.68426	22.71355	351
+kucova	1	Kuçovë	76	40.80028	19.91667	449
+kucove	0	Kuçovë	76	40.80028	19.91667	449
+kucuguri	1	Kuchugury	2821	45.40702	36.95586	339
+kucuk	1	Göcek	3470	36.75345	28.94571	365
+	1	Gücük	3481	38.1936	37.4812	100
+kucuk arapdar	1	Yığınlı	3468	37.21946	37.24363	315
+kucuk araplar	1	Yığınlı	3468	37.21946	37.24363	315
+kucuk bahce	1	Küçükbahçe	3454	38.55734	26.39305	100
+kucuk bahcekoyu	1	Küçükbahçe	3454	38.55734	26.39305	100
+kucuk belkis	1	Belkıs	3450	36.92476	31.1458	320
+kucuk cigli	1	Küçükçiğli	3454	38.502	27.053	404
+kucuk gorgor	1	Küçükdere	3508	40.80748	40.05512	100
+kucuk kaynarca	1	Kaynarca	3526	41.03083	30.3075	379
+kucuk kundu	1	Karaçallı	3450	36.891	30.8682	308
+kucuk mordogan	1	Mordoğan	3454	38.51624	26.62487	374
+kucukarapta	1	Yığınlı	3468	37.21946	37.24363	315
+kucukaraptar	1	Yığınlı	3468	37.21946	37.24363	315
+kucukbahce	0	Küçükbahçe	3454	38.55734	26.39305	100
+kucukcekmece	0	Küçükçekmece	3503	40.99104	28.77123	590
+kucukcigli	0	Küçükçiğli	3454	38.502	27.053	404
+kucukdere	0	Küçükdere	3508	40.80748	40.05512	100
+kucukkaratas	1	Karataş	3453	36.58204	35.37014	397
+kucukkendirci	0	Küçükkendirci	3486	36.90583	38.34611	319
+kucukkoy	0	Kucukkoy	3479	39.28976	26.6873	408
+kucukkumla	0	Küçükkumla	3483	40.47047	29.10152	366
+kucukkumlu	1	Küçükkumla	3483	40.47047	29.10152	366
+kucukkuyu	0	Küçükkuyu	3467	39.54889	26.60528	100
+kucuksu	0	Küçüksu	3498	38.43899	42.31905	100
+kucukyozgat	1	Elmadağ	3478	39.92083	33.23083	440
+kucurgan	1	Kuchurhan	3591	46.72193	29.97757	357
+kucurhana	1	Kuchurhan	3591	46.72193	29.97757	357
+kucurub	1	Kutsurub	3601	46.65277	31.61825	333
+kuczbork osada	0	Kuczbork-Osada	2572	53.08619	20.04782	251
+kuczurhan	1	Kuchurhan	3591	46.72193	29.97757	357
+kud	0	Kūd	1362	33.07246	75.28727	320
+	1	Kudat	2306	6.88732	116.82364	451
+kuda	0	Kuda	1364	25.89086	93.7388	421
+kudachi	0	Kudachi	1370	16.62784	74.85408	436
+kudagi	1	Cudahy	3656	33.96057	-118.18535	439
+kudahuvadhoo	0	Kudahuvadhoo	2249	2.67075	72.89437	320
+kudaidado keru	1	Khudāydād Khēl	42	35.17835	67.68758	100
+kudajgul	1	Vorobyovo	3586	45.32895	33.24654	304
+kudakhuvadkhu	1	Kudahuvadhoo	2249	2.67075	72.89437	320
+kudal	0	Kudāl	1369	16.01148	73.68867	420
+kudali	0	Kudali	1379	11.91982	75.47218	418
+kudalur	1	Cuddalore	1363	11.75617	79.76693	524
+kudamatsu	0	Kudamatsu	1536	34.00964	131.86637	475
+kudanding	0	Kudanding	2554	6.58803	124.63274	357
+kudanthai	1	Kumbakonam	1363	10.96209	79.39124	522
+kudappanakkunnu	0	Kudappanakkunnu	1379	8.55142	76.96079	462
+kudara	1	Kudara-Somon	2849	50.16029	107.3958	317
+kudara somon	0	Kudara-Somon	2849	50.16029	107.3958	317
+kudarat	2	Sultan Kudarat	2558	7.22889	124.25778	510
+kudaschewka	1	Kudashivka	3588	48.27176	34.0424	305
+kudaschiwka	1	Kudashivka	3588	48.27176	34.0424	305
+kudasheve	1	Mala Vyska	3600	48.64694	31.63231	402
+kudashevka	1	Kudashivka	3588	48.27176	34.0424	305
+kudashivka	0	Kudashivka	3588	48.27176	34.0424	305
+kudashyevka	1	Kudashivka	3588	48.27176	34.0424	305
+kudat	0	Kudat	2306	6.88732	116.82364	451
+kudavasa	1	Kodavasal	1363	10.86163	79.47965	417
+kudavasal	1	Kodavasal	1363	10.86163	79.47965	417
+kudayidadi kxeል	1	Khudāydād Khēl	42	35.17835	67.68758	100
+kudaሁvazo	1	Kudahuvadhoo	2249	2.67075	72.89437	320
+kudchi	1	Kudachi	1370	16.62784	74.85408	436
+kuddalor	1	Cuddalore	1363	11.75617	79.76693	524
+kuddalore	1	Cuddalore	1363	11.75617	79.76693	524
+kuddewoerde	1	Kuddewörde	756	53.58754	10.40302	313
+kuddeworde	0	Kuddewörde	756	53.58754	10.40302	313
+kudeevskij	1	Kudeyevskiy	2800	54.87583	56.75667	346
+kudejevskij	1	Kudeyevskiy	2800	54.87583	56.75667	346
+kudelstaart	0	Kudelstaart	2409	52.23417	4.75139	397
+kudelstart	1	Kudelstaart	2409	52.23417	4.75139	397
+kudelstartas	1	Kudelstaart	2409	52.23417	4.75139	397
+kuden	1	Coudun	1016	49.46146	2.81248	302
+kudepsta	0	Kudepsta	2821	43.49547	39.89294	423
+kuderi	1	Bulagtay	2135	49.77594	107.51616	100
+kudeyan	1	Kūdīān	1441	29.8461	52.20463	301
+kudeyevskiy	0	Kudeyevskiy	2800	54.87583	56.75667	346
+kudhes	1	Sevaster	70	40.39639	19.72972	100
+kudi	1	Kuji	1554	40.18778	141.76889	454
+kudian	0	Kūdīān	1441	29.8461	52.20463	301
+kudilero	1	Cudillero	965	43.56217	-6.14589	371
+kudimkar	1	Kudymkar	2783	59.01516	54.65319	450
+kudinovo	0	Kudinovo	2801	54.99939	36.25331	353
+kudirkas naumieste	1	Kudirkos Naumiestis	1810	54.77353	22.86138	329
+kudirkos naumestis	1	Kudirkos Naumiestis	1810	54.77353	22.86138	329
+kudirkos naumiestis	0	Kudirkos Naumiestis	1810	54.77353	22.86138	329
+kudjaly	1	Kardzhali	298	41.64502	25.36578	464
+kudkerk bransh	1	Coudekerque-Branche	1016	51.02288	2.39359	440
+kudkerk villazh	1	Coudekerque-Village	1016	51	2.41667	306
+kudla	1	Mangaluru	1370	12.91723	74.85603	570
+kudligi	0	Kūdligi	1370	14.905	76.38527	443
+kudlu	0	Kūdlu	1379	12.52979	74.97881	442
+kudomkar	1	Kudymkar	2783	59.01516	54.65319	450
+kudong	2	Kampung Haji Kudong	2299	5.58314	100.36238	303
+kudova zdroj	1	Kudowa-Zdrój	2582	50.44297	16.24397	401
+kudova zdruj	1	Kudowa-Zdrój	2582	50.44297	16.24397	401
+kudovazdroja	1	Kudowa-Zdrój	2582	50.44297	16.24397	401
+kudowa	1	Kudowa-Zdrój	2582	50.44297	16.24397	401
+kudowa zdroj	0	Kudowa-Zdrój	2582	50.44297	16.24397	401
+kudowa zdruj	1	Kudowa-Zdrój	2582	50.44297	16.24397	401
+kudoyama	0	Kudoyama	1508	34.28914	135.56035	359
+kudpak	1	Kut Bak	3359	17.08882	103.81875	100
+kudremukh	0	Kudremukh	1370	13.22326	75.25271	335
+kudricz	1	Gudurica	2776	45.16816	21.44264	316
+kudrjashovskij	1	Kudryashovskiy	2842	55.0974	82.7742	360
+kudrjasjovskij	1	Kudryashovskiy	2842	55.0974	82.7742	360
+kudrovo	0	Kudrovo	2826	59.90349	30.51058	448
+kudryashevskiy	1	Kudryashovskiy	2842	55.0974	82.7742	360
+kudryashovskiy	0	Kudryashovskiy	2842	55.0974	82.7742	360
+kudryavtsevo	1	Tokarivka	3601	47.30593	31.01522	331
+kudryaztsevka	1	Tokarivka	3601	47.30593	31.01522	331
+kudschi	1	Kuji	1554	40.18778	141.76889	454
+kudu	1	Coudoux	1026	43.558	5.24889	348
+	2	Birnin Kudu	2379	11.45207	9.47856	442
+	2	Dawakin Kudu	2360	11.83727	8.59699	100
+kudues	1	Jerusalem	1332	31.76904	35.21633	599
+kudugu	1	Koudougou	264	12.25188	-2.36694	520
+kuduguo	1	Koudougou	264	12.25188	-2.36694	520
+kudukhij	1	Cudahy	3656	33.96057	-118.18535	439
+kudumalapshwe	1	Khudumelapye	441	-23.88333	24.75	331
+kudumatsi	1	Kurametsi	446	-23.4	27.06667	315
+kudus	0	Kudus	1295	-6.8048	110.8405	496
+	0	Kudus	1369	19.53362	73.10103	386
+	1	Jerusalem	1332	31.76904	35.21633	599
+	2	Sumpur Kudus	1288	-0.4418	100.9088	100
+kudwa	0	Kudwā	1369	21.47799	80.18563	406
+kudymkar	0	Kudymkar	2783	59.01516	54.65319	450
+kudymkaras	1	Kudymkar	2783	59.01516	54.65319	450
+kudymkarskoye	1	Kudymkar	2783	59.01516	54.65319	450
+kudzhir	1	Cugir	2741	45.83651	23.36998	439
+kudziras	1	Cugir	2741	45.83651	23.36998	439
+kudzirkas naumiescis	1	Kudirkos Naumiestis	1810	54.77353	22.86138	329
+kudzsir	1	Cugir	2741	45.83651	23.36998	439
+kue	1	Couhé	1015	46.29982	0.18199	330
+kue tun	1	Ittipaq	611	44.42356	84.90069	100
+kuecijoki	1	Kuacjok	3243	8.30278	27.98	489
+kuecuekbahce	0	Küçükbahçe	3454	38.55734	26.39305	100
+kuecuekcekmece	0	Küçükçekmece	3503	40.99104	28.77123	590
+kuecuekcigli	0	Küçükçiğli	3454	38.502	27.053	404
+kuecuekdere	0	Küçükdere	3508	40.80748	40.05512	100
+kuecuekkaratas	1	Karataş	3453	36.58204	35.37014	397
+kuecuekkendirci	0	Küçükkendirci	3486	36.90583	38.34611	319
+kuecuekkoey	1	Kucukkoy	3479	39.28976	26.6873	408
+kuecuekkumla	0	Küçükkumla	3483	40.47047	29.10152	366
+kuecueksu	0	Küçüksu	3498	38.43899	42.31905	100
+kueda	1	Kuyeda	2783	56.4305	55.59139	398
+kuedzhuekdzhekmedzhe	1	Küçükçekmece	3503	40.99104	28.77123	590
+kueenstovn estate	1	Queenstown Estate	2950	1.29417	103.8025	501
+kueerqisi	1	Fuyun	611	46.9919	89.52115	430
+kuehbehk	1	Québec	470	46.81228	-71.21454	573
+kuehljar	1	Cuéllar	959	41.40155	-4.31474	398
+kuehlungsborn	1	Ostseebad Kühlungsborn	750	54.14763	11.74318	387
+kuehndorf	0	Kühndorf	744	50.6086	10.4894	305
+kuehnhausen	0	Kühnhausen	744	51.03539	10.97115	304
+kuehnka	1	Cuenca	889	-2.8953	-78.9963	580
+	1	Cuenca	951	40.06667	-2.13333	474
+	1	Cuenca	2557	13.902	121.0521	433
+kuehnka shaary	1	Cuenca	889	-2.8953	-78.9963	580
+kuehnkae	1	Cuenca	889	-2.8953	-78.9963	580
+kuehnkame	1	Cuencamé de Ceniceros	2292	24.87116	-103.69731	399
+kuehnsdorf	0	Kühnsdorf	147	46.62194	14.63639	320
+kuehrnavaka	1	Cuernavaca	2277	18.9261	-99.23075	553
+kuehrstedt	0	Kührstedt	754	53.57747	8.80091	306
+kuehva	1	Couva	3531	10.42248	-61.46748	371
+kuehvas del almansora	1	Cuevas del Almanzora	947	37.29678	-1.88218	412
+kuei	1	Guigang	633	23.11603	109.59472	604
+kuei chi	1	Huayuan	635	28.28635	117.20656	487
+kuei chi hsien	1	Huayuan	635	28.28635	117.20656	487
+kuei chi hsien cheng	1	Huayuan	635	28.28635	117.20656	487
+kuei chih	1	Chizhou	617	30.66134	117.47783	579
+kuei chih hsien	1	Chizhou	617	30.66134	117.47783	579
+kuei chiu	1	Sui Xian Chengguanzhen	619	34.44797	115.04439	100
+kuei chou	1	Yong’an	624	31.01894	109.45949	516	31.02° N 109.46° E
+kuei chu	1	Guiyang	616	26.58333	106.71667	665
+kuei hsi	1	Huayuan	635	28.28635	117.20656	487
+kuei hsien	1	Guigang	633	23.11603	109.59472	604
+kuei hua	1	Hohhot	636	40.81056	111.65222	654
+	1	Mingxi	626	26.35885	117.19694	100
+kuei jen	1	Guiren	615	33.66972	118.18889	476
+kuei jen chi	1	Guiren	615	33.66972	118.18889	476
+kuei lin	1	Guilin	633	25.28022	110.29639	620
+kuei lin shih	1	Guilin	633	25.28022	110.29639	620
+kuei ping	1	Guiping	633	23.39483	110.07434	485
+kuei ping hsien	1	Guiping	633	23.39483	110.07434	485
+kuei shan	1	Huizhou	634	23.11147	114.41523	646
+kuei shun	1	Jingxi	633	23.13711	106.41316	100
+kuei sui	1	Hohhot	636	40.81056	111.65222	654
+kuei sui hsien	1	Hohhot	636	40.81056	111.65222	654
+kuei sui shih	1	Hohhot	636	40.81056	111.65222	654
+kuei te	1	Shangqiu	619	34.4143	115.65613	627
+	1	Heyin	612	36.04408	101.42874	100
+kuei te hsien	1	Heyin	612	36.04408	101.42874	100
+kuei tun	1	Ittipaq	611	44.42356	84.90069	100
+kuei tun i	1	Ittipaq	611	44.42356	84.90069	100
+kuei tun shih	1	Ittipaq	611	44.42356	84.90069	100
+kuei tung	1	Guidong Chengguanzhen	623	26.07903	113.94062	100
+kuei tung hsien	1	Guidong Chengguanzhen	623	26.07903	113.94062	100
+kuei yang	1	Guiyang	616	26.58333	106.71667	665
+	1	Rucheng Chengguanzhen	623	25.53641	113.71547	100
+	1	Guiyang Chengguanzhen	623	25.73333	112.74589	100
+kuei yang cheng	1	Guiyang Chengguanzhen	623	25.73333	112.74589	100
+kuei yang hsien	1	Guiyang Chengguanzhen	623	25.73333	112.74589	100
+kuei yang shih	1	Guiyang	616	26.58333	106.71667	665
+kueio	1	Jamba Cueio	113	-15.42468	17.97644	100
+kuej jang	1	Guiyang	616	26.58333	106.71667	665
+kuej kang	1	Guigang	633	23.11603	109.59472	604
+kuej lin	1	Guilin	633	25.28022	110.29639	620
+kuekskomatitlan	1	Cuexcomatitlán	2288	20.4281	-103.36189	333
+kuekspala	1	Cuexpala	2272	18.6272	-98.55842	307
+kuekuekuatitla	1	San Esteban Cuecuecuautitla	2269	19.01388	-98.8435	327
+kuekuellovar	1	Cetatea de Baltă	2741	46.24794	24.17244	331
+kueljar	1	Cuéllar	959	41.40155	-4.31474	398
+kuellod	1	Kolut	2776	45.89292	18.9276	328
+kuellstedt	0	Küllstedt	744	51.27582	10.2804	320
+kuelluek	0	Küllük	3461	39.98488	43.91884	348
+kuelsheim	1	Külsheim	748	49.66942	9.52361	377
+kuelso ferencvaros	0	Külső-Ferencváros	1277	47.45697	19.09022	329
+kueltuer	0	Kültür	3510	40.84999	30.94048	306
+kuembetli	0	Kümbetli	3527	40.5412	43.00298	311
+kuemelburg	1	Cetatea de Baltă	2741	46.24794	24.17244	331
+kuemmersbruck	1	Kümmersbruck	747	49.41917	11.88833	402
+kuemu kuemu	1	Quemú Quemú	127	-36.05483	-63.56594	361
+kuendo	1	Cuendo	2269	19.80028	-99.94778	317
+kuenheim	1	Kunheim	1018	48.07657	7.53489	324
+kuenka	1	Cuenca	889	-2.8953	-78.9963	580
+	1	Cuenca	951	40.06667	-2.13333	474
+kuenming	1	Kunming	610	25.03889	102.71833	677
+kuens	2	Caines - Kuens	1468	46.70002	11.16987	252
+kuenten	1	Künten	542	47.38887	8.33045	324
+kuentepek	1	Cuentepec	2277	18.86121	-99.32526	353
+kuentzig	1	Clemency	1826	49.59667	5.87583	326
+kuenzell	1	Künzell	746	50.5442	9.71792	421
+kuenzelsau	0	Künzelsau	748	49.2818	9.68352	418
+kuenzing	1	Künzing	747	48.66667	13.08333	351
+kueplue	0	Küplü	3521	41.10694	26.35194	345
+	0	Küplü	3500	40.09837	30.0001	283
+kueps	1	Küps	747	50.19265	11.27599	392
+kueps oberfranken	1	Küps	747	50.19265	11.27599	392
+kuer te	1	Kürti	611	47.20003	89.30531	400
+kueramaro	1	Cuerámaro	2286	20.62586	-101.67173	414
+kuerdemir	1	Kyurdarmir	223	40.34257	48.15649	428
+kuere	0	Küre	3525	41.80578	33.71161	359
+	0	Küre	3505	41.28353	41.56264	328
+kuerhlei	1	Korla	611	41.76055	86.15231	574
+kuerhli	1	Korla	611	41.76055	86.15231	574
+kuerkcueler	0	Kürkçüler	3513	40.73339	32.2133	339
+kuerle	1	Korla	611	41.76055	86.15231	574
+kuerle shi	1	Korla	611	41.76055	86.15231	574
+kuernach	1	Kürnach	747	49.85	10.03333	364
+kuernavaka	1	Cuernavaca	2277	18.9261	-99.23075	553
+kuero	1	Cuero	3618	29.09387	-97.28916	385
+kueron	1	Couëron	1021	47.21473	-1.72452	429
+kuerte	1	Kürti	611	47.20003	89.30531	400
+kuerte xiang	1	Kürti	611	47.20003	89.30531	400
+kuerten	1	Kürten	751	51.05	7.26667	430
+kuerti	0	Kürti	611	47.20003	89.30531	400
+kuertoes	1	Curtici	2746	46.35	21.3	398
+kuertuen	0	Kürtün	3520	40.69516	39.09468	358
+kues	2	Bernkastel-Kues	749	49.91602	7.07664	384
+kuesnacht	0	Küsnacht	543	47.31805	8.58401	406
+kuesnacht dorf	0	Küsnacht / Dorf	543	47.31783	8.58303	290
+kuesnacht goldbach	0	Küsnacht / Goldbach	543	47.32729	8.58077	312
+kuesnacht heslibach	0	Küsnacht / Heslibach	543	47.31307	8.58849	321
+kuesnacht itschnach	0	Küsnacht / Itschnach	543	47.32714	8.60068	308
+kuesnacht schiedhalden	0	Küsnacht / Schiedhalden	543	47.32112	8.58881	272
+kuesnacht zh	1	Küsnacht	543	47.31805	8.58401	406
+kuesnah	1	Quwaysinā	918	30.56482	31.15777	482
+kuessnacht	0	Küssnacht	550	47.08557	8.44206	412
+kuessnacht am rigi	1	Küssnacht	550	47.08557	8.44206	412
+kuessnacht sz	1	Küssnacht	550	47.08557	8.44206	412
+kuesta amarilja	1	Cuesta Amarilla	2271	18.34667	-95.23389	307
+kuesta blanka	1	Cuesta Blanca	2272	18.84536	-97.46753	360
+kuesta de lakha	1	Cuesta de Laja	2271	18.29333	-95.22111	308
+kuesten	0	Küsten	754	52.97779	11.0624	316
+kuestence	1	Constanţa	2760	44.18073	28.63432	550
+kuestendil	1	Kyustendil	296	42.28314	22.69224	467
+kuestrin an der oder	1	Kostrzyn nad Odrą	2580	52.58713	14.64953	425
+kueta	1	Quetta	2568	30.18414	67.00141	619
+kuetahiya	1	Kütahya	3480	39.42417	29.98333	527
+kuetahj	1	Kütahya	3480	39.42417	29.98333	527
+kuetahya	0	Kütahya	3480	39.42417	29.98333	527
+kuetsala del progreso	1	Cuetzala del Progreso	2270	18.13401	-99.83239	337
+kuetsalan	1	Cuetzalan	2272	20.01766	-97.52277	376
+kuettigen	1	Küttigen	542	47.41484	8.04979	372
+kuevas del almansora	1	Cuevas del Almanzora	947	37.29678	-1.88218	412
+kueyiv	1	Kyiv	3611	50.45466	30.5238	677
+kuf	1	Samara	2792	53.20767	50.13553	607
+	2	Qal‘ah-ye Kūf	24	38.04119	70.47298	100
+kufa	0	Kufa	1416	32.05114	44.44017	504
+kufah	1	Kufa	1416	32.05114	44.44017	504
+kufayr al wakhyan	1	Al Fayşalīyah	1504	31.74909	35.76922	100
+kufayrat	1	Kufayrit	2669	32.4438	35.20184	338
+kufayrit	0	Kufayrit	2669	32.4438	35.20184	338
+kufe	1	Kufa	1416	32.05114	44.44017	504
+kufeir el wakhyan	1	Al Fayşalīyah	1504	31.74909	35.76922	100
+kufeirat	1	Kufayrit	2669	32.4438	35.20184	338
+kufeirit	1	Kufayrit	2669	32.4438	35.20184	338
+kufer laha	1	Kafr Lāhā	3274	34.89469	36.49582	434
+kufer nabel	1	Kafranbel	3275	35.61376	36.56449	466
+kuffe	1	Couffé	1021	47.39191	-1.29151	329
+kuffin	1	Qaffīn	2669	32.43274	35.08266	393
+kuffstein	1	Kufstein	149	47.58333	12.16667	402
+kuffule	1	Coufouleux	1027	43.81713	1.73078	333
+kufor qallil	1	Kafr Qallīl	2669	32.19351	35.28284	339
+kufow	1	Qufu	622	35.59667	116.99111	493
+kufr abil	1	Kafr Abīl	1496	32.41752	35.66305	380
+kufr as sawm	1	Kafr Sawm	1496	32.68527	35.80102	386
+kufr asad	1	Kafr Asad	1496	32.598	35.71266	391
+kufr esad	1	Kafr Asad	1496	32.598	35.71266	391
+kufr qaddum	1	Kafr Qaddūm	2669	32.22162	35.14471	353
+kufr qasim	1	Kafr Qāsim	1333	32.11443	34.9756	445
+kufr rai	1	Kafr Rā‘ī	2669	32.37398	35.15451	386
+kufr saum	1	Kafr Sawm	1496	32.68527	35.80102	386
+kufr som	1	Kafr Sawm	1496	32.68527	35.80102	386
+kufra	1	Şirvan	3490	38.06251	42.02517	374
+kufre	1	Şirvan	3490	38.06251	42.02517	374
+kufrevi	2	Abdulvehap Küfrevi	3451	39.23492	42.8925	290
+kufri	1	Kifrī	1407	34.68963	44.96057	448
+	1	İnanöz	3459	37.708	39.96842	304
+kufrinja	1	Kufrinjah	1503	32.29755	35.70212	100
+kufrinjah	0	Kufrinjah	1503	32.29755	35.70212	100
+kufrinje	1	Kufrinjah	1503	32.29755	35.70212	100
+kufrinji	1	Kufrinjah	1503	32.29755	35.70212	100
+kufritta	1	Qiryat Ata	1335	32.81149	35.11323	480
+kufrsih	1	Doğrular	3468	36.95618	37.76162	327
+kufru	1	İnanöz	3459	37.708	39.96842	304
+kufshhajn	1	Kufstein	149	47.58333	12.16667	402
+kufshtajn	1	Kufstein	149	47.58333	12.16667	402
+kufsstein	1	Kufstein	149	47.58333	12.16667	402
+kufstein	0	Kufstein	149	47.58333	12.16667	402
+kufsteinas	1	Kufstein	149	47.58333	12.16667	402
+kufstoa	1	Kufstein	149	47.58333	12.16667	402
+kufuljo	1	Coufouleux	1027	43.81713	1.73078	333
+kufur kassem	1	Kafr Qāsim	1333	32.11443	34.9756	445
+kuga	1	Xincheng	611	41.71497	82.93249	501
+kugaaruk	0	Kugaaruk	475	68.53406	-89.82503	302
+kugant	1	Cugand	1021	47.06353	-1.25463	351
+kugesi	0	Kugesi	2830	56.02895	47.29255	406
+kugir	1	Cugir	2741	45.83651	23.36998	439
+kugjani	1	Khūgyāṉī	25	31.56267	66.5814	100
+kugluktuk	0	Kugluktuk	475	67.82743	-115.09649	314
+kugmo	1	Kuhmo	990	64.13333	29.51667	387
+kugompo city	1	East London	3848	-33.01529	27.91162	568
+kuh	1	Kushiro	1551	42.975	144.37472	523
+kuh banan	1	Kūhbanān	1439	31.41029	56.28255	403
+kuh baneh	1	Kūhbanān	1439	31.41029	56.28255	403
+kuh e injun	1	Kūhanjān	1441	29.2303	52.95894	352
+kuh e sefid	1	Kūh Sefīd	1439	29.2762	56.8014	346
+kuh i dasht	1	Kūhdasht	1432	33.53335	47.60999	495
+kuh i khusru	1	Khosrow Shīrīn	1441	30.89998	52.00491	330
+kuh na ta ha	1	Phoenix	3645	43.23118	-76.30076	337
+kuh pa	1	Kūhpāyeh	1428	32.71511	52.43892	374
+kuh sefid	0	Kūh Sefīd	1439	29.2762	56.8014	346
+kuhak	1	Kohak	1447	30.8273	61.7576	351
+	2	Do Kūhak	1441	29.79239	52.41634	365
+kuhalur	0	Kuhalur	1363	11.43377	77.49601	407
+kuhanjan	0	Kūhanjān	1441	29.2303	52.95894	352
+kuhardt	0	Kuhardt	749	49.14583	8.31444	329
+kuhastak	1	Kūhestak	1443	26.8021	57.0267	349
+kuhbach	0	Kühbach	747	48.49101	11.18691	360
+kuhbanan	0	Kūhbanān	1439	31.41029	56.28255	403
+kuhbonan	1	Kūhbanān	1439	31.41029	56.28255	403
+kuhdasht	0	Kūhdasht	1432	33.53335	47.60999	495
+kuhenjan	1	Kūhanjān	1441	29.2303	52.95894	352
+kuhestak	0	Kūhestak	1443	26.8021	57.0267	349
+kuhestan	1	Kuhsān	17	34.65389	61.19778	408
+kuhgiluyeh	1	Dehdasht	1442	30.79337	50.56508	476
+kuhi kheyl	0	Kūhī Kheyl	1419	36.68916	52.91333	335
+kuhikan	1	Karayün	3462	37.83493	41.11376	301
+kuhikheyl	1	Kūhī Kheyl	1419	36.68916	52.91333	335
+kuhin	0	Kūhīn	1429	36.37097	49.66259	315
+kuhinjun	1	Kūhanjān	1441	29.2303	52.95894	352
+kuhistak	1	Kūhestak	1443	26.8021	57.0267	349
+kuhkweai	1	Laguna	3657	35.03671	-107.38282	310
+kuhlan	1	Kuḩlān ‘Affār	3813	15.73309	43.71902	100
+kuhlan affar	0	Kuḩlān ‘Affār	3813	15.73309	43.71902	100
+kuhlungsborn	1	Ostseebad Kühlungsborn	750	54.14763	11.74318	387
+kuhmalahden kirkonkyla	0	Kuhmalahden Kirkonkylä	984	61.5046	24.56048	306
+kuhmalahti	1	Kuhmalahden Kirkonkylä	984	61.5046	24.56048	306
+kuhmo	0	Kuhmo	990	64.13333	29.51667	387
+kuhmo linn	1	Kuhmo	990	64.13333	29.51667	387
+kuhmoinen	0	Kuhmoinen	984	61.56667	25.18333	331
+kuhmoniemi	1	Kuhmo	990	64.13333	29.51667	387
+kuhna gurganj	1	Köneürgenç	3415	42.32613	59.15307	457
+kuhnah	2	Qal‘ah-ye Kuhnah	33	32.61591	63.66681	100
+	2	Kushk-e Kuhnah	17	34.8711	62.54762	100
+kuhnani	0	Kūhnānī	1432	33.40259	47.3273	389
+kuhndorf	0	Kühndorf	744	50.6086	10.4894	305
+kuhnhausen	0	Kühnhausen	744	51.03539	10.97115	304
+kuhnsdorf	0	Kühnsdorf	147	46.62194	14.63639	320
+kuhpayeh	0	Kūhpāyeh	1428	32.71511	52.43892	374
+kuhrstedt	0	Kührstedt	754	53.57747	8.80091	306
+kuhsan	0	Kuhsān	17	34.65389	61.19778	408
+kuhsar	0	Kuhsar	1418	35.96471	50.79112	404
+kui	1	Kui Buri	3318	12.08283	99.85431	428
+kui buri	0	Kui Buri	3318	12.08283	99.85431	428
+kui iong chhi	1	Guiyang	616	26.58333	106.71667	665
+kui kang chhi	1	Guigang	633	23.11603	109.59472	604
+kui kao	1	Kui Buri	3318	12.08283	99.85431	428
+kui kong su	1	Guigang	633	23.11603	109.59472	604
+kui lim su	1	Guilin	633	25.28022	110.29639	620
+kui nkhon	1	Qui Nhon	3755	13.77648	109.22367	572
+kui nua	1	Kui Buri	3318	12.08283	99.85431	428
+kui pon o dam	1	Couilly-Pont-aux-Dames	1024	48.88473	2.85677	331
+kui to	1	Heyin	612	36.04408	101.42874	100
+kui tun	1	Ittipaq	611	44.42356	84.90069	100
+kuibosev	1	Kuybyshev	2842	55.44783	78.31907	468
+kuibyschew	1	Samara	2792	53.20767	50.13553	607
+	1	Kuybyshev	2842	55.44783	78.31907	468
+kuibyschew smyschljajewka	1	Smyshlyayevka	2792	53.23913	50.39072	377
+kuibyshev	1	Samara	2792	53.20767	50.13553	607
+	1	Kuybyshev	2842	55.44783	78.31907	468
+	1	Rishton	3693	40.35667	71.28472	454
+kuibyshevabad	1	Abdurahmoni Jomí	3391	37.94636	68.80878	400
+kuibysheve	1	Vyshneve	3595	49.99702	32.63115	313
+kuibyshevka	1	Belogorsk	2853	50.91239	128.51238	483
+kuic	1	Cuijk	2412	51.73083	5.87917	356
+kuichapa	1	Cuichapa	2271	17.93889	-94.28	389	Moloacán
+	1	Cuichapa	2271	18.7715	-96.8689	350
+kuichong	1	Kwai Chung	1211	22.36828	114.13877	552
+kuijachapa	1	Cuiyachapa	2271	19.04501	-97.17372	335
+kuijn krijk	1	Queen Creek	3655	33.24866	-111.6343	454
+kuiju	1	Changyi	622	36.85361	119.39083	548
+kuikatlan	1	Cuicatlan	2275	17.80272	-96.95939	359
+kuikro	2	Konan Kuikro	573	7.12178	-5.33019	311
+kuilapam de gerrero	1	Cuilápam de Guerrero	2275	16.99626	-96.78003	409
+kuilbasedanan ga	1	North Branch	3649	45.51135	-92.98022	401
+kuilenburg	1	Culemborg	2411	51.955	5.22778	443
+kuils river	0	Kuils River	3842	-33.94208	18.70663	467
+kuilsrivier	1	Kuils River	3842	-33.94208	18.70663	467
+kuilung kiang	1	Yunjinghong	610	22.01479	100.79843	531
+kuima	1	Cuima	107	-13.24588	15.63664	100
+kuimba	1	Cuímba	102	-6.12085	14.62086	462
+kuimbo	1	Cuímba	102	-6.12085	14.62086	462
+kuinana	1	Kwinana	151	-32.23013	115.78128	448
+kuinbejan	1	Queanbeyan	155	-35.35493	149.232	380
+kuinbian	1	Queanbeyan	155	-35.35493	149.232	380
+kuindjanda	0	Kuindjanda	567	7.73418	-5.39057	306
+kuinjon	1	Qui Nhon	3755	13.77648	109.22367	572
+kuins	1	Queens	3645	40.68149	-73.83652	636
+kuinsberi	1	Queensbury	3645	43.37729	-73.61317	444
+kuinsi	1	Quincy	3642	42.25288	-71.00227	497
+	1	Quincy	3633	39.9356	-91.40987	461
+	1	Quincy	3621	30.58714	-84.58325	389
+	1	Quincy	3663	47.2343	-119.85255	387
+	1	Quincy	3656	39.93682	-120.94647	324
+	1	Quincy	3644	41.94421	-84.88385	322
+kuinstaun	1	Queenstown	3848	-31.89756	26.87533	507
+	1	Queenstown	157	-42.0805	145.55646	326
+kuippina	1	Kipen’	2826	59.67407	29.84977	349
+kuisilos	1	Cuisillos	2288	20.60938	-103.77604	357
+kuismala	1	Kuz’molovskiy	2826	60.10921	30.49092	411
+kuisong	1	Kusŏng-si	1658	39.97969	125.2529	449
+kuiti	2	Te Kuiti	2453	-38.33627	175.17014	369
+kuitlauak	1	Cuitláhuac	2271	18.81429	-96.72281	414
+kuitman	1	Quitman	3635	32.04015	-88.7281	335
+kuito	1	Quito	878	-0.22985	-78.52495	674
+	1	Cuíto	109	-12.38333	16.93333	555
+kuitseo del porvenir	1	Cuitzeo del Porvenir	2294	19.96912	-101.14053	401
+kuitseo la ehstansija	1	Cuitzeo (La Estancia)	2288	20.34278	-102.78389	375
+kuitun	1	Kuytun	2844	54.33886	101.50817	402
+	1	Ittipaq	611	44.42356	84.90069	100
+kuitun shi	1	Ittipaq	611	44.42356	84.90069	100
+kuivaisi	1	Kuyvozi	2826	60.31931	30.43631	307
+kuivaniemi	0	Kuivaniemi	981	65.57847	25.18814	330
+kuivasjaervi	0	Kuivasjärvi	981	65.06978	25.49695	335
+kuivasjarvi	0	Kuivasjärvi	981	65.06978	25.49695	335
+kuiya	0	Kuiya	611	37.29601	79.63575	464
+kuiza	1	Couiza	1027	42.94299	2.2555	311
+kuj	1	Kushimoto	1508	33.46839	135.77909	421
+kujaba	1	Cuiabá	382	-15.59611	-56.09667	579
+kujalnik	1	Kuyalnyk	3591	47.7303	29.56181	317
+kujama	0	Kujama	2356	10.45767	7.63808	411
+kujan	1	Gūjān	1435	32.24563	50.54189	379
+kujanaq	0	Kūjanaq	1431	38.49126	47.51066	329
+kujang	1	Kujang-ŭp	1658	39.86722	126.03028	429
+kujang dong	1	Kujang-ŭp	1658	39.86722	126.03028	429
+kujang up	0	Kujang-ŭp	1658	39.86722	126.03028	429
+kujavijos brestas	1	Brześć Kujawski	2583	52.60532	18.90173	366
+kujavijos izbica	1	Izbica Kujawska	2583	52.42073	18.7627	344
+kujawska	2	Izbica Kujawska	2583	52.42073	18.7627	344
+kujawski	2	Solec Kujawski	2583	53.08371	18.22572	418
+	2	Aleksandrów Kujawski	2583	52.87659	18.69345	409
+	2	Piotrków Kujawski	2583	52.55111	18.49905	370
+	2	Brześć Kujawski	2583	52.60532	18.90173	366
+	2	Lubień Kujawski	2583	52.40574	19.1644	311
+kujawskie	2	Złotniki Kujawskie	2583	52.89943	18.14564	338
+kujbisev	1	Kuybyshev	2842	55.44783	78.31907	468
+kujbishev	1	Kuybyshev	2842	55.44783	78.31907	468
+	1	Abdurahmoni Jomí	3391	37.94636	68.80878	400
+kujbisheve	1	Bilmak	3593	47.35914	36.65331	383
+	1	Albat	3586	44.629	33.86895	340
+	1	Vyshneve	3595	49.99702	32.63115	313
+kujbishevskij	1	Smolyanskyi	3587	48.01435	37.73586	477
+kujbishevskij rajon	1	Smolyanskyi	3587	48.01435	37.73586	477
+kujbysev	1	Kuybyshev	2842	55.44783	78.31907	468
+kujbysew	1	Kuybyshev	2842	55.44783	78.31907	468
+kujbyshau	1	Kuybyshev	2842	55.44783	78.31907	468
+kujbyshev	1	Samara	2792	53.20767	50.13553	607
+	1	Kuybyshev	2842	55.44783	78.31907	468
+	1	Haghartsin	91	40.77614	44.96847	356
+kujbyshevo	1	Bilmak	3593	47.35914	36.65331	383
+	1	Kuybyshevo	2786	47.81351	38.91153	376
+	1	Albat	3586	44.629	33.86895	340
+	1	Maloianysol	3587	47.38234	37.3282	330
+kujbyshevskij	1	Novoishimskoye	1716	53.2035	66.81431	100
+kujbyshevskij zaton	1	Kuybyshevskiy Zaton	2811	55.1593	49.1701	347
+kujbysjev	1	Kuybyshev	2842	55.44783	78.31907	468
+kujbysjevo	1	Kuybyshevo	2786	47.81351	38.91153	376
+kujbysjevskij zaton	1	Kuybyshevskiy Zaton	2811	55.1593	49.1701	347
+kujbyszew	1	Kuybyshev	2842	55.44783	78.31907	468
+kuje	0	Kuje	2389	8.87952	7.22756	499
+kujeda	1	Kuyeda	2783	56.4305	55.59139	398
+kujgan jar	1	Kuyganyor	3700	40.85444	72.30734	100
+kujganjar	1	Kuyganyor	3700	40.85444	72.30734	100
+kuji	0	Kuji	1554	40.18778	141.76889	454
+kujjanur	0	Kujjanūr	1363	9.87434	77.37467	385
+kujnaq	1	Kūjanaq	1431	38.49126	47.51066	329
+kujoako	1	Cuyoaco	2272	19.60192	-97.62024	328
+kujong	1	Gujeong	1672	37.71904	128.8799	100
+kujong ni	1	Gujeong	1672	37.71904	128.8799	100
+kujorskaia	1	Kuzhorskaya	2831	44.67512	40.31032	355
+kujorskaya	1	Kuzhorskaya	2831	44.67512	40.31032	355
+kujtun	1	Kuytun	2844	54.33886	101.50817	402
+kuju	0	Kuju	1389	23.72536	85.51023	433
+kujukstlauaka	1	Cuyuxtlahuac	2270	17.4811	-98.3442	317
+kujukuri	1	Katakai	1544	35.53333	140.45	417
+kujun	1	Qūdejān	1428	33.28248	50.31621	317
+kujutlan	1	Cuyutlán	2296	18.9192	-104.06969	301
+kujuvar	0	Kujuvar	1420	38.05993	46.13809	378
+kujvaniemi	1	Kuivaniemi	981	65.57847	25.18814	330
+kujvozi	1	Kuyvozi	2826	60.31931	30.43631	307
+kuk	1	Cuijk	2412	51.73083	5.87917	356
+kukange	1	Koekange	2413	52.69917	6.31667	304
+kukarka	1	Sovetsk	2789	57.58937	48.95525	425
+kukarnag	1	Kokernag	1362	33.57847	75.3181	382
+kukatpalle	1	Kukatpally	1367	17.48486	78.41376	553
+kukatpalli	1	Kukatpally	1367	17.48486	78.41376	553
+kukatpally	0	Kukatpally	1367	17.48486	78.41376	553
+kukawa	0	Kukawa	2366	12.92475	13.56617	421
+kukdeshwar	0	Kukdeshwar	1377	24.48285	75.26755	408
+kukelberg	1	Koekelberg	257	50.86117	4.33136	434
+kukenojs	1	Koknese	1846	56.65163	25.43637	346
+kuker	1	Kukur	74	40.86778	20.36361	100
+kukeri	1	Kukur	74	40.86778	20.36361	100
+kukernag	1	Kokernag	1362	33.57847	75.3181	382
+kukes	0	Kukës	75	42.07694	20.42194	456
+	1	Serik	3450	36.91748	31.10463	457
+kukesi	1	Kukës	75	42.07694	20.42194	456
+kukevill	1	Cookeville	3629	36.16284	-85.50164	451
+kukheti	1	Saloghlu	210	41.27524	45.35293	326
+kukhety	1	Saloghlu	210	41.27524	45.35293	326
+kukhl	1	Kuchl	144	47.62647	13.1448	332
+kukhmalakhti	1	Kuhmalahden Kirkonkylä	984	61.5046	24.56048	306
+kukhmo	1	Kuhmo	990	64.13333	29.51667	387
+kukhmojnen	1	Kuhmoinen	984	61.56667	25.18333	331
+kukhsan	1	Kuhsān	17	34.65389	61.19778	408
+kuki	1	Kukichūō	1525	36.06739	139.67498	518
+kukiang	1	Shaoguan	634	24.8	113.58333	601
+kukiat	1	New Hempstead	3645	41.14982	-74.03375	373
+kukichuo	0	Kukichūō	1525	36.06739	139.67498	518
+kukikan	1	Karayün	3462	37.83493	41.11376	301
+kukimpu	1	Coquimbo	589	-29.95332	-71.33947	521
+kukio	1	Cuquío	2288	20.92757	-103.02393	367
+kukkola	1	Kukola	987	60.41184	22.22798	287
+kukkudakhandi	0	Kukkudākhandi	1387	19.39361	84.755	387
+kukkudakhandy	1	Kukkudākhandi	1387	19.39361	84.755	387
+kuklis	0	Kuklis	2031	41.40528	22.66528	364
+kuklish	1	Kuklis	2031	41.40528	22.66528	364
+kukljica	0	Kukljica	1246	44.03472	15.24556	280
+kukmara	1	Kukmor	2811	56.18648	50.89404	423
+kukmirn	0	Kukmirn	146	47.07544	16.21033	287
+kukmor	0	Kukmor	2811	56.18648	50.89404	423
+	2	Russkiy Kukmor	2787	56.67167	48.14139	328
+kukoboj	1	Kukoboy	2829	58.70089	39.91427	303
+kukoboy	0	Kukoboy	2829	58.70089	39.91427	303
+kukola	0	Kukola	987	60.41184	22.22798	287
+kukong	1	Shaoguan	634	24.8	113.58333	601
+kukong hsien	1	Shaoguan	634	24.8	113.58333	601
+kukouma	1	Krikouma	565	7.4074	-7.49732	320
+kukow	0	Kuków	2574	49.73252	19.48485	312
+kukra hill	0	Kukra Hill	2405	12.24096	-83.74517	100
+kuks	1	Kukës	75	42.07694	20.42194	456
+kukseki	1	Coxsackie	3645	42.35092	-73.8029	343
+kuksgafen	1	Cuxhaven	754	53.86828	8.69902	472
+kukshi	0	Kukshi	1377	22.20677	74.75788	445
+kuksi	1	Kukës	75	42.07694	20.42194	456
+kukskhafen	1	Cuxhaven	754	53.86828	8.69902	472
+kukskhaven	1	Cuxhaven	754	53.86828	8.69902	472
+kukspala	1	Cuxpala	2288	20.55972	-103.64442	314
+kukstaun	1	Cookstown	1040	54.64305	-6.74595	404
+kuktaun	1	Cooktown	154	-15.4657	145.24984	350
+kuku khoto	1	Hohhot	636	40.81056	111.65222	654
+kukub	1	Kukup	2303	1.3233	103.4426	315
+kukubeli	1	Xireg	612	36.91866	98.44463	100
+kukuch	1	Kukës	75	42.07694	20.42194	456
+kukuchucho	1	Cucuchucho	2294	19.58322	-101.63119	312
+kukuiula	2	Omao-Kukuiula	3667	21.90097	-159.48594	355
+kukujulapa	1	Cucuyulapa	2281	17.99089	-93.25591	362
+kukullovar	1	Cetatea de Baltă	2741	46.24794	24.17244	331
+kukum	0	Kukum	2879	-9.43468	159.98193	311
+kukumbi	1	Cucumbi	93	-10.27971	19.05018	100
+kukumor russkiy	1	Russkiy Kukmor	2787	56.67167	48.14139	328
+kukuna	0	Kukuna	3183	9.39841	-12.66476	389
+kukup	0	Kukup	2303	1.3233	103.4426	315
+kukur	0	Kukur	74	40.86778	20.36361	100
+kukurecani	0	Kukurečani	2073	41.09562	21.32454	338
+kukurechani	1	Kukurečani	2073	41.09562	21.32454	338
+kukuri	1	Kukur	74	40.86778	20.36361	100
+kukurpe	1	Cucurpe	2287	30.33073	-110.70534	278
+kukuruzari	2	Donji Kukuruzari	1251	45.26639	16.48333	230
+kukuruzen	1	Cucuruzeni	1921	47.48838	28.72561	306
+kukuruzeni	1	Cucuruzeni	1921	47.48838	28.72561	306
+kukuruzeny	1	Cucuruzeni	1921	47.48838	28.72561	306
+kukus	1	Kukës	75	42.07694	20.42194	456
+	1	Kilkís	1132	40.99302	22.87433	436
+kukush	1	Kukës	75	42.07694	20.42194	456
+	1	Kilkís	1132	40.99302	22.87433	436
+kukushkine	1	Kukushkino	3586	45.71924	33.3903	301
+kukushkino	0	Kukushkino	3586	45.71924	33.3903	301
+kukushtan	0	Kukushtan	2783	57.6464	56.4952	369
+kukusjtan	1	Kukushtan	2783	57.6464	56.4952	369
+kukuta	1	Cúcuta	655	7.90745	-72.5049	589
+kukuyevka	1	Znamenka	2793	52.89789	35.97703	408
+kukvil	1	Cookeville	3629	36.16284	-85.50164	451
+kul	1	Kuala Lumpur	2312	3.1412	101.68653	646
+	1	Kula	3452	38.54726	28.64976	449
+	1	Cool	3656	38.88722	-121.01472	361
+	2	Kara-Kul’	1608	41.62828	72.67027	443
+kul tepe	1	Sho‘rchi	3692	37.99944	67.7875	440
+	1	Gol Tappeh	1433	35.21904	48.20595	335
+kul vali	1	Cool Valley	3634	38.72783	-90.31011	308
+kul vallehj	1	Cool Valley	3634	38.72783	-90.31011	308
+kul vehlli	1	Cool Valley	3634	38.72783	-90.31011	308
+kul velli	1	Cool Valley	3634	38.72783	-90.31011	308
+kula	0	Kula	3452	38.54726	28.64976	449
+	0	Kula	3667	20.79094	-156.32695	381
+	0	Kula	285	43.8879	22.52241	357
+	0	Kula	2776	45.60889	19.52639	100
+	1	Koula	2094	13.11382	-7.65231	100
+kula norinska	0	Kula Norinska	1239	43.03111	17.605	233
+kulab	1	Kŭlob	3391	37.91459	69.78454	533
+kulachi	0	Kulachi	2565	31.93058	70.45959	439
+kulad	0	Kulad	1387	20.84253	85.16665	363
+kulahli	1	Gülpınar	3467	39.53278	26.12056	309
+kulai	0	Kulai	2303	1.6561	103.6032	480
+	2	Bandar Putra Kulai	2303	1.64958	103.62661	430
+kulakija	1	Chalástra	1132	40.62643	22.73291	396
+kulakkaya	1	Yavuzkemal	3514	40.69329	38.33723	100
+kulaksiz	1	Kırklar Mahallesi	3498	38.75497	42.43279	334
+kulali	1	Karmirgyugh	85	40.33103	45.14598	369
+	1	Aygedzor	91	40.83121	45.54483	321
+kulaman	0	Kulaman	2554	6.46001	124.08767	353
+	1	Culaman	2556	5.96028	125.65861	355
+kulambog	1	Kolumbug	2554	6.52389	124.60833	341
+kulamutu	1	Koulamoutou	1030	-1.13667	12.46399	449
+kulan	0	Kulan	1715	42.91018	72.71571	412
+kulanly	1	Oguzhan	3416	37.31817	61.08618	381
+kulapis	0	Kulapis	344	4.85045	114.82322	330
+kulappuram	0	Kulappuram	1363	8.32195	77.14892	389
+kular	1	Govlar	195	40.94595	45.73175	419
+kulari	0	Kulari	1101	13.4	-14.08333	386
+	1	Kulary	2794	43.23972	45.50417	367
+kularpy	1	Kolape	2558	5.07028	119.89694	345
+kulary	0	Kulary	2794	43.23972	45.50417	367
+kulase	0	Kulase	2558	5.9052	120.9569	385
+kulasegaram	0	Kulasegaram	1363	8.36319	77.29777	424
+kulasekarapuram	0	Kulasēkarapuram	1379	9.0912	76.53034	443
+kulasekharam	1	Kulasegaram	1363	8.36319	77.29777	424
+kulasi	1	Kulase	2558	5.9052	120.9569	385
+kulasian	1	Culasian	2546	11.30694	124.61056	340
+kulathummal	0	Kulathummal	1379	8.5073	77.08145	461
+kulathur	1	Kulattūr	1363	9.0032	78.1928	403	Thoothukkudi
+kulatka	2	Staraya Kulatka	2807	52.72932	47.62145	378
+kulattuppalaiyam	0	Kulattuppālaiyam	1363	10.76133	77.58425	425
+kulattur	0	Kulattūr	1363	11.84858	77.75119	411	Salem
+	0	Kulattūr	1363	10.70516	78.55068	405	Tiruchirappalli
+	0	Kulattūr	1363	9.0032	78.1928	403	Thoothukkudi
+kulauloa	1	Koolauloa	3667	21.60579	-157.9265	420
+kulautuva	0	Kulautuva	1805	54.94212	23.64218	316
+kulay	2	Kulay-Kulay	2558	5.94528	121.2325	345
+kulay kulay	0	Kulay-Kulay	2558	5.94528	121.2325	345
+kulayb	2	Dār Kulayb	301	26.06861	50.50389	482
+	2	Farīj Kulayb	2724	25.31313	51.4929	422
+kulbakine	1	Kulbakyne	3601	46.91472	32.07968	343
+kulbakyne	0	Kulbakyne	3601	46.91472	32.07968	343
+kulbarga	1	Kalaburagi	1370	17.33583	76.83757	573
+kulbi	1	Koghb	91	41.18184	44.97608	367
+kulbisat	1	Khulbisāt	15	33.4948	70.00605	100
+kulchester	1	Colchester	1038	51.88921	0.90421	511
+kulchigash	1	Chayek	1610	41.92768	74.51699	358
+kulchiievetska	2	Slobidka-Kulchiievetska	3603	48.66187	26.66204	100
+kulchiyevskaya slobodka	1	Slobidka-Kulchiievetska	3603	48.66187	26.66204	100
+kulchora	1	Nekrasovka	3586	45.44085	34.98584	302
+kuldiga	0	Kuldīga	1845	56.97399	21.95721	399
+kuldigas	1	Kuldīga	1845	56.97399	21.95721	399
+kuldja	1	Yining	611	43.97799	81.51804	100
+kuldscha	1	Yining	611	43.97799	81.51804	100
+kuldur	0	Kul’dur	2855	49.20468	131.63744	329
+kuldyga	1	Kuldīga	1845	56.97399	21.95721	399
+kuldzha	1	Yining	611	43.97799	81.51804	100
+kuleaen	0	Kuleaen	1631	13.82147	104.69824	100
+kulebaki	0	Kulebaki	2810	55.41333	42.5325	458
+kulebra	1	Culebra	2631	18.30301	-65.30099	317
+kulej paper	1	Papër	74	41.05167	19.96083	380
+kulej paperi	1	Papër	74	41.05167	19.96083	380
+kulemborg	1	Culemborg	2411	51.955	5.22778	443
+kulemborx	1	Culemborg	2411	51.955	5.22778	443
+kulempang	0	Kulempang	2558	7.51944	124.38972	338
+kulen	1	Coulaines	1021	48.02409	0.20411	390
+	1	Kuleaen	1631	13.82147	104.69824	100
+kulera	1	Cullera	949	39.16667	-0.25	438
+kuleredo	1	Culleredo	962	43.28788	-8.38858	448
+kuleshovka	0	Kuleshovka	2786	47.07855	39.55532	417
+kulesjovka	1	Kuleshovka	2786	47.07855	39.55532	417
+kulevca	1	Kulevcha	3591	46.03323	29.94032	361
+kulevcha	0	Kulevcha	3591	46.03323	29.94032	361
+kulewcza	1	Kulevcha	3591	46.03323	29.94032	361
+kulewtscha	1	Kulevcha	3591	46.03323	29.94032	361
+kulgam	0	Kulgam	1362	33.64456	75.01923	437
+kulgam tehsil	1	Kulgam	1362	33.64456	75.01923	437
+kulgam tekhsil	1	Kulgam	1362	33.64456	75.01923	437
+kulhudhuffushi	0	Kulhudhuffushi	2254	6.62207	73.06998	398
+kuli	0	Kuli	2819	42.01845	47.24342	359
+	1	Kulai	2303	1.6561	103.6032	480
+kuli mayak	1	Guwlymaýak	3412	40.24698	52.74096	327
+kulia avyly	1	Kulia Village	3547	-6.10819	177.33393	237
+kulia koeyue	1	Kulia Village	3547	-6.10819	177.33393	237
+kulia koyu	1	Kulia Village	3547	-6.10819	177.33393	237
+kulia qishlogi	1	Kulia Village	3547	-6.10819	177.33393	237
+kulia village	0	Kulia Village	3547	-6.10819	177.33393	237
+kuliakan	1	Culiacán	2291	24.80209	-107.39421	591
+kuliakansito	1	Culiacancito	2291	24.82492	-107.53444	364
+kulianin	1	Culianin	2549	14.91511	120.89847	388
+kuliauau kalani iki	1	Kuliouou - Kalani Iki	3667	21.29713	-157.745	421
+kulidg	1	Coolidge	3655	32.97784	-111.51762	409
+kulidg korner	1	Coolidge Corner	3642	42.34593	-71.1245	372
+kulidz	1	Coolidge	3655	32.97784	-111.51762	409
+kulidzh	1	Coolidge	3655	32.97784	-111.51762	409
+kulidzhan	1	Spandaryan	86	40.66105	44.01551	320
+kulihao	1	Colihaut	780	15.48478	-61.46215	295
+kulija ajyly	1	Kulia Village	3547	-6.10819	177.33393	237
+kulijakan	1	Culiacán	2291	24.80209	-107.39421	591
+kulijakansito	1	Culiacancito	2291	24.82492	-107.53444	364
+kulijan	1	Spandaryan	86	40.66105	44.01551	320
+	1	Sarahart	92	40.87043	44.21407	319
+kuliki	1	Slatyne	3598	50.21041	36.15376	382
+kulikiv	1	Kulykiv	3590	49.97954	24.07817	360	49.98° N 24.08° E
+	1	Kulykiv	3590	50.31424	24.81757	358	Sheptytskyi Raion
+	1	Kulykiv	3590	49.99188	24.04476	100	49.99° N 24.04° E
+kulikivka	1	Kulykivka	3607	51.3729	31.64604	369
+kulikivske	1	Kulykivske	3587	48.10927	38.54268	301
+kuliko 2da sekson	1	Cúlico 2da. Sección	2281	18.14116	-93.13222	315
+kulikoras	1	Koulikoro	2094	12.86273	-7.55985	481
+kulikoro	1	Koulikoro	2094	12.86273	-7.55985	481
+kulikov	1	Kulykiv	3590	49.97954	24.07817	360	49.98° N 24.08° E
+	1	Kulykiv	3590	50.31424	24.81757	358	Sheptytskyi Raion
+	1	Kulykiv	3590	49.99188	24.04476	100	49.99° N 24.04° E
+kulikove	1	Kulykove	3611	50.49216	30.61559	350
+	1	Kolomatske	3595	49.60901	34.7676	292
+kulikove pole	1	Kulykove	3611	50.49216	30.61559	350
+kulikovka	1	Kulykivka	3607	51.3729	31.64604	369
+kulikow	1	Kulykiv	3590	49.97954	24.07817	360	49.98° N 24.08° E
+	1	Kulykiv	3590	49.99188	24.04476	100	49.99° N 24.04° E
+kulikowka	1	Kulykivka	3607	51.3729	31.64604	369
+kulikuv	1	Kulykiv	3590	50.31424	24.81757	358	Sheptytskyi Raion
+	1	Kulykiv	3590	49.99188	24.04476	100	49.99° N 24.04° E
+kulikɔrɔ	1	Koulikoro	2094	12.86273	-7.55985	481
+kulim	0	Kulim	2299	5.36499	100.56177	523
+kulinichi	1	Kulynychi	3598	49.98178	36.38283	348
+kulinici	1	Kulynychi	3598	49.98178	36.38283	348
+kulinitxi	1	Kulynychi	3598	49.98178	36.38283	348
+kulion	1	Culion	2553	11.8904	120.0222	437
+kuliouou	0	Kuli‘ou‘ou	3667	21.28761	-157.73896	376
+kuliouou kalani iki	0	Kuliouou - Kalani Iki	3667	21.29713	-157.745	421
+kulipapa	1	Colipapa	2547	9.4726	122.5616	389
+kulis	1	Kulosaari	989	60.18572	25.00516	330
+kulischewka	1	Kuleshovka	2786	47.07855	39.55532	417
+kulishivka	0	Kulishivka	3609	48.54972	27.20394	304
+kulishovka	1	Kulishivka	3609	48.54972	27.20394	304
+kulit	1	Culit	2561	8.94722	125.35694	346
+kulitschewka	1	Kolychivka	3607	51.41558	31.30298	317
+kulittalai	0	Kulittalai	1363	10.93487	78.41251	445

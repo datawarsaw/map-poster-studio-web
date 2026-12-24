@@ -1,0 +1,1305 @@
+#9b12d0181f73
+grande	2	Ferrière-la-Grande	1016	50.25521	3.99288	377
+	2	Huerta Grande	128	-31.0752	-64.49063	375
+	2	Puente Grande	2288	20.56832	-103.15627	375
+	2	Ribeira Grande	2689	38.51667	-28.7	372	38.52° N 28.70° W
+	2	Carmen Grande	2547	10.3787	122.9156	370
+	2	Corrego Grande	374	-27.60141	-48.50593	370
+	2	Erval Grande	380	-27.39056	-52.57056	369
+	2	Río Grande	2512	-14.516	-75.19933	367
+	2	Várzea Grande	367	-6.54472	-42.24639	366
+	2	Piedade do Rio Grande	378	-21.46861	-44.19611	366
+	2	Volta Grande	378	-21.77056	-42.53889	365
+	2	Olho d'Água Grande	366	-10.05833	-36.81667	364
+	2	Mexilhoeira Grande	2675	37.15858	-8.61487	361
+	2	Osteria Grande	1463	44.42845	11.5218	361
+	2	Bitag Grande	2555	17.90244	121.85013	360
+	2	Ribeira Grande	2689	37.82175	-25.52141	360	37.82° N 25.52° W
+	2	Pedrógão Grande	2678	39.91835	-8.1459	359
+	2	Lázaro Cárdenas (Rancho Grande)	2289	23.45056	-102.9625	359
+	2	Valley Grande	3617	32.50902	-86.98749	359
+	2	Pinhal Grande	380	-29.34611	-53.30667	358
+	2	Pedra Grande	364	-5.15028	-35.87889	356
+	2	Ciénega Grande	2298	22.19413	-102.01856	353
+	2	Sainte-Foy-la-Grande	1015	44.84073	0.2172	351
+	2	El Carrizal Grande	2286	20.70634	-101.306	349
+	2	Ribeira Grande	709	17.1825	-25.065	348
+	2	Llano Grande	3618	26.1298	-97.96806	348
+	2	Morro Grande	374	-28.80056	-49.72083	348
+	2	Serra Grande	359	-7.21528	-38.36972	347
+	2	Campo Grande	2271	18.82271	-97.01238	346
+	2	Santa Cruz el Grande	2288	20.37454	-102.86382	345
+	2	Villenauxe-la-Grande	1018	48.58333	3.55	343
+	2	Rio Grande	3637	39.01456	-74.88156	343
+	2	Cochoapa el Grande	2270	17.1925	-98.45513	342
+	2	Cerro Grande	380	-27.60611	-53.16667	338
+	2	Palma Grande	2295	21.99333	-105.38944	338
+	2	Taboleiro Grande	364	-5.93	-38.045	337
+	2	São Miguel da Baixa Grande	367	-5.86497	-42.18686	336
+	2	San Antonio el Grande	2273	20.45702	-98.03523	336
+	2	San José Buenavista el Grande	2269	19.41109	-99.58029	336
+	2	Mojón Grande	116	-27.71202	-55.15743	335
+	2	Casa Grande	378	-20.79278	-43.93028	335
+	2	Potrero Grande	2480	8.88305	-79.83006	331
+	2	Loma Grande	2271	18.9225	-97.23083	330
+	2	Monte Grande	2286	20.99806	-101.86333	330
+	2	Río Grande	2294	20.34417	-102.00556	330
+	2	Llano Grande	2292	23.86376	-105.20567	329
+	2	Santiago Llano Grande	2275	16.48833	-98.28972	328
+	2	Monte Grande	2281	17.93558	-92.26425	326
+	2	Monte Grande	2610	18.08746	-67.1074	326
+	2	Roblada Grande	2274	16.48909	-93.19499	324
+	2	Palmar Grande	115	-27.94127	-57.90102	323
+	2	Lajeado Grande	374	-26.85806	-52.56722	323
+	2	La Cruz de Río Grande	2405	13.1129	-84.18588	323
+	2	Mazín Grande	2275	18.1163	-96.30956	321
+	2	San Francisco Grande	2278	20.70063	-88.47322	321
+	2	Chiriquí Grande	2491	8.94938	-82.11707	319
+	2	Venta Grande	2272	20.11893	-98.09944	319
+	2	Llano Grande	2291	25.75222	-108.0846	319
+	2	Churuquita Grande	2484	8.59941	-80.27064	318
+	2	Rancho Grande	1229	14.68852	-87.49525	317
+	2	San Jerónimo el Grande	2270	18.21167	-100.50179	317
+	2	Llano Grande	2271	19.36958	-96.88379	315
+	2	San Diego el Grande	2286	20.88764	-101.40994	315
+	2	Llano Grande	2270	16.9392	-99.43313	313
+	2	Cerro Armadillo Grande	2275	17.86611	-96.30861	311
+	2	Llano Grande	2269	18.82754	-99.76738	310
+	2	Cerro Grande	2271	20.23861	-97.68194	310
+	2	Palmarejo Grande	698	14.92031	-23.54036	308
+	2	Arroyo Grande	2274	17.19122	-92.87207	307
+	2	Treppo Grande	1464	46.19988	13.1535	306
+	2	San Miguel el Grande	2270	17.24533	-98.23553	306
+	2	El Palmar Grande	2274	15.50101	-92.25384	306
+	2	Mesa Grande	2298	21.80299	-102.72067	306
+	2	El Cuitzillo Grande	2294	19.77972	-101.11694	306
+	2	Chapallal Grande	2274	17.29631	-92.94519	305
+	2	Palmar Grande	2271	18.51511	-96.7788	305
+	2	Cerro Grande	1221	13.81667	-87.25	304
+	2	Suaqui Grande	2287	28.39382	-109.88775	304
+	2	Pinheiro Grande	2670	39.39212	-8.4341	303
+	2	Río Grande	2484	8.43189	-80.48699	303
+	2	San Pablo el Grande	2273	20.35998	-98.16014	303
+	2	San Miguel el Grande	2275	17.04643	-97.62133	302
+	2	San Juan Grande	2286	20.37628	-101.52719	302
+	2	Lodo Grande	2270	17.60972	-99.21194	302
+	2	Xoconoxtle el Grande	2286	20.93891	-100.98101	301
+	2	Rancho Grande	2275	18.35389	-96.34944	301
+	2	Tlamaya Grande	2272	20.14689	-97.80313	301
+	2	San José Estancia Grande	2275	16.36474	-98.25095	299
+	2	Sama Grande	2515	-17.79102	-70.49952	292
+	2	Sabana Grande	2490	7.88069	-80.63817	277
+	2	Sabana Grande	2486	7.83876	-80.36595	273
+	2	Jacas Grande	2497	-9.53965	-76.73639	269
+	2	Llano Grande	2484	8.63465	-80.43986	265	Distrito de La Pintada
+	2	Llano Grande	2479	8.07559	-81.13475	253
+	2	Llano Grande	2490	7.97438	-80.70933	233
+	2	Río Grande	2479	7.71907	-81.33423	191
+	2	Odalengo Grande	1467	45.10922	8.16748	174
+	2	Cachoeira Grande	362	-2.9298	-44.05438	100
+	2	Playa Grande	1141	15.9855	-90.77292	100
+	2	Sabana Grande	3720	9.4018	-70.79812	100
+	2	Piñas Grande	873	-3.66782	-79.69635	100
+	2	Lonya Grande	2498	-6.095	-78.42139	100
+	2	Casa Grande	2500	-7.74389	-79.18639	100
+	2	Río Grande	2489	8.61713	-81.3033	100
+	2	Palo Grande	2483	8.35163	-82.60639	100
+	2	Llano Grande	2484	8.45505	-80.23041	100	Distrito de Antón
+	2	Valle Grande	124	-23.47604	-64.94822	100
+	2	Huayllay Grande	2513	-12.94239	-74.70182	100
+	2	Rancho Grande	2400	13.23695	-85.55817	100
+	2	Pampas Grande	2494	-9.65537	-77.82657	100
+	2	Pelileo Grande	879	-1.32969	-78.52784	100
+	2	San Luis Grande	2496	-7.15729	-78.86791	100
+grande anse	1	Le Lorrain	2145	14.83257	-61.05553	392
+	1	Beauséjour	1113	16.30413	-61.07375	324
+grande baie	1	Grand Baie	2234	-20.01816	57.58015	409
+grande cache	0	Grande Cache	468	53.88335	-119.13585	352
+grande case	1	Grand-Case	1969	18.10476	-63.05358	380
+grande city	2	Rio Grande City	3618	26.37979	-98.8203	416
+grande da serra	2	Rio Grande da Serra	373	-23.74417	-46.39833	465
+grande dahlac	1	Dehalak’ Kebīr	942	15.68333	40.01667	340
+grande de boya	2	Sabana Grande de Boyá	782	18.94498	-69.79331	423
+grande de gastelum	2	Agua Caliente Grande (De Gastélum)	2291	26.53762	-108.34814	319
+grande de palenque	2	Sabana Grande de Palenque	783	18.26256	-70.14821	368
+grande digue	0	Grande-Digue	477	46.30014	-64.56546	336
+grande do araguaia	2	Brejo Grande do Araguaia	363	-5.69889	-48.41306	383
+grande do maranhao	2	Lagoa Grande do Maranhão	362	-4.99114	-45.38607	406
+grande do piaui	2	Campo Grande do Piauí	367	-7.13366	-41.0376	378
+	2	Rio Grande do Piauí	367	-7.77599	-43.13538	376
+	2	Caldeirão Grande do Piauí	367	-7.33243	-40.63875	374
+grande do ribeiro	2	Baixa Grande do Ribeiro	367	-7.85028	-45.21361	412
+grande do rio pardo	2	Vargem Grande do Rio Pardo	378	-15.40278	-42.3075	367
+grande do sul	2	Campina Grande do Sul	376	-25.30556	-49.05528	464
+	2	Vargem Grande do Sul	373	-21.83222	-46.89361	460
+	2	Cerro Grande do Sul	380	-30.59722	-51.75121	396
+grande ecaille	1	Port Sulphur	3625	29.48049	-89.69395	325
+grande frente	2	Achada Grande Frente	698	14.91804	-23.50077	331
+grande gaube	1	Grand Gaube	2234	-20.00639	57.66083	389
+grande goave	1	Grangwav	1261	18.4259	-72.76995	469
+grande gosier	1	Grand Gosier	1262	18.18543	-71.9182	423
+grande motte	2	La Grande-Motte	1027	43.56076	4.08482	387
+grande moyeuvre	1	Moyeuvre-Grande	1018	49.25294	6.04467	396
+grande paroisse	2	La Grande-Paroisse	1024	48.38682	2.90157	340
+	2	Maizières-la-Grande-Paroisse	1018	48.51012	3.78573	319
+grande paulista	2	Vargem Grande Paulista	373	-23.60333	-47.02639	470
+grande port	1	Port Sulphur	3625	29.48049	-89.69395	325
+grande prairie	0	Grande Prairie	468	55.16667	-118.80271	485
+grande reviere sud est	1	Grande Rivière Sud Est	2237	-20.289	57.784	339
+grande riviere	0	Grande-Riviere	470	48.40026	-64.50108	353
+	0	Grande Rivière	1753	14.03252	-60.95331	305
+	1	Grande Rivière du Nord	1264	19.57744	-72.16872	395
+grande riviere du nord	0	Grande Rivière du Nord	1264	19.57744	-72.16872	395
+grande riviere noire	0	Grande Rivière Noire	2235	-20.361	57.373	337
+grande riviere sud est	0	Grande Rivière Sud Est	2237	-20.289	57.784	339
+grande ronde	1	Grand Ronde	3665	45.06011	-123.60928	322
+grande saline	0	Grande Saline	1257	19.26513	-72.76897	325
+grande synthe	0	Grande-Synthe	1016	51.0154	2.29975	437
+grande tras	2	Achada Grande Trás	698	14.92074	-23.48727	332
+grande vallee	0	Grande-Vallée	470	49.22402	-65.13316	304
+grandelbruech	1	Grendelbruch	1018	48.49272	7.32239	309
+grandelbrueech	1	Grendelbruch	1018	48.49272	7.32239	309
+grandes	2	Nuevo Casas Grandes	2290	30.41552	-107.91166	474
+	2	Casas Grandes	2290	30.3775	-107.95202	372
+	2	Pedras Grandes	374	-28.43583	-49.185	363
+	2	Puentes Grandes	684	23.1	-82.4	347
+grandes rios	0	Grandes Rios	376	-24.14639	-51.50639	375
+grandes ventes	1	Les Grandes-Ventes	1023	49.78544	1.22921	327
+grandesa	1	Gandesa	964	41.05375	0.4385	347
+grandeza	1	La Grandeza	2274	15.51078	-92.22603	302
+grandfontaine	0	Grandfontaine	1025	47.19763	5.90079	316
+grandforksa	1	Grand Forks	3650	47.92526	-97.03285	476
+grandfresnoy	0	Grandfresnoy	1016	49.37218	2.65216	319
+grandhan	0	Grandhan	256	50.32944	5.40996	320
+grandi	1	Grundy	3619	37.27789	-82.09902	299
+grandi centr	1	Grundy Center	3648	42.36165	-92.76853	344
+grandijl viladzh	1	Grandyle Village	3645	42.99645	-78.95504	367
+grandis insula	1	Grand Island	3651	40.92501	-98.34201	471
+grandola	0	Grândola	2680	38.17718	-8.56675	403
+	1	Grandola ed Uniti	1466	46.02488	9.21274	314
+grandola e unii	1	Grandola ed Uniti	1466	46.02488	9.21274	314
+grandola ed owniti	1	Grandola ed Uniti	1466	46.02488	9.21274	314
+grandola ed unici	1	Grandola ed Uniti	1466	46.02488	9.21274	314
+grandola ed uniti	0	Grandola ed Uniti	1466	46.02488	9.21274	314
+grandola ehd uniti	1	Grandola ed Uniti	1466	46.02488	9.21274	314
+grandolla et municipia coniuncta	1	Grandola ed Uniti	1466	46.02488	9.21274	314
+grandon	1	Fairport Harbor	3627	41.75004	-81.27399	349
+grandon lehjks	1	Crandon Lakes	3637	41.12426	-74.83989	307
+grandorf	1	Hradec nad Svitavou	743	49.71143	16.48058	320
+grandris	0	Grandris	1020	46.0378	4.47526	304
+grands bois	1	Cornillon	1261	18.67546	-71.95271	388
+grands carmes	2	Les Grands Carmes	1026	43.30038	5.37275	358
+grands monts	1	Saint-Jean-de-Monts	1021	46.79313	-2.06076	387
+grandson	0	Grandson	549	46.80946	6.646	344
+grandula	1	Grandola ed Uniti	1466	46.02488	9.21274	314
+grandvaux	2	Saint-Laurent-en-Grandvaux	1025	46.58333	5.95	325
+grandview	0	Grandview	3634	38.88584	-94.53301	440
+	0	Grandview	3663	46.25097	-119.9017	405
+	0	Grandview	3618	32.27042	-97.17918	321
+	0	Grandview	3627	39.19422	-84.72439	317
+	0	Grandview	3633	39.81644	-89.61871	316
+grandview heights	0	Grandview Heights	3627	39.97979	-83.04074	387
+grandview plaza	0	Grandview Plaza	3623	39.02916	-96.78917	322
+grandview woodlands	0	Grandview-Woodlands	467	49.27738	-123.07079	417
+grandvil	1	Grandville	3644	42.90975	-85.76309	420
+grandvill	1	Grandville	3644	42.90975	-85.76309	420
+grandvillars	0	Grandvillars	1025	47.53929	6.971	349
+grandville	0	Grandville	3644	42.90975	-85.76309	420
+	1	Granville	3640	39.64591	-79.98729	341
+grandvilliers	0	Grandvilliers	1016	49.66547	1.94088	348
+grandvju	1	Grandview	3634	38.88584	-94.53301	440
+	1	Grandview	3663	46.25097	-119.9017	405
+	1	Grandview	3618	32.27042	-97.17918	321
+	1	Grandview	3627	39.19422	-84.72439	317
+	1	Grandview	3633	39.81644	-89.61871	316
+grandvju gajts	1	Grandview Heights	3627	39.97979	-83.04074	387
+grandvju khajts	1	Grandview Heights	3627	39.97979	-83.04074	387
+grandvju plaza	1	Grandview Plaza	3623	39.02916	-96.78917	322
+grandvud park	1	Grandwood Park	3633	42.39308	-87.98674	372
+grandvuju	1	Grandview	3627	39.19422	-84.72439	317
+grandwood park	0	Grandwood Park	3633	42.39308	-87.98674	372
+grandyle	1	Grandyle Village	3645	42.99645	-78.95504	367
+grandyle village	0	Grandyle Village	3645	42.99645	-78.95504	367
+grane	0	Grane	1020	44.73255	4.92203	323
+granen	0	Grañén	956	41.94104	-0.36941	330
+granera	0	Granera	964	41.72741	2.05924	195
+graneros	0	Graneros	593	-34.06863	-70.72747	437
+	0	Graneros	125	-27.6489	-65.44004	372
+grange	0	Grange	152	-34.90223	138.49022	376
+	0	Grange	154	-27.42251	153.01527	333
+	2	La Grange	3633	41.80503	-87.86923	420
+	2	La Grange	3624	38.40757	-85.37885	394
+	2	La Grange	3618	29.9055	-96.87665	367
+	2	La Grange	3636	35.30683	-77.78803	345
+	2	Middleton Grange	155	-33.91704	150.84186	342
+	2	Saint-Germain-de-la-Grange	1024	48.83436	1.89884	326
+	2	Trimdon Grange	1038	54.71414	-1.42611	312
+grange hill	0	Grange Hill	1485	18.31062	-78.18431	402
+	0	Grange Hill	1038	51.61185	0.08612	388
+grange over sands	0	Grange-over-Sands	1038	54.18508	-2.92488	368
+grange park	2	La Grange Park	3633	41.83475	-87.86173	413
+grangehr	1	Granger	3648	41.7611	-93.82439	316
+grangemouth	0	Grangemouth	1039	56.01141	-3.72183	421
+grangenal	1	Granjenal	2268	22.3927	-100.06893	318
+granger	0	Granger	3622	41.75338	-86.11084	448
+	0	Granger	3663	46.34207	-120.18727	357
+	0	Granger	3618	30.71769	-97.44278	318
+	0	Granger	3648	41.7611	-93.82439	316
+granger hunter	1	West Valley City	3658	40.69161	-112.00105	513
+granges	1	Grenchen	546	47.1921	7.39586	420
+	1	Granges-sur-Vologne	1018	48.14517	6.79095	340
+	2	Guilherand-Granges	1020	44.93278	4.87372	406
+granges les valence	1	Guilherand-Granges	1020	44.93278	4.87372	406
+granges sur vologne	0	Granges-sur-Vologne	1018	48.14517	6.79095	340
+grangesberg	0	Grängesberg	2941	60.07465	15.00784	333
+grangevill	1	Grangeville	3661	45.92655	-116.12237	350
+grangeville	0	Grangeville	3661	45.92655	-116.12237	350
+	1	Santa Maria	3656	34.95303	-120.43572	502
+grangia	2	Drubiaglio-Grangia	1467	45.09552	7.4194	330
+grangwav	0	Grangwav	1261	18.4259	-72.76995	469
+grani	1	Kauniainen	989	60.21209	24.72756	401
+granica	0	Granica	2572	52.13359	20.80313	305
+	1	Granze	1462	45.15649	11.71471	319
+granice	1	Hranice	732	49.54796	17.73469	425
+graniceri	0	Grăniceri	2746	46.51667	21.3	341
+granicesti	0	Grăniceşti	2734	47.81667	26.06667	369
+granichen	0	Gränichen	542	47.3593	8.10243	382
+graniczne	2	Smętowo Graniczne	2581	53.74638	18.68586	348
+granienal	1	Granjenal	2268	22.3927	-100.06893	318
+granion	1	Grañón	961	42.44992	-3.02767	257
+granit	1	Granite	3658	40.5765	-111.807	329
+granit folls	1	Granite Falls	3663	48.08399	-121.96874	354	Snohomish County
+granit fols	1	Granite Falls	3663	48.08399	-121.96874	354	Snohomish County
+	1	Granite Falls	3649	44.80996	-95.54558	344
+granit gills	1	Granite Hills	3656	32.80311	-116.90475	348
+granit khils	1	Granite Hills	3656	32.80311	-116.90475	348
+granit shouls	1	Granite Shoals	3618	30.58908	-98.38392	371
+granit siti	1	Granite City	3633	38.70144	-90.14872	446
+granite	0	Granite	3638	34.96228	-99.38064	331
+	0	Granite	3658	40.5765	-111.807	329
+granite bay	0	Granite Bay	3656	38.76323	-121.16384	431
+granite city	0	Granite City	3633	38.70144	-90.14872	446
+	1	Jalor	1375	25.34558	72.61559	473
+	1	Granite	3658	40.5765	-111.807	329
+granite falls	0	Granite Falls	3636	35.79652	-81.43065	367
+	0	Granite Falls	3663	48.08399	-121.96874	354	Snohomish County
+	0	Granite Falls	3663	47.89013	-120.21369	346	Chelan County
+	0	Granite Falls	3649	44.80996	-95.54558	344
+granite hills	0	Granite Hills	3656	32.80311	-116.90475	348
+granite quarry	0	Granite Quarry	3636	35.61236	-80.44673	348
+granite shoals	0	Granite Shoals	3618	30.58908	-98.38392	371
+granitevill	1	Graniteville	3645	40.62483	-74.14848	388
+graniteville	0	Graniteville	3645	40.62483	-74.14848	388
+	0	Graniteville	3628	33.56375	-81.80789	342
+	1	Grantville	3632	33.23484	-84.83577	350
+graniti	0	Graniti	1458	37.88986	15.22459	315
+granito	0	Granito	360	-7.71611	-39.61472	386
+granitogorsk	0	Granitogorsk	1715	42.744	73.46848	330
+granits	2	Bécon-les-Granits	1021	47.50255	-0.80162	340
+granitvil	1	Graniteville	3628	33.56375	-81.80789	342
+granitvill	1	Graniteville	3628	33.56375	-81.80789	342
+graniv	1	Hraniv	3592	48.87086	29.56307	337
+granivicus	1	Jyväskylä	993	62.24147	25.72088	517
+granizo	2	Arroyo Granizo	2274	17.03716	-91.42563	313
+granja	0	Granja	365	-3.12028	-40.82611	474
+	0	Granja	2683	41.15	-8.56667	301
+	1	Agua Azul Rancho	1218	14.9	-87.95	302
+	2	La Granja	2547	10.4082	122.9898	372
+	2	Río Medio [Granja]	2271	19.20972	-96.20889	346
+	2	La Granja	128	-31.00865	-64.26789	338
+	2	Juan de la Granja	2272	19.22118	-97.80884	316
+granja de cantarranas	1	Cantarranas	959	41.59161	-4.55006	100
+granja de escarpe	1	la Granja d'Escarp	964	41.41667	0.36667	100
+granja de moreruela	0	Granja de Moreruela	959	41.81026	-5.73893	253
+granja de rocamora	0	Granja de Rocamora	949	38.15157	-0.8917	333
+granja de torrehermosa	0	Granja de Torrehermosa	948	38.31667	-5.58333	340
+granja descarp	2	la Granja d'Escarp	964	41.41667	0.36667	100
+granjano	1	Gragnano	1461	40.68907	14.52036	446
+granjas ampliacion santa rosa	0	Granjas Ampliación Santa Rosa	2269	19.59278	-98.96667	377
+granjas familiares	2	Alfonso Garzón [Granjas Familiares]	2293	32.54667	-116.61722	308
+	2	La Esperanza [Granjas Familiares]	2293	32.46278	-117.105	307
+granjeiro	0	Granjeiro	365	-6.88833	-39.21778	369
+granjenal	0	Granjenal	2268	22.3927	-100.06893	318
+granjon	1	Grañón	961	42.44992	-3.02767	257
+grankam mezi	1	Grandcamp-Maisy	1023	49.38333	-1.03333	329
+grankan mezi	1	Grandcamp-Maisy	1023	49.38333	-1.03333	329
+grankhas ampliason santa rosa	1	Granjas Ampliación Santa Rosa	2269	19.59278	-98.96667	377
+grankhenal	1	Granjenal	2268	22.3927	-100.06893	318
+grankulla	1	Kauniainen	989	60.21209	24.72756	401
+grann foks	1	Grand Forks	3650	47.92526	-97.03285	476
+grann rivye di no	1	Grande Rivière du Nord	1264	19.57744	-72.16872	395
+granna	0	Gränna	2933	58.01667	14.46667	344
+granoasa	2	Bucerdea-Grânoasă	2741	46.2	23.83333	100
+granollers	0	Granollers	964	41.60797	2.28773	479
+granon	0	Grañón	961	42.44992	-3.02767	257
+granov	1	Hraniv	3592	48.87086	29.56307	337
+granow	1	Hraniv	3592	48.87086	29.56307	337
+granowo	0	Granowo	2584	52.22244	16.52859	331
+granozzo con monticello	0	Granozzo con Monticello	1467	45.36016	8.57334	309
+granri	1	Grandris	1020	46.0378	4.47526	304
+grans	0	Grans	1026	43.60862	5.0629	360
+gransam	1	Grantham	3652	43.48952	-72.13759	337
+granschuetz	0	Granschütz	752	51.18431	12.05149	309
+granschutz	0	Granschütz	752	51.18431	12.05149	309
+gransden	1	Great Gransden	1038	52.18546	-0.14574	312
+gransee	0	Gransee	753	53.00704	13.1575	382
+granson	1	Grandson	549	46.80946	6.646	344
+grant	0	Grant	3649	45.08441	-92.91049	362
+	0	Grant	3651	40.84194	-101.72517	306
+	1	Grants	3657	35.1476	-107.85261	397
+	1	Grant-Valkaria	3621	27.9398	-80.57104	361
+	1	Grant Park	3633	41.24114	-87.64615	311
+	1	Grant City	3634	40.48749	-94.41107	291
+	2	Kings Grant	3636	34.26295	-77.8636	392
+	2	Nakhula Grant	1386	26.12153	92.2105	358
+	2	Newtown Grant	3639	40.26011	-74.95489	356
+grant city	0	Grant City	3645	40.58205	-74.10486	336
+	0	Grant City	3634	40.48749	-94.41107	291
+grant court house	1	Petersburg	3640	38.99261	-79.12392	340
+grant no 11	2	Borgolai Grant No.11	1386	27.28698	95.71546	372
+grant park	0	Grant Park	474	49.85665	-97.16358	317
+	0	Grant Park	3633	41.24114	-87.64615	311
+grant siti	1	Grant City	3645	40.58205	-74.10486	336
+	1	Grant City	3634	40.48749	-94.41107	291
+grant valkaria	0	Grant-Valkaria	3621	27.9398	-80.57104	361
+grantam	1	Grantham	1038	52.91149	-0.64184	465
+grantanbrycg	1	Cambridge	1038	52.2	0.11667	516
+grantem	1	Grantham	1038	52.91149	-0.64184	465
+grantes	1	Grants	3657	35.1476	-107.85261	397
+grantham	0	Grantham	1038	52.91149	-0.64184	465
+	0	Grantham	3652	43.48952	-72.13759	337
+	2	Saint-Germain-de-Grantham	470	45.83337	-72.56582	354
+	2	Saint-Majorique-de-Grantham	470	45.93239	-72.58357	314
+grantley	0	Grantley	3639	39.94038	-76.72913	356
+grantli	1	Grantley	3639	39.94038	-76.72913	356
+grantola	0	Grantola	1466	45.94918	8.77433	310
+granton	0	Granton	157	-42.75149	147.22795	293
+grantorto	0	Grantorto	1462	45.60268	11.73175	354
+grantown	1	Grantown on Spey	1039	57.33051	-3.60867	339
+grantown on spey	0	Grantown on Spey	1039	57.33051	-3.60867	339
+grantpark	1	Grant Park	3633	41.24114	-87.64615	311
+grants	0	Grants	3657	35.1476	-107.85261	397
+	1	Zelenogradsk	2795	54.95893	20.47668	419
+grants camp	1	Grants	3657	35.1476	-107.85261	397
+grants pas	1	Grants Pass	3665	42.43933	-123.33067	457
+grants pass	0	Grants Pass	3665	42.43933	-123.33067	457
+grants station	1	Grants	3657	35.1476	-107.85261	397
+grantsburg	0	Grantsburg	3647	45.77634	-92.6827	311
+grantsvil	1	Grantsville	3658	40.59994	-112.4644	400
+	1	Grantsville	3640	38.92342	-81.09595	275
+grantsvill	1	Grantsville	3658	40.59994	-112.4644	400
+grantsville	0	Grantsville	3658	40.59994	-112.4644	400
+	0	Grantsville	3640	38.92342	-81.09595	275
+grantsville city	1	Grantsville	3658	40.59994	-112.4644	400
+grantum	1	Grantham	1038	52.91149	-0.64184	465
+grantvill	1	Grantville	3632	33.23484	-84.83577	350
+grantville	0	Grantville	3632	33.23484	-84.83577	350
+	1	Grantsville	3658	40.59994	-112.4644	400
+	1	Lower Lake	3656	38.91045	-122.61026	312
+granty	1	Grantham	1038	52.91149	-0.64184	465
+granucillo	0	Granucillo	959	42.05209	-5.92777	237
+granvil	1	Granville	1023	48.83792	-1.59714	416
+	1	Granville	3627	40.06812	-82.5196	376
+	1	Granville	3645	43.40785	-73.25955	339
+granvil saut	1	Granville South	3627	40.05207	-82.54166	315
+granvill	1	Granville	3640	39.64591	-79.98729	341
+	1	Granville	3642	42.06676	-72.86149	319
+	1	Granville	3633	41.26115	-89.22759	312
+granvill saut	1	Granville South	3627	40.05207	-82.54166	315
+granvilla	0	Granvilla	1464	46.56755	12.68933	306
+granville	0	Granville	1023	48.83792	-1.59714	416
+	0	Granville	155	-33.8406	151.00748	392
+	0	Granville	3627	40.06812	-82.5196	376
+	0	Granville	3640	39.64591	-79.98729	341
+	0	Granville	3645	43.40785	-73.25955	339
+	0	Granville	3642	42.06676	-72.86149	319
+	0	Granville	468	53.50465	-113.68286	314
+	0	Granville	154	-25.54486	152.73346	313
+	0	Granville	3633	41.26115	-89.22759	312
+	1	Beaufort	3628	32.4317	-80.66993	412
+	1	Markesan	3647	43.7072	-88.99011	315
+	2	South Granville	467	49.2602	-123.13946	409
+	2	South Granville	155	-33.85864	151.01066	344
+granville four corners	1	Granville	3642	42.06676	-72.86149	319
+granville junction	1	Granville	155	-33.8406	151.00748	392
+granville la victoire	1	Granville	1023	48.83792	-1.59714	416
+granville south	0	Granville South	3627	40.05207	-82.54166	315
+granville south cdp	1	Granville South	3627	40.05207	-82.54166	315
+granvin	0	Granvin	2422	60.52408	6.7194	267
+granvin kommun	1	Granvin	2422	60.52408	6.7194	267
+granvju khehjts	1	Grandview Heights	3627	39.97979	-83.04074	387
+granz	1	Sunnyside	3656	36.731	-119.695	333
+granze	0	Granze	1462	45.15649	11.71471	319
+	1	Gransee	753	53.00704	13.1575	382
+grao	1	El Grao	949	39.97358	0.01284	421
+	1	Grado	965	43.38801	-6.07433	399
+grao de castellon	1	El Grao	949	39.97358	0.01284	421
+grao de murviedro	0	Grao de Murviedro	949	39.64167	-0.23889	480
+grao mogol	0	Grão Mogol	378	-16.56611	-42.89333	414
+grao para	0	Grão-Pará	374	-28.185	-49.21472	380
+graon	2	Saint-Vincent-sur-Graon	1021	46.51723	-1.38956	306
+grap krik	1	Grape Creek	3618	31.57932	-100.5476	350
+grape creek	0	Grape Creek	3618	31.57932	-100.5476	350
+grapeland	0	Grapeland	3618	31.49185	-95.47856	315
+grapelehnd	1	Grapeland	3618	31.49185	-95.47856	315
+grapevine	0	Grapevine	3618	32.93429	-97.07807	471
+	1	Barstow	3656	34.89859	-117.02282	437
+	1	Sissonville	3640	38.52815	-81.63096	361
+grapnague	1	Gragnague	1027	43.68091	1.58461	321
+grappa	2	Bassano del Grappa	1462	45.76656	11.72739	458
+	2	Borso del Grappa	1462	45.81025	11.77367	365
+	2	Crespano del Grappa	1462	45.82793	11.83358	364
+	2	Pove del Grappa	1462	45.7982	11.7299	348
+	2	Paderno del Grappa	1462	45.8286	11.8577	330
+	2	Seren del Grappa	1462	45.99594	11.85624	320
+	2	Borgo Grappa	1469	41.40212	12.96053	304
+	2	Cismon del Grappa	1462	45.92026	11.72816	278
+grappenhall	0	Grappenhall	1038	53.37204	-2.54675	397
+graqani	1	Ngraçan	79	40.64444	19.7925	278
+grarem	0	Grarem	832	36.51611	6.32722	446
+gras	1	Grasse	1026	43.65783	6.92537	468
+gras gwengamp	1	Grâces	1022	48.55604	-3.1853	341
+gras vali	1	Grass Valley	3656	39.21906	-121.06106	411
+grasas	1	Grasse	1026	43.65783	6.92537	468
+grasau	1	Grassau	747	47.78099	12.45359	380
+grasberg	0	Grasberg	754	53.18333	8.98333	389
+grasbrook	2	Kleiner Grasbrook	757	53.53111	9.99361	275
+grasbrun	1	Grasbrunn	747	48.07905	11.74361	376
+grasbrunn	0	Grasbrunn	747	48.07905	11.74361	376
+grase	1	Graçay	1019	47.14371	1.84733	319
+graselehnd park	1	Graceland Park	3626	39.28119	-76.53314	304
+grasevill	1	Graceville	3621	30.95685	-85.5166	335
+grashoek	0	Grashoek	2418	51.36083	5.94306	314
+grasi	1	Dumbrava	2755	47.2162	26.46309	306
+grasiano sanches	1	Graciano Sánchez	2267	22.65439	-98.55484	365
+grasias	1	Gracias	1228	14.59065	-88.58612	390
+grasija	1	Gràcia	964	41.40237	2.15641	478
+grasjasas	1	Gracias	1228	14.59065	-88.58612	390
+graskop	0	Graskop	3846	-24.93144	30.84191	368
+grasleben	0	Grasleben	754	52.30638	11.01465	343
+graslehen	1	Grasleben	754	52.30638	11.01465	343
+graslitz	1	Kraslice	735	50.32372	12.51747	380
+grasmere	0	Grasmere	2462	-46.37841	168.33009	321
+	0	Grasmere	155	-34.05392	150.66602	299
+	0	Grasmere	151	-35.01806	117.75556	289
+grasonvile	1	Grasonville	3626	38.95817	-76.21023	354
+grasonvill	1	Grasonville	3626	38.95817	-76.21023	354
+grasonville	0	Grasonville	3626	38.95817	-76.21023	354
+grasrijk	0	Grasrijk	2412	51.43916	5.41544	343
+grass	1	Grasse	1026	43.65783	6.92537	468
+	2	Guinea Grass	461	17.96704	-88.59837	358
+	2	Blue Grass	3639	40.06567	-75.02739	351
+	2	Silk Grass	464	16.88333	-88.33333	342
+	2	Blue Grass	3648	41.50892	-90.76598	323
+	2	Sweet Grass	468	53.4625	-113.525	312
+grass hills	2	Orchard Grass Hills	3624	38.32368	-85.52135	324
+grass hopper falls	1	Valley Falls	3623	39.34333	-95.46025	307
+grass lake	0	Grass Lake	3644	42.25087	-84.21301	307
+grass lejk	1	Grass Lake	3644	42.25087	-84.21301	307
+grass valley	0	Grass Valley	3656	39.21906	-121.06106	411
+grass valli	1	Grass Valley	3656	39.21906	-121.06106	411
+grass velli	1	Grass Valley	3656	39.21906	-121.06106	411
+grassa	1	Grasse	1026	43.65783	6.92537	468
+grassano	0	Grassano	1459	40.63457	16.27792	373
+grassau	0	Grassau	747	47.78099	12.45359	380
+grasse	0	Grasse	1026	43.65783	6.92537	468
+	2	Châteauneuf-Grasse	1026	43.66667	6.98333	350
+grasshopper falls	1	Valley Falls	3623	39.34333	-95.46025	307
+grassington	0	Grassington	1038	54.0714	-1.99822	326
+grassmere	1	Grasmere	151	-35.01806	117.75556	289
+grassobbio	0	Grassobbio	1466	45.65688	9.72565	377
+grassot i gracia nova	2	el Camp d'en Grassot i Gràcia Nova	964	41.40634	2.16503	424
+grasten	0	Gråsten	768	54.91918	9.59523	363
+grastorp	0	Grästorp	2935	58.33219	12.68122	347
+grasviken	1	Ruoholahti	989	60.1628	24.91592	316
+grasville lheure	1	Le Havre	1023	49.49346	0.10785	527
+gratacasolo	0	Gratacasolo	1466	45.82897	10.12918	323
+gratangen	0	Gratangen	2420	68.65	17.68333	100
+gratantur	1	Gratentour	1027	43.7236	1.43234	353
+gratenteur	1	Gratentour	1027	43.7236	1.43234	353
+gratentorn	1	Gratentour	1027	43.7236	1.43234	353
+gratentour	0	Gratentour	1027	43.7236	1.43234	353
+gratersdorf	1	Grattersdorf	747	48.80364	13.15372	316
+gratia	0	Gratia	2744	44.43333	25.45	348
+gratia farcasanca	1	Grădinari	2737	44.39222	25.81556	357
+gratia mare	1	Gratia	2744	44.43333	25.45	348
+gratianopolis	1	Grenoble	1020	45.17869	5.71479	520
+gratien	2	Saint-Gratien	1024	48.9735	2.28729	430
+gratieshty	1	Grătieşti	1912	47.09855	28.82478	374
+gratiesti	0	Grătieşti	1912	47.09855	28.82478	374
+gratiyeshty	1	Grătieşti	1912	47.09855	28.82478	374
+gratkorn	0	Gratkorn	145	47.13333	15.35	383
+graton	0	Graton	3656	38.4363	-122.86972	323
+gratsiyesht	1	Grătieşti	1912	47.09855	28.82478	374
+gratsjevka	1	Grachëvka	2827	52.91996	52.87026	100
+gratteri	0	Gratteri	1458	37.96607	13.97314	293
+grattersdorf	0	Grattersdorf	747	48.80364	13.15372	316
+gratvajn	1	Gratwein	145	47.11667	15.31667	357
+gratwein	0	Gratwein	145	47.11667	15.31667	357
+graty	2	Coronel Du Graty	121	-27.68216	-60.90443	396
+gratz	1	Graz	145	47.06733	15.44197	548
+	1	Grodzisk Wielkopolski	2584	52.22762	16.36534	414
+	1	Hradec nad Moravicí	742	49.87042	17.87843	374
+gratzen	1	Nové Hrady	736	48.78963	14.77839	341
+grau	1	Grado	965	43.38801	-6.07433	399
+	1	Grado	1464	45.67774	13.40323	383
+grau du roi	2	Le Grau-du-Roi	1027	43.53881	4.13559	380
+grau grado	1	Grado	965	43.38801	-6.07433	399
+grau le peletier	1	Le Grau-du-Roi	1027	43.53881	4.13559	380
+graudenz	1	Grudziądz	2583	53.48411	18.75366	497
+graulhe	1	Graulhet	1027	43.76688	1.98938	412
+graulhet	0	Graulhet	1027	43.76688	1.98938	412
+graun	1	Curon Venosta	1468	46.80832	10.54265	250
+graun im vinschgau	1	Curon Venosta	1468	46.80832	10.54265	250
+grauno	0	Grauno	1468	46.23032	11.29847	218
+graunville	1	Granville	1023	48.83792	-1.59714	416
+graupen	1	Krupka	738	50.68449	13.85815	414
+graus	0	Graus	956	42.18885	0.33749	354
+grauwaart	0	Grauwaart	2416	52.09689	5.05794	294
+gravalos	0	Grávalos	961	42.10836	-1.99874	239
+gravata	0	Gravatá	360	-8.20111	-35.56472	497
+	1	Novo Cruzeiro	378	-17.46806	-41.87528	443
+	1	Gravatal	374	-28.33111	-49.03528	409
+gravatahy	1	Gravataí	380	-29.94218	-50.99278	542
+gravatai	0	Gravataí	380	-29.94218	-50.99278	542
+gravatal	0	Gravatal	374	-28.33111	-49.03528	409
+gravatt	2	Upper Mount Gravatt	154	-27.56128	153.08453	366
+	2	Mount Gravatt	154	-27.53333	153.08333	322
+gravatt east	2	Mount Gravatt East	154	-27.5405	153.08221	377
+gravdal	0	Gravdal	2427	68.11832	13.55339	322
+grave	0	Grave	2412	51.75902	5.73882	411
+	2	Saint-Nicolas-de-la-Grave	1027	44.06412	1.02252	333
+grave creek	1	Moundsville	3640	39.92035	-80.74314	394
+grave creek flats	1	Moundsville	3640	39.92035	-80.74314	394
+grave hill	1	Grove Hill	3617	31.70877	-87.77722	318
+gravedona	1	Gravedona-San Gregorio	1466	46.14639	9.30094	357
+gravedona san gregorio	0	Gravedona-San Gregorio	1466	46.14639	9.30094	357
+gravel bottom	1	Glendale	3640	39.94924	-80.75425	319
+gravel hill	1	Gravel Ridge	3630	34.86842	-92.1907	346
+gravel ridge	0	Gravel Ridge	3630	34.86842	-92.1907	346
+gravel ridzh	1	Gravel Ridge	3630	34.86842	-92.1907	346
+graveland	2	`s-Graveland	2409	52.238	5.122	315
+gravelbourg	0	Gravelbourg	473	49.88336	-106.55122	305
+gravelina	1	Gravelines	1016	50.98651	2.12807	412
+gravelinas	1	Gravelines	1016	50.98651	2.12807	412
+gravelines	0	Gravelines	1016	50.98651	2.12807	412
+gravelingen	1	Gravelines	1016	50.98651	2.12807	412
+gravellona	0	Gravellona	1466	45.32766	8.76414	338
+	1	Gravellona Toce	1467	45.92859	8.43209	385
+gravellona toce	0	Gravellona Toce	1467	45.92859	8.43209	385
+gravelotte	0	Gravelotte	3845	-23.95307	30.61895	312
+graven	1	Grez-Doiceau	256	50.73901	4.69829	409
+gravenau	1	Grafenau	747	48.85768	13.3974	395
+gravenchon	2	Notre-Dame-de-Gravenchon	1023	49.4894	0.57188	395
+gravendeel	1	s-Gravendeel	2408	51.78	4.61667	395
+gravenhurst	0	Gravenhurst	469	44.91681	-79.36633	409
+	0	Gravenhurst	1038	52.00776	-0.38097	100
+gravenhurst i ontario	1	Gravenhurst	469	44.91681	-79.36633	409
+gravenland	2	's-Gravenland	2408	51.92336	4.55315	370
+gravenmoer	2	's Gravenmoer	2412	51.65594	4.94076	337
+gravenstein	1	Gråsten	768	54.91918	9.59523	363
+gravenvoeren	2	's-Gravenvoeren	255	50.75872	5.76113	317
+gravenwerth	1	Grafenwöhr	747	49.71728	11.90645	383
+gravenwezel	2	's-Gravenwezel	255	51.26267	4.56113	381
+gravenwiesbach	0	Grävenwiesbach	746	50.39024	8.4569	372
+gravenzande	2	's-Gravenzande	2408	52.00167	4.16528	428
+gravere	0	Gravere	1467	45.12534	7.01751	279
+graves	2	Ayguemorte-les-Graves	1015	44.71091	-0.47645	303
+graves neck	1	East Cambridge	3642	42.36676	-71.08005	412
+gravesan	1	Gravesano	556	46.04208	8.91832	303
+gravesano	0	Gravesano	556	46.04208	8.91832	303
+gravesend	0	Gravesend	3645	40.5976	-73.96514	475
+	0	Gravesend	1038	51.44206	0.37106	473
+graveson	0	Graveson	1026	43.85051	4.77361	352
+gravet	1	Gravette	3630	36.42202	-94.45355	351
+gravete	1	Gravette	3630	36.42202	-94.45355	351
+gravett	1	Gravette	3630	36.42202	-94.45355	351
+gravette	0	Gravette	3630	36.42202	-94.45355	351
+gravhoegarna	1	Jelling	768	55.75588	9.4258	361
+gravhogarna	1	Jelling	768	55.75588	9.4258	361
+gravia	0	Graviá	1127	38.67156	22.43118	326
+gravigny	0	Gravigny	1023	49.0531	1.16962	360
+gravina	2	Roggiano Gravina	1456	39.61786	16.16173	376
+gravina di catania	0	Gravina di Catania	1458	37.56085	15.06292	442
+gravina in puglia	0	Gravina in Puglia	1460	40.81748	16.41915	463
+gravlin	1	Gravelines	1016	50.98651	2.12807	412
+gravo	1	Grado	1464	45.67774	13.40323	383
+	1	Cravo Norte	665	6.30173	-70.20415	368
+gravoyere	2	Noyant-la-Gravoyère	1021	47.70348	-0.9573	325
+gravzon	1	Graveson	1026	43.85051	4.77361	352
+grawe naidorf	1	Graben-Neudorf	748	49.16695	8.49243	407
+gray	0	Gray	1025	47.44575	5.59215	387
+	0	Gray	3625	29.69771	-90.78648	375
+	0	Gray	3632	33.00958	-83.53378	352
+	0	Gray	153	-12.49036	130.98228	321
+	0	Gray	3629	36.41983	-82.47654	309
+	1	Garnet	3656	33.927	-116.477	388
+	1	Capitan	3657	33.54536	-105.5722	315
+	2	Arc-lès-Gray	1025	47.45701	5.58547	348
+gray la ville	0	Gray-la-Ville	1025	47.43932	5.57252	306
+gray summit	0	Gray Summit	3634	38.48978	-90.8168	343
+grayfenberg	1	Greifenberg	747	48.07062	11.08349	331
+grayling	0	Grayling	3644	44.6614	-84.71475	327
+graymont	1	Twin City	3632	32.58294	-82.15512	323
+graymoor	1	Graymoor-Devondale	3624	38.27313	-85.62302	347
+graymoor devondale	0	Graymoor-Devondale	3624	38.27313	-85.62302	347
+graynau	1	Grainau	747	47.47614	11.02405	357
+grays	0	Grays	1038	51.47566	0.32521	495
+grays ferry	0	Grays Ferry	3639	39.93511	-75.19212	387
+grays gap	1	Gray Summit	3634	38.48978	-90.8168	343
+grays lake	1	Grayslake	3633	42.34447	-88.04175	432
+grays landing	1	Windsor	3636	35.99849	-76.94606	358	Bertie County
+grays point	0	Grays Point	155	-34.05873	151.08604	319
+grays station	1	Gray	3629	36.41983	-82.47654	309
+grays summit	1	Gray Summit	3634	38.48978	-90.8168	343
+grays thurrock	1	Grays	1038	51.47566	0.32521	495
+grayshott	0	Grayshott	1038	51.11131	-0.7511	338
+grayslake	0	Grayslake	3633	42.34447	-88.04175	432
+grayson	0	Grayson	3624	38.33258	-82.9485	361
+	0	Grayson	3632	33.89427	-83.95574	350
+	1	Blanding	3658	37.62433	-109.47966	358
+grayson valley	0	Grayson Valley	3617	33.64816	-86.63943	376
+graysonville	1	Grasonville	3626	38.95817	-76.21023	354
+graysville	0	Graysville	3617	33.62066	-86.97138	332
+	0	Graysville	3629	35.44701	-85.0844	318
+	1	Grayville	3633	38.25755	-87.99364	321
+grayton	1	Graton	3656	38.4363	-122.86972	323
+graytown	1	San Diego	3656	32.71571	-117.16472	615
+grayville	0	Grayville	3633	38.25755	-87.99364	321
+grayvoron	0	Grayvoron	2816	50.47893	35.68087	379
+graz	0	Graz	145	47.06733	15.44197	548
+	2	Kalsdorf bei Graz	145	46.96528	15.48028	381
+	2	Hart bei Graz	145	47.04311	15.51527	375
+	2	Eggersdorf bei Graz	145	47.12338	15.60084	334
+	2	Feldkirchen bei Graz	145	47.01667	15.45	323
+	2	Nestelbach bei Graz	145	47.06053	15.6114	297
+	2	Sankt Radegund bei Graz	145	47.18172	15.49192	290
+	2	Sankt Marein bei Graz	145	47.01583	15.68389	100
+	2	Langegg bei Graz	145	47.05	15.63333	100
+graz 01 bez innere stadt	1	Innere Stadt	145	47.0665	15.44051	328
+grazalema	0	Grazalema	947	36.76018	-5.36839	334
+grazhdanka	0	Grazhdanka	2778	60.017	30.417	455
+	0	Grazhdanka	2852	44.21442	133.1746	315
+grazhdanskaya	1	Novomalorossiyskaya	2821	45.63483	39.89481	377
+grazhdanskiy	1	Grazhdanskoye	2805	44.23	42.7698	349
+grazhdanskiy pervyy	1	Grazhdanskoye	2805	44.23	42.7698	349
+grazhdanskiy vtoroy	1	Grazhdanskoye	2805	44.23	42.7698	349
+grazhdanskoe	1	Grazhdanskoye	2805	44.23	42.7698	349
+grazhdanskoye	0	Grazhdanskoye	2805	44.23	42.7698	349
+grazhdanskoye pervoye	1	Grazhdanskoye	2805	44.23	42.7698	349
+grazhdanskoye pervyy	1	Grazhdanskoye	2805	44.23	42.7698	349
+grazhdanskoye vtoroye	1	Grazhdanskoye	2805	44.23	42.7698	349
+grazie	2	Le Grazie	1465	44.06699	9.83392	321
+grazie di ancona	2	Le Grazie di Ancona	1472	43.60081	13.51529	351
+grazjdanka	1	Grazhdanka	2852	44.21442	133.1746	315
+grazra	0	Grazra	566	7.51726	-5.93119	307
+grazzanise	0	Grazzanise	1461	41.0897	14.09878	373
+grazzano	1	Grazzano Badoglio	1467	45.03996	8.31105	267
+grazzano badoglio	0	Grazzano Badoglio	1467	45.03996	8.31105	267
+grb	1	Green Bay	3647	44.51916	-88.01983	502
+grbaہarh	1	Garbahaarrey	3221	3.32892	42.22091	410
+grbaہarے	1	Garbahaarrey	3221	3.32892	42.22091	410
+grcac	1	Grčec	2028	41.98806	21.33028	312
+grcec	0	Grčec	2028	41.98806	21.33028	312
+grchec	1	Grčec	2028	41.98806	21.33028	312
+grd	1	Greenwood	3628	34.1954	-82.16179	437
+grdevac	2	Veliki Grđevac	1240	45.75028	17.0475	303
+gre	1	Grez-Doiceau	256	50.73901	4.69829	409
+	1	Greenville	3633	38.89227	-89.41314	382
+gre duaso	1	Grez-Doiceau	256	50.73901	4.69829	409
+gre nevil	1	Grez-Neuville	1021	47.60282	-0.68165	314
+gre sjur luehn	1	Grez-sur-Loing	1024	48.31754	2.68848	313
+greaca	0	Greaca	2737	44.10944	26.33944	345
+greasby	0	Greasby	1038	53.373	-3.1233	399
+greask	1	Gréasque	1026	43.4331	5.54449	357
+greasque	0	Gréasque	1026	43.4331	5.54449	357
+greasy cove	1	Unicoi	3629	36.19539	-82.34958	355
+greasy rock	1	Sneedville	3629	36.52981	-83.2174	313
+great amwell	0	Great Amwell	1038	51.79014	-0.01669	304
+great ayton	0	Great Ayton	1038	54.49148	-1.13623	366
+great bardfield	0	Great Bardfield	1038	51.94813	0.43645	309
+great barford	0	Great Barford	1038	52.15791	-0.35235	330
+great barrington	0	Great Barrington	3642	42.19592	-73.36206	386
+great barton	0	Great Barton	1038	52.27257	0.76679	321
+great bay	1	Philipsburg	3264	18.026	-63.04582	345
+great bedwyn	0	Great Bedwyn	1038	51.3795	-1.60151	307
+great bend	0	Great Bend	3623	38.36446	-98.76481	420
+great bend village	1	Hallstead	3639	41.96119	-75.74324	310
+great bentley	0	Great Bentley	1038	51.85333	1.06379	319
+great bookham	0	Great Bookham	1038	51.27916	-0.37423	406
+great brak river	1	Groot-Brakrivier	3842	-34.04368	22.22574	426
+great chesterford	0	Great Chesterford	1038	52.06431	0.1972	318
+great chew	1	Chew Magna	1038	51.36611	-2.61028	306
+great coates	0	Great Coates	1038	53.5707	-0.13905	100
+great corby	0	Great Corby	1038	54.88169	-2.82452	334
+great cow harbor	1	Northport	3645	40.90093	-73.34317	387
+great cumbrae	1	Isle of Cumbrae	1039	55.76933	-4.91913	316
+great dunmow	0	Great Dunmow	1038	51.8723	0.36255	389
+great eccleston	0	Great Eccleston	1038	53.85315	-2.87026	322
+great falls	0	Great Falls	3664	47.50024	-111.30081	478
+	0	Great Falls	3619	38.99817	-77.28832	419
+	0	Great Falls	3628	34.57514	-80.90202	329
+	1	Paterson	3637	40.91677	-74.17181	517
+	1	Roanoke Rapids	3636	36.46154	-77.65415	419
+	1	Somersworth	3652	43.26175	-70.86534	407
+	1	Putnam	3641	41.9151	-71.90896	386
+	1	Bellows Falls	3654	43.13341	-72.44398	349
+great glen	0	Great Glen	1038	52.57548	-1.0349	348
+great glenn	1	Great Glen	1038	52.57548	-1.0349	348
+great gonerby	0	Great Gonerby	1038	52.93507	-0.66685	377
+great gransden	0	Great Gransden	1038	52.18546	-0.14574	312
+great grimsby	1	Grimsby	1038	53.56539	-0.07553	494
+great hanwood	0	Great Hanwood	1038	52.68333	-2.81667	304
+great harbor	1	Edgartown	3642	41.38901	-70.51336	364
+great harbour	1	Edgartown	3642	41.38901	-70.51336	364
+great harwood	0	Great Harwood	1038	53.78512	-2.40865	406
+great haywood	0	Great Haywood	1038	52.80785	-2.00024	327
+great horkesley	0	Great Horkesley	1038	51.93821	0.87551	340
+great horwood	0	Great Horwood	1038	51.97351	-0.88088	302
+great houghton	0	Great Houghton	1038	53.55352	-1.34952	340
+great hutton	1	Hutton Magna	1038	54.50992	-1.80622	100
+great island	1	New Castle	3652	43.07229	-70.71718	304
+great kills	0	Great Kills	3645	40.55427	-74.15153	404
+great landing	1	Warsaw	3624	38.7834	-84.90162	323
+great leighs	0	Great Leighs	1038	51.82761	0.5064	343
+great malvern	0	Great Malvern	1038	52.11161	-2.32515	457
+great marlow	1	Marlow	1038	51.56933	-0.77415	426
+great marsh	1	Ellington	3641	41.90399	-72.46981	417
+great marton	0	Great Marton	1038	53.81185	-3.02261	321
+great missenden	0	Great Missenden	1038	51.70419	-0.70797	386
+great neck	0	Great Neck	3645	40.80066	-73.72846	401
+	1	Copiague	3645	40.68149	-73.39984	436
+	1	Great Neck Plaza	3645	40.78677	-73.72652	384
+great neck estates	0	Great Neck Estates	3645	40.78705	-73.7368	345
+great neck gardens	0	Great Neck Gardens	3645	40.79722	-73.72389	308
+great neck plaza	0	Great Neck Plaza	3645	40.78677	-73.72652	384
+great ness	0	Great Ness	1038	52.76385	-2.89151	100
+great ormesby	1	Ormesby St Margaret	1038	52.67506	1.6885	345
+great paxton	0	Great Paxton	1038	52.26057	-0.22818	301
+great popo	1	Grand-Popo	325	6.28036	1.82251	399
+great river	0	Great River	3645	40.72121	-73.15761	318
+	2	North Great River	3645	40.759	-73.172	360
+great sankey	0	Great Sankey	1038	53.39234	-2.63994	464
+great saughall	1	Saughall	1038	53.22618	-2.95649	341
+great soston	1	Botiieve	3593	46.68214	35.8379	321
+great swamp	1	Ellington	3641	41.90399	-72.46981	417
+	1	Kensington	3641	41.63538	-72.76871	393
+great torrington	0	Great Torrington	1038	50.95309	-4.14401	376
+great wakering	0	Great Wakering	1038	51.55242	0.8038	373
+great waldingfield	0	Great Waldingfield	1038	52.05545	0.77436	310
+great wassaw island	1	Hilton Head Island	3628	32.19382	-80.73816	461
+great wigston	1	Wigston Magna	1038	52.58128	-1.09248	457
+great wyrley	0	Great Wyrley	1038	52.66277	-2.01111	428
+great yarmouth	0	Great Yarmouth	1038	52.60831	1.73052	480
+great yeldham	0	Great Yeldham	1038	52.01347	0.5654	327
+greatbend	1	Great Bend	3623	38.36446	-98.76481	420
+greater aman	1	Komtikas	973	6.95766	35.55746	447
+greater carrollwood	1	Carrollwood	3621	28.05002	-82.49287	452
+greater grand crossing	0	Greater Grand Crossing	3633	41.76113	-87.61485	421
+greater lakeburn	0	Greater Lakeburn	477	46.07651	-64.66818	319
+greater landover	1	Landover	3626	38.934	-76.89664	436
+greater melbourne	1	Melbourne	156	-37.814	144.96332	674
+greater napanee	0	Greater Napanee	469	44.25012	-76.94944	420
+greater noida	0	Greater Noida	1366	28.49615	77.53601	547
+greater northdale	0	Greater Northdale	3621	28.10545	-82.52594	434
+greater northdale cdp	1	Greater Northdale	3621	28.10545	-82.52594	434
+greater northdale census designated place	1	Greater Northdale	3621	28.10545	-82.52594	434
+greater sudbury	0	Greater Sudbury	469	46.49	-80.99001	522
+greater sun center	1	Sun City Center	3621	27.71809	-82.35176	428
+greater upper marlboro	0	Greater Upper Marlboro	3626	38.83142	-76.74827	427
+greater upper marlboro cdp	1	Greater Upper Marlboro	3626	38.83142	-76.74827	427
+greatham	0	Greatham	1038	54.64183	-1.23806	298
+greatkills	1	Great Kills	3645	40.55427	-74.15153	404
+greatna	1	Gretna	1039	54.9938	-3.06594	349
+greatneck	1	Great Neck	3645	40.80066	-73.72846	401
+greatwood	0	Greatwood	3618	29.55413	-95.67578	406
+grebanu	0	Grebănu	2738	45.38333	26.96667	334
+grebanul	1	Grebănu	2738	45.38333	26.96667	334
+grebbestad	0	Grebbestad	2935	58.70248	11.25738	328
+grebcig	1	Gröbzig	752	51.68226	11.87453	344
+grebehna	1	Zwochau	745	51.46467	12.26844	307
+greben	1	Grebin	756	54.19724	10.49593	303
+grebena	1	Grevená	1133	40.08452	21.42744	402
+grebenau	0	Grebenau	746	50.74242	9.47307	344
+grebengajn	1	Grebenhain	746	50.48924	9.33855	372
+grebenhain	0	Grebenhain	746	50.48924	9.33855	372
+grebeniki	1	Hrebenyky	3591	46.88964	29.80864	301
+grebenisu de campie	0	Grebenişu de Câmpie	2754	46.6	24.3	321
+grebenisu de cimpie	1	Grebenişu de Câmpie	2754	46.6	24.3	321
+grebenisul	1	Grebenişu de Câmpie	2754	46.6	24.3	321
+grebenisul de campie	1	Grebenişu de Câmpie	2754	46.6	24.3	321
+grebenkhajn	1	Grebenhain	746	50.48924	9.33855	372
+grebenki	1	Hrebinky	3606	49.95304	30.17876	100
+grebenshtajn	1	Grebenstein	746	51.44648	9.4125	380
+grebenskaja	1	Grebenskaya	2794	43.53086	46.37174	371
+grebenskaya	0	Grebenskaya	2794	43.53086	46.37174	371
+grebenski	1	Grebenskaya	2794	43.53086	46.37174	371
+grebenskoye	1	Gastello	2857	49.10193	142.94386	302
+grebensteen	1	Grebenstein	746	51.44648	9.4125	380
+grebenstein	0	Grebenstein	746	51.44648	9.4125	380
+grebestad	1	Grebbestad	2935	58.70248	11.25738	328
+grebie	0	Grébié	570	6.19183	-6.05467	311
+grebin	0	Grebin	756	54.19724	10.49593	303
+grebinj	1	Griffen	147	46.70444	14.73278	290
+grebinka	1	Hrebinka	3595	50.12017	32.42966	402
+grebinki	1	Hrebinky	3606	49.95304	30.17876	100
+grebjonka	1	Hrebinka	3595	50.12017	32.42966	402
+grebjonki	1	Hrebinky	3606	49.95304	30.17876	100
+grebkow	0	Grębków	2572	52.26931	21.90974	255
+greblesti	0	Greblești	2742	45.47514	24.31182	305
+greblja	1	Hreblia	3599	48.28434	23.05376	312
+greblya	1	Hreblia	3599	48.28434	23.05376	312
+grebnevo	0	Grebnevo	2788	55.95074	38.07973	307
+grebo	0	Grebo	2940	58.30145	15.87085	302
+grebocice	0	Grębocice	2582	51.59909	16.16741	318
+greboszow	0	Gręboszów	2574	50.24501	20.77669	264
+grebouo	0	Grébouo	569	5.66667	-6.33333	403
+grebow	0	Grębów	2573	50.56536	21.87404	348
+grec	1	Greci	2763	44.55	23.11667	318
+greca	2	Rota Greca	1456	39.46703	16.11412	306
+greccio	2	Limiti di Greccio	1469	42.45329	12.76955	287
+greceanca	0	Greceanca	2738	45.07863	26.54468	306
+grecesti	0	Greceşti	2753	44.45	23.28333	331
+grechane	1	Hrechane	3588	48.7375	34.50697	301
+grechani podi	1	Hrechani Pody	3588	47.78507	33.46238	281
+grechanoe	1	Hrechane	3588	48.7375	34.50697	301
+grechanoye	1	Hrechane	3588	48.7375	34.50697	301
+grechanyye	1	Hrechane	3588	48.7375	34.50697	301
+grecheskoe	1	Grecheskoye	2805	44.43053	43.0083	305
+grecheskoye	0	Grecheskoye	2805	44.43053	43.0083	305
+grechino	1	Hrechane	3588	48.7375	34.50697	301
+greci	0	Greci	2750	45.18333	28.23333	373
+	0	Greci	2763	44.55	23.11667	318
+	0	Greci	2747	44.66132	25.34346	308
+	0	Greci	2733	44.33025	24.55923	307	Comuna Schitu
+	0	Greci	2733	44.28125	24.35238	301	Comuna Osica de Sus
+	0	Greci	1461	41.25182	15.16915	275
+	1	Surdila-Greci	2752	45.06667	27.26667	322
+	2	Castrignano De' Greci	1460	40.17342	18.29643	361
+grecia	1	Greece	3645	43.20978	-77.69306	416
+grecilor	2	Moara Grecilor	2736	46.67145	27.74569	276
+greco	0	Greco	1466	45.50238	9.21083	391
+	2	Torre del Greco	1461	40.78931	14.36806	493
+	2	Pezze di Greco	1460	40.81004	17.41333	369
+	2	Roccaforte del Greco	1456	38.04751	15.89198	272
+greco milanese	1	Greco	1466	45.50238	9.21083	391
+grecului	2	Valea Grecului	2736	46.71985	28.10123	318
+greda	0	Greda	1236	43.61528	16.69361	301
+	2	Babina Greda	1237	45.11722	18.53694	344
+	2	Velika Greda	2776	45.24376	21.03498	320
+gredig	1	Grödig	144	47.73833	13.0373	356
+greding	0	Greding	747	49.04699	11.35703	386
+gredos	1	Navarredonda de Gredos	959	40.36136	-5.13268	100
+gredstedbro	0	Gredstedbro	768	55.39749	8.74456	303
+gredzadz	1	Grudziądz	2583	53.48411	18.75366	497
+greece	0	Greece	3645	43.20978	-77.69306	416
+greektown	0	Greektown	467	49.26412	-123.1757	369
+	0	Greektown	3626	39.28542	-76.55425	338
+greeley	0	Greeley	3659	40.42331	-104.70913	504
+	0	Greeley	3651	41.54862	-98.53118	275
+	2	South Greeley	3666	41.09693	-104.80636	363
+greeley center	1	Greeley	3651	41.54862	-98.53118	275
+greely	0	Greely	469	45.26139	-75.56111	396
+	1	Greeley	3659	40.42331	-104.70913	504
+green	0	Green	3627	40.94589	-81.48317	441
+	0	Green	3665	43.16039	-123.36785	388
+	1	Greentown	3627	40.92756	-81.40261	358
+	2	Bowling Green	3624	36.99032	-86.4436	480
+	2	Bowling Green	3627	41.37477	-83.65132	449
+	2	Wood Green	1038	51.6	-0.11667	445
+	2	Woodford Green	1038	51.60938	0.02329	436
+	2	Bartley Green	1038	52.43532	-1.99707	436
+	2	Golders Green	1038	51.57631	-0.20033	427
+	2	Palmers Green	1038	51.61794	-0.11012	418
+	2	Croxley Green	1038	51.63333	-0.45	413
+	2	Acocks Green	1038	52.45	-1.81667	413
+	2	Piney Green	3636	34.718	-77.313	412
+	2	Leverstock Green	1038	51.74818	-0.43263	399
+	2	Norris Green	1038	53.44513	-2.92073	399
+	2	Bethnal Green	1038	51.52718	-0.06109	395
+	2	Leavesden Green	1038	51.69482	-0.40718	394
+	2	Pinkneys Green	1038	51.53324	-0.76056	388
+	2	Kensal Green	1038	51.53068	-0.2253	387
+	2	Langley Green	1038	51.12817	-0.19835	385
+	2	Furnace Green	1038	51.10742	-0.16889	383
+	2	Chiswell Green	1038	51.72846	-0.35953	383
+	2	Gossops Green	1038	51.11105	-0.21728	378
+	2	Stroud Green	1038	51.57509	-0.11057	377
+	2	Frimley Green	1038	51.30599	-0.73308	376
+	2	Barnt Green	1038	52.35902	-2.00715	373
+	2	Bowling Green	3634	39.34199	-91.19514	373
+	2	Haughton Green	1038	53.44118	-2.09827	365
+	2	Borough Green	1038	51.29158	0.30478	364
+	2	Wooburn Green	1038	51.58776	-0.67935	364
+	2	Level Green	3639	40.3934	-79.72032	361
+	2	Village Green	3645	43.1334	-76.31299	359
+	2	Hazel Green	3617	34.93231	-86.57194	356
+	2	Valley Green	3639	40.15731	-76.79275	354
+	2	Harbour Green	1204	22.32127	114.15931	352
+	2	Holywell Green	1038	53.67406	-1.86682	350
+	2	Kendall Green	3621	26.25397	-80.12393	349
+	2	Acres Green	3659	39.55666	-104.89609	348
+	2	Welham Green	1038	51.7346	-0.22084	348
+	2	Bowling Green	3621	27.63837	-81.82397	347
+	2	Partridge Green	1038	50.9594	-0.30796	337
+	2	Mountain Green	3658	41.143	-111.7916	337
+	2	Seer Green	1038	51.61796	-0.60592	334
+	2	Culverstone Green	1038	51.34085	0.34686	330
+	2	Spring Green	3647	43.17527	-90.0679	322
+	2	Five Oak Green	1038	51.18338	0.35517	319
+	2	Clarks Green	3639	41.499	-75.696	317
+	2	Wrea Green	1038	53.77651	-2.91573	314
+	2	Hazel Green	3647	42.53278	-90.43457	310
+	2	Millhouse Green	1038	53.5249	-1.67163	310
+	2	Bowling Green	3619	38.04958	-77.34665	307
+	2	Plumpton Green	1038	50.9342	-0.0612	305
+	2	Eight Ash Green	1038	51.89587	0.8228	305
+	2	Wivelsfield Green	1038	50.96313	-0.07133	304
+	2	Bowling Green	3626	39.6237	-78.80446	304
+	2	Fountain Green	3658	39.62996	-111.6352	304
+	2	Garrison Green	468	51.00304	-114.12421	293
+	2	Tidbury Green	1038	52.38092	-1.85617	100
+	2	Cheswick Green	1038	52.38037	-1.81373	100
+green acres	0	Green Acres	3656	33.73808	-117.07642	326
+	0	Green Acres	471	44.59496	-63.59942	306
+	1	Greenacres	3656	35.38329	-119.10983	375
+green bay	0	Green Bay	3647	44.51916	-88.01983	502
+	0	Green Bay	2454	-36.93096	174.67489	340
+green briar	1	Ronceverte	3640	37.74984	-80.46285	325
+green briar glade	1	Martin	3629	36.3434	-88.85034	404
+green brier	1	Greenbrier	3629	36.42755	-86.80472	383
+green castle	1	Greencastle	3622	39.64449	-86.86473	402
+	1	Greencastle	3639	39.79037	-77.72777	361
+green cove springs	0	Green Cove Springs	3621	29.99191	-81.67815	386
+green forest	0	Green Forest	3630	36.33535	-93.43602	344
+green glades	1	Oakland	3626	39.40787	-79.40671	328
+	1	Terra Alta	3640	39.44565	-79.54644	318
+green green ridge	2	Village Green-Green Ridge	3639	39.86363	-75.42548	389
+green harbor cedar crest	0	Green Harbor-Cedar Crest	3642	42.07495	-70.65843	342
+green harbor cedar crest cdp	1	Green Harbor-Cedar Crest	3642	42.07495	-70.65843	342
+green haven	0	Green Haven	3626	39.13955	-76.54774	429
+green hill	0	Green Hill	3629	36.22283	-86.54944	382
+	1	West Columbia	3628	33.99349	-81.07398	421
+	1	Greenport	3645	41.10343	-72.35925	335
+green hills	1	Greenhills	3627	39.26811	-84.523	356
+green island	0	Green Island	3645	42.74424	-73.69151	342
+	0	Green Island	2452	-45.88838	170.4301	309
+green knoll	0	Green Knoll	3637	40.6001	-74.6121	379
+green lake	0	Green Lake	3647	43.84415	-88.96011	300
+green level	0	Green Level	3636	36.12097	-79.34419	334	Alamance County
+	0	Green Level	3636	35.78209	-78.9039	334	Wake County
+green meadows	0	Green Meadows	3627	39.86895	-83.94438	337
+green model town	0	Green Model Town	249	23.7283	90.4518	401
+green model town dhaka bangladesh	1	Green Model Town	249	23.7283	90.4518	401
+green oaks	0	Green Oaks	3633	42.29002	-87.90341	359
+green park	0	Green Park	3634	38.52366	-90.33845	342
+green point	0	Green Point	155	-33.444	151.3682	351
+	1	Greenpoint	3645	40.72371	-73.95097	424
+	2	Black Point-Green Point	3656	38.11547	-122.51318	312
+green ridge	1	Wind Gap	3639	40.84815	-75.29157	343
+	2	Village Green-Green Ridge	3639	39.86363	-75.42548	389
+green river	0	Green River	3666	41.52858	-109.46625	410
+green rock	0	Green Rock	3633	41.47309	-90.35763	347
+green spring	1	Green Springs	3627	41.25616	-83.05158	313
+green springs	0	Green Springs	3627	41.25616	-83.05158	313
+green town	1	Greentown	3627	40.92756	-81.40261	358
+green tree	0	Green Tree	3639	40.41174	-80.04561	370
+	1	Ruidoso Downs	3657	33.32897	-105.60443	341
+green valley	0	Green Valley	3655	31.85425	-110.9937	433
+	0	Green Valley	3626	39.30927	-77.29721	409
+	0	Green Valley	155	-33.90292	150.86713	380
+	0	Green Valley	3656	38.25297	-122.16219	321	Solano County
+	0	Green Valley	3656	34.62165	-118.41397	302	Los Angeles County
+green valley acres	1	Green Level	3636	36.12097	-79.34419	334	Alamance County
+green valley estates	1	Green Valley	3626	39.30927	-77.29721	409
+green valley farms	0	Green Valley Farms	3618	26.12202	-97.56054	311
+green wood	1	Greenwood	3628	34.1954	-82.16179	437
+greenacre	0	Greenacre	155	-33.90034	151.05563	409
+greenacres	0	Greenacres	3656	35.38329	-119.10983	375
+	0	Greenacres	152	-34.86855	138.628	315
+	1	Greenacres City	3621	26.62368	-80.12532	452
+greenacres city	0	Greenacres City	3621	26.62368	-80.12532	452
+greenback	0	Greenback	3629	35.66119	-84.17214	305
+greenbank	0	Greenbank	154	-27.71667	152.98333	358
+greenbay	1	Green Bay	3647	44.51916	-88.01983	502
+greenbelt	0	Greenbelt	3626	39.00455	-76.87553	439
+greenbriar	0	Greenbriar	3619	38.87345	-77.40082	391
+	0	Greenbriar	3621	28.01128	-82.75272	340
+	1	Batesville	3630	35.7698	-91.64097	403
+	1	Brimfield	3627	41.10006	-81.3465	353
+greenbrier	0	Greenbrier	3629	36.42755	-86.80472	383
+	0	Greenbrier	3630	35.23397	-92.38765	372
+greenbrier glade	1	Martin	3629	36.3434	-88.85034	404
+greenbrook	2	Beechborough-Greenbrook	469	43.69322	-79.47947	352
+greenburg	1	Greensburg	3627	40.93172	-81.46484	352
+greenburgh	0	Greenburgh	3645	41.03287	-73.84291	494
+	1	Dobbs Ferry	3645	41.01454	-73.87264	405
+	1	Elmsford	3645	41.0551	-73.82013	368
+greenbusch	1	Rensselaer	3645	42.64258	-73.7429	398
+greenbush	0	Greenbush	3643	45.08034	-68.65086	317
+	1	Rensselaer	3645	42.64258	-73.7429	398
+	1	Blauvelt	3645	41.06343	-73.95764	376
+	2	East Greenbush	3645	42.59091	-73.70179	365
+greencastel	1	Greencastle	3622	39.64449	-86.86473	402
+greencastle	0	Greencastle	3622	39.64449	-86.86473	402
+	0	Greencastle	3639	39.79037	-77.72777	361
+greendale	0	Greendale	3647	42.94057	-87.99592	416
+	0	Greendale	3622	39.11256	-84.86412	365
+	0	Greendale	477	45.2532	-66.10327	327
+	0	Greendale	467	49.11667	-122.05	319
+greene	0	Greene	3645	42.32924	-75.76991	318
+	0	Greene	3648	42.89581	-92.80242	305
+	1	Marble Hill	3634	37.30589	-89.97038	317
+greene maine	1	Greene Village	3643	44.18979	-70.14033	363
+greene village	0	Greene Village	3643	44.18979	-70.14033	363
+greenesborough	1	Greensboro	3632	33.57568	-83.18238	353
+greenesville	1	Greenville	3636	35.61266	-77.36635	496
+greeneville	0	Greeneville	3629	36.16316	-82.83099	418
+	1	Greenville	3627	40.10283	-84.63301	411
+	1	Greenville	3632	33.02874	-84.71298	294
+greenfield	0	Greenfield	3647	42.9614	-88.01259	457
+	0	Greenfield	3622	39.78504	-85.76942	433
+	0	Greenfield	3642	42.58759	-72.59953	430
+	0	Greenfield	3656	36.3208	-121.24381	424	Monterey County
+	0	Greenfield	3627	39.35201	-83.38269	366
+	0	Greenfield	3656	35.26885	-119.00288	360	Kern County
+	0	Greenfield	3649	45.1033	-93.69135	347
+	0	Greenfield	1037	53.28333	-3.21667	339
+	0	Greenfield	3629	36.1534	-88.80062	333
+	0	Greenfield	3648	41.30527	-94.46135	328
+	0	Greenfield	1038	52.00278	-0.46605	327
+	0	Greenfield	468	53.47222	-113.52778	326
+	0	Greenfield	3652	42.95064	-71.8723	325
+	0	Greenfield	3634	37.41532	-93.84104	312
+	0	Greenfield	3633	39.34366	-90.21261	301
+	1	Greenwood	3622	39.61366	-86.10665	475
+	1	Fitchburg	3647	42.96083	-89.46984	445
+	1	Bloomfield	3641	41.82649	-72.73009	433
+	1	Copley	3627	41.09894	-81.64457	414
+	1	Yerington	3660	38.98575	-119.16293	349
+greenfield park	0	Greenfield Park	470	45.48649	-73.46223	422
+	0	Greenfield Park	155	-33.87461	150.89189	341
+greenfields	0	Greenfields	151	-32.52429	115.76315	368
+	0	Greenfields	3639	40.3599	-75.95199	307
+greenfielt	1	Greenfield	3642	42.58759	-72.59953	430
+greenfiled	1	Greenfield	3656	35.26885	-119.00288	360	Kern County
+greenford	0	Greenford	1038	51.52866	-0.35508	458
+greenham	0	Greenham	1038	51.38689	-1.31145	100
+greenhead	0	Greenhead	1038	54.96667	-2.51667	100
+greenhill	0	Greenhill	1038	51.58342	-0.3386	397
+	0	Greenhill	1039	55.99204	-3.89096	308
+	1	Green Hill	3629	36.22283	-86.54944	382
+greenhills	0	Greenhills	3627	39.26811	-84.523	356
+	0	Greenhills	1329	53.33467	-6.30302	354
+greenhithe	0	Greenhithe	1038	51.45026	0.28539	382
+	0	Greenhithe	2454	-36.77081	174.68651	365
+greenhow	2	Ingleby Greenhow	1038	54.44983	-1.10687	416
+greenisland	0	Greenisland	1040	54.70081	-5.87479	371
+greenland	0	Greenland	3652	43.0362	-70.83283	353
+	0	Greenland	3630	35.99425	-94.1752	315
+	0	Greenland	237	13.25808	-59.57763	280
+	1	Magnolia	3637	39.85456	-75.03906	363	Camden County
+greenland station	1	Greenland	3630	35.99425	-94.1752	315
+greenlawn	0	Greenlawn	3645	40.86899	-73.36512	414
+	2	Bridgeview/Greenlawn	3626	39.30151	-76.65466	293
+greenleaf	1	Random Lake	3647	43.55222	-87.96176	321
+greenmount	0	Greenmount	151	-31.90072	116.0495	342
+greenmount west	0	Greenmount West	3626	39.30874	-76.6116	293
+greenock	0	Greenock	1039	55.94838	-4.76121	462
+	0	Greenock	3639	40.31229	-79.80671	334
+	0	Greenock	152	-34.457	138.92719	303
+greenough	0	Greenough	471	44.68761	-63.50958	296
+greenpoint	0	Greenpoint	3645	40.72371	-73.95097	424
+greenport	0	Greenport	3645	41.10343	-72.35925	335
+greenport west	0	Greenport West	3645	41.10178	-72.37195	333
+greenport west cdp	1	Greenport West	3645	41.10178	-72.37195	333
+greenriver	1	Green River	3666	41.52858	-109.46625	410
+greens	1	Green	3665	43.16039	-123.36785	388
+	2	New Greens	1038	51.77177	-0.3398	318
+	2	Suder Greens	468	53.5248	-113.67907	315
+	2	Breckenridge Greens	468	53.51606	-113.68408	298
+	2	Potter Greens	468	53.51787	-113.67218	288
+greens bluff	1	Orange	3618	30.09299	-93.73655	429
+greens bridge	1	Dolgeville	3645	43.1009	-74.77293	333
+greens gunyah	1	Lockhart	155	-35.22333	146.71816	302
+greens harbour	1	Marshfield	3642	42.09177	-70.70559	364
+greens store	1	South Point	3627	38.41786	-82.58627	359
+greens trading post	1	Jacksonville	3617	33.81382	-85.7613	409
+greens village	1	Greentown	3622	40.47809	-85.96665	338
+greensboro	0	Greensboro	3636	36.07264	-79.79198	546
+	0	Greensboro	3632	33.57568	-83.18238	353
+	0	Greensboro	3617	32.70415	-87.5955	338
+	0	Greensboro	3626	38.97372	-75.80493	327
+greensborough	0	Greensborough	156	-37.70462	145.10302	402
+	1	Greensboro	3632	33.57568	-83.18238	353
+	1	Greensboro	3617	32.70415	-87.5955	338
+	1	Greensboro	3626	38.97372	-75.80493	327
+greensburg	0	Greensburg	3639	40.30146	-79.53893	416
+	0	Greensburg	3622	39.33727	-85.48358	407
+	0	Greensburg	3627	40.93172	-81.46484	352
+	0	Greensburg	3624	37.26089	-85.49885	333
+	0	Greensburg	3623	37.6028	-99.29261	291
+	0	Greensburg	3625	30.83074	-90.67176	284
+	1	Greensboro	3632	33.57568	-83.18238	353
+	2	Southwest Greensburg	3639	40.29118	-79.54698	332
+	2	South Greensburg	3639	40.2784	-79.54476	331
+greensburgh	1	Greensburg	3622	39.33727	-85.48358	407
+	1	Greensburg	3627	40.93172	-81.46484	352
+	1	Greensburg	3623	37.6028	-99.29261	291
+	1	Greensburg	3625	30.83074	-90.67176	284
+greenslopes	0	Greenslopes	154	-27.50815	153.04951	366
+greenspring	0	Greenspring	3626	39.33706	-76.66022	314
+	1	Green Springs	3627	41.25616	-83.05158	313
+greensprings	1	Delta	3627	41.57366	-84.00522	350
+greenstone	0	Greenstone	469	49.73343	-87.16668	367
+greenstown	1	Greentown	3627	40.92756	-81.40261	358
+greensville	1	Greenville	3636	35.61266	-77.36635	496
+greentown	0	Greentown	3627	40.92756	-81.40261	358
+	0	Greentown	3622	40.47809	-85.96665	338
+greentown station	1	Greentown	3627	40.92756	-81.40261	358
+greentree	0	Greentree	3637	39.89706	-74.95572	406
+	1	Green Tree	3639	40.41174	-80.04561	370
+greenup	0	Greenup	3633	39.24782	-88.16337	318
+	0	Greenup	3624	38.57313	-82.83017	307
+greenvale	0	Greenvale	156	-37.63333	144.86667	403
+	0	Greenvale	3645	40.81066	-73.62846	304
+greenview	0	Greenview	468	53.47361	-113.425	317	Edmonton
+	0	Greenview	468	51.09578	-114.05637	302	Calgary
+greenville	0	Greenville	3636	35.61266	-77.36635	496
+	0	Greenville	3628	34.85262	-82.39401	481
+	0	Greenville	3635	33.40898	-91.05978	451
+	0	Greenville	3618	33.13845	-96.11081	442
+	0	Greenville	1789	5.01133	-9.0388	431
+	0	Greenville	3627	40.10283	-84.63301	411
+	0	Greenville	3653	41.87121	-71.55201	394
+	0	Greenville	3644	43.17753	-85.2528	393
+	0	Greenville	3617	31.8296	-86.61775	390
+	0	Greenville	3645	40.99315	-73.81986	385
+	0	Greenville	3633	38.89227	-89.41314	382
+	0	Greenville	3639	41.4045	-80.39118	377
+	0	Greenville	3624	37.20115	-87.17889	364
+	0	Greenville	3620	39.779	-75.59826	337
+	0	Greenville	3643	45.45949	-69.59061	310
+	0	Greenville	3656	40.13961	-120.95107	306
+	0	Greenville	3652	42.76731	-71.8123	305
+	0	Greenville	3632	33.02874	-84.71298	294
+	0	Greenville	3634	37.12727	-90.45011	270
+	1	Greeneville	3629	36.16316	-82.83099	418
+	1	Mineral Springs	3630	33.87512	-93.9138	307
+	1	Silverton	3659	37.81194	-107.66451	281
+	2	East Greenville	3639	40.40649	-75.50185	348
+greenville city	1	Greenville	3628	34.85262	-82.39401	481
+	1	Greenville	1789	5.01133	-9.0388	431
+greenville court house	1	Greenville	3628	34.85262	-82.39401	481
+greenville courthouse	1	Greenville	3628	34.85262	-82.39401	481
+greenville presbyterian church	1	Greenville	3632	33.02874	-84.71298	294
+greenway	0	Greenway	158	-35.41829	149.06658	300
+greenway chaplin	0	Greenway-Chaplin	469	43.3842	-80.31139	385
+greenwell point	0	Greenwell Point	155	-34.90751	150.73113	307
+greenwich	0	Greenwich	1038	51.47785	-0.01176	419
+	0	Greenwich	3641	41.02649	-73.62846	411
+	0	Greenwich	155	-33.83954	151.183	347
+	0	Greenwich	3645	43.09063	-73.49873	324
+	0	Greenwich	3627	41.03005	-82.51573	316
+	1	Tehachapi	3656	35.13219	-118.44897	411
+	2	East Greenwich	3653	41.66038	-71.45589	414
+	2	Old Greenwich	3641	41.02287	-73.56485	382
+	2	West Greenwich	3653	41.637	-71.66004	379
+greenwich old town	1	Old Greenwich	3641	41.02287	-73.56485	382
+greenwich on the delaware	1	Belvidere	3637	40.82982	-75.07767	342
+greenwich station	1	Greenwich	3627	41.03005	-82.51573	316
+greenwick	1	Greenwich	3627	41.03005	-82.51573	316
+greenwith	0	Greenwith	152	-34.76565	138.71383	364
+greenwood	0	Greenwood	3622	39.61366	-86.10665	475
+	0	Greenwood	3628	34.1954	-82.16179	437
+	0	Greenwood	3635	33.51623	-90.17953	419
+	0	Greenwood	3630	35.21565	-94.25577	397
+	0	Greenwood	3663	47.69428	-122.35491	379
+	0	Greenwood	3634	38.85168	-94.34384	375
+	0	Greenwood	471	44.97413	-64.93169	373
+	0	Greenwood	151	-31.82723	115.80247	367
+	0	Greenwood	3625	32.44293	-93.97296	351	Caddo Parish
+	0	Greenwood	3625	30.54491	-91.10677	340	East Baton Rouge Parish
+	0	Greenwood	3639	40.5359	-78.35751	339
+	0	Greenwood	3620	38.80706	-75.59132	303
+	0	Greenwood	3647	44.77024	-90.59931	301
+	1	Kansas City	3634	39.09973	-94.57857	568
+	1	Taman Greenwood	2302	3.23208	101.70484	462
+	1	River Falls	3647	44.86136	-92.62381	418
+	2	Mount Greenwood	3633	41.69809	-87.70866	397
+greenwood coxwell	0	Greenwood-Coxwell	469	43.68035	-79.32661	386
+greenwood lake	0	Greenwood Lake	3645	41.22259	-74.29432	349
+	1	Erlanger	3624	39.01673	-84.60078	427
+greenwood park	1	Taman Greenwood	2302	3.23208	101.70484	462
+greenwood st lawrence south	0	Greenwood/St. Lawrence South	469	44.26686	-76.44495	352
+greenwood terrace	0	Greenwood Terrace	1209	22.26718	114.23492	378
+greenwood village	0	Greenwood Village	3659	39.61721	-104.95081	420
+greer	0	Greer	3628	34.93873	-82.22706	445
+greers depot	1	Greer	3628	34.93873	-82.22706	445
+greerton	0	Greerton	2463	-37.72541	176.13346	366
+greetham	0	Greetham	1038	52.72059	-0.63068	281
+greetsiel	0	Greetsiel	754	53.50038	7.09416	310
+greevers switch	1	Chilhowie	3619	36.79845	-81.68234	324
+grefefing	1	Gräfelfing	747	48.11878	11.42939	411
+grefelfing	1	Gräfelfing	747	48.11878	11.42939	411
+grefen	1	Greven	751	52.09364	7.59396	455
+grefenbrojkh	1	Grevenbroich	751	51.09102	6.5827	481
+grefendorf	1	Gräfendorf	747	50.12267	9.7405	317
+grefenkhajnikhen	1	Gräfenhainichen	752	51.72892	12.45651	405
+grefenroda	1	Gräfenroda	744	50.74781	10.81063	356
+grefenvisbakh	1	Grävenwiesbach	746	50.39024	8.4569	372
+greffern	0	Greffern	748	48.75205	8.00515	330
+grefrat	1	Grefrath	751	51.3363	6.34072	420
+grefrath	0	Grefrath	751	51.3363	6.34072	420
+gregam	1	Grand-Champ	1022	47.75862	-2.84555	366
+gregbe	1	Grégbeu	566	6.80685	-6.71716	392
+gregbeu	0	Grégbeu	566	6.80685	-6.71716	392
+gregg	1	Westmont	3633	41.79586	-87.97562	440
+	1	Delcambre	3625	29.94826	-91.98873	327
+greggio	0	Greggio	1467	45.45148	8.38494	251
+greggs	1	Greiggs	3704	13.21128	-61.16284	317
+gregoire	2	Saint-Grégoire	1022	48.15101	-1.68579	391
+	2	Mont-Saint-Grégoire	470	45.33338	-73.16585	349
+gregores	2	Gobernador Gregores	126	-48.75057	-70.24741	373
+gregori	1	Gregory	3618	27.92224	-97.28999	330
+	1	Gregory	3646	43.23222	-99.43038	310
+	2	Sant Gregori	964	41.98333	2.73333	100
+gregoria perez de denis	0	Gregoria Pérez de Denis	119	-28.22702	-61.52705	320
+gregorio	2	Gravedona-San Gregorio	1466	46.14639	9.30094	357
+	2	San Gregorio	2557	14.0297	121.2639	349
+	2	San Gregorio	1462	45.34286	11.29933	337
+	2	San Gregorio	2294	20.19465	-102.54979	332	Pajacuarán
+	2	San Gregorio	2273	20.49677	-98.01833	313
+	2	San Gregorio	2294	19.40331	-101.53792	308	Salvador Escalante
+	2	San Gregorio	2270	18.62898	-99.5926	304
+	2	San Gregorio	2286	20.54544	-101.62891	302
+	2	San Gregorio	2496	-7.05716	-79.09508	230
+	2	San Gregorio	874	0.5283	-79.97049	100
+	2	San Gregorio	2505	-16.57308	-72.71619	100
+gregorio atzompa	2	San Gregorio Atzompa	2272	19.02349	-98.34822	364
+gregorio aztotoacan	2	San Gregorio Aztotoacan	2272	19.26444	-98.49194	341
+gregorio cuautzingo	2	San Gregorio Cuautzingo	2269	19.25731	-98.85831	412
+gregorio da sassola	2	San Gregorio da Sassola	1469	41.91881	12.87447	305
+gregorio de laferrere	1	Laferrere	114	-34.75049	-58.58464	540
+gregorio de nigua	2	San Gregorio de Nigua	783	18.38336	-70.05241	406
+gregorio de polanco	2	San Gregorio de Polanco	3679	-32.61667	-55.83333	353
+gregorio del pilar	0	Gregorio del Pilar	2548	17.13028	120.61194	100
+gregorio di catania	2	San Gregorio di Catania	1458	37.56764	15.1112	371
+gregorio dippona	2	San Gregorio d'Ippona	1456	38.64528	16.10356	336
+gregorio garcia	1	Villa Gregorio García	2292	25.75299	-103.35221	316
+gregorio magno	2	San Gregorio Magno	1461	40.65992	15.39914	353
+gregorio matese	2	San Gregorio Matese	1461	41.38556	14.37217	296
+gregorio mendes	1	Gregorio Méndez	2281	18.04726	-93.08282	339	Cunduacán
+	1	Gregorio Méndez	2281	18.19639	-93.10222	305	Jalpa de Méndez
+gregorio mendez	0	Gregorio Méndez	2281	18.04726	-93.08282	339	Cunduacán
+	0	Gregorio Méndez	2281	18.19639	-93.10222	305	Jalpa de Méndez
+gregorio nelle alpi	2	San Gregorio nelle Alpi	1462	46.10391	12.0267	251
+gregory	0	Gregory	3618	27.92224	-97.28999	330
+	0	Gregory	3646	43.23222	-99.43038	310
+gregory hills	0	Gregory Hills	155	-34.02673	150.7707	340
+greguibre	0	Gréguibré	569	5.24742	-6.25389	368
+grehange	1	Créhange	1018	49.05897	6.58178	360
+grehfton	1	Grafton	3642	42.20704	-71.68562	422
+grehjling	1	Grayling	3644	44.6614	-84.71475	327
+grehjmur devondehjl	1	Graymoor-Devondale	3624	38.27313	-85.62302	347
+grehjpvajn	1	Grapevine	3618	32.93429	-97.07807	471

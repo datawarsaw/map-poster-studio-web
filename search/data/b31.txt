@@ -1,0 +1,1302 @@
+#9b12d0181f73
+barrio de san ramon	0	Barrio de San Ramón	2269	19.37361	-99.33111	302
+barrio del cajon	0	Barrio del Cajón	2269	19.39139	-99.65806	310
+barrio del hueso	2	Llano de las Flores (Barrio del Hueso)	2269	19.43583	-99.3225	302
+barrio del peral	1	Barrio de Peral	950	37.62513	-0.98792	420
+barrio del principe alfonso	1	Principe	955	35.87924	-5.34695	378
+barrio ejido cahuacan	2	Quinto Barrio (Ejido Cahuacán)	2269	19.62222	-99.41806	376
+barrio el boncho	0	Barrio el Boncho	2269	19.42611	-100.10639	305
+barrio el clot	1	el Clot	964	41.40986	2.19053	413
+barrio el goloso	1	El Goloso	963	40.55342	-3.69968	428
+barrio el raval	1	el Raval	964	41.38042	2.1686	436
+barrio el vivero	0	Barrio el Vivero	2269	19.45306	-100.03528	314
+barrio gotico	1	Barri Gòtic	964	41.38364	2.17628	409
+barrio gotico de barcelona	1	Barri Gòtic	964	41.38364	2.17628	409
+barrio guadalupe	0	Barrio Guadalupe	2483	8.86964	-82.56226	301
+barrio jesus	0	Barrio Jesús	674	9.97439	-84.42166	100
+barrio la alameda de osuna	1	Alameda de Osuna	963	40.45178	-3.58667	399
+barrio la barceloneta	1	la Barceloneta	964	41.3799	2.18971	388
+barrio la camelia	2	Camelia (Barrio la Camelia)	2273	20.14917	-98.72222	307
+barrio la joya	0	Barrio la Joya	2269	19.42	-100.09972	310
+barrio la poveda	1	La Poveda	963	40.3	-3.46667	372
+barrio la ribera	1	Sant Pere – Santa Caterina i La Ribera	964	41.3845	2.18152	406
+barrio la rotonda	0	Barrio La Rotonda	134	-25.08263	-65.53763	328
+barrio la sagrera	1	La Sagrera	964	41.42271	2.18589	416
+barrio la teneria	0	Barrio la Tenería	2269	19.69361	-99.79194	311
+barrio los hueros	1	Los Hueros	963	40.4438	-3.34958	335
+barrio los tules	0	Barrio los Tules	2269	19.42917	-100.07472	316
+barrio moratalaz	1	Moratalaz	963	40.40742	-3.64935	472
+barrio nuevo	0	Barrio Nuevo	2270	17.72033	-101.63584	324
+barrio nuevo de los muertos	0	Barrio Nuevo de los Muertos	2270	16.89278	-99.54389	307
+barrio obrero las matas	1	Las Matas	963	40.55779	-3.89173	415
+barrio pena grande	1	Peña Grande	963	40.47456	-3.72236	435
+barrio primero	2	Doxteje Barrio Primero	2269	19.95972	-99.95861	301
+barrio puente de vallecas	1	Puente de Vallecas	963	40.39354	-3.662	509
+barrio sadop	0	Barrio Sadop	122	-31.53421	-68.39847	310
+barrio san diego	0	Barrio San Diego	2275	17.27917	-97.67417	312
+barrio san joaquin el junco	0	Barrio San Joaquín el Junco	2269	19.56417	-99.77333	347
+barrio san luis	0	Barrio San Luis	673	4.66779	-74.0215	330
+barrio san miguel dorami	0	Barrio San Miguel Dorami	2269	19.44622	-99.34296	322
+barrio santa cruz	0	Barrio Santa Cruz	2269	19.35139	-99.66278	358
+barrio tepetitlan emilio portes gil	0	Barrio Tepetitlán Emilio Portes Gil	2269	19.65306	-99.88667	302
+barrio tlatenco	0	Barrio Tlatenco	2269	19.73917	-99.19167	352
+barrio urena	1	San Isidro	678	9.3674	-83.69713	454
+barrio valdebernardo	1	Valdebernardo	963	40.40072	-3.62133	394
+barrio viejo	2	San José Ixtapa (Barrio Viejo)	2270	17.70222	-101.61944	394
+barriopedro	0	Barriopedro	951	40.79026	-2.75246	163
+barrios	1	Los Barrios	947	36.18482	-5.49213	437
+	2	Puerto Barrios	1158	15.72724	-88.59787	500
+	2	Ciudad Barrios	3259	13.76667	-88.26667	393
+	2	Profesor Roberto Barrios	2274	17.32583	-91.92639	307
+barrios de boye	1	Boyé	2283	20.6818	-99.74075	330
+barrios de colina	0	Barrios de Colina	959	42.39595	-3.46001	193
+barrios santiago	1	Santiago Oxthoc	2269	20.12279	-99.54739	305
+barris	2	Nou Barris	964	41.44163	2.17727	492
+barrito	2	El Barrito	2479	7.95897	-80.94822	235
+barrkhed	1	Barrhead	1039	55.79916	-4.39285	425
+barro	0	Barro	365	-7.17846	-38.78003	436
+	0	Barro	365	-6.71667	-38.86667	406	Lavras da Mangabeira
+	0	Barro	2685	40.62458	-8.62284	372
+	0	Barro	962	42.55534	-8.62231	100
+	1	Saloá	360	-8.97583	-36.6875	415
+	1	Gaurama	380	-27.58417	-52.09417	375
+	1	Barraux	1020	45.43176	5.97964	320
+	2	Sala al Barro	1466	45.82057	9.3622	327
+	2	Cova Barro	3247	0.31499	6.7383	302
+	2	Gejuelo del Barro	959	41.07633	-6.12332	178
+barro alto	0	Barro Alto	369	-11.76083	-41.91167	415
+	0	Barro Alto	381	-14.97083	-48.91583	388
+barro do piaui	2	Lagoa do Barro do Piauí	367	-8.48473	-41.53307	371
+barro duro	0	Barro Duro	367	-5.81694	-42.51306	382
+barro preto	0	Barro Preto	369	-14.80972	-39.47139	377
+barro vermelho	1	Ibipitanga	369	-12.88222	-42.48583	417
+barroca	1	Padre Bernardo	381	-15.16538	-48.28416	454
+barrocas	0	Barrocas	369	-11.52833	-39.07639	418
+barroe	1	Barru	1293	-4.412	119.618	100
+barrois	2	Ligny-en-Barrois	1018	48.68861	5.32543	372
+	2	Tronville-en-Barrois	1018	48.71977	5.27808	324
+	2	Longeville-en-Barrois	1018	48.74242	5.20905	311
+barrolandia	0	Barrolândia	361	-9.83556	-48.72528	369
+barroman	0	Barromán	959	41.06536	-4.93066	236
+barron	0	Barron	3647	45.40135	-91.84906	352
+	0	Barrón	2286	20.67739	-101.08519	330
+	0	Barrón	2291	23.12344	-106.27647	326
+barroquinha	0	Barroquinha	365	-3.01889	-41.13611	416
+barros	1	Orocovis	2661	18.2269	-66.391	298
+	2	Governador Eugênio Barros	362	-5.32306	-44.24667	414
+	2	Villafranca de los Barros	948	38.56144	-6.3381	413
+	2	Castro Barros	129	-30.58017	-65.72629	364
+	2	Sebastião Barros	367	-10.81722	-44.83389	351
+	2	Coronel Barros	380	-28.38306	-54.06556	345
+	2	Solana de los Barros	948	38.72527	-6.53899	342
+	2	Salvatierra de los Barros	948	38.49091	-6.68423	328
+	2	Villalba de los Barros	948	38.61294	-6.50914	323
+barros blancos	0	Barros Blancos	3678	-34.7524	-56.00259	450
+barros cassal	0	Barros Cassal	380	-29.09333	-52.58278	397
+barrosas	0	Barrosas	2683	41.35534	-8.29943	375
+barroso	0	Barroso	378	-21.18694	-43.97583	430
+barroteran	2	Minas de Barroterán	2285	27.65241	-101.28365	389
+barrou	1	Utqiagvik	3662	71.29058	-156.78872	364
+barroualie	1	Barrouallie	3707	13.23676	-61.27275	300
+barrouallie	0	Barrouallie	3707	13.23676	-61.27275	300
+barroui	1	Salisbury	773	15.43689	-61.43637	315
+barrow	1	Barrow in Furness	1038	54.11094	-3.22758	474
+	1	Barrow upon Soar	1038	52.75178	-1.14601	372
+	1	Utqiagvik	3662	71.29058	-156.78872	364
+	1	Barrow upon Humber	1038	53.6755	-0.38062	345
+barrow in furness	0	Barrow in Furness	1038	54.11094	-3.22758	474
+barrow on humber	1	Barrow upon Humber	1038	53.6755	-0.38062	345
+barrow upon humber	0	Barrow upon Humber	1038	53.6755	-0.38062	345
+barrow upon soar	0	Barrow upon Soar	1038	52.75178	-1.14601	372
+barrowby	0	Barrowby	1038	52.91636	-0.69094	329
+barrowford	0	Barrowford	1038	53.8465	-2.21838	373
+barrozh	1	Arevut	90	40.36394	43.81025	237
+barrozu	1	Barroso	378	-21.18694	-43.97583	430
+barrs mills	1	Beach City	3627	40.65312	-81.58096	301
+barrto	1	Hernani	2546	11.32583	125.61944	334
+barru	0	Barru	1293	-4.412	119.618	100
+barrualli	1	Barrouallie	3707	13.23676	-61.27275	300
+barruecopardo	0	Barruecopardo	959	41.07215	-6.66423	272
+barruecos	2	Pinilla de los Barruecos	959	41.91791	-3.30371	216
+barruecupardu	1	Barruecopardo	959	41.07215	-6.66423	272
+barruehkopardo	1	Barruecopardo	959	41.07215	-6.66423	272
+barruehlo de santuljan	1	Barruelo de Santullán	959	42.90641	-4.28593	320
+barruekopardo	1	Barruecopardo	959	41.07215	-6.66423	272
+barruelo	1	Barruelo de Santullán	959	42.90641	-4.28593	320
+barruelo de santuljan	1	Barruelo de Santullán	959	42.90641	-4.28593	320
+barruelo de santullan	0	Barruelo de Santullán	959	42.90641	-4.28593	320
+barrukalli	1	Barrouallie	3707	13.23676	-61.27275	300
+barrum	1	Bar-le-Duc	1018	48.77275	5.16108	427
+barry	0	Barry	1037	51.39979	-3.2838	474
+	0	Barry	256	50.58771	3.54272	323
+	0	Barry	3633	39.69421	-91.03902	311
+	1	Brunswick	3626	39.31427	-77.62777	379
+	1	Orange	3627	41.44978	-81.48067	352
+barry farm	1	Barry Farms	3631	38.86	-76.999	362
+barry farms	0	Barry Farms	3631	38.86	-76.999	362
+barry i wales	1	Barry	1037	51.39979	-3.2838	474
+barrydale	0	Barrydale	3842	-33.9053	20.72439	370
+barrys farm	1	Barry Farms	3631	38.86	-76.999	362
+barryville	0	Barryville	3645	41.47759	-74.911	311
+barsa	0	Bârsa	2746	46.38333	22.06667	328
+barsac	0	Barsac	1015	44.60777	-0.31673	333
+	1	Forst	753	51.73544	14.63971	436
+barsana	0	Barsāna	1366	27.64802	77.3764	399
+	0	Bârsana	2771	47.81667	24.06667	380
+barsanesti	0	Bârsăneşti	2749	46.33333	26.7	100
+barsangsang	1	Bansang	1100	13.43333	-14.65	398
+barsau de sus	0	Bârsău de Sus	2773	47.6	23.21667	339
+barsaul de sus	1	Bârsău de Sus	2773	47.6	23.21667	339
+barsbitel	1	Barsbüttel	756	53.56912	10.16795	409
+barsbjuttel	1	Barsbüttel	756	53.56912	10.16795	409
+barsbuettel	0	Barsbüttel	756	53.56912	10.16795	409
+barsbuetteli vald	1	Barsbüttel	756	53.56912	10.16795	409
+barsbuttel	0	Barsbüttel	756	53.56912	10.16795	409
+barsbutteli vald	1	Barsbüttel	756	53.56912	10.16795	409
+barsc	1	Forst	753	51.73544	14.63971	436
+barsc luzyca	1	Forst	753	51.73544	14.63971	436
+barse	2	Vendeuvre-sur-Barse	1018	48.23786	4.46905	343
+	2	Lusigny-sur-Barse	1018	48.25451	4.26891	317
+	2	Vierset-Barse	256	50.48373	5.29816	316
+barsel	1	Barßel	754	53.16981	7.75012	410
+barseloana	1	Barcelona	964	41.38879	2.15899	623
+barselon	1	Barcelona	964	41.38879	2.15899	623
+barselon di zher	1	Barcelonne-du-Gers	1027	43.70334	-0.23632	314
+barselon dju zher	1	Barcelonne-du-Gers	1027	43.70334	-0.23632	314
+barselona	1	Barcelona	964	41.38879	2.15899	623
+	1	Barcelona	3711	10.1384	-64.68769	591
+barselonae	1	Barcelona	964	41.38879	2.15899	623
+barseloneta	1	Barceloneta	2604	18.4505	-66.53851	435
+	1	Barcelonnette	1026	44.38691	6.65179	354
+barselonn dju zher	1	Barcelonne-du-Gers	1027	43.70334	-0.23632	314
+barselonnet	1	Barcelonnette	1026	44.38691	6.65179	354
+barselonnett	1	Barcelonnette	1026	44.38691	6.65179	354
+barselono	1	Barcelona	964	41.38879	2.15899	623
+barselos	1	Barcelos	368	-0.97357	-62.9269	444
+	1	Barcelos	2682	41.53174	-8.61843	428
+barselosas	1	Barcelos	368	-0.97357	-62.9269	444
+	1	Barcelos	2682	41.53174	-8.61843	428
+barseluna	1	Barcelona	964	41.38879	2.15899	623
+barseluona	1	Barcelona	964	41.38879	2.15899	623
+barselus	1	Barcelos	368	-0.97357	-62.9269	444
+barselush	1	Barcelos	2682	41.53174	-8.61843	428
+barsena de pe de koncha	1	Bárcena de Pie de Concha	957	43.1258	-4.05662	291
+barsena de sisero	1	Bárcena de Cicero	957	43.4216	-3.5103	348
+barsesti	0	Bârseşti	2759	45.91667	26.73333	100
+barsestii	1	Bârseşti	2759	45.91667	26.73333	100
+barshi	0	Barshi	1369	18.23454	75.69275	507
+barsi	1	Barshi	1369	18.23454	75.69275	507
+barsil	1	Çevrimova	3462	37.84003	41.27288	311
+barsinghausen	0	Barsinghausen	754	52.3	9.45	415
+barsloev	0	Bårslöv	2932	56.0091	12.8058	344
+barslon a	1	Barcelona	964	41.38879	2.15899	623
+barslov	0	Bårslöv	2932	56.0091	12.8058	344
+barsobia	1	Warsaw	2572	52.22977	21.01178	653
+barsovo	0	Barsovo	2841	61.25276	73.18824	376
+barssel	0	Barßel	754	53.16981	7.75012	410
+barston	0	Barston	1038	52.39991	-1.6955	100
+barstou	1	Barstow	3656	34.89859	-117.02282	437
+barstov khajts	1	Barstow Heights	3656	34.86971	-117.05615	438
+barstow	0	Barstow	3656	34.89859	-117.02282	437
+barstow heights	0	Barstow Heights	3656	34.86971	-117.05615	438
+barstynas	1	Bartoszyce	2578	54.25354	20.80819	437
+barsuki	0	Barsuki	2806	54.26548	37.48746	355
+	1	Bolbasovo	459	54.4168	30.28839	356
+	1	Borsuky	3596	49.88628	25.98361	100
+barsukovskaja	1	Barsukovskaya	2805	44.7632	41.8191	374
+barsukovskaya	0	Barsukovskaya	2805	44.7632	41.8191	374
+barsur	0	Barsur	1382	19.13556	81.38394	382
+barsyl	1	Çevrimova	3462	37.84003	41.27288	311
+barszentmihalyfa	1	Lenti	1282	46.62403	16.53863	392
+barsێlۆna	1	Barcelona	964	41.38879	2.15899	623
+bart	0	Bart	1025	47.48861	6.7709	329
+	1	Barth	750	54.36346	12.72491	397
+	1	Burt	3644	43.23669	-83.90636	309
+	1	Georgetown	3639	39.9376	-76.08329	301	Lancaster County
+bart al inan	1	Al ‘Inān	3820	16.72189	44.31252	204
+barta	1	Balta	3591	47.93596	29.62225	427
+	1	Barth	750	54.36346	12.72491	397
+	1	Plavni	3591	45.39632	28.58239	348
+bartaa	1	Ar Rīḩīyah	2669	31.4695	35.07781	353
+bartaah ash sharqiyah	0	Barţa‘ah ash Sharqīyah	2669	32.47304	35.0936	362
+bartalah	0	Barţalah	1402	36.35369	43.38128	418
+bartallah	1	Barţalah	1402	36.35369	43.38128	418
+bartan	1	Bartın	3522	41.63583	32.3375	491
+bartashen	1	Oğuz	216	41.07128	47.46528	382
+barteke	1	Bartica	1196	6.40539	-58.62334	406
+bartella	1	Barţalah	1402	36.35369	43.38128	418
+barten	1	Barciany	2578	54.21993	21.35347	305
+bartenai	1	Barciany	2578	54.21993	21.35347	305
+bartenevka	1	Barteniyivka	3612	44.63629	33.54797	345
+bartenheim	0	Bartenheim	1018	47.63364	7.47951	348
+bartenievka	1	Barteniyivka	3612	44.63629	33.54797	345
+barteniivka	1	Barteniyivka	3612	44.63629	33.54797	345
+bartenivka	1	Barteniyivka	3612	44.63629	33.54797	345
+barteniyivka	0	Barteniyivka	3612	44.63629	33.54797	345
+bartenkhajm	1	Bartenheim	1018	47.63364	7.47951	348
+bartenshagen parkenthin	1	Bartenshagen-Parkentin	750	54.08116	11.97849	311
+bartenshagen parkentin	0	Bartenshagen-Parkentin	750	54.08116	11.97849	311
+bartenskhagen parkentin	1	Bartenshagen-Parkentin	750	54.08116	11.97849	311
+bartenstein	1	Bartoszyce	2578	54.25354	20.80819	437
+bartenyevka	1	Barteniyivka	3612	44.63629	33.54797	345
+bartfa	1	Bardejov	3174	49.29175	21.27271	448
+bartfeld	1	Bardejov	3174	49.29175	21.27271	448
+barth	0	Barth	750	54.36346	12.72491	397
+barthe de neste	2	La Barthe-de-Neste	1027	43.07957	0.38378	307
+barthelemy	2	Saint-Barthélémy	1026	43.33105	5.40241	397
+	2	Saint-Barthélemy	1026	43.71767	7.25022	344
+barthelemy de vals	2	Saint-Barthélemy-de-Vals	1020	45.16938	4.8716	324
+bartheni	1	Bartın	3522	41.63583	32.3375	491
+bartholoma	0	Bartholomä	748	48.7535	9.98752	334
+	2	Sankt Bartholomä	145	47.05457	15.25889	272
+bartholomaberg	0	Bartholomäberg	150	47.09245	9.90813	338
+bartholomae	1	Bartholomä	748	48.7535	9.98752	334
+bartholomaeberg	0	Bartholomäberg	150	47.09245	9.90813	338
+bartica	0	Bartica	1196	6.40539	-58.62334	406
+barticesti	0	Barticești	2755	47.06324	26.79254	326
+bartila	1	Barţalah	1402	36.35369	43.38128	418
+bartin	0	Bartın	3522	41.63583	32.3375	491
+bartin merkez	1	Bartın	3522	41.63583	32.3375	491
+bartlehsvill	1	Bartlesville	3638	36.74731	-95.98082	456
+bartlesvil	1	Bartlesville	3638	36.74731	-95.98082	456
+bartlesville	0	Bartlesville	3638	36.74731	-95.98082	456
+bartlet	1	Bartlett	3629	35.20453	-89.87398	477
+	1	Bartlett	3633	41.99503	-88.18563	462
+	1	Bartlett	3618	30.79491	-97.42556	344
+bartlett	0	Bartlett	3629	35.20453	-89.87398	477
+	0	Bartlett	3633	41.99503	-88.18563	462
+	0	Bartlett	3618	30.79491	-97.42556	344
+	0	Bartlett	3651	41.88529	-98.5523	208
+	1	Uncasville	3641	41.43454	-72.1098	318
+bartley green	0	Bartley Green	1038	52.43532	-1.99707	436
+bartlsvill	1	Bartlesville	3638	36.74731	-95.98082	456
+bartniczka	0	Bartniczka	2583	53.24776	19.60433	275
+bartnora	1	Bertinoro	1463	44.14874	12.1365	319
+bartolito tlaltelolco	2	San Bartolito Tlaltelolco	2269	19.19109	-99.56158	318
+bartolo	0	Bartolo	2606	18.36134	-65.8385	310
+	1	Bahía Tortugas	2297	27.69132	-114.8948	343
+	2	San Bartolo	2269	19.83292	-99.19272	390	Huehuetoca
+	2	San Bartolo	2507	-12.38333	-76.78333	376
+	2	San Bartolo	2269	19.6555	-98.90204	371
+	2	San Bartolo	2275	18.09222	-96.1075	353
+	2	Francisco Serrato (San Bartolo)	2294	19.5068	-100.26	338
+	2	San Bartolo	2269	19.2468	-100.05669	337	Amanalco
+	2	San Bartolo	1146	15.08438	-91.45606	311
+	2	San Bartolo	2479	8.21275	-81.27633	223
+bartolo coyotepec	2	San Bartolo Coyotepec	2275	16.95837	-96.7093	360
+bartolo cuautlalpan	2	San Bartolo Cuautlalpan	2269	19.8151	-99.01044	404
+bartolo cuitareo	2	San Bartolo Cuitareo	2294	19.65139	-100.60111	370
+bartolo de berrios	2	San Bartolo de Berrios	2286	21.61215	-101.06753	377
+bartolo del llano	2	San Bartolo del Llano	2269	19.59052	-99.74137	379
+bartolo del llano san isidro	2	San Bartolo del Llano (San Isidro)	2269	19.30528	-99.8275	337
+bartolo del progreso	2	San Bartolo del Progreso	2269	19.10655	-99.40872	304
+bartolo el viejo	2	San Bartolo el Viejo	2269	19.29889	-99.82389	352
+bartolo lanzados	2	San Bartolo Lanzados	2269	19.86639	-99.89389	316
+bartolo morelos	2	San Bartolo Morelos	2269	19.78635	-99.66777	324
+bartolo oxtotitlan	2	San Bartolo Oxtotitlán	2269	19.62066	-99.61504	371
+bartolo ozocalpan	2	San Bartolo Ozocalpan	2273	20.22336	-99.48906	317
+bartolo quinta seccion	2	Polvillos (San Bartolo Quinta Sección)	2269	19.23611	-100.08	316
+bartolo soyaltepec	2	San Bartolo Soyaltepec	2275	17.59028	-97.30694	190
+bartolo tlaxihuicalco	2	San Bartolo Tlaxihuicalco	2269	19.73094	-99.15972	381
+bartolo tutotepec	2	San Bartolo Tutotepec	2273	20.3982	-98.20066	341
+bartolo yautepec	2	San Bartolo Yautepec	2275	16.43023	-95.9736	280
+bartolome	1	Bartholomä	748	48.7535	9.98752	334
+	2	San Bartolomé	952	29.00093	-13.613	427
+	2	San Bartolomé	2269	19.00644	-99.67719	338
+	2	Axpe-San Bartolome	960	43.38355	-2.69772	323
+	2	San Bartolomé	2272	18.91765	-97.61912	322
+	2	Colonia San Bartolomé	128	-31.52794	-62.72371	305
+	2	Aldeanueva de San Bartolomé	951	39.63608	-5.11307	272
+	2	Riaguas de San Bartolomé	959	41.4264	-3.48893	194
+bartolome aguas calientes	2	San Bartolomé Aguas Calientes	2286	20.49556	-100.54833	358
+bartolome atlatlahuca	2	San Bartolomé Atlatlahuca	2269	19.06883	-99.61036	380
+bartolome ayautla	2	San Bartolomé Ayautla	2275	18.03206	-96.67103	346
+bartolome coatepec	2	San Bartolomé Coatepec	2269	19.39772	-99.31134	370
+bartolome cuahuixmatlac	2	San Bartolomé Cuahuixmatlac	2282	19.29333	-98.14806	358
+bartolome de bejar	2	San Bartolomé de Béjar	959	40.40783	-5.66261	179
+bartolome de corneja	2	San Bartolomé de Corneja	959	40.49257	-5.38519	192
+bartolome de la torre	2	San Bartolomé de la Torre	947	37.44515	-7.10597	348
+bartolome de las abiertas	2	San Bartolomé de las Abiertas	951	39.82972	-4.71901	267
+bartolome de las casas	2	Fray Bartolomé de Las Casas	1145	15.8051	-89.8605	100
+bartolome de pinllo	2	San Bartolomé de Pinllo	879	-1.29823	-78.72696	100
+bartolome de tirajana	2	San Bartolomé de Tirajana	952	27.92481	-15.57329	473
+bartolome hueyapan	2	San Bartolomé Hueyapan	2272	19.02528	-97.93056	327
+bartolome jocotenango	2	San Bartolomé Jocotenango	1141	15.19153	-91.07806	321
+bartolome loxicha	2	San Bartolomé Loxicha	2275	15.96991	-96.70919	315
+bartolome maso	0	Bartolomé Masó	682	20.16657	-76.94395	472
+bartolome milpas altas	2	San Bartolomé Milpas Altas	1149	14.6069	-90.67807	380
+bartolome mitre	1	Arrecifes	114	-34.06306	-60.10261	448
+bartolome quialana	2	San Bartolomé Quialana	2275	16.90189	-96.50139	338
+bartolome tenango	2	San Bartolomé Tenango	2282	19.25253	-98.29172	326
+bartolome tlaltelulco	2	San Bartolomé Tlaltelulco	2269	19.22689	-99.63054	405
+bartolome xicomulco	2	San Bartolome Xicomulco	2280	19.20607	-99.0682	364
+bartolomea	2	Villa Bartolomea	1462	45.15461	11.3538	351
+bartolomeberg	1	Bartholomäberg	150	47.09245	9.90813	338
+bartolomeo	2	Almenno San Bartolomeo	1466	45.73912	9.58082	365
+	2	San Bartolomeo	1469	41.48265	13.85747	350	Provincia di Frosinone
+	2	Piegolelle-San Bartolomeo	1461	40.68583	14.82312	319
+	2	San Bartolomeo	1469	41.81409	12.91745	318	Città metropolitana di Roma Capitale
+	2	Saletto-San Bartolomeo	1462	45.72639	12.39556	312
+	2	Valle San Bartolomeo	1467	44.95017	8.6404	311
+	2	San Bartolomeo	1463	44.67402	10.53941	305
+bartolomeo al mare	2	San Bartolomeo al Mare	1465	43.92312	8.10482	342
+bartolomeo in bosco	2	San Bartolomeo In Bosco	1463	44.73094	11.63573	331
+bartolomeo in galdo	2	San Bartolomeo in Galdo	1461	41.41595	15.01709	365
+bartolomeo val cavargna	2	San Bartolomeo Val Cavargna	1466	46.08349	9.14913	298
+bartolomeu	2	São Bartolomeu	2689	38.67491	-27.29349	330
+	2	São Bartolomeu	2672	39.27511	-9.27885	302
+bartolomeu de messines	2	São Bartolomeu de Messines	2675	37.25648	-8.28672	392
+bartolovecki	2	Trnovec Bartolovečki	1255	46.29472	16.39889	358
+bartolovecki trnovec	1	Trnovec Bartolovečki	1255	46.29472	16.39889	358
+barton	0	Barton	3647	43.44361	-88.18065	342
+	0	Barton	158	-35.30489	149.14121	299
+	1	Barton upon Humber	1038	53.68915	-0.44377	404
+	1	Barton on Sea	1038	50.73977	-1.67507	374
+	1	Barton-le-Clay	1038	51.96598	-0.42731	370
+	1	Barton under Needwood	1038	52.76268	-1.724	358
+	1	Edgewood	3657	35.06144	-106.19141	358
+	1	Baraton	1591	0.25517	35.0827	331
+	2	Earls Barton	1038	52.26627	-0.75248	373
+	2	Port Barton	2553	10.47556	119.24722	369
+	2	Great Barton	1038	52.27257	0.76679	321
+barton creek	0	Barton Creek	3618	30.28521	-97.86917	349
+barton krik	1	Barton Creek	3618	30.28521	-97.86917	349
+barton le clay	0	Barton-le-Clay	1038	51.96598	-0.42731	370
+barton on sea	0	Barton on Sea	1038	50.73977	-1.67507	374
+barton under needwood	0	Barton under Needwood	1038	52.76268	-1.724	358
+barton upon humber	0	Barton upon Humber	1038	53.68915	-0.44377	404
+bartonsvil	1	Bartonsville	3626	39.3926	-77.35804	316
+bartonsvill	1	Burtonsville	3626	39.11122	-76.93248	392
+	1	Bartonsville	3626	39.3926	-77.35804	316
+bartonsville	0	Bartonsville	3626	39.3926	-77.35804	316
+bartonvill	1	Bartonville	3633	40.65032	-89.65205	381
+	1	Bartonville	3618	33.07318	-97.13168	323
+bartonville	0	Bartonville	3633	40.65032	-89.65205	381
+	0	Bartonville	3618	33.07318	-97.13168	323
+bartoshice	1	Bartoszyce	2578	54.25354	20.80819	437
+bartosice	1	Bartoszyce	2578	54.25354	20.80819	437
+bartosovice	0	Bartošovice	742	49.66884	18.05461	321
+bartoszowice	2	Biskupin-Sępolno-Dąbie-Bartoszowice	2582	51.10833	17.09134	430
+bartoszyce	0	Bartoszyce	2578	54.25354	20.80819	437
+bartou	1	Bartow	3621	27.89641	-81.84314	428
+bartow	0	Bartow	3621	27.89641	-81.84314	428
+	1	Suquamish	3663	47.73121	-122.55236	362
+bartram viladzh	1	Bartram Village	3639	39.9303	-75.2169	311
+bartram village	0	Bartram Village	3639	39.9303	-75.2169	311
+bartsrashen	1	Bardzrashen	83	40.08533	44.57957	312
+bartsville	1	Batesville	3622	39.30005	-85.22218	382
+bartu romuva	1	Pravdinsk	2795	54.44289	21.01785	366
+bartugay	1	Bavtugay	2819	43.16808	46.83415	373
+bartval	1	Bantvāl	1370	12.8905	75.03489	460
+bartyn	1	Bartın	3522	41.63583	32.3375	491
+bartzellona	1	Barcelona	964	41.38879	2.15899	623
+bartzelona	1	Barcelona	964	41.38879	2.15899	623
+baru	0	Baru	2751	45.47218	23.16271	313
+	1	Johor Bahru	2303	1.4655	103.7578	593
+	1	Toli-Toli	1312	1.04018	120.81764	539
+	2	Kampung Pasir Gudang Baru	2303	1.4726	103.878	516
+	2	Kampung Machap Baru	2311	2.3829	102.3311	420
+	2	Kuala Sungai Baru	2311	2.3594	102.0353	409
+	2	Kangkar Baru	2303	1.9891	103.0826	360
+	2	Kampung Baru	2312	3.16544	101.70394	320
+	2	Benua Baru	1309	0.977	117.9803	100
+	2	Jambi Baru	1290	2.7787	97.8887	100
+	2	Bontang Baru	1309	0.1194	117.4866	100
+	2	Kuala Baru	1290	2.24731	97.78697	100
+baru ayer itam	2	Bandar Baru Ayer Itam	2305	5.38907	100.28177	401
+baru balakong	2	Kampung Baru Balakong	2302	3.02938	101.74714	484
+baru chiragu	1	Bal Chirāgh	18	35.84026	65.2309	100
+baru enstek	1	Bandar Baru Enstek	2310	2.75106	101.76544	406
+baru mare	1	Baru	2751	45.47218	23.16271	313
+baru mic	0	Baru Mic	2751	45.46667	23.15	348
+baru salak tinggi	2	Bandar Baru Salak Tinggi	2302	2.81232	101.73562	433
+baru subang	2	Kampung Baru Subang	2302	3.15	101.53333	592
+baru sungai	2	Kuala Baru Sungai	1290	2.40779	97.74047	100
+baru ulu melaka	2	Kampung Baru Ulu Melaka	2299	6.35196	99.78791	428
+baru utara	2	Selayang Baru Utara	2302	3.2549	101.6668	573
+barua bari gaon	0	Barua Bari Gaon	1386	26.11799	91.96564	374
+baruari	0	Baruāri	1376	26.03048	86.59648	405
+barucboc norte	0	Barucboc Norte	2555	17.25857	121.60561	348
+barucboo norte	1	Barucboc Norte	2555	17.25857	121.60561	348
+barucbuc	1	Barucboc Norte	2555	17.25857	121.60561	348
+baruchella	0	Baruchella	1462	45.06601	11.45208	299
+	2	Giacciano con Baruchella	1462	45.06718	11.4504	336
+baruchowo	0	Baruchowo	2583	52.49412	19.26496	265
+barud	2	Ītāy al Bārūd	922	30.88697	30.66724	489
+baruehri	1	Barueri	373	-23.51056	-46.87611	550
+barueri	0	Barueri	373	-23.51056	-46.87611	550
+baruga	1	Barooga	155	-35.90602	145.69585	326
+barugo	0	Barugo	2546	11.32417	124.73833	382
+barugu e mataru	1	Barg-e Matāl	45	35.67283	71.34339	100
+baruipur	0	Baruipur	1385	22.36544	88.4325	473
+baruj	0	Bārūj	1420	38.50339	45.69477	340
+barukunda	1	Baro Kunda	1099	13.48333	-15.26667	330
+barul mare	1	Baru	2751	45.47218	23.16271	313
+barul mic	1	Baru Mic	2751	45.46667	23.15	348
+barum	0	Barum	754	53.34838	10.411	325
+barumini	0	Barumini	1457	39.70215	9.00338	310
+barun	0	Bārun	249	24.07957	90.56077	370
+barun bayan ulan somon	1	Bayan Uula Sumu	2133	45.16667	101.4	100
+barun burehn	1	Burgaltay	2135	49.265	104.74348	100
+barun burin somon	1	Burgaltay	2135	49.265	104.74348	100
+barun khashiatu somon	1	Hushaat	2135	49.5	105.61667	100
+barun turun	1	Baruunturuun	2120	49.65963	94.40414	100
+barun uldzeytu sumu	1	Ulaan-Uul	2124	46.0674	100.81724	100
+barun ultszeytu somon	1	Ulaan-Uul	2124	46.0674	100.81724	100
+barun urt	1	Baruun-Urt	2130	46.68056	113.27917	426
+barun urtas	1	Baruun-Urt	2130	46.68056	113.27917	426
+baruni	0	Bāruni	1376	25.47509	85.96813	493
+baruni uriti	1	Baruun-Urt	2130	46.68056	113.27917	426
+baruny	0	Baruny	454	54.3171	26.1376	340
+baruq	0	Bārūq	1422	36.9583	46.3249	363
+barurao	0	Barurao	2558	6.89806	124.5975	348
+barus	0	Barus	1289	2.0106	98.3982	426
+baruta	0	Baruta	3728	10.43424	-66.87558	539
+baruth	0	Baruth	753	52.04468	13.5027	365
+baruth mark	1	Baruth	753	52.04468	13.5027	365
+baruthum	1	Bayreuth	747	49.94782	11.57893	486
+baruun bayan uula suma	1	Bayan Uula Sumu	2133	45.16667	101.4	100
+baruun buriin suma	1	Burgaltay	2135	49.265	104.74348	100
+baruun hashaata suma	1	Hushaat	2135	49.5	105.61667	100
+baruun oldzeyte	1	Ulaan-Uul	2124	46.0674	100.81724	100
+baruun oldzeyte suma	1	Ulaan-Uul	2124	46.0674	100.81724	100
+baruun urt	0	Baruun-Urt	2130	46.68056	113.27917	426
+baruun urta	1	Baruun-Urt	2130	46.68056	113.27917	426
+baruuna өrt	1	Baruun-Urt	2130	46.68056	113.27917	426
+baruunbayan ulaan	1	Bayan Uula Sumu	2133	45.16667	101.4	100
+baruunburen	1	Burgaltay	2135	49.265	104.74348	100
+baruunsuu	0	Baruunsuu	2125	43.65595	105.75577	100
+baruunturuun	0	Baruunturuun	2120	49.65963	94.40414	100
+baruut	1	Port Sudan	2921	19.61745	37.21644	569
+baruwali	0	Baruwāli	1383	30.53785	74.65381	394
+barvat	1	Baravāt	1439	29.0663	58.4046	436
+barvaux	0	Barvaux	256	50.34832	5.49058	347
+barvedel	1	Barwedel	754	52.52192	10.77488	304
+barvell	1	Burwell	3651	41.78167	-99.13315	309
+barvenkova	1	Barvinkove	3598	48.9052	37.02257	389
+barvenkovo	1	Barvinkove	3598	48.9052	37.02257	389
+barver	0	Barver	754	52.62066	8.59251	304
+barvice	1	Barwice	2585	53.7449	16.3553	358
+barview	0	Barview	3665	43.35428	-124.31317	327
+barvikha	0	Barvikha	2788	55.74212	37.27926	362
+barville	2	Cany-Barville	1023	49.78885	0.63704	354
+barvinkove	0	Barvinkove	3598	48.9052	37.02257	389
+barvju	1	Barview	3665	43.35428	-124.31317	327
+barvuju	1	Barview	3665	43.35428	-124.31317	327
+barvynkove	1	Barvinkove	3598	48.9052	37.02257	389
+barwadih	0	Barwādih	1389	23.8478	84.11049	390
+barwah	0	Barwāh	1377	22.25394	76.03853	442
+barwaha	1	Barwāh	1377	22.25394	76.03853	442
+barwaha kasba	1	Barwāh	1377	22.25394	76.03853	442
+barwala	0	Barwāla	1372	29.36747	75.90809	464
+	0	Barwala	1378	22.21983	72.06755	425
+	0	Barwāla	1393	28.76129	77.06278	395
+barwald gorny	0	Barwałd Górny	2574	49.86211	19.61746	278
+barwald sredni	0	Barwałd Średni	2574	49.86632	19.5936	284
+barwalde	1	Barwice	2585	53.7449	16.3553	358
+	1	Mieszkowice	2585	52.7873	14.49346	355
+barwalde in neumark	1	Mieszkowice	2585	52.7873	14.49346	355
+barwani	0	Barwāni	1377	22.03232	74.89982	474
+barwedel	0	Barwedel	754	52.52192	10.77488	304
+barweli	1	Barouéli	2095	13.077	-6.8312	100
+barwenkowa	1	Barvinkove	3598	48.9052	37.02257	389
+barwice	0	Barwice	2585	53.7449	16.3553	358
+barwies	0	Barwies	149	47.305	10.96649	309
+barwinkowe	1	Barvinkove	3598	48.9052	37.02257	389
+barwn arټ	1	Baruun-Urt	2130	46.68056	113.27917	426
+barwon heads	0	Barwon Heads	156	-38.27448	144.48853	357
+barwں	1	Pārūn	45	35.42064	70.92261	300
+barx	0	Barx	949	39.01667	-0.3	316
+barxeta	0	Barxeta	949	39.01667	-0.41667	321
+bary	1	Bari	1460	41.12066	16.86982	550
+	1	Bārūj	1420	38.50339	45.69477	340
+baryar	1	Bariyār	1383	32.06354	75.4352	355
+baryatino	0	Baryatino	2801	54.31106	34.52131	342
+baryatinskaya	1	Baryatino	2801	54.31106	34.52131	342
+baryatinskoye	1	Baryatino	2801	54.31106	34.52131	342
+barybino	0	Barybino	2788	55.26768	37.89333	370
+barych	1	Barysh	2807	53.64976	47.12715	427
+baryjana	1	Borriana	1467	45.50781	8.0386	288
+baryllakh	1	Chokurdakh	2851	70.61828	147.89693	340
+baryn	1	Stal’noye	3586	45.70814	34.56238	305
+barys	1	Barysh	2807	53.64976	47.12715	427
+barysaglebsk	1	Borisoglebsk	2780	51.36892	42.09804	484
+barysas	1	Barysh	2807	53.64976	47.12715	427
+barysau	1	Barysaw	456	54.2279	28.505	513
+barysaw	0	Barysaw	456	54.2279	28.505	513
+barysch	1	Barysh	2807	53.64976	47.12715	427
+barysh	0	Barysh	2807	53.64976	47.12715	427
+barysh osh	1	Barysh	2807	53.64976	47.12715	427
+barysheva	1	Baryshevo	2842	54.9564	83.1822	370
+baryshevka	1	Baryshivka	3606	50.35925	31.32005	401
+baryshevo	0	Baryshevo	2842	54.9564	83.1822	370
+baryshivka	0	Baryshivka	3606	50.35925	31.32005	401
+baryshnikovo	1	Krasnogorskoye	2814	57.7047	52.4999	365
+barysj	1	Barysh	2807	53.64976	47.12715	427
+barysjevo	1	Baryshevo	2842	54.9564	83.1822	370
+barza	0	Barza	2733	44.33333	24.78333	343
+	0	Bârza	2754	46.57445	24.14284	340
+	0	Barza	2751	46.1199	22.85695	337
+	0	Bârza	2733	44.32811	24.14188	300
+	1	Alexandru Odobescu	2769	44.26667	27.08333	349
+	1	Bârsa	2746	46.38333	22.06667	328
+barzago	0	Barzago	1466	45.75548	9.31424	335
+barzana	0	Barzana	1466	45.7334	9.56842	323
+	0	Bárzana	965	43.15742	-5.97345	317
+barzano	0	Barzanò	1466	45.73257	9.3136	371
+barzas	0	Barzas	2836	55.72912	86.32233	335
+barzava	0	Bârzava	2746	46.11667	21.98333	347
+barzelona	1	Barcelona	964	41.38879	2.15899	623
+barzesti	0	Bârzești	2736	46.75	27.55	303
+barzhemon	1	Bargemon	1026	43.61899	6.54957	312
+barzhol	1	Barjols	1026	43.55805	6.00752	342
+barzhuvij	1	Barjouville	1019	48.41002	1.47639	317
+barzhuvil	1	Barjouville	1019	48.41002	1.47639	317
+barzii	2	Izvoru Bârzii	2763	44.70667	22.67417	349
+barzingkhauzen	1	Barsinghausen	754	52.3	9.45	415
+barzio	0	Barzio	1466	45.94349	9.46694	311
+barzoy	1	Borzoy	2794	42.84147	45.62746	363
+bas	1	Bas-en-Basset	1020	45.30599	4.10912	355
+	1	Sant Esteve d'en Bas	964	42.11809	2.45682	316
+	1	Saralanj	86	40.62116	44.02041	311
+	2	Nogent-le-Bas	1018	48.01974	5.33323	361
+	2	Morschwiller-le-Bas	1018	47.73615	7.26954	344
+	2	Plancher-Bas	1025	47.71977	6.73041	323
+	2	Mercy-le-Bas	1018	49.38935	5.75599	313
+	2	Burnhaupt-le-Bas	1018	47.71764	7.16148	312
+	2	Vaulnaveys-le-Bas	1020	45.1002	5.82532	310
+	2	Aspach-le-Bas	1018	47.76135	7.15104	306
+	2	Hagenthal-le-Bas	1018	47.52497	7.47783	303
+bas aparan	1	Aparan	90	40.59297	44.35945	379
+bas caraquet	0	Bas-Caraquet	477	47.80059	-64.83195	312
+bas chioi	1	Nicolae Bălcescu	2750	44.99714	28.58757	306
+bas de basses	1	Bas-en-Basset	1020	45.30599	4.10912	355
+bas elne	2	Latour-Bas-Elne	1027	42.60742	3.00153	330
+bas en basset	0	Bas-en-Basset	1020	45.30599	4.10912	355
+bas goeynuek	1	Baş Göynük	229	41.32582	47.11357	322
+bas goynuk	0	Baş Göynük	229	41.32582	47.11357	322
+bas gulen	1	Basse-Goulaine	1021	47.2151	-1.46598	391
+bas koynuk	1	Baş Göynük	229	41.32582	47.11357	322
+bas malakhi	1	Bast-e Malakhī	1440	27.7983	52.3711	303
+bas oha	0	Bas-Oha	256	50.52652	5.19216	323
+bas santa su	1	Basse Santa Su	1101	13.30995	-14.21373	416
+bas tehr	1	Basse-Terre	1113	15.99714	-61.73214	436
+bas ter	1	Basse-Terre	1113	15.99714	-61.73214	436
+bas teras	1	Basse-Terre	1113	15.99714	-61.73214	436
+bas tero	1	Basse-Terre	1113	15.99714	-61.73214	436
+bas vully	0	Bas-Vully	555	46.96194	7.11251	330
+bas warneton	0	Bas-Warneton	256	50.75937	2.95996	317
+bas yani	2	Massasso-Bas-Yani	577	8.63724	-6.61228	348
+basa	0	Basa	2561	8.07222	126.06417	337
+	0	Basa	1310	-8.4741	115.1685	100
+	1	Grand Berebi	569	4.65098	-6.9237	408
+	2	Yebra de Basa	956	42.48647	-0.28178	224
+basabirin	1	Haberli	3465	37.3051	41.61758	226
+basac	1	Basak	2550	10.2264	123.3064	357
+	1	Besao	2560	17.095	120.8579	335
+basaceachic	1	Basaseachi	2290	28.20208	-108.20856	310
+basag	0	Basag	2561	8.92548	125.62167	345
+basahid	1	Bašaid	2776	45.64102	20.41434	359
+basaid	0	Bašaid	2776	45.64102	20.41434	359
+basail	0	Basail	121	-27.88539	-59.28245	356
+basajid	1	Bašaid	2776	45.64102	20.41434	359
+basak	0	Basak	2554	6.72736	124.15117	358
+	0	Basak	2550	10.2264	123.3064	357
+	0	Basak	2552	8.04111	124.86278	339
+	1	Champasak	1728	14.89204	105.87787	411
+basakli	0	Başaklı	3459	37.8257	40.45787	331
+basaksehir	0	Başakşehir	3503	41.106	28.791	529
+basaksekhijr	1	Başakşehir	3503	41.106	28.791	529
+basaldella	0	Basaldella	1464	46.02527	13.21718	359
+basalija	1	Bazaliya	3603	49.71106	26.46594	317
+basaliyah bahri	2	Al Başalīyah Baḩrī	932	25.15	32.71667	452
+basalt	0	Basalt	3659	39.36887	-107.03282	359
+basaluzzo	0	Basaluzzo	1467	44.76885	8.70485	328
+basan	1	Bassano del Grappa	1462	45.76656	11.72739	458
+	1	Güçlükonak	3482	37.46957	41.90593	366
+	2	Nova Basan	3607	50.56777	31.51122	346
+basankousou	1	Basankusu	503	1.22095	19.80205	461
+basankusa	1	Basankusu	503	1.22095	19.80205	461
+basankusas	1	Basankusu	503	1.22095	19.80205	461
+basankusu	0	Basankusu	503	1.22095	19.80205	461
+basankuzu	1	Basankusu	503	1.22095	19.80205	461
+basano del grapa	1	Bassano del Grappa	1462	45.76656	11.72739	458
+basantpur	0	Basantpur	1366	27.33456	80.81611	351
+basanzh	1	Bassenge	256	50.75883	5.60989	391
+basar	0	Bāsār	1365	27.99008	94.69451	363
+	1	Bassar	3313	9.25025	0.78213	479
+basarabeasca	0	Basarabeasca	1942	46.33352	28.96165	403
+basarabi	0	Basarabi	2734	47.4537	26.43972	323
+	0	Basarabi	2753	44.00561	23.00915	313
+	1	Murfatlar	2760	44.18333	28.41667	404
+basarabiaska	1	Basarabeasca	1942	46.33352	28.96165	403
+basarabjaska	1	Basarabeasca	1942	46.33352	28.96165	403
+basarabyaska	1	Basarabeasca	1942	46.33352	28.96165	403
+basaraguhe	1	Bassaraguhé	566	6.67274	-6.84779	349
+basaran	0	Basaran	3482	37.47696	43.12987	314
+	0	Başaran	3477	37.86167	28.54361	307
+basarang	0	Basarang	1321	-2.9637	114.2994	100
+basardilla	0	Basardilla	959	41.02737	-4.02598	227
+basargecar basarkecar	1	Vardenis	85	40.1827	45.73156	410
+basargechar	1	Vardenis	85	40.1827	45.73156	410
+basari	1	Yoğun	3459	38.09906	39.51321	100
+basarkecar	1	Vardenis	85	40.1827	45.73156	410
+basarny karabulak	1	Bazarnyy Karabulak	2823	52.27235	46.41711	402
+basartschik	1	Poshtove	3586	44.8354	33.96159	349
+basartschyk	1	Poshtove	3586	44.8354	33.96159	349
+basaseachi	0	Basaseachi	2290	28.20208	-108.20856	310
+basaseachic	1	Basaseachi	2290	28.20208	-108.20856	310
+basatin	1	Bostān	1417	31.71945	47.99118	393
+	1	Besātīn	1440	27.3852	52.6612	310
+	2	Umm al Basātīn	1499	31.82454	35.87795	100
+basatum	1	Bazas	1015	44.43161	-0.21337	371
+basauri	0	Basauri	960	43.2397	-2.8858	463
+basavakaljan	1	Basavakalyan	1370	17.87445	76.94972	484
+basavakalyan	0	Basavakalyan	1370	17.87445	76.94972	484
+basavana bagevadi	0	Basavana Bāgevādi	1370	16.57278	75.97252	452
+basavilbaso	0	Basavilbaso	117	-32.37213	-58.87858	403
+basavul	1	Muhmand Dara	20	34.24749	70.87218	384
+basawa	0	Basawa	567	8.05154	-4.10329	342
+basawul	1	Muhmand Dara	20	34.24749	70.87218	384
+basay	0	Basay	2550	9.4087	122.64	364
+basbeshik	1	Boz-Beshik	1606	42.43247	77.95153	372
+basbirin	1	Haberli	3465	37.3051	41.61758	226
+basca	1	Bâsca Chiojdului	2738	45.3712	26.18355	311
+basca chiojdului	0	Bâsca Chiojdului	2738	45.3712	26.18355	311
+basca rozilei	0	Bâsca Rozilei	2738	45.45387	26.33714	313
+basca roziliei	1	Bâsca Rozilei	2738	45.45387	26.33714	313
+basca rozilii	1	Bâsca Rozilei	2738	45.45387	26.33714	313
+bascape	0	Bascapè	1466	45.30598	9.31397	316
+bascara	0	Bàscara	964	42.15998	2.91028	296
+bascaran	1	Bascaron	2559	13.1029	123.6999	351
+bascaron	0	Bascaron	2559	13.1029	123.6999	351
+bascayir	0	Başçayır	3477	37.95583	28.07333	314
+bascemi	1	Buscemi	1458	37.08604	14.88499	303
+bascenii de jos	0	Bâscenii de Jos	2738	45.24708	26.32122	326
+bascenii de sus	0	Bâscenii de Sus	2738	45.26662	26.27073	301
+baschaid	1	Bašaid	2776	45.64102	20.41434	359
+bascharage	0	Bascharage	1826	49.56727	5.9073	367
+basche	1	Barsinghausen	754	52.3	9.45	415
+baschehusen	1	Barsinghausen	754	52.3	9.45	415
+baschi	0	Baschi	1475	42.67324	12.21762	298
+baschmakowo	1	Bashmakovo	2809	53.21329	43.0342	399
+baschor	1	Basehor	3623	39.14167	-94.93858	373
+baschtanka	1	Bashtanka	3601	47.40528	32.43444	409
+baschurch	0	Baschurch	1038	52.78848	-2.85284	321
+basciano	0	Basciano	1471	42.59639	13.73561	284
+basciftlik	0	Başçiftlik	3499	40.54694	37.16917	387
+basciftlik koyu	1	Başçiftlik	3499	40.54694	37.16917	387
+basco	0	Basco	2555	20.44865	121.97017	398
+bascobampo	1	Bacobampo	2287	26.98239	-109.6535	393
+basconcillos	1	Basconcillos del Tozo	959	42.70236	-3.98937	257
+basconcillos del tozo	0	Basconcillos del Tozo	959	42.70236	-3.98937	257
+basconcobe	0	Basconcobe	2287	26.95374	-109.67003	347
+bascones de ojeda	0	Báscones de Ojeda	959	42.67064	-4.52693	231
+bascov	0	Bascov	2761	44.9	24.81667	394
+bascoveni	0	Bâscoveni	2744	44.24444	25.35998	322
+bascovu	1	Bascov	2761	44.9	24.81667	394
+bascule	2	Pont-Bascule	569	4.87171	-6.61109	308
+bascunana	0	Bascuñana	959	42.42548	-3.08231	185
+	1	Bascuñana de San Pedro	951	40.21322	-2.22812	166
+bascunana de san pedro	0	Bascuñana de San Pedro	951	40.21322	-2.22812	166
+basdaal	1	Basdahl	754	53.44502	9.00025	319
+basdahl	0	Basdahl	754	53.44502	9.00025	319
+basdal	1	Basdahl	754	53.44502	9.00025	319
+basdehra	2	Mehatpur Basdehra	1368	31.40712	76.34231	397
+basdiot	0	Basdiot	2550	9.94718	123.37515	360
+base	1	La Bassée	1016	50.53424	2.8062	378
+	2	Ellsworth Air Force Base	3646	44.14395	-103.07507	390
+	2	Elmendorf Air Force Base	3662	61.25703	-149.63139	382
+	2	Bangor Trident Base	3663	47.72274	-122.71446	378
+	2	Grissom Air Force Base	3622	40.65753	-86.14755	374
+	2	Minot Air Force Base	3650	48.42087	-101.33914	374
+	2	Lackland Air Force Base	3618	29.38663	-98.61797	370
+	2	Offutt Air Force Base	3651	41.12024	-95.92095	367
+	2	Scott Air Force Base	3633	38.5427	-89.85035	356
+	2	Malmstrom Air Force Base	3664	47.50549	-111.18302	354
+	2	Hill Air Force Base	3658	41.11118	-111.97712	354
+	2	Vandenberg Space Force Base	3656	34.7483	-120.51817	352
+	2	Nellis Air Force Base	3660	36.24607	-115.05721	350
+	2	Holloman Air Force Base	3657	32.84827	-106.09977	349
+	2	Tyndall Air Force Base	3621	30.08535	-85.60731	348
+	2	Andrews Air Force Base	3626	38.80531	-76.8746	347
+	2	Fairchild Air Force Base	3663	47.61879	-117.64826	344
+	2	K. I. Sawyer Air Force Base	3644	46.33207	-87.36566	342
+	2	Eielson Air Force Base	3662	64.66327	-147.05442	342
+	2	Whiteman Air Force Base	3634	38.73018	-93.55895	341
+	2	McChord Air Force Base	3663	47.13397	-122.49157	340
+	2	Grand Forks Air Force Base	3650	47.95493	-97.38664	338
+	2	Eglin Air Force Base	3621	30.45907	-86.55026	336
+	2	Cannon Air Force Base	3657	34.39689	-103.32444	335
+	2	Edwards Air Force Base	3656	34.91637	-117.93535	332
+	2	Kings Bay Base	3632	30.79836	-81.56589	325
+	2	Laughlin Air Force Base	3618	29.35663	-100.78353	320
+	2	Columbus Air Force Base	3635	33.63239	-88.45153	314
+	2	Louis Trichardt Airforce Base	3845	-23.15265	29.70407	313
+	2	Beale Air Force Base	3656	39.10917	-121.35444	312
+	2	Little Rock Air Force Base	3630	34.89149	-92.15955	311
+	2	Robins Air Force Base	3632	32.60911	-83.58444	307
+	2	March Air Force Base	3656	33.89209	-117.2631	307
+base de la fuerza aerea edwards	1	Edwards Air Force Base	3656	34.91637	-117.93535	332
+base de la fuerza aerea fairchild	1	Fairchild Air Force Base	3663	47.61879	-117.64826	344
+base de la fuerza aerea mcchord	1	Joint Base Lewis McChord	3663	47.10787	-122.57694	404
+base de la fuerza aerea robins	1	Robins Air Force Base	3632	32.60911	-83.58444	307
+base de la fuerza aerea whiteman	1	Whiteman Air Force Base	3634	38.73018	-93.55895	341
+base hawaii mcbh	2	Marine Corps Base Hawaii - MCBH	3667	21.44336	-157.74981	398
+base historical	2	Pope Air Force Base (historical)	3636	35.17128	-79.01042	389
+base housing	2	Dover Base Housing	3620	39.11763	-75.48393	354
+base lewis mcchord	2	Joint Base Lewis McChord	3663	47.10787	-122.57694	404
+base pearl harbor hickam	2	Joint Base Pearl Harbor Hickam	3667	21.34906	-157.94713	463
+basecles	0	Basècles	256	50.52549	3.64944	355
+basedth	0	Basedth	1628	11.14918	104.53641	100
+basehor	0	Basehor	3623	39.14167	-94.93858	373
+basejn	1	Pathein	2104	16.77919	94.73212	537
+basekhor	1	Basehor	3623	39.14167	-94.93858	373
+basel	0	Basel	564	47.55839	7.57327	525
+	1	Bazel	255	51.14741	4.30129	376
+basel pratteln	1	Pratteln	539	47.52071	7.69356	417
+baselga	1	Baselga di Pinè	1468	46.1325	11.24648	347
+baselga di pine	0	Baselga di Pinè	1468	46.1325	11.24648	347
+baselice	0	Baselice	1461	41.39296	14.97363	330
+baselona	1	Barcelona	964	41.38879	2.15899	623
+basen	0	Basen	86	40.75767	43.99274	308
+baseoa	1	Basséhoa	570	6.12641	-6.23964	349
+baserah	0	Baserah	1316	-0.4462	101.7436	100
+baserak	1	Bacerac	2287	30.35564	-108.93118	304
+baseroh	1	Baserah	1316	-0.4462	101.7436	100
+basesti	0	Băseşti	2771	47.48333	23.15	320
+	1	Viişoara	2736	46.38333	27.88333	359
+baset	1	Bassett	3619	36.7593	-79.99032	305
+	1	Bassett	3651	42.58583	-99.53789	275
+basettihalli	1	Bāshettihalli	1370	13.26158	77.55379	390
+basevka	1	Basivka	3590	49.78333	23.91667	302
+basey	0	Basey	2546	11.28205	125.06986	390
+	1	Basay	2550	9.4087	122.64	364
+basfar	0	Bāsfar	1427	35.09189	59.41931	359
+basfor	1	Bāsfar	1427	35.09189	59.41931	359
+basford	0	Basford	1038	52.96667	-1.18333	420
+	2	New Basford	1038	52.97336	-1.16564	392
+basford stoke on trent	0	Basford – Stoke-on-Trent	1038	53.01628	-2.2123	387
+basfowr nasrabad	1	Bāsfar	1427	35.09189	59.41931	359
+basgal	0	Basgal	225	40.7552	48.39104	318
+basgyug	1	Saralanj	86	40.62116	44.02041	311
+bash	2	Sary-Bash	3586	45.57142	33.78728	293
+bash abaran	1	Aparan	90	40.59297	44.35945	379
+bash aparan	1	Aparan	90	40.59297	44.35945	379
+bash gejnjuk	1	Baş Göynük	229	41.32582	47.11357	322
+bash geynyuk	1	Baş Göynük	229	41.32582	47.11357	322
+bash gojnuk	1	Baş Göynük	229	41.32582	47.11357	322
+bash gyarni	1	Garni	88	40.11931	44.73442	392
+bash kaleh	1	Başkale	3492	38.04526	44.01718	416
+bash norashen	1	Sharur City	164	39.55298	44.97993	388
+bash qlh	1	Başkale	3492	38.04526	44.01718	416
+bash ushka	1	Panj Peykar	1424	36.94927	54.16016	340
+bash ushta	1	Panj Peykar	1424	36.94927	54.16016	340
+basha	2	Bīr al Bāshā	2669	32.42022	35.23013	311
+	2	‘Ayn al Bāshā	1497	32.05726	35.83109	100
+bashaid	1	Bašaid	2776	45.64102	20.41434	359
+bashan	0	Bashan	635	27.76823	116.05017	502
+	0	Bashan	624	32.11162	108.46732	403
+	1	Bashman	1421	37.48967	49.37961	337
+bashan zhen	1	Bashan	635	27.76823	116.05017	502
+	1	Bashan	624	32.11162	108.46732	403
+bashanet	0	Bashanet	3578	-4.23333	35.41667	428
+bashanta	1	Gorodovikovsk	2828	46.08776	41.93344	399
+basharri	1	Bsharri	1741	34.25083	36.01056	430
+bashchaer	1	Başçayır	3477	37.95583	28.07333	314
+bashchajir	1	Başçayır	3477	37.95583	28.07333	314
+bashdo	1	Barstow	3656	34.89859	-117.02282	437
+bashettihalli	0	Bāshettihalli	1370	13.26158	77.55379	390
+bashgjukh	1	Saralanj	86	40.62116	44.02041	311
+bashgyukh	1	Akunk	88	40.26672	44.6861	338
+	1	Saralanj	86	40.62116	44.02041	311
+bashhanka	1	Bashtanka	3601	47.40528	32.43444	409
+bashi	2	At-Bashi	1610	41.16951	75.80099	417
+	2	Qayah Bāshī	1420	39.1101	47.2183	317
+	2	Qūrchī Bāshī	1434	33.67544	49.87753	314
+bashijkhead	1	Bushyhead	3638	36.46148	-95.49414	312
+bashka	1	Baška	1252	44.97028	14.75333	296
+bashka voda	1	Baška Voda	1236	43.35694	16.95028	325
+bashkala	1	Zarhalol	3391	37.46471	68.16947	449
+	1	Başkale	3492	38.04526	44.01718	416
+bashkale	1	Başkale	3492	38.04526	44.01718	416
+bashkeg	1	Saralanj	86	40.62116	44.02041	311
+bashkend	1	Gegharkunik	85	40.25568	45.14728	326
+	1	Saralanj	86	40.62116	44.02041	311
+	1	Vernashen	82	39.79236	45.36389	307
+bashkichet	1	Dmanisi	1057	41.33183	44.20296	349
+bashkicheti	1	Dmanisi	1057	41.33183	44.20296	349
+bashkichety	1	Dmanisi	1057	41.33183	44.20296	349
+bashkyngash	1	Boshkengash	3395	38.46613	68.80533	437
+bashlehnd	1	Bushland	3618	35.192	-102.06464	318
+bashm	1	Bashman	1421	37.48967	49.37961	337
+bashmakova	1	Bashmakovo	2809	53.21329	43.0342	399
+bashmakovo	0	Bashmakovo	2809	53.21329	43.0342	399
+bashman	0	Bashman	1421	37.48967	49.37961	337
+bashnalu	1	Baghramyan	83	39.98053	44.51392	327
+bashnell	1	Bushnell	3633	40.55282	-90.50624	348
+bashnoian wala	2	Dinan Bashnoian Wala	2564	29.76584	73.26557	388
+bashnta	1	Gorodovikovsk	2828	46.08776	41.93344	399
+bashohli	0	Bashohli	1362	32.49972	75.8156	374
+basht	0	Bāsht	1442	30.361	51.15735	403
+bashtanka	0	Bashtanka	3601	47.40528	32.43444	409
+bashtankiv	0	Bashtankiv	3591	48.10641	29.00075	316
+bashtankov	1	Bashtankiv	3591	48.10641	29.00075	316
+bashtankovo	1	Bashtankiv	3591	48.10641	29.00075	316
+bashtechki	1	Bashtechky	3594	49.24407	30.32047	100
+bashtechky	0	Bashtechky	3594	49.24407	30.32047	100
+basi	0	Basi	1383	30.58813	76.84498	442	Ajitgarh
+	0	Basi	1375	26.8315	76.04856	442
+	0	Basi	1383	30.6885	76.40111	431	Fatehgarh Sahib
+	1	Basy	3589	50.87621	34.82576	323
+	1	Bassi	570	6.27456	-6.20787	322
+	1	Basye	3619	38.80706	-78.79224	310
+basiad	0	Basiad	2559	14.15617	122.33749	346
+basiano	0	Basiano	1466	45.58248	9.46325	356
+basiao	0	Basiao	2547	11.54861	122.6375	340
+basiauan	1	Santa Maria	2556	6.55361	125.47083	422
+basiawan	0	Basiawan	2556	6.53417	125.48694	380
+	1	Santa Maria	2556	6.55361	125.47083	422
+basibirin	1	Haberli	3465	37.3051	41.61758	226
+basic	1	Henderson	3660	36.0397	-114.98194	546
+basicao coastal	0	Basicao Coastal	2559	13.04589	123.40423	343
+basico	0	Basicò	1458	38.06077	15.06263	277
+basieja	1	Baziège	1027	43.45494	1.61386	339
+basiglio	0	Basiglio	1466	45.35917	9.15855	387
+basijak	1	Bassillac	1015	45.19086	0.81332	328
+basil	1	Baltimore	3627	39.84534	-82.60072	347
+	1	Basile	3625	30.4852	-92.59597	326
+	1	Redwood Valley	3656	39.26544	-123.20445	324
+basilak	1	Bassillac	1015	45.19086	0.81332	328
+basilan	1	City of Isabela	2558	6.70407	121.97117	483
+basilan city	1	City of Isabela	2558	6.70407	121.97117	483
+basildon	0	Basildon	1038	51.56844	0.45782	516
+	2	Upper Basildon	1038	51.48165	-1.14075	315
+basile	0	Basile	3625	30.4852	-92.59597	326
+	2	San Basile	1456	39.8096	16.16328	300
+	2	Sorbo San Basile	1456	39.01939	16.5691	271
+basile le grand	2	Saint-Basile-le-Grand	470	45.53338	-73.28246	419
+basilea	1	Basel	564	47.55839	7.57327	525
+basileia	1	Basel	564	47.55839	7.57327	525
+basilej	1	Basel	564	47.55839	7.57327	525
+basilia	1	Basel	564	47.55839	7.57327	525
+basilian	1	Basiliano	1464	46.01417	13.07	369
+basiliano	0	Basiliano	1464	46.01417	13.07	369
+basiliano vissandone	0	Basiliano-Vissandone	1464	46.02278	13.09306	332
+basilica	2	Villa Basilica	1470	43.92572	10.64518	269
+basilicagoiano	0	Basilicagoiano	1463	44.70545	10.40457	305
+basilicano	1	Basilicanova	1463	44.69804	10.35231	337
+basilicanova	0	Basilicanova	1463	44.69804	10.35231	337
+basilicata	2	Vaglio Basilicata	1459	40.66643	15.91434	319
+basilio	2	Dom Basílio	369	-13.76028	-41.77139	408
+	2	San Basilio	2549	15.03341	120.58427	391
+	2	San Basilio	128	-33.49791	-64.31481	346
+	2	San Basilio	1457	39.53785	9.19753	311
+basilio nievas	2	Villa Basilio Nievas	122	-31.55	-68.73333	361
+basiliopolis ad suram	1	Vasil’sursk	2810	56.13139	46.016	302
+basilios	2	São José dos Basílios	362	-5.05111	-44.58389	384
+basilisa	0	Basilisa	2561	10	125.5	100
+basilla	2	Diabugu Basilla	1101	13.33333	-13.95	308
+basim	1	Wāshīm	1369	20.11128	77.133	489
+basin	0	Basin	3666	44.37996	-108.03899	312
+	2	St. Georges Basin	155	-35.08986	150.59801	345
+	2	The Basin	156	-37.85	145.31667	335
+	2	Tonto Basin	3655	33.83171	-111.29457	316
+basin city	0	Basin City	3663	46.59403	-119.15223	304
+basin siti	1	Basin City	3663	46.59403	-119.15223	304
+basin view	0	Basin View	155	-35.08833	150.55534	318
+basing	0	Basing	2548	15.98505	120.26831	338
+	1	Old Basing	1038	51.26667	-1.03333	359
+basingstoke	0	Basingstoke	1038	51.26249	-1.08708	503
+basiong	0	Basiong	1300	0.77294	127.37484	100
+basir	0	Başīr	3270	33.06268	36.2323	316
+basirhat	1	Basirhat City	1385	22.66142	88.85477	516
+basirhat city	0	Basirhat City	1385	22.66142	88.85477	516
+basirkhat	1	Basirhat City	1385	22.66142	88.85477	516
+basirpur	0	Basirpur	2564	30.57759	73.83912	482
+basisari	1	Bassussarry	1015	43.44658	-1.51181	339
+basista	0	Basista	2548	15.8524	120.3976	345
+basivka	0	Basivka	3590	49.78333	23.91667	302
+basjtanka	1	Bashtanka	3601	47.40528	32.43444	409
+basjusarri	1	Bassussarry	1015	43.44658	-1.51181	339
+baska	0	Baška	742	49.64584	18.37233	361
+	0	Baška	1252	44.97028	14.75333	296
+baska primorje	1	Baška	1252	44.97028	14.75333	296
+baska voda	0	Baška Voda	1236	43.35694	16.95028	325
+baskal	1	Basgal	225	40.7552	48.39104	318
+baskale	0	Başkale	3492	38.04526	44.01718	416
+baskand	1	Vernashen	82	39.79236	45.36389	307
+baskanova	1	Baška	1252	44.97028	14.75333	296
+baskape	1	Bascapè	1466	45.30598	9.31397	316
+baskavak	0	Başkavak	3465	37.56406	40.8876	331
+baskaya	1	Gremyachinsk	2783	58.5603	57.851	408
+baskend	1	Saralanj	86	40.62116	44.02041	311
+	1	Vernashen	82	39.79236	45.36389	307
+baskeridge	1	Basking Ridge	3637	40.70621	-74.54932	433
+baskhal	1	Basgal	225	40.7552	48.39104	318
+baskhan	1	Baksan	2804	43.68374	43.53507	457
+baski	1	Baschi	1475	42.67324	12.21762	298
+baskil	0	Baskil	3489	38.56866	38.81634	420
+baskin ridzh	1	Basking Ridge	3637	40.70621	-74.54932	433
+basking ridge	0	Basking Ridge	3637	40.70621	-74.54932	433
+baskingridge	1	Basking Ridge	3637	40.70621	-74.54932	433
+baskinridge	1	Basking Ridge	3637	40.70621	-74.54932	433
+basko	1	Basco	2555	20.44865	121.97017	398
+baskoey	0	Başköy	3527	40.08237	42.60896	314
+	0	Başköy	3494	39.87231	39.84188	100
+baskonkobe	1	Basconcobe	2287	26.95374	-109.67003	347
+baskonsiljos del toso	1	Basconcillos del Tozo	959	42.70236	-3.98937	257
+baskonsilos del toso	1	Basconcillos del Tozo	959	42.70236	-3.98937	257
+baskoy	0	Başköy	3527	40.08237	42.60896	314
+	0	Başköy	3494	39.87231	39.84188	100
+	1	Aralık	3461	39.87278	44.51917	376
+baskunchak	2	Verkhniy Baskunchak	2808	48.22564	46.72169	394
+	2	Nizhniy Baskunchak	2808	48.21978	46.83105	350
+baslata	1	Besleti	1053	43.01237	41.04782	336
+baslaҭa	1	Besleti	1053	43.01237	41.04782	336
+basle	1	Basel	564	47.55839	7.57327	525
+baslow	0	Baslow	1038	53.24811	-1.62246	307
+basma	0	Basma	1335	32.52904	35.10059	399
+basmakci	0	Başmakçı	3457	37.89722	30.01167	393
+basmakovo	1	Bashmakovo	2809	53.21329	43.0342	399
+basmat	0	Basmat	1369	19.32872	77.15746	484
+basmat tabun	0	Basmat Ṭab‘ūn	1331	32.73913	35.15696	392
+basmath	1	Basmat	1369	19.32872	77.15746	484
+basmej	1	Bāsmenj	1420	37.9958	46.4748	410
+basmenj	0	Bāsmenj	1420	37.9958	46.4748	410
+basminj	1	Bāsmenj	1420	37.9958	46.4748	410
+basna	0	Basna	1382	21.27885	82.8267	402
+basni	0	Basni	1375	27.17232	73.64519	447
+basni bailima	1	Basni	1375	27.17232	73.64519	447
+basni belima	1	Basni	1375	27.17232	73.64519	447
+basnik	1	Bağdere	3459	38.11442	40.73382	100
+basnorasen	1	Sharur City	164	39.55298	44.97993	388
+baso	0	Baso	1288	-0.28067	100.45362	100
+basoda	0	Basoda	1377	23.85153	77.93652	489
+basoko	0	Basoko	481	1.23909	23.61598	488
+basolt	1	Basalt	3659	39.36887	-107.03282	359
+basor	1	Kulp	3459	38.49754	41.00668	442
+basora	1	Basrah	1399	30.50852	47.7804	612
+basotu	0	Basotu	3578	-4.36667	35.08333	432
+basovka	1	Basivka	3590	49.78333	23.91667	302
+basowl	1	Muhmand Dara	20	34.24749	70.87218	384
+baspalli	0	Bāspalli	1367	17.53909	78.36355	444
+baspinar	0	Başpınar	3494	39.19017	38.68737	100
+	1	Beşpınar	3462	37.83709	41.60219	309
+baspirin	1	Haberli	3465	37.3051	41.61758	226
+baspiti	0	Baspiti	1376	26.09391	86.52887	403
+baspunar	1	Pınarbaşı	3474	38.72285	36.39314	409
+basqal	1	Basgal	225	40.7552	48.39104	318
+basques	2	Channel-Port aux Basques	476	47.57286	-59.13808	355
+basra	0	Basra	2564	32.36637	72.69836	302
+	1	Basrah	1399	30.50852	47.7804	612
+basrae	1	Basra	2564	32.36637	72.69836	302
+basrah	0	Basrah	1399	30.50852	47.7804	612
+basrai	1	Basra	2564	32.36637	72.69836	302
+basri	0	Basri	3478	39.60245	32.1059	332
+bass brook	1	Cohasset	3649	47.26356	-93.62022	344
+bass gulen	1	Basse-Goulaine	1021	47.2151	-1.46598	391
+bass hill	0	Bass Hill	155	-33.89863	150.99541	367
+bass lake	0	Bass Lake	3622	41.20726	-86.60196	308
+	2	Big Bass Lake	3639	41.25383	-75.47644	311
+bass lejk	1	Bass Lake	3622	41.20726	-86.60196	308
+bass river	1	Beverly	3642	42.55843	-70.88005	461
+bassa	0	Bassa	2364	9.94249	8.74042	100
+	1	Passau	747	48.5665	13.43122	470
+	1	Grand Berebi	569	4.65098	-6.9237	408
+	2	San Martino Bassa	1471	42.51827	14.13045	367
+	2	Bora Bassa	1463	44.04636	12.18066	305
+	2	Pertica Bassa	1466	45.75339	10.37247	286
+bassa terra	1	Basse-Terre	1113	15.99714	-61.73214	436
+bassac	1	Champasak	1728	14.89204	105.87787	411
+bassadzin	0	Bassadzin	578	5.93741	-3.73819	380
+bassaguie	1	Bassadzin	578	5.93741	-3.73819	380
+bassak	1	Champasak	1728	14.89204	105.87787	411
+bassam	2	Grand-Bassam	568	5.2118	-3.73884	499
+bassan	0	Bassan	1027	43.41126	3.25312	322
+bassanello	1	Vasanello	1469	42.41507	12.34767	359
+bassange	1	Bassenge	256	50.75883	5.60989	391
+bassano	0	Bassano	468	50.78998	-112.46805	308
+	1	Bassano del Grappa	1462	45.76656	11.72739	458
+	2	Nova Bassano	380	-28.72361	-51.70472	398
+	2	San Bassano	1466	45.24378	9.80954	332
+bassano bresciano	0	Bassano Bresciano	1466	45.32827	10.12869	333
+bassano del grappa	0	Bassano del Grappa	1462	45.76656	11.72739	458
+bassano di sutri	1	Bassano Romano	1469	42.22228	12.18785	357
+bassano in teverina	0	Bassano in Teverina	1469	42.46444	12.30752	301
+bassano romano	0	Bassano Romano	1469	42.22228	12.18785	357
+bassanzh	1	Bassenge	256	50.75883	5.60989	391
+bassar	0	Bassar	3313	9.25025	0.78213	479
+bassaraguhe	0	Bassaraguhé	566	6.67274	-6.84779	349
+bassari	1	Bassar	3313	9.25025	0.78213	479
+bassatine	2	Boumhel El Bassatine	3441	36.72506	10.23499	430
+bassawa	1	Basawa	567	8.05154	-4.10329	342
+basse	1	Basse Santa Su	1101	13.30995	-14.21373	416
+basse chaize	1	La Chaize-le-Vicomte	1021	46.67277	-1.29234	346
+basse goulaine	0	Basse-Goulaine	1021	47.2151	-1.46598	391
+basse ham	0	Basse-Ham	1018	49.38626	6.2418	329
+basse indre	1	Indre	1021	47.2	-1.66667	359
+basse lasne	0	Basse Lasne	256	50.69503	4.49218	414
+basse mer	2	La Chapelle-Basse-Mer	1021	47.27203	-1.3384	366
+basse montagne	1	Saint-Didier-sous-Riverie	1020	45.59627	4.6065	309
+basse nendaz	0	Basse-Nendaz	547	46.18993	7.31209	373
+basse pointe	0	Basse-Pointe	2145	14.86935	-61.11521	361
+basse santa su	0	Basse Santa Su	1101	13.30995	-14.21373	416
+basse terre	0	Basse-Terre	1113	15.99714	-61.73214	436
+basse terre town	1	Basseterre	1656	17.2955	-62.72499	441
+bassecourt	0	Bassecourt	557	47.33808	7.24373	352
+bassee	1	La Bassée	1016	50.53424	2.8062	378
+bassehoa	0	Basséhoa	570	6.12641	-6.23964	349
+bassehtt	1	Bassett	3651	42.58583	-99.53789	275
+bassein	1	Pathein	2104	16.77919	94.73212	537
+bassejn	1	Pathein	2104	16.77919	94.73212	537
+basseknou	0	Basseknou	2148	15.86652	-5.94604	409
+bassele	0	Bassélé	571	9.26819	-4.79814	341
+basselton	1	Busselton	151	-33.65249	115.3455	444
+	1	Bustleton	3639	40.08261	-75.03156	421
+bassen	1	Bassum	754	52.85059	8.72791	421
+bassendean	0	Bassendean	151	-31.90906	115.9437	374
+bassenge	0	Bassenge	256	50.75883	5.60989	391
+bassenge eben emael	1	Eben-Emael	256	50.794	5.66689	322
+bassenge glons	1	Glons	256	50.75307	5.54578	342
+bassenge roclenge sur geer	1	Roclenge-sur-Geer	256	50.75688	5.59444	308
+bassenge wonck	1	Wonck	256	50.76687	5.6362	317
+bassenheim	0	Bassenheim	749	50.3582	7.45961	345
+bassenkhajm	1	Bassenheim	749	50.3582	7.45961	345
+bassens	0	Bassens	1015	44.90353	-0.517	388
+	0	Bassens	1020	45.57555	5.939	360
+bassersdorf	0	Bassersdorf	543	47.44342	8.62851	385
+basset	1	Bassett	3651	42.58583	-99.53789	275
+	2	Bas-en-Basset	1020	45.30599	4.10912	355
+basset town	1	Washington	3639	40.17396	-80.24617	413
+basseterre	0	Basseterre	1656	17.2955	-62.72499	441
+bassett	0	Bassett	3619	36.7593	-79.99032	305
+	0	Bassett	3651	42.58583	-99.53789	275
+	2	Royal Wootton Bassett	1038	51.5419	-1.9045	405
+bassetts	1	Bassett	3619	36.7593	-79.99032	305
+bassevelde	0	Bassevelde	255	51.23103	3.67798	352
+bassi	0	Bassi	570	6.27456	-6.20787	322
+	1	Basi	1375	26.8315	76.04856	442
+bassi pathana	1	Basi	1383	30.6885	76.40111	431	Fatehgarh Sahib
+bassiano	0	Bassiano	1469	41.55154	13.02732	297
+bassianus	1	Bassano del Grappa	1462	45.76656	11.72739	458
+bassignana	0	Bassignana	1467	45.0011	8.73291	314
+bassijak	1	Bassillac	1015	45.19086	0.81332	328
+bassikounou	1	Basseknou	2148	15.86652	-5.94604	409
+bassila	0	Bassila	328	9.00814	1.6654	467
+bassilac	1	Bassillac	1015	45.19086	0.81332	328
+bassilhac	1	Bassillac	1015	45.19086	0.81332	328
+bassiliacum	1	Bassillac	1015	45.19086	0.81332	328
+bassillac	0	Bassillac	1015	45.19086	0.81332	328
+bassilly	0	Bassilly	256	50.67634	3.93388	335
+bassin	1	Christiansted	3735	17.74681	-64.70557	327
+bassin bleu	2	Fond Bassin Bleu	1265	19.79445	-72.79949	308
+bassin rose hill	2	Beau Bassin-Rose Hill	2232	-20.23325	57.46609	505
+bassingbourn	0	Bassingbourn	1038	52.07821	-0.0539	340
+bassingham	0	Bassingham	1038	53.12881	-0.63765	316
+bassins	2	Les Trois-Bassins	2732	-21.1	55.3	385
+bassir	1	Başīr	3270	33.06268	36.2323	316
+bassira	1	Al Buşayrah	3268	35.15618	40.42716	100
+bassitt	2	Bady Bassitt	373	-20.91806	-49.44528	444
+bassjussarri	1	Bassussarry	1015	43.44658	-1.51181	339
+basso	2	San Miniato Basso	1470	43.69332	10.84119	442
+	2	Selino Basso	1466	45.81029	9.53495	337
+basson	0	Basson	1462	45.4511	10.89449	322
+bassone	1	Basson	1462	45.4511	10.89449	322
+bassora	1	Basrah	1399	30.50852	47.7804	612
+	1	Washington	3634	38.55811	-91.01209	415
+bassorah	1	Basrah	1399	30.50852	47.7804	612
+bassra	1	Basrah	1399	30.50852	47.7804	612
+bassum	0	Bassum	754	52.85059	8.72791	421
+bassussarri	1	Bassussarry	1015	43.44658	-1.51181	339
+bassussarry	0	Bassussarry	1015	43.44658	-1.51181	339
+bassussary	1	Bassussarry	1015	43.44658	-1.51181	339
+bast	0	Bašť	731	50.20514	14.4773	349
+	2	Kalleh Bast	1419	36.64067	52.62922	390
+bast e malakhi	0	Bast-e Malakhī	1440	27.7983	52.3711	303
+basta	2	Bajina Bašta	2775	43.97083	19.5675	393
+bastad	0	Båstad	2932	56.42689	12.85339	371
+bastajm	1	Bastheim	747	50.4008	10.20372	343
+bastak	0	Bastak	1443	27.19908	54.36676	400
+bastam	0	Basţām	1426	36.48534	54.99959	394
+bastan	0	Bastan	2839	51.85889	79.47444	305
+bastanka	1	Bashtanka	3601	47.40528	32.43444	409
+bastar	0	Bastar	1382	19.20306	81.92959	400
+	2	Zall-Bastar	80	41.42972	19.93028	353
+bastardo	0	Bastardo	1475	42.87144	12.55943	331
+	2	Fonte Bastardo	2689	38.69201	-27.07942	311
+baste	1	Basseterre	1656	17.2955	-62.72499	441
+bastehr	1	Basseterre	1656	17.2955	-62.72499	441
+bastenake	1	Bastogne	256	50.00347	5.71844	416
+bastenaken	1	Bastogne	256	50.00347	5.71844	416
+baster	1	Basseterre	1656	17.2955	-62.72499	441
+	1	Bastar	1382	19.20306	81.92959	400
+bastera	1	Basseterre	1656	17.2955	-62.72499	441
+	1	Basse-Terre	1113	15.99714	-61.73214	436
+basteras	1	Basseterre	1656	17.2955	-62.72499	441
+bastero	1	Basseterre	1656	17.2955	-62.72499	441
+bastgajm	1	Bastheim	747	50.4008	10.20372	343
+bastheim	0	Bastheim	747	50.4008	10.20372	343
+basti	0	Bastī	1366	26.78817	82.71617	506
+	2	Golaghatia Basti	1386	25.9925	92.86396	399
+basti dosa	0	Basti Dosa	2564	30.78769	70.86853	330
+basti imam din nagar	0	Basti Imam Din Nagar	2564	30.41127	71.99472	330
+bastia	0	Bastia	1017	42.70219	9.45123	461
+	0	Bastia	1462	45.38609	11.65196	326
+bastia mondovi	0	Bastia Mondovì	1467	44.44194	7.89444	251
+bastia umbra	0	Bastia umbra	1475	43.06425	12.54612	425
+bastid de zhurdan	1	La Bastide-des-Jourdans	1026	43.78531	5.63446	305
+bastida	1	Bastida / Labastida	960	42.58974	-2.79568	314
+	2	Cilleros de la Bastida	959	40.57614	-6.06094	165
+bastida de dossi	0	Bastida de' Dossi	1466	45.03976	8.92155	232
+bastida dedossi	1	Bastida de' Dossi	1466	45.03976	8.92155	232
+bastida dei dossi	1	Bastida de' Dossi	1466	45.03976	8.92155	232
+bastida labastida	0	Bastida / Labastida	960	42.58974	-2.79568	314
+bastida pancarana	0	Bastida Pancarana	1466	45.08606	9.08515	300
+bastida santa catarina tlayca	2	Ignacio Bastida (Santa Catarina Tlayca)	2277	18.94028	-99.01444	307
+bastide des jourdans	1	La Bastide-des-Jourdans	1026	43.78531	5.63446	305
+bastiglia	0	Bastiglia	1463	44.72697	10.9986	356
+bastija	1	Bastia	1017	42.70219	9.45123	461
+bastimentos	0	Bastimentos	2491	9.34862	-82.21091	287
+	2	Isla Bastimentos	2491	9.3	-82.13333	318
+bastja	1	Bastia	1017	42.70219	9.45123	461
+bastkhajm	1	Bastheim	747	50.4008	10.20372	343
+basto	2	Cabeceiras de Basto	2682	41.51431	-7.98942	422
+	2	Mondim de Basto	2684	41.41157	-7.95441	388
+	2	Olival Basto	2672	38.79079	-9.16621	378
+	2	Refojos de Basto	2682	41.51318	-7.99517	370
+	2	Celorico de Basto	2682	41.38714	-8.00101	100
+bastogne	0	Bastogne	256	50.00347	5.71844	416
+bastogne flamierge	1	Flamierge	256	50.03324	5.60294	308
+bastogne longvilly	1	Longvilly	256	50.02633	5.83829	316
+bastogne noville	1	Noville	256	50.06386	5.76104	332	Province du Luxembourg
+bastogne wardin	1	Wardin	256	49.99213	5.79117	341
+baston	0	Baston	1038	52.71311	-0.35173	316
+	1	Boston	3642	42.35843	-71.05977	582
+	1	Bastogne	256	50.00347	5.71844	416
+bastona	1	Bastogne	256	50.00347	5.71844	416
+bastorf	0	Bastorf	750	54.12539	11.69738	306
+bastos	0	Bastos	373	-21.92194	-50.73389	433
+bastrop	0	Bastrop	3625	32.77828	-91.91144	403
+	0	Bastrop	3618	30.11049	-97.31527	392
+bastrop louisiana	1	Bastrop	3625	32.77828	-91.91144	403
+bastvik	1	Saunalahti	989	60.16312	24.62012	405
+bastyja	1	Bastia	1017	42.70219	9.45123	461
+basu xian	1	Baima	609	30.05752	96.91852	100
+basuchil	0	Basúchil	2290	28.52183	-107.40056	316
+basud	0	Basud	2559	14.065	122.9642	372	Province of Camarines Norte
+	0	Basud	2546	11.3663	124.3631	348
+	0	Basud	2559	12.98889	123.95	334	Province of Sorsogon
+basudebpur	0	Bāsudebpur	1387	21.11974	86.72896	453
+basugaon	0	Bāsugaon	1386	26.46742	90.41951	414
+basukinath	0	Basukinath	1389	24.39446	87.08643	423
+basum	1	Bassum	754	52.85059	8.72791	421
+basung	2	Lubuk Basung	1288	-0.32545	100.06462	100
+basuo	0	Basuo	618	19.10267	108.66565	565
+basuo zhen	1	Basuo	618	19.10267	108.66565	565
+basusarri	1	Bassussarry	1015	43.44658	-1.51181	339
+basvartanik	1	Başpınar	3494	39.19017	38.68737	100
+basvartenik	1	Başpınar	3494	39.19017	38.68737	100
+basvartinik	1	Başpınar	3494	39.19017	38.68737	100
+basveren	1	Ormanlı	3504	41.16472	31.61417	100
+basverimli	0	Başverimli	3482	37.20332	42.53755	386
+baswa	0	Baswa	1375	27.14955	76.58345	435
+basweilen	1	Baesweiler	751	50.90964	6.18874	444
+basweiler	1	Baesweiler	751	50.90964	6.18874	444
+basy	0	Basy	3589	50.87621	34.82576	323
+	2	Novi Basy	3589	50.86324	34.88002	356
+basyar	1	Béchar	868	31.61667	-2.21667	522
+basyayla	0	Başyayla	3476	36.75337	32.68018	376
+basye	0	Basye	3619	38.80706	-78.79224	310
+basye bryce mountain	1	Basye	3619	38.80706	-78.79224	310
+basyrjamka	1	Bazaryanka	3591	45.88727	30.14591	307
+basyun	0	Basyūn	910	30.93976	30.81338	488
+basyurt	0	Başyurt	3489	38.83505	39.97929	100
+baszmakowo	1	Bashmakovo	2809	53.21329	43.0342	399
+baszszar	1	Béchar	868	31.61667	-2.21667	522
+basztanka	1	Bashtanka	3601	47.40528	32.43444	409
+bat	0	Bat	1366	24.85561	83.07157	356
+	1	Barretos	373	-20.55722	-48.56778	510
+	1	Bath	1038	51.3751	-2.36172	501
+	1	Batifa	1398	37.17454	43.01233	445
+	1	Bath	3643	43.91064	-69.8206	392
+	1	Bath	3645	42.33702	-77.31776	375
+	1	Bath	3639	40.72565	-75.39407	343
+	1	Bath	3644	42.81864	-84.44859	332
+bat ain	0	Bat A'in	2669	31.65756	35.10345	319
+bat ayin	1	Bat A'in	2669	31.65756	35.10345	319
+bat bich	1	Bath Beach	3645	40.60455	-74.00431	422
+bat dambang	0	Bat Dambang	1632	13.26298	103.09037	100
+	1	Battambang	1632	13.10271	103.19822	508
+bat deng	1	Odongk	1628	11.68267	104.69945	100
+bat doeng	1	Odongk	1628	11.68267	104.69945	100
+bat dong	1	Odongk	1628	11.68267	104.69945	100
+bat duc	1	Bade	3551	24.92981	121.28372	532
+bat giam	1	Bat Yam	1336	32.01798	34.75003	511
+bat gjuc	1	Bade	3551	24.92981	121.28372	532
+bat gyi	2	Ngar Bat Gyi	2113	24.17675	96.80486	342
+bat hefer	0	Bat H̱efer	1333	32.33432	35.01345	373
+bat jam	1	Bat Yam	1336	32.01798	34.75003	511
+bat jamas	1	Bat Yam	1336	32.01798	34.75003	511
+bat khela	0	Bat Khela	2565	34.6178	71.97247	487
+bat oeldziyt	1	Bat-Öldziyt	2129	48.21552	104.77318	100
+bat oldzii	1	Övt	2133	46.81667	102.25	100
+bat oldziy	1	Övt	2133	46.81667	102.25	100
+bat oldziyt	0	Bat-Öldziyt	2129	48.21552	104.77318	100
+bat xat	0	Bát Xát	3745	22.54311	103.88989	384
+bat yam	0	Bat Yam	1336	32.01798	34.75003	511
+bata	0	Bata	1116	1.86391	9.76582	524
+	0	Báta	1278	46.12864	18.77027	328
+	0	Bata	284	42.73816	27.49722	310
+	0	Bata	2746	46.01667	22.03333	308
+	1	Bath	1038	51.3751	-2.36172	501
+	2	Batasan Bata	2549	15.14442	120.94077	370
+	2	Emiliano Zapata (San José Bata)	2269	19.91111	-99.00667	335
+bata bata	1	Bato Bato	2558	6.0344	120.9463	357
+bata chorboin khid	1	Dundbürd	2126	47.9459	111.49784	100
+bata chorboyn khid	1	Dundbürd	2126	47.9459	111.49784	100
+bata khalga	1	Bailingmiao	636	41.69194	110.43556	100
+bata norboiin hiid	1	Dundbürd	2126	47.9459	111.49784	100
+bata norboyn khid	1	Dundbürd	2126	47.9459	111.49784	100
+bata sumber somon	1	Mandal	2129	48.37062	106.74076	100
+bata sumber suma	1	Mandal	2129	48.37062	106.74076	100
+bataan	1	Batán	679	10.08354	-83.33413	366
+	1	Batan	2547	11.5857	122.4971	365
+batabano	0	Batabanó	692	22.71736	-82.29006	414
+batabo	0	Batabo	3273	36.13447	36.73979	441
+batac city	0	Batac City	2548	18.0554	120.56489	475
+batachik	1	Bata	284	42.73816	27.49722	310
+batad	0	Batad	2547	11.418	123.108	100
+batadzhik	1	Bata	284	42.73816	27.49722	310
+batadzik	1	Bata	284	42.73816	27.49722	310
+batagai	1	Batagay	2851	67.65501	134.63821	363
+batagai alyta	1	Batagay-Alyta	2851	67.7986	130.40363	322
+batagaj	1	Batagay	2851	67.65501	134.63821	363
+batagaj alyta	1	Batagay-Alyta	2851	67.7986	130.40363	322
+batagajus	1	Batagay	2851	67.65501	134.63821	363
+batagarawa	0	Batagarawa	2358	12.90611	7.60586	100
+batagay	0	Batagay	2851	67.65501	134.63821	363
+batagay alyta	0	Batagay-Alyta	2851	67.7986	130.40363	322
+batagram	1	Battagram	2565	34.67719	73.02329	585
+bataguassu	0	Bataguassu	375	-21.71417	-52.42222	436
+bataguasu	1	Bataguassu	375	-21.71417	-52.42222	436
+bataille	2	Castillon-la-Bataille	1015	44.85308	-0.04506	351
+	2	Ivry-la-Bataille	1023	48.88333	1.45948	343
+	2	Arques-la-Bataille	1023	49.88122	1.12875	342
+bataisk	1	Bataysk	2786	47.13746	39.75713	504
+batajsk	1	Bataysk	2786	47.13746	39.75713	504
+batajurt	1	Botayurt	2819	43.31865	46.68371	361
+batak	0	Batak	287	41.94307	24.21833	359
+batakil	1	Bataquil	2548	16.15528	120.5275	340
+batakte	0	Batakte	1296	-10.2559	123.5566	100
+batal	0	Batal	2555	16.6875	121.60083	386
+	2	Pulo Batal	1290	2.22532	97.23413	100
+batala	0	Batāla	1383	31.80921	75.20294	520
+batala grundo	1	Battle Ground	3663	45.78095	-122.53343	429
+batalha	0	Batalha	367	-4.025	-42.075	442
+	0	Batalha	366	-9.67778	-37.12472	426
+	0	Batalha	2678	39.66025	-8.82475	390
+	1	Reginópolis	373	-21.88806	-49.22528	388
+batalhao	1	Taperoá	359	-7.2075	-36.82667	415
+batalja	1	Batalha	2678	39.66025	-8.82475	390
+batallas	0	Batallas	352	-16.3	-68.53333	342

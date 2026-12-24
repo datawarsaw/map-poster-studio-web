@@ -26,12 +26,16 @@ export const LETTERING = {
   condensed: { name: 'Condensed', caps: true, track: 0.012 },
 };
 
-export const CREDIT = 'Map data © OpenStreetMap contributors, ODbL';
-export const CREDIT_URL = 'www.openstreetmap.org/copyright';
+/** Printed on every poster and written into every file. Live maps bring their own in meta.credit. */
+export const HOME_CREDIT = { text: 'Map data © OpenStreetMap contributors, ODbL', url: 'www.openstreetmap.org/copyright', links: [] };
+export const creditOf = (data) => data.meta.credit || HOME_CREDIT;
 export const MIN_HALF = 600;
+export const LIVE_MAX_HALF = 12500; // widest live map: 25 km across
 const ROAD_MM = [2.05, 1.6, 1.15, 0.78, 0.46]; // at A3 width, 6 km across
 
 /* ---------- data ---------- */
+
+export const LAYERS = ['water', 'parks', 'road0', 'road1', 'road2', 'road3', 'road4'];
 
 export async function loadData(base) {
   const get = async (path) => {
@@ -95,20 +99,48 @@ export function layout(state) {
   return { w, h, u, m, map };
 }
 
-/** Keep the map window inside the packaged data. */
-export function clampView(state, half) {
+/** Keep the map window inside the packaged data. Live maps load more instead, so only size and latitude are limited. */
+export function clampView(state, { live, half, origin }) {
   const { map } = layout(state), ratio = map.h / map.w;
+  if (live) {
+    const lat = Math.max(-85, Math.min(85, toLatLon(origin, 0, state.cy)[0]));
+    return {
+      half: Math.min(LIVE_MAX_HALF, Math.max(MIN_HALF, state.half)), max: LIVE_MAX_HALF,
+      cx: state.cx, cy: (lat - origin.lat) * origin.mPerLat,
+    };
+  }
   const max = Math.min(half, half / ratio);
   const hw = Math.min(max, Math.max(MIN_HALF, state.half));
   const lim = (v, r) => Math.max(-half + r, Math.min(half - r, v));
   return { half: hw, max, cx: lim(state.cx, hw), cy: lim(state.cy, hw * ratio) };
 }
 
-export const toLatLon = (o, x, y) => [o.lat + y / o.mPerLat, o.lon + x / o.mPerLon];
-export const fromLatLon = (o, lat, lon) => [(lon - o.lon) * o.mPerLon, (lat - o.lat) * o.mPerLat];
+/** Half side of the square a view needs, in metres from its own centre. */
+export function reach(state) {
+  const { map } = layout(state);
+  return state.half * Math.max(1, map.h / map.w);
+}
+
+const wrap = (lon) => (lon >= -180 && lon < 180 ? lon : ((((lon + 180) % 360) + 360) % 360) - 180);
+export const toLatLon = (o, x, y) => [o.lat + y / o.mPerLat, wrap(o.lon + x / o.mPerLon)];
+export const fromLatLon = (o, lat, lon) => [wrap(lon - o.lon) * o.mPerLon, (lat - o.lat) * o.mPerLat];
+
+/** 33.9249° S   18.4241° E */
+export function coordinates(lat, lon, gap = '   ', digits = 4) {
+  return `${Math.abs(lat).toFixed(digits)}° ${lat < 0 ? 'S' : 'N'}${gap}${Math.abs(lon).toFixed(digits)}° ${lon < 0 ? 'W' : 'E'}`;
+}
 
 export function missingGlyphs(type, text) {
   return [...new Set([...text.normalize('NFC')].filter((c) => !type.text.g[c] || !type.didone.g[c]))];
+}
+
+/** Swap accented letters the typefaces lack for their plain form (Hà Nội becomes Hà Noi). */
+export function simplify(type, text) {
+  return [...text.normalize('NFC')].map((c) => {
+    if (type.text.g[c] && type.didone.g[c]) return c;
+    const plain = c.normalize('NFD').replace(/\p{M}/gu, '');
+    return type.text.g[plain] && type.didone.g[plain] ? plain : c;
+  }).join('');
 }
 
 function setLine(face, str, track) {
@@ -123,6 +155,20 @@ function setLine(face, str, track) {
     prev = c;
   }
   return { run, width: run.length ? (x - track * face.upm) / face.upm : 0, upm: face.upm };
+}
+
+/** How far a line of lettering reaches below its baseline, in font units. */
+function depth(run) {
+  let low = 0;
+  for (const [, t] of run) {
+    for (let i = 0; i < t.length;) {
+      if (t[i] === 3) { i++; continue; }
+      const end = i + (t[i] === 2 ? 5 : 3);
+      low = Math.min(low, t[end - 1]);
+      i = end;
+    }
+  }
+  return -low;
 }
 
 /* ---------- drawing ---------- */
@@ -216,15 +262,23 @@ function drawText(pen, state, data, L, T) {
     return { x: x0, y: y - s, w: t.width * s, h: s * 1.3 };
   };
   const title = face.caps ? state.title.toLocaleUpperCase('pl') : state.title;
-  const F = data.type[state.lettering];
-  line(state.lettering, title, face.track, (9.2 * u * F.upm) / F.cap, inner, m, top + 13.6 * u);
+  const F = data.type[state.lettering], full = (9.2 * u * F.upm) / F.cap;
+  const set = setLine(F, title, face.track), size = Math.min(full, set.width ? inner / set.width : full);
+  // Tails longer than the gap (Kyoto, Nagoya) lift the title off the line beneath.
+  const lift = state.subtitle ? Math.min(2.6 * u, Math.max(0, (depth(set.run) * size) / F.upm - 2.2 * u)) : 0;
+  line(state.lettering, title, face.track, full, inner, m, top + 13.6 * u - lift);
 
   const [lat, lon] = toLatLon(data.meta.origin, state.cx, state.cy);
   line('text', state.subtitle, 0.01, 3 * u, inner * 0.6, m, top + 18.6 * u);
-  line('text', `${lat.toFixed(4)}° N   ${lon.toFixed(4)}° E`, 0.03, 2 * u, inner * 0.36, w - m, top + 18.6 * u, true);
+  line('text', coordinates(lat, lon), 0.03, 2 * u, inner * 0.36, w - m, top + 18.6 * u, true);
 
-  const credit = line('text', `${CREDIT} · ${CREDIT_URL}`, 0.01, 1.3 * u, inner * 0.8, m, top + 23 * u);
-  pen.link?.(credit, `https://${CREDIT_URL}`);
+  const owed = creditOf(data), printed = `${owed.text} · ${owed.url}`;
+  const credit = line('text', printed, 0.01, 1.3 * u, inner * 0.8, m, top + 23 * u);
+  pen.link?.(credit, `https://${owed.url}`);
+  for (const [words, url] of pen.link ? owed.links : []) { // later links lie on top
+    const at = printed.indexOf(words), widthOf = (s) => (setLine(data.type.text, s, 0.01).width * credit.w) / setLine(data.type.text, printed, 0.01).width;
+    if (at >= 0) pen.link({ ...credit, x: credit.x + widthOf(printed.slice(0, at)), w: widthOf(words) }, url);
+  }
   line('text', `1:${scaleOf(state).toLocaleString('en-GB').replaceAll(',', ' ')}`, 0.03, 1.3 * u, inner * 0.18, w - m, top + 23 * u, true);
 }
 

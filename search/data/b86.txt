@@ -1,0 +1,1217 @@
+#9b12d0181f73
+dei mandelli	2	Torrazza dei Mandelli	1466	45.56629	9.39921	302
+dei marini	2	Conca dei Marini	1461	40.61754	14.57311	278
+dei marmi	2	Forte dei Marmi	1470	43.96388	10.17478	388
+dei marsi	2	Luco dei Marsi	1471	41.95925	13.47349	375
+	2	San Benedetto dei Marsi	1471	42.0076	13.62381	359
+	2	Gioia dei Marsi	1471	41.95697	13.69057	332
+	2	Ortona dei Marsi	1471	41.9982	13.72909	233
+dei molini	2	Selva dei Molini	1468	46.89031	11.85832	269
+dei mucchietti	2	San Michele dei Mucchietti	1463	44.50847	10.74726	322
+dei mulini	2	San Martino dei Mulini	1463	44.03182	12.46396	307
+dei normanni	2	San Vito dei Normanni	1460	40.65642	17.70814	425
+dei passerini	2	Terranova dei Passerini	1466	45.21527	9.66186	286
+dei peligni	2	Lama dei Peligni	1471	42.04214	14.18678	307
+dei pepoli	2	Castiglione dei Pepoli	1463	44.1428	11.16028	344
+dei pini	2	Lido dei Pini	1469	41.5366	12.58976	349
+	2	Poggio dei Pini	1457	39.14717	8.97139	339
+dei rio ixtlan	1	Ixtlán del Río	2295	21.03514	-104.3688	437
+dei sabbioni	2	Castelnuovo dei Sabbioni	1470	43.54093	11.45234	310
+	2	Santa Maria dei Sabbioni	1466	45.24386	9.83927	256
+dei sardi	2	Alà dei Sardi	1457	40.65007	9.32783	327
+dei sauri	2	Castelluccio dei Sauri	1460	41.3046	15.47561	328
+dei torti	2	Molino dei Torti	1467	45.02426	8.89365	279
+dei volsci	2	Roccasecca dei Volsci	1469	41.47852	13.2128	288
+	2	Castro dei Volsci	1469	41.50822	13.4063	257
+deia	0	Deià	953	39.74806	2.64823	282
+	2	Abou Déïa	3289	11.448	19.2789	403
+deidesheim	0	Deidesheim	749	49.40782	8.18445	358
+	2	Niederkirchen bei Deidesheim	749	49.415	8.21	338
+deifferdeng	1	Differdange	1825	49.52417	5.89139	372
+deifontes	0	Deifontes	947	37.3262	-3.59568	339
+deighton	0	Deighton	1038	53.9	-1.05	100
+deikit	1	Laikit – Laikit II (Dimembe)	1294	1.48833	124.97444	390
+deil	0	Deil	2411	51.88417	5.24306	328
+deilam	1	Bandar-e Deylam	1440	30.0542	50.159	441
+deilginis	1	Dalkey	1329	53.27833	-6.10028	382
+deilingen	0	Deilingen	748	48.1741	8.78533	323
+deilpara	1	Dailpāra	248	20.81373	92.31014	318
+deinach	1	Dänew	3418	39.26284	63.18429	419
+deinau	1	Dänew	3418	39.26284	63.18429	419
+deining	0	Deining	747	49.22556	11.53968	363
+deiningen	0	Deiningen	747	48.86667	10.56667	332
+deiniolen	0	Deiniolen	1037	53.14819	-4.13185	314
+deinneu	0	Déinneu	565	6.97556	-8.28128	344
+deinst	1	Deinste	754	53.52903	9.44376	336
+deinste	0	Deinste	754	53.52903	9.44376	336
+deinum	0	Deinum	2410	53.19182	5.72431	301
+deinze	0	Deinze	255	50.98175	3.53096	447
+deir aatiye	1	Dayr ‘Aţīyah	3269	34.09541	36.76791	100
+deir abou thor	1	Giv`at H̱ananya	1332	31.76667	35.23333	389
+deir abu daif	1	Dayr Abū Ḑa‘īf	2669	32.45601	35.36164	374
+deir abu mashal	1	Dayr Abū Mash‘al	2669	31.99881	35.06844	354
+deir abu said	1	Dayr Abū Sa‘īd	1496	32.49816	35.68671	100
+deir abu tor	1	Giv`at H̱ananya	1332	31.76667	35.23333	389
+deir abu tur	1	Giv`at H̱ananya	1332	31.76667	35.23333	389
+deir al asad	1	Deir el Asad	1331	32.9362	35.26383	410
+deir al asaffir	1	Dayr al ‘Aşāfīr	3269	33.46585	36.42044	379
+deir al asafir	1	Dayr al ‘Aşāfīr	3269	33.46585	36.42044	379
+deir al ghusan	1	Dayr al Ghuşūn	2669	32.35244	35.07689	396
+deir al ghusoon	1	Dayr al Ghuşūn	2669	32.35244	35.07689	396
+deir al ghusun	1	Dayr al Ghuşūn	2669	32.35244	35.07689	396
+deir al hatab	1	Dayr al Ḩaţab	2669	32.21734	35.32127	334
+deir al zor	1	Deir ez-Zor	3268	35.33588	40.14084	543
+deir al zour	1	Deir ez-Zor	3268	35.33588	40.14084	543
+deir alla	1	Dayr ‘Allā	1497	32.19571	35.62161	100
+deir as sudan	1	Dayr as Sūdān	2669	32.03213	35.14845	333
+deir atieh	1	Dayr ‘Aţīyah	3269	34.09541	36.76791	100
+deir atiye	1	Dayr ‘Aţīyah	3269	34.09541	36.76791	100
+deir azzor	1	Deir ez-Zor	3268	35.33588	40.14084	543
+deir ballut	1	Dayr Ballūţ	2669	32.06551	35.02451	355
+deir dibwan	1	Dayr Dibwān	2669	31.91112	35.26661	383
+deir el aassafir	1	Dayr al ‘Aşāfīr	3269	33.46585	36.42044	379
+deir el ahmar	0	Deïr el Ahmar	1744	34.12528	36.13111	378
+deir el asad	0	Deir el Asad	1331	32.9362	35.26383	410
+deir el assad	1	Deir el Asad	1331	32.9362	35.26383	410
+deir el assifir	1	Dayr al ‘Aşāfīr	3269	33.46585	36.42044	379
+deir el balah	1	Dayr al Balaḩ	2668	31.41834	34.34933	477
+deir el ghusun	1	Dayr al Ghuşūn	2669	32.35244	35.07689	396
+deir el hatab	1	Dayr al Ḩaţab	2669	32.21734	35.32127	334
+deir el hawa	1	Nes Harim	1332	31.74547	35.0574	315
+deir el kahf	1	Dayr al Kahf	1500	32.27535	36.83949	100
+deir el zor	1	Deir ez-Zor	3268	35.33588	40.14084	543
+deir es sor	1	Deir ez-Zor	3268	35.33588	40.14084	543
+deir es sudan	1	Dayr as Sūdān	2669	32.03213	35.14845	333
+deir ez zoar	1	Deir ez-Zor	3268	35.33588	40.14084	543
+deir ez zor	0	Deir ez-Zor	3268	35.33588	40.14084	543
+deir ez zoras	1	Deir ez-Zor	3268	35.33588	40.14084	543
+deir hafer	1	Dayr Ḩāfir	3273	36.15694	37.70778	446
+deir hafero	1	Dayr Ḩāfir	3273	36.15694	37.70778	446
+deir hafir	1	Dayr Ḩāfir	3273	36.15694	37.70778	446
+deir hanna	0	Deir Ḥannā	1331	32.86196	35.36365	403
+deir ibzi	1	Dayr Ibzī‘	2669	31.91727	35.12105	331
+deir istiya	1	Dayr Istiyā	2669	32.13096	35.13963	357
+deir istya	1	Dayr Istiyā	2669	32.13096	35.13963	357
+deir jarir	1	Dayr Jarīr	2669	31.96636	35.29261	362
+deir kush	1	Darkūsh	3275	35.9918	36.39361	100
+deir maker	1	Dayr Mākir	3269	33.23289	36.02751	351
+deir mawas	1	Dayr Mawās	925	27.64148	30.85012	478
+deir qaddis	1	Dayr Qiddīs	2669	31.94862	35.04437	328
+deir sharaf	1	Dayr Sharaf	2669	32.25326	35.18893	343
+deir tarif	1	Bet ‘Arif	1333	31.99613	34.93427	306
+deir yusuf	1	Dayr Yūsuf	1496	32.48701	35.79635	379
+deir zzor	1	Deir ez-Zor	3268	35.33588	40.14084	543
+deira	1	Dayrah	7	25.27143	55.30207	530
+deirelahmar	1	Deïr el Ahmar	1744	34.12528	36.13111	378
+deirik	1	Al Mālikīyah	3272	37.17701	42.14006	442
+deirout	1	Dayrūţ	921	27.55642	30.81057	501
+deirut	1	Dayrūţ	921	27.55642	30.81057	501
+deisenhausen	0	Deisenhausen	747	48.25554	10.32698	319
+deiskoye	1	Deyskoye	2804	43.47546	44.16182	368
+deisndorf	1	Teisendorf	747	47.84921	12.81919	396
+deisslingen	0	Deißlingen	748	48.1123	8.60736	379
+deister	2	Bad Münder am Deister	754	52.19551	9.46421	427
+deitingen	0	Deitingen	546	47.21515	7.6188	333
+deitonas	1	Dayton	3627	39.75895	-84.19161	513
+deitscheschteddel	1	Germantown	3639	40.04344	-75.18018	373
+deiva	1	Deiva Marina	1465	44.21931	9.52064	285
+deiva marina	0	Deiva Marina	1465	44.21931	9.52064	285
+deizisau	0	Deizisau	748	48.7122	9.3861	382
+dej	0	Dej	2762	47.15	23.86667	458
+dej gajts	1	Day Heights	3627	39.17395	-84.22633	342
+dej khajts	1	Day Heights	3627	39.17395	-84.22633	342
+dej la bar	1	Deuil-la-Barre	1024	48.97674	2.32722	433
+dej la barr	1	Deuil-la-Barre	1024	48.97674	2.32722	433
+deja	0	Deja	2745	47.35537	23.183	310
+dejahabur	1	Degeh Bur	966	8.22056	43.55722	467
+dejas	1	Vau i Dejës	78	42.01	19.62472	100
+dejd siti	1	Dade City	3621	28.36472	-82.19592	384
+dejd siti nort	1	Dade City North	3621	28.38334	-82.19389	349
+dejdvil	1	Dadeville	3617	32.83124	-85.76357	350
+dejdvill	1	Dadeville	3617	32.83124	-85.76357	350
+deje	0	Deje	2948	59.603	13.472	343
+dejen	0	Dejen	971	10.16667	38.13333	407
+dejes	2	Vau i Dejës	78	42.01	19.62472	100
+dejesti	0	Dejești	2733	44.83093	24.35648	302
+dejiang xian	1	Qinglong	616	28.26291	108.11234	100
+dejl	1	Dale	3622	38.16894	-86.99	319	Spencer County
+	1	Dale	3622	40.01671	-86.4	319	Boone County
+	1	Dale	3639	40.31285	-78.90419	307
+dejl siti	1	Dale City	3619	38.63706	-77.31109	482
+dejli siti	1	Daly City	3656	37.70577	-122.46192	503
+dejlsford	1	Daylesford	156	-37.34113	144.14256	345
+dejlvil	1	Daleville	3617	31.31017	-85.71299	371
+	1	Daleville	3622	40.12115	-85.55803	321
+dejlvill	1	Daleville	3617	31.31017	-85.71299	371
+	1	Daleville	3622	40.12115	-85.55803	321
+dejna	1	Dana	3636	35.32928	-82.3754	352
+dejna point	1	Dana Point	3656	33.46697	-117.69811	453
+dejna pojnt	1	Dana Point	3656	33.46697	-117.69811	453
+dejndzerfild	1	Daingerfield	3618	33.03179	-94.72187	339
+dejnija bich	1	Dania Beach	3621	26.05231	-80.14393	450
+dejnjum	1	Deinum	2410	53.19182	5.72431	301
+dejnze	1	Deinze	255	50.98175	3.53096	447
+dejr ehz zor	1	Deir ez-Zor	3268	35.33588	40.14084	543
+dejr ez zor	1	Deir ez-Zor	3268	35.33588	40.14084	543
+dejra	1	Dayrah	7	25.27143	55.30207	530
+dejrut	1	Dayrūţ	921	27.55642	30.81057	501
+dejskoe	1	Deyskoye	2804	43.47546	44.16182	368
+dejskoje	1	Deyskoye	2804	43.47546	44.16182	368
+dejton	1	Dayton	3627	39.75895	-84.19161	513
+	1	Dayton	3660	39.23714	-119.59295	395
+	1	Dayton	3618	30.04661	-94.8852	388
+	1	Dayton	3629	35.49396	-85.01245	387
+	1	Dayton	3637	40.37261	-74.51015	385
+	1	Dayton	3624	39.11284	-84.47272	374
+	1	Dayton	3649	45.24385	-93.51496	371
+	1	Dayton	3665	45.22067	-123.07621	341
+	1	Dayton	3663	46.32375	-117.97244	340
+	1	Dayton	3619	38.41485	-78.93864	320
+	1	Dayton	3622	40.3742	-86.7689	320
+dejtona bich	1	Daytona Beach	3621	29.21081	-81.02283	486
+dejtona bich shors	1	Daytona Beach Shores	3621	29.17609	-80.98283	364
+dejtona bijch	1	Daytona Beach	3621	29.21081	-81.02283	486
+dejtun	1	Dayton	3627	39.75895	-84.19161	513
+	1	Dayton	3624	39.11284	-84.47272	374
+	1	Dayton	3665	45.22067	-123.07621	341
+	1	Dayton	3663	46.32375	-117.97244	340
+dejului	2	Ocna Dejului	2762	47.11581	23.85934	305
+dejvi	1	Davie	3621	26.06287	-80.2331	500
+dejvice	0	Dejvice	737	50.10079	14.39071	437
+dejvidson	1	Davidson	3636	35.50233	-80.83912	409
+dejvidsvil	1	Davidsville	3639	40.22702	-78.93641	306
+dejvis	1	Davis	3656	38.54491	-121.74052	483
+	1	Davis	3638	34.50453	-97.11946	345
+dejvison	1	Davison	3644	43.03475	-83.51801	370
+dejvuntri	1	Daventry	1038	52.25688	-1.16066	445
+dejwitz	1	Dejvice	737	50.10079	14.39071	437
+deka	1	Dhaka	249	23.7104	90.40744	732
+	2	Ágioi Déka	1122	35.06667	24.96667	100
+dekalb	0	DeKalb	3633	41.92947	-88.75036	464
+	1	De Kalb	3618	33.50873	-94.61632	322
+	1	De Kalb	3635	32.76763	-88.65088	303
+dekalb center	1	DeKalb	3633	41.92947	-88.75036	464
+dekamere	1	Dek’emhāre	945	15.07	39.0475	404
+dekan	0	Dekan	1377	24.70638	75.1044	390
+	1	Deçan	3798	42.54018	20.28793	470
+dekanai	1	Dekani	3003	45.54972	13.81361	320
+dekanan	1	Deh Khwāhān	24	37.88965	70.21875	100
+dekani	0	Dekani	3003	45.54972	13.81361	320
+dekanovec	0	Dekanovec	1253	46.44861	16.58472	287
+dekar	0	Dekar	449	-21.53333	21.93333	302
+dekatur	1	Decatur	3647	42.63433	-89.41155	326
+dekaturo	1	Decatur	3633	39.84031	-88.9548	486
+dekaturvill	1	Decaturville	3629	35.58424	-88.11948	294
+dekazvil	1	Decazeville	1027	44.56045	2.25091	386
+dekejter	1	Decatur	3633	39.84031	-88.9548	486
+	1	Decatur	3617	34.60593	-86.98334	474
+	1	Decatur	3632	33.77483	-84.29631	434
+	1	Decatur	3622	40.8306	-84.92913	398
+	1	Decatur	3618	33.23428	-97.58614	381
+	1	Decatur	3635	32.43903	-89.10839	326
+	1	Decatur	3630	36.33591	-94.46077	325
+	1	Decatur	3644	42.1081	-85.97446	325
+	1	Decatur	3629	35.51479	-84.79022	320
+dekejtur	1	Decatur	3633	39.84031	-88.9548	486
+	1	Decatur	3617	34.60593	-86.98334	474
+	1	Decatur	3632	33.77483	-84.29631	434
+	1	Decatur	3618	33.23428	-97.58614	381
+	1	Decatur	3630	36.33591	-94.46077	325
+	1	Decatur	3644	42.1081	-85.97446	325
+	1	Decatur	3629	35.51479	-84.79022	320
+dekeli	1	Dikili	3454	39.071	26.89017	415
+dekemehare	1	Dek’emhāre	945	15.07	39.0475	404
+dekemehre	1	Dek’emhāre	945	15.07	39.0475	404
+dekemhare	0	Dek’emhāre	945	15.07	39.0475	404
+dekernes	1	Dikirnis	915	31.08898	31.59478	500
+dekh e nou	1	Deh-e Now	38	34.74767	69.04784	100
+dekh e salakh	1	Deh-e Şalāḩ	46	35.69031	69.31511	100
+dekh e solokh	1	Deh-e Şalāḩ	46	35.69031	69.31511	100
+dekha atagia	1	Novyye Atagi	2794	43.13528	45.77306	394
+dekhai atafu	1	Atafu Village	3398	-8.54212	-172.51591	273
+dekhang	1	Dehang	623	28.3071	109.79668	341
+dekhdadi	1	Dehdādī	22	36.66319	66.99339	100
+dekhi	1	Dehī	41	35.95806	67.27998	100
+dekhivala maunt lavinija	1	Dehiwala-Mount Lavinia	1769	6.84019	79.87116	534
+dekhlorana	1	Dehlorān	1425	32.6941	47.2679	466
+dekhmazang	1	Qarghah’ī	43	34.55402	70.24292	100
+dekhradun	1	Dehradun	1381	30.32443	78.03392	572
+dekhradune	1	Dehradun	1381	30.32443	78.03392	572
+dekhtiari	1	Dekhtyari	3611	50.46341	30.41667	288
+dekhtjari	1	Dekhtyari	3611	50.46341	30.41667	288
+dekhtyari	0	Dekhtyari	3611	50.46341	30.41667	288
+dekhu	1	Dehu	1369	18.71851	73.76635	379
+deki kouadiokro	0	Déki-Kouadiokro	573	7.17284	-4.13461	330
+dekidder	1	DeRidder	3625	30.84631	-93.28905	404
+dekikadiakro	1	Déki-Kouadiokro	573	7.17284	-4.13461	330
+dekina	0	Dekina	2387	7.68967	7.0438	404
+dekmetepe	1	Dökmetepe	3499	40.31224	36.2918	100
+dekoa	0	Dekoa	515	6.32229	19.07922	429
+dekok	1	Kumlu	3465	37.17216	40.73568	311
+dekokaha	0	Dékokaha	571	9.65468	-5.17971	322
+dekordova	1	DeCordova	3618	32.42986	-97.69503	346
+dekoua	1	Dekoa	515	6.32229	19.07922	429
+dekoungbe	1	Dépingo	575	8.55144	-3.56969	302
+dekreta	0	Dékréta	567	7.5258	-5.56895	303
+dekstehr	1	Dexter	3643	45.02395	-69.28977	334
+dekster	1	Dexter	3634	36.79589	-89.95787	390
+	1	Dexter	3644	42.33834	-83.88954	361
+	1	Dexter	3643	45.02395	-69.28977	334
+	1	Dexter	3657	33.19733	-104.37302	311
+	1	Dexter	3645	44.00784	-76.04437	304
+deksto de viktorija	1	Déxtho de Victoria	2273	20.32528	-99.02389	316
+dekvinsi	1	DeQuincy	3625	30.45048	-93.43322	350
+del	1	Delhi	1393	28.65195	77.23149	704
+	1	Delle	1025	47.50797	6.99975	379
+del aceral	2	Villanueva del Aceral	959	41.04095	-4.85419	224
+del aeropuerto	2	Colinas del Aeropuerto	2276	25.81705	-100.10258	358
+del agua	2	Villaveza del Agua	959	41.91922	-5.67871	243
+	2	Tubilla del Agua	959	42.70932	-3.80116	238
+del agua caliente	2	San Luis del Agua Caliente	2288	20.38223	-102.82404	305
+del aguila	2	Piedra del Águila	123	-40.04848	-70.07502	353
+	2	Banderas del Águila	2292	23.92554	-105.34103	311
+	2	Algarrobo del Águila	127	-36.40053	-67.14457	270
+del aire	0	Del Aire	3656	33.91613	-118.36952	400
+	2	Tenango del Aire	2269	19.15774	-98.85687	377
+	2	Cerro del Aire	2275	16.11012	-97.20438	319
+del ala	2	Villar del Ala	959	41.91638	-2.56651	181
+del alamo	2	Campestre Villas del Álamo	2273	20.10167	-98.70722	379
+	2	Privada del Álamo	2273	20.09833	-98.70028	310
+	2	Narrillos del Álamo	959	40.56673	-5.46584	216
+del alberche	2	San Martín de la Vega del Alberche	959	40.43053	-5.155	240
+del alcor	2	Mairena del Alcor	947	37.37301	-5.74951	431
+	2	El Viso del Alcor	947	37.39106	-5.71993	428
+	2	Villalba del Alcor	947	37.39731	-6.47461	353
+	2	Santa Cecilia del Alcor	959	41.93227	-4.65546	220
+del alcoy	2	Muro del Alcoy	949	38.7812	-0.43608	390
+del alfambra	2	Perales del Alfambra	956	40.63383	-1.00181	250
+	2	Aguilar del Alfambra	956	40.59027	-0.79589	194
+del aljarafe	2	Mairena del Aljarafe	947	37.34461	-6.06391	466
+	2	Huévar del Aljarafe	947	37.35517	-6.27735	353
+	2	Albaida del Aljarafe	947	37.42354	-6.16675	336
+del almanzora	2	Cuevas del Almanzora	947	37.29678	-1.88218	412
+del alto	2	San José del Alto	2496	-5.46506	-79.01759	100
+del angel	2	Puerta del Angel	963	40.40969	-3.73181	434
+del arenal	2	San Miguel del Arenal	2286	20.99083	-101.48556	310
+del ariscal	2	Villanueva del Ariscal	947	37.39623	-6.14077	374
+del arroyo	2	Colmenar del Arroyo	963	40.41897	-4.19845	307
+	2	San Miguel del Arroyo	959	41.44328	-4.4599	290
+	2	San Pedro del Arroyo	959	40.80213	-4.87075	271
+	2	Canalejas del Arroyo	951	40.3685	-2.49408	261
+	2	Serradilla del Arroyo	959	40.52133	-6.36008	260
+	2	Santa Eufemia del Arroyo	959	41.89505	-5.26575	217
+	2	Pelayos del Arroyo	959	41.05086	-3.94104	186
+	2	Arandilla del Arroyo	951	40.51056	-2.38355	166
+del arzobispo	2	Villanueva del Arzobispo	947	38.16842	-3.00742	394
+	2	Villar del Arzobispo	949	39.73333	-0.81667	356
+	2	Albalate del Arzobispo	956	41.12173	-0.51142	334
+	2	El Puente del Arzobispo	951	39.80174	-5.17178	317
+	2	Palacios del Arzobispo	959	41.16655	-5.88933	231
+del astillero	2	La Venta del Astillero	2288	20.72652	-103.54632	375
+	2	Santa Cruz del Astillero	2288	20.74661	-103.64281	341
+del barco	2	Soto del Barco	965	43.53288	-6.06984	361
+	2	Barcial del Barco	959	41.93353	-5.66268	250
+	2	Santa Eufemia del Barco	959	41.67808	-5.89831	245
+	2	Manzanal del Barco	959	41.63501	-5.94671	231
+	2	Nava del Barco	959	40.29321	-5.54022	216
+del barro	2	Gejuelo del Barro	959	41.07633	-6.12332	178
+del battista	2	Villanova del Battista	1461	41.11897	15.15839	305
+del bayo guatemala	2	Nueva División del Bayo (Guatemala)	2281	17.84	-92.48889	321
+del beal	2	Llano del Beal	950	37.62394	-0.83611	311
+del becerro	2	Cuevas del Becerro	947	36.87537	-5.04488	327
+del benaco	2	San Felice del Benaco	1466	45.58276	10.5538	349
+	2	Torri del Benaco	1462	45.61013	10.68669	339
+del bermejo	2	Concepción del Bermejo	121	-26.60036	-60.94624	377
+del berro	2	Fuente del Berro	963	40.42478	-3.66379	402
+del berrocal	2	Santa María del Berrocal	959	40.50845	-5.40483	272
+del bianco	2	Sant'Agata del Bianco	1456	38.09242	16.08251	281
+	2	Caraffa del Bianco	1456	38.09259	16.08766	272
+del bierzo	2	Villafranca del Bierzo	959	42.60601	-6.81069	357
+	2	Torre del Bierzo	959	42.60769	-6.36675	342
+	2	Priaranza del Bierzo	959	42.50978	-6.67017	293
+	2	Berlanga del Bierzo	959	42.73104	-6.60565	263
+del biferno	2	Castellino del Biferno	1473	41.7016	14.73179	277
+del boix	2	Castellfollit del Boix	964	41.66667	1.7	100
+del boqueron	2	San José del Boquerón	1218	15.51856	-87.89786	316
+del borrego norias	2	Noria del Borrego (Norias)	2298	22.28722	-102.04194	308
+del bosco	2	Sommariva del Bosco	1467	44.77257	7.78177	376
+	2	Villa del Bosco	1467	45.61669	8.27776	249
+del bosque	2	Isla del Bosque	2291	22.73306	-105.84556	377
+	2	Fraccionamiento Hacienda del Bosque	2269	19.72667	-98.96861	330
+	2	Rinconadas del Bosque	2286	20.08528	-101.19833	302
+del buaraje	2	Santa María del Buaraje	2287	27.30259	-109.80213	302
+del buey	2	Cabeza del Buey	948	38.72227	-5.21946	375
+	2	Villar del Buey	959	41.33024	-6.18935	290
+del burgo	2	Torre del Burgo	951	40.79176	-3.07723	212
+del caballo	2	Cabeza del Caballo	959	41.12982	-6.55742	266
+del cabo	2	San José del Cabo	2297	23.05406	-109.70367	513
+del cabriel	2	Villargordo del Cabriel	949	39.53333	-1.43333	286
+del cafe	2	Ixhuatlán del Café	2271	19.05118	-96.98391	382
+del caguan	2	San Vicente del Caguán	658	2.12172	-74.76614	100
+del cairo	2	Pieve del Cairo	1466	45.0492	8.80322	326
+del cajon	2	Barrio del Cajón	2269	19.39139	-99.65806	310
+del cala	2	Santa Olalla del Cala	947	37.9	-6.21667	100
+del caliche el caliche	2	San José del Caliche (El Caliche)	2288	21.12528	-101.93	306
+del cami	2	Vilanova del Camí	964	41.57165	1.63751	410
+	2	Santa Maria del Camí	953	39.65111	2.77317	378
+del camino	2	Valverde del Camino	947	37.57511	-6.75432	411
+	2	Aldeanueva del Camino	948	40.2598	-5.92886	294
+	2	Boadilla del Camino	959	42.25934	-4.34525	223
+	2	Redecilla del Camino	959	42.43804	-3.06547	218
+	2	Celada del Camino	959	42.26359	-3.93362	205
+	2	Hornillos del Camino	959	42.33863	-3.9256	190
+	2	Espinosa del Camino	959	42.4059	-3.28019	165
+del camp	2	Mont-roig del Camp	964	41.08675	0.95925	411
+	2	La Selva del Camp	964	41.21484	1.13883	368
+	2	les Borges del Camp	964	41.16667	1.01667	327
+	2	Cabra del Camp	964	41.4	1.28333	100
+del campanario	2	Geovillas Laureles del Campanario	2288	21.33056	-101.92361	325
+del campillo	0	Del Campillo	128	-34.37591	-64.49649	350
+	2	Villanueva del Campillo	959	40.57646	-5.18002	224
+del campo	2	Mejorada del Campo	963	40.39283	-3.48194	435
+	2	Medina del Campo	959	41.31239	-4.91413	433
+	2	Torre del Campo	947	37.77051	-3.89731	417
+	2	Villa del Campo	2293	32.5075	-116.73833	414
+	2	Cabanillas del Campo	951	40.63376	-3.22937	386
+	2	Almodóvar del Campo	951	38.70936	-4.17908	384
+	2	Ceglie del Campo	1460	41.05	16.86667	370
+	2	Estanislao del Campo	120	-25.05358	-60.09066	361
+	2	Paterna del Campo	947	37.41948	-6.40248	356
+	2	Monreal del Campo	956	40.788	-1.35541	338
+	2	Escacena del Campo	947	37.40837	-6.3887	334
+	2	Cuevas del Campo	947	37.60755	-2.92938	331
+	2	Villas del Campo	2269	19.18028	-99.61222	323
+	2	Villanueva del Campo	959	41.98492	-5.4066	303
+	2	Uleila del Campo	947	37.1846	-2.20491	298
+	2	Palomares del Campo	951	39.94664	-2.59776	297
+	2	Santa María del Campo	959	42.13304	-3.97283	284
+	2	Castilleja del Campo	947	37.38627	-6.33443	281
+	2	Villa del Campo	948	40.14223	-6.42679	280
+	2	Torrijo del Campo	956	40.82575	-1.33766	274
+	2	Bobadilla del Campo	959	41.20432	-5.02294	259
+	2	Villafranca del Campo	956	40.69545	-1.34722	257
+	2	Torrubia del Campo	951	39.89749	-2.96133	254
+	2	Santiago del Campo	948	39.6284	-6.36362	252
+	2	Torremocha del Campo	951	40.97819	-2.61881	242
+	2	Revilla del Campo	959	42.21081	-3.54289	220
+	2	Herguijuela del Campo	959	40.63102	-5.86398	210
+	2	Pozuel del Campo	956	40.77125	-1.50575	208
+	2	Villahermosa del Campo	956	41.10942	-1.24692	207
+	2	Villarroya del Campo	956	41.14309	-1.32416	196
+	2	Redecilla del Campo	959	42.46675	-3.11531	195
+	2	Cabrejas del Campo	959	41.68096	-2.26964	194
+	2	Cubillo del Campo	959	42.16854	-3.61025	192
+	2	Hinojosa del Campo	959	41.73844	-2.09946	170
+	2	Villar del Campo	959	41.78881	-2.14955	166
+	2	Pinilla del Campo	959	41.71691	-2.0835	149
+del campo rus	2	Santa María del Campo Rus	951	39.55942	-2.42306	289
+del canavate	2	Atalaya del Cañavate	951	39.51864	-2.25175	210
+del canje	2	Acuitzio del Canje	2294	19.49639	-101.33294	383
+del cano	2	Rincón del Cano	2286	21.05927	-100.24141	313
+	2	Aldea del Cano	948	39.28874	-6.31806	288
+del cantone	2	Isola del Cantone	1465	44.64783	8.95746	298
+del capo	2	Gagliano del Capo	1460	39.84323	18.36962	370
+	2	Acquarica del Capo	1460	39.90979	18.2468	368
+	2	Castrignano del Capo	1460	39.8328	18.35087	353
+	2	Cittadella del Capo	1456	39.55932	15.87602	307
+del carbon	2	Villa del Carbón	2269	19.72792	-99.46359	394
+del cardinale	2	Mugnano del Cardinale	1461	40.94248	14.6361	373
+del carmen	0	Del Carmen	2549	15.00544	120.53412	361
+	1	Del Carmen – Surigao del Norte	2561	9.86944	125.96972	363
+	2	Ciudad del Carmen	2284	18.64592	-91.82991	528
+	2	Playa del Carmen	2279	20.6274	-87.07987	518
+	2	Puerto del Carmen	952	28.92313	-13.66579	448
+	2	Pijiño del Carmen	663	9.32908	-74.45302	404
+	2	Alto del Carmen	590	-28.75946	-70.48651	370
+	2	Calvario del Carmen	2269	19.63614	-100.01044	361
+	2	Villa del Carmen	3670	-33.23943	-56.00936	343
+	2	San Nicolás del Cármen	2286	21.27405	-100.55032	319
+	2	La Estancia de San José del Carmen	2286	20.29603	-100.8605	309
+	2	El Salvador (Ranchito San José del Carmen)	2286	20.2875	-100.87722	308
+	2	El Carmen (El Desierto del Carmen)	2269	18.92028	-99.55667	302
+	2	El Porvenir del Carmen	875	-4.54671	-79.03472	100
+del carmen surigao del norte	0	Del Carmen – Surigao del Norte	2561	9.86944	125.96972	363
+del carretto	2	Alessandria del Carretto	1456	39.95874	16.37963	273
+del carrizal	2	Brisas del Carrizal	2281	18.01556	-92.97083	332
+	2	Torres del Carrizal	959	41.61701	-5.67173	271
+	2	Cerecinos del Carrizal	959	41.68384	-5.65303	222
+del castanar	2	Casas del Castañar	948	40.10785	-5.90509	283
+	2	Miranda del Castañar	959	40.48448	-5.99581	275
+	2	San Martín del Castañar	959	40.52264	-6.06387	245
+del castello	2	Monasterolo del Castello	1466	45.76319	9.93166	298
+del castillo	2	San José del Castillo	2288	20.51167	-103.23689	459
+	2	Montealegre del Castillo	951	38.78856	-1.32722	337
+	2	La Laguna y Monte del Castillo	2271	18.98334	-96.07806	329
+	2	Quintana del Castillo	959	42.65987	-6.04978	301
+	2	Cabañas del Castillo	948	39.54804	-5.51203	272
+	2	Narros del Castillo	959	40.85869	-5.0601	234
+	2	Langa del Castillo	956	41.212	-1.3985	227
+	2	Itero del Castillo	959	42.28988	-4.24441	206
+	2	Piqueras del Castillo	951	39.71667	-2.06667	196
+	2	Monteagudo del Castillo	956	40.45656	-0.81781	190
+	2	Torrubia del Castillo	951	39.65852	-2.31171	169
+	2	Robres del Castillo	961	42.27593	-2.29245	169
+del castillo castillo viejo	2	Hacienda Vieja del Castillo (Castillo Viejo)	2288	20.54	-103.24417	328
+del cauca	2	San Jacinto del Cauca	646	8.24976	-74.72079	100
+del caudillo	2	Alberche del Caudillo	951	39.91061	-4.92992	323
+del cedro	2	Quinta del Cedro	2293	32.4375	-117.06583	376
+	2	Santa Maria del Cedro	1456	39.7462	15.83638	318
+del cengio	2	Cogollo del Cengio	1462	45.78397	11.42527	349
+del centauro del norte	2	San Juan del Rio del Centauro del Norte	2292	24.77824	-104.45833	347
+del centro	2	San Miguel del Centro	2269	19.72067	-100.10875	324
+del cerril	2	El Encanto del Cerril	2272	18.93194	-98.42556	334
+del cerrillo	2	Barrio de Centro del Cerrillo	2269	19.53694	-99.95417	334
+del cerrito	2	San Diego del Cerrito	2269	19.50866	-100.00732	338
+	2	Sección del Cerrito	2269	19.55889	-99.67833	305
+del cerrito de camargo	2	San José del Cerrito de Camargo	2286	20.41917	-101.04222	330
+del cerro	2	Burguillos del Cerro	948	38.38008	-6.59037	350
+	2	Santa Marta del Cerro	959	41.21843	-3.68582	180
+	2	Huérmeces del Cerro	951	41.05332	-2.79711	179
+	2	Valdelagua del Cerro	959	41.88825	-2.11538	140
+del cesar	2	San Juan del Cesar	656	10.77107	-73.00314	460
+	2	Manaure Balcón del Cesar	659	10.39278	-73.0325	397
+del chaco sub urbano	2	Villa Choferes del Chaco Sub-urbano	2719	-22.47246	-60.05325	100
+del chaira	2	Cartagena del Chairá	658	1.33488	-74.84289	388
+del chanar	2	San Francisco del Chañar	128	-29.7883	-63.94411	332
+del chico	2	Mineral del Chico	2273	20.21498	-98.73097	269
+del chienti	2	Belforte del Chienti	1472	43.16426	13.24323	319
+del cid	2	Monforte del Cid	949	38.38027	-0.7285	378
+	2	Villafranca del Cid	949	40.42885	-0.25775	335
+	2	Lucena del Cid	949	40.13333	-0.28333	319
+	2	La Iglesuela del Cid	956	40.48312	-0.31938	272
+	2	Santa Gadea del Cid	959	42.71531	-3.05885	225
+del cimone	2	Tonezza del Cimone	1462	45.85889	11.34592	221
+del cipres	2	San Antonio del Cipres	2289	22.93857	-102.4871	352
+del city	0	Del City	3638	35.44201	-97.44087	434
+del clot	2	el Camp de l'Arpa del Clot	964	41.41204	2.18247	428
+del cobo	2	Villar del Cobo	956	40.39475	-1.67332	237
+del cobre	2	Santa Clara del Cobre	2294	19.40664	-101.63991	416
+del coca	2	San Sebastián del Coca	885	-0.33909	-77.00571	100
+del coco	2	Quintanilla del Coco	959	41.98333	-3.51667	206
+del codonal	2	Aldeanueva del Codonal	959	41.08236	-4.54369	230
+	2	Aldehuela del Codonal	959	41.05504	-4.53863	100
+del codorno	2	Vega del Codorno	951	40.42457	-1.91312	100
+del cofre	2	Laguna del Cofre	2274	15.6279	-92.64174	303
+del col di lana	2	Livinallongo del Col di Lana	1462	46.48162	11.95399	315
+del collado	2	Santiago del Collado	959	40.43326	-5.35631	243
+	2	Hoyos del Collado	959	40.35945	-5.20027	168
+del colle	2	Gioia del Colle	1460	40.79968	16.92298	438
+	2	Palo del Colle	1460	41.05562	16.70321	432
+	2	Capriano del Colle	1466	45.47478	10.13227	363
+	2	Pie' del Colle	1472	43.02984	13.17535	167
+del collio	2	San Floriano del Collio	1464	45.98088	13.58875	249
+	2	Dolegna del Collio	1464	46.03094	13.47885	178
+del compromiso	2	El Llano del Compromiso	2269	19.25472	-99.47917	307
+del compte	2	Torre del Compte	956	40.93625	0.10934	225
+del comun	2	Huesa del Común	956	41.01053	-0.91882	207
+del condado	2	Bollullos par del Condado	947	37.34127	-6.5397	415
+	2	La Palma del Condado	947	37.38605	-6.55231	403
+	2	Cedillo del Condado	951	40.1126	-3.92127	332
+del conde	2	Villanueva del Conde	959	40.51039	-6.0121	237
+	2	Coruña del Conde	959	41.76566	-3.39059	223
+del congosto	2	Puente del Congosto	959	40.49041	-5.52628	245
+	2	San Andrés del Congosto	951	40.99775	-3.02423	195
+del conlara	2	Santa Rosa del Conlara	133	-32.3428	-65.20506	365
+del conte	2	Villa del Conte	1462	45.58475	11.85942	337
+del copal	2	Ex-Hacienda del Copal	2286	20.74083	-101.33528	316
+del cordero	2	San Luis del Cordero	2292	25.41688	-104.27842	320
+del corral	2	General Juan José Baz (San José del Corral)	2271	18.82167	-96.81806	306
+del correo	2	Paso del Correo	2271	20.31515	-97.2721	309
+del coto	2	Calzada del Coto	959	42.38613	-5.07809	247
+del cotorro	2	Vedado del Cotorro	684	23.05	-82.25	457
+del coyote	2	San Antonio del Coyote	2285	25.69682	-103.28436	395
+del cuatro	2	La Unión del Cuatro	2288	20.52989	-103.36978	359
+	2	Copándaro (Copándaro del Cuatro)	2294	19.90057	-101.65945	317
+del cuende	2	Albaladejo del Cuende	951	39.80684	-2.22903	259
+del cuervo	2	Mota del Cuervo	951	39.50189	-2.86994	378
+del diavolo	2	Casa del Diavolo	1475	43.18762	12.44923	313
+del dique	2	Villa del Dique	128	-32.17628	-64.45694	345
+del dosso	2	San Giovanni del Dosso	1466	44.96627	11.08114	294
+del ducado	2	Anquela del Ducado	951	40.97084	-2.13066	199
+del duque	2	Hinojosa del Duque	947	38.50057	-5.14651	388
+	2	Herrera del Duque	948	39.1684	-5.05049	356
+	2	Villanueva del Duque	947	38.38333	-5	323
+del eden	2	Jardines del Edén	2288	20.5325	-103.36278	327
+del ehjr	1	Del Aire	3656	33.91613	-118.36952	400
+del eje	2	Cruz del Eje	128	-30.72644	-64.80387	445
+del ejido	2	Bajos del Ejido	2270	16.96096	-99.97051	379
+	2	Colonia el Mirador (Llano del Ejido)	2294	19.67583	-100.55361	302
+del encinal	2	Maravatío del Encinal	2286	20.20536	-100.96538	353
+del er	1	Del Aire	3656	33.91613	-118.36952	400
+del espino	2	Alto del Espino	2480	8.8472	-79.84105	327
+	2	Agua del Espino	2275	16.59095	-96.80204	304
+	2	San Pedro del Espino	2479	8.13868	-81.08205	275
+	2	Hoyos del Espino	959	40.35623	-5.17505	267
+del espiritu santo	2	La Paloma del Espíritu Santo	2709	-24.12957	-54.61376	364
+	2	Tamazulápam del Espíritu Santo	2275	17.055	-96.06528	345
+	2	El Valle del Espíritu Santo	3708	10.98325	-63.88346	100
+del estado	2	San Juan del Estado	2275	17.27401	-96.79945	341
+del este	2	Ciudad del Este	2718	-25.5036	-54.65067	548
+	2	Punta del Este	3685	-34.94747	-54.93382	397
+	2	Costa del Este	114	-36.61122	-56.69327	384
+del esteras	2	Valdemanco del Esteras	951	38.93858	-4.8292	100
+del estero	2	Santiago del Estero	130	-27.80047	-64.26285	540
+del estrecho	2	San Antonio del Estrecho	2493	-2.45012	-72.66896	390
+del extremo	2	Solanillos del Extremo	951	40.75088	-2.69799	211
+del fersina	2	Palù del Fersina	1468	46.12951	11.35088	231
+del fragua	2	San José del Fragua	658	1.33196	-75.97409	100
+del fresno	2	Villanueva del Fresno	948	38.376	-7.16753	356
+	2	Ribera del Fresno	948	38.55177	-6.23768	352
+	2	Valverde del Fresno	948	40.2221	-6.87848	341
+	2	Aldea del Fresno	963	40.3236	-4.20319	330
+	2	Málaga del Fresno	951	40.7874	-3.24465	231
+del friuli	2	Cervignano del Friuli	1464	45.82082	13.33929	409
+	2	Cividale del Friuli	1464	46.09019	13.42861	397
+	2	San Daniele del Friuli	1464	46.15714	13.00726	383
+	2	Aiello del Friuli	1464	45.87276	13.36038	334
+	2	Pozzuolo del Friuli	1464	45.98517	13.19724	323
+	2	Capriva del Friuli	1464	45.94093	13.51422	323
+	2	Mariano del Friuli	1464	45.91509	13.45947	311
+del fuerte	2	Vigía del Fuerte	644	6.58933	-76.89599	375
+del galdo santangelo	2	Piazza del Galdo-Sant'Angelo	1461	40.7739	14.71696	376
+del gallego	0	Del Gallego	2559	13.9223	122.5954	361
+del gallo	2	San Pedro del Gallo	2292	25.56513	-104.29272	281
+del garda	2	Desenzano del Garda	1466	45.47127	10.53559	436
+	2	Riva del Garda	1468	45.88577	10.84117	424
+	2	Peschiera del Garda	1462	45.43912	10.68614	389
+	2	Castelnuovo del Garda	1462	45.43878	10.75978	373
+	2	Manerba del Garda	1466	45.54988	10.55228	358
+	2	Moniga del Garda	1466	45.52665	10.53728	337
+	2	Polpenazze del Garda	1466	45.55118	10.50488	316
+del gargano	2	Vico del Gargano	1460	41.89661	15.95682	386
+del garigliano	2	Sant'Andrea del Garigliano	1469	41.36868	13.84198	272
+del gatto	2	Osteria del Gatto	1475	43.28504	12.74504	315
+del genovesi	2	Castiglione del Genovesi	1461	40.72367	14.84796	309
+del ghebbo canton	2	Villanova del Ghebbo Canton	1462	45.05933	11.64314	321
+del giglio	2	Isola del Giglio	1470	42.35791	10.90724	315
+del giudice	2	Castel del Giudice	1473	41.85488	14.23155	250
+del golfo	2	Castellammare del Golfo	1458	38.02653	12.88183	412
+	2	San José del Golfo	1143	14.76414	-90.37228	369
+	2	Riccò del Golfo	1465	44.1541	9.76414	303
+	2	San Antonio del Golfo	3717	10.44198	-63.78874	100
+del gran sasso ditalia	2	Isola del Gran Sasso d'Italia	1471	42.50324	13.65721	334
+del grappa	2	Bassano del Grappa	1462	45.76656	11.72739	458
+	2	Borso del Grappa	1462	45.81025	11.77367	365
+	2	Crespano del Grappa	1462	45.82793	11.83358	364
+	2	Pove del Grappa	1462	45.7982	11.7299	348
+	2	Paderno del Grappa	1462	45.8286	11.8577	330
+	2	Seren del Grappa	1462	45.99594	11.85624	320
+	2	Cismon del Grappa	1462	45.92026	11.72816	278
+del greco	2	Torre del Greco	1461	40.78931	14.36806	493
+	2	Roccaforte del Greco	1456	38.04751	15.89198	272
+del grijalva	2	Jardínes del Grijalva	2274	16.72847	-93.03463	346
+	2	Paraíso del Grijalva	2274	16.22576	-92.64318	329
+	2	Nuevo Juan del Grijalva	2274	17.42722	-93.37222	321
+	2	Juan del Grijalva	2274	16.72806	-92.9775	316
+del guadalimar	2	Sorihuela del Guadalimar	947	38.24062	-3.0536	309
+del guadalix	2	San Agustín del Guadalix	963	40.67882	-3.61639	412
+del guaira	2	Salto del Guairá	2709	-24.0633	-54.30763	387
+del guamuez	2	Valle del Guamuez	657	0.4525	-76.91917	400
+del guasimo	2	La Boca del Guásimo	2485	9.05829	-80.33142	100
+del guaviare	2	San José del Guaviare	672	2.56799	-72.63972	472
+del hierro	2	Cueva del Hierro	951	40.58258	-2.03612	178
+del hongo	2	Cereso del Hongo	2293	32.48417	-116.25056	363
+del hoyo	2	Poyales del Hoyo	959	40.17254	-5.16597	280
+	2	Cañada del Hoyo	951	39.96667	-1.9	252
+	2	Barchín del Hoyo	951	39.66667	-2.06667	210
+del hueso	2	Llano de las Flores (Barrio del Hueso)	2269	19.43583	-99.3225	302
+del humo	2	Villar del Humo	951	39.86667	-1.63333	256
+del huracan	2	Mesa del Huracán	2290	29.66762	-108.25098	305
+del idolo	2	Estero del Ídolo	2271	20.89022	-97.65877	358
+del inca	2	Los Baños del Inca	2496	-7.16382	-78.46484	100
+del indio	2	Pampa del Indio	121	-26.04982	-59.93728	406
+del infantado	2	Villar del Infantado	951	40.45514	-2.47905	178
+del infierno	2	Pampa del Infierno	121	-26.50353	-61.17654	391
+del ingles	2	Playa del Ingles	952	27.7567	-15.5787	423
+del invierno	2	Santa María del Invierno	959	42.44288	-3.43782	190
+del islote	2	Santa Cruz del Islote	646	9.78594	-75.85899	310
+del jaguey	2	San José del Jagüey	2283	20.73722	-99.92444	324
+del jubera	2	Lagunilla del Jubera	961	42.33414	-2.32117	277
+del jucar	2	Alcalá del Júcar	951	39.19313	-1.43017	315
+	2	Villagordo del Júcar	951	39.3	-2.06667	305
+del karmen	1	Del Carmen – Surigao del Norte	2561	9.86944	125.96972	363
+del lago	2	Castiglione del Lago	1475	43.12457	12.03982	373
+	2	Doberdò del Lago	1464	45.84444	13.53908	295
+	2	San Martino del Lago	1466	45.07243	10.31568	252
+	2	Tubilla del Lago	959	41.80154	-3.58625	225
+del lago maggiore	2	Pino sulla Sponda del Lago Maggiore	1466	46.10078	8.73873	241
+del lago puccini	2	Torre del Lago Puccini	1470	43.82887	10.28912	405
+del lario	2	Mandello del Lario	1466	45.92199	9.31974	401
+	2	Pianello del Lario	1466	46.10279	9.27694	302
+del lazio	2	San Vittore del Lazio	1469	41.46212	13.93367	298
+del libertador general san martin	2	Ciudad del Libertador General San Martín	114	-34.57789	-58.53864	100
+del limon	2	La Plaza del Limón	2294	20.1344	-102.43214	328
+del liri	2	Isola del Liri	1469	41.68678	13.59679	403
+del liro	2	Dosso del Liro	1466	46.16399	9.27294	245
+del llanito	2	San Juan del Llanito	2286	20.51289	-100.54066	357
+	2	Rancho Nuevo del Llanito	2286	20.82361	-101.36861	301
+del llano	2	Canto del Llano	2479	8.12307	-80.96422	390
+	2	San Bartolo del Llano	2269	19.59052	-99.74137	379
+	2	Potrero del Llano	2271	21.07268	-97.73299	365
+	2	Santa María del Llano	2269	19.63444	-99.725	361
+	2	Estancia del Llano	2286	20.51093	-100.72672	327
+	2	Puerta del Llano	2288	20.78528	-103.46139	309
+	2	Villagarcía del Llano	951	39.31667	-1.83333	298
+	2	Cervera del Llano	951	39.78312	-2.42019	248
+	2	Serradilla del Llano	959	40.49996	-6.35701	236
+	2	Monreal del Llano	951	39.56888	-2.76046	192
+del llano san isidro	2	San Bartolo del Llano (San Isidro)	2269	19.30528	-99.8275	337
+del lozoya	2	Buitrago del Lozoya	963	40.9909	-3.63365	326
+	2	Villavieja del Lozoya	963	41.00396	-3.6687	232
+	2	Berzosa del Lozoya	963	40.9732	-3.52009	229
+del macho	2	Paso del Macho	2271	18.97098	-96.72419	413
+del madera	2	Paterna del Madera	951	38.59751	-2.34421	268
+del madrono	2	Navas del Madroño	948	39.6229	-6.6526	318
+del maestrazgo	2	Vistabella del Maestrazgo	949	40.29617	-0.29435	263
+	2	Zorita del Maestrazgo	949	40.72817	-0.16667	215
+del maestre	2	Fuente del Maestre	948	38.52656	-6.44782	383
+	2	Puebla del Maestre	948	38.08333	-6.08333	291
+	2	Cervera del Maestre	949	40.45366	0.27659	280
+	2	Ares del Maestre	949	40.45675	-0.13267	237
+del magisterio tulancinguense	2	Fraccionamiento del Magisterio Tulancinguense	2273	20.07639	-98.39972	312
+del maguey fraccionamiento	2	Vistas del Maguey [Fraccionamiento]	2288	20.52806	-102.52333	358
+del mais	1	Ciudad del Maíz	2268	22.40187	-99.60468	402
+del maiz	2	Ciudad del Maíz	2268	22.40187	-99.60468	402
+	2	San Agustín del Maíz	2294	19.89872	-101.1653	324
+del maiz uno	2	Arroyo del Maíz Uno	2271	20.53667	-97.41528	351
+del majano	2	Valverde del Majano	959	40.95689	-4.23468	278
+del mangano	2	Torre del Mangano	1466	45.25208	9.13042	351
+del mante	2	Laguna del Mante	2268	22.21954	-98.98758	331
+del manzano	2	Salinas del Manzano	951	40.08333	-1.55	207
+del mar	0	Del Mar	3656	32.95949	-117.26531	364
+	2	Viña del Mar	586	-33.02457	-71.55183	552
+	2	Boca Del Mar	3621	26.34508	-80.14671	438
+	2	Torre del Mar	947	36.742	-4.09291	434
+	2	Santa Clara del Mar	114	-37.83438	-57.50749	422
+	2	Rio Del Mar	3656	36.96828	-121.90023	397
+	2	Oropesa del Mar	949	40.09134	0.14115	395
+	2	San Mateo del Mar	2275	16.21113	-94.98178	376
+	2	San Francisco del Mar	2275	16.33987	-94.51529	368
+	2	San Dionisio del Mar	2275	16.32371	-94.7583	350
+del mar menor	2	La Manga del Mar Menor	950	37.64129	-0.71651	400
+del mar viejo	2	San Francisco del Mar Viejo	2275	16.23185	-94.63297	361
+del marco	2	Quintana del Marco	959	42.2067	-5.8503	271
+del maria	2	Colón Eloy del María	874	1.0192	-78.90993	100
+del marques	2	Santa María Jalapa del Marqués	2275	16.43993	-95.44374	395
+	2	Las Navas del Marqués	959	40.60244	-4.33449	370
+	2	Viso del Marqués	951	38.52208	-3.56348	347
+	2	Paseos del Marqués	2283	20.60389	-100.24028	313
+	2	Mota del Marqués	959	41.63247	-5.17681	263
+del marquesado	2	Jérez del Marquesado	947	37.18382	-3.15961	303
+	2	Almonacid del Marquesado	951	39.82344	-2.7677	273
+	2	Huerta del Marquesado	951	40.15	-1.68333	239
+	2	Villalgordo del Marquesado	951	39.68245	-2.50885	209
+	2	Laguna del Marquesado	951	40.17749	-1.67167	192
+del massico	2	Falciano del Massico	1461	41.16271	13.94812	356
+del matese	2	Castello del Matese	1461	41.36672	14.37773	314
+del medio	2	Rodeo del Medio	132	-32.99487	-68.68597	427
+	2	Zaza del Medio	681	21.99707	-79.36678	394
+	2	Arroyo del Medio	116	-27.69748	-55.40376	333
+	2	Barda del Medio	131	-38.72566	-68.15395	321
+del mela	2	Santa Lucia del Mela	1458	38.14408	15.28055	361
+	2	Pace del Mela	1458	38.17997	15.30629	353
+	2	San Filippo del Mela	1458	38.17007	15.27338	330
+del mella	2	Pavone del Mella	1466	45.30147	10.20984	343
+del mercado	2	Barbadillo del Mercado	959	42.03858	-3.35669	225
+del mezquital	2	San Francisco del Mezquital	2292	23.47335	-104.39589	324
+del mezquitillo	2	Barrio de Guadalupe del Mezquitillo	2286	20.94417	-101.80083	304
+del milagro	2	Cruz del Milagro	2271	17.90833	-95.01083	332
+	2	San Miguel del Milagro	2282	19.24123	-98.33352	305
+del miron	2	Collado del Mirón	959	40.55307	-5.35398	186
+del molar	2	San Esteban del Molar	959	41.93717	-5.55158	225
+	2	Quintanilla del Molar	959	41.98935	-5.44928	198
+del molinillo	2	San Juan del Molinillo	959	40.45909	-4.81711	251
+del molise	2	Sessano del Molise	1473	41.63926	14.32779	286
+	2	San Felice del Molise	1473	41.89	14.70088	277
+	2	Pettoranello del Molise	1473	41.57331	14.27839	256
+	2	Santa Maria del Molise	1473	41.55285	14.36762	241
+del molle	2	Pozo del Molle	128	-32.02127	-62.91931	374
+del mombuey	2	Valencia del Mombuey	948	38.24243	-7.11965	291
+del mont forest	1	Del Monte Forest	3656	36.58635	-121.94746	366
+del monte	0	Del Monte	2557	14.6418	121.0177	404
+	0	Del Monte	2551	7.72583	123.00806	335
+	2	San Jose del Monte	2549	14.81389	121.04528	555
+	2	Boadilla del Monte	963	40.405	-3.87835	472
+	2	Jesús del Monte	2269	19.375	-99.29444	436
+	2	San Miguel del Monte	114	-35.43922	-58.80741	434
+	2	Mineral del Monte	2273	20.13896	-98.67473	404
+	2	San Antonio del Monte	3257	13.71639	-89.73833	396
+	2	Capilla del Monte	128	-30.8607	-64.52531	396
+	2	Santa Cruz del Monte	2269	19.76702	-99.22867	383
+	2	Grumello del Monte	1466	45.63535	9.87526	380
+	2	Santa Catarina del Monte	2269	19.48808	-98.77643	375
+	2	Boca del Monte	2271	19.15394	-96.83538	369	Comapa
+	2	Jesús del Monte	2294	19.65179	-101.1519	362
+	2	Casarrubios del Monte	951	40.18697	-4.03644	361
+	2	Santa María del Monte	2269	19.2912	-99.82046	359
+	2	Santa María del Monte	2272	18.54117	-97.1999	347
+	2	Orilla del Monte	2271	19.65777	-97.29291	340
+	2	San Antonio del Monte	2274	16.76028	-92.65306	334
+	2	Acxotla del Monte	2282	19.25208	-98.16777	333
+	2	Santiago del Monte	2269	19.40141	-99.94186	324
+	2	San Sebastián del Monte	2275	17.67778	-98.02194	319
+	2	San Joaquín del Monte	2269	19.41662	-99.90419	318
+	2	Jesús del Monte	2286	20.91498	-101.74143	309
+	2	Concepción del Monte	2269	19.65071	-100.1595	308
+	2	Puerta del Monte	2286	20.25878	-101.02541	306
+	2	Fino del Monte	1466	45.89269	9.99406	306
+	2	Boca del Monte	2271	17.61423	-95.73117	305	Santiago Sochiapan
+	2	Malagana (San Antonio del Monte)	2286	21.0467	-101.7535	304
+	2	Guadalupe del Monte	2286	20.55717	-100.6406	304
+	2	Ruvo del Monte	1459	40.84951	15.54217	297
+	2	Casas del Monte	948	40.2032	-5.96152	295
+	2	Cogeces del Monte	959	41.5103	-4.31721	294
+	2	Santa Inés del Monte	2275	16.926	-96.86191	281
+	2	Zarzuela del Monte	959	40.80888	-4.33613	272
+	2	Ortigosa del Monte	959	40.84182	-4.17724	267
+	2	Castel del Monte	1471	42.36544	13.72592	266
+	2	Boca del Monte	2483	8.35644	-82.11687	256
+	2	Madrigal del Monte	959	42.14464	-3.67571	236
+	2	Madrigalejo del Monte	959	42.12442	-3.72509	235
+	2	San Juan del Monte	959	41.68313	-3.52337	225
+	2	Villaverde del Monte	959	42.16075	-3.81421	223
+	2	Quintanilla del Monte	959	41.86812	-5.34928	214
+	2	Rozalén del Monte	951	39.99083	-2.80525	202
+	2	Torrecilla del Monte	959	42.0949	-3.69356	201
+	2	Cabreros del Monte	959	41.84906	-5.27016	197
+del monte albino	2	Sant'Egidio del Monte Albino	1461	40.73871	14.59454	388
+del monte de cea	2	Santa María del Monte de Cea	959	42.49137	-5.11689	252
+del monte de oro	2	San Francisco del Monte de Oro	133	-32.60029	-66.12713	352
+del monte forest	0	Del Monte Forest	3656	36.58635	-121.94746	366
+del monte junction	1	Castroville	3656	36.76579	-121.758	381
+del monte taburno	2	Campoli del Monte Taburno	1461	41.13074	14.64649	294
+del montello	2	Crocetta del Montello	1462	45.83667	12.03361	376
+	2	Volpago del Montello	1462	45.7777	12.11857	359
+	2	Giavera del Montello	1462	45.79374	12.16667	354
+	2	Selva del Montello	1462	45.78835	12.1435	325
+del monti forist	1	Del Monte Forest	3656	36.58635	-121.94746	366
+del moro	2	Venta del Moro	949	39.48333	-1.35	318
+del murcielago	2	Cerro del Murciélago	2269	19.28194	-99.75472	304
+del nance	2	Mata del Nance	2483	8.45169	-82.4003	303
+del narcea	2	Cangas del Narcea	965	43.18333	-6.55	416
+del nayar	2	Mesa del Nayar	2295	22.21412	-104.65224	324
+del nino perdido	2	Alquerías del Niño Perdido	949	39.89466	-0.12943	359
+del norote	2	Potrerillo del Norote	2291	24.02093	-106.97392	319
+del nort	1	Del Norte	3659	37.67889	-106.35337	321
+del norte	0	Del Norte	3659	37.67889	-106.35337	321
+	2	Dupax Del Norte	2555	16.3079	121.1062	452
+	2	Santa Cruz del Norte	692	23.15356	-81.92262	427
+	2	Esquipulas del Norte	1219	15.3	-86.53333	403
+	2	Concepción del Norte	1231	15.16667	-88.13333	395
+	2	San Rafael del Norte	2396	13.21248	-86.11089	374
+	2	Buenavista del Norte	952	28.37458	-16.86098	372
+	2	Del Carmen – Surigao del Norte	2561	9.86944	125.96972	363
+	2	Ciudad Satélite del Norte	2276	25.9147	-100.2656	353
+	2	División del Norte	2284	18.52986	-90.76564	351
+	2	San Juan del Rio del Centauro del Norte	2292	24.77824	-104.45833	347
+	2	El Zapotal del Norte	1218	15.51667	-88.05	340
+	2	Yataity del Norte	2712	-24.84752	-56.35538	315
+	2	División del Norte	2294	19.08119	-102.61211	310
+	2	San Antonio del Norte	1224	13.88444	-87.70306	301
+	2	Unión Agropecuarios Lázaro Cárdenas del Norte	2276	25.83222	-100.38417	301
+	2	Santo Tomás del Norte	2394	13.1861	-86.92267	279
+	2	Coclé del Norte	2485	9.0754	-80.57177	260
+	2	San Pedro del Norte	2394	13.27611	-86.87782	100
+	2	San Francisco del Norte	2394	13.19921	-86.77101	100
+del obispo	2	Losa del Obispo	949	39.7	-0.86667	269
+	2	Aldea del Obispo	959	40.70677	-6.79253	261
+	2	Alcalá del Obispo	956	42.0773	-0.2912	258
+	2	Carrascal del Obispo	959	40.76376	-5.99913	238
+del oeste	2	San Sebastián del Oeste	2288	20.76183	-104.85273	283
+del ojanco	2	Arroyo del Ojanco	947	38.32065	-2.89486	343
+del olivar	2	Cañizar del Olivar	956	40.81622	-0.64567	208
+del olmo	2	Villar del Olmo	963	40.33468	-3.23399	327
+	2	Quintanilla del Olmo	959	41.90561	-5.40726	176
+del opon	2	Santa Helena del Opón	645	6.33997	-73.61696	100
+del orinoco	2	Caicara del Orinoco	3723	7.63501	-66.16815	483
+del oro	2	Concepción del Oro	2289	24.61317	-101.42048	386
+	2	Santa María del Oro	2292	25.94944	-105.36444	377
+	2	Santa María del Oro	2295	21.33352	-104.58685	365
+	2	San Francisco del Oro	2290	26.8632	-105.84838	363
+	2	Soyatlán del Oro	2288	20.30194	-104.28056	334
+	2	Placeres del Oro	2270	18.23773	-100.90147	321
+	2	Pascala del Oro	2270	17.05472	-98.80972	309
+	2	Mezquital del Oro	2289	21.21667	-103.36278	306
+	2	Ixtapan del Oro	2269	19.26225	-100.26407	299
+	2	Bustillo del Oro	959	41.6746	-5.46158	216
+	2	San Juan del Oro	2504	-14.221	-69.15444	100
+	2	Santa María del Oro	2288	19.58626	-102.9088	100
+del padre	2	Real del Padre	132	-34.84013	-67.76261	360
+	2	Rancho del Padre	2271	19.05844	-96.17712	309
+	2	Aguas del Padre	1229	14.58081	-87.87865	305
+del padron	2	San Miguel del Padrón	684	23.09544	-82.32669	520
+del palacio	2	San Vicente del Palacio	959	41.21901	-4.85158	238
+del palancar	2	Motilla del Palancar	951	39.56667	-1.88333	375
+del pallone	2	Molino del Pallone	1463	44.10028	10.96135	211
+del palmar	2	San Luis del Palmar	115	-27.50766	-58.55625	419
+	2	San José del Palmar	647	4.89575	-76.23444	338
+	2	San Agustín del Palmar	2271	18.51637	-96.72091	307
+	2	La Cruz del Palmar	2286	20.96836	-100.84424	301
+del pan	2	Palacios del Pan	959	41.60242	-5.87773	237
+	2	Gallegos del Pan	959	41.59985	-5.58117	223
+del panal	2	Peña del Panal	2294	19.77333	-101.18944	304
+del paramo	2	Santa María del Páramo	959	42.35512	-5.75151	350
+	2	Bustillo del Páramo	959	42.44126	-5.7928	321
+	2	Villadangos del Páramo	959	42.51672	-5.76737	302
+	2	Bercianos del Páramo	959	42.38017	-5.70834	288
+	2	Roperuelos del Páramo	959	42.2378	-5.78235	287
+	2	Urdiales del Páramo	959	42.37034	-5.77297	278
+	2	Zotes del Páramo	959	42.27268	-5.73617	276
+	2	Pozuelo del Páramo	959	42.17101	-5.76813	274
+	2	Villota del Páramo	959	42.55234	-4.84893	261
+	2	Valdefuentes del Páramo	959	42.3237	-5.83097	259
+	2	Susinos del Páramo	959	42.47108	-3.92555	211
+	2	Pedrosa del Páramo	959	42.44208	-3.9719	204
+del paramo de carrion	2	Bustillo del Páramo de Carrión	959	42.35509	-4.7398	195
+del parana	2	San Pedro del Paraná	2716	-26.83387	-56.20694	376
+	2	Carmen del Paraná	2716	-27.22232	-56.15243	362
+	2	San Juan del Paraná	2716	-27.30264	-55.96387	318
+del parco	2	Anzano del Parco	1466	45.77006	9.19752	321
+del pardillo	2	Villanueva del Pardillo	963	40.49014	-3.96383	418
+del parral	2	Hidalgo del Parral	2290	26.92987	-105.66618	502
+del paso hondo	2	Norias del Paso Hondo	2298	21.8616	-102.20677	341
+del pasubio	2	Valli del Pasubio	1462	45.7403	11.26354	297
+del patriarca	2	Alfara del Patriarca	949	39.55	-0.38333	345
+del peaje	2	Colonia Vista Bella (Lomas del Peaje)	2294	19.49083	-101.59389	348
+del peco	2	Muñomer del Peco	959	40.85878	-4.87992	212
+del pedregal	2	Conjunto Habitacional Villas del Pedregal	2294	19.68361	-101.30361	404
+	2	Paseos del Pedregal	2283	20.66417	-100.39806	339
+	2	San Andrés del Pedregal	2269	19.58121	-99.86835	332
+	2	Anquela del Pedregal	951	40.74336	-1.73697	149
+del pedroso	2	Villar del Pedroso	948	39.70631	-5.19583	288
+del penedes	2	Vilafranca del Penedès	964	41.34618	1.69713	458
+	2	Vilobí del Penedès	964	41.38333	1.65	100
+	2	el Pla del Penedès	964	41.41667	1.71667	100
+	2	la Bisbal del Penedès	964	41.28333	1.48333	100
+	2	Avinyonet del Penedès	964	41.35	1.78333	100
+del penon	2	Santa Rosa del Peñón	2401	12.80116	-86.36994	347
+	2	Acopinalco del Peñón	2282	19.65929	-98.16299	338
+del pesco	2	Sant'Angelo del Pesco	1473	41.88193	14.25354	258
+del pez	2	Barbadillo del Pez	959	42.11879	-3.22803	204
+del pi	2	l'Alfàs del Pi	949	38.58055	-0.10321	432
+del piano	2	Castel del Piano	1470	42.89228	11.53903	355
+	2	Molino del Piano	1470	43.81098	11.39992	316
+	2	Cerquotti-Madonna del Piano	1469	41.64194	13.21316	304
+	2	Isola del Piano	1472	43.73776	12.78406	259
+del pidio	2	Quintana del Pidio	959	41.75886	-3.75121	228
+del pilar	0	Del Pilar	2549	15.03601	120.69935	457	Province of Pampanga
+	0	Del Pilar	2556	7.56306	125.82667	361
+	0	Del Pilar	2549	15.6956	121.0863	355	Province of Nueva Ecija
+	0	Del Pilar	2561	9.15194	125.58472	340
+	1	Roxas	2553	10.3215	119.3451	418	Province of Palawan
+	2	La Puerta del Pilar	2269	19.45648	-100.01359	347
+	2	Santa Ana del Pilar	2285	25.70927	-103.30869	310
+	2	Cerritos del Pilar	2269	19.44498	-100.0195	309
+	2	La Jagua del Pilar	656	10.51023	-73.07176	296
+	2	Gregorio del Pilar	2548	17.13028	120.61194	100
+del pilone	2	Madonna del Pilone	1467	45.06997	7.73751	302
+del pimpollar	2	San Martín del Pimpollar	959	40.3683	-5.05443	245
+del pinal	2	San Rafael del Piñal	3721	7.52987	-71.95922	100
+del pinar	2	Hontoria del Pinar	959	41.84838	-3.16245	290
+	2	Vilviestre del Pinar	959	41.95033	-3.07803	288
+	2	Zarzuela del Pinar	959	41.26018	-4.18457	275
+	2	Almodóvar del Pinar	951	39.71667	-1.88333	272
+	2	Cabrejas del Pinar	959	41.79596	-2.84945	272
+	2	Alcolea del Pinar	951	41.03569	-2.46645	264
+	2	Torrecilla del Pinar	959	41.3736	-4.03838	247
+	2	Rabanera del Pinar	959	41.89375	-3.19665	219
+	2	Torralba del Pinar	949	39.98333	-0.43333	186
+	2	Torremocha del Pinar	951	40.88954	-2.04497	182
+del pinatar	2	San Pedro del Pinatar	950	37.83568	-0.79102	438
+del pino	2	Colle del Pino	1469	41.74246	12.49644	301
+	2	Gordaliza del Pino	959	42.34357	-5.15731	249
+	2	Autilla del Pino	959	41.99207	-4.63393	240
+	2	San Miguel del Pino	959	41.50941	-4.91149	235
+del pino le ginestre	2	Villaggio del Pino-Le Ginestre	1458	37.58292	15.00377	330
+del pital	2	Cementeras del Pital	2271	20.17694	-96.89583	310
+del pizzo	2	Torricella del Pizzo	1466	45.02023	10.29497	278
+del plata	2	Mar del Plata	114	-38.00042	-57.5562	577
+del poblenou	2	Provenals del Poblenou	964	41.41109	2.2026	401
+	2	el Parc i la Llacuna del Poblenou	964	41.3986	2.1903	387
+	2	la Vila Olímpica del Poblenou	964	41.39074	2.19679	367
+del porvenir	2	Cuitzeo del Porvenir	2294	19.96912	-101.14053	401
+	2	Cuto del Porvenir	2294	19.87126	-101.14418	362
+	2	Rincón del Porvenir	2268	22.32306	-101.17639	307
+del potrero	2	Merced del Potrero	2275	16.04679	-96.07048	334
+	2	San José del Potrero	2286	21.12793	-101.59787	320
+	2	Arroyo del Potrero	2271	20.14547	-97.06554	314
+	2	San José del Potrero	1229	14.83999	-87.28405	304
+	2	Praderas del Potrero	2273	19.88472	-99.23028	303
+del pozo	2	Señor del Pozo	2274	16.29625	-92.11165	313
+	2	San Agustín del Pozo	959	41.88613	-5.59351	233
+	2	Villar del Pozo	951	38.8501	-3.96405	212
+	2	Cabezas del Pozo	959	41.00139	-4.95453	211
+	2	Lastras del Pozo	959	40.8792	-4.34658	199
+del prado	2	Villa del Prado	963	40.27852	-4.30534	386
+	2	Paseo del Prado	2288	20.56444	-103.38917	367
+	2	Escalona del Prado	959	41.16682	-4.12272	280
+	2	Santo Domingo del Prado	2508	-11.89796	-75.31822	100
+del prado 2da seccion	2	Villa del Prado 2da Sección	2293	32.42389	-116.97167	426
+del prat vermell	2	la Marina del Prat Vermell	964	41.33937	2.14262	276
+del principe	2	Puebla del Príncipe	951	38.56766	-2.92605	298
+	2	Pedrosa del Príncipe	959	42.24918	-4.19849	233
+del prior	2	Puebla del Prior	948	38.57032	-6.19584	275
+del priorato	2	La Dolorasa del Priorato	882	0.38479	-78.10934	100
+del progreso	2	Jaral del Progreso	2286	20.37205	-101.06419	431
+	2	Ajuchitlán del Progreso	2270	18.15189	-100.48353	380
+	2	Tamazulapam Villa del Progreso	2275	17.6771	-97.57315	370
+	2	San Felipe del Progreso	2269	19.7133	-99.9529	364
+	2	San José del Progreso	2275	16.09614	-97.69703	361	Villa de Tututepec de Melchor Ocampo
+	2	San José del Progreso	2275	16.68673	-96.68472	345
+	2	San Miguel del Progreso	2272	19.98972	-97.66667	338
+	2	Cuetzala del Progreso	2270	18.13401	-99.83239	337
+	2	Purísima del Progreso	2286	20.79333	-101.33028	329
+	2	Coscomate del Progreso	2269	19.93416	-99.51902	319
+	2	Arcelia del Progreso	2270	16.73647	-98.64481	316
+	2	Ejido de Coscomate del Progreso	2269	19.93379	-99.5472	316
+	2	San Bartolo del Progreso	2269	19.10655	-99.40872	304
+	2	San José del Progreso	2269	18.93449	-99.79122	302
+del pueblo	2	Comité del Pueblo	878	-0.09497	-78.52776	100
+del puente	2	San José del Puente	2269	19.72056	-99.19667	326
+	2	San Antonio del Puente	2269	19.41815	-99.61759	301
+	2	Villabuena del Puente	959	41.38074	-5.40787	295
+	2	Castejón del Puente	956	41.96179	0.15883	266
+	2	Quintana del Puente	959	42.08471	-4.20649	240
+del puerto	2	San Juan del Puerto	947	37.31667	-6.84139	384
+	2	Santisteban del Puerto	947	38.24829	-3.20762	368
+	2	Lucena del Puerto	947	37.30396	-6.72926	353
+	2	Sabana del Puerto	801	19.06667	-70.41667	309
+	2	Perales del Puerto	948	40.15596	-6.68192	299
+	2	San Miguel del Puerto	2275	15.92189	-96.17481	290
+	2	Aragüés del Puerto	956	42.70641	-0.66999	218
+	2	Narros del Puerto	959	40.54131	-4.99291	172
+	2	San Nicolás del Puerto	947	38	-5.65	100
+del pulque	2	San Agustín del Pulque	2294	19.96165	-101.07321	355
+	2	San Lucas del Pulque	2269	19.10139	-100.02806	319
+del quiche	2	Santa Cruz del Quiché	1141	15.02995	-91.14876	489
+del quije	2	Las Huacas del Quije	2484	8.46702	-80.75089	266
+del quince	2	San José del Quince	2288	20.5417	-103.28416	395
+del rabanedo	2	San Andrés del Rabanedo	959	42.61174	-5.61671	449
+del rapids	1	Dell Rapids	3646	43.82608	-96.70616	357
+del raspeig	2	San Vicent del Raspeig	949	38.3964	-0.5255	475
+del re	2	Rivarolo del Re	1466	45.03116	10.47253	310
+del real	2	Santa María del Real	1219	14.76667	-85.95	403
+	2	Soto del Real	963	40.75257	-3.78019	394
+	2	Lomas del Real	2267	22.5206	-97.90033	311
+del real camino	2	Bercianos del Real Camino	959	42.38732	-5.14462	233
+del rebollar	2	Torrecilla del Rebollar	956	40.90978	-1.07244	226
+	2	Villanueva del Rebollar	959	42.24114	-4.74288	206
+	2	Narrillos del Rebollar	959	40.66488	-4.96577	188
+del rebollar de la sierra	2	Villanueva del Rebollar de la Sierra	956	40.89108	-1.00837	179
+del refugio	2	Santa María del Refugio	2286	20.4397	-100.80121	348
+	2	Belén del Refugio	2288	21.53046	-102.43555	338
+	2	Ojo de Agua del Refugio	2286	21.01441	-100.3174	326
+	2	Ladrilleras del Refugio	2286	21.08472	-101.55361	322
+	2	Norias del Refugio	2268	23.01334	-100.47189	303
+	2	Loma del Refugio	2287	27.12194	-109.45917	301
+del rei	2	São João del Rei	378	-21.13556	-44.26167	498
+del rei ouks	1	Del Rey Oaks	3656	36.59329	-121.83495	323
+del rej	1	Del Rey	3656	36.65912	-119.59374	322
+del rej ouks	1	Del Rey Oaks	3656	36.59329	-121.83495	323
+del remedio	0	Del Remedio	2557	14.0866	121.3118	425
+del retamar	2	Santa Cruz del Retamar	951	40.11917	-4.24158	338
+del rey	0	Del Rey	3656	36.65912	-119.59374	322
+	2	Hato Mayor del Rey	802	18.76575	-69.25579	456
+	2	Pinar del Rey	963	40.4724	-3.64709	442
+	2	Quintanar del Rey	951	39.33333	-1.93333	388
+	2	Prado del Rey	947	36.78756	-5.55589	377
+	2	Olías del Rey	951	39.94436	-3.98684	373
+	2	Marina del Rey	3656	33.98162	-118.45371	365
+	2	Villa URBI del Rey	2269	19.84132	-99.25719	356
+	2	Zapotlán del Rey	2288	20.46639	-102.92611	352
+	2	Torrejón del Rey	951	40.64325	-3.33376	346
+	2	Laguna del Rey (Químicas del Rey)	2285	27.03056	-103.36667	343
+	2	Navas del Rey	963	40.3861	-4.25117	337
+	2	Villar del Rey	948	39.1331	-6.84762	336
+	2	Santa Marina del Rey	959	42.51334	-5.86065	336
+	2	Nava del Rey	959	41.33036	-5.08095	333
+	2	Aldea del Rey	951	38.7383	-3.84017	331
+	2	Arenas del Rey	947	36.95799	-3.89362	330
+	2	Fuerte del Rey	947	37.87492	-3.88389	309
+	2	Huerta del Rey	959	41.8391	-3.34755	309
+	2	Alar del Rey	959	42.66037	-4.31271	307
+	2	Torrejoncillo del Rey	951	40.0084	-2.57107	282
+	2	Villalba del Rey	951	40.34653	-2.63902	282
+	2	Espinoso del Rey	951	39.65333	-4.78371	278
+	2	Pozuelo del Rey	963	40.36463	-3.31699	252
+	2	Pedrosa del Rey	959	41.55617	-5.20466	236
+	2	Olmeda del Rey	951	39.8	-2.08333	235
+	2	Alcázar del Rey	951	40.06289	-2.80782	235
+	2	Villa del Rey	948	39.65955	-6.82122	217
+	2	Olocau del Rey	949	40.63775	-0.34041	215
+	2	Chillarón del Rey	951	40.59818	-2.69126	211
+	2	San Andrés del Rey	951	40.63837	-2.8202	175
+del rey catolico	2	Sos del Rey Católico	956	42.49686	-1.21514	287
+del rey oaks	0	Del Rey Oaks	3656	36.59329	-121.83495	323
+del rey quimicas del rey	2	Laguna del Rey (Químicas del Rey)	2285	27.03056	-103.36667	343
+del rey woods	1	Del Rey Oaks	3656	36.59329	-121.83495	323
+del rincon	2	San Francisco del Rincón	2286	21.01889	-101.85844	485
+	2	San José del Rincón	119	-31.60426	-60.56761	415
+	2	El Rincón (Santa Cruz del Rincón)	2270	16.99611	-98.73528	339
+	2	El Potrerillo (Potrerillo del Rincón)	2270	16.95806	-98.73083	317
+	2	San Pedro del Rincón	2269	19.43524	-100.01354	312
+	2	Sotillo del Rincón	959	41.9322	-2.60297	240
+	2	Prádena del Rincón	963	41.04414	-3.54075	210
+del rincon centro	2	San José del Rincón Centro	2269	19.66108	-100.15213	322
+del rio	0	Del Rio	3618	29.36273	-100.89676	456
+	0	Del Rio	3656	37.74354	-121.01188	311
+	2	Pinar del Río	683	22.41649	-83.69657	527
+	2	San Juan del Río	2283	20.38897	-99.99637	514
+	2	Coria del Río	947	37.28766	-6.0541	449
+	2	Nanchital de Lázaro Cárdenas del Río	2271	18.07117	-94.40756	440
+	2	Zumpango del Río	2270	17.65437	-99.52725	439
+	2	Ixtlán del Río	2295	21.03514	-104.3688	437
+	2	Palma del Río	947	37.70024	-5.28121	433
+	2	Lora del Río	947	37.65896	-5.52751	429
+	2	Santa María del Río	2268	21.79615	-100.73815	412
+	2	La Puebla del Río	947	37.26787	-6.06264	408
+	2	Alcalá del Río	947	37.5178	-5.98185	404
+	2	Boca del Rio	2271	19.10464	-96.10405	400
+	2	Almoloya del Río	2269	19.15962	-99.48859	398
+	2	Castro del Río	947	37.69125	-4.48058	391
+	2	Villa del Río	947	37.98108	-4.29003	387
+	2	Almodóvar del Río	947	37.8107	-5.02037	387
+	2	Villaverde del Río	947	37.58919	-5.87443	383
+	2	Olula del Río	947	37.35445	-2.29754	380
+	2	Ixtlahuacán del Río	2288	20.8639	-103.23924	379
+	2	Palomares del Río	947	37.32225	-6.05863	368
+	2	Alcolea del Río	947	37.61506	-5.66694	352
+	2	Atenango del Río	2270	18.10446	-99.10792	346
+	2	Suchilapan del Río	2271	17.38611	-94.98806	340
+	2	Acxotla del Río	2282	19.32417	-98.2375	339
+	2	Campos del Río	950	38.03966	-1.35306	332
+	2	Coatlán del Río	2277	18.7439	-99.43412	331
+	2	Bella Vista del Río	2283	20.69	-99.57139	329
+	2	San Juan Cabeza del Río	2275	16.75285	-97.8824	320
+	2	Huazantlán del Río	2275	16.21841	-95.12924	318
+	2	Pueblito del Rio	2611	18.22801	-65.86294	317
+	2	Valle del Río	2270	16.97676	-99.93567	316
+	2	Plan del Río	2271	19.40184	-96.6525	313
+	2	Santa Fe del Río	2294	20.20345	-101.82763	313
+	2	Loma del Río	2269	19.60056	-99.35056	312
+	2	San Juan del Río	2275	16.88292	-96.16075	309
+	2	Atlamajalcingo del Río	2270	17.52667	-98.65556	309
+	2	San Juan del Río	2275	17.49278	-95.76028	307	Santiago Choápam
+	2	Cupuán del Río	2294	18.77806	-102.18778	307
+	2	Adjuntas del Río	2286	21.11667	-100.86806	303
+	2	Castel del Rio	1463	44.21346	11.50409	287
+	2	Gallegos del Río	959	41.73497	-6.17435	286
+	2	Matilla de los Caños del Río	959	40.82539	-5.94276	284
+	2	Cebrones del Río	959	42.25726	-5.82622	281
+	2	Cabreros del Río	959	42.40205	-5.54154	272
+	2	Martín del Río	956	40.84459	-0.89549	268
+	2	Villahermosa del Río	949	40.20268	-0.4199	265
+	2	Paterna del Río	947	37.02222	-2.95343	263
+	2	Montemayor del Río	959	40.34836	-5.89427	254
+	2	Pino del Río	959	42.64504	-4.80795	244
+	2	San Martín del Río	956	41.06633	-1.38733	241
+	2	Villar del Río	959	42.07574	-2.35082	227
+	2	Torres del Río	958	42.55162	-2.27285	226
+	2	Cascante del Río	956	40.19652	-1.11414	203
+	2	Cirujales del Río	959	41.86691	-2.32549	170
+	2	Valtablado del Río	951	40.7142	-2.40225	148
+	2	Fresno del Río	959	42.68176	-4.81734	100
+	2	Carrascal del Río	959	41.36801	-3.89819	100
+del rio alhama	2	Cervera del Río Alhama	961	42.00517	-1.95531	349
+	2	Aguilar del Río Alhama	961	41.96212	-1.9934	285
+del rio almar	2	Bóveda del Río Almar	959	40.85719	-5.2103	248
+	2	Ventosa del Río Almar	959	40.92728	-5.34838	214
+del rio carrion	2	Velilla del Río Carrión	959	42.82611	-4.84626	320
+del rio de ocampo	2	Tepeji del Río de Ocampo	2273	19.90546	-99.34229	491
+del rio del centauro del norte	2	San Juan del Rio del Centauro del Norte	2292	24.77824	-104.45833	347
+del rio ejido	2	Manto del Río Ejido	2269	19.84008	-99.92729	310
+del rio martin	2	Vivel del Río Martín	956	40.87091	-0.93889	197
+del rio sali	2	Banda del Río Salí	125	-26.84031	-65.16285	100
+del rio y minas	2	Villanueva del Río y Minas	947	37.65502	-5.71369	372
+del risco punta de mita	2	Corral del Risco (Punta de Mita)	2295	20.77361	-105.51667	336
+del riu	2	Castellar del Riu	964	42.12299	1.77378	100
+del roble	2	Colinas del Roble	2288	20.50417	-103.39833	377
+del rodeo	2	San José del Rodeo	2286	20.92083	-101.21639	305
+del roiale	2	Reana del Roiale	1464	46.13733	13.2232	364
+del rojale	2	Reana del Rojale	1464	46.14322	13.24653	368
+del romeral	2	San Pedro del Romeral	957	43.11514	-3.8186	277
+del rosal	2	San Pedro del Rosal	2269	19.77806	-99.8125	363
+del rosario	0	Del Rosario	2559	13.3057	123.3133	341
+	2	La Villa del Rosario	3726	10.3258	-72.31343	492
+	2	Villa del Rosario	655	7.83389	-72.47417	481
+	2	Puerto del Rosario	952	28.50038	-13.86272	455
+	2	Playas del Rosario	2281	17.85289	-92.93243	434
+	2	Villa del Rosario	128	-31.55416	-63.53562	424
+	2	Altos del Rosario	646	8.79162	-74.16556	372
+	2	Itacurubí del Rosario	2712	-24.53541	-56.82352	359
+	2	Villa del Rosario	117	-30.7957	-57.91234	354
+	2	Villanueva del Rosario	947	36.99679	-4.36535	353
+	2	Trapiche del Rosario	2271	19.54306	-96.74111	314
+	2	San Antonio del Rosario	2269	18.40014	-100.30908	314
+	2	Presa del Rosario	2294	19.06689	-102.40897	309
+	2	Prados del Rosario	2286	21.02194	-100.3925	309
+	2	Constancia del Rosario	2275	17.03824	-97.94105	308
+	2	Vega del Rosario	2274	15.52083	-92.3072	301
+	2	Villaluenga del Rosario	947	36.69644	-5.38601	270
+	2	Valle del Rosario	2290	27.31929	-106.29525	244
+	2	Quebrada del Rosario	2490	7.71238	-80.74222	212
+	2	Santa María del Rosario	2275	17.35168	-97.59476	181
+del rosario arriba	2	Quebrada del Rosario Arriba	2490	7.71758	-80.73888	100
+del rosario de caa cati	2	Nuestra Señora del Rosario de Caá Catí	115	-27.75215	-57.622	388
+del sabato	2	Aiello del Sabato	1461	40.88847	14.82123	328
+del sacramento	2	Colonia del Sacramento	3674	-34.46262	-57.83976	451
+del salento	2	Bagnolo del Salento	1460	40.14908	18.35208	328
+del salitre	2	San Sebastián del Salitre	2286	21.10012	-100.48118	327
+del salvador	2	Puebla del Salvador	951	39.56667	-1.66667	245
+del salz	2	Samper del Salz	956	41.23458	-0.8251	213
+	2	Villar del Salz	956	40.682	-1.49967	205
+del sangro	2	Sant'Eusanio del Sangro	1471	42.16908	14.32776	289
+	2	Roio del Sangro	1471	41.91153	14.37382	223
+del sannio	2	San Giorgio del Sannio	1461	41.06844	14.85322	393
+	2	Civitanova del Sannio	1473	41.66829	14.40285	282
+	2	Torella del Sannio	1473	41.63878	14.52031	281
+	2	San Giuliano del Sannio	1473	41.45752	14.64169	279
+	2	Santa Croce del Sannio	1461	41.38793	14.73229	278
+	2	Forlì del Sannio	1473	41.69593	14.17952	273
+	2	Belmonte del Sannio	1473	41.82352	14.42333	270
+	2	Morrone del Sannio	1473	41.71107	14.78087	268
+del sannio cavuoti	2	San Leucio del Sannio-Cavuoti	1461	41.07442	14.75744	321
+del santo cristo	2	Cabra del Santo Cristo	947	37.70379	-3.28765	335
+del santuario	2	Tenería del Santuario	2286	20.59909	-100.79851	368
+del sara	2	Santa Rosa del Sara	347	-17.10805	-63.59967	372
+del sasso	2	Madonna del Sasso	1467	45.79217	8.36952	266
+	2	Pie' del Sasso	1472	42.99429	12.99889	197
+del saucillo	2	Rizos de la Joya (Rizos del Saucillo)	2286	21.14861	-101.76194	343
+del saz	2	Villares del Saz	951	39.84109	-2.50427	281
+del segura	2	Guardamar del Segura	949	38.09031	-0.65556	421
+del senor	2	Capilla del Señor	114	-34.29169	-59.10126	405
+del sil	2	Cubillos del Sil	959	42.62519	-6.5636	316
+	2	Palacios del Sil	959	42.87601	-6.4315	313
+	2	Páramo del Sil	959	42.82056	-6.48747	288
+del sillaro	2	Villanova del Sillaro	1466	45.23797	9.48186	267
+del siti	1	Del City	3638	35.44201	-97.44087	434
+del sitio	2	San José del Sitio	2269	19.60317	-99.66914	314
+del socorro	2	Palmas del Socorro	645	6.40756	-73.28824	282
+del sol	2	Colonia del Sol	2297	22.91273	-109.92655	468
+	2	Fraccionamiento Colinas del Sol	2269	19.37222	-99.74028	382
+	2	Real del Sol	2276	25.93833	-100.18111	378
+	2	Viñas del Sol	2293	32.62694	-115.54667	340
+	2	Cima del Sol (Fraccionamiento Cima del Sol)	2288	20.46889	-103.41722	336
+	2	Colinas del Sol	2293	32.40306	-117.03056	314	Playas de Rosarito
+	2	Vega del Sol	2275	17.80972	-96.21694	311
+	2	Colinas del Sol	2293	32.46583	-117.03694	306	Tijuana
+	2	Fraccionamiento Privadas del Sol	2294	19.75222	-101.19139	305
+del sol fraccionamiento cima del sol	2	Cima del Sol (Fraccionamiento Cima del Sol)	2288	20.46889	-103.41722	336
+del sole	2	Castrocaro Terme e Terra del Sole	1463	44.18676	11.96068	375
+	2	Villaggio del Sole	1466	45.61398	9.10725	317
+	2	Santo Stefano del Sole	1461	40.89414	14.86674	275
+del sonido trece	2	Ahualulco del Sonido Trece	2268	22.40019	-101.16614	365
+del suchiate	2	Brisas del Suchiate	2274	14.5361	-92.22369	414
+del sur	2	Consolación del Sur	683	22.50545	-83.51309	484
+	2	Santa Cruz del Sur	685	20.71549	-77.99551	454
+	2	San Rafael del Sur	2395	11.84854	-86.43839	447
+	2	Dupax del Sur	2555	16.2838	121.0896	433
+	2	Lomas del Sur	2288	20.4925	-103.4175	429
+	2	Santa Rosa del Sur	646	7.96444	-74.05444	395
+	2	San Juan del Sur	2397	11.25292	-85.87049	389
+	2	Cullalabo del Sur	2555	17.10267	121.70394	369
+	2	Tonalapa del Sur	2270	18.09722	-99.55965	302
+	2	Concepción del Sur	1231	14.8	-88.16667	302
+	2	San Antonio del Sur	693	20.05722	-74.80961	100
+	2	Melena del Sur	692	22.78813	-82.15138	100
+	2	San Sebastián del Sur	2288	19.79446	-103.47427	100

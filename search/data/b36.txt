@@ -1,0 +1,1304 @@
+#9b12d0181f73
+belmont	0	Belmont	3635	31.56877	-88.48391	329	Wayne County
+	0	Belmont	154	-27.49882	153.134	326
+	0	Belmont	3639	39.96567	-75.2024	325	Philadelphia County
+	0	Belmont	2456	-41.18827	174.91019	318
+	0	Belmont	3652	43.44536	-71.47785	312
+	0	Belmont	469	42.88339	-81.08303	306
+	0	Belmont	3645	42.22312	-78.03445	298
+	1	Windsor	3634	38.53224	-93.52215	345
+	1	Saint-Michel-sur-Meurthe	1018	48.32219	6.89024	330
+	1	Sardis	3635	34.43705	-89.91592	322
+	1	Belmont-de-la-Loire	1020	46.16596	4.34737	319
+	1	Beaumont-du-Périgord	1015	44.76988	0.76728	309
+	1	Belmont-sur-Rance	1027	43.81812	2.7543	302
+belmont cragin	0	Belmont Cragin	3633	41.9317	-87.76867	460
+belmont de la loire	0	Belmont-de-la-Loire	1020	46.16596	4.34737	319
+belmont de perigord	1	Beaumont-du-Périgord	1015	44.76988	0.76728	309
+belmont de rance	1	Belmont-sur-Rance	1027	43.81812	2.7543	302
+belmont estates	0	Belmont Estates	3619	38.45271	-78.91979	310
+belmont estejts	1	Belmont Estates	3619	38.45271	-78.91979	310
+belmont kragin	1	Belmont Cragin	3633	41.9317	-87.76867	460
+belmont mill	1	Belmont	3635	31.56877	-88.48391	329	Wayne County
+belmont north	0	Belmont North	155	-33.02081	151.66849	349
+belmont park	1	Belmont	3619	39.06483	-77.50999	378
+belmont south	0	Belmont South	155	-33.04934	151.65695	274
+belmont springs	1	Belmont	3635	31.56877	-88.48391	329	Wayne County
+belmont sur lausanne	0	Belmont-sur-Lausanne	549	46.51891	6.67636	348
+belmont sur rance	0	Belmont-sur-Rance	1027	43.81812	2.7543	302
+belmonte	0	Belmonte	369	-15.86126	-38.87982	430
+	0	Belmonte	374	-26.84139	-53.57556	343
+	0	Belmonte	951	39.55746	-2.70461	337
+	0	Belmonte	965	43.28245	-6.21818	331
+	0	Belmonte	2674	40.3593	-7.34869	100
+	1	São José do Belmonte	360	-7.86139	-38.75972	454
+	1	Belmonte Calabro	1456	39.16398	16.08215	267
+	2	San Colombano Belmonte	1467	45.38225	7.62101	217
+belmonte calabro	0	Belmonte Calabro	1456	39.16398	16.08215	267
+belmonte castello	0	Belmonte Castello	1469	41.57742	13.81581	252
+belmonte de campos	0	Belmonte de Campos	959	41.94255	-4.98659	163
+belmonte de tajo	0	Belmonte de Tajo	963	40.13162	-3.3358	308
+belmonte del sannio	0	Belmonte del Sannio	1473	41.82352	14.42333	270
+belmonte in sabina	0	Belmonte in Sabina	1469	42.31482	12.89178	226
+belmonte mezzagno	0	Belmonte Mezzagno	1458	38.04653	13.39207	401
+belmonte piceno	0	Belmonte Piceno	1472	43.09175	13.53938	251
+belmontejo	0	Belmontejo	951	39.82212	-2.34467	232
+belmopan	0	Belmopan	463	17.25376	-88.76401	443
+belmopana	1	Belmopan	463	17.25376	-88.76401	443
+belmopanas	1	Belmopan	463	17.25376	-88.76401	443
+belmopano	1	Belmopan	463	17.25376	-88.76401	443
+belmopanum	1	Belmopan	463	17.25376	-88.76401	443
+belmor	1	Bellmore	3645	40.66871	-73.52707	421
+belmore	0	Belmore	155	-33.91901	151.08935	380
+belmulet	1	Belmullet	1330	54.225	-9.99083	301
+belmuliet	1	Belmullet	1330	54.225	-9.99083	301
+belmullet	0	Belmullet	1330	54.225	-9.99083	301
+belmund	1	Bellmund	540	47.10852	7.24608	312
+belmunti minzagnu	1	Belmonte Mezzagno	1458	38.04653	13.39207	401
+belna	1	Biel/Bienne	540	47.13713	7.24608	474
+	1	Beaune	1025	47.02413	4.83887	438
+belnav	1	Bellenaves	1020	46.20045	3.07995	302
+belnkoront	1	Belgorod	2816	50.60343	36.58091	554
+belo	0	Belo	603	6.175	10.346	394
+	1	Bello	644	6.33732	-75.55795	559
+	1	Belo sur Tsiribihina	1989	-19.69787	44.54587	438
+	2	Campo Belo	378	-20.89722	-45.27722	473
+	2	Campo Belo	373	-23.62808	-46.66791	455
+	2	Porto Belo	374	-27.15778	-48.55306	444
+	2	Monte Belo	378	-21.32639	-46.3675	412
+	2	Ponto Belo	379	-18.12361	-40.54111	381
+	2	Monte Belo	112	-12.41869	14.39219	100
+belo blato	0	Belo Blato	2776	45.27278	20.375	324
+belo campo	0	Belo Campo	369	-15.03833	-41.25972	423
+belo do sul	2	Campo Belo do Sul	374	-27.89917	-50.76083	386
+	2	Monte Belo do Sul	380	-29.16317	-51.63272	341
+belo horizonte	0	Belo Horizonte	378	-19.92083	-43.93778	643
+	0	Belo Horizonte	109	-11.91357	16.89973	100
+	1	Girau do Ponciano	366	-9.88417	-36.82889	456
+	1	Cambo Suinginge	99	-8.81189	16.78557	100
+belo hte	1	Belo Horizonte	378	-19.92083	-43.93778	643
+belo jardim	0	Belo Jardim	360	-8.33556	-36.42417	492
+belo khorizonte	1	Belo Horizonte	378	-19.92083	-43.93778	643
+belo monte	0	Belo Monte	366	-9.82833	-37.28	377
+	1	Tejupá	373	-23.34278	-49.37639	362
+belo oriente	0	Belo Oriente	378	-19.22	-42.48361	438
+belo orizonte	1	Belo Horizonte	378	-19.92083	-43.93778	643
+belo orizonti	1	Belo Horizonte	378	-19.92083	-43.93778	643
+belo sur tsiribihina	0	Belo sur Tsiribihina	1989	-19.69787	44.54587	438
+belo tsiribihina	1	Belo sur Tsiribihina	1989	-19.69787	44.54587	438
+belo vale	0	Belo Vale	378	-20.40778	-44.02444	394
+beloaj an frans	1	Belloy-en-France	1024	49.08837	2.37159	321
+beloberezka	1	Biloberizka	3608	48.14839	25.05894	100
+belobozhnitsa	1	Bilobozhnytsia	3596	49.04636	25.67764	100
+belocerkovka	1	Bilotserkivka	3595	49.6745	33.78702	285
+belocome	1	Bilecik	3500	40.14192	29.97932	487
+beloe	1	Bile	3597	48.49523	39.05051	383
+	1	Beloye	2831	45.04832	39.65143	349
+beloeil	0	Beloeil	470	45.56839	-73.20568	428
+	0	Beloeil	256	50.55047	3.73484	413
+beloej	1	Beloeil	470	45.56839	-73.20568	428
+beloen	1	Baulon	1022	47.98519	-1.93198	318
+beloeren	0	Belören	3455	37.63723	37.5803	100
+	0	Belören	3458	37.2148	32.55363	100
+	0	Belören	3515	40.86156	33.49557	100
+beloglinka	0	Beloglinka	3586	44.9949	34.04167	330
+belogor	1	Belogorskiy	1707	49.47887	83.14138	319
+belogore	1	Bilohirya	3603	49.99894	26.41442	372
+	1	Koktobe	1713	51.52983	77.47146	356
+	1	Belogor’ye	2853	50.48549	127.65954	350
+	1	Belogor’ye	2780	50.4904	40.0095	334
+belogorje	1	Belogor’ye	2853	50.48549	127.65954	350
+	1	Belogor’ye	2780	50.4904	40.0095	334
+belogorodka	1	Bilohorodka	3606	50.3898	30.22726	433
+	1	Bilohorodka	3603	50.00431	26.64165	326
+belogorovka	1	Bilohorivka	3597	48.92585	38.24674	306
+belogorsk	0	Belogorsk	2853	50.91239	128.51238	483
+	0	Belogorsk	2836	55.01778	88.48972	354
+	1	Bilohirsk	3586	45.05679	34.60386	422
+	1	Bilohorodka	3603	50.00431	26.64165	326
+	1	Belogorskiy	1707	49.47887	83.14138	319
+belogorsk i amur oblast	1	Belogorsk	2853	50.91239	128.51238	483
+belogorskas	1	Belogorsk	2853	50.91239	128.51238	483
+belogorskij	1	Belogorskiy	1707	49.47887	83.14138	319
+belogorskiy	0	Belogorskiy	1707	49.47887	83.14138	319
+belogorye	0	Belogor’ye	2853	50.48549	127.65954	350
+	0	Belogor’ye	2780	50.4904	40.0095	334
+	1	Koktobe	1713	51.52983	77.47146	356
+belogradchik	0	Belogradchik	285	43.62722	22.68361	376
+belogradcik	1	Belogradchik	285	43.62722	22.68361	376
+belogradtchik	1	Belogradchik	285	43.62722	22.68361	376
+belogradtgchik	1	Belogradchik	285	43.62722	22.68361	376
+belogradum	1	Belgrade	2775	44.80401	20.46513	641
+beloha	0	Beloha	1976	-25.16667	45.05	436
+belohrad	2	Lázně Bělohrad	730	50.42874	15.58269	357
+belohrod	1	Belgrade	2775	44.80401	20.46513	641
+beloi	1	Belyy	2777	55.84082	32.94072	362
+beloiannisz	0	Beloiannisz	1280	47.1824	18.82384	305
+beloit	0	Beloit	3647	42.50835	-89.03178	457
+	0	Beloit	3623	39.45612	-98.10616	358
+	2	South Beloit	3633	42.49307	-89.03678	389
+belojarovka	1	Biloiarivka	3587	47.79607	38.60247	318
+belojarsk	1	Beloyarsk	2839	53.4461	83.9048	403
+belojarskaja sloboda	1	Beloyarskiy	2825	56.75713	61.41629	410
+belojarskij	1	Beloyarskiy	2841	63.71194	66.67222	430
+	1	Beloyarskiy	2825	56.75713	61.41629	410
+beloje	1	Beloye	2831	45.04832	39.65143	349
+belojt	1	Beloit	3647	42.50835	-89.03178	457
+	1	Beloit	3623	39.45612	-98.10616	358
+belokalitvenskaya	1	Belaya Kalitva	2786	48.17927	40.7792	468
+belokamensk	1	Inkerman	3612	44.61391	33.6098	401
+belokan	1	Belokany	231	41.72626	46.40478	417
+belokani	1	Belokany	231	41.72626	46.40478	417
+belokanj	1	Belokany	231	41.72626	46.40478	417
+belokany	0	Belokany	231	41.72626	46.40478	417
+belokholunitskiy	1	Belaya Kholunitsa	2789	58.84031	50.83887	407
+belokholunitskiy zavod	1	Belaya Kholunitsa	2789	58.84031	50.83887	407
+belokolunitskiy	1	Belaya Kholunitsa	2789	58.84031	50.83887	407
+belokorovich	1	Bilokorovychi	3605	51.10707	28.01564	340
+belokorovichi	1	Bilokorovychi	3605	51.10707	28.01564	340
+belokourikha	1	Belokurikha	2839	51.99749	84.99714	417
+belokurakino	1	Bilokurakyne	3597	49.53306	38.72836	389
+belokuricha	1	Belokurikha	2839	51.99749	84.99714	417
+belokurih	1	Belokurikha	2839	51.99749	84.99714	417
+belokuriha	1	Belokurikha	2839	51.99749	84.99714	417
+belokurija	1	Belokurikha	2839	51.99749	84.99714	417
+belokurikha	0	Belokurikha	2839	51.99749	84.99714	417
+belolese	1	Bilolissya	3591	45.89209	29.69894	337
+beloluck	1	Bilolutsk	3597	49.69515	39.02365	357
+belolutsk	1	Bilolutsk	3597	49.69515	39.02365	357
+belolutskaya	1	Bilolutsk	3597	49.69515	39.02365	357
+belomorsk	0	Belomorsk	2820	64.53	34.76292	409
+belomorskas	1	Belomorsk	2820	64.53	34.76292	409
+belomorsku	1	Belomorsk	2820	64.53	34.76292	409
+belon	2	Riec-sur-Belon	1022	47.83333	-3.7	363
+belones	1	Los Belones	950	37.62157	-0.77866	338
+beloni tsiribihina	1	Belo sur Tsiribihina	1989	-19.69787	44.54587	438
+belonia	0	Belonia	1388	23.25178	91.45407	430
+beloniya	1	Belonia	1388	23.25178	91.45407	430
+belonu	1	Ağlasun	3473	37.64944	30.53417	365
+beloo yerdi	1	Bīlverdī	1420	38.2597	46.8705	309
+beloomut	0	Beloomut	2788	54.94478	39.33941	384
+beloomutovo	1	Beloomut	2788	54.94478	39.33941	384
+beloosjorski	1	Beloozyorskiy	2788	55.45978	38.44358	426
+beloostrov	0	Beloostrov	2778	60.15118	30.00151	332
+beloozersk	1	Byelaazyorsk	455	52.4731	25.1784	404
+beloozerskij	1	Beloozyorskiy	2788	55.45978	38.44358	426
+beloozerskiy	1	Beloozyorskiy	2788	55.45978	38.44358	426
+beloozjorskij	1	Beloozyorskiy	2788	55.45978	38.44358	426
+beloozyorskiy	0	Beloozyorskiy	2788	55.45978	38.44358	426
+beloozyorsky	1	Beloozyorskiy	2788	55.45978	38.44358	426
+belopa	0	Belopa	1293	-3.3849	120.3676	100
+belopole	1	Bilopillia	3589	51.14747	34.31079	419
+belopolje	1	Bilopillia	3589	51.14747	34.31079	419
+belopolye	1	Bilopillia	3589	51.14747	34.31079	419
+beloptichene	1	Ruzhintsi	285	43.62179	22.83286	311
+beloqorsk	1	Belogorsk	2853	50.91239	128.51238	483
+belorado	0	Belorado	959	42.42048	-3.19133	333
+beloran	1	Beluran	2306	5.8956	117.5557	350
+belorece	1	Ilaskhan-Yurt	2794	43.2791	46.10229	365
+belorecensk	1	Belorechensk	2821	44.77002	39.87246	474
+belorecenskas	1	Belorechensk	2821	44.77002	39.87246	474
+belorecenskoe	1	Ilaskhan-Yurt	2794	43.2791	46.10229	365
+beloreche	1	Ilaskhan-Yurt	2794	43.2791	46.10229	365
+belorechensk	0	Belorechensk	2821	44.77002	39.87246	474
+	0	Belorechensk	2789	58.77251	52.29357	317
+belorechenskaya	1	Belorechensk	2821	44.77002	39.87246	474
+belorechenskij	1	Belorechenskiy	2844	52.81197	103.52386	388
+belorechenskiy	0	Belorechenskiy	2844	52.81197	103.52386	388
+	1	Bilorichenskyi	3597	48.44703	39.1023	351
+belorechenskoe	1	Ilaskhan-Yurt	2794	43.2791	46.10229	365
+belorechye	1	Ilaskhan-Yurt	2794	43.2791	46.10229	365
+beloreck	1	Beloretsk	2800	53.96206	58.39996	485
+beloreckas	1	Beloretsk	2800	53.96206	58.39996	485
+beloren	0	Belören	3455	37.63723	37.5803	100
+	0	Belören	3458	37.2148	32.55363	100
+	0	Belören	3515	40.86156	33.49557	100
+beloret	1	Beloretsk	2800	53.96206	58.39996	485
+beloretchensk	1	Belorechensk	2821	44.77002	39.87246	474
+beloretk	1	Beloretsk	2800	53.96206	58.39996	485
+beloretschensk	1	Belorechensk	2821	44.77002	39.87246	474
+beloretschenskaja	1	Belorechensk	2821	44.77002	39.87246	474
+beloretsjensk	1	Belorechensk	2821	44.77002	39.87246	474
+beloretsk	0	Beloretsk	2800	53.96206	58.39996	485
+beloretskiy zavod	1	Beloretsk	2800	53.96206	58.39996	485
+beloretxensk	1	Belorechensk	2821	44.77002	39.87246	474
+belorezk	1	Beloretsk	2800	53.96206	58.39996	485
+belos	2	São Luís de Montes Belos	381	-16.525	-50.37222	453
+	2	Campos Belos	381	-13.03667	-46.77167	426
+belosersk	1	Belozërsk	2790	60.0288	37.8084	404
+beloslav	0	Beloslav	271	43.18717	27.70352	390
+beloslaw	1	Beloslav	271	43.18717	27.70352	390
+belostok	1	Białystok	2577	53.13333	23.16433	547
+belostoko	1	Białystok	2577	53.13333	23.16433	547
+belostrovas	1	Beloostrov	2778	60.15118	30.00151	332
+belotic	0	Belotić	2775	44.81782	19.54801	326
+belotich	1	Belotić	2775	44.81782	19.54801	326
+belotin	0	Bělotín	732	49.5912	17.80654	321
+belotsarsk	1	Kyzyl	2848	51.71108	94.43776	507
+belotserkovka	1	Bilotserkivka	3595	49.6745	33.78702	285
+belou	2	Skuhrov nad Bělou	730	50.22946	16.2923	303
+belous	1	Novyi Bilous	3607	51.53564	31.18894	315
+belous fols	1	Bellows Falls	3654	43.13341	-72.44398	349
+beloushovka	1	Bilousivka	3609	48.5356	27.33933	349
+belousovka	0	Belousovka	1707	50.13287	82.52481	400
+	1	Bilousivka	3609	48.5356	27.33933	349
+	1	Bilousivka	3594	49.94131	32.37656	322
+	1	Bilousivka	3601	47.42161	31.53289	311
+belousovo	0	Belousovo	2801	55.09499	36.6732	393
+belousovskoye	1	Belousovka	1707	50.13287	82.52481	400
+belova	1	Belovo	2836	54.42119	86.29907	488
+belovar	1	Bjelovar	1240	45.89789	16.85071	439
+belovas	1	Belovo	2836	54.42119	86.29907	488
+belovcy	1	Bilivtsi	3609	48.35	26.48333	305
+belovez	1	Białowieża	2577	52.7	23.86667	343
+belovezha	1	Białowieża	2577	52.7	23.86667	343
+belovo	0	Belovo	2836	54.42119	86.29907	488
+	0	Belovo	287	42.21395	24.01733	362
+	1	Beloslav	271	43.18717	27.70352	390
+	1	Zemen	275	42.47889	22.74917	333
+belovo i russland	1	Belovo	2836	54.42119	86.29907	488
+belovod	1	Bilovod	3589	50.66987	33.46456	301
+belovodsk	1	Bilovods'k	3597	49.20846	39.58975	394
+belovodskoe	1	Belovodskoye	1607	42.82944	74.1083	436
+belovodskoye	0	Belovodskoye	1607	42.82944	74.1083	436
+belowar	1	Bjelovar	1240	45.89789	16.85071	439
+belowo	1	Belovo	2836	54.42119	86.29907	488
+belowodskoje	1	Bilovods'k	3597	49.20846	39.58975	394
+beloyarovka	1	Biloiarivka	3587	47.79607	38.60247	318
+beloyarsk	0	Beloyarsk	2839	53.4461	83.9048	403
+	1	Beloyarskiy	2825	56.75713	61.41629	410
+beloyarskaya sloboda	1	Beloyarskiy	2825	56.75713	61.41629	410
+beloyarskiy	0	Beloyarskiy	2841	63.71194	66.67222	430
+	0	Beloyarskiy	2825	56.75713	61.41629	410
+beloyarskoye	1	Beloyarskiy	2825	56.75713	61.41629	410
+	1	Beloyarsk	2839	53.4461	83.9048	403
+beloye	0	Beloye	2831	45.04832	39.65143	349
+	1	Bile	3597	48.49523	39.05051	383
+	1	Lyubytino	2817	58.81441	33.39196	351
+	1	Belaya	2791	51.05878	35.71088	345
+beloyy	1	Beloye	2831	45.04832	39.65143	349
+belozernyj	1	Belozërnyy	2821	45.06748	38.72527	364
+belozernyy	0	Belozërnyy	2821	45.06748	38.72527	364
+belozersk	0	Belozërsk	2790	60.0288	37.8084	404
+belozersko	1	Belozërsk	2790	60.0288	37.8084	404
+belozerskoe	1	Belozerskoye	2835	55.82411	65.58757	364
+belozerskoye	0	Belozerskoye	2835	55.82411	65.58757	364
+belozjorka	1	Bilozerka	3610	46.62651	32.44447	398
+	1	Bilozirka	3601	47.08769	32.45117	325
+belozjornyj	1	Belozërnyy	2821	45.06748	38.72527	364
+belozjorsk	1	Belozërsk	2790	60.0288	37.8084	404
+belozjorskoe	1	Bilozerske	3587	48.53366	37.06272	417
+belozore	1	Bilozirya	3594	49.30105	31.89355	393
+belp	0	Belp	540	46.89129	7.49825	397
+belpahar	0	Belpahar	1387	21.8218	83.8458	459
+belpas	1	Belfast	1040	54.59682	-5.92541	554
+belpasso	0	Belpasso	1458	37.59192	14.97985	421
+belpassu	1	Belpasso	1458	37.59192	14.97985	421
+belpech	0	Belpech	1027	43.19817	1.75201	310
+belper	0	Belper	1038	53.0233	-1.48119	437
+belpero	1	Belper	1038	53.0233	-1.48119	437
+belpesh	1	Belpech	1027	43.19817	1.75201	310
+belpr	1	Belpre	3627	39.27396	-81.5729	381
+belpre	0	Belpre	3627	39.27396	-81.5729	381
+belpri	1	Belpre	3627	39.27396	-81.5729	381
+belpueg	1	Belpech	1027	43.19817	1.75201	310
+belpuig	1	Bellpuig	964	41.62595	1.01144	363
+belpur	1	Belper	1038	53.0233	-1.48119	437
+belqorod	1	Belgorod	2816	50.60343	36.58091	554
+belqrad	1	Belgrade	2775	44.80401	20.46513	641
+belriv sir alije	1	Bellerive-sur-Allier	1020	46.11652	3.40406	395
+belriv sjur ale	1	Bellerive-sur-Allier	1020	46.11652	3.40406	395
+belrose	0	Belrose	155	-33.73954	151.21033	364
+belrouz teras	1	Bellerose Terrace	3645	40.72066	-73.72596	334
+belrouz terras	1	Bellerose Terrace	3645	40.72066	-73.72596	334
+bels	1	Bells	3629	35.71118	-89.08756	339
+	1	Belz	3590	50.38256	24.00789	334
+bels korners	1	Bells Corners	469	45.31588	-75.83012	397
+belsan	1	Beslan	2797	43.19277	44.53274	455
+belsand	0	Belsand	1376	26.44365	85.40076	431
+belsele	0	Belsele	255	51.14598	4.08859	402
+belsh	0	Belsh	74	40.975	19.88194	100
+belshi	1	Belsh	74	40.975	19.88194	100
+belshovcy	1	Bilshivtsi	3608	49.18176	24.74028	329
+belsiio	1	Belsito	1456	39.17685	16.28745	265
+belsito	0	Belsito	1456	39.17685	16.28745	265
+	2	Montemaggiore Belsito	1458	37.84818	13.76206	355
+belsize park	0	Belsize Park	1038	51.54767	-0.17228	406
+belsk	1	Vel’sk	2822	61.06919	42.0992	436
+	1	Belz	3590	50.38256	24.00789	334
+	1	Belsk Duży	2572	51.82561	20.80847	100
+belsk duzy	0	Belsk Duży	2572	51.82561	20.80847	100
+belsk padljashski	1	Bielsk Podlaski	2577	52.76512	23.18647	442
+belsk podljaski	1	Bielsk Podlaski	2577	52.76512	23.18647	442
+belska podlaska	1	Bielsk Podlaski	2577	52.76512	23.18647	442
+belska volya	1	Bilska Volya	3602	51.45684	25.81198	324
+belskaya volya	1	Bilska Volya	3602	51.45684	25.81198	324
+belskiy gorodok	1	Starobilsk	3597	49.27881	38.9075	420
+belsko biala	1	Bielsko-Biala	2579	49.82245	19.04686	525
+belsko bjala	1	Bielsko-Biala	2579	49.82245	19.04686	525
+belskoye	1	Dmitriyevka	2796	52.88117	40.79009	383
+belso ferencvaros	0	Belső-Ferencváros	1277	47.48528	19.0647	368
+belsomajor	0	Belsőmajor	1277	47.39582	19.19291	312
+belsor	0	Belsor	1386	26.38182	91.35158	393
+belsunce	0	Belsunce	1026	43.29834	5.3766	366
+belsznica	0	Bełsznica	2579	49.97811	18.36313	304
+beltajm	1	Beltheim	749	50.10606	7.46208	332
+beltangadi	0	Beltangadi	1370	13.98333	75.3	389	Shimoga
+	0	Beltangadi	1370	12.9795	75.26995	389	Dakshina Kannada
+beltangady	1	Beltangadi	1370	13.98333	75.3	389	Shimoga
+belterra	0	Belterra	363	-2.63639	-54.93722	425
+belthangady	0	Belthangady	1370	12.98799	75.28241	388
+belthara	1	Bilthra	1366	26.12705	83.89148	424
+beltheim	0	Beltheim	749	50.10606	7.46208	332
+belthiug	1	Beltiug	2773	47.55	22.85	351
+beltiglio	1	Beltiglio-San Giovanni	1461	41.06239	14.75273	324
+beltiglio di ceppaloni	1	Beltiglio-San Giovanni	1461	41.06239	14.75273	324
+beltiglio san giovanni	0	Beltiglio-San Giovanni	1461	41.06239	14.75273	324
+beltinci	0	Beltinci	3100	46.60541	16.24123	338
+beltintsi	1	Beltinci	3100	46.60541	16.24123	338
+beltiug	0	Beltiug	2773	47.55	22.85	351
+beltjorbet	1	Belturbet	1327	54.1	-7.45	314
+beltkhajm	1	Beltheim	749	50.10606	7.46208	332
+beltline	0	Beltline	468	51.03951	-114.07087	411
+belton	0	Belton	3618	31.05601	-97.46445	431
+	0	Belton	3634	38.81195	-94.5319	407
+	0	Belton	3628	34.52289	-82.49429	364
+	0	Belton	1038	53.55	-0.81667	340
+	1	Lula	3632	34.3876	-83.66629	346
+beltran	0	Beltrán	130	-27.82696	-64.05846	373
+	0	Beltrán	641	4.80165	-74.74177	249
+	2	Fray Luis A. Beltrán	119	-32.79122	-60.72819	416
+	2	Fray Luis Beltrán	132	-33.0069	-68.65715	389
+	2	Fray Luis Beltrán	131	-39.31369	-65.76002	380
+beltran francisko	1	Francisco Beltrão	376	-26.08111	-53.055	501
+beltrao	2	Francisco Beltrão	376	-26.08111	-53.055	501
+	2	Engenheiro Beltrão	376	-23.79722	-52.26917	415
+beltrum	0	Beltrum	2411	52.06667	6.56389	311
+beltsi	1	Bălţi	1907	47.76291	27.92854	510
+beltsvil	1	Beltsville	3626	39.03483	-76.90747	422
+beltsvill	1	Beltsville	3626	39.03483	-76.90747	422
+beltsville	0	Beltsville	3626	39.03483	-76.90747	422
+beltsy	1	Bălţi	1907	47.76291	27.92854	510
+belturbet	0	Belturbet	1327	54.1	-7.45	314
+belu aryzonty	1	Belo Horizonte	378	-19.92083	-43.93778	643
+belu orizonti	1	Belo Horizonte	378	-19.92083	-43.93778	643
+beluah	2	Long Beluah	1315	2.75992	117.08905	100
+belud	2	Kota Belud	2306	6.351	116.4305	411
+belun	1	Belluno	1462	46.14262	12.2156	440
+belur	0	Belūr	1370	13.16558	75.86519	435
+	0	Belūr	1363	11.70752	78.41437	397
+beluran	0	Beluran	2306	5.8956	117.5557	350
+beluru	0	Beluru	2309	3.98333	114.1	446
+belusa	0	Beluša	3180	49.0649	18.32685	378
+belushja guba	1	Belush’ya Guba	2822	71.54048	52.33338	330
+belushya	1	Belush’ya Guba	2822	71.54048	52.33338	330
+belushya guba	0	Belush’ya Guba	2822	71.54048	52.33338	330
+belushye	1	Belush’ya Guba	2822	71.54048	52.33338	330
+belusja guba	1	Belush’ya Guba	2822	71.54048	52.33338	330
+belusovka	1	Belousovka	1707	50.13287	82.52481	400
+belvaros	1	Csepel-Belváros	1277	47.43031	19.06842	372
+belvaros lipotvaros	1	Budapest V. kerület	1277	47.49958	19.05115	412
+belvata	0	Belvata	1370	12.35539	76.64956	394
+belvaux	0	Belvaux	1825	49.51014	5.92414	392
+belve	1	Belëv	2806	53.81217	36.13339	418
+	1	Belvès	1015	44.77635	1.00721	318
+belveder	1	Belvedere	1038	51.49114	0.15136	374
+	1	Belvedere	3656	34.04057	-118.16924	302	Los Angeles County
+belvedere	0	Belvedere	1462	45.69001	11.7718	384
+	0	Belvedere	1458	37.08839	15.21314	380
+	0	Belvedere	3628	33.53097	-81.94484	376
+	0	Belvedere	1038	51.49114	0.15136	374
+	0	Belvedere	468	53.59312	-113.43864	340
+	0	Belvedere	3656	37.8727	-122.46442	333	Marin County
+	0	Belvedere	3656	34.04057	-118.16924	302	Los Angeles County
+	1	Belvidere	3633	42.26391	-88.84427	440
+	1	Belvedere Marittimo	1456	39.6193	15.8622	379
+	1	Belvidere	3637	40.82982	-75.07767	342
+	1	Belvedere Spinello	1456	39.20674	16.89233	335
+	2	Mid-Town Belvedere	3626	39.30406	-76.61659	337
+	2	San Pietro Belvedere	1470	43.57011	10.66604	318
+	2	Lizzano in Belvedere	1463	44.16135	10.89408	277
+belvedere di siracusa	1	Belvedere	1458	37.08839	15.21314	380
+belvedere di spinello	1	Belvedere Spinello	1456	39.20674	16.89233	335
+belvedere estates	2	Lake Belvedere Estates	3621	26.68923	-80.13338	352
+belvedere langhe	0	Belvedere Langhe	1467	44.49361	7.97387	243
+belvedere marittimo	0	Belvedere Marittimo	1456	39.6193	15.8622	379
+belvedere ostrense	0	Belvedere Ostrense	1472	43.57896	13.16724	311
+belvedere park	0	Belvedere Park	3632	33.75483	-84.26742	418
+belvedere piano tavola	0	Belvedere-Piano Tavola	1458	37.52955	14.98786	320
+belvedere spinello	0	Belvedere Spinello	1456	39.20674	16.89233	335
+belvedere tiburon	1	Tiburon	3656	37.87354	-122.45664	396
+	1	Belvedere	3656	37.8727	-122.46442	333	Marin County
+belvedete	1	Belvedere	1458	37.08839	15.21314	380
+belvedir	1	Belvedere	3628	33.53097	-81.94484	376
+	1	Belvedere	3656	37.8727	-122.46442	333	Marin County
+belvedir park	1	Belvedere Park	3632	33.75483	-84.26742	418
+belveglio	0	Belveglio	1467	44.83012	8.32864	218
+belvend	1	Belfeld	2418	51.3125	6.11528	375
+belver	0	Belver	2676	41.24696	-7.27594	305
+belver de cinca	0	Belver de Cinca	956	41.69272	0.17827	314
+belver de los montes	0	Belver de los Montes	959	41.72284	-5.45182	264
+belverde	0	Belverde	1470	43.3482	11.30763	308
+belveren	1	Belören	3455	37.63723	37.5803	100
+	1	Belören	3515	40.86156	33.49557	100
+belves	0	Belvès	1015	44.77635	1.00721	318
+belvi	0	Belvì	1457	39.96181	9.18419	283
+belvider	1	Belvidere	3633	42.26391	-88.84427	440
+	1	Belvedere	3628	33.53097	-81.94484	376
+	1	Belvedere	3656	37.8727	-122.46442	333	Marin County
+belvider park	1	Belvedere Park	3632	33.75483	-84.26742	418
+belvidere	0	Belvidere	3633	42.26391	-88.84427	440
+	0	Belvidere	3637	40.82982	-75.07767	342
+belvidir	1	Belvidere	3633	42.26391	-88.84427	440
+	1	Belvidere	3637	40.82982	-75.07767	342
+belvieu	2	Mont Belvieu	3618	29.84772	-94.89076	372
+belvil	1	Belleville	469	44.16682	-77.38277	471
+	1	Belleville	3633	38.52005	-89.98399	462
+	1	Belleville	1020	46.10867	4.7492	380
+	1	Bellville	3618	29.95023	-96.25719	363
+	1	Belleville	3644	42.20476	-83.48521	359
+	1	Belleville	3623	39.82445	-97.63254	328
+	1	Bellville	3627	40.62006	-82.51072	327
+	1	Belleville	3639	40.60507	-77.72555	326
+belvil na mezi	1	Belleville-sur-Meuse	1018	49.17863	5.3719	351
+belvil sir vi	1	Belleville-sur-Vie	1021	46.7829	-1.4307	351
+belvil sjur vi	1	Belleville-sur-Vie	1021	46.7829	-1.4307	351
+belvill	1	Belleville	3644	42.20476	-83.48521	359
+	1	Belville	3636	34.23	-77.9892	329
+	1	Belleville	3639	40.60507	-77.72555	326
+belville	0	Belville	3636	34.23	-77.9892	329
+belvinum	1	Belvì	1457	39.96181	9.18419	283
+belviran	1	Belören	3458	37.2148	32.55363	100
+belvirdi	1	Bīlverdī	1420	38.2597	46.8705	309
+belvis de la jara	0	Belvis de la Jara	951	39.75768	-4.94932	325
+belvju	1	Bellevue	3663	47.61038	-122.20068	515
+	1	Bellevue	3651	41.13667	-95.89084	474
+	1	Bellevue	3647	44.44416	-87.9201	419
+	1	Bellevue	3631	38.826	-77.01	398
+	1	Bellevue	3639	40.49396	-80.05172	392
+	1	Bellevue	3627	41.27366	-82.84158	390
+	1	Bellevue	3624	39.10645	-84.47883	377
+	1	Bellevue	3642	42.2876	-71.14533	372
+	1	Belleview	3621	29.05526	-82.06231	368
+	1	Bellevue	3661	43.46352	-114.2606	336
+	1	Bellevue	3648	42.25863	-90.42291	334
+	1	Bellevue	3633	40.68448	-89.6801	329
+	1	Bellevue	3644	42.44337	-85.01805	311
+belvo	1	Belvaux	1825	49.51014	5.92414	392
+belvoir	2	Fort Belvoir	3619	38.7119	-77.14589	385
+belvud	1	Bellwood	3633	41.88142	-87.88312	429
+belvue	1	Bellevue	3627	41.27366	-82.84158	390
+belwa	2	Mayo-Belwa	2362	9.05421	12.05794	380
+belx	1	Balkh	22	36.75635	66.8972	506
+bely	1	Belyy	2777	55.84082	32.94072	362
+bely kolodes	1	Bilyi Kolodiaz	3598	50.20412	37.11265	357
+bely kolodez	1	Bilyi Kolodiaz	3598	50.20412	37.11265	357
+bely yar	1	Belyy Yar	2837	58.44258	85.04515	389
+belya ownon	1	Bella Unión	3677	-30.25966	-57.59919	409
+belyaevka	1	Bilyayivka	3591	46.48427	30.2089	410
+belyani	1	Bielany	2572	52.29242	20.93531	512	Warszawa
+belyashi	0	Belyashi	2847	49.709	87.423	308
+belyayevka	0	Belyayevka	2827	51.39672	56.40698	371
+	1	Bilyayivka	3598	49.26513	36.31168	281
+belyayevskiy	1	Belyayevka	2827	51.39672	56.40698	371
+belye berega	1	Belyye Berega	2798	53.20851	34.66405	402
+belye stolby	1	Belyye Stolby	2788	55.33136	37.854	375
+belye vody	1	Aksu	1717	42.42193	69.82709	442
+belyj	1	Belyy	2777	55.84082	32.94072	362
+belyj gorodok	1	Belyy Gorodok	2777	56.965	37.5125	344
+belyj jar	1	Belyy Yar	2841	61.26491	73.24104	422
+	1	Belyy Yar	2846	53.59442	91.38197	395
+	1	Belyy Yar	2837	58.44258	85.04515	389
+belyj kljuch	1	Tetritsqaro	1057	41.54379	44.46181	370
+belyj kolodez	1	Bilyi Kolodiaz	3598	50.20412	37.11265	357
+belykshi	1	Balykshi	1704	47.06667	51.86667	428
+belynichi	0	Belynichi	458	53.9952	29.7091	398
+belyy	0	Belyy	2777	55.84082	32.94072	362
+belyy bychek	1	Chagoda	2790	59.164	35.3285	386
+belyy bychok	1	Chagoda	2790	59.164	35.3285	386
+belyy gorodok	0	Belyy Gorodok	2777	56.965	37.5125	344
+belyy kolodez	1	Bilyi Kolodiaz	3598	50.20412	37.11265	357
+belyy yar	0	Belyy Yar	2841	61.26491	73.24104	422
+	0	Belyy Yar	2846	53.59442	91.38197	395
+	0	Belyy Yar	2837	58.44258	85.04515	389
+belyye berega	0	Belyye Berega	2798	53.20851	34.66405	402
+belyye berezki	1	Belaya Berëzka	2798	52.38481	33.4823	376
+belyye kresty	1	Sazonovo	2790	59.0919	35.2268	355
+belyye oslavy	1	Bili Oslavy	3608	48.4819	24.69848	364
+belyye stolby	0	Belyye Stolby	2788	55.33136	37.854	375
+belyye vody	1	Aksu	1717	42.42193	69.82709	442
+belz	0	Belz	1022	47.67643	-3.1701	355
+	0	Belz	3590	50.38256	24.00789	334
+belza	1	Belz	3590	50.38256	24.00789	334
+belzas	1	Belz	3590	50.38256	24.00789	334
+belzec	0	Bełżec	2571	50.38453	23.43839	344
+	1	Belz	3590	50.38256	24.00789	334
+belzeg	1	Beaucé	1022	48.33852	-1.15722	307
+belzhante	1	Belgentier	1026	43.24535	5.99933	327
+belzhantje	1	Belgentier	1026	43.24535	5.99933	327
+belzhice	1	Bełżyce	2571	51.17415	22.28027	384
+belzice	1	Bełżyce	2571	51.17415	22.28027	384
+belzig	1	Bad Belzig	753	52.14184	12.59272	408
+belzona	1	Belzoni	3635	33.18429	-90.48926	332
+belzoni	0	Belzoni	3635	33.18429	-90.48926	332
+belzyce	0	Bełżyce	2571	51.17415	22.28027	384
+bem	1	Beni Mellal	1898	32.33725	-6.34983	532
+bem sera	1	Tupirama	361	-8.97278	-48.18778	330
+bema	0	Bema	1466	46.10819	9.56414	216
+	1	Béréman	577	8.39686	-6.76193	348
+bemadi	0	Bémadi	566	6.4935	-6.63674	344
+bemaico	1	Bemaitso	1990	-17.06667	48.5	390
+bemaitso	0	Bemaitso	1990	-17.06667	48.5	390
+beman	1	Béréman	577	8.39686	-6.76193	348
+bemavogo	0	Bémavogo	571	9.02243	-5.46561	321
+bemba	1	Jovellanos	688	22.80454	-81.19177	467
+bemban	0	Bemban	2311	2.2684	102.3746	416
+bembe	0	Bembe	101	-7.02893	14.30681	100
+	1	Tombôco	102	-6.80517	13.33017	431
+	1	Toyoura	1551	42.57306	140.70833	362
+bembeledougou	1	Gbambélédougou	567	8.08187	-4.4594	322
+bembereke	0	Bembèrèkè	323	10.22827	2.66335	449
+bembibire	1	Bembibre	959	42.61771	-6.41545	400
+bembibre	0	Bembibre	959	42.61771	-6.41545	400
+bembibro	1	Bembibre	959	42.61771	-6.41545	400
+bembla	1	Banbalah	3421	35.7	10.8	409
+bembla et mnara	0	Bembla et Mnara	3421	35.6991	10.7952	421
+bembo	1	Pörnbach	747	48.61667	11.46667	330
+bembribe	1	Bembibre	959	42.61771	-6.41545	400
+bembridge	0	Bembridge	1038	50.68634	-1.08275	357
+bembridzh	1	Bembridge	1038	50.68634	-1.08275	357
+bemel	1	Bemmel	2411	51.89167	5.89861	408
+bemenkirkh	1	Böhmenkirch	748	48.68333	9.93333	376
+bement	0	Bement	3633	39.92198	-88.57201	323
+bemerode	0	Bemerode	754	52.35	9.83333	399
+bemetara	0	Bemetāra	1382	21.71556	81.53423	446
+bemfica	0	Bemfica	2670	39.14325	-8.68717	349
+	1	Benfica	100	-8.94432	13.16431	528
+bemfica do ribatejo	1	Bemfica	2670	39.14325	-8.68717	349
+bemidji	0	Bemidji	3649	47.47356	-94.88028	416
+bemidzhi	1	Bemidji	3649	47.47356	-94.88028	416
+bemidzi	1	Bemidji	3649	47.47356	-94.88028	416
+bemijigamaag	1	Bemidji	3649	47.47356	-94.88028	416
+beminster	1	Beaminster	1038	50.809	-2.7391	347
+bemis	0	Bemis	3642	42.36871	-71.20367	387
+bemmel	0	Bemmel	2411	51.89167	5.89861	408
+bemon harbor	1	Benton Harbor	3644	42.11671	-86.45419	400
+bemovo	1	Bemowo	2572	52.2546	20.90844	509
+bemowo	0	Bemowo	2572	52.2546	20.90844	509
+bempflingen	0	Bempflingen	748	48.57178	9.26834	353
+bempton	0	Bempton	1038	54.13036	-0.17853	302
+bemroe	1	Bevenrode	754	52.34026	10.57743	321
+ben	0	Ben	1435	32.54037	50.74515	411
+	1	Benghazi	1873	32.11486	20.06859	588
+	1	Bern	540	46.94809	7.44744	539
+ben adda	2	Sidi Ben Adda	841	35.30586	-1.18136	407
+ben ahin	0	Ben-Ahin	256	50.50415	5.18683	357
+ben ahmed	0	Ben Ahmed	1902	33.06635	-7.24161	456
+ben alean	2	Hawe Ben Alean	1400	35.27135	43.37825	318
+ben ameur	2	Dar Haj Ahmed Ben Ameur	3438	35.66564	9.96665	347
+ben aoun	0	Ben Aoun	3439	34.85261	9.14391	397
+ben arous	0	Ben Arous	3441	36.75452	10.22167	495
+ben arus	1	Ben Arous	3441	36.75452	10.22167	495
+ben arusas	1	Ben Arous	3441	36.75452	10.22167	495
+ben avon	0	Ben Avon	3639	40.50812	-80.08311	325
+ben calah	2	Al Fqih Ben Çalah	1898	32.50213	-6.68771	505
+ben carrich	1	Ben Qarrich	1894	35.5109	-5.42047	385
+ben cat	0	Bến Cát	3746	11.15	106.6	556
+ben cau	0	Bến Cầu	3750	11.11051	106.17924	100
+ben cui	1	Xóm Bến Củi	3750	11.26667	106.35	371
+ben de bretan	1	Bain-de-Bretagne	1022	47.84687	-1.68579	379
+ben ehjvon	1	Ben Avon	3639	40.50812	-80.08311	325
+ben gardan	1	Ben Gardane	3442	33.13783	11.21965	494
+ben gardane	0	Ben Gardane	3442	33.13783	11.21965	494
+ben guerir	0	Ben Guerir	1897	32.24088	-7.95397	499
+ben gurion	2	Midreshet Ben-Gurion	1334	30.85154	34.7834	330
+ben hamdouche	2	Sidi Ali Ben Hamdouche	1902	33.28665	-8.32664	398
+ben hassene	2	Dar Ali Ben Hassene	3421	35.5	10.7	371
+ben jarrar ait amira	1	Ben Jerrar	1901	30.26224	-9.50377	472
+ben jerra	1	Ben Jerrar	1901	30.26224	-9.50377	472
+ben jerrar	0	Ben Jerrar	1901	30.26224	-9.50377	472
+ben karrich	1	Ben Qarrich	1894	35.5109	-5.42047	385
+ben kat	1	Bến Cát	3746	11.15	106.6	556
+ben khalaf	1	Ḩorr	1417	32.1449	48.39109	396
+ben khalifa	2	Bir Ali Ben Khalifa	3440	34.73592	10.0924	369
+ben khedda	2	Draa Ben Khedda	823	36.73436	3.96223	447
+ben khoa	1	Biên Hòa	3748	10.94469	106.82432	610
+ben le ben	1	Bains-les-Bains	1018	48.00113	6.26492	321
+ben lomond	0	Ben Lomond	3656	37.08911	-122.08635	380
+ben mehidi	0	Ben Mehidi	862	36.76967	7.90641	445
+ben metir	0	Ben Metir	3428	36.75444	8.75139	303
+ben nour	2	Sidi Ben Nour	3421	35.53333	10.91667	366
+ben qarrich	0	Ben Qarrich	1894	35.5109	-5.42047	385
+ben sent radegond	1	Baignes-Sainte-Radegonde	1015	45.38451	-0.23625	311
+ben sent radgon	1	Baignes-Sainte-Radegonde	1015	45.38451	-0.23625	311
+ben sent radgond	1	Baignes-Sainte-Radegonde	1015	45.38451	-0.23625	311
+ben sir ust	1	Bains-sur-Oust	1022	47.70335	-2.07199	352
+ben sjur ust	1	Bains-sur-Oust	1022	47.70335	-2.07199	352
+ben sliman	1	Benslimane	1902	33.61601	-7.12153	479
+ben sokrane	1	Bensekrane	822	35.07465	-1.22431	433
+ben sung	0	Bến Sung	3756	19.63141	105.57815	100
+ben taieb	0	Ben Taieb	1895	35.04427	-3.45418	419
+ben thuy	0	Bến Thủy	3737	18.65	105.7	423
+ben tib	1	Ben Taieb	1895	35.04427	-3.45418	419
+ben tieb	1	Ben Taieb	1895	35.04427	-3.45418	419
+ben tranh	1	Tân Hiệp	3757	10.44905	106.34386	100
+ben tre	0	Bến Tre	3751	10.24147	106.37585	510
+ben zakai	1	Ben Zakkay	1333	31.85612	34.72747	301
+ben zakaj	1	Ben Zakkay	1333	31.85612	34.72747	301
+ben zakay	1	Ben Zakkay	1333	31.85612	34.72747	301
+ben zakkaj	1	Ben Zakkay	1333	31.85612	34.72747	301
+ben zakkay	0	Ben Zakkay	1333	31.85612	34.72747	301
+ben zakki	1	Ben Zakkay	1333	31.85612	34.72747	301
+bena	0	Bena	2353	11.28444	5.93472	392
+	0	Béna	577	7.98126	-6.67885	323
+	1	Bene	3599	48.16656	22.75723	315
+	2	Itta Bena	3635	33.49512	-90.31981	329
+bena jurt	1	Benoy-Yurt	2794	43.69305	45.05025	375
+bena yurt	1	Benoy-Yurt	2794	43.69305	45.05025	375
+benab	1	Bonāb	1420	37.3404	46.0561	493
+	1	Benab-e Marand	1420	38.4283	45.9071	364
+benab e marand	0	Benab-e Marand	1420	38.4283	45.9071	364
+benabarre	1	Benavarri / Benabarre	956	42.10586	0.48211	305
+benabarri	1	Benavarri / Benabarre	956	42.10586	0.48211	305
+benacazon	0	Benacazón	947	37.35289	-6.19663	376
+benach	1	Belle-Isle-en-Terre	1022	48.54477	-3.39583	306
+benaco	2	San Felice del Benaco	1466	45.58276	10.5538	349
+	2	Torri del Benaco	1462	45.61013	10.68669	339
+benafarces	0	Benafarces	959	41.62133	-5.29285	212
+benafigos	0	Benafigos	949	40.27641	-0.20772	228
+benagebe	1	Benagéber	949	39.71667	-1.1	227
+benageber	0	Benagéber	949	39.71667	-1.1	227
+benagever	1	Benagéber	949	39.71667	-1.1	227
+benaguacil	1	Benaguasil	949	39.6	-0.58333	404
+benaguasil	0	Benaguasil	949	39.6	-0.58333	404
+benahadur	1	Benahadux	947	36.92493	-2.45941	350
+benahadux	0	Benahadux	947	36.92493	-2.45941	350
+benahavis	0	Benahavís	947	36.52361	-5.04631	336
+benahmed	1	Ben Ahmed	1902	33.06635	-7.24161	456
+benai beraq	1	Bnei Brak	1336	32.08074	34.8338	536
+benaixep	1	Benagéber	949	39.71667	-1.1	227
+benaixeve	1	Benagéber	949	39.71667	-1.1	227
+benakanahalli	1	Benkanhalli	1370	15.86408	74.45701	404
+benakheber	1	Benagéber	949	39.71667	-1.1	227
+benala	1	Benalla	156	-36.55113	145.98425	397
+benalauria	0	Benalauría	947	36.59445	-5.26099	268
+benalla	0	Benalla	156	-36.55113	145.98425	397
+benalmadena	0	Benalmádena	947	36.5961	-4.57267	477
+benalua de guadix	0	Benalúa de Guadix	947	37.35191	-3.16404	351
+benalua de las villas	0	Benalúa de las Villas	947	37.42742	-3.68346	314
+benalup casas viejas	0	Benalup-Casas Viejas	947	36.34375	-5.8128	383
+benam	1	Benamargosa	947	36.83499	-4.19362	319
+benamargosa	0	Benamargosa	947	36.83499	-4.19362	319
+benamaurel	0	Benamaurel	947	37.60826	-2.7025	336
+benameji	0	Benamejí	947	37.26833	-4.54123	369
+benamocarra	0	Benamocarra	947	36.79075	-4.16146	346
+benan	1	Banān	3273	35.97358	37.30234	100
+benand	1	Mets Parni	92	40.83472	44.11108	331
+benang setar	1	Ban Nang Sata	3365	6.26638	101.26461	100
+benanou	0	Bénanou	573	7.06522	-4.00069	335
+benaocaz	0	Benaocaz	947	36.70069	-5.42222	287
+benaojan	0	Benaoján	947	36.71929	-5.2522	322
+benaouin	1	Bonaouin	578	6.56474	-3.76066	405
+benaraby	0	Benaraby	154	-24.00417	151.3341	312
+benares	1	Varanasi	1366	25.31668	83.01041	607
+benarraba	0	Benarrabá	947	36.5512	-5.27608	275
+benas	1	Benasque	956	42.60528	0.52305	335
+benasal	1	Benassal	949	40.3769	-0.1397	313
+benasau	0	Benasau	949	38.69047	-0.34278	240
+benasc	1	Benasque	956	42.60528	0.52305	335
+benaske	1	Benasque	956	42.60528	0.52305	335
+benasque	0	Benasque	956	42.60528	0.52305	335
+benasque benas	1	Benasque	956	42.60528	0.52305	335
+benassal	0	Benassal	949	40.3769	-0.1397	313
+benatae	0	Benatae	947	38.35323	-2.65121	100
+benatanduz	2	Cañada de Benatanduz	956	40.57934	-0.53682	189
+benatki na jizeri	1	Benátky nad Jizerou	731	50.29085	14.82343	390
+benatki nad jizerou	1	Benátky nad Jizerou	731	50.29085	14.82343	390
+benatky	1	Venice	1462	45.43713	12.33265	471
+	1	Benátky nad Jizerou	731	50.29085	14.82343	390
+benatky nad jizerou	0	Benátky nad Jizerou	731	50.29085	14.82343	390
+benaudalla	2	Vélez de Benaudalla	947	36.83244	-3.51539	342
+benaulim	0	Benaulim	1374	15.26435	73.92812	408
+benavarri	1	Benavarri / Benabarre	956	42.10586	0.48211	305
+benavarri benabarre	0	Benavarri / Benabarre	956	42.10586	0.48211	305
+benavente	0	Benavente	959	42.00249	-5.67826	428
+	0	Benavente	2670	38.97919	-8.80759	395
+	2	Cubo de Benavente	959	42.1249	-6.16342	221
+benavides	0	Benavides	959	42.50442	-5.89442	346
+	0	Benavides	3618	27.59892	-98.40807	312
+	2	Manuel Benavides	2290	29.10722	-103.90639	297
+benavides de orbigo	1	Benavides	959	42.50442	-5.89442	346
+benavites	0	Benavites	949	39.73333	-0.25	282
+benbam	1	Bemban	2311	2.2684	102.3746	416
+benbecula	0	Benbecula	1039	57.44737	-7.34273	309
+benbrook	0	Benbrook	3618	32.67319	-97.46058	435
+benbruk	1	Benbrook	3618	32.67319	-97.46058	435
+benbu	1	Bengbu	617	32.94083	117.36083	599
+bench	2	East Wenatchee Bench	3663	47.42568	-120.28118	395
+benchalak	0	Benchalak	3348	14.79583	104.67017	100
+	1	Siao	3348	14.79583	104.67017	100
+bencheng	0	Bencheng	627	39.5	118.7	100
+benchu	0	Benchu	616	26.77111	109.29056	316
+benchu zhen	1	Benchu	616	26.77111	109.29056	316
+bencin	1	Bentzin	750	53.94608	13.2732	302
+bencoolen	0	Bencoolen	2953	1.29867	103.85018	283
+bencovazzo	1	Benkovac	1246	44.03444	15.61278	340
+bend	0	Bend	3665	44.05817	-121.31531	494
+	2	South Bend	3622	41.68338	-86.25001	501
+	2	Mission Bend	3618	29.69384	-95.66495	456
+	2	West Bend	3647	43.42528	-88.18343	450
+	2	Great Bend	3623	38.36446	-98.76481	420
+	2	North Bend	3665	43.4065	-124.22428	399
+	2	Hornsby Bend	3618	30.24743	-97.58333	383
+	2	North Bend	3663	47.49566	-121.78678	383
+	2	Big Bend	3279	-26.7905	31.93736	381
+	2	River Bend	3636	35.06905	-77.1469	350
+	2	Hudson Bend	3618	30.41714	-97.92918	348
+	2	Grand Bend	469	43.31678	-81.74978	348
+	2	Horseshoe Bend	3630	36.22923	-91.76431	332
+	2	Gila Bend	3655	32.94782	-112.71683	331
+	2	Tailem Bend	152	-35.25226	139.45546	322
+	2	South Bend	3663	46.66315	-123.80461	321
+	2	Big Bend	3647	42.8814	-88.20676	312
+	2	Vienna Bend	3625	31.73239	-93.041	310
+	2	North Bend	3651	41.46195	-96.77975	309
+	2	Big Bend	467	49.19766	-122.97843	292
+bendale	0	Bendale	469	43.76681	-79.25326	418
+bendary	1	Bender	1941	46.83158	29.47671	504
+bende	0	Bende	2375	5.55874	7.63359	490
+bende kouassikro	0	Bendé Kouassikro	567	7.66667	-5.14505	343
+bendefla	0	Bendéfla	566	6.72384	-5.49777	322
+bendehr	1	Bender	1941	46.83158	29.47671	504
+bendehr abas	1	Bandar Abbas	1443	27.1865	56.2808	555
+bendekro	0	Bendékro	573	6.84737	-4.59025	301
+bender	0	Bender	1941	46.83158	29.47671	504
+bender abas	1	Bandar Abbas	1443	27.1865	56.2808	555
+bender abbas	1	Bandar Abbas	1443	27.1865	56.2808	555
+bender bayla	1	Bandarbeyla	3217	9.4942	50.8122	414
+bender beila	1	Bandarbeyla	3217	9.4942	50.8122	414
+bender beyla	1	Bandarbeyla	3217	9.4942	50.8122	414
+bender ebbas	1	Bandar Abbas	1443	27.1865	56.2808	555
+bender ehnzeli	1	Bandar-e Anzalī	1421	37.47318	49.45785	507
+bender eregli	1	Ereğli	3504	41.28261	31.41806	495
+bender erekli	1	Ereğli	3504	41.28261	31.41806	495
+bender imam humeyni	1	Bandar-e Emam Khomeyni	1417	30.43698	49.10288	489
+bender imam khomejni	1	Bandar-e Emam Khomeyni	1417	30.43698	49.10288	489
+bender khomejni	1	Bandar-e Emam Khomeyni	1417	30.43698	49.10288	489
+bender makhshekhr	1	Bandar-e Māhshahr	1417	30.55655	49.18852	521
+bender qaasin	1	Bosaso	3217	11.28421	49.18158	487
+bender qasin	1	Bosaso	3217	11.28421	49.18158	487
+bendera	1	Bender	1941	46.83158	29.47671	504
+benderai	1	Bender	1941	46.83158	29.47671	504
+benderessou	1	Bendressou	573	6.55499	-4.954	316
+benderi	1	Bender	1941	46.83158	29.47671	504
+bendern	0	Bendern	1767	47.21199	9.50678	322
+bendery	1	Bender	1941	46.83158	29.47671	504
+bendestorf	0	Bendestorf	754	53.33583	9.96154	335
+bendiai	1	Bandiay	566	7.2	-6.18333	393
+bendigo	0	Bendigo	156	-36.75818	144.28024	501
+	2	North Bendigo	156	-36.74363	144.28791	331
+	2	East Bendigo	156	-36.74157	144.31894	301
+bendigo city centre	0	Bendigo city centre	156	-36.75698	144.27957	346
+bendita	2	San Miguel Agua Bendita	2269	19.62595	-100.08331	340
+	2	San Pedro de La Bendita	876	-3.94256	-79.43461	100
+bendito	2	Palo Bendito	2271	20.45633	-98.49943	310
+bendo	0	Bendo	1291	-8.0946	111.744	100
+bendon	1	Bandon	3665	43.119	-124.40845	349
+bendorf	0	Bendorf	749	50.42289	7.57924	424
+bendressou	0	Bendressou	573	6.55499	-4.954	316
+bendzari	1	Bendzary	3591	47.9288	29.67703	312
+bendzary	0	Bendzary	3591	47.9288	29.67703	312
+bendzhin	1	Będzin	2579	50.32607	19.12565	477
+bendzin	1	Będzin	2579	50.32607	19.12565	477
+bendzina	1	Będzin	2579	50.32607	19.12565	477
+bendzinas	1	Będzin	2579	50.32607	19.12565	477
+bene	0	Bene	3599	48.16656	22.75723	315
+	1	Besné	1021	47.39738	-2.09137	335
+	1	Bénye	1276	47.3539	19.54324	309
+bene berac	1	Bnei Brak	1336	32.08074	34.8338	536
+bene berak	1	Bnei Brak	1336	32.08074	34.8338	536
+bene berakas	1	Bnei Brak	1336	32.08074	34.8338	536
+bene beraq	1	Bnei Brak	1336	32.08074	34.8338	536
+bene berit	1	Moledet	1331	32.58687	35.43972	309
+bene darom	1	Bne Darom	1333	31.82034	34.69235	305
+bene deror	1	Bne Dror	1333	32.26221	34.89919	313
+bene lario	0	Bene Lario	1466	46.02898	9.18414	248
+bene reem	1	Bne Re’em	1333	31.77029	34.79105	314
+bene tsiyyon	1	Bne Tsiyon	1333	32.22002	34.86821	306
+bene vagienna	0	Bene Vagienna	1467	44.54268	7.82726	330
+bene ziyyon	1	Bne Tsiyon	1333	32.22002	34.86821	306
+benecia	1	Benicia	3656	38.04937	-122.15858	445
+benecko	0	Benecko	741	50.66633	15.54816	306
+beneden leeuwen	0	Beneden-Leeuwen	2411	51.8825	5.51528	384
+beneden prinsen	1	Lower Prince’s Quarter	3263	18.04987	-63.03789	390
+beneden prinsen kwartier	1	Lower Prince’s Quarter	3263	18.04987	-63.03789	390
+benedetto	2	Portico e San Benedetto	1463	44.02646	11.78153	294
+benedetto belbo	2	San Benedetto Belbo	1467	44.49014	8.05784	206
+benedetto dei marsi	2	San Benedetto dei Marsi	1471	42.0076	13.62381	359
+benedetto del tronto	2	San Benedetto del Tronto	1472	42.9568	13.87676	466
+benedetto in perillis	2	San Benedetto in Perillis	1471	42.18377	13.76996	219
+benedetto po	2	San Benedetto Po	1466	45.04612	10.93367	373
+benedetto ullano	2	San Benedetto Ullano	1456	39.4271	16.12379	284
+benedetto val di sambro	2	San Benedetto Val di Sambro	1463	44.21405	11.23567	282
+benedicki vrh	1	Benedikt	3159	46.60653	15.89102	298
+benedict beyrn	1	Benediktbeuern	747	47.70624	11.41522	354
+benedict leonard town	1	Leonardtown	3626	38.29124	-76.63579	356
+benedicto leite	1	Benedito Leite	362	-7.22278	-44.55833	374
+benedicto novo	1	Benedito Novo	374	-26.78278	-49.36444	402
+benedikt	0	Benedikt	3159	46.60653	15.89102	298
+benedikt v slovenskih goricah	1	Benedikt	3159	46.60653	15.89102	298
+benediktbeiern	1	Benediktbeuern	747	47.70624	11.41522	354
+benediktbeuern	0	Benediktbeuern	747	47.70624	11.41522	354
+benediktboern	1	Benediktbeuern	747	47.70624	11.41522	354
+benediktbojern	1	Benediktbeuern	747	47.70624	11.41522	354
+benediktboyern	1	Benediktbeuern	747	47.70624	11.41522	354
+benedita	0	Benedita	2678	39.4247	-8.96996	393
+beneditinos	0	Beneditinos	367	-5.45	-42.36667	400
+benedito	1	Benedita	2678	39.4247	-8.96996	393
+	2	São Benedito	365	-4.04861	-40.865	468
+benedito do rio preto	2	São Benedito do Rio Preto	362	-3.33361	-43.52833	427
+benedito do sul	2	São Benedito do Sul	360	-8.80728	-35.93348	412
+benedito leite	0	Benedito Leite	362	-7.22278	-44.55833	374
+benedito novo	0	Benedito Novo	374	-26.78278	-49.36444	402
+beneduces	1	Bonaduz	544	46.81103	9.39821	343
+benegida	1	Beneixida	949	39.06667	-0.55	279
+benegiles	0	Benegiles	959	41.627	-5.63479	261
+benei beraq	1	Bnei Brak	1336	32.08074	34.8338	536
+benei berit	1	Moledet	1331	32.58687	35.43972	309
+benei brit	1	Moledet	1331	32.58687	35.43972	309
+benei deror	1	Bne Dror	1333	32.26221	34.89919	313
+benei dror	1	Bne Dror	1333	32.26221	34.89919	313
+benei reem	1	Bne Re’em	1333	31.77029	34.79105	314
+benei tsion	1	Bne Tsiyon	1333	32.22002	34.86821	306
+benei tsiyon	1	Bne Tsiyon	1333	32.22002	34.86821	306
+benei zion	1	Bne Tsiyon	1333	32.22002	34.86821	306
+beneixama	0	Beneixama	949	38.7	-0.76667	329
+beneixida	0	Beneixida	949	39.06667	-0.55	279
+benejac	1	Bénéjacq	1015	43.1919	-0.21343	324
+benejacq	0	Bénéjacq	1015	43.1919	-0.21343	324
+benejama	1	Beneixama	949	38.7	-0.76667	329
+benejusser	1	Benejúzar	949	38.07728	-0.83942	372
+benejuzar	0	Benejúzar	949	38.07728	-0.83942	372
+benekenshtajn	1	Benneckenstein	752	51.66823	10.71716	336
+beneld	1	Benld	3633	39.09282	-89.80398	318
+benemerita de san cristobal	1	San Cristóbal	783	18.41713	-70.10682	519
+benemerito	1	Benemérito de las Américas	2274	16.51537	-90.65338	386
+benemerito de las americas	0	Benemérito de las Américas	2274	16.51537	-90.65338	386
+benemerito de las amerikas	1	Benemérito de las Américas	2274	16.51537	-90.65338	386
+benemerito juarez	0	Benemérito Juárez	2275	18.11944	-96.00194	350
+benemerito khuares	1	Benemérito Juárez	2275	18.11944	-96.00194	350
+benen	1	Bönen	751	51.6	7.76667	429
+benene	0	Bénéné	568	6.95031	-4.0514	367
+benerca	1	Venerque	1027	43.43405	1.44329	342
+benesat	0	Benesat	2745	47.41049	23.28904	324
+beneschau	1	Benešov	731	49.78162	14.68697	423
+	1	Dolní Benešov	742	49.92101	18.10835	364
+beneshov	1	Benešov	731	49.78162	14.68697	423
+beneshov na plouchnici	1	Benešov nad Ploučnicí	738	50.74159	14.31239	355
+benesov	0	Benešov	731	49.78162	14.68697	423
+	2	Dolní Benešov	742	49.92101	18.10835	364
+	2	Horní Benešov	742	49.96682	17.60262	335
+benesov nad cernou	0	Benešov nad Černou	736	48.7294	14.62737	310
+benesov nad ploucnici	0	Benešov nad Ploučnicí	738	50.74159	14.31239	355
+benesovas	1	Benešov	731	49.78162	14.68697	423
+benesse	1	Bénesse-Maremne	1015	43.63474	-1.36174	329
+benesse maremne	0	Bénesse-Maremne	1015	43.63474	-1.36174	329
+benesse marenne	1	Bénesse-Maremne	1015	43.63474	-1.36174	329
+benestare	0	Benestare	1456	38.18487	16.139	293
+benet	0	Benet	1021	46.36776	-0.59756	354
+	1	Bennett	3659	39.75887	-104.42746	340
+	2	Saint-Romain-de-Benet	1015	45.6916	-0.84706	317
+benetia	1	Venice	1462	45.43713	12.33265	471
+benetke	1	Venice	1462	45.43713	12.33265	471
+beneto ሁwareዝ	1	Benito Juárez	114	-37.67188	-59.80653	420
+benetsvil	1	Bennettsville	3628	34.61738	-79.68478	394
+benetusser	0	Benetússer	949	39.42265	-0.39686	419
+benetutti	0	Benetutti	1457	40.45689	9.16754	329
+benevello	0	Benevello	1467	44.62981	8.10507	235
+benevent	1	Benevento	1461	41.1307	14.77816	477
+benevente	1	Anchieta	379	-20.80583	-40.64556	448
+benevento	0	Benevento	1461	41.1307	14.77816	477
+beneventum	1	Benevento	1461	41.1307	14.77816	477
+benevic	1	Bennewitz	745	51.36074	12.71376	342
+benevides	0	Benevides	363	-1.36139	-48.24472	480
+beneviento	1	Benevento	1461	41.1307	14.77816	477
+benewent	1	Benevento	1461	41.1307	14.77816	477
+beney beraq	1	Bnei Brak	1336	32.08074	34.8338	536
+beney reem	1	Bne Re’em	1333	31.77029	34.79105	314
+benezhak	1	Bénéjacq	1015	43.1919	-0.21343	324
+benezia	1	Venice	1462	45.43713	12.33265	471
+benfeld	0	Benfeld	1018	48.37062	7.5937	372
+benferri	0	Benferri	949	38.14129	-0.96212	318
+benfica	0	Benfica	100	-8.94432	13.16431	528
+	0	Benfica	2672	38.75087	-9.20282	457
+	1	Bemfica	2670	39.14325	-8.68717	349
+benfika	1	Benfica	100	-8.94432	13.16431	528
+benfleet	1	South Benfleet	1038	51.55295	0.55962	469
+benfleet theas	1	South Benfleet	1038	51.55295	0.55962	469
+beng mea lea	1	Boeng Mealea	1615	13.47052	104.22903	343
+beng melea	1	Boeng Mealea	1615	13.47052	104.22903	343
+benga	1	Movileni	2733	44.36667	24.65	359
+bengali	2	Sarupathar Bengali	1386	27.34064	95.3135	394
+bengalour	1	Bengaluru	1370	12.97194	77.59369	693
+bengaluras	1	Bengaluru	1370	12.97194	77.59369	693
+bengaluro	1	Bengaluru	1370	12.97194	77.59369	693
+bengaluru	0	Bengaluru	1370	12.97194	77.59369	693
+bengalurus	1	Bengaluru	1370	12.97194	77.59369	693
+bengara	2	Sekatak Bengara	1315	3.08757	117.21345	100
+bengardane	1	Ben Gardane	3442	33.13783	11.21965	494
+bengasi	1	Benghazi	1873	32.11486	20.06859	588
+bengassou	1	Bingassou	573	6.79419	-4.48514	352
+bengaze	1	Benghazi	1873	32.11486	20.06859	588
+bengazi	1	Benghazi	1873	32.11486	20.06859	588
+bengazis	1	Benghazi	1873	32.11486	20.06859	588
+bengazy	1	Benghazi	1873	32.11486	20.06859	588
+bengbessou	1	Bégbessou	566	7.06697	-5.59738	381
+bengbre	0	Bengbré	567	7.39743	-5.14534	361
+bengbu	0	Bengbu	617	32.94083	117.36083	599
+bengela	1	Benguela	112	-12.57674	13.40268	574
+benger	2	Sutton Benger	1038	51.50685	-2.08015	302
+bengesti	0	Bengești	2766	45.06667	23.6	315
+bengestii de mijloc	1	Bengești	2766	45.06667	23.6	315
+benggang	0	Benggang	634	22.75388	113.8459	404
+benghasi	1	Benghazi	1873	32.11486	20.06859	588
+benghazi	0	Benghazi	1873	32.11486	20.06859	588
+bengkajang	1	Bengkayang	1313	0.83194	109.43589	452
+bengkalis	0	Bengkalis	1316	1.46667	102.13333	100
+bengkayang	0	Bengkayang	1313	0.83194	109.43589	452
+bengkoeloe	1	Bengkulu	1323	-3.80044	102.26554	560
+bengkulu	0	Bengkulu	1323	-3.80044	102.26554	560
+benglen	0	Benglen	543	47.36077	8.63687	329
+bengo	0	Bengo	101	-8.23577	15.88785	100
+	1	Cacuaco	100	-8.7798	13.37478	517
+bengoro	0	Bengoro	577	7.83	-7.03247	316
+bengs	1	Bangs	3618	31.7171	-99.13255	320
+bengshan gongye	0	Bengshan Gongye	634	22.58832	113.87011	318
+bengtsfors	0	Bengtsfors	2935	59.02912	12.23207	350
+bengtsforsh	1	Bengtsfors	2935	59.02912	12.23207	350
+bengue viejo	1	Benque Viejo el Carmen	463	17.075	-89.13917	386
+benguebougou	1	Binguébougou	571	9.52266	-5.8105	330
+benguebugu	1	Binguébougou	571	9.52266	-5.8105	330
+benguedougou	1	Binguébougou	571	9.52266	-5.8105	330
+benguela	0	Benguela	112	-12.57674	13.40268	574
+benguela a velha	1	Porto Amboim	104	-10.73251	13.76844	496
+benguela velha	1	Porto Amboim	104	-10.73251	13.76844	496
+benguella	1	Benguela	112	-12.57674	13.40268	574
+benguella velha	1	Porto Amboim	104	-10.73251	13.76844	496
+benguerdene	1	Ben Gardane	3442	33.13783	11.21965	494
+benguerir	1	Ben Guerir	1897	32.24088	-7.95397	499
+benha	1	Banhā	914	30.45977	31.1842	526
+benhuafla	0	Benhuafla	566	6.59526	-5.87943	384
+benhuy	1	Bến Thủy	3737	18.65	105.7	423
+beni	0	Beni	485	0.49113	29.47306	515
+beni a yabesa	1	Béni Abbès	867	30.13306	-2.16611	406
+beni abbas	1	Béni Abbès	867	30.13306	-2.16611	406
+beni abbes	0	Béni Abbès	867	30.13306	-2.16611	406
+beni abesu	1	Béni Abbès	867	30.13306	-2.16611	406
+beni amran	1	Beni Amrane	813	36.66774	3.59115	427
+beni amrane	0	Beni Amrane	813	36.66774	3.59115	427
+beni anzar	1	Beni Enzar	1895	35.26	-2.93	479
+beni chiker	1	Had Beni Chiker	1895	35.27652	-3.01452	369
+beni douala	0	Beni Douala	823	36.61954	4.08282	453
+beni doula	1	Beni Douala	823	36.61954	4.08282	453
+beni drar	1	Bni Drar	1895	34.86005	-1.98979	408
+beni ebesi	1	Béni Abbès	867	30.13306	-2.16611	406
+beni ensar	1	Beni Enzar	1895	35.26	-2.93	479
+beni enzar	0	Beni Enzar	1895	35.26	-2.93	479
+beni erusi	1	Ben Arous	3441	36.75452	10.22167	495
+beni gorfet	1	Sebt Bni Garfett	1894	35.25796	-5.83334	405
+beni hadifa	1	Bni Hadifa	1894	35.02251	-4.14009	338
+beni hassan	1	Beni Hassane	3421	35.5672	10.80869	395
+beni hassane	0	Beni Hassane	3421	35.5672	10.80869	395
+beni ibeid	1	Banī ‘Ubayd	925	27.95243	30.78082	466
+beni khaar	1	Beni Khiar	3423	36.46917	10.78222	434
+beni khalled	0	Beni Khalled	3423	36.65038	10.59004	419
+beni kheddache	0	Beni Kheddache	3442	33.25279	10.19883	347
+beni khiar	0	Beni Khiar	3423	36.46917	10.78222	434
+beni kraled	1	Beni Khalled	3423	36.65038	10.59004	419
+beni kreddache	1	Beni Kheddache	3442	33.25279	10.19883	347
+beni kriar	1	Beni Khiar	3423	36.46917	10.78222	434
+beni kriche el fouki	1	Ben Qarrich	1894	35.5109	-5.42047	385
+beni madoun	1	Abou el Hassan	831	36.41657	1.19616	438
+beni mathar	2	Aïn Beni Mathar	1895	34.0097	-2.03238	425
+beni mattar ahel ras el ain	1	Aïn Beni Mathar	1895	34.0097	-2.03238	425
+beni mazar	1	Banī Mazār	925	28.49456	30.80526	506
+beni melal	1	Beni Mellal	1898	32.33725	-6.34983	532
+beni melalis	1	Beni Mellal	1898	32.33725	-6.34983	532
+beni melaል	1	Beni Mellal	1898	32.33725	-6.34983	532
+beni mellal	0	Beni Mellal	1898	32.33725	-6.34983	532
+beni mellal centre	1	Beni Mellal	1898	32.33725	-6.34983	532
+beni mered	0	Beni Mered	837	36.52389	2.86131	497
+beni merraru	1	Beni Mellal	1898	32.33725	-6.34983	532
+beni mester	0	Beni Mester	822	34.87045	-1.42319	430
+beni millal	1	Beni Mellal	1898	32.33725	-6.34983	532
+beni rached	1	Barbouche	855	36.10589	2.48185	369
+beni saf	0	Beni Saf	841	35.30099	-1.38226	460
+beni sat	1	Beni Saf	841	35.30099	-1.38226	460
+beni sheik	1	Benisheikh	2366	11.80919	12.49151	399
+beni souef	1	Banī Suwayf	919	29.07441	31.09785	544
+beni sue	1	Banī Suwayf	919	29.07441	31.09785	544
+beni suef	1	Banī Suwayf	919	29.07441	31.09785	544
+beni suehjf	1	Banī Suwayf	919	29.07441	31.09785	544
+beni suweif	1	Banī Suwayf	919	29.07441	31.09785	544
+beni tadjit	1	Bni Tajjit	1895	32.28928	-3.46616	397
+beni tajit	1	Bni Tajjit	1895	32.28928	-3.46616	397
+beni tajjite	1	Bni Tajjit	1895	32.28928	-3.46616	397
+beni tamou	0	Beni Tamou	837	36.53833	2.82174	453
+beni ulid	1	Bani Walid	1878	31.74554	13.98354	466
+beni valid	1	Bani Walid	1878	31.74554	13.98354	466
+beni yakhlef	0	Beni Yakhlef	1902	33.68407	-7.33924	429
+beni zarfet	1	Sebt Bni Garfett	1894	35.25796	-5.83334	405
+beniabbes	1	Béni Abbès	867	30.13306	-2.16611	406
+beniajan	0	Beniaján	950	37.9739	-1.07062	405
+beniakre	0	Beniakré	568	5.45227	-3.4266	357
+beniakro	1	Beniakré	568	5.45227	-3.4266	357
+benian	2	’Aïn Benian	817	36.80277	2.92185	449
+beniarbeig	0	Beniarbeig	949	38.82232	-0.0021	319
+beniarda	0	Beniardá	949	38.68433	-0.21629	229
+beniarjo	0	Beniarjó	949	38.93249	-0.18634	316
+beniarres	0	Beniarrés	949	38.82019	-0.37741	313
+beniasso	0	Béniasso	571	10.48004	-6.58577	318
+beniatjar	0	Beniatjar	949	38.84754	-0.41736	240
+benicarlo	0	Benicarló	949	40.4165	0.42709	443
+benicasim	1	Benicàssim	949	40.05	0.06667	426
+benicassim	0	Benicàssim	949	40.05	0.06667	426
+benicia	0	Benicia	3656	38.04937	-122.15858	445
+benicolet	0	Benicolet	949	38.91987	-0.34694	272
+benidoleig	0	Benidoleig	949	38.79278	-0.02992	301
+benidorm	0	Benidorm	949	38.53816	-0.13098	485
+benidormo	1	Benidorm	949	38.53816	-0.13098	485
+beniel	0	Beniel	950	38.04636	-1.00233	404
+benifaio	0	Benifaió	949	39.28439	-0.42598	409
+benifairo de les valls	0	Benifairó de les Valls	949	39.73333	-0.26667	328
+benifallet	0	Benifallet	964	40.97422	0.51767	291
+benifallim	0	Benifallim	949	38.66259	-0.39994	213
+benifayo	1	Benifaió	949	39.28439	-0.42598	409
+benifla	0	Beniflá	949	38.92813	-0.17816	239
+beniganim	0	Benigànim	949	38.95	-0.43333	377
+beniganj	0	Benīganj	1366	27.29293	80.44364	402
+benigkhajm	1	Bönnigheim	748	49.04018	9.09386	387
+benigno canavese	2	San Benigno Canavese	1467	45.22617	7.78427	372
+benigno vela	2	Juan Benigno Vela	879	-1.30173	-78.69407	100
+benijofar	0	Benijofar	949	38.07785	-0.7368	354
+benikarlo	1	Benicarló	949	40.4165	0.42709	443
+beniljoba	1	Benilloba	949	38.70012	-0.38998	295
+benilloba	0	Benilloba	949	38.70012	-0.38998	295
+benillup	0	Benillup	949	38.75397	-0.37991	201
+beniloba	1	Benilloba	949	38.70012	-0.38998	295
+benim	1	Benin City	2371	6.33815	5.62575	625
+benimantell	0	Benimantell	949	38.67709	-0.21057	267
+benimarfull	0	Benimarfull	949	38.7759	-0.39079	268
+benimasot	1	Benimassot	949	38.75	-0.28333	216
+benimassot	0	Benimassot	949	38.75	-0.28333	216
+benimeli	0	Benimeli	949	38.82362	-0.04221	100
+benimodo	0	Benimodo	949	39.21403	-0.52679	331
+benimuslem	0	Benimuslem	949	39.13162	-0.49288	277
+benin	1	Benin City	2371	6.33815	5.62575	625
+benin by	1	Benin City	2371	6.33815	5.62575	625
+benin city	0	Benin City	2371	6.33815	5.62575	625
+benin dazy	2	Saint-Benin-d'Azy	1025	46.99914	3.39267	311
+benin sahari	1	Benin City	2371	6.33815	5.62575	625
+benin sici	1	Benin City	2371	6.33815	5.62575	625
+benin siti	1	Benin City	2371	6.33815	5.62575	625
+benin stad	1	Benin City	2371	6.33815	5.62575	625
+benin stadt	1	Benin City	2371	6.33815	5.62575	625
+beninas	1	Benin City	2371	6.33815	5.62575	625
+beninborg	1	Benin City	2371	6.33815	5.62575	625
+bening	1	Béning-lès-Saint-Avold	1018	49.13504	6.83902	309
+bening les saint avold	0	Béning-lès-Saint-Avold	1018	49.13504	6.83902	309
+beningen	1	Benningen	747	47.96667	10.21667	333
+beningen am nekar	1	Benningen am Neckar	748	48.94672	9.24212	374
+beningshtet	1	Bönningstedt	756	53.66271	9.90604	359
+benington	1	Bennington	3654	42.87813	-73.19677	396
+	1	Bennington	3651	41.36472	-96.1578	323
+beningtun	1	Bennington	3654	42.87813	-73.19677	396
+beninurbo	1	Benin City	2371	6.33815	5.62575	625
+benion	1	Beignon	1022	47.97062	-2.17155	304
+beniparrell	0	Beniparrell	949	39.38333	-0.41667	325
+benipur	0	Benipur	1376	26.05509	86.14557	488
+benique viejo del carmen	1	Benque Viejo el Carmen	463	17.075	-89.13917	386
+benirredra	0	Benirredrà	949	38.9611	-0.19739	317
+benisano	0	Benisanó	949	39.61667	-0.56667	330
+benisch	1	Horní Benešov	742	49.96682	17.60262	335
+beniseniviል	1	Bensonville	1787	6.44716	-10.61283	290
+benisha	1	Benicia	3656	38.04937	-122.15858	445
+benisheik	1	Benisheikh	2366	11.80919	12.49151	399
+benisheikh	0	Benisheikh	2366	11.80919	12.49151	399
+benisoda	1	Benissoda	949	38.83333	-0.51667	252
+benissa	0	Benissa	949	38.71492	0.04849	412
+benissano	1	Benisanó	949	39.61667	-0.56667	330
+benissoda	0	Benissoda	949	38.83333	-0.51667	252
+benissuera	1	Benisuera	949	38.9132	-0.47784	231
+benisuera	0	Benisuera	949	38.9132	-0.47784	231
+benita	1	California	3626	38.3004	-76.50745	407
+benitachell	0	Benitachell	949	38.73273	0.14354	356
+benitagla	0	Benitagla	947	37.23138	-2.23935	187
+benite	2	Pierre-Bénite	1020	45.70359	4.82424	400
+benitez	0	Benitez	2609	18.27357	-65.87905	313
+	1	Colonia Benítez	121	-27.33026	-58.94579	356
+	2	Coyuca de Benítez	2270	17.00763	-100.0879	413
+	2	Casas de Benítez	951	39.36667	-2.13333	303
+benitia	1	California	3626	38.3004	-76.50745	407
+benito	1	Mbini	1116	1.58267	9.61478	361
+	2	Don Benito	948	38.95627	-5.86162	457
+	2	San Benito	1152	16.91675	-89.91898	449
+	2	San Benito	3618	26.13258	-97.6311	439
+	2	San Benito	117	-31.78283	-60.43949	383
+	2	San Benito	2549	14.85155	120.42693	341
+	2	San Benito	2561	9.95778	126.00694	337
+	2	San Benito	2294	19.70699	-102.32126	307
+	2	San Benito	2496	-7.42499	-78.92733	275
+	2	San Benito	645	6.13269	-73.49065	100
+benito abad	2	San Benito Abad	662	8.92901	-75.02709	426
+benito encinal	2	San Benito Encinal	2275	17.98722	-95.91056	304
+benito fuaresu	1	Benito Juárez	114	-37.67188	-59.80653	420
+benito garcia	2	Pueblo Benito García	2293	30.51583	-115.93278	302
+benito garcia el zorrillo	0	Benito García (El Zorrillo)	2293	31.67111	-116.51139	382
+benito garsija ehl sorrilo	1	Benito García (El Zorrillo)	2293	31.67111	-116.51139	382
+benito gonsales	1	Benito González	2281	17.86993	-92.70834	319
+benito gonzalez	0	Benito González	2281	17.86993	-92.70834	319
+benito juarez	0	Benito Juarez	2280	19.3984	-99.15766	555
+	0	Benito Juárez	2280	19.3727	-99.1564	529
+	0	Benito Juárez	114	-37.67188	-59.80653	420
+	0	Benito Juárez	2271	22.20261	-97.84015	418	Pueblo Viejo
+	0	Benito Juárez	2281	17.83316	-92.5302	416	Macuspana
+	0	Benito Juárez	2290	29.75058	-107.93517	379	Ignacio Zaragoza
+	0	Benito Juárez	2282	19.5859	-98.42827	375
+	0	Benito Juárez	2282	19.37391	-97.909	368	Huamantla
+	0	Benito Juárez	2293	32.56803	-114.99634	362
+	0	Benito Juárez	2272	19.0091	-97.85718	358	Los Reyes de Juárez
+	0	Benito Juárez	2294	19.31248	-100.43438	356	Juárez
+	0	Benito Juárez	2274	16.42751	-93.32188	355	Villaflores
+	0	Benito Juárez	2294	19.23333	-100.46667	349	Susupuato
+	0	Benito Juárez	2273	19.89112	-98.80695	345	Villa de Tezontepec
+	0	Benito Juárez	2274	16.04313	-92.81906	344	La Concordia
+	0	Benito Juárez	2269	19.43765	-99.85384	337
+	0	Benito Juárez	2281	18.42573	-92.80285	334	Centla
+	0	Benito Juárez	2290	29.16428	-106.95586	330	Namiquipa
+	0	Benito Juárez	2274	16.88349	-93.18912	318	San Fernando
+	0	Benito Juárez	2274	15.055	-92.19111	317	Cacahoatán
+	0	Benito Juárez	2271	20.88635	-98.20594	315
+	0	Benito Juárez	2272	19.81654	-97.79108	313	Tetela de Ocampo
+	0	Benito Juárez	2275	15.88178	-96.32405	312
+	0	Benito Juárez	2273	20.16105	-98.82631	308	Mineral del Chico
+	0	Benito Juárez	2274	17.14081	-93.24979	307	Copainalá
+	1	Gabriel Leyva Solano	2291	25.66157	-108.63657	444
+	1	Benemérito Juárez	2275	18.11944	-96.00194	350
+	1	Florencia	2289	21.50448	-103.55457	344
+	1	Ejido Benito Juárez	2291	25.77424	-109.03252	318
+	1	Benito Juárez Uno	2284	18.27578	-91.09901	311
+	2	Ciudad Benito Juárez	2276	25.6466	-100.09142	549
+	2	Licenciado Benito Juárez	2291	24.65667	-107.545	438
+	2	Ejido Benito Juárez	2290	30.14937	-106.88362	376
+	2	San Pedro Benito Juárez	2272	18.94722	-98.55139	350
+	2	Chiquihuitlán de Benito Juárez	2275	17.99522	-96.74443	328
+	2	Buenavista de Benito Juárez	2272	18.46034	-98.63735	314
+benito juarez garcia	2	Poblado C-21 Licenciado Benito Juárez García	2281	18.06778	-93.56139	336
+benito juarez ii san martin	0	Benito Juárez II (San Martín)	2275	18.14056	-96.46139	319
+benito juarez la playita	0	Benito Juárez (La Playita)	2281	17.93231	-93.36472	316
+benito juarez san carlos	1	Benito Juárez	2281	17.83316	-92.5302	416	Macuspana
+benito juarez san juan tararameo	2	San Juan Benito Juárez (San Juan Tararameo)	2294	19.91694	-101.12861	342
+benito juarez uno	0	Benito Juárez Uno	2284	18.27578	-91.09901	311
+benito juarez vinateria	0	Benito Juárez (Vinatería)	2291	25.97376	-108.87315	332
+benito khuares	1	Benito Juarez	2280	19.3984	-99.15766	555
+	1	Benito Juárez	114	-37.67188	-59.80653	420
+	1	Benito Juárez	2271	22.20261	-97.84015	418	Pueblo Viejo
+	1	Benito Juárez	2281	17.83316	-92.5302	416	Macuspana
+	1	Benito Juárez	2290	29.75058	-107.93517	379	Ignacio Zaragoza
+	1	Benito Juárez	2282	19.5859	-98.42827	375
+	1	Benito Juárez	2282	19.37391	-97.909	368	Huamantla
+	1	Benito Juárez	2293	32.56803	-114.99634	362
+	1	Benito Juárez	2272	19.0091	-97.85718	358	Los Reyes de Juárez
+	1	Benito Juárez	2294	19.31248	-100.43438	356	Juárez
+	1	Benito Juárez	2274	16.42751	-93.32188	355	Villaflores
+	1	Benito Juárez	2294	19.23333	-100.46667	349	Susupuato
+	1	Benito Juárez	2273	19.89112	-98.80695	345	Villa de Tezontepec
+	1	Benito Juárez	2274	16.04313	-92.81906	344	La Concordia
+	1	Benito Juárez	2269	19.43765	-99.85384	337
+	1	Benito Juárez	2281	18.42573	-92.80285	334	Centla
+	1	Benito Juárez	2290	29.16428	-106.95586	330	Namiquipa
+	1	Benito Juárez	2274	16.88349	-93.18912	318	San Fernando
+	1	Benito Juárez	2274	15.055	-92.19111	317	Cacahoatán
+	1	Benito Juárez	2271	20.88635	-98.20594	315
+	1	Benito Juárez	2272	19.81654	-97.79108	313	Tetela de Ocampo
+	1	Benito Juárez	2275	15.88178	-96.32405	312
+	1	Benito Juárez	2273	20.16105	-98.82631	308	Mineral del Chico
+	1	Benito Juárez	2274	17.14081	-93.24979	307	Copainalá
+benito khuares ii san martin	1	Benito Juárez II (San Martín)	2275	18.14056	-96.46139	319
+benito khuares la plajta	1	Benito Juárez (La Playita)	2281	17.93231	-93.36472	316
+benito khuares uno	1	Benito Juárez Uno	2284	18.27578	-91.09901	311
+benito khuares vinaterija	1	Benito Juárez (Vinatería)	2291	25.97376	-108.87315	332
+benito khuarez	1	Benito Juárez	2280	19.3727	-99.1564	529
+benito moncion	1	Monción	800	19.41083	-71.15257	382
+benito soliven	0	Benito Soliven	2555	16.98155	121.95994	369
+benito xaltocan	2	San Benito Xaltocan	2282	19.40594	-98.16683	373
+benito xwares	1	Benito Juárez	114	-37.67188	-59.80653	420
+benitos	2	Los Benitos	2283	20.685	-99.95611	305
+beniulid	1	Bani Walid	1878	31.74554	13.98354	466
+benizalon	0	Benizalón	947	37.21213	-2.2418	249
+beniዝ siti	1	Benin City	2371	6.33815	5.62575	625
+benjamim constant	1	Benjamin Constant	368	-4.37555	-70.03179	464
+benjamin	0	Benjamin	3658	40.09829	-111.73132	306
+	0	Benjamin	3618	33.58398	-99.79231	244
+	2	Saint-Benjamin	470	46.28421	-70.59373	304
+benjamin aceval	0	Benjamín Aceval	2714	-24.9974	-57.55239	389
+benjamin constant	0	Benjamin Constant	368	-4.37555	-70.03179	464
+	1	Constantina	380	-27.73472	-52.99222	402
+benjamin constant do sul	0	Benjamin Constant do Sul	380	-27.51	-52.59778	332
+benjamin hil	1	Benjamín Hill	2287	30.16906	-111.11378	371
+benjamin hill	0	Benjamín Hill	2287	30.16906	-111.11378	371
+benjamin larroude	1	Bernardo Larroudé	127	-35.02646	-63.582	321
+benjarres	1	Beniarrés	949	38.82019	-0.37741	313
+benkaimis	1	Banie Mazurskie	2578	54.24662	22.03617	318
+benkajang	1	Bengkayang	1313	0.83194	109.43589	452
+benkanhalli	0	Benkanhalli	1370	15.86408	74.45701	404
+benkar	1	Trashigang	422	27.3331	91.55424	295
+benkayan	1	Bengkayang	1313	0.83194	109.43589	452
+benke	1	Benquet	1015	43.82967	-0.50171	315
+benkelman	0	Benkelman	3651	40.04916	-101.53294	293
+benken	0	Benken	541	47.19942	9.00735	339
+benken sg	1	Benken	541	47.19942	9.00735	339
+benkha	1	Banhā	914	30.45977	31.1842	526
+benkhamin il	1	Benjamín Hill	2287	30.16906	-111.11378	371
+benkheim	1	Banie Mazurskie	2578	54.24662	22.03617	318
+benkleman	1	Benkelman	3651	40.04916	-101.53294	293
+benkoelen	1	Bengkulu	1323	-3.80044	102.26554	560
+benkoro	1	Bengoro	577	7.83	-7.03247	316
+benkovac	0	Benkovac	1246	44.03444	15.61278	340
+benkro	0	Benkro	570	6.47935	-5.55623	332
+benks	1	Banks	3665	45.61872	-123.11428	329
+benkten	1	Baincthun	1016	50.70994	1.68075	313
+benkulen	1	Bengkulu	1323	-3.80044	102.26554	560
+benkulu	1	Bengkulu	1323	-3.80044	102.26554	560
+benkur	1	Bennecourt	1024	49.04148	1.55469	328
+benld	0	Benld	3633	39.09282	-89.80398	318
+benle	1	Béinleu	565	7.22838	-7.88256	370
+benllech	0	Benllech	1037	53.32044	-4.22607	335
+benlloch	0	Benlloch	949	40.21075	0.02717	293
+benltoch	1	Benlloch	949	40.21075	0.02717	293
+benmethout	1	Buôn Ma Thuột	3762	12.66747	108.03775	564
+benna	0	Benna	1467	45.51528	8.12409	307
+	1	Banhā	914	30.45977	31.1842	526
+bennaes	0	Bennäs	982	63.6	22.8	100
+bennane bodheur	0	Bennane Bodheur	3421	35.67534	10.83579	415
+bennas	0	Bennäs	982	63.6	22.8	100
+benndorf	0	Benndorf	752	51.57035	11.4929	340
+bennebroek	0	Bennebroek	2409	52.32083	4.59861	373
+benneckenstein	0	Benneckenstein	752	51.66823	10.71716	336
+bennecourt	0	Bennecourt	1024	49.04148	1.55469	328
+bennekenshtajn	1	Benneckenstein	752	51.66823	10.71716	336
+bennekom	0	Bennekom	2411	51.99833	5.67639	418
+bennendhorp	1	Benndorf	752	51.57035	11.4929	340
+bennet	1	Bennett	3659	39.75887	-104.42746	340
+bennets	1	Richboro	3639	40.21511	-75.01072	382
+bennett	0	Bennett	3659	39.75887	-104.42746	340
+	1	Millvale	3639	40.48007	-79.97839	357
+	1	Loxley	3617	30.61825	-87.75305	325
+bennett springs	0	Bennett Springs	151	-31.85941	115.94512	372
+bennetts	1	Richboro	3639	40.21511	-75.01072	382
+bennetts corners	1	Graniteville	3645	40.62483	-74.14848	388
+bennetts creek landing	1	Gatesville	3636	36.40349	-76.75301	249
+bennetts end	0	Bennetts End	1038	51.74326	-0.44906	378
+bennettsville	0	Bennettsville	3628	34.61738	-79.68478	394
+bennetville	1	Bennettsville	3628	34.61738	-79.68478	394
+bennevic	1	Bennewitz	745	51.36074	12.71376	342

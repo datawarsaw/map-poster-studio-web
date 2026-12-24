@@ -1,0 +1,1253 @@
+#9b12d0181f73
+forbesganj	0	Forbesganj	1376	26.30253	87.26556	470
+forbestown	1	Los Gatos	3656	37.22661	-121.97468	449
+	1	Lakeport	3656	39.04295	-122.91583	368
+forbs	1	Forbes	155	-33.38436	148.0076	393
+forcall	0	Forcall	949	40.64542	-0.19992	273
+forcallo	1	Forcall	949	40.64542	-0.19992	273
+forcalqueiret	0	Forcalqueiret	1026	43.33618	6.08346	326
+forcalquier	0	Forcalquier	1026	43.95927	5.77945	368
+forcarei	0	Forcarei	962	42.59233	-8.3509	100
+forcauquier	1	Forcalquier	1026	43.95927	5.77945	368
+force	0	Force	1472	42.96095	13.48768	286
+	2	La Force	1015	44.86872	0.3753	340
+force academy	2	Air Force Academy	3659	38.99425	-104.86375	383
+force base	2	Ellsworth Air Force Base	3646	44.14395	-103.07507	390
+	2	Elmendorf Air Force Base	3662	61.25703	-149.63139	382
+	2	Grissom Air Force Base	3622	40.65753	-86.14755	374
+	2	Minot Air Force Base	3650	48.42087	-101.33914	374
+	2	Lackland Air Force Base	3618	29.38663	-98.61797	370
+	2	Offutt Air Force Base	3651	41.12024	-95.92095	367
+	2	Scott Air Force Base	3633	38.5427	-89.85035	356
+	2	Malmstrom Air Force Base	3664	47.50549	-111.18302	354
+	2	Hill Air Force Base	3658	41.11118	-111.97712	354
+	2	Vandenberg Space Force Base	3656	34.7483	-120.51817	352
+	2	Nellis Air Force Base	3660	36.24607	-115.05721	350
+	2	Holloman Air Force Base	3657	32.84827	-106.09977	349
+	2	Tyndall Air Force Base	3621	30.08535	-85.60731	348
+	2	Andrews Air Force Base	3626	38.80531	-76.8746	347
+	2	Fairchild Air Force Base	3663	47.61879	-117.64826	344
+	2	K. I. Sawyer Air Force Base	3644	46.33207	-87.36566	342
+	2	Eielson Air Force Base	3662	64.66327	-147.05442	342
+	2	Whiteman Air Force Base	3634	38.73018	-93.55895	341
+	2	McChord Air Force Base	3663	47.13397	-122.49157	340
+	2	Grand Forks Air Force Base	3650	47.95493	-97.38664	338
+	2	Eglin Air Force Base	3621	30.45907	-86.55026	336
+	2	Cannon Air Force Base	3657	34.39689	-103.32444	335
+	2	Edwards Air Force Base	3656	34.91637	-117.93535	332
+	2	Laughlin Air Force Base	3618	29.35663	-100.78353	320
+	2	Columbus Air Force Base	3635	33.63239	-88.45153	314
+	2	Beale Air Force Base	3656	39.10917	-121.35444	312
+	2	Little Rock Air Force Base	3630	34.89149	-92.15955	311
+	2	Robins Air Force Base	3632	32.60911	-83.58444	307
+	2	March Air Force Base	3656	33.89209	-117.2631	307
+force base historical	2	Pope Air Force Base (historical)	3636	35.17128	-79.01042	389
+forchach	0	Forchach	149	47.41667	10.58333	243
+forche	0	Forche	1463	44.63646	10.57316	313
+forchheim	0	Forchheim	747	49.71754	11.05877	448
+	0	Forchheim	748	48.16667	7.7	311
+forchheim bayern	1	Forchheim	747	49.71754	11.05877	448
+forchheimas	1	Forchheim	747	49.71754	11.05877	448
+forchia	0	Forchia	1461	41.03144	14.53573	280
+forchies la marche	0	Forchies-la-Marche	256	50.4369	4.32115	375
+forchtenau	1	Forchtenstein	146	47.71161	16.34525	345
+forchtenberg	0	Forchtenberg	748	49.28867	9.56026	371
+forchtenstein	0	Forchtenstein	146	47.71161	16.34525	345
+forcola	0	Forcola	1466	46.15859	9.66034	295
+forcoli	0	Forcoli	1470	43.60374	10.70514	325
+forconese	2	Sant'Eusanio Forconese	1471	42.28951	13.52425	236
+ford	0	Ford	1038	52.71693	-2.86881	285	Shropshire
+	0	Ford	1038	55.63333	-2.08333	100	Northumberland
+	2	Rocky Ford	3659	38.05251	-103.72023	358
+	2	Wiley Ford	3640	39.61453	-78.77502	302
+	2	Sherrills Ford	3636	35.62041	-80.98647	301
+ford city	0	Ford City	3656	35.15441	-119.45623	363
+	0	Ford City	3639	40.77229	-79.52977	346
+ford heights	0	Ford Heights	3633	41.50642	-87.59171	344
+ford island	0	Ford Island	3667	21.34981	-157.95924	358
+ford islehnd	1	Ford Island	3667	21.34981	-157.95924	358
+ford khajts	1	Ford Heights	3633	41.50642	-87.59171	344
+ford preri	1	Fords Prairie	3663	46.741	-122.995	329
+ford siti	1	Ford City	3656	35.15441	-119.45623	363
+	1	Ford City	3639	40.77229	-79.52977	346
+fordajs	1	Fordyce	3630	33.81372	-92.41293	361
+forde	0	Førde	2422	61.45217	5.85717	401
+	0	Forde	158	-35.16823	149.14607	333
+	1	Voerde	751	51.59703	6.6863	455
+fordefransa	1	Fort-de-France	2145	14.60365	-61.07418	525
+fordehm	1	Fordham	3645	40.85927	-73.89847	468
+fordemvald	1	Vordemwald	542	47.27585	7.90114	322
+fordernberg	1	Vordernberg	145	47.48809	14.99436	297
+forderstedt	0	Förderstedt	752	51.89717	11.63349	331
+fordham	0	Fordham	3645	40.85927	-73.89847	468
+	0	Fordham	1038	52.31129	0.39057	343
+fordham heights	1	University Heights	3645	40.8601	-73.9093	415
+fordingbridge	0	Fordingbridge	1038	50.92747	-1.79029	378
+fordlandia	0	Fordlândia	363	-3.82961	-55.49701	348
+fordon	0	Fordon	2583	53.14821	18.17036	485
+fordongianus	0	Fordongianus	1457	39.99436	8.81019	296
+fords	0	Fords	3637	40.52927	-74.31598	418
+	1	Førde	2422	61.45217	5.85717	401
+fords prairie	0	Fords Prairie	3663	46.741	-122.995	329
+fords preri	1	Fords Prairie	3663	46.741	-122.995	329
+fords store	1	Grasonville	3626	38.95817	-76.21023	354
+fordville	1	Energy	3633	37.77394	-89.02646	306
+fordyce	0	Fordyce	3630	33.81372	-92.41293	361
+fore	1	Forest	257	50.81678	4.32775	475
+fore funan	1	La Forêt-Fouesnant	1022	47.90884	-3.97911	347
+fore landerno	1	La Forest-Landerneau	1022	48.4278	-4.31565	323
+fore sir sevr	1	La Forêt-sur-Sèvre	1015	46.76978	-0.64945	337
+forecaria	1	Forécariah	1109	9.43056	-13.08806	437
+forecariah	0	Forécariah	1109	9.43056	-13.08806	437
+forehst glehn	1	Forest Glen	3626	39.01455	-77.0547	382
+forehst grouv	1	Forest Grove	3665	45.51984	-123.11066	439
+forehst lehjk	1	Forest Lake	3649	45.27886	-92.98522	429
+forehst siti	1	Forest City	3648	43.26246	-93.63716	361
+forentino	1	Fiorentino	3191	43.91001	12.45738	340
+forentum	1	Lavello	1459	41.04769	15.78915	412
+forenza	0	Forenza	1459	40.86041	15.85457	327
+forerotta	1	Fuorigrotta	1461	40.83333	14.2	488
+fores	0	Forès	964	41.48333	1.23333	100
+foreside	2	Falmouth Foreside	3643	43.7348	-70.20783	318
+foressill	1	Foresthill	3656	39.02018	-120.81799	317
+forest	0	Forest	257	50.81678	4.32775	475
+	0	Forest	3619	37.36375	-79.28975	396
+	0	Forest	3635	32.36459	-89.47423	376
+	0	Forest	469	43.10008	-81.9998	339
+	0	Forest	3627	40.80172	-83.51048	316
+	1	Forest-sur-Marque	1016	50.63341	3.18939	321
+	2	Lake Forest	3656	33.64697	-117.68922	492
+	2	Wake Forest	3636	35.97987	-78.50972	458
+	2	Oak Forest	3633	41.60281	-87.74394	445
+	2	Park Forest	3633	41.49142	-87.67449	434
+	2	Lake Forest	3633	42.25863	-87.84063	429
+	2	Rock Forest	470	45.35699	-71.99676	425
+	2	Black Forest	3659	39.01305	-104.70081	412
+	2	River Forest	3633	41.89781	-87.81395	405
+	2	Frenchs Forest	155	-33.74821	151.22322	382
+	2	Mount Forest	469	43.97948	-80.72205	370
+	2	Burnt Forest	1566	0.21684	35.4325	368
+	2	Del Monte Forest	3656	36.58635	-121.94746	366
+	2	Green Forest	3630	36.33535	-93.43602	344
+	2	Lake Forest	3621	25.97759	-80.1831	344
+	2	Shorewood Forest	3622	41.46315	-87.14472	343
+	2	Bridgwater Forest	474	49.80481	-97.18287	342
+	2	Neuse Forest	3636	34.96377	-76.94467	330
+	2	Roman Forest	3618	30.1791	-95.16243	327
+	2	Windsor Forest	1188	6.84568	-58.23521	321
+	2	Biltmore Forest	3636	35.53372	-82.52846	316
+	2	Fern Forest	3667	19.46556	-155.13556	306
+	2	Black Forest	152	-34.96028	138.57668	298
+forest a	2	New Forest A	3845	-24.74512	31.11911	324
+forest acres	0	Forest Acres	3628	34.01932	-80.98981	403
+forest b	2	New Forest B	3846	-24.72473	31.15417	364
+forest city	0	Forest City	3621	28.66678	-81.44334	414
+	0	Forest City	3636	35.33401	-81.8651	386
+	0	Forest City	3648	43.26246	-93.63716	361
+	0	Forest City	2303	1.33884	103.58876	360
+	0	Forest City	3639	41.65147	-75.46657	326
+	1	Cleveland	3627	41.4995	-81.69541	556
+	1	Waterbury	3641	41.55815	-73.0515	504
+	1	Forrest City	3630	35.00815	-90.78983	417
+forest east	2	Leicester Forest East	1038	52.62497	-1.21827	414
+forest ehjkers	1	Forest Acres	3628	34.01932	-80.98981	403
+forest gill	1	Forest Hill	3618	32.67208	-97.26918	411
+forest gills	1	Forest Hills	3629	36.06839	-86.84417	370
+forest glen	0	Forest Glen	3626	39.01455	-77.0547	382
+	0	Forest Glen	154	-26.68864	153.00453	285
+forest grouv	1	Forest Grove	3665	45.51984	-123.11066	439
+forest grove	0	Forest Grove	3665	45.51984	-123.11066	439
+	0	Forest Grove	473	52.14199	-106.59089	348
+forest heights	0	Forest Heights	469	43.41944	-80.52333	389
+	0	Forest Heights	468	51.04941	-113.97012	348	Calgary
+	0	Forest Heights	3626	38.80956	-76.99803	341
+	0	Forest Heights	468	53.54633	-113.44972	330	Edmonton
+forest hill	0	Forest Hill	3618	32.67208	-97.26918	411
+	0	Forest Hill	1038	51.4462	-0.04189	387
+	0	Forest Hill	156	-37.83333	145.18333	373
+	0	Forest Hill	155	-35.1481	147.46707	310
+	1	Forest Hills	3645	40.71621	-73.85014	453
+	1	Foresthill	3656	39.02018	-120.81799	317
+forest hill north	0	Forest Hill North	469	43.70422	-79.42814	381
+forest hill south	0	Forest Hill South	469	43.69453	-79.41432	373
+forest hills	0	Forest Hills	3645	40.71621	-73.85014	453
+	0	Forest Hills	3644	42.95947	-85.48975	441
+	0	Forest Hills	3639	40.41979	-79.85005	381
+	0	Forest Hills	3629	36.06839	-86.84417	370
+	0	Forest Hills	471	44.68009	-63.48823	365
+	0	Forest Hills	469	43.42778	-80.50917	350
+	0	Forest Hills	477	45.31242	-66.0122	349
+	2	Lake Mack-Forest Hills	3621	29.00074	-81.42397	301
+forest khajts	1	Forest Heights	3626	38.80956	-76.99803	341
+forest khill	1	Forest Hill	155	-35.1481	147.46707	310
+forest khills	1	Forest Hills	3645	40.71621	-73.85014	453
+	1	Forest Hills	3644	42.95947	-85.48975	441
+	1	Forest Hills	3639	40.41979	-79.85005	381
+forest knolls	2	Lagunitas-Forest Knolls	3656	38.01793	-122.69124	326
+forest lake	0	Forest Lake	3649	45.27886	-92.98522	429
+	0	Forest Lake	154	-27.62563	152.96883	405
+	0	Forest Lake	3633	42.20752	-88.05563	322
+forest landerneau	1	La Forest-Landerneau	1022	48.4278	-4.31565	323
+forest lawn	0	Forest Lawn	468	51.0375	-113.97222	356
+forest lejk	1	Forest Lake	3649	45.27886	-92.98522	429
+	1	Forest Lake	3633	42.20752	-88.05563	322
+forest lodge	0	Forest Lodge	155	-33.88137	151.18	340
+forest meadows	0	Forest Meadows	3656	38.16851	-120.40659	310
+forest medous	1	Forest Meadows	3656	38.16851	-120.40659	310
+forest oak	1	Gaithersburg	3626	39.14344	-77.20137	483
+forest oaks	0	Forest Oaks	3636	35.98819	-79.70614	359
+forest ouks	1	Forest Oaks	3636	35.98819	-79.70614	359
+forest parish	0	Forest Parish	1073	49.42983	-2.60168	321
+forest park	0	Forest Park	3632	33.62205	-84.36909	429
+	0	Forest Park	3627	39.29034	-84.50411	427
+	0	Forest Park	3633	41.87948	-87.81367	415
+	0	Forest Park	3626	39.32594	-76.68191	310
+	0	Forest Park	3638	35.50423	-97.44615	304
+	1	Monett	3634	36.92895	-93.92771	395
+	2	Lake Forest Park	3663	47.75676	-122.28096	412
+	2	West Forest Park	3626	39.32036	-76.69176	334
+	2	Concerned Citizens Of Forest Park	3626	39.32314	-76.68369	276
+	2	Central Forest Park	3626	39.32677	-76.68833	274
+forest ranch	0	Forest Ranch	3656	39.88211	-121.67275	308
+forest row	0	Forest Row	1038	51.09641	0.03262	357
+forest siti	1	Forest City	3621	28.66678	-81.44334	414
+	1	Forest City	3648	43.26246	-93.63716	361
+	1	Forest City	3639	41.65147	-75.46657	326
+forest station	1	Forest Park	3632	33.62205	-84.36909	429
+forest sur marque	0	Forest-sur-Marque	1016	50.63341	3.18939	321
+forest village	1	Yellow Springs	3627	39.80645	-83.88687	358
+	2	Park Forest Village	3639	40.80673	-77.91695	399
+forest village lakhipathar	0	Forest Village Lakhipathar	1386	27.45334	95.58126	379
+forest vorst	1	Forest	257	50.81678	4.32775	475
+foresta	0	Foresta	1456	39.09939	16.81287	309
+forestbrok	1	Forestbrook	3628	33.72239	-78.95809	366
+forestbrook	0	Forestbrook	3628	33.72239	-78.95809	366
+forestbruk	1	Forestbrook	3628	33.72239	-78.95809	366
+forestdale	0	Forestdale	3617	33.57011	-86.89638	401
+	0	Forestdale	3642	41.69177	-70.49947	361
+	0	Forestdale	154	-27.66334	153.00383	310
+forestdejl	1	Forestdale	3617	33.57011	-86.89638	401
+	1	Forestdale	3642	41.69177	-70.49947	361
+foresthill	0	Foresthill	3656	39.02018	-120.81799	317
+forestiere	0	Forestière	1752	13.95947	-60.96253	301
+foresto sparso	0	Foresto Sparso	1466	45.69088	9.92006	346
+forestvil	1	Forestville	3627	39.07506	-84.34494	402
+	1	Forestville	3656	38.47352	-122.89027	352
+forestvill	1	Forestville	3626	38.84511	-76.87497	409
+	1	Forestville	3627	39.07506	-84.34494	402
+forestville	0	Forestville	3626	38.84511	-76.87497	409
+	0	Forestville	3627	39.07506	-84.34494	402
+	0	Forestville	155	-33.76667	151.20833	361
+	0	Forestville	3656	38.47352	-122.89027	352
+	0	Forestville	470	48.73808	-69.08478	337
+	0	Forestville	152	-34.94946	138.57845	283
+	1	Great Falls	3619	38.99817	-77.28832	419
+foret	0	Forêt	256	50.58387	5.7	372
+	2	Saint-Leu-la-Forêt	1024	49.01667	2.25	421
+	2	Saint-Brice-sous-Forêt	1024	49.00132	2.35361	413
+	2	Petite-Forêt	1016	50.36667	3.48333	370
+	2	Milly-la-Forêt	1024	48.404	2.47015	369
+	2	Coye-la-Forêt	1016	49.14233	2.47038	359
+	2	Saint-Gervais-la-Forêt	1019	47.56705	1.35493	354
+	2	Bagnols-en-Forêt	1026	43.53752	6.69814	326
+	2	Meudon-la-Forêt	1024	48.78404	2.22507	325
+	2	Châteauneuf-la-Forêt	1015	45.71299	1.60511	323
+	2	Le Bourgneuf-la-Forêt	1021	48.16418	-0.97064	322
+	2	Saint-Sulpice-la-Forêt	1022	48.21769	-1.57961	316
+	2	Saint-Paul-en-Forêt	1026	43.56709	6.69206	309
+	2	Saint-Eustache-la-Forêt	1023	49.55137	0.45599	309
+	2	Achères-la-Forêt	1024	48.35458	2.57035	306
+	2	Cognac-la-Forêt	1015	45.83328	1.00989	303
+	2	Bouzy-la-Forêt	1019	47.8512	2.37773	303
+	2	Arbonne-la-Forêt	1024	48.41405	2.56677	302
+foret fouesnant	1	La Forêt-Fouesnant	1022	47.90884	-3.97911	347
+foret sur sevre	1	La Forêt-sur-Sèvre	1015	46.76978	-0.64945	337
+forets	2	Soultz-sous-Forêts	1018	48.93693	7.8811	343
+forette	0	Forette	1462	45.34221	10.9446	303
+forez	2	Saint-Marcellin-en-Forez	1020	45.49676	4.17233	354
+	2	Bellegarde-en-Forez	1020	45.64469	4.29721	318
+	2	Usson-en-Forez	1020	45.39174	3.94142	310
+forfar	0	Forfar	1039	56.64382	-2.89001	415
+forfaras	1	Forfar	1039	56.64382	-2.89001	415
+forfoleda	0	Forfoleda	959	41.09779	-5.74979	239
+forgaria nel friuli	0	Forgaria nel Friuli	1464	46.22036	12.9747	290
+forge	1	Mastic	3645	40.80204	-72.84094	419
+	2	Old Forge	3639	41.37119	-75.73491	391
+	2	Pigeon Forge	3629	35.78842	-83.55433	379
+	2	Clifton Forge	3619	37.81624	-79.82449	357
+	2	La Selle-la-Forge	1023	48.73295	-0.54103	312
+forges	0	Forges	256	50.02569	4.32765	306
+	1	Forges-les-Eaux	1023	49.61391	1.54449	358
+	1	Forges-les-Bains	1024	48.62942	2.10264	357
+	2	Briis-sous-Forges	1024	48.62399	2.12112	353
+	2	Châtenois-les-Forges	1025	47.55875	6.84871	345
+	2	Les Forges	1018	48.17747	6.38846	333
+	2	Perrecy-les-Forges	1025	46.61453	4.2138	324
+	2	Pontenx-les-Forges	1015	44.24129	-1.12096	307
+forges les bains	0	Forges-les-Bains	1024	48.62942	2.10264	357
+forges les eaux	0	Forges-les-Eaux	1023	49.61391	1.54449	358
+forgeux	2	Saint-Forgeux	1020	45.85895	4.4748	316
+forham	1	Fayette	3627	41.67338	-84.32689	311
+forikaria	1	Forécariah	1109	9.43056	-13.08806	437
+forino	0	Forino	2024	41.82334	20.96174	356
+	0	Forino	1461	40.85829	14.73254	353
+forio	0	Forio	1461	40.73757	13.86003	420
+forio dischia	1	Forio	1461	40.73757	13.86003	420
+forist	1	Forest	3619	37.36375	-79.28975	396
+forist glen	1	Forest Glen	3626	39.01455	-77.0547	382
+forist khil	1	Forest Hill	3618	32.67208	-97.26918	411
+forist khils	1	Forest Hills	3629	36.06839	-86.84417	370
+forist lejk	1	Forest Lake	3649	45.27886	-92.98522	429
+	1	Forest Lake	3633	42.20752	-88.05563	322
+forist medous	1	Forest Meadows	3656	38.16851	-120.40659	310
+forist ouks	1	Forest Oaks	3636	35.98819	-79.70614	359
+forist park	1	Forest Park	3632	33.62205	-84.36909	429
+	1	Forest Park	3633	41.87948	-87.81367	415
+	1	Forest Park	3638	35.50423	-97.44615	304
+forist ranch	1	Forest Ranch	3656	39.88211	-121.67275	308
+forist siti	1	Forrest City	3630	35.00815	-90.78983	417
+	1	Forest City	3621	28.66678	-81.44334	414
+	1	Forest City	3636	35.33401	-81.8651	386
+	1	Forest City	3648	43.26246	-93.63716	361
+foristbruk	1	Forestbrook	3628	33.72239	-78.95809	366
+foristdejl	1	Forestdale	3617	33.57011	-86.89638	401
+foritz	0	Föritz	744	50.34174	11.2318	357
+forjadores de pachuca	0	Forjadores de Pachuca	2273	20.055	-98.76333	357
+fork	2	Spanish Fork	3658	40.11496	-111.65492	458
+	2	American Fork	3658	40.3769	-111.79576	445
+	2	Pannill Fork	3619	36.70903	-80.0131	348
+	2	West Fork	3630	35.92425	-94.18854	341
+	2	Rolling Fork	3635	32.90652	-90.87816	331
+	2	North Fork	3655	34.00167	-109.96355	315
+	2	Henry Fork	3619	36.96625	-79.87031	309
+	2	Coal Fork	3640	38.3176	-81.52095	309
+	2	Locust Fork	3617	33.9076	-86.61527	308
+	2	Brush Fork	3640	37.28095	-81.25593	308
+	2	Prices Fork	3619	37.20985	-80.49005	303
+fork ferry	1	Calhoun	3632	34.50259	-84.95105	421
+fork lick	1	Webster Springs	3640	38.47927	-80.41342	301
+fork meeting house	1	Kingsville	3626	39.44872	-76.41774	364
+fork of the big sandy	1	Louisa	3624	38.11425	-82.60321	339
+fork of troublesome	1	Hindman	3624	37.33593	-82.98044	288
+fork village	2	North Fork Village	3627	39.3359	-83.02907	330
+forkal	1	Forcall	949	40.64542	-0.19992	273
+forkalke	1	Forcalquier	1026	43.95927	5.77945	368
+forkalkje	1	Forcalquier	1026	43.95927	5.77945	368
+forked river	0	Forked River	3637	39.83984	-74.19014	372
+forkhadores de pachuka	1	Forjadores de Pachuca	2273	20.055	-98.76333	357
+forkhdorf	1	Vorchdorf	148	48.00388	13.92122	390
+forkhgajm	1	Forchheim	747	49.71754	11.05877	448
+forkhkhajm	1	Forchheim	747	49.71754	11.05877	448
+forkhtenberg	1	Forchtenberg	748	49.28867	9.56026	371
+forkilinja	1	Forquilhinha	374	-28.7475	-49.47222	443
+forklick	1	Webster Springs	3640	38.47927	-80.41342	301
+forkloss	1	Al Furqlus	3274	34.60638	37.08745	100
+forks	0	Forks	3663	47.95036	-124.38549	357
+	2	Grand Forks	3650	47.92526	-97.03285	476
+	2	Five Forks	3628	34.80484	-82.22956	415
+	2	East Grand Forks	3649	47.92998	-97.02452	394
+	2	Grand Forks	467	49.03309	-118.4356	361
+	2	Three Forks	3664	45.89243	-111.55219	329
+	2	Sydney Forks	471	46.0604	-60.30385	304
+forks air force base	2	Grand Forks Air Force Base	3650	47.95493	-97.38664	338
+forks of hungars creek	1	Eastville	3619	37.35264	-75.94576	225
+forks of little pigeon	1	Sevierville	3629	35.86815	-83.56184	422
+forks of muskingum	1	Coshocton	3627	40.27202	-81.85958	405
+forks of tar river	1	Washington	3636	35.54655	-77.05217	399
+forks of the road	1	Moravian Falls	3636	36.0968	-81.18231	328
+forktown	1	Fruitland	3626	38.32206	-75.6202	372
+forlev	0	Forlev	767	55.37445	11.25966	332
+forli	0	Forlì	1463	44.22177	12.04144	507
+forli del sannio	0	Forlì del Sannio	1473	41.69593	14.17952	273
+forlimpopoli	0	Forlimpopoli	1463	44.19107	12.12873	397
+forma	2	La Forma	1469	41.83449	13.09092	318
+forman	0	Forman	3650	46.10774	-97.63649	272
+formans	2	Saint-Didier-de-Formans	1020	45.95969	4.78406	323
+	2	Ars-sur-Formans	1020	45.99491	4.81986	309
+formazza	0	Formazza	1467	46.37689	8.42571	266
+formby	0	Formby	1038	53.55838	-3.06999	437
+formello	0	Formello	1469	42.06246	12.39435	371
+formentera	2	Sant Francesc de Formentera	953	38.70566	1.42893	343
+formentera de segura	0	Formentera de Segura	949	38.08509	-0.74604	344
+formentera del segura	1	Formentera de Segura	949	38.08509	-0.74604	344
+formeri	1	Formerie	1016	49.64928	1.73106	336
+formerie	0	Formerie	1016	49.64928	1.73106	336
+formia	0	Formia	1469	41.25632	13.60888	446
+formica	0	Formica	1463	44.46838	11.01337	335
+formiche alto	0	Formiche Alto	956	40.32367	-0.89241	229
+formicola	0	Formicola	1461	41.21084	14.23462	305
+formiga	0	Formiga	378	-20.46444	-45.42639	483
+	1	Taciba	373	-22.38972	-51.28472	380
+formigara	0	Formigara	1466	45.22307	9.77076	288
+formigaro	2	Pozzolo Formigaro	1467	44.79925	8.78364	361
+formigine	0	Formigine	1463	44.57268	10.84737	454
+formigliana	0	Formigliana	1467	45.42926	8.29193	258
+formignana	0	Formignana	1463	44.8423	11.85935	330
+formignano	1	Formignana	1463	44.8423	11.85935	330
+formigueiro	0	Formigueiro	380	-30.00028	-53.49917	381
+formis	2	Sant'Angelo in Formis	1461	41.11667	14.25	342
+formosa	0	Formosa	120	-26.18489	-58.17313	535
+	0	Formosa	381	-15.53722	-47.33444	506
+	1	Plettenberg Bay	3842	-34.05274	23.3716	458
+	1	Ilhabela	373	-23.77806	-45.35806	455
+	1	Formosa do Rio Preto	369	-11.04833	-45.19306	441
+	1	Formosa da Serra Negra	362	-6.44458	-46.18883	425
+	1	Baía Formosa	364	-6.36944	-35.00778	395
+	2	Vila Formosa	373	-23.56786	-46.54599	466
+	2	Lagoa Formosa	378	-18.77861	-46.4075	428
+formosa da serra negra	0	Formosa da Serra Negra	362	-6.44458	-46.18883	425
+formosa do oeste	0	Formosa do Oeste	376	-24.29278	-53.3125	388
+formosa do rio preto	0	Formosa do Rio Preto	369	-11.04833	-45.19306	441
+formosa do sul	0	Formosa do Sul	374	-26.64694	-52.79417	343
+formosas	2	Águas Formosas	378	-17.08222	-40.93583	427
+formoso	0	Formoso	378	-14.94667	-46.23194	390
+	0	Formoso	381	-13.65361	-48.88194	367
+	1	Formoso do Araguaia	361	-11.79667	-49.52889	427
+	2	Campo Formoso	369	-10.5075	-40.32139	485
+	2	Rio Formoso	360	-8.66877	-35.16277	431
+	2	Monte Formoso	378	-16.8675	-41.25463	364
+formoso do araguaia	0	Formoso do Araguaia	361	-11.79667	-49.52889	427
+formoza	1	Formosa	120	-26.18489	-58.17313	535
+forn	1	Forno Canavese	1467	45.34287	7.58951	354
+forna	2	Le Forna	1469	40.92475	12.96896	311
+fornace	0	Fornace	1468	46.11805	11.20751	303
+	2	Villa Fornace	1466	44.97194	9.25215	146
+fornace zarattini	0	Fornace Zarattini	1463	44.41667	12.13333	306
+fornacelle	0	Fornacelle	1470	43.92377	11.03525	424
+fornaces	1	Donetsk	3587	48.023	37.80224	596
+fornacette	0	Fornacette	1470	43.67023	10.58512	377
+fornach	0	Fornach	148	48.02277	13.42941	241
+fornaci	0	Fornaci	1462	45.6517	12.43738	346
+	0	Fornaci	1467	45.02816	7.59869	340
+	0	Fornaci	1466	45.19872	9.67794	279
+	1	Fornaci di Barga	1470	44.04899	10.47111	337
+fornaci di barga	0	Fornaci di Barga	1470	44.04899	10.47111	337
+fornalutx	0	Fornalutx	953	39.78232	2.74107	285
+fornari pieve	2	Borgo Fornari-Pieve	1465	44.58933	8.93671	308
+fornase	0	Fornase	1462	45.47586	12.16273	330
+forncauquier	1	Forcalquier	1026	43.95927	5.77945	368
+fornej	1	Forney	3618	32.74818	-96.47193	427
+fornelli	0	Fornelli	1473	41.60678	14.14041	285
+fornells de la selva	0	Fornells de la Selva	964	41.93159	2.80907	326
+fornelos de montes	0	Fornelos de Montes	962	42.34126	-8.45291	332
+forney	0	Forney	3618	32.74818	-96.47193	427
+fornfelt	1	Scott City	3634	37.21672	-89.52453	366
+forni	1	Forney	3618	32.74818	-96.47193	427
+forni avoltri	0	Forni Avoltri	1464	46.58615	12.7751	265
+forni di sopra	0	Forni di Sopra	1464	46.42028	12.58312	299
+forni di sotto	0	Forni di Sotto	1464	46.39379	12.6721	279
+fornier	2	Tobias Fornier	2547	10.515	121.9461	346
+forno canavese	0	Forno Canavese	1467	45.34287	7.58951	354
+forno di canale	1	Canale d'Agordo	1462	46.35693	11.91429	286
+forno di zoldo	0	Forno di Zoldo	1462	46.3501	12.17913	317
+fornola	2	Stazione-Fornola	1465	44.12984	9.89159	348
+fornole	0	Fornole	1475	42.54218	12.45576	312
+fornoles	0	Fórnoles	956	40.89359	-0.00383	206
+fornols	1	Fórnoles	956	40.89359	-0.00383	206
+fornols del tossal	1	Fórnoles	956	40.89359	-0.00383	206
+fornos	1	Fornosh	3599	48.36122	22.74147	317
+	1	Fornos de Algodres	2687	40.62807	-7.54064	100
+fornos dalgodres	1	Fornos de Algodres	2687	40.62807	-7.54064	100
+fornos de algodres	0	Fornos de Algodres	2687	40.62807	-7.54064	100
+fornosh	0	Fornosh	3599	48.36122	22.74147	317
+fornosovo	0	Fornosovo	2826	59.56889	30.55444	369
+fornosowo	1	Fornosovo	2826	59.56889	30.55444	369
+fornossowo	1	Fornosovo	2826	59.56889	30.55444	369
+fornoue	1	Fornovo di Taro	1463	44.69465	10.10178	348
+fornova de taro	1	Fornovo di Taro	1463	44.69465	10.10178	348
+fornova di taro	1	Fornovo di Taro	1463	44.69465	10.10178	348
+fornova tara	1	Fornovo di Taro	1463	44.69465	10.10178	348
+fornovo di san giovanni	1	Fornovo San Giovanni	1466	45.49742	9.67739	347
+fornovo di taro	0	Fornovo di Taro	1463	44.69465	10.10178	348
+fornovo san giovanni	0	Fornovo San Giovanni	1466	45.49742	9.67739	347
+fornus	1	Fornosh	3599	48.36122	22.74147	317
+foro	0	Foro	571	9.41106	-5.71389	312
+	2	Foro Foro	567	7.98399	-5.05851	315
+foro foro	0	Foro Foro	567	7.98399	-5.05851	315
+foron	2	La Roche-sur-Foron	1020	46.07111	6.3045	400
+foros	0	Foros	3586	44.39312	33.78816	327
+foroso	1	Foros	3586	44.39312	33.78816	327
+forotic	0	Forotic	2735	45.23028	21.5875	327
+forotik	1	Forotic	2735	45.23028	21.5875	327
+forqloss	1	Al Furqlus	3274	34.60638	37.08745	100
+forquetinha	0	Forquetinha	380	-29.38056	-52.09444	338
+forquilha	0	Forquilha	365	-3.79833	-40.26056	438
+forquilhas	2	Três Forquilhas	380	-29.53694	-50.06444	344
+forquilhinha	0	Forquilhinha	374	-28.7475	-49.47222	443
+forquilinho	1	Forquilhinha	374	-28.7475	-49.47222	443
+forra	1	Vorra	747	49.55718	11.49419	326
+forraskut	0	Forráskút	1273	46.36528	19.90973	336
+forres	0	Forres	1039	57.60997	-3.62115	400
+forrest	0	Forrest	3633	40.75198	-88.41116	307
+	0	Forrest	158	-35.31499	149.12859	296
+	1	Forrest City	3630	35.00815	-90.78983	417
+	2	Glen Forrest	151	-31.91929	116.10726	313
+forrest city	0	Forrest City	3630	35.00815	-90.78983	417
+forrest hill	0	Forrest Hill	2454	-36.76447	174.74773	373
+forrest park	1	Forest Park	3632	33.62205	-84.36909	429
+forrest siti	1	Forrest City	3630	35.00815	-90.78983	417
+forrest village	1	Yellow Springs	3627	39.80645	-83.88687	358
+forrestdale	0	Forrestdale	151	-32.1552	115.93417	272
+forresters beach	0	Forresters Beach	155	-33.407	151.476	315
+forrestfield	0	Forrestfield	151	-31.98277	116.00673	382
+forreston	0	Forreston	3633	42.12614	-89.57928	314
+forrestville	1	Forestville	3626	38.84511	-76.87497	409
+	1	Cherry Grove	3627	39.07256	-84.32188	364
+	1	Forestville	3656	38.47352	-122.89027	352
+forrieres	0	Forrières	256	50.13132	5.28268	313
+forro	1	Forrópuszta	1276	47.45504	19.66001	309
+forropuszta	0	Forrópuszta	1276	47.45504	19.66001	309
+fors	0	Fors	1015	46.23622	-0.40967	315
+fors di voltri	1	Forni Avoltri	1464	46.58615	12.7751	265
+fors disore	1	Forni di Sopra	1464	46.42028	12.58312	299
+fors disot	1	Forni di Sotto	1464	46.39379	12.6721	279
+forsa	1	Forssa	983	60.81462	23.62146	421
+forsajt	1	Forsyth	3632	33.0343	-83.93824	360
+	1	Forsyth	3634	36.68506	-93.1199	339
+	1	Forsyth	3664	46.26638	-106.67781	328
+forsbacka	0	Forsbacka	2929	64.76667	20.5	325
+	0	Forsbacka	2947	60.61667	16.88333	325
+forsby	1	Koskela	989	60.21846	24.96677	323
+forserum	0	Forserum	2933	57.7	14.46667	332
+forshaga	0	Forshaga	2948	59.52541	13.48127	380
+forsheda	0	Forsheda	2933	57.16415	13.83016	318
+forshvir	1	Fortschwihr	1018	48.08825	7.4505	301
+forsijs	1	Forsyth	3632	33.0343	-83.93824	360
+	1	Forsyth	3633	39.93254	-88.95119	356
+	1	Forsyth	3634	36.68506	-93.1199	339
+	1	Forsyth	3664	46.26638	-106.67781	328
+forsis	1	Forsyth	3634	36.68506	-93.1199	339
+	1	Forsyth	3664	46.26638	-106.67781	328
+forslov	0	Förslöv	2932	56.35	12.81667	338
+forslovholm	1	Förslöv	2932	56.35	12.81667	338
+forslovsholm	1	Förslöv	2932	56.35	12.81667	338
+forsnau	1	Fürstenau	754	52.51667	7.6767	400
+forsnevaag	1	Fosnavåg	2423	62.34194	5.63396	100
+forss	1	Forssa	983	60.81462	23.62146	421
+forssa	0	Forssa	983	60.81462	23.62146	421
+forst	0	Forst	753	51.73544	14.63971	436
+	0	Forst	748	49.15861	8.58083	388
+	2	Dentlein am Forst	747	49.14772	10.42309	340
+	2	Sankt Leonhard am Forst	143	48.14232	15.28464	321
+	2	Querumer Forst	754	52.30453	10.56407	305
+	2	Steinakirchen am Forst	143	48.06965	15.04801	296
+forst baden wuerttemberg	1	Forst	748	49.15861	8.58083	388
+forst baden wurttemberg	1	Forst	748	49.15861	8.58083	388
+forst lausitz	1	Forst	753	51.73544	14.63971	436
+forstau	0	Forstau	144	47.37842	13.55558	275
+forster	0	Forster	155	-32.18136	152.51715	414
+forstining	1	Forstinning	747	48.16866	11.91244	354
+forstinning	0	Forstinning	747	48.16866	11.91244	354
+forsyth	0	Forsyth	3632	33.0343	-83.93824	360
+	0	Forsyth	3633	39.93254	-88.95119	356
+	0	Forsyth	3634	36.68506	-93.1199	339
+	0	Forsyth	3664	46.26638	-106.67781	328
+forsythe	1	Forsyth	3633	39.93254	-88.95119	356
+	1	Forsyth	3664	46.26638	-106.67781	328
+forsyths landing	1	Forsyth	3664	46.26638	-106.67781	328
+fort	2	El Geneina Fort	2927	13.47481	22.45744	513
+	2	Spanish Fort	3617	30.67491	-87.91527	391
+	2	Vieux Fort	1749	13.71667	-60.95	366
+	2	Forty Fort	3639	41.27897	-75.87825	362
+	2	Saint-Hippolyte-du-Fort	1027	43.96562	3.85597	357
+	2	Saint-Fort	1021	47.79928	-0.72095	322
+	2	Nutter Fort	3640	39.26342	-80.31981	320
+	2	Dracy-le-Fort	1025	46.7975	4.76215	310
+fort abbas	0	Fort Abbas	2564	29.19344	72.85525	492
+fort albany 67	1	Kashechewan	469	52.29126	-81.64026	352
+fort aleksandrovsk	1	Fort-Shevchenko	1702	44.50654	50.26388	372
+fort aleksandrovskiy	1	Fort-Shevchenko	1702	44.50654	50.26388	372
+fort altena	1	Wilmington	3620	39.74595	-75.54659	485
+fort amherstburg	1	Amherstburg	469	42.10009	-83.09985	414
+fort amsterdam	1	Nieuw Amsterdam	3230	5.88573	-55.08871	369
+fort anakria	1	Anaklia	1050	42.39302	41.56227	312
+fort archambault	1	Sarh	3292	9.14555	18.38331	514
+fort ashbi	1	Fort Ashby	3640	39.50315	-78.76863	314
+fort ashby	0	Fort Ashby	3640	39.50315	-78.76863	314
+fort astoria	1	Astoria	3665	46.18788	-123.83125	398
+fort atkinson	0	Fort Atkinson	3647	42.92889	-88.83705	409
+fort avery	1	Milan	3627	41.29755	-82.60545	313
+fort ball	1	Tiffin	3627	41.1145	-83.17797	425
+fort barbee	1	Saint Marys	3627	40.54227	-84.3894	392
+fort barrett	1	Casa Blanca	3655	33.12033	-111.88819	315
+fort bayard	1	Zhanjiang	634	21.23391	110.38749	615
+fort beaufort	0	Fort Beaufort	3848	-32.77477	26.63376	477
+fort bedford	1	Bedford	3639	40.01869	-78.50391	344
+fort behnton	1	Fort Benton	3664	47.8183	-110.66744	317
+fort belknap	1	Fort Belknap Agency	3664	48.4825	-108.76544	311
+fort belknap agency	0	Fort Belknap Agency	3664	48.4825	-108.76544	311
+fort belknap agency headquarters	1	Fort Belknap Agency	3664	48.4825	-108.76544	311
+fort belknap agensi	1	Fort Belknap Agency	3664	48.4825	-108.76544	311
+fort belvar	1	Fort Belvoir	3619	38.7119	-77.14589	385
+fort belvoir	0	Fort Belvoir	3619	38.7119	-77.14589	385
+fort belvoir cdp	1	Fort Belvoir	3619	38.7119	-77.14589	385
+fort belvor	1	Fort Belvoir	3619	38.7119	-77.14589	385
+fort benton	0	Fort Benton	3664	47.8183	-110.66744	317
+fort bentun	1	Fort Benton	3664	47.8183	-110.66744	317
+fort binger	1	Djiroutou	569	5.36758	-7.28412	370
+fort bliss	0	Fort Bliss	3618	31.81357	-106.41224	393
+fort bliss cdp	1	Fort Bliss	3618	31.81357	-106.41224	393
+fort bofort	1	Fort Beaufort	3848	-32.77477	26.63376	477
+fort bowman	1	Cahokia	3633	38.57088	-90.19011	416
+fort brag	1	Fort Bragg	3656	39.44572	-123.80529	386
+fort bragg	0	Fort Bragg	3636	35.139	-79.00603	447
+	0	Fort Bragg	3656	39.44572	-123.80529	386
+fort branch	0	Fort Branch	3622	38.25116	-87.58113	345
+fort breg	1	Fort Bragg	3656	39.44572	-123.80529	386
+fort bregg	1	Fort Bragg	3636	35.139	-79.00603	447
+	1	Fort Bragg	3656	39.44572	-123.80529	386
+fort brehgg	1	Fort Bragg	3636	35.139	-79.00603	447
+fort bretonnet	1	Bousso	3298	10.48473	16.71076	422
+fort brooke	1	Sibu	2309	2.3	111.81667	530
+fort brown	1	Brownsville	3618	25.90175	-97.49748	527
+fort buchanan	1	Covington	3627	40.11727	-84.35384	342
+fort buenaventura	1	Ogden	3658	41.223	-111.97383	493
+fort burd	1	Brownsville	3639	40.02369	-79.88394	336
+fort campbell north	0	Fort Campbell North	3624	36.65429	-87.46056	414
+fort campbell north cdp	1	Fort Campbell North	3624	36.65429	-87.46056	414
+fort cantal	1	Saint-Flour	1020	45.03374	3.09297	388
+fort cappolani	1	Tidjikja	2150	18.55644	-11.42715	413
+fort carhot	1	Ikongo	1973	-21.88333	47.43333	459
+fort carnot	1	Ikongo	1973	-21.88333	47.43333	459
+	1	Ban Houayxay	1739	20.27	100.4178	410
+fort carson	0	Fort Carson	3659	38.73749	-104.78886	414
+fort casimir	1	New Castle	3620	39.65948	-75.56359	373
+fort casimires	1	New Castle	3620	39.65948	-75.56359	373
+fort cavagnolle	1	Kansas City	3623	39.11417	-94.62746	518
+fort cavazos	0	Fort Cavazos	3618	31.13489	-97.77561	447
+fort charlet	1	Djanet	866	24.55528	9.485	100
+fort chatillon	1	Châtillon	1024	48.8024	2.29346	451
+fort chehalis	1	Westport	3663	46.89009	-124.10406	331
+fort chimo	1	Kuujjuaq	470	58.10732	-68.39968	343
+fort christina	1	Wilmington	3620	39.74595	-75.54659	485
+fort clark springs	0	Fort Clark Springs	3618	29.30607	-100.42202	309
+fort clendennin	1	Charleston	3640	38.34982	-81.63262	467
+fort cochin	1	Kochi	1379	9.93988	76.26022	580
+fort collins	0	Fort Collins	3659	40.58526	-105.08442	523
+fort coscong	1	Fort Atkinson	3647	42.92889	-88.83705	409
+fort coulonge	0	Fort-Coulonge	470	45.842	-76.739	347
+fort covington hamlet	0	Fort Covington Hamlet	3645	44.97178	-74.50757	312
+fort crampel	1	Kaga-Bandoro	519	6.98961	19.18744	474
+fort creve coeur	1	Creve Coeur	3633	40.64726	-89.59121	372
+fort cross	1	Jamestown	3650	46.91054	-98.70844	419
+fort cumberland	1	Cumberland	3626	39.65287	-78.76252	430
+fort dabei	1	Dubai	7	25.07725	55.30927	658
+fort dadz	1	Fort Dodge	3648	42.49747	-94.16802	439
+fort dansborg	1	Tharangambadi	1363	11.02764	79.85425	437
+fort darien	1	Darien	3632	31.37023	-81.43399	327
+fort dauphin	1	Tôlanaro	1979	-25.03249	46.98329	485
+	1	Fort Liberté	1258	19.66254	-71.8351	406
+fort davis	0	Fort Davis	3618	30.58821	-103.89463	308
+fort de fada	1	Fada	3285	17.19186	21.58081	424
+fort de france	0	Fort-de-France	2145	14.60365	-61.07418	525
+fort de frans	1	Fort-de-France	2145	14.60365	-61.07418	525
+fort de kock	1	Bukittinggi	1288	-0.30907	100.37055	508
+fort de la montagne	1	Saint-Martin-de-Ré	1015	46.2031	-1.36746	345
+fort de leau	1	Bordj el Kiffan	817	36.74871	3.19249	509
+fort de polignac	1	Illizi	861	26.48333	8.46667	412
+fort de rock	1	Bukittinggi	1288	-0.30907	100.37055	508
+fort defajans	1	Fort Defiance	3655	35.74446	-109.07648	356
+fort defiance	0	Fort Defiance	3655	35.74446	-109.07648	356
+	1	Defiance	3627	41.28449	-84.35578	422
+fort defiank	1	Fort Defiance	3655	35.74446	-109.07648	356
+fort deh frans	1	Fort-de-France	2145	14.60365	-61.07418	525
+fort dejvis	1	Fort Davis	3618	30.58821	-103.89463	308
+fort deposit	0	Fort Deposit	3617	31.98459	-86.57859	310
+	1	Hennepin	3633	41.2542	-89.34231	285
+fort deposite	1	Fort Deposit	3617	31.98459	-86.57859	310
+fort depozit	1	Fort Deposit	3617	31.98459	-86.57859	310
+fort dick	0	Fort Dick	3656	41.86789	-124.14897	315
+fort didz	1	Fort Dix	3637	40.02984	-74.61849	389
+fort difaens	1	Fort Defiance	3655	35.74446	-109.07648	356
+fort dik	1	Fort Dick	3656	41.86789	-124.14897	315
+fort diks	1	Fort Dix	3637	40.02984	-74.61849	389
+fort dipozit	1	Fort Deposit	3617	31.98459	-86.57859	310
+fort dix	0	Fort Dix	3637	40.02984	-74.61849	389
+fort dodge	0	Fort Dodge	3648	42.49747	-94.16802	439
+	1	Dodge City	3623	37.7528	-100.01708	445
+fort dodzh	1	Fort Dodge	3648	42.49747	-94.16802	439
+fort dram	1	Fort Drum	3645	44.05843	-75.76189	411
+fort dromard	1	Bilma	2351	18.68532	12.91643	374
+fort drum	0	Fort Drum	3645	44.05843	-75.76189	411
+fort drum cdp	1	Fort Drum	3645	44.05843	-75.76189	411
+fort dummer	1	Brattleboro	3654	42.85092	-72.55787	387
+	1	Hinsdale	3652	42.78619	-72.48648	319
+fort dunlap	1	Dunlap	3627	39.29228	-84.618	324
+fort dunmore	1	Pittsburgh	3639	40.44062	-79.99589	548
+fort duquesne	1	Pittsburgh	3639	40.44062	-79.99589	548
+fort durkee	1	Wilkes-Barre	3639	41.24591	-75.88131	461
+fort dzhordzh g mid dzhankshen	1	Fort George G Mead Junction	3626	39.12594	-76.78914	398
+fort edvard	1	Fort Edward	3645	43.26702	-73.58456	352
+fort edward	0	Fort Edward	3645	43.26702	-73.58456	352
+fort egalite	1	Salins-les-Bains	1025	46.94663	5.87763	355
+fort emma	1	Kanowit	2309	2.1	112.15	439
+fort eri	1	Fort Erie	469	42.90012	-78.93286	449
+fort erie	0	Fort Erie	469	42.90012	-78.93286	449
+fort eshbi	1	Fort Ashby	3640	39.50315	-78.76863	314
+fort fairfield	0	Fort Fairfield	3643	46.77227	-67.83391	326
+fort feree	1	Upper Sandusky	3627	40.82728	-83.28131	382
+fort ferfild	1	Fort Fairfield	3643	46.77227	-67.83391	326
+fort ferree	1	Upper Sandusky	3627	40.82728	-83.28131	382
+fort fincastle	1	Wheeling	3640	40.06396	-80.72091	444
+fort foureau	1	Kousséri	601	12.07689	15.03063	514
+fort francais	1	Phalsbourg	1018	48.76771	7.2582	367
+fort frances	0	Fort Frances	469	48.61667	-93.4003	389
+fort franses	1	Fort Frances	469	48.61667	-93.4003	389
+fort fureau	1	Kousséri	601	12.07689	15.03063	514
+fort gaines	0	Fort Gaines	3632	31.60924	-85.04933	306
+fort gant	1	Fort Hunt	3619	38.73289	-77.05803	421
+fort garry	0	Fort Garry	474	49.81341	-97.17605	470
+fort gejns	1	Fort Gaines	3632	31.60924	-85.04933	306
+fort george	1	Astoria	3665	46.18788	-123.83125	398
+fort george g mead junction	0	Fort George G Mead Junction	3626	39.12594	-76.78914	398
+fort george meade	1	Fort Meade	3626	39.10815	-76.74323	397
+fort gibson	0	Fort Gibson	3638	35.7976	-95.25052	361
+	1	Port Gibson	3635	31.96099	-90.98399	316
+fort gloster	0	Fort Gloster	1385	22.50444	88.18333	426
+fort gouein	1	Fort Wayne	3622	41.1306	-85.12886	542
+fort gouorth	1	Fort Worth	3618	32.72541	-97.32085	600
+fort gouraud	1	Fderîck	2146	22.678	-12.711	361
+fort goureaud	1	Fderîck	2146	22.678	-12.711	361
+fort green ville	1	Greenville	3627	40.10283	-84.63301	411
+fort greenville	1	Greenville	3627	40.10283	-84.63301	411
+fort gregg adams	1	Fort Lee	3619	37.24694	-77.33442	399	Prince George County
+fort hall	0	Fort Hall	3661	43.03325	-112.43831	351
+	1	Murang’a	1582	-0.72104	37.15259	464
+fort hamilton	0	Fort Hamilton	3645	40.61872	-74.0332	416
+	1	Hamilton	3627	39.3995	-84.56134	480
+	1	Mount Pleasant	3658	39.54691	-111.45547	352
+fort hamilton brooklyn	1	Fort Hamilton	3645	40.61872	-74.0332	416
+fort hancock	0	Fort Hancock	3618	31.29846	-105.84525	325
+fort handcock	1	Fort Hancock	3618	31.29846	-105.84525	325
+fort harrington	1	Moyale	1590	3.52661	39.0561	468
+fort hartford	1	Hartford	3624	37.45116	-86.90916	344
+fort hawkins	1	Macon	3632	32.84069	-83.6324	496
+fort henry	1	Petersburg	3619	37.22793	-77.40193	451
+	1	Wheeling	3640	40.06396	-80.72091	444
+fort hertz	1	Putao	2113	27.35264	97.40038	400
+fort hill	1	Chitipa	2264	-9.70237	33.26969	430
+fort hittos	1	Danané	565	7.25957	-8.15498	490
+fort hood cdp	1	Fort Cavazos	3618	31.13489	-97.77561	447
+fort hughes	1	Bainbridge	3632	30.9038	-84.57547	410
+fort hunt	0	Fort Hunt	3619	38.73289	-77.05803	421
+fort industry	1	Toledo	3627	41.66394	-83.55521	542
+fort iri	1	Fort Erie	469	42.90012	-78.93286	449
+fort irvin	1	Fort Irwin	3656	35.26275	-116.68475	395
+fort irwin	0	Fort Irwin	3656	35.26275	-116.68475	395
+fort jameson	1	Chipata	3854	-13.63333	32.65	551
+fort jates	1	Fort Yates	3650	46.08694	-100.63013	230
+fort jenkins	1	West Pittston	3639	41.32758	-75.79297	368
+fort johnston	1	Mangochi	2265	-14.47815	35.26448	478
+	1	Southport	3636	33.91821	-78.01933	354
+fort kampbel nort	1	Fort Campbell North	3624	36.65429	-87.46056	414
+fort karson	1	Fort Carson	3659	38.73749	-104.78886	414
+fort kasimier	1	New Castle	3620	39.65948	-75.56359	373
+fort kavazos	1	Fort Cavazos	3618	31.13489	-97.77561	447
+fort kehmpbell nord	1	Fort Campbell North	3624	36.65429	-87.46056	414
+fort kempbell nort	1	Fort Campbell North	3624	36.65429	-87.46056	414
+fort kenai	1	Kenai	3662	60.55444	-151.25833	388
+fort kent	0	Fort Kent	3643	47.25865	-68.58949	340
+fort khamilton	1	Fort Hamilton	3645	40.61872	-74.0332	416
+fort khankok	1	Fort Hancock	3618	31.29846	-105.84525	325
+fort khant	1	Fort Hunt	3619	38.73289	-77.05803	421
+fort kholl	1	Fort Hall	3661	43.03325	-112.43831	351
+fort klark springs	1	Fort Clark Springs	3618	29.30607	-100.42202	309
+fort knoks	1	Fort Knox	3624	37.89113	-85.96363	401
+fort knox	0	Fort Knox	3624	37.89113	-85.96363	401
+fort knox cdp	1	Fort Knox	3624	37.89113	-85.96363	401
+fort kolins	1	Fort Collins	3659	40.58526	-105.08442	523
+fort kolinsas	1	Fort Collins	3659	40.58526	-105.08442	523
+fort kollins	1	Fort Collins	3659	40.58526	-105.08442	523
+fort koshkonong	1	Fort Atkinson	3647	42.92889	-88.83705	409
+fort kovington khamlet	1	Fort Covington Hamlet	3645	44.97178	-74.50757	312
+fort la harpe	1	La Harpe	3633	40.58337	-90.96931	308
+fort la montagne	1	Givet	1018	50.13796	4.82545	387
+fort lamy	1	N'Djamena	3299	12.10672	15.0444	643
+fort langley	0	Fort Langley	467	49.16838	-122.58004	329
+fort laperine	1	Tamanghasset	834	22.785	5.52278	491
+fort laperrine	1	Tamanghasset	834	22.785	5.52278	491
+fort lapton	1	Fort Lupton	3659	40.08471	-104.81303	389
+fort lauderdale	0	Fort Lauderdale	3621	26.12231	-80.14338	526
+fort lauderdale historical	2	Estates of Fort Lauderdale (historical)	3621	26.0522	-80.17939	326
+fort le boeuf	1	Waterford	3639	41.94283	-79.9845	319	Erie County
+fort leclerc	1	Sabha	1888	27.03766	14.42832	517
+fort lee	0	Fort Lee	3637	40.85093	-73.97014	456
+	0	Fort Lee	3619	37.24694	-77.33442	399	Prince George County
+	0	Fort Lee	3619	37.4957	-77.33526	388	Henrico County
+	1	Charleston	3640	38.34982	-81.63262	467
+fort lee cdp	1	Fort Lee	3619	37.24694	-77.33442	399	Prince George County
+fort leonard vud	1	Fort Leonard Wood	3634	37.70573	-92.15717	418
+fort leonard wood	0	Fort Leonard Wood	3634	37.70573	-92.15717	418
+fort leonard wood cdp	1	Fort Leonard Wood	3634	37.70573	-92.15717	418
+fort lewis	1	Joint Base Lewis McChord	3663	47.10787	-122.57694	404
+	2	North Fort Lewis	3663	47.12131	-122.59452	343
+fort lewis cdp	1	Joint Base Lewis McChord	3663	47.10787	-122.57694	404
+fort lherault	1	Saint-Jean-de-Fos	1027	43.70065	3.55132	312
+fort li	1	Fort Lee	3637	40.85093	-73.97014	456
+	1	Fort Lee	3619	37.24694	-77.33442	399	Prince George County
+	1	Fort Lee	3619	37.4957	-77.33526	388	Henrico County
+fort liberte	0	Fort Liberté	1258	19.66254	-71.8351	406
+fort liberty	1	Fort Bragg	3636	35.139	-79.00603	447
+fort libre	1	Saint-Flour	1020	45.03374	3.09297	388
+fort lick	1	Webster Springs	3640	38.47927	-80.41342	301
+fort lincoln	0	Fort Lincoln	3631	38.92233	-76.95636	380
+fort lincoln estates	1	Lincoln	3650	46.76249	-100.7004	355
+fort linkoln	1	Fort Lincoln	3631	38.92233	-76.95636	380
+fort ljuis	1	Joint Base Lewis McChord	3663	47.10787	-122.57694	404
+fort loderdeil	1	Fort Lauderdale	3621	26.12231	-80.14338	526
+fort loderdeilas	1	Fort Lauderdale	3621	26.12231	-80.14338	526
+fort loderdejl	1	Fort Lauderdale	3621	26.12231	-80.14338	526
+fort lodurdejl	1	Fort Lauderdale	3621	26.12231	-80.14338	526
+fort lorami	1	Fort Loramie	3627	40.35144	-84.37384	318
+fort loramie	0	Fort Loramie	3627	40.35144	-84.37384	318
+fort luis	1	Joint Base Lewis McChord	3663	47.10787	-122.57694	404
+fort lupton	0	Fort Lupton	3659	40.08471	-104.81303	389
+fort macleod	0	Fort Macleod	468	49.71671	-113.41857	349
+fort madison	0	Fort Madison	3648	40.62976	-91.31515	403
+fort maers	1	Fort Myers	3621	26.62168	-81.84059	487
+fort maers shors	1	Fort Myers Shores	3621	26.70924	-81.74592	374
+fort mahon	1	Fort-Mahon-Plage	1016	50.33955	1.55984	307
+fort mahon plage	0	Fort-Mahon-Plage	1016	50.33955	1.55984	307
+fort majers	1	Fort Myers	3621	26.62168	-81.84059	487
+fort majers bich	1	Fort Myers Beach	3621	26.45271	-81.95011	384
+fort majers shors	1	Fort Myers Shores	3621	26.70924	-81.74592	374
+fort makkinli	1	Fort McKinley	3627	39.79756	-84.25355	360
+fort maklaud	1	Fort Macleod	468	49.71671	-113.41857	349
+fort makleodas	1	Fort Macleod	468	49.71671	-113.41857	349
+fort makmari	1	Fort McMurray	468	56.72676	-111.38103	482
+fort makmerrej	1	Fort McMurray	468	56.72676	-111.38103	482
+fort makmerrey	1	Fort McMurray	468	56.72676	-111.38103	482
+fort malden	1	Amherstburg	469	42.10009	-83.09985	414
+fort manning	1	Mchinji	2266	-13.79841	32.88019	450
+fort manza	1	Manja	1989	-21.43333	44.33333	100
+fort mardijk	1	Fort-Mardyck	1016	51.02899	2.30724	359
+fort mardyck	0	Fort-Mardyck	1016	51.02899	2.30724	359
+fort mardyk	1	Fort-Mardyck	1016	51.02899	2.30724	359
+fort margosatubig	1	Margosatubig	2551	7.5777	123.1658	416
+fort maria	1	Toumodi Sakassou	567	7.39866	-5.56448	350
+fort mcarthur	1	Kenton	3627	40.647	-83.60965	391
+fort mcdonald	1	McDonald	3639	40.3709	-80.23478	332
+fort mchenry	1	Vicksburg	3635	32.35265	-90.87788	436
+fort mcintosh	1	Beaver	3639	40.69534	-80.30478	365
+fort mckinley	0	Fort McKinley	3627	39.79756	-84.25355	360
+fort mcmurray	0	Fort McMurray	468	56.72676	-111.38103	482
+fort meade	0	Fort Meade	3626	39.10815	-76.74323	397
+	0	Fort Meade	3621	27.75225	-81.80175	378
+fort meade cdp	1	Fort Meade	3626	39.10815	-76.74323	397
+fort medison	1	Fort Madison	3648	40.62976	-91.31515	403
+fort medoc	2	Cussac-Fort-Médoc	1015	45.11667	-0.73333	317
+fort mehdison	1	Fort Madison	3648	40.62976	-91.31515	403
+fort mellon	1	Sanford	3621	28.80055	-81.27312	476
+fort miami	1	Fort Wayne	3622	41.1306	-85.12886	542
+	1	Maumee	3627	41.56283	-83.65382	414
+fort miamis	1	Defiance	3627	41.28449	-84.35578	422
+fort mid	1	Fort Meade	3626	39.10815	-76.74323	397
+	1	Fort Meade	3621	27.75225	-81.80175	378
+fort mil	1	Fort Mill	3628	35.00737	-80.94508	414
+fort mill	0	Fort Mill	3628	35.00737	-80.94508	414
+fort mills	1	Fort Mill	3628	35.00737	-80.94508	414
+fort minnesota	1	Montana City	3664	46.53771	-111.93277	344
+fort miro	1	Monroe	3625	32.50931	-92.1193	470
+fort mitchell	0	Fort Mitchell	3624	39.0595	-84.54744	392
+fort montgomeri	1	Fort Montgomery	3645	41.33148	-73.98681	320
+fort montgomery	0	Fort Montgomery	3645	41.33148	-73.98681	320
+fort morgan	0	Fort Morgan	3659	40.25026	-103.79995	405
+fort myers	0	Fort Myers	3621	26.62168	-81.84059	487
+	2	North Fort Myers	3621	26.66729	-81.88009	460
+fort myers beach	0	Fort Myers Beach	3621	26.45271	-81.95011	384
+fort myers shores	0	Fort Myers Shores	3621	26.70924	-81.74592	374
+fort naper	1	Naperville	3633	41.78586	-88.14729	517
+fort national	1	L’Arbaa Naït Irathen	823	36.63112	4.19864	449
+fort nelson	0	Fort Nelson	467	58.80533	-122.7002	342
+fort neu amsterdam	1	Nieuw Amsterdam	3230	5.88573	-55.08871	369
+fort new amsterdam	1	Nieuw Amsterdam	3230	5.88573	-55.08871	369
+fort new archangel	1	Sitka	3662	57.05315	-135.33088	395
+fort nicholas	1	Kenai	3662	60.55444	-151.25833	388
+fort ninety six	1	Ninety Six	3628	34.17513	-82.02401	331
+fort nogales	1	Vicksburg	3635	32.35265	-90.87788	436
+fort novosel	0	Fort Novosel	3617	31.34282	-85.71538	367
+fort number four	1	Charlestown	3652	43.23869	-72.42453	307
+fort oglethorpe	0	Fort Oglethorpe	3632	34.94896	-85.2569	399
+fort ogltorp	1	Fort Oglethorpe	3632	34.94896	-85.2569	399
+fort oplandt	1	Lewes	3620	38.77456	-75.13935	348
+fort opus	1	Opuzen	1239	43.01528	17.56556	337
+fort orange	1	Albany	3645	42.65258	-73.75623	501
+fort owert	1	Fort Worth	3618	32.72541	-97.32085	600
+fort panmure	1	Natchez	3635	31.56017	-91.40329	418
+fort payne	0	Fort Payne	3617	34.44425	-85.71969	415
+fort pejn	1	Fort Payne	3617	34.44425	-85.71969	415
+fort peletier	1	Aigues-Mortes	1027	43.56683	4.19068	382
+fort penn	1	Stroudsburg	3639	40.98676	-75.19462	374
+fort perovskij	1	Qyzylorda	1708	44.85278	65.50917	555
+fort perovsky	1	Qyzylorda	1708	44.85278	65.50917	555
+fort philippe	2	Grand-Fort-Philippe	1016	50.99961	2.10784	379
+fort pienc	0	Fort Pienc	964	41.39458	2.17946	420
+fort pierce	0	Fort Pierce	3621	27.44671	-80.32561	465
+fort pierce north	0	Fort Pierce North	3621	27.47364	-80.3593	381
+fort pierce north cdp	1	Fort Pierce North	3621	27.47364	-80.3593	381
+fort pierce south	0	Fort Pierce South	3621	27.40962	-80.35483	371
+fort pierce south cdp	1	Fort Pierce South	3621	27.40962	-80.35483	371
+fort pierre	0	Fort Pierre	3646	44.35359	-100.37374	333
+fort pikit	1	Pikit	2554	7.05444	124.67194	418
+fort pir	1	Fort Pierre	3646	44.35359	-100.37374	333
+fort pirs	1	Fort Pierce	3621	27.44671	-80.32561	465
+fort pirs nort	1	Fort Pierce North	3621	27.47364	-80.3593	381
+fort pirs saut	1	Fort Pierce South	3621	27.40962	-80.35483	371
+fort pitt	1	Pittsburgh	3639	40.44062	-79.99589	548
+fort pittston	1	Pittston	3639	41.32591	-75.78936	388
+fort plain	0	Fort Plain	3645	42.93146	-74.62264	335
+fort plejn	1	Fort Plain	3645	42.93146	-74.62264	335
+fort polignac	1	Illizi	861	26.48333	8.46667	412
+fort polk nord	1	Fort Polk North	3625	31.10302	-93.17913	346
+fort polk north	0	Fort Polk North	3625	31.10302	-93.17913	346
+fort polk north cdp	1	Fort Polk North	3625	31.10302	-93.17913	346
+fort polk saus	1	Fort Polk South	3625	31.0511	-93.21578	396
+fort polk south	0	Fort Polk South	3625	31.0511	-93.21578	396
+fort polk south cdp	1	Fort Polk South	3625	31.0511	-93.21578	396
+fort portal	0	Fort Portal	3615	0.66174	30.2748	478
+fort portalas	1	Fort Portal	3615	0.66174	30.2748	478
+fort pousset	1	Owando	528	-0.48193	15.89988	455
+fort quappelle	0	Fort Qu'Appelle	473	50.76677	-103.80103	330
+fort rajli nord	1	Fort Riley North	3623	39.11081	-96.81392	389
+fort rajt	1	Fort Wright	3624	39.05173	-84.53411	376
+fort raker	1	Fort Novosel	3617	31.34282	-85.71538	367
+fort recovery	0	Fort Recovery	3627	40.41282	-84.77635	316
+fort rekoveri	1	Fort Recovery	3627	40.41282	-84.77635	316
+fort repoux	1	Akjoujt	2158	19.74163	-14.38534	420
+fort richmond	0	Fort Richmond	474	49.79187	-97.1444	379
+fort riley north	0	Fort Riley North	3623	39.11081	-96.81392	389
+fort riley north cdp	1	Fort Riley North	3623	39.11081	-96.81392	389
+fort riley north census designated place	1	Fort Riley North	3623	39.11081	-96.81392	389
+fort rosalie	1	Natchez	3635	31.56017	-91.40329	418
+fort rosebery	1	Mansa	3850	-11.19976	28.89431	523
+fort rousset	1	Owando	528	-0.48193	15.89988	455
+fort rowdy	1	Covington	3627	40.11727	-84.35384	342
+fort royal	1	Fort-de-France	2145	14.60365	-61.07418	525
+	1	Saint George's	1044	12.05288	-61.75226	418
+fort royale	1	Fort-de-France	2145	14.60365	-61.07418	525
+fort rucker	1	Fort Novosel	3617	31.34282	-85.71538	367
+fort rucker cdp	1	Fort Novosel	3617	31.34282	-85.71538	367
+fort saginaw	1	Saginaw	3644	43.41947	-83.95081	469
+fort saint james	1	Fort St. James	467	54.45597	-124.26275	314
+fort saint marys	1	Saint Marys	3627	40.54227	-84.3894	392
+fort saint pierre	1	Saint-Pierre	2145	14.74309	-61.17541	362
+fort salonga	0	Fort Salonga	3645	40.9126	-73.30095	400
+fort salonika	1	Fort Salonga	3645	40.9126	-73.30095	400
+fort samner	1	Fort Sumner	3657	34.47173	-104.24553	297
+fort sandeman	1	Zhob	2568	31.34082	69.4493	470
+fort sanderman	1	Zhob	2568	31.34082	69.4493	470
+fort saskacevanas	1	Fort Saskatchewan	468	53.69814	-113.21382	418
+fort saskachevan	1	Fort Saskatchewan	468	53.69814	-113.21382	418
+fort saskatchewan	0	Fort Saskatchewan	468	53.69814	-113.21382	418
+fort savannah	1	Lewisburg	3640	37.80179	-80.44563	360
+fort schewtschenko	1	Fort-Shevchenko	1702	44.50654	50.26388	372
+fort schuyler	1	Utica	3645	43.1009	-75.23266	479
+fort scott	0	Fort Scott	3623	37.83976	-94.7083	389
+fort selden springs	1	Radium Springs	3657	32.49	-106.911	323
+fort sent dzhon	1	Fort St. John	467	56.24988	-120.85292	433
+fort sent dzon	1	Fort St. John	467	56.24988	-120.85292	433
+fort seward	1	Jamestown	3650	46.91054	-98.70844	419
+fort shafter	0	Fort Shafter	3667	21.34411	-157.88628	273
+fort shani	1	Fort Shawnee	3627	40.68672	-84.13773	357
+fort shawnee	0	Fort Shawnee	3627	40.68672	-84.13773	357
+fort shevchenko	0	Fort-Shevchenko	1702	44.50654	50.26388	372
+fort shoni	1	Fort Shawnee	3627	40.68672	-84.13773	357
+fort sibut	1	Sibut	515	5.71801	19.07389	451
+fort simpson	0	Fort Simpson	478	61.86269	-121.35159	305
+fort skot	1	Fort Scott	3623	37.83976	-94.7083	389
+fort smit	1	Fort Smith	3630	35.38592	-94.39855	495
+fort smith	0	Fort Smith	3630	35.38592	-94.39855	495
+	0	Fort Smith	478	60.00439	-111.88871	341
+fort st james	0	Fort St. James	467	54.45597	-124.26275	314
+fort st john	0	Fort St. John	467	56.24988	-120.85292	433
+fort station	1	Fort Mill	3628	35.00737	-80.94508	414
+fort stephenson	1	Sandusky	3627	41.44894	-82.70796	440
+fort stewart	0	Fort Stewart	3632	31.87217	-81.61001	369
+fort stewart cdp	1	Fort Stewart	3632	31.87217	-81.61001	369
+fort stikine	1	Wrangell	3662	56.47083	-132.37667	338
+fort stjuart	1	Fort Stewart	3632	31.87217	-81.61001	369
+fort stockton	0	Fort Stockton	3618	30.89404	-102.87932	394
+fort stokton	1	Fort Stockton	3618	30.89404	-102.87932	394
+fort stuart	1	Fort Stewart	3632	31.87217	-81.61001	369
+fort stueart	1	Fort Stewart	3632	31.87217	-81.61001	369
+fort sumner	0	Fort Sumner	3657	34.47173	-104.24553	297
+fort taylor	1	Brownsville	3618	25.90175	-97.49748	527
+fort thomas	0	Fort Thomas	3624	39.07506	-84.44716	422
+fort thompson	0	Fort Thompson	3646	44.0686	-99.43788	311
+fort tomas	1	Fort Thomas	3624	39.07506	-84.44716	422
+fort tompson	1	Fort Thompson	3646	44.0686	-99.43788	311
+fort toten	1	Fort Totten	3650	47.98	-98.9929	310
+fort totten	0	Fort Totten	3650	47.98	-98.9929	310
+fort trefalldigheet	1	New Castle	3620	39.65948	-75.56359	373
+fort trent	1	Pittsburgh	3639	40.44062	-79.99589	548
+fort trinity	1	New Castle	3620	39.65948	-75.56359	373
+fort trinquet	1	Fderîck	2146	22.678	-12.711	361
+	1	Bîr Mogreïn	2146	25.22125	-11.57928	321
+fort tyson	1	Quartzsite	3655	33.66391	-114.22995	356
+fort uehjn	1	Fort Wayne	3622	41.1306	-85.12886	542
+fort uehrt	1	Fort Worth	3618	32.72541	-97.32085	600
+fort uejn	1	Fort Wayne	3622	41.1306	-85.12886	542
+fort uert	1	Fort Worth	3618	32.72541	-97.32085	600
+fort uiljam	1	Fort William	1039	56.81648	-5.11208	420
+fort union	1	Lewisburg	3640	37.80179	-80.44563	360
+fort uodsuort	1	Fort Wadsworth	3645	40.60113	-74.05738	293
+fort uritskogo	1	Fort-Shevchenko	1702	44.50654	50.26388	372
+fort utah	1	Provo	3658	40.23384	-111.65853	506
+fort uurt	1	Fort Worth	3618	32.72541	-97.32085	600
+fort vali	1	Fort Valley	3632	32.55376	-83.88741	393
+fort valley	0	Fort Valley	3632	32.55376	-83.88741	393
+fort van der capellen	1	Batusangkar	1288	-0.4606	100.6107	100
+fort vancouver	1	Vancouver	3663	45.63873	-122.66149	529
+fort vashaki	1	Fort Washakie	3666	43.00635	-108.88235	325
+fort vashington	1	Fort Washington	3626	38.70734	-77.02303	438
+	1	Fort Washington	3639	40.14178	-75.20906	374
+fort vause	1	Shawsville	3619	37.16847	-80.25532	312
+fort veinas	1	Fort Wayne	3622	41.1306	-85.12886	542
+fort vejn	1	Fort Wayne	3622	41.1306	-85.12886	542
+fort verde	1	Camp Verde	3655	34.56364	-111.85432	405
+fort vert	1	Saint-Venant	1016	50.61955	2.53946	353
+fort veyn	1	Fort Wayne	3622	41.1306	-85.12886	542
+fort victoria	1	Masvingo	3860	-20.06373	30.82766	496
+fort vienna	1	Calhoun	3624	37.53894	-87.25833	289
+fort viljam	1	Fort William	1039	56.81648	-5.11208	420
+fort viljamas	1	Fort William	1039	56.81648	-5.11208	420
+fort volton bich	1	Fort Walton Beach	3621	30.42059	-86.61707	434
+fort vort	1	Fort Worth	3618	32.72541	-97.32085	600
+fort voshington	1	Fort Washington	3626	38.70734	-77.02303	438
+	1	Fort Washington	3639	40.14178	-75.20906	374
+fort wadsworth	0	Fort Wadsworth	3645	40.60113	-74.05738	293
+fort walton beach	0	Fort Walton Beach	3621	30.42059	-86.61707	434
+fort warburton	1	Fort Washington	3626	38.70734	-77.02303	438
+fort wardwell	1	Fort Morgan	3659	40.25026	-103.79995	405
+fort washakie	0	Fort Washakie	3666	43.00635	-108.88235	325
+fort washington	0	Fort Washington	3626	38.70734	-77.02303	438
+	0	Fort Washington	3639	40.14178	-75.20906	374
+	1	Cincinnati	3627	39.12711	-84.51439	549
+	1	Washington	3632	33.73679	-82.73931	360
+fort washington estates	1	Fort Washington	3626	38.70734	-77.02303	438
+fort washington maryland	1	Fort Washington	3626	38.70734	-77.02303	438
+fort wayne	0	Fort Wayne	3622	41.1306	-85.12886	542
+fort wellington	0	Fort Wellington	1190	6.39185	-57.59628	211
+fort wilbourn	1	Hennepin	3633	41.2542	-89.34231	285
+fort william	0	Fort William	1039	56.81648	-5.11208	420
+	0	Fort William	476	47.573	-52.699	291
+fort william i skottland	1	Fort William	1039	56.81648	-5.11208	420
+fort winchester	1	Defiance	3627	41.28449	-84.35578	422
+fort worth	0	Fort Worth	3618	32.72541	-97.32085	600
+fort wrangel	1	Wrangell	3662	56.47083	-132.37667	338
+fort wrangell	1	Wrangell	3662	56.47083	-132.37667	338
+fort wright	0	Fort Wright	3624	39.05173	-84.53411	376
+fort yates	0	Fort Yates	3650	46.08694	-100.63013	230
+fortalaetia	1	Fortaleza	365	-3.71722	-38.54306	638
+fortaleny	0	Fortaleny	949	39.18333	-0.3	301
+fortaleza	0	Fortaleza	365	-3.71722	-38.54306	638
+	1	Pedra Azul	378	-16.00528	-41.29722	439
+	1	Seberi	380	-27.47806	-53.4025	403
+	1	Bentiaba	108	-14.25812	12.39075	100
+	2	Portuário do Igarapé da Fortaleza	370	0.05083	-51.12639	374
+	2	Cruzeiro da Fortaleza	378	-18.94583	-46.67361	355
+fortaleza de minas	0	Fortaleza de Minas	378	-20.84917	-46.71806	354
+fortaleza de nova braganca	1	Fortaleza	365	-3.71722	-38.54306	638
+fortaleza de sao joao baptista de ajuda	1	Ouidah	319	6.36307	2.08506	468
+fortaleza do tabocao	0	Fortaleza do Tabocão	361	-9.05722	-48.51889	357
+fortaleza dos nogueira	1	Fortaleza dos Nogueiras	362	-6.96389	-46.17722	410
+fortaleza dos nogueiras	0	Fortaleza dos Nogueiras	362	-6.96389	-46.17722	410
+fortaleza dos valos	0	Fortaleza dos Valos	380	-28.79722	-53.22278	365
+fortaleza nova de braganca	1	Fortaleza	365	-3.71722	-38.54306	638
+fortalezae	1	Fortaleza	365	-3.71722	-38.54306	638
+fortalezo	1	Fortaleza	365	-3.71722	-38.54306	638
+fortanate	1	Fortanete	956	40.50533	-0.52283	235
+fortanete	0	Fortanete	956	40.50533	-0.52283	235
+forte	2	San Mauro Forte	1459	40.48333	16.25155	322
+forte cameia	1	Cameia	96	-11.69055	20.83922	415	11.69° S 20.84° E
+forte da cameia	1	Cameia	96	-11.69055	20.83922	415	11.69° S 20.84° E
+forte dei marmi	0	Forte dei Marmi	1470	43.96388	10.17478	388
+forte republica	1	Quihuhu	99	-7.75371	16.59221	100
+forte rocadas	1	Xangongo	106	-16.7444	14.97494	454
+fortecca	1	Fortezza	1468	46.78963	11.60998	284
+fortechnij rajon	1	Fortechnyi	3600	48.49865	32.25365	492
+fortechnyi	0	Fortechnyi	3600	48.49865	32.25365	492
+fortechnyi district	1	Fortechnyi	3600	48.49865	32.25365	492
+fortechnyi rayon	1	Fortechnyi	3600	48.49865	32.25365	492
+fortecja	1	Fortechnyi	3600	48.49865	32.25365	492
+fortecja i miza likhula	1	Lihula	895	58.68139	23.84528	317
+forteleza	1	Pedra Azul	378	-16.00528	-41.29722	439
+fortes	2	Bias Fortes	378	-21.60611	-43.75694	353
+	2	Oliveira Fortes	378	-21.33889	-43.45639	331
+fortesa	1	Gllogjan	3798	42.50722	20.36278	330
+fortezza	0	Fortezza	1468	46.78963	11.60998	284
+forth	0	Forth	1039	55.76502	-3.68874	335
+forti fort	1	Forty Fort	3639	41.27897	-75.87825	362
+fortia	0	Fortià	964	42.2432	3.03881	275
+fortich	2	Manolo Fortich	2552	8.36972	124.86444	507
+fortifie du lekoni	1	Lékoni	1035	-1.58431	14.25905	395
+fortifie du liconi	1	Lékoni	1035	-1.58431	14.25905	395
+fortim	0	Fortim	365	-4.45194	-37.79722	422
+fortin	1	Fortín de las Flores	2271	18.90806	-97	433
+	2	Point Fortin	3539	10.17411	-61.68407	428
+	2	El Fortín	2294	20.17895	-102.59922	304
+fortin coronel eugenio garay	1	General Eugenio A. Garay	2719	-20.51667	-62.13333	338
+fortin de las flores	0	Fortín de las Flores	2271	18.90806	-97	433
+fortin dragones	1	Dragones	134	-23.24895	-63.33934	337
+fortin ingavi	1	Capitán Pablo Lagerenza	2722	-19.91667	-60.78333	308
+fortin nihuil	1	El Nihuil	132	-35.02998	-68.67351	313
+fortin olavarria	0	Fortín Olavarría	114	-35.70255	-63.02385	314
+fortin robore	1	Roboré	347	-18.33473	-59.76142	400
+fortinho	1	Fortim	365	-4.45194	-37.79722	422
+fortios	0	Fortios	2679	39.32494	-7.50057	100
+fortitjud vali	1	Fortitude Valley	154	-27.45706	153.03178	369
+fortitude valley	0	Fortitude Valley	154	-27.45706	153.03178	369
+fortjuna	1	Fortuna	3656	40.59819	-124.15728	408
+fortloderdeila	1	Fort Lauderdale	3621	26.12231	-80.14338	526
+fortnava	1	Forchtenstein	146	47.71161	16.34525	345
+fortore	2	Montefalcone di Val Fortore	1461	41.3243	15.00898	322
+	2	Foiano di Val Fortore	1461	41.35283	14.97635	301
+	2	Castelvetere in Val Fortore	1461	41.44257	14.94118	295
+fortoul	1	Fortul	665	6.79261	-71.77596	366
+fortoutou	1	Frototou	577	8.59644	-6.61095	334
+fortress garden	0	Fortress Garden	1209	22.28744	114.19411	359
+fortress hill	0	Fortress Hill	1209	22.28858	114.19417	419
+fortrose	0	Fortrose	1039	57.58087	-4.13263	315
+fortschweier	1	Fortschwihr	1018	48.08825	7.4505	301
+fortschwihr	0	Fortschwihr	1018	48.08825	7.4505	301
+fortshvir	1	Fortschwihr	1018	48.08825	7.4505	301
+fortul	0	Fortul	665	6.79261	-71.77596	366
+fortuna	0	Fortuna	362	-5.73333	-44.15833	419
+	0	Fortuna	3656	40.59819	-124.15728	408
+	0	Fortuna	950	38.1814	-1.1259	390
+	1	Canitar	373	-23.00639	-49.78333	380
+	1	Fortuna de Minas	378	-19.56139	-44.44727	349
+	1	La Fortuna	674	10.47089	-84.64535	348
+	1	Oscar Bressane	373	-22.31833	-50.28139	339
+	1	La Fortuna	675	10.67434	-85.19962	325
+	1	La Fortuna	2295	21.55285	-104.95077	302
+	2	Rio Fortuna	374	-28.13111	-49.10528	369
+	2	La Fortuna	2552	8.27972	125.00139	340
+	2	Playa Fortuna	2657	18.37967	-65.74516	331
+fortuna de minas	0	Fortuna de Minas	378	-19.56139	-44.44727	349
+fortuna foothills	0	Fortuna Foothills	3655	32.65783	-114.41189	442
+fortuna futgills	1	Fortuna Foothills	3655	32.65783	-114.41189	442
+fortuna futkhils	1	Fortuna Foothills	3655	32.65783	-114.41189	442
+fortunade	2	Sainte-Fortunade	1015	45.20691	1.77117	326
+fortunago	0	Fortunago	1466	44.9216	9.18471	179
+fortune	0	Fortune	476	47.06665	-55.83164	311
+	1	Fortuna	3656	40.59819	-124.15728	408
+fortune estate	0	Fortune Estate	1202	22.33556	114.15373	366
+fortuneswell	0	Fortuneswell	1038	50.5603	-2.44243	353
+fortveina	1	Fort Wayne	3622	41.1306	-85.12886	542
+fortverta	1	Fort Worth	3618	32.72541	-97.32085	600
+fortvill	1	Fortville	3622	39.93226	-85.84804	360
+fortville	0	Fortville	3622	39.93226	-85.84804	360
+fortvortas	1	Fort Worth	3618	32.72541	-97.32085	600
+fortvorto	1	Fort Worth	3618	32.72541	-97.32085	600
+forty fort	0	Forty Fort	3639	41.27897	-75.87825	362
+forty nine left	2	Chak One Hundred Forty Nine Left	2564	30.4977	72.98525	375
+forty one nine left	2	Chak One Hundred Forty-one Nine Left	2564	30.51562	72.96403	371
+forty three nine left	2	Chak One Hundred Forty-three Nine Left	2564	30.52978	72.93996	372
+forty two	1	Dickson	3629	36.077	-87.38779	419
+forty two nine left	2	Chak One Hundred Forty-two Nine Left	2564	30.55177	72.94758	381
+forua	0	Forua	960	43.33343	-2.67504	301
+forud	0	Forūd	1441	29.22897	52.73574	331
+forud kavar	1	Forūd	1441	29.22897	52.73574	331
+forum	2	Blandford Forum	1038	50.86073	-2.16174	407
+forum calcorium	1	Forcalquier	1026	43.95927	5.77945	368
+forum cornelii	1	Imola	1463	44.35916	11.7132	484
+forum hadriani	1	Voorburg	2408	52.07417	4.35972	458
+forum iulii	1	Fréjus	1026	43.43325	6.73555	473
+forum livii	1	Forlì	1463	44.22177	12.04144	507
+forum segusiavorum	1	Feurs	1020	45.73337	4.22755	390
+foruraq	1	Fīrūraq	1422	38.58	44.8359	396
+forutaqeh	0	Forūtaqeh	1427	35.21402	58.51039	318
+forville	0	Forville	256	50.57424	4.99861	314
+forxhaym	1	Forchheim	747	49.71754	11.05877	448
+forza dagro	0	Forza d'Agrò	1458	37.91539	15.33409	272
+forze armate	0	Forze Armate	1466	45.46182	9.11418	410
+forzh le ben	1	Forges-les-Bains	1024	48.62942	2.10264	357
+forzh lez o	1	Forges-les-Eaux	1023	49.61391	1.54449	358
+fos	1	Fos-sur-Mer	1026	43.43774	4.94457	424
+	1	Fosses	1024	49.09808	2.50957	402
+	2	Saint-Jean-de-Fos	1027	43.70065	3.55132	312
+fos do iguasu	1	Foz do Iguaçu	376	-25.54778	-54.58806	547
+fos du iguasu	1	Foz do Iguaçu	376	-25.54778	-54.58806	547
+fos la vil	1	Fosses-la-Ville	256	50.39517	4.69623	396
+fos sjur mer	1	Fos-sur-Mer	1026	43.43774	4.94457	424
+fos sur mer	0	Fos-sur-Mer	1026	43.43774	4.94457	424
+fosan	1	Foshan	634	23.02677	113.13148	696
+fosanas	1	Foshan	634	23.02677	113.13148	696
+fosby	1	Fossby	2432	59.22218	11.69928	252
+fosca	0	Fosca	641	4.33916	-73.93852	316
+fosciana	2	Pieve Fosciana	1470	44.13067	10.40952	325
+fosciandora	0	Fosciandora	1470	44.11495	10.4585	223
+foscoe	0	Foscoe	3636	36.16179	-81.76566	314
+fosdick	1	Glendale	3627	39.27061	-84.45939	334	Hamilton County
+fosdinovo	0	Fosdinovo	1470	44.1332	10.01778	262
+fosforitny	1	Fosforitnyy	2788	55.32892	38.89509	362
+fosforitnyj	1	Fosforitnyy	2788	55.32892	38.89509	362
+fosforitnyy	0	Fosforitnyy	2788	55.32892	38.89509	362
+foshan	0	Foshan	634	23.02677	113.13148	696
+foshan city	1	Foshan	634	23.02677	113.13148	696
+fosil	1	Fossil	3665	44.99819	-120.21614	266
+fosjan	1	Foshan	634	23.02677	113.13148	696
+fosko	1	Foscoe	3636	36.16179	-81.76566	314
+fosnavag	0	Fosnavåg	2423	62.34194	5.63396	100
+foso	0	Foso	1077	5.70119	-1.28657	430
+	2	Assin Foso	1077	5.7	-1.65	457
+foss	1	Fosses	1024	49.09808	2.50957	402
+	2	Bunk Foss	3663	47.96171	-122.09441	355
+fossa	0	Fossa	1463	44.92304	11.02356	313
+	0	Fossa	1471	42.29273	13.48779	275
+	2	Santa Maria la Fossa	1461	41.09171	14.12822	338
+fossacesia	0	Fossacesia	1471	42.24198	14.48339	356
+fossalta	1	Fossalta di Piave	1462	45.64497	12.50902	359
+	1	Fossalta di Portogruaro	1462	45.79329	12.90998	344
+fossalta di piave	0	Fossalta di Piave	1462	45.64497	12.50902	359
+fossalta di portogruaro	0	Fossalta di Portogruaro	1462	45.79329	12.90998	344
+fossalta maggiore	1	Fossalta di Piave	1462	45.64497	12.50902	359
+fossalte	1	Fossalta di Portogruaro	1462	45.79329	12.90998	344
+fossalto	0	Fossalto	1473	41.67293	14.54573	263
+fossalunga	0	Fossalunga	1462	45.6916	12.0532	319
+fossambault sur le lac	0	Fossambault-sur-le-Lac	470	46.87662	-71.61541	330
+fossamerlo	2	San Vendemiano-Fossamerlo	1462	45.8918	12.32992	378
+fossan	1	Fossano	1467	44.55077	7.71922	427
+fossano	0	Fossano	1467	44.55077	7.71922	427
+fossat	2	Lapeyrouse-Fossat	1027	43.69973	1.51049	337
+fossatello san luca marcelluzzo	2	Fossato Ionico-Fossatello-San Luca Marcelluzzo	1456	38.01065	15.76302	303
+fossato	1	Fossato di Vico	1475	43.29644	12.76121	263
+fossato di vico	0	Fossato di Vico	1475	43.29644	12.76121	263
+fossato ionico fossatello san luca marcelluzzo	0	Fossato Ionico-Fossatello-San Luca Marcelluzzo	1456	38.01065	15.76302	303
+fossato serralta	0	Fossato Serralta	1456	38.99629	16.5796	267
+fossbergom	0	Fossbergom	2424	61.83772	8.56842	335
+fossby	0	Fossby	2432	59.22218	11.69928	252
+fosse	0	Fosse	256	50.34001	5.84083	313
+fosse la ville	1	Fosses-la-Ville	256	50.39517	4.69623	396
+fosse li veye	1	Fosses-la-Ville	256	50.39517	4.69623	396
+fosses	0	Fosses	1024	49.09808	2.50957	402
+	2	Saint-Maur-des-Fossés	1024	48.79395	2.49323	488
+	2	Saint-Germain-des-Fossés	1020	46.20682	3.43374	358
+fosses la ville	0	Fosses-la-Ville	256	50.39517	4.69623	396
+fosses la ville le roux	1	Le Roux	256	50.38877	4.62404	318
+fosses la ville vitrival	1	Vitrival	256	50.39282	4.65769	321
+fossignano	0	Fossignano	1469	41.59226	12.56333	357
+fossil	0	Fossil	3665	44.99819	-120.21614	266
+fossil station	1	Russell	3623	38.89527	-98.86103	366
+fossili	2	Sant'Agata Fossili	1467	44.78475	8.92115	244
+fosso	0	Fossò	1462	45.3858	12.04627	370
+fosso ghiaia	0	Fosso Ghiaia	1463	44.35525	12.2543	313
+fossoli	0	Fossoli	1463	44.8216	10.88977	355
+fossombrone	0	Fossombrone	1472	43.69017	12.81173	383
+fosston	0	Fosston	3649	47.57635	-95.75141	318
+fost mesa	1	First Mesa	3655	35.83667	-110.38152	319
+foster	0	Foster	3653	41.85371	-71.75812	366
+	0	Foster	156	-38.65275	146.20073	324
+	1	Stanfield	3665	45.78041	-119.21724	332
+foster brook	0	Foster Brook	3639	41.97506	-78.61725	310
+foster bruk	1	Foster Brook	3639	41.97506	-78.61725	310
+foster city	0	Foster City	3656	37.55855	-122.27108	452
+foster siti	1	Foster City	3656	37.55855	-122.27108	452
+foster sitis	1	Foster City	3656	37.55855	-122.27108	452
+foster village	2	Aliamanu / Salt Lakes / Foster Village	3667	21.36022	-157.91838	459
+fosters crossing	1	New Richmond	3647	45.12302	-92.53659	395
+fosters meadow	1	Elmont	3645	40.70094	-73.71291	452
+	1	Rosedale	3645	40.66205	-73.73541	411
+foston	1	Fosston	3649	47.57635	-95.75141	318
+fostoria	0	Fostoria	3627	41.157	-83.41687	412

@@ -1,0 +1,1358 @@
+#9b12d0181f73
+ta liang	1	Daliang	634	22.84067	113.2503	532
+	1	Daliang	630	39.53944	117.095	333
+ta liang chen	1	Daliang	634	22.84067	113.2503	532
+	1	Daliang	630	39.53944	117.095	333
+ta lien	1	Dalian	631	38.91222	121.60222	687
+	1	Shahe	627	36.86078	114.50215	100
+ta lien chen	1	Shahe	627	36.86078	114.50215	100
+ta lien shih	1	Dalian	631	38.91222	121.60222	687
+ta lin chia tien	1	Lindian	638	47.1703	124.85711	100
+ta ling ho	1	Linghai	631	41.16528	121.36667	475
+ta ling ho chen	1	Linghai	631	41.16528	121.36667	475
+ta ling ho tien	1	Linghai	631	41.16528	121.36667	475
+ta ling ho tien tzu	1	Linghai	631	41.16528	121.36667	475
+ta loas	0	Ta Loas	1632	12.8079	103.46023	100
+ta lok taw	0	Ta Lok Taw	2102	16.58208	95.91724	344
+ta loke htaw	0	Ta Loke Htaw	2102	16.70881	95.96113	345
+	1	Ta Lok Taw	2102	16.58208	95.91724	344
+ta lu	1	Dalu	624	29.72984	106.2177	468
+ta lu tang	1	Yitiaoshan	613	37.1533	104.062	100
+ta lung	1	Thị Trấn Tà Lùng	3765	22.4979	106.5669	100
+ta man gyi	1	Ta Man Gyi Ta Khun Taing	2102	16.80497	96.02395	347
+ta man gyi ta khun taing	0	Ta Man Gyi Ta Khun Taing	2102	16.80497	96.02395	347
+ta mao lien ho chi	1	Bailingmiao	636	41.69194	110.43556	100
+ta mar ta kaw	1	Ta Mar Ta Kaw Ah Htet	2102	16.82112	96.04708	319
+ta mar ta kaw ah htet	0	Ta Mar Ta Kaw Ah Htet	2102	16.82112	96.04708	319
+ta miao	1	Damiao	615	34.26411	117.36379	489
+ta miao shan	1	Rongshui	633	25.06641	109.25049	100
+ta miao shan miao tsu tzu chih chu	1	Rongshui	633	25.06641	109.25049	100
+ta ming	1	Daming	627	36.28509	115.14454	100
+ta ming cheng kuan	1	Daming	627	36.28509	115.14454	100
+ta ming hsien	1	Daming	627	36.28509	115.14454	100
+ta mo chia	1	Tewulike	611	42.25857	86.8573	451
+ta mot	1	Tamot	3336	7.33922	100.11167	100
+ta nigh na quan da	1	Bath	3645	42.33702	-77.31776	375
+ta ning	1	Xinshui	620	36.47839	110.75522	100
+ta ning chang	1	Ningchang	624	31.48208	109.64029	371
+ta ning hsien	1	Xinshui	620	36.47839	110.75522	100
+ta ning hsien cheng	1	Xinshui	620	36.47839	110.75522	100
+ta nyin kone	1	Da Nyin Kone	2102	16.93342	96.0931	406
+ta nyin kone ward	1	Da Nyin Kone	2102	16.93342	96.0931	406
+ta pa chang	1	Dabachang	616	27.7425	108.34333	304
+ta pa lin wang fu	1	Daban	636	43.53333	118.66667	100
+ta pa shang	1	Daban	636	43.53333	118.66667	100
+ta pai	1	Zuitou	621	34.06219	107.31266	100
+ta pai chuang	1	Dabaizhuang	630	39.44472	117.38028	312
+ta pai shu	1	Shuren	624	29.98661	107.73923	432
+ta pan	1	Daban	636	43.53333	118.66667	100
+ta pan cheng	1	Dabancheng	611	43.35623	88.30464	100
+ta pan shang	1	Daban	636	43.53333	118.66667	100
+ta pao	1	Taibao	3551	23.45944	120.33222	459
+ta pao tzu	1	Baiquan	638	47.60659	126.08231	485
+	1	Dabaozi	623	26.69556	109.44778	316
+ta phraya	0	Ta Phraya	3370	14.00527	102.80508	100
+ta phya	1	Ta Phraya	3370	14.00527	102.80508	100
+ta pi chuang	1	Dabizhuang	630	39.19306	117.25583	377
+ta ping i	1	Pingyi	622	35.50056	117.63083	489
+ta pu	1	Chishang	3551	23.125	121.21667	390
+	1	Huliao	634	24.35764	116.68663	100
+	1	Liucheng	633	24.66739	109.23547	100
+ta pu chen	1	Liucheng	633	24.66739	109.23547	100
+ta pu hsien	1	Huliao	634	24.35764	116.68663	100
+ta pu tzu	1	Dabaozi	623	26.69556	109.44778	316
+ta sannat	1	Sannat	2181	36.02451	14.24283	323
+ta shan chen	1	Yishan	615	34.29944	119.25417	100
+ta shbiesh	1	Ta’ Xbiex	2174	35.89907	14.49456	331
+ta shbish	1	Ta’ Xbiex	2174	35.89907	14.49456	331
+ta shih chiao	1	Dashiqiao	631	40.63732	122.50251	490
+ta shih chiao chen	1	Dashiqiao	631	40.63732	122.50251	490
+ta shih ho erh han	1	Tashqorghan	611	37.77763	75.22478	395
+ta shih ku erh kan	1	Tashqorghan	611	37.77763	75.22478	395
+ta shih ku erh kan cheng	1	Tashqorghan	611	37.77763	75.22478	395
+ta shih ku erh kan ta chi ko tsu tzu chih chu	1	Tashqorghan	611	37.77763	75.22478	395
+ta shih ku erh kan ta chi ko tsu tzu chih hsien	1	Tashqorghan	611	37.77763	75.22478	395
+ta shih tou	1	Dashitou	639	43.30667	128.51139	482
+ta shih tou ho tzu	1	Dashitou	639	43.30667	128.51139	482
+ta shun	1	Dashun	624	29.57007	107.04542	428
+ta si chen	1	Daxi	3551	24.88373	121.29043	497
+ta sou	1	Nan’an	635	25.40381	114.3569	100
+ta tang chuang	1	Datangzhuang	630	39.39944	117.43417	336
+ta tchung	1	Datong	620	40.09361	113.29139	649
+ta tien	1	Junxi	626	25.69795	117.84541	100
+ta tien cheng	1	Junxi	626	25.69795	117.84541	100
+ta tien hsien	1	Junxi	626	25.69795	117.84541	100
+ta tien tzu	1	Jingyu	639	42.38734	126.80969	100
+ta tso	1	Dazuocun	626	24.88825	118.9672	398
+ta tsu	1	Longgang	624	29.69744	105.71369	487
+ta tsu hsien	1	Longgang	624	29.69744	105.71369	487
+ta tu chuan	1	Wangqing	639	43.31077	129.76334	495
+	1	Dongfeng	639	42.67387	125.52885	483
+ta tu kou	1	Dadukou	614	26.5479	101.70539	100
+	1	Xinshancun	624	29.486	106.47861	100
+ta tun	1	Datun	615	34.80923	116.90174	504
+ta tun chiu	1	Dadunqiu	630	39.40611	117.03306	336
+ta tung	1	Datong	620	40.09361	113.29139	649
+	1	Qiaotou	612	36.935	101.67361	506
+	1	Datong	617	32.62082	117.06319	479
+	1	Xinxing	631	39.86694	124.12304	100
+	1	Xiping	620	40.03952	113.60455	100
+	1	Tonghe	638	45.97953	128.75822	100
+	1	Datong	638	46.03709	124.80603	100
+ta tung chen	1	Xinxing	631	39.86694	124.12304	100
+	1	Datong	638	46.03709	124.80603	100
+ta tung chieh	1	Datong	638	46.03709	124.80603	100
+ta tung hsien	1	Datong	620	40.09361	113.29139	649
+	1	Qiaotou	612	36.935	101.67361	506
+	1	Xiping	620	40.03952	113.60455	100
+ta tung kou	1	Xinxing	631	39.86694	124.12304	100
+ta tung kou chen	1	Xinxing	631	39.86694	124.12304	100
+ta tung shih	1	Datong	620	40.09361	113.29139	649
+ta tzu	1	Dagzê	609	29.67329	91.34531	451
+ta uth	1	Taos Pueblo	3657	36.43864	-105.54445	306
+ta wa	1	Dawa	631	40.99373	122.06804	100
+ta wan	1	Tawang Town	1365	27.57417	91.795	405
+ta wang chi	1	Wangji	615	33.98333	117.75	474
+ta wang kou	1	Wangqing	639	43.31077	129.76334	495
+ta wang tai	1	Dawangtai	630	39.27504	117.48502	372
+ta wei ka	1	Tewulike	611	42.25857	86.8573	451
+ta wei kou	1	Dawukou	632	39.04194	106.39583	512
+	1	Tewulike	611	42.25857	86.8573	451
+ta wi gi	1	Santo Domingo Pueblo	3657	35.51476	-106.36586	339
+ta wu	1	Dawu Chengguanzhen	625	31.60965	114.11806	100
+	1	Dawu	612	34.46623	100.22993	100
+ta wu ching tzu	1	Wangkui	638	46.83214	126.47657	500
+ta wu kou	1	Dawukou	632	39.04194	106.39583	512
+ta xbiex	0	Ta’ Xbiex	2174	35.89907	14.49456	331
+ta yao	1	Jinbi	610	25.70855	101.33679	100
+ta yao hsien	1	Jinbi	610	25.70855	101.33679	100
+ta yao shan	1	Jinxiu	633	24.13344	110.18453	100
+ta yao shan hsien yao tsu tzu chih chu	1	Jinxiu	633	24.13344	110.18453	100
+ta yao shan yao tsu tzu chih chu	1	Jinxiu	633	24.13344	110.18453	100
+ta yao shan yao tsu tzu chih hsien	1	Jinxiu	633	24.13344	110.18453	100
+ta ye li	1	Daye	625	30.08333	114.95	594
+ta yeh	1	Daye	625	30.08333	114.95	594
+ta yeh cheng	1	Daye	625	30.08333	114.95	594
+ta yeh hsien	1	Daye	625	30.08333	114.95	594
+ta yen chen	1	Lijiang	610	26.86879	100.22072	532	Lijiang Shi
+ta ying	1	Daying	619	34.72177	111.10295	100
+ta yu	1	Nan’an	635	25.40381	114.3569	100
+ta yu hsien	1	Nan’an	635	25.40381	114.3569	100
+ta yung	1	Zhangjiajie	623	29.12944	110.47833	565
+ta yung hsien	1	Zhangjiajie	623	29.12944	110.47833	565
+taabo	0	Taabo	578	6.1998	-5.10884	100
+	1	Tabo	578	6.2361	-5.13745	392
+taachin	1	Samut Sakhon	3388	13.54753	100.27362	480
+taaciz	1	Taiz	3809	13.57952	44.02091	597
+taaghaliilani	1	Oxnard	3656	34.1975	-119.17705	532
+taaitsa	1	Taytsy	2826	59.66444	30.11472	342
+taakoro	1	Tabakoro	577	8.49583	-6.11889	308
+taal	0	Taal	2557	13.87992	120.92311	460
+taam	2	Markaz Bilād aţ Ţa‘ām	3810	14.83361	43.53639	100
+taan	1	Xinzhou	618	19.71446	109.31146	483
+taarnby	1	Tårnby	769	55.6303	12.60035	400
+taars	1	Tårs	766	57.38333	10.11667	326
+taarup	1	Gelsted	768	55.39878	9.97314	323
+taastrup	0	Taastrup	769	55.65006	12.3016	455
+taath	1	Tát	1284	47.74148	18.64813	375
+taavetti	0	Taavetti	988	60.91667	27.56667	100
+taaዝ	1	Taiz	3809	13.57952	44.02091	597
+tab	0	Tab	1281	46.73135	18.03201	368
+taba	1	Teignmouth	1038	50.54581	-3.49671	417
+	2	Kuba-Taba	2804	43.77611	43.44278	350
+taba ceka	1	Thaba-Tseka	1796	-29.52204	28.6084	422
+taba tsueka	1	Thaba-Tseka	1796	-29.52204	28.6084	422
+taba ፀka	1	Thaba-Tseka	1796	-29.52204	28.6084	422
+tabaa	1	San Juan Tabaá	2275	17.30505	-96.20728	312
+tabaah hasaanii	1	Niland	3656	33.24004	-115.51888	301
+tabaah neesta	1	Reedley	3656	36.59634	-119.4504	441
+tabaan	0	Tabaan	2560	16.3	120.51667	343
+tababela	0	Tababela	878	-0.18627	-78.34409	100
+tabacao	0	Tabacao	2549	15.64973	120.94066	354
+tabachne	1	Tabachnoye	3586	44.90175	33.67638	321	Bakhchysarai Raion
+	1	Tabachnoye	3586	45.61257	34.61497	311	Dzhankoyskiy rayon
+tabachnoe	1	Tabachnoye	3586	44.90175	33.67638	321	Bakhchysarai Raion
+	1	Tabachnoye	3586	45.61257	34.61497	311	Dzhankoyskiy rayon
+tabachnoye	0	Tabachnoye	3586	44.90175	33.67638	321	Bakhchysarai Raion
+	0	Tabachnoye	3586	45.61257	34.61497	311	Dzhankoyskiy rayon
+tabaco	0	Tabaco	2559	13.35861	123.73361	476
+	1	Tabacao	2549	15.64973	120.94066	354
+	2	Cañada del Tabaco	2295	21.70972	-105.35417	322
+tabaco city	1	Tabaco	2559	13.35861	123.73361	476
+tabaco lakanbalen	1	Tabaco	2559	13.35861	123.73361	476
+tabaconas	0	Tabaconas	2496	-5.31472	-79.28278	266
+tabacones	1	Tabaconas	2496	-5.31472	-79.28278	266
+tabacu	1	Tabaky	3591	45.72669	28.60686	340
+tabacundo	0	Tabacundo	878	0.04782	-78.2198	100
+tabadakan	0	Tabādakān	1427	36.4787	59.9076	321
+tabadkan	1	Tabādakān	1427	36.4787	59.9076	321
+tabadqan	1	Tabādakān	1427	36.4787	59.9076	321
+tabaga	0	Tabaga	2851	61.85502	129.60022	353
+tabagne	0	Tabagné	575	7.99104	-3.06871	381
+tabagui	1	Tabagné	575	7.99104	-3.06871	381
+tabah	2	Khaznah Tabah	1402	36.36306	43.35824	415
+tabai	0	Tabaí	380	-29.64306	-51.68222	365
+	1	Tabay	3713	8.6317	-71.07833	437
+tabaiana	1	Itabaiana	359	-7.32861	-35.3325	439
+tabain	1	Tabāzīn	1418	35.5267	51.3463	308
+tabaj	1	Tabay	3713	8.6317	-71.07833	437
+tabajara	1	Mortugaba	369	-15.02333	-42.36806	408
+tabaka	0	Tabaka	1571	-0.74743	34.66682	347
+tabakhmela	0	T’abakhmela	1059	41.65163	44.75699	332
+tabaki	1	Tabaky	3591	45.72669	28.60686	340
+tabakoro	0	Tabakoro	577	8.49583	-6.11889	308
+tabakoro dierre	0	Tabakoro-Dierré	577	8.21882	-5.62848	319
+tabakoroni	0	Tabakoroni	571	10.10364	-6.42357	339
+tabaky	0	Tabaky	3591	45.72669	28.60686	340
+tabala	1	Tebela	968	6.70608	37.76966	424
+	1	Tabālah	2872	19.95	42.4	371
+tabalah	0	Tabālah	2872	19.95	42.4	371
+tabalan	1	Tubalan	2556	6.495	125.56611	362
+tabalong	0	Tabalong	2550	9.62157	123.81231	336
+tabaloslos	0	Tabaloslos	2495	-6.38559	-76.63342	386
+tabalosos	0	Tabalosos	2495	-6.35	-76.68333	417
+tabanac	0	Tabanac	1015	44.72051	-0.4057	303
+tabanak	1	Tabanac	1015	44.72051	-0.4057	303
+tabanan	0	Tabanan	1310	-8.5413	115.12522	453
+tabanana	1	Georgetown	3632	31.88461	-85.10743	299	Quitman County
+tabanera de cerrato	0	Tabanera de Cerrato	959	42.02469	-4.12361	218
+tabanera de valdavia	0	Tabanera de Valdavia	959	42.64728	-4.69414	176
+tabanera la luenga	0	Tabanera la Luenga	959	41.09647	-4.23937	193
+tabang	1	Balagtas	2549	14.81667	120.86667	478
+tabango	0	Tabango	2546	11.3077	124.373	376
+tabankulu	1	Ntabankulu	3848	-30.95901	29.30297	359
+tabannt	1	Tabant	1898	31.65255	-6.41049	100
+tabanovic	0	Tabanović	2775	44.82018	19.64128	311
+tabanovich	1	Tabanović	2775	44.82018	19.64128	311
+tabant	0	Tabant	1898	31.65255	-6.41049	100
+tabanye	1	Tabagné	575	7.99104	-3.06871	381
+tabapira	1	Panambi	380	-28.2925	-53.50167	464
+tabapora	0	Tabaporã	382	-11.30778	-56.81864	400
+tabapua	0	Tabapuã	373	-20.96417	-49.03167	405
+tabapuan	1	Tabapuã	373	-20.96417	-49.03167	405
+tabaqah	1	Al-Tabqa	3266	35.83758	38.54828	494
+tabaqdeh	0	Ţabaqdeh	1419	36.76125	53.20371	331
+tabaquera	1	La Tabaquera	2275	18.33638	-96.45112	309
+tabaquite	0	Tabaquite	3531	10.38824	-61.29704	352
+tabaquite village	1	Tabaquite	3531	10.38824	-61.29704	352
+tabar	1	Tábor	736	49.41441	14.6578	454
+tabara	0	Tabăra	2739	47.57395	27.41213	301
+	0	Tábara	959	41.82458	-5.9642	297
+	2	Faramontanos de Tábara	959	41.83469	-5.88883	271
+	2	Moreruela de Tábara	959	41.79588	-5.86849	268
+	2	Pozuelo de Tábara	959	41.78502	-5.89455	234
+tabara arriba	0	Tábara Arriba	781	18.56999	-70.87978	357
+tabaraden	2	Tchin Tabaradèn	2345	15.8969	5.7985	432
+tabarasti	0	Tăbărăști	2738	45.07948	26.91943	326
+tabarastii vechi	1	Tăbărăști	2738	45.07948	26.91943	326
+tabarca	1	Tabarka	3428	36.95442	8.75801	430
+tabargatai	1	Tarbagatay	2850	51.17608	109.09699	338
+tabariya	1	Tiberias	1331	32.79396	35.53152	472
+tabariyeh	1	Tiberias	1331	32.79396	35.53152	472
+tabariyyah	1	Tiberias	1331	32.79396	35.53152	472
+tabarjal	1	Ţubarjal	2873	30.49987	38.21603	460
+tabarka	0	Tabarka	3428	36.95442	8.75801	430
+tabarqa	1	Tabarka	3428	36.95442	8.75801	430
+tabarqah	1	Tabarka	3428	36.95442	8.75801	430
+tabarteh	0	Tabarteh	1434	34.52039	49.51255	303
+tabarz	0	Tabarz	744	50.87529	10.51607	362
+tabarz thueringer wald	1	Tabarz	744	50.87529	10.51607	362
+tabarz thuringer wald	1	Tabarz	744	50.87529	10.51607	362
+tabas	0	Tabas	1444	33.59586	56.92437	470
+tabas gilaki	1	Tabas	1444	33.59586	56.92437	470
+tabasalu	0	Tabasalu	899	59.42607	24.5533	360
+tabasalyu	1	Tabasalu	899	59.42607	24.5533	360
+tabasco	0	Tabasco	2289	21.86315	-102.91108	386
+	1	Ejido Tabasco	2293	32.56191	-114.92614	302
+tabasko	1	Tabasco	2289	21.86315	-102.91108	386
+	1	Ejido Tabasco	2293	32.56191	-114.92614	302
+tabata	0	Tabata	1528	35.73571	139.75764	386
+tabatacho	1	Tabata	1528	35.73571	139.75764	386
+tabatien	1	Taboitien	578	5.93806	-4.84222	360
+tabatinga	0	Tabatinga	368	-4.23116	-69.93858	483
+	0	Tabatinga	373	-21.73655	-48.68566	417
+tabay	0	Tabay	3713	8.6317	-71.07833	437
+tabazin	0	Tabāzīn	1418	35.5267	51.3463	308
+tabbac	1	Tagbak	2553	13.84166	120.08872	362
+tabbash hajajra	2	Ka‘abiyya-Tabbash-H̱ajajra	1331	32.74952	35.18368	374
+tabdi	0	Tabdi	1275	46.68194	19.3265	308
+taber	0	Taber	468	49.78703	-112.14603	391
+tabera de abajo	0	Tabera de Abajo	959	40.91021	-6.00227	206
+taberg	0	Taberg	2933	57.67722	14.08876	365
+taberg station	1	Blossvale	3645	43.27979	-75.64352	345
+taberi	1	Taberg	2933	57.67722	14.08876	365
+taberna	1	Taverna	1456	39.022	16.58081	339	Provincia di Catanzaro
+tabernae montanus	1	Bad Bergzabern	749	49.10245	8.00092	388
+tabernae mosellanicae cusa	1	Bernkastel-Kues	749	49.91602	7.07664	384
+tabernarium	1	Tavernerio	1466	45.80068	9.14054	375
+tabernas	0	Tabernas	947	37.04992	-2.39084	351
+	1	Tavernes de la Valldigna	949	39.07195	-0.26623	426
+tabernes	1	Tavernes Blanques	949	39.5	-0.36667	396
+tabernes blanques	1	Tavernes Blanques	949	39.5	-0.36667	396
+tabernes de valldigna	1	Tavernes de la Valldigna	949	39.07195	-0.26623	426
+tabernillas el resbaloso	2	Laguna de Tabernillas (El Resbaloso)	2269	19.46139	-99.87833	320
+taberno	0	Taberno	947	37.4688	-2.07736	100
+tabet	2	Sidi Tabet	3436	36.9099	10.04222	406
+tabi	0	Tabi	98	-8.17968	13.35709	411
+	1	Ţabl	1443	26.757	55.7256	361
+tabia	0	Tabia	1898	32.03009	-6.79985	100
+	0	Tabia	1901	30.03462	-8.87688	100
+	1	Tabio	2560	16.85	120.8	355
+	1	Tabid	2552	8.1085	123.7801	350
+tabiago cibrone	0	Tabiago-Cibrone	1466	45.75639	9.26684	324
+tabialan	1	Tabiauan	2558	6.02806	121.89355	337
+tabiauan	0	Tabiauan	2558	6.02806	121.89355	337
+tabid	0	Tabid	2552	8.1085	123.7801	350
+tabig	1	Maayong Tubig	2550	9.1672	123.2469	369
+tabina	0	Tabina	2551	7.4669	123.4081	371
+tabinay	0	Tabinay	2553	13.4871	120.9566	340
+tabing	0	Tabing	2546	11.4	124.35	337
+	0	Tabing	1288	-0.87203	100.34279	100
+tabio	0	Tabio	641	4.91726	-74.09364	362
+	0	Tabio	2560	16.85	120.8	355
+tabiog	0	Tabiog	2560	17.5637	120.7452	305
+tabira	0	Tabira	360	-7.59083	-37.53944	447
+	1	Tavira	2675	37.12734	-7.64861	418
+tabiri	1	Bandar-e Sīraf	1440	27.66573	52.34616	385
+tabl	0	Ţabl	1443	26.757	55.7256	361
+tablac	0	Tablac	2548	17.21568	120.45428	346
+	0	Tablac	2560	17.5414	120.6065	311
+tabladillo	2	Valle de Tabladillo	959	41.36304	-3.83966	219
+tablas	0	Tablas	2558	6.62917	122.17472	337
+	2	Las Tablas	2486	7.7665	-80.27798	395
+	2	Zapotitlán Tablas	2270	17.42417	-98.78056	324
+	2	Las Tablas	963	40.50649	-3.67235	318
+tablazo	1	Tablazo Norte	2499	-5.38398	-80.7641	363
+tablazo norte	0	Tablazo Norte	2499	-5.38398	-80.7641	363
+table top	0	Table Top	155	-35.96667	147	284
+tablegikou gopli	1	Tabléguikou Gopli	570	5.74618	-5.3038	324
+tableguikou	1	Tabléguikou Gopli	570	5.74618	-5.3038	324
+tableguikou gopli	0	Tabléguikou Gopli	570	5.74618	-5.3038	324
+tabligbo	0	Tabligbo	3309	6.58333	1.5	435
+tabliguikou	1	Tabléguikou Gopli	570	5.74618	-5.3038	324
+tabliguiku	1	Tabléguikou Gopli	570	5.74618	-5.3038	324
+tablizhbo	1	Tabligbo	3309	6.58333	1.5	435
+tablon	1	Tapilon	2550	11.2774	124.0306	389
+	1	El Tablón	650	1.42717	-77.09693	338
+	1	El Tablón	1221	14.03333	-87.16667	305
+tabo	0	Tabo	578	6.2361	-5.13745	392
+	2	El Tabo	586	-33.45548	-71.66683	396
+tabo o	1	Tubao	2552	8.334	123.8547	347
+taboa	1	Tábua	2688	40.36207	-8.02936	408
+taboaco	1	Tabuaço	2681	41.11615	-7.56793	380
+taboada	0	Taboada	962	42.699	-7.82298	358
+	2	Rodolfo Sánchez Taboada	2293	31.72294	-116.57196	436
+taboadela	0	Taboadela	962	42.24234	-7.82719	323
+taboado	2	Aparecida do Taboado	375	-20.08667	-51.09361	444
+taboao da serra	0	Taboão da Serra	373	-23.62611	-46.79167	544
+taboc	0	Taboc	2552	8.87833	124.7975	333
+tabocal	2	Lajedo do Tabocal	369	-13.475	-40.22306	388
+tabocao	1	Fortaleza do Tabocão	361	-9.05722	-48.51889	357
+tabocas	1	Tabocas do Brejo Velho	369	-12.70358	-44.00959	408
+tabocas do brejo velho	0	Tabocas do Brejo Velho	369	-12.70358	-44.00959	408
+tabodak	1	Tobadak	1318	-2.08944	119.34722	100
+tabogon	0	Tabogon	2550	10.9412	124.0282	100
+taboitien	0	Taboitien	578	5.93806	-4.84222	360
+tabok	1	Tagob	3393	38.83827	68.89847	341
+taboleira	1	Tabuleiro do Norte	365	-5.24667	-38.13056	449
+taboleiro	1	Tabuleiro	378	-21.35889	-43.24778	360
+taboleiro darea	1	Tabuleiro do Norte	365	-5.24667	-38.13056	449
+taboleiro de areia	1	Tabuleiro do Norte	365	-5.24667	-38.13056	449
+taboleiro grande	0	Taboleiro Grande	364	-5.93	-38.045	337
+tabon	0	Tabon	2553	9.23877	117.9946	358
+	0	Tabon	2550	9.8042	123.4563	352	Province of Cebu
+	0	Tabon	2550	10.3019	123.326	346	Province of Negros Oriental
+	0	Tabon	2549	15.27098	120.91273	341
+tabonak	1	Tabonok	2550	10.8512	123.8766	345
+tabonoc	0	Tabonoc	2546	10.35	124.8	343
+	1	Tabunok	2550	10.77673	124.01602	349
+tabonok	0	Tabonok	2550	10.8512	123.8766	345
+	1	Tabunok	2550	10.77673	124.01602	349
+tabontabon	0	Tabontabon	2546	11.04083	124.96111	341
+tabor	0	Tábor	736	49.41441	14.6578	454
+	0	Tabor	3001	46.23464	15.01671	262
+	1	Tabor City	3636	34.14878	-78.87669	360
+	2	Debre Tabor	971	11.85	38.01667	510
+tabor city	0	Tabor City	3636	34.14878	-78.87669	360
+tabor siti	1	Tabor City	3636	34.14878	-78.87669	360
+tabora	0	Tabora	3563	-5.01622	32.82663	549
+taboras	1	Tábor	736	49.41441	14.6578	454
+taborfalva	0	Táborfalva	1276	47.09942	19.47837	353
+taborivka	0	Taborivka	3601	47.60863	31.38391	327
+taborovka	1	Taborivka	3601	47.60863	31.38391	327
+tabory	0	Tabory	2825	58.5201	64.54839	332
+tabosa	2	Monsenhor Tabosa	365	-4.78944	-40.06333	423
+taboshar	1	Istiqlol	3392	40.57017	69.64175	425
+taboshary	1	Istiqlol	3392	40.57017	69.64175	425
+tabossi	0	Tabossi	117	-31.80231	-59.93557	313
+taboth	0	Taboth	578	5.25754	-4.32882	302
+tabou	0	Tabou	569	4.42295	-7.3528	447
+tabouda	0	Tabouda	1899	34.71923	-5.1403	100
+tabouda de louerrha	1	Tabouda	1899	34.71923	-5.1403	100
+tabouk	1	Tabuk	2868	28.3998	36.57151	582
+tabount	0	Tabount	1896	30.90321	-6.91579	453
+taboy	1	Toboy	2548	16.0271	120.6369	349
+taboy norte	1	Toboy	2548	16.0271	120.6369	349
+tabqa	1	Al-Tabqa	3266	35.83758	38.54828	494
+tabre	2	Ony-Tabré	570	6.18026	-5.95943	302
+tabrez	1	Tabriz	1420	38.08	46.2919	615
+tabreze	1	Tabriz	1420	38.08	46.2919	615
+tabrezion	1	Tabriz	1420	38.08	46.2919	615
+tabris	1	Tabriz	1420	38.08	46.2919	615
+tabriz	0	Tabriz	1420	38.08	46.2919	615
+tabrizak	1	Ţarvīzak	1429	35.86512	49.60647	301
+tabrizo	1	Tabriz	1420	38.08	46.2919	615
+tabruk	1	Tobruk	1870	32.08963	23.95385	515
+tabtabon	1	Tigtabon	2551	6.89556	122.16694	355
+tabu	0	Tabu	2547	9.8923	122.7098	379
+	1	Tabou	569	4.42295	-7.3528	447
+tabua	0	Tábua	2688	40.36207	-8.02936	408
+tabuaco	0	Tabuaço	2681	41.11615	-7.56793	380
+tabuan	0	Tabuan	2550	9.51556	122.85056	373
+tabuao da serra	1	Taboão da Serra	373	-23.62611	-46.79167	544
+tabuating	0	Tabuating	2549	15.3921	120.94084	362
+tabubil	0	Tabubil	2536	-5.27379	141.22921	401
+tabubunga	1	Tagbubungang Diot	2546	11.1257	124.4028	340
+tabuc pontevedra	0	Tabuc Pontevedra	2547	11.48333	122.81667	372
+tabuelan	0	Tabuelan	2550	10.8209	123.8689	360
+tabuenca	0	Tabuenca	956	41.695	-1.54335	266
+tabug	0	Tabug	2548	18.0343	120.5488	352
+tabuk	0	Tabuk	2868	28.3998	36.57151	582
+	0	Tabuk	2560	17.41456	121.44157	509
+tabukas	1	Tabuk	2868	28.3998	36.57151	582
+tabulbah	1	Teboulba	3421	35.64018	10.96731	462
+tabulbu	1	Teboulbou	3419	33.8455	10.11423	423
+tabuldy	1	Naydenovka	3586	45.27088	34.44898	312
+tabuldy ass	1	Medvedevo	3586	45.38597	33.004	323
+tabuleiro	0	Tabuleiro	378	-21.35889	-43.24778	360
+	1	Tabuleiro do Norte	365	-5.24667	-38.13056	449
+tabuleiro da peruca	1	Pedra Branca	365	-5.45417	-39.71722	464
+tabuleiro do norte	0	Tabuleiro do Norte	365	-5.24667	-38.13056	449
+tabun	2	Basmat Ṭab‘ūn	1331	32.73913	35.15696	392
+tabunganen	0	Tabunganen	1320	-3.4103	114.4829	100
+tabunok	0	Tabunok	2550	10.77673	124.01602	349
+	1	Tabonok	2550	10.8512	123.8766	345
+	1	Tabonoc	2546	10.35	124.8	343
+tabuny	0	Tabuny	2839	52.77521	78.79129	360
+taburbah	1	Tebourba	3429	36.82933	9.83935	448
+tabureli	0	Tabureli	3484	36.65396	34.06851	304
+taburi	1	Tagbita	2553	8.71331	117.35046	340
+taburili	1	Tabureli	3484	36.65396	34.06851	304
+taburno	2	Campoli del Monte Taburno	1461	41.13074	14.64649	294
+tabursuq	0	Tabursuq	3422	36.45692	9.24751	432
+tabuse	0	Tabuse	1536	33.95	132.06667	416
+tabuuk	1	Tabuk	2868	28.3998	36.57151	582
+tabwakea village	0	Tabwakea Village	1639	2.01643	-157.48773	328
+taby	0	Täby	2944	59.4439	18.06872	476
+tac	1	Tacloban	2546	11.24333	125.00472	541
+tacabamba	0	Tacabamba	2496	-6.39303	-78.61125	100
+tacache	1	Santa Cruz Tacache de Mina	2275	17.82898	-98.15297	333
+tacache de mina	2	Santa Cruz Tacache de Mina	2275	17.82898	-98.15297	333
+tacachico	1	San Pablo Tacachico	3249	13.97556	-89.34	348
+tacadang	0	Tacadang	2560	16.7264	120.6405	338
+tacaimbe	1	Tacaimbó	360	-8.31611	-36.29333	416
+tacaimbo	0	Tacaimbó	360	-8.31611	-36.29333	416
+tacambaro	1	Tacámbaro de Codallos	2294	19.23606	-101.45803	441
+tacambaro de codallos	0	Tacámbaro de Codallos	2294	19.23606	-101.45803	441
+tacambaro de collados	1	Tacámbaro de Codallos	2294	19.23606	-101.45803	441
+tacamichapan	2	Las Lomas de Tacamichapan	2271	17.86611	-94.70833	302
+tacana	0	Tacaná	1147	15.24058	-92.06721	381
+tacapae	1	Gabès	3419	33.88146	10.0982	504
+tacape	1	Gabès	3419	33.88146	10.0982	504
+tacaratu	0	Tacaratu	360	-9.10528	-38.14917	440
+tacarigua	0	Tacarigua	3710	10.08621	-67.91982	484
+tacatzcuaro	0	Tacátzcuaro	2294	19.73107	-102.54747	338
+tacazcuaro	1	Tacátzcuaro	2294	19.73107	-102.54747	338
+tacchibichen	1	Tahdzibichen	2278	20.44916	-88.83068	323
+taccipi	0	Taccipi	1293	-4.5066	120.1842	100
+tacema	1	Iracema	365	-5.81194	-38.30583	416
+taceno	0	Taceno	1466	46.02253	9.364	271
+tacenum	1	Taceno	1466	46.02253	9.364	271
+tachajlejk	1	Tachilek	2108	20.4475	99.88083	471
+tachau	1	Tachov	740	49.79528	12.63365	416
+tachauer dreihacken	1	Tři Sekery	735	49.94216	12.61663	303
+tachebilchen	1	Tahdzibichen	2278	20.44916	-88.83068	323
+tachen	1	Tacheng	611	46.74535	82.95847	521
+tacheng	0	Tacheng	611	46.74535	82.95847	521
+tacheng xiang	1	Tacheng	611	46.74535	82.95847	521
+tacheno	1	Taceno	1466	46.02253	9.364	271
+tacher	1	Thatcher	3655	32.84923	-109.75925	370
+tacherting	0	Tacherting	747	48.07825	12.57008	376
+tachiaho	1	Jiaohe	639	43.72133	127.33473	509
+tachiarai	0	Tachiarai	1520	33.4	130.61667	419
+tachiarai machi	1	Tachiarai	1520	33.4	130.61667	419
+tachienlu	1	Kangding	614	30.00222	101.9569	500
+tachikava	1	Tachikawa	1528	35.7091	139.41891	526
+tachikawa	0	Tachikawa	1528	35.7091	139.41891	526
+	0	Tachikawa	1523	34.85123	135.87794	395
+tachileik	1	Tachilek	2108	20.4475	99.88083	471
+tachilek	0	Tachilek	2108	20.4475	99.88083	471
+tachin	1	Samut Sakhon	3388	13.54753	100.27362	480
+taching	1	Daqing	638	46.58333	125	621
+	1	Taching am See	747	47.95942	12.72933	329
+taching a see	1	Taching am See	747	47.95942	12.72933	329
+taching am see	0	Taching am See	747	47.95942	12.72933	329
+tachir	1	Tashir	92	41.11922	44.28649	389
+tachira	2	San Antonio del Táchira	3721	7.8112	-72.44437	482
+tachkent	1	Tashkent	3695	41.26465	69.21627	660
+tachkourghan	1	Tashqorghan	611	37.77763	75.22478	395
+tachla	1	Tichla	939	21.5837	-14.97222	378
+tachof	1	Tachov	740	49.79528	12.63365	416
+tachott brana	0	Tachott Brana	2147	15.43263	-12.26792	357
+tachottbrana	1	Tachott Brana	2147	15.43263	-12.26792	357
+tachov	0	Tachov	740	49.79528	12.63365	416
+tachovas	1	Tachov	740	49.79528	12.63365	416
+tachovia	1	Tachov	740	49.79528	12.63365	416
+tachtamydga	1	Takhtamygda	2853	54.11009	123.61012	305
+tachur	1	Thatcher	3655	32.84923	-109.75925	370
+tachzn	1	Tacheng	611	46.74535	82.95847	521
+taciba	0	Taciba	373	-22.38972	-51.28472	380
+tacicuaro	0	Tacícuaro	2294	19.66976	-101.35931	316
+tacima	0	Tacima	359	-6.48833	-35.63722	390
+tacinska	1	Tatsinskaya	2786	48.19448	41.27972	405
+tacinskaja	1	Tatsinskaya	2786	48.19448	41.27972	405
+tacinskij	1	Tatsinskaya	2786	48.19448	41.27972	405
+tacinszkaja	1	Tatsinskaya	2786	48.19448	41.27972	405
+tacipi	1	Taccipi	1293	-4.5066	120.1842	100
+tacir	0	Tacir	3483	40.52556	29.73972	328
+tacir koyu	1	Tacir	3483	40.52556	29.73972	328
+taciv	1	Tyachiv	3599	48.01092	23.57168	396
+taclaban	1	Tacloban	2546	11.24333	125.00472	541
+tacligan	0	Tacligan	2553	13.3975	121.0626	342
+taclingan	1	Tacligan	2553	13.3975	121.0626	342
+tacloban	0	Tacloban	2546	11.24333	125.00472	541
+tacloban city	1	Tacloban	2546	11.24333	125.00472	541
+tacloban lakanbalen	1	Tacloban	2546	11.24333	125.00472	541
+taclobo	0	Taclobo	2553	12.30744	122.58601	368
+tacna	0	Tacna	2515	-18.01465	-70.25362	546
+	1	Iñapari	2516	-10.95465	-69.58162	299
+taco pozo	0	Taco Pozo	121	-25.61557	-63.26708	393
+tacoaleche	0	Tacoaleche	2289	22.82012	-102.4034	394
+tacoignieres	0	Tacoignières	1024	48.83619	1.67501	301
+tacoma	0	Tacoma	3663	47.25288	-122.44429	535
+taconnet	1	Winslow	3643	44.54701	-69.62116	389
+tacony	0	Tacony	3639	40.03122	-75.04434	395
+tacopan	0	Tacopan	2272	19.8375	-97.43111	363
+tacorong	1	Tacurong	2554	6.6925	124.67639	507
+tacoronte	0	Tacoronte	952	28.47688	-16.41016	437
+tacotalpa	0	Tacotalpa	2281	17.59638	-92.82596	391
+tacourably	0	Tacourably	565	7.2551	-7.17898	401
+tactic	0	Tactic	1145	15.32218	-90.35448	395
+tacualeche	1	Tacoaleche	2289	22.82012	-102.4034	394
+tacuarembo	0	Tacuarembó	3679	-31.71882	-55.97925	478
+tacuarendi	0	Tacuarendí	119	-28.41265	-59.26	349
+tacuati	0	Tacuatí	2712	-23.45767	-56.73672	338
+tacuaty	1	Tacuatí	2712	-23.45767	-56.73672	338
+tacub	0	Tacub	2552	8.1875	124.10806	350
+	1	Takub	2556	6.85639	125.4225	338
+tacuba	0	Tacuba	3253	13.90111	-89.92972	370
+tacuba nueva	0	Tacuba Nueva	2274	17.09028	-92.37028	308
+tacubaya	0	Tacubaya	2285	25.68361	-103.06861	316
+tacuboya	1	Tacubaya	2285	25.68361	-103.06861	316
+tacuichamona	1	San Francisco de Tacuichamona	2291	24.36124	-107.07704	305
+tacuitapan	1	Tlacuitapan	2288	21.19829	-102.12416	313
+tacuro	2	Tacuro (Santa María Tacuro)	2294	19.85696	-102.05084	331
+tacuro santa maria tacuro	0	Tacuro (Santa María Tacuro)	2294	19.85696	-102.05084	331
+tacurong	0	Tacurong	2554	6.6925	124.67639	507
+tacurong city	1	Tacurong	2554	6.6925	124.67639	507
+tacurong lakanbalen	1	Tacurong	2554	6.6925	124.67639	507
+tacuru	0	Tacuru	375	-23.6325	-55.01583	403
+tacuta	0	Tăcuta	2736	46.91667	27.68333	353
+tacynskaja	1	Tatsinskaya	2786	48.19448	41.27972	405
+tad	0	Ţād	1428	32.45299	51.52323	357
+	1	Attard	2227	35.88967	14.4425	406
+	1	Trinidad	3659	37.16946	-104.50054	391
+tada	1	Ta Dar U	2109	21.41961	95.87578	318
+tada khandrika	0	Tada Khandrika	1371	13.58855	80.03368	379
+tada u	1	Ta Dar U	2109	21.41961	95.87578	318
+tadachaung	1	Ta Dar Chaung	2102	16.73949	96.17307	386
+tadali	0	Tādāli	1369	20.03061	79.19443	369
+tadami	0	Tadami	1535	37.35	139.31667	361
+tadaoka	1	Tadaoka-higashi	1534	34.48735	135.39898	422
+tadaoka higashi	0	Tadaoka-higashi	1534	34.48735	135.39898	422
+tadasuni	0	Tadasuni	1457	40.10995	8.88353	232
+tadayyon e yek	1	sedeyen-e Yek	1417	31.36205	48.81833	304
+tadcaster	0	Tadcaster	1038	53.88322	-1.26344	381
+taddzhura	1	Tadjoura	762	11.78778	42.88222	429
+tadef	1	Tādif	3273	36.34814	37.5309	454
+taden	0	Taden	1022	48.47511	-2.01976	328
+tadeo	2	San Tadeo	2298	21.9188	-102.701	318
+tadepalle	0	Tādepalle	1371	16.48333	80.6	481
+tadepallegudem	1	Tadepalligudem	1371	16.81467	81.52717	505
+tadepalligudem	0	Tadepalligudem	1371	16.81467	81.52717	505
+tader	1	Tādif	3273	36.34814	37.5309	454
+tadian	0	Tadian	2560	16.9956	120.8203	345
+tadid	1	Tabid	2552	8.1085	123.7801	350
+tadif	0	Tādif	3273	36.34814	37.5309	454
+tadigadapa	0	Tādigadapa	1371	16.47129	80.69695	424
+tadikarakonam	0	Tadikārakonam	1363	8.33016	77.41491	380
+tadikombu	0	Tādikombu	1363	10.43904	77.95459	428
+tadim	0	Tadim	2682	41.50727	-8.48964	311
+tadimi	1	Tajimi	1518	35.31667	137.13333	503
+tadin	1	Tadine	2341	-21.54751	167.88019	388
+tadine	0	Tadine	2341	-21.54751	167.88019	388
+tadino	2	Gualdo Tadino	1475	43.22941	12.77862	399
+tadinou	1	Tadine	2341	-21.54751	167.88019	388
+tadinu	1	Tadine	2341	-21.54751	167.88019	388
+tadjenanet	0	Tadjenanet	832	36.12129	5.9867	462
+tadjerouine	1	Tajerouine	3435	35.89174	8.55276	429
+tadjinan	1	Tajinan	1291	-8.0497	112.6824	100
+tadjit	1	Bni Tajjit	1895	32.28928	-3.46616	397
+tadjoura	0	Tadjoura	762	11.78778	42.88222	429
+tadjourah	1	Tadjoura	762	11.78778	42.88222	429
+tadjrouine	1	Tajerouine	3435	35.89174	8.55276	429
+tadjura	1	Tadjoura	762	11.78778	42.88222	429
+tadkaster	1	Tadcaster	1038	53.88322	-1.26344	381
+tadla	1	Kasba Tadla	1898	32.5977	-6.26844	471
+tadley	0	Tadley	1038	51.35045	-1.1285	420
+tadmait	0	Tadmaït	823	36.74413	3.90045	432
+tadmor	1	Tadmur	3274	34.5624	38.28402	471
+tadmore	1	Delta	3627	41.57366	-84.00522	350
+tadmur	0	Tadmur	3274	34.5624	38.28402	471
+tado	0	Tadó	647	5.26353	-76.56174	423
+tadotsu	0	Tadotsu	1511	34.275	133.75	437
+tadotsucho	1	Tadotsu	1511	34.275	133.75	437
+tadpatri	0	Tadpatri	1371	14.90832	78.01031	503
+tadpole	1	Delta	3627	41.57366	-84.00522	350
+tadrart	0	Tadrart	1901	30.77477	-9.45951	100
+tadsibichen	1	Tahdzibichen	2278	20.44916	-88.83068	323
+tadsiu	1	Tahdziu	2278	20.20508	-88.94555	357
+tadten	0	Tadten	146	47.7642	16.9865	305
+tadworth	0	Tadworth	1038	51.29169	-0.23582	385
+tadzhikabad	1	Tajikobod	3393	39.12405	70.84009	100
+tadzhura	1	Tājūrā’	1884	32.88167	13.35056	500
+	1	Tadjoura	762	11.78778	42.88222	429
+tadzimi	1	Tajimi	1518	35.31667	137.13333	503
+tadziri	1	Tajiri	1534	34.42695	135.24552	395
+tadzura	1	Tadjoura	762	11.78778	42.88222	429
+tadҷura	1	Tadjoura	762	11.78778	42.88222	429
+tae	1	Daegu	1682	35.87102	128.60121	637
+taebaek	0	T’aebaek	1672	37.1759	128.9889	469
+taebla	0	Taebla	901	58.95389	23.75222	295
+taebla asundus	1	Taebla	901	58.95389	23.75222	295
+taebris	1	Tabriz	1420	38.08	46.2919	615
+taebriz	1	Tabriz	1420	38.08	46.2919	615
+taebuk	1	Tabuk	2868	28.3998	36.57151	582
+taechon	1	Boryeong	1677	36.34931	126.59772	497
+taechon ni	1	Boryeong	1677	36.34931	126.59772	497
+taeciw	1	Chaozhou	634	23.65396	116.62262	624
+taef	1	Ta’if	2871	21.27028	40.41583	584
+taeferrot	1	Täferrot	748	48.84972	9.83824	302
+taefingstoc	1	Tavistock	1038	50.54944	-4.14418	410
+taeftea	0	Täfteå	2929	63.8397	20.47857	312
+taegertschi	0	Tägertschi	540	46.87548	7.58529	100
+taegu	1	Daegu	1682	35.87102	128.60121	637
+taehap	1	Daehap	1678	35.61365	128.47165	100
+taehbla	1	Taebla	901	58.95389	23.75222	295
+taehton	1	Tieton	3663	46.70207	-120.75535	310
+taejon	1	Daejeon	1671	36.35022	127.3848	616
+taekhran	1	Tehran	1418	35.69439	51.42151	715
+taen	1	Tayan	1604	39.9026	71.10826	323
+taeng	2	Mae Taeng	3322	19.11712	98.94176	100
+taennesberg	1	Tännesberg	747	49.53182	12.32765	319
+taernsjoe	0	Tärnsjö	2931	60.15	16.93333	307
+taeroelae	1	Tyarlevo	2778	59.70777	30.44543	319
+taesal li	0	Taesal-li	1677	36.9714	126.4542	436
+taesan	1	Taesal-li	1677	36.9714	126.4542	436
+taesan ni	1	Taesal-li	1677	36.9714	126.4542	436
+taetan	1	T’aet’an-ŭp	1659	38.08822	125.2983	481
+taetan eup	1	T’aet’an-ŭp	1659	38.08822	125.2983	481
+taetan up	0	T’aet’an-ŭp	1659	38.08822	125.2983	481
+taeton	1	Tieton	3663	46.70207	-120.75535	310
+taez	1	Taiz	3809	13.57952	44.02091	597
+taeze eyyam	0	Täze eýýam	3413	38.17249	58.04702	372
+taezebazar	1	Şabat	3417	41.83271	60.12932	429
+taezedurmus	0	Täzedurmuş	3413	37.93282	58.58545	384
+tafaas	1	Davos	544	46.80429	9.83723	404
+tafalja	1	Tafalla	958	42.52687	-1.67446	406
+tafalla	0	Tafalla	958	42.52687	-1.67446	406
+tafas	0	Ţafas	3270	32.73709	36.06654	449
+	1	Talas	3474	38.6908	35.5538	457
+tafass	1	Ţafas	3270	32.73709	36.06654	449
+tafawa balewa	0	Tafawa Balewa	2359	9.76017	9.55172	100
+tafc juniversiti	1	Tufts University	3642	42.40745	-71.1192	384
+tafeng	0	Tafeng	623	25.35407	112.18987	100
+taferhsit	1	Tafersit	1895	35.00857	-3.54088	354
+taferl	2	Maria Taferl	143	48.22702	15.15954	247
+taferrot	0	Täferrot	748	48.84972	9.83824	302
+tafers	0	Tafers	555	46.81483	7.21852	345
+tafersit	0	Tafersit	1895	35.00857	-3.54088	354
+tafeso	1	Toféso	577	7.76956	-6.06022	333
+tafetachte	0	Tafetachte	1897	31.58341	-9.2561	315
+tafetan	0	Tafetán	2294	19.41878	-100.90759	325
+tafetecht	1	Tafetachte	1897	31.58341	-9.2561	315
+taffire soba	1	Tafiré	567	9.06883	-5.16404	435
+taffouh	1	Taffūḩ	2669	31.53855	35.04966	398
+taffuh	0	Taffūḩ	2669	31.53855	35.04966	398
+tafhian	1	Tafīhān	1441	29.42072	52.66385	379
+tafi	1	Tafí Viejo	125	-26.7333	-65.26146	469
+	1	Tafí del Valle	125	-26.85195	-65.71069	361
+tafi bieho	1	Tafí Viejo	125	-26.7333	-65.26146	469
+tafi del vale	1	Tafí del Valle	125	-26.85195	-65.71069	361
+tafi del valle	0	Tafí del Valle	125	-26.85195	-65.71069	361
+tafi deru bare	1	Tafí del Valle	125	-26.85195	-65.71069	361
+tafi vekho	1	Tafí Viejo	125	-26.7333	-65.26146	469
+tafi viejo	0	Tafí Viejo	125	-26.7333	-65.26146	469
+tafihan	0	Tafīhān	1441	29.42072	52.66385	379
+tafila	1	Aţ Ţafīlah	1506	30.83752	35.60442	441
+tafilah	2	Aţ Ţafīlah	1506	30.83752	35.60442	441
+tafile	1	Aţ Ţafīlah	1506	30.83752	35.60442	441
+tafileh	1	Aţ Ţafīlah	1506	30.83752	35.60442	441
+tafire	0	Tafiré	567	9.06883	-5.16404	435
+tafire soba	1	Tafiré	567	9.06883	-5.16404	435
+tafissou	0	Tafissou	573	6.43314	-5.10709	346
+tafium	1	Tafīhān	1441	29.42072	52.66385	379
+tafkenamon	1	Toughkenamon	3639	39.8315	-75.75744	318
+taflan	0	Taflan	3518	41.40944	36.12889	100
+tafo	0	Tafo	1082	6.73156	-1.6137	470
+	2	New Tafo	1082	6.71897	-1.61188	448
+tafolo	0	Tafolo	567	8.26742	-4.99401	350
+tafragh zaynah	1	Tevragh Zeina	2159	18.09894	-15.98848	468
+tafraout	0	Tafraout	1901	29.72449	-8.9747	384
+tafraoute	1	Tafraout	1901	29.72449	-8.9747	384
+tafraut	1	Tafraout	1901	29.72449	-8.9747	384
+tafresh	0	Tafresh	1434	34.69307	50.01601	422
+taft	0	Taft	1444	31.74384	54.20278	427
+	0	Taft	3656	35.14247	-119.45651	398
+	0	Taft	2546	11.90111	125.41889	365
+	0	Taft	3618	27.97891	-97.3986	349
+	0	Taft	3621	28.42973	-81.36507	335
+	1	Lincoln City	3665	44.95816	-124.01789	393
+	1	Agcogon	2553	12.06146	121.95911	348
+	2	South Taft	3656	35.13469	-119.45623	334
+taft gajts	1	Taft Heights	3656	35.13469	-119.47262	329
+taft heights	0	Taft Heights	3656	35.13469	-119.47262	329
+taft khajts	1	Taft Heights	3656	35.13469	-119.47262	329
+taft mossvud	1	Taft Mosswood	3656	37.91385	-121.28316	289
+taft mosswood	0	Taft Mosswood	3656	37.91385	-121.28316	289
+taft mosswood cdp	1	Taft Mosswood	3656	37.91385	-121.28316	289
+taft sausvest khistorikal	1	Taft Southwest (historical)	3618	27.97391	-97.40305	317
+taft sautvest	1	Taft Southwest (historical)	3618	27.97391	-97.40305	317
+taft southwest	1	Taft Southwest (historical)	3618	27.97391	-97.40305	317
+taft southwest historical	0	Taft Southwest (historical)	3618	27.97391	-97.40305	317
+taftan	0	Taftan	2568	28.94687	61.58661	427
+taftanaz	0	Taftanāz	3275	35.99832	36.78579	100
+taftea	0	Täfteå	2929	63.8397	20.47857	312
+taftecht	1	Tafetachte	1897	31.58341	-9.2561	315
+tafuna	0	Tāfuna	139	-14.33583	-170.72	390
+tafunsak	0	Tafunsak	1006	5.3671	162.98532	100
+tafy ڈyl wylے	1	Tafí del Valle	125	-26.85195	-65.71069	361
+tafy ډl wyl	1	Tafí del Valle	125	-26.85195	-65.71069	361
+tafyun	1	Tafīhān	1441	29.42072	52.66385	379
+tag	1	Tagbilaran City	2550	9.65556	123.85219	494
+	1	Panglao	2550	9.57806	123.74583	384
+taga	0	Taga	1531	35.22634	136.28626	386
+	0	Ţaga	2762	46.95	24.05	333
+	1	Ţāqah	2468	17.04826	54.39063	420
+taga dzong	1	Daga	423	27.07529	89.87688	335
+tagab	0	Tagāb	32	34.85501	69.64917	381
+tagabas	1	Tayabas Ibaba	2557	13.6222	122.2814	335
+tagadi	0	Tagadi	575	8.63154	-2.62515	384
+tagaitai	1	Tagaytay	2557	14.09532	120.93355	494
+tagaitaium	1	Tagaytay	2557	14.09532	120.93355	494
+tagaitic	1	Taguitic	2551	7.9387	123.6312	355
+tagajo	1	Tagajō-shi	1553	38.3	141	480
+tagajo machi	1	Tagajō-shi	1553	38.3	141	480
+tagajo mura	1	Tagajō-shi	1553	38.3	141	480
+tagajo shi	0	Tagajō-shi	1553	38.3	141	480
+tagajtaj	1	Tagaytay	2557	14.09532	120.93355	494
+tagajtaja	1	Tagaytay	2557	14.09532	120.93355	494
+tagajtajo	1	Tagaytay	2557	14.09532	120.93355	494
+tagajtajus	1	Tagaytay	2557	14.09532	120.93355	494
+tagakpad	1	Tagakpan	2556	7.11278	125.42917	361
+tagakpan	0	Tagakpan	2556	7.11278	125.42917	361
+tagalotok	1	Talagutong	2556	6.26444	125.66778	390
+tagamanent	0	Tagamanent	964	41.73747	2.2672	244
+tagami	0	Tagami	1513	37.71133	139.07215	406
+tagami machi	1	Tagami	1513	37.71133	139.07215	406
+tagana	1	Dagana	3205	16.47667	-15.6	434
+tagana an	0	Tagana-an	2561	9.69722	125.58556	364
+taganaan	1	Tagana-an	2561	9.69722	125.58556	364
+taganak	0	Taganak	2558	6.07328	118.31226	342
+	1	Ţāqānak	1435	32.22392	50.83904	379
+taganka	1	Taganskiy	2782	55.73333	37.66667	476
+taganrig	1	Taganrog	2786	47.23627	38.9053	545
+taganrog	0	Taganrog	2786	47.23627	38.9053	545
+taganroga	1	Taganrog	2786	47.23627	38.9053	545
+taganrogas	1	Taganrog	2786	47.23627	38.9053	545
+taganskij	1	Taganskiy	2782	55.73333	37.66667	476
+taganskiy	0	Taganskiy	2782	55.73333	37.66667	476
+tagao	1	Tagāb	32	34.85501	69.64917	381
+tagapul an	0	Tagapul-an	2546	12.05	124.15	100
+tagarades	0	Tagarádes	1132	40.48893	23.02229	333
+tagaradhes	1	Tagarádes	1132	40.48893	23.02229	333
+tagaradhos	1	Tagarádes	1132	40.48893	23.02229	333
+tagarjidhon	1	Tagarádes	1132	40.48893	23.02229	333
+tagas	0	Tagas	2559	13.16667	123.71667	418
+tagasilay	0	Tagasilay	2551	7.3025	122.25861	351
+tagaste	1	Souk Ahras	838	36.28639	7.95111	519
+tagava	1	Tagawa	1520	33.63333	130.8	471
+tagavoranis	1	Margahovit	92	40.73381	44.68474	356
+tagavoranist	1	Margahovit	92	40.73381	44.68474	356
+tagaw bay	0	Tagāw-Bāy	19	35.69941	66.06164	396
+tagawa	0	Tagawa	1520	33.63333	130.8	471
+tagawa chhi	1	Tagawa	1520	33.63333	130.8	471
+tagaya	1	Tugaya	2558	7.88277	124.174	340
+tagaytay	0	Tagaytay	2557	14.09532	120.93355	494
+tagaytay city	1	Tagaytay	2557	14.09532	120.93355	494
+tagbac	1	Tagbak	2553	13.84166	120.08872	362
+tagbacan	1	Tagbacan Ibaba	2557	13.6028	122.3687	369
+tagbacan ibaba	0	Tagbacan Ibaba	2557	13.6028	122.3687	369
+tagbak	0	Tagbak	2553	13.84166	120.08872	362
+tagbanasso	0	Tagbanasso	578	5.65889	-4.93611	307
+tagbayo	0	Tagbayo	569	5.68782	-6.08422	339
+tagbilaran	1	Tagbilaran City	2550	9.65556	123.85219	494
+tagbilaran city	0	Tagbilaran City	2550	9.65556	123.85219	494
+tagbina	0	Tagbina	2561	8.45194	126.17139	461
+tagbita	0	Tagbita	2553	8.71331	117.35046	340
+tagboagui	0	Tagboagui	569	5.49855	-6.49814	302
+tagbobunga	1	Tagbubungang Diot	2546	11.1257	124.4028	340
+tagbubunga	1	Tagbubungang Diot	2546	11.1257	124.4028	340
+tagbubungang diot	0	Tagbubungang Diot	2546	11.1257	124.4028	340
+tagburos	0	Tagburos	2553	9.82861	118.73194	362
+tagcatong	0	Tagcatong	2561	9.00222	125.25694	346
+tagdangua	1	Tagdanua	2556	7.2043	125.8841	362
+tagdanua	0	Tagdanua	2556	7.2043	125.8841	362
+tageerqi	0	Tage'erqi	611	38.54516	77.25732	454
+tagehle	1	Ta Ge Hle	2102	16.7461	95.9877	356
+tagelswangen	0	Tagelswangen	543	47.4307	8.67284	321
+tagerdayt	1	Ghardaïa	856	32.49094	3.67347	516
+tagertschi	0	Tägertschi	540	46.87548	7.58529	100
+tagerwilen	0	Tägerwilen	553	47.65698	9.13999	353
+taggeranong	1	Tuggeranong	158	-35.41647	149.06954	495
+taggi	0	Taggì	1462	45.4607	11.81865	344
+taggia	0	Taggia	1465	43.84612	7.85223	411
+taghazout	0	Taghazout	1901	30.544	-9.707	372
+taghjicht	1	Tarhjicht	1900	29.05827	-9.42877	386
+tagi	1	Nakhl-e Taqī	1440	27.49752	52.58653	428
+tagibi	1	Patikul	2558	6.08917	121.10528	100
+tagig	1	Taguig	2562	14.5243	121.0792	612
+tagil	2	Nizhny Tagil	2825	57.91944	59.965	558
+	2	Verkhniy Tagil	2825	57.37416	59.95422	409
+tagirkand qazmalar	1	Tagirkent-Kazmalyar	2819	41.81548	48.50804	348
+tagirkent kazmaljar	1	Tagirkent-Kazmalyar	2819	41.81548	48.50804	348
+tagirkent kazmalyar	0	Tagirkent-Kazmalyar	2819	41.81548	48.50804	348
+tagiura	1	Tājūrā’	1884	32.88167	13.35056	500
+	1	Tadjoura	762	11.78778	42.88222	429
+tagjist	1	Tarhjicht	1900	29.05827	-9.42877	386
+tagkawayan sabang	0	Tagkawayan Sabang	2557	13.9909	122.5298	389
+tagliacozzo	0	Tagliacozzo	1471	42.06933	13.25469	367
+tagliaferro	0	Tagliaferro	1467	44.9785	7.6643	332
+tagliamento	2	San Vito al Tagliamento	1464	45.9168	12.85945	410
+	2	San Michele al Tagliamento	1462	45.76435	12.99494	357
+	2	San Martino al Tagliamento	1464	46.01697	12.86989	310
+	2	Camino al Tagliamento	1464	45.92767	12.94489	287
+	2	Pinzano al Tagliamento	1464	46.18216	12.94433	264
+tagliamento pozzi	2	San Giorgio al Tagliamento-Pozzi	1462	45.79639	12.96361	325
+taglibi	1	Patikul	2558	6.08917	121.10528	100
+taglim	1	Anklam	750	53.85637	13.68965	417
+taglio	0	Taglio	1462	45.02222	12.21083	416
+	2	Mira Taglio	1462	45.4346	12.12942	452
+taglio contarina	1	Taglio	1462	45.02222	12.21083	416
+taglio di po	0	Taglio di Po	1462	45.00189	12.21386	384
+taglio di porto viro	1	Taglio	1462	45.02222	12.21083	416
+tagliolo monferrato	0	Tagliolo Monferrato	1467	44.63835	8.66585	297
+tagliuno	0	Tagliuno	1466	45.64255	9.90864	100
+tagmersheim	0	Tagmersheim	747	48.81667	10.96667	304
+tagnakro	0	Tagnakro	573	6.9499	-4.51358	320
+tagnanan	0	Tagnanan	2556	7.28361	125.84222	362
+tago	0	Tago	2561	9.02111	126.23167	380
+tago vista	1	Tahoe Vista	3656	39.23991	-120.05102	316
+tagob	0	Tagob	3393	38.83827	68.89847	341
+tagoloan	0	Tagoloan	2552	8.53954	124.75411	448
+tagoloe	1	Tagolu	1312	-1.4393	120.7731	100
+tagolu	0	Tagolu	1312	-1.4393	120.7731	100
+tagoma	1	Tahoma	3656	39.06741	-120.12824	308
+tagonai	0	Tagonai	1550	39.18333	140.65	343
+tagondaing	0	Tagondaing	2115	16.0675	97.90694	370
+tagoura	0	Tagoura	566	6.92652	-6.45803	326
+tagow bay	1	Tagāw-Bāy	19	35.69941	66.06164	396
+tagoytoy	0	Tagoytoy	2559	13.4158	123.678	333
+tagpangi	1	Taypano	2552	8.37083	124.55944	348
+tagsilay	1	Tagasilay	2551	7.3025	122.25861	351
+tagta	1	Görogly	3415	41.65041	59.9164	443
+tagtabazar	0	Tagtabazar	3416	35.95531	62.91739	412
+tagtabon	1	Tigtabon	2551	6.89556	122.16694	355
+tagu	1	Daegu	1682	35.87102	128.60121	637
+tagua	2	San Vicente de Tagua Tagua	593	-34.43859	-71.07751	464
+tagua tagua	2	San Vicente de Tagua Tagua	593	-34.43859	-71.07751	464
+taguai	0	Taguaí	373	-23.45194	-49.40889	410
+taguaje	1	Itaguajé	376	-22.61806	-51.96611	365
+taguaracu	1	Taquaraçu de Minas	378	-19.67005	-43.68858	363
+taguariaiva	1	Taquarivaí	373	-23.92444	-48.69306	384
+taguarussu	1	Taquaraçu de Minas	378	-19.67005	-43.68858	363
+taguasco	0	Taguasco	681	22.00275	-79.26415	100
+taguatinga	0	Taguatinga	383	-15.83326	-48.05506	499
+	0	Taguatinga	361	-12.40389	-46.43611	414
+taguatinga federalnyj okrug	1	Taguatinga	383	-15.83326	-48.05506	499
+tagudin	0	Tagudin	2548	16.9355	120.4442	455	Province of Ilocos Sur
+	0	Tagudin	2548	16.0806	119.9539	349	Province of Pangasinan
+taguding	1	Tagudin	2548	16.0806	119.9539	349	Province of Pangasinan
+taguig	0	Taguig	2562	14.5243	121.0792	612
+taguilalet	1	Taguilalett	2149	17.04045	-15.52049	344
+taguilalett	0	Taguilalett	2149	17.04045	-15.52049	344
+taguing	0	Taguing	2555	17.94636	121.75521	332
+taguisa	0	Taguisa	2554	6.69833	124.03583	350
+taguitic	0	Taguitic	2551	7.9387	123.6312	355
+tagum	1	Magugpo Poblacion	2556	7.4475	125.8046	537
+	1	Tagum Norte	2550	10.07454	124.38925	341
+tagum city	1	Magugpo Poblacion	2556	7.4475	125.8046	537
+tagum norte	0	Tagum Norte	2550	10.07454	124.38925	341
+taguma	1	Magugpo Poblacion	2556	7.4475	125.8046	537
+tagumas	1	Magugpo Poblacion	2556	7.4475	125.8046	537
+tagundaing	1	Tagondaing	2115	16.0675	97.90694	370
+	1	Ta Man Gyi Ta Khun Taing	2102	16.80497	96.02395	347
+tagundajn	1	Tagondaing	2115	16.0675	97.90694	370
+tagusao	0	Tagusao	2553	9.19238	117.8141	347
+tah	0	Tah	1904	27.67311	-12.9576	318
+tah kanon	1	Tha Khanon	3314	9.0302	98.95286	386
+tah sing tala	1	Daqin Tal	636	42.88719	120.67466	100
+taha	1	Órgiva	947	36.90259	-3.42379	375
+tahaa	1	Vaitoare	2520	-16.67618	-151.45743	377
+tahably glode	0	Tahably Glodé	565	6.74399	-7.24159	376
+tahaite	1	At Tuḩaytā’	3817	14.18356	43.22637	100
+tahakro	0	Tahakro	568	6.99328	-3.73727	340
+tahal	0	Tahal	947	37.22797	-2.2847	261
+tahala	1	Tahla	1899	34.04965	-4.42162	448
+tahaluf	2	At Taḩāluf	3803	15.93786	48.78641	281
+tahana	1	Tahuna	1294	3.61099	125.4858	455
+tahanaout	1	Tahannout	1897	31.35236	-7.95012	412
+tahanaoute	1	Tahannout	1897	31.35236	-7.95012	412
+tahanaut	1	Tahannout	1897	31.35236	-7.95012	412
+tahaneni	1	Thunzini	3279	-25.95764	31.7274	328
+tahannaout	1	Tahannout	1897	31.35236	-7.95012	412
+tahannawt	1	Tahannout	1897	31.35236	-7.95012	412
+tahannout	0	Tahannout	1897	31.35236	-7.95012	412
+tahao	1	Tajao	2550	10.3148	123.5835	373
+tahapleu	0	Tahapleu	565	7.17989	-8.05493	311
+tahar souk	1	Dhar Souk	1899	34.65197	-4.27921	375
+tahara	0	Tahara	1547	34.66799	137.26736	478
+	0	Tahara	574	10.15444	-7.12266	367
+tahara chhi	1	Tahara	1547	34.66799	137.26736	478
+taharamoto	1	Tawaramoto	1524	34.5542	135.79297	451
+taharoe	1	Tehoru	1298	-3.4432	129.5434	100
+tahcheng	1	Tacheng	611	46.74535	82.95847	521
+tahdzibichen	0	Tahdzibichen	2278	20.44916	-88.83068	323
+tahdziu	0	Tahdziu	2278	20.20508	-88.94555	357
+tahe	0	Tahe	638	52.32148	124.69761	478
+taher	2	District of Taher	815	36.772	5.8982	478
+taher gurab	0	Ţāher Gūrāb	1421	37.38337	49.22692	307
+taherabad	0	Ţāherābād	1428	34.0448	51.3499	343
+taheri	1	Bandar-e Sīraf	1440	27.66573	52.34616	385
+tahibli	0	Tahibli	565	6.59171	-8.26615	329
+tahilki	1	Bardaklı	3451	39.68809	44.06756	310
+tahilt	0	Tahilt	2121	45.3466	96.6457	100
+tahir	0	Tahir	3451	39.86319	42.43817	319
+	1	Arguvan	3464	38.77375	38.26328	352
+tahir belde	1	Tahir	3451	39.86319	42.43817	319
+tahir gurab	1	Ţāher Gūrāb	1421	37.38337	49.22692	307
+tahiraguhe	0	Tahiraguhé	566	6.79236	-6.40031	366
+tahiri	1	Bandar-e Sīraf	1440	27.66573	52.34616	385
+tahirkand qazmalar	1	Tagirkent-Kazmalyar	2819	41.81548	48.50804	348
+tahitic	2	San Juan Tahitic	2272	19.93605	-97.55082	342
+tahitotfalu	0	Tahitótfalu	1276	47.75161	19.07886	380
+tahkadzor	1	Tsaghkadzor	88	40.5325	44.72323	306
+tahla	0	Tahla	1899	34.04965	-4.42162	448
+tahlanauneca	1	Dahlonega	3632	34.53259	-83.98491	381
+tahlequah	0	Tahlequah	3638	35.91537	-94.96996	422
+tahmec	1	Tahmek	2278	20.87493	-89.25558	354
+tahmek	0	Tahmek	2278	20.87493	-89.25558	354
+tahmoor	0	Tahmoor	155	-34.22246	150.59467	370
+tahnaout	1	Tahannout	1897	31.35236	-7.95012	412
+tahng jan	1	Taling Chan	3357	13.77698	100.4567	502
+tahoe	2	South Lake Tahoe	3656	38.93324	-119.98435	434
+tahoe city	2	Sunnyside-Tahoe City	3656	39.15023	-120.1612	320
+tahoe valley	1	South Lake Tahoe	3656	38.93324	-119.98435	434
+tahoe vista	0	Tahoe Vista	3656	39.23991	-120.05102	316
+tahoena	1	Tahuna	1294	3.61099	125.4858	455
+tahoka	0	Tahoka	3618	33.16676	-101.79377	341
+tahoma	0	Tahoma	3656	39.06741	-120.12824	308
+tahos	1	Taos Pueblo	3657	36.43864	-105.54445	306
+tahotzu	1	Yuping	610	22.97693	103.71085	100
+tahoua	0	Tahoua	2345	14.8888	5.2692	520
+tahouake	2	Bangolo Tahouake	565	7.04119	-7.168	437
+	2	Guézon-Tahouaké	565	7.0761	-7.18719	406
+	2	Gonié-Tahouaké	565	7.13159	-7.29997	392
+tahouara	1	Tawara	571	9.65719	-5.65254	379
+tahoudi	1	Taoudi	575	8.13701	-3.43473	375
+tahova	1	Tachov	740	49.79528	12.63365	416
+tahr souk	1	Dhar Souk	1899	34.65197	-4.27921	375
+tahran	1	Tehran	1418	35.69439	51.42151	715
+tahsil	1	Ormara	2568	25.21018	64.63626	412
+taht e dowlatyar	1	Dowlatyār	30	34.55132	65.79302	100
+tahta	0	Ţahţā	913	26.76866	31.50198	513
+	2	Nabatîyé et Tahta	1746	33.37889	35.48389	508
+	2	Bayt ‘Ūr at Taḩtā	2669	31.89609	35.08178	364
+tahtakoeprue	0	Tahtaköprü	3518	41.10133	35.00066	327
+	0	Tahtaköprü	3483	39.95	29.65	320
+tahtakopru	0	Tahtaköprü	3518	41.10133	35.00066	327
+	0	Tahtaköprü	3483	39.95	29.65	320
+tahtakopru koyu	1	Tahtaköprü	3518	41.10133	35.00066	327
+tahtalikaradut	0	Tahtalıkaradut	3491	36.94111	36.91833	311
+tahtalikaradut koy	1	Tahtalıkaradut	3491	36.94111	36.91833	311
+tahtamukai	1	Takhtamukay	2831	44.92198	38.99486	371
+tahtani	2	Shuyūkh Taḩtānī	3273	36.75059	38.07676	100
+tahtziu	1	Tahdziu	2278	20.20508	-88.94555	357
+tahua	1	Tahoua	2345	14.8888	5.2692	520
+tahuna	0	Tahuna	1294	3.61099	125.4858	455
+tahunanui	0	Tahunanui	2464	-41.28706	173.24573	347
+tahuneh	2	Khalaf Ţāḩūneh	1441	30.005	52.9511	312
+tai	0	Taï	565	5.87366	-7.45519	389
+	1	Taizhou	615	32.49069	119.90812	621
+	1	Taiz	3809	13.57952	44.02091	597
+	1	Shangguan	620	39.06901	112.92913	100
+	2	Dok Kham Tai	3324	19.16242	99.99342	438
+	2	Gold tai	634	22.57839	113.89615	366
+	2	Ko Chang Tai	3376	12.00171	102.37267	337
+	2	Ban Nakay-Tai	1737	17.75088	105.12707	319
+tai an	1	Yi’an	638	47.89116	125.2996	100
+tai an chang	1	Tai’an	624	30.06603	105.80934	439	30.07° N 105.81° E
+tai an chen	1	Yi’an	638	47.89116	125.2996	100
+tai an hsien	1	Tai’an	622	36.18528	117.12	624
+tai an shih	1	Tai’an	622	36.18528	117.12	624
+tai bach	1	Taibach	1037	51.58333	-3.76667	366
+tai cheng	1	Shangguan	620	39.06901	112.92913	100
+	1	Pingshu	627	38.69656	116.63909	100
+tai chin ta la	1	Daqin Tal	636	42.88719	120.67466	100
+tai chiu chhi	1	Taizhou	629	28.66266	121.43312	617
+tai chou	1	Taizhou	615	32.49069	119.90812	621
+	1	Linhai	629	28.85535	121.1447	100
+tai chou shih	1	Taizhou	615	32.49069	119.90812	621
+tai chung	1	Yuanlin	3551	23.95671	120.57608	510
+	1	Fengyuan	3551	24.25	120.71694	100
+tai chung hsien	1	Yuanlin	3551	23.95671	120.57608	510
+	1	Fengyuan	3551	24.25	120.71694	100
+tai ciu	1	Taizhou	615	32.49069	119.90812	621
+tai hang	0	Tai Hang	1209	22.27851	114.1922	406
+tai hang estate east west	0	Tai Hang Estate (East & West)	1202	22.33209	114.17068	386
+tai hang tsun	1	Tai Hang	1209	22.27851	114.1922	406
+tai hang village	1	Tai Hang	1209	22.27851	114.1922	406
+tai ho	1	Tai O	1199	22.25515	113.86309	352
+	1	Taihe Chengguanzhen	617	33.16552	115.64886	100
+	1	Taihe	614	30.87123	105.38454	100
+	1	Chengjiang	635	26.80171	114.89978	100
+tai ho chang	1	Taihe	614	30.87123	105.38454	100
+tai ho chen	1	Taihe	614	30.87123	105.38454	100
+tai ho hsien	1	Taihe Chengguanzhen	617	33.16552	115.64886	100
+	1	Chengjiang	635	26.80171	114.89978	100
+tai ho hsien cheng	1	Chengjiang	635	26.80171	114.89978	100
+tai hsi	1	Daixi	626	26.8125	119.11417	311
+tai hsien	1	Taizhou	615	32.49069	119.90812	621
+	1	Jiangyan	615	32.50611	120.14278	485
+	1	Shangguan	620	39.06901	112.92913	100
+tai hsien cheng	1	Taizhou	615	32.49069	119.90812	621
+	1	Shangguan	620	39.06901	112.92913	100
+tai hsing	1	Taixing	615	32.16667	120.01361	490
+tai hsing chen	1	Taixing	615	32.16667	120.01361	490
+tai hsing cheng	1	Taixing	615	32.16667	120.01361	490
+tai hsing hsien	1	Taixing	615	32.16667	120.01361	490
+tai hu hsien	1	Jinxi	617	30.43226	116.29217	100
+tai kang chen	1	Dorbod	638	46.86135	124.442	474
+tai kang hsien	1	Dorbod	638	46.86135	124.442	474
+	1	Taikang	619	34.0645	114.8461	100
+tai kheng chhi	1	Daqing	638	46.58333	125	621
+tai kok tsu	1	Tai Kok Tsui	1204	22.32146	114.163	453
+tai kok tsui	0	Tai Kok Tsui	1204	22.32146	114.163	453
+tai koo	0	Tai Koo	1209	22.2841	114.21631	455
+tai ku	1	Mingxing	620	37.42639	112.54417	100
+tai ku hsien	1	Mingxing	620	37.42639	112.54417	100
+tai lai chen	1	Tailai	638	46.39004	123.40849	482
+tai lai hsien	1	Tailai	638	46.39004	123.40849	482
+tai lam chhi	1	Tainan	3551	22.99259	120.20507	627
+tai ling	1	Dailing	638	47.02389	129.01904	100
+tai ling tun	1	Dailing	638	47.02389	129.01904	100
+tai mei tuk	0	Tai Mei Tuk	1213	22.47447	114.23458	424
+tai mong tsai	0	Tai Mong Tsai	1212	22.40034	114.30249	406
+tai muang	1	Thai Mueang	3334	8.39914	98.26061	100
+tai nan	1	Tainan	3551	22.99259	120.20507	627
+	1	Xinying	3551	23.30694	120.31056	487
+tai nan hsien	1	Xinying	3551	23.30694	120.31056	487
+tai nguong	1	Taiyuan	620	37.86944	112.56028	672
+tai nin	1	Tây Ninh	3750	11.31004	106.09828	513
+tai ning hsien	1	Taining	626	26.90329	117.17043	100
+tai o	0	Tai O	1199	22.25515	113.86309	352
+tai o town	1	Tai O	1199	22.25515	113.86309	352
+tai on lau	0	Tai On Lau	1209	22.28274	114.2221	366
+tai pai	1	Zuitou	621	34.06219	107.31266	100
+tai pai chu	1	Zuitou	621	34.06219	107.31266	100
+tai pao	1	Taibao	3551	23.45944	120.33222	459
+tai pao chuang	1	Taibao	3551	23.45944	120.33222	459
+tai pao li	1	Taibao	3551	23.45944	120.33222	459
+tai pei	1	Taipei	3551	25.05306	121.52639	720
+tai pei hsien	1	Taipei	3551	25.05306	121.52639	720
+tai pei shih	1	Taipei	3551	25.05306	121.52639	720
+tai ping	1	Wenling	629	28.37524	121.38416	483
+	1	Gushu	617	31.56055	118.48147	478
+tai ping chan	1	Chongli	627	40.97857	115.27739	100
+tai ping chen	1	Taiping	624	30.26204	107.29287	439	30.26° N 107.29° E
+tai ping chuang	1	Chongli	627	40.97857	115.27739	100
+tai ping tu	1	Taiping	614	28.14083	106.03771	348
+tai po	0	Tai Po	1213	22.45007	114.16877	544
+tai po hoi bun	1	Tai Mei Tuk	1213	22.47447	114.23458	424
+tai po hui	1	Tai Po	1213	22.45007	114.16877	544
+tai po market	1	Tai Po	1213	22.45007	114.16877	544
+tai po new town	1	Tai Po	1213	22.45007	114.16877	544
+tai po old market	1	Tai Po	1213	22.45007	114.16877	544
+tai po town	1	Tai Po	1213	22.45007	114.16877	544
+tai seng	0	Tai Seng	2950	1.33611	103.90361	384
+tai shui hang	0	Tai Shui Hang	1206	22.40631	114.22385	425
+tai sin	2	Wong Tai Sin	1205	22.35	114.18333	563
+tai sin estate	2	Upper Wong Tai Sin Estate	1205	22.3433	114.19193	409
+tai sin estate i ii	2	Lower Wong Tai Sin Estate (I & II)	1205	22.33923	114.19441	447
+tai tiong chhi	1	Taichung	3551	24.1469	120.6839	645
+tai tsang	1	Taicang	615	31.44778	121.09389	592
+tai tsang cheng	1	Taicang	615	31.44778	121.09389	592
+tai tsang hsien	1	Taicang	615	31.44778	121.09389	592
+tai tung	1	Taitung	3551	22.75991	121.14457	501
+tai tung chen	1	Taitung	3551	22.75991	121.14457	501
+tai tung hsien	1	Taitung	3551	22.75991	121.14457	501
+tai tung shih	1	Taitung	3551	22.75991	121.14457	501
+tai tzi ssi	1	Guanghe Chengguanzhen	613	35.48153	103.57604	100
+tai tzu ssu	1	Guanghe Chengguanzhen	613	35.48153	103.57604	100
+tai wai	0	Tai Wai	1206	22.37286	114.17897	430
+tai wan foo	1	Tainan	3551	22.99259	120.20507	627
+tai wo	0	Tai Wo	1213	22.45151	114.16115	411
+tai wo hau	0	Tai Wo Hau	1211	22.36718	114.12347	432
+tai wo hau estate	1	Tai Wo Hau	1211	22.36718	114.12347	432
+tai wo hau resettlement area	1	Tai Wo Hau	1211	22.36718	114.12347	432
+tai wo market	1	Tai Wo	1213	22.45151	114.16115	411
+tai wo shi	1	Tai Po	1213	22.45007	114.16877	544
+tai yo	1	Daiyue	620	39.52038	112.81684	100
+tai yuan	1	Jinyuan	620	37.72694	112.47083	100
+tai yuan chen	1	Jinyuan	620	37.72694	112.47083	100
+tai yuan shih	1	Taiyuan	620	37.86944	112.56028	672
+tai yueh	1	Daiyue	620	39.52038	112.81684	100
+tai yueh chen	1	Daiyue	620	39.52038	112.81684	100
+tai yuen estate	0	Tai Yuen Estate	1213	22.45574	114.16971	413
+taiabad	1	Tāybād	1427	34.74	60.7756	457
+taiacu	0	Taiaçu	373	-21.14444	-48.5125	375
+taian	0	Tai’an	622	36.18528	117.12	624
+	0	Tai’an	624	30.06603	105.80934	439	30.07° N 105.81° E
+	0	Tai’an	624	30.79554	108.65921	429	30.80° N 108.66° E
+	0	Tai’an	639	42.93026	125.14101	100
+taian zhen	1	Tai’an	624	30.06603	105.80934	439	30.07° N 105.81° E
+	1	Tai’an	624	30.79554	108.65921	429	30.80° N 108.66° E
+taianfu	1	Tai’an	622	36.18528	117.12	624
+taib andak	1	FELDA Taib Andak	2303	1.7336	103.64521	349
+taibach	0	Taibach	1037	51.58333	-3.76667	366
+taibai	0	Taibai	624	30.82482	108.35783	504
+taibai jiedao	1	Taibai	624	30.82482	108.35783	504
+taibai xian	1	Zuitou	621	34.06219	107.31266	100
+taibao	0	Taibao	3551	23.45944	120.33222	459
+taibe	1	Eṭ Ṭaiyiba	1333	32.26616	35.00893	467
+	1	Aţ Ţayyibah	1496	32.54304	35.71756	410
+taibeh	1	Eṭ Ṭaiyiba	1333	32.26616	35.00893	467
+taibei shi	1	Taipei	3551	25.05306	121.52639	720
+taibei shih	1	Taipei	3551	25.05306	121.52639	720
+taibejus	1	Taipei	3551	25.05306	121.52639	720
+taibet	0	Taïbet	821	33.08515	6.3891	432
+taibet el gueblia	1	Taïbet	821	33.08515	6.3891	432
+taibet el imam	1	Ţayyibat al Imām	3265	35.26592	36.71219	447
+taibi	2	Sidi Taibi	1903	34.18698	-6.68176	471
+taibinh	1	Thái Bình	3768	20.45	106.34002	472
+taibli	2	Oulaï-Taibli	565	6.36017	-8.12373	313
+taibon agordino	0	Taibon Agordino	1462	46.29838	12.01312	325
+taicang	0	Taicang	615	31.44778	121.09389	592
+taicang shi	1	Taicang	615	31.44778	121.09389	592
+taicheng	0	Taicheng	620	38.73102	113.228	100
+	1	Taishan	634	22.25135	112.7799	516
+taicheng jiedao	1	Taishan	634	22.25135	112.7799	516
+taicheng zhen	1	Taicheng	620	38.73102	113.228	100
+taichi	1	Taiji	1508	33.58333	135.95	345
+taichow	1	Taizhou	615	32.49069	119.90812	621
+	1	Linhai	629	28.85535	121.1447	100
+	1	Shangguan	620	39.06901	112.92913	100
+taichowfu	1	Linhai	629	28.85535	121.1447	100
+taichung	0	Taichung	3551	24.1469	120.6839	645
+	1	Taitung	3551	22.75991	121.14457	501
+taicungas	1	Taichung	3551	24.1469	120.6839	645
+taiden	1	Daejeon	1671	36.35022	127.3848	616
+taidong	1	Taitung	3551	22.75991	121.14457	501
+taieb	2	Dar el Haj Taïeb	3440	34.78444	10.74389	442
+	2	Ben Taieb	1895	35.04427	-3.45418	419
+taieri	1	Dunedin	2452	-45.87416	170.50361	512
+	2	East Taieri	2452	-45.9	170.33333	341
+taif	0	Ta’if	2871	21.27028	40.41583	584
+	2	ِAl Taif	2919	15.5662	32.5708	100
+taifa	0	Taifa	1081	5.65825	-0.25223	463
+	1	Ta’if	2871	21.27028	40.41583	584
+taifas	1	Ta’if	2871	21.27028	40.41583	584
+taifu	0	Taifu	614	28.98198	105.63702	477
+taifum	1	Ta’if	2871	21.27028	40.41583	584
+taiga	1	Tayga	2836	56.06541	85.62179	439
+taigh na h uiseig	1	Larkhall	1039	55.73333	-3.96667	418
+taigiouan	1	Taiyuan	620	37.86944	112.56028	672
+taigu	1	Mingxing	620	37.42639	112.54417	100
+taigu xian	1	Mingxing	620	37.42639	112.54417	100
+taigum	0	Taigum	154	-27.34265	153.04444	351
+taihape	0	Taihape	2455	-39.67819	175.79799	326
+taihe	0	Taihe	624	30.09949	106.0489	482	30.10° N 106.05° E
+	0	Taihe	624	30.64154	109.26175	399	30.64° N 109.26° E
+	0	Taihe	614	30.87123	105.38454	100
+	0	Taihe	634	23.73535	112.97782	100
+	1	Qitaihe	638	45.768	130.9953	554
+	1	Shanghe	624	30.16036	105.93403	432
+	1	Taihe Chengguanzhen	617	33.16552	115.64886	100
+	1	Chengjiang	635	26.80171	114.89978	100
+taihe chengguanzhen	0	Taihe Chengguanzhen	617	33.16552	115.64886	100
+taihe tujiazu xiang	1	Taihe	624	30.64154	109.26175	399	30.64° N 109.26° E
+taihe xian	1	Chengjiang	635	26.80171	114.89978	100
+taihe zhen	1	Taihe	624	30.09949	106.0489	482	30.10° N 106.05° E
+	1	Taihe	634	23.73535	112.97782	100
+taiheba	1	Taihe	624	30.09949	106.0489	482	30.10° N 106.05° E
+taihecun	1	Qitaihe	638	45.768	130.9953	554
+taihing	1	Taixing	615	32.16667	120.01361	490
+taihu	1	Jinxi	617	30.43226	116.29217	100
+taihu xian	1	Jinxi	617	30.43226	116.29217	100
+taiji	0	Taiji	624	29.32909	108.66219	392
+	0	Taiji	1508	33.58333	135.95	345
+taiji xiang	1	Taiji	624	29.32909	108.66219	392
+taijuan	1	Taiyuan	620	37.86944	112.56028	672
+taijuana	1	Taiyuan	620	37.86944	112.56028	672
+taik	2	Pya Tha Taik	2102	16.64254	95.91808	370
+	2	Taw Taik	2102	16.95822	96.11501	344
+taik gyi	0	Taik Gyi	2102	16.4537	95.90547	331
+taik tee	0	Taik Tee	2105	26.27098	96.06983	308
+taikando	1	Daegu	1682	35.87102	128.60121	637
+taikang	0	Taikang	619	34.0645	114.8461	100
+	1	Dorbod	638	46.86135	124.442	474
+taikang chengguanzhen	1	Taikang	619	34.0645	114.8461	100
+taikang zhen	1	Dorbod	638	46.86135	124.442	474
+taikhan	1	Taloqan	28	36.73605	69.53451	481
+taiki	0	Taiki	1551	42.50166	143.27193	373
+	1	Saki	1529	34.29776	136.39308	389
+taikkyi	0	Taikkyi	2102	17.31439	95.96293	494
+	1	Taik Gyi	2102	16.4537	95.90547	331
+taikoo shing	0	Taikoo Shing	1209	22.28613	114.2187	454
+taiku	1	Daegu	1682	35.87102	128.60121	637
+taikyu	1	Daegu	1682	35.87102	128.60121	637
+tail a koom	1	Steilacoom	3663	47.16982	-122.60263	379
+tailai	0	Tailai	638	46.39004	123.40849	482
+tailai xian	1	Tailai	638	46.39004	123.40849	482
+tailai zhen	1	Tailai	638	46.39004	123.40849	482
+tailaichi	1	Tailai	638	46.39004	123.40849	482
+tailandia	0	Tailândia	363	-2.94722	-48.95306	486
+tailase	1	Talasse	2380	9.96843	11.67945	100
+tailem bend	0	Tailem Bend	152	-35.25226	139.45546	322
+tailen bend	1	Tailem Bend	152	-35.25226	139.45546	322
+tailholt	1	Hebron	3624	39.06589	-84.70106	377
+taillades	0	Taillades	1026	43.83762	5.08951	328
+	2	Branoux-les-Taillades	1027	44.22056	3.99019	315
+taillan medoc	2	Le Taillan-Médoc	1015	44.90429	-0.66997	393
+taille	2	Saint-Nicolas-de-la-Taille	1023	49.51085	0.47405	303
+taillecourt	0	Taillecourt	1025	47.49521	6.85442	302
+taillinn	1	Tallinn	899	59.43696	24.75353	590
+tailong	0	Tailong	624	30.89791	108.52415	415
+tailong zhen	1	Tailong	624	30.89791	108.52415	415
+tailor town	1	Carlstadt	3637	40.84038	-74.0907	380
+tailsay	1	Talisay	2550	11.24504	124.05491	332	11.25° N 124.05° E
+taima	1	Taymā’	2868	27.62233	38.53882	458
+taimah	1	Taymā’	2868	27.62233	38.53882	458
+taimati	1	Pueblo Nuevo	2481	8.15362	-78.24442	100
+tain	0	Tain	1039	57.81204	-4.05518	357
+	1	Tain-l'Hermitage	1020	45.06672	4.8559	377
+tain lhermitage	0	Tain-l'Hermitage	1020	45.06672	4.8559	377
+tainai	0	Tainai	1513	38.06463	139.4056	446
+tainan	0	Tainan	3551	22.99259	120.20507	627
+	1	T’aet’an-ŭp	1659	38.08822	125.2983	481
+tainan city	1	Tainan	3551	22.99259	120.20507	627
+tainanam	1	Taos Pueblo	3657	36.43864	-105.54445	306
+tainanas	1	Tainan	3551	22.99259	120.20507	627
+taincha	1	Taiynsha	1716	53.84796	69.76773	412
+	1	Tayynsha	1716	53.84665	69.75987	100
+taineste	0	Taïneste	1899	34.55415	-4.13582	327
+taing	2	Inn Taing	2102	17.1153	96.3228	403
+	2	Ta Man Gyi Ta Khun Taing	2102	16.80497	96.02395	347
+taing hmut	2	Sar Taing Hmut	2102	16.5366	96.24952	309
+taing krasaing	1	Tăng Krâsăng	1616	12.56743	105.04559	411
+taining	0	Taining	626	26.90329	117.17043	100
+taino	0	Taino	1466	45.76249	8.61654	357
+tainter lake	0	Tainter Lake	3647	44.98913	-91.84767	335
+tainter lejk	1	Tainter Lake	3647	44.98913	-91.84767	335
+taintignies	0	Taintignies	256	50.55277	3.34224	342
+taintrux	0	Taintrux	1018	48.24944	6.89963	315
+tainui	0	Tainui	2452	-45.90134	170.52326	302
+taio	0	Taió	374	-27.11639	-49.99806	426
+	0	Taio	1468	46.32139	11.06624	312
+taiobeiras	0	Taiobeiras	378	-15.80778	-42.23306	452
+taiohae	0	Taiohae	2518	-8.91093	-140.09972	309
+taiokhaeh	1	Taiohae	2518	-8.91093	-140.09972	309
+taipa	0	Taipa	2139	22.15583	113.55694	505
+	0	Taipa	2459	-34.99604	173.46665	324
+taipalsaari	0	Taipalsaari	988	61.15	28.05	366
+taipana	0	Taipana	1464	46.24911	13.3415	239
+taipane	1	Taipana	1464	46.24911	13.3415	239
+taipas	0	Taipas	2682	41.48465	-8.3485	376
+	1	Taipas do Tocantins	361	-12.18833	-46.98861	332
+taipas do tocantins	0	Taipas do Tocantins	361	-12.18833	-46.98861	332
+taipe	1	Taipei	3551	25.05306	121.52639	720
+taipeh	1	Taipei	3551	25.05306	121.52639	720
+taipei	0	Taipei	3551	25.05306	121.52639	720
+taipei city	2	New Taipei City	3552	25.06199	121.45703	660
+taipeia	1	Taipei	3551	25.05306	121.52639	720
+taipeium	1	Taipei	3551	25.05306	121.52639	720
+taipejus	1	Taipei	3551	25.05306	121.52639	720
+taipeng	1	Taiping	2301	4.85	100.73333	534
+taipi duidam	0	Taipi Duidam	1365	27.29117	96.04367	385
+taiping	0	Taiping	2301	4.85	100.73333	534
+	0	Taiping	610	24.66116	97.85262	448
+	0	Taiping	624	30.26204	107.29287	439	30.26° N 107.29° E
+	0	Taiping	624	29.90361	106.03875	425	29.90° N 106.04° E
+	0	Taiping	614	28.14083	106.03771	348
+	0	Taiping	629	28.36877	121.36171	100
+	1	Gushu	617	31.56055	118.48147	478
+	1	Gantang	617	30.29694	118.13056	100
+taiping fu	1	Gushu	617	31.56055	118.48147	478
+taiping jiedao	1	Taiping	629	28.36877	121.36171	100
+taiping zhen	1	Taiping	624	30.26204	107.29287	439	30.26° N 107.29° E
+	1	Taiping	624	29.90361	106.03875	425	29.90° N 106.04° E
+taipingba	0	Taipingba	624	29.72979	108.15188	351
+taipingba xiang	1	Taipingba	624	29.72979	108.15188	351
+taipingchang	0	Taipingchang	624	29.44861	106.97417	401
+	1	Qinglong	624	30.16683	107.7847	397	30.17° N 107.78° E
+taipingchang zhen	1	Taipingchang	624	29.44861	106.97417	401
+taipingdu	1	Taiping	614	28.14083	106.03771	348
+taipinghsien	1	Wenling	629	28.37524	121.38416	483
+taipingo	1	Taiping	2301	4.85	100.73333	534
+taipo nt	1	Tai Po	1213	22.45007	114.16877	544
+taipu	0	Taipu	364	-5.62167	-35.59667	406
+	1	São Miguel de Taipu	359	-7.24972	-35.20972	385
+taira	0	Taira	1518	35.63333	137.33333	331
+	0	Taira	1512	26.63149	128.15117	323
+	1	Hirara	1512	24.80379	125.30222	454
+tairaguhe	1	Tahiraguhé	566	6.79236	-6.40031	366
+tairan	1	Tairan Camp	2558	6.6402	121.8395	344
+tairan camp	0	Tairan Camp	2558	6.6402	121.8395	344
+tairkend	1	Tagirkent-Kazmalyar	2819	41.81548	48.50804	348
+tairov	0	Tairov	87	40.16078	44.43435	348
+tairove	1	Tayirove	3591	46.35899	30.64777	358
+tairovo	1	Tayirove	3591	46.35899	30.64777	358
+tairua	0	Tairua	2453	-37.01667	175.85	320
+tairucu	1	Monte do Carmo	361	-10.76333	-48.10889	376
+tais	0	Tais	1323	-4.07543	102.57739	100
+taisan ri	1	Taesal-li	1677	36.9714	126.4542	436
+taischet	1	Tayshet	2844	55.93276	97.98964	458
+taisen	1	Boryeong	1677	36.34931	126.59772	497
+taisen ri	1	Boryeong	1677	36.34931	126.59772	497
+taisha	0	Taisha	871	-2.33965	-77.46031	100
+taishan	0	Taishan	634	22.25135	112.7799	516
+taishan shi	1	Taishan	634	22.25135	112.7799	516
+taishet	1	Tayshet	2844	55.93276	97.98964	458
+taishi	0	Taishi	1534	34.5202	135.63563	413
+	0	Taishi	613	33.61657	105.45163	354
+	1	Ikaruga	1510	34.83475	134.57803	452
+taishihe	0	Taishihe	613	33.70578	105.18122	374
+taishing	1	Taixing	615	32.16667	120.01361	490
+taishir	1	Tsagaan-Olom	2121	46.71327	96.52588	100
+taishun	1	Luoyang	629	27.56139	119.71139	100
+taishun xian	1	Luoyang	629	27.56139	119.71139	100
+taisivka	1	Sentyanivka	3597	48.67043	38.75406	350
+taiskirchen	1	Taiskirchen im Innkreis	148	48.26468	13.57318	292
+taiskirchen im innkreis	0	Taiskirchen im Innkreis	148	48.26468	13.57318	292
+taissy	0	Taissy	1018	49.21509	4.09406	334
+taita	0	Taita	2456	-41.17827	174.9502	354
+taitan	1	Vanashen	83	39.90008	44.6889	344
+taito	0	Taito	1528	35.70749	139.7788	503
+	1	Taitung	3551	22.75991	121.14457	501
+taito city	1	Taito	1528	35.70749	139.7788	503
+taitoko	1	Levin	2455	-40.63333	175.275	430

@@ -1,0 +1,1344 @@
+#9b12d0181f73
+junction	2	Sayreville Junction	3637	40.46538	-74.33043	463
+	2	Apache Junction	3655	33.41505	-111.54958	458
+	2	Shama Junction	1083	5.01806	-1.66437	432
+	2	Dovercourt-Wallace Emerson-Junction	469	43.66568	-79.43854	426
+	2	Marwar Junction	1375	25.72503	73.60329	408
+	2	Essex Junction	3654	44.49061	-73.11096	401
+	2	Clapham Junction	1038	51.46358	-0.1684	395
+	2	Dock Junction	3632	31.20245	-81.51677	389
+	2	Carl Junction	3634	37.17672	-94.56551	389
+	2	Horawala Junction	1769	6.48088	80.12708	388
+	2	Bondi Junction	155	-33.89275	151.24723	368
+	2	Frankton Junction	2453	-37.8	175.26667	364
+	2	Mingo Junction	3627	40.32174	-80.6098	352
+	2	Swift Trail Junction	3655	32.72979	-109.71397	347
+	2	Monmouth Junction	3637	40.379	-74.54654	346
+	2	Princeton Junction	3637	40.31733	-74.61988	339
+	2	Davis Junction	3633	42.10169	-89.09316	336
+	2	White River Junction	3654	43.64896	-72.31926	336
+	2	Gowrie Junction	154	-27.48333	151.88333	332
+	2	Cave Junction	3665	42.16289	-123.64812	329
+	2	Lebanon Junction	3624	37.83451	-85.7319	328
+	2	Columbus Junction	3648	41.28003	-91.36071	327
+	2	Yarra Junction	156	-37.78192	145.6143	310
+	2	Bon Aqua Junction	3629	35.92784	-87.31084	309
+	2	Windsor Junction	471	44.78938	-63.64228	308
+	2	Arivaca Junction	3655	31.72731	-111.0612	304
+	2	The Junction	155	-32.93822	151.75909	272
+junction area	0	Junction Area	469	43.66789	-79.47144	386
+junction city	0	Junction City	3623	39.02861	-96.8314	439
+	0	Junction City	3665	44.21929	-123.20565	377
+	0	Junction City	3624	37.58674	-84.79384	336
+	1	Bruceton	3629	36.03812	-88.24449	316
+junction grove	1	Englewood	3633	41.77976	-87.64588	412
+junction hill	0	Junction Hill	155	-29.64113	152.92491	283
+junction va medical center	2	White River Junction VA Medical Center	3654	42.83049	-72.56786	336
+junction village	0	Junction Village	156	-38.13636	145.29684	272
+junczi	1	Yongji	620	34.86611	110.44028	566
+jundayris	1	Jindayris	3273	36.39496	36.6889	414
+junde	1	Jühnde	754	51.46667	9.8	304
+jundia	0	Jundiá	366	-8.93472	-35.57361	362
+	0	Jundiá	364	-6.27012	-35.32723	357
+jundiahy	1	Jundiaí	373	-23.18639	-46.88417	565
+jundiai	0	Jundiaí	373	-23.18639	-46.88417	565
+	1	Jundiaí do Sul	376	-23.43667	-50.2475	352
+jundiai do sul	0	Jundiaí do Sul	376	-23.43667	-50.2475	352
+jundiping	1	Wulingyuan	623	29.34936	110.54407	472
+jundrov	0	Jundrov	734	49.20885	16.55279	364
+jundubah	1	Jendouba	3428	36.50114	8.78024	471
+june	1	Unieux	1020	45.40395	4.27094	393
+june park	0	June Park	3621	28.07224	-80.68006	361
+juneau	0	Juneau	3662	58.30194	-134.41972	450
+	0	Juneau	3647	43.40555	-88.7051	343
+juneau city	1	Juneau	3662	58.30194	-134.41972	450
+juneau wharf	1	Juneau	3662	58.30194	-134.41972	450
+juneautown	1	Milwaukee	3647	43.0389	-87.90647	575
+juneda	0	Juneda	964	41.54847	0.82451	349
+junee	0	Junee	155	-34.86819	147.58273	369
+junee junction	1	Junee	155	-34.86819	147.58273	369
+juneng	1	Huningue	1018	47.60477	7.57782	381
+juneqan	1	Jūnqān	1435	32.15145	50.6875	416
+junfu	1	Yunfu	634	22.92787	112.03809	642
+jung	1	Xuyang	614	29.45941	104.41947	100
+	1	Rongshui	633	25.06641	109.25049	100
+	1	Rongxian	633	22.85794	110.55079	100
+jung an	1	Rong’an	626	26.12242	119.12666	374
+	1	Rong’an	633	25.22052	109.40274	100
+jung chang	1	Changyuan	624	29.40499	105.58827	527
+jung chang hsien	1	Changyuan	624	29.40499	105.58827	527
+jung cheng	1	Yatou	622	37.1566	122.43762	496
+	1	Rongcheng	627	39.053	115.85989	100
+jung cheng chen	1	Xuanwei	610	26.23497	104.10088	100
+	1	Rongxian	633	22.85794	110.55079	100
+jung cheng cheng kuan	1	Rongcheng	627	39.053	115.85989	100
+jung cheng hsien	1	Yatou	622	37.1566	122.43762	496
+	1	Rongcheng	627	39.053	115.85989	100
+jung chia wan	1	Rongjiawan	623	29.15	113.10243	100
+jung feng	1	Xuanwei	610	26.23497	104.10088	100
+jung ha	1	Zongga	609	29	85.25	100
+jung ha tsung	1	Zongga	609	29	85.25	100
+jung hsien	1	Xuyang	614	29.45941	104.41947	100
+	1	Rongshui	633	25.06641	109.25049	100
+	1	Rongxian	633	22.85794	110.55079	100
+jung hsu	1	Longxu	633	23.41667	111.23333	100
+jung ka	1	Zongga	609	29	85.25	100
+jung ka tsung	1	Zongga	609	29	85.25	100
+jung lung chang	1	Ronglong	624	29.43589	105.44865	452
+jung shui	1	Rongshui	633	25.06641	109.25049	100
+	1	Rong’an	633	25.22052	109.40274	100
+jung shui chen	1	Rongshui	633	25.06641	109.25049	100
+jung shui hsien	1	Rongshui	633	25.06641	109.25049	100
+jung yang	1	Xingyang	619	34.7883	113.39345	100
+jung yang hsien	1	Xingyang	619	34.7883	113.39345	100
+jung yun	1	Rongxian	633	22.85794	110.55079	100
+jungapeo	1	Jungapeo de Juárez	2294	19.45857	-100.4945	371
+jungapeo de juarez	0	Jungapeo de Juárez	2294	19.45857	-100.4945	371
+jungar qi	1	Xuejiawan	636	39.86678	111.2208	100
+jungbi	1	Ljungby	2934	56.83324	13.94082	420
+jungbis	1	Ljungby	2934	56.83324	13.94082	420
+jungbju	1	Ljungby	2934	56.83324	13.94082	420
+jungbjukholm	1	Ljungbyholm	2937	56.63333	16.16667	324
+jungbuch	1	Mladé Buky	730	50.60643	15.83348	336
+jungbunzlau	1	Mladá Boleslav	731	50.41135	14.90318	468
+jungchiangwan	1	Rongjiawan	623	29.15	113.10243	100
+jungchunghsien	1	Yongchuan	624	29.35376	105.89392	529
+jungersdorf	0	Jüngersdorf	751	50.81172	6.37335	325
+jungferntal rahm	1	Rahm	751	51.52357	7.38709	383
+junggolc	1	Jungholz	149	47.57409	10.44723	249
+jungholz	0	Jungholz	149	47.57409	10.44723	249
+jungholzi vald	1	Jungholz	149	47.57409	10.44723	249
+jungingen	0	Jungingen	748	48.32787	9.04095	317
+jungkholc	1	Jungholz	149	47.57409	10.44723	249
+jungkiawan	1	Rongjiawan	623	29.15	113.10243	100
+junglinster	0	Junglinster	1815	49.70722	6.25306	337
+jungpyong	0	Jungpyong	1673	36.78472	127.58194	457
+jungshile	1	Ljungskile	2935	58.22452	11.92014	357
+jungsile	1	Ljungskile	2935	58.22452	11.92014	357
+jungstaun	1	Youngstown	3627	41.09978	-80.64952	481
+jungurudo	1	Jingurudo	2482	7.87747	-78.08388	100
+jungwoschitz	1	Mladá Vožice	736	49.53313	14.80857	343
+junho a	2	Bairro 25 de Junho A	2324	-25.90028	32.55556	100
+junho b	2	Bairro 25 de Junho B	2324	-25.90111	32.5775	100
+junia	0	Junia	249	24.11092	90.57209	334
+juniata park	0	Juniata Park	3639	40.00845	-75.10879	395
+junien	2	Saint-Junien	1015	45.88746	0.90158	406
+junien la montagne	1	Saint-Junien	1015	45.88746	0.90158	406
+junik	0	Junik	3798	42.47583	20.27722	115
+junin	0	Junín	114	-34.59391	-60.94644	494
+	0	Junín	2508	-11.15895	-75.99304	419
+	0	Junín	653	4.78333	-75.01667	405
+	0	Junín	132	-33.14653	-68.48727	402
+	0	Junín	884	-0.92777	-80.20583	396
+	0	Junín	641	4.79027	-73.66011	318
+junin de los andes	0	Junín de los Andes	123	-39.94931	-71.07543	403
+junin siti	1	Union City	3656	37.59577	-122.01913	487
+juning	1	Runan	619	33.00016	114.34587	478
+junion	1	Union	3637	40.6976	-74.2632	475
+	1	Union	3634	38.45005	-91.00848	404
+	1	Union	3628	34.71541	-81.62371	391
+	1	Union	3627	39.89783	-84.30633	381
+	1	Union	3624	38.9459	-84.6805	376
+	1	Union	3643	44.21147	-69.27421	336
+	1	Union	3665	45.20847	-117.86521	333
+	1	Union	3635	32.57153	-89.12145	330
+	1	Union	3640	37.59151	-80.54368	276
+junion bich	1	Union Beach	3637	40.4465	-74.1782	375
+junion gap	1	Union Gap	3663	46.55735	-120.47506	378
+junion goll	1	Union Hall	3619	37.01875	-79.68642	306
+junion grouv	1	Union Grove	3647	42.68807	-88.05147	369
+junion khill novelti khill	1	Union Hill-Novelty Hill	3663	47.67887	-122.02833	427
+junion khol	1	Union Hall	3619	37.01875	-79.68642	306
+junion kholl	1	Union Hall	3619	37.01875	-79.68642	306
+junion market	1	Union Market	3631	38.90857	-76.99819	409
+junion park	1	Union Park	3621	28.56806	-81.28618	399
+junion point	1	Union Point	3632	33.61568	-83.0746	324
+junion siti	1	Union City	3656	37.59577	-122.01913	487
+	1	Union City	3637	40.77955	-74.02375	484
+	1	Union City	3632	33.58706	-84.54243	432
+	1	Union City	3629	36.42423	-89.05701	402
+	1	Union City	3622	40.20199	-84.80913	354
+	1	Union City	3639	41.8995	-79.84533	351
+	1	Union City	3638	35.39172	-97.94144	329
+	1	Union City	3627	40.19938	-84.80353	321
+	1	Union City	3644	42.06671	-85.13609	320
+junion skver	1	Union Square	3642	42.37972	-71.09653	386
+	1	Union Square	3626	39.28668	-76.64154	271
+junion springs	1	Union Springs	3617	32.14432	-85.71495	359
+	1	Union Springs	3645	42.83979	-76.69328	307
+juniondejl	1	Uniondale	3645	40.70038	-73.59291	439
+junionport	1	Unionport	3645	40.82732	-73.85013	408
+juniontaun	1	Uniontown	3639	39.90008	-79.71643	400
+	1	Uniontown	3627	40.97506	-81.40817	352
+	1	Uniontown	3617	32.44958	-87.51417	338
+junionvil	1	Unionville	3632	31.43491	-83.50961	327
+	1	Unionville	3629	35.62174	-86.5925	314
+junionvill	1	Unionville	3636	35.08737	-80.50896	382
+	1	Unionville	3632	31.43491	-83.50961	327
+	1	Unionville	3634	40.47696	-93.00326	326
+	1	Unionville	3629	35.62174	-86.5925	314
+juniper	1	Linden	3655	34.28504	-110.15706	342
+juniper ridge	0	Juniper Ridge	467	50.66667	-120.25	332
+junis	1	Eunice	3625	30.49437	-92.41763	401
+	1	Eunice	3657	32.43734	-103.15908	350
+juniun	1	Union	3665	45.20847	-117.86521	333
+juniun gap	1	Union Gap	3663	46.55735	-120.47506	378
+juniun siti	1	Union City	3656	37.59577	-122.01913	487
+junivehrsiti khehjts	1	University Heights	3627	41.49783	-81.53735	412
+	1	University Heights	3648	41.65502	-91.55684	305
+junivehrsiti park	1	University Park	3657	32.28343	-106.75334	362
+juniversal siti	1	Universal City	3656	34.1389	-118.35341	472
+	1	Universal City	3618	29.54801	-98.29112	430
+juniversiti	1	University	3621	28.07389	-82.43902	461
+	1	University	3635	34.36594	-89.52536	332
+juniversiti centr	1	University Center	3619	39.05705	-77.44415	356
+juniversiti gajts	1	University Heights	3627	41.49783	-81.53735	412
+	1	University Heights	3648	41.65502	-91.55684	305
+juniversiti gardens	1	University Gardens	3645	40.77732	-73.72263	363
+juniversiti khajts	1	University Heights	3645	40.8601	-73.9093	415
+	1	University Heights	3627	41.49783	-81.53735	412
+juniversiti of tekhas	1	University of Texas	3618	30.28604	-97.73889	443
+juniversiti park	1	University Park	3621	25.74649	-80.36755	443
+	1	University Park	3618	32.85013	-96.80028	409
+	1	University Park	3657	32.28343	-106.75334	362
+	1	University Park	3656	33.66246	-117.80953	360
+	1	University Park	3633	41.44298	-87.6836	355
+	1	University Park	3626	38.97039	-76.94192	343
+juniversiti plejs	1	University Place	3663	47.23565	-122.5504	452
+juniversiti siti	1	University City	3634	38.65588	-90.30928	454
+	1	University City	3639	39.95071	-75.19476	395
+juniversiti taun centr	1	University Town Center	3656	33.65157	-117.83427	351
+junivursiti plejs	1	University Place	3663	47.23565	-122.5504	452
+junivursul siti	1	Universal City	3656	34.1389	-118.35341	472
+juniyah	1	Jounieh	1747	33.98083	35.61778	498
+junjongan	0	Junjongan	344	4.81032	114.85343	330
+junkerat	1	Jünkerath	749	50.34412	6.58138	326
+junkerath	0	Jünkerath	749	50.34412	6.58138	326
+junko	2	El Junko	3730	10.47249	-67.08361	100
+junkunyano	1	Giuncugnano	1470	44.21055	10.24719	200
+junlian	0	Junlian	614	28.17106	104.51162	491
+junling	1	Aikou	624	28.32943	108.80271	418
+junlun	1	Yunlong	615	34.25281	117.25167	554
+junnar	0	Junnar	1369	19.20815	73.8752	442
+juno	1	Juneau	3662	58.30194	-134.41972	450
+juno beach	0	Juno Beach	3621	26.87978	-80.05337	354
+junokomunarivsk	1	Bunhe	3587	48.2214	38.28365	413
+junoqan	1	Jūnqān	1435	32.15145	50.6875	416
+junortoun	0	Junortoun	156	-36.77106	144.36311	319
+junqan	0	Jūnqān	1435	32.15145	50.6875	416
+junqueiro	0	Junqueiro	366	-9.92528	-36.47583	439
+junqueiropolis	0	Junqueirópolis	373	-21.51472	-51.43361	431
+junsen	1	Sunch’ŏn	1661	39.43167	125.93278	564
+junshan	1	Liulinzhou	623	29.42857	113.02404	100
+junshan nongchang	1	Liulinzhou	623	29.42857	113.02404	100
+junshan qu	1	Liulinzhou	623	29.42857	113.02404	100
+junta	2	La Junta	2290	28.47921	-107.32972	395
+	2	La Junta	3659	37.98501	-103.54383	384
+	2	La Junta	2275	18.49107	-96.65592	301
+	2	La Junta	2275	17.82778	-97.74556	301	Heroica Ciudad de Huajuapan de León
+	2	La Junta	597	-43.97434	-72.40554	278
+juntas	0	Juntas	675	10.28082	-84.95912	368
+	2	Las Juntas	2288	20.70033	-105.24326	396
+	2	San Agustin de las Juntas	2275	17.01211	-96.7118	384
+junten	1	Suncheon	1674	34.9505	127.48784	544
+juntolovo	1	Untolovo	2826	60.0122	30.20897	440
+junturas	2	Las Junturas	128	-31.83158	-63.45061	319
+junujaldy	1	Öňaldy	3413	37.99786	58.60531	340
+junxi	0	Junxi	626	25.69795	117.84541	100
+junxian	1	Danjiangkou	625	32.54278	111.50861	496
+junxian danjiang	1	Danjiangkou	625	32.54278	111.50861	496
+junyang	0	Junyang	635	28.41298	115.37668	100
+junyang jiedao	1	Junyang	635	28.41298	115.37668	100
+junyo	1	Hoeyang	1660	38.71028	127.59833	432
+juo	1	Juradó	647	7.10421	-77.762	337
+juodupe	0	Juodupė	1814	56.087	25.607	330
+juonava	1	Jonava	1805	55.08014	24.27544	442
+juonuma	1	Uonuma	1513	37.24488	138.96234	454
+juopales	1	Yopal	648	5.33573	-72.3939	523
+jupanesti	0	Jupânești	2761	45.06667	24.85	305
+	0	Jupâneşti	2766	44.9	23.53333	100
+jupare	0	Júpare	2287	26.80261	-109.7022	316
+jupi	0	Jupi	360	-8.71167	-36.415	419
+jupia	0	Jupiá	374	-26.39833	-52.72778	341
+jupille	1	Jupille-sur-Meuse	256	50.64587	5.63307	403
+jupille sur meuse	0	Jupille-sur-Meuse	256	50.64587	5.63307	403
+jupinesti	1	Jupânești	2761	45.06667	24.85	305
+	1	Jupâneşti	2766	44.9	23.53333	100
+jupiranga	1	Juripiranga	359	-7.37333	-35.23806	403
+jupiter	0	Jupiter	3621	26.93422	-80.09421	480
+jupjaja	1	Ypäjä	983	60.8	23.28333	334
+jupoga	1	Yuepuhu	611	39.23503	76.76819	100
+jupora	1	Eupora	3635	33.54068	-89.26701	333
+juprelle	0	Juprelle	256	50.7076	5.53127	392
+juprelle fexhe slins	1	Fexhe-Slins	256	50.72026	5.56973	337
+juprelle wihogne	1	Wihogne	256	50.72918	5.50484	309
+jupy	1	Jupi	360	-8.71167	-36.415	419
+juqin	0	Jūqīn	1438	36.37099	48.32077	350
+juquia	0	Juquiá	373	-24.32083	-47.63472	423
+	1	Goioxim	376	-25.19472	-51.9925	382
+juquila	1	Santa Catarina Juquila	2275	16.23819	-97.29161	379
+	1	San Pedro Mixtepec Distrito Veintidós	2275	15.98284	-97.08289	100
+juquila mixes	2	San Juan Juquila Mixes	2275	16.93582	-95.91821	322
+juquila vijanos	1	San Juan Juquila Vijanos	2275	17.35466	-96.30335	279
+juquilla mixes	1	San Juan Juquila Mixes	2275	16.93582	-95.91821	322
+juquitiba	0	Juquitiba	373	-23.93167	-47.06833	444
+jur	1	Vetluga	2810	57.85516	45.77773	393
+	1	Jurien Bay	151	-30.30591	115.03825	325
+	2	Svätý Jur	3181	48.25216	17.21539	378
+	2	Borský Svätý Jur	3177	48.61366	17.04658	321
+jur pri bratislave	1	Svätý Jur	3181	48.25216	17.21539	378
+jura	1	Győr	1287	47.68333	17.63512	511
+	1	Ora	1332	31.75519	35.15613	316
+jurado	0	Juradó	647	7.10421	-77.762	337
+jurah	1	Ora	1332	31.75519	35.15613	316
+jurak	1	Chūzūk	1438	36.30174	48.43353	325
+juramento	0	Juramento	378	-16.84806	-43.58694	358
+jurancon	0	Jurançon	1015	43.2883	-0.38694	385
+juranda	0	Juranda	376	-24.42028	-52.84306	389
+jurangan	1	Dungkek	1291	-6.9779	114.0948	100
+juranson	1	Jurançon	1015	43.2883	-0.38694	385
+juraqan	0	Jūraqān	1433	34.8849	48.55444	397
+jurare	1	Júpare	2287	26.80261	-109.7022	316
+jurat ash shamah	0	Jūrat ash Sham‘ah	2669	31.65051	35.17001	317
+jurat esh shama	1	Jūrat ash Sham‘ah	2669	31.65051	35.17001	317
+juravici	1	Zhuravychi	3604	50.98016	25.71931	312
+juravki	1	Zhuravki	3586	45.12629	35.21513	343
+juravliha	1	Zhuravlykha	3606	49.41702	30.34587	311
+juravlivka	1	Zhuravlivka	3592	48.64127	28.72332	314
+juravne	1	Zhuravno	3590	49.26002	24.28193	352
+juravno	1	Zhuravno	3590	49.26002	24.28193	352
+juraynah	0	Juraynah	1504	31.76	35.79466	100
+jurba	1	Al Jurbah	3819	13.7915	45.15894	100
+jurbah	2	Al Jurbah	3819	13.7915	45.15894	100
+jurbarka	1	Jurbarkas	1813	55.07556	22.76416	401
+jurbarkas	0	Jurbarkas	1813	55.07556	22.76416	401
+jurbarko	1	Jurbarkas	1813	55.07556	22.76416	401
+jurbeke	1	Jurbise	256	50.531	3.90942	398
+jurbel	1	Diourbel	3199	14.64792	-16.24363	520
+jurbise	0	Jurbise	256	50.531	3.90942	398
+jurbork	1	Jurbarkas	1813	55.07556	22.76416	401
+jurburg	1	Jurbarkas	1813	55.07556	22.76416	401
+jurby	0	Jurby	1352	54.35941	-4.52199	100
+jurdani	1	An Nāşirīyah	1889	32.63278	12.87361	432
+jurdbru	1	Jordbro	2944	59.14972	18.11667	403
+juregir	1	Yüreğir	3453	36.97439	35.35916	100
+jureguir	1	Yüreğir	3453	36.97439	35.35916	100
+jureina	1	Juraynah	1504	31.76	35.79466	100
+jurej	1	Ouray	3659	38.02277	-107.67145	301
+jurekuaro	1	Yurécuaro	2294	20.33954	-102.28219	438
+jurel	1	Huriel	1020	46.37299	2.47679	339
+jurema	0	Jurema	360	-8.71806	-36.13583	414
+	0	Jurema	367	-9.2223	-43.12915	365
+	1	Ocara	365	-4.49083	-38.59667	439
+	1	Amaporã	376	-23.09583	-52.7875	368
+jurendzhik	1	Péfka	1132	40.65806	22.99378	413
+jurendzik	1	Péfka	1132	40.65806	22.99378	413
+jures	1	Chūrs	1422	38.83	45.0346	332
+jurev polskij	1	Yur’yev-Pol’skiy	2781	56.5046	39.67931	430
+jurevec	1	Yur’yevets	2815	57.31213	43.10395	406
+jurevka	1	Yurivka	3597	48.50452	38.97841	346
+	1	Yuryivka	3588	48.74323	36.01692	334
+jurf	2	Al Jurf	13	25.41814	55.50791	396
+jurgamysh	1	Yurgamysh	2835	55.3749	64.46043	390
+jurgamysj	1	Yurgamysh	2835	55.3749	64.46043	390
+jurgenshagen	0	Jürgenshagen	750	53.95417	11.89665	309
+jurginskoe	1	Yurginskoye	2843	56.81911	67.39294	366
+jurginskoje	1	Yurginskoye	2843	56.81911	67.39294	366
+juri	0	Jüri	899	59.35738	24.89714	357
+juri khondzo	1	Yurihonjō	1550	39.3895	140.05813	488
+jurien	1	Jurien Bay	151	-30.30591	115.03825	325
+jurien bay	0	Jurien Bay	151	-30.30591	115.03825	325
+juries	2	Los Juríes	130	-28.46293	-62.11024	351
+jurihondzso	1	Yurihonjō	1550	39.3895	140.05813	488
+jurij	1	Sveti Jurij	3116	46.5695	16.02347	234
+jurik	1	Chūzūk	1438	36.30174	48.43353	325
+jurika	1	Eureka	3656	40.80207	-124.16367	443
+	1	Eureka	3634	38.50255	-90.6279	403
+	1	Eureka	3633	40.72143	-89.27286	373
+	1	Eureka	3623	37.82392	-96.28917	339
+	1	Eureka	3660	39.51271	-115.96061	279
+jurika mil	1	Eureka Mill	3628	34.71764	-81.1937	317
+jurika mill	1	Eureka Mill	3628	34.71764	-81.1937	317
+jurika springs	1	Eureka Springs	3630	36.40118	-93.73797	332
+jurikhondo	1	Yurihonjō	1550	39.3895	140.05813	488
+jurikhondzjo	1	Yurihonjō	1550	39.3895	140.05813	488
+juriksvill	1	Uhrichsville	3627	40.39312	-81.3465	373
+jurilofca	1	Jurilovca	2750	44.76667	28.86667	371
+jurilofka	1	Jurilovca	2750	44.76667	28.86667	371
+jurilovca	0	Jurilovca	2750	44.76667	28.86667	371
+jurimaguas	1	Yurimaguas	2493	-5.90181	-76.12234	462
+jurimenij	1	Uriménil	1018	48.10079	6.40046	316
+jurin	1	Dzhuryn	3592	48.67969	28.28491	100
+jurino	1	Yurino	2787	56.29441	46.30198	362
+juripiranga	0	Juripiranga	359	-7.37333	-35.23806	403
+juriquilla	0	Juriquilla	2283	20.7114	-100.45705	412
+juririja	1	Yuriria	2286	20.21075	-101.13194	440
+jurish	0	Jūrīsh	2669	32.10188	35.32188	314
+jurity novo	1	Juruti	363	-2.15222	-56.09222	477
+jurivka	1	Yurivka	3597	48.50452	38.97841	346
+	1	Yuryivka	3588	48.74323	36.01692	334
+jurja	1	Yur’ya	2789	59.04453	49.27533	100
+jurjev polskij	1	Yur’yev-Pol’skiy	2781	56.5046	39.67931	430
+jurjevets	1	Yur’yevets	2815	57.31213	43.10395	406
+jurjuzan	1	Yuryuzan’	2799	54.86333	58.42194	413
+jurkivci	1	Yurkivtsi	3609	48.50197	25.93335	327
+jurkjui	1	Urcuit	1015	43.48546	-1.33693	329
+jurkjuit	1	Urcuit	1015	43.48546	-1.33693	329
+jurkovcy	1	Yurkivtsi	3609	48.50197	25.93335	327
+jurkovka	1	Yurkivka	3594	49.01082	31.08797	346
+jurla	1	Yurla	2783	59.32379	54.32209	361
+jurm	0	Jurm	24	36.86477	70.83421	436
+jurmala	0	Jūrmala	1863	56.968	23.77038	472
+jurmana	1	Jaramānā	3269	33.4862	36.34614	500
+jurn	1	Jurm	24	36.86477	70.83421	436
+juroa	1	Euroa	156	-36.75555	145.57075	350
+jurong	1	Jurong Town	2956	1.33417	103.72278	542
+jurong east	0	Jurong East	2955	1.32888	103.73995	486
+jurong east new town	1	Jurong East	2955	1.32888	103.73995	486
+jurong new town	1	Jurong Town	2956	1.33417	103.72278	542
+jurong shi	1	Huayang	615	31.95165	119.16284	100
+jurong town	0	Jurong Town	2956	1.33417	103.72278	542
+jurong village	1	Jurong Town	2956	1.33417	103.72278	542
+jurong west	0	Jurong West	2950	1.35028	103.72278	540
+jurong west new town	1	Jurong West	2950	1.35028	103.72278	540
+juropa	1	Eupora	3635	33.54068	-89.26701	333
+jurovka	1	Yurovka	2821	45.1147	37.41882	355
+jurovski dol	0	Jurovski Dol	3115	46.60667	15.78464	260
+jurovskij dol	1	Jurovski Dol	3115	46.60667	15.78464	260
+jurrjun	1	Urrugne	1015	43.36243	-1.70019	388
+jurshkholm	1	Djursholm	2944	59.39926	18.05619	395
+jursinci	0	Juršinci	3114	46.48594	15.96818	259
+jursintsi	1	Juršinci	3114	46.48594	15.96818	259
+jurske	0	Jurské	3174	49.20247	20.52544	319
+jursla	0	Jursla	2940	58.65466	16.16259	322
+jurt	1	Urt	1015	43.49382	-1.29059	327
+jurty	1	Yurty	2844	56.0498	97.6348	377
+juru	0	Juru	2305	5.31201	100.44229	409
+	0	Juru	359	-7.53694	-37.81861	397
+	1	Jaru	384	-10.43889	-62.46639	470
+jurua	0	Juruá	368	-3.48111	-66.06889	418
+	1	Cruzeiro do Sul	385	-7.62759	-72.67756	495
+juruaia	0	Juruaia	378	-21.25278	-46.57694	405
+juruena	0	Juruena	382	-10.31806	-58.35889	401	10.32° S 58.36° W
+	0	Juruena	382	-10.32997	-58.50233	100	10.33° S 58.50° W
+jurughan	1	Jūraqān	1433	34.8849	48.55444	397
+juruma	1	Palmares do Sul	380	-30.25778	-50.50972	405
+jurumleri	0	Јурумлери	2028	41.96722	21.55694	332
+jurundiay	1	Jundiaí	373	-23.18639	-46.88417	565
+jurupa	1	Riverside	3656	33.95335	-117.39616	550
+jurupa valley	0	Jurupa Valley	3656	33.99251	-117.51644	434
+juruti	0	Juruti	363	-2.15222	-56.09222	477
+juruty novo	1	Juruti	363	-2.15222	-56.09222	477
+jurva	0	Jurva	986	62.68333	21.98333	365
+jurvil nakevil	1	Urville-Nacqueville	1023	49.67444	-1.73664	336
+jusaly	1	Zhosaly	1708	45.48778	64.07806	430
+juscelino	2	Presidente Juscelino	362	-2.9275	-44.065	411
+	2	Presidente Juscelino	378	-18.63884	-44.06045	100
+juschne	1	Pivdenne	3591	46.62472	31.10182	451
+juschno kurilsk	1	Yuzhno-Kurilsk	2857	44.02734	145.86146	389
+juschno sachalinsk	1	Yuzhno-Sakhalinsk	2857	46.9543	142.73559	530
+juschno suchokumsk	1	Yuzhno-Sukhokumsk	2819	44.66033	45.6475	403
+juschnoukrajinsk	1	Pivdennoukrainsk	3601	47.82879	31.17513	459
+juscimeira	0	Juscimeira	382	-16.05056	-54.88444	407
+jusdal	1	Ljusdal	2947	61.82883	16.09126	386
+jusenbulag	1	Altai	2121	46.37222	96.25833	425
+jushala	1	Yushala	2825	57.07611	64.26011	362
+jushambe	1	Dushanbe	3395	38.53575	68.77905	613
+jusheqan	1	Jūsheqān-e Estark	1428	34.04533	51.22279	331
+jusheqan e estarak	1	Jūsheqān-e Estark	1428	34.04533	51.22279	331
+jusheqan e estark	0	Jūsheqān-e Estark	1428	34.04533	51.22279	331
+jusheqan estark	1	Jūsheqān-e Estark	1428	34.04533	51.22279	331
+jushkovo	1	Yushkovo	2788	55.55741	36.97176	440
+jushkozero	1	Yushkozero	2820	64.7505	32.10756	312
+jusho	1	Uchaux	1026	44.21667	4.8	320
+jushqan	1	Jūsheqān-e Estark	1428	34.04533	51.22279	331
+jusjala	1	Yushala	2825	57.07611	64.26011	362
+jusjkozero	1	Yushkozero	2820	64.7505	32.10756	312
+jusow	1	Donetsk	3587	48.023	37.80224	596
+jusowka	1	Donetsk	3587	48.023	37.80224	596
+jussac	0	Jussac	1020	44.98764	2.42308	326
+jussara	0	Jussara	381	-15.865	-50.86806	426
+	0	Jussara	369	-11.04404	-41.97102	421
+	0	Jussara	376	-23.62139	-52.46944	383
+jussari	0	Jussari	369	-15.19139	-39.49528	377
+jussey	0	Jussey	1025	47.82536	5.90193	326
+jussiape	0	Jussiape	369	-13.51667	-41.5925	387
+jussinkyla	1	Juhannuskylä	984	61.50239	23.76935	277
+jussinkylae	1	Juhannuskylä	984	61.50239	23.76935	277
+jussipe	1	Jussiape	369	-13.51667	-41.5925	387
+jusson an fore	1	Usson-en-Forez	1020	45.39174	3.94142	310
+jusson dju puatu	1	Usson-du-Poitou	1015	46.27803	0.52773	317
+jussy	0	Jussy	558	46.2359	6.26701	314
+	0	Jussy	1016	49.71984	3.2327	312
+	2	Pers-Jussy	1020	46.10594	6.26955	338
+jussy ge	1	Jussy	558	46.2359	6.26701	314
+jussy i sveits	1	Jussy	558	46.2359	6.26701	314
+just	1	Juist	754	53.67787	6.99575	325
+	2	Saint-Just	1026	43.317	5.40587	386
+	2	Saint-Just	1027	43.65806	4.11472	345
+	2	St Just	1038	50.12379	-5.68065	329
+	2	Saint-Just	1023	49.10852	1.44101	315
+	2	Saint-Just	1022	47.76531	-1.96117	301
+just chaleyssin	2	Saint-Just-Chaleyssin	1020	45.59421	4.99852	339
+just dardeche	2	Saint-Just-d'Ardèche	1020	44.30438	4.61106	310
+just de claix	2	Saint-Just-de-Claix	1020	45.07562	5.28309	305
+just desvern	2	Sant Just Desvern	964	41.38389	2.06758	420
+just en chaussee	2	Saint-Just-en-Chaussée	1016	49.50503	2.43285	376
+just en chevalet	2	Saint-Just-en-Chevalet	1020	45.91477	3.84234	313
+just en val	1	Saint-Just-Sauvage	1018	48.55478	3.78449	316
+just la pendue	2	Saint-Just-la-Pendue	1020	45.89423	4.24129	316
+just le martel	2	Saint-Just-le-Martel	1015	45.86252	1.38658	331
+just luzac	2	Saint-Just-Luzac	1015	45.8	-1.03333	322
+just malmont	2	Saint-Just-Malmont	1020	45.33932	4.31275	362
+just saint rambert	2	Saint-Just-Saint-Rambert	1020	45.49973	4.24141	416
+just sauvage	2	Saint-Just-Sauvage	1018	48.55478	3.78449	316
+justad	1	Ystad	2932	55.42966	13.82041	427
+justaris	1	Ustaritz	1015	43.39991	-1.45696	375
+justarits	1	Ustaritz	1015	43.39991	-1.45696	375
+justel	0	Justel	959	42.14861	-6.29594	220
+justice	0	Justice	3633	41.74448	-87.83783	411
+	0	Justice	3638	36.29287	-95.56664	313
+	2	Palais de Justice	1026	43.289	5.375	344
+justicia	0	Justicia	963	40.42366	-3.69666	396
+	0	Justicia	3845	-24.88002	31.41316	379
+justin	0	Justin	3618	33.08484	-97.29613	354
+justina	2	Santa Justina	2559	13.3967	123.4731	376
+justina ecatepec	2	Santa Justina Ecatepec	2282	19.31083	-98.355	367
+justinianapolis	1	Sivrihisar	3501	39.45037	31.53409	402
+justiniania	1	Gafsa	3430	34.425	8.78417	498
+justiniano posse	0	Justiniano Posse	128	-32.88344	-62.67965	387
+justinianopolis	1	Şanlıurfa	3486	37.16708	38.79392	565
+	1	Kırşehir	3502	39.14583	34.16389	518
+justiniapolis	1	Hammam Sousse	3420	35.8609	10.60313	463
+justinishkes	1	Justiniškės	1809	54.71664	25.2174	419
+justiniskes	0	Justiniškės	1809	54.71664	25.2174	419
+justino solari	1	Mariano I. Loza	115	-29.37683	-58.19227	331
+justis	1	Eustis	3621	28.85277	-81.68535	430
+	1	Yustis	2286	20.58201	-100.86439	324
+justlahuaca	1	Santiago Juxtlahuaca	2275	17.33462	-98.01147	398
+justo	2	San Justo	114	-34.68107	-58.56379	502
+	2	San Justo	119	-30.78991	-60.59276	434
+	2	Villa San Justo	117	-32.44569	-58.43541	317
+	2	San Justo	959	42.13321	-6.62388	253
+justo daract	0	Justo Daract	133	-33.86056	-65.18224	399
+justo daraet	1	Justo Daract	133	-33.86056	-65.18224	399
+justo de la vega	2	San Justo de la Vega	959	42.45696	-6.01825	332
+justo sierra	0	Justo Sierra	2274	16.54248	-92.05737	314
+justvik	0	Justvik	2421	58.19691	8.03107	344
+jusufeli	1	Yusufeli	3505	40.82042	41.53743	384
+jusva	1	Yus’va	2783	58.96521	54.96012	100
+juszczyn	0	Juszczyn	2574	49.6929	19.69128	340
+juszczyna	0	Juszczyna	2579	49.62984	19.22032	323
+jutahy	1	Jutaí	368	-2.74738	-66.76838	100	2.75° S 66.77° W
+jutai	0	Jutaí	368	-5.18333	-68.9	377	5.18° S 68.90° W
+	0	Jutaí	368	-2.74738	-66.76838	100	2.75° S 66.77° W
+jutan	1	Yutan	3651	41.245	-96.39725	309
+jutanduchi de gerrero	1	Yutanduchi de Guerrero	2275	17.0402	-97.29795	306
+jutehrzen	1	Uetersen	756	53.68878	9.66197	425
+juterbog	0	Jüterbog	753	51.99607	13.07979	412
+juterzen	1	Uetersen	756	53.68878	9.66197	425
+juti	0	Juti	375	-22.86056	-54.60278	383
+jutiapa	0	Jutiapa	1140	14.28491	-89.88798	516
+	0	Jutiapa	1232	15.76667	-86.51667	345
+	0	Jutiapa	1222	13.98333	-86.4	307
+juticalpa	0	Juticalpa	1219	14.66438	-86.22246	453
+jutika	1	Utica	3645	43.1009	-75.23266	479
+	1	Utica	3644	42.62614	-83.03354	369
+	1	Utica	3628	34.67816	-82.93154	318
+jutiquile	0	Jutiquile	1219	14.71667	-86.08333	356
+juto	1	Eutaw	3617	32.84059	-87.88762	344
+jutogh	0	Jutogh	1368	31.1	77.11667	339
+jutogh cantonment	1	Jutogh	1368	31.1	77.11667	339
+jutorki	1	Jadval-e Torkī	1441	29.26989	51.90768	317
+jutosa	1	La Jutosa	1218	15.64166	-87.99201	362
+jutou	0	Jutou	613	34.82083	105.03389	421
+jutrosin	0	Jutrosin	2584	51.65009	17.16957	328
+jutrosina	1	Jutrosin	2584	51.65009	17.16957	328
+jutsa	1	Yutsa	2805	43.95639	43.01278	394
+jutunkhakh	1	Kariega	3848	-33.75562	25.40074	546
+jutyka	1	Utica	3645	43.1009	-75.23266	479
+juuka	0	Juuka	997	63.23333	29.25	362
+juupajoki	0	Juupajoki	984	61.79901	24.36939	322
+juv	1	Upernavik	1093	72.78358	-56.14933	306
+juva	0	Juva	991	61.9	27.85	375
+juvadzha	1	Yuvaca	3477	37.64639	27.2529	317
+juvalde	1	Uvalde	3618	29.20968	-99.78617	422
+juvaldi	1	Uvalde	3618	29.20968	-99.78617	422
+juvaldi estejts	1	Uvalde Estates	3618	29.16524	-99.83228	334
+juvankala	1	Ýuwangala	3412	38.44526	56.50009	311
+juvaskula	1	Jyväskylä	993	62.24147	25.72088	517
+juvenilia	0	Juvenília	378	-14.2625	-44.16028	376
+juventino rosas	0	Juventino Rosas	2286	20.6435	-100.9952	463
+juveskiule	1	Jyväskylä	993	62.24147	25.72088	517
+juvignac	0	Juvignac	1027	43.61389	3.81056	411
+juvigne	0	Juvigné	1021	48.22992	-1.03522	315
+juvigny	1	Juvigny-sous-Andaine	1023	48.55194	-0.50878	303
+juvigny sous andaine	0	Juvigny-sous-Andaine	1023	48.55194	-0.50878	303
+juvik	1	Hjuvik	2935	57.70167	11.71639	358
+juvilejne	1	Katerynivka	3597	48.55586	39.18277	423
+	1	Slobozhanske	3588	48.53201	35.07147	413
+	1	Yuvileyne	3610	46.48739	33.21514	320
+juviles	0	Juviles	947	36.94879	-3.22586	231
+juvim	1	Jovim	2683	41.11102	-8.51903	385
+juvinhac	1	Juvignac	1027	43.61389	3.81056	411
+juvisy	1	Juvisy-sur-Orge	1024	48.68333	2.38333	409
+juvisy sur orge	0	Juvisy-sur-Orge	1024	48.68333	2.38333	409
+juvjaskjulja	1	Jyväskylä	993	62.24147	25.72088	517
+juwain	1	Lāsh-e Juwayn	33	31.71382	61.62272	100
+	2	Al-Juwain	2865	17.53756	42.85038	355
+juwana	0	Juwana	1295	-6.715	111.1514	460
+juwarta	1	Chwarta	1406	35.72057	45.57138	100
+juwartah	1	Chwarta	1406	35.72057	45.57138	100
+juwayn	1	Lāsh-e Juwayn	33	31.71382	61.62272	100
+juwayyidah	2	Al Juwayyidah	1499	31.88715	35.93144	100
+juweimiseh	1	Aş Şuwayrah	1413	32.92556	44.77583	489
+juweiyida	1	Al Juwayyidah	1499	31.88715	35.93144	100
+juwun	1	Jūyom	1441	28.2548	53.98112	390
+juxey shehiri	1	Zhuhai	634	22.27694	113.56778	634
+juxian	1	Chengyang	622	35.57944	118.83278	482	Rizhao Shi
+juxtlahuaca	1	Santiago Juxtlahuaca	2275	17.33462	-98.01147	398
+juy	2	Haft Jūy	1418	35.7325	51.0302	350
+juy zar	1	Eyvān	1425	33.8272	46.3097	450
+juya	1	Juià	964	42.01667	2.91667	100
+juybar	0	Jūybār	1419	36.64088	52.91206	452
+juye	0	Juye	622	35.38737	116.07168	476
+juye zhen	1	Juye	622	35.38737	116.07168	476
+juymand	1	Gonābād	1427	34.35287	58.68365	464
+juyom	0	Jūyom	1441	28.2548	53.98112	390
+juyum	1	Jūyom	1441	28.2548	53.98112	390
+juz	1	Quzhou	629	28.95944	118.86861	596
+juzava	1	Yuzawa	1550	39.16667	140.5	465
+juzbado	0	Juzbado	959	41.07791	-5.8614	229
+juzcar	0	Júzcar	947	36.62442	-5.16971	231
+juzdan	1	Jowzdān	1428	32.55605	51.37297	385
+juzefgrad	1	Balta	3591	47.93596	29.62225	427
+juzefgrod	1	Balta	3591	47.93596	29.62225	427
+juzefivka	1	Yosypivka	3600	48.35938	30.21216	322
+juzefova	1	Józefów	2572	52.13707	21.23589	425	Powiat otwocki
+	1	Józefów	2571	50.48119	23.05404	339
+juzefuv	1	Józefów	2572	52.13707	21.23589	425	Powiat otwocki
+	1	Józefów	2571	50.48119	23.05404	339
+juzefuv nad vislon	1	Józefów nad Wisłą	2571	51.04183	21.83018	302
+juzen	1	Uzein	1015	43.39951	-0.43321	308
+juzersh	1	Uzerche	1015	45.42462	1.56341	350
+juzes	1	Uzès	1027	44.01251	4.41973	389
+juzghan	1	Jūraqān	1433	34.8849	48.55444	397
+juzha	1	Yuzha	2815	56.58374	42.01177	417
+juzhen dzhordan	1	South Jordan	3658	40.56217	-111.92966	482
+juzhen el monti	1	South El Monte	3656	34.05195	-118.04673	432
+juzhen gejt	1	South Gate	3656	33.95474	-118.21202	498
+juzhen san francisko	1	South San Francisco	3656	37.65466	-122.40775	483
+juzhen solt lejk	1	South Salt Lake	3658	40.71884	-111.88827	439
+juzhen tuson	1	South Tucson	3655	32.19952	-110.96842	376
+juzhen uebur	1	South Weber	3658	41.13244	-111.93022	384
+juzhin	1	Ugine	1020	45.75571	6.41503	389
+juzhinec	1	Yuzhynets	3609	48.53812	25.66149	306
+juzhna kurylsk	1	Yuzhno-Kurilsk	2857	44.02734	145.86146	389
+juzhna lomuvatka	1	Yuzhna Lomuvatka	3597	48.43829	38.53116	353
+juzhna pasadina	1	South Pasadena	3656	34.11612	-118.15035	442
+juzhna sakhalinsk	1	Yuzhno-Sakhalinsk	2857	46.9543	142.73559	530
+juzhna sukhakumsk	1	Yuzhno-Sukhokumsk	2819	44.66033	45.6475	403
+juzhnaja boston	1	South Boston	3619	36.69875	-78.9014	390
+juzhnaja pasadena	1	South Pasadena	3621	27.75503	-82.7376	371
+juzhnaja pasadina	1	South Pasadena	3656	34.11612	-118.15035	442
+juzhnaja stolica	1	Odesa	3591	46.48572	30.74383	596
+juzhnaja tarava	1	Tarawa	1638	1.3278	172.97696	491
+juzhne	1	Pivdenne	3591	46.62472	31.10182	451
+juzhni dablin	1	South Dublin	1329	53.29026	-6.34151	518
+juzhno kurilsk	1	Yuzhno-Kurilsk	2857	44.02734	145.86146	389
+juzhno sakhalinsk	1	Yuzhno-Sakhalinsk	2857	46.9543	142.73559	530
+juzhno sukhokumsk	1	Yuzhno-Sukhokumsk	2819	44.66033	45.6475	403
+juzhnoe	1	Pivdenne	3591	46.62472	31.10182	451
+juzhnokurilsk	1	Yuzhno-Kurilsk	2857	44.02734	145.86146	389
+juzhnosakhalinsk	1	Yuzhno-Sakhalinsk	2857	46.9543	142.73559	530
+juzhnoukrainsk	1	Pivdennoukrainsk	3601	47.82879	31.17513	459
+juzhnoukrajinsk	1	Pivdennoukrainsk	3601	47.82879	31.17513	459
+juzhnouralsk	1	Yuzhnoural’sk	2799	54.44845	61.26434	459
+juzhnyj	1	Yuzhnyy	2839	53.25417	83.69361	429
+	1	Yuzhnyy	2795	54.54837	20.59843	349
+juzhnyj dublin	1	South Dublin	1329	53.29026	-6.34151	518
+juzhnyj kospashskij	1	Yuzhnyy-Kospashskiy	2783	58.9725	57.759	336
+juziers	0	Juziers	1024	48.99137	1.8476	355
+juziv	1	Donetsk	3587	48.023	37.80224	596
+juzivka	1	Donetsk	3587	48.023	37.80224	596
+juzivskij	1	Yuzivskyi	3587	48	37.80006	467
+juzivskij rajon	1	Yuzivskyi	3587	48	37.80006	467
+juzja	1	Yuzha	2815	56.58374	42.01177	417
+juzjno kurilsk	1	Yuzhno-Kurilsk	2857	44.02734	145.86146	389
+juzjno sachalinsk	1	Yuzhno-Sakhalinsk	2857	46.9543	142.73559	530
+juzjno sakhalinsk	1	Yuzhno-Sakhalinsk	2857	46.9543	142.73559	530
+juzjno suchokumsk	1	Yuzhno-Sukhokumsk	2819	44.66033	45.6475	403
+juzjno sukhokumsk	1	Yuzhno-Sukhokumsk	2819	44.66033	45.6475	403
+juzjnouralsk	1	Yuzhnoural’sk	2799	54.44845	61.26434	459
+juzjnyj	1	Yuzhnyy	2839	53.25417	83.69361	429
+	1	Yuzhnyy	2795	54.54837	20.59843	349
+juzjnyj kospasjskij	1	Yuzhnyy-Kospashskiy	2783	58.9725	57.759	336
+juzmen	1	Uzemain	1018	48.08572	6.34443	303
+juzne	1	Pivdenne	3591	46.62472	31.10182	451
+juzni brod	1	Makedonski Brod	2053	41.51328	21.21641	375
+juzni dublin	1	South Dublin	1329	53.29026	-6.34151	518
+juzno kurilsk	1	Yuzhno-Kurilsk	2857	44.02734	145.86146	389
+juzno sachalinsk	1	Yuzhno-Sakhalinsk	2857	46.9543	142.73559	530
+juzno sachalinskas	1	Yuzhno-Sakhalinsk	2857	46.9543	142.73559	530
+juzno sahalinsk	1	Yuzhno-Sakhalinsk	2857	46.9543	142.73559	530
+juzno sahhalinsk	1	Yuzhno-Sakhalinsk	2857	46.9543	142.73559	530
+juzno suchokumsk	1	Yuzhno-Sukhokumsk	2819	44.66033	45.6475	403
+juzno suhhokumsk	1	Yuzhno-Sukhokumsk	2819	44.66033	45.6475	403
+juzno suhokumsk	1	Yuzhno-Sukhokumsk	2819	44.66033	45.6475	403
+juznosachalinsk	1	Yuzhno-Sakhalinsk	2857	46.9543	142.73559	530
+juznosahalinska	1	Yuzhno-Sakhalinsk	2857	46.9543	142.73559	530
+juznoukrajinsk	1	Pivdennoukrainsk	3601	47.82879	31.17513	459
+juzon	2	Louvie-Juzon	1015	43.08646	-0.41928	303
+juzove	1	Donetsk	3587	48.023	37.80224	596
+juzovka	1	Donetsk	3587	48.023	37.80224	596
+juzsno szahalinszk	1	Yuzhno-Sakhalinsk	2857	46.9543	142.73559	530
+juzvin	1	Yuzvyn	3592	49.203	28.22068	308
+juҷno sakhalinsk	1	Yuzhno-Sakhalinsk	2857	46.9543	142.73559	530
+jvalynsk	1	Khvalynsk	2823	52.49114	48.10606	413
+jvanet	1	Zhvanets	3603	48.54968	26.48744	319
+jvanets	1	Zhvanets	3603	48.54968	26.48744	319
+jvara	0	Jvara	1057	41.52514	44.3472	348
+jvari	0	Jvari	1050	42.71693	42.052	306
+jvi	1	Manville	3637	40.54094	-74.58766	402
+jvl	1	Janesville	3647	42.68279	-89.01872	481
+jwa	1	Jwaneng	452	-24.60167	24.72806	427
+jwalamukhi	1	Jawāla Mukhi	1368	31.87456	76.32013	373
+jwana ډyaz	1	Juana Díaz	2596	18.05246	-66.50656	397
+jwaneng	0	Jwaneng	452	-24.60167	24.72806	427
+jwaneng township area	1	Jwaneng	452	-24.60167	24.72806	427
+jwdھpwr	1	Jodhpur	1375	26.26841	73.00594	602
+jwewuhu	1	Swedru	1077	5.53711	-0.69984	474
+jwls	1	Jūlis	1331	32.94267	35.18278	381
+jwn	1	Zanjan	1438	36.67642	48.49628	555
+jwnyn ڈے lws ands	1	Junín de los Andes	123	-39.94931	-71.07543	403
+jwnyn ډy lws ands	1	Junín de los Andes	123	-39.94931	-71.07543	403
+jwo	1	Chungju	1673	36.97666	127.9287	532
+jwrj sˌar	1	George Town	403	23.51616	-75.78665	386
+jwrjtawn chatam kanty jwrjya	1	Georgetown	3632	31.88461	-85.10743	299	Quitman County
+jwsې sy paz	1	José C. Paz	114	-34.51541	-58.76813	536
+jwsے sy paz	1	José C. Paz	114	-34.51541	-58.76813	536
+jwyګalpa	1	Juigalpa	2393	12.10591	-85.36549	470
+jwzې ډy san martn	1	José de San Martín	136	-44.05139	-70.46955	317
+jwzے ڈے san marٹn	1	José de San Martín	136	-44.05139	-70.46955	317
+jwہr	1	Jawhar	3220	2.78087	45.50048	467
+jxa	1	Jixi	638	45.29322	130.96217	561
+jxn	1	Jackson	3644	42.24587	-84.40135	452
+jxs	1	Jiaxing	629	30.7522	120.75	607
+jyangju shehiri	1	Zhangzhou	626	24.51333	117.65556	577
+jydatchiv	1	Zhydachiv	3590	49.3832	24.13918	402
+jydbaek	1	Jübek	756	54.55709	9.39773	341
+jyderup	0	Jyderup	767	55.83689	11.55333	363	Odsherred Kommune
+	0	Jyderup	767	55.66399	11.42029	363	Holbæk Kommune
+jyekundo	1	Yushu	612	33.00118	97.00893	515
+jyfat br	1	Giv'ot Bar	1334	31.3565	34.75525	313
+jyftaym	1	Givatayim	1336	32.07225	34.81253	478
+jygeva	1	Jõgeva	908	58.74667	26.39389	381
+jygeva osh	1	Jõgeva	908	58.74667	26.39389	381
+jygwnwftsے	1	Jegunovce	2025	42.07243	21.12314	386
+jyjw sˌar	1	Jeju City	1679	33.50972	126.52194	569
+jyjw sٹy	1	Jeju City	1679	33.50972	126.52194	569
+jykbabad pakstan	1	Jacobabad	2566	28.28187	68.43761	534
+jykhvi	1	Jõhvi	904	59.35917	27.42111	401
+jylajyr	1	Zilair	2800	52.23287	57.44175	377
+jylanly	1	Yylanly	3415	41.83333	59.65	456
+jyllinge	0	Jyllinge	767	55.75295	12.10315	404
+jymz ٹawn synٹ ہlyna	1	Jamestown	2959	-15.92488	-5.71816	311
+jynchynګ	1	Jincheng	3553	24.43415	118.31712	457
+jynrsڈwrf	1	Jennersdorf	146	46.93848	16.14158	338
+jyr	1	Jīroft	1439	28.67806	57.74056	512
+jyskyjaervi	1	Yushkozero	2820	64.7505	32.10756	312
+jyskyjarvi	1	Yushkozero	2820	64.7505	32.10756	312
+jysynchے	1	Jesenice	3117	46.4324	14.06232	412
+jytkavitchy	1	Žytkavičy	457	52.2168	27.8561	420
+jytomyr	1	Zhytomyr	3605	50.26235	28.67913	542
+jyv	1	Jyväskylä	993	62.24147	25.72088	517
+jyvaeskylae	0	Jyväskylä	993	62.24147	25.72088	517
+jyvaeskylae linn	1	Jyväskylä	993	62.24147	25.72088	517
+jyvaskyla	0	Jyväskylä	993	62.24147	25.72088	517
+jyvaskyla linn	1	Jyväskylä	993	62.24147	25.72088	517
+jyڪb abad	1	Jacobabad	2566	28.28187	68.43761	534
+jzwor	1	Izvoarele Sucevei	2734	47.75	25.18333	336
+jzyrہ ky bndrgaہ	1	Island Harbour	65	18.25601	-63.0102	100
+jɛma	1	Diéma	2093	14.54	-9.1921	449
+jɛnɛ	1	Djenné	2092	13.90608	-4.55332	461
+jɛʁɛɡnɑˈdzɔɾ	1	Yeghegnadzor	82	39.7644	45.33268	386
+jɛˈlɛɲa ˈɡura	1	Jelenia Góra	2582	50.89973	15.72899	489
+jہlawa	1	Jihlava	739	49.3961	15.59124	470
+jەzayyr	1	Algiers	817	36.73225	3.08746	667
+k bang	0	K Bang	3755	14.14453	108.59908	100
+k bay	1	Marine Corps Base Hawaii - MCBH	3667	21.44336	-157.74981	398
+k i saver ehjr fors bejs	1	K. I. Sawyer Air Force Base	3644	46.33207	-87.36566	342
+k i sawyer air force base	0	K. I. Sawyer Air Force Base	3644	46.33207	-87.36566	342
+k i sawyer air force base cdp	1	K. I. Sawyer Air Force Base	3644	46.33207	-87.36566	342
+k i sawyer air force base census designated place	1	K. I. Sawyer Air Force Base	3644	46.33207	-87.36566	342
+k madapur	1	Karaivalimādappūr	1363	11.06753	77.15934	375
+k town	1	Kaiserslautern	749	49.443	7.77161	499
+	1	Kaneohe	3667	21.39994	-157.79895	454
+ka baes	1	Gabès	3419	33.88146	10.0982	504
+ka bang	0	Ka Bang	3365	6.41536	101.05456	100
+ka bok su chhi	1	Jiamusi	638	46.79711	130.31118	574
+ka chun	1	Kaqun	611	37.97806	76.86722	427
+ka dang	0	Ka Dăng	3766	15.8807	107.80847	320
+ka don	0	Ka Don	2102	16.61871	95.91503	301
+ka erh mu	1	Golmud	612	36.40672	94.90061	100
+ka hai	1	Gahai	613	34.25914	102.3681	372
+ka heng chhi	1	Jiaxing	629	30.7522	120.75	607
+ka huku	1	Kahuku	3667	21.68048	-157.95237	342
+ka iok koan chhi	1	Jiayuguan	613	39.81121	98.28618	537
+ka khem	1	Kaa-Khem	2848	51.69435	94.57021	402
+ka ko li ko	1	Ruoqiang	611	39.0197	88.16629	399
+	1	Qaghiliq	611	37.88256	77.41255	100
+ka la chin chi	1	Jinshan	636	41.91667	118.66667	100	Chifeng Shi
+ka la ka shih	1	Qaraqash	611	37.27246	79.73438	482
+ka la pau	1	Kapho	3364	6.55968	101.53426	100
+ka la sha erh	1	Yanqi	611	42.06321	86.57185	450
+ka leng	1	Kallang	2950	1.33333	103.86667	471
+ka li htaw	0	Ka Li Htaw	2102	16.77868	95.99299	353
+ka li htaw east	0	Ka Li Htaw East	2102	17.14627	96.22474	314
+ka li htaw west	0	Ka Li Htaw West	2102	17.13744	96.21996	310
+ka lok	0	Ka Lok	2102	16.67381	95.92348	371
+ka lu	1	Jiding	609	29.36667	88.25	100
+ka lung court	0	Ka Lung Court	1201	22.24948	114.13869	359
+ka ma lan	1	Yilan	3551	24.757	121.753	497
+ka mahonisi	0	Ka-Mahonisi	3845	-23.05613	30.63581	365
+ka mar ka loke	0	Ka Mar Ka Loke	2102	16.55016	96.41383	367
+ka mau	1	Cà Mau	3749	9.17682	105.15242	535
+ka maው	1	Cà Mau	3749	9.17682	105.15242	535
+ka mhinga	0	Ka-Mhinga	3845	-22.7577	30.89983	410
+ka mu pa tsung	1	Kambaxoi	609	28.3	88.53333	100
+ka na ta se ke	1	Norfolk	3645	44.80089	-74.99103	313
+ka no wa ya	1	Elbridge	3645	43.03451	-76.44799	302
+ka nyin kone	0	Ka Nyin Kone	2102	16.33719	96.12515	358
+ka nyin ngu	1	Kan Yin Ngu	2102	16.61519	95.92787	325
+ka pa sung tu	1	Gabasumdo	612	35.2589	100.54994	100
+ka pai ta la	1	Qabqa	612	36.28139	100.61306	467
+ka pin gyi	0	Ka Pin Gyi	2102	16.61408	95.83121	358
+ka pu ka	1	Qabqa	612	36.28139	100.61306	467
+ka rorn	1	Ban Karon	3317	7.84769	98.2985	385
+ka shih	1	Kashgar	611	39.46718	75.98675	570
+ka shing fu	1	Jiaxing	629	30.7522	120.75	607
+ka ting	1	Shanghai	628	31.22222	121.45806	740
+ka to	1	Gartog	609	29.68451	98.59473	100
+ka tung chieh	1	Gudong	610	25.34165	98.48297	466
+ka wai chuen	0	Ka Wai Chuen	1207	22.30791	114.18648	382
+ka xihosana	0	Ka-Xihosana	3845	-23.16436	30.58221	349
+ka yan do ros sa	1	Glens Falls	3645	43.30952	-73.64401	416
+kaa	1	Kasama	3852	-10.21289	31.18084	525
+kaa chem	1	Kaa-Khem	2848	51.69435	94.57021	402
+kaa chiem	1	Kaa-Khem	2848	51.69435	94.57021	402
+kaa hem	1	Kaa-Khem	2848	51.69435	94.57021	402
+kaa khem	0	Kaa-Khem	2848	51.69435	94.57021	402
+kaa xem	1	Kaa-Khem	2848	51.69435	94.57021	402
+kaaawa	0	Ka‘a‘awa	3667	21.55445	-157.85103	314
+kaabiyya	1	Ka‘abiyya-Tabbash-H̱ajajra	1331	32.74952	35.18368	374
+kaabiyya tabbash hajajra	0	Ka‘abiyya-Tabbash-H̱ajajra	1331	32.74952	35.18368	374
+kaabiyye tabbash hajajre	1	Ka‘abiyya-Tabbash-H̱ajajra	1331	32.74952	35.18368	374
+kaabo	0	Kaabo	567	7.61268	-5.43768	305
+kaabong	0	Kaabong	3613	3.48361	34.14917	100
+kaade	0	Kaadé	565	6.56928	-7.71427	395
+kaaden	1	Kadaň	738	50.38333	13.26667	426
+kaadringtin	1	Codrington	54	17.6394	-61.82437	313
+kaakcha	1	Kaka	3413	37.34821	59.61431	452
+kaakhka	1	Kaka	3413	37.34821	59.61431	452
+kaakinmaa	0	Kaakinmaa	984	61.49435	23.74786	317
+kaakko	2	Hervanta kaakko	984	61.44576	23.86724	298
+kaakkuri	0	Kaakkuri	981	64.96038	25.53049	352
+kaakupe	1	Caacupé	2717	-25.38575	-57.14217	475
+kaala	1	Caála	107	-12.8525	15.56056	511
+kaala gomen	0	Kaala-Gomén	2342	-20.66667	164.4	328
+kaale	1	Caála	107	-12.8525	15.56056	511
+kaalhei	1	Kaalheide	2418	50.86505	6.03643	345
+kaalheide	0	Kaalheide	2418	50.86505	6.03643	345
+kaama	1	Cahama	106	-16.28556	14.30962	485
+kaambooni	0	Kaambooni	3223	-1.63772	41.5866	490
+kaampuu	1	San Bernardino	3656	34.10834	-117.28977	533
+kaan	1	Cahagnes	1023	49.06631	-0.76869	305
+kaanapali	0	Kā‘anapali	3667	20.92881	-156.69422	302
+kaanapali landing	0	Kaanapali Landing	3667	20.9309	-156.68778	329
+kaandakali	1	Kandaklī	1427	36.5736	61.0557	318
+kaankro	1	Kahankro	573	6.57647	-5.08493	350
+kaapstad	1	Cape Town	3842	-33.92584	18.42322	668
+kaapsted	1	Cape Town	3842	-33.92584	18.42322	668
+kaarela	0	Kaarela	989	60.25174	24.88111	412
+kaarila	0	Kaarila	984	61.502	23.657	287
+kaarina	0	Kaarina	987	60.40724	22.36904	456
+kaarlahti	1	Kuznechnoye	2826	61.1153	29.87535	367
+kaarlakhti	1	Kuznechnoye	2826	61.1153	29.87535	367
+kaarosta	1	Lomonosov	2778	59.90612	29.77253	463
+kaarst	0	Kaarst	751	51.22929	6.61883	462
+kaartinkaupunki	0	Kaartinkaupunki	989	60.16501	24.94692	282
+kaas	1	Kås	766	57.19774	9.67173	330
+kaasan	1	Kazan	2811	55.78874	49.12214	609
+kaasapa	1	Caazapá	2706	-26.1966	-56.36786	438
+kaasch	1	Kaarst	751	51.22929	6.61883	462
+kaasj	1	Kaarst	751	51.22929	6.61883	462
+kaavi	0	Kaavi	994	62.98333	28.5	341
+kaavi vald	1	Kaavi	994	62.98333	28.5	341
+kaazapa	1	Caazapá	2706	-26.1966	-56.36786	438
+kab	0	Kāb	1376	25.38921	84.78945	401
+	1	Kariba	3866	-16.51667	28.8	444
+	1	Cobb	3656	38.82213	-122.72305	325
+kab town	1	Cape Town	3842	-33.92584	18.42322	668
+kaba	0	Kaba	1272	47.35	21.28333	381
+	0	Kaba	613	33.98035	103.49484	336
+	1	Kangaba	2094	11.93333	-8.41667	424
+	1	Habahe	611	48.05841	86.41629	100
+kaba tala	1	Qabqa	612	36.28139	100.61306	467
+kaba talen	1	Qabqa	612	36.28139	100.61306	467
+kabac	0	Kabac	2550	11.2353	123.6979	362
+kabacan	0	Kabacan	2554	7.10667	124.82917	450
+kabadbaran	1	Cabadbaran	2561	9.12261	125.53549	449
+kabadian	1	Qubodiyon	3391	37.40973	68.18644	100
+kabadiangan	1	Cabodiongan	2546	12.6643	125.0456	348
+kabadjuz	1	Kabadüz	3511	40.86096	37.8847	356
+kabaduez	0	Kabadüz	3511	40.86096	37.8847	356
+kabaduz	0	Kabadüz	3511	40.86096	37.8847	356
+kabae	1	Ka Bang	3365	6.41536	101.05456	100
+kabahaydar	0	Kabahaydar	3486	37.31338	39.00995	100	37.31° N 39.01° E
+	0	Kabahaydar	3486	37.4	39.08333	100	37.40° N 39.08° E
+kabaish	1	Al Jabāyish	1403	30.96588	47.00196	100
+kabak	1	Kabac	2550	11.2353	123.6979	362
+	1	Kabakovo	2800	54.5369	56.1517	349
+kabakan	1	Kabacan	2554	7.10667	124.82917	450
+kabakca	0	Kabakça	3503	41.23192	28.3702	326
+kabakouma	0	Kabakouma	565	7.72119	-7.68693	357
+kabakovo	0	Kabakovo	2800	54.5369	56.1517	349
+kabakovsk	1	Serov	2825	59.59737	60.58608	499
+kabakowo	1	Kabakovo	2800	54.5369	56.1517	349
+kabakum	0	Kabakum	3454	39.13115	26.8875	326
+kabal	0	Kabal	2565	34.79176	72.28451	512
+kabala	0	Kabala	3183	9.58893	-11.55256	425
+	0	Kabala	2100	12.52589	-8.02825	408
+	0	Kabala	3465	37.35045	40.80287	397
+	1	Qabala	201	40.98139	47.84583	407
+kabalantian	0	Kabalantian	2552	8.37083	124.3275	351
+kabalawan	1	Cabalawan	2550	10.74139	123.9525	346
+kabale	0	Kabale	3615	-1.24857	29.98993	473
+kabalen	0	Kabalen	2554	6.31944	125.01056	369
+kabali	0	Kabalı	3524	41.85211	35.06249	100
+kaballa	1	Kavála	1134	40.93959	24.40687	473
+	1	Kabala	3183	9.58893	-11.55256	425
+kabalo	0	Kabalo	487	-6.05255	26.9143	491
+kabanak e vilagren	1	Cabanac-et-Villagrains	1015	44.6	-0.55	319
+kabanak e villagren	1	Cabanac-et-Villagrains	1015	44.6	-0.55	319
+kabanak eh villagren	1	Cabanac-et-Villagrains	1015	44.6	-0.55	319
+kabanatuan	1	Cabanatuan City	2549	15.48586	120.96648	554
+kabandjahe	1	Kabanjahe	1289	3.1001	98.4908	487
+kabane	1	Krasnorichenske	3597	49.21909	38.20965	373
+kabang	1	Ka Bang	3365	6.41536	101.05456	100
+kabanga	0	Kabanga	3575	-2.63861	30.46778	429
+kabangbe	0	Kabangbe	574	10.14279	-7.55359	323
+kabangoue	1	Kabangbe	574	10.14279	-7.55359	323
+kabaniljas del kampo	1	Cabanillas del Campo	951	40.63376	-3.22937	386
+kabanjahe	0	Kabanjahe	1289	3.1001	98.4908	487
+kabanje	1	Krasnorichenske	3597	49.21909	38.20965	373
+kabankalan	0	Kabankalan	2547	9.9839	122.81423	532
+kabanne	1	Krasnorichenske	3597	49.21909	38.20965	373
+kabannie	1	Krasnorichenske	3597	49.21909	38.20965	373
+kabannye	1	Krasnorichenske	3597	49.21909	38.20965	373
+kabanova	1	Kabanovo	2788	55.74815	38.93511	437
+kabanovo	0	Kabanovo	2788	55.74815	38.93511	437
+	1	Kabakovo	2800	54.5369	56.1517	349
+kabansk	0	Kabansk	2849	52.05227	106.65485	380
+kabanskoye	1	Krasnorichenske	3597	49.21909	38.20965	373
+kabanye	1	Krasnorichenske	3597	49.21909	38.20965	373
+kabardinka	0	Kabardinka	2821	44.65202	37.93661	387
+kabardinskaya	1	Kabardinka	2821	44.65202	37.93661	387
+kabardinskiy poselok	1	Kabardinka	2821	44.65202	37.93661	387
+kabare	0	Kabare	483	-2.49682	28.79081	457
+	0	Kabare	1302	-0.0149	130.8322	100
+	1	Cabaret	1261	18.73582	-72.41929	360
+kabarei	1	Kabare	1302	-0.0149	130.8322	100
+kabarel	1	Kabare	1302	-0.0149	130.8322	100
+kabarete	1	Cabarete	788	19.74982	-70.40829	361
+kabario	1	Cabariot	1015	45.92553	-0.85743	307
+kabarjo	1	Cabariot	1015	45.92553	-0.85743	307
+kabarnet	0	Kabarnet	1595	0.49194	35.74303	439
+kabaro	1	Cabariot	1015	45.92553	-0.85743	307
+kabarole	1	Fort Portal	3615	0.66174	30.2748	478
+kabasakal	0	Kabasakal	3453	37.05756	35.22642	321
+kabasalan	0	Kabasalan	2551	7.06667	124.65	334	7.07° N 124.65° E
+	0	Kabasalan	2551	7.79722	122.765	100	7.80° N 122.77° E
+kabasilas	1	Kavásila	1125	37.87581	21.26422	309
+kabatabandha	0	Kabatabandha	1387	20.87566	86.02498	361
+kabatas	0	Kabataş	3511	40.75	37.45	396
+kabati	1	Kavati	1593	-1.23403	37.91571	339
+kabatoan	1	Cabatuan	2546	12.5228	125.2202	338
+kabaty	0	Kabaty	2572	52.13012	21.08148	418
+kabaw	0	Kābāw	1882	31.84724	11.33055	389
+kabayakan	1	Kebayakan	1290	4.6408	96.8538	100
+kabayan	0	Kabayan	2560	16.62388	120.83994	100
+kabayish	1	Al Jabāyish	1403	30.96588	47.00196	100
+kabaz	1	Jebha	1894	35.20549	-4.66524	361
+kabazon	1	Cabazon	3656	33.91752	-116.78724	341
+kabba	0	Kabba	2387	7.82719	6.07502	470
+kabbasin	0	Kabbasin	3273	36.43274	37.56857	471
+kabberi	1	Kabri	1331	33.02122	35.14968	303
+kabe	1	Ka Bang	3365	6.41536	101.05456	100
+kabe khalaf moslem	1	Khalaf-e Mosallam	1417	32.1171	48.24232	330
+kabe urbe	1	Cape Town	3842	-33.92584	18.42322	668
+kabedelu	1	Cabedelo	359	-6.98111	-34.83389	484
+kabehoa	0	Kabéhoa	570	6.19945	-6.23053	332
+kabelvaag	1	Kabelvåg	2427	68.21066	14.47554	336
+kabelvag	0	Kabelvåg	2427	68.21066	14.47554	336
+kabelvog	1	Kabelvåg	2427	68.21066	14.47554	336
+kabenda	1	Cabinda	103	-5.56198	12.19476	574
+kabeoa	1	Kabéhoa	570	6.19945	-6.23053	332
+kaberamaido	0	Kaberamaido	3616	1.73889	33.15944	100
+kaberdinka	1	Kabardinka	2821	44.65202	37.93661	387
+kabesa de toro	1	Cabeza de Toro	2274	15.93698	-93.78256	353
+kabesa del buehj	1	Cabeza del Buey	948	38.72227	-5.21946	375
+kabesa del buej	1	Cabeza del Buey	948	38.72227	-5.21946	375
+kabesas	1	Cabezas	2271	19.37167	-96.38278	379
+kabesejrash di bashtu	1	Cabeceiras de Basto	2682	41.51431	-7.98942	422
+kabesera de indikhenas	1	Cabecera de Indígenas	2269	19.37069	-100.13939	302
+kabeson de la sal	1	Cabezón de la Sal	957	43.30824	-4.23571	391
+kabeson de la serra	1	Cabezón de la Sierra	959	41.93434	-3.24153	187
+kabeson de la siera	1	Cabezón de la Sierra	959	41.93434	-3.24153	187
+kabeson de lebana	1	Cabezón de Liébana	957	43.13437	-4.5763	100
+kabestani	1	Cabestany	1027	42.68141	2.9409	396
+kabevli	1	Arsuz	3466	36.41305	35.89033	504
+kabeya	1	Kabeya-Kamwanga	491	-5.9988	23.25386	464
+kabeya kamwanga	0	Kabeya-Kamwanga	491	-5.9988	23.25386	464
+kabeza del bej	1	Cabeza del Buey	948	38.72227	-5.21946	375
+kabil	1	Kabul	38	34.52813	69.17233	695
+kabilao	1	Cabilao	2547	11.5396	123.1436	343
+kabilaoan	1	Cabilauan	2547	10.89222	122.65917	341
+	1	Kabilauan	2547	10.861	122.5734	332
+kabilauan	0	Kabilauan	2547	10.861	122.5734	332
+	1	Cabilauan	2547	10.89222	122.65917	341
+kabilcevaz	1	Sason	3462	38.32767	41.41377	406
+kabilcoz	1	Sason	3462	38.32767	41.41377	406
+kabilcuz	1	Sason	3462	38.32767	41.41377	406
+kabilpor	0	Kabilpor	1378	20.95078	72.9583	420
+kabimas	1	Cabimas	3726	10.39907	-71.45206	555
+kabimasas	1	Cabimas	3726	10.39907	-71.45206	555
+kabin	1	Beşiri	3462	37.91573	41.2865	398
+kabin buri	0	Kabin Buri	3385	13.95133	101.71739	515
+kabin dzhon	1	Cabin John	3626	38.97539	-77.15803	336
+kabin dzhons	1	Cabin John	3626	38.97539	-77.15803	336
+kabin dzon	1	Cabin John	3626	38.97539	-77.15803	336
+kabinda	0	Kabinda	488	-6.13791	24.48179	534
+	1	Cabinda	103	-5.56198	12.19476	574
+kabintili	1	Cabinteely	1329	53.26973	-6.16058	400
+kabintilis	1	Cabinteely	1329	53.26973	-6.16058	400
+kabir	0	Kabir	2819	41.55952	48.04706	316
+	0	Kabir	1296	-8.2545	124.2145	100
+	2	Abū Kabīr	924	30.72508	31.67148	519
+	2	At Tall al Kabīr	924	30.54323	31.78504	467
+	2	Gol Tappeh Kabīr	1418	35.48722	51.565	404
+	2	Mubārak al Kabīr	1692	29.18979	48.08716	100
+kabirah	2	‘Abasān al Kabīrah	2668	31.31913	34.34005	426
+kabiramaido	1	Kaberamaido	3616	1.73889	33.15944	100
+kabiran	1	Malinau	1315	3.58855	116.62391	441
+kabire	1	Cabiri	98	-8.92211	13.65878	100
+kabiri	1	Kabri	1331	33.02122	35.14968	303
+	1	Cabiri	98	-8.92211	13.65878	100
+kabirwala	0	Kabirwala	2564	30.40472	71.86269	496
+kabis	1	Gabès	3419	33.88146	10.0982	504
+kabito	1	Kaibito	3655	36.59722	-111.07431	319
+kabkabiyah	0	Kabkābīyah	2918	13.65	24.08333	463
+kabkabiyya	1	Kabkābīyah	2918	13.65	24.08333	463
+kabkan	2	Chāh Kabkān	1441	27.709	52.6167	333
+kablalan	0	Kablalan	2554	5.77972	125.19778	343
+kablen	1	Kabalen	2554	6.31944	125.01056	369
+kablon	1	Kabalen	2554	6.31944	125.01056	369
+kabndہ	1	Cabinda	103	-5.56198	12.19476	574
+kabnur	0	Kabnur	1369	16.70166	74.43952	458
+kabo	0	Kabo	521	7.69937	18.62903	421
+	0	Kabo	2360	11.85606	8.1702	100
+kabo de santo agostinjo	1	Cabo de Santo Agostinho	360	-8.28773	-35.02925	534
+kabo negro	1	Cap Negro II	1894	35.6597	-5.28525	400
+kabo rokho	1	Cabo Rojo	2610	18.08663	-67.14573	404
+kabo san lukas	1	Cabo San Lucas	2297	22.89088	-109.91238	531
+	1	San Lucas	2294	18.59114	-100.78467	349
+kabo sanlukasa	1	Cabo San Lucas	2297	22.89088	-109.91238	531
+kabodiyen	1	Qubodiyon	3391	37.40973	68.18644	100
+kabodiyon	1	Qubodiyon	3391	37.40973	68.18644	100
+kaboel	1	Kabul	38	34.52813	69.17233	695
+	1	Kābūl	1331	32.86856	35.21171	410
+kaboka	1	Kahoka	3634	40.42032	-91.71961	331
+kaboko	1	Koboko	3613	3.41364	30.95994	481
+kabol	1	Kabul	38	34.52813	69.17233	695
+	1	Kovilj	2776	45.23422	20.02327	372
+kabold	1	Kobersdorf	146	47.59572	16.39173	307
+kabolokoro	0	Kabolokoro	571	9.45252	-5.97851	305
+kabompo	0	Kabompo	3853	-13.59268	24.20081	418
+kaboodrahang	1	Kabūdarāhang	1433	35.20924	48.72341	428
+kaboro	0	Kaboro	520	6.96953	17.52837	347
+kabot	1	Cabot	3630	34.97453	-92.01653	441
+kaboul	1	Kabul	38	34.52813	69.17233	695
+kaboynan	1	Kabuynan	2546	11.08056	125.02472	341
+kabra	1	Cabra	947	37.47249	-4.44206	433
+kabradahare	1	Kebri Dahar	966	6.74	44.27806	466
+kabrai	0	Kabrāi	1366	25.40281	79.9997	439
+kabral	1	Kabrāi	1366	25.40281	79.9997	439
+kabrankro	0	Kabrankro	568	6.71393	-3.75982	319
+kabrekhas del kampo	1	Cabrejas del Campo	959	41.68096	-2.26964	194
+kabreton	1	Capbreton	1015	43.64238	-1.43123	387
+kabreuva	1	Cabreúva	373	-23.3075	-47.13278	467
+kabri	0	Kabri	1372	29.42784	76.93965	385
+	0	Kabri	1331	33.02122	35.14968	303
+	1	Cabris	1026	43.65617	6.87358	319
+kabri dar	1	Kebri Dahar	966	6.74	44.27806	466
+kabri i israel	1	Kabri	1331	33.02122	35.14968	303
+kabrie	1	Cabriès	1026	43.44127	5.37884	391
+kabries	1	Cabriès	1026	43.44127	5.37884	391
+kabrije	1	Cabriès	1026	43.44127	5.37884	391
+kabrio	1	Kopor’ye	2826	59.70633	29.042	318
+kabris	1	Cabris	1026	43.65617	6.87358	319
+kabrita	1	Kabri	1331	33.02122	35.14968	303
+kabritah	1	Kabri	1331	33.02122	35.14968	303
+kabu friu	1	Cabo Frio	377	-22.88717	-42.02622	538
+kabud rahang	1	Kabūdarāhang	1433	35.20924	48.72341	428
+kabudarahang	0	Kabūdarāhang	1433	35.20924	48.72341	428
+kabudare	1	Cabudare	3727	10.02658	-69.26203	501
+kabue	1	Kabwe	3857	-14.4469	28.44644	546
+kabugao	0	Kabugao	2560	18.01698	121.18173	337
+	1	Cabugao	2548	17.7931	120.4578	384
+kabujao	1	Cabuyao	2557	14.2726	121.1262	549
+kabuka	1	Kafukamura	1551	45.30212	141.04122	340
+kabukarudi	0	Kabukarudi	1296	-9.7246	119.3596	100
+kabukicho	0	Kabukicho	1528	35.6946	139.70228	306
+kabul	0	Kabul	38	34.52813	69.17233	695
+	0	Kābūl	1331	32.86856	35.21171	410
+	1	Cabool	3634	37.12394	-92.10127	333
+kabul i israel	1	Kābūl	1331	32.86856	35.21171	410
+kabula	1	Kabul	38	34.52813	69.17233	695
+kabulas	1	Kabul	38	34.52813	69.17233	695
+kabuli	1	Kabul	38	34.52813	69.17233	695
+kabulo	1	Kabul	38	34.52813	69.17233	695
+kabulohan	0	Kabulohan	2552	8.04333	125.27667	342
+kabulusan	0	Kabulusan	2557	14.3615	121.4004	358
+kabumba	1	Katumba	3562	-9.23333	33.61667	504
+kabungahan	0	Kabungahan	2550	10.51667	123.98333	336
+kabupaten cianjur	1	Cianjur	1297	-6.82222	107.13944	524
+kabupaten de cianjur	1	Cianjur	1297	-6.82222	107.13944	524
+kabupaten jombang	1	Jombang	1291	-7.54595	112.23307	510
+kabupaten klaten	1	Klaten	1295	-7.70583	110.60639	510
+kabupaten lumajang	1	Lumajang	1291	-8.1335	113.2248	509
+kabupaten malang	1	Malang	1291	-7.9797	112.6304	595
+kabupaten manokwari	1	Manokwari	1299	-0.86291	134.06402	512
+kabupaten poso	1	Palu	1312	-0.90833	119.87083	559
+kabupaten serang	1	Serang	1322	-6.11528	106.15417	587
+kabur	1	Cabourg	1023	49.2911	-0.1133	357
+kabura	1	Kabul	38	34.52813	69.17233	695
+	1	Cabourg	1023	49.2911	-0.1133	357
+kaburbo	1	Cape Town	3842	-33.92584	18.42322	668
+kaburchak	1	Michurinskoye	3586	45.0743	34.70672	287
+kaburon	0	Kaburon	1322	-6.2875	106.1267	100
+kabutarahang	1	Kabūdarāhang	1433	35.20924	48.72341	428
+kabuynan	0	Kabuynan	2546	11.08056	125.02472	341
+kabuyta	1	Kapoeta	3242	4.77222	33.59139	385
+kabve	1	Kabwe	3857	-14.4469	28.44644	546
+kabveh	1	Kabwe	3857	-14.4469	28.44644	546
+kabwe	0	Kabwe	3857	-14.4469	28.44644	546
+kabwl	1	Cabool	3634	37.12394	-92.10127	333
+kabylehcka paljana	1	Kobyletska Polyana	3599	48.06085	24.0719	354
+kabylin	1	Kobylin	2584	51.71645	17.22682	350
+kabylnik	1	Narach	456	54.9102	26.708	353	54.91° N 26.71° E
+kac	0	Kać	2776	45.30407	19.94299	404
+	1	Al Qāmishlī	3272	37.05215	41.23142	527
+kacagan	1	Lernavan	92	40.7882	44.16024	321
+kacanik	0	Kačanik	3796	42.23194	21.25944	399
+kacanikas	1	Kačanik	3796	42.23194	21.25944	399
+kacaniku	1	Kačanik	3796	42.23194	21.25944	399
+kacaran	1	Kajaran	84	39.15091	46.15673	381
+kacca	1	Xagħra	2172	36.05003	14.26421	357
+kaccisi	1	Kachīsī	967	9.6	37.83333	436
+kacem	2	Sidi Kacem	1903	34.22149	-5.70775	492
+kacenelnbogen	1	Katzenelnbogen	749	50.26745	7.97322	335
+kach	1	Cache	3638	34.62952	-98.62867	347
+kacha	0	Kacha	3612	44.77635	33.54387	363
+	1	Xagħra	2172	36.05003	14.26421	357
+kachagan	1	Lernavan	92	40.7882	44.16024	321
+kachamarka	1	Cajamarca	2496	-7.16378	-78.50027	530
+kachan	1	Kāshān	1428	34.00228	51.43879	548
+	1	Novonikolayevka	3586	45.30855	36.05749	307
+kachan besh kuju	1	Novonikolayevka	3586	45.30855	36.05749	307
+kachanik	1	Kačanik	3796	42.23194	21.25944	399
+kachar	1	Qashar	1712	53.36799	62.86839	401
+kache	1	Cache	3638	34.62952	-98.62867	347
+kachehtok	1	Kochetok	3598	49.88005	36.73723	354
+kachek	1	Qionghai	618	19.2425	110.46417	572
+kachfe	1	Ra’s al Khashūfah	3271	34.82653	36.05167	100
+kachgar	1	Kashgar	611	39.46718	75.98675	570
+kachhar	2	Dumar Kachhar	1377	23.16874	82.11128	398
+kachhwa	0	Kachhwa	1366	25.20615	82.71442	419
+kachi	1	Kōchi	1538	34.70009	138.93739	386
+	1	Gachī	1441	29.49721	52.56251	335
+	1	Cachi	134	-25.12083	-66.1627	334
+kachia	0	Kachia	2356	9.87342	7.95407	449
+kachidoki	0	Kachidoki	1528	35.65775	139.77489	413
+kachigam	1	Khali Kachigam	1392	20.38333	72.86667	427
+kachina viladzh	1	Kachina Village	3655	35.09696	-111.69266	342
+kachina viledzh	1	Kachina Village	3655	35.09696	-111.69266	342
+kachina vilidz	1	Kachina Village	3655	35.09696	-111.69266	342
+kachina village	0	Kachina Village	3655	35.09696	-111.69266	342
+kachine	1	Kashin	2777	57.35918	37.60806	422
+kachira	1	Kashira	2788	54.84763	38.18214	460
+kachirski	1	Terengköl	1713	53.06649	76.10489	395
+kachirskiy	1	Terengköl	1713	53.06649	76.10489	395
+kachiry	1	Terengköl	1713	53.06649	76.10489	395
+kachisi	0	Kachīsī	967	9.6	37.83333	436
+kachisie	1	Kachīsī	967	9.6	37.83333	436
+kachka	2	Ust’-Kachka	2783	58.0038	55.6721	362
+kachkanar	0	Kachkanar	2825	58.7002	59.4839	464
+kachoeirinja	1	Cachoeirinha	380	-29.95111	-51.09389	515
+	1	Cachoeirinha	373	-23.45442	-46.66209	486
+kachouta	1	Kahuta	2564	33.59183	73.38736	435
+kachovka	1	Kakhovka	3610	46.81601	33.47862	456
+kachowka	1	Kakhovka	3610	46.81601	33.47862	456
+kachramanmaras	1	Kahramanmaraş	3481	37.5847	36.92641	559
+kachramanmarasas	1	Kahramanmaraş	3481	37.5847	36.92641	559
+kachrapara	1	Kānchrāpāra	1385	22.95998	88.42849	514
+kachrauli	0	Kachrauli	1372	29.45844	76.94864	373
+kachtem	0	Kachtem	255	50.93341	3.19425	352
+kachtya	1	San Felipe Pueblo	3657	35.43392	-106.44669	338
+kachug	0	Kachug	2844	53.96227	105.88592	384
+kachuga	1	Kachug	2844	53.96227	105.88592	384
+kachujan gaon	0	Kachujan Gaon	1386	27.49783	95.36386	351
+kachuni	1	Kačuni	234	44.06433	17.93894	370
+kachurga	1	Kachug	2844	53.96227	105.88592	384
+kachuta	1	Kahuta	2564	33.59183	73.38736	435
+kacice	0	Kačice	731	50.16261	13.98815	309
+	1	Kaczyce	2579	49.82752	18.59161	349
+kacikˌyҭ	1	Vladimirovka	1053	42.88903	41.23043	323
+kacina	1	Katsina	2358	12.99082	7.60177	583
+kacinar	0	Kaçinar	77	41.89333	19.89861	100
+kacinari	1	Kaçinar	77	41.89333	19.89861	100
+kacis	1	Cazis	544	46.7194	9.43271	322
+kacjubynskeh	1	Kotsyubynske	3606	50.48836	30.32957	425
+kack	1	Wielki Kack	2581	54.46754	18.4881	400
+kack wielki	1	Wielki Kack	2581	54.46754	18.4881	400
+kackhi	1	K’atskhi	1051	42.28388	43.20872	330
+kackhite	1	Katzhütte	744	50.55191	11.05293	335
+kackhjutte	1	Katzhütte	744	50.55191	11.05293	335
+kackill	1	Catskill	3645	42.21731	-73.86457	359
+kaco	1	Kacha	3612	44.77635	33.54387	363
+kacoukro	0	Kacoukro	568	5.29605	-3.37752	402
+kacrin	1	Katzrin	1337	32.99194	35.69139	385
+kacujama	1	Katsuyama	1519	36.06173	136.50101	443
+kacuni	0	Kačuni	234	44.06433	17.93894	370
+kacuragi	1	Katsuragi	1524	34.48562	135.69698	457
+kacushika	1	Katsushika	1528	35.73333	139.85	566
+kacuta	1	Katsuta	1521	36.38333	140.53333	519
+kacuura	1	Katsuura	1544	35.14621	140.31507	423
+kacza	1	Kacha	3612	44.77635	33.54387	363
+kaczanow	1	Chocianów	2582	51.41867	15.90172	391
+kaczory	0	Kaczory	2584	53.10348	16.88169	347
+kaczyce	0	Kaczyce	2579	49.82752	18.59161	349
+kaczyce gorne	1	Kaczyce	2579	49.82752	18.59161	349
+kaczyka	1	Cacica	2734	47.63333	25.9	365
+kad	1	Kaduna	2356	10.52641	7.43879	627
+	1	Cade	3625	30.08742	-91.9054	324
+kada koy	1	Strazhitsa	274	43.23333	25.96667	376
+kadabou	1	Grand Berebi	569	4.65098	-6.9237	408
+kadabu	1	Grand Berebi	569	4.65098	-6.9237	408
+kadachira	0	Kadachira	1379	11.83695	75.44904	428
+kadagi	1	Cudahy	3656	33.96057	-118.18535	439
+kadahor	1	Çaykara	3508	40.74267	40.23175	416
+kadai	0	Kadai	1293	-4.8083	120.3423	100
+	1	Kadaya	2850	50.93214	119.29568	307
+kadai do	1	Hwadae	1666	40.83806	129.49694	483
+kadaiya	0	Kadaiya	1392	20.4645	72.85431	410
+kadaiyam	0	Kadaiyam	1363	8.82044	77.37291	374
+kadaiyanallur	1	Kadayanallur	1363	9.07277	77.34152	496
+kadaja	1	Kadaya	2850	50.93214	119.29568	307
+kadakavor	1	Kadakkavoor	1379	8.67921	76.76714	440
+kadakes	1	Cadaqués	964	42.28856	3.27706	346
+kadakhej	1	Cudahy	3656	33.96057	-118.18535	439
+	1	Cudahy	3647	42.95974	-87.86147	426
+kadakhi	1	Cudahy	3656	33.96057	-118.18535	439
+	1	Cudahy	3647	42.95974	-87.86147	426
+kadakkavoor	0	Kadakkavoor	1379	8.67921	76.76714	440
+kadakola	0	Kadakola	1370	12.19181	76.66571	381
+kadamakkudy	1	Kadamakudi	1379	10.06416	76.24565	421
+kadamakudi	0	Kadamakudi	1379	10.06416	76.24565	421
+kadambattur	1	Kadambuttūr	1363	13.09755	79.86227	405
+kadambatur	1	Kadambuttūr	1363	13.09755	79.86227	405
+kadambur	0	Kadambūr	1363	8.99739	77.86191	366
+kadambuttur	0	Kadambuttūr	1363	13.09755	79.86227	405
+kadamut	1	Çatkaya	3518	41.26667	36.23472	362
+kadan	0	Kadaň	738	50.38333	13.26667	426
+	1	Caden	1022	47.63147	-2.28776	318
+kadangilan	1	Kadingilan	2552	7.60111	124.90861	385
+kadannappalli	0	Kadannappalli	1379	12.09997	75.27616	402
+kadapa	0	Kadapa	1371	14.47995	78.82346	554
+kadaparai	0	Kadaparai	1363	10.99917	78.08231	398
+kadapawan	1	Kidapawan	2554	7.00833	125.08944	490
+kadarkut	0	Kadarkút	1281	46.23623	17.62014	344
+kadarta	1	Veszprém	1279	47.09327	17.91149	476
+kadarvogo	0	Kadarvogo	571	10.29083	-5.15972	335
+kadattur	0	Kadattūr	1363	12.0861	78.29257	406
+kadatur	1	Kadattūr	1363	12.0861	78.29257	406
+kadaura	0	Kadaura	1366	25.98537	79.83842	414
+kadawisdag	1	Clinton	3645	43.0484	-75.3785	328
+kaday	1	Kadaya	2850	50.93214	119.29568	307
+kadaya	0	Kadaya	2850	50.93214	119.29568	307
+kadaya pervaya	1	Kadaya	2850	50.93214	119.29568	307
+kadayal	0	Kadayal	1363	8.40834	77.26575	434
+kadayam	1	Kadaiyam	1363	8.82044	77.37291	374
+kadayanallur	0	Kadayanallur	1363	9.07277	77.34152	496
+kadazh	1	Kadoshkino	2784	54.02671	44.41745	368
+kaddadah	2	Umm Kaddadah	2918	13.60169	26.68759	404
+kaddhipuli	1	Gallipoli	1460	40.05594	17.99088	428
+kaddluhtt	1	Kandalaksha	2812	67.15123	32.41284	458
+kaddo	1	Caddo	3638	34.12676	-96.26332	302
+kaddo mills	1	Caddo Mills	3618	33.06567	-96.22776	317
+kaddour	2	Haj Kaddour	1899	33.82507	-5.42501	385
+	2	Ksar Kaddour	819	29.58875	0.37382	301
+kaddum	1	Kafr Qaddūm	2669	32.22162	35.14471	353
+kade	0	Kade	1084	6.09392	-0.83599	448
+kadehrconeh tehrmeh	1	Caderzone Terme	1468	46.12945	10.75619	282
+kadeko	0	Kadéko	570	6.09846	-5.58439	392
+kadeliano vikonago	1	Cadegliano-Viconago	1466	45.95948	8.84343	321
+kadeljano vikonago	1	Cadegliano-Viconago	1466	45.95948	8.84343	321
+kaden	1	Caden	1022	47.63147	-2.28776	318
+kadena	0	Kadena	1512	26.36519	127.75857	414
+kadenabbija	1	Cadenabbia	1466	45.98861	9.23615	301
+kadenak gar	1	Capdenac-Gare	1027	44.57567	2.08079	304
+kadenbach	0	Kadenbach	749	50.38333	7.73333	318
+kadenberge	1	Cadenberge	754	53.76926	9.06269	354
+kadene	1	Cadenet	1026	43.735	5.37339	362
+kadeneg	1	Chasné-sur-Illet	1022	48.24005	-1.56383	310
+kadercone	1	Caderzone Terme	1468	46.12945	10.75619	282
+kadercone terme	1	Caderzone Terme	1468	46.12945	10.75619	282
+kaderejta	1	Cadereyta	2276	25.58333	-99.98333	483
+kaderejta de montes	1	Cadereyta de Montes	2283	20.6948	-99.81511	413
+kaderejta khimenes	1	Cadereyta Jiménez	2276	25.59051	-100.00095	483
+kaderutsuone terume	1	Caderzone Terme	1468	46.12945	10.75619	282
+kadeskik	1	Castine	3643	44.38785	-68.79975	302
+kadetskij gaj	1	Kadetskyi Hay	3611	50.43855	30.44686	361
+kadetskyi hai	1	Kadetskyi Hay	3611	50.43855	30.44686	361
+kadetskyi hay	0	Kadetskyi Hay	3611	50.43855	30.44686	361
+kadhan	0	Kadhan	2566	24.48041	68.98551	384
+kadhirvedu	1	Kattrivedu	1363	13.13778	80.20444	388
+kadi	0	Kadi	1378	23.29908	72.33362	491
+	1	Kadıköy	3477	37.82163	27.81019	325
+	2	Ban Bang Kadi	3380	13.99904	100.54962	445
+kadiak	1	Kodiak	3662	57.78852	-152.40533	380
+kadian	1	Qadian	1383	31.82198	75.37663	437
+kadiasso	0	Kadiasso	574	9.70699	-6.96218	322
+kadieoule sourdian	0	Kadiéoulé-Sourdian	567	8.41004	-4.54439	312
+kadievka	1	Kadiyivka	3597	48.56818	38.64352	456
+kadif	1	Cardiff	1037	51.48	-3.18	557
+kadifeikebir	1	Boğaziçi	3454	38.03472	27.55944	100
+kadiganahalli	0	Kādiganahalli	1370	13.16875	77.62825	382
+kadiganpalli	0	Kādiganpalli	1363	12.52318	78.2086	436
+kadiin most	1	Nevestino	296	42.25465	22.84899	290
+kadiivka	1	Kadiyivka	3597	48.56818	38.64352	456
+kadijewka	1	Kadiyivka	3597	48.56818	38.64352	456
+kadijivka	1	Kadiyivka	3597	48.56818	38.64352	456
+kadijiwka	1	Kadiyivka	3597	48.56818	38.64352	456
+kadijoe ki	1	Cudjoe Key	3621	24.67153	-81.49842	325
+kadikej	1	Laplje Selo	3799	42.59667	21.14083	315
+kadikino	1	Kalikino	2818	52.9493	39.8269	353
+kadikioy	1	Strazhitsa	274	43.23333	25.96667	376
+kadikkad	0	Kadikkād	1379	10.67052	75.97975	428
+kadikoey	0	Kadıköy	3516	40.62015	29.22536	344
+	0	Kadıköy	3477	37.82163	27.81019	325
+	0	Kadıköy	3503	41.13658	28.36417	317
+kadikoj	1	Laplje Selo	3799	42.59667	21.14083	315
+kadikoy	0	Kadıköy	3516	40.62015	29.22536	344
+	0	Kadıköy	3477	37.82163	27.81019	325

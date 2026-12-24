@@ -1,0 +1,1028 @@
+#9b12d0181f73
+san antonio	1	San Antonio de la Cuesta	1229	14.64299	-87.60232	302
+	1	San Antonio del Tequendama	641	4.61617	-74.352	301
+	1	San Antonio del Sur	693	20.05722	-74.80961	100
+	1	Zapotal	675	10	-85.3	100
+	1	Chaclla	2507	-11.73954	-76.64699	100
+	2	Pórticos de San Antonio	2293	32.4425	-117.03417	453
+	2	Velilla de San Antonio	963	40.36516	-3.48484	406
+	2	Unión de San Antonio	2288	21.12714	-102.00619	388
+	2	Cerro de San Antonio	663	10.32585	-74.86933	385
+	2	Héroes de Chapultepec (Rodeo de San Antonio)	2294	20.31111	-101.5025	322
+	2	La Noria de San Antonio	2291	23.507	-106.31365	309
+	2	Puerto San Antonio	2513	-12.21648	-74.48994	100
+san antonio abad	0	San Antonio Abad	950	37.61767	-0.99665	413
+	1	Sant Antoni de Portmany	953	38.98068	1.30362	434
+san antonio acahualco	0	San Antonio Acahualco	2269	19.27693	-99.77366	422
+san antonio acatepec	1	Acatepec	2272	18.37236	-97.03651	349
+san antonio aguas calientes	0	San Antonio Aguas Calientes	1149	14.54676	-90.78054	389
+san antonio akaualko	1	San Antonio Acahualco	2269	19.27693	-99.77366	422
+san antonio alpanocan	0	San Antonio Alpanocan	2272	18.87722	-98.71083	345
+san antonio alpanokan	1	San Antonio Alpanocan	2272	18.87722	-98.71083	345
+san antonio ariari	1	Fuente de Oro	652	3.46263	-73.62162	356
+san antonio arrasola	1	San Antonio Arrazola	2275	17.03972	-96.79034	305
+san antonio arrazola	0	San Antonio Arrazola	2275	17.03972	-96.79034	305
+san antonio atotonilco	0	San Antonio Atotonilco	2272	19.37466	-98.46584	362
+san antonio atotonilko	1	San Antonio Atotonilco	2272	19.37466	-98.46584	362
+san antonio boniksi	1	San Antonio Bonixi	2269	19.49153	-99.72531	344
+san antonio bonixi	0	San Antonio Bonixi	2269	19.49153	-99.72531	344
+san antonio buenavista	0	San Antonio Buenavista	2269	19.26083	-99.71194	377
+	0	San Antonio Buenavista	2274	16.15234	-91.6502	328
+san antonio bulujib	0	San Antonio Bulujib	2274	16.99667	-92.29667	308
+san antonio bulukhib	1	San Antonio Bulujib	2274	16.99667	-92.29667	308
+san antonio calichal	1	San Antonio Calichar	2286	20.49671	-100.51657	328
+san antonio calichar	0	San Antonio Calichar	2286	20.49671	-100.51657	328
+san antonio calpulapam	1	Calpulalpan	2282	19.58867	-98.56972	452
+san antonio canada	0	San Antonio Cañada	2272	18.51604	-97.29412	335
+san antonio cardenas	0	San Antonio Cárdenas	2284	18.61452	-92.22386	362
+san antonio castillo velasco	1	San Antonino Castillo Velasco	2275	16.80144	-96.68262	373
+san antonio chinanpa	1	Chinampa de Gorostiza	2271	21.35959	-97.73484	373
+san antonio chiverias	0	San Antonio Chiverías	2277	18.65222	-99.22139	311
+san antonio coyahuacan	0	San Antonio Coyahuacán	2270	17.86194	-98.68	322
+san antonio cuaxomulco	1	Cuaxomulco	2282	19.35264	-98.0967	344
+san antonio de areco	0	San Antonio de Areco	114	-34.25083	-59.46944	436
+san antonio de areso	1	San Antonio de Areco	114	-34.25083	-59.46944	436
+san antonio de bayushig	0	San Antonio de Bayushig	877	-1.54851	-78.52045	100
+san antonio de bejar	1	San Antonio	3618	29.42412	-98.49363	618
+san antonio de belen	1	San Antonio	680	9.9816	-84.18592	404
+san antonio de chico	0	San Antonio de Chico	2286	20.62786	-101.28327	327
+san antonio de chiko	1	San Antonio de Chico	2286	20.62786	-101.28327	327
+san antonio de corrales	0	San Antonio de Corrales	2286	20.74556	-100.96361	308
+san antonio de cortes	0	San Antonio de Cortés	1218	15.11611	-88.04074	436
+san antonio de cusicancha	0	San Antonio de Cusicancha	2513	-13.50252	-75.29368	100
+san antonio de emenguaro	1	San Antonio Eménguaro	2286	20.13967	-100.87869	303
+san antonio de esquilache	0	San Antonio de Esquilache	2504	-16.1015	-70.28593	143
+san antonio de esquilachi	1	San Antonio de Esquilache	2504	-16.1015	-70.28593	143
+san antonio de fernandes	1	San Antonio de Fernández	2288	20.55247	-102.61771	313
+san antonio de fernandez	0	San Antonio de Fernández	2288	20.55247	-102.61771	313
+san antonio de guerra	1	Puerto Plata	788	19.79344	-70.6884	516
+	1	Guerra	811	18.55892	-69.70103	100
+san antonio de ibarra	1	San Antonio	882	0.33266	-78.17046	100
+san antonio de jimia	1	San Antonio	1223	15.33333	-87.15	324
+san antonio de korrales	1	San Antonio de Corrales	2286	20.74556	-100.96361	308
+san antonio de la cal	0	San Antonio de la Cal	2275	17.02921	-96.70094	431
+	0	San Antonio de la Cal	2283	20.76686	-99.93772	344
+san antonio de la cuesta	0	San Antonio de la Cuesta	1229	14.64299	-87.60232	302
+san antonio de la kal	1	San Antonio de la Cal	2275	17.02921	-96.70094	431
+	1	San Antonio de la Cal	2283	20.76686	-99.93772	344
+san antonio de la laguna	0	San Antonio de la Laguna	2269	19.29977	-100.07406	316
+	1	Lagunas	2493	-5.22694	-75.67528	396
+san antonio de las alasanas	1	San Antonio de las Alazanas	2285	25.27135	-100.57875	339
+san antonio de las alazanas	0	San Antonio de las Alazanas	2285	25.27135	-100.57875	339
+san antonio de las alzanas	1	San Antonio de las Alazanas	2285	25.27135	-100.57875	339
+san antonio de las huertas	0	San Antonio de las Huertas	2269	19.56222	-99.97111	355
+	0	San Antonio de las Huertas	2270	18.28216	-100.51794	326
+san antonio de las palmas	0	San Antonio de las Palmas	2269	19.71753	-98.85638	315
+san antonio de las uertas	1	San Antonio de las Huertas	2269	19.56222	-99.97111	355
+	1	San Antonio de las Huertas	2270	18.28216	-100.51794	326
+san antonio de litin	0	San Antonio de Litín	128	-32.21355	-62.63133	310
+san antonio de los altos	0	San Antonio de Los Altos	3728	10.38853	-66.95179	481
+san antonio de los arenales	1	Cuauhtémoc	2290	28.4063	-106.86667	523
+san antonio de los banos	0	San Antonio de los Baños	690	22.889	-82.5059	463
+san antonio de los cobres	0	San Antonio de los Cobres	134	-24.22131	-66.32025	360
+san antonio de los horcones	0	San Antonio de los Horcones	2298	21.99602	-102.32822	310
+san antonio de los kobres	1	San Antonio de los Cobres	134	-24.22131	-66.32025	360
+san antonio de los kobresas	1	San Antonio de los Cobres	134	-24.22131	-66.32025	360
+san antonio de los morales	1	San Antonio de Morales	2286	20.58085	-100.91	326
+san antonio de los orkones	1	San Antonio de los Horcones	2298	21.99602	-102.32822	310
+san antonio de los rios	0	San Antonio de los Ríos	2298	22.16085	-102.47079	302
+san antonio de los tepetates	0	San Antonio de los Tepetates	2286	21.04472	-101.67611	305
+san antonio de los vaskes	1	San Antonio de los Vázquez	2288	20.81654	-103.1459	322
+san antonio de los vazquez	0	San Antonio de los Vázquez	2288	20.81654	-103.1459	322
+san antonio de manu	0	San Antonio de Manú	876	-3.48638	-79.41077	100
+san antonio de maturin	1	San Antonio	3722	10.11914	-63.72535	410
+san antonio de molinos	1	San Antonio Molinos	2294	20.07657	-100.21414	301
+san antonio de monte plata	1	Monte Plata	782	18.80748	-69.78431	419
+san antonio de morales	0	San Antonio de Morales	2286	20.58085	-100.91	326
+san antonio de ocopa	0	San Antonio de Ocopa	2508	-11.8357	-75.29124	226
+san antonio de padua	0	San Antonio de Padua	114	-34.66267	-58.69819	458
+san antonio de pale	0	San Antonio de Palé	1115	-1.4068	5.63198	365
+san antonio de penuelas	0	San Antonio de Peñuelas	2298	21.67498	-102.29734	333
+san antonio de praia	1	San Antonio de Palé	1115	-1.4068	5.63198	365
+san antonio de rancas	0	San Antonio de Rancas	2509	-10.68722	-76.24901	100
+san antonio de rivas	0	San Antonio de Rivas	2288	20.34994	-102.4276	336
+san antonio de romerillo	0	San Antonio de Romerillo	2286	20.60716	-100.94819	301
+san antonio de romerilo	1	San Antonio de Romerillo	2286	20.60716	-100.94819	301
+san antonio de tachira	1	San Antonio del Táchira	3721	7.8112	-72.44437	482
+san antonio de tena	1	San Antonio del Tequendama	641	4.61617	-74.352	301
+san antonio de umatag	1	Umatac Village	1164	13.29843	144.66314	296
+san antonio del cipres	0	San Antonio del Cipres	2289	22.93857	-102.4871	352
+san antonio del coyote	0	San Antonio del Coyote	2285	25.69682	-103.28436	395
+san antonio del estrecho	0	San Antonio del Estrecho	2493	-2.45012	-72.66896	390
+san antonio del golfo	0	San Antonio del Golfo	3717	10.44198	-63.78874	100
+san antonio del kojote	1	San Antonio del Coyote	2285	25.69682	-103.28436	395
+san antonio del monte	0	San Antonio del Monte	3257	13.71639	-89.73833	396
+	0	San Antonio del Monte	2274	16.76028	-92.65306	334
+	1	Malagana (San Antonio del Monte)	2286	21.0467	-101.7535	304
+san antonio del norte	0	San Antonio del Norte	1224	13.88444	-87.70306	301
+san antonio del puente	0	San Antonio del Puente	2269	19.41815	-99.61759	301
+san antonio del rio colorado	1	Questa	3657	36.70391	-105.59501	325
+san antonio del rosario	0	San Antonio del Rosario	2269	18.40014	-100.30908	314
+san antonio del sipres	1	San Antonio del Cipres	2289	22.93857	-102.4871	352
+san antonio del sur	0	San Antonio del Sur	693	20.05722	-74.80961	100
+san antonio del tachira	0	San Antonio del Táchira	3721	7.8112	-72.44437	482
+san antonio del tequendama	0	San Antonio del Tequendama	641	4.61617	-74.352	301
+san antonio del tule	1	El Tule	2290	27.05356	-106.26598	291
+san antonio detina	2	Detiña (San Antonio Detiña)	2269	19.97028	-99.88389	339
+san antonio di capodistria	1	Sveti Anton	3003	45.52583	13.83194	324
+san antonio ehl grande	1	San Antonio el Grande	2273	20.45702	-98.03523	336
+san antonio ehl ljanito	1	San Antonio el Llanito	2269	19.2775	-99.495	305
+san antonio ehl paso	1	San Antonio el Paso	2273	20.14722	-98.61611	313
+san antonio ehl riko	1	San Antonio el Rico	2286	20.82306	-101.37339	337
+san antonio ehmenguaro	1	San Antonio Eménguaro	2286	20.13967	-100.87869	303
+san antonio ehnchisi	1	San Antonio Enchisi	2269	19.75472	-99.81667	369
+san antonio el chico	1	San Antonio de Chico	2286	20.62786	-101.28327	327
+san antonio el grande	0	San Antonio el Grande	2273	20.45702	-98.03523	336
+san antonio el llanito	0	San Antonio el Llanito	2269	19.2775	-99.495	305
+san antonio el paso	0	San Antonio el Paso	2273	20.14722	-98.61611	313
+san antonio el rico	0	San Antonio el Rico	2286	20.82306	-101.37339	337
+san antonio eloxochitlan	1	Eloxochitlán de Flores Magón	2275	18.1769	-96.8758	291
+san antonio eloxochitlan de flores magon	1	Eloxochitlán de Flores Magón	2275	18.1769	-96.8758	291
+san antonio emenguaro	0	San Antonio Eménguaro	2286	20.13967	-100.87869	303
+san antonio enchisi	0	San Antonio Enchisi	2269	19.75472	-99.81667	369
+san antonio gajts	1	San Antonio Heights	3656	34.15556	-117.65644	353
+san antonio galjardo	1	San Antonio Gallardo	2286	20.62833	-100.76778	354
+san antonio gallardo	0	San Antonio Gallardo	2286	20.62833	-100.76778	354
+san antonio guaracha	0	San Antonio Guaracha	2294	19.94635	-102.55667	321
+san antonio heights	0	San Antonio Heights	3656	34.15556	-117.65644	353
+san antonio huista	0	San Antonio Huista	1144	15.6501	-91.77163	375
+san antonio huitepec	0	San Antonio Huitepec	2275	16.92888	-97.1467	321
+san antonio ilotenango	0	San Antonio Ilotenango	1141	15.05472	-91.22986	331
+san antonio juarez	0	San Antonio Juárez	2272	18.79379	-97.98964	328
+san antonio kalichar	1	San Antonio Calichar	2286	20.49671	-100.51657	328
+san antonio kanada	1	San Antonio Cañada	2272	18.51604	-97.29412	335
+san antonio kardenas	1	San Antonio Cárdenas	2284	18.61452	-92.22386	362
+san antonio khajts	1	San Antonio Heights	3656	34.15556	-117.65644	353
+san antonio khuares	1	San Antonio Juárez	2272	18.79379	-97.98964	328
+san antonio kojauakan	1	San Antonio Coyahuacán	2270	17.86194	-98.68	322
+san antonio ksauento	1	San Antonio Xahuento	2269	19.69167	-99.10722	310
+san antonio ksokitla	1	San Antonio Xoquitla	2271	19.34056	-97.165	315
+san antonio la isla	0	San Antonio la Isla	2269	19.1644	-99.56741	410
+san antonio la labor	0	San Antonio la Labor	2294	19.02861	-102.302	306
+san antonio la paz	0	San Antonio La Paz	1154	14.75888	-90.28485	389
+san antonio la portilja	1	San Antonio la Portilla	2272	18.79611	-97.76278	327
+san antonio la portilla	0	San Antonio la Portilla	2272	18.79611	-97.76278	327
+san antonio las palmas	0	San Antonio las Palmas	2275	17.67167	-96.09083	322
+san antonio lo de mora	1	Mora	3657	35.9742	-105.33001	282
+san antonio matlahuacales	0	San Antonio Matlahuacales	2272	19.75528	-98.08194	309
+san antonio matlauakales	1	San Antonio Matlahuacales	2272	19.75528	-98.08194	309
+san antonio mihuacan	0	San Antonio Mihuacán	2272	19.15333	-98.30472	383
+san antonio miuakan	1	San Antonio Mihuacán	2272	19.15333	-98.30472	383
+san antonio molinos	0	San Antonio Molinos	2294	20.07657	-100.21414	301
+san antonio nanahuatipam	0	San Antonio Nanahuatípam	2275	18.13406	-97.1238	100
+san antonio nanahuatipan	1	San Antonio Nanahuatípam	2275	18.13406	-97.1238	100
+san antonio nanauatipam	1	San Antonio Nanahuatípam	2275	18.13406	-97.1238	100
+san antonio nigini	1	San Antonio Nixini	2269	19.67472	-99.68472	308
+san antonio niksini	1	San Antonio Nixini	2269	19.67472	-99.68472	308
+san antonio nixini	0	San Antonio Nixini	2269	19.67472	-99.68472	308
+san antonio norte	1	San Antonio del Norte	1224	13.88444	-87.70306	301
+san antonio ocopetlatlan	0	San Antonio Ocopetlatlán	2272	20.24703	-97.94621	304
+san antonio ocotlan	0	San Antonio Ocotlán	2275	16.64929	-98.16585	304
+san antonio oehste	1	San Antonio Oeste	131	-40.73193	-64.94769	423
+san antonio oeste	0	San Antonio Oeste	131	-40.73193	-64.94769	423
+san antonio okopetlatlan	1	San Antonio Ocopetlatlán	2272	20.24703	-97.94621	304
+san antonio okotlan	1	San Antonio Ocotlán	2275	16.64929	-98.16585	304
+san antonio palopo	0	San Antonio Palopó	1150	14.69232	-91.11638	356
+san antonio portesuelo	1	San Antonio Portezuelo	2272	18.99889	-97.71361	355
+san antonio portezuelo	0	San Antonio Portezuelo	2272	18.99889	-97.71361	355
+san antonio primero	0	San Antonio Primero	2286	21.09397	-100.52844	311
+san antonio pueblo	1	San Antonio	2273	20.53556	-99.7186	322
+san antonio puerta de la vega	0	San Antonio Puerta de la Vega	2288	20.59053	-103.89798	304
+san antonio rajon	1	San Antonio Rayón	2267	22.42033	-98.4165	316
+san antonio rayon	0	San Antonio Rayón	2267	22.42033	-98.4165	316
+san antonio sacatepequez	0	San Antonio Sacatepéquez	1147	14.9606	-91.73154	322
+san antonio sahcabchen	0	San Antonio Sahcabchén	2284	20.30696	-90.13778	327
+san antonio sakabchen	1	San Antonio Sahcabchén	2284	20.30696	-90.13778	327
+san antonio saragosa	1	San Antonio Zaragoza	2273	20.25437	-98.99847	348
+san antonio soledad	0	San Antonio Soledad	2272	18.78414	-97.40738	330
+san antonio solis	0	San Antonio Solís	2269	19.99965	-100.08622	316
+san antonio suchitepequez	0	San Antonio Suchitepéquez	1137	14.53938	-91.41442	414
+san antonio tariacuri	0	San Antonio Tariácuri	2294	19.87998	-101.74862	306
+san antonio tariakuri	1	San Antonio Tariácuri	2294	19.87998	-101.74862	306
+san antonio tarijakuri	1	San Antonio Tariácuri	2294	19.87998	-101.74862	306
+san antonio tecolco	0	San Antonio Tecolco	2272	18.85222	-97.77806	330
+san antonio tecomitl	0	San Antonio Tecómitl	2280	19.21778	-98.98806	439
+san antonio tedsids	1	San Antonio Tedzidz	2278	20.83487	-89.97502	310
+san antonio tedzidz	0	San Antonio Tedzidz	2278	20.83487	-89.97502	310
+	1	Umán	2278	20.88149	-89.74798	460
+san antonio tekolko	1	San Antonio Tecolco	2272	18.85222	-97.77806	330
+san antonio tekomitl	1	San Antonio Tecómitl	2280	19.21778	-98.98806	439
+san antonio teksas	1	San Antonio Texas	2286	20.98556	-101.49	324
+san antonio tepetitlan	1	Tepetitlán	2269	19.57678	-98.87014	338
+san antonio tepetlan	1	Tepetlán	2271	19.67318	-96.79734	332
+san antonio tepetlapa	0	San Antonio Tepetlapa	2275	16.54307	-98.0661	342
+san antonio texas	0	San Antonio Texas	2286	20.98556	-101.49	324
+	1	San Antonio	3618	29.42412	-98.49363	618
+san antonio texcala	1	Texcala	2272	18.39716	-97.44519	313
+san antonio tlacamilco	0	San Antonio Tlacamilco	2272	19.06271	-97.93024	326
+san antonio tlakamilko	1	San Antonio Tlacamilco	2272	19.06271	-97.93024	326
+san antonio tlaltecahuacan	0	San Antonio Tlaltecahuacán	2269	19.15792	-98.76931	325
+san antonio tlaltekauakan	1	San Antonio Tlaltecahuacán	2269	19.15792	-98.76931	325
+san antonio tlaltenco	1	San Antonio Tlatenco	2272	19.17339	-98.49996	350
+san antonio tlatenco	0	San Antonio Tlatenco	2272	19.17339	-98.49996	350
+san antonio tlatenko	1	San Antonio Tlatenco	2272	19.17339	-98.49996	350
+san antonio uitepek	1	San Antonio Huitepec	2275	16.92888	-97.1467	321
+san antonio viljalonkhin	1	San Antonio Villalongín	2294	19.53321	-100.75279	342
+san antonio villalongin	0	San Antonio Villalongín	2294	19.53321	-100.75279	342
+san antonio villalongla	1	San Antonio Villalongín	2294	19.53321	-100.75279	342
+san antonio virrejes	1	San Antonio Virreyes	2272	19.40989	-97.63697	321
+san antonio virreyes	0	San Antonio Virreyes	2272	19.40989	-97.63697	321
+san antonio xahuento	0	San Antonio Xahuento	2269	19.69167	-99.10722	310
+san antonio xoquitla	0	San Antonio Xoquitla	2271	19.34056	-97.165	315
+san antonio zaragoza	0	San Antonio Zaragoza	2273	20.25437	-98.99847	348
+san antonio zoyatzingo	0	San Antonio Zoyatzingo	2269	19.09101	-98.78382	345
+san antoniyo	1	San Antonio	3618	29.42412	-98.49363	618
+san antwnyw awysٹے	1	San Antonio Oeste	131	-40.73193	-64.94769	423
+san antwnyw ڈy lws kwbrys	1	San Antonio de los Cobres	134	-24.22131	-66.32025	360
+san antwnyw ڈے arykw	1	San Antonio de Areco	114	-34.25083	-59.46944	436
+san antwnyw ډy arykw	1	San Antonio de Areco	114	-34.25083	-59.46944	436
+san aquilino	0	San Aquilino	2553	12.59743	121.48671	350
+san asensio	0	San Asensio	961	42.49677	-2.75057	311
+san asyڈrw	1	San Isidro	114	-34.46971	-58.52111	466
+san atenogenes la villita	0	San Atenógenes (La Villita)	2292	23.99056	-104.01722	327
+san atenokhenes la vilita	1	San Atenógenes (La Villita)	2292	23.99056	-104.01722	327
+san augistin	1	San Juan Mixtepec Distrito Veintiséis	2275	16.27743	-96.30011	100
+san augustin	1	San Agustin	2553	12.41984	120.98931	368	Occidental Mindoro
+	1	San Agustin	2553	13.27729	121.30482	349	Oriental Mindoro
+	1	San Agustín Loxicha	2275	16.01687	-96.61615	336
+	1	San Juan Mixtepec Distrito Veintiséis	2275	16.27743	-96.30011	100
+san augustin huitzitzilapan	1	San Agustín Huitzizilapan	2269	19.42017	-99.46318	314
+san augustine	0	San Augustine	3618	31.5299	-94.10603	331
+san aynڈrws	1	San Andros	390	25.06667	-78.05	389
+san aysyڈrw	1	San Isidro	137	-28.45775	-65.72498	450
+san ayzyډrw	1	San Isidro	114	-34.46971	-58.52111	466
+san baltasar	1	San Baltazar Atlimeyaya	2272	18.98694	-98.48111	305
+san baltasar atlimejaja	1	San Baltazar Atlimeyaya	2272	18.98694	-98.48111	305
+san baltasar atlimeyaya	1	San Baltazar Atlimeyaya	2272	18.98694	-98.48111	305
+san baltasar chichicapan	1	San Baltazar Chichicápam	2275	16.76185	-96.48993	338
+san baltasar chichikapam	1	San Baltazar Chichicápam	2275	16.76185	-96.48993	338
+san baltasar gelavila	1	San Baltazar Guelavila	2275	16.79707	-96.30302	353
+san baltasar guelavila	1	San Baltazar Guelavila	2275	16.79707	-96.30302	353
+san baltasar jatsachi ehl bakho	1	San Baltazar Yatzachi el Bajo	2275	17.22733	-96.22118	226
+san baltasar loksicha	1	San Baltazar Loxicha	2275	16.07373	-96.79018	334
+san baltasar loxicha	1	San Baltazar Loxicha	2275	16.07373	-96.79018	334
+san baltasar xochitlaxco	1	Xochitlaxco (San Baltazar)	2272	19.94139	-97.86361	315
+san baltasar yatzachi el bajo	1	San Baltazar Yatzachi el Bajo	2275	17.22733	-96.22118	226
+san baltazar	1	San Baltazar Guelavila	2275	16.79707	-96.30302	353
+	1	Los Ángeles Tetela	2272	18.88995	-98.16712	335
+	1	San Baltazar Loxicha	2275	16.07373	-96.79018	334
+	1	San Baltazar Atlimeyaya	2272	18.98694	-98.48111	305
+	2	Xochitlaxco (San Baltazar)	2272	19.94139	-97.86361	315
+san baltazar atlimeyaya	0	San Baltazar Atlimeyaya	2272	18.98694	-98.48111	305
+san baltazar chichicapam	0	San Baltazar Chichicápam	2275	16.76185	-96.48993	338
+san baltazar chichicapan	1	San Baltazar Chichicápam	2275	16.76185	-96.48993	338
+san baltazar guelavila	0	San Baltazar Guelavila	2275	16.79707	-96.30302	353
+san baltazar loxicha	0	San Baltazar Loxicha	2275	16.07373	-96.79018	334
+san baltazar tetela	1	Los Ángeles Tetela	2272	18.88995	-98.16712	335
+san baltazar yatzachi el bajo	0	San Baltazar Yatzachi el Bajo	2275	17.22733	-96.22118	226
+san barlotome milpas altas	1	San Bartolomé Milpas Altas	1149	14.6069	-90.67807	380
+san bartolito	1	San Bartolomé Coatepec	2269	19.39772	-99.31134	370
+	1	San Bartolito Tlaltelolco	2269	19.19109	-99.56158	318
+san bartolito tlaltelolco	0	San Bartolito Tlaltelolco	2269	19.19109	-99.56158	318
+san bartolito tlaltelolko	1	San Bartolito Tlaltelolco	2269	19.19109	-99.56158	318
+san bartolo	0	San Bartolo	2269	19.83292	-99.19272	390	Huehuetoca
+	0	San Bartolo	2507	-12.38333	-76.78333	376
+	0	San Bartolo	2269	19.6555	-98.90204	371
+	0	San Bartolo	2275	18.09222	-96.1075	353
+	0	San Bartolo	2269	19.2468	-100.05669	337	Amanalco
+	0	San Bartolo	1146	15.08438	-91.45606	311
+	0	San Bartolo	2479	8.21275	-81.27633	223
+	1	Venustiano Carranza	2274	16.33851	-92.56317	419
+	1	San Bartolo Cuautlalpan	2269	19.8151	-99.01044	404
+	1	Álvaro Obregón	2294	19.82498	-101.03936	395
+	1	San Bartolo Tlaxihuicalco	2269	19.73094	-99.15972	381
+	1	San Bartolo del Llano	2269	19.59052	-99.74137	379
+	1	San Bartolo de Berrios	2286	21.61215	-101.06753	377
+	1	Teontepec	2272	18.49217	-97.52962	375
+	1	San Bartolome Xicomulco	2280	19.20607	-99.0682	364
+	1	San Bartolomé Ayautla	2275	18.03206	-96.67103	346
+	1	Bahía Tortugas	2297	27.69132	-114.8948	343
+	1	San Bartolo Tutotepec	2273	20.3982	-98.20066	341
+	1	San Bartolomé	2269	19.00644	-99.67719	338
+	1	Francisco Serrato (San Bartolo)	2294	19.5068	-100.26	338
+	1	San Bartolo Morelos	2269	19.78635	-99.66777	324
+	1	General Simón Bolívar	2292	24.68771	-103.22572	312
+	1	Santa María Coyotepec	2275	16.96663	-96.70513	306
+	1	San Bartolo del Progreso	2269	19.10655	-99.40872	304
+	1	San Bartolo Yautepec	2275	16.43023	-95.9736	280
+san bartolo cohuecan	1	Cohuecán	2272	18.78268	-98.72085	327
+san bartolo coscomaya	1	San Bartolomé	2272	18.91765	-97.61912	322
+san bartolo coyotepec	0	San Bartolo Coyotepec	2275	16.95837	-96.7093	360
+	1	Santa María Coyotepec	2275	16.96663	-96.70513	306
+san bartolo cuautlalpan	0	San Bartolo Cuautlalpan	2269	19.8151	-99.01044	404
+san bartolo cuautlapan	1	San Bartolo Cuautlalpan	2269	19.8151	-99.01044	404
+san bartolo cuitareo	0	San Bartolo Cuitareo	2294	19.65139	-100.60111	370
+san bartolo de berrio	1	San Bartolo de Berrios	2286	21.61215	-101.06753	377
+san bartolo de berrios	0	San Bartolo de Berrios	2286	21.61215	-101.06753	377
+san bartolo del ljano san isidro	1	San Bartolo del Llano (San Isidro)	2269	19.30528	-99.8275	337
+san bartolo del llano	0	San Bartolo del Llano	2269	19.59052	-99.74137	379
+san bartolo del llano san isidro	0	San Bartolo del Llano (San Isidro)	2269	19.30528	-99.8275	337
+san bartolo del progreso	0	San Bartolo del Progreso	2269	19.10655	-99.40872	304
+san bartolo ehl vekho	1	San Bartolo el Viejo	2269	19.29889	-99.82389	352
+san bartolo el viejo	0	San Bartolo el Viejo	2269	19.29889	-99.82389	352
+san bartolo jautepek	1	San Bartolo Yautepec	2275	16.43023	-95.9736	280
+san bartolo kojotepek	1	San Bartolo Coyotepec	2275	16.95837	-96.7093	360
+san bartolo kuautlalpan	1	San Bartolo Cuautlalpan	2269	19.8151	-99.01044	404
+san bartolo kuitareo	1	San Bartolo Cuitareo	2294	19.65139	-100.60111	370
+san bartolo lansados	1	San Bartolo Lanzados	2269	19.86639	-99.89389	316
+san bartolo lanzados	0	San Bartolo Lanzados	2269	19.86639	-99.89389	316
+san bartolo morelos	0	San Bartolo Morelos	2269	19.78635	-99.66777	324
+san bartolo naucalpan	1	Naucalpan de Juárez	2269	19.47851	-99.23963	592
+san bartolo okstotitlan	1	San Bartolo Oxtotitlán	2269	19.62066	-99.61504	371
+san bartolo ortotitlan	1	San Bartolo Oxtotitlán	2269	19.62066	-99.61504	371
+san bartolo osokalpan	1	San Bartolo Ozocalpan	2273	20.22336	-99.48906	317
+san bartolo oxtotitlan	0	San Bartolo Oxtotitlán	2269	19.62066	-99.61504	371
+san bartolo ozocalpan	0	San Bartolo Ozocalpan	2273	20.22336	-99.48906	317
+san bartolo quinta seccion	2	Polvillos (San Bartolo Quinta Sección)	2269	19.23611	-100.08	316
+san bartolo sojaltepek	1	San Bartolo Soyaltepec	2275	17.59028	-97.30694	190
+san bartolo soyaltepec	0	San Bartolo Soyaltepec	2275	17.59028	-97.30694	190
+san bartolo teontepec	1	Teontepec	2272	18.49217	-97.52962	375
+san bartolo tlaksiuikalko	1	San Bartolo Tlaxihuicalco	2269	19.73094	-99.15972	381
+san bartolo tlaxihuicalco	0	San Bartolo Tlaxihuicalco	2269	19.73094	-99.15972	381
+san bartolo tutotepec	0	San Bartolo Tutotepec	2273	20.3982	-98.20066	341
+san bartolo tutotepek	1	San Bartolo Tutotepec	2273	20.3982	-98.20066	341
+san bartolo xicomulco	1	San Bartolome Xicomulco	2280	19.20607	-99.0682	364
+san bartolo yautepec	0	San Bartolo Yautepec	2275	16.43023	-95.9736	280
+san bartolome	0	San Bartolomé	952	29.00093	-13.613	427
+	0	San Bartolomé	2269	19.00644	-99.67719	338
+	0	San Bartolomé	2272	18.91765	-97.61912	322
+	1	Venustiano Carranza	2274	16.33851	-92.56317	419
+	1	San Bartolomé Milpas Altas	1149	14.6069	-90.67807	380
+	1	San Bartolo Oxtotitlán	2269	19.62066	-99.61504	371
+	1	Bahía Tortugas	2297	27.69132	-114.8948	343
+	1	San Bartolomé Loxicha	2275	15.96991	-96.70919	315
+	1	Colonia San Bartolomé	128	-31.52794	-62.72371	305
+	2	Axpe-San Bartolome	960	43.38355	-2.69772	323
+	2	Aldeanueva de San Bartolomé	951	39.63608	-5.11307	272
+	2	Riaguas de San Bartolomé	959	41.4264	-3.48893	194
+san bartolome aguas calientes	0	San Bartolomé Aguas Calientes	2286	20.49556	-100.54833	358
+san bartolome aguas kalientes	1	San Bartolomé Aguas Calientes	2286	20.49556	-100.54833	358
+san bartolome ajautla	1	San Bartolomé Ayautla	2275	18.03206	-96.67103	346
+san bartolome atlatlahuca	0	San Bartolomé Atlatlahuca	2269	19.06883	-99.61036	380
+san bartolome atlatlauka	1	San Bartolomé Atlatlahuca	2269	19.06883	-99.61036	380
+san bartolome ayautla	0	San Bartolomé Ayautla	2275	18.03206	-96.67103	346
+san bartolome coatepec	0	San Bartolomé Coatepec	2269	19.39772	-99.31134	370
+san bartolome coscomaya	1	San Bartolomé	2272	18.91765	-97.61912	322
+san bartolome cuahuixmatlac	0	San Bartolomé Cuahuixmatlac	2282	19.29333	-98.14806	358
+san bartolome de bejar	0	San Bartolomé de Béjar	959	40.40783	-5.66261	179
+san bartolome de corneja	0	San Bartolomé de Corneja	959	40.49257	-5.38519	192
+san bartolome de la torre	0	San Bartolomé de la Torre	947	37.44515	-7.10597	348
+san bartolome de las abiertas	0	San Bartolomé de las Abiertas	951	39.82972	-4.71901	267
+san bartolome de pinllo	0	San Bartolomé de Pinllo	879	-1.29823	-78.72696	100
+san bartolome de tirajana	0	San Bartolomé de Tirajana	952	27.92481	-15.57329	473
+san bartolome hueyapan	0	San Bartolomé Hueyapan	2272	19.02528	-97.93056	327
+san bartolome jocotenango	0	San Bartolomé Jocotenango	1141	15.19153	-91.07806	321
+san bartolome kialana	1	San Bartolomé Quialana	2275	16.90189	-96.50139	338
+san bartolome koatepek	1	San Bartolomé Coatepec	2269	19.39772	-99.31134	370
+san bartolome ksikomulko	1	San Bartolome Xicomulco	2280	19.20607	-99.0682	364
+san bartolome kuauiksmatlak	1	San Bartolomé Cuahuixmatlac	2282	19.29333	-98.14806	358
+san bartolome loksicha	1	San Bartolomé Loxicha	2275	15.96991	-96.70919	315
+san bartolome loxicha	0	San Bartolomé Loxicha	2275	15.96991	-96.70919	315
+san bartolome milpas altas	0	San Bartolomé Milpas Altas	1149	14.6069	-90.67807	380
+san bartolome quialana	0	San Bartolomé Quialana	2275	16.90189	-96.50139	338
+san bartolome tenango	0	San Bartolomé Tenango	2282	19.25253	-98.29172	326
+san bartolome tirajana	1	San Bartolomé de Tirajana	952	27.92481	-15.57329	473
+san bartolome tlaltelulco	0	San Bartolomé Tlaltelulco	2269	19.22689	-99.63054	405
+san bartolome tlaltelulko	1	San Bartolomé Tlaltelulco	2269	19.22689	-99.63054	405
+san bartolome tlaquiltepec	1	Tlaquiltepec	2270	17.73161	-98.54716	312
+san bartolome uejapan	1	San Bartolomé Hueyapan	2272	19.02528	-97.93056	327
+san bartolome xicomulco	0	San Bartolome Xicomulco	2280	19.20607	-99.0682	364
+san bartolomeo	0	San Bartolomeo	1469	41.48265	13.85747	350	Provincia di Frosinone
+	0	San Bartolomeo	1469	41.81409	12.91745	318	Città metropolitana di Roma Capitale
+	0	San Bartolomeo	1463	44.67402	10.53941	305
+	2	Almenno San Bartolomeo	1466	45.73912	9.58082	365
+	2	Piegolelle-San Bartolomeo	1461	40.68583	14.82312	319
+	2	Saletto-San Bartolomeo	1462	45.72639	12.39556	312
+	2	Valle San Bartolomeo	1467	44.95017	8.6404	311
+san bartolomeo al mare	0	San Bartolomeo al Mare	1465	43.92312	8.10482	342
+san bartolomeo in bosco	0	San Bartolomeo In Bosco	1463	44.73094	11.63573	331
+san bartolomeo in galdo	0	San Bartolomeo in Galdo	1461	41.41595	15.01709	365
+san bartolomeo val cavargna	0	San Bartolomeo Val Cavargna	1466	46.08349	9.14913	298
+san bartolommeo in galdo	1	San Bartolomeo in Galdo	1461	41.41595	15.01709	365
+san bartulume	1	San Bartolomeo Val Cavargna	1466	46.08349	9.14913	298
+san basile	0	San Basile	1456	39.8096	16.16328	300
+	2	Sorbo San Basile	1456	39.01939	16.5691	271
+san basilio	0	San Basilio	2549	15.03341	120.58427	391
+	0	San Basilio	128	-33.49791	-64.31481	346
+	0	San Basilio	1457	39.53785	9.19753	311
+san bassano	0	San Bassano	1466	45.24378	9.80954	332
+san battazar	1	San Baltazar Loxicha	2275	16.07373	-96.79018	334
+san baudilio de llusanes	1	Sant Boi de Lluçanès	964	42.05	2.15	100
+san bautista	0	San Bautista	3678	-34.44016	-55.95861	328
+san beisa urgo	1	Choibalsan	2134	48.07257	114.53264	465
+san beise	1	Choibalsan	2134	48.07257	114.53264	465
+san bellino	0	San Bellino	1462	45.02943	11.59222	286
+san benedetto	1	San Benedetto Po	1466	45.04612	10.93367	373
+	1	San Benedetto dei Marsi	1471	42.0076	13.62381	359
+	1	San Benedetto Val di Sambro	1463	44.21405	11.23567	282
+	2	Portico e San Benedetto	1463	44.02646	11.78153	294
+san benedetto belbo	0	San Benedetto Belbo	1467	44.49014	8.05784	206
+san benedetto dei marsi	0	San Benedetto dei Marsi	1471	42.0076	13.62381	359
+san benedetto del tronto	0	San Benedetto del Tronto	1472	42.9568	13.87676	466
+san benedetto in perillis	0	San Benedetto in Perillis	1471	42.18377	13.76996	219
+san benedetto po	0	San Benedetto Po	1466	45.04612	10.93367	373
+san benedetto ullano	0	San Benedetto Ullano	1456	39.4271	16.12379	284
+san benedetto val di sambro	0	San Benedetto Val di Sambro	1463	44.21405	11.23567	282
+san benigno canavese	0	San Benigno Canavese	1467	45.22617	7.78427	372
+san benito	0	San Benito	1152	16.91675	-89.91898	449
+	0	San Benito	3618	26.13258	-97.6311	439
+	0	San Benito	117	-31.78283	-60.43949	383
+	0	San Benito	2549	14.85155	120.42693	341
+	0	San Benito	2561	9.95778	126.00694	337
+	0	San Benito	2294	19.70699	-102.32126	307
+	0	San Benito	2496	-7.42499	-78.92733	275
+	0	San Benito	645	6.13269	-73.49065	100
+	1	Half Moon Bay	3656	37.46355	-122.42859	410
+	1	Puerto Madero	2274	14.72076	-92.42146	398
+	1	Mbini	1116	1.58267	9.61478	361
+san benito abab	1	San Benito Abad	662	8.92901	-75.02709	426
+san benito abad	0	San Benito Abad	662	8.92901	-75.02709	426
+san benito ehnsinal	1	San Benito Encinal	2275	17.98722	-95.91056	304
+san benito encinal	0	San Benito Encinal	2275	17.98722	-95.91056	304
+san benito ksaltokan	1	San Benito Xaltocan	2282	19.40594	-98.16683	373
+san benito xaltocan	0	San Benito Xaltocan	2282	19.40594	-98.16683	373
+san benitos	1	Half Moon Bay	3656	37.46355	-122.42859	410
+san bentu	1	São Bento	362	-2.69583	-44.82139	466
+san bentu du sul	1	São Bento do Sul	374	-26.25028	-49.37861	492
+san bernabe amaxac de guerrero	1	Amaxac de Guerrero	2282	19.34661	-98.17057	396
+san bernabe de las canteras	0	San Bernabé de las Canteras	2294	19.76639	-101.16333	323
+san bernabe de las kanteras	1	San Bernabé de las Canteras	2294	19.76639	-101.16333	323
+san bernabe temokstitla	1	San Bernabé Temoxtitla	2272	18.99722	-98.33083	364
+san bernabe temoxtitla	0	San Bernabé Temoxtitla	2272	18.99722	-98.33083	364
+san bernandino	1	San Bernardino	3656	34.10834	-117.28977	533
+san bernandino tlaxcalancingo	1	San Bernardino Tlaxcalancingo	2272	19.02867	-98.27698	474
+san bernardino	0	San Bernardino	3656	34.10834	-117.28977	533
+	0	San Bernardino	2269	19.47704	-98.89656	375
+	0	San Bernardino	1137	14.5424	-91.45811	374
+	0	San Bernardino	2717	-25.31067	-57.29628	367
+	0	San Bernardino	2496	-7.16857	-78.82818	228
+	1	Contla	2282	19.32932	-98.1664	444
+	1	San Bernardo	2555	17.40481	121.75155	338
+	2	San Giovanni-San Bernardino	1463	44.79297	9.60871	325
+san bernardino chalchihuapan	1	Chalchihuapan	2272	18.97183	-98.33698	371
+san bernardino contla	1	Contla	2282	19.32932	-98.1664	444
+san bernardino de milpiljas chiko	1	San Bernardino de Milpillas Chico	2292	23.38291	-105.15094	312
+san bernardino de milpillas chico	0	San Bernardino de Milpillas Chico	2292	23.38291	-105.15094	312
+san bernardino lagunas	0	San Bernardino Lagunas	2272	18.60374	-97.26566	311
+san bernardino tlakskalansingo	1	San Bernardino Tlaxcalancingo	2272	19.02867	-98.27698	474
+san bernardino tlaxcalancingo	0	San Bernardino Tlaxcalancingo	2272	19.02867	-98.27698	474
+san bernardino verbano	0	San Bernardino Verbano	1467	45.95638	8.51922	307
+san bernardo	0	San Bernardo	588	-33.59217	-70.6996	540
+	0	San Bernardo	121	-27.28672	-60.71293	405
+	0	San Bernardo	650	1.51525	-77.04679	348
+	0	San Bernardo	2555	17.40481	121.75155	338
+	0	San Bernardo	2286	20.96761	-101.87053	316	Purísima del Rincón
+	0	San Bernardo	2286	20.47389	-101.0975	314	Salamanca
+	0	San Bernardo	2287	27.39901	-108.84407	303
+	0	San Bernardo	2292	26.00038	-105.52404	285
+	0	San Bernardo	1468	46.40088	10.84445	252
+	0	San Bernardo	641	4.17864	-74.42311	100
+	1	San Bernardo del Viento	660	9.3533	-75.95244	395
+	1	San Bernardo Mixtepec	2275	16.82496	-96.89897	323
+san bernardo del tuyu	0	San Bernardo del Tuyú	114	-36.69733	-56.68293	384
+san bernardo del viento	0	San Bernardo del Viento	660	9.3533	-75.95244	395
+san bernardo du kampu	1	São Bernardo do Campo	373	-23.69389	-46.565	592
+san bernardo mikstepek	1	San Bernardo Mixtepec	2275	16.82496	-96.89897	323
+san bernardo mixtepec	0	San Bernardo Mixtepec	2275	16.82496	-96.89897	323
+san bernardo pena blanca	0	San Bernardo Peña Blanca	2286	20.46167	-101.4825	309
+san bernardo pena blanka	1	San Bernardo Peña Blanca	2286	20.46167	-101.4825	309
+san bernardo tlalmimilolpan	0	San Bernardo Tlalmimilolpan	2269	19.56085	-98.79233	339
+san bernardo tlamimilolpan	1	San Bernardo Tlalmimilolpan	2269	19.56085	-98.79233	339
+san beyse	1	Choibalsan	2134	48.07257	114.53264	465
+san biadzho sarachinisko	1	San Biagio Saracinisco	1469	41.61322	13.92758	213
+san biaggio	1	San Biagio Platani	1458	37.50927	13.52844	353
+san biaggiu platini	1	San Biagio Platani	1458	37.50927	13.52844	353
+san biaggiu saraciniscu	1	San Biagio Saracinisco	1469	41.61322	13.92758	213
+san biagio	0	San Biagio	1462	45.37518	11.73713	327
+	0	San Biagio	1466	45.09942	10.84728	325
+	0	San Biagio	1472	43.51597	13.49643	322
+	0	San Biagio	1463	44.58695	11.86918	315
+	1	San Biagio Platani	1458	37.50927	13.52844	353
+	1	Serra di Maiolo	1463	43.87304	12.31129	245
+	2	Monte San Biagio	1469	41.3536	13.35184	354
+san biagio della cima	0	San Biagio della Cima	1465	43.81784	7.65133	297
+san biagio di callalta	0	San Biagio di Callalta	1462	45.68361	12.37722	341
+san biagio platani	0	San Biagio Platani	1458	37.50927	13.52844	353
+san biagio saracinisco	0	San Biagio Saracinisco	1469	41.61322	13.92758	213
+san biase	0	San Biase	1473	41.71526	14.59049	241
+san bisentse	1	Saint-Vincent-de-Tyrosse	1015	43.66071	-1.30428	377
+san bizente	1	Barakaldo	960	43.29639	-2.98813	500
+san bizenti barakaldo	1	Barakaldo	960	43.29639	-2.98813	500
+san bjadzha sarachyniska	1	San Biagio Saracinisco	1469	41.61322	13.92758	213
+san bjadzho sarachinisko	1	San Biagio Saracinisco	1469	41.61322	13.92758	213
+san blas	0	San Blas	2295	21.54076	-105.28797	401
+	0	San Blas	2291	26.08176	-108.76088	378
+	0	San Blas	2289	22.2979	-101.95477	303
+	0	San Blas	882	0.4125	-78.20507	100
+	0	San Blas	129	-28.4078	-67.09189	100
+san blas atempa	1	Heroica Villa de San Blas Atempa	2275	16.32608	-95.22711	408
+san blas canillejas	0	San Blas-Canillejas	963	40.43893	-3.61537	490
+san blas de cuam o	1	Coamo	2624	18.07996	-66.35795	408
+san blas de illescas	1	Coamo	2624	18.07996	-66.35795	408
+san blas de los sauces	1	San Blas	129	-28.4078	-67.09189	100
+san blas de los sauses	1	San Blas	129	-28.4078	-67.09189	100
+san blas kanilekhas	1	San Blas-Canillejas	963	40.43893	-3.61537	490
+san blas ڈy lws sawsys	1	San Blas	129	-28.4078	-67.09189	100
+san blasien	1	Sankt Blasien	748	47.76252	8.12714	362
+san bonifacio	0	San Bonifacio	1462	45.39595	11.27352	424
+san borcha	1	San Borja	354	-14.85195	-66.74954	439
+san borja	0	San Borja	354	-14.85195	-66.74954	439
+san borkha	1	São Borja	380	-28.66056	-56.00444	478
+	1	San Borja	354	-14.85195	-66.74954	439
+san bovio san felice	0	San Bovio-San Felice	1466	45.46282	9.31263	360
+san bovo	2	Canal San Bovo	1468	46.15667	11.72998	262
+san brancato	0	San Brancato	1459	40.25822	16.25661	360
+san brash de alportel	1	São Brás de Alportel	2675	37.1531	-7.88751	405
+san brash di alportel	1	São Brás de Alportel	2675	37.1531	-7.88751	405
+san bruno	0	San Bruno	3656	37.63049	-122.41108	464
+	2	Serra San Bruno	1456	38.57474	16.32622	379
+san buenaventura	0	San Buenaventura	2269	19.3025	-98.86306	465	Ixtapaluca
+	0	San Buenaventura	2285	27.06193	-101.54891	431
+	0	San Buenaventura	2269	19.26713	-99.68618	400	Toluca
+	0	San Buenaventura	2290	29.84348	-107.46078	384
+	0	San Buenaventura	2273	19.82213	-99.32549	360
+	0	San Buenaventura	1218	15.0243	-87.99447	316
+	0	San Buenaventura	2272	18.90204	-97.92616	316
+	0	San Buenaventura	2497	-8.76732	-77.18608	263
+	0	San Buenaventura	2507	-11.48889	-76.66194	216
+	1	Ventura	3656	34.27834	-119.29317	499
+san buenaventura atempan	0	San Buenaventura Atempan	2282	19.32667	-98.22194	332
+san buenaventura de chimayo	1	Chimayo	3657	36.00391	-105.94697	350
+san buenaventura nealtican	1	Nealtican	2272	19.0499	-98.4272	406
+san buenaventura tecaltzingo	0	San Buenaventura Tecaltzingo	2272	19.24778	-98.46056	361
+san buenaventura tekaltsingo	1	San Buenaventura Tecaltzingo	2272	19.24778	-98.46056	361
+san buenaventura tetlananca	1	San Buenaventura	2272	18.90204	-97.92616	316
+san buono	0	San Buono	1471	41.9814	14.56818	290
+san buri	1	Sankhaburi	3341	15.04733	100.16178	100
+san calixto	0	San Calixto	655	8.4028	-73.2076	332
+san calogero	0	San Calogero	1456	38.57447	16.01933	356
+san candido	0	San Candido	1468	46.7324	12.27855	336
+san canzian disonzo	0	San Canzian d'Isonzo	1464	45.7975	13.46639	323
+san caralampio	0	San Caralampio	2274	15.82924	-92.03582	321
+san carlitos	2	Nuevo San Carlitos	2483	8.46153	-82.44183	324
+san carlo	0	San Carlo	1463	44.80361	11.40999	327
+san carlo allarena	0	San Carlo All'Arena	1461	40.86511	14.26291	454
+san carlo canavese	0	San Carlo Canavese	1467	45.24455	7.60572	348
+san carlo condofuri marina	0	San Carlo-Condofuri Marina	1456	37.93324	15.87166	362
+san carlos	0	San Carlos	3725	9.66415	-68.58659	508
+	0	San Carlos	583	-36.42477	-71.958	450
+	0	San Carlos	3656	37.50716	-122.26052	448
+	0	San Carlos	3685	-34.79123	-54.91824	444
+	0	San Carlos	660	8.79577	-75.69947	437	8.80° N 75.70° W
+	0	San Carlos	644	7.79177	-74.77316	416	El Bagre
+	0	San Carlos	132	-33.77464	-69.04299	414
+	0	San Carlos	2404	11.12711	-84.77794	413
+	0	San Carlos	644	6.18789	-74.99315	389
+	0	San Carlos	790	18.47674	-69.89409	383
+	0	San Carlos	2557	13.8422	121.2416	367
+	0	San Carlos	347	-17.40447	-63.732	362
+	0	San Carlos	3655	33.34562	-110.45504	361	Gila County
+	0	San Carlos	3655	33.34588	-111.8507	361	Maricopa County
+	0	San Carlos	660	8.74372	-75.71331	354	8.74° N 75.71° W
+	0	San Carlos	115	-27.74706	-55.89639	353
+	0	San Carlos	2552	7.95972	125.0775	350
+	0	San Carlos	3618	26.29563	-98.07195	350
+	0	San Carlos	134	-25.89317	-65.92906	349
+	0	San Carlos	2549	15.03966	120.76285	342	Province of Pampanga
+	0	San Carlos	2549	15.5448	120.8931	341	Province of Nueva Ecija
+	0	San Carlos	2287	27.95749	-111.04354	336
+	0	San Carlos	2272	19.43882	-97.69035	327	Libres
+	0	San Carlos	2267	24.5828	-98.9434	305
+	0	San Carlos	2272	18.51349	-98.51796	305	Izúcar de Matamoros
+	0	San Carlos	2480	8.47343	-79.95645	294
+	0	San Carlos	2483	8.5205	-82.50465	260
+	0	San Carlos	2498	-5.96667	-77.93333	248
+	0	San Carlos	881	-1.11595	-79.43625	100
+	1	San Carlos del Zulia	3726	9.00098	-71.92683	510
+	1	Benito Juárez	2281	17.83316	-92.5302	416	Macuspana
+	1	Luba	1120	3.45683	8.55465	394
+	1	San Carlos Sija	1138	14.98436	-91.54912	384
+	1	Altamirano	2274	16.88333	-92.15	382	Ocosingo
+	1	Puerto San Carlos	2297	24.78874	-112.10504	374
+	1	Úrsulo Galván	2271	19.40531	-96.3609	372	Ursulo Galván
+	1	Sant Carles de Peralta	953	39.03454	1.56527	351
+	1	Mahatao	2555	20.41585	121.94707	323
+	1	Ejido San Carlos	2285	29.03272	-100.90556	320
+	1	San Carlos Minas	128	-31.1764	-65.10248	309
+	1	San Carlos Yautepec	2275	16.49769	-96.10543	295
+	1	San Carlos de Río Negro	3729	1.92027	-67.06089	100
+	2	Nuevo San Carlos	1153	14.593	-91.6939	460
+	2	Villanueva de San Carlos	951	38.62173	-3.90903	263
+san carlos alzatate	0	San Carlos Alzatate	1155	14.49778	-90.06028	100
+san carlos autopan	0	San Carlos Autopan	2269	19.38583	-99.68722	308
+san carlos buenavista	1	San Carlos	2272	18.51349	-98.51796	305	Izúcar de Matamoros
+san carlos centro	0	San Carlos Centro	119	-31.72864	-61.09192	402
+san carlos city	1	San Carlos	2404	11.12711	-84.77794	413
+san carlos de bariloche	0	San Carlos de Bariloche	131	-41.14557	-71.30822	498
+san carlos de bolivar	0	San Carlos de Bolívar	114	-36.23071	-61.1157	450
+san carlos de guarda	1	San Carlos de Guaroa	652	3.71161	-73.24344	406
+san carlos de guaroa	0	San Carlos de Guaroa	652	3.71161	-73.24344	406
+san carlos de la union	1	La Unión	3261	13.33915	-87.84328	443
+san carlos de puno	1	Puno	2504	-15.84003	-70.02198	511
+san carlos de rio negro	0	San Carlos de Río Negro	3729	1.92027	-67.06089	100
+san carlos del missouri	1	Saint Charles	3634	38.78394	-90.48123	482
+san carlos del misuri	1	Saint Charles	3634	38.78394	-90.48123	482
+san carlos del valle	0	San Carlos del Valle	951	38.84399	-3.24148	309
+san carlos del zulia	0	San Carlos del Zulia	3726	9.00098	-71.92683	510
+san carlos des la rapida	1	Sant Carles de la Ràpita	964	40.61667	0.6	419
+san carlos minas	0	San Carlos Minas	128	-31.1764	-65.10248	309
+san carlos park	0	San Carlos Park	3621	26.4673	-81.80147	423
+san carlos sija	0	San Carlos Sija	1138	14.98436	-91.54912	384
+san carlos y san severino de matanzas	1	Matanzas	688	23.04388	-81.58284	517
+san carlos yautepec	0	San Carlos Yautepec	2275	16.49769	-96.10543	295
+san casciano	2	Rocca San Casciano	1463	44.05871	11.84274	320
+san casciano debagni	1	San Casciano dei Bagni	1470	42.87008	11.87656	273
+san casciano dei bagni	0	San Casciano dei Bagni	1470	42.87008	11.87656	273
+san casciano in val di pesa	0	San Casciano in Val di Pesa	1470	43.65975	11.18494	379
+san casciano val di pesa	1	San Casciano in Val di Pesa	1470	43.65975	11.18494	379
+san casimiro	0	San Casimiro	2549	15.55306	120.78083	345
+	0	San Casimiro	3718	10.00169	-67.01464	100
+san casme del tucson	1	Tucson	3655	32.22174	-110.92648	573
+san cassiano	0	San Cassiano	1460	40.05631	18.33392	331
+	0	San Cassiano	1466	46.27697	9.39743	314
+	1	Sukošan	1246	44.05	15.31667	348
+san castrese	0	San Castrese	1461	41.25862	13.86541	304
+san cataldo	0	San Cataldo	1458	37.48412	13.98542	434
+san cataldu	1	San Cataldo	1458	37.48412	13.98542	434
+san cayetano	0	San Cayetano	2295	21.44931	-104.81479	364
+	0	San Cayetano	2274	16.96119	-92.76016	327
+	0	San Cayetano	655	7.87707	-72.6243	316
+	0	San Cayetano	2286	20.60344	-100.82071	302
+	0	San Cayetano	114	-38.34677	-59.60938	100
+	0	San Cayetano	641	5.3359	-74.02659	100
+	2	Oriente 2da. Sección (San Cayetano)	2281	18.18667	-93.22944	308
+san cebrian	1	San Cebrián de Campos	959	42.20063	-4.53127	266
+san cebrian de campos	0	San Cebrián de Campos	959	42.20063	-4.53127	266
+san cebrian de castro	0	San Cebrián de Castro	959	41.70632	-5.75605	253
+san cebrian de mazote	0	San Cebrián de Mazote	959	41.68022	-5.14847	231
+san cebrian de muda	0	San Cebrián de Mudá	959	42.89261	-4.38719	229
+san celestino	1	San Celestio	2557	13.9258	121.2349	335
+san celestio	0	San Celestio	2557	13.9258	121.2349	335
+san celoni	1	Sant Celoni	964	41.68921	2.48965	423
+san cenon	1	San Zenón	663	9.24217	-74.50037	381
+san cesareo	0	San Cesareo	1469	41.82113	12.80447	402
+san cesario	1	San Cesario di Lecce	1460	40.30221	18.16098	385
+san cesario di lecce	0	San Cesario di Lecce	1460	40.30221	18.16098	385
+san cesario sul panaro	0	San Cesario sul Panaro	1463	44.56352	11.03508	351
+san cha	1	Sanchahe	616	28.49528	106.42833	325
+san cha ho	1	Fuyu	639	44.98336	126.03386	100	44.98° N 126.03° E
+san cha ho chieh	1	Fuyu	639	44.98336	126.03386	100	44.98° N 126.03° E
+san cha tze	1	Sanchazi	639	42.08167	126.60028	482
+san cha tzu	1	Sanchazi	639	42.08167	126.60028	482
+san chan	1	Keshan	638	48.03153	125.86726	100
+san chaung	0	San Chaung	2102	17.0953	96.0992	500
+san chi chang	1	Sanjiang	624	28.94472	106.71056	460
+san chiang	1	Sanjiang	624	28.94472	106.71056	460
+	1	Sanjiang	616	26.6749	109.196	100
+	1	Sanjiang	634	24.72063	112.29442	100
+	1	Sanjiang	633	25.78818	109.60929	100
+san chiang chen	1	Sanjiang	616	26.6749	109.196	100
+	1	Sanjiang	634	24.72063	112.29442	100
+san chiang cheng	1	Sanjiang	634	24.72063	112.29442	100
+san chiang hsien	1	Sanjiang	633	25.78818	109.60929	100
+san chiang hsu	1	Sanjiang	634	24.72063	112.29442	100
+san chiang tung tsu tzu chih hsien	1	Sanjiang	633	25.78818	109.60929	100
+san chiao	1	Sanjiao	624	29.05028	106.73639	455	29.05° N 106.74° E
+san chiao chen	1	Sanjiao	624	29.05028	106.73639	455	29.05° N 106.74° E
+san chiao cheng	1	Sanjiaocheng	612	36.89083	100.99972	405
+san chiao yung	1	Sanxia	3552	24.93448	121.37139	506
+san chih	1	Sanzhi	3552	25.25782	121.50182	437
+san chih hsiang	1	Sanzhi	3552	25.25782	121.50182	437
+san chilis	1	San Gil	645	6.55952	-73.13637	466
+san chirico nuovo	0	San Chirico Nuovo	1459	40.67764	16.07892	317
+san chirico raparo	0	San Chirico Raparo	1459	40.19242	16.07618	305
+san chose	1	San Jose	3656	37.33939	-121.89496	600
+	1	San José	678	9.93388	-84.08489	583
+san chose de chacalis	1	San José de Jáchal	122	-30.24162	-68.74662	414
+san chose de majas	1	San José de Mayo	3683	-34.33898	-56.71339	456
+san chouan	1	San Juan	2636	18.46633	-66.10572	592
+	1	San Juan	3618	26.18924	-98.15529	456
+san choze	1	San Jose	3656	37.33939	-121.89496	600
+san chu chen	1	Sanqu	624	29.64157	105.62161	446
+san chuanas	1	San Juan	2636	18.46633	-66.10572	592
+	1	San Juan	122	-31.53726	-68.52568	504
+	1	San Juan	3618	26.18924	-98.15529	456
+san chuang	1	Sanzhuang	622	35.50333	119.17167	472
+san cipirello	0	San Cipirello	1458	37.96067	13.17732	371
+san ciprian	1	Padrenda	962	42.13333	-8.15	339
+san cipriano daversa	0	San Cipriano d'Aversa	1461	40.99881	14.13173	413
+san cipriano picentino	0	San Cipriano Picentino	1461	40.72008	14.87195	340
+san cipriano po	0	San Cipriano Po	1466	45.10909	9.28089	262
+san cipriano s barbara centinale	0	San Cipriano-S.Barbara-Centinale	1470	43.56863	11.48467	330
+san ciro	1	San Ciro de Acosta	2268	21.65072	-99.81916	385
+san ciro de acosta	0	San Ciro de Acosta	2268	21.65072	-99.81916	385
+san ciro ulmi filci	0	San Ciro-Ulmi-Filci	1458	37.83328	12.78229	335
+san ciupirreddu	1	San Cipirello	1458	37.96067	13.17732	371
+san clemente	0	San Clemente	3656	33.42697	-117.61199	482
+	0	San Clemente	585	-35.53777	-71.487	460
+	0	San Clemente	2512	-13.66667	-76.15	420
+	0	San Clemente	951	39.4041	-2.42819	383
+	0	San Clemente	2283	20.51463	-100.08559	369
+	0	San Clemente	2549	15.7124	120.359	348
+	0	San Clemente	2288	20.08441	-104.25104	308
+	0	San Clemente	1461	41.34027	13.95597	295
+	0	San Clemente	1463	43.93269	12.62707	279
+	2	Cuevas de San Clemente	959	42.13009	-3.5684	182
+san clemente de lima	0	San Clemente de Lima	2295	20.73722	-105.27083	301
+san clemente del tuyu	0	San Clemente del Tuyú	114	-36.35419	-56.72568	405
+san colombano	1	San Colombano al Lambro	1466	45.18322	9.49028	384
+san colombano al lambro	0	San Colombano al Lambro	1466	45.18322	9.49028	384
+san colombano belmonte	0	San Colombano Belmonte	1467	45.38225	7.62101	217
+san cono	0	San Cono	1458	37.28992	14.36709	343
+san cosme	0	San Cosme	115	-27.37137	-58.51112	365
+	1	Xaloztoc	2282	19.40775	-98.04602	401
+	1	Mazatecochco	2282	19.17865	-98.18677	399
+	1	San Cosme y Damián	2716	-27.31922	-56.33223	335
+san cosme atlamaxac	0	San Cosme Atlamaxac	2282	19.2384	-98.22513	338
+san cosme mazatecochco	1	Mazatecochco	2282	19.17865	-98.18677	399
+san cosme mazatocoxco	1	Mazatecochco	2282	19.17865	-98.18677	399
+san cosme xalostoc	1	Xaloztoc	2282	19.40775	-98.04602	401
+san cosme y damian	0	San Cosme y Damián	2716	-27.31922	-56.33223	335
+san cosmo	1	San Cosmo Albanese	1456	39.58363	16.41469	277
+san cosmo albanese	0	San Cosmo Albanese	1456	39.58363	16.41469	277
+san costantino	1	San Costantino Calabro	1456	38.63283	16.07571	332
+san costantino albanese	0	San Costantino Albanese	1459	40.03679	16.30475	274
+san costantino calabro	0	San Costantino Calabro	1456	38.63283	16.07571	332
+san costanzo	0	San Costanzo	1472	43.7672	13.07306	334
+	2	Villar San Costanzo	1467	44.48473	7.38223	270
+san cristina e bissone	1	Santa Cristina	1466	45.15756	9.39976	326
+san cristobal	0	San Cristóbal	3721	7.76593	-72.23576	546
+	0	San Cristóbal	783	18.41713	-70.10682	519
+	0	San Cristobal	690	22.71658	-83.05647	478
+	0	San Cristóbal	119	-30.31038	-61.23492	416
+	0	San Cristobal	963	40.34077	-3.68843	394
+	0	San Cristóbal	646	9.87809	-75.25248	368	San Jacinto
+	0	San Cristóbal	2286	20.6578	-101.47617	365	Irapuato
+	0	San Cristobal	2549	15.55382	120.76703	351
+	0	San Cristóbal	2286	20.98177	-101.70174	340	San Francisco del Rincón
+	0	San Cristóbal	2289	22.59047	-102.23121	319
+	0	San Cristóbal	2270	16.82222	-98.40222	312	Tlacoachistlahuaca
+	0	San Cristóbal	2270	18.16877	-100.48779	310	Ajuchitlán del Progreso
+	0	San Cristóbal	2288	21.68049	-101.93984	305
+	0	San Cristóbal	2270	17.27574	-99.94018	304	Chilpancingo de los Bravo
+	0	San Cristóbal	2271	18.82979	-97.12392	287
+	0	San Cristóbal	646	10.39523	-75.06562	100
+	0	San Cristóbal	2511	-14.74269	-74.22222	100
+	1	Ecatepec de Morelos	2269	19.60006	-99.04855	622
+	1	San Cristóbal de las Casas	2274	16.73006	-92.63825	533
+	1	San Cristóbal Verapaz	1145	15.36663	-90.47825	429
+	1	Carlos A. Carrillo	2271	18.37477	-95.75444	426
+	1	San Pedro de los Baños	2269	19.66958	-99.83572	408
+	1	San Cristóbal Cucho	1147	14.90505	-91.78123	396
+	1	San Cristóbal Totonicapán	1146	14.91682	-91.4406	362
+	1	San Cristóbal Amatlán	2275	16.31777	-96.40923	361
+	1	Mesia	962	43.1	-8.26667	351
+	1	Cea	962	42.4749	-7.98739	347
+	1	Cristóbal	807	18.29405	-71.29298	344
+	1	San Cristóbal Acasaguastlán	1154	14.92485	-89.87427	334
+	1	San Cristóbal Zapotitlán	2288	20.2254	-103.37154	333
+	1	San Cristóbal de la Barranca	2288	21.04451	-103.42888	294
+	1	San Cristóbal Amoltepec	2275	17.28467	-97.57038	267
+	1	Es Migjorn Gran	953	39.94657	4.05121	100
+	2	Atenas de San Cristóbal	1232	15.68333	-87.31667	325
+	2	Ejido San Cristóbal	2269	19.5425	-98.89417	304
+san cristobal acasaguastlan	0	San Cristóbal Acasaguastlán	1154	14.92485	-89.87427	334
+san cristobal amatlan	0	San Cristóbal Amatlán	2275	16.31777	-96.40923	361
+san cristobal amoltepec	0	San Cristóbal Amoltepec	2275	17.28467	-97.57038	267
+san cristobal chacon	0	San Cristóbal Chacón	2273	20.08028	-98.73278	306
+san cristobal cucho	0	San Cristóbal Cucho	1147	14.90505	-91.78123	396
+san cristobal de boedo	0	San Cristóbal de Boedo	959	42.54194	-4.35325	167
+san cristobal de cea	1	Cea	962	42.4749	-7.98739	347
+san cristobal de cuellar	0	San Cristóbal de Cuéllar	959	41.40591	-4.40445	232
+san cristobal de entrevinas	0	San Cristóbal de Entreviñas	959	42.04575	-5.63468	322
+san cristobal de jacas chico	0	San Cristobal de Jacas Chico	2497	-9.88619	-76.50318	283
+san cristobal de la barranca	0	San Cristóbal de la Barranca	2288	21.04451	-103.42888	294
+san cristobal de la cuesta	0	San Cristóbal de la Cuesta	959	41.02919	-5.61771	276
+san cristobal de la laguna	1	La Laguna	952	28.4853	-16.32014	518
+san cristobal de la llave	1	Ignacio de la Llave	2271	18.7258	-95.98696	367
+san cristobal de la polantera	0	San Cristóbal de la Polantera	959	42.39041	-5.90732	298
+san cristobal de la vega	0	San Cristóbal de la Vega	959	41.11214	-4.64448	217
+san cristobal de las casas	0	San Cristóbal de las Casas	2274	16.73006	-92.63825	533
+san cristobal de segovia	0	San Cristóbal de Segovia	959	40.95225	-4.07652	339
+san cristobal ecatepec	1	Ecatepec de Morelos	2269	19.60006	-99.04855	622
+san cristobal ecatepec de morelos	1	Ecatepec de Morelos	2269	19.60006	-99.04855	622
+san cristobal hidalgo	0	San Cristóbal Hidalgo	2272	19.02194	-97.81028	311
+san cristobal honduras	0	San Cristóbal Honduras	2275	16.32528	-97.04111	304
+san cristobal lachirioag	0	San Cristóbal Lachirioag	2275	17.33586	-96.16476	309
+san cristobal las casas	1	San Cristóbal de las Casas	2274	16.73006	-92.63825	533
+san cristobal llave	1	Ignacio de la Llave	2271	18.7258	-95.98696	367
+san cristobal los banos	1	San Pedro de los Baños	2269	19.66958	-99.83572	408
+san cristobal los nava	0	San Cristóbal los Nava	2272	18.99528	-97.83194	309
+san cristobal mazatlan	1	Mazatlán Villa de Flores	2275	18.03228	-96.9138	299
+san cristobal nexquipayac	0	San Cristóbal Nexquipayac	2269	19.58104	-98.93049	382
+san cristobal tepeojuma	1	Tepeojuma	2272	18.72468	-98.44633	368
+san cristobal totonicapan	0	San Cristóbal Totonicapán	1146	14.91682	-91.4406	362
+san cristobal verapaz	0	San Cristóbal Verapaz	1145	15.36663	-90.47825	429
+san cristobal xochimilpa	0	San Cristóbal Xochimilpa	2272	20.06639	-97.9075	304
+san cristobal zapot	1	San Cristóbal Zapotitlán	2288	20.2254	-103.37154	333
+san cristobal zapotitlan	0	San Cristóbal Zapotitlán	2288	20.2254	-103.37154	333
+san cristoforo	0	San Cristoforo	1466	45.44136	9.15921	384
+	0	San Cristoforo	1467	44.69304	8.74939	278
+san cuarin	1	San Quirino	1464	46.03411	12.67846	334
+san cucufate	1	Llanera	965	43.43963	-5.8508	414
+san dalmazzo	2	Borgo San Dalmazzo	1467	44.33785	7.4931	405
+san damaso	0	San Damaso	1463	44.60102	10.97373	345
+san damian	1	San Damiano d'Asti	1467	44.83344	8.06353	364
+san damian teksolok	1	San Damián Texoloc	2282	19.27833	-98.28544	370
+san damian texoloc	0	San Damián Texoloc	2282	19.27833	-98.28544	370
+san damiano	1	San Damiano d'Asti	1467	44.83344	8.06353	364
+san damiano al colle	0	San Damiano al Colle	1466	45.02713	9.3486	276
+san damiano dasti	0	San Damiano d'Asti	1467	44.83344	8.06353	364
+san damiano macra	0	San Damiano Macra	1467	44.48848	7.25606	247
+san daniele	1	San Daniele del Friuli	1464	46.15714	13.00726	383
+san daniele del friuli	0	San Daniele del Friuli	1464	46.15714	13.00726	383
+san daniele po	0	San Daniele Po	1466	45.06727	10.17637	306
+san dau	1	Shantou	634	23.35489	116.67876	658
+san daxeye	1	Santa Fe	3657	35.68698	-105.9378	494
+san defendente	0	San Defendente	1467	44.39088	7.49091	305
+san demetrio corone	0	San Demetrio Corone	1456	39.5699	16.36149	336
+san demetrio ne vestini	0	San Demetrio Ne' Vestini	1471	42.28963	13.55519	324
+san demetrio nei vestini	1	San Demetrio Ne' Vestini	1471	42.28963	13.55519	324
+san denel	1	San Daniele del Friuli	1464	46.15714	13.00726	383
+san desiderio terme	1	Prè Saint Didier	1474	45.76416	6.98579	243
+san didero	0	San Didero	1467	45.13544	7.21301	273
+san diegas	1	San Diego	3656	32.71571	-117.16472	615
+san diego	0	San Diego	3656	32.71571	-117.16472	615
+	0	San Diego	963	40.39003	-3.66787	435
+	0	San Diego	659	10.33384	-73.18048	427
+	0	San Diego	677	9.90028	-84.0017	423
+	0	San Diego	3618	27.76391	-98.2389	364
+	0	San Diego	2557	14.0422	120.6255	354	Province of Batangas
+	0	San Diego	2557	14.1872	121.4867	340	Province of Laguna
+	0	San Diego	2272	19.85667	-97.36111	331
+	0	San Diego	2277	19.00833	-99.65434	317
+	0	San Diego	2288	19.8893	-102.83251	314
+	0	San Diego	1222	14.05	-86.46667	312
+	0	San Diego	2291	24.38202	-107.33104	310
+	0	San Diego	2268	21.91692	-100.101	303
+	0	San Diego	1142	14.78979	-89.77639	275
+	0	San Diego	2269	18.97547	-99.58478	273
+	0	San Diego	3710	10.26057	-67.95363	100
+	1	Xocoyucan	2282	19.30932	-98.37471	356
+	1	San Diego Linares	2277	19.38628	-99.63748	347
+	1	Pedro R. Fernández	115	-28.75115	-58.6549	332
+	1	San Diego Huehuecalco	2269	19.09229	-98.76369	326
+	1	San Diego el Grande	2286	20.88764	-101.40994	315
+	1	San Diego de Alcalá	2286	20.0304	-100.86386	306
+	1	Ejido San Diego	2269	19.41329	-99.82537	304
+	2	Rancho San Diego	3656	32.74727	-116.9353	433
+	2	Barrio San Diego	2275	17.27917	-97.67417	312
+	2	Potrero de San Diego	2269	19.48557	-100.08205	301
+san diego alcala	0	San Diego Alcalá	2269	19.45121	-99.62115	358
+san diego alkala	1	San Diego Alcalá	2269	19.45121	-99.62115	358
+san diego country estates	0	San Diego Country Estates	3656	33.00671	-116.78364	401
+san diego de alcala	0	San Diego de Alcalá	2286	20.0304	-100.86386	306
+san diego de alejandria	0	San Diego de Alejandría	2288	20.99306	-101.99322	373
+san diego de alekhandrija	1	San Diego de Alejandría	2288	20.99306	-101.99322	373
+san diego de alkala	1	San Diego de Alcalá	2286	20.0304	-100.86386	306
+san diego de la union	0	San Diego de la Unión	2286	21.46788	-100.87298	385
+san diego de los banos	0	San Diego de Los Baños	683	22.64711	-83.36829	322
+san diego de ubate	2	Villa de San Diego de Ubaté	641	5.30933	-73.81575	431
+san diego del cerrito	0	San Diego del Cerrito	2269	19.50866	-100.00732	338
+san diego del serrito	1	San Diego del Cerrito	2269	19.50866	-100.00732	338
+san diego ehl grande	1	San Diego el Grande	2286	20.88764	-101.40994	315
+san diego ehl organal	1	San Diego el Organal	2272	18.73083	-98.51667	330
+san diego el grande	0	San Diego el Grande	2286	20.88764	-101.40994	315
+san diego el organal	0	San Diego el Organal	2272	18.73083	-98.51667	330
+san diego huehuecalco	0	San Diego Huehuecalco	2269	19.09229	-98.76369	326
+san diego kantri ehstejts	1	San Diego Country Estates	3656	33.00671	-116.78364	401
+san diego la huerta	0	San Diego la Huerta	2269	19.14472	-99.63333	341
+san diego la uerta	1	San Diego la Huerta	2269	19.14472	-99.63333	341
+san diego linares	0	San Diego Linares	2277	19.38628	-99.63748	347
+san diego los padres cuexcontitlan seccion 5 b	0	San Diego los Padres Cuexcontitlán Sección 5 B	2269	19.37611	-99.61222	351
+san diego los padres kuekskontitlan sekson 5 b	1	San Diego los Padres Cuexcontitlán Sección 5 B	2269	19.37611	-99.61222	351
+san diego ueuekalko	1	San Diego Huehuecalco	2269	19.09229	-98.76369	326
+san diego xocoyucan	1	Xocoyucan	2282	19.30932	-98.37471	356
+san diegu	1	San Diego	3656	32.71571	-117.16472	615
+san dieguito ranch	1	Rancho Santa Fe	3656	33.02032	-117.20281	350
+san dieguito xochimanca	0	San Dieguito Xochimanca	2269	19.49126	-98.82501	372
+san dieqo	1	San Diego	3656	32.71571	-117.16472	615
+san dijego	1	San Diego	3656	32.71571	-117.16472	615
+san dimas	0	San Dimas	3656	34.10668	-117.80673	454
+	2	Ex-Rancho San Dimas	2269	19.17389	-99.56528	392
+san dionisio	0	San Dionisio	2400	12.76023	-85.85018	359
+	0	San Dionisio	2547	11.271	123.0964	350
+	1	Yuma	3655	32.72532	-114.6244	498
+	1	San Dionisio Ocotepec	2275	16.79686	-96.39575	374
+	1	Yauhquemehcan	2282	19.40697	-98.1823	362
+	1	San Dionisio Ocotlán	2275	16.74651	-96.68002	301
+san dionisio del mar	0	San Dionisio del Mar	2275	16.32371	-94.7583	350
+san dionisio ocotepec	0	San Dionisio Ocotepec	2275	16.79686	-96.39575	374
+san dionisio ocotlan	0	San Dionisio Ocotlán	2275	16.74651	-96.68002	301
+san dionisio okotepek	1	San Dionisio Ocotepec	2275	16.79686	-96.39575	374
+san dionisio okotlan	1	San Dionisio Ocotlán	2275	16.74651	-96.68002	301
+san dionisio yauhquemehcan	1	Yauhquemehcan	2282	19.40697	-98.1823	362
+san dionysio	1	Yuma	3655	32.72532	-114.6244	498
+san diyego	1	San Diego	3656	32.71571	-117.16472	615
+san domenico	2	Chiusano di San Domenico	1461	40.93312	14.91634	316
+san domingo	1	São Domingos	1181	12.40194	-16.20056	378
+	1	São Domingos	705	15.02438	-23.5625	347
+san domingos	1	São Domingos	1181	12.40194	-16.20056	378
+	1	São Domingos	705	15.02438	-23.5625	347
+san dona di piave	0	San Donà di Piave	1462	45.63019	12.5681	462
+san dona di pjave	1	San Donà di Piave	1462	45.63019	12.5681	462
+san dona dzi pjaveh	1	San Donà di Piave	1462	45.63019	12.5681	462
+san donaci	0	San Donaci	1460	40.44853	17.92252	384
+san donato	0	San Donato	1467	45.08201	7.66485	421
+	0	San Donato	1470	43.70298	10.78754	326
+	1	San Donato di Ninea	1456	39.71156	16.04742	275
+san donato di lecce	0	San Donato di Lecce	1460	40.26728	18.18256	365
+san donato di ninea	0	San Donato di Ninea	1456	39.71156	16.04742	275
+san donato milanese	0	San Donato Milanese	1466	45.41047	9.26838	445
+san donato val di comino	0	San Donato Val di Comino	1469	41.70726	13.8122	310
+san donnino	0	San Donnino	1470	43.79547	11.14654	376
+	1	Fidenza	1463	44.86694	10.06039	434
+san dono	2	Massanzago-Ca' Baglioni-San Dono	1462	45.5563	12.00731	353
+san dordi in bosco	1	San Giorgio in Bosco	1462	45.58863	11.80736	334
+san dorligo della valle	1	Dolina	1464	45.6008	13.85929	328
+san dyega	1	San Diego	3656	32.71571	-117.16472	615
+san dzasinto	1	San Jacinto	3656	33.78391	-116.95864	467
+san dzhasinta	1	San Jacinto	3656	33.78391	-116.95864	467
+san dzhasinto	1	San Jacinto	3656	33.78391	-116.95864	467
+san dzhemini	1	San Gemini	1475	42.61378	12.54528	353
+san dzhenezio ed uniti	1	San Genesio ed Uniti	1466	45.23414	9.17997	348
+san dzhenezo ehd juniti	1	San Genesio ed Uniti	1466	45.23414	9.17997	348
+san dzhiljan	1	San Ġiljan	2183	35.91839	14.48977	414
+san dzhoakvin	1	San Joaquin	3656	36.60662	-120.18904	361
+san dzhoakvin khills	1	San Joaquin Hills	3656	33.61169	-117.83672	320
+san dzhordzho in bosko	1	San Giorgio in Bosco	1462	45.58863	11.80736	334
+san dzhose	1	San Jose	2553	12.35275	121.06761	516	Occidental Mindoro
+san dzhovani di dzherache	1	San Giovanni di Gerace	1456	38.36508	16.2777	274
+san dzhovanni di dzherache	1	San Giovanni di Gerace	1456	38.36508	16.2777	274
+san dzhsidro	1	San Ysidro	3657	32.35093	-106.81112	332
+san eduardo	0	San Eduardo	2546	12.1679	125.4503	334
+	0	San Eduardo	642	5.22396	-73.07696	273
+	1	Berbeo	642	5.22675	-73.12608	244
+san egreve	1	Saint-Égrève	1020	45.23313	5.68154	420
+san ehlias	1	San Elías	2286	20.63384	-100.84146	334
+san ehsteban	1	San Esteban	2273	20.54424	-98.06006	329
+san ehsteban atatlauka	1	San Esteban Atatlahuca	2275	17.06678	-97.6781	270
+san ehsteban de abakho	1	San Esteban de Abajo	2285	25.70802	-103.00034	307
+san ehsteban de gormas	1	San Esteban de Gormaz	959	41.57436	-3.20418	352
+san ehsteban san migel tateposko	1	San Esteban (San Miguel Tateposco)	2288	20.79889	-103.37444	357
+san ehsteban tisatlan	1	San Esteban Tizatlán	2282	19.33911	-98.21374	379
+san el hagar	1	Şān al Ḩajar al Qiblīyah	924	30.97478	31.87231	449
+san el hagar el qibliya	1	Şān al Ḩajar al Qiblīyah	924	30.97478	31.87231	449
+san elia fiumerapido	1	Sant'Elia Fiumerapido	1469	41.53304	13.86268	363
+san elias	0	San Elías	2286	20.63384	-100.84146	334
+san elizario	0	San Elizario	3618	31.58511	-106.27276	395
+san elpido a mare	1	Sant'Elpidio a Mare	1472	43.23024	13.68819	373
+san emeterio	1	Bimenes	965	43.31667	-5.55	329
+san emiliano	0	San Emiliano	959	42.97164	-6.00075	289
+san emilio	0	San Emilio	2548	17.22611	120.61167	100
+san enrique	0	San Enrique	2547	10.4161	122.8504	399	Province of Negros Occidental
+	0	San Enrique	2547	11.0712	122.656	342	Province of Iloilo
+	0	San Enrique	2547	10.6539	122.7172	100	Province of Guimaras
+san enrique de guadiaro	0	San Enrique de Guadiaro	947	36.30475	-5.29095	303
+san estaban	1	Laur	2549	15.5865	121.1834	428
+san estanislao	0	San Estanislao	646	10.39833	-75.15111	422
+san esteban	0	San Esteban	586	-32.79871	-70.5807	423
+	0	San Esteban	1219	15.21231	-85.76996	354
+	0	San Esteban	2273	20.54424	-98.06006	329
+	0	San Esteban	2548	17.3299	120.4451	100
+	1	Culleredo	962	43.28788	-8.38858	448
+	1	Tepetlixpa	2269	19.02891	-98.8205	412
+	1	San Estevan	461	18.15413	-88.51129	333
+	1	Ambía	962	42.20578	-7.73707	328
+	1	Necoxcalco	2272	18.46092	-97.29827	323
+	1	Río Esteban	1220	15.83333	-86.3	309
+	1	Cuautempan	2272	19.9138	-97.79498	304
+	1	San Esteban Atatlahuca	2275	17.06678	-97.6781	270
+	1	Brime de Urz	959	42.03794	-5.87326	220
+	2	Pedrajas de San Esteban	959	41.34145	-4.58225	353
+	2	La Fuente de San Esteban	959	40.80161	-6.25852	317
+	2	Miño de San Esteban	959	41.53584	-3.34579	193
+san esteban atatlahuca	0	San Esteban Atatlahuca	2275	17.06678	-97.6781	270
+san esteban cuautempan	1	Cuautempan	2272	19.9138	-97.79498	304
+san esteban cuecuecuantitla	1	San Esteban Cuecuecuautitla	2269	19.01388	-98.8435	327
+san esteban cuecuecuautitla	0	San Esteban Cuecuecuautitla	2269	19.01388	-98.8435	327
+san esteban de abajo	0	San Esteban de Abajo	2285	25.70802	-103.00034	307
+san esteban de gormas	1	San Esteban de Gormaz	959	41.57436	-3.20418	352
+san esteban de gormaz	0	San Esteban de Gormaz	959	41.57436	-3.20418	352
+san esteban de la sierra	0	San Esteban de la Sierra	959	40.5068	-5.90619	263
+san esteban de los patos	0	San Esteban de los Patos	959	40.74705	-4.62413	166
+san esteban de nogales	0	San Esteban de Nogales	959	42.15995	-5.93065	256
+san esteban del molar	0	San Esteban del Molar	959	41.93717	-5.55158	225
+san esteban del valle	0	San Esteban del Valle	959	40.2751	-4.98215	294
+san esteban necoxalco	1	Necoxcalco	2272	18.46092	-97.29827	323
+san esteban necoxcalco	1	Necoxcalco	2272	18.46092	-97.29827	323
+san esteban san miguel tateposco	0	San Esteban (San Miguel Tateposco)	2288	20.79889	-103.37444	357
+san esteban tizatlan	0	San Esteban Tizatlán	2282	19.33911	-98.21374	379
+san estebantepetlixpa	1	Tepetlixpa	2269	19.02891	-98.8205	412
+san estebo	1	Luintra	962	42.40964	-7.72682	311
+san estevan	0	San Estevan	461	18.15413	-88.51129	333
+san eugenio	0	San Eugenio	2548	16.3598	120.357	357
+	1	Artigas	3677	-30.40431	-56.46926	464
+san eustacio	1	Sant'Eustachio	1469	41.89931	12.47721	297
+san fabian	0	San Fabian	2549	15.59629	120.90663	337
+	0	San Fabian	2548	16.1231	120.4056	100
+san fabian de alico	0	San Fabián de Alico	583	-36.51952	-71.58608	100
+san faliu da gishuls	1	Sant Feliu de Guíxols	964	41.78333	3.03333	434
+san fedele intelvi	0	San Fedele Intelvi	1466	45.96768	9.08074	323
+san fedele intelvi di sopra	1	San Fedele Superiore	1466	45.96667	9.06667	322
+san fedele lusignano	0	San Fedele-Lusignano	1465	44.04559	8.18078	320
+san fedele superiore	0	San Fedele Superiore	1466	45.96667	9.06667	322
+san fele	0	San Fele	1459	40.81647	15.54043	306
+san felice	0	San Felice	1466	45.14301	10.07373	309
+	0	San Felice	1468	46.49429	11.13022	240
+	1	San Felice sul Panaro	1463	44.83671	11.13791	386

@@ -1,0 +1,1354 @@
+#9b12d0181f73
+>a
+al qahirah	1	Cairo	930	30.06263	31.24967	728
+anoi	1	Hanoi	3739	21.0245	105.84117	721
+addis ababa	0	Addis Ababa	979	9.02497	38.74689	689
+ankara	0	Ankara	3478	39.91987	32.85427	685
+asumumbay	1	Mumbai	1369	19.07283	72.88261	710
+ahmedabad	0	Ahmedabad	1378	23.02579	72.58727	680
+abidjan	0	Abidjan	579	5.35444	-4.00167	680
+abuja	0	Abuja	2389	9.05785	7.49508	673
+alexandria	0	Alexandria	935	31.20176	29.91582	672
+amphoe phra nakhon	1	Bangkok	3357	13.75398	100.50144	701
+algiers	0	Algiers	817	36.73225	3.08746	667
+aebura	1	New York City	3645	40.71427	-74.00597	694
+al riad	1	Riyadh	2874	24.68773	46.72185	692
+accra	0	Accra	1081	5.55602	-0.1969	659
+abu dhabi	0	Abu Dhabi	11	24.45118	54.39696	656
+anshan	0	Anshan	631	41.12361	122.99	652
+astana	0	Astana	1722	51.1801	71.44598	649
+asuncion	0	Asunción	2723	-25.28646	-57.647	647
+agia petroupole	1	Saint Petersburg	2778	59.93863	30.31413	673
+antananarivo	0	Antananarivo	1984	-18.91368	47.53613	643
+amman	0	Amman	1499	31.95522	35.94503	641
+altepetl in cabo	1	Cape Town	3842	-33.92584	18.42322	668
+an roimh	1	Rome	1469	41.89193	12.51133	667
+a muong	1	Xiamen	626	24.47979	118.08187	666
+al jizah	1	Giza	931	30.00944	31.20861	664
+a habana	1	Havana	684	23.13302	-82.38304	664
+aleppo	0	Aleppo	3273	36.20124	37.16117	632
+ashgabat	0	Ashgabat	3414	37.95	58.38333	631
+al khartum	1	Khartoum	2919	15.55177	32.53241	660
+almaty	0	Almaty	1720	43.25249	76.9115	630
+angelopolis	1	Los Angeles	3656	34.05223	-118.24368	658
+adana	0	Adana	3453	36.98615	35.32531	626
+ad dar al bayda	1	Casablanca	1902	33.58831	-7.61138	656
+al rabat	1	Rabat	1903	34.01325	-6.83255	652
+al sham	1	Damascus	3277	33.5102	36.29128	650
+arare	1	Harare	3868	-17.82772	31.05337	649
+auckland	0	Auckland	2454	-36.84853	174.76349	619
+azmir	1	İzmir	3454	38.41273	27.13838	647
+adelaide	0	Adelaide	152	-34.92866	138.59863	617
+amsterdam	0	Amsterdam	2409	52.37403	4.88969	617
+>al
+al qahirah	1	Cairo	930	30.06263	31.24967	728
+alexandria	0	Alexandria	935	31.20176	29.91582	672
+algiers	0	Algiers	817	36.73225	3.08746	667
+al riad	1	Riyadh	2874	24.68773	46.72185	692
+altepetl in cabo	1	Cape Town	3842	-33.92584	18.42322	668
+al jizah	1	Giza	931	30.00944	31.20861	664
+aleppo	0	Aleppo	3273	36.20124	37.16117	632
+al khartum	1	Khartoum	2919	15.55177	32.53241	660
+almaty	0	Almaty	1720	43.25249	76.9115	630
+aldar albyda	1	Casablanca	1902	33.58831	-7.61138	656
+al rabat	1	Rabat	1903	34.01325	-6.83255	652
+al sham	1	Damascus	3277	33.5102	36.29128	650
+alexandria	1	Mashhad	1427	36.29807	59.60567	636
+al mawsil al jadidah	0	Al Mawşil al Jadīdah	1402	36.33271	43.10555	602
+al sharjah	1	Sharjah	12	25.3342	55.41221	626
+al mawsil	1	Mosul	1402	36.335	43.11889	623
+al ain city	0	Al Ain City	11	24.19167	55.76056	593
+al yahudiya	1	Isfahan	1428	32.65246	51.67462	619
+aligarh	0	Alīgarh	1366	27.88145	78.07464	588
+altepetl juarez	1	Ciudad Juárez	2290	31.72024	-106.46084	618
+al hudaydah	0	Al Ḩudaydah	3817	14.79781	42.95452	587
+al basra	1	Basrah	1399	30.50852	47.7804	612
+al madina	1	Madinah	2866	24.46861	39.61417	611
+al ahmadi	0	Al Aḩmadī	1690	29.07694	48.08389	580
+al mansurah	0	Al Mansurah	915	31.03637	31.38069	579
+al mahallah al kubra	0	Al Maḩallah al Kubrá	910	30.97063	31.1669	577
+albuquerque	0	Albuquerque	3657	35.08449	-106.65114	575
+alahabadas	1	Prayagraj	1366	25.44478	81.84322	603
+al fayyum	0	Al Fayyum	917	29.30995	30.8418	572
+al kuds	1	Jerusalem	1332	31.76904	35.21633	599
+al khusus	0	Al Khuşūş	914	30.15293	31.31501	569
+altepetl chihuahuah	1	Chihuahua	2290	28.63528	-106.08889	597
+al hillah	0	Al Hillah	1408	32.46367	44.41963	566
+aleksandrovka	1	Donetsk	3587	48.023	37.80224	596
+al kharj	0	Al Kharj	2874	24.15541	47.33457	563
+al hasakah	0	Al Ḩasakah	3272	36.50237	40.74772	563
+alor setar	0	Alor Setar	2299	6.12104	100.36014	562
+al hoceima	0	Al Hoceïma	1894	35.25165	-3.93723	560
+alanya	0	Alanya	3450	36.54375	31.99982	556
+al qadarif	0	Al Qadarif	2925	14.03493	35.38344	556
+>am
+amphoe phra nakhon	1	Bangkok	3357	13.75398	100.50144	701
+amadavad	1	Ahmedabad	1378	23.02579	72.58727	680
+ampitzan	1	Abidjan	579	5.35444	-4.00167	680
+ampouza	1	Abuja	2389	9.05785	7.49508	673
+amman	0	Amman	1499	31.95522	35.94503	641
+amoy	1	Xiamen	626	24.47979	118.08187	666
+ampou ntampi	1	Abu Dhabi	11	24.45118	54.39696	656
+amsterdam	0	Amsterdam	2409	52.37403	4.88969	617
+amritsar	0	Amritsar	1383	31.62234	74.87534	606
+amborg	1	Hamburg	757	53.55073	9.99302	630
+amed	1	Diyarbakır	3459	37.91363	40.21721	626
+amravati	0	Amravati	1369	20.93333	77.75	581
+ambattur	0	Ambattur	1363	13.09818	80.16152	567
+amagasaki	0	Amagasaki	1510	34.71667	135.41667	566
+ambato	0	Ambato	879	-1.24908	-78.61675	559
+ambon	0	Ambon	1298	-3.69583	128.18333	554
+amberes	1	Antwerp	255	51.22047	4.40026	572
+ambarnath	0	Ambarnath	1369	19.2	73.16667	540
+americana	0	Americana	373	-22.73917	-47.33139	539
+amol	0	Āmol	1419	36.46961	52.35072	538
+amarapura	0	Amarapura	2109	21.90709	96.04894	538
+ami	1	Mataram	1305	-8.58333	116.11667	564
+amisos	1	Samsun	3518	41.27976	36.3361	560
+amarillo	0	Amarillo	3618	35.222	-101.8313	530
+ambala	0	Ambāla	1372	30.36099	76.79782	529
+amroha	0	Amroha	1366	28.90314	78.46984	525
+amadora	0	Amadora	2672	38.75382	-9.23083	525
+amara	1	Al ‘Amārah	1410	31.83561	47.14483	551
+amiens	0	Amiens	1016	49.9	2.3	516
+amersfoort	0	Amersfoort	2416	52.155	5.3875	515
+ampang	0	Ampang	2312	3.15	101.76667	510
+amaigbo	0	Amaigbo	2375	5.78917	7.83829	510
+amherst	0	Amherst	3645	42.97839	-78.79976	509
+ambikapur	0	Ambikāpur	1382	23.11892	83.19537	508
+amanfrom	0	Amanfrom	1081	5.53532	-0.39827	508
+amreli	0	Amreli	1378	21.59983	71.21169	507
+ampantan	1	Abadan	1417	30.3392	48.3043	536
+amasya	0	Amasya	3519	40.65333	35.83306	506
+ambur	0	Ambur	1363	12.79163	78.71644	506
+amphoe muang chon buri	1	Chon Buri	3384	13.3622	100.98345	534
+>an
+anoi	1	Hanoi	3739	21.0245	105.84117	721
+ankara	0	Ankara	3478	39.91987	32.85427	685
+antis ampempa	1	Addis Ababa	979	9.02497	38.74689	689
+anshan	0	Anshan	631	41.12361	122.99	652
+antananarivo	0	Antananarivo	1984	-18.91368	47.53613	643
+an roimh	1	Rome	1469	41.89193	12.51133	667
+angelopolis	1	Los Angeles	3656	34.05223	-118.24368	658
+anafi	1	Casablanca	1902	33.58831	-7.61138	656
+an damaisc	1	Damascus	3277	33.5102	36.29128	650
+antalya	0	Antalya	3450	36.90812	30.69556	613
+anyang	0	Anyang	619	36.096	114.38278	606	36.10° N 114.38° E
+antep	1	Gaziantep	3468	37.05944	37.3825	635
+an bhruiseil	1	Brussels	257	50.85045	4.34878	631
+antioch on sarus	1	Adana	3453	36.98615	35.32531	626
+antipolo	0	Antipolo	2557	14.62578	121.12251	596
+ankang	0	Ankang	621	32.68	109.01722	594
+angelopolis	1	Puebla	2272	19.04778	-98.20723	623
+anqing	0	Anqing	617	30.51365	117.04723	591
+an ta	1	Daqing	638	46.58333	125	621
+anshun	0	Anshun	616	26.25	105.93333	588
+andijon	0	Andijon	3700	40.78338	72.35067	587
+an aithin	1	Athens	1130	37.98376	23.72784	612
+andautonia	1	Zagreb	1245	45.81444	15.97798	612
+ansan si	0	Ansan-si	1676	37.32361	126.82194	579
+anyang si	0	Anyang-si	1676	37.3925	126.92694	577
+anten	1	Aden	3823	12.77957	45.03852	603
+ananindeua	0	Ananindeua	363	-1.36556	-48.37222	573
+antwerp	0	Antwerp	255	51.22047	4.40026	572
+angeles city	0	Angeles City	2549	15.15	120.58333	568
+anډyana pwlys	1	Indianapolis	3622	39.76838	-86.15804	595
+an tzu	1	Langfang	627	39.52079	116.71471	594
+an bhrataslaiv	1	Bratislava	3181	48.14816	17.10674	593
+an tung hsien	1	Dandong	631	40.12917	124.39472	591
+antakya	0	Antakya	3466	36.20655	36.15722	560
+antofagasta	0	Antofagasta	592	-23.65094	-70.39752	560
+anastasiopolis	1	Erzurum	3497	39.90861	41.27694	589
+anqiu	0	Anqiu	622	36.43417	119.1925	556
+anaheim	0	Anaheim	3656	33.83529	-117.9145	555
+ankantir	1	Agadir	1901	30.42018	-9.59815	584
+an i hsien	1	Yuncheng	620	35.02306	110.99278	583
+>ar
+ar riaad	1	Riyadh	2874	24.68773	46.72185	692
+ar chab	1	Cape Town	3842	-33.92584	18.42322	668
+argel	1	Algiers	817	36.73225	3.08746	667
+ar rabat	1	Rabat	1903	34.01325	-6.83255	652
+arare	1	Harare	3868	-17.82772	31.05337	649
+arequipa	0	Arequipa	2505	-16.39899	-71.53747	608
+arifwala	0	Arifwala	2564	30.29058	73.06574	593
+arrecife	1	Recife	360	-8.05389	-34.88111	622
+arbeel	1	Erbil	1405	36.19117	44.00943	621
+aracaju	0	Aracaju	371	-10.91111	-37.07167	582
+arusha	0	Arusha	3567	-3.36667	36.68333	579
+ar raqqah	0	Ar Raqqah	3266	35.95283	39.00788	573
+arak	0	Arāk	1434	34.09493	49.69809	570
+arx vorthensis	1	Fort Worth	3618	32.72541	-97.32085	600
+ariel	1	Jerusalem	1332	31.76904	35.21633	599
+ardabil	0	Ardabīl	1431	38.2498	48.2933	561
+aran	1	Oran	840	35.69906	-0.63588	590
+ard ar rum	1	Erzurum	3497	39.90861	41.27694	589
+arlington	0	Arlington	3618	32.73569	-97.10807	559
+arkhangelsk	0	Arkhangel’sk	2822	64.5461	40.55183	554
+armenia	0	Armenia	669	4.53656	-75.67263	548
+arbela	1	Irbid	1496	32.55556	35.85	576
+arhus	0	Århus	770	56.15674	10.21076	546
+arehnburg	1	Orenburg	2827	51.76712	55.09883	575
+artux	0	Artux	611	39.70842	76.17971	545
+ar rayyan	0	Ar Rayyān	2728	25.29194	51.42444	544
+arsinoe	1	Al Fayyum	917	29.30995	30.8418	572
+arrah	0	Arrah	1376	25.55629	84.66335	542
+arrlanra nagaram	1	Atlanta	3632	33.749	-84.38798	571
+arapiraca	0	Arapiraca	366	-9.7525	-36.66111	539
+arica	0	Arica	595	-18.47552	-70.30058	538
+archway	0	Archway	1038	51.56733	-0.13415	533
+aracatuba	0	Araçatuba	373	-21.20889	-50.43278	532
+arroyo naranjo	0	Arroyo Naranjo	684	23.03811	-82.37703	532
+arlington	0	Arlington	3619	38.88101	-77.10428	532
+arba minch	0	Arba Minch	968	6.03333	37.55	530
+arish	0	Arīsh	926	31.13159	33.79844	530
+armavir	0	Armavir	2821	44.99849	41.11472	530
+arnavutkoey	0	Arnavutköy	3503	41.18355	28.7402	530
+araguaina	0	Araguaína	361	-7.19111	-48.20722	526
+>b
+beijing	0	Beijing	637	39.9075	116.39723	758
+bogota	0	Bogotá	673	4.60971	-74.08175	719
+baghdad	0	Baghdad	1412	33.34058	44.40088	716
+bangkok	0	Bangkok	3357	13.75398	100.50144	701
+baoan	1	Shenzhen	634	22.54554	114.0683	724
+bengaluru	0	Bengaluru	1370	12.97194	77.59369	693
+batavia	1	Jakarta	1306	-6.21462	106.84513	723
+bamako	0	Bamako	2100	12.60915	-7.97522	693
+bizanc	1	Istanbul	3503	41.01384	28.94966	720
+bu han chhi	1	Wuhan	625	30.58333	114.26667	714
+berlin	0	Berlin	755	52.52437	13.41053	683
+bom	1	Mumbai	1369	19.07283	72.88261	710
+buenos aires	0	Buenos Aires	118	-34.61315	-58.37723	676
+baku	0	Baku	190	40.37767	49.89201	667
+baoan	0	Bao'an	634	22.55213	113.88288	665
+brasilia	0	Brasília	383	-15.77972	-47.92972	664
+bandar raya new york	1	New York City	3645	40.71427	-74.00597	694
+brazzaville	0	Brazzaville	538	-4.26613	15.28318	660
+beirut	0	Beirut	1745	33.89332	35.50157	658
+bucharest	0	Bucharest	2774	44.43225	26.10626	657
+bhaganagar	1	Hyderabad	1367	17.38405	78.45636	684
+budapest	0	Budapest	1277	47.49835	19.04045	654
+busan	0	Busan	1681	35.10168	129.03004	652
+binh nhuong	1	Pyongyang	1662	39.03385	125.75432	681
+bydgn	1	Abidjan	579	5.35444	-4.00167	680
+bursa	0	Bursa	3483	40.19559	29.06013	649
+baoding	0	Baoding	627	38.87288	115.46246	644
+baotou	0	Baotou	636	40.6516	109.84389	644
+brisbane	0	Brisbane	154	-27.46794	153.02809	644
+brooklyn	0	Brooklyn	3645	40.6501	-73.94958	644
+betuyrbukh	1	Saint Petersburg	2778	59.93863	30.31413	673
+bwgh	1	Abuja	2389	9.05785	7.49508	673
+belo horizonte	0	Belo Horizonte	378	-19.92083	-43.93778	643
+bazhong	0	Bazhong	614	31.8694	106.74432	643	31.87° N 106.74° E
+bekasi	0	Bekasi	1297	-6.2349	106.9896	642
+belgrade	0	Belgrade	2775	44.80401	20.46513	641
+bandung	0	Bandung	1297	-6.92222	107.60694	640
+byen kano	1	Kano	2360	12.00012	8.51672	669
+baoshan	0	Baoshan	628	31.40845	121.48956	636
+bu sek chhi	1	Wuxi	615	31.56887	120.28857	664
+>ba
+bac kinh	1	Beijing	637	39.9075	116.39723	758
+baghdad	0	Baghdad	1412	33.34058	44.40088	716
+bangkok	0	Bangkok	3357	13.75398	100.50144	701
+baoan	1	Shenzhen	634	22.54554	114.0683	724
+batavia	1	Jakarta	1306	-6.21462	106.84513	723
+bamako	0	Bamako	2100	12.60915	-7.97522	693
+bagata	1	Bogotá	673	4.60971	-74.08175	719
+baku	0	Baku	190	40.37767	49.89201	667
+baoan	0	Bao'an	634	22.55213	113.88288	665
+bandar raya new york	1	New York City	3645	40.71427	-74.00597	694
+bangalor	1	Bengaluru	1370	12.97194	77.59369	693
+baires	1	Buenos Aires	118	-34.61315	-58.37723	676
+baoding	0	Baoding	627	38.87288	115.46246	644
+baotou	0	Baotou	636	40.6516	109.84389	644
+bazhong	0	Bazhong	614	31.8694	106.74432	643	31.87° N 106.74° E
+bandung	0	Bandung	1297	-6.92222	107.60694	640
+baoshan	0	Baoshan	628	31.40845	121.48956	636
+bahsihleihya	1	Brasília	383	-15.77972	-47.92972	664
+baariis	1	Paris	1024	48.85341	2.3488	663
+baeyrut	1	Beirut	1745	33.89332	35.50157	658
+bayan nur	0	Bayan Nur	636	40.74143	107.38599	625
+barsobia	1	Warsaw	2572	52.22977	21.01178	653
+barcelona	0	Barcelona	964	41.38879	2.15899	623
+bangui	0	Bangui	526	4.36122	18.55496	621
+baoji	0	Baoji	621	34.36775	107.23705	616
+bannu	0	Bannu	2565	32.98527	70.60403	613
+bahia	1	Salvador	369	-12.97563	-38.49096	643
+basrah	0	Basrah	1399	30.50852	47.7804	612
+batam	0	Batam	1316	1.14937	104.02491	611
+barquisimeto	0	Barquisimeto	3727	10.0647	-69.35703	609
+barranquilla	0	Barranquilla	661	10.96854	-74.78132	608
+barra do rio negro	1	Manaus	368	-3.10194	-60.025	635
+bandar lampung	0	Bandar Lampung	1308	-5.42917	105.26111	604
+bakwanga	1	Mbuji-Mayi	491	-6.13603	23.58979	632
+baile atha cliath	1	Dublin	1329	53.33306	-6.24889	631
+baoshan	0	Baoshan	610	25.11626	99.16366	597
+bahawalpur	0	Bahawalpur	2564	29.39779	71.6752	596
+baroda	1	Vadodara	1378	22.29941	73.20812	626
+balenzia	1	Valencia	3710	10.16153	-68.00044	621
+barcelona	0	Barcelona	3711	10.1384	-64.68769	591
+>ban
+bangkok	0	Bangkok	3357	13.75398	100.50144	701
+bandar raya new york	1	New York City	3645	40.71427	-74.00597	694
+bangalor	1	Bengaluru	1370	12.97194	77.59369	693
+bandung	0	Bandung	1297	-6.92222	107.60694	640
+bangui	0	Bangui	526	4.36122	18.55496	621
+bannu	0	Bannu	2565	32.98527	70.60403	613
+bandar lampung	0	Bandar Lampung	1308	-5.42917	105.26111	604
+banjarmasin	0	Banjarmasin	1320	-3.31987	114.59075	582
+banaras	1	Varanasi	1366	25.31668	83.01041	607
+banqiao	0	Banqiao	3552	25.01427	121.46719	574
+banan	0	Banan	624	29.37861	106.54	571
+bang phu	1	Bengbu	617	32.94083	117.36083	599
+ban khe	1	Benxi	631	41.28861	123.765	594
+bandar e naser	1	Ahvaz	1417	31.31901	48.6842	592
+bangasi	1	Benghazi	1873	32.11486	20.06859	588
+bandar abbas	0	Bandar Abbas	1443	27.1865	56.2808	555
+bankouber	1	Vancouver	467	49.24966	-123.11934	582
+banjarbaru	0	Banjarbaru	1320	-3.4406	114.8365	547
+bandaraya melaka	1	Malacca	2311	2.196	102.2405	576
+bani suwayf	0	Banī Suwayf	919	29.07441	31.09785	544
+banda aceh	0	Banda Aceh	1290	5.54167	95.33333	543
+bandaraya quebec	1	Québec	470	46.81228	-71.21454	573
+bandaka	1	Mbandaka	503	0.04865	18.26034	566
+ban me thaut	1	Buôn Ma Thuột	3762	12.66747	108.03775	564
+banja luka	0	Banja Luka	233	44.77879	17.20629	534
+bandar seri alam	0	Bandar Seri Alam	2303	1.50434	103.87525	534
+bandar kuala terengganu	1	Kuala Terengganu	2304	5.3302	103.1408	563
+banjar	0	Banjar	1297	-7.1955	107.4313	532	Kabupaten Bandung
+bandundu province	0	Bandundu Province	504	-3.31687	17.38063	531
+bangkahulu	1	Bengkulu	1323	-3.80044	102.26554	560
+bandar utama	0	Bandar Utama	2312	3.14818	101.61407	530
+ban pak nam	1	Samut Prakan	3360	13.5976	100.5972	559
+bang khae	0	Bang Khae	3357	13.69301	100.40755	529
+banava	1	Bhawana	2564	31.56884	72.64917	557
+banha	0	Banhā	914	30.45977	31.1842	526
+banjsingz si	1	Iwaki	1535	37.05	140.88333	555
+bang khun thian	0	Bang Khun Thian	3357	13.66302	100.43416	522
+banjaran	0	Banjaran	1297	-7.04528	107.58778	522
+bandar e mahshahr	0	Bandar-e Māhshahr	1417	30.55655	49.18852	521
+ban khlong prawet	0	Ban Khlong Prawet	3357	13.71904	100.68146	521
+>bar
+baris	1	Paris	1024	48.85341	2.3488	663
+barsobia	1	Warsaw	2572	52.22977	21.01178	653
+barcelona	0	Barcelona	964	41.38879	2.15899	623
+barquisimeto	0	Barquisimeto	3727	10.0647	-69.35703	609
+barranquilla	0	Barranquilla	661	10.96854	-74.78132	608
+barra do rio negro	1	Manaus	368	-3.10194	-60.025	635
+baroda	1	Vadodara	1378	22.29941	73.20812	626
+barcelona	0	Barcelona	3711	10.1384	-64.68769	591
+bareilly	0	Bareilly	1366	28.36678	79.43167	587
+barnaul	0	Barnaul	2839	53.36199	83.72786	580
+barkhi	1	Khartoum North	2919	15.64925	32.53458	601
+baru	1	Johor Bahru	2303	1.4655	103.7578	593
+baratislawa	1	Bratislava	3181	48.14816	17.10674	593
+barra da tijuca	0	Barra da Tijuca	377	-22.99835	-43.36545	562
+barinas	0	Barinas	3712	8.62064	-70.23105	560
+bari	0	Bari	1460	41.12066	16.86982	550
+barueri	0	Barueri	373	-23.51056	-46.87611	550
+barddhaman	0	Barddhamān	1385	23.25572	87.85691	548
+barasat	0	Bārāsat	1385	22.72154	88.48198	547
+bariadi	0	Bariadi	3572	-2.8	33.98333	542
+bar	1	Qionghai	618	19.2425	110.46417	572
+baruut	1	Port Sudan	2921	19.61745	37.21644	569
+baruta	0	Baruta	3728	10.43424	-66.87558	539
+barking	0	Barking	1038	51.53333	0.08333	534
+barishal	0	Barishal	254	22.70497	90.37013	531
+barrancabermeja	0	Barrancabermeja	645	7.06528	-73.85472	528
+baratpura	1	Bharatpur	2439	27.68027	84.43647	557
+barra mansa	0	Barra Mansa	377	-22.54417	-44.17139	526
+baranovichi	0	Baranovichi	455	53.13255	26.00775	523
+barreiras	0	Barreiras	369	-12.15278	-44.99	523
+barna	1	Varna	271	43.21912	27.91024	550
+barakpur	0	Bārākpur	1385	22.76602	88.36336	517
+bargen	1	Bergen	2422	60.39299	5.32415	547
+barrie	0	Barrie	469	44.40011	-79.66634	517
+barcarena	0	Barcarena	363	-1.50583	-48.62583	514
+barysaw	0	Barysaw	456	54.2279	28.505	513
+baranagar	0	Baranagar	1385	22.64132	88.37727	512
+bardo	1	Bordeaux	1015	44.84124	-0.58046	542
+baratpuras	1	Bharatpur	1375	27.21731	77.49009	540
+barretos	0	Barretos	373	-20.55722	-48.56778	510
+>be
+beijing	0	Beijing	637	39.9075	116.39723	758
+bengaluru	0	Bengaluru	1370	12.97194	77.59369	693
+beghdad	1	Baghdad	1412	33.34058	44.40088	716
+berlin	0	Berlin	755	52.52437	13.41053	683
+beirut	0	Beirut	1745	33.89332	35.50157	658
+betuyrbukh	1	Saint Petersburg	2778	59.93863	30.31413	673
+belo horizonte	0	Belo Horizonte	378	-19.92083	-43.93778	643
+bekasi	0	Bekasi	1297	-6.2349	106.9896	642
+belgrade	0	Belgrade	2775	44.80401	20.46513	641
+benin city	0	Benin City	2371	6.33815	5.62575	625
+bec	1	Vienna	142	48.20849	16.37208	653
+belem	0	Belém	363	-1.45583	-48.50444	618
+berea	1	Aleppo	3273	36.20124	37.16117	632
+bengbu	0	Bengbu	617	32.94083	117.36083	599
+benxi	0	Benxi	631	41.28861	123.765	594
+benghazi	0	Benghazi	1873	32.11486	20.06859	588
+beira	0	Beira	2316	-19.84361	34.83889	584
+besre	1	Basrah	1399	30.50852	47.7804	612
+ben khoa	1	Biên Hòa	3748	10.94469	106.82432	610
+benoni	0	Benoni	3841	-26.18848	28.32078	578
+benares	1	Varanasi	1366	25.31668	83.01041	607
+bejawada	1	Vijayawada	1371	16.50745	80.6466	606
+bek ciek	1	Bijie	616	27.30193	105.28627	606
+benguela	0	Benguela	112	-12.57674	13.40268	574
+beihai	0	Beihai	633	21.48349	109.11549	572
+belford roxo	0	Belford Roxo	377	-22.76417	-43.39944	571
+belagavi	0	Belagavi	1370	15.85212	74.50447	569
+beian	0	Bei’an	638	48.26667	126.6	564	Heihe
+beylikduezue	0	Beylikdüzü	3503	40.982	28.6399	562
+bengkulu	0	Bengkulu	1323	-3.80044	102.26554	560
+bello	0	Bello	644	6.33732	-75.55795	559
+betim	0	Betim	378	-19.96778	-44.19833	558
+bek	1	Bareilly	1366	28.36678	79.43167	587
+ben cat	0	Bến Cát	3746	11.15	106.6	556
+benito juarez	0	Benito Juarez	2280	19.3984	-99.15766	555
+belgorod	0	Belgorod	2816	50.60343	36.58091	554
+belfast	0	Belfast	1040	54.59682	-5.92541	554
+beizhen	1	Binzhou	622	37.36667	118.01667	583
+beasrraൺ	1	Boston	3642	42.35843	-71.05977	582
+bergen	0	Bergen	2422	60.39299	5.32415	547
+>bi
+big durian	1	Jakarta	1306	-6.21462	106.84513	723
+bizanc	1	Istanbul	3503	41.01384	28.94966	720
+big apple	1	New York City	3645	40.71427	-74.00597	694
+birlinu	1	Berlin	755	52.52437	13.41053	683
+binh nhuong	1	Pyongyang	1662	39.03385	125.75432	681
+birut	1	Beirut	1745	33.89332	35.50157	658
+bishkek	0	Bishkek	1611	42.87	74.59	625
+bienne	1	Vienna	142	48.20849	16.37208	653
+bien hoa	0	Biên Hòa	3748	10.94469	106.82432	610
+bijie	0	Bijie	616	27.30193	105.28627	606
+birmingham	0	Birmingham	1038	52.48142	-1.89983	606
+bissau	0	Bissau	1183	11.86357	-15.59767	594
+bientian	1	Vientiane	1723	17.96667	102.6	622
+bian iong chhi	1	Mianyang	614	31.46784	104.68168	619
+binzhou	0	Binzhou	622	37.36667	118.01667	583
+bikaner	0	Bikaner	1375	28.01762	73.31495	581
+bi san chhi	1	Meishan	614	30.04392	103.83696	604
+bilimora	0	Bilimora	1378	20.76957	72.96134	571
+bing ding sang	1	Pingdingshan	619	33.73091	113.31554	599
+bing hiong	1	Pingxiang	635	27.61672	113.85353	595
+bivandi	1	Bhiwandi	1369	19.30023	73.05881	594
+bida	0	Bida	2355	9.08044	6.0099	560
+bingazi	1	Benghazi	1873	32.11486	20.06859	588
+bilaspur	0	Bilāspur	1382	22.08005	82.15543	556
+bimbo	0	Bimbo	514	4.25671	18.41583	554
+bilbao	0	Bilbao	960	43.26271	-2.92528	554
+bielefeld	0	Bielefeld	751	52.03333	8.53333	552
+birkenhead	0	Birkenhead	1038	53.39337	-3.01479	551
+bilaj	1	Bhilai	1382	21.20919	81.4285	580
+bit hamban	1	Kermanshah	1436	34.31417	47.065	579
+binan	0	Biñan	2557	14.34267	121.08071	548
+bialystok	0	Białystok	2577	53.13333	23.16433	547
+bihar sharif	0	Bihār Sharīf	1376	25.20084	85.52389	547
+binjai	0	Binjai	1289	3.6001	98.4854	545
+binh thanh	0	Bình Thạnh	3746	10.811	106.706	544
+birganj	0	Birgañj	2437	27.01736	84.88047	543
+bing liong	1	Pingliang	613	35.53917	106.68611	570
+biratnagar	0	Biratnagar	2440	26.45505	87.27007	539
+birziminium	1	Podgorica	1952	42.44124	19.26309	567
+bitung	0	Bitung	1294	1.44059	125.12824	535
+>bo
+bogota	0	Bogotá	673	4.60971	-74.08175	719
+bom	1	Mumbai	1369	19.07283	72.88261	710
+bonaero	1	Buenos Aires	118	-34.61315	-58.37723	676
+boku	1	Baku	190	40.37767	49.89201	667
+boekarest	1	Bucharest	2774	44.43225	26.10626	657
+boedapes	1	Budapest	1277	47.49835	19.04045	654
+bousan	1	Busan	1681	35.10168	129.03004	652
+boursa	1	Bursa	3483	40.19559	29.06013	649
+bozok	1	Astana	1722	51.1801	71.44598	649
+bozhou	0	Bozhou	617	33.87722	115.77028	615
+bo deng	1	Baoding	627	38.87288	115.46246	644
+borough of brooklyn	1	Brooklyn	3645	40.6501	-73.94958	644
+borough of queens	1	Queens	3645	40.68149	-73.83652	636
+bogor	0	Bogor	1297	-6.59444	106.78917	603
+boutzi magi	1	Mbuji-Mayi	491	-6.13603	23.58979	632
+bobo dioulasso	0	Bobo-Dioulasso	269	11.18064	-4.29489	596
+bopal	1	Bhopal	1377	23.25469	77.40289	625
+bouake	0	Bouaké	567	7.69385	-5.03031	592
+borough of manhattan	1	Manhattan	3645	40.78343	-73.96625	617
+bosna sarai	1	Sarajevo	234	43.84864	18.35644	614
+borough of bronx	1	The Bronx	3645	40.84985	-73.86641	614
+bo beng chhi	1	Maoming	634	21.66625	110.91364	612
+boston	0	Boston	3642	42.35843	-71.05977	582
+borivli	0	Borivli	1369	19.23496	72.85976	579
+borama	0	Borama	3215	9.93611	43.18278	578
+bokaro	0	Bokāro	1389	23.66934	86.15161	575
+bo sang	1	Baoshan	610	25.11626	99.16366	597
+bornova	0	Bornova	3454	38.47921	27.2399	566
+boksburg	0	Boksburg	3841	-26.21197	28.25958	565
+bogura	0	Bogura	252	24.85098	89.37108	563
+boa vista	0	Boa Vista	372	2.81972	-60.67333	562
+bologna	0	Bologna	1463	44.49381	11.33875	560
+bor said	1	Port Said	934	31.26531	32.3019	589
+boujoumboura	1	Bujumbura	309	-3.38193	29.36142	589
+bochum	0	Bochum	751	51.48165	7.21648	559
+bose	1	Baise	633	23.89013	106.62684	584
+boroszlo	1	Wrocław	2582	51.10286	17.03006	583
+bo tan kang chhi	1	Mudanjiang	638	44.54804	129.62594	582
+bonn	0	Bonn	751	50.73438	7.09549	552
+boc duong	1	Puyang	619	35.75641	115.04363	582
+>br
+brasilia	0	Brasília	383	-15.77972	-47.92972	664
+brazzaville	0	Brazzaville	538	-4.26613	15.28318	660
+brisbane	0	Brisbane	154	-27.46794	153.02809	644
+brooklyn	0	Brooklyn	3645	40.6501	-73.94958	644
+brussels	0	Brussels	257	50.85045	4.34878	631
+brossa	1	Bursa	3483	40.19559	29.06013	649
+bratislava	0	Bratislava	3181	48.14816	17.10674	593
+brshlwnہ	1	Barcelona	964	41.38879	2.15899	623
+bronks	1	The Bronx	3645	40.84985	-73.86641	614
+brampton	0	Brampton	469	43.68341	-79.76633	582
+brm	1	Barquisimeto	3727	10.0647	-69.35703	609
+brum	1	Birmingham	1038	52.48142	-1.89983	606
+bremen	0	Bremen	759	53.07582	8.80717	574
+bristol	0	Bristol	1038	51.45523	-2.59665	568
+bryansk	0	Bryansk	2798	53.27096	34.32143	563
+brno	0	Brno	734	49.19522	16.60796	561
+brydہ	1	Buraydah	2867	26.32599	43.97497	587
+bradford	0	Bradford	1038	53.79391	-1.75206	556
+brahmapur	0	Brahmapur	1387	19.31151	84.7929	555
+brest	0	Brest	455	52.10894	23.71749	554
+brasloi	1	Wrocław	2582	51.10286	17.03006	583
+bridgetown	1	Portland	3665	45.52345	-122.67621	581
+british cochin	1	Kochi	1379	9.93988	76.26022	580
+brakpan	0	Brakpan	3841	-26.23656	28.36938	549
+brahmanbaria	0	Brāhmanbāria	248	23.97464	91.11228	545
+brighton	0	Brighton	1038	50.82838	-0.13947	545
+brod	1	Erode	1363	11.3428	77.72741	572
+brezhnev	1	Naberezhnyye Chelny	2811	55.73718	52.41961	571
+bratsk	0	Bratsk	2844	56.1325	101.61417	541
+brasov	0	Braşov	2743	45.64861	25.60613	540
+braunschweig	0	Braunschweig	754	52.26594	10.52673	539
+brescia	0	Brescia	1466	45.53558	10.21472	530
+braga	0	Braga	2682	41.5514	-8.42311	529
+bridgetown	0	Bridgetown	245	13.10732	-59.62021	529
+breda	0	Breda	2412	51.58656	4.77596	527
+brownsville	0	Brownsville	3618	25.90175	-97.49748	527
+braganca paulista	0	Bragança Paulista	373	-22.9527	-46.54418	525
+brent	0	Brent	1038	51.55306	-0.3023	522
+brombarg	1	Bydgoszcz	2583	53.1235	18.00762	552
+bri	1	Bari	1460	41.12066	16.86982	550
+>bu
+buoguota	1	Bogotá	673	4.60971	-74.08175	719
+bu han chhi	1	Wuhan	625	30.58333	114.26667	714
+bumbaj	1	Mumbai	1369	19.07283	72.88261	710
+buenos aires	0	Buenos Aires	118	-34.61315	-58.37723	676
+bucharest	0	Bucharest	2774	44.43225	26.10626	657
+budapest	0	Budapest	1277	47.49835	19.04045	654
+busan	0	Busan	1681	35.10168	129.03004	652
+bursa	0	Bursa	3483	40.19559	29.06013	649
+bu sek chhi	1	Wuxi	615	31.56887	120.28857	664
+bugat khot	1	Baotou	636	40.6516	109.84389	644
+budta	0	Budta	2558	7.20417	124.43972	611
+bucheon si	0	Bucheon-si	1676	37.49889	126.78306	593
+bukavu	0	Bukavu	483	-2.49077	28.84281	591
+bu ho chhi	1	Wuhu	617	31.35259	118.42947	620	31.35° N 118.43° E
+bujumbura	0	Bujumbura	309	-3.38193	29.36142	589
+buo dieng	1	Putian	626	25.43944	119.01028	619
+buraydah	0	Buraydah	2867	26.32599	43.97497	587
+bu sun chhi	1	Fushun	631	41.88669	123.94363	615
+busra	1	Basrah	1399	30.50852	47.7804	612
+bulawayo	0	Bulawayo	3869	-20.15	28.58333	582
+bukit rahman putra	0	Bukit Rahman Putra	2302	3.21727	101.5608	578
+bucaramanga	0	Bucaramanga	645	7.125	-73.11895	576
+bu chiu chhi	1	Fuzhou	635	27.95999	116.33333	604
+buitenzorg	1	Bogor	1297	-6.59444	106.78917	603
+burleigh school	1	Zamboanga	2551	6.91028	122.07389	601
+bunbu	1	Bengbu	617	32.94083	117.36083	599
+buon ma thuot	0	Buôn Ma Thuột	3762	12.66747	108.03775	564
+bunsi	1	Benxi	631	41.28861	123.765	594
+buenaventura	0	Buenaventura	643	3.58333	-77	564	3.58° N 77.00° W
+bunamwaya	0	Bunamwaya	3614	0.25344	32.55723	562
+buake	1	Bouaké	567	7.69385	-5.03031	592
+bunia	0	Bunia	490	1.55941	30.25224	560
+bur said	1	Port Said	934	31.26531	32.3019	589
+burewala	0	Burewala	2564	30.16667	72.65	556
+buk iong	1	Puyang	619	35.75641	115.04363	582
+butuan	0	Butuan	2561	8.94917	125.54361	549
+butembo	0	Butembo	485	0.14164	29.29117	546
+bukhara	0	Bukhara	3688	39.77026	64.43069	545
+bun chhiong chhi	1	Wenchang	618	19.55158	110.80279	575
+bug	1	Benguela	112	-12.57674	13.40268	574
+>c
+chongqing	0	Chongqing	624	29.56026	106.55771	734
+chengdu	0	Chengdu	614	30.66667	104.06667	732
+cairo	0	Cairo	930	30.06263	31.24967	728
+cdmx	1	Mexico City	2280	19.42847	-99.12766	739
+can	1	Guangzhou	634	23.11667	113.25	727
+chhum chun su	1	Shenzhen	634	22.54554	114.0683	724
+cakarta	1	Jakarta	1306	-6.21462	106.84513	723
+carigrad	1	Istanbul	3503	41.01384	28.94966	720
+chonnk konnk	1	Hong Kong	1217	22.27832	114.17469	717
+cathair ho chi minh	1	Ho Chi Minh City	3746	10.82302	106.62965	715
+chang an	1	Xi’an	621	34.25833	108.92861	711
+chang cou	1	Hangzhou	629	30.29365	120.16142	708
+caracas	0	Caracas	3709	10.48801	-66.87919	678
+carachi	1	Karachi	2566	24.8608	67.0104	707
+changchun	0	Changchun	639	43.88	125.32278	676
+changwat phra nakhon	1	Bangkok	3357	13.75398	100.50144	701
+cap nhi tan	1	Harbin	638	45.75	126.65	700
+che fej	1	Hefei	617	31.86389	117.28083	698
+cape town	0	Cape Town	3842	-33.92584	18.42322	668
+ciles santjagas	1	Santiago	588	-33.45694	-70.64827	698
+chennai	0	Chennai	1363	13.08784	80.27847	667
+cabool	1	Kabul	38	34.52813	69.17233	695
+cathair nua eabhrac	1	New York City	3645	40.71427	-74.00597	694
+ca nang	1	Jinan	622	36.66833	116.99722	692
+chattogram	0	Chattogram	248	22.3384	91.83168	659
+conakry	0	Conakry	1112	9.53795	-13.67729	659
+cching tao	1	Qingdao	622	36.06488	120.38042	686
+casablanca	0	Casablanca	1902	33.58831	-7.61138	656
+chefoo	1	Yantai	622	37.47649	121.44081	685
+ciutat de rio de janeiro	1	Rio de Janeiro	377	-22.90642	-43.18223	683
+cencou	1	Zhengzhou	619	34.75778	113.64861	682
+changzhou	0	Changzhou	615	31.77359	119.95401	652
+changsha	0	Changsha	623	28.19874	112.97087	649
+caenugeard	1	Kyiv	3611	50.45466	30.5238	677
+con minh	1	Kunming	610	25.03889	102.71833	677
+chen tou	1	Shijiazhuang	627	38.04139	114.47861	676
+ciudad autonoma de buenos aires	1	Buenos Aires	118	-34.61315	-58.37723	676
+cankt peterburg	1	Saint Petersburg	2778	59.93863	30.31413	673
+chicago	0	Chicago	3633	41.85003	-87.65005	643
+cathair alastair	1	Alexandria	935	31.20176	29.91582	672
+>ca
+cairo	0	Cairo	930	30.06263	31.24967	728
+can	1	Guangzhou	634	23.11667	113.25	727
+cakarta	1	Jakarta	1306	-6.21462	106.84513	723
+carigrad	1	Istanbul	3503	41.01384	28.94966	720
+cathair ho chi minh	1	Ho Chi Minh City	3746	10.82302	106.62965	715
+caracas	0	Caracas	3709	10.48801	-66.87919	678
+carachi	1	Karachi	2566	24.8608	67.0104	707
+cap nhi tan	1	Harbin	638	45.75	126.65	700
+cape town	0	Cape Town	3842	-33.92584	18.42322	668
+cabool	1	Kabul	38	34.52813	69.17233	695
+cathair nua eabhrac	1	New York City	3645	40.71427	-74.00597	694
+ca nang	1	Jinan	622	36.66833	116.99722	692
+casablanca	0	Casablanca	1902	33.58831	-7.61138	656
+caenugeard	1	Kyiv	3611	50.45466	30.5238	677
+cancun	1	Changchun	639	43.88	125.32278	676
+cankt peterburg	1	Saint Petersburg	2778	59.93863	30.31413	673
+cathair alastair	1	Alexandria	935	31.20176	29.91582	672
+cano	1	Kano	2360	12.00012	8.51672	669
+cali	0	Cali	643	3.43054	-76.5199	638
+calcuta	1	Kolkata	1385	22.56263	88.36304	667
+caesair	1	Algiers	817	36.73225	3.08746	667
+cartum	1	Khartoum	2919	15.55177	32.53241	660
+catimoግraም	1	Chattogram	248	22.3384	91.83168	659
+cao cuang	1	Zaozhuang	622	34.86472	117.55417	659
+camayenne	0	Camayenne	1112	9.535	-13.68778	627
+campala	1	Kampala	3614	0.31628	32.58219	653
+caloocan	0	Caloocan	2562	14.64953	120.96788	623
+cangdzou	1	Changzhou	615	31.77359	119.95401	652
+cangsa	1	Changsha	623	28.19874	112.97087	649
+caypur	1	Jaipur	1375	26.91962	75.78781	648
+can tho	0	Cần Thơ	3753	10.03711	105.78825	618
+catmandu	1	Kathmandu	2439	27.70169	85.3206	646
+cawnpore	1	Kanpur	1366	26.46523	80.34975	645
+cao hung	1	Kaohsiung	3554	22.61626	120.31333	644
+calgary	0	Calgary	468	51.05011	-114.08529	612
+can pfumo	1	Maputo	2324	-25.96553	32.58322	640
+callao	0	Callao	2514	-12.05162	-77.13452	609
+campinas	0	Campinas	373	-22.90556	-47.06083	601
+cam chau	1	Ganzhou	635	25.84664	114.9326	630
+cat lam	1	Jilin	639	43.84652	126.5608	628
+>cas
+casablanca	0	Casablanca	1902	33.58831	-7.61138	656
+casair	1	Algiers	817	36.73225	3.08746	667
+casarea	1	Kayseri	3474	38.73222	35.48528	616
+casanum	1	Kazan	2811	55.78874	49.12214	609
+caspira	1	Srinagar	1362	34.08565	74.80555	608
+castrum danorum	1	Tallinn	899	59.43696	24.75353	590
+cascavel	0	Cascavel	376	-24.95583	-53.45528	557
+cassala	1	Kassala	2913	15.45099	36.39998	560
+castanhal	0	Castanhal	363	-1.29389	-47.92639	528
+castello de la plana	0	Castelló de la Plana	949	39.98567	-0.04935	526
+caserio villavicencio	1	Villavicencio	652	4.13238	-73.62564	551
+cassan	1	Kashan	1428	33.98237	51.42769	548
+castrum clus	1	Cluj-Napoca	2762	46.76667	23.6	546
+cassovia	1	Košice	3175	48.71441	21.25802	535
+castilho real	1	El Jadida	1902	33.25682	-8.50882	533
+castelar	0	Castelar	114	-34.65142	-58.64074	503
+cassala	1	Kassel	746	51.31667	9.5	529
+castellum tingitanum	1	Chlef	831	36.16525	1.33452	525
+casnewydd	1	Newport	1037	51.58774	-2.99835	521
+castrop rauxel	0	Castrop-Rauxel	751	51.55657	7.31155	489
+casteddu	1	Cagliari	1457	39.23054	9.11917	517
+casoria	0	Casoria	1461	40.90751	14.293	487
+caserta	0	Caserta	1461	41.07262	14.33231	486
+cascavel	0	Cascavel	365	-4.13306	-38.24194	486
+casa nova	0	Casa Nova	369	-9.17419	-40.97514	486
+castro	0	Castro	376	-24.78927	-50.01225	486
+castelldefels	0	Castelldefels	964	41.27794	1.97033	482
+castellammare di stabia	0	Castellammare di Stabia	1461	40.70211	14.48685	482
+casas adobes	0	Casas Adobes	3655	32.32341	-110.9951	482
+castamena	1	Kastamonu	3525	41.37805	33.77528	510
+castro valley	0	Castro Valley	3656	37.6941	-122.08635	479
+casper	0	Casper	3666	42.86663	-106.31308	478
+castlereagh	0	Castlereagh	1040	54.5735	-5.88472	475
+castle rock	0	Castle Rock	3659	39.37221	-104.85609	475
+cassaba	1	Turgutlu	3452	38.49533	27.6997	501
+casa grande	0	Casa Grande	3655	32.8795	-111.75735	471
+castres	0	Castres	1027	43.60527	2.24088	467
+casalnuovo di napoli	0	Casalnuovo di Napoli	1461	40.90969	14.34205	466
+casimiro de abreu	0	Casimiro de Abreu	377	-22.48056	-42.20417	466
+castleford	0	Castleford	1038	53.72587	-1.36256	465
+>ch
+chongqing	0	Chongqing	624	29.56026	106.55771	734
+chengdu	0	Chengdu	614	30.66667	104.06667	732
+chhum chun su	1	Shenzhen	634	22.54554	114.0683	724
+chonnk konnk	1	Hong Kong	1217	22.27832	114.17469	717
+chang an	1	Xi’an	621	34.25833	108.92861	711
+chang cou	1	Hangzhou	629	30.29365	120.16142	708
+changchun	0	Changchun	639	43.88	125.32278	676
+changwat phra nakhon	1	Bangkok	3357	13.75398	100.50144	701
+charbin	1	Harbin	638	45.75	126.65	700
+che fej	1	Hefei	617	31.86389	117.28083	698
+chennai	0	Chennai	1363	13.08784	80.27847	667
+che lam chhi	1	Jinan	622	36.66833	116.99722	692
+chattogram	0	Chattogram	248	22.3384	91.83168	659
+chheng to chhi	1	Qingdao	622	36.06488	120.38042	686
+chefoo	1	Yantai	622	37.47649	121.44081	685
+cheng	1	Zhengzhou	619	34.75778	113.64861	682
+changzhou	0	Changzhou	615	31.77359	119.95401	652
+changsha	0	Changsha	623	28.19874	112.97087	649
+chijv	1	Kyiv	3611	50.45466	30.5238	677
+chen tou	1	Shijiazhuang	627	38.04139	114.47861	676
+chicago	0	Chicago	3633	41.85003	-87.65005	643
+chidda	1	Jeddah	2871	21.49012	39.18624	667
+chang chou shih	1	Zibo	622	36.79056	118.06333	667
+chiang tu	1	Yangzhou	615	32.39722	119.43583	666
+ching chiang	1	Huai'an	615	33.58861	119.01917	666
+chartoum	1	Khartoum	2919	15.55177	32.53241	660
+cho chng chhi	1	Zaozhuang	622	34.86472	117.55417	659
+chaoshan	1	Shantou	634	23.35489	116.67876	658
+chung san su	1	Zhongshan	634	22.52306	113.37912	658	Zhongshan Prefecture
+chiang pei an	1	Ningbo	629	29.87819	121.54945	657
+chengtangcun	0	Chengtangcun	622	35.08357	117.19071	624
+chap ian chhi	1	Shiyan	625	32.6475	110.77806	654
+chaozhou	0	Chaozhou	634	23.65396	116.62262	624
+choch chot	1	Hohhot	636	40.81056	111.65222	654
+changshu	0	Changshu	615	31.64615	120.74221	622
+cham	1	Damascus	3277	33.5102	36.29128	650
+charare	1	Harare	3868	-17.82772	31.05337	649
+chaj kchou	1	Haikou	618	20.03421	110.34651	648
+chemulpo	1	Incheon	1685	37.45646	126.70515	648
+changde	0	Changde	623	29.03205	111.69844	616
+>cha
+chang an	1	Xi’an	621	34.25833	108.92861	711
+chang cou	1	Hangzhou	629	30.29365	120.16142	708
+changchun	0	Changchun	639	43.88	125.32278	676
+changwat phra nakhon	1	Bangkok	3357	13.75398	100.50144	701
+charbin	1	Harbin	638	45.75	126.65	700
+chattogram	0	Chattogram	248	22.3384	91.83168	659
+changzhou	0	Changzhou	615	31.77359	119.95401	652
+changsha	0	Changsha	623	28.19874	112.97087	649
+chang chou shih	1	Zibo	622	36.79056	118.06333	667
+chartoum	1	Khartoum	2919	15.55177	32.53241	660
+chaoshan	1	Shantou	634	23.35489	116.67876	658
+chap ian chhi	1	Shiyan	625	32.6475	110.77806	654
+chaozhou	0	Chaozhou	634	23.65396	116.62262	624
+changshu	0	Changshu	615	31.64615	120.74221	622
+cham	1	Damascus	3277	33.5102	36.29128	650
+charare	1	Harare	3868	-17.82772	31.05337	649
+chaj kchou	1	Haikou	618	20.03421	110.34651	648
+changde	0	Changde	623	29.03205	111.69844	616
+changzhi	0	Changzhi	620	36.18389	113.10528	608	Changzhi Shi
+chau hai	1	Zhuhai	634	22.27694	113.56778	634
+chalepi	1	Aleppo	3273	36.20124	37.16117	632
+changwon	0	Changwon	1678	35.22806	128.68111	601
+chandigarh	0	Chandigarh	1396	30.73629	76.7884	599
+chainterampant	1	Hyderabad	2566	25.39689	68.37718	628
+charjah	1	Sharjah	12	25.3342	55.41221	626
+charlotte	0	Charlotte	3636	35.22709	-80.84313	596
+chao ching	1	Zhaoqing	634	23.04893	112.46091	619
+charcovia	1	Kharkiv	3598	49.98177	36.25475	615
+chan chiang	1	Zhanjiang	634	21.23391	110.38749	615
+changsha	0	Changsha	634	22.38124	112.68492	584
+changzhi	0	Changzhi	620	35.20889	111.73861	584	Yuncheng Shi
+changning	0	Changning	628	31.21739	121.42105	584
+chan tan	1	Handan	627	36.60999	114.48764	613
+chaozhou	1	Maoming	634	21.66625	110.91364	612
+chaljabinsk	1	Chelyabinsk	2799	55.1611	61.42877	608
+chang te	1	Anyang	619	36.096	114.38278	606	36.10° N 114.38° E
+chao kuan	1	Shaoguan	634	24.8	113.58333	601
+chan cung	1	Hanzhong	621	33.07507	107.02214	600
+chaoyang	0	Chaoyang	631	41.57028	120.45861	561
+chao tung	1	Zhaotong	610	27.31667	103.71667	590
+>che
+chengdu	0	Chengdu	614	30.66667	104.06667	732
+che fej	1	Hefei	617	31.86389	117.28083	698
+chennai	0	Chennai	1363	13.08784	80.27847	667
+che lam chhi	1	Jinan	622	36.66833	116.99722	692
+chefoo	1	Yantai	622	37.47649	121.44081	685
+cheng	1	Zhengzhou	619	34.75778	113.64861	682
+chen tou	1	Shijiazhuang	627	38.04139	114.47861	676
+chengtangcun	0	Chengtangcun	622	35.08357	117.19071	624
+chemulpo	1	Incheon	1685	37.45646	126.70515	648
+chelyabinsk	0	Chelyabinsk	2799	55.1611	61.42877	608
+chengde	0	Chengde	627	40.9519	117.95883	596
+chengjiang	1	Jiangyin	615	31.91102	120.26302	625
+cheongju si	0	Cheongju-si	1673	36.63722	127.48972	593
+chenzhou	0	Chenzhou	623	25.8	113.03333	592
+che keou chan	1	Yichang	625	30.71444	111.28472	613
+che ce	1	Heze	622	35.23929	115.47358	613
+cheonan	0	Cheonan	1677	36.8065	127.1522	582
+che leng chhi	1	Jining	622	35.405	116.58139	609
+cheng jang	1	Hengyang	623	26.88946	112.61888	603
+che cou	1	Hezhou	633	24.40357	111.56675	600
+cherusalem	1	Jerusalem	1332	31.76904	35.21633	599
+cheboksary	0	Cheboksary	2830	56.13218	47.246	569
+chen chiang	1	Zhenjiang	615	32.21086	119.45508	598
+chengguan qu	0	Chéngguān Qū	609	29.63842	91.04441	568
+chengxiang	1	Taicang	615	31.44778	121.09389	592
+che kang	1	Hegang	638	47.34727	130.29033	587
+chenju	1	Jeonju	1675	35.82483	127.14796	581
+chemper	1	Ulyanovsk	2807	54.32824	48.38657	580
+cherepovets	0	Cherepovets	2790	59.13333	37.9	550
+che pi	1	Hebi	619	35.73231	114.28616	580
+chernihiv	0	Chernihiv	3607	51.50541	31.28656	545
+cherkasy	0	Cherkasy	3594	49.44452	32.05738	543
+chernivtsi	0	Chernivtsi	3609	48.29045	25.93241	542
+chengzhong	0	Chengzhong	625	30.94454	113.55284	542
+cheng suej	1	Hengshui	627	37.73908	115.68348	572
+chedzhu	1	Jeju City	1679	33.50972	126.52194	569
+chemnitz	0	Chemnitz	745	50.8357	12.92922	539
+che juan	1	Heyuan	634	23.73333	114.68333	567
+chesapeake	0	Chesapeake	3619	36.81904	-76.27494	537
+cheung kwan	1	Tseung Kwan O	1212	22.32789	114.24992	562
+>chi
+chi nam su	1	Jinan	622	36.66833	116.99722	692
+chindao	1	Qingdao	622	36.06488	120.38042	686
+chifu	1	Yantai	622	37.47649	121.44081	685
+chijv	1	Kyiv	3611	50.45466	30.5238	677
+chioh ka chng chhi	1	Shijiazhuang	627	38.04139	114.47861	676
+chicago	0	Chicago	3633	41.85003	-87.65005	643
+chidda	1	Jeddah	2871	21.49012	39.18624	667
+chiang tu	1	Yangzhou	615	32.39722	119.43583	666
+ching chiang	1	Huai'an	615	33.58861	119.01917	666
+chitagong	1	Chattogram	248	22.3384	91.83168	659
+chiang pei an	1	Ningbo	629	29.87819	121.54945	657
+chi minh city	2	Ho Chi Minh City	3746	10.82302	106.62965	715
+ching yuan hsien	1	Baoding	627	38.87288	115.46246	644
+chisinau	0	Chisinau	1912	47.00902	28.85938	610
+chiouston	1	Houston	3618	29.76328	-95.36327	636
+chiba	0	Chiba	1544	35.6	140.11667	599
+chieh yang	1	Jieyang	634	23.5418	116.36581	628
+chia tang	1	Jiading	628	31.38575	121.24465	628
+chi lin	1	Jilin	639	43.84652	126.5608	628
+chihuahua	0	Chihuahua	2290	28.63528	-106.08889	597
+chiang men	1	Jiangmen	634	22.58333	113.08333	625
+chiang yin	1	Jiangyin	615	31.91102	120.26302	625
+ching uong	1	Qingyuan	634	23.7	113.03333	624
+chien hsien	1	Jinzhou	631	41.10778	121.14167	618	Jinzhou Shi
+chin chiang	1	Quanzhou	626	24.91389	118.58583	617
+chin hua	1	Jinhua	629	29.10678	119.64421	617
+chiu chu ching	1	Qujing	610	25.48333	103.78333	615
+chin chiang	1	Jinjiang	626	24.81978	118.57415	615
+chiu fu shun	1	Fushun	631	41.88669	123.94363	615
+chin	1	Qinzhou	633	21.98247	108.65061	611
+chiang cheng chen	1	Yangjiang	634	21.85563	111.96272	611
+chimaz	1	Shiraz	1441	29.61031	52.53113	610
+ching pu	1	Qingpu	628	31.15394	121.11408	610
+chi ning	1	Jining	622	35.405	116.58139	609
+chizhou	0	Chizhou	617	30.66134	117.47783	579
+chilobinsk	1	Chelyabinsk	2799	55.1611	61.42877	608
+chimkent	1	Shymkent	1719	42.30988	69.60042	608
+chirosima	1	Hiroshima	1540	34.4	132.45	608
+chiclayo	0	Chiclayo	2501	-6.77008	-79.85495	578
+chiu chiang	1	Jiujiang	635	29.70475	116.00206	607
+>ci
+cidade de mexico	1	Mexico City	2280	19.42847	-99.12766	739
+cidade de ho chi minh	1	Ho Chi Minh City	3746	10.82302	106.62965	715
+ciles santjagas	1	Santiago	588	-33.45694	-70.64827	698
+city of new york	1	New York City	3645	40.71427	-74.00597	694
+cijnanz	1	Jinan	622	36.66833	116.99722	692
+cindao	1	Qingdao	622	36.06488	120.38042	686
+ciutat de rio de janeiro	1	Rio de Janeiro	377	-22.90642	-43.18223	683
+civ	1	Kyiv	3611	50.45466	30.5238	677
+ciudad autonoma de buenos aires	1	Buenos Aires	118	-34.61315	-58.37723	676
+cidade do cabo	1	Cape Town	3842	-33.92584	18.42322	668
+cidda	1	Jeddah	2871	21.49012	39.18624	667
+ciudad trujillo	1	Santo Domingo	790	18.47186	-69.89232	664
+citagaon	1	Chattogram	248	22.3384	91.83168	659
+ciu san	1	Shantou	634	23.35489	116.67876	658
+ciudad de los angelos	1	Los Angeles	3656	34.05223	-118.24368	658
+city of manila	1	Manila	2562	14.6042	120.9822	650
+cilinograd	1	Astana	1722	51.1801	71.44598	649
+ciudad quezon	1	Quezon City	2562	14.6488	121.0509	649
+ciudad juarez	0	Ciudad Juárez	2290	31.72024	-106.46084	618
+cixi	0	Cixi	629	30.1764	121.2457	616
+cidade do sao salvador da bahia de todos os santos	1	Salvador	369	-12.97563	-38.49096	643
+cidade de minas	1	Belo Horizonte	378	-19.92083	-43.93778	643
+cikaga	1	Chicago	3633	41.85003	-87.65005	643
+ciudad de montevideo	1	Montevideo	3682	-34.90328	-56.18816	640
+cio hai	1	Zhuhai	634	22.27694	113.56778	634
+ciudad nezahualcoyotl	0	Ciudad Nezahualcoyotl	2269	19.40061	-99.01483	603
+cinujan	1	Qingyang	613	35.70976	107.64455	633
+ciudad de cordoba	1	Córdoba	128	-31.40648	-64.18853	632
+citta di bruxelles	1	Brussels	257	50.85045	4.34878	631
+ciuda de dublin	1	Dublin	1329	53.33306	-6.24889	631
+cidade da guatemala	1	Guatemala City	1143	14.64072	-90.51327	630
+ciudad la paz	1	La Paz	352	-16.5	-68.15	630
+ciudad guayana	0	Ciudad Guayana	3723	8.35122	-62.64102	599
+ciudad de jilin	1	Jilin	639	43.84652	126.5608	628
+ciudad ti davao	1	Davao	2556	7.07306	125.61278	627
+ciudad de santa cruz de la sierra	1	Santa Cruz de la Sierra	347	-17.78629	-63.18117	626
+ciudad de benin	1	Benin City	2371	6.33815	5.62575	625
+cinujuan	1	Qingyuan	634	23.7	113.03333	624
+ciudad queretaro	1	Santiago de Querétaro	2283	20.58806	-100.38806	620
+ciudad de leon	1	León de los Aldama	2286	21.12183	-101.68253	620
+>co
+congcing	1	Chongqing	624	29.56026	106.55771	734
+constantinoble	1	Istanbul	3503	41.01384	28.94966	720
+conakry	0	Conakry	1112	9.53795	-13.67729	659
+con minh	1	Kunming	610	25.03889	102.71833	677
+copenhagen	0	Copenhagen	769	55.67594	12.56553	636
+coimbatore	0	Coimbatore	1363	11.00555	76.96612	633
+cordoba	0	Córdoba	128	-31.40648	-64.18853	632
+cottogram	1	Chattogram	248	22.3384	91.83168	659
+co cong	1	Zaozhuang	622	34.86472	117.55417	659
+comitatus bruclinum	1	Brooklyn	3645	40.6501	-73.94958	644
+colombo	0	Colombo	1769	6.93548	79.84868	611
+coomassie	1	Kumasi	1082	6.68848	-1.62443	641
+comte de queens	1	Queens	3645	40.68149	-73.83652	636
+con son	1	Kunshan	615	31.37762	120.95431	632
+cong ngie	1	Zunyi	616	27.68667	106.90722	631
+corityba	1	Curitiba	376	-25.42778	-49.27306	629
+columbus	0	Columbus	3627	39.96118	-82.99879	596
+cochabamba	0	Cochabamba	351	-17.38195	-66.15995	592
+coaquannock	1	Philadelphia	3639	39.95238	-75.16362	620
+conia	1	Konya	3458	37.87135	32.48464	616
+cotonou	0	Cotonou	329	6.36536	2.41833	583
+comilla	0	Comilla	248	23.46186	91.18503	580
+contagem	0	Contagem	378	-19.93167	-44.05361	580
+coyoacan	0	Coyoacán	2280	19.3467	-99.16174	579
+codpur	1	Jodhpur	1375	26.26841	73.00594	602
+cos	1	Jos	2364	9.92849	8.89212	602
+cologna	1	Köln	751	50.93333	6.95	601
+conceicao de campinas	1	Campinas	373	-22.90556	-47.06083	601
+cow creek	1	Jacksonville	3621	30.33218	-81.65565	600
+colonia aelia capitolina	1	Jerusalem	1332	31.76904	35.21633	599
+colorado springs	0	Colorado Springs	3659	38.83388	-104.82136	566
+constantine	0	Constantine	814	36.365	6.61472	565
+costermansstad	1	Bukavu	483	-2.49077	28.84281	591
+colhuahcan rosales	1	Culiacán	2291	24.80209	-107.39421	591
+cotabato	0	Cotabato	2558	7.22361	124.24639	558
+coventry	0	Coventry	1038	52.40656	-1.51217	554
+corrientes	0	Corrientes	115	-27.46784	-58.8344	554
+concordia	1	El Paso	3618	31.75872	-106.48693	583
+condzu	1	Jeonju	1675	35.82483	127.14796	581
+costa dorada	1	Gold Coast	154	-28.00029	153.43088	581
+>d
+dhaka	0	Dhaka	249	23.7104	90.40744	732
+dai dou	1	Beijing	637	39.9075	116.39723	758
+delhi	0	Delhi	1393	28.65195	77.23149	704
+dongguan	0	Dongguan	634	23.01797	113.74866	698
+daerah khusus ibukota jakarta	1	Jakarta	1306	-6.21462	106.84513	723
+dai bac	1	Taipei	3551	25.05306	121.52639	720
+dalian	0	Dalian	631	38.91222	121.60222	687
+dakbayan sa bombay	1	Mumbai	1369	19.07283	72.88261	710
+danmaxi	1	Singapore	2953	1.28967	103.85007	705
+dar es salaam	0	Dar es Salaam	3583	-6.82349	39.26951	673
+dakar	0	Dakar	3197	14.6937	-17.44406	672
+duy phuong	1	Weifang	622	36.71	119.10194	697
+dzinan	1	Jinan	622	36.66833	116.99722	692
+dubai	0	Dubai	7	25.07725	55.30927	658
+durban	0	Durban	3847	-29.8579	31.0292	652
+dang ciu	1	Zhengzhou	619	34.75778	113.64861	682
+damascus	0	Damascus	3277	33.5102	36.29128	650
+datong	0	Datong	620	40.09361	113.29139	649
+diong chung	1	Changchun	639	43.88	125.32278	676
+daiyienz	1	Taiyuan	620	37.86944	112.56028	672
+djedda	1	Jeddah	2871	21.49012	39.18624	667
+dzubo	1	Zibo	622	36.79056	118.06333	667
+daegu	0	Daegu	1682	35.87102	128.60121	637
+duong chau	1	Yangzhou	615	32.39722	119.43583	666
+dagon	1	Yangon	2102	16.80528	96.15611	665
+depok	0	Depok	1297	-6.4	106.81861	634
+dihua	1	Ürümqi	611	43.80096	87.60046	661
+dublin	0	Dublin	1329	53.33306	-6.24889	631
+daskand	1	Tashkent	3695	41.26465	69.21627	660
+dzungshan	1	Zhongshan	634	22.52306	113.37912	658	Zhongshan Prefecture
+davao	0	Davao	2556	7.07306	125.61278	627
+diyarbakir	0	Diyarbakır	3459	37.91363	40.21721	626
+dar albyda	1	Casablanca	1902	33.58831	-7.61138	656
+duong son	1	Tangshan	627	39.64381	118.18319	653
+dunaj	1	Vienna	142	48.20849	16.37208	653
+daqing	0	Daqing	638	46.58333	125	621
+dakbayan sa manila	1	Manila	2562	14.6042	120.9822	650
+dazhou	0	Dazhou	614	31.2106	107.46308	620
+diong sa	1	Changsha	623	28.19874	112.97087	649
+dodoma	0	Dodoma	3579	-6.17221	35.73947	618
+>da
+dai dou	1	Beijing	637	39.9075	116.39723	758
+daaka	1	Dhaka	249	23.7104	90.40744	732
+daerah khusus ibukota jakarta	1	Jakarta	1306	-6.21462	106.84513	723
+dai bac	1	Taipei	3551	25.05306	121.52639	720
+dalian	0	Dalian	631	38.91222	121.60222	687
+dakbayan sa bombay	1	Mumbai	1369	19.07283	72.88261	710
+danmaxi	1	Singapore	2953	1.28967	103.85007	705
+daehli	1	Delhi	1393	28.65195	77.23149	704
+dar es salaam	0	Dar es Salaam	3583	-6.82349	39.26951	673
+dakar	0	Dakar	3197	14.6937	-17.44406	672
+dang ciu	1	Zhengzhou	619	34.75778	113.64861	682
+damascus	0	Damascus	3277	33.5102	36.29128	650
+datong	0	Datong	620	40.09361	113.29139	649
+daiyienz	1	Taiyuan	620	37.86944	112.56028	672
+daegu	0	Daegu	1682	35.87102	128.60121	637
+dagon	1	Yangon	2102	16.80528	96.15611	665
+daskand	1	Tashkent	3695	41.26465	69.21627	660
+dabei	1	Dubai	7	25.07725	55.30927	658
+davao	0	Davao	2556	7.07306	125.61278	627
+dar albyda	1	Casablanca	1902	33.58831	-7.61138	656
+daqing	0	Daqing	638	46.58333	125	621
+dakbayan sa manila	1	Manila	2562	14.6042	120.9822	650
+dazhou	0	Dazhou	614	31.2106	107.46308	620
+daejeon	0	Daejeon	1671	36.35022	127.3848	616
+dai trung	1	Taichung	3551	24.1469	120.6839	645
+dallas	0	Dallas	3618	32.78306	-96.80667	612
+da nang	0	Da Nang	3766	16.06778	108.22083	611
+dammam	0	Dammam	2869	26.43442	50.10326	610
+dablin	1	Dublin	1329	53.33306	-6.24889	631
+dang ge lang	1	Tangerang	1322	-6.17806	106.63	629
+dai nam	1	Tainan	3551	22.99259	120.20507	627
+dangmen	1	Jiangmen	634	22.58333	113.08333	625
+daye	0	Daye	625	30.08333	114.95	594
+da hueryee	1	Ulan Bator	2131	47.90771	106.88324	623
+dandong	0	Dandong	631	40.12917	124.39472	591
+dakbayan sa esfahan	1	Isfahan	1428	32.65246	51.67462	619
+dadoma	1	Dodoma	3579	-6.17221	35.73947	618
+damsko	1	Amsterdam	2409	52.37403	4.88969	617
+davrez	1	Tabriz	1420	38.08	46.2919	615
+davis folly	1	San Diego	3656	32.71571	-117.16472	615
+>de
+delhi	0	Delhi	1393	28.65195	77.23149	704
+deka	1	Dhaka	249	23.7104	90.40744	732
+deng uang	1	Dongguan	634	23.01797	113.74866	698
+depok	0	Depok	1297	-6.4	106.81861	634
+delegacion iztapalapa	1	Iztapalapa	2280	19.35529	-99.06224	626
+dera ismail khan	0	Dera Ismail Khan	2565	31.83129	70.9017	588
+deyang	0	Deyang	614	31.13019	104.38198	587
+denver	0	Denver	3659	39.73915	-104.9847	586
+denpasar	0	Denpasar	1310	-8.65	115.21667	583
+dezhou	0	Dezhou	622	37.44661	116.36706	583
+detroit	0	Detroit	3644	42.33143	-83.04575	581
+delegacion gustavo a madero	1	Gustavo Adolfo Madero	2280	19.49392	-99.11075	607
+dengtalu	1	Anyang	619	36.096	114.38278	606	36.10° N 114.38° E
+dehradun	0	Dehradun	1381	30.32443	78.03392	572
+dera ghazi khan	0	Dera Ghazi Khan	2564	30.04587	70.64029	569
+delmas	0	Delmas	1261	18.54478	-72.30036	560
+dewhe	1	Doha	2724	25.28545	51.53096	584
+denizli	0	Denizli	3469	37.77417	29.0875	550
+dellium novum	1	New Delhi	1393	28.62137	77.2148	580
+dewas	0	Dewas	1377	22.96585	76.05526	546
+delegacion tlalpan	1	Tlalpan	2280	19.29513	-99.16206	576
+dengzhou	0	Dengzhou	619	32.68273	112.08873	545
+deir ez zor	0	Deir ez-Zor	3268	35.33588	40.14084	543
+dessie	0	Dessie	971	11.13333	39.63333	543
+derby	0	Derby	1038	52.92277	-1.47663	543
+dezful	0	Dezful	1417	32.38114	48.40581	542
+destero	1	Florianópolis	374	-27.59667	-48.54917	571
+de haach	1	The Hague	2408	52.07667	4.29861	568
+demerara	1	Georgetown	1191	6.80448	-58.15527	567
+delegacion xochimilco	1	Xochimilco	2280	19.25465	-99.10356	565
+dehiwala mount lavinia	0	Dehiwala-Mount Lavinia	1769	6.84019	79.87116	534
+devangere	1	Davangere	1370	14.46693	75.92694	564
+des moines	0	Des Moines	3648	41.60054	-93.60911	533
+debrecen	0	Debrecen	1272	47.53167	21.62444	531
+deoghar	0	Deoghar	1389	24.48983	86.69902	531
+delegacion de ixtacalco	1	Iztacalco	2280	19.39528	-99.09778	558
+delegacion miguel hidalgo	1	Miguel Hidalgo	2280	19.43411	-99.20024	557
+desna	0	Desna	3611	50.52207	30.68228	527
+desinganadu	1	Kollam	1379	8.88113	76.58469	556
+dessalines	0	Dessalines	1257	19.26177	-72.51611	526
+>do
+dongguan	0	Dongguan	634	23.01797	113.74866	698
+doubayi	1	Dubai	7	25.07725	55.30927	658
+domas	1	Damascus	3277	33.5102	36.29128	650
+dodoma	0	Dodoma	3579	-6.17221	35.73947	618
+douala	0	Douala	602	4.04827	9.70428	613
+dombivali	0	Dombivali	1369	19.21667	73.08333	610
+doublino	1	Dublin	1329	53.33306	-6.24889	631
+dongying	0	Dongying	622	37.46271	118.49165	600
+donetsk	0	Donetsk	3587	48.023	37.80224	596
+doha	0	Doha	2724	25.28545	51.53096	584
+doesjanbe	1	Dushanbe	3395	38.53575	68.77905	613
+dongcun	0	Dongcun	622	36.77667	121.15972	582
+dortmund	0	Dortmund	751	51.51494	7.466	577
+dongsheng	0	Dongsheng	636	39.81609	109.97763	576
+don umbalne rostov	1	Rostov-on-Don	2786	47.21997	39.70769	605
+dongzhen	1	Xinyi	634	22.37303	110.94746	601
+dorylaeum	1	Eskişehir	3501	39.77667	30.52056	596
+domingo	2	Santo Domingo	790	18.47186	-69.89232	664
+dong da	0	Đống Đa	3739	21.013	105.825	557
+dowzdab	1	Zahedan	1447	29.4963	60.8629	574
+dongtai	0	Dongtai	615	32.85231	120.30947	542
+donghai	0	Donghai	634	22.94593	115.64204	542
+dourados	0	Dourados	375	-22.22111	-54.80556	542
+doon edin	1	Edinburgh	1039	55.95206	-3.19648	571
+donghe	0	Donghe	636	40.56611	110.01972	539
+dongliao	1	Longshan	639	42.88545	125.1367	567
+dongfang	1	Basuo	618	19.10267	108.66565	565
+dosquebradas	0	Dosquebradas	666	4.83659	-75.66926	532
+doo dah	1	Wichita	3623	37.69224	-97.33754	560
+donostia san sebastian	0	Donostia / San Sebastián	960	43.31283	-1.97499	527
+doemai	1	Dumai	1316	1.66711	101.44316	554
+dohuk	1	Dihok	1398	36.86608	42.9879	553
+dong xoai	0	Đồng Xoài	3748	11.53495	106.88324	523
+dongling	0	Dongling	631	41.81444	123.57583	523
+dong ha	0	Ðông Hà	3747	16.81625	107.10031	522
+doemjat	1	Damietta	929	31.41648	31.81332	549
+dorchester heights	1	South Boston	3642	42.33343	-71.04949	546
+doilungdeqen	0	Doilungdêqên	609	29.65505	90.99177	514
+dong hoi	0	Đồng Hới	3747	17.46885	106.62226	513
+dongyang	0	Dongyang	629	29.26778	120.22528	512
+>du
+dunguan	1	Dongguan	634	23.01797	113.74866	698
+duy phuong	1	Weifang	622	36.71	119.10194	697
+dubai	0	Dubai	7	25.07725	55.30927	658
+durban	0	Durban	3847	-29.8579	31.0292	652
+duong chau	1	Yangzhou	615	32.39722	119.43583	666
+dublin	0	Dublin	1329	53.33306	-6.24889	631
+duong son	1	Tangshan	627	39.64381	118.18319	653
+dunaj	1	Vienna	142	48.20849	16.37208	653
+dushanbe	0	Dushanbe	3395	38.53575	68.77905	613
+duque de caxias	0	Duque de Caxias	377	-22.78556	-43.31167	594
+dual	1	Douala	602	4.04827	9.70428	613
+duong giang	1	Yangjiang	634	21.85563	111.96272	611
+duesseldorf	0	Düsseldorf	751	51.22319	6.77927	579
+dung oi	1	Zhongwei	632	37.51129	105.19067	607
+durgapur	0	Durgapur	1385	23.51583	87.30801	572
+dungjing	1	Dongying	622	37.46271	118.49165	600
+duisburg	0	Duisburg	751	51.43247	6.76516	570
+du ciu	1	Chuzhou	617	32.32194	118.29778	589
+duc duong	1	Deyang	614	31.13019	104.38198	587
+duong tuyen	1	Yangquan	620	37.8575	113.56333	586
+duoha	1	Doha	2724	25.28545	51.53096	584
+dumai	0	Dumai	1316	1.66711	101.44316	554
+duc chau	1	Dezhou	622	37.44661	116.36706	583
+dueoerpm	1	Dortmund	751	51.51494	7.466	577
+dunshehn	1	Dongsheng	636	39.81609	109.97763	576
+duke city	1	Albuquerque	3657	35.08449	-106.65114	575
+duzdab	1	Zahedan	1447	29.4963	60.8629	574
+durg	0	Durg	1382	21.19147	81.27619	543
+dun eideann	1	Edinburgh	1039	55.95206	-3.19648	571
+durangas	1	Victoria de Durango	2292	24.02032	-104.65756	571
+durham	0	Durham	3636	35.99403	-78.89862	541
+dunfan	1	Basuo	618	19.10267	108.66565	565
+duyun	0	Duyun	616	26.26667	107.51667	530
+dudley	0	Dudley	1038	52.5	-2.08333	530
+duezce	0	Düzce	3510	40.83889	31.16389	529
+durres	0	Durrës	81	41.32355	19.45469	529
+dule	1	Dhule	1369	20.9013	74.77737	557
+dunhuang	0	Dunhuang	613	40.16667	94.68333	527
+dubreka	0	Dubréka	1109	9.79111	-13.52333	526
+dundo	0	Dundo	94	-7.36643	20.81557	525
+>e
+edo	1	Tokyo	1528	35.6895	139.69171	729
+el caire	1	Cairo	930	30.06263	31.24967	728
+estambul	1	Istanbul	3503	41.01384	28.94966	720
+eko	1	Lagos	2381	6.45407	3.39467	719
+egoli	1	Johannesburg	3841	-26.20227	28.04363	697
+eabhraig nuadh	1	New York City	3645	40.71427	-74.00597	694
+ehr rijad	1	Riyadh	2874	24.68773	46.72185	692
+enguri	1	Ankara	3478	39.91987	32.85427	685
+estat de berlin	1	Berlin	755	52.52437	13.41053	683
+exmetabad	1	Ahmedabad	1378	23.02579	72.58727	680
+ebijani	1	Abidjan	579	5.35444	-4.00167	680
+el iskandariya	1	Alexandria	935	31.20176	29.91582	672
+el cabo	1	Cape Town	3842	-33.92584	18.42322	668
+erroma	1	Rome	1469	41.89193	12.51133	667
+e mng chhi	1	Xiamen	626	24.47979	118.08187	666
+el giza	1	Giza	931	30.00944	31.20861	664
+e pitoli	1	Pretoria	3841	-25.74486	28.18783	662
+el pueblo de nuestra senora de los angeles de porciuncula	1	Los Angeles	3656	34.05223	-118.24368	658
+ebu dabi	1	Abu Dhabi	11	24.45118	54.39696	656
+ed dar el baida	1	Casablanca	1902	33.58831	-7.61138	656
+ethekwini	1	Durban	3847	-29.8579	31.0292	652
+ecatepec de morelos	0	Ecatepec de Morelos	2269	19.60006	-99.04855	622
+erbil	0	Erbil	1405	36.19117	44.00943	621
+esh sham	1	Damascus	3277	33.5102	36.29128	650
+estocolm	1	Stockholm	2944	59.32938	18.06871	648
+esmirna	1	İzmir	3454	38.41273	27.13838	647
+e chicago	1	Chicago	3633	41.85003	-87.65005	643
+ea	1	Tripoli	1884	32.88743	13.18733	641
+ehrivan	1	Yerevan	89	40.17765	44.5126	636
+elisabethville	1	Lubumbashi	486	-11.66089	27.47938	635
+erdos	1	Ordos	636	39.6086	109.78157	633
+eleፖ	1	Aleppo	3273	36.20124	37.16117	632
+eblana	1	Dublin	1329	53.33306	-6.24889	631
+eልmati	1	Almaty	1720	43.25249	76.9115	630
+edmonton	0	Edmonton	468	53.55014	-113.46871	600
+esenyurt	0	Esenyurt	3503	41.02697	28.67732	599
+enugu	0	Enugu	2374	6.44132	7.49883	598
+eskisehir	0	Eskişehir	3501	39.77667	30.52056	596
+edana	1	Adana	3453	36.98615	35.32531	626
+el alto	0	El Alto	352	-16.50434	-68.16096	595
+>el
+el caire	1	Cairo	930	30.06263	31.24967	728
+el iskandariya	1	Alexandria	935	31.20176	29.91582	672
+el cabo	1	Cape Town	3842	-33.92584	18.42322	668
+el giza	1	Giza	931	30.00944	31.20861	664
+el pueblo de nuestra senora de los angeles de porciuncula	1	Los Angeles	3656	34.05223	-118.24368	658
+elisabethville	1	Lubumbashi	486	-11.66089	27.47938	635
+eleፖ	1	Aleppo	3273	36.20124	37.16117	632
+el alto	0	El Alto	352	-16.50434	-68.16096	595
+el paso del norte	1	Ciudad Juárez	2290	31.72024	-106.46084	618
+el paso	0	El Paso	3618	31.75872	-106.48693	583
+elsinki	1	Helsinki	989	60.16952	24.93545	612
+el medina	1	Madinah	2866	24.46861	39.61417	611
+el callao	1	Callao	2514	-12.05162	-77.13452	609
+el kuds	1	Jerusalem	1332	31.76904	35.21633	599
+eldoret	0	Eldoret	1566	0.52036	35.26993	568
+elazig	0	Elazığ	3489	38.67431	39.22321	565
+el ain	1	Al Ain City	11	24.19167	55.76056	593
+el obeid	0	El Obeid	2917	13.18421	30.21669	559
+el hodeidah	1	Al Ḩudaydah	3817	14.79781	42.95452	587
+el ladhaqiye	1	Latakia	3276	35.53125	35.79088	585
+el qulzum	1	Suez	936	29.97371	32.52627	584
+el ahmedi	1	Al Aḩmadī	1690	29.07694	48.08389	580
+eloy alfaro	0	Eloy Alfaro	880	-2.16919	-79.83987	550
+el mansura	1	Al Mansurah	915	31.03637	31.38069	579
+el mukalla	1	Mukalla	3803	14.54248	49.12424	577
+el mahalla	1	Al Maḩallah al Kubrá	910	30.97063	31.1669	577
+el faiyum	1	Al Fayyum	917	29.30995	30.8418	572
+el daein	0	El Daein	2928	11.46186	26.12583	542
+el fasher	0	El Fasher	2918	13.62793	25.34936	540
+el khusus	1	Al Khuşūş	914	30.15293	31.31501	569
+els	1	East London	3848	-33.01529	27.91162	568
+elche	0	Elche	949	38.26218	-0.70107	537
+el hille	1	Al Hillah	1408	32.46367	44.41963	566
+eleh	1	Batman	3462	37.88738	41.13221	566
+el paso	1	Colorado Springs	3659	38.83388	-104.82136	566
+el tigre	0	El Tigre	3711	8.88902	-64.2527	535
+eluru	0	Eluru	1371	16.71311	81.10437	534
+elopura	1	Sandakan	2306	5.8402	118.1179	564
+el harc	1	Al Kharj	2874	24.15541	47.33457	563
+el haseke	1	Al Ḩasakah	3272	36.50237	40.74772	563
+>es
+estambul	1	Istanbul	3503	41.01384	28.94966	720
+estat de berlin	1	Berlin	755	52.52437	13.41053	683
+esh sham	1	Damascus	3277	33.5102	36.29128	650
+estocolm	1	Stockholm	2944	59.32938	18.06871	648
+esmirna	1	İzmir	3454	38.41273	27.13838	647
+esenyurt	0	Esenyurt	3503	41.02697	28.67732	599
+eskisehir	0	Eskişehir	3501	39.77667	30.52056	596
+esfahan	1	Isfahan	1428	32.65246	51.67462	619
+essen	0	Essen	751	51.45657	7.01228	577
+esenler	0	Esenler	3503	41.0435	28.87619	572
+estalingrado	1	Volgograd	2802	48.71378	44.4976	601
+escopia	1	Skopje	2028	41.99646	21.43141	598
+esna	0	Esna	927	25.29336	32.55402	567
+eslamshahr	0	Eslamshahr	1418	35.55222	51.23504	565
+es suweis	1	Suez	936	29.97371	32.52627	584
+espoo	0	Espoo	989	60.2052	24.6522	551
+eshogbo	1	Osogbo	2385	7.77104	4.55698	581
+estugarda	1	Stuttgart	748	48.78232	9.17702	579
+esitirakani	1	Astrakhan	2808	46.34968	48.04076	573
+ese	1	Ensenada	2293	31.87149	-116.60071	565
+esmeraldas	0	Esmeraldas	874	0.9592	-79.65397	534
+es zaqiziq	1	Zagazig	924	30.58768	31.502	563
+estetino	1	Szczecin	2585	53.42894	14.55302	560
+es suan	1	Aswān	932	24.09082	32.89942	558
+escuintla	0	Escuintla	1151	14.30097	-90.78816	519
+escondido	0	Escondido	3656	33.11921	-117.08642	518
+estrasborg	1	Strasbourg	1018	48.58392	7.74553	544
+esfandabad	1	Varāmīn	1418	35.3242	51.6457	535
+esuk oron	0	Esuk Oron	2370	4.80293	8.25341	505
+escalante	0	Escalante	2547	10.84028	123.49917	499
+esteli	0	Estelí	2403	13.09291	-86.35589	498
+esslingen	0	Esslingen	748	48.73961	9.30473	497
+eslamabad e gharb	0	Eslāmābād-e Gharb	1436	34.1089	46.52988	496
+essaouira	0	Essaouira	1897	31.5125	-9.77	493
+esmeraldas	0	Esmeraldas	378	-19.7625	-44.31389	493
+estado de salzburgo	1	Salzburg	144	47.79941	13.04399	520
+es samava	1	As Samawah	1414	31.33198	45.2944	518
+esteio	0	Esteio	380	-29.86139	-51.17917	488
+esbjerg	0	Esbjerg	768	55.47028	8.45187	486
+este	2	Santo Domingo Este	811	18.48511	-69.84757	585
+>f
+fih	1	Kinshasa	505	-4.32758	15.31357	750
+fan yu	1	Guangzhou	634	23.11667	113.25	727
+foshan	0	Foshan	634	23.02677	113.13148	696
+faritani delhi	1	Delhi	1393	28.65195	77.23149	704
+feng tien	1	Shenyang	631	41.79222	123.43278	696
+fuzhou	0	Fuzhou	626	26.06139	119.30611	661	26.06° N 119.31° E
+finfinne	1	Addis Ababa	979	9.02497	38.74689	689
+faisalabad	0	Faisalabad	2564	31.41554	73.08969	658
+fnj	1	Pyongyang	1662	39.03385	125.75432	681
+fokvaros	1	Cape Town	3842	-33.92584	18.42322	668
+fortaleza	0	Fortaleza	365	-3.71722	-38.54306	638
+fort dabei	1	Dubai	7	25.07725	55.30927	658
+fuyang	0	Fuyang	617	32.9	115.81667	625
+fiena	1	Vienna	142	48.20849	16.37208	653
+fousan	1	Busan	1681	35.10168	129.03004	652
+fukuoka	0	Fukuoka	1520	33.6	130.41667	621
+fnwm pېn	1	Phnom Penh	1613	11.56245	104.91601	650
+freetown	0	Freetown	3185	8.48714	-13.2356	620
+federal territory of kuala lumpur	1	Kuala Lumpur	2312	3.1412	101.68653	646
+fi chu su	1	Huizhou	634	23.11147	114.41523	646
+faridabad	0	Faridabad	1372	28.41124	77.31316	615
+fushun	0	Fushun	631	41.88669	123.94363	615
+fort lamy	1	N'Djamena	3299	12.10672	15.0444	643
+fes	0	Fes	1899	34.03313	-5.00028	608
+fengxiang	0	Fengxiang	628	30.85841	121.46779	606
+fbm	1	Lubumbashi	486	-11.66089	27.47938	635
+fuzhou	0	Fuzhou	635	27.95999	116.33333	604
+fort worth	0	Fort Worth	3618	32.72541	-97.32085	600
+feicheng	0	Feicheng	622	36.24861	116.76583	599	Tai’an Shi
+fru	1	Bishkek	1611	42.87	74.59	625
+fanhyiengh	1	Vientiane	1723	17.96667	102.6	622
+fernambucum	1	Recife	360	-8.05389	-34.88111	622
+feniks	1	Phoenix	3655	33.44838	-112.07404	622
+fki	1	Kisangani	481	0.51528	25.19099	620
+fi sang	1	Philadelphia	3639	39.95238	-75.16362	620
+fort bayard	1	Zhanjiang	634	21.23391	110.38749	615
+fuxin	0	Fuxin	631	42.01556	121.65889	584
+federal capital	1	Washington	3631	38.89511	-77.03637	614
+fancheng	1	Xiangyang	625	32.0422	112.14479	611
+frankfurt am main	0	Frankfurt am Main	746	50.11552	8.68417	581
+>fa
+fan yu	1	Guangzhou	634	23.11667	113.25	727
+faritani delhi	1	Delhi	1393	28.65195	77.23149	704
+fachan	1	Foshan	634	23.02677	113.13148	696
+faisalabad	0	Faisalabad	2564	31.41554	73.08969	658
+faridabad	0	Faridabad	1372	28.41124	77.31316	615
+fartaleza	1	Fortaleza	365	-3.71722	-38.54306	638
+fanhyiengh	1	Vientiane	1723	17.96667	102.6	622
+fancheng	1	Xiangyang	625	32.0422	112.14479	611
+fatih	0	Fatih	3503	41.0225	28.94083	555
+fankuver	1	Vancouver	467	49.24966	-123.11934	582
+fang chiao	1	Banqiao	3552	25.01427	121.46719	574
+fangchenggang	0	Fangchenggang	633	21.76945	108.35661	544
+fat	1	Fresno	3656	36.74773	-119.77237	573
+faijum	1	Al Fayyum	917	29.30995	30.8418	572
+fanling	0	Fanling	1214	22.49487	114.13949	542
+farrukhabad	0	Farrukhābād	1366	27.39134	79.5793	538
+fayetteville	0	Fayetteville	3636	35.05266	-78.87836	531
+fardis	0	Fardīs	1418	35.7555	50.9967	526
+fatehpur	0	Fatehpur	1366	25.92774	80.81266	522
+fayette county	1	Lexington-Fayette	3624	38.0498	-84.45855	550
+farghana	1	Fergana	3693	40.38421	71.78432	548
+fazenda rio grande	0	Fazenda Rio Grande	376	-25.6575	-49.30806	517
+facatativa	0	Facatativá	641	4.81367	-74.35453	515
+fanderbajpark	1	Vanderbijlpark	3841	-26.71171	27.83795	539
+faqus	0	Fāqūs	924	30.72816	31.79697	507
+fargo	0	Fargo	3650	46.87719	-96.7898	507
+fan thiet	1	Phan Thiết	3752	10.92889	108.10208	536
+fadalah	1	Mohammedia	1902	33.68607	-7.38298	536
+faridpur	0	Farīdpur	249	23.60612	89.84064	505
+fairfield	0	Fairfield	3656	38.24936	-122.03997	505
+fan rang tkhap cham	1	Phan Rang-Tháp Chàm	3760	11.56432	108.98858	532
+favoriten	0	Favoriten	142	48.16116	16.38233	501
+fasa	0	Fasā	1441	28.9383	53.6482	499
+fangshan	0	Fangshan	637	39.68699	115.99658	499
+falloujah	1	Al Fallūjah	1409	33.34913	43.78599	528
+fatehpur	0	Fatehpur	1375	27.99486	74.95628	497
+fangcheng	0	Fangcheng	619	33.25692	113.00099	497
+fall river	0	Fall River	3642	41.70149	-71.15505	497
+faridkot	0	Farīdkot	1383	30.67399	74.75579	494
+fayetteville	0	Fayetteville	3630	36.06258	-94.15743	492

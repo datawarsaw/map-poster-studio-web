@@ -1,0 +1,1301 @@
+#9b12d0181f73
+staryj jalantash	1	Bratskoye	3586	45.8317	33.92151	301
+staryj krym	1	Staryi Krym	3586	45.02887	35.09174	397
+	1	Staryi Krym	3587	47.16105	37.48808	378
+staryj kulchuk	1	Rodnikovo	3586	45.04296	33.95407	354
+staryj lesken	1	Anzorey	2804	43.35582	43.94143	100
+staryj lez	1	Skvortsovo	3586	45.07542	33.82084	340
+staryj ljubar	1	Staryi Liubar	3605	49.92585	27.73748	322
+staryj malgobek	1	Staryy Malgobek	2832	43.54437	44.59592	467
+staryj nadym	1	Staryy Nadym	2845	65.61182	72.68417	344
+staryj oskol	1	Staryy Oskol	2816	51.3025	37.84613	536
+staryj salavan	1	Novocheremshansk	2807	54.35714	50.16662	352
+staryj saltov	1	Staryi Saltiv	3598	50.07155	36.78508	358
+staryj sambor	1	Staryi Sambir	3590	49.43997	23.00078	375
+staryj sonch	1	Stary Sącz	2574	49.56364	20.63496	395
+staryj togul	1	Staryy Togul	2839	53.4291	85.9006	318
+staryj trakaj	1	Senieji Trakai	1809	54.609	24.98	318
+staryj tsjerek	1	Staryy Cherek	2804	43.47069	43.85615	383
+staryj urukh	1	Staryy Urukh	2804	43.34041	44.01868	359
+staryj volchinec	1	Staryy Vovchynets	3609	48.0048	25.93288	331
+staryja darogi	1	Staryye Dorogi	456	53.0402	28.267	403
+starytschi	1	Starychi	3590	49.98001	23.55848	352
+starytsi	1	Starychi	3590	49.98001	23.55848	352
+starytsji	1	Starychi	3590	49.98001	23.55848	352
+staryy atagi	1	Staryye Atagi	2794	43.12028	45.74056	401
+staryy bazar	1	Aerodrom	3587	47.13218	37.55873	366
+staryy belous	1	Staryi Bilous	3607	51.49179	31.21249	340
+staryy bilous	1	Staryi Bilous	3607	51.49179	31.21249	340
+staryy bykhov	1	Bykhov	458	53.52131	30.23078	421
+staryy chartoriysk	1	Staryi Chortoryisk	3604	51.22536	25.87894	327
+staryy cherek	0	Staryy Cherek	2804	43.47069	43.85615	383
+staryy cheren	1	Staryy Cherek	2804	43.47069	43.85615	383
+staryy cherkey	1	Chirkey	2819	42.96131	46.97866	390
+staryy chik	1	Chik	2842	54.9928	82.4311	371
+staryy chirkey	1	Chirkey	2819	42.96131	46.97866	390
+staryy chortoryysk	1	Staryi Chortoryisk	3604	51.22536	25.87894	327
+staryy chudnov	1	Chudniv	3605	50.05251	28.1206	374
+staryy dobrotvir	1	Staryi Dobrotvir	3590	50.23154	24.37701	308
+staryy dobrotvor	1	Staryi Dobrotvir	3590	50.23154	24.37701	308
+staryy dribin	1	Drybin	458	54.12063	31.09037	346
+staryy fennern	1	Vändra	895	58.64806	25.03611	341
+staryy gissar	1	Hisor	3393	38.52504	68.55124	438
+staryy kermenchik	1	Staromlynivka	3587	47.69689	36.82696	353
+staryy klesuv	1	Klesiv	3602	51.3146	26.89488	366
+staryy krym	1	Staryi Krym	3587	47.16105	37.48808	378
+staryy kyiv	1	Stare Misto	3611	50.44759	30.52635	432
+staryy lesken	1	Anzorey	2804	43.35582	43.94143	100
+staryy lyubar	1	Staryi Liubar	3605	49.92585	27.73748	322
+staryy malgobek	0	Staryy Malgobek	2832	43.54437	44.59592	467
+staryy merchik	1	Staryy Merchyk	3598	49.98147	35.75904	324
+staryy merchyk	0	Staryy Merchyk	3598	49.98147	35.75904	324
+staryy nadym	0	Staryy Nadym	2845	65.61182	72.68417	344
+staryy oskol	0	Staryy Oskol	2816	51.3025	37.84613	536
+staryy salavan	1	Novocheremshansk	2807	54.35714	50.16662	352
+staryy salaven	1	Novocheremshansk	2807	54.35714	50.16662	352
+staryy saltiv	1	Staryi Saltiv	3598	50.07155	36.78508	358
+staryy saltov	1	Staryi Saltiv	3598	50.07155	36.78508	358
+staryy sambir	1	Staryi Sambir	3590	49.43997	23.00078	375
+staryy sambor	1	Staryi Sambir	3590	49.43997	23.00078	375
+staryy togul	0	Staryy Togul	2839	53.4291	85.9006	318
+staryy ugrinov	1	Staryi Uhryniv	3608	48.9466	24.37147	301
+staryy uhryniv	1	Staryi Uhryniv	3608	48.9466	24.37147	301
+staryy urukh	0	Staryy Urukh	2804	43.34041	44.01868	359
+staryy vovchynets	0	Staryy Vovchynets	3609	48.0048	25.93288	331
+staryy yam	1	Yam	2788	55.48785	37.74458	351
+staryy yurt	1	Tolstoy-Yurt	2794	43.4444	45.7794	389
+staryya darohi	1	Staryye Dorogi	456	53.0402	28.267	403
+staryye atagi	0	Staryye Atagi	2794	43.12028	45.74056	401
+staryye bilicheny	1	Bilicenii Vechi	1923	47.6558	28.04734	419
+staryye bliznetsy	1	Blyzniuky	3598	48.85632	36.55368	354
+staryye bogorodchany	1	Stari Bohorodchany	3608	48.82947	24.52626	354
+staryye dorogi	0	Staryye Dorogi	456	53.0402	28.267	403
+staryye kartavly	1	Maloyaz	2800	55.17772	58.15613	100
+staryye kuty	1	Stari Kuty	3608	48.27943	25.163	371
+staryye ozinki	0	Staryye Ozinki	2823	51.1786	49.6769	399
+staryye semiluki	1	Semiluki	2780	51.729	39.048	100	51.73° N 39.05° E
+staryye senzhary	1	Stari Sanzhary	3595	49.4249	34.45333	311
+staryye troki	1	Senieji Trakai	1809	54.609	24.98	318
+starza vecchia	0	Starza Vecchia	1461	40.89035	14.40138	350
+starzenska	2	Grabownica Starzeńska	2573	49.65896	22.07754	348
+starzyska	1	Starychi	3590	49.98001	23.55848	352
+stasam	1	Statham	3632	33.96511	-83.59655	342
+stashev	1	Staszów	2575	50.56307	21.16593	421
+stashov	1	Staszów	2575	50.56307	21.16593	421
+stashuv	1	Staszów	2575	50.56307	21.16593	421
+stasi	0	Stasi	3595	49.74613	34.56974	333
+staskov	0	Staškov	3178	49.421	18.68694	344
+stasova	1	Staszów	2575	50.56307	21.16593	421
+stasovtsy	1	Stasi	3595	49.74613	34.56974	333
+stassfurt	0	Staßfurt	752	51.85186	11.58508	437
+staszow	0	Staszów	2575	50.56307	21.16593	421
+stat centr	1	State Center	3648	42.01665	-93.16354	317
+stat lin	1	State Line	3639	39.72482	-77.72444	343
+state	2	Angaur State	2698	6.90601	134.12997	230
+state center	0	State Center	3648	42.01665	-93.16354	317
+state college	0	State College	3639	40.79339	-77.86	463
+	1	University Park	3657	32.28343	-106.75334	362
+state line	0	State Line	3639	39.72482	-77.72444	343
+	1	Hammond	3622	41.58337	-87.50004	489
+state university	2	Morgan State University	3626	39.34609	-76.58201	290
+stateburg	0	Stateburg	3628	33.95765	-80.53481	314
+stateburgh	1	Stateburg	3628	33.95765	-80.53481	314
+stateline	1	South Lake Tahoe	3656	38.93324	-119.98435	434
+staten ajlend	1	Staten Island	3645	40.56233	-74.13986	567
+staten island	0	Staten Island	3645	40.56233	-74.13986	567
+statenice	0	Statenice	731	50.14257	14.31853	320
+statenkwartier	0	Statenkwartier	2408	52.09311	4.27577	367
+statenvill	1	Statenville	3632	30.70327	-83.02764	302
+statenville	0	Statenville	3632	30.70327	-83.02764	302
+statesboro	0	Statesboro	3632	32.44879	-81.78317	449
+statesborough	1	Statesboro	3632	32.44879	-81.78317	449
+	1	Stateburg	3628	33.95765	-80.53481	314
+statesburg	1	Stateburg	3628	33.95765	-80.53481	314
+statesville	0	Statesville	3636	35.78264	-80.8873	442
+	1	Statenville	3632	30.70327	-83.02764	302
+statgart	1	Stuttgart	3630	34.50037	-91.55263	396
+statham	0	Statham	3632	33.96511	-83.59655	342
+stather	2	Burton upon Stather	1038	53.64911	-0.68453	338
+stathmos mourion	0	Stathmós Mourión	1132	41.26378	22.83855	302
+station	2	College Station	3618	30.62798	-96.33441	503
+	2	Huntington Station	3645	40.85343	-73.41151	452
+	2	Valley Station	3624	38.11118	-85.87024	436
+	2	Suffolk Downs Station	3642	42.38982	-70.99783	418
+	2	Fairfax Station	3619	38.80095	-77.32554	408
+	2	Lake Station	3622	41.57504	-87.23892	408
+	2	Wells Beach Station	3643	43.32397	-70.59144	401
+	2	Port Jefferson Station	3645	40.92538	-73.04733	389
+	2	Lemoore Station	3656	36.26326	-119.90476	387
+	2	Stratham Station	3652	43.05287	-70.89533	384
+	2	Smiths Station	3617	32.54014	-85.09855	373
+	2	Thompson's Station	3629	35.80201	-86.91139	358
+	2	Bean Station	3629	36.3437	-83.28406	349
+	2	Whitehouse Station	3637	40.61538	-74.77044	332
+	2	Kriel Power Station	3846	-26.27466	29.1715	329
+	2	Kodiak Station	3662	57.76587	-152.60004	312
+	2	Ratho Station	1039	55.9367	-3.3889	311
+	2	Laurys Station	3639	40.72315	-75.53018	310
+	2	Hébertville-Station	470	48.44678	-71.66375	309
+	2	Milford Station	471	45.0408	-63.43636	305
+	2	Meridian Station	3635	32.55049	-88.61849	304
+	2	Reisterstown Station	3626	39.35311	-76.70333	295
+station guantanamo bay	2	Naval Station Guantanamo Bay	693	19.91579	-75.14385	379
+station number 11	1	Homerville	3632	31.0366	-82.74708	340
+station number 12	1	Davisboro	3632	32.97904	-82.60791	330
+station number 13	1	Eastman	3632	32.19767	-83.17765	372
+	1	Tennille	3632	32.93599	-82.81153	325
+station number 3	1	Guyton	3632	32.3363	-81.3915	327
+station number 9	1	Waycross	3632	31.21368	-82.3557	415
+station taung	2	Ramotswa Station/Taung	440	-24.978	25.67825	380
+stationsby	2	Tommerup Stationsby	768	55.34535	10.17594	340
+statte	0	Statte	1460	40.52856	17.20122	414
+statte der steinernen stadt	1	Tashqorghan	611	37.77763	75.22478	395
+stattegg	0	Stattegg	145	47.13333	15.41667	100
+stattersdorf	0	Stattersdorf	143	48.18333	15.63333	298
+statul kassala	1	Kassala	2913	15.45099	36.39998	560
+statul nou	1	C.A. Rosetti	2750	45.3	29.56667	307
+statvelene	1	Stadt Wehlen	745	50.95821	14.03091	324
+statzendorf	0	Statzendorf	143	48.30752	15.64127	248
+stauceni	0	Stăuceni	1912	47.09643	28.86791	403
+	0	Stăuceni	2740	47.71667	26.75	352
+	1	Stavchany	3609	48.51143	25.67916	334	Chernivetskyi Raion
+	1	Stavchany	3609	48.39008	26.40319	324	Dnistrovskyi Raion
+stauchitz	0	Stauchitz	745	51.2435	13.21437	354
+stauchitzi vald	1	Stauchitz	745	51.2435	13.21437	354
+staudach egerndach	0	Staudach-Egerndach	747	47.78333	12.48333	307
+staudernheim	0	Staudernheim	749	49.77675	7.6889	321
+stauding	1	Studénka	742	49.72342	18.07853	396
+stauerbridz	1	Stourbridge	1038	52.45608	-2.14317	476
+stauerbridzas	1	Stourbridge	1038	52.45608	-2.14317	476
+staufen	0	Staufen	542	47.38197	8.16681	339
+staufenberg	0	Staufenberg	746	50.66197	8.73158	392
+staufferstadt	1	Strasburg	3619	38.98872	-78.35862	382
+staumont	1	Stoumont	256	50.40667	5.80838	347
+staunton	0	Staunton	3619	38.14991	-79.0732	439
+	0	Staunton	3633	39.01227	-89.79121	370
+	1	Ripley	3627	38.74563	-83.84492	324
+	1	Greenland	3630	35.99425	-94.1752	315
+staunton city	1	Staunton	3619	38.14991	-79.0732	439
+staurbridzh	1	Stourbridge	1038	52.45608	-2.14317	476
+stauropoli	1	Stavropol	2805	45.03442	41.9642	564
+staurova	1	Stavrovo	2781	56.13311	40.01295	389
+stautrup	1	Stavtrup	770	56.13124	10.11987	355
+stavanger	0	Stavanger	2425	58.97005	5.73332	518
+stavangera	1	Stavanger	2425	58.97005	5.73332	518
+stavapycze	1	Sławatycze	2571	51.76338	23.5546	342
+stavaru	0	Stăvaru	2733	43.86445	24.25902	302
+stavarul	1	Stăvaru	2733	43.86445	24.25902	302
+stavchane	1	Stavchany	3609	48.51143	25.67916	334	Chernivetskyi Raion
+stavchani	1	Stavchany	3609	48.51143	25.67916	334	Chernivetskyi Raion
+	1	Stavchany	3609	48.39008	26.40319	324	Dnistrovskyi Raion
+stavchany	0	Stavchany	3609	48.51143	25.67916	334	Chernivetskyi Raion
+	0	Stavchany	3609	48.39008	26.40319	324	Dnistrovskyi Raion
+stavcheny	1	Stăuceni	1912	47.09643	28.86791	403
+staveley	0	Staveley	1038	53.26667	-1.35	441	Derbyshire
+	0	Staveley	1038	54.37661	-2.81791	314	Cumbria
+staveley i derbyshire	1	Staveley	1038	53.26667	-1.35	441	Derbyshire
+staveleys landing	1	Hannibal	3634	39.70838	-91.35848	425
+stavelo	1	Stavelot	256	50.395	5.93124	382
+stavelot	0	Stavelot	256	50.395	5.93124	382
+stavelys landing	1	Hannibal	3634	39.70838	-91.35848	425
+stavenger	1	Stavanger	2425	58.97005	5.73332	518
+stavenisse	0	Stavenisse	2415	51.5875	4.0125	318
+stavern	0	Stavern	2431	59	10.03333	377
+staviguta	1	Stawiguda	2578	53.6572	20.40041	317
+stavinir	1	Ts’khinvali	1058	42.22764	43.96861	451
+stavishche	1	Stavyshche	3606	49.3915	30.19102	378
+stavishhe	1	Stavyshche	3606	49.3915	30.19102	378
+stavishin	1	Stawiszyn	2584	51.91786	18.11171	320
+stavisina	1	Stawiszyn	2584	51.91786	18.11171	320
+staviskai	1	Stawiski	2577	53.37987	22.15462	339
+staviski	1	Stawiski	2577	53.37987	22.15462	339
+stavka	1	Tsagan Aman	2828	47.56276	46.72014	376
+	2	Letnyaya Stavka	2805	45.42819	43.4442	370
+stavki	1	Stavky	3605	50.41649	29.22344	307
+stavkove	0	Stavkove	3591	47.17961	30.63545	302
+stavkovoye	1	Stavkove	3591	47.17961	30.63545	302
+stavkovyy	1	Stavkove	3591	47.17961	30.63545	302
+stavky	0	Stavky	3605	50.41649	29.22344	307
+stavleu	1	Stavelot	256	50.395	5.93124	382
+stavlo	1	Stavelot	256	50.395	5.93124	382
+stavna	1	Stavne	3599	48.99272	22.69861	321
+stavne	0	Stavne	3599	48.99272	22.69861	321
+stavnik	1	Štiavnik	3178	49.23838	18.46714	361
+	1	Spišský Štiavnik	3174	48.99373	20.35852	347
+stavnoye	1	Stavne	3599	48.99272	22.69861	321
+stavnsholt	0	Stavnsholt	769	55.81479	12.40545	375
+stavraki	0	Stavráki	1131	39.65614	20.81806	320
+stavrakion	1	Stavráki	1131	39.65614	20.81806	320
+stavroleushkovskaya	1	Staroleushkovskaya	2821	45.98666	39.75987	376
+stavropol	0	Stavropol	2805	45.03442	41.9642	564
+	1	Tolyatti	2792	53.5303	49.3461	585
+stavros	0	Stavrós	1132	40.66498	23.70015	357	Nomós Thessaloníkis
+	0	Stavrós	1127	38.89641	22.37082	340
+	0	Stavrós	1132	40.58939	22.30861	319	Nomós Imathías
+stavroupoli	0	Stavroúpoli	1132	40.66944	22.93806	466
+stavroupolis	1	Stavroúpoli	1132	40.66944	22.93806	466
+stavrova	1	Stavrove	3591	47.61585	29.5563	308
+stavrove	0	Stavrove	3591	47.61585	29.5563	308
+stavrovo	0	Stavrovo	2781	56.13311	40.01295	389
+	1	Stavrove	3591	47.61585	29.5563	308
+stavsnaes	0	Stavsnäs	2944	59.28333	18.68333	325
+stavsnas	0	Stavsnäs	2944	59.28333	18.68333	325
+stavtchany	1	Stavchany	3609	48.39008	26.40319	324	Dnistrovskyi Raion
+stavtrup	0	Stavtrup	770	56.13124	10.11987	355
+stavyshche	0	Stavyshche	3606	49.3915	30.19102	378
+staw	2	Nowy Staw	2581	54.13609	19.00909	364
+stawell	0	Stawell	156	-37.05632	142.78088	377
+stawiguda	0	Stawiguda	2578	53.6572	20.40041	317
+stawiski	0	Stawiski	2577	53.37987	22.15462	339
+stawiszyn	0	Stawiszyn	2584	51.91786	18.11171	320
+stawropol	1	Tolyatti	2792	53.5303	49.3461	585
+	1	Stavropol	2805	45.03442	41.9642	564
+stawrowo	1	Stavrovo	2781	56.13311	40.01295	389
+staxanov	1	Kadiyivka	3597	48.56818	38.64352	456
+stayg	1	Staig	748	48.29998	9.99138	351
+stayki	1	Stayky	3606	50.07818	30.9038	334
+stayky	0	Stayky	3606	50.07818	30.9038	334
+staynenbron	1	Steinenbronn	748	48.66667	9.11667	379
+staynfurt	1	Steinfurt	751	52.15045	7.33664	454
+stayngaden	1	Steingaden	747	47.7	10.86667	345
+staynhyofel	1	Steinhöfel	753	52.4	14.16667	367
+staynsfeld	1	Steinsfeld	747	49.41667	10.21667	312
+stayton	0	Stayton	3665	44.80068	-122.79453	390
+stazhiska	1	Starychi	3590	49.98001	23.55848	352
+stazione	0	Stazione	1472	43.50046	13.15149	339
+	0	Stazione	1470	43.9146	11.01414	329
+	2	Rossano Stazione	1456	39.59855	16.63485	438
+	2	Borgo Stazione	1472	43.28461	13.6442	363
+	2	Bellante Stazione	1471	42.7065	13.83953	353
+	2	Roccasecca Stazione	1469	41.53333	13.65	348
+	2	Montepulciano Stazione	1470	43.1352	11.85545	320
+	2	Loreto Stazione	1472	43.44792	13.62016	312
+	2	Cartiera-Stazione	1469	41.65642	13.24086	306
+stazione centrale	1	Centrale	1466	45.48691	9.20614	398
+stazione di allerona	0	Stazione di Allerona	1475	42.7855	12.03726	305
+stazione di padule	0	Stazione di Padule	1475	43.30766	12.61557	301
+stazione fornola	0	Stazione-Fornola	1465	44.12984	9.89159	348
+stazione masotti	0	Stazione Masotti	1470	43.90984	10.85386	306
+stazione montalto coretto	0	Stazione Montalto-Coretto	1456	39.4072	16.24313	324
+stazione valmozzola	0	Stazione Valmozzola	1463	44.57879	9.9429	183
+stazzano	0	Stazzano	1467	44.72728	8.86846	331
+stazzona	0	Stazzona	1466	46.13879	9.27524	281
+stc	1	Saint Cloud	3649	45.5608	-94.16249	482
+stcatherine	1	Sānt Kātrīnā	923	28.56199	33.95005	100
+ste	1	Stevens Point	3647	44.52358	-89.57456	443
+ste adele	1	Sainte-Adèle	470	45.95008	-74.13251	403
+ste anne	0	Ste. Anne	474	49.66969	-96.65	346
+	2	Baie Ste. Anne	477	47.05231	-64.95355	312
+ste anne de la pocatiere	1	La Pocatière	470	47.36733	-70.03484	366
+ste genevieve des bois	1	Sainte-Geneviève-des-Bois	1024	48.64682	2.31965	453
+ste ha hah	1	Baldwinsville	3645	43.15868	-76.33271	389
+ste marie	2	Sault Ste. Marie	469	46.51677	-84.33325	486
+	2	Sault Ste. Marie	3644	46.4953	-84.34532	414
+steach maoilin	1	Stamullin	1329	53.62889	-6.26833	353
+steadman	1	Porterdale	3632	33.57511	-83.8938	317
+steamboat springs	0	Steamboat Springs	3659	40.48498	-106.83172	409
+steamer point	1	At Tawāhī	3823	12.78471	44.9802	100
+stearns	0	Stearns	3624	36.69897	-84.47744	315
+stearzing	1	Vipiteno	1468	46.89313	11.42961	373
+steben	1	Bad Steben	747	50.36648	11.64438	356
+stebilova	1	Steblevë	74	41.33722	20.47	100
+steblev	1	Stebliv	3594	49.40163	31.09557	353
+	1	Steblevë	74	41.33722	20.47	100
+stebleva	1	Steblevë	74	41.33722	20.47	100
+stebleve	0	Steblevë	74	41.33722	20.47	100
+steblevka	1	Steblivka	3599	48.09018	23.42386	335
+steblevo	1	Steblevë	74	41.33722	20.47	100
+stebliv	0	Stebliv	3594	49.40163	31.09557	353
+stebliva	1	Stebliv	3594	49.40163	31.09557	353
+steblivka	0	Steblivka	3599	48.09018	23.42386	335
+stebliw	1	Stebliv	3594	49.40163	31.09557	353
+stebljeva	1	Steblevë	74	41.33722	20.47	100
+stebljov	1	Stebliv	3594	49.40163	31.09557	353
+stebllova	1	Steblevë	74	41.33722	20.47	100
+steblovka	1	Steblivka	3599	48.09018	23.42386	335
+steblow	1	Stebliv	3594	49.40163	31.09557	353
+steblyov	1	Stebliv	3594	49.40163	31.09557	353
+stebnik	1	Stebnyk	3590	49.30098	23.55197	431
+stebniki	1	Stebnyk	3590	49.30098	23.55197	431
+stebnyk	0	Stebnyk	3590	49.30098	23.55197	431
+steborice	0	Stěbořice	742	49.93708	17.80547	313
+steceva	1	Stetseva	3608	48.52638	25.57411	349
+stechovice	0	Štěchovice	731	49.85109	14.40543	314
+stechovice u prahy	1	Štěchovice	731	49.85109	14.40543	314
+stechowitz	1	Štěchovice	731	49.85109	14.40543	314
+steckborn	0	Steckborn	553	47.66667	8.98333	351
+stecken	1	Štoky	739	49.50249	15.58863	319
+stecon	1	Stetson	3643	44.89173	-69.14282	301
+stedesdorf	0	Stedesdorf	754	53.62452	7.66604	324
+stedman	0	Stedman	3636	35.0135	-78.69391	302
+stedten	0	Stedten	752	51.44308	11.69291	305
+	2	Bischleben-Stedten	744	50.92957	10.9795	319
+steebrecken	1	Pontpierre	1825	49.53639	6.02944	306
+steeden	0	Steeden	746	50.41539	8.12748	319
+steeen	1	Stegen	748	47.98333	7.96667	365
+steeg	0	Steeg	149	47.24393	10.29436	240
+steeg lechtal	1	Steeg	149	47.24393	10.29436	240
+steegen	1	Stegna	2581	54.32684	19.11252	330
+	1	Reichenbach-Steegen	749	49.5	7.55	317
+steekool	1	Bintuni	1299	-2.10967	133.52461	439
+steele	0	Steele	3634	36.08396	-89.82925	332
+	0	Steele	3617	33.93982	-86.20164	304
+	0	Steele	3650	46.85471	-99.91594	286
+steeles	0	Steeles	469	43.81205	-79.33082	409
+	2	Bayview Woods-Steeles	469	43.7968	-79.38212	382
+steeles depot	1	Steele	3617	33.93982	-86.20164	304
+steeles mills	1	Steeleville	3633	38.00727	-89.65843	330
+steelesville	1	Steeleville	3633	38.00727	-89.65843	330
+steeleville	0	Steeleville	3633	38.00727	-89.65843	330
+steelmanville	1	Linwood	3637	39.33984	-74.57516	384
+steelpoort	0	Steelpoort	3846	-24.73118	30.20584	312
+steels depot	1	Steele	3617	33.93982	-86.20164	304
+steels station	1	Steele	3617	33.93982	-86.20164	304
+steelton	0	Steelton	3639	40.23537	-76.84136	377
+steelville	0	Steelville	3634	37.9681	-91.35487	323
+steen	1	Steene	1016	50.95228	2.36813	309
+steen ockerzeel	1	Steenokkerzeel	255	50.91851	4.50989	402
+steenbecque	0	Steenbecque	1016	50.67421	2.48442	323
+steenbek	1	Steenbecque	1016	50.67421	2.48442	323
+steenbeke	1	Steenbecque	1016	50.67421	2.48442	323
+steenbergen	0	Steenbergen	2412	51.58417	4.31944	437
+steenderen	0	Steenderen	2411	52.06417	6.1875	329
+steendorp	0	Steendorp	255	51.12681	4.27031	354
+steene	0	Steene	1016	50.95228	2.36813	309
+	1	Stene	255	51.20437	2.91259	380
+steenhuffel	0	Steenhuffel	255	50.99539	4.26788	347
+steenhuize wijnhuize	0	Steenhuize-Wijnhuize	255	50.83968	3.88805	327
+steenhussel	1	Steenhuffel	255	50.99539	4.26788	347
+steenhuyze wynhuyze	1	Steenhuize-Wijnhuize	255	50.83968	3.88805	327
+steenkool	1	Bintuni	1299	-2.10967	133.52461	439
+steenokkerzeel	0	Steenokkerzeel	255	50.91851	4.50989	402
+steenokkerzeel melsbroek	1	Melsbroek	255	50.91559	4.47985	342
+steenokkerzeel perk	1	Perk	255	50.93571	4.49615	345
+steenput	1	Estaimpuis	256	50.70485	3.26785	397
+steens creek	1	Florence	3635	32.15348	-90.1312	364
+steensel	0	Steensel	2412	51.37667	5.35278	311
+steenverk	1	Steenwerck	1016	50.70199	2.77829	352
+steenvoord	1	Steenvoorde	1016	50.81046	2.58244	362
+steenvoorde	0	Steenvoorde	1016	50.81046	2.58244	362
+steenwerck	0	Steenwerck	1016	50.70199	2.77829	352
+steenwerk	1	Steenwerck	1016	50.70199	2.77829	352
+steenwijk	0	Steenwijk	2407	52.7875	6.12083	423
+steenwijkerwold	0	Steenwijkerwold	2407	52.80417	6.06389	324
+steep falls	0	Steep Falls	3643	43.79397	-70.65256	306
+steeple bumpstead	0	Steeple Bumpstead	1038	52.04346	0.44808	316
+steeple claydon	0	Steeple Claydon	1038	51.93643	-0.98328	333
+steeton	0	Steeton	1038	53.88333	-1.95	362
+stefan	2	Sankt Stefan	147	46.8075	14.85167	324
+stefan cel mare	0	Ştefan cel Mare	2755	46.98482	26.5107	353
+	0	Ştefan cel Mare	2736	46.71668	27.62873	353
+	0	Ștefan cel Mare	2769	44.42639	27.64556	351
+	0	Ştefan cel Mare	2761	44.49283	25.24418	342
+	0	Ştefan cel Mare	2733	43.81124	24.22039	332
+	0	Ştefan Cel Mare	2749	46.20526	26.85488	100
+stefan celmore	1	Ştefan cel Mare	2761	44.49283	25.24418	342
+stefan im rosental	2	Sankt Stefan im Rosental	145	46.90389	15.71	358
+stefan ob leoben	2	Sankt Stefan ob Leoben	145	47.31672	14.97831	300
+stefan ob stainz	2	Sankt Stefan ob Stainz	145	46.92861	15.25889	298
+stefan voda	0	Ştefan Vodă	1919	46.51294	29.66223	389
+	0	Ştefan Vodă	2769	44.329	27.326	339
+	0	Ștefan Vodă	2749	46.31692	26.5125	305
+stefanaconi	0	Stefanaconi	1456	38.67788	16.1242	339
+stefanacuni	1	Stefanaconi	1456	38.67788	16.1242	339
+stefanakoni	1	Stefanaconi	1456	38.67788	16.1242	339
+stefanau	1	Štěpánov	732	49.68404	17.22041	355	Okres Olomouc
+stefanavikion	1	Stefanovíkeio	1126	39.46354	22.74198	330
+stefanesci	1	Ștefănești	2740	47.79169	27.20053	311
+stefanesti	0	Ştefăneşti	2761	44.86506	24.94961	411
+	0	Ştefăneşti	2742	44.61667	24.25	357
+	0	Ștefănești	2740	47.79169	27.20053	311
+	1	Ştefan cel Mare	2761	44.49283	25.24418	342
+	1	Leleasca	2733	44.78333	24.43333	326
+stefanesti de jos	1	Ştefăneştii de Jos	2764	44.53333	26.2	362
+stefanesti sat	0	Ştefăneşti-Sat	2740	47.79548	27.19542	375
+stefanesti targ	1	Ștefănești	2740	47.79169	27.20053	311
+stefanesti tirg	1	Ștefănești	2740	47.79169	27.20053	311
+stefanestii	1	Ştefăneşti	2742	44.61667	24.25	357
+	1	Ștefănești	2740	47.79169	27.20053	311
+stefanestii de jos	0	Ştefăneştii de Jos	2764	44.53333	26.2	362
+stefanestii noi	1	Voluntari	2764	44.49002	26.17338	448
+stefanfold	1	Krajišnik	2776	45.45283	20.72976	340
+stefanifeld	1	Krajišnik	2776	45.45283	20.72976	340
+stefanikovce	1	Rovinka	3181	48.09783	17.23632	382
+stefanje	0	Štefanje	1240	45.80472	16.72028	249
+stefanje novo	1	Štefanje	1240	45.80472	16.72028	249
+stefano	2	Porto Santo Stefano	1470	42.43825	11.11542	395
+	2	Oggiona con Santo Stefano	1466	45.70427	8.81653	363
+	2	Grotte Santo Stefano	1469	42.51691	12.17226	345
+	2	Pieve Santo Stefano	1470	43.67145	12.04124	335
+	2	Santo Stefano	1456	39.34734	16.19898	326
+	2	Rocca Santo Stefano	1469	41.91052	13.02379	295
+	2	Villa Santo Stefano	1469	41.51683	13.31046	266
+	2	Santo Stefano	1464	46.20865	13.12626	100
+stefano al mare	2	Santo Stefano al Mare	1465	43.83855	7.89728	327
+stefano belbo	2	Santo Stefano Belbo	1467	44.71023	8.23269	346
+stefano bonaldo	2	Santo Stefano-Bonaldo	1462	45.36718	11.33199	350
+stefano carraie	2	Santo Stefano-Carraie	1463	44.31525	12.18573	332
+stefano daveto	2	Santo Stefano d'Aveto	1465	44.54677	9.45325	271
+stefano del sole	2	Santo Stefano del Sole	1461	40.89414	14.86674	275
+stefano di cadore	2	Santo Stefano di Cadore	1462	46.55827	12.54956	309
+stefano di camastra	2	Santo Stefano di Camastra	1458	38.01295	14.35142	364
+stefano di magra	2	Santo Stefano di Magra	1465	44.14891	9.92185	391
+stefano di rogliano	2	Santo Stefano di Rogliano	1456	39.19223	16.32079	302
+stefano di sessanio	2	Santo Stefano di Sessanio	1471	42.34339	13.64477	211
+stefano in aspromonte	2	Santo Stefano in Aspromonte	1456	38.16909	15.78983	289
+stefano lodigiano	2	Santo Stefano Lodigiano	1466	45.11857	9.73527	317
+stefano quisquina	2	Santo Stefano Quisquina	1458	37.62606	13.48976	361
+stefano roero	2	Santo Stefano Roero	1467	44.78844	7.94093	196
+stefano ticino	2	Santo Stefano Ticino	1466	45.48635	8.91582	367
+stefanos	2	Ágios Stéfanos	1130	38.14657	23.85608	400
+stefanov	0	Štefanov	3177	48.67918	17.20105	320
+stefanovikeio	0	Stefanovíkeio	1126	39.46354	22.74198	330
+stefanovikeion	1	Stefanovíkeio	1126	39.46354	22.74198	330
+stefanoviki	1	Stefanovíkeio	1126	39.46354	22.74198	330
+stefanovikio	1	Stefanovíkeio	1126	39.46354	22.74198	330
+stefanovikion	1	Stefanovíkeio	1126	39.46354	22.74198	330
+stefansfeld	1	Krajišnik	2776	45.45283	20.72976	340
+stefanskirxen	1	Stephanskirchen	747	47.85389	12.1856	398
+stefens siti	1	Stephens City	3619	39.08344	-78.21806	329
+stefesti	0	Ştefeşti	2772	45.231	25.904	338
+steffisburg	0	Steffisburg	540	46.77807	7.63249	420
+stegalls station	1	Emerson	3632	34.12704	-84.75549	319
+stegaurach	0	Stegaurach	747	49.86543	10.84385	383
+stegaurax	1	Stegaurach	747	49.86543	10.84385	383
+stege	0	Stege	767	54.98704	12.28461	358
+stegen	0	Stegen	748	47.98333	7.96667	365
+	2	Bargfeld-Stegen	756	53.76778	10.1875	347
+steger	0	Steger	3633	41.47003	-87.63643	398
+stegers	1	Estaires	1016	50.64574	2.72782	378
+	1	Rzeczenica	2581	53.7579	17.10752	320
+stegersbach	0	Stegersbach	146	47.16667	16.16667	344
+stegeslag	0	Stegeslag	2411	51.94151	6.06194	320
+stegi	1	Siteki	3279	-26.4525	31.94722	379
+steglitz	0	Steglitz	755	52.45606	13.332	456
+steglitz bezirk	0	Steglitz	755	52.45606	13.332	456
+stegna	0	Stegna	2581	54.32684	19.11252	330
+stehag	0	Stehag	2932	55.90188	13.39577	308
+stehbliu	1	Stebliv	3594	49.40163	31.09557	353
+stehelceves	0	Stehelčeves	731	50.17164	14.19085	306
+stehjsi	1	Stacy	3649	45.39802	-92.98744	317
+stehjton	1	Stayton	3665	44.80068	-122.79453	390
+stehlvia	1	Stelvio	1468	46.59767	10.5458	266
+stehmford	1	Stamford	3641	41.05343	-73.53873	511
+stehnfard	1	Stanford	3656	37.42411	-122.16608	414
+stehnford	1	Stanford	3656	37.42411	-122.16608	414
+	1	Stanford	3624	37.53119	-84.66189	357
+stehnli	1	Chek Chue	1201	22.21849	114.21241	432
+	1	Stanley	1004	-51.69382	-57.85701	365
+stehntkhorp	1	Stanthorpe	154	-28.65425	151.93388	373
+stehnton	1	Stanton	3656	33.80252	-117.99312	459
+	1	Stanton	3618	32.12929	-101.78846	347
+	1	Stanton	3624	37.84564	-83.85825	343
+	1	Stanton	3651	41.95028	-97.22393	318
+	1	Stanton	3644	43.29253	-85.08141	315
+	1	Stanton	3650	47.32111	-101.38155	258
+stehpan	1	Stepan	3602	51.13317	26.30594	361
+stehrling khajts	1	Sterling Heights	3644	42.58031	-83.0302	512
+stehrlitamak	1	Sterlitamak	2800	53.63793	55.9533	543
+stehvartvill	1	Stewartville	3649	43.85552	-92.48851	378
+stehvensvill	1	Stevensville	3664	46.50992	-114.09316	329
+stei	0	Ștei	2765	46.53333	22.45	382
+steierdorf	0	Steierdorf	2735	45.06359	21.85216	326
+	1	Anina	2735	45.07944	21.85694	394
+steierdorfanina	1	Steierdorf	2735	45.06359	21.85216	326
+steiermark	2	Pischelsdorf in der Steiermark	145	47.17417	15.80572	325
+	2	Neumarkt in Steiermark	145	47.07398	14.42728	323
+	2	Straß in Steiermark	145	46.72722	15.62444	322
+	2	Weißkirchen in Steiermark	145	47.15409	14.73882	309
+	2	Mautern in Steiermark	145	47.4	14.83333	305
+	2	Kirchbach in Steiermark	145	46.93167	15.66194	294
+	2	Dürnstein in der Steiermark	145	46.98833	14.39167	237
+steifenhofen	1	Stiefenhofen	747	47.5932	10.00365	324
+steige	2	Geislingen an der Steige	748	48.62423	9.82736	446
+steijl	1	Steyl	2418	51.33217	6.11942	357
+steil	1	Steyl	2418	51.33217	6.11942	357
+steilacoom	0	Steilacoom	3663	47.16982	-122.60263	379
+steilakum	1	Steilacoom	3663	47.16982	-122.60263	379
+steilshoop	0	Steilshoop	757	53.61028	10.05917	399
+steimbke	0	Steimbke	754	52.65483	9.39091	340
+steimel	0	Steimel	749	50.61667	7.63333	313
+stein	0	Stein	747	49.41581	11.01599	414
+	0	Stein	2418	50.96917	5.76667	405
+	0	Stein	542	47.54403	7.95256	340
+	0	Stein	2408	52.00333	4.78194	304
+	0	Stein	145	46.99778	16.08694	267
+	1	Kamnik	3018	46.22587	14.61207	414
+	1	Stein an der Donau	143	48.40163	15.58102	301
+	2	Königsbach-Stein	748	48.96585	8.60573	400
+	2	Gossersweiler-Stein	749	49.15	7.93333	316
+stein am rhein	0	Stein am Rhein	552	47.65933	8.85964	351
+stein an der donau	0	Stein an der Donau	143	48.40163	15.58102	301
+stein bei nuernberg	1	Stein	747	49.41581	11.01599	414
+stein bei nurnberg	1	Stein	747	49.41581	11.01599	414
+stein ce rejno	1	Stein am Rhein	552	47.65933	8.85964	351
+stein ebernburg	2	Bad Münster am Stein-Ebernburg	749	49.81159	7.84523	330
+stein schonau	1	Kamenický Šenov	741	50.77359	14.47287	360
+stein uberfuhr	1	Kamenný Přívoz	731	49.86299	14.50339	321
+steina	0	Steina	745	51.2	14.05	327
+steinabruckl	0	Steinabrückl	143	47.87053	16.20277	335
+steinabrueckl	0	Steinabrückl	143	47.87053	16.20277	335
+steinach	0	Steinach	744	50.43129	11.15909	368
+	0	Steinach	748	48.3	8.05	359
+	0	Steinach	747	48.95417	12.60709	347
+	1	Steinach am Brenner	149	47.08333	11.46667	346
+	1	Stainach	145	47.53343	14.10872	326
+steinach am brenner	0	Steinach am Brenner	149	47.08333	11.46667	346
+steinach um brenner	1	Steinach am Brenner	149	47.08333	11.46667	346
+steinakirchen	1	Steinakirchen am Forst	143	48.06965	15.04801	296
+steinakirchen am forst	0	Steinakirchen am Forst	143	48.06965	15.04801	296
+steinamanger	1	Szombathely	1285	47.23088	16.62155	489
+steinau	1	Steinau an der Straße	746	50.31401	9.46335	405
+	1	Ścinawa	2582	51.41626	16.4251	377
+steinau an der oder	1	Ścinawa	2582	51.41626	16.4251	377
+steinau an der strasse	0	Steinau an der Straße	746	50.31401	9.46335	405
+steinaw	1	Ścinawa	2582	51.41626	16.4251	377
+steinaw an der oder	1	Ścinawa	2582	51.41626	16.4251	377
+steinbach	0	Steinbach	474	49.52579	-96.68451	420
+	0	Steinbach	747	50.15328	11.65055	355
+	0	Steinbach	744	50.83321	10.36393	313
+	0	Steinbach	1018	47.8214	7.15279	312
+	1	Steinbach am Taunus	746	50.16774	8.57278	401
+	1	Steinbach am Attersee	148	47.83087	13.54613	229
+steinbach am attersee	0	Steinbach am Attersee	148	47.83087	13.54613	229
+steinbach am taunus	0	Steinbach am Taunus	746	50.16774	8.57278	401
+steinbach hallenberg	0	Steinbach-Hallenberg	744	50.69624	10.56541	396
+steinbach taunus	1	Steinbach am Taunus	746	50.16774	8.57278	401
+steinbachas	1	Steinbach	474	49.52579	-96.68451	420
+steinbeha	1	Steinbach	474	49.52579	-96.68451	420
+steinberg	0	Steinberg	756	54.75545	9.78159	302
+steinbergkirche	0	Steinbergkirche	756	54.75463	9.76069	316
+steinbourg	0	Steinbourg	1018	48.77028	7.41354	329
+steinbrucken	1	Pontpierre	1825	49.53639	6.02944	306
+steinbruecken	1	Pontpierre	1825	49.53639	6.02944	306
+steinbrunn	0	Steinbrunn	146	47.83333	16.41667	347
+steinburg	1	Steinbourg	1018	48.77028	7.41354	329
+steindorf	1	Steindorf am Ossiacher See	147	46.69833	14.00917	268
+steindorf am ossiacher see	0	Steindorf am Ossiacher See	147	46.69833	14.00917	268
+steinen	0	Steinen	748	47.64446	7.73914	401
+	0	Steinen	550	47.04975	8.61214	348
+steinenbronn	0	Steinenbronn	748	48.66667	9.11667	379
+steinerkirchen	1	Steinerkirchen an der Traun	148	48.07911	13.95796	296
+steinerkirchen an der traun	0	Steinerkirchen an der Traun	148	48.07911	13.95796	296
+steinernen meer	2	Saalfelden am Steinernen Meer	144	47.42681	12.848	396
+	2	Maria Alm am Steinernen Meer	144	47.40579	12.90121	302
+steinfeld	0	Steinfeld	754	52.58532	8.2107	397
+	0	Steinfeld	747	49.95278	9.66944	336
+	0	Steinfeld	749	49.04833	8.03694	330
+	0	Steinfeld	147	46.75812	13.24934	311
+	0	Steinfeld	148	47.71254	13.6326	303
+	2	Schwarzau am Steinfeld	143	47.73183	16.17094	320
+	2	Raben Steinfeld	750	53.60141	11.50487	306
+steinfeld oldenburg	1	Steinfeld	754	52.58532	8.2107	397
+steinfelde	2	Weikersdorf am Steinfelde	143	47.80612	16.14389	305
+	2	Willendorf am Steinfelde	143	47.78929	16.05686	284
+steinfort	0	Steinfort	1826	49.66139	5.91917	335
+steinfurt	0	Steinfurt	751	52.15045	7.33664	454
+steingaden	0	Steingaden	747	47.7	10.86667	345
+steinhagen	0	Steinhagen	751	52	8.4	430
+	0	Steinhagen	750	54.22616	12.98867	344
+steinhatchee	0	Steinhatchee	3621	29.67106	-83.38764	302
+steinhauer	0	Steinhauer	468	53.4625	-113.50972	297
+steinhaus	0	Steinhaus	148	48.11614	14.0189	318
+	1	Kamiennik	2586	50.57032	17.14979	285
+steinhausen	0	Steinhausen	545	47.1951	8.48581	393
+steinheid	0	Steinheid	744	50.46538	11.08265	312
+steinheim	0	Steinheim	751	51.87066	9.09136	414
+	0	Steinheim	747	48.01473	10.16081	346
+	1	Steinheim an der Murr	748	48.96821	9.27708	406
+steinheim am albuch	0	Steinheim am Albuch	748	48.6909	10.06382	396
+steinheim am der murr	1	Steinheim an der Murr	748	48.96821	9.27708	406
+steinheim an der murr	0	Steinheim an der Murr	748	48.96821	9.27708	406
+steinhoefel	1	Steinhöfel	753	52.4	14.16667	367
+steinhofel	0	Steinhöfel	753	52.4	14.16667	367
+steinhoring	0	Steinhöring	747	48.08679	12.0314	358
+steinhorst	0	Steinhorst	754	52.68818	10.404	315
+steiniger boden	1	Stoney Ground	60	18.22026	-63.04607	100
+steinigtwolmsdorf	0	Steinigtwolmsdorf	745	51.06314	14.3454	354
+steinigtwolmsdorfi vald	1	Steinigtwolmsdorf	745	51.06314	14.3454	354
+steinitz	1	Ždánice	734	49.06729	17.02751	341
+steinkhatchi	1	Steinhatchee	3621	29.67106	-83.38764	302
+steinkirchen	0	Steinkirchen	754	53.56601	9.61111	322
+	0	Steinkirchen	747	48.38333	12.08333	308
+steinkjer	0	Steinkjer	2429	64.01487	11.49537	412
+steinmarne	1	Döse	754	53.88366	8.67359	381
+steinmauern	0	Steinmauern	748	48.90095	8.19692	347
+steinmaur	0	Steinmaur	543	47.4971	8.45216	316
+steinsdalen	0	Steinsdalen	2429	64.29875	10.51284	100
+steinsel	0	Steinsel	1818	49.67694	6.12389	328
+steinsfeld	0	Steinsfeld	747	49.41667	10.21667	312
+steinsitz	1	Stanišić	2776	45.93895	19.16709	374
+steinvej	1	Steinway	3645	40.77455	-73.90375	292
+steinway	0	Steinway	3645	40.77455	-73.90375	292
+steinweiler	0	Steinweiler	749	49.12111	8.14139	327
+steinwenden	0	Steinwenden	749	49.45708	7.52726	341
+steinwiesen	0	Steinwiesen	747	50.29444	11.46295	359
+steiras	1	Steyr	148	48.04274	14.42127	458
+steiri	0	Steíri	1127	38.40831	22.71162	303
+steirion	1	Steíri	1127	38.40831	22.71162	303
+steirischen salzkammergut	2	Mitterndorf im Steirischen Salzkammergut	145	47.55556	13.93187	302
+steisslingen	0	Steißlingen	748	47.8	8.93333	365
+steitztown	1	Lebanon	3639	40.34093	-76.41135	441
+steiu	1	Ștei	2765	46.53333	22.45	382
+stejari	0	Stejari	2766	44.76667	23.68333	349
+stejaru	0	Stejaru	2750	44.76667	28.55	336
+	0	Stejaru	2744	44.18333	24.88333	335
+	0	Stejaru	2755	46.91888	26.18023	303
+stejarul	1	Plopeni	2772	45.04955	25.95202	389	Oraş Plopeni
+	1	Stejari	2766	44.76667	23.68333	349
+	1	Stejaru	2755	46.91888	26.18023	303
+stejdzhkouch	1	Stagecoach	3660	39.3738	-119.37406	328
+stejdzkouch	1	Stagecoach	3660	39.3738	-119.37406	328
+stejnker	1	Steinkjer	2429	64.01487	11.49537	412
+stejns	1	Staines	1038	51.43092	-0.50606	471
+stejpls	1	Staples	3649	46.35552	-94.79224	346
+stejsi	1	Stacy	3649	45.39802	-92.98744	317
+stejt kolidz	1	State College	3639	40.79339	-77.86	463
+stejt kolledzh	1	State College	3639	40.79339	-77.86	463
+stejt lajn	1	State Line	3639	39.72482	-77.72444	343
+stejton	1	Stayton	3665	44.80068	-122.79453	390
+stejtsboro	1	Statesboro	3632	32.44879	-81.78317	449
+stejtsvil	1	Statesville	3636	35.78264	-80.8873	442
+stejtsvill	1	Statesville	3636	35.78264	-80.8873	442
+stejtun	1	Stayton	3665	44.80068	-122.79453	390
+stejus	1	Ștei	2765	46.53333	22.45	382
+stekene	0	Stekene	255	51.2099	4.03651	423
+stekhag	1	Stehag	2932	55.90188	13.39577	308
+steklen	1	Svishtov	274	43.61875	25.35033	448
+stekolnyy zavod yarvakandi	1	Järvakandi	906	58.77889	24.82583	317
+stella	0	Stella	1461	40.86027	14.25223	418
+	0	Stella	3843	-26.55298	24.86683	375
+	0	Stella	1472	42.88698	13.80948	347
+	0	Stella	2664	18.32189	-67.24685	311
+	1	Estella-Lizarra	958	42.67182	-2.03226	415
+	2	Santa Maria la Stella	1458	37.62349	15.12071	365
+	2	Palazzolo dello Stella	1464	45.79823	13.08776	341
+	2	Osteria dei Cacciatori-Stella	1465	44.43044	8.4712	212
+stella cilento	0	Stella Cilento	1461	40.2318	15.09286	256
+stella rione sanita	1	Stella	1461	40.86027	14.25223	418
+stellanello	0	Stellanello	1465	43.99993	8.06025	288
+stellarton	0	Stellarton	471	45.55854	-62.66069	360
+stelle	0	Stelle	754	53.38416	10.11138	404
+stellenbos	1	Stellenbosch	3842	-33.93462	18.86676	498
+stellenbosch	0	Stellenbosch	3842	-33.93462	18.86676	498
+stellingen	0	Stellingen	757	53.5922	9.9287	407
+stelnica	0	Stelnica	2768	44.41667	27.88333	327
+stelvio	0	Stelvio	1468	46.59767	10.5458	266
+	2	Prato Allo Stelvio	1468	46.61901	10.59136	342
+stelzenberg	0	Stelzenberg	749	49.37756	7.73814	311
+stemberg	1	Stembert	256	50.59107	5.89404	394
+stembert	0	Stembert	256	50.59107	5.89404	394
+stemford	1	Stamford	3641	41.05343	-73.53873	511
+stemmert	1	Steinfurt	751	52.15045	7.33664	454
+stemps	1	Stamps	3630	33.3654	-93.49518	319
+stemton	1	Northampton	3639	40.68621	-75.49685	399
+sten	1	Stains	1024	48.95	2.38333	451
+stena	1	Kivenlahti	989	60.15372	24.63264	392
+stenanelo	1	Stellanello	1465	43.99993	8.06025	288
+stenari	1	Kivenlahti	989	60.15372	24.63264	392
+stenay	0	Stenay	1018	49.49489	5.18606	349
+stenbjergkirke	1	Steinbergkirche	756	54.75463	9.76069	316
+stenbur	1	Steinbourg	1018	48.77028	7.41354	329
+stendal	0	Stendal	752	52.60578	11.86091	458
+stendalia	1	Stendal	752	52.60578	11.86091	458
+stendalis	1	Stendal	752	52.60578	11.86091	458
+stende	0	Stende	1840	57.14497	22.53482	319
+stenderup halvoen	1	Sønder Bjert	768	55.45272	9.56741	337
+stendesciems	1	Stende	1840	57.14497	22.53482	319
+stene	0	Stene	255	51.20437	2.91259	380
+	1	Stenay	1018	49.49489	5.18606	349
+	1	Steene	1016	50.95228	2.36813	309
+stenford	1	Stanford	3656	37.42411	-122.16608	414
+stengefort	1	Steinfort	1826	49.66139	5.91917	335
+stenhamra	0	Stenhamra	2944	59.3344	17.68842	356
+stenhousemuir	0	Stenhousemuir	1039	56.02676	-3.81462	398
+stenico	0	Stenico	1468	46.05124	10.85562	276
+stening	1	Steyning	1038	50.88744	-0.32787	398
+steninge	0	Steninge	2943	56.769	12.63034	305
+stenis	1	Kivenlahti	989	60.15372	24.63264	392
+stenkjaer	1	Steinkjer	2429	64.01487	11.49537	412
+stenkullen	0	Stenkullen	2935	57.79476	12.31688	330
+stenli	1	Stanley	1004	-51.69382	-57.85701	365
+	1	Stanley	3647	44.95997	-90.93708	355
+stenlille	0	Stenlille	767	55.53888	11.5912	328
+stenlis	1	Stanley	1004	-51.69382	-57.85701	365
+stenlose	0	Stenløse	769	55.76828	12.19723	430
+stennett junction	1	Redfield	3646	44.87581	-98.51871	338
+stenokerzel	1	Steenokkerzeel	255	50.91851	4.50989	402
+stenovice	0	Štěnovice	740	49.67051	13.39963	315
+stenowitz	1	Štěnovice	740	49.67051	13.39963	315
+stensbole	1	Kivikko	989	60.23483	25.06016	340
+stenseva	1	Stęszew	2584	52.2837	16.70085	375
+stenshev	1	Stęszew	2584	52.2837	16.70085	375
+stenssew	1	Stęszew	2584	52.2837	16.70085	375
+stenstorp	0	Stenstorp	2935	58.27254	13.71454	326
+	0	Stenstorp	2940	58.48333	15.06667	321
+stensved	0	Stensved	767	54.99714	12.02983	318
+stensvik	1	Kivenlahti	989	60.15372	24.63264	392
+stenta	1	Stienta	1462	44.9397	11.54375	329
+stenton	1	Stanton	3656	33.80252	-117.99312	459
+stentun	1	Stanton	3656	33.80252	-117.99312	459
+stenulahti	1	Kivenlahti	989	60.15372	24.63264	392
+stenungsund	0	Stenungsund	2935	58.07046	11.8181	412
+stenverk	1	Steenwerck	1016	50.70199	2.77829	352
+stenvord	1	Steenvoorde	1016	50.81046	2.58244	362
+stenzengreith	0	Stenzengreith	145	47.2	15.51667	235
+stenzhica	1	Stężyca	2581	54.20593	17.95569	334
+steornabhagh	1	Stornoway	1039	58.20925	-6.38649	388
+steornavaie	1	Stornoway	1039	58.20925	-6.38649	388
+step soch	1	Step-Soci	1921	47.45256	28.79102	315
+step soci	0	Step-Soci	1921	47.45256	28.79102	315
+stepa	2	Vojvoda Stepa	2776	45.68537	20.65536	331
+stepajevac	1	Stepojevac	2775	44.51278	20.295	344
+stepan	0	Stepan	3602	51.13317	26.30594	361
+stepana	1	Stepan	3602	51.13317	26.30594	361
+stepana bandery	2	Imeni Stepana Bandery	3587	48.05114	38.01269	298
+stepana razina	1	Imeni Stepana Razina	2810	54.8932	44.29627	338
+stepanakert	1	Khankendi	169	39.8177	46.7528	332
+stepanavan	0	Stepanavan	92	41.00995	44.38531	408
+stepancevo	1	Stepantsevo	2781	56.13143	41.7032	344
+stepanci	1	Stepantsi	3594	49.70388	31.29697	330
+stepancminda	1	Stepantsminda	1052	42.65691	44.64311	319
+stepancy	1	Stepantsi	3594	49.70388	31.29697	330
+stepangorod	1	Stepanhorod	3602	51.6315	26.17681	328
+stepangrod	1	Stepanhorod	3602	51.6315	26.17681	328
+stepangrud	1	Stepanhorod	3602	51.6315	26.17681	328
+stepanhorod	0	Stepanhorod	3602	51.6315	26.17681	328
+stepanivka	0	Stepanivka	3589	50.94788	34.61303	370
+	0	Stepanivka	3591	46.79489	29.98684	327
+stepanivka persha	0	Stepanivka Persha	3593	46.47597	35.54787	309
+stepanki	1	Stepanky	3594	49.31662	31.98321	100
+stepankovice	0	Štěpánkovice	742	49.95738	18.03741	350
+stepanky	0	Stepanky	3594	49.31662	31.98321	100
+stepanov	0	Štěpánov	732	49.68404	17.22041	355	Okres Olomouc
+	0	Štěpánov	732	50.16238	16.91702	352	Okres Šumperk
+	1	Štefanov	3177	48.67918	17.20105	320
+	2	Trhový Štěpánov	731	49.71147	15.01356	310
+stepanovi	1	Stepanovićevo	2776	45.41369	19.7	330
+stepanovicevo	0	Stepanovićevo	2776	45.41369	19.7	330
+stepanovichevo	1	Stepanovićevo	2776	45.41369	19.7	330
+stepanovicjevo	1	Stepanovićevo	2776	45.41369	19.7	330
+stepanovka	1	Stepanivka	3589	50.94788	34.61303	370
+	1	Stepanivka	3591	46.79489	29.98684	327
+	1	Stepanivka Persha	3593	46.47597	35.54787	309
+stepanovka pervaja	1	Stepanivka Persha	3593	46.47597	35.54787	309
+stepanovka pervaya	1	Stepanivka Persha	3593	46.47597	35.54787	309
+stepantsevo	0	Stepantsevo	2781	56.13143	41.7032	344
+stepantsi	0	Stepantsi	3594	49.70388	31.29697	330
+stepantsminda	0	Stepantsminda	1052	42.65691	44.64311	319
+stepantsy	1	Stepantsi	3594	49.70388	31.29697	330
+stepekolk	0	Stepekolk	2412	51.455	5.61251	330
+stepenitz	1	Stepnica	2585	53.65187	14.62555	332
+stephan	2	Sankt Stephan	540	46.50827	7.39559	313
+stephanaculum	1	Stefanaconi	1456	38.67788	16.1242	339
+stephanopolis	1	Kronstadt	2778	59.992	29.77616	463
+stephansdorf	1	Krajišnik	2776	45.45283	20.72976	340
+stephanshart	0	Stephanshart	143	48.15	14.81667	304
+stephanskircha	1	Stephanskirchen	747	47.85389	12.1856	398
+stephanskirchen	0	Stephanskirchen	747	47.85389	12.1856	398
+stephansposching	0	Stephansposching	747	48.81667	12.8	349
+stephen	2	St. Stephen	477	45.18044	-67.29529	365
+	2	Saint Stephen	1038	50.34469	-4.89973	335
+	2	Saint Stephen	3628	33.40433	-79.92174	323
+	2	Kirkby Stephen	1038	54.47229	-2.34865	319
+stephens	2	Saint Stephens	3636	35.76458	-81.27314	394
+stephens city	0	Stephens City	3619	39.08344	-78.21806	329
+stephens cross roads	1	Berlin	3626	38.32262	-75.21769	371
+stephens point	1	Stevens Point	3647	44.52358	-89.57456	443
+stephensburg	1	Stephens City	3619	39.08344	-78.21806	329
+stephenson	1	Rock Island	3633	41.50948	-90.57875	459
+stephensville	1	Steinhatchee	3621	29.67106	-83.38764	302
+stephenville	0	Stephenville	3618	32.2207	-98.20226	430
+	0	Stephenville	476	48.55001	-58.5818	382
+stephenville crossing	0	Stephenville Crossing	476	48.50366	-58.43749	322
+stepkivka	0	Stepkivka	3601	47.89134	30.90553	306
+stepkovka	1	Stepkivka	3601	47.89134	30.90553	306
+stepnaya	1	Stepne	3593	47.79742	35.30638	100
+stepne	0	Stepne	3595	49.5658	34.80694	329
+	0	Stepne	3593	47.79742	35.30638	100
+	1	Stepnoye	3586	45.65212	33.77441	317
+stepney	0	Stepney	1038	51.5175	-0.04292	421
+stepni	1	Stepney	1038	51.5175	-0.04292	421
+stepniak	1	Stepnyak	1709	52.83489	70.78861	369
+stepnica	0	Stepnica	2585	53.65187	14.62555	332
+stepnitz	1	Stepnica	2585	53.65187	14.62555	332
+stepnjak	1	Stepnyak	1709	52.83489	70.78861	369
+stepnoe	1	Stepnoye	2823	51.37985	46.84885	415
+	1	Stepnoye	2805	44.26982	44.5819	375
+	1	Stepnoye	3586	45.65212	33.77441	317
+stepnoe ozero	1	Stepnoye Ozero	2839	52.77899	79.85611	374
+stepnogirsk	1	Stepnohirsk	3593	47.59015	35.36399	365
+stepnogor	1	Stepnogorsk	1709	52.35062	71.88161	467
+stepnogorsk	0	Stepnogorsk	1709	52.35062	71.88161	467
+	1	Stepnohirsk	3593	47.59015	35.36399	365
+stepnogorskas	1	Stepnogorsk	1709	52.35062	71.88161	467
+stepnohirsk	0	Stepnohirsk	3593	47.59015	35.36399	365
+stepnoi	1	Elista	2828	46.30794	44.25537	503
+stepnoje	1	Stepnoye	2823	51.37985	46.84885	415
+	1	Stepnoye	2805	44.26982	44.5819	375
+stepnovskoye	1	Stepnoye	2805	44.26982	44.5819	375
+stepnoy	1	Elista	2828	46.30794	44.25537	503
+stepnoye	0	Stepnoye	2823	51.37985	46.84885	415
+	0	Stepnoye	2805	44.26982	44.5819	375
+	0	Stepnoye	3586	45.65212	33.77441	317
+	1	Yashalta	2828	46.33849	42.27268	368
+	1	Stepne	3593	47.79742	35.30638	100
+stepnoye ozero	0	Stepnoye Ozero	2839	52.77899	79.85611	374
+stepnyak	0	Stepnyak	1709	52.83489	70.78861	369
+stepojevac	0	Stepojevac	2775	44.51278	20.295	344
+stepok	1	Kyrylivka	3593	46.37179	35.3701	354
+stepove	0	Stepove	3601	47.18934	31.51733	327
+	0	Stepove	3591	46.70385	30.07919	319
+stepovoe	1	Stepove	3591	46.70385	30.07919	319
+stepovoye	1	Stepove	3601	47.18934	31.51733	327
+steppingley	0	Steppingley	1038	52.00758	-0.52855	100
+stepps	0	Stepps	1039	55.88899	-4.1521	383
+steps	1	Stepps	1039	55.88899	-4.1521	383
+steptoe city	1	Walla Walla	3663	46.06458	-118.34302	451
+steptoes ordinary	1	Kilmarnock	3619	37.71041	-76.37967	316
+steptoeville	1	Walla Walla	3663	46.06458	-118.34302	451
+ster gian	1	Stêr Giyān	26	32.97704	69.37308	100
+ster gijan	1	Stêr Giyān	26	32.97704	69.37308	100
+ster giyan	0	Stêr Giyān	26	32.97704	69.37308	100
+ster gyan	1	Stêr Giyān	26	32.97704	69.37308	100
+sterakornica	1	Stara Kornica	2572	52.18183	22.93752	274
+sterbleva	1	Steblevë	74	41.33722	20.47	100
+sterbridz	1	Sturbridge	3642	42.10843	-72.07869	335
+sterche	0	Sterche	3609	48.0321	26.03533	309
+sterdyn	0	Sterdyń	2572	52.58026	22.29358	292
+sterdzen	1	Sturgeon	3639	40.38479	-80.21089	324
+sterdzen bej	1	Sturgeon Bay	3647	44.83416	-87.37704	395
+sterdzhen	1	Sturgeon	3639	40.38479	-80.21089	324
+sterdzhis	1	Sturgis	3646	44.40971	-103.50908	383
+sterdzis	1	Sturgis	3644	41.79922	-85.41915	404
+	1	Sturgis	3646	44.40971	-103.50908	383
+	1	Sturgis	3624	37.54671	-87.98391	328
+stergis	1	Sturgis	3644	41.79922	-85.41915	404
+	1	Sturgis	3624	37.54671	-87.98391	328
+stergyan	1	Stêr Giyān	26	32.97704	69.37308	100
+steringen wendel	1	Stiring-Wendel	1018	49.20198	6.9317	412
+sterkstroom	0	Sterkstroom	3848	-31.55714	26.55417	393
+sterlibashevo	0	Sterlibashevo	2800	53.43795	55.25726	376
+sterlibasjevo	1	Sterlibashevo	2800	53.43795	55.25726	376
+sterling	0	Sterling	3619	39.00622	-77.4286	444
+	0	Sterling	3633	41.78864	-89.69622	418
+	0	Sterling	3659	40.62554	-103.20771	415
+	0	Sterling	3642	42.43759	-71.76063	387
+	0	Sterling	3662	60.53722	-150.76472	375
+	0	Sterling	3632	31.27245	-81.56149	341
+	0	Sterling	3623	38.21001	-98.20701	336
+	1	Stirling	1039	56.11903	-3.93682	458
+	1	Greenport	3645	41.10343	-72.35925	335
+	2	Mount Sterling	3624	38.05647	-83.94326	386
+	2	Mount Sterling	3633	39.98727	-90.76346	330
+	2	Mount Sterling	3627	39.71951	-83.26519	324
+sterling centre	1	Sterling	3642	42.43759	-71.76063	387
+sterling city	0	Sterling City	3618	31.83625	-100.98483	302
+sterling gajts	1	Sterling Heights	3644	42.58031	-83.0302	512
+sterling heights	0	Sterling Heights	3644	42.58031	-83.0302	512
+sterling khajts	1	Sterling Heights	3644	42.58031	-83.0302	512
+sterling siti	1	Sterling City	3618	31.83625	-100.98483	302
+sterlings bluff	1	Richmond Hill	3632	31.93827	-81.30344	408
+sterlington	0	Sterlington	3625	32.69625	-92.08597	339
+sterlitamak	0	Sterlitamak	2800	53.63793	55.9533	543
+sterlitamaka	1	Sterlitamak	2800	53.63793	55.9533	543
+sterlitamakas	1	Sterlitamak	2800	53.63793	55.9533	543
+stern	0	Stern	753	52.38342	13.13866	391
+sternatia	0	Sternatia	1460	40.22022	18.22748	337
+sternberg	0	Sternberg	750	53.71236	11.82678	369
+	1	Šternberk	732	49.73044	17.29889	412
+	1	Torzym	2580	52.31331	15.08243	339
+sternberg neumark	1	Torzym	2580	52.31331	15.08243	339
+sternberga	1	Sternberg	750	53.71236	11.82678	369
+sternberk	0	Šternberk	732	49.73044	17.29889	412
+sternberka	1	Šternberk	732	49.73044	17.29889	412
+sternenfels	0	Sternenfels	748	49.05139	8.85083	345
+sternham	1	Groblershoop	3849	-28.89531	21.98378	100
+sterns	1	Stearns	3624	36.69897	-84.47744	315
+sternschanze	0	Sternschanze	757	53.56248	9.96566	360
+sternstein	1	Störnstein	747	49.73232	12.20547	316
+sterpoaia	0	Sterpoaia	2766	44.79058	23.43601	303
+sterrebeek	0	Sterrebeek	255	50.86171	4.49375	392
+sterrenberg	0	Sterrenberg	2411	51.9935	5.88387	272
+sterrett	1	Calera	3638	33.93454	-96.4286	335
+sterup	0	Sterup	756	54.7265	9.73572	316
+sterwenn	1	Monterblanc	1022	47.74256	-2.68128	335
+sterzing	1	Vipiteno	1468	46.89313	11.42961	373
+stesen	2	Behrang Stesen	2301	3.74438	101.45125	325
+steszew	0	Stęszew	2584	52.2837	16.70085	375
+steti	0	Štětí	738	50.45298	14.37421	396
+stetin	1	Szczecin	2585	53.42894	14.55302	560
+stetler	1	Stettler	468	52.31683	-112.71861	374
+stetseva	0	Stetseva	3608	48.52638	25.57411	349
+stetson	0	Stetson	3643	44.89173	-69.14282	301
+stetsova	1	Stetseva	3608	48.52638	25.57411	349
+stetteldorf	1	Stetteldorf am Wagram	143	48.40815	16.01862	273
+stetteldorf am wagram	0	Stetteldorf am Wagram	143	48.40815	16.01862	273
+stetten	0	Stetten	748	47.60197	7.6649	374
+	0	Stetten	143	48.36667	16.38333	314
+	0	Stetten	747	48.02382	10.44474	314
+	0	Stetten	552	47.74025	8.66298	303
+stetten am kalten markt	0	Stetten am Kalten Markt	748	48.12419	9.07775	374
+stetten sh	1	Stetten	552	47.74025	8.66298	303
+stettfeld	0	Stettfeld	747	49.9709	10.7217	312
+stettfurt	0	Stettfurt	553	47.52588	8.95317	302
+stettin	1	Szczecin	2585	53.42894	14.55302	560
+stettin polchow	1	Pilchowo	2585	53.49583	14.48025	311
+stettino	1	Szczecin	2585	53.42894	14.55302	560
+stettinum	1	Szczecin	2585	53.42894	14.55302	560
+stettlen	0	Stettlen	540	46.95835	7.52508	346
+stettler	0	Stettler	468	52.31683	-112.71861	374
+steuben	0	Steuben	3643	44.51098	-67.96662	307
+steubenville	0	Steubenville	3627	40.36979	-80.63396	426
+steudnitz	2	Dorndorf-Steudnitz	744	51.0084	11.68111	341
+steuerberg	0	Steuerberg	147	46.78804	14.1129	224
+stevarctaun	1	Stewartstown	3639	39.75371	-76.59136	336
+stevart mehnor	1	Stewart Manor	3645	40.71927	-73.68846	328
+stevartvill	1	Stewartville	3617	33.07929	-86.24442	325
+stevaster	1	Sevaster	70	40.39639	19.72972	100
+stevaster kudhes	1	Sevaster	70	40.39639	19.72972	100
+stevaster kuls	1	Sevaster	70	40.39639	19.72972	100
+stevenage	0	Stevenage	1038	51.90224	-0.20256	496
+stevenikon	1	Agía Triáda	1127	38.35505	22.90881	304
+stevens	1	Elk Rapids	3644	44.89556	-85.41646	321
+	2	Lake Stevens	3663	48.0151	-122.06374	449
+	2	West Lake Stevens	3663	47.99343	-122.1018	432
+stevens corners	1	Clifton Park	3645	42.86563	-73.77095	456
+stevens ferry	1	Pocomoke City	3626	38.07568	-75.56798	362
+stevens lake	1	Lake Stevens	3663	48.0151	-122.06374	449
+stevens landing	1	Pocomoke City	3626	38.07568	-75.56798	362
+stevens point	0	Stevens Point	3647	44.52358	-89.57456	443
+stevens town	1	Salisbury	3652	43.38008	-71.71702	309
+stevens woluwe	2	Sint-Stevens-Woluwe	255	50.86838	4.45195	396
+stevensburg	1	Stephens City	3619	39.08344	-78.21806	329
+stevenson	0	Stevenson	3617	34.86869	-85.83942	330
+	0	Stevenson	3663	45.69567	-121.88452	318
+stevenson ranch	0	Stevenson Ranch	3656	34.39048	-118.57372	424
+stevensons crossroads	1	Berlin	3626	38.32262	-75.21769	371
+stevensons spur	1	Stevenson	3663	45.69567	-121.88452	318
+stevenston	0	Stevenston	1039	55.6397	-4.75339	397
+	2	New Stevenston	1039	55.81669	-3.97357	374
+stevenstown	1	Salisbury	3652	43.38008	-71.71702	309
+stevensvill	1	Stevensville	3664	46.50992	-114.09316	329
+	1	Stevensville	3644	42.01449	-86.51947	305
+stevensville	0	Stevensville	3626	38.98067	-76.3144	383
+	0	Stevensville	3664	46.50992	-114.09316	329
+	0	Stevensville	3644	42.01449	-86.51947	305
+steventon	0	Steventon	1038	51.62473	-1.32145	317
+steveston	0	Steveston	467	49.12714	-123.18137	410
+stevington	0	Stevington	1038	52.16848	-0.55515	275
+stevoort	0	Stevoort	255	50.91862	5.25327	357
+stewart	1	Venezuela	686	21.73792	-78.79331	422
+	1	Sonora	3656	37.98409	-120.38214	368
+	1	Fairview	3636	35.13848	-80.53757	357	Union County
+	2	Fort Stewart	3632	31.87217	-81.61001	369
+	2	Newton Stewart	1039	54.95784	-4.48315	360
+stewart manor	0	Stewart Manor	3645	40.71927	-73.68846	328
+stewartby	0	Stewartby	1038	52.07044	-0.5149	308
+stewarton	0	Stewarton	1039	55.67986	-4.51435	385
+stewarts city	1	Steinhatchee	3621	29.67106	-83.38764	302
+stewarts creek	1	Glenville	3640	38.93426	-80.8376	319
+stewarts draft	1	Stuarts Draft	3619	38.03014	-79.03364	397
+stewartstown	0	Stewartstown	3639	39.75371	-76.59136	336
+	1	Etna	3639	40.50424	-79.94894	353
+stewartsville	1	Stewartville	3617	33.07929	-86.24442	325
+stewartville	0	Stewartville	3649	43.85552	-92.48851	378
+	0	Stewartville	3617	33.07929	-86.24442	325
+stewartville minnesota	1	Stewartville	3649	43.85552	-92.48851	378
+stewiacke	0	Stewiacke	471	45.13345	-63.34868	320
+stewkley	0	Stewkley	1038	51.92744	-0.76381	327
+steyer	1	Steyr	148	48.04274	14.42127	458
+steyerberg	0	Steyerberg	754	52.56822	9.02335	373
+steyerberg flecken	1	Steyerberg	754	52.56822	9.02335	373
+steyl	0	Steyl	2418	51.33217	6.11942	357
+steyn	1	Stein	2418	50.96917	5.76667	405
+steyning	0	Steyning	1038	50.88744	-0.32787	398
+steynsburg	0	Steynsburg	3848	-31.29565	25.82338	394
+steynsrus	0	Steynsrus	3844	-27.95333	27.56394	404
+steynsrust	1	Steynsrus	3844	-27.95333	27.56394	404
+steynton	0	Steynton	1037	51.72917	-5.01722	348
+steyr	0	Steyr	148	48.04274	14.42127	458
+	2	Aschach an der Steyr	148	48.01312	14.33544	324
+	2	Sankt Ulrich bei Steyr	148	48.02116	14.43685	320
+steyr stadt	1	Steyr	148	48.04274	14.42127	458
+steyregg	0	Steyregg	148	48.28513	14.36995	349
+steyt kollec	1	State College	3639	40.79339	-77.86	463
+steytlerville	0	Steytlerville	3848	-33.33274	24.34539	368
+stezenheim	1	Siezenheim	144	47.81529	12.99039	351
+stezer	1	Stěžery	730	50.21572	15.74831	321
+stezery	0	Stěžery	730	50.21572	15.74831	321
+stezyca	0	Stężyca	2581	54.20593	17.95569	334
+	0	Stężyca	2571	51.58187	21.77087	328
+stezyca krolewska	1	Stężyca	2581	54.20593	17.95569	334
+stezzano	0	Stezzano	1466	45.64968	9.65192	409
+stgo	1	Santiago	588	-33.45694	-70.64827	698
+sti	1	Santiago de los Caballeros	789	19.45036	-70.69085	608
+sti fadma	1	Setti Fatma	1897	31.22508	-7.67751	435
+stia	0	Stia	1470	43.79877	11.70894	337
+stiacciole	2	Istia D'Ombrone-Le Stiacciole	1470	42.78243	11.1882	317
+stiava	0	Stiava	1470	43.8972	10.31798	349
+stiavnica	2	Banská Štiavnica	3176	48.44858	18.91003	397
+stiavnik	0	Štiavnik	3178	49.23838	18.46714	361
+	2	Spišský Štiavnik	3174	48.99373	20.35852	347
+sticklberg	0	Sticklberg	145	47.53036	15.77911	100
+stickney	0	Stickney	3633	41.82142	-87.78283	383
+	0	Stickney	1038	53.08949	0.00545	306
+	2	Lake Stickney	3663	47.87655	-122.26214	389
+sticlaria	0	Sticlăria	2739	47.40115	26.83797	321
+sticni	2	Šentvid pri Stični	3024	45.95004	14.84344	301
+stidden	1	Shtiqën	75	42.04056	20.43417	100
+stiden ac	1	Stevenage	1038	51.90224	-0.20256	496
+stiebnig	1	Jistebník	742	49.754	18.13063	317
+stiefenhofen	0	Stiefenhofen	747	47.5932	10.00365	324
+stiefing	2	Sankt Georgen an der Stiefing	145	46.87333	15.57972	277
+stiens	0	Stiens	2410	53.26234	5.75769	389
+stienta	0	Stienta	1462	44.9397	11.54375	329
+stienwyk	1	Steenwijk	2407	52.7875	6.12083	423
+stiepanau	1	Štěpánov	732	50.16238	16.91702	352	Okres Šumperk
+stiepnogorsk	1	Stepnogorsk	1709	52.35062	71.88161	467
+stieringen wendel	1	Stiring-Wendel	1018	49.20198	6.9317	412
+stif	1	Sétif	845	36.19112	5.41373	540
+stift	2	Ardagger Stift	143	48.15	14.83333	301
+stift ardagger	1	Ardagger Stift	143	48.15	14.83333	301
+stift quernheim	0	Stift Quernheim	751	52.24341	8.62743	370
+stift tepl	1	Klášter	735	49.96762	12.87623	348
+stige	0	Stige	768	55.43941	10.4094	334
+stiger	1	Steger	3633	41.47003	-87.63643	398
+stiglehr	1	Stigler	3638	35.25371	-95.12302	344
+stigler	0	Stigler	3638	35.25371	-95.12302	344
+stigliano	0	Stigliano	1459	40.40237	16.22983	366
+	0	Stigliano	1462	45.52362	12.04377	322
+stignano	0	Stignano	1456	38.41705	16.47011	286
+stigtomta	0	Stigtomta	2939	58.8	16.78333	329
+stija	1	Stia	1470	43.79877	11.70894	337
+stijena	0	Stijena	234	44.9363	16.02224	404
+stijmbout springs	1	Steamboat Springs	3659	40.48498	-106.83172	409
+stikapron	1	Steinbrunn	146	47.83333	16.41667	347
+stikni	1	Stickney	3633	41.82142	-87.78283	383
+stil	1	Steele	3634	36.08396	-89.82925	332
+	1	Steele	3617	33.93982	-86.20164	304
+	1	Steele	3650	46.85471	-99.91594	286
+stila	1	Styla	3587	47.69647	37.84557	334
+stilakam	1	Steilacoom	3663	47.16982	-122.60263	379
+stilakum	1	Steilacoom	3663	47.16982	-122.60263	379
+stilbaai	0	Stilbaai	3842	-34.3693	21.40748	390
+stiles	0	Stiles	3639	40.66537	-75.50824	305
+	1	Dilkon	3655	35.38529	-110.32068	308
+stilevill	1	Steeleville	3633	38.00727	-89.65843	330
+stilfontein	0	Stilfontein	3843	-26.84493	26.76829	497
+stilfs	1	Stelvio	1468	46.59767	10.5458	266
+stilgouoter	1	Stillwater	3638	36.11561	-97.05837	469
+stilida	1	Stylída	1127	38.91667	22.61667	369
+stilis	1	Stylída	1127	38.91667	22.61667	369
+still	0	Still	1018	48.54982	7.40444	321
+still bay	1	Stilbaai	3842	-34.3693	21.40748	390
+stilling	0	Stilling	770	56.06224	9.98822	356
+stillington	0	Stillington	1038	54.60529	-1.42191	309
+stillman valley	0	Stillman Valley	3633	42.10725	-89.17927	303
+stillman vehlli	1	Stillman Valley	3633	42.10725	-89.17927	303
+stilluateh	1	Stillwater	3638	36.11561	-97.05837	469
+stilluatehr	1	Stillwater	3649	45.05636	-92.80604	428
+stilluoter	1	Stillwater	3649	45.05636	-92.80604	428
+stillvater	1	Stillwater	3638	36.11561	-97.05837	469
+	1	Stillwater	3645	42.93841	-73.65317	324
+stillvehll	1	Stilwell	3638	35.81453	-94.62856	360
+stillvoter	1	Stillwater	3649	45.05636	-92.80604	428
+stillwater	0	Stillwater	3638	36.11561	-97.05837	469
+	0	Stillwater	3649	45.05636	-92.80604	428
+	0	Stillwater	3645	42.93841	-73.65317	324
+	1	Covington	3627	40.11727	-84.35384	342
+	1	Columbus	3664	45.63661	-109.25211	331
+	2	Lake Marcel-Stillwater	3663	47.69263	-121.91513	311
+stillwater lake	0	Stillwater Lake	471	44.69895	-63.83524	353
+stilo	0	Stilo	1456	38.47628	16.46746	328
+stilo vald	1	Stilo	1456	38.47628	16.46746	328
+stilpeni	1	Stâlpeni	2761	45.05	24.96667	371
+stilpu	1	Stâlpu	2738	45.08333	26.71667	350
+stilton	0	Stilton	1038	52.48788	-0.28894	339
+	1	Steelton	3639	40.23537	-76.84136	377
+stilu	1	Stilo	1456	38.47628	16.46746	328
+stiluehll	1	Stilwell	3638	35.81453	-94.62856	360
+stilvel	1	Stilwell	3638	35.81453	-94.62856	360
+stilvell	1	Stilwell	3638	35.81453	-94.62856	360
+stilvill	1	Steelville	3634	37.9681	-91.35487	323
+stilvis	1	Stelvio	1468	46.59767	10.5458	266
+stilvoter	1	Stillwater	3638	36.11561	-97.05837	469
+	1	Stillwater	3649	45.05636	-92.80604	428
+stilwell	0	Stilwell	3638	35.81453	-94.62856	360
+stimbot springs	1	Steamboat Springs	3659	40.48498	-106.83172	409
+stimfalia	1	Stymfalía	1123	37.87224	22.46938	328
+stimigliano	0	Stimigliano	1469	42.30103	12.56337	305
+stimle	1	Shtime	3796	42.43306	21.03972	454
+stimlja	1	Shtime	3796	42.43306	21.03972	454
+stimlje	1	Shtime	3796	42.43306	21.03972	454
+stimpfach	0	Stimpfach	748	49.06135	10.09274	350
+stin poli stimˈboli	1	Istanbul	3503	41.01384	28.94966	720
+stina	1	Stâna	2773	47.50757	22.96423	303
+stinatz	0	Stinatz	146	47.20266	16.13312	308
+stinca	1	Stânca	2755	47.23069	26.13139	311
+stinceni	1	Stânceni	2754	46.98333	25.23333	285
+stincesti	1	Stăncești	2738	45.12665	26.92319	320
+	1	Stâncești	2740	47.75	26.6	303
+stingaceaua	1	Stângăceaua	2763	44.60896	23.31273	270
+stinia	2	Al Machouar - Stinia	1899	33.88543	-5.55574	371
+stinjaki	1	Stinatz	146	47.20266	16.13312	308
+stinkenbrunn	1	Steinbrunn	146	47.83333	16.41667	347
+stinnett	0	Stinnett	3618	35.82698	-101.44294	327
+stino di livenza	2	San Stino di Livenza	1462	45.72559	12.68971	385
+stintino	0	Stintino	1457	40.95201	8.21978	307
+stinugliano	1	Stimigliano	1469	42.30103	12.56337	305
+stio	0	Stio	1461	40.3102	15.25153	273
+stip	1	Shtip	2045	41.74583	22.19583	468
+stip fols	1	Steep Falls	3643	43.79397	-70.65256	306
+stipi	1	Néa Éfesos	1132	40.22923	22.49811	313
+stiplia	1	Shtip	2045	41.74583	22.19583	468
+stipsi	1	Stýpsi	1129	39.31121	26.22056	301
+stipsos	1	Stýpsi	1129	39.31121	26.22056	301
+stira	2	Néa Stíra	1127	38.17935	24.20842	302
+stirbei	1	Iancu Jianu	2733	44.5	24.03333	364
+stirbei voda	1	Pietrișu	2737	43.72508	25.67464	306
+stirciu	1	Stârciu	2745	47.08747	22.91998	306
+stiren vandel	1	Stiring-Wendel	1018	49.20198	6.9317	412
+stiren vendel	1	Stiring-Wendel	1018	49.20198	6.9317	412
+stiri	1	Steíri	1127	38.40831	22.71162	303
+stirichi	1	Starychi	3590	49.98001	23.55848	352
+stiring wendel	0	Stiring-Wendel	1018	49.20198	6.9317	412
+stirion	1	Steíri	1127	38.40831	22.71162	303
+stirlin	1	Stirling	1039	56.11903	-3.93682	458
+stirling	0	Stirling	1039	56.11903	-3.93682	458
+	0	Stirling	151	-31.88343	115.8099	368
+	0	Stirling	152	-35.0022	138.71956	346
+	0	Stirling	469	44.30012	-77.54948	331
+	0	Stirling	158	-35.34969	149.0493	303
+	1	Greenport	3645	41.10343	-72.35925	335
+stirling east	1	Stirling	152	-35.0022	138.71956	346
+stirling north	0	Stirling North	152	-32.47986	137.83804	312
+stirling west	1	Stirling	152	-35.0022	138.71956	346
+stirlingas	1	Stirling	1039	56.11903	-3.93682	458
+stirlingum	1	Stirling	1039	56.11903	-3.93682	458
+stirlinq	1	Stirling	1039	56.11903	-3.93682	458
+stitar	0	Štitar	2775	44.79415	19.59529	334
+	0	Štitar	1237	45.09556	18.64028	319
+stitare	0	Štitáre	3179	48.3505	18.15968	302
+stithians	0	Stithians	1038	50.1887	-5.17807	317
+stiti	1	Štíty	732	49.96122	16.76576	328
+stitina	0	Štítina	742	49.91487	18.01245	307
+stitna nad vlari	1	Štítná nad Vláří-Popov	733	49.06881	17.98274	340
+stitna nad vlari popov	0	Štítná nad Vláří-Popov	733	49.06881	17.98274	340
+stitor	1	Štitar	2775	44.79415	19.59529	334
+stittsville	0	Stittsville	469	45.2501	-75.91606	461
+stity	0	Štíty	732	49.96122	16.76576	328
+stiubeeni	1	Ştiubieni	2740	47.96667	26.78333	346
+stiubeni	1	Ştiubieni	2740	47.96667	26.78333	346
+stiubenvilis	1	Steubenville	3627	40.36979	-80.63396	426
+stiubieni	0	Ştiubieni	2740	47.96667	26.78333	346
+stiuca	0	Ştiuca	2767	45.57139	21.97667	326
+stivehnidzh	1	Stevenage	1038	51.90224	-0.20256	496
+stivenedz	1	Stevenage	1038	51.90224	-0.20256	496
+stivenedzh	1	Stevenage	1038	51.90224	-0.20256	496
+stiveneidzas	1	Stevenage	1038	51.90224	-0.20256	496
+stiveneitz	1	Stevenage	1038	51.90224	-0.20256	496
+stivenidz	1	Stevenage	1038	51.90224	-0.20256	496
+stivenidzh	1	Stevenage	1038	51.90224	-0.20256	496
+stivens pojnt	1	Stevens Point	3647	44.52358	-89.57456	443
+stivens siti	1	Stephens City	3619	39.08344	-78.21806	329
+stivenson	1	Stevenson	3617	34.86869	-85.83942	330
+	1	Stevenson	3663	45.69567	-121.88452	318
+stivenston	1	Stevenston	1039	55.6397	-4.75339	397
+stivensvil	1	Stevensville	3626	38.98067	-76.3144	383
+	1	Stevensville	3664	46.50992	-114.09316	329
+stivensvill	1	Stevensville	3626	38.98067	-76.3144	383
+stivenvil	1	Stephenville	3618	32.2207	-98.20226	430
+stivenvill	1	Stephenville	476	48.55001	-58.5818	382
+stiviere	2	Castiglione delle Stiviere	1466	45.3902	10.48619	427
+stivunidzh	1	Stevenage	1038	51.90224	-0.20256	496
+stivunsun	1	Stevenson	3663	45.69567	-121.88452	318
+stivunsvil	1	Stevensville	3664	46.50992	-114.09316	329
+stiwoll	0	Stiwoll	145	47.1	15.21667	284
+stizhkivske	0	Stizhkivske	3587	48.11857	38.46693	365
+stj	1	Saint Joseph	3634	39.76861	-94.84663	489
+stjepan polje	0	Stjepan-Polje	234	44.71634	18.25783	364
+stjerdalkhalsen	1	Stjørdalshalsen	2429	63.4681	10.92618	420
+stjokolna	1	Stockholm	2944	59.32938	18.06871	648
+stjordal	0	Stjørdal	2429	63.46803	10.91776	412
+stjordalshalsen	0	Stjørdalshalsen	2429	63.4681	10.92618	420
+stjuart	1	Stuart	3621	27.19755	-80.25283	422
+	1	Stuart	3648	41.50332	-94.31857	321
+	1	Stuart	3619	36.64097	-80.26561	316
+stjuarts draft	1	Stuarts Draft	3619	38.03014	-79.03364	397
+stjuartvil	1	Stewartville	3649	43.85552	-92.48851	378
+stjuartvill	1	Stewartville	3649	43.85552	-92.48851	378
+	1	Stewartville	3617	33.07929	-86.24442	325
+stjubehnvill	1	Steubenville	3627	40.36979	-80.63396	426
+stjubenvill	1	Steubenville	3627	40.36979	-80.63396	426
+stjurbridzh	1	Sturbridge	3642	42.10843	-72.07869	335
+stjureforsh	1	Sturefors	2940	58.33333	15.73333	335
+stk	1	Sterling	3659	40.62554	-103.20771	415
+stl	1	St. Louis	3634	38.62727	-90.19789	545
+stlotdorpas	1	Slootdorp	2409	52.8425	4.97222	336
+stm	1	Santarém	363	-2.44306	-54.70833	556
+stn	1	Santana	373	-23.49032	-46.6387	476
+stnh	1	Astana	1722	51.1801	71.44598	649
+stniolavchik	1	Stanislavchyk	3592	48.96861	28.10531	345
+stnyslww	1	Ivano-Frankivsk	3608	48.92312	24.71248	538
+sto	1	Stockholm	2944	59.32938	18.06871	648
+stoan	1	Staden	255	50.97456	3.01469	403
+stoanaring	1	Steinhöring	747	48.08679	12.0314	358
+stobikhivka	1	Stobykhivka	3604	51.37303	24.98238	326
+stobikhovka	1	Stobykhivka	3604	51.37303	24.98238	326
+stobnica	1	Stepnica	2585	53.65187	14.62555	332
+stobrec	0	Stobreč	1236	43.5025	16.52222	346
+stobrech	1	Stobreč	1236	43.5025	16.52222	346
+stobykhivka	0	Stobykhivka	3604	51.37303	24.98238	326
+stobykhovka	1	Stobykhivka	3604	51.37303	24.98238	326
+stobykhuvka	1	Stobykhivka	3604	51.37303	24.98238	326
+stocarda	1	Stuttgart	748	48.78232	9.17702	579
+stoccarda	1	Stuttgart	748	48.78232	9.17702	579
+stoccholm	1	Stockholm	2944	59.32938	18.06871	648
+stoccolma	1	Stockholm	2944	59.32938	18.06871	648
+stoceka lukovska	1	Stoczek Łukowski	2571	51.96135	21.97137	344
+stochek	1	Stoczek	2572	52.54332	21.90013	295
+stochek lukovski	1	Stoczek Łukowski	2571	51.96135	21.97137	344
+stochek lukovskij	1	Stoczek Łukowski	2571	51.96135	21.97137	344
+stochov	0	Stochov	731	50.14631	13.96345	374
+stock	0	Stock	1038	51.66351	0.44263	320
+stock island	0	Stock Island	3621	24.56709	-81.73842	359
+stock landing	1	Arabi	3625	29.95437	-90.00535	356
+stock sziget	1	Stock Island	3621	24.56709	-81.73842	359
+stock town	1	Stockton	3623	39.43807	-99.2651	312
+stockach	0	Stockach	748	47.85105	9.0091	423
+stockaryd	0	Stockaryd	2933	57.31737	14.59341	301
+stockbridge	0	Stockbridge	3632	33.54428	-84.23381	445
+	0	Stockbridge	3642	42.28759	-73.32039	337
+	0	Stockbridge	3644	42.45115	-84.18051	309
+	2	West Stockbridge	3642	42.34592	-73.36622	316
+stockdale	0	Stockdale	3618	29.23691	-97.96	320
+stockelsdorf	0	Stockelsdorf	756	53.8922	10.64713	422
+stocken	0	Stöcken	754	52.41101	9.65904	381
+	2	Kilchberg / Bächler-Stocken	543	47.32728	8.53957	276
+stockenboi	0	Stockenboi	147	46.72385	13.49213	237
+stockerau	0	Stockerau	143	48.38333	16.21667	422
+stockerstrasse	2	Horgen / Scheller-Stockerstrasse	543	47.26584	8.5876	313
+stocketts town	1	Havre de Grace	3626	39.54928	-76.09162	413
+stockheim	0	Stockheim	747	50.30639	11.28172	372	Upper Franconia
+	0	Stöckheim	754	52.21055	10.52216	363
+	0	Stockheim	747	50.45959	10.27301	306	Regierungsbezirk Unterfranken
+	1	Stokkem	255	51.02326	5.74499	357
+stockholbma	1	Stockholm	2944	59.32938	18.06871	648
+stockholm	0	Stockholm	2944	59.32938	18.06871	648
+stockholm kerueletei	1	Östermalm	2944	59.33879	18.08487	426
+stockholm keruletei	1	Östermalm	2944	59.33879	18.08487	426
+stockolm	1	Stockholm	2944	59.32938	18.06871	648
+stockport	0	Stockport	1038	53.40979	-2.15761	514
+stockroye	1	Stokrooie	255	50.96637	5.28142	331
+stocksbridge	0	Stocksbridge	1038	53.48249	-1.59373	412
+stockse	0	Stöckse	754	52.64067	9.34027	315
+stocksfield	0	Stocksfield	1038	54.94026	-1.90398	342
+stockstadt	1	Stockstadt am Main	747	49.97005	9.07153	388
+stockstadt am main	0	Stockstadt am Main	747	49.97005	9.07153	388
+stockstadt am rhein	0	Stockstadt am Rhein	746	49.80944	8.47278	376
+stockton	0	Stockton	3656	37.9577	-121.29078	549
+	0	Stockton	155	-32.90908	151.7836	332

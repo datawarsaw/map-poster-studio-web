@@ -1,0 +1,1304 @@
+#9b12d0181f73
+frontera	2	Chiclana de la Frontera	947	36.41976	-6.14367	492
+	2	Arcos de la Frontera	947	36.75075	-5.81056	449
+	2	Rosario de la Frontera	134	-25.79856	-64.97386	447
+	2	Morón de la Frontera	947	37.12084	-5.45403	444
+	2	Conil de la Frontera	947	36.27719	-6.0885	435
+	2	Vejer de la Frontera	947	36.25213	-5.96717	411
+	2	Palos de la Frontera	947	37.23457	-6.89471	405
+	2	Jimena de la Frontera	947	36.43517	-5.45387	383
+	2	Candelaria de La Frontera	3255	14.11667	-89.65	380
+	2	Oliva de la Frontera	948	38.27595	-6.91873	376
+	2	Cortes de la Frontera	947	36.6171	-5.34266	355
+	2	Castellar de la Frontera	947	36.31736	-5.45407	348
+	2	Rosal de la Frontera	947	37.96754	-7.21889	327
+	2	Nueva Frontera	2270	16.88806	-99.81583	304
+	2	Amatenango de la Frontera	2274	15.43487	-92.11515	290
+	2	Aldeaseca de la Frontera	959	40.94161	-5.20719	253
+	2	Zorita de la Frontera	959	41.01453	-5.19659	242
+	2	La Frontera	951	40.40161	-2.21699	233
+frontera comalapa	0	Frontera Comalapa	2274	15.65977	-92.14161	427
+frontera corozal	0	Frontera Corozal	2274	16.81473	-90.88351	372
+frontera diaz	1	Ciudad Hidalgo	2274	14.67974	-92.15083	416
+frontera echeverria	1	Frontera Corozal	2274	16.81473	-90.88351	372
+frontera hidalgo	0	Frontera Hidalgo	2274	14.77775	-92.17713	355
+frontera idalgo	1	Frontera Hidalgo	2274	14.77775	-92.17713	355
+frontera korosal	1	Frontera Corozal	2274	16.81473	-90.88351	372
+fronteras	0	Fronteras	2287	30.89732	-109.5597	293
+fronterizas	2	Las Quintas Fronterizas	3618	28.69053	-100.46869	352
+fronterizas colonia	2	Las Quintas Fronterizas Colonia	3618	28.69137	-100.46924	352
+frontignan	0	Frontignan	1027	43.44775	3.75524	435
+frontin	2	Engenheiro Paulo de Frontin	377	-22.54972	-43.67833	410
+	2	Paulo Frontin	376	-26.03972	-50.83583	380
+frontinan	1	Frontignan	1027	43.44775	3.75524	435
+frontinhan	1	Frontignan	1027	43.44775	3.75524	435
+frontinianum	1	Frontignan	1027	43.44775	3.75524	435
+frontinjan	1	Frontignan	1027	43.44775	3.75524	435
+frontino	0	Frontino	644	6.77133	-76.13324	430
+	0	Frontino	1472	43.76456	12.37675	201
+fronton	0	Fronton	1027	43.84033	1.38852	364
+frontonas	0	Frontonas	1020	45.64487	5.19701	327
+frontone	0	Frontone	1472	43.51478	12.73791	281
+frontove	1	Frontovoye	3612	44.66737	33.73841	301
+frontovoe	1	Frontovoye	3612	44.66737	33.73841	301
+frontovoye	0	Frontovoye	3612	44.66737	33.73841	301
+froonabad	1	Ferūnābād	1418	35.5156	51.6232	434
+frosakull	0	Frösakull	2943	56.68333	12.73333	336
+froschen	2	Thaleischweiler-Fröschen	749	49.26667	7.58333	355
+frose	0	Frose	752	51.79581	11.37914	319
+frosinone	0	Frosinone	1469	41.63976	13.34109	465
+frosins	1	Frouzins	1027	43.51482	1.32523	381
+frosolone	0	Frosolone	1473	41.60006	14.44578	316
+frossasco	0	Frossasco	1467	44.92176	7.37125	339
+frossay	0	Frossay	1021	47.24451	-1.93557	339
+frosse	1	Frossay	1021	47.24451	-1.93557	339
+frossos	0	Frossos	2682	41.5659	-8.45134	357
+frost	1	Martin	3629	36.3434	-88.85034	404
+frost town	1	Frostburg	3626	39.65814	-78.92836	394
+frosta	0	Frosta	2429	63.5891	10.7423	340
+frostberg	1	Frostburg	3626	39.65814	-78.92836	394
+frostburg	0	Frostburg	3626	39.65814	-78.92836	394
+frostburgh	1	Frostburg	3626	39.65814	-78.92836	394
+frostprof	1	Frostproof	3621	27.74586	-81.53063	350
+frostproof	0	Frostproof	3621	27.74586	-81.53063	350
+frostpruf	1	Frostproof	3621	27.74586	-81.53063	350
+frotey	1	Frotey-lès-Vesoul	1025	47.62078	6.18831	310
+frotey les vesoul	0	Frotey-lès-Vesoul	1025	47.62078	6.18831	310
+frotnak	1	Frontenac	3634	38.63561	-90.41512	355
+	1	Frontenac	3623	37.4556	-94.68913	354
+frototou	0	Frototou	577	8.59644	-6.61095	334
+frouard	0	Frouard	1018	48.75994	6.13036	385
+frounze	1	Sentyanivka	3597	48.67043	38.75406	350
+frouzins	0	Frouzins	1027	43.51482	1.32523	381
+frovi	0	Frövi	2938	59.46667	15.36667	340
+froyennes	0	Froyennes	256	50.62185	3.35456	332
+frozieg	1	Frossay	1021	47.24451	-1.93557	339
+frozinone	1	Frosinone	1469	41.63976	13.34109	465
+frr	1	Front Royal	3619	38.91817	-78.19444	418
+frs	1	Flores	1152	16.92258	-89.89941	431
+frt	1	Frutillar	594	-41.12162	-73.0581	418
+fru	1	Bishkek	1611	42.87	74.59	625
+fruar	1	Frouard	1018	48.75994	6.13036	385
+fruashapel	1	Froidchapelle	256	50.15106	4.32742	355
+fruche	1	Fruges	1016	50.51501	2.13292	346
+fructal	1	Frutal	378	-20.02472	-48.94056	477
+fructidor	1	Tournefeuille	1027	43.58872	1.31922	446
+frugarolo	0	Frugarolo	1467	44.83924	8.68165	322
+fruges	0	Fruges	1016	50.51501	2.13292	346
+fruit cove	0	Fruit Cove	3621	30.11107	-81.64176	447
+fruit heights	0	Fruit Heights	3658	41.03217	-111.90216	378
+fruit hill	0	Fruit Hill	3627	39.07562	-84.36438	358
+fruita	0	Fruita	3659	39.15887	-108.72899	411
+fruitdale	0	Fruitdale	3665	42.42206	-123.30811	307
+	1	Fruita	3659	39.15887	-108.72899	411
+fruitdejl	1	Fruitdale	3665	42.42206	-123.30811	307
+fruithill	1	Fruit Hill	3627	39.07562	-84.36438	358
+fruitland	0	Fruitland	3626	38.32206	-75.6202	372
+	0	Fruitland	3661	44.00766	-116.91655	371
+	0	Fruitland	3636	35.39651	-82.39317	331
+	2	Upper Fruitland	3657	36.71584	-108.31424	322
+fruitland park	0	Fruitland Park	3621	28.86138	-81.90647	365
+fruitlehnd	1	Fruitland	3626	38.32206	-75.6202	372
+	1	Fruitland	3661	44.00766	-116.91655	371
+fruitlehnd park	1	Fruitland Park	3621	28.86138	-81.90647	365
+fruitos de bages	2	Sant Fruitós de Bages	964	41.75	1.86667	100
+fruitport	0	Fruitport	3644	43.13196	-86.15478	305
+fruitridge pocket	0	Fruitridge Pocket	3656	38.53265	-121.45581	376
+fruits sucres	1	Angers	1021	47.47156	-0.55202	523
+fruitvale	0	Fruitvale	3659	39.082	-108.494	389
+	0	Fruitvale	467	49.11654	-117.55222	354
+fruitvile	1	Fruitville	3621	27.32977	-82.4576	412
+fruitville	0	Fruitville	3621	27.32977	-82.4576	412
+frujtland	1	Fruitland	3626	38.32206	-75.6202	372
+fruktove	0	Fruktove	3593	46.73174	35.20123	303
+fruktovoye	1	Fruktove	3593	46.73174	35.20123	303
+frum	1	Frome	1038	51.22834	-2.32211	442
+frumales	0	Frumales	959	41.38333	-4.18631	226
+frumoasa	0	Frumoasa	2748	46.45	25.85	356
+	0	Frumoasa	2749	46.66298	26.54196	355
+	0	Frumoasa	2744	43.8	25.46667	341
+	2	Schitu Frumoasa	2749	46.63541	26.48761	332
+frumos	2	Târgu Frumos	2739	47.2	27	414
+	2	Dealu Frumos	2747	45.18575	25.41329	302
+frumosu	0	Frumosu	2734	47.61667	25.65	355
+frumosul	1	Frumosu	2734	47.61667	25.65	355
+frumusani	0	Frumuşani	2769	44.29611	26.32556	371
+frumusele	1	Mădârjac	2739	47.04994	27.26182	295
+frumuselele	1	Mădârjac	2739	47.04994	27.26182	295
+frumuselile popesti	1	Mădârjac	2739	47.04994	27.26182	295
+frumuselu	0	Frumușelu	2749	46.27796	27.35203	319
+frumuselul	1	Frumușelu	2749	46.27796	27.35203	319
+frumuseni	0	Frumușeni	2746	46.10252	21.46167	320
+frumusica	0	Frumuşica	2740	47.53333	26.9	378
+frumusica targ	1	Frumuşica	2740	47.53333	26.9	378
+frumusica veche	1	Starosillya	3591	46.33129	29.46926	322
+frumusita	0	Frumuşiţa	2770	45.66667	28.06667	372
+frunse	1	Sentyanivka	3597	48.67043	38.75406	350
+fruntisani	1	Fruntișeni	2736	46.20634	27.76904	297
+fruntiseni	0	Fruntișeni	2736	46.20634	27.76904	297
+frunze	0	Frunze	3586	45.02688	33.62956	349
+	1	Bishkek	1611	42.87	74.59	625
+	1	Sentyanivka	3597	48.67043	38.75406	350
+	1	Azovske	3610	46.26439	34.86368	336
+	1	Ahaymany	3610	46.66932	34.24449	323
+frunzevka	1	Shtormovoye	3586	45.26717	33.08693	305
+frunzi	0	Frunzi	2756	46.9	24.33333	321
+frunzisul	1	Mironeasa	2739	46.96667	27.41667	364
+frunzivka	1	Zakharivka	3591	47.33134	29.754	371
+frunzovka	1	Zakharivka	3591	47.33134	29.754	371
+frusberg	1	Frewsburg	3645	42.0545	-79.1581	328
+frut gajts	1	Fruit Heights	3658	41.03217	-111.90216	378
+frut gill	1	Fruit Hill	3627	39.07562	-84.36438	358
+frut khajts	1	Fruit Heights	3658	41.03217	-111.90216	378
+frut khil	1	Fruit Hill	3627	39.07562	-84.36438	358
+frut kouv	1	Fruit Cove	3621	30.11107	-81.64176	447
+fruta	1	Fruita	3659	39.15887	-108.72899	411
+fruta de leite	0	Fruta de Leite	378	-16.11695	-42.52811	367
+frutal	0	Frutal	378	-20.02472	-48.94056	477
+frutigen	0	Frutigen	540	46.58723	7.64945	382
+frutillar	0	Frutillar	594	-41.12162	-73.0581	418
+frutillar alto	1	Frutillar	594	-41.12162	-73.0581	418
+frutitidor	1	Bozel	1020	45.44288	6.64896	331
+frutland	1	Fruitland	3626	38.32206	-75.6202	372
+	1	Fruitland	3661	44.00766	-116.91655	371
+frutland park	1	Fruitland Park	3621	28.86138	-81.90647	365
+frutlend	1	Fruitland	3626	38.32206	-75.6202	372
+	1	Fruitland	3636	35.39651	-82.39317	331
+frutlend park	1	Fruitland Park	3621	28.86138	-81.90647	365
+fruto	2	Murillo el Fruto	958	42.39272	-1.46034	288
+frutos	2	Doctor Juan Manuel Frutos	2708	-25.3838	-55.83215	368
+frutport	1	Fruitport	3644	43.13196	-86.15478	305
+frutridz pokit	1	Fruitridge Pocket	3656	38.53265	-121.45581	376
+frutridzh poket	1	Fruitridge Pocket	3656	38.53265	-121.45581	376
+frutuoso gomes	0	Frutuoso Gomes	364	-6.15964	-37.84218	362
+frutvejl	1	Fruitvale	3659	39.082	-108.494	389
+frutvil	1	Fruitville	3621	27.32977	-82.4576	412
+frutvill	1	Fruitville	3621	27.32977	-82.4576	412
+fruzaium	1	Frossay	1021	47.24451	-1.93557	339
+fruzen	1	Frouzins	1027	43.51482	1.32523	381
+frw	1	Francistown	451	-21.17	27.50778	501
+frwn	1	Feraoun	828	36.56041	4.85454	434
+fry	0	Fry	1128	35.41623	26.92328	256
+	1	Cross Lanes	3640	38.42037	-81.79068	400
+	1	Fryeburg	3643	44.01646	-70.98062	322
+fry pwrٹ	1	Freeport	397	26.53333	-78.7	443
+fryanovo	0	Fryanovo	2788	56.13333	38.45	405
+fryazevo	0	Fryazevo	2788	55.73321	38.46458	473
+fryazino	0	Fryazino	2788	55.96131	38.04643	472
+fryblt mynhswta	1	Faribault	3649	44.29496	-93.26883	437
+fryborg	1	Freiburg (Elbe) Flecken	754	53.82491	9.28798	328
+frybork	1	Świebodzice	2582	50.85974	16.31966	437
+fryburg	1	Fribourg	555	46.80237	7.15128	458
+	1	Coopersburg	3639	40.51149	-75.39046	339
+fryburg bryzgowijski	1	Freiburg	748	47.9959	7.85222	538
+fryburg nad laba	1	Freiburg (Elbe) Flecken	754	53.82491	9.28798	328
+fryburgh	1	Coopersburg	3639	40.51149	-75.39046	339
+fryclar	1	Fritzlar	746	51.13181	9.27557	417
+frycovice	0	Fryčovice	742	49.66677	18.22321	339
+frydak mistak	1	Frýdek-Místek	742	49.68333	18.35	473
+frydberg	1	Friedberg	746	50.33739	8.75591	444
+frydberk	1	Žulová	732	50.30933	17.09871	306
+frydeberk	1	Žulová	732	50.30933	17.09871	306
+frydek	0	Frydek	2579	49.99626	19.07278	301
+	1	Frýdek-Místek	742	49.68333	18.35	473
+frydek mistek	0	Frýdek-Místek	742	49.68333	18.35	473
+frydek mystekas	1	Frýdek-Místek	742	49.68333	18.35	473
+frydenberg	0	Frydenberg	2433	59.92879	10.78875	288
+frydlad	1	Mirosławiec	2585	53.34071	16.08793	342
+frydland	1	Frýdlant nad Ostravicí	742	49.5928	18.35967	399
+frydland na morave	1	Břidličná	742	49.91167	17.37107	346
+frydlant	0	Frýdlant	741	50.92139	15.07974	387
+	1	Frýdlant nad Ostravicí	742	49.5928	18.35967	399
+frydlant n ostroh	1	Frýdlant nad Ostravicí	742	49.5928	18.35967	399
+frydlant na ostravicy	1	Frýdlant nad Ostravicí	742	49.5928	18.35967	399
+frydlant nad moravici	1	Břidličná	742	49.91167	17.37107	346
+frydlant nad ostravici	0	Frýdlant nad Ostravicí	742	49.5928	18.35967	399
+frydlant nad ostrawica	1	Frýdlant nad Ostravicí	742	49.5928	18.35967	399
+frydlant v cechach	1	Frýdlant	741	50.92139	15.07974	387
+frydly mynhswta	1	Fridley	3649	45.08608	-93.26328	444
+frydman	0	Frydman	2574	49.44927	20.22961	321
+frydrychowice	0	Frydrychowice	2574	49.90481	19.41936	345
+frydrykhsgafen	1	Friedrichshafen	748	47.65689	9.47554	477
+frydys	1	Furaydis	1335	32.59727	34.9527	413
+fryeburg	0	Fryeburg	3643	44.01646	-70.98062	322
+frying pan	1	Floris	3619	38.93706	-77.41277	392
+frying pan city	1	Basalt	3659	39.36887	-107.03282	359
+fryk	1	Avrig	2758	45.71667	24.38333	415
+frymant	1	Fremont	3656	37.54827	-121.98857	537
+frymburk	0	Frymburk	736	48.66094	14.16564	314
+frymburk nad vltavou	1	Frymburk	736	48.66094	14.16564	314
+frysburg	1	Coopersburg	3639	40.51149	-75.39046	339
+fryske peallen	1	Frieschepalen	2410	53.10938	6.20642	301
+frystak	0	Fryšták	733	49.2852	17.68346	358
+frystat	1	Karviná	742	49.854	18.54169	469
+fryston	2	Monk Fryston	1038	53.7616	-1.23751	324
+frysztak	0	Frysztak	2573	49.84164	21.60942	298
+frysztat	1	Karviná	742	49.854	18.54169	469
+frytaun	1	Freetown	3185	8.48714	-13.2356	620
+fryvaldov	1	Jeseník	732	50.22937	17.20464	401
+fryzynga	1	Freising	747	48.40351	11.74876	463
+fryے byntws	1	Fray Bentos	3668	-33.11651	-58.31067	442
+frz	1	Fritzlar	746	51.13181	9.27557	417
+fsc	1	Figari	1017	41.48792	9.13013	316
+fsd	1	Sioux Falls	3646	43.54369	-96.72796	523
+fsh	1	Singkil	1290	2.2874	97.7884	467
+fsh ٹawn	1	Fish Town	1783	5.19739	-7.87579	373
+fshat	2	Patos Fshat	79	40.64278	19.65083	436
+	2	Përrenjas-Fshat	74	41.06667	20.53528	360
+fshat perrenjasi	1	Përrenjas	74	41.07306	20.54889	377
+fshati llap	1	Laplje Selo	3799	42.59667	21.14083	315
+fsk	1	Fort Scott	3623	37.83976	-94.7083	389
+fsm	1	Fort Smith	3630	35.38592	-94.39855	495
+fsp	1	Saint-Pierre	2587	46.77914	-56.1773	409
+fss	1	Forres	1039	57.60997	-3.62115	400
+fst	1	Fort Stockton	3618	30.89404	-102.87932	394
+fsu	1	Fort Sumner	3657	34.47173	-104.24553	297
+fswtt	1	Fassūta	1331	33.04882	35.30896	354
+fsz	1	Shizuoka	1538	34.98333	138.38333	584
+ft bragg	1	Fort Bragg	3636	35.139	-79.00603	447
+ft campbell	1	Fort Campbell North	3624	36.65429	-87.46056	414
+ft carson	1	Fort Carson	3659	38.73749	-104.78886	414
+ft collins	1	Fort Collins	3659	40.58526	-105.08442	523
+ft knox	1	Fort Knox	3624	37.89113	-85.96363	401
+ft lauderdale	1	Fort Lauderdale	3621	26.12231	-80.14338	526
+ft lee	1	Fort Lee	3619	37.24694	-77.33442	399	Prince George County
+ft mill	1	Fort Mill	3628	35.00737	-80.94508	414
+ft myers	1	Fort Myers	3621	26.62168	-81.84059	487
+ft pierce	1	Fort Pierce	3621	27.44671	-80.32561	465
+ft recovery	1	Fort Recovery	3627	40.41282	-84.77635	316
+ft saskatchewan	1	Fort Saskatchewan	468	53.69814	-113.21382	418
+ft walton beach	1	Fort Walton Beach	3621	30.42059	-86.61707	434
+ft washington	1	Fort Washington	3626	38.70734	-77.02303	438
+ft worth	1	Fort Worth	3618	32.72541	-97.32085	600
+fte	1	El Calafate	126	-50.34075	-72.27682	436
+ftelio	1	Pteleós	1126	39.05261	22.95271	330
+ftk	1	Fort Knox	3624	37.89113	-85.96363	401
+ftohomana	1	Thessaloníki	1132	40.64072	22.93493	550
+ftu	1	Tôlanaro	1979	-25.03249	46.98329	485
+ftw	1	Fort Worth	3618	32.72541	-97.32085	600
+ftx	1	Owando	528	-0.48193	15.89988	455
+ftھalwng	1	Phatthalung	3336	7.61786	100.07792	464
+fu	1	Wafangdian	631	39.61833	122.00806	566
+fu an hsien	1	Fu’an	626	27.09131	119.64446	519
+fu chang	1	Pucheng	626	27.92333	118.53333	478
+fu cheng	1	Luoyang	634	23.16244	114.27342	509
+	1	Jiaxian	619	33.96833	113.20806	100
+	1	Fucheng	620	36.14684	112.23351	100
+fu cheng chen	1	Luoyang	634	23.16244	114.27342	509
+	1	Huazhou	634	21.63333	110.58333	496
+	1	Fucheng	620	36.14684	112.23351	100
+fu cheng tien	1	Fucheng	620	36.14684	112.23351	100
+fu cheong estate	0	Fu Cheong Estate	1202	22.32891	114.15399	419
+fu chi	1	Fuji	614	29.14819	105.37391	512
+fu chiang	1	Gangu Chengguanzhen	613	34.73564	105.32632	502
+fu chin	1	Fujin	638	47.24723	132.02957	495
+fu chin chen	1	Fujin	638	47.24723	132.02957	495
+fu chin hsien	1	Fujin	638	47.24723	132.02957	495
+fu ching	1	Fuqing	626	25.7294	119.37469	483
+fu ching hsien	1	Fuqing	626	25.7294	119.37469	483
+fu ching hsien cheng	1	Fuqing	626	25.7294	119.37469	483
+fu chou	1	Fuzhou	626	26.06139	119.30611	661	26.06° N 119.31° E
+	1	Fuzhou	635	27.95999	116.33333	604
+	1	Xinhua	610	23.6431	105.65317	100	Wenshan Zhuangzu Miaozu Zizhizhou
+fu chou hsien	1	Xinhua	610	23.6431	105.65317	100	Wenshan Zhuangzu Miaozu Zizhizhou
+fu chou shih	1	Fuzhou	626	26.06139	119.30611	661	26.06° N 119.31° E
+	1	Fuzhou	635	27.95999	116.33333	604
+fu chow	1	Xinhua	610	23.6431	105.65317	100	Wenshan Zhuangzu Miaozu Zizhizhou
+fu chow fu	1	Fuzhou	635	27.95999	116.33333	604
+fu chuan hsien	1	Fuchuan	633	24.8139	111.29079	100
+fu chung	1	Zhongshan	633	24.52913	111.29704	100
+fu cou	1	Fuzhou	626	26.06139	119.30611	661	26.06° N 119.31° E
+	1	Fuzhou	635	27.95999	116.33333	604
+fu erh la chi	1	Hulan Ergi	638	47.20417	123.63333	542
+fu feng hsien	1	Fufeng	621	34.36051	107.87348	100
+fu feng hsien cheng	1	Fufeng	621	34.36051	107.87348	100
+fu hsien	1	Wafangdian	631	39.61833	122.00806	566
+fu hsin	1	Fuxin	631	42.01556	121.65889	584
+fu hsing	1	Wofo	624	29.90825	105.78706	438
+fu hsing chen	1	Pu'er	610	22.78863	100.97481	547
+	1	Gecheng	624	31.94856	108.66073	457
+fu jang	1	Fuyang	617	32.9	115.81667	625
+fu kan	1	Bofeng	611	44.15568	87.98301	100
+fu keung court	0	Fu Keung Court	1205	22.34034	114.18453	355
+fu kiang hien	1	Gangu Chengguanzhen	613	34.73564	105.32632	502
+fu ko chin	1	Fujin	638	47.24723	132.02957	495
+fu kou	1	Fugou	619	34.05963	114.39495	100
+fu kou hsien	1	Fugou	619	34.05963	114.39495	100
+fu kung	1	Shangpa	610	26.91948	98.95158	448
+fu kuok	1	Phú Quốc	3754	10.28715	104.01047	525
+fu la erh chi	1	Hulan Ergi	638	47.20417	123.63333	542
+fu li	1	Phủ Lý	3740	20.54531	105.91221	514
+fu li chen	1	Jixian	638	46.72594	131.13308	477
+fu mij	1	Phú Mỹ	3746	10.63333	107.06667	546
+fu min hsien	1	Yongding	610	25.1986	102.46189	100	Kunming Shi
+fu nan hsiang	1	Fusui	633	22.63944	107.9075	100
+fu nan hsien	1	Fusui	633	22.63944	107.9075	100
+fu ning cheng kuan	1	Funing	627	39.88405	119.2361	100
+fu ning hsien	1	Xinhua	610	23.6431	105.65317	100	Wenshan Zhuangzu Miaozu Zizhizhou
+	1	Funing	627	39.88405	119.2361	100
+fu pao	1	Fubao	614	28.76905	106.07667	355
+fu ping hsien	1	Doucun	621	34.74809	109.17968	100
+fu ping hsien cheng	1	Doucun	621	34.74809	109.17968	100
+fu shan	1	Fushun	631	41.88669	123.94363	615
+fu shan chen	1	Foshan	634	23.02677	113.13148	696
+fu shan estate	0	Fu Shan Estate	1205	22.34278	114.20865	375
+fu shan hsien	1	Qingyang	622	37.49583	121.25806	482
+fu shih	1	Yan’an	621	36.59889	109.49167	568
+fu shih hsien	1	Yan’an	621	36.59889	109.49167	568
+fu shun	1	Fusong	639	42.32484	127.27421	100
+fu shun hsien	1	Fushun	631	41.88669	123.94363	615
+	1	Fushi	614	29.18382	105.00114	100
+fu shun shih	1	Fushun	631	41.88669	123.94363	615
+fu sin	1	Fuxin	631	42.01556	121.65889	584
+fu sui	1	Fusui	633	22.63944	107.9075	100
+fu sun	1	Fushun	631	41.88669	123.94363	615
+fu sung	1	Fusong	639	42.32484	127.27421	100
+fu sung chen	1	Fusong	639	42.32484	127.27421	100
+fu sung hsien	1	Fusong	639	42.32484	127.27421	100
+fu tien	1	Yichuan	619	34.42004	112.42594	100
+fu ting	1	Fuding	626	27.32734	120.21399	528
+fu ting hsien	1	Fuding	626	27.32734	120.21399	528
+fu yang chen	1	Fuchuan	633	24.8139	111.29079	100
+fu yang hsien	1	Fuyang	629	30.05333	119.95194	485
+fu yang shih	1	Fuyang	617	32.9	115.81667	625
+fu yen	1	Jimsar	611	43.99747	89.18976	100
+fu ynen	1	Jimsar	611	43.99747	89.18976	100
+fu yu chen	1	Fuyu	639	45.18333	124.81667	514	45.18° N 124.82° E
+	1	Fuyu	638	47.79494	124.45773	488
+fu yu hsien	1	Fuyu	639	45.18333	124.81667	514	45.18° N 124.82° E
+fu yuan	1	Haomen	612	37.37575	101.62199	456
+	1	Jimsar	611	43.99747	89.18976	100
+fu yuan chen	1	Fuyuan	638	48.36346	134.29843	448
+fu yuan hsien	1	Fuyuan	638	48.36346	134.29843	448
+	1	Jimsar	611	43.99747	89.18976	100
+fu yun	1	Koktokay	611	47.21654	89.81724	371
+fu yun cheng	1	Koktokay	611	47.21654	89.81724	371
+fu yun hsien	1	Koktokay	611	47.21654	89.81724	371
+fu yung	1	Fuyong	634	22.67214	113.81519	424
+fu yung su	1	Seremban	2310	2.7297	101.9381	557
+fua	1	Foix	1027	42.96535	1.60705	399
+fuaamotu	0	Fua'amotu	3444	-21.26403	-175.13902	323
+fuad	2	Būr Fu’ād	934	31.24408	32.31955	491
+fuadiye	1	Zeytinbeli	3453	36.81219	35.74015	315
+fuan	0	Fu’an	626	27.09131	119.64446	519
+	1	Buan	1675	35.72806	126.73194	435
+	1	Jimsar	611	43.99747	89.18976	100
+fuan hose kasuteri	1	Juan José Castelli	121	-25.9466	-60.62008	456
+fuan shi	1	Fu’an	626	27.09131	119.64446	519
+fuana diasu	1	Juana Díaz	2596	18.05246	-66.50656	397
+fuanja	1	Fu’an	626	27.09131	119.64446	519
+fuarte	1	Fuerte	2548	17.53418	120.3695	341
+fuaru	1	Rumung	1008	9.622	138.154	100
+fubang	0	Fubang	610	22.90418	99.80286	434
+fubao	0	Fubao	614	28.76905	106.07667	355
+	0	Fubao	634	22.51917	114.04818	353
+fubaochang	1	Fubao	614	28.76905	106.07667	355
+fubin i	1	Fubine	1467	44.96305	8.42814	309
+fubine	0	Fubine	1467	44.96305	8.42814	309
+fublaines	0	Fublaines	1024	48.93816	2.93655	305
+fuccu	1	Futtsu	1544	35.3108	139.81877	471
+fucecchio	0	Fucecchio	1470	43.73292	10.79749	416
+fuceyra	1	Fujairah	9	25.11641	56.34141	508
+fuceyre	1	Fujairah	9	25.11641	56.34141	508
+fuchau	1	Fuzhou	626	26.06139	119.30611	661	26.06° N 119.31° E
+fuchekkio	1	Fucecchio	1470	43.73292	10.79749	416
+fucheng	0	Fucheng	613	35.3725	103.70556	100
+	0	Fucheng	627	37.86811	116.16001	100
+	0	Fucheng	620	36.14684	112.23351	100
+fucheng zhen	1	Fucheng	620	36.14684	112.23351	100
+fuchengzhen	2	Fengyang Fuchengzhen	617	32.87969	117.54465	100
+fucheu	1	Fuzhou	626	26.06139	119.30611	661	26.06° N 119.31° E
+fuchou	1	Fuling	624	29.70997	107.39391	543
+fuchow	1	Fuzhou	635	27.95999	116.33333	604
+	1	Fuling	624	29.70997	107.39391	543
+fuchsmuehl	1	Fuchsmühl	747	49.92265	12.14582	325
+fuchsmuhl	0	Fuchsmühl	747	49.92265	12.14582	325
+fuchsstadt	0	Fuchsstadt	747	50.10825	9.9337	326
+fuchu	0	Fuchū	1528	35.67452	139.48216	542
+	0	Fuchū	1540	34.38793	132.51001	471
+	1	Fuchūchō	1540	34.5735	133.23513	471
+fuchuan	0	Fuchuan	633	24.8139	111.29079	100
+fuchucho	0	Fuchūchō	1540	34.5735	133.23513	471
+fuchwan	1	Fuchuan	633	24.8139	111.29079	100
+fuchwan hsien	1	Fuchuan	633	24.8139	111.29079	100
+fuchzhou	1	Fuzhou	626	26.06139	119.30611	661	26.06° N 119.31° E
+	1	Fuzhou	635	27.95999	116.33333	604
+fucin	1	Fuqing	626	25.7294	119.37469	483
+fucjou	1	Fuzhou	626	26.06139	119.30611	661	26.06° N 119.31° E
+fucson	1	Tucson	3655	32.22174	-110.92648	573
+fucsou	1	Fuzhou	626	26.06139	119.30611	661	26.06° N 119.31° E
+fucuoca	1	Fukuoka	1520	33.6	130.41667	621
+fuczin	1	Fujin	638	47.24723	132.02957	495
+fud	1	Suifenhe	638	44.39982	131.14775	500
+fudaba	0	Fudaba	1516	33.45	133.2	372
+fudai	0	Fudai	1554	40	141.88333	340
+fudai mura	1	Fudai	1554	40	141.88333	340
+fudin	1	Fuding	626	27.32734	120.21399	528
+fuding	0	Fuding	626	27.32734	120.21399	528
+fudong	0	Fudong	610	23.12319	100.00014	422
+fudschaira	1	Fujairah	9	25.11641	56.34141	508
+fudzajra	1	Fujairah	9	25.11641	56.34141	508
+fudzejra	1	Fujairah	9	25.11641	56.34141	508
+fudzhejra	1	Fujairah	9	25.11641	56.34141	508
+fudzhet	1	Făget	2767	45.85	22.18333	385
+fudzhi	1	Fuji	1538	35.16667	138.68333	539
+	1	Fuji	614	29.14819	105.37391	512
+fudzhisava	1	Fujisawa	1509	35.34926	139.47666	564
+fudzhou	1	Fuzhou	626	26.06139	119.30611	661	26.06° N 119.31° E
+fudzi	1	Fuji	1538	35.16667	138.68333	539
+fudzi kavagutiko	1	Fujikawaguchiko	1546	35.48933	138.68832	442
+fudziehda	1	Fujieda	1538	34.86667	138.26667	516
+fudziesida	1	Fujiyoshida	1546	35.44032	138.79586	469
+fudzijosida	1	Fujiyoshida	1546	35.44032	138.79586	469
+fudzikavaguchiko	1	Fujikawaguchiko	1546	35.48933	138.68832	442
+fudzikavagutiko	1	Fujikawaguchiko	1546	35.48933	138.68832	442
+fudzimino	1	Fujimino	1525	35.90196	139.52489	506	Kawagoe Shi
+fudzinomija	1	Fujinomiya	1538	35.21667	138.61667	512
+fudzioka	1	Fujioka	1526	36.24624	139.07204	481
+	1	Fujioka	1539	36.25	139.65	426
+fudzis	1	Fuji	1538	35.16667	138.68333	539
+fudzisava	1	Fujisawa	1509	35.34926	139.47666	564
+fudzou	1	Fuzhou	626	26.06139	119.30611	661	26.06° N 119.31° E
+fudzsikavagucsiko	1	Fujikawaguchiko	1546	35.48933	138.68832	442
+fueceyra	1	Fujairah	9	25.11641	56.34141	508
+fueceyre	1	Fujairah	9	25.11641	56.34141	508
+fuefuki	0	Fuefuki	1546	35.63526	138.63853	484
+fuegen	0	Fügen	149	47.347	11.84939	344
+fuegenberg	0	Fügenberg	149	47.3521	11.84173	291
+fuehnan	1	Fouesnant	1022	47.89342	-4.0124	394
+fuehnkarral ehl pardo	1	Fuencarral-El Pardo	963	40.4984	-3.7314	504
+fuehnkhirola	1	Fuengirola	947	36.53998	-4.62473	485
+fuehnlabrada	1	Fuenlabrada	963	40.28419	-3.79415	528
+fuehnmajor	1	Fuenmayor	961	42.46729	-2.56153	345
+fuehntearmekhil	1	Fuentearmegil	959	41.71496	-3.18362	247
+fuehntekambron	1	Fuentecambrón	959	41.50579	-3.32872	181
+fuehntelsas de sorija	1	Fuentelsaz de Soria	959	41.86586	-2.41525	178
+fuehntepinilja	1	Fuentepinilla	959	41.56683	-2.76288	218
+fuehntes de bekhar	1	Fuentes de Béjar	959	40.50815	-5.6927	248
+fuehntes de maganija	1	Fuentes de Magaña	959	41.93521	-2.1795	195
+fuehntes del vale	1	Fuentes del Valle	2269	19.6325	-99.13861	487
+fuehntesen	1	Fuentecén	959	41.62852	-3.86867	248
+fuehntiduehnja	1	Fuentidueña	959	41.44226	-3.97899	223
+fuehrte olimpo	1	Fuerte Olimpo	2722	-21.04153	-57.87377	340
+fuelek	1	Fiľakovo	3176	48.26757	19.82473	399
+fueles	1	Nikitsch	146	47.53615	16.66017	286
+fueloepjakab	0	Fülöpjakab	1275	46.74221	19.72132	307
+fuembellida	0	Fuembellida	951	40.75589	-1.99861	138
+fuenan	1	Fouesnant	1022	47.89342	-4.0124	394
+fuencaliente	0	Fuencaliente	951	39.18624	-4.02576	310	39.19° N 4.03° W
+	0	Fuencaliente	951	38.40602	-4.30492	100	38.41° N 4.30° W
+fuencaliente de la palma	0	Fuencaliente de la Palma	952	28.49236	-17.84529	328
+fuencarral	0	Fuencarral	963	40.5	-3.68333	508
+fuencarral el pardo	0	Fuencarral-El Pardo	963	40.4984	-3.7314	504
+fuencemillan	0	Fuencemillán	951	40.92063	-3.09818	205
+fuendejalon	0	Fuendejalón	956	41.7605	-1.47213	288
+fuendetodos	0	Fuendetodos	956	41.34245	-0.95988	227
+fuenecen	1	Fuentecén	959	41.62852	-3.86867	248
+fuenferrada	0	Fuenferrada	956	40.86923	-1.01179	175
+fuenfhaus	0	Fünfhaus	142	48.19596	16.3183	458
+fuenfkirchen	1	Pécs	1283	46.07617	18.22814	516
+fuenfstetten	0	Fünfstetten	747	48.83215	10.7654	314
+fuengirola	0	Fuengirola	947	36.53998	-4.62473	485
+fuenkarral	1	Fuencarral	963	40.5	-3.68333	508
+fuenkhirola	1	Fuengirola	947	36.53998	-4.62473	485
+fuenlabrada	0	Fuenlabrada	963	40.28419	-3.79415	528
+fuenlabrada de los montes	0	Fuenlabrada de los Montes	948	39.13288	-4.93513	329
+fuenllana	0	Fuenllana	951	38.7559	-2.95814	245
+fuenmajor	1	Fuenmayor	961	42.46729	-2.56153	345
+fuenmayor	0	Fuenmayor	961	42.46729	-2.56153	345
+fuensaldana	0	Fuensaldaña	959	41.70617	-4.76547	307
+fuensalida	0	Fuensalida	951	40.05288	-4.20718	404
+fuensanta	0	Fuensanta	951	39.23333	-2.06667	252
+fuensanta de martos	0	Fuensanta de Martos	947	37.64756	-3.90846	351
+fuente	2	Parras de la Fuente	2285	25.44185	-102.17808	453
+	2	La Fuente	2283	20.55226	-100.0364	363
+	2	Villanueva de la Fuente	951	38.69463	-2.69637	342
+	2	Muriel de la Fuente	959	41.7232	-2.86	203
+	2	Fresno de la Fuente	959	41.39243	-3.64491	197
+	2	Jaramillo de la Fuente	959	42.11472	-3.31239	179
+	2	Valhermoso de la Fuente	951	39.56667	-2.01667	173
+fuente alamo	0	Fuente-Álamo	951	38.69288	-1.43158	344
+	1	Fuente-Álamo de Murcia	950	37.72389	-1.16972	398
+fuente alamo de murcia	0	Fuente-Álamo de Murcia	950	37.72389	-1.16972	398
+fuente de cantos	0	Fuente de Cantos	948	38.25	-6.3	370
+fuente de oro	0	Fuente de Oro	652	3.46263	-73.62162	356
+fuente de pedro naharro	0	Fuente de Pedro Naharro	951	39.92438	-3.00916	311
+fuente de piedra	0	Fuente de Piedra	947	37.13526	-4.73	332
+fuente de san esteban	2	La Fuente de San Esteban	959	40.80161	-6.25852	317
+fuente de santa cruz	0	Fuente de Santa Cruz	959	41.20972	-4.6353	223
+fuente del berro	0	Fuente del Berro	963	40.42478	-3.66379	402
+fuente del fresno	1	Fuente el Fresno	951	39.22839	-3.77487	354
+fuente del maestre	0	Fuente del Maestre	948	38.52656	-6.44782	383
+fuente el fresno	0	Fuente el Fresno	951	39.22839	-3.77487	354
+fuente el olmo	1	Fuente el Olmo de Fuentidueña	959	41.37929	-4.00086	210
+fuente el olmo de fuentiduena	0	Fuente el Olmo de Fuentidueña	959	41.37929	-4.00086	210
+fuente el saz	0	Fuente el Saz	963	40.63215	-3.51146	374
+	1	Fuentelsaz	951	41.07359	-1.83108	210
+fuente el sol	0	Fuente el Sol	959	41.17603	-4.9343	246
+fuente encalada	0	Fuente Encalada	959	42.11011	-5.99622	214
+fuente la higuera	1	La Font de la Figuera	949	38.8	-0.88333	331
+fuente la lancha	0	Fuente la Lancha	947	38.41667	-5.03333	265
+fuente la reina	0	Fuente la Reina	949	40.06667	-0.6	172
+fuente obejuna	0	Fuente Obejuna	947	38.26667	-5.41667	374
+fuente palmera	0	Fuente Palmera	947	37.70494	-5.09965	403
+fuente san esteban	1	La Fuente de San Esteban	959	40.80161	-6.25852	317
+fuente tojar	0	Fuente-Tójar	947	37.51095	-4.14631	291
+fuente vagueros	1	Fuente Vaqueros	947	37.22019	-3.78294	360
+fuente vaqueros	0	Fuente Vaqueros	947	37.22019	-3.78294	360
+fuentealbilla	0	Fuentealbilla	951	39.26667	-1.55	329
+fuentearmegil	0	Fuentearmegil	959	41.71496	-3.18362	247
+fuentearmekhil	1	Fuentearmegil	959	41.71496	-3.18362	247
+fuentebureba	0	Fuentebureba	959	42.634	-3.2351	191
+fuentecambron	0	Fuentecambrón	959	41.50579	-3.32872	181
+fuentecantos	0	Fuentecantos	959	41.84929	-2.42846	182
+fuentecen	0	Fuentecén	959	41.62852	-3.86867	248
+fuenteguinaldo	0	Fuenteguinaldo	959	40.42876	-6.67528	294
+fuenteheridos	0	Fuenteheridos	947	37.90545	-6.66108	100
+fuentekambron	1	Fuentecambrón	959	41.50579	-3.32872	181
+fuentelabrada de los montes	1	Fuenlabrada de los Montes	948	39.13288	-4.93513	329
+fuentelaencina	1	Fuentelencina	951	40.51781	-2.88226	239
+fuentelahiguera de albatages	0	Fuentelahiguera de Albatages	951	40.78312	-3.30492	225
+fuentelapena	0	Fuentelapeña	959	41.25144	-5.38325	297
+fuentelcesped	0	Fuentelcésped	959	41.59162	-3.64064	233
+fuentelencina	0	Fuentelencina	951	40.51781	-2.88226	239
+fuentelespino de haro	0	Fuentelespino de Haro	951	39.68934	-2.66869	251
+fuentelespino de moya	0	Fuentelespino de Moya	951	39.91667	-1.46667	224
+fuentelisendo	0	Fuentelisendo	959	41.62274	-3.90129	208
+fuentelisendro	1	Fuentelisendo	959	41.62274	-3.90129	208
+fuentelsas de sorija	1	Fuentelsaz de Soria	959	41.86586	-2.41525	178
+fuentelsaz	0	Fuentelsaz	951	41.07359	-1.83108	210
+fuentelsaz de soria	0	Fuentelsaz de Soria	959	41.86586	-2.41525	178
+fuentelviejo	0	Fuentelviejo	951	40.52637	-2.9843	181
+fuentemolinos	0	Fuentemolinos	959	41.60477	-3.85005	209
+fuentenebro	0	Fuentenebro	959	41.52873	-3.75449	224
+fuentenovilla	0	Fuentenovilla	951	40.36248	-3.09102	259
+fuenteovejuna	1	Fuente Obejuna	947	38.26667	-5.41667	374
+fuentepelayo	0	Fuentepelayo	959	41.22249	-4.1757	300
+fuentepinel	0	Fuentepiñel	959	41.39892	-4.04295	218
+fuentepinilja	1	Fuentepinilla	959	41.56683	-2.76288	218
+fuentepinilla	0	Fuentepinilla	959	41.56683	-2.76288	218
+fuenterrabia	0	Hondarribia	960	43.36859	-1.79622	422
+fuenterroble de salvatierra	0	Fuenterroble de Salvatierra	959	40.56466	-5.73379	243
+fuenterrobles	0	Fuenterrobles	949	39.58333	-1.35	287
+fuentes	0	Fuentes	951	39.96667	-2.01667	271
+	1	Fuentes de Ropel	959	42.00377	-5.54532	276
+	2	Fraccionamiento las Fuentes	2271	19.49611	-96.88639	348
+	2	Sierra de Fuentes	948	39.43997	-6.27242	330
+	2	Bellas Fuentes	2294	19.82075	-101.68019	305
+	2	Caudete de las Fuentes	949	39.55965	-1.27853	291
+	2	Villarejo de Fuentes	951	39.78809	-2.6968	287
+	2	Zontecomatlán de López y Fuentes	2271	20.76236	-98.34319	283
+fuentes calientes	0	Fuentes Calientes	956	40.7	-0.96667	215
+fuentes claras	0	Fuentes Claras	956	40.86375	-1.32266	275
+fuentes de andalucia	0	Fuentes de Andalucía	947	37.46409	-5.34615	387
+fuentes de ano	0	Fuentes de Año	959	41.01769	-4.89907	226
+fuentes de ayodar	0	Fuentes de Ayódar	949	40.03333	-0.41667	203
+fuentes de bejar	0	Fuentes de Béjar	959	40.50815	-5.6927	248
+fuentes de bekhar	1	Fuentes de Béjar	959	40.50815	-5.6927	248
+fuentes de carbajal	0	Fuentes de Carbajal	959	42.17776	-5.44606	100
+fuentes de ebro	0	Fuentes de Ebro	956	41.5125	-0.63159	362
+fuentes de jiloca	0	Fuentes de Jiloca	956	41.22859	-1.53616	249
+fuentes de leon	0	Fuentes de León	948	38.06866	-6.53884	343
+fuentes de magana	0	Fuentes de Magaña	959	41.93521	-2.1795	195
+fuentes de maganja	1	Fuentes de Magaña	959	41.93521	-2.1795	195
+fuentes de nava	0	Fuentes de Nava	959	42.08333	-4.78333	289
+fuentes de onoro	0	Fuentes de Oñoro	959	40.59102	-6.81144	319
+fuentes de ropel	0	Fuentes de Ropel	959	42.00377	-5.54532	276
+fuentes de rubielos	0	Fuentes de Rubielos	956	40.16667	-0.61667	214
+fuentes de san esteban	1	La Fuente de San Esteban	959	40.80161	-6.25852	317
+fuentes de valdepero	0	Fuentes de Valdepero	959	42.07532	-4.5005	238
+fuentes del vale	1	Fuentes del Valle	2269	19.6325	-99.13861	487
+fuentes del valle	0	Fuentes del Valle	2269	19.6325	-99.13861	487
+fuentesauco	0	Fuentesaúco	959	41.23043	-5.49722	328
+fuentesauco de fuentiduena	0	Fuentesaúco de Fuentidueña	959	41.42445	-4.06215	251
+fuentesecas	0	Fuentesecas	959	41.63077	-5.47252	196
+fuentesen	1	Fuentecén	959	41.62852	-3.86867	248
+fuentesoto	0	Fuentesoto	959	41.45664	-3.91835	224
+fuentespalda	0	Fuentespalda	956	40.80666	0.06517	259
+fuentespina	0	Fuentespina	959	41.63079	-3.68475	283
+fuentespreadas	0	Fuentespreadas	959	41.32627	-5.62798	258
+fuentestrun	0	Fuentestrún	959	41.87466	-2.08283	199
+fuentestrur	1	Fuentestrún	959	41.87466	-2.08283	199
+fuentesuelas	1	Fuentezuelas	2283	20.55611	-99.9824	346
+fuentezuelas	0	Fuentezuelas	2283	20.55611	-99.9824	346
+fuentiduena	0	Fuentidueña	959	41.44226	-3.97899	223
+	2	Fuentesaúco de Fuentidueña	959	41.42445	-4.06215	251
+	2	Cozuelos de Fuentidueña	959	41.39086	-4.09564	223
+	2	Fuente el Olmo de Fuentidueña	959	41.37929	-4.00086	210
+	2	Castro de Fuentidueña	959	41.42044	-3.85528	190
+	2	Cobos de Fuentidueña	959	41.38265	-3.92723	182
+fuentiduena de tajo	0	Fuentidueña de Tajo	963	40.11574	-3.15718	323
+fuentiduenja	1	Fuentidueña	959	41.44226	-3.97899	223
+fuerfeld	0	Fürfeld	749	49.77737	7.89264	319
+fuernitz	0	Fürnitz	147	46.56188	13.81732	318
+fuerstenau	0	Fürstenau	754	52.51667	7.6767	400
+fuerstenberg	0	Fürstenberg	753	53.18525	13.14554	383
+	0	Fürstenberg	748	47.68505	9.15632	336
+	1	Eisenhüttenstadt	753	52.15	14.65	451
+fuerstenberg havel	1	Fürstenberg	753	53.18525	13.14554	383
+fuersteneck	1	Fürsteneck	747	48.71667	13.46667	303
+fuerstenfeld	0	Fürstenfeld	145	47.05	16.08333	382
+fuerstenfeldbruck	0	Fürstenfeldbruck	747	48.17904	11.2547	453
+fuerstenfeldburg	1	Fürstenfeldbruck	747	48.17904	11.2547	453
+fuerstenhausen	0	Fürstenhausen	758	49.24075	6.86817	334
+fuerstenstein	1	Fürstenstein	747	48.71667	13.33333	354
+fuerstenwalde	0	Fürstenwalde	753	52.36067	14.06185	453
+fuerstenwalde spree	1	Fürstenwalde	753	52.36067	14.06185	453
+fuerstenzell	1	Fürstenzell	747	48.52163	13.31749	389
+fuerte	0	Fuerte	2548	17.53418	120.3695	341
+	1	El Fuerte	2291	26.41691	-108.61816	410
+	1	El Fuerte	2268	21.71289	-100.66445	324
+	2	Vigía del Fuerte	644	6.58933	-76.89599	375
+	2	El Fuerte	2289	23.85357	-103.12123	318
+fuerte de la union	2	El Fuerte de la Unión	2272	19.43077	-97.56064	337
+fuerte del norte	1	Ojinaga	2290	29.56689	-104.54487	445
+fuerte del rey	0	Fuerte del Rey	947	37.87492	-3.88389	309
+fuerte escusa	1	Fuertescusa	951	40.47552	-2.1762	213
+fuerte general roca	1	General Roca	131	-39.03333	-67.58333	486
+fuerte miro	1	Monroe	3625	32.50931	-92.1193	470
+fuerte olimpas	1	Fuerte Olimpo	2722	-21.04153	-57.87377	340
+fuerte olimpo	0	Fuerte Olimpo	2722	-21.04153	-57.87377	340
+fuertescusa	0	Fuertescusa	951	40.47552	-2.1762	213
+fuerth	0	Fürth	747	49.47593	10.98856	512
+	1	Fürth	746	49.65083	8.78472	405
+fuerthen	1	Fürthen	749	50.78333	7.66667	311
+fuerza	2	Nueva Fuerza	2550	9.8464	124.167	334
+fuessen	0	Füssen	747	47.57143	10.70171	419
+fufeng	0	Fufeng	621	34.36051	107.87348	100
+fufeng xian	1	Fufeng	621	34.36051	107.87348	100
+fufore	0	Fufore	2362	9.22175	12.64975	100
+fufu	0	Fufu	2365	8.44838	4.72077	100
+fufyn	1	Fufeng	621	34.36051	107.87348	100
+fug	1	Fuyang	617	32.9	115.81667	625
+fugar	0	Fugar	2371	7.09076	6.49828	100
+fugen	0	Fügen	149	47.347	11.84939	344
+fugenberg	0	Fügenberg	149	47.3521	11.84173	291
+fuglafjoerdur	1	Fuglafjørður	1009	62.24398	-6.81395	319
+fuglafjordur	0	Fuglafjørður	1009	62.24398	-6.81395	319
+fuglafjorduras	1	Fuglafjørður	1009	62.24398	-6.81395	319
+fuglafjorur	1	Fuglafjørður	1009	62.24398	-6.81395	319
+fuglafordur	1	Fuglafjørður	1009	62.24398	-6.81395	319
+fuglebaerg	1	Fuglebjerg	767	55.30604	11.54766	337
+fuglebjerg	0	Fuglebjerg	767	55.30604	11.54766	337
+fuglefiord	1	Fuglafjørður	1009	62.24398	-6.81395	319
+fuglefjord	1	Fuglafjørður	1009	62.24398	-6.81395	319
+fugnan hujuba	1	Funyan Bīra	967	9.4025	42.3175	440
+fugnanbira	1	Funyan Bīra	967	9.4025	42.3175	440
+fugod	1	Encs	1271	48.33067	21.11169	384
+fugong	1	Shangpa	610	26.91948	98.95158	448
+fugou	0	Fugou	619	34.05963	114.39495	100
+fugou chengguanzhen	1	Fugou	619	34.05963	114.39495	100
+fugouo	1	Fuzhou	626	26.06139	119.30611	661	26.06° N 119.31° E
+fuguo	0	Fuguo	624	29.69947	106.04721	409
+fuguo zhen	1	Fuguo	624	29.69947	106.04721	409
+fugurash	1	Făgăraș	2743	45.85	24.96667	449
+fugyivasarhely	1	Oșorhei	2765	47.03333	22.05	350
+fuhai hsien	1	Menghai	610	21.95266	100.4353	100
+fuhayd	2	Ayn Ibn Fuhayd	2867	26.77157	44.2071	382
+fuhayhil	1	Al Faḩāḩīl	1690	29.0825	48.13028	483
+fuhays	2	Al Fuḩayş	1497	32.00468	35.78088	428
+fuheis	1	Al Fuḩayş	1497	32.00468	35.78088	428
+fuhlsbuettel	0	Fuhlsbüttel	757	53.63459	10.01608	383
+fuhlsbuttel	0	Fuhlsbüttel	757	53.63459	10.01608	383
+fuhr	2	Wädenswil / Untermosen-Fuhr	543	47.22772	8.66303	300
+fuhua	0	Fuhua	634	22.58783	113.89124	385
+fuhuan	0	Fuhuan	624	28.83379	106.75535	440
+fuhud	1	Nāḩiyat al Fuhūd	1403	30.96972	46.72278	433
+fuig	0	Fuig	2641	17.98774	-66.91601	308
+fuilet	2	Le Fuilet	1021	47.28345	-1.1131	329
+fuipiano valle imagna	0	Fuipiano Valle Imagna	1466	45.85428	9.52845	233
+fuj	1	Fukuechō	1549	32.69732	128.84561	443
+fujaira	1	Fujairah	9	25.11641	56.34141	508
+fujairah	0	Fujairah	9	25.11641	56.34141	508
+	2	Dibba Al-Fujairah	9	25.59246	56.26176	448
+fujairah city	2	Reef Al Fujairah City	9	25.14479	56.24764	492
+fujajro	1	Fujairah	9	25.11641	56.34141	508
+fujan	1	Fuyang	617	32.9	115.81667	625
+	1	Fuyang	629	30.05333	119.95194	485
+fujayrah	1	Fujairah	9	25.11641	56.34141	508
+fuji	0	Fuji	1538	35.16667	138.68333	539
+	0	Fuji	614	29.14819	105.37391	512
+fuji yoshida	0	Fuji-yoshida	1546	35.48486	138.81123	100
+fujia	0	Fujia	613	33.81889	105.95361	437
+fujia zhen	1	Fujia	613	33.81889	105.95361	437
+fujiang	1	Fushi	614	29.18382	105.00114	100
+fujieda	0	Fujieda	1538	34.86667	138.26667	516
+fujigasaki	1	Kogota-ekimae	1553	38.53333	141.06667	438
+fujiidera	0	Fujiidera	1534	34.5676	135.5974	480
+fujikavagutiko	1	Fujikawaguchiko	1546	35.48933	138.68832	442
+fujikawa	1	Kajikazawa	1546	35.55	138.45	415
+fujikawaguchiko	0	Fujikawaguchiko	1546	35.48933	138.68832	442
+fujikoto	0	Fujikoto	1550	40.28079	140.26257	346
+fujimi	0	Fujimi	1545	35.90087	138.25041	416
+	0	Fujimi	1525	35.84815	139.55521	100
+	1	Fujimino	1525	35.90196	139.52489	506	Kawagoe Shi
+	2	Fukiage-fujimi	1525	36.1	139.45	445
+fujimi machi	1	Fujimi	1545	35.90087	138.25041	416
+fujimino	0	Fujimino	1525	35.90196	139.52489	506	Kawagoe Shi
+	0	Fujimino	1525	35.86142	139.51532	100	Fujimino Shi
+fujimiya	1	Fujinomiya	1538	35.21667	138.61667	512
+fujin	0	Fujin	638	47.24723	132.02957	495
+fujinomija	1	Fujinomiya	1538	35.21667	138.61667	512
+fujinomiya	0	Fujinomiya	1538	35.21667	138.61667	512
+fujioka	0	Fujioka	1526	36.24624	139.07204	481
+	0	Fujioka	1539	36.25	139.65	426
+fujioka machi	1	Fujioka	1539	36.25	139.65	426
+fujisaki	0	Fujisaki	1552	40.65314	140.49961	417
+fujisato	0	Fujisato	1529	35.05638	136.7447	378
+	1	Fujikoto	1550	40.28079	140.26257	346
+fujisava	1	Fujisawa	1509	35.34926	139.47666	564
+fujisawa	0	Fujisawa	1509	35.34926	139.47666	564
+fujishiro	0	Fujishiro	1521	35.91667	140.11667	452
+fujishiro machi	1	Fujishiro	1521	35.91667	140.11667	452
+fujita	0	Fujita	1535	37.8781	140.55332	394
+fujiyoshida	0	Fujiyoshida	1546	35.44032	138.79586	469
+fuju	1	Fuyu	639	45.18333	124.81667	514	45.18° N 124.82° E
+fujuan	1	Fuyuan	638	48.36346	134.29843	448
+fuk	1	Fukuoka	1520	33.6	130.41667	621
+fuk chu su	1	Fuzhou	626	26.06139	119.30611	661	26.06° N 119.31° E
+fuk en	1	Phúc Yên	3743	21.23695	105.70483	526
+fuk loi	0	Fuk Loi	1198	22.37405	114.11352	413
+fuk shan	1	Foshan	634	23.02677	113.13148	696
+fukae	1	Fukuechō	1549	32.69732	128.84561	443
+fukagaua	1	Fukagawa	1551	43.70806	142.03917	442
+fukagava	1	Fukagawa	1551	43.70806	142.03917	442
+fukagawa	0	Fukagawa	1551	43.70806	142.03917	442
+fukagawa eichujimacho	1	Etchūjima	1528	35.66676	139.79448	385
+fukagawa etchujima	1	Etchūjima	1528	35.66676	139.79448	385
+fukagawa etchujimacho	1	Etchūjima	1528	35.66676	139.79448	385
+fukagawa heikyucho	1	Kiba	1528	35.6706	139.80697	374
+fukagawa hiraicho	1	Tōyō	1528	35.6698	139.81456	441
+fukagawa shiozakicho	1	Tōyō	1528	35.6698	139.81456	441
+fukagawa susakibentencho	1	Tōyō	1528	35.6698	139.81456	441
+fukagawa toyocho	1	Tōyō	1528	35.6698	139.81456	441
+fukagawa toyosu	1	Toyosu	1528	35.65087	139.79163	431
+fukang	1	Bofeng	611	44.15568	87.98301	100
+	1	Shijiao	634	23.86949	113.5284	100
+fukang shi	1	Bofeng	611	44.15568	87.98301	100
+fukaqava	1	Fukagawa	1551	43.70806	142.03917	442
+fukase	1	Matsumoto	1545	36.23333	137.96667	538
+fukashi	1	Matsumoto	1545	36.23333	137.96667	538
+fukaura	0	Fukaura	1552	40.64131	139.93202	390
+fukawa	0	Fukawa	1521	35.85	140.15	419
+fukaya	0	Fukaya	1525	36.1771	139.26029	100
+fukaye	1	Fukuechō	1549	32.69732	128.84561	443
+fuke	0	Fuke	1534	34.31581	135.14713	417
+fuker le betjun	1	Fouquières-lès-Béthune	1016	50.51534	2.60999	308
+fuker le lan	1	Fouquières-lès-Lens	1016	50.42842	2.91321	385
+fuker le lans	1	Fouquières-lès-Lens	1016	50.42842	2.91321	385
+fukhkhari	2	Al Fukhkhārī	2668	31.29278	34.33061	374
+fukhsmil	1	Fuchsmühl	747	49.92265	12.14582	325
+fukhsshtat	1	Fuchsstadt	747	50.10825	9.9337	326
+fuki	0	Fuki	1524	34.62996	135.69643	426
+fukiage	1	Fukiage-fujimi	1525	36.1	139.45	445
+fukiage fujimi	0	Fukiage-fujimi	1525	36.1	139.45	445
+fukin	1	Fujin	638	47.24723	132.02957	495
+	2	Wādī Fūkīn	2669	31.70701	35.10366	307
+fukjer le beten	1	Fouquières-lès-Béthune	1016	50.51534	2.60999	308
+fukjer le lan	1	Fouquières-lès-Lens	1016	50.42842	2.91321	385
+fuksmjul	1	Fuchsmühl	747	49.92265	12.14582	325
+fuksshtadt	1	Fuchsstadt	747	50.10825	9.9337	326
+fukuchi	1	Akaike	1520	33.69189	130.76531	433
+fukuchijama	1	Fukuchiyama	1523	35.3	135.11667	489
+fukuchiyama	0	Fukuchiyama	1523	35.3	135.11667	489
+fukucijama	1	Fukuchiyama	1523	35.3	135.11667	489
+fukue	1	Fukuechō	1549	32.69732	128.84561	443
+fukuecho	0	Fukuechō	1549	32.69732	128.84561	443
+fukuego	1	Fukuechō	1549	32.69732	128.84561	443
+fukui	1	Fukui-shi	1519	36.06443	136.22257	542
+fukui shi	0	Fukui-shi	1519	36.06443	136.22257	542
+fukuj	1	Fukui-shi	1519	36.06443	136.22257	542
+fukujama	1	Fukuyama	1540	34.48333	133.36667	567
+fukuma	1	Nishifukuma	1520	33.76627	130.47461	464
+fukumatenado ari	1	Ḩukūmat-e Nād ‘Alī	29	31.64286	64.23982	100
+fukumati azura	1	Ḩukūmatī Azrah	47	34.17355	69.64573	410
+fukumati dahana ie gori	1	Ḩukūmatī Dahanah-ye Ghōrī	46	35.90617	68.48869	352
+fukumatto shinkai	1	Ḩukūmat-e Shīnkaī	36	31.98303	67.33558	100
+fukumitsu	0	Fukumitsu	1532	36.55751	136.86945	429
+fukumitsumachi	1	Fukumitsu	1532	36.55751	136.86945	429
+fukuok	1	Phu Quoc	3754	10.22409	103.97156	547
+fukuoka	0	Fukuoka	1520	33.6	130.41667	621
+fukuoka shi	1	Fukuoka	1520	33.6	130.41667	621
+fukuokashi	1	Fukuoka	1520	33.6	130.41667	621
+fukuoko	1	Fukuoka	1520	33.6	130.41667	621
+fukura	0	Fukura	1510	34.25765	134.71535	427
+fukuroi	0	Fukuroi	1538	34.75	137.91667	495
+fukuroj	1	Fukuroi	1538	34.75	137.91667	495
+fukusaki	1	Nishitawara	1510	34.95556	134.76835	429
+fukushima	0	Fukushima	1535	37.75	140.46667	547
+	0	Fukushima	1551	41.48031	140.25267	364
+fukushima shi	1	Fukushima	1535	37.75	140.46667	547
+fukushimashi	1	Fukushima	1535	37.75	140.46667	547
+fukusima	1	Fukushima	1535	37.75	140.46667	547
+fukutijama	1	Fukuchiyama	1523	35.3	135.11667	489
+fukutsu	0	Fukutsu	1520	33.783	130.49114	483
+fukuyama	0	Fukuyama	1540	34.48333	133.36667	567
+	1	Matsumae	1551	41.42732	140.10298	380
+	1	Okugano	1533	34.41667	131.83333	378
+fukwing	1	Fuyong	634	22.67214	113.81519	424
+ful	1	Fullerton	3656	33.87029	-117.92534	515
+ful nagar	1	Phool Nagar	2564	31.2024	73.94857	506
+fulacunda	0	Fulacunda	1186	11.77665	-15.17177	326
+fulad qasemi	1	Pūlād-e Qāsemī	1443	27.13096	57.05665	315
+fulad shahr	0	Fūlād Shahr	1428	32.48664	51.39673	495
+fulaehrczi	1	Hulan Ergi	638	47.20417	123.63333	542
+fulaerji	0	Fula’erji	638	47.20923	123.62873	100
+fulaerji qu	1	Fula’erji	638	47.20923	123.62873	100
+fulah	2	Al Fūlah	2922	11.73292	28.35786	442
+	2	Al-Fulah	2926	11.71195	28.3462	100
+fulam	1	Fulham	1038	51.48026	-0.1993	494
+fularji	1	Fula’erji	638	47.20923	123.62873	100
+fularki	1	Hulan Ergi	638	47.20417	123.63333	542
+fulbourn	0	Fulbourn	1038	52.18283	0.22046	357
+fulbourne	1	Fulbourn	1038	52.18283	0.22046	357
+fulchur	0	Fulchur	1369	21.43705	80.2045	374
+fulci	1	Furci Siculo	1458	37.96159	15.37763	347
+fulda	0	Fulda	746	50.55162	9.67518	480
+	0	Fulda	3649	43.87052	-95.60029	310
+	2	Rotenburg an der Fulda	746	50.99556	9.72838	411
+fuldatal	0	Fuldatal	746	51.38333	9.56667	409
+fule	1	Filia	2757	46.14409	25.6214	312
+fulek	1	Fiľakovo	3176	48.26757	19.82473	399
+fulem	1	Fulham	1038	51.48026	-0.1993	494
+fulenbach	0	Fulenbach	546	47.27103	7.83136	319
+fulenbakh	1	Fulenbach	546	47.27103	7.83136	319
+fuleron	1	Foulayronnes	1015	44.24029	0.64516	370
+fuleronn	1	Foulayronnes	1015	44.24029	0.64516	370
+fulerton	1	Fullerton	3656	33.87029	-117.92534	515
+	1	Fullerton	3639	40.63176	-75.47324	417
+fulertonas	1	Fullerton	3656	33.87029	-117.92534	515
+fules	1	Nikitsch	146	47.53615	16.66017	286
+fulford	0	Fulford	1038	53.93333	-1.06667	100
+fulga de jos	0	Fulga de Jos	2772	44.88152	26.44258	326
+fulga de sus	0	Fulga de Sus	2772	44.89769	26.44831	358
+fulgatore torretta	0	Fulgatore-Torretta	1458	37.94977	12.69303	303
+fulgence	2	Saint-Fulgence	470	48.45008	-70.89905	332
+fulgencio yegros	0	Fulgencio Yegros	2706	-26.45565	-56.40368	306
+fulgent	2	Saint-Fulgent	1021	46.85323	-1.17774	352
+fulgent les bois	1	Saint-Fulgent	1021	46.85323	-1.17774	352
+fulham	0	Fulham	1038	51.48026	-0.1993	494
+	0	Fulham	152	-34.92737	138.51368	312
+fulham gardens	0	Fulham Gardens	152	-34.91483	138.51324	348
+fulhem	1	Fulham	1038	51.48026	-0.1993	494
+fuli	1	Jixian	638	46.72594	131.13308	477
+fuliacum	1	Fully	547	46.13851	7.11468	377
+fuliang	0	Fuliang	635	29.37639	117.24667	100
+fuliang xian	1	Fuliang	635	29.37639	117.24667	100
+fuliang zhen	1	Fuliang	635	29.37639	117.24667	100
+fulilu	0	Fulilu	613	36.10168	103.61573	100
+fulin	1	Fuling	624	29.70997	107.39391	543
+fuling	0	Fuling	624	29.70997	107.39391	543
+fuling qu	1	Lizhi	624	29.70317	107.39521	520
+fuliola	1	La Fuliola	964	41.71358	1.01746	310
+fulitun	1	Jixian	638	46.72594	131.13308	477
+fulkstown	1	Calcutta	3627	40.6734	-80.57646	357
+fulkumari	0	Fulkumari	1388	23.52296	91.50479	405
+full sutton	0	Full Sutton	1038	53.98869	-0.86758	303
+fullam town	1	Fairport	3645	43.09867	-77.44194	373
+fullams	1	Fairport	3645	43.09867	-77.44194	373
+fullarton	0	Fullarton	152	-34.951	138.629	333
+fulleda	0	Fulleda	964	41.46334	1.02395	209
+fullen	1	Chuckey	3629	36.21594	-82.68821	398
+fullens	1	Chuckey	3629	36.21594	-82.68821	398
+fuller heights	0	Fuller Heights	3621	27.90919	-81.99814	394
+fullers	1	Chuckey	3629	36.21594	-82.68821	398
+fullers crossing	1	Reno	3660	39.52963	-119.8138	542
+fullerton	0	Fullerton	3656	33.87029	-117.92534	515
+	0	Fullerton	3639	40.63176	-75.47324	417
+	0	Fullerton	3651	41.36335	-97.96923	311
+	1	Bonne Terre	3634	37.92311	-90.5554	385
+fullinsdorf	0	Füllinsdorf	539	47.50688	7.73129	365
+fullview garden	0	Fullview Garden	1209	22.26251	114.25191	396
+fullwood	1	Matthews	3636	35.11681	-80.72368	449
+fullwoods store	1	Matthews	3636	35.11681	-80.72368	449
+fully	0	Fully	547	46.13851	7.11468	377
+fulminant	1	Saint-Médard-en-Jalles	1015	44.8955	-0.71779	447
+fulnek	0	Fulnek	742	49.71238	17.90319	374
+fulneka	1	Fulnek	742	49.71238	17.90319	374
+fulopjakab	0	Fülöpjakab	1275	46.74221	19.72132	307
+fulopjakabszallas	1	Fülöpjakab	1275	46.74221	19.72132	307
+fulopszallas	0	Fülöpszállás	1275	46.82075	19.23748	340
+fulpmes	0	Fulpmes	149	47.15202	11.34922	351
+fulpos	1	Ököritófülpös	1267	47.91862	22.5081	331
+fulpuant	1	Mahavelona	1971	-17.68475	49.50869	390
+fulsbitel	1	Fuhlsbüttel	757	53.63459	10.01608	383
+fulshear	0	Fulshear	3618	29.68996	-95.89968	377
+fulsher	1	Fulshear	3618	29.68996	-95.89968	377
+fulshir	1	Fulshear	3618	29.68996	-95.89968	377
+fulsztyn	1	Skelivka	3590	49.53686	22.96664	303
+	1	Hvardiiske	3603	49.33623	26.7035	100
+fulticheni	1	Fălticeni	2734	47.45	26.3	447
+fulton	0	Fulton	3634	38.84671	-91.94796	411
+	0	Fulton	3645	43.32285	-76.41716	406
+	0	Fulton	3635	34.27399	-88.40921	361
+	0	Fulton	3633	41.86725	-90.15957	353
+	0	Fulton	3624	36.50423	-88.87423	335
+	0	Fulton	3626	39.15094	-76.92303	331
+	0	Fulton	3618	28.0614	-97.0411	319
+	1	Garden City	3623	37.97169	-100.87266	443
+	1	Canal Fulton	3627	40.88978	-81.59762	374
+	2	South Fulton	3632	33.59259	-84.67294	503
+	2	Clark-Fulton	3627	41.46402	-81.70979	426
+	2	South Fulton	3629	36.50089	-88.87534	336
+fulton il	1	Fulton	3633	41.86725	-90.15957	353
+fulton illinois	1	Fulton	3633	41.86725	-90.15957	353
+fulton mississippi	1	Fulton	3635	34.27399	-88.40921	361
+fulton missouri	1	Fulton	3634	38.84671	-91.94796	411
+fulton new york	1	Fulton	3645	43.32285	-76.41716	406
+fulton place	0	Fulton Place	468	53.54583	-113.425	305
+fulton station	1	Edgerton	3647	42.83528	-89.06761	374
+fulton sulphur springs	1	Santa Fe Springs	3656	33.94724	-118.08535	426
+fulton texas	1	Fulton	3618	28.0614	-97.0411	319
+fultondale	0	Fultondale	3617	33.60483	-86.79388	396
+fultondejl	1	Fultondale	3617	33.60483	-86.79388	396
+fultonsville	1	Sutton	3640	38.66454	-80.70982	300
+fulu	0	Fulu	624	30.65422	107.96832	431	30.65° N 107.97° E
+	0	Fulu	624	29.60831	106.13454	413	29.61° N 106.13° E
+fulu zhen	1	Fulu	624	30.65422	107.96832	431	30.65° N 107.97° E
+	1	Fulu	624	29.60831	106.13454	413	29.61° N 106.13° E
+fulurtun	1	Fullerton	3656	33.87029	-117.92534	515
+fulwood	0	Fulwood	1038	53.35	-1.55	426
+fum tatawin	1	Tataouine	3434	32.92967	10.45177	483
+fumaca	2	Morro da Fumaça	374	-28.65083	-49.21	427
+fumaeum	1	Fumay	1018	49.99132	4.70771	367
+fumakunai	1	Numakunai	1554	39.96667	141.21667	409
+fuman	0	Fūman	1421	37.224	49.3125	455
+fumane	0	Fumane	1462	45.5416	10.88548	341
+fumay	0	Fumay	1018	49.99132	4.70771	367
+fumban	1	Foumban	605	5.72662	10.89865	511
+fumboni	1	Fomboni	1640	-12.28759	43.74344	424
+fumel	0	Fumel	1015	44.49898	0.96725	377
+fumellum	1	Fumel	1015	44.49898	0.96725	377
+fumen	1	Fūman	1421	37.224	49.3125	455
+fumm tattauin	1	Tataouine	3434	32.92967	10.45177	483
+fumone	0	Fumone	1469	41.73461	13.27015	313
+fumunchai	1	Humen	634	22.81899	113.67306	528
+fumuntschai	1	Humen	634	22.81899	113.67306	528
+fumwe	1	Fumay	1018	49.99132	4.70771	367
+fun	1	Funafuti	3548	-8.52425	179.19417	410
+funabashi	0	Funabashi	1532	36.7053	137.311	350
+	0	Funabashi	1544	35.72045	140.01148	100
+	1	Honchō	1544	35.70129	139.98648	551
+funabasi	1	Honchō	1544	35.70129	139.98648	551
+funabori	0	Funabori	1528	35.6821	139.86641	413
+funadhoo	0	Funadhoo	2259	6.15091	73.29013	346
+funado	0	Funado	1528	35.79406	139.68111	368
+funadu	1	Funadhoo	2259	6.15091	73.29013	346
+funafuti	0	Funafuti	3548	-8.52425	179.19417	410
+funagata	0	Funagata	1514	38.68889	140.31944	371
+funagata machi	1	Funagata	1514	38.68889	140.31944	371
+funagatoge	0	Funagatōge	1516	32.91667	132.83333	316
+funagoshi	0	Funagoshi	1533	36.10533	133.00928	345
+funahashi	1	Funabashi	1532	36.7053	137.311	350
+funahiki	1	Funehikimachi-funehiki	1535	37.44722	140.5771	437
+funaishikawa	0	Funaishikawa	1521	36.46667	140.56667	455
+funaitis	1	Al Funayţīs	1692	29.22528	48.10167	328
+funakoshi	1	Funagoshi	1533	36.10533	133.00928	345
+funama	0	Funama	1551	43.29028	140.60056	327
+funan	1	Funan Chengguanzhen	617	32.63678	115.61494	100
+	1	Fusui	633	22.63944	107.9075	100
+funan chengguanzhen	0	Funan Chengguanzhen	617	32.63678	115.61494	100
+funar	1	Funarë	74	41.19639	20.05972	100
+funare	0	Funarë	74	41.19639	20.05972	100
+funari	1	Funarë	74	41.19639	20.05972	100
+funaytis	1	Al Funayţīs	1692	29.22528	48.10167	328
+funchal	0	Funchal	2677	32.66568	-16.92547	502
+funda	0	Funda	98	-8.84379	13.54805	100
+	2	Barra Funda	373	-23.5212	-46.67409	422
+	2	Barra Funda	380	-27.92306	-53.03917	340
+	2	Achada da Água Funda	698	14.94805	-23.49024	309
+	2	Ribeira Funda	706	16.76218	-22.94605	285
+fundacion	0	Fundación	663	10.52066	-74.18504	477
+	0	Fundación	791	18.28668	-71.18147	340
+fundadores fraccionamiento	2	Villas Fundadores [Fraccionamiento]	2283	20.37778	-99.90944	329
+fundao	0	Fundão	379	-19.93408	-40.40473	426
+	0	Fundão	2674	40.14025	-7.50135	399
+fundata	0	Fundata	2743	45.45	25.3	300
+fundeni	0	Fundeni	2769	44.38333	26.35	374
+	0	Fundeni	2770	45.54123	27.54056	360
+	0	Fundeni	2764	44.45892	26.16565	343
+	0	Fundeni	2738	45.29141	26.88028	339
+fundeni zarnesti	1	Fundeni	2738	45.29141	26.88028	339
+fundenii	1	Fundeni	2769	44.38333	26.35	374
+fundi	1	Fondi	1469	41.35787	13.42718	460
+fundia	1	Fondi	1469	41.35787	13.42718	460
+fundiaria e habitat	2	Imobiliária Fundiária e Habitat	706	16.75279	-22.94434	281
+fundicion de tinyahuarco	1	Tinyahuarco	2509	-10.76771	-76.27523	371
+fundicion quinta manzana	2	La Fundición (Quinta Manzana)	2294	19.45528	-100.30361	324
+fundiun	1	Foundiougne	3204	14.12272	-16.46916	383
+fundo	2	Passo Fundo	380	-28.26278	-52.40667	533
+	2	Riacho Fundo	383	-15.88378	-48.01634	460
+	2	Poço Fundo	378	-21.78083	-45.965	421
+	2	Córrego Fundo	378	-20.44917	-45.555	379
+fundo ii	2	Riacho Fundo II	383	-15.8981	-48.04671	502
+fundong	0	Fundong	603	6.28	10.283	464
+fundu moldovei	0	Fundu Moldovei	2734	47.53333	25.4	362
+fundu negrei	1	Oşeşti	2736	46.76667	27.46667	350
+fundu racaciuni	0	Fundu Răcăciuni	2749	46.35864	26.88987	328
+fundul moldovei	1	Fundu Moldovei	2734	47.53333	25.4	362
+fundule	1	Fundulea	2769	44.46667	26.51667	382
+fundulea	0	Fundulea	2769	44.46667	26.51667	382
+fundulele	1	Fundulea	2769	44.46667	26.51667	382
+fundura	0	Fundura	710	15.16816	-23.69578	303
+fundy albert	0	Fundy Albert	477	45.80271	-64.65977	379
+fundy bay	0	Fundy Bay	477	44.741	-66.76041	307
+fundy heights	0	Fundy Heights	477	45.25171	-66.07227	337
+fundy shores	0	Fundy Shores	477	45.16663	-66.39178	331
+fundy st martins	0	Fundy-St. Martins	477	45.40777	-65.43908	372
+funegatoge	1	Funagatōge	1516	32.91667	132.83333	316
+funehiki	1	Funehikimachi-funehiki	1535	37.44722	140.5771	437
+funehikimachi funehiki	0	Funehikimachi-funehiki	1535	37.44722	140.5771	437
+funei	1	Puryŏng-ŭp	1666	42.06224	129.70457	469
+funes	0	Funes	119	-32.91568	-60.80995	417
+	0	Funes	650	1.00075	-77.44918	340
+	0	Funes	958	42.31562	-1.80017	338
+	2	Deán Funes	128	-30.42498	-64.35274	430
+funes villnoess	0	Funes - Villnoess	1468	46.64282	11.67828	338
+funfhaus	0	Fünfhaus	142	48.19596	16.3183	458
+funfkirchen	1	Pécs	1283	46.07617	18.22814	516
+funfstetten	0	Fünfstetten	747	48.83215	10.7654	314
+fung san khi	1	Fengshan	3554	22.62659	120.36126	555
+fung sun chuen	2	Nam Fung Sun Chuen	1209	22.28247	114.21475	384
+fung tak estate	0	Fung Tak Estate	1205	22.34432	114.20087	408
+fung wah estate	0	Fung Wah Estate	1209	22.26079	114.23137	352
+fungurume	0	Fungurume	499	-10.61771	26.32107	470
+funhai	1	Heunghae	1670	36.10945	129.34517	456
+funil	1	Funilândia	378	-19.3675	-44.05611	367
+funilandia	0	Funilândia	378	-19.3675	-44.05611	367
+funin de rosu andesu	1	Junín de los Andes	123	-39.94931	-71.07543	403
+funing	0	Funing	627	39.88405	119.2361	100
+	1	Songcheng	626	26.88194	120.00111	522
+	1	Xinhua	610	23.6431	105.65317	100	Wenshan Zhuangzu Miaozu Zizhizhou
+funing fu	1	Songcheng	626	26.88194	120.00111	522
+funkhouser hill	1	Morgantown	3624	37.2256	-86.6836	340
+funks mill	1	Strasburg	3619	38.98872	-78.35862	382
+funks mills	1	Strasburg	3619	38.98872	-78.35862	382
+funkstown	1	Strasburg	3619	38.98872	-78.35862	382
+funktown	1	Strasburg	3619	38.98872	-78.35862	382
+funny river	0	Funny River	3662	60.50194	-150.76222	305
+funsala	1	Funchal	2677	32.66568	-16.92547	502
+funsalis	1	Funchal	2677	32.66568	-16.92547	502
+funshal	1	Funchal	2677	32.66568	-16.92547	502
+funtana	0	Funtana	1241	45.17472	13.605	296
+funtane	1	Funtana	1241	45.17472	13.605	296
+funtas	1	Al Finţās	1690	29.17389	48.12111	436
+funtua	0	Funtua	2358	11.52351	7.31174	514
+funyam dzheba	1	Funyan Bīra	967	9.4025	42.3175	440
+funyan bira	0	Funyan Bīra	967	9.4025	42.3175	440
+funyan jeba	1	Funyan Bīra	967	9.4025	42.3175	440
+funyan jebe	1	Funyan Bīra	967	9.4025	42.3175	440
+funyula	0	Funyula	1592	0.27878	34.11869	356
+funza	0	Funza	641	4.71638	-74.21195	507
+funzi	0	Funzi	1565	-4.57887	39.43791	303
+fuo	1	Foshan	634	23.02677	113.13148	696
+fuond	1	Pfunds	149	46.96667	10.55	342
+fuori	2	Porto Fuori	1463	44.40557	12.25218	353
+	2	Colle di Fuori	1469	41.80091	12.80683	324
+fuorigrotta	0	Fuorigrotta	1461	40.83333	14.2	488
+fuorni	0	Fuorni	1461	40.64063	14.84925	310
+fuorto bragg	1	Fort Bragg	3636	35.139	-79.00603	447
+fuorto lewis	1	Joint Base Lewis McChord	3663	47.10787	-122.57694	404
+fupin	1	Doucun	621	34.74809	109.17968	100
+fuping	0	Fuping	624	30.77198	107.88003	375
+	0	Fuping	627	38.84999	114.19321	100
+	1	Doucun	621	34.74809	109.17968	100
+fuping xiang	1	Fuping	624	30.77198	107.88003	375
+fuqing	0	Fuqing	626	25.7294	119.37469	483
+fuqu	0	Fuqū‘	1502	31.36805	35.7022	100
+fuquay springs	1	Fuquay-Varina	3636	35.58432	-78.80001	438
+fuquay varina	0	Fuquay-Varina	3636	35.58432	-78.80001	438
+fuquene	0	Fúquene	641	5.40425	-73.7964	276
+fura	1	Mount Darwin	3863	-16.77251	31.58381	380
+	1	Fouras	1015	45.98839	-1.09336	362
+furabeshi	1	Honchō	1544	35.70129	139.98648	551
+furano	0	Furano	1551	43.35	142.38333	433
+	2	Shimo-furano	1551	43.35	142.38333	441
+	2	Kami-furano	1551	43.45556	142.46861	402
+	2	Naka-furano	1551	43.40278	142.4225	368
+furano cho	1	Furano	1551	43.35	142.38333	433
+furano machi	1	Furano	1551	43.35	142.38333	433
+furao	0	Furao	2555	17.03466	121.79689	337
+furato	0	Furato	1466	45.51468	8.88063	308
+furaydis	0	Furaydis	1335	32.59727	34.9527	413
+furban	1	Ferbane	1329	53.26944	-7.82694	307
+furcenii noi	0	Furcenii Noi	2770	45.81118	27.33954	317
+furci	0	Furci	1471	42.00746	14.58802	297
+furci siculo	0	Furci Siculo	1458	37.96159	15.37763	347
+furci siculu	1	Furci Siculo	1458	37.96159	15.37763	347
+furculesti	0	Furculești	2744	43.87202	25.14285	315
+furdenheim	0	Furdenheim	1018	48.61129	7.561	303
+furei bentosu	1	Fray Bentos	3668	-33.11651	-58.31067	442
+fureidis	1	Furaydis	1335	32.59727	34.9527	413
+furfeld	0	Fürfeld	749	49.77737	7.89264	319
+furiani	0	Furiani	1017	42.65847	9.41446	364
+furie	2	Castanea delle Furie	1458	38.26165	15.52178	328
+furik	2	Bayt Fūrīk	2669	32.17689	35.33541	401
+furjan	2	Al Furjan	7	25.02651	55.14565	412
+furjana	1	Floriana	2213	35.89583	14.50833	331
+furkrest	1	Fircrest	3663	47.23954	-122.51596	383
+furluk	1	Fârliug	2735	45.48833	21.84944	334
+furmanca	1	Furmanivka	3591	45.63562	29.2349	317
+furmaniuka	1	Furmanivka	3591	45.63562	29.2349	317
+furmanivka	0	Furmanivka	3591	45.63562	29.2349	317
+furmaniwka	1	Furmanivka	3591	45.63562	29.2349	317
+furmanka	1	Furmanivka	3591	45.63562	29.2349	317
+furmanov	0	Furmanov	2815	57.25417	41.11122	458
+furmanovka	1	Moyynkum	1715	44.28314	72.94369	404
+	1	Furmanivka	3591	45.63562	29.2349	317
+furmanow	1	Furmanov	2815	57.25417	41.11122	458
+furmanowka	1	Furmanivka	3591	45.63562	29.2349	317
+furmezen	1	Formigine	1463	44.57268	10.84737	454
+furmoj	1	Fermoy	1328	52.13583	-8.27583	382
+furmаnіvkа	1	Furmanivka	3591	45.63562	29.2349	317
+furna	1	Veurne	255	51.07316	2.66803	408
+furnace	1	Easton	3642	42.02454	-71.12866	437
+	2	Franklin Furnace	3627	38.626	-82.847	322
+furnace green	0	Furnace Green	1038	51.10742	-0.16889	383
+furnace hollow	1	Stafford	3641	41.98482	-72.28897	408
+furnace village	1	Easton	3642	42.02454	-71.12866	437
+furnari	0	Furnari	1458	38.10436	15.12358	329
+furnas	0	Furnas	2689	37.77567	-25.31035	321
+furnash	1	Furnas	2689	37.77567	-25.31035	321
+furndejl	1	Ferndale	3663	48.8465	-122.59101	411
+	1	Ferndale	3656	40.57624	-124.26394	314
+furnes	1	Veurne	255	51.07316	2.66803	408
+furness	2	Barrow in Furness	1038	54.11094	-3.22758	474
+	2	Dalton in Furness	1038	54.15796	-3.17977	389
+	2	Askam in Furness	1038	54.18718	-3.20467	352
+furnitz	0	Fürnitz	147	46.56188	13.81732	318
+furnovo ditaro	1	Fornovo di Taro	1463	44.69465	10.10178	348
+furns	1	Ferns	1329	52.58833	-6.49972	315
+furong	0	Furong	635	26.45	114.76667	100
+furong beilu	0	Furong Beilu	623	28.23707	112.98076	100
+furong qu	1	Dongtundu	623	28.18371	113.03209	100
+furore	0	Furore	1461	40.62061	14.54904	291
+furorentino amegino	1	Florentino Ameghino	114	-34.84405	-62.46701	396
+furqlus	1	Al Furqlus	3274	34.60638	37.08745	100
+furr city	1	Oakboro	3636	35.2257	-80.32895	328
+furrianum	1	Forano	1469	42.29768	12.59469	319
+furriyanah	1	Feriana	3432	34.94529	8.56789	488
+furse	2	Jane Furse	3845	-24.76021	29.86993	100
+fursi	1	Fursy	3606	49.8004	30.00065	363
+furstenau	0	Fürstenau	754	52.51667	7.6767	400
+furstenberg	0	Fürstenberg	753	53.18525	13.14554	383
+	0	Fürstenberg	748	47.68505	9.15632	336
+furstenberg havel	1	Fürstenberg	753	53.18525	13.14554	383
+furstenbruck	1	Kněžmost	731	50.48917	15.03829	337
+fursteneck	0	Fürsteneck	747	48.71667	13.46667	303
+fursteneich	1	Zabór	2580	51.95194	15.71676	298
+furstenfeld	0	Fürstenfeld	145	47.05	16.08333	382
+	1	Fürstenfeldbruck	747	48.17904	11.2547	453
+	2	Loipersdorf bei Fürstenfeld	145	47	16.1	287
+	2	Altenmarkt bei Fürstenfeld	145	47.06638	16.04785	279
+furstenfeldbruck	0	Fürstenfeldbruck	747	48.17904	11.2547	453
+furstenfelde	1	Boleszkowice	2585	52.72493	14.56901	312
+furstenhausen	0	Fürstenhausen	758	49.24075	6.86817	334
+furstenstein	0	Fürstenstein	747	48.71667	13.33333	354
+furstenwalde	0	Fürstenwalde	753	52.36067	14.06185	453
+furstenwalde spree	1	Fürstenwalde	753	52.36067	14.06185	453
+furstenzell	0	Fürstenzell	747	48.52163	13.31749	389
+fursy	0	Fursy	3606	49.8004	30.00065	363
+furszi	1	Fursy	3606	49.8004	30.00065	363
+furt	1	Furth im Wald	747	49.30955	12.84156	398
+furt an der tristing	1	Furth an der Triesting	143	47.97326	15.97326	246
+furt im vald	1	Furth im Wald	747	49.30955	12.84156	398
+furtei	0	Furtei	1457	39.56253	8.94773	320
+furth	0	Fürth	747	49.47593	10.98856	512
+	0	Fürth	746	49.65083	8.78472	405
+	0	Furth	747	48.40616	12.38121	351
+	1	Furth im Wald	747	49.30955	12.84156	398
+	1	Furth bei Göttweig	143	48.37385	15.61408	324
+	1	Furth an der Triesting	143	47.97326	15.97326	246
+furth an der triesting	0	Furth an der Triesting	143	47.97326	15.97326	246
+furth bei goettweig	0	Furth bei Göttweig	143	48.37385	15.61408	324
+furth bei gottweig	0	Furth bei Göttweig	143	48.37385	15.61408	324
+furth im wald	0	Furth im Wald	747	49.30955	12.84156	398
+furthen	0	Fürthen	749	50.78333	7.66667	311
+further ground	0	Further Ground	1693	19.34149	-81.19896	408
+furtunesti	0	Furtunești	2738	45.4594	26.3976	305
+furtunestii	1	Furtunești	2738	45.4594	26.3976	305
+furtvangen	1	Furtwangen	748	48.05156	8.20715	399
+furtvangen im shvarcvald	1	Furtwangen	748	48.05156	8.20715	399
+furtwangen	0	Furtwangen	748	48.05156	8.20715	399
+furtwangen im schwarzwald	1	Furtwangen	748	48.05156	8.20715	399
+furubira	0	Furubira	1551	43.27333	140.6375	352
+furubira cho	1	Furubira	1551	43.27333	140.6375	352
+furudate	0	Furudate	1552	40.52934	141.30553	100
+furudono	1	Takanuki	1535	37.09815	140.5442	368
+furukamappu	1	Yuzhno-Kurilsk	2857	44.02734	145.86146	389
+furukamapu	1	Yuzhno-Kurilsk	2857	44.02734	145.86146	389
+furukamaya	0	Furukamaya	1552	41.51132	140.96255	322
+furukawa	0	Furukawa	1553	38.57167	140.95556	488
+	0	Furukawa	1518	36.23333	137.18333	435
+	1	Fukushima	1535	37.75	140.46667	547
+	1	Furukawamen	1549	33.24253	129.6501	414
+furukawacho	1	Furukawa	1518	36.23333	137.18333	435
+	2	Shizunai-furukawachō	1551	42.33389	142.36694	435
+furukawamen	0	Furukawamen	1549	33.24253	129.6501	414
+furukuchi	0	Furukuchi	1514	38.73583	140.13833	362
+furulund	0	Furulund	2932	55.7738	13.09022	364
+	0	Furulund	2935	57.71667	12.13333	359
+furumaya	2	Sekichō-furumaya	1529	34.85	136.4	386
+furuya	1	Furuya-hongō	1525	35.90527	139.54034	338
+furuya hongo	0	Furuya-hongō	1525	35.90527	139.54034	338
+furze platt	0	Furze Platt	1038	51.53985	-0.73696	389
+furzedown	0	Furzedown	1038	51.42456	-0.14656	389
+fus	1	Fushun	631	41.88669	123.94363	615
+fus e krujs	1	Fushë-Krujë	81	41.47833	19.71778	425
+fusa	1	Fussa	1528	35.73667	139.32361	475
+fusagasuga	0	Fusagasugá	641	4.33646	-74.36378	495
+fusan	1	Busan	1681	35.10168	129.03004	652
+fusanj	1	Zindah Jān	17	34.34264	61.74675	402
+fusano	2	Castel Fusano	1469	41.74717	12.3119	321
+	2	Lido di Castel Fusano	1469	41.7155	12.31758	308
+fusano ostia antica	2	Acilia-Castel Fusano-Ostia Antica	1469	41.76337	12.33078	511
+fuscaldo	0	Fuscaldo	1456	39.41421	16.02839	304
+	2	Marina di Fuscaldo	1456	39.42418	16.00694	349
+fuschl	1	Fuschl am See	144	47.8	13.3	324
+fuschl am see	0	Fuschl am See	144	47.8	13.3	324
+fuseta	1	Fuzeta	2675	37.05429	-7.74699	397
+fusgenkhajm	1	Fußgönheim	749	49.46111	8.29222	339
+fusgjonkhajm	1	Fußgönheim	749	49.46111	8.29222	339
+fush e alijajt	1	Fushë-Çidhnë	73	41.76056	20.34111	100
+fush e krujes	1	Fushë-Krujë	81	41.47833	19.71778	425
+fush e lures	1	Fushë-Lurë	73	41.80611	20.23194	100
+fush kruja	1	Fushë-Krujë	81	41.47833	19.71778	425
+fush kuqe	1	Fushëkuqe	77	41.65028	19.62	100
+fush muhur	1	Fushë-Muhurr	73	41.67972	20.33139	100
+fusha ali	1	Fushë-Çidhnë	73	41.76056	20.34111	100
+fusha alijaj	1	Fushë-Çidhnë	73	41.76056	20.34111	100
+fusha e arezit	1	Fushë-Arrëz	78	42.06222	20.01667	339
+fusha e arresit	1	Fushë-Arrëz	78	42.06222	20.01667	339
+fusha e arrezit	1	Fushë-Arrëz	78	42.06222	20.01667	339
+fusha e arsit	1	Fushë-Arrëz	78	42.06222	20.01667	339
+fusha e kuge	1	Fushëkuqe	77	41.65028	19.62	100
+fusha e kuqe	1	Fushëkuqe	77	41.65028	19.62	100
+fusha e lures	1	Fushë-Lurë	73	41.80611	20.23194	100
+fusha lures	1	Fushë-Lurë	73	41.80611	20.23194	100
+fushaj	1	Fushë-Çidhnë	73	41.76056	20.34111	100
+	1	Fushë-Bulqizë	73	41.52194	20.28222	100
+fushan	1	Qingyang	622	37.49583	121.25806	482
+	1	Tiantan	620	35.96611	111.84167	100
+fushan qu	1	Qingyang	622	37.49583	121.25806	482
+fushan xian	1	Tiantan	620	35.96611	111.84167	100
+fushanah	1	Fouchana	3441	36.70048	10.1685	465
+fushanj	1	Zindah Jān	17	34.34264	61.74675	402
+fushe	2	Labinot-Fushë	74	41.14056	20.14611	100
+	2	Grudë-Fushë	78	42.16222	19.49667	100
+fushe alia	1	Fushë-Çidhnë	73	41.76056	20.34111	100
+fushe alie	1	Fushë-Çidhnë	73	41.76056	20.34111	100
+fushe alija	1	Fushë-Çidhnë	73	41.76056	20.34111	100
+fushe ares	1	Fushë-Arrëz	78	42.06222	20.01667	339
+fushe aresi	1	Fushë-Arrëz	78	42.06222	20.01667	339
+fushe arezi	1	Fushë-Arrëz	78	42.06222	20.01667	339
+fushe arezit	1	Fushë-Arrëz	78	42.06222	20.01667	339
+fushe arresi	1	Fushë-Arrëz	78	42.06222	20.01667	339
+fushe arrez	0	Fushë-Arrëz	78	42.06222	20.01667	339
+fushe arrezi	1	Fushë-Arrëz	78	42.06222	20.01667	339
+fushe bulqiza	1	Fushë-Bulqizë	73	41.52194	20.28222	100
+fushe bulqize	0	Fushë-Bulqizë	73	41.52194	20.28222	100
+fushe cidhen	1	Fushë-Çidhnë	73	41.76056	20.34111	100
+fushe cidhna	1	Fushë-Çidhnë	73	41.76056	20.34111	100
+fushe cidhne	0	Fushë-Çidhnë	73	41.76056	20.34111	100
+fushe e arrezit	1	Fushë-Arrëz	78	42.06222	20.01667	339
+fushe e krujes	1	Fushë-Krujë	81	41.47833	19.71778	425

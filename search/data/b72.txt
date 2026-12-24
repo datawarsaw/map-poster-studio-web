@@ -1,0 +1,1365 @@
+#9b12d0181f73
+cieneguilla	0	Cieneguilla	2507	-12.13333	-76.81667	100
+	1	Cieneguitas	2289	22.71437	-102.49399	345
+	1	Cieneguillas	2289	22.76062	-102.66286	322
+	1	La Cieneguita	2286	20.95159	-100.7911	310
+cieneguilla hacienda	1	Cieneguilla	2507	-12.13333	-76.81667	100
+cieneguillas	0	Cieneguillas	2289	22.76062	-102.66286	322
+	1	Cieneguilla	2292	24.05149	-104.05143	330
+cieneguita	1	Cieneguitas	2289	22.71437	-102.49399	345
+	1	La Cieneguita	2286	20.95159	-100.7911	310
+cieneguitas	0	Cieneguitas	2289	22.71437	-102.49399	345
+	1	Las Cieneguitas	2294	20.24716	-102.24448	313
+cieneguitla	1	Cieneguitas	2289	22.71437	-102.49399	345
+cieneguna	1	Cieneguitas	2289	22.71437	-102.49399	345
+cienfuegos	0	Cienfuegos	694	22.14681	-80.4481	527
+	2	Ciudad Camilo Cienfuegos	684	23.16076	-82.32798	495
+cienjka	1	Nagycenk	1287	47.60435	16.69732	327
+cienka	1	Nagycenk	1287	47.60435	16.69732	327
+ciepielow	0	Ciepielów	2572	51.24838	21.57475	289
+cieplice	1	Teplice	738	50.6404	13.82451	471
+cieplice slaskie zdroj	0	Cieplice Śląskie Zdrój	2582	50.86545	15.68367	418
+cieplowody	0	Ciepłowody	2582	50.67477	16.90871	308
+cierna voda	0	Čierna Voda	3177	48.12902	17.65145	315
+	2	Chorvátsky Grob - Čierna Voda	3181	48.2249	17.2324	390
+cierne	0	Čierne	3178	49.49361	18.81954	365
+cierne klacany	0	Čierne Kľačany	3179	48.3517	18.41827	307
+cierne nekyje	1	Čierna Voda	3177	48.12902	17.65145	315
+cierno	1	Čierne	3178	49.49361	18.81954	365
+cierny balog	0	Čierny Balog	3176	48.74722	19.65125	370
+cierny balok	1	Čierny Balog	3176	48.74722	19.65125	370
+cierny blh	1	Čierny Balog	3176	48.74722	19.65125	370
+cierny dunajec	1	Czarny Dunajec	2574	49.43663	19.85161	356
+ciers dabzac	2	Saint-Ciers-d'Abzac	1015	45.03136	-0.2783	308
+ciers sur gironde	2	Saint-Ciers-sur-Gironde	1015	45.29097	-0.61075	353
+ciervana	1	Zierbena	960	43.35	-3.08333	397
+ciervana abanto	1	Zierbena	960	43.35	-3.08333	397
+ciervo	1	El Ciervo	2283	20.61809	-99.87238	313
+	2	Villar de Ciervo	959	40.73772	-6.7385	256
+ciervo petiso	0	Ciervo Petiso	121	-26.58016	-59.63006	303
+ciervo petizo	1	Ciervo Petiso	121	-26.58016	-59.63006	303
+ciesanova	1	Poggio di Chiesanuova	3189	43.90451	12.42142	298
+ciesis	1	Cēsis	1836	57.31188	25.27456	418
+cieszanow	0	Cieszanów	2573	50.24564	23.13163	329
+cieszkow	0	Cieszków	2582	51.63104	17.35726	326
+cieszyn	0	Cieszyn	2579	49.75133	18.63213	455
+cieu cauk	1	Jiaozuo	619	35.23925	113.23914	594
+cieu tung	1	Zhaotong	610	27.31667	103.71667	590
+cieza	0	Cieza	950	38.23998	-1.41987	454
+ciezar	1	Ziesar	753	52.26616	12.28997	346
+ciezkowice	0	Ciężkowice	2574	49.78575	20.97324	338
+cif	1	Chifeng	636	42.26833	118.96361	554
+cifala diana	1	Cefalà Diana	1458	37.91565	13.46325	281
+cifalu	1	Cefalù	1458	38.03856	14.02285	407
+cifci	2	Fier-Çifçi	79	40.71667	19.56667	449
+cifer	0	Cífer	3177	48.3175	17.48987	369
+cifitburgaz	1	Bağcılar	3503	41.03903	28.85671	587
+ciflik ljubin	1	Ljubin	2028	42.00139	21.30917	309
+ciflik struma	1	Strum	79	40.75111	19.7375	100
+ciftburgaz	1	Bağcılar	3503	41.03903	28.85671	587
+ciftehan	0	Çiftehan	3475	37.51233	34.76953	100
+cifteler	0	Çifteler	3501	39.38306	31.03917	401
+cifteler kasabasi	1	Çifteler	3501	39.38306	31.03917	401
+ciftepinar	0	Çiftepınar	3451	39.54724	44.08178	368
+	0	Çiftepınar	3484	36.71344	34.34551	305
+ciftesu	1	Çaykara	3508	40.74267	40.23175	416
+cifti	1	Civita	1456	39.82804	16.31337	296
+ciftlik	0	Çiftlik	3497	39.78558	40.64152	100	Aşkale İlçesi
+	0	Çiftlik	3475	38.1758	34.48535	100
+	0	Çiftlik	3497	40.07234	42.25617	100	Horasan İlçesi
+	1	Kelkit	3520	40.12682	39.43424	438
+	1	Çiftlikköy	3516	40.66028	29.32361	376
+	1	Sulusaray	3499	39.99389	36.08404	361
+	1	Çiftlikköyü	3482	37.17427	42.4197	327
+	1	Çiftlikköy	3451	39.57499	44.21883	316
+	1	Çamlıbel	3499	40.08639	36.47722	100
+ciftlik koyu	1	Çamlıbel	3499	40.08639	36.47722	100
+ciftlikkoey	0	Çiftlikköy	3516	40.66028	29.32361	376
+	0	Çiftlikköy	3451	39.57499	44.21883	316
+ciftlikkoeyue	0	Çiftlikköyü	3482	37.17427	42.4197	327
+ciftlikkoy	0	Çiftlikköy	3516	40.66028	29.32361	376
+	0	Çiftlikköy	3451	39.57499	44.21883	316
+	1	Çiftlikköyü	3482	37.17427	42.4197	327
+	1	Başaran	3477	37.86167	28.54361	307
+	1	Çiftlik	3497	40.07234	42.25617	100	Horasan İlçesi
+ciftlikkoyu	0	Çiftlikköyü	3482	37.17427	42.4197	327
+	1	Başaran	3477	37.86167	28.54361	307
+cifuentes	0	Cifuentes	687	22.6493	-80.04935	460
+	0	Cifuentes	951	40.78622	-2.62245	331
+cig	1	Craig	3659	40.51525	-107.54645	395
+cigales	0	Cigales	959	41.7578	-4.69848	354
+cigand	0	Cigánd	1271	48.25561	21.89195	351
+cigaras	0	Cigaras	2557	14.2266	121.4298	344
+cigasakis	1	Chigasaki	1509	35.33638	139.40434	539
+cigdamlu	1	Azatavan	83	39.98608	44.50568	348
+cigdemlik	1	Akdağ	3519	40.71235	35.97605	100
+cigel	0	Cigeľ	3180	48.71382	18.63997	311
+cigeulis	0	Cigeulis	1322	-6.5876	105.6924	100
+cigil	0	Çiğil	3458	37.47923	33.31805	100
+cigir	0	Çığır	3482	37.15869	41.74107	330
+cigli	0	Çiğli	3454	38.49645	27.07029	533
+	0	Çığlı	3449	37.3229	43.37482	326
+	1	Küçükçiğli	3454	38.502	27.053	404
+	1	Andaç	3482	37.35537	43.26243	304
+cigliano	0	Cigliano	1467	45.30804	8.02316	359
+ciglie	0	Cigliè	1467	44.43653	7.92654	178
+	2	Rocca Cigliè	1467	44.44523	7.95094	185
+cigna monteto	1	Swan Hill	156	-35.33781	143.5544	406
+cignone	2	Corte de' Cortesi con Cignone	1466	45.27317	10.00787	300
+cigognola	0	Cigognola	1466	45.03276	9.24486	235
+cigole	0	Cigole	1466	45.3076	10.18977	319
+cigudosa	0	Cigudosa	959	41.93333	-2.05	181
+cigugur	0	Cigugur	1297	-7.6347	108.4203	100
+cigung	1	Zigong	614	29.34162	104.77689	610
+cigunuela	0	Ciguñuela	959	41.64064	-4.85688	261
+cih	1	Changzhi	620	36.18389	113.10528	608	Changzhi Shi
+cihadiye	0	Cihadiye	3453	37.05079	35.56291	328
+cihanbeyli	0	Cihanbeyli	3458	38.66072	32.92437	414
+cihaurbeuti	0	Cihaurbeuti	1297	-7.2234	108.2011	100
+cihita	1	Quihita	111	-15.38022	13.96436	100
+cihtong	1	Citong	3551	23.75751	120.49965	440
+cihuahua	1	Chihuahua	2290	28.63528	-106.08889	597
+cihuahuo	1	Chihuahua	2290	28.63528	-106.08889	597
+cihualtepec	2	San Felipe Cihualtepec	2275	17.47763	-95.36767	332
+cihuatehuahcan	1	Santa Ana	3255	13.98827	-89.55685	525
+cihuatlan	0	Cihuatlán	2288	19.2366	-104.56512	460
+cihuela	0	Cihuela	959	41.40721	-1.99989	195
+cihuri	0	Cihuri	961	42.56499	-2.92287	226
+cii	1	Aydın	3477	37.84501	27.83963	521
+ciinadiiovo	1	Chynadiyovo	3599	48.48666	22.83368	383
+ciinenii mici	1	Câinenii Mici	2742	45.48333	24.3	344
+ciisia	1	Horodnye	3591	45.89203	28.84946	371
+cij	1	Cobija	348	-11.02671	-68.76918	442
+cijeungjing	0	Cijeungjing	1297	-7.3323	108.4145	100
+cijnanz	1	Jinan	622	36.66833	116.99722	692
+cijuela	0	Cijuela	947	37.198	-3.81174	329
+cijulang	0	Cijulang	1297	-7.7273	108.4733	100
+cikaga	1	Chicago	3633	41.85003	-87.65005	643
+cikago	1	Chicago	3633	41.85003	-87.65005	643
+cikai	0	Cikai	610	27.76344	98.71105	100
+cikajang	0	Cikajang	1297	-7.3578	107.8086	100
+cikal	1	Sīrkāzhi	1363	11.23725	79.73585	454
+cikalong	0	Cikalong	1297	-7.7623	108.1727	100
+cikampek	0	Cikampek	1297	-6.41972	107.45583	510
+cikaqo	1	Chicago	3633	41.85003	-87.65005	643
+cikarang	0	Cikarang	1297	-6.26111	107.15278	503
+cikatomas	0	Cikatomas	1297	-7.6209	108.2583	100
+cikcilli	0	Cikcilli	3450	36.55403	32.02962	433
+cike	1	Xunke	638	49.56315	128.47124	100
+cikelet	0	Cikelet	1297	-7.6117	107.6771	100
+cikeusik	0	Cikeusik	1322	-6.7282	105.872	100
+cikharehck	1	Tikhoretsk	2821	45.85307	40.11874	481
+cikhisdziri	1	Tsikhisdziri	1049	41.76659	41.75517	318
+cikhvin	1	Tikhvin	2826	59.63924	33.52555	479
+cikijing	0	Cikijing	1297	-7.0163	108.3665	100
+cikinagi	1	Evren	3478	39.02402	33.80626	100
+ciklajus	1	Chiclayo	2501	-6.77008	-79.85495	578
+cikles	1	Sigless	146	47.77533	16.39503	307
+ciklova romana	1	Ciclova-Română	2735	45.01361	21.71917	325
+cikma	1	Koz’modem’yansk	2787	56.33209	46.5606	436
+cikoana	1	Chicoana	134	-25.10502	-65.53473	373
+cikola	1	Chikola	2797	43.19536	43.92043	385
+cikolasziget	1	Dunasziget	1287	47.94027	17.35266	317
+cikoneng	0	Cikoneng	1297	-7.3118	108.271	100
+cikupa	0	Cikupa	1297	-6.23639	106.50833	524
+cikweena	1	Chicoana	134	-25.10502	-65.53473	373
+cil axa	1	Al Jawādīyah	3272	36.9866	41.82015	100
+cilacap	0	Cilacap	1295	-7.72639	109.00944	541
+cilaos	0	Cilaos	2732	-21.13641	55.47187	379
+cilava	1	Chilaw	1776	7.57583	79.79528	439
+cilavas	1	Chilaw	1776	7.57583	79.79528	439
+cilavegna	0	Cilavegna	1466	45.31067	8.74469	375
+cilawu	0	Cilawu	1297	-7.2779	107.9203	100
+cilburg	1	Tilburg	2412	51.55551	5.0913	535
+cildir	0	Çıldır	3517	41.12525	43.13645	100
+cilegon	0	Cilegon	1322	-6.0144	106.0542	567
+cilegong	0	Cilegong	1322	-6.5485	105.9988	100
+cilegongastai	1	Cilegong	1322	-6.5485	105.9988	100
+cilento	2	Ogliastro Cilento	1461	40.35113	15.04638	323
+	2	Prignano Cilento	1461	40.33335	15.06739	297
+	2	Monteforte Cilento	1461	40.36481	15.19486	272
+	2	San Mauro Cilento	1461	40.22628	15.04476	260
+	2	Sessa Cilento	1461	40.2592	15.07576	257
+	2	Stella Cilento	1461	40.2318	15.09286	256
+	2	Castelnuovo Cilento	1461	40.21846	15.17802	242
+	2	Laureana Cilento	1461	40.3011	15.03876	227
+ciles santjagas	1	Santiago	588	-33.45694	-70.64827	698
+cilesitas	1	Chilecito	129	-29.16163	-67.49934	463
+cilesito	1	Chilecito	129	-29.16163	-67.49934	463
+cileungsi	0	Cileungsi	1297	-6.39472	106.95917	546
+cileungsir	1	Cileungsi	1297	-6.39472	106.95917	546
+cileunyi	0	Cileunyi	1297	-6.93889	107.75278	505
+cilgeti	1	Kilgetty	1037	51.73203	-4.71983	330
+cili	0	Cili	623	29.42646	111.13061	100
+cili xian	1	Cili	623	29.42646	111.13061	100
+cilibia	0	Cilibia	2738	45.06667	27.06667	328
+cilic	1	Zielitz	752	52.28958	11.67572	334
+cilieni	0	Cilieni	2733	43.9	24.61667	355
+cilimli	0	Çilimli	3510	40.89361	31.04917	100
+cilinne	1	Tselinnoye	3586	45.90633	34.18063	296
+cilinograd	1	Astana	1722	51.1801	71.44598	649
+ciliza	1	Kilis	3491	36.71611	37.115	505
+cilizska radvan	0	Čilizská Radvaň	3177	47.83447	17.69614	311
+cilkoru	1	Gökdere	3499	40.47292	36.7525	100
+cill airne	1	Killarney	1328	52.0598	-9.50858	416
+cill bheagain	1	Kilbeggan	1329	53.36944	-7.50333	311
+cill bhearchain	1	Kilbarchan	1039	55.8362	-4.55356	356
+cill chainnigh	1	Kilkenny	1329	52.65417	-7.25222	433
+cill chaoi	1	Kilkee	1328	52.67976	-9.64344	309
+cill chaoil	1	Kilkeel	1040	54.06196	-6.00308	381
+cill choca	1	Kilcock	1329	53.40222	-6.67083	374
+cill chomhaid	1	Kilquade	1329	53.09743	-6.08411	417
+cill chomhghaill	1	Kilcoole	1329	53.10278	-6.065	363
+cill chuillinn	1	Kilcullen	1329	53.13028	-6.74444	357
+cill dalua	1	Killaloe	1328	52.80667	-8.44361	317
+cill dara	1	Kildare	1329	53.15611	-6.91444	394
+cill dheaglain	1	Ashbourne	1329	53.51163	-6.39821	410
+cill droichid	1	Celbridge	1329	53.34165	-6.54419	431
+cill easra	1	Killester	1329	53.37322	-6.20431	371
+cill fhinnean	1	Kilwinning	1039	55.65333	-4.70666	421
+cill fhionntain	1	Sutton	1329	53.38947	-6.11059	376
+cill liucainne	1	Killucan	1329	53.51439	-7.14194	314
+cill maintain	1	Wicklow	1329	52.975	-6.04944	411
+cill maintainn	1	Wicklow	1329	52.975	-6.04944	411
+cill manntein	1	Wicklow	1329	52.975	-6.04944	411
+cill mantan	1	Wicklow	1329	52.975	-6.04944	411
+cill mhanntain	1	Wicklow	1329	52.975	-6.04944	411
+cill mhantain	1	Wicklow	1329	52.975	-6.04944	411
+cill mhearnag	1	Kilmarnock	1039	55.61171	-4.49581	467
+cill mhearnaig	1	Kilmarnock	1039	55.61171	-4.49581	467
+cill mocheallog	1	Kilmallock	1328	52.4	-8.57722	323
+cill mocheanog	1	Kilmacanoge	1329	53.16722	-6.13361	302
+cill na homnai	1	Killumney	1328	51.87243	-8.64781	306
+cill o laoch	1	Killyleagh	1040	54.40135	-5.648	342
+cill orglan	1	Killorglin	1328	52.1	-9.78333	334
+cill pheadair	1	Kilpedder	1329	53.10917	-6.10667	311
+cill ria	1	Kilrea	1040	54.95091	-6.55695	321
+cill rimhinn	1	Saint Andrews	1039	56.33871	-2.79902	427
+cill rois	1	Kilrush	1328	52.64011	-9.48509	344
+cill saidhe	1	Kilsyth	1039	55.97596	-4.05916	399
+cill uird	1	Kilworth	1328	52.17639	-8.24417	303
+cillan	0	Cillán	959	40.70675	-4.98135	215
+	1	Chillán	583	-36.60664	-72.10344	518
+cille bhraonaidh	1	Kilbirnie	1039	55.75082	-4.68791	388
+cille bhrighde an ear	1	East Kilbride	1039	55.76412	-4.17669	488
+cille bhrighde an iar	1	West Kilbride	1039	55.69004	-4.85771	368
+cille chonaill	1	Kirkconnel	1039	55.38561	-3.99836	332
+cille chreagain	1	Kilcreggan	1039	55.9846	-4.821	311
+cille chuithbeirt	1	Kirkcudbright	1039	54.8383	-4.04908	353
+cille mhara	1	Kilmaurs	1039	55.63801	-4.5273	345
+cille mhearnaig	1	Kilmarnock	1039	55.61171	-4.49581	467
+cille phadraig	1	Old Kilpatrick	1039	55.92241	-4.45567	369
+cille phadraig ur	1	Bearsden	1039	55.91536	-4.33279	445
+cille pheadair	1	Houston	1039	55.86859	-4.55201	381
+cilleros	0	Cilleros	948	40.11486	-6.79256	330
+cilleros de la bastida	0	Cilleros de la Bastida	959	40.57614	-6.06094	165
+cilleruelo	1	Cilleruelo de Arriba	959	41.90487	-3.66102	189
+cilleruelo de abajo	0	Cilleruelo de Abajo	959	41.88405	-3.79723	247
+cilleruelo de arriba	0	Cilleruelo de Arriba	959	41.90487	-3.66102	189
+cilleruelo de san mames	0	Cilleruelo de San Mamés	959	41.4322	-3.56614	174
+cillerus	1	Cilleros	948	40.11486	-6.79256	330
+cillie	0	Cillie	3849	-28.73997	20.58895	337
+cillingtal	1	Zillingtal	146	47.81442	16.40928	303
+cilmi	1	Çilimli	3510	40.89361	31.04917	100
+cilna	1	Tsil’na	2807	54.59533	48.1414	362
+cilnic	1	Câlnic	2741	45.88333	23.66667	347
+	1	Câlnic	2735	45.33844	21.85754	323
+cilnicu	1	Câlnic	2766	44.95	23.08333	277
+cilpach	1	Sitpach	2278	21.02809	-89.51982	322
+cilpes	1	Silves	2675	37.18921	-8.43822	404
+ciltendorf	1	Ziltendorf	753	52.20608	14.62411	322
+cilvana	1	Eminbey	3517	41.54755	42.78199	216
+cim	0	CIM	1183	11.86068	-15.57808	388
+	0	Cim	234	43.35401	17.78045	360
+	1	Cimitarra	645	6.31419	-73.94968	471
+cima	1	Tīlīlī	971	10.85	37.01667	431
+	2	Curral de Cima	359	-6.71694	-35.26944	372
+	2	Aveiras de Cima	2672	39.13796	-8.89932	367
+	2	Aguada de Cima	2685	40.52291	-8.427	364
+	2	Hortelã de Cima	706	16.7539	-22.94035	311
+	2	Garça de Cima	709	17.114	-25.165	306
+	2	San Biagio della Cima	1465	43.81784	7.65133	297
+cima del sol	2	Cima del Sol (Fraccionamiento Cima del Sol)	2288	20.46889	-103.41722	336
+cima del sol fraccionamiento cima del sol	0	Cima del Sol (Fraccionamiento Cima del Sol)	2288	20.46889	-103.41722	336
+cimadolmo	0	Cimadolmo	1462	45.78524	12.3651	318
+cimahi	0	Cimahi	1297	-6.87222	107.5425	576
+cimahi kutha	1	Cimahi	1297	-6.87222	107.5425	576
+cimanes de la vega	0	Cimanes de la Vega	959	42.11646	-5.59851	280
+cimanes del tejar	0	Cimanes del Tejar	959	42.61789	-5.80506	295
+cimanggu	0	Cimanggu	1295	-7.3524	108.8402	100
+cimaragas	0	Cimaragas	1297	-7.372	108.4629	100
+cimarre	1	Himarë	70	40.10167	19.74472	366
+cimarron	0	Cimarron	3623	37.80669	-100.3482	336
+	1	Boise City	3638	36.72947	-102.51324	306
+cimarron hills	0	Cimarron Hills	3659	38.85861	-104.69886	391
+cimasham	1	Tsimasham	427	27.0989	89.53604	346
+cimbala	1	Izvoru Berheciului	2749	46.58333	27.21667	323
+cimbaliv jar	1	Tsymbaliv Yar	3611	50.39527	30.52403	340
+cimballa	0	Cimballa	956	41.10118	-1.77352	216
+cimbalov jar	1	Tsymbaliv Yar	3611	50.39527	30.52403	340
+cimbas	1	Chimbas	122	-31.49313	-68.53263	487
+cimbeo	1	Tsimbeo	1641	-12.20583	44.46472	410
+cimbergo	0	Cimbergo	1466	46.0241	10.36566	274
+cimbote	1	Chimbote	2494	-9.07508	-78.59373	550
+cimboto	1	Chimbote	2494	-9.07508	-78.59373	550
+cimbrishamn	1	Simrishamn	2932	55.55653	14.35037	383
+cimbro	0	Cimbro	1466	45.7357	8.7205	302
+cimbrorum portus	1	Simrishamn	2932	55.55653	14.35037	383
+cime belle	1	Aime	1020	45.55559	6.65042	355
+cimego	0	Cimego	1468	45.9119	10.61337	259
+cimelice	0	Čimelice	736	49.46557	14.06922	302
+cimelitz	1	Čimelice	736	49.46557	14.06922	302
+cimen	2	Yeşil Çimen	3451	39.24358	42.88321	316
+cimena	2	San Raffaele Cimena	1467	45.14665	7.84932	345
+cimerak	0	Cimerak	1297	-7.7507	108.4399	100
+cimerbude	1	Svetlyy	2795	54.67501	20.13473	434
+cimern ob rotvajl	1	Zimmern ob Rottweil	748	48.1666	8.59436	378
+cimetsgauzen	1	Ziemetshausen	747	48.29244	10.53503	349
+cimetskhauzen	1	Ziemetshausen	747	48.29244	10.53503	349
+cimiano	2	Parco Lambro - Cimiano	1466	45.49758	9.25237	399
+cimice	0	Čimice	737	50.13757	14.43279	382
+cimiez	0	Cimiez	1026	43.72045	7.27872	378
+cimin	1	Uzumlu	3494	39.70947	39.70015	460
+cimina	0	Ciminà	1456	38.24618	16.14023	271
+ciminna	0	Ciminna	1458	37.89765	13.55966	353
+cimino	2	Soriano nel Cimino	1469	42.4182	12.23414	375
+	2	San Martino al Cimino	1469	42.36978	12.12515	337
+cimislia	0	Cimişlia	1926	46.52629	28.7649	410
+cimitarra	0	Cimitarra	645	6.31419	-73.94968	471
+cimitile	0	Cimitile	1461	40.94231	14.52558	385
+cimkand	1	Shymkent	1719	42.30988	69.60042	608
+cimkavichy	1	Timkovichi	456	53.07097	26.99001	312
+cimkavicy	1	Timkovichi	456	53.07097	26.99001	312
+cimkent	1	Shymkent	1719	42.30988	69.60042	608
+cimljansk	1	Tsimlyansk	2786	47.64801	42.09345	419
+cimmern ob rotvajl	1	Zimmern ob Rottweil	748	48.1666	8.59436	378
+cimolais	0	Cimolais	1464	46.289	12.43792	256
+cimon	1	Chiomonte	1467	45.11909	6.9842	290
+cimone	2	Tonezza del Cimone	1462	45.85889	11.34592	221
+cimoneri	0	Cimoneri	1468	45.98426	11.07155	171
+cimpani de pomezeu	1	Câmpani de Pomezeu	2765	46.80039	22.31785	342
+cimpanii de jos	1	Câmpani	2765	46.51415	22.52186	301
+cimpanii de sus	1	Câmpani	2765	46.51415	22.52186	301
+cimpeni	1	Câmpeni	2741	46.36667	23.05	390
+	1	Secuieni	2749	46.65	27.1	364
+cimpia turzii	1	Câmpia Turzii	2762	46.55	23.88333	442
+cimpina	1	Câmpina	2772	45.12619	25.73496	462
+cimpineanca	1	Câmpineanca	2759	45.71166	27.12832	334
+cimpulung la tisa	1	Câmpulung la Tisa	2771	47.98651	23.77263	340
+cimpulung moldovenesc	1	Câmpulung Moldovenesc	2734	47.53333	25.56667	430
+cimpurelu	1	Câmpurelu	2737	44.23392	26.18719	319
+cimpuri de jos	1	Câmpurile de Jos	2759	46.01667	26.78333	330
+cimpurile de jos	1	Câmpurile de Jos	2759	46.01667	26.78333	330
+cimsacuj	1	Tsim Sha Tsui	1207	22.3	114.16667	439
+cin	1	Carroll	3648	42.06582	-94.86693	400
+cin e osten	1	Osteno	1466	46.00668	9.08385	275
+cina	2	Kampung Padang Cina	2299	5.43809	100.57905	335
+cinadijovo	1	Chynadiyovo	3599	48.48666	22.83368	383
+cinadiyovo	1	Chynadiyovo	3599	48.48666	22.83368	383
+cinaglio	0	Cinaglio	1467	44.97525	8.10003	248
+cinaloa	1	Sinaloa de Leyva	2291	25.82248	-108.22275	372
+cinandali	1	Ts’inandali	1056	41.89315	45.57129	343
+cinanum	1	Jinan	622	36.66833	116.99722	692
+cinar	0	Çınar	3459	37.72226	40.40696	100
+	1	Chinār	25	32.01583	65.10721	100
+cinaralti	0	Çınaraltı	3465	37.3851	40.86039	313
+cinarcik	0	Çınarcık	3516	40.64538	29.1245	388
+cinarkoey	0	Çınarköy	3459	37.63404	40.10187	304
+cinarkoy	0	Çınarköy	3459	37.63404	40.10187	304
+cinarli	0	Çinarlı	215	41.46965	46.91582	381
+	0	Çınarlı	3467	40.05325	26.38972	326
+	1	Chinarli	208	40.77542	46.11252	386
+cinarlik	0	Çınarlık	3518	41.24139	36.55028	320
+cinat	1	Cirat	949	40.05	-0.45	250
+cinatamaho	1	Büyük Kardeş	3465	37.27183	41.03436	303
+cinatamiho	1	Büyük Kardeş	3465	37.27183	41.03436	303
+cinaz	1	Chinoz	3694	40.93633	68.76128	437
+cinca	2	Belver de Cinca	956	41.69272	0.17827	314
+	2	Alcolea de Cinca	956	41.71944	0.11716	310
+	2	Albalate de Cinca	956	41.72521	0.15244	308
+cinca alta	1	Chincha Alta	2512	-13.40985	-76.13235	518
+cincau	1	Chunkiv	3609	48.59251	25.81858	315
+cincelejo	1	Sincelejo	662	9.3045	-75.3905	544
+cinchapa	1	Cuichapa	2271	18.7715	-96.8689	350
+cinchzhou	1	Qinzhou	633	21.98247	108.65061	611
+	1	Qingzhou	622	36.69667	118.47972	537
+cincinnati	0	Cincinnati	3627	39.12711	-84.51439	549
+cincinnati junction	1	Austell	3632	33.81261	-84.63438	385
+cincinnatopolis	1	Cincinnati	3627	39.12711	-84.51439	549
+cincinnatus	0	Cincinnatus	3645	42.54229	-75.89575	303
+cincjuan	1	Qingquan	625	30.45113	115.25593	488
+cinco	2	Cuauhtémoc (Campo Cinco)	2287	27.43333	-110.01667	342
+	2	Poblado Cinco	2271	17.27313	-94.55121	313
+	2	Plan de Ayala (Campo Cinco)	2291	25.7691	-109.04121	312
+cinco de febrero	0	Cinco de Febrero	2292	24.07649	-104.50369	306
+cinco de junio	1	Uimbí	874	0.95798	-78.77188	100
+cinco de mayo	0	Cinco de Mayo	2292	24.101	-104.57293	335
+	0	Cinco de Mayo	2291	25.84981	-108.959	334
+	0	Cinco de Mayo	2272	20.13167	-97.63	328
+	1	Xochiapulco	2272	19.8211	-97.65947	303
+cinco de outubro	1	Xá Muteba	94	-9.52337	17.80839	100
+cinco doutubro	1	Xá Muteba	94	-9.52337	17.80839	100
+cinco olivas	0	Cinco Olivas	956	41.33966	-0.37116	212
+cinco pinos	0	Cinco Pinos	2394	13.22956	-86.86808	290
+cinco ranch	0	Cinco Ranch	3618	29.73884	-95.758	426
+cinco saltos	0	Cinco Saltos	131	-38.82225	-68.06293	442
+cinco vargens	1	Piritiba	369	-11.73028	-40.55528	440
+cincoenta e um	1	Governador Lindenberg	379	-19.25278	-40.46	405
+cincono	1	Chinchón	963	40.1402	-3.42267	375
+cincos	1	Sincos	2508	-11.89119	-75.38745	100
+cincovillas	0	Cincovillas	951	41.20501	-2.81834	169
+cinctorres	0	Cinctorres	949	40.58333	-0.21667	272
+cincu	0	Cincu	2743	45.91667	24.8	325
+cincuenta y siete	2	Ciudad Coahuila (Kilómetro Cincuenta y Siete)	2293	32.19556	-115.0025	375
+cincul	1	Cincu	2743	45.91667	24.8	325
+cinda	1	Manila	3630	35.88007	-90.16704	357
+cindao	1	Qingdao	622	36.06488	120.38042	686
+cinderford	0	Cinderford	1038	51.82421	-2.4987	411
+cindesti	1	Cândeşti	2740	47.93333	26.2	100
+	1	Cândeşti	2755	46.71667	26.58333	100
+cindesti dorohoi	1	Cândeşti	2740	47.93333	26.2	100
+cindesti vale	1	Cândeşti Vale	2747	45.08333	25.21667	100
+cindrof	1	Siegendorf im Burgenland	146	47.78098	16.54232	347
+cine	0	Çine	3477	37.61266	28.05912	433
+	1	Ciney	256	50.29449	5.10015	417
+cineto romano	0	Cineto Romano	1469	42.05014	12.9608	281
+cinewra	1	Geneva	558	46.20222	6.14569	530
+ciney	0	Ciney	256	50.29449	5.10015	417
+ciney achene	1	Achêne	256	50.26701	5.04539	305
+ciney leignon	1	Leignon	256	50.26861	5.11045	335
+ciney serinchamps	1	Serinchamps	256	50.23134	5.23018	320
+cinfaes	0	Cinfães	2681	41.07197	-8.08999	100
+cinfalva	1	Siegendorf im Burgenland	146	47.78098	16.54232	347
+cing huong do	1	Qinhuangdao	627	39.94104	119.58936	588
+cingdao	1	Qingdao	622	36.06488	120.38042	686
+cingia de botti	0	Cingia de' Botti	1466	45.08507	10.27548	291
+cingia debotti	1	Cingia de' Botti	1466	45.08507	10.27548	291
+cingife	1	Yavuzeli	3468	37.31772	37.56824	391
+cingola	1	Chingola	3858	-12.52897	27.88382	541
+cingoli	0	Cingoli	1472	43.37573	13.20787	354
+	2	Ponte Cingoli	1466	45.59751	10.10687	390
+cingoni	1	Tsingoni	3832	-12.78722	45.10278	388
+cingst	1	Zingst	750	54.43572	12.6888	351
+cinhojis	1	Chinhoyi	3866	-17.36667	30.2	496
+cinhuangdao	1	Qinhuangdao	627	39.94104	119.58936	588
+cinhuangdauo	1	Qinhuangdao	627	39.94104	119.58936	588
+ciniaco	1	Ciríaco	380	-28.34361	-51.87639	362
+cinigiano	0	Cinigiano	1470	42.89059	11.39196	282
+cinik	0	Çinik	3518	41.18994	36.46976	310
+cinisello	1	Cinisello Balsamo	1466	45.55823	9.21495	488
+cinisello balsamo	0	Cinisello Balsamo	1466	45.55823	9.21495	488
+cinisi	0	Cinisi	1458	38.16082	13.10099	407
+cinja	1	Jinja	3616	0.43902	33.20317	497
+cinka	1	Nagycenk	1287	47.60435	16.69732	327
+cinkanse	0	Cinkansé	260	11.11857	0.00993	430
+cinkasse	1	Sinkassé	3312	11.10389	0.00944	443
+cinkhuandao	1	Qinhuangdao	627	39.94104	119.58936	588
+cinkhuangdao	1	Qinhuangdao	627	39.94104	119.58936	588
+cinkota	0	Cinkota	1277	47.5219	19.22975	352
+cinnaminson	0	Cinnaminson	3637	39.99678	-74.99267	417
+cino	0	Cino	1466	46.15843	9.48534	257
+	1	Chino	3656	34.01223	-117.68894	493
+	1	Chino	1545	35.9944	138.15428	475
+cino hilsas	1	Chino	3656	34.01223	-117.68894	493
+cinpu	1	Qingpu	628	31.15394	121.11408	610
+cinq	2	Vingt Cinq	2244	-10.38803	56.61795	241
+cinq avenues	0	Cinq Avenues	1026	43.30375	5.39761	384
+cinq fonds	1	Authon-du-Perche	1019	48.19615	0.89189	311
+cinq mars	1	Cinq-Mars-la-Pile	1019	47.34638	0.45873	346
+cinq mars la pile	0	Cinq-Mars-la-Pile	1019	47.34638	0.45873	346
+cinquale	1	Capanne-Prato-Cinquale	1470	43.9972	10.15636	392
+cinquechiese	1	Pécs	1283	46.07617	18.22814	516
+cinquefrondi	0	Cinquefrondi	1456	38.41618	16.0842	378
+cinqueux	0	Cinqueux	1016	49.31739	2.52997	321
+cinquoteck	1	West Point	3619	37.53153	-76.79635	352
+cinsali	1	Chinsali	3851	-10.54142	32.08162	459
+cinshan	1	Qingshan	636	40.66306	109.88167	556
+	1	Qingshancun	622	36.15406	120.68323	335
+cinta	2	Freixo de Espada à Cinta	2676	41.09033	-6.80648	358
+cintalapa	0	Cintalapa	2274	16.92361	-91.36152	320
+	1	Cintalapa de Figueroa	2274	16.68393	-93.71814	463
+cintalapa de figueroa	0	Cintalapa de Figueroa	2274	16.68393	-93.71814	463
+cintano	0	Cintano	1467	45.42812	7.68827	212
+cintas	2	Poveda de las Cintas	959	41.04596	-5.26019	250
+cinte tesino	0	Cinte Tesino	1468	46.05726	11.61435	253
+cintegabelle	0	Cintegabelle	1027	43.31386	1.53146	340
+cintei	0	Cintei	2746	46.44434	21.56556	310
+cinti	1	Camargo	349	-20.64064	-65.20893	367
+cinto	1	Cinto Caomaggiore	1462	45.82758	12.78126	339
+cinto caomaggiore	0	Cinto Caomaggiore	1462	45.82758	12.78126	339
+cintolese	0	Cintolese	1470	43.84606	10.82644	342
+cintora la hoya de arriba	2	Hoya de Cintora (La Hoya de Arriba)	2286	20.36444	-101.20833	303
+cintra	0	Cintra	128	-32.30636	-62.65168	303
+	1	Sintra	2672	38.4757	-9.38833	442
+	1	Maracanã	363	-0.77071	-47.45176	441
+cintre	0	Cintré	1022	48.10569	-1.87153	321
+cintreium	1	Cintré	1022	48.10569	-1.87153	321
+cintron	2	Luis M. Cintron	2640	18.29968	-65.63849	342
+cintruenico	1	Cintruénigo	958	42.07937	-1.80458	383
+cintruenigo	0	Cintruénigo	958	42.07937	-1.80458	383
+cintsa mouth west	0	Cintsa Mouth West	3848	-32.84522	28.11598	332
+cintsa west	1	Cintsa Mouth West	3848	-32.84522	28.11598	332
+cinubani	1	Ts’inubani	1059	41.70138	45.01173	311
+cinui	1	Tsing Yi Town	1211	22.35	114.1	526
+cinujan	1	Qingyang	613	35.70976	107.64455	633
+cinujuan	1	Qingyuan	634	23.7	113.03333	624
+cinzano	0	Cinzano	1467	44.69307	7.92103	320	Provincia di Cuneo
+	0	Cinzano	1467	45.09528	7.92427	220	Torino
+cinzas	1	Jundiaí do Sul	376	-23.43667	-50.2475	352
+cio	1	Concepción	2710	-23.39985	-57.43236	468
+cio hai	1	Zhuhai	634	22.27694	113.56778	634
+cioara	1	Săliștea	2741	45.90744	23.39789	311
+	1	Năvodari	2744	43.74208	25.0941	310
+cioara deal	1	Săliștea	2741	45.90744	23.39789	311
+cioara doicesti	1	Bărăganul	2752	44.8	27.51667	355
+cioara murza	1	Nadrichne	3591	46.3703	29.10606	318
+cioate	1	Dumeşti	2736	46.85	27.28333	356
+ciobanu	0	Ciobanu	2760	44.71759	27.98698	354
+ciobanul	1	Ciobanu	2760	44.71759	27.98698	354
+cioc maidan	0	Cioc-Maidan	1910	46.36587	28.82059	334
+cioc meidan	1	Cioc-Maidan	1910	46.36587	28.82059	334
+ciocalteni	1	Ciocîlteni	1921	47.49432	28.60996	313
+ciocanari	0	Ciocănari	2747	44.6977	25.97717	312
+ciocanesti	0	Ciocăneşti	2747	44.6	25.85	373
+	0	Ciocăneşti	2769	44.2	27.06667	369
+	0	Ciocănești	2734	47.48107	25.27912	307
+	1	Cicănești	2761	45.24601	24.60526	271
+ciocani	0	Ciocani	2736	46.26044	27.55994	288
+ciocarlia	0	Ciocârlia	2760	44.1	28.28333	348
+	0	Ciocârlia	2768	44.8	26.66667	295
+ciocarlia de jos	1	Ciocârlia	2760	44.1	28.28333	348
+ciocarlia de sus	0	Ciocârlia de Sus	2760	44.11712	28.33402	309
+ciochina	0	Ciochina	2768	44.58333	27.06667	355
+ciochiut	1	Ciochiuța	2763	44.60306	23.11698	279
+ciochiuta	0	Ciochiuța	2763	44.60306	23.11698	279
+ciochiutu	1	Ciochiuța	2763	44.60306	23.11698	279
+ciocile	0	Ciocile	2752	44.81667	27.23333	349
+ciocilteni	0	Ciocîlteni	1921	47.49432	28.60996	313
+ciocirlia	1	Ciocârlia	2760	44.1	28.28333	348
+	1	Ciocârlia	2768	44.8	26.66667	295
+ciocirlia de jos	1	Ciocârlia	2760	44.1	28.28333	348
+ciocirlia de sus	1	Ciocârlia de Sus	2760	44.11712	28.33402	309
+ciofliceni	0	Ciofliceni	2764	44.68122	26.11923	309
+ciofranceni	1	Ciofrângeni	2761	45.08333	24.53333	342
+ciofrangeni	0	Ciofrângeni	2761	45.08333	24.53333	342
+ciofringeni	1	Ciofrângeni	2761	45.08333	24.53333	342
+ciohorani	0	Ciohorăni	2739	47.1352	26.68955	328
+ciolkovski	1	Tsiolkovskiy	2853	51.76872	128.12018	386
+ciolkovskii	1	Tsiolkovskiy	2853	51.76872	128.12018	386
+ciolkovskij	1	Tsiolkovskiy	2853	51.76872	128.12018	386
+ciolkowski	1	Tsiolkovskiy	2853	51.76872	128.12018	386
+ciolkowskij	1	Tsiolkovskiy	2853	51.76872	128.12018	386
+ciolpani	0	Ciolpani	2764	44.73333	26.08333	366
+ciomagesti	0	Ciomăgeşti	2761	44.83333	24.45	314
+ciomas	0	Ciomas	1322	-6.2173	106.044	100
+ciong ciu	1	Quanzhou	626	24.91389	118.58583	617
+	1	Zhangzhou	626	24.51333	117.65556	577
+ciongrad	1	Csongrád	1273	46.71332	20.14241	427
+cionn atha gad	1	Kinnegad	1329	53.455	-7.103	343
+cionn locha	1	Kinlough	1330	54.45	-8.28333	302
+cionn saile	1	Kinsealy-Drinan	1329	53.44395	-6.20334	377
+cionn saile draighnean	1	Kinsealy-Drinan	1329	53.44395	-6.20334	377
+cionn tsaile	1	Kinsale	1328	51.7075	-8.53056	372
+ciono	1	Zion	3633	42.44613	-87.83285	438
+ciop	1	Chop	3599	48.4316	22.20446	394
+ciopovici	1	Chopovychi	3605	50.82969	28.95482	325
+ciorani	0	Ciorani	2759	45.98824	27.21614	304
+ciorani de jos	1	Cioranii de Jos	2772	44.81667	26.41667	385
+ciorani de sus	1	Cioranii de Sus	2772	44.83923	26.39473	341
+cioranii	1	Ciorani	2759	45.98824	27.21614	304
+cioranii de jos	0	Cioranii de Jos	2772	44.81667	26.41667	385
+cioranii de sus	0	Cioranii de Sus	2772	44.83923	26.39473	341
+ciorascii	1	Ciorăști	2770	46.1138	27.45311	308
+ciorasti	0	Ciorăşti	2759	45.43333	27.3	359
+	0	Ciorăști	2770	46.1138	27.45311	308
+	1	Slobozia-Ciorăşti	2759	45.61667	27.2	332
+ciordia	1	Ziordia	958	42.87068	-2.22954	100
+cioreni	1	Belceşti	2739	47.3	27.08333	405
+ciorescu	0	Ciorescu	1912	47.13	28.88937	378
+ciorii	2	Valea Ciorii	2768	44.71667	27.56667	330
+ciorlano	0	Ciorlano	1461	41.45022	14.15832	238
+ciornobaiivka	1	Chornobaivka	3610	46.69641	32.54507	395
+ciornohal	1	Călăraşi	2740	47.60625	27.26001	360
+ciornuhi	1	Chornukhy	3595	50.26817	32.93602	340
+ciorobereni	1	Cioroboreni	2763	44.38877	22.76326	301
+cioroboreni	0	Cioroboreni	2763	44.38877	22.76326	301
+ciorogarla	0	Ciorogârla	2764	44.4425	25.88333	370
+ciorogirla	1	Ciorogârla	2764	44.4425	25.88333	370
+cioroiasi	0	Cioroiași	2753	44.08333	23.45	300
+ciortesti	0	Ciorteşti	2739	46.9	27.83333	364
+ciortkiv	1	Chortkiv	3596	49.01701	25.79808	445
+ciortomlik	1	Chortomlyk	3588	47.62424	34.14129	313
+ciorusca	1	Valea Ciorii	2768	44.71667	27.56667	330
+ciotat	2	La Ciotat	1026	43.17476	5.60449	452
+cioxa	1	Chioggia	1462	45.21857	12.27774	467
+cip	1	Chipata	3854	-13.63333	32.65	551
+cipa	2	São Pedro da Cipa	382	-16.00056	-54.92139	363
+cipadung timur	0	Cipadung Timur	1297	-7.3594	108.5414	100
+cipari	0	Cipari	1295	-7.4391	108.7635	100
+cipata	1	Chipata	3854	-13.63333	32.65	551
+cipatujah	0	Cipatujah	1297	-7.733	108.0204	100
+cipau	0	Cipău	2754	46.44876	24.27786	301
+cipaul	1	Cipău	2754	46.44876	24.27786	301
+cipenhamas	1	Chippenham	1038	51.46	-2.12472	455
+ciperez	0	Cipérez	959	40.9621	-6.26552	259
+ciperunda	1	Kyperoúnta	724	34.93815	32.97551	320
+cipirello	2	San Cipirello	1458	37.96067	13.17732	371
+ciplak	0	Çıplak	3465	36.94472	40.2375	316
+ciplakli	0	Çıplaklı	3450	36.56266	32.05226	396
+ciplet	0	Ciplet	256	50.61756	5.09027	306
+cipo	0	Cipó	369	-11.09972	-38.51361	424
+	2	Capão do Cipó	380	-28.93428	-54.55564	350
+cipo do assu	1	Itanagra	369	-12.26306	-38.04167	377
+cipoletis	1	Cipolletti	131	-38.93392	-67.99032	498
+cipoletti	1	Cipolletti	131	-38.93392	-67.99032	498
+cipolleti	1	Cipolletti	131	-38.93392	-67.99032	498
+cipolleto	0	Cipolleto	1475	43.32393	12.57688	302
+cipolletti	0	Cipolletti	131	-38.93392	-67.99032	498
+cipotanea	0	Cipotânea	378	-20.90528	-43.36556	375
+cipotania	1	Cipotânea	378	-20.90528	-43.36556	375
+cippanhamm	1	Chippenham	1038	51.46	-2.12472	455
+cippori	1	Tsippori	1331	32.74535	35.28003	301
+ciprek	1	Yeşilyurt	3499	40.32786	36.35144	384	Tokat
+cipres	2	San Antonio del Cipres	2289	22.93857	-102.4871	352
+cipreses	0	Cipreses	2273	20.05889	-98.7675	333
+cipressa	0	Cipressa	1465	43.85205	7.93144	258
+ciprian porumbescu	0	Ciprian Porumbescu	2734	47.56667	26.06667	381
+cipriano daversa	2	San Cipriano d'Aversa	1461	40.99881	14.13173	413
+cipriano picentino	2	San Cipriano Picentino	1461	40.72008	14.87195	340
+cipriano po	2	San Cipriano Po	1466	45.10909	9.28089	262
+cipriano s barbara centinale	2	San Cipriano-S.Barbara-Centinale	1470	43.56863	11.48467	330
+ciprovci	1	Chiprovtsi	280	43.38417	22.88083	329
+ciprovti	1	Chiprovtsi	280	43.38417	22.88083	329
+ciputat	0	Ciputat	1297	-6.2375	106.69556	532
+ciq	1	Chiquimula	1157	14.8009	-89.54641	505
+cir	1	Cairo	3633	37.00533	-89.17646	324
+	1	Tsyr	3604	51.82142	25.28608	309
+ciracap	0	Ciracap	1297	-7.3312	106.5215	100
+ciral	1	Cirat	949	40.05	-0.45	250
+cirami	1	Cerami	1458	37.80953	14.5066	330
+cirampan	1	Seremban	2310	2.7297	101.9381	557
+ciran	1	Tsirang	433	27.0219	90.12291	435
+	1	Saint-Cyr	1020	45.25183	4.73045	307
+ciranjang hilir	0	Ciranjang-hilir	1297	-6.82	107.25722	489
+ciras	1	Chīras	19	35.41674	65.98234	411
+ciraspal	1	Tiraspol	1906	46.84275	29.6284	520
+cirat	0	Cirat	949	40.05	-0.45	250
+cirauqui	0	Cirauqui	958	42.67596	-1.89115	268
+ciraxlu	1	Jrarat	86	40.73817	44.02776	302
+circ	0	Čirč	3174	49.2787	20.92419	313
+circa	0	Circa	2510	-13.87417	-72.87278	240
+circacia	1	Circasia	669	4.61905	-75.63584	443
+circasia	0	Circasia	669	4.61905	-75.63584	443
+circassium	1	Cherkasy	3594	49.44452	32.05738	543
+circea	1	Cârcea	2753	44.26917	23.90007	100
+circeii	1	San Felice Circeo	1469	41.23716	13.09416	381
+circello	0	Circello	1461	41.35455	14.8091	298
+circenes	1	Kirkenes	2419	69.72706	30.04578	355
+circeo	2	San Felice Circeo	1469	41.23716	13.09416	381
+circesium	1	Al Buşayrah	3268	35.15618	40.42716	100
+circhina	1	Cerkno	3162	46.12533	13.98266	321
+circig	1	Chirchiq	3694	41.46889	69.58222	521
+circik	1	Chirchiq	3694	41.46889	69.58222	521
+circikas	1	Chirchiq	3694	41.46889	69.58222	521
+circir	0	Çırçır	3456	40.055	36.775	100
+circle	0	Circle	3664	47.41667	-105.59222	279
+	2	Oxford Circle	3639	40.05011	-75.07184	439
+	2	Dupont Circle	3631	38.911	-77.043	407
+	2	Social Circle	3632	33.65623	-83.71823	364
+	2	Park Circle	3626	39.32877	-76.66013	309
+	2	Schall Circle	3621	26.71562	-80.11504	305
+circle c ranch	1	Wrightwood	3656	34.36083	-117.63339	366
+circle city	1	Corona	3656	33.87529	-117.56644	522
+	1	Burley	3663	47.41787	-122.63097	332
+circle d kc estates	0	Circle D-KC Estates	3618	30.161	-97.23473	338
+circle pines	0	Circle Pines	3649	45.14858	-93.15161	370
+circleville	0	Circleville	3627	39.60062	-82.94601	414
+circoiscrizione 1	1	Circoiscrizione I	1467	45.06639	7.6868	460
+circoiscrizione 2	1	Circoiscrizione II	1467	45.05013	7.64052	485
+circoiscrizione 3	1	Circoiscrizione III	1467	45.06279	7.63071	482
+circoiscrizione 4	1	Circoiscrizione IV	1467	45.08125	7.63188	469
+circoiscrizione 5	1	Circoiscrizione V	1467	45.10147	7.65538	480
+circoiscrizione 6	1	Circoiscrizione VI	1467	45.1022	7.70029	473
+circoiscrizione 7	1	Circoiscrizione VII	1467	45.07824	7.69718	465
+circoiscrizione 8	1	Circoiscrizione VIII	1467	45.03789	7.67174	483
+circoiscrizione i	0	Circoiscrizione I	1467	45.06639	7.6868	460
+circoiscrizione ii	0	Circoiscrizione II	1467	45.05013	7.64052	485
+circoiscrizione iii	0	Circoiscrizione III	1467	45.06279	7.63071	482
+circoiscrizione iv	0	Circoiscrizione IV	1467	45.08125	7.63188	469
+circoiscrizione v	0	Circoiscrizione V	1467	45.10147	7.65538	480
+circoiscrizione vi	0	Circoiscrizione VI	1467	45.1022	7.70029	473
+circoiscrizione vii	0	Circoiscrizione VII	1467	45.07824	7.69718	465
+	1	Circoiscrizione VIII	1467	45.03789	7.67174	483
+circoiscrizione viii	0	Circoiscrizione VIII	1467	45.03789	7.67174	483
+circonio	1	Cerknica	3045	45.79703	14.36263	361
+circulus	1	Cerchio	1471	42.06357	13.60006	321
+cirdaxan	1	Garayeri	212	40.78674	46.31365	380
+cire	1	Čirč	3174	49.2787	20.92419	313
+	1	Ciré-d'Aunis	1015	46.05512	-0.93092	307
+cire daunis	0	Ciré-d'Aunis	1015	46.05512	-0.93092	307
+cirebon	0	Cirebon	1297	-6.7063	108.557	554
+cirebon kutha	1	Cirebon	1297	-6.7063	108.557	554
+cirenberg	1	Zierenberg	746	51.36948	9.30164	383
+cirenceaster	1	Cirencester	1038	51.71927	-1.97145	431
+cirencester	0	Cirencester	1038	51.71927	-1.97145	431
+cirenia	1	Kyrenia	729	35.33634	33.31729	443
+cirenio longares	2	Xochicalco (Cirenio Longares)	2277	18.78722	-99.29944	314
+cires	1	Cires-lès-Mello	1016	49.27242	2.3584	355
+	1	Cheresh	3609	48.09735	25.61543	314
+cires les mello	0	Cires-lès-Mello	1016	49.27242	2.3584	355
+ciresiju	1	Cireşu	2763	44.82333	22.53806	292
+ciresoaia	0	Cireșoaia	2749	46.24816	26.54929	326
+	0	Cireșoaia	2756	47.14265	24.06217	325
+ciresu	0	Cireşu	2752	44.95	27.35	355
+	0	Cireşu	2763	44.82333	22.53806	292
+ciresul	1	Cireşu	2752	44.95	27.35	355
+	1	Cireşu	2763	44.82333	22.53806	292
+ciresului	2	Valea Cireșului	2744	44.16699	25.56437	333
+cirey	1	Cirey-sur-Vezouze	1018	48.58093	6.94573	324
+cirey sur vezouse	1	Cirey-sur-Vezouze	1018	48.58093	6.94573	324
+cirey sur vezouze	0	Cirey-sur-Vezouze	1018	48.58093	6.94573	324
+ciri de los sotos	1	Ciricito de Los Sotos	2480	8.97582	-80.09253	241
+ciri jurt	1	Chiri-Yurt	2794	43.08869	45.74323	341
+ciria	0	Ciria	959	41.61831	-1.96578	204
+ciriaco	0	Ciríaco	380	-28.34361	-51.87639	362
+ciricestria	1	Cirencester	1038	51.71927	-1.97145	431
+ciricewael	1	Kirkwall	1039	58.98479	-2.95873	385
+ciricito abajo	0	Ciricito Abajo	2480	8.8204	-80.06866	100
+ciricito de los sotos	0	Ciricito de Los Sotos	2480	8.97582	-80.09253	241
+ciricito los sotos	1	Ciricito de Los Sotos	2480	8.97582	-80.09253	241
+cirie	0	Ciriè	1467	45.23486	7.60125	424
+cirigliano	0	Cirigliano	1459	40.39376	16.17194	253
+cirihe	1	Zürich	543	47.36667	8.55	562
+cirikh	1	Zürich	543	47.36667	8.55	562
+cirimido	0	Cirimido	1466	45.69978	9.01254	331
+cirings	1	Rastenfeld	143	48.57348	15.33176	269
+ciriri	0	Ciriri	1297	-7.4087	108.3595	100
+ciritler	1	Ceritler	3453	37.46917	35.3875	306
+ciriza	0	Ciriza	958	42.79019	-1.82822	190
+cirja	1	Cârja	2736	46.14878	28.11012	307
+cirja de sus	1	Cârja	2736	46.14878	28.11012	307
+cirjoaia	1	Cârjoaia	2739	47.34032	26.90863	327
+cirkulane	0	Cirkulane	3169	46.34408	15.99472	265
+cirkuni	1	Tsyrkuny	3598	50.08438	36.38724	380
+cirkuny	1	Tsyrkuny	3598	50.08438	36.38724	380
+cirkvenica	1	Crikvenica	1252	45.17722	14.69278	380
+cirkvice	0	Církvice	731	49.9456	15.33505	312
+cirl	1	Zirl	149	47.2741	11.23961	392
+cirlibaba	1	Cârlibaba	2734	47.58333	25.13333	330
+cirlibaba veche	1	Cârlibaba	2734	47.58333	25.13333	330
+cirligati	1	Călmăţuiu	2744	43.96667	24.86667	342
+	1	Pădureni	2736	46.62192	28.08258	313
+cirligele	1	Cârligele	2759	45.68333	27.1	347
+cirligi	1	Cârligi	2749	46.76583	26.85053	307
+cirlogani	1	Cârlogani	2733	44.51667	24.15	346
+cirmikti	1	Yeşilyurt	3464	38.29602	38.24526	414
+cirmyeshan	1	Cheremshan	2811	54.66128	51.51143	375
+cirna	1	Cârna	2753	43.88613	23.60153	324
+cirndorf	1	Zirndorf	747	49.4424	10.95414	441
+cirniceni	1	Cârniceni	2739	47.33942	27.50508	310
+ciro	0	Ciro	972	7.83333	38.23333	484
+	0	Cirò	1456	39.38297	17.06377	347
+ciro de acosta	2	San Ciro de Acosta	2268	21.65072	-99.81916	385
+ciro echesortu	1	General Mosconi	134	-22.59617	-63.811	430
+ciro marina	0	Cirò Marina	1456	39.36876	17.12477	417
+ciro redondo	0	Ciro Redondo	686	22.01921	-78.70365	447
+ciro ulmi filci	2	San Ciro-Ulmi-Filci	1458	37.83328	12.78229	335
+cirochou	2	Belá nad Cirochou	3174	48.97496	22.10759	353
+	2	Kamenica nad Cirochou	3174	48.93144	21.99701	337
+cirocka bela	1	Belá nad Cirochou	3174	48.97496	22.10759	353
+cirojanomandidi	1	Tsiroanomandidy	1975	-18.76969	46.04653	467
+cirokastra	1	Gjirokastër	71	40.07583	20.13889	437
+cirpan	1	Chirpan	295	42.2	25.33333	418
+cirpi	0	Çırpı	3454	38.16444	27.4975	100
+	1	Dunabogdány	1276	47.79052	19.04125	351
+cirpikoy	1	Çırpı	3454	38.16444	27.4975	100
+cirpiti	1	Victoria	2739	47.28333	27.58333	363
+cirq	2	Colayrac-Saint-Cirq	1015	44.21996	0.55282	346
+cirquenizza	1	Crikvenica	1252	45.17722	14.69278	380
+cirsdorf	1	Ziersdorf	143	48.5303	15.92691	320
+cirta	1	Constantine	814	36.365	6.61472	565
+	1	Cârţa	2748	46.53333	25.75	373
+	1	Cârţa	2758	45.78333	24.56667	297
+cirta saseasca	1	Cârţa	2758	45.78333	24.56667	297
+cirtajm	1	Ziertheim	747	48.65244	10.39882	301
+cirtgajm	1	Ziertheim	747	48.65244	10.39882	301
+cirtibasul	1	Voineşti	2736	46.56667	27.41667	358
+cirtiman	0	Çırtıman	3466	36.52531	36.18129	328
+cirtisoara	1	Cârţişoara	2758	45.71667	24.58333	306
+cirtkhajm	1	Ziertheim	747	48.65244	10.39882	301
+ciruas	0	Ciruas	1322	-6.125	106.23278	100
+ciruelas	0	Ciruelas	951	40.75021	-3.0858	203
+ciruelo	1	El Ciruelo	1231	15.29443	-88.5083	348
+	1	El Ciruelo	2275	16.31729	-98.25702	335
+ciruelos	0	Ciruelos	951	39.93881	-3.61383	263
+ciruelos de cervera	0	Ciruelos de Cervera	959	41.90562	-3.53015	217
+ciruena	0	Cirueña	961	42.41214	-2.89593	210
+cirujales del rio	0	Cirujales del Río	959	41.86691	-2.32549	170
+ciry	1	Ciry-le-Noble	1025	46.60607	4.29869	340
+ciry le noble	0	Ciry-le-Noble	1025	46.60607	4.29869	340
+cis	0	Cis	1468	46.39841	11.00327	250
+cisaga	0	Cisaga	1297	-7.3461	108.5163	100
+cisamus	1	Kíssamos	1122	35.49459	23.65375	363
+cisano	0	Cisano	1465	44.08565	8.14829	277
+	1	Cisano Bergamasco	1466	45.742	9.47146	368
+cisano bergamasco	0	Cisano Bergamasco	1466	45.742	9.47146	368
+cisano sul neva	1	Cisano	1465	44.08565	8.14829	277
+cisayong	0	Cisayong	1297	-7.2575	108.14947	100
+cisco	0	Cisco	3618	32.38819	-98.97923	358
+cisek	0	Cisek	2586	50.28232	18.19988	317
+ciserano	0	Ciserano	1466	45.58792	9.60115	375
+cisewu	0	Cisewu	1297	-7.3758	107.4975	100
+cishaniv	1	Cieszanów	2573	50.24564	23.13163	329
+cishite shariፍ	1	Chisht-e Sharīf	17	34.34731	63.73966	100
+cisiec	0	Cisiec	2579	49.59213	19.1054	352
+cisiih	0	Cisiih	1322	-6.90665	106.19112	100
+cisla	0	Cisla	959	40.96662	-5.01405	226
+	1	Mineri	2750	45.16472	28.71573	318
+cislago	0	Cislago	1466	45.65928	8.97272	395
+cislau	0	Cislău	2738	45.25	26.36667	370
+cisliano	0	Cisliano	1466	45.44371	8.98695	353
+cislita prut	0	Cîşliţa-Prut	1935	45.53914	28.1709	305
+cismeaua varuita	1	Krynychne	3591	45.53755	28.66618	364
+cismele	0	Cișmele	2770	45.51634	27.92975	303
+	1	Strumok	3591	45.72378	29.44076	328
+cismichioi	0	Cişmichioi	1910	45.54694	28.38115	348
+cismon	1	Cismon del Grappa	1462	45.92026	11.72816	278
+cismon del grappa	0	Cismon del Grappa	1462	45.92026	11.72816	278
+cisna	0	Cisna	2573	49.21328	22.32795	267
+cisnadie	0	Cisnădie	2758	45.71667	24.15	418
+cisne	1	Conway Springs	3623	37.3903	-97.64227	310
+	1	El Cisne	876	-3.85128	-79.42634	100
+cisneros	0	Cisneros	644	6.53833	-75.08861	391
+	0	Cisneros	959	42.22046	-4.85807	274
+	2	Cañada de Cisneros	2269	19.69553	-99.3361	353
+cisnes	2	Puerto Cisnes	597	-44.74736	-72.69695	376
+cisolok	0	Cisolok	1297	-6.9482	106.4498	100
+cisompet	0	Cisompet	1297	-7.55179	107.8103	100
+cison di valmarino	0	Cison di Valmarino	1462	45.96694	12.14267	307
+cisov	1	Züssow	750	53.97709	13.54855	311
+cisownica	0	Cisownica	2579	49.72276	18.76207	323
+cisra	1	Cerveteri	1469	41.9908	12.09082	420
+cissamos	1	Kíssamos	1122	35.49459	23.65375	363
+cisse	0	Cissé	1015	46.64599	0.22833	333
+	2	Chouzy-sur-Cisse	1019	47.52576	1.24661	326
+	2	Pocé-sur-Cisse	1019	47.4433	0.99142	318
+cissone	0	Cissone	1467	44.56314	8.03044	161
+cissus	1	Çeşme	3454	38.32614	26.30574	452
+cista provo	0	Cista Provo	1236	43.51314	16.94267	262
+cistay	1	Chistopol’	2811	55.36612	50.64399	479
+cistejov	1	Zistersdorf	143	48.54252	16.76136	347
+cistella	0	Cistella	964	42.2687	2.8478	239
+cisterna	1	Cisterna di Latina	1469	41.5908	12.82808	444
+	2	Castello di Cisterna	1461	40.91594	14.41117	386
+cisterna dasti	0	Cisterna d'Asti	1467	44.82525	8.00076	282
+cisterna di latina	0	Cisterna di Latina	1469	41.5908	12.82808	444
+cisterniga	0	Cistérniga	959	41.61294	-4.68697	378
+cisternino	0	Cisternino	1460	40.74326	17.42587	376
+cistersdorf	1	Zistersdorf	143	48.54252	16.76136	347
+cisthene	1	Ayvalık	3479	39.31927	26.69341	485
+cistian	1	Chishtian	2564	29.79713	72.85772	518
+cistierna	0	Cistierna	959	42.80344	-5.12664	359
+cit	1	Shymkent	1719	42.30988	69.60042	608
+cit turin	0	Cit Turin	1467	45.07431	7.65914	380
+cita	1	Chita	2850	52.04311	113.49171	554
+	1	Chita	1547	35.00267	136.8642	493
+cita de kawasaki	1	Kawasaki	1509	35.52056	139.71722	619
+cita del cap	1	Cape Town	3842	-33.92584	18.42322	668
+cita du messicu	1	Mexico City	2280	19.42847	-99.12766	739
+cita e san marino	1	San Marino	3188	43.93667	12.44639	395
+citabamba	1	Sitabamba	2500	-8.02331	-77.73155	294
+citad da san marino	1	San Marino	3188	43.93667	12.44639	395
+citadel	0	Citadel	468	51.14533	-114.18125	371
+citagaon	1	Chattogram	248	22.3384	91.83168	659
+citagong	1	Chattogram	248	22.3384	91.83168	659
+citagonga	1	Chattogram	248	22.3384	91.83168	659
+citagongas	1	Chattogram	248	22.3384	91.83168	659
+citagongo	1	Chattogram	248	22.3384	91.83168	659
+citajkheh	1	Qitaihe	638	45.768	130.9953	554
+citala	0	Citala	2288	20.10475	-103.26178	306
+citaltepec	1	Citlaltépec	2271	21.32912	-97.87861	370
+citati du capu	1	Cape Town	3842	-33.92584	18.42322	668
+citau	1	Zittau	745	50.89772	14.80764	440
+citava	1	Zittau	745	50.89772	14.80764	440
+citavjany	1	Tytuvėnai	1808	55.59791	23.20212	326
+citbalche	1	Dzitbalché	2284	20.32018	-90.05703	407
+citcau	1	Câţcău	2762	47.2	23.78333	100
+cite	1	Kíti	727	34.84898	33.57523	371
+	2	Sucaf Cité	567	9.30349	-5.32004	337
+cite de boumerdes	1	Boumerdas	813	36.76639	3.47717	446
+cite de la reunion	1	Saint-Denis-d'Oléron	1015	46.03422	-1.37834	307
+cite de londres	1	City of London	1038	51.51279	-0.09184	391
+cite limoilou	2	La Cité-Limoilou	470	46.82894	-71.22641	474
+cite simone	1	Cité Soleil	1261	18.58028	-72.33806	542
+cite simone duvalier	1	Cité Soleil	1261	18.58028	-72.33806	542
+cite soleil	0	Cité Soleil	1261	18.58028	-72.33806	542
+cite sur aon	1	Châteaulin	1022	48.19522	-4.09365	373
+citendeje	2	Santa María Citendeje	2269	19.78161	-99.92824	379
+citeriore	2	San Valentino in Abruzzo Citeriore	1471	42.23304	13.98561	302
+citerna	0	Citerna	1475	43.49882	12.11376	249
+citeurep	1	Citeureup	1297	-6.48556	106.88194	533
+citeureup	0	Citeureup	1297	-6.48556	106.88194	533
+cities	2	Tri-Cities	3663	46.2454	-119.19617	539
+citilcum	0	Citilcum	2278	20.95184	-89.11828	335
+citilcun	1	Citilcum	2278	20.95184	-89.11828	335
+citium	1	Larnaca	727	34.9221	33.62794	486
+citizens of forest park	2	Concerned Citizens Of Forest Park	3626	39.32314	-76.68369	276
+citlali	2	San Agustín Citlali	2269	19.48025	-99.80222	349
+citlaltepec	0	Citlaltépec	2271	21.32912	-97.87861	370
+citlaltepetl	1	San Juan Zitlaltepec	2269	19.8103	-99.14733	429
+	2	El Rincón Citlaltépetl	2272	19.15556	-97.89444	373
+citluk	0	Čitluk	234	43.22861	17.70083	376
+citlukas	1	Čitluk	234	43.22861	17.70083	376
+citnacuaq	1	Nome	3662	64.50111	-165.40639	358
+citong	0	Citong	3551	23.75751	120.49965	440
+citonia	1	Cetona	1470	42.96655	11.90268	311
+citorgar	1	Chittorgarh	1375	24.88963	74.62403	507
+citose	1	Chitose	1551	42.81944	141.65222	499
+citov	0	Cítov	731	50.37225	14.39813	302
+citra	0	Citra	3621	29.41192	-82.10982	376
+	2	Oliveto Citra	1461	40.69039	15.23346	331
+citral	1	Chitral	2565	35.8518	71.78636	476
+citronelle	0	Citronelle	3617	31.09073	-88.22806	359
+citrons	2	Baie Des Citrons	2343	-22.29072	166.43639	302
+citrus	0	Citrus	3656	34.11501	-117.89173	404
+	1	Highgrove	3656	34.01585	-117.33338	360
+citrus city	0	Citrus City	3618	26.32646	-98.3853	337
+citrus heights	0	Citrus Heights	3656	38.70712	-121.28106	494
+citrus hills	0	Citrus Hills	3621	28.88831	-82.4326	387
+citrus park	0	Citrus Park	3621	28.07835	-82.56982	438
+	0	Citrus Park	3655	33.54865	-112.44433	361
+citrus ridge	0	Citrus Ridge	3621	28.33385	-81.64232	412
+citrus ridzh	1	Citrus Ridge	3621	28.33385	-81.64232	412
+citrus springs	0	Citrus Springs	3621	28.99748	-82.47065	394
+citrusdal	0	Citrusdal	3842	-32.59215	19.01516	393
+citta del capo	1	Cape Town	3842	-33.92584	18.42322	668
+citta del decimo ramadan	1	Al ‘Āshir min Ramaḑān	924	30.29636	31.74633	539
+citta del guatemala	1	Guatemala City	1143	14.64072	-90.51327	630
+citta del messico	1	Mexico City	2280	19.42847	-99.12766	739
+citta del vaticano	1	Vatican City	3701	41.90268	12.45414	322
+citta della pieve	0	Città della Pieve	1475	42.95934	12.00696	353
+citta di bruxelles	1	Brussels	257	50.85045	4.34878	631
+citta di castello	0	Città di Castello	1475	43.46556	12.2375	435
+citta di castello perugia	1	Città di Castello	1475	43.46556	12.2375	435
+citta di logan	1	Logan City	154	-27.63917	153.10944	554
+citta di san marino	1	San Marino	3188	43.93667	12.44639	395
+citta giardino	0	Città Giardino	1467	45.0484	7.62331	397
+	0	Città Giardino	1458	37.10444	15.21172	332
+citta notabile	1	Imdina	2201	35.88636	14.40312	231
+citta nuova	1	Nové Město	737	50.07829	14.42089	443
+citta santangelo	0	Città Sant'Angelo	1471	42.51254	14.06203	339
+citta studi	0	Città Studi	1466	45.4762	9.22834	426
+citta vecchia	1	Old City	2669	31.77667	35.23417	426
+	1	Staré Město	737	50.087	14.42024	380
+	1	Vieille Ville	1026	43.69678	7.27747	351
+	1	Old City	3639	39.9465	-75.14684	349
+	1	Imdina	2201	35.88636	14.40312	231
+citta vecchia di riga	1	Vecrīga	1852	56.94966	24.10418	333
+citta vecchia filadelfia	1	Old City	3639	39.9465	-75.14684	349
+citta vechia	1	Imdina	2201	35.88636	14.40312	231
+cittadella	0	Cittadella	1462	45.64523	11.78453	416
+	2	Borgo Cittadella	1467	44.9223	8.61069	282
+cittadella del capo	0	Cittadella del Capo	1456	39.55932	15.87602	307
+cittadella di capo bonifati	1	Cittadella del Capo	1456	39.55932	15.87602	307
+cittaducale	0	Cittaducale	1469	42.38664	12.95497	338
+cittae de parana	1	Paraná	117	-31.73271	-60.52897	539
+cittae do cavo	1	Cape Town	3842	-33.92584	18.42322	668
+cittanova	0	Cittanova	1456	38.35431	16.07898	397
+	1	Novigrad	1241	45.315	13.55806	336
+cittanova distria	1	Novigrad	1241	45.315	13.55806	336
+cittaqonq	1	Chattogram	248	22.3384	91.83168	659
+cittareale	0	Cittareale	1469	42.61624	13.15788	223
+cittariali	1	Cittareale	1469	42.61624	13.15788	223
+cittau	1	Zittau	745	50.89772	14.80764	440
+cittavecchia	1	Stari Grad	1236	43.18387	16.59784	329
+	1	Starigrad	1246	44.29601	15.43865	303
+citti di castello	1	Città di Castello	1475	43.46556	12.2375	435
+cittiglio	0	Cittiglio	1466	45.89587	8.66551	359
+citungviza	1	Chitungwiza	3868	-18.01274	31.07555	557
+cituvenaj	1	Tytuvėnai	1808	55.59791	23.20212	326
+city	2	Mexico City	2280	19.42847	-99.12766	739
+	2	Ho Chi Minh City	3746	10.82302	106.62965	715
+	2	New York City	3645	40.71427	-74.00597	694
+	2	New Taipei City	3552	25.06199	121.45703	660
+	2	Quezon City	2562	14.6488	121.0509	649
+	2	Guatemala City	1143	14.64072	-90.51327	630
+	2	Benin City	2371	6.33815	5.62575	625
+	2	Sadr City	1412	33.3889	44.4583	608
+	2	Zhu Cheng City	622	35.99502	119.40259	600
+	2	Cebu City	2550	10.31672	123.89071	598
+	2	Al Ain City	11	24.19167	55.76056	593
+	2	Pasig City	2562	14.58691	121.0614	593
+	2	Panama City	2488	8.9936	-79.51973	591
+	2	Paranaque City	2562	14.48156	121.01749	585
+	2	Oklahoma City	3638	35.46756	-97.51643	583
+	2	Jambi City	1324	-1.6	103.61667	580
+	2	Makati City	2562	14.55027	121.03269	571
+	2	Lapu-Lapu City	2550	10.31028	123.94944	570
+	2	Jeju City	1679	33.50972	126.52194	569
+	2	Angeles City	2549	15.15	120.58333	568
+	2	Kansas City	3634	39.09973	-94.57857	568
+	2	Marikina City	2562	14.6481	121.1133	567
+	2	Mandaluyong City	2562	14.5832	121.0409	567
+	2	Bacolod City	2547	10.66667	122.95	566
+	2	Wenshan City	610	23.36306	104.25047	565
+	2	Kowloon City	1207	22.33047	114.19222	562
+	2	Tarlac City	2549	15.48017	120.59794	560
+	2	6th of October City	931	29.81667	31.05	557
+	2	Manukau City	2454	-36.99282	174.87986	556
+	2	Cabanatuan City	2549	15.48586	120.96648	554
+	2	Logan City	154	-27.63917	153.10944	554
+	2	Mandaue City	2550	10.32361	123.92222	552
+	2	Iligan City	2554	8.25	124.4	549
+	2	Chiayi City	3551	23.47917	120.44889	542
+	2	Jersey City	3637	40.72816	-74.07764	542
+	2	Minato City	1528	35.6581	139.7515	542
+	2	Marawi City	2558	8.0034	124.28395	541
+	2	Lipa City	2557	13.9411	121.1631	533
+	2	Salt Lake City	3658	40.76078	-111.89105	533
+	2	Ashuganj City	248	24.04016	91.0117	532
+	2	Bago City	2547	10.53333	122.83333	529
+	2	Roxas City	2547	11.58528	122.75111	527
+	2	Mabalacat City	2549	15.22303	120.57117	527
+	2	Kansas City	3623	39.11417	-94.62746	518
+	2	Basirhat City	1385	22.66142	88.85477	516
+	2	Attock City	2564	33.76671	72.35977	515
+	2	Gondā City	1366	27.13181	81.95332	513
+	2	West Valley City	3658	40.69161	-112.00105	513
+	2	New Mirpur City	2567	33.14782	73.75187	509
+	2	Kuwait City	1689	29.367	47.97429	508
+	2	Iriga City	2559	13.4324	123.4115	506
+	2	Cavite City	2557	14.48369	120.89878	506
+	2	Girardot City	641	4.30079	-74.80754	503
+	2	Daly City	3656	37.70577	-122.46192	503
+	2	Hualien City	3551	23.97694	121.60444	500
+	2	Donghae City	1672	37.54389	129.10694	500
+	2	League City	3618	29.50745	-95.09493	499
+	2	Ozamiz City	2552	8.1481	123.8405	497
+	2	Tagbilaran City	2550	9.65556	123.85219	494
+	2	Redwood City	3656	37.48522	-122.23635	493
+	2	Khalifah A City	11	24.42588	54.605	493
+	2	Mohammed Bin Zayed City	11	24.34794	54.55368	493
+	2	Sioux City	3648	42.49999	-96.40031	492
+	2	Reef Al Fujairah City	9	25.14479	56.24764	492
+	2	Bani Yas City	11	24.30978	54.62944	491
+	2	Missouri City	3618	29.61857	-95.53772	487
+	2	Iowa City	3648	41.66113	-91.53017	487
+	2	Union City	3656	37.59577	-122.01913	487
+	2	Rapid City	3646	44.08054	-103.23101	487
+	2	Union City	3637	40.77955	-74.02375	484
+	2	Calbayog City	2546	12.0668	124.5962	483
+	2	Bossier City	3625	32.51599	-93.73212	483
+	2	Yuba City	3656	39.14045	-121.61691	483
+	2	Ellicott City	3626	39.26733	-76.79831	482
+	2	Johnson City	3629	36.31344	-82.35347	482
+	2	Dale City	3619	38.63706	-77.31109	482
+	2	King Faisal Military City	2869	28.45	45.96667	481
+	2	Belize City	465	17.49952	-88.19756	481
+	2	Zayed City	11	23.65416	53.70522	480
+	2	Carol City	3621	25.94065	-80.2456	480
+	2	National City	3656	32.67811	-117.0992	479
+	2	Al Shamkhah City	11	24.39268	54.70779	479
+	2	International City	7	25.16383	55.40987	478
+	2	Umm Al Quwain City	8	25.56473	55.55517	477
+	2	Carson City	3660	39.1638	-119.7674	477
+	2	Midwest City	3638	35.44951	-97.3967	476
+	2	Batac City	2548	18.0554	120.56489	475
+	2	Lake Havasu City	3655	34.4839	-114.32245	473
+	2	Cathedral City	3656	33.77974	-116.46529	473
+	2	Commerce City	3659	39.80832	-104.93387	473
+	2	Universal City	3656	34.1389	-118.35341	472
+	2	Welwyn Garden City	1038	51.80174	-0.20691	471
+	2	Sino-Singapore Tianjin Eco-city	630	39.15314	117.78352	470
+	2	Vinhomes Smart City	3739	21.0045	105.7404	470
+	2	Vinhomes Times City	3739	20.9945	105.8677	470
+	2	Texas City	3618	29.38385	-94.9027	468
+	2	Pearl City	3667	21.39734	-157.97516	468
+	2	Haltom City	3618	32.79957	-97.26918	465
+	2	Jefferson City	3634	38.5767	-92.17352	463
+	2	Mid-City	3656	34.04126	-118.36058	462
+	2	Grove City	3627	39.88145	-83.09296	460
+	2	Bullhead City	3655	35.14778	-114.5683	460
+	2	Atlantic City	3637	39.36415	-74.42306	459
+	2	Dubai Festival City	7	25.22177	55.35733	459
+	2	Panama City	3621	30.15946	-85.65983	458
+	2	Phenix City	3617	32.47098	-85.00077	457
+	2	Plant City	3621	28.01888	-82.11469	457
+	2	Calumet City	3633	41.61559	-87.52949	457
+	2	Sun City	3655	33.59754	-112.27182	457
+	2	Temple City	3656	34.10723	-118.05785	456
+	2	Pleebo City	1786	4.58953	-7.67218	455
+	2	Cooper City	3621	26.05731	-80.27172	455
+	2	Peachtree City	3632	33.39678	-84.59576	455
+	2	Oregon City	3665	45.35734	-122.60676	455
+	2	University City	3634	38.65588	-90.30928	454
+	2	Malakwal City	2564	32.55492	73.2122	454
+	2	Bay City	3644	43.59447	-83.88886	453
+	2	New City	3645	41.1476	-73.98931	453
+	2	Letchworth Garden City	1038	51.97938	-0.22664	453
+	2	Greenacres City	3621	26.62368	-80.12532	452
+	2	Foster City	3656	37.55855	-122.27108	452
+	2	Michigan City	3622	41.70754	-86.89503	450
+	2	Amlapura city	1310	-8.44869	115.60621	450
+	2	Cedar City	3658	37.67748	-113.06189	448
+	2	Granite City	3633	38.70144	-90.14872	446
+	2	Center City	3639	39.9512	-75.15923	446
+	2	Central City	3655	33.44001	-112.05805	446
+	2	New Bani Sewif City	919	29.03556	31.11792	446
+	2	Dodge City	3623	37.7528	-100.01708	445
+	2	Mason City	3648	43.15357	-93.20104	444
+	2	Garden City	3644	42.32559	-83.33104	443
+	2	Garden City	3623	37.97169	-100.87266	443
+	2	Hazro City	2564	33.9099	72.49179	442
+	2	Leisure City	3621	25.49539	-80.42922	442
+	2	Mansfield City	3641	41.76593	-72.23369	442
+	2	Surif City	2669	31.65078	35.06439	440
+	2	King Khalid Military City	2869	27.90509	45.55326	440
+	2	Junction City	3623	39.02861	-96.8314	439
+	2	Ponca City	3638	36.70698	-97.08559	439
+	2	Palayan City	2549	15.5415	121.0848	438
+	2	Haines City	3621	28.1145	-81.62009	436
+	2	Palm City	3621	27.16783	-80.26616	436
+	2	Laguna City	1203	22.30554	114.22861	436
+	2	Garden City	3645	40.72677	-73.6343	435
+	2	Del City	3638	35.44201	-97.44087	434
+	2	Karak City	1502	31.16368	35.76204	434
+	2	Union City	3632	33.58706	-84.54243	432
+	2	New City	3633	41.80753	-87.65644	431
+	2	Centre City	468	51.04512	-114.07431	431
+	2	Universal City	3618	29.54801	-98.29112	430
+	2	Culver City	3656	34.02112	-118.39647	430
+	2	Vinhomes Royal City	3739	21.0028	105.8151	430
+	2	Horizon City	3618	31.69261	-106.20748	429
+	2	Columbia City	3663	47.56399	-122.2754	428
+	2	Brigham City	3658	41.51021	-112.0155	427
+	2	Elizabeth City	3636	36.2946	-76.25105	426
+	2	Old City	2669	31.77667	35.23417	426
+	2	Bay City	3618	28.98276	-95.9694	425
+	2	Studio City	3656	34.14862	-118.39647	423
+	2	Cañon City	3659	38.44098	-105.24245	422
+	2	Maryland City	3626	39.09205	-76.81775	421
+	2	Boulder City	3660	35.97859	-114.83249	419
+	2	Makakilo City	3667	21.34694	-158.08583	419
+	2	Traverse City	3644	44.76306	-85.62063	418
+	2	South Yuba City	3656	39.11656	-121.63913	418
+	2	Masdar City	11	24.43208	54.61582	418
+	2	Forrest City	3630	35.00815	-90.78983	417
+	2	Alexander City	3617	32.94401	-85.95385	417
+	2	Johnson City	3645	42.11563	-75.95881	417
+	2	Rio Grande City	3618	26.37979	-98.8203	416
+	2	Pell City	3617	33.58621	-86.28609	414
+	2	Forest City	3621	28.66678	-81.44334	414
+	2	King City	3656	36.21274	-121.12603	414
+	2	Florida City	3621	25.44789	-80.47922	412
+	2	West Carrollton City	3627	39.67228	-84.25216	412
+	2	South Sioux City	3651	42.47388	-96.41364	412
+	2	California City	3656	35.1258	-117.9859	412
+	2	Long Island City	3645	40.74482	-73.94875	411
+	2	Elk City	3638	35.41199	-99.40426	410
+	2	Lake City	3621	30.18968	-82.63929	409
+	2	Big Bear City	3656	34.26112	-116.84503	409
+	2	Arkansas City	3623	37.06197	-97.03837	408
+	2	Dubai Internet City	7	25.09538	55.16171	408
+	2	Proton City	2301	3.74287	101.5352	408
+	2	Morgan City	3625	29.69937	-91.20677	407
+	2	Ocean City	3637	39.27762	-74.5746	406
+	2	Royse City	3618	32.97512	-96.33248	406
+	2	Garden City	3661	43.62211	-116.23817	406
+	2	Orange City	3621	28.94888	-81.29867	405
+	2	Webb City	3634	37.14645	-94.463	405
+	2	Yazoo City	3635	32.85513	-90.40565	405
+	2	Gloucester City	3637	39.89281	-75.12041	405
+	2	Highland City	3621	27.9653	-81.87786	404
+	2	Ventnor City	3637	39.34039	-74.47737	402
+	2	Union City	3629	36.42423	-89.05701	402
+	2	Arizona City	3655	32.75589	-111.67096	402
+	2	Oil City	3639	41.43395	-79.70644	401
+	2	Tipp City	3627	39.95839	-84.17216	400
+	2	Silver City	3657	32.77007	-108.28033	400
+	2	King Abdullah City	2871	22.44633	39.12455	400
+	2	Sun City	3656	33.70919	-117.19726	399
+	2	Baker City	3665	44.77487	-117.83438	399
+	2	Rainbow City	3617	33.95482	-86.04192	398
+	2	Morehead City	3636	34.72294	-76.72604	397
+	2	Garden City	3628	33.59295	-79.00865	396
+	2	Lenoir City	3629	35.7973	-84.25603	396
+	2	Heber City	3658	40.5069	-111.41324	396
+	2	Garden City	3632	32.11437	-81.154	395
+	2	University City	3639	39.95071	-75.19476	395
+	2	Columbia City	3622	41.15727	-85.48831	395
+	2	Tuba City	3655	36.13499	-111.23986	394
+	2	Miles City	3664	46.40834	-105.84056	394
+	2	Jefferson City	3629	36.12231	-83.4924	393
+	2	Lincoln City	3665	44.95816	-124.01789	393
+	2	Dubai Motor City	7	25.04593	55.24102	393
+	2	Siler City	3636	35.72347	-79.46224	392
+	2	King City	469	43.92856	-79.52694	392
+	2	Grove City	3639	41.15784	-80.08867	391
+	2	Park City	3658	40.64606	-111.49797	391
+	2	Bridge City	3618	30.02077	-93.84573	390
+	2	White City	3665	42.43735	-122.832	390
+	2	Bridge City	3625	29.93326	-90.17007	389
+	2	Webster City	3648	42.46942	-93.81605	389
+	2	Sharur City	164	39.55298	44.97993	388
+	2	Park City	3623	37.80001	-97.31838	388
+	2	Crystal City	3618	28.67748	-99.82811	388
+	2	Ellwood City	3639	40.86173	-80.28645	388
+	2	Dubai Sports City	7	25.03878	55.21725	388
+	2	Charles City	3648	43.06636	-92.67241	387
+	2	Park City	3633	42.34836	-87.88424	387
+	2	Nebraska City	3651	40.67667	-95.85917	387
+	2	Tell City	3622	37.95144	-86.76777	386
+	2	Forest City	3636	35.33401	-81.8651	386
+	2	Labrador City	476	52.94626	-66.91137	386
+	2	Ocean City	3626	38.3365	-75.08491	385
+	2	Dade City	3621	28.36472	-82.19592	384
+	2	Pearl City	2405	12.34294	-83.67123	383
+	2	Lake City	3628	33.871	-79.75535	383
+	2	Crescent City	3656	41.75595	-124.20175	383
+	2	Watford City	3650	47.80224	-103.28325	383
+	2	Valley City	3650	46.92331	-98.00315	382
+	2	Margate City	3637	39.32789	-74.50349	380
+	2	Plain City	3658	41.298	-112.08605	380
+	2	Lamitan City	2558	6.6502	122.12952	379
+	2	Orange City	3648	43.00721	-96.05835	379
+	2	East Garden City	3645	40.73083	-73.59806	379
+	2	Gun Barrel City	3618	32.33459	-96.15136	378
+	2	Gas City	3622	40.48726	-85.61303	378
+	2	Hartford City	3622	40.45115	-85.36997	378
+	2	Central City	3624	37.29393	-87.12333	377
+	2	James City	3636	35.08877	-77.03495	377
+	2	Dickson City	3639	41.47147	-75.60769	377
+	2	Junction City	3665	44.21929	-123.20565	377
+	2	Ocean City	3621	30.44103	-86.61356	375
+	2	Bessemer City	3636	35.28486	-81.28397	374
+	2	Coal City	3633	41.28781	-88.28562	374
+	2	Jacinto City	3618	29.76745	-95.23382	373
+	2	White City	3658	40.56578	-111.86438	373
+	2	Ivy City	3631	38.911	-76.988	372
+	2	Floral City	3621	28.74999	-82.29676	372
+	2	Kenneth City	3621	27.81558	-82.7201	371
+	2	Preston City	3641	41.52899	-71.97396	370
+	2	Lake City	3649	44.44968	-92.2682	370
+	2	Crystal City	3634	38.22117	-90.37901	369
+	2	Platte City	3634	39.37028	-94.78246	369
+	2	Chisago City	3649	45.37358	-92.88994	369
+	2	Colorado City	3655	36.99026	-112.97577	369
+	2	Denver City	3618	32.96455	-102.8291	369
+	2	Neptune City	3637	40.20011	-74.02792	368
+	2	Baldwin City	3623	38.77501	-95.18636	367
+	2	Ashland City	3629	36.27422	-87.06417	367
+	2	Mirissa city	1770	5.94655	80.45831	367
+	2	Scott City	3634	37.21672	-89.52453	366
+	2	West Ocean City	3626	38.3315	-75.10685	364
+	2	North Kansas City	3634	39.13	-94.56218	364
+	2	Polk City	3648	41.77138	-93.713	364
+	2	Egg Harbor City	3637	39.52873	-74.64794	363
+	2	Plain City	3627	40.10756	-83.26742	363
+	2	Ford City	3656	35.15441	-119.45623	363
+	2	Midway City	3656	33.7465	-117.981	363
+	2	Century City	3842	-33.89115	18.51274	363
+	2	Pocomoke City	3626	38.07568	-75.56798	362
+	2	Sullivan City	3618	26.27757	-98.56363	362
+	2	Marine City	3644	42.71948	-82.49213	362
+	2	Falls City	3651	40.06084	-95.60193	362
+	2	Colorado City	3618	32.38817	-100.86456	362
+	2	Forest City	3648	43.26246	-93.63716	361
+	2	Mahanoy City	3639	40.81259	-76.1416	361
+	2	Tabor City	3636	34.14878	-78.87669	360
+	2	Tri-City	3665	42.98456	-123.31173	360
+	2	Forest City	2303	1.33884	103.58876	360
+	2	Scott City	3623	38.48252	-100.90709	359
+	2	Saint James City	3621	26.49758	-82.07843	358
+	2	Boyne City	3644	45.21668	-85.01394	358
+	2	Salton City	3656	33.29865	-115.95611	358
+	2	White City	3621	27.37393	-80.33394	357
+	2	Battery Park City	3645	40.71149	-74.01625	357
+	2	King City	3665	45.391	-122.81578	357
+	2	Johnston City	3633	37.82061	-88.92757	355
+	2	Imlay City	3644	43.02475	-83.07772	355
+	2	Wright City	3634	38.82755	-91.02014	354
+	2	Jewett City	3641	41.60677	-71.98091	354
+	2	Story City	3648	42.18721	-93.59577	354
+	2	Union City	3622	40.20199	-84.80913	354
+	2	Sauk City	3647	43.27082	-89.72207	354
+	2	Cairns City	154	-16.92069	145.77358	354
+	2	Karnes City	3618	28.88498	-97.90084	353
+	2	Gibson City	3633	40.45843	-88.3846	353
+	2	Spring City	3639	40.17677	-75.54769	352
+	2	Union City	3639	41.8995	-79.84533	351
+	2	Benton City	3663	46.26319	-119.4878	351
+	2	Shakhbout City	11	24.36727	54.63721	351
+	2	Dog City	1693	19.30795	-81.38223	350
+	2	Nevada City	3656	39.26173	-121.01779	350
+	2	Old City	3639	39.9465	-75.14684	349
+	2	Pine City	3649	45.82607	-92.96854	349
+	2	Rush City	3649	45.68551	-92.96549	349
+	2	Lanai City	3667	20.82757	-156.92399	349
+	2	White City	473	50.43338	-104.36778	349
+	2	Genoa City	3647	42.49835	-88.32815	348
+	2	Orchard City	3659	38.82832	-107.9709	348
+	2	Lake City	3639	42.01422	-80.34534	347
+	2	Garden City	467	49.16711	-123.12178	347
+	2	Osage City	3623	38.6339	-95.82582	346
+	2	Central City	3651	41.11585	-98.00172	346
+	2	Ford City	3639	40.77229	-79.52977	346
+	2	David City	3651	41.25279	-97.13004	345
+	2	Black Canyon City	3655	34.07087	-112.15071	345
+	2	Lake City	3632	33.6065	-84.3352	344
+	2	Montgomery City	3634	38.97754	-91.50488	344
+	2	North Sioux City	3646	42.52722	-96.48309	344
+	2	Century City	3656	34.05557	-118.41786	344
+	2	Montana City	3664	46.53771	-111.93277	344
+	2	Rogers City	3644	45.4214	-83.81833	343
+	2	Marin City	3656	37.86854	-122.50914	343
+	2	Canberra City	158	-35.28125	149.12927	343
+	2	Calvert City	3624	37.03339	-88.35004	341
+	2	Beach City	3618	29.66217	-94.88992	341
+	2	Central Heights-Midland City	3655	33.40372	-110.81541	341
+	2	Fairmont City	3633	38.64977	-90.09316	340
+	2	Mountain City	3629	36.47456	-81.80484	340
+	2	Paden City	3640	39.60285	-80.93677	340
+	2	Navy Yard City	3663	47.55343	-122.66458	340
+	2	Oakland City	3622	38.33866	-87.34501	339
+	2	Monroe City	3634	39.65365	-91.73461	339
+	2	Park City	3629	35.08203	-86.57111	339
+	2	Midland City	3617	31.31906	-85.49382	338
+	2	Cave City	3624	37.13672	-85.95692	338
+	2	Reed City	3644	43.87502	-85.51005	338
+	2	Lake City	3630	35.81619	-90.43427	337
+	2	Kimberling City	3634	36.6334	-93.41685	337
+	2	Citrus City	3618	26.32646	-98.3853	337
+	2	Liberty City	3618	32.44543	-94.94855	337
+	2	Cass City	3644	43.60085	-83.17467	337
+	2	Junction City	3624	37.58674	-84.79384	336
+	2	Chase City	3619	36.79931	-78.45833	336
+	2	La Porte City	3648	42.31499	-92.19213	336
+	2	Grant City	3645	40.58205	-74.10486	336
+	2	Royal City	3663	46.90097	-119.63059	335
+	2	Star City	3630	33.94288	-91.84347	334
+	2	Surf City	3636	34.42711	-77.54608	334
+	2	Mason City	3633	40.20227	-89.69816	334
+	2	Colorado City	3659	37.94529	-104.83526	334
+	2	Rockwell City	3648	42.39526	-94.63387	333
+	2	Sac City	3648	42.4222	-94.98971	333
+	2	Sea Isle City	3637	39.15345	-74.69294	332
+	2	Star City	3640	39.65841	-79.98645	331
+	2	Cuba City	3647	42.60555	-90.42985	331
+	2	Malad City	3661	42.19159	-112.2508	331
+	2	Spring City	3629	35.69201	-84.86078	330
+	2	Farmer City	3633	40.24337	-88.64257	330
+	2	Fall City	3663	47.56732	-121.88873	330
+	2	Union City	3638	35.39172	-97.94144	329
+	2	Johnson City	3618	30.27687	-98.41197	329
+	2	Gate City	3619	36.63788	-82.58099	329
+	2	Stephens City	3619	39.08344	-78.21806	329
+	2	Columbia City	3665	45.89011	-122.80705	329
+	2	Polk City	3621	28.18251	-81.82397	328
+	2	Dakota City	3651	42.41555	-96.41836	328
+	2	Mill City	3665	44.75401	-122.47814	328
+	2	Mackay City	154	-21.14463	149.18678	328
+	2	Cave City	3630	35.94174	-91.54847	327
+	2	Grove City	3621	26.91423	-82.32704	326
+	2	Coal City	3640	37.679	-81.21038	326
+	2	Howard City	3644	43.39558	-85.46782	326
+	2	Forest City	3639	41.65147	-75.46657	326

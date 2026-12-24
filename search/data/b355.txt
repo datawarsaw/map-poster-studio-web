@@ -1,0 +1,1342 @@
+#9b12d0181f73
+tao	1	Daojiang	623	25.49603	111.55146	100
+	2	Doi Tao	3322	17.95286	98.68458	100
+tao an	1	Baicheng	639	45.61751	122.83302	550
+tao an hsien	1	Baicheng	639	45.61751	122.83302	550
+tao chen	1	Yuxi	616	28.889	107.594	100
+tao chen hsien	1	Yuxi	616	28.889	107.594	100
+tao chiang	1	Taohuajiang	623	28.52554	112.12877	100
+	1	Daojiang	623	25.49603	111.55146	100
+tao chiang chen	1	Taohuajiang	623	28.52554	112.12877	100
+	1	Daojiang	623	25.49603	111.55146	100
+tao chou	1	Xincheng	613	34.67431	103.5868	431	Gannan Zangzu Zizhizhou
+	1	Daojiang	623	25.49603	111.55146	100
+tao chuang	1	Taozhuang	622	34.85	117.33333	478
+tao court	2	Tung Tao Court	1209	22.28181	114.22549	355
+tao fou	1	Xianshui	614	30.99145	101.12701	100
+tao fu	1	Xianshui	614	30.99145	101.12701	100
+tao fu hsien	1	Xianshui	614	30.99145	101.12701	100
+tao hsien	1	Daojiang	623	25.49603	111.55146	100
+tao hu ti	1	Douhudi	625	30.06056	112.22417	100
+tao hua chiang	1	Taohuajiang	623	28.52554	112.12877	100
+tao hung chen	1	Taohong	623	27.10107	110.99486	100
+tao kou	1	Daokou	619	35.56895	114.51593	475
+tao kou chen	1	Daokou	619	35.56895	114.51593	475
+tao lin	1	Hobor	636	41.27154	112.62663	100
+tao lin hsien	1	Hobor	636	41.27154	112.62663	100
+tao lo	1	Taoluo	622	35.27389	119.37028	479
+tao lo chen	1	Taoluo	622	35.27389	119.37028	479
+tao lu	1	Xifeng	631	42.73722	124.72222	479
+tao nan chen	1	Taonan	639	45.33319	122.78464	505
+tao nan fu	1	Taonan	639	45.33319	122.78464	505
+tao nan hsien	1	Taonan	639	45.33319	122.78464	505
+tao ngoi	0	Tao Ngoi	3359	16.99689	104.16672	100
+tao tien	1	Daotian	622	36.83389	118.89778	497
+tao trang	1	Zaozhuang	622	34.86472	117.55417	659
+tao tu	1	Xianshui	614	30.99145	101.12701	100
+tao wu	1	Xianshui	614	30.99145	101.12701	100
+tao yen	1	Baicheng	639	45.61751	122.83302	550
+tao yuan hsien	1	Zhangjiang	623	28.91103	111.4799	100
+tao yuen	1	Taoyuan	615	33.85278	117.77028	472
+taoan	1	Taonan	639	45.33319	122.78464	505
+taobei	0	Taobei	639	45.61863	122.82934	100
+taobei qu	1	Taobei	639	45.61863	122.82934	100
+taobin	0	Taobin	613	34.55249	103.68994	396
+taobli	1	Taobly	565	7.41388	-7.18576	400
+taobly	0	Taobly	565	7.41388	-7.18576	400
+taocheng	0	Taocheng	627	37.73442	115.67277	100
+	1	Yongchun	626	25.32493	118.28982	100
+	1	Daxin	633	22.83278	107.19646	100
+taochow	1	Lintan Chengguanzhen	613	34.68885	103.35242	436
+	1	Xincheng	613	34.67431	103.5868	431	Gannan Zangzu Zizhizhou
+taochow old city	1	Lintan Chengguanzhen	613	34.68885	103.35242	436
+taochzhou	1	Xincheng	613	34.67431	103.5868	431	Gannan Zangzu Zizhizhou
+taodeni	1	Taoudenni	2098	22.67691	-3.97922	348
+taodenni	1	Taoudenni	2098	22.67691	-3.97922	348
+taodunum	1	Dundee	1039	56.46913	-2.97489	517
+taoenoesoe	1	Tanusan	1299	-3.13371	133.64721	100
+taohong	0	Taohong	623	27.10107	110.99486	100
+taohuajiang	0	Taohuajiang	623	28.52554	112.12877	100
+taohuaping	1	Taohong	623	27.10107	110.99486	100
+taohuayuan	0	Taohuayuan	634	22.61062	113.88239	347
+taohwaping	1	Taohong	623	27.10107	110.99486	100
+taojiang	1	Taohuajiang	623	28.52554	112.12877	100
+taojiang xian	1	Taohuajiang	623	28.52554	112.12877	100
+taojuan	1	Taoyuan	3551	24.99368	121.29696	568
+taokow	1	Daokou	619	35.56895	114.51593	475
+taola	1	Ţūlā	1443	26.9789	56.2112	377
+taolanaro	1	Tôlanaro	1979	-25.03249	46.98329	485
+taole	1	Taulé	1022	48.60367	-3.90036	347
+taolekow	1	Taoluo	622	35.27389	119.37028	479
+taolin	0	Taolin	622	35.80006	119.53395	450
+taolou	1	Taoluo	622	35.27389	119.37028	479
+taoluo	0	Taoluo	622	35.27389	119.37028	479
+taon le vozh	1	Thaon-les-Vosges	1018	48.25	6.41667	390
+taonan	0	Taonan	639	45.33319	122.78464	505
+taonan shi	1	Taonan	639	45.33319	122.78464	505
+taoping	1	Taopingxiang	613	34.16109	104.9528	410
+taopingxiang	0	Taopingxiang	613	34.16109	104.9528	410
+taorima	1	Taormina	1458	37.85358	15.28851	376
+taormina	0	Taormina	1458	37.85358	15.28851	376
+taormine	1	Taormina	1458	37.85358	15.28851	376
+taoru	0	Tāoru	1372	28.21173	76.94984	435
+taos	0	Taos	3657	36.40725	-105.57307	376
+	0	Taos	3634	38.50643	-92.07101	306
+	2	Ranchos de Taos	3657	36.35864	-105.60946	340
+taos pueblo	0	Taos Pueblo	3657	36.43864	-105.54445	306
+taos puehblo	1	Taos Pueblo	3657	36.43864	-105.54445	306
+taoshan	0	Taoshan	638	45.76319	131.01152	100
+taoskala	1	Tapiola	989	60.17636	24.8085	383
+taouara	1	Tawara	571	9.65719	-5.65254	379
+taouchet tazouta	1	Tazouta	1899	33.66991	-4.63392	100
+taoudeni	1	Taoudenni	2098	22.67691	-3.97922	348
+taoudenit	1	Taoudenni	2098	22.67691	-3.97922	348
+taoudenni	0	Taoudenni	2098	22.67691	-3.97922	348
+taoudi	0	Taoudi	575	8.13701	-3.43473	375
+taouima	0	Taouima	1895	35.1299	-2.9279	100
+taoujdat	2	Aïn Taoujdat	1899	33.93575	-5.21328	449
+taoulokoult	1	Taouloukoult	1897	31.22218	-9.07943	100
+taouloukoult	0	Taouloukoult	1897	31.22218	-9.07943	100
+taounat	1	Taounate	1899	34.53661	-4.64009	461
+taounate	0	Taounate	1899	34.53661	-4.64009	461
+taounza	0	Taounza	1898	32.09368	-6.60607	100
+taouranke	1	Taurage	1813	55.25222	22.28972	433
+taourirt	0	Taourirt	1895	34.40731	-2.89732	505
+taousan lofos	1	Évosmos	1132	40.67056	22.90833	487
+taoyan	0	Taoyan	613	34.77044	103.79023	373
+taoyang	0	Taoyang	613	35.40135	103.85325	100
+taoyanxiang	1	Taoyan	613	34.77044	103.79023	373
+taoyuan	0	Taoyuan	3551	24.99368	121.29696	568
+	0	Taoyuan	615	33.85278	117.77028	472
+	0	Taoyuan	610	26.2283	100.56	454
+	0	Taoyuan	634	22.58041	113.96121	399
+	1	Zhangjiang	623	28.91103	111.4799	100
+taoyuan city	1	Taoyuan	3551	24.99368	121.29696	568
+taoyuan district	1	Taoyuan	3551	24.99368	121.29696	568
+taoyuan jiedao	1	Taoyuan	634	22.58041	113.96121	399
+taoyuan ju	0	Taoyuan Ju	634	22.61892	113.86024	378
+taoyuan qu	1	Taoyuan	3551	24.99368	121.29696	568
+taoyuan xian	1	Zhangjiang	623	28.91103	111.4799	100
+taozhou	0	Taozhou	617	30.90641	119.40865	517
+taozhou zhen	1	Taozhou	617	30.90641	119.40865	517
+taozhuang	0	Taozhuang	622	34.85	117.33333	478
+taoziwan	1	Daya	624	29.02564	107.88601	353
+tap	1	Tapachula de Córdova y Ordóñez	2274	14.91074	-92.26452	555
+	1	Tapa	898	59.26056	25.95861	371
+	1	Tapi	76	40.79361	19.88028	325
+tap house	1	Charlotte Amalie	3734	18.3419	-64.9307	460
+tap hus	1	Charlotte Amalie	3734	18.3419	-64.9307	460
+tapa	0	Tapa	1383	30.29794	75.36936	437
+	0	Tapa	898	59.26056	25.95861	371
+	1	Luminiș	2755	46.81332	26.45275	343
+tapa dalljak	1	Arevik	86	40.7417	43.9043	321
+tapa i estland	1	Tapa	898	59.26056	25.95861	371
+tapa olho	1	Teresina de Goiás	381	-13.77727	-47.26319	343
+tapachula	1	Tapachula de Córdova y Ordóñez	2274	14.91074	-92.26452	555
+tapachula de cordova y ordonez	0	Tapachula de Córdova y Ordóñez	2274	14.91074	-92.26452	555
+tapachule	1	Tapachula de Córdova y Ordóñez	2274	14.91074	-92.26452	555
+tapacingo	1	Tapotzingo	2281	18.20365	-93.01575	346
+tapacocha	0	Tapacocha	2494	-10.00974	-77.56831	251
+tapacula	1	Tapachula de Córdova y Ordóñez	2274	14.91074	-92.26452	555
+tapada	2	São José da Lagoa Tapada	359	-6.94056	-38.16222	385
+tapadalik	1	Arevik	86	40.7417	43.9043	321
+tapadibi	1	Haykavan	87	40.08893	44.03888	318
+tapadolag	1	Arevik	86	40.7417	43.9043	321
+tapadolak	1	Arevik	86	40.7417	43.9043	321
+tapadollak	1	Arevik	86	40.7417	43.9043	321
+tapah lu	1	Tapah Road	2301	4.16667	101.2	445
+tapah road	0	Tapah Road	2301	4.16667	101.2	445
+tapaiani	1	Topojan	71	40.37722	20.21333	100
+tapairihua	0	Tapairihua	2510	-14.14136	-73.14058	246
+	1	Yanaca	2510	-14.22574	-73.16012	282
+tapakhanok	1	Tappahannock	3619	37.92541	-76.85913	338
+tapal	1	Tapel	2555	18.28907	122.02915	341
+tapalang	0	Tapalang	1318	-2.8637	118.8672	100
+tapalapa	0	Tapalapa	2274	17.19052	-93.10445	329
+tapalapan	0	Tapalapan	2271	18.5324	-95.30609	337
+tapalke	1	Tapalqué	114	-36.35624	-60.02511	397
+tapalkjo	1	Tapalqué	114	-36.35624	-60.02511	397
+tapalpa	0	Tapalpa	2288	19.94567	-103.75932	376
+tapalque	0	Tapalqué	114	-36.35624	-60.02511	397
+tapalquen	1	Tapalqué	114	-36.35624	-60.02511	397
+tapan	1	Tappan	3645	41.02204	-73.94736	382
+tapan landing	1	Piermont	3645	41.04204	-73.91819	341
+tapanala	0	Tapanalá	2275	15.96587	-95.72562	317
+tapanatepec	1	San Pedro Tapanatepec	2275	16.37107	-94.19313	387
+tapanco	1	San José del Tapanco	2268	21.77097	-99.90847	323
+tapanila	0	Tapanila	989	60.26456	25.02157	349
+tapaninkjulja	1	Tapaninkylä	989	60.2638	24.99556	386
+tapaninkyla	0	Tapaninkylä	989	60.2638	24.99556	386
+tapaninkylae	0	Tapaninkylä	989	60.2638	24.99556	386
+tapaninvainio	0	Tapaninvainio	989	60.25995	24.98242	360
+taparang	1	Tapalang	1318	-2.8637	118.8672	100
+taparuba	0	Taparuba	378	-19.75861	-41.61556	353
+taparura	1	Sfax	3440	34.74056	10.76028	545
+tapas	0	Tapas	2547	11.2613	122.5364	337
+tapaua	0	Tapauá	368	-5.62833	-63.18333	423
+tapavank	1	Güzelsu	3498	38.75859	42.19184	327
+tapay	0	Tapay	2505	-15.57806	-71.93917	212
+	1	Karakoçan	3489	38.95178	40.02706	447
+tapayan	0	Tapayan	2558	7.29444	124.26611	351
+tapayrigua	1	Tapairihua	2510	-14.14136	-73.14058	246
+tapaz	1	Tapas	2547	11.2613	122.5364	337
+tape	1	Szeged	1273	46.253	20.14824	521
+	1	Tapa	898	59.26056	25.95861	371
+tapeguhe	0	Tapéguhé	566	6.52607	-6.78924	357
+tapeguia	0	Tapéguia	566	6.38718	-6.51022	350
+tapeikstles	1	Tapeixtles	2296	19.06912	-104.28339	100
+tapeixtles	0	Tapeixtles	2296	19.06912	-104.28339	100
+tapejara	0	Tapejara	380	-28.06806	-52.01389	439
+	0	Tapejara	376	-23.73306	-52.87333	421
+tapel	0	Tapel	2555	18.28907	122.02915	341
+tapera	0	Tapera	380	-28.62611	-52.87	403
+	0	Tapera	374	-27.68528	-48.55124	318
+	2	São José da Tapera	366	-9.55833	-37.38111	449
+taperakan	0	Taperakan	83	39.92511	44.59729	361
+tapere	0	Tapéré	571	9.08357	-5.86202	311
+taperoa	0	Taperoá	369	-13.53806	-39.09861	433
+	0	Taperoá	359	-7.2075	-36.82667	415
+taperoo	0	Taperoo	152	-34.80425	138.49593	318
+taperua	1	Taperoá	369	-13.53806	-39.09861	433
+tapes	0	Tapes	380	-30.67333	-51.39583	417
+tapextla	1	Santiago Tapextla	2275	16.3412	-98.44735	316
+tapeyo	0	Tapéyo	569	5.91498	-6.5916	302
+tapfgajm	1	Tapfheim	747	48.67322	10.68377	361
+tapfheim	0	Tapfheim	747	48.67322	10.68377	361
+tapfkhajm	1	Tapfheim	747	48.67322	10.68377	361
+tapgua	1	Tapéguia	566	6.38718	-6.51022	350
+taphan	2	Hua Taphan	3386	15.6971	104.4916	100
+taphan hin	0	Taphan Hin	3349	16.22095	100.41978	434
+taphaune	1	Old Tappan	3637	41.01065	-73.99125	378
+taphuis	1	Charlotte Amalie	3734	18.3419	-64.9307	460
+taphus	1	Charlotte Amalie	3734	18.3419	-64.9307	460
+taphuus	1	Charlotte Amalie	3734	18.3419	-64.9307	460
+taphys	1	Charlotte Amalie	3734	18.3419	-64.9307	460
+tapi	0	Tapi	76	40.79361	19.88028	325
+	1	Dabizhuang	630	39.19306	117.25583	377
+tapia	0	Tapia	2556	7.75417	126.01194	344
+	1	Tapia de Casariego	965	43.57019	-6.94383	358
+	1	Tapi	76	40.79361	19.88028	325
+	1	San José de Tapia	2271	18.84722	-96.95389	324
+	2	Chiautla de Tapia	2272	18.30149	-98.60339	406
+	2	Ciudad de Chiautla de Tapia	2272	18.3	-98.60389	401
+	2	Primo Tapia	2293	32.22095	-116.91551	369
+	2	Naranja de Tapia	2294	19.77668	-101.75977	350
+	2	Villa Tapia	785	19.30084	-70.42199	349
+	2	Villanueva de Tapia	947	37.18276	-4.33383	323
+tapia de casariego	0	Tapia de Casariego	965	43.57019	-6.94383	358
+tapia de kasarego	1	Tapia de Casariego	965	43.57019	-6.94383	358
+tapias de santa cruz pedro ruiz gonzalez	0	Tapias de Santa Cruz (Pedro Ruiz González)	2289	23.18889	-103.13111	318
+tapias de santa krus pedro ruis gonsales	1	Tapias de Santa Cruz (Pedro Ruiz González)	2289	23.18889	-103.13111	318
+tapiau	1	Gvardeysk	2795	54.64772	21.06513	412
+tapija de kasarego	1	Tapia de Casariego	965	43.57019	-6.94383	358
+tapijulapa	0	Tapijulapa	2281	17.45977	-92.77903	347
+tapikan	0	Tapikan	2558	6.85194	124.3225	335
+tapikhulapa	1	Tapijulapa	2281	17.45977	-92.77903	347
+tapilon	0	Tapilon	2550	11.2774	124.0306	389
+tapilula	0	Tapilula	2274	17.24933	-93.01682	387
+taping	0	Taping	1389	23.83685	85.49454	371
+	1	Quchi	624	31.03628	109.74886	411
+tapintengah	0	Tapintengah	1320	-2.9564	115.0372	100
+tapiobichke	1	Tápióbicske	1276	47.36096	19.68609	357
+tapiobicske	0	Tápióbicske	1276	47.36096	19.68609	357
+tapiodjorde	1	Tápiógyörgye	1276	47.33505	19.95276	356
+tapiogyoergye	0	Tápiógyörgye	1276	47.33505	19.95276	356
+tapiogyorgye	0	Tápiógyörgye	1276	47.33505	19.95276	356
+tapiohalesz	1	Tápiószőlős	1276	47.30248	19.85133	346
+tapiola	0	Tapiola	989	60.17636	24.8085	383
+	2	Pohjois-Tapiola	989	60.18694	24.797	385
+tapioles	0	Tapioles	959	41.85741	-5.49623	233
+tapiosag	0	Tápióság	1276	47.402	19.63047	344
+tapiosap	1	Sülysáp	1276	47.45206	19.53369	393
+tapioseche	1	Tápiószecső	1276	47.45	19.60923	378
+tapiosechjo	1	Tápiószecső	1276	47.45	19.60923	378
+tapiosele	1	Tápiószele	1276	47.33609	19.87724	376
+tapiosentmarton	1	Tápiószentmárton	1276	47.3399	19.74648	376
+tapioshag	1	Tápióság	1276	47.402	19.63047	344
+tapiosjoljosh	1	Tápiószőlős	1276	47.30248	19.85133	346
+tapiosuely	1	Sülysáp	1276	47.45206	19.53369	393
+tapiosuly	1	Sülysáp	1276	47.45206	19.53369	393
+tapioszecso	0	Tápiószecső	1276	47.45	19.60923	378
+tapioszele	0	Tápiószele	1276	47.33609	19.87724	376
+tapioszentmarton	0	Tápiószentmárton	1276	47.3399	19.74648	376
+tapioszollos	1	Tápiószőlős	1276	47.30248	19.85133	346
+tapioszolos	0	Tápiószőlős	1276	47.30248	19.85133	346
+tapira	0	Tapira	376	-23.32278	-53.06806	376
+	0	Tapira	378	-19.92222	-46.82306	362
+tapiracanga	1	Baianópolis	369	-12.30754	-44.53923	413
+tapirai	0	Tapiraí	373	-23.96361	-47.50722	390
+	0	Tapiraí	378	-19.88778	-46.02028	323
+tapiramuta	0	Tapiramutá	369	-11.84722	-40.79139	423
+tapiratiba	0	Tapiratiba	373	-21.46833	-46.74861	407
+tapla	1	Tapiola	989	60.17636	24.8085	383
+taplanszentkereszt	0	Táplánszentkereszt	1285	47.19496	16.69613	337
+tapleu	0	Tapleu	565	6.68495	-8.32038	311
+taplow	0	Taplow	1038	51.53299	-0.68682	338
+tapo	0	Tapo	2508	-11.39056	-75.56361	100
+tapolca	0	Tapolca	1279	46.88152	17.44117	425
+tapolcafo	1	Pápa	1279	47.33004	17.4674	452
+tapolcza	1	Tapolca	1279	46.88152	17.44117	425
+tapolezai	1	Tapolca	1279	46.88152	17.44117	425
+tapon	0	Tapon	2550	10.0631	123.4453	372	10.06° N 123.45° E
+	0	Tapon	2550	9.7715	123.5268	334	9.77° N 123.53° E
+tapona	1	Guadalupe Victoria	2292	24.44676	-104.12336	422
+taponac e florinhac	1	Taponnat	1015	45.77913	0.40894	310
+taponas	1	Las Taponas	2283	20.41813	-100.38334	330
+taponna flerinjak	1	Taponnat	1015	45.77913	0.40894	310
+taponna fljorinjak	1	Taponnat	1015	45.77913	0.40894	310
+taponnat	0	Taponnat	1015	45.77913	0.40894	310
+taponnat fleurignac	1	Taponnat	1015	45.77913	0.40894	310
+tapookra	1	Tapukrāh	1375	28.11072	76.8327	398
+tapotali	1	Tanrake Village	3546	-7.24562	177.14511	262
+tapotsingo	1	Tapotzingo	2281	18.20365	-93.01575	346
+tapotzingo	0	Tapotzingo	2281	18.20365	-93.01575	346
+tappahannock	0	Tappahannock	3619	37.92541	-76.85913	338
+tappalang	1	Tapalang	1318	-2.8637	118.8672	100
+tappan	0	Tappan	3645	41.02204	-73.94736	382
+	1	Old Tappan	3637	41.01065	-73.99125	378
+tappan landing	1	Piermont	3645	41.04204	-73.91819	341
+tappan slote	1	Piermont	3645	41.04204	-73.91819	341
+tappanhannocke towne	1	Tappahannock	3619	37.92541	-76.85913	338
+tappeh	2	Keshmesh Tappeh	1422	39.33896	44.39485	361
+	2	Gūg Tappeh	1422	37.0023	46.004	341
+	2	Gol Tappeh	1433	35.21904	48.20595	335
+	2	Gūk Tappeh	1431	39.3348	48.2294	313
+	2	Ney Tappeh	1424	37.03114	54.95781	311
+	2	Ūch Tappeh	1433	34.59991	48.98739	304
+	2	Toqor Tappeh	1424	36.86054	54.64681	301
+	2	Marāveh Tappeh	1424	37.9041	55.95596	100
+tappeh kabir	2	Gol Tappeh Kabīr	1418	35.48722	51.565	404
+tappeh ye esmailabad	0	Tappeh-ye Esmā‘īlābād	1420	37.0908	46.118	324
+tappeh ye kord	2	Ūch Tappeh-ye Kord	1422	37.03542	46.0499	316
+tappenbeck	0	Tappenbeck	754	52.47055	10.74068	311
+tapper lejk	1	Tupper Lake	3645	44.22395	-74.46406	355
+tapping	0	Tapping	151	-31.71947	115.79559	367
+tappiola	1	Tapiola	989	60.17636	24.8085	383
+tappus	1	Charlotte Amalie	3734	18.3419	-64.9307	460
+taps	1	Tapa	898	59.26056	25.95861	371
+tapsa	1	Tapiola	989	60.17636	24.8085	383
+tapsala	1	Tapiola	989	60.17636	24.8085	383
+tapska	1	Tapiola	989	60.17636	24.8085	383
+tapsku	1	Tapiola	989	60.17636	24.8085	383
+tapsu	1	Tapiola	989	60.17636	24.8085	383
+tapsula	1	Tapiola	989	60.17636	24.8085	383
+tapua	1	Limpio	2707	-25.16611	-57.48562	498
+tapuah	1	Taffūḩ	2669	31.53855	35.04966	398
+tapuarava	0	Tapuarava	2519	-18.46647	-136.46328	100
+tapuc	0	Tápuc	2509	-10.4547	-76.46209	100
+tapuio	1	São Miguel do Tapuio	367	-5.50361	-41.32333	425
+tapukrah	0	Tapukrāh	1375	28.11072	76.8327	398
+tapulikaupunki	0	Tapulikaupunki	989	60.27519	25.02163	394
+tapului	2	Poiana Țapului	2772	45.39344	25.54066	315
+tapuracuara	1	Santa Isabel do Rio Negro	368	-0.41389	-65.01917	441
+tapurah	0	Tapurah	382	-12.73714	-56.5136	418
+tapurucuara	1	Santa Isabel do Rio Negro	368	-0.41389	-65.01917	441
+tapuruqua	1	Santa Isabel do Rio Negro	368	-0.41389	-65.01917	441
+tapuruquara	1	Santa Isabel do Rio Negro	368	-0.41389	-65.01917	441
+tapyau	1	Gvardeysk	2795	54.64772	21.06513	412
+tapyra	1	Tapira	378	-19.92222	-46.82306	362
+taqa	1	Ţāqah	2468	17.04826	54.39063	420
+taqah	0	Ţāqah	2468	17.04826	54.39063	420
+taqanak	0	Ţāqānak	1435	32.22392	50.83904	379
+taqanroq	1	Taganrog	2786	47.23627	38.9053	545
+taqca khana	1	Ţāqchah Khānah	28	36.61922	69.62805	100
+taqchah khanah	0	Ţāqchah Khānah	28	36.61922	69.62805	100
+taqcheh khaneh	1	Ţāqchah Khānah	28	36.61922	69.62805	100
+taqi	2	Nakhl-e Taqī	1440	27.49752	52.58653	428
+taqna	1	Tacna	2515	-18.01465	-70.25362	546
+taquara	0	Taquara	377	-22.92576	-43.37977	503
+	0	Taquara	380	-29.65056	-50.78056	476
+	1	Santa Cecília do Pavão	376	-23.51722	-50.78361	353
+taquaracu	1	Taquaraçu de Minas	378	-19.67005	-43.68858	363
+	1	Taquaruçu do Sul	380	-27.39991	-53.46748	350
+taquaracu de minas	0	Taquaraçu de Minas	378	-19.67005	-43.68858	363
+taquarai	1	Taquaral de Goiás	381	-16.05369	-49.60312	361
+taquaral	0	Taquaral	373	-21.07194	-48.41028	342
+	1	Taquaral de Goiás	381	-16.05369	-49.60312	361
+taquaral de goias	0	Taquaral de Goiás	381	-16.05369	-49.60312	361
+taquarana	0	Taquarana	366	-9.645	-36.49722	429
+taquarassu	1	Taquaraçu de Minas	378	-19.67005	-43.68858	363
+taquaretinga	1	Taquaritinga do Norte	360	-7.90306	-36.04417	441
+taquari	0	Taquari	380	-29.79972	-51.86444	440
+	1	Taquarituba	373	-23.53306	-49.24444	439
+	1	Alto Taquari	382	-17.83614	-53.28247	406
+taquariaiva	1	Taquarivaí	373	-23.92444	-48.69306	384
+taquaritinga	0	Taquaritinga	373	-21.40611	-48.50472	476
+	1	Taquaritinga do Norte	360	-7.90306	-36.04417	441
+taquaritinga do norte	0	Taquaritinga do Norte	360	-7.90306	-36.04417	441
+taquarituba	0	Taquarituba	373	-23.53306	-49.24444	439
+taquarivai	0	Taquarivaí	373	-23.92444	-48.69306	384
+taquarucu do sul	0	Taquaruçu do Sul	380	-27.39991	-53.46748	350
+taquarussu	0	Taquarussu	375	-22.48778	-53.35139	356
+	1	Taquaraçu de Minas	378	-19.67005	-43.68858	363
+taquary	1	Taquari	380	-29.79972	-51.86444	440
+	1	Taquarituba	373	-23.53306	-49.24444	439
+taques	2	Santa Cruz de los Taques	3716	11.8235	-70.25637	440
+taquil	0	Taquil	876	-3.89018	-79.28906	100
+taquila	1	Taquile	2504	-15.76667	-69.68333	330
+taquile	0	Taquile	2504	-15.76667	-69.68333	330
+taquipaya	1	Tiquipaya	351	-17.33801	-66.21579	480
+tar	0	Tār	1376	25.3959	84.34328	379
+	0	Tar	1286	47.95371	19.7461	330
+	0	Tar	1241	45.30083	13.62528	306
+	1	Taranto	1460	40.46438	17.24707	530
+tar bei porec	1	Tar	1241	45.30083	13.62528	306
+tar kalaki	1	Torkālakī	1417	32.24367	48.84688	376
+tara	0	Tara	2840	56.89603	74.36938	443
+	0	Tara	1543	33.02435	130.17838	396
+	0	Tara	154	-27.27613	150.45676	336
+	0	Tara	2559	13.81667	122.98333	332
+tara cho	1	Tara	1543	33.02435	130.17838	396
+tara gills	1	Tara Hills	3656	37.99353	-122.31636	371
+tara hills	0	Tara Hills	3656	37.99353	-122.31636	371
+tara i russland	1	Tara	2840	56.89603	74.36938	443
+tara khils	1	Tara Hills	3656	37.99353	-122.31636	371
+taraba	1	Turabah	2871	21.21406	41.6331	437
+tarabai	0	Tarabai	373	-22.3025	-51.55917	382
+tarabazandah	1	Trabzon	3508	41.005	39.72694	539
+tarabha	0	Tarabha	1387	20.73252	83.67443	392
+tarabillas	1	Felipe Carrillo Puerto	2292	24.33283	-104.01083	331
+tarabin	1	Tirabin al-Sana	1334	31.34479	34.73867	306
+tarables	1	Tripoli	1884	32.88743	13.18733	641
+tarablus	1	Tirebolu	3514	41.00694	38.81389	423
+tarabqan	1	Forūtaqeh	1427	35.21402	58.51039	318
+tarabuco	0	Tarabuco	349	-19.18168	-64.91517	339
+tarabulus	1	Tripoli	1884	32.88743	13.18733	641
+	1	Tripoli	1741	34.43352	35.84415	536
+tarabulus al gharb	1	Tripoli	1884	32.88743	13.18733	641
+tarabulus el gharb	1	Tripoli	1884	32.88743	13.18733	641
+tarabya	0	Tarabya	3503	41.13361	29.04639	395
+taracena de guarena	1	Tarazona de Guareña	959	41.17206	-5.25005	261
+tarackoez	1	Teresva	3599	47.99769	23.69904	388
+tarackoz	1	Teresva	3599	47.99769	23.69904	388
+tarackraszna	1	Krasna	3599	48.22983	23.9444	347
+taraclia	0	Taraclia	1917	45.90321	28.66628	413
+taraco	0	Taraco	2504	-15.2977	-69.9783	327
+taracona	1	Tarazona	956	41.90475	-1.72678	405
+taradale	0	Taradale	468	51.11829	-113.93681	395
+	0	Taradale	2465	-39.53333	176.85	381
+taradale town district	1	Taradale	2465	-39.53333	176.85	381
+taradeau	0	Taradeau	1026	43.45444	6.42729	325
+taradell	0	Taradell	964	41.87495	2.28662	375
+taradjoe	1	Taraju	1297	-7.458	107.9812	100
+taradju	1	Taraju	1297	-7.458	107.9812	100
+taraf	2	Aţ Ţaraf	2869	25.36232	49.72757	433
+taraf ansar	2	Panipat Taraf Ansar	1372	29.41223	76.9547	463
+taraf makhdum zadgan	2	Panipat Taraf Makhdum Zadgan	1372	29.41607	76.98831	483
+taraf rajputan	2	Panipat Taraf Rajputan	1372	29.36089	76.94258	446
+tarafa ya lomokankro	1	Amonkro	573	7.08498	-5.03104	322
+tarafa ya marabadiassa	1	Marabadjassa	567	8.09424	-5.43596	347
+tarafal ڈy saw nkwlaw	1	Tarrafal de São Nicolau	701	16.56622	-24.35793	364
+taraghin	0	Tarāghin	1880	25.92333	14.42056	391
+taragi	0	Taragi	1515	32.26667	130.93333	396
+taragono	1	Tarragona	964	41.11905	1.24544	515
+taragt	1	Hüremt	2133	46.30241	102.44554	100
+taragual	0	Taragual	1228	14.75	-88.48333	302
+taragudo	0	Taragudo	951	40.82106	-3.0768	169
+taragui	1	Corrientes	115	-27.46784	-58.8344	554
+taraju	0	Taraju	1297	-7.458	107.9812	100
+tarakan	0	Tarakan	1315	3.31332	117.59152	541
+tarakaniv	0	Tarakaniv	3602	50.38011	25.70768	322
+tarakanov	1	Tarakaniv	3602	50.38011	25.70768	322
+tarakanuv	1	Tarakaniv	3602	50.38011	25.70768	322
+tarakatya	1	Yakuplu	3503	40.98894	28.67582	446
+tarakea	0	Tarakea	3565	-3.00083	37.56416	426
+tarakeswar	0	Tarakeswar	1385	22.88605	88.01363	448
+taraki	1	Taragi	1515	32.26667	130.93333	396
+tarakli	0	Taraklı	3526	40.39694	30.49278	359
+taraklija	1	Taraclia	1917	45.90321	28.66628	413
+tarakliya	1	Taraclia	1917	45.90321	28.66628	413
+taraklja	1	Taraclia	1917	45.90321	28.66628	413
+tarakrou	1	Farakro	573	7.80359	-4.01999	315
+taraksu	0	Taraksu	3455	38.15416	39.14837	100	38.15° N 39.15° E
+	0	Taraksu	3455	38.01667	39.08333	100	38.02° N 39.08° E
+taraksukoyu	1	Taraksu	3455	38.01667	39.08333	100	38.02° N 39.08° E
+taraktash	1	Dachne	3586	44.88448	34.98333	342
+tarakˌlija	1	Taraclia	1917	45.90321	28.66628	413
+taralang somon	1	Badrah	2123	49.61833	101.98972	100
+tarama	0	Tarama	1512	24.66851	124.70259	308
+taramacuaro	1	Tamándaro	2294	19.94903	-102.28504	317
+taramangalam	0	Tāramangalam	1363	11.69403	77.97035	448
+taramne	1	Tarano	1469	42.35593	12.59497	229
+tarampah	1	Tarempa	1317	3.21583	106.21722	100
+taramsah	1	Tremseh	3265	35.27181	36.50395	384
+taramseh	1	Tremseh	3265	35.27181	36.50395	384
+taramskoye	1	Taromske	3588	48.44278	34.78852	412
+taramundi	0	Taramundi	965	43.3602	-7.10828	292
+taran	1	Ayat	1712	52.83554	62.52078	350
+	2	Tarn Taran	1383	31.45191	74.92777	483
+tarana	0	Tarāna	1377	23.33383	76.04253	440
+taranagar	0	Tārānagar	1375	28.6686	75.03207	451
+	0	Taranagar	1388	23.96877	91.37081	419
+tarancon	0	Tarancón	951	40.00851	-3.00731	419
+tarandacuao	0	Tarandacuao	2286	20.0013	-100.51832	378
+tarandakuao	1	Tarandacuao	2286	20.0013	-100.51832	378
+tarandt	1	Tharandt	745	50.98525	13.58035	375
+taranga	1	Tarangnan	2546	11.9009	124.7459	344
+tarangambadi	1	Tharangambadi	1363	11.02764	79.85425	437
+tarangan	1	Tarangnan	2546	11.9009	124.7459	344
+taranganba	0	Taranganba	154	-23.14435	150.75139	304
+tarangnan	0	Tarangnan	2546	11.9009	124.7459	344
+tarani	1	Tătărani	2772	44.89763	26.03509	348
+tarankon	1	Tarancón	951	40.00851	-3.00731	419
+tarano	0	Tarano	1469	42.35593	12.59497	229
+taranovskoe	1	Ayat	1712	52.83554	62.52078	350
+tarant	1	Tarrant	3617	33.58344	-86.77277	379
+	1	Tharandt	745	50.98525	13.58035	375
+taranta	1	Tharandt	745	50.98525	13.58035	375
+taranta peligna	0	Taranta Peligna	1471	42.02052	14.17103	261
+tarantasca	0	Tarantasca	1467	44.49322	7.54459	293
+taranto	0	Taranto	1460	40.46438	17.24707	530
+taranu	1	Tarano	1469	42.35593	12.59497	229
+taraori	1	Tirāwari	1372	29.80147	76.92825	441
+tarapaca	0	Tarapacá	664	-2.892	-69.742	349
+tarapoa	0	Tarapoa	887	-0.12425	-76.3457	100
+tarapore	1	Tārāpur	1369	19.86499	72.68426	388
+tarapotas	1	Tarapoto	2495	-6.50139	-76.36556	100
+tarapoto	0	Tarapoto	2495	-6.50139	-76.36556	100
+tarapuku	1	Tarabuco	349	-19.18168	-64.91517	339
+tarapur	0	Tārāpur	1369	19.86499	72.68426	388
+	0	Tārāpur	1376	25.09067	86.66197	387
+tarapur pt vi	0	Tarapur Pt VI	1386	24.85159	92.76668	394
+tarapur town	1	Tārāpur	1369	19.86499	72.68426	388
+tarapur vii	0	Tarapur VII	1386	24.81308	92.78224	384
+taraputu	1	Tarapoto	2495	-6.50139	-76.36556	100
+taraq tas	1	Dachne	3586	44.88448	34.98333	342
+taraqli	1	Taraclia	1917	45.90321	28.66628	413
+taraqliya	1	Taraclia	1917	45.90321	28.66628	413
+tarara	0	Tarará	684	23.17452	-82.20655	366
+tararameo	2	San Juan Benito Juárez (San Juan Tararameo)	2294	19.91694	-101.12861	342
+tarare	0	Tarare	1020	45.89614	4.433	403
+tarariras	0	Tarariras	3674	-34.26555	-57.61866	382
+taras	0	Taraš	2776	45.46737	20.19867	313
+	1	Taraz	1715	42.89799	71.37334	555
+tarasauti	1	Tarasivtsi	3609	48.20557	26.36444	373
+tarasco	1	Tarascon	1026	43.80583	4.66028	417
+tarascon	0	Tarascon	1026	43.80583	4.66028	417
+	1	Tarascon-sur-Ariège	1027	42.8471	1.6056	356
+tarascon darieja	1	Tarascon-sur-Ariège	1027	42.8471	1.6056	356
+tarascon sur ariege	0	Tarascon-sur-Ariège	1027	42.8471	1.6056	356
+tarascon ussat	1	Tarascon-sur-Ariège	1027	42.8471	1.6056	356
+tarascona	1	Tarascon	1026	43.80583	4.66028	417
+tarascuni	1	Tarascon	1026	43.80583	4.66028	417
+taraseni	1	Tarashany	3609	48.11111	26.01429	300
+tarash	1	Taraš	2776	45.46737	20.19867	313
+tarashan	2	Sang Tarāshān	1419	36.48663	53.07463	324
+tarashani	1	Tarashany	3609	48.11111	26.01429	300
+tarashany	0	Tarashany	3609	48.11111	26.01429	300
+tarashcha	0	Tarashcha	3606	49.55719	30.49615	411
+tarashha	1	Tarashcha	3606	49.55719	30.49615	411
+tarasivci	1	Tarasivtsi	3609	48.20557	26.36444	373
+tarasivka	0	Tarasivka	3599	48.2087	23.8093	349
+	0	Tarasivka	3595	50.24561	34.34858	312	Poltava Raion
+	0	Tarasivka	3610	46.14458	33.11739	305
+	0	Tarasivka	3595	50.19464	32.486	300	Lubny Raion
+	2	Naholno-Tarasivka	3597	48.00134	39.47696	331
+	2	Vesela Tarasivka	3597	48.51444	39.07889	314	48.51° N 39.08° E
+	2	Vesela Tarasivka	3597	48.52844	39.0925	314	48.53° N 39.09° E
+tarasivtsi	0	Tarasivtsi	3609	48.20557	26.36444	373
+taraskon	1	Tarascon	1026	43.80583	4.66028	417
+taraskon sjur arezh	1	Tarascon-sur-Ariège	1027	42.8471	1.6056	356
+tarasona	1	Tarazona	956	41.90475	-1.72678	405
+tarasovcy	1	Tarasivtsi	3609	48.20557	26.36444	373
+tarasove	2	Klavdiievo-Tarasove	3606	50.58416	30.01134	367
+tarasovka	0	Tarasovka	2788	55.95722	37.84333	345
+	1	Tarasovskiy	2786	48.7296	40.36392	395
+	1	Vyshchetarasivka	3588	47.57106	34.88115	356
+	1	Tarasivka	3599	48.2087	23.8093	349
+	1	Vesela Tarasivka	3597	48.52844	39.0925	314	48.53° N 39.09° E
+	1	Tarasivka	3595	50.24561	34.34858	312	Poltava Raion
+	1	Tarasivka	3610	46.14458	33.11739	305
+	1	Tarasivka	3595	50.19464	32.486	300	Lubny Raion
+tarasovskij	1	Tarasovskiy	2786	48.7296	40.36392	395
+tarasovskiy	0	Tarasovskiy	2786	48.7296	40.36392	395
+tarassivtsi	1	Tarasivtsi	3609	48.20557	26.36444	373
+tarassona	1	Tarazona	956	41.90475	-1.72678	405
+taraszcza	1	Tarashcha	3606	49.55719	30.49615	411
+tarata	0	Tarata	351	-17.60898	-66.02135	391
+	0	Tarata	2515	-17.47444	-70.03278	349
+taratahi	1	Carterton	2456	-41.01827	175.5302	401
+taratara	2	La Cruz de Taratara	3716	11.06302	-69.71287	100
+tarato	0	Tarato	571	9.54002	-5.99511	334
+tarauaca	0	Tarauacá	385	-8.16139	-70.76556	464
+tarava	1	Tarawa	1638	1.3278	172.97696	491
+taravilla	0	Taravilla	951	40.69743	-1.96817	186
+taravillas	1	Felipe Carrillo Puerto	2292	24.33283	-104.01083	331
+tarawa	0	Tarawa	1638	1.3278	172.97696	491
+tarawa do sul	1	Tarawa	1638	1.3278	172.97696	491
+tarawa sud	1	Tarawa	1638	1.3278	172.97696	491
+taray	0	Taray	2503	-13.4275	-71.8675	270
+taraz	0	Taraz	1715	42.89799	71.37334	555
+taraza	0	Tarazá	644	7.58358	-75.40068	100
+	1	Taraz	1715	42.89799	71.37334	555
+tarazas	1	Taraz	1715	42.89799	71.37334	555
+tarazona	0	Tarazona	956	41.90475	-1.72678	405
+	1	Tarazona de la Mancha	951	39.25	-1.91667	381
+	1	Tarazona de Guareña	959	41.17206	-5.25005	261
+tarazona de aragon	1	Tarazona	956	41.90475	-1.72678	405
+tarazona de guarena	0	Tarazona de Guareña	959	41.17206	-5.25005	261
+tarazona de la guarena	1	Tarazona de Guareña	959	41.17206	-5.25005	261
+tarazona de la mancha	0	Tarazona de la Mancha	951	39.25	-1.91667	381
+taraዝ	1	Taraz	1715	42.89799	71.37334	555
+taraፋል	1	Tarrafal	702	15.27881	-23.75192	413
+taraፋል de sawo nikwelayu	1	Tarrafal de São Nicolau	701	16.56622	-24.35793	364
+tarb	1	Tarbes	1027	43.23407	0.07139	472
+tarba	1	Tarbes	1027	43.23407	0.07139	472
+tarbagatai	1	Tacheng	611	46.74535	82.95847	521
+	1	Tarbagatay	2849	51.48121	107.36378	362
+	1	Tarbagatay	2850	51.17608	109.09699	338
+tarbagataj	1	Tarbagatay	2849	51.48121	107.36378	362
+	1	Tarbagatay	2850	51.17608	109.09699	338
+tarbagatay	0	Tarbagatay	2849	51.48121	107.36378	362
+	0	Tarbagatay	2850	51.17608	109.09699	338
+	1	Tughyl	1707	47.72497	84.20585	383
+tarbagatayskoye	1	Tarbagatay	2849	51.48121	107.36378	362
+tarbaj	0	Tarbaj	1564	2.2085	40.11812	350
+tarbas	1	Tarbes	1027	43.23407	0.07139	472
+tarbatum	1	Tartu	902	58.38062	26.72509	496
+tarbe	1	Tarbes	1027	43.23407	0.07139	472
+tarbert	0	Tarbert	1039	55.86277	-5.41622	306
+tarbes	0	Tarbes	1027	43.23407	0.07139	472
+tarbha	1	Tarabha	1387	20.73252	83.67443	392
+tarbolton	0	Tarbolton	1039	55.51292	-4.48648	328
+tarbor e lay bisheh	0	Tarbor-e Lāy Bīsheh	1441	29.6095	52.8996	318
+tarbor e pain	1	Tarbor-e Lāy Bīsheh	1441	29.6095	52.8996	318
+tarboro	0	Tarboro	3636	35.89682	-77.5358	405
+tarbowton	1	Tarbolton	1039	55.51292	-4.48648	328
+tarcaia	0	Tărcaia	2765	46.63333	22.36667	333
+tarcal	0	Tarcal	1271	48.13333	21.35	352
+tarcau	0	Tarcău	2755	46.86667	26.13333	355
+tarcau gheuca	1	Tarcău	2755	46.86667	26.13333	355
+tarcea	0	Tarcea	2765	47.45	22.18333	343
+tarcento	0	Tarcento	1464	46.21251	13.21514	381
+tarcha sodo	0	Tarch’a Sodo	973	7.15139	37.17184	439
+tarchendo	1	Kangding	614	30.00222	101.9569	500
+tarchiha	1	maalot Tarshīhā	1331	33.01667	35.26667	436
+tarchin	1	Tarczyn	2572	51.98197	20.83394	359
+tarchonion	1	Tarquinia	1469	42.25419	11.75657	408
+tarchuna	1	Tarquinia	1469	42.25419	11.75657	408
+tarcienne	0	Tarcienne	256	50.31204	4.49676	335
+tarcina	1	Tarczyn	2572	51.98197	20.83394	359
+tarcint	1	Tarcento	1464	46.21251	13.21514	381
+tarcoola	2	Mount Tarcoola	151	-28.79859	114.6253	319
+tarcoola beach	0	Tarcoola Beach	151	-28.81001	114.62236	283
+tarcsafuerdo	1	Bad Tatzmannsdorf	146	47.33126	16.23067	289
+tarcsafurdo	1	Bad Tatzmannsdorf	146	47.33126	16.23067	289
+tarcso	1	Starčevo	2776	44.80729	20.70546	382
+tarcu sacuesc	1	Târgu Secuiesc	2757	46	26.13333	430
+tarczyn	0	Tarczyn	2572	51.98197	20.83394	359
+tard	0	Tard	1271	47.88333	20.61667	301
+tardaguila	0	Tardáguila	959	41.11493	-5.57423	238
+tardajos	0	Tardajos	959	42.34909	-3.817	281
+tarde	1	Taranto	1460	40.46438	17.24707	530
+tardelcuende	0	Tardelcuende	959	41.59402	-2.64439	278
+tardelkuehnde	1	Tardelcuende	959	41.59402	-2.64439	278
+tardelkuende	1	Tardelcuende	959	41.59402	-2.64439	278
+tardenois	2	Fère-en-Tardenois	1016	49.2	3.51667	353
+tardienta	0	Tardienta	956	41.97781	-0.53731	303
+tardiere	2	La Tardière	1021	46.6611	-0.73256	308
+tardos	0	Tardos	1284	47.66192	18.44416	321
+tardosbanya	1	Tardos	1284	47.66192	18.44416	321
+tardosked	1	Tvrdošovce	3179	48.0945	18.06686	371
+tardoskedd	1	Tvrdošovce	3179	48.0945	18.06686	371
+tare	0	Tare	2861	-1.7152	29.9033	354
+tarecuato	0	Tarecuato	2294	19.84365	-102.4652	395
+taree	0	Taree	155	-31.91099	152.45387	421
+tareen	1	Tarinkot	31	32.62998	65.87806	400
+tarehz	1	Chystyakove	3587	48.03876	38.59685	473
+tarejero	0	Tarejero	2294	19.82086	-101.7148	320
+tarekhero	1	Tarejero	2294	19.82086	-101.7148	320
+tarekuato	1	Tarecuato	2294	19.84365	-102.4652	395
+tarempa	0	Tarempa	1317	3.21583	106.21722	100
+tarempah	1	Tarempa	1317	3.21583	106.21722	100
+taremskoe	1	Taremskoye	2810	55.92889	43.04433	349
+taremskoje	1	Taremskoye	2810	55.92889	43.04433	349
+taremskoye	0	Taremskoye	2810	55.92889	43.04433	349
+taren point	0	Taren Point	155	-34.01936	151.11826	294
+tarent	1	Taranto	1460	40.46438	17.24707	530
+tarentaine marchal	2	Champs-sur-Tarentaine-Marchal	1020	45.4	2.56667	303
+tarentaise	2	Saint-Bon-Tarentaise	1020	45.43373	6.63686	330
+tarente	1	Taranto	1460	40.46438	17.24707	530
+tarento	1	Taranto	1460	40.46438	17.24707	530
+tarento taranto	1	Taranto	1460	40.46438	17.24707	530
+tarentum	0	Tarentum	3639	40.60146	-79.75977	365
+	1	Taranto	1460	40.46438	17.24707	530
+tareta	1	Taretán	2286	20.77784	-101.33563	305
+taretan	0	Taretan	2294	19.33439	-101.91782	381
+	0	Taretán	2286	20.77784	-101.33563	305
+tarf	2	El Tarf	862	36.7672	8.31377	413
+tarf birwadi	2	Nadgaon Tarf Birwadi	1369	18.10079	73.45632	369
+tarf rahur	2	Borivali Tarf Rahur	1369	19.37548	73.17921	376
+tarfah	2	Aţ Ţarfah	2724	25.37335	51.48992	365
+tarfaia	1	Tarfaya	1892	27.9392	-12.92604	375
+tarfaja	1	Tarfaya	1892	27.9392	-12.92604	375
+tarfaya	0	Tarfaya	1892	27.9392	-12.92604	375
+tarforst	0	Tarforst	749	49.74157	6.69196	319
+targ	2	Nowy Targ	2574	49.47783	20.03228	453
+	2	Filipeştii de Târg	2772	44.98333	25.78333	389
+	2	Domnești-Târg	2759	46.01667	27.18333	307
+	2	Stary Targ	2581	53.92335	19.17003	307
+	2	Fierbinţi-Târg	2768	44.682	26.401	100
+targ frumusica	1	Frumuşica	2740	47.53333	26.9	378
+targ sulita	1	Sulița	2740	47.65	26.91667	314
+targanica	1	Targanice	2574	49.80575	19.32444	359
+targanice	0	Targanice	2574	49.80575	19.32444	359
+targat	1	Hüremt	2133	46.30241	102.44554	100
+targata	1	Hüremt	2133	46.30241	102.44554	100
+targata suma	1	Hüremt	2133	46.30241	102.44554	100
+targatu	1	Hüremt	2133	46.30241	102.44554	100
+targatu somon	1	Hüremt	2133	46.30241	102.44554	100
+targatu sumu	1	Hüremt	2133	46.30241	102.44554	100
+targel glodurile	1	Izvoru Berheciului	2749	46.58333	27.21667	323
+targhobeh	1	Ţorqabeh	1427	36.3104	59.3735	432
+targino	2	Messias Targino	364	-6.07889	-37.51389	363
+targon	0	Targon	1015	44.73507	-0.2637	327
+targovichte	1	Târgovişte	2747	44.92543	25.4567	483
+	1	Targovishte	290	43.2512	26.57215	454
+targovishte	0	Targovishte	290	43.2512	26.57215	454
+	1	Târgovişte	2747	44.92543	25.4567	483
+targovisjte	1	Târgovişte	2747	44.92543	25.4567	483
+	1	Targovishte	290	43.2512	26.57215	454
+targoviste	0	Târgovişte	2747	44.92543	25.4567	483
+	1	Targovishte	290	43.2512	26.57215	454
+targovixte	1	Târgovişte	2747	44.92543	25.4567	483
+	1	Targovishte	290	43.2512	26.57215	454
+targowek	0	Targówek	2572	52.29185	21.04845	509
+targowica	1	Târgovişte	2747	44.92543	25.4567	483
+targowischte	1	Targovishte	290	43.2512	26.57215	454
+targowisko	0	Targowisko	2574	49.98473	20.29346	323
+targsoru vechi	0	Târgşoru Vechi	2772	44.86667	25.91667	393
+targsorul vechi	1	Târgşoru Vechi	2772	44.86667	25.91667	393
+targsorul vechiu	1	Târgşoru Vechi	2772	44.86667	25.91667	393
+targu bujor	0	Târgu Bujor	2770	45.86667	27.9	362
+targu carbunesti	0	Târgu Cărbuneşti	2766	44.95	23.51667	394
+targu carcinov	1	Topoloveni	2761	44.81667	25.08333	404
+targu cucu	1	Dumbrăveni	2759	45.53333	27.11667	362
+targu frumos	0	Târgu Frumos	2739	47.2	27	414
+targu jiu	0	Târgu Jiu	2766	45.05	23.28333	487
+targu lapus	0	Târgu Lăpuş	2771	47.45261	23.86539	100
+targu lapusului	1	Târgu Lăpuş	2771	47.45261	23.86539	100
+targu mures	0	Târgu Mureş	2754	46.54245	24.55747	533
+targu muresh	1	Târgu Mureş	2754	46.54245	24.55747	533
+targu neamt	0	Târgu Neamţ	2755	47.2	26.36667	431
+targu ocna	0	Târgu Ocna	2749	46.27899	26.61301	412
+targu okna	1	Târgu Ocna	2749	46.27899	26.61301	412
+targu sacuesc	1	Târgu Secuiesc	2757	46	26.13333	430
+targu sascut	1	Sascut	2749	46.2	27.1	400
+targu secuiesc	0	Târgu Secuiesc	2757	46	26.13333	430
+targu sekujesk	1	Târgu Secuiesc	2757	46	26.13333	430
+targu trotus	0	Târgu Trotuş	2749	46.26667	26.66667	373
+targu zhiju	1	Târgu Jiu	2766	45.05	23.28333	487
+targuist	0	Targuist	1894	34.93769	-4.31856	417
+targul carbunesti	1	Târgu Cărbuneşti	2766	44.95	23.51667	394
+targul cucului	1	Dumbrăveni	2759	45.53333	27.11667	362
+targul fierbinti	1	Fierbinţi-Târg	2768	44.682	26.401	100
+targul frumos	1	Târgu Frumos	2739	47.2	27	414
+targul jiu	1	Târgu Jiu	2766	45.05	23.28333	487
+targul lapusul	1	Târgu Lăpuş	2771	47.45261	23.86539	100
+targul lapusului	1	Târgu Lăpuş	2771	47.45261	23.86539	100
+targul mures	1	Târgu Mureş	2754	46.54245	24.55747	533
+targul neamt	1	Târgu Neamţ	2755	47.2	26.36667	431
+targul nicoresti	1	Nicoreşti	2770	45.93223	27.30866	379
+targul ocna	1	Târgu Ocna	2749	46.27899	26.61301	412
+targul plopana	1	Plopana	2749	46.68333	27.21667	352
+targul sacuesc	1	Târgu Secuiesc	2757	46	26.13333	430
+targul stanisesti	1	Stănişeşti	2749	46.43333	27.3	367
+targul trotusului	1	Târgu Trotuş	2749	46.26667	26.66667	373
+targusor	0	Târguşor	2760	44.45	28.41667	347
+targuvek	1	Targówek	2572	52.29185	21.04845	509
+targvist	1	Targuist	1894	34.93769	-4.31856	417
+targwwyshtې	1	Targovishte	290	43.2512	26.57215	454
+targwwyshtے	1	Târgovişte	2747	44.92543	25.4567	483
+tarhan qut	1	Tarkhankut	3586	45.54503	33.07769	332
+tarhazoute	1	Taghazout	1901	30.544	-9.707	372
+tarhit ouled hellal	0	Tarhit Ouled Hellal	827	35.08111	6.33375	349
+tarhjicht	0	Tarhjicht	1900	29.05827	-9.42877	386
+tarhjijt	1	Tarhjicht	1900	29.05827	-9.42877	386
+tarhovka	1	Tarkhovka	2778	60.06687	29.97435	355
+tarhuna	0	Tarhuna	1883	32.43501	13.6332	472
+tarhunah	1	Tarhuna	1883	32.43501	13.6332	472
+tari	0	Tari	2529	-5.845	142.94667	391
+	1	Taree	155	-31.91099	152.45387	421
+tariacuri	1	San Antonio Tariácuri	2294	19.87998	-101.74862	306
+tarialan	1	Harhiraa	2120	49.77849	91.90424	100
+	1	Badrah	2123	49.61833	101.98972	100
+tarian	1	Tarján	1284	47.61042	18.5107	345
+	1	Fāryāb	1440	28.90144	51.46423	335
+tariat	1	Horgo	2122	48.16	99.87556	100
+tarib	1	Al Atārib	3273	36.13907	36.82504	100
+tariba	0	Táriba	3721	7.82117	-72.22329	514
+tarica	0	Tarica	2494	-9.39361	-77.57472	100
+tariceanca veche	1	Stara Tsarychanka	3591	46.28873	29.86709	327
+tariceni	0	Tăriceni	2772	44.79624	25.96958	336
+taricha	1	Tarija	350	-21.53549	-64.72956	520
+tarichar kalan	0	Tarīchar Kalān	1377	25.41182	78.88997	389
+tarif	2	Aţ Ţārif	928	25.73826	32.63684	459
+tarif kalba	0	Ţarīf Kalbā	9	25.0695	56.33115	471
+tarifa	0	Tarifa	947	36.01393	-5.60695	426
+	0	Tarifa	880	-1.97887	-79.75455	100
+tariffvill	1	Tariffville	3641	41.90871	-72.7601	313
+tariffville	0	Tariffville	3641	41.90871	-72.7601	313
+tarifvil	1	Tariffville	3641	41.90871	-72.7601	313
+tarigrad	0	Ţarigrad	1929	48.04647	27.76474	367
+tarija	0	Tarija	350	-21.53549	-64.72956	520
+tariji	0	Tariji	2549	15.52112	120.61442	337
+tarikere	0	Tarikere	1370	13.70954	75.81382	458
+tarikha	1	Tarija	350	-21.53549	-64.72956	520
+tarikisiani	1	Tarxien	2175	35.8656	14.51506	394
+tarim	0	Tarim	3803	16.05694	48.99889	100
+tarimbaro	0	Tarímbaro	2294	19.79578	-101.17782	378
+	1	Campestre Tarímbaro	2294	19.775	-101.12917	344
+	2	Fraccionamiento Galaxia Tarímbaro	2294	19.76167	-101.19444	378
+	2	San Pedro Tarímbaro	2294	19.80516	-100.22286	313
+tarime	0	Tarime	3569	-1.35	34.36667	512
+tarimoro	0	Tarimoro	2286	20.28744	-100.75605	409
+tarin kowt	1	Tarinkot	31	32.62998	65.87806	400
+taringa	0	Taringa	154	-27.49061	152.97861	361
+tarinkot	0	Tarinkot	31	32.62998	65.87806	400
+tarinkˌot	1	Tarinkot	31	32.62998	65.87806	400
+tariran	1	Taviran	2558	7.12333	124.31972	346
+tariric	0	Tariric	2559	13.5723	123.2235	339
+taris	1	Taree	155	-31.91099	152.45387	421
+taritagaል	1	Tartagal	134	-22.51682	-63.8056	478
+taritaun	1	Tarrytown	3645	41.07621	-73.85875	406
+tariverde	0	Tariverde	2760	44.56268	28.60245	307
+tariverdi	1	Tariverde	2760	44.56268	28.60245	307
+tarixa	1	Tarija	350	-21.53549	-64.72956	520
+tarjalan	1	Harhiraa	2120	49.77849	91.90424	100
+tarjan	0	Tarján	1284	47.61042	18.5107	345
+tarjat	1	Horgo	2122	48.16	99.87556	100
+tarjicht	1	Tarhjicht	1900	29.05827	-9.42877	386
+tark	1	Tak	3330	16.86968	99.12898	438
+tarka	2	Ust’-Tarka	2842	55.56704	75.70557	364
+tarka sale	1	Tarko-Sale	2845	64.91611	77.77457	427
+tarkabad	1	Torkābād	1444	32.34141	53.96834	357
+tarkanovka	1	Torkanivka	3592	48.32094	29.15567	303
+tarkany	1	Tărcaia	2765	46.63333	22.36667	333
+tarkastad	0	Tarkastad	3848	-32.00893	26.25935	386
+tarken	1	Tarxien	2175	35.8656	14.51506	394
+tarkhan	1	Vishnyovka	3586	45.95966	33.95289	300
+tarkhankut	0	Tarkhankut	3586	45.54503	33.07769	332
+tarkhanlar	1	Pobednoye	3586	45.70109	34.44805	349
+tarkhany	1	Lermontovo	2809	52.99277	43.66141	322
+tarkhovka	0	Tarkhovka	2778	60.06687	29.97435	355
+tarkhuny	1	Tarhuna	1883	32.43501	13.6332	472
+tarki	0	Tarki	2819	42.94423	47.49527	402
+tarkio	0	Tarkio	3634	40.44028	-95.37776	317
+tarkkhi	1	Tarki	2819	42.94423	47.49527	402
+tarko	1	Tarcău	2755	46.86667	26.13333	355
+tarko sale	0	Tarko-Sale	2845	64.91611	77.77457	427
+tarkva	1	Tarkwa	1083	5.30383	-1.98956	470
+tarkvinii	1	Tarquinia	1469	42.25419	11.75657	408
+tarkvinija	1	Tarquinia	1469	42.25419	11.75657	408
+tarkviniya	1	Tarquinia	1469	42.25419	11.75657	408
+tarkwa	0	Tarkwa	1083	5.30383	-1.98956	470
+tarlac	1	Tarlac City	2549	15.48017	120.59794	560
+tarlac city	0	Tarlac City	2549	15.48017	120.59794	560
+tarlak	1	Tarlac City	2549	15.48017	120.59794	560
+tarlapalli	0	Tarlapalli	1367	18.83448	79.49068	399
+tarleton	0	Tarleton	1038	53.68005	-2.82968	393
+tarlevo	1	Tyarlevo	2778	59.70777	30.44543	319
+tarlisua	0	Târlişua	2756	47.38333	24.18333	100
+tarlok	1	Turlock	3656	37.49466	-120.84659	486
+tarlow	0	Tarłów	2575	51.0016	21.71474	290
+tarlugeni	1	Tărlungeni	2743	45.63333	25.75	386
+tarlungeni	0	Tărlungeni	2743	45.63333	25.75	386
+tarm	0	Tarm	770	55.90861	8.53041	362
+tarma	0	Tarma	2508	-11.41899	-75.68992	471
+tarmeno	1	Termeno	1468	46.34151	11.24228	346
+tarmiya	1	Aţ Ţārmīyah	1412	33.67444	44.39583	100
+tarmiyah	1	Aţ Ţārmīyah	1412	33.67444	44.39583	100
+tarmont	1	Thurmont	3626	39.62371	-77.41082	381
+tarms	1	Tarmstedt	754	53.22505	9.07763	356
+tarmshtedt	1	Tarmstedt	754	53.22505	9.07763	356
+tarmshtet	1	Tarmstedt	754	53.22505	9.07763	356
+tarmstedt	0	Tarmstedt	754	53.22505	9.07763	356
+tarn	2	Villemur-sur-Tarn	1027	43.86708	1.50281	375
+	2	Lisle-sur-Tarn	1027	43.85347	1.80983	359
+	2	Marssac-sur-Tarn	1027	43.91768	2.02921	341
+	2	Buzet-sur-Tarn	1027	43.77977	1.63301	326
+tarn taran	0	Tarn Taran	1383	31.45191	74.92777	483
+tarn vienne	1	Saint-Léonard-de-Noblat	1015	45.8371	1.49025	367
+tarna mare	0	Tarna Mare	2773	48.09175	23.19369	329
+tarnalelesz	0	Tarnalelesz	1270	48.05	20.18333	326
+tarnaoers	0	Tarnaörs	1270	47.59499	20.05254	327
+tarnaors	0	Tarnaörs	1270	47.59499	20.05254	327
+tarnasuyu	1	Turnasuyu	3511	40.975	37.991	338
+tarnau	1	Tarnów Opolski	2586	50.57631	18.08367	358
+tarnauca	1	Ternavka	3609	48.1211	26.22481	346
+tarnava	0	Târnava	2744	44.1444	25.56347	331
+	0	Târnava	2758	46.13975	24.28926	314
+tarnavatka	1	Tarnawatka	2571	50.53154	23.3959	300
+tarnave	2	Șaroș pe Târnave	2758	46.2	24.55	322
+tarnavele	1	Târnava	2744	44.1444	25.56347	331
+tarnaveni	0	Târnăveni	2754	46.33191	24.29662	446
+tarnawa dolna	0	Tarnawa Dolna	2574	49.7796	19.56545	318
+tarnawatka	0	Tarnawatka	2571	50.53154	23.3959	300
+tarnby	0	Tårnby	769	55.6303	12.60035	400
+tarndanya	1	Adelaide	152	-34.92866	138.59863	617
+tarndarnya	1	Adelaide	152	-34.92866	138.59863	617
+tarneit	0	Tarneit	156	-37.83634	144.65952	445
+tarner	1	Turner	3665	44.84318	-122.95287	330
+tarners fols	1	Turners Falls	3642	42.60425	-72.55648	365
+tarnersvill	1	Turnersville	3637	39.772	-75.053	357
+tarnkoviste	1	Targovishte	290	43.2512	26.57215	454
+tarnobjeg	1	Tarnobrzeg	2573	50.57304	21.67937	470
+tarnobrzeg	0	Tarnobrzeg	2573	50.57304	21.67937	470
+tarnobrzyg	1	Tarnobrzeg	2573	50.57304	21.67937	470
+tarnobzega	1	Tarnobrzeg	2573	50.57304	21.67937	470
+tarnobzegas	1	Tarnobrzeg	2573	50.57304	21.67937	470
+tarnobzhag	1	Tarnobrzeg	2573	50.57304	21.67937	470
+tarnobzheg	1	Tarnobrzeg	2573	50.57304	21.67937	470
+tarnobzhege	1	Tarnobrzeg	2573	50.57304	21.67937	470
+tarnogaj	0	Tarnogaj	2582	51.0817	17.0634	396
+tarnogrod	0	Tarnogród	2571	50.3609	22.74174	353
+tarnogroda	1	Tarnogród	2571	50.3609	22.74174	353
+tarnogrud	1	Tarnogród	2571	50.3609	22.74174	353
+tarnogrudas	1	Tarnogród	2571	50.3609	22.74174	353
+tarnogskij gorodok	1	Tarnogskiy Gorodok	2790	60.49972	43.57611	374
+tarnogskiy gorodok	0	Tarnogskiy Gorodok	2790	60.49972	43.57611	374
+tarnok	0	Tárnok	1276	47.37327	18.84579	403
+tarnopol	1	Ternopil	3596	49.55404	25.59067	535
+tarnopoli	1	Ternopil	3596	49.55404	25.59067	535
+tarnopolis	1	Ternopil	3596	49.55404	25.59067	535
+tarnos	0	Tarnos	1015	43.5417	-1.46281	406
+tarnose	1	Tarnos	1015	43.5417	-1.46281	406
+tarnov	1	Tarnów	2574	50.01381	20.98698	507
+tarnova	0	Târnova	2746	46.31667	21.8	379
+	0	Târnova	2735	45.3425	22.00611	327
+	1	Tarnów	2574	50.01381	20.98698	507
+tarnovo	1	Veliko Tŭrnovo	274	43.08124	25.62904	477
+	2	Malko Tarnovo	284	41.97958	27.52477	352
+tarnovske gori	1	Tarnowskie Góry	2579	50.44548	18.86147	478
+tarnovske gurai	1	Tarnowskie Góry	2579	50.44548	18.86147	478
+tarnovske guri	1	Tarnowskie Góry	2579	50.44548	18.86147	478
+tarnovske gury	1	Tarnowskie Góry	2579	50.44548	18.86147	478
+tarnovski guri	1	Tarnowskie Góry	2579	50.44548	18.86147	478
+tarnovskje gori	1	Tarnowskie Góry	2579	50.44548	18.86147	478
+tarnow	0	Tarnów	2574	50.01381	20.98698	507
+	0	Tarnow	750	53.77941	12.01785	311
+	1	Tarnów Opolski	2586	50.57631	18.08367	358
+tarnow opolski	0	Tarnów Opolski	2586	50.57631	18.08367	358
+tarnowiec	0	Tarnowiec	2574	49.98164	20.98655	317
+	0	Tarnowiec	2573	49.73108	21.57663	308
+tarnowitz	1	Tarnowskie Góry	2579	50.44548	18.86147	478
+tarnowka	0	Tarnówka	2584	53.34174	16.85273	312
+tarnowke	1	Tarnówka	2584	53.34174	16.85273	312
+tarnowo	1	Veliko Tŭrnovo	274	43.08124	25.62904	477
+tarnowo podgorne	0	Tarnowo Podgórne	2584	52.46642	16.66326	363
+tarnowska	2	Dąbrowa Tarnowska	2574	50.17462	20.98633	405
+tarnowske gury	1	Tarnowskie Góry	2579	50.44548	18.86147	478
+tarnowskie gory	0	Tarnowskie Góry	2579	50.44548	18.86147	478
+tarnsjo	0	Tärnsjö	2931	60.15	16.93333	307
+tarnuu	1	Tarnów	2574	50.01381	20.98698	507
+tarnuv	1	Tarnów	2574	50.01381	20.98698	507
+tarnuvas	1	Tarnów	2574	50.01381	20.98698	507
+tarnuw	1	Tarnów	2574	50.01381	20.98698	507
+taro	0	Taro	2887	-6.71111	156.39722	303
+	2	Borgo Val di Taro	1463	44.48899	9.76906	374
+	2	Fornovo di Taro	1463	44.69465	10.10178	348
+	2	Ponte Taro	1463	44.82872	10.21037	338
+	2	Ozzano Taro	1463	44.70969	10.14086	306
+taroa	0	Taroa	1998	8.70576	171.2275	100
+taroda	0	Taroda	959	41.34798	-2.43318	193
+taroe	1	Taroa	1998	8.70576	171.2275	100
+taroeloeng	1	Tarutung	1289	2.01467	98.96548	460
+taroetoeng	1	Tarutung	1289	2.01467	98.96548	460
+tarogong	0	Tarogong	1297	-7.1902	107.8874	100
+tarola	1	Tyarlevo	2778	59.70777	30.44543	319
+taromske	0	Taromske	3588	48.44278	34.78852	412
+taromskoe	1	Taromske	3588	48.44278	34.78852	412
+taromskoye	1	Taromske	3588	48.44278	34.78852	412
+tarong	0	Tarong	2547	11.5314	123.132	338
+tarongers	2	Albalat dels Tarongers	949	39.7	-0.33333	291
+taronik	0	Taronik	87	40.13367	44.19957	339
+taronta	1	Toronto	469	43.65333	-79.38389	645
+taroona	0	Taroona	157	-42.9452	147.3484	317
+taropec	1	Toropets	2777	56.49954	31.6392	415
+taroual	1	Teroual	1903	34.67452	-5.27331	100
+tarouca	0	Tarouca	2681	41.01763	-7.77547	353
+taroudannt	1	Taroudant	1901	30.47028	-8.87695	494
+taroudant	0	Taroudant	1901	30.47028	-8.87695	494
+taroussa	1	Tarusa	2801	54.72467	37.1722	401
+taroutyne	1	Bessarabske	3591	46.18757	29.14635	376
+tarp	0	Tarp	756	54.66667	9.4	376
+	0	Tarp	768	55.52511	8.4639	323
+tarpa	0	Tarpa	1267	48.1048	22.53744	337
+tarpanchi	1	Okunevka	3586	45.36855	32.76357	273
+tarpei viladzh	1	Tarpey Village	3656	36.79301	-119.70097	359
+tarpey village	0	Tarpey Village	3656	36.79301	-119.70097	359
+tarpi villedzh	1	Tarpey Village	3656	36.79301	-119.70097	359
+tarpon spgs	1	Tarpon Springs	3621	28.14612	-82.75677	439
+tarpon springs	0	Tarpon Springs	3621	28.14612	-82.75677	439
+tarpon sprinnks	1	Tarpon Springs	3621	28.14612	-82.75677	439
+tarporley	0	Tarporley	1038	53.15918	-2.66867	342
+tarquah	1	Tarkwa	1083	5.30383	-1.98956	470
+tarqui	0	Tarqui	649	2.11248	-75.82419	421
+	2	Nueva Tarqui	871	-3.45864	-78.66442	100
+tarquinia	0	Tarquinia	1469	42.25419	11.75657	408
+tarqumia	1	Tarqūmyā	2669	31.57551	35.01223	415
+tarqumiya	1	Tarqūmyā	2669	31.57551	35.01223	415
+tarqumiyah	1	Tarqūmyā	2669	31.57551	35.01223	415
+tarqumya	0	Tarqūmyā	2669	31.57551	35.01223	415
+tarqumye	1	Tarqūmyā	2669	31.57551	35.01223	415
+tarra	2	El Tarra	655	8.57506	-73.09607	352
+tarraba	1	Terralba	1457	39.72056	8.63504	398
+tarraco	1	Tarragona	964	41.11905	1.24544	515
+tarrafal	0	Tarrafal	702	15.27881	-23.75192	413
+	1	Tarrafal de São Nicolau	701	16.56622	-24.35793	364
+tarrafal de san nicolas	1	Tarrafal de São Nicolau	701	16.56622	-24.35793	364
+tarrafal de san nikolau	1	Tarrafal de São Nicolau	701	16.56622	-24.35793	364
+tarrafal de sao nicolau	0	Tarrafal de São Nicolau	701	16.56622	-24.35793	364
+tarrafas	0	Tarrafas	365	-6.68444	-39.76139	388
+tarragindi	0	Tarragindi	154	-27.52713	153.04556	374
+tarrago	1	Tarragona	964	41.11905	1.24544	515
+tarragona	0	Tarragona	964	41.11905	1.24544	515
+	0	Tarragona	2556	7.0491	126.44708	358
+tarragone	1	Tarragona	964	41.11905	1.24544	515
+tarranoa	1	Olbia	1457	40.92337	9.49802	478
+tarrant	0	Tarrant	3617	33.58344	-86.77277	379
+tarrant city	1	Tarrant	3617	33.58344	-86.77277	379
+tarras	1	Taraš	2776	45.46737	20.19867	313
+tarrawanna	0	Tarrawanna	155	-34.38152	150.88799	301
+tarrega	0	Tàrrega	964	41.64704	1.13957	422
+tarrelobaton	1	Torrelobatón	959	41.64942	-5.02526	278
+tarrenc	1	Tarrenz	149	47.26667	10.76667	345
+tarrent	1	Tarrant	3617	33.58344	-86.77277	379
+tarrenz	0	Tarrenz	149	47.26667	10.76667	345
+tarriba	2	Empaque Tarriba	2291	23.90028	-106.93111	311
+tarritaun	1	Tarrytown	3645	41.07621	-73.85875	406
+tarro	0	Tarro	155	-32.8	151.66667	322
+tarros	2	San José de Tarros	1231	15.3	-88.7	322
+tarry town	1	Tarrytown	3645	41.07621	-73.85875	406
+tarrytown	0	Tarrytown	3645	41.07621	-73.85875	406
+tars	0	Tårs	766	57.38333	10.11667	326
+	1	Tarsus	3484	36.91766	34.89277	554
+tarsadi	0	Tarsadi	1378	21.46996	72.9521	447
+tarsale	1	Tarko-Sale	2845	64.91611	77.77457	427
+tarsali	0	Tarsali	1378	22.25629	73.2167	369
+tarsas	1	Tarsus	3484	36.91766	34.89277	554
+tarscen	1	Tarxien	2175	35.8656	14.51506	394
+tarse	1	Tarsus	3484	36.91766	34.89277	554
+tarsei	2	Valea Târsei	2772	45.17711	25.63323	280
+tarshien	1	Tarxien	2175	35.8656	14.51506	394
+tarshiha	2	maalot Tarshīhā	1331	33.01667	35.26667	436
+tarshihah	1	maalot Tarshīhā	1331	33.01667	35.26667	436
+tarshin	1	Tarxien	2175	35.8656	14.51506	394
+tarsia	0	Tarsia	1456	39.62311	16.27337	314
+	1	Adapazarı	3526	40.78056	30.40333	546
+tarsiab	0	Tarsīāb	1419	36.59405	52.28117	325
+tarsinas	1	Tarxien	2175	35.8656	14.51506	394
+tarskoe	1	Tarskoye	2797	42.96606	44.7754	365
+tarskoje	1	Tarskoye	2797	42.96606	44.7754	365
+tarskoye	0	Tarskoye	2797	42.96606	44.7754	365
+tarso	0	Tarso	644	5.86467	-75.82192	343
+	1	Tarsus	3484	36.91766	34.89277	554
+tarsolt	0	Târşolţ	2773	47.95	23.35	100
+tarsoltel	0	Târşolţel	2773	47.95	23.35	317
+tarson	1	Tarsus	3484	36.91766	34.89277	554
+tarsos	1	Tarsus	3484	36.91766	34.89277	554
+tarsouat	0	Tarsouat	1901	29.58153	-9.02664	100
+tarsous	1	Tarsus	3484	36.91766	34.89277	554
+tarsus	0	Tarsus	3484	36.91766	34.89277	554
+tarsus i mersin	1	Tarsus	3484	36.91766	34.89277	554
+tartagal	0	Tartagal	134	-22.51682	-63.8056	478
+tartagalis	1	Tartagal	134	-22.51682	-63.8056	478
+tartanedo	0	Tartanedo	951	40.99347	-1.92459	226
+tartanel	1	Çanakkale	3467	40.15552	26.41271	516
+tartano	0	Tartano	1466	46.10554	9.67864	157
+tartar	0	Tartar	202	40.34201	46.93161	431
+tartaro	0	Tartaro	2549	15.16667	121.01667	372
+tartarov	1	Tatariv	3608	48.34135	24.57666	318
+tartarugalzinho	0	Tartarugalzinho	370	1.50556	-50.91194	425
+tartas	0	Tartas	1015	43.83248	-0.80895	349
+tartasesti	0	Tărtăşeşti	2747	44.57722	25.81278	371
+tartaګal	1	Tartagal	134	-22.51682	-63.8056	478
+tarter	2	El Tarter	1	42.57952	1.65362	301
+tartiki	0	Tartiki	3391	37.58221	68.13347	337
+tartki	1	Tartiki	3391	37.58221	68.13347	337
+tartku	1	Tartiki	3391	37.58221	68.13347	337
+tartl krik	1	Turtle Creek	3639	40.4059	-79.82505	372
+tartl lejk	1	Turtle Lake	3647	45.3944	-92.14241	302
+tartl rok	1	Turtle Rock	3656	33.64335	-117.81015	409
+tartlau	1	Prejmer	2743	45.71667	25.76667	391
+tartous	1	Ţarţūs	3271	34.88902	35.88659	566
+tartouss	1	Ţarţūs	3271	34.88902	35.88659	566
+tartrang	1	Tărlungeni	2743	45.63333	25.75	386
+tartto	1	Tartu	902	58.38062	26.72509	496
+tartu	0	Tartu	902	58.38062	26.72509	496
+tartu linn	1	Tartu	902	58.38062	26.72509	496
+tartus	0	Ţarţūs	3271	34.88902	35.88659	566
+tarua	1	Tavua	999	-17.44221	177.86221	395
+tarub	0	Tarub	1295	-6.93333	109.16667	488
+tarucache	1	Tarucachi	2515	-17.52575	-70.03156	263
+tarucachi	0	Tarucachi	2515	-17.52575	-70.03156	263
+tarucane	1	Tarucani	2505	-16.18347	-71.06158	249
+tarucani	0	Tarucani	2505	-16.18347	-71.06158	249
+tarudant	1	Taroudant	1901	30.47028	-8.87695	494
+tarudantas	1	Taroudant	1901	30.47028	-8.87695	494
+tarudante	1	Taroudant	1901	30.47028	-8.87695	494
+tarugu mureshu	1	Târgu Mureş	2754	46.54245	24.55747	533
+tarui	0	Tarui	1518	35.36667	136.53333	444
+taruma	0	Tarumã	373	-22.74667	-50.57722	417
+tarumi	1	Tarumizu	1522	31.48333	130.7	428
+tarumirim	0	Tarumirim	378	-19.28083	-42.00667	417
+tarumizu	0	Tarumizu	1522	31.48333	130.7	428
+tarumovka	0	Tarumovka	2819	44.07611	46.53602	372
+tarun city	1	Jalālābād	20	34.42647	70.45153	543
+taruna	1	Tahuna	1294	3.61099	125.4858	455
+tarungemi	1	Tărlungeni	2743	45.63333	25.75	386
+tarus	0	Tarus	1296	-10.1329	123.6878	100
+tarusa	0	Tarusa	2801	54.72467	37.1722	401
+tarusan	0	Tarusan	2553	8.65461	117.5104	349
+taruso	1	Tarusa	2801	54.72467	37.1722	401
+tarussa	1	Tarusa	2801	54.72467	37.1722	401
+tarut	0	Tārūt	2869	26.5733	50.04028	493
+tarut fort	1	Tārūt	2869	26.5733	50.04028	493
+tarutin	1	Bessarabske	3591	46.18757	29.14635	376
+tarutine	1	Bessarabske	3591	46.18757	29.14635	376
+tarutino	1	Bessarabske	3591	46.18757	29.14635	376
+tarutung	0	Tarutung	1289	2.01467	98.96548	460
+tarutyne	1	Bessarabske	3591	46.18757	29.14635	376
+tarutyneh	1	Bessarabske	3591	46.18757	29.14635	376
+tarvasjoki	0	Tarvasjoki	987	60.58333	22.73333	329
+tarvieg	1	Thouaré-sur-Loire	1021	47.26957	-1.44354	386
+tarvin	0	Tarvin	1038	53.19737	-2.76548	337
+tarvis	1	Tarvisio	1464	46.50567	13.58689	340
+tarvisio	0	Tarvisio	1464	46.50567	13.58689	340
+tarvisium	1	Treviso	1462	45.66673	12.2416	493
+	1	Tarvisio	1464	46.50567	13.58689	340
+tarvizak	0	Ţarvīzak	1429	35.86512	49.60647	301
+tarvizia	1	Tarvisio	1464	46.50567	13.58689	340
+tarvizijus	1	Tarvisio	1464	46.50567	13.58689	340
+tarvizio	1	Tarvisio	1464	46.50567	13.58689	340
+tarwe dorp	1	Tarrytown	3645	41.07621	-73.85875	406
+tarwں	1	Taro	2887	-6.71111	156.39722	303
+tarxien	0	Tarxien	2175	35.8656	14.51506	394
+taryaalan suma	1	Badrah	2123	49.61833	101.98972	100
+taryaalang suma	1	Harhiraa	2120	49.77849	91.90424	100
+	1	Badrah	2123	49.61833	101.98972	100
+taryalang	1	Badrah	2123	49.61833	101.98972	100
+taryalang somon	1	Badrah	2123	49.61833	101.98972	100
+taryalang sumu	1	Badrah	2123	49.61833	101.98972	100
+taryalyang somon	1	Badrah	2123	49.61833	101.98972	100
+taryfa	1	Tarifa	947	36.01393	-5.60695	426
+taryjana	1	Torriana	1463	43.98485	12.38541	271
+taryta dzi sena	1	Torrita di Siena	1470	43.17245	11.78376	373
+tarzhok	1	Torzhok	2777	57.0436	34.96221	469
+tarzo	0	Tarzo	1462	45.97711	12.22917	319
+tarګw jyw	1	Târgu Jiu	2766	45.05	23.28333	487
+tarګw mwrys	1	Târgu Mureş	2754	46.54245	24.55747	533
+tarګwwyshty	1	Târgovişte	2747	44.92543	25.4567	483
+tas	1	Tashkent	3695	41.26465	69.21627	660
+tas biesh	1	Ta’ Xbiex	2174	35.89907	14.49456	331
+tas sliema	1	Sliema	2176	35.91247	14.50175	435
+tasa de agua okho sarko	1	Taza de Agua Ojo Zarco	2271	18.78333	-97.20222	317
+tasabat	1	Tekke	3519	40.71556	36.19247	100
+tasad	0	Tășad	2765	46.93773	22.12516	311
+tasagil	0	Taşağıl	3450	36.92122	31.23619	367
+tasakil	1	Tazaquil	2268	21.49111	-98.94	305
+tasakorte	1	Tazacorte	952	28.64186	-17.93394	375
+tasala	1	Tapiola	989	60.17636	24.8085	383
+	1	Tashla	2827	51.77191	52.74104	382
+tasanne	0	Tasanne	984	61.51845	23.92676	285
+tasaom	2	Ângk Tasaôm	1618	11.0129	104.67292	421
+tasar	1	Taszár	1281	46.37467	17.90594	331
+tasara	1	Tassara	2345	16.80472	5.64417	343
+tasaul	1	Piatra	2760	44.40492	28.56143	312
+tasbiesch	1	Ta’ Xbiex	2174	35.89907	14.49456	331
+tasboget	1	Tasbuget	1708	44.77018	65.55461	422
+tasbuget	0	Tasbuget	1708	44.77018	65.55461	422
+tasbunar	1	Kam'yanka	3591	45.56386	28.88191	354
+tasca	0	Taşca	2755	46.9	26.01667	343
+taschendorf	1	Markt Taschendorf	747	49.70111	10.55557	304
+taschir	1	Tashir	92	41.11922	44.28649	389
+taschkent	1	Tashkent	3695	41.26465	69.21627	660
+taschkurgan	1	Tashqorghan	611	37.77763	75.22478	395
+tasci	1	Bakırdağı	3474	38.21597	35.79021	100
+tasco	0	Tasco	642	5.91044	-72.78001	326
+	1	Taxco de Alarcón	2270	18.55708	-99.60512	470
+tascott	0	Tascott	155	-33.45017	151.31375	290
+tasdelen	0	Taşdelen	3464	38.8381	38.50457	100
+taseevo	1	Taseyevo	2838	57.21695	94.89407	393
+tasejevo	1	Taseyevo	2838	57.21695	94.89407	393
+tasek gelugor	1	Tasek Glugor	2305	5.48032	100.49849	513
+tasek gelugur	1	Tasek Glugor	2305	5.48032	100.49849	513
+tasek glugor	0	Tasek Glugor	2305	5.48032	100.49849	513
+tasen	1	Taceno	1466	46.02253	9.364	271
+taseyevo	0	Taseyevo	2838	57.21695	94.89407	393
+taseyevskoye	1	Taseyevo	2838	57.21695	94.89407	393
+tasgala	1	Karaberd	86	40.54309	43.83331	302
+tasgaon	0	Tāsgaon	1369	17.037	74.60171	458
+tasgetium	1	Eschenz	553	47.64793	8.87472	318
+tash	2	Tīr Tāsh	1419	36.71059	53.74102	341
+tash kala	1	Karaberd	86	40.54309	43.83331	302
+tash komur	1	Tash-Kumyr	1608	41.34612	72.21707	437
+tash kumyr	0	Tash-Kumyr	1608	41.34612	72.21707	437
+tash kurghan	1	Tashqorghan	611	37.77763	75.22478	395
+tash qurghan	1	Tashqorghan	611	37.77763	75.22478	395
+tashan	0	Tashan	615	34.33611	117.56667	477
+	0	Tashan	3606	50.04741	31.84105	100
+tashanta	0	Tashanta	2847	49.71573	89.19425	330
+tashara	0	Tashara	2842	55.5195	83.5094	353
+tashaul	1	Piatra	2760	44.40492	28.56143	312
+tashauz	1	Daşoguz	3415	41.83625	59.96661	530
+tashbulak	1	Toshbuloq	3698	40.91617	71.57819	446
+tashbunar	1	Kam'yanka	3591	45.56386	28.88191	354
+tashchozhii toi	1	Stagecoach	3660	39.3738	-119.37406	328
+tashi gang dzong	1	Trashigang	422	27.3331	91.55424	295
+tashi tang tsi dzong	1	Trashi Yangtse	421	27.6116	91.498	348
+tashi yang tsi dzong	1	Trashi Yangtse	421	27.6116	91.498	348
+tashi yangtse	1	Trashi Yangtse	421	27.6116	91.498	348
+tashieta	1	Tayshet	2844	55.93276	97.98964	458
+tashigang	1	Trashi Yangtse	421	27.6116	91.498	348
+	1	Trashigang	422	27.3331	91.55424	295
+tashigangtsi	1	Trashi Yangtse	421	27.6116	91.498	348
+tashihkiao	1	Dashiqiao	631	40.63732	122.50251	490
+tashikeruike	1	Taxkowrük	611	43.89257	81.30604	423
+tashikuergan	1	Tashqorghan	611	37.77763	75.22478	395
+tashino	1	Pervomaysk	2810	54.8686	43.80347	417
+tashir	0	Tashir	92	41.11922	44.28649	389
+tashiro	0	Tashiro	1552	40.39028	141.53556	413
+tashitou	1	Dashitou	639	43.30667	128.51139	482
+tashk	1	Ābādeh Ţashk	1441	29.81083	53.7275	387
+tashkan	1	Bāzār-e Tashkān	24	36.88168	70.27674	100
+tashken	1	Tashkent	3695	41.26465	69.21627	660
+tashkend	1	Tashkent	3695	41.26465	69.21627	660
+tashkent	0	Tashkent	3695	41.26465	69.21627	660
+tashkent osh	1	Tashkent	3695	41.26465	69.21627	660
+tashkenti	1	Tashkent	3695	41.26465	69.21627	660
+tashkuh e pain	1	Tāshkūh-e Soflá	1419	36.55586	51.95656	304
+tashkuh e sofla	0	Tāshkūh-e Soflá	1419	36.55586	51.95656	304
+tashkumor	1	Tash-Kumyr	1608	41.34612	72.21707	437
+tashkurgan	1	Khulm	22	36.69736	67.69826	481
+	1	Tashqorghan	611	37.77763	75.22478	395
+tashkurgan town	1	Tashqorghan	611	37.77763	75.22478	395
+tashkurghan	1	Khulm	22	36.69736	67.69826	481
+tashkۆvrۈk	1	Taxkowrük	611	43.89257	81.30604	423
+tashla	0	Tashla	2827	51.77191	52.74104	382
+tashlak	1	Toshloq	3693	40.47722	71.76778	427
+tashlik	1	Kamyanske	3591	45.81909	29.25891	344
+	1	Tashlyk	3594	49.07319	31.73398	329
+tashly dair	1	Yantarne	3586	45.43473	34.22134	338
+tashly kipchak	1	Klepinino	3586	45.528	34.18315	330
+tashlyk	0	Tashlyk	3594	49.07319	31.73398	329
+tashniz	1	Teshnīz	1435	32.07363	50.80007	319
+tashobasi	1	Taşobası	3484	37.09005	34.92961	304
+tashobasy	1	Taşobası	3484	37.09005	34.92961	304
+tashova	1	Taşova	3519	40.75972	36.3225	428
+tashqorghan	0	Tashqorghan	611	37.77763	75.22478	395
+	1	Khulm	22	36.69736	67.69826	481
+tashqurghan	1	Khulm	22	36.69736	67.69826	481
+tashtagol	0	Tashtagol	2836	52.76797	87.88803	436
+tashtapol	1	Tashtagol	2836	52.76797	87.88803	436
+tashto kulatka	1	Staraya Kulatka	2807	52.72932	47.62145	378
+tashtogol	1	Tashtagol	2836	52.76797	87.88803	436
+tashtuu zher	1	Stoney Ground	60	18.22026	-63.04607	100
+tashtuu җir	1	Stoney Ground	60	18.22026	-63.04607	100
+tashtyp	0	Tashtyp	2846	52.79936	89.89352	381
+tashtypskoye	1	Tashtyp	2846	52.79936	89.89352	381
+tashyr	1	Tashir	92	41.11922	44.28649	389
+tasiilak	1	Tasiilaq	1097	65.61451	-37.63676	330
+tasiilaq	0	Tasiilaq	1097	65.61451	-37.63676	330
+tasik bolsena	1	Bolsena	1469	42.64326	11.98514	354
+tasik puteri	1	Bandar Tasik Puteri	2302	3.28531	101.4741	518
+tasikmalaja	1	Tasikmalaya	1297	-7.3274	108.2207	589
+tasikmalaya	0	Tasikmalaya	1297	-7.3274	108.2207	589
+tasikmalaya kutha	1	Tasikmalaya	1297	-7.3274	108.2207	589
+tasikuaro	1	Tacícuaro	2294	19.66976	-101.35931	316
+tasil	0	Tasīl	3270	32.83395	35.96973	100
+tasilak	1	Tasiilaq	1097	65.61451	-37.63676	330
+tasilakas	1	Tasiilaq	1097	65.61451	-37.63676	330
+tasilaks	1	Tasiilaq	1097	65.61451	-37.63676	330
+tasir	1	Tashir	92	41.11922	44.28649	389
+tasiras	1	Tashir	92	41.11922	44.28649	389
+tasjanta	1	Tashanta	2847	49.71573	89.19425	330
+tasjara	1	Tashara	2842	55.5195	83.5094	353
+tasjauz	1	Daşoguz	3415	41.83625	59.96661	530
+tasjir	1	Tashir	92	41.11922	44.28649	389
+tasjkent	1	Tashkent	3695	41.26465	69.21627	660
+tasjla	1	Tashla	2827	51.77191	52.74104	382
+tasjtagol	1	Tashtagol	2836	52.76797	87.88803	436
+tasjtyp	1	Tashtyp	2846	52.79936	89.89352	381
+taskala	1	Tasqala	1705	51.11073	50.29454	384
+	1	Karaberd	86	40.54309	43.83331	302
+taskalusa	1	Tuscaloosa	3617	33.20984	-87.56917	505
+taskambi	1	Tuscumbia	3617	34.7312	-87.70253	393
+taskambia	1	Tuscumbia	3634	38.23309	-92.45852	233
+taskambija	1	Tuscumbia	3617	34.7312	-87.70253	393
+taskan	1	Bāzār-e Tashkān	24	36.88168	70.27674	100
+taskani kanterbari	1	Tuscany-Canterbury	3626	39.33784	-76.6215	333
+taskaravas	1	Tuscarawas	3627	40.39479	-81.40706	303
+taskende	1	Tashkent	3695	41.26465	69.21627	660
+taskendrit	1	Alexandria	935	31.20176	29.91582	672
+taskent	0	Taşkent	3458	36.9243	32.49131	407
+	1	Tashkent	3695	41.26465	69.21627	660
+taskenta	1	Tashkent	3695	41.26465	69.21627	660
+taskentas	1	Tashkent	3695	41.26465	69.21627	660
+taskento	1	Tashkent	3695	41.26465	69.21627	660
+tasker	0	Tasker	2346	15.11744	10.69687	320
+taskeur	1	Tasker	2346	15.11744	10.69687	320
+taskigi	1	Tuskegee	3617	32.42415	-85.69096	395
+taskila	0	Taskila	981	65.05295	25.43086	277
+taskilo	1	Tasquillo	2273	20.54836	-99.31217	357
+taskiran	1	Sarıgöl	3505	40.94745	41.49477	100
+tasko	1	Taxco	2281	18.13917	-93.00528	331
+tasko de alarkon	1	Taxco de Alarcón	2270	18.55708	-99.60512	470
+tasko ehl vekho	1	Taxco el Viejo	2270	18.48423	-99.58398	350
+taskoeprue	0	Taşköprü	3525	41.5098	34.21414	424
+	0	Taşköprü	3516	40.67361	29.39111	350
+taskola	1	Tuscola	3633	39.7992	-88.2831	365
+taskopru	0	Taşköprü	3525	41.5098	34.21414	424
+	0	Taşköprü	3516	40.67361	29.39111	350
+	1	Hekimdağ	3501	39.90904	30.5646	100
+taskorgana	1	Tashqorghan	611	37.77763	75.22478	395
+taskulam	1	Tusculum	3629	36.1751	-82.75876	343
+taskulum	1	Tusculum	3629	36.1751	-82.75876	343
+taskurgan	1	Tashqorghan	611	37.77763	75.22478	395
+taskurganas	1	Tashqorghan	611	37.77763	75.22478	395
+taskˌala	1	Tasqala	1705	51.11073	50.29454	384
+taslac	1	Kamyanske	3591	45.81909	29.25891	344
+taslaul de sus	1	Zemeş	2749	46.58333	26.41667	371
+tasli	0	Taşlı	3490	37.9876	42.13608	302
+tasli pinar mahallesi	0	Taşlı Pınar Mahallesi	3498	38.40985	41.91995	280
+taslicay	0	Taşlıçay	3451	39.62966	43.36878	379
+tasly dajyr	1	Yantarne	3586	45.43473	34.22134	338
+tasnad	0	Tăşnad	2773	47.48333	22.58333	398
+tasnoi	1	Dachnoye	2778	59.84167	30.25583	456
+tasobasi	0	Taşobası	3484	37.09005	34.92961	304
+tasooj	1	Tasūj	1420	38.31625	45.35953	388
+	1	Ţasūj	1441	29.26691	52.69946	366
+tasos	1	Thásos	1134	40.77806	24.70944	351
+tasova	0	Taşova	3519	40.75972	36.3225	428
+tasovchici	1	Tasovčići	234	43.11333	17.72	330
+tasovcici	0	Tasovčići	234	43.11333	17.72	330
+tasovice	0	Tasovice	734	48.8361	16.15558	309
+taspinar	0	Taşpınar	3472	38.17963	34.02499	100
+taspunor	1	Siliştea	2760	44.4	28.16667	316
+tasqala	0	Tasqala	1705	51.11073	50.29454	384
+tasquillo	0	Tasquillo	2273	20.54836	-99.31217	357
+tasrar sharif	1	Tsrār Sharīf	1362	33.86319	74.76524	406
+tasrumi	1	Dorutay	3492	38.79939	44.06726	100
+tass	0	Tass	1275	47.02095	19.02988	347
+tassara	0	Tassara	2345	16.80472	5.64417	343
+tassarolo	0	Tassarolo	1467	44.72811	8.77164	271
+tassen la demi ljun	1	Tassin-la-Demi-Lune	1020	45.75499	4.78812	423
+tassi	1	Teshi Old Town	1081	5.58365	-0.10722	486
+tassila	0	Tassila	1901	29.97134	-9.64195	406
+tassin	1	Tassin-la-Demi-Lune	1020	45.75499	4.78812	423
+tassin la demi lena	1	Tassin-la-Demi-Lune	1020	45.75499	4.78812	423
+tassin la demi lune	0	Tassin-la-Demi-Lune	1020	45.75499	4.78812	423
+tassin la lune	1	Tassin-la-Demi-Lune	1020	45.75499	4.78812	423
+tasso fragoso	0	Tasso Fragoso	362	-8.47528	-45.74278	395
+tassota barene	1	Tachott Brana	2147	15.43263	-12.26792	357
+tassotabarene	1	Tachott Brana	2147	15.43263	-12.26792	357
+tassullo	0	Tassullo	1468	46.34298	11.04539	319
+tassullum	1	Tassullo	1468	46.34298	11.04539	319
+tasswitz	1	Tasovice	734	48.8361	16.15558	309
+tastak	1	Kantagi	1717	43.52786	68.58287	371
+taste	2	Upper La Taste	1043	12.19302	-61.61813	312
+tasti tea garden	0	Tasti Tea Garden	1385	26.64818	89.1465	375
+tastil	1	Santa Rosa de Tastil	134	-24.45078	-65.95183	330
+tastin	1	Tustin	3656	33.74585	-117.82617	491

@@ -1,0 +1,1292 @@
+#9b12d0181f73
+vest lejk stevens	1	West Lake Stevens	3663	47.99343	-122.1018	432
+vest lejk stivens	1	West Lake Stevens	3663	47.99343	-122.1018	432
+vest liberti	1	West Liberty	3648	41.57002	-91.26377	357
+	1	West Liberty	3624	37.92148	-83.25962	352
+	1	West Liberty	3627	40.25228	-83.75577	325
+	1	West Liberty	3640	40.16979	-80.59369	320
+vest lichburg	1	West Leechburg	3639	40.62229	-79.61282	312
+vest lin	1	West Linn	3665	45.36568	-122.61231	442
+vest linchberg	1	West Lynchburg	3619	37.4032	-79.17808	482
+vest linn	1	West Linn	3665	45.36568	-122.61231	442
+vest litl river	1	West Little River	3621	25.85704	-80.23699	454
+vest littl river	1	West Little River	3621	25.85704	-80.23699	454
+vest livingston	1	West Livingston	3618	30.69825	-95.00188	391
+vest loch ehstejts	1	West Loch Estates	3667	21.37244	-158.02418	374
+vest lon	1	West Lawn	3633	41.77281	-87.72227	422
+	1	West Lawn	3639	40.32981	-75.99438	324
+vest long branch	1	West Long Branch	3637	40.29039	-74.01764	390
+vest longvju	1	West Longview	3663	46.16789	-122.999	343
+vest lorel	1	West Laurel	3626	39.10122	-76.8997	363
+vest majami	1	West Miami	3621	25.757	-80.296	378
+vest majfild	1	West Mayfield	3639	40.78006	-80.3384	309
+vest marion	1	West Marion	3636	35.6579	-82.02539	313
+vest maunt ehjri	1	West Mount Airy	3639	40.05261	-75.19796	380
+vest maunten	1	West Mountain	3658	40.06079	-111.78827	308
+vest mauntin	1	West Mountain	3658	40.06079	-111.78827	308
+vest mehnlo park	1	West Menlo Park	3656	37.43355	-122.20302	356
+vest melborn	1	West Melbourne	3621	28.07168	-80.65339	432
+vest melburn	1	West Melbourne	3621	28.07168	-80.65339	432
+vest memfis	1	West Memphis	3630	35.14648	-90.18454	440
+vest menlo park	1	West Menlo Park	3656	37.43355	-122.20302	356
+vest miflin	1	West Mifflin	3639	40.3634	-79.86644	430
+vest milford	1	West Milford	3637	41.13121	-74.36737	443
+vest milton	1	West Milton	3627	39.96255	-84.328	367
+vest miluoki	1	West Milwaukee	3647	43.01251	-87.97259	363
+vest modesto	1	West Modesto	3656	37.61754	-121.03914	376
+vest monro	1	West Monroe	3644	41.91393	-83.4316	355
+vest monroe	1	West Monroe	3625	32.51848	-92.14764	411
+	1	West Monroe	3644	41.91393	-83.4316	355
+vest najak	1	West Nyack	3645	41.09649	-73.97292	354
+vest njubari	1	West Newbury	3642	42.80148	-70.98978	363
+vest njujork	1	West New York	3637	40.78788	-74.01431	473
+vest njuton	1	West Newton	3642	42.3501	-71.23283	397
+	1	West Newton	3639	40.20979	-79.76699	341
+vest norriton	1	West Norriton	3639	40.12955	-75.37852	417
+vest odessa	1	West Odessa	3618	31.84235	-102.49876	436
+vest oranzh	1	West Orange	3637	40.79871	-74.23904	468
+	1	West Orange	3618	30.08215	-93.75822	354
+vest orindz	1	West Orange	3618	30.08215	-93.75822	354
+vest orindzh	1	West Orange	3618	30.08215	-93.75822	354
+vest oshan siti	1	West Ocean City	3626	38.3315	-75.10685	364
+vest ouk lejn	1	West Oak Lane	3639	40.06928	-75.16629	429
+vest oushen siti	1	West Ocean City	3626	38.3315	-75.10685	364
+vest palm bich	1	West Palm Beach	3621	26.71534	-80.05337	508
+vest paris	1	West Paris	3643	44.32423	-70.57395	326
+vest park	1	West Park	3621	25.98454	-80.19894	418
+	1	West Park	3656	36.71023	-119.85126	307
+vest pasko	1	West Pasco	3663	46.24541	-119.18279	357
+vest pensakola	1	West Pensacola	3621	30.42659	-87.27969	433
+vest peoria	1	West Peoria	3633	40.69254	-89.62788	365
+vest perajn	1	West Perrine	3621	25.60594	-80.36283	403
+vest perrin	1	West Perrine	3621	25.60594	-80.36283	403
+vest piorija	1	West Peoria	3633	40.69254	-89.62788	365
+vest pitcton	1	West Pittston	3639	41.32758	-75.79297	368
+vest plejns	1	West Plains	3634	36.72812	-91.85237	409
+vest plezant vju	1	West Pleasant View	3659	39.73256	-105.17852	359
+vest plezant vuju	1	West Pleasant View	3659	39.73256	-105.17852	359
+vest point	1	West Point	3658	41.11828	-112.08411	402
+	1	West Point	3632	32.87791	-85.18327	357	Troup County
+	1	West Point	3619	37.53153	-76.79635	352
+	1	West Point	3632	32.79347	-83.80741	351	Bibb County
+vest pojnt	1	West Point	3635	33.60762	-88.65033	404
+	1	West Point	3658	41.11828	-112.08411	402
+	1	West Point	3645	41.39148	-73.95597	383
+	1	West Point	3632	32.87791	-85.18327	357	Troup County
+	1	West Point	3651	41.84167	-96.70864	353
+	1	West Point	3619	37.53153	-76.79635	352
+vest portsmaut	1	West Portsmouth	3627	38.75841	-83.02906	350
+vest portsmut	1	West Portsmouth	3627	38.75841	-83.02906	350
+vest puent vehlli	1	West Puente Valley	3656	34.05168	-117.9684	435
+vest puente	1	West Puente Valley	3656	34.05168	-117.9684	435
+vest pventi vali	1	West Puente Valley	3656	34.05168	-117.9684	435
+vest raleigkh	1	West Raleigh	3636	35.78682	-78.66389	523
+vest rancho dominges	1	West Rancho Dominguez	3656	33.8939	-118.27063	375
+vest rancho domingez	1	West Rancho Dominguez	3656	33.8939	-118.27063	375
+vest reading	1	West Reading	3639	40.3337	-75.94743	362
+vest richland	1	West Richland	3663	46.3043	-119.36141	414
+vest richlehnd	1	West Richland	3663	46.3043	-119.36141	414
+vest ridzh	1	West Ridge	3633	41.99975	-87.69284	456
+vest roksberi	1	West Roxbury	3642	42.27926	-71.1495	448
+vest rutlehnd	1	West Rutland	3654	43.59312	-73.04511	331
+vest sajd gajvej	1	West Side Highway	3663	46.18399	-122.91715	374
+vest sajd khajvej	1	West Side Highway	3663	46.18399	-122.91715	374
+vest sajvill	1	West Sayville	3645	40.72788	-73.09761	370
+vest sakramento	1	West Sacramento	3656	38.58046	-121.53023	472
+vest salem	1	West Salem	3647	43.89913	-91.08125	370
+	1	West Salem	3627	40.97144	-82.10987	318
+vest samoset	1	West Samoset	3621	27.46948	-82.55676	375
+vest sand lejk	1	West Sand Lake	3645	42.64341	-73.60873	343
+vest sedona	1	West Sedona	3655	34.86724	-111.80543	405
+vest sejlem	1	West Salem	3647	43.89913	-91.08125	370
+vest sejvil	1	West Sayville	3645	40.72788	-73.09761	370
+vest sejvill	1	West Sayville	3645	40.72788	-73.09761	370
+vest seneka	1	West Seneca	3645	42.85006	-78.79975	465
+vest sent pol	1	West Saint Paul	3649	44.91608	-93.10161	429
+vest sharijlehnd	1	West Sharyland	3618	26.272	-98.34	337
+vest simsberi	1	West Simsbury	3641	41.87315	-72.85815	339
+vest slop	1	West Slope	3665	45.49873	-122.76454	352
+vest springfild	1	West Springfield	3642	42.10704	-72.62037	445
+	1	West Springfield	3619	38.77261	-77.22109	435
+vest stokbridzh	1	West Stockbridge	3642	42.34592	-73.36622	316
+vest svanzei	1	West Swanzey	3652	42.87008	-72.32175	312
+vest svonzi	1	West Swanzey	3652	42.87008	-72.32175	312
+vest taun	1	West Town	3633	41.89381	-87.67493	464
+vest tavakoni	1	West Tawakoni	3618	32.89373	-96.02941	320
+vest terr khaut	1	West Terre Haute	3622	39.46504	-87.45002	335
+vest tisburi	1	West Tisbury	3642	41.38122	-70.67447	340
+vest torrington	1	West Torrington	3641	41.81843	-73.14372	456
+vest uikkhehm	1	West Wickham	1038	51.36667	-0.01667	415
+vest uniti	1	West Unity	3627	41.58616	-84.43495	322
+vest vajoming	1	West Wyoming	3639	41.3198	-75.84603	343
+vest vajomising	1	West Wyomissing	3639	40.32454	-75.99077	353
+vest vajomissing	1	West Wyomissing	3639	40.32454	-75.99077	353
+vest vali	1	West Valley	3663	46.59207	-120.60507	410
+vest vali siti	1	West Valley City	3658	40.69161	-112.00105	513
+vest varekham	1	West Wareham	3642	41.78983	-70.76031	332
+vest varrenton	1	West Warrenton	3632	33.41217	-82.67517	336
+vest vavilon	1	West Babylon	3645	40.71816	-73.35429	464
+vest velli siti	1	West Valley City	3658	40.69161	-112.00105	513
+vest venachi	1	West Wenatchee	3663	47.44374	-120.35341	320
+vest vendover	1	West Wendover	3660	40.7391	-114.07335	363
+vest veridej	1	West Ferriday	3625	31.64044	-91.57318	317
+vest vero korridor	1	West Vero Corridor	3621	27.63775	-80.48576	385
+vest villidzh	1	West Village	3645	40.73361	-74.00917	421
+vest vittier los netos	1	West Whittier-Los Nietos	3656	33.976	-118.06909	441
+vest vittier los nietos	1	West Whittier-Los Nietos	3656	33.976	-118.06909	441
+vest vjomissing	1	West Wyomissing	3639	40.32454	-75.99077	353
+vest vju	1	West View	3639	40.52229	-80.03422	383
+vest voram	1	West Wareham	3642	41.78983	-70.76031	332
+vest vorvik	1	West Warwick	3653	41.69689	-71.52194	448
+vestal	0	Vestal	3645	42.08507	-76.05381	445
+vestal mills	1	Vestal	3645	42.08507	-76.05381	445
+vestanfjard	1	Västanfjärd	987	60.05	22.68333	290
+vestavia	1	Vestavia Hills	3617	33.44872	-86.78777	453
+vestavia hills	0	Vestavia Hills	3617	33.44872	-86.78777	453
+vestavia khills	1	Vestavia Hills	3617	33.44872	-86.78777	453
+vestbari	1	Westbury	3645	40.75566	-73.58763	419
+vestberi	1	Westbury	3645	40.75566	-73.58763	419
+vestbi	1	Westby	3647	43.65692	-90.8543	336
+vestbjaerg	1	Vestbjerg	766	57.13166	9.95942	349
+vestbjerg	0	Vestbjerg	766	57.13166	9.95942	349
+vestbju	1	Vestby	2428	59.60511	10.75233	373
+vestboro	1	Westborough	3642	42.26954	-71.61618	361
+vestbromvica	1	West Bromwich	1038	52.51868	-1.9945	501
+vestbruk	1	Westbrook	3643	43.67703	-70.37116	425
+vestbruk centr	1	Westbrook Center	3641	41.27997	-72.44254	338
+vestburi	1	Westbury	157	-41.52914	146.83914	329
+vestby	0	Vestby	2428	59.60511	10.75233	373
+vestby kommun	1	Vestby	2428	59.60511	10.75233	373
+vestbygd	0	Vestbygd	2421	58.09991	6.58696	305
+vestbygda	1	Vestbygd	2421	58.09991	6.58696	305
+vestbygden	1	Vestbygd	2421	58.09991	6.58696	305
+vestchejs	1	Westchase	3621	28.05502	-82.60982	434
+vestchejz	1	Westchase	3621	28.05502	-82.60982	434
+vestchester	1	Westchester	3621	25.75482	-80.32727	448
+	1	Westchester	3633	41.85059	-87.882	422
+veste	1	Vieste	1460	41.88209	16.17139	405
+vestec	0	Vestec	731	49.9805	14.50487	351
+vestehrnport	1	Westernport	3626	39.48537	-79.04475	326
+vestehros	1	Västerås	2945	59.61617	16.55276	511
+vestem	0	Veștem	2758	45.71752	24.23958	324
+vestenanova	0	Vestenanova	1462	45.57421	11.22868	285
+vestenbergsgreuth	0	Vestenbergsgreuth	747	49.68764	10.65157	321
+vestenda	1	Westende	255	51.15961	2.7687	374
+vestendorf	1	Westendorf	149	47.43208	12.21406	358
+vestenice	2	Dolné Vestenice	3180	48.70344	18.39708	337
+vester hasing	1	Vester Hassing	766	57.06767	10.12558	342
+vester hassing	0	Vester Hassing	766	57.06767	10.12558	342
+vester skerninge	0	Vester-Skerninge	768	55.07322	10.45536	312
+vesterbork	1	Westerbork	2413	52.85	6.60833	366
+vesterborkas	1	Westerbork	2413	52.85	6.60833	366
+vesterburg	1	Westerburg	749	50.55938	7.97482	377
+vesterkapeln	1	Westerkappeln	751	52.3156	7.87689	406
+vesterkappeln	1	Westerkappeln	751	52.3156	7.87689	406
+vesterkhauzen	1	Westerhausen	752	51.80566	11.05631	334
+vesterland	1	Westerland	756	54.9079	8.30326	410
+vesterlas	1	Westerlo	255	51.09049	4.91544	435
+vesterli	1	Westerly	3653	41.3776	-71.82729	425
+	1	Westerleigh	3645	40.62121	-74.13181	365
+vesterlo	1	Westerlo	255	51.09049	4.91544	435
+vestern lejk	1	Western Lake	3618	32.62338	-97.81155	319
+vestern springs	1	Western Springs	3633	41.80975	-87.90062	413
+vesternport	1	Westernport	3626	39.48537	-79.04475	326
+vesteros	1	Västerås	2945	59.61617	16.55276	511
+vesterosa	1	Västerås	2945	59.61617	16.55276	511
+vesterosas	1	Västerås	2945	59.61617	16.55276	511
+vestershtede	1	Westerstede	754	53.25682	7.92737	434
+vestershteten	1	Westerstetten	748	48.51916	9.95494	334
+vestershtetten	1	Westerstetten	748	48.51916	9.95494	334
+vesterstede	1	Westerstede	754	53.25682	7.92737	434
+vestervik	1	Västervik	2937	57.7584	16.63733	433
+vestervikas	1	Västervik	2937	57.7584	16.63733	433
+vestervill	1	Westerville	3627	40.12617	-82.92907	458
+vestfalia	1	Westphalia	3626	38.823	-76.833	386
+vestfargo	1	West Fargo	3650	46.87497	-96.90036	453
+vestfild	1	Westfield	3642	42.12509	-72.74954	462
+	1	Westfield	3622	40.04282	-86.12749	457
+	1	Westfield	3637	40.65899	-74.34737	449
+	1	Westfield	3645	42.32228	-79.5781	349
+	1	Westfield	3626	39.35917	-76.55148	319
+	1	Westfield	3647	43.88359	-89.49346	309
+	1	Westfield	3639	41.91924	-77.53887	303
+vestfild centr	1	Westfield Center	3627	41.02644	-81.9332	306
+vestford	1	Westford	3642	42.57926	-71.43784	433
+vestgat	1	Westgate	3626	39.28445	-76.70673	312
+vestgejt on si	1	Westgate on Sea	1038	51.38239	1.33673	382
+vestgejven munstoun	1	Westhaven-Moonstone	3656	41.04489	-124.10239	308
+vestgempton	1	Westhampton	3645	40.82454	-72.66621	349
+vestholivuda	1	West Hollywood	3656	34.09001	-118.36174	426
+vestiaria	0	Vestiaria	2678	39.55271	-8.9979	310
+vestigne	0	Vestignè	1467	45.38655	7.95336	273
+vestini	2	San Demetrio Ne' Vestini	1471	42.28963	13.55519	324
+vestjerusalem	1	West Jerusalem	1332	31.78199	35.21961	530
+vestkhampton	1	Westhampton	3645	40.82454	-72.66621	349
+	1	Westhampton	3642	42.30287	-72.77454	318
+vestkhampton bich	1	Westhampton Beach	3645	40.80316	-72.61454	324
+vestkhejven munston	1	Westhaven-Moonstone	3656	41.04489	-124.10239	308
+vestklif	1	Westcliffe	3659	38.13472	-105.46584	277
+vestkliff	1	Westcliffe	3659	38.13472	-105.46584	277
+vestlak	1	Westlake	3625	30.24215	-93.25071	367
+	1	Westlake	3618	32.99124	-97.19501	311
+vestlak viladzh	1	Westlake Village	3656	34.14584	-118.80565	393
+vestland	1	Westland	3644	42.3242	-83.40021	491
+vestlejk	1	Westlake	3627	41.45532	-81.91792	451
+vestlejk vilidz	1	Westlake Village	3656	34.14584	-118.80565	393
+vestlejk villedzh	1	Westlake Village	3656	34.14584	-118.80565	393
+vestlend	1	Westland	3644	42.3242	-83.40021	491
+vestmana	1	Vestmanna	1011	62.15354	-7.17291	310
+vestmanhavn	1	Vestmanna	1011	62.15354	-7.17291	310
+vestmanna	0	Vestmanna	1011	62.15354	-7.17291	310
+vestmannae	1	Vestmanna	1011	62.15354	-7.17291	310
+vestmannaehjjar	1	Vestmannaeyjar	1452	63.44273	-20.27339	367
+vestmannaeyja	1	Vestmannaeyjar	1452	63.44273	-20.27339	367
+vestmannaeyjar	0	Vestmannaeyjar	1452	63.44273	-20.27339	367
+vestmannaeyjum	1	Vestmannaeyjar	1452	63.44273	-20.27339	367
+vestmannahoefn	1	Vestmanna	1011	62.15354	-7.17291	310
+vestmannahofn	1	Vestmanna	1011	62.15354	-7.17291	310
+vestmanshavn	1	Vestmanna	1011	62.15354	-7.17291	310
+vestmaunt	1	Westmount	470	45.48341	-73.59918	431
+vestmer	1	Westmere	3645	42.69119	-73.86873	386
+vestminster	1	City of Westminster	1038	51.4975	-0.1357	539
+	1	Westminster	3659	39.83665	-105.0372	507
+	1	Westminster	3656	33.75918	-118.00673	496
+	1	Westminster	3626	39.57538	-76.99581	427
+	1	Westminster	3628	34.66482	-83.09654	340
+	1	Westminster	3625	30.4138	-91.0876	318
+vestmont	1	Westmont	3656	33.9414	-118.3023	450
+	1	Westmont	3633	41.79586	-87.97562	440
+	1	Westmont	3639	40.31563	-78.95169	369
+vestmorelehnd	1	Westmoreland	3629	36.56199	-86.24804	336
+	1	Westmoreland	3652	42.96203	-72.44231	327
+	1	Westmoreland	3623	39.39389	-96.41361	289
+vestmorland	1	Westmorland	3656	33.03727	-115.62138	336
+vestmorlehnd	1	Westmorland	3656	33.03727	-115.62138	336
+vestmorlend	1	Westmorland	3656	33.03727	-115.62138	336
+vestnanhavn	1	Vestmanna	1011	62.15354	-7.17291	310
+vestnes	0	Vestnes	2423	62.62544	7.08696	332
+vestnes kommun	1	Vestnes	2423	62.62544	7.08696	332
+vestoffen	1	Westhoffen	1018	48.60352	7.44289	322
+veston	1	Weston	3621	26.10037	-80.39977	484
+	1	Weston	3647	44.8908	-89.54762	418
+	1	Weston	3642	42.36676	-71.30311	407
+	1	Weston	3640	39.03843	-80.46731	361
+	1	Weston	3634	39.41111	-94.90163	324
+	1	Weston	3637	40.522	-74.578	310
+veston lejks	1	Weston Lakes	3618	29.68324	-95.93571	341
+veston mills	1	Weston Mills	3645	42.0759	-78.37252	317
+veston mils	1	Weston Mills	3645	42.0759	-78.37252	317
+veston na meru	1	Weston-super-Mare	1038	51.34603	-2.97665	492
+vestonarija	1	Westonaria	3841	-26.31905	27.6486	520
+vestone	0	Vestone	1466	45.70783	10.39611	363
+vestons mills	1	Westons Mills	3645	42.06229	-78.37724	325
+vestover	1	Westover	3640	39.63453	-79.96979	363
+	1	Westover	3617	33.34955	-86.53582	317
+vestpark	1	Westpark	3656	33.68527	-117.81371	406
+vestport	1	Westport	3641	41.14149	-73.3579	442
+	1	Westport	3636	35.50125	-80.97869	361
+	1	Westport	3663	46.89009	-124.10406	331
+	1	Westport	3622	39.17589	-85.57303	316
+	1	Westport	3626	39.26205	-76.63552	311
+vestreno	0	Vestreno	1466	46.08329	9.32484	238
+vestric	1	Vestric-et-Candiac	1027	43.74067	4.25861	316
+vestric et candiac	0	Vestric-et-Candiac	1027	43.74067	4.25861	316
+vestrovicum	1	Västervik	2937	57.7584	16.63733	433
+vestval	1	Westvale	3645	43.039	-76.218	370
+vestvego	1	Westwego	3625	29.90604	-90.1423	393
+vestvej	1	Westway	3618	31.95871	-106.57805	362
+vestvejl	1	Westvale	3645	43.039	-76.218	370
+vestverem	1	West Wareham	3642	41.78983	-70.76031	332
+vestvigo	1	Westwego	3625	29.90604	-90.1423	393
+vestvil	1	Westerville	3627	40.12617	-82.92907	458
+	1	Westville	3637	39.86789	-75.13156	363	Gloucester County
+	1	Westville	3638	35.99258	-94.568	320
+vestvill	1	Westville	3622	41.54143	-86.90058	375
+	1	Westville	3637	40.84454	-74.29959	365	Essex County
+	1	Westville	3637	39.86789	-75.13156	363	Gloucester County
+	1	Westville	3633	40.04226	-87.63863	349
+	1	Westville	3638	35.99258	-94.568	320
+vestvju	1	Westview	3621	25.88204	-80.24199	398
+vestvors	1	Westworth	3618	32.75735	-97.41085	333
+vestvud	1	Westwood	3642	42.21399	-71.2245	415
+	1	Westwood	3637	40.99121	-74.03264	405
+	1	Westwood	3644	42.30282	-85.63362	394
+	1	Westwood	3624	38.48314	-82.66988	368
+	1	Westwood	3623	39.04056	-94.6169	324
+	1	Westwood	3656	40.306	-121.00579	322	Lassen County
+	1	Westwood	3656	34.05612	-118.43063	301	Los Angeles County
+vestvud lejks	1	Westwood Lake	3621	25.72927	-80.37283	407
+vestvuju	1	Westview	3621	25.88204	-80.24199	398
+vesubie	2	Saint-Martin-Vésubie	1026	44.06892	7.25583	313
+vesulum	1	Vesoul	1025	47.62604	6.14251	430
+vesuntio	1	Besançon	1025	47.24878	6.01815	511
+vesuviana	2	Somma Vesuviana	1461	40.87329	14.43865	451
+vesuviano	2	San Giuseppe Vesuviano	1461	40.8356	14.50487	443
+	2	San Gennaro Vesuviano	1461	40.86226	14.52414	403
+vesuvio	2	San Sebastiano al Vesuvio	1461	40.84344	14.36428	396
+vesyegonsk	0	Ves’yegonsk	2777	58.66769	37.26365	391
+vesyolaya dolina	1	Vesela Dolyna	3591	46.23216	29.32385	309
+veszprem	0	Veszprém	1279	47.09327	17.91149	476
+veszprem megye	1	Veszprém	1279	47.09327	17.91149	476
+veszprim	1	Veszprém	1279	47.09327	17.91149	476
+veszto	0	Vésztő	1269	46.91667	21.26667	388
+vet tri	1	Việt Trì	3743	21.32274	105.40198	562
+veta pochtovaya	1	Vita-Poshtova	3606	50.319	30.38084	320
+vetagrande	0	Vetagrande	2289	22.83402	-102.55609	304
+vetamka	1	Wetumka	3638	35.23759	-96.24167	310
+vetampka	1	Wetumpka	3617	32.54374	-86.21191	390
+vetapahaetoe mahoevehoeno	1	Anadarko	3638	35.07256	-98.24366	383
+vetapalem	0	Vetapālem	1371	15.78502	80.30663	459
+vetas	0	Vetas	645	7.30911	-72.87122	309
+vetaskivin	1	Wetaskiwin	468	52.96683	-113.36869	410
+vetaskivina	1	Wetaskiwin	468	52.96683	-113.36869	410
+vetaskivinas	1	Wetaskiwin	468	52.96683	-113.36869	410
+vetbruk	1	Weitbruch	1018	48.75455	7.77935	342
+vetca	0	Veţca	2754	46.35	24.78333	293
+vetchur	1	Vettūr	1379	8.71742	76.72582	457
+vetcikon	1	Wetzikon	543	47.3264	8.79779	439
+vetclar	1	Wetzlar	746	50.56109	8.50495	472
+vetel	0	Veţel	2751	45.9	22.81667	344
+veteli	0	Veteli	995	63.47839	23.78285	347
+veter	1	Wetter	746	50.90254	8.72366	395
+veteran	1	Johnson	3623	37.57057	-101.751	313
+veterbi lejk	1	Weatherby Lake	3634	39.23778	-94.69607	327
+vetercojbe	1	Wetterzeube	752	51	12.01667	306
+vetere	2	Santa Maria Capua Vetere	1461	41.08156	14.25342	450
+	2	Ostra Vetere	1472	43.60336	13.0615	328
+	2	Cuccaro Vetere	1461	40.16404	15.30677	274
+	2	Magliano Vetere	1461	40.34701	15.23666	235
+veteren	1	Wetteren	255	51.00526	3.88341	436
+veterington	1	Wetherington	3627	39.36367	-84.37744	312
+veterna	1	Néo Petrítsi	1132	41.27459	23.29381	329
+veternigo	0	Veternigo	1462	45.51765	12.05793	353
+veternik	0	Veternik	2776	45.25446	19.7588	401
+vetes	1	Vetiş	2773	47.8	22.76667	364
+vetil	1	Veteli	995	63.47839	23.78285	347
+vetin	1	Wettin	752	51.58604	11.8063	331
+vetingenas	1	Wettingen	542	47.46606	8.32663	426
+vetingo	1	Wettingen	542	47.46606	8.32663	426
+vetis	0	Vetiş	2773	47.8	22.76667	364
+vetista	1	Angelochóri	1132	40.67862	22.19933	319	Nomós Imathías
+vetjen	1	Việt Yên	3758	21.26667	106.13333	531
+vetka	1	Vyetka	457	52.55428	31.18067	393
+	1	Vitka	3587	48.03778	37.79167	378
+vetlanda	0	Vetlanda	2933	57.42887	15.07762	413
+vetli	1	Vetly	3604	51.88554	25.13066	326
+vetlouga	1	Vetluga	2810	57.85516	45.77773	393
+vetluga	0	Vetluga	2810	57.85516	45.77773	393
+vetlugae	1	Vetluga	2810	57.85516	45.77773	393
+vetluqa	1	Vetluga	2810	57.85516	45.77773	393
+vetluzhskij	1	Vetluzhskiy	2833	58.39016	45.46543	412
+	1	Vetluzhskiy	2810	57.17355	45.12272	373
+vetluzhskiy	0	Vetluzhskiy	2833	58.39016	45.46543	412
+	0	Vetluzhskiy	2810	57.17355	45.12272	373
+vetluzhsky	1	Vetluzhskiy	2810	57.17355	45.12272	373
+vetluzjskij	1	Vetluzhskiy	2833	58.39016	45.46543	412
+	1	Vetluzhskiy	2810	57.17355	45.12272	373
+vetly	0	Vetly	3604	51.88554	25.13066	326
+vetnam	1	Voskresenskyi-1	3611	50.46933	30.60044	368
+veto	1	Wete	3556	-5.05589	39.72938	456
+vetouo	0	Vétouo	565	6.96299	-8.11634	345
+vetova	1	Vetovo	286	43.7	26.26667	371
+vetovo	0	Vetovo	286	43.7	26.26667	371
+vetra montu	1	Vétraz-Monthoux	1020	46.1743	6.25852	378
+vetralla	0	Vetralla	1469	42.31787	12.07323	405
+vetraz monthoux	0	Vétraz-Monthoux	1020	46.1743	6.25852	378
+vetren	1	Néo Petrítsi	1132	41.27459	23.29381	329
+vetrina	1	Néo Petrítsi	1132	41.27459	23.29381	329
+vetringen	1	Wettringen	751	52.20939	7.31895	390
+vetrino	0	Vetrino	271	43.31667	27.43333	314
+vetrisoaia	0	Vetrişoaia	2736	46.43	28.20833	354
+vetrjanka	1	Vitrianka	3609	48.54084	27.24763	319
+vetrni	0	Větřní	736	48.77425	14.28616	359
+vetro	1	Vétroz	547	46.22171	7.27858	362
+vetroz	0	Vétroz	547	46.22171	7.27858	362
+vetschau	0	Vetschau	753	51.78638	14.07941	399
+vetschau spreewald	1	Vetschau	753	51.78638	14.07941	399
+vetsmuizha	1	Vecumnieki	1834	56.60608	24.52232	332
+vetspiyebalga	1	Vecpiebalga	1836	57.0609	25.81624	278
+vetsumneki	1	Vecumnieki	1834	56.60608	24.52232	332
+vetsumniyeki	1	Vecumnieki	1834	56.60608	24.52232	332
+vettagaranpudur	1	Vettaikkaranpudur	1363	10.56207	76.91305	426
+vettaikkaranpudur	0	Vettaikkaranpudur	1363	10.56207	76.91305	426
+vettakkaranpudur	1	Vettaikkaranpudur	1363	10.56207	76.91305	426
+vettanad	0	Vettanād	1379	8.60587	76.94235	443
+vettavalam	0	Vettavalam	1363	12.10769	79.24516	419
+vettelschoss	0	Vettelschoß	749	50.61667	7.35	355
+vetter	1	Wetter	746	50.90254	8.72366	395
+vettercojbe	1	Wetterzeube	752	51	12.01667	306
+vetteren	1	Wetteren	255	51.00526	3.88341	436
+vettin	1	Wettin	752	51.58604	11.8063	331
+vettingen	1	Wettingen	542	47.46606	8.32663	426
+vettmannshtetten	1	Wettmannstätten	145	46.83056	15.38722	278
+vettmannstetten	1	Wettmannstätten	145	46.83056	15.38722	278
+vetto	0	Vetto	1463	44.48407	10.33882	284
+vettolsajm	1	Wettolsheim	1018	48.05755	7.29844	323
+vettona	1	Bettona	1475	43.01124	12.48698	280
+vettoor	1	Vettūr	1379	8.71742	76.72582	457
+vettringen	1	Wettringen	751	52.20939	7.31895	390
+vettur	0	Vettūr	1379	8.71742	76.72582	457
+vettweiss	0	Vettweiß	751	50.73333	6.6	396
+vetus windesoria	1	Old Windsor	1038	51.45807	-0.58674	386
+vetusto	2	Giano Vetusto	1461	41.20272	14.19342	282
+vetzlar	1	Wetzlar	746	50.56109	8.50495	472
+veun sai	0	Veun Sai	1614	13.97598	106.81144	268
+veurey	1	Veurey-Voroize	1020	45.27268	5.61372	315
+veurey voroize	0	Veurey-Voroize	1020	45.27268	5.61372	315
+veurn	1	Veurne	255	51.07316	2.66803	408
+veurne	0	Veurne	255	51.07316	2.66803	408
+vevagitchka	1	Wewahitchka	3621	30.1127	-85.20047	330
+vevai	1	Vevay	3622	38.74784	-85.06717	323
+vevak	1	Wewak	2524	-3.54964	143.63229	426
+vevakas	1	Wewak	2524	-3.54964	143.63229	426
+vevay	0	Vevay	3622	38.74784	-85.06717	323
+vevcane	1	Vevčani	2030	41.24041	20.59279	339
+vevcani	0	Vevčani	2030	41.24041	20.59279	339
+vevchani	1	Vevčani	2030	41.24041	20.59279	339
+veve	1	Vevey	549	46.46299	6.84345	430
+veveantik	1	Weweantic	3642	41.73538	-70.73198	333
+vevej	1	Vevay	3622	38.74784	-85.06717	323
+vevelgem	1	Wevelgem	255	50.8	3.16667	449
+vevelgeme	1	Wevelgem	255	50.8	3.16667	449
+vevelsburg	1	Wewelsburg	751	51.60597	8.65294	334
+vevelstad	0	Vevelstad	2427	65.6978	12.43706	100
+veverska bitishka	1	Veverská Bítýška	734	49.27591	16.43686	346
+veverska bityska	0	Veverská Bítýška	734	49.27591	16.43686	346
+vevey	0	Vevey	549	46.46299	6.84345	430
+vevis	1	Vievis	1809	54.77258	24.81129	366
+vevr e montual	1	Vaivre-et-Montoille	1025	47.63021	6.10362	339
+vevr eh montoj	1	Vaivre-et-Montoille	1025	47.63021	6.10362	339
+vex	0	Vex	547	46.21239	7.39826	315
+	1	Tioga	3650	48.39724	-102.93824	322
+vex vs	1	Vex	547	46.21239	7.39826	315
+vexel	1	Veghel	2412	51.61667	5.54861	440
+vexin	2	Magny-en-Vexin	1024	49.15515	1.78669	374
+	2	Chaumont-en-Vexin	1016	49.26595	1.88597	349
+vexingen	1	Wechingen	747	48.89229	10.61331	315
+vexio	1	Växjö	2934	56.87767	14.80906	485
+vexioe	1	Växjö	2934	56.87767	14.80906	485
+vexionia	1	Växjö	2934	56.87767	14.80906	485
+vey	1	Vestmannaeyjar	1452	63.44273	-20.27339	367
+veyar	0	Veyar	1438	36.35055	48.84265	355
+veyarn	1	Weyarn	747	47.85838	11.79923	351
+veybrij	1	Weybridge	1038	51.37178	-0.45975	429
+veychan	1	Weichang	627	41.94763	117.75785	100
+veychzhou	1	Weizhou	614	31.49267	103.58491	100
+veydelevka	0	Veydelevka	2816	50.15106	38.44898	386
+veykherovo	1	Wejherowo	2581	54.60568	18.23559	467
+veyle	2	Pont-de-Veyle	1020	46.26166	4.88612	323
+	2	Saint-Jean-sur-Veyle	1020	46.25902	4.91712	303
+	2	Dompierre-sur-Veyle	1020	46.07108	5.20232	303
+veymandhoo	1	Veymandoo	2260	2.18772	73.09556	305
+veymandoo	0	Veymandoo	2260	2.18772	73.09556	305
+veymar	1	Weimar	744	50.9803	11.32903	481
+veynan	1	Weinan	621	34.50355	109.50891	608
+veynes	0	Veynes	1026	44.53406	5.82321	351
+veyno	0	Veyno	458	53.83333	30.38333	324
+veyrac	0	Veyrac	1015	45.89695	1.1057	328
+veyras	0	Veyras	1020	44.73518	4.56254	320
+	0	Veyras	547	46.30212	7.53619	100
+veyre	1	Veyre-Monton	1020	45.66866	3.17144	356
+veyre monton	0	Veyre-Monton	1020	45.66866	3.17144	356
+veyrier	0	Veyrier	558	46.16699	6.18436	399
+	1	Veyrier-du-Lac	1020	45.88234	6.17709	336
+veyrier du lac	0	Veyrier-du-Lac	1020	45.88234	6.17709	336
+veyrier ge	1	Veyrier	558	46.16699	6.18436	399
+veyron	2	Chavannes-le-Veyron	549	46.607	6.45086	100
+veys	0	Veys	1417	31.48595	48.87515	419
+veysenshteyn	1	Paide	903	58.88768	25.54042	389
+veyseyay	1	Veisiejai	1812	54.1011	23.69614	322
+veyseye	1	Veisiejai	1812	54.1011	23.69614	322
+veysian	1	Vasīān	1432	33.49083	48.04917	326
+veysiyan	1	Vasīān	1432	33.49083	48.04917	326
+veysovka	1	Stavkove	3591	47.17961	30.63545	302
+veysp	1	Weesp	2409	52.3075	5.04167	425
+veysyan	1	Mingzhou	627	36.98013	115.26199	100
+veysyay	1	Veisiejai	1812	54.1011	23.69614	322
+veyte	1	Weituo	624	30.03983	106.14701	456
+veyyuan	1	Qingyuan	613	35.13674	104.2221	100
+vez abitan	1	Vieux-Habitants	1113	16.05866	-61.76667	389
+veza	0	Veza	2741	46.16747	23.9247	290
+vezdemarban	0	Vezdemarbán	959	41.6548	-5.36609	281
+vezel	1	Wesel	751	51.6669	6.62037	479
+vezelberg	1	Weselberg	749	49.33662	7.6078	315
+vezelise	0	Vézelise	1018	48.48748	6.08825	314
+vezeliz	1	Vézelise	1018	48.48748	6.08825	314
+vezembek opem	1	Wezembeek-Oppem	255	50.8395	4.49427	412
+vezembek oppem	1	Wezembeek-Oppem	255	50.8395	4.49427	412
+vezen	1	Weesen	541	47.13447	9.09644	315
+vezenberg	1	Rakvere	898	59.34808	26.35784	418
+	1	Wesenberg	750	53.2803	12.96936	353
+vezenberga	1	Wesenberg	750	53.2803	12.96936	353
+vezendorf	1	Wesendorf	754	52.59208	10.53712	369
+	1	Weißenkirchen in der Wachau	143	48.3979	15.46931	295
+vezenobres	0	Vézénobres	1027	44.0529	4.13628	321
+vezep	1	Wezep	2411	52.46167	5.99861	414
+vezepas	1	Wezep	2411	52.46167	5.99861	414
+vezerbi	1	Wetherby	1038	53.92836	-1.38672	413
+vezersfild	1	Wethersfield	3641	41.71427	-72.65259	443
+vezhbyany	1	Verblyany	3590	50.04747	23.42189	330
+vezhi fonsneks	1	Veigy	1020	46.26787	6.26304	348
+vezhkhnya	1	Verkhnia	3608	49.09844	24.31218	100
+vezin	0	Vezin	256	50.49623	5.00899	337
+	1	Vezin-le-Coquet	1022	48.11897	-1.7563	365
+	1	Olçulu	3527	40.56462	43.24697	313
+vezin le coquet	0	Vezin-le-Coquet	1022	48.11897	-1.7563	365
+vezinkoy	1	Olçulu	3527	40.56462	43.24697	313
+vezins	0	Vezins	1021	47.12116	-0.71212	323
+vezir koy	1	Olçulu	3527	40.56462	43.24697	313
+vezirhan	0	Vezirhan	3500	40.24472	30.02	350
+vezirkeprju	1	Vezirköprü	3518	41.14361	35.45472	440
+vezirkoeprue	0	Vezirköprü	3518	41.14361	35.45472	440
+vezirkopru	0	Vezirköprü	3518	41.14361	35.45472	440
+vezirly	1	Yanıqlı	195	40.8432	45.6803	338
+vezliz	1	Vézelise	1018	48.48748	6.08825	314
+veznik	1	Ágio Pnévma	1132	41.10142	23.67992	313
+veznikioi	1	Ágio Pnévma	1132	41.10142	23.67992	313
+veznikon	1	Ágio Pnévma	1132	41.10142	23.67992	313
+vezon	0	Vezon	256	50.56917	3.50469	314
+vezon la romen	1	Vaison-la-Romaine	1026	44.23896	5.07461	379
+vezouze	2	Cirey-sur-Vezouze	1018	48.58093	6.94573	324
+vezruki	1	Bezruky	3598	50.17399	36.12034	339
+vezul	1	Vesoul	1025	47.62604	6.14251	430
+vezza	1	Vezza d'Oglio	1466	46.23867	10.39825	312
+vezza dalba	0	Vezza d'Alba	1467	44.76274	8.00793	315
+vezza doglio	0	Vezza d'Oglio	1466	46.23867	10.39825	312
+vezzano	0	Vezzano	1468	46.07867	10.99735	310
+	1	Vezzano sul Crostolo	1463	44.60241	10.54469	338
+	1	Vezzano Ligure	1465	44.14144	9.88692	315
+vezzano di trento	1	Vezzano	1468	46.07867	10.99735	310
+vezzano ligure	0	Vezzano Ligure	1465	44.14144	9.88692	315
+vezzano sul crostolo	0	Vezzano sul Crostolo	1463	44.60241	10.54469	338
+vezzi portio	0	Vezzi Portio	1465	44.22933	8.36505	285
+vfa	1	Victoria Falls	3861	-17.93285	25.83066	455
+vfc	1	Villefranche-sur-Saône	1020	45.98967	4.71961	452
+vfo	1	Vila Formosa	373	-23.56786	-46.54599	466
+vga	1	Vijayawada	1371	16.50745	80.6466	606
+	1	Gannavaram	1371	16.54092	80.80213	429
+vgd	1	Vologda	2790	59.2239	39.88398	549
+vgl	1	Vila Guilherme	373	-23.50918	-46.60577	442
+vgn	1	Vigan	2548	17.57472	120.38694	469
+vgo	1	Vigo	962	42.23282	-8.72264	547
+vgs	1	General Villegas	114	-35.03264	-63.01484	435
+vhc	1	Saurimo	93	-9.66078	20.39155	559
+vhm	1	Vilhelmina	2929	64.62417	16.65596	355
+vhn	1	Van Horn	3618	31.04029	-104.83073	329
+vhv	1	Verkhnevilyuysk	2851	63.44571	120.30814	380
+vhy	1	Vichy	1020	46.12709	3.42577	443
+vi	0	Vi	2942	62.43333	17.41667	377	62.43° N 17.42° E
+	0	Vi	2942	62.3	17.16667	368	62.30° N 17.17° E
+vi ban	1	Vụ Bản	3743	20.4642	105.44348	398
+vi budapester bezirk	1	Budapest VI. kerület	1277	47.50369	19.06583	432
+vi district	1	VI kaupunginosa	987	60.45486	22.27043	357
+vi kaupunginosa	0	VI kaupunginosa	987	60.45486	22.27043	357
+vi nam	1	Weinan	621	34.50355	109.50891	608
+vi saint sulpice	1	Paris 06 Luxembourg	1024	48.8493	2.33	461
+vi stadsdelen	1	VI kaupunginosa	987	60.45486	22.27043	357
+vi tanh	1	Vị Thanh	3753	9.78449	105.47012	439
+vi thanh	0	Vị Thanh	3753	9.78449	105.47012	439
+vi thanh 1	1	Ấp Một	3753	9.84217	105.53602	463
+vi thanh mot	1	Ấp Một	3753	9.84217	105.53602	463
+vi tkhan	1	Vị Thanh	3753	9.78449	105.47012	439
+via	1	Videira	374	-27.00833	-51.15167	474
+	2	Font-Romeu-Odeillo-Via	1027	42.50552	2.04011	328
+	2	Meia Via	2670	39.47465	-8.49887	322
+via lippia	0	Via Lippia	1475	43.08611	12.48106	318
+via monti lessini	0	Via Monti Lessini	1462	45.43481	11.04211	100
+viabrea	2	Riells i Viabrea	964	41.78333	2.51667	100
+viaca	1	Viacha	352	-16.65	-68.3	494
+viacha	0	Viacha	352	-16.65	-68.3	494
+viadagola	2	Granarolo dell'Emilia e Viadagola	1463	44.55327	11.44291	375
+viadana	0	Viadana	1466	44.93553	10.51898	430	Provincia di Mantova
+	0	Viadana	1466	45.37189	10.33632	307	Provincia di Brescia
+viadanica	0	Viadanica	1466	45.68468	9.96146	292
+viadena	1	Viadana	1466	44.93553	10.51898	430	Provincia di Mantova
+viaducto	1	Viadutos	380	-27.56944	-52.02028	368
+viadutos	0	Viadutos	380	-27.56944	-52.02028	368
+viagem	2	Boa Viagem	365	-5.1275	-39.73222	474
+viagrande	0	Viagrande	1458	37.61032	15.09794	384
+viagranni	1	Viagrande	1458	37.61032	15.09794	384
+viajama	2	Yayas de Viajama	781	18.6071	-70.92753	375
+vialar	1	Tissemsilt	824	35.60722	1.81081	482
+viale	0	Viale	117	-31.86819	-60.00755	395
+	0	Viale	1467	45.00015	8.04993	237
+vialfre	0	Vialfrè	1467	45.38076	7.81822	237
+vialikaja bierastavica	1	Vyalikaya Byerastavitsa	454	53.19563	24.01992	375
+vialikaja navasiolka	1	Velyka Novosilka	3587	47.84281	36.83627	372
+vialone	2	Sant'Alessio Con Vialone	1466	45.22237	9.22605	276
+vialonga	0	Vialonga	2672	38.87206	-9.07805	421
+viaman	1	Viamão	380	-30.08111	-51.02333	537
+viamao	0	Viamão	380	-30.08111	-51.02333	537
+viamonte	0	Viamonte	128	-33.74614	-63.09737	321
+vian	0	Vian	3638	35.49843	-94.96967	315
+vian a	1	Avigliana	1467	45.07978	7.39647	396
+viana	0	Viana	100	-8.90553	13.37499	594
+	0	Viana	379	-20.39028	-40.49611	487
+	0	Viana	362	-3.22028	-45.00361	471
+	0	Viana	958	42.51552	-2.37123	100
+	1	Vienne	1020	45.52569	4.87484	451
+	1	Vianne	1015	44.1972	0.32056	311
+	1	Viana de Duero	959	41.53406	-2.46099	192
+	2	Godofredo Viana	362	-1.415	-45.77222	401
+	2	Manoel Viana	380	-29.58917	-55.48278	383
+viana de cega	0	Viana de Cega	959	41.52927	-4.75245	326
+viana de duehro	1	Viana de Duero	959	41.53406	-2.46099	192
+viana de duero	0	Viana de Duero	959	41.53406	-2.46099	192
+viana de jadraque	0	Viana de Jadraque	951	41.02577	-2.76966	172
+viana do alentejo	0	Viana do Alentejo	2673	38.33458	-8.0044	100
+viana do castelo	0	Viana do Castelo	2686	41.69323	-8.83287	456
+viana du kashtelu	1	Viana do Castelo	2686	41.69323	-8.83287	456
+viance	2	Saint-Viance	1015	45.2176	1.45263	317
+vianchan	1	Vientiane	1723	17.96667	102.6	622
+viandar de la vera	0	Viandar de la Vera	948	40.12191	-5.53593	250
+vianden	0	Vianden	1823	49.935	6.20889	334
+viane	0	Viane	255	50.74232	3.92478	328
+vianen	0	Vianen	2416	51.9925	5.09167	430
+viang chan	1	Vientiane	1723	17.96667	102.6	622
+viangchan	1	Vientiane	1723	17.96667	102.6	622
+viangombe	0	Viangombe	112	-13.032	14.12639	100
+viangviang	1	Vang Vieng	1734	18.9235	102.44784	440
+viangxai	0	Viangxai	1724	20.40677	104.22379	100
+viani	0	Vianí	641	4.87384	-74.56244	320
+vianna	1	Viana	379	-20.39028	-40.49611	487
+	1	Viana	362	-3.22028	-45.00361	471
+vianna do castello	1	Viana do Castelo	2686	41.69323	-8.83287	456
+vianne	0	Vianne	1015	44.1972	0.32056	311
+viannopolis	1	Vianópolis	381	-16.74194	-48.51639	415
+viano	0	Viano	1463	44.54516	10.62435	305
+vianopolis	0	Vianópolis	381	-16.74194	-48.51639	415
+viar	1	Veyar	1438	36.35055	48.84265	355
+viaredzhio	1	Viareggio	1470	43.86693	10.2502	479
+viareggio	0	Viareggio	1470	43.86693	10.2502	479
+viareggiu	1	Viareggio	1470	43.86693	10.2502	479
+viarigi	0	Viarigi	1467	44.98055	8.35714	269
+viarm	1	Viarmes	1024	49.13082	2.37074	370
+viarmes	0	Viarmes	1024	49.13082	2.37074	370
+vias	0	Vias	1027	43.312	3.4185	369
+viatka	1	Kirov	2789	58.59809	49.65783	571
+viator	0	Viator	947	36.89006	-2.42695	360
+viatre	2	Saint-Viâtre	1019	47.52438	1.93276	308
+viau	2	Pont-Viau	470	45.57194	-73.68583	385
+viaud	2	Saint-Viaud	1021	47.25626	-2.01859	330
+viaules	1	Violès	1026	44.16176	4.95483	322
+viay	1	Biay	2549	15.7402	119.9067	336
+vibauks	1	Wibaux	3664	46.98501	-104.18827	283
+vibble	0	Vibble	2936	57.60452	18.25601	324
+vibbu valenzia	1	Vibo Valentia	1456	38.67618	16.10094	428
+vibio	2	Monte Castello di Vibio	1475	42.8404	12.3524	274
+vibiscum	1	Vevey	549	46.46299	6.84345	430
+vible	1	Vibble	2936	57.60452	18.25601	324
+vibo valentia	0	Vibo Valentia	1456	38.67618	16.10094	428
+vibo valentija	1	Vibo Valentia	1456	38.67618	16.10094	428
+vibonati	0	Vibonati	1461	40.09921	15.58357	296
+vibor	1	Viborg	770	56.45319	9.40201	462
+vibora	0	Víbora	684	23.09387	-82.37191	406
+	1	Montero	347	-17.33874	-63.25093	495
+vibora park	0	Víbora Park	684	23.08105	-82.35448	406
+viboral	2	Carmen de Viboral	644	6.08236	-75.33509	470
+viborg	0	Viborg	770	56.45319	9.40201	462
+	1	Vyborg	2826	60.70763	28.75283	490
+viborga	1	Vyborg	2826	60.70763	28.75283	490
+	1	Viborg	770	56.45319	9.40201	462
+viborgas	1	Vyborg	2826	60.70763	28.75283	490
+	1	Viborg	770	56.45319	9.40201	462
+viboriljas	1	Viborillas	2283	20.60778	-100.18598	306
+viborillas	0	Viborillas	2283	20.60778	-100.18598	306
+	2	San José Viborillas	2286	20.56778	-100.63361	313
+viboriግ	1	Viborg	770	56.45319	9.40201	462
+vibrata	2	Sant'Egidio alla Vibrata	1471	42.81705	13.72164	389
+vibraye	0	Vibraye	1021	48.05963	0.7353	343
+viburg	1	Viborg	770	56.45319	9.40201	462
+viburgo	1	Viborg	770	56.45319	9.40201	462
+viburgum	1	Vyborg	2826	60.70763	28.75283	490
+viby	0	Viby	770	56.12259	10.15145	450
+	0	Viby	767	55.54872	12.02391	372
+viby j	1	Viby	770	56.12259	10.15145	450
+viby sj	1	Viby	767	55.54872	12.02391	372
+viby sjaelland	1	Viby	767	55.54872	12.02391	372
+vic	0	Vic	964	41.93012	2.25486	460
+	1	Vicenza	1462	45.54672	11.5475	505
+	1	Vic-en-Bigorre	1027	43.38682	0.05471	373
+	1	Vic-le-Comte	1020	45.64296	3.24607	366
+	1	Vic-la-Gardiole	1027	43.4908	3.7975	344
+	1	Vic-sur-Cère	1020	44.98011	2.62505	329
+	1	Vic-sur-Aisne	1016	49.40609	3.11223	326
+	1	Vic-sur-Seille	1018	48.78195	6.53079	321
+vic de bigorre	1	Vic-en-Bigorre	1027	43.38682	0.05471	373
+vic de cera	1	Vic-sur-Cère	1020	44.98011	2.62505	329
+vic de fesensac	1	Vic-Fezensac	1027	43.75873	0.30319	358
+vic de la gardiola	1	Vic-la-Gardiole	1027	43.4908	3.7975	344
+vic en bigorre	0	Vic-en-Bigorre	1027	43.38682	0.05471	373
+vic en fesensac	1	Vic-Fezensac	1027	43.75873	0.30319	358
+vic fezensac	0	Vic-Fezensac	1027	43.75873	0.30319	358
+vic la comte	1	Vic-le-Comte	1020	45.64296	3.24607	366
+vic la gardiole	0	Vic-la-Gardiole	1027	43.4908	3.7975	344
+vic le comte	0	Vic-le-Comte	1020	45.64296	3.24607	366
+vic sur aisne	0	Vic-sur-Aisne	1016	49.40609	3.11223	326
+vic sur allier	1	Vic-le-Comte	1020	45.64296	3.24607	366
+vic sur cere	0	Vic-sur-Cère	1020	44.98011	2.62505	329
+vic sur losse	1	Vic-Fezensac	1027	43.75873	0.30319	358
+vic sur seille	0	Vic-sur-Seille	1018	48.78195	6.53079	321
+vic west	1	Victoria West	467	48.43188	-123.38214	362
+vica	1	Beled	1287	47.46594	17.09294	347
+vicalvaro	0	Vicálvaro	963	40.4	-3.6	452
+	2	Casco Histórico de Vicálvaro	963	40.39241	-3.57015	425
+vicalvaro distritu	1	Vicálvaro	963	40.4	-3.6	452
+vicalvi	0	Vicalvi	1469	41.67809	13.70813	274
+vicam	0	Vicam	2287	27.64307	-110.29459	395
+vicanella	1	Viganella	1467	46.05173	8.19374	205
+vicar	0	Vícar	947	36.83155	-2.64273	436
+vicarabad	1	Vikārābād	1367	17.3381	77.90441	473
+vicarello	0	Vicarello	1470	43.61238	10.46515	349
+vicari	0	Vicari	1458	37.82371	13.56889	341
+vicaria	0	Vicaria	1461	40.86151	14.27328	388
+vicarias	2	Monteagudo de las Vicarías	959	41.36485	-2.1696	243
+vicario	1	El Vicario	2286	20.58186	-100.67126	308
+	2	Leona Vicario	2279	20.9897	-87.20224	376
+	2	Leona Vicario	2278	20.90944	-89.60111	344
+vicchio	0	Vicchio	1470	43.93413	11.46004	357
+vicco	0	Vicco	2509	-10.84109	-76.23606	100
+vice	0	Vice	2499	-5.41667	-80.78333	411
+	1	Wietze	754	52.65125	9.84542	392
+vicealia	1	Visalia	3656	36.33023	-119.29206	511
+vicebsk	1	Viciebsk	459	55.1904	30.2049	556
+vicebsko	1	Viciebsk	459	55.1904	30.2049	556
+vicebszk	1	Viciebsk	459	55.1904	30.2049	556
+vicen	1	Wietzen	754	52.71128	9.07641	335
+vicenc de castellet	2	Sant Vicenç de Castellet	964	41.66667	1.86667	391
+vicenc de montalt	2	Sant Vicenç de Montalt	964	41.57853	2.50879	378
+vicenc de torello	2	Sant Vicenç de Torelló	964	42.06328	2.27279	318
+vicenc dels horts	2	Sant Vicenç dels Horts	964	41.39317	2.00689	445
+vicence	1	Vicenza	1462	45.54672	11.5475	505
+vicencia	0	Vicência	360	-7.65694	-35.32667	443
+vicendorf	1	Wietzendorf	754	52.92095	9.97725	361
+vicenkhauzen	1	Witzenhausen	746	51.34103	9.8554	421
+vicent del raspeig	2	San Vicent del Raspeig	949	38.3964	-0.5255	475
+vicente	2	São Vicente	373	-23.96306	-46.39194	553
+	2	San Vicente	114	-35.0249	-58.42409	495
+	2	San Vicente	3260	13.64114	-88.78459	462
+	2	San Vicente	116	-26.61667	-54.13333	458	Departamento de San Pedro
+	2	San Vicente	678	9.96194	-84.0494	454
+	2	San Vicente	116	-26.99627	-54.47697	447	Departamento de Guaraní
+	2	San Vicente	644	6.28535	-75.33385	426
+	2	San Vicente	2549	15.2921	120.65498	421	Province of Tarlac
+	2	San Vicente	2295	20.74888	-105.25012	416	Bahía de Banderas
+	2	San Vicente	593	-34.43333	-71.08333	405
+	2	Playa Vicente	2271	17.83107	-95.81189	396
+	2	San Vicente	2488	9.11541	-79.59929	385
+	2	San Vicente	2549	15.21324	120.81901	384	Province of Nueva Ecija
+	2	San Vicente	2549	14.94594	120.74852	381	Province of Pampanga
+	2	São Vicente	364	-6.21722	-36.68444	380
+	2	São Vicente	2677	32.79673	-17.04323	378
+	2	San Vicente	2559	14.1061	122.8733	366	Province of Camarines Norte
+	2	San Vicente	2553	10.53033	119.25423	366
+	2	San Vicente	2295	21.95036	-105.29726	366	Rosamorada
+	2	San Vicente	2293	31.32621	-116.24827	364
+	2	San Vicente	2559	13.4081	123.4188	363	13.41° N 123.42° E
+	2	San Vicente	2559	13.4527	123.3729	353	13.45° N 123.37° E
+	2	San Vicente	2555	18.50746	122.15035	352
+	2	San Vicente	2554	6.45375	124.78005	351
+	2	San Vicente	2557	13.8967	122.2047	350
+	2	San Vicente	2559	13.5737	123.0533	346	13.57° N 123.05° E
+	2	Laguna de San Vicente	2268	21.94603	-100.85926	344
+	2	San Vicente	2559	13.7	123.2	343	13.70° N 123.20° E
+	2	San Vicente	2546	12.27111	124.1	340	Province of Northern Samar
+	2	San Vicente	2559	13.2615	123.4334	337	Province of Albay
+	2	San Vicente	2552	7.65111	125.03444	337
+	2	São Vicente	2689	37.81829	-25.66583	337
+	2	San Vicente	2546	11.1183	124.5657	332	Province of Leyte
+	2	San Vicente	2559	12.97806	123.82222	331	Province of Sorsogon
+	2	San Vicente	2270	17.51324	-99.68381	328
+	2	San Vicente	2286	20.82813	-101.34163	323
+	2	San Vicente	2288	20.42805	-102.65518	304	Ocotlán
+	2	El Real de San Vicente	951	40.13561	-4.69095	303
+	2	San Vicente	2288	19.64942	-103.25087	302	Tamazula de Gordiano
+	2	Hinojosa de San Vicente	951	40.10463	-4.72269	270
+	2	Puerto de San Vicente	951	39.52283	-5.11407	247
+	2	San Vicente	2548	17.59694	120.37361	100
+	2	San Vicente	2556	7.83333	125.81667	100
+	2	San Vicente	884	-0.58998	-80.40704	100
+	2	San Vicente	887	-0.30394	-76.53565	100
+vicente boqueron	2	San Vicente Boquerón	2272	18.27984	-98.0554	343
+vicente calpulalpan tercera manzana	2	San Vicente (Calpulalpan Tercera Manzana)	2269	20.03722	-99.64167	308
+vicente camalote	0	Vicente Camalote	2275	18.51385	-96.52825	386
+vicente centenario	2	San Vicente Centenario	1231	14.89045	-88.28534	356
+vicente chimalhuacan	2	San Vicente Chimalhuacán	2269	19.02461	-98.80178	342
+vicente coatlan	2	San Vicente Coatlán	2275	16.38898	-96.84404	356
+vicente coyotepec	2	San Vicente Coyotepec	2272	18.40439	-97.82924	312
+vicente de alcantara	2	San Vicente de Alcántara	948	39.36132	-7.13766	100
+vicente de arevalo	2	San Vicente de Arévalo	959	40.96773	-4.80194	237
+vicente de bique	2	San Vicente de Bique	2480	8.91605	-79.67227	295
+vicente de canete	2	San Vicente de Cañete	2507	-13.07556	-76.38528	441
+vicente de chucuri	2	San Vicente de Chucurí	645	6.881	-73.40977	405
+vicente de flores	2	San Vicente de Flores	2286	20.62215	-101.25375	300
+vicente de juarez	2	San Vicente de Juárez	2277	18.68329	-98.9842	314
+vicente de la barquera	2	San Vicente de la Barquera	957	43.38509	-4.39934	362
+vicente de la cabeza	2	San Vicente de la Cabeza	959	41.80696	-6.24993	274
+vicente de la sonsierra	2	San Vicente de la Sonsierra	961	42.56321	-2.76071	309
+vicente de minas	2	São Vicente de Minas	378	-21.7125	-44.44417	383
+vicente de moravia	2	San Vicente de Moravia	678	9.96164	-84.0488	454
+vicente de pusir	2	San Vicente de Pusir	883	0.49348	-78.04609	100
+vicente de tagua tagua	2	San Vicente de Tagua Tagua	593	-34.43859	-71.07751	464
+vicente del caguan	2	San Vicente del Caguán	658	2.12172	-74.76614	100
+vicente del palacio	2	San Vicente del Palacio	959	41.21901	-4.85158	238
+vicente del valle	2	San Vicente del Valle	959	42.33756	-3.1621	185
+vicente do paul	2	São Vicente do Paul	2670	39.34946	-8.62221	347
+vicente do serido	2	São Vicente do Seridó	359	-6.93434	-36.4022	401
+vicente do sul	2	São Vicente do Sul	380	-29.69167	-54.67944	391
+vicente dutra	0	Vicente Dutra	380	-27.16194	-53.40528	367
+vicente el alto	2	San Vicente el Alto	2283	20.56845	-100.16486	316
+vicente ferrer	2	São Vicente Ferrer	362	-2.89417	-44.88028	435
+	2	São Vicente Férrer	360	-7.59111	-35.49139	422
+	2	San Vicente Ferrer	2283	20.72703	-100.34584	334
+vicente guerrero	0	Vicente Guerrero	2292	23.73267	-103.98247	420
+	0	Vicente Guerrero	2275	16.93306	-96.70139	414
+	0	Vicente Guerrero	2293	30.73054	-115.98871	406
+	0	Vicente Guerrero	2281	18.38932	-92.89549	391	Centla
+	0	Vicente Guerrero	2284	19.57865	-89.60179	351
+	0	Vicente Guerrero	2274	16.67999	-93.26132	331	Ocozocoautla de Espinosa
+	0	Vicente Guerrero	2274	16.43879	-92.71237	330	Venustiano Carranza
+	0	Vicente Guerrero	2281	17.51271	-92.92183	320	Teapa
+	0	Vicente Guerrero	2273	20.17133	-99.0558	320
+	0	Vicente Guerrero	2272	20.12322	-97.65417	317
+	0	Vicente Guerrero	2274	16.66028	-93.58306	314	Jiquipilas
+	0	Vicente Guerrero	2287	27.53786	-109.97744	312
+	0	Vicente Guerrero	2271	17.49554	-94.71896	308
+	1	Villa Vicente Guerrero	2282	19.12123	-98.16572	478
+	1	Ciudad Guerrero	2290	28.54929	-107.48403	389
+	1	Nuevo Vicente Guerrero	2274	16.03929	-92.97643	346
+	1	Vicente Guerrero (San Javier)	2273	19.94991	-98.90135	305
+	2	Ejido Vicente Guerrero	2293	32.39573	-115.14088	317
+vicente guerrero el chichonal	2	Nuevo Vicente Guerrero (El Chichonal)	2274	16.48528	-92.87139	332
+vicente guerrero san javier	0	Vicente Guerrero (San Javier)	2273	19.94991	-98.90135	305
+vicente herrera	0	Vicente Herrera	2271	20.57736	-97.34922	309
+vicente la mesilla	2	San Vicente la Mesilla	2274	16.17861	-92.29333	347
+vicente lachixio	2	San Vicente Lachixío	2275	16.70437	-97.01881	312
+vicente maldonado	2	Pedro Vicente Maldonado	878	0.08527	-79.05095	100
+vicente noble	0	Vicente Noble	791	18.38443	-71.18009	404
+vicente nunu	2	San Vicente Nuñú	2275	17.4565	-97.4429	254
+vicente pacaya	2	San Vicente Pacaya	1151	14.41466	-90.63613	386
+vicente palapa	2	San Vicente Palapa	2270	18.32442	-99.40983	306
+vicente pinas	2	San Vicente Piñas	2275	16.78527	-98.06041	301
+vicente pires	0	Vicente Pires	383	-15.81009	-48.03077	469
+vicente tancuayalab	2	San Vicente Tancuayalab	2268	21.71886	-98.58769	381
+vicente y camalote	1	Vicente Camalote	2275	18.51385	-96.52825	386
+vicente zoyatlan	2	San Vicente Zoyatlán	2270	17.3225	-98.36417	328
+vicenti guerrero	1	Vicente Guerrero	2287	27.53786	-109.97744	312
+vicentina	0	Vicentina	375	-22.40917	-54.43556	380
+	2	Altavilla Vicentina	1462	45.51329	11.46877	401
+	2	Noventa Vicentina	1462	45.29438	11.54843	388
+	2	Isola Vicentina	1462	45.6293	11.44608	364
+	2	Villa Vicentina	1464	45.81378	13.39332	311
+vicentino	2	Marano Vicentino	1462	45.696	11.43237	396
+	2	Camisano Vicentino	1462	45.52156	11.70817	392
+	2	Cornedo Vicentino	1462	45.61626	11.33225	388
+	2	Montebello Vicentino	1462	45.45919	11.38272	371
+	2	Bolzano Vicentino	1462	45.60221	11.62198	357
+	2	Quinto Vicentino	1462	45.57534	11.62815	330
+	2	Montorso Vicentino	1462	45.49089	11.36019	330
+	2	Mason Vicentino	1462	45.7186	11.6068	323
+	2	Fara Vicentino	1462	45.74369	11.54529	317
+	2	Barbarano Vicentino	1462	45.40912	11.54342	315
+	2	Nogarole Vicentino	1462	45.56019	11.28829	250
+vicentinopolis	0	Vicentinópolis	381	-17.735	-49.805	394
+vicenza	0	Vicenza	1462	45.54672	11.5475	505
+	2	Lugo di Vicenza	1462	45.7455	11.52869	338
+vicenzsa	1	Vicenza	1462	45.54672	11.5475	505
+vicetia	1	Vicenza	1462	45.54672	11.5475	505
+viceulya	1	Çamlıhemşin	3528	41.04765	40.99996	100
+vichadero	0	Vichadero	3671	-31.77794	-54.69183	357
+viche	0	Viche	874	0.65848	-79.54084	100
+vicheadero	1	Vichadero	3671	-31.77794	-54.69183	357
+vichei	1	Vichy	1020	46.12709	3.42577	443
+vichenca	1	Vicenza	1462	45.54672	11.5475	505
+vichhia	1	Vinchia	1378	22.21027	71.37967	409
+vichita	1	Wichita	3623	37.69224	-97.33754	560
+vichita fols	1	Wichita Falls	3618	33.91371	-98.49339	502
+vichte	0	Vichte	255	50.83868	3.40129	367
+vichten	0	Vichten	1822	49.80306	6	289
+vichtis	1	Vihti	989	60.41699	24.31965	446
+vichuga	0	Vichuga	2815	57.2145	41.92555	459
+	1	Staraya Vichuga	2815	57.26833	41.87873	375
+vichy	0	Vichy	1020	46.12709	3.42577	443
+vicianum	1	Vushtrri	3794	42.82306	20.9675	449
+viciebsk	0	Viciebsk	459	55.1904	30.2049	556
+vicino	2	Poggio San Vicino	1472	43.37466	13.07964	215
+viciomaggio	0	Viciomaggio	1470	43.43218	11.77323	301
+vicita	1	Wichita	3623	37.69224	-97.33754	560
+vicitirin	1	Vushtrri	3794	42.82306	20.9675	449
+vicito	1	Wichita	3623	37.69224	-97.33754	560
+vickers park	0	Vickers Park	469	48.37501	-89.26126	334
+vicksburg	0	Vicksburg	3635	32.35265	-90.87788	436
+	0	Vicksburg	3644	42.12005	-85.53278	351
+vicksburgh	1	Vicksburg	3635	32.35265	-90.87788	436
+vicksburgum	1	Vicksburg	3635	32.35265	-90.87788	436
+vicksville	0	Vicksville	1693	19.37754	-81.41637	358
+vicnau	1	Vitznau	548	47.01014	8.4842	318
+vico	0	Vico	1464	46.42419	12.58398	100
+	2	Santa Maria A Vico	1461	41.02611	14.46515	415
+	2	Fossato di Vico	1475	43.29644	12.76121	263
+vico canavese	0	Vico Canavese	1467	45.49342	7.77887	264
+vico del gargano	0	Vico del Gargano	1460	41.89661	15.95682	386
+vico equense	0	Vico Equense	1461	40.65977	14.43386	411
+vico garganico	1	Vico del Gargano	1460	41.89661	15.95682	386
+vico nel lazio	0	Vico nel Lazio	1469	41.77822	13.34279	291
+vicofertile	0	Vicofertile	1463	44.78557	10.262	322
+vicoforte	0	Vicoforte	1467	44.36393	7.86264	333
+vicoin	2	Nuillé-sur-Vicoin	1021	47.9853	-0.7835	305
+vicoli	0	Vicoli	1471	42.34095	13.89688	220
+vicolungo	0	Vicolungo	1467	45.47522	8.46124	290
+vicomoscano	0	Vicomoscano	1466	44.97476	10.45045	311
+vicomte	2	La Chaize-le-Vicomte	1021	46.67277	-1.29234	346
+	2	Saint-Sauveur-le-Vicomte	1023	49.38547	-1.5331	336
+	2	Pommerit-le-Vicomte	1022	48.61976	-3.08948	326
+viconago	2	Cadegliano-Viconago	1466	45.95948	8.84343	321
+vicopis	1	Vicopisano	1470	43.69305	10.58359	375
+vicopisano	0	Vicopisano	1470	43.69305	10.58359	375
+vicosa	0	Viçosa	378	-20.75389	-42.88194	488
+	0	Viçosa	366	-9.37139	-36.24083	439
+	0	Viçosa	364	-5.99444	-37.94444	326
+	1	Viçosa do Ceará	365	-3.56222	-41.09222	479
+	1	Nova Viçosa	369	-17.89194	-39.37194	464
+	2	Vila Viçosa	2673	38.7777	-7.41793	392
+vicosa do ceara	0	Viçosa do Ceará	365	-3.56222	-41.09222	479
+vicoso	2	Dom Viçoso	378	-22.25444	-45.16111	349
+vicovaro	0	Vicovaro	1469	42.01924	12.90001	356
+vicovaru	1	Vicovaro	1469	42.01924	12.90001	356
+vicovu de jos	0	Vicovu de Jos	2734	47.9	25.73333	378
+vicovu de sus	0	Vicovu de Sus	2734	47.93333	25.68333	415
+vicovul de jos	1	Vicovu de Jos	2734	47.9	25.73333	378
+vicovul de sus	1	Vicovu de Sus	2734	47.93333	25.68333	415
+vicq	0	Vicq	1016	50.40738	3.60348	309
+	1	Vicq-sur-Breuilh	1015	45.64628	1.38153	305
+vicq sur breuilh	0	Vicq-sur-Breuilh	1015	45.64628	1.38153	305
+vicques	0	Vicques	557	47.35	7.41342	324
+vicques i sveits	1	Vicques	557	47.35	7.41342	324
+vicques ju	1	Vicques	557	47.35	7.41342	324
+vicsap apati	1	Výčapy-Opatovce	3179	48.41149	18.08223	334
+victoire	1	La Chaussée-Saint-Victor	1019	47.61621	1.36765	363
+victor	0	Victor	3645	42.98256	-77.40888	344
+	0	Victor	3661	43.6027	-111.11133	329
+	1	Victorville	3656	34.53611	-117.29116	509
+	1	La Chaussée-Saint-Victor	1019	47.61621	1.36765	363
+	1	Vítor	2505	-16.46576	-71.93541	100
+	2	Marseille Saint-Victor	1026	43.28955	5.36845	354
+	2	Saint-Victor	470	46.15043	-70.90172	337	Chaudière-Appalaches
+	2	Saint-Victor	1020	46.39506	2.60819	330
+	2	Saint-Victor	470	45.61118	-73.51527	309	Montréal
+	2	San Victor	462	18.25864	-88.57601	304
+	2	Challand-Saint-Victor	1474	45.69046	7.70471	278
+victor arriba	2	San Víctor Arriba	792	19.47741	-70.53585	375
+victor de cessieu	2	Saint-Victor-de-Cessieu	1020	45.54113	5.39098	326
+victor graeff	0	Victor Graeff	380	-28.56174	-52.74653	345
+victor handall	1	Lequeitio	2285	25.84631	-103.27897	328
+victor harbor	0	Victor Harbor	152	-35.55042	138.62154	366
+victor harbour	1	Victor Harbor	152	-35.55042	138.62154	366
+victor la chaussee	1	La Chaussée-Saint-Victor	1019	47.61621	1.36765	363
+victor la coste	2	Saint-Victor-la-Coste	1027	44.06197	4.64221	322
+victor meireles	1	Vitor Meireles	374	-26.88217	-49.83486	373
+victor raul	0	Victor Raul	2500	-8.40469	-78.82276	392
+victor rosales	0	Víctor Rosales	2289	22.94889	-102.70222	451
+victor verster	0	Victor Verster	3842	-33.84088	18.99893	353
+victor vlad delamarina	0	Victor Vlad Delamarina	2767	45.64056	21.89278	346
+victoret	2	Saint-Victoret	1026	43.41957	5.23396	385
+victoria	0	Victoria	1215	22.2875	114.14417	598
+	0	Victoria	467	48.4359	-123.35155	546
+	0	Victoria	3618	28.80527	-97.0036	483
+	0	Victoria	2553	13.17722	121.27806	472
+	0	Victoria	2888	-4.62001	55.45501	466
+	0	Victoria	1223	14.93761	-87.39354	453
+	0	Victoria	587	-38.23291	-72.33292	451
+	0	Victoria	117	-32.61841	-60.15478	440
+	0	Victoria	2557	14.2277	121.3292	439
+	0	Victoria	2743	45.72968	24.7028	401
+	0	Victoria	3649	44.85857	-93.66163	394
+	0	Victoria	2186	36.04473	14.24118	382
+	0	Victoria	651	5.31648	-74.91101	368
+	0	Victoria	2739	47.28333	27.58333	363
+	0	Victoria	2752	44.81667	27.61667	360
+	0	Victoria	1223	15.50381	-87.82625	346	El Progreso
+	0	Victoria	2546	12.44722	124.31111	344
+	0	Victoria	2286	21.21187	-100.21654	341
+	0	Victoria	1042	12.19021	-61.70677	336
+	0	Victoria	2463	-38.14235	176.25093	336
+	0	Victoria	3251	13.95	-88.63333	331
+	0	Victoria	3619	36.99487	-78.22722	323
+	0	Victoria	476	47.76659	-53.23138	322
+	0	Victoria	2740	47.61018	27.1673	314
+	0	Victoria	3623	38.85279	-99.1476	309
+	0	Victoria	2549	15.5775	120.6822	100
+	1	Hong Kong	1217	22.27832	114.17469	717
+	1	Ciudad Victoria	2267	23.74061	-99.14364	552
+	1	Vitória	379	-20.31944	-40.33778	550
+	1	Las Tunas	695	20.96135	-76.95192	531
+	1	Vitória de Santo Antão	360	-8.11806	-35.29139	513
+	1	Limbe	606	4.02356	9.20607	512
+	1	Labuan	2307	5.28028	115.2475	498
+	1	Asheville	3636	35.60095	-82.55402	498
+	1	Tongaat	3847	-29.57366	31.11552	481
+	1	Quebrangulo	366	-9.31889	-36.47111	405
+	1	Alto Parnaíba	362	-9.11083	-45.92972	405
+	1	La Victoria	643	4.52483	-76.03921	404
+	1	Central	1215	22.28299	114.15846	404
+	1	Marcelino Vieira	364	-6.29417	-38.16722	390
+	1	La Victoria	2271	18.37409	-95.1215	327
+	1	La Victoria	2281	18.59078	-92.63239	307
+	1	Nahunta	3632	31.20439	-81.98123	303
+	1	Vilcabamba	876	-4.26077	-79.22265	100
+	1	La Victoria	642	5.52583	-74.23611	100
+	2	La Victoria	3718	10.22677	-67.33122	510
+	2	Silao de la Victoria	2286	20.94361	-101.42696	487
+	2	Rincón de la Victoria	947	36.71715	-4.27583	459
+	2	Ciudad Guadalupe Victoria	2293	32.28885	-115.1031	423
+	2	Guadalupe Victoria	2292	24.44676	-104.12336	422
+	2	Port Victoria	1592	0.09809	33.97248	409
+	2	Guadalupe Victoria	2272	19.2911	-97.3429	400
+	2	Naolinco de Victoria	2271	19.65474	-96.8732	397
+	2	Salinas Victoria	2276	25.96416	-100.29174	395
+	2	Guadalupe Victoria	2271	19.55472	-96.96056	379	Tlalnelhuayocan
+	2	Mount Victoria	2456	-41.29696	174.7936	368
+	2	Villa Victoria	2269	19.4403	-99.99625	358
+	2	San Miguel de la Victoria	2269	20.0674	-99.59237	351
+	2	Queen Victoria	2237	-20.22	57.7075	348
+	2	Guadalupe Victoria	2295	21.67972	-105.3275	347
+	2	Entronque Laredo-Salinas Victoria	2276	25.855	-100.24722	344
+	2	Southern Victoria	477	46.77378	-67.72136	341
+	2	Guadalupe Victoria	2271	20.16729	-96.91458	340	San Rafael
+	2	La Victoria	2289	22.25911	-101.62922	340
+	2	Guadalupe Victoria	2291	24.2994	-107.27088	338
+	2	Tamazula de Victoria	2292	24.96928	-106.9662	337
+	2	Guadalupe Victoria	2270	16.75611	-98.18167	337
+	2	La Victoria	947	37.68126	-4.85199	336
+	2	Ramales de la Victoria	957	43.2572	-3.46516	336
+	2	Guadalupe Victoria	2267	24.0823	-98.23258	336
+	2	Guadalupe Victoria	2273	20.03254	-98.26722	334
+	2	Colonia Victoria	116	-26.33124	-54.62141	334
+	2	La Victoria	2287	29.12292	-110.89336	330
+	2	Guadalupe Victoria	2274	16.62693	-93.33474	328	Ocozocoautla de Espinosa
+	2	Guadalupe Victoria	2274	16.405	-92.5525	325	Venustiano Carranza
+	2	Colonia Guadalupe Victoria	2269	19.49917	-98.91917	324
+	2	La Nueva Victoria	2271	18.65639	-95.25806	323
+	2	Guadalupe Victoria	2274	15.6068	-92.06332	319	Amatenango de la Frontera
+	2	Guadalupe Victoria	2272	19.55972	-97.66	318	Ocotepec
+	2	Déxtho de Victoria	2273	20.32528	-99.02389	316
+	2	Guadalupe Victoria	2290	31.53424	-107.73794	314	Ascensión
+	2	Santa Victoria	134	-22.25124	-64.96549	311
+	2	Guadalupe Victoria	2274	14.80405	-92.2511	310	Tuxtla Chico
+	2	Guadalupe Victoria	2268	22.16333	-101.07	307
+	2	Guadalupe Victoria	2275	16.89627	-95.84981	306
+	2	New Victoria	471	46.25367	-60.12781	304
+	2	Guadalupe Victoria	2272	19.10444	-97.60556	304	San Salvador el Seco
+	2	Guadalupe Victoria	2288	21.70106	-101.61778	303
+	2	Guadalupe Victoria	2271	19.54171	-97.27811	302	Perote
+	2	Guadalupe Victoria	2290	28.33299	-105.42791	302	Meoqui
+	2	Villa Victoria	2294	18.75826	-103.36851	301
+	2	San Lorenzo Victoria	2275	17.66859	-98.11985	271
+victoria city	1	Victoria	1215	22.2875	114.14417	598
+	1	Central	1215	22.28299	114.15846	404
+victoria de acentejo	2	La Victoria de Acentejo	952	28.43231	-16.46232	396
+victoria de cortazar	0	Victoria de Cortazar	2286	20.33473	-101.03185	360
+victoria de durango	0	Victoria de Durango	2292	24.02032	-104.65756	571
+victoria de imbana	2	La Victoria de Imbana	875	-3.8468	-79.12021	100
+victoria de las tunas	1	Las Tunas	695	20.96135	-76.95192	531
+victoria do alto parnahyba	1	Alto Parnaíba	362	-9.11083	-45.92972	405
+victoria do baixo mearim	1	Vitória do Mearim	362	-3.46222	-44.87056	452
+victoria downtown	0	Victoria-Downtown	467	48.4277	-123.36104	437
+victoria este	2	Santa Victoria Este	134	-22.27359	-62.71294	349
+victoria falls	0	Victoria Falls	3861	-17.93285	25.83066	455
+victoria fraserview	0	Victoria-Fraserview	467	49.21667	-123.06667	449
+victoria hills	0	Victoria Hills	469	43.44072	-80.52086	372
+victoria la capilla	2	Colonia Guadalupe Victoria (La Capilla)	2269	19.40222	-99.45417	336
+victoria la penita	2	La Victoria (La Peñita)	2271	20.93694	-97.3725	323
+victoria llaqta	1	Ciudad Victoria	2267	23.74061	-99.14364	552
+victoria pa gozo	1	Victoria	2186	36.04473	14.24118	382
+victoria pa seychellane	1	Victoria	2888	-4.62001	55.45501	466
+victoria park	0	Victoria Park	1209	22.28464	114.19051	413
+	0	Victoria Park	151	-31.97619	115.90525	363
+	2	East Victoria Park	151	-31.98894	115.90388	369
+victoria point	0	Victoria Point	154	-27.58329	153.31172	387
+	1	Kawthoung	2111	9.98238	98.55034	476
+victoria san jose bellavista	2	Bellavista de Victoria (San José Bellavista)	2272	18.87639	-97.54389	340
+victoria santa fe	2	Delfino Victoria (Santa Fe)	2271	19.2075	-96.27333	359
+victoria town	1	Labuan	2307	5.28028	115.2475	498
+	1	Victoria	2186	36.04473	14.24118	382
+victoria village	0	Victoria Village	469	43.72849	-79.31487	394
+victoria wes	1	Victoria West	3849	-31.40364	23.11461	392
+victoria west	0	Victoria West	3849	-31.40364	23.11461	392
+	0	Victoria West	467	48.43188	-123.38214	362
+	0	Victoria West	474	49.89793	-97.01402	312
+victoriacum	1	Gasteiz / Vitoria	960	42.84998	-2.67268	541
+victorias	0	Victorias	2547	10.90154	123.0705	494
+	2	Tetuán de las Victorias	963	40.45975	-3.6975	489
+victorias city	1	Victorias	2547	10.90154	123.0705	494
+victoriaville	0	Victoriaville	470	46.05007	-71.96579	454
+victorica	0	Victorica	127	-36.21654	-65.43709	382
+victorico rodolfo grajales	2	Morelia (Victórico Rodolfo Grajales)	2274	16.72306	-91.96778	307
+victorville	0	Victorville	3656	34.53611	-117.29116	509
+victory	1	Juneau	3647	43.40555	-88.7051	343
+victory gardens	0	Victory Gardens	3637	40.87593	-74.54238	319
+victory heights	0	Victory Heights	467	49.23549	-122.8998	332
+victory lakes	0	Victory Lakes	3637	39.63317	-74.966	333
+victurnien	2	Saint-Victurnien	1015	45.8777	1.01301	319
+vicuna	0	Vicuña	589	-30.03541	-70.71274	444
+vicuna mackenna	0	Vicuña Mackenna	128	-33.91823	-64.39066	395
+vicus ad ecclesiam	1	Viuz-la-Chiésaz	1020	45.81203	6.06645	309
+vicus aquensis	1	Bagnères-de-Bigorre	1027	43.06497	0.14876	395
+vicus lutrarum	1	Otterndorf	754	53.81158	8.90206	384
+vicus mercati	1	Vimercate	1466	45.61545	9.36801	436
+vicus sallatius	1	Viuz-en-Sallaz	1020	46.14673	6.40781	358
+vicus subinates	1	Riva San Vitale	556	45.90123	8.97167	338
+vicus teuto	1	Budaörs	1276	47.46181	18.95845	447
+vicus varronis	1	Vicovaro	1469	42.01924	12.90001	356
+vicus vetus hassicus	1	Hessisch Oldendorf	754	52.17269	9.24913	430
+vid	1	Weed	3656	41.42265	-122.38613	341
+vid sjogv	0	Við Sjógv	1009	62.11967	-6.75005	307
+vida	1	Videle	2744	44.27806	25.52444	407
+	1	Wieda	754	51.634	10.58704	318
+	2	Nova Vida	100	-8.90552	13.22213	567
+vida cirtojani	1	Videle	2744	44.27806	25.52444	407
+vida mejor i	0	Vida Mejor I	2274	14.86972	-92.30778	381
+vida mekhor i	1	Vida Mejor I	2274	14.86972	-92.30778	381
+vida sur	2	Nueva Vida Sur	2550	9.7846	124.1745	349
+vidaes	1	Vidais	2678	39.36886	-9.04916	307
+vidago	0	Vidago	2684	41.64013	-7.57175	373
+vidais	0	Vidais	2678	39.36886	-9.04916	307
+vidal	2	Coronel Vidal	114	-37.44652	-57.72939	388
+	2	Capitán Luis Ángel Vidal	2274	15.60074	-92.62766	276
+	2	Puerto Vidal	2479	8.04934	-81.60454	271
+vidal ramos	0	Vidal Ramos	374	-27.39194	-49.35583	379
+vidalengo	0	Vidalengo	1466	45.52235	9.64128	304
+vidalia	0	Vidalia	3632	32.21769	-82.41346	403
+	0	Vidalia	3625	31.56544	-91.42595	362
+vidan	1	Udine	1464	46.0693	13.23715	500
+vidardo	0	Vidardo	1466	45.25667	9.40241	340
+	2	Castiraga Vidardo	1466	45.25727	9.40456	322
+vidareidi	0	Viðareiði	1010	62.35999	-6.5313	100
+vidauban	0	Vidauban	1026	43.42721	6.43185	390
+vidava	1	Widawa	2576	51.43855	18.94421	312
+	1	Widawa	2582	51.16947	17.02131	295
+vidayanes	0	Vidayanes	959	41.91011	-5.57424	204
+vidce	0	Vidče	733	49.44151	18.09473	321
+viddalba	0	Viddalba	1457	40.91259	8.89009	317
+viddern	1	Widdern	748	49.31825	9.42209	330
+vide	2	Castelo de Vide	2679	39.41624	-7.4568	358
+videbaek	0	Videbæk	770	56.0876	8.62852	363
+videbak	1	Videbæk	770	56.0876	8.62852	363
+videira	0	Videira	374	-27.00833	-51.15167	474
+videjra	1	Videira	374	-27.00833	-51.15167	474
+videle	0	Videle	2744	44.27806	25.52444	407
+videm	0	Videm	2985	45.84979	14.69429	278
+	1	Udine	1464	46.0693	13.23715	500
+	1	Videm pri Ptuju	3166	46.36867	15.90628	268
+videm pri ptue	1	Videm pri Ptuju	3166	46.36867	15.90628	268
+videm pri ptuju	0	Videm pri Ptuju	3166	46.36867	15.90628	268
+videm pri ptujу	1	Videm pri Ptuju	3166	46.36867	15.90628	268
+videmala	0	Videmala	959	41.61299	-6.04056	237
+videmar	1	Wiedemar	745	51.46667	12.2	336
+viden	1	Vienna	142	48.20849	16.37208	653
+	1	Udine	1464	46.0693	13.23715	500
+vidensal	1	Wiedensahl	754	52.38385	9.12019	303
+videnske nove mesto	1	Wiener Neustadt	143	47.80485	16.23196	470
+videnzal	1	Wiedensahl	754	52.38385	9.12019	303
+videreide	1	Viðareiði	1010	62.35999	-6.5313	100
+viderejde	1	Viðareiði	1010	62.35999	-6.5313	100
+vidergeltingen	1	Wiedergeltingen	747	48.03946	10.67406	314
+vidern	1	Widdern	748	49.31825	9.42209	330
+vidersburg	1	Veedersburg	3622	40.11309	-87.26251	332
+viderta	1	Vyderta	3604	51.733	25.02183	337
+videም	1	Videm	2985	45.84979	14.69429	278
+videም ፕri ፕtuyu	1	Videm pri Ptuju	3166	46.36867	15.90628	268
+vidh sjogv	1	Við Sjógv	1009	62.11967	-6.75005	307
+vidhareidhi	1	Viðareiði	1010	62.35999	-6.5313	100
+vidi	2	Quidi Vidi	476	47.58039	-52.6825	291
+vidiaievo	1	Vidyayevo	2812	69.31914	32.80488	385
+vidigal	0	Vidigal	377	-22.99483	-43.23989	418
+	2	Gastão Vidigal	373	-20.79861	-50.18694	351
+vidigueira	0	Vidigueira	2671	38.20995	-7.8005	377
+vidigulfo	0	Vidigulfo	1466	45.29245	9.23498	368
+vidim	0	Vidim	2844	56.4088	103.1106	315
+	1	Udine	1464	46.0693	13.23715	500
+vidin	0	Vidin	285	43.99159	22.88236	454
+vidinas	1	Vidin	285	43.99159	22.88236	454
+vidine	1	Vidin	285	43.99159	22.88236	454
+vidinu	1	Vidin	285	43.99159	22.88236	454
+vidisa	1	Vidisha	1377	23.52604	77.81092	519
+vidisha	0	Vidisha	1377	23.52604	77.81092	519
+vidjaevo	1	Vidyayevo	2812	69.31914	32.80488	385
+vidjajevo	1	Vidyayevo	2812	69.31914	32.80488	385
+vidla	1	Vinnitsy	2826	60.62867	34.77302	334
+vidnava	0	Vidnava	732	50.37234	17.18626	308
+vidnes	1	Widnes	1038	53.3618	-2.73406	479
+vidnoe	1	Vidnoye	2788	55.5523	37.70885	471
+vidnoje	1	Vidnoye	2788	55.5523	37.70885	471
+vidnoye	0	Vidnoye	2788	55.5523	37.70885	471
+vidoban	1	Vidauban	1026	43.42721	6.43185	390
+vidombak	1	Ghimbav	2743	45.66667	25.5	370
+vidon combatte	2	Monte Vidon Combatte	1472	43.04895	13.63119	272
+vidon corrado	2	Monte Vidon Corrado	1472	43.12087	13.48931	256
+vidor	0	Vidor	3618	30.1316	-94.01545	404
+	0	Vidor	1462	45.86659	12.04517	355
+vidoshi	1	Vidoši	234	43.77139	17.02833	359
+vidosi	0	Vidoši	234	43.77139	17.02833	359
+vidovci	0	Vidovci	1256	45.3325	17.71472	311
+vidovec	0	Vidovec	1255	46.28333	16.24111	289
+	2	Donji Vidovec	1253	46.32917	16.78667	308
+vidpach	1	Weedpatch	3656	35.23802	-118.9151	343
+vidpatch	1	Weedpatch	3656	35.23802	-118.9151	343
+vidra	0	Vidra	2764	44.26056	26.16972	392
+	0	Vidra	2759	45.91667	26.9	387
+	0	Vidrà	964	42.12285	2.30977	224
+	0	Vidra	2741	46.36758	22.88811	188
+vidra de sus	1	Avram Iancu	2741	46.38333	22.78333	326
+vidracco	0	Vidracco	1467	45.43066	7.75742	252
+vidradnij	1	Vidradnyi	3611	50.43194	30.42231	454
+vidradnyi	0	Vidradnyi	3611	50.43194	30.42231	454
+vidradnyy	1	Vidradnyi	3611	50.43194	30.42231	454
+vidre	2	Palau-del-Vidre	1027	42.57237	2.96106	337
+vidreras	1	Vidreres	964	41.78333	2.78333	100
+vidreres	0	Vidreres	964	41.78333	2.78333	100
+vidriales	2	Santibáñez de Vidriales	959	42.07362	-6.01549	310
+	2	Quiruelas de Vidriales	959	42.01762	-5.82947	297
+	2	Ayoó de Vidriales	959	42.13042	-6.0655	264
+vidrichka	1	Vydrychka	3599	48.05396	24.31313	336
+vidrio	1	San José el Vidrio	2269	19.65333	-99.38417	372
+vidrios	2	Cadalso de los Vidrios	963	40.30067	-4.43348	100
+vidsport	1	Weedsport	3645	43.04868	-76.56272	325
+vidvil	1	Wytheville	3619	36.94845	-81.08481	391
+vidy	1	Ouidah	319	6.36307	2.08506	468
+vidyanagar	2	Vallabh Vidyanagar	1378	22.53333	72.9	451
+vidyavihar	0	Vidyavihar	1375	28.36812	75.58398	419
+vidyayeva	1	Vidyayevo	2812	69.31914	32.80488	385
+vidyayevo	0	Vidyayevo	2812	69.31914	32.80488	385
+vidzajavada	1	Vijayawada	1371	16.50745	80.6466	606
+vidze	1	Vidzy	459	55.39641	26.63202	319
+vidzhajavada	1	Vijayawada	1371	16.50745	80.6466	606
+vidzhevano	1	Vigevano	1466	45.31407	8.85437	476
+vidziai	1	Vidzy	459	55.39641	26.63202	319
+vidzjaeva	1	Vidyayevo	2812	69.31914	32.80488	385
+vidzsajavada	1	Vijayawada	1371	16.50745	80.6466	606
+vidzy	0	Vidzy	459	55.39641	26.63202	319
+vie	1	Vienna	142	48.20849	16.37208	653
+	1	Paris 06 Luxembourg	1024	48.8493	2.33	461
+	1	Vihiers	1021	47.1458	-0.5346	362
+	2	Saint-Gilles-Croix-de-Vie	1021	46.69967	-1.9465	386
+	2	Le Poiré-sur-Vie	1021	46.76868	-1.50911	380
+	2	Belleville-sur-Vie	1021	46.7829	-1.4307	351
+viechtach	0	Viechtach	747	49.08001	12.88566	394
+	1	Oberviechtach	747	49.45809	12.41669	370
+viechtwang	0	Viechtwang	148	47.91531	13.96345	312
+vieciunai	0	Viečiūnai	1812	54.055	24.055	325
+viecunai	1	Viečiūnai	1812	54.055	24.055	325
+vieden	1	Vienna	142	48.20849	16.37208	653
+viedenske nove mesto	1	Wiener Neustadt	143	47.80485	16.23196	470
+viedma	0	Viedma	131	-40.81519	-63.0004	469
+viegas	2	Castelo Viegas	2688	40.16313	-8.40658	407
+viege	1	Visp	547	46.2937	7.88149	390
+vieh yen	1	Vĩnh Yên	3743	21.30891	105.60489	508
+viehhausen	0	Viehhausen	144	47.78333	12.98333	340
+viehhofen	0	Viehhofen	144	47.36667	12.73333	280
+viehofen	0	Viehofen	143	48.229	15.643	338
+vieil	2	Vendin-le-Vieil	1016	50.47385	2.86674	383
+	2	Saint-Florent-le-Vieil	1021	47.36069	-1.01515	345
+	2	Pithiviers-le-Vieil	1019	48.16313	2.20922	329

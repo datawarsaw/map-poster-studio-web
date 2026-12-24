@@ -1,0 +1,1223 @@
+#9b12d0181f73
+northfield	0	Northfield	152	-34.84979	138.6255	338
+	0	Northfield	3654	44.15117	-72.6565	332
+	0	Northfield	3642	42.69592	-72.45287	304
+	0	Northfield	3624	38.28701	-85.64107	303
+	1	Conway Springs	3623	37.3903	-97.64227	310
+	2	Tilton-Northfield	3652	43.443	-71.59364	349
+northfield depot	1	Northfield	3654	44.15117	-72.6565	332
+northfield village	1	Northfield	3654	44.15117	-72.6565	332
+	1	Northfield	3642	42.69592	-72.45287	304
+northgate	0	Northgate	3627	39.25283	-84.59245	387
+	0	Northgate	152	-34.85784	138.62908	349
+northglenn	0	Northglenn	3659	39.88554	-104.9872	459
+northiam	0	Northiam	1038	50.99439	0.60026	325
+northington	1	Avon	3641	41.80982	-72.83065	428
+northlake	0	Northlake	3633	41.91725	-87.89562	409
+	0	Northlake	3628	34.56622	-82.68402	357
+	0	Northlake	3618	33.12734	-97.26557	335
+northlakes	0	Northlakes	3636	35.7818	-81.37509	319
+northland	0	Northland	2456	-41.28271	174.75626	327
+northleach	0	Northleach	1038	51.82994	-1.83712	327
+northmead	0	Northmead	155	-33.78378	150.99858	374
+northmount	0	Northmount	468	53.60139	-113.47917	316
+northolt	0	Northolt	1038	51.54855	-0.36778	442
+northop	0	Northop	1037	53.20692	-3.13277	300
+northorpe	0	Northorpe	1038	53.46307	-0.65347	334
+northport	0	Northport	3617	33.22901	-87.57723	439
+	0	Northport	3645	40.90093	-73.34317	387
+	0	Northport	3643	44.33786	-68.96142	314
+	2	East Northport	3645	40.87676	-73.32456	431
+northridge	0	Northridge	3656	34.22834	-118.53675	454
+	0	Northridge	3627	39.80756	-84.19689	393	Montgomery County
+	0	Northridge	3627	39.99173	-83.77854	388	Clark County
+northside	2	Fredericton Northside	477	45.97594	-66.64117	415
+northside fredericton	1	Fredericton Northside	477	45.97594	-66.64117	415
+northumberland	0	Northumberland	3645	43.1273	-73.58817	371
+	0	Northumberland	3639	40.89175	-76.79747	357
+	0	Northumberland	3652	44.56339	-71.5587	342
+northumberland county courthouse	1	Heathsville	3619	37.91763	-76.47217	218
+northumberland courthouse	1	Heathsville	3619	37.91763	-76.47217	218
+northumberland park	0	Northumberland Park	1038	51.6042	-0.05981	386
+northumberland village	1	Northumberland	3652	44.56339	-71.5587	342
+northvale	0	Northvale	3637	41.00649	-73.94903	369
+northvalle neuvy	1	Northvale	3637	41.00649	-73.94903	369
+northview	0	Northview	3644	43.04558	-85.60059	416
+northville	0	Northville	3644	42.43115	-83.48327	378
+	0	Northville	3645	40.9701	-72.61898	313	Suffolk County
+	0	Northville	3645	43.22563	-74.17208	303	Fulton County
+northvue	2	Shanor-Northvue	3639	40.91045	-79.91562	370
+northward	0	Northward	469	43.4674	-80.47588	271
+northwest	2	Comstock Northwest	3644	42.32182	-85.51759	374
+	2	Helena Valley Northwest	3664	46.72894	-112.06275	354
+	2	New Castle Northwest	3639	41.02208	-80.35682	315
+northwest community action	0	Northwest Community Action	3626	39.30647	-76.66529	284
+northwest fork bridge	1	Federalsburg	3626	38.69428	-75.77216	343
+northwest gate	2	Lingzhi (Northwest Gate)	634	22.56766	113.90685	272
+northwest harbor	0	Northwest Harbor	3645	41.00982	-72.22119	352
+northwest harborcreek	0	Northwest Harborcreek	3639	42.14944	-79.99463	395
+northwest harborcreek cdp	1	Northwest Harborcreek	3639	42.14944	-79.99463	395
+northwest harwich	0	Northwest Harwich	3642	41.69029	-70.1025	360
+northwest harwich cdp	1	Northwest Harwich	3642	41.69029	-70.1025	360
+northwest harwinton	0	Northwest Harwinton	3641	41.77685	-73.07922	351
+northwest harwinton cdp	1	Northwest Harwinton	3641	41.77685	-73.07922	351
+northwest ithaca	0	Northwest Ithaca	3645	42.47059	-76.54145	315
+northwest ithaca cdp	1	Northwest Ithaca	3645	42.47059	-76.54145	315
+northwest one	0	Northwest One	3631	38.90428	-77.01196	437
+northwest point	1	Inwood	3645	40.62205	-73.7468	399	Nassau County
+northwich	0	Northwich	1038	53.25882	-2.52025	468
+northwilkesboro	1	North Wilkesboro	3636	36.15847	-81.14758	363
+northwood	0	Northwood	1038	51.61162	-0.42454	405	Greater London
+	0	Northwood	3656	33.71372	-117.76091	405
+	0	Northwood	469	48.3891	-89.27522	385
+	0	Northwood	3627	40.47283	-83.73243	374	Logan County
+	0	Northwood	3627	41.60727	-83.46882	373	Wood County
+	0	Northwood	3652	43.19425	-71.1509	359
+	0	Northwood	2451	-43.45848	172.61444	333
+	0	Northwood	3648	43.44412	-93.22104	330
+	0	Northwood	1038	50.74102	-1.31192	100	Isle of Wight
+	2	New Northwood	3626	39.34883	-76.59496	336
+	2	Original Northwood	3626	39.33982	-76.59678	277
+northwood hills	0	Northwood Hills	1038	51.59884	-0.40959	377
+northwoods	0	Northwoods	3634	38.70422	-90.28345	362
+nortist itaka	1	Northeast Ithaca	3645	42.47032	-76.46228	342
+nortkerk	1	Nortkerque	1016	50.87519	2.02464	321
+nortkerque	0	Nortkerque	1016	50.87519	2.02464	321
+nortkh bay village	1	North Bay Village	3621	25.84621	-80.15394	392
+nortkh tonawanda	1	North Tonawanda	3645	43.03867	-78.8642	449
+nortkhajm	1	Northeim	754	51.70662	9.99997	449
+nortkhamptun	1	Northampton	1038	52.25	-0.88333	539
+	1	Northampton	3642	42.32509	-72.6412	446
+nortkhempton	1	Northampton	1038	52.25	-0.88333	539
+	1	Northampton	3642	42.32509	-72.6412	446
+	1	Northampton	3639	40.68621	-75.49685	399
+nortlejk	1	Northlake	3633	41.91725	-87.89562	409
+	1	Northlake	3628	34.56622	-82.68402	357
+nortmoor	0	Nortmoor	754	53.24608	7.57178	323
+nortmor	1	Nortmoor	754	53.24608	7.57178	323
+nortnvil	1	Nortonville	3624	37.19088	-87.45278	308
+norton	0	Norton	3866	-17.88333	30.7	494
+	0	Norton	3642	41.96677	-71.18699	430
+	0	Norton	3627	41.02922	-81.63818	408
+	0	Norton	1038	54.13303	-0.78501	385	North Yorkshire
+	0	Norton	1038	53.63333	-1.18333	365	Doncaster
+	0	Norton	3619	36.93343	-82.62905	360
+	0	Norton	3623	39.83389	-99.89151	345
+	0	Norton	477	45.63884	-65.69843	315
+	0	Norton	1038	51.55944	-2.165	100	Wiltshire
+	1	Nortonville	3624	37.19088	-87.45278	308
+	1	Thompson	3650	47.77359	-97.1098	301
+	2	Midsomer Norton	1038	51.28567	-2.48591	411
+	2	Chipping Norton	1038	51.94109	-1.5453	376
+	2	Chipping Norton	155	-33.91801	150.95927	365
+	2	Hook Norton	1038	51.99564	-1.48277	329
+	2	Cold Norton	1038	51.67209	0.66997	304
+norton canes	0	Norton Canes	1038	52.67142	-1.96262	387
+norton center	0	Norton Center	3642	41.97254	-71.18535	343
+	1	Norton	3627	41.02922	-81.63818	408
+norton center cdp	1	Norton Center	3642	41.97254	-71.18535	343
+norton centr	1	Norton Center	3642	41.97254	-71.18535	343
+norton centre	1	Norton	3642	41.96677	-71.18699	430
+	1	Norton	3627	41.02922	-81.63818	408
+norton city	1	Norton	3619	36.93343	-82.62905	360
+norton corners	1	Norton	3627	41.02922	-81.63818	408
+norton de matos	1	Balombo	112	-12.35426	14.77232	504
+norton on derwent	1	Norton	1038	54.13303	-0.78501	385	North Yorkshire
+norton senter	1	Norton Center	3642	41.97254	-71.18535	343
+norton shorehs	1	Norton Shores	3644	43.1689	-86.26395	438
+norton shores	0	Norton Shores	3644	43.1689	-86.26395	438
+norton shors	1	Norton Shores	3644	43.1689	-86.26395	438
+norton under cannock	1	Norton Canes	1038	52.67142	-1.96262	387
+norton village	1	Nortonville	3624	37.19088	-87.45278	308
+nortons mills	1	Honeoye Falls	3645	42.95229	-77.59028	343
+nortonvill	1	Nortonville	3624	37.19088	-87.45278	308
+nortonville	0	Nortonville	3624	37.19088	-87.45278	308
+nortorf	0	Nortorf	756	54.16738	9.85437	381
+nortown	2	Bedford Park-Nortown	469	43.73149	-79.42023	407
+nortport	1	Northport	3617	33.22901	-87.57723	439
+	1	Northport	3645	40.90093	-73.34317	387
+nortrup	0	Nortrup	754	52.61503	7.86072	347
+nortum	1	Nort-sur-Erdre	1021	47.4399	-1.49909	381
+nortumberlend	1	Northumberland	3645	43.1273	-73.58817	371
+	1	Northumberland	3639	40.89175	-76.79747	357
+nortun shors	1	Norton Shores	3644	43.1689	-86.26395	438
+nortvejl	1	Northvale	3637	41.00649	-73.94903	369
+nortvest garbor	1	Northwest Harbor	3645	41.00982	-72.22119	352
+nortvest garvich	1	Northwest Harwich	3642	41.69029	-70.1025	360
+nortvest garvinton	1	Northwest Harwinton	3641	41.77685	-73.07922	351
+nortvest itaka	1	Northwest Ithaca	3645	42.47059	-76.54145	315
+nortvest kharbor	1	Northwest Harbor	3645	41.00982	-72.22119	352
+nortvest kharich	1	Northwest Harwich	3642	41.69029	-70.1025	360
+nortvest kharvinton	1	Northwest Harwinton	3641	41.77685	-73.07922	351
+nortvicas	1	Northwich	1038	53.25882	-2.52025	468
+nortvich	1	Northwich	1038	53.25882	-2.52025	468
+nortvil	1	Northville	3644	42.43115	-83.48327	378
+	1	Northville	3645	40.9701	-72.61898	313	Suffolk County
+nortvill	1	Northville	3644	42.43115	-83.48327	378
+	1	Northville	3645	40.9701	-72.61898	313	Suffolk County
+nortvju	1	Northview	3644	43.04558	-85.60059	416
+nortvud	1	Northwood	3648	43.44412	-93.22104	330
+nortvuds	1	Northwoods	3634	38.70422	-90.28345	362
+nortvuju	1	Northview	3644	43.04558	-85.60059	416
+nortzingen	1	Noertzange	1825	49.50917	6.05611	303
+noruega	2	Catas Altas da Noruega	378	-20.69	-43.4975	349
+noruich	1	Norwich	3641	41.52426	-72.07591	460
+noruok	1	Norwalk	3656	33.90224	-118.08173	503
+noruolk	1	Norwalk	3656	33.90224	-118.08173	503
+	1	Norwalk	3641	41.1176	-73.4079	495
+norvalk	1	Norwalk	3641	41.1176	-73.4079	495
+	1	Norwalk	3627	41.24255	-82.61573	423
+	1	Norwalk	3648	41.47555	-93.67883	401
+norvehj	1	Norway	3644	45.7869	-87.90374	345
+	1	Norway	3643	44.21396	-70.54478	344
+norvehll	1	Norwell	3642	42.16177	-70.79393	402
+norvej	1	Norway	3644	45.7869	-87.90374	345
+	1	Norway	3643	44.21396	-70.54478	344
+norvenich	0	Nörvenich	751	50.80604	6.63952	406
+norvic	1	Norwich	1038	52.62783	1.29834	516
+norvich	1	Norwich	1038	52.62783	1.29834	516
+	1	Norwich	3641	41.52426	-72.07591	460
+	1	Norwich	3645	42.53118	-75.52351	384
+norvico	1	Norwich	1038	52.62783	1.29834	516
+norville	0	Norville	154	-24.8931	152.34089	308
+	1	La Norville	1024	48.58243	2.2618	362
+norvok	1	Norwalk	3656	33.90224	-118.08173	503
+	1	Norwalk	3641	41.1176	-73.4079	495
+	1	Norwalk	3627	41.24255	-82.61573	423
+norvolk	1	Norwalk	3656	33.90224	-118.08173	503
+	1	Norwalk	3641	41.1176	-73.4079	495
+	1	Norwalk	3627	41.24255	-82.61573	423
+norvolka	1	Norwalk	3656	33.90224	-118.08173	503
+norvolkas	1	Norwalk	3656	33.90224	-118.08173	503
+	1	Norwalk	3641	41.1176	-73.4079	495
+norvud	1	Norwood	3642	42.19454	-71.1995	446
+	1	Norwood	3627	39.15561	-84.45966	430
+	1	Norwood	3639	39.89178	-75.29963	377
+	1	Norwood	3637	40.99815	-73.9618	377
+	1	Norwood	3636	35.21959	-80.11895	338
+	1	Norwood	3645	44.75145	-74.99436	321
+norvud jang amerika	1	Norwood Young America	3649	44.77357	-93.92163	357
+norvulin	1	Uldz	2126	48.69028	111.99463	100
+norwaake	1	Norwalk	3641	41.1176	-73.4079	495
+norwalk	0	Norwalk	3656	33.90224	-118.08173	503
+	0	Norwalk	3641	41.1176	-73.4079	495
+	0	Norwalk	3627	41.24255	-82.61573	423
+	0	Norwalk	3648	41.47555	-93.67883	401
+	2	East Norwalk	3641	41.10565	-73.39845	493
+norway	0	Norway	3644	45.7869	-87.90374	345
+	0	Norway	3643	44.21396	-70.54478	344
+norway house	0	Norway House	474	53.98214	-97.83265	376
+norwell	0	Norwell	3642	42.16177	-70.79393	402
+norwich	0	Norwich	1038	52.62783	1.29834	516
+	0	Norwich	3641	41.52426	-72.07591	460
+	0	Norwich	3645	42.53118	-75.52351	384
+	1	East Norwich	3645	40.84677	-73.53512	343
+norwich landing	1	Norwich	3641	41.52426	-72.07591	460
+norwick	1	Norwich	3641	41.52426	-72.07591	460
+norwood	0	Norwood	3642	42.19454	-71.1995	446
+	0	Norwood	3627	39.15561	-84.45966	430
+	0	Norwood	3639	39.89178	-75.29963	377
+	0	Norwood	3637	40.99815	-73.9618	377
+	0	Norwood	152	-34.9273	138.62849	346
+	0	Norwood	3636	35.21959	-80.11895	338
+	0	Norwood	157	-41.4592	147.18077	326
+	0	Norwood	3645	44.75145	-74.99436	321
+	0	Norwood	469	44.38342	-77.98281	314
+	1	Norwood Young America	3649	44.77357	-93.92163	357
+	1	Nutter Fort	3640	39.26342	-80.31981	320
+	2	South Norwood	1038	51.39944	-0.07469	392
+	2	Upper Norwood	1038	51.41505	-0.0927	391
+norwood east	0	Norwood East	474	49.87799	-97.11484	334
+norwood park	1	Norwood	3639	39.89178	-75.29963	377
+norwood queens	0	Norwood Queens	467	49.34098	-123.07799	314
+norwood station	1	Norwood	3639	39.89178	-75.29963	377
+norwood theas	1	South Norwood	1038	51.39944	-0.07469	392
+norwood uchaf	1	Upper Norwood	1038	51.41505	-0.0927	391
+norwood west	0	Norwood West	474	49.87482	-97.12812	314
+norwood young america	0	Norwood Young America	3649	44.77357	-93.92163	357
+norwottocke	1	Northampton	3642	42.32509	-72.6412	446
+	1	Hadley	3642	42.34176	-72.58842	369
+norxan	1	Yıldızeli	3456	39.86639	36.59889	381
+norylsk	1	Norilsk	2838	69.3535	88.2027	515
+norymberga	1	Nuremberg	747	49.45421	11.07752	571
+norzagaraj	1	Norzagaray	2549	14.9109	121.0493	515
+norzagaray	0	Norzagaray	2549	14.9109	121.0493	515
+norzern kehmbrija	1	Northern Cambria	3639	40.65923	-78.78169	356
+norzern liberties	1	Northern Liberties	3639	39.96595	-75.14629	348
+norzugaray	1	Norzagaray	2549	14.9109	121.0493	515
+nos	2	Lisiy Nos	2778	60.01686	30.02008	368
+nosadello	0	Nosadello	1466	45.40268	9.53047	305
+nosari	1	Navsari	1378	20.94237	72.92467	523
+nosate	0	Nosate	1466	45.55074	8.72509	282
+nosawa	1	Nozawa	1535	37.58725	139.64676	376
+	1	Toyosato	1545	36.92115	138.4463	352
+nose	1	Ōzato	1534	34.96902	135.41064	396
+nosel	1	Naucelle	1027	44.19796	2.3417	333
+nosen	1	Nossen	745	51.05798	13.29652	388
+nosene	1	Nossen	745	51.05798	13.29652	388
+noshabad	1	Nūshābād	1428	34.0797	51.4368	407
+noshatel	1	Neuchâtel	559	46.99179	6.931	452
+noshio	0	Noshio	1528	35.77731	139.50328	392
+noshiro	0	Noshiro	1550	40.20838	140.0274	472
+noshiro shi	1	Noshiro	1550	40.20838	140.0274	472
+noshiromachi	1	Noshiro	1550	40.20838	140.0274	472
+noshirominato	1	Noshiro	1550	40.20838	140.0274	472
+nosilovo	1	Nasilava	456	54.30441	26.78209	310
+nosir khisrav	1	Qubodiyon	3391	37.40973	68.18644	100
+nosiro	1	Noshiro	1550	40.20838	140.0274	472
+nosislav	0	Nosislav	734	49.0138	16.65431	314
+nosivka	0	Nosivka	3607	50.93799	31.58031	411
+noslac	0	Noşlac	2741	46.4	23.93333	330
+noslau	1	Nosislav	734	49.0138	16.65431	314
+nosovka	1	Nosivka	3607	50.93799	31.58031	411
+nosowka	1	Nosivka	3607	50.93799	31.58031	411
+nospelt	0	Nospelt	1826	49.67528	6.00889	310
+nosratabad	0	Noşratābād	1429	36.16271	50.10051	412
+	0	Noşratābād	1447	29.85895	59.98055	372	Zāhedān
+	0	Noşratābād	1447	29.9	59.98333	362
+	1	Naşrābād	1427	35.41798	60.31619	387	Torbat-e Jām
+nosratabad e bala	1	Noşratābād	1447	29.85895	59.98055	372	Zāhedān
+	1	Noşratābād	1447	29.9	59.98333	362
+nosratabad e pain	1	Noşratābād	1447	29.85895	59.98055	372	Zāhedān
+	1	Noşratābād	1447	29.9	59.98333	362
+noss ziona	1	Ness Ziona	1333	31.92933	34.79868	470
+nossa	1	Ponte Nossa	1466	45.86611	9.88364	328
+nossa senhora	2	Livramento de Nossa Senhora	369	-13.64136	-41.84319	464
+nossa senhora aparecida	0	Nossa Senhora Aparecida	371	-10.4425	-37.48917	397	10.44° S 37.49° W
+	0	Nossa Senhora Aparecida	371	-10.39761	-37.4537	100	10.40° S 37.45° W
+nossa senhora da abadia da agua suja	1	Romaria	378	-18.8825	-47.58556	353
+nossa senhora da ajuda	1	Igreja	711	15.03333	-24.33333	361
+nossa senhora da conceicao	1	Perdizes	378	-19.35278	-47.29278	423
+nossa senhora da conceicao da ponte alta	1	Monsenhor Paulo	378	-21.7575	-45.54111	392
+nossa senhora da conceicao de itanhaem	1	Itanhaém	373	-24.18306	-46.78889	505
+nossa senhora da gloria	0	Nossa Senhora da Glória	371	-10.21833	-37.42028	457
+nossa senhora da graca	1	Praia	698	14.93152	-23.51254	544
+nossa senhora da graca de povoa e meadas	1	Póvoa e Meadas	2679	39.51046	-7.51765	100
+nossa senhora da luz	1	Vila do Maio	699	15.13823	-23.21158	365
+nossa senhora da luz do aterrado	1	Luz	378	-19.80139	-45.68556	425
+nossa senhora das candeias	1	Candeias	369	-12.66778	-38.55056	486
+nossa senhora das dores	0	Nossa Senhora das Dores	371	-10.49167	-37.19333	440
+nossa senhora das gracas	0	Nossa Senhora das Graças	376	-22.91361	-51.79444	357
+nossa senhora de campos do rio real	1	Tobias Barreto	371	-11.18389	-37.99833	471
+nossa senhora de fatima	0	Nossa Senhora de Fátima	634	22.20769	113.54831	510
+nossa senhora de lourdes	0	Nossa Senhora de Lourdes	371	-10.07944	-37.05778	380
+nossa senhora de nazare	0	Nossa Senhora de Nazaré	367	-4.63346	-42.17156	372
+nossa senhora do carmo	1	Taipa	2139	22.15583	113.55694	505
+	2	Bairro Parque Nossa Senhora do Carmo	373	-23.40598	-46.31611	454
+nossa senhora do conceicao	1	Perdizes	378	-19.35278	-47.29278	423
+nossa senhora do desterro	1	Florianópolis	374	-27.59667	-48.54917	571
+nossa senhora do itanhem	1	Itanhém	369	-17.16639	-40.33	425
+nossa senhora do livramento	0	Nossa Senhora do Livramento	382	-15.775	-56.34556	407
+nossa senhora do mae dos homens do turvo	1	Materlândia	378	-18.47359	-43.0603	360
+nossa senhora do monte	0	Nossa Senhora do Monte	2677	32.66667	-16.9	387
+nossa senhora do monte de itapicuru da praia	1	Conde	369	-11.81361	-37.61056	442
+nossa senhora do o	1	Freguesia do Ó	373	-23.49877	-46.69983	484
+nossa senhora do porto	1	Senhora do Porto	378	-18.89222	-43.08417	349
+nossa senhora do rosario de caa cati	1	Nuestra Señora del Rosario de Caá Catí	115	-27.75215	-57.622	388
+nossa senhora do socorro	0	Nossa Senhora do Socorro	371	-10.855	-37.12611	531
+nossa senhora dos prazeres do inhambupe	1	Entre Rios	369	-11.94194	-38.08444	458
+nossa senhora dos remedios	0	Nossa Senhora dos Remédios	367	-3.97944	-42.62056	393
+nossa senhora mae dos homens do turvo	1	Materlândia	378	-18.47359	-43.0603	360
+nossa senhora rosario	1	Nordeste	2689	37.83333	-25.15	369
+nossa senjora do sokorro	1	Nossa Senhora do Socorro	371	-10.855	-37.12611	531
+nossa senkhora de fatima	1	Nossa Senhora de Fátima	634	22.20769	113.54831	510
+nossebro	0	Nossebro	2935	58.18808	12.71599	328
+nossegem	0	Nossegem	255	50.88181	4.50817	350
+nosseghem	1	Nossegem	255	50.88181	4.50817	350
+nossen	0	Nossen	745	51.05798	13.29652	388
+nossikon	1	Uster / Nossikon	543	47.34088	8.72555	286
+nostang	0	Nostang	1022	47.74986	-3.18749	310
+noster	2	Knob Noster	3634	38.76668	-93.55855	344
+nostin	1	Nousty	1015	43.2668	-0.21097	301
+nostlbach	0	Nöstlbach	148	48.1666	14.24609	318
+nostorf	0	Nostorf	750	53.40656	10.65408	304
+nostra dama de sanilhac	1	Notre-Dame-de-Sanilhac	1015	45.12089	0.71657	344
+nosy varika	0	Nosy Varika	1985	-20.58333	48.53333	457
+nosyn	1	Nossen	745	51.05798	13.29652	388
+not	1	Novato	3656	38.10742	-122.5697	474
+	2	Thốt Nốt	3753	10.27213	105.5338	520
+nota	1	Chekhov	2857	47.44951	141.99181	367
+notabile	1	Imdina	2201	35.88636	14.40312	231
+notaresco	0	Notaresco	1471	42.65742	13.89491	343
+notasamu	1	Chekhov	2857	47.44951	141.99181	367
+notasan	1	Chekhov	2857	47.44951	141.99181	367
+notcingen	1	Notzingen	748	48.67076	9.45721	354
+noteborg	1	Shlissel’burg	2826	59.9473	31.03845	408
+noteburg	1	Shlissel’burg	2826	59.9473	31.03845	408
+notecia	2	Nakło nad Notecią	2583	53.14214	17.60181	429
+	2	Osiek nad Notecią	2584	53.1203	17.29102	360
+noteland	1	Nodeland	2421	58.15517	7.83576	335
+nothoorn	1	Nordhorn	754	52.43081	7.06833	472
+noti	1	Koti	91	41.13243	45.1295	329
+noting khil	1	Notting Hill	1038	51.5115	-0.20587	402
+notinghamo	1	Nottingham	1038	52.9536	-1.15047	551
+notinnk chil	1	Notting Hill	1038	51.5115	-0.20587	402
+notinq hil	1	Notting Hill	1038	51.5115	-0.20587	402
+notley	2	Black Notley	1038	51.85301	0.56846	330
+noto	0	Noto	1458	36.89244	15.06977	427
+	1	Ushitsu	1541	37.30791	137.15219	420
+notodden	0	Notodden	2430	59.55936	9.25853	409
+notoonnuur	1	Nogoonnuur	2118	49.61627	90.24204	100
+notou	1	Nontou	577	9.02569	-6.87003	353
+notr dam	1	Notre Dame	3622	41.70019	-86.23793	378
+notr dam de gravanshon	1	Notre-Dame-de-Gravenchon	1023	49.4894	0.57188	395
+notr dam de land	1	Notre-Dame-des-Landes	1021	47.38113	-1.70949	325
+notr dam de mezazh	1	Notre-Dame-de-Mésage	1020	45.06241	5.7588	312
+notr dam de mon	1	Notre-Dame-de-Monts	1021	46.831	-2.131	321
+notr dam de rez	1	Notre-Dame-de-Riez	1021	46.74518	-1.90791	325
+notr dam de sanijak	1	Notre-Dame-de-Sanilhac	1015	45.12089	0.71657	344
+notr dam de sanjak	1	Notre-Dame-de-Sanilhac	1015	45.12089	0.71657	344
+notrane gorice	1	Notranje Gorice	2981	45.9875	14.39889	329
+notranje gorice	0	Notranje Gorice	2981	45.9875	14.39889	329
+notre dame	0	Notre Dame	3622	41.70019	-86.23793	378
+	0	Notre Dame	2233	-20.14298	57.55969	360
+	1	Notre-Dame-de-Bondeville	1023	49.48333	1.05	389
+	1	Notre-Dame-de-Sanilhac	1015	45.12089	0.71657	344
+	1	Notre-Dame-des-Landes	1021	47.38113	-1.70949	325
+	1	Notre-Dame-de-Monts	1021	46.831	-2.131	321
+	2	Fontaine-Notre-Dame	1016	50.16681	3.15812	323
+	2	Montcy-Notre-Dame	1018	49.77507	4.74245	320
+	2	Liesse-Notre-Dame	1016	49.61667	3.8	319
+	2	Loyola/Notre Dame	3626	39.3493	-76.62116	318
+	2	Le Puy-Notre-Dame	1021	47.12512	-0.23492	313
+	2	Arthaz-Pont-Notre-Dame	1020	46.15941	6.26598	312
+	2	Rhemes-Notre-Dame	1474	45.56965	7.1187	209
+notre dame de bondeville	0	Notre-Dame-de-Bondeville	1023	49.48333	1.05	389
+notre dame de foy de rochefort	1	Rochefort	256	50.1631	5.2216	408
+notre dame de grace	0	Notre-Dame-de-Grâce	470	45.47675	-73.61432	453
+notre dame de gravenchon	0	Notre-Dame-de-Gravenchon	1023	49.4894	0.57188	395
+notre dame de liesse	1	Liesse-Notre-Dame	1016	49.61667	3.8	319
+notre dame de lile perrot	0	Notre-Dame-de-l'Île-Perrot	470	45.36678	-73.9325	400
+notre dame de lourdes	0	Notre-Dame-de-Lourdes	470	46.09898	-73.42753	350
+notre dame de mesage	0	Notre-Dame-de-Mésage	1020	45.06241	5.7588	312
+notre dame de monts	0	Notre-Dame-de-Monts	1021	46.831	-2.131	321
+notre dame de riez	0	Notre-Dame-de-Riez	1021	46.74518	-1.90791	325
+notre dame de sanilhac	0	Notre-Dame-de-Sanilhac	1015	45.12089	0.71657	344
+notre dame des kohokias	1	Cahokia	3633	38.57088	-90.19011	416
+notre dame des landes	0	Notre-Dame-des-Landes	1021	47.38113	-1.70949	325
+notre dame des neiges	0	Notre-Dame-des-Neiges	470	48.10281	-69.20834	308
+notre dame des pins	0	Notre-Dame-des-Pins	470	46.18778	-70.70943	326
+notre dame des prairies	0	Notre-Dame-des-Prairies	470	46.05007	-73.43245	392
+notre dame du lac	0	Notre-Dame-du-Lac	470	46.75012	-79.04961	308
+notre dame du mont	0	Notre-Dame du Mont	1026	43.292	5.385	355
+notre dame du mont carmel	0	Notre-Dame-du-Mont-Carmel	470	46.48822	-72.6563	379	Mauricie
+	0	Notre-Dame-du-Mont-Carmel	470	46.0168	-75.08259	304	Outaouais
+notre dame du portage	0	Notre-Dame-du-Portage	470	47.76812	-69.60747	312
+notre dame limite	0	Notre-Dame Limite	1026	43.38165	5.36269	380
+notre dame station	1	Notre Dame	2233	-20.14298	57.55969	360
+notre seigneur	2	L'Ascension-de-Notre-Seigneur	470	48.68339	-71.6658	306
+notse	0	Notsé	3310	6.95	1.16667	454
+notsukeushi	1	Kitami	1551	43.80306	143.89083	508
+nottensdorf	0	Nottensdorf	754	53.48507	9.60291	316
+nottigham	1	Nottingham	1038	52.9536	-1.15047	551
+notting gill	1	Notting Hill	1038	51.5115	-0.20587	402
+notting hill	0	Notting Hill	1038	51.5115	-0.20587	402
+	0	Notting Hill	156	-37.905	145.1427	319
+notting khill	1	Notting Hill	1038	51.5115	-0.20587	402
+nottingem	1	Nottingham	1038	52.9536	-1.15047	551
+nottingham	0	Nottingham	1038	52.9536	-1.15047	551
+	0	Nottingham	3652	43.11453	-71.09978	360
+	1	Livermore	3656	37.68187	-121.76801	495
+nottingham road	0	Nottingham Road	3847	-29.35	29.98333	319
+nottingham square	1	Hamilton Square	3637	40.22733	-74.65321	411
+nottingham west	1	Hudson	3652	42.76481	-71.43979	387
+nottingkham	1	Nottingham	3652	43.11453	-71.09978	360
+notton	0	Notton	1038	53.61267	-1.47234	269
+nottsville	1	Knottsville	3624	37.77172	-86.90416	380
+nottuln	0	Nottuln	751	51.93333	7.35	431
+nottvil	1	Nottwil	548	47.13469	8.13774	347
+nottwil	0	Nottwil	548	47.13469	8.13774	347
+notuln	1	Nottuln	751	51.93333	7.35	431
+notyng khil	1	Notting Hill	1038	51.5115	-0.20587	402
+notzingen	0	Notzingen	748	48.67076	9.45721	354
+nou	0	Nou	2758	45.82899	24.28151	321
+	1	Nouméa	2340	-22.27407	166.44884	527
+	2	Oraşu Nou	2773	47.83333	23.28333	383
+	2	Peciu Nou	2767	45.60639	21.05778	369
+	2	Zimandu Nou	2746	46.28333	21.4	365
+	2	Satu Nou	2760	44.26918	28.22579	337
+	2	Tiraspolul Nou	1906	46.83	29.564	334
+	2	Satu Nou	2736	46.69608	27.74876	330	Comuna Muntenii de Sus
+	2	Satul-Nou	1926	46.61527	28.90788	328
+	2	Satu Nou	2749	46.24447	26.65343	323
+	2	Satu Nou	2739	47.32147	27.09555	321
+	2	Scorţaru Nou	2752	45.31667	27.6	317
+	2	Tohanu Nou	2743	45.55208	25.38622	315
+	2	Şopotu Nou	2735	44.81494	21.8578	315
+	2	Satu Nou	2736	46.35806	28.15	313	Comuna Berezeni
+	2	Ighișu Nou	2758	46.11121	24.3492	313
+	2	Piscu Nou	2753	43.924	23.17917	308
+	2	Iazu Nou	2739	47.48272	27.20913	308
+	2	Corbu Nou	2752	45.40996	27.59191	303
+	2	Tușnadu Nou	2748	46.19364	25.88757	301
+	2	Brebu Nou	2735	45.23333	22.13333	198
+nou barris	0	Nou Barris	964	41.44163	2.17727	492
+nou barris distritu	1	Nou Barris	964	41.44163	2.17727	492
+nou calopar	2	Satu Nou Calopăr	2753	44.16667	23.76667	329
+noua	2	Moldova Nouă	2735	44.7375	21.66694	412
+	2	Moşniţa Nouă	2767	45.71722	21.32528	363
+	2	Darova Nouă	2767	45.63333	21.76667	348
+	2	Vișina Nouă	2733	43.87434	24.4182	334
+	2	Komoé-Noua	573	7.1944	-3.60796	321
+	2	Șinca Nouă	2743	45.69457	25.24348	317
+	2	Drajna Nouă	2769	44.42262	27.38007	316
+	2	Letca Nouă	2737	44.23496	25.74262	308
+	2	Lopadea Nouă	2741	46.2909	23.81901	306
+	2	Comisarovca Nouă	1906	47.33056	29.34722	303
+	2	Orlea Nouă	2733	43.75522	24.35834	302
+noua sulita	1	Novoselytsya	3609	48.21812	26.26766	388	Chernivetskyi Raion
+	1	Novoselytsya	3609	48.43355	26.98904	340	Dnistrovskyi Raion
+noua sulitsa	1	Novoselytsya	3609	48.43355	26.98904	340	Dnistrovskyi Raion
+nouaceur	1	Zawyat an Nwaçer	1902	33.37981	-7.61932	441
+nouadhibou	0	Nouadhibou	2155	20.94188	-17.03842	516
+nouadibou	1	Nouadhibou	2155	20.94188	-17.03842	516
+nouaille	1	Nouaillé-Maupertuis	1015	46.50784	0.41395	341
+nouaille maupertuis	0	Nouaillé-Maupertuis	1015	46.50784	0.41395	341
+nouakchat	1	Nouakchott	2156	18.08581	-15.9785	637
+nouakchot	1	Nouakchott	2156	18.08581	-15.9785	637
+nouakchott	0	Nouakchott	2156	18.08581	-15.9785	637
+nouaksot	1	Nouakchott	2156	18.08581	-15.9785	637
+nouamghar	0	Nouâmghâr	2155	19.35644	-16.51389	362
+nouamou	0	Nouamou	568	5.18059	-2.89751	344
+nouamrhar	1	Nouâmghâr	2155	19.35644	-16.51389	362
+nouan	1	Nouan-le-Fuzelier	1019	47.536	2.03647	339
+	2	Saint-Laurent-Nouan	1019	47.71667	1.6	358
+nouan le fuzelier	0	Nouan-le-Fuzelier	1019	47.536	2.03647	339
+nouaseur	1	Zawyat an Nwaçer	1902	33.37981	-7.61932	441
+nouatja	1	Notsé	3310	6.95	1.16667	454
+nouaxot	1	Nouakchott	2156	18.08581	-15.9785	637
+noubbel	1	Nubl	3273	36.37867	36.99294	441
+noubbol	1	Nubl	3273	36.37867	36.99294	441
+noubl	1	Noble	3638	35.13924	-97.39475	382
+nouc hai	1	Thị Trấn Nước Hai	3765	22.73738	106.15216	431
+nouere	2	Asnières-sur-Nouère	1015	45.71075	0.04729	303
+nouevo kasas nkrantes	1	Nuevo Casas Grandes	2290	30.41552	-107.91166	474
+noufou	0	Noufou	573	6.83407	-4.705	315
+nougarad severski	1	Novhorod-Siverskyi	3607	52.00684	33.2634	418
+nougaradskeh	1	Nyu-York	3587	48.33027	37.84114	399
+nougoua	0	Nougoua	568	5.34177	-2.77659	384
+nougoussi	0	Nougoussi	578	5.29724	-3.70402	314
+nouharad sievierski	1	Novhorod-Siverskyi	3607	52.00684	33.2634	418
+noui causanii	1	Căuşeni	1916	46.63738	29.41087	434
+noukoualopha	1	Nuku‘alofa	3444	-21.13683	-175.20114	465
+noukous	1	Nukus	3687	42.45861	59.60576	552
+noul	1	Nou	2758	45.82899	24.28151	321
+noul caragaci	1	Vyshneve	3591	45.80661	29.77381	315	Bilhorod-Dnistrovskyy Raion
+noule	1	Néouléfla	566	7.3978	-6.60635	350
+noulette	2	Aix-Noulette	1016	50.42568	2.70554	357
+noum	1	Nome	3662	64.50111	-165.40639	358
+noumas	1	Nome	3662	64.50111	-165.40639	358
+noumea	0	Nouméa	2340	-22.27407	166.44884	527
+noumouseria i	1	Noumousséria I	566	6.70982	-6.66308	377
+noumousseria i	0	Noumousséria I	566	6.70982	-6.66308	377
+noumousso	2	Gbérékoro-Noumousso	567	8.27305	-4.299	313
+nouna	0	Nouna	263	12.72939	-3.86305	451
+nououk	1	Nuuk	1097	64.18347	-51.72157	447
+noupoort	0	Noupoort	3849	-31.18736	24.94991	359
+nour	1	Navur	91	40.86695	45.34179	306
+	2	Sidi Ben Nour	3421	35.53333	10.91667	366
+nour soultan	1	Astana	1722	51.1801	71.44598	649
+noura	1	Norassouba	1110	10.91667	-9.48333	316
+noureuil	2	Viry-Noureuil	1016	49.63214	3.24322	330
+nourlat	1	Nurlat	2811	54.42903	50.80598	454
+nousiainen	0	Nousiainen	987	60.60416	22.07926	367
+nousis	1	Nousiainen	987	60.60416	22.07926	367
+nouspelt	1	Nospelt	1826	49.67528	6.00889	310
+nousty	0	Nousty	1015	43.2668	-0.21097	301
+nouveau beni	1	Beni	485	0.49113	29.47306	515
+nouveau madrid	1	New Madrid	3634	36.58645	-89.52785	348
+nouveau palatinat	1	New Paltz	3645	41.74759	-74.08681	385
+nouveau taipei	1	New Taipei City	3552	25.06199	121.45703	660
+nouvel ousrou	0	Nouvel-Ousrou	578	5.41101	-4.51335	384
+nouvelle	2	Port-La Nouvelle	1027	43.01833	3.04995	378
+nouvelle arcadie	0	Nouvelle-Arcadie	477	46.69807	-65.36133	349
+nouvelle france	0	Nouvelle France	2238	-20.37056	57.56111	386
+nouvelle iberie	1	New Iberia	3625	30.00354	-91.81873	449
+nouvelle matmata	0	Nouvelle Matmata	3419	33.63	10.06	388
+nouvelle orleans	1	New Orleans	3625	29.95465	-90.07507	556
+nouvelle rochelle	1	New Rochelle	3645	40.91149	-73.78235	490
+nouvelle yorck	1	New York City	3645	40.71427	-74.00597	694
+nouvieau york	1	New York City	3645	40.71427	-74.00597	694
+nouville	0	Nouville	2340	-22.26024	166.40225	324
+nouvion	0	Nouvion	1016	50.2	1.78333	310
+	1	Nouvion-sur-Meuse	1018	49.69949	4.79562	335
+nouvion en ponthieu	1	Nouvion	1016	50.2	1.78333	310
+nouvion en thierache	2	Le Nouvion-en-Thiérache	1016	50.01625	3.78509	347
+nouvion in pontiu	1	Nouvion	1016	50.2	1.78333	310
+nouvion sur meuse	0	Nouvion-sur-Meuse	1018	49.69949	4.79562	335
+nouvoitou	0	Nouvoitou	1022	48.04081	-1.54671	345
+nouzilly	0	Nouzilly	1019	47.54499	0.74623	309
+nouzon	1	Nouzonville	1018	49.81369	4.74736	383
+nouzonville	0	Nouzonville	1018	49.81369	4.74736	383
+nov	0	Nov	3392	40.1522	69.37076	414
+	1	Huambo	107	-12.77611	15.73917	577
+	1	Noves	1026	43.87736	4.90248	367
+nov basan	1	Nova Basan	3607	50.56777	31.51122	346
+nov berlino	1	New Berlin	3647	42.9764	-88.10842	460
+nov borovichi	1	Novi Borovychi	3607	51.93466	31.86465	300
+nov bujan	1	Novyy Buyan	2792	53.68611	50.04691	355
+nov burasy	1	Novyye Burasy	2823	52.12982	46.07632	381
+nov bykov	1	Novyi Bykiv	3607	50.6006	31.67231	331
+nov charjui	1	Türkmenabat	3418	39.07328	63.57861	536
+nov chiflik	1	Chlói	1133	40.53918	21.25923	349
+nov chigla	1	Novaya Chigla	2780	51.22219	40.47997	348
+nov delhio	1	New Delhi	1393	28.62137	77.2148	580
+nov egiptio	1	New Egypt	3637	40.06761	-74.53071	340
+nov egorlyk	1	Novyy Yegorlyk	2786	46.3927	41.87162	357
+nov gorki	1	Novyye Gorki	2815	56.72535	41.06014	346
+nov grad	1	Velikiy Novgorod	2817	58.52131	31.27104	535
+nov igirma	1	Novaya Igirma	2844	57.1334	103.9112	403
+nov jorko	1	New York City	3645	40.71427	-74.00597	694
+nov leushino	1	Novoye Leushino	2815	56.80732	40.51443	320
+nov londono	1	New London	3641	41.35565	-72.09952	443
+nov malgrad	1	Néa Málgara	1132	40.60985	22.68196	335
+nov malykla	1	Novaya Malykla	2807	54.2046	49.93151	352
+nov orleano	1	New Orleans	3625	29.95465	-90.07507	556
+nov orleans	1	New Orleans	3625	29.95465	-90.07507	556
+nov pokrovka	1	Kyzyl-Suu	1606	42.34211	78.00644	418
+nov rogachik	1	Novyy Rogachik	2802	48.67685	44.06081	388
+nov ropsk	1	Novyy Ropsk	2798	52.29678	32.31226	311
+nov sloboda	1	Nova Sloboda	3589	51.37492	34.12868	320
+nov starodub	1	Novyi Starodub	3600	48.5149	33.17133	368
+nov svet	1	Novyi Svit	3587	47.80669	38.02102	398	Kalmiuskyi Raion
+nov tavolzhanka	1	Novaya Tavolzhanka	2816	50.35123	36.8298	370
+nov techa	1	Ozërsk	2799	55.76008	60.71426	100
+nov tetsja	1	Ozërsk	2799	55.76008	60.71426	100
+nov torjal	1	Novyy Toryal	2787	57.00394	48.73419	375
+nov torujal	1	Novyy Toryal	2787	57.00394	48.73419	375
+nov usman	1	Novaya Usman’	2780	51.64355	39.41138	435
+nov vasiugan	1	Novyy Vasyugan	2837	58.5738	76.4954	336
+nov vasjugan	1	Novyy Vasyugan	2837	58.5738	76.4954	336
+nov zaimka	1	Novaya Zaimka	2843	56.48571	66.92413	362
+nova	1	Nova Mambone	2317	-20.98806	35.02222	340
+	2	Casa Nova	369	-9.17419	-40.97514	486
+	2	Morada Nova	365	-5.10667	-38.3725	479
+	2	Ponte Nova	378	-20.41639	-42.90861	476
+	2	Feira Nova	360	-7.95083	-35.38917	435
+	2	Igreja Nova	366	-10.12528	-36.66194	433
+	2	Alagoa Nova	359	-7.07083	-35.75833	432
+	2	el Camp d'en Grassot i Gràcia Nova	964	41.40634	2.16503	424
+	2	Condeixa-a-Nova	2688	40.11283	-8.49804	423
+	2	Orta Nova	1460	41.32879	15.70994	422
+	2	Lagoa Nova	364	-6.09401	-36.47219	419
+	2	Boa Nova	369	-14.3625	-40.2075	414
+	2	Várzea Nova	369	-11.25552	-40.9469	413
+	2	Balsa Nova	376	-25.58389	-49.63556	413
+	2	Terra Nova	369	-12.36667	-40.66667	405	Ruy Barbosa
+	2	Terra Nova	369	-12.39167	-38.625	403
+	2	Terra Nova	360	-8.22972	-39.37556	395
+	2	Queimada Nova	367	-8.57944	-41.41944	394
+	2	Ara Nova	1469	41.933	12.2398	379
+	2	Feira Nova	371	-10.26417	-37.31306	378
+	2	Fazenda Nova	381	-16.18306	-50.77972	377
+	2	Divisa Nova	378	-21.51111	-46.19583	377
+	2	Cidade Nova	377	-22.91164	-43.20049	368
+	2	Proença-a-Nova	2674	39.7522	-7.9239	366
+	2	Capela Nova	378	-20.92306	-43.61778	364
+	2	Aldeia Nova	2671	37.92603	-7.40804	361
+	2	Piedade de Ponte Nova	378	-20.24528	-42.73417	360
+	2	la Trinitat Nova	964	41.45051	2.18481	357
+	2	Água Nova	364	-6.20597	-38.29157	347
+	2	Terra Nova	467	49.16972	-123.18905	344
+	2	Askaniya-Nova	3610	46.45406	33.87128	343
+	2	Sede Nova	380	-27.63472	-53.94556	343
+	2	Sayat-Nova	83	40.07507	44.40008	338
+	2	Esperança Nova	376	-23.72389	-53.81083	327
+	2	Vila Nova	698	14.9328	-23.51069	325
+	2	Linha Nova	380	-29.4675	-51.20083	323
+	2	Grumento Nova	1459	40.28281	15.88877	305
+	2	Aldeía Nova	97	-8.61481	15.10991	100
+	2	Idanha-a-Nova	2674	39.92316	-7.24082	100
+nova adehsa	1	Nova Odesa	3601	47.31268	31.76972	413
+nova adesa	1	Nova Odesa	3601	47.31268	31.76972	413
+nova alianca	0	Nova Aliança	373	-21.01583	-49.49611	383
+nova alianca do avai	1	Nova Aliança do Ivaí	376	-23.17667	-52.60194	312
+nova alianca do ivai	0	Nova Aliança do Ivaí	376	-23.17667	-52.60194	312
+nova alvorada	0	Nova Alvorada	380	-28.6769	-52.16663	100
+nova alvorada do sul	0	Nova Alvorada do Sul	375	-21.46583	-54.38389	434
+nova america	0	Nova América	381	-15.02167	-49.89583	337
+	1	Tarabai	373	-22.3025	-51.55917	382
+nova america da colina	0	Nova América da Colina	376	-23.33056	-50.7175	352
+nova amsterda	1	New York City	3645	40.71427	-74.00597	694
+	1	Nieuw Amsterdam	3230	5.88573	-55.08871	369
+nova andradina	0	Nova Andradina	375	-22.23333	-53.34306	469
+nova araca	0	Nova Araçá	380	-28.65944	-51.745	370
+nova astrakhan	1	Huziyivka	3597	49.12788	38.60517	331
+nova aurelia	1	New Orleans	3625	29.95465	-90.07507	556
+nova aurora	0	Nova Aurora	376	-24.5255	-53.2573	414
+	0	Nova Aurora	381	-18.0575	-48.25361	332
+nova bana	0	Nová Baňa	3176	48.42305	18.64037	384
+nova bandeirantes	0	Nova Bandeirantes	382	-9.84972	-57.81056	415
+nova banja	1	Nová Baňa	3176	48.42305	18.64037	384
+nova basan	0	Nova Basan	3607	50.56777	31.51122	346
+nova bassan	1	Nova Basan	3607	50.56777	31.51122	346
+nova bassano	0	Nova Bassano	380	-28.72361	-51.70472	398
+nova bavaria	1	Nova Bavariya	3598	49.94522	36.15006	395
+nova bavarija	1	Nova Bavariya	3598	49.94522	36.15006	395
+nova bavariya	0	Nova Bavariya	3598	49.94522	36.15006	395
+nova belem	0	Nova Belém	378	-18.475	-41.01667	350	18.48° S 41.02° W
+	0	Nova Belém	378	-18.4928	-41.10405	100	18.49° S 41.10° W
+nova belgrado	1	Novi Beograd	2775	44.80556	20.42417	532
+nova beluno	1	Siderópolis	374	-28.59778	-49.42444	414
+nova berezivka	0	Nova Berezivka	3598	49.89019	36.10093	306
+nova berlino	1	Nuevo Berlín	3668	-32.97974	-58.05858	339
+nova bistrica	1	Nová Bystřice	736	49.01926	15.10316	353
+nova boa vista	0	Nova Boa Vista	380	-27.99417	-52.97889	331
+nova bombaim	1	Navi Mumbai	1369	19.03681	73.01582	611
+nova borova	0	Nova Borova	3605	50.69106	28.63189	374
+nova brasilandia	0	Nova Brasilândia	382	-14.95694	-54.96556	359	14.96° S 54.97° W
+	0	Nova Brasilândia	382	-14.92985	-54.97358	100	14.93° S 54.97° W
+nova brescia	0	Nova Bréscia	380	-29.21444	-52.0275	348
+nova bukovica	0	Nova Bukovica	1243	45.66472	17.76694	281
+	1	Špišić-Bukovica	1243	45.85722	17.29944	313
+nova bystrica	0	Nová Bystrica	3178	49.34496	19.01446	342
+nova bystrice	0	Nová Bystřice	736	49.01926	15.10316	353
+nova caipemba	1	Ambiula	101	-7.44488	14.64858	100
+nova campina	0	Nova Campina	373	-24.12083	-48.90361	393
+nova canaa	0	Nova Canaã	369	-14.79417	-40.1425	414
+nova canaa do norte	0	Nova Canaã do Norte	382	-10.63778	-55.70911	407
+nova canaa paulista	0	Nova Canaã Paulista	373	-20.38583	-50.94917	331
+nova candelaria	0	Nova Candelária	380	-27.61054	-54.10618	349
+nova cantu	0	Nova Cantu	376	-24.67306	-52.56944	383
+nova castilho	0	Nova Castilho	373	-20.76439	-50.34284	303
+nova cerekev	0	Nová Cerekev	739	49.41723	15.11675	308
+nova chaves	1	Muconda	93	-10.59236	21.31805	390
+nova civitas vindobonensis	1	Wiener Neustadt	143	47.80485	16.23196	470
+nova colinas	0	Nova Colinas	362	-7.11988	-46.2623	370
+nova crixas	0	Nova Crixás	381	-14.09861	-50.32667	411
+nova crna	1	Nova Crnja	2776	45.66833	20.605	344
+nova crnja	0	Nova Crnja	2776	45.66833	20.605	344
+nova cruz	0	Nova Cruz	364	-6.47806	-35.43389	454
+nova da barquinha	2	Vila Nova da Barquinha	2670	39.46081	-8.43588	387
+nova da telha	2	Vila Nova da Telha	2683	41.25677	-8.66587	378	Maia
+	2	Vila Nova da Telha	2683	41.0717	-8.64146	377	Vila Nova de Gaia
+nova dacha	0	Nova Dacha	3588	48.5575	36.2157	312
+nova dala	1	Dulovce	3179	47.86915	18.27284	321
+nova dantzig	1	Cambé	376	-23.27583	-51.27833	505
+nova darnicja	1	Nova Darnytsya	3611	50.42405	30.6558	436
+nova darnytsia	1	Nova Darnytsya	3611	50.42405	30.6558	436
+nova darnytsya	0	Nova Darnytsya	3611	50.42405	30.6558	436
+nova de cacela	2	Vila Nova De Cacela	2675	37.17391	-7.53169	359
+nova de cerveira	2	Vila Nova de Cerveira	2686	41.94118	-8.7423	100
+nova de famalicao	2	Vila Nova de Famalicão	2682	41.40797	-8.51978	398
+nova de foz coa	2	Vila Nova de Foz Côa	2687	41.08194	-7.14146	386
+nova de gaia	2	Vila Nova de Gaia	2683	41.12401	-8.61241	485
+nova de milfontes	2	Vila Nova de Milfontes	2671	37.72377	-8.78278	364
+nova de minas	2	Morada Nova de Minas	378	-18.60444	-45.35667	396
+nova de paiva	2	Vila Nova de Paiva	2681	40.85291	-7.72791	371
+nova dedinka	0	Nová Dedinka	3181	48.1861	17.35629	357
+	1	Dedinka pri Dunaji	3181	48.18215	17.35207	352
+nova delhi	1	New Delhi	1393	28.62137	77.2148	580
+nova deli	1	New Delhi	1393	28.62137	77.2148	580
+nova deli nai dilli	1	New Delhi	1393	28.62137	77.2148	580
+nova demba	1	Nowa Dęba	2573	50.42974	21.75078	406
+nova dili	1	Dili	3403	-8.55861	125.57361	548
+nova dilnicja	1	Nova Dilnytsya	3587	48.00124	37.79628	324
+nova dilnytsia	1	Nova Dilnytsya	3587	48.00124	37.79628	324
+nova dilnytsya	0	Nova Dilnytsya	3587	48.00124	37.79628	324
+nova dmitrivka	1	Nova Dmytrivka	3594	49.69102	32.00959	336
+nova dmytrivka	0	Nova Dmytrivka	3594	49.69102	32.00959	336
+nova do imigrante	2	Venda Nova do Imigrante	379	-20.32693	-41.13427	100
+nova do maranhao	2	Olinda Nova do Maranhão	362	-2.99806	-44.99694	413
+	2	Feira Nova do Maranhão	362	-6.96	-46.68556	391
+nova do norte	2	Terra Nova do Norte	382	-10.51694	-55.23083	403	10.52° S 55.23° W
+	2	Terra Nova do Norte	382	-10.59733	-55.11675	100	10.60° S 55.12° W
+nova do piaui	2	Vila Nova do Piauí	367	-7.13556	-40.94	347
+nova do sul	2	Vila Nova do Sul	380	-30.34389	-53.88278	359
+nova dofinivka	0	Nova Dofinivka	3591	46.58	30.90601	313
+nova dolina	1	Nova Dolyna	3591	46.40103	30.58279	312
+nova dolyna	0	Nova Dolyna	3591	46.40103	30.58279	312
+nova dos martirios	2	Vila Nova dos Martírios	362	-5.18438	-48.13997	402
+nova dourada	2	Serra Nova Dourada	382	-12.09075	-51.40021	328
+nova dubnica	0	Nová Dubnica	3180	48.93479	18.14632	402
+nova edinburgo	1	New Edinburgh	469	45.44139	-75.68778	355
+nova era	0	Nova Era	378	-19.75	-43.0375	424
+nova erechim	0	Nova Erechim	374	-26.9025	-52.90583	371
+nova esperanca	0	Nova Esperança	376	-23.18361	-52.20472	442
+	0	Nova Esperança	101	-6.73303	15.88822	100
+	1	Nova Esperança do Sul	380	-29.40994	-54.8285	369
+	2	Ressaca Nova Esperança	370	0.02807	-51.08051	328
+nova esperanca do piria	0	Nova Esperança do Piriá	363	-2.26778	-46.9675	431
+nova esperanca do sudoeste	0	Nova Esperança do Sudoeste	376	-25.90722	-53.2625	375
+nova esperanca do sul	0	Nova Esperança do Sul	380	-29.40994	-54.8285	369
+nova esquerra de leixample	2	la Nova Esquerra de l'Eixample	964	41.38309	2.149	446
+nova europa	0	Nova Europa	373	-21.77833	-48.56083	397
+nova fatima	0	Nova Fátima	369	-11.60847	-39.62993	390
+	0	Nova Fátima	376	-23.43222	-50.56389	386
+nova floresta	0	Nova Floresta	359	-6.45528	-36.20333	399
+nova freixo	1	Cuamba	2323	-14.80306	36.53722	496
+nova friburgo	0	Nova Friburgo	377	-22.28194	-42.53111	528
+nova friburgu	1	Nova Friburgo	377	-22.28194	-42.53111	528
+nova gaia	1	Cambundi Catembo	99	-10.07531	17.55058	424
+nova galeshhina	1	Nova Haleshchyna	3595	49.17053	33.75609	334
+nova glarona	1	New Glarus	3647	42.81445	-89.63512	334
+nova glasgow	1	New Glasgow	471	45.58344	-62.64863	427
+nova gloria	0	Nova Glória	381	-15.14306	-49.57111	392
+nova goa	1	Panjim	1374	15.49574	73.82624	485
+nova gora	1	Neuberg im Burgenland	146	47.16894	16.26054	298
+nova gorica	0	Nova Gorica	3031	45.95604	13.64837	412
+nova goricja	1	Nova Gorica	3031	45.95604	13.64837	412
+nova goryca	1	Nova Gorica	3031	45.95604	13.64837	412
+nova gradiska	0	Nova Gradiška	1249	45.255	17.38306	399
+nova gradisska	1	Nova Gradiška	1249	45.255	17.38306	399
+nova granada	0	Nova Granada	373	-20.53389	-49.31417	429
+nova guarita	0	Nova Guarita	382	-10.31306	-55.40833	366
+nova guataporanga	0	Nova Guataporanga	373	-21.33444	-51.64389	334
+nova guta	1	Novaya Huta	457	52.1032	30.9837	334
+nova halechtchyna	1	Nova Haleshchyna	3595	49.17053	33.75609	334
+nova haleshchyna	0	Nova Haleshchyna	3595	49.17053	33.75609	334
+nova hartz	0	Nova Hartz	380	-29.58425	-50.90278	430
+nova ibia	0	Nova Ibiá	369	-13.81	-39.62556	381
+nova igren	1	Ihren	3588	48.47614	35.15842	404
+nova iguacu	0	Nova Iguaçu	377	-22.75917	-43.45111	593
+nova iguacu de goias	0	Nova Iguaçu de Goiás	381	-14.28778	-49.3875	348
+nova iguassu	1	Nova Iguaçu	377	-22.75917	-43.45111	593
+nova iguasu	1	Nova Iguaçu	377	-22.75917	-43.45111	593
+nova ihren	1	Ihren	3588	48.47614	35.15842	404
+nova independencia	0	Nova Independência	373	-21.10389	-51.49	366
+nova iorque	0	Nova Iorque	362	-6.73389	-44.04444	364
+	1	New York City	3645	40.71427	-74.00597	694
+nova ipixuna	0	Nova Ipixuna	363	-4.92111	-49.07694	423
+nova itaberaba	0	Nova Itaberaba	374	-26.93972	-52.81222	366
+nova itarana	0	Nova Itarana	369	-13.02694	-40.06861	389
+nova ivanivka	0	Nova Ivanivka	3591	45.91551	29.08101	331
+nova kachovka	1	Nova Kakhovka	3610	46.75966	33.35591	465
+nova kahovka	1	Nova Kakhovka	3610	46.75966	33.35591	465
+nova kajovka	1	Nova Kakhovka	3610	46.75966	33.35591	465
+nova kakhovka	0	Nova Kakhovka	3610	46.75966	33.35591	465
+nova kalikratija	1	Néa Kallikráteia	1132	40.31312	23.06343	401
+nova kanjiza	1	Novi Kneževac	2776	46.05	20.1	391
+nova kapela	0	Nova Kapela	1249	45.19889	17.63917	290
+nova karakuba	0	Nova Karakuba	3587	47.55794	37.07451	358
+nova kastelo	1	New Castle	3620	39.65948	-75.56359	373
+nova kruco	1	New Cross	1038	51.47534	-0.03837	390
+nova lacerda	0	Nova Lacerda	382	-14.47611	-59.60861	384	14.48° S 59.61° W
+	0	Nova Lacerda	382	-14.47327	-59.58513	100	14.47° S 59.59° W
+nova lamego	1	Gabú	1180	12.28	-14.22222	469
+nova lapa	1	Cristino Castro	367	-8.81778	-44.22417	402
+nova laranjeiras	0	Nova Laranjeiras	376	-25.30694	-52.54139	406
+nova latina	1	Nova Levante	1468	46.42899	11.53942	317
+nova lesna	0	Nová Lesná	3174	49.12253	20.26737	318
+nova levante	0	Nova Levante	1468	46.42899	11.53942	317
+nova levanteh	1	Nova Levante	1468	46.42899	11.53942	317
+nova lima	0	Nova Lima	378	-19.98556	-43.84667	508
+nova lisboa	1	Huambo	107	-12.77611	15.73917	577
+nova lombo tanque	2	Vila Nova/Lombo Tanque	703	16.88831	-24.98288	330
+nova londres	1	New London	3641	41.35565	-72.09952	443
+	1	New London	3627	41.08505	-82.39989	338
+nova londrina	0	Nova Londrina	376	-22.76583	-52.985	411
+nova lovan	1	Louvain-la-Neuve	256	50.66829	4.61443	447
+nova lubovna	0	Nová ľubovňa	3174	49.27024	20.68352	348
+nova luca	1	Hatoudo	3408	-9.11946	125.59183	401
+nova luso	1	Hatoudo	3408	-9.11946	125.59183	401
+nova luzitania	0	Nova Luzitânia	373	-20.85611	-50.26167	345
+nova madrid	1	New Madrid	3634	36.58645	-89.52785	348
+nova maiatchka	1	Nova Mayachka	3610	46.59938	33.22429	383
+nova majachka	1	Nova Mayachka	3610	46.59938	33.22429	383
+nova malaca	1	Lautem	3407	-8.36423	126.90438	350
+nova mambone	0	Nova Mambone	2317	-20.98806	35.02222	340
+nova mamore	0	Nova Mamoré	384	-10.40194	-65.32667	450
+nova marilandia	0	Nova Marilândia	382	-14.36593	-56.97398	357
+nova maringa	0	Nova Maringá	382	-13.02583	-57.07389	376
+nova mayachka	0	Nova Mayachka	3610	46.59938	33.22429	383
+nova mesimvrija	1	Néa Mesimvría	1132	40.75158	22.76904	336
+nova mesta	1	Novo Mesto	3071	45.80397	15.16886	439
+nova milanese	0	Nova Milanese	1466	45.58882	9.19792	435
+nova modica	0	Nova Módica	378	-18.43722	-41.50139	357
+nova mokosica	0	Nova Mokošica	1239	42.67436	18.116	376
+nova moldava	1	Moldova Nouă	2735	44.7375	21.66694	412
+nova monte verde	0	Nova Monte Verde	382	-9.98222	-57.53472	393	9.98° S 57.53° W
+	0	Nova Monte Verde	382	-9.97969	-57.46739	100	9.98° S 57.47° W
+nova mudana	1	Néa Moudhaniá	1132	40.2439	23.28484	400
+nova mutum	0	Nova Mutum	382	-13.82889	-56.08222	467
+nova nazare	0	Nova Nazaré	382	-13.99025	-51.79874	365
+nova nekrasivka	0	Nova Nekrasivka	3591	45.35534	28.69719	331
+nova nickerie	1	Nieuw Nickerie	3228	5.92606	-56.97297	411
+nova nkoritsa	1	Nova Gorica	3031	45.95604	13.64837	412
+nova odesa	0	Nova Odesa	3601	47.31268	31.76972	413
+nova odessa	0	Nova Odessa	373	-22.7775	-47.29583	479
+	1	Nova Odesa	3601	47.31268	31.76972	413
+nova olimpia	0	Nova Olímpia	382	-14.79722	-57.28806	421
+	0	Nova Olímpia	376	-23.47194	-53.08861	377
+nova olina do marnhao	0	Nova Olina do Marnhao	362	-2.84206	-45.69789	100
+nova olinda	0	Nova Olinda	365	-7.09167	-39.68056	419
+	0	Nova Olinda	361	-7.63167	-48.4225	408
+	0	Nova Olinda	359	-7.47972	-38.04222	376
+	1	Olindina	369	-11.36667	-38.33333	445
+nova olinda do maranhao	0	Nova Olinda do Maranhão	362	-2.80966	-45.70295	416
+nova olinda do norte	0	Nova Olinda do Norte	368	-3.89174	-59.09542	458
+nova orleaes	1	New Orleans	3625	29.95465	-90.07507	556
+nova orleans	1	New Orleans	3625	29.95465	-90.07507	556
+nova ouchytsia	1	Nova Ushytsya	3603	48.83699	27.27112	361
+nova ourem	1	Atsabe	3410	-8.925	125.39806	421
+nova padua	0	Nova Pádua	380	-29.02861	-51.30667	337
+nova paka	0	Nová Paka	730	50.49449	15.51503	397
+nova palanka	1	Bačka Palanka	2776	45.24966	19.39664	447
+nova palma	0	Nova Palma	380	-29.47167	-53.46889	375
+nova palmeira	0	Nova Palmeira	359	-6.6775	-36.42056	363
+nova palmeiras	1	Nova Palmeira	359	-6.6775	-36.42056	363
+nova panenteh	1	Nova Ponente	1468	46.41404	11.42523	317
+nova parnagua	1	Curimatá	367	-10.03639	-44.30611	405
+nova pazova	0	Nova Pazova	2776	44.94366	20.21931	419
+nova pela	1	Néa Pélla	1132	40.76516	22.49173	321
+nova petropolis	0	Nova Petrópolis	380	-29.37639	-51.11444	437
+nova poljana	1	Povljana	1246	44.34667	15.11556	283
+nova ponente	0	Nova Ponente	1468	46.41404	11.42523	317
+nova ponte	0	Nova Ponte	378	-19.1525	-47.67472	416
+nova porteirinha	0	Nova Porteirinha	378	-15.8025	-43.30056	383
+nova praga	1	Nova Praha	3600	48.56868	32.90431	382
+nova praha	0	Nova Praha	3600	48.56868	32.90431	382
+nova prata	0	Nova Prata	380	-28.78389	-51.61	444
+nova prata do iguacu	0	Nova Prata do Iguaçu	376	-25.6325	-53.34667	410
+nova priluka	1	Nova Pryluka	3592	49.37488	28.69955	329
+nova pryluka	0	Nova Pryluka	3592	49.37488	28.69955	329
+nova raca	0	Nova Rača	1240	45.79694	16.95361	259
+nova ramada	0	Nova Ramada	380	-28.06598	-53.69692	334
+nova redencao	0	Nova Redenção	369	-12.81715	-41.07077	388
+nova redonda	1	Sumbe	104	-11.20605	13.84371	531
+nova redondo	1	Sumbe	104	-11.20605	13.84371	531
+nova resende	0	Nova Resende	378	-21.12611	-46.42028	421
+nova role	0	Nová Role	735	50.27092	12.78422	363
+nova roma	0	Nova Roma	381	-13.74194	-46.88028	349
+	1	Campos Sales	365	-7.07444	-40.37611	444
+	1	Nova Roma do Sul	380	-28.9892	-51.40854	354
+nova roma do sul	0	Nova Roma do Sul	380	-28.9892	-51.40854	354
+nova rosalandia	0	Nova Rosalândia	361	-10.56667	-48.91417	353
+nova ruda	1	Nowa Ruda	2582	50.58008	16.50164	439
+nova russas	0	Nova Russas	365	-4.70667	-40.56306	451
+nova sagres	1	Tutuala	3407	-8.3938	127.25544	357
+nova santa barbara	0	Nova Santa Bárbara	376	-23.59029	-50.761	362
+nova santa helena	0	Nova Santa Helena	382	-10.84927	-55.18274	365
+nova santa medianeira	1	Medianeira	376	-25.29528	-54.09389	467
+nova santa rita	0	Nova Santa Rita	380	-29.8522	-51.27696	446
+	0	Nova Santa Rita	367	-8.07429	-42.05014	362
+nova santa rosa	0	Nova Santa Rosa	376	-24.46712	-53.95425	392
+nova sarca	1	Sutjeska	2776	45.38312	20.6962	333
+nova sazhina	1	Nowa Sarzyna	2573	50.32086	22.34456	380
+nova sazina	1	Nowa Sarzyna	2573	50.32086	22.34456	380
+nova schwechat	1	Schwechat	143	48.14	16.477	419
+nova sel	1	Asvestochóri	1132	40.64125	23.02528	382
+nova serrana	0	Nova Serrana	378	-19.87611	-44.98361	506
+nova shavezh	1	Muconda	93	-10.59236	21.31805	390
+nova sich	1	Pokrovske	3588	47.55211	34.15212	344	Nikopol Raion
+nova sintra	0	Nova Sintra	697	14.87139	-24.69556	335
+nova siri	0	Nova Siri	1459	40.14823	16.53976	300
+nova siri scalo	0	Nova Siri Scalo	1459	40.13177	16.63593	369
+nova sloboda	0	Nova Sloboda	3589	51.37492	34.12868	320
+nova sol	1	Nowa Sól	2580	51.80333	15.71702	461
+nova sola	1	Nowa Sól	2580	51.80333	15.71702	461
+nova soure	0	Nova Soure	369	-11.23333	-38.48333	443
+nova sul	1	Nowa Sól	2580	51.80333	15.71702	461
+nova sule	1	Nowa Sól	2580	51.80333	15.71702	461
+nova taipe	1	New Taipei City	3552	25.06199	121.45703	660
+nova tarnovia	1	Tarnobrzeg	2573	50.57304	21.67937	470
+nova tchaj pej	1	New Taipei City	3552	25.06199	121.45703	660
+nova tebas	0	Nova Tebas	376	-24.43806	-51.94528	384
+nova teutonica	1	Nova Ponente	1468	46.41404	11.42523	317
+nova timboteua	0	Nova Timboteua	363	-1.20778	-47.3925	419
+nova trento	0	Nova Trento	374	-27.28583	-48.92972	414
+nova troviso	1	Treviso	374	-28.51556	-49.4575	358
+nova ubirata	0	Nova Ubiratã	382	-13.03287	-55.25487	408
+nova ujgradiska	1	Nova Gradiška	1249	45.255	17.38306	399
+nova ulma	1	Neu-Ulm	747	48.39279	10.01112	471
+	1	New Ulm	3649	44.31246	-94.46053	413
+nova uniao	0	Nova União	384	-10.90417	-62.56111	379
+	0	Nova União	378	-19.6879	-43.58335	377
+nova urbo	1	Nové Město	737	50.07829	14.42089	443
+nova urbs	1	Novo Mesto	3071	45.80397	15.16886	439
+nova ushicja	1	Nova Ushytsya	3603	48.83699	27.27112	361
+nova ushytsya	0	Nova Ushytsya	3603	48.83699	27.27112	361
+nova vadalaga	1	Nova Vodolaha	3598	49.71875	35.8601	402
+nova varos	0	Nova Varoš	2775	43.46056	19.81139	100
+nova varosh	1	Nova Varoš	2775	43.46056	19.81139	100
+nova vas	0	Nova Vas	3072	45.77272	14.5065	248
+nova vcelnice	0	Nová Včelnice	736	49.23935	15.0726	339
+nova venecia	0	Nova Venécia	379	-18.71056	-40.40056	470
+nova veneza	0	Nova Veneza	374	-28.63667	-49.49778	414
+	0	Nova Veneza	381	-16.37083	-49.32306	398
+nova ves	0	Nová Ves	731	50.21922	14.53563	319	Okres Praha-východ
+	0	Nová Ves	731	50.31279	14.30818	301	Okres Mělník
+	1	Nová Ves I	731	50.05265	15.14375	314
+	2	Spišská Nová Ves	3175	48.94464	20.56153	454
+	2	Devínska Nová Ves	3181	48.20711	16.9786	423
+	2	Ostrožská Nová Ves	733	49.00434	17.43632	353
+	2	Moravská Nová Ves	734	48.80304	17.01371	343
+	2	Chminianska Nová Ves	3174	49.00332	21.08251	312
+	2	Lakšárska Nová Ves	3177	48.57692	17.1854	304
+nova ves 1	1	Nová Ves I	731	50.05265	15.14375	314
+nova ves i	0	Nová Ves I	731	50.05265	15.14375	314
+nova ves nad zitavou	0	Nová Ves nad Žitavou	3179	48.2903	18.32306	314
+nova ves pri dunaji	1	Nová Dedinka	3181	48.1861	17.35629	357
+nova vesnice	1	Nová Ves I	731	50.05265	15.14375	314
+nova vicosa	0	Nova Viçosa	369	-17.89194	-39.37194	464
+nova vida	0	Nova Vida	100	-8.90552	13.22213	567
+nova vila do campo maior	1	Quixeramobim	365	-5.19917	-39.29278	491
+nova vileika	1	Naujoji Vilnia	1809	54.69515	25.41969	427
+nova vileyka	1	Naujoji Vilnia	1809	54.69515	25.41969	427
+nova vodolaga	1	Nova Vodolaha	3598	49.71875	35.8601	402
+nova vodolaha	0	Nova Vodolaha	3598	49.71875	35.8601	402
+nova volja	1	Nowa Wola	2572	52.0928	20.97196	355
+nova xavantina	0	Nova Xavantina	382	-14.66429	-52.35859	432
+	1	Xavantina	374	-27.06861	-52.34194	356
+nova york	1	New York City	3645	40.71427	-74.00597	694
+	1	Nova Iorque	362	-6.73389	-44.04444	364
+nova zabudova	0	Nova Zabudova	3611	50.42811	30.5153	439
+nova zagora	0	Nova Zagora	288	42.48333	26.01667	437
+nova zbur yivka	1	Nova Zburivka	3610	46.45456	32.45277	388
+nova zburivka	0	Nova Zburivka	3610	46.45456	32.45277	388
+nova zburyivka	1	Nova Zburivka	3610	46.45456	32.45277	388
+nova zhuchka	0	Nova Zhuchka	3609	48.34173	25.95964	307
+nova znamianka	0	Nova Znamianka	3595	49.15458	33.40691	338
+nova znamjanka	1	Nova Znamianka	3595	49.15458	33.40691	338
+nova znamyanka	1	Nova Znamianka	3595	49.15458	33.40691	338
+novaaljaksandrausk	1	Novoaleksandrovsk	2805	45.49745	41.2253	444
+novabad	1	Novobod	3393	39.01084	70.15082	373
+novaberd	1	Novo Brdo	3799	42.6159	21.43405	383
+novace	1	Picar	71	40.16667	20.04833	100
+novacharkask	1	Novocherkassk	2786	47.4222	40.09373	522
+novaci	0	Novaci	2737	44.30109	25.98632	374
+	0	Novaci	2766	45.18333	23.66667	343
+	0	Novaci	2067	41.04197	21.45866	337
+	1	Glimboca	2735	45.48333	22.31667	327
+novaci municipality	1	Novaci	2067	41.04197	21.45866	337
+novae	1	Svishtov	274	43.61875	25.35033	448
+novaesium	1	Neuss	751	51.19807	6.68504	518
+novafeltria	0	Novafeltria	1463	43.89486	12.28894	359
+novagli	0	Novagli	1466	45.38688	10.43874	312
+novaglia	1	Novalja	1250	44.55778	14.88667	338
+novaia liada	1	Novaya Lyada	2796	52.71309	41.63872	369
+novais	0	Novais	373	-20.99222	-48.91861	365
+novaj	1	Novi	3644	42.48059	-83.47549	477
+novaja aleksandrija	1	Puławy	2571	51.41655	21.96939	470
+novaja basan	1	Nova Basan	3607	50.56777	31.51122	346
+novaja borovaja	1	Nova Borova	3605	50.69106	28.63189	374
+novaja brjan	1	Novaya Bryan’	2849	51.71464	108.26088	369
+novaja bukhtarma	1	Novaya Bukhtarma	1707	49.62873	83.52102	378
+novaja burulcha	1	Tsvetochnoye	3586	45.08655	34.38521	343
+novaja chara	1	Novaya Chara	2850	56.79675	118.26948	364
+novaja chigla	1	Novaya Chigla	2780	51.22219	40.47997	348
+novaja dacha	1	Nova Dacha	3588	48.5575	36.2157	312
+novaja derevnja	1	Novaya Derevnya	2778	59.98748	30.28682	400
+novaja dofinovka	1	Nova Dofinivka	3591	46.58	30.90601	313
+novaja dolina	1	Nova Dolyna	3591	46.40103	30.58279	312
+novaja ehstonija	1	Novoestoniya	3586	45.49965	34.24332	302
+novaja galeshhina	1	Nova Haleshchyna	3595	49.17053	33.75609	334
+novaja guta	1	Novaya Huta	457	52.1032	30.9837	334
+novaja huta	1	Novaya Huta	457	52.1032	30.9837	334
+novaja igirma	1	Novaya Igirma	2844	57.1334	103.9112	403
+novaja ivanovka	1	Nova Ivanivka	3591	45.91551	29.08101	331
+novaja kakhovka	1	Nova Kakhovka	3610	46.75966	33.35591	465
+novaja ladoga	1	Novaya Ladoga	2826	60.10246	32.30191	399
+novaja ljada	1	Novaya Lyada	2796	52.71309	41.63872	369
+novaja ljalja	1	Novaya Lyalya	2825	59.05233	60.59315	415
+novaja majachka	1	Nova Mayachka	3610	46.59938	33.22429	383
+novaja majna	1	Novaya Mayna	2807	54.15	49.75	381
+novaja maka	1	Novaya Maka	2819	41.77173	48.36149	366
+novaja malykla	1	Novaya Malykla	2807	54.2046	49.93151	352
+novaja nekrasovka	1	Nova Nekrasivka	3591	45.35534	28.69719	331
+novaja odessa	1	Nova Odesa	3601	47.31268	31.76972	413
+novaja praga	1	Nova Praha	3600	48.56868	32.90431	382
+novaja priluka	1	Nova Pryluka	3592	49.37488	28.69955	329
+novaja sech	1	Pokrovske	3588	47.55211	34.15212	344	Nikopol Raion
+novaja shulba	1	Novaya Shūl’ba	1711	50.53978	81.32882	100
+novaja sloboda	1	Nova Sloboda	3589	51.37492	34.12868	320
+novaja tavolzhanka	1	Novaya Tavolzhanka	2816	50.35123	36.8298	370
+novaja tsjara	1	Novaya Chara	2850	56.79675	118.26948	364
+novaja ushica	1	Nova Ushytsya	3603	48.83699	27.27112	361
+novaja usman	1	Novaya Usman’	2780	51.64355	39.41138	435
+novaja vas	1	Nova Vas	3072	45.77272	14.5065	248
+novaja vodolaga	1	Nova Vodolaha	3598	49.71875	35.8601	402
+novaja zaimka	1	Novaya Zaimka	2843	56.48571	66.92413	362
+novaja zhizn	1	Zhana-Omir	1705	51.05998	51.56722	348
+novaki	0	Novaki	1238	45.7959	15.80126	330
+	1	Novaky	3595	50.06798	32.91674	303
+novaki samoborski	1	Novaki	1238	45.7959	15.80126	330
+novakubansk	1	Novokubansk	2821	45.11326	41.0365	456
+novaky	0	Nováky	3180	48.71106	18.53389	362
+	0	Novaky	3595	50.06798	32.91674	303
+novala	1	Novalja	1250	44.55778	14.88667	338
+novalaise	0	Novalaise	1020	45.5948	5.77767	319
+	1	Novalesa	1467	45.19065	7.01416	261
+novaledo	0	Novaledo	1468	46.0234	11.36607	284
+novaleisa	1	Novalesa	1467	45.19065	7.01416	261
+novales	0	Novales	956	42.03201	-0.287	232
+novalesa	0	Novalesa	1467	45.19065	7.01416	261
+novalez	1	Novalaise	1020	45.5948	5.77767	319
+novaliches	1	Novaliches Proper	2562	14.72259	121.04616	421
+novaliches proper	0	Novaliches Proper	2562	14.72259	121.04616	421
+novalja	0	Novalja	1250	44.55778	14.88667	338
+novallas	0	Novallas	2550	9.5117	123.1225	374
+	0	Novallas	956	41.95	-1.7	291
+novallaso	1	Novallas	2550	9.5117	123.1225	374
+novamaskousk	1	Novomoskovsk	2806	54.01098	38.29084	512
+novapakrouka	1	Novopokrovka	3598	49.83584	36.55351	369
+	1	Novopokrovka	3588	48.05811	34.60812	326
+novar gardens	0	Novar Gardens	152	-34.96626	138.53256	309
+novara	0	Novara	1467	45.44694	8.62118	501
+	0	Novara	2271	18.19991	-96.10906	340
+	2	Casaleggio Novara	1467	45.48793	8.49307	297
+novara di sichilija	1	Novara di Sicilia	1458	38.01538	15.13134	296
+novara di sicilia	0	Novara di Sicilia	1458	38.01538	15.13134	296
+novara di sicilija	1	Novara di Sicilia	1458	38.01538	15.13134	296
+novara sicilia	1	Novara di Sicilia	1458	38.01538	15.13134	296
+novarajchykhinsk	1	Novoraychikhinsk	2853	49.78551	129.59322	345
+novarcum	1	Newark	3637	40.73566	-74.17237	545
+novare	1	Novara	1467	45.44694	8.62118	501
+novarese	2	Bellinzago Novarese	1467	45.56877	8.64323	395
+	2	Briga Novarese	1467	45.72931	8.45586	348
+	2	Fara Novarese	1467	45.5544	8.45664	333
+	2	Garbagna Novarese	1467	45.38876	8.66124	311
+	2	Bolzano Novarese	1467	45.76266	8.44248	296
+	2	Castellazzo Novarese	1467	45.51337	8.48693	240
+novaria	1	Novara	1467	45.44694	8.62118	501
+novas	1	Noves	1026	43.87736	4.90248	367
+	2	Caldas Novas	381	-17.74431	-48.62789	499
+	2	Minas Novas	378	-17.21861	-42.59028	439
+	2	Torres Novas	2670	39.47581	-8.54348	418
+	2	Vendas Novas	2673	38.67706	-8.45792	405
+novas chaves	1	Muconda	93	-10.59236	21.31805	390
+novasela	1	Novoselë	72	40.76139	20.69833	100
+novasibirsk	1	Novosibirsk	2842	55.02259	82.93175	621
+novasjamejkina	1	Novosemeykino	2792	53.37056	50.35428	398
+novata	1	Nowata	3638	36.70065	-95.63803	357
+novate	1	Novate Mezzola	1466	46.21939	9.44971	314
+novate meccola	1	Novate Mezzola	1466	46.21939	9.44971	314
+novate mecola	1	Novate Mezzola	1466	46.21939	9.44971	314
+novate medzola	1	Novate Mezzola	1466	46.21939	9.44971	314
+novate mezola	1	Novate Mezzola	1466	46.21939	9.44971	314
+novate mezzola	0	Novate Mezzola	1466	46.21939	9.44971	314
+novate milanese	0	Novate Milanese	1466	45.5305	9.13954	430
+novato	0	Novato	3656	38.10742	-122.5697	474
+novatsi	1	Novaci	2067	41.04197	21.45866	337
+novatum	1	Novate Mezzola	1466	46.21939	9.44971	314
+novavarancouka	1	Novovorontsovka	3610	47.50499	33.92317	380
+novavarshauka	1	Novovarshavka	2840	54.16876	74.69832	381
+novavasyliuka	1	Novovasylivka	3593	46.82561	35.75604	335
+novaya	1	Novokruchininskiy	2850	51.77137	113.79994	397
+	1	Novoye	2788	55.63104	38.92001	339
+novaya aleksandrovka	1	Myrne	3593	46.71826	35.26426	346	46.72° N 35.26° E
+	1	Novooleksandrivka	3597	48.26194	39.63714	321
+	1	Novooleksandrivka	3610	46.26864	33.41301	312	Skadovsk Raion
+	1	Novooleksandrivka	3593	47.75188	35.36745	100
+novaya annenskaya	1	Novoanninskiy	2802	50.5283	42.6746	428
+novaya astrakhan	1	Huziyivka	3597	49.12788	38.60517	331
+novaya ataga	1	Novyye Atagi	2794	43.13528	45.77306	394
+novaya avgustinovka	1	Avhustynivka	3593	48.03723	35.03177	301
+novaya avramovka	1	Novoavramivka	3595	49.79471	33.41824	303
+novaya balakhna	0	Novaya Balakhna	2810	56.48989	43.60114	480
+novaya basan	1	Nova Basan	3607	50.56777	31.51122	346
+novaya belokurikha	1	Belokurikha	2839	51.99749	84.99714	417
+novaya bogdanovka	1	Novobohdanivka	3593	47.08427	35.31898	355
+novaya borisovka	1	Novoborysivka	3591	47.10274	29.98958	336
+novaya borovaya	1	Nova Borova	3605	50.69106	28.63189	374
+novaya borovaya rudnya	1	Nova Borova	3605	50.69106	28.63189	374
+novaya bryan	0	Novaya Bryan’	2849	51.71464	108.26088	369
+novaya bukhara	1	Kogon	3688	39.72746	64.55466	479
+novaya bukhtarma	0	Novaya Bukhtarma	1707	49.62873	83.52102	378
+novaya chara	0	Novaya Chara	2850	56.79675	118.26948	364
+novaya chervishcha	1	Novi Chervyshcha	3604	51.58769	25.39801	310
+novaya chigla	0	Novaya Chigla	2780	51.22219	40.47997	348
+novaya dacha	1	Nova Dacha	3588	48.5575	36.2157	312
+novaya danilovka	1	Novodanylivka	3593	46.64567	35.02493	332	Melitopol Raion
+novaya derevnya	0	Novaya Derevnya	2778	59.98748	30.28682	400
+novaya dmitriyevskaya	1	Novodmitriyevskaya	2821	44.83276	38.87847	372
+novaya dmitrovka	1	Nova Dmytrivka	3594	49.69102	32.00959	336
+novaya dneprovka	1	Novodniprovka	3593	47.41155	34.76561	322
+novaya dofinivka	1	Nova Dofinivka	3591	46.58	30.90601	313
+novaya dofinovka	1	Nova Dofinivka	3591	46.58	30.90601	313
+novaya dolina	1	Nova Dolyna	3591	46.40103	30.58279	312
+novaya dzhereliyevskaya	1	Novodzhereliyevskaya	2821	45.77373	38.67227	373
+novaya estoniya	1	Novoestoniya	3586	45.49965	34.24332	302
+novaya eushta	1	Timiryazevskoye	2837	56.48988	84.87795	350
+novaya fedorovka	1	Novofedorivka	3610	46.17477	32.31765	375
+novaya georgiyevka	1	Novoheorhiivka	3591	47.77439	29.99344	302
+novaya grigoryevka	1	Novohryhorivka	3610	46.408	34.98066	338
+novaya guta	1	Novaya Huta	457	52.1032	30.9837	334
+novaya huta	0	Novaya Huta	457	52.1032	30.9837	334
+novaya igirma	0	Novaya Igirma	2844	57.1334	103.9112	403
+novaya igrima	1	Novaya Igirma	2844	57.1334	103.9112	403
+novaya ivanovka	1	Nova Ivanivka	3591	45.91551	29.08101	331
+novaya karakuba	1	Nova Karakuba	3587	47.55794	37.07451	358
+novaya kaxovka	1	Nova Kakhovka	3610	46.75966	33.35591	465
+novaya komissarovka	1	Comisarovca Nouă	1906	47.33056	29.34722	303
+novaya lada	1	Novaya Lyada	2796	52.71309	41.63872	369
+novaya ladoga	0	Novaya Ladoga	2826	60.10246	32.30191	399
+novaya lugovaya	1	Novolugovoye	2842	54.9792	83.1138	352
+novaya lyada	0	Novaya Lyada	2796	52.71309	41.63872	369
+novaya lyalya	0	Novaya Lyalya	2825	59.05233	60.59315	415
+novaya maka	0	Novaya Maka	2819	41.77173	48.36149	366
+novaya malykla	0	Novaya Malykla	2807	54.2046	49.93151	352
+novaya mayna	0	Novaya Mayna	2807	54.15	49.75	381
+novaya nekrasovka	1	Nova Nekrasivka	3591	45.35534	28.69719	331
+novaya nikolavevka	1	Novomykolaivka	3593	46.89002	35.20971	334	46.89° N 35.21° E
+novaya odesa	1	Nova Odesa	3601	47.31268	31.76972	413
+novaya pavlovka	1	Novopavlivka	3588	47.57563	34.43376	330	Nikopol Raion
+	1	Novodniprovka	3593	47.41155	34.76561	322
+novaya pismenka	1	Leninogorsk	2811	54.5971	52.45124	482
+novaya pismyanka	1	Leninogorsk	2811	54.5971	52.45124	482
+novaya pokrovka	1	Novopokrovka	3586	45.16389	35.25374	313	Feodosiya Raion
+novaya saratovka	1	Novosaratovka	217	40.59811	45.60079	337
+novaya shulba	0	Novaya Shūl’ba	1711	50.53978	81.32882	100
+novaya sloboda	1	Nova Sloboda	3589	51.37492	34.12868	320
+novaya sofiyevka	1	Novosofiivka	3610	46.16495	32.50594	309
+novaya sysoyevka	1	Novosysoyevka	2852	44.23331	133.3652	369
+novaya tavolzhanka	0	Novaya Tavolzhanka	2816	50.35123	36.8298	370
+novaya tsibulevka	1	Tsybulivka	3592	48.38637	29.11759	328
+novaya tsybulevka	1	Tsybulivka	3592	48.38637	29.11759	328
+novaya usman	0	Novaya Usman’	2780	51.64355	39.41138	435
+novaya uspenovka	1	Novouspenivka	3593	47.04783	35.03145	301
+novaya utka	1	Novoutkinsk	2825	56.99295	59.55714	374
+novaya vileika	1	Naujoji Vilnia	1809	54.69515	25.41969	427
+novaya vileyka	1	Naujoji Vilnia	1809	54.69515	25.41969	427
+novaya vladimirovka	1	Novovolodymyrivka	3610	46.24721	32.39583	302
+novaya vodolaga	1	Nova Vodolaha	3598	49.71875	35.8601	402
+novaya yalta	1	Novokairy	3610	47.01401	33.60062	306
+novaya yelizavetovka	1	Novoyelizavetivka	3591	47.1538	30.39987	318
+novaya zaimka	0	Novaya Zaimka	2843	56.48571	66.92413	362
+novaya zburyevka	1	Nova Zburivka	3610	46.45456	32.45277	388
+novaya zhittya	1	Kybyntsi	3595	49.95651	33.45686	313
+novaya zhizn	1	Zhana-Omir	1705	51.05998	51.56722	348
+	1	Kybyntsi	3595	49.95651	33.45686	313
+novaya zyryanka	1	Zyryanka	2851	65.73539	150.89387	356
+novazzan	1	Novazzano	556	45.84073	8.98236	338
+novazzano	0	Novazzano	556	45.84073	8.98236	338
+novbeogrado	1	Novi Beograd	2775	44.80556	20.42417	532
+novcali	1	Navur	91	40.86695	45.34179	306
+novcalu	1	Navur	91	40.86695	45.34179	306
+novchali	1	Navur	91	40.86695	45.34179	306
+novchalu	1	Navur	91	40.86695	45.34179	306
+nove	0	Nove	3600	48.52725	32.12223	393
+	0	Nove	1462	45.72159	11.67833	366
+	0	Nove	3593	46.7831	35.27738	237
+	1	Nowe	2583	53.64906	18.72716	379
+nove benatky	1	Benátky nad Jizerou	731	50.29085	14.82343	390
+nove chervishche	1	Novi Chervyshcha	3604	51.58769	25.39801	310
+nove davidkovo	1	Nove Davydkovo	3599	48.44079	22.6229	359
+nove davydkove	1	Nove Davydkovo	3599	48.44079	22.6229	359
+nove davydkovo	0	Nove Davydkovo	3599	48.44079	22.6229	359
+nove devjatkino	1	Novoye Devyatkino	2826	60.06364	30.48328	404
+nove dilli	1	New Delhi	1393	28.62137	77.2148	580
+nove gradi	1	Nové Hrady	736	48.78963	14.77839	341
+nove hrady	0	Nové Hrady	736	48.78963	14.77839	341
+nove khradi	1	Nové Hrady	736	48.78963	14.77839	341
+nove mesta	1	Nové Město	737	50.07829	14.42089	443
+nove mestas prie metujes	1	Nové Město nad Metují	730	50.34456	16.15147	399
+nove mesto	0	Nové Město	737	50.07829	14.42089	443
+	1	Nové Město pod Smrkem	741	50.92491	15.22943	357
+	2	Kysucké Nové Mesto	3178	49.3	18.78333	416
+	2	Slovenské Nové Mesto	3175	48.40105	21.66719	304
+nove mesto na morave	0	Nové Město na Moravě	739	49.56144	16.07418	399
+nove mesto nad metuji	0	Nové Město nad Metují	730	50.34456	16.15147	399
+nove mesto nad vagom	1	Nové Mesto nad Váhom	3180	48.75763	17.8309	429
+nove mesto nad vahom	0	Nové Mesto nad Váhom	3180	48.75763	17.8309	429
+nove mesto pod siatrom	1	Sátoraljaújhely	1271	48.39492	21.65871	426
+nove mesto pod smrkem	0	Nové Město pod Smrkem	741	50.92491	15.22943	357
+nove mestopod siatrom	1	Slovenské Nové Mesto	3175	48.40105	21.66719	304
+nove misto	0	Nove Misto	3594	48.98113	29.82813	349
+nove mjasto	1	Nowe Miasto Lubawskie	2578	53.42079	19.59515	404
+	1	Nowe Miasto	2572	52.65691	20.62838	330
+	1	Žemaičių Naumiestis	1806	55.35941	21.70364	311
+nove mjasto ljubavske	1	Nowe Miasto Lubawskie	2578	53.42079	19.59515	404
+nove mjasto lubavske	1	Nowe Miasto Lubawskie	2578	53.42079	19.59515	404
+nove mjasto lubavskje	1	Nowe Miasto Lubawskie	2578	53.42079	19.59515	404
+nove mjasto nad piliceju	1	Nowe Miasto nad Pilicą	2572	51.61812	20.57619	359

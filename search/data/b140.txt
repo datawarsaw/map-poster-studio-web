@@ -1,0 +1,1369 @@
+#9b12d0181f73
+hills	2	Heritage Hills	3645	41.33954	-73.69735	360
+	2	Nichols Hills	3638	35.55089	-97.54893	359
+	2	Harvest Hills	468	51.14791	-114.0513	359
+	2	Shannon Hills	3630	34.62009	-92.39543	358
+	2	Shark River Hills	3637	40.194	-74.04875	357
+	2	Lucky Hills	2950	1.32556	103.95278	356
+	2	Pennant Hills	155	-33.73783	151.07216	356
+	2	Mission Hills	3623	39.01778	-94.6169	356
+	2	Manhasset Hills	3645	40.75927	-73.67985	356
+	2	Germantown Hills	3633	40.76643	-89.46787	355
+	2	Mission Hills	3656	34.68609	-120.43683	355
+	2	Columbia Hills	469	43.46987	-80.60084	355
+	2	Cecil Hills	155	-33.88917	150.85137	354
+	2	White Hills	476	47.59176	-52.69306	354
+	2	Crestview Hills	3624	39.02728	-84.58494	353
+	2	Pleasant Hills	3626	39.47955	-76.39413	353
+	2	West Lake Hills	3618	30.29798	-97.80195	352
+	2	Moreland Hills	3627	41.44783	-81.42762	352
+	2	Arana Hills	154	-27.39808	152.95797	352
+	2	Para Hills	152	-34.8121	138.65802	351
+	2	Bald Hills	154	-27.32112	153.00857	351
+	2	Sedco Hills	3656	33.64169	-117.29087	350
+	2	Pine Hills	3656	40.73318	-124.15228	350
+	2	Forest Hills	469	43.42778	-80.50917	350
+	2	Hickory Hills	3635	30.45687	-88.63919	349
+	2	Forest Hills	477	45.31242	-66.0122	349
+	2	Three Hills	468	51.70012	-113.26863	349
+	2	Clair Hills	469	43.45625	-80.58172	349
+	2	Park Hills	3624	39.07145	-84.53217	348
+	2	Bedford Hills	3645	41.23676	-73.69458	348
+	2	Granite Hills	3656	32.80311	-116.90475	348
+	2	Bonny Hills	155	-31.59061	152.83908	348
+	2	Indian Hills	3624	38.27257	-85.66274	347
+	2	Everton Hills	154	-27.38909	152.97126	347
+	2	Blue Hills	3641	41.81288	-72.69759	346
+	2	Faber Hills	2950	1.32083	103.75972	343
+	2	Chattahoochee Hills	3632	33.55063	-84.76049	343
+	2	Indian Hills	3618	26.21285	-97.91639	342
+	2	Terrell Hills	3618	29.47495	-98.45085	342
+	2	Fox Lake Hills	3633	42.40808	-88.13175	342
+	2	Wyomissing Hills	3639	40.33759	-75.97966	342
+	2	The Hills	3618	30.34798	-97.98501	341
+	2	Flying Hills	3639	40.27676	-75.9141	341
+	2	Elizabeth Hills	155	-33.89863	150.84761	341
+	2	Colonial Pine Hills	3646	44.00777	-103.31546	340
+	2	Gregory Hills	155	-34.02673	150.7707	340
+	2	Windy Hills	3624	38.27396	-85.63441	339
+	2	Lexington Hills	3656	37.16467	-121.97301	339
+	2	Croydon Hills	156	-37.77436	145.26612	339
+	2	Lost Hills	3656	35.61635	-119.69429	338
+	2	Country Hills	469	43.415	-80.47389	338
+	2	Marshfield Hills	3642	42.14594	-70.73976	337
+	2	Oak Hills	3639	40.82479	-79.91311	337
+	2	Castle Hills	3618	29.52329	-98.51641	335
+	2	Walton Hills	3627	41.36561	-81.56123	335
+	2	Desert Hills	3655	34.5539	-114.37246	335
+	2	Shawnee Hills	3627	39.65284	-83.78687	334
+	2	Shinnecock Hills	3645	40.89093	-72.4637	334
+	2	Hanley Hills	3634	38.68588	-90.32373	333
+	2	Oakwood Hills	3633	42.24641	-88.24286	332
+	2	Beverly Hills	3618	31.52156	-97.15389	331
+	2	Shorewood Hills	3647	43.0775	-89.44568	331
+	2	Bowen Hills	154	-27.44369	153.03728	331
+	2	Orient Hills	3841	-26.03137	27.60266	331
+	2	Orchard Hills	3639	40.58618	-79.53143	329
+	2	Hidden Hills	3656	34.16028	-118.65231	329
+	2	Rolling Hills	3656	33.75739	-118.35752	328
+	2	Swan Hills	468	54.71681	-115.40226	328
+	2	Braddock Hills	3639	40.41729	-79.86505	327
+	2	Batchelor Hills	467	50.71667	-120.36667	327
+	2	Landover Hills	3626	38.94317	-76.8922	326
+	2	Country Hills	468	51.16359	-114.05468	326
+	2	Orchard Grass Hills	3624	38.32368	-85.52135	324
+	2	Meridian Hills	3622	39.89004	-86.15721	323
+	2	Portland Hills	471	44.66402	-63.50475	323
+	2	River Hills	3647	43.17418	-87.92425	321
+	2	Macquarie Hills	155	-32.95111	151.64461	321
+	2	East Hills	155	-33.96099	150.98822	320
+	2	San Joaquin Hills	3656	33.61169	-117.83672	320
+	2	White Hills	156	-36.72875	144.30525	320
+	2	Terry Hills	155	-33.68333	151.23333	319
+	2	Monument Hills	3656	38.66429	-121.87566	319
+	2	Ormeau Hills	154	-27.79653	153.2567	319
+	2	Worthington Hills	3624	38.30896	-85.5269	318
+	2	Harbor Hills	3627	39.93673	-82.43515	318
+	2	Woodland Hills	3658	40.01532	-111.64868	317
+	2	Eden Hills	152	-35.0211	138.59567	316
+	2	Two Hills	468	53.71031	-111.74595	313
+	2	Ten Hills	3626	39.28427	-76.70108	311
+	2	Country Club Hills	3634	38.72088	-90.27484	311
+	2	Indian Hills	3659	39.61665	-105.23721	311
+	2	West Hills	3639	40.82423	-79.5431	310
+	2	Holly Hills	3659	39.66757	-104.91797	310
+	2	Onkaparinga Hills	152	-35.13514	138.56697	309
+	2	Kenmore Hills	154	-27.5042	152.93183	308
+	2	Howey-in-the-Hills	3621	28.71694	-81.77341	304
+	2	Velda Village Hills	3634	38.69061	-90.28734	303
+	2	Seven Hills	154	-27.48341	153.07474	303
+	2	Lake Mack-Forest Hills	3621	29.00074	-81.42397	301
+	2	Orchard Hills	155	-33.7823	150.71088	298
+	2	West Hills	3626	39.29736	-76.70662	298
+	2	Cotswold Hills	154	-27.52241	151.89516	281
+hills cherokee section	2	Indian Hills Cherokee Section	3624	38.27951	-85.64996	301
+hills east	2	Country Hills East	469	43.41801	-80.46677	311
+hills estate	2	Sembawang Hills Estate	2950	1.37278	103.83028	354
+hills estates	2	Rolling Hills Estates	3656	33.78779	-118.35813	392
+hills harbert	2	Shorewood-Tower Hills-Harbert	3644	41.88169	-86.61409	313
+hills kunia	2	Makakilo-Makaīwa Hills-Kunia	3667	21.36676	-158.07326	432
+hills larkin valley	2	Aptos Hills-Larkin Valley	3656	36.96064	-121.83404	338
+hills place	2	Oak Hills Place	3625	30.35992	-91.0876	391
+hills settlements	2	Blue Hills Settlements	3283	21.80658	-72.27659	307
+hills springs	1	Denham Springs	3625	30.4874	-90.95753	401
+hills village	2	Cherry Hills Village	3659	39.64165	-104.95943	382
+	2	Country Hills Village	468	51.15833	-114.06528	310
+hills west	2	Country Hills West	469	43.41111	-80.48653	352
+	2	Para Hills West	152	-34.80474	138.64283	320
+hillsboro	0	Hillsboro	3665	45.52289	-122.98983	501
+	0	Hillsboro	3618	32.01099	-97.13001	392
+	0	Hillsboro	3627	39.20229	-83.61159	382
+	0	Hillsboro	3633	39.16128	-89.4954	376
+	0	Hillsboro	3634	38.23228	-90.5629	349
+	0	Hillsboro	3623	38.35196	-97.20447	346
+	0	Hillsboro	3650	47.40387	-97.06203	320
+	0	Hillsboro	3647	43.6522	-90.34402	316
+	0	Hillsboro	3635	32.45931	-89.51146	306
+	1	Hillsborough	3637	40.506	-74.674	458
+	1	Helena	3617	33.29622	-86.8436	426
+	1	Manville	3637	40.54094	-74.58766	402
+	1	Hillsborough	3636	36.07542	-79.09973	381
+	1	Hillsborough	3652	43.1141	-71.8992	330
+hillsboro beach	0	Hillsboro Beach	3621	26.29397	-80.07893	330
+hillsborough	0	Hillsborough	3637	40.506	-74.674	458
+	0	Hillsborough	3656	37.5741	-122.37942	406
+	0	Hillsborough	3651	41.30037	-96.12876	386
+	0	Hillsborough	2454	-36.9182	174.75019	382
+	0	Hillsborough	3636	36.07542	-79.09973	381
+	0	Hillsborough	1040	54.46345	-6.07664	359
+	0	Hillsborough	3652	43.1141	-71.8992	330
+	0	Hillsborough	477	45.91985	-64.65516	313
+	0	Hillsborough	2451	-43.56257	172.67371	311
+	0	Hillsborough	1046	12.48292	-61.45597	300
+	1	Helena	3617	33.29622	-86.8436	426
+	1	Hillsboro	3627	39.20229	-83.61159	382
+	1	Hillsboro	3633	39.16128	-89.4954	376
+	1	Hillsboro	3634	38.23228	-90.5629	349
+	1	Hillsboro	3647	43.6522	-90.34402	316
+	1	Pleasanton	3623	38.17781	-94.71135	307
+	1	Hillsboro	3635	32.45931	-89.51146	306
+hillsborough cdp	1	Hillsborough	3652	43.1141	-71.8992	330
+hillsborough park	0	Hillsborough Park	472	46.26695	-63.10648	278
+hillsbury	1	Hillsboro	3627	39.20229	-83.61159	382
+hillscheid	0	Hillscheid	749	50.40639	7.69861	343
+hillsdale	0	Hillsdale	3637	41.0026	-74.04042	402
+	0	Hillsdale	3644	41.92005	-84.63051	391
+	0	Hillsdale	473	50.42004	-104.60888	353
+	0	Hillsdale	155	-33.95151	151.22784	343
+	0	Hillsdale	3634	38.68338	-90.284	318
+	1	Barry Farms	3631	38.86	-76.999	362
+hillshaven	0	Hillshaven	3841	-26.36447	27.65808	349
+hillside	0	Hillside	3637	40.70121	-74.23015	435
+	0	Hillside	3645	40.70788	-73.7868	409
+	0	Hillside	156	-37.69047	144.74172	394
+	0	Hillside	3633	41.87781	-87.90284	391
+	0	Hillside	1039	56.74483	-2.474	307
+	1	Thornwood	3645	41.12343	-73.77902	358
+	2	Kalaheo Hillside	3667	21.4162	-157.75255	321
+hillside lake	0	Hillside Lake	3645	41.61482	-73.79819	304
+hillside quadra	0	Hillside-Quadra	467	48.44473	-123.35598	360
+hillsides	2	Eastern Hillsides	467	49.14269	-121.82859	324
+hillsmere shores	0	Hillsmere Shores	3626	38.94011	-76.49496	346
+hillston	0	Hillston	155	-33.48266	145.53525	316
+hillsville	0	Hillsville	3619	36.76263	-80.73479	343
+hilltop lakes	0	Hilltop Lakes	3618	31.07935	-96.20385	305
+hillview	0	Hillview	3624	38.06979	-85.68551	391
+	0	Hillview	468	53.46944	-113.42639	324
+hillvue	0	Hillvue	155	-31.12756	150.90711	349
+hilly land	1	Guar Chempedak	2299	5.85846	100.45928	414
+hilmar irwin	0	Hilmar-Irwin	3656	37.40454	-120.85042	372
+hilmar irwin cdp	1	Hilmar-Irwin	3656	37.40454	-120.85042	372
+hilmessen	1	Hildesheim	754	52.15077	9.95112	501
+hilo	0	Hilo	3667	19.72991	-155.09073	464
+hilok	1	Khilok	2850	51.35876	110.46165	403
+hilongos	0	Hilongos	2546	10.37444	124.74972	387
+hiloraka	1	Chlórakas	725	34.79836	32.40653	381
+hilotongan	0	Hilotongan	2550	11.144	123.6426	347
+hilpoltstein	0	Hilpoltstein	747	49.19047	11.1906	412
+hilqiyya	2	Bet H̱ilqiyya	1333	31.79281	34.81048	315
+hilsa	0	Hilsa	1376	25.31642	85.28234	471
+hilse	1	Hilsenheim	1018	48.28761	7.56348	335
+hilsenheim	0	Hilsenheim	1018	48.28761	7.56348	335
+hiltarp	1	Hittarp	2932	56.1	12.63333	366	Helsingborg
+hiltenfingen	0	Hiltenfingen	747	48.16085	10.7175	319
+hilter	0	Hilter	754	52.13573	8.14715	401
+hilterfingen	0	Hilterfingen	540	46.73521	7.66185	359
+hilton	0	Hilton	3645	43.28812	-77.79334	377
+	0	Hilton	151	-32.06208	115.78049	329
+	0	Hilton	3847	-29.55453	30.301	325
+	0	Hilton	1038	52.27908	-0.11222	303
+	2	Carroll-South Hilton	3626	39.28579	-76.66691	280
+hilton head	0	Hilton Head	3628	32.21632	-80.75261	457
+hilton head island	0	Hilton Head Island	3628	32.19382	-80.73816	461
+	1	Hilton Head	3628	32.21632	-80.75261	457
+hilton road	1	Hilton	3847	-29.55453	30.301	325
+hiltonhead	1	Hilton Head	3628	32.21632	-80.75261	457
+hiltons head island	1	Hilton Head Island	3628	32.19382	-80.73816	461
+hiltons point	1	Dover	3652	43.19786	-70.87367	449
+hiltpoltstein	0	Hiltpoltstein	747	49.66075	11.32272	321
+hiltrica	1	Hilders	746	50.5719	10.00297	370
+hilutangan	1	Hilotongan	2550	11.144	123.6426	347
+hilvan	0	Hilvan	3486	37.58687	38.95505	423
+hilvarenbeek	0	Hilvarenbeek	2412	51.48583	5.1375	390
+hilversum	0	Hilversum	2409	52.22333	5.17639	492
+hilversumse meent	0	Hilversumse Meent	2409	52.27115	5.13729	331
+hilvertsheim	1	Hilversum	2409	52.22333	5.17639	492
+hilwa	1	Al Ḩulwah	2874	23.43902	46.7877	370
+hilwah	1	Al Ḩulwah	2874	23.43902	46.7877	370
+hilwan	1	Ḩalwān	930	29.84144	31.30084	536
+hilzingen	0	Hilzingen	748	47.76667	8.78333	392
+hima	0	Hima	3615	0.34889	30.16222	417
+	1	Khima	2794	42.65484	45.85267	100
+himaao	0	Himaao	2559	13.5448	123.3005	359
+himado	1	Himaao	2559	13.5448	123.3005	359
+himamaylan	0	Himamaylan	2547	10.09889	122.87056	507
+himango	1	Himanka	981	64.06218	23.65447	350
+himangpang	1	Gimampang	2552	8.47139	124.29667	339
+himanka	0	Himanka	981	64.06218	23.65447	350
+himara	1	Himarë	70	40.10167	19.74472	366
+himare	0	Himarë	70	40.10167	19.74472	366
+himatnagar	0	Himatnagar	1378	23.59893	72.96602	491
+himaya	0	Himaya	2547	10.4516	122.8325	352
+himberg	0	Himberg	143	48.08333	16.43333	377
+himbergen	0	Himbergen	754	53.09418	10.72909	327
+himbie	1	Inbié	575	9.21133	-2.85722	308
+hime	1	Himeji	1510	34.81667	134.7	572
+himeci	1	Himeji	1510	34.81667	134.7	572
+himedi	1	Himeji	1510	34.81667	134.7	572
+himegi	1	Himeji	1510	34.81667	134.7	572
+himeji	0	Himeji	1510	34.81667	134.7	572
+himensulan	0	Himensulan	2550	10.5967	124.2821	337
+himer	2	Oued el Himer	1895	34.44897	-1.9006	315
+himeshima	1	Minamiura	1530	33.72256	131.64696	324
+himeville	0	Himeville	3847	-29.74675	29.51361	331
+himez	1	Jemez Pueblo	3657	35.61422	-106.72832	325
+himezi	1	Himeji	1510	34.81667	134.7	572
+himezi chhi	1	Himeji	1510	34.81667	134.7	572
+himi	0	Himi	1532	36.84666	136.98355	464
+himimachi	0	Himimachi	1532	36.85609	136.9885	474
+himki	1	Khimki	2788	55.9001	37.42848	538
+himmatabad	1	Hemmatābād	1427	36.29793	58.46328	311	36.30° N 58.46° E
+himmelberg	0	Himmelberg	147	46.75667	14.03056	275
+himmelkron	0	Himmelkron	747	50.06667	11.6	355
+himmelpforten	0	Himmelpforten	754	53.61413	9.30516	368
+himmelpoorten	1	Himmelpforten	754	53.61413	9.30516	368
+himmelreich	0	Himmelreich	144	47.79	12.987	316
+himmelried	0	Himmelried	546	47.42136	7.59985	301
+himmelstadt	0	Himmelstadt	747	49.92389	9.80167	326
+himmetdede	0	Himmetdede	3474	38.91028	35.09607	100
+himmetli	0	Himmetli	3453	37.86706	36.0643	301
+himmin	0	Ḩimmīn	3271	34.90035	36.0401	100
+himmine	1	Ḩimmīn	3271	34.90035	36.0401	100
+himora	0	Himora	941	14.30427	36.60601	466
+himora 2	1	Himora	941	14.30427	36.60601	466
+himoy	1	Khima	2794	42.65484	45.85267	100
+hims	1	Homs	3274	34.72405	36.72559	589
+himsa	1	Homs	3274	34.72405	36.72559	589
+hin	1	Chinju	1678	35.19278	128.08472	549
+	2	Hua Hin	3318	12.57065	99.95876	510
+	2	Taphan Hin	3349	16.22095	100.41978	434
+	2	Nong Hin	3350	17.12356	101.85789	100
+	2	Wang Hin	3348	14.94783	104.23097	100
+hin dilijan	1	Dilijan	91	40.74037	44.86344	420
+hin goris	1	Verishen	84	39.53117	46.31829	335
+hin hlem	1	Ban Hin Laem	3319	14.63942	98.68208	313
+hin kagak	1	Old City	2669	31.77667	35.23417	426
+	1	Tāzeh Shahr	1422	38.1757	44.6921	394
+hin laem	2	Ban Hin Laem	3319	14.63942	98.68208	313
+hin terrace	2	Lok Hin Terrace	1209	22.26424	114.2412	365
+hinabuyan	1	Ginabuyan	2546	11.2383	124.4047	338
+hinadi	1	Al Hinādī	3276	35.51324	35.8744	100
+hinakallu	0	Hinakallu	1370	12.33042	76.60213	436
+hinanit	1	H̱innanit	2669	32.47999	35.17357	312
+hinapalanan	0	Hinapalanan	2552	8.64028	124.87306	343
+hinaplanan	1	Hinapalanan	2552	8.64028	124.87306	343
+hinares	1	San Diego Linares	2277	19.38628	-99.63748	347
+hinas	1	Hino	1528	35.67306	139.40028	528
+hinatuan	0	Hinatuan	2561	8.37222	126.33417	465
+hinatungan	1	Hingatungan	2546	10.584	125.1852	331
+hinboun	2	Muang Hinboun	1737	17.591	104.60388	100
+hincada	2	Ampliación la Hincada	2268	22.21528	-99.23611	327
+hincesti	0	Hînceşti	1930	46.83089	28.58999	423
+hincha	1	Hinche	1260	19.1409	-72.01194	427
+hinche	0	Hinche	1260	19.1409	-72.01194	427
+hincheshti	1	Hînceşti	1930	46.83089	28.58999	423
+hinchinbrook	0	Hinchinbrook	155	-33.91878	150.86314	375
+hinchley wood	0	Hinchley Wood	1038	51.37461	-0.33838	357
+hinckley	0	Hinckley	1038	52.5389	-1.37613	471
+	0	Hinckley	3633	41.76892	-88.64091	332
+	0	Hinckley	3649	46.01134	-92.94437	326
+hinda	0	Hinda	533	-4.61333	12.04361	358
+hindalgi	0	Hindalgi	1370	15.87495	74.47205	414
+hindane	1	Ālbū Kamāl	3268	34.45226	40.91854	476
+hindang	0	Hindang	2546	10.43417	124.72917	361
+hindarkh	0	Hindarkh	189	40.06753	47.20582	399
+hindarx	1	Hindarkh	189	40.06753	47.20582	399
+hindas	0	Hindås	2935	57.70338	12.44657	346
+hindaun	0	Hindaun	1375	26.73411	77.03519	502
+hindaun city	1	Hindaun	1375	26.73411	77.03519	502
+hindelbank	0	Hindelbank	540	47.0427	7.54143	330
+hindenburg	1	Zabrze	2579	50.32492	18.78576	528
+	1	Kudashivka	3588	48.27176	34.0424	305
+hindhead	0	Hindhead	1038	51.11381	-0.73351	379
+hindian	1	Hendījān	1417	30.2363	49.7119	446
+hindijan	1	Hendījān	1417	30.2363	49.7119	446
+hindisheim	0	Hindisheim	1018	48.46837	7.63859	316
+hindiya	1	Al Hindīyah	1404	32.54193	44.22469	514
+	1	Saddat al Hindīyah	1408	32.71557	44.27857	455
+hindiyah	2	Al Hindīyah	1404	32.54193	44.22469	514
+	2	Saddat al Hindīyah	1408	32.71557	44.27857	455
+hindley	0	Hindley	1038	53.53333	-2.58333	440
+hindman	0	Hindman	3624	37.33593	-82.98044	288
+hindmarsh	1	Hindmarsh Island	152	-35.51014	138.86762	313
+	2	West Hindmarsh	152	-34.90794	138.56412	288
+hindmarsh island	0	Hindmarsh Island	152	-35.51014	138.86762	313
+hindon	0	Hindon	1038	51.09222	-2.12583	276
+hindoria	0	Hindoria	1377	23.90345	79.56861	420
+hinds settlement	1	Montrose	3639	41.83397	-75.87714	319	Susquehanna County
+hindse	1	Hindisheim	1018	48.46837	7.63859	316
+hindudar	1	Hendūdar	1434	33.77952	49.23115	329
+hindugeh	1	Hīdūj	1447	27.00048	62.11779	323
+hindupur	0	Hindupur	1371	13.82807	77.49143	518
+hindustan paper corporation	1	Hindustan Paper Corporation Ltd. Township	1386	24.86054	92.60081	344
+hindustan paper corporation ltd	1	Hindustan Paper Corporation Ltd. Township	1386	24.86054	92.60081	344
+hindustan paper corporation ltd township	0	Hindustan Paper Corporation Ltd. Township	1386	24.86054	92.60081	344
+hindustan paper corporation township	1	Hindustan Paper Corporation Ltd. Township	1386	24.86054	92.60081	344
+hinen	1	Biin	1677	36.14029	126.603	100
+hines	0	Hines	3665	43.56404	-119.08105	319
+hinesburg	0	Hinesburg	3654	44.32922	-73.11068	365
+hinesburgh	1	Hinesburg	3654	44.32922	-73.11068	365
+hinesville	0	Hinesville	3632	31.84688	-81.59595	452
+hing an	1	Hengfeng	635	28.41145	117.59547	100
+hing dai	1	Xingtai	627	37.06217	114.49272	590
+hing i hsien	1	Xingyi	616	25.09617	104.90639	551
+hing man estate	0	Hing Man Estate	1209	22.26682	114.2327	378
+hing ning hsien	1	Tangdong	623	26.00188	113.25379	100
+hing tung estate	0	Hing Tung Estate	1209	22.28151	114.21943	378
+hing wah estate i ii	0	Hing Wah Estate (I & II)	1209	22.26309	114.23506	416
+hing yi	1	Xingyi	616	25.09617	104.90639	551
+hingan	1	Ankang	621	32.68	109.01722	594
+	1	Xing’an	633	25.61405	110.66854	100
+hinganfu	1	Ankang	621	32.68	109.01722	594
+hinganghat	0	Hinganghāt	1369	20.54875	78.83978	501
+hinganhsien	1	Xing’an	633	25.61405	110.66854	100
+hingatungan	0	Hingatungan	2546	10.584	125.1852	331
+hingcheng	1	Xingcheng	631	40.61667	120.71667	500
+hingene	0	Hingene	255	51.10345	4.26904	370
+hinges	0	Hinges	1016	50.56674	2.6216	335
+hingham	0	Hingham	3642	42.24177	-70.88977	375
+	0	Hingham	1038	52.57969	0.98422	333
+hingho	1	Xinghe Chengguanzhen	636	40.87556	113.88389	100
+hingho hsien	1	Xinghe Chengguanzhen	636	40.87556	113.88389	100
+hinghsien	1	Weifen	620	38.48064	111.16664	100
+hinghwa	1	Putian	626	25.43944	119.01028	619
+hinghwafu	1	Putian	626	25.43944	119.01028	619
+hingi	1	Xingyi	616	25.09617	104.90639	551
+	1	Anlong	616	25.1	105.51667	494
+hingjen	1	Xingren	616	25.43333	105.23333	496
+hingjen hsien	1	Xingren	616	25.43333	105.23333	496
+hingkwo fu	1	Xingguo	625	29.92253	115.30208	100
+hingkwochow	1	Xingguo	625	29.92253	115.30208	100
+hingning	1	Tangdong	623	26.00188	113.25379	100
+hingoli	0	Hingoli	1369	19.71464	77.14238	493
+hingorja	0	Hingorja	2566	27.21088	68.41598	435
+hingosa	1	General Luna	2557	13.6866	122.1709	396
+hingoso	1	General Luna	2557	13.6866	122.1709	396
+hingshanchen	1	Hegang	638	47.34727	130.29033	587
+hingtzu	1	Nankang	635	29.44654	116.04068	100
+hingwen	1	Zhongcheng	614	28.30954	105.23075	100
+hingwenhsien	1	Zhongcheng	614	28.30954	105.23075	100
+hingyenhsien	1	Xingren	616	25.43333	105.23333	496
+hingyin	1	Xingyi	616	25.09617	104.90639	551
+hingyinhsien	1	Xingyi	616	25.09617	104.90639	551
+hinh dai	1	Xingtai	627	37.06217	114.49272	590
+hinh gjai	1	Xingtai	627	37.06217	114.49272	590
+hinigaran	0	Hinigaran	2547	10.2706	122.8507	460
+hinin	1	Biin	1677	36.14029	126.603	100
+hinis	0	Hınıs	3497	39.35766	41.69253	455
+hinjawadi	0	Hinjawadi	1369	18.59342	73.72985	406
+hinjili	1	Hinjilicut	1387	19.48166	84.74489	439
+hinjilicut	0	Hinjilicut	1387	19.48166	84.74489	439
+hinjilikatu	1	Hinjilicut	1387	19.48166	84.74489	439
+hinkal	1	Hinakallu	1370	12.33042	76.60213	436
+hinklesville	1	Welcome	3636	35.90292	-80.25699	362
+hinlayagan	1	Hinlayagan Ilaud	2550	10.03061	124.33457	345
+hinlayagan ilaud	0	Hinlayagan Ilaud	2550	10.03061	124.33457	345
+hinna	0	Hinna	2380	10.30426	11.49905	389
+hinnanit	0	H̱innanit	2669	32.47999	35.17357	312
+hinnekar	1	Henniker	3652	43.1798	-71.8223	324
+hinnerup	0	Hinnerup	770	56.7347	9.05874	394	Skive Kommune
+	0	Hinnerup	770	56.26608	10.06299	391	Favrskov Kommune
+hinnerup broby	1	Hinnerup	770	56.26608	10.06299	391	Favrskov Kommune
+hinnin biaumont	1	Hénin-Beaumont	1016	50.41359	2.96485	440
+hino	0	Hino	1528	35.67306	139.40028	528
+	0	Hino	1531	35	136.25	433
+	1	Neu	1517	35.23538	133.44658	346
+hino chhi	1	Hino	1528	35.67306	139.40028	528
+hinode	1	Hiji	1530	33.37081	131.53025	446
+	1	Iwai	1528	35.75	139.23333	423
+hinohara	1	Sasadaira	1528	35.70556	139.1425	330
+hinojal	0	Hinojal	948	39.709	-6.35567	267
+hinojales	0	Hinojales	947	38	-6.58333	100
+hinojares	0	Hinojares	947	37.71586	-2.99769	271
+hinojo	2	Pozos de Hinojo	959	40.91303	-6.41144	186
+hinojos	0	Hinojos	947	37.29173	-6.37872	359
+hinojosa	1	Hinojosas de Calatrava	951	38.61446	-4.13979	286
+	1	Hinojosa de San Vicente	951	40.10463	-4.72269	270
+hinojosa de campo	1	Hinojosa del Campo	959	41.73844	-2.09946	170
+hinojosa de duero	0	Hinojosa de Duero	959	40.98674	-6.79529	290
+hinojosa de jarque	0	Hinojosa de Jarque	956	40.69049	-0.78541	221
+hinojosa de san vicente	0	Hinojosa de San Vicente	951	40.10463	-4.72269	270
+hinojosa del campo	0	Hinojosa del Campo	959	41.73844	-2.09946	170
+hinojosa del duque	0	Hinojosa del Duque	947	38.50057	-5.14651	388
+hinojosa del valle	0	Hinojosa del Valle	948	38.48333	-6.18333	276
+hinojosas	1	Hinojosas de Calatrava	951	38.61446	-4.13979	286
+hinojosas de calatrava	0	Hinojosas de Calatrava	951	38.61446	-4.13979	286
+hinojosos	2	Los Hinojosos	951	39.60417	-2.82572	304
+hinok	1	Dumlu	3497	40.05862	41.35654	100
+hinokage	0	Hinokage	1548	32.65	131.4	356
+hinokage cho	1	Hinokage	1548	32.65	131.4	356
+hinor	1	Heanor	1038	53.01372	-1.35383	436
+hinova	0	Hinova	2763	44.54056	22.77694	345
+hins	1	Dumlu	3497	40.05862	41.35654	100
+hinsdale	0	Hinsdale	3633	41.80086	-87.93701	425
+	0	Hinsdale	3642	42.4387	-73.12538	328
+	0	Hinsdale	3652	42.78619	-72.48648	319
+	1	Floral Park	3645	40.72371	-73.70485	420
+hinshanchen	1	Hegang	638	47.34727	130.29033	587
+hintada	1	Hinthada	2104	17.64944	95.45705	513
+hinte	0	Hinte	754	53.40652	7.19929	386
+hinterberg	0	Hinterberg	145	47.36066	15.06951	302
+hinterbruehl	0	Hinterbrühl	143	48.08611	16.24809	352
+hinterbruhl	0	Hinterbrühl	143	48.08611	16.24809	352
+hinteregg	0	Hinteregg	543	47.30736	8.68339	275
+hinterglemm	0	Hinterglemm	144	47.37685	12.59583	302
+hinterleiten	0	Hinterleiten	143	48.16513	15.96654	314
+hinterrhein	0	Hinterrhein	544	46.53333	9.2	185
+hinterrhein gr	1	Hinterrhein	544	46.53333	9.2	185
+hinterrhein i sveits	1	Hinterrhein	544	46.53333	9.2	185
+hinterschmiding	0	Hinterschmiding	747	48.82337	13.60369	341
+hintersee	0	Hintersee	144	47.7	13.28333	247
+hinterweidenthal	0	Hinterweidenthal	749	49.2	7.75	324
+hinterzarten	0	Hinterzarten	748	47.90276	8.10701	342
+hinthada	0	Hinthada	2104	17.64944	95.45705	513
+hinton	0	Hinton	468	53.40009	-117.58567	400
+	0	Hinton	1038	51.48972	-2.38472	355	South Gloucestershire
+	0	Hinton	1038	52.16798	-1.21837	354	West Northamptonshire
+	0	Hinton	3638	35.47144	-98.35562	351
+	0	Hinton	3640	37.67401	-80.88925	340
+hinton charterhouse	0	Hinton Charterhouse	1038	51.32377	-2.32841	100
+hintonburg	0	Hintonburg	469	45.40379	-75.7283	390
+hinunangan	0	Hinunangan	2546	10.39408	125.19768	100
+hinundayan	0	Hinundayan	2546	10.3523	125.2506	343
+hinvi	0	Hinvi	319	6.76667	2.16667	356
+hinvilis	1	Hinwil	543	47.29426	8.84393	405
+hinwil	0	Hinwil	543	47.29426	8.84393	405
+hinx	0	Hinx	1015	43.70184	-0.92679	308
+	2	Saint-Martin-de-Hinx	1015	43.58171	-1.2709	305
+hio	1	Hillsboro	3665	45.52289	-122.98983	501
+hioganesas	1	Höganäs	2932	56.19971	12.55795	417
+hioki	0	Hioki	1522	31.58333	130.35	100
+	1	Umeki	1522	31.66667	130.38333	467
+hioki chhi	1	Hioki	1522	31.58333	130.35	100
+hionefosas	1	Hønefoss	2426	60.16804	10.25647	414
+hiong geng	1	Hong Kong	1217	22.27832	114.17469	717
+hiorsholmas	1	Hørsholm	769	55.88098	12.50111	468
+hios	1	Chios	1129	38.36875	26.13718	438
+hiovia	1	Hjo	2935	58.30133	14.28784	379
+hipadpad	0	Hipadpad	2546	12.2855	125.2361	358
+hipasngo	0	Hipasngo	2546	10.6624	124.8085	337
+hipolito	2	San Hipólito	2272	18.94069	-97.87322	395
+	2	Monsenhor Hipólito	367	-6.99639	-41.02972	388
+	2	Santo Hipólito	378	-18.29694	-44.22306	344
+hipolito bouchard	0	Hipólito Bouchard	128	-34.72387	-63.50733	325
+hipolito chimalpa	2	San Hipólito Chimalpa	2282	19.31963	-98.25004	341
+hipolito yrigoyen	0	Hipólito Yrigoyen	134	-23.24628	-64.2763	408
+	0	Hipólito Yrigoyen	116	-27.092	-55.286	322
+hipolytusuvas	1	Hippolytushoef	2409	52.9075	4.9625	371
+hipona	0	Hipona	2547	11.4174	122.8825	338
+hiposngo	1	Hipasngo	2546	10.6624	124.8085	337
+hippach	0	Hippach	149	47.20435	11.86523	314
+hippo	1	Annaba	863	36.9	7.76667	553
+hippo diarrhytus	1	Bizerte	3426	37.27442	9.87391	514
+hippo regius	1	Annaba	863	36.9	7.76667	553
+hippolyte	2	Saint-Hippolyte	470	45.93338	-74.0159	391
+	2	Saint-Hippolyte	1027	42.78461	2.96668	331
+	2	Saint-Hippolyte	1015	45.91857	-0.89289	310
+	2	Saint-Hippolyte	1018	48.23156	7.37121	305
+	2	Saint-Hippolyte	1025	47.3188	6.81617	304
+hippolyte du fort	2	Saint-Hippolyte-du-Fort	1027	43.96562	3.85597	357
+hippolytushoef	0	Hippolytushoef	2409	52.9075	4.9625	371
+hippou aksa	1	Bizerte	3426	37.27442	9.87391	514
+hipstedt	0	Hipstedt	754	53.4811	8.97005	312
+hipusngo	1	Hipasngo	2546	10.6624	124.8085	337
+hiq	0	Ḩīq	1431	38.3828	47.581	308
+hir	1	Honiara	2879	-9.43333	159.95	505
+	2	Buna Hir	1362	34.52428	74.20296	380
+hirabad	1	Khalkhāl	1431	37.61837	48.52928	471
+hiracuka	1	Hiratsuka	1509	35.32785	139.33735	541
+hirado	0	Hirado	1549	33.36853	129.55247	449
+hirado chhi	1	Hirado	1549	33.36853	129.55247	449
+hiragi	0	Hiragi	1511	34.2706	134.13074	443
+hirai	0	Hirai	1528	35.70768	139.8425	431
+hiraicho	1	Tōyō	1528	35.6698	139.81456	441
+hiraimachi	1	Haramachi	1542	33.77037	132.78977	431
+hiraizumi	1	Tateishi	1554	38.98333	141.11667	386
+hirajo	1	Mishōhirajō	1542	32.96367	132.5661	429
+hirak	2	Al Ḩirāk	3270	32.74948	36.30582	438
+hirakata	0	Hirakata	1534	34.81352	135.64914	561
+hirakaua	1	Hirakawa	1552	40.58728	140.57107	449
+hirakawa	0	Hirakawa	1552	40.58728	140.57107	449
+hirakawa chhi	1	Hirakawa	1552	40.58728	140.57107	449
+hirakud	0	Hīrākud	1387	21.52502	83.87275	448
+hiram	0	Hiram	3632	33.87566	-84.76216	358
+	0	Hiram	3643	43.87868	-70.8034	317
+	0	Hiram	3627	41.31256	-81.14371	310
+hiram bridge	1	Hiram	3643	43.87868	-70.8034	317
+hiram center	1	Hiram	3627	41.31256	-81.14371	310
+hiram centre	1	Hiram	3627	41.31256	-81.14371	310
+hiram hamlet	1	Hiram	3627	41.31256	-81.14371	310
+hiram village	1	Hiram	3643	43.87868	-70.8034	317
+hiramandalam	0	Hiramandalam	1371	18.67085	83.95054	382
+hiran	0	Hīrān	1405	36.27634	44.4943	100
+	2	Nāḩiyat Hīrān	1405	36.27899	44.48815	100
+hiranagar	0	Hirānagar	1362	32.45493	75.27187	398
+hiranai	0	Hiranai	1552	40.92028	140.95556	403
+hiranai machi	1	Hiranai	1552	40.92028	140.95556	403
+hirano	1	Okaya	1545	36.05659	138.0451	473
+hirao	0	Hirao	1536	33.93833	132.07167	408
+	0	Hirao	1545	36.74655	138.41858	406
+hirao cho	1	Hirao	1536	33.93833	132.07167	408
+hiraoka	1	Mitsushima	1545	35.26667	137.85	307
+hirapur	0	Hirāpur	1377	21.84192	80.23997	380
+	1	Hīrāpur Hamesha	1369	21.55546	79.78581	378
+hirapur hamesha	0	Hīrāpur Hamesha	1369	21.55546	79.78581	378
+hirara	0	Hirara	1512	24.80379	125.30222	454
+hirata	1	Hiratachō	1533	35.43333	132.81667	445
+	1	Kitakata	1535	37.18981	140.58498	377	Ishikawa-gun
+hiratacho	0	Hiratachō	1533	35.43333	132.81667	445
+hirato	1	Hirado	1549	33.36853	129.55247	449
+hiratsuka	0	Hiratsuka	1509	35.32785	139.33735	541
+hiratuka	1	Hiratsuka	1509	35.32785	139.33735	541
+hiratuka chhi	1	Hiratsuka	1509	35.32785	139.33735	541
+hirau	1	Hirao	1536	33.93833	132.07167	408
+hirazyo	1	Mishōhirajō	1542	32.96367	132.5661	429
+hirbet mayser	1	Meisir	1335	32.44487	35.04158	329
+hirbetcay	1	Muratlı	3486	36.96167	40.10056	332
+hird	1	Pécs	1283	46.07617	18.22814	516
+hirdalan	1	Khirdalan	206	40.44808	49.75502	529
+hirdepur	0	Hirdepur	1377	23.82716	79.42353	391
+hire	0	Hiré	570	6.18878	-5.29463	462
+hirekerur	0	Hirekerūr	1370	14.45506	75.3952	428
+hirel	0	Hirel	1022	48.60578	-1.80184	311
+hirgis	1	Bugat	2120	49.53333	93.81667	100
+hirgis suma	1	Bugat	2120	49.53333	93.81667	100
+hirgis sumu	1	Bugat	2120	49.53333	93.81667	100
+hiribery	1	Briscous	1015	43.46028	-1.33394	334
+hiriburu	1	Saint-Pierre-d'Irube	1015	43.47392	-1.45263	377
+hirista	1	Ḩarastā	3269	33.55869	36.36515	457
+hiriv	1	Khyriv	3590	49.53464	22.85269	361
+hiriva	1	Khyriv	3590	49.53464	22.85269	361
+hiriyur	0	Hiriyūr	1370	13.94455	76.61723	475
+hiriz	1	Herīs	1420	38.24816	47.11678	402
+hirka polonka	0	Hirka Polonka	3604	50.68333	25.26667	348
+hirkanio	1	Gorgān	1424	36.8427	54.44391	539
+hirkatolu	0	Hırkatolu	3472	38.4062	33.93081	309
+hirlau	1	Hârlău	2739	47.43333	26.9	405
+hirm	0	Hirm	146	47.78652	16.4546	306
+hirma	1	Hirm	146	47.78652	16.4546	306
+hirmi	0	Hirmi	1382	21.53864	81.94025	371
+hirmil	1	El Hermel	1744	34.39417	36.38472	435
+hirna	0	Hīrna	967	9.21667	41.1	438
+hirne	0	Hirne	3587	48.06011	38.19871	315
+hirnsdorf	0	Hirnsdorf	145	47.19167	15.82868	282
+hirnycho zbahachuvalnyi kombinat	2	Pivdennyi Hirnycho-Zbahachuvalnyi Kombinat	3588	47.83981	33.343	353
+hirnyk	0	Hirnyk	3587	48.05728	37.3716	402
+	0	Hirnyk	3590	50.33148	24.19538	345
+hirnytske	0	Hirnytske	3587	48.00603	38.8314	311
+hirnytskyi	0	Hirnytskyi	3587	48.0211	37.96914	473
+hirnytskyi rayon	1	Hirnytskyi	3587	48.0211	37.96914	473
+hirobaba	0	Hirobaba	1526	36.42308	138.96974	415
+hirochi	1	Pravda	2857	46.941	142.00774	338
+hirod	1	French Rocks	1370	12.50094	76.67416	431
+hirogawa	1	Higashinaka	1508	34.01942	135.18453	383
+hirokawa	0	Hirokawa	1520	33.24293	130.55212	430
+hiromi	0	Hiromi	1516	32.83333	132.71667	365
+hirono	1	Ōno	1554	40.28533	141.62875	418
+	1	Ōyauchi	1535	37.2	140.98333	373
+hiroo	0	Hiroo	1551	42.28234	143.29765	386
+hiroo cho	1	Hiroo	1551	42.28234	143.29765	386
+hirosaki	0	Hirosaki	1552	40.59306	140.4725	523
+hirosaki chhi	1	Hirosaki	1552	40.59306	140.4725	523
+hiroshima	0	Hiroshima	1540	34.4	132.45	608
+	1	Kitahiroshima	1551	42.97583	141.56722	477
+hiroshima shi	1	Hiroshima	1540	34.4	132.45	608
+hiroshimashi	1	Hiroshima	1540	34.4	132.45	608
+hiroshu	1	Guangzhou	634	23.11667	113.25	727
+hirosima	1	Hiroshima	1540	34.4	132.45	608
+hirosimo	1	Hiroshima	1540	34.4	132.45	608
+hiroszaki	1	Hirosaki	1552	40.59306	140.4725	523
+hiroszima	1	Hiroshima	1540	34.4	132.45	608
+hiroti	1	Pravda	2857	46.941	142.00774	338
+hiroxima	1	Hiroshima	1540	34.4	132.45	608
+hiroxima guang dao shi	1	Hiroshima	1540	34.4	132.45	608
+hirrik	1	Karayün	3462	37.83493	41.11376	301
+hirrin	1	Ortaköy	3465	37.22296	40.78404	387
+hirrlingen	0	Hirrlingen	748	48.41245	8.88742	347
+hirsau	1	Hirschau	747	49.54396	11.94617	380
+hirsayd	1	Hirschaid	747	49.81789	10.98918	406
+hirschaid	0	Hirschaid	747	49.81789	10.98918	406
+hirschau	0	Hirschau	747	49.54396	11.94617	380
+hirschbach	0	Hirschbach	747	49.55	11.53333	312
+	0	Hirschbach	143	48.74329	15.12521	272
+hirschberg	0	Hirschberg	744	50.40538	11.81829	333
+	1	Jelenia Góra	2582	50.89973	15.72899	489
+	1	Doksy	741	50.56471	14.65553	370
+hirschberg an der bergstrasse	0	Hirschberg an der Bergstraße	748	49.5071	8.65693	397
+hirschberg im riesengebirge	1	Jelenia Góra	2582	50.89973	15.72899	489
+hirschberg in bohmen	1	Doksy	741	50.56471	14.65553	370
+hirschberg in schlesien	1	Jelenia Góra	2582	50.89973	15.72899	489
+hirschegg	0	Hirschegg	150	47.34813	10.17137	315
+hirschfeld	0	Hirschfeld	753	51.38333	13.61667	316
+	0	Hirschfeld	745	50.62453	12.45722	311
+	1	Szarvas	1269	46.86667	20.55	426
+	1	Sarvaš	1248	45.52722	18.8375	322
+hirschfelde	0	Hirschfelde	745	50.94437	14.8851	360
+hirschhorn	0	Hirschhorn	746	49.44566	8.89594	357
+hirseni	1	Hârşeni	2743	45.75	25.01667	334
+hirsesti	1	Hârseşti	2761	44.53333	24.78333	345
+hirsingen	1	Hirsingue	1018	47.58768	7.25299	334
+hirsingue	0	Hirsingue	1018	47.58768	7.25299	334
+hirsivka	0	Hirsivka	3593	46.64036	35.39459	312
+hirske	0	Hirske	3597	48.74046	38.49596	397
+hirslanden	1	Zürich (Kreis 7) / Hirslanden	543	47.3624	8.56755	353
+hirson	0	Hirson	1016	49.92262	4.08259	405
+hirsova	1	Hârşova	2760	44.68555	27.95009	400
+hirtenberg	0	Hirtenberg	143	47.93095	16.17908	341
+hirtiesti	1	Hârtieşti	2761	45.11667	25.1	369
+hirtoape	1	Hârtoape	2739	47.32164	26.72459	312
+hirtop	1	Hârtop	2734	47.49	26.37226	331
+hirtshals	0	Hirtshals	766	57.58812	9.95922	372
+hirtzbach	0	Hirtzbach	1018	47.59839	7.22222	310
+hirtzfelden	0	Hirtzfelden	1018	47.91131	7.4461	302
+hiruharama	1	Jerusalem	1332	31.76904	35.21633	599
+	1	Jerusalem	2455	-39.55	175.06667	307
+hirvas	1	Girvas	2820	62.47962	33.68482	320
+hirvensalmi	0	Hirvensalmi	991	61.63333	26.8	331
+hirwain	1	Hirwaun	1037	51.73917	-3.51028	386
+hirwaun	0	Hirwaun	1037	51.73917	-3.51028	386
+hirzenbach	1	Zürich (Kreis 12) / Hirzenbach	543	47.40187	8.58633	375
+hirzenhain	0	Hirzenhain	746	50.391	9.134	348
+hirzfelden	1	Hirtzfelden	1018	47.91131	7.4461	302
+hisai	1	Hisai-motomachi	1529	34.66667	136.46667	432
+hisai motomachi	0	Hisai-motomachi	1529	34.66667	136.46667	432
+hisamabad	1	Ḩesāmābād	1433	34.73823	48.00684	331
+hisar	0	Hisar	1372	29.15394	75.72294	549
+	0	Hisar	3462	37.60108	41.22819	334
+	1	Hisarya	276	42.5	24.7	390
+	1	Domaniç	3480	39.80194	29.60918	370
+	1	Anadoluhisarı	3503	41.08737	29.07094	312
+	2	Aşağı Hisar	3450	36.78238	31.44805	365
+	2	Demir Hisar	2050	41.22029	21.20405	336
+	2	Pul-e Ḩişār	46	35.61794	69.47134	100
+hisar kjuselere	1	Hisarya	276	42.5	24.7	390
+hisarcik	0	Hisarcık	3480	39.25057	29.23116	100
+hisarkoey	1	Hisar	3462	37.60108	41.22819	334
+hisarkosk	1	Elifköy	3468	37.37792	37.88104	360
+hisarkoy	1	Domaniç	3480	39.80194	29.60918	370
+	1	Hisar	3462	37.60108	41.22819	334
+hisaronu	1	Filyos	3504	41.55383	32.02389	100
+hisaroso	1	Filyos	3504	41.55383	32.02389	100
+hisarya	0	Hisarya	276	42.5	24.7	390
+hisayama	1	Yamada	1520	33.66322	130.488	396
+hisban	0	Ḩisbān	1499	31.79819	35.80986	100
+hisde	1	Ydes	1020	45.34722	2.43727	330
+hiseti	0	Hiseti	233	44.76111	17.17944	340
+hish	0	Ḩīsh	3275	35.54793	36.64356	100
+hishan	1	Hīchān	1447	26.3512	60.0746	346
+hishen	1	Hashatjīn	1431	37.36885	48.32155	376
+hishig ondor	1	Maanĭt	2132	48.29667	103.42556	100
+hishis	1	Gözpınar	3490	37.97717	41.45761	355
+hisiyah	1	Ḩisyā’	3274	34.41197	36.75867	100
+hiska	1	Al Diwaniyah	1415	31.99289	44.92552	550
+hisn	2	Dibba Al-Hisn	9	25.61955	56.27291	442
+	2	Fam El Hisn	1901	29.01889	-8.89111	384
+	2	Al Ḩişn	1496	32.48454	35.88406	100
+hisn abd allah	1	Bayḩān	3818	14.80067	45.71889	100
+hisn al abr	1	Al ‘Abr	3803	16.1377	47.23545	100
+hisn bani sad	0	Ḩişn Banī Sa‘d	3820	16.27293	44.47728	100
+hisn bin sad	1	Ḩişn Banī Sa‘d	3820	16.27293	44.47728	100
+hisn diba	1	Dibba Al-Hisn	9	25.61955	56.27291	442
+hisnumansur	1	Adıyaman	3455	37.76441	38.27629	546
+hisor	0	Hisor	3393	38.52504	68.55124	438
+hispalis	1	Sevilla	947	37.38283	-5.97317	584
+hispania	0	Hispania	644	5.79925	-75.90718	339
+hispanoamerica	0	Hispanoamérica	963	40.45537	-3.67711	420
+hispanurbo	1	Spanish Town	1487	17.99107	-76.95742	516
+hispin	0	H̱ispin	1331	32.84517	35.79261	331
+hissar	1	Hisar	1372	29.15394	75.72294	549
+	1	Hisarya	276	42.5	24.7	390
+histel	1	Gistel	255	51.15612	2.96387	405
+histon	0	Histon	1038	52.25166	0.10643	388
+historic downtown	0	Historic Downtown	467	49.05141	-122.29335	370
+historical	2	Pope Air Force Base (historical)	3636	35.17128	-79.01042	389
+	2	Alton North (historical)	3618	26.29535	-98.30446	374
+	2	Estates of Fort Lauderdale (historical)	3621	26.0522	-80.17939	326
+	2	Taft Southwest (historical)	3618	27.97391	-97.40305	317
+historico	2	Centro Histórico	704	14.89544	-24.49911	318
+historico de barajas	2	Casco Histórico de Barajas	963	40.4747	-3.57898	357
+historico de vallecas	2	Casco Histórico de Vallecas	963	40.34852	-3.61621	431
+historico de vicalvaro	2	Casco Histórico de Vicálvaro	963	40.39241	-3.57015	425
+historisch centrum van riga	1	Vecrīga	1852	56.94966	24.10418	333
+histria	1	Istria	2760	44.56667	28.71667	342
+hisua	0	Hisua	1376	24.8336	85.41729	451
+hisya	0	Ḩisyā’	3274	34.41197	36.75867	100
+hisyah	1	Ḩisyā’	3274	34.41197	36.75867	100
+hit	0	Hīt	1409	33.63664	42.82768	450
+hita	0	Hita	1530	33.3213	130.94098	481
+	0	Hita	951	40.82149	-3.0454	249
+hita chhi	1	Hita	1530	33.3213	130.94098	481
+hitachi	0	Hitachi	1521	36.6	140.65	524
+hitachi naka	0	Hitachi-Naka	1521	36.39659	140.53479	519
+hitachi ota	0	Hitachi-ota	1521	36.5513	140.52821	469
+hitachiomiya	0	Hitachiomiya	1521	36.56447	140.40269	459
+hitaddu	1	Hithadhoo	2245	-0.6	73.08333	400
+hitagum	1	Gitagum	2552	8.59667	124.40639	350
+hitaihsien	1	Yucheng	622	34.92889	116.46528	480	Jining Shi
+hitam	2	Ayer Hitam	2303	1.915	103.1808	383
+	2	Bukit Kayu Hitam	2299	6.51668	100.41893	370
+	2	Batu Hitam	2305	5.38961	100.23262	355
+hitati chhi	1	Hitachi	1521	36.6	140.65	524
+hitchcock	0	Hitchcock	3618	29.34829	-95.01604	388
+hitchin	0	Hitchin	1038	51.94924	-0.28496	455
+hithada	1	Hinthada	2104	17.64944	95.45705	513
+hithadhoo	0	Hithadhoo	2245	-0.6	73.08333	400
+hithaura	1	Hetauda	2439	27.42839	85.03219	529
+hither place	1	Windham	3641	41.69982	-72.15702	436
+hitia	1	Hitiaa	2523	-17.6	-149.3	326
+hitiaa	0	Hitiaa	2523	-17.6	-149.3	326
+hitmi	2	Al Hitmī	2724	25.28488	51.54612	362
+	2	Farīq al Hitmī	2724	25.28631	51.53261	362
+hitokawame	0	Hitokawame	1552	40.63593	141.4448	439
+hitoto	0	Hitoto	1541	36.98583	136.9033	422
+hitoyoshi	0	Hitoyoshi	1515	32.21667	130.75	458
+hitoyosi	1	Hitoyoshi	1515	32.21667	130.75	458
+hitoyosi chhi	1	Hitoyoshi	1515	32.21667	130.75	458
+hitrino	2	Gara Hitrino	282	43.43333	26.91667	312
+hittarp	0	Hittarp	2932	56.1	12.63333	366	Helsingborg
+	0	Hittarp	2932	56.28333	14.11667	359	Östra Göinge Kommun
+hittau	1	Hüttau	144	47.4161	13.30775	262
+hittim	2	Kfar H̱ittim	1331	32.8001	35.50301	308
+hittin	1	Kfar H̱ittim	1331	32.8001	35.50301	308
+hittisau	0	Hittisau	150	47.45781	9.95962	321
+hittnau	1	Hittnau / Hittnau (Dorf)	543	47.36334	8.82418	288
+hittnau dorf	1	Hittnau / Hittnau (Dorf)	543	47.36334	8.82418	288
+hittnau hittnau dorf	0	Hittnau / Hittnau (Dorf)	543	47.36334	8.82418	288
+hitura	1	Hetauda	2439	27.42839	85.03219	529
+hitzacker	0	Hitzacker	754	53.15254	11.04418	371
+hitzendorf	0	Hitzendorf	145	47.03333	15.3	303
+hitzhusen	0	Hitzhusen	756	53.92397	9.85262	309
+hitzkirch	0	Hitzkirch	548	47.22403	8.26425	334
+hiu su tun	1	Houston	3618	29.76328	-95.36327	636
+hiuari	1	Ihuari	2507	-11.18917	-76.95139	264
+hiudiksvalis	1	Hudiksvall	2947	61.72744	17.10558	421
+hiukkavaara	0	Hiukkavaara	981	65.012	25.595	319
+hiung hsien	1	Xiongzhou	627	38.99159	116.10053	100
+hiunghsien	1	Xiongzhou	627	38.99159	116.10053	100
+hiurtas	1	Hürth	751	50.87079	6.86761	474
+hiustonas	1	Houston	3618	29.76328	-95.36327	636
+hiustoni	1	Houston	3618	29.76328	-95.36327	636
+hiv	0	Hīv	1430	36.0315	50.64704	394
+hiva	1	Xiva	3699	41.38555	60.36408	506
+hivali	1	Khīvalī	1424	37.072	54.70578	309
+hivris	1	Bölükyazı	3498	38.32748	42.17448	285
+hiwasa	1	Hiwasaura	1527	33.73255	134.53743	379
+hiwasaura	0	Hiwasaura	1527	33.73255	134.53743	379
+hiwassee	1	Hiawassee	3632	34.94926	-83.75739	296
+hix town	1	Villa Rica	3632	33.73205	-84.91911	417
+hixtown	1	Villa Rica	3632	33.73205	-84.91911	417
+hiyamin	1	Xiamen	626	24.47979	118.08187	666
+hiyar	2	Sha'biyyat Al Hiyar	11	24.58242	55.7467	358
+hiywet	2	Hāgere Hiywet	967	8.98333	37.85	500
+hizan	0	Hizan	3498	38.22498	42.4183	419
+	1	Meydankapı	3486	36.78278	39.15833	322
+hizao	1	Nizao	803	18.24697	-70.21053	382
+hizi	1	Hiji	1530	33.37081	131.53025	446
+	1	Khizi	205	40.90847	49.07481	321
+hizinhasan	1	Çavuşköy	3450	36.33194	30.43139	342
+hizma	0	Ḩizmā	2669	31.83337	35.26315	377
+hizmah	1	Ḩizmā	2669	31.83337	35.26315	377
+hizume	0	Hizume	1554	39.55	141.16667	451
+hizumeskinden	1	Hizume	1554	39.55	141.16667	451
+hiፓ eni	1	Hpa-An	2115	16.88953	97.63482	470
+hjaernarp	0	Hjärnarp	2932	56.31667	12.91667	304
+hjaerup	0	Hjärup	2932	55.6688	13.13931	368
+hjallerup	0	Hjallerup	766	57.16466	10.14571	365
+hjarnarp	0	Hjärnarp	2932	56.31667	12.91667	304
+hjarup	0	Hjärup	2932	55.6688	13.13931	368
+hjb	1	Hejing	611	42.31069	86.39103	467
+hjellset	1	Hjelset	2423	62.7805	7.49277	300
+hjelmelandsvagen	0	Hjelmelandsvågen	2425	59.23692	6.17907	100
+hjelset	0	Hjelset	2423	62.7805	7.49277	300
+hjerpen	1	Järpen	2946	63.3462	13.46572	319
+hjj	1	Huaihua	623	27.56337	110.00404	574
+	1	Zhijiang	623	27.45814	109.6592	100
+hjo	0	Hjo	2935	58.30133	14.28784	379
+hjoerring	1	Hjørring	766	57.46417	9.98229	441
+hjordkaer	0	Hjordkær	768	55.02658	9.30509	321
+hjorring	0	Hjørring	766	57.46417	9.98229	441
+hjortshoj	0	Hjortshøj	770	56.24811	10.26533	355
+hjr	1	Khajuraho Group of Monuments	1377	24.84809	79.93351	441
+hjt	1	Khujirt	2133	46.89704	102.76903	100
+hjulvik	1	Hjuvik	2935	57.70167	11.71639	358
+hjuston	1	Houston	3618	29.76328	-95.36327	636
+hjustona	1	Houston	3618	29.76328	-95.36327	636
+hjuvik	0	Hjuvik	2935	57.70167	11.71639	358
+hjہ	1	Ḩajjah	3813	15.69425	43.60582	464
+hk	1	Hong Kong	1217	22.27832	114.17469	717
+hkamti	1	Putao	2113	27.35264	97.40038	400
+hkamti patau	1	Putao	2113	27.35264	97.40038	400
+hkayangyi	1	Kha Yan Gyi	2102	16.82455	96.00412	309
+hkayanwa	1	Kha Yan Wa	2102	16.83967	96.00206	326
+hkd	1	Hakodate	1551	41.77583	140.73667	544
+hkg	1	Hong Kong	1217	22.27832	114.17469	717
+hkk	1	Hokitika	2461	-42.71667	170.96667	353
+hkp	1	Kā‘anapali	3667	20.92881	-156.69422	302
+hkt	1	Phuket	3317	7.89059	98.3981	490
+hkv	1	Haskovo	292	41.93415	25.55557	481
+hkwmt nad ly	1	Ḩukūmat-e Nād ‘Alī	29	31.64286	64.23982	100
+hkwmt nadly	1	Ḩukūmat-e Nād ‘Alī	29	31.64286	64.23982	100
+hkwmt ے shnkayy	1	Ḩukūmat-e Shīnkaī	36	31.98303	67.33558	100
+hkwmty dہnہ yہ ghwry	1	Ḩukūmatī Dahanah-ye Ghōrī	46	35.90617	68.48869	352
+hkwmty zrh	1	Ḩukūmatī Azrah	47	34.17355	69.64573	410
+hkwmty zrہ	1	Ḩukūmatī Azrah	47	34.17355	69.64573	410
+hky	1	Hickory	3636	35.73319	-81.3412	461
+hlabisa	0	Hlabisa	3847	-28.14519	31.87719	347
+hladkivka	0	Hladkivka	3587	48.03556	37.81009	432
+	0	Hladkivka	3610	46.41114	32.6405	347
+hladkivshchyna	0	Hladkivshchyna	3594	49.76827	31.74153	303
+hladkovychi	0	Hladkovychi	3605	51.33524	28.89431	100
+hlaing hmi	2	Ta Hlaing Hmi	2102	17.12677	95.7976	360
+hlaing thar yar	1	Hlaingthaya	2102	16.85	96.06667	584
+hlaing tharyar	1	Hlaingthaya	2102	16.85	96.06667	584
+hlaingthaya	0	Hlaingthaya	2102	16.85	96.06667	584
+hlalanathi	0	Hlalanathi	3847	-27.49124	32.18304	311
+hlanganani	0	Hlanganani	3846	-24.95911	31.17025	433
+hlapesti	0	Hlăpești	2755	47.03817	26.59842	303
+hlathikhulu	0	Hlathikhulu	3282	-26.97991	31.32569	344
+hlatikulu	1	Hlathikhulu	3282	-26.97991	31.32569	344
+hlaupetin	1	Hloubětín	737	50.10621	14.53723	415
+hlavani	0	Hlavani	3591	45.84468	29.19499	340
+hlavekisa	0	Hlavekisa	3846	-24.62923	31.38002	341
+hlaw kar	0	Hlaw Kar	2102	17.00039	96.07009	415
+hlawani	1	Hlavani	3591	45.84468	29.19499	340
+hlawga	1	Hlaw Kar	2102	17.00039	96.07009	415
+hlay chaung pa	2	Shwe Hlay Chaung Pa	2102	16.66652	96.14558	315
+hlb	1	Batesville	3622	39.30005	-85.22218	382
+hlc	1	Hill City	3623	39.36473	-99.84206	317
+hld	1	Hailar	636	49.2	119.7	532
+hle	1	Jamestown	2959	-15.92488	-5.71816	311
+	2	Ta Ge Hle	2102	16.7461	95.9877	356
+hle gyaung	2	Shwe Hle Gyaung	2102	16.66135	95.86095	368
+hle seik	0	Hle Seik	2102	17.24385	95.88166	333
+hlebine	0	Hlebine	1247	46.15694	16.96278	303
+hledan	0	Hledan	2102	16.82646	96.13016	364
+hledsebe	2	Velká Hleďsebe	735	49.96151	12.66763	334
+hlef	1	Chlef	831	36.16525	1.33452	525
+hlegu	0	Hlegu	2102	17.09567	96.22056	459
+hleiuvatka	0	Hleiuvatka	3588	48.04743	33.43337	100
+hlengesha	0	Hlengesha	3846	-25.74932	31.54034	360
+hleo	2	Ea H'Leo	3762	13.19925	108.19387	404
+hleri	1	Leer	754	53.23157	7.461	453
+hlevakha	0	Hlevakha	3606	50.2743	30.32531	394
+hleyuvatka	1	Hleiuvatka	3588	48.04743	33.43337	100
+hlezeik	1	Hle Seik	2102	17.24385	95.88166	333
+hlf	1	Hultsfred	2937	57.48815	15.84357	374
+hlg	1	Wheeling	3640	40.06396	-80.72091	444
+hlh	1	Ulanhot	636	46.08333	122.08333	542
+hlhwl	1	Holhol	764	11.31028	42.92944	359
+hli	1	Hollister	3656	36.85245	-121.4016	457
+hlibodarske	1	Khlibodarske	3591	46.48455	30.59374	341
+hlidbeki	1	Lübbecke	751	52.30699	8.61423	443
+hlinik	1	Limbach	3181	48.2897	17.22344	339
+hlinita	1	Hlynytsya	3609	48.33406	25.70507	322
+hlinsko	0	Hlinsko	743	49.76213	15.90756	398
+hlinsko v cechach	1	Hlinsko	743	49.76213	15.90756	398
+hlipiceni	0	Hlipiceni	2740	47.6	27.15	358
+hliunon	1	Lünen	751	51.61634	7.52872	496
+hlj	1	Zhaodong	638	46.05223	125.9552	519
+hlm	1	Holland	3644	42.78752	-86.10893	453
+hlmy	1	Halmaj	1271	48.25	21	327
+hln	1	Helena	3664	46.59271	-112.03611	451
+hlobane	0	Hlobane	3847	-27.71656	31.00112	365
+hlobyne	0	Hlobyne	3595	49.37894	33.27555	397
+hlodosy	0	Hlodosy	3600	48.4586	31.32114	344
+hloechiv	1	Hlukhiv	3589	51.67982	33.91682	450
+hlohlolwane	0	Hlohlolwane	3844	-28.91588	27.56957	432
+hlohov	1	Głogów	2582	51.66361	16.0845	482
+hlohovec	0	Hlohovec	3177	48.43174	17.8031	430
+	0	Hlohovec	734	48.77399	16.7623	313
+hlohow	1	Głogów	2582	51.66361	16.0845	482
+hlomac	1	Lommatzsch	745	51.19537	13.30917	378
+hlomkao	1	Lom Kao	3368	16.88614	101.22894	100
+hlomsak	1	Lom Sak	3368	16.77983	101.24225	424
+hloraka	1	Chlórakas	725	34.79836	32.40653	381
+hlotse	0	Hlotse	1800	-28.87185	28.04501	464
+hloubetin	0	Hloubětín	737	50.10621	14.53723	415
+hloukhiv	1	Hlukhiv	3589	51.67982	33.91682	450
+hloukhivtsi	1	Hlukhivtsi	3592	49.77149	28.72976	352
+hlozany	1	Gložan	2776	45.27954	19.56838	340
+hls	1	St Helens	157	-41.32028	148.23889	331
+hlsy	1	Halászi	1287	47.8893	17.32615	352
+hlt	1	Hamilton	156	-37.74425	142.02202	402
+hluang	1	Nakhon Luang	3373	14.46335	100.60876	418
+	1	Chom Thong	3322	18.41742	98.67428	410
+	1	Ban Luang	3369	18.84969	100.43725	100
+hlubcice	1	Głubczyce	2586	50.20086	17.82858	414
+hlubocepy	0	Hlubočepy	737	50.04364	14.40162	407
+hlubocky	0	Hlubočky	732	49.61783	17.39436	362
+hluboka nad vltavou	0	Hluboká nad Vltavou	736	49.05225	14.43427	376
+hluchiv	1	Hlukhiv	3589	51.67982	33.91682	450
+hluchivas	1	Hlukhiv	3589	51.67982	33.91682	450
+hluchiw	1	Hlukhiv	3589	51.67982	33.91682	450
+hlucholazy	1	Głuchołazy	2586	50.31505	17.38355	418
+hluchow	1	Glauchau	745	50.81987	12.54493	433
+hlucin	0	Hlučín	742	49.89795	18.19196	412
+hlucina	1	Hlučín	742	49.89795	18.19196	412
+hluck	1	Hluk	733	48.98805	17.52744	363
+hluhiv	1	Hlukhiv	3589	51.67982	33.91682	450
+hluhiva	1	Hlukhiv	3589	51.67982	33.91682	450
+hluhluwe	0	Hluhluwe	3847	-28.01895	32.26762	366
+hlujiv	1	Hlukhiv	3589	51.67982	33.91682	450
+hluk	0	Hluk	733	48.98805	17.52744	363
+hluka	1	Hluk	733	48.98805	17.52744	363
+hlukhiv	0	Hlukhiv	3589	51.67982	33.91682	450
+hlukhivtsi	0	Hlukhivtsi	3592	49.77149	28.72976	352
+hlusha	0	Hlusha	458	53.0868	28.8567	315
+	2	Velyka Hlusha	3604	51.81586	25.0517	321
+	2	Mala Hlusha	3604	51.79455	24.98659	319
+hlusk	1	Glusk	458	52.90197	28.68308	389
+hlusovice	0	Hlušovice	732	49.63809	17.27739	304
+hluti	0	Hluti	3282	-27.221	31.58685	383
+hluvukani	0	Hluvukani	3845	-24.64528	31.34103	398
+hlw	1	Hluhluwe	3847	-28.01895	32.26762	366
+hly	1	Holyhead	1037	53.30621	-4.63211	406
+hlybochok	0	Hlybochok	3594	48.86686	30.79897	100
+hlybochytsia	1	Hlybochytsya	3605	50.27985	28.77789	344
+hlybochytsya	0	Hlybochytsya	3605	50.27985	28.77789	344
+hlyboka	0	Hlyboka	3609	48.08756	25.9284	397
+hlybokaje	1	Hlybokaye	459	55.13933	27.69143	425
+hlybokaye	0	Hlybokaye	459	55.13933	27.69143	425
+hlyboke	0	Hlyboke	3591	45.73036	29.60853	309
+hlybokyi potik	0	Hlybokyi Potik	3599	48.05774	23.89592	374
+hlybokyy potik	1	Hlybokyi Potik	3599	48.05774	23.89592	374
+hlyniany	1	Hlynyany	3590	49.82389	24.51389	353
+hlynne	0	Hlynne	3602	51.52638	27.41285	351
+hlynsk	0	Hlyns'k	3590	50.06033	23.89956	323
+	0	Hlynsk	3600	48.95484	32.90101	322
+hlynyany	0	Hlynyany	3590	49.82389	24.51389	353
+hlynytsia	1	Hlynytsya	3609	48.33406	25.70507	322
+hlynytsya	0	Hlynytsya	3609	48.33406	25.70507	322
+hlz	1	Hamilton	2453	-37.78333	175.28333	528
+hlە	1	Al Hillah	1408	32.46367	44.41963	566
+hma	1	Khanty-Mansiysk	2841	61.00187	69.02728	501
+hmam	1	H̱amam	1331	32.83005	35.4901	325
+hman pin	0	Hman Pin	2105	26.02203	95.75618	342
+hmar pouok	1	Thma Puok	1620	13.93987	103.05307	100
+hmas cerberus	0	Hmas Cerberus	156	-38.36491	145.20038	281
+hmaw bi	0	Hmaw Bi	2107	16.63557	97.61526	441
+hmaw daw	0	Hmaw Daw	2102	16.48484	95.89326	334
+hmaw taw	1	Hmaw Daw	2102	16.48484	95.89326	334
+hmawbi	0	Hmawbi	2102	17.10311	96.03615	100
+	1	Hmaw Bi	2107	16.63557	97.61526	441
+hmawbiywathit	1	Hmaw Bi	2107	16.63557	97.61526	441
+hmawdaw	1	Hmaw Daw	2102	16.48484	95.89326	334
+hmb	1	Sohag	913	26.55695	31.69478	543
+hme	1	Hassi Messaoud	848	31.68041	6.07286	465
+hmeljnicki	1	Khmelnytskyi	3603	49.41835	26.97936	544
+hmelnika	1	Chmielnik	2575	50.6144	20.75206	360
+hmi	1	Hami	611	42.83393	93.50601	539
+	2	Ta Hlaing Hmi	2102	17.12677	95.7976	360
+hmj	1	Khmelnytskyi	3603	49.41835	26.97936	544
+hmo	1	Hermosillo	2287	29.08874	-110.96677	591
+hmr	1	Hamar	2424	60.7945	11.06798	447
+	1	Helemano	3667	21.53602	-158.01894	341
+hms brecon	1	Brecon	1037	51.94612	-3.38887	392
+hmt	1	Hemet	3656	33.74761	-116.97307	492
+hmt pinjore	0	HMT Pinjore	1372	30.78477	76.90924	359
+hmut	2	Sar Taing Hmut	2102	16.5366	96.24952	309
+hmx	1	Huma	638	51.72711	126.65114	100
+hmy	1	Seosan	1677	36.78167	126.45222	487
+hmz	1	Mengzi	610	23.36779	103.38212	577
+hna	1	Hanamaki	1554	39.38333	141.11667	498
+hnaberd	0	Hnaberd	90	40.63721	44.14058	333
+hnahthial	0	Hnahthial	1390	22.96611	92.92966	386
+	0	Hnahthial	1390	22.91	92.76	100	Lunglei
+hnb	1	Huntingburg	3622	38.29894	-86.955	378
+hnchemtsn	1	Saint Maries	3661	47.31435	-116.56267	338
+hnchlaqhemn	1	Colfax	3663	46.88017	-117.36435	346
+hnd	1	Haneda	1528	35.54913	139.7456	387
+hne kone	2	Ohn Hne Kone	2102	17.10699	96.2563	367
+	2	Pein Hne Kone	2102	16.63814	96.03009	337
+hnee	2	Kwa Hnee	2102	16.55095	96.38163	334
+hnevotin	0	Hněvotín	732	49.57205	17.17954	328
+hnezdno	1	Gniezno	2584	52.53481	17.58259	485
+hng	1	Qabqa	612	36.28139	100.61306	467
+hng qng	1	Hong Kong	1217	22.27832	114.17469	717
+hnget aw san	0	Hnget Aw San	2102	16.56136	95.96894	319
+hnget gyi daung	0	Hnget Gyi Daung	2102	16.39862	96.19162	308
+hnget pyaw san	0	Hnget Pyaw San	2102	16.64832	95.94578	326
+hnget yawng	0	Hnget Yawng	2108	21.99761	98.78175	325
+hngetkyidaung	1	Hnget Gyi Daung	2102	16.39862	96.19162	308
+hnggww	1	Hangzhou	629	30.29365	120.16142	708
+hnidin	1	Hnidyn	3606	50.32571	30.71474	373
+hnidyn	0	Hnidyn	3606	50.32571	30.71474	373
+hnilcom	2	Mníšek nad Hnilcom	3175	48.80409	20.80476	327
+hnit pin	2	Htein Hnit Pin	2102	16.96716	95.99132	373
+hnivan	0	Hnivan	3592	49.0939	28.33785	409
+hnizdychiv	0	Hnizdychiv	3590	49.33806	24.10664	360
+hnizdychne	0	Hnizdychne	3596	49.80708	25.64503	306
+hnizdychno	1	Hnizdychne	3596	49.80708	25.64503	306
+hnjuc geg	1	Dumlu	3497	40.05862	41.35654	100
+hnl	1	Honolulu	3667	21.30694	-157.85833	555
+	1	Joint Base Pearl Harbor Hickam	3667	21.34906	-157.94713	463
+hnm	1	Hana	3667	20.75806	-155.99028	310
+hnmesuuli	1	Missoula	3664	46.87215	-113.994	485
+hno	1	Herceg Novi	1962	42.45306	18.5375	429
+hnohng chohk	1	Nong Chok	3357	13.85585	100.86216	520
+hnohng don	1	Nong Don	3367	14.68449	100.70944	100
+hnohng ga	1	Nong Khae	3367	14.34046	100.86693	461
+hnohnggai	1	Nong Khai	3358	17.87847	102.742	480
+hnohngkhayang	1	Nong Kha Yang	3333	15.364	99.92939	100
+hnohngshang	1	Nong Chang	3333	15.39147	99.84147	100
+hnojnik	0	Hnojník	742	49.6825	18.54143	318
+hnongchok	1	Nong Chok	3357	13.85585	100.86216	520
+hns	1	Haines	3662	59.23595	-135.44533	324
+hntachqn	1	Plummer	3661	47.33518	-116.88851	301
+hnusta	0	Hnúšťa	3176	48.57257	19.95395	382
+hnustja	1	Hnúšťa	3176	48.57257	19.95395	382
+hnxngkhaem	1	Nong Khaem	3357	13.70594	100.34918	518
+hny	1	Hengyang	623	26.88946	112.61888	603
+hnylyakove	1	Dachne	3591	46.58226	30.54747	393
+hnіdyn	1	Hnidyn	3606	50.32571	30.71474	373
+ho	0	Ho	1089	6.60084	0.4713	512
+	0	Hồ	3758	21.06308	106.0857	100
+	1	Babu	633	24.41667	111.51667	482	24.42° N 111.52° E
+	1	Liyang	617	31.71772	118.35731	100
+ho chang	1	Hezhang	616	27.12222	104.72389	100
+ho chang hsien	1	Hezhang	616	27.12222	104.72389	100
+ho chen	1	Ninghe	630	39.46194	117.7625	357
+ho cheng	1	Qarasu	611	44.20276	80.41639	485
+	1	Hezheng Chengguanzhen	613	35.42999	103.35725	100
+ho cheng chen	1	Qarasu	611	44.20276	80.41639	485
+ho cheng hsien	1	Qarasu	611	44.20276	80.41639	485
+	1	Hezheng Chengguanzhen	613	35.42999	103.35725	100
+ho chi minh	1	Ho Chi Minh City	3746	10.82302	106.62965	715
+ho chi minh borg	1	Ho Chi Minh City	3746	10.82302	106.62965	715
+ho chi minh byen	1	Ho Chi Minh City	3746	10.82302	106.62965	715
+ho chi minh city	0	Ho Chi Minh City	3746	10.82302	106.62965	715
+ho chi minh staden	1	Ho Chi Minh City	3746	10.82302	106.62965	715
+ho chi minh stadt	1	Ho Chi Minh City	3746	10.82302	106.62965	715
+ho chi minh ville	1	Ho Chi Minh City	3746	10.82302	106.62965	715
+ho chi minhin kaupunki	1	Ho Chi Minh City	3746	10.82302	106.62965	715
+ho chi minhstad	1	Ho Chi Minh City	3746	10.82302	106.62965	715
+ho chia chuan	1	Baiyin	613	36.54696	104.17023	547
+ho chia chuang	1	Loufan	620	38.0918	111.80721	100
+ho chiang	1	Hejiang	614	28.81161	105.83359	514
+ho chiang hsien	1	Hejiang	614	28.81161	105.83359	514
+ho chien	1	Hejian	627	38.43918	116.09559	100
+ho chien cheng kuan	1	Hejian	627	38.43918	116.09559	100
+ho chien hsien	1	Hejian	627	38.43918	116.09559	100
+ho chin	1	Jinhe	610	22.76667	103.25	100
+ho ching	1	Hejing	611	42.31069	86.39103	467
+	1	Yunhe	610	26.5601	100.17625	100
+ho ching cheng	1	Hejing	611	42.31069	86.39103	467
+ho chiu	1	Huoqiu Chengguanzhen	617	32.35473	116.2939	479
+ho chiu chhi	1	Hezhou	633	24.40357	111.56675	600
+ho chiu hsien	1	Huoqiu Chengguanzhen	617	32.35473	116.2939	479
+ho chou	1	Hechuan	624	29.99228	106.26461	558
+	1	Linxia Chengguanzhen	613	35.60028	103.20639	544
+ho chu	1	Wenbi	620	39.3874	111.19115	100
+ho chu cheng	1	Wenbi	620	39.3874	111.19115	100
+ho chu hsien	1	Wenbi	620	39.3874	111.19115	100
+ho chuan	1	Hechuan	624	29.99228	106.26461	558
+ho chuan hsien	1	Hechuan	624	29.99228	106.26461	558
+ho chuan shih	1	Hechuan	624	29.99228	106.26461	558
+ho ci min urbo	1	Ho Chi Minh City	3746	10.82302	106.62965	715
+ho ci minovo mesto	1	Ho Chi Minh City	3746	10.82302	106.62965	715
+ho ciu	1	Hezhou	633	24.40357	111.56675	600
+ho dek	1	Heze	622	35.23929	115.47358	613
+ho erh kuo ssu	1	Qarasu	611	44.20276	80.41639	485
+ho fei	1	Hefei	617	31.86389	117.28083	698
+ho fei hsien	1	Hefei	617	31.86389	117.28083	698
+ho fei shih	1	Hefei	617	31.86389	117.28083	698
+ho feng	1	Hoxtolgay	611	46.51872	86.00214	434
+	1	Rongmei	625	29.89333	110.02611	100
+ho feng hsien	1	Hoxtolgay	611	46.51872	86.00214	434
+ho goan chhi	1	Heyuan	634	23.73333	114.68333	567
+ho han	1	Liyang	617	31.71772	118.35731	100
+ho ho kus	0	Ho-Ho-Kus	3637	40.99649	-74.10125	362
+ho hsiang chiao	1	Hexiangqiao	623	27.22028	110.96333	366
+ho hsien	1	Babu	633	24.41667	111.51667	482	24.42° N 111.52° E
+	1	Liyang	617	31.71772	118.35731	100
+ho hsueh	1	Haoxue	625	30.04761	112.46759	100
+ho kang	1	Hegang	638	47.34727	130.29033	587
+ho kou	1	Hekou	610	22.53851	104.01109	465
+	1	Hekou	635	28.31176	117.70808	100
+ho kou chen	1	Laohekou	625	32.38583	111.66778	538
+	1	Hekou	635	28.31176	117.70808	100
+ho kou hsien	1	Hekou	610	22.53851	104.01109	465
+ho kou shih	1	Hekou	610	22.53851	104.01109	465
+ho kou yao tsu miao tsu tzu chih hsien	1	Hekou	610	22.53851	104.01109	465
+ho kou yao tsu tzu chih hsien	1	Hekou	610	22.53851	104.01109	465
+ho lan	1	Yinchuan	632	38.46806	106.27306	646
+	1	Xigang	632	38.55258	106.34805	505
+ho lan hsien	1	Xigang	632	38.55258	106.34805	505
+ho li chi	1	Helixi	617	30.62841	118.98124	100
+ho li chi chen	1	Helixi	617	30.62841	118.98124	100
+ho li chu	1	Helixi	617	30.62841	118.98124	100
+ho li hsi	1	Helixi	617	30.62841	118.98124	100
+ho li hsi chen	1	Helixi	617	30.62841	118.98124	100
+ho lin chen	1	Helin	624	30.58123	107.68064	429
+ho lung	1	Helong	639	42.53974	128.99722	493
+ho lung chen	1	Helong	639	42.53974	128.99722	493
+ho man tin	0	Ho Man Tin	1207	22.31584	114.18181	430
+ho man tin estate	0	Ho Man Tin Estate	1207	22.3149	114.18252	409
+ho nan	1	Chapchal	611	43.83555	81.14758	434
+ho ngien su	1	Heyuan	634	23.73333	114.68333	567
+ho nui su	1	Hanoi	3739	21.0245	105.84117	721
+ho pei tun	1	Hebeitun	630	39.57472	117.11333	363
+ho phach	1	Burshtyn	3608	49.25193	24.63339	417
+ho phong	1	Ấp Hô Phòng	3749	9.22583	105.41861	435
+ho pi	1	Hebi	619	35.73231	114.28616	580
+ho pi shih	1	Hebi	619	35.73231	114.28616	580
+ho pien	1	Hebian	624	29.65663	106.19673	430
+ho po	1	Hepo	634	23.43077	115.82991	512
+ho po hsu	1	Hepo	634	23.43077	115.82991	512
+ho po tun	1	Hebeitun	630	39.57472	117.11333	363
+ho pu	1	Hepu	633	21.65921	109.20011	529
+ho pu hsien	1	Hepu	633	21.65921	109.20011	529
+ho shang chiao	1	Changge	619	34.22402	113.76953	100
+ho shih	1	Tewulike	611	42.25857	86.8573	451
+ho shih cheng	1	Tewulike	611	42.25857	86.8573	451
+ho shih miao	1	Ming’antu	636	42.30278	114.99333	100
+ho shih to lo kai	1	Hoxtolgay	611	46.51872	86.00214	434
+ho shui	1	Xihuachi	613	35.81639	108.0125	100
+ho shun	1	Heshun	610	25.01667	98.46667	382
+	1	Yixing	620	37.3376	113.53926	100
+ho shun hsiang	1	Heshun	610	25.01667	98.46667	382
+ho shun hsien	1	Yixing	620	37.3376	113.53926	100
+ho shuo	1	Tewulike	611	42.25857	86.8573	451
+ho si min	1	Ho Chi Minh City	3746	10.82302	106.62965	715
+ho si min grad	1	Ho Chi Minh City	3746	10.82302	106.62965	715
+ho si minh varos	1	Ho Chi Minh City	3746	10.82302	106.62965	715
+ho ssu to lo kai	1	Hoxtolgay	611	46.51872	86.00214	434
+ho sta yun twa	1	Camden	3645	43.33451	-75.74796	334
+ho tang	1	Tangping	634	22.03177	111.93537	491
+	1	Hetang	626	26.66276	119.11062	354
+ho te	1	Hede	615	33.7722	120.26176	495
+ho te chen	1	Hede	615	33.7722	120.26176	495
+ho te kung ssu	1	Hede	615	33.7722	120.26176	495
+ho tien	1	Gujangbagh	611	37.10927	79.93433	561
+ho tien chen	1	Gujangbagh	611	37.10927	79.93433	561
+ho tien hsien	1	Gujangbagh	611	37.10927	79.93433	561
+ho tou	1	Fengnan	627	39.57342	118.08108	100
+ho tou tien	1	Hetoudian	622	37.01837	120.57372	458
+ho tse	1	Heze	622	35.23929	115.47358	613
+ho tse shih	1	Heze	622	35.23929	115.47358	613
+ho tshin su	1	Hà Tĩnh	3738	18.34282	105.90569	543
+ho tso	1	Hezuo	613	34.98556	102.90944	477
+ho tsun	1	Hecun	627	36.53333	114.11111	569
+ho tsun chen	1	Hecun	627	36.53333	114.11111	569
+ho tsun chien	1	Hecun	627	36.53333	114.11111	569
+ho tung	1	Huotong	626	26.84972	119.41806	393
+ho xa	0	Hồ Xá	3747	17.06836	107.0052	411
+ho yang	1	Fenglu	610	24.67652	102.91129	100
+ho yin	1	Heyin	612	36.04408	101.42874	100
+ho yin chen	1	Heyin	612	36.04408	101.42874	100
+ho yuan	1	Heyuan	634	23.73333	114.68333	567
+ho yuan hsien	1	Heyuan	634	23.73333	114.68333	567
+hoa	1	Hola	1597	-1.48256	40.03341	432
+	2	Biên Hòa	3748	10.94469	106.82432	610
+	2	Thanh Hóa	3756	19.8	105.76667	593
+	2	Ninh Hòa	3760	12.49187	109.12495	536
+	2	Tuy Hòa	3762	13.09546	109.32094	519
+	2	Yên Hòa	3739	21.02185	105.79147	489
+	2	Thái Hòa	3737	18.92031	104.97441	482
+	2	Khánh Hòa	3754	10.68333	105.16667	440
+	2	Phước Hòa	3748	12.1	107.11667	419
+	2	Ấp Phú Hòa	3754	10.9	105.13333	408
+	2	An Hòa	3757	10.29693	105.74435	403
+	2	Thị Trấn Xuân Hoà	3765	22.90243	106.07737	366
+	2	Quan Hóa	3756	20.38481	105.10024	100
+	2	Hạ Hòa	3743	21.56302	105.00512	100
+	2	Hưng Hóa	3743	21.25487	105.2953	100
+	2	Hợp Hòa	3743	21.37525	105.54256	100
+	2	Phú Hòa	3755	14.10005	107.96896	100
+	2	Thạnh Hóa	3750	10.65744	106.18081	100
+	2	Tân Hòa	3757	10.31906	106.71128	100
+hoa an	1	Thị Trấn Nước Hai	3765	22.73738	106.15216	431
+hoa bin	1	Hòa Bình	3743	20.81717	105.33759	502
+hoa binh	0	Hòa Bình	3743	20.81717	105.33759	502
+	0	Hòa Bình	3737	19.26393	104.47232	100
+	2	Thị Trấn Hòa Bình	3749	9.28471	105.62916	100
+hoa cuong	0	Hòa Cường	3766	16.04314	108.18209	508
+hoa dong	1	Vĩnh Bình	3757	10.34498	106.58056	100
+hoa hop	0	Hòa Hợp	3738	18.3114	105.9099	355
+hoa lu	0	Hoa Lư	3740	20.25809	105.97965	550
+hoa mac	0	Hòa Mạc	3740	20.64173	105.989	100
+hoa mao	1	Hòa Mạc	3740	20.64173	105.989	100
+hoa thanh	0	Hòa Thành	3750	11.28696	106.12936	517
+	1	Ấp Hòa Thanh	3752	11.03333	108.16667	317
+hoa vang	0	Hòa Vang	3766	15.98764	108.13893	100
+hoaba	1	Haarbach	747	48.5	13.15	342
+hoachanas	0	Hoachanas	2335	-23.92109	18.05328	348
+hoachapeissaberg	1	Hohenpeißenberg	747	47.8	11	359
+hoai an	0	Hoài Ân	3755	14.36352	108.96476	100
+hoai bac	1	Huaibei	617	33.97444	116.79167	605
+hoai duc	2	Xã Hoài Đức	3752	11.74475	108.14689	100
+hoai hoa	1	Huaihua	623	27.56337	110.00404	574
+hoai hoa chhi	1	Huaihua	623	27.56337	110.00404	574
+hoai nhon	1	Bồng Sơn	3755	14.42907	109.0156	100
+hoai pak chhi	1	Huaibei	617	33.97444	116.79167	605
+hoan kiem	0	Hoàn Kiếm	3739	21.02857	105.85064	513
+hoan lao	0	Hoàn Lão	3747	17.58436	106.53425	464
+hoana	1	Heidenheim an der Brenz	748	48.67798	10.15162	470
+hoang cau	0	Hoang Cau	3739	21.01667	105.83333	427
+hoang cuong	1	Huanggang	625	30.45143	114.87035	556
+hoang liet	0	Hoàng Liệt	3739	20.96403	105.84055	475
+hoang mai	0	Hoàng Mai	3737	19.26758	105.71594	505
+hoang sa	0	Hoàng Sa	3766	16.66657	112.72541	316	Huyện Hoàng Sa
+	0	Hoàng Sa	3766	16.83517	112.33873	100
+hoang son	1	Huangshan	617	29.71139	118.3125	566
+hoang thach	1	Huangshi	625	30.24706	115.04814	584
+hoani	0	Hoani	1640	-12.25083	43.67472	305
+hoarn	1	Hoorn	2409	52.6425	5.05972	484
+hoauclilla	1	Santiago Huauclilla	2275	17.45127	-97.07123	239
+hob	1	Hobbs	3657	32.70261	-103.13604	458
+	2	Dalain Hob	636	41.96528	101.06389	423
+hoback	0	Hoback	3666	43.28187	-110.78381	307
+hobara	1	Hobaramachi	1535	37.81667	140.55	439
+hobara machi	1	Hobaramachi	1535	37.81667	140.55	439
+hobaramachi	0	Hobaramachi	1535	37.81667	140.55	439
+hobart	0	Hobart	157	-42.87936	147.32941	541
+	0	Hobart	3622	41.53226	-87.25504	445
+	0	Hobart	3647	44.49925	-88.14986	392
+	0	Hobart	3663	47.42177	-121.97289	379
+	0	Hobart	3638	35.0295	-99.09313	356
+	2	West Hobart	157	-42.87658	147.30688	346
+	2	South Hobart	157	-42.89459	147.30924	342
+	2	North Hobart	157	-42.87406	147.31597	310
+hobart cbd	1	Hobart city centre	157	-42.8828	147.32582	330
+hobart city centre	0	Hobart city centre	157	-42.8828	147.32582	330
+hobart town	1	Hobart	157	-42.87936	147.32941	541
+hobarta	1	Hobart	157	-42.87936	147.32941	541
+hobartas	1	Hobart	157	-42.87936	147.32941	541
+hobarto	1	Hobart	157	-42.87936	147.32941	541
+hobartville	0	Hobartville	155	-33.60435	150.74299	313
+hobat	1	Hobart	157	-42.87936	147.32941	541
+hobbes hole	1	Tappahannock	3619	37.92541	-76.85913	338
+hobbs	0	Hobbs	3657	32.70261	-103.13604	458
+hobbs his hole	1	Tappahannock	3619	37.92541	-76.85913	338
+hobbs hold	1	Tappahannock	3619	37.92541	-76.85913	338
+hobbs hole	1	Tappahannock	3619	37.92541	-76.85913	338
+hobbs station	1	Anchorage	3624	38.26674	-85.53302	339
+hobdo	1	Khovd	2117	48.00556	91.64194	447
+	1	Hovd	2133	44.66667	102.38333	100
+hobdo gol	1	Khovd	2117	48.00556	91.64194	447
+hobdo gol suma	1	Höhtolgoy	2120	49.28001	90.91015	100
+hobdo suma	1	Hovd	2133	44.66667	102.38333	100
+hobdo sumu	1	Hovd	2133	44.66667	102.38333	100
+hobe sound	0	Hobe Sound	3621	27.0595	-80.13643	406
+hobgood	1	Niland	3656	33.24004	-115.51888	301
+hobhouse	0	Hobhouse	3844	-29.5272	27.14472	368
+hobicha bada	0	Hobicha Bada	968	6.7648	37.87528	100
+hobiganj	1	Habiganj	250	24.38044	91.41299	495
+hobin	1	Hopin	2113	24.99146	96.52681	437
+hobiya	1	Hobyo	3212	5.3505	48.5268	410
+hobo	0	Hobo	649	2.58333	-75.45	365
+	0	Hobo	2559	13.5101	123.1792	353
+hobocan	1	Hoboken	3637	40.74399	-74.03236	473
+hoboken	0	Hoboken	3637	40.74399	-74.03236	473
+	0	Hoboken	255	51.17611	4.34844	454
+hoboken lez anvers	1	Hoboken	255	51.17611	4.34844	454
+hobokena	1	Hoboken	3637	40.74399	-74.03236	473
+hobor	0	Hobor	636	41.27154	112.62663	100
+hobot xar	1	Xin Bulag	636	42.2375	113.83639	100
+hobro	0	Hobro	766	56.64306	9.79029	408
+hobs hole	1	Tappahannock	3619	37.92541	-76.85913	338
+hobscheid	0	Hobscheid	1826	49.68861	5.91472	303
+hobsogol suma	1	Hövsgöl	2127	43.60639	109.63806	100
+hobsogol sumu	1	Hövsgöl	2127	43.60639	109.63806	100
+hoby	2	Bräkne-Hoby	2949	56.23333	15.11667	324
+hobya	1	Hobyo	3212	5.3505	48.5268	410
+hobyaa	1	Hobyo	3212	5.3505	48.5268	410
+hobyo	0	Hobyo	3212	5.3505	48.5268	410
+hoc mon	0	Hóc Môn	3746	10.8891	106.59533	100
+hocaba	0	Hocaba	2278	20.8162	-89.24626	362
+hocacihan	1	Selçuklu	3458	37.8842	32.49222	100
+hocakoy	1	Üçpınar	3458	37.13413	32.26146	100
+hocalar	0	Hocalar	3457	38.57824	29.96768	341
+hocali	1	Halitpaşa	3452	38.68541	27.67836	100
+hocali rayonu	1	Khojaly	181	39.91361	46.79213	376
+hocambaz	1	Hojambaz	3418	38.11635	65.00347	413
+hoce	2	Spodnje Hoče	3008	46.49956	15.64886	341
+hoce slivnica	1	Spodnje Hoče	3008	46.49956	15.64886	341
+hoceima	2	Al Hoceïma	1894	35.25165	-3.93723	560
+hocena	1	Choceň	743	50.00161	16.22303	394
+hoceni	0	Hoceni	2736	46.53917	28.00667	351
+hoceni targ	1	Hoceni	2736	46.53917	28.00667	351
+hoceni tirg	1	Hoceni	2736	46.53917	28.00667	351
+hocesion	1	Hockessin	3620	39.78761	-75.6966	413
+hoch stublau	1	Zblewo	2581	53.93366	18.32262	351
+hochberg	0	Höchberg	747	49.78446	9.88223	397
+hochburg ach	0	Hochburg-Ach	148	48.13001	12.87735	100
+hochdonn	0	Hochdonn	756	54.02663	9.27624	309
+hochdorf	0	Hochdorf	548	47.16841	8.29179	391
+	0	Hochdorf	748	48.69283	9.46494	367	Regierungsbezirk Stuttgart
+	0	Hochdorf	748	48.0256	9.78778	332	Tübingen Region
+hochdorf assenheim	0	Hochdorf-Assenheim	749	49.41944	8.28167	348
+hochdorn	1	Hochdonn	756	54.02663	9.27624	309
+hochegg	2	Oberdorf am Hochegg	145	46.97861	15.72167	266
+hochelaga maisonneuve	2	Mercier–Hochelaga-Maisonneuve	470	45.57194	-73.54626	515
+hochenschwand	0	Höchenschwand	748	47.73333	8.16667	340
+hochet	2	Le Hochet	2233	-20.13859	57.53013	420
+hochfeld	0	Hochfeld	751	51.41943	6.75462	391
+hochfelden	0	Hochfelden	1018	48.75738	7.56769	350
+	0	Hochfelden	543	47.52262	8.51564	316
+hochficht	2	Klaffer am Hochficht	148	48.69544	13.88131	262
+hochfilzen	0	Hochfilzen	149	47.46667	12.61667	312
+hochgebirge	2	Raach am Hochgebirge	143	47.642	15.93	226
+hochheim	0	Höchheim	747	50.36667	10.45	312
+	1	Hochheim am Main	746	50.01436	8.35218	423
+hochheim am main	0	Hochheim am Main	746	50.01436	8.35218	423
+hochishte	1	Hoçisht	72	40.60833	20.91417	365
+hochkirch	0	Hochkirch	745	51.14898	14.57063	340
+hochkirch bukecy	1	Hochkirch	745	51.14898	14.57063	340
+hochkirchi vald	1	Hochkirch	745	51.14898	14.57063	340
+hochkonig	2	Mühlbach am Hochkönig	144	47.37746	13.12926	311
+	2	Dienten am Hochkönig	144	47.38324	13.00369	286
+hochleithen	0	Hochleithen	143	48.45317	16.5309	100
+hochow	1	Hechuan	624	29.99228	106.26461	558
+	1	Liyang	617	31.71772	118.35731	100
+hochpetsch	1	Bečov	738	50.44972	13.71784	332
+hochpoint	0	Hochpoint	148	48.16139	14.03838	291
+hochschbaija	1	Hochspeyer	749	49.44207	7.89504	369
+hochschulviertel	2	Altes Hochschulviertel	754	52.27358	10.52747	335
+	2	Neues Hochschulviertel	754	52.2812	10.5435	291
+hochspeyer	0	Hochspeyer	749	49.44207	7.89504	369
+hochst	0	Höchst	150	47.45934	9.6405	393
+	1	Höchst im Odenwald	746	49.79972	8.99944	401
+hochst im odenwald	0	Höchst im Odenwald	746	49.79972	8.99944	401
+hochstadt	0	Hochstadt	749	49.2475	8.20889	339
+	1	Höchstadt an der Aisch	747	49.70617	10.81329	414
+	1	Höchstädt an der Donau	747	48.61124	10.56816	383
+	1	Hochstadt am Main	747	50.15009	11.17116	323
+	1	Vysoké nad Jizerou	741	50.68559	15.40152	314
+	1	Höchstädt im Fichtelgebirge	747	50.10157	12.08711	309
+hochstadt am main	0	Hochstadt am Main	747	50.15009	11.17116	323
+hochstadt an der aisch	0	Höchstadt an der Aisch	747	49.70617	10.81329	414

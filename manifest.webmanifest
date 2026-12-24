@@ -1,7 +1,7 @@
 {
   "name": "Map Poster Studio",
   "short_name": "Map Posters",
-  "description": "Warsaw street-map posters, made in your browser.",
+  "description": "Street-map posters of any place, made in your browser.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

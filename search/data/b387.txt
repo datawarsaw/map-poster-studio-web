@@ -1,0 +1,1278 @@
+#9b12d0181f73
+villefranche	1	Villefranche-sur-Saône	1020	45.98967	4.71961	452
+	1	Villefranche-de-Rouergue	1027	44.35166	2.03702	415
+	1	Villefranche-sur-Mer	1026	43.70392	7.31088	385
+	1	Villefranche-de-Lauragais	1027	43.4004	1.71697	357
+	1	Villefranche-d'Allier	1020	46.39652	2.85717	312
+	1	Villefranche-d'Albigeois	1027	43.89635	2.33022	304
+	2	Saint-Hilaire-de-Villefranche	1015	45.85053	-0.52966	306
+villefranche dalbigeois	0	Villefranche-d'Albigeois	1027	43.89635	2.33022	304
+villefranche dallier	0	Villefranche-d'Allier	1020	46.39652	2.85717	312
+villefranche de lauragais	0	Villefranche-de-Lauragais	1027	43.4004	1.71697	357
+villefranche de rouergue	0	Villefranche-de-Rouergue	1027	44.35166	2.03702	415
+villefranche sobre saona	1	Villefranche-sur-Saône	1020	45.98967	4.71961	452
+villefranche sur cher	0	Villefranche-sur-Cher	1019	47.3	1.76667	341
+villefranche sur mer	0	Villefranche-sur-Mer	1026	43.70392	7.31088	385
+villefranche sur saone	0	Villefranche-sur-Saône	1020	45.98967	4.71961	452
+villefranque	0	Villefranque	1015	43.43742	-1.45289	333
+villegailhenc	0	Villegailhenc	1027	43.26901	2.35479	318
+villegas	0	Villegas	959	42.46866	-4.01759	209
+	2	General Villegas	114	-35.03264	-63.01484	435
+villegouge	0	Villegouge	1015	44.96714	-0.30763	307
+villeguillo	0	Villeguillo	959	41.2529	-4.57951	217
+villejuif	0	Villejuif	1024	48.7939	2.35992	468
+villejust	0	Villejust	1024	48.68304	2.2361	324
+villel	0	Villel	956	40.23463	-1.18611	257
+	1	Villel de Mesa	951	41.12616	-1.99072	236
+villel de mesa	0	Villel de Mesa	951	41.12616	-1.99072	236
+villelaure	0	Villelaure	1026	43.71075	5.43422	350
+villelongue	1	Villelongue-de-la-Salanque	1027	42.72657	2.98219	343
+villelongue de la salanque	0	Villelongue-de-la-Salanque	1027	42.72657	2.98219	343
+villelongue dels monts	1	Vilallonga dels Monts	1027	42.52557	2.90434	311
+villemandeur	0	Villemandeur	1019	47.98701	2.71802	381
+villemartin	2	Mouliets-et-Villemartin	1015	44.83333	-0.01667	303
+villemeux	1	Villemeux-sur-Eure	1019	48.67259	1.4647	320
+villemeux sur eure	0	Villemeux-sur-Eure	1019	48.67259	1.4647	320
+villemoirieu	0	Villemoirieu	1020	45.71884	5.22586	321
+villemoisson	1	Villemoisson-sur-Orge	1024	48.66632	2.33657	386
+villemoisson sur orge	0	Villemoisson-sur-Orge	1024	48.66632	2.33657	386
+villemolaque	0	Villemolaque	1027	42.58899	2.83815	301
+villemomble	0	Villemomble	1024	48.88333	2.5	445
+villemonble	1	Villemomble	1024	48.88333	2.5	445
+villemont	1	Waverly	3645	42.01035	-76.52717	363
+villemoustaussou	0	Villemoustaussou	1027	43.25251	2.36397	347
+villemstad	1	Willemstad	720	12.12246	-68.88641	540
+villemstant	1	Willemstad	720	12.12246	-68.88641	540
+villemur	1	Villemur-sur-Tarn	1027	43.86708	1.50281	375
+villemur sur tarn	0	Villemur-sur-Tarn	1027	43.86708	1.50281	375
+villen la zhuel	1	Villaines-la-Juhel	1021	48.34486	-0.27962	352
+villena	0	Villena	949	38.6373	-0.86568	455
+villenauxe la grande	0	Villenauxe-la-Grande	1018	48.58333	3.55	343
+villenave	1	Villenave-d'Ornon	1015	44.77935	-0.56707	448
+villenave dornon	0	Villenave-d'Ornon	1015	44.77935	-0.56707	448
+villenbach	0	Villenbach	747	48.50887	10.61468	311
+villeneuve	0	Villeneuve	549	46.39869	6.92654	364
+	0	Villeneuve	1026	44.94488	6.56545	354	Hautes-Alpes
+	0	Villeneuve	1026	43.89421	5.86272	352	Alpes-de-Haute-Provence
+	0	Villeneuve	1027	44.43729	2.03148	332
+	0	Villeneuve	1020	46.02096	4.83591	301
+	0	Villeneuve	1474	45.70201	7.20682	258
+	1	Villeneuve-Saint-Georges	1024	48.73219	2.44925	449
+	1	Villeneuve-sur-Lot	1015	44.40854	0.70415	441
+	1	Villeneuve-la-Garenne	1024	48.93935	2.31478	434
+	1	Villeneuve-le-Roi	1024	48.73684	2.40081	425
+	1	Villeneuve-Loubet	1026	43.6579	7.12233	416
+	1	Villeneuve-lès-Avignon	1027	43.96773	4.79258	413
+	1	Villeneuve-Tolosane	1027	43.52316	1.34102	397
+	1	Villeneuve-lès-Maguelone	1027	43.53222	3.86047	392
+	1	Villeneuve-sur-Yonne	1025	48.08247	3.29688	375
+	1	Villeneuve-de-la-Raho	1027	42.63696	2.91683	360
+	1	Villeneuve-lès-Béziers	1027	43.31491	3.28003	356
+	1	Villeneuve-la-Guyard	1025	48.34093	3.06176	343
+	1	Villeneuve-de-Berg	1020	44.55699	4.50215	343
+	1	Villeneuve-de-Marsan	1015	43.89287	-0.3069	336
+	1	Villeneuve-le-Comte	1024	48.81413	2.82953	325
+	1	Villeneuve-de-Rivière	1027	43.12082	0.66626	319
+	1	Villeneuve-sur-Bellot	1024	48.86203	3.34143	308
+	1	Villeneuve-la-Rivière	1027	42.69376	2.8014	307
+	1	Villeneuve-d'Olmes	1027	42.90767	1.82109	307
+	1	Villeneuve-les-Sablons	1016	49.23753	2.07782	306
+	1	Villeneuve-la-Comptal	1027	43.28692	1.9212	305
+	1	Villeneuve-lès-Bouloc	1027	43.76904	1.42561	304
+villeneuve dascq	0	Villeneuve-d'Ascq	1016	50.61669	3.16664	480
+villeneuve daveyron	1	Villeneuve	1027	44.43729	2.03148	332
+villeneuve de berg	0	Villeneuve-de-Berg	1020	44.55699	4.50215	343
+villeneuve de la raho	0	Villeneuve-de-la-Raho	1027	42.63696	2.91683	360
+villeneuve de la riviere	1	Villeneuve-la-Rivière	1027	42.69376	2.8014	307
+villeneuve de marsan	0	Villeneuve-de-Marsan	1015	43.89287	-0.3069	336
+villeneuve de riviere	0	Villeneuve-de-Rivière	1027	43.12082	0.66626	319
+villeneuve dolmes	0	Villeneuve-d'Olmes	1027	42.90767	1.82109	307
+villeneuve i vaud	1	Villeneuve	549	46.39869	6.92654	364
+villeneuve la comptal	0	Villeneuve-la-Comptal	1027	43.28692	1.9212	305
+villeneuve la garenne	0	Villeneuve-la-Garenne	1024	48.93935	2.31478	434
+villeneuve la guerre	1	Villeneuve-la-Guyard	1025	48.34093	3.06176	343
+villeneuve la guyard	0	Villeneuve-la-Guyard	1025	48.34093	3.06176	343
+villeneuve la montagne	1	Villeneuve-Saint-Georges	1024	48.73219	2.44925	449
+villeneuve la riviere	0	Villeneuve-la-Rivière	1027	42.69376	2.8014	307
+villeneuve le comte	0	Villeneuve-le-Comte	1024	48.81413	2.82953	325
+villeneuve le peuple	1	Villeneuve-le-Comte	1024	48.81413	2.82953	325
+villeneuve le roi	0	Villeneuve-le-Roi	1024	48.73684	2.40081	425
+	1	Villeneuve-sur-Yonne	1025	48.08247	3.29688	375
+villeneuve les avignon	0	Villeneuve-lès-Avignon	1027	43.96773	4.79258	413
+villeneuve les beziers	0	Villeneuve-lès-Béziers	1027	43.31491	3.28003	356
+villeneuve les bordes	1	Villeneuve-le-Comte	1024	48.81413	2.82953	325
+villeneuve les bouloc	0	Villeneuve-lès-Bouloc	1027	43.76904	1.42561	304
+villeneuve les cugnax	1	Villeneuve-Tolosane	1027	43.52316	1.34102	397
+villeneuve les maguelone	0	Villeneuve-lès-Maguelone	1027	43.53222	3.86047	392
+villeneuve les maguelonne	1	Villeneuve-lès-Maguelone	1027	43.53222	3.86047	392
+villeneuve les sablons	0	Villeneuve-les-Sablons	1016	49.23753	2.07782	306
+villeneuve lez avignon	1	Villeneuve-lès-Avignon	1027	43.96773	4.79258	413
+villeneuve loubet	0	Villeneuve-Loubet	1026	43.6579	7.12233	416
+villeneuve saint georges	0	Villeneuve-Saint-Georges	1024	48.73219	2.44925	449
+villeneuve saint germain	0	Villeneuve-Saint-Germain	1016	49.37976	3.35952	337
+villeneuve sur bellot	0	Villeneuve-sur-Bellot	1024	48.86203	3.34143	308
+villeneuve sur lot	0	Villeneuve-sur-Lot	1015	44.40854	0.70415	441
+villeneuve sur seine	1	Villeneuve-le-Roi	1024	48.73684	2.40081	425
+villeneuve sur yonne	0	Villeneuve-sur-Yonne	1025	48.08247	3.29688	375
+villeneuve tolosane	0	Villeneuve-Tolosane	1027	43.52316	1.34102	397
+villeneuve vd	1	Villeneuve	549	46.39869	6.92654	364
+villenn sjur sen	1	Villennes-sur-Seine	1024	48.94137	1.99137	371
+villennes	1	Villennes-sur-Seine	1024	48.94137	1.99137	371
+villennes sur seine	0	Villennes-sur-Seine	1024	48.94137	1.99137	371
+villenour	1	Villianur	1380	11.91393	79.75568	454
+villenouvelle	0	Villenouvelle	1027	43.43568	1.66281	303
+villenoy	0	Villenoy	1024	48.94112	2.8602	359
+villenyev dask	1	Villeneuve-d'Ascq	1016	50.61669	3.16664	480
+villeparisis	0	Villeparisis	1024	48.94208	2.61463	438
+villepinte	0	Villepinte	1024	48.96203	2.53253	457
+	0	Villepinte	1027	43.28216	2.08702	309
+villeplatte	1	Ville Platte	3625	30.68797	-92.27152	386
+villepreux	0	Villepreux	1024	48.82815	1.9976	400
+viller bretonne	1	Villers-Bretonneux	1016	49.86844	2.51688	360
+viller bretonnjo	1	Villers-Bretonneux	1016	49.86844	2.51688	360
+viller kotre	1	Villers-Cotterêts	1016	49.25311	3.09003	400
+viller le buje	1	Villers-le-Bouillet	256	50.57708	5.25945	378
+viller le nansi	1	Villers-lès-Nancy	1018	48.67333	6.15283	420
+viller semez	1	Villers-Semeuse	1018	49.74201	4.74697	355
+viller semjoz	1	Villers-Semeuse	1018	49.74201	4.74697	355
+viller sen pol	1	Villers-Saint-Paul	1016	49.28885	2.48968	379
+viller sjur mer	1	Villers-sur-Mer	1023	49.32264	0.00027	342
+viller su sen le	1	Villers-sous-Saint-Leu	1016	49.21235	2.39485	331
+villerai saint mikkhel park ekstension	1	Villeray–Saint-Michel–Parc-Extension	470	45.55869	-73.60535	516
+villeray saint michel parc extension	0	Villeray–Saint-Michel–Parc-Extension	470	45.55869	-73.60535	516
+villerbann	1	Villeurbanne	1020	45.76601	4.8795	512
+villereal	0	Villeréal	1015	44.63746	0.74306	311
+villerest	0	Villerest	1020	45.99539	4.03463	364
+villeret	1	Villerest	1020	45.99539	4.03463	364
+villereversure	0	Villereversure	1020	46.18521	5.38262	312
+villeroux blanmont	2	Chastre-Villeroux-Blanmont	256	50.60857	4.64198	380
+villers	1	Villers-lès-Nancy	1018	48.67333	6.15283	420
+	1	Villers-Saint-Paul	1016	49.28885	2.48968	379
+	1	Villers-le-Lac	1025	47.06319	6.66699	365
+	1	Villers-Semeuse	1018	49.74201	4.74697	355
+	1	Villers-Bocage	1023	49.0796	-0.65412	348
+	1	Villers-sur-Mer	1023	49.32264	0.00027	342
+	1	Villers-sous-Saint-Leu	1016	49.21235	2.39485	331
+	1	Villers-Écalles	1023	49.54136	0.91942	326
+	1	Villers-Bocage	1016	49.9981	2.31683	317
+	1	Villers-sur-Coudun	1016	49.48308	2.80457	314
+	1	Villers-la-Montagne	1018	49.47175	5.82522	314
+	1	Villers-en-Cauchies	1016	50.22574	3.40362	309
+	2	Bois-de-Villers	256	50.39033	4.82407	352
+villers bocage	0	Villers-Bocage	1023	49.0796	-0.65412	348
+	0	Villers-Bocage	1016	49.9981	2.31683	317
+villers bretonneux	0	Villers-Bretonneux	1016	49.86844	2.51688	360
+villers cotterets	0	Villers-Cotterêts	1016	49.25311	3.09003	400
+villers devant mezieres	1	Villers-Semeuse	1018	49.74201	4.74697	355
+villers ecalles	0	Villers-Écalles	1023	49.54136	0.91942	326
+villers en cauchies	0	Villers-en-Cauchies	1016	50.22574	3.40362	309
+villers la montagne	0	Villers-la-Montagne	1018	49.47175	5.82522	314
+villers la ville	0	Villers-la-Ville	256	50.57953	4.53398	398
+villers la ville marbais	1	Marbais	256	50.54652	4.53499	350
+villers la ville sart dames avelines	1	Sart-Dames-Avelines	256	50.56863	4.49221	348
+villers la ville tilly	1	Tilly	256	50.56078	4.55495	330
+villers le bouillet	0	Villers-le-Bouillet	256	50.57708	5.25945	378
+villers le bouillet vaux et borset	1	Vaux-et-Borset	256	50.61385	5.23438	302
+villers le lac	0	Villers-le-Lac	1025	47.06319	6.66699	365
+villers le temple	0	Villers-le-Temple	256	50.5086	5.37077	316
+villers les nancy	0	Villers-lès-Nancy	1018	48.67333	6.15283	420
+villers leveque	0	Villers-l'Évêque	256	50.70454	5.4396	327
+villers outreaux	0	Villers-Outréaux	1016	50.0359	3.29947	336
+villers perwin	0	Villers-Perwin	256	50.52783	4.47968	313
+villers pol	0	Villers-Pol	1016	50.2846	3.61449	311
+villers poterie	0	Villers-Poterie	256	50.35379	4.54885	311
+villers saint paul	0	Villers-Saint-Paul	1016	49.28885	2.48968	379
+villers semeuse	0	Villers-Semeuse	1018	49.74201	4.74697	355
+villers sous barentin	1	Villers-Écalles	1023	49.54136	0.91942	326
+villers sous saint leu	0	Villers-sous-Saint-Leu	1016	49.21235	2.39485	331
+villers sur coudun	0	Villers-sur-Coudun	1016	49.48308	2.80457	314
+villers sur mer	0	Villers-sur-Mer	1023	49.32264	0.00027	342
+villers sur oise	1	Villers-sous-Saint-Leu	1016	49.21235	2.39485	331
+villerseksel	1	Villersexel	1025	47.5507	6.43273	321
+villersexel	0	Villersexel	1025	47.5507	6.43273	321
+villerupt	0	Villerupt	1018	49.46715	5.93202	399
+villerwaldt	1	Willerwald	1018	49.02481	7.03726	310
+villes	1	Villes-sur-Auzon	1026	44.05669	5.2343	305
+villes soeurs	1	Beau Bassin-Rose Hill	2232	-20.23325	57.46609	505
+villes sur auzon	0	Villes-sur-Auzon	1026	44.05669	5.2343	305
+villeseksel	1	Villersexel	1025	47.5507	6.43273	321
+villesse	0	Villesse	1464	45.86526	13.4438	322
+villeta	0	Villeta	2707	-25.50691	-57.56633	457
+	0	Villeta	641	5.00886	-74.47226	432
+villetaneuse	0	Villetaneuse	1024	48.95833	2.34167	408
+villetelle	0	Villetelle	1027	43.73194	4.13666	302
+villetta barrea	0	Villetta Barrea	1471	41.77646	13.93892	282
+villette	0	Villette	1467	46.13188	8.53422	244
+	1	Villette-de-Vienne	1020	45.59049	4.91528	310
+	2	La Villette	1026	43.31181	5.37391	362
+	2	Marcilly-en-Villette	1019	47.76505	2.02266	330
+	2	Ménestreau-en-Villette	1019	47.69962	2.02333	317
+villette de vienne	0	Villette-de-Vienne	1020	45.59049	4.91528	310
+villeurbanne	0	Villeurbanne	1020	45.76601	4.8795	512
+villevaude	0	Villevaudé	1024	48.91751	2.65228	325
+villeveque	0	Villevêque	1021	47.56095	-0.42383	344
+villeveyrac	0	Villeveyrac	1027	43.5009	3.60616	340
+villevieille	0	Villevieille	1027	43.78795	4.09756	312
+villevocance	0	Villevocance	1020	45.22481	4.58827	305
+villey	1	Villey-Saint-Étienne	1018	48.73254	5.97851	304
+villey saint etienne	0	Villey-Saint-Étienne	1018	48.73254	5.97851	304
+villey sur moselle	1	Villey-Saint-Étienne	1018	48.73254	5.97851	304
+villez	2	Limetz-Villez	1024	49.06667	1.55	327
+villia	1	Vília	1130	38.16716	23.33659	340
+villiams	1	Williams	3665	42.21873	-123.27394	303
+villiams behj	1	Williams Bay	3647	42.57807	-88.54093	342
+villiamsburg	1	Williamsburg	3642	42.39314	-72.73009	339
+villiamson	1	Williamson	3655	34.69002	-112.54101	374
+	1	Williamson	3640	37.67427	-82.27736	348
+	1	Williamson	3645	43.22395	-77.18609	340
+villiamsport	1	Williamsport	3626	39.60065	-77.82055	334
+	1	Williamsport	3622	40.28837	-87.2939	327
+	1	Williamsport	3627	39.5859	-83.12046	303
+villiamstaun	1	Williamstown	3637	39.68623	-74.99517	419
+	1	Williamstown	3642	42.71202	-73.20372	364
+	1	Williamstown	3624	38.63812	-84.5605	360
+	1	Williamstown	3640	39.40063	-81.44818	347
+	1	Williamstown	3639	40.58009	-76.61774	314
+	1	Williamstown	3654	44.12173	-72.54149	307
+villiamston	1	Williamston	3636	35.8546	-77.05551	374
+	1	Williamston	3628	34.61845	-82.47791	362
+	1	Williamston	3644	42.68892	-84.28302	359
+villiamsvill	1	Williamsville	3645	42.96395	-78.73781	372
+	1	Williamsville	3633	39.95422	-89.54871	318
+villianur	0	Villianur	1380	11.91393	79.75568	454
+villiappally	0	Villiappally	1379	11.62495	75.62875	454
+villic	1	Willits	3656	39.40961	-123.35557	369
+villidzh park	1	Village Park	3667	21.39806	-158.03028	405
+villie	1	Villié-Morgon	1020	46.16227	4.68069	325
+villie morgon	0	Villié-Morgon	1020	46.16227	4.68069	325
+villiers	0	Villiers	3844	-27.03026	28.60061	432
+	1	Villiers-sur-Marne	1024	48.831	2.54844	448
+	1	Villiers-le-Bel	1024	49.00875	2.39819	443
+	1	Villiers-sur-Orge	1024	48.65953	2.30002	360
+	1	Villiers-Saint-Fréderic	1024	48.81667	1.88333	341
+	1	Villiers-sur-Morin	1024	48.86099	2.87773	323
+	1	Villiers-en-Lieu	1018	48.66785	4.89755	316
+	1	Villiers-en-Plaine	1015	46.40886	-0.53726	313
+	1	Villiers-le-Morhier	1019	48.62018	1.56349	311
+	1	Villiers-sur-Loir	1019	47.80507	0.99774	309
+	1	Villiers-le-Bâcle	1024	48.72819	2.11925	307
+villiers en lieu	0	Villiers-en-Lieu	1018	48.66785	4.89755	316
+villiers en plaine	0	Villiers-en-Plaine	1015	46.40886	-0.53726	313
+villiers le bacle	0	Villiers-le-Bâcle	1024	48.72819	2.11925	307
+villiers le bel	0	Villiers-le-Bel	1024	49.00875	2.39819	443
+villiers le morhier	0	Villiers-le-Morhier	1019	48.62018	1.56349	311
+villiers le mornier	1	Villiers-le-Morhier	1019	48.62018	1.56349	311
+villiers le voltaire	1	Villiers-Saint-Fréderic	1024	48.81667	1.88333	341
+villiers saint frederic	0	Villiers-Saint-Fréderic	1024	48.81667	1.88333	341
+villiers saint georges	0	Villiers-Saint-Georges	1024	48.64998	3.40754	306
+villiers sur loir	0	Villiers-sur-Loir	1019	47.80507	0.99774	309
+villiers sur marne	0	Villiers-sur-Marne	1024	48.831	2.54844	448
+villiers sur morin	0	Villiers-sur-Morin	1024	48.86099	2.87773	323
+villiers sur orge	0	Villiers-sur-Orge	1024	48.65953	2.30002	360
+villiersdorp	0	Villiersdorp	3842	-33.99121	19.29219	408
+villigen	0	Villigen	542	47.52682	8.21486	314
+villikh	1	Willich	751	51.26371	6.54734	471
+villila	0	Villilä	984	61.4942	23.61563	272
+villilae	0	Villilä	984	61.4942	23.61563	272
+villilja	1	Villilä	984	61.4942	23.61563	272
+villimantik	1	Willimantic	3641	41.71065	-72.20813	425
+villimpenta	0	Villimpenta	1466	45.14111	11.0317	316
+villingen	1	Willingen	746	51.29418	8.6091	375
+villingen schwenningen	0	Villingen-Schwenningen	748	48.06226	8.49358	491
+villingen shvenningen	1	Villingen-Schwenningen	748	48.06226	8.49358	491
+villingendorf	0	Villingendorf	748	48.2	8.58333	351
+villingili	1	Viligili	2250	0.75906	73.43296	347
+villingsgauzen	1	Willingshausen	746	50.85	9.2	373
+villingskhauzen	1	Willingshausen	746	50.85	9.2	373
+villiquera	2	Castellanos de Villiquera	959	41.05139	-5.69477	277
+villis	1	Willis	3618	30.42493	-95.47994	380
+villisca	0	Villisca	3648	40.92971	-94.97609	308
+villiska	1	Villisca	3648	40.92971	-94.97609	308
+villiston	1	Williston	3650	48.14697	-103.61797	443
+	1	Williston	3654	44.43755	-73.06818	392
+	1	Williston	3628	33.40265	-81.42011	348
+	1	Williston	3621	29.38747	-82.44677	344
+villiston khajlands	1	Williston Highlands	3621	29.34052	-82.5415	336
+villiston park	1	Williston Park	3645	40.75649	-73.64485	387
+villita	2	San Atenógenes (La Villita)	2292	23.99056	-104.01722	327
+villits	1	Willits	3656	39.40961	-123.35557	369
+villix	1	Willich	751	51.26371	6.54734	471
+villiyanur	1	Villianur	1380	11.91393	79.75568	454
+villizau	1	Willisau	548	47.12183	7.99418	389
+villkoks	1	Willcox	3655	32.25285	-109.83201	355
+villmanstrand	1	Lappeenranta	988	61.05871	28.18871	486
+villmar	0	Villmar	746	50.39287	8.1931	387
+	1	Willmar	3649	45.12191	-95.04334	429
+villmergen	0	Villmergen	542	47.35009	8.24762	374
+villnachern	0	Villnachern	542	47.47098	8.15975	317
+villnaes	1	Askainen	987	60.56667	21.86667	301
+villnas	1	Askainen	987	60.56667	21.86667	301
+villniansk	1	Vilnyansk	3593	47.94768	35.44034	418
+villnoess	1	Funes - Villnoess	1468	46.64282	11.67828	338
+villnoss	1	Funes - Villnoess	1468	46.64282	11.67828	338
+villodre	0	Villodre	959	42.21161	-4.24484	164
+villodrigo	0	Villodrigo	959	42.14436	-4.09527	219
+villoldo	0	Villoldo	959	42.24782	-4.59592	265
+villong de la salank	1	Villelongue-de-la-Salanque	1027	42.72657	2.98219	343
+villongo	0	Villongo	1466	45.66939	9.93076	387
+villor	1	Villelaure	1026	43.71075	5.43422	350
+villora del arzobispo	1	Villar del Arzobispo	949	39.73333	-0.81667	356
+villorba	1	Lancenigo-Villorba	1462	45.71289	12.25697	418
+villores	0	Villores	949	40.67478	-0.20023	179
+villoria	0	Villoría	959	40.99435	-5.37363	315
+villoruebo	0	Villoruebo	959	42.16874	-3.44159	190
+villoruela	0	Villoruela	959	41.0086	-5.39381	300
+villoslada	1	Villoslada de Cameros	961	42.11383	-2.67413	261
+villoslada de cameros	0	Villoslada de Cameros	961	42.11383	-2.67413	261
+villota	1	Villotta	1464	45.86336	12.75418	315
+villota del paramo	0	Villota del Páramo	959	42.55234	-4.84893	261
+villotta	0	Villotta	1464	45.86336	12.75418	315
+villotta di chions	1	Villotta	1464	45.86336	12.75418	315
+villou grouv	1	Willow Grove	3639	40.144	-75.11573	420
+villou krik	1	Willow Creek	3656	40.93958	-123.63144	324
+villou ouk	1	Willow Oak	3621	27.91614	-82.01786	383
+villou park	1	Willow Park	3618	32.76263	-97.65058	369
+villou springs	1	Willow Springs	3634	36.99228	-91.96987	333
+villoubi	1	Willoughby	3627	41.63977	-81.4065	435
+villoubruk	1	Willowbrook	3656	33.91696	-118.25507	456
+villougbi	1	Willoughby	3627	41.63977	-81.4065	435
+villov velli	1	Willow Valley	3655	34.91195	-114.60663	303
+villova	1	Vilovo	2776	45.24859	20.15521	304
+villovieco	0	Villovieco	959	42.29478	-4.48122	206
+villovik	1	Willowick	3627	41.6331	-81.46873	415
+villovs	1	Willows	3656	39.52433	-122.19359	378
+vills point	1	Wills Point	3618	32.7093	-96.0083	355
+vills pojnt	1	Wills Point	3618	32.7093	-96.0083	355
+villshtett	1	Willstätt	748	48.54071	7.89314	396
+villukuri	0	Villukuri	1363	8.2226	77.37323	419
+villupuram	0	Villupuram	1363	11.93975	79.49244	499
+villutta	1	Villotta	1464	45.86336	12.75418	315
+villyo	1	Viljevo	1248	45.75139	18.06306	300
+vilmander	1	Villemandeur	1019	47.98701	2.71802	381
+vilmar	1	Willmar	3649	45.12191	-95.04334	429
+vilmer	1	Wilmer	3618	32.58902	-96.68527	360
+vilmerding	1	Wilmerding	3639	40.3909	-79.81005	334
+vilmersdorf	1	Wilmersdorf	755	52.48333	13.31667	471
+vilmet	1	Wilmette	3633	42.07225	-87.72284	444
+vilmett	1	Wilmette	3633	42.07225	-87.72284	444
+vilmington	1	Wilmington	3636	34.23556	-77.94604	506
+	1	Wilmington	3620	39.74595	-75.54659	485
+	1	Wilmington	3656	33.78002	-118.26257	442
+	1	Wilmington	3642	42.54648	-71.17367	435
+	1	Wilmington	3627	39.44534	-83.82854	410
+	1	Wilmington	3633	41.30781	-88.14672	376
+vilmington ajland	1	Wilmington Island	3632	32.00355	-80.97372	418
+vilmington ajlend	1	Wilmington Island	3632	32.00355	-80.97372	418
+vilmington islehnd	1	Wilmington Island	3632	32.00355	-80.97372	418
+vilmington manor	1	Wilmington Manor	3620	39.68678	-75.58437	390
+vilmington mehnor	1	Wilmington Manor	3620	39.68678	-75.58437	390
+vilmingtona	1	Wilmington	3620	39.74595	-75.54659	485
+vilmingtonas	1	Wilmington	3620	39.74595	-75.54659	485
+vilmingtonia	1	Wilmington	3620	39.74595	-75.54659	485
+vilmingtono	1	Wilmington	3620	39.74595	-75.54659	485
+vilminore	0	Vilminore	1466	45.99795	10.09531	279
+vilminore di scalve	0	Vilminore di Scalve	1466	45.99819	10.09376	319
+vilmjur sjur tarn	1	Villemur-sur-Tarn	1027	43.86708	1.50281	375
+vilmombl	1	Villemomble	1024	48.88333	2.5	445
+vilmor	1	Wilmore	3624	37.86202	-84.66161	380
+vilmot	1	Wilmot	3652	43.45174	-71.91369	309
+vilmslo	1	Wilmslow	1038	53.32803	-2.23148	441
+vilmuasson sjur orzh	1	Villemoisson-sur-Orge	1024	48.66632	2.33657	386
+viln	1	Vilnius	1809	54.68916	25.2798	603
+vilna	1	Vilnius	1809	54.68916	25.2798	603
+vilna tereshkivka	0	Vilna Tereshkivka	3595	49.18079	33.40123	322
+vilne	0	Vilne	3588	47.63788	34.81667	374
+	0	Vilne	3591	45.98339	29.04914	323
+	1	Vol’noye	3586	45.5657	34.3036	330
+vilnev dask	1	Villeneuve-d'Ascq	1016	50.61669	3.16664	480
+vilnev daskas	1	Villeneuve-d'Ascq	1016	50.61669	3.16664	480
+vilnev de ber	1	Villeneuve-de-Berg	1020	44.55699	4.50215	343
+vilnev de marsan	1	Villeneuve-de-Marsan	1015	43.89287	-0.3069	336
+vilnev la garan	1	Villeneuve-la-Garenne	1024	48.93935	2.31478	434
+vilnev la garenn	1	Villeneuve-la-Garenne	1024	48.93935	2.31478	434
+vilnev la gviar	1	Villeneuve-la-Guyard	1025	48.34093	3.06176	343
+vilnev le magelon	1	Villeneuve-lès-Maguelone	1027	43.53222	3.86047	392
+vilnev le rua	1	Villeneuve-le-Roi	1024	48.73684	2.40081	425
+vilnev lez avinjon	1	Villeneuve-lès-Avignon	1027	43.96773	4.79258	413
+vilnev lube	1	Villeneuve-Loubet	1026	43.6579	7.12233	416
+vilnev sen zhorzh	1	Villeneuve-Saint-Georges	1024	48.73219	2.44925	449
+vilnev sir lot	1	Villeneuve-sur-Lot	1015	44.40854	0.70415	441
+vilnev sjur ionn	1	Villeneuve-sur-Yonne	1025	48.08247	3.29688	375
+vilnev sjur lo	1	Villeneuve-sur-Lot	1015	44.40854	0.70415	441
+vilnev sjur lot	1	Villeneuve-sur-Lot	1015	44.40854	0.70415	441
+vilnev tolozan	1	Villeneuve-Tolosane	1027	43.52316	1.34102	397
+vilneva daska	1	Villeneuve-d'Ascq	1016	50.61669	3.16664	480
+vilnia	1	Vilnius	1809	54.68916	25.2798	603
+	2	Naujoji Vilnia	1809	54.69515	25.41969	427
+vilniansk	1	Vilnyansk	3593	47.94768	35.44034	418
+vilnias	1	Vilnius	1809	54.68916	25.2798	603
+vilniaus miestas	1	Vilnius	1809	54.68916	25.2798	603
+vilnious	1	Vilnius	1809	54.68916	25.2798	603
+vilnis	1	Vilnius	1809	54.68916	25.2798	603
+vilnius	0	Vilnius	1809	54.68916	25.2798	603
+vilnius quarter	0	Vilnius Quarter	3606	51.52931	30.75371	296
+vilniuskyi kvartal	1	Vilnius Quarter	3606	51.52931	30.75371	296
+vilnjansk	1	Vilnyansk	3593	47.94768	35.44034	418
+vilnjov	1	Villeneuve	549	46.39869	6.92654	364
+vilnjov dask	1	Villeneuve-d'Ascq	1016	50.61669	3.16664	480
+vilnjov de ber	1	Villeneuve-de-Berg	1020	44.55699	4.50215	343
+vilnjov lez avinon	1	Villeneuve-lès-Avignon	1027	43.96773	4.79258	413
+vilnjov lube	1	Villeneuve-Loubet	1026	43.6579	7.12233	416
+vilnjov sen zhorzh	1	Villeneuve-Saint-Georges	1024	48.73219	2.44925	449
+vilnjov sjur lo	1	Villeneuve-sur-Lot	1015	44.40854	0.70415	441
+vilnjov tolozan	1	Villeneuve-Tolosane	1027	43.52316	1.34102	397
+vilnjus	1	Vilnius	1809	54.68916	25.2798	603
+vilnjuskij kvartal	1	Vilnius Quarter	3606	51.52931	30.75371	296
+vilno	1	Vilnius	1809	54.68916	25.2798	603
+vilnogirsk	1	Vilnohirsk	3588	48.48416	34.01708	434
+vilnohirsk	0	Vilnohirsk	3588	48.48416	34.01708	434
+vilnoks la grand	1	Villenauxe-la-Grande	1018	48.58333	3.55	343
+vilnov	1	Villeneuve	549	46.39869	6.92654	364
+vilnov dask	1	Villeneuve-d'Ascq	1016	50.61669	3.16664	480
+vilnsdorf	1	Wilnsdorf	751	50.81667	8.1	433
+vilntenfels	1	Wildenfels	745	50.66784	12.60886	361
+vilnua	1	Villenoy	1024	48.94112	2.8602	359
+vilnues	1	Vilnius	1809	54.68916	25.2798	603
+vilnus	1	Vilnius	1809	54.68916	25.2798	603
+vilny	1	Vilne	3588	47.63788	34.81667	374
+vilnyansk	0	Vilnyansk	3593	47.94768	35.44034	418
+vilnyus	1	Vilnius	1809	54.68916	25.2798	603
+vilnyuskyi kvartal	1	Vilnius Quarter	3606	51.52931	30.75371	296
+vilnyy	1	Vilne	3588	47.63788	34.81667	374
+viloati arbil	1	Erbil	1405	36.19117	44.00943	621
+vilobi	1	Willoughby	3627	41.63977	-81.4065	435
+vilobi del penedes	0	Vilobí del Penedès	964	41.38333	1.65	100
+vilobi donyar	0	Vilobí d'Onyar	964	41.88333	2.75	100
+viloco	0	Viloco	352	-16.95	-67.55	328
+vilojati bak giang	1	Bắc Giang	3758	21.27307	106.1946	565
+vilojati bandundu	1	Bandundu Province	504	-3.31687	17.38063	531
+vilojati bengazi	1	Benghazi	1873	32.11486	20.06859	588
+vilojati groningen	1	Groningen	2414	53.21917	6.56667	539
+vilojati karbalo	1	Karbala	1404	32.61603	44.02488	609
+vilojati kuang ngaj	1	Quảng Ngãi	3763	15.12047	108.79232	544
+vilojati lao kai	1	Lào Cai	3745	22.48556	103.97066	512
+vilojati novatsi	1	Novaci	2067	41.04197	21.45866	337
+vilojati puehrto plata	1	Puerto Plata	788	19.79344	-70.6884	516
+vilojati surt	1	Sirte	1886	31.20892	16.58866	503
+vilojati tej nin	1	Tây Ninh	3750	11.31004	106.09828	513
+vilok	1	Vylok	3599	48.11034	22.8389	350
+vilond	1	Bīland	1427	34.3918	58.70066	370
+vilonia	0	Vilonia	3630	35.08398	-92.20793	365
+vilopriu	0	Vilopriu	964	42.1	3	229
+vilor	1	Illinka	3586	45.81784	33.79482	306
+viloria	0	Viloria	959	41.44604	-4.38356	260
+viloria de rioja	0	Viloria de Rioja	959	42.42608	-3.10056	185
+viloria la buena	1	Valoria la Buena	959	41.79966	-4.53055	284
+vilos	2	Los Vilos	589	-31.91292	-71.50045	426
+vilou grouv	1	Willow Grove	3639	40.144	-75.11573	420
+vilou krik	1	Willow Creek	3656	40.93958	-123.63144	324
+vilou ouk	1	Willow Oak	3621	27.91614	-82.01786	383
+vilou park	1	Willow Park	3618	32.76263	-97.65058	369
+vilou springs	1	Willow Springs	3634	36.99228	-91.96987	333
+vilou vali	1	Willow Valley	3655	34.91195	-114.60663	303
+viloubruk	1	Willowbrook	3656	33.91696	-118.25507	456
+vilous	1	Willows	3656	39.52433	-122.19359	378
+vilova	1	Vilovo	2776	45.24859	20.15521	304
+vilovatovo	0	Vilovatovo	2787	56.1724	46.60134	311
+vilovi	1	Vilobí del Penedès	964	41.38333	1.65	100
+vilovi de onar	1	Vilobí d'Onyar	964	41.88333	2.75	100
+vilovik	1	Willowick	3627	41.6331	-81.46873	415
+vilovo	0	Vilovo	2776	45.24859	20.15521	304
+vilparizi	1	Villeparisis	1024	48.94208	2.61463	438
+vilpashija	1	Gornozavodsk	2783	58.37314	58.32607	411
+vilppula	0	Vilppula	984	62.02121	24.50483	373
+vilpre	1	Villepreux	1024	48.82815	1.9976	400
+vilque	0	Vilque	2504	-15.76667	-70.25859	287
+vilque chico	0	Vilque Chico	2504	-15.21462	-69.68855	272
+vilre	1	Villerest	1020	45.99539	4.03463	364
+vilreal	1	Villeréal	1015	44.63746	0.74306	311
+vilrejk	1	Wilrijk	255	51.16734	4.39513	462
+vilrju	1	Villerupt	1018	49.46715	5.93202	399
+vils	0	Vils	149	47.55	10.63333	318
+vils pojnt	1	Wills Point	3618	32.7093	-96.0083	355
+vilsana	1	Vilshana	3594	49.21708	31.2177	347
+vilsanesti	1	Olari	2733	44.30783	24.20857	301
+vilsbiburg	0	Vilsbiburg	747	48.45296	12.35604	406
+vilsdruf	1	Wilsdruff	745	51.05199	13.53657	414
+vilsdrufa	1	Wilsdruff	745	51.05199	13.53657	414
+vilseck	0	Vilseck	747	49.6148	11.80261	382
+vilsele	1	Wilsele	255	50.89188	4.69769	399
+vilsen	1	Bruchhausen-Vilsen	754	52.82931	8.99066	379
+vilshana	0	Vilshana	3594	49.21708	31.2177	347
+	0	Vilshana	3589	50.8201	34.02267	100
+vilshani	1	Vilshany	3598	50.0544	35.88233	383
+	1	Vilshany	3599	48.33863	23.61407	305
+vilshanka	0	Vilshanka	3600	48.23421	30.87285	366
+	0	Vilshanka	3605	50.01948	28.14347	100
+	2	Mala Vilshanka	3606	49.69729	30.07788	100
+vilshany	0	Vilshany	3598	50.0544	35.88233	383
+	0	Vilshany	3599	48.33863	23.61407	305
+vilsheim	0	Vilsheim	747	48.44882	12.10686	338
+vilshhet	1	Willstätt	748	48.54071	7.89314	396
+vilshofen	0	Vilshofen	747	48.62695	13.19222	422
+vilshofen an der donau	1	Vilshofen	747	48.62695	13.19222	422
+vilshtet	1	Willstätt	748	48.54071	7.89314	396
+vilson	1	Wilson	3636	35.72127	-77.91554	470
+	1	Wilson	3639	40.31007	-79.89144	388	Allegheny County
+	1	Wilson	3638	34.16204	-97.42586	324	Carter County
+	1	Wilson	3638	35.5076	-96.03472	321	Okmulgee County
+vilson konokochig	1	Wilson-Conococheague	3626	39.65351	-77.83157	336
+vilson konokochigju	1	Wilson-Conococheague	3626	39.65351	-77.83157	336
+vilsonia	1	Vilonia	3630	35.08398	-92.20793	365
+vilsons mills	1	Wilsons Mills	3636	35.58405	-78.35583	336
+vilsonvil	1	Wilsonville	3665	45.29984	-122.77371	436
+vilsonvill	1	Wilsonville	3665	45.29984	-122.77371	436
+	1	Wilsonville	3617	33.23428	-86.48359	330
+vilster	1	Wilster	756	53.92253	9.37465	365
+viltanez	1	Villetaneuse	1024	48.95833	2.34167	408
+vilten	1	Wilthen	745	51.09745	14.3929	380
+viltene	1	Wilthen	745	51.09745	14.3929	380
+vilton	1	Wilton	3641	41.19537	-73.4379	426
+	1	Wilton	3645	43.18007	-73.74429	424
+	1	Wilton	3656	38.41186	-121.27217	373
+	1	Wilton	1038	51.07926	-1.8621	355
+	1	Wilton	3648	41.58892	-91.01682	345
+	1	Wilton	3643	44.59284	-70.22812	334
+	1	Wilton	3652	42.84342	-71.73507	307
+vilton manors	1	Wilton Manors	3621	26.16036	-80.13893	409
+vilts	1	Wiltz	1816	49.96547	5.9339	368
+viltse	1	Vilce	1831	56.42032	23.54781	317
+viltses	1	Vilce	1831	56.42032	23.54781	317
+viluchinsk	1	Vilyuchinsk	2856	52.93196	158.40585	440
+vilucinsk	1	Vilyuchinsk	2856	52.93196	158.40585	440
+viluecinsk	1	Vilyuchinsk	2856	52.93196	158.40585	440
+vilueisk	1	Vilyuysk	2851	63.75136	121.63292	400
+vilufushi	0	Vilufushi	2260	2.50306	73.30859	332
+viluisk	1	Vilyuysk	2851	63.75136	121.63292	400
+vilujsk	1	Vilyuysk	2851	63.75136	121.63292	400
+vilujska	1	Vilyuysk	2851	63.75136	121.63292	400
+vilvek	1	Villevêque	1021	47.56095	-0.42383	344
+vilverak	1	Villeveyrac	1027	43.5009	3.60616	340
+vilvestre	0	Vilvestre	959	41.10636	-6.72725	273
+vilvestre del pinar	1	Vilviestre del Pinar	959	41.95033	-3.07803	288
+vilviestre del pinar	0	Vilviestre del Pinar	959	41.95033	-3.07803	288
+vilvokans	1	Villevocance	1020	45.22481	4.58827	305
+vilvoorde	0	Vilvoorde	255	50.92814	4.42938	457
+vilvoorde peutie	1	Peutie	255	50.928	4.454	343
+vilvorde	1	Vilvoorde	255	50.92814	4.42938	457
+vilya	0	Vilya	2810	55.24556	42.20889	356
+vilya karlos pas	1	Villa Carlos Paz	128	-31.4183	-64.49008	484
+vilyaka	1	Viļaka	1830	57.18458	27.6722	306
+vilyalba de duero	1	Villalba de Duero	959	41.68243	-3.74443	279
+vilyandi	1	Viljandi	897	58.36319	25.59159	424
+vilyane	1	Viļāni	1832	56.55253	26.92449	343
+vilyani	1	Viļāni	1832	56.55253	26.92449	343
+vilyanueva del rosario	1	Villanueva del Rosario	947	36.99679	-4.36535	353
+vilyanuv	1	Wilanów	2572	52.16311	21.08748	415
+vilyany	1	Viļāni	1832	56.55253	26.92449	343
+vilyevo	1	Viljevo	1248	45.75139	18.06306	300
+vilyeyka	1	Vileyka	456	54.4914	26.9111	442
+vilyuchinsk	0	Vilyuchinsk	2856	52.93196	158.40585	440
+vilyuisk	1	Vilyuysk	2851	63.75136	121.63292	400
+vilyusk	1	Vilyuysk	2851	63.75136	121.63292	400
+vilyuysk	0	Vilyuysk	2851	63.75136	121.63292	400
+vilyuyskiy	1	Selenginsk	2849	52.00639	106.86472	412
+vilzhif	1	Villejuif	1024	48.7939	2.35992	468
+vilzhjuif	1	Villejuif	1024	48.7939	2.35992	468
+vilzhuif	1	Villejuif	1024	48.7939	2.35992	468
+vilzhust	1	Villejust	1024	48.68304	2.2361	324
+vim	1	Maria Taferl	143	48.22702	15.15954	247
+vima	1	Wima	3184	8.30052	-11.20455	357
+vima mica	0	Vima Mică	2771	47.4	23.71667	321
+vimai	1	Phimai	3347	15.22324	102.49473	412
+vimaria	1	Weimar	744	50.9803	11.32903	481
+vimauma	1	Wimauma	3621	27.71253	-82.29898	381
+vimayapura	1	Phimai	3347	15.22324	102.49473	412
+vimberli	1	Wimberley	3618	29.99744	-98.09862	343
+vimbldon	1	Wimbledon	1038	51.42212	-0.20805	453
+vimbldonas	1	Wimbledon	1038	51.42212	-0.20805	453
+vimbodi	0	Vimbodí	964	41.40069	1.05056	302
+vimeiro	0	Vimeiro	2672	39.17768	-9.31702	317
+vimerbis	1	Vimmerby	2937	57.66588	15.85515	391
+vimerbju	1	Vimmerby	2937	57.66588	15.85515	391
+vimercate	0	Vimercate	1466	45.61545	9.36801	436
+vimercati	2	Torlino Vimercati	1466	45.41747	9.59476	244
+vimere	1	Wimereux	1016	50.76963	1.61139	388
+vimerkate	1	Vimercate	1466	45.61545	9.36801	436
+vimeu	2	Feuquières-en-Vimeu	1016	50.05982	1.60465	339
+vimi	1	Vimy	1016	50.37243	2.81034	368
+vimianzo	0	Vimianzo	962	43.10988	-9.03351	100
+vimieiro	1	Vimeiro	2672	39.17768	-9.31702	317
+vimij	1	Wimille	1016	50.76418	1.63137	368
+vimil	1	Wimille	1016	50.76418	1.63137	368
+vimin	1	Vimines	1020	45.5464	5.86523	321
+viminario	2	San Pietro Viminario	1462	45.24501	11.82049	307
+vimines	0	Vimines	1020	45.5464	5.86523	321
+vimioso	0	Vimioso	2676	41.58473	-6.52767	100
+vimmeno	1	Wimmenau	1018	48.91217	7.42189	305
+vimmerbju	1	Vimmerby	2937	57.66588	15.85515	391
+vimmerby	0	Vimmerby	2937	57.66588	15.85515	391
+vimmis	1	Wimmis	540	46.67587	7.63972	335
+vimo	1	Wymore	3651	40.12222	-96.66252	315
+vimodrone	0	Vimodrone	1466	45.51461	9.28772	423
+vimori	1	Vimory	1019	47.94786	2.68701	304
+vimory	0	Vimory	1019	47.94786	2.68701	304
+vimoutiers	0	Vimoutiers	1023	48.92772	0.19835	360
+vimpac	1	Wimpassing an der Leitha	146	47.91667	16.43333	323
+vimpas	1	Wimpassing an der Leitha	146	47.91667	16.43333	323
+vimpassing na lajte	1	Wimpassing an der Leitha	146	47.91667	16.43333	323
+vimpeli	0	Vimpeli	986	63.16187	23.81922	342
+vimperk	0	Vimperk	736	49.05857	13.78286	391
+vimpornk	1	Vyborg	2826	60.70763	28.75283	490
+	1	Viborg	770	56.45319	9.40201	462
+vimrjo	1	Wimereux	1016	50.76963	1.61139	388
+vimsgajm	1	Wimsheim	748	48.85	8.83333	343
+vimshaym	1	Wimsheim	748	48.85	8.83333	343
+vimskhajm	1	Wimsheim	748	48.85	8.83333	343
+vimute	1	Vimoutiers	1023	48.92772	0.19835	360
+vimutium	1	Weymouth	1038	50.61448	-2.45991	473
+vimy	0	Vimy	1016	50.37243	2.81034	368
+vin	1	Vienna	142	48.20849	16.37208	653
+	1	Vinh	3737	18.67337	105.69232	590
+	1	Vinnytsya	3592	49.2322	28.46871	563
+vin bon	1	Sainte-Lizaigne	1019	47.00695	2.02266	307
+vin grouv	1	Vine Grove	3624	37.81007	-85.98135	376
+vin long	1	Vĩnh Long	3751	10.25369	105.9722	514
+vina	2	La Viña	134	-25.46744	-65.56691	334
+	2	San Juan de Viña	2294	19.34412	-101.47858	302
+vina del mar	0	Viña del Mar	586	-33.02457	-71.55183	552
+vina malaga	1	Torre del Mar	947	36.742	-4.09291	434
+vinac	0	Viñac	2507	-12.93111	-75.77861	244
+vinacourt	1	Vignacourt	1016	50.01236	2.19743	335
+vinadio	0	Vinadio	1467	44.30759	7.17628	262
+vinaixa	0	Vinaixa	964	41.43333	0.98333	277
+vinal haven	1	Vinalhaven	3643	44.04814	-68.8317	311
+vinales	0	Viñales	683	22.61892	-83.70694	443
+vinalesa	0	Vinalesa	949	39.53333	-0.36667	341
+vinalhaven	0	Vinalhaven	3643	44.04814	-68.8317	311
+vinalkhavehn	1	Vinalhaven	3643	44.04814	-68.8317	311
+vinalmont	0	Vinalmont	256	50.56329	5.23155	315
+vinamak	1	Winamac	3622	41.05143	-86.60306	338
+vinantskill	1	Wynantskill	3645	42.69675	-73.64428	352
+vinarborg	1	Vienna	142	48.20849	16.37208	653
+vinarice	0	Vinařice	731	50.17585	14.09106	333
+vinaros	0	Vinaròs	949	40.47033	0.47559	445
+vinarose	1	Vinaròs	949	40.47033	0.47559	445
+vinaroz	1	Vinaròs	949	40.47033	0.47559	445
+vinas	0	Viñas	959	41.7733	-6.47117	100
+	2	Pueblo Nuevo Viñas	1148	14.22576	-90.47613	363
+vinas del sol	0	Viñas del Sol	2293	32.62694	-115.54667	340
+vinassan	0	Vinassan	1027	43.20443	3.07463	333
+vinateria	2	Benito Juárez (Vinatería)	2291	25.97376	-108.87315	332
+vinateros	0	Vinateros	963	40.40525	-3.64249	393
+vinatori	1	Vânători	2759	45.73333	27.25	374
+	1	Vânători	2763	44.24278	22.92889	366
+	1	Vânători	2770	45.53333	28.01667	362
+	1	Vânători	2754	46.23333	24.93333	357
+	1	Vânători	2739	47.23333	27.53333	312	Comuna Popricani
+	1	Vânători	2746	46.62456	21.67332	308
+	1	Vânători	2739	47.3598	26.76423	307	Comuna Vânãtori
+vinatori neamt	1	Vânători-Neamţ	2755	47.2	26.31667	386
+vinatorii mari	1	Vânătorii Mari	2737	44.48898	25.54548	317
+vinatorii mici	1	Vânătorii Mici	2737	44.49028	25.55889	370
+vinau	1	Wynau	540	47.2557	7.81626	321
+vinay	0	Vinay	1020	45.20832	5.40646	358
+vinca	0	Vinča	2775	44.75907	20.61747	382
+	0	Vinça	1027	42.64456	2.52784	326
+vince	1	Ross	3627	39.31228	-84.6505	353
+vincendo	0	Vincendo	2732	-21.37104	55.67013	370
+vincennes	0	Vincennes	1024	48.8486	2.43769	466
+	0	Vincennes	3622	38.67727	-87.52863	426
+vincent	0	Vincent	3656	34.50055	-118.11646	420	34.50° N 118.12° W
+	0	Vincent	3656	34.09836	-117.92383	420	34.10° N 117.92° W
+	0	Vincent	3617	33.38455	-86.41192	333
+	0	Vincent	154	-19.28341	146.76463	307
+	2	Saint-Vincent	1474	45.75082	7.64815	360
+	2	Jonquières-Saint-Vincent	1027	43.82809	4.56327	347
+	2	Pont-Saint-Vincent	1018	48.60519	6.0985	333
+	2	Cambron-Saint-Vincent	256	50.58493	3.92186	301
+vincent cdp	1	Vincent	3656	34.09836	-117.92383	420	34.10° N 117.92° W
+vincent de mercuze	2	Saint-Vincent-de-Mercuze	1020	45.37215	5.95424	317
+vincent de paul	2	Saint-Vincent-de-Paul	470	45.61678	-73.64918	418
+	2	Saint-Vincent de Paul	1024	48.88075	2.35513	401
+	2	Saint-Vincent-de-Paul	1015	43.74431	-1.00662	342	Landes
+	2	Saint-Vincent-de-Paul	1015	44.95421	-0.46887	306	Gironde
+vincent de tyrosse	2	Saint-Vincent-de-Tyrosse	1015	43.66071	-1.30428	377
+vincent des landes	2	Saint-Vincent-des-Landes	1021	47.65578	-1.49547	316
+vincent du gard	1	Jonquières-Saint-Vincent	1027	43.82809	4.56327	347
+vincent saint martin	2	Nil-Saint-Vincent-Saint-Martin	256	50.64331	4.68172	336
+vincent square	0	Vincent Square	1038	51.49292	-0.13179	371
+vincent sur graon	2	Saint-Vincent-sur-Graon	1021	46.51723	-1.38956	306
+vincent sur oust	2	Saint-Vincent-sur-Oust	1022	47.69996	-2.1469	308
+vincent town	1	Vincentown	3637	39.934	-74.74849	439
+vincente	2	San Vincente	2549	13.4068	121.175	344
+vincentia	0	Vincentia	155	-35.06825	150.6748	350
+vincentown	0	Vincentown	3637	39.934	-74.74849	439
+vincents cross roads	1	Red Bay	3617	34.43982	-88.14087	350
+vincents crossroads	1	Red Bay	3617	34.43982	-88.14087	350
+vincents town	1	Vincentown	3637	39.934	-74.74849	439
+vincenttown	1	Vincentown	3637	39.934	-74.74849	439
+vincenzo	2	San Vincenzo	1470	43.09061	10.54246	379
+	2	San Vincenzo	1463	44.73878	11.43668	329
+	2	Castel San Vincenzo	1473	41.65543	14.06178	265
+vincenzo la costa	2	San Vincenzo la Costa	1456	39.36544	16.1511	284
+vincenzo valle roveto	2	San Vincenzo Valle Roveto	1471	41.84452	13.53566	235
+vincer	1	Winzer	747	48.72285	13.07751	360
+vinces	0	Vinces	881	-1.55637	-79.75249	451
+vincester	1	Winchester	1038	51.06513	-1.3187	466
+vincesteris	1	Winchester	1038	51.06513	-1.3187	466
+vincestro	1	Winchester	3619	39.18566	-78.16333	444
+vincey	0	Vincey	1018	48.33749	6.33134	334
+vincha	1	Vinča	2775	44.75907	20.61747	382
+vinchehstehr	1	Winchester	1038	51.06513	-1.3187	466
+vinchendon	1	Winchendon	3642	42.6862	-72.04397	363
+vinchestehr	1	Winchester	3660	36.12997	-115.11889	445
+vinchester	1	Winchester	1038	51.06513	-1.3187	466
+	1	Winchester	3660	36.12997	-115.11889	445
+	1	Winchester	3619	39.18566	-78.16333	444
+	1	Winchester	3642	42.45232	-71.137	433
+	1	Winchester	3624	37.99008	-84.17965	427
+	1	Winchester	3629	35.18592	-86.11221	393
+	1	Winchester	3622	40.17199	-84.98135	368
+	1	Winchester	3656	33.70697	-117.08447	341
+	1	Winchester	3652	42.77342	-72.38314	324
+	1	Winchester	3634	38.59033	-90.5279	319
+	1	Winchester	3633	39.62977	-90.45624	318
+	1	Winchester	3627	38.94174	-83.65075	302
+vinchester centr	1	Winchester Center	3641	41.9001	-73.13483	404
+vinchester park	1	Winchester Park	3639	40.05511	-75.02962	298
+vinchi	1	Vinci	1470	43.78133	10.92365	318
+vinchia	0	Vinchia	1378	22.21027	71.37967	409
+vinchiaturo	0	Vinchiaturo	1473	41.49282	14.592	323
+vinchina	0	Vinchina	129	-28.75964	-68.20692	345
+vinchio	0	Vinchio	1467	44.81095	8.32094	259
+vinchos	0	Vinchos	2511	-13.24193	-74.35433	283
+vinci	0	Vinci	1470	43.78133	10.92365	318
+vincis	1	Vinci	1470	43.78133	10.92365	318
+vinco	0	Vinco	3639	40.40507	-78.85558	312
+vincoli	2	San Pietro In Vincoli	1463	44.30051	12.14556	321
+vind gap	1	Wind Gap	3639	40.84815	-75.29157	343
+vind lejk	1	Wind Lake	3647	42.82946	-88.1587	373
+vind point	1	Wind Point	3647	42.78446	-87.76619	324
+vindac	1	Vendat	1020	46.16387	3.35366	333
+vindakh	1	Windach	747	48.06667	11.03333	354
+vindam	1	Wyndham	3619	37.69848	-77.61249	399
+vindasca	1	Venasque	1026	43.99595	5.14666	302
+vindau	1	Ventspils	1835	57.39485	21.56121	451
+vindava	1	Ventspils	1835	57.39485	21.56121	451
+vindax	1	Windach	747	48.06667	11.03333	354
+vindber	1	Windber	3639	40.2398	-78.83502	360
+vindeby	0	Vindeby	768	55.04489	10.61309	337
+vindel	0	Vindel	951	40.58743	-2.3806	160
+vindeln	0	Vindeln	2929	64.20175	19.71945	338
+vindelsbakh	1	Windelsbach	747	49.4	10.3	302
+vindelsbax	1	Windelsbach	747	49.4	10.3	302
+vindemer	1	Windemere	3618	30.45886	-97.66066	302
+vindemir	1	Windemere	3618	30.45886	-97.66066	302
+vinden am zee	1	Winden am See	146	47.9501	16.7556	314
+vinder	1	Winder	3632	33.99261	-83.72017	419
+vinderei	0	Vinderei	2736	46.15	27.8	367
+vinderhaute	1	Vinderhoute	255	51.08764	3.64158	308
+vinderhoute	0	Vinderhoute	255	51.08764	3.64158	308
+vindermir	1	Windermere	3621	28.49556	-81.5348	351
+vinderup	0	Vinderup	770	56.48176	8.77991	349
+vinderup garde	1	Vinderup	770	56.48176	8.77991	349
+vindguk	1	Windhoek	2330	-22.55941	17.08323	589
+vindho	2	San Miguel Vindho	2273	19.98996	-99.32613	390
+vindhuk	1	Windhoek	2330	-22.55941	17.08323	589
+vindhuka	1	Windhoek	2330	-22.55941	17.08323	589
+vindhukas	1	Windhoek	2330	-22.55941	17.08323	589
+vindhuko	1	Windhoek	2330	-22.55941	17.08323	589
+vindi gills	1	Windy Hills	3624	38.27396	-85.63441	339
+vindi khills	1	Windy Hills	3624	38.27396	-85.63441	339
+vindi khils	1	Windy Hills	3624	38.27396	-85.63441	339
+vindin les betheune	1	Vendin-lès-Béthune	1016	50.54012	2.60043	341
+vindin lvieil	1	Vendin-le-Vieil	1016	50.47385	2.86674	383
+vindinge	0	Vindinge	767	55.62298	12.1387	351
+	2	Neder Vindinge	767	55.03211	11.88356	328
+vindisesenbax	1	Windischeschenbach	747	49.80108	12.1571	375
+vindisheshenbakh	1	Windischeschenbach	747	49.80108	12.1571	375
+vindishgarsten	1	Windischgarsten	148	47.72223	14.32755	337
+vindishlojba	1	Windischleuba	744	51.01556	12.46914	335
+vindkhag baj perg	1	Windhaag bei Perg	148	48.28582	14.68091	283
+vindkhag perg	1	Windhaag bei Perg	148	48.28582	14.68091	283
+vindkhagen	1	Windhagen	749	50.64121	7.35352	365
+vindkham	1	Windham	3641	41.69982	-72.15702	436
+	1	Windham	3652	42.80064	-71.30423	412
+	1	Windham	3627	41.23506	-81.04926	335
+vindkhuk	1	Windhoek	2330	-22.55941	17.08323	589
+vindkrest	1	Windcrest	3618	29.51551	-98.38029	376
+vindmur	1	Wyndmoor	3639	40.08122	-75.18934	374
+vindobona	1	Vienna	142	48.20849	16.37208	653
+vindocinum	1	Vendôme	1019	47.79292	1.06556	428
+vindom	1	Windom	3649	43.86635	-95.11694	366
+vindorbaute	1	Vinderhoute	255	51.08764	3.64158	308
+vindou rok	1	Window Rock	3655	35.68057	-109.05259	343
+vindov rok	1	Window Rock	3655	35.68057	-109.05259	343
+vindsbakh	1	Windsbach	747	49.24786	10.82651	380
+vindsbax	1	Windsbach	747	49.24786	10.82651	380
+vindsor	1	Windsor	3634	38.53224	-93.52215	345
+	1	Windsor	3636	35.55294	-77.36108	334	Pitt County
+vindsor khehjts	1	Windsor Heights	3648	41.59777	-93.70828	369
+vindsor loks	1	Windsor Locks	3641	41.92926	-72.62731	410
+vinduneta	1	Besné	1021	47.39738	-2.09137	335
+vinduque	1	Windhoek	2330	-22.55941	17.08323	589
+vindxuk	1	Windhoek	2330	-22.55941	17.08323	589
+vindzor	1	Windsor	469	42.30008	-83.01654	536
+	1	Windsor	3659	40.47748	-104.90136	451
+	1	Windsor	1038	51.48333	-0.6	450
+	1	Windsor	3641	41.8526	-72.6437	446
+	1	Windsor	3656	38.54713	-122.81638	444
+	1	Windsor	470	45.56678	-71.99909	373
+	1	Windsor	471	44.98345	-64.13204	359
+	1	Windsor	3636	35.99849	-76.94606	358	Bertie County
+	1	Windsor	3647	43.21833	-89.34151	355
+	1	Windsor	3634	38.53224	-93.52215	345
+	1	Windsor	3619	36.80848	-76.74412	343
+	1	Windsor	3643	44.31063	-69.5806	336
+	1	Windsor	3654	43.48035	-72.38481	332
+	1	Windsor	3639	39.91621	-76.58441	317
+	1	Windsor	3633	39.44087	-88.59478	307
+vindzor gajts	1	Windsor Heights	3648	41.59777	-93.70828	369
+vindzor loks	1	Windsor Locks	3641	41.92926	-72.62731	410
+vindzoras	1	Windsor	469	42.30008	-83.01654	536
+	1	Windsor	1038	51.48333	-0.6	450
+vindzoro	1	Windsor	469	42.30008	-83.01654	536
+vine	1	Vienna	142	48.20849	16.37208	653
+vine de bretan	1	Vigneux-de-Bretagne	1021	47.32545	-1.73732	371
+vine grove	0	Vine Grove	3624	37.81007	-85.98135	376
+vine hill	0	Vine Hill	3656	38.00853	-122.09608	358
+vine sir sen	1	Vigneux-sur-Seine	1024	48.70291	2.41357	443
+vine sjur sen	1	Vigneux-sur-Seine	1024	48.70291	2.41357	443
+vinea maris	1	Viña del Mar	586	-33.02457	-71.55183	552
+vinebejgo	1	Winnebago	3649	43.76773	-94.16579	314
+vinebre	0	Vinebre	964	41.18464	0.58945	266
+vinedo	2	San José de Viñedo	2292	25.64917	-103.40055	330
+vinedos guadalupe	2	Ex-Viñedos Guadalupe	2298	21.95944	-102.27417	355
+vinegar hill	1	Poplar Bluff	3634	36.757	-90.39289	424
+vinegra de morana	0	Viñegra de Moraña	959	40.85074	-4.92115	196
+vinei	1	Wignehies	1016	50.0155	4.00913	353
+vinej sen firmen	1	Vineuil-Saint-Firmin	1016	49.20024	2.49567	319
+vinejard	1	Vineyard	3658	40.29704	-111.7467	351
+vinejok	1	Winejok	3240	9.01222	27.57081	548
+vineland	0	Vineland	3637	39.48623	-75.02573	478
+	0	Vineland	469	43.15132	-79.39449	361
+	0	Vineland	3649	46.16357	-93.75747	300
+	1	Southern Pines	3636	35.17405	-79.39225	413
+	1	Clarkston	3663	46.41629	-117.04557	386
+	1	Whiteville	3636	34.33878	-78.70307	375
+	2	South Vineland	3637	39.44595	-75.02879	476
+	2	Clarkston Heights-Vineland	3663	46.38742	-117.083	380
+vinemaka	1	Winnemucca	3660	40.97296	-117.73568	390
+vinenden	1	Winnenden	748	48.87563	9.39819	448
+viner	1	Winner	3646	43.37667	-99.85901	345
+viner noistat	1	Wiener Neustadt	143	47.80485	16.23196	470
+viner nojdorf	1	Wiener Neudorf	143	48.08278	16.31384	398
+viner nojshhat	1	Wiener Neustadt	143	47.80485	16.23196	470
+viner nojshtadt	1	Wiener Neustadt	143	47.80485	16.23196	470
+viner nojshtat	1	Wiener Neustadt	143	47.80485	16.23196	470
+viner nojstadt	1	Wiener Neustadt	143	47.80485	16.23196	470
+vinerea	0	Vinerea	2741	45.88632	23.35289	339
+vines	1	Venus	3618	32.43347	-97.10251	352
+	2	The Vines	151	-31.75492	116.00238	338
+vinesti	1	Săvârşin	2746	46.01667	22.23333	351
+vinetka	1	Winnetka	3633	42.10808	-87.7359	410
+vineuil	0	Vineuil	1019	47.5838	1.37601	384	Loire-et-Cher
+	0	Vineuil	1019	46.90038	1.63543	306	Indre
+	1	Vineuil-Saint-Firmin	1016	49.20024	2.49567	319
+vineuil saint firmin	0	Vineuil-Saint-Firmin	1016	49.20024	2.49567	319
+vineuse	2	La Roche-Vineuse	1025	46.34524	4.72023	315
+vineux	2	Saint-Bris-le-Vineux	1025	47.74396	3.64922	304
+vineyard	0	Vineyard	3656	38.46449	-121.34692	440
+	0	Vineyard	3658	40.29704	-111.7467	351
+	0	Vineyard	155	-33.64995	150.85259	278
+	1	Rochelle	3632	31.95101	-83.45627	305
+vineyard grove	1	Oak Bluffs	3642	41.45554	-70.56781	358
+vineyard haven	0	Vineyard Haven	3642	41.45398	-70.6012	333
+vineyards	0	Vineyards	3621	26.22373	-81.72798	353
+vinez	0	Vinež	1241	45.09806	14.10694	307
+vinezh	1	Vinež	1241	45.09806	14.10694	307
+vinezzia	1	Venice	1462	45.43713	12.33265	471
+vinfild	1	Winfield	3623	37.23975	-96.99559	409
+	1	Winfield	3633	41.8617	-88.1609	399
+	1	Winfield	3622	41.40531	-87.27531	373
+	1	Winfield	3617	33.92899	-87.81725	366
+	1	Winnfield	3625	31.92558	-92.64131	366
+	1	Winfield	3640	38.53314	-81.89347	337
+	1	Winfield	3637	40.6426	-74.28543	318
+	1	Winfield	3634	38.99727	-90.73846	316
+	1	Winfield	3648	41.12308	-91.44127	306
+vinga	0	Vinga	2746	46.01667	21.2	380
+vinga noua	1	Vinga	2746	46.01667	21.2	380
+vingaker	0	Vingåker	2939	59.0433	15.87374	366
+vingat	1	Wingate	3636	34.98432	-80.44923	359
+vingen sjur moder	1	Wingen-sur-Moder	1018	48.919	7.37955	320
+vingering	1	Winhöring	747	48.26667	12.65	369
+vingl	1	Vinnitsy	2826	60.62867	34.77302	334
+vingoker	1	Vingåker	2939	59.0433	15.87374	366
+vingst	1	Wingst	754	53.73572	9.08054	356
+vingt cinq	0	Vingt Cinq	2244	-10.38803	56.61795	241
+vingts	2	Quinze-Vingts	1024	48.84656	2.37439	442
+vinh	0	Vinh	3737	18.67337	105.69232	590
+	2	Trà Vinh	3751	9.94719	106.34225	520
+	2	Yên Vinh	3737	18.66667	105.66667	503
+	2	Khánh Vĩnh	3760	12.28355	108.9047	100
+vinh an	0	Vĩnh An	3748	11.08901	107.03516	100
+vinh binh	0	Vĩnh Bình	3757	10.34498	106.58056	100
+vinh chau	0	Vĩnh Châu	3753	9.32439	105.98006	526
+vinh dien	1	Điện Bàn	3766	15.88853	108.25447	536
+vinh fairfield	1	Fairfield Bay	3630	35.59424	-92.27793	336
+vinh hoa	1	Ấp Hòa Thanh	3752	11.03333	108.16667	317
+vinh hung	0	Vĩnh Hưng	3750	10.89067	105.78495	100
+vinh khang	1	Yongkang	3551	23.02444	120.25556	537
+vinh linh	1	Hồ Xá	3747	17.06836	107.0052	411
+vinh loc	0	Vĩnh Lộc	3738	18.44949	105.72107	348
+	0	Vĩnh Lộc	3756	20.05438	105.61567	100
+	2	Thị Trấn Vĩnh Lộc	3741	22.1436	105.27192	100
+vinh loi	1	Bạc Liêu	3749	9.29414	105.72776	519
+	1	Vĩnh Bình	3757	10.34498	106.58056	100
+vinh long	0	Vĩnh Long	3751	10.25369	105.9722	514
+vinh ninh	1	Ninh Giang	3771	20.73083	106.39789	100
+vinh quang	2	Thị Trấn Vinh Quang	3741	22.74085	104.67956	100
+vinh thanh	0	Vĩnh Thạnh	3753	10.22263	105.39841	499
+	0	Vĩnh Thạnh	3755	14.10884	108.78381	100
+vinh thinh	1	Vĩnh Thạnh	3755	14.10884	108.78381	100
+vinh thuan	0	Vĩnh Thuận	3754	9.50802	105.25747	100
+vinh tru	0	Vĩnh Trụ	3740	20.5602	106.02812	100
+vinh trung	1	Tú Trưng	3743	21.19889	105.53278	388
+vinh tuong	0	Vĩnh Tường	3743	21.2165	105.51249	378
+vinh tuy	0	Vĩnh Tuy	3739	21	105.88333	494
+	1	Thị Trấn Vĩnh Tuy	3741	22.27441	104.89091	375
+vinh yen	0	Vĩnh Yên	3743	21.30891	105.60489	508
+	2	Khánh Vĩnh Yên	3738	18.46312	105.7131	401
+vinhaes	1	Vinhais	2676	41.83509	-7.00501	396
+vinhais	0	Vinhais	2676	41.83509	-7.00501	396
+vinhedo	0	Vinhedo	373	-23.02972	-46.97528	488
+vinhomes ocean city	1	Vinhomes Ocean Park	3739	20.9948	105.9465	478
+vinhomes ocean park	0	Vinhomes Ocean Park	3739	20.9948	105.9465	478
+vinhomes royal city	0	Vinhomes Royal City	3739	21.0028	105.8151	430
+vinhomes smart city	0	Vinhomes Smart City	3739	21.0045	105.7404	470
+vinhomes times city	0	Vinhomes Times City	3739	20.9945	105.8677	470
+vinhos	2	Arruda dos Vinhos	2672	38.98411	-9.07746	379
+	2	Figueiró dos Vinhos	2678	39.90413	-8.27511	319
+vinhyoring	1	Winhöring	747	48.26667	12.65	369
+vini	1	Winnie	3618	29.82022	-94.38408	351
+vinica	0	Vinica	2029	41.8812	22.51074	426
+	0	Vinica	1255	46.33611	16.14944	299
+	1	Vinnytsya	3592	49.2322	28.46871	563
+vinicja	1	Vinnytsya	3592	49.2322	28.46871	563
+vinicne	0	Viničné	3181	48.27188	17.30227	345
+vinicne sumice	0	Viničné Šumice	734	49.21358	16.82541	314
+viniegra de abajo	0	Viniegra de Abajo	961	42.15055	-2.8893	208
+viniegra de arriba	0	Viniegra de Arriba	961	42.09513	-2.83304	174
+vinigen	1	Wynigen	540	47.10586	7.66681	332
+vinihi loniግ	1	Vĩnh Long	3751	10.25369	105.9722	514
+viningen	1	Winningen	749	50.31667	7.51667	339
+vinings	0	Vinings	3632	33.86483	-84.46437	399
+vinings bridge	1	Vinings	3632	33.86483	-84.46437	399
+vinings station	1	Vinings	3632	33.86483	-84.46437	399
+vinipeg	1	Winnipeg	474	49.8844	-97.14704	587
+vinipega	1	Winnipeg	474	49.8844	-97.14704	587
+vinipegas	1	Winnipeg	474	49.8844	-97.14704	587
+vinipego	1	Winnipeg	474	49.8844	-97.14704	587
+vinipoppolis	1	Plovdiv	276	42.15387	24.75001	552
+vinis	1	Vinh	3737	18.67337	105.69232	590
+vinita	0	Vinita	3638	36.63869	-95.15413	375
+vinita city	1	Vinita	3638	36.63869	-95.15413	375
+vinita park	0	Vinita Park	3634	38.69005	-90.34262	328
+vinitsa	1	Vinnytsya	3592	49.2322	28.46871	563
+viniግti siniki	1	Vingt Cinq	2244	-10.38803	56.61795	241
+vinja del mar	1	Viña del Mar	586	-33.02457	-71.55183	552
+vinja del maras	1	Viña del Mar	586	-33.02457	-71.55183	552
+vinja del maro	1	Viña del Mar	586	-33.02457	-71.55183	552
+vinjajsh	1	Vinhais	2676	41.83509	-7.00501	396
+vinjakur	1	Vignacourt	1016	50.01236	2.19743	335
+vinjales	1	Viñales	683	22.61892	-83.70694	443
+vinjani	2	Donji Vinjani	1236	43.44613	17.24064	324
+	2	Gornji Vinjani	1236	43.48361	17.23583	307
+vinjard	1	Vineyard	3656	38.46449	-121.34692	440
+vinjard gejven	1	Vineyard Haven	3642	41.45398	-70.6012	333
+vinjard khejven	1	Vineyard Haven	3642	41.45398	-70.6012	333
+vinjards	1	Vineyards	3621	26.22373	-81.72798	353
+vinjen	1	Vĩnh Yên	3743	21.30891	105.60489	508
+vinjor	1	Windsor	1038	51.48333	-0.6	450
+vinju mare	1	Vânju-Mare	2763	44.42528	22.86972	383
+vinjulet	1	Vânjuleţ	2763	44.44111	22.7925	328
+vink	1	Wink	3618	31.75124	-103.15989	303
+vinkan	1	Vigan	2548	17.57472	120.38694	469
+vinkelgajd	1	Winkelhaid	747	49.38963	11.29888	360
+vinkelhayd	1	Winkelhaid	747	49.38963	11.29888	360
+vinkelkhajd	1	Winkelhaid	747	49.38963	11.29888	360
+vinkeveen	0	Vinkeveen	2416	52.21507	4.93372	337
+vinkh chau	1	Vĩnh Châu	3753	9.32439	105.98006	526
+vinkhauzen	1	Wienhausen	754	52.58021	10.18862	363
+vinkhering	1	Winhöring	747	48.26667	12.65	369
+vinkheringen	1	Wincheringen	749	49.60904	6.42597	318
+vinkhjoring	1	Winhöring	747	48.26667	12.65	369
+vinkivci	1	Vinkivtsi	3603	49.03403	27.23135	379
+vinkivtsi	0	Vinkivtsi	3603	49.03403	27.23135	379
+vinkkila	0	Vinkkilä	987	60.68333	21.71667	100
+vinkkilae	0	Vinkkilä	987	60.68333	21.71667	100
+vinklarn	1	Winklarn	747	49.42688	12.47986	317
+vinkler	1	Winkler	474	49.1817	-97.94104	410
+vinklera	1	Winkler	474	49.1817	-97.94104	410
+vinkleris	1	Winkler	474	49.1817	-97.94104	410
+vinklern	1	Winklern	147	46.87361	12.87472	285
+vinko	1	Vinco	3639	40.40507	-78.85558	312
+vinkot	1	Wyncote	3639	40.09455	-75.14879	348
+vinkovcai	1	Vinkovci	1237	45.28833	18.80472	445
+vinkovce	1	Vinkovci	1237	45.28833	18.80472	445
+vinkovci	0	Vinkovci	1237	45.28833	18.80472	445
+vinkovcy	1	Vinkovci	1237	45.28833	18.80472	445
+	1	Vinkivtsi	3603	49.03403	27.23135	379
+vinkovcze	1	Vinkovci	1237	45.28833	18.80472	445
+vinkt	0	Vinkt	255	51.00864	3.47878	316
+vinlok	1	Winlock	3663	46.49122	-122.9379	312
+vinna	1	Vinné	3175	48.80965	21.96757	321
+vinnamala	0	Vinnamāla	1371	13.90738	79.90855	432
+vinne	0	Vinné	3175	48.80965	21.96757	321
+vinnebago	1	Winnebago	3633	42.26613	-89.24122	348
+	1	Winnebago	3649	43.76773	-94.16579	314
+vinnebe	1	Winneba	1077	5.35113	-0.62313	485
+vinnebejgo	1	Winnebago	3649	43.76773	-94.16579	314
+vinnekonn	1	Winneconne	3647	44.11082	-88.71261	339
+vinnemakka	1	Winnemucca	3660	40.97296	-117.73568	390
+vinnemukka	1	Winnemucca	3660	40.97296	-117.73568	390
+vinnenden	1	Winnenden	748	48.87563	9.39819	448
+vinnetka	1	Winnetka	3656	34.21334	-118.57203	437
+vinnett	1	Winnett	3664	47.00276	-108.35207	228
+vinneuf	0	Vinneuf	1025	48.34795	3.14013	310
+vinni	0	Vinni	898	59.29583	26.43222	302
+	1	Winnie	3618	29.82022	-94.38408	351
+vinni asundus	1	Vinni	898	59.29583	26.43222	302
+vinnica	1	Vinnytsya	3592	49.2322	28.46871	563
+	1	Winnica	2572	52.64306	20.94114	276
+vinnicja	1	Vinnytsya	3592	49.2322	28.46871	563
+vinnicke	1	Vinnytske	3586	44.98129	33.7392	302
+vinnicki khutori	1	Vinnytski Khutory	3592	49.20689	28.55482	383
+vinnickoe	1	Vinnytske	3586	44.98129	33.7392	302
+vinnicy	1	Vinnitsy	2826	60.62867	34.77302	334
+vinniki	1	Vynnyky	3590	49.81672	24.14417	428
+vinninga	0	Vinninga	2935	58.45	13.26667	302
+vinningen	0	Vinningen	749	49.15635	7.55191	324
+vinnipeg	1	Winnipeg	474	49.8844	-97.14704	587
+vinnipega	1	Winnipeg	474	49.8844	-97.14704	587
+vinnipeq	1	Winnipeg	474	49.8844	-97.14704	587
+vinnitsa	1	Vinnitsy	2826	60.62867	34.77302	334
+vinnitsy	0	Vinnitsy	2826	60.62867	34.77302	334
+vinnitsy andronovskoye	1	Vinnitsy	2826	60.62867	34.77302	334
+vinnivud	1	Wynnewood	3638	34.64342	-97.16447	335
+vinniza	1	Vinnytsya	3592	49.2322	28.46871	563
+vinnsboro	1	Winnsboro	3625	32.16321	-91.72068	368
+	1	Winnsboro	3618	32.95734	-95.29022	353
+vinnsboro mills	1	Winnsboro Mills	3628	34.36181	-81.08537	328
+vinnvud	1	Wynnewood	3638	34.64342	-97.16447	335
+vinnycja	1	Vinnytsya	3592	49.2322	28.46871	563
+vinnytsia	1	Vinnytsya	3592	49.2322	28.46871	563
+vinnytske	0	Vinnytske	3586	44.98129	33.7392	302
+vinnytski khutory	0	Vinnytski Khutory	3592	49.20689	28.55482	383
+vinnytsya	0	Vinnytsya	3592	49.2322	28.46871	563
+vino	2	Caldaro sulla Strada del Vino	1468	46.41326	11.24616	379
+	2	Morales del Vino	959	41.44736	-5.7307	334
+	2	Moraleja del Vino	959	41.46385	-5.65631	313
+	2	Magrè sulla Strada del Vino	1468	46.28791	11.21068	302
+	2	Cortaccia sulla Strada del Vino	1468	46.31401	11.22388	297
+	2	Cortina sulla Strada del Vino	1468	46.26941	11.22188	281
+vinodelnoye	1	Ipatovo	2805	45.71801	42.90612	446
+vinodolski	2	Novi Vinodolski	1252	45.12806	14.78889	352
+vinograd	1	Vynohrad	3594	49.23921	30.54705	310
+vinogradar	1	Vynohradar	3611	50.51429	30.42452	446
+	1	Vynohradar	3591	46.67999	30.34124	324
+vinogradi	2	Kneževi Vinogradi	1248	45.75028	18.73306	313
+vinogradiv	1	Vynohradiv	3599	48.14126	23.03623	440
+vinogradivka	1	Vynohradivka	3591	45.67896	28.57571	359	45.68° N 28.58° E
+	1	Vynohradivka	3591	45.82822	29.38228	352	45.83° N 29.38° E
+	1	Vynohradivka	3591	46.08029	29.12035	321	46.08° N 29.12° E
+	1	Vynohradivka	3601	47.19281	32.265	315
+vinogradne	1	Vynohradne	3591	45.80776	28.99473	333	Bolhrad Raion
+	1	Vynohradne	3587	47.09391	37.68556	324
+	1	Vynohradne	3586	44.48164	34.12422	318	Yalta Raion
+	1	Vynohradne	3591	47.22498	31.09896	308	Berezivka Raion
+	1	Vynohradne	3586	45.29332	35.84451	302	Kerch Raion
+vinogradnoe	1	Vynohradne	3591	45.80776	28.99473	333	Bolhrad Raion
+	1	Vynohradne	3586	45.29332	35.84451	302	Kerch Raion
+vinogradnoye	1	Vynohradove	3610	46.36873	32.93838	365
+	1	Vynohradne	3587	47.09391	37.68556	324
+	1	Vynohradne	3586	44.48164	34.12422	318	Yalta Raion
+	1	Vynohradne	3591	47.22498	31.09896	308	Berezivka Raion
+vinogradnyj	1	Vinogradnyy	2821	45.0561	37.32125	351
+vinogradnyy	0	Vinogradnyy	2821	45.0561	37.32125	351
+vinogradnyye sady	1	Vinsady	2805	44.08083	42.96528	395
+vinogradov	1	Vynohradiv	3599	48.14126	23.03623	440
+vinogradove	1	Vynohradove	3610	46.36873	32.93838	365
+	1	Vynohradove	3586	45.39264	33.64668	295
+vinogradovka	1	Vynohradivka	3591	45.67896	28.57571	359	45.68° N 28.58° E
+	1	Vynohradivka	3591	45.82822	29.38228	352	45.83° N 29.38° E
+	1	Vynohradivka	3591	46.08029	29.12035	321	46.08° N 29.12° E
+	1	Vynohradivka	3601	47.19281	32.265	315
+vinogradovo	0	Vinogradovo	2788	55.94668	37.5384	398
+	1	Vynohradove	3610	46.36873	32.93838	365
+	1	Vynohradove	3586	45.39264	33.64668	295
+vinohrad	1	Vynohrad	3594	49.23921	30.54705	310
+vinohradiv	1	Vynohradiv	3599	48.14126	23.03623	440
+vinohradiva	1	Vynohradiv	3599	48.14126	23.03623	440
+vinohradove	1	Vynohradove	3610	46.36873	32.93838	365
+vinohrady	0	Vinohrady	734	49.20655	16.66317	405
+	2	Královské Vinohrady	737	50.07438	14.44367	469
+vinok	1	Vignoc	1022	48.24793	-1.78219	308
+vinon	1	Vinon-sur-Verdon	1026	43.72484	5.81168	352
+vinon de verdon	1	Vinon-sur-Verdon	1026	43.72484	5.81168	352
+vinon sjur verdon	1	Vinon-sur-Verdon	1026	43.72484	5.81168	352
+vinon sur verdon	0	Vinon-sur-Verdon	1026	43.72484	5.81168	352
+vinona	1	Winona	3649	44.04996	-91.63932	443
+	1	Winona	3634	37.00977	-91.32347	312
+vinona lejk	1	Winona Lake	3622	41.22727	-85.82193	370
+vinos	2	Icod de los Vinos	952	28.37241	-16.71188	438
+vinosady	0	Vinosady	3181	48.31142	17.29042	322
+vinoux	2	Saint-Martin-le-Vinoux	1020	45.20297	5.7163	375
+vinovo	0	Vinovo	1467	44.94674	7.63252	401
+vinroma	2	Cuevas de Vinromá	949	40.30976	0.12084	326
+vinsady	0	Vinsady	2805	44.08083	42.96528	395
+vinsboro	1	Winnsboro	3628	34.3807	-81.08648	353
+	1	Winnsboro	3618	32.95734	-95.29022	353
+vinsboro mils	1	Winnsboro Mills	3628	34.36181	-81.08537	328
+vinseler	1	Winseler	1816	49.96778	5.89028	213
+vinsenne	1	Vincennes	3622	38.67727	-87.52863	426
+vinsens	1	Vincennes	3622	38.67727	-87.52863	426
+vinsent	1	Vincent	3656	34.50055	-118.11646	420	34.50° N 118.12° W
+	1	Vincent	3656	34.09836	-117.92383	420	34.10° N 117.92° W
+	1	Vincent	3617	33.38455	-86.41192	333
+vinsentaun	1	Vincentown	3637	39.934	-74.74849	439
+vinsesas	1	Vinces	881	-1.55637	-79.75249	451
+vinsjum	1	Winsum	2410	53.1519	5.63359	304
+vinskhoten	1	Winschoten	2414	53.14417	7.03472	427
+vinsloev	0	Vinslöv	2932	56.1	13.91667	360
+vinslou	1	Winslow	3655	35.02419	-110.69736	398
+	1	Winslow	3643	44.54701	-69.62116	389
+vinslov	0	Vinslöv	2932	56.1	13.91667	360
+	1	Winslow	3655	35.02419	-110.69736	398
+vinsobres	0	Vinsobres	1020	44.33328	5.06204	303
+vinsobri	1	Vinsobres	1020	44.33328	5.06204	303
+vinsrop	1	Winthrop	3642	42.3751	-70.98283	425
+	1	Winthrop	3649	44.54302	-94.36637	314
+vinsrop kharbor	1	Winthrop Harbor	3633	42.47891	-87.82368	383
+vinsted	1	Winsted	3641	41.92121	-73.06011	389
+	1	Winsted	3649	44.96385	-94.04747	336
+vinstehd	1	Winsted	3649	44.96385	-94.04747	336
+vinston	1	Winston	3621	28.03169	-82.01481	396
+	1	Winston	3665	43.12234	-123.41257	373
+vinston salem	1	Winston-Salem	3636	36.09986	-80.24422	538
+vinston sejlem	1	Winston-Salem	3636	36.09986	-80.24422	538
+vinstonas seilemas	1	Winston-Salem	3636	36.09986	-80.24422	538
+vinstra	0	Vinstra	2424	61.59496	9.75134	343
+vint	1	Vințu de Jos	2741	45.99462	23.48612	349
+vintar	0	Vintar	2548	18.2284	120.6475	372
+vintchouk	1	Windhoek	2330	-22.55941	17.08323	589
+vinte	2	Passa Vinte	378	-22.20944	-44.23444	335
+vintehrset	1	Winterset	3648	41.33082	-94.01384	371
+vintehrtur	1	Winterthur	543	47.50564	8.72413	505
+vinter bich	1	Winter Beach	3621	27.7192	-80.42061	332
+vinter garden	1	Winter Garden	3621	28.56528	-81.58618	461
+vinter gardens	1	Winter Gardens	3656	32.83116	-116.93336	431
+vinter khaven	1	Winter Haven	3621	28.02224	-81.73286	458
+vinter khejven	1	Winter Haven	3621	28.02224	-81.73286	458
+vinter khill	1	Winter Hill	3642	42.39593	-71.09894	410
+vinter park	1	Winter Park	3621	28.6	-81.33924	448
+vinter springs	1	Winter Springs	3621	28.69889	-81.30812	454
+vinterberg	1	Winterberg	751	51.19248	8.53468	416
+vintere	0	Vintere	2765	46.76883	22.14652	301
+vinterkhude	1	Winterhude	757	53.59368	10.01123	445
+vinterlingen	1	Winterlingen	748	48.18333	9.11667	383
+vinterport	1	Winterport	3643	44.63785	-68.84504	313
+vinters	1	Winters	3656	38.52491	-121.9708	385
+	1	Winters	3618	31.95653	-99.96231	341
+vinterset	1	Winterset	3648	41.33082	-94.01384	371
+vintersvejk	1	Winterswijk	2411	51.9725	6.71944	447
+vintersvill	1	Wintersville	3627	40.37535	-80.70369	358
+vintertour	1	Winterthur	543	47.50564	8.72413	505
+vintertur	1	Winterthur	543	47.50564	8.72413	505
+vintertura	1	Winterthur	543	47.50564	8.72413	505
+vinterturas	1	Winterthur	543	47.50564	8.72413	505
+vinterturi	1	Winterthur	543	47.50564	8.72413	505
+vinterturo	1	Winterthur	543	47.50564	8.72413	505
+vintervill	1	Winterville	3636	35.52905	-77.40108	398
+	1	Winterville	3632	33.96706	-83.27821	307
+vintila voda	0	Vintilă Vodă	2738	45.46667	26.71667	353
+vintileanca	0	Vintileanca	2738	44.985	26.58005	301
+vintileasca	0	Vintileasca	2759	45.608	26.706	334
+vintimille	1	Ventimiglia	1465	43.78956	7.60872	438
+vintin	1	Vidin	285	43.99159	22.88236	454
+vintirov	0	Vintířov	735	50.23382	12.71748	306
+vintisa	1	Vidisha	1377	23.52604	77.81092	519
+vintisari	1	Ventiseri	1017	41.94356	9.33342	343
+vintium	1	Vence	1026	43.72254	7.11183	427
+vintl	2	Vandoies - Vintl	1468	46.81513	11.72068	349
+vinto	0	Vinto	351	-17.39141	-66.31681	477
+vinton	0	Vinton	3619	37.28097	-79.89698	392
+	0	Vinton	3648	42.16861	-92.02351	371
+	0	Vinton	3625	30.19076	-93.58127	353
+	0	Vinton	3618	31.95121	-106.60249	330
+	1	Winton	3656	37.38938	-120.61325	403
+	1	Winton	3636	36.39571	-76.9319	288
+vintosi	1	Vidoši	234	43.77139	17.02833	359
+vintrop	1	Winthrop	3642	42.3751	-70.98283	425
+	1	Winthrop	3643	44.30507	-69.977	342
+	1	Winthrop	3649	44.54302	-94.36637	314
+vintrosa	0	Vintrosa	2938	59.25	14.95	336
+vintu de jos	0	Vințu de Jos	2741	45.99462	23.48612	349
+vintul de sus	1	Unirea	2741	46.40387	23.81314	359
+vinuehsa	1	Vinuesa	959	41.91032	-2.76483	301
+vinuela	0	Viñuela	947	36.86307	-4.14124	320
+vinuelas	0	Viñuelas	951	40.79229	-3.34036	210
+	2	Soto de Viñuelas	963	40.61017	-3.68875	330
+vinuesa	0	Vinuesa	959	41.91032	-2.76483	301
+vinukonda	0	Vinukonda	1371	16.0531	79.73964	480
+vinului	2	Valea Vinului	2773	47.71667	23.18333	335
+vinus	1	Venus	3618	32.43347	-97.10251	352
+vinuski	1	Winooski	3654	44.49144	-73.18568	386
+vinvajler	1	Winnweiler	749	49.56667	7.85	369
+vinvud	1	Wynnewood	3638	34.64342	-97.16447	335
+vinya del mar	1	Viña del Mar	586	-33.02457	-71.55183	552
+vinzaglio	0	Vinzaglio	1467	45.32309	8.51979	238
+vinzeler	1	Winseler	1816	49.96778	5.89028	213
+vinzili	0	Vinzili	2843	56.95938	65.7708	405
+vinzons	0	Vinzons	2559	14.1737	122.9066	465
+vioborg	1	Vyborg	2826	60.70763	28.75283	490
+viol	0	Viöl	756	54.57051	9.17959	329
+viola	0	Viola	3645	41.13648	-74.08236	384
+	0	Viola	1467	44.29081	7.96491	230
+violaines	0	Violaines	1016	50.5416	2.7886	357
+violay	0	Violay	1020	45.85335	4.35951	314
+violes	0	Violès	1026	44.16176	4.95483	322
+violet	0	Violet	3625	29.89576	-89.89784	370
+violeta	1	Primero de Enero	686	21.9455	-78.42853	425
+violetbank c	1	Shatale	3846	-24.79571	31.04708	396
+violetbank d	0	Violetbank D	3846	-24.73697	31.01595	358
+violetvill	1	Violetville	3626	39.26761	-76.67441	338
+violetville	0	Violetville	3626	39.26761	-76.67441	338
+violi charaki	0	Violí Charáki	1122	35.35864	24.43857	345
+vion	0	Vion	1021	47.81909	-0.23925	308
+viona	1	Vionnaz	547	46.31101	6.90062	324
+vione	0	Vione	1466	46.24808	10.44842	245
+vionnaz	0	Vionnaz	547	46.31101	6.90062	324
+viono	0	Vioño	957	43.3639	-3.96923	329
+viota	0	Viotá	641	4.43713	-74.52157	410
+vip	1	Payerne	549	46.82192	6.93817	400
+vipacco	1	Vipava	2984	45.84594	13.96226	325
+vipasne	1	Vypasne	3591	46.19092	30.25615	389
+vipava	0	Vipava	2984	45.84594	13.96226	325
+viperesti	0	Vipereşti	2738	45.23333	26.46667	356
+viperfirt	1	Wipperfürth	751	51.1161	7.39865	438
+viperfiurtas	1	Wipperfürth	751	51.1161	7.39865	438
+vipfeld	1	Wipfeld	747	49.91667	10.16667	306
+viping uateh	1	Weeping Water	3651	40.87	-96.14057	303
+viping vater	1	Weeping Water	3651	40.87	-96.14057	303
+viping voter	1	Weeping Water	3651	40.87	-96.14057	303
+vipingo	0	Vipingo	1560	-3.81466	39.81282	409
+vipingoni	1	Vipingo	1560	-3.81466	39.81282	409
+vipiteno	0	Vipiteno	1468	46.89313	11.42961	373
+vipitenum	1	Vipiteno	1468	46.89313	11.42961	373
+vippaco	1	Vipava	2984	45.84594	13.96226	325
+vippani	1	Whippany	3637	40.82454	-74.4171	395
+vipperfjurt	1	Wipperfürth	751	51.1161	7.39865	438
+vipperod	0	Vipperød	767	55.66768	11.73967	337
+vippiacum	1	Vichy	1020	46.12709	3.42577	443
+vipra	1	Wippra	752	51.573	11.27498	321
+vipuri	1	Vyborg	2826	60.70763	28.75283	490
+viq	1	Viqueque	3399	-8.8575	126.36472	378
+viqueque	0	Viqueque	3399	-8.8575	126.36472	378

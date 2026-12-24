@@ -1,0 +1,1360 @@
+#9b12d0181f73
+yxk	1	Rimouski	470	48.44879	-68.52396	463
+yxl	1	Sioux Lookout	469	50.09906	-91.92158	377	50.10° N 91.92° W
+	1	Sioux Lookout	469	50.06676	-91.98358	347	50.07° N 91.98° W
+yxp	1	Pangnirtung	475	66.14642	-65.69996	318
+yxs	1	Prince George	467	53.9166	-122.75301	490
+yxt	1	Terrace	467	54.51634	-128.60345	429
+yxu	1	London	469	42.98339	-81.23304	563
+yxx	1	Abbotsford	467	49.05798	-122.25257	515
+yxy	1	Whitehorse	479	60.71611	-135.05375	445
+yxz	1	Wawa	469	47.98877	-84.77411	346
+yya	1	Yueyang	623	29.37455	113.09481	600	29.37° N 113.09° E
+yyarva yani	1	Järva-Jaani	903	59.03861	25.88639	303
+yyb	1	North Bay	469	46.3168	-79.46633	470
+yyc	1	Calgary	468	51.05011	-114.08529	612
+yyd	1	Smithers	467	54.78036	-127.17428	373
+yye	1	Fort Nelson	467	58.80533	-122.7002	342
+yyf	1	Penticton	467	49.48062	-119.58584	453
+yyg	1	Charlottetown	472	46.23459	-63.1256	459
+yygeva	1	Jõgeva	908	58.74667	26.39389	381
+yyi	1	Rivers	474	50.03081	-100.24029	310
+yyj	1	Victoria	467	48.4359	-123.35155	546
+yykhvi	1	Jõhvi	904	59.35917	27.42111	401
+yylanly	0	Yylanly	3415	41.83333	59.65	456
+yyn	1	Swift Current	473	50.28337	-107.80135	422
+yyp	1	Yuyao	629	30.05	121.14944	506
+yyr	1	Happy Valley-Goose Bay	476	53.3038	-60.32576	388
+yysfnێ	1	Ash Shaykhān	1402	36.69595	43.35202	100
+yyt	1	St. John's	476	47.56494	-52.70931	504
+yyu	1	Kapuskasing	469	49.41694	-82.43308	392
+yyy	1	Mont-Joli	470	48.58388	-68.19214	382
+yyz	1	Toronto	469	43.65333	-79.38389	645
+yza	1	Ashcroft	467	50.72372	-121.28207	320
+yzalco	1	Izalco	3257	13.74472	-89.67306	428
+yzan de soudiac	2	Saint-Yzan-de-Soudiac	1015	45.14054	-0.4109	322
+yzbsq	1	Izhevsk	2814	56.85225	53.19862	581
+yzegem	1	Izegem	255	50.91396	3.21378	442
+yzerfontein	0	Yzerfontein	3842	-33.34438	18.16157	314
+yzernay	0	Yzernay	1021	47.02143	-0.70353	320
+yzeure	0	Yzeure	1020	46.56596	3.35446	413
+yzeures	1	Yzeures-sur-Creuse	1019	46.78609	0.87166	319
+yzeures sur creuse	0	Yzeures-sur-Creuse	1019	46.78609	0.87166	319
+yzf	1	Yellowknife	478	62.45411	-114.37248	431
+yzg	1	Salluit	470	62.20411	-75.64344	304
+yzgant	0	Yzgant	3413	38.18249	58.11344	382
+yzh	1	Slave Lake	468	55.28344	-114.76896	384
+yzmyl	1	Izmayil	3591	45.35058	28.83751	484
+yzr	1	Sarnia	469	42.97866	-82.40407	486
+yzs	1	Coral Harbour	475	64.13829	-83.16539	302
+yzt	1	Port Hardy	467	50.72086	-127.49231	359
+yzu	1	Whitecourt	468	54.15015	-115.68548	394
+yzv	1	Sept-Îles	470	50.20011	-66.38208	446
+yzx	1	Greenwood	471	44.97413	-64.93169	373
+yzy	1	Zhangye	613	38.93417	100.45167	571
+yzz	1	Trail	467	49.09983	-117.70223	390
+yɔrɔso	1	Yorosso	2091	12.35811	-4.77688	424
+yɛgyi	1	Yegyi	1076	8.22542	-0.64889	448
+yۈrۈmchy	1	Ürümqi	611	43.80096	87.60046	661
+yېgyztۆbە yېzysy	1	Egiztobe	611	47.85938	87.00466	370
+yەbwwja	1	Abuja	2389	9.05785	7.49508	673
+yەghەgnadzۆr	1	Yeghegnadzor	82	39.7644	45.33268	386
+yەkra	1	Accra	1081	5.55602	-0.1969	659
+yەmstەrdam	1	Amsterdam	2409	52.37403	4.88969	617
+yەrzyڕۆm	1	Erzurum	3497	39.90861	41.27694	589
+yەskەndەryە	1	Alexandria	935	31.20176	29.91582	672
+yەsmەrە	1	Asmara	946	15.33805	38.93184	605
+z cao	1	Rizhao	622	35.41414	119.52908	582
+z hurivka	1	Zhurivka	3606	50.50193	31.77687	369
+z prym	1	‘Ez Efrayim	2669	32.11985	35.04705	336
+za	0	Za	566	6.71535	-6.4345	327
+za bougrine	0	Za Bougrine	1899	33.85524	-4.48813	365
+za hung	0	Za Hung	3766	15.89226	107.67665	302
+za tara	1	Za‘tarah	2669	31.67361	35.25662	379
+za yat kone	0	Za Yat Kone	2102	16.64705	96.02258	308
+za yat kwin	0	Za Yat Kwin	2102	17.15188	96.31343	402
+zaabeel	0	Za'abeel	7	25.22536	55.305	342
+zaachila	1	Villa de Zaachila	2275	16.95048	-96.74934	415
+	1	Trinidad Zaachila	2275	16.92125	-96.76447	297
+zaadi	0	Zaadi	570	6.33317	-5.73659	396
+zaafarana	0	Zaafarana	912	29.11007	32.66012	467
+zaafrane	0	Zaafrane	3427	33.44269	8.92065	304
+zaaidarivka	1	Zaaydarivka	3597	49.56471	39.10109	320
+zaajdarivka	1	Zaaydarivka	3597	49.56471	39.10109	320
+zaakro	0	Zaakro	573	6.59968	-5.07086	309
+zaal an der zaale	1	Saal an der Saale	747	50.31673	10.35769	321
+zaal na zaale	1	Saal an der Saale	747	50.31673	10.35769	321
+zaala	1	Zala	566	7.33296	-6.69131	335
+zaalfeld	1	Saalfeld	744	50.64826	11.36536	445
+zaali zaal	1	Saal an der Saale	747	50.31673	10.35769	321
+zaamin	1	Zomin Shaharchasi	3689	39.96056	68.39583	443
+zaamslag	0	Zaamslag	2415	51.3125	3.9125	348
+zaan	2	Koog aan de Zaan	2409	52.4604	4.80463	405
+zaandam	0	Zaandam	2409	52.43854	4.82643	486
+zaandijk	0	Zaandijk	2409	52.47494	4.80686	395
+zaanstad	0	Zaanstad	2409	52.45313	4.81356	515
+zaarbruekken	1	Saarbrücken	758	49.23262	7.00982	526
+zaarbrukken	1	Saarbrücken	758	49.23262	7.00982	526
+zaaydarivka	0	Zaaydarivka	3597	49.56471	39.10109	320
+zaaydarovka	1	Zaaydarivka	3597	49.56471	39.10109	320
+zaayin	2	Az̧ Z̧a‘āyin	2730	25.57744	51.48306	474
+zaayyim	2	Az Za‘ayyim	2669	31.78852	35.26511	353
+zaazjorny	1	Zaozyornyy	2838	55.9618	94.707	401
+zab	1	Boukadir	831	36.06629	1.12602	446
+zababida	1	Az Zabābidah	2669	32.38665	35.32411	358
+zababidah	2	Az Zabābidah	2669	32.38665	35.32411	358
+zabad	2	Abū Zabad	2926	12.35	29.25	437
+zabadani	1	Az Zabadānī	3269	33.72488	36.1005	447
+zabadany	1	Az Zabadānī	3269	33.72488	36.1005	447
+zabah	0	Z̧abah	3808	14.49052	44.13108	100
+zabajkalsk	1	Zabaykal’sk	2850	49.65137	117.32674	402
+zabala	0	Zăbala	2757	45.9	26.18333	368
+zabalj	0	Žabalj	2776	45.37222	20.06389	393
+zabalociu	1	Zabolotiv	3608	48.467	25.28523	360
+zabanandougou	0	Zabanandougou	577	8.27009	-8.16712	312
+zabanangoro	1	Zabanandougou	577	8.27009	-8.16712	312
+zabar	1	Żabbar	2169	35.87687	14.53592	419
+	1	Žabari	2775	44.35611	21.215	100
+	2	Donji Žabar	233	44.94317	18.64673	307
+zabaras	1	Żabbar	2169	35.87687	14.53592	419
+zabarcos	2	Santo Tomé de Zabarcos	959	40.78726	-4.91048	209
+zabare	1	Žabari	2775	44.35611	21.215	100
+zabari	0	Žabari	2775	44.35611	21.215	100
+zabari i ulte	1	Zhabari i Ultë	3794	42.87139	20.84111	381
+zabassin	1	Zbąszyń	2584	52.2509	15.9252	386
+zabaykalsk	0	Zabaykal’sk	2850	49.65137	117.32674	402
+	1	Kultuk	2844	51.72083	103.69556	362
+zabaykalskiy	2	Petrovsk-Zabaykal’skiy	2850	51.2758	108.84714	429
+zabbar	0	Żabbar	2169	35.87687	14.53592	419
+zabcic	1	Žabčice	734	49.0116	16.60257	322
+zabcice	0	Žabčice	734	49.0116	16.60257	322
+zabda	2	Manshīyet Zabda	1331	32.70674	35.19295	315
+zabdani	1	Az Zabadānī	3269	33.72488	36.1005	447
+zabeel	1	Za'abeel	7	25.22536	55.305	342
+zabehlice	0	Záběhlice	737	50.0573	14.5038	455
+zabele	0	Zabelê	359	-8.07556	-37.09833	335
+	0	Zabelê	364	-5.37405	-35.73825	318
+zabeln	1	Sabile	1840	57.04577	22.57261	314
+zabeltitz	0	Zabeltitz	745	51.35147	13.50462	349
+zabeltitzi vald	1	Zabeltitz	745	51.35147	13.50462	349
+zabere	1	Zabré	260	11.1825	-0.63222	434
+zaberfeld	0	Zaberfeld	748	49.05611	8.92694	359
+zabern	1	Saverne	1018	48.74164	7.36221	410
+zabezhuv	1	Zabierzów	2574	50.11425	19.79788	367
+zabia wola	0	Żabia Wola	2572	52.03169	20.69112	310
+zabianka wejhera jelitkowo tysiaclecia	0	Żabianka-Wejhera-Jelitkowo-Tysiąclecia	2581	54.42307	18.57445	416
+zabid	0	Zabīd	3817	14.1951	43.31518	472
+zabieniec	0	Żabieniec	2572	52.05856	21.04817	306
+zabierzow	0	Zabierzów	2574	50.11425	19.79788	367
+	1	Zabierzów Bocheński	2574	50.06821	20.31896	323
+zabierzow bochenski	0	Zabierzów Bocheński	2574	50.06821	20.31896	323
+zabierzowska	2	Wola Zabierzowska	2574	50.07257	20.33217	307
+zabinaa	1	Zhabinka	455	52.19857	24.01064	416
+zabinka	1	Zhabinka	455	52.19857	24.01064	416
+zabiልyaki	1	Žabljak	1944	43.15423	19.12325	329
+zabje	1	Zabrze	2579	50.32492	18.78576	528
+zabki	0	Ząbki	2572	52.29271	21.10539	437
+zabkowice	1	Ząbkowice Śląskie	2582	50.58969	16.81239	418
+zabkowice slaskie	0	Ząbkowice Śląskie	2582	50.58969	16.81239	418
+zabkowice szlascze	1	Ząbkowice Śląskie	2582	50.58969	16.81239	418
+zabkowicki	2	Kamieniec Ząbkowicki	2582	50.52541	16.87921	362
+zabliakas	1	Žabljak	1944	43.15423	19.12325	329
+zabljak	0	Žabljak	1944	43.15423	19.12325	329
+zablocie	0	Zabłocie	2579	49.90282	18.78147	312
+	1	Zabolottya	3604	51.6299	24.25261	364
+zablotce	1	Zabolottsi	3590	50.03233	24.9746	100
+zablotow	1	Zabolotiv	3608	48.467	25.28523	360
+zablotse	1	Zabolottya	3604	51.6299	24.25261	364
+zablotye	1	Zabolottya	3604	51.6299	24.25261	364
+zabludau	1	Zabłudów	2577	53.01442	23.33831	339
+zabludiv	1	Zabłudów	2577	53.01442	23.33831	339
+zabludov	1	Zabłudów	2577	53.01442	23.33831	339
+zabludova	1	Zabłudów	2577	53.01442	23.33831	339
+zabludow	0	Zabłudów	2577	53.01442	23.33831	339
+zabluduv	1	Zabłudów	2577	53.01442	23.33831	339
+zabluduvas	1	Zabłudów	2577	53.01442	23.33831	339
+zabnica	0	Żabnica	2579	49.58139	19.15621	350
+zabno	0	Żabno	2574	50.13334	20.88615	363
+	1	Sveti Ivan Žabno	1247	45.94611	16.61333	302
+zabok	0	Zabok	1242	46.02626	15.90391	353
+zabol	0	Zābol	1447	31.0306	61.4949	509
+zabola	1	Zăbala	2757	45.9	26.18333	368
+zaboli	1	Mehrestān	1447	27.131	61.67445	409
+zabolotci	1	Zabolottsi	3590	50.03233	24.9746	100
+zabolotiv	0	Zabolotiv	3608	48.467	25.28523	360
+zabolotov	1	Zabolotiv	3608	48.467	25.28523	360
+zabolotovka	0	Zabolotovka	2780	50.27798	39.31439	352
+zabolottia	1	Zabolottya	3604	51.6299	24.25261	364
+zabolottja	1	Zabolottya	3604	51.6299	24.25261	364
+zabolottsi	0	Zabolottsi	3590	50.03233	24.9746	100
+zabolottsy	1	Zabolottsi	3590	50.03233	24.9746	100
+zabolottya	0	Zabolottya	3604	51.6299	24.25261	364
+zabolotye	1	Zabolottya	3604	51.6299	24.25261	364
+zabolotyiv	1	Zabolotiv	3608	48.467	25.28523	360
+zabor	0	Zabór	2580	51.95194	15.71676	298
+zaborze	0	Zaborze	2574	50.02175	19.24067	340
+	0	Zaborze	2579	49.87279	18.8037	301
+	1	Zabrze	2579	50.32492	18.78576	528
+zabovresky	0	Žabovřesky	734	49.21395	16.57253	429
+zabracze	1	Czechowice-Dziedzice	2579	49.91342	19.00479	454
+zabrag	1	Zagreb	1245	45.81444	15.97798	612
+zabrani	0	Zăbrani	2746	46.06667	21.55	364
+zabrany	1	Zăbrani	2746	46.06667	21.55	364
+zabrat	0	Zabrat	190	40.47746	49.94174	433
+zabrde	0	Zabrđe	233	44.70667	18.9925	319
+zabre	0	Zabré	260	11.1825	-0.63222	434
+	0	Zabré	569	5.31012	-6.27536	389
+zabreasca	1	Zâmbreasca	2744	44.31667	24.98333	327
+zabreg	1	Zagreb	1245	45.81444	15.97798	612
+zabreh	0	Zábřeh	732	49.8826	16.87223	412
+zabreh na morave	1	Zábřeh	732	49.8826	16.87223	412
+zabrekh	1	Zábřeh	732	49.8826	16.87223	412
+zabrge	0	Zabrđe	233	44.70667	18.9925	319
+zabrid	0	Zabrid	3599	48.29171	23.57497	310
+	1	Zabrod'	3599	48.92712	22.45846	310
+zabrisce	0	Zabrišće	234	43.79224	16.94224	363
+zabrod	0	Zabrod'	3599	48.92712	22.45846	310
+	1	Zabrid	3599	48.29171	23.57497	310
+zabrodi	1	Zabrody	3604	51.66675	24.60284	100
+zabrody	0	Zabrody	3604	51.66675	24.60284	100
+zabrodze	1	Zabrody	3604	51.66675	24.60284	100
+zabrodzie	1	Zabrody	3604	51.66675	24.60284	100
+zabrusany	0	Zabrušany	738	50.60495	13.78748	306
+zabrze	0	Zabrze	2579	50.32492	18.78576	528
+zabrzeg	0	Zabrzeg	2579	49.91619	18.94292	349
+zabrzeha	1	Zábřeh	732	49.8826	16.87223	412
+zabrzheg	1	Zábřeh	732	49.8826	16.87223	412
+zabrzhekh	1	Zábřeh	732	49.8826	16.87223	412
+zabt	1	Azzaba	835	36.73944	7.10528	453
+zabtok	1	Santok	2580	52.73785	15.41021	290
+zabudova	2	Nova Zabudova	3611	50.42811	30.5153	439
+zabukovica	0	Zabukovica	2973	46.21408	15.15954	301
+zabukovicja	1	Zabukovica	2973	46.21408	15.15954	301
+zabutli miatli	1	Zubutli-Miatli	2819	43.202	46.809	369
+zabuzhe	1	Zhvyrka	3590	50.46597	24.26726	355
+zabya	1	Az̧ Z̧abyah	2865	17.11788	42.66694	405
+zabyah	1	Az̧ Z̧abyah	2865	17.11788	42.66694	405
+zabzas	1	Zabrze	2579	50.32492	18.78576	528
+zabze	1	Zabrze	2579	50.32492	18.78576	528
+zabzhe	1	Zabrze	2579	50.32492	18.78576	528
+zabzheh	1	Zabrze	2579	50.32492	18.78576	528
+zacacalco	1	San Francisco Zacacalco	2269	19.92874	-98.98188	387
+zacachimalpa	2	San Pedro Zacachimalpa	2272	18.94278	-98.15611	359
+zacacoyuca	0	Zacacoyuca	2270	18.25057	-99.52776	319
+zacacuautla	0	Zacacuautla	2273	20.21586	-98.22885	312
+zacalaca	0	Zacalaca	2279	20.0624	-88.59606	301
+zacalapa	1	Zacapala	2272	18.59415	-98.06583	303
+zacamixtle	0	Zacamixtle	2271	21.24759	-97.72191	310
+zacamuixtle	1	Zacamixtle	2271	21.24759	-97.72191	310
+zacamulpa	0	Zacamulpa	2269	19.35668	-99.3304	385
+	0	Zacamulpa	2273	20.00583	-99.25694	302
+zacamulpa tlalmimilolpan	0	Zacamulpa Tlalmimilolpan	2269	19.3886	-99.4458	325
+zacango	0	Zacango	2269	18.95611	-99.69806	356
+zacaola	0	Zacaola	2272	18.88099	-97.84762	345
+zacapa	0	Zacapa	1142	14.96867	-89.52732	478
+	1	San Pedro Zacapa	1231	14.7565	-88.11373	402
+zacapala	0	Zacapala	2272	18.59415	-98.06583	303
+zacapalco	0	Zacapalco	2277	18.63917	-98.95944	324
+zacapechpan	0	Zacapechpan	2272	19.05441	-98.35109	384
+zacapexco	2	Llano de Zacapexco	2269	19.704	-99.48545	329
+zacapexpan	2	San Francisco Zacapexpan	2272	19.88028	-97.59611	332
+zacapoaxtla	0	Zacapoaxtla	2272	19.87271	-97.58899	392
+zacapu	0	Zacapu	2294	19.81523	-101.79198	470
+zacapu de mier	1	Zacapu	2294	19.81523	-101.79198	470
+zacapuato	0	Zacapuato	2270	18.66871	-100.60664	327
+zacapula	1	Zacatula	2270	18.00733	-102.1784	312
+zacarias	0	Zacarias	373	-21.05222	-50.05083	343
+zacatal	0	Zacatal	2275	16.93982	-95.20312	306
+	2	Carmen Zacatal	2274	17.08083	-92.8025	341
+zacate colorado	0	Zacate Colorado	2271	20.49771	-97.52534	360
+zacate colorado segundo fraternidad	0	Zacate Colorado Segundo (Fraternidad)	2271	18.68333	-95.97111	304
+zacatecana	2	La Zacatecana	2289	22.7308	-102.47547	351
+zacatecas	0	Zacatecas	2289	22.76843	-102.58141	511
+zacatecas city	1	Zacatecas	2289	22.76843	-102.58141	511
+zacateccoluca	1	Zacatecoluca	3250	13.50872	-88.87017	460
+zacatecoluca	0	Zacatecoluca	3250	13.50872	-88.87017	460
+zacatelco	0	Zacatelco	2282	19.21583	-98.23972	462
+zacatepec	0	Zacatepec	2272	19.26631	-97.5328	401
+	0	Zacatepec	2275	16.76369	-97.99028	369	Santa María Zacatepec
+	0	Zacatepec	2275	17.16005	-95.91455	333	Santiago Zacatepec
+	1	Zacatepec de Hidalgo	2277	18.65337	-99.19117	433
+	1	San Marcos Zacatepec	2275	16.14344	-97.35725	302
+	2	Santa María Zacatepec	2272	19.12333	-98.36528	410
+zacatepec de hidalgo	0	Zacatepec de Hidalgo	2277	18.65337	-99.19117	433
+zacatla	0	Zacatla	2271	19.00554	-97.13512	326
+zacatlan	0	Zacatlán	2272	19.9355	-97.96125	453
+zacatlan de las manzanas	1	Zacatlán	2272	19.9355	-97.96125	453
+zacatlatelco	1	Zacatelco	2282	19.21583	-98.23972	462
+zacatonal de juarez	0	Zacatonal de Juárez	2274	17.27097	-92.79936	314
+zacatone camp	1	Sacaton	3655	33.07672	-111.7393	343
+zacatones	2	Los Zacatones	2268	22.96139	-102.05556	377
+zacatula	0	Zacatula	2270	18.00733	-102.1784	312
+zacaxomulco	1	Xacaxomulco	2272	19.18866	-97.14703	301
+zacaxumulco	1	Xacaxomulco	2272	19.18866	-97.14703	301
+zacazonapan	0	Zacazonapan	2269	19.07354	-100.25668	347
+zaccan	1	Zvečan	3794	42.9075	20.84028	423
+zaccanopoli	0	Zaccanopoli	1456	38.66548	15.92874	290
+zaccanopuli	1	Zaccanopoli	1456	38.66548	15.92874	290
+zacepilivka	1	Zachepylivka	3598	49.20018	35.2375	352
+zacepylivka	1	Zachepylivka	3598	49.20018	35.2375	352
+zachan	1	Suchań	2585	53.28003	15.32541	317
+zachanopolis	1	Zaccanopoli	1456	38.66548	15.92874	290
+zacharie	2	Saint-Zacharie	1026	43.38521	5.70808	365
+zacharie plantation	1	White Castle	3625	30.16992	-91.14705	326
+zacharivka	1	Zakharivka	3591	47.33134	29.754	371
+zachariwka	1	Zakharivka	3591	47.33134	29.754	371
+zacharo	0	Zacháro	1125	37.48333	21.65	377
+zachary	0	Zachary	3625	30.64852	-91.1565	422
+zachehpyliuka	1	Zachepylivka	3598	49.20018	35.2375	352
+zachenberg	0	Zachenberg	747	48.96667	13	334
+zachenilovka	1	Zachepylivka	3598	49.20018	35.2375	352
+zachepilivka	1	Zachepylivka	3598	49.20018	35.2375	352
+zachepilovka	1	Zachepylivka	3598	49.20018	35.2375	352
+zachepylivka	0	Zachepylivka	3598	49.20018	35.2375	352
+zachle	1	Zahlé	1742	33.84675	35.90203	489
+zacho	1	Zaxo	1398	37.14871	42.68591	547
+zachod centrum poludniow	2	Powstańców Śląskich Zachód-Centrum Południow	2582	51.09607	17.0177	378
+zachodnie	2	Krakowiec-Górki Zachodnie	2581	54.3615	18.75058	322
+zacholi	1	Evrostína	1123	38.07168	22.39385	354
+zachu	1	Zaxo	1398	37.14871	42.68591	547
+zacinto	1	Zakynthos	1124	37.78022	20.89555	406
+zacisze	0	Zacisze	2582	51.12303	17.07465	295
+zacisze zalesie szczytniki	0	Zacisze-Zalesie-Szczytniki	2582	51.11439	17.07409	361
+zacler	0	Žacléř	730	50.66329	15.91063	349
+zacoalco	1	Zacoalco de Torres	2288	20.22627	-103.56981	426
+zacoalco de torre	1	Zacoalco de Torres	2288	20.22627	-103.56981	426
+zacoalco de torres	0	Zacoalco de Torres	2288	20.22627	-103.56981	426
+zacoalpan	0	Zacoalpan	2270	16.74317	-98.28827	369
+	1	Zacualpan	2295	21.24808	-105.1658	369
+	1	Zacualpan	2269	18.71896	-99.7759	347
+zacretje	1	Sveti Križ Začretje	1242	46.08083	15.91111	297
+zacualpa	0	Zacualpa	1141	15.02681	-90.87815	397
+	0	Zacualpa	2274	15.16831	-92.62694	304
+	1	Zacoalpan	2270	16.74317	-98.28827	369
+	1	Zacualpan	2295	21.24808	-105.1658	369
+	1	Zacualpan	2270	17.08933	-100.3264	340
+zacualpam	1	Zacualpan	2295	21.24808	-105.1658	369
+zacualpan	0	Zacualpan	2295	21.24808	-105.1658	369
+	0	Zacualpan	2269	18.71896	-99.7759	347
+	0	Zacualpan	2270	17.08933	-100.3264	340
+	0	Zacualpan	2296	19.3637	-103.82331	328
+	0	Zacualpan	2271	20.43332	-98.3483	281
+	1	Zacoalpan	2270	16.74317	-98.28827	369
+	1	Zacualpan de Amilpas	2277	18.78389	-98.76583	354
+	1	Zacualpa	2274	15.16831	-92.62694	304
+	2	San Jerónimo Zacualpan	2282	19.24083	-98.26139	354
+zacualpan de amilpas	0	Zacualpan de Amilpas	2277	18.78389	-98.76583	354
+zacualtipan	0	Zacualtipán	2273	20.64538	-98.654	436
+zacualtipanito	0	Zacualtipanito	2273	21.15381	-98.79943	318
+zacualuca	2	Santiago Zacualuca	2269	19.69879	-98.92876	341
+zaczepyliwka	1	Zachepylivka	3598	49.20018	35.2375	352
+zad	1	Zadar	1246	44.11578	15.22514	483
+	2	Now Zād	29	32.40315	64.46959	100
+zadar	0	Zadar	1246	44.11578	15.22514	483
+zadara	1	Zadar	1246	44.11578	15.22514	483
+zadaras	1	Zadar	1246	44.11578	15.22514	483
+zadareni	0	Zădăreni	2746	46.13274	21.21821	331
+zadarlac	1	Zădăreni	2746	46.13274	21.21821	331
+zadawa	0	Zadawa	2359	11.4496	10.3672	388
+zaderlach	1	Zădăreni	2746	46.13274	21.21821	331
+zadgan	2	Panipat Taraf Makhdum Zadgan	1372	29.41607	76.98831	483
+zadiahio	1	Zadiayo	570	6.15696	-6.24583	350
+zadiayo	0	Zadiayo	570	6.15696	-6.24583	350
+zadioa	0	Zadioa	566	6.43153	-6.39783	376
+zadiohoa	1	Zadioa	566	6.43153	-6.39783	376
+zadioua	1	Zadioa	566	6.43153	-6.39783	376
+zadne	1	Pryborzhavske	3599	48.34493	23.22503	353
+zadnestryanskoye	1	Zadnistryanske	3608	49.18532	24.69126	304
+zadneye	1	Pryborzhavske	3599	48.34493	23.22503	353
+zadni mostek	0	Zadní Mostek	730	50.4967	15.69804	313
+zadnistrianske	1	Zadnistryanske	3608	49.18532	24.69126	304
+zadnistrjanske	1	Zadnistryanske	3608	49.18532	24.69126	304
+zadnistryanske	0	Zadnistryanske	3608	49.18532	24.69126	304
+zadno	1	Żabno	2574	50.13334	20.88615	363
+zadnye	1	Pryborzhavske	3599	48.34493	23.22503	353
+zadonsk	0	Zadonsk	2818	52.3904	38.9261	401
+	2	Severo-Zadonsk	2806	54.03481	38.40172	422
+zadorlak	1	Zădăreni	2746	46.13274	21.21821	331
+zadovka	1	Zhadovka	2807	53.57464	46.94985	332
+zadvarje	0	Zadvarje	1236	43.43139	16.88972	248
+zadverice rakova	0	Zádveřice-Raková	733	49.21629	17.80499	319
+zadvorje	1	Zadvarje	1236	43.43139	16.88972	248
+zadvorsko	0	Zadvorsko	1245	45.71978	15.9088	310
+zadzbork	1	Mrągowo	2578	53.86437	21.30507	434
+zadzim	0	Zadzim	2576	51.77666	18.84928	271
+zae	1	El Eulma	845	36.15281	5.69016	516
+zaebre	1	Zabré	569	5.31012	-6.27536	389
+zaechar	1	Zaječar	2775	43.90358	22.26405	470
+zaei am see	1	Zell am See	144	47.32306	12.79839	387
+zael	0	Zael	959	42.10587	-3.82623	213
+zaer	2	Sidi Yahya Zaer	1903	33.82977	-6.91262	404
+zaerem	1	Sevenum	2418	51.4125	6.0375	370
+zafapobod	1	Zafarobod	3392	40.17603	68.84679	100
+zafar	0	Zafar	3694	40.98333	68.9	439
+zafarabad	0	Zafarābād	1366	25.69867	82.73354	396
+	1	Zafarobod Shaharchasi	3689	40.38903	67.82169	100
+	1	Zafarobod	3392	40.17603	68.84679	100
+zafarabod	1	Zafarobod	3392	40.17603	68.84679	100
+zafaran	1	Zaafrane	3427	33.44269	8.92065	304
+zafarana	1	Zaafarana	912	29.11007	32.66012	467
+zafarana etnea	1	Zafferana Etnea	1458	37.67895	15.10432	396
+zafaranah	1	Zaafarana	912	29.11007	32.66012	467
+zafarobod	0	Zafarobod	3392	40.17603	68.84679	100
+	1	Zafarobod Shaharchasi	3689	40.38903	67.82169	100
+zafarobod shaharchasi	0	Zafarobod Shaharchasi	3689	40.38903	67.82169	100
+zafarraya	0	Zafarraya	947	36.97554	-4.14442	334
+zafarwal	0	Zafarwal	2564	32.34464	74.8999	436
+zafayona	2	Moraleda de Zafayona	947	37.16723	-3.96505	344
+zafenvil	1	Safenwil	542	47.32163	7.98254	351
+zaffarana etnea	1	Zafferana Etnea	1458	37.67895	15.10432	396
+zaffarwal	1	Zafarwal	2564	32.34464	74.8999	436
+zaffelare	0	Zaffelare	255	51.13385	3.86357	360
+zafferana	1	Zafferana Etnea	1458	37.67895	15.10432	396
+zafferana etnea	0	Zafferana Etnea	1458	37.67895	15.10432	396
+zaffig	1	Saffig	749	50.38333	7.41667	334
+zafig	1	Saffig	749	50.38333	7.41667	334
+zafo	1	Jaffa	1336	32.05043	34.75224	470
+zafra	0	Zafra	948	38.42539	-6.41734	422
+zafra de zancara	0	Zafra de Záncara	951	39.89203	-2.55786	225
+zafranboli	1	Safranbolu	3512	41.25083	32.69417	455
+zafreh	0	Zafreh	1428	32.50384	51.49653	360
+zafrilla	0	Zafrilla	951	40.2	-1.61667	213
+zag	0	Zag	1900	28.0221	-9.29397	414
+	1	Zagreb	1245	45.81444	15.97798	612
+zagabbria	1	Zagreb	1245	45.81444	15.97798	612
+zagabria	1	Zagreb	1245	45.81444	15.97798	612
+zagajdarovka	1	Zaaydarivka	3597	49.56471	39.10109	320
+zagamarz	1	Zāgh Marz	1419	36.80457	53.30256	377
+zagan	0	Żagań	2580	51.61759	15.31486	441
+	2	Novyy Zagan	2849	51.02673	107.76242	330
+zagana	1	Żagań	2580	51.61759	15.31486	441
+zaganis	1	Żagań	2580	51.61759	15.31486	441
+zagar	0	Zagăr	2754	46.35	24.61667	308
+zagard	1	Sagard	750	54.52556	13.55387	346
+zagare	0	Žagarė	1808	56.36149	23.25094	312
+zagares	1	Žagarė	1808	56.36149	23.25094	312
+zagarise	0	Zagarise	1456	38.99985	16.6642	319
+zagarolo	0	Zagarolo	1469	41.84159	12.8154	406
+zagaryanskiy	1	Zagoryanskiy	2788	55.9325	37.95806	388
+zagatala	1	Zaqatala	192	41.6316	46.64479	451
+zagate	1	Zahattia	3599	48.39801	22.95036	341
+zagatie	1	Zahattia	3599	48.39801	22.95036	341
+zagattja	1	Zahattia	3599	48.39801	22.95036	341
+zagatye	1	Zahattia	3599	48.39801	22.95036	341
+zagavia	0	Zagavia	2739	47.41911	26.8979	303
+zagavria	1	Zagreb	1245	45.81444	15.97798	612
+zagaydarovka	1	Zaaydarivka	3597	49.56471	39.10109	320
+zagazig	0	Zagazig	924	30.58768	31.502	563
+zage	1	Nzagi	97	-8.38549	15.30126	478
+zageri gwesso	1	Tsageri	1060	42.64534	42.76911	301
+zagersdorf	0	Zagersdorf	146	47.76471	16.51382	307
+zages	1	Zahesi	1052	41.82458	44.75361	372
+zagetsar	1	Zaječar	2775	43.90358	22.26405	470
+zagh marz	0	Zāgh Marz	1419	36.80457	53.30256	377
+zaghala	1	Zarala	575	8.27819	-2.53031	315
+zagharta	1	Zghartā	1741	34.39739	35.89493	100
+zaghkadsor	1	Tsaghkadzor	88	40.5325	44.72323	306
+zaghouan	0	Zaghouan	3424	36.40291	10.14292	432
+zaghouane	1	Zaghouan	3424	36.40291	10.14292	432
+zaghwan	1	Zaghouan	3424	36.40291	10.14292	432
+zagieszowice	1	Zdzieszowice	2586	50.42482	18.12349	413
+zagirja	1	Zagórz	2573	49.51457	22.26706	371
+zagkliveri	0	Zagkliveri	1132	40.57146	23.28878	334
+zagliverion	1	Zagkliveri	1132	40.57146	23.28878	334
+zagna	1	Bangolo	565	7.01232	-7.48639	434
+	2	Kahen-Zagna	565	6.97427	-7.54724	320
+zagnanado	0	Zagnanado	320	7.22097	2.38335	100
+zagnansk	0	Zagnańsk	2575	50.98037	20.66314	324
+zagne	0	Zagné	565	6.21016	-7.48284	480
+zagnitkiv	1	Zahnitkiv	3591	48.04749	28.88694	348
+zagnitkov	1	Zahnitkiv	3591	48.04749	28.88694	348
+zagogbe	1	Zakogbeu	566	6.78305	-6.81606	368
+zagon	0	Zagon	2757	45.76667	26.11667	373
+zagor	1	Vithkuq	71	40.20472	20.25944	100
+zagora	0	Zagora	1896	30.33241	-5.8384	464
+	0	Zagorá	1126	39.45	23.1	338
+	2	Stara Zagora	295	42.43205	25.64262	508
+	2	Nova Zagora	288	42.48333	26.01667	437
+zagore	1	Zagor’ye	2782	55.57657	37.66709	418
+zagore ob savi	1	Zagorje ob Savi	2974	46.13179	14.99694	381
+zagore prie savos	1	Zagorje ob Savi	2974	46.13179	14.99694	381
+zagoreta	0	Zagoréta	566	6.6756	-6.15347	410
+zagori	1	Zagorochória	1131	39.88089	20.87334	353
+	1	Vithkuq	71	40.20472	20.25944	100
+zagorie	1	Vithkuq	71	40.20472	20.25944	100
+zagorije obi savi	1	Zagorje ob Savi	2974	46.13179	14.99694	381
+zagorjanskij	1	Zagoryanskiy	2788	55.9325	37.95806	388
+zagorje	1	Zagorje ob Savi	2974	46.13179	14.99694	381
+zagorje ob savi	0	Zagorje ob Savi	2974	46.13179	14.99694	381
+zagornik	0	Zagórnik	2574	49.8371	19.37868	333
+zagorochoria	0	Zagorochória	1131	39.88089	20.87334	353
+zagorohoria	1	Zagorochória	1131	39.88089	20.87334	353
+zagorokhoria	1	Zagorochória	1131	39.88089	20.87334	353
+zagorov	1	Zagórów	2584	52.16835	17.89561	347
+zagorow	0	Zagórów	2584	52.16835	17.89561	347
+zagorowo	1	Zagórów	2584	52.16835	17.89561	347
+zagorsk	1	Sergiyev Posad	2788	56.31204	38.13869	504
+zagorska sela	0	Zagorska Sela	1242	46.09694	15.635	244
+zagorskie dali	0	Zagorskie Dali	2788	56.39101	37.99201	329
+zagorskiy	1	Krasnozavodsk	2788	56.44814	38.21511	407
+zagory	1	Žagarė	1808	56.36149	23.25094	312
+zagoryanskiy	0	Zagoryanskiy	2788	55.9325	37.95806	388
+zagoryanskoye	1	Zagoryanskiy	2788	55.9325	37.95806	388
+zagorye	0	Zagor’ye	2782	55.57657	37.66709	418
+zagorz	0	Zagórz	2573	49.51457	22.26706	371
+zagorze	0	Zagórze	2574	50.09449	19.40357	347
+zagorzyce	0	Zagórzyce	2573	50.0169	21.67517	350
+zagost	1	Zagvozd	1236	43.3975	17.05694	281
+zagoti	1	Zapod	75	42.05056	20.5525	100
+zagoue	0	Zagoué	565	7.48018	-7.49731	321
+zagoue guiane	0	Zagoué-Guiané	565	7.86789	-7.43064	318
+zagoza	1	Zagórz	2573	49.51457	22.26706	371
+zagozh	1	Zagórz	2573	49.51457	22.26706	371
+zagra	0	Zagra	2756	47.33333	24.28333	357
+	0	Zagra	947	37.25561	-4.16905	304
+	1	Zagăr	2754	46.35	24.61667	308
+zagrab	1	Zagreb	1245	45.81444	15.97798	612
+zagrabia	1	Zagreb	1245	45.81444	15.97798	612
+zagreb	0	Zagreb	1245	45.81444	15.97798	612
+	2	Novi Zagreb	1245	45.78333	15.98333	340
+zagreba	1	Zagreb	1245	45.81444	15.97798	612
+zagrebacka dubrava	1	Dubrava	1238	45.83361	16.06361	281	45.83° N 16.06° E
+zagrebas	1	Zagreb	1245	45.81444	15.97798	612
+zagrebi	1	Zagreb	1245	45.81444	15.97798	612
+zagrebo	1	Zagreb	1245	45.81444	15.97798	612
+zagrebs	1	Zagreb	1245	45.81444	15.97798	612
+zagrep	1	Zagreb	1245	45.81444	15.97798	612
+zagrev	1	Zagreb	1245	45.81444	15.97798	612
+zagrodno	0	Zagrodno	2582	51.19134	15.86533	321
+zagrzeb	1	Zagreb	1245	45.81444	15.97798	612
+zaguan	1	Zaghouan	3424	36.40291	10.14292	432
+zagubica	0	Žagubica	2775	44.19685	21.78838	100
+zaguedia	0	Zaguédia	566	6.67672	-6.42838	308
+zaguieta	0	Zaguiéta	566	6.78815	-6.06288	410
+zaguinasso	0	Zaguinasso	571	10.04886	-6.35999	377
+zagunao	0	Zagunao	614	31.44618	103.17662	100
+zagurova	1	Zagórów	2584	52.16835	17.89561	347
+zaguruv	1	Zagórów	2584	52.16835	17.89561	347
+zaguzh	1	Zagórz	2573	49.51457	22.26706	371
+zagvan	1	Zaghouan	3424	36.40291	10.14292	432
+zagvizda	1	Zahvizdia	3608	48.92266	24.66356	355
+zagvizdja	1	Zahvizdia	3608	48.92266	24.66356	355
+zagvozd	0	Zagvozd	1236	43.3975	17.05694	281
+zagvozde	1	Zahvizdia	3608	48.92266	24.66356	355
+zagvozdye	1	Zahvizdia	3608	48.92266	24.66356	355
+zagvuzdzh	1	Zahvizdia	3608	48.92266	24.66356	355
+zagwozdz	1	Zahvizdia	3608	48.92266	24.66356	355
+zagyvapalfalva	1	Salgótarján	1286	48.09872	19.80303	454
+zagyvarekas	0	Zagyvarékas	1268	47.26667	20.13333	357
+zagyvaszanto	0	Zagyvaszántó	1270	47.77703	19.67092	332
+zah	1	Zahedan	1447	29.4963	60.8629	574
+zahab	2	Sarpol-e Z̄ahāb	1436	34.46109	45.86264	466
+zahak	1	Zehak	1447	30.894	61.6804	416
+zahan	1	Żagań	2580	51.61759	15.31486	441
+zahanah	0	Zahānah	3426	37.03959	10.03876	358
+zahar	0	Zaḩar	1496	32.5667	35.77811	362
+zahara	0	Zahara	947	36.84055	-5.39128	320
+	1	Zahara de los Atunes	947	36.1369	-5.84591	308
+zahara de los atunes	0	Zahara de los Atunes	947	36.1369	-5.84591	308
+zaharivca	1	Zakharivka	3591	47.33134	29.754	371
+zaharivka	1	Zakharivka	3591	47.33134	29.754	371
+zahattea	1	Zahattia	3599	48.39801	22.95036	341
+zahattia	0	Zahattia	3599	48.39801	22.95036	341
+zahattja	1	Zahattia	3599	48.39801	22.95036	341
+zahattya	1	Zahattia	3599	48.39801	22.95036	341
+zahav	2	Alei Zahav	2669	32.07213	35.06327	363
+zahebre	1	Zabré	569	5.31012	-6.27536	389
+zahed shahr	0	Zāhed Shahr	1441	28.75001	53.80216	399
+zahedan	0	Zahedan	1447	29.4963	60.8629	574
+	1	Zāhed Shahr	1441	28.75001	53.80216	399
+zahedan e yek	1	Zahedan	1447	29.4963	60.8629	574
+zahedanas	1	Zahedan	1447	29.4963	60.8629	574
+zahedano	1	Zahedan	1447	29.4963	60.8629	574
+zaherpur	0	Zaherpur	251	24.68214	91.17969	308
+zahesi	0	Zahesi	1052	41.82458	44.75361	372
+zahia	0	Zahia	566	6.91672	-6.57811	373
+zahibo	1	Zaïbo	566	6.9893	-6.66673	424
+zahibohio	0	Zahibohio	576	6.45	-5.95	334
+zahidan	1	Zahedan	1447	29.4963	60.8629	574
+	1	Zāhed Shahr	1441	28.75001	53.80216	399
+zahidougba	0	Zahidougba	570	5.78713	-5.75686	309
+zahinos	0	Zahinos	948	38.33135	-6.95533	345
+zahir	1	Az Zāhir	3804	13.96667	45.48333	100
+	2	Az Zāhir	3820	16.31733	44.49505	100
+zahir peer mamay wala	0	Zahir Peer Mamay Wala	2564	29.1766	71.35359	448
+zahir pir	0	Zahir Pir	2564	28.81284	70.52341	489
+	1	Zahir Peer Mamay Wala	2564	29.1766	71.35359	448
+zahira	1	Az Zuhrah	3817	15.72377	42.99582	100
+zahirabad	0	Zahirābād	1367	17.68138	77.60743	485
+zahire	1	Az Zuhrah	3817	15.72377	42.99582	100
+zahiriyah	2	Az̧ Z̧āhirīyah	2669	31.40967	34.97329	444
+zahirogbeu	0	Zahirogbeu	566	6.76219	-6.88421	380
+zahla	1	Zahlé	1742	33.84675	35.90203	489
+zahlah	1	Zahlé	1742	33.84675	35.90203	489
+zahle	0	Zahlé	1742	33.84675	35.90203	489
+zahleh	1	Zahlé	1742	33.84675	35.90203	489
+zahmet	1	Khachpar	83	40.12512	44.4057	336
+zahna	0	Zahna	752	51.9141	12.78561	356
+zahnitkiv	0	Zahnitkiv	3591	48.04749	28.88694	348
+zaho	1	Zaxo	1398	37.14871	42.68591	547
+zahony	0	Záhony	1267	48.40906	22.17614	368
+zahor	1	Zohor	3181	48.31667	16.98333	359
+zahorovice	0	Záhorovice	733	49.02266	17.77922	302
+zahorowitz	1	Záhorovice	733	49.02266	17.77922	302
+zahorska ves	0	Záhorská Ves	3181	48.38071	16.84882	327
+zahourayo	0	Zahourayo	569	5.4748	-6.03742	356
+zahr	2	Sīlat az̧ Z̧ahr	2669	32.31934	35.18418	378
+zahra	2	Ez Zahra	3441	36.74611	10.30833	454
+	2	Az Zahrā’	1889	32.67889	12.87327	441
+	2	Bū’īn Zahrā	1429	35.7669	50.0578	432
+zahran	1	Dhahran	2869	26.28864	50.11396	500
+zahre	1	Sauris di Sotto	1464	46.46624	12.70852	223
+zahreb	1	Zagreb	1245	45.81444	15.97798	612
+zahuatlan	2	Magdalena Zahuatlán	2275	17.38953	-97.22768	254
+zahuatlan de morelos san jose	0	Zahuatlán de Morelos (San José)	2272	18.98333	-97.8675	330
+zahutyn	0	Zahutyń	2573	49.52989	22.23358	311
+zahvizdea	1	Zahvizdia	3608	48.92266	24.66356	355
+zahvizdia	0	Zahvizdia	3608	48.92266	24.66356	355
+zahvizdja	1	Zahvizdia	3608	48.92266	24.66356	355
+zahvizdya	1	Zahvizdia	3608	48.92266	24.66356	355
+zai	1	Embarcación	134	-23.21003	-64.09965	438
+zai am see	1	Zell am See	144	47.32306	12.79839	387
+zaibo	0	Zaïbo	566	6.9893	-6.66673	424
+zaicear	1	Zaječar	2775	43.90358	22.26405	470
+zaiciar	1	Zaječar	2775	43.90358	22.26405	470
+zaida	0	Zaida	2565	34.0595	72.4669	453
+	1	Zayda	1896	32.81921	-4.96099	389
+	1	Sayda	745	50.71123	13.42172	335
+	1	Az Zaydīyah	3817	15.33049	43.00633	100
+zaidabad	1	Zeydābād	1439	29.59995	55.53697	396
+zaidan	1	Zahedan	1447	29.4963	60.8629	574
+zaidin	0	Zaidín	956	41.60402	0.26429	325
+zaidiya	1	Az Zaydīyah	3817	15.33049	43.00633	100
+zaidpur	0	Zaidpur	1366	26.83093	81.32929	452
+zaigraeve	1	Zaigrayevo	2849	51.83121	108.25943	374
+zaigraevo	1	Zaigrayevo	2849	51.83121	108.25943	374
+zaigrajevo	1	Zaigrayevo	2849	51.83121	108.25943	374
+zaigrakvo	1	Zaigrayevo	2849	51.83121	108.25943	374
+zaigrayeva	1	Zaigrayevo	2849	51.83121	108.25943	374
+zaigrayevo	0	Zaigrayevo	2849	51.83121	108.25943	374
+zaimka	2	Novaya Zaimka	2843	56.48571	66.92413	362
+zaindainxoi	0	Zaindainxoi	609	31.85	93.66667	100
+zainlha	1	Meixing	614	30.99907	102.36019	100
+zainsk	0	Zainsk	2811	55.3195	52.06942	462	55.32° N 52.07° E
+	0	Zainsk	2811	55.28359	51.99865	100	55.28° N 52.00° E
+zainubi	1	Zeynabī	1443	26.8845	55.9586	309
+zaio	0	Zaïo	1895	34.94282	-2.7329	459
+zaipobli	0	Zaïpobli	565	5.95402	-7.47469	343
+zairogbe	1	Zahirogbeu	566	6.76219	-6.88421	380
+zaisan	1	Zaysan	1707	47.46657	84.87144	425
+zaisanas	1	Zaysan	1707	47.46657	84.87144	425
+zaisenhausen	0	Zaisenhausen	748	49.10667	8.81278	325
+zaishi	1	Zhaishi Miaozu Dongzuxiang	623	26.50083	110.04444	358
+zaisho	0	Zaisho	1512	25.83158	131.23039	311
+zaishoku	1	Zaisho	1512	25.83158	131.23039	311
+zaissan	1	Zaysan	1707	47.46657	84.87144	425
+zaitseve	0	Zaitseve	3587	48.39478	38.02945	360	48.39° N 38.03° E
+	0	Zaitseve	3587	48.52675	38.07086	307	48.53° N 38.07° E
+	0	Zaitseve	3588	48.42832	35.6728	304
+zaitsevo	1	Zaitseve	3588	48.42832	35.6728	304
+zaitun	1	Quanzhou	626	24.91389	118.58583	617
+zaj	1	Zaranj	27	30.95962	61.86037	470
+zajac	1	Zajas	2023	41.60722	20.93833	409
+zajam	1	Zayam	208	40.9033	45.88564	392
+zajan	1	Sajan	2776	45.84227	20.27815	322
+zajarivka	1	Zakharivka	3591	47.33134	29.754	371
+zajas	0	Zajas	2023	41.60722	20.93833	409
+zajasz	1	Zajas	2023	41.60722	20.93833	409
+zajazi	1	Zajas	2023	41.60722	20.93833	409
+zajbak	1	Zaybāk	24	36.52947	71.3441	100
+zajbakˌ	1	Zaybāk	24	36.52947	71.3441	100
+zajbersdorf	1	Seibersdorf	143	47.95858	16.51842	280
+zajbotenrojt	1	Seybothenreuth	747	49.89372	11.70531	314
+zajceve	1	Zaitseve	3587	48.39478	38.02945	360	48.39° N 38.03° E
+	1	Zaitseve	3587	48.52675	38.07086	307	48.53° N 38.07° E
+	1	Zaitseve	3588	48.42832	35.6728	304
+zajcevo	1	Zaitseve	3587	48.52675	38.07086	307	48.53° N 38.07° E
+	1	Zaitseve	3588	48.42832	35.6728	304
+zajchar	1	Zaječar	2775	43.90358	22.26405	470
+zajda	1	Sayda	745	50.71123	13.42172	335
+zajecar	0	Zaječar	2775	43.90358	22.26405	470
+zajece	1	Zaječí	734	48.87295	16.76646	320
+zajechar	1	Zaječar	2775	43.90358	22.26405	470
+zajechi	1	Zaječí	734	48.87295	16.76646	320
+zajeci	0	Zaječí	734	48.87295	16.76646	320
+zajecov	0	Zaječov	731	49.77435	13.84072	316
+zajecow	1	Zaječov	731	49.77435	13.84072	316
+zajersberg	1	Seiersberg	145	47	15.4	392
+zajfen	1	Seiffen	745	50.65	13.45	342
+zajfkhenersdorf	1	Seifhennersdorf	745	50.93492	14.60194	369
+zajfkhennersdorf	1	Seifhennersdorf	745	50.93492	14.60194	369
+zajgo	1	Dusyno	3599	48.51136	23.10419	323
+zajicov	1	Zaječov	731	49.77435	13.84072	316
+zajkovo	1	Zaykovo	2825	57.5613	62.75681	368
+zajla	1	Saylac	3215	11.3539	43.4731	427
+zajlauf	1	Sailauf	747	50.02461	9.25932	358
+zajmishhe	1	Zaymishche	2798	52.7264	32.2334	369
+zajmisjtsje	1	Zaymishche	2798	52.7264	32.2334	369
+zajnsgajm	1	Seinsheim	747	49.64073	10.22038	305
+zajnskhajm	1	Seinsheim	747	49.64073	10.22038	305
+zajon	1	Zion	3633	42.44613	-87.83285	438
+	1	Zion	3639	40.91423	-77.68472	331
+zajonsvil	1	Zionsville	3622	39.95087	-86.26194	442
+zajori	1	Zagorochória	1131	39.88089	20.87334	353
+zajsan	1	Zaysan	1707	47.46657	84.87144	425
+zajst	1	Zeist	2416	52.09	5.23333	479
+zajtingen oberflakht	1	Seitingen-Oberflacht	748	48.01667	8.71667	336
+zajukovo	1	Zayukovo	2804	43.61611	43.33389	402
+zajzon	1	Zizin	2743	45.63697	25.77898	329
+zak	1	Zaxo	1398	37.14871	42.68591	547
+	1	Chiusa	1468	46.64001	11.56573	340
+zakako	1	Zakarékro	569	5.10965	-5.60241	374
+zakamenne	0	Zákamenné	3178	49.38859	19.29294	376
+zakamensk	0	Zakamensk	2849	50.37627	103.28706	409
+zakamenskas	1	Zakamensk	2849	50.37627	103.28706	409
+zakamiensk	1	Zakamensk	2849	50.37627	103.28706	409
+zakan jurt	1	Zakan-Yurt	2794	43.26224	45.42307	369
+zakan yurt	0	Zakan-Yurt	2794	43.26224	45.42307	369
+zakan yurtovskaya	1	Zakan-Yurt	2794	43.26224	45.42307	369
+zakanje	0	Žakanje	1244	45.60992	15.33706	218
+zakanjska	2	Sela Žakanjska	1244	45.60635	15.34328	180
+zakanyszek	0	Zákányszék	1273	46.27453	19.88975	344
+zakapaneh	1	Zakopane	2574	49.29899	19.94885	444
+zakapoastla	1	Zacapoaxtla	2272	19.87271	-97.58899	392
+zakareko	1	Zakarékro	569	5.10965	-5.60241	374
+zakarekro	0	Zakarékro	569	5.10965	-5.60241	374
+zakari	1	Zachary	3625	30.64852	-91.1565	422
+zakariya	1	Zekharya	1332	31.70927	34.94488	315
+zakariyah	1	Zekharya	1332	31.70927	34.94488	315
+zakarko	1	Zakarékro	569	5.10965	-5.60241	374
+zakatala	1	Zaqatala	192	41.6316	46.64479	451
+zakatalay	1	Zaqatala	192	41.6316	46.64479	451
+zakatali	1	Zaqatala	192	41.6316	46.64479	451
+zakatalsk	1	Zaqatala	192	41.6316	46.64479	451
+zakataly	1	Zaqatala	192	41.6316	46.64479	451
+zakatekoluka	1	Zacatecoluca	3250	13.50872	-88.87017	460
+zakhaamin khot	1	Zakamensk	2849	50.37627	103.28706	409
+zakharevka	1	Zakharivka	3591	47.33134	29.754	371
+zakharivka	0	Zakharivka	3591	47.33134	29.754	371
+zakharo	1	Zacháro	1125	37.48333	21.65	377
+zakharovka	1	Zakharivka	3591	47.33134	29.754	371
+zakharovo	0	Zakharovo	2779	54.36821	39.27678	346
+zakharovo pervoye	1	Zakharovo	2779	54.36821	39.27678	346
+zakharyevka	1	Zakharivka	3591	47.33134	29.754	371
+zakharyuka	1	Zakharivka	3591	47.33134	29.754	371
+zakhaw	1	Zaxo	1398	37.14871	42.68591	547
+zakhedan	1	Zahedan	1447	29.4963	60.8629	574
+	1	Zāhed Shahr	1441	28.75001	53.80216	399
+zakhidnij gollivud	1	West Hollywood	3656	34.09001	-118.36174	426
+zakhim	0	Zakhim	3804	14.29496	44.68504	100
+zakhla	1	Zahlé	1742	33.84675	35.90203	489
+zakhle	1	Zahlé	1742	33.84675	35.90203	489
+zakhmat	1	Khachpar	83	40.12512	44.4057	336
+zakhmatabad	1	Ayní	3392	39.39406	68.53766	333
+zakhmet	1	Khachpar	83	40.12512	44.4057	336
+zakho	1	Zaxo	1398	37.14871	42.68591	547
+zakholi	1	Evrostína	1123	38.07168	22.39385	354
+zakhon	1	Záhony	1267	48.40906	22.17614	368
+zakhsenkam	1	Sachsenkam	747	47.80543	11.64396	310
+zakhsenkhagen	1	Sachsenhagen	754	52.39734	9.26791	334
+zakhu	1	Zaxo	1398	37.14871	42.68591	547
+zakhۆ	1	Zaxo	1398	37.14871	42.68591	547
+zaki	2	Wad az Zāki	2915	14.4619	32.2065	397
+zaki biam	0	Zaki Biam	2361	7.50671	9.6104	402
+zaki biyem	1	Zaki Biam	2361	7.50671	9.6104	402
+zakiabad	0	Zakīābād	1430	35.83179	50.67486	312
+zakieh	1	Zākīyah	3269	33.33406	36.1588	427
+zakin jurt	1	Zakan-Yurt	2794	43.26224	45.42307	369
+zakin yurt	1	Zakan-Yurt	2794	43.26224	45.42307	369
+zakinthos	1	Zakynthos	1124	37.78022	20.89555	406
+zakintos	1	Zakynthos	1124	37.78022	20.89555	406
+zakirai	0	Zakirai	2360	12.10033	8.88524	100
+zakiyah	0	Zākīyah	3269	33.33406	36.1588	427
+zakiye	1	Zākīyah	3269	33.33406	36.1588	427
+zakkay	2	Ben Zakkay	1333	31.85612	34.72747	301
+zakkiabad	1	Zakīābād	1430	35.83179	50.67486	312
+zaklady samochodowe jelcz sa	1	Jelcz	2582	51.02102	17.32095	389
+zaklichin	1	Zakliczyn	2574	49.85589	20.80935	319
+zakliczyn	0	Zakliczyn	2574	49.85589	20.80935	319
+zaklikov	1	Zaklików	2573	50.75769	22.10226	348
+zaklikow	0	Zaklików	2573	50.75769	22.10226	348
+zakoa	0	Zakoa	570	6.19962	-6.2397	308
+zakoeoua	1	Zakuéoua	569	6.24931	-6.50741	377
+zakogbe sotigbe	1	Zakogbeu	566	6.78305	-6.81606	368
+zakogbeu	0	Zakogbeu	566	6.78305	-6.81606	368
+zakopane	0	Zakopane	2574	49.29899	19.94885	444
+zakopcie	0	Zákopčie	3178	49.40728	18.73178	324
+zakoua	0	Zakoua	566	6.80149	-6.4518	312
+zakoupne	1	Zakupne	3603	49.11721	26.33256	314
+zakran	1	Cakran	79	40.60333	19.62611	100
+zakrepostnaya slobodka	1	Tiraspolul Nou	1906	46.83	29.564	334
+zakrochim	1	Zakroczym	2572	52.43351	20.61207	353
+zakrocima	1	Zakroczym	2572	52.43351	20.61207	353
+zakroczym	0	Zakroczym	2572	52.43351	20.61207	353
+zakroguhe	0	Zakroguhé	566	6.34387	-6.47286	366
+zakrzew	0	Zakrzew	2571	50.89004	22.59115	281
+	0	Zakrzew	2572	51.44095	21.00105	254
+zakrzewo	0	Zakrzewo	2584	53.41186	17.15472	321
+zakrzow	0	Zakrzów	2582	51.16624	17.13688	373
+	0	Zakrzów	2574	49.82558	19.64973	306
+	1	Zakrzew	2571	50.89004	22.59115	281
+	1	Zakrzew	2572	51.44095	21.00105	254
+zakrzowek	0	Zakrzówek	2571	50.95124	22.38138	315
+zakseln	1	Sachseln	562	46.86718	8.23344	366
+zaksenburg	1	Sachsenburg	147	46.82917	13.355	303
+zaksenkam	1	Sachsenkam	747	47.80543	11.64396	310
+zaksenkhagen	1	Sachsenhagen	754	52.39734	9.26791	334
+zaku goru	1	Dzag	2124	46.94229	99.16689	100
+zakueoua	0	Zakuéoua	569	6.24931	-6.50741	377
+zakupne	0	Zakupne	3603	49.11721	26.33256	314
+zakupnoe	1	Zakupne	3603	49.11721	26.33256	314
+zakupy	0	Zákupy	741	50.68475	14.64522	346
+zakye	1	Zākīyah	3269	33.33406	36.1588	427
+zakynthos	0	Zakynthos	1124	37.78022	20.89555	406
+zakˌatala	1	Zaqatala	192	41.6316	46.64479	451
+zal	1	Valdivia	591	-39.81422	-73.24589	513
+zal an der zale	1	Saal an der Saale	747	50.31673	10.35769	321
+zala	0	Zala	98	-7.83837	14.06028	409
+	0	Zala	566	7.33296	-6.69131	335
+zalaederseg	1	Zalaegerszeg	1282	46.83695	16.84401	479
+zalaegerseg	1	Zalaegerszeg	1282	46.83695	16.84401	479
+zalaegersegas	1	Zalaegerszeg	1282	46.83695	16.84401	479
+zalaegersego	1	Zalaegerszeg	1282	46.83695	16.84401	479
+zalaegerszeg	0	Zalaegerszeg	1282	46.83695	16.84401	479
+zalaegerszegium	1	Zalaegerszeg	1282	46.83695	16.84401	479
+zalaehgerseg	1	Zalaegerszeg	1282	46.83695	16.84401	479
+zalafa	0	Zalafa	1335	32.55109	35.18653	337
+zalafah	1	Zalafa	1335	32.55109	35.18653	337
+zalafe	1	Zalafa	1335	32.55109	35.18653	337
+zalak	1	Az Zallāq	301	26.0475	50.48639	396
+zalakaros	0	Zalakaros	1282	46.56514	17.12488	325
+zalakh	1	Salach	748	48.69198	9.73715	389
+zalakomar	0	Zalakomár	1282	46.53795	17.18094	349
+zalakoppany	1	Zalaszentgrót	1282	46.94474	17.07925	389
+zalal abad	1	Manas	1608	40.94498	72.99313	509
+zalalabad	1	Manas	1608	40.94498	72.99313	509
+zalalabat	1	Manas	1608	40.94498	72.99313	509
+zalalovo	0	Zalalövő	1282	46.84802	16.5875	351
+zalamea	0	Zalamea	2288	20.31341	-102.51004	333
+	1	Zalamea la Real	947	37.68012	-6.65977	355
+zalamea de la serena	0	Zalamea de la Serena	948	38.65131	-5.66063	363
+zalamea la real	0	Zalamea la Real	947	37.68012	-6.65977	355
+zalanga	0	Zalanga	2359	10.61432	10.17647	408
+zalankoj	1	Kholmovka	3586	44.6583	33.75456	335
+zalantun	1	Zhalantun	636	48.00945	122.73651	512
+zalaou	1	Zalău	2745	47.2	23.05	472
+zalari	0	Zalari	2844	53.55879	102.50909	399
+zalas	0	Zalas	2574	50.08033	19.62132	335
+zalaszentgrot	0	Zalaszentgrót	1282	46.94474	17.07925	389
+zalaturn	1	Solothurn	546	47.20791	7.53714	422
+zalau	0	Zalău	2745	47.2	23.05	472
+zalaudvarnok	1	Zalaszentgrót	1282	46.94474	17.07925	389
+zalaze	1	Zalazzia	3604	51.72906	25.17076	327
+zalazye	1	Zalazzia	3604	51.72906	25.17076	327
+zalazzia	0	Zalazzia	3604	51.72906	25.17076	327
+zalazzja	1	Zalazzia	3604	51.72906	25.17076	327
+zalazzya	1	Zalazzia	3604	51.72906	25.17076	327
+zalborz	1	Żoliborz	2572	52.26896	20.98644	471
+zalcbergen	1	Salzbergen	754	52.3224	7.34599	388
+zalcburg	1	Salzburg	144	47.79941	13.04399	520
+zalcburga	1	Salzburg	144	47.79941	13.04399	520
+zalcburgas	1	Salzburg	144	47.79941	13.04399	520
+zalcgitehr	1	Salzgitter	754	52.15705	10.4154	502
+zalcgiter	1	Salzgitter	754	52.15705	10.4154	502
+zalcgiteris	1	Salzgitter	754	52.15705	10.4154	502
+zalcgitter	1	Salzgitter	754	52.15705	10.4154	502
+zalckhauzen	1	Salzhausen	754	53.22339	10.16981	365
+zalckhemendorf	1	Salzhemmendorf	754	52.067	9.5872	403
+zalckhemmendorf	1	Salzhemmendorf	754	52.067	9.5872	403
+zalckoten	1	Salzkotten	751	51.6717	8.60092	439
+zalckotten	1	Salzkotten	751	51.6717	8.60092	439
+zalcvedel	1	Hansestadt Salzwedel	752	52.85297	11.15287	432
+zalcveg	1	Salzweg	747	48.61667	13.48333	383
+zaldenburg	1	Saldenburg	747	48.7731	13.35586	331
+zaldibar	0	Zaldibar	960	43.16667	-2.53333	100
+zaldibia	0	Zaldibia	960	43.0372	-2.1506	100
+zaldivar	1	Zaldibar	960	43.16667	-2.53333	100
+zaldivia	0	Zaldibia	960	43.0372	-2.1506	100
+zaldua	1	Zaldibar	960	43.16667	-2.53333	100
+zalec	0	Žalec	2973	46.25151	15.16482	369
+zalecus	1	Alaçam	3518	41.60556	35.59806	100
+zalegoshch	0	Zalegoshch’	2793	52.89907	36.88961	377
+zalegoshh	1	Zalegoshch’	2793	52.89907	36.88961	377
+zalegosjtsj	1	Zalegoshch’	2793	52.89907	36.88961	377
+zalehu	1	Zalău	2745	47.2	23.05	472
+zalem	1	Salem	748	47.76258	9.29031	405
+zalese	1	Zalissia	3604	51.5479	24.94876	307
+	1	Zalesye	3586	44.88687	34.10168	303
+zalese gurne	1	Zalesie Górne	2572	52.02768	21.03659	349
+zaleshhiki	1	Zalishchyky	3596	48.64098	25.7317	395
+zalesie	0	Zálesie	3181	48.16614	17.27497	336
+	0	Zálesie	3174	49.32607	20.38744	335
+	0	Zalesie	2573	50.01226	22.53262	307
+	0	Zalesie	2571	52.03743	23.3636	100
+	1	Zalas	2574	50.08033	19.62132	335
+	1	Zalissia	3604	51.5479	24.94876	307
+zalesie gorne	0	Zalesie Górne	2572	52.02768	21.03659	349
+zalesie i stadion	0	Zalesie i Stadion	2582	51.1197	17.09194	282
+zalesie szczytniki	2	Zacisze-Zalesie-Szczytniki	2582	51.11439	17.07409	361
+zalesovo	0	Zalesovo	2839	53.99295	84.74432	390
+zalesskiy	2	Pereslavl’-Zalesskiy	2829	56.73912	38.85966	461
+zalesye	0	Zalesye	3586	44.88687	34.10168	303
+	1	Zalissia	3604	51.5479	24.94876	307
+zaleszanskie	2	Kępie Żaleszańskie	2573	50.63983	21.88133	313
+zaleszany	0	Zaleszany	2573	50.64799	21.89069	300
+zaleszczyki	1	Zalishchyky	3596	48.64098	25.7317	395
+zaleu	1	Zalău	2745	47.2	23.05	472
+zalevo	1	Zalewo	2578	53.84534	19.60519	333
+zalewo	0	Zalewo	2578	53.84534	19.60519	333
+zalfeld	1	Saalfeld	744	50.64826	11.36536	445
+zalfelden am shtajnernen meer	1	Saalfelden am Steinernen Meer	144	47.42681	12.848	396
+zalgast	1	Sallgast	753	51.5887	13.84861	326
+zalgen	1	Salgen	747	48.13069	10.4789	317
+zalha	0	Zalha	2745	47.18333	23.53333	307
+zalhozdz	1	Sallgast	753	51.5887	13.84861	326
+zali	1	Zall-Dardhë	73	41.80667	20.33611	303
+	1	Zall-Reç	73	41.87611	20.32	284
+zaliah	2	Az̧ Z̧alī‘ah	3803	15.01667	48.01667	100
+zalichchyky	1	Zalishchyky	3596	48.64098	25.7317	395
+zalidan chik	1	Lasht-e Neshā	1421	37.36124	49.86108	402
+zalif	1	Kırcasalih	3521	41.39019	26.79496	100
+zalihouan	1	Zaliohouan	566	6.79519	-6.2355	443
+zalindzhaj	1	Zalinjay	2912	12.90918	23.47058	454
+zalindzi	1	Zalinjay	2912	12.90918	23.47058	454
+zalingee	1	Zalinjay	2912	12.90918	23.47058	454
+zalingei	1	Zalinjay	2912	12.90918	23.47058	454
+zalingi	1	Zalinjay	2912	12.90918	23.47058	454
+zalinguei	1	Zalinjay	2912	12.90918	23.47058	454
+zalinjay	0	Zalinjay	2912	12.90918	23.47058	454
+zalinje	1	Zalinjay	2912	12.90918	23.47058	454
+zalinji	1	Zalinjay	2912	12.90918	23.47058	454
+zaliohouan	0	Zaliohouan	566	6.79519	-6.2355	443
+zaliouan	1	Zaliohouan	566	6.79519	-6.2355	443
+zalisciiki	1	Zalishchyky	3596	48.64098	25.7317	395
+zaliscus	1	Alaçam	3518	41.60556	35.59806	100
+zalishchyky	0	Zalishchyky	3596	48.64098	25.7317	395
+zalishhiki	1	Zalishchyky	3596	48.64098	25.7317	395
+zalisne	0	Zalisne	3597	48.03104	38.80934	311
+zalissia	0	Zalissia	3604	51.5479	24.94876	307
+zalissja	1	Zalissia	3604	51.5479	24.94876	307
+	1	Zalesye	3586	44.88687	34.10168	303
+zalissya	1	Zalissia	3604	51.5479	24.94876	307
+zalitan	1	Zliten	1878	32.46739	14.56874	531
+zalivne	1	Sukholuzhzhia	3591	46.21667	30.26402	306
+zalizci	1	Zaliztsi	3596	49.80074	25.38387	341
+zalizne	0	Zalizne	3587	48.37083	37.8855	369
+zaliznichne	1	Zaliznychne	3591	45.74876	28.61436	354
+	1	Zaliznychne	3595	49.57234	34.59524	318
+	1	Zaliznychne	3593	47.64855	36.16715	304
+	1	Zheleznodorozhnoye	3586	44.7171	33.80417	299
+zaliznichni	1	Zaliznychne	3593	47.64855	36.16715	304
+zaliznichnoe	1	Zaliznychne	3591	45.74876	28.61436	354
+	1	Zaliznychne	3593	47.64855	36.16715	304
+zaliznicine	1	Zaliznychne	3593	47.64855	36.16715	304
+zaliznicja	1	Zaliznytsia	3604	51.69531	25.57198	316
+zaliznicne	1	Zaliznychne	3593	47.64855	36.16715	304
+zaliznij port	1	Zaliznyi Port	3610	46.12337	32.29892	319
+zaliznitsa	1	Zaliznytsia	3604	51.69531	25.57198	316
+zaliznoe	1	Zalizne	3587	48.37083	37.8855	369
+zaliznychne	0	Zaliznychne	3591	45.74876	28.61436	354
+	0	Zaliznychne	3595	49.57234	34.59524	318
+	0	Zaliznychne	3593	47.64855	36.16715	304
+zaliznychneh	1	Zaliznychne	3593	47.64855	36.16715	304
+zaliznycne	1	Zaliznychne	3593	47.64855	36.16715	304
+zaliznyczne	1	Zaliznychne	3593	47.64855	36.16715	304
+zaliznyi port	0	Zaliznyi Port	3610	46.12337	32.29892	319
+zaliznytchne	1	Zaliznychne	3591	45.74876	28.61436	354
+	1	Zaliznychne	3593	47.64855	36.16715	304
+zaliznytjne	1	Zaliznychne	3593	47.64855	36.16715	304
+zaliznytsia	0	Zaliznytsia	3604	51.69531	25.57198	316
+zaliznytsya	1	Zaliznytsia	3604	51.69531	25.57198	316
+zaliznyy port	1	Zaliznyi Port	3610	46.12337	32.29892	319
+zaliztsi	0	Zaliztsi	3596	49.80074	25.38387	341
+zalka	1	Tsalka	1057	41.59822	44.09112	359
+zalkov	1	Štíty	732	49.96122	16.76576	328
+zall	1	Zall-Reç	73	41.87611	20.32	284
+	2	Cudhi Zall	81	41.50944	19.84583	100
+zall bastar	0	Zall-Bastar	80	41.42972	19.93028	353
+zall bastari	1	Zall-Bastar	80	41.42972	19.93028	353
+zall dardha	1	Zall-Dardhë	73	41.80667	20.33611	303
+zall dardhe	0	Zall-Dardhë	73	41.80667	20.33611	303
+zall herr	0	Zall-Herr	80	41.38944	19.8275	397
+zall herri	1	Zall-Herr	80	41.38944	19.8275	397
+zall i dardhes	1	Zall-Dardhë	73	41.80667	20.33611	303
+zall i herrit	1	Zall-Herr	80	41.38944	19.8275	397
+zall rec	0	Zall-Reç	73	41.87611	20.32	284
+zall reci	1	Zall-Reç	73	41.87611	20.32	284
+zalla	0	Zalla	960	43.23333	-3.13333	392
+zallak	1	Az Zallāq	301	26.0475	50.48639	396
+zallaq	1	Az Zallāq	301	26.0475	50.48639	396
+zalle herraj	1	Zall-Herr	80	41.38944	19.8275	397
+zallgast	1	Sallgast	753	51.5887	13.84861	326
+zallherraj	1	Zall-Herr	80	41.38944	19.8275	397
+zalli	1	Zall-Reç	73	41.87611	20.32	284
+zalli i dardes	1	Zall-Dardhë	73	41.80667	20.33611	303
+zalli i dardhes	1	Zall-Dardhë	73	41.80667	20.33611	303
+zalli i herit	1	Zall-Herr	80	41.38944	19.8275	397
+zalmah al ulya	0	Z̧almah al ‘Ulyā	3807	14.1023	44.09404	100
+zalmat hubaysh	1	Z̧almah al ‘Ulyā	3807	14.1023	44.09404	100
+zalmtal	1	Salmtal	749	49.93333	6.85	337
+zalnjے	1	Zalinjay	2912	12.90918	23.47058	454
+zalof	1	Kırcasalih	3521	41.39019	26.79496	100
+zalom	0	Zalom	3599	48.25283	23.32331	337
+zalosce	1	Zaliztsi	3596	49.80074	25.38387	341
+zalozce	1	Zaliztsi	3596	49.80074	25.38387	341
+zalozhcy	1	Zaliztsi	3596	49.80074	25.38387	341
+zaltan	0	Zalţan	1877	32.94699	11.86668	415
+zaltbommel	0	Zaltbommel	2411	51.81	5.24444	442
+zaltsburq	1	Salzburg	144	47.79941	13.04399	520
+zaludok	1	Zhaludok	454	53.5974	24.9828	301
+zaludova	1	Žulová	732	50.30933	17.09871	306
+zalukokoazhe	0	Zalukokoazhe	2804	43.90063	43.2143	400
+zalukokoazje	1	Zalukokoazhe	2804	43.90063	43.2143	400
+zalun	0	Zalun	2104	17.47941	95.55924	434
+zaluski	0	Załuski	2572	52.51152	20.52864	261
+zaluu	1	Zalău	2745	47.2	23.05	472
+zaluz	1	Zaluzhzhia	3599	48.3586	22.85247	325
+zaluzh	1	Zaluzhzhia	3599	48.3586	22.85247	325
+zaluzha	1	Zaluzhzhia	3599	48.3586	22.85247	325
+zaluzhye	1	Zaluzhzhia	3599	48.3586	22.85247	325
+zaluzhzhia	0	Zaluzhzhia	3599	48.3586	22.85247	325
+zaluzhzhja	1	Zaluzhzhia	3599	48.3586	22.85247	325
+zaluzhzhya	1	Zaluzhzhia	3599	48.3586	22.85247	325
+zaluzie	2	Veľké Zálužie	3179	48.30841	17.93874	364
+zaluzs	1	Zaluzhzhia	3599	48.3586	22.85247	325
+zalyu	1	Zalău	2745	47.2	23.05	472
+zam	0	Zam	2751	46	22.45	333
+	1	Zamboanga	2551	6.91028	122.07389	601
+zam sancraiu	1	Sâncraiu	2762	46.83333	22.98333	326
+zama	0	Zama	1509	35.4879	139.39101	512
+zama chhi	1	Zama	1509	35.4879	139.39101	512
+zamachihue	0	Zamachihue	2268	22.50986	-99.6562	315
+zamaco	1	Zamaka	568	6.911	-3.41532	367
+zamaka	0	Zamaka	568	6.911	-3.41532	367
+zamalat as sawasi	1	Souassi	3425	35.34325	10.54745	373
+zaman	2	Bereketli zaman	3413	37.79884	58.7103	316
+zamanabad	0	Zamānābād	1418	35.5476	51.5164	360
+zamania	0	Zamānia	1366	25.41961	83.55786	451
+zamanti	1	Elbaşı	3474	38.67351	35.96753	100
+zamardi	0	Zamárdi	1281	46.88488	17.95366	335
+zamarin	1	Zikhron Ya‘aqov	1335	32.56883	34.95427	438
+zamarovce	0	Zamarovce	3180	48.91092	18.04977	308
+zamarra	0	Zamarra	959	40.51893	-6.45248	216
+zamarski	0	Zamarski	2579	49.78254	18.66972	311
+zamasc	1	Zamość	2571	50.72314	23.25196	482
+zamashi	1	Zhamashi	612	38.20389	100.015	352
+zamashi xiang	1	Zhamashi	612	38.20389	100.015	352
+zamastocca	1	Zamostochye	456	53.8198	27.8685	340
+zamastochcha	1	Zamostochye	456	53.8198	27.8685	340
+zamayon	0	Zamayón	959	41.14861	-5.83054	230
+zamba	1	Zambi	876	-3.91445	-79.53616	100
+zambakro	0	Zambakro	572	6.73322	-5.41117	401
+zambana	0	Zambana	1468	46.1517	11.09618	320
+zambarych	1	Ak-Suu	1604	39.89877	69.3716	100
+zambat	1	Trílofos	1132	40.46898	22.9718	383
+zamberk	0	Žamberk	743	50.08601	16.46738	376
+zamberka	1	Žamberk	743	50.08601	16.46738	376
+zambesi	1	Zambezi	3853	-13.54323	23.10467	443
+zambeze	1	Zambezi	3853	-13.54323	23.10467	443
+	2	Lóvua do Zambeze	96	-11.55572	23.54642	100
+zambezi	0	Zambezi	3853	-13.54323	23.10467	443
+zambi	0	Zambi	876	-3.91445	-79.53616	100
+zambla	0	Zambla	2091	10.24245	-6.98682	304
+zamblu	1	Gembloux	256	50.56149	4.69889	434
+zambo	1	Sambo Creek	1232	15.81667	-86.68333	341
+zambo crique	1	Sambo Creek	1232	15.81667	-86.68333	341
+zamboanga	0	Zamboanga	2551	6.91028	122.07389	601
+zamboanga city	1	Zamboanga	2551	6.91028	122.07389	601
+zamboanga lakanbalen	1	Zamboanga	2551	6.91028	122.07389	601
+zamboanguit	1	Zamboanguita	2550	9.1025	123.1996	379
+zamboanguita	0	Zamboanguita	2550	9.1025	123.1996	379
+zamborondon	1	Samborondón	880	-1.96071	-79.72566	438
+zambrana	0	Zambrana	960	42.66102	-2.87909	258
+zambrano	0	Zambrano	646	9.7474	-74.81572	398
+	0	Zambrano	1221	14.26667	-87.4	359
+zambreasca	0	Zâmbreasca	2744	44.31667	24.98333	327
+zambrone	0	Zambrone	1456	38.69878	15.98982	275
+	1	Zaccanopoli	1456	38.66548	15.92874	290
+zambrov	1	Zambrów	2577	52.9855	22.24319	436
+zambrova	1	Zambrów	2577	52.9855	22.24319	436
+zambrow	0	Zambrów	2577	52.9855	22.24319	436
+zambruv	1	Zambrów	2577	52.9855	22.24319	436
+zambruvas	1	Zambrów	2577	52.9855	22.24319	436
+zambrzyce	1	Zembrzyce	2574	49.77517	19.6012	346
+zambujeira do mar	0	Zambujeira do Mar	2671	37.52799	-8.78483	331
+zambur	1	Çağlayan	3508	40.90019	39.71231	100
+zamch	0	Zamch	2571	50.31713	23.02786	318
+zamch zamosty obsza	1	Obsza	2571	50.3152	22.95688	294
+zame	1	Same	3565	-4.06667	37.73333	454
+zamek	1	Zamch	2571	50.31713	23.02786	318
+zamerberg	1	Samerberg	747	47.77654	12.19139	341
+zametchino	1	Zemetchino	2809	53.4973	42.61632	408
+zamiin uud	0	Zamiin Uud	2127	43.7193	111.90777	406
+zamin uthukuli	1	Ūttukuli	1363	10.65193	76.9778	421
+zaminia	1	Zamānia	1366	25.41961	83.55786	451
+zamishevo	0	Zamishevo	2798	52.5395	32.0129	312
+zamisjevo	1	Zamishevo	2798	52.5395	32.0129	312
+zamky	2	Nové Zámky	3179	47.98544	18.16195	457
+zamlynie kostomloty	1	Kostomłoty Pierwsze	2575	50.92322	20.5949	290
+zamm	1	Kerki	3418	37.84079	65.20639	452
+zammarin	1	Zikhron Ya‘aqov	1335	32.56883	34.95427	438
+zammbo	1	Zangboplé	571	9.32082	-5.85694	328
+zamok bellingam	1	Castlebellingham	1329	53.90083	-6.39028	306
+zamoly	0	Zámoly	1280	47.31667	18.4081	334
+zamora	0	Zamora	959	41.50633	-5.74456	479
+	0	Zamora	875	-4.06446	-78.95123	418
+	0	Zamora	1220	15.63333	-86.06667	348
+	0	Zamora	2271	18.58101	-95.48361	306
+	0	Zamora	2287	29.26158	-110.88627	302
+	1	Zamora de Hidalgo	2294	19.98404	-102.28634	527
+	2	Lomas de Zamora	114	-34.7574	-58.40279	505
+	2	Gutiérrez Zamora	2271	20.45347	-97.08588	414
+	2	Padre Zamora	2550	10.06667	123.25	336
+	2	Gutiérrez Zamora	2271	19.72417	-97.215	326	Altotonga
+	2	Gutiérrez Zamora	2271	21.36762	-97.7992	302	Tantima
+zamora caleton	1	Zamora	2271	18.58101	-95.48361	306
+zamora de hidalgo	0	Zamora de Hidalgo	2294	19.98404	-102.28634	527
+zamora pico de oro	0	Zamora Pico de Oro	2274	16.33205	-90.7656	324
+zamorano	1	El Zamorano	2283	20.80776	-100.119	329
+zamoro	1	Zamora	959	41.50633	-5.74456	479
+zamosc	0	Zamość	2571	50.72314	23.25196	482
+	2	Stary Zamość	2571	50.82004	23.17154	281
+zamosca	1	Zamość	2571	50.72314	23.25196	482
+zamoscia	1	Zamość	2571	50.72314	23.25196	482
+zamose	1	Zamość	2571	50.72314	23.25196	482
+zamoshc	1	Zamość	2571	50.72314	23.25196	482
+zamoshch	1	Zamość	2571	50.72314	23.25196	482
+zamoskvoreche	1	Zamoskvorech’ye	2782	55.73333	37.63333	444
+zamoskvorechye	0	Zamoskvorech’ye	2782	55.73333	37.63333	444
+zamoste	1	Zamość	2571	50.72314	23.25196	482
+	1	Zamostia	3609	48.35372	25.42106	333
+zamostea	0	Zamostea	2734	47.86667	26.2	350
+zamostia	0	Zamostia	3609	48.35372	25.42106	333
+zamostja	1	Zamość	2571	50.72314	23.25196	482
+	1	Zamostia	3609	48.35372	25.42106	333
+zamostoche	1	Zamostochye	456	53.8198	27.8685	340
+zamostochye	0	Zamostochye	456	53.8198	27.8685	340
+zamosts	1	Zamość	2571	50.72314	23.25196	482
+zamostya	1	Zamostia	3609	48.35372	25.42106	333
+zamostye	1	Zamość	2571	50.72314	23.25196	482
+	1	Zamostia	3609	48.35372	25.42106	333
+zamou	0	Zamou	575	8.55646	-3.76894	334
+zamozhnoe	1	Chermalyk	3587	47.31448	37.80809	328
+zamozhnoye	1	Chermalyk	3587	47.31448	37.80809	328
+zams	0	Zams	149	47.15844	10.5897	353
+zamtens	1	Samtens	750	54.35481	13.29311	332
+zamto	1	Zamtō Kêlay	25	32.3726	66.17708	100
+zamto kalay	1	Zamtō Kêlay	25	32.3726	66.17708	100
+zamto kelaj	1	Zamtō Kêlay	25	32.3726	66.17708	100
+zamto kelay	0	Zamtō Kêlay	25	32.3726	66.17708	100
+zamtukalay	1	Zamtō Kêlay	25	32.3726	66.17708	100
+zamudia	1	Zamudio	960	43.286	-2.87	351
+zamudio	0	Zamudio	960	43.286	-2.87	351
+zamudio derio	1	Zamudio	960	43.286	-2.87	351
+zamutov	0	Zámutov	3174	48.90144	21.55698	352
+zamyshevo	1	Zamishevo	2798	52.5395	32.0129	312
+zan hounien	0	Zan Hounien	565	7.11636	-8.12395	316
+zana	1	Saña	2501	-6.91888	-79.582	459
+	1	Zahānah	3426	37.03959	10.03876	358
+	1	Akdağ	3519	40.71235	35.97605	100
+zanad	1	Sanad	2776	45.97596	20.10816	320
+zanaga	0	Zanaga	527	-2.85028	13.82611	377
+zanaica	1	Sañayca	2510	-14.20467	-73.34717	275
+zanakaha	0	Zanakaha	571	9.63872	-5.63665	323
+	0	Zanakaha	567	8.70167	-5.53533	309
+zanandore	0	Zanandore	306	-3.2548	30.11404	445
+zanaola	1	Zacaola	2272	18.88099	-97.84762	345
+zanapa	1	Halkapınar	3458	37.43394	34.18743	332
+zanape	1	Halkapınar	3458	37.43394	34.18743	332
+zanapledougou	1	Zanaplidougou	571	10.10162	-5.1805	342
+zanaplidougou	0	Zanaplidougou	571	10.10162	-5.1805	342
+zanasso	0	Zanasso	571	10.59658	-6.39456	330
+	1	Tindara	571	10.00959	-6.47599	355
+zanasyp	2	Tretiy Zanasyp	3595	49.08078	33.45547	340
+	2	Pershyi Zanasyp	3595	49.06516	33.43293	305
+	2	Druhyi Zanasyp	3595	49.07336	33.43691	304
+zanatepec	1	Santo Domingo Zanatepec	2275	16.48307	-94.34754	386
+zanbrana	1	Zambrana	960	42.66102	-2.87909	258
+zanca	1	Lunca Cetățuii	2739	47.0966	27.56319	353
+zancan	1	Zanjan	1438	36.67642	48.49628	555
+zancani	1	Zencani	2748	46.927	25.33411	270
+zancara	2	La Alberca de Záncara	951	39.51458	-2.49272	326
+	2	Zafra de Záncara	951	39.89203	-2.55786	225
+zanclea	2	Scaletta Zanclea	1458	38.04796	15.46769	341
+zand	1	't Zand	2409	52.83667	4.75556	344
+	2	Loon op Zand	2412	51.6275	5.075	436
+zandak	0	Zandak	2794	43.0571	46.45566	355
+zandaku	1	Zandak	2794	43.0571	46.45566	355
+zandakua	1	Zandak	2794	43.0571	46.45566	355
+zandala	1	Ṣandala	1331	32.52242	35.32391	326
+zandam	1	Zaandam	2409	52.43854	4.82643	486
+zandamas	1	Zaandam	2409	52.43854	4.82643	486
+zandanakaha	0	Zandanakaha	571	10.05314	-5.2573	348
+zandanxue	1	Zaindainxoi	609	31.85	93.66667	100
+zandaq	1	Zandak	2794	43.0571	46.45566	355
+zandaqa	1	Zandak	2794	43.0571	46.45566	355
+zandau	1	Sandau	752	52.78968	12.04582	304
+zandberg	0	Zandberg	2412	51.57333	4.78472	343
+zandbergen	0	Zandbergen	255	50.80279	3.96636	325
+zandersleben	1	Sandersleben	752	51.67745	11.56795	332
+zandgauzen	1	Sandhausen	748	49.34278	8.65917	416
+zandhoven	0	Zandhoven	255	51.21488	4.66164	409
+zandhoven massenhoven	1	Massenhoven	255	51.20021	4.63572	307
+zandhoven pulderbos	1	Pulderbos	255	51.2171	4.69357	345
+zandhoven pulle	1	Pulle	255	51.20317	4.71434	345
+zandkhauzen	1	Sandhausen	748	49.34278	8.65917	416
+zandobbio	0	Zandobbio	1466	45.68613	9.85785	332
+zandov	0	Žandov	741	50.71394	14.39623	328
+	2	Dolní Žandov	735	50.01794	12.55101	308
+zandow	1	Bad Schandau	745	50.91743	14.15494	349
+zandrypsch	1	Gantiadi	1053	43.38111	40.07944	371
+zandschan	1	Zanjan	1438	36.67642	48.49628	555
+zandshtedt	1	Sandstedt	754	53.35981	8.52137	326
+zandshtet	1	Sandstedt	754	53.35981	8.52137	326
+zandt	0	Zandt	747	49.15	12.73333	328
+zandvoorde	0	Zandvoorde	255	51.19942	2.9722	354
+zandvoort	0	Zandvoort	2409	52.37125	4.53306	421
+zandweg oostwaard	0	Zandweg-Oostwaard	2416	52.13638	5.05196	323
+zandzan	1	Zanjan	1438	36.67642	48.49628	555
+zane	0	Zanè	1462	45.722	11.44932	382
+zanea	1	Lunca Cetățuii	2739	47.0966	27.56319	353
+zanen	1	Saanen	540	46.48945	7.26003	382
+zanes town	1	Zanesville	3627	39.94035	-82.01319	441
+zanesburg	1	Wheeling	3640	40.06396	-80.72091	444
+zanesti	0	Zăneşti	2755	46.81667	26.55	378
+zanesville	0	Zanesville	3627	39.94035	-82.01319	441
+	2	North Zanesville	3627	39.97868	-82.00347	345
+	2	South Zanesville	3627	39.89923	-82.00625	330
+zanew	1	Geneva	558	46.20222	6.14569	530
+zanfouenou	0	Zanfouénou	568	6.70516	-4.10607	386
+zanga	1	Cangola	101	-7.95934	15.86431	100
+	2	Dombo wa Zanga	99	-8.55624	15.88568	100
+zangagleu	0	Zangagleu	565	7.45466	-8.30066	310
+zangakatun	0	Zangakatun	83	39.82233	45.04169	307
+zangariya	2	Tūbā Zangarīya	1331	32.96612	35.59332	386
+zangarro nuevo	2	Zangarro (Zangarro Nuevo)	2286	20.85806	-101.27278	314
+zangarro zangarro nuevo	0	Zangarro (Zangarro Nuevo)	2286	20.85806	-101.27278	314
+zangbawa	0	Zangbawa	613	34.87725	103.8617	391
+zangberg	0	Zangberg	747	48.2748	12.42311	301
+zangbople	0	Zangboplé	571	9.32082	-5.85694	328
+zangbu juweihui	1	Gar	609	32.50124	80.09758	440
+zangelan	1	Zangilan	166	39.08371	46.65988	387
+zangergauzen	1	Sangerhausen	752	51.47221	11.29533	437
+zangerkhauzen	1	Sangerhausen	752	51.47221	11.29533	437
+zangezur	1	Kapan	84	39.20762	46.40678	452
+zangguy	0	Zangguy	611	37.28333	78.76667	412
+zangiabad	0	Zangīābād	1439	30.4102	56.9172	393
+	0	Zangīābād	1441	29.97596	52.85408	363
+zangian	1	Zangīyān	1447	27.33462	62.37838	362
+zangibasar	1	Masis	83	40.06595	44.43669	436	Masis Municipality
+zangilak	1	Zangilan	166	39.08371	46.65988	387
+zangilan	0	Zangilan	166	39.08371	46.65988	387
+zangilar	1	Zorak	83	40.09168	44.39447	335
+zangiyan	0	Zangīyān	1447	27.33462	62.37838	362
+zangliverion	1	Zagkliveri	1132	40.57146	23.28878	334
+zangnanado	1	Zagnanado	320	7.22097	2.38335	100
+zango	0	Zango	100	-9.01212	13.38437	530
+	0	Zango	2358	13.05313	8.48574	409
+zangohoba	0	Zangohoba	574	9.30196	-7.20137	312
+zangokro	0	Zangokro	567	7.85	-5.57099	320
+zangotza	1	Sangüesa/Zangoza	958	42.57483	-1.28283	370
+zangoue	1	Zagoué	565	7.48018	-7.49731	321
+zangoza	1	Sangüesa/Zangoza	958	42.57483	-1.28283	370
+zangs spur	1	Broomfield	3659	39.92054	-105.08665	481
+zangue	0	Zangué	570	6.43055	-5.35551	398
+zanguenga	1	Las Zangüengas	2480	8.95811	-79.86979	100
+zanguengas	1	Las Zangüengas	2480	8.95811	-79.86979	100
+zanguie	1	Zangué	570	6.43055	-5.35551	398
+zanguldak	1	Zonguldak	3504	41.45139	31.79305	501
+zanhuang	0	Zanhuang	627	37.65813	114.38647	100
+zanica	0	Zanica	1466	45.64088	9.68566	386
+zanie	1	Zagné	565	6.21016	-7.48284	480
+zaniemysl	0	Zaniemyśl	2584	52.15561	17.16228	334
+zanikro	0	Zanikro	567	7.81792	-5.29676	306
+zaniza	0	Zaniza	2275	16.65531	-97.33785	313
+zanjan	0	Zanjan	1438	36.67642	48.49628	555
+zanjibar	1	Zanzibar	3555	-6.16394	39.19793	585
+	1	Zinjibār	3816	13.12871	45.38073	430
+zanjibor	1	Zanzibar	3555	-6.16394	39.19793	585
+zanjireh	1	Zanjīreh-ye ‘Olyā	1425	33.8085	46.5673	344
+zanjireh ye olya	0	Zanjīreh-ye ‘Olyā	1425	33.8085	46.5673	344
+zanka	0	Zánka	1279	46.87146	17.68473	301
+zankan	1	Żagań	2580	51.61759	15.31486	441
+zankare	1	Žagarė	1808	56.36149	23.25094	312
+zankizor	1	Sarıgül	3451	39.53718	44.09974	320
+zankliveri	1	Zagkliveri	1132	40.57146	23.28878	334
+zankouan	1	Zaghouan	3424	36.40291	10.14292	432
+zankremp	1	Zagreb	1245	45.81444	15.97798	612
+zankt augustin	1	Sankt Augustin	751	50.77538	7.197	475
+zankt englmar	1	Sankt Englmar	747	49.00298	12.82658	320
+zankt pelten	1	Sankt Pölten	143	48.20762	15.63725	439
+zankuto faito an dea guran	1	Sankt Veit an der Glan	147	46.76806	14.36028	402
+zankuto garen	1	Sankt Gallen	541	47.42391	9.37477	488
+zankuwa	1	Zonkwa	2356	9.78453	8.29056	100
+zannk santar	1	Jhang Sadr	2564	31.26981	72.31687	578
+zanoaga	0	Zănoaga	2753	44.15511	24.09832	318
+zanoma	1	Sonoma	3656	38.29186	-122.45804	404
+zanoufla	0	Zanoufla	566	6.79667	-6.00278	358
+zanow	1	Sianów	2585	54.22646	16.29127	382
+zanstad	1	Zaanstad	2409	52.45313	4.81356	515
+zantar	1	Zadar	1246	44.11578	15.22514	483
+zante	1	Zakynthos	1124	37.78022	20.89555	406
+zantoch	1	Santok	2580	52.73785	15.41021	290
+zantongouen	1	Zantongouin	565	7.5827	-7.78805	345
+zantongouin	0	Zantongouin	565	7.5827	-7.78805	345
+zanuki	2	Ō-zanuki	1526	36.2	139.51667	404
+zanxanso	1	Zanzansso	573	7.37356	-3.87782	359
+zanzanso	1	Zanzansso	573	7.37356	-3.87782	359
+zanzansso	0	Zanzansso	573	7.37356	-3.87782	359
+zanzibar	0	Zanzibar	3555	-6.16394	39.19793	585
+zanzibar by	1	Zanzibar	3555	-6.16394	39.19793	585
+zanzibar city	1	Zanzibar	3555	-6.16394	39.19793	585
+zanzibaras	1	Zanzibar	3555	-6.16394	39.19793	585
+zanzibaro	1	Zanzibar	3555	-6.16394	39.19793	585
+zanzra	0	Zanzra	566	7.47962	-6.21069	356
+zanzur	1	Janzūr	1889	32.81868	13.01727	519
+zao	1	Cahors	1027	44.4491	1.43663	437
+	1	Nagano	1553	38.09083	140.65528	406
+zaodrou	0	Zaodrou	565	7.15835	-7.1848	384
+zaojiacheng	0	Zaojiacheng	630	39.27706	117.43574	385
+zaojiacheng zhen	1	Zaojiacheng	630	39.27706	117.43574	385
+zaokskij	1	Zaokskiy	2806	54.73028	37.39729	381
+zaokskiy	0	Zaokskiy	2806	54.73028	37.39729	381
+zaokskoye	1	Zaokskiy	2806	54.73028	37.39729	381
+zaomslag	1	Zaamslag	2415	51.3125	3.9125	348
+zaoqiang	0	Zaoqiang	627	37.51177	115.72523	100
+zaorejas	0	Zaorejas	951	40.76209	-2.2012	231
+zaouia	0	Zaouia	820	26.70201	1.38889	348
+zaouia ait ishak	0	Zaouïa Aït Ishak	1898	32.76181	-5.72535	412
+zaouia ait issehak	1	Zaouïa Aït Ishak	1898	32.76181	-5.72535	412
+zaouia assa	1	Assa	1900	28.60986	-9.42986	420
+zaouia ben jerrar	1	Ben Jerrar	1901	30.26224	-9.50377	472
+zaouia bougrine	1	Za Bougrine	1899	33.85524	-4.48813	365
+zaouia chary	1	Aç-çahrij	1897	31.80489	-7.14638	334
+zaouia ech cheikh	1	Zawyat ech Cheïkh	1898	32.64445	-5.91826	444
+zaouia lalla tekerkoust	1	Lake Lalla Takerkoust	1897	31.36179	-8.1336	365
+zaouia moulay brahim	1	Moulay Brahim	1897	31.28785	-7.9683	353
+zaouia nta sidi zouine	1	Sidi Zouine	1897	31.66914	-8.34541	415
+zaouia sidi moktar	1	Sidi Lmokhtar	1897	31.57739	-9.01575	417
+zaouia sidi rahal	1	Sidi Rahhal	1897	31.65031	-7.47288	403
+zaouia sidi rahhal	1	Sidi Rahhal	1897	31.65031	-7.47288	403
+zaouia sidi rahkal	1	Sidi Rahhal	1897	31.65031	-7.47288	403
+zaouia sidi smain	1	Sidi Smai’il	1902	32.82461	-8.51122	378
+zaouia sousse	1	Zaouiet Sousse	3420	35.78553	10.62725	432
+zaouia sti fatma	1	Setti Fatma	1897	31.22508	-7.67751	435
+zaouia talmest	1	Talmest	1897	31.81224	-9.3379	368
+zaouia taouloukoult	1	Taouloukoult	1897	31.22218	-9.07943	100
+zaouiat djedidi	0	Zaouiat Djedidi	3423	36.64375	10.57428	390
+zaouiat moulay brahim	1	Moulay Brahim	1897	31.28785	-7.9683	353
+zaouiet	1	Zaouiet Sousse	3420	35.78553	10.62725	432
+	1	Zaouiet Medien	3422	36.76767	9.08894	373
+zaouiet azmour	0	Zaouiet Azmour	3423	36.92441	11.0078	370
+zaouiet djedidi	1	Zaouiat Djedidi	3423	36.64375	10.57428	390
+zaouiet ed debarh	0	Zaouiet ed Debarh	819	29.69905	0.71274	377
+zaouiet kountech	0	Zaouiet Kountech	3421	35.63333	10.76667	383
+zaouiet lazmour	1	Zaouiet Azmour	3423	36.92441	11.0078	370
+zaouiet madien	1	Zaouiet Medien	3422	36.76767	9.08894	373
+zaouiet medien	0	Zaouiet Medien	3422	36.76767	9.08894	373
+zaouiet reggan	1	Reggane	820	26.71576	0.1714	452
+zaouiet reggane	1	Reggane	820	26.71576	0.1714	452
+zaouiet sousse	0	Zaouiet Sousse	3420	35.78553	10.62725	432

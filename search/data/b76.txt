@@ -1,0 +1,1182 @@
+#9b12d0181f73
+colonia morelos	0	Colonia Morelos	2286	20.3677	-101.90061	305
+colonia morelos de guadalupe de rivera	0	Colonia Morelos de Guadalupe de Rivera	2286	20.59556	-101.44833	306
+colonia morelos el nueve	0	Colonia Morelos (El Nueve)	2273	20.225	-99.14111	334
+colonia natalicio talavera	1	Natalicio Talavera	2713	-25.65378	-56.30933	326
+colonia nativitas	0	Colonia Nativitas	2280	19.38119	-99.13685	448
+colonia neuland	0	Colonia Neuland	2719	-22.66667	-60.11667	345
+colonia nicolas bravo kilometro noventa y dos	0	Colonia Nicolás Bravo (Kilómetro Noventa y Dos)	2290	28.09222	-105.52778	325
+colonia nicolich	0	Colonia Nicolich	3678	-34.81516	-56.02435	395
+colonia nueva	2	San Felipe los Alzati (Colonia Nueva)	2294	19.48972	-100.37389	344
+colonia nueva coneta	0	Colonia Nueva Coneta	137	-28.57928	-65.8356	345
+colonia nueva era	0	Colonia Nueva Era	2293	30.50667	-115.9225	351
+colonia nueva germania	0	Colonia Nueva Germania	2712	-23.91137	-56.70091	308
+colonia nueva guinea	1	Nueva Guinea	2405	11.68758	-84.45616	472
+colonia nueva italia	1	Nueva Italia	2707	-25.6108	-57.46563	345
+colonia nueva revolucion	0	Colonia Nueva Revolución	2270	16.89833	-99.80583	301
+colonia nueva valencia	1	Riachuelo	115	-27.58191	-58.74497	357
+colonia nuevo mexico	1	Colonias Nuevo México	2286	20.98502	-101.48389	356
+colonia obrera	0	Colonia Obrera	2274	15.09806	-92.49806	316
+	0	Colonia Obrera	2277	18.93167	-99.03889	312
+	0	Colonia Obrera	2272	19.22944	-97.7975	310
+	2	Colonia Adolfo Ruiz Cortines (Colonia Obrera)	2271	18.25694	-96.16139	324
+colonia okinawa	1	Okinawa Uno	347	-17.21889	-62.89528	410
+colonia ombues de lavalle	1	Ombúes de Lavalle	3674	-33.93783	-57.80959	353
+colonia padre hidalgo	0	Colonia Padre Hidalgo	2286	21.17056	-100.93556	305
+colonia palma	0	Colonia Palma	2269	19.56444	-99.42417	317
+colonia palo prieto chipitongo	0	Colonia Palo Prieto (Chipitongo)	2277	18.70417	-99.11278	301
+colonia paraiso escondido	0	Colonia Paraíso Escondido	2295	21.05333	-105.23833	339
+colonia patria nueva	0	Colonia Patria Nueva	2286	20.52833	-100.87944	309
+colonia pedro maria anaya	0	Colonia Pedro María Anaya	2286	20.52611	-100.87778	319
+colonia plenitud	0	Colonia Plenitud	2289	23.2325	-103.075	309
+colonia poblado hidalgo	1	Hidalgo	2285	25.81667	-103.28386	343	Francisco I. Madero
+colonia polanco	1	Polanco	2280	19.43332	-99.19919	440
+colonia presidente calles	1	San José de Gracia	2298	22.14734	-102.41531	369
+colonia primero de mayo	1	Primero de Mayo	2267	22.96239	-98.95372	339
+colonia progreso	0	Colonia Progreso	2275	16.80111	-95.07972	343
+colonia providentiae	1	Provideniya	2859	64.42289	-173.22641	341
+colonia queiroz	1	Virmond	376	-25.38111	-52.19944	358
+colonia rafael corrales ayala	0	Colonia Rafael Corrales Ayala	2286	20.90194	-101.51611	301
+colonia reforma tlalmimilolpan	0	Colonia Reforma Tlalmimilolpan	2269	19.38806	-99.48889	315
+colonia renacimiento	0	Colonia Renacimiento	2270	16.76278	-98.18222	311
+colonia repatriacion	1	Repatriación	2708	-25.53515	-55.99242	385
+colonia revolucion	0	Colonia Revolución	2290	28.24167	-105.44361	360
+colonia ricardo flores magon	0	Colonia Ricardo Flores Magón	2269	19.26833	-99.75833	337
+colonia rincon viejo	0	Colonia Rincón Viejo	2275	16.88678	-95.04731	393
+colonia rincon villa del valle	0	Colonia Rincón Villa del Valle	2269	19.20966	-100.11917	306
+colonia rio lerma tic ti	0	Colonia Río Lerma (Tic Ti)	2269	19.80556	-99.89722	337
+colonia rio limpio	1	Río Limpio	805	19.24513	-71.53077	314
+colonia rodrigues alves	1	Rodrigues Alves	385	-7.7356	-72.65135	417
+colonia roque alonso	1	Mariano Roque Alonso	2707	-25.20791	-57.53202	486
+colonia ruiz cortines	1	Adolfo Ruiz Cortines	2291	25.70387	-108.71894	411
+colonia salinas	1	Francisco García Salinas	2289	23.81224	-103.18215	326
+colonia san agustin	1	San Agustín	2288	20.54772	-103.46714	418	Tlajomulco de Zúñiga
+colonia san bartolome	0	Colonia San Bartolomé	128	-31.52794	-62.72371	305
+colonia san francisco	0	Colonia San Francisco	2277	18.89611	-98.90361	301
+colonia san francisco de asis	0	Colonia San Francisco de Asís	2269	19.57861	-99.75444	325
+colonia san francisco san francisco	0	Colonia San Francisco (San Francisco)	2289	22.30361	-101.82056	312
+colonia san francisco tesistan	1	San Francisco Tesistán	2288	20.79729	-103.47712	450
+colonia san isidro	0	Colonia San Isidro	2282	19.41167	-98.11278	339
+colonia san javier	1	San Javier	3668	-32.66523	-58.1332	325
+colonia san jose	2	Colonia Agrícola de Ocotepec (Colonia San José)	2272	18.92972	-98.54444	328
+colonia san jose del quince	1	San José del Quince	2288	20.5417	-103.28416	395
+colonia san juan	0	Colonia San Juan	2273	20.19028	-99.28278	312
+colonia san lorenzo	0	Colonia San Lorenzo	2716	-26.49324	-54.79989	330
+colonia san luis	0	Colonia San Luis	2275	16.38	-95.24111	302
+colonia san luis rey	0	Colonia San Luis Rey	2286	20.93556	-100.73611	343
+colonia san martin	1	José de San Martín	136	-44.05139	-70.46955	317
+colonia san rafael	2	La Higuerita (Colonia San Rafael)	2294	19.61861	-102.48444	314
+colonia san ramon	0	Colonia San Ramón	2269	18.96833	-99.57222	336
+colonia san sebastian el grande	1	San Sebastián el Grande	2288	20.53279	-103.42938	415
+colonia sant jordi	1	Colònia de Sant Jordi	953	39.3181	2.99197	346
+colonia santa barbara	0	Colonia Santa Bárbara	2271	19.50191	-96.87817	394
+colonia santa cecilia la sauceda	0	Colonia Santa Cecilia (La Sauceda)	2288	21.2525	-102.35139	353
+colonia santa maria	1	Santa María	116	-27.9349	-55.40742	323
+colonia santa rosa	1	Santa Rosa	134	-23.39432	-64.42509	425
+	1	Santa Rosa	115	-28.26572	-58.12053	392
+	1	Santa Rosa do Piauí	367	-6.79726	-42.27932	367
+colonia santa rosa de jauregui	1	Santa Rosa Jáuregui	2283	20.7421	-100.44783	427
+colonia santa teresa	1	Santa Teresa	2269	19.845	-99.23333	457
+colonia santo pipo	1	Santo Pipó	116	-27.14147	-55.40945	374
+colonia sao feliciano	1	Dom Feliciano	380	-30.70417	-52.1075	419
+colonia sao paulo	1	Ibarama	380	-29.41944	-53.13472	357
+colonia sarandy	1	Sarandi	380	-27.94389	-52.92306	439
+colonia sarmiento	1	Sarmiento	136	-45.58687	-69.06894	392
+colonia segovia	0	Colonia Segovia	132	-32.8476	-68.71411	395
+colonia sesenta y dos	0	Colonia Sesenta y Dos	2273	20.00528	-99.34583	313
+colonia station	1	Colonia	3637	40.57455	-74.30209	425
+colonia suiza	1	Nueva Helvecia	3674	-34.3	-57.23333	400
+colonia sur	1	Los Hoyos	2287	30.12444	-109.78222	304
+colonia tabay	1	Santa Rosa	115	-28.26572	-58.12053	392
+colonia temextla	1	Temextla	2272	19.6091	-97.66714	335
+colonia tenhe	0	Colonia Teñhe	2273	20.19274	-99.17834	344
+colonia terrazas	0	Colonia Terrazas	2290	28.23669	-105.46613	321
+colonia tres de mayo	1	Tres de Mayo	132	-32.68047	-68.63923	314
+colonia tulteca teopan	0	Colonia Tulteca Teopan	2269	19.56139	-98.84417	328
+colonia unidas	1	Colonias Unidas	121	-26.69831	-59.63029	361
+colonia ursulo galvan	0	Colonia Úrsulo Galván	2271	19.42894	-96.97833	324
+colonia valdense	0	Colonia Valdense	3674	-34.33957	-57.26246	351
+colonia veinte de noviembre	0	Colonia Veinte de Noviembre	2268	21.97917	-100.04981	311
+colonia veinticinco de mayo	1	Veinticinco de Mayo	127	-37.77491	-67.71354	401
+colonia veintitres de mayo	0	Colonia Veintitrés de Mayo	2288	21.01	-102.19778	320
+colonia venustiano carranza	0	Colonia Venustiano Carranza	2293	32.23017	-115.16751	379
+	0	Colonia Venustiano Carranza	2285	28.63861	-100.55667	369
+	0	Colonia Venustiano Carranza	2282	19.40005	-98.05822	343
+colonia vicente guerrero	1	Vicente Guerrero	2293	30.73054	-115.98871	406
+colonia victoria	0	Colonia Victoria	116	-26.33124	-54.62141	334
+colonia vieira	1	Major Vieira	374	-26.36778	-50.32806	387
+colonia vieiras	1	Major Vieira	374	-26.36778	-50.32806	387
+colonia vista alegre	1	Vista Alegre Norte	123	-38.73425	-68.17115	346
+colonia vista bella lomas del peaje	0	Colonia Vista Bella (Lomas del Peaje)	2294	19.49083	-101.59389	348
+colonia vista hermosa	1	Vista Hermosa	2269	19.51616	-99.22335	350
+colonia wanda	0	Colonia Wanda	116	-25.97337	-54.56304	419
+colonia wenceslao labra	0	Colonia Wenceslao Labra	2269	19.82773	-99.12435	310
+colonia yguazu	1	Yguazú	2718	-25.46096	-55.00489	353
+colonia yucatan	0	Colonia Yucatán	2278	21.21331	-87.72354	311
+colonia zapallar	1	General José de San Martín	121	-26.53643	-59.34138	450
+colonial	2	Zona Colonial	790	18.47	-69.88644	393
+colonial acres	0	Colonial Acres	469	43.50107	-80.51774	361
+colonial beach	0	Colonial Beach	3619	38.25457	-76.96358	356
+colonial heights	0	Colonial Heights	3619	37.26804	-77.40726	425
+	0	Colonial Heights	3629	36.4851	-82.5032	384
+colonial heights city	1	Colonial Heights	3619	37.26804	-77.40726	425
+colonial park	0	Colonial Park	3639	40.30064	-76.80969	412
+colonial pine hills	0	Colonial Pine Hills	3646	44.00777	-103.31546	340
+colonias de hidalgo	2	Las Colonias de Hidalgo	2272	20.19611	-97.97667	351
+colonias de nuevo mexico	1	Colonias Nuevo México	2286	20.98502	-101.48389	356
+colonias nuevo mexico	0	Colonias Nuevo México	2286	20.98502	-101.48389	356
+colonias pedernales	0	Colonias Pedernales	2271	20.04583	-97.05139	346
+colonias unidas	0	Colonias Unidas	121	-26.69831	-59.63029	361
+colonie	0	Colonie	3645	42.71786	-73.83346	390
+colonie alsen	1	Wannsee	755	52.41915	13.15531	371
+colonie elisa	1	Colonia Elisa	121	-26.93166	-59.51882	366
+colonita	0	Coloniţa	1912	47.04238	28.95666	360
+colonna	0	Colonna	1469	41.83454	12.75495	356	41.83° N 12.75° E
+	0	Colonna	1469	41.90803	12.48854	298	41.91° N 12.49° E
+colonna sperone	2	Torre Colonna-Sperone	1458	38.02986	13.57377	318
+colonnella	0	Colonnella	1471	42.8723	13.86987	308
+colonno	0	Colonno	1466	45.95768	9.15294	273
+colonnowska	1	Kolonowskie	2586	50.65338	18.38493	353
+colons	2	Vallée des Colons	2340	-22.27727	166.45803	365
+colony	1	Kolonia	1007	6.964	158.2062	378
+	2	The Colony	3618	33.08901	-96.88639	462
+	2	Lumding Railway Colony	1386	25.74903	93.16998	450
+	2	Bank Colony	249	23.84406	90.25299	442
+	2	New Bongaigaon Railway Colony	1386	26.47716	90.53598	417
+	2	Kālāgarh Project Colony	1381	29.4778	78.78449	412
+	2	Gandhīsāgar Colony	1377	24.69048	75.56679	386
+	2	Pataliputra Housing Colony	1376	25.62679	85.10711	355
+	2	Iowa Colony	3618	29.48246	-95.4155	307
+	2	Defence Colony	1393	28.57144	77.23272	100
+colony koronia	1	Kolonia	1007	6.964	158.2062	378
+	1	Kolonia Town	1007	6.964	158.206	376
+colony park	0	Colony Park	3639	40.34683	-75.9824	304
+colony town	1	Kolonia	1007	6.964	158.2062	378
+colorada	1	General Calixto Contreras	2292	24.42957	-104.04575	335
+	2	Tierra Colorada	2270	17.16547	-99.52558	406	Juan R. Escudero
+	2	Sierra Colorada	131	-40.58575	-67.75725	323
+	2	Tierra Colorada	2271	19.22571	-96.36921	311
+	2	La Colorada	2479	8.01472	-80.98432	309
+	2	Tierra Colorada	2270	18.26937	-99.47794	305	Tepecoacuilco de Trujano
+	2	Peña Colorada	2275	17.47778	-97.79417	301
+	2	La Colorada	2488	9.10876	-79.41438	274
+	2	La Colorada	2287	28.80371	-110.57956	245
+	2	La Colorada	2486	7.82754	-80.55704	223
+coloradas	2	Tierras Coloradas	2288	20.72889	-102.86083	319
+	2	Las Coloradas	2278	21.60725	-87.99048	306
+	2	Piedras Coloradas	3684	-32.37183	-57.60901	304
+	2	Las Coloradas	123	-39.55641	-70.59415	100
+coloradas san pedro	2	Tierras Coloradas (San Pedro)	2294	19.71889	-100.64639	305
+colorado	0	Colorado	376	-22.8375	-51.97306	438
+	0	Colorado	380	-28.52389	-52.99417	351
+	1	General Lázaro Cárdenas	2283	20.56192	-100.24492	366
+	1	Colorado City	3618	32.38817	-100.86456	362
+	2	San Luis Río Colorado	2287	32.4555	-114.77037	525
+	2	Río Colorado	131	-38.99081	-64.09574	421
+	2	El Colorado	120	-26.30896	-59.37226	411
+	2	San Juan Colorado	2275	16.46066	-97.95431	375
+	2	General Lázaro Cárdenas (El Colorado)	2283	20.56389	-100.24389	364
+	2	Zacate Colorado	2271	20.49771	-97.52534	360
+	2	El Colorado	2291	25.75866	-109.31508	346
+	2	Paredón Colorado	2287	27.07969	-109.93246	343
+	2	Gato Colorado	119	-28.02219	-61.18663	315
+	2	Nueva Libertad (El Colorado)	2274	15.89861	-92.05917	308
+	2	Palo Colorado	2286	21.00813	-100.7297	307
+	2	Encinal Colorado	2275	17.00995	-95.10732	305
+	2	Cerro Colorado	2294	19.31734	-100.46573	304
+	2	Cerro Colorado	2269	19.16388	-100.08282	304
+	2	El Colorado	2273	20.21528	-99.00222	304
+	2	Cerro Colorado	2286	20.40123	-101.32363	302
+	2	El Colorado	2288	20.76998	-105.15582	301
+	2	El Colorado	2269	20.09639	-99.76278	300
+	2	Barranco Colorado	2484	8.38777	-80.63673	179
+colorado city	0	Colorado City	3655	36.99026	-112.97577	369
+	0	Colorado City	3618	32.38817	-100.86456	362
+	0	Colorado City	3659	37.94529	-104.83526	334
+	1	Yuma	3655	32.72532	-114.6244	498
+colorado do oeste	0	Colorado do Oeste	384	-13.11667	-60.54167	420
+colorado segundo fraternidad	2	Zacate Colorado Segundo (Fraternidad)	2271	18.68333	-95.97111	304
+colorado spgs	1	Colorado Springs	3659	38.83388	-104.82136	566
+colorado springs	0	Colorado Springs	3659	38.83388	-104.82136	566
+colorado triangle	0	Colorado Triangle	3631	38.95614	-77.03331	407
+colorados	2	Santo Domingo de los Colorados	892	-0.25368	-79.17628	566
+colorina	0	Colorina	1466	46.15369	9.72935	299
+colorines	0	Colorines	2269	19.17804	-100.2177	374
+	0	Colorines	2271	18.88472	-96.97833	344
+colorno	0	Colorno	1463	44.92572	10.37361	385
+colorow	1	Olathe	3659	38.60499	-107.98229	326
+colosimi	0	Colosimi	1456	39.11911	16.39909	265
+colosio	2	Colonia Diana Laura Riojas de Colosio	2285	26.97722	-101.48083	328
+coloso	0	Colosó	662	9.49477	-75.35271	358
+	2	El Coloso	2269	19.09778	-99.59778	313
+colotenango	0	Colotenango	1144	15.40602	-91.71267	323
+colotepec	0	Colotepec	2270	17.04081	-99.21234	345
+	1	Santa María Colotepec	2275	15.89794	-96.93848	314
+	2	La Barra de Colotepec	2275	15.82429	-97.02807	309
+colotlan	0	Colotlán	2288	22.11316	-103.26658	412
+	1	Colatlán	2271	20.81704	-98.10033	319
+colotlipa	0	Colotlipa	2270	17.41242	-99.16709	355
+colovale	0	Colovale	1374	15.63522	73.82426	376
+colpa	1	Colta	2511	-15.16307	-73.29399	252
+colpas	0	Colpas	2497	-10.26889	-76.41417	257
+colpo	0	Colpo	1022	47.81937	-2.81045	329
+colquechaca	0	Colquechaca	353	-18.70031	-66.00397	323
+colquemarca	0	Colquemarca	2503	-14.2837	-72.04021	100
+colquepata	0	Colquepata	2503	-13.35955	-71.67331	276
+colquiri	1	Campamento Colquiri	352	-17.39169	-67.12526	360
+colquitt	0	Colquitt	3632	31.17129	-84.73325	328
+colrain	0	Colrain	3642	42.67314	-72.69676	327
+colrain center	1	Colrain	3642	42.67314	-72.69676	327
+colrain centre	1	Colrain	3642	42.67314	-72.69676	327
+colsterworth	0	Colsterworth	1038	52.8066	-0.62056	310
+colstrip	0	Colstrip	3664	45.88416	-106.62364	337
+colt	2	Cocorăștii Colț	2772	44.83425	25.89937	279
+colta	0	Colta	2511	-15.16307	-73.29399	252
+coltan	1	Burlington	3650	48.27529	-101.42878	308
+coltau	0	Coltău	2771	47.59837	23.52459	320
+coltauco	0	Coltauco	593	-34.28846	-71.08374	376
+coltaul	1	Coltău	2771	47.59837	23.52459	320
+colti	0	Colţi	2738	45.38333	26.38333	312
+coltishall	0	Coltishall	1038	52.72804	1.36653	337
+colton	0	Colton	3656	34.0739	-117.31365	474
+colts neck	0	Colts Neck	3637	40.28761	-74.17237	401
+colts neck township	1	Colts Neck	3637	40.28761	-74.17237	401
+coltsneck	1	Colts Neck	3637	40.28761	-74.17237	401
+coltu	1	Cocorăștii Colț	2772	44.83425	25.89937	279
+coltul	1	Cocorăștii Colț	2772	44.83425	25.89937	279
+colturan	1	Colturano	1466	45.38151	9.33443	302
+colturano	0	Colturano	1466	45.38151	9.33443	302
+coltzingo	1	Santiago Coltzingo	2272	19.38318	-98.53483	350
+coluango	1	Caluango	94	-8.26831	19.69938	100
+colubro	0	Colubro	1469	41.73506	12.86726	308
+colucan	0	Colucan	2272	18.50905	-98.48078	341
+colugna	0	Colugna	1464	46.091	13.20282	337
+colula	1	Cholula	2272	19.06406	-98.30352	547
+columb major	2	Saint Columb Major	1038	50.43163	-4.94336	357
+columbae	1	Colombes	1024	48.91882	2.25404	492
+columbia	0	Columbia	3628	34.00071	-81.03481	515
+	0	Columbia	3634	38.95171	-92.33407	511
+	0	Columbia	3626	39.24038	-76.83942	500
+	0	Columbia	3629	35.61507	-87.03528	457
+	0	Columbia	3639	40.03371	-76.50441	402
+	0	Columbia	3633	38.44366	-90.20122	401
+	0	Columbia	469	43.48468	-80.53349	383
+	0	Columbia	3635	31.25184	-89.83758	380
+	0	Columbia	3624	37.10284	-85.30635	367
+	0	Columbia	3656	38.03631	-120.40131	336
+	0	Columbia	3636	35.91766	-76.25215	293
+	0	Columbia	3625	32.10516	-92.07791	259
+	1	Emporia	3623	38.4039	-96.18166	439
+	1	Florham Park	3637	40.78788	-74.38821	407
+	1	Troy	3633	38.72921	-89.88315	400
+	1	Columbia City	3622	41.15727	-85.48831	395
+	1	Baldwinsville	3645	43.15868	-76.33271	389
+	1	Umatilla	3665	45.91735	-119.34252	385
+	1	Columbia Falls	3664	48.37246	-114.18152	371
+	1	Columbiana	3617	33.17817	-86.60721	362
+	1	West Columbia	3618	29.14386	-95.64522	360
+	1	Perry	3645	42.71562	-78.00556	355
+	1	Telluride	3659	37.93749	-107.81229	338
+	1	Hopewell	3637	40.38927	-74.76183	329
+	1	Ramseur	3636	35.73347	-79.65253	323
+	1	San Pedro	466	16.27153	-88.95437	317
+	1	Esther	3634	37.85033	-90.49874	307
+	1	Pandora	3627	40.94811	-83.96105	306
+	2	West Columbia	3628	33.99349	-81.07398	421
+	2	New Columbia	3639	41.04092	-76.86691	301
+columbia barracks	1	Vancouver	3663	45.63873	-122.66149	529
+columbia city	0	Columbia City	3663	47.56399	-122.2754	428
+	0	Columbia City	3622	41.15727	-85.48831	395
+	0	Columbia City	3665	45.89011	-122.80705	329
+columbia diggings	1	Columbia	3656	38.03631	-120.40131	336
+columbia falls	0	Columbia Falls	3664	48.37246	-114.18152	371
+columbia heights	0	Columbia Heights	3631	38.92567	-77.02942	458
+	0	Columbia Heights	3649	45.0408	-93.263	430
+columbia hills	0	Columbia Hills	469	43.46987	-80.60084	355
+columbia hts	1	Columbia Heights	3649	45.0408	-93.263	430
+columbia i sor carolina	1	Columbia	3628	34.00071	-81.03481	515
+columbiana	0	Columbiana	3627	40.88839	-80.69396	380
+	0	Columbiana	3617	33.17817	-86.60721	362
+columbine	0	Columbine	3659	39.58777	-105.06943	439
+columbine valley	0	Columbine Valley	3659	39.6011	-105.03221	314
+columbio	0	Columbio	2554	6.69639	124.93722	374
+columbo	1	Colombo	1769	6.93548	79.84868	611
+	1	Calumbo	98	-9.14692	13.41936	581
+columbopolis	1	Columbus	3627	39.96118	-82.99879	596
+columbum	1	Colombo	1769	6.93548	79.84868	611
+columbus	0	Columbus	3627	39.96118	-82.99879	596
+	0	Columbus	3632	32.46098	-84.98771	532
+	0	Columbus	3622	39.20144	-85.92138	467
+	0	Columbus	3635	33.49567	-88.42726	437
+	0	Columbus	3651	41.42973	-97.36838	436
+	0	Columbus	3637	40.07261	-74.72072	394
+	0	Columbus	3647	43.33805	-89.01539	370
+	0	Columbus	3649	45.26522	-93.05015	360
+	0	Columbus	3618	29.70662	-96.53969	356
+	0	Columbus	3623	37.16923	-94.84412	350
+	0	Columbus	3664	45.63661	-109.25211	331
+	0	Columbus	3657	31.8276	-107.64002	321
+	0	Columbus	3636	35.25317	-82.19706	300
+	1	Columbia Falls	3664	48.37246	-114.18152	371
+columbus air force base	0	Columbus Air Force Base	3635	33.63239	-88.45153	314
+columbus air force base cdp	1	Columbus Air Force Base	3635	33.63239	-88.45153	314
+columbus grove	0	Columbus Grove	3627	40.9195	-84.05689	332
+columbus i ohio	1	Columbus	3627	39.96118	-82.99879	596
+columbus junction	0	Columbus Junction	3648	41.28003	-91.36071	327
+columetza	1	Williams Lake	467	52.14153	-122.14451	415
+columna	1	Kolomna	2788	55.07108	38.78399	517
+	1	Coluna	378	-18.23389	-42.84028	391
+coluna	0	Coluna	378	-18.23389	-42.84028	391
+colunga	0	Colunga	965	43.48531	-5.27009	359
+colungo	0	Colungo	956	42.17125	0.06812	216
+colusa	0	Colusa	3656	39.21433	-122.00942	377
+colusi	1	Colusa	3656	39.21433	-122.00942	377
+colusis	1	Colusa	3656	39.21433	-122.00942	377
+colva	0	Colva	1374	15.27976	73.92285	408
+colvale	1	Colovale	1374	15.63522	73.82426	376
+colville	0	Colville	3663	48.54657	-117.90554	367
+	0	Colville	2453	-36.63333	175.46667	317
+	1	Elwood	3637	39.57651	-74.71683	316
+colwich	0	Colwich	1038	52.78764	-1.98206	340
+	0	Colwich	3623	37.77918	-97.53644	314
+colwood	0	Colwood	467	48.43293	-123.48591	423
+colwyn	0	Colwyn	3639	39.91234	-75.25379	341
+colwyn bay	0	Colwyn Bay	1037	53.29483	-3.72674	447
+colyton	0	Colyton	155	-33.78283	150.79679	362
+	0	Colyton	1038	50.74006	-3.07021	343
+colzano	2	Veduggio Con Colzano	1466	45.73388	9.27024	364
+colzate	0	Colzate	1466	45.81719	9.85615	316
+colzocon	1	San Juan Cotzocón	2275	17.16373	-95.78259	357
+com	1	Como	1466	45.80819	9.0832	493
+	1	Coleman	3618	31.82737	-99.42645	364
+coma	1	Choma	3855	-16.80889	26.9875	500
+coma ruga	0	Coma-ruga	964	41.17995	1.52538	361
+comabbio	0	Comabbio	1466	45.77359	8.67833	305
+comac	1	Commack	3645	40.84288	-73.29289	456
+comacchio	0	Comacchio	1463	44.69478	12.18194	393
+comachuen	0	Comachuén	2294	19.57189	-101.90495	368
+comacina	2	Sala Comacina	1466	45.96418	9.16604	280
+comack	1	Commack	3645	40.84288	-73.29289	456
+comad	1	Csomád	1276	47.65962	19.22913	327
+comagascas	0	Comagascas	2561	9.13972	125.55972	347
+comagasoan	1	Comagascas	2561	9.13972	125.55972	347
+comal	0	Comal	1295	-6.9053	109.5347	471
+comala	0	Comala	2296	19.32374	-103.7609	398
+comalapa	0	Comalapa	1139	14.74086	-90.88761	451
+	0	Comalapa	2393	12.28345	-85.51081	311
+	1	Frontera Comalapa	2274	15.65977	-92.14161	427
+comalcalco	0	Comalcalco	2281	18.26496	-93.22432	462
+comalco	2	San José Comalco	2269	19.46892	-99.62592	329
+comales	0	Comales	2267	26.1814	-98.91862	339
+comallo	0	Comallo	131	-41.03005	-70.26932	322
+comaltepec	0	Comaltepec	2272	19.85893	-97.59938	351
+	1	Santiago Comaltepec	2275	17.56389	-96.54802	286
+comaltitlan	2	Villa Comaltitlán	2274	15.21292	-92.57606	386
+coman	2	Monte Comán	132	-34.59258	-67.87606	356
+comana	0	Comana	2737	44.17056	26.145	389
+	0	Comana	2760	43.9	28.31667	327
+comana de jos	0	Comana de Jos	2743	45.91375	25.23129	301
+comana de sus	0	Comana de Sus	2743	45.9	25.26667	341
+comanca	0	Comanca	2733	44.0779	24.35863	321
+comanche	0	Comanche	3618	31.89737	-98.60366	362
+	0	Comanche	3638	34.36897	-97.96392	321
+comanda	0	Comanda	2763	44.64863	23.16413	284
+	1	Comandău	2757	45.76167	26.27667	302
+comandahy	1	Guarani das Missões	380	-28.14083	-54.55806	387
+comandante andresito	1	Andresito	116	-25.67	-54.04552	415
+comandante arbues	1	Mirandópolis	373	-21.13361	-51.10167	445
+comandante fontana	0	Comandante Fontana	120	-25.3354	-59.6825	375
+comandante l piedrabuena	1	Comandante Luis Piedrabuena	126	-49.98521	-68.91508	397
+comandante luis piedra buena	1	Comandante Luis Piedrabuena	126	-49.98521	-68.91508	397
+comandante luis piedrabuena	0	Comandante Luis Piedrabuena	126	-49.98521	-68.91508	397
+comandante nicanor otamendi	0	Comandante Nicanor Otamendi	114	-38.11055	-57.84125	385
+comandau	0	Comandău	2757	45.76167	26.27667	302
+comando	1	Comandău	2757	45.76167	26.27667	302
+comanesti	0	Comăneşti	2749	46.42135	26.43645	438
+	0	Comănești	2734	47.66939	25.98836	312
+comani	0	Comani	2733	44.18286	24.4916	355
+comania	1	Comanja	2294	19.74605	-101.6908	318
+comanja	0	Comanja	2294	19.74605	-101.6908	318
+comanjilla	0	Comanjilla	2286	21.0658	-101.47329	347
+comanjillo	1	Comanjilla	2286	21.0658	-101.47329	347
+comano	0	Comano	556	46.03635	8.95526	324
+	0	Comano	1470	44.29335	10.13109	246
+comano i sveits	1	Comano	556	46.03635	8.95526	324
+comano ti	1	Comano	556	46.03635	8.95526	324
+comanum	1	Comano	556	46.03635	8.95526	324
+comapa	0	Comapa	1140	14.11282	-89.91471	318
+	0	Comapa	2271	19.16404	-96.8866	316
+comar nan allt	1	Cumbernauld	1039	55.94685	-3.99051	470
+comarapa	0	Comarapa	347	-17.91537	-64.53163	365
+comares	0	Comares	947	36.84929	-4.24664	317
+comarna	0	Comarna	2739	47.05	27.78333	366
+comarnic	0	Comarnic	2772	45.25	25.63333	412
+comarova	1	Komariv	3609	48.56125	26.9887	326
+comarruga	1	Coma-ruga	964	41.17995	1.52538	361
+comas	0	Comas	2508	-11.71807	-75.0821	299
+comasco	2	Olgiate Comasco	1466	45.78436	8.96816	403
+	2	Limido Comasco	1466	45.68917	8.97984	344
+	2	Senna Comasco	1466	45.76298	9.11104	328
+comayagua	0	Comayagua	1229	14.45577	-87.63968	477
+	2	San José de Comayagua	1229	14.73333	-88.03333	390
+comazzo	0	Comazzo	1466	45.4419	9.46278	314
+comba	2	Santa Comba	962	43.03306	-8.80925	402
+comba dao	2	Santa Comba Dão	2681	40.39856	-8.1316	406
+combaillaux	0	Combaillaux	1027	43.67666	3.76611	316
+combani	0	Combani	3824	-12.8	45.16667	382
+	1	Koimbani	1642	-11.62306	43.35667	331
+combapata	0	Combapata	2503	-14.10111	-71.42944	354
+combarabala	1	Combarbalá	589	-31.17863	-71.00304	413
+combarbala	0	Combarbalá	589	-31.17863	-71.00304	413
+combarro	0	Combarro	962	42.43188	-8.70649	325
+combatte	2	Monte Vidon Combatte	1472	43.04895	13.63119	272
+combault	2	Pontault-Combault	1024	48.79813	2.60676	454
+combe	2	Martigny-Combe	547	46.07817	7.05099	324
+combe martin	0	Combe Martin	1038	51.19873	-4.02343	343
+combee settlement	0	Combee Settlement	3621	28.05835	-81.90536	375
+combelle	2	Auzat-la-Combelle	1020	45.45224	3.31825	331
+comber	0	Comber	1040	54.54937	-5.74379	396
+comberton	0	Comberton	1038	52.18709	0.01905	337
+combes	0	Combes	3618	26.24869	-97.73388	349
+combinado	0	Combinado	361	-12.79194	-46.53889	369	12.79° S 46.54° W
+	0	Combinado	361	-12.81436	-46.54805	100	12.81° S 46.55° W
+combine	0	Combine	3618	32.58847	-96.5086	333
+combined lcks	1	Combined Locks	3647	44.26582	-88.31427	355
+combined locks	0	Combined Locks	3647	44.26582	-88.31427	355
+combira	1	Cómbita	642	5.63312	-73.32398	100
+combita	0	Combita	642	5.63333	-73.31667	302
+	0	Cómbita	642	5.63312	-73.32398	100
+combito	1	Cómbita	642	5.63312	-73.32398	100
+comblain	1	Comblain-au-Pont	256	50.47488	5.57711	373
+comblain au pont	0	Comblain-au-Pont	256	50.47488	5.57711	373
+comblain fairon	0	Comblain-Fairon	256	50.4462	5.5449	324
+comblin a pont	1	Comblain-au-Pont	256	50.47488	5.57711	373
+combloux	0	Combloux	1020	45.8979	6.6442	336
+combolcha	1	Kombolcha	971	11.08155	39.74339	512
+combolcia	1	Kombolcha	971	11.08155	39.74339	512
+combourg	0	Combourg	1022	48.40883	-1.75146	373
+comboussougou	1	Gomboussougou	267	11.42611	-0.77278	419
+combrand	0	Combrand	1015	46.86451	-0.68924	307
+combree	0	Combrée	1021	47.70446	-1.03003	343
+combrit	0	Combrit	1022	47.88719	-4.16051	352
+combronde	0	Combronde	1020	45.98099	3.08807	330
+combs	1	Combs-la-Ville	1024	48.66497	2.56957	435
+	1	Combes	3618	26.24869	-97.73388	349
+combs la ville	0	Combs-la-Ville	1024	48.66497	2.56957	435
+comburnium	1	Combourg	1022	48.40883	-1.75146	373
+comceli	0	Çömçeli	3459	37.63332	40.00478	326
+come	0	Comé	326	6.40764	1.88198	463
+	1	Como	1466	45.80819	9.0832	493
+	2	Saint-Côme	470	46.26843	-73.77251	341
+come de la palus	1	Candillargues	1027	43.62049	4.06832	311
+come la montagne	1	Chalon-sur-Saône	1025	46.78112	4.85372	467
+come liniere	2	Saint-Côme-Linière	470	46.06677	-70.51573	334
+comeana	0	Comeana	1470	43.79334	11.05825	343
+comeau	2	Baie-Comeau	470	49.21679	-68.14894	433
+comeglians	0	Comeglians	1464	46.51614	12.86619	233
+comejen	0	Comején	2271	18.06061	-94.88536	314
+comelians	1	Comeglians	1464	46.51614	12.86619	233
+comelico	2	San Nicolò Comelico	1462	46.58253	12.5273	200
+comelico superiore	1	Candide	1462	46.58913	12.51476	293
+comen	1	Komen	3108	45.81559	13.74827	282
+comendado	1	Comendador	805	18.87755	-71.70321	408
+comendador	0	Comendador	805	18.87755	-71.70321	408
+comendador gomes	0	Comendador Gomes	378	-19.69833	-49.08056	344
+comendador levy gasparian	0	Comendador Levy Gasparian	377	-22.02861	-43.205	396
+comendadores	2	Encinasola de los Comendadores	959	41.03089	-6.53261	242
+comeno	1	Komen	3108	45.81559	13.74827	282
+comense	2	Mariano Comense	1466	45.69651	9.1818	436
+comentriac	1	Commentry	1020	46.28876	2.74163	387
+comer	0	Comer	3632	34.06372	-83.12543	306
+comercinho	0	Comercinho	378	-16.29611	-41.79333	382
+comercinho de palha	1	Montanha	379	-18.12694	-40.36333	428
+comerio	0	Comerío	2625	18.21801	-66.226	367
+	0	Comerio	1466	45.84191	8.74207	337
+comezzano	2	Cizzago-Comezzano	1466	45.4688	9.95816	354
+comfort	0	Comfort	3618	29.96771	-98.90503	338
+comidava	1	Râşnov	2743	45.58333	25.45	418
+comignago	0	Comignago	1467	45.71487	8.56403	288
+comiliomagus	1	Broni	1466	45.06394	9.25993	393
+comilla	0	Comilla	248	23.46186	91.18503	580
+comillas	0	Comillas	963	40.3935	-3.71196	406
+	0	Comillas	2549	15.39833	120.70045	368
+	0	Comillas	957	43.38603	-4.29162	334
+	1	Comillas Norte	2548	16.959	120.7469	350
+comillas norte	0	Comillas Norte	2548	16.959	120.7469	350
+comines	0	Comines	1016	50.7615	3.01063	410
+	0	Comines	256	50.7754	3.00119	390
+cominio	0	Cominio	1471	42.31248	13.4325	301
+comino	2	San Donato Val di Comino	1469	41.70726	13.8122	310
+comisa	1	Komiža	1236	43.04306	16.09306	310
+comisani	0	Comişani	2747	44.88333	25.58333	373
+comisarovca noua	0	Comisarovca Nouă	1906	47.33056	29.34722	303
+comiso	0	Comiso	1458	36.94893	14.60731	442
+comissombo	1	Camissombo	94	-8.15633	20.65638	100
+comisu	1	Comiso	1458	36.94893	14.60731	442
+comitacillo	1	Comitancillo	1147	15.08937	-91.74971	477
+comitan	0	Comitán	2274	16.24004	-92.13668	522
+comitan de dominguez	1	Comitán	2274	16.24004	-92.13668	522
+comitancillo	0	Comitancillo	1147	15.08937	-91.74971	477
+	1	San Pedro Comitancillo	2275	16.49092	-95.15753	360
+comitatul veszprem	1	Veszprém	1279	47.09327	17.91149	476
+comitatus bruclinum	1	Brooklyn	3645	40.6501	-73.94958	644
+comite del pueblo	0	Comité del Pueblo	878	-0.09497	-78.52776	100
+comitini	0	Comitini	1458	37.40735	13.6453	296
+comiziano	0	Comiziano	1461	40.95163	14.55124	289
+comleysville	1	Perkasie	3639	40.37205	-75.29268	393
+comlosu mare	0	Comloşu Mare	2767	45.89056	20.62722	368
+comlosul mare	1	Comloşu Mare	2767	45.89056	20.62722	368
+comlyville	1	Perkasie	3639	40.37205	-75.29268	393
+comma	1	Cooma	155	-36.23517	149.12408	382
+commac	1	Commack	3645	40.84288	-73.29289	456
+commack	0	Commack	3645	40.84288	-73.29289	456
+commandador gomes	1	Comendador Gomes	378	-19.69833	-49.08056	344
+commandant fontana	1	Comandante Fontana	120	-25.3354	-59.6825	375
+commandeurs	0	Commandeurs	2409	52.50902	4.65843	308
+commelle	0	Commelle	1020	46.00086	4.05794	346
+commelle vernay	1	Commelle	1020	46.00086	4.05794	346
+commencement city	1	Tacoma	3663	47.25288	-122.44429	535
+commenda	2	Chiugiana-La Commenda	1475	43.09823	12.30818	403
+commentry	0	Commentry	1020	46.28876	2.74163	387
+commequiers	0	Commequiers	1021	46.76264	-1.83815	339
+commer	0	Commer	1021	48.24009	-0.62025	306
+commerce	0	Commerce	3656	34.00057	-118.15979	412
+	0	Commerce	3618	33.24706	-95.89997	395
+	0	Commerce	3632	34.204	-83.45711	383
+	0	Commerce	3638	36.9334	-94.87301	340
+	1	Burley	3661	42.53574	-113.79279	402
+	1	Nauvoo	3633	40.55004	-91.38487	305
+commerce city	0	Commerce City	3659	39.80832	-104.93387	473
+	1	Nauvoo	3633	40.55004	-91.38487	305
+commerce town	1	Commerce City	3659	39.80832	-104.93387	473
+commercial core	2	Downtown Commercial Core	468	51.0472	-114.06996	362
+	2	City Commercial Core	469	43.44865	-80.48678	317
+commercial point	0	Commercial Point	3627	39.7684	-83.05713	321
+commercinho	1	Comercinho	378	-16.29611	-41.79333	382
+commercy	0	Commercy	1018	48.76128	5.59067	385
+commessaggio	0	Commessaggio	1466	45.03754	10.54535	295
+commezzadura	0	Commezzadura	1468	46.32171	10.83957	296
+commiers	2	Saint-Georges-de-Commiers	1020	45.04546	5.70628	330
+commisu	1	Comiso	1458	36.94893	14.60731	442
+commodore park	0	Commodore Park	471	44.68037	-63.53094	300
+common	2	Ealing Common	1038	51.50686	-0.29546	390
+	2	Balsall Common	1038	52.39186	-1.6504	385
+	2	Sonning Common	1038	51.51873	-0.97753	368
+	2	The Common	1693	19.3793	-81.40102	359
+	2	Colden Common	1038	50.99483	-1.31143	354
+	2	Littleton Common	3642	42.54593	-71.47451	345
+commonwealth	0	Commonwealth	2562	14.6969	121.08006	533
+commuity	2	Ichemidiara Commuity	2368	5.66526	5.76564	370
+communal	0	Communal	2549	13.2548	121.1366	344
+communaute dagglomeration de saint quentin en yvelines	1	Saint-Quentin-en-Yvelines	1024	48.77186	2.01891	517
+communay	0	Communay	1020	45.60442	4.83488	361
+commune affranchie	1	Sainte-Foy-lès-Lyon	1020	45.73375	4.80259	434
+commune barou	1	Villebarou	1019	47.62344	1.32252	337
+commune chalier	1	Sainte-Foy-lès-Lyon	1020	45.73375	4.80259	434
+commune darmes	1	Saint-Étienne	1020	45.43389	4.39	525
+commune de iisaku	1	Iisaku	904	59.10139	27.30806	316
+commune de kuusalu	1	Kuusalu	899	59.44389	25.44139	381
+commune de la mer	1	Saintes-Maries-de-la-Mer	1026	43.45214	4.42913	337
+commune de la victoire	1	Saint-Malo	1022	48.64738	-2.00877	470
+commune de raasiku	1	Raasiku	899	59.36639	25.18306	371
+commune de rae	1	Rae	899	59.38723	24.85003	318
+commune de ridala	1	Ridala	901	58.87667	23.61528	351
+commune de saku	1	Saku	899	59.30354	24.66382	366
+commune de sillamae	1	Sillamäe	904	59.39697	27.76331	410
+commune de sillamaee	1	Sillamäe	904	59.39697	27.76331	410
+commune de toila	1	Toila	904	59.42127	27.50807	368
+commune de tori	1	Tori	895	58.47889	24.82417	408
+commune des freres unis	1	Anzin-Saint-Aubin	1016	50.31313	2.74732	341
+commune des monts	1	Le Vigan	1027	43.99106	3.60648	100
+commune du bellevue	1	Châtillon-le-Duc	1025	47.30486	6.00792	329
+commune fond fort	1	Saint-Galmier	1020	45.59787	4.31086	374
+commune franche	1	Villefranche-sur-Saône	1020	45.98967	4.71961	452
+commune franklin	1	Arcachon	1015	44.66126	-1.17255	409
+commune libre	1	Bourg-Saint-Andéol	1020	44.37338	4.64413	392
+commune sur aujon	1	Châteauvillain	1018	48.03655	4.91823	323
+communications hill	0	Communications Hill	3656	37.289	-121.8551	375
+communism	1	Kommunizm	3416	37.61185	61.92482	323
+communitas ragusina	1	Dubrovnik	1239	42.64125	18.10909	443
+communities	2	Rio Communities	3657	34.64959	-106.73403	368
+communities the island	2	Waterfront Communities-The Island	469	43.63388	-79.3772	452
+community	2	Longfellow Community	3649	44.94256	-93.22557	447
+	2	Qiaotou Community	634	22.68659	113.8052	378
+	2	Shayi Community	634	22.73728	113.80469	281
+	2	Labor Community	634	22.57118	113.86377	273
+community action	2	Northwest Community Action	3626	39.30647	-76.66529	284
+como	0	Como	1466	45.80819	9.0832	493
+	0	Como	151	-31.99119	115.86336	387
+	0	Como	3647	42.61224	-88.48232	342
+	0	Como	155	-33.99941	151.06389	329
+	0	Como	3635	34.51066	-89.93981	310
+	2	Lake Como	3637	40.15984	-74.02819	325
+como depot	1	Como	3635	34.51066	-89.93981	310
+comoapan	0	Comoapan	2271	18.40692	-95.17456	370
+comock	1	Commack	3645	40.84288	-73.29289	456
+comodoro	0	Comodoro	382	-13.66306	-59.78583	427
+	1	Comodoro Rivadavia	136	-45.86256	-67.494	515
+comodoro rivadavia	0	Comodoro Rivadavia	136	-45.86256	-67.494	515
+comoe	2	Aboisso Comoé	568	5.7351	-3.40338	432
+comoe noua	1	Komoé-Noua	573	7.1944	-3.60796	321
+comolas	2	Saint-Geniès-de-Comolas	1027	44.06471	4.72207	327
+comonfort	0	Comonfort	2286	20.72005	-100.7612	437
+	2	Tlapa de Comonfort	2270	17.54626	-98.58239	467
+	2	Coneto de Comonfort	2292	24.97897	-104.76928	294
+comorin	1	Kanniyākumāri	1363	8.09008	77.53841	435
+comorn	1	Komárno	3179	47.76356	18.12263	451	Okres Komárno
+	1	Komárom	1284	47.74318	18.11913	427
+comosteni	0	Comoșteni	2753	43.87405	23.86356	311
+comox	0	Comox	467	49.68294	-124.93613	417
+compania	2	La Compañia	2272	18.9708	-97.7228	340
+	2	La Compañía	2286	20.37498	-101.1573	304
+company shops	1	Burlington	3636	36.09569	-79.4378	472
+compascuum	2	Emmer-Compascuum	2413	52.81167	7.04722	391
+compass	2	Mount Compass	152	-35.34685	138.62032	315
+compatri	2	Monte Compatri	1469	41.80892	12.73778	377
+compendium	1	Compiègne	1016	49.41794	2.82606	465
+compenha	1	Compiègne	1016	49.41794	2.82606	465
+compertrix	0	Compertrix	1018	48.94179	4.34631	303
+compestre	1	Campestre	378	-21.71111	-46.24639	432
+competa	0	Cómpeta	947	36.83352	-3.9743	358
+competencia	2	La Competencia	2274	17.23588	-92.75718	306
+competition	1	Chatham	3619	36.82569	-79.39808	317
+compiabbi	1	Compiobbi	1470	43.78485	11.35909	332
+compiano	0	Compiano	1463	44.49605	9.66207	213
+compiegne	0	Compiègne	1016	49.41794	2.82606	465
+	2	Margny-lès-Compiègne	1016	49.42559	2.81806	385
+compiene	1	Compiègne	1016	49.41794	2.82606	465
+compiobbi	0	Compiobbi	1470	43.78485	11.35909	332
+complementar de industria e abastecimento	2	Setor Complementar de Indústria e Abastecimento	383	-15.78218	-47.98819	456
+complex	2	Reliance Complex	1378	22.34399	69.85899	411
+	2	Irvine Health and Science Complex	3656	33.65803	-117.76525	364
+complex ina	2	GSFC Complex INA	1378	22.37262	73.15473	335
+	2	Petro-Chemical Complex INA	1378	22.37549	73.11812	329
+complexe	0	Complexe	566	7.60288	-6.14386	402
+	2	ADK (Complexe	569	6.19492	-7.09572	356
+compluto	1	Alcalá de Henares	963	40.48205	-3.35996	529
+complutum	1	Alcalá de Henares	963	40.48205	-3.35996	529
+	1	Combloux	1020	45.8979	6.6442	336
+compon lina	1	Kampong Cham	1635	11.99339	105.4635	479
+compong bai	1	Kampot	1629	10.61041	104.18145	436	Kampong Bay
+componistenkwartier	0	Componistenkwartier	2411	52.18977	5.96609	326
+comporta	0	Comporta	2680	38.38059	-8.78608	311
+compostela	0	Compostela	2556	7.67306	126.08889	463
+	0	Compostela	2550	10.455	124.0106	427
+	0	Compostela	2295	21.23733	-104.90064	425
+	1	Santiago de Compostela	962	42.88052	-8.54569	500
+compostela de azua	1	Azua	781	18.45319	-70.7349	477
+compostelako donejakue	1	Santiago de Compostela	962	42.88052	-8.54569	500
+compostella	1	Santiago de Compostela	962	42.88052	-8.54569	500
+compound	1	Bulembu	3281	-25.95386	31.12715	336
+comprachtschutz	1	Komprachcice	2586	50.63678	17.82635	345
+compreignac	0	Compreignac	1015	45.99213	1.27455	318
+comprida	2	Ilha Comprida	373	-24.74111	-47.54	413
+	2	Água Comprida	378	-20.05639	-48.10889	331
+compromiso	2	El Llano del Compromiso	2269	19.25472	-99.47917	307
+comps	0	Comps	1027	43.85304	4.60567	321
+comps saint etienne	1	Comps	1027	43.85304	4.60567	321
+comptal	2	Villeneuve-la-Comptal	1027	43.28692	1.9212	305
+compte	2	Torre del Compte	956	40.93625	0.10934	225
+comptes	2	Bourg-des-Comptes	1022	47.92955	-1.74298	334
+compti	1	Campti	3625	31.8935	-93.11822	302
+compton	0	Compton	3656	33.89585	-118.22007	499
+	0	Compton	1038	51.02385	-1.33713	337	Hampshire
+	0	Compton	1038	51.51585	-1.2551	320	West Berkshire
+	0	Compton	1038	51.21223	-0.78325	320	Surrey
+compton dando	0	Compton Dando	1038	51.37909	-2.51445	100
+compton martin	0	Compton Martin	1038	51.31056	-2.65528	271
+comptonia	1	Compton	3656	33.89585	-118.22007	499
+compuerta	1	Compuertas	2291	25.84173	-109.01942	362
+compuertas	0	Compuertas	2291	25.84173	-109.01942	362
+	0	Compuertas	2285	25.74641	-103.30289	301
+	2	Las Compuertas	2270	17.19559	-100.00809	305
+comraigh	1	Comrie	1039	56.3688	-3.97882	328
+comrat	0	Comrat	1910	46.29488	28.65713	436
+comrie	0	Comrie	1039	56.3688	-3.97882	328
+comstock	1	Hillsboro	3650	47.40387	-97.06203	320
+comstock northwest	0	Comstock Northwest	3644	42.32182	-85.51759	374
+comstock northwest cdp	1	Comstock Northwest	3644	42.32182	-85.51759	374
+comstock park	0	Comstock Park	3644	43.03864	-85.67003	400
+comtal	2	Sury-le-Comtal	1020	45.53735	4.18573	370
+comtat	2	Sérignan-du-Comtat	1026	44.18915	4.84379	338
+	2	Loriol-du-Comtat	1026	44.07653	5.00065	330
+	2	Malemort-du-Comtat	1026	44.02096	5.15961	311
+comtat del rossello	1	Roussillon	1026	43.90239	5.29274	310
+comte	2	Braine-le-Comte	256	50.60979	4.14658	430
+	2	Fontenay-le-Comte	1021	46.46671	-0.80624	421
+	2	Vic-le-Comte	1020	45.64296	3.24607	366
+	2	Fontaine-le-Comte	1015	46.53136	0.26226	352
+	2	Avesnes-le-Comte	1016	50.27767	2.52957	331
+	2	Villeneuve-le-Comte	1024	48.81413	2.82953	325
+	2	Béville-le-Comte	1019	48.43558	1.71305	315
+comte de dublin sud	1	South Dublin	1329	53.29026	-6.34151	518
+comte de queens	1	Queens	3645	40.68149	-73.83652	636
+comte de roussillon	1	Roussillon	1026	43.90239	5.29274	310
+comte noel	1	Puerto Casma	2494	-9.46129	-78.38328	260
+comte robert	2	Brie-Comte-Robert	1024	48.69247	2.6109	420
+comtessa	2	L'Alqueria de la Comtessa	949	38.93333	-0.15	315
+comun	2	Huesa del Común	956	41.01053	-0.91882	207
+comun nuovo	0	Comun Nuovo	1466	45.62291	9.662	361
+comuna aksakovo	1	Aksakovo	271	43.25907	27.81755	385
+comuna albertslund	1	Albertslund	769	55.65691	12.36381	448
+comuna allerod	1	Allerød	769	55.87035	12.35737	441
+comuna altusried	1	Altusried	747	47.8041	10.21429	400
+comuna ballerup	1	Ballerup	769	55.73165	12.36328	460
+comuna barban	1	Barban	1241	45.06444	14.01361	236
+comuna barilovic	1	Barilović	1244	45.38333	15.55	248
+comuna bednja	1	Bednja	1255	46.23056	15.98278	278
+comuna berkovita	1	Berkovitsa	280	43.23741	23.12509	418
+comuna biertan	1	Biertan	2758	46.13333	24.51667	347
+comuna biled	1	Biled	2767	45.88639	20.95889	380
+comuna bobrowo	1	Bobrowo	2583	53.28549	19.27053	265
+comuna bocki	1	Boćki	2577	52.65155	23.04485	318
+comuna bol	1	Bol	1236	43.26194	16.655	322
+comuna bosiljevo	1	Bosiljevo	1244	45.41343	15.28775	173
+comuna brestovac	1	Brestovac	1256	45.33056	17.59694	278
+comuna brod moravice	1	Brod Moravice	1252	45.46335	14.97126	245
+comuna caglin	1	Čaglin	1256	45.34972	17.98972	269
+comuna cenad	1	Cenad	2767	46.13333	20.58333	363
+comuna cetingrad	1	Cetingrad	1244	45.15972	15.73944	248
+comuna de aleksandrow	1	Aleksandrów	2576	51.27126	19.99005	232
+comuna de babiak	1	Babiak	2584	52.3453	18.66663	318
+comuna de banie	1	Banie	2585	53.10031	14.66228	330
+comuna de bielice	1	Bielice	2585	53.20022	14.7276	276
+comuna de blaszki	1	Błaszki	2576	51.65163	18.43472	333
+comuna de bobrowo	1	Bobrowo	2583	53.28549	19.27053	265
+comuna de bocki	1	Boćki	2577	52.65155	23.04485	318
+comuna de bodzanow	1	Bodzanów	2572	52.49992	20.02945	312
+comuna de bogoria	1	Bogoria	2575	50.65175	21.26	297
+comuna de bolkow	1	Bolków	2582	50.92203	16.10111	373
+comuna de brochow	1	Brochów	2572	52.3195	20.26257	261
+comuna de brodnica	1	Brodnica	2584	52.14123	16.89096	286
+comuna de brwinow	1	Brwinów	2572	52.14269	20.71697	409
+comuna de chelmiec	1	Chełmiec	2574	49.63051	20.66425	343
+comuna de chmielno	1	Chmielno	2581	54.32543	18.0986	320
+comuna de chodow	1	Chodów	2584	52.24961	19.01218	292
+comuna de chynow	1	Chynów	2572	51.90425	21.08208	261
+comuna de ciechanowiec	1	Ciechanowiec	2577	52.67828	22.49815	370
+comuna de cisek	1	Cisek	2586	50.28232	18.19988	317
+comuna de czyzew osada	1	Czyżew	2577	52.79768	22.31237	343
+comuna de duszniki	1	Duszniki	2584	52.44691	16.40602	332
+comuna de dzierzgowo	1	Dzierzgowo	2572	53.15279	20.66322	283
+comuna de glowczyce	1	Główczyce	2581	54.61935	17.3723	329
+comuna de gnojno	1	Gnojno	2575	50.60263	20.84913	286
+comuna de goluchow	1	Gołuchów	2584	51.85036	17.9314	330
+comuna de grabica	1	Grabica	2576	51.47989	19.53137	260
+comuna de grabow nad prosna	1	Grabów nad Prosną	2584	51.50596	18.11929	330
+comuna de jedlinsk	1	Jedlińsk	2572	51.514	21.11577	323
+comuna de jedrzejow	1	Jędrzejów	2575	50.63945	20.30454	423
+comuna de jemielno	1	Jemielno	2582	51.52434	16.54326	100
+comuna de jezewo	1	Jeżewo	2583	53.51061	18.49437	325
+comuna de jozefow nad wisla	1	Józefów nad Wisłą	2571	51.04183	21.83018	302
+comuna de kalisz pomorski	1	Kalisz Pomorski	2585	53.29908	15.90631	361
+comuna de kaweczyn	1	Kawęczyn	2584	51.90923	18.53102	263
+comuna de kije	1	Kije	2575	50.60721	20.57121	266
+comuna de kiszkowo	1	Kiszkowo	2584	52.58871	17.2663	328
+comuna de kocierzew poludniowy	1	Kocierzew Południowy	2576	52.21728	20.01812	261
+comuna de konskie	1	Końskie	2575	51.19166	20.40607	432
+comuna de koscielec	1	Kościelec	2584	52.17425	18.57067	296
+comuna de koszecin	1	Koszęcin	2579	50.63411	18.8413	365
+comuna de krasnopol	1	Krasnopol	2577	54.11613	23.20476	312
+comuna de krosnice	1	Krośnice	2582	51.47641	17.35917	326
+comuna de ksiaz wielkopolski	1	Książ Wielkopolski	2584	52.06167	17.23952	344
+comuna de ksiezpol	1	Księżpol	2571	50.42323	22.73526	306
+comuna de lanieta	1	Łanięta	2576	52.36203	19.28032	281
+comuna de leczyce	1	Łęczyce	2581	54.59405	17.85931	319
+comuna de lesna podlaska	1	Leśna Podlaska	2571	52.13317	23.02786	296
+comuna de liw	1	Liw	2572	52.37515	21.96768	100
+comuna de lubniany	1	Łubniany	2586	50.78597	18.0011	321
+comuna de ludwin	1	Ludwin	2571	51.34605	22.90581	370
+comuna de lutomiersk	1	Lutomiersk	2576	51.75376	19.21097	318
+comuna de lututow	1	Lututów	2576	51.37033	18.4348	316
+comuna de lwowek	1	Lwówek	2584	52.44798	16.18106	347
+comuna de lwowek slaski	1	Lwówek Śląski	2582	51.11074	15.58582	399
+comuna de mala wies	1	Mała Wieś	2572	52.45779	20.10223	314
+comuna de michalow	1	Michałów	2575	50.49541	20.46178	306
+comuna de miekinia	1	Miękinia	2582	51.18844	16.73595	340
+comuna de mikolajki	1	Mikołajki	2578	53.80288	21.57011	359
+comuna de modliborzyce	1	Modliborzyce	2571	50.75416	22.32945	328
+comuna de morawica	1	Morawica	2575	50.74678	20.61756	320
+comuna de mrozy	1	Mrozy	2572	52.16609	21.80263	353	Powiat miński
+comuna de narew	1	Narew	2577	52.91418	23.51984	315
+comuna de narol	1	Narol	2573	50.34925	23.32679	332
+comuna de nasielsk	1	Nasielsk	2572	52.58887	20.80553	387
+comuna de nowogrod bobrzanski	1	Nowogród Bobrzański	2580	51.79856	15.2352	371
+comuna de okonek	1	Okonek	2584	53.53618	16.85158	358
+comuna de opatowiec	1	Opatowiec	2575	50.24314	20.72348	262
+comuna de opole lubelskie	1	Opole Lubelskie	2571	51.14775	21.96897	394
+comuna de orla	1	Orla	2577	52.70546	23.33213	305
+comuna de osieciny	1	Osięciny	2583	52.62926	18.72208	346
+comuna de osiek maly	1	Osiek Mały	2584	52.2763	18.60234	281
+comuna de parzeczew	1	Parzęczew	2576	51.94855	19.20608	283
+comuna de pawlow	1	Pawłów	2575	50.96216	21.12062	305
+comuna de pawlowiczki	1	Pawłowiczki	2586	50.2466	18.04865	312
+comuna de piaski	1	Piaski	2584	51.88497	17.07293	350
+comuna de piatek	1	Piątek	2576	52.0689	19.4797	333
+comuna de piecki	1	Piecki	2578	53.75759	21.33914	352
+comuna de poddebice	1	Poddębice	2576	51.89344	18.9573	389
+comuna de polaniec	1	Połaniec	2575	50.43324	21.2812	391
+comuna de policzna	1	Policzna	2572	51.45545	21.62684	318
+comuna de polska cerekiew	1	Polska Cerekiew	2586	50.22827	18.12675	316
+comuna de potegowo	1	Potęgowo	2581	54.48285	17.4862	315
+comuna de potok wielki	1	Potok Wielki	2571	50.7915	22.21642	271
+comuna de potworow	1	Potworów	2572	51.50874	20.72176	300
+comuna de pruszc	1	Pruszcz	2583	53.33021	18.19894	336
+comuna de przedbor	1	Przedbórz	2576	51.08789	19.87384	358
+comuna de przywid	1	Przywidz	2581	54.19524	18.32116	323
+comuna de purda	1	Purda	2578	53.70844	20.70683	306
+comuna de puszcza marianska	1	Puszcza Mariańska	2572	51.97901	20.35037	271
+comuna de putanges pont ecrepin	1	Putanges-Pont-Écrepin	1023	48.76596	-0.24528	302
+comuna de rachanie	1	Rachanie	2571	50.53842	23.54688	300
+comuna de radzanowo	1	Radzanowo	2572	52.57306	19.89109	308
+comuna de rudka	1	Rudka	2577	52.72439	22.72676	315
+comuna de rusiec	1	Rusiec	2576	51.32444	18.98506	318
+comuna de rybno	1	Rybno	2578	53.38348	19.93229	341
+comuna de ryczywol	1	Ryczywół	2584	52.81324	16.83114	330
+comuna de rzeczyca	1	Rzeczyca	2576	51.59824	20.29484	320
+comuna de sabnie	1	Sabnie	2572	52.50097	22.30697	258
+comuna de sadkowice	1	Sadkowice	2576	51.72517	20.51465	276
+comuna de sadowie	1	Sadowie	2575	50.85261	21.36884	279
+comuna de sadowne	1	Sadowne	2572	52.64124	21.84563	308
+comuna de sarnaki	1	Sarnaki	2572	52.31504	22.89044	308
+comuna de sawin	1	Sawin	2571	51.27443	23.43375	334
+comuna de sedziejowice	1	Sędziejowice	2576	51.50677	19.02763	293
+comuna de sicienko	1	Sicienko	2583	53.20387	17.80051	291
+comuna de siemiatkowo	1	Siemiątkowo	2572	52.8811	20.02893	265
+comuna de siennica	1	Siennica	2572	52.09164	21.61921	342
+comuna de sienno	1	Sienno	2572	51.08773	21.48325	288
+comuna de slawno	1	Sławno	2576	51.39273	20.14043	260
+comuna de sliwice	1	Śliwice	2583	53.70875	18.1737	366
+comuna de sokolniki	1	Sokolniki	2576	51.30738	18.33275	308
+comuna de sompolno	1	Sompolno	2584	52.38832	18.50282	356
+comuna de srem	1	Śrem	2584	52.08868	17.01508	448
+comuna de staporkow	1	Stąporków	2575	51.13762	20.57173	377
+comuna de strzelin	1	Strzelin	2582	50.78157	17.06477	409
+comuna de studzienice	1	Studzienice	2581	54.09262	17.57581	292
+comuna de suprasl	1	Supraśl	2577	53.20526	23.33934	366
+comuna de swiebodzin	1	Świebodzin	2580	52.24751	15.53355	434
+comuna de swiecie	1	Świecie	2583	53.40953	18.44742	441
+comuna de szubin	1	Szubin	2583	53.00967	17.74	396
+comuna de szydlow	1	Szydłów	2575	50.59114	21.0068	304
+comuna de teresin	1	Teresin	2572	52.19887	20.41672	340
+comuna de tuliszkow	1	Tuliszków	2584	52.07658	18.29549	353
+comuna de widawa	1	Widawa	2576	51.43855	18.94421	312
+comuna de wislica	1	Wiślica	2575	50.34891	20.67438	284
+comuna de wladyslawow	1	Władysławów	2584	52.10313	18.47626	321
+comuna de wodzislaw	1	Wodzisław	2575	50.52047	20.1915	305
+comuna de wojciechowice	1	Wojciechowice	2575	50.84226	21.58942	252
+comuna de wyszki	1	Wyszki	2577	52.84129	22.98119	100
+comuna de zabia wola	1	Żabia Wola	2572	52.03169	20.69112	310
+comuna de zabierzow	1	Zabierzów	2574	50.11425	19.79788	367
+comuna de zakliczyn	1	Zakliczyn	2574	49.85589	20.80935	319
+comuna de zbojno	1	Zbójno	2583	53.00848	19.1575	293
+comuna de zlawies wielka	1	Zławieś Wielka	2583	53.09562	18.32897	284
+comuna de zlota	1	Złota	2575	50.3816	20.59361	308
+comuna desinic	1	Desinić	1242	46.14861	15.66861	253
+comuna glostrup	1	Glostrup	769	55.6666	12.40377	436
+comuna glowczyce	1	Główczyce	2581	54.61935	17.3723	329
+comuna gornja stubica	1	Gornja Stubica	1242	45.97519	16.01931	288
+comuna gradec	1	Gradec	1238	45.91111	16.48278	262
+comuna iisaku	1	Iisaku	904	59.10139	27.30806	316
+comuna jelsa	1	Jelsa	1236	43.16139	16.69306	325
+comuna kanfanar	1	Kanfanar	1241	45.12194	13.83917	269
+comuna kostel	1	Kostel	3171	45.5084	14.9092	281
+comuna krasic	1	Krašić	1238	45.65583	15.51778	274
+comuna krnjak	1	Krnjak	1244	45.33333	15.6	243
+comuna krsan	1	Kršan	1241	45.17333	14.13861	237
+comuna kuusalu	1	Kuusalu	899	59.44389	25.44139	381
+comuna lanisce	1	Lanišće	1241	45.40722	14.11639	189
+comuna lenauheim	1	Lenauheim	2767	45.87194	20.79944	375
+comuna lesna podlaska	1	Leśna Podlaska	2571	52.13317	23.02786	296
+comuna marcana	1	Marčana	1241	44.95528	13.95389	304
+comuna netretic	1	Netretić	1244	45.50889	15.41333	173
+comuna oprtalj	1	Oprtalj	1241	45.38167	13.82611	193
+comuna orla	1	Orla	2577	52.70546	23.33213	305
+comuna osieciny	1	Osięciny	2583	52.62926	18.72208	346
+comuna potegowo	1	Potęgowo	2581	54.48285	17.4862	315
+comuna preseka	1	Preseka	1238	45.97592	16.38744	197
+comuna raasiku	1	Raasiku	899	59.36639	25.18306	371
+comuna radomiresti	0	Comuna Radomireşti	2733	44.08333	24.68333	341
+comuna rae	1	Rae	899	59.38723	24.85003	318
+comuna rakovica	1	Rakovica	2775	44.74194	20.44139	100
+comuna rasa	1	Raša	1241	45.08028	14.07889	308
+comuna ribnik	1	Ribnik	1244	45.57743	15.35043	203
+comuna ridala	1	Ridala	901	58.87667	23.61528	351
+comuna rodovre	1	Rødovre	769	55.68062	12.45373	461
+comuna rosia montana	1	Roșia Montană	2741	46.30669	23.13373	319
+comuna rudka	1	Rudka	2577	52.72439	22.72676	315
+comuna rusiec	1	Rusiec	2576	51.32444	18.98506	318
+comuna saku	1	Saku	899	59.30354	24.66382	366
+comuna sicienko	1	Sicienko	2583	53.20387	17.80051	291
+comuna skofljica	1	Škofljica	3020	45.98408	14.5748	335
+comuna struer	1	Struer	770	56.49205	8.59397	405
+comuna studzienice	1	Studzienice	2581	54.09262	17.57581	292
+comuna sveti jurij ob scavnici	1	Sveti Jurij	3116	46.5695	16.02347	234
+comuna tervel	1	Tervel	293	43.74789	27.40911	383
+comuna toila	1	Toila	904	59.42127	27.50807	368
+comuna tori	1	Tori	895	58.47889	24.82417	408
+comuna troian	1	Troyan	281	42.89427	24.71589	433
+comuna trpanj	1	Trpanj	1239	43.0075	17.275	278
+comuna vejen	1	Vejen	768	55.48117	9.13795	393
+comuna velika	1	Velika	1256	45.45444	17.66139	322
+comuna visnjan	1	Višnjan - Visignano	1241	45.27639	13.72083	283
+comuna vizinada	1	Vižinada	1241	45.32944	13.75861	245
+comuna vrsar	1	Vrsar	1241	45.14917	13.60528	319
+comuna wyszki	1	Wyszki	2577	52.84129	22.98119	100
+comuna zbojno	1	Zbójno	2583	53.00848	19.1575	293
+comuna zminj	1	Žminj	1241	45.14278	13.90889	292
+comuna zumberak	1	Žumberak	1238	45.76711	15.41483	128
+comunal	1	Communal	2549	13.2548	121.1366	344
+comunanza	0	Comunanza	1472	42.95719	13.41341	339
+comunanza del littorio	1	Comunanza	1472	42.95719	13.41341	339
+comunas	0	Comunas	2626	18.08719	-65.84377	331
+comune urbano di siauliai	1	Šiauliai	1808	55.93333	23.31667	500
+comuneros	2	Villalar de los Comuneros	959	41.54966	-5.1381	265
+comunidad	2	La Comunidad	2269	20.02111	-99.57611	341
+comunidad de mizquic	1	San Andrés Mixquic	2280	19.22512	-98.96408	412
+comunidad de quinua	1	Quinua	2511	-13.04917	-74.13861	100
+comunidad marias	1	Las Marias	2598	18.29328	-67.14629	326
+comunidade anarquista do condado de pierce	1	Home	3663	47.27482	-122.76375	314
+comunita	2	Mimosa-Poggio Verde-Nuova Comunità	1473	41.53871	14.66879	311
+con	1	Concord	3652	43.20814	-71.53757	464
+	1	Consolação	373	-23.55242	-46.65735	443
+con baruchella	2	Giacciano con Baruchella	1462	45.06718	11.4504	336
+con bernate	2	Casnate Con Bernate	1466	45.75628	9.07264	366
+con bornago	2	Pessano Con Bornago	1466	45.54937	9.38145	393
+con cassano	2	Albese Con Cassano	1466	45.79488	9.16364	362
+con cignone	2	Corte de' Cortesi con Cignone	1466	45.27317	10.00787	300
+con colzano	2	Veduggio Con Colzano	1466	45.73388	9.27024	364
+con cuong	0	Con Cuông	3737	19.04996	104.88124	100
+con dao	0	Côn Đảo	3746	8.70287	106.64892	412
+	1	Côn Sơn	3746	8.68641	106.60824	383
+con figliaro	2	Beregazzo con Figliaro	1466	45.78068	8.94414	337
+con gjao	0	Côn Đảo	3746	8.70287	106.64892	412
+	1	Côn Sơn	3746	8.68641	106.60824	383
+con induno	2	Robecchetto Con Induno	1466	45.52848	8.77068	367
+con minh	1	Kunming	610	25.03889	102.71833	677
+con minoprio	2	Vertemate Con Minoprio	1466	45.72518	9.073	359
+con monticello	2	Granozzo con Monticello	1467	45.36016	8.57334	309
+con orago	2	Jerago Con Orago	1466	45.70467	8.79593	369
+con pena aguilera	2	Ventas con Peña Aguilera	951	39.61033	-4.23128	314
+con premezzo	2	Cavaria Con Premezzo	1466	45.69247	8.80299	375
+con santo stefano	2	Oggiona con Santo Stefano	1466	45.70427	8.81653	363
+con son	0	Côn Sơn	3746	8.68641	106.60824	383
+	1	Kunshan	615	31.37762	120.95431	632
+con son city	1	Côn Sơn	3746	8.68641	106.60824	383
+con vialone	2	Sant'Alessio Con Vialone	1466	45.22237	9.22605	276
+cona	0	Cona	1463	44.80583	11.7069	275
+conachi	2	Slobozia Conachi	2770	45.58333	27.78333	349
+	2	Hanu Conachi	2770	45.5865	27.59481	340
+conacri	1	Conakry	1112	9.53795	-13.67729	659
+conaica	1	Conayca	2513	-12.51985	-75.00691	100
+conak	1	Konak	2776	45.31575	20.91468	309
+conakry	0	Conakry	1112	9.53795	-13.67729	659
+conan bridge	1	Conon Bridge	1039	57.5663	-4.43678	324
+conanicut	1	Jamestown	3653	41.49705	-71.36728	376
+conashaugh lakes	0	Conashaugh Lakes	3639	41.30593	-74.98962	312
+conayca	0	Conayca	2513	-12.51985	-75.00691	100
+conca	0	Concá	2283	21.44425	-99.63631	309
+	1	Cuenca	951	40.06667	-2.13333	474
+	1	Zonza	1017	41.74934	9.17082	328
+	2	Piano di Conca	1470	43.89413	10.29493	330
+	2	Mercatino Conca	1472	43.87016	12.49115	296
+	2	Montefiore Conca	1463	43.88916	12.61145	236
+	2	Abella de la Conca	964	42.16163	1.09228	230
+conca casale	0	Conca Casale	1473	41.49512	14.00682	245
+conca dei marini	0	Conca dei Marini	1461	40.61754	14.57311	278
+conca della campania	0	Conca della Campania	1461	41.33174	13.99142	240
+concaicao do jacuipe	1	Conceição do Jacuípe	369	-12.31667	-38.76667	455
+concaran	0	Concarán	133	-32.56081	-65.24452	366
+concarneau	0	Concarneau	1022	47.87536	-3.91896	433
+concas	1	Conques-sur-Orbiel	1027	43.26667	2.41667	335
+concas dorbiel	1	Conques-sur-Orbiel	1027	43.26667	2.41667	335
+concecao do pompeo	1	Pompéu	378	-19.22444	-44.93528	449	19.22° S 44.94° W
+conceicao	0	Conceição	359	-7.56222	-38.50889	428
+	0	Conceição	2675	37.14789	-7.60426	340
+	1	Concepción	2710	-23.39985	-57.43236	468
+	1	Conceição do Mato Dentro	378	-19.03722	-43.425	436
+	1	Campo Erê	374	-26.39417	-53.07806	398
+	1	Sigefredo Pacheco	367	-4.91408	-41.73194	398
+	1	Caturité	359	-7.42028	-36.02722	372
+	1	Conceição do Canindé	367	-7.87778	-41.59694	369
+	1	Conceição de Ipanema	378	-19.92806	-41.69389	365
+	1	Conceição do Tocantins	361	-12.21861	-47.29833	360
+	1	Rio da Conceição	361	-11.40028	-46.88333	326
+	2	Santa Cruz da Conceição	373	-22.14028	-47.45194	363
+conceicao coite	1	Conceição do Coité	369	-11.56389	-39.28278	483
+conceicao da aparecida	0	Conceição da Aparecida	378	-21.09417	-46.20444	402
+conceicao da apparecida	1	Conceição da Aparecida	378	-21.09417	-46.20444	402
+conceicao da barra	0	Conceição da Barra	379	-18.59333	-39.73222	444
+	1	Conceição da Barra de Minas	378	-21.1287	-44.47304	355
+conceicao da barra de minas	0	Conceição da Barra de Minas	378	-21.1287	-44.47304	355
+conceicao da feira	0	Conceição da Feira	369	-12.50583	-38.99861	432
+conceicao da pedras	1	Conceição das Pedras	378	-22.16	-45.45472	344
+conceicao das alagoas	0	Conceição das Alagoas	378	-19.91472	-48.38833	445
+conceicao das pedras	0	Conceição das Pedras	378	-22.16	-45.45472	344
+conceicao de campinas	1	Campinas	373	-22.90556	-47.06083	601
+conceicao de ipanema	0	Conceição de Ipanema	378	-19.92806	-41.69389	365
+conceicao de macabu	0	Conceição de Macabu	377	-22.08528	-41.86833	434
+conceicao de tavira	1	Conceição	2675	37.14789	-7.60426	340
+conceicao de vera cruz	1	Vera Cruz	369	-12.96028	-38.60861	464
+conceicao do almeida	0	Conceição do Almeida	369	-12.77944	-39.17	420
+conceicao do araguaia	0	Conceição do Araguaia	363	-8.26441	-49.26982	468
+conceicao do araxa	1	Perdizes	378	-19.35278	-47.29278	423
+conceicao do arroio	1	Osório	380	-29.88667	-50.26972	468
+conceicao do arrolo	1	Osório	380	-29.88667	-50.26972	468
+conceicao do caninde	0	Conceição do Canindé	367	-7.87778	-41.59694	369
+conceicao do cariri	1	Porteiras	365	-7.53472	-39.11833	423
+conceicao do castello	1	Conceição do Castelo	379	-20.36833	-41.24389	408
+conceicao do castelo	0	Conceição do Castelo	379	-20.36833	-41.24389	408
+conceicao do coite	0	Conceição do Coité	369	-11.56389	-39.28278	483
+conceicao do jacuipe	0	Conceição do Jacuípe	369	-12.31667	-38.76667	455
+conceicao do lago acu	0	Conceição do Lago-Açu	362	-3.83444	-44.89333	417
+conceicao do mato dentro	0	Conceição do Mato Dentro	378	-19.03722	-43.425	436
+conceicao do norte	1	Conceição do Tocantins	361	-12.21861	-47.29833	360
+	1	Rio da Conceição	361	-11.40028	-46.88333	326
+conceicao do para	0	Conceição do Pará	378	-19.75306	-44.89667	373
+conceicao do paraiba	1	Capela	366	-9.4075	-36.07361	418
+conceicao do rio verde	0	Conceição do Rio Verde	378	-21.88083	-45.08528	410
+conceicao do tocantins	0	Conceição do Tocantins	361	-12.21861	-47.29833	360
+conceicao do turvo	1	Senador Firmino	378	-20.91194	-43.09667	389
+conceicao dos ouros	0	Conceição dos Ouros	378	-22.41306	-45.79806	404
+concelles	2	Saint-Julien-de-Concelles	1021	47.2536	-1.38568	383
+concentracion 5 de febrero	0	Concentración 5 de Febrero	2291	25.85639	-108.62944	304
+concentrico	2	Cassinelle-Concentrico	1467	44.60154	8.56345	264
+concepcio del monte	1	Concepción del Monte	2269	19.65071	-100.1595	308
+concepcion	0	Concepción	584	-36.82699	-73.04977	535
+	0	Concepcion	2549	15.32546	120.65723	525	Province of Tarlac
+	0	Concepción	3726	10.4119	-71.68919	497	10.41° N 71.69° W
+	0	Concepción	2710	-23.39985	-57.43236	468
+	0	Concepción	677	9.92683	-84.00123	415
+	0	Concepción	2508	-11.91762	-75.31401	405
+	0	Concepción	963	40.43932	-3.64928	402
+	0	Concepcion	2547	10.692	123.0608	395	Province of Negros Occidental
+	0	Concepción	347	-16.43333	-60.9	384
+	0	Concepcion	2547	11.2161	123.1073	383	Province of Iloilo
+	0	Concepción	115	-28.3932	-57.88679	368
+	0	Concepcion	2553	12.3975	122.09361	367
+	0	Concepcion	2549	15.44447	120.8007	362	15.44° N 120.80° E
+	0	Concepción	1150	14.78417	-91.14754	352
+	0	Concepcion	2549	15.22089	120.83114	351	15.22° N 120.83° E
+	0	Concepcion	2556	7.75056	125.71194	346
+	0	Concepción	645	6.76619	-72.694	340
+	0	Concepcion	2546	10.40528	124.78306	334
+	0	Concepción	644	6.39408	-75.2583	318
+	0	Concepcion	462	18.32308	-88.47419	317
+	0	Concepción	2274	16.80908	-92.96526	306
+	0	Concepción	2511	-13.53277	-73.87488	257
+	0	Concepción	3726	10.8	-71.76667	100	10.80° N 71.77° W
+	0	Concepción	883	0.6054	-78.12651	100
+	0	Concepción	874	1.03651	-78.82888	100
+	0	Concepción	125	-27.34127	-65.59636	100
+	1	Concepcion Ibaba	2557	13.92309	121.46099	441
+	1	La Concepción	2483	8.51667	-82.62393	425
+	1	Nueva Concepción	1151	14.2	-91.3	405
+	1	Concepción Huista	1144	15.62378	-91.66521	395
+	1	Concepción Chiquirichapa	1138	14.8551	-91.6236	391
+	1	La Concepción	2398	11.93711	-86.18976	384
+	1	Concepción Tutuapa	1147	15.2394	-91.8446	378
+	1	Acevedo	649	1.80464	-75.89036	365
+	1	La Concepción	2271	19.60656	-96.90207	357	Jilotepec
+	1	Ustupo	2487	9.13112	-77.9262	340
+	1	La Concepción Coatipac (La Conchita)	2269	19.18188	-99.56833	334
+	1	La Concepción	2288	20.35119	-102.33018	323
+	1	Villa Concepción del Tío	128	-31.32212	-62.81399	320
+	1	Lourdes	655	7.94411	-72.83253	318
+	1	La Concepción	2270	16.87796	-99.65184	317
+	1	La Concepción	2289	22.51578	-102.26493	317
+	1	La Concha (La Concepción)	2291	22.5325	-105.4525	315
+	1	Concepción Las Minas	1157	14.52173	-89.45717	312
+	1	Cárdenas	2397	11.19639	-85.5089	308
+	1	Concepción del Sur	1231	14.8	-88.16667	302
+	1	La Concepción	2269	19.60164	-98.90008	274
+	1	Gregorio del Pilar	2548	17.13028	120.61194	100
+	2	La Concepción	3726	10.61919	-71.83814	508
+	2	La Línea de la Concepción	947	36.16809	-5.34777	481
+	2	Purísima de la Concepción	660	9.23657	-75.72191	417
+	2	Nueva Concepción	3262	14.13333	-89.3	400
+	2	Valencina de la Concepción	947	37.41618	-6.07422	387
+	2	Barrio de la Concepción	950	37.6	-1	370
+	2	La Concepción	2269	19.64036	-98.87945	365	Acolman de Nezahualcóyotl
+	2	Fábrica Concepción	2269	19.63445	-100.13596	332
+	2	San Isidro de la Concepción	2286	20.62818	-100.78545	331
+	2	La Concepción	1219	14.7	-86.23333	330
+	2	La Cabecera Concepción	2269	19.70361	-99.94111	323
+	2	Ixtapa de la Concepción	2295	21.30732	-105.15744	319
+	2	La Concepción	2271	20.64971	-97.40294	317	Tihuatlán
+	2	La Concepción	2298	22.03495	-102.29955	317
+	2	La Concepción	2269	19.69611	-99.30028	317	Tepotzotlán
+	2	Ex-hacienda la Concepción	2271	18.84855	-96.82437	313
+	2	Ignacio Allende (Concepción)	2272	20.01055	-97.63448	307
+	2	La Concepción	2271	20.86337	-97.67933	306	Álamo Temapache
+	2	La Concepción	2291	23.39494	-106.16874	303
+	2	Villanueva de la Concepción	947	36.93027	-4.53041	100
+concepcion barrancas	1	Concepción de la Barranca	1230	15.16667	-88.71667	301
+concepcion batres	0	Concepción Batres	3252	13.35	-88.36667	352
+concepcion capulac	1	Concepción Capulac (La Ex-Hacienda)	2272	19.09444	-98.06139	340
+concepcion capulac la ex hacienda	0	Concepción Capulac (La Ex-Hacienda)	2272	19.09444	-98.06139	340
+concepcion caro	0	Concepción Caro	2269	19.77139	-99.90917	305
+concepcion chimalpa	0	Concepción Chimalpa	2282	19.21639	-98.19806	324
+concepcion chiquirichapa	0	Concepción Chiquirichapa	1138	14.8551	-91.6236	391
+concepcion coatipac la conchita	2	La Concepción Coatipac (La Conchita)	2269	19.18188	-99.56833	334
+concepcion cuautla	0	Concepción Cuautla	2272	18.86722	-97.98475	324
+concepcion de ataco	0	Concepción de Ataco	3253	13.87028	-89.84861	389
+concepcion de buenos aires	0	Concepción de Buenos Aires	2288	19.97844	-103.26055	368
+concepcion de guasistagua	0	Concepción de Guasistagua	1229	14.60764	-87.65499	317
+concepcion de hidalgo	2	La Concepción de Hidalgo	2269	19.45036	-99.53017	336
+concepcion de la barranca	0	Concepción de la Barranca	1230	15.16667	-88.71667	301
+concepcion de la sierra	0	Concepción de la Sierra	116	-27.98225	-55.5208	384
+concepcion de la vega	1	La Vega	794	19.22031	-70.53101	501
+concepcion de la venta	1	Concepción la Venta	2269	19.69102	-100.15138	309
+concepcion de los banos	1	La Concepción de los Baños	2269	19.68329	-99.86095	386
+concepcion del bermejo	0	Concepción del Bermejo	121	-26.60036	-60.94624	377
+concepcion del monte	0	Concepción del Monte	2269	19.65071	-100.1595	308
+concepcion del norte	0	Concepción del Norte	1231	15.16667	-88.13333	395
+concepcion del oro	0	Concepción del Oro	2289	24.61317	-101.42048	386
+concepcion del sur	0	Concepción del Sur	1231	14.8	-88.16667	302
+concepcion del tio	2	Villa Concepción del Tío	128	-31.32212	-62.81399	320
+concepcion del uruguay	0	Concepción del Uruguay	117	-32.48463	-58.23217	483
+concepcion enyege	2	La Concepción Enyege	2269	19.56472	-99.84139	334
+concepcion hidalgo	0	Concepción Hidalgo	2282	19.3981	-97.81951	338
+concepcion huista	0	Concepción Huista	1144	15.62378	-91.66521	395
+concepcion ibaba	0	Concepcion Ibaba	2557	13.92309	121.46099	441
+concepcion jolalpan	0	Concepción Jolalpan	2269	19.58456	-98.84564	376
+concepcion la concha	2	La Concepción (La Concha)	2270	18.76778	-99.6925	306
+concepcion la grande	1	Nueva Concepción	1151	14.2	-91.3	405
+concepcion la venta	0	Concepción la Venta	2269	19.69102	-100.15138	309
+concepcion las minas	0	Concepción Las Minas	1157	14.52173	-89.45717	312
+concepcion mayorazgo	2	Purísima Concepción Mayorazgo	2269	19.69426	-100.00236	343
+concepcion norte	1	Concepción del Norte	1231	15.16667	-88.13333	395
+concepcion sur	1	Concepción del Sur	1231	14.8	-88.16667	302
+concepcion town	1	Concepcion	2547	11.2161	123.1073	383	Province of Iloilo
+concepcion tutuapa	0	Concepción Tutuapa	1147	15.2394	-91.8446	378
+concepcion xochicuautla	2	La Concepción Xochicuautla	2269	19.38058	-99.44204	335
+concepcioun	1	Concepción	584	-36.82699	-73.04977	535
+conceptio	1	Concepción	584	-36.82699	-73.04977	535
+conception	1	Concepcion	2549	15.32546	120.65723	525	Province of Tarlac
+	1	Concepción Tutuapa	1147	15.2394	-91.8446	378
+	2	La Conception	1026	43.29174	5.39391	368
+	2	La Conception	470	46.15009	-74.69925	311
+conception bay south	0	Conception Bay South	476	47.49989	-52.99806	443
+conception tutuapa	1	Concepción Tutuapa	1147	15.2394	-91.8446	378
+concerned citizens of forest park	0	Concerned Citizens Of Forest Park	3626	39.32314	-76.68369	276
+concerviano	0	Concerviano	1469	42.32214	12.98534	249
+concesio	0	Concesio	1466	45.60518	10.21697	405
+concession	0	Concession	3863	-17.38333	30.95	370
+concesti	0	Conceşti	2740	48.16667	26.55	331
+concha	2	La Concha	2285	25.63593	-103.37848	358
+	2	La Concepción (La Concha)	2270	18.76778	-99.6925	306
+	2	Bárcena de Pie de Concha	957	43.1258	-4.05662	291
+concha la concepcion	2	La Concha (La Concepción)	2291	22.5325	-105.4525	315
+conchagua	0	Conchagua	3261	13.30778	-87.86472	348
+conchal	0	Conchal	373	-22.33028	-47.1725	445
+conchamarca	0	Conchamarca	2497	-10.03778	-76.21528	257
+conchan	0	Conchán	2496	-6.44431	-78.65594	263
+	1	Onchan	1346	54.17329	-4.45324	100
+conchas	0	Conchas	373	-23.01528	-48.01056	418
+	2	San José de Las Conchas	1234	13.32528	-87.39556	304
+conchero	2	El Conchero	2270	16.94309	-99.96311	316
+conches	1	Conches-en-Ouche	1023	48.95768	0.94052	365
+conches en ouche	0	Conches-en-Ouche	1023	48.95768	0.94052	365
+conches sur gondoire	0	Conches-sur-Gondoire	1024	48.85624	2.71783	328
+conchi	1	Aconchi	2287	29.8262	-110.22479	324

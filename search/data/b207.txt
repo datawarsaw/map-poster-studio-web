@@ -1,0 +1,1340 @@
+#9b12d0181f73
+lu ta shih	1	Dalian	631	38.91222	121.60222	687
+lu tien	1	Wenping	610	27.19306	103.5273	100
+lu tien hsien	1	Wenping	610	27.19306	103.5273	100
+lu ting	1	Luqiao	614	29.93246	102.23163	100
+lu ting chiao	1	Luqiao	614	29.93246	102.23163	100
+lu ting hsien	1	Luqiao	614	29.93246	102.23163	100
+lu uk	0	Lu-uk	2558	5.9684	121.3122	398
+lu verne	1	Luverne	3649	43.65414	-96.21281	367
+lu verne village	1	Luverne	3649	43.65414	-96.21281	367
+lu yang	1	Yitiaoshan	613	37.1533	104.062	100
+lu yang chen	1	Hecheng	635	27.7139	117.06802	100
+luabo	0	Luabo	2320	-18.39278	36.10528	385
+luacano	0	Luacano	96	-11.21762	21.64531	100
+luachimo	1	Chitato	94	-7.34469	20.82008	100	7.34° S 20.82° E
+luaett	1	Loyettes	1020	45.77663	5.20687	341
+luaja	1	Loyat	1022	47.98984	-2.38329	319
+luajet	1	Loyettes	1020	45.77663	5.20687	341
+luak	2	Krueng Luak	1290	2.8583	97.7578	100
+luakanu	1	Luacano	96	-11.21762	21.64531	100
+luali	0	Luali	103	-5.09142	12.47432	100
+luam	1	Ban Lueam	3347	15.60916	102.12928	100
+luan	0	Lu’an	617	31.73561	116.51688	622
+	1	Changzhi	620	36.18389	113.10528	608	Changzhi Shi
+	1	Louhans	1025	46.62637	5.22468	381
+luan balu	0	Luan Balu	1290	2.52582	96.33172	100
+luan cheng cheng kuan	1	Luancheng	627	37.88452	114.64629	578
+luan cheng hsien	1	Luancheng	627	37.88452	114.64629	578
+luan chou	1	Luanzhou	627	39.73923	118.70043	100
+luan chuan chen	1	Luanchuan Chengguanzhen	619	33.7808	111.613	100
+luan don	1	London	1038	51.50853	-0.12574	725
+luan gjon	1	London	1038	51.50853	-0.12574	725
+luan hsien	1	Luanzhou	627	39.73923	118.70043	100
+luan hsien cheng	1	Luanzhou	627	39.73923	118.70043	100
+luan hsien cheng kuan	1	Luanzhou	627	39.73923	118.70043	100
+luan kou	1	Huankou	615	34.87	116.66972	489
+luan kou chen	1	Huankou	615	34.87	116.66972	489
+luan ping hsien	1	Luanping	627	40.93966	117.33229	100
+luan praban	1	Luang Prabang	1731	19.8933	102.1525	474
+luan shi	1	Lu’an	617	31.73561	116.51688	622
+luan xian	1	Luanzhou	627	39.73923	118.70043	100
+luanchehn	1	Luancheng	627	37.88452	114.64629	578
+luanchen	1	Luancheng	627	37.88452	114.64629	578
+luancheng	0	Luancheng	627	37.88452	114.64629	578
+luanchuan	1	Luanchuan Chengguanzhen	619	33.7808	111.613	100
+luanchuan chengguanzhen	0	Luanchuan Chengguanzhen	619	33.7808	111.613	100
+luanchuan xiang	1	Luanchuan Chengguanzhen	619	33.7808	111.613	100
+luanco	0	Luanco	965	43.61517	-5.79344	402
+luand	1	Luanda	100	-8.83682	13.23432	674
+luanda	0	Luanda	100	-8.83682	13.23432	674
+	0	Luanda	1581	0.02333	34.58661	412
+	0	Luanda	1183	11.8787	-15.60047	410
+	0	Luanda	1592	0.31354	34.07146	400
+	1	Loanda	376	-22.92306	-53.13722	437
+luandae	1	Luanda	100	-8.83682	13.23432	674
+luando	0	Luando	109	-11.61512	18.46716	100
+	1	Luanda	100	-8.83682	13.23432	674
+luanfu	1	Changzhi	620	36.18389	113.10528	608	Changzhi Shi
+luang	2	Khlong Luang	3380	14.06467	100.64578	507
+	2	Suan Luang	3357	13.73028	100.65138	506
+	2	Nakhon Luang	3373	14.46335	100.60876	418
+	2	Tha Luang	3344	15.07066	101.09783	100
+	2	Phu Luang	3350	17.1392	101.66392	100
+	2	Lat Bua Luang	3373	14.16512	100.30774	100
+	2	Dong Luang	3372	16.81589	104.538	100
+	2	Ban Luang	3369	18.84969	100.43725	100
+	2	Mae Fa Luang	3326	20.26628	99.79846	100
+	2	Thung Khao Luang	3354	15.99397	103.86264	100
+	2	Chaem Luang	3322	19.03193	98.28767	100
+	2	Doi Luang	3326	20.11783	100.09919	100
+luang namtha	0	Luang Namtha	1736	20.9486	101.40188	351
+luang nua	1	Ngao	3328	18.75678	99.97814	100
+luang phrabang	1	Luang Prabang	1731	19.8933	102.1525	474
+luang prabang	0	Luang Prabang	1731	19.8933	102.1525	474
+luangnamtha	1	Luang Namtha	1736	20.9486	101.40188	351
+luangnamtkha	1	Luang Namtha	1736	20.9486	101.40188	351
+luango	1	Necuto	103	-4.95	12.61667	100
+luangpkhabang	1	Luang Prabang	1731	19.8933	102.1525	474
+luangprabang	1	Luang Prabang	1731	19.8933	102.1525	474
+luangprabangas	1	Luang Prabang	1731	19.8933	102.1525	474
+luangprabango	1	Luang Prabang	1731	19.8933	102.1525	474
+luangue	0	Luangue	94	-9.53973	19.61014	100
+luangwa	0	Luangwa	3859	-15.61667	30.41667	396
+luannan	1	Bencheng	627	39.5	118.7	100
+luanpabana	1	Luang Prabang	1731	19.8933	102.1525	474
+luanpin	1	Luanping	627	40.93966	117.33229	100
+luanping	0	Luanping	627	40.93966	117.33229	100
+luanpraban	1	Luang Prabang	1731	19.8933	102.1525	474
+luansha	1	Luanshya	3858	-13.13667	28.41661	529
+luanshja	1	Luanshya	3858	-13.13667	28.41661	529
+luanshya	0	Luanshya	3858	-13.13667	28.41661	529
+luanshyo	1	Luanshya	3858	-13.13667	28.41661	529
+luansija	1	Luanshya	3858	-13.13667	28.41661	529
+luant	0	Luant	1019	46.733	1.55793	311
+luanzhou	0	Luanzhou	627	39.73923	118.70043	100
+luanzo	1	Luanco	965	43.61517	-5.79344	402
+luao	1	Luau	96	-10.70727	22.22466	474
+luar	2	Kampung Batu Sembilan Luar	2304	4.3493	103.394	302
+luarga	1	Louargat	1022	48.56613	-3.33864	335
+luargat	1	Louargat	1022	48.56613	-3.33864	335
+luart	2	Le Luart	1021	48.06969	0.58661	304
+luatamba	1	Cassongo	96	-12.11029	20.29323	100
+luau	0	Luau	96	-10.70727	22.22466	474
+luavr	1	Loivre	1018	49.34619	3.97978	305
+luayet	1	Loyettes	1020	45.77663	5.20687	341
+luayon	1	Mangili	2556	6.00333	125.68389	348
+lub yanka	1	Lubyanka	3606	50.65406	30.17013	326
+luba	0	Luba	1120	3.45683	8.55465	394
+	0	Luba	2560	17.318	120.6945	100
+lubachov	1	Lubaczów	2573	50.157	23.12339	410
+lubacova	1	Lubaczów	2573	50.157	23.12339	410
+lubaczow	0	Lubaczów	2573	50.157	23.12339	410
+lubahn	1	Lubāna	1858	56.90425	26.71606	329
+lubai	1	Lubei	636	44.60866	120.9556	100
+lubale	1	Rubaare	3615	-1.08389	30.20167	417
+lubalo	0	Lubalo	94	-9.15445	19.28136	442
+luban	0	Lubań	2582	51.12014	15.28768	435
+	1	Lyuban’	456	52.7985	28.0048	405
+	1	Lucban	2555	18.33644	121.43082	341
+lubana	0	Lubāna	1858	56.90425	26.71606	329
+	1	Lubań	2582	51.12014	15.28768	435
+lubang	0	Lubang	2553	13.85835	120.12402	376
+lubangan	1	Katipunan	2551	8.514	123.2829	362	Province of Zamboanga del Norte
+lubangas	1	Lubango	111	-14.91717	13.4925	578
+lubango	0	Lubango	111	-14.91717	13.4925	578
+lubanie	0	Lubanie	2583	52.74689	18.9194	291
+lubao	0	Lubao	2549	14.9405	120.6011	475
+	0	Lubao	488	-5.38771	25.74885	458
+lubar	1	Liubar	3605	49.92322	27.75108	337
+lubars	0	Lübars	755	52.61591	13.3535	341
+lubartov	1	Lubartów	2571	51.46026	22.60952	436
+lubartova	1	Lubartów	2571	51.46026	22.60952	436
+lubartow	0	Lubartów	2571	51.46026	22.60952	436
+lubasz	0	Lubasz	2584	52.85213	16.52344	346
+lubata	0	Lubata	3577	-6.1	37.45	426
+lubava	1	Lubawa	2578	53.50428	19.74966	397
+lubavka	1	Lubawka	2582	50.70456	16.00026	381
+lubawa	0	Lubawa	2578	53.50428	19.74966	397
+lubawka	0	Lubawka	2582	50.70456	16.00026	381
+lubawskie	2	Nowe Miasto Lubawskie	2578	53.42079	19.59515	404
+lubban	1	Lucban	2555	18.33644	121.43082	341
+	1	Al Lubban al Gharbī	2669	32.03504	35.03928	317
+lubban al gharbi	2	Al Lubban al Gharbī	2669	32.03504	35.03928	317
+lubban ash sharqiyah	2	Al Lubban ash Sharqīyah	2669	32.07011	35.2403	339
+lubban esh sharqiya	1	Al Lubban ash Sharqīyah	2669	32.07011	35.2403	339
+lubban rantis	1	Al Lubban al Gharbī	2669	32.03504	35.03928	317
+lubban sharqiya	1	Al Lubban ash Sharqīyah	2669	32.07011	35.2403	339
+lubbecke	0	Lübbecke	751	52.30699	8.61423	443
+lubbeek	0	Lubbeek	255	50.88278	4.83896	413
+lubben	1	Lubin	753	51.93814	13.88826	417
+lubben spreewald	1	Lubin	753	51.93814	13.88826	417
+lubbenau	1	Lubnjow	753	51.86217	13.95168	420
+lubbenau lubnjow	1	Lubnjow	753	51.86217	13.95168	420
+lubbenau spreewald	1	Lubnjow	753	51.86217	13.95168	420
+lubblinu	1	Lublin	2571	51.25058	22.57009	553
+lubbock	0	Lubbock	3618	33.57786	-101.85517	540
+lubeanka	1	Lubyanka	3606	50.65406	30.17013	326
+lubeca	1	Lübeck	756	53.86893	10.68729	533
+lubecca	1	Lübeck	756	53.86893	10.68729	533
+lubeck	0	Lübeck	756	53.86893	10.68729	533
+	0	Lubeck	3640	39.23535	-81.63124	312
+lubeck hansestadt	1	Lübeck	756	53.86893	10.68729	533
+lubeck travemunde	1	Travemünde	756	53.96304	10.8709	384
+lubei	0	Lubei	636	44.60866	120.9556	100
+	0	Lubei	629	28.58633	121.36998	100
+	0	Lubei	627	39.64381	118.17143	100
+lubei jiedao	1	Lubei	629	28.58633	121.36998	100
+lubei zhen	1	Lubei	636	44.60866	120.9556	100
+lubek	1	Lubeck	3640	39.23535	-81.63124	312
+lubek sireh	1	FELCRA Lubek Sireh	2313	6.65007	100.22412	318
+lubeka	1	Lübeck	756	53.86893	10.68729	533
+lubeko	1	Lübeck	756	53.86893	10.68729	533
+lubeln	1	Longeville-lès-Saint-Avold	1018	49.11689	6.64327	359
+lubelski	2	Tomaszów Lubelski	2571	50.44767	23.41616	431
+	2	Janów Lubelski	2571	50.70695	22.41039	407
+	2	Ostrów Lubelski	2571	51.49416	22.85287	335
+lubelskie	2	Opole Lubelskie	2571	51.14775	21.96897	394
+luben	1	Lubin	2582	51.40089	16.20149	489
+lubenec	0	Lubenec	738	50.13207	13.31319	319
+lubenia	0	Lubenia	2573	49.93078	21.92665	338
+lubenz	1	Lubenec	738	50.13207	13.31319	319
+lubercac	1	Lubersac	1015	45.44474	1.40457	335
+luberci	1	Lyubertsy	2788	55.67719	37.89322	519
+lubero	0	Lubero	485	-0.15837	29.23859	462
+lubersac	0	Lubersac	1015	45.44474	1.40457	335
+lubertsi	1	Lyubertsy	2788	55.67719	37.89322	519
+lubey	1	Lubei	636	44.60866	120.9556	100
+lubi	1	Luby	735	50.25248	12.40595	333
+lubia	0	Lúbia	109	-11.02072	17.09554	100
+lubian	0	Lubián	959	42.03569	-6.90541	258
+lubian a	1	Ljubljana	3098	46.05108	14.50513	573
+lubiana	0	Lubiana	2581	54.114	17.87012	335
+	1	Ljubljana	3098	46.05108	14.50513	573
+lubiane	1	Ljubljana	3098	46.05108	14.50513	573
+lubianka	0	Łubianka	2583	53.13864	18.48115	298
+	1	Lubyanka	3606	50.65406	30.17013	326
+lubiann a	1	Ljubljana	3098	46.05108	14.50513	573
+lubiaz	1	Liubiaz	3604	51.84254	25.47232	303
+lubica	0	Ľubica	3174	49.11667	20.45	366
+lubichowo	0	Lubichowo	2581	53.85136	18.39901	336
+lubicz dolny	0	Lubicz Dolny	2583	53.03151	18.74559	343
+lubicz gorny	0	Lubicz Górny	2583	53.02686	18.771	355
+lubien	0	Lubień	2574	49.71921	19.97847	351
+	1	Velykyi Liubin	3590	49.72244	23.73369	366
+	1	Lubień Kujawski	2583	52.40574	19.1644	311
+lubien kujawski	0	Lubień Kujawski	2583	52.40574	19.1644	311
+lubien wielki	1	Velykyi Liubin	3590	49.72244	23.73369	366
+lubiercy	1	Lyubertsy	2788	55.67719	37.89322	519
+lubieszow	1	Liubeshiv	3604	51.76505	25.51317	376
+lubietova	0	Ľubietová	3176	48.74531	19.36101	310
+lubiewo	0	Lubiewo	2583	53.46542	18.02994	301
+lubigan	0	Lubigan	2559	13.742	122.9373	339
+lubigan sr	1	Lubigan	2559	13.742	122.9373	339
+lubij	1	Löbau	745	51.09954	14.66738	426
+lubin	0	Lubin	2582	51.40089	16.20149	489
+	0	Lubin	753	51.93814	13.88826	417
+lubin blota	1	Lubin	753	51.93814	13.88826	417
+lubin des joncherets	2	Saint-Lubin-des-Joncherets	1019	48.76667	1.21667	366
+lubina	0	Lubina	3180	48.78446	17.73561	319
+	1	Lubin	2582	51.40089	16.20149	489
+lubiszyn	0	Lubiszyn	2580	52.78075	14.94793	291
+lubitu	1	Lobito	112	-12.3644	13.53601	559
+lubjana	1	Ljubljana	3098	46.05108	14.50513	573
+lubjanka	1	Lubyanka	3606	50.65406	30.17013	326
+	1	Łubianka	2583	53.13864	18.48115	298
+lubjankа	1	Lubyanka	3606	50.65406	30.17013	326
+lubjany	1	Lubyany	2811	56.0378	51.40001	328
+lublan	1	Ljubljana	3098	46.05108	14.50513	573
+lublana	1	Ljubljana	3098	46.05108	14.50513	573
+lublewo	1	Lublewo Gdańskie	2581	54.28457	18.50389	305
+lublewo gdanskie	0	Lublewo Gdańskie	2581	54.28457	18.50389	305
+lubliano	1	Ljubljana	3098	46.05108	14.50513	573
+lubliin	1	Lublin	2571	51.25058	22.57009	553
+lublin	0	Lublin	2571	51.25058	22.57009	553
+lublina	1	Lublin	2571	51.25058	22.57009	553
+lublinec	1	Lubliniec	2579	50.66897	18.6844	438
+lublineca	1	Lubliniec	2579	50.66897	18.6844	438
+lublinek	1	Lubliniec	2579	50.66897	18.6844	438
+lubliniec	0	Lubliniec	2579	50.66897	18.6844	438
+lublinitz	1	Lubliniec	2579	50.66897	18.6844	438
+lublino	1	Lublin	2571	51.25058	22.57009	553
+	1	Lyublino	2782	55.67738	37.76005	494
+lublinum	1	Lublin	2571	51.25058	22.57009	553
+lubljana	1	Ljubljana	3098	46.05108	14.50513	573
+lublynec	1	Lubliniec	2579	50.66897	18.6844	438
+lubmin	0	Lubmin	750	54.13509	13.61687	330
+lubna	1	Lubrza	2580	52.30418	15.44317	300
+lubnai	1	Lubny	3595	50.01413	32.99975	465
+lubnevice	1	Lubniewice	2580	52.51638	15.25005	329
+lubni	1	Lubny	3595	50.01413	32.99975	465
+lubniany	0	Łubniany	2586	50.78597	18.0011	321
+lubnice	0	Łubnice	2576	51.16406	18.29069	305
+	0	Łubnice	2575	50.41164	21.15014	251
+lubnie	1	Lubny	3595	50.01413	32.99975	465
+lubniewica	1	Lubniewice	2580	52.51638	15.25005	329
+lubniewice	0	Lubniewice	2580	52.51638	15.25005	329
+lubnjany	1	Łubniany	2586	50.78597	18.0011	321
+lubnjow	0	Lubnjow	753	51.86217	13.95168	420
+lubnjow blota	1	Lubnjow	753	51.86217	13.95168	420
+lubny	0	Lubny	3595	50.01413	32.99975	465
+lubochiny	1	Lyubokhyny	3604	51.47878	24.20743	331
+lubochna	1	Lyubokhna	2798	53.50332	34.38847	372
+lubochnia	0	Lubochnia	2576	51.60794	20.05391	284
+lubohna	1	Lyubokhna	2798	53.50332	34.38847	372
+lubok antu	0	Lubok Antu	2309	1.04186	111.83398	398
+lubok buntar	0	Lubok Buntar	2299	5.14216	100.58971	335
+lubok china	0	Lubok China	2311	2.4536	102.0695	342
+lubok jambi	1	Lubuk Jambi	1316	-0.6517	101.4681	100
+lubok merbau	1	Kampung Lubok Merbau	2299	6.01961	100.72932	354
+lubok sikapang	1	Lubuk Sikaping	1288	0.14411	100.1657	100
+lubombo	0	Lubombo	3855	-15.86698	27.87632	399
+lubombo siding	1	Lubombo	3855	-15.86698	27.87632	399
+lubomeza	1	Lubomierz	2582	51.01278	15.50969	326
+lubomia	0	Lubomia	2579	50.03972	18.3082	358
+lubomierz	0	Lubomierz	2574	49.60854	20.20214	326
+	0	Lubomierz	2582	51.01278	15.50969	326
+lubomino	0	Lubomino	2578	54.06684	20.23956	308
+lubomjezh	1	Lubomierz	2582	51.01278	15.50969	326
+luboml	1	Lyuboml	3604	51.22536	24.03225	401
+lubomo	1	Dolisie	534	-4.19834	12.66664	508
+lubon	0	Luboń	2584	52.34705	16.89267	442
+lubona	1	Luboń	2584	52.34705	16.89267	442
+luboraz	1	Lieberose	753	51.98491	14.29987	322
+lubotice	0	Ľubotice	3174	49.0116	21.27366	357
+lubovna	2	Stará Ľubovňa	3174	49.29859	20.6862	420
+	2	Nová ľubovňa	3174	49.27024	20.68352	348
+lubow	0	Lübow	750	53.85256	11.5244	315
+lubowidz	0	Lubowidz	2572	53.11865	19.84594	330
+lubowla	1	Stará Ľubovňa	3174	49.29859	20.6862	420
+lubowo	0	Łubowo	2585	53.58634	16.39177	312
+	0	Łubowo	2584	52.51168	17.45333	298
+lubranec	1	Lubraniec	2583	52.54178	18.83254	353
+lubraneca	1	Lubraniec	2583	52.54178	18.83254	353
+lubranecas	1	Lubraniec	2583	52.54178	18.83254	353
+lubraniec	0	Lubraniec	2583	52.54178	18.83254	353
+lubrense	2	Massa Lubrense	1461	40.60937	14.37202	401
+lubriano	0	Lubriano	1469	42.63623	12.10876	272
+lubrin	0	Lubrín	947	37.21538	-2.06677	323
+lubrza	0	Lubrza	2580	52.30418	15.44317	300
+	0	Lubrza	2586	50.33631	17.62636	300
+lubsko	0	Lubsko	2580	51.78467	14.97196	418
+lubstorf	0	Lübstorf	750	53.72561	11.41471	320
+lubsza	0	Lubsza	2586	50.91591	17.52173	314
+lubtheen	0	Lübtheen	750	53.30081	11.08269	359
+lubu	0	Lubu	634	23.17233	112.28298	498
+lubu zhen	1	Lubu	634	23.17233	112.28298	498
+lubuagan	0	Lubuagan	2560	17.3548	121.1747	346
+lubue	1	Dibaya-Lubwe	504	-4.15869	19.8619	475
+lubuk	1	Lubbock	3618	33.57786	-101.85517	540
+	2	Tanjung Lubuk	1311	-3.52678	104.75858	100	3.53° S 104.76° E
+	2	Tanjung Lubuk	1311	-3.3599	104.8429	100	3.36° S 104.84° E
+lubuk basung	0	Lubuk Basung	1288	-0.32545	100.06462	100
+lubuk cina	1	Lubok China	2311	2.4536	102.0695	342
+lubuk jambi	0	Lubuk Jambi	1316	-0.6517	101.4681	100
+lubuk pakam	0	Lubuk Pakam	1289	3.5592	98.8733	100
+lubuk sikaping	0	Lubuk Sikaping	1288	0.14411	100.1657	100
+lubukalung	0	Lubukalung	1288	-0.68321	100.31856	100	0.68° S 100.32° E
+	0	Lubukalung	1288	-0.68624	100.28613	100	0.69° S 100.29° E
+lubukbargalung	1	Lubukbergalung	1288	-0.96076	100.40011	100
+lubukbasung	1	Lubuk Basung	1288	-0.32545	100.06462	100
+lubukbergalung	0	Lubukbergalung	1288	-0.96076	100.40011	100
+lubukdjambi	1	Lubuk Jambi	1316	-0.6517	101.4681	100
+lubukgadang	0	Lubukgadang	1288	-1.5251	101.2734	100
+lubuklingau	1	Lubuklinggau	1311	-3.2945	102.8614	537
+lubuklinggao	1	Lubuklinggau	1311	-3.2945	102.8614	537
+lubuklinggau	0	Lubuklinggau	1311	-3.2945	102.8614	537
+lubukpakam 1	1	Lubuk Pakam	1289	3.5592	98.8733	100
+lubumbashi	0	Lubumbashi	486	-11.66089	27.47938	635
+lubumbashi shaary	1	Lubumbashi	486	-11.66089	27.47938	635
+lubumbashy	1	Lubumbashi	486	-11.66089	27.47938	635
+lubumbasi	1	Lubumbashi	486	-11.66089	27.47938	635
+lubumbasis	1	Lubumbashi	486	-11.66089	27.47938	635
+lubushe	1	Lëbushë	3798	42.56306	20.29083	310
+lubuskie	2	Ośno Lubuskie	2580	52.4536	14.87549	357
+lubusz	1	Lebus	753	52.42719	14.53235	354
+lubuምbashi	1	Lubumbashi	486	-11.66089	27.47938	635
+lubwe	0	Lubwe	3850	-11.11654	29.64619	410
+	2	Dibaya-Lubwe	504	-4.15869	19.8619	475
+luby	0	Luby	735	50.25248	12.40595	333
+lubyanka	0	Lubyanka	3606	50.65406	30.17013	326
+lubyany	0	Lubyany	2811	56.0378	51.40001	328
+lubycza krolewska	0	Lubycza Królewska	2571	50.34102	23.51941	326
+lubz	0	Lübz	750	53.46261	12.02917	380
+luc	1	Łódź	2576	51.77058	19.47395	581
+	1	Luc-sur-Mer	1023	49.31452	-0.35499	350
+	1	Lucq-de-Béarn	1015	43.28739	-0.65893	302
+	2	Côte-Saint-Luc	470	45.46536	-73.66585	450
+	2	La Chapelle-Saint-Luc	1018	48.31734	4.03988	417
+	2	Le Luc	1026	43.39453	6.31253	390
+luc ban thuy	1	Liupanshui	616	26.59444	104.83333	612
+luc la primaube	0	Luc-la-Primaube	1027	44.31439	2.53552	372
+luc sur mer	0	Luc-sur-Mer	1023	49.31452	-0.35499	350
+luc villos	1	Lucillos	951	39.9851	-4.61279	269
+luca	1	Lucca	1470	43.84369	10.50447	491
+	1	Luqa	2204	35.85985	14.48895	379
+	1	Gheorghe Doja	2754	46.46667	24.5	345
+	2	Grunuovo-Campomaggiore San Luca	1469	41.27228	13.80684	359
+	2	San Luca	1456	38.14672	16.06625	357
+luca marcelluzzo	2	Fossato Ionico-Fossatello-San Luca Marcelluzzo	1456	38.01065	15.76302	303
+lucaceni	0	Lucăceni	2773	47.74194	22.47819	305
+lucainena de las torres	0	Lucainena de las Torres	947	37.04037	-2.20095	279
+lucajn	1	Luzein	544	46.91957	9.7608	307
+lucala	0	Lucala	97	-9.27268	15.25206	429
+	2	Samba Lucala	97	-8.98994	15.58408	100
+lucama	0	Lucama	3636	35.64544	-78.00971	306
+lucan	0	Lucan	1329	53.35736	-6.44859	418
+	0	Lucan	469	43.18339	-81.39976	341
+lucana	2	Atena Lucana	1461	40.45464	15.55633	304
+lucanai	1	Lučani	2775	43.86083	20.13806	100
+lucanas	0	Lucanas	2511	-14.62232	-74.23344	100
+	1	Lucan	1329	53.35736	-6.44859	418
+lucane	1	Leutschach	145	46.66722	15.46889	273
+lucani	0	Lučani	2775	43.86083	20.13806	100
+lucania	2	Vallo della Lucania	1461	40.22786	15.26635	384
+	2	Genzano di Lucania	1459	40.84589	16.03124	376
+	2	Satriano di Lucania	1459	40.54296	15.64024	323
+	2	Albano di Lucania	1459	40.58614	16.03712	310
+	2	Savoia di Lucania	1459	40.56949	15.55132	274
+lucano	1	Luacano	96	-11.21762	21.64531	100
+	2	Oppido Lucano	1459	40.76174	15.98818	356
+	2	Muro Lucano	1459	40.75379	15.48808	356
+	2	San Giorgio Lucano	1459	40.11132	16.3893	310
+	2	San Severino Lucano	1459	40.02021	16.1386	287
+	2	Oliveto Lucano	1459	40.53554	16.18547	268
+lucany	1	Lučany nad Nisou	741	50.74136	15.22046	322
+lucany nad nisou	0	Lučany nad Nisou	741	50.74136	15.22046	322
+lucap	0	Lucap	2548	16.19038	120.00221	369
+lucapa	0	Lucapa	94	-8.41915	20.74466	504
+lucapon	0	Lucapon	2549	15.6998	119.932	376
+lucar	0	Lúcar	947	37.40035	-2.42496	291
+lucas	0	Lucas	382	-16.33333	-55.93333	444
+	0	Lucas	3618	33.08429	-96.57666	384
+	1	Lucas do Rio Verde	382	-13.07127	-55.91479	497
+	2	Cabo San Lucas	2297	22.89088	-109.91238	531
+	2	Sao Lucas	373	-23.59468	-46.54359	484
+	2	San Lucas	2274	16.61167	-92.71806	367
+	2	San Lucas	2294	18.59114	-100.78467	349
+	2	San Lucas	2559	13.7062	123.2032	336
+	2	San Lucas	2269	18.97806	-99.66056	319	Villa Guerrero
+	2	San Lucas	2286	20.29333	-100.55309	315
+	2	San Lucas Huarirapeo (La Mesa de San Lucas)	2294	19.67861	-100.62389	313
+	2	San Lucas	1222	13.73333	-86.95	312
+	2	San Lucas	2269	19.2589	-99.99802	304	Amanalco
+	2	San Lucas	2390	13.4138	-86.6111	296
+	2	San Lucas	876	-3.73719	-79.26313	100
+lucas amalinalco	2	San Lucas Amalinalco	2269	19.27007	-98.86493	356
+lucas atzala	2	San Lucas Atzala	2272	19.10378	-98.48201	340
+lucas camotlan	2	San Lucas Camotlán	2275	16.94473	-95.71382	345
+lucas del pulque	2	San Lucas del Pulque	2269	19.10139	-100.02806	319
+lucas do rio verde	0	Lucas do Rio Verde	382	-13.07127	-55.91479	497
+lucas el grande	2	San Lucas el Grande	2272	19.30583	-98.47833	393
+lucas el viejo	2	San Lucas el Viejo	2272	18.67724	-97.71824	318
+lucas evangelista	2	San Lucas Evangelista	2288	20.40793	-103.36221	340
+lucas evangelista de pena	1	Villa Vásquez	784	19.7411	-71.4464	407
+lucas gonzalez	0	Lucas González	117	-32.38436	-59.53086	365
+lucas huarirapeo la mesa de san lucas	2	San Lucas Huarirapeo (La Mesa de San Lucas)	2294	19.67861	-100.62389	313
+lucas huitzilhuacan	2	San Lucas Huitzilhuacán	2269	19.58696	-98.88296	337
+lucas ocotepec	2	San Lucas Ocotepec	2269	19.67833	-99.97194	348
+lucas ojitlan	2	San Lucas Ojitlán	2275	18.05767	-96.39825	380
+lucas pio	2	San Lucas Pío	2294	19.79361	-100.92472	349
+lucas pueblo nuevo de colan	2	San Lucas ( Pueblo Nuevo de Colan)	2499	-4.90874	-81.05686	399
+lucas quiavini	2	San Lucas Quiaviní	2275	16.8952	-96.46856	324
+lucas sacatepequez	2	San Lucas Sacatepéquez	1149	14.61075	-90.65681	432
+lucas tecopilco	2	San Lucas Tecopilco	2282	19.48626	-98.25605	342
+lucas texcaltitlan	2	San Lucas Texcaltitlán	2269	19.2983	-100.16988	316
+lucas tlacochcalco	2	San Lucas Tlacochcalco	2282	19.34261	-98.14641	336
+lucas toliman	2	San Lucas Tolimán	1150	14.59471	-91.14659	416
+lucas totolmaloya	2	San Lucas Totolmaloya	2269	20.16333	-99.89722	358
+lucas valley marinwood	0	Lucas Valley-Marinwood	3656	38.04011	-122.5755	379
+lucas valley marinwood cdp	1	Lucas Valley-Marinwood	3656	38.04011	-122.5755	379
+lucas zoquiapam	2	San Lucas Zoquiápam	2275	18.13639	-96.9051	259
+lucaseuca	0	Lucăşeuca	1921	47.33691	28.75974	307
+lucass crossroads	1	Lucama	3636	35.64544	-78.00971	306
+lucasville	0	Lucasville	3627	38.87952	-82.99684	344
+lucatan	1	Lukatan	2556	7.0096	126.42118	341
+lucavat	1	Lukavtsi	3609	48.20224	25.41234	342
+lucay	1	Luçay-le-Mâle	1019	47.12996	1.44173	324
+lucay le male	0	Luçay-le-Mâle	1019	47.12996	1.44173	324
+lucaya	0	Lucaya	397	26.53333	-78.66667	467
+lucban	0	Lucban	2557	14.11356	121.55574	449
+	0	Lucban	2555	18.33644	121.43082	341
+lucca	0	Lucca	1470	43.84369	10.50447	491
+	2	Bagni di Lucca	1470	44.00513	10.5531	349
+lucca sicula	0	Lucca Sicula	1458	37.57783	13.30579	328
+luccana	1	Luzzana	1466	45.7153	9.88105	289
+luccavia	1	Luckau	753	51.85245	13.70735	402
+lucciana	0	Lucciana	1017	42.54609	9.41865	357
+luce	0	Lucé	1019	48.43689	1.46359	425
+	0	Luče	3092	46.35496	14.7476	263
+	2	Sainte-Luce	2145	14.46848	-60.92138	396
+	2	Le Grand-Lucé	1021	47.86523	0.4688	331
+	2	Santa Luce	1470	43.47143	10.56269	261
+luce sur loire	2	Sainte-Luce-sur-Loire	1021	47.25508	-1.48269	412
+lucea	0	Lucea	1489	18.45095	-78.17356	387
+luceau	0	Luceau	1021	47.71146	0.39701	305
+lucedale	0	Lucedale	3635	30.92519	-88.59002	348
+lucegorsk	1	Luchegorsk	2852	46.4446	134.29342	434
+lucelia	0	Lucélia	373	-21.72028	-51.01889	430
+lucemburk	1	Luxembourg	1818	49.60982	6.13268	518
+lucena	0	Lucena	2557	13.93139	121.61722	536
+	0	Lucena	947	37.40881	-4.48522	463
+	0	Lucena	359	-6.90028	-34.86889	412
+	0	Lucena	2547	10.8794	122.5967	349
+	2	Porto Lucena	380	-27.85611	-55.01639	364
+	2	Presidente Lucena	380	-29.51944	-51.17806	349
+lucena city	1	Lucena	2557	13.93139	121.61722	536
+lucena de jalon	0	Lucena de Jalón	956	41.55301	-1.31305	243
+lucena del cid	0	Lucena del Cid	949	40.13333	-0.28333	319
+lucena del puerto	0	Lucena del Puerto	947	37.30396	-6.72926	353
+lucena lakanbalen	1	Lucena	2557	13.93139	121.61722	536
+lucenay	0	Lucenay	1020	45.91274	4.70287	317
+	1	Lucenay-lès-Aix	1025	46.70274	3.48308	303
+lucenay les aix	0	Lucenay-lès-Aix	1025	46.70274	3.48308	303
+lucenec	0	Lučenec	3176	48.33249	19.66708	440
+luceni	0	Luceni	956	41.82857	-1.23889	302
+lucens	0	Lucens	549	46.70854	6.83931	334
+lucento	0	Lucento	1467	45.10588	7.65563	410
+lucentum	1	Alicante	949	38.34517	-0.48149	554
+luceoria	1	Lutsk	3604	50.75784	25.35024	533
+lucera	0	Lucera	1460	41.5055	15.3391	451
+luceram	0	Lucéram	1026	43.88293	7.35988	304
+lucerames	1	Lucéram	1026	43.88293	7.35988	304
+lucerat	1	Lutzerath	749	50.12695	7.0074	317
+lucern	1	Luzern	548	47.05048	8.30635	491
+	1	Lucerne	3656	39.09017	-122.79638	349	Lake County
+lucerna	0	Lucerna	1225	14.55817	-88.9345	378
+	1	Luzern	548	47.05048	8.30635	491
+lucerne	0	Lucerne	3656	36.38078	-119.6643	354	Kings County
+	0	Lucerne	3656	39.09017	-122.79638	349	Lake County
+	1	Luzern	548	47.05048	8.30635	491
+	2	Lake Lucerne	3621	25.96509	-80.24144	396
+lucerne valley	0	Lucerne Valley	3656	34.44389	-116.96781	376
+lucerni	1	Luzern	548	47.05048	8.30635	491
+lucerno	1	Luzern	548	47.05048	8.30635	491
+lucero	0	Lucero	963	40.40229	-3.75035	427
+	0	Lucero	2548	16.4051	119.9124	348
+	0	Lucero	2547	11.4542	122.46431	334
+	1	El Lucero	2292	25.8794	-103.40199	342
+	2	Alto Lucero	2271	20.95361	-97.44194	418	Tuxpan
+	2	Alto Lucero	2271	19.62442	-96.73409	367	Alto Lucero de Gutiérrez Barrios
+luces en el mar	1	Colonia Luces en el Mar	2270	16.92222	-100.01735	308
+luceville	0	Luceville	470	48.54498	-68.39658	305
+luch	2	Krasnyy Luch	2785	57.06676	30.09032	316
+lucha	2	La Lucha	2281	18.18139	-93.32265	330
+lucha social	2	Colonia Ecológica Asociación de Lucha Social (Lucha Social)	2294	19.68833	-100.60917	313
+lucha social lucha social	2	Colonia Ecológica Asociación de Lucha Social (Lucha Social)	2294	19.68833	-100.60917	313
+luchana	0	Luchana	2285	25.79045	-103.19401	347
+luchanas	1	Luchana	2285	25.79045	-103.19401	347
+luchani	1	Lučani	2775	43.86083	20.13806	100
+luchchana	1	Lucciana	1017	42.54609	9.41865	357
+luche	1	Luché-Pringé	1021	47.70326	0.07549	321
+	1	Luče	3092	46.35496	14.7476	263
+luche pringe	0	Luché-Pringé	1021	47.70326	0.07549	321
+luchegorsk	0	Luchegorsk	2852	46.4446	134.29342	434
+luchen	1	Luhua	620	36.33139	113.22444	100
+luchenec	1	Lučenec	3176	48.33249	19.66708	440
+lucheng	0	Lucheng	617	31.23357	117.28057	495
+	0	Lucheng	615	31.76324	120.04588	100
+	1	Luhua	620	36.33139	113.22444	100
+	1	Wenquan	633	22.32528	110.25556	100
+lucheng jiedao	1	Lucheng	615	31.76324	120.04588	100
+lucheng qu	1	Wuma	629	28.01731	120.66595	100
+lucheng shi	1	Luhua	620	36.33139	113.22444	100
+luchengzhen	1	Chuxiong	610	25.03639	101.54556	574
+luchente	1	Llutxent	949	38.93333	-0.35	340
+luchenya	1	Luchenza	2265	-16.00693	35.30947	415
+luchenza	0	Luchenza	2265	-16.00693	35.30947	415
+luchera	1	Lucera	1460	41.5055	15.3391	451
+luchianum	1	Lugnano in Teverina	1475	42.57592	12.33336	300
+luchingu	0	Luchingu	3585	-10.9	39.33333	440
+luchiste	1	Luchyste	3586	44.73646	34.40063	308
+luchistoe	1	Luchyste	3586	44.73646	34.40063	308
+luchki	0	Luchki	2852	44.28587	132.26061	306
+	1	Lúčky	3178	49.12944	19.40228	322
+luchko	1	Lučko	1245	45.76162	15.88028	348
+luchky	2	Velyki Luchky	3599	48.41706	22.57257	398
+luchon	1	Bagnères-de-Luchon	1027	42.79079	0.59341	353
+luchovicy	1	Lukhovitsy	2788	54.97661	39.0444	451	54.98° N 39.04° E
+luchow	0	Lüchow	754	52.96743	11.15804	399
+	1	Hefei	617	31.86389	117.28083	698
+	1	Luzhou	614	28.8903	105.42575	600
+	1	Lauchhammer	753	51.48813	13.76623	428
+luchow wendland	1	Lüchow	754	52.96743	11.15804	399
+luchowfu	1	Hefei	617	31.86389	117.28083	698
+luchowicy	1	Lukhovitsy	2788	54.97661	39.0444	451	54.98° N 39.04° E
+luchowizy	1	Lukhovitsy	2788	54.97661	39.0444	451	54.98° N 39.04° E
+luchsingen	0	Luchsingen	561	46.9664	9.03715	305
+luchsingen haetzingen	1	Luchsingen	561	46.9664	9.03715	305
+luchsingen hatzingen	1	Luchsingen	561	46.9664	9.03715	305
+luchuan	1	Wenquan	633	22.32528	110.25556	100
+luchun	1	Daxing	610	22.96916	102.40611	100	Honghe Hanizu Yizu Zizhizhou
+luchwan	1	Wenquan	633	22.32528	110.25556	100
+luchwan hsien	1	Wenquan	633	22.32528	110.25556	100
+luchyste	0	Luchyste	3586	44.73646	34.40063	308
+luchzhou	1	Luzhou	614	28.8903	105.42575	600
+lucia	1	Branson	3634	36.64367	-93.21851	406
+	1	Lucija	3059	45.50526	13.6024	378
+	2	Santa Lucía	952	27.91174	-15.54071	486
+	2	Santa Lucía	122	-31.54055	-68.49794	480
+	2	Santa Lucía	3678	-34.45333	-56.39056	422
+	2	Santa Lucía	661	10.3242	-74.96017	420
+	2	Santa Lucía	115	-28.98984	-59.10076	415
+	2	Santa Lucía	880	-2.18333	-80	410	Guayaquil
+	2	Santa Lucia	2549	15.36806	120.48643	394	Province of Tarlac
+	2	Santa Lúcia	373	-21.685	-48.08417	385
+	2	Santa Lucia	1469	41.9824	12.65625	385
+	2	Santa Lucía	2504	-15.69758	-70.60712	364
+	2	Santa Lucia	2557	14.0349	121.4312	363
+	2	Santa Lucia	2549	15.48184	120.77456	361	Province of Nueva Ecija
+	2	Santa Lucia	1470	43.88296	10.70307	360
+	2	Santa Lucía	2269	19.74799	-98.98117	356	Zumpango
+	2	Santa Lúcia	376	-25.40694	-53.56583	356
+	2	Santa Lucia	2549	15.2097	121.0061	344	Province of Bulacan
+	2	Santa Lucia	2548	17.1175	120.45306	343
+	2	Santa Lucía	1221	14.11568	-87.11368	336
+	2	Santa Lucía	2399	12.53262	-85.71074	327
+	2	José Guadalupe Aguilera (Santa Lucía)	2292	24.4542	-104.70888	324
+	2	Santa Lucía	2269	19.02834	-99.38803	323	Ocuilan
+	2	Santa Lucía	2275	16.1886	-96.61404	321
+	2	Saint Lucia	3847	-28.37622	32.41181	312
+	2	Santa Lucía	1225	14.41667	-89.2	309
+	2	Veinte de Noviembre (Santa Lucía)	2285	25.78923	-103.15127	304
+	2	Villa Santa Lucia	1469	41.51217	13.76929	300
+	2	Motta Santa Lucia	1456	39.09122	16.29313	285
+	2	Santa Lucia	1461	41.30409	14.07937	277
+	2	Colle Santa Lucia	1462	46.44852	12.01399	263
+	2	Santa Lucía	2511	-14.97821	-74.52378	232
+	2	Santa Lucía	689	21.02921	-75.9935	100
+	2	Santa Lucía	3728	10.30494	-66.65998	100
+	2	Santa Lucía	3712	8.10155	-69.77752	100
+	2	Santa Lucía	880	-1.7158	-79.98586	100
+	2	Santa Lucía	2483	8.23199	-81.82611	100
+lucia cosamaloapan	2	Santa Lucía Cosamaloapan	2272	18.88361	-98.35194	321
+lucia cotzumalguapa	2	Santa Lucía Cotzumalguapa	1151	14.33505	-91.02339	505
+lucia degli abruzzi	2	Villa Santa Lucia degli Abruzzi	1471	42.33286	13.77792	223
+lucia del mela	2	Santa Lucia del Mela	1458	38.14408	15.28055	361
+lucia di moriani	2	Santa-Lucia-di-Moriani	1017	42.38212	9.52242	304
+lucia di piave	2	Santa Lucia di Piave	1462	45.86159	12.2939	393
+lucia di serino	2	Santa Lucia di Serino	1461	40.87042	14.87594	315
+lucia la reforma	2	Santa Lucia La Reforma	1146	15.12819	-91.23619	315
+lucia milpas altas	2	Santa Lucía Milpas Altas	1149	14.57655	-90.67632	409
+lucia ocotlan	2	Santa Lucía Ocotlán	2275	16.73761	-96.67878	355
+lucia potrerillo	2	Santa Lucía Potrerillo	2271	18.96917	-97.02417	321
+lucia teotepec	2	Santa Lucía Teotepec	2275	16.14256	-97.20872	327
+lucia utatlan	2	Santa Lucía Utatlán	1150	14.77135	-91.267	312
+luciana	1	Lucciana	1017	42.54609	9.41865	357
+lucianopolis	0	Lucianópolis	373	-22.43111	-49.5225	338
+luciara	0	Luciara	382	-11.22163	-50.66722	100
+lucido	2	San Lucido	1456	39.31012	16.05317	362
+lucie	2	Port Saint Lucie	3621	27.29393	-80.35033	522
+lucien	2	Saint-Lucien	470	45.87449	-72.26907	320
+lucieni	0	Lucieni	2747	44.85	25.43333	380
+lucignano	0	Lucignano	1470	43.27259	11.74599	325
+lucija	0	Lucija	3059	45.50526	13.6024	378
+	2	Santa Luċija	2179	35.86278	14.5075	317
+lucilinburhuc	1	Luxembourg	1818	49.60982	6.13268	518
+lucillos	0	Lucillos	951	39.9851	-4.61279	269
+lucina	0	Lučina	742	49.72082	18.44776	308
+lucinasco	0	Lucinasco	1465	43.96602	7.96005	229
+lucinges	0	Lucinges	1020	46.19181	6.31511	313
+luciniacum	1	Lucenay-lès-Aix	1025	46.70274	3.48308	303
+lucino	0	Lucino	1466	45.7835	9.0434	339
+	2	Montano Lucino	1466	45.78378	9.04244	363
+lucino rodano	0	Lucino-Rodano	1466	45.47607	9.35315	332
+lucio	2	Rafael Lucio	2271	19.59308	-96.99023	361
+	2	Castel di Lucio	1458	37.88698	14.31116	311
+lucio blanco los gavilanes	0	Lucio Blanco (Los Gavilanes)	2286	21.11528	-101.55111	309
+lucioria	1	Lutsk	3604	50.75784	25.35024	533
+lucira	0	Lucira	108	-13.8655	12.52481	100
+lucira grande	1	Lucira	108	-13.8655	12.52481	100
+luciras grande	1	Lucira	108	-13.8655	12.52481	100
+lucito	0	Lucito	1473	41.73193	14.68723	285
+luciu	0	Luciu	2738	44.96667	27.08333	347
+	0	Luciu	2768	44.74722	27.7276	318
+luciul	1	Luciu	2738	44.96667	27.08333	347
+	1	Luciu	2768	44.74722	27.7276	318
+luck	0	Luck	3647	45.57607	-92.4827	303
+	1	Lutsk	3604	50.75784	25.35024	533
+	1	Łucka	2571	51.43646	22.63578	323
+lucka	0	Lucka	744	51.09727	12.33336	366
+	0	Łucka	2571	51.43646	22.63578	323
+luckas	1	Lutsk	3604	50.75784	25.35024	533
+luckau	0	Luckau	753	51.85245	13.70735	402
+lucke	2	Xalacapan de Lucke	2272	19.90403	-97.59047	364
+luckeesarai	0	Luckeesarai	1376	25.1765	86.0947	500
+luckenwalde	0	Luckenwalde	753	52.09029	13.16772	433
+luckenwalden	1	Großrückerswalde	745	50.63333	13.11667	360
+luckesserai	1	Luckeesarai	1376	25.1765	86.0947	500
+luckey	0	Luckey	3627	41.45061	-83.48743	303
+luckhoff	0	Luckhoff	3844	-29.75023	24.78794	365
+lucki	1	Lúčky	3178	49.12944	19.40228	322
+luckington	0	Luckington	1038	51.55444	-2.24222	281
+lucklemberg	2	Rombergpark-Lücklemberg	751	51.46264	7.47002	377
+lucknitz	1	Łęknica	2580	51.54148	14.73584	341
+lucknow	0	Lucknow	1366	26.83928	80.92313	639
+	0	Lucknow	156	-37.81667	147.65	309
+	0	Lucknow	469	43.96054	-81.51284	307
+	1	Dunn	3636	35.30627	-78.6089	399
+lucknow city	1	Lucknow	1366	26.83928	80.92313	639
+lucko	0	Lučko	1245	45.76162	15.88028	348
+	1	Lutsk	3604	50.75784	25.35024	533
+lucky	0	Lúčky	3178	49.12944	19.40228	322
+lucky hills	0	Lucky Hills	2950	1.32556	103.95278	356
+lucma	0	Lucma	2500	-7.64064	-78.55134	282
+	0	Lucma	2503	-13.05269	-72.93705	261
+	0	Lucma	2494	-8.91941	-77.41099	219
+	2	San Luis de Lucma	2496	-6.29418	-78.60357	100
+lucman	1	Lutzmannsburg	146	47.46373	16.63665	278
+lucmannsburg	1	Lutzmannsburg	146	47.46373	16.63665	278
+lucmansburg	1	Lutzmannsburg	146	47.46373	16.63665	278
+lucmapampa	0	Lucmapampa	2496	-6.94142	-78.09168	235
+lucmayan	1	Locmayan	2547	10.4726	122.519	331
+luco de marsi	1	Luco dei Marsi	1471	41.95925	13.47349	375
+luco dei marsi	0	Luco dei Marsi	1471	41.95925	13.47349	375
+luco mugello	0	Luco Mugello	1470	44.00032	11.39611	315
+luco ne marsi	1	Luco dei Marsi	1471	41.95925	13.47349	375
+lucoli	0	Lucoli	1471	42.29093	13.33799	298
+lucon	0	Luçon	1021	46.45493	-1.16629	401
+lucova	1	Lukovë	70	39.99222	19.91389	100
+lucovita	1	Lukovytsya	3609	48.20249	26.07742	315
+lucq	1	Lucq-de-Béarn	1015	43.28739	-0.65893	302
+lucq de bearn	0	Lucq-de-Béarn	1015	43.28739	-0.65893	302
+lucques	1	Lucca	1470	43.84369	10.50447	491
+lucre	0	Lucre	2510	-13.94969	-73.22638	211
+	0	Lucre	2503	-13.63556	-71.7375	100
+lucrecia	0	Lucrécia	364	-6.12	-37.81556	354
+lucrezia	0	Lucrezia	1472	43.7731	12.93995	379
+lucroja	1	Locroja	2513	-12.74031	-74.4418	100
+lucronium	1	Logroño	961	42.46615	-2.45115	518
+lucs	2	Les Trois-Lucs	1026	43.31371	5.46248	341
+lucs sur boulogne	2	Les Lucs-sur-Boulogne	1021	46.84414	-1.49392	346
+lucsamburg	1	Luxembourg	1818	49.60982	6.13268	518
+lucsar	1	Luxor	916	25.69893	32.6421	563
+lucsemburg	1	Luxembourg	1818	49.60982	6.13268	518
+lucski	1	Lúčky	3178	49.12944	19.40228	322
+lucson	1	Tucson	3655	32.22174	-110.92648	573
+lucsuhin	0	Lucsuhin	2557	13.88186	120.64131	363
+luctor	1	Lakhtar	1378	22.85683	71.78844	416
+lucugnano	0	Lucugnano	1460	39.9349	18.32174	325
+lucunga	0	Lucunga	101	-7.56844	15.27539	100
+lucusse	0	Lucusse	96	-12.52457	20.81903	100
+lucy	2	Pen Lucy	3626	39.33974	-76.60498	314
+lucyn	1	Ludza	1828	56.53373	27.72155	387
+luczany	1	Giżycko	2578	54.03811	21.76441	448
+lud	1	Lod	1333	31.95257	34.89167	497
+	1	Lüderitz	2331	-26.64807	15.15383	418
+luda	1	Dalian	631	38.91222	121.60222	687
+ludas	1	Luduş	2754	46.48333	24.1	423
+	1	Ludași	2749	46.61962	26.57926	302
+ludasi	0	Ludași	2749	46.61962	26.57926	302
+ludbreg	0	Ludbreg	1255	46.25194	16.61472	354
+ludd	1	Lod	1333	31.95257	34.89167	497
+luddenden foot	0	Luddenden Foot	1038	53.71873	-1.94582	334
+luddenham	0	Luddenham	155	-33.8785	150.68863	295
+lude	2	Le Lude	1021	47.64648	0.15664	365
+ludeak	1	Loudéac	1022	48.1776	-2.7558	402
+luden	1	Loudun	1015	47.00788	0.08296	393
+ludenberg	0	Ludenberg	751	51.25669	6.86507	360
+ludenscheid	0	Lüdenscheid	751	51.21977	7.6273	490
+luder	0	Lüder	754	52.80878	10.66609	311
+luderitz	0	Lüderitz	2331	-26.64807	15.15383	418
+	0	Lüderitz	752	52.50912	11.74301	308
+luderitzort	1	Lüderitz	2331	-26.64807	15.15383	418
+luderode	2	Weißenborn-Lüderode	744	51.5319	10.41889	318
+ludersdorf	0	Lüdersdorf	750	53.8683	11.74889	368
+ludersfeld	0	Lüdersfeld	754	52.35993	9.25422	304
+ludesch	0	Ludesch	150	47.2	9.78306	358
+ludesti	0	Ludeşti	2747	44.86667	25.23333	370
+ludgero	2	São Ludgero	374	-28.32583	-49.17667	413
+ludgerovice	0	Ludgeřovice	742	49.89042	18.24008	370
+ludgershall	0	Ludgershall	1038	51.25558	-1.6222	365
+ludgerstal	1	Ludgeřovice	742	49.89042	18.24008	370
+ludhiana	0	Ludhiana	1383	30.91204	75.85379	621
+ludhijana	1	Ludhiana	1383	30.91204	75.85379	621
+ludian	1	Wenping	610	27.19306	103.5273	100
+ludiente	0	Ludiente	949	40.08333	-0.36667	232
+ludijana	1	Ludhiana	1383	30.91204	75.85379	621
+ludina	2	Velika Ludina	1251	45.60657	16.58881	285
+ludince	2	Veľké Ludince	3179	47.96271	18.5114	317
+luding	1	Luqiao	614	29.93246	102.23163	100
+luding xian	1	Luqiao	614	29.93246	102.23163	100
+ludinghausen	0	Lüdinghausen	751	51.7683	7.44379	438
+ludington	0	Ludington	3644	43.95528	-86.45258	391
+luditz	1	Žlutice	735	50.09192	13.16297	334
+ludjon	1	Loudun	1015	47.00788	0.08296	393
+ludkhiana	1	Ludhiana	1383	30.91204	75.85379	621
+ludkhijana	1	Ludhiana	1383	30.91204	75.85379	621
+ludlams beach	1	Sea Isle City	3637	39.15345	-74.69294	332
+ludlou	1	Ludlow	1038	52.37431	-2.71311	402
+ludlow	0	Ludlow	3642	42.16009	-72.47592	435
+	0	Ludlow	1038	52.37431	-2.71311	402
+	0	Ludlow	3845	-24.66921	31.27929	376
+	0	Ludlow	3624	39.09256	-84.54744	366
+	0	Ludlow	3639	39.97206	-75.14629	302
+	1	Yellow Springs	3627	39.80645	-83.88687	358
+	2	Port Ludlow	3663	47.92537	-122.68349	342
+ludmannsdorf	0	Ludmannsdorf	147	46.54139	14.13425	229
+ludmilla	0	Ludmilla	153	-12.42032	130.85506	294
+ludon	1	Ludon-Médoc	1015	44.98218	-0.60386	356
+ludon de medoc	1	Ludon-Médoc	1015	44.98218	-0.60386	356
+ludon medoc	0	Ludon-Médoc	1015	44.98218	-0.60386	356
+ludos	0	Ludoş	2758	45.91667	23.9	290
+	1	Luduş	2754	46.48333	24.1	423
+ludosu mare	1	Ludoş	2758	45.91667	23.9	290
+ludovica	1	Ludvika	2941	60.14959	15.18776	418
+ludovici portus rhenanus	1	Ludwigshafen am Rhein	749	49.48121	8.44641	521
+ludoviciburgum	1	Ludwigsburg	748	48.89731	9.19161	494
+ludovicopolis	1	Louisville	3624	38.25424	-85.75941	580
+ludovisi	0	Ludovisi	1469	41.9078	12.49103	289
+	1	Ludowici	3632	31.70799	-81.74234	332
+ludowici	0	Ludowici	3632	31.70799	-81.74234	332
+ludres	0	Ludres	1018	48.62032	6.16747	384
+ludriano	0	Ludriano	1466	45.44846	9.93276	307
+ludrin	1	Lodrino	556	46.30016	8.97986	319
+ludsen	1	Ludza	1828	56.53373	27.72155	387
+ludus	0	Luduş	2754	46.48333	24.1	423
+ludvigsburg	1	Ludwigsburg	748	48.89731	9.19161	494
+ludvigsfelde	1	Ludwigsfelde	753	52.30322	13.25405	438
+ludvigskhafen	1	Ludwigshafen am Rhein	749	49.48121	8.44641	521
+ludvigskhafen na rajni	1	Ludwigshafen am Rhein	749	49.48121	8.44641	521
+ludvigslust	1	Ludwigslust	750	53.32451	11.49714	408
+ludvigsluste	1	Ludwigslust	750	53.32451	11.49714	408
+ludvigsshtat	1	Ludwigsstadt	747	50.48605	11.38734	358
+ludvika	0	Ludvika	2941	60.14959	15.18776	418
+ludviki	1	Ludvika	2941	60.14959	15.18776	418
+ludviqsburq	1	Ludwigsburg	748	48.89731	9.19161	494
+ludviqshafen	1	Ludwigshafen am Rhein	749	49.48121	8.44641	521
+ludweiler	1	Ludweiler-Warndt	758	49.22074	6.81195	377
+ludweiler warndt	0	Ludweiler-Warndt	758	49.22074	6.81195	377
+ludwichshafe	1	Ludwigshafen am Rhein	749	49.48121	8.44641	521
+ludwigsbourg	1	Ludwigsburg	748	48.89731	9.19161	494
+ludwigsburg	0	Ludwigsburg	748	48.89731	9.19161	494
+ludwigsburgo	1	Ludwigsburg	748	48.89731	9.19161	494
+ludwigsdorf	1	Padina	2776	45.11988	20.7286	380
+	1	Ludwikowice Kłodzkie	2582	50.62464	16.46052	341
+ludwigsfelde	0	Ludwigsfelde	753	52.30322	13.25405	438
+ludwigshafen	1	Ludwigshafen am Rhein	749	49.48121	8.44641	521
+	2	Bodman-Ludwigshafen	748	47.81817	9.0554	363
+ludwigshafen am rhein	0	Ludwigshafen am Rhein	749	49.48121	8.44641	521
+ludwigshafen sul reno	1	Ludwigshafen am Rhein	749	49.48121	8.44641	521
+ludwigslust	0	Ludwigslust	750	53.32451	11.49714	408
+ludwigsort	1	Ladushkin	2795	54.57025	20.17099	360
+ludwigsruh	1	Lubiszyn	2580	52.78075	14.94793	291
+ludwigsstadt	0	Ludwigsstadt	747	50.48605	11.38734	358
+ludwigstadt	1	Ludwigsstadt	747	50.48605	11.38734	358
+ludwikow	1	Ludwikowice Kłodzkie	2582	50.62464	16.46052	341
+ludwikowice klodzkie	0	Ludwikowice Kłodzkie	2582	50.62464	16.46052	341
+ludwikowo	1	Ludwikowice Kłodzkie	2582	50.62464	16.46052	341
+ludwin	0	Ludwin	2571	51.34605	22.90581	370
+ludwipol	1	Sosnove	3602	50.82379	26.99845	329
+ludz	1	Łódź	2576	51.77058	19.47395	581
+ludza	0	Ludza	1828	56.53373	27.72155	387
+ludze	1	Ludza	1828	56.53373	27.72155	387
+ludzha	1	Banite	272	41.61667	25.01667	311
+ludzha ali	1	Pavel Banya	295	42.6	25.2	351
+ludzha koy	1	Pavel Banya	295	42.6	25.2	351
+ludzhene	1	Anton	273	42.73501	24.25958	323
+ludzhou	1	Luzhou	614	28.8903	105.42575	600
+ludzimierz	1	Ludźmierz	2574	49.46656	19.9825	338
+ludzmierz	0	Ludźmierz	2574	49.46656	19.9825	338
+ludzou	1	Luzhou	614	28.8903	105.42575	600
+lue	1	Lučenec	3176	48.33249	19.66708	440
+	1	Luhe-Wildenau	747	49.58367	12.14921	355
+	1	Loué	1021	47.99545	-0.15372	334
+lue amnat	0	Lue Amnat	3386	15.69476	104.64846	100
+lueam	2	Ban Lueam	3347	15.60916	102.12928	100
+luebars	0	Lübars	755	52.61591	13.3535	341
+luebbecke	0	Lübbecke	751	52.30699	8.61423	443
+luebben	1	Lubin	753	51.93814	13.88826	417
+luebbenau	1	Lubnjow	753	51.86217	13.95168	420
+luebbenau lubnjow	1	Lubnjow	753	51.86217	13.95168	420
+luebbenau spreewald	1	Lubnjow	753	51.86217	13.95168	420
+luebeca	1	Lübeck	756	53.86893	10.68729	533
+luebeck	0	Lübeck	756	53.86893	10.68729	533
+luebeck travemuende	1	Travemünde	756	53.96304	10.8709	384
+lueben	1	Lubin	2582	51.40089	16.20149	489
+luebiana	1	Ljubljana	3098	46.05108	14.50513	573
+luebin	1	Lubin	2582	51.40089	16.20149	489
+lueblaen	1	Ljubljana	3098	46.05108	14.50513	573
+lueblana	1	Ljubljana	3098	46.05108	14.50513	573
+lueblin	1	Lublin	2571	51.25058	22.57009	553
+luebo	0	Luebo	484	-5.35218	21.42192	466
+luebow	0	Lübow	750	53.85256	11.5244	315
+luebstorf	0	Lübstorf	750	53.72561	11.41471	320
+luebtheen	0	Lübtheen	750	53.30081	11.08269	359
+luebz	0	Lübz	750	53.46261	12.02917	380
+luechow	0	Lüchow	754	52.96743	11.15804	399
+lueda	1	Dalian	631	38.91222	121.60222	687
+luedenscheid	0	Lüdenscheid	751	51.21977	7.6273	490
+lueder	1	Lüder	754	52.80878	10.66609	311
+luederitz	0	Lüderitz	752	52.50912	11.74301	308
+	1	Lüderitz	2331	-26.64807	15.15383	418
+luedersdorf	0	Lüdersdorf	750	53.8683	11.74889	368
+luedinghausen	0	Lüdinghausen	751	51.7683	7.44379	438
+luedviqsburq	1	Ludwigsburg	748	48.89731	9.19161	494
+luedviqshafen	1	Ludwigshafen am Rhein	749	49.48121	8.44641	521
+lueeyang chengguanzhen	0	Lüeyang Chengguanzhen	621	33.33205	106.15496	483
+luefeng	0	Lüfeng	624	29.85834	105.97306	453
+luegan	1	Lugano	556	46.01008	8.96004	480
+luegde	0	Lügde	751	51.95828	9.24706	405
+lueh yang	1	Lüeyang Chengguanzhen	621	33.33205	106.15496	483
+lueh yang hsien	1	Lüeyang Chengguanzhen	621	33.33205	106.15496	483
+luehna	1	Luena	96	-11.78333	19.91667	544
+luehoa	1	Luéhouan	566	6.29916	-6.77104	417
+luehouan	0	Luéhouan	566	6.29916	-6.77104	417
+luek	2	Ao Luek	3320	8.37803	98.72117	398
+lueksemburg	1	Luxembourg	1818	49.60982	6.13268	518
+lueksemburq	1	Luxembourg	1818	49.60982	6.13268	518
+luel	1	Carlisle	1038	54.8951	-2.9382	489
+lueleburgaz	0	Lüleburgaz	3509	41.40173	27.35746	496
+lueliang	0	Lüliang	620	37.5192	111.14436	652
+luelmo	0	Luelmo	959	41.4403	-6.13338	237
+luemborg	1	Lüneburg	754	53.25122	10.41548	485
+luena	0	Luena	96	-11.78333	19.91667	544
+luene	1	Luena	96	-11.78333	19.91667	544
+lueneburg	0	Lüneburg	754	53.25122	10.41548	485
+luenen	0	Lünen	751	51.61634	7.52872	496
+lueng putu	0	Lueng Putu	1290	5.2571	96.0565	100
+luenga	2	Tabanera la Luenga	959	41.09647	-4.23937	193
+luengue	0	Luengue	95	-16.70193	20.25794	100
+luenkhusen	1	Lüdinghausen	751	51.7683	7.44379	438
+luenne	0	Lünne	754	52.42958	7.42653	327
+luenoufla	0	Luénoufla	566	7.07236	-6.24125	441
+luensche	1	Lüdenscheid	751	51.21977	7.6273	490
+lueoan	1	Luéhouan	566	6.29916	-6.77104	417
+lueohan	1	Luéhouan	566	6.29916	-6.77104	417
+luesen	1	Luson - Luesen	1468	46.74623	11.76098	317
+lueshun	0	Lüshun	631	38.8	121.26667	492
+lueshunkou	1	Lüshun	631	38.8	121.26667	492
+luesia	0	Luesia	956	42.36974	-1.02421	258
+luesma	0	Luesma	956	41.16583	-1.14575	171
+luessemburgh	1	Luxembourg	1818	49.60982	6.13268	518
+lueta	0	Lueta	2748	46.26667	25.48333	354
+	1	Dalian	631	38.91222	121.60222	687
+luetgendortmund	0	Lütgendortmund	751	51.49885	7.34806	436
+luetisburg	1	Lütisburg	541	47.39451	9.08312	317
+luetisburg dorf	1	Lütisburg	541	47.39451	9.08312	317
+luetjenburg	0	Lütjenburg	756	54.29188	10.58945	377
+luetjensee	1	Lütjensee	756	53.64625	10.36456	349
+luetterbach	1	Lutterbach	1018	47.75976	7.28032	379
+luettich	1	Liège	256	50.63373	5.56749	529
+luetzelbach	0	Lützelbach	746	49.74233	8.76687	387
+luetzelflueh	1	Lützelflüh	540	47.00757	7.69165	361
+luetzelflueh goldbach	1	Lützelflüh	540	47.00757	7.69165	361
+luetzelhausen	1	Lutzelhouse	1018	48.52114	7.287	322
+luetzen	0	Lützen	752	51.25671	12.14164	357
+luetzow	0	Lützow	750	53.65345	11.17582	321
+lueu	2	Ponhea Lueu	1613	11.65577	104.86684	100
+lueyang	1	Lüeyang Chengguanzhen	621	33.33205	106.15496	483
+lueyang chengguanzhen	0	Lüeyang Chengguanzhen	621	33.33205	106.15496	483
+luezerna	1	Luzern	548	47.05048	8.30635	491
+lufburou	1	Loughborough	1038	52.76667	-1.2	481
+lufeng	0	Lüfeng	624	29.85834	105.97306	453
+	0	Lufeng	623	27.90944	110.58583	100
+	1	Donghai	634	22.94593	115.64204	542
+	1	Jinshan	610	25.11508	102.09833	100
+lufeng zhen	1	Lüfeng	624	29.85834	105.97306	453
+lufengchang	1	Lüfeng	624	29.85834	105.97306	453
+luffenham	2	North Luffenham	1038	52.62108	-0.61987	284
+	2	South Luffenham	1038	52.60857	-0.61232	267
+lufico	0	Lufico	102	-6.37092	13.50602	100
+lufilufi	0	Lufilufi	3786	-13.87449	-171.59857	304
+lufkin	0	Lufkin	3618	31.33824	-94.7291	456
+luftenberg	1	Luftenberg an der Donau	148	48.27462	14.41303	319
+luftenberg an der donau	0	Luftenberg an der Donau	148	48.27462	14.41303	319
+luftenberg na dunae	1	Luftenberg an der Donau	148	48.27462	14.41303	319
+luftinia	1	Luftinjë	71	40.44278	19.95444	100
+luftinja	1	Luftinjë	71	40.44278	19.95444	100
+luftinje	0	Luftinjë	71	40.44278	19.95444	100
+luftkurort arendsee	0	Luftkurort Arendsee	752	52.88073	11.48621	347
+lufu	0	Lufu	610	24.7602	103.26647	100
+lufung	1	Donghai	634	22.94593	115.64204	542
+lug	0	Lug	233	44.98715	17.87088	306
+	1	Lugano	556	46.01008	8.96004	480
+	1	Luh	3599	47.95927	24.05623	330
+luga	0	Luga	2826	58.73876	29.84756	460
+	1	Louga	3209	15.61867	-16.22436	505
+	2	Ust’-Luga	2826	59.66755	28.28713	330
+luga i leningrad oblast	1	Luga	2826	58.73876	29.84756	460
+lugachovice	1	Luhačovice	733	49.09982	17.75747	370
+lugadina	1	Lagkadás	1132	40.75	23.06667	457
+lugagnana val darda	1	Lugagnano Val d'Arda	1463	44.82304	9.82828	348
+lugagnano	0	Lugagnano	1462	45.43327	10.88402	392
+	2	Cassinetta di Lugagnano	1466	45.42247	8.90604	327
+lugagnano di sona	1	Lugagnano	1462	45.43327	10.88402	392
+lugagnano val darda	0	Lugagnano Val d'Arda	1463	44.82304	9.82828	348
+lugait	0	Lugait	2552	8.34111	124.25917	387
+lugan	1	Lugano	556	46.01008	8.96004	480
+lugana	1	Lugano	556	46.01008	8.96004	480
+luganas	1	Lugano	556	46.01008	8.96004	480
+luganiviል	1	Luganville	3776	-15.51989	167.16235	425
+luganka	1	Luhanka	3600	48.19039	33.28699	311
+lugano	0	Lugano	556	46.01008	8.96004	480
+	2	Villa Lugano	118	-34.67907	-58.47263	476
+lugansk	0	Lugansk	1713	52.64282	77.3338	323
+	1	Luhansk	3597	48.56814	39.30553	560
+luganskae	1	Luhanske	3587	48.4447	38.25519	342
+luganskaj	1	Luhansk	3597	48.56814	39.30553	560
+luganskaya	1	Stanytsya-Luhanska	3597	48.66247	39.48358	409
+	1	Luhanske	3587	48.4447	38.25519	342
+luganske	1	Luhanske	3587	48.4447	38.25519	342
+	1	Luhanske	3586	45.8019	34.23786	306
+luganski	1	Luhanske	3587	48.4447	38.25519	342
+luganskoe	1	Luhanske	3587	48.4447	38.25519	342
+	1	Luhanske	3586	45.8019	34.23786	306
+luganskoje	1	Luhanske	3587	48.4447	38.25519	342
+luganskoye	1	Luhanske	3587	48.4447	38.25519	342
+	1	Lugansk	1713	52.64282	77.3338	323
+luganu	1	Lugano	556	46.01008	8.96004	480
+luganum	1	Lugano	556	46.01008	8.96004	480
+luganvil	1	Luganville	3776	-15.51989	167.16235	425
+luganvilis	1	Luganville	3776	-15.51989	167.16235	425
+luganvill	1	Luganville	3776	-15.51989	167.16235	425
+luganville	0	Luganville	3776	-15.51989	167.16235	425
+luganville bay	1	Luganville	3776	-15.51989	167.16235	425
+lugar	2	Bom Lugar	362	-4.37204	-45.0337	409
+lugar nuevo de san jeronimo	1	Llocnou de Sant Jeroni	949	38.91667	-0.28333	276
+lugares	2	Santos Lugares	114	-34.60306	-58.54074	457
+lugarno	0	Lugarno	155	-33.98267	151.04184	344
+lugarski breg	0	Lugarski Breg	1238	45.96137	15.73631	188
+lugas	1	Lugoj	2767	45.68861	21.90306	464
+lugasu de jos	0	Lugaşu de Jos	2765	47.06667	22.35	351
+lugasul de jos	1	Lugaşu de Jos	2765	47.06667	22.35	351
+lugat	1	Llugaj	75	42.34139	20.10861	100
+lugau	0	Lugau	745	50.73843	12.74861	390
+lugava	1	Lugau	745	50.73843	12.74861	390
+lugavaja slabada	1	Luhavaya Slabada	456	53.7823	27.8434	312
+lugavchina	1	Lugavčina	2775	44.52314	21.07083	352
+lugavcina	0	Lugavčina	2775	44.52314	21.07083	352
+lugazh	1	Lugoj	2767	45.68861	21.90306	464
+lugazi	0	Lugazi	3614	0.36788	32.9376	511
+lugazis	1	Lugazi	3614	0.36788	32.9376	511
+lugbakro	0	Lugbakro	572	6.72607	-5.20166	339
+lugde	0	Lügde	751	51.95828	9.24706	405
+lugdunum	1	Lyon	1020	45.74906	4.84789	572
+	1	Leiden	2408	52.15833	4.49306	508
+lugdunum batavorum	1	Leiden	2408	52.15833	4.49306	508
+lugdunum consoranorum	1	Saint-Lizier	1027	43.00185	1.13739	323
+lugendorf	1	Łubniany	2586	50.78597	18.0011	321
+lugershall	1	Ludgershall	1038	51.25558	-1.6222	365
+lugh	1	Luuq	3221	3.80315	42.54417	453
+lugh ferrandi	1	Luuq	3221	3.80315	42.54417	453
+lugh ganana	1	Luuq	3221	3.80315	42.54417	453
+lugh ganane	1	Luuq	3221	3.80315	42.54417	453
+lughaye	0	Lughaye	3215	10.68573	43.94397	100
+lughenza	1	Luchenza	2265	-16.00693	35.30947	415
+lughferandi	1	Luuq	3221	3.80315	42.54417	453
+lughignano	0	Lughignano	1462	45.62533	12.32478	308
+lugi	1	Luhy	3599	48.06379	24.44091	301
+lugini	1	Luhyny	3605	51.07899	28.39876	366
+luginy	1	Luhyny	3605	51.07899	28.39876	366
+lugio	1	Dunaszekcső	1283	46.0874	18.7587	333
+lugknitz	1	Łęknica	2580	51.54148	14.73584	341
+lugman	1	Loughman	3621	28.24196	-81.56674	343
+lugnacco	0	Lugnacco	1467	45.44506	7.78212	244
+lugnano in teverina	0	Lugnano in Teverina	1475	42.57592	12.33336	300
+lugnanu n teverina	1	Lugnano in Teverina	1475	42.57592	12.33336	300
+lugnian	1	Łubniany	2586	50.78597	18.0011	321
+lugniany	1	Łubniany	2586	50.78597	18.0011	321
+lugnice	1	Łęknica	2580	51.54148	14.73584	341
+lugo	0	Lugo	962	43.00992	-7.55602	499
+	0	Lugo	1463	44.42137	11.91094	433
+	0	Lugo	2550	10.81672	123.98626	338
+	2	Stallavena-Lugo	1462	45.56289	10.99669	347
+lugo di vicenza	0	Lugo di Vicenza	1462	45.7455	11.52869	338
+lugo vodyanoye	1	Primorsk	2802	49.26532	45.02889	351
+lugo vodyanskoye	1	Primorsk	2802	49.26532	45.02889	351
+lugoba	0	Lugoba	3558	-6.45	38.33333	423
+lugof	1	Lugoff	3628	34.22737	-80.68925	387
+lugoff	0	Lugoff	3628	34.22737	-80.68925	387
+lugoi	1	Lugoj	2767	45.68861	21.90306	464
+lugoj	0	Lugoj	2767	45.68861	21.90306	464
+lugon et lile du carnay	0	Lugon-et-l'Île-du-Carnay	1015	44.95556	-0.33611	303
+lugones	0	Lugones	965	43.40272	-5.81215	415
+lugones llugones	1	Lugones	965	43.40272	-5.81215	415
+lugonia	1	Redlands	3656	34.05557	-117.18254	485
+lugos	1	Lugoj	2767	45.68861	21.90306	464
+lugosch	1	Lugoj	2767	45.68861	21.90306	464
+lugosh	1	Lugoj	2767	45.68861	21.90306	464
+lugoskisfalu	1	Victor Vlad Delamarina	2767	45.64056	21.89278	346
+lugovaja	1	Lugovaya	2788	56.05	37.48333	349
+lugovaya	0	Lugovaya	2788	56.05	37.48333	349
+	1	Kulan	1715	42.91018	72.71571	412
+lugovaya sloboda	1	Luhavaya Slabada	456	53.7823	27.8434	312
+lugove	1	Lugovoye	3586	45.23469	35.72202	296
+lugovka	1	Lugovoy	1715	42.94197	72.76098	402
+lugovoe	1	Kulan	1715	42.91018	72.71571	412
+	1	Lugovoy	1715	42.94197	72.76098	402
+	1	Lugovoye	3586	45.23469	35.72202	296
+lugovoj	1	Lugovoy	1715	42.94197	72.76098	402
+lugovoy	0	Lugovoy	1715	42.94197	72.76098	402
+	1	Kulan	1715	42.91018	72.71571	412
+	1	Lugovaya	2788	56.05	37.48333	349
+lugovoye	0	Lugovoye	3586	45.23469	35.72202	296
+	1	Kulan	1715	42.91018	72.71571	412
+	1	Lugovoy	1715	42.94197	72.76098	402
+lugovskaya sloboda	1	Luhavaya Slabada	456	53.7823	27.8434	312
+lugovskoj	1	Lugovskoy	2825	56.95849	64.52897	347
+lugovskoy	0	Lugovskoy	2825	56.95849	64.52897	347
+lugowaja	1	Lugovoy	1715	42.94197	72.76098	402
+lugozh	1	Lugoj	2767	45.68861	21.90306	464
+lugrin	0	Lugrin	1020	46.40208	6.65283	334
+lugrinum	1	Lugrin	1020	46.40208	6.65283	334
+lugros	0	Lugros	947	37.22942	-3.2415	258
+lugu	0	Lugu	3551	23.74639	120.7525	425
+	0	Lugu	637	39.89672	116.22037	100
+	1	Kampung Lugu	344	4.87492	114.80494	376
+lugu jiedao	1	Lugu	637	39.89672	116.22037	100
+lugugnana	0	Lugugnana	1462	45.73277	12.95958	306
+lugugnanum	1	Lana	1468	46.61209	11.15653	397
+lugui	0	Lugui	2559	14.1131	122.7935	337
+lugulu	0	Lugulu	1592	0.39337	34.30399	461
+lugus	0	Lugus	2558	5.70361	120.82028	386
+luguti	1	Loogootee	3622	38.67699	-86.91417	344
+luguvalium	1	Carlisle	3639	40.20148	-77.18887	428
+lugwardine	0	Lugwardine	1038	52.06583	-2.6578	328
+luh	0	Luh	3599	47.95927	24.05623	330
+	1	Ludhiana	1383	30.91204	75.85379	621
+	2	Shyrokyi Luh	3599	48.21531	23.75438	330
+luhacovice	0	Luhačovice	733	49.09982	17.75747	370
+luhaiya	1	Al Luḩayyah	3817	15.70309	42.69093	100
+luhanka	0	Luhanka	3600	48.19039	33.28699	311
+	0	Luhanka	993	61.79682	25.70457	284
+luhansk	0	Luhansk	3597	48.56814	39.30553	560
+	1	Lugansk	1713	52.64282	77.3338	323
+luhanska	1	Luhansk	3597	48.56814	39.30553	560
+	2	Stanytsya-Luhanska	3597	48.66247	39.48358	409
+luhanskas	1	Luhansk	3597	48.56814	39.30553	560
+luhanske	0	Luhanske	3587	48.4447	38.25519	342
+	0	Luhanske	3586	45.8019	34.23786	306
+luhansko	1	Luhansk	3597	48.56814	39.30553	560
+luhanszk	1	Luhansk	3597	48.56814	39.30553	560
+luhatschowitz	1	Luhačovice	733	49.09982	17.75747	370
+luhavaya slabada	0	Luhavaya Slabada	456	53.7823	27.8434	312
+luhayyah	2	Al Luḩayyah	3817	15.70309	42.69093	100
+luhden	0	Luhden	754	52.22538	9.09256	306
+luhe	0	Luhe	613	34.00918	105.34021	438
+	1	Luhe-Wildenau	747	49.58367	12.14921	355
+luhe wildenau	0	Luhe-Wildenau	747	49.58367	12.14921	355
+luhme	1	Lohmar	751	50.83868	7.21399	450
+luhovici	1	Lukhovitsy	2788	54.97661	39.0444	451	54.98° N 39.04° E
+luhoviti	1	Lukhovitsy	2788	54.97661	39.0444	451	54.98° N 39.04° E
+luhovitsy	1	Lukhovitsy	2788	54.97661	39.0444	451	54.98° N 39.04° E
+luhua	0	Luhua	614	32.06708	102.98786	100
+	0	Luhua	620	36.33139	113.22444	100
+luhua jiedao	1	Luhua	620	36.33139	113.22444	100
+luhuan	0	Luhuan	2141	22.11806	113.55194	456
+luhuo	1	Xindou	614	31.39648	100.67847	100
+luhy	0	Luhy	3599	48.06379	24.44091	301
+luhyny	0	Luhyny	3605	51.07899	28.39876	366
+lui chow fu	1	Leizhou	634	20.91932	110.07885	100
+lui ho chhi	1	Luohe	619	33.57424	114.03261	611
+lui ion	2	Valea lui Ion	2749	46.7035	26.62499	316
+lui mihai	2	Valea lui Mihai	2765	47.51667	22.15	401
+lui tchi van	1	Lai Chi Van	2141	22.11972	113.55111	435
+lui traian	2	Valu lui Traian	2760	44.16667	28.46667	394
+lui voda	2	Vadul lui Vodă	1912	47.09009	29.0757	359
+luia	0	Luia	94	-8.16981	21.55164	100
+luiana	0	Luiana	95	-17.50846	22.72938	100
+luiba	1	Sukholuzhzhia	3591	46.21667	30.26402	306
+luica	0	Luica	2769	44.23333	26.58333	336
+luichow	1	Leizhou	634	20.91932	110.07885	100
+luidas vale	1	Lluidas Vale	1487	18.12756	-77.14881	350
+luiggi	2	Ingeniero Luiggi	127	-35.38847	-64.46737	367
+luigi di savoia	1	Al Abraq	1872	32.78991	22.0005	392
+luigi razza	1	Massah	1872	32.75249	21.62807	389
+luiho	1	Liuhe	639	42.28473	125.74544	483
+luijksgestel	1	Luyksgestel	2412	51.28917	5.32361	339
+luik	1	Liège	256	50.63373	5.56749	529
+luiksgestel	1	Luyksgestel	2412	51.28917	5.32361	339
+luimbale	1	Londuimbali	107	-12.23712	15.31697	423
+luimneach	1	Limerick	1328	52.66472	-8.62306	501
+luinbatan	1	Lumbatan	2558	7.785	124.25639	100
+luinga	0	Luinga	97	-8.46753	15.60871	100
+luingne	0	Luingne	256	50.73952	3.23603	368
+luingu	1	Luwingu	3852	-10.2621	29.92712	445
+luino	0	Luino	1466	46.00185	8.74512	408
+luintra	0	Luintra	962	42.40964	-7.72682	311
+luis	1	Lewes	1038	50.87398	0.0088	424
+	1	Lewes	3620	38.77456	-75.13935	348
+	2	São Luís	362	-2.52972	-44.30278	596
+	2	San Luis	133	-33.2914	-66.32467	523
+	2	Jardim Sao Luis	373	-23.68073	-46.7394	511
+	2	San Luis	691	20.18813	-75.8503	483
+	2	San Luis	2549	15.0401	120.7883	452	Province of Pampanga
+	2	San Luis	3655	32.487	-114.78218	450
+	2	San Luis	1231	15.12692	-88.43931	439
+	2	San Luis	2293	32.43167	-116.95361	393	Tijuana
+	2	San Luis	2293	28.43333	-113.75	390	Ensenada
+	2	San Luis	2561	8.47806	125.74389	385
+	2	San Luis	683	22.27829	-83.76086	383
+	2	San Luis	1152	16.19889	-89.44028	383
+	2	San Luis	2552	8.48333	125	380
+	2	Pinotepa de Don Luis	2275	16.42759	-97.97668	376
+	2	San Luis	2507	-12.07674	-76.99435	365
+	2	San Luis	653	4.13258	-75.09499	362
+	2	Manzana de San Luis	2294	19.56236	-100.27703	348
+	2	San Luis	2555	16.96455	121.82784	334
+	2	San Luis	2556	7.44139	126.55111	334
+	2	San Luis	1229	14.74935	-87.40846	330
+	2	Barrio San Luis	673	4.66779	-74.0215	330
+	2	Colonia San Luis	2275	16.38	-95.24111	302
+	2	São Luis	2671	37.71556	-8.66472	301
+	2	San Luis	3659	37.20085	-105.4239	280
+	2	San Luis	2549	15.7208	121.5205	100	Province of Aurora
+	2	San Luis	2557	13.85469	120.91653	100
+	2	San Luis	3716	11.12034	-69.68397	100
+	2	San Luis	877	-1.70937	-78.64533	100
+	2	San Luis	644	6.04343	-74.99366	100
+	2	San Luis	2494	-9.08333	-77.35	100
+	2	Río Luís	2479	8.68267	-81.21948	100
+luis a beltran	2	Fray Luis A. Beltrán	119	-32.79122	-60.72819	416
+luis a huergo	2	Ingeniero Luis A. Huergo	131	-39.07146	-67.2379	381
+luis a vidal	1	Capitán Luis Ángel Vidal	2274	15.60074	-92.62766	276
+luis acatlan	1	San Luis Acatlán	2270	16.80877	-98.73383	392
+luis ajajalpan	2	San Luis Ajajalpan	2272	18.93624	-97.93386	338
+luis amatlan	2	San Luis Amatlán	2275	16.38946	-96.49697	288
+luis anahuac toriles	2	San Luis Anáhuac (Toriles)	2269	19.79679	-99.40029	319
+luis angel vidal	2	Capitán Luis Ángel Vidal	2274	15.60074	-92.62766	276
+luis antonio	0	Luís Antônio	373	-21.555	-47.70444	409
+luis apizaquito	2	San Luis Apizaquito	2282	19.42524	-98.11709	379
+luis arcos bergnes	0	Luis Arcos Bergnes	687	22.50381	-79.81478	336
+luis ayucan	2	San Luis Ayucan	2269	19.49576	-99.36326	357
+luis beltran	1	Fray Luis Beltrán	131	-39.31369	-65.76002	380
+	2	Fray Luis Beltrán	132	-33.0069	-68.65715	389
+luis boro	2	San Luis Boro	2269	19.81316	-99.8558	315
+luis cardenas	1	Lázaro Cárdenas	2273	20.22504	-99.09522	328	Francisco I. Madero
+luis correia	0	Luís Correia	367	-2.87917	-41.66694	448
+luis coyotzingo	2	San Luis Coyotzingo	2272	19.19818	-98.43716	326
+luis dabreu	1	Calchaquí	119	-29.88845	-60.28397	401
+luis de gaceno	2	San Luis de Gaceno	642	4.82052	-73.16851	341
+luis de la loma	2	San Luis de la Loma	2270	17.27121	-100.89209	371
+luis de la paz	2	San Luis de la Paz	2286	21.29845	-100.51485	470
+luis de letras	2	San Luis de Letras	2298	22.13709	-102.29555	301
+luis de lozada	2	San Luis de Lozada	2295	21.5025	-104.70516	308
+luis de lucma	2	San Luis de Lucma	2496	-6.29418	-78.60357	100
+luis de montes belos	2	São Luís de Montes Belos	381	-16.525	-50.37222	453
+luis de palenque	2	San Luis de Palenque	648	5.42139	-71.73167	331
+luis de pambil	2	San Luis de Pambil	890	-1.23396	-79.23981	100
+luis de planes	2	San Luis de Planes	1231	14.97603	-88.1251	305
+luis de shuaro	2	San Luis de Shuaro	2508	-10.8881	-75.28739	298
+luis de since	2	San Luis de Sincé	662	9.24391	-75.14675	449
+luis del agua caliente	2	San Luis del Agua Caliente	2288	20.38223	-102.82404	305
+luis del cordero	2	San Luis del Cordero	2292	25.41688	-104.27842	320
+luis del palmar	2	San Luis del Palmar	115	-27.50766	-58.55625	419
+luis do curu	2	São Luís do Curu	365	-3.67	-39.24333	412
+luis do paraitinga	2	São Luís do Paraitinga	373	-23.22167	-45.31	401
+luis do piaui	2	São Luis do Piauí	367	-6.8264	-41.32332	100
+luis do quitunde	2	São Luís do Quitunde	366	-9.31833	-35.56111	450
+luis domingues	0	Luís Domingues	362	-1.32705	-45.8976	386
+luis echeverria	1	Alfredo V. Bonfil	2267	25.20635	-97.94534	311	San Fernando
+luis eduardo magalhaes	0	Luis Eduardo Magalhães	369	-12.09086	-45.78501	503
+luis eduardo magaljaes	1	Luis Eduardo Magalhães	369	-12.09086	-45.78501	503
+luis ehspinosa	1	Luis Espinoza	2274	17.15045	-93.42239	324	Tecpatán
+	1	Luis Espinoza	2274	17.03167	-93.02694	305	Bochil
+luis espinoza	0	Luis Espinoza	2274	17.15045	-93.42239	324	Tecpatán
+	0	Luis Espinoza	2274	17.03167	-93.02694	305	Bochil
+luis felipe dominguez suarez	2	General Luis Felipe Domínguez Suárez	2281	17.65639	-91.53667	302
+luis gil perez	0	Luis Gil Pérez	2281	17.87572	-93.07161	378
+luis gomes	0	Luís Gomes	364	-6.41389	-38.38861	396
+luis gomis	1	Luís Gomes	364	-6.41389	-38.38861	396
+luis gonzaga do maranhao	2	São Luís Gonzaga do Maranhão	362	-4.3788	-44.67112	426
+luis grande	2	San Luis Grande	2496	-7.15729	-78.86791	100
+luis jilotepeque	2	San Luis Jilotepeque	1155	14.64724	-89.72463	439
+luis khil peres	1	Luis Gil Pérez	2281	17.87572	-93.07161	378
+luis llorens torres	0	Luis Llorens Torres	2596	18.05691	-66.52684	352
+luis m cintron	0	Luis M. Cintron	2640	18.29968	-65.63849	342
+luis moja	1	Luis Moya	2289	22.43237	-102.24864	380
+luis moya	0	Luis Moya	2289	22.43237	-102.24864	380
+luis obispo	2	San Luis Obispo	3656	35.28275	-120.65962	468
+luis piedrabuena	2	Comandante Luis Piedrabuena	126	-49.98521	-68.91508	397
+luis potosi	2	San Luis Potosí	2268	22.15234	-100.97135	586
+luis rey	2	Colonia San Luis Rey	2286	20.93556	-100.73611	343
+luis rio colorado	2	San Luis Río Colorado	2287	32.4555	-114.77037	525
+luis rodriges ehl verkhel	1	Luis Rodríguez (El Vergel)	2293	30.40722	-115.88722	336
+luis rodriguez el vergel	0	Luis Rodríguez (El Vergel)	2293	30.40722	-115.88722	336
+luis san pedro	2	San Luis San Pedro	2270	17.26589	-100.88001	363
+luis soyatlan	2	San Luis Soyatlán	2288	20.1969	-103.3061	355
+luis taxhimay	2	San Luis Taxhimay	2269	19.83972	-99.39861	333
+luis tecuautitlan	2	San Luis Tecuautitlán	2269	19.76537	-98.88691	376
+luis tehuiloyocan	2	San Luis Tehuiloyocan	2272	19.03924	-98.33749	369
+luis trichard	1	Louis Trichardt	3845	-23.04385	29.90319	494
+luis valenzuela	2	San Juan de los Reyes (Luis Valenzuela)	2271	18.51778	-95.44889	322
+luisa	1	São Vicente	364	-6.21722	-36.68444	380
+	2	La Luisa	2650	18.44884	-66.50989	346
+luisago	0	Luisago	1466	45.76288	9.03544	343
+luisana	1	Luiziana	376	-24.28611	-52.27583	383
+luisant	0	Luisant	1019	48.4295	1.47383	385
+luisburg	1	Lewisburg	3629	35.44924	-86.78889	406
+	1	Lewisburg	3639	40.96453	-76.88441	376
+	1	Louisburg	3623	38.61946	-94.68079	363
+	1	Lewisburg	3640	37.80179	-80.44563	360
+	1	Louisburg	3636	36.09904	-78.30111	355
+	1	Louisbourg	471	45.92046	-59.97099	311
+luisburgo	0	Luisburgo	378	-20.43972	-42.10278	384
+	1	Ludwigsburg	748	48.89731	9.19161	494
+luisental	1	Luisenthal	744	50.78333	10.73333	317
+luisenthal	0	Luisenthal	758	49.24932	6.90057	322
+	0	Luisenthal	744	50.78333	10.73333	317
+luisiana	0	Luisiana	2557	14.185	121.5109	366
+	2	La Luisiana	947	37.52602	-5.24883	365
+luisinga	1	Loisinga	1387	20.86667	83.51667	379
+luislandia	0	Luislândia	378	-16.1175	-44.58861	379
+luisport	1	Lewisport	3624	37.937	-86.90221	323
+luistaun	1	Lewistown	3639	40.59924	-77.57138	392
+	1	Lewistown	3664	47.06247	-109.42824	377
+luiston	1	Lewiston	3643	44.10035	-70.21478	456
+	1	Lewiston	3661	46.41655	-117.01766	451
+	1	Lewistown	3633	40.3931	-90.15484	336
+	1	Lewiston	3649	43.98441	-91.86932	320
+	1	Lewiston	3644	44.8839	-84.30557	315
+	1	Lewiston	3656	40.70737	-122.80752	308
+luistonas	1	Lewiston	3643	44.10035	-70.21478	456
+luistun	1	Lewiston	3643	44.10035	-70.21478	456
+	1	Lewiston	3661	46.41655	-117.01766	451
+luisvil	1	Louisville	3624	38.25424	-85.75941	580
+	1	Lewisville	3618	33.04623	-96.99417	502
+	1	Louisville	3659	39.97776	-105.13193	431
+	1	Louisville	3627	40.83728	-81.25955	396
+	1	Louisville	3635	33.12374	-89.05506	380
+	1	Louisville	3629	35.82175	-84.04796	361
+	1	Louisville	3632	33.00154	-82.41124	337
+	1	Lewisville	3663	45.80984	-122.52315	324
+	1	Lewisville	3630	33.35846	-93.57768	308
+	1	Louisville	3651	40.99778	-96.16224	307
+	1	Louisville	3633	38.77227	-88.50255	305
+luisvilis	1	Louisville	3624	38.25424	-85.75941	580
+luisvill	1	Louisville	3624	38.25424	-85.75941	580
+	1	Louisville	3627	40.83728	-81.25955	396
+	1	Louisville	3629	35.82175	-84.04796	361
+	1	Louisville	3651	40.99778	-96.16224	307
+luitre	0	Luitré	1022	48.2831	-1.11875	312
+luivil	1	Louisville	3624	38.25424	-85.75941	580
+	1	Louisville	3627	40.83728	-81.25955	396
+	1	Louiseville	470	46.25594	-72.94145	377
+luivila	1	Louisville	3624	38.25424	-85.75941	580
+luiz	2	São Luiz	372	1.01039	-60.04286	386
+luiz alves	0	Luiz Alves	374	-26.72056	-48.93278	407
+luiz antonio	1	Luís Antônio	373	-21.555	-47.70444	409
+luiz do norte	2	São Luiz do Norte	381	-14.8625	-49.32944	369
+luiz gomes	1	Luís Gomes	364	-6.41389	-38.38861	396
+luiz gonzaga	2	São Luiz Gonzaga	380	-28.40833	-54.96083	452
+luiz rocha	2	Governador Luiz Rocha	362	-5.46861	-44.07389	385
+luiza	1	Louisa	3624	38.11425	-82.60321	339
+	1	Louisa	3619	38.02514	-78.00416	321
+luizburgo	1	Luisburgo	378	-20.43972	-42.10278	384
+luizental	1	Luisenthal	744	50.78333	10.73333	317
+luizi calugara	0	Luizi-Călugăra	2749	46.53333	26.83333	366
+luiziana	0	Luiziana	376	-24.28611	-52.27583	383
+	1	Louisiana	3634	39.44894	-91.05153	352
+luiziania	0	Luiziânia	373	-21.67583	-50.32667	367
+luizii calugara	1	Luizi-Călugăra	2749	46.53333	26.83333	366
+luizijana	1	Louisiana	3634	39.44894	-91.05153	352
+lujan	0	Luján	114	-34.5664	-59.11478	499
+	0	Luján	133	-32.36674	-65.93642	328
+	1	Luján de Cuyo	132	-33.03917	-68.87955	441
+	2	Santa Catalina - Dique Lujan	114	-34.38375	-58.70673	321
+	2	Santa Cruz Luján	2292	25.72315	-103.3585	320
+lujan de cuyo	0	Luján de Cuyo	132	-33.03917	-68.87955	441
+lujan de kuyo	1	Luján de Cuyo	132	-33.03917	-68.87955	441
+lujar	0	Lújar	947	36.78831	-3.404	271
+lujavri	1	Lovozero	2812	68.00557	35.01872	347
+lujavvr	1	Lovozero	2812	68.00557	35.01872	347
+lujeni	1	Luzhany	3609	48.35923	25.78292	369
+lujiang	1	Lucheng	617	31.23357	117.28057	495
+lujiang xian	1	Lucheng	617	31.23357	117.28057	495
+lujiao	0	Lujiao	624	29.13436	108.28523	398
+lujiao zhen	1	Lujiao	624	29.13436	108.28523	398
+lujiaotuo	1	Lujiao	624	29.13436	108.28523	398
+lujon	1	Santa Cruz Luján	2292	25.72315	-103.3585	320
+lujovitsy	1	Lukhovitsy	2788	54.97661	39.0444	451	54.98° N 39.04° E
+lujski	1	Ust’-Luga	2826	59.66755	28.28713	330
+lujsvill	1	Louisville	3659	39.97776	-105.13193	431
+	1	Louisville	3635	33.12374	-89.05506	380
+lujza	1	Louisa	3624	38.11425	-82.60321	339
+lujzakalagor	1	Luizi-Călugăra	2749	46.53333	26.83333	366
+lujzvill	1	Louisville	3624	38.25424	-85.75941	580
+luk	1	Luuq	3221	3.80315	42.54417	453
+luk ka	1	Ban Lam Luk Ka	3380	13.97738	100.77776	478
+	1	Lam Luk Ka	3380	13.93129	100.74928	100

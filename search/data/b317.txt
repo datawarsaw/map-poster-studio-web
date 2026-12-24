@@ -1,0 +1,1054 @@
+#9b12d0181f73
+santa cruz	1	Santa Cruz Huitziltepec	2272	18.73318	-97.87599	321
+	1	Santa Cruz Luján	2292	25.72315	-103.3585	320
+	1	Santa Cruz de las Flores	2288	20.39443	-103.94903	319	San Martín Hidalgo
+	1	Santa Cruz de Bárcenas	2288	20.66894	-104.00139	319
+	1	Santa Cruz La Laguna	1150	14.74421	-91.20716	316
+	1	Benito Juárez	2271	20.88635	-98.20594	315
+	1	Caledonia	462	18.22735	-88.47745	314
+	1	Santa Cruz Mixtepec	2275	16.79229	-96.88197	313
+	1	Santa Cruz Ex-Hacienda	2284	20.39759	-90.24025	310
+	1	Santa Cruz Ozolotepec	2275	16.07041	-96.30246	304
+	1	Santa Cruz de Juárez	2275	18.15045	-96.83541	301
+	1	Zautla	2272	19.71475	-97.67146	280
+	1	Santa Cruz Nundaco	2275	17.17235	-97.72394	255
+	1	Santa Cruz Tayata	2275	17.35753	-97.56949	184
+	1	Milunga	101	-6.92489	16.34934	100
+	1	Santa Cruz de Bucaral	3716	10.81919	-69.27679	100
+	2	Las Matas de Santa Cruz	784	19.67119	-71.50471	401
+	2	Barrio Santa Cruz	2269	19.35139	-99.66278	358
+	2	Fraccionamiento Santa Cruz	2271	17.97194	-94.895	322
+	2	Emilio Carranza (Santa Cruz)	2272	19.71278	-97.65278	319
+	2	Álvaro Obregón (Santa Cruz)	2281	18.39422	-92.79982	312
+	2	Lomas de Santa Cruz	2272	18.92444	-97.73	308
+	2	Puerto de Santa Cruz	948	39.31631	-5.85875	262
+	2	Pueyo de Santa Cruz	956	41.85799	0.1566	253
+	2	Aldeanueva de Santa Cruz	959	40.38189	-5.42142	225
+	2	Fuente de Santa Cruz	959	41.20972	-4.6353	223
+santa cruz acapa	0	Santa Cruz Acapa	2272	18.40556	-97.32611	327
+santa cruz acatepec	0	Santa Cruz Acatepec	2275	18.16368	-96.8748	306
+santa cruz ajajalpan	0	Santa Cruz Ajajalpan	2272	18.95169	-97.94998	314
+santa cruz amilpas	0	Santa Cruz Amilpas	2275	17.05833	-96.68333	401
+santa cruz analco	2	Analco de Ponciano Arriaga (Santa Cruz Analco)	2272	19.26444	-98.50028	340
+santa cruz aquiahuac	0	Santa Cruz Aquiahuac	2282	19.23944	-98.28222	359
+santa cruz atizapan	0	Santa Cruz Atizapán	2269	19.17688	-99.48816	391
+santa cruz ayotusco	1	Santa Cruz Ayotuzco	2269	19.38241	-99.37081	370
+santa cruz ayotuxco	1	Santa Cruz Ayotuzco	2269	19.38241	-99.37081	370
+santa cruz ayotuzco	0	Santa Cruz Ayotuzco	2269	19.38241	-99.37081	370
+santa cruz balanya	0	Santa Cruz Balanyá	1139	14.68522	-90.91906	389
+santa cruz bombatevi	0	Santa Cruz Bombatevi	2269	19.805	-99.88667	346
+santa cruz cabralia	0	Santa Cruz Cabrália	369	-16.27806	-39.02472	447
+santa cruz cuauhtenca	1	Santa Cruz Cuauhtenco	2269	19.24821	-99.72919	387
+santa cruz cuauhtenco	0	Santa Cruz Cuauhtenco	2269	19.24821	-99.72919	387
+santa cruz cuautenco	1	Santa Cruz Cuauhtenco	2269	19.24821	-99.72919	387
+santa cruz cuautomatitla	0	Santa Cruz Cuautomatitla	2272	18.88917	-98.65917	315
+santa cruz da baixa verde	0	Santa Cruz da Baixa Verde	360	-7.82056	-38.15278	406
+santa cruz da conceicao	0	Santa Cruz da Conceição	373	-22.14028	-47.45194	363
+santa cruz da esperanca	0	Santa Cruz da Esperança	373	-21.29083	-47.42972	333
+santa cruz da graciosa	0	Santa Cruz da Graciosa	2689	39.08577	-28.0058	325
+santa cruz da serra	1	Santa Cruz de la Sierra	347	-17.78629	-63.18117	626
+santa cruz da vitoria	0	Santa Cruz da Vitória	369	-14.96111	-39.81167	367
+santa cruz das flores	0	Santa Cruz das Flores	2689	39.45782	-31.12989	324
+santa cruz das palmeiras	0	Santa Cruz das Palmeiras	373	-21.82694	-47.24861	446
+santa cruz das serors	1	Santa Cruz de la Serós	956	42.52271	-0.67515	223
+santa cruz de andamarca	0	Santa Cruz de Andamarca	2507	-11.19498	-76.63402	264
+santa cruz de barahona	0	Santa Cruz de Barahona	791	18.20861	-71.10068	489
+santa cruz de barcena	1	Santa Cruz de Bárcenas	2288	20.66894	-104.00139	319
+santa cruz de barcenas	0	Santa Cruz de Bárcenas	2288	20.66894	-104.00139	319
+santa cruz de bezana	0	Santa Cruz de Bezana	957	43.4437	-3.90324	405
+santa cruz de boedo	0	Santa Cruz de Boedo	959	42.52531	-4.37398	177
+santa cruz de bravo	0	Santa Cruz de Bravo	2275	17.58098	-98.22385	257
+	1	Felipe Carrillo Puerto	2279	19.5775	-88.04529	441
+santa cruz de bucaral	0	Santa Cruz de Bucaral	3716	10.81919	-69.27679	100
+santa cruz de cabralia	1	Santa Cruz Cabrália	369	-16.27806	-39.02472	447
+santa cruz de chinautla	1	Chinautla	1143	14.70289	-90.49983	502
+santa cruz de el seibo	0	Santa Cruz de El Seibo	795	18.76484	-69.03991	437
+santa cruz de goias	0	Santa Cruz de Goiás	381	-17.31583	-48.48167	348
+santa cruz de grio	0	Santa Cruz de Grío	956	41.3705	-1.43009	235
+santa cruz de guacas	0	Santa Cruz de Guacas	3712	7.44329	-71.30139	100
+santa cruz de juarez	0	Santa Cruz de Juárez	2275	18.15045	-96.83541	301
+	1	Benito Juárez	2271	20.88635	-98.20594	315
+santa cruz de juventino rosas	1	Juventino Rosas	2286	20.6435	-100.9952	463
+santa cruz de la loma tepetates	0	Santa Cruz de la Loma (Tepetates)	2288	20.48806	-103.54972	311
+santa cruz de la palma	0	Santa Cruz de la Palma	952	28.68351	-17.76421	420
+santa cruz de la salceda	0	Santa Cruz de la Salceda	959	41.59591	-3.59317	229
+santa cruz de la seros	0	Santa Cruz de la Serós	956	42.52271	-0.67515	223
+santa cruz de la sierra	0	Santa Cruz de la Sierra	347	-17.78629	-63.18117	626
+	0	Santa Cruz de la Sierra	948	39.33635	-5.84561	251
+santa cruz de la soledad	0	Santa Cruz de la Soledad	2288	20.3175	-103.15873	324
+santa cruz de la zaraza	1	Santa Cruz de la Zarza	951	39.98104	-3.18787	368
+santa cruz de la zarza	0	Santa Cruz de la Zarza	951	39.98104	-3.18787	368
+santa cruz de las flores	0	Santa Cruz de las Flores	2288	20.48056	-103.50278	405	Tlajomulco de Zúñiga
+	0	Santa Cruz de las Flores	2288	20.39443	-103.94903	319	San Martín Hidalgo
+santa cruz de los canamos	0	Santa Cruz de los Cáñamos	951	38.63759	-2.86618	281
+santa cruz de los taques	0	Santa Cruz de los Taques	3716	11.8235	-70.25637	440
+santa cruz de mao	1	Mao	809	19.54908	-71.07808	468
+santa cruz de mara	0	Santa Cruz de Mara	3726	10.79269	-71.68505	484
+santa cruz de minas	0	Santa Cruz de Minas	378	-21.11972	-44.22333	391
+santa cruz de mompos	1	Mompós	646	9.24194	-74.42667	449
+santa cruz de mompox	1	Mompós	646	9.24194	-74.42667	449
+santa cruz de moncayo	0	Santa Cruz de Moncayo	956	41.8824	-1.75637	209
+santa cruz de monte castelo	0	Santa Cruz de Monte Castelo	376	-22.95333	-53.29722	394
+santa cruz de mora	0	Santa Cruz de Mora	3713	8.39925	-71.64082	433
+santa cruz de moya	0	Santa Cruz de Moya	951	39.95	-1.26667	260
+santa cruz de mudela	0	Santa Cruz de Mudela	951	38.64241	-3.4665	368
+santa cruz de nogueras	0	Santa Cruz de Nogueras	956	41.11475	-1.08933	160
+santa cruz de paniagua	0	Santa Cruz de Paniagua	948	40.19167	-6.34003	259
+santa cruz de pinares	0	Santa Cruz de Pinares	959	40.54265	-4.58036	231
+santa cruz de retamar	1	Santa Cruz del Retamar	951	40.11917	-4.24158	338
+santa cruz de rosales	0	Santa Cruz de Rosales	2290	28.18717	-105.556	375
+santa cruz de salina	1	Santa Cruz de Salinas	378	-16.09833	-41.74639	359
+santa cruz de salinas	0	Santa Cruz de Salinas	378	-16.09833	-41.74639	359
+santa cruz de shanao	1	Shanao	2495	-6.41133	-76.59396	100
+santa cruz de soledad	1	Santa Cruz de la Soledad	2288	20.3175	-103.15873	324
+santa cruz de succhabamba	0	Santa Cruz De Succhabamba	2496	-6.62501	-78.94576	367
+santa cruz de tenerife	0	Santa Cruz de Tenerife	952	28.46824	-16.25462	533
+santa cruz de tovar	1	Santa Cruz de Mora	3713	8.39925	-71.64082	433
+santa cruz de yanguas	0	Santa Cruz de Yanguas	959	42.0625	-2.44894	186
+santa cruz de yojoa	0	Santa Cruz de Yojoa	1218	14.98086	-87.89091	499
+santa cruz del astillero	0	Santa Cruz del Astillero	2288	20.74661	-103.64281	341
+santa cruz del cortijo	1	Vista Hermosa	2288	19.69346	-103.34018	354
+santa cruz del islote	0	Santa Cruz del Islote	646	9.78594	-75.85899	310
+santa cruz del monte	0	Santa Cruz del Monte	2269	19.76702	-99.22867	383
+santa cruz del norte	0	Santa Cruz del Norte	692	23.15356	-81.92262	427
+santa cruz del porvenir	1	Santa Cruz el Porvenir	2282	19.33178	-98.34801	314
+santa cruz del quiche	0	Santa Cruz del Quiché	1141	15.02995	-91.14876	489
+santa cruz del retamar	0	Santa Cruz del Retamar	951	40.11917	-4.24158	338
+santa cruz del rincon	2	El Rincón (Santa Cruz del Rincón)	2270	16.99611	-98.73528	339
+santa cruz del seibo	1	Santa Cruz de El Seibo	795	18.76484	-69.03991	437
+santa cruz del seybo	1	Santa Cruz de El Seibo	795	18.76484	-69.03991	437
+santa cruz del sur	0	Santa Cruz del Sur	685	20.71549	-77.99551	454
+santa cruz del valle	0	Santa Cruz del Valle	2288	20.53333	-103.43333	417
+	0	Santa Cruz del Valle	959	40.2516	-5.00133	270
+santa cruz del valle urbion	0	Santa Cruz del Valle Urbión	959	42.30558	-3.2214	209
+santa cruz do arari	0	Santa Cruz do Arari	363	-0.66333	-49.175	387
+santa cruz do bispo	0	Santa Cruz do Bispo	2683	41.21462	-8.67406	380
+santa cruz do capibaribe	0	Santa Cruz do Capibaribe	360	-7.9575	-36.20472	502
+santa cruz do escalvado	0	Santa Cruz do Escalvado	378	-20.23611	-42.81389	367
+santa cruz do piaui	0	Santa Cruz do Piauí	367	-7.18528	-41.7675	377
+santa cruz do rio pardo	0	Santa Cruz do Rio Pardo	373	-22.89889	-49.6325	467
+santa cruz do sul	0	Santa Cruz do Sul	380	-29.7175	-52.42583	514
+santa cruz do uruburetama	1	Itapagé	365	-3.68667	-39.58611	472
+santa cruz do xingu	0	Santa Cruz Do Xingu	382	-10.15556	-52.39444	345
+santa cruz dos milagres	0	Santa Cruz dos Milagres	367	-5.80028	-41.95944	354
+santa cruz el chol	1	El Chol	1156	14.96055	-90.48799	338
+santa cruz el grande	0	Santa Cruz el Grande	2288	20.37454	-102.86382	345
+santa cruz el porvenir	0	Santa Cruz el Porvenir	2282	19.33178	-98.34801	314
+santa cruz escandon	0	Santa Cruz Escandón	2283	20.41573	-99.9554	311
+santa cruz ex hacienda	0	Santa Cruz Ex-Hacienda	2284	20.39759	-90.24025	310
+santa cruz flores	1	Santa Cruz das Flores	2689	39.45782	-31.12989	324
+santa cruz guadalupe ixcotla	1	Santa Cruz Tlaxcala	2282	19.35468	-98.15076	369
+santa cruz huitziltepec	0	Santa Cruz Huitziltepec	2272	18.73318	-97.87599	321
+santa cruz huitzizilapan	0	Santa Cruz Huitzizilapan	2269	19.39694	-99.44806	320
+santa cruz jaltepec candayo	1	Jaltepec de Candoyoc	2275	17.35447	-95.4142	325
+santa cruz la grande	1	Santa Cruz el Grande	2288	20.37454	-102.86382	345
+santa cruz la laguna	0	Santa Cruz La Laguna	1150	14.74421	-91.20716	316
+santa cruz lachixolana	0	Santa Cruz Lachixolana	2275	17.22784	-96.85561	311
+santa cruz lachizolana	1	Santa Cruz Lachixolana	2275	17.22784	-96.85561	311
+santa cruz lujan	0	Santa Cruz Luján	2292	25.72315	-103.3585	320
+santa cruz madeira	1	Santa Cruz	2677	32.68806	-16.79388	378
+santa cruz mextepec	0	Santa Cruz Mextepec	2269	19.65972	-99.95306	327
+santa cruz mixtepec	0	Santa Cruz Mixtepec	2275	16.79229	-96.88197	313
+santa cruz mulua	0	Santa Cruz Muluá	1153	14.58153	-91.62441	343
+santa cruz murcia	1	Santa Cruz	950	38.0218	-1.05749	340
+santa cruz naranjo	0	Santa Cruz Naranjo	1148	14.38806	-90.36972	380
+santa cruz nuevo	1	Santa Cruz	2550	9.5352	123.1054	368	Province of Negros Oriental
+santa cruz nundaco	0	Santa Cruz Nundaco	2275	17.17235	-97.72394	255
+santa cruz otlatla	0	Santa Cruz Otlatla	2272	19.37222	-98.6225	305
+santa cruz ozolotepec	0	Santa Cruz Ozolotepec	2275	16.07041	-96.30246	304
+santa cruz ozoltepec	1	Santa Cruz Ozolotepec	2275	16.07041	-96.30246	304
+santa cruz papalutla	0	Santa Cruz Papalutla	2275	16.95737	-96.58368	327
+santa cruz pedro ruiz gonzalez	2	Tapias de Santa Cruz (Pedro Ruiz González)	2289	23.18889	-103.13111	318
+santa cruz pocitos	0	Santa Cruz Pocitos	2282	19.37924	-97.76116	314
+santa cruz pueblo	0	Santa Cruz Pueblo	2284	20.33393	-90.10326	328
+santa cruz pueblo nuevo	0	Santa Cruz Pueblo Nuevo	2269	19.09905	-99.65721	322
+santa cruz pueblo nuevo pueblo nuevo	0	Santa Cruz Pueblo Nuevo (Pueblo Nuevo)	2269	19.1	-99.65806	322
+santa cruz quilehtla	0	Santa Cruz Quilehtla	2282	19.21525	-98.22178	365
+santa cruz segunda seccion	2	Colinas de Santa Cruz Segunda Sección	2283	20.62361	-100.46667	352
+santa cruz tacache de mina	0	Santa Cruz Tacache de Mina	2275	17.82898	-98.15297	333
+santa cruz tacache mina	1	Santa Cruz Tacache de Mina	2275	17.82898	-98.15297	333
+santa cruz tayata	0	Santa Cruz Tayata	2275	17.35753	-97.56949	184
+santa cruz tenerifekoa	1	Santa Cruz de Tenerife	952	28.46824	-16.25462	533
+santa cruz tepenixtlahuaca	1	Tepenixtlahuaca	2275	16.29236	-97.49184	341
+santa cruz tepexpan	1	Manzana Tercera de Santa Cruz Tepexpan	2269	19.56917	-99.70361	358
+santa cruz tetela	0	Santa Cruz Tetela	2282	19.2925	-98.20778	343
+santa cruz texmalaquilla	0	Santa Cruz Texmalaquilla	2272	18.94306	-97.2875	308
+santa cruz tlaxcala	0	Santa Cruz Tlaxcala	2282	19.35468	-98.15076	369
+santa cruz verapaz	0	Santa Cruz Verapaz	1145	15.37342	-90.42857	377
+santa cruz village	1	Santa Cruz	464	16.6975	-88.42548	348
+santa cruz xaltetela	0	Santa Cruz Xaltetela	2272	19.87417	-97.58083	319
+santa cruz xitla	0	Santa Cruz Xitla	2275	16.32233	-96.67265	359
+santa cruz xoxocotlan	0	Santa Cruz Xoxocotlán	2275	17.02958	-96.73518	483
+santa cruz yucucani	0	Santa Cruz Yucucani	2270	17.07592	-98.11217	311
+santa daminga	1	Santo Domingo	790	18.47186	-69.89232	664
+santa del yuna	2	Agua Santa del Yuna	786	19.15072	-69.80069	326
+santa domenica	0	Santa Domenica	1456	38.6622	15.86289	317
+	1	Santa Domenica Vittoria	1458	37.91624	14.96288	302
+	1	Nedeščina	1241	45.14	14.11194	274
+santa domenica di albona	1	Nedeščina	1241	45.14	14.11194	274
+santa domenica di ricadi	1	Santa Domenica	1456	38.6622	15.86289	317
+santa domenica talao	0	Santa Domenica Talao	1456	39.81875	15.8538	300
+santa domenica vittoria	0	Santa Domenica Vittoria	1458	37.91624	14.96288	302
+santa domingo	1	Santo Domingo	2393	12.26438	-85.08235	377
+	1	Santo Domingo Armenta	2275	16.33194	-98.37778	341
+	1	Santo Domingo	2549	15.07289	120.75703	335	15.07° N 120.76° E
+santa domingo xenacoj	1	Santo Domingo Xenacoj	1149	14.68057	-90.70012	394
+santa dzhustina in kolle	1	Santa Giustina in Colle	1462	45.57506	11.90039	361
+santa ecilda	1	Ecilda Paullier	3683	-34.35778	-57.04883	341
+santa efigenia	1	Santa Efigênia de Minas	378	-18.82507	-42.43846	361
+santa efigenia de minas	0	Santa Efigênia de Minas	378	-18.82507	-42.43846	361
+santa ehlena	1	Santa Elena	2278	20.32842	-89.64453	354
+	1	Santa Elena	2294	19.85861	-100.40833	328
+	1	Santa Elena	2289	22.59229	-102.07098	325	General Pánfilo Natera
+	1	Santa Elena	2289	21.97497	-101.50839	319	Pinos
+	1	Santa Elena	2274	16.89267	-91.58987	318
+santa ehlena di gojas	1	Santa Helena de Goiás	381	-17.81361	-50.59694	459
+santa ehlena paliseka	1	Santa Elena Paliseca	2273	19.99766	-98.24364	341
+santa ehulalija	1	Santa Eulalia	2290	28.59454	-105.88761	385
+santa ehulalija del rio	1	Santa Eulària des Riu	953	38.98457	1.53409	450
+santa elena	0	Santa Elena	893	-2.22652	-80.85807	463
+	0	Santa Elena	117	-30.94432	-59.78832	427
+	0	Santa Elena	2559	14.17023	122.38246	417
+	0	Santa Elena	463	17.16142	-89.05462	393
+	0	Santa Elena	3252	13.38333	-88.41667	377
+	0	Santa Elena	2278	20.32842	-89.64453	354
+	0	Santa Elena	2294	19.85861	-100.40833	328
+	0	Santa Elena	2289	22.59229	-102.07098	325	General Pánfilo Natera
+	0	Santa Elena	2289	21.97497	-101.50839	319	Pinos
+	0	Santa Elena	2274	16.89267	-91.58987	318
+	0	Santa Elena	1218	15.38333	-88.13333	314
+	0	Santa Elena	2717	-25.41396	-56.79762	306
+	0	Santa Elena	947	38.34162	-3.53953	300
+	0	Santa Elena	2493	-6.02577	-74.09093	290
+	1	Santa Elena de Uairén	3723	4.60226	-61.11025	447
+	1	Santa Helena	376	-24.86028	-54.33278	443
+	1	Santa Elena Paliseca	2273	19.99766	-98.24364	341
+	1	Subteniente López	2279	18.49546	-88.39126	328
+santa elena de arenales	0	Santa Elena de Arenales	3713	8.82062	-71.46572	100
+santa elena de guairen	1	Santa Elena de Uairén	3723	4.60226	-61.11025	447
+santa elena de jamuz	0	Santa Elena de Jamuz	959	42.26064	-5.88762	312
+santa elena de uairen	0	Santa Elena de Uairén	3723	4.60226	-61.11025	447
+santa elena de uajren	1	Santa Elena de Uairén	3723	4.60226	-61.11025	447
+santa elena paliseca	0	Santa Elena Paliseca	2273	19.99766	-98.24364	341
+santa elisabbetta	1	Santa Elisabetta	1458	37.43171	13.55386	340
+santa elisabetta	0	Santa Elisabetta	1458	37.43171	13.55386	340
+	2	Leone-Santa Elisabetta	1468	46.73166	11.64944	302
+santa elizabetta	1	Santa Elisabetta	1458	37.43171	13.55386	340
+santa engracia	1	Guillermo Zúñiga	2267	24.01982	-99.1927	384
+	2	Estación Santa Engracia	2267	24.01528	-99.20194	382
+santa ernestina	0	Santa Ernestina	373	-21.46278	-48.39083	379
+santa eufemia	0	Santa Eufemia	128	-33.17622	-63.28288	334
+	0	Santa Eufemia	947	38.6	-4.9	301
+	1	Santa Eufemia del Barco	959	41.67808	-5.89831	245
+santa eufemia del arroyo	0	Santa Eufemia del Arroyo	959	41.89505	-5.26575	217
+santa eufemia del barco	0	Santa Eufemia del Barco	959	41.67808	-5.89831	245
+santa eufemia lamezia	0	Santa Eufemia Lamezia	1456	38.91982	16.25221	354
+santa eugenia	0	Santa Eugenia	963	40.38344	-3.61135	408
+	0	Santa Eugènia	953	39.62361	2.83864	316
+santa eugenia de berga	0	Santa Eugènia de Berga	964	41.9	2.28333	331
+santa eugenia de reviera	1	Santa Uxía de Ribeira	962	42.55352	-8.99094	443
+santa eugenia de ribeira	1	Santa Uxía de Ribeira	962	42.55352	-8.99094	443
+santa eugenia de riveira	1	Santa Uxía de Ribeira	962	42.55352	-8.99094	443
+santa eulalia	0	Santa Eulalia	2290	28.59454	-105.88761	385
+	0	Santa Eulalia	1144	15.7306	-91.45846	369
+	0	Santa Eulalia	956	40.56742	-1.31354	307
+	0	Santa Eulalia	965	43.41621	-5.41128	303
+	0	Santa Eulalia	2507	-11.90083	-76.66333	100
+	1	Valdoviño	962	43.6	-8.13333	384
+	1	Barrosas	2683	41.35534	-8.29943	375
+	1	Abegondo	962	43.21667	-8.28333	374
+	1	Vedra	962	42.77817	-8.47636	371
+	1	Ribadumia	962	42.51667	-8.75	371
+	1	Santa Eulalia de Oscos	965	43.2595	-7.01895	276
+	1	Curtis	962	43.12374	-8.14818	100
+santa eulalia bajera	0	Santa Eulalia Bajera	961	42.2096	-2.19174	215
+santa eulalia de gallego	0	Santa Eulalia de Gállego	956	42.287	-0.76065	216
+santa eulalia de oscos	0	Santa Eulalia de Oscos	965	43.2595	-7.01895	276
+santa eulalia de roncana	0	Santa Eulàlia de Ronçana	964	41.65	2.23333	377
+santa eulalia del rio	1	Santa Eulària des Riu	953	38.98457	1.53409	450
+santa eularia del riu	1	Santa Eulària des Riu	953	38.98457	1.53409	450
+santa eularia des riu	0	Santa Eulària des Riu	953	38.98457	1.53409	450
+santa familia	0	Santa Familia	463	17.18594	-89.07435	342
+santa fe	0	Santa Fe	119	-31.64881	-60.70868	559
+	0	Santa Fe	3657	35.68698	-105.9378	494
+	0	Santa Fe	3618	29.37801	-95.10576	412
+	0	Santa Fé	376	-23.0375	-51.80528	406
+	0	Santa Fe	2552	8.3425	124.78083	353
+	0	Santa Fe	2546	11.18556	124.91611	348	11.19° N 124.92° E
+	0	Santa Fe	2288	20.52671	-103.08484	344
+	0	Santa Fe	2293	30.68035	-115.97627	342
+	0	Santa Fe	2550	11.1544	123.8058	338
+	0	Santa Fe	2553	12.15656	121.99411	337
+	0	Santa Fe	2549	15.0103	120.2102	335
+	0	Santa Fe	2546	10.2375	124.77194	335	10.24° N 124.77° E
+	0	Santa Fe	2285	25.56698	-103.33225	332
+	0	Santa Fé	2481	8.65841	-78.15886	318
+	0	Santa Fe	2479	8.51185	-81.07789	299
+	0	Santa Fe	2555	16.1595	120.9381	100
+	0	Santa Fé	890	-1.61424	-79.01211	100
+	0	Santa Fe	347	-17.90818	-63.03955	100
+	1	Santa Fe de la Laguna	2294	19.67318	-101.55596	369
+	1	Santa Fe Tepetlapa	2270	18.54857	-99.42345	318
+	1	Santa Fe del Río	2294	20.20345	-101.82763	313
+	1	Santa Fe de Mondújar	947	36.97479	-2.53126	264
+	2	Hacienda Santa Fe	2288	20.51806	-103.38056	494
+	2	Bonito de Santa Fé	359	-7.31333	-38.515	408
+	2	Eldorado at Santa Fe	3657	35.52642	-105.93474	379
+	2	Delfino Victoria (Santa Fe)	2271	19.2075	-96.27333	359
+	2	Rancho Santa Fe	3656	33.02032	-117.20281	350
+santa fe analco	1	Santa Fe	3657	35.68698	-105.9378	494
+santa fe de antioquia	0	Santa Fe de Antioquia	644	6.55687	-75.82806	437
+santa fe de bogota	1	Bogotá	673	4.60971	-74.08175	719
+santa fe de goias	0	Santa Fé de Goiás	381	-15.76917	-51.10556	370
+santa fe de guadalupe	1	La Sauceda	2286	20.89822	-101.19143	354	Guanajuato
+santa fe de la laguna	0	Santa Fe de la Laguna	2294	19.67318	-101.55596	369
+santa fe de la purisima	0	Santa Fe de la Purísima	2286	20.49556	-100.89278	302
+santa fe de la vera cruz	1	Santa Fe	119	-31.64881	-60.70868	559
+santa fe de minas	0	Santa Fé de Minas	378	-16.69453	-45.41321	355
+santa fe de mondujar	0	Santa Fe de Mondújar	947	36.97479	-2.53126	264
+santa fe de san francisco	1	Santa Fe	3657	35.68698	-105.9378	494
+santa fe del rio	0	Santa Fe del Río	2294	20.20345	-101.82763	313
+santa fe do araguaia	0	Santa Fé do Araguaia	361	-7.15583	-48.70278	388
+santa fe do sul	0	Santa Fé do Sul	373	-20.21111	-50.92583	454
+santa fe i la mar	1	Santa Fe y la Mar	2275	17.76611	-96.31611	305
+santa fe la laguna	1	Santa Fe de la Laguna	2294	19.67318	-101.55596	369
+santa fe ou granada	1	Santa Fe	3657	35.68698	-105.9378	494
+santa fe spgs	1	Santa Fe Springs	3656	33.94724	-118.08535	426
+santa fe springs	0	Santa Fe Springs	3656	33.94724	-118.08535	426
+santa fe tepetlaca	1	Santa Fe Tepetlapa	2270	18.54857	-99.42345	318
+santa fe tepetlapa	0	Santa Fe Tepetlapa	2270	18.54857	-99.42345	318
+santa fe y la mar	0	Santa Fe y la Mar	2275	17.76611	-96.31611	305
+santa feh	1	Santa Fe	3657	35.68698	-105.9378	494
+santa felomena	1	Pasian	2556	7.92806	126.06722	363
+	1	Santa Filomena	2550	9.75181	123.34463	347
+santa filomena	0	Santa Filomena	360	-8.1625	-40.61556	409
+	0	Santa Filomena	367	-9.11222	-45.92222	379
+	0	Santa Filomena	2550	9.75181	123.34463	347
+	0	Santa Filomena	704	14.89647	-24.48925	316
+	1	Peritoró	362	-4.38333	-44.33333	431
+	1	Santa Filomena do Maranhão	362	-5.49783	-44.559	384
+santa filomena do maranhao	0	Santa Filomena do Maranhão	362	-5.49783	-44.559	384
+santa fiora	0	Santa Fiora	1470	42.83129	11.58474	314	Provincia di Grosseto
+	0	Santa Fiora	1470	43.55989	12.11271	301	Province of Arezzo
+santa flavia	0	Santa Flavia	1458	38.10448	13.5334	397
+santa florina	1	Sainte-Florine	1020	45.40519	3.31732	352
+santa fې	1	Santa Fe	119	-31.64881	-60.70868	559
+	1	Santa Fe	3657	35.68698	-105.9378	494
+santa fے	1	Santa Fe	119	-31.64881	-60.70868	559
+santa gadea del cid	0	Santa Gadea del Cid	959	42.71531	-3.05885	225
+santa genoveva	1	Sainte Genevieve	3634	37.98144	-90.04178	365
+santa genoveva de docordo	0	Santa Genoveva de Docordó	647	4.25767	-77.36481	316
+santa gertrudes	0	Santa Gertrudes	373	-22.45667	-47.53028	437
+santa gertrudis	0	Santa Gertrudis	2269	19.73333	-99.36667	372
+	0	Santa Gertrudis	2275	16.78578	-96.79808	339
+	1	Santa Gertrudis Miramar	2275	16.06359	-95.39279	311
+	1	Mora	3657	35.9742	-105.33001	282
+santa gertrudis miramar	0	Santa Gertrudis Miramar	2275	16.06359	-95.39279	311
+santa giuletta	0	Santa Giuletta	1466	45.03397	9.18126	311
+santa giusta	0	Santa Giusta	1457	39.8807	8.60916	365
+	2	Roccaspinalveti-Santa Giusta	1471	41.94233	14.47092	287
+santa giustina	0	Santa Giustina	1462	46.08118	12.03822	366
+	0	Santa Giustina	1463	44.06778	12.485	327
+santa giustina bellunese	1	Santa Giustina	1462	46.08118	12.03822	366
+santa giustina in colle	0	Santa Giustina in Colle	1462	45.57506	11.90039	361
+santa gloria	1	Saint Ann’s Bay	1490	18.43581	-77.20098	414
+santa heim	1	Savage	3626	39.13789	-76.82386	385
+santa helena	0	Santa Helena	362	-2.23111	-45.3	463
+	0	Santa Helena	376	-24.86028	-54.33278	443
+	0	Santa Helena	359	-6.72028	-38.63806	377
+	0	Santa Helena	374	-26.9375	-53.61917	339
+	1	Santa Helena de Goiás	381	-17.81361	-50.59694	459
+	1	Saint Helena	3656	38.50519	-122.47026	377
+	2	Nova Santa Helena	382	-10.84927	-55.18274	365
+santa helena de goias	0	Santa Helena de Goiás	381	-17.81361	-50.59694	459
+santa helena de minas	0	Santa Helena de Minas	378	-16.93858	-40.68278	377
+santa helena del opon	0	Santa Helena del Opón	645	6.33997	-73.61696	100
+santa ignacia	0	Santa Ignacia	2549	15.6169	120.4358	406
+santa ignez	1	Santa Inês	369	-13.29222	-39.81889	401
+santa ines	0	Santa Inês	362	-3.66667	-45.38	493
+	0	Santa Inês	369	-13.29222	-39.81889	401
+	0	Santa Inês	359	-7.62056	-38.55361	351
+	0	Santa Inês	376	-22.6375	-51.9025	325
+	0	Santa Inés	959	42.04013	-3.70322	229
+	0	Santa Inés	3712	8.26241	-69.89795	100
+	1	Santa Ines West	2549	15.55694	120.46448	377
+	1	Santa Ynez	3656	34.61443	-120.07987	365
+	1	Ahuatempan	2272	18.41269	-98.0185	361
+	1	Santa Inés Varela la Luz	2272	19.15473	-97.38867	304
+	1	Santa Inés del Monte	2275	16.926	-96.86191	281
+	2	Ex-Hacienda Santa Inés	2269	19.70667	-99.0725	370
+santa ines ahuatempan	1	Ahuatempan	2272	18.41269	-98.0185	361
+santa ines del monte	0	Santa Inés del Monte	2275	16.926	-96.86191	281
+santa ines jatseche	1	Santa Inés Yatzeche	2275	16.80586	-96.75673	297
+santa ines tarzeche	1	Santa Inés Yatzeche	2275	16.80586	-96.75673	297
+santa ines tecoexcomac	1	Tecuexcomac	2282	19.29385	-98.34717	348
+santa ines tecuexcomac	1	Tecuexcomac	2282	19.29385	-98.34717	348
+santa ines varela	1	Santa Inés Varela la Luz	2272	19.15473	-97.38867	304
+santa ines varela la lus	1	Santa Inés Varela la Luz	2272	19.15473	-97.38867	304
+santa ines varela la luz	0	Santa Inés Varela la Luz	2272	19.15473	-97.38867	304
+santa ines west	0	Santa Ines West	2549	15.55694	120.46448	377
+santa ines yatzeche	0	Santa Inés Yatzeche	2275	16.80586	-96.75673	297
+santa ines zacatelco	1	Zacatelco	2282	19.21583	-98.23972	462
+santa iria	1	Santa Iria da Azóia	2672	38.8411	-9.09908	427
+	2	Póvoa de Santa Iria	2672	38.86101	-9.06453	446
+santa iria da azoia	0	Santa Iria da Azóia	2672	38.8411	-9.09908	427
+santa iria de azoia	1	Santa Iria da Azóia	2672	38.8411	-9.09908	427
+santa isabel	0	Santa Isabel	373	-23.31556	-46.22139	473
+	0	Santa Isabel	2293	32.63075	-115.57039	447
+	0	Santa Isabel	2635	17.96608	-66.40489	386
+	0	Santa Isabel	653	3.34944	-74.98056	381	Alpujarra
+	0	Santa Isabel	668	13.38166	-81.36891	369
+	0	Santa Isabel	381	-15.29806	-49.42667	355
+	0	Santa Isabel	127	-36.2302	-66.93897	340
+	0	Santa Isabel	2290	28.34287	-106.36831	314
+	0	Santa Isabel	2295	21.16248	-104.62401	307
+	0	Santa Isabel	2271	20.19222	-97.52917	307
+	0	Santa Isabel	2485	9.53922	-79.1957	242
+	0	Santa Isabel	3720	9.63163	-70.80837	100
+	0	Santa Isabel	653	4.71418	-75.09799	100
+	0	Santa Isabel	2493	-5.76667	-74.51667	100
+	1	Malabo	1114	3.75578	8.78166	519
+	1	Santa Isabel do Pará	363	-1.29861	-48.16056	486
+	1	Santa Isabel do Rio Negro	368	-0.41389	-65.01917	441
+	1	Paso de los Toros	3679	-32.81667	-56.51667	411
+	1	Heliodora	378	-22.06722	-45.54222	379
+	1	Santa Isabel Xiloxoxtla	2282	19.26786	-98.21399	365
+	1	Tetlatlahuca	2282	19.23232	-98.29561	363
+	1	Santa Isabel Cholula	2272	18.99667	-98.37944	328
+	1	Santa Isabel de Sihuas	2505	-16.32086	-72.10122	100
+santa isabel chalma	0	Santa Isabel Chalma	2269	19.15634	-98.7638	335
+santa isabel cholula	0	Santa Isabel Cholula	2272	18.99667	-98.37944	328
+santa isabel de las lajas	1	Lajas	694	22.41436	-80.29363	435
+santa isabel de siguas	1	Santa Isabel de Sihuas	2505	-16.32086	-72.10122	100
+santa isabel de sihuas	0	Santa Isabel de Sihuas	2505	-16.32086	-72.10122	100
+santa isabel do avai	1	Santa Isabel do Ivaí	376	-23.00278	-53.19667	395
+santa isabel do ivai	0	Santa Isabel do Ivaí	376	-23.00278	-53.19667	395
+santa isabel do para	0	Santa Isabel do Pará	363	-1.29861	-48.16056	486
+santa isabel do rio negro	0	Santa Isabel do Rio Negro	368	-0.41389	-65.01917	441
+santa isabel fraccionamiento	0	Santa Isabel [Fraccionamiento]	2298	22.08111	-102.26778	303
+santa isabel istapan	1	Santa Isabel Ixtapan	2269	19.58669	-98.94669	365
+santa isabel ixtapan	0	Santa Isabel Ixtapan	2269	19.58669	-98.94669	365
+santa isabel ksiloksokstla	1	Santa Isabel Xiloxoxtla	2282	19.26786	-98.21399	365
+santa isabel massiv	1	Santa Isabel [Fraccionamiento]	2298	22.08111	-102.26778	303
+santa isabel rio negro	1	Santa Isabel do Rio Negro	368	-0.41389	-65.01917	441
+santa isabel tetlatlahuca	1	Tetlatlahuca	2282	19.23232	-98.29561	363
+santa isabel tetlatlauhca	1	Tetlatlahuca	2282	19.23232	-98.29561	363
+santa isabel tetlauhca	1	Tetlatlahuca	2282	19.23232	-98.29561	363
+santa isabel tlanepantla	1	Tlanepantla	2272	18.8631	-97.88701	367
+santa isabel xiloxoxtla	0	Santa Isabel Xiloxoxtla	2282	19.26786	-98.21399	365
+santa izabel	1	Santa Isabel	373	-23.31556	-46.22139	473
+	1	Santa Isabel do Rio Negro	368	-0.41389	-65.01917	441
+	1	Santa Isabel	127	-36.2302	-66.93897	340
+santa izabel do oeste	0	Santa Izabel do Oeste	376	-25.82111	-53.48444	415
+santa josefa	0	Santa Josefa	2561	7.99111	126.03	362
+santa juana	0	Santa Juana	584	-37.1751	-72.9433	412
+	0	Santa Juana	2294	19.42918	-101.56178	329
+	1	Santa Juana Primera Sección	2269	19.38791	-99.74875	330
+santa juana centro	0	Santa Juana Centro	2269	19.42518	-99.75358	334
+santa juana primera seccion	0	Santa Juana Primera Sección	2269	19.38791	-99.74875	330
+santa juliana	0	Santa Juliana	378	-19.30861	-47.52528	420
+	0	Santa Juliana	2549	15.32826	120.42863	347
+santa justina	0	Santa Justina	2559	13.3967	123.4731	376
+	1	Villa Mariano Matamoros	2282	19.32659	-98.37827	382
+	1	Santa Giustina in Colle	1462	45.57506	11.90039	361
+santa justina ecatepec	0	Santa Justina Ecatepec	2282	19.31083	-98.355	367
+santa justina in kole	1	Santa Giustina in Colle	1462	45.57506	11.90039	361
+santa kasilda	1	Santa Casilda	2294	19.15205	-101.95379	312
+santa katalina	1	Santa Catalina	2271	18.16446	-95.2078	318
+	1	Santa Catalina	3680	-33.791	-57.48824	303
+	1	Santa Catalina	124	-21.94567	-66.05188	100
+santa katarina	1	Santa Catarina	2276	25.67325	-100.45813	548
+	1	Santa Catarina	2269	19.63464	-98.92524	371	Acolman de Nezahualcóyotl
+	1	Santa Catarina	2277	18.96972	-99.14028	366
+	1	Santa Catarina	2269	19.3995	-99.49448	331
+	1	Santa Catarina	2270	17.5486	-99.17437	329
+	1	Santa Catarina	2286	21.54337	-101.06694	324	San Felipe
+	1	Santa Catarina	2283	20.77661	-100.45198	321
+	1	Santa Catarina	2286	21.14197	-100.07199	317
+	1	Santa Catarina	2268	22.04779	-100.46045	316	San Nicolás Tolentino
+	1	Santa Catarina	2273	21.10045	-98.38077	305
+	1	Santa Catarina	2294	19.28934	-102.39218	301
+	1	Santa Catarina	2268	21.65624	-99.49548	230
+santa katarina ajometla	1	Santa Catarina Ayometla	2282	19.19833	-98.21361	390
+santa katarina ajotsingo	1	Santa Catarina Ayotzingo	2269	19.20892	-98.92981	403
+santa katarina de tepeuanes	1	Santa Catarina de Tepehuanes	2292	25.33828	-105.72273	368
+santa katarina del monte	1	Santa Catarina del Monte	2269	19.48808	-98.77643	375
+santa katarina jekauisotl	1	Santa Catarina Yecahuizotl	2280	19.31205	-98.96461	398
+santa katarina khukila	1	Santa Catarina Juquila	2275	16.23819	-97.29161	379
+santa katarina kiane	1	Santa Catarina Quiané	2275	16.88041	-96.7405	326
+santa katarina kuikstla	1	Santa Catarina Cuixtla	2275	16.30404	-96.64391	317
+santa katarina loksicha	1	Santa Catarina Loxicha	2275	16.06949	-96.75472	349
+santa katarina mechoakan	1	Santa Catarina Mechoacán	2275	16.33512	-97.83623	365
+santa katarina minas	1	Santa Catarina Minas	2275	16.77924	-96.61507	324
+santa katarina otsolotepek	1	Santa Catarina Otzolotepec	2272	18.57705	-97.26603	306
+santa katarina roatina	1	Santa Catarina Roatina	2275	16.27917	-96.51778	323
+santa katarina tajata	1	Santa Catarina Tayata	2275	17.34722	-97.55824	246
+santa katarina tlaltempan	1	Santa Catarina Tlaltempan	2272	18.61541	-98.0808	295
+santa katarina viljanueva	1	Santa Catarina Villanueva	2272	18.99917	-97.61472	335
+santa khertrudis	1	Santa Gertrudis	2269	19.73333	-99.36667	372
+	1	Santa Gertrudis	2275	16.78578	-96.79808	339
+santa khertrudis miramar	1	Santa Gertrudis Miramar	2275	16.06359	-95.39279	311
+santa khuana	1	Santa Juana	2294	19.42918	-101.56178	329
+santa khuana primera sekson	1	Santa Juana Primera Sección	2269	19.38791	-99.74875	330
+santa khuana sentro	1	Santa Juana Centro	2269	19.42518	-99.75358	334
+santa khustina ehkatepek	1	Santa Justina Ecatepec	2282	19.31083	-98.355	367
+santa klara	1	Santa Clara	687	22.40711	-79.96581	540
+	1	Santa Clara	3656	37.35411	-121.95524	510
+	1	Santa Clara	3658	37.13304	-113.65413	384
+	1	Santa Clara	124	-24.30957	-64.66135	369
+	1	Santa Clara	2292	24.475	-103.35694	361
+	1	Santa Clara	2294	20.17904	-101.4335	342
+	1	Santa Clara	3657	32.77952	-108.15032	322
+	1	Santa Clara	2273	19.69889	-98.57778	320
+santa klara de khuares	1	Santa Clara de Juárez	2269	19.72172	-99.6088	359
+santa klara de valjadares	1	Santa Clara de Valladares	2294	19.63852	-102.49115	384
+santa klara del kobre	1	Santa Clara del Cobre	2294	19.40664	-101.63991	416
+santa klara del tule	1	Santa Clara del Tule	2294	19.82389	-100.82694	313
+santa klara okojukan	1	Santa Clara Ocoyucan	2272	18.97616	-98.3014	368
+santa klara pueblo	1	Santa Clara Pueblo	3657	35.96558	-106.08863	301
+santa klara puehblo	1	Santa Clara Pueblo	3657	35.96558	-106.08863	301
+santa klara uitsiltepek	1	Santa Clara Huitziltepec	2272	18.7689	-97.88117	343
+santa klarita	1	Santa Clarita	3656	34.39166	-118.54259	526
+santa klaro	1	Santa Clara	687	22.40711	-79.96581	540
+santa klaus	1	Santa Claus	3622	38.12005	-86.91416	340
+santa kloz	1	Santa Claus	3622	38.12005	-86.91416	340
+santa koloma de gramanet	1	Santa Coloma de Gramenet	964	41.45152	2.2081	507
+santa krouth nte tenerife	1	Santa Cruz de Tenerife	952	28.46824	-16.25462	533
+santa krouz	1	Santa Cruz	3656	36.97412	-122.0308	481
+	1	Santa Cruz	2677	32.68806	-16.79388	378
+santa krus	1	Santa Cruz	2549	15.7654	119.9092	482	Province of Zambales
+	1	Santa Cruz	3656	36.97412	-122.0308	481
+	1	Santa Cruz	2562	14.6	120.98333	480
+	1	Santa Cruz	364	-6.22944	-36.02278	457
+	1	Santa Cruz	593	-34.63881	-71.36576	454
+	1	Santa Cruz	2553	13.4758	122.0275	399	Province of Marinduque
+	1	Santa Cruz	2550	9.5352	123.1054	368	Province of Negros Oriental
+	1	Santa Cruz	2283	20.70939	-100.30338	359
+	1	Santa Cruz	2548	17.08556	120.45222	345
+	1	Santa Cruz	2269	18.83333	-99.98333	339	Sultepec
+	1	Santa Cruz	2269	19.6939	-99.25912	330	Tepotzotlán
+	1	Santa Cruz	2273	21.19767	-98.4927	327
+	1	Santa Cruz	2270	17.53134	-98.40125	312	Tlalixtaquilla de Maldonado
+	1	Santa Cruz	2295	21.98182	-105.60196	312
+	1	Santa Cruz	2284	20.20361	-90.11736	305
+	1	Santa Cruz	2270	17.76637	-98.57088	305	Huamuxtitlán
+	1	Santa Cruz	2287	31.23347	-110.59617	302
+santa krus ajotuksko	1	Santa Cruz Ayotuzco	2269	19.38241	-99.37081	370
+santa krus akapa	1	Santa Cruz Acapa	2272	18.40556	-97.32611	327
+santa krus akatepek	1	Santa Cruz Acatepec	2275	18.16368	-96.8748	306
+santa krus akhakhalpan	1	Santa Cruz Ajajalpan	2272	18.95169	-97.94998	314
+santa krus akiauak	1	Santa Cruz Aquiahuac	2282	19.23944	-98.28222	359
+santa krus amilpas	1	Santa Cruz Amilpas	2275	17.05833	-96.68333	401
+santa krus atisapan	1	Santa Cruz Atizapán	2269	19.17688	-99.48816	391
+santa krus bombatevi	1	Santa Cruz Bombatevi	2269	19.805	-99.88667	346
+santa krus de barakhona	1	Santa Cruz de Barahona	791	18.20861	-71.10068	489
+santa krus de baraona	1	Santa Cruz de Barahona	791	18.20861	-71.10068	489
+santa krus de barsenas	1	Santa Cruz de Bárcenas	2288	20.66894	-104.00139	319
+santa krus de besana	1	Santa Cruz de Bezana	957	43.4437	-3.90324	405
+santa krus de bravo	1	Santa Cruz de Bravo	2275	17.58098	-98.22385	257
+santa krus de ehl sejbo	1	Santa Cruz de El Seibo	795	18.76484	-69.03991	437
+santa krus de janguas	1	Santa Cruz de Yanguas	959	42.0625	-2.44894	186
+santa krus de jangvas	1	Santa Cruz de Yanguas	959	42.0625	-2.44894	186
+santa krus de khuares	1	Santa Cruz de Juárez	2275	18.15045	-96.83541	301
+santa krus de khuventino rosas	1	Juventino Rosas	2286	20.6435	-100.9952	463
+santa krus de la loma tepetates	1	Santa Cruz de la Loma (Tepetates)	2288	20.48806	-103.54972	311
+santa krus de la palma	1	Santa Cruz de la Palma	952	28.68351	-17.76421	420
+santa krus de la sarsa	1	Santa Cruz de la Zarza	951	39.98104	-3.18787	368
+santa krus de la serra	1	Santa Cruz de la Sierra	347	-17.78629	-63.18117	626
+santa krus de la sierra	1	Santa Cruz de la Sierra	347	-17.78629	-63.18117	626
+santa krus de la soledad	1	Santa Cruz de la Soledad	2288	20.3175	-103.15873	324
+santa krus de las flores	1	Santa Cruz de las Flores	2288	20.48056	-103.50278	405	Tlajomulco de Zúñiga
+	1	Santa Cruz de las Flores	2288	20.39443	-103.94903	319	San Martín Hidalgo
+santa krus de rosales	1	Santa Cruz de Rosales	2290	28.18717	-105.556	375
+santa krus de tenerife	1	Santa Cruz de Tenerife	952	28.46824	-16.25462	533
+santa krus deh la sera	1	Santa Cruz de la Sierra	347	-17.78629	-63.18117	626
+santa krus deh tehnehryfeh	1	Santa Cruz de Tenerife	952	28.46824	-16.25462	533
+santa krus del astilero	1	Santa Cruz del Astillero	2288	20.74661	-103.64281	341
+santa krus del kiche	1	Santa Cruz del Quiché	1141	15.02995	-91.14876	489
+santa krus del monte	1	Santa Cruz del Monte	2269	19.76702	-99.22867	383
+santa krus del vale	1	Santa Cruz del Valle	2288	20.53333	-103.43333	417
+santa krus du kapibaribi	1	Santa Cruz do Capibaribe	360	-7.9575	-36.20472	502
+santa krus du sul	1	Santa Cruz do Sul	380	-29.7175	-52.42583	514
+santa krus ehks asenda	1	Santa Cruz Ex-Hacienda	2284	20.39759	-90.24025	310
+santa krus ehl grande	1	Santa Cruz el Grande	2288	20.37454	-102.86382	345
+santa krus ehl porvenir	1	Santa Cruz el Porvenir	2282	19.33178	-98.34801	314
+santa krus ehskandon	1	Santa Cruz Escandón	2283	20.41573	-99.9554	311
+santa krus jukukani	1	Santa Cruz Yucucani	2270	17.07592	-98.11217	311
+santa krus khokhokotlan	1	Santa Cruz Xoxocotlán	2275	17.02958	-96.73518	483
+santa krus kiletla	1	Santa Cruz Quilehtla	2282	19.21525	-98.22178	365
+santa krus ksaltetela	1	Santa Cruz Xaltetela	2272	19.87417	-97.58083	319
+santa krus ksitla	1	Santa Cruz Xitla	2275	16.32233	-96.67265	359
+santa krus kuautenko	1	Santa Cruz Cuauhtenco	2269	19.24821	-99.72919	387
+santa krus kuautomatitla	1	Santa Cruz Cuautomatitla	2272	18.88917	-98.65917	315
+santa krus lachiksolana	1	Santa Cruz Lachixolana	2275	17.22784	-96.85561	311
+santa krus lukhan	1	Santa Cruz Luján	2292	25.72315	-103.3585	320
+santa krus mekstepek	1	Santa Cruz Mextepec	2269	19.65972	-99.95306	327
+santa krus mikstepek	1	Santa Cruz Mixtepec	2275	16.79229	-96.88197	313
+santa krus nundako	1	Santa Cruz Nundaco	2275	17.17235	-97.72394	255
+santa krus osolotepek	1	Santa Cruz Ozolotepec	2275	16.07041	-96.30246	304
+santa krus otlatla	1	Santa Cruz Otlatla	2272	19.37222	-98.6225	305
+santa krus papalutla	1	Santa Cruz Papalutla	2275	16.95737	-96.58368	327
+santa krus positos	1	Santa Cruz Pocitos	2282	19.37924	-97.76116	314
+santa krus puehblo	1	Santa Cruz Pueblo	2284	20.33393	-90.10326	328
+santa krus puehblo nuehvo	1	Santa Cruz Pueblo Nuevo	2269	19.09905	-99.65721	322
+santa krus puehblo nuehvo puehblo nuehvo	1	Santa Cruz Pueblo Nuevo (Pueblo Nuevo)	2269	19.1	-99.65806	322
+santa krus tajata	1	Santa Cruz Tayata	2275	17.35753	-97.56949	184
+santa krus takache de mina	1	Santa Cruz Tacache de Mina	2275	17.82898	-98.15297	333
+santa krus teksmalakilja	1	Santa Cruz Texmalaquilla	2272	18.94306	-97.2875	308
+santa krus tetela	1	Santa Cruz Tetela	2282	19.2925	-98.20778	343
+santa krus tlaskala	1	Santa Cruz Tlaxcala	2282	19.35468	-98.15076	369
+santa krus uitsiltepek	1	Santa Cruz Huitziltepec	2272	18.73318	-97.87599	321
+santa krus uitsisilapan	1	Santa Cruz Huitzizilapan	2269	19.39694	-99.44806	320
+santa krush	1	Santa Cruz	2677	32.68806	-16.79388	378
+santa krush da grasioza	1	Santa Cruz da Graciosa	2689	39.08577	-28.0058	325
+santa krush dash florish	1	Santa Cruz das Flores	2689	39.45782	-31.12989	324
+santa kruz	1	Santa Cruz	2557	14.2814	121.4161	503	14.28° N 121.42° E
+	1	Santa Cruz	3656	36.97412	-122.0308	481
+santa kruz da grasioza	1	Santa Cruz da Graciosa	2689	39.08577	-28.0058	325
+santa kruz das floresas	1	Santa Cruz das Flores	2689	39.45782	-31.12989	324
+santa kruz de la sijera	1	Santa Cruz de la Sierra	347	-17.78629	-63.18117	626
+santa kruz de tenerife	1	Santa Cruz de Tenerife	952	28.46824	-16.25462	533
+santa kruzh	1	Santa Cruz	2677	32.68806	-16.79388	378
+santa kruzo	1	Santa Cruz de la Sierra	347	-17.78629	-63.18117	626
+	1	Santa Cruz	3656	36.97412	-122.0308	481
+santa krwz dy barہwna	1	Santa Cruz de Barahona	791	18.20861	-71.10068	489
+santa krwz dې la syra	1	Santa Cruz de la Sierra	347	-17.78629	-63.18117	626
+santa krwz dے la syyra	1	Santa Cruz de la Sierra	347	-17.78629	-63.18117	626
+santa krwz ڈy ayl sybw	1	Santa Cruz de El Seibo	795	18.76484	-69.03991	437
+santa krwz ڈy barہwna	1	Santa Cruz de Barahona	791	18.20861	-71.10068	489
+santa kurusu de barahona	1	Santa Cruz de Barahona	791	18.20861	-71.10068	489
+santa kurusu de eru seibo	1	Santa Cruz de El Seibo	795	18.76484	-69.03991	437
+santa leopoldina	0	Santa Leopoldina	379	-20.10056	-40.52972	412
+	1	Aruanã	381	-14.92028	-51.08306	392
+santa leticia	2	Córdoba (Santa Leticia)	2271	18.90861	-96.97889	407
+santa liurada	1	Sainte-Livrade-sur-Lot	1015	44.39824	0.58931	381
+santa ljuchija	1	Saint Lucia	3847	-28.37622	32.41181	312
+santa ljusija	1	Santa Lucía	122	-31.54055	-68.49794	480
+	1	Santa Lucía	115	-28.98984	-59.10076	415
+santa loutsia	1	Santa Lucía	3678	-34.45333	-56.39056	422
+santa luce	0	Santa Luce	1470	43.47143	10.56269	261
+santa luce orciano	1	Santa Luce	1470	43.47143	10.56269	261
+santa luchia kotzumalguapa	1	Santa Lucía Cotzumalguapa	1151	14.33505	-91.02339	505
+santa lucia	0	Santa Lucía	952	27.91174	-15.54071	486
+	0	Santa Lucía	122	-31.54055	-68.49794	480
+	0	Santa Lucía	3678	-34.45333	-56.39056	422
+	0	Santa Lucía	661	10.3242	-74.96017	420
+	0	Santa Lucía	115	-28.98984	-59.10076	415
+	0	Santa Lucía	880	-2.18333	-80	410	Guayaquil
+	0	Santa Lucia	2549	15.36806	120.48643	394	Province of Tarlac
+	0	Santa Lúcia	373	-21.685	-48.08417	385
+	0	Santa Lucia	1469	41.9824	12.65625	385
+	0	Santa Lucía	2504	-15.69758	-70.60712	364
+	0	Santa Lucia	2557	14.0349	121.4312	363
+	0	Santa Lucia	2549	15.48184	120.77456	361	Province of Nueva Ecija
+	0	Santa Lucia	1470	43.88296	10.70307	360
+	0	Santa Lucía	2269	19.74799	-98.98117	356	Zumpango
+	0	Santa Lúcia	376	-25.40694	-53.56583	356
+	0	Santa Lucia	2549	15.2097	121.0061	344	Province of Bulacan
+	0	Santa Lucia	2548	17.1175	120.45306	343
+	0	Santa Lucía	1221	14.11568	-87.11368	336
+	0	Santa Lucía	2399	12.53262	-85.71074	327
+	0	Santa Lucía	2269	19.02834	-99.38803	323	Ocuilan
+	0	Santa Lucía	2275	16.1886	-96.61404	321
+	0	Santa Lucía	1225	14.41667	-89.2	309
+	0	Santa Lucia	1461	41.30409	14.07937	277
+	0	Santa Lucía	2511	-14.97821	-74.52378	232
+	0	Santa Lucía	689	21.02921	-75.9935	100
+	0	Santa Lucía	3728	10.30494	-66.65998	100
+	0	Santa Lucía	3712	8.10155	-69.77752	100
+	0	Santa Lucía	880	-1.7158	-79.98586	100
+	0	Santa Lucía	2483	8.23199	-81.82611	100
+	1	Santa Luzia	378	-19.76972	-43.85139	534
+	1	Santa Lucía Cotzumalguapa	1151	14.33505	-91.02339	505
+	1	Santa Lucía Milpas Altas	1149	14.57655	-90.67632	409
+	1	Lucija	3059	45.50526	13.6024	378
+	1	Caibaté	380	-28.28778	-54.63833	367
+	1	Santa Lucía Teotepec	2275	16.14256	-97.20872	327
+	1	Santa Luċija	2179	35.86278	14.5075	317
+	1	Santa Lucía Utatlán	1150	14.77135	-91.267	312
+	1	Santa-Lucia-di-Moriani	1017	42.38212	9.52242	304
+	1	Juan Sarabia	2279	18.50035	-88.48013	304
+	1	Pichigua	2503	-14.68139	-71.41694	244
+	1	Antonio José de Holguín	872	-1.09798	-78.60374	100
+	2	José Guadalupe Aguilera (Santa Lucía)	2292	24.4542	-104.70888	324
+	2	Veinte de Noviembre (Santa Lucía)	2285	25.78923	-103.15127	304
+	2	Villa Santa Lucia	1469	41.51217	13.76929	300
+	2	Motta Santa Lucia	1456	39.09122	16.29313	285
+	2	Colle Santa Lucia	1462	46.44852	12.01399	263
+santa lucia cosamaloapan	0	Santa Lucía Cosamaloapan	2272	18.88361	-98.35194	321
+santa lucia cotzumalguapa	0	Santa Lucía Cotzumalguapa	1151	14.33505	-91.02339	505
+santa lucia de pichigua	1	Pichigua	2503	-14.68139	-71.41694	244
+santa lucia de tirajana	1	Santa Lucía	952	27.91174	-15.54071	486
+santa lucia degli abruzzi	2	Villa Santa Lucia degli Abruzzi	1471	42.33286	13.77792	223
+santa lucia del mela	0	Santa Lucia del Mela	1458	38.14408	15.28055	361
+santa lucia del progreso	1	Santa Lucía	2269	19.02834	-99.38803	323	Ocuilan
+santa lucia di moriani	0	Santa-Lucia-di-Moriani	1017	42.38212	9.52242	304
+santa lucia di piave	0	Santa Lucia di Piave	1462	45.86159	12.2939	393
+santa lucia di serino	0	Santa Lucia di Serino	1461	40.87042	14.87594	315
+santa lucia kostrena	1	Kostrena	1252	45.30111	14.50556	364
+santa lucia la reforma	0	Santa Lucia La Reforma	1146	15.12819	-91.23619	315
+santa lucia miahuatlan	1	Santa Lucía	2275	16.1886	-96.61404	321
+santa lucia milpas altas	0	Santa Lucía Milpas Altas	1149	14.57655	-90.67632	409
+santa lucia ocotlan	0	Santa Lucía Ocotlán	2275	16.73761	-96.67878	355
+santa lucia potrerillo	0	Santa Lucía Potrerillo	2271	18.96917	-97.02417	321
+santa lucia teotepec	0	Santa Lucía Teotepec	2275	16.14256	-97.20872	327
+santa lucia utatlan	0	Santa Lucía Utatlán	1150	14.77135	-91.267	312
+santa lucija	0	Santa Luċija	2179	35.86278	14.5075	317
+santa lucrecia	1	Jesús Carranza	2271	17.43526	-95.02637	361
+santa luiza	1	Santaluz	369	-11.25583	-39.37472	458
+santa lusia	1	Santa Lucía	3678	-34.45333	-56.39056	422
+santa lusija	1	Santa Luzia	378	-19.76972	-43.85139	534
+	1	Santa Lucía	3678	-34.45333	-56.39056	422
+	1	Santa Lucía	2269	19.74799	-98.98117	356	Zumpango
+	1	Santa Lucía	2269	19.02834	-99.38803	323	Ocuilan
+	1	Santa Lucía	2275	16.1886	-96.61404	321
+santa lusija kosamaloapan	1	Santa Lucía Cosamaloapan	2272	18.88361	-98.35194	321
+santa lusija okotlan	1	Santa Lucía Ocotlán	2275	16.73761	-96.67878	355
+santa lusija potrerilo	1	Santa Lucía Potrerillo	2271	18.96917	-97.02417	321
+santa lusija teotepek	1	Santa Lucía Teotepec	2275	16.14256	-97.20872	327
+santa lusiya	1	Santa Lucía	122	-31.54055	-68.49794	480
+santa luz	0	Santa Luz	367	-8.95389	-44.12944	373
+santa luzia	0	Santa Luzia	378	-19.76972	-43.85139	534
+	0	Santa Luzia	362	-3.96333	-45.65833	476
+	0	Santa Luzia	362	-7.64265	-47.21738	436	Riachão
+	0	Santa Luzia	359	-6.87222	-36.91861	419
+	0	Santa Luzia	369	-15.42944	-39.33417	410
+	0	Santa-Luzia	1183	11.88798	-15.59003	394
+	0	Santa Luzia	364	-5.31093	-35.47519	385
+	0	Santa Luzia	2677	32.65675	-16.9054	374
+	0	Santa Luzia	2675	37.10224	-7.66202	317
+	1	Luziânia	381	-16.2525	-47.95028	534
+	1	Santaluz	369	-11.25583	-39.37472	458
+	1	Pancas	379	-19.225	-40.85139	428
+	1	Santa Luzia do Itanhy	371	-11.35525	-37.44943	413
+	1	Carnaubais	364	-5.33752	-36.83421	399
+	1	Santa Luzia do Norte	366	-9.60333	-35.8225	385
+	1	Juti	375	-22.86056	-54.60278	383
+santa luzia do itanhi	1	Santa Luzia do Itanhy	371	-11.35525	-37.44943	413
+santa luzia do itanhy	0	Santa Luzia do Itanhy	371	-11.35525	-37.44943	413
+santa luzia do norte	0	Santa Luzia do Norte	366	-9.60333	-35.8225	385
+santa luzia do para	0	Santa Luzia do Pará	363	-1.52361	-46.8975	430
+santa luzia do parua	0	Santa Luzia do Paruá	362	-2.54389	-45.77546	439
+santa luzia doeste	0	Santa Luzia d'Oeste	384	-11.90806	-61.77889	387
+santa luzija	1	Santa Luzia	378	-19.76972	-43.85139	534
+santa magdalena	0	Santa Magdalena	2559	12.648	124.1093	359
+	1	Jovita	128	-34.51886	-63.94404	361
+santa magdalena de pulpis	0	Santa Magdalena de Pulpis	949	40.35625	0.30258	293
+santa maia de pantasma	0	Santa Maía de Pantasma	2396	13.34809	-85.94451	100
+santa marcela	0	Santa Marcela	2560	18.28333	121.43333	100
+santa mare	0	Santa Mare	2740	47.60845	27.34537	302
+santa margaita	1	Santa Margherita Ligure	1465	44.33456	9.21204	393
+santa margalida	0	Santa Margalida	953	39.70143	3.10215	406
+santa margarida	0	Santa Margarida	378	-20.38389	-42.25056	421
+santa margarida da coutada	0	Santa Margarida da Coutada	2670	39.45	-8.31667	325
+santa margarida do sul	0	Santa Margarida do Sul	380	-30.33969	-54.08157	342
+santa margarita	0	Santa Margarita	2546	12.03778	124.65778	368
+	0	Santa Margarita	3656	35.38997	-120.60906	310
+	1	Santa Margalida	953	39.70143	3.10215	406
+	1	Santa Margherita di Belice	1458	37.69281	13.01584	382
+	1	Margarita Huitepec	2275	16.93879	-95.66917	301
+	2	Rancho Santa Margarita	3656	33.64086	-117.6031	469
+santa margarita huitepec	1	Margarita Huitepec	2275	16.93879	-95.66917	301
+santa margarita ligureh	1	Santa Margherita Ligure	1465	44.33456	9.21204	393
+santa margats somon	1	Holboo	2119	48.58876	95.43257	100
+santa margherita	0	Santa Margherita	1466	45.63391	9.23013	369
+	1	Santa Margherita Ligure	1465	44.33456	9.21204	393
+santa margherita belice	1	Santa Margherita di Belice	1458	37.69281	13.01584	382
+santa margherita dadige	0	Santa Margherita d'Adige	1462	45.2121	11.55759	315
+santa margherita di belice	0	Santa Margherita di Belice	1458	37.69281	13.01584	382
+santa margherita di staffora	0	Santa Margherita di Staffora	1466	44.77154	9.24006	280
+santa margherita ligure	0	Santa Margherita Ligure	1465	44.33456	9.21204	393
+santa mari quiegolani	1	Santa María Quiegolani	2275	16.27737	-96.05187	292
+santa maria	0	Santa Maria	380	-29.68417	-53.80694	543
+	0	Santa Maria	383	-16.03095	-48.02929	507
+	0	Santa Maria	3656	34.95303	-120.43572	502
+	0	Santa Maria	2548	16.9518	120.4445	445	16.95° N 120.44° E
+	0	Santa Maria	2556	6.55361	125.47083	422
+	0	Santa María	137	-26.69456	-66.04805	422
+	0	Santa María	2507	-12.00538	-76.89329	417
+	0	Santa Maria	706	16.59796	-22.90509	392
+	0	Santa María	586	-32.74732	-70.65666	388
+	0	Santa Maria	2557	14.4719	121.4286	382
+	0	Santa Maria	364	-5.83972	-35.69528	369
+	0	Santa Maria	2549	15.5232	120.7925	358	Province of Nueva Ecija
+	0	Santa Maria	1461	40.29782	14.95214	358
+	0	Santa Maria	2555	17.46639	121.75222	357	Province of Isabela
+	0	Santa Maria	2548	17.3665	120.4808	356	17.37° N 120.48° E
+	0	Santa Maria	2553	12.57883	121.46041	347
+	0	Santa María	649	2.95	-75.65	344	2.95° N 75.65° W
+	0	Santa Maria	2555	18.1414	121.66473	342	Province of Cagayan
+	0	Santa Maria	2561	8.03333	126.1625	341	Province of Agusan del Sur
+	0	Santa Maria	2549	15.64365	120.42635	339	Province of Tarlac
+	0	Santa Maria	2549	15.08672	120.76991	339	Province of Pampanga
+	0	Santa Maria	2561	7.99167	126.445	337	Province of Surigao del Sur
+	0	Santa María	2270	16.76982	-98.39103	335
+	0	Santa María	642	4.86048	-73.26234	335
+	0	Santa María	2715	-26.78371	-56.94333	332
+	0	Santa María	116	-27.9349	-55.40742	323
+	0	Santa María	2490	8.11402	-80.66464	323
+	0	Santa María	134	-22.15326	-62.80933	317
+	0	Santa María	2275	15.9922	-95.70296	314
+	0	Santa María	2274	17.3523	-92.07679	312
+	0	Santa María	2269	19.85704	-99.55486	305
+	0	Santa María	2391	13.74665	-86.70934	286
+	0	Santa Maria	1462	45.99115	12.22992	256
+	0	Santa Maria	2548	15.98083	120.70028	100	Province of Pangasinan
+	0	Santa Maria	2549	14.82083	120.96361	100	Province of Bulacan
+	0	Santa María	649	2.93897	-75.5858	100	2.94° N 75.59° W
+	1	Oaxaca	2275	17.06025	-96.72544	541
+	1	Santa Maria da Vitória	369	-13.38814	-44.19868	460
+	1	Oleiros	962	43.33333	-8.31667	455
+	1	Santa Maria do Pará	363	-1.35028	-47.57556	440
+	1	Santa María de Jesús	1149	14.49452	-90.71036	434
+	1	Teo	962	42.795	-8.548	425
+	1	Coronango	2272	19.1209	-98.30594	417
+	1	Taguatinga	361	-12.40389	-46.43611	414
+	1	Santa María Xonacatepec	2272	19.08944	-98.10361	414
+	1	Acuitlapilco	2282	19.27333	-98.23542	413
+	1	Tomiño	962	41.98772	-8.75502	412
+	1	Putla Villa de Guerrero	2275	17.02622	-97.92843	404
+	1	Santa Maria de Itabira	378	-19.44944	-43.1125	402
+	1	Santa María Ajoloapan	2269	19.97694	-99.04472	396	Hueypoxtla
+	1	Santa María Huatulco	2275	15.83288	-96.32076	387
+	1	Santa María la Alta	2272	18.59982	-97.65809	382
+	1	Texcalac	2282	19.42333	-98.08663	380
+	1	Santa María Citendeje	2269	19.78161	-99.92824	379
+	1	Santa Maria del Camí	953	39.65111	2.77317	378
+	1	Araguacema	361	-8.80361	-49.55639	378
+	1	Ibiara	359	-7.50139	-38.40472	375
+	1	Tocatlán	2282	19.38865	-98.0274	375
+	1	Galegos	2682	41.56268	-8.57204	373
+	1	Santa Maria da Serra	373	-22.56722	-48.16056	372
+	1	Miño	962	43.35	-8.2	371
+	1	Santa Rita	2549	14.9993	120.6117	370	Province of Pampanga
+	1	Santa María Huazolotitlán	2275	16.30258	-97.91293	368
+	1	Santa María del Oro	2295	21.33352	-104.58685	365
+	1	Arbo	962	42.11667	-8.31667	360
+	1	Santa María del Monte	2269	19.2912	-99.82046	359
+	1	Ayoquezco de Aldama	2275	16.68431	-96.84358	358
+	1	Santa María Apaxco	2269	19.94995	-99.19201	357
+	1	Trazo	962	43.01667	-8.53333	356
+	1	Santa María Actipac	2269	19.85571	-98.74613	356
+	1	Jaloxtoc	2277	18.71929	-98.90124	355
+	1	Pastoriza	962	43.33333	-8.46667	354
+	1	Santa María Tlahuitoltepec	2275	17.09774	-96.06296	354
+	1	Nopaltepec	2269	19.77876	-98.71026	354
+	1	Abadín	962	43.36667	-7.48333	351
+	1	Santa María Mazatla	2269	19.51528	-99.38694	351
+	1	Santa María del Páramo	959	42.35512	-5.75151	350
+	1	Portas	962	42.58531	-8.65573	350
+	1	Santa María del Refugio	2286	20.4397	-100.80121	348
+	1	Santa Maria la Fossa	1461	41.09171	14.12822	338
+	1	Santa María Petapa	2275	16.82035	-95.119	337
+	1	Tataltepec de Valdés	2275	16.30595	-97.54626	336
+	1	Santa María Macua	2273	20.13586	-99.47555	334
+	1	Santa María Quelites	2273	19.85411	-99.34787	333
+	1	Acxotla del Monte	2282	19.25208	-98.16777	333
+	1	Santa-Maria-di-Lota	1017	42.74783	9.43202	331
+	1	Castrelo de Miño	962	42.28463	-8.10627	331
+	1	Santa María Nativitas	2269	19.57926	-99.609	329	Jiquipilco
+	1	Santa María Pipioltepec (Pipioltepec)	2269	19.24056	-100.0975	326
+	1	Santa María Zoquitlán	2275	16.5586	-96.35359	323
+	1	Santa María la Asunción	2275	18.10722	-96.81917	323
+	1	Santa María Chilapa de Díaz	2275	17.51667	-97.68333	323
+	1	Santa María de la Paz	2289	21.51229	-103.40753	323
+	1	Tecomavaca	2275	17.95577	-97.02263	321
+	1	Santa Ana de Allende	2273	21.125	-98.98584	320
+	1	Santa María Yucunicoco	2275	17.23754	-97.91698	318
+	1	Temaxcaltepec	2275	16.16552	-97.1971	318
+	1	Santa María Guenagati	2275	16.73862	-95.3544	318
+	1	Santa María Amajac	2273	20.22852	-98.99823	318	San Salvador
+	1	Santa Martha Chichihualtepec	2275	16.64948	-96.77451	316
+	1	Natívitas	2282	19.23333	-98.31472	316
+	1	Aputzio de Juárez	2294	19.34098	-100.34797	314
+	1	Zaniza	2275	16.65531	-97.33785	313
+	1	Coyomeapan	2272	18.28206	-96.99336	305
+	1	Santa María Lachixío	2275	16.72694	-97.01889	304
+	1	Santa María Alotepec	2275	17.0936	-95.85522	303
+	1	Santa María Xadani	2275	15.94922	-96.07348	302	San Miguel del Puerto
+	1	Santa María Teopoxco	2275	18.16637	-96.9549	289
+	1	Santa María del Campo	959	42.13304	-3.97283	284
+	1	Santa María Sola	2275	16.56646	-97.01306	275
+	1	Santa María Ecatepec	2275	16.28501	-95.88114	273
+	1	Santa María Apazco	2275	17.63451	-97.10065	265
+	1	Santa María de Ordás	959	42.72653	-5.82301	257
+	1	Santa María Yalina	2275	17.24006	-96.2624	256
+	1	Santa Marta de Magasca	948	39.5115	-6.09881	241
+	1	Santa María Nativitas	2275	17.66154	-97.33543	232
+	1	Santa María Nduayaco	2275	17.41119	-97.49678	183
+	1	Santa Maria in Calanca	544	46.26285	9.14485	100
+	1	Santiso	962	42.87388	-8.05497	100
+	1	Punxín	962	42.37072	-8.01058	100
+	1	Porqueira	962	42.01667	-7.85	100
+	1	Mañón	962	43.65	-7.73333	100
+	1	Arzúa	962	42.9281	-8.1641	100	42.93° N 8.16° W
+	2	El Puerto de Santa María	947	36.59389	-6.23298	495
+	2	Arbizzano-Santa Maria	1462	45.49489	10.93831	371
+	2	Borgo Santa Maria	1472	43.87582	12.80235	351
+	2	El Crucero de Santa María	2288	20.38317	-103.86131	350
+	2	Santa María Aranzazú (Santa María)	2269	18.98833	-99.65056	342
+	2	El Pla de Santa Maria	964	41.36336	1.29152	338
+	2	El Llano Santa María	2269	19.78389	-99.08639	323
+	2	Villa Santa Maria	1471	41.9513	14.35148	309
+	2	Mosso Santa Maria	1467	45.64958	8.13682	301
+	2	La Raya de Santa María	2479	8.16636	-80.81638	288
+	2	Torre de Santa María	948	39.25441	-6.1161	283
+	2	Torre di Santa Maria	1466	46.23356	9.85228	261
+	2	Vega de Santa María	959	40.83618	-4.64287	213
+	2	Aldealengua de Santa María	959	41.46196	-3.46723	195
+	2	Vila Santa Maria	368	-2.38021	-56.98966	100
+santa maria a monte	0	Santa Maria a Monte	1470	43.70793	10.69196	381
+santa maria a vico	0	Santa Maria A Vico	1461	41.02611	14.46515	415
+santa maria acatepec	0	Santa María Acatepec	2275	16.14841	-97.51261	307
+santa maria actipac	0	Santa María Actipac	2269	19.85571	-98.74613	356
+santa maria actipan	1	Actipan de Morelos	2272	18.96003	-97.79904	385
+santa maria acu	0	Santa María Acú	2278	20.54713	-90.16347	316
+santa maria acuexcomac	1	Acuexcomac	2272	19.03742	-98.38501	365
+santa maria acuitlapilco	1	Acuitlapilco	2282	19.27333	-98.23542	413
+santa maria ajoloapan	0	Santa María Ajoloapan	2269	19.76282	-98.96032	425	Tecámac
+	0	Santa María Ajoloapan	2269	19.97694	-99.04472	396	Hueypoxtla
+santa maria alotepec	0	Santa María Alotepec	2275	17.0936	-95.85522	303
+santa maria amajac	0	Santa María Amajac	2273	20.22852	-98.99823	318	San Salvador
+	0	Santa María Amajac	2273	20.3244	-98.74172	317	Atotonilco el Grande
+santa maria amealco	0	Santa María Amealco	2273	20.23717	-99.54979	329
+santa maria apasco	1	Santa María Apazco	2275	17.63451	-97.10065	265
+santa maria apaxco	0	Santa María Apaxco	2269	19.94995	-99.19201	357
+santa maria apazco	0	Santa María Apazco	2275	17.63451	-97.10065	265
+santa maria apparente	0	Santa Maria Apparente	1472	43.29661	13.69223	348
+santa maria aranzazu santa maria	0	Santa María Aranzazú (Santa María)	2269	18.98833	-99.65056	342
+santa maria aserradero	2	San Francisco Independencia (Santa María Aserradero)	2272	19.06889	-97.43028	342
+santa maria asuncion	0	Santa María Asunción	2273	20.15545	-98.26942	348
+	1	Santa María	2270	16.76982	-98.39103	335
+santa maria asuncion tlaxiaco	1	Heroica Ciudad de Tlaxiaco	2275	17.26868	-97.68032	424
+santa maria atarasquillo	0	Santa María Atarasquillo	2269	19.32693	-99.46058	414
+santa maria atexcac	0	Santa María Atexcac	2272	19.13602	-98.49684	348
+santa maria aticpac	1	Santa María Actipac	2269	19.85571	-98.74613	356
+santa maria atlihuetzian	0	Santa María Atlihuetzian	2282	19.37697	-98.17775	343
+santa maria atzompa	0	Santa María Atzompa	2275	17.10165	-96.77686	434
+santa maria axoloapan	1	Santa María Ajoloapan	2269	19.97694	-99.04472	396	Hueypoxtla
+santa maria ayoquezco de aldama	1	Ayoquezco de Aldama	2275	16.68431	-96.84358	358
+santa maria azompa	1	Santa María Atzompa	2275	17.10165	-96.77686	434
+santa maria batha	0	Santa María Batha	2273	20.22635	-99.25104	328
+santa maria begona	0	Santa María Begoña	2283	20.7466	-100.3176	331
+santa maria boa vista	1	Santa Maria da Boa Vista	360	-8.80778	-39.82556	463
+santa maria camotlan	0	Santa María Camotlán	2275	17.89853	-97.69298	320
+santa maria canchesda	0	Santa María Canchesdá	2269	19.85937	-100.0482	325
+santa maria capua vetere	0	Santa Maria Capua Vetere	1461	41.08156	14.25342	450
+santa maria capua vetiri	1	Santa Maria Capua Vetere	1461	41.08156	14.25342	450
+santa maria centro	0	Santa Maria Centro	706	16.59871	-22.90437	329
+santa maria chachoapam	0	Santa María Chachoápam	2275	17.52573	-97.28435	265
+santa maria chachoapan	1	Santa María Chachoápam	2275	17.52573	-97.28435	265
+santa maria chico ometepec	1	Santa María Chicometepec	2275	16.17408	-97.96461	317
+santa maria chicometepec	0	Santa María Chicometepec	2275	16.17408	-97.96461	317
+santa maria chilapa de diaz	0	Santa María Chilapa de Díaz	2275	17.51667	-97.68333	323
+santa maria chimalapa	0	Santa María Chimalapa	2275	16.90639	-94.68333	341
+santa maria chimalhuacan	0	Santa María Chimalhuacán	2269	19.42155	-98.95038	485
+santa maria chiquimula	0	Santa María Chiquimula	1146	15.02992	-91.3292	384
+santa maria citendeje	0	Santa María Citendeje	2269	19.78161	-99.92824	379
+santa maria coatepec	0	Santa Maria Coatepec	2272	19.10924	-97.59253	374
+santa maria codifiume	0	Santa Maria Codifiume	1463	44.66424	11.65099	326
+santa maria coghinas	0	Santa Maria Coghinas	1457	40.90423	8.86383	310
+santa maria colotepec	0	Santa María Colotepec	2275	15.89794	-96.93848	314
+santa maria conchesda	1	Santa María Canchesdá	2269	19.85937	-100.0482	325
+santa maria coronanco	1	Coronango	2272	19.1209	-98.30594	417
+santa maria coronango	1	Coronango	2272	19.1209	-98.30594	417
+santa maria cortijo	0	Santa María Cortijo	2275	16.45139	-98.2858	304
+santa maria cortijos	1	Santa María Cortijo	2275	16.45139	-98.2858	304
+santa maria coyomeapan	1	Coyomeapan	2272	18.28206	-96.99336	305
+santa maria coyotepec	0	Santa María Coyotepec	2275	16.96663	-96.70513	306
+santa maria cuevas	0	Santa María Cuevas	2269	19.86737	-99.09753	353
+santa maria da barreira	1	Santa Maria das Barreiras	363	-8.87167	-49.71278	434
+santa maria da boa vista	0	Santa Maria da Boa Vista	360	-8.80778	-39.82556	463
+santa maria da boca do acre	1	Boca do Acre	368	-8.75222	-67.39778	454
+santa maria da boca do monte	1	Santa Maria	380	-29.68417	-53.80694	543
+santa maria da feira	1	Feira	2685	40.92535	-8.54277	421
+santa maria da serra	0	Santa Maria da Serra	373	-22.56722	-48.16056	372
+santa maria da vitoria	0	Santa Maria da Vitória	369	-13.38814	-44.19868	460
+santa maria darsachena	1	Arzachena	1457	41.0762	9.39055	379
+santa maria das barreiras	0	Santa Maria das Barreiras	363	-8.87167	-49.71278	434
+santa maria daxtho	1	Pino Suárez	2273	20.24728	-99.42099	303
+santa maria de abajo	1	Santa María Transpontina	2288	21.4149	-102.2572	315
+santa maria de avioso	0	Santa Maria de Avioso	2683	41.2679	-8.60586	374
+santa maria de barbera	1	Barberà del Vallès	964	41.5159	2.12457	449
+santa maria de belem	0	Santa Maria de Belém	2672	38.7	-9.2	363
+santa maria de belem do grao para	1	Belém	363	-1.45583	-48.50444	618
+santa maria de caparo	0	Santa María de Caparo	3713	7.71412	-71.46466	100
+santa maria de cayon	0	Santa María de Cayón	957	43.30849	-3.8368	383
+santa maria de chicmo	0	Santa Maria de Chicmo	2510	-13.65718	-73.4946	280
+santa maria de corco	1	L'Esquirol	964	42.03333	2.36667	334
+santa maria de el real	1	Santa María del Real	1219	14.76667	-85.95	403
+santa maria de enmedio	0	Santa María de Enmedio	2288	21.41938	-102.22231	301
+santa maria de fe	1	Santa María	2715	-26.78371	-56.94333	332
+santa maria de gatica	1	Gatika	960	43.36313	-2.87294	314
+santa maria de guadalupe	0	Santa María de Guadalupe	2269	19.82111	-99.12778	363
+	1	Santa María del Oro	2288	19.58626	-102.9088	100
+santa maria de guaymas	0	Santa María de Guaymas	2287	28.1399	-110.69252	317
+santa maria de huert	1	Santa María de Huerta	959	41.26667	-2.16667	262
+santa maria de huerta	0	Santa María de Huerta	959	41.26667	-2.16667	262
+santa maria de huerto	1	Santa María de Huerta	959	41.26667	-2.16667	262
+santa maria de ilocos	1	Santa Maria	2548	17.3665	120.4808	356	17.37° N 120.48° E
+santa maria de ipire	0	Santa María de Ipire	3714	8.81556	-65.3225	100
+santa maria de itabira	0	Santa Maria de Itabira	378	-19.44944	-43.1125	402
+santa maria de jesus	0	Santa María de Jesús	1149	14.49452	-90.71036	434
+santa maria de jetiba	0	Santa Maria de Jetibá	379	-20.02745	-40.74336	462
+santa maria de la alameda	0	Santa María de la Alameda	963	40.59492	-4.25772	300
+santa maria de la begonia	1	Santa María Begoña	2283	20.7466	-100.3176	331
+santa maria de la isla	0	Santa María de la Isla	959	42.35533	-5.9287	280
+santa maria de la nieva	1	Santa María la Real de Nieva	959	41.06998	-4.40709	312
+santa maria de la paz	0	Santa María de la Paz	2289	21.51229	-103.40753	323
+	0	Santa María de la Paz	2298	22.38786	-102.25697	302
+santa maria de la vega	0	Santa María de la Vega	959	42.08497	-5.80851	269
+santa maria de las hoyas	0	Santa María de las Hoyas	959	41.77145	-3.14172	230
+santa maria de leuca	1	Santa Maria di Leuca	1460	39.80031	18.35674	310
+santa maria de los angeles	0	Santa María de los Ángeles	2294	19.78629	-100.19938	323
+	0	Santa María de los Ángeles	2289	22.28366	-101.8652	313
+	0	Santa María de los Ángeles	2288	22.17361	-103.22456	299
+santa maria de los banos	0	Santa María de los Baños	2283	20.7905	-100.3131	326
+santa maria de los caballeros	0	Santa María de los Caballeros	959	40.38925	-5.45112	209
+santa maria de luanco	1	Luanco	965	43.61517	-5.79344	402
+santa maria de muros de nalon	1	Muros de Nalón	965	43.54277	-6.10348	327
+santa maria de nieva	1	Santa María la Real de Nieva	959	41.06998	-4.40709	312
+santa maria de nunchia	1	Baraya	649	3.15333	-75.05306	364
+santa maria de ordas	0	Santa María de Ordás	959	42.72653	-5.82301	257
+santa maria de otaens	1	Otaéz	2292	24.70034	-105.9957	100
+santa maria de otaes	1	Otaéz	2292	24.70034	-105.9957	100
+santa maria de otaez	1	Otaéz	2292	24.70034	-105.9957	100
+santa maria de palautordera	0	Santa Maria de Palautordera	964	41.69417	2.44566	389
+santa maria de sada	1	Sada	962	43.35619	-8.25796	416
+santa maria de sando	0	Santa María de Sando	959	40.97909	-6.12904	223
+santa maria de suassuhy	1	Santa Maria do Suaçuí	378	-18.19028	-42.41417	411
+santa maria de valverde	0	Santa María de Valverde	959	41.93479	-5.9356	201
+santa maria degli angeli	0	Santa Maria degli Angeli	1475	43.05691	12.57497	389
+santa maria dei sabbioni	0	Santa Maria dei Sabbioni	1466	45.24386	9.83927	256
+santa maria del berrocal	0	Santa María del Berrocal	959	40.50845	-5.40483	272
+santa maria del buaraje	0	Santa María del Buaraje	2287	27.30259	-109.80213	302
+santa maria del buen ayre	1	Buenos Aires	118	-34.61315	-58.37723	676
+santa maria del cami	0	Santa Maria del Camí	953	39.65111	2.77317	378
+santa maria del campo	0	Santa María del Campo	959	42.13304	-3.97283	284
+	1	Santa María del Campo Rus	951	39.55942	-2.42306	289
+santa maria del campo rus	0	Santa María del Campo Rus	951	39.55942	-2.42306	289
+santa maria del cedro	0	Santa Maria del Cedro	1456	39.7462	15.83638	318
+santa maria del invierno	0	Santa María del Invierno	959	42.44288	-3.43782	190
+santa maria del llano	0	Santa María del Llano	2269	19.63444	-99.725	361
+santa maria del molise	0	Santa Maria del Molise	1473	41.55285	14.36762	241
+santa maria del monte	0	Santa María del Monte	2269	19.2912	-99.82046	359
+	0	Santa María del Monte	2272	18.54117	-97.1999	347
+	1	Santa María del Monte de Cea	959	42.49137	-5.11689	252
+santa maria del monte de cea	0	Santa María del Monte de Cea	959	42.49137	-5.11689	252
+santa maria del oro	0	Santa María del Oro	2292	25.94944	-105.36444	377
+	0	Santa María del Oro	2295	21.33352	-104.58685	365
+	0	Santa María del Oro	2288	19.58626	-102.9088	100
+santa maria del palmar	1	El Palmar	2283	20.69342	-99.7078	346
+santa maria del paramo	0	Santa María del Páramo	959	42.35512	-5.75151	350
+santa maria del pino	1	Pino Suárez	2273	20.24728	-99.42099	303
+santa maria del real	0	Santa María del Real	1219	14.76667	-85.95	403
+santa maria del refugio	0	Santa María del Refugio	2286	20.4397	-100.80121	348
+santa maria del rio	0	Santa María del Río	2268	21.79615	-100.73815	412
+santa maria del rosario	0	Santa María del Rosario	2275	17.35168	-97.59476	181
+santa maria del toachi	0	Santa María del Toachi	892	-0.64004	-79.22955	100
+santa maria del tule	0	Santa María del Tule	2275	17.0468	-96.63629	388
+santa maria del val	0	Santa María del Val	951	40.50439	-2.04115	203
+santa maria del valle	0	Santa María del Valle	2288	20.87858	-102.38	362
+	0	Santa María del Valle	2497	-9.86305	-76.16945	100
+santa maria della versa	0	Santa Maria della Versa	1466	44.98757	9.29976	319
+santa maria di castellabate	1	Santa Maria	1461	40.29782	14.95214	358

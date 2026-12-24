@@ -1,0 +1,1249 @@
+#9b12d0181f73
+phu thien su	1	Putian	626	25.43944	119.01028	619
+phu tho	0	Phú Thọ	3743	21.39963	105.22221	496
+phu thong	0	Phủ Thông	3742	22.27314	105.87943	100
+phu thuan	1	Fushun	631	41.88669	123.94363	615
+	1	Đại Cường	3766	15.85	108.08333	393
+phu thuong	0	Phú Thương	3739	21.08734	105.80671	459
+phu to	1	Phú Thọ	3743	21.39963	105.22221	496
+phu tu son	1	Từ Sơn	3758	21.1	105.96667	482
+phu tuc	0	Phú Túc	3755	13.19682	108.69043	408
+phu vang	0	Phú Vang	3770	16.43911	107.71438	100
+phu vinh	1	Trà Vinh	3751	9.94719	106.34225	520
+phu wiang	0	Phu Wiang	3353	16.65259	102.37555	100
+phu xuyen	0	Phú Xuyên	3739	20.74549	105.91363	100
+phu yen	0	Phù Yên	3744	21.26331	104.64439	100
+phuang	2	Chum Phuang	3347	15.34861	102.74161	100
+phuc	2	Cổ Phúc	3745	21.75585	104.82768	100
+phuc chau	1	Fuzhou	626	26.06139	119.30611	661	26.06° N 119.31° E
+phuc loi	0	Phúc Lợi	3739	21.04507	105.9294	482
+phuc son	0	Phúc Sơn	3737	18.96667	105.05	389
+phuc tho	0	Phúc Thọ	3739	21.10345	105.54551	100
+	2	Xã Phúc Thọ	3752	11.80701	108.12875	100
+phuc trach	0	Phúc Trạch	3738	18.13333	105.76667	375
+phuc yen	0	Phúc Yên	3743	21.23695	105.70483	526
+phue	2	Ban Phue	3352	17.68877	102.47878	100
+phueng	2	Suan Phueng	3327	13.5429	99.33961	100
+	2	Huai Phueng	3345	16.65038	103.91005	100
+phuentsholing	1	Phuntsholing	427	26.85164	89.38837	444
+phuentsolingo	1	Phuntsholing	427	26.85164	89.38837	444
+phuket	0	Phuket	3317	7.89059	98.3981	490
+	2	Mueang Phuket	3317	7.86338	98.36437	100
+phuketas	1	Phuket	3317	7.89059	98.3981	490
+phul	2	Rampura Phul	1383	30.27563	75.24253	471
+phulabani	1	Phulbāni	1387	20.48101	84.23063	457
+phulbam	1	Phulbāni	1387	20.48101	84.23063	457
+phulbani	0	Phulbāni	1387	20.48101	84.23063	457
+phulera	0	Phulera	1375	26.87401	75.24171	442
+	1	Phulra	2565	34.33524	73.05555	355
+phuljhuri	0	Phuljhuri	254	22.2	90.06667	412
+phulji	1	Goth Phulji	2566	26.88099	67.68239	390
+phulpur	0	Phulpur	1366	25.54895	82.0895	436
+	0	Phūlpur	1366	26.07779	82.87608	395
+phulra	0	Phulra	2565	34.33524	73.05555	355
+phultala	0	Phultala	253	22.71673	89.51194	458
+phulwari sharif	0	Phulwari Sharif	1376	25.57765	85.07246	491
+phulwartanr	0	Phulwartanr	1389	23.77303	86.23207	377
+phum	2	Thong Pha Phum	3319	14.74345	98.63101	100
+phum achaleak	1	Aachar Leak	1616	12.72553	104.89426	376
+phum amelang	1	Âmleăng	1630	11.7996	104.34389	354
+phum ampil	1	Banteay Ampil	1633	14.23663	103.12949	363
+	1	Ampil	1633	14.04652	103.54616	310
+phum ampil pram doem	1	Ampil Pram Daeum	1632	13.26005	102.76972	411
+phum anchang rung	1	Anhchanh Rung	1630	12.35209	104.42551	373
+phum anchoeum	1	Phumĭ Ânhchaeum	1621	11.84714	105.71424	414
+phum andaung pau	1	Phumĭ Ândong Poŭthĭ	1619	11.35975	105.80812	370
+phum andaung por	1	Phumĭ Ândong Poŭthĭ	1619	11.35975	105.80812	370
+phum andong por	1	Phumĭ Ândong Poŭthĭ	1619	11.35975	105.80812	370
+phum angkol	1	Angkoul	1636	10.46701	104.38554	394
+phum angkor	1	Phumĭ Ângkôr Borei	1618	10.99497	104.97477	405
+phum angkor sar	1	Angkor Sar	1626	11.25152	105.62256	399
+phum anhchanh rung	1	Anhchanh Rung	1630	12.35209	104.42551	373
+phum anlong vien	1	Anlong Phe	1622	13.53631	105.60907	362
+phum anlung run	1	Anlong Run	1632	13.16709	103.02527	365
+phum anlung vil	0	Phum Ânlŭng Vĭl	1632	13.08339	103.23503	422
+phum ba key	1	Bar Kaev	1614	13.6862	107.21417	100
+phum banon	1	Banan	1632	12.93964	103.14239	100
+phum bavel	1	Bavel	1632	13.25128	102.87795	100
+phum bavet	1	Bavet	1619	11.06317	106.13557	464
+phum beng mea lea	1	Boeng Mealea	1615	13.47052	104.22903	343
+phum beng meatea	1	Boeng Mealea	1615	13.47052	104.22903	343
+phum boeng mealea	1	Boeng Mealea	1615	13.47052	104.22903	343
+phum boeung trakoun	1	Boeung Trakoun	1620	13.98676	102.85681	390
+phum chhlong	1	Chhloung	1624	12.2561	105.97004	382
+phum damnak chas	1	Damnak Khchas	1615	13.49644	103.40992	381
+phum damrey phong	1	Damrei Phong	1624	12.1692	106.08044	396
+phum damrey slap	1	Damrei Slab	1616	12.90202	104.69335	350
+phum dar	1	Dar	1621	11.78851	106.09334	436
+phum daun yay	1	Doun Yay	1629	10.77998	104.44382	376
+phum han chey	1	Han Chey	1635	12.14333	105.52702	369
+phum hanchey	1	Han Chey	1624	12.25816	105.94835	380
+phum hanchey leu	1	Han Chey	1624	12.25816	105.94835	380
+phum kalop	1	Kou Loab	1624	12.54091	106.06247	361
+phum kampong thkov	1	Kampong Thkov	1615	13.60001	103.41678	376
+phum kandal kaoh	1	Kaoh Kaev	1617	11.44004	105.22589	330
+phum kandal phumi	1	Roka Khnaor	1621	12.24616	105.76142	394
+phum kanhchor	1	Kanhchor	1624	12.30665	106.04065	373
+phum kaoh samraong	1	Kaoh Samraong	1621	12.05816	105.52438	345
+phum kaoh trung	0	Phum Kaôh Trŭng	1624	12.4964	105.99169	302
+phum kas kralo	1	Koas Krala	1632	12.75588	103.25514	100
+phum kbal kas	1	Phum Kaôh Trŭng	1624	12.4964	105.99169	302
+phum kdol	1	Kdol	1630	12.23879	104.27848	375
+phum khpop a teav	1	Khpob Ateav	1617	11.06276	105.19025	373
+phum kien chrey	1	Kien Chrey	1635	12.06929	105.49638	348
+phum koas krala	1	Koas Krala	1632	12.75588	103.25514	100
+phum kok kong	1	Phumĭ Koŭk Kóng	1626	11.72915	105.58272	383
+phum kou leap	1	Kou Loab	1624	12.54091	106.06247	361
+phum kou loap	1	Kou Loab	1624	12.54091	106.06247	361
+phum krakor	0	Phum Krâkôr	1624	12.49519	106.02248	362
+phum lobaeuk khchar	1	Nokor Pheas	1615	13.64686	103.73367	312
+phum lovea	1	Lvea	1615	13.48462	103.71438	341
+phum lovea sar leu	1	Lvea Sa	1617	11.45521	105.18987	327
+phum neang sav	1	Neang Sav	1616	12.55369	104.49388	342
+phum ny peich	1	Phumĭ Nĭpéch	1616	12.9223	104.78128	348
+phum o krasa	1	Ou Krasar	1636	10.55536	104.2883	387
+phum olok	1	Phumĭ Âu Lœ̆k	1616	13.52018	105.07261	318
+phum pahal	1	Pal Hal	1631	13.79226	104.97859	100
+phum paoy pet	1	Paoy Paet	1620	13.65805	102.56365	500
+phum pir	0	Phum Pir	1614	13.71435	106.98947	315
+phum pongro	1	Pongro	1624	12.25652	105.92166	389
+phum prek neak luong	1	Preaek Khsay Kha	1626	11.26235	105.28607	399
+phum prek neal luong	1	Preaek Khsay Kha	1626	11.26235	105.28607	399
+phum prek samann	1	Preaek Saman	1624	12.28412	106.02723	395
+phum prek samraong	1	Khsach Andaet	1624	12.2522	105.86726	352
+phum prek thmey	1	Koah Thum	1617	11.12421	105.05722	100
+phum prey chen	1	Ou Char	1632	13.10691	103.18723	415
+phum riang	1	Chaiya	3314	9.38625	99.19861	409
+phum roca kandal	1	Roka Kandal	1624	12.46134	106.02807	370
+phum rocar khnor kandal	1	Roka Khnaor	1621	12.24616	105.76142	394
+phum romlich	1	Rumchek	1635	12.09168	105.51117	351
+phum rumchek	1	Rumchek	1635	12.09168	105.51117	351
+phum sala krau	1	Sala Krau	1634	12.95612	102.60891	100
+phum sala krau 1	1	Sala Krau	1634	12.95612	102.60891	100
+phum samrong	1	Samraong Kraom	1629	10.71879	104.57197	310
+phum sar oudong	1	Ŏdŏngk	1616	11.82252	104.74359	390
+phum sdoc ach romeas	1	Phumĭ Rôméas	1630	12.06904	104.52382	339
+phum sdok ach romeas	1	Phumĭ Rôméas	1630	12.06904	104.52382	339
+phum sre ambel	1	Srae Ambel	1623	11.12212	103.75383	100
+phum stoeng chhay	1	Stueng Chhay	1623	10.94238	103.79716	342
+phum stoeng hhay	1	Stueng Chhay	1623	10.94238	103.79716	342
+phum taluh	1	Ta Loas	1632	12.8079	103.46023	100
+phum taong maong	1	Reaksmei Sameakki	1628	11.60167	104.17601	366
+phum thma pok	1	Thma Puok	1620	13.93987	103.05307	100
+phum thnal krabei	1	Bak Khlang	1623	11.56903	102.95542	100
+phum ti muoy	0	Phum Ti Muoy	1623	11.5266	102.98675	307
+phum trapeang chan	1	Trapeang Chan	1630	12.47191	104.41047	377
+phum trapeang montrey	1	Phumĭ Trâpeăng Môntrei	1629	10.69563	104.57725	330
+phum tuk kraham	1	Tuek Kraham	1631	14.21497	104.9469	389
+phum yeang	1	Yeang	1615	13.54972	103.60905	421
+phumi achar lerk	1	Aachar Leak	1616	12.72553	104.89426	376
+phumi achary leak	1	Aachar Leak	1616	12.72553	104.89426	376
+phumi achen	0	Phumĭ Achén	1624	12.87717	105.93833	319
+phumi amleang	1	Âmleăng	1630	11.7996	104.34389	354
+phumi ampil	1	Banteay Ampil	1633	14.23663	103.12949	363
+	1	Ampil	1633	14.04652	103.54616	310
+phumi ampil leu	0	Phumĭ Âmpĭl Leu	1635	12.00923	105.43409	421
+phumi ampil pram daeum	1	Ampil Pram Daeum	1632	13.26005	102.76972	411
+phumi ampil pram deum	1	Ampil Pram Daeum	1632	13.26005	102.76972	411
+phumi ampou prey	1	Ampov Prey	1617	11.38712	104.87958	388
+phumi anasong	1	Khŭm Ânsaông	1626	11.12893	105.544	388
+phumi andong chrey	1	Phumĭ Ândong Snay	1630	12.16682	104.66882	381
+phumi andong pou	1	Phumĭ Ândong Poŭthĭ	1619	11.35975	105.80812	370
+	1	Andoung Pou	1616	12.28309	105.12236	362
+phumi andong pouthi	0	Phumĭ Ândong Poŭthĭ	1619	11.35975	105.80812	370
+	1	Andoung Pou	1616	12.28309	105.12236	362
+phumi andong snay	0	Phumĭ Ândong Snay	1630	12.16682	104.66882	381
+phumi andong trabek	1	Andoung Trabaek	1619	11.58003	105.76523	377
+phumi angk tasaom	1	Ângk Tasaôm	1618	11.0129	104.67292	421
+phumi angkor ang	1	Angkor Angk	1626	11.16057	105.31443	371
+phumi angkor ban	1	Khŭm Ângkôr Ban	1635	11.95581	105.20791	388
+phumi angkor borei	0	Phumĭ Ângkôr Borei	1618	10.99497	104.97477	405
+phumi angkor chey	1	Ângkôr Chey	1629	10.82508	104.65071	362
+phumi angkor sa	1	Angkor Sar	1626	11.25152	105.62256	399
+phumi angkoui	1	Angkoul	1636	10.46701	104.38554	394
+phumi angkoul	1	Angkoul	1636	10.46701	104.38554	394
+phumi anhchaeum	0	Phumĭ Ânhchaeum	1621	11.84714	105.71424	414
+phumi anhchanh rung	1	Anhchanh Rung	1630	12.35209	104.42551	373
+phumi anlong romiet	1	Anlong Romiet	1617	11.4222	104.80271	370
+phumi anlong run	1	Anlong Run	1632	13.16709	103.02527	365
+phumi anlong vil	1	Phum Ânlŭng Vĭl	1632	13.08339	103.23503	422
+phumi anlung romeat	1	Anlong Romiet	1617	11.4222	104.80271	370
+phumi anlung run	1	Anlong Run	1632	13.16709	103.02527	365
+phumi anlung vil	1	Phum Ânlŭng Vĭl	1632	13.08339	103.23503	422
+phumi antong vien	1	Anlong Phe	1622	13.53631	105.60907	362
+phumi antung vien	1	Anlong Phe	1622	13.53631	105.60907	362
+phumi arak tnaot 1	1	Areaks Tnaot	1635	12.36698	105.63799	387
+phumi araks tnaot	1	Areaks Tnaot	1635	12.36698	105.63799	387
+phumi au loek	0	Phumĭ Âu Lœ̆k	1616	13.52018	105.07261	318
+phumi ba kev	1	Bar Kaev	1614	13.6862	107.21417	100
+phumi bahal	1	Pal Hal	1631	13.79226	104.97859	100
+phumi banan	1	Banan	1632	12.93964	103.14239	100
+phumi baray	1	Baray	1616	12.39429	105.07518	100
+phumi bat trang	1	Bet Trang	1637	10.60721	103.62246	361
+phumi batheay	1	Batheay	1635	11.98935	104.94208	100
+phumi batt doeng	1	Odongk	1628	11.68267	104.69945	100
+phumi bavet 1	1	Bavet	1619	11.06317	106.13557	464
+phumi bavil	1	Bavel	1632	13.25128	102.87795	100
+phumi boeng mealea	1	Boeng Mealea	1615	13.47052	104.22903	343
+phumi bung lung	1	Banlung	1614	13.73939	106.98727	423
+phumi chealea	1	Chealea	1635	11.91042	104.92953	384
+phumi chhlong	1	Chhloung	1624	12.2561	105.97004	382
+phumi chhnok tru	1	Chhnok Tru	1630	12.51508	104.45148	377
+phumi chhuk	1	Chhuk	1629	10.83644	104.45528	100
+phumi chrung salau	1	Sdach Kong Khang Cheung	1629	10.60595	104.55338	372
+phumi daeum dong	1	Daeum Doung	1629	10.703	104.64896	342
+phumi dak por	1	Dak Por	1628	11.4498	104.18947	344
+phumi damnak chas	1	Damnak Khchas	1615	13.49644	103.40992	381
+phumi damphiet	1	Dang Phlet	1631	13.90309	105.45645	310
+phumi damrei phong	1	Damrei Phong	1624	12.1692	106.08044	396
+phumi don yay	1	Doun Yay	1629	10.77998	104.44382	376
+phumi dong khmei	1	Andoung Khmaer	1629	10.60689	104.17419	372
+phumi e lech	1	Lech	1630	12.41642	104.75247	363
+phumi e lich	1	Lech	1630	12.41642	104.75247	363
+phumi hanchey leu	1	Han Chey	1624	12.25816	105.94835	380
+phumi kampong chhnang	1	Kampong Chhnang	1630	12.25	104.66667	488
+phumi kampong sala	1	Kampong Seila	1623	11.09167	103.90078	100
+phumi kampong trabek	1	Kampong Trabaek	1626	11.14379	105.48275	392
+phumi kampong trach	1	Kampong Trach	1629	10.55847	104.46753	100
+phumi kandal phumi	1	Roka Khnaor	1621	12.24616	105.76142	394
+phumi kandoeng toch	1	Kandoeng	1618	11.29163	104.84103	453
+phumi kate vat	0	Phumĭ Katê Vat	1614	13.80575	107.24607	344
+phumi kdol	1	Kdol	1630	12.23879	104.27848	375
+phumi khchau	0	Phumĭ Khchau	1635	11.91556	105.13711	394
+phumi khnach romeas	1	Khnach Romeas	1632	13.26428	102.95043	402
+phumi khpob a teav	1	Khpob Ateav	1617	11.06276	105.19025	373
+phumi khpop a teav	1	Khpob Ateav	1617	11.06276	105.19025	373
+phumi koas krala	1	Koas Krala	1632	12.75588	103.25514	100
+phumi kokor	1	Kokor	1635	11.94062	105.37199	362
+phumi kompong trach	1	Kampong Trach	1629	10.55847	104.46753	100
+phumi kon sat	1	Koun Sat	1629	10.60058	104.27964	397
+phumi kon satv	1	Koun Sat	1629	10.60058	104.27964	397
+phumi kong noy	1	Kong Noy	1613	11.4394	104.8378	333
+phumi kou loab	1	Kou Loab	1624	12.54091	106.06247	361
+phumi kouk kong	0	Phumĭ Koŭk Kóng	1626	11.72915	105.58272	383
+phumi krang pongro	1	Krang Pongro	1613	11.44657	104.80311	364
+phumi ktol	1	Kdol	1630	12.23879	104.27848	375
+phumi kulen	1	Kuleaen	1631	13.82147	104.69824	100
+phumi kung noy	1	Kong Noy	1613	11.4394	104.8378	333
+phumi lvea 1	1	Lvea	1615	13.48462	103.71438	341
+phumi memot	1	Mémót	1621	11.82883	106.18206	423
+phumi memut	1	Mémót	1621	11.82883	106.18206	423
+phumi mlu prey	1	Mlu Prey Muoy	1631	13.80958	105.27604	352
+phumi molu prey	1	Mlu Prey Muoy	1631	13.80958	105.27604	352
+phumi neang sav	1	Neang Sav	1616	12.55369	104.49388	342
+phumi nipech	0	Phumĭ Nĭpéch	1616	12.9223	104.78128	348
+phumi o kanthor	1	Ou Kanthor	1616	12.69662	104.84151	348
+phumi o kasa	1	Ou Krasar	1636	10.55536	104.2883	387
+phumi odong	1	Ŏdŏngk	1616	11.82252	104.74359	390
+phumi odongk	1	Ŏdŏngk	1616	11.82252	104.74359	390
+phumi paoy pet	1	Paoy Paet	1620	13.65805	102.56365	500
+phumi peam lovek	1	Longveaek	1630	11.8688	104.75424	398
+phumi phaav	1	Ph’av	1635	12.02816	104.96478	384
+phumi prek khsay	1	Preaek Khsay Kha	1626	11.26235	105.28607	399
+phumi prek prasab	1	Preaek Prasab	1624	12.35367	106.03562	481
+phumi prek prasap	1	Preaek Prasab	1624	12.35367	106.03562	481
+phumi prek saman	1	Preaek Saman	1624	12.28412	106.02723	395
+phumi prek thmei	1	Koah Thum	1617	11.12421	105.05722	100
+phumi prey chek	0	Phumĭ Prey Chék	1629	10.65428	104.57124	316
+phumi roluos	1	Roluos	1613	11.44161	104.86707	355
+phumi romeas	0	Phumĭ Rôméas	1630	12.06904	104.52382	339
+phumi rumchek	1	Rumchek	1635	12.09168	105.51117	351
+phumi rung	1	Rung	1621	11.73474	106.21437	400
+phumi sala krau 1	1	Sala Krau	1634	12.95612	102.60891	100
+phumi samraong	1	Samraong	1633	14.18175	103.51761	427
+	1	Samraong Kraom	1629	10.71879	104.57197	310
+phumi samrong	1	Samraong	1633	14.18175	103.51761	427
+phumi samroung	1	Samraong	1633	14.18175	103.51761	427
+phumi sangke	1	Sangkae	1631	13.77822	105.35983	330
+phumi siem reab	1	Siem Reab	1615	11.40035	104.86384	374
+phumi siem reap	1	Siem Reab	1615	11.40035	104.86384	374
+phumi snuol	1	Snuol	1624	12.07244	106.42078	422
+phumi sre ambel	1	Srae Ambel	1623	11.12212	103.75383	100
+phumi sre chan	1	Srae Chan	1630	11.98329	104.37484	350
+phumi sre kan	0	Phumĭ Srê Kăn	1629	10.66588	104.60602	316
+phumi suong	1	Suong	1621	11.91178	105.65821	448
+phumi svay rieng	1	Svay Rieng	1619	11.08785	105.79935	438
+phumi talon	1	Ta Loas	1632	12.8079	103.46023	100
+phumi talun	1	Ta Loas	1632	12.8079	103.46023	100
+phumi tang krasang	1	Tăng Krâsăng	1616	12.56743	105.04559	411
+phumi taong maong	1	Reaksmei Sameakki	1628	11.60167	104.17601	366
+phumi thbeng meanchey	1	Tbeng Meanchey	1631	13.80731	104.98046	439
+phumi thkov	1	Kampong Thkov	1615	13.60001	103.41678	376
+phumi thma pok	1	Thma Puok	1620	13.93987	103.05307	100
+phumi thnal krabei	1	Bak Khlang	1623	11.56903	102.95542	100
+phumi tnaot	0	Phumĭ Tnaôt	1616	12.94731	104.56914	434
+phumi tnaot chum	0	Phumĭ Tnaôt Chŭm	1616	12.52314	105.06288	388
+phumi toek kraham	1	Tuek Kraham	1631	14.21497	104.9469	389
+phumi trapeang chan	1	Trapeang Chan	1630	12.47191	104.41047	377
+phumi trapeang montrei	0	Phumĭ Trâpeăng Môntrei	1629	10.69563	104.57725	330
+phumi veal sre	0	Phumĭ Véal Srê	1618	10.98081	104.77828	465
+phumi veal tonsay	0	Phumĭ Véal Tônsay	1628	11.69616	104.58062	440
+phumi veal tunsay	1	Phumĭ Véal Tônsay	1628	11.69616	104.58062	440
+phumi yeang dangkum 1	1	Yeang Dangkum	1620	13.7547	102.75564	390
+phumi yoi tong	1	Phumĭ Yoŭl Toŭng	1624	12.88339	105.86107	316
+phumi yol tong	1	Phumĭ Yoŭl Toŭng	1624	12.88339	105.86107	316
+phumi youl toung	0	Phumĭ Yoŭl Toŭng	1618	11.28233	104.73796	465
+	0	Phumĭ Yoŭl Toŭng	1624	12.88339	105.86107	316
+phun	2	Wang Sai Phun	3349	16.3885	100.53801	395
+phunchholing	1	Phuntsholing	427	26.85164	89.38837	444
+phung	0	Phùng	3739	21.08902	105.65901	100
+	2	Trung Phụng	3739	21	105.83333	423
+phung hiep	0	Phụng Hiệp	3753	9.77972	105.7338	100
+phung nga	1	Phang Nga	3334	8.45091	98.52985	399
+phung nghia	0	Phụng Nghia	3739	20.95	105.71667	406
+phung niep	1	Phụng Hiệp	3753	9.77972	105.7338	100
+phung phek neak luong	1	Preaek Khsay Kha	1626	11.26235	105.28607	399
+phuntsholing	0	Phuntsholing	427	26.85164	89.38837	444
+phuntsoling	1	Phuntsholing	427	26.85164	89.38837	444
+phuoc	2	Tuy Phước	3755	13.82738	109.16651	100
+	2	Tiên Phước	3766	15.48819	108.30736	100
+	2	Mỹ Phước	3757	10.47711	106.19256	100
+phuoc an	0	Phước An	3762	12.71298	108.30148	440
+	1	Tiên Phước	3766	15.48819	108.30736	100
+phuoc buu	1	Thị Trấn Phước Bửu	3746	10.53472	107.40202	472
+phuoc dan	0	Phước Dân	3760	11.52696	108.92996	100
+phuoc hoa	0	Phước Hòa	3748	12.1	107.11667	419
+phuoc loc	1	Đại Đồng	3766	15.87439	108.02133	403
+phuoc long	2	Thị Trấn Phước Long	3749	9.43753	105.46217	100
+phuoc tho	1	Thị Trấn Đất Đỏ	3746	10.49093	107.27014	431
+phuoc tinh	1	Ấp Phước Tĩnh	3746	10.4	107.18333	434
+phuong	2	Đan Phượng	3739	21.08917	105.6625	460
+	2	Thụy Phương	3739	21.08333	105.78333	414
+phuong heip	1	Phụng Hiệp	3753	9.77972	105.7338	100
+phuong linh	0	Phương Linh	3743	21.46709	105.09871	357
+phuong nghia	1	Phụng Nghia	3739	20.95	105.71667	406
+phuong son	1	Fengshan	3554	22.62659	120.36126	555
+phuong tri	1	Đan Phượng	3739	21.08917	105.6625	460
+phup kalan	0	Phūp Kalān	1377	26.64454	78.87359	410
+phusro	0	Phusro	1389	23.75644	86.0051	527
+phut	2	Don Phut	3367	14.59135	100.62818	100
+phut phon	2	Trakan Phut Phon	3355	15.61183	105.02147	100
+phuta shahr	1	Nanauta	1366	29.71215	77.41728	427
+phutaditjhaba	1	Phuthaditjhaba	3844	-28.52423	28.81582	493
+phuthaditjhaba	0	Phuthaditjhaba	3844	-28.52423	28.81582	493
+phuttha monthon	1	Salaya	3343	13.802	100.32111	100
+phutthabat	2	Phra Phutthabat	3367	14.72609	100.79584	476
+phutthaisong	0	Phutthaisong	3351	15.54783	103.02467	100
+phw	1	Phalaborwa	3845	-23.94299	31.14107	504
+phx	1	Phoenix	3655	33.44838	-112.07404	622
+phy	1	Phetchabun	3368	16.41904	101.16056	470
+phyeng thaik	1	Pyeongtaek	1676	36.99472	127.08889	556
+phyeng yang	1	Pyongyang	1662	39.03385	125.75432	681
+phyl village	2	Jan-Phyl Village	3621	28.018	-81.77	375
+phyle	1	Fylí	1130	38.10235	23.66901	468
+phylla	1	Fílla	1127	38.44177	23.68306	317
+phyong yang	1	Pyongyang	1662	39.03385	125.75432	681
+physcus	1	Marmaris	3470	36.855	28.27417	453
+pi	1	Pyay	2103	18.81996	95.21562	513
+	1	Pitong	614	30.80993	103.88253	100
+pi chan	1	Shanshan	611	42.8675	90.20463	100
+pi chiang	1	Yingpan	610	26.45	99.15	457
+pi chiang she chih chu	1	Yingpan	610	26.45	99.15	457
+pi hsien	1	Feicheng	622	35.26056	117.9675	491	Linyi Shi
+	1	Pitong	614	30.80993	103.88253	100
+pi kou	1	Bikou	613	32.74583	105.24139	421
+pi kou tschon	1	Bikou	613	32.74583	105.24139	421
+pi la khat	0	Pi La Khat	2102	16.46168	96.26459	362	16.46° N 96.26° E
+	0	Pi La Khat	2102	16.64245	96.3777	314	16.64° N 96.38° E
+pi mai	1	Phimai	3347	15.22324	102.49473	412
+pi ner	1	Nofit	1335	32.75995	35.1475	338
+pi ridz	1	Pea Ridge	3630	36.45396	-94.1152	372	Benton County
+pi ridzh	1	Pea Ridge	3630	36.45396	-94.1152	372	Benton County
+pi shan	1	Bishan	624	29.59491	106.22476	531	Chongqing
+pi shan chen	1	Guma	611	37.59929	78.27545	100
+pi shan hsien	1	Bishan	624	29.59491	106.22476	531	Chongqing
+	1	Guma	611	37.59929	78.27545	100
+pi shan hsien cheng	1	Bishan	624	29.59491	106.22476	531	Chongqing
+pi tie	1	Bijie	616	27.30193	105.28627	606
+pi tou	1	Pitou	3551	23.895	120.47858	447
+pi tou tsun	1	Pitou	3551	23.895	120.47858	447
+pi tzu tou	1	Pizitou	3551	23.48556	120.44472	340
+pi yang	1	Biyang	619	32.73087	113.32195	100
+pi yang hsien	1	Biyang	619	32.73087	113.32195	100
+pi yuan	1	Tanghe	619	32.68545	112.83234	544
+pi yung	1	Biyong	623	27.18722	109.51	316
+pia	0	Pia	1027	42.74475	2.92043	375
+	1	Peoria	3633	40.69365	-89.58899	506
+	2	Torrevecchia Pia	1466	45.28197	9.29635	318
+	2	Rocca Pia	1471	41.93429	13.97726	229
+pia hieu	1	Hạ Hiệu	3742	22.43333	105.85	344
+piabanha	1	Tocantínia	361	-9.56361	-48.37667	389
+piacabucu	0	Piaçabuçu	366	-10.40556	-36.43444	421
+piacatu	0	Piacatu	373	-21.59222	-50.59917	374
+piacenca	1	Piacenza	1463	45.05242	9.69342	502
+piacentino	2	Carpaneto Piacentino	1463	44.91355	9.78703	368
+	2	San Giorgio Piacentino	1463	44.95198	9.73773	364
+	2	Castelvetro Piacentino	1463	45.10223	9.99041	363
+	2	Ziano Piacentino	1463	44.9998	9.39486	277
+piacenza	0	Piacenza	1463	45.05242	9.69342	502
+piacenza dadige	0	Piacenza d'Adige	1462	45.12749	11.54333	301
+piachee	1	Selma	3617	32.40736	-87.0211	429
+piachi	1	Selma	3617	32.40736	-87.0211	429
+piadena	0	Piadena	1466	45.12859	10.37101	354
+piadyky	0	Piadyky	3608	48.56202	25.06733	100
+piaejaervi	1	Pyaozerskiy	2820	65.7687	31.08925	341
+piagapo	2	Poona-Piagapo	2552	8.08333	124.11667	100
+piagge	0	Piagge	1472	43.73381	12.96851	279
+piaggie	1	Piagge	1472	43.73381	12.96851	279
+piaggine	0	Piaggine	1461	40.34498	15.37777	312
+piajarvi	1	Pyaozerskiy	2820	65.7687	31.08925	341
+piakstla	1	Piaxtla	2272	18.19922	-98.25416	312
+piakstla de abakho	1	Piaxtla de Abajo	2291	23.83257	-106.65984	328
+piala	1	Pyāla	1372	28.2663	77.31243	363
+pialba	0	Pialba	154	-25.287	152.84369	330
+pialeia	0	Piáleia	1126	39.50552	21.59523	346
+piali	1	Aléa	1123	37.45469	22.42068	347
+pialia	1	Piáleia	1126	39.50552	21.59523	346
+piam	1	Payām	1420	38.3557	45.8129	306
+piamborno	0	Piamborno	1466	45.91969	10.22526	367
+piamonte	0	Piamonte	654	1.12002	-76.32131	100
+piamontesa	1	Colonia Valdense	3674	-34.33957	-57.26246	351
+pian	2	Posht-e Pīān	1417	31.96609	49.77605	337
+pian camuno	0	Pian Camuno	1466	45.84186	10.14181	355
+pian castagnajo	1	Piancastagnaio	1470	42.85067	11.69014	350
+pian de sco	1	Pian di Scò	1470	43.64195	11.54523	337
+pian di babino	1	Babino Polje	1239	42.73538	17.55068	243
+pian di mugnone	0	Pian di Mugnone	1470	43.8181	11.29585	307
+pian di porto	2	Ponterio-Pian di Porto	1475	42.80769	12.41024	317
+pian di sco	0	Pian di Scò	1470	43.64195	11.54523	337
+pian di sko	1	Pian di Scò	1470	43.64195	11.54523	337
+pian latte	2	Montegrosso Pian Latte	1465	44.06631	7.81602	218
+pian medoc	2	Le Pian-Médoc	1015	44.95519	-0.67017	377
+piana	2	Giffoni Valle Piana	1461	40.71811	14.94235	404
+piana battolla	0	Piana Battolla	1465	44.19322	9.85345	311
+piana crixia	0	Piana Crixia	1465	44.48504	8.30805	292
+piana de greci	1	Piana degli Albanesi	1458	37.99372	13.28464	375
+piana degli albanesi	0	Piana degli Albanesi	1458	37.99372	13.28464	375
+piana dei greci	1	Piana degli Albanesi	1458	37.99372	13.28464	375
+piana di battolla	1	Piana Battolla	1465	44.19322	9.85345	311
+piana di greci	1	Piana degli Albanesi	1458	37.99372	13.28464	375
+piana di monte verna	0	Piana di Monte Verna	1461	41.16712	14.33373	314
+piana san raffaele	0	Piana San Raffaele	1467	45.1529	7.85013	330
+pianazzo	0	Pianazzo	1466	46.42815	9.3442	190
+pianbai	0	Pianbai	624	29.03109	109.09221	402
+pianbai xiang	1	Pianbai	624	29.03109	109.09221	402
+piancastagnaio	0	Piancastagnaio	1470	42.85067	11.69014	350
+pianco	0	Piancó	359	-7.19806	-37.92917	422
+piancogno	1	Piamborno	1466	45.91969	10.22526	367
+piandang	2	Tanjung Piandang	2301	5.07236	100.38105	392
+piandimeleto	0	Piandimeleto	1472	43.7232	12.40855	320
+piane	0	Piane	1472	43.09703	13.49502	318
+	1	Piane Crati	1456	39.23472	16.32313	310
+piane crati	0	Piane Crati	1456	39.23472	16.32313	310
+piane di montegiorgio	0	Piane di Montegiorgio	1472	43.11587	13.56669	320
+piane di morro	0	Piane di Morro	1472	42.82317	13.653	313
+pianella	0	Pianella	1471	42.39918	14.04781	347
+pianello	0	Pianello	1472	43.6262	13.13068	301
+pianello del lario	0	Pianello del Lario	1466	46.10279	9.27694	302
+pianello val tidone	0	Pianello Val Tidone	1463	44.94666	9.40516	327
+pianello vallesina	0	Pianello Vallesina	1472	43.48817	13.16188	334
+pianengo	0	Pianengo	1466	45.40217	9.69476	341
+pianessa	1	Pianezza	1467	45.1042	7.55003	412
+pianezza	0	Pianezza	1467	45.1042	7.55003	412
+pianezze	0	Pianezze	1462	45.74141	11.627	276
+pianfei	0	Pianfei	1467	44.37203	7.71143	308
+piang	2	Datu Piang	2558	7.02833	124.5025	391
+piangaiano	0	Piangaiano	1466	45.78877	9.99461	319
+piangipane	0	Piangipane	1463	44.42198	12.09066	338
+pianguan	1	Xinguan	620	39.45527	111.53001	100
+pianguan xian	1	Xinguan	620	39.45527	111.53001	100
+piani kasongo	1	Kasongo	494	-4.42741	26.66656	491
+pianico	0	Pianico	1466	45.80989	10.04306	315
+pianiga	0	Pianiga	1462	45.45708	12.00762	379
+pianisi	2	Sant'Elia a Pianisi	1473	41.62043	14.87523	321
+pianjiao	0	Pianjiao	610	26.01667	100.58333	439
+pianjiaojie	1	Pianjiao	610	26.01667	100.58333	439
+pianki	2	Boguty-Pianki	2572	52.7168	22.41546	323
+piano	0	Piano	1461	40.8205	14.76005	368
+	0	Piano	1465	44.3168	8.16639	260
+	2	Bagnolo in Piano	1463	44.76437	10.67358	388
+	2	Colico Piano	1466	46.13205	9.37714	386
+	2	Cadorago-Caslino al Piano	1466	45.72728	9.03784	379
+	2	San Giorgio di Piano	1463	44.64724	11.37446	377
+	2	Roveredo in Piano	1464	46.00847	12.61938	373
+	2	Cividate al Piano	1466	45.55465	9.83024	370
+	2	Castel del Piano	1470	42.89228	11.53903	355
+	2	Gironico al Piano	1466	45.80138	9.00314	325
+	2	Cuasso al Piano	1466	45.89454	8.87951	324
+	2	Molino del Piano	1470	43.81098	11.39992	316
+	2	Poggiridenti Piano	1466	46.16991	9.92671	306
+	2	Cerquotti-Madonna del Piano	1469	41.64194	13.21316	304
+	2	Isola del Piano	1472	43.73776	12.78406	259
+piano dei geli	0	Piano dei Geli	1458	38.09919	13.27478	339
+piano di conca	0	Piano di Conca	1470	43.89413	10.29493	330
+piano di coreglia ghivizzano	0	Piano di Coreglia-Ghivizzano	1470	44.03333	10.51667	354
+piano di follo	0	Piano di Follo	1465	44.16375	9.86188	345
+piano di mommio	0	Piano di Mommio	1470	43.90954	10.27435	339
+piano di sorrento	0	Piano di Sorrento	1461	40.62806	14.41729	409
+piano e surriento	1	Piano di Sorrento	1461	40.62806	14.41729	409
+piano maglio blandino	0	Piano Maglio-Blandino	1458	38.05793	13.30909	332
+piano molini disola	0	Piano-Molini d'Isola	1467	44.83194	8.18073	306
+piano tavola	2	Belvedere-Piano Tavola	1458	37.52955	14.98786	320
+pianoconte	0	Pianoconte	1458	38.47432	14.92857	304
+pianola	0	Pianola	1471	42.32341	13.40394	307
+pianopantano	2	Passo di Mirabella-Pianopantano	1461	41.05468	15.01649	336
+pianopoli	0	Pianopoli	1456	38.95246	16.38863	334
+pianoro	0	Pianoro	1463	44.38893	11.34262	392
+pians	0	Pians	149	47.13486	10.51237	277
+piansano	0	Piansano	1469	42.52449	11.82978	325
+piantedo	0	Piantedo	1466	46.13663	9.4277	310
+pianu de jos	0	Pianu de Jos	2741	45.93528	23.48912	306
+pianu de sus	0	Pianu de Sus	2741	45.9	23.48333	352
+pianul de jos	1	Pianu de Jos	2741	45.93528	23.48912	306
+pianul de sus	1	Pianu de Sus	2741	45.9	23.48333	352
+pianura	0	Pianura	1461	40.85907	14.17314	476
+pianura vomano	0	Pianura Vomano	1471	42.63028	13.91548	317
+piao kou	1	Biaokou	630	39.32527	117.55378	391
+piao village	2	Chalan Piao village	2144	15.14118	145.70049	313
+piape	1	Piape I	2547	10.7288	121.9724	341
+piape i	0	Piape I	2547	10.7288	121.9724	341
+piapi	1	Piape I	2547	10.7288	121.9724	341
+piar	2	Ciudad Piar	3723	7.45209	-63.31992	472
+piara waters	0	Piara Waters	151	-32.13344	115.91634	365
+piario	0	Piario	1466	45.89649	9.92726	305
+piarnu	1	Pärnu	895	58.38588	24.49711	460
+piartal	0	Piartal	883	0.56636	-77.77193	100
+pias	0	Pias	2549	15.34525	121.07473	358	Province of Nueva Ecija
+	0	Pias	2549	15.01699	120.56238	346	Province of Pampanga
+	0	Pías	2500	-7.87205	-77.54655	274
+	0	Pías	959	42.08333	-7	100
+pias pias	1	Pias	2549	15.01699	120.56238	346	Province of Pampanga
+piasco	0	Piasco	1467	44.56106	7.4442	341
+piasecnas	1	Piaseczno	2572	52.0814	21.02397	456
+piaseczno	0	Piaseczno	2572	52.0814	21.02397	456
+piaseinsa	1	Piacenza	1463	45.05242	9.69342	502
+piasek	0	Piasek	2579	50.01055	18.94807	353
+	1	Písek	742	49.55924	18.80231	328
+piasensa	1	Piacenza	1463	45.05242	9.69342	502
+piaski	0	Piaski	2584	51.88497	17.07293	350
+	0	Piaski	2571	51.13892	22.84856	342
+piaski luterskie	1	Piaski	2571	51.13892	22.84856	342
+piaski wielkie	1	Piaski	2571	51.13892	22.84856	342
+piassa al serchio	1	Piazza al Serchio-San Michele	1470	44.18455	10.29689	303
+piassabussu	1	Piaçabuçu	366	-10.40556	-36.43444	421
+piastow	0	Piastów	2572	52.18435	20.83952	437
+piastowe	2	Miejsce Piastowe	2573	49.6344	21.78735	330
+piastowskie	0	Piastowskie	2579	49.82332	19.02396	296
+piastuvas	1	Piastów	2572	52.18435	20.83952	437
+piat	0	Piat	2555	17.7905	121.478	378
+	2	Saint-Piat	1019	48.54668	1.58363	305
+piata	0	Piatã	369	-13.15194	-41.77278	423
+piateda	1	Piateda Centro	1466	46.1596	9.93495	302
+piateda centro	0	Piateda Centro	1466	46.1596	9.93495	302
+piatek	0	Piątek	2576	52.0689	19.4797	333
+piatigorsk	1	Pyatigorsk	2805	44.05	43.05036	515
+piatnica	0	Piątnica	2577	53.19657	22.09591	326
+piatnica poduchowna	1	Piątnica	2577	53.19657	22.09591	326
+piatora neamuto	1	Piatra Neamţ	2755	46.91667	26.33333	501
+piatra	0	Piatra	2744	43.81667	25.16667	357
+	0	Piatra	2733	44.36054	24.29557	332
+	0	Piatra	1921	47.36315	28.89623	314
+	0	Piatra	2760	44.40492	28.56143	312
+piatra neamt	0	Piatra Neamţ	2755	46.91667	26.33333	501
+piatra neamts	1	Piatra Neamţ	2755	46.91667	26.33333	501
+piatra olt	0	Piatra Olt	2733	44.36667	24.26667	380
+piatra soimului	0	Piatra Şoimului	2755	46.83333	26.43333	390
+piatto	0	Piatto	1467	45.58986	8.13532	261
+piattoni villa santantonio	0	Piattoni-Villa Sant'Antonio	1472	42.8663	13.7112	389
+piatyi mikroraion	1	Mikrorayon V	3598	48.88502	36.28394	332
+piatyjatky	1	Pyatykhatky	3588	48.40821	33.70919	426
+piatykhatka	1	Pyatykhatka	3598	50.08899	36.24698	367
+piatykhatky	1	Pyatykhatky	3588	48.40821	33.70919	426
+piatypillia	1	P'yatypill'ya	3587	48.0159	38.09979	350
+piau	0	Piau	378	-21.50944	-43.32278	345
+piaui	2	São João do Piauí	367	-8.35806	-42.24667	433
+	2	Valença do Piauí	367	-6.4075	-41.74556	432
+	2	Castelo do Piauí	367	-5.32222	-41.5525	430
+	2	São Pedro do Piauí	367	-5.92944	-42.71861	416
+	2	Monte Alegre do Piauí	367	-9.75389	-45.30389	403
+	2	Cabeceiras do Piauí	367	-4.47611	-42.30858	401
+	2	Ipiranga do Piauí	367	-6.82833	-41.74056	397
+	2	Campo Largo do Piauí	367	-3.81079	-42.62896	387
+	2	Assunção do Piauí	367	-5.86294	-41.04916	387
+	2	Cristalândia do Piauí	367	-10.6511	-45.18605	387
+	2	Angical do Piauí	367	-6.08556	-42.73917	383
+	2	Alagoinha do Piauí	367	-7.00956	-40.93792	383
+	2	São José do Piauí	367	-6.87167	-41.47528	382
+	2	Nazaré do Piauí	367	-6.97333	-42.67194	382
+	2	Boqueirão do Piauí	367	-4.48731	-42.11764	382
+	2	Novo Oriente do Piauí	367	-6.4501	-41.92876	379
+	2	Betânia do Piauí	367	-8.14833	-40.79556	379
+	2	Campo Grande do Piauí	367	-7.13366	-41.0376	378
+	2	Santa Cruz do Piauí	367	-7.18528	-41.7675	377
+	2	Bonfim do Piauí	367	-9.16935	-42.8754	377
+	2	Rio Grande do Piauí	367	-7.77599	-43.13538	376
+	2	Bom Princípio do Piauí	367	-3.1919	-41.64378	375
+	2	Caraúbas do Piauí	367	-3.47583	-41.84306	375
+	2	São Francisco de Assis do Piauí	367	-8.23778	-41.68611	375
+	2	Caldeirão Grande do Piauí	367	-7.33243	-40.63875	374
+	2	Patos do Piauí	367	-7.67863	-41.24522	374
+	2	São Francisco do Piauí	367	-7.25139	-42.54333	373
+	2	Massapê do Piauí	367	-7.4623	-41.12645	372
+	2	Juazeiro do Piauí	367	-5.17373	-41.70763	372
+	2	Fartura do Piauí	367	-9.48194	-42.78962	372
+	2	Lagoa do Barro do Piauí	367	-8.48473	-41.53307	371
+	2	Palmeira do Piauí	367	-8.72644	-44.23657	370
+	2	São Gonçalo do Piauí	367	-5.99333	-42.70278	369
+	2	Campinas do Piauí	367	-7.66028	-41.88167	369
+	2	Lagoa do Piauí	367	-5.415	-42.64333	368
+	2	Santa Rosa do Piauí	367	-6.79726	-42.27932	367
+	2	Alegrete do Piauí	367	-7.24298	-40.85986	367
+	2	São Lourenço do Piauí	367	-9.17236	-42.54213	365
+	2	Flores do Piauí	367	-7.79111	-42.92722	365
+	2	Jatobá do Piauí	367	-4.77111	-41.81778	365
+	2	São Braz do Piauí	367	-9.06416	-42.99892	364
+	2	Socorro do Piauí	367	-7.86349	-42.50283	362
+	2	Passagem Franca do Piauí	367	-5.85833	-42.43972	362
+	2	Santana do Piauí	367	-6.94778	-41.51861	362
+	2	Ribeira do Piauí	367	-7.69153	-42.71313	361
+	2	Bela Vista do Piauí	367	-7.97252	-41.87176	361
+	2	Brejo do Piauí	367	-8.20673	-42.83468	359
+	2	Pau d’Arco do Piauí	367	-5.25391	-42.38818	359
+	2	Santo Inácio do Piauí	367	-7.42387	-41.91406	356
+	2	Belém do Piauí	367	-7.37611	-40.97167	354
+	2	Barreiras do Piauí	367	-9.9228	-45.47718	352
+	2	Cajazeiras do Piauí	367	-6.79329	-42.39378	349
+	2	Prata do Piauí	367	-5.66722	-42.20667	348
+	2	Lagoinha do Piauí	367	-5.83189	-42.63415	347
+	2	Tamboril do Piauí	367	-8.4	-42.91361	347
+	2	Vila Nova do Piauí	367	-7.13556	-40.94	347
+	2	São Félix do Piauí	367	-5.9325	-42.11389	346
+	2	Olho d'Água do Piauí	367	-5.84139	-42.575	342
+	2	Porto Alegre do Piauí	367	-6.97091	-44.1983	338
+	2	Floresta do Piauí	367	-7.46722	-41.79977	337
+	2	Tanque do Piauí	367	-6.6	-42.28222	337
+	2	São Luis do Piauí	367	-6.8264	-41.32332	100
+	2	Pajeú do Piauí	367	-7.85595	-42.82105	100
+	2	Morro do Chapéu do Piauí	367	-3.74272	-42.31139	100
+	2	Jacobina do Piauí	367	-7.93643	-41.2113	100
+	2	Curral Novo do Piauí	367	-7.83297	-40.90082	100
+	2	Colônia do Piauí	367	-7.22889	-42.1785	100
+	2	Caridade do Piauí	367	-7.73241	-40.988	100
+piava di cadore	1	Pieve di Cadore	1462	46.42466	12.36416	353
+piave	2	San Donà di Piave	1462	45.63019	12.5681	462
+	2	Santa Lucia di Piave	1462	45.86159	12.2939	393
+	2	Musile di Piave	1462	45.62057	12.54177	388
+	2	Mareno di Piave	1462	45.84572	12.33703	387
+	2	Noventa di Piave	1462	45.65981	12.53322	371
+	2	Maserada sul Piave	1462	45.75195	12.31773	362
+	2	Fossalta di Piave	1462	45.64497	12.50902	359
+	2	Ponte di Piave	1462	45.71904	12.46186	355
+	2	San Polo di Piave	1462	45.78969	12.39287	347
+	2	Falzè di Piave	1462	45.86796	12.17891	334
+	2	Alano di Piave	1462	45.90681	11.9084	318
+	2	San Michele di Piave	1462	45.79667	12.34634	305
+	2	Zenson di Piave	1462	45.67971	12.48913	304
+piave di cadore	1	Pieve di Cadore	1462	46.42466	12.36416	353
+piavon	0	Piavon	1462	45.76429	12.52673	313
+piaxtla	0	Piaxtla	2272	18.19922	-98.25416	312
+piaxtla de abajo	0	Piaxtla de Abajo	2291	23.83257	-106.65984	328
+piaz	2	Dorcheh Pīāz	1428	32.61528	51.55556	457
+piazza	0	Piazza	1466	45.58725	10.15526	413	45.59° N 10.16° E
+	0	Piazza	1466	45.50933	10.42408	392	45.51° N 10.42° E
+	0	Piazza	1467	44.38597	7.83163	318
+	0	Piazza	1468	45.87705	11.15809	248
+	0	Piazza	1462	45.21585	11.14244	234
+piazza al serchio	1	Piazza al Serchio-San Michele	1470	44.18455	10.29689	303
+piazza al serchio san michele	0	Piazza al Serchio-San Michele	1470	44.18455	10.29689	303
+piazza armerina	0	Piazza Armerina	1458	37.38417	14.36921	425
+piazza brembana	0	Piazza Brembana	1466	45.94769	9.6733	309
+piazza caduti	0	Piazza Caduti	1466	45.70513	9.50251	355
+piazza del galdo santangelo	0	Piazza del Galdo-Sant'Angelo	1461	40.7739	14.71696	376
+piazza di pandola	0	Piazza di Pandola	1461	40.80748	14.7718	317
+piazza roma	0	Piazza Roma	1461	40.70434	14.543	363
+piazza tralia pendolo	0	Piazza-Tralia-Pendolo	1461	40.67351	14.50455	364
+piazzatorre	0	Piazzatorre	1466	45.99273	9.68942	265
+piazzola	0	Piazzola	1461	40.87265	14.50016	369
+	1	Piazzola sul Brenta	1462	45.53845	11.78437	364
+piazzola sul brenta	0	Piazzola sul Brenta	1462	45.53845	11.78437	364
+piazzolla	0	Piazzolla	1461	40.88964	14.51579	309
+piazzolo	0	Piazzolo	1466	45.97979	9.67055	204
+pibadzi	1	Peabody	3642	42.52787	-70.92866	472
+piberegg	0	Piberegg	145	47.09424	15.11658	221
+pibka	1	Pivka	3065	45.68292	14.19588	332
+pibles	1	Peebles	3627	38.94896	-83.40575	325
+pibodi	1	Peabody	3642	42.52787	-70.92866	472
+	1	Peabody	3623	38.16946	-97.1067	306
+pibrac	0	Pibrac	1027	43.62042	1.2854	393
+pibrak	1	Pibrac	1027	43.62042	1.2854	393
+pibulmangsahan	1	Phibun Mangsahan	3355	15.24467	105.22908	430
+pica	0	Pica	598	-20.49128	-69.33118	397
+picacho	0	Picacho	2286	20.71126	-100.63642	312
+	1	Villa Hidalgo	2268	22.45049	-100.67827	345
+	2	Suspiro Picacho	2268	22.21103	-101.08597	317
+picada cafe	0	Picada Café	380	-29.45152	-51.13335	373
+picada gobernador lopez	1	Gobernador López	116	-27.66628	-55.21352	336
+picada hartz	1	Nova Hartz	380	-29.58425	-50.90278	430
+picada lopez	1	Gobernador López	116	-27.66628	-55.21352	336
+picador	2	El Picador	2479	8.37954	-81.25496	224
+picafort	2	Can Picafort	953	39.76567	3.15488	386
+pican	0	Pićan	1241	45.20611	14.04278	250
+	2	Baguer-Pican	1022	48.55252	-1.69927	304
+picana	1	Picanya	949	39.43333	-0.43333	404
+picanya	0	Picanya	949	39.43333	-0.43333	404
+picar	0	Picar	71	40.16667	20.04833	100
+picardias	0	Picardías	2292	25.32445	-103.48614	308
+picardie	2	Poix-de-Picardie	1016	49.78333	1.98333	337
+picari	1	Picar	71	40.16667	20.04833	100
+picaria	1	Pejë	3800	42.65913	20.28828	469
+picarra	0	Piçarra	363	-6.43806	-48.87167	411
+picarras	2	Balneário Piçarras	374	-26.76389	-48.67167	443
+picasent	1	Picassent	949	39.3635	-0.45949	430
+picassent	0	Picassent	949	39.3635	-0.45949	430
+picauville	0	Picauville	1023	49.3781	-1.40048	331
+picayune	0	Picayune	3635	30.52556	-89.67788	403
+piccadilly	0	Piccadilly	151	-30.7428	121.46418	307
+piccadily	1	Camden	3620	39.11345	-75.54187	355
+piccarello	0	Piccarello	1465	44.48392	8.96595	254
+picciano	0	Picciano	1471	42.47525	13.9899	281
+picco	1	Pizzo	1456	38.75259	16.18696	390
+piccolo	2	Spezzano Piccolo	1456	39.2901	16.34211	331
+	2	Odalengo Piccolo	1467	45.07165	8.20603	245
+picena	2	Porto Potenza Picena	1472	43.35751	13.69746	388
+	2	Potenza Picena	1472	43.36635	13.62249	364
+	2	Acquaviva Picena	1472	42.94037	13.82227	339
+	2	Camerata Picena	1472	43.57758	13.35196	302
+picenardi	2	Torre de' Picenardi	1466	45.14317	10.28803	301
+	2	Cappella de' Picenardi	1466	45.15857	10.22998	247
+piceno	2	Ascoli Piceno	1472	42.85351	13.57395	462
+	2	Loro Piceno	1472	43.16442	13.41162	312
+	2	Belmonte Piceno	1472	43.09175	13.53938	251
+picentino	2	San Cipriano Picentino	1461	40.72008	14.87195	340
+picenze	2	Poggio Picenze	1471	42.32061	13.54036	302
+picerno	0	Picerno	1459	40.63975	15.64232	352
+pich	0	Pich	2284	19.48636	-90.11772	325
+	2	Kham Pīch	1428	33.30206	50.44497	315
+pich lejk	1	Peach Lake	3645	41.36759	-73.5779	321
+pich sprigns	1	Peach Springs	3655	35.52916	-113.42549	304
+pich springs	1	Peach Springs	3655	35.52916	-113.42549	304
+pichaevo	1	Pichayevo	2796	53.23449	42.20338	354
+pichan	1	Pićan	1241	45.20611	14.04278	250
+	1	Shanshan	611	42.8675	90.20463	100
+pichanal	0	Pichanal	134	-23.31644	-64.21826	445
+pichanaqui	2	Bajo Pichanaqui	2508	-10.9275	-74.87417	100
+pichandarkovil	1	Bhikshāndārkovil	1363	10.88266	78.70456	424
+pichang	1	Shanshan	611	42.8675	90.20463	100
+pichari	0	Pichari	2503	-12.5	-73.81667	403
+pichataro	1	San Francisco Pichátaro	2294	19.57266	-101.80688	370
+pichayevo	0	Pichayevo	2796	53.23449	42.20338	354
+pichayevo pervoye	1	Pichayevo	2796	53.23449	42.20338	354
+piche	1	Pitche	1180	12.32344	-13.95343	375
+picheng	0	Picheng	615	34.46667	117.96667	481
+pichet ceatal	1	Ceatalchioi	2750	45.28333	28.78333	288
+pichhore	1	Pichor	1377	25.17555	78.18863	426
+pichi mauida	1	Río Colorado	131	-38.99081	-64.09574	421
+pichi purga	1	Malaya Purga	2814	56.55666	53.00434	383
+pichic bay	1	Sok Kwu Wan	1199	22.20453	114.13159	371
+pichichiapanas	1	Pijijiapan	2274	15.68618	-93.20938	470
+pichidegua	0	Pichidegua	593	-34.35497	-71.28826	372
+pichigua	0	Pichigua	2503	-14.68139	-71.41694	244
+pichihua	0	Pichihua	2510	-14.14826	-73.17387	100
+	1	Pichigua	2503	-14.68139	-71.41694	244
+pichil	2	X-pichil	2279	19.69529	-88.37681	313
+pichilemu	0	Pichilemu	593	-34.38333	-72	414
+pichirgua	1	Pichirhua	2510	-13.86083	-73.07361	214
+	1	Pichihua	2510	-14.14826	-73.17387	100
+pichirhua	0	Pichirhua	2510	-13.86083	-73.07361	214
+	1	Pichihua	2510	-14.14826	-73.17387	100
+pichit	1	Phichit	3349	16.44184	100.34879	455
+pichl	0	Pichl	144	47.28333	12.85	309
+	1	Pichl bei Wels	148	48.18515	13.89882	285
+pichl bei wels	0	Pichl bei Wels	148	48.18515	13.89882	285
+pichling	1	Pichling bei Köflach	145	47.04785	15.07098	356
+pichling bei koeflach	0	Pichling bei Köflach	145	47.04785	15.07098	356
+pichling bei koflach	0	Pichling bei Köflach	145	47.04785	15.07098	356
+picholco	0	Picholco	2268	21.38797	-98.85338	315
+picholko	1	Picholco	2268	21.38797	-98.85338	315
+pichon	1	Haffouz	3438	35.63235	9.67624	393
+pichor	0	Pichor	1377	25.17555	78.18863	426
+pichos	0	Pichos	2513	-12.23617	-74.93874	100
+pichtchanka	1	Pishchanka	3592	48.21249	28.88056	373
+	1	Pischchana	3591	48.12918	29.73086	351
+pichtri korners	1	Peachtree Corners	3632	33.9701	-84.22159	461
+pichtri siti	1	Peachtree City	3632	33.39678	-84.59576	455
+pichucalco	0	Pichucalco	2274	17.51	-93.11591	415
+pichukalko	1	Pichucalco	2274	17.51	-93.11591	415
+pichva	1	Pīshvā	1418	35.308	51.7267	473
+pichylemu	1	Pichilemu	593	-34.38333	-72	414
+pichzhou	1	Pizhou	615	34.31139	117.95028	554
+picicihapan	1	Pijijiapan	2274	15.68618	-93.20938	470
+picigetone	1	Pizzighettone	1466	45.1869	9.78781	362
+picilemas	1	Pichilemu	593	-34.38333	-72	414
+picilemo	1	Pichilemu	593	-34.38333	-72	414
+picilemu	1	Pichilemu	593	-34.38333	-72	414
+picilia	1	Santa Caterina Albanese	1456	39.5859	16.07039	253
+picinisco	0	Picinisco	1469	41.64568	13.86791	250
+picior de munte	0	Picior de Munte	2747	44.78247	25.39047	348
+pickawillany	1	Piqua	3627	40.14477	-84.24244	432
+pickayune	1	Picayune	3635	30.52556	-89.67788	403
+pickens	0	Pickens	3628	34.88345	-82.70736	350
+	0	Pickens	3635	32.88374	-89.97147	304
+pickens court house	1	Pickens	3628	34.88345	-82.70736	350
+pickens station	1	Pickens	3635	32.88374	-89.97147	304
+pickensville	1	Pickens	3628	34.88345	-82.70736	350
+pickering	0	Pickering	469	43.90012	-79.13289	496
+	0	Pickering	1038	54.25	-0.76667	384
+	1	Pickerington	3627	39.88423	-82.7535	430
+pickering i north yorkshire	1	Pickering	1038	54.25	-0.76667	384
+pickerington	0	Pickerington	3627	39.88423	-82.7535	430
+pickletown	1	Fort Lee	3637	40.85093	-73.97014	456
+	1	Cambridge	3651	40.28195	-100.16569	303
+picks town	1	Piqua	3627	40.14477	-84.24244	432
+pickworth	0	Pickworth	1038	52.71311	-0.53318	100
+picnic bay	1	Sok Kwu Wan	1199	22.20453	114.13159	371
+picnic point	0	Picnic Point	3663	47.88111	-122.3284	395
+	0	Picnic Point	155	-33.98062	150.99661	348
+	1	Picnic Point-North Lynnwood	3663	47.86278	-122.29497	436
+picnic point lynnwood	1	Picnic Point-North Lynnwood	3663	47.86278	-122.29497	436
+picnic point north lynnwood	0	Picnic Point-North Lynnwood	3663	47.86278	-122.29497	436
+picnic point north lynnwood cdp	1	Picnic Point-North Lynnwood	3663	47.86278	-122.29497	436
+picnjo	1	Peitz	753	51.85841	14.41138	372
+pico	0	Pico	1469	41.45025	13.55894	285
+	1	General Pico	127	-35.6593	-63.75787	482
+	1	Pico Rivera	3656	33.98307	-118.09673	481
+	1	Pizzo	1456	38.75259	16.18696	390
+	2	São Roque do Pico	2689	38.51631	-28.30752	357
+	2	Cais do Pico	2689	38.52531	-28.32074	353
+	2	Río Pico	136	-44.17905	-71.36847	314
+pico de oro	2	Zamora Pico de Oro	2274	16.33205	-90.7656	324
+pico rivera	0	Pico Rivera	3656	33.98307	-118.09673	481
+pico troncado	1	Pico Truncado	126	-46.79942	-67.95785	440
+pico truncado	0	Pico Truncado	126	-46.79942	-67.95785	440
+picoaza	0	Picoazá	884	-1.03603	-80.49335	100
+picon	0	Picón	951	39.05074	-4.06084	283
+picos	0	Picos	367	-7.07694	-41.46694	492
+	0	Picos	714	15.0836	-23.63236	331
+	1	Colinas	362	-6.02583	-44.24917	462
+	2	Tres Picos	2274	15.88209	-93.52867	364
+picos acima	0	Picos Acima	714	15.07491	-23.64586	314
+picota	0	Picota	2495	-6.92033	-76.33142	383
+picpus	0	Picpus	1024	48.84258	2.40014	449
+picquigny	0	Picquigny	1016	49.94413	2.14376	315
+picsi	0	Picsi	2501	-6.71778	-79.76972	464
+pictavium	1	Poitiers	1015	46.58261	0.34348	493
+picton	0	Picton	2458	-41.29067	174.00801	369
+	0	Picton	155	-34.16995	150.61168	368
+	0	Picton	469	44.00176	-77.14637	367
+pictou	0	Pictou	471	45.67875	-62.70936	349
+picture butte	0	Picture Butte	468	49.8833	-112.78516	323
+picture city	1	Agoura	3656	34.14306	-118.73787	431
+picture rocks	0	Picture Rocks	3655	32.34591	-111.24621	398
+picuhy	1	Picuí	359	-6.51056	-36.34694	427
+picui	0	Picuí	359	-6.51056	-36.34694	427
+picun leufu	0	Picún Leufú	123	-39.51614	-69.28765	351
+picunda	1	Bich’vinta	1053	43.15925	40.33985	360
+pid	2	Zelenyi Pid	3610	46.67806	33.78288	100
+pidagai	2	Vadakarai Kīl Pidāgai	1363	9.04008	77.27413	432
+pidara	1	Pedara	1458	37.62386	15.05672	408
+pidariyur	2	Mukāsi Pidāriyūr	1363	11.19554	77.60271	415
+pidberizci	1	Pidberiztsi	3590	49.80688	24.21505	100
+pidberiztsi	0	Pidberiztsi	3590	49.80688	24.21505	100
+pidbuzh	0	Pidbuzh	3590	49.33194	23.25117	344
+piddig	0	Piddig	2548	18.1655	120.7175	355
+pidding	1	Piddig	2548	18.1655	120.7175	355
+piddletown	1	Puddletown	1038	50.75	-2.35	307
+pidgajchiki	1	Pidhaichyky	3608	48.56382	25.17485	100
+pidgajci	1	Pidhaytsi	3604	50.71312	25.4037	349
+	1	Pidhaytsi	3596	49.2678	25.12766	343
+	1	Pidhaytsi	3600	48.58822	32.25118	306
+pidgarodna	1	Pidhorodna	3601	48.10846	30.88939	333
+pidgaytsi	1	Pidhaytsi	3604	50.71312	25.4037	349
+pidgirci	1	Pidhirtsi	3590	49.94611	24.9795	304
+pidgirne	1	Pidhirne	3591	46.24692	29.04207	325
+	1	Pidhirne	3599	48.39775	23.0286	303
+pidgirneh	1	Pidhirne	3591	46.24692	29.04207	325
+pidgorodna	1	Pidhorodna	3601	48.10846	30.88939	333
+pidgorodne	1	Pidhorodnye	3588	48.57422	35.09702	428
+	1	Pidhorodnye	3596	49.53593	25.52384	312
+pidhaichyky	0	Pidhaichyky	3608	48.56382	25.17485	100
+pidhaitsi	1	Pidhaytsi	3604	50.71312	25.4037	349
+	1	Pidhaytsi	3596	49.2678	25.12766	343
+	1	Pidhaytsi	3600	48.58822	32.25118	306
+pidhajci	1	Pidhaytsi	3596	49.2678	25.12766	343
+pidhaychyky	1	Pidhaichyky	3608	48.56382	25.17485	100
+pidhaytsi	0	Pidhaytsi	3604	50.71312	25.4037	349
+	0	Pidhaytsi	3596	49.2678	25.12766	343
+	0	Pidhaytsi	3600	48.58822	32.25118	306
+pidhirne	0	Pidhirne	3591	46.24692	29.04207	325
+	0	Pidhirne	3599	48.39775	23.0286	303
+pidhirnyi	2	Banyliv-Pidhirnyi	3609	48.08333	25.48333	360
+pidhirtsi	0	Pidhirtsi	3590	49.94611	24.9795	304
+pidhna	1	Kítros	1132	40.37399	22.57862	303
+pidhorodna	0	Pidhorodna	3601	48.10846	30.88939	333
+pidhorodne	1	Pidhorodnye	3588	48.57422	35.09702	428
+	1	Pidhorodnye	3596	49.53593	25.52384	312
+pidhorodnie	1	Pidhorodnye	3588	48.57422	35.09702	428
+	1	Pidhorodnye	3596	49.53593	25.52384	312
+pidhorodnye	0	Pidhorodnye	3588	48.57422	35.09702	428
+	0	Pidhorodnye	3596	49.53593	25.52384	312
+pidhorodtsi	1	Pidhirtsi	3590	49.94611	24.9795	304
+pidie	0	Pidie	1290	5.36334	95.94	100
+pidigan	0	Pidigan	2560	17.57	120.5903	344
+piding	0	Piding	747	47.76667	12.91667	372
+pidio	2	Quintana del Pidio	959	41.75886	-3.75121	228
+pidjorodna	1	Pidhorodna	3601	48.10846	30.88939	333
+pidkamien	1	Pidkamin	3590	49.9452	25.3177	328
+pidkamin	0	Pidkamin	3590	49.9452	25.3177	328
+pidliman	1	Pidlyman	3598	49.33689	37.60461	317
+pidlipne	1	Pidlypne	3589	51.19799	33.21157	360
+pidlisne	0	Pidlisne	3600	48.78384	32.25212	301
+	1	Yordaneshty	3609	48.10486	25.80992	336
+pidlozci	1	Pidloztsi	3602	50.58142	25.36262	100
+pidloztsi	0	Pidloztsi	3602	50.58142	25.36262	100
+pidlyman	0	Pidlyman	3598	49.33689	37.60461	317
+pidlypne	0	Pidlypne	3589	51.19799	33.21157	360
+pidmonastirskij podvirok	1	Podvirky	3598	49.97987	36.09238	390
+pidmonastyrskyi podvirok	1	Podvirky	3598	49.97987	36.09238	390
+pidmont	1	Piedmont	3656	37.82437	-122.23163	406
+	1	Piedmont	3628	34.70234	-82.46457	371
+	1	Piedmont	3617	33.92455	-85.61135	367
+	1	Piedmont	3634	37.15449	-90.69567	330
+pidna	1	Kítros	1132	40.37399	22.57862	303
+pidplesha	0	Pidplesha	3599	48.13067	23.79978	310
+pidsandawan	0	Pidsandawan	2558	6.93222	124.59083	340
+pidsea	2	Burton Pidsea	1038	53.76327	-0.10703	298
+pidugurala	1	Pidugurālla	1371	16.47926	79.88632	480
+piduguralla	0	Pidugurālla	1371	16.47926	79.88632	480
+pidvinogradiv	1	Pidvynohradiv	3599	48.13843	22.97304	362
+pidvolochisk	1	Pidvolochysk	3596	49.53131	26.14401	390
+pidvolochysk	0	Pidvolochysk	3596	49.53131	26.14401	390
+pidvolotchysk	1	Pidvolochysk	3596	49.53131	26.14401	390
+pidvynohradiv	0	Pidvynohradiv	3599	48.13843	22.97304	362
+pidzhim	1	Atameken	1714	44.21321	80.20605	371
+pidzin fordz	1	Pigeon Forge	3629	35.78842	-83.55433	379
+pie	2	Saint-Pie	470	45.50277	-72.9089	374
+pie creek	0	Pie Creek	154	-26.22991	152.60774	301
+pie de concha	2	Bárcena de Pie de Concha	957	43.1258	-4.05662	291
+pie de gallo	0	Pie de Gallo	2283	20.78508	-100.49407	361
+pie de galo	1	Pie de Gallo	2283	20.78508	-100.49407	361
+pie de la cuesta	2	San Rafael Pie de la Cuesta	1147	14.93052	-91.91388	364
+pie de pato	0	Pie de Pató	647	5.51619	-76.97433	351
+pie del colle	0	Pie' del Colle	1472	43.02984	13.17535	167
+pie del sasso	0	Pie' del Sasso	1472	42.99429	12.99889	197
+pie falcade	0	Pie' Falcade	1462	46.3566	11.87207	306
+pie liu	1	Beiliu	633	22.70722	110.34917	530
+pie v	2	Saint-Pie-V	470	46.00351	-72.74689	100
+piea	0	Piea	1467	45.02706	8.07146	248
+piebly	1	Piébly Un	566	7.25125	-7.08299	381
+piebly un	0	Piébly Un	566	7.25125	-7.08299	381
+piechowice	0	Piechowice	2582	50.84963	15.59887	381
+piecki	0	Piecki	2578	53.75759	21.33914	352
+piecki migowo	0	Piecki-Migowo	2581	54.35698	18.58174	413
+pieczenga	1	Pechenga	2812	69.52587	31.17027	345
+pieczory	1	Pechory	2785	57.81642	27.6119	412
+pied de port	2	Saint-Jean-Pied-de-Port	1015	43.16473	-1.23729	326
+piedad	2	La Piedad	2283	20.57896	-100.25543	365
+	2	Estación la Piedad	2286	20.3675	-101.99806	305
+piedad de cabadas	2	La Piedad de Cabadas	2294	20.34107	-102.02251	492
+piedade	0	Piedade	373	-23.71194	-47.42778	474
+	0	Piedade	2680	38.67005	-9.15852	429
+	0	Piedade	3247	0.29581	6.66424	315
+	1	Piedade de Caratinga	378	-19.76091	-42.07566	393
+	1	Piedade do Rio Grande	378	-21.46861	-44.19611	366
+	1	São Geraldo da Piedade	378	-18.83611	-42.28806	352
+piedade de caratinga	0	Piedade de Caratinga	378	-19.76091	-42.07566	393
+piedade de ponte nova	0	Piedade de Ponte Nova	378	-20.24528	-42.73417	360
+piedade do bagre	1	Felixlândia	378	-18.75806	-44.89889	415
+piedade do rio grande	0	Piedade do Rio Grande	378	-21.46861	-44.19611	366
+piedade dos geraes	1	Piedade dos Gerais	378	-20.47111	-44.22722	370
+piedade dos gerais	0	Piedade dos Gerais	378	-20.47111	-44.22722	370
+piedecuesta	0	Piedecuesta	645	6.98789	-73.04953	521
+piedekuesta	1	Piedecuesta	645	6.98789	-73.04953	521
+piedicavallo	0	Piedicavallo	1467	45.68986	7.95482	213
+piedimonte	0	Piedimonte	1461	41.18886	13.89856	321
+	1	Piedimonte Etneo	1458	37.80677	15.17516	353
+piedimonte etnea	1	Piedimonte Etneo	1458	37.80677	15.17516	353
+piedimonte etneo	0	Piedimonte Etneo	1458	37.80677	15.17516	353
+piedimonte matese	0	Piedimonte Matese	1461	41.35082	14.36803	405
+piedimonte rivoli	1	Piedimonte	1461	41.18886	13.89856	321
+piedimonte san dzhermano	1	Piedimonte San Germano	1469	41.49796	13.75017	340
+piedimonte san germano	0	Piedimonte San Germano	1469	41.49796	13.75017	340
+piedimonte san germano alta	0	Piedimonte San Germano Alta	1469	41.50446	13.74909	324
+piedimulera	0	Piedimulera	1467	46.02408	8.25897	309
+piediripa	0	Piediripa	1472	43.27751	13.48712	338
+piedmont	0	Piedmont	3656	37.82437	-122.23163	406
+	0	Piedmont	3638	35.642	-97.74643	385
+	0	Piedmont	3628	34.70234	-82.46457	371
+	0	Piedmont	3617	33.92455	-85.61135	367
+	0	Piedmont	470	45.90008	-74.13251	344
+	0	Piedmont	3634	37.15449	-90.69567	330
+piedmont station	1	Piedmont	3617	33.92455	-85.61135	367
+piedora deru agira	1	Piedra del Águila	123	-40.04848	-70.07502	353
+piedra	1	San Vicente de Juárez	2277	18.68329	-98.9842	314
+	2	Fuente de Piedra	947	37.13526	-4.73	332
+	2	Acatzingo (Acatzingo de la Piedra)	2269	18.92389	-99.58861	329
+	2	Cerro de Piedra	2270	16.77538	-99.62871	318
+	2	Puente de Piedra	2271	20.60652	-97.197	309
+	2	Punta Piedra	1220	15.9	-85.28333	308
+	2	Llano de Piedra	2486	7.66573	-80.56253	303
+	2	Corral de Piedra	2275	18.24528	-96.30556	303
+	2	Quebrada de Piedra	2483	8.0954	-81.68291	267
+	2	Punta de Piedra	3712	7.61759	-71.49164	100
+piedra 3ra seccion	2	Morelos Piedra 3ra. Sección	2281	18.14389	-93.22	332
+piedra ancha	1	Piedrancha	650	1.14109	-77.86479	325
+piedra blanca	0	Piedra Blanca	801	18.84431	-70.31688	393
+	0	Piedra Blanca	2275	16.98861	-95.01278	309
+	1	San José	137	-28.38756	-65.70087	410	Departamento de Fray Mamerto Esquiú
+piedra buena	1	Comandante Luis Piedrabuena	126	-49.98521	-68.91508	397
+piedra de aguila	1	Piedra del Águila	123	-40.04848	-70.07502	353
+piedra de amolar	0	Piedra de Amolar	2275	18.12	-96.45122	330
+piedra del aguila	0	Piedra del Águila	123	-40.04848	-70.07502	353
+piedra dura	2	La Mintzita (Piedra Dura)	2294	19.65194	-101.2775	302
+piedra gorda	0	Piedra Gorda	2615	18.43	-66.888	329
+	0	Piedra Gorda	2289	22.50888	-102.33158	301
+	2	San Pedro Piedra Gorda	2289	22.45001	-102.34558	392
+piedra labrada	0	Piedra Labrada	2274	15.68178	-92.30554	305
+piedra parada	0	Piedra Parada	2271	19.34681	-96.9596	319
+	1	Río Grande	2275	16.01108	-97.43557	411
+piedra pesada	0	Piedra Pesada	2288	19.54975	-104.47728	310
+piedra pinta	0	Piedra Pinta	2271	19.99404	-97.19081	325
+piedra roja	0	Piedra Roja	2489	8.5703	-81.74661	100
+piedra volteada	1	El Tizate	2295	21.80184	-105.11681	315
+piedrabuena	0	Piedrabuena	951	39.03536	-4.17512	369
+	2	Comandante Luis Piedrabuena	126	-49.98521	-68.91508	397
+piedrahita de castro	0	Piedrahita de Castro	959	41.68089	-5.72886	216
+piedralaves	0	Piedralaves	959	40.31721	-4.70025	333
+piedramillera	0	Piedramillera	958	42.632	-2.20416	185
+piedrancha	0	Piedrancha	650	1.14109	-77.86479	325
+piedras	0	Piedras	653	4.54261	-74.87823	375
+	0	Piedras	873	-3.63663	-79.91519	100
+	1	Las Piedras	3678	-34.7302	-56.21915	484
+	2	Punta de Piedras	3708	10.90123	-64.0969	450
+	2	Las Piedras	2611	18.18301	-65.86627	382
+	2	Río Piedras	134	-25.31433	-64.91038	328
+	2	Las Piedras	3677	-30.26204	-57.58174	304
+	2	Punta de Piedras	663	10.16863	-74.71682	100
+piedras albas	0	Piedras Albas	948	39.78417	-6.92588	222
+piedras blancas	0	Piedras Blancas	965	43.55913	-5.97558	398
+	0	Piedras Blancas	117	-31.18592	-59.95181	324
+piedras coloradas	0	Piedras Coloradas	3684	-32.37183	-57.60901	304
+piedras de arriba	2	Corral de Piedras de Arriba	2286	20.97749	-100.59389	331
+piedras de lumbre	0	Piedras de Lumbre	2286	20.25083	-100.59982	305
+piedras gordas	0	Piedras Gordas	2484	8.63886	-80.51137	272
+	0	Piedras Gordas	2479	8.52625	-80.91031	202
+piedras goroas	1	Piedras Gordas	2484	8.63886	-80.51137	272
+piedras negras	0	Piedras Negras	2285	28.70007	-100.52353	518
+	0	Piedras Negras	2271	18.76937	-96.17321	394
+	0	Piedras Negras	2286	20.43024	-101.39132	308
+	1	San José Piedras Negras	2275	15.83637	-96.59094	306
+	1	La Paz	2288	20.54059	-103.05219	302	Zapotlanejo
+piedrasnegras	1	Piedras Negras	2285	28.70007	-100.52353	518
+piedratajada	0	Piedratajada	956	42.12124	-0.80373	225
+piees	1	Plesio	1466	46.04742	9.22882	275
+piegaro	0	Piegaro	1475	42.96596	12.08409	288
+piegaru	1	Piegaro	1475	42.96596	12.08409	288
+piegolelle san bartolomeo	0	Piegolelle-San Bartolomeo	1461	40.68583	14.82312	319
+piegut	1	Piégut-Pluviers	1015	45.62288	0.68955	315
+piegut pluviers	0	Piégut-Pluviers	1015	45.62288	0.68955	315
+piekaj	1	Ruzhdie	79	40.67083	19.69833	100
+piekary	0	Piekary	2574	50.02495	19.79616	308
+piekary slaskie	0	Piekary Śląskie	2579	50.38017	18.92653	478
+piekary wielkie	1	Piekary Śląskie	2579	50.38017	18.92653	478
+piekielek	1	Piekielnik	2574	49.47688	19.7681	337
+piekielnik	0	Piekielnik	2574	49.47688	19.7681	337
+piekoszow	0	Piekoszów	2575	50.88035	20.46418	343
+pieksaemaeki	0	Pieksämäki	991	62.3	27.13333	424
+pieksaemaeki linn	1	Pieksämäki	991	62.3	27.13333	424
+pieksama	1	Pieksämäki	991	62.3	27.13333	424
+pieksamaki	0	Pieksämäki	991	62.3	27.13333	424
+pieksamaki linn	1	Pieksämäki	991	62.3	27.13333	424
+pieksjamjaki	1	Pieksämäki	991	62.3	27.13333	424
+pieksyamyaki	1	Pieksämäki	991	62.3	27.13333	424
+piela	1	Piła	2584	53.15145	16.73782	488
+pielach	2	Markersdorf an der Pielach	143	48.18333	15.5	316
+	2	Kirchberg an der Pielach	143	48.0269	15.42875	310
+	2	Rabenstein an der Pielach	143	48.06535	15.46772	292
+	2	Schwarzenbach an der Pielach	143	47.93333	15.38333	255
+pielagas	1	Renedo	957	43.35285	-3.95025	372
+pielavesi	0	Pielavesi	994	63.23333	26.75	360
+pielenhofen	0	Pielenhofen	747	49.07235	11.95699	312
+pielesti	0	Pieleştí	2753	44.33333	23.95	356
+pielestii	1	Pieleştí	2753	44.33333	23.95	356
+pielgrzymowice	0	Pielgrzymowice	2579	49.90547	18.64886	338
+piem	1	Piên	376	-26.09806	-49.42917	411
+piemont	1	Piedmont	3656	37.82437	-122.23163	406
+piemonte	2	Villafranca Piemonte	1467	44.78824	7.50788	351
+	2	Torrazza Piemonte	1467	45.21535	7.97673	344
+	2	Bagnolo Piemonte	1467	44.76034	7.31392	343
+	2	Caramagna Piemonte	1467	44.78224	7.73943	339
+	2	San Mango Piemonte	1461	40.70024	14.83919	330
+	2	Castagnole Piemonte	1467	44.89814	7.56612	327
+	2	Virle Piemonte	1467	44.86369	7.57033	304
+	2	Limone Piemonte	1467	44.20091	7.57861	303
+piemontese	2	Guardia Piemontese	1456	39.46572	15.9997	262
+piemunti	1	Piedimonte Etneo	1458	37.80677	15.17516	353
+pien	0	Piên	376	-26.09806	-49.42917	411
+pien chiao	1	Pianjiao	610	26.01667	100.58333	439
+pien chiao chieh	1	Pianjiao	610	26.01667	100.58333	439
+pien chuang	1	Bianzhuang	622	34.84861	118.04472	482
+pien kuan	1	Xinguan	620	39.45527	111.53001	100
+pien kuan hsien	1	Xinguan	620	39.45527	111.53001	100
+pien lien tzu	1	Nanpiao	631	41.09822	120.74792	520
+pien pa	1	Domartang	609	30.93902	94.68908	100
+pien pa ssu	1	Domartang	609	30.93902	94.68908	100
+pien pa tsung	1	Domartang	609	30.93902	94.68908	100
+pien tang	1	Biantang	615	34.42325	117.64541	467
+pien tang chen	1	Biantang	615	34.42325	117.64541	467
+pienaars river	1	Pienaarsrivier	3845	-25.20417	28.30111	336
+pienaarsrivier	0	Pienaarsrivier	3845	-25.20417	28.30111	336
+pienc	2	Fort Pienc	964	41.39458	2.17946	420
+pienca	1	Pienza	1470	43.07873	11.67671	310
+piendamo	0	Piendamo	654	2.63918	-76.53055	464
+pieni vereva	1	Maloye Verevo	2826	59.61361	30.17278	361
+pieni verevae	1	Maloye Verevo	2826	59.61361	30.17278	361
+pieniezno	0	Pieniężno	2578	54.23649	20.12833	346
+pienkun	1	Penkun	750	53.29848	14.23696	332
+pienkwanhsien	1	Xinguan	620	39.45527	111.53001	100
+pienne	1	Piennes	1018	49.30964	5.78009	340
+piennes	0	Piennes	1018	49.30964	5.78009	340
+pieno	1	Peno	2777	56.92521	32.74376	372
+piensk	0	Pieńsk	2582	51.249	15.04685	377
+pientia	1	Pienza	1470	43.07873	11.67671	310
+pienyang	1	Pyongyang	1662	39.03385	125.75432	681
+pienza	0	Pienza	1470	43.07873	11.67671	310
+pieper settlement	1	Bulverde	3618	29.74383	-98.45307	369
+pier	1	Pierre	3646	44.36832	-100.35097	415
+	2	Whitney Pier	471	46.15931	-60.18662	366
+	2	Narragansett Pier	3653	41.43232	-71.45644	353
+	2	Luna Pier	3644	41.80699	-83.44243	315
+pier disonzo	2	San Pier d'Isonzo	1464	45.84452	13.46764	319
+pier niceto	2	San Pier Niceto	1458	38.1605	15.34982	323
+pier ward	1	Mont Fleuri	2904	-4.62695	55.45427	331
+piera	0	Piera	964	41.52232	1.75076	419
+pieramoha	1	Peramoga	457	52.3973	31.071	316
+pieranica	0	Pieranica	1466	45.42617	9.61026	304
+pierbach	0	Pierbach	148	48.34815	14.75575	246
+pierce	0	Pierce	3651	42.19917	-97.52672	325
+	1	Garnet	3656	33.927	-116.477	388
+	2	Fort Pierce	3621	27.44671	-80.32561	465
+pierce city	0	Pierce City	3634	36.9459	-94.00021	311
+pierce north	2	Fort Pierce North	3621	27.47364	-80.3593	381
+pierce south	2	Fort Pierce South	3621	27.40962	-80.35483	371
+pierceland	1	Jessup	3626	39.14927	-76.77525	385
+pierceton	0	Pierceton	3622	41.20032	-85.70554	302
+pierceton junction	1	Pierceton	3622	41.20032	-85.70554	302
+pierceville	1	Buchanan	3632	33.8026	-85.18856	307
+pieria prato carnico	0	Pieria-Prato Carnico	1464	46.52037	12.80328	254
+pierieswiet	1	Peresvet	2788	56.42302	38.17612	418
+pierik	0	Pierik	2407	52.50141	6.1117	304
+pierino	2	San Pierino	1470	43.71423	10.81374	328
+pieris	0	Pieris	1464	45.81243	13.44917	350
+pierk	1	Pierce	3651	42.19917	-97.52672	325
+pierk siti	1	Pierce City	3634	36.9459	-94.00021	311
+piermont	0	Piermont	3645	41.04204	-73.91819	341
+	1	Avalon	3637	39.10122	-74.71766	311
+piernigas	0	Piérnigas	959	42.5903	-3.41337	168
+piero a sieve	2	San Piero a Sieve	1470	43.96251	11.32426	347
+piero in bagno	2	San Piero in Bagno	1463	43.85793	11.97716	351
+piero patti	2	San Piero Patti	1458	38.05214	14.96816	332
+pierola	2	Asentamiento Humano Nicolas de Pierola	2507	-11.93573	-76.70611	376
+pierre	0	Pierre	3646	44.36832	-100.35097	415
+	2	Saint-Pierre	2732	-21.3393	55.47811	492
+	2	Saint Pierre	2231	-20.2215	57.53431	422
+	2	Saint-Pierre	2587	46.77914	-56.1773	409
+	2	Haine-Saint-Pierre	256	50.45747	4.20659	388
+	2	Saint-Pierre	1026	43.29282	5.40682	365
+	2	Saint-Pierre	2145	14.74309	-61.17541	362
+	2	Havre-Saint-Pierre	470	50.24342	-63.60264	354
+	2	Béthisy-Saint-Pierre	1016	49.30482	2.79636	352
+	2	Labastide-Saint-Pierre	1027	43.91887	1.36736	351
+	2	Saint-Pierre	1474	45.71153	7.22683	345
+	2	Fort Pierre	3646	44.35359	-100.37374	333
+	2	Neuillé-Pont-Pierre	1019	47.5484	0.54962	327
+	2	Saint-Pierre	256	49.90376	5.3875	325
+	2	Villaz-Saint-Pierre	555	46.72074	6.95638	304
+	2	Pont-Saint-Pierre	1023	49.33561	1.27601	304
+	2	Pouligny-Saint-Pierre	1019	46.68095	1.03877	301
+	2	Bournoncle-Saint-Pierre	1020	45.34351	3.3183	301
+pierre benite	0	Pierre-Bénite	1020	45.70359	4.82424	400
+pierre blanche	1	Saint-Didier	1026	44.00424	5.11053	330
+pierre buffiere	0	Pierre-Buffière	1015	45.69451	1.35895	306
+pierre chatel	0	Pierre-Châtel	1020	44.95735	5.77454	312
+pierre daurillac	2	Saint-Pierre-d'Aurillac	1015	44.57177	-0.19186	312
+pierre de boeuf	2	Saint-Pierre-de-Bœuf	1020	45.38372	4.74601	313
+pierre de bresse	0	Pierre-de-Bresse	1025	46.88333	5.25	331
+pierre de chandieu	2	Saint-Pierre-de-Chandieu	1020	45.64625	5.01481	364
+pierre de feric	2	Saint-Pierre-de-Féric	1026	43.71535	7.23839	360
+pierre de plesguen	2	Saint-Pierre-de-Plesguen	1022	48.44699	-1.91369	334
+pierre de varengeville	2	Saint-Pierre-de-Varengeville	1023	49.5024	0.93118	337
+pierre des corps	2	Saint-Pierre-des-Corps	1019	47.38623	0.74849	418
+pierre des echaubrognes	2	Saint-Pierre-des-Échaubrognes	1015	46.98922	-0.74444	311
+pierre des fleurs	2	Saint-Pierre-des-Fleurs	1023	49.25	0.96667	313
+pierre des nids	2	Saint-Pierre-des-Nids	1021	48.39932	-0.09958	326
+pierre dirube	2	Saint-Pierre-d'Irube	1015	43.47392	-1.45263	377
+pierre doleron	2	Saint-Pierre-d'Oléron	1015	45.94374	-1.3059	383
+pierre du bois parish	2	Saint Pierre du Bois Parish	1074	49.45399	-2.63808	330
+pierre du chemin	2	Saint-Pierre-du-Chemin	1021	46.69548	-0.70168	318
+pierre du mont	2	Saint-Pierre-du-Mont	1015	43.88453	-0.52185	388
+pierre du perray	2	Saint-Pierre-du-Perray	1024	48.61064	2.49429	379
+pierre du regard	2	Saint-Pierre-du-Regard	1023	48.84286	-0.54631	311
+pierre du vauvray	2	Saint-Pierre-du-Vauvray	1023	49.23208	1.22125	315
+pierre eglise	2	Saint-Pierre-Église	1023	49.66848	-1.40358	326
+pierre en val	2	Saint-Pierre-en-Val	1023	50.02168	1.44707	303
+pierre ferme	1	Saint-Pierre-Église	1023	49.66848	-1.40358	326
+pierre jolys	2	St-Pierre-Jolys	474	49.44029	-96.98504	312
+pierre la cour	2	Saint-Pierre-la-Cour	1021	48.11479	-1.02649	324
+pierre la montagne	1	La Chapelle-en-Serval	1016	49.12842	2.53405	342
+pierre la palud	2	Saint-Pierre-la-Palud	1020	45.79092	4.61177	333
+pierre le moutier	2	Saint-Pierre-le-Moûtier	1025	46.79277	3.11657	331
+pierre les becquets	2	Saint-Pierre-les-Becquets	470	46.50005	-72.1991	100
+pierre les elbeuf	2	Saint-Pierre-lès-Elbeuf	1023	49.27901	1.04305	394
+pierre les nemours	2	Saint-Pierre-lès-Nemours	1024	48.26733	2.67966	381
+pierre montlimart	2	Saint-Pierre-Montlimart	1021	47.26976	-1.02738	351
+pierre part	0	Pierre Part	3625	29.9652	-91.20316	350
+pierre part settlement	1	Pierre Part	3625	29.9652	-91.20316	350
+pierre pass	1	Pierre Part	3625	29.9652	-91.20316	350
+pierre port	1	Pierre Part	3625	29.9652	-91.20316	350
+pierre quiberon	2	Saint-Pierre-Quiberon	1022	47.52072	-3.13346	337
+pierre sur dives	2	Saint-Pierre-sur-Dives	1023	49.01667	-0.03333	356
+pierrefeu	1	Pierrefeu-du-Var	1026	43.22411	6.14536	368
+pierrefeu du var	0	Pierrefeu-du-Var	1026	43.22411	6.14536	368
+pierrefitte	1	Pierrefitte-sur-Seine	1024	48.96691	2.36104	445
+pierrefitte nestalas	0	Pierrefitte-Nestalas	1027	42.96106	-0.07385	312
+pierrefitte sur seine	0	Pierrefitte-sur-Seine	1024	48.96691	2.36104	445
+pierrefonds	0	Pierrefonds	470	45.45989	-73.89284	477
+	0	Pierrefonds	1016	49.34878	2.9779	335
+pierrefonds les bain	1	Pierrefonds	1016	49.34878	2.9779	335
+pierrefonds roxboro	0	Pierrefonds-Roxboro	470	45.5019	-73.8417	486
+pierrefontaine	1	Pierrefontaine-les-Varans	1025	47.21601	6.5403	316
+pierrefontaine les varans	0	Pierrefontaine-les-Varans	1025	47.21601	6.5403	316
+pierrefort	0	Pierrefort	1020	44.92175	2.83811	301
+pierrelatte	0	Pierrelatte	1020	44.37549	4.70314	410
+pierrelaye	0	Pierrelaye	1024	49.0211	2.15481	386
+pierrepont	0	Pierrepont	1018	49.41646	5.70908	301
+pierres	0	Pierres	1019	48.59209	1.56444	345
+	2	Hollogne-aux-Pierres	256	50.64059	5.47179	417
+pierrevert	0	Pierrevert	1026	43.81137	5.74958	355
+pierreville	0	Pierreville	470	46.07034	-72.81125	305
+pierrevillers	0	Pierrevillers	1018	49.22468	6.10337	314
+pierrot	0	Pierrot	1749	13.77111	-60.94393	317
+pierry	0	Pierry	1018	49.02024	3.94071	316
+piersciec	0	Pierściec	2579	49.83339	18.81409	333
+pierseton	1	Pierceton	3622	41.20032	-85.70554	302
+piershil	0	Piershil	2408	51.79333	4.31389	315
+piersinari	1	Perșinari	2747	44.80185	25.4988	347
+pierson	0	Pierson	3621	29.23942	-81.46563	325
+pierwe	1	Péruwelz	256	50.50819	3.59373	422
+pierwsze	2	Kostomłoty Pierwsze	2575	50.92322	20.5949	290
+pierwszy	2	Stanisławów Pierwszy	2572	52.37485	21.05184	307
+	2	Rzgów Pierwszy	2584	52.15134	18.04976	280
+	2	Godziszów Pierwszy	2571	50.75753	22.48386	275
+pierz	0	Pierz	3649	45.98163	-94.10471	314
+pierzchnica	0	Pierzchnica	2575	50.69754	20.75489	301
+pies	1	Plesio	1466	46.04742	9.22882	275
+piesendorf	0	Piesendorf	144	47.29077	12.71839	333
+pieshhjani	1	Piešťany	3177	48.59479	17.82591	443
+pieskretscham	1	Pyskowice	2579	50.4	18.63333	428
+piesport	0	Piesport	749	49.8864	6.91649	330
+piessern	1	Pyzdry	2584	52.17056	17.69005	351
+piestanoch	1	Piešťany	3177	48.59479	17.82591	443
+piestany	0	Piešťany	3177	48.59479	17.82591	443
+piesteritz	0	Piesteritz	752	51.86956	12.59835	330
+piesting	1	Markt Piesting	143	47.87358	16.1251	338
+piestowo	1	Pestovo	2817	58.59382	35.80244	420
+pieszczany	1	Piešťany	3177	48.59479	17.82591	443
+pieszyce	0	Pieszyce	2582	50.71287	16.58232	397
+piet plessis	0	Piet Plessis	3843	-26.16353	24.41192	330
+piet retief	0	Piet Retief	3846	-27.00706	30.81323	493
+pieta	0	Pietà	2191	35.89297	14.49362	369
+pietarhovi	1	Peterhof	2778	59.88333	29.9	486

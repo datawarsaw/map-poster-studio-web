@@ -1,0 +1,1285 @@
+#9b12d0181f73
+al azizija	1	Al ‘Azīzīyah	1889	32.53194	13.0175	472
+al aziziya	1	Al ‘Azīzīyah	1889	32.53194	13.0175	472
+	1	Al ‘Azīzīyah	1413	32.90941	45.06359	465
+al aziziyah	0	Al ‘Azīzīyah	1889	32.53194	13.0175	472
+	0	Al ‘Azīzīyah	1413	32.90941	45.06359	465
+al azizya	1	Al ‘Azīzīyah	1413	32.90941	45.06359	465
+al azraq	1	Muthallath al Azraq	1505	31.83269	36.81487	100
+al azraq ash shamali	0	Al Azraq ash Shamālī	1505	31.88209	36.83017	417
+al baaj	0	Al Ba‘āj	1402	36.0426	41.71632	100
+al bab	0	Al Bāb	3273	36.37051	37.5157	512
+al badaa	0	Al Bada'a	7	25.22462	55.26888	397
+al badaeya	1	Al Badā’i‘ al Wusţá	2867	25.98546	43.73659	469
+al badai	1	Al Badā’i‘ al Wusţá	2867	25.98546	43.73659	469
+al badai al wusta	0	Al Badā’i‘ al Wusţá	2867	25.98546	43.73659	469
+al badari	0	Al Badārī	921	26.99306	31.41605	475
+al badhan	0	Al Bādhān	2669	32.25857	35.33247	339
+al badrashayn	0	Al Badrashayn	931	29.85	31.26667	496
+al bahah	0	Al Bahah	2877	20.01288	41.46767	495
+al bahluliyah	0	Al Bahlūlīyah	3276	35.63679	35.96022	100
+al baida	1	Al Bayḑā’	1872	32.76272	21.75506	511
+	1	Al Bayda	3804	13.98523	45.57272	458
+al baidhah	1	Al Bayda	3804	13.98523	45.57272	458
+al bajda	1	Al Bayḑā’	1872	32.76272	21.75506	511
+	1	Al Bayda	3804	13.98523	45.57272	458
+al bajur	0	Al Bājūr	918	30.43046	31.03679	480
+al bakha	1	Al Bahah	2877	20.01288	41.46767	495
+al balo	1	Al Bāb	3273	36.37051	37.5157	512
+al balyana	0	Al Balyanā	913	26.23648	32.00387	484
+al baqalitah	1	Bekalta	3421	35.61739	10.99466	431
+al barakat	0	Al Barakāt	1890	24.894	10.18336	400
+al bardi	1	Al Bardīyah	1870	31.75601	25.0853	396
+al bardiyah	0	Al Bardīyah	1870	31.75601	25.0853	396
+al barid	1	Al Hāshimīyah	2669	32.46392	35.21938	302
+al bariqiyah	0	Al Bāriqīyah	3271	34.82924	36.22863	100
+al barka	0	Al-Barka	2558	6.48623	122.17552	438
+al barkat	1	Al Barakāt	1890	24.894	10.18336	400
+al basaliyah bahri	0	Al Başalīyah Baḩrī	932	25.15	32.71667	452
+al basra	1	Basrah	1399	30.50852	47.7804	612
+al basrah	1	Basrah	1399	30.50852	47.7804	612
+al batan	1	El Battan	3429	36.80368	9.84424	381
+al batinah	0	Al Bāţinah	3803	15.48333	48.43333	100
+al batrun	1	Batroûn	1741	34.25528	35.65806	404
+al battaliyah	0	Al Baţţālīyah	2869	25.43333	49.63333	422
+al bauga	1	El Bauga	2923	18.26197	33.90812	428
+al bawiti	0	Al Bawīţī	931	28.34827	28.86936	419
+al bayadiyah	0	Al Bayāḑīyah	916	25.66477	32.63539	437
+al bayadiyyah	1	Al Bayāḑīyah	916	25.66477	32.63539	437
+al bayda	0	Al Bayḑā’	1872	32.76272	21.75506	511
+	0	Al Bayda	3804	13.98523	45.57272	458
+al baydha	1	Al Bayda	3804	13.98523	45.57272	458
+al bayk	1	An Naşr	2668	31.28137	34.30253	379
+al bayuk	1	An Naşr	2668	31.28137	34.30253	379
+al bayyadah	1	Qaryat al Bayyāḑah	1874	32.56501	21.25415	374
+al beidha	1	Al Bayda	3804	13.98523	45.57272	458
+al biaj	1	Al Ba‘āj	1402	36.0426	41.71632	100
+al bilad	0	Al Bilād	3803	16.13806	49.29167	100
+al bina	0	Al-Bi‘na	1331	32.93046	35.27134	394
+al binah	1	Al-Bi‘na	1331	32.93046	35.27134	394
+al biqalita	1	Bekalta	3421	35.61739	10.99466	431
+al bira	1	Al Bīrah	2669	31.91001	35.21645	458
+al birah	0	Al Bīrah	2669	31.91001	35.21645	458
+al birkah	1	Al Barakāt	1890	24.894	10.18336	400
+al borma	1	El Borma	3434	31.69172	9.2062	351
+al brouj	0	Al Brouj	1902	32.50467	-7.19238	432
+al bu kamal	1	Ālbū Kamāl	3268	34.45226	40.91854	476
+al bughaylah	1	An Nu‘mānīyah	1413	32.55621	45.41293	504
+al buhayrah	1	El Bahira	3425	35.33333	11	387
+al bukamal	1	Ālbū Kamāl	3268	34.45226	40.91854	476
+al bukayriyah	0	Al Bukayrīyah	2867	26.13915	43.65782	464
+al bulajda	1	Blida	837	36.47004	2.8277	552
+al bunayyat	1	Ḩayy al Bunayyāt	1499	31.89603	35.88465	345
+al bunayyat ash shamaliyah	1	Ḩayy al Bunayyāt	1499	31.89603	35.88465	345
+al buqah	0	Al Buq‘ah	2669	31.54199	35.14279	308
+al buqeia	1	Buqei‘a	1331	32.97803	35.33362	379
+al buraij	1	Al Burayj	2668	31.43944	34.40306	454
+al buraimi	1	Al Buraymī	2478	24.25088	55.79312	487
+al burajmi	1	Al Buraymī	2478	24.25088	55.79312	487
+al burayj	0	Al Burayj	2668	31.43944	34.40306	454
+al buraymi	0	Al Buraymī	2478	24.25088	55.79312	487
+al burayqah	0	Al Burayqah	1875	30.40624	19.57386	450
+	0	Al Burayqah	3823	12.73944	44.88417	100
+al bureij	1	Al Burayj	2668	31.43944	34.40306	454
+al burj	0	Al Burj	920	31.58229	30.98095	478
+	0	Al Burj	2669	31.43609	34.91697	338
+al burmah	1	El Borma	3434	31.69172	9.2062	351
+al busayrah	0	Al Buşayrah	3268	35.15618	40.42716	100
+	1	Buşayrā	1506	30.73256	35.60943	386
+al butayhah	0	Al Buţayḩah	1331	32.90871	35.63199	100
+al cahra	1	Al Jahrā’	1691	29.3375	47.65806	439
+al chabaish	1	Al Jabāyish	1403	30.96588	47.00196	100
+al chabayish	1	Al Jabāyish	1403	30.96588	47.00196	100
+al chabaysh	1	Al Jabāyish	1403	30.96588	47.00196	100
+al chalek	1	Al Ghayl	3820	16.10774	44.68005	100
+al chasaka	1	Al Ḩasakah	3272	36.50237	40.74772	563
+al chaur	1	Al Khawr	2731	25.68389	51.50583	428
+al chubar	1	Khobar	2869	26.27944	50.20833	522
+al chums	1	Al Khums	1883	32.64861	14.26191	531
+al cubeyl	1	Al Jubayl	2869	27.0174	49.62251	538
+al cuebeyl	1	Al Jubayl	2869	27.0174	49.62251	538
+al daain	1	Az̧ Z̧a‘āyin	2730	25.57744	51.48306	474
+al dabachas	1	Ad Dabbah	2911	18.05	30.95	407
+al dabah	1	El Dabaa	911	31.02819	28.44498	444
+al dabbah	1	Ad Dabbah	2911	18.05	30.95	407
+al daddah	1	Ad Dabbah	2911	18.05	30.95	407
+al daid	1	Adh Dhayd	12	25.28812	55.88157	430
+al daliah	1	Az̧ Z̧alī‘ah	3803	15.01667	48.01667	100
+al damir	1	Ad-Damir	2923	17.59898	33.97205	502
+al dawadimi	1	Ad Dawādimī	2874	24.50772	44.39237	494
+al dawahi	1	Aḍ-Ḍawāḥy	934	31.24408	32.27731	517
+al dewaym	1	Ad Douiem	2915	14.0012	32.3116	494
+al dhasin	1	Az̧ Z̧a‘āyin	2730	25.57744	51.48306	474
+al dhayd	1	Adh Dhayd	12	25.28812	55.88157	430
+al diriyya	1	Ad Dir‘īyah	2874	24.75187	46.53874	479
+al diwaniyah	0	Al Diwaniyah	1415	31.99289	44.92552	550
+al djadida	1	El Jadida	1902	33.25682	-8.50882	533
+al dschubail	1	Al Jubayl	2869	27.0174	49.62251	538
+al dschunaina	1	Al-Junaynah	2927	13.45262	22.44725	521
+al dumayr	1	Aḑ Ḑumayr	3269	33.64389	36.69376	100
+al durayhami	1	Ad Durayhimī	3817	14.63702	43.05505	100
+al dzadida	1	El Jadida	1902	33.25682	-8.50882	533
+al dzamalijja	1	Al Jammālīyah	915	31.18065	31.86497	500
+al dzhabin	1	Al Jabīn	3810	14.70389	43.59917	100
+al dzhadid	1	Al Jadīd	1888	27.05	14.4	510
+al dzhakhra	1	Al Jahrā’	1691	29.3375	47.65806	439
+al dzhubajl	1	Al Jubayl	2869	27.0174	49.62251	538
+	1	Al Jubayl	2869	25.4	49.65	396	Al Aḩsā’
+al dzhumajl	1	Al Jumayl	1877	32.85286	12.0612	501
+al dzhunajna	1	Al-Junaynah	2927	13.45262	22.44725	521
+al dzubajl	1	Al Jubayl	2869	27.0174	49.62251	538
+al dzunajna	1	Al-Junaynah	2927	13.45262	22.44725	521
+al ehl kurajn	1	Al Qurayn	924	30.61618	31.73514	498
+al ehl musajibe	1	Al-Musayab	1408	32.77872	44.29005	501
+al eizariya	1	Al ‘Ayzarīyah	2669	31.77078	35.26917	424
+al fahaheel	1	Al Faḩāḩīl	1690	29.0825	48.13028	483
+al fahahhel	1	Al Faḩāḩīl	1690	29.0825	48.13028	483
+al fahahil	0	Al Faḩāḩīl	1690	29.0825	48.13028	483
+al fahs	1	El Fahs	3424	36.37419	9.90651	440
+al fajum	1	Al Fayyum	917	29.30995	30.8418	572
+al fakhkhari	1	Al Fukhkhārī	2668	31.29278	34.33061	374
+al fakhurah	0	Al Fākhūrah	3276	35.49846	36.00955	100
+al falludza	1	Al Fallūjah	1409	33.34913	43.78599	528
+al falluja	1	Al Fallūjah	1409	33.34913	43.78599	528
+al fallujah	0	Al Fallūjah	1409	33.34913	43.78599	528
+al falooja	1	Al Fallūjah	1409	33.34913	43.78599	528
+al fanaitis	1	Al Funayţīs	1692	29.22528	48.10167	328
+al fandaqumiya	1	Al Fandaqūmīyah	2669	32.3206	35.20329	352
+al fandaqumiyah	0	Al Fandaqūmīyah	2669	32.3206	35.20329	352
+al fantas	1	Al Finţās	1690	29.17389	48.12111	436
+al faqa	1	Al Faqaa	11	24.71242	55.67048	306
+al faqaa	0	Al Faqaa	11	24.71242	55.67048	306
+al farafirah	1	Qaşr al Farāfirah	928	27.0568	27.96979	370
+al farawaniyah	1	Al Farwānīyah	1687	29.2775	47.95861	494
+al farvania	1	Al Farwānīyah	1687	29.2775	47.95861	494
+al farvaniya	1	Al Farwānīyah	1687	29.2775	47.95861	494
+al farwania	1	Al Farwānīyah	1687	29.2775	47.95861	494
+al farwaniyah	0	Al Farwānīyah	1687	29.2775	47.95861	494
+al farwaniyyah	1	Al Farwānīyah	1687	29.2775	47.95861	494
+al fasail	1	Al Faşāyil	2669	32.02509	35.44351	303
+al fasar	1	El Fasher	2918	13.62793	25.34936	540
+al fasayil	0	Al Faşāyil	2669	32.02509	35.44351	303
+al faschir	1	El Fasher	2918	13.62793	25.34936	540
+al fashan	1	Al Fashn	919	28.82306	30.89903	505
+al fashaqah	0	Al-Fashaqah	2925	14.39729	35.86668	432
+al fashir	1	El Fasher	2918	13.62793	25.34936	540
+al fashn	0	Al Fashn	919	28.82306	30.89903	505
+al fasir	1	El Fasher	2918	13.62793	25.34936	540
+al faszn	1	Al Fashn	919	28.82306	30.89903	505
+al fau	1	Al Fāw	1399	29.97421	48.47309	502
+al faw	0	Al Fāw	1399	29.97421	48.47309	502
+	0	Al-Fāw	2925	14.10776	34.09197	449
+al faysaliyah	0	Al Fayşalīyah	1504	31.74909	35.76922	100
+	1	Al Mishkhāb	1416	31.80437	44.4893	437
+al fayyum	0	Al Fayyum	917	29.30995	30.8418	572
+al finaitees	1	Al Funayţīs	1692	29.22528	48.10167	328
+al fintas	0	Al Finţās	1690	29.17389	48.12111	436
+al fintass	1	Al Finţās	1690	29.17389	48.12111	436
+al firnanah	1	Fernana	3428	36.65547	8.69602	367
+al fkikh ben kalakh	1	Al Fqih Ben Çalah	1898	32.50213	-6.68771	505
+al fqih ben calah	0	Al Fqih Ben Çalah	1898	32.50213	-6.68771	505
+al fudjayra	1	Fujairah	9	25.11641	56.34141	508
+al fuhaihil	1	Al Faḩāḩīl	1690	29.0825	48.13028	483
+al fuhayhil	1	Al Faḩāḩīl	1690	29.0825	48.13028	483
+al fuhays	0	Al Fuḩayş	1497	32.00468	35.78088	428
+al fuhud	1	Nāḩiyat al Fuhūd	1403	30.96972	46.72278	433
+al fujairah	1	Dibba Al-Fujairah	9	25.59246	56.26176	448
+al fujairah city	1	Fujairah	9	25.11641	56.34141	508
+al fujayrah	1	Fujairah	9	25.11641	56.34141	508
+al fujayrah emiraat	1	Fujairah	9	25.11641	56.34141	508
+al fukhkhari	0	Al Fukhkhārī	2668	31.29278	34.33061	374
+al fula	1	Al Fūlah	2922	11.73292	28.35786	442
+	1	Al-Fulah	2926	11.71195	28.3462	100
+al fulah	0	Al Fūlah	2922	11.73292	28.35786	442
+	0	Al-Fulah	2926	11.71195	28.3462	100
+al funaitis	1	Al Funayţīs	1692	29.22528	48.10167	328
+al funaytis	0	Al Funayţīs	1692	29.22528	48.10167	328
+al fureidis	1	Furaydis	1335	32.59727	34.9527	413
+al furjan	0	Al Furjan	7	25.02651	55.14565	412
+al furqlus	0	Al Furqlus	3274	34.60638	37.08745	100
+al fuwayliq	0	Al Fuwayliq	2867	26.4436	43.25164	372
+al gaiza	1	Al Ghayz̧ah	3802	16.20787	52.17605	404
+al gajza	1	Al Ghayz̧ah	3802	16.20787	52.17605	404
+al gatrun	1	Al Qaţrūn	1880	24.95139	14.64861	386
+al gawf	1	Al Jawf	1876	24.1989	23.29093	462
+al geneina	1	Al-Junaynah	2927	13.45262	22.44725	521
+al ghajar	1	Ghajar	1331	33.27094	35.62334	344
+al ghammas	1	Nahiyat Ghammas	1415	31.74311	44.6196	449
+al ghanaim qibli	1	Al Ghanāyim	921	26.87524	31.32963	485
+al ghanayim	0	Al Ghanāyim	921	26.87524	31.32963	485
+al ghanayim ash sharqiyah	1	Al Ghanāyim	921	26.87524	31.32963	485
+al ghandurah	0	Al Ghandūrah	3273	36.66945	37.73251	100
+al ghanim	0	Al Ghānim	2724	25.27987	51.54037	398
+al ghaniyah	1	Kafr Buhum	3265	35.05965	36.69905	409
+al ghanta	1	Al Ghanţū	3274	34.82202	36.69613	397
+al ghantoo	1	Al Ghanţū	3274	34.82202	36.69613	397
+al ghantu	0	Al Ghanţū	3274	34.82202	36.69613	397
+al ghardaqa	1	Hurghada	912	27.25738	33.81291	532
+al ghardaqah	1	Hurghada	912	27.25738	33.81291	532
+al ghariyah	0	Al Ghāriyah	3267	32.39332	36.65067	100
+al ghassaniyah	1	Kafr Buhum	3265	35.05965	36.69905	409
+al ghaydah	1	Al Ghayz̧ah	3802	16.20787	52.17605	404
+al ghayl	0	Al Ghayl	3820	16.10774	44.68005	100
+al ghaylah	0	Al Ghaylah	3804	14.59583	45.58333	100
+al ghayzah	0	Al Ghayz̧ah	3802	16.20787	52.17605	404
+al ghayzahi	1	Al Ghayz̧ah	3802	16.20787	52.17605	404
+al ghaziyah	1	Ghazieh	1743	33.5175	35.36889	470
+al ghizlaniyah	0	Al Ghizlānīyah	3269	33.39671	36.45491	100
+al ghudr	1	Lawdar	3816	13.88282	45.86859	100
+al ghuraim	1	Al Qurayn	2869	25.48333	49.6	408
+al ghurayfah	0	Al Ghurayfah	1891	26.52161	13.01072	437
+al ghurayyibah	1	Ghraiba	3440	34.49555	10.21113	351
+al ghurdaqah	1	Hurghada	912	27.25738	33.81291	532
+al ghuwairiya	1	Al Ghuwayrīyah	2731	25.82882	51.24567	337
+al ghuwairiyah	1	Al Ghuwayrīyah	2731	25.82882	51.24567	337
+al ghuwayriyah	0	Al Ghuwayrīyah	2731	25.82882	51.24567	337
+al ghuzlaniyah	1	Al Ghizlānīyah	3269	33.39671	36.45491	100
+al giref gharb	0	Al Giref Gharb	2919	15.5672	32.5832	100
+al gubbah	1	Al Qubbah	1871	32.75684	22.24106	439
+al habilayn	0	Al Ḩabīlayn	3819	13.52002	44.85076	100
+al hada	0	Al Hadā	2871	21.35903	40.2803	384
+al hadar	0	Al Ḩaḑar	1402	35.5729	42.73395	100
+al hadd	0	Al Ḩadd	302	26.24556	50.65417	411
+al hadhar	1	Al Ḩaḑar	1402	35.5729	42.73395	100
+al hadhr	1	Al Ḩaḑar	1402	35.5729	42.73395	100
+al hadir	0	Al Ḩāḑir	3273	35.99024	37.05086	100
+al haditha	1	H̱adid	1333	31.96861	34.93252	307
+al hadithah	1	Ḩadīthah	1409	34.13661	42.37727	449
+al hadiyah	0	Al Ḩadīyah	3810	14.52638	43.57045	100
+al hadr	1	Al Ḩaḑar	1402	35.5729	42.73395	100
+al hafar	1	Hafar Al-Batin	2869	28.43279	45.97077	543
+al haffah	0	Al Ḩaffah	3276	35.59824	36.03006	100
+al haffeh	1	Al Ḩaffah	3276	35.59824	36.03006	100
+al hagarein	1	Ḩattā	7	24.80073	56.12726	419
+al hai	1	Al Ḩayy	1413	32.17419	46.04345	489
+	1	Elhāyī	1417	31.65373	48.59518	388
+al hair	1	Ḩajar al Mashā’ikh	3803	16.13951	47.8323	100
+al hajab	0	Al Ḩajab	3818	14.85192	45.52904	100
+al hajar	1	Ḩajar al Mashā’ikh	3803	16.13951	47.8323	100
+al hajar al aswad	0	Al Ḩajar al Aswad	3269	33.45759	36.30419	100
+al hajarayn	1	Ḩattā	7	24.80073	56.12726	419
+al hajib	0	Al Ḩājib	3273	35.86409	37.3968	100
+al hal	1	Al Ḩawl	3272	36.39042	41.14983	100
+al hamdaniya	0	Al-Hamdaniya	1402	36.27093	43.37758	470
+al hamdaniya district	1	Al-Hamdaniya	1402	36.27093	43.37758	470
+al hamdaniyah	1	Al-Hamdaniya	1402	36.27093	43.37758	470
+al hamdi	0	Al Ḩamdī	3803	15.94727	48.77965	281
+al hamidija	1	Al Ḩamīdīyah	3271	34.71455	35.95163	100
+al hamidiyah	0	Al Ḩamīdīyah	13	25.40001	55.52925	413
+	0	Al Ḩamīdīyah	3271	34.71455	35.95163	100
+al hammah	1	El Hamma	3419	33.89152	9.79629	467
+al hammam	0	Al Ḩammām	911	30.84532	29.38818	427
+al hammamat	1	Hammamet	3423	36.4	10.61667	503
+al hamra	0	Al Ḩamrā’	1500	32.44017	36.15265	379
+	0	Al Ḩamrā’	3265	35.315	37.08632	100
+	1	Al Jazīrah al Ḩamrā’	10	25.7091	55.80772	401
+al hamrah	1	Al Ḩamrā’	3265	35.315	37.08632	100
+al hamriya	1	Al Ḩamrīyah	12	25.47819	55.53377	352
+al hamriyah	0	Al Ḩamrīyah	12	25.47819	55.53377	352
+al hamul	0	Al Ḩāmūl	920	31.31146	31.14766	477
+al hamzah	0	Al Ḩamzah	1415	31.72444	44.97694	100
+al hanashah	1	Hencha	3440	35.12226	10.74219	388
+al hannadi	1	Al Hinādī	3276	35.51324	35.8744	100
+al haql	1	Ḩaql	2873	29.28627	34.94687	441
+al haqlaniyah	0	Al Ḩaqlānīyah	1409	34.08599	42.36174	100
+al harah	1	Zawiya	1887	32.75222	12.72778	527
+al harah as saghirah	1	Erriadh	3442	33.82063	10.85394	416
+al harajah	1	Al Ḩarjah	3805	15.48869	44.66573	100
+al harak	1	Al Ḩirāk	3270	32.74948	36.30582	438
+al harf	0	Al Ḩarf	3812	16.36395	44.09421	100
+al harithah	0	Al Hārithah	1399	30.58481	47.76114	467
+al harjah	0	Al Ḩarjah	3805	15.48869	44.66573	100
+al harmal	1	El Hermel	1744	34.39417	36.38472	435
+al harthah	1	Al Hārithah	1399	30.58481	47.76114	467
+al hasa	0	Al Ḩasā	1506	30.82131	35.97499	100
+al hasaheisa	0	Al Hasaheisa	2914	14.75264	33.29836	468
+al hasahisa	1	Al Hasaheisa	2914	14.75264	33.29836	468
+al hasaka	1	Al Ḩasakah	3272	36.50237	40.74772	563
+al hasakah	0	Al Ḩasakah	3272	36.50237	40.74772	563
+al hasakeh	1	Al Ḩasakah	3272	36.50237	40.74772	563
+al hashimiya	1	Al Hāshimīyah	1408	32.36351	44.66011	100
+al hashimiyah	0	Al Hāshimīyah	2669	32.46392	35.21938	302
+	0	Al Hāshimīyah	1408	32.36351	44.66011	100
+	0	Al Hāshimīyah	1505	32.12901	36.1213	100
+al hashwah	0	Al Ḩashwah	3815	16.90641	44.27622	100
+al hautah	1	Al Qaţan	3803	15.84056	48.45556	100
+al hawamid	0	Al Ḩawāmid	1882	31.97528	11.16222	366
+al hawamidiyah	0	Al Ḩawāmidīyah	931	29.9	31.25	519
+al hawash	0	Al Ḩawāsh	3274	34.76004	36.32127	100
+al hawatah	0	Al Ḩawātah	2925	13.41667	34.63333	448
+al hawijah	0	Al Ḩawījah	1401	35.32592	43.77267	100
+al hawl	0	Al Ḩawl	3272	36.39042	41.14983	100
+al hawtah	1	Laḩij	3819	13.05667	44.88194	437
+	1	Al Qaţan	3803	15.84056	48.45556	100
+al hawwata	1	Al Ḩawātah	2925	13.41667	34.63333	448
+al hay	1	Al Ḩayy	1413	32.17419	46.04345	489
+al hayathim	0	Al Hayāthim	2874	24.16555	47.23764	414
+al hayfah	0	Al Ḩayfah	3811	15.73494	44.23788	100
+al hayi	1	Elhāyī	1417	31.65373	48.59518	388
+al hayr	1	Ḩajar al Mashā’ikh	3803	16.13951	47.8323	100
+al hayy	0	Al Ḩayy	1413	32.17419	46.04345	489
+al hazm	0	Al Ḩazm	3820	16.16406	44.77692	426
+	0	Al Ḩazm	3804	14.68919	45.60962	100
+al hazmi	1	Al Ḩazm	3820	16.16406	44.77692	426
+al hidd	1	Al Ḩadd	302	26.24556	50.65417	411
+al hiffeh	1	Al Ḩaffah	3276	35.59824	36.03006	100
+al hijrah	0	Al Hijrah	3815	17.29788	43.38718	100
+al hilah	0	Al Ḩīlah	2669	31.47454	35.10742	310
+al hilal al gharbiyah	0	Al Hilāl al Gharbīyah	2724	25.2586	51.53098	389
+al hilal ash sharqiyah	0	Al Hilāl ash Sharqīyah	2724	25.26042	51.54632	389
+al hilaliyah	1	Al Hilāliyya	2914	14.9398	33.234	424
+al hilaliyya	0	Al Hilāliyya	2914	14.9398	33.234	424
+al hilla	1	Al Hillah	1408	32.46367	44.41963	566
+al hillah	0	Al Hillah	1408	32.46367	44.41963	566
+al hilwa	1	Al Ḩulwah	2874	23.43902	46.7877	370
+al hilwah	1	Al Ḩulwah	2874	23.43902	46.7877	370
+al hinadi	0	Al Hinādī	3276	35.51324	35.8744	100
+al hindiyah	0	Al Hindīyah	1404	32.54193	44.22469	514
+	1	Saddat al Hindīyah	1408	32.71557	44.27857	455
+al hirak	0	Al Ḩirāk	3270	32.74948	36.30582	438
+al hirmil	1	El Hermel	1744	34.39417	36.38472	435
+al hisn	0	Al Ḩişn	1496	32.48454	35.88406	100
+al hitmi	0	Al Hitmī	2724	25.28488	51.54612	362
+al hiyar	1	Sha'biyyat Al Hiyar	11	24.58242	55.7467	358
+al hoceima	0	Al Hoceïma	1894	35.25165	-3.93723	560
+al hofuf	1	Al Hufūf	2869	25.36467	49.58764	547
+al huceima	1	Al Hoceïma	1894	35.25165	-3.93723	560
+al hudaiba	0	Al Hudaiba	7	25.24151	55.27805	359
+al hudaidha	1	Al Ḩudaydah	3817	14.79781	42.95452	587
+al hudaydah	0	Al Ḩudaydah	3817	14.79781	42.95452	587
+al hufuf	0	Al Hufūf	2869	25.36467	49.58764	547
+al hukumah	1	Āl Ma‘ūdah	3804	14.21055	45.38732	100
+al hul	1	Al Ḩawl	3272	36.39042	41.14983	100
+al hulah	1	Kafr Lāhā	3274	34.89469	36.49582	434
+al hulwah	0	Al Ḩulwah	2874	23.43902	46.7877	370
+al humaydat	0	Al Ḩumaydāt	3820	16.4844	44.42934	100
+al hums	1	Al Khums	1883	32.64861	14.26191	531
+al huraidah	1	Ḩurayḑah	3803	15.59861	48.18278	100
+al huraydah	1	Ḩurayḑah	3803	15.59861	48.18278	100
+al hurshah	0	Al Ḩurshah	1887	32.76472	12.67389	491
+al husain	1	Al Ḩusayn	3806	13.79199	44.76886	100
+al husajma	1	Al Hoceïma	1894	35.25165	-3.93723	560
+al husaymat	1	Al Hoceïma	1894	35.25165	-3.93723	560
+al husayn	0	Al Ḩusayn	3806	13.79199	44.76886	100
+al husayniyah	0	Al Ḩusaynīyah	924	30.86163	31.91809	470
+	0	Al Ḩusaynīyah	1502	31.02606	35.72294	100
+	0	Al Ḩusaynīyah	1498	30.59545	35.79701	100
+al huseiniya	1	Al Ḩusaynīyah	924	30.86163	31.91809	470
+al husen	1	Al Ḩusayn	3806	13.79199	44.76886	100
+al husun	0	Al Ḩuşūn	3805	15.4739	45.36691	100
+al huwariyah	1	El Haouaria	3423	37.05002	11.01442	398
+al huwayjah	1	Al Ḩawījah	1401	35.32592	43.77267	100
+al huwwariyah	1	El Haouaria	3423	37.05002	11.01442	398
+al ibrahimiyah	0	Al Ibrāhīmīyah	924	30.71877	31.56299	473
+	1	Ad Dujayl	1400	33.84667	44.23444	442
+al idwah	0	Al ‘Idwah	925	28.69919	30.7673	442
+al ifhaihil	1	Al Faḩāḩīl	1690	29.0825	48.13028	483
+al ima	1	Līmā’	2473	25.94205	56.42419	332
+al inan	0	Al ‘Inān	3820	16.72189	44.31252	204
+al irtawiya	1	Al Arţāwīyah	2874	26.50387	45.34813	396
+al iskandariyah	1	Alexandria	935	31.20176	29.91582	672
+	1	Nāḩiyat al Iskandarīyah	1408	32.8873	44.34619	500
+al ismailiya	1	Ismailia	933	30.60427	32.27225	563
+al ismailiyah	1	Ismailia	933	30.60427	32.27225	563
+al ittihad	0	Al Ittiḩād	2669	31.97552	35.11595	348
+al jaba	1	Jaba‘	2669	31.85727	35.25868	351	31.86° N 35.26° E
+al jabaish	1	Al Jabāyish	1403	30.96588	47.00196	100
+al jabal al abyad	1	Djebel Abiod	3422	36.97616	9.07845	386
+al jabayish	0	Al Jabāyish	1403	30.96588	47.00196	100
+al jabin	0	Al Jabīn	3810	14.70389	43.59917	100
+al jabini	1	Al Jabīn	3810	14.70389	43.59917	100
+al jadid	0	Al Jadīd	1888	27.05	14.4	510
+	1	Al Muwayh	2871	22.43333	41.75829	387
+al jadida	1	El Jadida	1902	33.25682	-8.50882	533
+al jaffah	1	Al Ḩaffah	3276	35.59824	36.03006	100
+al jafiliya	1	As Saţwah Sharq	7	25.23796	55.28678	377
+al jafr	0	Al Jafr	2869	25.37736	49.72154	394
+	0	Al Jafr	1498	30.3184	36.17775	355
+al jaghbub	0	Al Jaghbūb	1870	29.74262	24.51676	344
+al jahara	1	Al Jahrā’	1691	29.3375	47.65806	439
+al jaharah	1	Al Jahrā’	1691	29.3375	47.65806	439
+al jahra	0	Al Jahrā’	1691	29.3375	47.65806	439
+al jahrah	1	Al Jahrā’	1691	29.3375	47.65806	439
+al jakhra	1	Al Jahrā’	1691	29.3375	47.65806	439
+al jala	0	Al Jalā’	3268	34.63346	40.84054	100
+al jalamah	0	Al Jalamah	2669	32.50821	35.31317	331
+al jamaliya	1	Al Jumaylīyah	2727	25.61068	51.09108	325
+al jamaliyah	1	Al Jammālīyah	915	31.18065	31.86497	500
+al jamil	1	Al Jumayl	1877	32.85286	12.0612	501
+al jamimah	0	Al Jamīmah	3813	16.01787	43.59647	100
+al jamliyah	1	Al Jumaylīyah	2727	25.61068	51.09108	325
+al jamm	1	El Jem	3425	35.3	10.71667	433
+al jammaliyah	0	Al Jammālīyah	915	31.18065	31.86497	500
+al jammaliyyah	1	Al Jammālīyah	915	31.18065	31.86497	500
+al janiya	1	Al Jāniyah	2669	31.93848	35.12142	306
+al janiyah	0	Al Jāniyah	2669	31.93848	35.12142	306
+al janudiyah	0	Al Jānūdīyah	3275	35.88469	36.29108	100
+al jaradiyah	0	Al Jarādīyah	2865	16.57946	42.9124	387
+al jardah	1	Khirbat Abū Falāḩ	2669	32.01678	35.30135	360
+al jarniyah	0	Al Jarnīyah	3266	36.16054	38.23337	100
+al jarrahi	0	Al Jarrāḩī	3817	14.13254	43.38845	100
+al jauf	1	Jawf al Maqbābah	3816	13.83783	45.83488	415
+al jawadiyah	0	Al Jawādīyah	3272	36.9866	41.82015	100
+al jawf	0	Al Jawf	1876	24.1989	23.29093	462
+	1	Jawf al Maqbābah	3816	13.83783	45.83488	415
+al jawl	0	Al Jawl	3803	14.45625	48.28066	100
+al jazair	1	Algiers	817	36.73225	3.08746	667
+al jazeera aba	0	Al Jazeera Aba	2915	13.31926	32.61316	434
+al jazeera al hamra	1	Al Jazīrah al Ḩamrā’	10	25.7091	55.80772	401
+al jazirah al hamra	0	Al Jazīrah al Ḩamrā’	10	25.7091	55.80772	401
+al jeneina	1	Al-Junaynah	2927	13.45262	22.44725	521
+al jezair	1	Algiers	817	36.73225	3.08746	667
+al jezita	1	Algeciras	947	36.13326	-5.45051	508
+al jib	0	Al Jīb	2669	31.85203	35.18451	365
+al jiftlik	0	Al Jiftlik	2669	32.1407	35.48738	357
+al jinena	1	Al-Junaynah	2927	13.45262	22.44725	521
+al jizah	0	Al Jīzah	1499	31.69893	35.9553	364
+	0	Al Jīzah	3270	32.57034	36.31544	100
+	1	Giza	931	30.00944	31.20861	664
+al jof	1	Al Jawf	1876	24.1989	23.29093	462
+al jouf	1	Jawf al Maqbābah	3816	13.83783	45.83488	415
+al jrayfiyya	1	Jraifia	939	24.91219	-14.82118	314
+al juaymah	0	Al Ju‘aymah	2869	26.75007	49.90469	374
+al jubaiha	1	Al Jubayhah	1499	32.01071	35.89802	467
+al jubail	1	Al Jubayl	2869	27.0174	49.62251	538
+	1	Al Jubayl	2869	25.4	49.65	396	Al Aḩsā’
+al jubaila	1	Al Jubaylah	2874	24.91116	46.4465	390
+al jubaybinah	1	Djebibina	3424	36.11667	10.1	388
+al jubayhah	0	Al Jubayhah	1499	32.01071	35.89802	467
+al jubayl	0	Al Jubayl	2869	27.0174	49.62251	538
+	0	Al Jubayl	2869	25.4	49.65	396	Al Aḩsā’
+	1	Al Miftāḩ	3813	15.97431	43.46381	100
+al jubaylah	0	Al Jubaylah	2874	24.91116	46.4465	390
+al jubeiha	1	Al Jubayhah	1499	32.01071	35.89802	467
+al judaydah	1	Judaydah	3805	15.07512	45.29962	100
+	1	Jdaidet el Matn	1747	33.89056	35.56639	100
+al judayrah	0	Al Judayrah	2669	31.85587	35.19706	332
+al judayyidah	0	Al Judayyidah	2669	32.33541	35.30107	367
+	1	Jedeïda	3429	36.83111	9.92417	465
+al judeida	1	Judeida Makr	1331	32.9282	35.15705	431
+al jumah	0	Al Jum‘ah	3808	14.73779	43.96489	100
+al jumaliyah	1	Al Jumaylīyah	2727	25.61068	51.09108	325
+al jumayl	0	Al Jumayl	1877	32.85286	12.0612	501
+al jumayliyah	0	Al Jumaylīyah	2727	25.61068	51.09108	325
+al jums	1	Al Khums	1883	32.64861	14.26191	531
+al jumum	0	Al Jumūm	2871	21.61951	39.69659	435
+al jumun	1	Al Jumūm	2871	21.61951	39.69659	435
+al junaynah	0	Al-Junaynah	2927	13.45262	22.44725	521
+al junaynah fort	1	El Geneina Fort	2927	13.47481	22.45744	513
+al jurbah	0	Al Jurbah	3819	13.7915	45.15894	100
+al jurf	0	Al Jurf	13	25.41814	55.50791	396
+al juwain	0	Al-Juwain	2865	17.53756	42.85038	355
+al juwaydah	1	Al Juwayyidah	1499	31.88715	35.93144	100
+al juwayyidah	0	Al Juwayyidah	1499	31.88715	35.93144	100
+al juwin	1	Al-Juwain	2865	17.53756	42.85038	355
+al kabaish	1	Al Jabāyish	1403	30.96588	47.00196	100
+al kabiri	1	Kabri	1331	33.02122	35.14968	303
+al kabri	1	Kabri	1331	33.02122	35.14968	303
+al kadarif	1	Al Qadarif	2925	14.03493	35.38344	556
+al kaf	1	El Kef	3435	36.17424	8.70486	473
+al kahla	0	Al Kaḩlā’	1410	31.66789	47.2945	100
+al kaim	1	Al Qā’im	1409	34.39251	40.98945	487
+al kajsuma	1	Qaisumah	2869	28.31117	46.12729	432
+al kakhirakh al dzhadidakh	1	Al Qāhirah al Jadīdah	937	30.04214	31.44446	520
+al kallabin	1	Kellabine	3440	34.70882	11.2147	419
+al kamishly	1	Al Qāmishlī	3272	37.05215	41.23142	527
+al karak	1	Qīr Moāv	1498	31.18248	35.69999	435
+	1	Karak City	1502	31.16368	35.76204	434
+al karama	0	Al Karama	7	25.24004	55.30106	458
+al karamah	0	Al Karāmah	1497	31.95439	35.58033	397
+	0	Al Karāmah	3266	35.86865	39.27803	100
+al karara	1	Al Qarārah	2668	31.37389	34.34085	429
+al karib	1	Le Krib	3437	36.32802	9.13613	389
+al karimah	0	Al Karīmah	3271	34.66941	36.07546	100
+al karm	1	Le Kram	3431	36.83578	10.31641	495
+al karmah	1	Maharda	3265	35.2479	36.5725	425
+al karmil	0	Al Karmil	2669	31.42301	35.13278	357
+al karradi	1	Ar Rifā‘ī	1403	31.72079	46.10778	100
+al kasab	1	Bayḩān	3818	14.80067	45.71889	100
+al kashfah	1	Ra’s al Khashūfah	3271	34.82653	36.05167	100
+al kasim	1	Al-Qāsim	1408	32.29799	44.68282	497
+al kasra	1	Al Kasrah	3268	35.56743	39.9202	100
+al kasrah	0	Al Kasrah	3268	35.56743	39.9202	100
+al kasrajn	1	Kasserine	3432	35.16758	8.83651	493
+al kasrayn	1	Kasserine	3432	35.16758	8.83651	493
+al kathir	1	Şalālah	2468	17.01505	54.09237	521
+al katrun	1	Al Qaţrūn	1880	24.95139	14.64861	386
+al kawa	0	Al Kawa	2915	13.7463	32.4996	401
+al kawah	1	Al Kawa	2915	13.7463	32.4996	401
+al kawlah	1	Raḩabah	3805	14.8953	44.98893	100
+al kawlah rahabah	1	Raḩabah	3805	14.8953	44.98893	100
+al kaym	1	Al Qā’im	1409	34.39251	40.98945	487
+al kayrawan	1	Kairouan	3438	35.6781	10.09633	514
+al kayyarah	1	Al Qayyārah	1402	35.79933	43.29447	100
+al kereimet	1	Al Kiremit al ‘Arakiyyīn	2914	14.3476	32.9437	399
+al khabaisi	0	Al Khabaisi	7	25.26628	55.33379	353
+al khabourah	1	Al Khābūrah	2470	23.97144	57.09313	470
+al khabra	0	Al Khabrā’	2867	26.07179	43.62497	423
+	1	Riyāḑ al Khabrā’	2867	26.06672	43.55344	441
+al khabura	1	Al Khābūrah	2470	23.97144	57.09313	470
+al khaburah	0	Al Khābūrah	2470	23.97144	57.09313	470
+al khadir	0	Al Khaḑir	2669	31.69405	35.16685	395
+al khadr	1	Al Khaḑir	2669	31.69405	35.16685	395
+al khadra	0	Al Khaḑrā’	1883	32.44403	13.76735	398
+al khafji	0	Al Khafjī	2869	28.43905	48.49132	474
+al khafsah	0	Al Khafsah	3273	36.2311	38.02172	100
+al khaja	1	Al Ḩayy	1413	32.17419	46.04345	489
+al khalidiyah	0	Al Khālidīyah	1500	32.179	36.30326	100
+al khalil	1	Hebron	2669	31.52935	35.0938	521
+al khalis	0	Al Khāliş	1407	33.85118	44.52047	100
+	1	Khāliş	1407	33.80809	44.53343	485
+al khalisa	1	Khāliş	1407	33.80809	44.53343	485
+	1	Qiryat Shmona	1331	33.21204	35.57044	439
+al khamis	0	Al Khamīs	3814	15.18533	43.51122	100
+al khaniq	0	Al Khāniq	3811	15.50253	44.18158	108
+al khankah	0	Al Khānkah	914	30.21035	31.36812	491
+al kharab	0	Al Kharāb	3815	16.99129	43.33888	100
+al khardj	1	Al Kharj	2874	24.15541	47.33457	563
+al kharga	1	Al Khārjah	928	25.45101	30.54653	492
+al kharijah	0	Al-Khārijah	928	25.25	30.55	492
+	1	Al Khārjah	928	25.45101	30.54653	492
+al kharj	0	Al Kharj	2874	24.15541	47.33457	563
+al kharjah	0	Al Khārjah	928	25.45101	30.54653	492
+al kharrisa	1	Al Hārithah	1399	30.58481	47.76114	467
+al khartum	1	Khartoum	2919	15.55177	32.53241	660
+al khasab	1	Khasab	2473	26.17993	56.24774	425
+al khasal	1	Khasab	2473	26.17993	56.24774	425
+al khasha upper	0	AL-khashā upper	3818	14.34044	46.71365	305
+al khathiyah	1	Dukhān	2727	25.42485	50.78227	386
+al khaur	1	Al Khawr	2731	25.68389	51.50583	428
+al khavamidijakh	1	Al Ḩawāmidīyah	931	29.9	31.25	519
+al khawaneej 1	0	Al Khawaneej 1	7	25.24882	55.48545	379
+al khawhah	1	Al Khawkhah	3817	13.8071	43.2493	100
+al khawkah	1	Al Khawkhah	3817	13.8071	43.2493	100
+al khawkhah	0	Al Khawkhah	3817	13.8071	43.2493	100
+al khawr	0	Al Khawr	2731	25.68389	51.50583	428
+al khazm	1	Al Ḩazm	3820	16.16406	44.77692	426
+al khidr	1	Al Khaḑir	2669	31.69405	35.16685	395
+al khilla	1	Al Hillah	1408	32.46367	44.41963	566
+al khinzirah	0	Al Khinzīrah	1502	31.05056	35.60606	372
+al khirab	0	Al Khirāb	3820	16.5544	44.29048	100
+al khmissat	1	Khemisset	1903	33.82404	-6.06627	516
+al khobar	1	Khobar	2869	26.27944	50.20833	522
+al khor	1	Al Khawr	2731	25.68389	51.50583	428
+al khubar	1	Khobar	2869	26.27944	50.20833	522
+al khudajda	1	Al Ḩudaydah	3817	14.79781	42.95452	587
+al khulaydiyah	1	Khledia	3441	36.64609	10.19343	393
+al khums	0	Al Khums	1883	32.64861	14.26191	531
+al khuraybah	1	An Nāşirah	3274	34.78769	36.28559	100
+al khurmah	0	Al Khurmah	2871	21.91149	42.03092	445
+al khurtum	1	Khartoum	2919	15.55177	32.53241	660
+al khushniyah	0	Al Khushnīyah	1331	32.99941	35.81084	100
+al khusus	0	Al Khuşūş	914	30.15293	31.31501	569
+al kiremit al arakiyyin	0	Al Kiremit al ‘Arakiyyīn	2914	14.3476	32.9437	399
+al kirsh	1	Kirsh	3819	13.36473	44.49046	100
+al kiswah	0	Al Kiswah	3269	33.3581	36.2419	437
+al kitta	1	Al Kittah	1501	32.27685	35.84114	375
+al kittah	0	Al Kittah	1501	32.27685	35.84114	375
+al koet	1	Al-Kut	1413	32.5128	45.81817	550
+al kuds	1	Jerusalem	1332	31.76904	35.21633	599
+al kuet	1	Al-Kut	1413	32.5128	45.81817	550
+al kufa	1	Kufa	1416	32.05114	44.44017	504
+al kufah	1	Kufa	1416	32.05114	44.44017	504
+al kum	0	al-Kum	2669	31.53123	34.96064	341
+al kunajtira	1	Kenitra	1903	34.26101	-6.5802	567
+al kuneytra	1	Al Qunayţirah	3278	33.12595	35.82461	456
+al kurdaha	1	Al Qardāḩah	3276	35.45644	36.05909	100
+al kurdi	1	Kafr al Kurdī	915	31.16844	31.7655	465
+al kurdy	1	Kafr al Kurdī	915	31.16844	31.7655	465
+al kusajra	1	Al Quşayr	3274	34.5078	36.58029	461
+	1	Al Quşayr	912	26.10611	34.27716	439
+al kuseir	1	Al Quşayr	3274	34.5078	36.58029	461
+al kut	0	Al-Kut	1413	32.5128	45.81817	550
+al kutaifeh	1	Al Quţayfah	3269	33.73848	36.60071	421
+al kuwait	1	Kuwait City	1689	29.367	47.97429	508
+al kuwayt	1	Kuwait City	1689	29.367	47.97429	508
+al labrag	1	Al Abraq	1872	32.78991	22.0005	392
+al labraq	1	Al Abraq	1872	32.78991	22.0005	392
+al ladhiqiyah	1	Latakia	3276	35.53125	35.79088	585
+al lagawa	1	Al Lagowa	2926	11.4	29.13333	404
+al lagowa	0	Al Lagowa	2926	11.4	29.13333	404
+al lavreer botorel	1	Le Loroux-Bottereau	1021	47.23797	-1.34963	373
+al laziqiyah	1	Latakia	3276	35.53125	35.79088	585
+al laziqiyya	1	Latakia	3276	35.53125	35.79088	585
+al lazraq	1	Al Abraq	1872	32.78991	22.0005	392
+al limah	1	Līmā’	2473	25.94205	56.42419	332
+al lisaili	1	Al Lusaylī	7	24.93138	55.47531	340
+al lith	0	Al Līth	2871	20.14804	40.27224	486
+al liwa	1	Liwá	2470	24.53077	56.563	442
+al lubban	1	Al Lubban al Gharbī	2669	32.03504	35.03928	317
+al lubban al gharbi	0	Al Lubban al Gharbī	2669	32.03504	35.03928	317
+al lubban ash sharqiyah	0	Al Lubban ash Sharqīyah	2669	32.07011	35.2403	339
+al luhayya	1	Al Luḩayyah	3817	15.70309	42.69093	100
+al luhayyah	0	Al Luḩayyah	3817	15.70309	42.69093	100
+al lusayli	0	Al Lusaylī	7	24.93138	55.47531	340
+al luwayziyah	1	Beni Yakhlef	1902	33.68407	-7.33924	429
+al lwiziya	1	Beni Yakhlef	1902	33.68407	-7.33924	429
+al maalla	0	Al Ma‘allā’	3823	12.78987	45.00244	100
+al maarra	1	Ma‘arrat an Nu‘mān	3275	35.6483	36.67693	100
+al mabatli	0	Al Ma‘baţlī	3273	36.56246	36.74292	100
+al machili	1	Mukhaylá	1871	32.16005	22.27845	325
+al machouar stinia	0	Al Machouar - Stinia	1899	33.88543	-5.55574	371
+al madakisha	0	Al Madakisha	3819	13.23663	44.40565	370
+al madam	0	Al Madam	12	24.97355	55.77781	394
+al madan	0	Al Madān	3812	16.22413	43.64383	100
+al madid	0	Al Madīd	3811	15.64453	44.47337	100
+al madijja	1	Médéa	846	36.26417	2.75393	516
+al madilah	1	M’dhilla	3430	34.25101	8.74704	411
+al madina	1	Madinah	2866	24.46861	39.61417	611
+	1	Al Madīnah	1399	30.96324	47.26998	541
+al madina al qadima	1	Old City	2669	31.77667	35.23417	426
+al madinah	0	Al Madīnah	1399	30.96324	47.26998	541
+	1	Madinah	2866	24.46861	39.61417	611
+al madinah al munawwarah	1	Madinah	2866	24.46861	39.61417	611
+al madinakh	1	Al Madīnah	1399	30.96324	47.26998	541
+al madu	0	Al Madu	3806	13.85668	44.8184	330
+al mafrak	1	Mafraq	1500	32.34289	36.20804	476
+al mafraq	1	Mafraq	1500	32.34289	36.20804	476
+al mafud	0	Al Māfūd	3818	15.34264	47.25217	100
+al maghar	1	Maghār	1331	32.88888	35.40831	437
+al maghrabah	0	Al Maghrabah	3813	15.87722	43.66667	100
+al mahabishah	0	Al Maḩābishah	3813	15.94758	43.43587	100
+al mahabulah	1	Al Mahbūlah	1690	29.145	48.13028	426
+al mahallah al kubra	0	Al Maḩallah al Kubrá	910	30.97063	31.1669	577
+al mahawil	0	Al Maḩāwīl	1408	32.66138	44.40854	449
+al mahbas	0	Al Mahbas	938	27.41434	-9.04785	387
+al mahbulah	0	Al Mahbūlah	1690	29.145	48.13028	426
+al mahdijja	1	Mahdia	3425	35.50472	11.06222	471
+al mahdiyah	1	Mahdia	3425	35.50472	11.06222	471
+al mahfad	1	Al Maḩfid	3816	14.05847	46.91329	100
+al mahfaz	1	Al Maḩfid	3816	14.05847	46.91329	100
+al mahfid	0	Al Maḩfid	3816	14.05847	46.91329	100
+al mahfidh	1	Al Maḩfid	3816	14.05847	46.91329	100
+al mahjal	0	Al Maḩjal	3820	16.71169	44.84769	100
+al mahjar	1	Al Buţayḩah	1331	32.90871	35.63199	100
+al mahmudiya	1	Al Maḩmūdīyah	1412	33.06221	44.36564	509
+al mahmudiyah	0	Al Maḩmūdīyah	1412	33.06221	44.36564	509
+	0	Al Maḩmūdīyah	922	31.18352	30.52448	454
+al mahmudiyyah	1	Al Maḩmūdīyah	922	31.18352	30.52448	454
+al mahras	1	Mahires	3440	34.5275	10.50083	420
+al mahwit	0	Al Maḩwīt	3814	15.47007	43.54481	403
+al mahwiti	1	Al Maḩwīt	3814	15.47007	43.54481	403
+al majaridah	0	Al Majāridah	2872	19.132	41.924	417
+al majaz	0	Al Majaz	12	25.32354	55.38774	477
+al majd	0	Al Majd	2669	31.48095	34.95063	328
+al majdal	1	Ashkelon	1334	31.66926	34.57149	522
+al majmaah	0	Al Majma‘ah	2874	25.91097	45.35665	100
+al makhadir	0	Al Makhādir	3807	14.12224	44.19797	100
+al makhmudijakh	1	Al Maḩmūdīyah	1412	33.06221	44.36564	509
+al makhvit	1	Al Maḩwīt	3814	15.47007	43.54481	403
+al makili	1	Mukhaylá	1871	32.16005	22.27845	325
+al malahit	0	Al Malāḩīţ	3815	16.76848	43.27582	100
+al malihah	1	Al Mulayḩah	3269	33.48522	36.37561	100
+al malikiyah	0	Al Mālikīyah	3272	37.17701	42.14006	442
+al mamurah	1	El Maamoura	3423	36.46499	10.80612	391
+al manadhirah	0	Al Manādhirah	1416	31.90692	44.48649	100
+al manakh	0	Al-Manākh	934	31.26786	32.28464	463
+al manama	1	Manama	299	26.22787	50.58565	547
+al manamah	0	Al Manāmah	13	25.3299	56.02188	377
+	1	Manama	299	26.22787	50.58565	547
+al manaqil	0	Al Manāqil	2914	14.2459	32.9891	511
+al mancouriya	1	El Mansouria	1902	33.74643	-7.30194	434
+al mangaf	1	Al Manqaf	1690	29.09611	48.13278	459
+al mania	1	El Menia	864	30.57556	2.88417	476
+al manjaf	1	Al Manqaf	1690	29.09611	48.13278	459
+al mankhool	1	Mankhūl	7	25.24612	55.29222	432
+al manqaf	0	Al Manqaf	1690	29.09611	48.13278	459
+al manshah	1	Al Minshāh	913	26.4775	31.80394	496
+al manshiya	0	Al Manshiya	2919	15.5942	32.5795	100
+al manshiyah	1	Manshīyat Banī Ḩasan	1500	32.37066	36.07933	100
+al mansura	1	Al Mansurah	915	31.03637	31.38069	579
+	1	Al Manşūrah	3823	12.86019	44.98166	100
+al mansurah	0	Al Mansurah	915	31.03637	31.38069	579
+	0	Al Manşūrah	2724	25.26807	51.53219	452
+	0	Al Manşūrah	3823	12.86019	44.98166	100
+	0	Al Manşūrah	3266	35.83917	38.74288	100
+al mansuri	1	Al Manşūrah	3823	12.86019	44.98166	100
+al mansuriah	1	Al Manşūrīyah	3817	14.6856	43.29922	100
+al mansuriyah	0	Al Manşūrīyah	3817	14.6856	43.29922	100
+al mansuriyyah	1	Al Manşūrīyah	3817	14.6856	43.29922	100
+al mantigia	1	Mahdia	3425	35.50472	11.06222	471
+al manzalah	0	Al Manzalah	915	31.15823	31.936	511
+al manzilah	1	Al Manzalah	915	31.15823	31.936	511
+al maqarisah	1	El Mgarsa	3442	33.81682	10.9923	480
+al maraghah	0	Al Marāghah	913	26.69981	31.60464	473
+al marawiah	0	Al Marāwi‘ah	3817	14.83069	43.15391	100
+al marawih	1	Al Mirwāḩ	3814	15.47223	43.42939	100
+al mardzh	1	Al Marj	1874	32.49257	20.82909	493
+al marir	1	Markaz al Marīr	3817	13.98178	43.59547	100
+al marj	0	Al Marj	1874	32.49257	20.82909	493
+al markaz	0	Al Markaz	2869	25.4	49.73333	381
+al markaz al jalal	1	Al Ḩuşūn	3805	15.4739	45.36691	100
+al markhiyah	0	Al Markhīyah	2724	25.32488	51.49836	375
+al markiyah	1	Al Markhīyah	2724	25.32488	51.49836	375
+al marsa	1	La Marsa	3431	36.87818	10.32466	497
+al marzh	1	Al Marj	1874	32.49257	20.82909	493
+al masadin	1	Messadine	3420	35.76444	10.59694	414
+al masaliyah	0	Al Masālīyah	3809	13.53201	43.99564	100
+al masaliyah mashraah	1	Al Masālīyah	3809	13.53201	43.99564	100
+al masallamiyya	0	Al Masallamiyya	2914	14.5748	33.3373	397
+al masayel	0	Al-Masayel	1692	29.2393	48.08862	339
+al masdur	1	El Masdour	3421	35.68206	10.72746	367
+al mashaf	0	Al Mashāf	3815	16.85836	43.19781	100
+al mashiliyah	0	Al Mash‘ilīyah	2875	17.75558	44.468	437
+al maslub	0	Al Maşlūb	3820	16.18271	44.62613	100
+al mastabah	0	Al Maşţabah	1501	32.18434	35.85588	100
+al matamma	1	El Matama	2923	16.7095	33.3565	406
+al matammah	1	El Matama	2923	16.7095	33.3565	406
+al matar al atiq	0	Al Maţār al ‘Atīq	2724	25.25138	51.55569	459
+al matariyah	0	Al Maţarīyah	915	31.18287	32.03108	521
+al matlin	0	Al Matlīn	3426	37.24516	10.05	400
+al matun	0	Al Matūn	3820	16.23063	44.58476	100
+al matwiyah	1	Métouia	3419	33.95918	9.99619	432
+al maudah	0	Āl Ma‘ūdah	3804	14.21055	45.38732	100
+al mavsil al dzhadidakh	1	Al Mawşil al Jadīdah	1402	36.33271	43.10555	602
+al mawsil	1	Mosul	1402	36.335	43.11889	623
+al mawsil al jadidah	0	Al Mawşil al Jadīdah	1402	36.33271	43.10555	602
+al mayadeen	1	Al Mayādīn	3268	35.01982	40.45154	474
+al mayadin	0	Al Mayādīn	3268	35.01982	40.45154	474
+al mayah	0	Al Māyah	1889	32.80194	12.87917	415
+al mayfaah	0	Al Mayfa’ah	3808	14.46392	44.54866	100
+al maymunah	0	Al Maymūnah	1410	31.67844	46.96913	100
+al mazam	1	Al Māzim	2474	23.40194	56.28306	312
+al mazar	1	Al Mazār al Janūbī	1502	31.06722	35.69486	397
+	1	Al Mazār ash Shamālī	1496	32.47041	35.79693	100
+al mazar al janubi	0	Al Mazār al Janūbī	1502	31.06722	35.69486	397
+al mazar ash shamali	0	Al Mazār ash Shamālī	1496	32.47041	35.79693	100
+al mazim	0	Al Māzim	2474	23.40194	56.28306	312
+al maziz	0	Al M’aziz	1903	33.67073	-6.31613	399
+al mazra	1	Ghawr al Mazra‘ah	1502	31.26586	35.51674	100
+al mazraa	1	El Mazra‘a	1331	32.98338	35.09837	359
+	1	Ghawr al Mazra‘ah	1502	31.26586	35.51674	100
+al mazraah	0	Al Mazra‘ah	3267	32.78152	36.47838	100
+	1	Ghawr al Mazra‘ah	1502	31.26586	35.51674	100
+al mazraah al qibliyah	1	Az Zaytūnīyah	2669	31.95403	35.1624	379
+al mazraah ash sharqiyah	0	Al Mazra‘ah ash Sharqīyah	2669	32.00018	35.28152	365
+al mazraat al qibliyah	1	Az Zaytūnīyah	2669	31.95403	35.1624	379
+al mazyunah	0	Al Mazyūnah	2468	17.83836	52.66042	100
+al mazzunah	1	Mezzouna	3439	34.57758	9.84193	387
+al medina	1	Madinah	2866	24.46861	39.61417	611
+al mediq	1	Mdiq	1894	35.68313	-5.32871	479
+al medy village qryt almdy	0	Al-Medy Village – قرية المدي	3808	14.40152	43.79178	330
+al medy village قرية المدي	0	Al-Medy Village – قرية المدي	3808	14.40152	43.79178	330
+al metlaoui	1	Metlaoui	3430	34.32081	8.40157	459
+al mexvit	1	Al Maḩwīt	3814	15.47007	43.54481	403
+al midah	1	El Mida	3423	36.72556	10.85528	362
+al midnab	1	Al Mithnab	2867	25.86012	44.22228	452
+al midya	1	Al Midyah	2669	31.93592	35.005	311
+al midyah	0	Al Midyah	2669	31.93592	35.005	311
+al miftah	0	Al Miftāḩ	3813	15.97431	43.46381	100
+al mighlaf	0	Al Mighlāf	3817	15.28772	43.1891	100
+al mijlad	0	Al Mijlad	2926	11.03333	27.73333	461
+al miknasi	1	El Maknassi	3439	34.60433	9.60815	417
+al milah	0	Al Milāḩ	3819	13.42611	44.82556	100
+al mindak	0	Al Mindak	2877	20.1588	41.28337	397
+al mindaq	1	Al Mindak	2877	20.1588	41.28337	397
+al minshah	0	Al Minshāh	913	26.4775	31.80394	496
+al minya	1	Minya	925	28.09193	30.75813	545
+al minya al jadidah	0	Al-Minyā al-Jadīdah	925	28.08639	30.81464	424
+al miqdadiyah	0	Al Miqdādīyah	1407	33.97861	44.93694	519
+al mirwah	0	Al Mirwāḩ	3814	15.47223	43.42939	100
+al mishaliah	1	Al Mash‘ilīyah	2875	17.75558	44.468	437
+al mishkhab	0	Al Mishkhāb	1416	31.80437	44.4893	437
+al mismiyah	1	Mismīyah	3270	33.12902	36.39402	100
+al misrah	1	Al Misrākh	3809	13.46059	44.02043	100
+al misrakh	0	Al Misrākh	3809	13.46059	44.02043	100
+al misratah	1	Misratah	1878	32.37535	15.09254	555
+al mithnab	0	Al Mithnab	2867	25.86012	44.22228	452
+al mizhar 1	1	Al Mizhar First	7	25.24805	55.44128	394
+al mizhar 2	1	Al Mizhar Second	7	25.24332	55.4619	378
+al mizhar first	0	Al Mizhar First	7	25.24805	55.44128	394
+al mizhar second	0	Al Mizhar Second	7	25.24332	55.4619	378
+al miznab	1	Al Mithnab	2867	25.86012	44.22228	452
+al mleha	1	Al Mulayḩah	3269	33.48522	36.37561	100
+al moecs	1	Moeciu de Jos	2743	45.48333	25.31667	367
+al mosul	1	Mosul	1402	36.335	43.11889	623
+al muaddamiyah	1	Muadamiyat al-Sham	3269	33.46466	36.20175	472
+al muala	1	Al Ma‘allā’	3823	12.78987	45.00244	100
+al mubarraz	0	Al Mubarraz	2869	25.40768	49.59028	546
+al mughaiyir	1	Al Mughayyir	2669	32.0192	35.34783	337	32.02° N 35.35° E
+	1	Al Mughayyir	2669	32.42228	35.38476	334	32.42° N 35.38° E
+al mughayir	1	Al Mughayyir	2669	32.0192	35.34783	337	32.02° N 35.35° E
+al mughayyir	0	Al Mughayyir	2669	32.0192	35.34783	337	32.02° N 35.35° E
+	0	Al Mughayyir	2669	32.42228	35.38476	334	32.42° N 35.38° E
+	0	Al Mughayyir	1502	31.40634	35.77083	100
+al mughraqah	0	Al Mughrāqah	2668	31.46587	34.41208	381
+al muhammadijja	1	Mohammedia	1902	33.68607	-7.38298	536
+al muhammadiyah	1	Mohammedia	1902	33.68607	-7.38298	536
+	1	La Mohammedia	3431	36.67446	10.15633	482
+al muhammarah	1	Khorramshahr	1417	30.44079	48.18428	552
+al muharrak	1	Al Muharraq	302	26.25722	50.61194	525
+al muharraq	0	Al Muharraq	302	26.25722	50.61194	525
+al mujlad	1	Al Mijlad	2926	11.03333	27.73333	461
+al mukalla	1	Mukalla	3803	14.54248	49.12424	577
+al mukha	1	Mocha	3809	13.31814	43.24991	423
+al mukharrak	1	Al Muharraq	302	26.25722	50.61194	525
+al mukharram fokani	1	Mukharram al Fawqānī	3274	34.81521	37.08677	396
+al mukhayli	1	Mukhaylá	1871	32.16005	22.27845	325
+al mukhili	1	Mukhaylá	1871	32.16005	22.27845	325
+al muknin	1	Moknine	3421	35.63333	10.9	480
+al muktafi billah shah	1	Bandar Al-Muktafi Billah Shah	2304	4.6111	103.2092	377
+al muktafi billah shah city	1	Bandar Al-Muktafi Billah Shah	2304	4.6111	103.2092	377
+al mulayda	0	Al Mulaydā’	2867	26.31781	43.78527	384
+al mulayhah	0	Al Mulayḩah	3269	33.48522	36.37561	100
+al munaizilah	1	Al Munayzilah	2869	25.38333	49.66667	421
+al munastir	1	Monastir	3421	35.77799	10.82617	497
+al munayrah	1	Al Munīrah	3817	15.32251	42.93005	100
+al munayzilah	0	Al Munayzilah	2869	25.38333	49.66667	421
+al munirah	0	Al Munīrah	3817	15.32251	42.93005	100
+al murar	1	Al Murar al Qadīm	7	25.27576	55.30738	400
+al murar al qadeem	1	Al Murar al Qadīm	7	25.27576	55.30738	400
+al murar al qadim	0	Al Murar al Qadīm	7	25.27576	55.30738	400
+al murayghah	0	Al Murayghah	1498	30.09526	35.52314	100
+al murnaqiyah	1	La Mornaghia	3429	36.75898	10.01704	436
+al murqab	0	Al Murqāb	1689	29.36556	47.97806	327
+al musaddar	0	Al Muşaddar	2668	31.41052	34.37802	327
+al musaiyib	1	Al-Musayab	1408	32.77872	44.29005	501
+al musallakhah	1	Al Jalā’	3268	34.63346	40.84054	100
+al musallamiyah	1	Al Masallamiyya	2914	14.5748	33.3373	397
+al musayab	0	Al-Musayab	1408	32.77872	44.29005	501
+al musayfirah	0	Al Musayfirah	3270	32.63263	36.33977	402
+al musaymir	0	Al Musaymīr	3819	13.44389	44.61528	111
+al musayyib	1	Al-Musayab	1408	32.77872	44.29005	501
+al mushannaf	0	Al Mushannaf	3267	32.74379	36.77593	100
+al musil	1	Mosul	1402	36.335	43.11889	623
+al mutairifi	1	Al Muţayrifī	2869	25.47878	49.55824	378
+al mutayrifi	0	Al Muţayrifī	2869	25.47878	49.55824	378
+al muteena	0	Al Muteena	7	25.27375	55.32265	439
+al muwaffaqiyah	0	Al-Mūwaffaqiyah	1402	36.35645	43.32992	404
+al muwaqqar	0	Al Muwaqqar	1499	31.81473	36.10879	100
+al muwayh	0	Al Muwayh	2871	22.43333	41.75829	387
+al muzayriah	0	Al Muzayri‘ah	3276	35.5318	36.07003	100
+al muzayrib	0	Al Muzayrīb	3270	32.71084	36.02751	100
+al nabek	1	An Nabk	3269	34.02403	36.72848	469
+al najaf al ashraf	1	Najaf	1416	32.02594	44.34625	568
+al nashabiyah	1	An Nashābīyah	3269	33.51051	36.48569	100
+al nashmah	0	Al Nashmah	3809	13.39028	43.96833	100
+al nasiriya	1	Nasiriyah	1403	31.05799	46.25726	575
+al nihood	1	An Nuhūd	2926	12.7	28.43333	503
+al ntampa	1	Ad Dabbah	2911	18.05	30.95	407
+al obayyid	1	El Obeid	2917	13.18421	30.21669	559
+al obed	1	El Obeid	2917	13.18421	30.21669	559
+al ola	1	Al-`Ula	2866	26.60853	37.92316	451
+al prat da ljubragat	1	El Prat de Llobregat	964	41.32784	2.09472	480
+al qa	1	Āl Ma‘ūdah	3804	14.21055	45.38732	100
+al qabil	0	Al Qābil	2475	22.571	58.69472	415
+	1	Qaryat al Qābil	3821	15.45033	44.12768	100
+al qabw	0	Al Qabw	3274	34.84324	36.45493	100
+al qabyal	0	Al Qabyal	3819	13.23672	44.4061	330
+al qadarif	0	Al Qadarif	2925	14.03493	35.38344	556
+al qadmus	0	Al Qadmūs	3271	35.09855	36.15984	100
+al qaflah	0	Al Qaflah	3812	16.31897	43.76792	100
+al qahirah	1	Cairo	930	30.06263	31.24967	728
+al qahirah al jadidah	0	Al Qāhirah al Jadīdah	937	30.04214	31.44446	520
+al qahtaniyah	0	Al Qaḩţānīyah	3272	37.029	41.54596	100
+al qaim	0	Al Qā’im	1409	34.39251	40.98945	487
+al qaiyara	1	Al Qayyārah	1402	35.79933	43.29447	100
+al qalah	1	El Golaa	3427	33.48485	9.00678	390
+al qalah al kabirah	1	Kelaa Kebira	3420	35.87278	10.53722	480
+al qalah al kubra	1	Kelaa Kebira	3420	35.87278	10.53722	480
+al qalah as saghirah	1	Kalaa Srira	3420	35.82244	10.55739	465
+al qalah as sughra	1	Kalaa Srira	3420	35.82244	10.55739	465
+al qamishli	0	Al Qāmishlī	3272	37.05215	41.23142	527
+al qamsiyah	0	Al Qamşīyah	3271	35.03357	36.01455	100
+al qanatarah east	1	Al Qanţarah	933	30.85711	32.31183	450
+al qanatir al khayriyah	0	Al Qanāţir al Khayrīyah	914	30.19327	31.13703	492
+al qanawat	1	Qanawāt	3267	32.75403	36.61449	392
+al qanawis	0	Al Qanāwiş	3817	15.49285	43.1343	100
+al qanayat	0	Al Qanāyāt	924	30.61927	31.46165	485
+al qantarah	0	Al Qanţarah	933	30.85711	32.31183	450
+al qarah	0	Al Qārah	2869	25.41667	49.66667	396
+al qarara	1	Al Qarārah	2668	31.37389	34.34085	429
+al qararah	0	Al Qarārah	2668	31.37389	34.34085	429
+al qardahah	0	Al Qardāḩah	3276	35.45644	36.05909	100
+al qarmadah	1	Gremda	3440	34.79075	10.72059	461
+al qarnuh al jadidah	1	Aţ Ţārif	928	25.73826	32.63684	459
+al qaryah al badawiyah al maslakh	1	Umm an Naşr	2668	31.56085	34.51863	344
+al qaryatayn	0	Al Qaryatayn	3274	34.22956	37.24066	450
+al qasabat	1	Msalātah	1883	32.58345	14.03627	487
+al qasasin	1	Al Qaşşāşīn	924	30.56412	31.93386	439
+al qasasin al jadidah	1	Al Qaşşāşīn	924	30.56412	31.93386	439
+al qasim	0	Al-Qāsim	1408	32.29799	44.68282	497
+al qasr	0	Al Qaşr	1502	31.31407	35.74393	359
+	1	El Ksar	3430	34.3992	8.80399	423
+al qasrayn	1	Kasserine	3432	35.16758	8.83651	493
+al qassasin	0	Al Qaşşāşīn	924	30.56412	31.93386	439
+al qatan	0	Al Qaţan	3803	15.84056	48.45556	100
+al qatif	0	Al Qaţīf	2869	26.56542	50.0089	499
+al qatn	1	Al Qaţan	3803	15.84056	48.45556	100
+al qatrana	1	Al Qaţrānah	1502	31.25083	36.04932	385
+al qatranah	0	Al Qaţrānah	1502	31.25083	36.04932	385
+al qatrun	0	Al Qaţrūn	1880	24.95139	14.64861	386
+al qattar	1	El Guetar	3430	34.33628	8.94964	415
+al qawasim	0	Al Qawāsim	1881	32.18418	13.06045	418
+al qayrawan	1	Kairouan	3438	35.6781	10.09633	514
+al qaysuma	1	Qaisumah	2869	28.31117	46.12729	432
+al qaysumah	1	Qaisumah	2869	28.31117	46.12729	432
+al qayyarah	0	Al Qayyārah	1402	35.79933	43.29447	100
+al qbab	0	Al Qbab	1898	32.74121	-5.51994	396
+al qiflah	1	Al Qaflah	3812	16.31897	43.76792	100
+al qitena	0	Al Qiţena	2915	14.8648	32.3668	426
+al qrayyah	1	Al Qurayyā	3267	32.54337	36.59776	383
+al qubaybah	0	Al Qubaybah	2669	31.83886	35.13678	330
+al qubbah	0	Al Qubbah	1871	32.75684	22.24106	439
+al qubeiba	1	Al Qubaybah	2669	31.83886	35.13678	330
+al qudis	1	Jerusalem	1332	31.76904	35.21633	599
+al quds	1	Jerusalem	1332	31.76904	35.21633	599
+al quds as sarif	1	Jerusalem	1332	31.76904	35.21633	599
+al queneytira	1	Al Qunayţirah	3278	33.12595	35.82461	456
+al qulzum	1	Suez	936	29.97371	32.52627	584
+al qunaytirah	0	Al Qunayţirah	3278	33.12595	35.82461	456
+	1	Kenitra	1903	34.26101	-6.5802	567
+al quneytira	1	Al Qunayţirah	3278	33.12595	35.82461	456
+al qurain	1	Al Qurayn	2869	25.48333	49.6	408
+al quraiyat	1	Qurayyāt	2472	23.26298	58.92014	480
+al qurayn	0	Al Qurayn	924	30.61618	31.73514	498
+	0	Al Qurayn	2869	25.48333	49.6	408
+al qurayn wa tawahin al haysamiyah	1	Al Qurayn	924	30.61618	31.73514	498
+al qurayshiyah	0	Al Qurayshīyah	3804	14.5122	44.85358	100
+al qurayya	0	Al Qurayyā	3267	32.54337	36.59776	383
+al qurayyah	1	Al Qurayyā	3267	32.54337	36.59776	383
+al qurayyat	1	Qurayyat	2873	31.33176	37.34282	501
+	1	Qurayyāt	2472	23.26298	58.92014	480
+al qurh	0	Al Qurḩ	3802	16.73333	51.48333	100
+al qurna	1	Al Qurnah	1399	31.01547	47.43362	513
+al qurnah	0	Al Qurnah	1399	31.01547	47.43362	513
+al qusais 1	0	Al Qusais 1	7	25.27925	55.36995	438
+al qusais 2	1	Al Qusais Second	7	25.27148	55.38603	381
+al qusais first	1	Al Qusais 1	7	25.27925	55.36995	438
+al qusais second	0	Al Qusais Second	7	25.27148	55.38603	381
+al qusayr	0	Al Quşayr	3274	34.5078	36.58029	461
+	0	Al Quşayr	912	26.10611	34.27716	439
+al qusiyah	0	Al Qūşīyah	921	27.44023	30.81712	500
+al qusiyyah	1	Al Qūşīyah	921	27.44023	30.81712	500
+al qusur	1	El Ksour	3435	35.89607	8.88493	375
+al qutayfah	0	Al Quţayfah	3269	33.73848	36.60071	421
+al qutaylibiyah	0	Al Quţaylibīyah	3276	35.29203	36.01592	100
+al qutaynah	0	Al-Quṭaynah	2915	14.72775	32.26928	443
+	1	Al Qiţena	2915	14.8648	32.3668	426
+al quwarib	1	Rosso	2149	16.51378	-15.80503	420
+al quwayrah	0	Al Quwayrah	1498	29.80045	35.3116	387
+al quwaysimah	1	Ḩayy al Quwaysimah	1499	31.91037	35.94975	421
+al raafah	0	Al Raafah	8	25.55073	55.68619	343
+al rabat	1	Rabat	1903	34.01325	-6.83255	652
+al rahmaniyah	1	Ar Raḩmānīyah	922	31.10483	30.64135	465
+al raiyan	1	Ar Rayyān	2728	25.29194	51.42444	544
+al rakka	1	Ar Raqqah	3266	35.95283	39.00788	573
+al ram	1	Ar Rām wa Ḑāḩiyat al Barīd	2669	31.84945	35.2342	440
+al ramadi	1	Ramadi	1409	33.42056	43.30778	535
+al ramtha	1	Ar Ramthā	1496	32.55873	36.00816	519
+al rashaydeh	0	Al Rashaydeh	2669	31.75292	35.34736	332
+al rashidiya	1	Ar Rāshidīyah	7	25.22499	55.38947	428
+al rashidiyya	1	Errachidia	1896	31.9314	-4.42663	500
+al rastan	1	Ar Rastan	3274	34.92667	36.73241	473
+al raudah	1	Ar Rawḑah	3818	14.46725	47.27638	100
+al rayyan	1	Ar Rayyān	2728	25.29194	51.42444	544
+al refai	1	Ar Rifā‘ī	1403	31.72079	46.10778	100
+al rhannto	1	Al Ghanţū	3274	34.82202	36.69613	397
+al riad	1	Riyadh	2874	24.68773	46.72185	692
+al ribat	1	Rabat	1903	34.01325	-6.83255	652
+al riffa	1	Ar Rifā‘	301	26.13	50.555	506
+al rigga	1	Ar Riqqah	7	25.26797	55.31272	362
+al riqqah	1	Ar Riqqah	1690	29.14583	48.09472	472
+al ritchie	0	Al Ritchie	473	50.44248	-104.58496	360
+al riyad	1	Riyadh	2874	24.68773	46.72185	692
+al robat	1	Marbāţ	3818	14.20567	46.38811	100
+al rubat	1	Marbāţ	3818	14.20567	46.38811	100
+al ruha	1	Şanlıurfa	3486	37.16708	38.79392	565
+al rumadi	1	Ramadi	1409	33.42056	43.30778	535
+al rumitha	1	Ar Rumaythah	1414	31.52845	45.20377	467
+al russ	1	Ar Rass	2867	25.86944	43.4973	491
+al rutbah	1	Ar Ruţbah	1409	33.03718	40.28586	435
+al sabya	1	Şabyā	2865	17.1495	42.62537	536
+al safa	0	Al Safa	7	25.17047	55.23336	390
+al safira	1	As Safīrah	3273	36.07696	37.37251	480
+al said	1	Aş Şa‘īd	3818	14.33011	46.87292	100
+al sajaah	0	Al Sajaah	12	25.31532	55.63211	473
+al saliman	1	As Salmān	1414	30.50464	44.53943	341
+al salmiya	1	As Sālimīyah	1688	29.33389	48.07611	487
+al salt	1	As Salţ	1497	32.03917	35.72722	503
+al salum	1	As Sallūm	911	31.55371	25.15793	422
+al samou	1	As Samū‘	2669	31.39671	35.06611	429
+al sas	1	Sasso Marconi	1463	44.40064	11.25177	379
+al satwa	1	As Saţwah	7	25.22192	55.27459	431
+al satwa east	1	As Saţwah Sharq	7	25.23796	55.28678	377
+al saum	1	Al Bilād	3803	16.13806	49.29167	100
+al saumaah	1	Aş Şawma‘ah	3804	14.08505	45.80101	100
+al sawadiyyah	1	As Sawādīyah	3804	14.30113	45.22148	100
+al sayyan	1	As Sayyānī	3807	13.84266	44.17395	100
+al shahaniyah	1	Ash Shīḩānīyah	2727	25.37088	51.22264	392
+al sham	1	Damascus	3277	33.5102	36.29128	650
+al shamiya	1	Ash Shāmīyah	1689	29.34722	47.96167	384
+al shamkhah city	0	Al Shamkhah City	11	24.39268	54.70779	479
+al sharjah	1	Sharjah	12	25.3342	55.41221	626
+al sheikh bader	1	Ash Shaykh Badr	3271	34.99174	36.0835	100
+al shihr	1	Ash Shiḩr	3803	14.76026	49.60537	100
+al shinas	1	Shināş	2470	24.7426	56.46698	468
+al shiruj	0	Al Shirūj	3803	14.68526	47.76926	100
+al shuka	1	Shokat as-Sufi	2668	31.25864	34.28244	418
+al shukayk	1	Ash-Shaqīq	2865	17.7219	42.0255	363
+al sib	1	Seeb	2472	23.67027	58.18911	567
+al skeilbyeh	1	As Suqaylibīyah	3265	35.36674	36.39359	414
+al sohar	1	Sohar	2470	24.34745	56.70937	503
+al sueyda	1	As-Suwayda	3267	32.70896	36.56951	477
+al sufouh	0	Al Sufouh	7	25.12015	55.18285	322
+al suqaylabiya	1	As Suqaylibīyah	3265	35.36674	36.39359	414
+al synٹs aynٹygwa w barbwڈa	1	All Saints	53	17.06671	-61.79303	340
+al tabaqah	1	Al-Tabqa	3266	35.83758	38.54828	494
+al tabbaqah	1	Al-Tabqa	3266	35.83758	38.54828	494
+al tabqa	0	Al-Tabqa	3266	35.83758	38.54828	494
+al tahoe	1	South Lake Tahoe	3656	38.93324	-119.98435	434
+al taif	0	ِAl Taif	2919	15.5662	32.5708	100
+al tal	1	At Tall	3269	33.61033	36.3107	474
+al taraf	1	Aţ Ţaraf	2869	25.36232	49.72757	433
+al thaqbah	1	Thuqbah	2869	26.26022	50.20486	510
+al thawra	1	Al-Tabqa	3266	35.83758	38.54828	494
+al treimseh	1	Tremseh	3265	35.27181	36.50395	384
+al tuhayta	1	At Tuḩaytā’	3817	14.18356	43.22637	100
+al tur	1	El-Tor	923	28.24168	33.6222	458
+al twar 1	1	Al Twar First	7	25.27148	55.36165	378
+al twar 2	1	AL Twar Second	7	25.26309	55.38028	341
+al twar 3	0	Al Twar 3	7	25.25159	55.39408	375
+al twar first	0	Al Twar First	7	25.27148	55.36165	378
+al twar second	0	AL Twar Second	7	25.26309	55.38028	341
+al twar third	1	Al Twar 3	7	25.25159	55.39408	375
+al ubayd	1	El Obeid	2917	13.18421	30.21669	559
+al ubaydiyah	0	Al ‘Ubaydīyah	2669	31.71697	35.29007	403
+al ubayyid	1	El Obeid	2917	13.18421	30.21669	559
+al ubour	1	Al-'Ubūr	914	30.22886	31.48149	514
+al ubur	0	Al-'Ubūr	914	30.22886	31.48149	514
+al udain	1	Al ‘Udayn	3807	13.96918	43.99673	100
+al udayliyah	1	Udhailiyah	2869	25.14081	49.2996	313
+al udayn	0	Al ‘Udayn	3807	13.96918	43.99673	100
+al udhailiya	1	Udhailiyah	2869	25.14081	49.2996	313
+al ujaylat	1	Al Ajaylat	1877	32.75718	12.37633	512
+al ujun	1	Laayoune	939	27.1418	-13.18797	529
+al ula	0	Al-`Ula	2866	26.60853	37.92316	451
+al ulayb	0	Al ‘Ulayb	3803	15.14747	49.07325	100
+al unayzah	0	Al ‘Unayzah	2724	25.33759	51.50953	430
+al uqsur	1	Luxor	916	25.69893	32.6421	563
+al urr	1	Al ‘Urrah	3811	15.24666	43.88834	100
+al urrah	0	Al ‘Urrah	3811	15.24666	43.88834	100
+al uwaynat	1	Al ‘Awinat	1890	25.78123	10.56133	359
+al uyaynah	0	Al ‘Uyaynah	2874	24.9074	46.3846	394
+al uyun	1	Ayoun El Atrous	2151	16.6614	-9.6149	445
+	1	‘Uyūn al Jiwā’	2867	26.49829	43.6312	419
+al vakra	1	Al Wakrah	2726	25.17151	51.60337	442
+al wadi	1	El Oued	849	33.35608	6.86319	527
+al wadiah	0	Al Wadī‘ah	2875	17.05838	47.08902	392
+al wafrah	0	Al Wafrah	1690	28.63917	47.93056	400
+al waheda	0	Al Waheda	7	25.29173	55.33822	403
+al wajh	0	Al Wajh	2868	26.23094	36.46492	443
+al wakf	1	Al Waqf	927	26.08657	32.42265	454
+al wakrah	0	Al Wakrah	2726	25.17151	51.60337	442
+al waqf	0	Al Waqf	927	26.08657	32.42265	454
+al waqf wa al qilaminah	1	Al Waqf	927	26.08657	32.42265	454
+al waqra	1	Al Wakrah	2726	25.17151	51.60337	442
+al waqrah	1	Al Wakrah	2726	25.17151	51.60337	442
+al wardanin	1	Ouardenine	3421	35.70915	10.67397	426
+al warqaa	0	Al Warqaa	7	25.19272	55.42013	447
+al wasitah	0	Al Wāsiţah	917	29.33778	31.20556	476
+al wasl	0	Al Wasl	7	25.19881	55.25565	405
+al waslatiyah	1	Ousseltia	3438	35.84778	9.58944	396
+al wiqan	0	Al Wiqan	11	23.75355	55.32739	330
+al wuday	0	Al Wuday‘	3816	13.7721	46.01785	100
+al wudayah	1	Al Wadī‘ah	2875	17.05838	47.08902	392
+al wukair	1	Al Wukayr	2726	25.15107	51.53718	371
+al wukayr	0	Al Wukayr	2726	25.15107	51.53718	371
+al xalil	1	Hebron	2669	31.52935	35.0938	521
+al xudayda	1	Al Ḩudaydah	3817	14.79781	42.95452	587
+al yadida	1	El Jadida	1902	33.25682	-8.50882	533
+al yahudiya	1	Isfahan	1428	32.65246	51.67462	619
+	1	Yehud Monosson	1333	32.0325	34.8884	441
+al yamoun	1	Al Yāmūn	2669	32.48563	35.23011	421
+al yamun	0	Al Yāmūn	2669	32.48563	35.23011	421
+al yarmuk	0	al-Yarmūk	3277	33.4699	36.3018	500
+al yarubiyah	0	Al Ya‘rubīyah	3272	36.81138	42.06206	100
+al yasiniyah	0	Al Yāsīnīyah	922	30.95	30.06667	384
+al youn	1	El Aïoun	1895	34.58319	-2.50612	466
+al zabyah	1	Az̧ Z̧abyah	2865	17.11788	42.66694	405
+al zahir	1	Az Zāhir	3820	16.31733	44.49505	100
+al zallak	1	Az Zallāq	301	26.0475	50.48639	396
+al zohur	1	Az-Zuhūr	934	31.26504	32.26405	543
+al ɛayn	1	Al Ain City	11	24.19167	55.76056	593
+ala	0	Ala	1379	10.25353	76.18568	402
+	0	Ala	1468	45.76072	11.00458	373
+	0	Ala	613	34.62534	102.88663	350
+	1	Almaty	1720	43.25249	76.9115	630
+	1	Aalen	748	48.83777	10.0933	483
+	1	Ales	1457	39.7683	8.8152	312
+	1	Ala di Stura	1467	45.31492	7.30345	253
+	2	Katsina-Ala	2361	7.16938	9.28465	457
+	2	Moḩammadābād-e A‘lā	1418	35.43128	51.55405	373
+	2	El Ala	3438	35.61384	9.56256	352
+	2	Villar del Ala	959	41.91638	-2.56651	181
+ala aehtaevae	1	Ytteresse	982	63.62209	22.99456	325
+ala ahtava	1	Ytteresse	982	63.62209	22.99456	325
+ala archa	2	Nizhnyaya Ala-Archa	1607	42.92245	74.56684	373
+ala buka	0	Ala-Buka	1608	41.4105	71.48628	419
+ala de stura	1	Ala di Stura	1467	45.31492	7.30345	253
+ala dei sardi	0	Alà dei Sardi	1457	40.65007	9.32783	327
+ala di stura	0	Ala di Stura	1467	45.31492	7.30345	253
+ala e marvdasht	1	‘Alāmardasht	1441	27.62469	52.99789	361
+ala malmi	0	Ala-Malmi	989	60.24818	25.01332	375
+ala moana	0	Ala Moana	3667	21.29201	-157.84276	345
+ala moana kakaako	0	Ala Moana - Kakaʻako	3667	21.29649	-157.85671	398
+ala pispala	0	Ala-Pispala	984	61.50499	23.70314	273
+ala shehr	1	Alaşehir	3452	38.35083	28.51718	468
+alaa	1	El Ala	3438	35.61384	9.56256	352
+alaaye	2	Efon-Alaaye	2384	7.65649	4.92235	545
+alaba	1	K’olīto	972	7.31667	38.08333	486
+alaba kolito	1	K’olīto	972	7.31667	38.08333	486
+alaba kulito	1	K’olīto	972	7.31667	38.08333	486
+alabama	0	Alabama	3645	43.09645	-78.39086	326
+alabama center	1	Alabama	3645	43.09645	-78.39086	326
+alabama city	1	Fairhope	3617	30.52297	-87.90333	427
+alabang	2	Ayala Alabang	2562	14.40599	121.02222	410
+alabas	0	Alabaş	3459	37.7689	40.0896	318
+alabash konrat	1	Amurskoye	3586	45.27822	34.12823	343
+alabashli	0	Alabashli	212	40.78221	46.26483	315
+	1	Aghlavashli	208	40.81243	46.25938	329
+alabashly	1	Aghlavashli	208	40.81243	46.25938	329
+	1	Alabashli	212	40.78221	46.26483	315
+alabasla	1	Aghlavashli	208	40.81243	46.25938	329
+	1	Alabashli	212	40.78221	46.26483	315
+alabasli	1	Aghlavashli	208	40.81243	46.25938	329
+	1	Alabashli	212	40.78221	46.26483	315
+alabaster	0	Alabaster	3617	33.24428	-86.81638	451
+alabat	0	Alabat	2557	14.101	122.0125	390
+alabel	0	Alabel	2554	6.10179	125.29048	495
+alaberk	1	Alapars	88	40.4223	44.63348	331
+alabia	1	Al Abyār	1874	32.19	20.59653	451
+alabio	0	Alabio	1320	-2.4542	115.2445	100
+alabog	1	Alabug	2555	17.73261	121.46773	349
+alaborg	1	Aalborg	766	57.048	9.9187	516
+alabug	0	Alabug	2555	17.73261	121.46773	349
+alabug east	1	Alabug	2555	17.73261	121.46773	349
+alabuga	1	Yelabuga	2811	55.76232	52.04425	486
+alabushevo	0	Alabushevo	2788	56.01667	37.15	344
+alabusjevo	1	Alabushevo	2788	56.01667	37.15	344
+alabyar	1	Al Abyār	1874	32.19	20.59653	451
+alac	0	Alac	2548	15.9877	120.8065	354
+alaca	0	Alaca	3523	40.16833	34.8425	443
+	1	Ilıca	3497	39.94653	41.0952	411
+alacac	1	Allassac	1015	45.2584	1.4755	354
+alacahan	0	Alacahan	3456	39.1071	37.59714	100
+alacahisar	1	Kruševac	2775	43.58	21.33389	488
+alacakaya	0	Alacakaya	3489	38.46201	39.86234	100
+alacali	1	Yeşilvadi	3503	41.123	29.47696	100
+alacam	0	Alaçam	3518	41.60556	35.59806	100
+alacant	1	Alicante	949	38.34517	-0.48149	554
+alacante	1	Alicante	949	38.34517	-0.48149	554
+alacanti	1	Alicante	949	38.34517	-0.48149	554
+alacap	1	Poarta Albă	2760	44.21667	28.4	368
+alacati	0	Alaçatı	3454	38.28246	26.37459	356
+alacaxan	1	Alacahan	3456	39.1071	37.59714	100
+alacaygan	0	Alacaygan	2547	10.84014	123.0583	342
+alacham	1	Alaçam	3518	41.60556	35.59806	100
+alachati	1	Alaçatı	3454	38.28246	26.37459	356
+alachehir	1	Alaşehir	3452	38.35083	28.51718	468
+alachehr	1	Alaşehir	3452	38.35083	28.51718	468
+alacho	1	Halachó	2278	20.4787	-90.08172	397
+alachouela	1	Alajuela	674	10.01723	-84.21275	468
+alachua	0	Alachua	3621	29.75163	-82.42483	399
+alachuela	1	Alajuela	674	10.01723	-84.21275	468
+alacon	0	Alacón	956	41.02575	-0.69782	265
+alacop	1	Poarta Albă	2760	44.21667	28.4	368
+alacranes	0	Alacranes	688	22.76723	-81.568	377
+alacskai uti lakotelep	0	Alacskai úti lakótelep	1277	47.4139	19.20437	302
+	1	Krepuska Géza-telep	1277	47.41208	19.20027	319
+alacuas	1	Alaquàs	949	39.45568	-0.461	447
+alad	0	Alad	2553	12.61682	122.24751	341
+aladag	0	Aladağ	3453	37.5485	35.39603	365
+aladagu	1	Aladağ	3453	37.5485	35.39603	365
+aladatpur	1	Narail	253	23.15509	89.49515	474
+aladizgeh	0	Ālādīzgeh	1431	38.28426	48.58823	327
+aladren	0	Aladrén	956	41.24917	-1.15591	191
+aladہ	1	Allada	319	6.66547	2.15138	437
+alae	0	Alae	2552	8.42444	124.81278	371
+alaejos	0	Alaejos	959	41.30732	-5.21567	323
+alaer	0	Ālā'ĕr	611	40.54184	81.26566	510
+	1	Allaire	1022	47.63726	-2.16514	354
+alaer shi	1	Ālā'ĕr	611	40.54184	81.26566	510
+alafaja	1	Alafaya	3621	28.5641	-81.2114	489
+alafaya	0	Alafaya	3621	28.5641	-81.2114	489
+alafors	0	Alafors	2935	57.92579	12.07835	100
+alag ehrdehneh	1	Manhan	2123	50.12139	100.04306	100
+alag erdene	1	Manhan	2123	50.12139	100.04306	100
+alag erdeni	1	Manhan	2123	50.12139	100.04306	100
+alag erdeni somon	1	Manhan	2123	50.12139	100.04306	100
+alag erdeni suma	1	Manhan	2123	50.12139	100.04306	100
+alag erdeni sume	1	Manhan	2123	50.12139	100.04306	100
+alag erdeni sumu	1	Manhan	2123	50.12139	100.04306	100
+alagappapuram	0	Alagappapuram	1363	8.14678	77.54131	398
+alagapuram	0	Alagāpuram	1363	11.88705	78.91758	392
+alagdiha	0	Alagdiha	1389	23.73327	86.45271	366
+alagel	1	Alakol	195	40.90684	45.77025	355
+alages	1	Aragatsavan	90	40.32121	43.66205	382
+alagez	1	Aragatsavan	90	40.32121	43.66205	382
+	1	Alagyaz	90	40.68082	44.28797	262
+alaghsas	0	Alaghsas	2351	17.0187	8.0168	495
+alagi	2	Sinchu Alagi	1098	13.37491	-16.67841	429
+alagiapandipuram	1	Azhagiapāndipuram	1363	8.30066	77.44394	406
+alagir	0	Alagir	2797	43.04252	44.2202	429
+alagiras	1	Alagir	2797	43.04252	44.2202	429
+alagjaz	1	Alagyaz	90	40.68082	44.28797	262
+alagna	0	Alagna	1466	45.16917	8.88947	293
+	1	Alagna Valsesia	1467	45.85182	7.93752	249
+alagna valsesia	0	Alagna Valsesia	1467	45.85182	7.93752	249
+alago	1	Alagón	956	41.76964	-1.11906	379
+alagoa	0	Alagoa	378	-22.17056	-44.64194	344
+	0	Alagoa	2679	39.36125	-7.53894	100
+	1	Lagoa	2689	37.74486	-25.57184	416
+alagoa da serra negra	1	Pedro Alexandre	369	-10.01252	-37.89466	415
+alagoa de baixo	1	Sertânia	360	-8.07361	-37.26444	454
+alagoa de roca	1	São Sebastião de Lagoa de Roça	359	-7.10552	-35.86855	404
+alagoa do monteiro	1	Monteiro	359	-7.88944	-37.12	452
+alagoa grande	0	Alagoa Grande	359	-7.04159	-35.62699	442
+alagoa nova	0	Alagoa Nova	359	-7.07083	-35.75833	432
+	1	Manaíra	359	-7.70611	-38.15444	402
+alagoas	1	Marechal Deodoro	366	-9.71028	-35.895	479
+	2	Conceição das Alagoas	378	-19.91472	-48.38833	445
+	2	Estrela de Alagoas	366	-9.39028	-36.76	420
+alagoinha	0	Alagoinha	360	-8.46639	-36.77583	416
+	0	Alagoinha	359	-6.95	-35.545	414
+	1	Ipaumirim	365	-6.78972	-38.71917	410
+	1	Alagoinha do Piauí	367	-7.00956	-40.93792	383
+alagoinha do piaui	0	Alagoinha do Piauí	367	-7.00956	-40.93792	383
+alagoinhas	0	Alagoinhas	369	-12.13556	-38.41917	521
+	1	Canápolis	369	-13.07132	-44.20161	401
+alagoinjas	1	Alagoinhas	369	-12.13556	-38.41917	521
+alagoinjasas	1	Alagoinhas	369	-12.13556	-38.41917	521
+alagon	0	Alagón	956	41.76964	-1.11906	379
+alagoz	1	Bayat	3523	40.64583	34.26139	375
+alaguir	1	Alagir	2797	43.04252	44.2202	429
+alagyaz	0	Alagyaz	90	40.68082	44.28797	262
+	1	Aragatsavan	90	40.32121	43.66205	382
+alagyol	1	Alakol	195	40.90684	45.77025	355
+alagyoz	1	Aragatsavan	90	40.32121	43.66205	382
+alah say	0	Alah Sāy	32	34.8965	69.72049	100
+alahabad	0	Alahabad	2564	30.87696	74.05524	490
+alahabadas	1	Prayagraj	1366	25.44478	81.84322	603
+alahaci	0	Alahacı	3468	37.21561	37.77234	316
+alahaermae	0	Alahärmä	986	63.24831	22.85493	369
+alahake	1	Alakak	611	47.74462	87.49813	400
+alahake xiang	1	Alakak	611	47.74462	87.49813	400
+alahanpandgan	1	Alahanpanjang	1288	-1.07491	100.79354	100
+alahanpandjang	1	Alahanpanjang	1288	-1.07491	100.79354	100
+alahanpanjang	0	Alahanpanjang	1288	-1.07491	100.79354	100
+alaharma	0	Alahärmä	986	63.24831	22.85493	369
+alai	1	Alae	2552	8.42444	124.81278	371
+alaia	1	Alanya	3450	36.54375	31.99982	556
+alaili dadda	0	Alaïli Ḏaḏḏa‘	763	12.42167	42.89556	317
+alain	1	Shahrak-e ‘Alā’īn	1418	35.58231	51.45559	433
+alaior	0	Alaior	953	39.93034	4.14039	394
+alais	1	Alès	1027	44.12489	4.08082	463
+	2	La Ferté-Alais	1024	48.48306	2.34802	361
+alaiyabiagba	1	Aliayabiagba	2381	6.45	3.33333	536
+alaiye	1	Alanya	3450	36.54375	31.99982	556
+alajaervi	0	Alajärvi	986	63	23.81667	394
+alajaervi linn	1	Alajärvi	986	63	23.81667	394
+alajans	1	Alliance	3627	40.91534	-81.10593	434
+	1	Alliance	3651	42.10163	-102.87215	393
+alajar	0	Alájar	947	37.87408	-6.66536	100
+alajarvi	0	Älajärvi	986	63.00027	23.81586	401
+	0	Alajärvi	986	63	23.81667	394

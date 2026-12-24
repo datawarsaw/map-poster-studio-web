@@ -1,0 +1,1314 @@
+#9b12d0181f73
+cbr	1	Canberra	158	-35.28346	149.12807	587
+cbs	1	Cabimas	3726	10.39907	-71.45206	555
+cbt	1	Catumbela	112	-12.43002	13.54677	498
+cbu	1	Cottbus	753	51.75769	14.32888	493
+cbv	1	Cobán	1145	15.47025	-90.37455	533
+cbw	1	Campo Mourão	376	-24.04309	-52.37929	502
+cbx	1	Condobolin	155	-33.08877	147.15139	354
+cbz	1	Binzhou	622	37.36667	118.01667	583
+cca	1	Chimoré	351	-16.99417	-65.1533	371
+ccapi	0	Ccapi	2503	-13.85321	-72.08215	294
+ccaquiracunca	0	Ccaquiracunca	2503	-14.27683	-71.45026	361
+ccarhuayo	0	Ccarhuayo	2503	-13.59514	-71.39988	100
+ccatca	0	Ccatca	2503	-13.60507	-71.5636	274
+ccatsa	1	Ccatca	2503	-13.60507	-71.5636	274
+ccb	1	Upland	3656	34.09751	-117.64839	488
+ccf	1	Carcassonne	1027	43.21649	2.34863	470
+ccg	1	Crane	3618	31.39736	-102.35014	359
+cch	1	Chile Chico	597	-46.541	-71.72375	340
+cch feng	1	Chifeng	636	42.26833	118.96361	554
+cchang c	1	Changzhi	620	36.18389	113.10528	608	Changzhi Shi
+cchang cchun	1	Changchun	639	43.88	125.32278	676
+cchang cou	1	Changzhou	615	31.77359	119.95401	652
+	1	Cangzhou	627	38.31124	116.85334	572
+cchang sa	1	Changsha	623	28.19874	112.97087	649
+cchang te	1	Changde	623	29.03205	111.69844	616
+cchangwon	1	Changwon	1678	35.22806	128.68111	601
+cchao cou	1	Chaozhou	634	23.65396	116.62262	624
+ccheng te	1	Chengde	627	40.9519	117.95883	596
+ccheng tu	1	Chengdu	614	30.66667	104.06667	732
+cchin chuang tao	1	Qinhuangdao	627	39.94104	119.58936	588
+cchin cou	1	Qinzhou	633	21.98247	108.65061	611
+cching juan	1	Qingyuan	634	23.7	113.03333	624
+cching juean	1	Qingyuan	634	23.7	113.03333	624
+cching tao	1	Qingdao	622	36.06488	120.38042	686
+cchonan	1	Cheonan	1677	36.8065	127.1522	582
+cchongdzin	1	Chongjin	1666	41.79556	129.77583	551
+cchu cou	1	Quzhou	629	28.95944	118.86861	596
+	1	Chuzhou	617	32.32194	118.29778	589
+cchu fu	1	Qufu	622	35.59667	116.99111	493
+cchu ting	1	Qujing	610	25.48333	103.78333	615
+cchuan cou	1	Quanzhou	626	24.91389	118.58583	617
+cchue cou	1	Quzhou	629	28.95944	118.86861	596
+cchue fu	1	Qufu	622	35.59667	116.99111	493
+cchue ting	1	Qujing	610	25.48333	103.78333	615
+cchuean cou	1	Quanzhou	626	24.91389	118.58583	617
+cchuncchon	1	Chuncheon	1672	37.88302	127.7289	545
+cchung cching	1	Chongqing	624	29.56026	106.55771	734
+cchungdzu	1	Chungju	1673	36.97666	127.9287	532
+cci	1	Concórdia	374	-27.23417	-52.02778	488
+ccj	1	Kozhikode	1379	11.24802	75.7804	574
+cck	1	Choa Chu Kang New Town	2951	1.3825	103.74972	527
+ccl	1	Chinchilla	154	-26.73787	150.6297	387
+ccm	1	Criciúma	374	-28.6775	-49.36972	536
+ccn	1	Fayrōz Kōh	30	34.51952	65.25093	418
+ccochaccasa	0	Ccochaccasa	2513	-12.92568	-74.77019	100
+ccolo	0	Ccolo	2505	-15.50611	-71.49184	359
+cconcho	1	Concho	2508	-11.72503	-75.57086	100
+ccorca	0	Ccorca	2503	-13.585	-72.05972	100
+ccp	1	Concepción	584	-36.82699	-73.04977	535
+ccq	1	Cachoeira	369	-12.60139	-38.96576	453
+ccr	1	Concord	3656	37.97798	-122.03107	511
+ccs	1	Caracas	3709	10.48801	-66.87919	678
+cct	1	Catriel	131	-37.87552	-67.79451	418
+ccu	1	Kolkata	1385	22.56263	88.36304	667
+ccuntuma	0	Ccuntuma	2503	-14.1254	-71.41216	355
+ccw	1	Cowell	152	-33.68227	136.92117	310
+ccx	1	Cáceres	382	-16.07056	-57.67889	495
+ccy	1	Charles City	3648	43.06636	-92.67241	387
+cd carmen	1	Ciudad del Carmen	2284	18.64592	-91.82991	528
+cd cuauhtemoc	1	Ciudad Cuauhtémoc	2271	22.18439	-97.83472	399
+cd del carmen	1	Ciudad del Carmen	2284	18.64592	-91.82991	528
+cd guzman	1	Ciudad Guzmán	2288	19.70413	-103.46383	505
+cd madero	1	Ciudad Madero	2267	22.2475	-97.83665	529
+cd neza	1	Ciudad Nezahualcoyotl	2269	19.40061	-99.01483	603
+cd nezahualcoyotl	1	Ciudad Nezahualcoyotl	2269	19.40061	-99.01483	603
+cd obregon	1	Ciudad Obregón	2287	27.48642	-109.94079	552
+cd victoria	1	Ciudad Victoria	2267	23.74061	-99.14364	552
+cdc	1	Cedar City	3658	37.67748	-113.06189	448
+cde	1	Chengde	627	40.9519	117.95883	596
+cdh	1	Camden	3630	33.58456	-92.83433	406
+cdi	1	Cachoeiro de Itapemirim	379	-20.84889	-41.11278	530
+cdj	1	Conceição do Araguaia	363	-8.26441	-49.26982	468
+cdmx	1	Mexico City	2280	19.42847	-99.12766	739
+cdn	1	Camden	3628	34.24654	-80.60702	385
+cdo	1	Cradock	3848	-32.16422	25.61918	464
+cdp	1	Kadapa	1371	14.47995	78.82346	554
+	2	Olinda – CDP	3667	20.82368	-156.29236	308
+cdr	1	Chadron	3651	42.82942	-102.99991	376
+cds	1	Childress	3618	34.42645	-100.204	379
+cdt	1	Castelló de la Plana	949	39.98567	-0.04935	526
+cdu	1	Cidade Dutra	373	-23.72576	-46.7024	496
+	1	Camden	155	-34.05405	150.69624	321
+cdv	1	Cordova	3662	60.5432	-145.75867	334
+cdw	1	Caldwell	3637	40.83982	-74.27654	390
+cdz	1	Cadiz	947	36.52672	-6.2891	507
+cea	0	Cea	962	42.4749	-7.98739	347
+	2	Santa María del Monte de Cea	959	42.49137	-5.11689	252
+ceabani	1	Chabany	3606	50.34128	30.42856	371
+ceacu	0	Ceacu	2769	44.2653	27.25213	317
+ceacul	1	Ceacu	2769	44.2653	27.25213	317
+ceadar lunga	1	Ceadîr-Lunga	1910	46.06169	28.83078	436
+ceadir lunga	0	Ceadîr-Lunga	1910	46.06169	28.83078	436
+ceahlau	0	Ceahlău	2755	47.05	25.96667	339
+ceahor	1	Chahor	3609	48.2433	25.99392	393
+cealsach	1	Kelso	1039	55.59814	-2.43382	384
+cealsaidh	1	Kelso	1039	55.59814	-2.43382	384
+ceamurli de jos	1	Ceamurlia de Jos	2750	44.73333	28.71667	342
+ceamurli de sus	1	Ceamurlia de Sus	2750	44.76373	28.60881	301
+ceamurlia de jos	0	Ceamurlia de Jos	2750	44.73333	28.71667	342
+ceamurlia de sus	0	Ceamurlia de Sus	2750	44.76373	28.60881	301
+ceanannas	1	Kells	1329	53.72639	-6.87917	368
+ceanannas mor	1	Kells	1329	53.72639	-6.87917	368
+ceanannus mor	1	Kells	1329	53.72639	-6.87917	368
+ceann a bhairr	1	Barrhead	1039	55.79916	-4.39285	425
+ceann a bharra	1	Barrhead	1039	55.79916	-4.39285	425
+ceann a ghiuthsaich	1	Kingussie	1039	57.07996	-4.05231	317
+ceann an tor	1	Kintore	1039	57.23721	-2.3454	367
+ceann chlochair	1	Clogherhead	1329	53.79361	-6.2375	333
+ceann loch chille chiarain	1	Campbeltown	1039	55.42583	-5.60764	365
+ceann loch gilb	1	Lochgilphead	1039	56.03796	-5.43206	338
+ceann phadraig	1	Peterhead	1039	57.50517	-1.78435	428
+ceann rois	1	Kinross	1039	56.20466	-3.42138	369
+ceann toirc	1	Kanturk	1328	52.16667	-8.9	337
+ceanu mare	0	Ceanu Mare	2762	46.66667	23.95	363
+ceanul mare	1	Ceanu Mare	2762	46.66667	23.95	363
+ceanuri	1	Zeanuri	960	43.1	-2.75	307
+ceanuri alto	1	Zeanuri	960	43.1	-2.75	307
+ceapaievka	1	Voskresenka	3593	47.46503	36.35868	355
+ceapaievsk	1	Chapayevsk	2792	52.9771	49.7086	485
+ceaplinka	1	Chaplynka	3610	46.36454	33.54087	399
+ceara	1	Fortaleza	365	-3.71722	-38.54306	638
+	2	Viçosa do Ceará	365	-3.56222	-41.09222	479
+ceara mirim	0	Ceará-Mirim	364	-5.63444	-35.42556	490
+cearan mhoire	1	Kirriemuir	1039	56.67398	-3.00343	379
+ceardac	0	Ceardac	2759	45.66967	27.16611	311
+cearee	1	Kayseri	3474	38.73222	35.48528	616
+ceatal	1	Ceatalchioi	2750	45.28333	28.78333	288
+ceatalchioi	0	Ceatalchioi	2750	45.28333	28.78333	288
+ceatharlach	1	Carlow	1329	52.84083	-6.92611	444
+ceathru aodha dhuibh	1	Carryduff	1040	54.51799	-5.88713	389
+ceauce	0	Ceaucé	1023	48.49436	-0.62526	311
+ceauru	0	Ceauru	2766	45.01175	23.20211	336
+ceaurul	1	Ceauru	2766	45.01175	23.20211	336
+ceb	1	Cebu City	2550	10.31672	123.89071	598
+cebadas	0	Cebadas	877	-1.91184	-78.64389	100
+cebadilla 1ra seccion	0	Cebadilla 1ra. Sección	2274	14.86381	-92.27969	314
+cebala du mornag	1	La Sebala du Mornag	3441	36.67931	10.29195	452
+ceballos	0	Ceballos	2292	26.52415	-104.13015	357
+	2	Río Ceballos	128	-31.1697	-64.3175	392
+cebanco	1	Cebanico	959	42.72526	-5.02568	236
+cebanico	0	Cebanico	959	42.72526	-5.02568	236
+cebariki haya	1	Dzhebariki-Khaya	2851	62.21084	135.84876	332
+cebasac	1	Cébazat	1020	45.8314	3.09992	391
+cebazat	0	Cébazat	1020	45.8314	3.09992	391
+cebe	2	Lézignan-la-Cèbe	1027	43.49399	3.43672	306
+cebel	1	Dzhebel	298	41.49566	25.30363	352
+	1	Yarpuz	3488	37.04824	36.43066	100
+cebelibereket	1	Osmaniye	3488	37.07417	36.24778	531
+	1	Yarpuz	3488	37.04824	36.43066	100
+cebelitarik	1	Gibraltar	1091	36.14474	-5.35257	472
+cebin	0	Čebín	734	49.31324	16.47791	330
+ceble	1	Jablah	3276	35.36211	35.92759	482
+ceblic	1	Zöblitz	745	50.65912	13.22981	323
+cebo	1	Cebu City	2550	10.31672	123.89071	598
+ceboksarad	1	Cheboksary	2830	56.13218	47.246	569
+ceboksarai	1	Cheboksary	2830	56.13218	47.246	569
+ceboksari	1	Cheboksary	2830	56.13218	47.246	569
+ceboksary	1	Cheboksary	2830	56.13218	47.246	569
+cebolla	0	Cebolla	951	39.94897	-4.57175	352
+cebollati	0	Cebollatí	3672	-33.26703	-53.79425	321
+cebrail	1	Jabrayil	185	39.39917	47.02835	398
+cebrecos	0	Cebrecos	959	41.98408	-3.59661	187
+cebreros	0	Cebreros	959	40.45835	-4.46433	351
+cebrian de campos	2	San Cebrián de Campos	959	42.20063	-4.53127	266
+cebrian de castro	2	San Cebrián de Castro	959	41.70632	-5.75605	253
+cebrian de mazote	2	San Cebrián de Mazote	959	41.68022	-5.14847	231
+cebrian de muda	2	San Cebrián de Mudá	959	42.89261	-4.38719	229
+cebrik	1	Tsebrykove	3591	47.14665	30.10792	345
+cebrikove	1	Tsebrykove	3591	47.14665	30.10792	345
+cebrones del rio	0	Cebrones del Río	959	42.25726	-5.82622	281
+cebu	1	Cebu City	2550	10.31672	123.89071	598
+	2	New Cebu	2554	7.09528	125.03361	346
+cebu city	0	Cebu City	2550	10.31672	123.89071	598
+cebu sehri	1	Cebu City	2550	10.31672	123.89071	598
+cebu shahri	1	Cebu City	2550	10.31672	123.89071	598
+cebuano	0	Cebuano	2554	6.38794	124.96841	374
+cec	1	Crescent City	3656	41.75595	-124.20175	383
+cecana	1	Chechen-Aul	2794	43.2	45.78889	385
+cecava	0	Čečava	233	44.67961	17.7578	359
+ceccano	0	Ceccano	1469	41.57236	13.32901	417
+ceccato	2	Montecchio Maggiore-Alte Ceccato	1462	45.50369	11.412	432
+cecchina	0	Cecchina	1469	41.70161	12.64972	396
+cecchini	0	Cecchini	1464	45.86551	12.6222	307
+ceccolini	2	Villa Ceccolini	1472	43.86481	12.83605	330
+cece	0	Cece	1280	46.77056	18.62826	346
+cecejovce	0	Čečejovce	3175	48.59499	21.06514	333
+ceceli	1	Karaisalı	3453	37.25667	35.05889	383
+cecelnik	1	Chechelnyk	3592	48.21558	29.36469	370
+cecelnyk	1	Chechelnyk	3592	48.21558	29.36469	370
+ceceluibo	0	Cécéluibo	568	7.19556	-3.54522	320
+cecen aul	1	Chechen-Aul	2794	43.2	45.78889	385
+cecenon	1	Cessenon-sur-Orb	1027	43.45011	3.05154	330
+cecerleg	1	Tsetserleg	2122	47.475	101.45417	434
+cecerlegas	1	Tsetserleg	2122	47.475	101.45417	434
+cechanoveco valscius	1	Ciechanowiec	2577	52.67828	22.49815	370
+cechanuvas	1	Ciechanów	2572	52.88141	20.61996	467
+cechi	1	Séchi	578	6.25143	-4.42194	413
+cechohrad	1	Chekhohrad	3593	46.82747	35.1189	308
+cechov	1	Chekhov	2788	55.14552	37.46193	488
+cechovice	0	Čechovice	732	49.46798	17.08381	320
+cechovices dzedzices	1	Czechowice-Dziedzice	2579	49.91342	19.00479	454
+cechtice	0	Čechtice	731	49.62403	15.04824	315
+cechtitz	1	Čechtice	731	49.62403	15.04824	315
+cechy pod kosirem	0	Čechy pod Kosířem	732	49.55096	17.03767	306
+cechy pod kostelcem	1	Čechy pod Kosířem	732	49.55096	17.03767	306
+cechynce	0	Čechynce	3179	48.25489	18.15958	310
+cecil bishop	0	Cecil-Bishop	3639	40.31819	-80.19331	340
+cecil bishop cdp	1	Cecil-Bishop	3639	40.31819	-80.19331	340
+cecil hills	0	Cecil Hills	155	-33.88917	150.85137	354
+cecile	2	Sainte-Cécile	1021	46.74339	-1.11421	316
+cecile de milton	2	Sainte-Cécile-de-Milton	470	45.48291	-72.74429	334
+cecile les vignes	2	Sainte-Cécile-les-Vignes	1026	44.24542	4.88613	336
+cecile montagnarde	1	Sainte-Cécile-les-Vignes	1026	44.24542	4.88613	336
+cecilia	0	Cecilia	3625	30.33714	-91.85317	330
+	2	Santa Cecilia	373	-23.5318	-46.65288	461
+	2	Santa Cecília	374	-26.96083	-50.42694	419
+	2	Santa Cecília	359	-7.73944	-35.87944	389
+	2	Santa Cecilia	2557	14.1054	122.2016	363
+	2	Bivio Santa Cecilia	1461	40.52224	15.00018	333
+	2	Santa Cecilia	959	42.05225	-3.80345	210
+cecilia de voltrega	2	Santa Cecília de Voltregà	964	42	2.23333	233
+cecilia del alcor	2	Santa Cecilia del Alcor	959	41.93227	-4.65546	220
+cecilia do pavao	2	Santa Cecília do Pavão	376	-23.51722	-50.78361	353
+cecilia do sul	2	Santa Cecília do Sul	380	-28.16111	-51.93111	323
+cecilia jalieza	2	Santa Cecilia Jalieza	2275	16.88368	-96.61544	301
+cecilia la sauceda	2	Colonia Santa Cecilia (La Sauceda)	2288	21.2525	-102.35139	353
+cecilia station	1	Cecilia	3625	30.33714	-91.85317	330
+cecilia tepetitlan	2	Santa Cecilia Tepetitlán	2272	19.19254	-97.43395	335
+cecilio baez	1	Doctor Cecilio Báez	2708	-25.06943	-56.24267	330
+cecilio teran	0	Cecilio Terán	2271	18.81445	-97.22477	328
+cecima	0	Cecima	1466	44.85066	9.08036	203
+cecina	0	Cecina	1470	43.30621	10.51729	434
+	2	Castelnuovo di Val di Cecina	1470	43.21148	10.90413	319
+	2	Montecatini Val di Cecina	1470	43.39234	10.74904	270
+cecivil	1	Zäziwil	540	46.90196	7.66185	319
+ceclavin	0	Ceclavín	948	39.82231	-6.77329	332
+ced	1	Ceduna	152	-32.1266	133.67271	332
+cedano	2	La Mesa (La Mesa de Cedano)	2294	19.44861	-100.32722	311
+cedar	0	Cedar	467	49.11633	-123.8527	345
+cedar bluff	0	Cedar Bluff	3617	34.22009	-85.60774	326
+	0	Cedar Bluff	3619	37.08761	-81.759	304	Tazewell County
+	0	Cedar Bluff	3619	37.26403	-79.93532	303	City of Roanoke
+cedar bridge	1	Pomona	3637	39.47845	-74.57516	385
+cedar city	0	Cedar City	3658	37.67748	-113.06189	448
+cedar cottage	2	Kensington-Cedar Cottage	467	49.25	-123.06667	439
+cedar cove	0	Cedar Cove	467	49.28648	-123.06077	348
+cedar crest	2	Green Harbor-Cedar Crest	3642	42.07495	-70.65843	342
+cedar falls	0	Cedar Falls	3648	42.52776	-92.44547	462
+cedar ford	1	Luttrell	3629	36.19953	-83.74185	304
+cedar glen lakes	0	Cedar Glen Lakes	3637	39.95234	-74.39987	316
+cedar glen west	0	Cedar Glen West	3637	40.04206	-74.29265	311
+cedar grove	0	Cedar Grove	3637	40.85177	-74.22903	410
+	0	Cedar Grove	3621	30.17103	-85.6252	353
+	0	Cedar Grove	3647	43.56972	-87.82342	333
+	0	Cedar Grove	154	-27.86667	152.98333	301
+	1	Leeds	3617	33.54816	-86.54443	408
+	1	Hewlett	3645	40.64316	-73.69569	383
+cedar hill	0	Cedar Hill	3618	32.58847	-96.95612	469
+	0	Cedar Hill	3634	38.35339	-90.64124	324
+	0	Cedar Hill	469	43.44455	-80.48453	312
+cedar hills	0	Cedar Hills	3658	40.41412	-111.75854	401
+	0	Cedar Hills	3665	45.50484	-122.79843	392
+cedar knolles	1	Cedar Knolls	3637	40.82204	-74.44876	360
+cedar knolls	0	Cedar Knolls	3637	40.82204	-74.44876	360
+cedar lake	0	Cedar Lake	3622	41.36476	-87.44115	408
+cedar mill	0	Cedar Mill	3665	45.52484	-122.81093	416
+cedar park	0	Cedar Park	3618	30.5052	-97.82029	482
+	0	Cedar Park	3639	39.95039	-75.2274	364
+cedar point	0	Cedar Point	3636	34.68766	-77.07245	312
+	1	Fruit Hill	3627	39.07562	-84.36438	358
+cedar rapids	0	Cedar Rapids	3648	42.00833	-91.64407	512
+cedar ridge	0	Cedar Ridge	3656	38.06576	-120.27686	306
+cedar shoals	1	Athens	3632	33.96095	-83.37794	510
+cedar springs	0	Cedar Springs	3644	43.22336	-85.55142	356
+cedar swamp	1	Wallace	3661	47.47409	-115.92794	289
+cedar town	1	Cedartown	3632	34.01123	-85.25593	399
+cedar vale	0	Cedar Vale	154	-27.88923	153.02891	314
+cedar valley	0	Cedar Valley	467	49.16172	-122.31047	361
+cedarbluff	1	Cedar Bluff	3617	34.22009	-85.60774	326
+	1	Cedar Bluff	3619	37.08761	-81.759	304	Tazewell County
+cedarbrae	0	Cedarbrae	468	50.95648	-114.12975	347
+cedarbrook	0	Cedarbrook	3639	40.07799	-75.17675	379
+cedarbrook hills	1	Cedarbrook	3639	40.07799	-75.17675	379
+cedarburg	0	Cedarburg	3647	43.29667	-87.98759	406
+cedarburgh	1	Cedarburg	3647	43.29667	-87.98759	406
+cedaredge	0	Cedaredge	3659	38.90165	-107.92645	334
+cedargrove	1	Cedar Grove	3647	43.56972	-87.82342	333
+cedarhill	1	Cedar Hill	3618	32.58847	-96.95612	469
+	1	Cedar Hill	3634	38.35339	-90.64124	324
+cedarhurst	0	Cedarhurst	3645	40.62288	-73.7243	383
+cedarpark	1	Cedar Park	3618	30.5052	-97.82029	482
+cedartown	0	Cedartown	3632	34.01123	-85.25593	399
+cedarvale	2	Humewood-Cedarvale	469	43.69137	-79.42768	386
+cedarville	0	Cedarville	3847	-30.38419	29.04164	372
+	0	Cedarville	3627	39.74423	-83.80854	362
+	0	Cedarville	3630	35.56981	-94.36688	314
+	1	Cedar Grove	3637	40.85177	-74.22903	410
+	1	Leo-Cedarville	3622	41.21255	-85.01664	359
+	1	Cetronia	3639	40.58676	-75.52963	333
+cedegolo	0	Cedegolo	1466	46.07398	10.35141	308
+cedeira	0	Cedeira	962	43.66044	-8.05719	387
+cedenik	1	Zehdenick	753	52.97852	13.33165	417
+cedenos rincon de dolores	2	Rincón de Cedeños (Rincón de Dolores)	2294	19.67806	-100.57639	318
+cedessano	0	Cedessano	1466	45.68858	10.43395	242
+cedhin	1	Cudhi Zall	81	41.50944	19.84583	100
+cedhini	1	Cudhi Zall	81	41.50944	19.84583	100
+cedillo	0	Cedillo	948	39.65099	-7.49817	277
+	2	Magdaleno Cedillo	2267	22.78854	-99.93553	310
+	2	Hermanos Cedillo	2271	17.25325	-94.61284	309
+cedillo de la torre	0	Cedillo de la Torre	959	41.42482	-3.60577	206
+cedillo del condado	0	Cedillo del Condado	951	40.1126	-3.92127	332
+cedina	1	Cedynia	2585	52.87931	14.20249	321
+cedinja	1	Cedynia	2585	52.87931	14.20249	321
+cedmont	0	Cedmont	3626	39.34668	-76.53452	310
+cedonia	0	Cedonia	3626	39.33221	-76.53206	350
+cedral	0	Cedral	373	-20.90278	-49.26833	410
+	0	Cedral	2268	23.82099	-100.72527	406
+	0	Cedral	362	-2.00028	-44.53611	403
+	2	Gaviotas Sur (El Cedral)	2281	17.95373	-92.89071	318
+cedrales	1	Los Cedrales	2718	-25.65668	-54.72272	344
+cedrasco	0	Cedrasco	1466	46.14932	9.76803	264
+cedres	2	Les Cèdres	470	45.31009	-74.05926	316
+cedria	2	Borj Cedria	3441	36.69705	10.38654	450
+cedrillas	0	Cedrillas	956	40.43708	-0.8515	272
+cedro	0	Cedro	365	-6.60667	-39.06222	435
+	0	Cedro	360	-7.72167	-39.23889	404
+	1	Cedro de São João	371	-10.25167	-36.88444	373
+	1	Cedro do Abaeté	378	-19.14833	-45.71139	304
+	2	São José do Cedro	374	-26.455	-53.49417	415
+	2	Quinta del Cedro	2293	32.4375	-117.06583	376
+	2	El Cedro	2281	18.02699	-92.9476	358
+	2	Santa Maria del Cedro	1456	39.7462	15.83638	318
+	2	Palo Cedro	3656	40.56376	-122.23889	311
+	2	El Cedro	2490	7.68744	-80.65817	226
+cedro arriba	0	Cedro Arriba	2486	7.78146	-80.53109	201
+cedro de la manzana	0	Cedro de la Manzana	2269	19.69677	-100.11515	315
+cedro de sao joao	0	Cedro de São João	371	-10.25167	-36.88444	373
+cedro do abaete	0	Cedro do Abaeté	378	-19.14833	-45.71139	304
+cedros	0	Cedros	1221	14.6	-87.11667	302
+	0	Cedros	2289	24.67845	-101.77236	301
+	2	Rio dos Cedros	374	-26.73833	-49.27417	404
+	2	Colonia los Cedros	2269	19.31167	-99.54111	349
+	2	Los Cedros	2288	20.3898	-103.2325	338
+cedros tercera manzana	2	Rincón de Nicolás Romero (Cedros Tercera Manzana)	2294	19.41361	-100.2975	379
+cedry wielkie	0	Cedry Wielkie	2581	54.24707	18.84567	301
+ceduna	0	Ceduna	152	-32.1266	133.67271	332
+cedynia	0	Cedynia	2585	52.87931	14.20249	321
+cedynja	1	Cedynia	2585	52.87931	14.20249	321
+cedzenio	1	Cedynia	2585	52.87931	14.20249	321
+cee	0	Cee	962	42.95466	-9.188	388
+	1	Cherepovets	2790	59.13333	37.9	550
+ceegee	1	Elgin	3638	34.78035	-98.29227	347
+ceek	0	Ceek	3218	8.99907	45.35824	364
+ceel	1	Eyl	3225	7.9803	49.8164	428
+ceel bahay	1	El Bahay	966	6.34656	45.47811	436
+ceel baxay	1	El Bahay	966	6.34656	45.47811	436
+ceelbuur	0	Ceelbuur	3227	4.68501	46.6176	396
+ceeldheer	0	Ceeldheer	3227	3.84878	47.18064	442
+ceeldheere	1	Ceeldheer	3227	3.84878	47.18064	442
+ceerigaabo	0	Ceerigaabo	3222	10.61616	47.36795	453
+ceety o lunnon	1	City of London	1038	51.51279	-0.09184	391
+ceety o san marino	1	San Marino	3188	43.93667	12.44639	395
+cef	1	Chicopee	3642	42.1487	-72.60787	475
+cefa	0	Cefa	2765	46.91667	21.73333	379
+cefala	1	Cefalà Diana	1458	37.91565	13.46325	281
+cefala diana	0	Cefalà Diana	1458	37.91565	13.46325	281
+cefalas	1	Cefalù	1458	38.03856	14.02285	407
+cefalo	1	Kéfalos	1128	36.74507	26.95961	344
+cefalu	0	Cefalù	1458	38.03856	14.02285	407
+cefen	1	Zeven	754	53.29567	9.27562	410
+cefereso numero 3	0	CEFERESO Número 3	2267	25.84722	-97.63333	332
+cefn bychan	1	Newbridge	1037	51.66667	-3.13333	381
+cefn cribwr	0	Cefn Cribwr	1037	51.53167	-3.65278	313
+ceg	1	Chester	1038	53.1905	-2.89189	496
+	1	Ceek	3218	8.99907	45.35824	364
+cega	2	Viana de Cega	959	41.52927	-4.75245	326
+	2	Arevalillo de Cega	959	41.16174	-3.88911	171
+cegama	0	Zegama	960	42.97556	-2.29091	100
+cegani	0	Cegani	2768	44.46279	27.90175	315
+ceganii	1	Cegani	2768	44.46279	27.90175	315
+ceggia	0	Ceggia	1462	45.687	12.64228	374
+cegled	0	Cegléd	1276	47.17266	19.79952	456
+cegledas	1	Cegléd	1276	47.17266	19.79952	456
+cegledbercel	0	Ceglédbercel	1276	47.2237	19.66828	364
+ceglie del campo	0	Ceglie del Campo	1460	41.05	16.86667	370
+ceglie di campo	1	Ceglie del Campo	1460	41.05	16.86667	370
+ceglie messapica	0	Ceglie Messapica	1460	40.6462	17.51661	422
+ceglow	0	Cegłów	2572	52.14782	21.73739	346
+cegluv	1	Cegłów	2572	52.14782	21.73739	346
+cegran	1	Cegrane	2024	41.83889	20.97583	410
+cegrane	0	Cegrane	2024	41.83889	20.97583	410
+ceguaca	0	Ceguaca	1231	14.80232	-88.20387	310
+cehaiu	1	Cehei	2745	47.25632	22.77507	302
+cehal	0	Cehal	2773	47.38333	22.6	330
+cehanova	1	Ciechanów	2572	52.88141	20.61996	467
+cehatak	1	Chhātak	250	25.03852	91.66958	459
+cehcehrlehg	1	Tsetserleg	2122	47.475	101.45417	434
+cehcehrlehg khot	1	Tsetserleg	2122	47.475	101.45417	434
+cehegin	0	Cehegín	950	38.09242	-1.7985	418
+cehei	0	Cehei	2745	47.25632	22.77507	302
+ceheiu	1	Cehei	2745	47.25632	22.77507	302
+ceheiul	1	Cehei	2745	47.25632	22.77507	302
+ceheng	1	Zhelou	616	24.96667	105.81667	453
+cehle	1	Celle	754	52.62264	10.08047	485
+	1	Celje	2993	46.23092	15.26044	458
+cehntral siti	1	Central City	3624	37.29393	-87.12333	377
+cehocineka	1	Ciechocinek	2583	52.87908	18.79505	404
+cehov	1	Chekhov	2788	55.14552	37.46193	488
+cehova	1	Chekhov	2788	55.14552	37.46193	488
+cehovice dzedzice	1	Czechowice-Dziedzice	2579	49.91342	19.00479	454
+cehrin	1	Chyhyryn	3594	49.08045	32.66082	394
+cehry	1	Zeri	1470	44.35375	9.76318	314
+cehu silvaniei	0	Cehu Silvaniei	2745	47.41177	23.17489	100
+cehul silvaniei	1	Cehu Silvaniei	2745	47.41177	23.17489	100
+cehul silvaniel	1	Cehu Silvaniei	2745	47.41177	23.17489	100
+cei	1	Chiang Rai	3326	19.90858	99.8325	490
+ceiba	0	Ceiba	2612	18.44634	-66.35073	382
+	0	Ceiba	2595	18.26412	-65.6485	380
+	1	La Ceiba	1232	15.75971	-86.78221	535	15.76° N 86.78° W
+	2	La Ceiba	1232	15.76667	-86.83333	533	15.77° N 86.83° W
+	2	Puerto Ceiba	2281	18.41084	-93.17856	345
+	2	La Ceiba	2281	18.14436	-92.77805	315
+	2	La Ceiba	2274	17.13371	-92.51887	311
+ceiba 1ra seccion jahuactal	0	Ceiba 1ra. Sección (Jahuactal)	2281	18.06222	-93.11306	328
+ceibaplaya	1	Seybaplaya	2284	19.63972	-90.68642	394
+ceibas	0	Ceibas	117	-33.49911	-58.80015	315
+	2	Dos Ceibas	2281	18.04112	-93.03561	312
+ceica	0	Ceica	2765	46.85	22.18333	361
+ceicas	1	Zeitz	752	51.04962	12.1369	445
+ceilandia	0	Ceilândia	383	-15.8091	-48.13096	546
+ceinos	1	Ceinos de Campos	959	42.03284	-5.15007	245
+ceinos de campos	0	Ceinos de Campos	959	42.03284	-5.15007	245
+ceint deau	1	Figeac	1027	44.60894	2.03155	406
+ceintun	1	Kington	1038	52.2	-2.01667	342	Worcestershire
+ceir	1	Todireni	2740	47.61667	27.11667	355
+ceirac	1	Ceyrat	1020	45.73265	3.06323	377
+ceirat	1	Ceyrat	1020	45.73265	3.06323	377
+ceiresta	1	Ceyreste	1026	43.21352	5.62946	358
+	1	Céreste	1026	43.8558	5.58685	309
+cej	1	Chernihiv	3607	51.50541	31.28656	545
+	1	Cuenca	951	40.06667	-2.13333	474
+	1	Cellio	1467	45.75505	8.31185	249
+ceja	2	La Ceja	644	6.03131	-75.43333	456
+	2	La Ceja	2283	20.39038	-100.26894	329
+ceja de bravo	0	Ceja de Bravo	2283	20.38129	-100.39016	304
+cejc	0	Čejč	734	48.94653	16.96511	310
+cejgler	1	Zeigler	3633	37.89949	-89.05202	325
+cejkovice	0	Čejkovice	734	48.90592	16.9423	337
+cejl	1	Tsaile	3655	36.3033	-109.21566	308
+cejli	1	Tsaile	3655	36.3033	-109.21566	308
+cek	1	Chelyabinsk	2799	55.1611	61.42877	608
+cekaga	1	Chicago	3633	41.85003	-87.65005	643
+cekcyn	0	Cekcyn	2583	53.57294	18.01123	324
+ceker holl	1	Checker Hall	244	13.28445	-59.64223	100
+cekerek	0	Çekerek	3463	40.07306	35.49472	403
+cekeri hoል	1	Checker Hall	244	13.28445	-59.64223	100
+cekhanovec	1	Ciechanowiec	2577	52.67828	22.49815	370
+cekhanuv	1	Ciechanów	2572	52.88141	20.61996	467
+cekhira	1	Skhira	3440	34.2992	10.06999	408
+cekhocin	1	Ciechocin	2583	53.05581	18.92635	290
+cekhocinek	1	Ciechocinek	2583	52.87908	18.79505	404
+ceklis	1	Bernolákovo	3181	48.20068	17.30186	401
+cekme	1	Çekmeköy	3503	41.04118	29.17838	100
+cekmece	1	Küçükçekmece	3503	40.99104	28.77123	590
+	1	Hıdırbey	3466	36.20802	36.12787	443
+cekmekoey	0	Çekmeköy	3503	41.04118	29.17838	100
+cekmekoy	0	Çekmeköy	3503	41.04118	29.17838	100
+cekrkci	1	Logovardi	2073	41.03096	21.40967	311
+ceksonvill	1	Jacksonville	3621	30.33218	-81.65565	600
+cel	1	Canela	380	-29.35622	-50.81357	466
+cel am majn	1	Zell am Main	747	49.81214	9.86962	361
+cel am ze	1	Zell am See	144	47.32306	12.79839	387
+cel am zee	1	Zell am See	144	47.32306	12.79839	387
+cel im fikhtelgebirge	1	Zell im Fichtelgebirge	747	50.13532	11.82266	327
+cel im vizental	1	Zell im Wiesental	748	47.70555	7.85248	379
+cel mare	2	Ştefan cel Mare	2755	46.98482	26.5107	353
+	2	Ştefan cel Mare	2736	46.71668	27.62873	353
+	2	Ștefan cel Mare	2769	44.42639	27.64556	351
+	2	Ştefan cel Mare	2761	44.49283	25.24418	342
+	2	Ştefan cel Mare	2733	43.81124	24.22039	332
+	2	Ştefan Cel Mare	2749	46.20526	26.85488	100
+cel na majni	1	Zell am Main	747	49.81214	9.86962	361
+cel pod ajkhelbergom	1	Zell unter Aichelberg	748	48.64882	9.57137	348
+cela	0	Cela	104	-11.42173	15.12345	495
+	0	Cela	2678	39.54075	-9.03449	352
+	1	Rovinka	3181	48.09783	17.23632	382
+	1	Ekinözü	3481	38.05974	37.18786	380
+cela cungo	1	Cela	104	-11.42173	15.12345	495
+cela i madh	1	Golem	79	40.96778	19.68528	385
+cela melis	1	Zella-Mehlis	744	50.65642	10.66046	409
+celabinsk	1	Chelyabinsk	2799	55.1611	61.42877	608
+celabinska	1	Chelyabinsk	2799	55.1611	61.42877	608
+celada	0	Celada	2621	18.27162	-65.966	365
+celada del camino	0	Celada del Camino	959	42.26359	-3.93362	205
+celadice	0	Čeľadice	3179	48.32918	18.23903	303
+celadna	0	Čeladná	742	49.54873	18.33759	348
+celaebinsk	1	Chelyabinsk	2799	55.1611	61.42877	608
+celaenae	1	Dinar	3457	38.065	30.16557	455
+celafon	1	Tselafon	1332	31.80462	34.9321	305
+celaki	1	Ekinözü	3481	38.05974	37.18786	380
+celakovice	0	Čelákovice	731	50.16038	14.75005	410
+celakowitz	1	Čelákovice	731	50.16038	14.75005	410
+celakoyice	1	Čelákovice	731	50.16038	14.75005	410
+celal abad	1	Manas	1608	40.94498	72.99313	509
+celala	0	Celala	1290	4.5955	96.692	100
+celalabad	1	Jalālābād	20	34.42647	70.45153	543
+celali	1	Celâlli	3456	39.6925	37.42389	100
+celaliye	0	Celâliye	3503	41.05151	28.41956	389
+celalli	0	Celâlli	3456	39.6925	37.42389	100
+celano	0	Celano	1471	42.08077	13.517	400
+celanova	0	Celanova	962	42.15303	-7.95513	374
+celarevas	1	Čelarevo	2776	45.26999	19.52484	370
+celarevo	0	Čelarevo	2776	45.26999	19.52484	370
+celaru	0	Celaru	2753	44.05	24.13333	373
+celarul	1	Celaru	2753	44.05	24.13333	373
+celat san tomaso agordino	0	Celat-San Tomaso Agordino	1462	46.38072	11.97439	195
+celaya	0	Celaya	2286	20.52181	-100.81399	553
+celayita	0	Celayita	2269	20.2406	-99.86074	305
+celbridge	0	Celbridge	1329	53.34165	-6.54419	431
+celcikli	1	Tekirova	3450	36.5017	30.52723	348
+cele	0	Çele	3510	40.77112	31.28895	296
+	1	Celle	754	52.62264	10.08047	485
+	1	Celje	2993	46.23092	15.26044	458
+	1	Chira	611	36.99996	80.78957	100
+	2	Bagnac-sur-Célé	1027	44.66667	2.16667	320
+celeabinsk	1	Chelyabinsk	2799	55.1611	61.42877	608
+celebi	0	Çelebi	3493	39.46418	33.5241	100
+celebichioi	1	Mircea Vodă	2760	44.28333	28.16667	384
+celebiler	1	Eflani	3512	41.42289	32.95761	365
+celebration	0	Celebration	3621	28.32529	-81.53313	387
+celechovice na hane	0	Čelechovice na Hané	732	49.51626	17.09379	313
+celeia	1	Celje	2993	46.23092	15.26044	458
+celeken	1	Hazar	3412	39.4036	53.126	417
+celemli	0	Çelemli	3453	36.84799	35.64867	305
+celen	2	El Paraíso de Celén	876	-3.60111	-79.33934	100
+celendin	0	Celendín	2496	-6.86544	-78.14552	417
+celendorf	1	Zehlendorf	755	52.43333	13.25	444
+celensteda a 1138	1	Sillenstede	754	53.57437	7.985	335
+celenza sul trigno	0	Celenza sul Trigno	1471	41.87198	14.57893	297
+celenza valfortore	0	Celenza Valfortore	1460	41.56048	14.97898	323
+celerina	0	Celerina	544	46.51217	9.85794	310
+celerina schlarigna	1	Celerina	544	46.51217	9.85794	310
+celestial heights	0	Celestial Heights	1207	22.31922	114.18556	352
+celestio	2	San Celestio	2557	13.9258	121.2349	335
+celestun	0	Celestún	2278	20.86031	-90.39741	383
+celestynow	0	Celestynów	2572	52.06093	21.39107	360
+celestynuv	1	Celestynów	2572	52.06093	21.39107	360
+celeyke	1	Ekinözü	3481	38.05974	37.18786	380
+celfsborg	1	Borås	2935	57.72101	12.9401	486
+celga	1	Āykel	971	12.55	37.06667	453
+celhan	1	Seillans	1026	43.63623	6.64332	336
+celia	2	La Celia	666	5.00368	-76.00332	369
+celiabinsc	1	Chelyabinsk	2799	55.1611	61.42877	608
+celiabinsca	1	Chelyabinsk	2799	55.1611	61.42877	608
+celiabinskas	1	Chelyabinsk	2799	55.1611	61.42877	608
+celibichioi	1	Mircea Vodă	2760	44.28333	28.16667	384
+celic	0	Čelić	234	44.72524	18.81474	115
+celica	0	Celica	876	-4.10304	-79.95598	374
+celico	0	Celico	1456	39.31009	16.33989	335
+celiera	2	Villa Celiera	1471	42.38184	13.8586	238
+celikan	1	Çelikhan	3455	38.0256	38.23665	411
+celikanliyurd	1	Yazyurdu	3456	38.79926	36.9319	100
+celikanliyurt	1	Yazyurdu	3456	38.79926	36.9319	100
+celikhan	0	Çelikhan	3455	38.0256	38.23665	411
+celilac	2	Nuevo Celilac	1231	14.98333	-88.33333	391
+celimli	1	Çelemli	3453	36.84799	35.64867	305
+	1	Çilimli	3510	40.89361	31.04917	100
+celina	0	Celina	3618	33.32456	-96.78444	481
+	0	Celina	3627	40.54894	-84.57023	402
+	0	Celina	3629	36.55006	-85.50525	318
+	1	Tselina	2786	46.53421	41.03158	404
+celinac	0	Čelinac	233	44.72453	17.32431	382	44.72° N 17.32° E
+	0	Čelinac	233	44.73998	17.31881	100	44.74° N 17.32° E
+celinac donji	1	Čelinac	233	44.73998	17.31881	100	44.74° N 17.32° E
+celindof	1	Zillingtal	146	47.81442	16.40928	303
+celingen	1	Zellingen	747	49.89737	9.81746	380
+celinnoe	1	Tselinnoye	2839	53.07588	85.65897	377
+	1	Tselinnoye	2835	54.5039	63.67647	376
+	1	Tselinnoye	3586	45.90633	34.18063	296
+celinnyj	1	Timiryazevo	1716	53.74947	66.48852	362
+celio	0	Celio	1469	41.88637	12.49901	309
+celjabinsk	1	Chelyabinsk	2799	55.1611	61.42877	608
+celjabinsko	1	Chelyabinsk	2799	55.1611	61.42877	608
+celjakhany	1	Tsyelyakhany	455	52.5175	25.8429	356
+celje	0	Celje	2993	46.23092	15.26044	458
+celju	2	Trnovlje pri Celju	2993	46.25667	15.29528	309
+cell	1	Zell im Wiesental	748	47.70555	7.85248	379
+	1	Zell im Fichtelgebirge	747	50.13532	11.82266	327
+cell am ciller	1	Zell am Ziller	149	47.23333	11.88333	325
+cell am mos	1	Zell am Moos	148	47.9	13.31667	283
+cell am ze	1	Zell am See	144	47.32306	12.79839	387
+cell am zee	1	Zell am See	144	47.32306	12.79839	387
+cell im vizental	1	Zell im Wiesental	748	47.70555	7.85248	379
+cell na cillere	1	Zell am Ziller	149	47.23333	11.88333	325
+cell na majne	1	Zell am Main	747	49.81214	9.86962	361
+cell na mose	1	Zell am Moos	148	47.9	13.31667	283
+cell unter ajkhelberg	1	Zell unter Aichelberg	748	48.64882	9.57137	348
+cella	0	Cella	956	40.45325	-1.2875	345
+	1	Celle	754	52.62264	10.08047	485
+	2	Santa Monica-Cella	1463	43.95765	12.68846	332
+cella dati	0	Cella Dati	1466	45.09527	10.22148	233
+cella melis	1	Zella-Mehlis	744	50.65642	10.66046	409
+cella monte	0	Cella Monte	1467	45.07405	8.39154	257
+cellakovice	1	Čelákovice	731	50.16038	14.75005	410
+cellamare	0	Cellamare	1460	41.01969	16.92741	372
+cellammare	1	Cellamare	1460	41.01969	16.92741	372
+cellara	0	Cellara	1456	39.21849	16.3348	258
+cellarengo	0	Cellarengo	1467	44.86435	7.94533	268
+cellarium	1	Le Cellier	1021	47.31964	-1.34716	356
+cellatica	0	Cellatica	1466	45.58198	10.18017	355
+celldoemoelk	1	Celldömölk	1285	47.25713	17.15027	406
+celldomolk	0	Celldömölk	1285	47.25713	17.15027	406
+celle	0	Celle	754	52.62264	10.08047	485
+	1	Celje	2993	46.23092	15.26044	458
+	1	Celle-Lévescault	1015	46.42358	0.18733	306
+	1	Celle di Bulgheria	1461	40.0954	15.40324	305
+	2	La Celle	1026	43.39523	6.0375	309
+	2	San Niccolò di Celle	1475	43.01667	12.38333	304
+celle bulgheria	1	Celle di Bulgheria	1461	40.0954	15.40324	305
+celle di bulgheria	0	Celle di Bulgheria	1461	40.0954	15.40324	305
+celle di san vito	0	Celle di San Vito	1460	41.32593	15.18104	227
+celle enomondo	0	Celle Enomondo	1467	44.85685	8.12373	252
+celle i tyskland	1	Celle	754	52.62264	10.08047	485
+celle levescault	0	Celle-Lévescault	1015	46.42358	0.18733	306
+celle ligure	0	Celle Ligure	1465	44.34509	8.54685	366
+celle saint avant	1	La Celle-Saint-Avant	1019	47.022	0.60488	306
+celle saint cloud	2	La Celle-Saint-Cloud	1024	48.85029	2.14523	433
+celle sur morin	1	La Celle-sur-Morin	1024	48.81146	2.96921	309
+celle sur seine	2	Vernou-la-Celle-sur-Seine	1024	48.38789	2.84718	344
+celleno	0	Celleno	1469	42.56039	12.12442	297
+cellera de ter	2	la Cellera de Ter	964	41.96919	2.62402	100
+cellere	0	Cellere	1469	42.51024	11.77079	308
+celles	0	Celles	256	50.65441	5.24666	310
+	1	Celles-sur-Belle	1015	46.26183	-0.2118	356
+	1	Celles-sur-Durolle	1020	45.85829	3.6354	331
+	2	Pont-à-Celles	256	50.50518	4.36887	420
+celles sur belle	0	Celles-sur-Belle	1015	46.26183	-0.2118	356
+celles sur durolle	0	Celles-sur-Durolle	1020	45.85829	3.6354	331
+cellettes	0	Cellettes	1019	47.52758	1.38102	334
+cellier	1	Le Cellier	1021	47.31964	-1.34716	356
+cellieu	0	Cellieu	1020	45.51866	4.54332	318
+cellingen	1	Zellingen	747	49.89737	9.81746	380
+cellino	1	Cellino Attanasio	1471	42.58574	13.8605	279
+cellino attanasio	0	Cellino Attanasio	1471	42.58574	13.8605	279
+cellino san marco	0	Cellino San Marco	1460	40.47133	17.96427	383
+cellinu santu marcu	1	Cellino San Marco	1460	40.47133	17.96427	383
+cellio	0	Cellio	1467	45.75505	8.31185	249
+cellole	0	Cellole	1461	41.20338	13.85332	376
+cellore	0	Cellore	1462	45.48646	11.17831	309
+cellorigo	0	Cellorigo	961	42.62703	-3.00016	152
+celmira	0	Celmira	2483	8.54508	-82.80207	304
+celmsfordas	1	Chelmsford	1038	51.73575	0.46958	505
+celmsfuords	1	Chelmsford	1038	51.73575	0.46958	505
+celoni	2	Sant Celoni	964	41.68921	2.48965	423
+celopec	1	Chelopech	273	42.7	24.08333	325
+celopecene	1	Chelopechene	294	42.73244	23.47387	349
+celopek	0	Čelopek	2070	41.93167	21.01333	368
+celorico	1	Celorico da Beira	2687	40.63723	-7.39037	100
+celorico da beira	0	Celorico da Beira	2687	40.63723	-7.39037	100
+celorico de basto	0	Celorico de Basto	2682	41.38714	-8.00101	100
+celoron	0	Celoron	3645	42.1095	-79.2831	303
+celovac	1	Klagenfurt am Wörthersee	147	46.62472	14.30528	500
+celovec	1	Klagenfurt am Wörthersee	147	46.62472	14.30528	500
+celovec na vrbskem jezeru	1	Klagenfurt am Wörthersee	147	46.62472	14.30528	500
+celra	0	Celrà	964	42.03333	2.88333	353
+celshy	1	Telsiai	1811	55.98139	22.24722	433
+celsi	1	Chelsea	1038	51.48755	-0.16936	448
+	1	Chelsea	3644	42.31807	-84.02181	372
+celso ramos	0	Celso Ramos	374	-27.63444	-51.33639	345
+	2	Governador Celso Ramos	374	-27.31472	-48.55917	423
+celtik	0	Çeltik	3458	39.02444	31.79056	397
+	1	Yenice	3512	41.19962	32.33133	100
+celtikci	0	Çeltikçi	3450	36.79693	31.48265	344
+	0	Çeltikçi	3478	40.32194	32.45569	248
+	0	Çeltikçi	3473	37.52947	30.48028	100
+celtikli	1	Tekirova	3450	36.5017	30.52723	348
+celtiksuyu	0	Çeltiksuyu	3485	38.85681	40.57758	309
+celtingen rakhtig	1	Zeltingen-Rachtig	749	49.95	7.01667	337
+celtnamas	1	Cheltenham	1038	51.90006	-2.07972	507
+celtnamo	1	Cheltenham	1038	51.90006	-2.07972	507
+celtveg	1	Zeltweg	145	47.18333	14.75	364
+cely	0	Cély	1024	48.45959	2.53245	304
+cely en biere	1	Cély	1024	48.45959	2.53245	304
+celyabinsk	1	Chelyabinsk	2799	55.1611	61.42877	608
+cemaes	1	Cemaes Bay	1037	53.41211	-4.4519	308
+cemaes bay	0	Cemaes Bay	1037	53.41211	-4.4519	308
+cemaga	0	Cemaga	1317	3.78333	108.36528	100
+cemasir	1	Pryozerne	3591	45.60961	29.16376	325
+cemba	1	Schandorf	146	47.24183	16.42267	253
+cembelburg	1	Sępólno Krajeńskie	2583	53.45198	17.53169	397
+cembra	0	Cembra	1468	46.17489	11.22174	326
+cemcemal	1	Jamjamāl	1406	35.53356	44.8343	463
+ceme ceto	1	Cumaçay	3451	39.91524	43.18653	255
+cemenelum	1	Cimiez	1026	43.72045	7.27872	378
+cementeras del pital	0	Cementeras del Pital	2271	20.17694	-96.89583	310
+cementnozavodskij	1	Tsementnozavodskiy	2803	67.62834	64.08965	333
+cementnyj	1	Tsementnyy	2825	57.4693	60.1536	378
+cementon	0	Cementon	3639	40.68926	-75.50768	319
+	1	Clementon	3637	39.8115	-74.98294	370
+cementos hidalgo	1	Hidalgo	2276	25.9724	-100.45221	422
+cementville	1	Shorewood	3647	43.08918	-87.88758	412
+cemer	1	Csömör	1276	47.55	19.23333	401
+cemerle	1	Shumerlya	2830	55.5005	46.41288	455
+cemetery	2	Jadder Cemetery	3821	15.467	44.17787	400
+cemi cato	1	Cumaçay	3451	39.91524	43.18653	255
+cemicgezek	1	Çemişgezek	3471	39.05539	38.90754	100
+cemik	1	Çermik	3459	38.13538	39.445	432
+cemilbey	0	Cemilbey	3523	40.34529	35.05136	100
+ceminac	0	Čeminac	1248	45.68639	18.6675	294
+cemisgesek	1	Çemişgezek	3471	39.05539	38.90754	100
+cemisgezek	0	Çemişgezek	3471	39.05539	38.90754	100
+cemiskezek	1	Çemişgezek	3471	39.05539	38.90754	100
+cemiterio	2	Atrás do Cemitério	703	16.87189	-24.98762	310
+cemke	1	Çekmeköy	3503	41.04118	29.17838	100
+cemmaes	1	Cemaes Bay	1037	53.41211	-4.4519	308
+cemnikau	1	Temnikov	2784	54.63059	43.21918	392
+cempa pasar	0	Cempa Pasar	1293	-3.7486	119.5842	100
+cempaka	0	Cempaka	1311	-3.73235	104.66759	100
+cempedak	1	Guar Chempedak	2299	5.85846	100.45928	414
+cempina	1	Czempiń	2584	52.14404	16.76408	371
+cempoko	1	Cempaka	1311	-3.73235	104.66759	100
+cemsidpur	1	Jamshedpur	1389	22.80278	86.18545	613
+cemtal	1	Chimtāl	22	36.67818	66.80325	100
+cemur	1	Chemor	2301	4.7211	101.1189	448
+cemzavod	1	Chiri-Yurt	2794	43.08869	45.74323	341
+cen	1	Ciudad Obregón	2287	27.48642	-109.94079	552
+cen ceper	1	Novosibirsk	2842	55.02259	82.93175	621
+cena	1	Espoon Keskus	989	60.20475	24.65233	302
+cenac	0	Cénac	1015	44.77977	-0.4605	327	Gironde
+	0	Cénac	1015	44.79982	1.20431	306	Dordogne
+cenac et saint julien	1	Cénac	1015	44.79982	1.20431	306	Dordogne
+cenad	0	Cenad	2767	46.13333	20.58333	363
+cenade	0	Cenade	2741	46.05	24.01667	300
+cenadi	0	Cenadi	1456	38.71934	16.41582	271
+cenadium	1	Cenad	2767	46.13333	20.58333	363
+cenadu mare	1	Cenad	2767	46.13333	20.58333	363
+cenadu sirbesc	1	Cenad	2767	46.13333	20.58333	363
+cenadu vechi	1	Cenad	2767	46.13333	20.58333	363
+cenadul mare	1	Cenad	2767	46.13333	20.58333	363
+cenadul vechi	1	Cenad	2767	46.13333	20.58333	363
+cenadul vechiu	1	Cenad	2767	46.13333	20.58333	363
+cenaia	0	Cenaia	1470	43.60637	10.53571	332
+cenaia nuova	1	Cenaia	1470	43.60637	10.53571	332
+cenaj	1	Chennai	1363	13.08784	80.27847	667
+cenaja nuova	1	Cenaia	1470	43.60637	10.53571	332
+cenajo	1	Chennai	1363	13.08784	80.27847	667
+cenajus	1	Chennai	1363	13.08784	80.27847	667
+cenaku	2	Kuala Cenaku	1316	-0.47084	102.68268	385
+cenang	2	Pantai Cenang	2299	6.29369	99.72786	418
+cenar	1	Chinār	25	32.01583	65.10721	100
+cenate di sotto	0	Cenate di Sotto	1466	45.69898	9.82636	343
+cenate sopra	0	Cenate Sopra	1466	45.71298	9.82216	332
+cenay	1	Chennai	1363	13.08784	80.27847	667
+cencenighe agordino	0	Cencenighe Agordino	1462	46.35184	11.96823	308
+cencheng	1	Cenxi	633	22.92336	110.9842	100
+cencia	1	Ch’ench’a	968	6.25	37.56667	444
+cencou	1	Zhengzhou	619	34.75778	113.64861	682
+cendajuru	0	Cendajuru	311	-3.289	30.6011	451
+cendea de galar	1	Galar	958	42.76147	-1.69881	314
+cendejas de la torre	0	Cendejas de la Torre	951	40.97916	-2.85053	187
+cenderiang	0	Cenderiang	2301	4.26667	101.23333	315
+cendon	0	Cendon	1462	45.63804	12.32505	303
+cendras	0	Cendras	1027	44.15	4.06667	334
+cendre	1	Le Cendre	1020	45.7224	3.18711	371
+cendu	1	Chengdu	614	30.66667	104.06667	732
+cene	0	Cene	1466	45.78062	9.82657	359
+	2	Bois-de-Céné	1021	46.93769	-1.8861	314
+cene lapsar	1	Novyye Lapsary	2830	56.0685	47.2142	388
+cene orlean	1	New Orleans	3625	29.95465	-90.07507	556
+cene shupashkar	1	Novocheboksarsk	2830	56.11095	47.47755	511
+cenei	0	Cenei	2767	45.71583	20.90389	368
+cenej	0	Čenej	2776	45.36826	19.80423	333
+cenes de la vega	0	Cenes de la Vega	947	37.16006	-3.53548	380
+ceneseli	1	Ceneselli	1462	45.01377	11.36936	297
+ceneselli	0	Ceneselli	1462	45.01377	11.36936	297
+cenesellium	1	Ceneselli	1462	45.01377	11.36936	297
+cenevo	1	Tsenovo	286	43.53588	25.65764	335
+cenevra	1	Geneva	558	46.20222	6.14569	530
+	1	Geneva	3663	48.74567	-122.40183	337
+cenevre	1	Geneva	558	46.20222	6.14569	530
+ceng cou	1	Zhengzhou	619	34.75778	113.64861	682
+ceng gong	1	Jinjiang	626	24.81978	118.57415	615
+ceng siang	1	Jincheng	620	35.50222	112.83278	568
+cengcou	1	Zhengzhou	619	34.75778	113.64861	682
+cengde	1	Chengde	627	40.9519	117.95883	596
+cengdu	1	Chengdu	614	30.66667	104.06667	732
+cengduo	1	Chengdu	614	30.66667	104.06667	732
+cenge	1	Cengio Alto	1465	44.38443	8.19758	183
+cengelkoey	0	Çengelköy	3503	41.05062	29.0551	384
+cengelkoy	0	Çengelköy	3503	41.05062	29.0551	384
+cengelli	1	Çengilli	3527	40.12434	42.915	312
+cengerli	0	Cengerli	3494	39.79426	38.84814	100
+cengia	1	Ch’ench’a	968	6.25	37.56667	444
+cengili	1	Çengilli	3527	40.12434	42.915	312
+cengilli	0	Çengilli	3527	40.12434	42.915	312
+cengio	1	Cengio Alto	1465	44.38443	8.19758	183
+	2	Cogollo del Cengio	1462	45.78397	11.42527	349
+cengio alto	0	Cengio Alto	1465	44.38443	8.19758	183
+cengit	1	Chingueṭṭi	2154	20.463	-12.362	367
+cengong	1	Siyang	616	27.2116	108.745	100
+cenicero	0	Cenicero	961	42.4813	-2.64412	331
+ceniceros	2	Cuencamé de Ceniceros	2292	24.87116	-103.69731	399
+cenicientos	0	Cenicientos	963	40.26459	-4.46683	100
+cenidor	2	El Ceñidor	2294	19.00233	-102.18999	335
+cenisia	0	Cenisia	1467	45.06885	7.65052	426
+ceniza	1	Zaniza	2275	16.65531	-97.33785	313
+cenizate	0	Cenizate	951	39.3	-1.65	308
+cenizo	2	El Cenizo	3618	27.35224	-99.49254	352
+ceniግdu	1	Chengdu	614	30.66667	104.06667	732
+cenkovce	0	Čenkovce	3177	48.10616	17.43007	304
+cenlle	0	Cenlle	962	42.34183	-8.08982	319
+cennai	1	Chennai	1363	13.08784	80.27847	667
+cennaj	1	Chennai	1363	13.08784	80.27847	667
+cenobio aguilar la trinidad	0	Cenobio Aguilar (La Trinidad)	2274	17.40472	-92.31944	301
+cenobio moreno	0	Cenobio Moreno	2294	19.09572	-102.50341	342
+cenomanum	1	Le Mans	1021	48.0021	0.20251	516
+cenon	0	Cenon	1015	44.85614	-0.53355	435
+	1	Cenon-sur-Vienne	1015	46.77409	0.53663	327
+cenon sur vienne	0	Cenon-sur-Vienne	1015	46.77409	0.53663	327
+cenote	1	Los Cenotes	2281	17.63458	-91.0384	302
+	2	Chan Cenote	2278	20.99176	-87.78474	335
+cenotes	2	Los Cenotes	2281	17.63458	-91.0384	302
+cenotillo	0	Cenotillo	2278	20.96592	-88.60478	352
+cenova	1	Genoa	1465	44.40478	8.94439	576
+cenovo	1	Tsenovo	286	43.53588	25.65764	335
+censhkovice	1	Ciężkowice	2574	49.78575	20.97324	338
+censo	2	El Censo	2274	16.86287	-91.55988	318
+censtakava	1	Częstochowa	2579	50.79646	19.12409	539
+censtochova	1	Częstochowa	2579	50.79646	19.12409	539
+censtohova	1	Częstochowa	2579	50.79646	19.12409	539
+censtokhova	1	Częstochowa	2579	50.79646	19.12409	539
+censtoxova	1	Częstochowa	2579	50.79646	19.12409	539
+centa	0	Čenta	2776	45.10814	20.38947	351
+centa san nicolo	0	Centa San Nicolò	1468	45.9693	11.23238	222
+centallo	0	Centallo	1467	44.50153	7.58783	360
+centane	0	Centane	3848	-32.50598	28.31578	324
+centar	0	Centar	1245	45.81313	15.97753	427
+centar zhupa	1	Centar Župa	2090	41.47849	20.55945	466
+centar zsupa	1	Centar Župa	2090	41.47849	20.55945	466
+centar zupa	0	Centar Župa	2090	41.47849	20.55945	466
+centaroj	1	Tsentoroy	2794	43.00658	46.22235	375
+centaroy	1	Tsentoroy	2794	43.00658	46.22235	375
+centas	1	Cento	1463	44.73099	11.28716	426
+centatea	1	Cetate	2753	44.1	23.05	377
+centauro del norte	2	San Juan del Rio del Centauro del Norte	2292	24.77824	-104.45833	347
+centelles	0	Centelles	964	41.79746	2.21902	387
+	2	Sant Martí de Centelles	964	41.76617	2.20566	296
+centenario	0	Centenario	123	-38.82955	-68.1318	468
+	0	Centenario	2494	-9.51656	-77.53045	468
+	0	Centenário	380	-27.76139	-51.99889	344
+	0	Centenário	361	-8.95056	-47.33583	333
+	2	El Centenario	2297	24.1025	-110.41444	367
+	2	Quarto Centenário	376	-24.27944	-53.07639	362
+	2	San Vicente Centenario	1231	14.89045	-88.28534	356
+	2	Pueblo Centenario	3670	-32.86667	-56.46667	306
+centenario do sul	0	Centenário do Sul	376	-22.82111	-51.59528	403
+centenary	0	Centenary	3863	-16.72289	31.11462	353
+centenary heights	0	Centenary Heights	154	-27.58684	151.96249	348
+centenera	0	Centenera	951	40.65064	-3.0512	203
+centenera de andaluz	0	Centenera de Andaluz	959	41.50679	-2.71813	152
+centennial	0	Centennial	3659	39.57916	-104.87692	504
+centennial park	0	Centennial Park	3655	36.95381	-112.98132	311
+	0	Centennial Park	155	-33.89794	151.23364	306
+centennial place	0	Centennial Place	477	46.08333	-64.81667	389
+centennial scarborough	0	Centennial Scarborough	469	43.78238	-79.15084	383
+centennial west deane	2	Eringate-Centennial-West Deane	469	43.65802	-79.58044	397
+centeno	2	Rincón de Centeno	2286	20.66133	-100.88489	341
+center	0	Center	3618	31.51073	-96.4247	376	Limestone County
+	0	Center	3618	31.79545	-94.17909	372	Shelby County
+	0	Center	3659	37.75306	-106.10864	335
+	0	Center	3650	47.11638	-101.29959	276
+	0	Center	3651	42.60945	-97.87673	201
+	1	Ózd	1271	48.21667	20.3	448
+	1	Tallmadge	3627	41.10145	-81.44178	424
+	1	Center Line	3644	42.48504	-83.0277	392
+	1	Independence	3627	41.36866	-81.6379	385
+	1	Central	3628	34.72427	-82.78125	371
+	1	Centre	3617	34.15204	-85.67885	355
+	1	Columbus	3623	37.16923	-94.84412	350
+	1	Merkez	3510	40.77353	31.31945	308	Kaynaşlı İlçesi
+	2	Framingham Center	3642	42.29732	-71.43701	482
+	2	Brooklyn Center	3649	45.07608	-93.33273	449
+	2	Montville Center	3641	41.47899	-72.15119	431
+	2	Sun City Center	3621	27.71809	-82.35176	428
+	2	Amherst Center	3642	42.37537	-72.51925	428
+	2	Wallingford Center	3641	41.44987	-72.81892	426
+	2	Killingly Center	3641	41.83871	-71.86924	424
+	2	North Center	3633	41.95392	-87.67895	424
+	2	North Attleborough Center	3642	41.97263	-71.32474	423
+	2	Avon Center	3627	41.45976	-82.01959	420
+	2	White Center	3663	47.51732	-122.35485	413
+	2	Lewis Center	3627	40.1984	-83.01018	405
+	2	Winchester Center	3641	41.9001	-73.13483	404
+	2	Valley Center	3656	33.21837	-117.0342	397
+	2	Glastonbury Center	3641	41.70093	-72.59953	387
+	2	Sioux Center	3648	43.07971	-96.17558	387
+	2	Mansfield Center	3642	42.02262	-71.21808	387
+	2	Middleborough Center	3642	41.8946	-70.92618	387
+	2	Valley Center	3623	37.83473	-97.37338	386
+	2	Howland Center	3627	41.25117	-80.74536	380
+	2	Byron Center	3644	42.81225	-85.72281	377
+	2	Simsbury Center	3641	41.88088	-72.81116	377
+	2	Branford Center	3641	41.27738	-72.81511	377
+	2	Milton Center	3642	42.25427	-71.08005	376
+	2	Harpswell Center	3643	43.80175	-69.98421	372
+	2	Richland Center	3647	43.33471	-90.38679	370
+	2	Hollis Center	3643	43.60508	-70.59311	367
+	2	Michigan Center	3644	42.23309	-84.32718	367
+	2	Dulles Town Center	3619	39.032	-77.416	366
+	2	Franklin Center	3637	40.53153	-74.54141	365
+	2	Clay Center	3623	37.51946	-96.77114	363	Butler County
+	2	Clay Center	3623	39.37694	-97.12474	362	Clay County
+	2	Raynham Center	3642	41.92371	-71.05227	361
+	2	Key Center	3663	47.34065	-122.74541	357
+	2	University Center	3619	39.05705	-77.44415	356
+	2	Huntingtown Town Center	3626	38.62095	-76.61607	352
+	2	University Town Center	3656	33.65157	-117.83427	351
+	2	La Center	3663	45.86234	-122.67038	350
+	2	Acushnet Center	3642	41.68508	-70.90642	349
+	2	Mattapoisett Center	3642	41.66595	-70.8072	347
+	2	Wareham Center	3642	41.76677	-70.72615	346
+	2	Grundy Center	3648	42.36165	-92.76853	344
+	2	Dodge Center	3649	44.02802	-92.85464	343
+	2	Plainsboro Center	3637	40.33177	-74.5946	343
+	2	Norton Center	3642	41.97254	-71.18535	343
+	2	Guilford Center	3641	41.28156	-72.67619	342
+	2	Elma Center	3645	42.82978	-78.63614	341
+	2	Dunkirk Town Center	3626	38.72039	-76.65857	340
+	2	Cumberland Center	3643	43.79647	-70.25894	340
+	2	Deep River Center	3641	41.38221	-72.43862	340
+	2	Le Center	3649	44.38941	-93.73023	339
+	2	Poplar-Cotton Center	3656	36.05635	-119.14919	339
+	2	Westbrook Center	3641	41.27997	-72.44254	338
+	2	Clarence Center	3645	43.01061	-78.63753	336
+	2	Madison Center	3641	41.27925	-72.60048	336
+	2	White River Junction VA Medical Center	3654	42.83049	-72.56786	336
+	2	Pumpkin Center	3636	34.79155	-77.37246	335	Onslow County
+	2	Pumpkin Center	3636	35.5193	-81.14119	333	Lincoln County
+	2	Manchester Center	3654	43.17702	-73.05705	333
+	2	Monson Center	3642	42.09898	-72.30481	333
+	2	Breckinridge Center	3624	37.68282	-87.86308	332
+	2	Vista Center	3637	40.15928	-74.31792	332
+	2	Hale Center	3618	34.06424	-101.84379	332
+	2	Old Saybrook Center	3641	41.29123	-72.37176	331
+	2	Pine Island Center	3621	26.61369	-82.11815	327
+	2	Dallas Center	3648	41.68443	-93.96106	326
+	2	Harwich Center	3642	41.69235	-70.06938	326
+	2	Vernon Center	3637	41.18879	-74.50405	324
+	2	Newton Center	3642	42.33065	-71.1995	323
+	2	Smith Center	3623	39.77918	-98.78507	321
+	2	Adams Center	3645	43.86006	-76.00548	320
+	2	Chester Center	3641	41.40132	-72.4527	320
+	2	Guthrie Center	3648	41.67721	-94.5033	318
+	2	State Center	3648	42.01665	-93.16354	317
+	2	Jackson Center	3627	40.43949	-84.04022	317
+	2	New Hartford Center	3641	41.87996	-72.9753	314
+	2	Yates Center	3623	37.88115	-95.73332	313
+	2	Woodbury Center	3641	41.54453	-73.20476	312
+	2	Brookfield Center	3627	41.24061	-80.55785	309
+	2	Liberty Center	3627	41.44338	-84.00883	307
+	2	Westfield Center	3627	41.02644	-81.9332	306
+	2	Marion Center	3642	41.70424	-70.76286	305
+	2	La Center	3624	37.07672	-88.97368	301
+	2	Clay Center	3651	40.52168	-98.05533	287
+	2	Hayes Center	3651	40.51084	-101.0196	234
+center city	0	Center City	3639	39.9512	-75.15923	446
+	0	Center City	3649	45.39385	-92.8166	280
+center city philadelphia	2	Southwest Center City Philadelphia	3639	39.94281	-75.18086	375
+center creek	1	Oronogo	3634	37.18839	-94.47023	339
+center hall	1	Centre Hall	3639	40.84756	-77.68611	310
+center harbor	0	Center Harbor	3652	43.7098	-71.46035	303
+center harbour	1	Center Harbor	3652	43.7098	-71.46035	303
+center hill	0	Center Hill	3621	28.64999	-81.99258	308
+	1	Paragould	3630	36.0584	-90.49733	445
+center khill	1	Center Hill	3621	28.64999	-81.99258	308
+center line	0	Center Line	3644	42.48504	-83.0277	392
+center moriches	0	Center Moriches	3645	40.80038	-72.78982	388
+center of mindelo	2	City Center of Mindelo	703	16.88599	-24.98772	277
+center point	0	Center Point	3617	33.64566	-86.6836	422
+	0	Center Point	3648	42.19083	-91.78518	340
+center valley	1	Vado	3657	32.11176	-106.6625	351
+center village	1	Stowe	3654	44.46533	-72.68456	364
+centerburg	0	Centerburg	3627	40.30451	-82.69628	331
+centerburgh	1	Centerburg	3627	40.30451	-82.69628	331
+centereach	0	Centereach	3645	40.85843	-73.09955	450
+centerfield	0	Centerfield	3658	39.12524	-111.81909	315	Sanpete County
+	0	Centerfield	3658	40.69134	-111.89799	304	Salt Lake County
+centerline	1	Center Line	3644	42.48504	-83.0277	392
+centerpoint	1	Centerton	3630	36.3598	-94.28521	408
+centerport	0	Centerport	3645	43.0409	-76.59272	374	Cayuga County
+	0	Centerport	3645	40.88538	-73.37623	374	Suffolk County
+centerton	0	Centerton	3630	36.3598	-94.28521	408
+	1	Carrollton	3627	40.57284	-81.08565	350
+centerville	0	Centerville	3627	39.62839	-84.15938	438
+	0	Centerville	3658	40.918	-111.87216	423
+	0	Centerville	3642	41.64872	-70.34808	396
+	0	Centerville	3632	32.63014	-83.68963	388
+	0	Centerville	3628	34.53205	-82.70402	382	Anderson County
+	0	Centerville	3648	42.09276	-93.93551	376	Boone County
+	0	Centerville	3648	40.73418	-92.87409	373	Appanoose County
+	0	Centerville	3628	32.99573	-80.17037	372	Dorchester County
+	0	Centerville	3649	45.16302	-93.05578	360
+	0	Centerville	3629	35.77896	-87.46696	356
+	0	Centerville	3639	40.04535	-79.97561	351
+	0	Centerville	3622	39.81782	-84.99635	341
+	0	Centerville	3618	31.25796	-95.97829	296
+	0	Centerville	3634	37.43505	-90.95846	230
+	1	Fremont	3656	37.54827	-121.98857	537
+	1	Centreville	3619	38.84039	-77.42888	485
+	1	Livingston	3637	40.79593	-74.31487	445
+	1	Woodstock	3633	42.31474	-88.4487	440
+	1	Centralia	3663	46.71621	-122.9543	422
+	1	Grass Valley	3656	39.21906	-121.06106	411
+	1	Lexington Park	3626	38.26679	-76.45384	407
+	1	Hartford	3654	43.66063	-72.33842	399
+	1	Kearney	3634	39.36778	-94.36217	397
+	1	Stanwood	3663	48.24121	-122.37071	383
+	1	Monroeville	3617	31.52794	-87.32471	379
+	1	Centreville	3633	38.58338	-90.12511	370
+	1	Centreville	3626	39.04178	-76.06633	367
+	1	Portland	3645	42.37978	-79.46755	367
+	1	Vienna	3632	32.09156	-83.79545	358
+	1	Slippery Rock	3639	41.06395	-80.05645	356
+	1	Plainview	3649	44.16497	-92.17156	351
+	1	Carrollton	3627	40.57284	-81.08565	350
+	1	Centreville	3617	32.9462	-87.11669	343
+	1	Harriman	3645	41.30843	-74.14459	340
+	1	Pawling	3645	41.56204	-73.60263	336
+	1	Centreville	3635	31.08962	-91.06844	320
+	1	Centreville	3644	41.92338	-85.52832	315
+	1	Lithopolis	3627	39.80284	-82.80628	313
+	1	Sarcoxie	3634	37.06923	-94.1166	312
+	1	Cuba	3633	40.49282	-90.19068	309	Fulton County
+	1	Keedysville	3626	39.48621	-77.69971	307
+	1	Athena	3665	45.8118	-118.49053	306
+centerville station	1	Cleveland	3647	43.91499	-87.74731	317
+centinale	2	San Cipriano-S.Barbara-Centinale	1470	43.56863	11.48467	330
+centinarola	0	Centinarola	1472	43.83117	12.98962	330
+centing	1	Zenting	747	48.79128	13.25968	308
+cento	0	Cento	1463	44.73099	11.28716	426
+	2	Pieve di Cento	1463	44.71293	11.30922	380
+centobuchi	0	Centobuchi	1472	42.89521	13.84809	392
+centola	0	Centola	1461	40.0698	15.31191	313
+centoroj	1	Tsentoroy	2794	43.00658	46.22235	375
+centorvu	1	Centuripe	1458	37.62336	14.74049	369
+centr	1	Center	3618	31.51073	-96.4247	376	Limestone County
+	1	Center	3659	37.75306	-106.10864	335
+	1	Center	3650	47.11638	-101.29959	276
+	1	Center	3651	42.60945	-97.87673	201
+centr de flak	1	Centre de Flacq	2237	-20.18972	57.71444	425
+centr point	1	Center Point	3648	42.19083	-91.78518	340
+centr siti	1	Center City	3639	39.9512	-75.15923	446
+	1	Center City	3649	45.39385	-92.8166	280
+centrache	0	Centrache	1456	38.72872	16.43101	257
+centrailia	1	Columbus	3623	37.16923	-94.84412	350
+central	0	Central	3625	30.55435	-91.03677	445
+	0	Central	369	-11.13556	-42.11278	421
+	0	Central	1215	22.28299	114.15846	404
+	0	Central	469	43.46475	-80.52185	380
+	0	Central	3628	34.72427	-82.78125	371
+	0	Central	3629	35.80369	-89.5373	343	Lauderdale County
+	0	Central	3629	36.32622	-82.28958	336	Carter County
+	1	Radford	3619	37.13179	-80.57645	424
+	1	Baganga	2556	7.57389	126.56	401
+	1	Williams	3656	39.15461	-122.14942	372
+	1	Santa Clara	3657	32.77952	-108.15032	322
+	2	Nibaliw Central	2548	16.1275	120.4027	413
+	2	Helena Valley West Central	3664	46.66291	-112.06044	390
+	2	Trombudo Central	374	-27.29917	-49.79028	386
+	2	North Central	473	50.45715	-104.62776	366
+	2	Logan Central	154	-27.64385	153.10725	347
+	2	Ballarat Central	156	-37.56206	143.85082	344
+	2	Pymatuning Central	3639	41.58546	-80.4796	336
+	2	Gladstone Central	154	-23.84281	151.24887	327
+	2	Wellington Central	2456	-41.28755	174.77523	323
+	2	La Central	2296	19.14192	-104.43758	312
+	2	Coyoles Central	1223	15.4	-86.66667	306
+	2	Colonia la Central	2275	18.08666	-96.51619	306
+	2	Cockburn Central	151	-32.12133	115.84776	279
+	2	Akpet Central	2376	5.62105	8.10163	100
+central 14th street spring road	0	Central 14th Street / Spring Road	3631	38.93707	-77.03265	441
+central 14th street wmata northern bus barn	0	Central 14th Street / WMATA Northern Bus Barn	3631	38.94467	-77.03262	405
+central aguirre	0	Central Aguirre	2622	17.95358	-66.22294	320
+central aguirre comunidad	1	Central Aguirre	2622	17.95358	-66.22294	320
+central business district	0	Central Business District	473	52.13032	-106.66228	408
+	2	Sydney Central Business District	155	-33.86482	151.20773	411
+	2	Brisbane central business district	154	-27.47134	153.02736	368
+central city	0	Central City	3655	33.44001	-112.05805	446
+	0	Central City	3624	37.29393	-87.12333	377
+	0	Central City	3651	41.11585	-98.00172	346
+	0	Central City	3633	41.23781	-88.28173	314	Grundy County
+	0	Central City	3648	42.20388	-91.52406	311
+	0	Central City	3633	38.54894	-89.12701	306	Marion County
+	0	Central City	3639	40.11063	-78.80197	303
+	0	Central City	3659	39.80193	-105.51416	287
+	1	Santa Maria	3656	34.95303	-120.43572	502
+	1	Sidney	3664	47.71668	-104.15633	383
+central city colorado	1	Central City	3659	39.80193	-105.51416	287
+central city kentucky	1	Central City	3624	37.29393	-87.12333	377
+central city nebraska	1	Central City	3651	41.11585	-98.00172	346
+central city village	1	Central City	3655	33.44001	-112.05805	446
+central coast	0	Central Coast	155	-33.42979	151.37144	554
+central coquitlam	0	Central Coquitlam	467	49.26028	-122.83815	389
+central de minas	0	Central de Minas	378	-18.76194	-41.30639	379
+central depot	1	Radford	3619	37.13179	-80.57645	424
+central division	2	Kampala Central Division	3614	0.32467	32.5747	100
+central do maranhao	0	Central do Maranhão	362	-2.19861	-44.82556	385
+central falls	0	Central Falls	3653	41.89066	-71.39228	429
+central fols	1	Central Falls	3653	41.89066	-71.39228	429
+central forest park	0	Central Forest Park	3626	39.32677	-76.68833	274
+central frederick	0	Central Frederick	469	43.45466	-80.47902	328
+central garag	1	Central Garage	3619	37.74403	-77.13164	312
+central garage	0	Central Garage	3619	37.74403	-77.13164	312
+central gardens	0	Central Gardens	3618	29.99549	-94.01406	364
+central heights	1	Central	3629	36.32622	-82.28958	336	Carter County
+central heights midland city	0	Central Heights-Midland City	3655	33.40372	-110.81541	341
+central heights midland city cdp	1	Central Heights-Midland City	3655	33.40372	-110.81541	341
+central high	0	Central High	3638	34.62313	-98.08976	308
+central islip	0	Central Islip	3645	40.79065	-73.20178	454
+central khaj	1	Central High	3638	34.62313	-98.08976	308
+central khajts midlehnd siti	1	Central Heights-Midland City	3655	33.40372	-110.81541	341
+central lonsdale	0	Central Lonsdale	467	49.32574	-123.07234	397
+central lynn	0	Central Lynn	467	49.33897	-123.03751	339
+central manchester	1	Manchester	3641	41.77593	-72.52148	449
+central mcdougall	0	Central McDougall	468	53.55417	-113.5	337
+central moncton	0	Central Moncton	477	46.09696	-64.79623	360
+central park	0	Central Park	3663	46.97343	-123.69239	343
+	1	Bethpage	3645	40.74427	-73.48207	422
+	2	The Central Park	1204	22.31715	114.16182	359
+central park heights	0	Central Park Heights	3626	39.34368	-76.67106	334
+central park khajts	1	Central Park Heights	3626	39.34368	-76.67106	334
+central point	0	Central Point	3665	42.37596	-122.91643	426
+central river heights	0	Central River Heights	474	49.86015	-97.18526	321
+central saanich	0	Central Saanich	467	48.56634	-123.41932	424
+central siti	1	Central City	3655	33.44001	-112.05805	446
+	1	Central City	3624	37.29393	-87.12333	377
+	1	Central City	3633	41.23781	-88.28173	314	Grundy County
+	1	Central City	3633	38.54894	-89.12701	306	Marion County
+	1	Central City	3639	40.11063	-78.80197	303
+	1	Central City	3659	39.80193	-105.51416	287
+central skver	1	Central Square	3645	43.28674	-76.14604	326
+central somers	1	Somers	3641	41.98537	-72.4462	326
+central square	0	Central Square	3645	43.28674	-76.14604	326
+central st boniface	0	Central St. Boniface	474	49.88737	-97.11664	349
+central st johns	0	Central St. John's	476	47.57302	-52.71924	404
+central station area	1	Centrale	1466	45.48691	9.20614	398
+central tacarigua	1	Tacarigua	3710	10.08621	-67.91982	484
+central tacariqua	1	Tacarigua	3710	10.08621	-67.91982	484
+central uoterford	1	Central Waterford	3641	41.34504	-72.12948	346
+central valley	0	Central Valley	3645	41.33176	-74.12098	326
+	1	Santa Maria	3656	34.95303	-120.43572	502
+	1	Shasta Lake	3656	40.68043	-122.37084	401
+central village	1	Woburn	3642	42.47926	-71.15228	460
+central waterford	0	Central Waterford	3641	41.34504	-72.12948	346
+	1	Waterford	3641	41.3417	-72.13597	429
+central waterford cdp	1	Central Waterford	3641	41.34504	-72.12948	346
+central waterford census designated place	1	Central Waterford	3641	41.34504	-72.12948	346
+central waterloo	1	Central	469	43.46475	-80.52185	380
+central york	0	Central York	477	46.0051	-66.90803	384
+centrale	0	Centrale	1466	45.48691	9.20614	398
+	0	Centrale	1462	45.72737	11.48031	309
+	0	Centrale	1468	46.16118	11.30293	218
+	2	Chiaravalle Centrale	1456	38.67936	16.40864	358
+centrale giko	2	Eglise Catholique – Centrale GIKO	2862	-1.93653	29.8061	348
+centralia	0	Centralia	3663	46.71621	-122.9543	422
+	0	Centralia	3633	38.52505	-89.1334	410
+	0	Centralia	3634	39.21032	-92.13795	362
+	1	Fargo	3650	46.87719	-96.7898	507
+	1	Fort George G Mead Junction	3626	39.12594	-76.78914	398
+centralija	1	Centralia	3634	39.21032	-92.13795	362
+centralina	0	Centralina	378	-18.58389	-49.19944	401
+centralne	1	Tsentralne	3607	51.47552	30.6851	314
+	1	Tsentralne	3601	46.90711	32.47042	301
+centralni trg	2	Pirot Centralni Trg	2775	43.15635	22.58515	100
+centralniy	0	Centralniy	2778	59.93111	30.36072	503
+centralno miskij	1	Tsentralno-Miskyi	3587	48.30237	38.03165	477	Horlivskyi Raion
+	1	Tsentralno-Miskyi	3587	48.06167	37.97157	468	Donetsk Raion
+centralno miskij rajon	1	Tsentralno-Miskyi	3587	48.30237	38.03165	477	Horlivskyi Raion
+	1	Tsentralno-Miskyi	3587	48.06167	37.97157	468	Donetsk Raion
+centralnoe	1	Tsentralne	3601	46.90711	32.47042	301
+centralnyj	1	Centralniy	2778	59.93111	30.36072	503
+	1	Central	1215	22.28299	114.15846	404
+	1	Tsentral’nyy	2810	56.297	42.78869	347
+centralo	1	Central	1215	22.28299	114.15846	404
+centre	0	Centre	3617	34.15204	-85.67885	355
+	1	Norwood	3636	35.21959	-80.11895	338
+	2	Bao'an Centre	634	22.57953	113.9163	508
+	2	Kowloon City Centre	1207	22.32979	114.18889	499
+	2	Shenzhen City Centre	634	22.53589	114.0771	485
+	2	Brighouse-City Centre	467	49.16667	-123.13333	450
+	2	Melbourne City Centre	156	-37.81501	144.96657	448
+	2	Rockville Centre	3645	40.65871	-73.64124	438
+	2	Dubai International Financial Centre	7	25.2106	55.27787	426
+	2	Surrey City Centre	467	49.18542	-122.84659	423
+	2	Coquitlam Town Centre	467	49.27697	-122.79669	409
+	2	Hongfa Centre	634	22.55496	113.88865	401
+	2	Adelaide city centre	152	-34.92873	138.60334	400
+	2	Wollongong city centre	155	-34.4279	150.89268	398
+	2	Manchester City Centre	1038	53.48097	-2.24555	395
+	2	Aberdeen Centre	1201	22.24842	114.15406	392
+	2	Grand Centre	468	54.41628	-110.21304	386
+	2	Rockingham city centre	151	-32.28407	115.7354	385
+	2	Perth city centre	151	-31.95289	115.85152	384
+	2	Surrey Centre	467	49.11667	-122.75	376
+	2	Contra Costa Centre	3656	37.92752	-122.05786	373
+	2	Preston Centre	469	43.39437	-80.35936	372
+	2	Provident Centre	1209	22.29214	114.19566	369
+	2	Sauk Centre	3649	45.73747	-94.95252	364
+	2	Mandurah city centre	151	-32.52644	115.73361	359
+	2	Inlet Centre	467	49.27611	-122.84538	356
+	2	Bathurst city centre	155	-33.41816	149.57621	354
+	2	Yeppoon city centre	154	-23.1295	150.73639	351
+	2	Geelong city centre	156	-38.14996	144.36176	347
+	2	Bendigo city centre	156	-36.75698	144.27957	346
+	2	Koda-Centre	569	5.8654	-6.5129	333
+	2	Hobart city centre	157	-42.8828	147.32582	330
+	2	Launceston city centre	157	-41.43352	147.1378	328
+	2	Geraldton city centre	151	-28.77754	114.61494	324
+	2	Clareview Town Centre	468	53.60196	-113.4071	321
+	2	Nutana Urban Centre	473	52.10225	-106.60839	318
+	2	Lakewood Urban Centre	473	52.09964	-106.56646	317
+	2	Howie Centre	471	46.07518	-60.26849	305
+	2	Weedon Centre	470	45.70802	-71.45986	303
+	2	Maitland city centre	155	-32.73263	151.55331	301
+	2	University Heights Urban Centre	473	52.15077	-106.57512	299
+	2	Busselton city centre	151	-33.65078	115.34932	297
+	2	Blairmore Urban Centre	473	52.12812	-106.75894	294
+	2	Lawson Heights Urban Centre	473	52.17004	-106.6342	290
+	2	Albany city centre	151	-35.02479	117.88472	285
+	2	Mill Woods Town Centre	468	53.45639	-113.42751	280
+	2	Bridgwater Centre	474	49.7945	-97.19784	277
+	2	Confederation Urban Centre	473	52.13213	-106.72291	276
+centre city	0	Centre City	468	51.04512	-114.07431	431
+centre daoufous	1	Aoufous	1896	31.68	-4.17	312
+centre de flacq	0	Centre de Flacq	2237	-20.18972	57.71444	425
+centre district	0	Centre District	469	43.45113	-80.49176	292
+centre furnace	1	State College	3639	40.79339	-77.86	463
+centre hall	0	Centre Hall	3639	40.84756	-77.68611	310
+centre harbor	1	Center Harbor	3652	43.7098	-71.46035	303
+centre harbor village	1	Center Harbor	3652	43.7098	-71.46035	303
+centre historique de riga	1	Vecrīga	1852	56.94966	24.10418	333
+centre moriches	1	Center Moriches	3645	40.80038	-72.78982	388
+centre of flacq	1	Centre de Flacq	2237	-20.18972	57.71444	425
+centre square	0	Centre Square	473	50.44264	-104.60814	325
+centre village	1	West Bridgewater	3642	42.01899	-71.00782	383
+	1	Townsend	3642	42.66676	-71.70507	306
+centre ville	1	Vallée du Génie	2340	-22.27065	166.44113	313
+centre west	2	Islington-City Centre West	469	43.63347	-79.54332	434
+centreboro	1	Centerburg	3627	40.30451	-82.69628	331
+centreburg	1	Centerburg	3627	40.30451	-82.69628	331
+centreburgh	1	Centerburg	3627	40.30451	-82.69628	331
+centreharbor	1	Center Harbor	3652	43.7098	-71.46035	303
+centreport	1	Centerport	3645	40.88538	-73.37623	374	Suffolk County
+centretown	0	Centretown	469	45.41534	-75.69639	411
+	1	Carrollton	3627	40.57284	-81.08565	350
+centreville	0	Centreville	3619	38.84039	-77.42888	485
+	0	Centreville	3633	38.58338	-90.12511	370
+	0	Centreville	3626	39.04178	-76.06633	367
+	0	Centreville	3617	32.9462	-87.11669	343
+	0	Centreville	3635	31.08962	-91.06844	320
+	0	Centreville	3644	41.92338	-85.52832	315
+	0	Centreville	471	45.13345	-64.53207	307
+	1	Fremont	3656	37.54827	-121.98857	537
+	1	Merrillville	3622	41.48281	-87.33281	455
+	1	Centerville	3627	39.62839	-84.15938	438
+	1	Troy	3617	31.80877	-85.96995	428
+	1	Grass Valley	3656	39.21906	-121.06106	411
+	1	Centerville	3642	41.64872	-70.34808	396
+	1	Clyde	3627	41.30422	-82.97519	380
+	1	Swanton	3627	41.58866	-83.89105	359
+	1	Vienna	3632	32.09156	-83.79545	358
+	1	Centerville	3629	35.77896	-87.46696	356
+	1	Slippery Rock	3639	41.06395	-80.05645	356
+	1	Centerville	3639	40.04535	-79.97561	351
+	1	Carrollton	3627	40.57284	-81.08565	350
+	1	Madison	3627	41.77116	-81.04982	350
+	1	Montrose	3645	41.25232	-73.93153	344
+	1	Centerville	3622	39.81782	-84.99635	341
+	1	Lemont	3639	40.81062	-77.81833	336
+	1	Cleveland	3647	43.91499	-87.74731	317
+	1	Conehatta	3635	32.45125	-89.28534	313
+	1	Lithopolis	3627	39.80284	-82.80628	313
+	1	Townsend	3642	42.66676	-71.70507	306
+	1	Centerville	3618	31.25796	-95.97829	296
+centreville chicopee	0	Centreville Chicopee	469	43.43556	-80.4281	372
+centreville wareham trinity	0	Centreville-Wareham-Trinity	476	49.011	-53.889	305
+centro	0	Centro	952	28.1272	-15.4314	465
+	0	Centro	1467	45.07119	7.68376	401
+	1	Sol	963	40.41664	-3.70327	361
+	1	San Ildefonso Tultepec	2283	20.1443	-99.95821	351
+	2	Madrid Centro	963	40.41831	-3.70275	488
+	2	El Centro	3656	32.792	-115.56305	464
+	2	La Paz Centro	2401	12.34	-86.67528	437
+	2	San Carlos Centro	119	-31.72864	-61.09192	402
+	2	Vado Centro	1465	44.26857	8.43225	372
+	2	Sandiat Centro	2555	17.07295	121.63752	369
+	2	Umanday Centro	2548	15.938	120.2153	367
+	2	Laguit Centro	2548	15.9472	120.1904	366
+	2	Pindangan Centro	2548	15.86056	120.55139	361
+	2	Afusing Centro	2555	17.8526	121.6269	355
+	2	San Juan Jalpa Centro	2269	19.69806	-99.93	343
+	2	Santa Juana Centro	2269	19.42518	-99.75358	334
+	2	Santa Maria Centro	706	16.59871	-22.90437	329

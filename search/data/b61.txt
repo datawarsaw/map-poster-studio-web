@@ -1,0 +1,1266 @@
+#9b12d0181f73
+castillejo de iniesta	0	Castillejo de Iniesta	951	39.53333	-1.76667	231
+castillejo de martin viejo	0	Castillejo de Martín Viejo	959	40.69728	-6.63763	251
+castillejo de mesleon	0	Castillejo de Mesleón	959	41.281	-3.60137	221
+castillejo de robledo	0	Castillejo de Robledo	959	41.55867	-3.49689	220
+castillejo sierra	0	Castillejo-Sierra	951	40.37477	-2.1404	173
+castillejos	0	Castillejos	2549	14.93363	120.19785	444
+	0	Castillejos	963	40.46041	-3.69413	401
+	1	Fnidek	1894	35.84906	-5.35747	493
+	2	Villanueva de los Castillejos	947	37.4994	-7.29118	292
+castillo	0	Castillo	786	19.20824	-70.02726	380
+	0	Castillo	2559	13.7313	123.1166	362
+	1	El Castillo	2291	23.19497	-106.33842	335	Mazatlán
+	2	San José del Castillo	2288	20.51167	-103.23689	459
+	2	El Castillo	2271	19.5472	-96.86513	371
+	2	Teteles de Avila Castillo	2272	19.85748	-97.45703	365
+	2	El Castillo	2291	24.54406	-107.70347	348
+	2	El Castillo	2286	20.58072	-100.49297	346
+	2	El Castillo	652	3.56363	-73.79488	341
+	2	Montealegre del Castillo	951	38.78856	-1.32722	337
+	2	La Laguna y Monte del Castillo	2271	18.98334	-96.07806	329
+	2	Ejido el Castillo	2269	19.43583	-99.30583	303
+	2	Quintana del Castillo	959	42.65987	-6.04978	301
+	2	Cabañas del Castillo	948	39.54804	-5.51203	272
+	2	Narros del Castillo	959	40.85869	-5.0601	234
+	2	Langa del Castillo	956	41.212	-1.3985	227
+	2	Itero del Castillo	959	42.28988	-4.24441	206
+	2	Piqueras del Castillo	951	39.71667	-2.06667	196
+	2	Monteagudo del Castillo	956	40.45656	-0.81781	190
+	2	Torrubia del Castillo	951	39.65852	-2.31171	169
+	2	Robres del Castillo	961	42.27593	-2.29245	169
+castillo albaranez	0	Castillo-Albaráñez	951	40.29869	-2.39277	151
+castillo castillo viejo	2	Hacienda Vieja del Castillo (Castillo Viejo)	2288	20.54	-103.24417	328
+castillo de albaranez	1	Castillo-Albaráñez	951	40.29869	-2.39277	151
+castillo de aro	1	Castell-Platja d'Aro	964	41.81751	3.06742	402
+castillo de bayuela	0	Castillo de Bayuela	951	40.10032	-4.68562	305
+castillo de garcimunoz	0	Castillo de Garcimuñoz	951	39.65928	-2.3803	230
+castillo de las guardas	2	El Castillo de las Guardas	947	37.69314	-6.31503	322
+castillo de locubin	0	Castillo de Locubín	947	37.52858	-3.9422	370
+castillo de sos	1	Castejón de Sos	956	42.51235	0.49241	290
+castillo de teayo	0	Castillo de Teayo	2271	20.74927	-97.6303	363
+castillo de villamalefa	0	Castillo de Villamalefa	949	40.13333	-0.38333	208
+castillo de villamaleja	1	Castillo de Villamalefa	949	40.13333	-0.38333	208
+castillo de villamaleta	1	Castillo de Villamalefa	949	40.13333	-0.38333	208
+castillo grande	0	Castillo Grande	2497	-9.27807	-76.00871	410
+castillo velasco	2	San Antonino Castillo Velasco	2275	16.80144	-96.68262	373
+castillo viejo	2	Hacienda Vieja del Castillo (Castillo Viejo)	2288	20.54	-103.24417	328
+castillon	1	Castillon-la-Bataille	1015	44.85308	-0.04506	351
+	1	Castillon-du-Gard	1027	43.96991	4.55445	304
+castillon capitoulan	1	Castillon-la-Bataille	1015	44.85308	-0.04506	351
+castillon de villamatefa	1	Castillo de Villamalefa	949	40.13333	-0.38333	208
+castillon du gard	0	Castillon-du-Gard	1027	43.96991	4.55445	304
+castillon et capitourlan	1	Castillon-la-Bataille	1015	44.85308	-0.04506	351
+castillon la bataille	0	Castillon-la-Bataille	1015	44.85308	-0.04506	351
+castillonnes	0	Castillonnès	1015	44.65254	0.59171	319
+castillonuevo	0	Castillonuevo	958	42.6827	-1.03121	149
+castillonum ad sequanam	1	Châtillon-sur-Seine	1025	47.85851	4.57375	384
+castillos	0	Castillos	3672	-34.19871	-53.85919	388
+	2	Los Castillos	2479	8.02459	-81.11667	272
+	2	Los Castillos	2490	7.98744	-80.61926	261
+castilnuevo	0	Castilnuevo	951	40.81431	-1.85782	132
+castilruiz	0	Castilruiz	959	41.87678	-2.0593	245
+castine	0	Castine	3643	44.38785	-68.79975	302
+castino	0	Castino	1467	44.61784	8.18244	234
+castion	0	Castion	1462	46.12147	12.23507	337
+castione	0	Castione	1466	46.17287	9.80032	288
+	1	Castione della Presolana	1466	45.91471	10.0554	352
+castione andevenno	0	Castione Andevenno	1466	46.17279	9.80025	319
+castione della presolana	0	Castione della Presolana	1466	45.91471	10.0554	352
+castions	0	Castions	1464	45.97218	12.79961	358
+castions di strada	0	Castions di Strada	1464	45.91247	13.18167	356
+castiraga vidardo	0	Castiraga Vidardo	1466	45.25727	9.40456	322
+castiun	1	Castione Andevenno	1466	46.17279	9.80025	319
+castlamont	1	Castellamonte	1467	45.38267	7.70886	386
+castle	1	North Saint Paul	3649	45.01247	-92.99188	406
+	1	Eagle	3659	39.65526	-106.82865	383
+	2	New Castle	3639	41.00367	-80.34701	435
+	2	New Castle	3622	39.92894	-85.37025	425
+	2	North Castle	3645	41.14	-73.68389	409
+	2	Pine Castle	3621	28.466	-81.369	403
+	2	Barnard Castle	1038	54.5415	-1.919	385
+	2	Breezy Castle	1693	19.29613	-81.36068	383
+	2	New Castle	3620	39.65948	-75.56359	373
+	2	New Castle	3659	39.57276	-107.53644	367
+	2	Bishop's Castle	1038	52.49208	-3.0021	328
+	2	White Castle	3625	30.16992	-91.14705	326
+	2	Brass Castle	3637	40.76482	-75.01101	319
+	2	Corfe Castle	1038	50.63947	-2.05672	314
+	2	New Castle	3652	43.07229	-70.71718	304
+	2	New Castle	3624	38.4334	-85.16968	297
+	2	New Castle	3619	37.50013	-80.11088	221
+castle bellingham	1	Castlebellingham	1329	53.90083	-6.39028	306
+castle bruce	0	Castle Bruce	775	15.44397	-61.25723	315
+castle butte	1	Dilkon	3655	35.38529	-110.32068	308
+castle cary	0	Castle Cary	1038	51.09	-2.51417	351
+castle cove	0	Castle Cove	155	-33.78655	151.20925	310
+castle dale	0	Castle Dale	3658	39.21219	-111.01961	319
+castle donington	0	Castle Donington	1038	52.84291	-1.34188	381
+castle donnington	1	Castle Donington	1038	52.84291	-1.34188	381
+castle douglas	0	Castle Douglas	1039	54.94095	-3.92784	361
+castle hayne	0	Castle Hayne	3636	34.35572	-77.89999	308
+castle haynes	1	Castle Hayne	3636	34.35572	-77.89999	308
+castle hedingham	0	Castle Hedingham	1038	51.99015	0.59882	303
+castle hill	0	Castle Hill	155	-33.73333	151	429
+castle hills	0	Castle Hills	3618	29.52329	-98.51641	335
+castle northwest	2	New Castle Northwest	3639	41.02208	-80.35682	315
+castle pines	0	Castle Pines	3659	39.45804	-104.89609	356
+castle pines north	0	Castle Pines North	3659	39.47174	-104.89482	402
+castle point	0	Castle Point	3634	38.75811	-90.24817	360
+castle rock	0	Castle Rock	3659	39.37221	-104.85609	475
+	0	Castle Rock	3663	46.27511	-122.90761	334
+	1	Seneca	3623	39.83416	-96.06417	331
+castle shannon	0	Castle Shannon	3639	40.36479	-80.02228	392
+castle tragliatella	1	Tragliatella Campitello	1469	42.01334	12.252	321
+castle vale	0	Castle Vale	1038	52.51879	-1.79683	400
+castlebank	1	Ardnacrusha	1328	52.70908	-8.61431	315
+castlebar	0	Castlebar	1330	53.85	-9.3	412
+castlebellingham	0	Castlebellingham	1329	53.90083	-6.39028	306
+castlebellingham kilsaran	1	Castlebellingham	1329	53.90083	-6.39028	306
+castleblaney	1	Castleblayney	1327	54.11667	-6.73333	356
+castleblayney	0	Castleblayney	1327	54.11667	-6.73333	356
+castlebridge	0	Castlebridge	1329	52.38639	-6.44944	327
+castlebridge blackwater	1	Castlebridge	1329	52.38639	-6.44944	327
+castlecomer	0	Castlecomer	1329	52.80611	-7.21056	318
+castlecomer donaguile	1	Castlecomer	1329	52.80611	-7.21056	318
+castleconnell	0	Castleconnell	1328	52.71389	-8.49944	333
+castlecrag	0	Castlecrag	155	-33.79987	151.2231	316
+castledale	1	Castle Dale	3658	39.21219	-111.01961	319
+castledawson	0	Castledawson	1040	54.77723	-6.56227	336
+castlederg	0	Castlederg	1040	54.70699	-7.59336	345
+castledermot	0	Castledermot	1329	52.90889	-6.84222	317
+castledermoti nagykeresztek	1	Castledermot	1329	52.90889	-6.84222	317
+castleford	0	Castleford	1038	53.72587	-1.36256	465
+castlegar	0	Castlegar	467	49.32317	-117.65831	392
+castleisland	0	Castleisland	1328	52.23333	-9.46667	340
+castleknock	0	Castleknock	1329	53.37483	-6.36336	392
+castlemaine	0	Castlemaine	156	-37.06709	144.21684	388
+castlemartin	0	Castlemartin	1037	51.64528	-5.01694	100
+castlemartyr	0	Castlemartyr	1328	51.91028	-8.05389	311
+castlepoint	0	Castlepoint	2456	-40.9	176.21667	323
+castlepollard	0	Castlepollard	1329	53.67935	-7.29736	307
+castlerea	0	Castlerea	1330	53.77258	-8.50307	330
+castlereagh	0	Castlereagh	1040	54.5735	-5.88472	475
+	0	Castlereagh	155	-33.68981	150.67887	276
+	1	Castlerea	1330	53.77258	-8.50307	330
+castleridge	0	Castleridge	468	51.10556	-113.95556	349
+castlerock	0	Castlerock	1040	55.15	-6.78333	317
+	1	Castle Rock	3663	46.27511	-122.90761	334
+castles woods	1	Castlewood	3619	36.8901	-82.27959	331
+castleside	0	Castleside	1038	54.83429	-1.87849	369
+castlethorpe	0	Castlethorpe	1038	52.0923	-0.83539	100
+castleton	0	Castleton	3654	43.61062	-73.17983	317
+	1	Castleton-on-Hudson	3645	42.51841	-73.75123	317
+castleton on hudson	0	Castleton-on-Hudson	3645	42.51841	-73.75123	317
+castletoun	1	Castletown	1355	54.07445	-4.65365	349
+castletown	0	Castletown	1355	54.07445	-4.65365	349
+	0	Castletown	151	-33.83237	121.91563	329
+	0	Castletown	1329	52.72233	-6.18905	308
+castletroy	0	Castletroy	1328	52.67349	-8.55333	417
+castlewellan	0	Castlewellan	1040	54.2569	-5.94446	340
+castlewood	0	Castlewood	3659	39.58471	-104.90109	410
+	0	Castlewood	3619	36.8901	-82.27959	331
+casto	0	Casto	1466	45.69489	10.32117	287
+castolovice	0	Častolovice	730	50.1291	16.18128	321
+castolowitz	1	Častolovice	730	50.1291	16.18128	321
+castonaci	1	Custonaci	1458	38.07931	12.68571	359
+castor	0	Castor	1038	52.57319	-0.34603	315
+castor sulphur springs	1	Olla	3625	31.90294	-92.24319	314
+castorano	0	Castorano	1472	42.89779	13.72967	288
+castoria	1	Kastoria	1133	40.52165	21.26341	413
+	1	French Camp	3656	37.88409	-121.27106	353
+castra albigensium	1	Castres	1027	43.60527	2.24088	467
+castra maxentia	1	Magenta	1466	45.46456	8.88453	435
+castra scelerata	1	Schellerten	754	52.1853	10.10227	394
+castra vetera	1	Xanten	751	51.65877	6.45297	433
+castranova	0	Castranova	2753	44.11667	24.01667	329
+castras	1	Castres	1027	43.60527	2.24088	467
+castraz	0	Castraz	959	40.70517	-6.33383	182
+castre	1	Kester	255	50.76398	4.12058	326
+castrejon	2	Ciudad Apaxtla de Castrejón	2270	18.13012	-99.93161	385
+	2	Mambrilla de Castrejón	959	41.66634	-3.98448	216
+castrejon de la pena	0	Castrejón de la Peña	959	42.80795	-4.59901	276
+castrele traiane	0	Castrele Traiane	2753	44.22865	23.13921	310
+castrelo de mino	0	Castrelo de Miño	962	42.28463	-8.10627	331
+castres	0	Castres	1027	43.60527	2.24088	467
+	1	Castres-Gironde	1015	44.69675	-0.44487	322
+castres gironde	0	Castres-Gironde	1015	44.69675	-0.44487	322
+castres sur lagout	1	Castres	1027	43.60527	2.24088	467
+castrese	2	San Castrese	1461	41.25862	13.86541	304
+castrezzato	0	Castrezzato	1466	45.51128	9.98086	381
+castri di lecce	0	Castri di Lecce	1460	40.2736	18.2624	346
+castricum	0	Castricum	2409	52.54833	4.66944	438
+castries	0	Castries	1752	13.9957	-61.00614	460
+	0	Castries	1027	43.67972	3.98222	376
+castrignano de greci	0	Castrignano De' Greci	1460	40.17342	18.29643	361
+castrignano degreci	1	Castrignano De' Greci	1460	40.17342	18.29643	361
+castrignano del capo	0	Castrignano del Capo	1460	39.8328	18.35087	353
+castril	0	Castril	947	37.79581	-2.78002	341
+castril de la pena	1	Castril	947	37.79581	-2.78002	341
+castrillo de cabrera	0	Castrillo de Cabrera	959	42.34036	-6.54451	222
+castrillo de don juan	0	Castrillo de Don Juan	959	41.79086	-4.07031	249
+castrillo de duero	0	Castrillo de Duero	959	41.57494	-4.01547	222
+castrillo de la guarena	0	Castrillo de la Guareña	959	41.23043	-5.3255	220
+castrillo de la reina	0	Castrillo de la Reina	959	41.98714	-3.2356	241
+castrillo de la valduerna	0	Castrillo de la Valduerna	959	42.32393	-6.13455	230
+castrillo de la vega	0	Castrillo de la Vega	959	41.65166	-3.78089	279
+castrillo de onielo	0	Castrillo de Onielo	959	41.8582	-4.30125	221
+castrillo de villavega	0	Castrillo de Villavega	959	42.45463	-4.48069	241
+castrillo del val	0	Castrillo del Val	959	42.31401	-3.58501	272
+castrillo tejeriego	0	Castrillo-Tejeriego	959	41.7034	-4.37142	238
+castrillon	0	Castrillón	965	43.54793	-5.99381	100
+castro	0	Castro	376	-24.78927	-50.01225	486
+	0	Castro	594	-42.4721	-73.77319	462
+	0	Castro	962	42.76667	-7.58333	377
+	0	Castro	1460	40.00702	18.42573	326
+	0	Castro	1466	45.80378	10.0659	313
+	1	Chios	1129	38.36875	26.13718	438
+	1	Lastro	359	-6.51556	-38.18028	350
+	1	Bozcaada	3467	39.835	26.06972	342
+	2	Plácido de Castro	385	-10.33528	-67.18556	422
+	2	Cristino Castro	367	-8.81778	-44.22417	402
+	2	Montalto di Castro	1469	42.34983	11.60788	367
+	2	Chicapa de Castro	2275	16.43711	-94.82107	350
+	2	Eugênio de Castro	380	-28.52611	-54.14917	342
+	2	Grotte di Castro	1469	42.67567	11.86908	341
+	2	Ischia di Castro	1469	42.5442	11.75759	335
+	2	Villa Talea de Castro	2275	17.35992	-96.24969	323
+	2	Ranchito de Castro	2291	25.58732	-108.41816	312
+	2	Arlena di Castro	1469	42.46559	11.8209	294
+	2	Olmillos de Castro	959	41.73179	-5.96791	258
+	2	San Cebrián de Castro	959	41.70632	-5.75605	253
+	2	Perilla de Castro	959	41.7254	-5.87636	236
+	2	Olula de Castro	947	37.17475	-2.4743	220
+	2	Piedrahita de Castro	959	41.68089	-5.72886	216
+	2	Castellanos de Castro	959	42.32806	-4.03417	187
+castro alves	0	Castro Alves	369	-12.76556	-39.42833	439
+castro barros	0	Castro Barros	129	-30.58017	-65.72629	364
+castro caldelas	0	Castro Caldelas	962	42.37366	-7.42578	309
+castro daire	0	Castro Daire	2681	40.8984	-7.93381	368
+castro de filabres	0	Castro de Filabres	947	37.18484	-2.44024	223
+castro de fuentiduena	0	Castro de Fuentidueña	959	41.42044	-3.85528	190
+castro de rei	0	Castro de Rei	962	43.20866	-7.40026	376
+castro de volsci	1	Castro dei Volsci	1469	41.50822	13.4063	257
+castro dei volsci	0	Castro dei Volsci	1469	41.50822	13.4063	257
+castro del rio	0	Castro del Río	947	37.69125	-4.48058	391
+castro marim	0	Castro Marim	2675	37.22068	-7.4435	371
+castro pretorio	0	Castro Pretorio	1469	41.90688	12.50381	342
+castro urdiales	0	Castro-Urdiales	957	43.38285	-3.22043	450
+	0	Castro Urdiales	2288	20.5971	-103.81922	334
+castro valley	0	Castro Valley	3656	37.6941	-122.08635	479
+castro verde	0	Castro Verde	2671	37.69828	-8.08581	369
+castro verde municipality	1	Castro Verde	2671	37.69828	-8.08581	369
+castrobol	0	Castrobol	959	42.13717	-5.31423	205
+castrocalbon	0	Castrocalbón	959	42.19706	-5.98226	309
+castrocaro terme	0	Castrocaro Terme	1463	44.17556	11.94952	100
+castrocaro terme e terra del sole	0	Castrocaro Terme e Terra del Sole	1463	44.18676	11.96068	375
+castrocielo	0	Castrocielo	1469	41.52736	13.69588	294
+castrocontigo	1	Castrocontrigo	959	42.18363	-6.19022	303
+castrocontrigo	0	Castrocontrigo	959	42.18363	-6.19022	303
+castrodeza	0	Castrodeza	959	41.64921	-4.95888	238
+castrodunum	1	Châteaudun	1019	48.07086	1.33783	420
+castrofilippo	0	Castrofilippo	1458	37.35046	13.75001	346
+castrogonzalo	0	Castrogonzalo	959	41.99099	-5.60301	273
+castrojimeno	0	Castrojimeno	959	41.39659	-3.84726	168
+castrolibero	0	Castrolibero	1456	39.31002	16.19453	258
+castrolinum	1	Châteaulin	1022	48.19522	-4.09365	373
+castromediano	0	Castromediano	1460	40.32803	18.17877	360
+castromembibre	0	Castromembibre	959	41.67246	-5.30473	195
+castromembribe	1	Castromembibre	959	41.67246	-5.30473	195
+castromenio	1	Marino	1469	41.76984	12.65917	464
+castromocho	0	Castromocho	959	42.03104	-4.82404	243
+castromonte	0	Castromonte	959	41.77355	-5.03909	260
+castronno	0	Castronno	1466	45.74793	8.81442	360
+castronovo di sicilia	0	Castronovo di Sicilia	1458	37.67894	13.60346	345
+castronuevo	0	Castronuevo	959	41.72046	-5.54315	254
+castronuevo de esgueva	0	Castronuevo de Esgueva	959	41.6818	-4.58866	255
+castronuno	0	Castronuño	959	41.38918	-5.26408	303
+castronuovo	1	Castronovo di Sicilia	1458	37.67894	13.60346	345
+castronuovo di santandrea	0	Castronuovo di Sant'Andrea	1459	40.18903	16.18559	284
+castrop rauxel	0	Castrop-Rauxel	751	51.55657	7.31155	489
+castropignano	0	Castropignano	1473	41.61788	14.55856	267
+castropignanu	1	Castropignano	1473	41.61788	14.55856	267
+castropodame	0	Castropodame	959	42.57943	-6.46837	326
+castropol	0	Castropol	965	43.52777	-7.03048	100
+castroponce	0	Castroponce	959	42.12646	-5.18245	226
+	2	Maire de Castroponce	959	42.11283	-5.78475	237
+	2	Urones de Castroponce	959	42.09911	-5.28222	219
+castroreale	0	Castroreale	1458	38.09857	15.21012	283
+castroregio	0	Castroregio	1456	39.9922	16.47846	240
+castroserna de abajo	0	Castroserna de Abajo	959	41.20835	-3.73387	175
+castroserracin	0	Castroserracín	959	41.39329	-3.80196	179
+castroverde	0	Castroverde	962	43.0302	-7.32428	351
+	1	Castroverde de Campos	959	41.97049	-5.31434	262
+castroverde de campos	0	Castroverde de Campos	959	41.97049	-5.31434	262
+castroverde de cerrato	0	Castroverde de Cerrato	959	41.75609	-4.22151	244
+castroviejo	0	Castroviejo	961	42.32938	-2.66122	100
+castrovillari	0	Castrovillari	1456	39.81632	16.20183	431
+castroville	0	Castroville	3656	36.76579	-121.758	381
+	0	Castroville	3618	29.35579	-98.87864	347
+castrovirreina	1	Castrovirreyna	2513	-13.26667	-75.31667	100
+castrovirreyna	0	Castrovirreyna	2513	-13.26667	-75.31667	100
+castrovirriena	1	Castrovirreyna	2513	-13.26667	-75.31667	100
+castrufilippu	1	Castrofilippo	1458	37.35046	13.75001	346
+castrugiuvanni	1	Enna	1458	37.5655	14.27433	436
+castrum ad aquas	1	Casciana Terme	1470	43.52668	10.61812	340
+castrum ad iaedum	1	Château-du-Loir	1021	47.69409	0.41829	375
+castrum aiatici	1	Lajatico	1470	43.47457	10.72844	285
+castrum alvianum	1	Alviano	1475	42.59084	12.29775	260
+castrum baschi	1	Baschi	1475	42.67324	12.21762	298
+castrum bellicadri	1	Beaucaire	1027	43.80806	4.64417	417
+castrum berrae	1	Berre-les-Alpes	1026	43.83052	7.32877	311
+castrum bogenis	1	Bouguenais	1021	47.17941	-1.62468	423
+castrum brientii	1	Châteaubriant	1021	47.71675	-1.37643	412
+castrum brigantiae	1	Castello di Brianza	1466	45.75928	9.34535	334
+castrum brugghe a 1321	1	Neubrück	754	52.37088	10.41761	314
+castrum campanianum	1	Castel Campagnano	1461	41.1824	14.453	279
+castrum cassiae	1	Cascia	1475	42.7179	13.01697	319
+castrum clus	1	Cluj-Napoca	2762	46.76667	23.6	546
+castrum danorum	1	Tallinn	899	59.43696	24.75353	590
+castrum de boisedono	1	Boisseron	1027	43.75795	4.0797	334
+castrum de caprise	1	Caprese Michelangelo	1470	43.64031	11.98546	238
+castrum de francis	1	Castelfranci	1461	40.93066	15.04331	305
+castrum forte	1	Castelforte	1469	41.29392	13.83061	343
+castrum francum superius	1	Castelfranco di Sopra	1470	43.62156	11.55885	332
+castrum gontherii	1	Château-Gontier	1021	47.82705	-0.70512	409
+castrum heraldi	1	Châtellerault	1015	46.81705	0.54518	457
+castrum hugonis	1	Stroncone	1475	42.51196	12.6477	337
+castrum lari	1	Lari	1470	43.56606	10.59211	302
+castrum monticelli	1	Monte San Biagio	1469	41.3536	13.35184	354
+castrum novum astensium	1	Castelnuovo Don Bosco	1467	45.04077	7.96389	331
+castrum pinianum	1	Castropignano	1473	41.61788	14.55856	267
+castrum precis	1	Preci	1475	42.88069	13.03747	248
+castrum radulphi	1	Châteauroux	1019	46.81248	1.69362	473
+castrum ruptum	1	Castelrotto	1468	46.56662	11.56098	319
+castrum sancti barnabae	1	Scarperia	1470	43.99357	11.35415	371
+castrum sancti nicolai	1	Castel San Niccolò	1470	43.74445	11.70913	346
+castrum sancti venantii	1	San Venanzo	1475	42.86886	12.26853	300
+castrum sardum	1	Castelsardo	1457	40.91256	8.71453	378
+castrum sculculae	1	Sgurgola	1469	41.66897	13.15009	317
+castrum sthiliconis	1	Castione Andevenno	1466	46.17279	9.80025	319
+castrum theodorici	1	Château-Thierry	1016	49.04636	3.40304	420
+castrum urceorum novorum	1	Orzinuovi	1466	45.40191	9.92319	400
+castrum veccana	1	Castelveccana	1466	45.94798	8.66633	330
+castrum veteranum	1	Castelvetrano	1458	37.68081	12.79194	450
+castrum vibiense	1	Monte Castello di Vibio	1475	42.8404	12.3524	274
+castrunovu	1	Castronovo di Sicilia	1458	37.67894	13.60346	345
+castruriali	1	Castroreale	1458	38.09857	15.21012	283
+castua	1	Kastav	1252	45.37528	14.34861	401
+castuera	0	Castuera	948	38.73204	-5.5439	377
+casu	1	Campo de Caso	965	43.1831	-5.34476	332
+casualidad	2	La Casualidad	692	23	-82.21667	371
+casuarina	0	Casuarina	155	-28.30042	153.57064	313
+	0	Casuarina	151	-32.24143	115.8698	294
+casuguran	0	Casuguran	2557	14.7167	122.37422	336
+casula	0	Casula	155	-33.95222	150.89949	390
+casuna	1	Cusuna	1220	15.85	-85.23333	316
+casupa	0	Casupá	3673	-34.09994	-55.64811	338
+casuraa	1	Casorate Primo	1466	45.31142	9.01703	393
+casventum	1	San Gemini	1475	42.61378	12.54528	353
+caswell	1	Kinston	3636	35.26266	-77.58164	433
+caswell court house	1	Yanceyville	3636	36.40403	-79.33613	330
+caswell hill	0	Caswell Hill	473	52.14032	-106.67561	326
+cat	0	Çat	3497	39.61398	40.97824	419
+	1	Cascais	2672	38.69681	-9.42147	456
+	2	Bến Cát	3746	11.15	106.6	556
+	2	Thượng Cát	3739	21.09342	105.73188	494
+	2	Phù Cát	3755	14.00316	109.05804	100
+	2	Yên Cát	3756	19.66327	105.42854	100
+cat ba	0	Cát Bà	3771	20.72779	107.04819	448
+cat hide	1	Carrier Mills	3633	37.68422	-88.63283	321
+cat lam	1	Jilin	639	43.84652	126.5608	628
+cat skin	1	Carrier Mills	3633	37.68422	-88.63283	321
+cata	0	Caţa	2743	46.08333	25.26667	340
+	0	Čata	3179	47.95357	18.65147	302
+cata a nova	1	Catata	107	-13.39692	15.41585	100
+catabangan	0	Catabangan	2559	13.8777	122.6615	357
+catabate	1	Cotabato	2558	7.22361	124.24639	558
+catabathmus magna	1	As Sallūm	911	31.55371	25.15793	422
+catabato	1	Cotabato	2558	7.22361	124.24639	558
+catablan	0	Catablan	2548	15.9757	120.4953	371
+catabola	0	Catabola	109	-12.15	17.28333	446
+catac	0	Catac	2494	-9.8	-77.43333	100
+catacamas	0	Catacamas	1219	14.85114	-85.89412	515
+catacaos	0	Catacaos	2499	-5.26667	-80.68333	476
+catache	0	Catache	2496	-6.67421	-79.03257	286
+catachi	1	Catache	2496	-6.67421	-79.03257	286
+catacocha	0	Catacocha	876	-4.05031	-79.64982	404
+catadau	0	Catadau	949	39.26667	-0.56667	340
+catadupas	1	Cachoeira de Minas	378	-22.355	-45.77889	408
+cataeggio	0	Cataeggio	1466	46.21447	9.63781	279
+catagil	0	Çatağıl	3473	37.688	30.38648	313
+cataguases	0	Cataguases	378	-21.38917	-42.69667	482
+	2	Santana de Cataguases	378	-21.28722	-42.55722	354
+cataguazes	1	Cataguases	378	-21.38917	-42.69667	482
+catahoula	0	Catahoula	3625	30.21464	-91.709	304
+catahuasi	0	Catahuasi	2507	-12.79889	-75.89194	260
+cataigan	1	Cataingan	2559	12.003	123.992	389
+cataingan	0	Cataingan	2559	12.003	123.992	389
+cataj	0	Čataj	3181	48.27049	17.47873	307
+catak	0	Çatak	3492	38.00293	43.05243	100
+	1	Çardak	3481	38.09171	36.82356	100
+catakkoeprue	0	Çatakköprü	3459	38.15162	41.20256	100
+catakkopru	0	Çatakköprü	3459	38.15162	41.20256	100
+catalalan	1	Çatalan	3453	37.24857	35.2911	100
+catalan	0	Çatalan	3453	37.24857	35.2911	100
+	2	Coyuca de Catalán	2270	18.32461	-100.6989	384
+	2	Jaleaca de Catalán	2270	17.44629	-99.86013	340
+catalani	1	Çatalan	3453	37.24857	35.2911	100
+catalao	0	Catalão	381	-18.16583	-47.94639	506
+catalarmut	0	Çatalarmut	3494	39.80286	39.31539	100
+catalca	0	Çatalca	3503	41.14073	28.45967	460
+catalcam	0	Çatalçam	3453	38.19389	36.07861	315
+	0	Çatalçam	3494	39.97438	38.84777	100
+	1	Çatalarmut	3494	39.80286	39.31539	100
+cataldo	2	San Cataldo	1458	37.48412	13.98542	434
+catalina	0	Catalina	3655	32.50556	-110.92111	388
+	0	Catalina	2757	45.96667	26.15	354
+	0	Catalina	155	-35.73	150.18494	306
+	2	Santa Catalina	2550	9.3337	122.8637	442
+	2	Santa Catalina	646	10.60361	-75.28824	415
+	2	Santa Catalina	2557	14.1213	121.3419	336
+	2	Santa Catalina	2271	18.16446	-95.2078	318
+	2	Santa Catalina	3680	-33.791	-57.48824	303
+	2	Santa Catalina	2498	-6.11167	-78.06139	264
+	2	Santa Catalina	2548	17.59667	120.35917	100
+	2	Santa Catalina	3712	7.92408	-68.91745	100
+	2	Santa Catalina	2489	8.78112	-81.33507	100
+	2	Santa Catalina	124	-21.94567	-66.05188	100
+catalina de pulan	2	Santa Catalina de Pulán	2496	-6.7388	-78.92044	100
+catalina dique lujan	2	Santa Catalina - Dique Lujan	114	-34.38375	-58.70673	321
+catalina foothills	0	Catalina Foothills	3655	32.29785	-110.9187	471
+catalina norte	2	Santa Catalina Norte	2557	13.87083	121.3575	374
+catalina sur	2	Santa Catalina Sur	2557	13.87384	121.43104	379
+catalogna nord	1	Roussillon	1026	43.90239	5.29274	310
+cataloi	0	Cataloi	2750	45.09581	28.72856	311
+catalpinar	0	Çatalpınar	3511	40.87899	37.45351	100
+catalusa	1	Meseşenii de Jos	2745	47.15	22.98333	348
+catalzeytin	0	Çatalzeytin	3525	41.95314	34.21627	352
+catamarasti	1	Cătămărești-Deal	2740	47.76999	26.59897	325
+catamarca	0	Catamarca	137	-28.46957	-65.78524	520
+catamaresti deal	0	Cătămărești-Deal	2740	47.76999	26.59897	325
+catamas	1	Chatham	1038	51.37891	0.52786	491
+catamayo	0	Catamayo	876	-3.98661	-79.35763	427
+catambica	1	Catandica	2325	-18.0575	33.17361	441
+catan	0	Catán	2496	-7.30043	-78.9332	251
+catana	1	Calana	2515	-17.94347	-70.18896	295
+catanauan	0	Catanauan	2557	13.5926	122.3215	443
+catandica	0	Catandica	2325	-18.0575	33.17361	441
+catanduva	0	Catanduva	373	-21.13778	-48.97278	508
+catanduvas	0	Catanduvas	374	-27.07056	-51.66167	402
+	0	Catanduvas	376	-25.20306	-53.15667	401
+catane	0	Catane	2753	43.92671	23.41178	100
+	1	Catania	1458	37.49223	15.07041	549
+catanele	0	Catanele	2733	44.38199	24.56145	303
+catania	0	Catania	1458	37.49223	15.07041	549
+	2	Gravina di Catania	1458	37.56085	15.06292	442
+	2	Militello in Val di Catania	1458	37.27594	14.79342	389
+	2	San Gregorio di Catania	1458	37.56764	15.1112	371
+catano	0	Cataño	2618	18.44134	-66.11822	445
+	2	Fraccionamiento Ex-Hacienda Catano	2275	17.2275	-96.81556	338
+catanuan	1	Catanauan	2557	13.5926	122.3215	443
+catanuga	1	Chattanooga	3629	35.04563	-85.30968	526
+catanyh	1	Tsentoroy	2794	43.00658	46.22235	375
+catanykh	1	Tsentoroy	2794	43.00658	46.22235	375
+catanzara	1	Catanzaro	1456	38.88247	16.60086	490
+catanzaro	0	Catanzaro	1456	38.88247	16.60086	490
+	2	Caraffa di Catanzaro	1456	38.88194	16.48675	316
+catanzaru	1	Catanzaro	1456	38.88247	16.60086	490
+catarama	0	Catarama	881	-1.57091	-79.47335	399
+cataraqui	1	Kingston	469	44.22976	-76.48098	512
+cataraqui north	0	Cataraqui North	469	44.26453	-76.55442	345
+cataraqui river east	0	Cataraqui River East	469	44.2536	-76.45769	321
+cataraqui westbrook	0	Cataraqui Westbrook	469	44.26696	-76.59806	369
+cataratas del niagara	1	Niagara Falls	469	43.10012	-79.06627	500
+catarina	0	Catarina	365	-6.13083	-39.8775	432
+	0	Catarina	1147	14.85354	-92.07682	348
+	0	Catarina	2398	11.91197	-86.07383	337
+	1	Santa Catarina Yecahuizotl	2280	19.31205	-98.96461	398
+	1	San Nicolás del Cármen	2286	21.27405	-100.55032	319
+	2	Santa Catarina	2276	25.67325	-100.45813	548
+	2	Santa Catarina	2269	19.63464	-98.92524	371	Acolman de Nezahualcóyotl
+	2	Santa Catarina	2277	18.96972	-99.14028	366
+	2	Santa Catarina	2269	19.3995	-99.49448	331
+	2	Santa Catarina	2270	17.5486	-99.17437	329
+	2	Santa Catarina	2286	21.54337	-101.06694	324	San Felipe
+	2	Santa Catarina	2283	20.77661	-100.45198	321
+	2	Santa Catarina	2286	21.14197	-100.07199	317
+	2	Santa Catarina	2268	22.04779	-100.46045	316	San Nicolás Tolentino
+	2	Santa Catarina	2273	21.10045	-98.38077	305
+	2	Santa Catarina	2294	19.28934	-102.39218	301
+	2	Santa Catarina	2268	21.65624	-99.49548	230
+catarina ayometla	2	Santa Catarina Ayometla	2282	19.19833	-98.21361	390
+catarina ayotzingo	2	Santa Catarina Ayotzingo	2269	19.20892	-98.92981	403
+catarina barahona	2	Santa Catarina Barahona	1149	14.55135	-90.78598	351
+catarina cuixtla	2	Santa Catarina Cuixtla	2275	16.30404	-96.64391	317
+catarina da serra	2	Santa Catarina da Serra	2678	39.6796	-8.68679	364
+catarina de tepehuanes	2	Santa Catarina de Tepehuanes	2292	25.33828	-105.72273	368
+catarina del monte	2	Santa Catarina del Monte	2269	19.48808	-98.77643	375
+catarina dos	1	General Andrés Figueroa	2288	20.3	-103.60728	334
+catarina ixtahuacan	2	Santa Catarina Ixtahuacán	1150	14.79797	-91.35866	417
+catarina juquila	2	Santa Catarina Juquila	2275	16.23819	-97.29161	379
+catarina loxicha	2	Santa Catarina Loxicha	2275	16.06949	-96.75472	349
+catarina mechoacan	2	Santa Catarina Mechoacán	2275	16.33512	-97.83623	365
+catarina minas	2	Santa Catarina Minas	2275	16.77924	-96.61507	324
+catarina mita	2	Santa Catarina Mita	1140	14.45131	-89.74285	403
+catarina otzolotepec	2	Santa Catarina Otzolotepec	2272	18.57705	-97.26603	306
+catarina palopo	2	Santa Catarina Palopó	1150	14.72335	-91.13428	347
+catarina pinula	2	Santa Catarina Pinula	1143	14.57047	-90.49925	491
+catarina quiane	2	Santa Catarina Quiané	2275	16.88041	-96.7405	326
+catarina roatina	2	Santa Catarina Roatina	2275	16.27917	-96.51778	323
+catarina tayata	2	Santa Catarina Tayata	2275	17.34722	-97.55824	246
+catarina tlaltempan	2	Santa Catarina Tlaltempan	2272	18.61541	-98.0808	295
+catarina tlayca	2	Ignacio Bastida (Santa Catarina Tlayca)	2277	18.94028	-99.01444	307
+catarina villanueva	2	Santa Catarina Villanueva	2272	18.99917	-97.61472	335
+catarina yecahuizotl	2	Santa Catarina Yecahuizotl	2280	19.31205	-98.96461	398
+catarinas	2	Las Catarinas	2289	23.0911	-102.61614	319
+catarino rodriguez	0	Catarino Rodríguez	2276	24.84473	-100.31905	329
+catarman	0	Catarman	2546	12.4989	124.6377	499
+	0	Catarman	2550	9.60169	123.86111	357
+	0	Catarman	2552	9.12556	124.67556	340
+	1	Caterman	2548	17.21738	120.42442	334
+catarozzo	1	Fornaci di Barga	1470	44.04899	10.47111	337
+catarpur	1	Chhatarpur	1377	24.9177	79.58871	515
+catarroja	0	Catarroja	949	39.4	-0.4	443
+catas altas	0	Catas Altas	378	-20.07472	-43.4075	374
+catas altas da noruega	0	Catas Altas da Noruega	378	-20.69	-43.4975	349
+catasaqua	1	Catasauqua	3639	40.65482	-75.47463	382
+catasauqua	0	Catasauqua	3639	40.65482	-75.47463	382
+	2	North Catasauqua	3639	40.65982	-75.47685	345
+catata	0	Catata	107	-13.39692	15.41585	100
+catata a nova	1	Catata	107	-13.39692	15.41585	100
+catata nova	1	Catata	107	-13.39692	15.41585	100
+cataua	1	Santana dos Montes	378	-20.78778	-43.69167	354
+cataviddotta	1	Caltabellotta	1458	37.57543	13.21632	352
+catawba	0	Catawba	3628	34.85292	-80.91119	313
+	2	Lake Norman of Catawba	3636	35.5868	-80.95952	371
+catawba junction	1	Catawba	3628	34.85292	-80.91119	313
+catawba view	1	Granite Falls	3636	35.79652	-81.43065	367
+catawissa	0	Catawissa	3639	40.95203	-76.45967	318
+catax	0	Çatax	195	40.72622	45.55919	351
+catayauan	0	Catayauan	2555	18.16072	121.65271	359
+catayuan	1	Catayauan	2555	18.16072	121.65271	359
+catazaja	0	Catazajá	2274	17.72436	-92.01206	347
+catbalogan	0	Catbalogan	2546	11.77528	124.88611	503
+catbalogan city	1	Catbalogan	2546	11.77528	124.88611	503
+catca	1	Ccatca	2503	-13.60507	-71.5636	274
+catcau	0	Câţcău	2762	47.2	23.78333	100
+catcaul	1	Câţcău	2762	47.2	23.78333	100
+catchingue	1	Cachingues	109	-13.07281	16.75062	100
+catchiungo	0	Catchiungo	107	-12.56598	16.22589	508
+catcliffe	0	Catcliffe	1038	53.39316	-1.36207	325
+cateasca	0	Căteasca	2761	44.76667	25.08333	357
+cateco	1	Cateco Cangola	99	-8.45986	15.82614	100
+cateco cangola	0	Cateco Cangola	99	-8.45986	15.82614	100
+cateel	0	Cateel	2556	7.79139	126.45333	382
+catelu	0	Cățelu	2764	44.40292	26.21975	339
+catelul	1	Cățelu	2764	44.40292	26.21975	339
+catelusa	1	Meseşenii de Jos	2745	47.15	22.98333	348
+catelusul	1	Meseşenii de Jos	2745	47.15	22.98333	348
+catemaco	0	Catemaco	2271	18.42131	-95.11398	444
+catembo	2	Cambundi Catembo	99	-10.07531	17.55058	424
+catemu	0	Catemu	586	-32.63333	-71.03333	412
+catena	0	Catena	1470	43.84254	11.01658	319
+	2	Aci Catena	1458	37.60614	15.14165	439
+catena di quarrata	1	Catena	1470	43.84254	11.01658	319
+catenanuova	0	Catenanuova	1458	37.56876	14.69076	365
+catende	0	Catende	360	-8.66667	-35.71667	452
+catengae	1	Catengue	112	-13.02973	13.73774	100
+catengue	0	Catengue	112	-13.02973	13.73774	100
+catenoy	0	Catenoy	1016	49.36824	2.51054	307
+caterham	0	Caterham	1038	51.2823	-0.07889	432
+caterina albanese	2	Santa Caterina Albanese	1456	39.5859	16.07039	253
+caterina dello ionio	2	Santa Caterina dello Ionio	1456	38.53324	16.52176	287
+caterina dello ionio marina	2	Santa Caterina dello Ionio Marina	1456	38.52736	16.57071	312
+caterina deste	2	Santa Caterina D'este	1462	45.19583	11.62093	337
+caterina i la ribera	2	Sant Pere – Santa Caterina i La Ribera	964	41.3845	2.18152	406
+caterina villarmosa	2	Santa Caterina Villarmosa	1458	37.59034	14.03554	374
+caterinoslavia	1	Dnipro	3588	48.46664	35.04066	599
+caterisas	1	Chatteris	1038	52.45624	0.05236	401
+caterman	0	Caterman	2548	17.21738	120.42442	334
+caters boiling spring	1	Boiling Springs	3628	33.13515	-81.43122	371	Barnwell County
+catete	0	Catete	377	-22.92542	-43.18137	435
+	0	Catete	105	-9.10567	13.68816	100
+	2	Rosário do Catete	371	-10.69611	-37.03056	397
+cateውbelayiri	1	Chateaubelair	3706	13.29069	-61.24043	287
+catfishs camp	1	Washington	3639	40.17396	-80.24617	413
+catford	0	Catford	1038	51.44491	-0.02043	465
+cathair aile	1	Crail	1039	56.26042	-2.62676	323
+cathair alastair	1	Alexandria	935	31.20176	29.91582	672
+cathair cheann tulaich	1	Kirkintilloch	1039	55.93933	-4.15262	429
+cathair chinn lis	1	Caherconlish	1328	52.59361	-8.47028	317
+cathair dun iascaigh	1	Cahir	1328	52.37694	-7.92167	356
+cathair ho chi minh	1	Ho Chi Minh City	3746	10.82302	106.62965	715
+cathair londan	1	City of London	1038	51.51279	-0.09184	391
+cathair luail	1	Carlisle	1038	54.8951	-2.9382	489
+cathair mhanach	1	Carmunnock	1039	55.79062	-4.23584	310
+cathair moluaig	1	Carluke	1039	55.73595	-3.83019	414
+cathair na hailgeire	1	Algiers	817	36.73225	3.08746	667
+cathair na mart	1	Westport	1330	53.8	-9.51667	379
+cathair nua eabhrac	1	New York City	3645	40.71427	-74.00597	694
+cathair oklahoma	1	Oklahoma City	3638	35.46756	-97.51643	583
+cathair quebec	1	Québec	470	46.81228	-71.21454	573
+cathair saidhbhin	1	Cahersiveen	1328	51.94861	-10.22222	302
+cathair salt lake	1	Salt Lake City	3658	40.76078	-111.89105	533
+cathair san mairine	1	San Marino	3188	43.93667	12.44639	395
+catharines	2	St. Catharines	469	43.17126	-79.24267	514
+catharinetown	1	Montour Falls	3645	42.3473	-76.84524	323
+catharinoburgum	1	Yekaterinburg	2825	56.85733	60.61529	617
+cathcart	0	Cathcart	3848	-32.2985	27.14362	395
+	0	Cathcart	3663	47.84788	-122.09929	339
+cathe	1	Curiúva	376	-24.0325	-50.45833	414
+cathedral	0	Cathedral	473	50.44512	-104.63124	356
+cathedral city	0	Cathedral City	3656	33.77974	-116.46529	473
+catherine	2	Sainte-Catherine	470	45.40008	-73.58248	422	Montérégie
+	2	Sainte-Catherine	470	46.31836	-72.56632	421	Mauricie
+	2	Saint Catherine	923	28.56191	33.94934	366
+	2	Sainte-Catherine	1016	50.30757	2.76404	349
+	2	Lake Catherine	3633	42.47919	-88.13342	314
+catherine de la jacques cartier	2	Sainte Catherine de la Jacques Cartier	470	46.85244	-71.62056	370
+catherine field	0	Catherine Field	155	-34.00439	150.77253	292
+catherinoslav	1	Dnipro	3588	48.46664	35.04066	599
+cathie	2	Lake Cathie	155	-31.55183	152.85465	353
+cathim	1	Caen	1023	49.18585	-0.35912	504
+cathlamah	1	Cathlamet	3663	46.20317	-123.38318	273
+cathlamet	0	Cathlamet	3663	46.20317	-123.38318	273
+catholique centrale giko	2	Eglise Catholique – Centrale GIKO	2862	-1.93653	29.8061	348
+cathrineholm	1	Katrineholm	2939	58.99587	16.20721	437
+cati	0	Catí	949	40.47156	0.02275	293
+	2	Nuestra Señora del Rosario de Caá Catí	115	-27.75215	-57.622	388
+catia de la mar	1	Catia La Mar	3730	10.60545	-67.03238	503
+catia la mar	0	Catia La Mar	3730	10.60545	-67.03238	503
+caticantus	1	Cachan	1024	48.79632	2.33661	442
+caticlan	0	Caticlan	2547	11.93337	121.95981	363
+catico	1	Katico	2554	6.76015	124.73214	360
+catictuan	1	Katidtuan	2558	7.18861	124.31528	367
+caticugan	0	Caticugan	2550	9.1	123	341
+catidtuan	1	Katidtuan	2558	7.18861	124.31528	367
+catigbian	0	Catigbian	2550	9.8501	123.9994	100
+catignano	0	Catignano	1471	42.34697	13.9519	288
+catigua	0	Catiguá	373	-21.04944	-49.05833	385
+catilluc	0	Catilluc	2496	-6.80163	-78.77897	100
+catimoግraም	1	Chattogram	248	22.3384	91.83168	659
+catina	0	Cătina	2738	45.3	26.25	343
+	0	Cătina	2762	46.85	24.18333	334
+	0	Cătina	2772	45.00984	25.78395	313
+	1	Catania	1458	37.49223	15.07041	549
+catinga	1	São Sebastião da Vargem Alegre	378	-21.07178	-42.63785	100
+catingueira	0	Catingueira	359	-7.12556	-37.60889	365
+catingueiro	1	Cristalândia do Piauí	367	-10.6511	-45.18605	387
+catino	2	Poggio Catino	1469	42.2942	12.69838	281
+catinqueiro	1	Cristalândia do Piauí	367	-10.6511	-45.18605	387
+catio	0	Catió	1184	11.2825	-15.25472	400
+catipan	1	Calipan	2272	18.29519	-97.16376	361
+catipora	1	Cotiporã	380	-28.99444	-51.69583	359
+catishtic	0	Catishtic	2274	16.78028	-92.73778	312
+catita	1	Campo Alegre de Lourdes	369	-9.51729	-43.01026	449
+cativa	0	Cativá	2485	9.36218	-79.83232	447
+catival	1	Cativá	2485	9.36218	-79.83232	447
+cativilla	1	Chaville	1024	48.80565	2.18864	427
+catkaya	0	Çatkaya	3518	41.26667	36.23472	362
+catlettsburg	0	Catlettsburg	3624	38.4048	-82.60044	326
+catlin	0	Catlin	3633	40.06504	-87.70197	330
+catllar	1	el Catllar	964	41.16667	1.31667	100
+catmandu	1	Kathmandu	2439	27.70169	85.3206	646
+catmandum	1	Kathmandu	2439	27.70169	85.3206	646
+catmon	0	Catmon	2550	10.71667	124	389
+	0	Catmon	2546	11.53516	124.43115	340
+catmondaan	0	Catmondaan	2550	10.68692	124.01494	346
+cato	0	Cato	2548	15.8362	119.9151	366
+	0	Cato	3647	44.14277	-87.8612	319
+cato bridge	1	Cato Ridge	3847	-29.73333	30.58333	371
+cato ridge	0	Cato Ridge	3847	-29.73333	30.58333	371
+catoira	0	Catoira	962	42.66748	-8.72323	355
+catola	2	San Marco la Catola	1460	41.52483	15.00594	304
+catolandia	0	Catolândia	369	-12.31806	-44.86111	354
+catole do rocha	0	Catolé do Rocha	359	-6.34389	-37.74667	449
+catolica eraclia	1	Cattolica Eraclea	1458	37.44069	13.39265	359
+catolico	2	Sos del Rey Católico	956	42.49686	-1.21514	287
+catomum	1	Caen	1023	49.18585	-0.35912	504
+caton	0	Caton	1038	54.07624	-2.71903	338
+catone	2	Monte Porzio Catone	1469	41.81585	12.71432	383
+catonou	1	Cotonou	329	6.36536	2.41833	583
+catonsville	0	Catonsville	3626	39.27205	-76.73192	462
+catoosa	0	Catoosa	3638	36.18899	-95.74582	385
+catorce	2	Real de Catorce	2268	23.68996	-100.88676	315
+catota	1	Mumbué	109	-13.89541	17.2974	100
+catowice	1	Katowice	2579	50.2597	19.02173	546
+catral	0	Catral	949	38.16061	-0.80209	379
+catriel	0	Catriel	131	-37.87552	-67.79451	418
+catrilo	0	Catriló	127	-36.40668	-63.42334	357
+catrine	0	Catrine	1039	55.50422	-4.33026	335
+catskill	0	Catskill	3645	42.21731	-73.86457	359
+catskill landing	1	Catskill	3645	42.21731	-73.86457	359
+cattaeggio	1	Cataeggio	1466	46.21447	9.63781	279
+cattagram	1	Chattogram	248	22.3384	91.83168	659
+cattaneo	2	Gualdo Cattaneo	1475	42.91228	12.55666	263
+cattanyan	1	Kittanning	3639	40.81645	-79.52199	359
+cattaro	1	Kotor	1951	42.42067	18.76825	373
+cattas altas	1	Catas Altas	378	-20.07472	-43.4075	374
+cattas altas de noruega	1	Catas Altas da Noruega	378	-20.69	-43.4975	349
+cattenom	0	Cattenom	1018	49.40627	6.24297	339
+catterall	0	Catterall	1038	53.87965	-2.76478	331
+catterick	0	Catterick	1038	54.37542	-1.63328	350
+catterick garrison	0	Catterick Garrison	1038	54.37748	-1.72232	377
+cattolica	0	Cattolica	1463	43.96182	12.73631	421
+	1	Cattolica Eraclea	1458	37.44069	13.39265	359
+cattolica eraclea	0	Cattolica Eraclea	1458	37.44069	13.39265	359
+cattolica eraclia	1	Cattolica Eraclea	1458	37.44069	13.39265	359
+cattoro	1	Kotor	1951	42.42067	18.76825	373
+catu	0	Catu	369	-12.35306	-38.37889	468
+catubig	0	Catubig	2546	12.4098	125.0548	368
+catuday	0	Catuday	2548	16.2923	119.8062	333
+catugi	1	Rio Bom	376	-23.76222	-51.41056	351
+catuile	1	Cutuile	95	-15.11873	20.99865	100
+catuipe	0	Catuípe	380	-28.25	-54.01167	394
+catuji	0	Catuji	378	-17.29944	-41.51694	385
+catule do rocha	1	Catolé do Rocha	359	-6.34389	-37.74667	449
+catumbela	0	Catumbela	112	-12.43002	13.54677	498
+catumbella	1	Catumbela	112	-12.43002	13.54677	498
+catumbo	1	Calumbo	98	-9.14692	13.41936	581
+catunda	0	Catunda	365	-4.64778	-40.20139	402
+catunele	0	Cătunele	2766	44.86442	22.90707	259
+catunele de sus	1	Cătunele	2766	44.86442	22.90707	259
+catungan	0	Catungan	2547	10.7706	122.0149	337
+catungawan	1	Catungawan Sur	2550	9.7817	124.4693	353
+catungawan sur	0	Catungawan Sur	2550	9.7817	124.4693	353
+catunu de sus	1	Dobrotinet	2733	44.47957	24.3473	307
+catunul de sus	1	Dobrotinet	2733	44.47957	24.3473	307
+caturai	0	Caturaí	381	-16.44694	-49.49389	372
+caturama	0	Caturama	369	-13.32944	-42.29056	395
+catureta	1	Monte Belo do Sul	380	-29.16317	-51.63272	341
+caturigomagus	1	Chorges	1026	44.54879	6.27727	331
+caturite	0	Caturité	359	-7.42028	-36.02722	372
+catuti	0	Catuti	378	-15.35833	-42.96278	368
+cau	1	Caruaru	360	-8.28333	-35.97611	560
+	2	Sông Cầu	3762	13.4556	109.22348	497
+	2	Hoang Cau	3739	21.01667	105.83333	427
+	2	Bến Cầu	3750	11.11051	106.17924	100
+cau dien	0	Cầu Diễn	3739	21.03929	105.76659	443
+cau giat	0	Cầu Giát	3737	19.146	105.63089	100
+cau giay	0	Cầu Giấy	3739	21.03228	105.80073	547
+cau go	0	Cầu Gồ	3758	21.47679	106.12653	100
+cau ke	0	Cầu Kè	3751	9.8724	106.05497	100
+cau lo	1	Cửa Lô	3737	18.81667	105.71667	408
+cauaillon	1	Cavaillon	1259	18.29987	-73.65455	301
+cauas	0	Căuaş	2773	47.56667	22.55	340
+cauayan	0	Cauayan	2547	9.9718	122.6249	395
+	0	Cauayan	2549	15.15149	120.67166	381
+	0	Cauayan	2555	16.93472	121.7725	100
+	1	Cawayan	2547	11.6237	122.4649	350
+	1	Cawayan	2550	9.80391	123.53236	343
+cauayan city	1	Cauayan	2555	16.93472	121.7725	100
+cauayan lakanbalen	1	Cauayan	2555	16.93472	121.7725	100
+caubul	1	Kabul	38	34.52813	69.17233	695
+cauca	1	Coca	959	41.21767	-4.52145	331
+	2	San Jacinto del Cauca	646	8.24976	-74.72079	100
+caucagua	0	Caucagua	3728	10.2831	-66.37591	450
+caucagueito	0	Caucagüito	3728	10.48666	-66.73799	472
+caucaguita	1	Caucagüito	3728	10.48666	-66.73799	472
+caucaguito	0	Caucagüito	3728	10.48666	-66.73799	472
+caucaia	0	Caucaia	365	-3.73611	-38.65306	558
+caucasia	0	Caucasia	644	7.98654	-75.19349	476
+caucaya	1	Puerto Leguízamo	657	-0.19337	-74.78189	430
+caucel	0	Caucel	2278	21.01589	-89.70682	384
+caucete	0	Caucete	122	-31.6515	-68.28216	451
+cauch	1	Cauco	544	46.33541	9.12129	164
+cauchero	0	Cauchero	2491	9.15226	-82.2645	170
+cauchies	2	Villers-en-Cauchies	1016	50.22574	3.40362	309
+cauchy	1	Cauchy-à-la-Tour	1016	50.50394	2.44606	347
+cauchy a la tour	0	Cauchy-à-la-Tour	1016	50.50394	2.44606	347
+cauco	0	Cauco	544	46.33541	9.12129	164
+caudan	0	Caudan	1022	47.80995	-3.34255	386
+caudatowa	1	Ridgefield	3641	41.28148	-73.49818	388
+cauday	0	Cauday	2496	-7.574	-78.07002	281
+caudebec	1	Caudebec-lès-Elbeuf	1023	49.28082	1.02195	400
+	1	Caudebec-en-Caux	1023	49.52577	0.72561	338
+caudebec en caux	0	Caudebec-en-Caux	1023	49.52577	0.72561	338
+caudebec les elbeuf	0	Caudebec-lès-Elbeuf	1023	49.28082	1.02195	400
+caudete	0	Caudete	951	38.70679	-0.98723	401
+caudete de las fuentes	0	Caudete de las Fuentes	949	39.55965	-1.27853	291
+caudillo	2	Alberche del Caudillo	951	39.91061	-4.92992	323
+caudina	2	San Martino Valle Caudina	1461	41.02764	14.66446	342
+caudio	2	Tocco Caudio	1461	41.12587	14.63422	284
+caudium	1	Montesarchio	1461	41.06227	14.64096	402
+caudle	1	Guin	3617	33.96566	-87.91475	337
+caudry	0	Caudry	1016	50.1249	3.41186	414
+cauffry	0	Cauffry	1016	49.31978	2.44581	336
+caughnawaga	1	Fonda	3645	42.95452	-74.37652	289
+cauit	1	Kauit	2550	11.186	123.9459	376
+caujul	0	Caujul	2507	-10.80528	-76.97889	263
+caula	1	Santiago Cuaula	2282	19.60136	-98.64941	342
+cauldstream	1	Coldstream	1039	55.65111	-2.25295	327
+cauletum	1	Cholet	1021	47.05893	-0.87974	473
+caulfeild	0	Caulfeild	467	49.35	-123.25	328
+caulfield	0	Caulfield	156	-37.88251	145.02288	376
+caulfield east	0	Caulfield East	156	-37.88121	145.04208	290
+caulfield north	0	Caulfield North	156	-37.8739	145.02485	393
+caulfield south	0	Caulfield South	156	-37.89562	145.02597	409
+cauli buceag	1	Lunca	2750	44.73288	28.77495	315
+caulille	1	Kaulille	255	51.18763	5.52372	366
+caulker	2	Caye Caulker	465	17.73659	-88.02761	344
+caulnes	0	Caulnes	1022	48.28893	-2.15444	337
+caulonia	0	Caulonia	1456	38.38171	16.40951	313
+caulonia marina	0	Caulonia Marina	1456	38.34679	16.46353	342
+caumont	0	Caumont	1023	49.36642	0.89591	302
+	1	Caumont-sur-Durance	1026	43.89356	4.94745	365
+	1	Caumont-l'Éventé	1023	49.09017	-0.80501	313
+caumont de durenca	1	Caumont-sur-Durance	1026	43.89356	4.94745	365
+caumont levente	0	Caumont-l'Éventé	1023	49.09017	-0.80501	313
+caumont sur durance	0	Caumont-sur-Durance	1026	43.89356	4.94745	365
+caunas	1	Kaunas	1805	54.90156	23.90909	546
+caunas de menerbes	1	Caunes-Minervois	1027	43.32771	2.52679	320
+caunde	1	Andulo	109	-11.48676	16.69663	470
+caunes	1	Caunes-Minervois	1027	43.32771	2.52679	320
+caunes minervois	0	Caunes-Minervois	1027	43.32771	2.52679	320
+caungo	1	Mucope	106	-16.38632	14.88779	100
+caungula	0	Caungula	94	-8.4223	18.63557	100
+caunpur	1	Jaunpur	1366	25.75356	82.68689	523
+cauquenes	0	Cauquenes	585	-35.9671	-72.32248	459
+cauri	0	Cauri	2497	-10.14167	-76.62472	100
+	2	San Miguel de Cauri	2497	-10.13818	-76.62288	373
+caurio de guadalupe	0	Caurio de Guadalupe	2294	19.92401	-101.86084	328
+cauro	0	Cauro	1017	41.91756	8.9148	305
+causani novi	1	Căuşeni	1916	46.63738	29.41087	434
+causanii noui	1	Căuşeni	1916	46.63738	29.41087	434
+causapscal	0	Causapscal	470	48.36401	-67.23255	333
+causeni	0	Căuşeni	1916	46.63738	29.41087	434
+causevo	1	Tsenovo	286	43.53588	25.65764	335
+causeway	1	Nawerewere Village	1638	1.36362	173.13935	325
+causeway bay	0	Causeway Bay	1209	22.28189	114.18515	411
+causeys chapel	1	Austell	3632	33.81261	-84.63438	385
+causi	1	Cauri	2497	-10.14167	-76.62472	100
+causip	0	Causip	2559	13.5159	123.2834	331
+causkioj	1	Tsenovo	286	43.53588	25.65764	335
+causovo	1	Tsenovo	286	43.53588	25.65764	335
+caussade	0	Caussade	1027	44.16125	1.53691	380
+causwagan	0	Causwagan	2561	8.4475	125.84028	335
+	1	Kauswagan	2552	8.19167	124.08472	384	Province of Lanao del Norte
+cautamayec	1	Cantamayec	2278	20.47008	-89.08144	323
+cautano	0	Cautano	1461	41.15009	14.64425	319
+cautares	1	Cauterets	1027	42.8892	-0.11412	304
+cauterets	0	Cauterets	1027	42.8892	-0.11412	304
+cautiseni burchi	1	Poiana	2749	46.69819	27.01765	320
+cautiseni razesi	1	Poiana	2749	46.69819	27.01765	320
+cauto	2	Río Cauto	682	20.55981	-76.91665	438
+cauto cristo	0	Cauto Cristo	682	20.55711	-76.47273	433
+cauto del cristo	1	Cauto Cristo	682	20.55711	-76.47273	433
+cauto el cristo	1	Cauto Cristo	682	20.55711	-76.47273	433
+cauvicon	1	Calvisson	1027	43.78696	4.19626	359
+cauvigny	0	Cauvigny	1016	49.3018	2.24844	310
+cauville sur mer	0	Cauville-sur-Mer	1023	49.6	0.13333	314
+caux	0	Caux	1027	43.50754	3.3675	335
+	0	Caux	549	46.43241	6.93855	330
+	2	Saint-Valery-en-Caux	1023	49.86667	0.73333	370
+	2	Caudebec-en-Caux	1023	49.52577	0.72561	338
+	2	Fauville-en-Caux	1023	49.65257	0.59197	332
+	2	Bacqueville-en-Caux	1023	49.78761	0.99927	326
+	2	Bretteville-du-Grand-Caux	1023	49.66667	0.4	311
+	2	Ourville-en-Caux	1023	49.72854	0.6046	303
+caux sur montreux	1	Caux	549	46.43241	6.93855	330
+cauyan	1	Cauayan	2555	16.93472	121.7725	100
+cav	1	Cazombo	96	-11.89914	22.90216	453
+cava	1	Cava Dè Tirreni	1461	40.69954	14.70773	473
+	2	Val di Cava	1470	43.63832	10.64896	306
+cava cuculera nobile	0	Cava-Cuculera Nobile	1456	38.89383	16.62226	351
+cava daliga	0	Cava d'Aliga	1458	36.72964	14.69031	322
+cava de tirreni	0	Cava Dè Tirreni	1461	40.69954	14.70773	473
+cava dei tirreni	1	Cava Dè Tirreni	1461	40.69954	14.70773	473
+cava detirreni	1	Cava Dè Tirreni	1461	40.69954	14.70773	473
+cava manara	0	Cava Manara	1466	45.14014	9.10774	355
+cavaclar	1	Plopeni	2760	43.95089	28.19452	310
+cavacurta	0	Cavacurta	1466	45.18977	9.74186	290
+cavadinesti	0	Cavadineşti	2770	46.06667	28.01694	355
+cavaglia	0	Cavaglià	1467	45.40602	8.09163	344
+cavaglietto	0	Cavaglietto	1467	45.60217	8.50213	252
+cavaglio dagogna	0	Cavaglio D'Agogna	1467	45.61317	8.48613	311
+cavaglio spoccia	0	Cavaglio-Spoccia	1467	46.07108	8.63072	250
+cavagnolo	0	Cavagnolo	1467	45.15175	8.04903	336
+cavaia	1	Kavajë	80	41.18556	19.55694	448
+cavaignac	1	Abou el Hassan	831	36.41657	1.19616	438
+cavaillon	0	Cavaillon	1026	43.83125	5.03586	443
+	0	Cavaillon	1259	18.29987	-73.65455	301
+cavailon	1	Cavaillon	1259	18.29987	-73.65455	301
+cavaion veronese	1	Cavajon Veronese	1462	45.54009	10.77048	355
+cavairac	1	Caveirac	1027	43.82437	4.26664	355
+cavaja	1	Kavajë	80	41.18556	19.55694	448
+	1	Cavaglià	1467	45.40602	8.09163	344
+cavajon veronese	0	Cavajon Veronese	1462	45.54009	10.77048	355
+cavala	1	Kavála	1134	40.93959	24.40687	473
+cavalaira	1	Cavalaire-sur-Mer	1026	43.17261	6.52959	375
+cavalaira de mar	1	Cavalaire-sur-Mer	1026	43.17261	6.52959	375
+cavalaire	1	Cavalaire-sur-Mer	1026	43.17261	6.52959	375
+cavalaire sur mer	0	Cavalaire-sur-Mer	1026	43.17261	6.52959	375
+cavalasca	1	Cavallasca	1466	45.80958	9.03284	346
+cavalcante	0	Cavalcante	381	-13.7975	-47.45833	398
+cavalcanti	1	Cavalcante	381	-13.7975	-47.45833	398
+cavalcaselle	0	Cavalcaselle	1462	45.43695	10.72652	341
+cavaleiros	2	Macedo de Cavaleiros	2676	41.53816	-6.9611	382
+cavalerie	1	La Cavalerie	1027	44.00961	3.1584	302
+cavalese	0	Cavalese	1468	46.29048	11.45862	349
+cavalhon	1	Cavaillon	1026	43.83125	5.03586	443
+cavalier	0	Cavalier	3650	48.79388	-97.62231	310
+cavalieri	2	San Polo dei Cavalieri	1469	42.01037	12.83989	329
+cavalla	1	Kavála	1134	40.93959	24.40687	473
+cavallasca	0	Cavallasca	1466	45.80958	9.03284	346
+cavallerleone	0	Cavallerleone	1467	44.74014	7.66393	269
+cavallermaggiore	0	Cavallermaggiore	1467	44.70639	7.68693	362
+cavallina	0	Cavallina	1470	43.98353	11.23147	324
+cavallino	0	Cavallino	1460	40.3102	18.20221	390
+	0	Cavallino	1462	45.47456	12.54855	346
+cavallinu	1	Cavallino	1460	40.3102	18.20221	390
+cavallirio	0	Cavallirio	1467	45.66227	8.39694	305
+cavally	2	Téapleu-Cavally	565	7.25978	-8.07124	304
+cavalos	2	Riacho dos Cavalos	359	-6.43778	-37.65111	393
+cavan	0	Cavan	1327	53.99083	-7.36056	407
+	0	Cavan	1022	48.67216	-3.34616	308
+cavana	1	Chavagne	1022	48.05366	-1.7877	353
+cavanagh	0	Cavanagh	128	-33.47763	-62.3391	306
+cavannodum	1	Chavanod	1020	45.89005	6.03928	335
+cavaran	1	Constantin Daicoviciu	2735	45.55	22.15	346
+cavareno	0	Cavareno	1468	46.4078	11.13934	302
+cavargna	0	Cavargna	1466	46.09068	9.11205	238
+	2	San Bartolomeo Val Cavargna	1466	46.08349	9.14913	298
+	2	San Nazzaro Val Cavargna	1466	46.08939	9.12743	247
+cavaria con premezzo	0	Cavaria Con Premezzo	1466	45.69247	8.80299	375
+cavarna	1	Kavarna	293	43.43601	28.33953	405
+cavarzere	0	Cavarzere	1462	45.13518	12.08453	395
+cavas	1	Caraz	2494	-9.04849	-77.81005	404
+cavaso del tomba	0	Cavaso del Tomba	1462	45.86071	11.8984	343
+cavasso	1	Cavasso Nuovo	1464	46.19441	12.77193	312
+cavasso nuovo	0	Cavasso Nuovo	1464	46.19441	12.77193	312
+cavati	2	Dom Cavati	378	-19.37389	-42.10639	369
+cavatore	0	Cavatore	1467	44.63099	8.45276	183
+cavayan	1	Caoayan	2548	17.56194	120.3975	353
+cavazos	1	Los Cavazos	2267	26.14743	-98.34611	334
+	2	Fort Cavazos	3618	31.13489	-97.77561	447
+cavazuccherina	1	Iesolo	1462	45.53311	12.64475	390
+cavazzo	1	Cavazzo Carnico	1464	46.36793	13.04075	285
+cavazzo carnico	0	Cavazzo Carnico	1464	46.36793	13.04075	285
+cavazzona	0	Cavazzona	1463	44.57326	11.11903	319
+cavcavcal	1	Jawhar	3220	2.78087	45.50048	467
+cavdarhisar	0	Çavdarhisar	3480	39.19344	29.61915	100
+cavdir	0	Çavdır	3450	36.36606	29.35187	358
+	0	Çavdır	3473	37.155	29.69389	100
+cave	0	Cave	1469	41.81682	12.94055	391
+	2	Bee Cave	3618	30.30854	-97.94501	380
+	2	South Cave	1038	53.76987	-0.60107	359
+	2	Weyers Cave	3619	38.28846	-78.91308	339
+	2	Horse Cave	3624	37.1795	-85.90692	337
+	2	North Cave	1038	53.78012	-0.64965	313
+	2	Rocca di Cave	1469	41.84589	12.94509	232
+	2	Aurisina Cave	1464	45.75398	13.65931	100
+cave city	0	Cave City	3624	37.13672	-85.95692	338
+	0	Cave City	3630	35.94174	-91.54847	327
+cave creek	0	Cave Creek	3655	33.83333	-111.95083	373
+cave junction	0	Cave Junction	3665	42.16289	-123.64812	329
+cave spring	0	Cave Spring	3619	37.22764	-80.01282	440
+	0	Cave Spring	3632	34.1076	-85.33634	307
+	1	Cave Springs	3630	36.26341	-94.23187	349
+cave spring mill	1	Cave Springs	3630	36.26341	-94.23187	349
+cave springs	0	Cave Springs	3630	36.26341	-94.23187	349
+	1	Cave Spring	3632	34.1076	-85.33634	307
+cave theas	1	South Cave	1038	53.76987	-0.60107	359
+cave town	1	Cavetown	3626	39.64426	-77.58582	317
+cave valley	1	Cool	3656	38.88722	-121.01472	361
+cavecreek	1	Cave Creek	3655	33.83333	-111.95083	373
+cavedago	0	Cavedago	1468	46.18486	11.03277	259
+cavedine	0	Cavedine	1468	45.9952	10.97358	298
+caveirac	0	Caveirac	1027	43.82437	4.26664	355
+caveloesim	1	Cavelossim	1374	15.17255	73.94194	408
+cavelossim	0	Cavelossim	1374	15.17255	73.94194	408
+cavenago dadda	0	Cavenago d'Adda	1466	45.28253	9.59872	323
+cavenago di brianza	0	Cavenago di Brianza	1466	45.58297	9.41261	384
+cavenzano	2	Campolongo al Torre-Cavenzano	1464	45.86306	13.38944	289
+cavernago	0	Cavernago	1466	45.62528	9.76556	337
+caversham	0	Caversham	151	-31.88333	115.96667	342
+	0	Caversham	2452	-45.88838	170.4701	305
+cavertitz	0	Cavertitz	745	51.38333	13.13333	341
+caves	2	Batu Caves	2302	3.238	101.682	540
+caves beach	0	Caves Beach	155	-33.10637	151.64402	330
+caves city	1	Cave Junction	3665	42.16289	-123.64812	329
+caves junction	1	Cave Junction	3665	42.16289	-123.64812	329
+cavespring	1	Cave Spring	3619	37.22764	-80.01282	440
+	1	Cave Spring	3632	34.1076	-85.33634	307
+cavetown	0	Cavetown	3626	39.64426	-77.58582	317
+cavezzo	0	Cavezzo	1463	44.835	11.0289	374
+cavib deh	1	Chū’ebdeh-ye Yek	1417	30.2035	48.5538	390
+cavignac	0	Cavignac	1015	45.10062	-0.38967	312
+cavilongo	2	Capunda Cavilongo	111	-14.96667	13.98333	100
+cavino	0	Cavino	1462	45.51709	11.88466	323
+cavinti	0	Cavinti	2557	14.24482	121.50797	399
+cavite	0	Cavite	2549	15.67785	120.76978	338
+	1	Cavite City	2557	14.48369	120.89878	506
+cavite city	0	Cavite City	2557	14.48369	120.89878	506
+cavite lakanbalen	1	Cavite City	2557	14.48369	120.89878	506
+caviuna	1	Rolândia	376	-23.30972	-51.36917	488
+cavizzana	0	Cavizzana	1468	46.36721	10.95817	241
+cavkisi	1	Ts’avk’isi	1059	41.66786	44.743	304
+cavle	0	Čavle	1252	45.35194	14.48389	311
+cavlimor	1	Cavallermaggiore	1467	44.70639	7.68693	362
+cavnic	0	Cavnic	2771	47.64819	23.82211	371
+cavolano schiavoi	0	Cavolano-Schiavoi	1464	45.93333	12.5	312
+cavoni ginestreto	0	Cavoni-Ginestreto	1456	39.45212	16.26267	320
+cavoretto	0	Cavoretto	1467	45.03144	7.6921	293
+cavoti	2	San Marco dei Cavoti	1461	41.30881	14.87924	331
+cavour	0	Cavour	1467	44.79286	7.37438	347
+	2	Sogliano Cavour	1460	40.14827	18.19741	358
+	2	Grinzane Cavour	1467	44.65334	7.99504	326
+	2	Crispi Cavour	1462	45.5819	11.50113	305
+cavriago	0	Cavriago	1463	44.69457	10.52591	395
+cavriana	0	Cavriana	1466	45.34766	10.59598	338
+cavriglia	1	Cavriglia-Monastero	1470	43.52025	11.48693	334
+cavriglia monastero	0	Cavriglia-Monastero	1470	43.52025	11.48693	334
+cavtat	0	Cavtat	1239	42.58111	18.21806	334
+cavunda	1	Cavunga	97	-8.9233	14.65251	100
+cavunga	0	Cavunga	97	-8.9233	14.65251	100
+cavunga capacaca	1	Cavunga	97	-8.9233	14.65251	100
+cavungo	1	Nana Candundo	96	-11.5158	23.01579	100
+cavuoti	2	San Leucio del Sannio-Cavuoti	1461	41.07442	14.75744	321
+cavus	0	Çavuş	3458	37.60963	31.93135	100
+	1	Çavuşköy	3450	36.33194	30.43139	342
+cavusai	1	Chausy	458	53.80737	30.96584	399
+cavuskoey	0	Çavuşköy	3450	36.33194	30.43139	342
+cavuskoy	0	Çavuşköy	3450	36.33194	30.43139	342
+cavuslar	1	Dörtdivan	3513	40.72052	32.06314	356
+cavuslu	0	Çavuşlu	3465	37.50018	41.25108	393
+cavusy	1	Chausy	458	53.80737	30.96584	399
+caw	1	Campos dos Goytacazes	377	-21.75227	-41.33044	568
+cawayan	0	Cawayan	2557	13.3672	122.5094	374
+	0	Cawayan	2547	11.6237	122.4649	350
+	0	Cawayan	2553	12.6557	121.5456	346
+	0	Cawayan	2550	9.80391	123.53236	343
+cawayan bugtang	1	Cawayan Bugtong	2549	15.63362	120.77695	356
+cawayan bugtong	0	Cawayan Bugtong	2549	15.63362	120.77695	356
+cawayang bugtong	1	Cawayan Bugtong	2549	15.63362	120.77695	356
+caweambah	1	Tea Gardens	155	-32.66351	152.15404	345
+cawit norte	1	Kauit	2550	11.186	123.9459	376
+cawkae	1	Tsowkêy	39	34.69246	70.92688	100
+cawkay	1	Tsowkêy	39	34.69246	70.92688	100
+cawkis	1	Ts’avk’isi	1059	41.66786	44.743	304
+cawnay	1	Chowṉêy	37	33.38278	66.27233	100
+cawnpore	1	Kanpur	1366	26.46523	80.34975	645
+cawnporne	1	Kanpur	1366	26.46523	80.34975	645
+cawood	0	Cawood	1038	53.83303	-1.12962	315
+cawston	0	Cawston	1038	52.76667	1.16667	307
+	0	Cawston	467	49.18254	-119.75965	302
+cawthons cowpen	1	Dothan	3617	31.22323	-85.39049	484
+cawthorne	0	Cawthorne	1038	53.56687	-1.57259	296
+cax	1	Carlisle	1038	54.8951	-2.9382	489
+caxamarca	1	Cajamarca	2496	-7.16378	-78.50027	530
+caxambu	0	Caxambu	378	-21.97722	-44.9325	432
+	1	Caxambu do Sul	374	-27.16027	-52.88094	367
+caxambu do sul	0	Caxambu do Sul	374	-27.16027	-52.88094	367
+caxapa	0	Caxapa	2271	18.43098	-96.77588	328
+caxh	1	Cash	2274	16.26426	-92.09775	316
+caxhuacan	0	Caxhuacán	2272	20.06359	-97.60688	353
+caxias	0	Caxias	362	-4.85889	-43.35611	521
+	0	Caxias	2672	38.70314	-9.27666	396
+	1	Duque de Caxias	377	-22.78556	-43.31167	594
+	1	Caxias do Sul	380	-29.16806	-51.17944	568
+caxias das aldeias altas	1	Caxias	362	-4.85889	-43.35611	521
+caxias do sul	0	Caxias do Sul	380	-29.16806	-51.17944	568
+caxicane	0	Caxicane	98	-9.22098	13.72536	100
+caxinga	0	Caxinga	99	-9.5437	17.02021	100
+caxingo	0	Caxingó	367	-3.4175	-41.89611	374
+caxipoque	1	Cangumbe	96	-11.95662	19.20339	100
+caxitepec	0	Caxitepec	2270	17.29449	-98.96741	305
+caxito	0	Caxito	98	-8.57848	13.66425	474
+caxius do sul	1	Caxias do Sul	380	-29.16806	-51.17944	568
+caxkaber	1	Tsaghkaber	92	40.79849	44.10144	310
+caxkahovit	1	Tsaghkahovit	90	40.63883	44.22252	335
+caxkalanj	1	Tsaghkalanj	87	40.20007	44.23053	313
+caxker yurt	1	Staryye Atagi	2794	43.12028	45.74056	401
+caxkunq	1	Tsaghkunk	87	40.18048	44.27228	317
+caxtlahuaca	2	Santa Rosa Caxtlahuaca	2275	17.30306	-98.01694	302
+caxton	2	Saint-Élie-de-Caxton	470	46.48336	-72.96584	329
+caxuxi	0	Caxuxi	2273	20.30212	-98.99366	344
+cay	0	Çay	3457	38.59167	31.02861	453
+	0	Çay	3451	39.2299	42.86658	327
+	1	Cayenne	1062	4.9381	-52.33455	509
+	2	Tega Cay	3628	35.02431	-81.02785	398
+	2	Ấp Ngã Cây	3753	9.61667	105.48333	336
+	2	Treasure Cay	406	26.67691	-77.28581	308
+	2	Grand Cay	416	27.21983	-78.32771	259
+	2	Mỏ Cày	3751	10.13312	106.33519	100
+	2	Mangrove Cay	396	24.26035	-77.66287	100
+cay duong	1	Phụng Hiệp	3753	9.77972	105.7338	100
+cay koeyue	1	Çey	3449	37.2621	44.04086	411
+cay koyu	1	Çey	3449	37.2621	44.04086	411
+caya	2	La Caya	809	19.69981	-71.12084	301
+cayaco	1	El Cayaco	2270	17.04688	-100.26734	310
+cayagzi	0	Çayağzı	3503	41.22436	29.21824	346
+cayambe	0	Cayambe	878	0.04103	-78.14636	442
+cayang	0	Cayang	2550	11.06667	123.98333	380
+cayanga	0	Cayanga	2548	16.11508	120.39875	334
+cayanguan	0	Cayanguan	2547	11.689	122.2909	332
+cayangwan	1	Cayanguan	2547	11.689	122.2909	332
+cayar	1	Kayar	3200	14.91893	-17.11978	437
+cayara	0	Cayara	2511	-13.79555	-73.99068	297
+cayarani	0	Cayarani	2505	-14.67222	-72.02194	267
+cayarasi	0	Çayarası	3527	40.05233	42.77604	317
+caybagi	0	Çaybağı	3489	38.69401	39.62022	100
+	0	Çaybağı	3471	38.82855	39.61057	100
+caybasi	0	Çaybaşı	3511	41.01711	37.09796	100
+	1	Çayeli	3528	41.08609	40.72213	439
+cayce	0	Cayce	3628	33.96571	-81.07398	413
+cayces siding	1	Cayce	3628	33.96571	-81.07398	413
+cayces tavern	1	Cayce	3628	33.96571	-81.07398	413
+caycuma	0	Çaycuma	3504	41.42639	32.07556	434
+caye caulker	0	Caye Caulker	465	17.73659	-88.02761	344
+cayeli	0	Çayeli	3528	41.08609	40.72213	439
+cayena	1	Cayenne	1062	4.9381	-52.33455	509
+cayene	1	Cayenne	1062	4.9381	-52.33455	509
+cayenne	0	Cayenne	1062	4.9381	-52.33455	509
+cayes	1	Les Cayes	1259	18.19199	-73.74948	510
+cayes de jacmel	1	Cayes-Jacmel	1262	18.2311	-72.39545	321
+cayes jacmel	0	Cayes-Jacmel	1262	18.2311	-72.39545	321
+cayetano	1	San Cayetano	2295	21.44931	-104.81479	364
+	1	San Cayetano	2286	20.60344	-100.82071	302
+	2	San Cayetano	2274	16.96119	-92.76016	327
+	2	San Cayetano	655	7.87707	-72.6243	316
+	2	Oriente 2da. Sección (San Cayetano)	2281	18.18667	-93.22944	308
+	2	San Cayetano	114	-38.34677	-59.60938	100
+	2	San Cayetano	641	5.3359	-74.02659	100
+cayetano bermosen	1	Cayetano Germosén	792	19.34413	-70.48342	340
+cayetano germosen	0	Cayetano Germosén	792	19.34413	-70.48342	340
+cayeux	1	Cayeux-sur-Mer	1016	50.182	1.494	345
+cayeux sur mer	0	Cayeux-sur-Mer	1016	50.182	1.494	345
+cayey	0	Cayey	2619	18.11191	-66.166	427
+cayey de muesas	1	Cayey	2619	18.11191	-66.166	427
+cayhagan	0	Cayhagan	2547	9.6783	122.4335	353
+cayhuayna	0	Cayhuayna	2497	-9.95851	-76.24853	100
+cayiralan	0	Çayıralan	3463	39.30278	35.64389	417
+cayirbasi	0	Çayırbaşı	3503	41.15106	29.64884	306
+cayirdere	0	Çayırdere	3459	38.21949	39.57436	301
+cayirhan	0	Çayırhan	3478	40.09806	31.67319	391
+cayirkent	0	Çayırkent	3518	41.17128	36.32883	100
+cayirli	0	Çayırlı	3494	39.80775	40.028	100
+cayirliahmetciler	1	Yığılca	3510	40.95983	31.44355	100
+cayirova	0	Çayırova	3506	40.83444	29.4	100
+cayirse	1	Çayıralan	3463	39.30278	35.64389	417
+cayirseyhi	1	Çayıralan	3463	39.30278	35.64389	417
+cayiyaፉም	1	Chaiyaphum	3377	15.81047	102.02881	477
+caykanari	1	Chaikenary	196	41.4944	48.66694	317
+caykara	0	Çaykara	3508	40.74267	40.23175	416
+caykoey	0	Çayköy	3450	36.34172	29.38745	318
+caykoy	0	Çayköy	3450	36.34172	29.38745	318
+caylar	0	Çaylar	3487	39.26731	41.28344	100
+caylarbasi	0	Çaylarbaşı	3486	37.7001	39.00965	100
+cayli	0	Çaylı	3454	38.1533	28.14406	326
+caylloma	0	Caylloma	2505	-15.18887	-71.7729	100
+caylus	0	Caylus	1027	44.23646	1.77105	319
+cayma	0	Cayma	2505	-16.38305	-71.55086	100
+cayman	2	Little Cayman	1695	19.66114	-80.10984	100
+cayman palms	0	Cayman Palms	1693	19.27759	-81.2699	396
+cayna	0	Cayna	2497	-10.27233	-76.38863	299
+caynarachi	2	Pongo de Caynarachi	2495	-6.33056	-76.28432	100
+cayo	1	San Ignacio	463	17.1588	-89.0696	433
+	1	Benque Viejo el Carmen	463	17.075	-89.13917	386
+	1	Puerto de Cayo	884	-1.34858	-80.73908	100
+cayo corker	1	Caye Caulker	465	17.73659	-88.02761	344
+cayo de huesos	1	Key West	3621	24.55524	-81.78163	441
+cayo hueso	1	Key West	3621	24.55524	-81.78163	441
+cayo huesso	1	Key West	3621	24.55524	-81.78163	441
+cayo largo	1	Key Largo	3621	25.08652	-80.44728	402
+cayo mambi	0	Cayo Mambí	689	20.66358	-75.26858	100
+cayo manbi	1	Cayo Mambí	689	20.66358	-75.26858	100
+cayo town	1	San Ignacio	463	17.1588	-89.0696	433
+cayoenue	0	Cayönü	3462	38.13552	41.50315	308
+cayon	0	Cayon	1655	17.35	-62.73333	290
+	2	Santa María de Cayón	957	43.30849	-3.8368	383
+cayon village	1	Cayon	1655	17.35	-62.73333	290
+cayonu	0	Cayönü	3462	38.13552	41.50315	308
+cayoosh flat	1	Lillooet	467	50.6856	-121.942	337
+cayos	2	San Juan de los Cayos	3716	11.17203	-68.4128	100
+caypa	1	Santa Clara Pueblo	3657	35.96558	-106.08863	301
+caypur	1	Jaipur	1375	26.91962	75.78781	648
+cayr deeth	1	Cardiff	1037	51.48	-3.18	557
+cayra	1	Kürtün	3520	40.69516	39.09468	358
+cayran	0	Cayrán	2497	-9.98074	-76.28404	273
+cayru	1	Cairu	369	-13.48694	-39.04389	425
+cays settlement	2	Five Cays Settlement	3283	21.75711	-72.26772	356
+caysyan	1	San Francisco	2549	15.35566	120.84001	429	Province of Nueva Ecija
+caythorpe	0	Caythorpe	1038	53.01667	-0.6	314
+cayton	1	Cayon	1655	17.35	-62.73333	290
+cayua	1	Caiuá	373	-21.83167	-51.99833	374
+cayuco	0	Cayuco	2620	18.29106	-66.73934	311
+cayucos	0	Cayucos	3656	35.44275	-120.89213	342
+cayuela	0	Cayuela	959	42.27223	-3.81895	214
+cayuga	0	Cayuga	3622	39.94865	-87.45974	305
+cayuga city	1	Ithaca	3645	42.44063	-76.49661	449
+cayuga heights	0	Cayuga Heights	3645	42.4601	-76.48776	358
+cayugnan	1	Cayungnan	2548	16.1332	119.8375	332
+cayungan	1	Cayungnan	2548	16.1332	119.8375	332
+cayungnan	0	Cayungnan	2548	16.1332	119.8375	332
+cayyazi	0	Çayyazı	3450	36.80591	31.45898	327
+cayyolu	0	Çayyolu	3478	39.8808	32.70954	353
+caz	1	Cobar	155	-31.49666	145.83439	362
+caza	1	Kazan	2811	55.78874	49.12214	609
+	2	Coto De Caza	3656	33.60419	-117.58699	417
+cazachi	1	Cazaci	2747	44.80152	25.55405	319
+cazaci	0	Cazaci	2747	44.80152	25.55405	319
+	1	Starokozache	3591	46.33583	29.98876	371
+cazacii vechi	1	Starokozache	3591	46.33583	29.98876	371
+cazaclia	0	Cazaclia	1910	46.00729	28.66272	365
+cazadero	1	El Cazadero	2283	20.30082	-99.8715	353
+	1	El Cazadero	2289	23.67325	-103.12259	308
+cazadores	1	El Cazadero	2289	23.67325	-103.12259	308
+cazage	0	Cazage	93	-11.06715	20.70148	368
+cazahuatl	1	Cuazáhuatl	2273	21.01624	-98.88643	302
+cazahuatlan	1	Casahuatlán	2277	18.57307	-99.38958	323
+cazaje	1	Cazage	93	-11.06715	20.70148	368
+cazaji	1	Cazage	93	-11.06715	20.70148	368
+cazalegas	0	Cazalegas	951	40.00958	-4.67606	317
+cazalilla	0	Cazalilla	947	37.98389	-3.88295	292
+cazalla	0	Cazalla	950	37.649	-1.66848	336
+	1	Cazalla de la Sierra	947	37.93333	-5.75	100
+	2	La Puebla de Cazalla	947	37.22155	-5.31153	404
+cazalla de la sierra	0	Cazalla de la Sierra	947	37.93333	-5.75	100
+cazanesti	0	Căzăneşti	2768	44.61667	27.01667	356
+	0	Căzăneşti	2763	44.72333	22.89056	344
+cazas	1	Cazis	544	46.7194	9.43271	322
+cazasu	0	Cazasu	2752	45.27172	27.89011	343
+cazasul	1	Cazasu	2752	45.27172	27.89011	343
+cazaubon	0	Cazaubon	1027	43.93475	-0.07209	321
+cazemba	1	Cazombo	97	-8.73204	15.37124	453
+cazenga	0	Cazenga	100	-8.83796	13.28399	560
+cazenovia	0	Cazenovia	3645	42.93007	-75.85269	346
+cazeres	0	Cazères	1027	43.20718	1.08578	358
+	1	Cazères-sur-l'Adour	1015	43.76088	-0.31702	306
+cazeres sur ladour	0	Cazères-sur-l'Adour	1015	43.76088	-0.31702	306
+cazes mondenard	0	Cazes-Mondenard	1027	44.22726	1.2018	312
+cazilhac	0	Cazilhac	1027	43.18365	2.36241	319	Aude
+	0	Cazilhac	1027	43.92379	3.70145	310	Hérault
+cazin	0	Cazin	234	44.96694	15.94306	434
+cazinas	1	Cazin	234	44.96694	15.94306	434
+cazis	0	Cazis	544	46.7194	9.43271	322
+cazma	0	Čazma	1240	45.74818	16.6139	339
+cazombo	0	Cazombo	96	-11.89914	22.90216	453
+	0	Cazombo	97	-8.73204	15.37124	453
+cazones	1	Cazones de Herrera	2271	20.70423	-97.30994	363
+	2	Barra de Cazones	2271	20.7227	-97.20252	305
+cazones de herrera	0	Cazones de Herrera	2271	20.70423	-97.30994	363
+cazorla	0	Cazorla	947	37.91495	-3.00342	391
+cazouls	1	Cazouls-lès-Béziers	1027	43.39236	3.10114	359
+cazouls les beziers	0	Cazouls-lès-Béziers	1027	43.39236	3.10114	359
+cazuangongo	0	Cazuangongo	98	-8.19239	14.47169	347
+cazurra	0	Cazurra	959	41.41583	-5.70454	199
+cazzago brabbia	0	Cazzago Brabbia	1466	45.79588	8.73483	289
+cazzago ex polo	0	Cazzago-Ex Polo	1462	45.44159	12.07406	363
+cazzago san martino	1	Cazzago San Martino-Calino	1466	45.58434	10.02328	364
+cazzago san martino calino	0	Cazzago San Martino-Calino	1466	45.58434	10.02328	364
+cazzano di tramigna	0	Cazzano di Tramigna	1462	45.47309	11.20289	294
+cazzano santandrea	0	Cazzano Sant'Andrea	1466	45.81118	9.88493	319
+cbb	1	Cochabamba	351	-17.38195	-66.15995	592
+cbe	1	Campo Belo	373	-23.62808	-46.66791	455
+	1	Cumberland	3626	39.65287	-78.76252	430
+cbf	1	Council Bluffs	3648	41.26194	-95.86083	480
+cbg	1	Cambridge	1038	52.2	0.11667	516
+cbh	1	Béchar	868	31.61667	-2.21667	522
+cbk	1	Colby	3623	39.39584	-101.05238	373
+cbl	1	Ciudad Bolívar	3723	8.12366	-63.54694	562
+cbn	1	Cirebon	1297	-6.7063	108.557	554
+cbo	1	Cotabato	2558	7.22361	124.24639	558
+cbp	1	Coimbra	2688	40.20686	-8.41996	515
+cbq	1	Calabar	2376	4.95893	8.32695	573

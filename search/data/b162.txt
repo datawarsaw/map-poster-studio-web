@@ -1,0 +1,1291 @@
+#9b12d0181f73
+kampung cerang ruku	1	Cherang Ruku	2308	5.87062	102.49479	417
+kampung changi	1	Changi Village	2955	1.39037	103.98674	327
+kampung cheng	0	Kampung Cheng	2311	2.2635	102.2179	428
+kampung chui chak	0	Kampung Chui Chak	2301	4.0453	101.1715	352
+kampung chuping	0	Kampung Chuping	2313	6.5013	100.25576	416
+kampung derga	1	Derga	2299	6.12092	100.3893	365
+kampung dong	0	Kampung Dong	2300	3.8959	101.8947	319
+kampung east end	1	East End Village	67	18.23333	-63	283
+kampung enggor	0	Kampung Enggor	2301	4.82577	100.97038	337
+kampung gedung siam	0	Kampung Gedung Siam	2300	3.6942	102.9635	322
+kampung gula	0	Kampung Gula	2301	4.93333	100.46667	326
+kampung gunong	1	Gunong	2299	6.19011	100.34135	396
+kampung gurun	1	Gurun	2299	5.81717	100.47381	420
+kampung haji kudong	0	Kampung Haji Kudong	2299	5.58314	100.36238	303
+kampung hulu teris	1	Kampung Ulu Tris	2302	2.6677	101.6684	345
+kampung hutan arau	0	Kampung Hutan Arau	2313	6.42942	100.28174	430
+kampung ijok	1	Ijok	2302	3.31667	101.4	500
+kampung indarasabak	1	Kampong Indarasabak	2306	4.2995	118.16725	320
+kampung jeli	0	Kampung Jeli	2308	5.7	101.83333	425
+kampung jelutong tengah	0	Kampung Jelutong Tengah	2303	1.4714	103.5675	439
+kampung jerlun	0	Kampung Jerlun	2299	6.21392	100.26581	405
+kampung jerudong	0	Kampung Jerudong	344	4.92947	114.83476	356
+kampung junjongan	1	Junjongan	344	4.81032	114.85343	330
+kampung kang kar baharu	1	Kangkar Baru	2303	1.9891	103.0826	360
+kampung kangkar baru	1	Kangkar Baru	2303	1.9891	103.0826	360
+kampung kangkar pulai	0	Kampung Kangkar Pulai	2303	1.5591	103.5863	342
+kampung kangkar teberau	0	Kampung Kangkar Teberau	2303	1.532	103.7549	562
+kampung kapok	1	Kapok	344	5.02447	115.04664	345
+kampung kecil imeong	1	Imeong Hamlet	2694	7.53134	134.52713	215
+kampung kecil ngchesar	1	Ngchesar Hamlet	2695	7.46932	134.60991	249
+kampung kerubong	0	Kampung Kerubong	2311	2.2958	102.2537	450
+kampung kilim	0	Kampung Kilim	2299	6.4055	99.8502	370
+kampung kobah	0	Kampung Kobah	2299	5.96667	100.43333	311
+kampung kobang	1	Kobang	2306	4.44188	118.69287	407
+kampung kok	0	Kampung Kok	2299	6.36759	99.68252	362
+kampung kuala balah	0	Kampung Kuala Balah	2308	5.41667	101.91667	401
+kampung kuala besut	0	Kampung Kuala Besut	2304	5.83297	102.55061	338
+	1	Kuala Besut	2304	5.83303	102.55514	338
+kampung kuala kang kung	1	Kangkong	2299	6.0005	100.34463	378
+kampung kuala kangkong	1	Kangkong	2299	6.0005	100.34463	378
+kampung kuala linggi	0	Kampung Kuala Linggi	2311	2.38527	101.97311	344
+kampung kuala matu	0	Kampung Kuala Matu	2309	2.71667	111.46667	339
+kampung kuala muda	0	Kampung Kuala Muda	2305	5.5744	100.33984	366
+kampung kuala selama	0	Kampung Kuala Selama	2299	5.23816	100.68297	321
+kampung kuala sepetang	0	Kampung Kuala Sepetang	2301	4.5429	100.6597	311
+kampung kulapis	1	Kulapis	344	4.85045	114.82322	330
+kampung kulia	1	Kulia Village	3547	-6.10819	177.33393	237
+kampung kunak	0	Kampung Kunak	2306	4.68577	118.24908	414
+kampung kundassang	0	Kampung Kundassang	2306	5.9824	116.5712	405
+kampung kupang	0	Kampung Kupang	2299	5.63638	100.84517	428
+	1	Kupang	342	4.84309	114.79445	326
+kampung labohan dagang	0	Kampung Labohan Dagang	2302	2.80209	101.61963	348
+kampung ladang sawit lepar	0	Kampung Ladang Sawit Lepar	2300	3.5827	103.0962	315
+kampung lalang	0	Kampung Lalang	2299	5.79179	100.89719	330
+kampung lambor kanan	0	Kampung Lambor Kanan	2301	4.2664	100.9044	336
+kampung lambur kanan	1	Kampung Lambor Kanan	2301	4.2664	100.9044	336
+kampung lamunin	1	Lamunin	342	4.6816	114.71537	356
+kampung larkin lama	0	Kampung Larkin Lama	2303	1.5024	103.744	570
+kampung lemal	0	Kampung Lemal	2308	6.03021	102.14126	100
+kampung linggi	1	Kampung Kuala Linggi	2311	2.38527	101.97311	344
+kampung lubok merbau	0	Kampung Lubok Merbau	2299	6.01961	100.72932	354
+kampung lugu	0	Kampung Lugu	344	4.87492	114.80494	376
+kampung machap baru	0	Kampung Machap Baru	2311	2.3829	102.3311	420
+kampung maladju	1	Malaju	1305	-8.3104	118.394	100
+kampung malaju	1	Malaju	1305	-8.3104	118.394	100
+kampung manjoi	0	Kampung Manjoi	2301	4.6192	101.0685	494
+kampung masjid lama	1	Belawai	2309	2.23333	111.21667	345
+kampung mata mata	0	Kampung Mata-Mata	344	4.90343	114.89618	386
+kampung mawai baru	1	Mawai	2303	1.8685	103.9568	309
+kampung melekeok	1	Melekeok Village	2692	7.49567	134.63671	245
+kampung mentiri	1	Mentiri	344	4.97058	115.02078	459
+kampung minyak beku	0	Kampung Minyak Beku	2303	1.7954	102.8971	429
+kampung naga lilit	0	Kampung Naga Lilit	2299	5.47646	100.55087	374
+kampung north hill	1	North Hill Village	64	18.20542	-63.07847	100
+kampung olak lempit	0	Kampung Olak Lempit	2302	2.83558	101.59472	378
+kampung on lok	0	Kampung On Lok	2311	2.4723	102.3829	318
+kampung oran	0	Kampung Oran	2313	6.46529	100.24558	372
+kampung padang cina	0	Kampung Padang Cina	2299	5.43809	100.57905	335
+kampung padang lalang	0	Kampung Padang Lalang	2299	6.16368	100.3099	372
+kampung padang masirat	1	Padang Mat Sirat	2299	6.35423	99.73404	400
+kampung padang mat sirat	1	Padang Mat Sirat	2299	6.35423	99.73404	400
+kampung panaga	0	Kampung Panaga	343	4.6082	114.29574	401
+kampung pangkalan gadong	0	Kampung Pangkalan Gadong	344	4.9125	114.91317	353
+kampung pantai aceh	0	Kampung Pantai Aceh	2305	5.41569	100.19585	363
+kampung parit belahan tampok	0	Kampung Parit Belahan Tampok	2303	1.661	103.1936	306
+kampung parit panjang	0	Kampung Parit Panjang	2299	5.70566	100.74618	316
+kampung pasir gudang	1	Kampung Pasir Gudang Baru	2303	1.4726	103.878	516
+kampung pasir gudang baru	0	Kampung Pasir Gudang Baru	2303	1.4726	103.878	516
+kampung pasir panjang	0	Kampung Pasir Panjang	2305	5.29823	100.18454	316
+kampung penanjong	1	Penanjong	342	4.83793	114.68014	327
+kampung pengkalan gelong	0	Kampung Pengkalan Gelong	2299	6.19346	100.38304	342
+kampung pengkalan kundor	1	Pengkalan Kundor	2299	6.07794	100.36038	373
+kampung peninjau	0	Kampung Peninjau	344	4.93727	114.84248	363
+kampung perak	0	Kampung Perak	2300	3.8682	102.5862	465
+kampung pering	0	Kampung Pering	2299	6.37598	100.33644	386
+kampung permatang pasir	0	Kampung Permatang Pasir	2305	5.37237	100.21089	339
+kampung pinang	1	Krong Pi Nang	3365	6.4112	101.27394	100
+kampung pondok upih	0	Kampung Pondok Upih	2305	5.33733	100.23247	389
+kampung pulai	0	Kampung Pulai	2299	5.65838	100.89172	379
+kampung ramuan china kechil	0	Kampung Ramuan China Kechil	2311	2.4301	102.075	343
+kampung relau	0	Kampung Relau	2299	5.23126	100.55593	339
+kampung rimba	0	Kampung Rimba	344	4.94106	114.90611	372
+kampung sala kechil	1	Sala Kechik	2299	5.98425	100.34923	360
+kampung salambigar	1	Salambigar	344	4.97877	114.9878	308
+kampung san jose	1	San Jose Village	2143	14.96823	145.61998	418
+kampung savave	1	Savave Village	3550	-8.02731	178.31351	278
+kampung sedenak	0	Kampung Sedenak	2303	1.7114	103.5276	435
+kampung sedili kechil	1	Kangkar Sedili Kecil	2303	1.75	104.15	303
+kampung selang	0	Kampung Selang	2303	2.35	102.876	430
+kampung selayun	0	Kampung Selayun	344	4.9024	114.84999	347
+kampung sengkarai	1	Sengkarai	342	4.80476	114.64558	323
+kampung serasa	1	Serasa	344	5.01761	115.05798	427
+kampung setia	0	Kampung Setia	2302	3.24177	101.53296	459
+kampung sijangkang	1	Kampong Sijangkang	2302	2.94048	101.46367	376
+kampung simpang durian	0	Kampung Simpang Durian	2310	3.1014	102.2222	312
+kampung simpang pulai	0	Kampung Simpang Pulai	2301	5.71057	100.99651	391
+kampung simpang renggam	0	Kampung Simpang Renggam	2303	1.8278	103.3	424
+kampung sinarubai	1	Sinarubai	344	4.83797	114.87473	337
+kampung siong	0	Kampung Siong	2299	5.78863	100.90862	397
+kampung sirusa	0	Kampung Sirusa	2310	2.4957	101.8415	362
+kampung soeharto	1	FELDA Soeharto	2302	3.67963	101.39261	378
+kampung sok	0	Kampung Sok	2299	5.77361	100.73051	394
+kampung sonsorol	1	Sonsorol Village	2700	5.32608	132.21943	160
+kampung south hill	1	South Hill Village	61	18.19201	-63.08779	100
+kampung sri jaya	0	Kampung Sri Jaya	2300	3.8299	101.9277	326
+kampung subok	1	Subok	344	4.89311	114.96588	343
+kampung sungai aceh	1	Kampung Sungai Acheh	2305	5.15172	100.42482	312
+kampung sungai acheh	0	Kampung Sungai Acheh	2305	5.15172	100.42482	312
+kampung sungai ara	0	Kampung Sungai Ara	2305	5.32699	100.27348	515
+kampung sungai baharu tengah	1	Sungai Baharu	2299	6.16399	100.33392	319
+kampung sungai glugur	0	Kampung Sungai Glugur	2305	5.36966	100.31353	516
+kampung sungai hanching	1	Sungai Hanching	344	4.96806	114.97753	379
+kampung sungai kajang	0	Kampung Sungai Kajang	2302	3.4161	101.173	492
+kampung sungai kob	1	Sungai Kob	2299	5.42998	100.64484	376
+kampung sungai liang	1	Liang	343	4.67747	114.49587	423
+kampung sungai penchala	0	Kampung Sungai Penchala	2312	3.16236	101.62696	370
+kampung sungai rusa	0	Kampung Sungai Rusa	2305	5.38193	100.21729	329
+kampung sungai teraban	0	Kampung Sungai Teraban	343	4.58445	114.18117	304
+kampung sungai terap	0	Kampung Sungai Terap	2299	5.29352	100.6283	360
+kampung sungai udang besar	0	Kampung Sungai Udang Besar	2305	5.16129	100.42677	354
+kampung tanah berpasir	1	Sandy Ground Village	62	18.20118	-63.08998	245
+kampung tanah jambu	0	Kampung Tanah Jambu	344	4.99222	114.99795	407
+kampung tanjong nangka	0	Kampung Tanjong Nangka	344	4.87558	114.82816	359
+kampung tanjung karang	0	Kampung Tanjung Karang	2302	3.4242	101.1849	421
+kampung tanjung keling	0	Kampung Tanjung Keling	2311	2.2267	102.1716	402
+kampung tanjung minyak	0	Kampung Tanjung Minyak	2311	2.2666	102.2004	436
+kampung tanrake	1	Tanrake Village	3546	-7.24562	177.14511	262
+kampung tawar besar	0	Kampung Tawar Besar	2299	5.55658	100.81204	394
+kampung tebengau	1	Tebengau	2299	6.04603	100.33137	373
+kampung tebong	0	Kampung Tebong	2311	2.4382	102.3269	344
+kampung teh	0	Kampung Teh	2300	3.9607	102.347	392
+kampung tekek	0	Kampung Tekek	2300	2.8147	104.1592	330
+kampung telaga papan	0	Kampung Telaga Papan	2304	5.76319	102.63893	315
+kampung telamba	1	Telamba	342	4.72964	114.56675	412
+kampung telisai	1	Telisai	342	4.73558	114.56324	412
+kampung teluk air tawar	0	Kampung Teluk Air Tawar	2305	5.48333	100.38333	429
+kampung teluk ayer tawar	1	Kampung Teluk Air Tawar	2305	5.48333	100.38333	429
+kampung teluk kemang	0	Kampung Teluk Kemang	2310	2.46146	101.85951	422
+kampung teluk kumbar	0	Kampung Teluk Kumbar	2305	5.289	100.247	433
+kampung titi gajah	1	Titi Gajah	2299	6.20189	100.39326	324
+kampung titi tinggi	0	Kampung Titi Tinggi	2313	6.63726	100.26271	413
+kampung titi tinggi ulu	1	Kampung Titi Tinggi	2313	6.63726	100.26271	413
+kampung tobi	1	Tobi Village	2699	3.00488	131.12168	173
+kampung toga	1	Toga Village	3545	-6.28764	176.31472	243
+kampung ulu tris	0	Kampung Ulu Tris	2302	2.6677	101.6684	345
+kampung umbai	0	Kampung Umbai	2311	2.1586	102.3475	395
+kampung wakaf sku	0	Kampung Wakaf Sku	2308	6.11625	102.24229	305
+kampung wakaf stan	0	Kampung Wakaf Stan	2308	6.07985	102.28969	377
+kampung west end	1	West End Village	56	18.17191	-63.14941	100
+kampungbaru	1	Toli-Toli	1312	1.04018	120.81764	539
+kampungladang	0	Kampungladang	1288	-0.54192	100.17043	100
+kampungraja	0	Kampungraja	1296	-8.216	124.5175	100
+kampur town	0	Kampur Town	1386	26.15955	92.65857	402
+kampus du zhordau	1	Campos do Jordão	373	-22.73944	-45.59139	472
+kampus dus gojtakazis	1	Campos dos Goytacazes	377	-21.75227	-41.33044	568
+kampus novus	1	Campos Novos	374	-27.40167	-51.225	457
+kampus zherajs	1	Campos Gerais	378	-21.235	-45.75861	442
+kamput	1	Kampot	1629	10.61041	104.18145	436	Kampong Bay
+kamra	0	Kamra	2564	33.85497	72.39421	466	Attock District
+	0	Kamra	2564	33.74698	73.51229	464	Rawalpindi District
+kamran	1	Cam Ranh	3760	11.92144	109.15913	517
+kamrat	1	Comrat	1910	46.29488	28.65713	436
+kamrieng	0	Kamrieng	1632	13.08806	102.49074	100
+kamros	1	Camrose	468	53.01684	-112.83525	431
+kamrouz	1	Camrose	468	53.01684	-112.83525	431
+kamsack	0	Kamsack	473	51.56668	-101.90093	328
+kamsar	0	Kamsar	1105	10.65	-14.61667	517
+	1	Qamşar	1428	33.75	51.43202	359
+kamsdorf	0	Kamsdorf	744	50.64312	11.45401	347
+kamskie poljany	1	Kamskiye Polyany	2811	55.43068	51.41709	414
+kamskije poljany	1	Kamskiye Polyany	2811	55.43068	51.41709	414
+kamskiy	2	Yugo-Kamskiy	2783	57.7026	55.5904	389
+kamskiye polyany	0	Kamskiye Polyany	2811	55.43068	51.41709	414
+kamskoye polesye	1	Ural’skiy	2783	57.9349	55.5513	382
+kamstok nortvest	1	Comstock Northwest	3644	42.32182	-85.51759	374
+kamstok park	1	Comstock Park	3644	43.03864	-85.67003	400
+kamtha	1	Kāmthi	1369	21.21615	79.1973	494
+kamthi	0	Kāmthi	1369	21.21615	79.1973	494
+kamtinhu	1	Kam Tin	1200	22.44123	114.06019	434
+kamudi	1	Kamuthi	1363	9.40732	78.37337	417
+kamuela	1	Waimea	3667	20.02323	-155.67288	396	Hawaii County
+kamuhanda ruyenzi	0	Kamuhanda / Ruyenzi	2862	-1.96571	29.98462	421
+kamuishevat	1	Kamyshevatskaya	2821	46.41316	37.95632	372
+kamuj	1	Camuy	2615	18.48383	-66.8449	363
+kamuli	0	Kamuli	3616	0.94722	33.11972	483
+kamuna anjan	1	Aniane	1027	43.68561	3.5863	338
+kamuna klervo	1	Clervaux	1817	50.05472	6.03139	305
+kamuna njoi sjur sen	1	Neuilly-sur-Seine	1024	48.8846	2.26965	479
+kamuna sen dehni	1	Saint-Denis	1024	48.93564	2.35387	498
+kamunar	1	Kommunar	2826	59.62056	30.39	424
+kamunting	0	Kamunting	2301	4.88333	100.73333	456
+kamurghia	1	Sürmene	3508	40.90588	40.12792	430
+kamuthi	0	Kamuthi	1363	9.40732	78.37337	417
+kamuti	1	Kamuthi	1363	9.40732	78.37337	417
+kamuyanka donipurofusuka	1	Kamyanka-Dniprovska	3593	47.49629	34.41026	408
+kamwanga	2	Kabeya-Kamwanga	491	-5.9988	23.25386	464
+kamwenge	0	Kamwenge	3615	0.1866	30.45393	438
+kamyana	0	Kamyana	3609	48.23286	25.85035	347
+kamyane	0	Kamyane	3597	48.16829	39.16537	349
+	0	Kamyane	3591	48.18621	29.93142	316
+	0	Kamyane	3593	47.87528	35.39651	308
+kamyanets	0	Kamyanets	3600	48.36089	32.65469	375
+kamyanets podilskyi	0	Kamyanets-Podilskyi	3603	48.67882	26.58516	504
+kamyani potoky	1	Kamiani Potoky	3595	48.97933	33.52667	356
+kamyaniy brid	1	Kamyanyi Brid	3605	50.41596	27.83966	337
+kamyanka	0	Kamyanka	3594	49.03955	32.10174	406
+	0	Kamyanka	3609	48.02786	25.89964	384
+	0	Kam'yanka	3591	45.56386	28.88191	354
+	0	Kamyanka	3586	44.99117	34.17044	340
+	0	Kamyanka	3601	46.81654	31.67286	316
+	0	Kamyanka	3591	46.63528	30.24121	315
+kamyanka buzka	0	Kamyanka-Buzka	3590	50.10655	24.34451	402
+kamyanka dniprovska	0	Kamyanka-Dniprovska	3593	47.49629	34.41026	408
+kamyanka na dnipri	1	Kamyanka-Dniprovska	3593	47.49629	34.41026	408
+kamyanobridskyi	0	Kamyanobridskyi	3597	48.5865	39.28092	433
+kamyanobridskyi rayon	1	Kamyanobridskyi	3597	48.5865	39.28092	433
+kamyanske	0	Kamyanske	3588	48.51716	34.60617	536	Kamianskyi Raion
+	0	Kamyanske	3591	45.81909	29.25891	344
+	0	Kamyanske	3588	47.61817	34.42784	341	Nikopol Raion
+	0	Kamyanske	3593	47.53918	35.37373	331
+	0	Kamyanske	3599	48.27991	22.94435	319
+kamyanyets	1	Kamenets	455	52.40013	23.81	391
+kamyanyi brid	0	Kamyanyi Brid	3605	50.41596	27.83966	337
+	0	Kamyanyi Brid	3594	49.26299	30.68302	301
+	1	Kamyanobridskyi	3597	48.5865	39.28092	433
+kamyanytsya	1	Kamianytsia	3599	48.69343	22.3957	328
+kamyanyuki	0	Kamyanyuki	455	52.55757	23.80525	308
+kamyanyy brid	1	Kamyanyi Brid	3605	50.41596	27.83966	337
+kamyanyy mist	0	Kamyanyy Mist	3601	47.90786	30.78891	319	47.91° N 30.79° E
+	0	Kamyanyy Mist	3601	47.96289	30.81543	304	47.96° N 30.82° E
+kamyaran	0	Kāmyārān	1423	34.79535	46.93682	476
+kamych bouroun	1	Arshyntseve	3586	45.30109	36.42687	424
+kamychine	1	Kamyshin	2802	50.0885	45.41277	511
+kamychlov	1	Kamyshlov	2825	56.84659	62.71211	445
+kamyennyya lavy	0	Kamyennyya Lavy	458	54.0898	30.2962	318
+kamyk	0	Kamyk	2579	50.90179	19.02875	310
+kamynka	1	Kam'yanka	3591	45.56386	28.88191	354
+kamysch burun	1	Arshyntseve	3586	45.30109	36.42687	424
+kamyschewatkaja	1	Kamyshevatskaya	2821	46.41316	37.95632	372
+kamyschin	1	Kamyshin	2802	50.0885	45.41277	511
+kamyschlow	1	Kamyshlov	2825	56.84659	62.71211	445
+kamyschowka	1	Komyshivka	3591	45.51876	29.12375	354
+kamysh burun	1	Arshyntseve	3586	45.30109	36.42687	424
+kamysh zarja	1	Komysh-Zorya	3593	47.33074	36.69571	334
+kamyshaldzhar	1	Gamyşlyja	3412	38.39325	54.01664	332
+kamyshany	1	Komyshany	3610	46.63995	32.50343	384
+kamyshevakha	1	Komyshuvakha	3593	47.71491	35.52405	372
+kamyshevatka	1	Kamyshevatskaya	2821	46.41316	37.95632	372
+kamyshevatskaja	1	Kamyshevatskaya	2821	46.41316	37.95632	372
+kamyshevatskaya	0	Kamyshevatskaya	2821	46.41316	37.95632	372
+kamyshevaya bukhta	1	Komyshova Bukhta	3612	44.58442	33.44095	371
+kamyshi	1	Komyshi	3589	50.31122	34.47617	100
+kamyshin	0	Kamyshin	2802	50.0885	45.41277	511
+kamyshla	0	Kamyshla	2792	54.11733	52.14302	368
+kamyshlou	1	Kamyshlov	2825	56.84659	62.71211	445
+kamyshlov	0	Kamyshlov	2825	56.84659	62.71211	445
+kamyshly	1	Kamyshlov	2825	56.84659	62.71211	445
+	1	Ivanovka	3586	45.072	33.6613	331	Yevpatoriya Raion
+kamyshlydzha	1	Gamyşlyja	3412	38.39325	54.01664	332
+kamyshnja	1	Komyshnya	3595	50.18643	33.6831	332
+kamyshnoe	1	Qamysty	1712	51.96382	61.78641	100
+kamyshnoye	1	Qamysty	1712	51.96382	61.78641	100
+kamyshnyy	1	Qamysty	1712	51.96382	61.78641	100
+kamyshovaya bukhta	1	Komyshova Bukhta	3612	44.58442	33.44095	371
+kamyshovka	1	Komyshivka	3591	45.51876	29.12375	354
+kamyshyevat	1	Kamyshevatskaya	2821	46.41316	37.95632	372
+kamyshyn	1	Kamyshin	2802	50.0885	45.41277	511
+kamysin	1	Kamyshin	2802	50.0885	45.41277	511
+kamysinas	1	Kamyshin	2802	50.0885	45.41277	511
+kamysjak	1	Kamyzyak	2808	46.10502	48.07823	421
+kamysjevatskaja	1	Kamyshevatskaya	2821	46.41316	37.95632	372
+kamysjin	1	Kamyshin	2802	50.0885	45.41277	511
+kamysjla	1	Kamyshla	2792	54.11733	52.14302	368
+kamysjlov	1	Kamyshlov	2825	56.84659	62.71211	445
+kamyslov	1	Kamyshlov	2825	56.84659	62.71211	445
+kamyslow	1	Kamyshlov	2825	56.84659	62.71211	445
+kamysty	1	Qamysty	1712	51.96382	61.78641	100
+kamyszlow	1	Kamyshlov	2825	56.84659	62.71211	445
+kamyszyn	1	Kamyshin	2802	50.0885	45.41277	511
+kamyziak	1	Kamyzyak	2808	46.10502	48.07823	421
+kamyzjak	1	Kamyzyak	2808	46.10502	48.07823	421
+kamyzyak	0	Kamyzyak	2808	46.10502	48.07823	421
+kamza	1	Kamëz	80	41.38167	19.76028	404
+kamze	1	Kamëz	80	41.38167	19.76028	404
+kan	0	Kan	2102	16.78834	96.04026	317
+	1	Kano	2360	12.00012	8.51672	669
+	1	Ganzhou	635	25.84664	114.9326	630
+	1	Caen	1023	49.18585	-0.35912	504
+	1	Cannes	1026	43.55135	7.01275	487
+	1	Kane	3639	41.66284	-78.81114	356
+	1	Quend	1016	50.31584	1.63609	310
+	1	Cahagnes	1023	49.06631	-0.76869	305
+	1	Dadaşköy	3497	39.94489	41.25465	100
+	1	Khlong Khlung	3315	16.21633	99.71906	100
+	2	Bắc Kạn	3742	22.14701	105.83481	465
+	2	Oke Kan	2102	16.85299	96.06562	463
+	2	Bueng Kan	3383	18.36303	103.65194	399
+	2	Ma Gyi Kan	2102	16.56483	96.05889	356
+	2	Ust’-Kan	2847	50.93254	84.76608	355
+	2	Kyon Kan	2102	16.66676	96.44561	332
+	2	Kyar Kan	2102	16.6775	96.35346	330
+	2	Phumĭ Srê Kăn	1629	10.66588	104.60602	316
+	2	Souafé Kan	567	7.67295	-5.55527	304
+	2	Plei Kần	3763	14.70495	107.6862	100
+kan beit	0	Kan Beit	2102	16.72491	95.99371	375
+kan ching tzu	1	Gannan	638	47.92038	123.50046	477
+kan chou	1	Ganzhou	635	25.84664	114.9326	630
+	1	Zhangye	613	38.93417	100.45167	571
+kan chou shih	1	Ganzhou	635	25.84664	114.9326	630
+kan cou	1	Ganzhou	635	25.84664	114.9326	630
+kan ekliz	1	Cannes-Écluse	1024	48.36303	2.98748	346
+kan giuok	1	Cần Giuộc	3750	10.60857	106.67135	518
+kan hsiang ying	1	Guangming	614	28.3102	102.41189	100
+kan hsien	1	Ganzhou	635	25.84664	114.9326	630
+	1	Meilin	635	25.87308	115.0108	100
+kan ku	1	Gangu Chengguanzhen	613	34.73564	105.32632	502
+kan ku hsien	1	Gangu Chengguanzhen	613	34.73564	105.32632	502
+kan la surs	1	Camps-la-Source	1026	43.38626	6.09607	315
+kan lo	1	Xinshiba	614	28.97091	102.77126	100
+kan na moru	1	Cagnes-sur-Mer	1026	43.66352	7.1479	467
+kan nan	1	Gannan	638	47.92038	123.50046	477
+kan nan chen	1	Gannan	638	47.92038	123.50046	477
+kan nan hsien	1	Gannan	638	47.92038	123.50046	477
+kan nar middle	0	Kan Nar Middle	2102	16.88052	96.09703	389
+kan nar middle ward	1	Kan Nar Middle	2102	16.88052	96.09703	389
+kan nar west	0	Kan Nar West	2102	16.88099	96.09251	398
+kan nar west ward	1	Kan Nar West	2102	16.88099	96.09251	398
+kan pyaung	0	Kan Pyaung	2102	16.68325	96.41117	355
+kan savannakh	1	Cane Savannah	3628	33.898	-80.427	305
+kan shan	1	Kunshan	615	31.37762	120.95431	632
+kan shan ying	1	Guangming	614	28.3102	102.41189	100
+kan shui	1	Ganshui	624	28.74222	106.71111	482
+kan shui chang	1	Ganshui	624	28.74222	106.71111	482
+kan sipat	1	Kansipati	2558	6.00111	121.23444	416
+kan sjur mer	1	Cagnes-sur-Mer	1026	43.66352	7.1479	467
+kan sokoura	0	Kan-sokoura	577	8.82169	-6.2711	306
+kan tang	1	Gantang	623	26.71556	109.76889	438	Huaihua Prefecture
+	1	Gantang	626	26.92	119.63333	344	26.92° N 119.63° E
+	1	Gantang	626	26.79833	118.93611	344	26.80° N 118.94° E
+	1	Gantang	617	30.29694	118.13056	100
+	1	Lingchuan	633	25.39697	110.318	100
+kan tang chen	1	Gantang	617	30.29694	118.13056	100
+kan tang hsiang	1	Lingchuan	633	25.39697	110.318	100
+kan tang hsu	1	Lingchuan	633	25.39697	110.318	100
+kan tang pao	1	Gantang	626	26.92	119.63333	344	26.92° N 119.63° E
+kan tang tsun	1	Gantang	617	30.29694	118.13056	100
+kan tang tu	1	Lingchuan	633	25.39697	110.318	100
+kan te	1	Kequ	612	33.96865	99.90097	100
+kan tho	1	Cần Thơ	3753	10.03711	105.78825	618
+kan ting	1	Kangding	614	30.00222	101.9569	500
+kan tkho	1	Cần Thơ	3753	10.03711	105.78825	618
+kan tze hsien	1	Ganzi	614	31.62744	99.99413	100
+kan tzu	1	Ganzi	614	31.62744	99.99413	100
+kan yin ngu	0	Kan Yin Ngu	2102	16.61519	95.92787	325
+kan yu	1	Qingkou	615	34.84828	119.10835	100
+kan yu hsien	1	Qingkou	615	34.84828	119.10835	100
+kan ywa	1	Kan	2102	16.78834	96.04026	317
+kana	1	Caen	1023	49.18585	-0.35912	504
+	1	Qâna	1743	33.20899	35.29932	400
+	1	Cana	3619	36.58958	-80.67173	310
+	1	Canna	1456	40.09484	16.50378	289
+	2	Chuhar Kana	2564	31.75	73.8	484
+	2	Barkā Kānā	1389	23.62118	85.46748	427
+kanaan	1	Canaan	3643	44.76173	-69.56144	332
+	1	Canaan	3641	42.02731	-73.32928	309
+kanab	0	Kanab	3658	37.04749	-112.52631	364
+kanach	1	Kanash	2830	55.50962	47.49127	470
+kanachas	1	Canach	1820	49.60694	6.32583	324
+kanachut	0	Kanachut	83	40.0095	44.54531	308
+kanacin	1	Kanasín	2278	20.93485	-89.55822	489
+kanad	1	Kānar	1377	23.67209	76.17084	402
+kanada	1	Cañada	2273	20.17489	-99.18799	308
+kanada de bustos	1	Cañada de Bustos	2286	20.90554	-101.31302	352
+kanada de gomes	1	Cañada de Gómez	119	-32.82033	-61.39513	456
+kanada de gomesu	1	Cañada de Gómez	119	-32.82033	-61.39513	456
+kanada de gomez	1	Cañada de Gómez	119	-32.82033	-61.39513	456
+kanada de gomeዝ	1	Cañada de Gómez	119	-32.82033	-61.39513	456
+kanada de guadarrama	1	Cañada de Guadarrama	2269	19.31256	-99.79009	315
+kanada de karacheo	1	Cañada de Caracheo	2286	20.37451	-100.948	333
+kanada de madero	1	Cañada de Madero	2273	19.96528	-99.39389	329
+kanada de negros	1	Cañada de Negros	2286	20.92688	-101.92056	314
+kanada de ramires	1	Cañada de Ramírez	2294	20.29709	-101.96311	312
+kanada de sisneros	1	Cañada de Cisneros	2269	19.69553	-99.3361	353
+kanada del tabako	1	Cañada del Tabaco	2295	21.70972	-105.35417	322
+kanadas de obregon	1	Cañadas de Obregón	2288	21.14925	-102.68735	342
+kanade	2	Pardi Kanade	1378	21.09392	72.87738	396
+kanadej	1	Kanadey	2807	53.16786	47.52644	332
+kanadensis	1	Canadensis	3639	41.19204	-75.25129	334
+kanadey	0	Kanadey	2807	53.16786	47.52644	332
+kanadian	1	Canadian	3618	35.91282	-100.38208	348
+kanadian lejks	1	Canadian Lakes	3644	43.57919	-85.3017	344
+kanadijan lejks	1	Canadian Lakes	3644	43.57919	-85.3017	344
+kanadukathan	1	Kanadukattan	1363	10.17209	78.77935	372
+kanadukattan	0	Kanadukattan	1363	10.17209	78.77935	372
+kanadzava	1	Kanazawa	1541	36.6	136.61667	567
+kanaevka	1	Kanayevka	2809	53.10783	45.56144	329
+kanaga	1	Kananga	495	-5.89624	22.41659	610
+	1	Kananya	2546	11.1867	124.5601	388
+kanahooka	0	Kanahooka	155	-34.4916	150.80817	343
+kanahoulo	1	Kananwolo	567	8.78256	-5.3108	371
+kanahouolo	1	Kananwolo	567	8.78256	-5.3108	371
+kanai	1	Cannes	1026	43.55135	7.01275	487
+kanaicho	2	Ōyama-kanaichō	1528	35.74686	139.70406	375
+kanaishima	0	Kanaishima	1509	35.34412	139.11749	426
+kanajannur	1	Kanayannur	1379	9.96667	76.26667	593
+kanajevka	1	Kanayevka	2809	53.10783	45.56144	329
+kanajokhari	1	Canajoharie	3645	42.90563	-74.57181	334
+kanak	1	Konak	2776	45.31575	20.91468	309
+kanakanak	1	Dillingham	3662	59.03972	-158.4575	338
+kanakapura	0	Kanakapura	1370	12.54654	77.42005	473
+kanakas place	1	Friday Harbor	3663	48.53427	-123.01712	337
+kanaker zejtun administrativnyj rajon	1	Kanaker-Zeytun	89	40.22	44.53833	458
+kanaker zeytun	0	Kanaker-Zeytun	89	40.22	44.53833	458
+kanaker zeytun varcakan srjan	1	Kanaker-Zeytun	89	40.22	44.53833	458
+kanakeravan	0	Kanakeravan	88	40.24739	44.53511	363
+kanakerr zeytun varchakan shrjan	1	Kanaker-Zeytun	89	40.22	44.53833	458
+kanakerravan	1	Kanakeravan	88	40.24739	44.53511	363
+kanakir	0	Kanākir	3269	33.26664	36.09625	414
+kanakkampalayam	1	Sundakkāmpālaiyam	1363	10.56659	77.21354	422
+kanakona	1	Canacona	1370	14.9959	74.05056	409
+kanakono	0	Kanakono	571	10.35497	-6.23634	412
+kanakoro	1	Kanakono	571	10.35497	-6.23634	412
+kanakova	1	Konakovo	2777	56.70153	36.77305	463
+kanakpur i	0	Kanakpur I	1386	24.79504	92.80613	379
+kanakpur part ii	0	Kanakpur Part-II	1386	24.80029	92.8036	398
+kanakpura	1	Kanakapura	1370	12.54654	77.42005	473
+kanal	0	Kanal	3113	46.08741	13.63488	311
+kanal falton	1	Canal Fulton	3627	40.88978	-81.59762	374
+kanal fulton	1	Canal Fulton	3627	40.88978	-81.59762	374
+kanal uinchester	1	Canal Winchester	3627	39.84284	-82.80462	389
+kanal vinchester	1	Canal Winchester	3627	39.84284	-82.80462	389
+kanala	1	Canala	2342	-21.52393	165.97097	355
+	1	Konala	989	60.23713	24.84489	351
+kanalaki	0	Kanaláki	1131	39.23361	20.6	339
+kanalekhas	1	Canalejas	2269	19.97622	-99.60756	353
+kanali	0	Kanáli	1124	39.60556	19.8925	361
+kanali lemendion	1	Kanáli	1124	39.60556	19.8925	361
+kanalion	1	Kanáli	1124	39.60556	19.8925	361
+kanalion lemendion	1	Kanáli	1124	39.60556	19.8925	361
+kanalion lemention	1	Kanáli	1124	39.60556	19.8925	361
+kanallaki	1	Kanaláki	1131	39.23361	20.6	339
+kanallakion	1	Kanaláki	1131	39.23361	20.6	339
+kanam	0	Kānam	1363	8.54254	78.05737	350
+kanama	1	Kanamma	2382	13.09969	12.1079	100
+kanamachi	0	Kanamachi	1528	35.76514	139.86677	396
+kanamga	1	Kanamma	2382	13.09969	12.1079	100
+kanamma	0	Kanamma	2382	13.09969	12.1079	100
+kanan	1	Kanō	1534	34.49323	135.63887	420
+	2	Teloi Kanan	2299	5.71681	100.65819	425
+	2	Kūzeh Kanān	1420	38.1911	45.5795	368
+	2	Kampung Lambor Kanan	2301	4.2664	100.9044	336
+kanandaigua	1	Canandaigua	3645	42.87423	-77.28804	402
+kanandejgva	1	Canandaigua	3645	42.87423	-77.28804	402
+kananea	1	Cananea	2287	30.98352	-110.29758	450
+kananeja	1	Cananea	2287	30.98352	-110.29758	450
+kananga	0	Kananga	495	-5.89624	22.41659	610
+	1	Kananya	2546	11.1867	124.5601	388
+kanangar	1	Kananggar	1296	-10.0432	120.3622	100
+kanange	1	Kananga	495	-5.89624	22.41659	610
+kananggar	0	Kananggar	1296	-10.0432	120.3622	100
+kanangona	1	Kanangonon	567	8.29825	-5.05627	378
+kanangono	1	Kanangonon	567	8.29825	-5.05627	378
+kanangonon	0	Kanangonon	567	8.29825	-5.05627	378
+kanangu	1	Kanungu	3615	-0.9575	29.78972	422
+kananhouolo	1	Kananwolo	567	8.78256	-5.3108	371
+kananorskom	1	Kannur	1379	11.86752	75.35763	480
+kananwolo	0	Kananwolo	567	8.78256	-5.3108	371
+kananya	0	Kananya	2546	11.1867	124.5601	388
+kanao	1	Qâna	1743	33.20899	35.29932	400
+kanaouat	1	Qanawāt	3267	32.75403	36.61449	392
+kanapaa	1	Kanepi	907	57.98306	26.75639	281
+kanapaka	0	Kanapaka	1371	18.11457	83.37431	378
+kanape	1	Kanepi	907	57.98306	26.75639	281
+kanapera	1	Canberra	158	-35.28346	149.12807	587
+kanapolis	1	Kannapolis	3636	35.48736	-80.62173	466
+kanaqin	1	Khānaqīn	1407	34.3482	45.39065	524
+kanar	0	Kānar	1377	23.67209	76.17084	402
+	0	Kānār	252	24.82712	89.31798	312
+kanara	1	Ovidiu	2760	44.258	28.56083	412
+kanarak	1	Konārka	1387	19.89021	86.09761	423
+kanarak e bala	1	Konarak-e ‘Olyā	1435	31.79905	51.14901	303
+kanari	2	Bhim Kanari	1389	23.79779	86.19494	371
+kanari uorf	1	Canary Wharf	1038	51.50519	-0.02085	457
+kanaria handiko las palmas	1	Las Palmas de Gran Canaria	952	28.10178	-15.41573	558
+kanarsi	1	Canarsie	3645	40.64372	-73.90069	464
+kanas	1	Kano	2360	12.00012	8.51672	669
+	1	Caen	1023	49.18585	-0.35912	504
+	1	Kanash	2830	55.50962	47.49127	470
+	1	Cañas	2289	23.74234	-103.24468	315
+kanasch	1	Kanash	2830	55.50962	47.49127	470
+kanash	0	Kanash	2830	55.50962	47.49127	470
+	1	Cañas	675	10.43105	-85.09825	431
+kanashevo	0	Kanashevo	2799	55.2169	62.0634	351
+kanasin	0	Kanasín	2278	20.93485	-89.55822	489
+kanasj	1	Kanash	2830	55.50962	47.49127	470
+kanasjevo	1	Kanashevo	2799	55.2169	62.0634	351
+kanaso	1	Kahanso	574	9.25291	-7.60622	327
+kanastota	1	Canastota	3645	43.07951	-75.75074	367
+kanasujan	1	Can-asujan	2550	10.1299	123.6574	385
+kanasulan	1	Can-asujan	2550	10.1299	123.6574	385
+kanasz	1	Kanash	2830	55.50962	47.49127	470
+kanata	0	Kanata	469	45.3001	-75.91606	495
+kanata lakes	0	Kanata-Lakes	469	45.32103	-75.91767	380
+kanatase ke	1	Norfolk	3645	44.80089	-74.99103	313
+kanatlan	1	Canatlán	2292	24.52653	-104.77397	406
+kanatlarci	0	Kanatlarci	2035	41.21028	21.50333	302
+kanatop	1	Konotop	3589	51.23251	33.2004	493
+kanatsiohare	1	Canajoharie	3645	42.90563	-74.57181	334
+kanatsiohare ke	1	Fonda	3645	42.95452	-74.37652	289
+kanatu	1	Kanadukattan	1363	10.17209	78.77935	372
+kanatukattan	1	Kanadukattan	1363	10.17209	78.77935	372
+kanatyp	1	Konotop	3589	51.23251	33.2004	493
+kanaud	1	Mahendragarh	1372	28.26935	76.15253	446
+kanaudzh	1	Kannauj	1366	27.05524	79.9188	488
+kanauj	1	Kannauj	1366	27.05524	79.9188	488
+kanaung	1	Kha Naung Ywar Ma	2102	16.70341	96.18311	348
+kanaungto	0	Kanaungto	2102	16.76385	96.097	400
+kanaura	0	Kanaura	1551	44.70722	141.78889	347
+kanauta	1	Kānota	1375	26.87097	75.9484	405
+kanavayen	0	Kanavayén	3723	5.63333	-61.8	318
+kanavid	1	Can-Avid	2546	11.99528	125.44722	377
+kanavis	1	Kenevīst	1427	36.2934	59.8232	357
+kanawez	1	Kenevīst	1427	36.2934	59.8232	357
+kanawha	1	Charleston	3640	38.34982	-81.63262	467
+kanawha city	1	Saint Albans	3640	38.38565	-81.83624	404
+kanawha court house	1	Charleston	3640	38.34982	-81.63262	467
+kanax	1	Kanash	2830	55.50962	47.49127	470
+kanaya	0	Kanaya	1538	34.82022	138.12775	431
+kanayama	1	Kaneyama	1514	38.88389	140.33667	372
+kanayannur	0	Kanayannur	1379	9.96667	76.26667	593
+	1	Chottanikkara	1379	9.93639	76.38107	397
+kanayevka	0	Kanayevka	2809	53.10783	45.56144	329
+kanazaua	1	Kanazawa	1541	36.6	136.61667	567
+kanazawa	0	Kanazawa	1541	36.6	136.61667	567
+kanazawa shi	1	Kanazawa	1541	36.6	136.61667	567
+kanazawa si	1	Kanazawa	1541	36.6	136.61667	567
+kanazawashi	1	Kanazawa	1541	36.6	136.61667	567
+kanazin	1	Kanasín	2278	20.93485	-89.55822	489
+kanaል	1	Kanal	3113	46.08741	13.63488	311
+kanbala	1	Kanbalu	2105	23.20328	95.51695	440
+	1	Kant Ma Lar	2102	16.41232	96.20577	313
+kanbalu	0	Kanbalu	2105	23.20328	95.51695	440
+kanbao	1	Kangbao	627	41.8502	114.59097	100
+kanbara	0	Kanbara	1538	35.11738	138.60687	411
+kanbe	0	Kanbe	2102	16.70728	96.00168	476
+kanbera	1	Canberra	158	-35.28346	149.12807	587
+kanbero	1	Canberra	158	-35.28346	149.12807	587
+kanberr	1	Canberra	158	-35.28346	149.12807	587
+kanberra	1	Canberra	158	-35.28346	149.12807	587
+kanberrae	1	Canberra	158	-35.28346	149.12807	587
+kanberre	1	Canberra	158	-35.28346	149.12807	587
+kanbi	1	Canby	3665	45.2629	-122.69259	424
+	1	Canby	3649	44.70885	-96.27643	324
+kanbo	1	Cambo-les-Bains	1015	43.35798	-1.40174	368
+kanburi	1	Kanchanaburi	3319	14.00412	99.54832	480
+kanbyaung	1	Kan Pyaung	2102	16.68325	96.41117	355
+kanca	1	Leondárion	1130	37.987	23.85518	377
+kancab	0	Kancab	2278	20.19547	-89.34581	345
+kancabchen	0	Kancabchén	2279	19.71492	-88.86211	304
+kancanaburi	1	Kanchanaburi	3319	14.00412	99.54832	480
+kanchad	0	Kanchad	1369	19.67742	73.0221	314
+kanchana	1	Kanchanaburi	3319	14.00412	99.54832	480
+kanchanaburi	0	Kanchanaburi	3319	14.00412	99.54832	480
+kanchanadit	0	Kanchanadit	3314	9.16611	99.47014	100
+kanchanpur	0	Kanchanpur	1388	24.03592	92.19959	419
+kancharapara	1	Kānchrāpāra	1385	22.95998	88.42849	514
+kancheepuram	1	Kanchipuram	1363	12.83515	79.70006	535
+kanchi	1	Kanchipuram	1363	12.83515	79.70006	535
+kanchipuram	0	Kanchipuram	1363	12.83515	79.70006	535
+kanchipurami	1	Kanchipuram	1363	12.83515	79.70006	535
+kanchor	1	Kanhchor	1624	12.30665	106.04065	373
+kanchow	1	Ganzhou	635	25.84664	114.9326	630
+	1	Zhangye	613	38.93417	100.45167	571
+kanchrapara	0	Kānchrāpāra	1385	22.95998	88.42849	514
+kanchrapura	1	Kānchrāpāra	1385	22.95998	88.42849	514
+kanchuga	1	Kańczuga	2573	49.98346	22.41168	350
+kancipuram	1	Kanchipuram	1363	12.83515	79.70006	535
+kancipuramas	1	Kanchipuram	1363	12.83515	79.70006	535
+kancsanaburi	1	Kanchanaburi	3319	14.00412	99.54832	480
+kancsipuram	1	Kanchipuram	1363	12.83515	79.70006	535
+kancuga	1	Kańczuga	2573	49.98346	22.41168	350
+kanczuga	0	Kańczuga	2573	49.98346	22.41168	350
+kand	2	Tāzeh Kand	1420	37.9801	46.001	330
+	2	Yengī Kand	1420	37.289	46.1538	303
+kand e khusheh mehr	2	Tāzeh Kand-e Khūsheh Mehr	1420	37.29436	46.09849	314
+kand e seyyedlar	2	Yengī Kand-e Seyyedlar	1438	36.45229	48.25846	307
+kanda	0	Kanda	1520	33.78333	130.98333	458
+	1	Taira	1518	35.63333	137.33333	331
+	1	The Quarter	58	18.20799	-63.04178	100
+kanda awajicho	0	Kanda-awajichō	1528	35.69685	139.76744	307
+kanda jinbocho	0	Kanda-jinbōchō	1528	35.69559	139.75642	351
+kandabong	0	Kandabong	2550	9.6859	123.0728	338
+	1	Candabong	2550	9.73376	124.53616	338
+kandaga	2	Kiougou-Kandaga	268	11.79258	0.07531	324
+kandagach	1	Kandyagash	1703	49.46917	57.41865	445
+kandagar	1	Kandahār	25	31.61332	65.71013	572
+kandagash	1	Kandyagash	1703	49.46917	57.41865	445
+kandahar	0	Kandahār	25	31.61332	65.71013	572
+	0	Kandahār	1369	18.87312	77.19231	440
+kandaharo	1	Kandahār	25	31.61332	65.71013	572
+kandaj	1	Kanḏay	39	34.9536	70.77897	100
+kandak	1	Qandax	192	41.47546	46.54128	322
+kandakh	1	Qandax	192	41.47546	46.54128	322
+kandakli	0	Kandaklī	1427	36.5736	61.0557	318
+kandal	2	Roka Kandal	1624	12.46134	106.02807	370
+	2	Sithor Kandal	1626	11.77264	105.38274	100
+kandal stueng	0	Kandal Stueng	1617	11.4135	104.82648	100
+kandala	1	Qandala	3217	11.47197	49.87282	429
+kandalaksa	1	Kandalaksha	2812	67.15123	32.41284	458
+kandalakscha	1	Kandalaksha	2812	67.15123	32.41284	458
+kandalaksha	0	Kandalaksha	2812	67.15123	32.41284	458
+kandalaksja	1	Kandalaksha	2812	67.15123	32.41284	458
+kandalaksza	1	Kandalaksha	2812	67.15123	32.41284	458
+kandalaska	1	Kandalaksha	2812	67.15123	32.41284	458
+kandalloor	0	Kandalloor	1379	9.1756	76.47129	430
+kandamkunnu	0	Kandamkunnu	1379	11.86948	75.58079	421
+kandana	0	Kandana	1769	7.048	79.8937	452
+	1	Candiana	1462	45.22184	11.99256	305
+kandanassery	1	Kandānisshēri	1379	10.59787	76.07583	417
+kandangan	0	Kandangan	1320	-2.7837	115.2772	100
+kandania	1	Kardania	249	24.09012	90.5674	330
+kandanissheri	0	Kandānisshēri	1379	10.59787	76.07583	417
+kandanur	0	Kandanūr	1363	10.10371	78.82537	389
+kandanvilai	0	Kandanvilai	1363	8.20677	77.32813	387
+kandaparha	1	Khandpara	1387	20.26436	85.17673	396
+kandapoga	1	Kondopoga	2820	62.20406	34.26932	454
+kandar	1	Kondor	1429	36.26293	49.72484	314
+	1	Kendahe	1294	3.68745	125.40176	100
+	2	Imouzzer Kandar	1899	33.72871	-5.01092	432
+kandari	0	Kandāri	1369	21.06076	75.8098	421
+kandasar	0	Kandasar	1387	20.84161	85.14254	382
+kandau	1	Kandava	1843	57.04087	22.77466	351
+kandava	0	Kandava	1843	57.04087	22.77466	351
+kanday	0	Kanḏay	39	34.9536	70.77897	100
+kande	0	Kandé	3313	9.95778	1.04472	411
+	1	Candé	1021	47.56077	-1.03739	344
+kande na bevronu	1	Candé-sur-Beuvron	1019	47.49499	1.25937	310
+kande sjur bevron	1	Candé-sur-Beuvron	1019	47.49499	1.25937	310
+kandeh	2	Now Kandeh	1424	36.73743	53.90899	382
+	2	Sālī Kandeh	1424	36.77266	54.0774	321
+kandehar	1	Kandahār	25	31.61332	65.71013	572
+kandel	0	Kandel	749	49.08277	8.1972	392
+kandela	1	Candela	1460	41.13601	15.51537	334
+	1	Candela	2285	26.8384	-100.6663	318
+kandelaria	1	Candelaria	2557	13.93111	121.42333	514
+	1	Candelaria	952	28.3548	-16.37268	439
+kandelarii	1	Candelaria	952	28.3548	-16.37268	439
+kandelarija	1	Candelaria	952	28.3548	-16.37268	439
+	1	Candelaria	2284	18.18688	-91.04009	399
+kandelarija loksicha	1	Candelaria Loxicha	2275	15.92659	-96.49193	332
+kandelarija portesuelo	1	Candelaria Portezuelo	2272	19.04194	-97.70083	301
+kandeleda	1	Candeleda	959	40.15521	-5.24045	371
+kandelus	1	Kandolūs	1419	36.32376	51.5675	304
+kandenavolu	1	Kurnool	1371	15.82887	78.03602	566
+kandengeza	0	KaNdengeza	3845	-23.26352	30.39554	311
+kandern	0	Kandern	748	47.71393	7.66237	391
+kandershteg	1	Kandersteg	540	46.49467	7.67326	305
+kandersteg	0	Kandersteg	540	46.49467	7.67326	305
+kandete	0	Kandete	3562	-9.15	33.8	401
+kandhar	1	Kandahār	25	31.61332	65.71013	572
+kandhkot	0	Kandhkot	2566	28.24574	69.17974	500
+kandhla	0	Kāndhla	1366	29.32104	77.27101	464
+kandi	0	Kandi	324	11.13417	2.93861	475
+	0	Kāndi	1385	23.95946	88.04018	474
+	1	Kandy	1774	7.2906	80.6336	505
+	1	Candia	3652	43.07786	-71.27673	364
+	2	Kord Kandī	1420	37.95667	46.95583	365
+	2	Yūzbāsh Kandī	1420	37.1019	46.1148	323
+	2	Pīr Kandī	1422	38.71505	45.10367	309
+kandia	1	Candia	3652	43.07786	-71.27673	364
+kandiana	1	Candiana	1462	45.22184	11.99256	305
+kandiari	0	Kandiari	2566	26.9155	68.52193	384
+kandiaro	0	Kandiaro	2566	27.05918	68.21022	465
+kandidoni	1	Candidoni	1456	38.50548	16.0863	244
+kandiedougou	1	Kandyédougou	577	8.44852	-6.10134	321
+kandija	1	Candia	3652	43.07786	-71.27673	364
+kandilichera	1	Candilichera	959	41.70434	-2.30123	232
+kandilli	0	Kandilli	3497	39.90587	40.83662	100
+kandin	1	Kangding	614	30.00222	101.9569	500
+kandingilan	1	Kadingilan	2552	7.60111	124.90861	385
+kandira	0	Kandıra	3506	41.07	30.15262	421
+kandis	1	Kandy	1774	7.2906	80.6336	505
+	1	Kandi	324	11.13417	2.93861	475
+kandiye	1	Irákleion	1122	35.32787	25.14341	514
+kandjak	1	Candiac	470	45.38338	-73.51587	420
+kandkali	1	Kandaklī	1427	36.5736	61.0557	318
+kandla	0	Kāndla	1378	23.03333	70.21667	441
+kandler makafi	1	Candler-McAfee	3632	33.72672	-84.27246	436
+kandloos	1	Kandolūs	1419	36.32376	51.5675	304
+kandlus	1	Kandolūs	1419	36.32376	51.5675	304
+kando	1	Taira	1518	35.63333	137.33333	331
+	1	Cando	3650	48.48667	-99.20986	305
+kandoeng	0	Kandoeng	1618	11.29163	104.84103	453
+kandolus	0	Kandolūs	1419	36.32376	51.5675	304
+kandong	1	Kangdong-ŭp	1662	39.1425	126.09611	446
+kandopleu	0	Kandopleu	565	7.59087	-7.61571	330
+kandor	0	Kandor	1433	34.69141	48.27005	311
+kandos	0	Kandos	155	-32.85772	149.96832	312
+kandra	0	Kāndra	1389	22.8517	86.05192	391
+kandragadia	0	Kandragādia	1387	21.00724	85.73745	374
+kandri	0	Kandri	1369	21.24297	79.23911	403
+	0	Kāndri	1369	21.4203	79.27663	392
+kandrian	0	Kandrian	2544	-6.20655	149.54744	301
+kandry	0	Kandry	2800	54.56667	54.11667	408
+kandry amineva	1	Kandry	2800	54.56667	54.11667	408
+kandrzin	1	Kędzierzyn-Koźle	2586	50.34984	18.22606	482
+kandrzin kozle	1	Kędzierzyn-Koźle	2586	50.34984	18.22606	482
+kandrzin pogorzelletz	1	Kędzierzyn-Koźle	2586	50.34984	18.22606	482
+kandu	1	Kandor	1433	34.69141	48.27005	311
+kanduga	1	Konduga	2366	11.65331	13.41787	413
+kandukur	0	Kandukūr	1371	15.21542	79.9039	476
+kandva	1	Khandwa	1377	21.82427	76.35086	530
+kandy	0	Kandy	1774	7.2906	80.6336	505
+kandyagach	1	Kandyagash	1703	49.46917	57.41865	445
+kandyagash	0	Kandyagash	1703	49.46917	57.41865	445
+kandyedougou	0	Kandyédougou	577	8.44852	-6.10134	321
+kandza	1	Leondárion	1130	37.987	23.85518	377
+kane	0	Kane	3639	41.66284	-78.81114	356
+	1	Kanye	445	-24.96675	25.33273	468
+	1	Le Cannet	1026	43.57662	7.01912	464
+kane an russijon	1	Canet-en-Roussillon	1027	42.7	3.01667	405
+kane de mor	1	Le Cannet-des-Maures	1026	43.39236	6.33966	360
+kanebli	1	Kanébly	565	7.48122	-7.03262	398
+kanebly	0	Kanébly	565	7.48122	-7.03262	398
+kanech	1	Canach	1820	49.60694	6.32583	324
+kanegasaki	0	Kanegasaki	1554	39.2	141.11667	419
+kanegasaki cho	1	Kanegasaki	1554	39.2	141.11667	419
+kanegem	0	Kanegem	255	51.0129	3.40188	308
+kaneguera	0	Kanéguéra	567	8.69287	-4.67777	310
+kanegusuku	0	Kanegusuku	1512	26.19698	127.72591	461
+kaneh bist	1	Kenevīst	1427	36.2934	59.8232	357
+kanehri uorf	1	Canary Wharf	1038	51.50519	-0.02085	457
+kanejdijan	1	Canadian	3618	35.91282	-100.38208	348
+kanejpur	2	Dihi Kanejpur	253	23.21618	89.19864	303
+kaneki	1	Sīrīk	1443	26.51424	57.10331	371
+kaneko	1	Kanekomachi	1526	36.41097	138.99621	457
+kanekomachi	0	Kanekomachi	1526	36.41097	138.99621	457
+kanel	0	Kanel	3201	15.4916	-13.17627	418
+kanela	1	Canela	380	-29.35622	-50.81357	466
+kanelas	1	Canelas	2292	25.12452	-106.54644	287
+kanelones	1	Canelones	3678	-34.52381	-56.28215	438
+kanelovskaja	1	Kanelovskaya	2821	46.5896	39.1944	364
+kanelovskaya	0	Kanelovskaya	2821	46.5896	39.1944	364
+kanelton	1	Cannelton	3622	37.91144	-86.74443	318
+kaneohe	0	Kaneohe	3667	21.39994	-157.79895	454
+kaneohe station	1	Marine Corps Base Hawaii - MCBH	3667	21.44336	-157.74981	398
+kaneohe station cdp	1	Marine Corps Base Hawaii - MCBH	3667	21.44336	-157.74981	398
+kaneokhe	1	Kaneohe	3667	21.39994	-157.79895	454
+kanepi	0	Kanepi	907	57.98306	26.75639	281
+kanerkinden	0	Känerkinden	539	47.41188	7.83716	100
+kanesville	1	Council Bluffs	3648	41.26194	-95.86083	480
+kanet an rusijon	1	Canet-en-Roussillon	1027	42.7	3.01667	405
+kanete	1	Cañete	584	-37.80128	-73.39616	400	37.80° S 73.40° W
+kanete la real	1	Cañete la Real	947	36.95154	-5.0244	332
+kaneu	1	Kaniv	3594	49.75187	31.47003	437
+kanev	1	Kaniv	3594	49.75187	31.47003	437
+kanevskaia	1	Kanevskaya	2821	46.09534	38.97691	466
+kanevskaja	1	Kanevskaya	2821	46.09534	38.97691	466
+kanevskaya	0	Kanevskaya	2821	46.09534	38.97691	466
+kanewskaja	1	Kanevskaya	2821	46.09534	38.97691	466
+kaneyama	0	Kaneyama	1514	38.88389	140.33667	372
+	1	Nakagawa	1535	37.47167	139.52902	327
+kaneyama machi	1	Kaneyama	1514	38.88389	140.33667	372
+kanezhan	1	Canéjan	1015	44.763	-0.65443	374
+kanfanar	0	Kanfanar	1241	45.12194	13.83917	269
+kanfild	1	Canfield	3627	41.02506	-80.76091	387
+kanfrank	1	Canfranc	956	42.71628	-0.52563	278
+kang	0	Kang	437	-23.67518	22.78762	383
+	1	Zuitai	613	33.33083	105.60467	443
+	1	Anmenkou	613	33.27783	105.6269	394
+	2	Yio Chu Kang	2950	1.39111	103.85139	445
+kang cha	1	Shaliuhe	612	37.326	100.13439	411
+kang ge	1	Kanggye	1668	40.96946	126.58523	532
+kang hsien	1	Zuitai	613	33.33083	105.60467	443
+	1	Anmenkou	613	33.27783	105.6269	394
+kang hsien ku chih	1	Zuitai	613	33.33083	105.60467	443
+kang jagir	0	Kang Jāgīr	1383	31.08507	75.82933	310
+kang lo	1	Fucheng	613	35.3725	103.70556	100
+kang lo hsien	1	Fucheng	613	35.3725	103.70556	100
+kang lo i	1	Bofeng	611	44.15568	87.98301	100
+kang lo she chih chu	1	Fucheng	613	35.3725	103.70556	100
+kang ma	1	Kangmar	609	28.55953	89.68009	100
+	1	Kambaxoi	609	28.3	88.53333	100
+kang ma tsung	1	Kambaxoi	609	28.3	88.53333	100
+kang meas	0	Kang Meas	1635	11.94627	105.27491	100
+kang mng chhi	1	Jiangmen	634	22.58333	113.08333	625
+kang neung	1	Gangneung	1672	37.75266	128.87239	532
+kang new town	2	Choa Chu Kang New Town	2951	1.3825	103.74972	527
+kang ngei	1	Quảng Ngãi	3763	15.12047	108.79232	544
+kang noy	1	Kong Noy	1613	11.4394	104.8378	333
+kang pa	1	Kambaxoi	609	28.3	88.53333	100
+kang pa hsueh	1	Kambaxoi	609	28.3	88.53333	100
+kang pa tsung	1	Kambaxoi	609	28.3	88.53333	100
+kang pao	1	Kangbao	627	41.8502	114.59097	100
+kang pao cheng kuan	1	Kangbao	627	41.8502	114.59097	100
+kang ping chen	1	Kangping	631	42.73917	123.34944	100
+kang ping hsien	1	Kangping	631	42.73917	123.34944	100
+kang sahbu	0	Kang Sahbu	1383	31.21606	75.51482	343
+kang ting	1	Kangding	614	30.00222	101.9569	500
+kang ting hsien	1	Kangding	614	30.00222	101.9569	500
+kang yen	1	Quảng Yên	3761	20.9421	106.8027	100
+kangaba	0	Kangaba	2094	11.93333	-8.41667	424
+kangagui	0	Kangagui	569	5.71755	-6.80999	381
+kangaiba	1	Cangaiba	373	-23.49696	-46.52045	485
+kangal	0	Kangal	3456	39.23354	37.39111	408
+kangalasskiye kopi	1	Kangalassy	2851	62.34824	129.96471	324
+kangalassy	0	Kangalassy	2851	62.34824	129.96471	324
+kangalastsy	1	Kangalassy	2851	62.34824	129.96471	324
+kangalasy	1	Kangalassy	2851	62.34824	129.96471	324
+kangamba	1	Cangamba	96	-13.69775	19.85962	100
+kangan	1	Bandar-e Kangān	1440	27.83434	52.06306	478
+kangandala	1	Cangandala	99	-9.78333	16.43333	472
+kangani	0	Kangani	1641	-12.32102	44.4727	357
+	0	Kangani	3833	-12.73186	45.18694	301
+kanganpur	0	Kanganpur	2564	30.76468	74.12286	465
+kangar	0	Kangar	2313	6.4414	100.19862	481
+	1	Kangra	1368	32.09135	76.26267	398
+kangara	1	Kangaba	2094	11.93333	-8.41667	424
+kangarali budrukh	0	Kangarāli-budrukh	1370	15.90523	74.51128	402
+kangarali khurd	0	Kangarāli-khurd	1370	15.89535	74.49904	391
+kangare	0	Kangare	1582	-0.79569	36.8813	361
+kangaroo flat	0	Kangaroo Flat	156	-36.8	144.25	370
+kangaroo ground	0	Kangaroo Ground	156	-37.68919	145.2317	273
+kangaroo point	0	Kangaroo Point	154	-27.47679	153.0367	362
+kangas de onis	1	Cangas de Onís	965	43.3514	-5.12916	382
+kangas del narsea	1	Cangas del Narcea	965	43.18333	-6.55	416
+kangasala	0	Kangasala	984	61.46383	24.07602	454
+kangasala vald	1	Kangasala	984	61.46383	24.07602	454
+kangaslampi	0	Kangaslampi	994	62.29563	28.25289	321
+kangasniemi	0	Kangasniemi	991	61.99357	26.64785	370
+kangavar	0	Kangāvar	1436	34.5043	47.9653	471
+kangayam	0	Kangayam	1363	11.00599	77.5609	451
+kangaz	1	Congaz	1910	46.10744	28.59303	392
+kangazchik verkhniy	1	Congazcicul de Sus	1910	46.33158	28.56418	307
+kangbao	0	Kangbao	627	41.8502	114.59097	100
+kangbapleu	0	Kangbapleu	565	7.18771	-7.98362	335
+kangding	0	Kangding	614	30.00222	101.9569	500
+kangdong	1	Kangdong-ŭp	1662	39.1425	126.09611	446
+kangdong up	0	Kangdong-ŭp	1662	39.1425	126.09611	446
+kangduo	0	Kangduo	613	35.03431	103.52451	337
+kange	1	Kanggye	1668	40.96946	126.58523	532
+kangema	0	Kangema	1582	-0.68553	36.96463	381
+kangeyanallur	0	Kangeyanallur	1363	12.95081	79.15062	418
+kanggye	0	Kanggye	1668	40.96946	126.58523	532
+kanggye si	1	Kanggye	1668	40.96946	126.58523	532
+kangiri	1	Çankırı	3515	40.59995	33.6153	496
+kangiwa	0	Kangiwa	2353	12.55339	3.81814	407
+kangkai tebrau	1	Kampung Kangkar Teberau	2303	1.532	103.7549	562
+kangkar baharu	1	Kangkar Baru	2303	1.9891	103.0826	360
+kangkar baru	0	Kangkar Baru	2303	1.9891	103.0826	360
+kangkar chaah	1	Chaah	2303	2.249	103.048	407
+kangkar masai	1	Masai	2303	1.4907	103.8788	515
+kangkar plintong	1	Pelentong	2303	1.5243	103.824	577
+kangkar pulai	2	Kampung Kangkar Pulai	2303	1.5591	103.5863	342
+kangkar pulai village	1	Kampung Kangkar Pulai	2303	1.5591	103.5863	342
+kangkar sedili kechil	1	Kangkar Sedili Kecil	2303	1.75	104.15	303
+kangkar sedili kecil	0	Kangkar Sedili Kecil	2303	1.75	104.15	303
+kangkar skudai	1	Skudai	2303	1.53741	103.65779	490
+kangkar teberau	1	Kampung Kangkar Teberau	2303	1.532	103.7549	562
+kangkong	0	Kangkong	2299	6.0005	100.34463	378
+kangle	0	Kangle	624	31.11278	109.42964	455
+	0	Kangle	635	28.09557	114.45007	100
+	1	Fucheng	613	35.3725	103.70556	100
+kangle jiedao	1	Kangle	635	28.09557	114.45007	100
+kangle xian	1	Fucheng	613	35.3725	103.70556	100
+kangle zhen	1	Kangle	624	31.11278	109.42964	455
+	1	Kangle	635	28.09557	114.45007	100
+kangly	0	Kangly	2805	44.25444	43.03083	354
+kangma	1	Kangmar	609	28.55953	89.68009	100
+kangma zhen	1	Kangmar	609	28.55953	89.68009	100
+kangmar	0	Kangmar	609	28.55953	89.68009	100
+kangniwala	1	Chak One Hundred Seventeen Nine Left	2564	30.49799	73.0799	372
+kangnjong	1	Kangnyŏng	1659	37.9075	125.51	503
+kangnung	1	Gangneung	1672	37.75266	128.87239	532
+kangnyong	0	Kangnyŏng	1659	37.9075	125.51	503
+kangnyong ni	1	Kangnyŏng	1659	37.9075	125.51	503
+kangnyong up	1	Kangnyŏng	1659	37.9075	125.51	503
+kango	0	Kango	1033	0.17175	10.10905	376
+kangolo	1	Kongolo	487	-5.38532	27.00029	494
+kangombi	1	Cangombe	96	-14.43524	20.03532	100
+kangote	1	Cangote	109	-12.7313	16.63138	100
+kangping	0	Kangping	624	30.97841	109.24458	393
+	0	Kangping	631	42.73917	123.34944	100
+kangping xian	1	Kangping	631	42.73917	123.34944	100
+kangping xiang	1	Kangping	624	30.97841	109.24458	393
+kangpokpi	0	Kāngpokpi	1373	25.15273	93.97167	387
+kangra	0	Kangra	1368	32.09135	76.26267	398
+kangrali bk	1	Kangarāli-budrukh	1370	15.90523	74.51128	402
+kangrali kh	1	Kangarāli-khurd	1370	15.89535	74.49904	391
+kangrassou aluibo	0	Kangrassou Aluibo	573	6.71367	-4.76529	309
+kangreta	0	Kangréta	566	6.79915	-6.04175	322
+kangsar	1	Kuala Kangsar	2301	4.76667	100.93333	459
+kangson	0	Kangsŏn	1661	38.93639	125.58111	501
+kangson ni	1	Kangsŏn	1661	38.93639	125.58111	501
+kangson nodongjagu	1	Kangsŏn	1661	38.93639	125.58111	501
+kanguaretama	1	Canguaretama	364	-6.38	-35.12889	447
+kanguele	0	Kanguélé	575	8.11152	-2.71527	364
+kanguerasso	0	Kanguérasso	567	8.54791	-4.34636	307
+kangueresso	1	Kanguérasso	567	8.54791	-4.34636	307
+kangumbe	1	Cangumbe	96	-11.95662	19.20339	100
+kangun	1	Bandar-e Kangān	1440	27.83434	52.06306	478
+kangundo	0	Kangundo	1562	-1.30342	37.34813	401
+kangundu	1	Kangundo	1562	-1.30342	37.34813	401
+kangxian	1	Zuitai	613	33.33083	105.60467	443
+kangyong ni	1	Kangnyŏng	1659	37.9075	125.51	503
+kangyے	1	Kanggye	1668	40.96946	126.58523	532
+kanh hoa	1	Nha Trang	3760	12.24507	109.19432	576
+	1	Diên Khánh	3760	12.2549	109.09332	100
+kanhan	0	Kanhān	1369	21.22899	79.2398	436
+kanhangad	0	Kanhangad	1379	12.30814	75.10632	510
+kanhasso	1	Kahanso	574	9.25291	-7.60622	327
+kanhaway	1	Canhaway	2550	9.7501	124.4722	350
+kanhchor	0	Kanhchor	1624	12.30665	106.04065	373
+kanhe	1	Kanbe	2102	16.70728	96.00168	476
+kanheipur	0	Kanheipur	1387	20.57953	85.97976	366
+kanhirode	0	Kanhirode	1379	11.91842	75.4645	419
+kanho ri	1	Gampo	1670	35.80538	129.5011	100
+kanhoka	1	Canhoca	97	-9.25	14.68333	100
+kanhouebli	2	Péhé Kanhouébli	565	6.47505	-8.47385	301
+kanhulao	1	Canjulao	2550	9.6605	124.3532	343
+kani	0	Kani	1518	35.40435	137.05595	501
+	0	Kani	577	8.47807	-6.60509	406
+	2	Sar Kāṉī	39	34.79023	71.10962	100
+kani chavar	1	Chavār	1425	33.6953	46.2979	377
+kani chawar	1	Chavār	1425	33.6953	46.2979	377
+kani chhi	1	Kani	1518	35.40435	137.05595	501
+kani keli	0	Kani-Kéli	3840	-12.95361	45.10333	369
+kani mase	1	Kānī Māsī	1398	37.22781	43.43732	100
+kani masi	0	Kānī Māsī	1398	37.22781	43.43732	100
+kani masy	1	Kānī Māsī	1398	37.22781	43.43732	100
+kani sur	0	Kānī Sūr	1423	36.0583	45.7481	311
+kani ነshini	1	Khān Neshīn	29	30.5488	63.7888	441
+kaniama	1	Kanyama	489	-7.51668	24.17404	490
+kanianka	0	Kanianka	3180	48.8164	18.58541	359
+kaniasso	0	Kaniasso	574	9.81471	-7.5125	352
+kanibadam	1	Konibodom	3392	40.29414	70.43122	532
+kanibolotskaya	1	Kalnibolotskaya	2821	46.00583	40.45682	382
+kanice	0	Kanice	734	49.26371	16.71452	305
+kanida	1	Kanita	1552	41.04225	140.64357	373
+kanidjidougou	1	Kandyédougou	577	8.44852	-6.10134	321
+kanie	0	Kanie	1547	35.13333	136.8	456
+	1	Kanye	445	-24.96675	25.33273	468
+kaniemene	0	Kaniéméné	567	8.27995	-4.56039	310
+kaniene	0	Kaniéné	567	8.6944	-4.7099	318
+	0	Kaniéné	571	9.36612	-6.62764	310
+kaniete la real	1	Cañete la Real	947	36.95154	-5.0244	332
+kanifing	0	Kanifing	1102	13.44639	-16.67444	423
+kanigiri	0	Kanigiri	1371	15.40555	79.50694	440
+kanigiri u	0	Kanigiri U	1371	15.40637	79.50702	457
+kanigusuku	1	Kanegusuku	1512	26.19698	127.72591	461
+kanihani	1	Bekirhan	3462	38.14086	41.29351	100
+kanije	1	Nagykanizsa	1282	46.45347	16.99104	468
+kanikosa de la serra	1	Canicosa de la Sierra	959	41.93673	-3.04089	276
+kaniljas de asejtuno	1	Canillas de Aceituno	947	36.87303	-4.08254	335
+kanilo	1	Canillo	1	42.5676	1.59756	352
+kanimbla	0	Kanimbla	154	-16.92307	145.72158	312
+kanimekh	1	Konimex	3697	40.27593	65.14511	100
+kanina	1	Kanīna Khās	1372	28.33093	76.31099	411
+kanina khas	0	Kanīna Khās	1372	28.33093	76.31099	411
+kaninde	1	Canindé	365	-4.35889	-39.31167	489
+kaningina	1	Mzuzu	2264	-11.46556	34.02071	540
+kaningow	1	Keningau	2306	5.3378	116.1602	489
+kanino	1	Canino	1469	42.46592	11.75294	369
+kanion siti	1	Canyon City	3665	44.3896	-118.95023	283
+kanionvill	1	Canyonville	3665	42.92734	-123.28117	328
+kaniow	0	Kaniów	2579	49.94316	19.05098	348
+	0	Kaniów	2575	50.98577	20.66391	310
+	1	Kaniv	3594	49.75187	31.47003	437
+kanires	1	Karlıova	3485	39.29044	41.00594	395
+kanisa	1	Novi Kneževac	2776	46.05	20.1	391
+kanisail pt i	0	Kanisail Pt I	1386	24.85509	92.37002	387
+kanisal	1	Caniçal	2677	32.73834	-16.73836	359
+kanischa	1	Nagykanizsa	1282	46.45347	16.99104	468
+kanisteo	1	Canisteo	3645	42.27035	-77.60582	335
+kanisur	1	Kānī Sūr	1423	36.0583	45.7481	311
+kanita	0	Kanita	1552	41.04225	140.64357	373
+kanitas de felipe peskador	1	Cañitas de Felipe Pescador	2289	23.60684	-102.72627	379
+kanitelegue	0	Kanitélégué	571	9.6368	-6.22956	313
+kanitz	1	Dolní Kounice	734	49.07011	16.46492	338
+kaniv	0	Kaniv	3594	49.75187	31.47003	437
+kaniva	1	Kaniv	3594	49.75187	31.47003	437
+kanivas	1	Kaniv	3594	49.75187	31.47003	437
+kanivska	1	Kanevskaya	2821	46.09534	38.97691	466
+kanivtsi	2	Velyki Kanivtsi	3594	49.60473	32.34594	315
+kaniw	1	Kaniv	3594	49.75187	31.47003	437
+kaniya mase	1	Kānī Māsī	1398	37.22781	43.43732	100
+kaniya xezalan	1	Akçakale	3486	36.71111	38.9475	451
+kaniyambadi	0	Kaniyambādi	1363	12.81181	79.13403	398
+kaniyarakod kizhakumuri	0	Kaniyārakōd-Kizhakumuri	1379	10.74409	76.4339	412
+kaniyarkode	1	Kaniyārakōd-Kizhakumuri	1379	10.74409	76.4339	412
+kaniyur	0	Kaniyūr	1363	11.09297	77.15605	408
+kanizh	0	Kanizh	3600	48.72143	31.93073	306
+kanizha	1	Nagykanizsa	1282	46.45347	16.99104	468
+	1	Kanjiža	2776	46.06667	20.05	401
+kanizsa	1	Kanjiža	2776	46.06667	20.05	401
+	1	Novi Kneževac	2776	46.05	20.1	391
+kanjakumari	1	Kanniyākumāri	1363	8.09008	77.53841	435
+kanjamero	1	Cañamero	948	39.37995	-5.38857	321
+kanjan	2	Mamu Kanjan	2564	30.83044	72.79943	450
+kanjari	0	Kanjari	1378	22.61243	72.92107	425
+kanje	1	Kanye	445	-24.96675	25.33273	468
+kanjerso	1	Conyers	3632	33.66761	-84.01769	420
+kanjhawala	0	Kanjhawāla	1393	28.73675	77.00516	401
+kanjia	0	Kanjia	622	36.37227	119.58208	488
+kanjija	1	Kanjiža	2776	46.06667	20.05	401
+kanjikkovil	0	Kānjikkovil	1363	11.36888	77.59618	405
+kanjikoil	1	Kānjikkovil	1363	11.36888	77.59618	405
+kanjippuram	1	Kanchipuram	1363	12.83515	79.70006	535
+kanjiramkulam	0	Kanjiramkulam	1379	8.35983	77.05253	430
+kanjiza	0	Kanjiža	2776	46.06667	20.05	401
+kanjon	1	Canyon	3618	34.98033	-101.9188	417
+kanjon dej	1	Canyon Day	3655	33.78477	-110.02649	309
+kanjon dejs	1	Canyon Day	3655	33.78477	-110.02649	309
+kanjon lejk	1	Canyon Lake	3656	33.68502	-117.27309	404
+kanjon siti	1	Canyon City	3665	44.3896	-118.95023	283
+kanjonvill	1	Canyonville	3665	42.92734	-123.28117	328
+kanjuehlas	1	Cañuelas	114	-35.05379	-58.76205	462
+kanjutillo	1	Canutillo	3618	31.91149	-106.60027	380
+kanjuv	1	Kaniów	2575	50.98577	20.66391	310
+kank hoa	1	Diên Khánh	3760	12.2549	109.09332	100
+kankaanpaa	0	Kankaanpää	996	61.8	22.41667	410
+kankaanpaeae	0	Kankaanpää	996	61.8	22.41667	410
+kankaanpjaa	1	Kankaanpää	996	61.8	22.41667	410
+kankab	1	Kancab	2278	20.19547	-89.34581	345
+kankab chen	1	Kancabchén	2279	19.71492	-88.86211	304
+kankabchen	1	Kancabchén	2279	19.71492	-88.86211	304
+kankakee	0	Kankakee	3633	41.12003	-87.86115	443
+kankaki	1	Kankakee	3633	41.12003	-87.86115	443
+kankal	1	Cancale	1022	48.6766	-1.85216	376
+kankan	0	Kankan	1110	10.38542	-9.30568	535
+kankanas	1	Kankan	1110	10.38542	-9.30568	535
+kankanhalli	1	Kanakapura	1370	12.54654	77.42005	473
+kankara	0	Kankara	2358	11.93114	7.41115	398
+kankauli	0	Kankauli	1369	16.26609	73.71217	422
+kankavali	1	Kankauli	1369	16.26609	73.71217	422
+kankaven	1	Cancale	1022	48.6766	-1.85216	376
+kankavli	1	Kankauli	1369	16.26609	73.71217	422
+kanke	0	Kānke	1389	23.43478	85.32059	424
+kanker	0	Kānker	1382	20.27193	81.49177	457
+kankhangad	1	Kanhangad	1379	12.30814	75.10632	510
+kanki wahid	1	Ganki Un	2152	16.21413	-13.24037	405
+kankia	0	Kankia	2358	12.54637	7.82254	100
+kankintu	0	Kankintú	2489	8.84627	-81.81272	309
+kankipad	1	Kankipādu	1371	16.4353	80.76715	417
+kankipadu	0	Kankipādu	1371	16.4353	80.76715	417
+kankiwahid	1	Ganki Un	2152	16.21413	-13.24037	405
+kankiya	1	Kankia	2358	12.54637	7.82254	100
+kanko	1	Hamhŭng	1664	39.91833	127.53639	575
+kankoeyue	1	Dadaşköy	3497	39.94489	41.25465	100
+kankon	0	Kānkon	1374	15.02698	74.04617	410
+	1	Cancon	1015	44.53602	0.62512	314
+kankord	1	Concord	3652	43.20814	-71.53757	464
+kankossa	0	Kankossa	2153	15.93891	-11.52701	391
+kankoun	1	Cancún	2279	21.17429	-86.84656	595
+kankoyu	1	Dadaşköy	3497	39.94489	41.25465	100
+kankrabari dovan	0	kankrabari Dovan	2439	27.62881	85.45934	400
+kankrou	2	Kouakou-Kankrou	575	7.96895	-3.62765	330
+kanksok	1	Kanxoc	2278	20.61555	-88.09764	350
+kankuk	1	Cancuc	2274	16.91667	-92.48333	370
+kankun	1	Cancún	2279	21.17429	-86.84656	595
+kankuna	1	Cancún	2279	21.17429	-86.84656	595
+kankunas	1	Cancún	2279	21.17429	-86.84656	595
+kankuzo	1	Cankuzo	311	-3.2186	30.5528	375
+kanlagay	0	Kanlagay	2558	5.87568	121.29146	335
+kanli kastellion	1	Profítis Ilías	1122	35.20555	25.09985	317
+kanliavsar	0	Kanlıavşar	3486	37.21646	38.30936	100
+kanlica	0	Kanlıca	3503	41.10024	29.06675	330
+kanlidzha	1	Marmashen	86	40.83486	43.7779	321
+kanlija	1	Kanlıca	3503	41.10024	29.06675	330
+kanluran	0	Kanluran	2557	14.41667	120.85	337
+kanmaki	0	Kanmaki	1524	34.56419	135.70627	436
+kanmor	1	Canmore	468	51.08335	-115.35206	415
+kann	1	Cannes	1026	43.55135	7.01275	487
+kann ekljuz	1	Cannes-Écluse	1024	48.36303	2.98748	346
+kanna	1	Manba	1526	36.11667	138.91667	322
+	1	Canna	1456	40.09484	16.50378	289
+	2	Kafr Kannā	1331	32.7466	35.34242	436
+kannabe	1	Kannabechō-yahiro	1540	34.55808	133.41796	461
+kannabecho yahiro	0	Kannabechō-yahiro	1540	34.55808	133.41796	461
+kannad	0	Kannad	1369	20.25684	75.13786	462
+	1	Cannes	1026	43.55135	7.01275	487
+kannadiparamba	0	Kannadiparamba	1379	11.93722	75.40308	414
+kannamangalam	0	Kannamangalam	1379	11.07543	75.98522	462
+	0	Kannamangalam	1363	12.75211	79.14783	387
+kannami	1	Kamizawa	1538	35.10151	138.95398	457
+kannampalaiyam	0	Kannampālaiyam	1363	10.99544	77.09904	420
+kannanendal	0	Kannānendal	1363	9.96487	78.14159	449
+kannangad	1	Kanhangad	1379	12.30814	75.10632	510
+kannankurichchi	0	Kannānkurichchi	1363	11.69691	78.17941	430
+kannankurichi	1	Kannānkurichchi	1363	11.69691	78.17941	430
+kannanlahti	1	Kandalaksha	2812	67.15123	32.41284	458
+kannanlaksi	1	Kandalaksha	2812	67.15123	32.41284	458
+kannanoor	1	Kannanūr	1363	8.27929	77.29224	389
+kannanur	0	Kannanūr	1363	8.27929	77.29224	389
+	1	Samayapuram	1363	10.92392	78.74348	374
+	2	South Kannanur	1363	10.91938	78.74012	412
+kannapah	1	Kanepi	907	57.98306	26.75639	281
+kannapalayam	0	Kannapalayam	1363	13.09089	80.0997	367
+kannapolis	0	Kannapolis	3636	35.48736	-80.62173	466
+kannapuram	0	Kannapuram	1379	11.98434	75.30414	427
+kannas	1	Cannes	1026	43.55135	7.01275	487
+kannash	1	Cannes	1026	43.55135	7.01275	487
+kannaudzh	1	Kannauj	1366	27.05524	79.9188	488
+kannauj	0	Kannauj	1366	27.05524	79.9188	488
+kannavam	0	Kannavam	1379	11.8445	75.66266	395
+kannawurf	0	Kannawurf	744	51.26667	11.13333	271
+kanne	0	Kanne	255	50.81331	5.66946	308
+kannelmaeki	0	Kannelmäki	989	60.24181	24.88575	412
+kannelmaki	0	Kannelmäki	989	60.24181	24.88575	412
+kannelton	1	Cannelton	3622	37.91144	-86.74443	318
+kannes	1	Cannes	1026	43.55135	7.01275	487
+kanni	1	Cannes	1026	43.55135	7.01275	487
+kanniakumari	1	Kanniyākumāri	1363	8.09008	77.53841	435
+kannir dup	1	San Ignacio de Tupile	2487	9.29505	-78.15501	316
+kannivadi	0	Kannivādi	1363	10.37941	77.83026	402
+kanniyakumar	1	Kanniyākumāri	1363	8.09008	77.53841	435
+kanniyakumari	0	Kanniyākumāri	1363	8.09008	77.53841	435
+kannobio	1	Cannobio	1467	46.06233	8.69628	365
+kannod	0	Kannod	1377	22.66764	76.74286	425
+kannok	1	Cannock	1038	52.69045	-2.03085	494
+kannon ehjr fors bejs	1	Cannon Air Force Base	3657	34.39689	-103.32444	335
+kannon fols	1	Cannon Falls	3649	44.50691	-92.90548	361
+kannonji	1	Kan’onjichō	1511	34.1276	133.64598	476
+kannonkoski	0	Kannonkoski	993	62.96667	25.25	307
+kannonzi	1	Kan’onjichō	1511	34.1276	133.64598	476
+kannorhoba	1	Kanoroba	571	9.11088	-6.12238	394
+kannoura	0	Kannoura	1516	33.55	134.3	334
+kanntae	1	Cannes	1026	43.55135	7.01275	487
+kannula	1	Cannole	1460	40.16592	18.36456	322
+kannur	0	Kannur	1379	11.86752	75.35763	480
+kannus	0	Kannus	995	63.9	23.9	372
+kannuർ	1	Kannur	1379	11.86752	75.35763	480
+kanny	1	Cannes	1026	43.55135	7.01275	487
+kannyn	1	Gangneung	1672	37.75266	128.87239	532
+kannyon	1	Kangnyŏng	1659	37.9075	125.51	503
+kano	0	Kano	2360	12.00012	8.51672	669
+	0	Kanō	1534	34.49323	135.63887	420
+kanoas	1	Canoas	380	-29.91778	-51.18361	552
+kanoasas	1	Canoas	380	-29.91778	-51.18361	552
+kanodar	0	Kānodar	1378	24.08932	72.39354	409
+kanoe	1	Canohès	1027	42.65192	2.83418	368
+kanoes	1	Canohès	1027	42.65192	2.83418	368
+kanoga park	1	Canoga Park	3656	34.20112	-118.59814	448
+kanoho	1	Kanoroba	571	9.11088	-6.12238	394
+kanoja	1	Kanoya	1522	31.38333	130.85	500
+kanok	1	Cannock	1038	52.69045	-2.03085	494
+kanokas	1	Cannock	1038	52.69045	-2.03085	494
+kanoko	1	Cannock	1038	52.69045	-2.03085	494
+kanokovo	1	Konokovo	2821	44.8616	41.3266	388
+kanon	1	Canyon	3618	34.98033	-101.9188	417
+kanon dai	1	Canyon Day	3655	33.78477	-110.02649	309
+kanon fols	1	Cannon Falls	3649	44.50691	-92.90548	361
+kanon kantri	1	Canyon Country	3656	34.42333	-118.47203	447
+kanon lejk	1	Canyon Lake	3618	29.87522	-98.26251	433
+	1	Canyon Lake	3656	33.68502	-117.27309	404
+kanon no	1	New York City	3645	40.71427	-74.00597	694
+kanon rim	1	Canyon Rim	3658	40.70661	-111.82188	400
+kanon siti	1	Cañon City	3659	38.44098	-105.24245	422
+	1	Canyon City	3665	44.3896	-118.95023	283
+kanone	1	Kanoni	3614	0.17722	31.88111	100
+kanoni	0	Kanoni	3614	0.17722	31.88111	100
+kanonichi	1	Kanonychi	3602	51.44244	26.22576	100
+kanonicze	1	Kanonychi	3602	51.44244	26.22576	100
+kanonji	0	Kan’onji	1511	34.06972	133.64902	100
+	1	Kan’onjichō	1511	34.1276	133.64598	476
+kanonji cho	1	Kan’onjichō	1511	34.1276	133.64598	476
+kanonjicho	0	Kan’onjichō	1511	34.1276	133.64598	476
+kanono	1	New York City	3645	40.71427	-74.00597	694
+kanono siti	1	Cañon City	3659	38.44098	-105.24245	422
+kanonsberg	1	Canonsburg	3639	40.26257	-80.18728	395
+kanonvill	1	Canyonville	3665	42.92734	-123.28117	328
+kanonychi	0	Kanonychi	3602	51.44244	26.22576	100
+kanoor	1	Kannur	1379	11.86752	75.35763	480
+kanopan	2	Aek Kanopan	1289	2.5704	99.6534	100
+kanor	0	Kānor	1375	24.43437	74.26546	412
+kanora	1	Canora	473	51.63328	-102.43425	331
+kanoroba	0	Kanoroba	571	9.11088	-6.12238	394
+kanota	0	Kānota	1375	26.87097	75.9484	405
+kanouan	0	Kanouan	567	7.41694	-5.45222	375
+kanour	1	Kannur	1379	11.86752	75.35763	480
+kanovannas	1	Canovanas	2609	18.3751	-65.89934	393
+kanowit	0	Kanowit	2309	2.1	112.15	439
+kanoya	0	Kanoya	1522	31.38333	130.85	500
+kanoya chhi	1	Kanoya	1522	31.38333	130.85	500
+kanpala	1	Kampala	3614	0.31628	32.58219	653
+kanpo garo	1	Campo Gallo	130	-26.58395	-62.84705	374
+kanpo rarugo	1	Campo Largo	121	-26.80031	-60.83903	403
+kanpori	1	Gampo	1670	35.80538	129.5011	100
+kanpour	1	Kanpur	1366	26.46523	80.34975	645
+kanpur	0	Kanpur	1366	26.46523	80.34975	645
+kanpur cantonment	0	Kanpur Cantonment	1366	26.45942	80.37514	504
+kanpur cantt	1	Kanpur Cantonment	1366	26.45942	80.37514	504
+kanpur kantonment	1	Kanpur Cantonment	1366	26.45942	80.37514	504
+kanpur nawabganj	1	Nawābganj	1366	26.49716	80.30934	373	Kānpur
+kanpuras	1	Kanpur	1366	26.46523	80.34975	645
+kanpuri	1	Kanchanaburi	3319	14.00412	99.54832	480
+kanpuro	1	Kanpur	1366	26.46523	80.34975	645
+kanpwr	1	Kanpur	1366	26.46523	80.34975	645
+kanra	1	Obata	1526	36.23333	138.91667	410
+kansad	0	Kansad	1378	21.07466	72.87888	445
+kansai	1	Konsoy	3392	40.49155	69.70245	378
+kansakab	1	Cansahcab	2278	21.158	-89.10214	363
+kansaki	1	Kōzaki	1544	35.9	140.4	377
+kansanshi	0	Kansanshi	3853	-12.09514	26.42727	461
+kansanshi mine	1	Kansanshi	3853	-12.09514	26.42727	461
+kansapur	0	Kansāpur	1372	30.14546	77.26633	428
+kansas city	0	Kansas City	3634	39.09973	-94.57857	568
+	0	Kansas City	3623	39.11417	-94.62746	518
+	2	North Kansas City	3634	39.13	-94.56218	364
+kansas city i kansas	1	Kansas City	3623	39.11417	-94.62746	518
+kansas city i missouri	1	Kansas City	3634	39.09973	-94.57857	568
+kansas lakanbalen	1	Kansas City	3634	39.09973	-94.57857	568
+kansas sity	1	Kansas City	3634	39.09973	-94.57857	568
+kansasurbo	1	Kansas City	3634	39.09973	-94.57857	568
+kansay	1	Konsoy	3392	40.49155	69.70245	378
+kansbahal	0	Kansbahal	1387	22.21644	84.66348	400
+kansenshi	1	Kansanshi	3853	-12.09514	26.42727	461
+kansepsjon	1	Concepción	584	-36.82699	-73.04977	535
+kansepur	1	Kansāpur	1372	30.14546	77.26633	428
+kansipati	0	Kansipati	2558	6.00111	121.23444	416
+kansk	0	Kansk	2838	56.20218	95.71848	501
+kanskas	1	Kansk	2838	56.20218	95.71848	501
+kanssa	2	Tomba kanssa	1110	11.72321	-10.18899	429
+kanstanc	1	Konstanz	748	47.66033	9.17582	491
+kanstanca	1	Constanţa	2760	44.18073	28.63432	550
+kanstancinausk	1	Konstantinovsk	2786	47.58113	41.0934	428
+kansungas	1	Canchungo	1181	12.06722	-16.03333	384	12.07° N 16.03° W
+kansur	1	Kasur	2564	31.11866	74.45025	571
+kant	0	Kānt	1366	27.81049	79.79185	439
+	0	Kant	1607	42.89106	74.85077	435
+kant ma lar	0	Kant Ma Lar	2102	16.41232	96.20577	313
+kanta	0	Kanta	565	7.14364	-8.16147	330
+kantabamsuguda	0	Kantabamsuguda	1371	18.32264	82.88259	383
+kantabanji	0	Kantābānji	1387	20.46709	82.92042	434
+kantabrija	1	Cantabria	2294	19.83867	-101.72644	329
+kantagallo	1	Cantagallo	1470	44.02205	11.07971	185
+kantagalo	1	Cantagallo	1470	44.02205	11.07971	185
+kantagi	0	Kantagi	1717	43.52786	68.58287	371
+kantai	0	Kantai	1376	26.21421	85.29749	440
+kantakuzenka	1	Prybuzhany	3601	47.53026	31.32523	331
+kantalahti	1	Kandalaksha	2812	67.15123	32.41284	458
+kantalekho	1	Cantalejo	959	41.2576	-3.92791	357
+kantalupa	1	Cantalupa	1467	44.94594	7.33032	332
+kantamajek	1	Cantamayec	2278	20.47008	-89.08144	323
+kantang	0	Kantang	3325	7.40542	99.51561	415
+kantaoui	2	Port el Kantaoui	3420	35.89239	10.59434	378
+kantaphor	0	Kāntāphor	1377	22.57659	76.5596	402
+kantar sukhokumsk	1	Yuzhno-Sukhokumsk	2819	44.66033	45.6475	403
+kantara	1	Al Qanţarah	933	30.85711	32.31183	450
+kantara east	1	Al Qanţarah	933	30.85711	32.31183	450
+kantaraborg	1	Canterbury	1038	51.27904	1.07992	474
+kantauan	1	Cantao-an	2550	10.24258	123.7496	362
+kantche	0	Kantché	2346	13.53926	8.46293	100
+kante	1	Kandé	3313	9.95778	1.04472	411
+kanteh	1	Kequ	612	33.96865	99.90097	100
+kantele	1	Canteleu	1023	49.44065	1.02459	420
+kantelegue	1	Kanitélégué	571	9.6368	-6.22956	313
+kantemir	1	Cantemir	1909	46.27749	28.20052	358
+kantemirovka	0	Kantemirovka	2780	49.70437	39.85831	411
+kantemirowka	1	Kantemirovka	2780	49.70437	39.85831	411
+kanten	1	Cantin	1016	50.30885	3.12765	317
+kantenatso	1	Cadenazzo	556	46.15172	8.94719	328
+kantene epinar	1	Cantenay-Épinard	1021	47.53346	-0.56879	330
+kantera de viljagran	1	Cantera de Villagrán	2273	19.84083	-99.30917	320
+kanterbari	1	Canterbury	3652	43.33702	-71.56535	333
+kanterberi	1	Canterbury	1038	51.27904	1.07992	474
+kantermperi	1	Canterbury	1038	51.27904	1.07992	474
+kantervud	1	Canterwood	3663	47.3751	-122.5893	349
+kanteu	1	Kanta	565	7.14364	-8.16147	330
+kanth	0	Kānth	1366	29.05939	78.62951	440

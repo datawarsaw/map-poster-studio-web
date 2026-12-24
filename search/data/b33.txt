@@ -1,0 +1,1335 @@
+#9b12d0181f73
+bayan uran	1	Bayan-Ulaan	2133	46.52178	102.59428	100
+bayan uul	1	Bayan	2121	46.9929	95.19962	100
+	1	Altay	2119	49.70317	96.3592	100
+	1	Javarthushuu	2134	49.15	112.73333	100
+bayan uula	1	Bayan	2121	46.9929	95.19962	100
+	1	Altay	2119	49.70317	96.3592	100
+	1	Maanĭt	2129	47.25	107.53333	100
+	1	Javarthushuu	2134	49.15	112.73333	100
+	1	Bayan Uula Sumu	2133	45.16667	101.4	100
+bayan uula somon	1	Javarthushuu	2134	49.15	112.73333	100
+bayan uula suma	1	Bayan	2121	46.9929	95.19962	100
+	1	Maanĭt	2129	47.25	107.53333	100
+	1	Javarthushuu	2134	49.15	112.73333	100
+	1	Bayan Uula Sumu	2133	45.16667	101.4	100
+bayan uula sumu	0	Bayan Uula Sumu	2133	45.16667	101.4	100
+	1	Bayan	2121	46.9929	95.19962	100
+	1	Javarthushuu	2134	49.15	112.73333	100
+bayan xian	1	Bayan	638	46.07622	127.39369	474
+bayan zhen	1	Bayan	638	46.07622	127.39369	474
+bayana	0	Bayāna	1375	26.90791	77.28985	459
+bayanagta sumu	1	Sharga	2132	49.04192	102.08925	349
+bayanan	0	Bayanan	2562	14.40778	121.05	428
+	0	Bayanan	2549	13.3592	121.1699	355
+	2	Bayan-bayanan	2562	14.67532	120.94569	353
+bayanaul	0	Bayanaul	1713	50.79304	75.70123	376
+bayanauyl	1	Bayanaul	1713	50.79304	75.70123	376
+bayanbaraat	0	Bayanbaraat	2129	46.86667	106.25	100
+bayanbulag	0	Bayanbulag	2124	46.80981	98.09006	100
+	0	Bayanbulag	2126	47.86667	109.91667	100
+bayanchandmani	1	Ihsüüj	2129	48.2257	106.29152	100
+bayanchongor	1	Bayanhongor	2124	46.19444	100.71806	449
+bayandai	0	Bayandai	611	43.96586	81.24852	452
+bayandalai	1	Dalay	2125	43.46787	103.51284	100
+bayandalay	1	Dalay	2125	43.46787	103.51284	100
+bayanday	0	Bayanday	2844	53.06142	105.50743	346
+bayandelger	0	Bayandelger	2129	47.72732	108.11062	100
+	1	Shireet	2130	45.72727	112.35563	100
+bayanderigeri	1	Bayandelger	2129	47.72732	108.11062	100
+bayandun	1	Naranbulag	2134	49.2436	113.37427	100
+bayandzurh	1	Altraga	2123	50.1791	98.97205	100
+bayandzurkh	1	Altraga	2123	50.1791	98.97205	100
+bayang	0	Bayang	2558	7.79278	124.19167	379
+	1	Baiyang	624	30.8164	108.61098	454	30.82° N 108.61° E
+	1	Bayeuen	1290	4.5902	97.9087	100
+bayang zhen	1	Baiyang	624	30.8164	108.61098	454	30.82° N 108.61° E
+bayanga	0	Bayanga	517	2.90496	16.26028	395
+	0	Bayanga	2558	7.52139	124.25222	371
+bayangol	0	Bayangol	2849	50.6977	103.4656	316
+	0	Bayangol	2121	45.55655	94.36449	100
+	1	Shiree	2133	45.85	103.4	100
+bayangovi	1	Örgön	2124	44.73637	100.39135	100
+bayangow	1	Örgön	2124	44.73637	100.39135	100
+bayanhangay	1	Ulaanhad	2129	47.94993	105.55321	100
+bayanhaote zhen	1	Bayan Hot	636	38.83861	105.66861	498
+bayanhayrhan	1	Altanbulag	2119	49.30688	96.34237	100
+bayanhongor	0	Bayanhongor	2124	46.19444	100.71806	449
+bayanhoshuu	0	Bayanhoshuu	2117	48.23333	91.91667	100
+	0	Bayanhoshuu	2124	46.70197	100.1433	100
+bayanhot	1	Bayan Hot	636	38.83861	105.66861	498
+bayanhushu	1	Bayan Huxu	636	45.15	121.4	100
+bayanhushu zhen	1	Bayan Huxu	636	45.15	121.4	100
+bayanhushuu	1	Bayanhoshuu	2117	48.23333	91.91667	100
+	1	Bayanhoshuu	2124	46.70197	100.1433	100
+bayanhutag	1	Bayan	2126	47.16667	110.81667	100	47.17° N 110.82° E
+bayanjargalan	1	Bayasgalant	2129	47.17945	108.25996	100
+	1	Argatay	2128	45.76667	107.98333	100
+bayankhutag	1	Bayan	2126	47.16667	110.81667	100	47.17° N 110.82° E
+bayanleg	1	Hatansuudal	2124	44.54595	100.82788	100
+bayanmonh	1	Ulaan-Ereg	2126	46.9	109.75	100
+bayanmonkh	1	Ulaan-Ereg	2126	46.9	109.75	100
+bayannuur	1	Tsul-Ulaan	2132	47.83333	104.5	100
+bayano	0	Bayano	2486	7.6381	-80.38466	237
+bayanpur	0	Bayānpur	1372	28.9633	77.00811	373
+bayansayr	0	Bayansayr	2124	45.55529	99.43314	100
+bayantal	0	Bayantal	2138	46.56221	108.30439	100
+bayantes	1	Altay	2119	49.70317	96.3592	100
+bayantohom	0	Bayantöhöm	2129	46.91667	105.05	100
+bayantsagaan	0	Bayantsagaan	2122	48.73167	100.76	100
+	1	Dzogsool	2129	46.8	107.15	100
+bayantsogt	1	Dund-Urt	2129	48.03791	105.9219	100
+bayantumen	1	Tsagaanders	2134	48.05	114.36667	100
+bayany	1	Boiany	3609	48.265	26.12577	368
+bayaoas	0	Bayaoas	2548	15.83404	120.26478	349
+bayaoukro	1	Gbanhan Yaokro	573	7.52143	-4.60623	338
+bayarcal	0	Bayárcal	947	37.03073	-2.99606	249
+bayard	0	Bayard	3657	32.76174	-108.1306	336
+	0	Bayard	3651	41.75497	-103.3241	306
+bayard sur marne	0	Bayard-sur-Marne	1018	48.5541	5.0768	317
+bayarque	0	Bayarque	947	37.33062	-2.4361	243
+bayary	2	Turets-Bayary	456	54.3785	26.6581	321
+bayas	0	Bayas	2547	11.4336	123.1816	336
+	1	Payas	3466	36.756	36.21432	100
+bayasgalant	0	Bayasgalant	2129	47.17945	108.25996	100
+	0	Bayasgalant	2130	46.98333	112.05	100
+bayasong	0	Bayasong	2554	6.64889	124.87306	348
+bayat	0	Bayat	3523	40.64583	34.26139	375
+	0	Bayat	3457	38.98306	30.92472	368
+bayat khadzhi	1	Etrek	3412	37.66157	54.76395	410
+bayatika	1	Bayraklı	3454	38.46717	27.16384	100
+bayawan	0	Bayawan	2550	9.3649	122.804	510
+bayazid	1	Doğubayazıt	3451	39.54694	44.08417	491
+bayazit	1	Doğubayazıt	3451	39.54694	44.08417	491
+bayazitaga	1	Çaldıran	3492	39.14317	43.91068	100
+bayaztuzla	1	Aktuzla	3487	39.33012	42.28533	100
+baybay	0	Baybay	2546	10.6785	124.8006	425
+	0	Baybay	2559	13.4083	123.7135	335
+baybay city	1	Baybay	2546	10.6785	124.8006	425
+baybayin	0	Baybayin	2557	13.82083	121.26992	339
+bayberd	1	Bayburt	3529	40.25631	40.22289	468
+bayboro	0	Bayboro	3636	35.14294	-76.77021	310
+bayburt	0	Bayburt	3529	40.25631	40.22289	468
+bayburt province	1	Bayburt	3529	40.25631	40.22289	468
+bayburtiaen	1	Bayburt	3529	40.25631	40.22289	468
+bayburtian	1	Bayburt	3529	40.25631	40.22289	468
+bayburtska provincie	1	Bayburt	3529	40.25631	40.22289	468
+baybuzivka	0	Baybuzivka	3591	48.11452	29.90202	303
+baychacove	1	Buaysiacobe	2287	27.06875	-109.68602	364
+baychester	0	Baychester	3645	40.86928	-73.83645	391
+baychicove	1	Buaysiacobe	2287	27.06875	-109.68602	364
+baychunas	0	Baychunas	1704	47.2404	52.9403	327
+bayda	1	Al Bayḑā’	1872	32.76272	21.75506	511
+	2	Al Bayda	3804	13.98523	45.57272	458
+	2	‘Ayn al Bayḑā	2669	32.38051	35.50838	306
+	2	‘Ayn al Bayḑā	3276	35.65599	35.88871	100
+baydhabo	1	Baidoa	3226	3.11383	43.6498	511
+baydzhansay	1	Bayzhansay	1717	43.16708	69.91459	338
+bayegan	0	Bāyegān	1441	28.86551	52.42541	340
+bayembang	1	Bayambang	2548	15.8127	120.4557	511
+bayenhot	1	Bayan Hot	636	38.83861	105.66861	498
+bayenthal	0	Bayenthal	751	50.91218	6.96799	364
+bayer	1	Leninskiy	1713	52.25346	76.78211	394
+bayerbach	0	Bayerbach	747	48.7045	12.2975	324	48.70° N 12.30° E
+	0	Bayerbach	747	48.41017	13.14411	322	48.41° N 13.14° E
+bayerbrun	1	Baierbrunn	747	48.0203	11.48689	344
+bayeris gmayn	1	Bayerisch Gmain	747	47.71667	12.9	347
+bayerisch eisenstein	0	Bayerisch Eisenstein	747	49.11667	13.2	312
+bayerisch gmain	0	Bayerisch Gmain	747	47.71667	12.9	347
+bayern	2	Schwandorf in Bayern	747	49.32534	12.1098	445
+	2	Weißenburg in Bayern	747	49.03095	10.97221	426
+	2	Oettingen in Bayern	747	48.95274	10.60465	373
+bayetovo	1	Baetovo	1610	41.26668	74.95698	403
+bayeuen	0	Bayeuen	1290	4.5902	97.9087	100
+bayeux	0	Bayeux	359	-7.125	-34.93222	499
+	0	Bayeux	1023	49.27732	-0.7039	420
+bayevo	0	Bayevo	2839	53.27065	80.77921	371
+bayezid	1	Doğubayazıt	3451	39.54694	44.08417	491
+bayfield	0	Bayfield	3659	37.22556	-107.59811	341
+baygak	1	Bay-Khaak	2848	51.16105	94.46371	349
+baygan	1	Bāyegān	1441	28.86551	52.42541	340
+bayganin	0	Bayganin	1703	48.68975	55.87512	388
+bayghanin	1	Bayganin	1703	48.68975	55.87512	388
+bayhan	0	Bayḩān	3818	14.80067	45.71889	100
+bayhan al qasab	1	Bayḩān	3818	14.80067	45.71889	100
+bayhan al qisab	1	Bayḩān	3818	14.80067	45.71889	100
+bayhan al quisab	1	Bayḩān	3818	14.80067	45.71889	100
+bayhan qasab	1	Bayḩān	3818	14.80067	45.71889	100
+bayi	0	Bayi	609	29.65812	94.35892	433
+bayidoe	1	Baidoa	3226	3.11383	43.6498	511
+bayiji	0	Bayiji	615	34.26667	117.68333	482
+bayin	1	Baiyin	613	36.54696	104.17023	547
+bayindir	0	Bayındır	3454	38.21741	27.64744	423
+bayinhot	1	Bayan Hot	636	38.83861	105.66861	498
+bayinsai	0	Bayinsai	636	39.50022	106.72021	100
+	1	Wuda	636	39.49944	106.71167	509
+bayinsai jiedao	1	Bayinsai	636	39.50022	106.72021	100
+bayir	0	Bayır	3470	37.26774	28.21677	360
+bayiraም kuri	1	Bajram Curri	75	42.35734	20.07679	362
+bayirkoy	1	Bayır	3470	37.26774	28.21677	360
+bayito	1	La Unión	2281	17.84839	-92.49628	316
+bayituohai	1	Baytokay	611	43.68167	81.78889	428
+bayizhen	1	Bayi	609	29.65812	94.35892	433
+bayji	0	Bayjī	1400	34.92915	43.48878	524
+bayk	2	Bahādor Bayk	1433	34.95226	48.31492	343
+baykalovo	0	Baykalovo	2825	57.39595	63.76812	378
+baykalsk	0	Baykal’sk	2844	51.515	104.1402	419
+baykan	0	Baykan	3490	38.15754	41.7733	406
+baykit	0	Baykit	2838	61.67694	96.37917	357
+baykivtsi	1	Baikivtsi	3596	49.56079	25.67218	100
+baykonur	1	Baikonur	1721	45.61667	63.31667	485
+baykovshchina	1	Boikivshchyna	3594	49.91035	32.25007	320
+baykovtsy	1	Baikivtsi	3596	49.56079	25.67218	100
+baylar sabasi	1	Bogatyye Saby	2811	56.00942	50.44714	386
+baylinmyao	1	Bailingmiao	636	41.69194	110.43556	100
+baylo	0	Baylo	2556	7.85514	126.05563	355
+baymak	0	Baymak	2800	52.59172	58.31132	424
+baymak tanalykovo	1	Baymak	2800	52.59172	58.31132	424
+baymeade	1	Ogden	3636	34.27239	-77.81859	383
+bayn delgir somon	1	Shireet	2130	45.72727	112.35563	100
+bayn jargalanta somon	1	Argatay	2128	45.76667	107.98333	100
+bayn munkhu somon	1	Ulaan-Ereg	2126	46.9	109.75	100
+bayn obo somon	1	Javhlant	2126	47.78333	112.11667	100
+bayn tumen	1	Choibalsan	2134	48.07257	114.53264	465
+bayngol	1	Bayan-Kol	2848	51.58044	93.55286	305
+baynjiwayn	0	Baynjiwayn	1406	35.62054	45.94908	443
+baynton	0	Baynton	151	-20.75164	116.80139	336
+baynuj	1	Bānūj	1441	28.65213	54.52562	343
+bayo	2	Yanda Bayo	2359	11.5071	10.7459	377
+bayo guatemala	2	Nueva División del Bayo (Guatemala)	2281	17.84	-92.48889	321
+bayoen	1	Bayeuen	1290	4.5902	97.9087	100
+bayog	0	Bayog	2551	7.86667	123.06667	363
+bayogouma	1	Bavayo	575	8.62931	-3.72639	332
+bayombong	0	Bayombong	2555	16.4812	121.1497	468
+bayon	0	Bayon	1018	48.47425	6.31631	316
+bayona	1	Bayonne	1015	43.49316	-1.473	465
+bayonet head	0	Bayonet Head	151	-34.97305	117.93446	314
+bayonet point	0	Bayonet Point	3621	28.32667	-82.68343	437
+bayongbong	0	Bayongbong	1297	-7.2716	107.8197	100
+bayonne	0	Bayonne	3637	40.66871	-74.11431	482
+	0	Bayonne	1015	43.49316	-1.473	465
+bayota	0	Bayota	570	6.46477	-5.95427	421
+bayou	2	Pretty Bayou	3621	30.19659	-85.6966	351
+	2	Mound Bayou	3635	33.87817	-90.72732	317
+bayou boeuf	0	Bayou Boeuf	3625	29.86937	-90.59675	415
+bayou cane	0	Bayou Cane	3625	29.6241	-90.7512	429
+bayou darc	1	Des Arc	3630	34.97704	-91.49513	322
+bayou gauche	0	Bayou Gauche	3625	29.78743	-90.41314	332
+bayou la batre	0	Bayou La Batre	3617	30.40352	-88.24852	342
+bayou labatra	1	Bayou La Batre	3617	30.40352	-88.24852	342
+bayou labatre	1	Bayou La Batre	3617	30.40352	-88.24852	342
+bayou lacomb	1	Lacombe	3625	30.31353	-89.94313	394
+bayou le batre	1	Bayou La Batre	3617	30.40352	-88.24852	342
+bayou mobile home park	2	Grand Bayou Mobile Home Park	3625	29.90802	-90.77711	415
+bayou petit caillou	1	Chauvin	3625	29.43855	-90.59537	347
+bayou vista	0	Bayou Vista	3625	29.68965	-91.27094	367
+	0	Bayou Vista	3618	29.32635	-94.93853	320
+bayport	0	Bayport	3645	40.73843	-73.05067	395
+	0	Bayport	3649	45.02136	-92.78104	357
+bayqomir	1	Baikonur	1721	45.61667	63.31667	485
+bayqut	0	Bāyqūt	1420	37.15619	46.05356	359
+bayrachki	1	Bairachky	3597	48.392	38.60174	303
+bayrachky	1	Bairachky	3597	48.392	38.60174	303
+bayracki	1	Bairachky	3597	48.392	38.60174	303
+bayrakdar	1	Karayazı	3497	39.69604	42.14277	387
+bayrakli	0	Bayraklı	3454	38.46717	27.16384	100
+bayraktar	1	Karayazı	3497	39.69604	42.14277	387
+bayraky	0	Bayraky	3609	48.11517	26.13016	327
+bayram	0	Bāyrām	1420	37.9355	46.0717	348
+	1	Behram	3467	39.49344	26.33316	305
+bayram ali	1	Bayramaly	3416	37.61852	62.16715	485
+bayramaly	0	Bayramaly	3416	37.61852	62.16715	485
+bayramic	0	Bayramiç	3467	39.80862	26.60983	100
+bayramoeren	0	Bayramören	3515	40.94329	33.203	349
+bayramolen	1	Bayramören	3515	40.94329	33.203	349
+bayramoren	0	Bayramören	3515	40.94329	33.203	349
+bayrampasa	0	Bayrampaşa	3527	40.6142	43.10042	302
+bayreith	1	Bayreuth	747	49.94782	11.57893	486
+bayreuth	0	Bayreuth	747	49.94782	11.57893	486
+bayridge east	0	Bayridge East	469	44.24389	-76.58778	321
+bayridge west	0	Bayridge West	469	44.24734	-76.60037	316
+bayrischzell	0	Bayrischzell	747	47.6744	12.01449	321
+bayrut	1	Beirut	1745	33.89332	35.50157	658
+	2	Ra’s Bayrūt	1745	33.9	35.48333	580
+bays	2	Hampton Bays	3645	40.86899	-72.51759	413
+	2	Karaka Bays	2456	-41.30502	174.82879	290
+baysakhlin	1	Dzegstey	2122	47.66805	102.54999	100
+baysakhlyn khure	1	Dzegstey	2122	47.66805	102.54999	100
+bayshint	0	Bayshint	2120	49.66667	90.28333	100
+	0	Bayshint	2129	47.41667	104.81667	100
+bayshinta	1	Dalay	2125	43.46787	103.51284	100
+bayshinta hiid	1	Dalay	2125	43.46787	103.51284	100
+bayshintu	1	Dalay	2125	43.46787	103.51284	100
+bayshintu hiid	1	Dalay	2125	43.46787	103.51284	100
+bayshintu khid	1	Dalay	2125	43.46787	103.51284	100
+bayshintuin hiid	1	Dalay	2125	43.46787	103.51284	100
+bayshonas	1	Baychunas	1704	47.2404	52.9403	327
+bayshore	0	Bayshore	3636	34.28961	-77.78748	353
+	1	Bay Shore	3645	40.7251	-73.24539	442
+bayshore gardens	0	Bayshore Gardens	3621	27.42532	-82.59038	421
+bayside	0	Bayside	3645	40.76844	-73.77708	452
+	0	Bayside	3656	40.84235	-124.06367	423
+	0	Bayside	1329	53.38895	-6.14041	366
+	0	Bayside	3647	43.18056	-87.90064	365
+baysogala	1	Baisogala	1808	55.64	23.733	323
+bayspring	1	Bay Springs	3635	31.97904	-89.28728	324
+bayston hill	0	Bayston Hill	1038	52.6755	-2.76156	371
+baysun	1	Boysun	3692	38.20835	67.20664	443
+baysvayl	1	Baisweil	747	47.94439	10.54007	313
+bayswater	0	Bayswater	1038	51.51116	-0.18426	394
+	0	Bayswater	151	-31.91686	115.91776	385
+	0	Bayswater	156	-37.85	145.26667	376
+	0	Bayswater	2454	-36.81556	174.77333	345
+bayswater north	0	Bayswater North	156	-37.82558	145.28219	364
+bayt	2	Muthallath Jāmi‘at Āl al Bayt	1500	32.34592	36.23352	100
+bayt ad din	1	Beït ed Dîne	1747	33.69417	35.58083	100
+bayt adhaqah	0	Bayt ‘Adhāqah	3812	15.61576	43.70228	100
+bayt al awabi	0	Bayt al ‘Awābī	2477	23.30324	57.52459	373
+bayt al fakih	1	Bayt al Faqīh	3817	14.51635	43.32446	453
+bayt al fakih al saghir	1	Bayt al Faqīh	3817	14.51635	43.32446	453
+bayt al fakih ibn udjayl	1	Bayt al Faqīh	3817	14.51635	43.32446	453
+bayt al faqih	0	Bayt al Faqīh	3817	14.51635	43.32446	453
+bayt al maqdis	1	Jerusalem	1332	31.76904	35.21633	599
+bayt al muqaddas	1	Jerusalem	1332	31.76904	35.21633	599
+bayt amrah	0	Bayt ‘Amrah	2669	31.4502	35.04952	333
+bayt anan	0	Bayt ‘Anān	2669	31.85069	35.11248	360
+bayt aula	1	Bayt Ūlā	2669	31.59618	35.0296	396
+bayt awla	1	Bayt Ūlā	2669	31.59618	35.0296	396
+bayt awwa	0	Bayt ‘Awwā	2669	31.50911	34.94938	390
+bayt dajan	0	Bayt Dajan	2669	32.19303	35.37127	354
+	1	Bet Dagan	1333	32.001	34.82974	385
+bayt duqqu	0	Bayt Duqqū	2669	31.85911	35.13124	322
+bayt fajjar	0	Bayt Fajjār	2669	31.62443	35.15457	402
+bayt faluh	1	Jannātah	2669	31.66959	35.21961	373
+bayt furik	0	Bayt Fūrīk	2669	32.17689	35.33541	401
+bayt hanina	0	Bayt Ḩanīnā	2669	31.82999	35.22539	443
+bayt hanun	0	Bayt Ḩānūn	2668	31.5353	34.53579	457
+bayt hasan	0	Bayt Ḩasan	2669	32.2376	35.40407	305
+bayt hirash	1	As Sūq al Jadīd	3812	15.82496	44.06204	100
+bayt iba	0	Bayt Ībā	2669	32.23719	35.20977	350
+bayt idhaqah	1	Bayt ‘Adhāqah	3812	15.61576	43.70228	100
+bayt idis	0	Bayt Īdis	1496	32.43775	35.69765	368
+bayt iksa	0	Bayt Iksā	2669	31.81732	35.17934	324
+bayt immar	1	Bayt Ūmmar	2669	31.62329	35.10446	409
+bayt imrin	0	Bayt Imrīn	2669	32.29301	35.2161	345
+bayt inan	1	Bayt ‘Anān	2669	31.85069	35.11248	360
+bayt inun	0	Bayt ‘Īnūn	2669	31.5587	35.1244	325
+bayt jala	0	Bayt Jālā	2669	31.71545	35.18788	421
+bayt jann	1	Beit Jann	1331	32.96482	35.37701	408
+bayt jinn	1	Yavne’el	1331	32.70598	35.50409	368
+	2	Mazra‘at Bayt Jinn	3269	33.32836	35.92144	100
+bayt kahil	0	Bayt Kāḩil	2669	31.57011	35.06502	375
+bayt katsir	1	Tel Qatsir	1331	32.70549	35.61793	346
+bayt lahiya	1	Bayt Lāhyā	2668	31.5464	34.49514	476
+bayt lahiyah	1	Bayt Lāhyā	2668	31.5464	34.49514	476
+bayt lahm	1	Bethlehem	2669	31.70487	35.20376	446
+bayt lahya	0	Bayt Lāhyā	2668	31.5464	34.49514	476
+bayt lid	0	Bayt Līd	2669	32.26089	35.13169	376
+bayt liqya	0	Bayt Liqyā	2669	31.86958	35.0654	389
+bayt maqdum	0	Bayt Maqdum	2669	31.53537	34.97192	341
+bayt marran	0	Bayt Marrān	3811	15.69312	44.2053	100
+bayt nurik	1	Bayt Fūrīk	2669	32.17689	35.33541	401
+bayt qad	0	Bayt Qād	2669	32.46968	35.35626	316
+bayt sahur	0	Bayt Sāḩūr	2669	31.70095	35.22631	417
+bayt sayf	2	‘Abr Bayt Sayf	3265	35.37826	36.31691	345
+bayt sira	0	Bayt Sīrā	2669	31.8878	35.04623	344
+bayt surik	0	Bayt Sūrīk	2669	31.82424	35.14936	357
+bayt tamar	0	Bayt Ta‘mar	2669	31.67927	35.23986	309
+bayt ula	0	Bayt Ūlā	2669	31.59618	35.0296	396
+bayt umar	1	Bayt Ūmmar	2669	31.62329	35.10446	409
+bayt ummar	0	Bayt Ūmmar	2669	31.62329	35.10446	409
+bayt umrin	1	Bayt Imrīn	2669	32.29301	35.2161	345
+bayt ur	1	Bayt ‘Ūr at Taḩtā	2669	31.89609	35.08178	364
+bayt ur at tahta	0	Bayt ‘Ūr at Taḩtā	2669	31.89609	35.08178	364
+bayt wazan	0	Bayt Wazan	2669	32.23105	35.21576	302
+bayt yafa	0	Bayt Yāfā	1496	32.52253	35.78618	389
+bayt yashut	0	Bayt Yāshūţ	3276	35.31025	36.11523	100
+bayta al fawqa	0	Baytā al Fawqā	2669	32.1426	35.28774	393
+baytalmuqdas	1	Jerusalem	1332	31.76904	35.21633	599
+baytillu	1	Al Ittiḩād	2669	31.97552	35.11595	348
+baytin	0	Baytīn	2669	31.92674	35.24098	347
+baytok	1	Poytug‘	3700	40.8977	72.2449	442
+baytokay	0	Baytokay	611	43.68167	81.78889	428
+baytokay xiang	1	Baytokay	611	43.68167	81.78889	428
+baytoqay	1	Baytokay	611	43.68167	81.78889	428
+baytown	0	Baytown	3618	29.7355	-94.97743	488
+baytunya	0	Baytūnyā	2669	31.8966	35.17048	411
+bayu	2	Seuneubok Bayu	1290	4.87794	97.57483	100
+bayubas de abajo	0	Bayubas de Abajo	959	41.52747	-2.89586	239
+bayubas de arriba	0	Bayubas de Arriba	959	41.5575	-2.88731	190
+bayuela	2	Castillo de Bayuela	951	40.10032	-4.68562	305
+bayuemas	1	Bandar Parklands	2302	2.97457	101.45721	395
+bayuen	1	Bayeuen	1290	4.5902	97.9087	100
+bayugan	0	Bayugan	2561	8.75611	125.7675	504
+bayuin	0	Bayuin	2553	13.0411	121.38852	349
+bayungbung	1	Bayongbong	1297	-7.2716	107.8197	100
+bayunglencir	1	Bayunglincir	1311	-2.0549	103.6834	100
+bayunglinchir	1	Bayunglincir	1311	-2.0549	103.6834	100
+bayunglincir	0	Bayunglincir	1311	-2.0549	103.6834	100
+bayunovo	1	Bayunovskiye Klyuchi	2839	53.32806	84.18222	318
+bayunovo klyuchi	1	Bayunovskiye Klyuchi	2839	53.32806	84.18222	318
+bayunovskiye klyuchi	0	Bayunovskiye Klyuchi	2839	53.32806	84.18222	318
+bayushig	2	San Antonio de Bayushig	877	-1.54851	-78.52045	100
+bayuy	1	Qilian	612	38.18056	100.24028	441
+bayview	0	Bayview	3656	40.77263	-124.18395	340	Humboldt County
+	0	Bayview	3656	38.00702	-122.31878	325	Contra Costa County
+	0	Bayview	3626	39.28895	-76.54163	316
+	1	Bay View	155	-33.65982	151.29878	319
+bayview heights	0	Bayview Heights	154	-16.96229	145.72585	332
+bayview hunters point	0	Bayview-Hunters Point	3656	37.72855	-122.38107	454
+bayview village	0	Bayview Village	469	43.77639	-79.38028	403
+bayview woods steeles	0	Bayview Woods-Steeles	469	43.7968	-79.38212	382
+bayville	0	Bayville	3637	39.90929	-74.15486	431
+	0	Bayville	3645	40.91065	-73.56207	383
+baywards heath	1	Haywards Heath	1038	50.99769	-0.10313	453
+baywood	1	Bay Wood	3645	40.7501	-73.29123	387
+baywood los osos	1	Los Osos	3656	35.31109	-120.8324	415
+baywood park	2	Highlands-Baywood Park	3656	37.52272	-122.34506	361
+bayyadah	2	Qaryat al Bayyāḑah	1874	32.56501	21.25415	374
+bayyanpur	1	Bayānpur	1372	28.9633	77.00811	373
+bayzhansay	0	Bayzhansay	1717	43.16708	69.91459	338
+baz	0	Baz	73	41.63194	19.92917	100
+	1	Barcelos	368	-0.97357	-62.9269	444
+	2	Sīah Bāz	1422	38.7768	45.1424	331
+	2	Colonia Doctor Gustavo Baz	2269	19.41056	-99.92167	319	Villa Victoria
+	2	Colonia Doctor Gustavo Baz	2269	19.01306	-99.39667	304	Ocuilan
+baz an base	1	Bas-en-Basset	1020	45.30599	4.10912	355
+baz keya gurab	1	Bāz Kīā Gūrāb	1421	37.22087	49.96019	362
+baz kia gurab	0	Bāz Kīā Gūrāb	1421	37.22087	49.96019	362
+baz kiya gurab	1	Bāz Kīā Gūrāb	1421	37.22087	49.96019	362
+baz prada	2	Colonia Gustavo Baz Prada	2269	19.42139	-99.01361	352
+baz san jose del corral	2	General Juan José Baz (San José del Corral)	2271	18.82167	-96.81806	306
+baza	0	Baza	947	37.49073	-2.77259	437
+	1	Basel	564	47.55839	7.57327	525
+	1	Bazas	1015	44.43161	-0.21337	371
+	1	Baz	73	41.63194	19.92917	100
+	2	Cortes de Baza	947	37.65514	-2.77167	337
+bazaar	2	Namche Bazaar	2440	27.80528	86.71058	337
+bazai	1	Bazré	566	6.72443	-5.48283	417
+bazainville	0	Bazainville	1024	48.80435	1.66732	312
+bazali	1	Bazaliya	3603	49.71106	26.46594	317
+bazalia	1	Bazaliya	3603	49.71106	26.46594	317
+bazaliia	1	Bazaliya	3603	49.71106	26.46594	317
+bazalija	1	Bazaliya	3603	49.71106	26.46594	317
+bazaliya	0	Bazaliya	3603	49.71106	26.46594	317
+bazalt	1	Basalt	3659	39.36887	-107.03282	359
+bazan	1	Ongjin	1659	37.93472	125.36194	481
+bazancourt	0	Bazancourt	1018	49.36562	4.17051	329
+bazaneh	1	Shahbāz	1434	33.87938	49.53193	388
+bazang	0	Bazang	613	33.9014	104.03703	370
+bazanovice	1	Bażanowice	2579	49.73791	18.70345	307
+bazanowice	0	Bażanowice	2579	49.73791	18.70345	307
+bazar	1	Bazar-Korgon	1608	41.0376	72.74586	461
+	1	Pazar	3528	41.18019	40.88663	100
+	2	Cox’s Bāzār	248	21.43973	92.00955	540
+	2	Bhairab Bāzār	249	24.0524	90.9764	502
+	2	Maulavi Bāzār	250	24.48888	91.77075	476
+	2	Mahnar Bazar	1376	25.60962	85.48076	468
+	2	Banmankhi Bazar	1376	25.88761	87.19356	448
+	2	Baloda Bāzār	1382	21.65678	82.16062	443
+	2	Siswā Bāzār	1366	27.14652	83.75803	430
+	2	Chāndūr Bāzār	1369	21.23853	77.74713	427
+	2	Rajopatti urf Kota Bazar	1376	26.58406	85.50506	417
+	2	Rānīr Bāzār	1388	23.83463	91.36614	412
+	2	Gola Bāzār	1366	26.3446	83.35303	404
+	2	Betūl Bazār	1377	21.85572	77.92913	403
+	2	Samonta Bazar	253	23.24784	88.78382	400
+	2	Pīr Bāzār	1421	37.3435	49.54807	373
+	2	Jonai Bazar	1386	27.82902	95.21941	365
+	2	Bara Bazar	1385	22.56667	88.35	360
+	2	Shooli Bazar	2568	25.56831	62.14419	335
+	2	Naya Bāzār	1391	27.13082	88.23972	302
+	2	Musa Khel Bazar	2568	30.85944	69.82208	100
+	2	Qarah Bāgh Bāzār	38	34.8529	69.17062	100
+bazar e kalakan	1	Kalakān	38	34.78371	69.15001	100
+bazar e kargarud	1	Qorūq	1421	37.82863	48.95782	309
+bazar e khulm	1	Khulm	22	36.69736	67.69826	481
+bazar e lavandvil	1	Lavandevīl	1421	38.30954	48.87244	405
+bazar e masal	1	Māsāl	1421	37.3631	49.1329	425
+bazar e qarah bagh	1	Qarah Bāgh Bāzār	38	34.8529	69.17062	100
+bazar e qurghan	1	Qurghān	18	36.91939	65.0649	100
+bazar e rudbar	2	Pā’īn-e Bāzār-e Rūdbār	1421	36.8211	49.4264	100
+bazar e tagan	1	Bāzār-e Tashkān	24	36.88168	70.27674	100
+bazar e talah	0	Bāzār-e Tālah	46	35.39205	68.22317	100
+bazar e talakh	1	Bāzār-e Tālah	46	35.39205	68.22317	100
+bazar e talaһ	1	Bāzār-e Tālah	46	35.39205	68.22317	100
+bazar e taleh	1	Bāzār-e Tālah	46	35.39205	68.22317	100
+bazar e tashgan	1	Bāzār-e Tashkān	24	36.88168	70.27674	100
+bazar e tashkan	0	Bāzār-e Tashkān	24	36.88168	70.27674	100
+bazar e tashkˌan	1	Bāzār-e Tashkān	24	36.88168	70.27674	100
+bazar e zurmat	1	Zurmat	23	33.43778	69.02774	100
+bazar i khuman	1	Khomām	1421	37.39016	49.65846	432
+bazar i khushk bidzhar	1	Khoshk Bījār	1421	37.37389	49.75842	386
+bazar i khusk bijar	1	Khoshk Bījār	1421	37.37389	49.75842	386
+bazar i teskan	1	Bāzār-e Tashkān	24	36.88168	70.27674	100
+bazar jomeh	1	Bāzār Jom‘eh-ye Shānderman	1421	37.40524	49.11934	376
+bazar jomeh ye shanderman	0	Bāzār Jom‘eh-ye Shānderman	1421	37.40524	49.11934	376
+bazar khomam	1	Khomām	1421	37.39016	49.65846	432
+bazar khoshk bechar	1	Khoshk Bījār	1421	37.37389	49.75842	386
+bazar khoshk bijar	1	Khoshk Bījār	1421	37.37389	49.75842	386
+bazar kopur chal	1	Kapūr Chāl	1421	37.5488	49.2342	319
+bazar korgon	0	Bazar-Korgon	1608	41.0376	72.74586	461
+bazar kuchesfahan	1	Kūcheşfahān	1421	37.27818	49.77169	400
+bazar pareh sar	1	Pareh Sar	1421	37.60041	49.07127	390
+bazar sciak	1	Shijak	81	41.34556	19.56722	415
+bazar shaft	1	Shaft	1421	37.1702	49.3998	391
+bazar tlaہ	1	Bāzār-e Tālah	46	35.39205	68.22317	100
+bazar yaypan	1	Yaypan	3693	40.37583	70.81556	440
+bazarak	0	Bāzārak	48	35.31292	69.51519	481
+bazarchik	1	Poshtove	3586	44.8354	33.96159	349
+bazarchyk	1	Poshtove	3586	44.8354	33.96159	349
+bazarciq	1	Poshtove	3586	44.8354	33.96159	349
+bazard bej	1	Buzzards Bay	3642	41.74538	-70.61809	359
+bazare tala	1	Bāzār-e Tālah	46	35.39205	68.22317	100
+bazargan	0	Bāzargān	1422	39.3915	44.3875	400
+bazargic	1	Dobrich	293	43.56491	27.83138	484
+bazari i tashikani	1	Bāzār-e Tashkān	24	36.88168	70.27674	100
+bazarianca	1	Bazaryanka	3591	45.88727	30.14591	307
+bazarianka	1	Bazaryanka	3591	45.88727	30.14591	307
+bazariya	1	Bazzāryah	2669	32.30798	35.16593	332
+bazariyah	1	Bazzāryah	2669	32.30798	35.16593	332
+bazarjanka	1	Bazaryanka	3591	45.88727	30.14591	307
+bazarkana	1	Dzithankov	86	40.50848	43.82092	309
+bazarkˌorgan	1	Bazar-Korgon	1608	41.0376	72.74586	461
+bazarli matak	1	Bazarnyye Mataki	2811	54.90693	49.9342	373
+bazarly matak	1	Bazarnyye Mataki	2811	54.90693	49.9342	373
+bazarni karaboulak	1	Bazarnyy Karabulak	2823	52.27235	46.41711	402
+bazarni karabulak	1	Bazarnyy Karabulak	2823	52.27235	46.41711	402
+bazarnij karabulak	1	Bazarnyy Karabulak	2823	52.27235	46.41711	402
+bazarniy karaboelak	1	Bazarnyy Karabulak	2823	52.27235	46.41711	402
+bazarniy karabulak	1	Bazarnyy Karabulak	2823	52.27235	46.41711	402
+bazarny karabulak	1	Bazarnyy Karabulak	2823	52.27235	46.41711	402
+bazarny syzgan	1	Bazarnyy Syzgan	2807	53.7497	46.75863	378
+bazarnye mataki	1	Bazarnyye Mataki	2811	54.90693	49.9342	373
+bazarnyj karabulak	1	Bazarnyy Karabulak	2823	52.27235	46.41711	402
+bazarnyj syzgan	1	Bazarnyy Syzgan	2807	53.7497	46.75863	378
+bazarnyy karabulak	0	Bazarnyy Karabulak	2823	52.27235	46.41711	402
+bazarnyy syzgan	0	Bazarnyy Syzgan	2807	53.7497	46.75863	378
+bazarnyye mataki	0	Bazarnyye Mataki	2811	54.90693	49.9342	373
+bazarnyye matani	1	Bazarnyye Mataki	2811	54.90693	49.9342	373
+bazartchik	1	Poshtove	3586	44.8354	33.96159	349
+bazartchyk	1	Poshtove	3586	44.8354	33.96159	349
+bazartschikar	1	Poshtove	3586	44.8354	33.96159	349
+bazaru e tara	1	Bāzār-e Tālah	46	35.39205	68.22317	100
+bazarxana	1	Dzithankov	86	40.50848	43.82092	309
+bazarxane	1	Dzithankov	86	40.50848	43.82092	309
+bazaryanka	0	Bazaryanka	3591	45.88727	30.14591	307
+bazas	0	Bazas	1015	44.43161	-0.21337	371
+bazava	1	Bârzava	2746	46.11667	21.98333	347
+baze	1	Bagé	380	-31.33139	-54.10694	508
+	1	Baz	73	41.63194	19.92917	100
+	2	Kunda dya Baze	99	-8.90769	17.05339	420
+baze la vil	1	Bâgé-la-Ville	1020	46.31567	4.94086	341
+bazeille	2	Sainte-Bazeille	1015	44.53051	0.09388	346
+bazeilles	0	Bazeilles	1018	49.6765	4.97752	333
+bazej	1	Bazeilles	1018	49.6765	4.97752	333
+bazel	0	Bazel	255	51.14741	4.30129	376
+	1	Basel	564	47.55839	7.57327	525
+bazel khot	1	Basel	564	47.55839	7.57327	525
+bazele	1	Basel	564	47.55839	7.57327	525
+bazeleg ar veineg	1	Bazouges-la-Pérouse	1022	48.42614	-1.57439	327
+bazeli	1	Basel	564	47.55839	7.57327	525
+bazelis	1	Basel	564	47.55839	7.57327	525
+bazelo	1	Basel	564	47.55839	7.57327	525
+bazemon	1	Bazemont	1024	48.92726	1.86651	321
+bazemont	0	Bazemont	1024	48.92726	1.86651	321
+bazeneh	1	Shahbāz	1434	33.87938	49.53193	388
+bazenkhajm	1	Bassenheim	749	50.3582	7.45961	345
+bazenvil	1	Bazainville	1024	48.80435	1.66732	312
+bazergan	1	Bāzargān	1422	39.3915	44.3875	400
+bazet	0	Bazet	1027	43.29081	0.07146	313
+bazezh	1	Baziège	1027	43.45494	1.61386	339
+bazgia gurab	1	Bāz Kīā Gūrāb	1421	37.22087	49.96019	362
+bazhai	0	Bazhai	616	26.21028	108.94528	398
+bazhe	1	Bagé	380	-31.33139	-54.10694	508
+bazhe la vil	1	Bâgé-la-Ville	1020	46.31567	4.94086	341
+bazhi	2	El’-Bazhi	2848	51.56414	93.13454	327
+bazhong	0	Bazhong	614	31.8694	106.74432	643	31.87° N 106.74° E
+	0	Bazhong	614	31.8557	106.772	100	31.86° N 106.77° E
+bazhong city	1	Bazhong	614	31.8557	106.772	100	31.86° N 106.77° E
+bazhou	0	Bazhou	627	39.11017	116.39003	100
+	1	Bazhong	614	31.8557	106.772	100	31.86° N 106.77° E
+bazhovo	0	Bazhovo	2799	55.05955	61.60445	406
+bazi	0	Bazi	566	6.80984	-5.74144	358
+	1	Baz	73	41.63194	19.92917	100
+	2	Allahou-Bazi	566	7.03485	-5.53339	368
+baziafla	0	Baziafla	566	7.08194	-5.82186	301
+bazid	1	Doğubayazıt	3451	39.54694	44.08417	491
+baziege	0	Baziège	1027	43.45494	1.61386	339
+baziki	1	Yaylak	3486	37.38268	38.33892	100
+bazildan	1	Basildon	1038	51.56844	0.45782	516
+bazildon	1	Basildon	1038	51.56844	0.45782	516
+bazildonas	1	Basildon	1038	51.56844	0.45782	516
+bazildono	1	Basildon	1038	51.56844	0.45782	516
+bazildun	1	Basildon	1038	51.56844	0.45782	516
+bazilej	1	Basel	564	47.55839	7.57327	525
+bazin	1	Pezinok	3181	48.28986	17.26664	439
+bazirabad	1	Balkh	22	36.75635	66.8972	506
+bazirjamka	1	Bazaryanka	3591	45.88727	30.14591	307
+bazirkhana	1	Dzithankov	86	40.50848	43.82092	309
+bazirxana	1	Dzithankov	86	40.50848	43.82092	309
+bazja	1	Baz	73	41.63194	19.92917	100
+bazje	1	Baz	73	41.63194	19.92917	100
+bazjezh	1	Baziège	1027	43.45494	1.61386	339
+bazjovo	1	Bazhovo	2799	55.05955	61.60445	406
+bazkia gurab	1	Bāz Kīā Gūrāb	1421	37.22087	49.96019	362
+bazkiya koorab	1	Bāz Kīā Gūrāb	1421	37.22087	49.96019	362
+bazkiya qurab	1	Bāz Kīā Gūrāb	1421	37.22087	49.96019	362
+bazlar	1	Yarışlı	3457	38.5475	30.64611	321
+bazmaberd	2	Nerkin Bazmaberd	90	40.33893	44.01392	319
+bazmagbyur	1	Bazmaghbyur	90	40.337	44.315	301
+bazmaghbyur	0	Bazmaghbyur	90	40.337	44.315	301
+bazmakhpjur	1	Bazmaghbyur	90	40.337	44.315	301
+bazmakhpyur	1	Bazmaghbyur	90	40.337	44.315	301
+bazman	0	Bazmān	1447	27.85637	60.18059	372
+bazmasen	1	Sarıçubuk	3489	38.66631	39.12295	306
+bazmavan	1	Nor Geghi	88	40.31668	44.57785	385
+bazmaxbyur	1	Bazmaghbyur	90	40.337	44.315	301
+bazmon	1	Bazemont	1024	48.92726	1.86651	321
+bazna	0	Bazna	2758	46.2	24.28333	358
+bazneh	1	Shahbāz	1434	33.87938	49.53193	388
+bazoche gouet	2	La Bazoche-Gouet	1019	48.13985	0.98163	311
+bazoches	1	Bazoches-les-Gallerandes	1019	48.1654	2.04319	316
+bazoches les gallerandes	0	Bazoches-les-Gallerandes	1019	48.1654	2.04319	316
+bazoge	2	La Bazoge	1021	48.09895	0.15455	348
+bazoges	1	Bazoges-en-Pareds	1021	46.65697	-0.9183	306
+bazoges en pareds	0	Bazoges-en-Pareds	1021	46.65697	-0.9183	306
+bazogiae petrosae	1	Bazouges-la-Pérouse	1022	48.42614	-1.57439	327
+bazois	2	Châtillon-en-Bazois	1025	47.05464	3.65893	303
+bazorkino	1	Chermen	2797	43.15186	44.71231	393
+bazosh le galarand	1	Bazoches-les-Gallerandes	1019	48.1654	2.04319	316
+bazosh le gallerand	1	Bazoches-les-Gallerandes	1019	48.1654	2.04319	316
+bazou	0	Bazou	605	5.06001	10.46751	412
+bazouges	1	Bazouges-la-Pérouse	1022	48.42614	-1.57439	327
+	1	Bazouges-sur-le-Loir	1021	47.68928	-0.16883	308
+	2	Hédé-Bazouges	1022	48.3	-1.8	332
+bazouges la perouse	0	Bazouges-la-Pérouse	1022	48.42614	-1.57439	327
+bazouges sur le loir	0	Bazouges-sur-le-Loir	1021	47.68928	-0.16883	308
+bazpur	0	Bāzpur	1381	29.15299	79.10814	438
+bazr	2	Shahrak-e Nahāl Va Baz̄r	1430	35.79016	50.94951	330
+bazre	0	Bazré	566	6.72443	-5.48283	417
+bazrxan	1	Dzithankov	86	40.50848	43.82092	309
+bazsahida	1	Bašaid	2776	45.64102	20.41434	359
+bazsalhida	1	Bašaid	2776	45.64102	20.41434	359
+baztan	2	Nuevo Baztán	963	40.36731	-3.24125	385
+bazum	0	Bazum	92	40.86763	44.43978	315
+bazuzh la peruz	1	Bazouges-la-Pérouse	1022	48.42614	-1.57439	327
+bazuzh na loari	1	Bazouges-sur-le-Loir	1021	47.68928	-0.16883	308
+bazuzh sjur le luar	1	Bazouges-sur-le-Loir	1021	47.68928	-0.16883	308
+bazylea	1	Basel	564	47.55839	7.57327	525
+bazzano	0	Bazzano	1463	44.50176	11.08675	379
+	2	Nucleo Industriale di Bazzano	1471	42.33623	13.46755	342
+	2	Progetto Case Bazzano	1471	42.33643	13.4441	320
+bazzaq	1	Ar Rawḑah	3271	35.07204	35.91375	100
+bazzards behj	1	Buzzards Bay	3642	41.74538	-70.61809	359
+bazzariya	1	Bazzāryah	2669	32.30798	35.16593	332
+bazzariyah	1	Bazzāryah	2669	32.30798	35.16593	332
+bazzaryah	0	Bazzāryah	2669	32.30798	35.16593	332
+bazzerds bej	1	Buzzards Bay	3642	41.74538	-70.61809	359
+baƣrax	1	Bohu	611	41.97875	86.63179	435
+baɣca saraj	1	Bakhchysaray	3586	44.75525	33.85782	444
+baҳarak	1	Bahārak	24	37.00254	70.90664	451
+baӷryԥsҭa	1	Kholodnaia-Rech’ka	1053	43.35861	40.15174	321
+baٹy	1	Batié	270	9.88333	-2.91667	426
+baګyw	1	Baguio	2560	16.41639	120.59306	544
+baہya blanka	1	Bahía Blanca	114	-38.7176	-62.26545	548
+baል ciraግ	1	Bal Chirāgh	18	35.84026	65.2309	100
+baልkanabati	1	Balkanabat	3412	39.51075	54.36713	494
+baልkarise	1	Balcarce	114	-37.84638	-58.25549	465
+baልki	1	Balkh	22	36.75635	66.8972	506
+baልshi	1	Ballsh	79	40.59889	19.73472	369
+baልti	1	Bălţi	1907	47.76291	27.92854	510
+baልvi	1	Balvi	1830	57.1313	27.26583	375
+baልzani	1	Balzan	2226	35.90215	14.45213	367
+baልzerisi	1	Balzers	1768	47.06661	9.50355	367
+baምbari	1	Bambari	513	5.76795	20.67565	492
+baውci	1	Bauchi	2359	10.31032	9.84388	584
+baውkaው	1	Baukau	3409	-8.47572	126.45633	420
+baውsika	1	Bauska	1834	56.4071	24.18733	399
+baግ we mayidani	1	Bāgh-e Maīdān	34	35.22156	69.21397	100
+baግlani	1	Baghlān	46	36.13068	68.70829	504
+baግrami	1	Bagrāmī	38	34.49376	69.27427	100
+baፍውsaም	1	Bafoussam	605	5.47775	10.41759	557
+bb	1	Bielsko-Biala	2579	49.82245	19.04686	525
+bbb	1	Benson	3649	45.315	-95.6025	351
+bbc	1	Bay City	3618	28.98276	-95.9694	425
+bbd	1	Brady	3618	31.13517	-99.33506	374
+bbda	1	Baabda	1747	33.8341	35.54373	395
+bbf	1	Burlington	3642	42.50482	-71.19561	439
+bbh	1	Stralsund	750	54.30911	13.0818	477
+bbi	1	Bhubaneswar	1387	20.27241	85.83385	595
+bbj	1	Bitburg	749	49.96794	6.52734	411
+bbk	1	Kasane	448	-17.80165	25.16024	396
+bbm	1	Battambang	1632	13.10271	103.19822	508
+bbo	1	Berbera	3214	10.43959	45.01432	538
+bbp	1	Bembridge	1038	50.68634	-1.08275	357
+bbr	1	Basse-Terre	1113	15.99714	-61.73214	436
+bbsr	1	Bhubaneswar	1387	20.27241	85.83385	595
+bbt	1	Berbérati	522	4.26116	15.79216	502
+bbuga	1	Birżebbuġa	2224	35.82546	14.52685	411
+bbugia	1	Birżebbuġa	2224	35.82546	14.52685	411
+bbw	1	Broken Bow	3651	41.40195	-99.63928	355
+bbx	1	Blue Bell	3639	40.15233	-75.26629	378
+bby	1	Bambari	513	5.76795	20.67565	492
+bbz	1	Zambezi	3853	-13.54323	23.10467	443
+bca	1	Baracoa	693	20.34801	-74.49714	468
+bcb	1	Blacksburg	3619	37.22957	-80.41394	465
+bcd	1	Bacolod City	2547	10.66667	122.95	566
+bcf	1	Bouca	521	6.50734	18.2767	429
+bch	1	Baukau	3409	-8.47572	126.45633	420
+bchalval	1	Bhalwal	2564	32.26576	72.89809	487
+bcharatpour	1	Bharatpur	2439	27.68027	84.43647	557
+	1	Bharatpur	1375	27.21731	77.49009	540
+bcharre	1	Bsharri	1741	34.25083	36.01056	430
+bcharreh	1	Bsharri	1741	34.25083	36.01056	430
+bcharri	1	Bsharri	1741	34.25083	36.01056	430
+bchavana	1	Bhawana	2564	31.56884	72.64917	557
+bci	1	Barcaldine	154	-23.55353	145.28542	322
+bcm	1	Bacău	2749	46.56718	26.91384	513
+bcn	1	Barcelona	964	41.38879	2.15899	623
+bcni	1	Bjni	88	40.45382	44.64841	346
+bcq	1	Brak	1885	27.54956	14.27139	421
+bcr	1	Boca do Acre	368	-8.75222	-67.39778	454
+bcs	1	Belle Chasse	3625	29.85493	-89.99063	410
+bct	1	Boca Raton	3621	26.35869	-80.0831	497
+bcu	1	Bauchi	2359	10.31032	9.84388	584
+bcv	1	Belmopan	463	17.25376	-88.76401	443
+bcx	1	Beloretsk	2800	53.96206	58.39996	485
+bda	1	Hamilton	332	32.2949	-64.78303	326
+bdama	0	Bdāmā	3275	35.81151	36.19649	100
+bdamah	1	Bdāmā	3275	35.81151	36.19649	100
+bdb	1	Bundaberg	154	-24.86621	152.3479	487
+bdc	1	Barra do Corda	362	-5.50556	-45.24333	495
+bde	1	Baudette	3649	48.71247	-94.59993	303
+bdg	1	Blanding	3658	37.62433	-109.47966	358
+bdh	1	Bandar-e Lengeh	1443	26.56207	54.88382	448
+bdissa	1	Baissa	2357	7.23087	10.62444	395
+bdj	1	Banjarmasin	1320	-3.31987	114.59075	582
+bdk	1	Bondoukou	575	8.0402	-2.80003	515
+bdl	1	Windsor Locks	3641	41.92926	-72.62731	410
+bdm	1	Bandırma	3479	40.35222	27.97667	503
+bdn	1	Badin	2566	24.656	68.837	507
+bdo	1	Bandung	1297	-6.92222	107.60694	640
+bdp	1	Bhadrapur	2440	26.54404	88.09436	429
+bdq	1	Vadodara	1378	22.29941	73.20812	626
+bdr	1	Bridgeport	3641	41.17923	-73.18945	517
+bds	1	Brindisi	1460	40.63215	17.93607	494
+bdt	1	Gbadolite	496	4.279	21.00284	487
+bdv	1	Baudhuinville	487	-7.08408	29.73681	491
+bdx	1	Broadus	3664	45.44387	-105.41133	270
+bdy	1	Bandon	3665	43.119	-124.40845	349
+bdyn	1	Badin	2566	24.656	68.837	507
+bdyybqh	1	Avdiyivka	3587	48.14019	37.75008	455
+bdzhni	1	Bjni	88	40.45382	44.64841	346
+be	1	Bex	549	46.24965	7.0098	378
+be de en	1	Baie de Henne	1265	19.66307	-73.20943	322
+be erot	1	Al Bīrah	2669	31.91001	35.21645	458
+be eroth	1	Al Bīrah	2669	31.91001	35.21645	458
+be guve	1	Begova	1398	37.23749	43.16276	418
+be komo	1	Baie-Comeau	470	49.21679	-68.14894	433
+be sen pol	1	Baie-Saint-Paul	470	47.44109	-70.49858	385
+bea	0	Bea	956	41.03633	-1.14725	169
+	1	Pea	3444	-21.17178	-175.23502	330
+beablo	0	Béablo	565	6.37887	-7.33397	382
+beach	0	Beach	3650	46.91807	-104.00437	305
+	2	Long Beach	3656	33.76696	-118.18923	568
+	2	Virginia Beach	3619	36.85293	-75.97799	566
+	2	Huntington Beach	3656	33.6603	-117.99923	531
+	2	West Palm Beach	3621	26.71534	-80.05337	508
+	2	Pompano Beach	3621	26.23786	-80.12477	503
+	2	Miami Beach	3621	25.79065	-80.13005	497
+	2	Newport Beach	3656	33.61891	-117.92895	494
+	2	Deerfield Beach	3621	26.31841	-80.09977	490
+	2	Boynton Beach	3621	26.52535	-80.06643	487
+	2	Daytona Beach	3621	29.21081	-81.02283	486
+	2	Redondo Beach	3656	33.84918	-118.38841	483
+	2	Delray Beach	3621	26.46146	-80.07282	482
+	2	North Miami Beach	3621	25.93315	-80.16255	464
+	2	Ormond Beach	3621	29.28581	-81.05589	461
+	2	Hallandale Beach	3621	25.9812	-80.14838	460
+	2	Royal Palm Beach	3621	26.7084	-80.2306	458
+	2	Lake Worth Beach	3621	26.61708	-80.07231	457
+	2	Ponte Vedra Beach	3621	30.23969	-81.38564	455
+	2	Manhattan Beach	3656	33.88474	-118.41091	455
+	2	Riviera Beach	3621	26.77534	-80.0581	453
+	2	Long Beach	3645	40.58844	-73.65791	453
+	2	Santa Rosa Beach	3621	30.39603	-86.22883	451
+	2	Dania Beach	3621	26.05231	-80.14393	450
+	2	Myrtle Beach	3628	33.68906	-78.88669	449
+	2	Round Lake Beach	3633	42.37169	-88.09008	445
+	2	Imperial Beach	3656	32.58394	-117.11308	444
+	2	New Smyrna Beach	3621	29.02582	-80.927	439
+	2	Seal Beach	3656	33.74141	-118.10479	439
+	2	Laguna Beach	3656	33.54225	-117.78311	437
+	2	Jacksonville Beach	3621	30.29469	-81.39314	436
+	2	Sunny Isles Beach	3621	25.95065	-80.12282	435
+	2	Fort Walton Beach	3621	30.42059	-86.61707	434
+	2	Wasaga Beach	469	44.5168	-80.01637	432
+	2	Hermosa Beach	3656	33.86224	-118.39952	430
+	2	Bath Beach	3645	40.60455	-74.00431	422
+	2	‘Ewa Beach	3667	21.31556	-158.00722	422
+	2	Vero Beach	3621	27.63864	-80.39727	421
+	2	Brighton Beach	3645	40.57788	-73.95958	420
+	2	Long Beach	3635	30.35048	-89.15282	419
+	2	North Myrtle Beach	3628	33.81601	-78.68002	419
+	2	Mastic Beach	3645	40.76677	-72.85205	417
+	2	Apollo Beach	3621	27.77308	-82.40759	415
+	2	Grover Beach	3656	35.12164	-120.62128	413
+	2	Solana Beach	3656	32.99115	-117.27115	413
+	2	Atlantic Beach	3621	30.33441	-81.3987	412
+	2	Howard Beach	3645	40.65788	-73.83625	412
+	2	York Beach	3643	43.17148	-70.60894	411
+	2	Panama City Beach	3621	30.17659	-85.80549	410
+	2	Riviera Beach	3626	39.16678	-76.50802	410
+	2	Fernandina Beach	3621	30.66968	-81.46259	409
+	2	Agate Beach	3665	44.67734	-124.06178	409
+	2	North Palm Beach	3621	26.81756	-80.08199	408
+	2	Jensen Beach	3621	27.25449	-80.22977	407
+	2	Cocoa Beach	3621	28.32055	-80.60922	406
+	2	Satellite Beach	3621	28.17612	-80.59005	403
+	2	Crystal Beach	469	42.86382	-79.05865	398
+	2	Saint Pete Beach	3621	27.72531	-82.74121	397
+	2	Qualicum Beach	467	49.34783	-124.44231	397
+	2	Palm Beach	3621	26.70562	-80.03643	394
+	2	Old Orchard Beach	3643	43.51731	-70.37755	394
+	2	Indian Harbour Beach	3621	28.1489	-80.58839	393
+	2	Umina Beach	155	-33.52314	151.31325	392
+	2	Pismo Beach	3656	35.14275	-120.64128	391
+	2	Palm Beach	154	-28.11694	153.46584	388
+	2	Sound Beach	3645	40.95621	-72.96788	388
+	2	Neptune Beach	3621	30.31191	-81.39647	386
+	2	Fort Myers Beach	3621	26.45271	-81.95011	384
+	2	Bergen Beach	3645	40.62038	-73.9068	383
+	2	Miramar Beach	3621	30.37437	-86.35856	379
+	2	Saint Augustine Beach	3621	29.85053	-81.26535	379
+	2	Carolina Beach	3636	34.03517	-77.8936	379
+	2	Orange Beach	3617	30.29437	-87.57359	377
+	2	Chesapeake Beach	3626	38.68623	-76.53468	377
+	2	Bondi Beach	155	-33.89079	151.27852	377
+	2	Pontoon Beach	3633	38.73172	-90.08038	375
+	2	Long Beach	3636	33.91045	-78.11777	375
+	2	Union Beach	3637	40.4465	-74.1782	375
+	2	Raumati Beach	2456	-40.91667	174.98333	373
+	2	Aldinga Beach	152	-35.27826	138.45802	372
+	2	Butler Beach	3621	29.7983	-81.26701	370
+	2	Flagler Beach	3621	29.47498	-81.127	369
+	2	Bucklands Beach	2454	-36.8582	174.90019	368
+	2	Coolum Beach	154	-26.5283	153.08809	367
+	2	Mississauga Beach	469	43.25876	-79.08625	367
+	2	Point Pleasant Beach	3637	40.09123	-74.04791	366
+	2	Osage Beach	3634	38.12956	-92.65277	365
+	2	Waimānalo Beach	3667	21.33407	-157.70003	365
+	2	The Long Beach	1204	22.31925	114.15582	365
+	2	Madeira Beach	3621	27.79808	-82.79732	364
+	2	Surfside Beach	3628	33.606	-78.97309	363
+	2	Bradley Beach	3637	40.20234	-74.01208	363
+	2	Cable Beach	151	-17.96098	122.21269	363
+	2	Holmes Beach	3621	27.49532	-82.71093	362
+	2	Indian Rocks Beach	3621	27.8753	-82.85122	362
+	2	South Beach	3645	40.58329	-74.07609	361
+	2	Laguna Beach	3621	30.23965	-85.9241	360
+	2	Tongaat Beach	3847	-29.61376	31.15281	360
+	2	Lake Erie Beach	3645	42.62423	-79.06698	359
+	2	Golden Beach	3626	38.48985	-76.68218	358
+	2	Sunset Beach	3636	33.88073	-78.51223	358
+	2	Kings Beach	3656	39.23768	-120.02658	358
+	2	Snells Beach	2454	-36.40819	174.72019	358
+	2	Highland Beach	3621	26.39952	-80.0656	357
+	2	Midland Beach	3645	40.57316	-74.09459	357
+	2	Mermaid Beach	154	-28.04411	153.43472	357
+	2	Colonial Beach	3619	38.25457	-76.96358	356
+	2	South Beach	3621	27.59115	-80.34422	355
+	2	Juno Beach	3621	26.87978	-80.05337	354
+	2	Ohope Beach	2463	-37.97519	177.07588	351
+	2	Melbourne Beach	3621	28.06835	-80.56033	351
+	2	Cliffwood Beach	3637	40.44205	-74.21681	351
+	2	Monmouth Beach	3637	40.33039	-73.98153	351
+	2	Clifton Beach	154	-16.76313	145.67167	351
+	2	City Beach	151	-31.9344	115.76174	351
+	2	New Dorp Beach	3645	40.56538	-74.10292	349
+	2	Channel Islands Beach	3656	34.15806	-119.22316	349
+	2	Moss Beach	3656	37.52744	-122.51331	349
+	2	Golden Beach	154	-26.82177	153.11972	349
+	2	Trinity Beach	154	-16.78876	145.69682	348
+	2	Bushland Beach	154	-19.19134	146.67682	348
+	2	Tura Beach	155	-36.86358	149.93027	348
+	2	Banksia Beach	154	-27.04027	153.1439	347
+	2	Henley Beach	152	-34.92029	138.49442	347
+	2	Lido Beach	3645	40.58899	-73.62541	346
+	2	La Selva Beach	3656	36.93662	-121.86468	346
+	2	Kewarra Beach	154	-16.78219	145.68455	346
+	2	Palm Beach	159	12.56847	-70.03887	345
+	2	Monument Beach	3642	41.71955	-70.61198	345
+	2	Pearl Beach	3644	42.6267	-82.59769	345
+	2	Main Beach	154	-27.97879	153.4266	345
+	2	Culburra Beach	155	-34.92788	150.75766	345
+	2	Folly Beach	3628	32.65518	-79.94037	344
+	2	Waihi Beach	2463	-37.4	175.93333	343
+	2	Villano Beach	3621	29.93858	-81.30202	343
+	2	Christies Beach	152	-35.13876	138.47232	343
+	2	Moore Park Beach	154	-24.71066	152.20905	343
+	2	Wrightsville Beach	3636	34.2085	-77.79637	341
+	2	Sunshine Beach	154	-26.40579	153.10779	341
+	2	West Beach	152	-34.94597	138.50935	340
+	2	Warm Beach	3663	48.17065	-122.3646	339
+	2	Mollymook Beach	155	-35.32966	150.47173	339
+	2	Ettalong Beach	155	-33.51058	151.33044	338
+	2	Hernando Beach	3621	28.46944	-82.65927	336
+	2	Hampton Beach	3652	42.90731	-70.812	336
+	2	Gold Beach	3665	42.40733	-124.42177	336
+	2	Emerald Beach	155	-30.16388	153.1819	336
+	2	Safety Beach	156	-38.31535	145.00027	336
+	2	Avoca Beach	155	-33.46818	151.4339	335
+	2	Sandy Beach	155	-30.14681	153.19238	335
+	2	Foxton Beach	2455	-40.46384	175.22716	334
+	2	Severn Beach	1038	51.56036	-2.66279	334
+	2	Otaki Beach	2456	-40.75	175.11667	333
+	2	Pine Beach	3637	39.93595	-74.17097	333
+	2	Winter Beach	3621	27.7192	-80.42061	332
+	2	Kure Beach	3636	33.99684	-77.90721	332
+	2	Detroit Beach	3644	41.93116	-83.32688	332
+	2	North Beach	3626	38.70734	-76.53107	331
+	2	Woodland Beach	3644	41.94005	-83.31326	331
+	2	East Atlantic Beach	3645	40.78982	-73.74708	331
+	2	Lincoln Beach	3665	44.85039	-124.04678	331
+	2	Dundowran Beach	154	-25.26934	152.76232	331
+	2	Moonee Beach	155	-30.20575	153.15293	330
+	2	Hillsboro Beach	3621	26.29397	-80.07893	330
+	2	Goolwa Beach	152	-35.517	138.767	330
+	2	Caves Beach	155	-33.10637	151.64402	330
+	2	Bonneau Beach	3628	33.31989	-80.00036	329
+	2	Peregian Beach	154	-26.481	153.096	329
+	2	Blacks Beach	154	-21.05466	149.18971	328
+	2	Atlantic Beach	3645	40.58899	-73.72902	328
+	2	Old Beach	157	-42.77758	147.26659	327
+	2	Wabasso Beach	3621	27.76475	-80.39894	327
+	2	Long Beach	3626	38.46096	-76.46884	326
+	2	Woodlawn Beach	3621	30.38825	-86.9908	325
+	2	Westhampton Beach	3645	40.80316	-72.61454	324
+	2	Cannon Beach	3665	45.89177	-123.96153	323
+	2	Wongaling Beach	154	-17.91327	146.09611	323
+	2	Sunrise Beach	154	-26.41646	153.10305	323
+	2	North Beach	151	-31.86298	115.75624	322
+	2	Harbor Beach	3644	43.84474	-82.65132	322
+	2	Pottsville Beach	155	-28.38853	153.56564	322
+	2	Burns Beach	151	-31.7206	115.7205	322
+	2	Kings Beach	154	-26.80166	153.14261	322
+	2	Belleair Beach	3621	27.92308	-82.84316	321
+	2	Avila Beach	3656	35.17998	-120.73184	321
+	2	Regina Beach	473	50.79146	-104.98006	321
+	2	Turners Beach	157	-41.1606	146.23193	321
+	2	Clarks Beach	2454	-37.14173	174.71463	320
+	2	Amigo Beach	469	44.6919	-79.39317	319
+	2	Rainbow Beach	154	-25.90432	153.09174	319
+	2	Atlantic Beach	3636	34.69905	-76.74021	318
+	2	Rehoboth Beach	3620	38.72095	-75.07601	317
+	2	North Redington Beach	3621	27.81614	-82.82066	317
+	2	Redington Beach	3621	27.80864	-82.81121	317
+	2	Oriole Beach	3621	30.37381	-87.09136	316
+	2	South Palm Beach	3621	26.58896	-80.03865	316
+	2	Clarke's Beach	476	47.54246	-53.28395	315
+	2	Forresters Beach	155	-33.407	151.476	315
+	2	Long Beach	3663	46.35232	-124.05432	314
+	2	Winchelsea Beach	1038	50.91691	0.72158	314
+	2	Long Beach	155	-35.701	150.215	314
+	2	Valla Beach	155	-30.59259	153.01131	313
+	2	Rockaway Beach	3665	45.61344	-123.94291	313
+	2	Seven Mile Beach	157	-42.85863	147.50532	313
+	2	Airlie Beach	154	-20.26751	148.71471	312
+	2	Fairfield Beach	3627	39.9159	-82.47516	311
+	2	Sellicks Beach	152	-35.33869	138.44734	311
+	2	Mission Beach	154	-17.86885	146.10392	311
+	2	Moffat Beach	154	-26.79048	153.13997	311
+	2	Pearly Beach	3842	-34.66277	19.49647	310
+	2	Lake Michigan Beach	3644	42.22087	-86.36947	309
+	2	Holloways Beach	154	-16.84209	145.73922	308
+	2	Bethany Beach	3620	38.53956	-75.05518	307
+	2	Bradenton Beach	3621	27.46761	-82.6983	307
+	2	Mexico Beach	3621	29.94809	-85.41995	307
+	2	Long Beach	3622	41.73893	-86.85697	307
+	2	Waikuku Beach	2451	-43.28333	172.71667	306
+	2	Muriwai Beach	2454	-36.83659	174.43298	306
+	2	Craig Beach	3627	41.117	-80.98342	306
+	2	Welcome Beach	467	49.47959	-123.89239	305
+	2	Eastern Beach	2454	-36.8682	174.90019	304
+	2	Sapphire Beach	155	-30.22614	153.13628	304
+	2	Lake Saint Croix Beach	3649	44.9208	-92.76687	303
+	2	Sylvan Beach	3645	42.46479	-77.1083	303
+	2	Jamaica Beach	3618	29.18968	-94.97965	302
+	2	Dicky Beach	154	-26.78364	153.13766	302
+	2	Sunset Beach	3842	-33.85395	18.49231	300
+	2	Kingston Beach	157	-42.98021	147.31941	299
+	2	O'Sullivan Beach	152	-35.11879	138.4734	296
+	2	Corindi Beach	155	-30.01668	153.18555	295
+	2	Ramsgate Beach	155	-33.98523	151.14634	292
+	2	Sunset Beach	151	-28.71907	114.62297	287
+	2	Palm Beach	155	-33.59664	151.32384	286
+	2	West Beach	151	-33.87464	121.89013	285
+	2	Waimairi Beach	2451	-43.47833	172.72013	283
+	2	Tarcoola Beach	151	-28.81001	114.62236	283
+	2	Shelly Beach	155	-33.36999	151.48522	281
+	2	Macmasters Beach	155	-33.49663	151.42215	280
+	2	Crescent Beach	467	49.05	-122.88333	278
+	2	Bar Beach	155	-32.94128	151.76544	277
+	2	Saint Andrews Beach	156	-38.4141	144.82436	276
+	2	Canton Beach	155	-33.27443	151.54614	276
+	2	Maslin Beach	152	-35.22595	138.47984	275
+	2	Machans Beach	154	-16.85849	145.74468	272
+beach city	0	Beach City	3618	29.66217	-94.88992	341
+	0	Beach City	3627	40.65312	-81.58096	301
+beach devils lake	2	Manitou Beach-Devils Lake	3644	41.97565	-84.28616	331
+beach gardens	2	Palm Beach Gardens	3621	26.82339	-80.13865	472
+beach haven	0	Beach Haven	2454	-36.7882	174.68019	374
+	0	Beach Haven	3637	39.55928	-74.2432	307
+	1	Manorhaven	3645	40.84316	-73.71485	383
+	2	North Beach Haven	3637	39.57317	-74.23153	335
+beach haven west	0	Beach Haven West	3637	39.66984	-74.23181	359
+beach highlands	2	Pompano Beach Highlands	3621	26.28286	-80.10699	386
+beach iroquois point	2	ʻEwa Beach-Iroquois Point	3667	21.31532	-157.99133	432
+beach park	0	Beach Park	3633	42.42224	-87.8573	415
+beach pupukea	2	Sunset Beach-Pūpūkea	3667	21.66223	-158.05406	372
+beach shores	2	Daytona Beach Shores	3621	29.17609	-80.98283	364
+	2	Palm Beach Shores	3621	26.77812	-80.0356	309
+beach south	2	Vero Beach South	3621	27.61638	-80.41308	436
+	2	Henley Beach South	152	-34.92591	138.49554	312
+beach station	2	Wells Beach Station	3643	43.32397	-70.59144	401
+beaches	2	The Beaches	469	43.67372	-79.29539	403
+	2	Hawaiian Beaches	3667	19.54306	-154.91583	363
+beaches north	2	Dover Beaches North	3637	39.99123	-74.06375	310
+beaches south	2	Dover Beaches South	3637	39.95567	-74.0743	309
+beachhaven	1	Beach Haven	3637	39.55928	-74.2432	307
+beachlands	0	Beachlands	2454	-36.88333	175	392
+	0	Beachlands	151	-28.7857	114.60192	285
+beachmere	0	Beachmere	154	-27.12808	153.05243	331
+beachwood	0	Beachwood	3627	41.4645	-81.50873	407
+	0	Beachwood	3637	39.93901	-74.19292	405
+beacon	0	Beacon	3645	41.50482	-73.96958	416
+beacon heights	0	Beacon Heights	468	53.57361	-113.40694	317
+beacon hill	0	Beacon Hill	3642	42.35871	-71.06783	397
+	0	Beacon Hill	155	-33.7528	151.25857	356
+beacon square	0	Beacon Square	3621	28.20862	-82.75538	386
+beacon squier	1	Beacon Square	3621	28.20862	-82.75538	386
+beaconsfield	0	Beaconsfield	470	45.43341	-73.86586	428
+	0	Beaconsfield	1038	51.61219	-0.64732	414
+	0	Beaconsfield	3642	42.33676	-71.14116	386
+	0	Beaconsfield	156	-38.05	145.36667	356
+	0	Beaconsfield	154	-21.09121	149.16544	342
+	0	Beaconsfield	151	-32.06748	115.76401	339
+	0	Beaconsfield	157	-41.20227	146.81723	310
+beaconsfield upper	0	Beaconsfield Upper	156	-37.99415	145.4142	314
+beade	0	Beade	962	42.33074	-8.1295	277
+beadles settlement	1	Bucyrus	3627	40.80839	-82.97546	408
+beadnell	0	Beadnell	1038	55.5567	-1.6325	262
+beal	2	Llano del Beal	950	37.62394	-0.83611	311
+beal an atha	1	Ballina	1330	54.11667	-9.16667	402
+	1	Ballina	1328	52.80778	-8.43556	339
+beal an mhuirthead	1	Belmullet	1330	54.225	-9.99083	301
+beal atha beithe	1	Ballybay	1327	54.12611	-6.90056	313
+beal atha conaill	1	Ballyconnell	1327	54.11667	-7.58333	305
+beal atha ghartha	1	Ballygar	1330	53.52162	-8.32738	313
+beal atha hamhnais	1	Ballyhaunis	1330	53.76667	-8.76667	338
+beal atha liag	1	Lanesborough	1329	53.66667	-7.98333	317
+beal atha na beithe	1	Ballybay	1327	54.12611	-6.90056	313
+beal atha na mallacht	1	Ballinamallard	1040	54.4	-7.58333	314
+beal atha na muice	1	Swinford	1330	53.93941	-8.94346	315
+beal atha na sluaighe	1	Ballinasloe	1330	53.3275	-8.21944	382
+beal atha ragad	1	Ballyragget	1329	52.78889	-7.33028	304
+beal atha seanaidh	1	Ballyshannon	1327	54.5	-8.18333	336
+beal easa	1	Foxford	1330	53.9807	-9.11551	312
+beal ehjr fors bejs	1	Beale Air Force Base	3656	39.10917	-121.35444	312
+beal feirste	1	Belfast	1040	54.59682	-5.92541	554
+beal tairbirt	1	Belturbet	1327	54.1	-7.45	314
+bealach an doirin	1	Ballaghaderreen	1330	53.90134	-8.57507	326
+bealach clair	1	Ballyclare	1040	54.75089	-5.99944	398
+bealach conglais	1	Baltinglass	1329	52.93722	-6.70917	333
+bealach feich	1	Ballybofey	1327	54.8	-7.78333	369
+bealadair	1	Ballater	1039	57.05011	-3.03798	319
+bealanana	0	Bealanana	1988	-14.54329	48.74981	452
+beale	1	Bealeton	3619	38.57179	-77.76388	365
+beale air force base	0	Beale Air Force Base	3656	39.10917	-121.35444	312
+beale air force base cdp	1	Beale Air Force Base	3656	39.10917	-121.35444	312
+beale tavern	1	Gordonsville	3619	38.13736	-78.18778	320
+bealeton	0	Bealeton	3619	38.57179	-77.76388	365
+beall town	1	Bladensburg	3626	38.93928	-76.93386	398
+	1	Colmar Manor	3626	38.93317	-76.94581	317
+bealltown	1	Hyattsville	3626	38.95594	-76.94553	427
+bealton	1	Bealeton	3619	38.57179	-77.76388	365
+beamans	1	Dover	3637	40.88399	-74.5621	426
+beaminster	0	Beaminster	1038	50.809	-2.7391	347
+beamud	0	Beamud	951	40.18645	-1.8288	202
+bean	2	Tom Bean	3618	33.52011	-96.48387	303
+bean station	0	Bean Station	3629	36.3437	-83.28406	349
+bean stejshen	1	Bean Station	3629	36.3437	-83.28406	349
+beannchar	1	Bangor	1040	54.66079	-5.66802	479
+	1	Banchory	1039	57.05168	-2.48824	387
+	1	Banagher	1329	53.18861	-7.98667	325
+beanntrai	1	Bantry	1328	51.68025	-9.45254	344
+beantown	1	Danbury	3641	41.39482	-73.45401	493
+	1	Waldorf	3626	38.62456	-76.93914	483
+bear	0	Bear	3620	39.62928	-75.65826	429
+	1	Bégard	1022	48.62766	-3.30178	368
+bear city	2	Big Bear City	3656	34.26112	-116.84503	409
+bear cove	1	Hingham	3642	42.24177	-70.88977	375
+bear creek	0	Bear Creek	3662	60.16417	-149.395	329
+	0	Bear Creek	3617	34.27482	-87.70058	302
+	1	Hampton	3632	33.38706	-84.28298	387
+	2	Upper Bear Creek	3659	39.62385	-105.4178	303
+bear creek station	1	Hampton	3632	33.38706	-84.28298	387
+bear lake	2	White Bear Lake	3649	45.08469	-93.00994	440
+	2	Big Bear Lake	3656	34.2439	-116.91142	372
+bear rocks	0	Bear Rocks	3639	40.12285	-79.4617	302
+bear station	1	Bear	3620	39.62928	-75.65826	429
+bear valley springs	0	Bear Valley Springs	3656	35.15913	-118.62842	371
+bearaig a tuath	1	North Berwick	1039	56.05825	-2.7229	389
+bearalvahki	1	Berlevåg	2419	70.85778	29.08636	296
+bearcreek	1	Bear Creek	3617	34.27482	-87.70058	302
+beards ferry	1	Beardstown	3633	40.01755	-90.42429	376
+beardstown	0	Beardstown	3633	40.01755	-90.42429	376
+	1	Bardstown	3624	37.80923	-85.4669	412
+beargrass	1	Buechel	3624	38.19507	-85.6519	386
+bearn	2	Salies-de-Béarn	1015	43.47422	-0.92448	372
+	2	Arthez-de-Béarn	1015	43.46455	-0.61535	321
+	2	Sauveterre-de-Béarn	1015	43.3993	-0.94011	319
+	2	Lucq-de-Béarn	1015	43.28739	-0.65893	302
+bearna	0	Bearna	1330	53.25194	-9.14972	330
+bearsden	0	Bearsden	1039	55.91536	-4.33279	445
+bearspaw	0	Bearspaw	468	51.13341	-114.302	375	Calgary
+	0	Bearspaw	468	53.44167	-113.5	303	Edmonton
+beas	0	Beas	947	37.4257	-6.79318	363
+beas de granada	0	Beas de Granada	947	37.21803	-3.48095	304
+beas de guadix	0	Beas de Guadix	947	37.27861	-3.20579	259
+beas de segura	0	Beas de Segura	947	38.2524	-2.88875	372
+beasain	0	Beasain	960	43.05017	-2.20087	413
+beasley springs	1	Ephrata	3663	47.31764	-119.55365	391
+beason	1	Beacon	3645	41.50482	-73.96958	416
+beasrraൺ	1	Boston	3642	42.35843	-71.05977	582
+beatenbeig	1	Beatenberg	540	46.69896	7.79428	308
+beatenberg	0	Beatenberg	540	46.69896	7.79428	308
+beatieville	1	Gray	3625	29.69771	-90.78648	375
+beato	1	Beato António	2672	38.73327	-9.10335	411
+beato antonio	0	Beato António	2672	38.73327	-9.10335	411
+beaton	1	Bitin	2557	14.11647	121.22194	346
+beatrice	0	Beatrice	3651	40.26806	-96.74697	409
+	0	Beatrice	3864	-18.25283	30.8473	322
+beatris	1	Beatrice	3651	40.26806	-96.74697	409
+beatrix	2	Sainte-Béatrix	470	46.20007	-73.61587	327
+beatro	1	Biantouo	565	6.96438	-8.24995	379
+beatti	1	Beatty	3660	36.90856	-116.75923	301
+beattijstaun	1	Beattystown	3637	40.81315	-74.84294	366
+beattijvill	1	Beattyville	3624	37.57175	-83.70686	310
+beatty	0	Beatty	3660	36.90856	-116.75923	301
+	1	Milan	3627	41.29755	-82.60545	313
+	1	Beattyville	3624	37.57175	-83.70686	310
+beatty town	1	Beattyville	3624	37.57175	-83.70686	310
+beattyestown	1	Beattystown	3637	40.81315	-74.84294	366
+beattys mills	1	Beattystown	3637	40.81315	-74.84294	366
+beattys town	1	Beattystown	3637	40.81315	-74.84294	366
+beattystown	0	Beattystown	3637	40.81315	-74.84294	366
+beattyville	0	Beattyville	3624	37.57175	-83.70686	310
+beatyestown	1	Beattystown	3637	40.81315	-74.84294	366
+beatystown	1	Beattystown	3637	40.81315	-74.84294	366
+beau	2	Saint-Martin-le-Beau	1019	47.35566	0.90953	342
+beau bassin	1	Beau Bassin-Rose Hill	2232	-20.23325	57.46609	505
+beau bassin rose hill	0	Beau Bassin-Rose Hill	2232	-20.23325	57.46609	505
+beau priest	1	Saint-Priest	1020	45.69651	4.94385	462	Rhône
+beau sejour	1	Château-d'Olonne	1021	46.50382	-1.74097	413
+beau site	1	Saint-Georges-sur-Loire	1021	47.40826	-0.76331	350
+beau vallon	0	Beau Vallon	2238	-20.42325	57.70351	385
+	0	Beau Vallon	2895	-4.62091	55.43015	362
+beaubassin east	0	Beaubassin East	477	46.20917	-64.418	383
+beaubourg	2	Croissy-Beaubourg	1024	48.8283	2.66964	333
+beaucaire	0	Beaucaire	1027	43.80806	4.64417	417
+beaucamps le vieu	1	Beaucamps-le-Vieux	1016	49.84642	1.78272	315
+beaucamps le vieux	0	Beaucamps-le-Vieux	1016	49.84642	1.78272	315
+beauce	0	Beaucé	1022	48.33852	-1.15722	307
+	2	Saint-Joseph-de-Beauce	470	46.3	-70.86667	370
+	2	Saint-Éphrem-de-Beauce	470	46.06677	-70.94905	314
+	2	Épieds-en-Beauce	1019	47.95066	1.61732	305
+	2	Orgères-en-Beauce	1019	48.14636	1.6838	303
+beauceville	0	Beauceville	470	46.21785	-70.77873	380
+beauchamp	0	Beauchamp	1024	49.01667	2.2	398
+beauchamps	0	Beauchamps	1016	50.01202	1.51764	301
+beauchamps mills	1	Elizabeth	3640	39.06341	-81.39512	293
+beauchastel	0	Beauchastel	1020	44.82587	4.80305	321
+beauchene	1	Saint-Léger-des-Bois	1021	47.4606	-0.71017	317
+beaucourt	0	Beaucourt	1025	47.48878	6.92214	375
+beaucouze	0	Beaucouzé	1021	47.47514	-0.63219	366
+beaucroissant	0	Beaucroissant	1020	45.34276	5.47102	313
+beaudesert	0	Beaudesert	154	-27.98691	152.99657	380
+beaufay	0	Beaufay	1021	48.14715	0.36192	312
+beaufays	0	Beaufays	256	50.55884	5.63881	374
+beaufort	0	Beaufort	2306	5.3473	115.7455	420
+	0	Beaufort	3628	32.4317	-80.66993	412
+	0	Beaufort	3636	34.7184	-76.66161	363
+	0	Beaufort	1020	45.71915	6.57331	334
+	0	Beaufort	156	-37.42996	143.38347	319
+	0	Beaufort	1821	49.83583	6.29167	315
+	1	Beaufort-en-Vallée	1021	47.44006	-0.21655	375
+	2	Fort Beaufort	3848	-32.77477	26.63376	477
+	2	Chapdes-Beaufort	1020	45.89277	2.86362	301
+beaufort en vallee	0	Beaufort-en-Vallée	1021	47.44006	-0.21655	375
+beaufort sur doron	1	Beaufort	1020	45.71915	6.57331	334
+beaufort wes	1	Beaufort West	3842	-32.35671	22.58295	465
+beaufort west	0	Beaufort West	3842	-32.35671	22.58295	465
+beaugard	1	Saint-Pée-sur-Nivelle	1015	43.35645	-1.55058	367
+beaugency	0	Beaugency	1019	47.78019	1.62705	388
+beauharnois	0	Beauharnois	470	45.31341	-73.8725	408
+beaujeu	0	Beaujeu	1020	46.15428	4.58826	331
+beaujolais	2	Quincié-en-Beaujolais	1020	46.11898	4.61635	308
+beaulieu	0	Beaulieu	1027	43.72861	4.02194	320
+	1	Louhans	1025	46.62637	5.22468	381
+	1	Saint-André-de-Sangonis	1027	43.64972	3.5033	363
+	1	Beaulieu-sur-Mer	1026	43.70692	7.33135	358
+	1	Beaulieu-sous-la-Roche	1021	46.67706	-1.61073	327
+	1	Beaulieu-lès-Loches	1019	47.12526	1.01585	326
+	1	Beaulieu-sur-Dordogne	1015	44.97832	1.83834	313
+	1	Beaulieu-sur-Layon	1021	47.31094	-0.59017	306
+	2	Annesse-et-Beaulieu	1015	45.16416	0.57193	313
+beaulieu les loches	0	Beaulieu-lès-Loches	1019	47.12526	1.01585	326
+beaulieu sous la roche	0	Beaulieu-sous-la-Roche	1021	46.67706	-1.61073	327
+beaulieu sur dordogne	0	Beaulieu-sur-Dordogne	1015	44.97832	1.83834	313
+beaulieu sur layon	0	Beaulieu-sur-Layon	1021	47.31094	-0.59017	306
+beaulieu sur mer	0	Beaulieu-sur-Mer	1026	43.70692	7.33135	358
+beaulon	0	Beaulon	1020	46.60156	3.67314	320
+beauly	0	Beauly	1039	57.48345	-4.46144	314
+beaumaris	0	Beaumaris	156	-37.98534	145.03361	384
+	0	Beaumaris	468	53.61776	-113.50937	334
+	0	Beaumaris	1037	53.26315	-4.09233	305
+beaumes	1	Beaumes-de-Venise	1026	44.12227	5.03065	334
+beaumes de venise	0	Beaumes-de-Venise	1026	44.12227	5.03065	334
+beaumettes	2	Magnan Beaumettes	1026	43.69566	7.24087	352
+beaumetz les loges	0	Beaumetz-lès-Loges	1016	50.23897	2.65818	301
+beaumond heights	2	Thistletown-Beaumond Heights	469	43.73799	-79.56349	372
+beaumont	0	Beaumont	3618	30.08605	-94.10185	506
+	0	Beaumont	3656	33.92946	-116.97725	464
+	0	Beaumont	1020	45.75165	3.08294	409	Puy-de-Dôme
+	0	Beaumont	1329	53.38721	-6.22713	394
+	0	Beaumont	468	53.35013	-113.41871	387
+	0	Beaumont	256	50.23699	4.23926	382
+	0	Beaumont	152	-34.94899	138.66188	340
+	0	Beaumont	1015	46.73696	0.42967	322
+	0	Beaumont	1020	46.10403	6.12074	316	Haute-Savoie
+	0	Beaumont	474	49.8449	-97.1604	307
+	1	Beaumont-sur-Oise	1024	49.14232	2.28705	396
+	1	Beaumont-lès-Valence	1020	44.86203	4.94309	360
+	1	Beaumont-de-Lomagne	1027	43.88303	0.98768	356
+	1	Beaumont-le-Roger	1023	49.07839	0.78081	348
+	1	Beaumont-en-Véron	1019	47.19397	0.18436	347
+	1	Beaumont-sur-Sarthe	1021	48.22747	0.12923	332
+	1	Beaumont-sur-Lèze	1027	43.38056	1.35733	320
+	1	Beaumont-Hague	1023	49.66387	-1.83822	315
+	1	Beaumont-du-Périgord	1015	44.76988	0.76728	309
+	1	Beaumont-du-Gâtinais	1024	48.1386	2.47913	304
+	1	Beaumont-la-Ronce	1019	47.56948	0.67017	302
+	1	Beaumont-Monteux	1020	45.0198	4.91883	301
+	1	Beaumont-de-Pertuis	1026	43.73737	5.68959	301
+	2	Hénin-Beaumont	1016	50.41359	2.96485	440
+beaumont de lomagne	0	Beaumont-de-Lomagne	1027	43.88303	0.98768	356
+beaumont de pertuis	0	Beaumont-de-Pertuis	1026	43.73737	5.68959	301
+beaumont du gatinais	0	Beaumont-du-Gâtinais	1024	48.1386	2.47913	304
+beaumont du perigord	0	Beaumont-du-Périgord	1015	44.76988	0.76728	309
+beaumont en veron	0	Beaumont-en-Véron	1019	47.19397	0.18436	347
+beaumont hague	0	Beaumont-Hague	1023	49.66387	-1.83822	315
+beaumont hills	0	Beaumont Hills	155	-33.69993	150.9411	365
+beaumont la ronce	0	Beaumont-la-Ronce	1019	47.56948	0.67017	302
+beaumont le roger	0	Beaumont-le-Roger	1023	49.07839	0.78081	348
+beaumont le vicomte	1	Beaumont-sur-Sarthe	1021	48.22747	0.12923	332
+beaumont les valence	0	Beaumont-lès-Valence	1020	44.86203	4.94309	360
+beaumont monteux	0	Beaumont-Monteux	1020	45.0198	4.91883	301
+beaumont stree	1	Strée	256	50.28078	4.29394	319
+beaumont sur leze	0	Beaumont-sur-Lèze	1027	43.38056	1.35733	320
+beaumont sur oise	0	Beaumont-sur-Oise	1024	49.14232	2.28705	396
+beaumont sur sarthe	0	Beaumont-sur-Sarthe	1021	48.22747	0.12923	332
+beaune	0	Beaune	1025	47.02413	4.83887	438
+	1	Beaune-la-Rolande	1019	48.07124	2.4314	339
+	2	Savigny-lès-Beaune	1025	47.06357	4.81821	315
+	2	Bligny-lès-Beaune	1025	46.98631	4.8262	309
+beaune la rolande	0	Beaune-la-Rolande	1019	48.07124	2.4314	339
+beauport	0	Beauport	470	46.85884	-71.19201	461
+beaupre	0	Beaupré	470	47.04428	-70.89529	345
+	1	Guise	1016	49.90055	3.62801	378
+	1	Marquise	1016	50.81294	1.70786	367
+	2	Roche-lez-Beaupré	1025	47.28333	6.11667	331
+beaupreau	0	Beaupréau	1021	47.20214	-0.99471	384
+beaupuy	0	Beaupuy	1027	43.64713	1.55517	309
+	0	Beaupuy	1015	44.53549	0.149	304
+beauquesne	0	Beauquesne	1016	50.08526	2.39276	311
+beaurain sur canche	1	Beaurainville	1016	50.42432	1.89938	332
+beauraing	0	Beauraing	256	50.11042	4.95554	392
+beauraing pondrome	1	Pondrôme	256	50.09922	5.00959	303
+beauraing winenne	1	Winenne	256	50.09751	4.89492	310
+beaurains	0	Beaurains	1016	50.26599	2.79467	368
+beaurainville	0	Beaurainville	1016	50.42432	1.89938	332
+beauregard	1	Saint-Chaptes	1027	43.97165	4.27838	311
+beaurepaire	0	Beaurepaire	1020	45.33658	5.04878	363
+	0	Beaurepaire	1021	46.91047	-1.08936	323
+	1	Saint-Didier-sous-Riverie	1020	45.59627	4.6065	309
+beaurevoir	0	Beaurevoir	1016	49.99714	3.30855	318
+beaurivage	0	Beaurivage	477	46.68206	-64.96023	379
+	2	Saint-Narcisse-de-Beaurivage	470	46.48343	-71.23339	307
+beausejour	0	Beausejour	474	50.0622	-96.51669	350
+	0	Beauséjour	1113	16.30413	-61.07375	324
+	0	Beauséjour	1753	14.0754	-60.94423	323
+beausemblant	0	Beausemblant	1020	45.21706	4.83241	310
+beausoleil	0	Beausoleil	1026	43.74311	7.4225	413
+	0	Beausoleil	477	46.29835	-64.60329	394
+beausset	2	Le Beausset	1026	43.19822	5.80267	393
+beautiran	0	Beautiran	1015	44.70366	-0.45234	334
+beautor	0	Beautor	1016	49.65214	3.34475	348
+beauty point	0	Beauty Point	157	-41.16216	146.82146	308
+beauvais	0	Beauvais	1016	49.43333	2.08333	473
+beauvais de preau	1	Ossun	1027	43.18393	-0.02662	336
+beauvais lisle barbe	1	Sainte-Foy-lès-Lyon	1020	45.73375	4.80259	434
+beauval	0	Beauval	1016	50.10789	2.33269	336
+beauvallon	0	Beauvallon	1020	44.85593	4.90756	326
+beauvallon sur sevre	1	Saint-Mesmin	1021	46.79375	-0.73383	328
+beauvechain	0	Beauvechain	256	50.78195	4.7718	380
+beauvechain hamme mille	1	Hamme-Mille	256	50.78022	4.71734	343
+beauvechain tourinnes la grosse	1	Tourinnes-la-Grosse	256	50.78299	4.74438	315
+beauvoir	1	Beauvoir-sur-Mer	1021	46.91506	-2.04085	356
+	1	Beauvoir-sur-Niort	1015	46.18198	-0.47396	314
+	1	Beauvoir-de-Marc	1020	45.52009	5.07906	302
+	2	Mignaloux-Beauvoir	1015	46.54311	0.4145	358
+	2	Labastide-Beauvoir	1027	43.48166	1.66533	301
+beauvoir de marc	0	Beauvoir-de-Marc	1020	45.52009	5.07906	302
+beauvoir sur mer	0	Beauvoir-sur-Mer	1021	46.91506	-2.04085	356
+beauvoir sur niort	0	Beauvoir-sur-Niort	1015	46.18198	-0.47396	314
+beauvois	1	Beauvois-en-Cambrésis	1016	50.13735	3.3787	331
+beauvois en cambresis	0	Beauvois-en-Cambrésis	1016	50.13735	3.3787	331
+beauvoisin	0	Beauvoisin	1027	43.71869	4.32298	354
+	2	Le Pont-de-Beauvoisin	1020	45.53694	5.67333	345
+beauzac	0	Beauzac	1020	45.25913	4.09874	334
+beauzelle	0	Beauzelle	1027	43.66713	1.37518	378
+beauzire	2	Saint-Beauzire	1020	45.84964	3.17947	333
+beavar	1	Beāwar	1375	26.10119	74.32028	518
+beaver	0	Beaver	3639	40.69534	-80.30478	365
+	0	Beaver	3658	38.27691	-112.64105	348
+	0	Beaver	3638	36.81614	-100.51987	317
+	0	Beaver	3640	37.74781	-81.14352	312
+	1	Electra	3618	34.02926	-98.91896	343
+	1	Wibaux	3664	46.98501	-104.18827	283
+	1	Beaver City	3651	40.13751	-99.82956	278
+	2	Big Beaver	3639	40.82451	-80.36284	329
+	2	New Beaver	3639	40.87645	-80.37062	316
+beaver bank	0	Beaver Bank	471	44.82484	-63.68079	378
+beaver city	0	Beaver City	3651	40.13751	-99.82956	278
+	1	Beaver	3638	36.81614	-100.51987	317
+beaver creek	1	Beavercreek	3627	39.70923	-84.06327	467
+	1	Brush	3659	40.25887	-103.62384	374
+beaver dam	0	Beaver Dam	3647	43.45777	-88.83733	422
+	0	Beaver Dam	3624	37.40199	-86.87583	356
+	0	Beaver Dam	3655	36.89942	-113.93274	329
+	1	Wingate	3636	34.98432	-80.44923	359
+	1	Berne	3645	42.62535	-74.13346	345
+beaver dam lake	0	Beaver Dam Lake	3645	41.44743	-74.11463	335
+beaver dam lejk	1	Beaver Dam Lake	3645	41.44743	-74.11463	335
+beaver falls	0	Beaver Falls	3639	40.75201	-80.31923	394
+beaver pond spring	1	Bluefield	3640	37.26984	-81.22232	401
+beaver pond springs	1	Bluefield	3640	37.26984	-81.22232	401
+beaver siti	1	Beaver City	3651	40.13751	-99.82956	278
+beaver town	1	Beaver	3639	40.69534	-80.30478	365
+beaverbrook	0	Beaverbrook	469	45.3302	-75.90597	342
+beavercreek	0	Beavercreek	3627	39.70923	-84.06327	467
+	0	Beavercreek	3665	45.2879	-122.53564	365
+	1	Beaver City	3651	40.13751	-99.82956	278
+beaverdale	0	Beaverdale	3639	40.32202	-78.69696	302

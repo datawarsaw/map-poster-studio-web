@@ -1,0 +1,1303 @@
+#9b12d0181f73
+bolshiye novoselitsy	1	Novoselytsia	3603	50.0703	27.51955	350
+bolshiye podgaytsy	1	Pidhaytsi	3604	50.71312	25.4037	349
+bolshiye pogreby	1	Pohreby	3595	49.25197	33.31873	330
+bolshiye prokhody	1	Velyki Prokhody	3598	50.20159	36.33304	301
+bolshiye rzhavki	1	Rzhavki	2788	56.01629	37.22717	361
+bolshiye solechniki	1	Šalčininkai	1809	54.30864	25.38677	384
+bolshiye soli	1	Nekrasovskoye	2829	57.67958	40.36504	380
+bolshiye sorochintsy	1	Velyki Sorochyntsi	3595	50.02427	33.94326	361
+bolshiye uki	0	Bol’shiye Uki	2840	56.94697	72.62898	100
+bolshiye undory	1	Undory	2807	54.60849	48.39276	353
+bolshiye vyazemy	0	Bol'shiye Vyazëmy	2788	55.62058	36.9762	369
+bolshoe boldino	1	Bol’shoye Boldino	2810	55.00562	45.31292	371
+bolshoe gryzlovo	1	Bol’shoye Gryzlovo	2788	54.80033	37.63939	313
+bolshoe ignatovo	1	Bol’shoye Ignatovo	2784	55.01727	45.57503	100
+bolshoe isakovo	0	Bol'shoe Isakovo	2795	54.71774	20.60284	350
+bolshoe kozino	1	Bol’shoye Kozino	2810	56.40397	43.71424	383
+bolshoe murashkino	1	Bol’shoye Murashkino	2810	55.78261	44.77541	385
+bolshoe nagatkino	1	Bol’shoye Nagatkino	2807	54.51888	47.97123	100
+bolshoe polpino	1	Bol’shoye Polpino	2798	53.24425	34.50483	376
+bolshoe selo	1	Bol’shoye Selo	2829	57.71774	38.93341	359
+bolshoe skuratovo	1	Bol’shoye Skuratovo	2806	53.43852	36.84085	308
+bolshoe soldatskoe	1	Bol’shoye Soldatskoye	2791	51.33614	35.51002	343
+bolshoe sorokino	1	Bol’shoye Sorokino	2843	56.63592	69.81833	100
+bolshoi burlak	1	Velykyi Burluk	3598	50.06135	37.38358	368
+bolshoj arikhvali	1	Mets Mantash	86	40.64376	44.05653	333
+bolshoj artik	1	Artik	86	40.61918	43.97207	426
+bolshoj caryn	1	Bol’shoy Tsaryn	2828	47.84982	45.42722	100
+bolshoj kamen	1	Bol'šoj Kamen'	2852	43.1112	132.35021	461
+bolshoj kanon	1	Grand Canyon	3655	36.05443	-112.13934	317
+bolshoj karaj	1	Bol’shoy Karay	2823	51.60542	42.69006	334
+bolshoj khomutec	1	Bol’shoy Khomutets	2818	52.78285	39.87214	308
+bolshoj kunalej	1	Bol’shoy Kunaley	2849	51.43203	107.6089	310
+bolshoj matis	1	Drofino	3586	45.28629	34.61589	290
+bolshoj sadberi	1	Greater Sudbury	469	46.49	-80.99001	522
+bolshoj uluj	1	Bol’shoy Uluy	2838	56.65885	90.58374	100
+bolshovcy	1	Bilshivtsi	3608	49.18176	24.74028	329
+bolshoy alvar	1	Alvār-e Pā’īn	1420	38.1446	46.1465	384
+bolshoy bobrik	1	Bobryk Pershyy	3591	47.91655	30.17852	348
+bolshoy burluk	1	Velykyi Burluk	3598	50.06135	37.38358	368
+bolshoy buyalyk	1	Velykyi Buialyk	3591	46.93884	30.64998	323
+bolshoy dalnik	1	Velykyi Dalnyk	3591	46.47212	30.56285	388
+bolshoy dvor	1	Bol’shiye Dvory	2788	55.82005	38.64515	376
+bolshoy dzhamushli	1	Alagyaz	90	40.68082	44.28797	262
+bolshoy dzhezkazgan	1	Zhezqazghan	1710	47.79411	67.70628	502
+bolshoy kamen	1	Bol'šoj Kamen'	2852	43.1112	132.35021	461
+bolshoy karay	0	Bol’shoy Karay	2823	51.60542	42.69006	334
+bolshoy kaybitsy	1	Bol’shiye Kaybitsy	2811	55.40331	48.18552	100
+bolshoy khomutets	0	Bol’shoy Khomutets	2818	52.78285	39.87214	308
+bolshoy kochurov	1	Velykyy Kuchuriv	3609	48.1901	25.89593	316
+bolshoy kosheley	1	Komsomol'skoye	2830	55.25667	47.54608	369
+bolshoy kunaley	0	Bol’shoy Kunaley	2849	51.43203	107.6089	310
+bolshoy narymskoye	1	Ulken Naryn	1707	49.21245	84.50758	372
+bolshoy sharalday	1	Sharalday	2849	51.02372	107.64463	321
+bolshoy skaysgirren	1	Bol’shakovo	2795	54.87982	21.64948	339
+bolshoy trostenets	1	Vyaliki Trastsyanets	456	53.851	27.7139	332
+bolshoy tsaryn	0	Bol’shoy Tsaryn	2828	47.84982	45.42722	100
+bolshoy uluy	0	Bol’shoy Uluy	2838	56.65885	90.58374	100
+bolshoy vladimirovskiy	1	Besqaraghay	1711	50.88671	79.48229	363
+bolshoy yanisol	1	Velyka Novosilka	3587	47.84281	36.83627	372
+bolshoye boldino	0	Bol’shoye Boldino	2810	55.00562	45.31292	371
+bolshoye budishche	1	Velyki Budyshcha	3595	49.85673	34.57789	305	Poltava Raion
+bolshoye grizlovo	1	Bol’shoye Gryzlovo	2788	54.80033	37.63939	313
+bolshoye gryzlovo	0	Bol’shoye Gryzlovo	2788	54.80033	37.63939	313
+bolshoye ignatovo	0	Bol’shoye Ignatovo	2784	55.01727	45.57503	100
+bolshoye isakovo	1	Bol'shoe Isakovo	2795	54.71774	20.60284	350
+bolshoye kopani	1	Velyki Kopani	3610	46.48935	32.97207	374
+bolshoye kozino	0	Bol’shoye Kozino	2810	56.40397	43.71424	383
+bolshoye murashkino	0	Bol’shoye Murashkino	2810	55.78261	44.77541	385
+bolshoye nagatkina	1	Bol’shoye Nagatkino	2807	54.51888	47.97123	100
+bolshoye nagatkino	0	Bol’shoye Nagatkino	2807	54.51888	47.97123	100
+bolshoye narymskoye	1	Ulken Naryn	1707	49.21245	84.50758	372
+bolshoye naryschkino	1	Naryshkino	2793	52.96778	35.72677	398
+bolshoye ploskoye	1	Velykoploske	3591	47.01402	29.66876	353
+bolshoye polpino	0	Bol’shoye Polpino	2798	53.24425	34.50483	376
+bolshoye selo	0	Bol’shoye Selo	2829	57.71774	38.93341	359
+bolshoye skuratovo	0	Bol’shoye Skuratovo	2806	53.43852	36.84085	308
+bolshoye soldatskoye	0	Bol’shoye Soldatskoye	2791	51.33614	35.51002	343
+bolshoye sorokino	0	Bol’shoye Sorokino	2843	56.63592	69.81833	100
+bolshoye vladimirskoye	1	Besqaraghay	1711	50.88671	79.48229	363
+bolshoye yegnatovo	1	Bol’shoye Ignatovo	2784	55.01727	45.57503	100
+bolshvajl	1	Bollschweil	748	47.92143	7.78986	335
+bolsjaja izjora	1	Bol’shaya Izhora	2826	59.93819	29.56859	357
+bolsjaja retsjka	1	Bol’shaya Rechka	2844	51.95361	104.73356	342
+bolsjakovo	1	Bol’shakovo	2795	54.87982	21.64948	339
+bolsjeretsje	1	Bol’sherech’ye	2840	56.09727	74.63057	408
+bolsjeustikinskoje	1	Bol’sheust’ikinskoye	2800	55.94491	58.26304	381
+bolsjije kajbitsy	1	Bol’shiye Kaybitsy	2811	55.40331	48.18552	100
+bolsjoj kunalej	1	Bol’shoy Kunaley	2849	51.43203	107.6089	310
+bolsjoje selo	1	Bol’shoye Selo	2829	57.71774	38.93341	359
+bolsjoje soldatskoje	1	Bol’shoye Soldatskoye	2791	51.33614	35.51002	343
+bolsoj kamen	0	Bol'šoj Kamen'	2852	43.1112	132.35021	461
+bolson	2	El Bolsón	131	-41.96051	-71.53336	433
+bolsover	0	Bolsover	1038	53.22846	-1.29204	407
+bolsta	1	Bålsta	2931	59.5671	17.52781	412
+bolsterlang	0	Bolsterlang	747	47.46667	10.23333	302
+bolston spa	1	Ballston Spa	3645	43.00091	-73.84901	373
+bolsvard	1	Bolsward	2410	53.06555	5.53176	400
+bolsward	0	Bolsward	2410	53.06555	5.53176	400
+bolszewo	0	Bolszewo	2581	54.61801	18.17585	385
+bolszowce	1	Bilshivtsi	3608	49.18176	24.74028	329
+bolszowiec	1	Bilshivtsi	3608	49.18176	24.74028	329
+boltana	0	Boltaña	956	42.4455	0.06802	296
+boltanija	1	Boltaña	956	42.4455	0.06802	296
+boltanja	1	Boltaña	956	42.4455	0.06802	296
+boltanya	1	Boltaña	956	42.4455	0.06802	296
+boltaq	0	Bolţāq	1428	33.15501	49.99583	317
+boltayevskaya	1	Baltay	2823	52.46577	46.62998	360
+bolten	1	Bělotín	732	49.5912	17.80654	321
+boltenhagen	1	Ostseebad Boltenhagen	750	53.98779	11.20193	341
+boltiere	0	Boltiere	1466	45.60088	9.57845	375
+boltigen	0	Boltigen	540	46.62847	7.39054	316
+boltik	1	Baltic	3646	43.76136	-96.74033	306
+bolton	0	Bolton	1038	53.58333	-2.43333	515
+	0	Bolton	469	43.87952	-79.73791	443
+	0	Bolton	3642	42.43343	-71.60784	363
+bolton hill	0	Bolton Hill	3626	39.30782	-76.62573	340
+bolton khill	1	Bolton Hill	3626	39.30782	-76.62573	340
+bolton le sands	0	Bolton le Sands	1038	54.09632	-2.80017	385
+bolton point	0	Bolton Point	155	-33.00177	151.61013	302
+bolton upon dearne	0	Bolton upon Dearne	1038	53.51667	-1.31667	412
+boltonas	1	Bolton	1038	53.58333	-2.43333	515
+boltonium	1	Bolton	1038	53.58333	-2.43333	515
+boltsari	1	Vilshany	3599	48.33863	23.61407	305
+boltun	1	Bolton	1038	53.58333	-2.43333	515
+bolu	0	Bolu	3513	40.73583	31.60611	527
+bolucan	1	Bulucan	3456	39.7025	37.75972	100
+boluekbasi	1	Yayladüzü	3451	39.82297	42.30397	332
+bolukbasi	1	Yayladüzü	3451	39.82297	42.30397	332
+bolukyayla	0	Bölükyayla	3455	37.87954	38.47844	330
+bolukyazi	0	Bölükyazı	3498	38.32748	42.17448	285
+boluleh	1	Bulōlah	42	34.87706	68.0879	100
+bolulla	0	Bolulla	949	38.67529	-0.11184	256
+boluo	1	Luoyang	634	23.16244	114.27342	509
+bolus	1	Volos	1126	39.36923	22.94769	493
+bolvadin	0	Bolvadin	3457	38.71111	31.04861	475
+bolvasnita	0	Bolvașnița	2735	45.34558	22.31012	279
+	2	Valea Bolvașnița	2735	44.94602	22.39019	301
+bolvi	1	Balvi	1830	57.1313	27.26583	375
+bolviler	1	Bollwiller	1018	47.85832	7.26179	356
+bolviller	1	Bollwiller	1018	47.85832	7.26179	356
+bolvin	1	Ballwin	3634	38.59505	-90.54623	449
+bolvir	0	Bolvir	964	42.41775	1.87986	100
+bolvronn	1	Bouvron	1021	47.41774	-1.84938	342
+bolwarra heights	0	Bolwarra Heights	155	-32.701	151.58541	317
+bolwiller	1	Bollwiller	1018	47.85832	7.26179	356
+boly	0	Bóly	1283	45.96722	18.51833	356
+bolyarovo	0	Bolyarovo	278	42.14868	26.81022	314
+bolyok	1	Ózd	1271	48.21667	20.3	448
+bolzan	1	Bolzano	1468	46.49067	11.33982	503
+bolzano	0	Bolzano	1468	46.49067	11.33982	503
+bolzano novarese	0	Bolzano Novarese	1467	45.76266	8.44248	296
+bolzano vicentino	0	Bolzano Vicentino	1462	45.60221	11.62198	357
+bolzanu	1	Bolzano	1468	46.49067	11.33982	503
+bolzel	1	Bollezeele	1016	50.86687	2.34751	314
+bolzhia	1	Borzya	2850	50.39138	116.53355	448
+bom	1	Mumbai	1369	19.07283	72.88261	710
+	2	Campo Bom	380	-29.67889	-51.05333	480
+	2	Trảng Bom	3748	10.95358	107.00589	476
+	2	Chão Bom	702	15.25554	-23.73948	369
+	2	Rio Bom	376	-23.76222	-51.41056	351
+bom centro	1	Tuparendi	380	-27.75639	-54.48167	392
+bom conselho	0	Bom Conselho	360	-9.16972	-36.67972	466
+	1	Cícero Dantas	369	-10.6	-38.38333	451
+bom de veniz	1	Beaumes-de-Venise	1026	44.12227	5.03065	334
+bom despacho	0	Bom Despacho	378	-19.73639	-45.25222	474
+bom fim	1	Bonfim do Piauí	367	-9.16935	-42.8754	377
+bom futuro	1	Vale do Anari	384	-9.85744	-62.17576	406
+bom jardim	0	Bom Jardim	360	-7.79583	-35.58722	459
+	0	Bom Jardim	362	-3.54281	-45.60852	452
+	0	Bom Jardim	377	-22.15194	-42.41944	447
+	0	Bom Jardim	362	-7.01667	-46.48333	409	Feira Nova do Maranhão
+	1	Ibotirama	369	-12.18528	-43.22056	443
+	1	Ivoti	380	-29.59111	-51.16056	439
+	1	Bom Jardim de Goiás	381	-16.20972	-52.17222	389
+	1	Dirceu Arcoverde	367	-9.34251	-42.43425	385
+	1	Bom Jardim de Minas	378	-21.94722	-44.19111	383
+	1	Potiretama	365	-5.72389	-38.15611	379
+	1	Bom Jardim da Serra	374	-28.33694	-49.62472	361
+bom jardim da serra	0	Bom Jardim da Serra	374	-28.33694	-49.62472	361
+bom jardim de goias	0	Bom Jardim de Goiás	381	-16.20972	-52.17222	389
+bom jardim de minas	0	Bom Jardim de Minas	378	-21.94722	-44.19111	383
+bom jardin	1	Bom Jardim de Minas	378	-21.94722	-44.19111	383
+bom jesus	0	Bom Jesus	367	-9.07444	-44.35861	440
+	0	Bom Jesus	380	-28.66778	-50.41667	405
+	0	Bom Jesus	364	-5.98389	-35.58139	400
+	0	Bom Jesus	374	-26.73389	-52.39417	345
+	0	Bom Jesus	359	-6.81553	-38.65436	336
+	0	Bom Jesus	98	-9.16667	13.56667	100
+	1	Bom Jesus de Goiás	381	-18.22047	-49.72993	438
+	1	Crisópolis	369	-11.51056	-38.15	433
+	1	Quixelô	365	-6.25444	-39.20194	420
+	1	Bom Jesus da Serra	369	-14.37361	-40.50528	399
+	1	Tuparetama	360	-7.60222	-37.31139	390
+	1	Bom Jesus do Tocantins	361	-8.965	-48.16639	362
+	1	Bom Jesus do Sul	376	-26.19285	-53.59953	360
+	2	Pirapora do Bom Jesus	373	-23.39694	-47.00222	426
+	2	Ponte Alta do Bom Jesus	361	-12.09083	-46.47917	363
+	2	Córrego do Bom Jesus	378	-22.63028	-46.02	363
+bom jesus da lapa	0	Bom Jesus da Lapa	369	-13.255	-43.41806	482
+bom jesus da penha	0	Bom Jesus da Penha	378	-21.01694	-46.5225	365
+bom jesus da ribeira	1	Iguape	373	-24.70806	-47.55528	449
+bom jesus da serra	0	Bom Jesus da Serra	369	-14.37361	-40.50528	399
+bom jesus das selvas	0	Bom Jesus das Selvas	362	-4.4835	-46.85326	446
+bom jesus de goias	0	Bom Jesus de Goiás	381	-18.22047	-49.72993	438
+bom jesus de itabapoana	1	Bom Jesus do Itabapoana	377	-21.13389	-41.67972	457
+bom jesus de mantenas	1	Mendes Pimentel	378	-18.66111	-41.40472	375
+bom jesus de quixelo	1	Quixelô	365	-6.25444	-39.20194	420
+bom jesus de triunfo	1	Triunfo	380	-29.94333	-51.71806	448
+bom jesus do amparo	0	Bom Jesus do Amparo	378	-19.70361	-43.47361	375
+bom jesus do araguaia	0	Bom Jesus do Araguaia	382	-12.17425	-51.50763	389
+bom jesus do barracao	1	Bom Jesus do Sul	376	-26.19285	-53.59953	360
+bom jesus do corrego	1	Córrego do Bom Jesus	378	-22.63028	-46.02	363
+bom jesus do galho	0	Bom Jesus do Galho	378	-19.82889	-42.31611	416
+bom jesus do goias	1	Bom Jesus de Goiás	381	-18.22047	-49.72993	438
+bom jesus do gurgueia	1	Bom Jesus	367	-9.07444	-44.35861	440
+bom jesus do itabapoana	0	Bom Jesus do Itabapoana	377	-21.13389	-41.67972	457
+bom jesus do norte	0	Bom Jesus do Norte	379	-21.13222	-41.67667	401
+bom jesus do oeste	0	Bom Jesus do Oeste	374	-26.68972	-53.09833	334
+bom jesus do quixelo	1	Quixelô	365	-6.25444	-39.20194	420
+bom jesus do rio negro	1	Crisólita	378	-17.23722	-40.91194	372
+bom jesus do sul	0	Bom Jesus do Sul	376	-26.19285	-53.59953	360
+bom jesus do tocantins	0	Bom Jesus do Tocantins	363	-5.05139	-48.60889	423
+	0	Bom Jesus do Tocantins	361	-8.965	-48.16639	362
+bom jesus do triunfo	1	Triunfo	380	-29.94333	-51.71806	448
+bom jesus dos meiras	1	Brumado	369	-14.20361	-41.66528	485
+bom jesus dos perdoes	0	Bom Jesus dos Perdões	373	-23.135	-46.46528	434
+bom le dam	1	Baume-les-Dames	1025	47.35295	6.36117	376
+bom lugar	0	Bom Lugar	362	-4.37204	-45.0337	409
+bom principio	0	Bom Princípio	380	-29.48889	-51.35333	412
+	1	Bom Princípio do Piauí	367	-3.1919	-41.64378	375
+bom principio do piaui	0	Bom Princípio do Piauí	367	-3.1919	-41.64378	375
+bom progresso	0	Bom Progresso	380	-27.54361	-53.86583	332
+bom repouso	0	Bom Repouso	378	-22.47111	-46.145	410
+bom retiro	0	Bom Retiro	373	-23.52508	-46.63889	423
+	0	Bom Retiro	374	-27.79934	-49.4895	393
+	1	Bom Repouso	378	-22.47111	-46.145	410
+	1	Bom Retiro do Sul	380	-29.60889	-51.94306	409
+	1	Luzerna	374	-27.13278	-51.46722	376
+bom retiro do sul	0	Bom Retiro do Sul	380	-29.60889	-51.94306	409
+bom sossego	0	Bom Sossego	708	16.17733	-22.91802	323
+bom successo	1	Paranapanema	373	-23.3863	-48.72441	429
+	1	Bom Sucesso	378	-21.03306	-44.75806	423
+bom sucesso	0	Bom Sucesso	378	-21.03306	-44.75806	423
+	0	Bom Sucesso	376	-23.70972	-51.76444	382
+	0	Bom Sucesso	359	-6.445	-37.92944	367
+	1	Paranapanema	373	-23.3863	-48.72441	429
+	1	Ibitiara	369	-12.65222	-42.21778	422
+	1	Bom Sucesso de Itararé	373	-24.31864	-49.14375	355
+	1	Bom Sucesso do Sul	376	-26.07488	-52.83385	351
+bom sucesso de itarare	0	Bom Sucesso de Itararé	373	-24.31864	-49.14375	355
+bom sucesso do sul	0	Bom Sucesso do Sul	376	-26.07488	-52.83385	351
+boma	0	Boma	501	-5.85098	13.05364	547
+	2	Makueni Boma	1557	-1.80388	37.62405	432
+boma la ngombe	0	Boma la Ngombe	3565	-3.33333	37.15	457
+boma ya ngombe	1	Boma la Ngombe	3565	-3.33333	37.15	457
+bomaderri	1	Bomaderry	155	-34.84967	150.61093	381
+bomaderry	0	Bomaderry	155	-34.84967	150.61093	381
+bomadi	0	Bomadi	2368	5.16073	5.92375	392
+bomal	0	Bomal	256	50.37634	5.52382	316
+bomal sur ourthe	1	Bomal	256	50.37634	5.52382	316
+bomanksota	1	Bomanxotha	2273	20.51663	-99.6662	331
+bomanxotha	0	Bomanxotha	2273	20.51663	-99.6662	331
+bomarco	1	Bomarzo	1469	42.48273	12.25037	321
+bomaris	1	Beaumaris	1037	53.26315	-4.09233	305
+bomarsund	0	Bomarsund	161	60.21234	20.24023	301
+bomarzo	0	Bomarzo	1469	42.48273	12.25037	321
+bomarzu	1	Bomarzo	1469	42.48273	12.25037	321
+bomaxota	1	Bomanxotha	2273	20.51663	-99.6662	331
+bomba	0	Bomba	1471	42.03343	14.36656	284
+bombai	1	Mumbai	1369	19.07283	72.88261	710
+bombaim	1	Mumbai	1369	19.07283	72.88261	710
+bombaj	1	Mumbai	1369	19.07283	72.88261	710
+bombala	0	Bombala	155	-36.91212	149.23669	314
+bombale	1	Bambali	1103	13.48333	-15.33333	310
+bomballa	1	Bombala	155	-36.91212	149.23669	314
+bombardopolis	0	Bombardopolis	1265	19.69142	-73.33769	330
+bombarral	0	Bombarral	2678	39.26723	-9.15795	377
+bombasci	1	Bambesi	975	9.75	34.73333	442
+bombatevi	2	Santa Cruz Bombatevi	2269	19.805	-99.88667	346
+bombay	1	Mumbai	1369	19.07283	72.88261	710
+bombay dharavi	1	Dhārāvi	1369	19.05	72.86667	555
+bombaya	1	Mumbai	1369	19.07283	72.88261	710
+bombbe	1	Bombe	968	7.13799	37.58195	408
+bombe	0	Bombe	968	7.13799	37.58195	408
+bombej	1	Mumbai	1369	19.07283	72.88261	710
+bombejus	1	Mumbai	1369	19.07283	72.88261	710
+bombinhas	0	Bombinhas	374	-27.1518	-48.48941	431
+bombo	0	Bombo	3614	0.57387	32.51545	442
+bomboger sumu	1	Dzadgay	2124	46.21061	99.59862	100
+bombogor	1	Dzadgay	2124	46.21061	99.59862	100
+bombogor suma	1	Dzadgay	2124	46.21061	99.59862	100
+bombokro	0	Bombokro	573	6.99181	-4.5144	333
+bombom	0	Bombom	3248	0.31075	6.72816	325
+bombon	0	Bombon	2559	13.6887	123.2077	369
+	1	Punta de Bombón	2505	-17.1719	-71.7924	380
+bomdila	0	Bomdila	1365	27.26475	92.42472	392
+bomdilla	1	Bomdila	1365	27.26475	92.42472	392
+bomeneda	2	Gnandi-Boménéda	570	6.23853	-5.58614	341
+bomet	0	Bomet	1574	-0.78129	35.34156	407
+bomfim	0	Bomfim	2683	41.15417	-8.58688	406
+	1	Bonfim	378	-20.32667	-44.23861	387
+	1	Macururé	369	-9.1675	-39.0575	386
+bomi	0	Bomi	3182	7.24611	-11.52583	374
+	1	Zhamog	609	29.86653	95.75903	100
+bomi hills	1	Tubmanburg	1782	6.87064	-10.8211	434
+bomi xian	1	Zhamog	609	29.86653	95.75903	100
+bomijon	1	Bāmyān	42	34.82156	67.82734	479
+bomintsa	1	Bomintzha	2273	20.01167	-99.27039	355
+bomintzha	0	Bomintzha	2273	20.01167	-99.27039	355
+bomizabo	1	Bomizambo	573	7.10248	-5.23446	326
+bomizambo	0	Bomizambo	573	7.10248	-5.23446	326
+bomlic	1	Bomlitz	754	52.90297	9.6606	386
+bomlitz	0	Bomlitz	754	52.90297	9.6606	386
+bomma	1	Boffa	1105	10.16667	-14.03333	400
+bommasandra	1	Bommasandra Industrial Area	1370	12.81774	77.68415	418
+bommasandra industrial area	0	Bommasandra Industrial Area	1370	12.81774	77.68415	418
+bommidi	0	Bommidi	1371	16.80114	81.47039	339
+bomminayakkanpatti	0	Bommināyakkanpatti	1363	11.68229	78.05454	410
+bomniacum	1	Boismé	1015	46.77472	-0.43573	305
+bomoas	1	Bodenmais	747	49.06667	13.1	353
+bomodi	1	Bomadi	2368	5.16073	5.92375	392
+bomomani	0	Bomomani	1307	-4.0659	135.8182	100
+bomon de loman	1	Beaumont-de-Lomagne	1027	43.88303	0.98768	356
+bomon de perti	1	Beaumont-de-Pertuis	1026	43.73737	5.68959	301
+bomon de pertjui	1	Beaumont-de-Pertuis	1026	43.73737	5.68959	301
+bomon di perigor	1	Beaumont-du-Périgord	1015	44.76988	0.76728	309
+bomon dju perigor	1	Beaumont-du-Périgord	1015	44.76988	0.76728	309
+bomon le rozhe	1	Beaumont-le-Roger	1023	49.07839	0.78081	348
+bomon le valans	1	Beaumont-lès-Valence	1020	44.86203	4.94309	360
+bomon sir oaz	1	Beaumont-sur-Oise	1024	49.14232	2.28705	396
+bomon sir sart	1	Beaumont-sur-Sarthe	1021	48.22747	0.12923	332
+bomon sjur sart	1	Beaumont-sur-Sarthe	1021	48.22747	0.12923	332
+bomon sjur uaz	1	Beaumont-sur-Oise	1024	49.14232	2.28705	396
+bomont	1	Beaumont	3618	30.08605	-94.10185	506
+	1	Beaumont	3656	33.92946	-116.97725	464
+	1	Beaumont	468	53.35013	-113.41871	387
+bomontas	1	Beaumont	3618	30.08605	-94.10185	506
+bompard	2	Marseille Bompard	1026	43.2812	5.36081	333
+bompas	0	Bompas	1027	42.73099	2.93325	388
+bompensiere	0	Bompensiere	1458	37.4724	13.7814	279
+bompietro	0	Bompietro	1458	37.74394	14.0947	314
+bompietru	1	Bompietro	1458	37.74394	14.0947	314
+bompland	1	Bonpland	115	-29.81708	-57.42974	303
+bomporto	0	Bomporto	1463	44.73389	11.03667	355
+bompova	1	Bobowa	2574	49.70866	20.94767	348
+bomst	1	Babimost	2580	52.16488	15.82769	362
+bomte	1	Bohmte	754	52.36667	8.31667	412
+bomut	1	Bamut	2794	43.15986	45.19734	371
+bon	1	Bonn	751	50.73438	7.09549	552
+	1	Beaune	1025	47.02413	4.83887	438
+	2	Quận Bốn	3746	10.76684	106.70574	530
+	2	Bang Bon	3357	13.66185	100.39567	502
+	2	Ban Khlong Bang Bon	3357	13.63606	100.3775	438
+	2	Soleh Bon	1418	35.76841	52.56091	318
+	2	Na Bon	3316	8.26167	99.59472	100
+	2	Pa Bon	3336	7.26942	100.17036	100
+bon accord	0	Bon Accord	468	53.83345	-113.41872	319
+bon accueil	0	Bon Accueil	2237	-20.175	57.672	382
+bon air	0	Bon Air	3619	37.52487	-77.55777	421
+	1	Cagnac-les-Mines	1027	43.9852	2.14131	334
+	1	Saint-Hilaire-lez-Cambrai	1016	50.18419	3.41327	323
+bon akva dzankshon	1	Bon Aqua Junction	3629	35.92784	-87.31084	309
+bon akva dzhankshen	1	Bon Aqua Junction	3629	35.92784	-87.31084	309
+bon an shable	1	Bons-en-Chablais	1020	46.26486	6.37129	365
+bon ankontr	1	Bon-Encontre	1015	44.186	0.67134	378
+bon aqua junction	0	Bon Aqua Junction	3629	35.92784	-87.31084	309
+bon despashu	1	Bom Despacho	378	-19.73639	-45.25222	474
+bon despasu	1	Bom Despacho	378	-19.73639	-45.25222	474
+bon ehjr	1	Bon Air	3619	37.52487	-77.55777	421
+bon ejr	1	Bon Air	3619	37.52487	-77.55777	421
+bon encontre	0	Bon-Encontre	1015	44.186	0.67134	378
+bon er	1	Bon Air	3619	37.52487	-77.55777	421
+bon la roland	1	Beaune-la-Rolande	1019	48.07124	2.4314	339
+bon nuea	2	Bang Bon Nuea	3357	13.65293	100.35866	405
+bon pastor	2	el Bon Pastor	964	41.437	2.20182	381
+bon phaji	1	Phachi	3373	14.44968	100.72881	100
+bon retiru	1	Bom Retiro	374	-27.79934	-49.4895	393
+bon secours	0	Bon-Secours	1026	43.31923	5.38426	375
+	0	Bon-Secours	256	50.49803	3.60815	321
+bon success	1	Lethem	1195	3.3726	-59.79967	359
+bon tarentaise	2	Saint-Bon-Tarentaise	1020	45.43373	6.63686	330
+bon ter	1	Bonne Terre	3634	37.92311	-90.5554	385
+bon usage	1	Saint-Usage	1025	47.11009	5.26044	302
+bon zardin	1	Bom Jardim	377	-22.15194	-42.41944	447
+bon zhardin	1	Bom Jardim	377	-22.15194	-42.41944	447
+bon zhardin di minas	1	Bom Jardim de Minas	378	-21.94722	-44.19111	383
+bon zhezus da lapa	1	Bom Jesus da Lapa	369	-13.255	-43.41806	482
+bon zhezus du itabapoana	1	Bom Jesus do Itabapoana	377	-21.13389	-41.67972	457
+bona	1	Annaba	863	36.9	7.76667	553
+	1	Bonn	751	50.73438	7.09549	552
+bona querencia	1	Benquerencia	948	39.30994	-6.08465	204
+bonab	0	Bonāb	1420	37.3404	46.0561	493
+	1	Benab-e Marand	1420	38.4283	45.9071	364
+bonabeerie	1	Bonabéri	602	4.07142	9.68177	391
+bonaberi	0	Bonabéri	602	4.07142	9.68177	391
+bonac	1	Bonnac-la-Côte	1015	45.94146	1.28471	314
+bonaccorsi	2	Aci Bonaccorsi	1458	37.5964	15.10724	350
+bonadell ranchos madera ranchos	1	Bonadelle Ranchos-Madera Ranchos	3656	36.98467	-119.87463	393
+bonadelle ranchos madera ranchos	0	Bonadelle Ranchos-Madera Ranchos	3656	36.98467	-119.87463	393
+bonadelle ranchos madera ranchos cdp	1	Bonadelle Ranchos-Madera Ranchos	3656	36.98467	-119.87463	393
+bonadougou	1	Bounadougou	567	8.38658	-4.70271	317
+bonaduc	1	Bonaduz	544	46.81103	9.39821	343
+bonaduz	0	Bonaduz	544	46.81103	9.39821	343
+bonaero	1	Buenos Aires	118	-34.61315	-58.37723	676
+bonaeropolis	1	Buenos Aires	118	-34.61315	-58.37723	676
+bonagia	1	Tonnara di Bonagia	1458	38.06309	12.59434	301
+bonai	1	Bonaigarh	1387	21.82189	84.952	385
+bonaigarh	0	Bonaigarh	1387	21.82189	84.952	385
+bonair	1	Bon Air	3619	37.52487	-77.55777	421
+bonak la kot	1	Bonnac-la-Côte	1015	45.94146	1.28471	314
+bonaldo	2	Santo Stefano-Bonaldo	1462	45.36718	11.33199	350
+bonam	1	Bonham	3618	33.57733	-96.17831	400
+bonan	0	Bonan	610	25.46335	99.52826	475
+bonanova	1	La Bonanova	964	41.40585	2.13243	411
+bonansa	0	Bonansa	956	42.42691	0.66692	206
+bonany	2	Vilafranca de Bonany	953	39.56894	3.08815	340
+bonanza	0	Bonanza	2392	14.03	-84.597	380
+	0	Bonanza	3632	33.46567	-84.33659	350
+	2	Jiquilpan (Estación Bonanza)	2274	15.34194	-92.7475	305
+bonanza bodega	1	Bonanza	2392	14.03	-84.597	380
+bonao	0	Bonao	801	18.94154	-70.41111	486
+bonaouin	0	Bonaouin	578	6.56474	-3.76066	405
+bonaparte	1	Galax	3619	36.66124	-80.92397	384
+bonar	0	Boñar	959	42.8668	-5.32386	336
+bonarcado	0	Bonarcado	1457	40.09836	8.65534	321
+bonares	0	Bonares	947	37.32423	-6.68073	372
+bonas	1	Beaune	1025	47.02413	4.83887	438
+bonasa	1	Leoti	3623	38.47974	-101.35877	317
+bonasseua	1	Bonassola	1465	44.18323	9.58422	278
+bonassola	0	Bonassola	1465	44.18323	9.58422	278
+bonastre	0	Bonastre	964	41.22031	1.43936	267
+bonate sopra	0	Bonate Sopra	1466	45.68179	9.55956	385
+bonate sotto	0	Bonate Sotto	1466	45.66818	9.55865	380
+bonaughton	1	Bonneauville	3639	39.81204	-77.13721	326
+bonaughtown	1	Bonneauville	3639	39.81204	-77.13721	326
+bonauon	1	Bonawon	2550	9.134	122.9193	396
+bonaventure	0	Bonaventure	470	48.04573	-65.49259	343
+	2	Saint Bonaventure	3645	42.08034	-78.47502	331
+bonavicina	0	Bonavicina	1462	45.24426	11.18419	316
+bonavigo	0	Bonavigo	1462	45.25831	11.27944	286
+bonavista	0	Bonavista	476	48.64989	-53.11474	354
+	2	Lake Bonavista	468	50.94204	-114.05422	371
+bonawon	0	Bonawon	2550	9.134	122.9193	396
+bonazkoy hattusa	1	Boğazkale	3523	40.02191	34.60947	100
+bonbadopolis	1	Bombardopolis	1265	19.69142	-73.33769	330
+bonbeach	0	Bonbeach	156	-38.06528	145.12278	354
+bonbon	0	Bonbon	2550	10.2245	123.5573	379
+	0	Bonbon	2552	9.10528	124.73389	335
+bonce	2	Satolas-et-Bonce	1020	45.69368	5.13032	325
+boncelles	0	Boncelles	256	50.57108	5.53625	375
+bonchamp	1	Bonchamp-lès-Laval	1021	48.07379	-0.70195	371
+bonchamp les laval	0	Bonchamp-lès-Laval	1021	48.07379	-0.70195	371
+bonchete	2	San Jerónimo Bonchete	2269	19.63106	-99.94949	341
+bonchida	1	Bonțida	2762	46.9155	23.81475	348
+boncho	2	Barrio el Boncho	2269	19.42611	-100.10639	305
+boncourt	0	Boncourt	557	47.49493	7.01297	312
+boncourt i sveits	1	Boncourt	557	47.49493	7.01297	312
+boncourt ju	1	Boncourt	557	47.49493	7.01297	312
+boncunventu	1	Buonconvento	1470	43.13314	11.48363	343
+bond	1	Bondsville	3642	42.21259	-72.34536	326
+bonda	1	Lastoursville	1030	-0.81742	12.70818	416
+	1	Booda	570	6.36075	-5.68817	387
+	1	Baunda	567	7.62199	-4.73703	326
+	1	Baunda	573	7.26087	-4.64733	313
+bondantila	0	Bondantila	1370	12.90357	74.92532	377
+bondari	0	Bondari	2796	52.94972	42.06011	100
+bondaruz	0	Bondārūz	1440	29.2257	51.2127	357
+bondathila	1	Bondantila	1370	12.90357	74.92532	377
+bondawasa	1	Bondowoso	1291	-7.91346	113.82145	484
+bonddo yo	1	Bondoyo	575	8.44322	-3.4022	326
+bonddobe	1	Bodi	575	8.58031	-3.17058	330
+bonde	1	Bondié Kouamanakro	573	7.20439	-3.96791	341
+bondeno	0	Bondeno	1463	44.88944	11.41542	388
+	0	Bondeno	1466	44.93569	10.86035	307
+bondeville	1	Bondsville	3642	42.21259	-72.34536	326
+	2	Notre-Dame-de-Bondeville	1023	49.48333	1.05	389
+bondi	0	Bondi	155	-33.89429	151.26444	370
+	1	Bondy	1024	48.9018	2.48931	468
+	1	Bondues	1016	50.70196	3.09497	405
+	2	North Bondi	155	-33.88787	151.28075	365
+bondi beach	0	Bondi Beach	155	-33.89079	151.27852	377
+bondi junction	0	Bondi Junction	155	-33.89275	151.24723	368
+bondie	1	Bondié Kouamanakro	573	7.20439	-3.96791	341
+bondie kouamanakro	0	Bondié Kouamanakro	573	7.20439	-3.96791	341
+bondione	0	Bondione	1466	46.03541	10.00832	280
+bondjol	1	Bonjol	1288	-0.01785	100.22748	100
+bondjonegoro	1	Banjarnegara	1295	-7.39611	109.69611	100
+bondju	1	Bondues	1016	50.70196	3.09497	405
+bondjurant	1	Bondurant	3648	41.70054	-93.46216	370
+bondo	0	Bondo	1555	-0.0962	34.27322	436	0.10° S 34.27° E
+	0	Bondo	497	3.81461	23.68665	425
+	0	Bondo	1555	0.23522	34.28086	394	0.24° N 34.28° E
+	0	Bondo	1468	46.0003	10.69197	284
+bondo breguzzo	1	Breguzzo	1468	46.00679	10.69761	274
+bondo caila	0	Bondo Caíla	110	-17.31667	18.35	100
+bondo dioula	0	Bondo-Dioula	575	8.21942	-3.2004	378
+bondojito	0	Bondojito	2273	20.44418	-99.69768	322
+bondokhito	1	Bondojito	2273	20.44418	-99.69768	322
+bondokodi	0	Bondokodi	1296	-9.5943	118.9934	100
+bondone	0	Bondone	1468	45.80649	10.55027	237
+bondorf	0	Bondorf	748	48.52064	8.83704	376
+	1	Bonndorf	748	47.81863	8.34139	384
+bondorf im shvarcvald	1	Bonndorf	748	47.81863	8.34139	384
+bondoso	2	Geso Bondoso	577	8.27729	-5.65933	304
+bondossou	2	Sran-Bondossou	567	7.37929	-5.59593	350
+bondou	1	Bondo-Dioula	575	8.21942	-3.2004	378
+bondoube	1	Bodi	575	8.58031	-3.17058	330
+bondoufle	0	Bondoufle	1024	48.61294	2.37775	398
+bondoukau	1	Bondoukou	575	8.0402	-2.80003	515
+bondoukou	0	Bondoukou	575	8.0402	-2.80003	515
+	2	Petit-Bondoukou	569	5.60407	-6.64765	369
+bondowoso	0	Bondowoso	1291	-7.91346	113.82145	484
+bondoye	1	Bondoyo	575	8.44322	-3.4022	326
+bondoyito	1	Bondojito	2273	20.44418	-99.69768	322
+bondoyo	0	Bondoyo	575	8.44322	-3.4022	326
+bonds village	1	Bondsville	3642	42.21259	-72.34536	326
+bondsvil	1	Bondsville	3642	42.21259	-72.34536	326
+bondsville	0	Bondsville	3642	42.21259	-72.34536	326
+bondube	1	Bodi	575	8.58031	-3.17058	330
+bonduel	0	Bonduel	3647	44.74027	-88.44482	317
+bondues	0	Bondues	1016	50.70196	3.09497	405
+bondufl	1	Bondoufle	1024	48.61294	2.37775	398
+bonduku	1	Bondoukou	575	8.0402	-2.80003	515
+bondurant	0	Bondurant	3648	41.70054	-93.46216	370
+bonduwe	1	Bondues	1016	50.70196	3.09497	405
+bondy	0	Bondy	1024	48.9018	2.48931	468
+bondyushskiy zavod	1	Mendeleyevsk	2811	55.89692	52.31119	436
+bondyuzhski zavod	1	Mendeleyevsk	2811	55.89692	52.31119	436
+bondyuzhskiy	1	Mendeleyevsk	2811	55.89692	52.31119	436
+bondyuzhskiy zavod	1	Mendeleyevsk	2811	55.89692	52.31119	436
+bone	1	Annaba	863	36.9	7.76667	553
+	1	Watampone	1293	-4.5386	120.3279	517
+	1	Bone South	2555	16.2446	120.9958	382
+	1	Bonnieux	1026	43.82396	5.30759	314
+	1	Bohn	578	5.31578	-4.49481	303
+	1	Bonebone	1293	-2.6005	120.5195	100
+bone 2	1	Bonebone	1293	-2.6005	120.5195	100
+bone island	1	Key West	3621	24.55524	-81.78163	441
+bone south	0	Bone South	2555	16.2446	120.9958	382
+bonea	0	Bonea	1461	41.07312	14.61683	305
+bonebae	1	Bonebone	1293	-2.6005	120.5195	100
+bonebone	0	Bonebone	1293	-2.6005	120.5195	100
+bonebuttel	0	Bönebüttel	756	54.07916	10.05866	331
+bonedo	1	Bondo-Dioula	575	8.21942	-3.2004	378
+bonefeld	0	Bonefeld	749	50.52388	7.48932	303
+bonefla	0	Bonéfla	566	7.25747	-6.25669	302
+bonefro	0	Bonefro	1473	41.70507	14.93439	315
+boneh	2	Do Boneh	1439	28.57394	57.792	351
+boneh alavan	1	Boneh-ye ‘Alvān	1417	32.11171	48.45877	384
+boneh alvan	1	Boneh-ye ‘Alvān	1417	32.11171	48.45877	384
+boneh gaz	0	Boneh Gaz	1440	28.94646	51.11415	351
+boneh hoseinkalooli	1	Shahrak-e Kūlūrī	1417	32.35276	48.47059	329
+boneh hoseyn koluli	1	Shahrak-e Kūlūrī	1417	32.35276	48.47059	329
+boneh kenar	0	Boneh Kenār	1419	36.6526	52.50511	312
+boneh ye alvan	0	Boneh-ye ‘Alvān	1417	32.11171	48.45877	384
+boneh ye gaz	1	Boneh Gaz	1440	28.94646	51.11415	351
+boneh ye gez	1	Boneh Gaz	1440	28.94646	51.11415	351
+boneh ye hoseyn kaluli	1	Shahrak-e Kūlūrī	1417	32.35276	48.47059	329
+boneh ye khumehzar	1	Khūmeh Zār	1441	30.00909	51.57786	379
+bonej matur	1	Bonneuil-Matours	1015	46.6819	0.56968	329
+bonel	1	Bonnelles	1024	48.61816	2.02922	332
+bonemerse	0	Bonemerse	1466	45.11367	10.07747	311
+bonen	0	Bönen	751	51.6	7.76667	429
+	1	Boulogne-sur-Mer	1016	50.72485	1.61373	467
+bonencontre	1	Bon-Encontre	1015	44.186	0.67134	378
+boneno	1	Bönen	751	51.6	7.76667	429
+boner sjur sen	1	Bonnières-sur-Seine	1024	49.03525	1.5783	362
+boner springs	1	Bonner Springs	3623	39.05973	-94.88358	388
+boner vest riversajd	1	Bonner-West Riverside	3664	46.87669	-113.88678	322
+boners feri	1	Bonners Ferry	3661	48.69133	-116.31631	341
+boners lejk	1	Bohners Lake	3647	42.62307	-88.28037	339
+boness	0	Bo’ness	1039	56.01667	-3.61667	417
+bonesvalls	2	Olesa de Bonesvalls	964	41.35435	1.84907	315
+bonetabl	1	Bonnétable	1021	48.17902	0.4258	362
+bonete	0	Bonete	951	38.87136	-1.34851	310
+bonetus	1	Bonito	1461	41.09857	15.00071	310
+bonferraro	0	Bonferraro	1462	45.1838	11.01201	312
+bonfil	2	Alfredo V. Bonfil	2279	21.08776	-86.84706	417
+	2	Amealco de Bonfil	2283	20.18659	-100.14438	389
+	2	Alfredo V. Bonfil	2267	25.56182	-98.2401	334	Reynosa
+	2	Alfredo V. Bonfil	2284	19.5289	-90.18154	332
+	2	Alfredo V. Bonfil	2267	25.20635	-97.94534	311	San Fernando
+bonfil chacampalco	2	Alfredo V. Bonfil (Chacampalco)	2277	18.65528	-99.15417	332
+bonfil siete ejidos	2	Alfredo V. Bonfil (Siete Ejidos)	2291	25.64306	-108.23333	313
+bonfim	0	Bonfim	372	3.35972	-59.83333	414
+	0	Bonfim	378	-20.32667	-44.23861	387
+	1	Silvânia	381	-16.66663	-48.61252	435
+	1	Baianópolis	369	-12.30754	-44.53923	413
+	1	Bomfim	2683	41.15417	-8.58688	406
+	1	Macururé	369	-9.1675	-39.0575	386
+	1	Bonfim do Piauí	367	-9.16935	-42.8754	377
+	2	Senhor do Bonfim	369	-10.46139	-40.18944	490
+	2	São José do Bonfim	359	-7.1625	-37.30889	351
+bonfim do piaui	0	Bonfim do Piauí	367	-9.16935	-42.8754	377
+bonfinopolis	0	Bonfinópolis	381	-16.61778	-48.96333	400
+bonfinopolis de minas	0	Bonfinópolis de Minas	378	-16.56632	-45.9866	374
+bong	1	Gbon	571	9.83238	-6.44716	410
+	2	Tu Bông	3760	12.76667	109.3	447
+	2	Trà Bồng	3763	15.25569	108.51722	100
+	2	Chum Ta Bong	3340	15.63194	99.55231	100
+bong cau	1	Sông Cầu	3762	13.4556	109.22348	497
+bong long	1	Banlung	1614	13.73939	106.98727	423
+bong son	0	Bồng Sơn	3755	14.42907	109.0156	100
+bonga	0	Bonga	973	7.28889	36.24167	475
+	0	Bonga	2559	13.2799	123.7587	382	13.28° N 123.76° E
+	0	Bonga	2559	13.21667	123.55	340	13.22° N 123.55° E
+	1	Bunga	2546	11.4838	124.5918	358	Biliran
+bonga 1	1	Bonga	973	7.28889	36.24167	475
+bonga 2	1	Bonga	973	7.28889	36.24167	475
+bongabar	0	Bongabār	1389	23.70092	85.52388	372
+bongabon	0	Bongabon	2549	15.6321	121.1448	484
+bongabong	1	Bungabon	2556	7.2221	125.8731	359
+bongaigaon	0	Bongaigaon	1386	26.47703	90.55815	483
+bongaigaon railway colony	2	New Bongaigaon Railway Colony	1386	26.47716	90.53598	417
+bongalon	0	Boñgalon	2548	16.00022	120.15904	334
+bongama	1	Bongana	571	9.60498	-6.26872	307
+bongana	0	Bongana	571	9.60498	-6.26872	307
+bongandanga	0	Bongandanga	493	1.50695	21.0726	361
+bongao	0	Bongao	2558	5.02917	119.77306	442
+bongao poblacion	1	Bongao	2558	5.02917	119.77306	442
+bongaon	1	Bangaon	1385	23.04553	88.83084	505
+bongaree	0	Bongaree	154	-27.08367	153.15942	355
+bongawan	0	Bongawan	2306	5.53333	115.85	375
+bonggae dong	1	Ponggae-dong	1679	33.49083	126.59444	371
+bonggang	0	Bonggang	1674	35.0117	127.58128	100
+bonggao	1	Bongao	2558	5.02917	119.77306	442
+bonggaw	1	Bongao	2558	5.02917	119.77306	442
+bonghera	1	Bonguéra	573	7.66663	-4.24335	361
+bongnae	0	Bongnae	1674	34.89322	127.13128	100
+bongo	1	Manda	3576	-10.46667	34.58333	392
+bongobo	0	Bongobo	573	7.02056	-5.03862	319
+bongofla	0	Bongofla	566	7.53854	-5.78708	348
+bongor	0	Bongor	3303	10.28088	15.37425	480
+	2	Kampung Bongor	2299	5.70397	100.91426	367
+bongoua	1	Bangoua	568	7.33542	-3.47303	386
+bongouama	1	Bongana	571	9.60498	-6.26872	307
+bongouanou	0	Bongouanou	568	6.65175	-4.20406	456
+bongousso	1	Bougousso	574	9.25696	-7.82416	325
+bongoville	0	Bongoville	1035	-1.6472	13.8633	350
+bongoy	1	Bungoy	2557	13.99779	121.36564	356
+bongsu an	1	Bungsuan	2547	11.2404	122.6976	361
+bonguanu	1	Bongouanou	568	6.65175	-4.20406	456
+bongudu	1	Bungudu	2354	12.26848	6.55288	100
+bongued	0	Bongued	2558	7.11667	124.4	343
+bonguera	0	Bonguéra	573	7.66663	-4.24335	361
+bonham	0	Bonham	3618	33.57733	-96.17831	400
+bonheiden	0	Bonheiden	255	51.02261	4.54714	327
+bonheiden rijmenam	1	Rijmenam	255	51.0016	4.58405	376
+bonheyden	1	Bonheiden	255	51.02261	4.54714	327
+bonhill	0	Bonhill	1039	55.97944	-4.5638	396
+bonhouin	1	Mbohouin	578	5.56741	-3.6417	340
+boni	1	Bonn	751	50.73438	7.09549	552
+	1	Watampone	1293	-4.5386	120.3279	517
+boni broukro	2	Sola-Boni-Broukro	567	7.58479	-5.22374	301
+boni ehvla	1	Novolakskoye	2819	43.12056	46.48278	365
+boni evla	1	Novolakskoye	2819	43.12056	46.48278	365
+boni na loari	1	Bonny-sur-Loire	1019	47.56172	2.83933	331
+boniberi	1	Bonabéri	602	4.07142	9.68177	391
+boniches	0	Boniches	951	39.98333	-1.61667	225
+	2	San Martín de Boniches	951	39.9	-1.56667	200
+bonieredou	1	Boniérédougou	567	8.37683	-4.72083	359
+bonieredougou	0	Boniérédougou	567	8.37683	-4.72083	359
+boniewo	0	Boniewo	2583	52.46532	18.89116	285
+boniface	2	St. Boniface	474	49.86095	-97.06249	450
+	2	Central St. Boniface	474	49.88737	-97.11664	349
+	2	North St. Boniface	474	49.89551	-97.12032	305
+	2	Saint-Boniface	470	46.50011	-75.98264	302
+bonifacho	1	Bonifacio	1017	41.38723	9.15667	345
+bonifacio	0	Bonifacio	1017	41.38723	9.15667	345
+	0	Bonifacio	2552	8.0525	123.6142	100
+	1	Andres Bonifacio	2547	10.91667	123.25	381
+	2	Jose Bonifacio	373	-23.56742	-46.43264	481
+	2	José Bonifácio	373	-21.05278	-49.68833	456
+	2	San Bonifacio	1462	45.39595	11.27352	424
+	2	São Bonifácio	374	-27.90139	-48.92917	347
+bonifacio garcia	0	Bonifacio García	2277	18.71799	-99.11997	333
+bonifacio moreno el aguaje	0	Bonifacio Moreno (El Aguaje)	2294	18.99167	-102.71083	335
+bonifacius	2	Saint Bonifacius	3649	44.90552	-93.74746	336
+bonifai	1	Bonifay	3621	30.79186	-85.67965	344
+bonifasio garsija	1	Bonifacio García	2277	18.71799	-99.11997	333
+bonifasio moreno ehl aguakhe	1	Bonifacio Moreno (El Aguaje)	2294	18.99167	-102.71083	335
+bonifati	0	Bonifati	1456	39.58595	15.90163	286
+bonifay	0	Bonifay	3621	30.79186	-85.67965	344
+bonifaziu	1	Bonifacio	1017	41.38723	9.15667	345
+bonigen	0	Bönigen	540	46.68736	7.8935	335
+bonigen b interlaken	1	Bönigen	540	46.68736	7.8935	335
+bonije	1	Bonnieux	1026	43.82396	5.30759	314
+bonijer na seni	1	Bonnières-sur-Seine	1024	49.03525	1.5783	362
+bonikouassikro	0	Bonikouassikro	573	6.86336	-4.54889	306
+bonikro	0	Bonikro	573	6.38676	-5.22592	354
+	0	Bonikro	578	6.24264	-4.47948	330
+bonilla	1	Bonilla de la Sierra	959	40.53063	-5.26452	223
+	2	Tezonteopan de Bonilla	2272	18.74803	-98.49134	336
+bonilla de la sierra	0	Bonilla de la Sierra	959	40.53063	-5.26452	223
+bonillo	1	El Bonillo	951	38.95048	-2.54048	350
+boninal	0	Boninal	369	-12.70167	-41.8275	416
+bonington	2	Sutton Bonington	1038	52.82144	-1.24969	309
+bonisvil	1	Boniswil	542	47.31725	8.18963	316
+boniswil	0	Boniswil	542	47.31725	8.18963	316
+bonita	0	Bonita	3656	32.65783	-117.03003	410
+	2	Loma Bonita	2275	18.10766	-95.88053	461
+	2	Barra Bonita	373	-22.49472	-48.55806	454
+	2	Puerta Bonita	963	40.37966	-3.73909	427
+	2	Moita Bonita	371	-10.5775	-37.34278	404
+	2	Pedra Bonita	378	-20.52056	-42.33	387
+	2	Vargem Bonita	374	-27.00667	-51.74	366
+	2	Loma Bonita	2277	18.93144	-99.17564	337
+	2	Loma Bonita	2269	19.18722	-100.215	335	Valle de Bravo
+	2	Vargem Bonita	378	-20.32667	-46.36611	334
+	2	Barra Bonita	374	-26.65444	-53.44	322
+	2	Loma Bonita	2269	19.26333	-99.44722	306	Ocoyoacac
+	2	Loma Bonita	2274	17.78697	-92.07651	303
+	2	Loma Bonita	2272	18.51333	-96.86778	302
+bonita adentro	2	Quebrada Bonita Adentro	2485	9.29648	-79.70628	335
+bonita do sul	2	Lagoa Bonita do Sul	380	-29.49	-53.01333	335
+bonita springs	0	Bonita Springs	3621	26.33981	-81.7787	471
+bonito	0	Bonito	360	-8.47028	-35.72861	459
+	0	Bonito	375	-21.12111	-56.48194	437
+	0	Bonito	363	-1.3625	-47.30583	422
+	0	Bonito	369	-11.96944	-41.26583	420
+	0	Bonito	1461	41.09857	15.00071	310
+	1	Igaporã	369	-13.77333	-42.71417	419
+	1	Bonito de Santa Fé	359	-7.31333	-38.515	408
+	1	Bonito de Minas	378	-15.32254	-44.75744	401
+	2	Rio Bonito	377	-22.70861	-42.60972	477
+	2	Capão Bonito	373	-24.00583	-48.34944	467
+	2	Ribeirão Bonito	373	-22.06667	-48.17611	404
+	2	Llano Bonito	2490	7.97404	-80.42091	399
+	2	Rodeio Bonito	380	-27.47056	-53.16889	382
+	2	Campo Bonito	376	-25.03111	-52.9925	361
+	2	Carrasco Bonito	361	-5.32194	-48.03472	353
+	2	Paso Bonito	2268	22.32528	-101.26167	311
+	2	Río Bonito	1229	14.76667	-87.88333	303
+bonito de minas	0	Bonito de Minas	378	-15.32254	-44.75744	401
+bonito de santa fe	0	Bonito de Santa Fé	359	-7.31333	-38.515	408
+bonito do iguacu	2	Rio Bonito do Iguaçu	376	-25.49116	-52.52616	414
+bonito do sul	2	Capão Bonito do Sul	380	-28.12667	-51.39389	324
+bonito jalisco	2	Galaxia Bonito Jalisco	2288	20.505	-103.20472	396
+bonito oriental	0	Bonito Oriental	1220	15.74765	-85.73559	357
+bonitsa	1	Vónitsa	1125	38.91639	20.88639	367
+bonitu	1	Bonito	375	-21.12111	-56.48194	437
+	1	Bonito	1461	41.09857	15.00071	310
+bonius	1	Bonnieux	1026	43.82396	5.30759	314
+bonival	1	Boninal	369	-12.70167	-41.8275	416
+bonivil	1	Bonnyville	468	54.26684	-110.73505	378
+bonixi	2	San Antonio Bonixi	2269	19.49153	-99.72531	344
+bonjar	0	Bonjār	1447	31.0429	61.5684	358
+bonjoia	0	Bonjoia	2683	41.15	-8.58333	388
+bonjol	0	Bonjol	1288	-0.01785	100.22748	100
+bonlez	0	Bonlez	256	50.70211	4.68859	305
+bonluec	1	Boulieu-lès-Annonay	1020	45.27065	4.66645	335
+bonmaen	1	Bonnemain	1022	48.46675	-1.76731	310
+bonmen	1	Bonnemain	1022	48.46675	-1.76731	310
+bonn	0	Bonn	751	50.73438	7.09549	552
+	1	Bouin	1021	46.97417	-1.99846	338
+bonn hardtberg	0	Bonn Hardtberg	751	50.704	7.054	424
+bonn tehrr	1	Bonne Terre	3634	37.92311	-90.5554	385
+bonn terr	1	Bonne Terre	3634	37.92311	-90.5554	385
+bonna	1	Bonn	751	50.73438	7.09549	552
+bonnac	1	Bonnac-la-Côte	1015	45.94146	1.28471	314
+bonnac la cote	0	Bonnac-la-Côte	1015	45.94146	1.28471	314
+bonnak la kot	1	Bonnac-la-Côte	1015	45.94146	1.28471	314
+bonnanaro	0	Bonnanaro	1457	40.53265	8.76389	301
+bonnaoue	1	Bonaouin	578	6.56474	-3.76066	405
+bonnat	0	Bonnat	1015	46.32781	1.90417	311
+bonndorf	0	Bonndorf	748	47.81863	8.34139	384
+bonndorf im schwarzwald	1	Bonndorf	748	47.81863	8.34139	384
+bonne	0	Bonne	1020	46.17207	6.32443	340
+bonne commune	1	Chamarande	1024	48.51715	2.2171	304
+bonne creme	1	Saint-Gervais-la-Forêt	1019	47.56705	1.35493	354
+bonne fontaine	1	Saint-Sorlin-en-Bugey	1020	45.88576	5.36688	303
+bonne foy	1	Sainte-Foy-la-Grande	1015	44.84073	0.2172	351
+bonne lande	1	Landeronde	1021	46.65794	-1.57117	329
+bonne sur menoge	1	Bonne	1020	46.17207	6.32443	340
+bonne terre	0	Bonne Terre	3634	37.92311	-90.5554	385
+	1	Angers	1021	47.47156	-0.55202	523
+bonneau beach	0	Bonneau Beach	3628	33.31989	-80.00036	329
+bonneauville	0	Bonneauville	3639	39.81204	-77.13721	326
+bonnefamille	0	Bonnefamille	1020	45.59956	5.12489	303
+bonnefey	1	Sainte-Foy-lès-Lyon	1020	45.73375	4.80259	434
+bonnefonds	2	Saint-Jean-Bonnefonds	1020	45.45609	4.44223	378
+bonnehrs fehrri	1	Bonners Ferry	3661	48.69133	-116.31631	341
+bonnej matur	1	Bonneuil-Matours	1015	46.6819	0.56968	329
+bonnel	1	Chatham	3637	40.74093	-74.38376	395
+	1	Bonnelles	1024	48.61816	2.02922	332
+bonnell town	1	Chatham	3637	40.74093	-74.38376	395
+bonnelles	0	Bonnelles	1024	48.61816	2.02922	332
+bonnells bay	0	Bonnells Bay	155	-33.10973	151.53226	324
+bonnemain	0	Bonnemain	1022	48.46675	-1.76731	310
+bonner	0	Bonner	158	-35.16225	149.13855	353
+	1	Washington	3636	35.54655	-77.05217	399
+	1	Bonner Springs	3623	39.05973	-94.88358	388
+bonner springs	0	Bonner Springs	3623	39.05973	-94.88358	388
+bonner vest riversajd	1	Bonner-West Riverside	3664	46.87669	-113.88678	322
+bonner west riverside	0	Bonner-West Riverside	3664	46.87669	-113.88678	322
+bonner west riverside cdp	1	Bonner-West Riverside	3664	46.87669	-113.88678	322
+bonners ferri	1	Bonners Ferry	3661	48.69133	-116.31631	341
+bonners ferry	0	Bonners Ferry	3661	48.69133	-116.31631	341
+bonnert	0	Bonnert	256	49.71131	5.81865	368
+bonnerville	1	Bono	3630	35.90868	-90.80262	335
+bonnes	0	Bonnes	1015	46.60451	0.5954	320
+bonnet	2	Lac du Bonnet	474	50.2536	-96.06116	304
+bonnet bay	0	Bonnet Bay	155	-34.01023	151.05253	304
+bonnet carre	1	Laplace	3625	30.06698	-90.48147	448
+bonnet de mure	2	Saint-Bonnet-de-Mure	1020	45.69042	5.02912	377
+bonnet en champsaur	2	Saint-Bonnet-en-Champsaur	1026	44.68333	6.08333	321
+bonnet la montagne	1	Saint-Bonnet-le-Château	1020	45.42402	4.06706	321
+bonnet le chateau	2	Saint-Bonnet-le-Château	1020	45.42402	4.06706	321
+bonnet les oules	2	Saint-Bonnet-les-Oules	1020	45.54946	4.32522	312
+bonnet libre	1	Saint-Bonnet-en-Champsaur	1026	44.68333	6.08333	321
+bonnet pres riom	2	Saint-Bonnet-près-Riom	1020	45.92972	3.1131	323
+bonnet rouge	1	Saint-Paul-lès-Dax	1015	43.72566	-1.05283	407
+bonnetabl	1	Bonnétable	1021	48.17902	0.4258	362
+bonnetable	0	Bonnétable	1021	48.17902	0.4258	362
+bonneterre	1	Bonne Terre	3634	37.92311	-90.5554	385
+bonneuil	1	Bonneuil-sur-Marne	1024	48.7695	2.4793	427
+bonneuil matouis	1	Bonneuil-Matours	1015	46.6819	0.56968	329
+bonneuil matours	0	Bonneuil-Matours	1015	46.6819	0.56968	329
+bonneuil sur marne	0	Bonneuil-sur-Marne	1024	48.7695	2.4793	427
+bonneval	0	Bonneval	1019	48.18312	1.38524	363
+	2	Coussac-Bonneval	1015	45.51117	1.32382	316
+bonneveine	0	Bonneveine	1026	43.25	5.38333	341
+bonneville	0	Bonneville	1020	46.0802	6.40726	407
+	0	Bonneville	256	50.4728	5.03869	313
+	1	Boonville	3656	39.00907	-123.36612	302
+bonneville sur iton	2	La Bonneville-sur-Iton	1023	49	1.03333	337
+bonnevoie nord verlorenkost	0	Bonnevoie-Nord-Verlorenkost	1818	49.60431	6.14187	336
+bonnevoie sud	0	Bonnevoie-Sud	1818	49.59679	6.14719	383
+bonneweg nord verlorenkost	1	Bonnevoie-Nord-Verlorenkost	1818	49.60431	6.14187	336
+bonneweg sud	1	Bonnevoie-Sud	1818	49.59679	6.14719	383
+bonneweg sued	1	Bonnevoie-Sud	1818	49.59679	6.14719	383
+bonney doon	1	Bonny Doon	3656	37.04162	-122.15052	343
+bonney lake	0	Bonney Lake	3663	47.17705	-122.18651	430
+bonnhard	1	Bonyhád	1278	46.29921	18.53024	415
+bonni dun	1	Bonny Doon	3656	37.04162	-122.15052	343
+bonni lejk	1	Bonney Lake	3663	47.17705	-122.18651	430
+bonni sjur luar	1	Bonny-sur-Loire	1019	47.56172	2.83933	331
+bonnie doon	0	Bonnie Doon	468	53.52449	-113.46577	334
+	1	Bonny Doon	3656	37.04162	-122.15052	343
+bonnieres	1	Bonnières-sur-Seine	1024	49.03525	1.5783	362
+bonnieres sur seine	0	Bonnières-sur-Seine	1024	49.03525	1.5783	362
+bonnieure	2	Chasseneuil-sur-Bonnieure	1015	45.81667	0.45	350
+bonnieux	0	Bonnieux	1026	43.82396	5.30759	314
+bonnievale	0	Bonnievale	3842	-33.93224	20.09924	404
+bonnigheim	0	Bönnigheim	748	49.04018	9.09386	387
+bonningstedt	0	Bönningstedt	756	53.66271	9.90604	359
+bonnirigg	1	Bonnyrigg	1039	55.87329	-3.1051	426
+bonnjo	1	Bonnieux	1026	43.82396	5.30759	314
+bonnmen	1	Bonnemain	1022	48.46675	-1.76731	310
+bonno bich	1	Bonneau Beach	3628	33.31989	-80.00036	329
+bonnot	2	Villard-Bonnot	1020	45.2346	5.88323	387
+bonny	0	Bonny	2383	4.4516	7.17074	423
+	1	Bonny-sur-Loire	1019	47.56172	2.83933	331
+bonny doon	0	Bonny Doon	3656	37.04162	-122.15052	343
+bonny hills	0	Bonny Hills	155	-31.59061	152.83908	348
+bonny sur loire	0	Bonny-sur-Loire	1019	47.56172	2.83933	331
+bonny town	1	Bonny	2383	4.4516	7.17074	423
+bonnybridge	0	Bonnybridge	1039	56.00152	-3.8886	372
+bonnybrook	0	Bonnybrook	1329	53.39835	-6.20749	336
+bonnyrigg	0	Bonnyrigg	1039	55.87329	-3.1051	426
+	0	Bonnyrigg	155	-33.89357	150.88908	364
+bonnyrigg heights	0	Bonnyrigg Heights	155	-33.89117	150.86994	356
+bonnyville	0	Bonnyville	468	54.26684	-110.73505	378
+bono	0	Bono	1457	40.41387	9.03187	356
+	0	Bono	3630	35.90868	-90.80262	335
+	0	Bono	1022	47.6404	-2.94986	330
+	1	Bonn	751	50.73438	7.09549	552
+	1	Mboro	3200	15.14051	-16.88682	461
+	2	Pieve di Bono	1468	45.9422	10.64027	315
+bonobogoe	1	Bunobogu	1312	1.0407	121.6126	100
+bonobogu	1	Bunobogu	1312	1.0407	121.6126	100
+bonogady	1	Binagadi	190	40.46602	49.82783	415
+bonogin	0	Bonogin	154	-28.1393	153.35297	335
+bonomelli	2	Nigoline-Bonomelli	1466	45.62908	9.98682	314
+bonon	0	Bonon	566	6.9268	-6.0489	508
+	1	Maonon	2559	13.03643	123.37074	347
+bononia	1	Bologna	1463	44.49381	11.33875	560
+	1	Boulogne-sur-Mer	1016	50.72485	1.61373	467
+bononia ad sequanam	1	Boulogne-Billancourt	1024	48.83545	2.24128	504
+bonopolis	0	Bonópolis	381	-13.63639	-49.81028	352	13.64° S 49.81° W
+	0	Bonópolis	381	-13.65099	-49.83252	100	13.65° S 49.83° W
+bonorva	0	Bonorva	1457	40.41839	8.76831	356
+bonoua	0	Bonoua	568	5.27247	-3.59625	469
+bonoufla	0	Bonoufla	566	7.12906	-6.47424	448
+bonpas	1	Grayville	3633	38.25755	-87.99364	321
+bonpland	0	Bonpland	116	-27.48347	-55.47784	334
+	0	Bonpland	115	-29.81708	-57.42974	303
+bonrepos	1	Bonrepòs i Mirambell	949	39.51667	-0.36667	100
+bonrepos i mirambell	0	Bonrepòs i Mirambell	949	39.51667	-0.36667	100
+bonriki village	0	Bonriki Village	1638	1.38081	173.13887	333
+bons	1	Bons-en-Chablais	1020	46.26486	6.37129	365
+	2	Pastos Bons	362	-6.60167	-44.07667	427
+	2	Les Bons	0	42.53873	1.58649	307
+bons en chablais	0	Bons-en-Chablais	1020	46.26486	6.37129	365
+bonsall	0	Bonsall	3656	33.28892	-117.22559	360
+bonsham le laval	1	Bonchamp-lès-Laval	1021	48.07379	-0.70195	371
+bonshan le laval	1	Bonchamp-lès-Laval	1021	48.07379	-0.70195	371
+bonson	0	Bonson	1020	45.52291	4.2127	359
+bonsoungou	1	Gomboussougou	267	11.42611	-0.77278	419
+bonstetten	0	Bonstetten	543	47.31505	8.46836	336
+	0	Bonstetten	747	48.44002	10.70532	309
+bonsucesso	1	Ibitiara	369	-12.65222	-42.21778	422
+bonsungu	1	Gomboussougou	267	11.42611	-0.77278	419
+bont	2	Tal-y-bont	1037	52.77471	-4.09224	319
+bontang	0	Bontang	1309	0.1324	117.4854	529
+bontang baru	0	Bontang Baru	1309	0.1194	117.4866	100
+bontapalli	0	Bontapalli	1367	17.66237	78.36396	382
+bonte	1	Bonthe	3182	7.52639	-12.505	401
+bontear	1	Bonne Terre	3634	37.92311	-90.5554	385
+bontesd	1	Bunteşti	2765	46.61667	22.46667	367
+bonth	1	Bonthe	3182	7.52639	-12.505	401
+bonthain	1	Bantaeng	1293	-5.5475	119.9509	100
+bonthapalle	1	Bontapalli	1367	17.66237	78.36396	382
+bonthe	0	Bonthe	3182	7.52639	-12.505	401
+bonti	0	Bonti	573	6.59775	-5.21856	302
+bontida	0	Bonțida	2762	46.9155	23.81475	348
+bontium	1	Bons-en-Chablais	1020	46.26486	6.37129	365
+bontoc	0	Bontoc	2560	17.08731	120.97685	437
+	0	Bontoc	2546	10.3556	124.9697	100
+bontoku	1	Yeongdeok	1670	36.41366	129.37	100
+bontongsunggu	1	Jeneponto	1293	-5.6765	119.7484	100
+bontosunggu	1	Jeneponto	1293	-5.6765	119.7484	100
+bontoz	1	Bontoc	2560	17.08731	120.97685	437
+bontrug	0	Bontrug	3848	-33.39786	25.48283	400
+bonua	1	Bonoua	568	5.27247	-3.59625	469
+bonurs feri	1	Bonners Ferry	3661	48.69133	-116.31631	341
+bonus conventus	1	Buonconvento	1470	43.13314	11.48363	343
+bonvalon	1	Saint-Agathon	1022	48.55939	-3.10511	328
+bonvicino	0	Bonvicino	1467	44.50354	8.01754	164
+bonvill	1	Boonville	3656	39.00907	-123.36612	302
+bonville	0	Bonville	155	-30.38284	153.05959	341
+bony	0	Bőny	1287	47.65	17.86977	335
+bonyhad	0	Bonyhád	1278	46.29921	18.53024	415
+bonyoa	0	Bonyoa	570	6.06554	-5.8204	324
+bonyretalap	1	Bőny	1287	47.65	17.86977	335
+bonython	0	Bonython	158	-35.43326	149.07822	328
+bonz an shable	1	Bons-en-Chablais	1020	46.26486	6.37129	365
+bonzi	0	Bonzi	566	6.91666	-5.53405	371
+	0	Bonzi	572	6.82421	-5.3293	340
+bonzo	0	Bonzo	577	8.16028	-7.26472	338
+	1	Baunza Manlékro	573	7.38948	-4.63086	328
+bonzo malekro	1	Baunza Manlékro	573	7.38948	-4.63086	328
+boo	0	Boo	2944	59.33333	18.28333	408
+	0	Boo	957	43.43102	-3.94588	355
+	1	Bodø	2427	67.28267	14.37513	453
+boo de pielangos	1	Boo	957	43.43102	-3.94588	355
+bood	0	Bood	2550	9.74508	123.82783	337
+booda	0	Booda	570	6.36075	-5.68817	387
+boofzajm	1	Boofzheim	1018	48.33186	7.68071	305
+boofzheim	0	Boofzheim	1018	48.33186	7.68071	305
+booie	0	Booie	154	-26.53677	151.94181	272
+booienhoven	2	Halle-Booienhoven	255	50.80534	5.11173	330
+booischot	0	Booischot	255	51.05219	4.7751	384
+booker	0	Booker	3618	36.45336	-100.53737	322
+booker bay	0	Booker Bay	155	-33.5125	151.3459	282
+bookham	2	Great Bookham	1038	51.27916	-0.37423	406
+	2	Little Bookham	1038	51.2806	-0.39066	390
+booko	1	Bouko	577	8.87507	-7.7902	368
+boollmora	1	Bollmora	2944	59.24196	18.22762	100
+boolsburg	1	Boalsburg	3639	40.77562	-77.7925	357
+boom	0	Boom	255	51.09242	4.3717	420
+	1	Burrell Boom	465	17.56933	-88.40527	342
+boom town	1	Burrell Boom	465	17.56933	-88.40527	342
+boomerang	1	Payette	3661	44.07822	-116.93377	387
+boon	1	Severna Park	3626	39.07039	-76.54524	458
+	1	Boone	3636	36.21679	-81.67455	426
+boon hill	1	Princeton	3636	35.46599	-78.16055	311
+boon lay	0	Boon Lay	2950	1.311	103.694	447
+boon town	1	Burrell Boom	465	17.56933	-88.40527	342
+boonah	0	Boonah	154	-27.99724	152.68108	340
+boondall	0	Boondall	154	-27.35317	153.06092	366
+boone	0	Boone	3636	36.21679	-81.67455	426
+	0	Boone	3648	42.0597	-93.88023	410
+	1	Severn	3626	39.13705	-76.6983	465
+boone court house	1	Madison	3640	38.06705	-81.81929	347
+boones camp	1	Booneville	3635	34.65815	-88.56672	395
+boonesboro	1	Boonsboro	3626	39.50621	-77.65249	354
+booneton	1	Boonton	3637	40.9026	-74.4071	393
+boonetown	1	Boonton	3637	40.9026	-74.4071	393
+booneville	0	Booneville	3635	34.65815	-88.56672	395
+	0	Booneville	3630	35.14009	-93.92159	359
+	0	Booneville	3624	37.4762	-83.67491	193
+	1	Boonville	3622	38.04921	-87.27417	379
+boons	1	Severna Park	3626	39.07039	-76.54524	458
+boons upper settlement	1	Boonville	3645	43.48368	-75.33656	331
+boonsboro	0	Boonsboro	3626	39.50621	-77.65249	354
+	1	Boonville	3622	38.04921	-87.27417	379
+boonsborough	1	California	3634	38.62753	-92.56658	364
+	1	Boonsboro	3626	39.50621	-77.65249	354
+boonsburg	1	Boonsboro	3626	39.50621	-77.65249	354
+boonstidde	1	Büddenstedt	754	52.17035	11.01877	349
+boonsville	1	Boonville	3622	38.04921	-87.27417	379
+boonton	0	Boonton	3637	40.9026	-74.4071	393
+boonville	0	Boonville	3634	38.97364	-92.74324	392
+	0	Boonville	3622	38.04921	-87.27417	379
+	0	Boonville	3645	43.48368	-75.33656	331
+	0	Boonville	3636	36.23264	-80.70812	309
+	0	Boonville	3656	39.00907	-123.36612	302
+booragoon	0	Booragoon	151	-32.03945	115.83369	343
+booragul	0	Booragul	155	-32.97486	151.60978	280
+booral	0	Booral	154	-25.36048	152.9081	318
+boorama	1	Borama	3215	9.93611	43.18278	578
+boorgu hangay sumu	1	Darhan	2132	48.25463	103.88054	100
+boorlem	1	Bordelum	756	54.63333	8.93333	331
+boorn	1	Borne	2407	52.30136	6.7482	438
+boornbergum	0	Boornbergum	2410	53.08284	6.04578	326
+boorowa	0	Boorowa	155	-34.43661	148.71634	321
+boorsem	0	Boorsem	255	50.94206	5.71898	336
+boorsheim	1	Boorsem	255	50.94206	5.71898	336
+boortmeerbeek	0	Boortmeerbeek	255	50.97929	4.57443	406
+boortmeerbeek hever	1	Hever	255	50.99545	4.55126	381
+boos	0	Boos	1023	49.38849	1.20348	348
+	0	Boos	747	48.07521	10.19523	329
+boosaaso	1	Bosaso	3217	11.28421	49.18158	487
+boosaso	1	Bosaso	3217	11.28421	49.18158	487
+boosbeck	0	Boosbeck	1038	54.54265	-0.98139	307
+booshakan	1	Būshkān	1440	28.83121	51.69962	333
+boostedt	0	Boostedt	756	54.0112	10.02425	367
+boot	0	Boot	2557	14.04556	121.07722	369
+booterstown	0	Booterstown	1329	53.30447	-6.19985	355
+bootfelle	1	Bothfeld	754	52.41732	9.79612	432
+booth	0	Booth	474	49.88505	-97.26952	345
+boothapandi	0	Boothapandi	1363	8.26586	77.44606	420
+boothbay	0	Boothbay	3643	43.87647	-69.63366	349
+boothbay center	1	Boothbay	3643	43.87647	-69.63366	349
+boothbay harbor	0	Boothbay Harbor	3643	43.8523	-69.6281	304
+boothill	0	Boothill	473	50.43434	-104.57163	317
+boothipuram	1	Būdipuram	1363	10.0035	77.44584	404
+booths ferry	1	Philippi	3640	39.15232	-80.04036	351
+booths ferry of randolph	1	Philippi	3640	39.15232	-80.04036	351
+boothwyn	0	Boothwyn	3639	39.83011	-75.44158	369
+bootle	0	Bootle	1038	53.46667	-3.01667	476
+booue	0	Booué	1034	-0.09207	11.93846	386
+booval	0	Booval	154	-27.61328	152.78944	311
+	2	North Booval	154	-27.60392	152.79485	320
+booxter	2	Tierra Blanca Booxter	2271	20.9942	-97.71764	321
+bop	1	Bouar	525	5.93404	15.59599	486
+bopa	1	Ugbokpo	2361	7.65321	7.8841	415
+bopal	0	Bopal	1378	23.03341	72.46723	458
+	1	Bhopal	1377	23.25469	77.40289	625
+boparai	0	Boparai	1383	31.16851	75.51461	355
+bopard	1	Boppard	749	50.23085	7.58992	421
+bopfingen	0	Bopfingen	748	48.85847	10.35417	410
+bopleu	0	Bopleu	565	7.09835	-8.13684	307
+bopo	1	Ugbokpo	2361	7.65321	7.8841	415
+bopola	1	Bopolu	1792	7.06667	-10.4875	364
+bopolu	0	Bopolu	1792	7.06667	-10.4875	364
+bopolzu	1	Bopolu	1792	7.06667	-10.4875	364
+bopor	1	Beauport	470	46.85884	-71.19201	461
+bopora	1	Bopolu	1792	7.06667	-10.4875	364
+boporo	1	Bopolu	1792	7.06667	-10.4875	364
+boppard	0	Boppard	749	50.23085	7.58992	421
+bopreo	1	Beaupréau	1021	47.20214	-0.99471	384
+bopro	1	Beaupréau	1021	47.20214	-0.99471	384
+boqaata	1	Buq‘ātā	3278	33.20111	35.77917	382
+boqeq	2	‘En Boqeq	1334	31.19941	35.36253	315
+boqorodick	1	Bogoroditsk	2806	53.77174	38.12305	448
+boqorodsk	1	Bogorodsk	2810	56.10149	43.5101	456
+boqota	1	Bogotá	673	4.60971	-74.08175	719
+boque	1	Boké	1105	10.93217	-14.29055	480
+	1	Booué	1034	-0.09207	11.93846	386
+boqueirao	0	Boqueirão	359	-7.48179	-36.13222	425
+	0	Boqueirão	364	-5.22744	-35.54096	340
+	1	Boqueirão do Leão	380	-29.30389	-52.42944	380
+boqueirao do leao	0	Boqueirão do Leão	380	-29.30389	-52.42944	380
+boqueirao do piaui	0	Boqueirão do Piauí	367	-4.48731	-42.11764	382
+boqueirao vila 1	1	Vila Assis	364	-5.23783	-35.58586	340
+boqueirao vila um	1	Vila Assis	364	-5.23783	-35.58586	340
+boqueriao	1	Boqueirão do Leão	380	-29.30389	-52.42944	380
+boqueron	0	Boquerón	2610	18.02691	-67.16907	331
+	0	Boquerón	2483	8.50773	-82.5707	322
+	0	Boqueron	2611	18.20746	-65.8485	309
+	0	Boquerón	2479	8.24351	-80.85837	168
+	0	Boquerón	2502	-9.0595	-75.63601	100
+	1	San Vicente Boquerón	2272	18.27984	-98.0554	343
+	1	Altamira	649	2.06278	-75.78722	333
+	1	San José del Boquerón	1218	15.51856	-87.89786	316
+boqueroncito	1	San Vicente Boquerón	2272	18.27984	-98.0554	343
+boquete	0	Boquete	2483	8.78024	-82.44136	379
+	2	Alto Boquete	2483	8.73615	-82.43331	368
+	2	Bajo Boquete	2483	8.77058	-82.43306	336
+boqui	2	San José Boqui	2269	19.70167	-99.72861	309
+boquiapa	0	Boquiapa	2281	18.16111	-93.1375	307
+boquilla	1	Boquillas	2286	20.41697	-101.43277	323
+boquilla de babisas la boquilla de conchos	0	Boquilla de Babisas (La Boquilla de Conchos)	2290	27.54861	-105.40361	308
+boquilla de conchos	2	Boquilla de Babisas (La Boquilla de Conchos)	2290	27.54861	-105.40361	308
+boquilla de las perlas	0	Boquilla de las Perlas	2285	25.32812	-103.28926	323
+boquillas	0	Boquillas	2286	20.41697	-101.43277	323
+boquim	0	Boquim	371	-11.14694	-37.62056	439
+boquineni	0	Boquiñeni	956	41.84804	-1.25246	302
+boquira	0	Boquira	369	-12.82306	-42.73056	433
+bor	0	Bor	2810	56.35944	44.07304	478
+	0	Bor	2775	44.07488	22.09591	460
+	0	Bor	3475	37.89056	34.55889	451
+	0	Bor	3246	6.20889	31.55861	443
+	0	Bor	740	49.71159	12.77516	368
+	0	Bor	2838	56.0532	90.3265	340	56.05° N 90.33° E
+	0	Bor	2838	61.60111	90.01806	336	61.60° N 90.02° E
+	0	Bor	2933	57.11667	14.16667	310
+	1	Krasnyy Bor	2826	59.68194	30.66806	369
+	1	Born	2418	51.03167	5.80972	339
+	1	Bords	1015	45.89697	-0.7952	309
+	1	Değirmenaltı	3498	38.42969	42.17528	306
+	2	Sosnovyy Bor	2826	59.8996	29.08574	484
+	2	Nový Bor	741	50.75761	14.55555	405
+	2	Czarny Bór	2582	50.77083	16.1305	368
+	2	Serebryanyy Bor	2851	56.67076	124.83754	363
+	2	Lipin Bor	2790	60.263	37.9785	358
+	2	Zelënyy Bor	2838	53.62178	91.61528	342
+	2	Sasnovy Bor	457	52.5194	29.5988	340
+	2	Tugolesskiy Bor	2788	55.55051	39.82422	335
+	2	Biały Bór	2585	53.8967	16.83543	335
+bor i nigde	1	Bor	3475	37.89056	34.55889	451
+bor i nizjegorod oblast	1	Bor	2810	56.35944	44.07304	478
+bor i smaland	1	Bor	2933	57.11667	14.16667	310
+bor lez org	1	Bort-les-Orgues	1015	45.3998	2.49579	357
+bor oendoer	0	Bor-Öndör	2126	46.26712	109.43825	395
+bor ondor	0	Bor-Öndör	2126	46.26712	109.43825	395
+bor said	1	Port Said	934	31.26531	32.3019	589
+bor sayit	1	Port Said	934	31.26531	32.3019	589
+bor u tachova	1	Bor	740	49.71159	12.77516	368
+bor udzuur	0	Bor-Üdzüür	2117	45.8	92.28333	100
+bora	0	Bora	1377	23.65851	76.81116	400
+bora bassa	0	Bora Bassa	1463	44.04636	12.18066	305
+borabu	1	Borabue	3346	16.04179	103.11506	100
+borabue	0	Borabue	3346	16.04179	103.11506	100
+boraceia	0	Boracéia	373	-22.19306	-48.77889	367
+boradigah	0	Boradigah	176	38.93013	48.7092	377
+boradigjakh	1	Boradigah	176	38.93013	48.7092	377
+boradigyakh	1	Boradigah	176	38.93013	48.7092	377
+boradygia	1	Boradigah	176	38.93013	48.7092	377
+boradygiya	1	Boradigah	176	38.93013	48.7092	377
+boradygyakh	1	Boradigah	176	38.93013	48.7092	377
+boraj	0	Borāj	1375	26.45413	74.6103	394
+boraldaj	1	Burunday	1718	43.35567	76.85477	432
+boralday	1	Burunday	1718	43.35567	76.85477	432
+borama	0	Borama	3215	9.93611	43.18278	578
+boramo	1	Borama	3215	9.93611	43.18278	578
+boran	1	Boran-sur-Oise	1016	49.16715	2.35803	334
+boran sir oaz	1	Boran-sur-Oise	1016	49.16715	2.35803	334
+boran sjur uaz	1	Boran-sur-Oise	1016	49.16715	2.35803	334
+boran sur oise	0	Boran-sur-Oise	1016	49.16715	2.35803	334
+boranesti	0	Borănești	2768	44.66069	26.60505	331
+boras	0	Borås	2935	57.72101	12.9401	486
+	1	Bor	2810	56.35944	44.07304	478
+	1	Bor	2775	44.07488	22.09591	460
+	1	Bor	3246	6.20889	31.55861	443
+borascu	0	Borăscu	2766	44.7	23.28333	356
+boratac nueva	1	Barotac Nuevo	2547	10.89417	122.70444	407
+borate	1	Boron	3656	34.99942	-117.64978	335
+boratin	1	Boratyn	3604	50.70415	25.35522	100
+boratyn	0	Boratyn	3604	50.70415	25.35522	100
+boratyn cheskyy	1	Boratyn	3604	50.70415	25.35522	100
+borau	0	Borau	956	42.65858	-0.58846	192
+boraure	0	Boraure	3715	10.24752	-68.76966	433
+borauti	1	Borivtsi	3609	48.58529	25.63979	321
+borawar	0	Borāwar	1375	27.02366	74.67579	440
+borazdjan	1	Borāzjān	1440	29.2699	51.2188	504
+borazdzhan	1	Borāzjān	1440	29.2699	51.2188	504
+borazjan	0	Borāzjān	1440	29.2699	51.2188	504
+borazjun	1	Borāzjān	1440	29.2699	51.2188	504
+boraɣan	1	Naydenovka	3586	45.27088	34.44898	312
+borba	0	Borba	368	-4.39143	-59.58864	462
+	0	Borba	2673	38.80553	-7.45465	366
+	2	Telêmaco Borba	376	-24.32389	-50.61556	490
+borbera	2	Vignole Borbera	1467	44.70819	8.89026	330
+	2	Borghetto di Borbera	1467	44.72945	8.94346	294
+borbetomagus	1	Worms	749	49.63278	8.35916	491
+borboleta	1	Bady Bassitt	373	-20.91806	-49.44528	444
+borbollon	1	Juan Escutia (Borbollón)	2295	21.16741	-104.86698	301
+borbon	0	Borbon	2550	10.838	124.0297	367
+	0	Borbon	2561	8.48417	125.89306	333
+	0	Borbón	874	1.08814	-78.98954	100
+borbona	0	Borbona	1469	42.50939	13.13206	273
+borborema	0	Borborema	373	-21.61972	-49.07361	415
+	0	Borborema	359	-6.80333	-35.58	363
+borbur	1	San Pablo de Borbur	642	5.65138	-74.06991	377
+borca	0	Borca	2755	47.18333	25.76667	382
+	0	Borča	2775	44.86969	20.45413	310
+	0	Borca	1462	46.43452	12.2223	280
+borca di cadore	1	Borca	1462	46.43452	12.2223	280
+borcea	0	Borcea	2769	44.33333	27.75	398
+	1	Borča	2775	44.86969	20.45413	310
+borcha	1	Borča	2775	44.86969	20.45413	310
+borchalo	1	Marneuli	1057	41.48758	44.79845	442
+borchdoerp	1	Burgdorf	754	52.44628	10.0064	449
+borchdorp	1	Burgdorf	754	52.44628	10.0064	449
+borchfort	1	Borgoforte	1466	45.05185	10.75018	302
+borchka	1	Borçka	3505	41.35792	41.66579	400
+borchtchiv	1	Borshchiv	3596	48.80319	26.03171	403
+borchtlombeek	0	Borchtlombeek	255	50.8479	4.13884	338
+borchunsuma	1	Maanĭt	2129	47.25	107.53333	100
+borck	1	Borek Wielkopolski	2584	51.91674	17.24133	340
+borcka	0	Borçka	3505	41.35792	41.66579	400
+borcomi	1	Borjomi	1054	41.84692	43.3971	405
+borcsa	1	Borča	2775	44.86969	20.45413	310
+borculo	0	Borculo	2411	52.11583	6.52222	402
+borcut	0	Borcut	2771	47.482	23.84071	301
+borcutului	2	Valea Borcutului	2756	47.37483	24.65293	312
+bord	1	Bords	1015	45.89697	-0.7952	309
+borda	1	Borba	2673	38.80553	-7.45465	366
+	2	Sauceda de La Borda	2289	22.83035	-102.50264	350
+	2	Miguel de La Borda	2485	9.15398	-80.30595	100
+borda da mata	0	Borda da Mata	378	-22.27417	-46.16528	424
+borda da matta	1	Borda da Mata	378	-22.27417	-46.16528	424
+bordalba	0	Bordalba	956	41.41667	-2.06667	201
+bordan	1	Bordano	1464	46.31528	13.10529	279
+bordano	0	Bordano	1464	46.31528	13.10529	279
+bordany	0	Bordány	1273	46.31843	19.92306	349
+bordeasca	1	Bordeasca Veche	2759	45.54447	27.3173	330
+bordeasca veche	0	Bordeasca Veche	2759	45.54447	27.3173	330
+bordeaux	0	Bordeaux	1015	44.84124	-0.58046	542
+	2	Artigues-près-Bordeaux	1015	44.85887	-0.49718	382
+	2	Carignan-de-Bordeaux	1015	44.8	-0.48333	353
+	2	Saint-Caprais-de-Bordeaux	1015	44.75056	-0.43635	344
+bordei verde	0	Bordei Verde	2752	45.08333	27.56667	348
+bordeiu verde	1	Bordei Verde	2752	45.08333	27.56667	348
+bordeiul verde	1	Bordei Verde	2752	45.08333	27.56667	348
+bordel	2	Petit Bordel	3706	13.28711	-61.24458	304
+bordele	1	Bordeaux	1015	44.84124	-0.58046	542
+bordelum	0	Bordelum	756	54.63333	8.93333	331
+borden town	1	Bordentown	3637	40.14622	-74.71183	359
+bordeni mari	1	Bordenii Mari	2772	45.08951	25.86964	322
+bordenii mari	0	Bordenii Mari	2772	45.08951	25.86964	322
+bordentaun	1	Bordentown	3637	40.14622	-74.71183	359
+bordenton	1	Bordentown	3637	40.14622	-74.71183	359
+bordentown	0	Bordentown	3637	40.14622	-74.71183	359
+bordeos	1	Bordeaux	1015	44.84124	-0.58046	542
+border city village	1	Fall River	3642	41.70149	-71.15505	497
+borders	2	Tsada - Tremithousa - Tala (Borders)	725	34.8343	32.45363	100
+bordertaun	1	Bordertown	152	-36.30768	140.77167	346
+bordertown	0	Bordertown	152	-36.30768	140.77167	346
+bordes	0	Bordes	1015	43.23572	-0.28233	332
+bordesholm	0	Bordesholm	756	54.17611	10.03146	389
+bordeskholm	1	Bordesholm	756	54.17611	10.03146	389
+bordesti	0	Bordeşti	2759	45.55	27.05	326
+bordesti de sus	1	Bordeşti	2759	45.55	27.05	326
+bordestii de sus	1	Bordeşti	2759	45.55	27.05	326
+bordeta	2	La Bordeta	964	41.369	2.137	397
+bordeu	1	Bordeaux	1015	44.84124	-0.58046	542
+bordeus	1	Bordeaux	1015	44.84124	-0.58046	542
+bordhoman	1	Barddhamān	1385	23.25572	87.85691	548
+bordi sleman	1	Al Bardīyah	1870	31.75601	25.0853	396
+bordighera	0	Bordighera	1465	43.78064	7.66451	396
+bordils	0	Bordils	964	42.04336	2.91088	316
+bording	1	Bording Kirkeby	770	56.16871	9.24384	333
+bording kirkeby	0	Bording Kirkeby	770	56.16871	9.24384	333
+bordings town	1	Bordentown	3637	40.14622	-74.71183	359
+bordj abou el hassen	1	Abou el Hassan	831	36.41657	1.19616	438
+bordj ain boucif	1	’Aïn Boucif	846	35.89123	3.1585	408
+bordj bou arerridj	1	Bordj Bou Arreridj	850	36.07389	4.76139	520
+bordj bou arreridj	0	Bordj Bou Arreridj	850	36.07389	4.76139	520
+bordj bou ficha	1	Bou Ficha	3420	36.30031	10.4548	400
+bordj de bou arfa	1	Bouarfa	1895	32.53379	-1.96209	450
+bordj el bahri	0	Bordj el Bahri	817	36.79068	3.24952	472
+bordj el kifan	1	Bordj el Kiffan	817	36.74871	3.19249	509
+bordj el kiffan	0	Bordj el Kiffan	817	36.74871	3.19249	509
+bordj ghdir	0	Bordj Ghdir	850	35.90111	4.89806	453
+bordj maajen	1	Borj Mejen Bel Abbès	3432	34.7501	8.51976	381
+bordj maajen bel abbes	1	Borj Mejen Bel Abbès	3432	34.7501	8.51976	381
+bordj madjene bel abbes	1	Borj Mejen Bel Abbès	3432	34.7501	8.51976	381
+bordj menaiel	0	Bordj Menaïel	813	36.74328	3.7173	465
+bordj rdir	1	Bordj Ghdir	850	35.90111	4.89806	453
+bordj redir	1	Bordj Ghdir	850	35.90111	4.89806	453
+bordj rhedir	1	Bordj Ghdir	850	35.90111	4.89806	453
+bordj zemoura	0	Bordj Zemoura	850	36.27462	4.85668	430
+bordjbouarreridj	1	Bordj Bou Arreridj	850	36.07389	4.76139	520
+bordjomi	1	Borjomi	1054	41.84692	43.3971	405
+bordman	1	Boardman	3627	41.02423	-80.66285	455
+	1	Boardman	3665	45.83986	-119.70058	353
+bordmen	1	Boardman	3665	45.83986	-119.70058	353
+bordo	1	Bordeaux	1015	44.84124	-0.58046	542
+	1	Nehe	638	48.4793	124.87016	503
+	2	El Bordo	654	2.11696	-76.98214	408
+	2	El Bordo	134	-24.66	-65.105	386
+bordo blanco	0	Bordo Blanco	2283	20.49615	-99.92833	343
+bordo blanko	1	Bordo Blanco	2283	20.49615	-99.92833	343
+bordo nuevo	2	Barrio Bordo Nuevo	2269	19.37917	-99.67333	324
+bordolano	0	Bordolano	1466	45.2917	9.98731	280
+bordon	0	Bordon	1038	51.11357	-0.86245	432
+	0	Bordón	956	40.6865	-0.32216	218
+bordotschan	1	Nehe	638	48.4793	124.87016	503
+bordovasca	1	Kiten	284	42.23424	27.7749	305
+bordox	1	Bordeaux	1015	44.84124	-0.58046	542
+bordozo	1	Bordeaux	1015	44.84124	-0.58046	542
+bords	0	Bords	1015	45.89697	-0.7952	309
+bordschomi	1	Borjomi	1054	41.84692	43.3971	405
+bordshomi	1	Borjomi	1054	41.84692	43.3971	405
+bordsk	1	Berdsk	2842	54.75352	83.09624	496
+bordusani	0	Borduşani	2768	44.48333	27.9	372
+bordusanii	1	Borduşani	2768	44.48333	27.9	372
+bordzh bu arreridzh	1	Bordj Bou Arreridj	850	36.07389	4.76139	520
+bordzha	1	Borgia	1456	38.82627	16.5077	362
+bordzjomi	1	Borjomi	1054	41.84692	43.3971	405
+bordzomi	1	Borjomi	1054	41.84692	43.3971	405
+bore	0	Bore	1463	44.71866	9.79207	253
+	1	Birsk	2800	55.42018	55.54212	461
+borebi	0	Borebi	373	-22.56944	-48.97111	344
+boreby	1	Borebi	373	-22.56944	-48.97111	344
+borec	1	Vostochny	2805	44.31494	44.19637	340
+boregardt	1	Privolzhskoye	2823	51.69194	46.72361	313
+borego	1	Borrego Springs	3656	33.25587	-116.37501	354

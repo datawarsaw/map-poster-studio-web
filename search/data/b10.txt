@@ -1,0 +1,1298 @@
+#9b12d0181f73
+alt fennern	1	Vändra	895	58.64806	25.03611	341
+alt fliessdorf	1	Stare Juchy	2578	53.92198	22.17367	326
+alt futok	1	Futog	2776	45.23874	19.71416	426
+alt gradiska	1	Stara Gradiška	1249	45.14861	17.24667	234
+alt habendorf	1	Stráž nad Nisou	741	50.79099	15.02683	339
+alt hohenschoenhausen	0	Alt-Hohenschönhausen	755	52.54608	13.5013	440
+alt hohenschonhausen	0	Alt-Hohenschönhausen	755	52.54608	13.5013	440
+alt jankowitz	1	Stari Jankovci	1237	45.26194	18.91444	305
+alt jankowzi	1	Stari Jankovci	1237	45.26194	18.91444	305
+alt jucha	1	Stare Juchy	2578	53.92198	22.17367	326
+alt kanischa	1	Kanjiža	2776	46.06667	20.05	401
+alt karbe	1	Stare Kurowo	2580	52.85669	15.67749	332
+alt keer	1	Zmajevo	2776	45.45408	19.6905	366
+alt kemnitz	1	Stara Kamienica	2582	50.91602	15.57286	310
+alt ker	1	Zmajevo	2776	45.45408	19.6905	366
+alt kolin	1	Starý Kolín	731	50.00977	15.29388	320
+alt kolziglow	1	Kołczygłowy	2581	54.23895	17.23154	309
+alt kornica	1	Stara Kornica	2572	52.18183	22.93752	274
+alt lehndorf	0	Alt - Lehndorf	754	52.26856	10.48035	282
+alt letz	1	Stari Lec	2776	45.28401	20.96433	313
+alt marl	1	Marl	751	51.65671	7.09038	496
+alt meteln	0	Alt Meteln	750	53.74709	11.34056	308
+alt paka	1	Stará Paka	730	50.51032	15.49444	331
+alt palanka	1	Bačka Palanka	2776	45.24966	19.39664	447
+alt pasua	1	Stara Pazova	2776	44.985	20.16083	421
+alt paulisch	1	Păuliş	2746	46.11667	21.58333	361
+alt pazua	1	Stara Pazova	2776	44.985	20.16083	421
+alt phaleron	1	Palaió Fáliro	1130	37.92812	23.70105	481
+alt pilsenetz	1	Starý Plzenec	740	49.69768	13.4735	373
+alt podeizig	1	Podelzig	753	52.47175	14.53465	301
+alt prerow	1	Přerov nad Labem	731	50.16027	14.82502	303
+alt sanitz	0	Alt-Sanitz	750	53.81363	13.58786	377
+alt sboischtscha	1	Stari Zboyishcha	3590	49.88132	24.05011	355
+alt sboiska	1	Stari Zboyishcha	3590	49.88132	24.05011	355
+alt schowe	1	Ravno Selo	2776	45.44967	19.62097	355
+alt schwaneburg	1	Gulbene	1866	57.17767	26.75291	383
+alt sivac	1	Sivac	2776	45.70446	19.38267	384
+alt siwatz	1	Sivac	2776	45.70446	19.38267	384
+alt straschnitz	1	Staré Strašnice	737	50.07649	14.51037	458
+alt tabor	1	Sezimovo Ústí	736	49.38519	14.6848	387
+alt tann mulhausen	1	Vieux-Thann	1018	47.804	7.12067	349
+alt thann	1	Vieux-Thann	1018	47.804	7.12067	349
+alt treptow	0	Alt-Treptow	755	52.48863	13.4586	382
+alt tucheband	0	Alt Tucheband	753	52.53732	14.51225	301
+alt tukheband	1	Alt Tucheband	753	52.53732	14.51225	301
+alt uppsala	1	Gamla Uppsala	2931	59.89817	17.63386	395
+alt wallmoden	0	Alt Wallmoden	754	52.01933	10.30294	304
+alt wallmoden wallmoden	1	Alt Wallmoden	754	52.01933	10.30294	304
+alt werbass	1	Vrbas	2776	45.57139	19.64083	441
+alt wiedikon	1	Zürich (Kreis 3) / Alt-Wiedikon	543	47.36201	8.51497	387
+alt zboiska	1	Stari Zboyishcha	3590	49.88132	24.05011	355
+alta	0	Alta	2419	69.96887	23.27165	418
+	0	Älta	2944	59.26667	18.18333	397
+	0	Alta	3648	42.67359	-95.29055	328
+	2	Chincha Alta	2512	-13.40985	-76.13235	518
+	2	Punta Alta	114	-38.8805	-62.07503	481
+	2	Cruz Alta	380	-28.64397	-53.60633	477
+	2	Vargem Alta	379	-20.67139	-41.00694	429
+	2	Milpa Alta	2280	19.19251	-99.02317	426
+	2	Vega Alta	2612	18.41217	-66.33128	408
+	2	Cachoeira Alta	381	-18.76333	-50.94167	406
+	2	Terra Alta	363	-1.04111	-47.9075	402
+	2	Ronda Alta	380	-27.76667	-52.80194	399
+	2	Breña Alta	952	28.65	-17.78333	385
+	2	Cruz Alta	128	-33.00796	-61.8083	384
+	2	Santa María la Alta	2272	18.59982	-97.65809	382
+	2	Villa Alta	2282	19.29263	-98.4011	378
+	2	Cordilheira Alta	374	-26.98444	-52.60333	368
+	2	Ponte Alta	374	-27.48417	-50.38028	365
+	2	Toa Alta	2642	18.38828	-66.24822	365
+	2	Loma Alta	2269	19.69095	-99.44881	364
+	2	Buttigliera Alta	1467	45.06836	7.43254	354
+	2	Serra Alta	374	-26.72917	-53.04222	352
+	2	Torvaianica Alta	1469	41.63162	12.49765	343
+	2	Civitanova Alta	1472	43.31619	13.67978	342
+	2	Tallaboa Alta	2663	18.05107	-66.70017	335
+	2	Pietra Alta	1467	45.11531	7.70564	326
+	2	Fonte Umano-San Martino Alta	1471	42.52084	14.1076	324
+	2	Piedimonte San Germano Alta	1469	41.50446	13.74909	324
+	2	Terra Alta	3640	39.44565	-79.54644	318
+	2	San Ildefonso Villa Alta	2275	17.33848	-96.15286	312
+	2	Loma Alta	2272	19.79716	-98.02712	309
+	2	Vega Alta	687	22.54978	-79.81898	303
+	2	Loma Alta	1231	15.39818	-88.56251	303
+	2	Pertica Alta	1466	45.74239	10.34417	279
+	2	Oltressenda Alta	1466	45.91519	9.94486	231
+	2	Gerola Alta	1466	46.06003	9.55025	221
+	2	Briga Alta	1467	44.08273	7.74944	186
+	2	Loma Alta	2267	22.88418	-99.02605	100
+	2	Buena Vista Alta	2494	-9.43228	-78.20654	100
+alta do bom jesus	2	Ponte Alta do Bom Jesus	361	-12.09083	-46.47917	363
+alta do norte	2	Ponte Alta do Norte	374	-27.15833	-50.46444	351
+alta do tocantins	2	Ponte Alta do Tocantins	361	-10.74389	-47.53611	389
+alta floresta	0	Alta Floresta	382	-9.87556	-56.08611	100
+alta floresta doeste	0	Alta Floresta d'Oeste	384	-11.96806	-61.95417	433	11.97° S 61.95° W
+	0	Alta Floresta d'Oeste	384	-11.92908	-61.99372	100	11.93° S 61.99° W
+alta gracia	0	Alta Gracia	128	-31.64978	-64.42972	461
+alta gracija	1	Alta Gracia	128	-31.64978	-64.42972	461
+alta grasija	1	Alta Gracia	128	-31.64978	-64.42972	461
+alta habana	0	Alta Habana	684	23.06302	-82.39542	360
+alta huerta	2	San Isidro Alta Huerta	2294	19.72472	-100.63889	325
+alta italia	0	Alta Italia	127	-35.33442	-64.11714	317
+alta loma	1	Santa Fe	3618	29.37801	-95.10576	412
+alta mir	1	Planaltina	381	-15.45278	-47.61417	505
+alta sierra	0	Alta Sierra	3656	35.73126	-118.5539	385	Kern County
+	0	Alta Sierra	3656	39.14156	-121.05384	384	Nevada County
+alta taxhimay	2	Loma Alta Taxhimay	2269	19.84222	-99.40806	325
+alta vald	1	Alta	2419	69.96887	23.27165	418
+alta vista	0	Alta Vista	469	45.38639	-75.65806	409
+	1	Altavista	3619	37.11181	-79.28558	354
+altable	0	Altable	959	42.60276	-3.07719	185
+altach	0	Altach	150	47.35438	9.65207	386
+altachas	1	Altach	150	47.35438	9.65207	386
+altadena	0	Altadena	3656	34.18973	-118.13118	463
+altadina	1	Altadena	3656	34.18973	-118.13118	463
+altadore	0	Altadore	468	51.01651	-114.10323	356
+altafulla	0	Altafulla	964	41.14286	1.37269	360
+altagracia	0	Altagracia	2397	11.56615	-85.5784	344
+	1	Los Puertos de Altagracia	3726	10.71492	-71.52168	501
+	2	Villa Altagracia	783	18.67297	-70.17095	460
+altagracia de orituco	0	Altagracia de Orituco	3714	9.86005	-66.38139	483
+altaha inferior	1	Niederalteich	747	48.76564	13.02412	328
+altahnum	1	Ahtanum	3663	46.55957	-120.62201	356
+altai	0	Altai	2121	46.37222	96.25833	425
+	1	Jinshanlu	611	47.8505	88.13286	528
+	1	Chihertey	2118	48.30272	89.51557	100
+	1	Bor-Üdzüür	2117	45.8	92.28333	100
+altai sharasume	1	Jinshanlu	611	47.8505	88.13286	528
+altair	0	Altair	373	-20.52361	-49.05889	354
+altaisk	1	Altayskoye	2839	51.95156	85.33686	414
+altaiskoe	1	Altayskoye	2839	51.95156	85.33686	414
+altaj	1	Jinshanlu	611	47.8505	88.13286	528
+	1	Altay	1707	49.73626	84.25416	465
+	1	Altai	2121	46.37222	96.25833	425
+	1	Altayskiy	1707	50.24593	82.36252	343
+	1	Chihertey	2118	48.30272	89.51557	100
+altajskaja	1	Jinshanlu	611	47.8505	88.13286	528
+altajskij	1	Altayskoye	2839	51.95156	85.33686	414
+	1	Altayskiy	1707	50.24593	82.36252	343
+altajskoe	1	Altayskoye	2839	51.95156	85.33686	414
+altakh	1	Altach	150	47.35438	9.65207	386
+altamir	2	Ām Ālṭamīr	1417	31.25026	48.55545	370
+altamira	0	Altamira	363	-3.20333	-52.20639	514
+	0	Altamira	2267	22.39309	-97.93857	477
+	0	Altamira	788	19.6773	-70.84428	366
+	0	Altamira	649	2.06278	-75.78722	333
+	0	Altamira	2289	23.38213	-102.98596	319
+	0	Altamira	3712	8.82359	-70.50244	100
+	1	Planaltina	381	-15.45278	-47.61417	505
+	2	Nuevo Cereso Regional de Altamira	2267	22.46056	-98.00833	307
+altamira de nuevo sinaparo	1	Altamira de Zináparo	2284	18.58121	-90.25554	302
+altamira de sinaparo	1	Altamira de Zináparo	2284	18.58121	-90.25554	302
+altamira de zinaparo	0	Altamira de Zináparo	2284	18.58121	-90.25554	302
+altamira do maranhao	0	Altamira do Maranhão	362	-4.16638	-45.46515	381
+altamira do parana	0	Altamira do Paraná	376	-24.7975	-52.71306	356
+altamira vald	1	Altamira	363	-3.20333	-52.20639	514
+altamirano	0	Altamirano	2274	16.73369	-92.03882	396
+	0	Altamirano	2274	16.88333	-92.15	382	Ocosingo
+	1	Manlio Fabio Altamirano	2271	19.09425	-96.33351	372
+	1	San Miguel Almoloyán	2269	19.35647	-99.79993	350
+	2	Ciudad Altamirano	2270	18.35662	-100.66966	440
+	2	Ignacio Manuel Altamirano	2272	19.36722	-98.58306	315
+	2	Manlio Fabio Altamirano	2271	20.74787	-97.32142	307	Cazones de Herrera
+	2	Mixtla de Altamirano	2271	18.59591	-96.99293	266
+altammerthal	1	Ammerthal	747	49.44123	11.76181	331
+altamont	0	Altamont	3665	42.20681	-121.73722	428
+	0	Altamont	3633	39.06199	-88.74811	337
+	0	Altamont	3645	42.70063	-74.03374	324
+	0	Altamont	3623	37.19034	-95.29719	302
+	0	Altamont	3629	35.42952	-85.72303	302
+	0	Altamont	467	49.34078	-123.20253	273
+altamont springs	1	Altamonte Springs	3621	28.66111	-81.36562	464
+altamonte spgs	1	Altamonte Springs	3621	28.66111	-81.36562	464
+altamonte springs	0	Altamonte Springs	3621	28.66111	-81.36562	464
+altamura	0	Altamura	1460	40.82664	16.54952	485
+altan	0	Altan	2119	48.11667	95.71667	100
+altan bulak	1	Altanbulag	2135	50.31556	106.49861	271
+altan de pali	1	Althen-des-Paluds	1026	44.00405	4.95861	333
+altan de palju	1	Althen-des-Paluds	1026	44.00405	4.95861	333
+altan de paljud	1	Althen-des-Paluds	1026	44.00405	4.95861	333
+altan emel	1	Alatan'molezhen	636	48.66426	116.81122	100
+altan ovoo	0	Altan-Ovoo	2122	47.44742	101.75503	100
+altan teeli	1	Altanteel	2117	47.11044	92.84374	100
+altan teeli somon	1	Altanteel	2117	47.11044	92.84374	100
+altan teeli suma	1	Altanteel	2117	47.11044	92.84374	100
+altan teeli sumu	1	Altanteel	2117	47.11044	92.84374	100
+altan tel	1	Altanteel	2117	47.11044	92.84374	100
+altan teli	1	Altanteel	2117	47.11044	92.84374	100
+altan teli sume	1	Altanteel	2117	47.11044	92.84374	100
+altana	0	Alțâna	2758	45.93333	24.46667	304
+altanbulag	0	Altanbulag	2135	50.31556	106.49861	271
+	0	Altanbulag	2119	49.30688	96.34237	100
+	0	Altanbulag	2129	47.7	106.4	100
+altaneira	0	Altaneira	365	-7.00167	-39.74056	383
+altanshiree	1	Chandmanĭ	2127	45.53333	110.46667	100
+altanteel	0	Altanteel	2117	47.11044	92.84374	100
+altantsogts	1	Tsagaantüngi	2118	49.05	90.45	100
+altar	0	Altar	2287	30.71627	-111.83804	390
+altarad	1	Arad	2746	46.18333	21.31667	523
+altare	0	Altare	1465	44.33566	8.33411	332
+altarejos	0	Altarejos	951	39.91258	-2.35692	254
+	2	Fresneda de Altarejos	951	39.92577	-2.31498	198
+	2	Mota de Altarejos	951	39.88201	-2.30958	183
+altaripa	1	Anterivo	1468	46.2781	11.36665	237
+altas	2	Aldeias Altas	362	-4.62778	-43.47056	437
+	2	Santa Lucía Milpas Altas	1149	14.57655	-90.67632	409
+	2	Magdalena Milpas Altas	1149	14.54801	-90.67477	407
+	2	San Bartolomé Milpas Altas	1149	14.6069	-90.67807	380
+	2	Catas Altas	378	-20.07472	-43.4075	374
+	2	Coatecas Altas	2275	16.53817	-96.66786	346
+	2	Pedras Altas	380	-31.71667	-53.58778	332
+	2	Salas Altas	956	42.11407	0.06821	256
+	2	Casas Altas	949	40.03333	-1.26667	223
+altas da noruega	2	Catas Altas da Noruega	378	-20.69	-43.4975	349
+altas torres	2	Madrigal de las Altas Torres	959	41.08968	-4.99863	326
+altata	0	Altata	2291	24.63246	-107.92968	330
+altaussee	0	Altaussee	145	47.63844	13.76278	252
+altausze	1	Altaussee	145	47.63844	13.76278	252
+altauszee	1	Altaussee	145	47.63844	13.76278	252
+altava	1	Ouled Mimoun	822	34.90472	-1.03394	440
+altavas	0	Altavas	2547	11.538	122.487	344
+altavilla	1	Altavilla Silentina	1461	40.53012	15.13153	315
+altavilla irpina	0	Altavilla Irpina	1461	41.00619	14.78093	352
+altavilla milicia	0	Altavilla Milicia	1458	38.038	13.54947	371
+altavilla monferrato	0	Altavilla Monferrato	1467	44.99355	8.37594	245
+altavilla silentina	0	Altavilla Silentina	1461	40.53012	15.13153	315
+altavilla vicentina	0	Altavilla Vicentina	1462	45.51329	11.46877	401
+altavista	0	Altavista	3619	37.11181	-79.28558	354
+	2	Lomas de Altavista	2269	19.36139	-98.94472	376
+altay	0	Altay	1707	49.73626	84.25416	465
+	0	Altay	2119	49.70317	96.3592	100
+	1	Jinshanlu	611	47.8505	88.13286	528
+	1	Altai	2121	46.37222	96.25833	425
+	1	Altayskiy	1707	50.24593	82.36252	343
+	1	Chihertey	2118	48.30272	89.51557	100
+	1	Bor-Üdzüür	2117	45.8	92.28333	100
+	1	Bayan-Ovoo	2121	44.61667	94.91667	100
+altay somon	1	Bor-Üdzüür	2117	45.8	92.28333	100
+altay suma	1	Bor-Üdzüür	2117	45.8	92.28333	100
+altay sumu	1	Bor-Üdzüür	2117	45.8	92.28333	100
+altaysk	2	Gorno-Altaysk	2847	51.96056	85.91892	480
+altayskiy	0	Altayskiy	1707	50.24593	82.36252	343
+	1	Altayskoye	2839	51.95156	85.33686	414
+altayskoye	0	Altayskoye	2839	51.95156	85.33686	414
+altaytuana	1	Tatvan	3498	38.49221	42.28269	486
+altbach	0	Altbach	748	48.72268	9.38078	381
+altbakh	1	Altbach	748	48.72268	9.38078	381
+altbax	1	Altbach	748	48.72268	9.38078	381
+altbeschenowa	1	Dudeştii Vechi	2767	46.05	20.48333	376
+altdala	1	Hurbanovo	3179	47.86984	18.19233	387
+altdamm	1	Dąbie	2585	53.40027	14.67644	382
+altdebern	1	Altdöbern	753	51.65	14.03333	349
+altdjobern	1	Altdöbern	753	51.65	14.03333	349
+altdobern	0	Altdöbern	753	51.65	14.03333	349
+altdoebern	1	Altdöbern	753	51.65	14.03333	349
+altdorf	0	Altdorf	747	48.15374	12.18419	406
+	0	Altdorf	560	46.88042	8.64441	397
+	0	Altdorf	748	48.63112	8.99626	365	48.63° N 9.00° E
+	0	Altdorf	748	48.59421	9.27165	315	48.59° N 9.27° E
+	1	Altdorf bei Nürnberg	747	49.3856	11.3573	419
+	1	Altorf	1018	48.52166	7.52787	307
+altdorf bei nuernberg	0	Altdorf bei Nürnberg	747	49.3856	11.3573	419
+altdorf bei nurnberg	0	Altdorf bei Nürnberg	747	49.3856	11.3573	419
+altdorf i sveits	1	Altdorf	560	46.88042	8.64441	397
+altdorf ur	1	Altdorf	560	46.88042	8.64441	397
+altdorfas	1	Altdorf	560	46.88042	8.64441	397
+altdyobern	1	Altdöbern	753	51.65	14.03333	349
+alte ceccato	2	Montecchio Maggiore-Alte Ceccato	1462	45.50369	11.412	432
+alte fakt delele	1	Ndelele	600	4.04065	14.92501	370
+alte siedlung fale	1	Fale old settlement	3396	-9.38516	-171.24675	211
+altea	0	Altea	949	38.59878	-0.05151	438
+altedo	0	Altedo	1463	44.67057	11.49019	366
+altefaehr	0	Altefähr	750	54.32994	13.12643	312
+altefahr	0	Altefähr	750	54.32994	13.12643	312
+altefer	1	Altefähr	750	54.32994	13.12643	312
+alteglofsgajm	1	Alteglofsheim	747	48.91667	12.2	350
+alteglofshaym	1	Alteglofsheim	747	48.91667	12.2	350
+alteglofsheim	0	Alteglofsheim	747	48.91667	12.2	350
+alteglofskhajm	1	Alteglofsheim	747	48.91667	12.2	350
+altegnenberg	1	Althegnenberg	747	48.23333	11.06667	327
+altehna	1	Altena	751	51.29472	7.67337	432
+altehnkirkhen	1	Altenkirchen	749	50.68594	7.64176	381	50.69° N 7.64° E
+altehtting	1	Altötting	747	48.22533	12.67665	411
+altemburgo	1	Altenburg	744	50.98763	12.43684	459
+alten buseck	0	Alten Buseck	746	50.62218	8.75322	361
+altena	0	Altena	751	51.29472	7.67337	432
+altenahr	0	Altenahr	749	50.51694	6.99206	323
+altenar	1	Altenahr	749	50.51694	6.99206	323
+altenaras	1	Altenahr	749	50.51694	6.99206	323
+altenau	0	Altenau	754	51.80113	10.44148	331
+altenbeken	0	Altenbeken	751	51.76455	8.94201	371
+altenberg	0	Altenberg	745	50.76556	13.75334	371
+	0	Altenberg	143	48.33822	16.23144	272
+	1	Altenberg bei Linz	148	48.37284	14.35029	305
+altenberg bei linz	0	Altenberg bei Linz	148	48.37284	14.35029	305
+altenberg linc	1	Altenberg bei Linz	148	48.37284	14.35029	305
+altenberge	0	Altenberge	751	52.05	7.46667	399
+altenbourg	1	Altenburg	744	50.98763	12.43684	459
+altenbreitungen	1	Breitungen	744	50.76355	10.32724	364
+altenbruch	0	Altenbruch	754	53.82303	8.77149	312
+altenbuch	0	Altenbuch	747	49.82861	9.40139	312
+altenbueren	0	Altenbüren	751	51.38634	8.50584	312
+altenbukh	1	Altenbuch	747	49.82861	9.40139	312
+altenburen	0	Altenbüren	751	51.38634	8.50584	312
+altenburg	0	Altenburg	744	50.98763	12.43684	459
+	0	Altenburg	143	48.64765	15.59295	268
+	1	Mosonmagyaróvár	1287	47.86789	17.26994	448
+	2	Bad Deutsch-Altenburg	143	48.13425	16.90624	329
+altenburgas	1	Altenburg	744	50.98763	12.43684	459
+altenburgo	1	Altenburg	744	50.98763	12.43684	459
+altenburgum in misnia	1	Altenburg	744	50.98763	12.43684	459
+altendiez	0	Altendiez	749	50.36667	7.98333	337
+altendorf	0	Altendorf	550	47.18994	8.83823	372
+	0	Altendorf	747	50.08424	11.16786	331
+	0	Altendorf	143	47.65	16.01667	234
+	1	Stará Ves nad Ondřejnicí	742	49.72775	18.1885	348
+	1	Spišská Stará Ves	3174	49.38297	20.35959	334
+altenfeld	0	Altenfeld	744	50.56468	10.96195	305
+altenfelden	0	Altenfelden	148	48.48555	13.9698	309
+altenglan	0	Altenglan	749	49.55	7.46667	349
+altengottern	0	Altengottern	744	51.16395	10.58093	306
+altengshtett	1	Althengstett	748	48.72325	8.79434	391
+altengstett	1	Althengstett	748	48.72325	8.79434	391
+altenhagen	1	Altenhagen Eins	754	52.17083	9.51553	306
+altenhagen eins	0	Altenhagen Eins	754	52.17083	9.51553	306
+altenhagen i	1	Altenhagen Eins	754	52.17083	9.51553	306
+altenhagen springe	1	Altenhagen Eins	754	52.17083	9.51553	306
+altenheim	0	Altenheim	748	48.46532	7.81765	362
+altenholz	0	Altenholz	756	54.39793	10.1279	399
+altenkholc	1	Altenholz	756	54.39793	10.1279	399
+altenkirchen	0	Altenkirchen	749	50.68594	7.64176	381	50.69° N 7.64° E
+	0	Altenkirchen	749	49.44313	7.32084	315	49.44° N 7.32° E
+	0	Altenkirchen	750	54.63624	13.34332	306
+altenkirkhen	1	Altenkirchen	749	50.68594	7.64176	381	50.69° N 7.64° E
+	1	Altenkirchen	749	49.44313	7.32084	315	49.44° N 7.32° E
+altenkrempe	0	Altenkrempe	756	54.13234	10.82236	306
+altenkunshtadt	1	Altenkunstadt	747	50.12504	11.2503	375
+altenkunshtat	1	Altenkunstadt	747	50.12504	11.2503	375
+altenkunstadt	0	Altenkunstadt	747	50.12504	11.2503	375
+altenmarkt	0	Altenmarkt	747	47.7796	12.1356	363
+	1	Altenmarkt im Pongau	144	47.38333	13.41667	367
+	1	Altenmarkt bei Sankt Gallen	145	47.72327	14.64838	287
+	1	Altenmarkt bei Fürstenfeld	145	47.06638	16.04785	279
+	1	Altenmarkt an der Triesting	143	48.01553	15.99661	276
+altenmarkt an der triesting	0	Altenmarkt an der Triesting	143	48.01553	15.99661	276
+altenmarkt baj sankt gallen	1	Altenmarkt bei Sankt Gallen	145	47.72327	14.64838	287
+altenmarkt bei fuerstenfeld	0	Altenmarkt bei Fürstenfeld	145	47.06638	16.04785	279
+altenmarkt bei furstenfeld	0	Altenmarkt bei Fürstenfeld	145	47.06638	16.04785	279
+altenmarkt bei sankt gallen	0	Altenmarkt bei Sankt Gallen	145	47.72327	14.64838	287
+altenmarkt im pongau	0	Altenmarkt im Pongau	144	47.38333	13.41667	367
+altenmarkt pongau	1	Altenmarkt im Pongau	144	47.38333	13.41667	367
+altenmarkt sankt gallen	1	Altenmarkt bei Sankt Gallen	145	47.72327	14.64838	287
+altenmedingen	0	Altenmedingen	754	53.1305	10.60163	320
+altenminster	1	Altenmünster	747	48.46495	10.59065	359
+altenmjunster	1	Altenmünster	747	48.46495	10.59065	359
+altenmuenster	1	Altenmünster	747	48.46495	10.59065	359
+altenmunster	0	Altenmünster	747	48.46495	10.59065	359
+altenmyunster	1	Altenmünster	747	48.46495	10.59065	359
+altenoa	1	Altena	751	51.29472	7.67337	432
+altenpleen	0	Altenpleen	750	54.35456	12.9564	301
+altenrhein	1	Thal	541	47.46677	9.56643	381
+altenriet	0	Altenriet	748	48.5914	9.22186	326
+altenrit	1	Altenriet	748	48.5914	9.22186	326
+altenrode	1	Gniechowice	2582	50.98804	16.83363	330
+altenshtadt	1	Altenstadt	747	48.1603	10.11437	368	Swabia
+altenshtadt an der valdnaab	1	Altenstadt an der Waldnaab	747	49.71592	12.1598	367
+altenshtadt na valdnabe	1	Altenstadt an der Waldnaab	747	49.71592	12.1598	367
+altenshtajg	1	Altensteig	748	48.58649	8.60395	405
+altenshtat	1	Altenstadt	747	48.1603	10.11437	368	Swabia
+altenshtat na valdnabu	1	Altenstadt an der Waldnaab	747	49.71592	12.1598	367
+altenstadt	0	Altenstadt	746	50.28747	8.94373	410
+	0	Altenstadt	747	48.1603	10.11437	368	Swabia
+	0	Altenstadt	747	47.82359	10.87475	352	Upper Bavaria
+	1	Altenstadt an der Waldnaab	747	49.71592	12.1598	367
+altenstadt an der waldnaab	0	Altenstadt an der Waldnaab	747	49.71592	12.1598	367
+altenstajg	1	Altensteig	748	48.58649	8.60395	405
+altenstayg	1	Altensteig	748	48.58649	8.60395	405
+altensteig	0	Altensteig	748	48.58649	8.60395	405
+altentan	1	Altenthann	747	49.1	12.3	321
+altentann	1	Altenthann	747	49.1	12.3	321
+altenthann	0	Altenthann	747	49.1	12.3	321
+altentreptov	1	Altentreptow	750	53.69269	13.25605	381
+altentreptova	1	Altentreptow	750	53.69269	13.25605	381
+altentreptow	0	Altentreptow	750	53.69269	13.25605	381
+altepec	1	San Juan Atepec	2275	17.42742	-96.53936	317
+altepeksi	1	Altepexi	2272	18.37035	-97.29966	426
+altepetl aguascalientes	1	Aguascalientes	2298	21.88262	-102.2843	586
+altepetl altamirano	1	Ciudad Altamirano	2270	18.35662	-100.66966	440
+altepetl belice	1	Belize City	465	17.49952	-88.19756	481
+altepetl carmen	1	Ciudad del Carmen	2284	18.64592	-91.82991	528
+altepetl carson	1	Carson City	3660	39.1638	-119.7674	477
+altepetl chihuahuah	1	Chihuahua	2290	28.63528	-106.08889	597
+altepetl dawson	1	Dawson City	479	64.06013	-139.43328	314
+altepetl guzman	1	Ciudad Guzmán	2288	19.70413	-103.46383	505
+altepetl in cabo	1	Cape Town	3842	-33.92584	18.42322	668
+altepetl juarez	1	Ciudad Juárez	2290	31.72024	-106.46084	618
+altepetl obregon	1	Ciudad Obregón	2287	27.48642	-109.94079	552
+altepetl quebec	1	Québec	470	46.81228	-71.21454	573
+altepetl san luis potosi	1	San Luis Potosí	2268	22.15234	-100.97135	586
+altepetl san marino	1	San Marino	3188	43.93667	12.44639	395
+altepetl victoria	1	Ciudad Victoria	2267	23.74061	-99.14364	552
+altepetl zacatecah	1	Zacatecas	2289	22.76843	-102.58141	511
+altepexi	0	Altepexi	2272	18.37035	-97.29966	426
+alter	1	Aalter	255	51.09017	3.44693	427
+alter do chao	0	Alter do Chão	363	-2.50361	-54.9525	383
+	0	Alter do Chão	2679	39.19741	-7.65893	342
+alterosa	0	Alterosa	378	-21.24917	-46.14306	414
+alterswil	0	Alterswil	555	46.79587	7.25877	327
+alterswil fr	1	Alterswil	555	46.79587	7.25877	327
+altes hochschulviertel	0	Altes Hochschulviertel	754	52.27358	10.52747	335
+altes lager	0	Altes Lager	748	48.41755	9.53606	415
+altet	2	El Altet	949	38.27299	-0.5397	373
+alteting	1	Altötting	747	48.22533	12.67665	411
+altetting	1	Altötting	747	48.22533	12.67665	411
+alteveer	0	Alteveer	2414	53.05083	6.99444	307
+altever	1	Alteveer	2414	53.05083	6.99444	307
+altewiek	0	Altewiek	754	52.262	10.53011	298
+altfelde	1	Stare Pole	2581	54.05667	19.20874	327
+altfraungofen	1	Altfraunhofen	747	48.45	12.16667	332
+altfraunhofen	0	Altfraunhofen	747	48.45	12.16667	332
+altfraunkhofen	1	Altfraunhofen	747	48.45	12.16667	332
+altfuttak	1	Futog	2776	45.23874	19.71416	426
+altglienicke	0	Altglienicke	755	52.41116	13.5355	417
+altglinike	1	Altglienicke	755	52.41116	13.5355	417
+altgofen	1	Althofen	147	46.87298	14.47449	357
+althegnenberg	0	Althegnenberg	747	48.23333	11.06667	327
+altheide	1	Polanica-Zdrój	2582	50.40373	16.51271	384
+altheide bad	1	Polanica-Zdrój	2582	50.40373	16.51271	384
+altheim	0	Altheim	148	48.25154	13.23406	365
+althen	1	Althen-des-Paluds	1026	44.00405	4.95861	333
+althen des paluds	0	Althen-des-Paluds	1026	44.00405	4.95861	333
+althen les paluds	1	Althen-des-Paluds	1026	44.00405	4.95861	333
+althengstett	0	Althengstett	748	48.72325	8.79434	391
+althofen	0	Althofen	147	46.87298	14.47449	357
+althorne	0	Althorne	1038	51.65722	0.76085	302
+althutte	0	Althütte	748	48.91565	9.56984	363
+althutten	1	Stará Huť	731	49.78225	14.19735	307
+alti	2	Evka-Altı	3454	38.50332	27.08886	306
+altiagac	1	Altiaghaj	205	40.85785	48.9354	323
+altiagach	1	Altiaghaj	205	40.85785	48.9354	323
+altiagak	1	Altiaghaj	205	40.85785	48.9354	323
+altiaghaj	0	Altiaghaj	205	40.85785	48.9354	323
+altiankats	1	Altiaghaj	205	40.85785	48.9354	323
+altidona	0	Altidona	1472	43.10787	13.79617	255
+	2	Marina di Altidona	1472	43.10602	13.83454	334
+altilia	0	Altilia	1456	39.13049	16.25269	243
+altin emel	1	Altynemel	1714	44.33574	78.44751	302
+altina	1	Alțâna	2758	45.93333	24.46667	304
+altinbasak	1	Harran	3486	36.86	39.03139	414
+altinekin	0	Altınekin	3458	38.30778	32.86861	412
+altinemel	1	Altynemel	1714	44.33574	78.44751	302
+altinhisar	1	Altunhisar	3475	37.99159	34.37334	356
+altinho	0	Altinho	360	-8.48972	-36.05944	433
+altini	1	Toptepe	3497	39.584	41.2951	307
+altinkaya	0	Altınkaya	3472	38.61742	33.78114	310
+altinkum	0	Altınkum	3477	37.35765	27.28786	374
+	0	Altınkum	3459	38.26374	41.0625	330
+altino	0	Altino	1471	42.09954	14.33267	267
+altinoezue	0	Altınözü	3466	36.11554	36.24827	369
+altinoluk	0	Altınoluk	3479	39.57944	26.73722	414
+altinopolis	0	Altinópolis	373	-21.02556	-47.37389	423
+altinordu	0	Altınordu	3511	40.98404	37.87348	100
+altinova	0	Altınova	3479	39.2173	26.79008	423
+	0	Altınova	3516	40.69495	29.50986	359
+	1	Gömeç	3479	39.39016	26.84127	364
+altinozu	0	Altınözü	3466	36.11554	36.24827	369
+altinsehir	0	Altınşehir	3455	37.74121	38.22897	442
+altinsu	0	Altınsu	3449	37.32166	44.55212	370
+altintas	0	Altıntaş	3477	37.61931	28.30916	311
+	0	Altıntaş	3480	39.05972	30.10917	100
+	1	Araban	3468	37.42667	37.689	405
+altintaskoyu	1	Altıntaş	3477	37.61931	28.30916	311
+altinuezuem	0	Altınüzüm	3468	36.9345	36.5695	338
+altinuzum	0	Altınüzüm	3468	36.9345	36.5695	338
+altinyaka	0	Altınyaka	3450	36.55861	30.34833	237
+altinyayla	0	Altınyayla	3456	39.27249	36.75098	375
+	0	Altınyayla	3473	36.99722	29.54579	362
+altishofen	0	Altishofen	548	47.19916	7.96964	314
+altissimo	0	Altissimo	1462	45.61429	11.25189	255
+altivole	0	Altivole	1462	45.7537	11.9562	314
+altjnemel	1	Altynemel	1714	44.33574	78.44751	302
+altjutte	1	Althütte	748	48.91565	9.56984	363
+altkarbe	1	Stare Kurowo	2580	52.85669	15.67749	332
+altkhegnenberg	1	Althegnenberg	747	48.23333	11.06667	327
+altkhengshtet	1	Althengstett	748	48.72325	8.79434	391
+altkhengshtett	1	Althengstett	748	48.72325	8.79434	391
+altkhite	1	Althütte	748	48.91565	9.56984	363
+altkhjutte	1	Althütte	748	48.91565	9.56984	363
+altkhofen	1	Althofen	147	46.87298	14.47449	357
+altkirch	0	Altkirch	1018	47.62417	7.23954	375
+altkirchen	0	Altkirchen	744	50.93333	12.35	307
+	1	Świętajno	2578	53.56692	21.21546	330
+altkirkh	1	Altkirch	1018	47.62417	7.23954	375
+altkirkhen	1	Altkirchen	744	50.93333	12.35	307
+altkirsh	1	Altkirch	1018	47.62417	7.23954	375
+altlajningen	1	Altleiningen	749	49.5075	8.07333	329
+altlandsberg	0	Altlandsberg	753	52.56503	13.72815	395
+altleiningen	0	Altleiningen	749	49.5075	8.07333	329
+altlengbach	0	Altlengbach	143	48.15355	15.92606	308
+altlichtenberg	0	Altlichtenberg	148	48.36001	14.25845	312
+altlichtenwarth	0	Altlichtenwarth	143	48.64442	16.79664	287
+altlosse	1	Altlußheim	748	49.30167	8.49917	372
+altlusgajm	1	Altlußheim	748	49.30167	8.49917	372
+altluskhajm	1	Altlußheim	748	49.30167	8.49917	372
+altlussheim	0	Altlußheim	748	49.30167	8.49917	372
+altmark	1	Stary Targ	2581	53.92335	19.17003	307
+altmelon	0	Altmelon	143	48.46222	14.96552	249
+altmittweida	0	Altmittweida	745	50.96667	12.95	333
+altmjunster	1	Altmünster	148	47.90219	13.76415	366
+altmuenster	0	Altmünster	148	47.90219	13.76415	366
+altmunster	0	Altmünster	148	47.90219	13.76415	366
+	1	Altomünster	747	48.38767	11.25691	386
+altnau	0	Altnau	553	47.61052	9.2616	328
+altno	1	Altona	757	53.55	9.93333	510
+alto	0	Alto	3618	31.65045	-95.07272	309
+	0	Alto	3632	34.46732	-83.57378	307
+	0	Alto	3647	43.67665	-88.79511	302
+	0	Alto	1467	44.10863	8.00215	200
+	2	El Alto	352	-16.50434	-68.16096	595
+	2	Puente Alto	588	-33.61169	-70.57577	575
+	2	Trujillo Alto	2666	18.35467	-66.00739	488
+	2	Palo Alto	3656	37.44188	-122.14302	483
+	2	San Francisco El Alto	1146	14.9449	-91.4431	476
+	2	Monte Alto	373	-21.26111	-48.49639	471
+	2	Realejo Alto	952	28.37645	-16.58575	456
+	2	East Palo Alto	3656	37.46883	-122.14108	447
+	2	Apaseo el Alto	2286	20.45632	-100.62125	445
+	2	Atotonilco el Alto	2288	20.55084	-102.50822	443
+	2	San Miguel el Alto	2288	21.03053	-102.40227	438
+	2	Capela do Alto	373	-23.47056	-47.73472	436
+	2	Palmas de Monte Alto	369	-14.26722	-43.16194	434
+	2	Golungo Alto	97	-9.13333	14.76667	430
+	2	Tizapán el Alto	2288	20.15942	-103.0447	417
+	2	Barro Alto	369	-11.76083	-41.91167	415
+	2	San José el Alto	2283	20.65345	-100.38221	415
+	2	Bairro Alto	2672	38.7119	-9.14411	399
+	2	El Alto	2499	-4.26851	-81.21719	397
+	2	Vista Alegre do Alto	373	-21.17056	-48.62917	391
+	2	São Sebastião do Alto	377	-21.95722	-42.13472	390
+	2	Barro Alto	381	-14.97083	-48.91583	388
+	2	Huanchaquito Alto	2500	-8.08791	-79.09746	386
+	2	Pouso Alto	378	-22.19361	-44.9725	382
+	2	Palo Alto	2298	21.91709	-101.96277	373
+	2	Barão do Monte Alto	378	-21.24489	-42.23609	370
+	2	Sain Alto	2289	23.5799	-103.24766	370
+	2	Huejuquilla el Alto	2288	22.62815	-103.89334	368
+	2	San Pedro el Alto	2269	19.58429	-99.8805	367	Ixtlahuaca
+	2	Larion Alto	2555	17.63082	121.76062	348
+	2	Capão Alto	374	-27.93694	-50.51194	342
+	2	San Simón el Alto	2269	18.99545	-99.50402	342
+	2	Tampico Alto	2271	22.1124	-97.80184	341
+	2	Palo Alto	2283	20.54071	-100.22124	338	El Marqués
+	2	San Pedro el Alto	2269	19.91056	-99.96361	332	Temascalcingo
+	2	Monte Alto	3618	26.37312	-97.97167	329
+	2	Mont Alto	3639	39.84426	-77.55832	324
+	2	San Vicente el Alto	2283	20.56845	-100.16486	316
+	2	Palo Alto	2283	20.86666	-100.40052	315	Querétaro
+	2	Puerto Alto	1218	15.7	-87.86667	314
+	2	Bochojbo Alto	2274	16.73583	-92.71694	304
+	2	Palo Alto	3639	40.68731	-76.17216	301
+	2	Chongos Alto	2508	-12.3113	-75.28902	292
+	2	Poggiridenti Alto	1466	46.1748	9.92605	280
+	2	Santibáñez el Alto	948	40.18525	-6.54782	270
+	2	Cerete Alto	1466	45.86729	9.99466	263
+	2	Formiche Alto	956	40.32367	-0.89241	229
+	2	Albero Alto	956	42.05031	-0.3371	211
+	2	Falcade Alto	1462	46.35549	11.85712	210
+	2	El Alto	2479	8.51178	-81.0364	198
+	2	Cengio Alto	1465	44.38443	8.19758	183
+	2	San José del Alto	2496	-5.46506	-79.01759	100
+	2	El Alto	137	-28.31061	-65.36444	100
+	2	Carmen Alto	2511	-13.18222	-74.22472	100
+alto alegre	0	Alto Alegre	372	2.89583	-61.4975	432	2.90° N 61.50° W
+	0	Alto Alegre	373	-21.58056	-50.16361	359
+	0	Alto Alegre	380	-28.77389	-52.99056	326
+	0	Alto Alegre	128	-32.34466	-62.88325	301
+	0	Alto Alegre	372	2.98948	-61.30895	100	2.99° N 61.31° W
+	1	Capela do Alto Alegre	369	-11.66806	-39.83778	407
+	1	Alto Alegre dos Parecis	384	-12.12806	-61.85056	406
+alto alegre do maranhao	0	Alto Alegre do Maranhão	362	-4.21278	-44.44639	438
+alto alegre do pindare	0	Alto Alegre do Pindaré	362	-3.6707	-45.84749	450
+alto alegre dos parecis	0	Alto Alegre dos Parecis	384	-12.12806	-61.85056	406
+alto araguaia	0	Alto Araguaia	382	-17.31472	-53.21528	425
+alto barinas	0	Alto Barinas	3712	8.5931	-70.2261	545
+alto baudo	1	Pie de Pató	647	5.51619	-76.97433	351
+alto bela vista	0	Alto Bela Vista	374	-27.4575	-51.87889	327
+alto boa vista	0	Alto Boa Vista	382	-11.67376	-51.37859	377
+alto boquete	0	Alto Boquete	2483	8.73615	-82.43331	368
+alto caballero	0	Alto Caballero	2489	8.29324	-81.67511	100
+alto camilaca	2	Villa Alto Camilaca	2515	-17.24321	-70.38859	100
+alto caparao	0	Alto Caparaó	378	-20.44448	-41.87128	376
+alto chicapa	0	Alto Chicapa	93	-10.93164	19.15132	100
+alto chikapa	1	Alto Chicapa	93	-10.93164	19.15132	100
+alto cuilo	1	Alto Cuito	96	-13.43333	18.86667	100
+alto cuito	0	Alto Cuito	96	-13.43333	18.86667	100
+alto da boavista	2	Bairro do Alto da Boavista	2672	38.73506	-9.20628	323
+alto da maia	0	Alto da Maia	2683	41.2106	-8.56561	368
+alto de flores	1	Alto de la Sierra	134	-22.74183	-62.49784	336
+alto de guera	1	Altos de Güera	2486	7.53123	-80.62094	100
+alto de jesus	0	Alto de Jesús	2479	8.26152	-81.48412	257
+alto de la estancia	0	Alto de La Estancia	2484	8.59234	-80.17643	304
+alto de la sierra	0	Alto de la Sierra	134	-22.74183	-62.49784	336
+alto de pinheiros	0	Alto De Pinheiros	373	-23.54761	-46.71196	427
+alto de sierra	1	Alto de la Sierra	134	-22.74183	-62.49784	336
+alto del caimen	1	Alto del Carmen	590	-28.75946	-70.48651	370
+alto del carmen	0	Alto del Carmen	590	-28.75946	-70.48651	370
+alto del espino	0	Alto del Espino	2480	8.8472	-79.84105	327
+alto del karmen	1	Alto del Carmen	590	-28.75946	-70.48651	370
+alto del karmenas	1	Alto del Carmen	590	-28.75946	-70.48651	370
+alto del lucero	1	Alto Lucero	2271	19.62442	-96.73409	367	Alto Lucero de Gutiérrez Barrios
+alto do iguacu	2	Espigão Alto do Iguaçu	376	-25.42516	-52.84035	368
+alto do rodrigues	0	Alto do Rodrigues	364	-5.28833	-36.76222	410
+alto feliz	0	Alto Feliz	380	-29.39194	-51.31222	349
+alto garcas	0	Alto Garças	382	-16.94389	-53.52806	414
+alto hama	0	Alto Hama	107	-12.23333	15.55	456
+alto horizonte	0	Alto Horizonte	381	-14.19556	-49.33861	378
+alto hospicio	0	Alto Hospicio	598	-20.26871	-70.1049	515
+alto itauna	1	Mucurici	379	-18.09333	-40.51583	374
+alto itaunas	1	Mucurici	379	-18.09333	-40.51583	374
+alto jequitiba	0	Alto Jequitibá	378	-20.42766	-41.96459	392
+alto kwito	1	Alto Cuito	96	-13.43333	18.86667	100
+alto laran	0	Alto Larán	2512	-13.44099	-76.08718	100
+alto loma	1	Santa Fe	3618	29.37801	-95.10576	412
+alto longa	0	Alto Longá	367	-5.25111	-42.21028	416
+	1	Longa	110	-14.60564	18.47849	100
+alto lucero	0	Alto Lucero	2271	20.95361	-97.44194	418	Tuxpan
+	0	Alto Lucero	2271	19.62442	-96.73409	367	Alto Lucero de Gutiérrez Barrios
+alto lusero	1	Alto Lucero	2271	20.95361	-97.44194	418	Tuxpan
+	1	Alto Lucero	2271	19.62442	-96.73409	367	Alto Lucero de Gutiérrez Barrios
+alto mira	0	Alto Mira	712	17.1	-25.217	301
+alto molocue	0	Alto Molocue	2320	-15.63556	37.68833	469
+alto molokwe	1	Alto Molocue	2320	-15.63556	37.68833	469
+alto monte de israel	1	Monte Israel	2493	-3.88389	-71.4425	378
+alto ospisio	1	Alto Hospicio	598	-20.26871	-70.1049	515
+alto palena	1	Palena	594	-43.61876	-71.80434	325
+alto paraguai	0	Alto Paraguai	382	-14.51361	-56.4825	389
+alto paraguai do diamantino	1	Diamantino	382	-14.40861	-56.44611	435
+alto paraiso	0	Alto Paraíso	384	-9.72283	-63.31022	421
+	0	Alto Paraíso	376	-23.50778	-53.72832	349
+alto paraiso de goias	0	Alto Paraíso de Goiás	381	-14.13628	-47.52166	401
+alto parana	0	Alto Paraná	376	-23.12889	-52.31889	417
+alto parnaiba	0	Alto Parnaíba	362	-9.11083	-45.92972	405
+alto pimenta	1	Bento de Abreu	373	-21.27056	-50.81194	342
+alto piquiri	0	Alto Piquiri	376	-24.02806	-53.44056	399
+alto quatipuru	1	Tracuateua	363	-1.07611	-46.90306	450
+alto rio doce	0	Alto Rio Doce	378	-21.02583	-43.41139	404
+alto rio novo	0	Alto Rio Novo	379	-19.05611	-41.01667	387
+alto rio senger	1	Alto Río Senguer	136	-45.04188	-70.82338	323
+alto rio senguer	0	Alto Río Senguer	136	-45.04188	-70.82338	323
+alto rio senguerr	1	Alto Río Senguer	136	-45.04188	-70.82338	323
+alto salaverry	0	Alto Salaverry	2500	-8.1865	-78.98639	370
+alto santo	0	Alto Santo	365	-5.52083	-38.27167	415
+alto santo cruz	0	Alto Santo Cruz	706	16.76534	-22.94447	291
+alto shikapa	1	Alto Chicapa	93	-10.93164	19.15132	100
+alto taquari	0	Alto Taquari	382	-17.83614	-53.28247	406
+alto tchicapa	1	Alto Chicapa	93	-10.93164	19.15132	100
+alto uama	1	Alto Hama	107	-12.23333	15.55	456
+alto vista	0	Alto Vista	159	12.5705	-70.01912	341
+alto yanajanca	2	Santa Rosa de Alto Yanajanca	2497	-8.65458	-76.31508	100
+altobuey	2	Campillo de Altobuey	951	39.6	-1.8	323
+altoetting	0	Altötting	747	48.22533	12.67665	411
+altofen	1	Buda	1277	47.5	19.03333	541
+	1	Óbuda	1277	47.538	19.039	423
+altofonte	0	Altofonte	1458	38.04298	13.29434	385
+altominster	1	Altomünster	747	48.38767	11.25691	386
+altomjunster	1	Altomünster	747	48.38767	11.25691	386
+altomonte	0	Altomonte	1456	39.699	16.12999	331
+altomuenster	1	Altomünster	747	48.38767	11.25691	386
+altomunster	0	Altomünster	747	48.38767	11.25691	386
+alton	0	Alton	3633	38.8906	-90.18428	443
+	0	Alton	1038	51.14931	-0.97469	429
+	0	Alton	3618	26.28729	-98.31335	420
+	0	Alton	3648	42.98749	-96.01057	311
+	0	Alton	3634	36.69423	-91.3993	295
+	2	Upper Alton	3633	38.91144	-90.15066	447
+	2	East Alton	3633	38.88033	-90.11122	379
+alton brok	1	Altanbulag	2135	50.31556	106.49861	271
+alton des pali	1	Althen-des-Paluds	1026	44.00405	4.95861	333
+alton downs	0	Alton Downs	154	-23.3	150.35	309
+alton emel	1	Altynemel	1714	44.33574	78.44751	302
+alton england	1	Alton	1038	51.14931	-0.97469	429
+alton i hampshire	1	Alton	1038	51.14931	-0.97469	429
+alton illinois	1	Alton	3633	38.8906	-90.18428	443
+alton nord khistorikal	1	Alton North (historical)	3618	26.29535	-98.30446	374
+alton north	1	Alton North (historical)	3618	26.29535	-98.30446	374
+alton north historical	0	Alton North (historical)	3618	26.29535	-98.30446	374
+altona	0	Altona	757	53.55	9.93333	510
+	0	Altona	156	-37.86964	144.83036	376
+	0	Altona	474	49.10469	-97.55961	363
+	0	Altona	3734	18.33885	-64.94876	312
+altona altstadt	0	Altona-Altstadt	757	53.55018	9.94653	417
+altona and velgunst	1	Altona	3734	18.33885	-64.94876	312
+altona meadows	0	Altona Meadows	156	-37.88413	144.78367	397
+altona nord	0	Altona-Nord	757	53.56321	9.94257	411
+altona north	0	Altona North	156	-37.83487	144.84735	381
+altonia	0	Altônia	376	-23.87444	-53.90167	427
+altoona	0	Altoona	3639	40.51868	-78.39474	466
+	0	Altoona	3648	41.64416	-93.46466	423
+	0	Altoona	3647	44.80468	-91.44321	387
+altopascio	0	Altopascio	1470	43.81618	10.67668	397
+altorf	0	Altorf	1018	48.52166	7.52787	307
+altorricon	1	el Torricó / Altorricon	956	41.8028	0.4139	317
+altos	0	Altos	367	-5.03806	-42.46	468
+	0	Altos	2717	-25.26263	-57.25443	368
+	1	Los Altos	137	-28.04501	-65.49764	375
+	2	San Antonio de Los Altos	3728	10.38853	-66.95179	481
+	2	Los Altos	3656	37.38522	-122.11413	449
+	2	Campos Altos	378	-19.69611	-46.17139	411
+	2	Montes Altos	362	-5.83333	-47.06667	396
+	2	Los Altos	2271	21.51315	-97.75528	368	Tantima
+	2	Los Altos	2271	19.4456	-97.20186	360	Ayahualulco
+	2	Palestina de los Altos	1138	14.93338	-91.69403	323
+	2	Palos Altos	2288	20.87191	-103.15273	304
+altos de chipion	0	Altos de Chipión	128	-30.95722	-62.3384	331
+altos de gueera	0	Altos de Güera	2486	7.53123	-80.62094	100
+altos de guera	0	Altos de Güera	2486	7.53123	-80.62094	100
+altos de san francisco	0	Altos de San Francisco	2480	8.86167	-79.79	361
+altos del rosario	0	Altos del Rosario	646	8.79162	-74.16556	372
+altos hills	2	Los Altos Hills	3656	37.37966	-122.13746	393
+altoting	1	Altötting	747	48.22533	12.67665	411
+altotonga	0	Altotonga	2271	19.76613	-97.24514	430
+altotting	0	Altötting	747	48.22533	12.67665	411
+altouna	1	Altoona	3639	40.51868	-78.39474	466
+altozano	2	Montaña Monarca (Punta Altozano)	2294	19.66056	-101.16556	306
+altpinar	0	Altpınar	3478	39.20417	32.74778	411
+altraga	0	Altraga	2123	50.1791	98.97205	100
+altrei	1	Anterivo	1468	46.2781	11.36665	237
+altrich	0	Altrich	749	49.95701	6.91217	320
+altrincham	0	Altrincham	1038	53.38752	-2.34848	470
+altrinham	1	Altrincham	1038	53.38752	-2.34848	470
+altrip	0	Altrip	749	49.43556	8.49472	389
+altsadaazlini	1	Bishop	3656	37.36354	-118.39511	358
+altsajanka	1	Altzayanca	2282	19.43121	-97.79555	353
+altsasu	0	Altsasu	958	42.89999	-2.16516	387
+altsasu alsasua	1	Altsasu	958	42.89999	-2.16516	387
+altschutt	1	Alcsútdoboz	1280	47.42837	18.60431	316
+altsgauzen	1	Altshausen	748	47.93333	9.53333	369
+altshausen	0	Altshausen	748	47.93333	9.53333	369
+altshteten	1	Altstätten	541	47.37766	9.54746	402
+altshtetten	1	Altstätten	541	47.37766	9.54746	402
+altskhauzen	1	Altshausen	748	47.93333	9.53333	369
+altsohl	1	Zvolen	3176	48.57442	19.15324	460
+altstadt	0	Altstadt	748	47.66056	9.17345	378
+	0	Altstadt	750	53.62805	11.41582	321
+	1	Sambir	3590	49.51624	23.20133	453
+	1	Old City	2669	31.77667	35.23417	426
+	1	Staré Město	733	49.07515	17.43338	382
+	1	Zürich (Kreis 1)	543	47.37055	8.54177	349
+	1	Staré Město	732	50.16174	16.94734	322
+	1	Hamburg-Altstadt	757	53.55	10	307
+	1	Staré Město	743	49.79399	16.67493	302
+	1	Stadt Winterthur (Kreis 1) / Altstadt	543	47.49951	8.72872	292
+	2	Altona-Altstadt	757	53.55018	9.94653	417
+altstadt nord	0	Altstadt Nord	751	50.93893	6.95752	395
+altstadt sud	0	Altstadt Sud	751	50.93331	6.95954	414
+altstaetten	1	Altstätten	541	47.37766	9.54746	402
+altstaetten sg	1	Altstätten	541	47.37766	9.54746	402
+altstatten	0	Altstätten	541	47.37766	9.54746	402
+altstatten sg	1	Altstätten	541	47.37766	9.54746	402
+altstetten	1	Zürich (Kreis 9) / Altstetten	543	47.38946	8.48533	415
+alttitschein	1	Starý Jičín	742	49.57686	17.96169	338
+altud	0	Altud	2804	43.72194	43.86583	375
+altufevskij	1	Altuf’yevskiy	2782	55.88333	37.58333	443
+altufyevskiy	0	Altuf’yevskiy	2782	55.88333	37.58333	443
+altukhova	1	Altukhovo	2798	52.67559	34.36703	328
+altukhovo	0	Altukhovo	2798	52.67559	34.36703	328
+altum vodum	1	Vyšší Brod	736	48.61598	14.31183	342
+altun	1	Toptepe	3497	39.584	41.2951	307
+altuna	1	Altoona	3639	40.51868	-78.39474	466
+	1	Altoona	3648	41.64416	-93.46466	423
+	1	Altoona	3647	44.80468	-91.44321	387
+altunan	1	Toptepe	3497	39.584	41.2951	307
+altunbasak	1	Harran	3486	36.86	39.03139	414
+altunhisar	0	Altunhisar	3475	37.99159	34.37334	356
+altunizade	0	Altunizade	3503	41.01779	29.04794	383
+altunoluk	1	Altınoluk	3479	39.57944	26.73722	414
+altunova	1	Altınova	3479	39.2173	26.79008	423
+altura	0	Altura	949	39.85	-0.51667	351
+	0	Altura	2675	37.1756	-7.50064	334
+alturas	0	Alturas	3621	27.87169	-81.71508	362
+	0	Alturas	3656	41.48714	-120.54349	342
+altus	0	Altus	3638	34.63813	-99.33398	428
+altus boskes	1	Altus Bosques	2288	20.56806	-103.3725	332
+altus bosques	0	Altus Bosques	2288	20.56806	-103.3725	332
+altusrid	1	Altusried	747	47.8041	10.21429	400
+altusried	0	Altusried	747	47.8041	10.21429	400
+altwiesen	1	Zmajevo	2776	45.45408	19.6905	366
+alty agatsch	1	Altiaghaj	205	40.85785	48.9354	323
+altyagach	1	Altiaghaj	205	40.85785	48.9354	323
+altyaryk	1	Oltiariq	3693	40.39194	71.47417	441
+altybt	1	Eṭ Ṭaiyiba	1333	32.26616	35.00893	467
+altyn asyr	0	Altyn asyr	3413	37.28158	60.70432	414
+altyn asyr saeheri	1	Altyn asyr	3413	37.28158	60.70432	414
+altyn asyr saheri	1	Altyn asyr	3413	37.28158	60.70432	414
+altyn bulak	1	Altanbulag	2135	50.31556	106.49861	271
+altyn emelskaya	1	Altynemel	1714	44.33574	78.44751	302
+altyn topkan	1	Oltintopkan	3392	40.65425	69.59811	368
+altynbashak	1	Harran	3486	36.86	39.03139	414
+altynehmel	1	Altynemel	1714	44.33574	78.44751	302
+altynemel	0	Altynemel	1714	44.33574	78.44751	302
+altynkul	1	Oltinko‘l	3687	43.06874	58.90372	477
+	1	Oltinko‘l	3700	40.80104	72.17306	100
+altynkum	1	Altınkum	3477	37.35765	27.28786	374
+altyoting	1	Altötting	747	48.22533	12.67665	411
+altzaga	0	Altzaga	960	43.06468	-2.154	100
+altzayanca	0	Altzayanca	2282	19.43121	-97.79555	353
+altzingen	1	Alzingen	1818	49.565	6.16361	348
+alu	1	Caluula	3217	11.96611	50.75694	379
+	1	Alo	3782	-14.31096	-178.11094	240
+alu kalateh	0	Ālū Kalāteh	1424	36.89352	54.48774	341
+alua	0	Alua	2549	15.31154	120.89433	369
+aluak	0	Ālū’ak	1418	35.4548	51.7296	323
+aluaka	1	Alhuaca	2272	18.56795	-97.16594	323
+alualu	1	Aluhaluh	1320	-3.4991	114.5443	100
+aluan	1	Allouagne	1016	50.53167	2.51194	350
+aluaro	1	Alwar	1375	27.56246	76.625	551
+aluas	2	Al-'Alūaṣ	1883	32.71007	13.96713	423
+alubaren	0	Alubarén	1221	13.79611	-87.46889	375
+alubihid	1	Alubijid	2552	8.57333	124.47361	352
+	1	Alubijid	2561	8.96278	125.42583	343
+alubijid	0	Alubijid	2552	8.57333	124.47361	352
+	0	Alubijid	2561	8.96278	125.42583	343
+alucara	1	Alucra	3514	40.32021	38.7641	360
+aluche	0	Aluche	963	40.39191	-3.75669	452
+alucra	0	Alucra	3514	40.32021	38.7641	360
+aludzhra	1	Alucra	3514	40.32021	38.7641	360
+alue 21	1	Matinkylä	989	60.15885	24.74241	406
+alue bilie	0	Alue Bilie	1290	4.00526	96.56028	100
+alue glumpang	0	Alue Glumpang	1290	5.07942	96.76486	100
+aluej	1	Alhuey	2291	25.37806	-108.13028	343
+alugan	0	Alugan	2546	12.2188	125.4808	333
+alugon	1	Alugan	2546	12.2188	125.4808	333
+aluhaluh	0	Aluhaluh	1320	-3.4991	114.5443	100
+aluibo	2	Kangrassou Aluibo	573	6.71367	-4.76529	309
+aluksne	0	Alūksne	1868	57.4215	27.04672	379
+aluksneh	1	Alūksne	1868	57.4215	27.04672	379
+aluksta	1	Ilūkste	1865	55.97754	26.29655	331
+alula	1	Caluula	3217	11.96611	50.75694	379
+alum	2	Anbār Ālūm	1424	37.1331	54.61968	385
+alum creek	0	Alum Creek	3640	38.286	-81.811	325
+alum krik	1	Alum Creek	3640	38.286	-81.811	325
+alum rock	0	Alum Rock	3656	37.36605	-121.82718	389
+alum rok	1	Alum Rock	3656	37.36605	-121.82718	389
+alumine	0	Aluminé	123	-39.23659	-70.91963	357
+aluminio	0	Alumínio	373	-23.535	-47.26194	425
+alumnankro	1	Alluminankro	573	6.39046	-5.07277	346
+alunda	0	Alunda	2931	60.06667	18.08333	340	60.07° N 18.08° E
+	0	Alunda	2931	60.26667	18.4	335	60.27° N 18.40° E
+alung	0	Alung	1320	-2.5161	115.4275	100
+aluni	0	Ālūnī	1435	31.55303	51.0605	372
+alunis	0	Aluniş	2772	45.2	25.86667	357
+	0	Aluniş	2754	46.89287	24.82855	351
+	0	Aluniş	2762	47.03333	23.75	314
+	2	Dealu Aluniș	2742	44.98252	23.86749	343
+alunisu	0	Alunișu	2764	44.33883	26.05837	310
+	0	Alunișu	2733	44.71667	24.55	262
+alunisu de jos	1	Alunișu	2733	44.71667	24.55	262
+aluntaun	1	Allentown	3639	40.60843	-75.49018	508
+alunu	0	Alunu	2742	45.01667	23.81667	365
+alunul	1	Alunu	2742	45.01667	23.81667	365
+aluoja	1	Aloja	1851	57.76723	24.87743	366
+aluoje	1	Aloja	1851	57.76723	24.87743	366
+alupay	0	Alupay	2557	13.84696	121.30719	360
+alupk	1	Alupka	3586	44.41952	34.04489	391
+alupka	0	Alupka	3586	44.41952	34.04489	391
+alupko	1	Alupka	3586	44.41952	34.04489	391
+aluquem	2	Pango Aluquém	98	-8.71311	14.46292	421
+alur	0	Ālūr	1363	8.19311	77.36428	418
+	0	Alūr	1379	10.60296	76.09611	399
+	0	Alūr	1370	12.97805	75.99094	382
+alur gajah	1	Alor Gajah	2311	2.3804	102.2089	430
+alur pongsu	0	Alur Pongsu	2301	5.03333	100.58333	346
+alur setar	1	Alor Setar	2299	6.12104	100.36014	562
+aluschta	1	Alushta	3586	44.67728	34.4097	447
+alusgerd	1	Olūsjerd	1434	34.95758	50.34409	321
+alushta	0	Alushta	3586	44.67728	34.4097	447
+alusjerd	1	Olūsjerd	1434	34.95758	50.34409	321
+alusta	1	Alushta	3586	44.67728	34.4097	447
+alustante	0	Alustante	951	40.61442	-1.6591	246
+aluszta	1	Alushta	3586	44.67728	34.4097	447
+alut	1	Yüzbaşılar	3461	39.99759	44.05096	329
+	1	Salkımbağı	3455	37.82762	38.57378	318
+	1	Damlacık	3455	37.9142	38.65392	271
+alutak	1	Ālū’ak	1418	35.4548	51.7296	323
+aluva	0	Aluva	1379	10.10764	76.35158	438
+	1	Alwaye	1379	10.10649	76.35484	437
+aluvil belfos	1	Allouville-Bellefosse	1023	49.59674	0.67745	306
+aluyak	1	Ālū’ak	1418	35.4548	51.7296	323
+alv	1	Andorra la Vella	3	42.50779	1.52109	461
+alva	0	Alva	3638	36.80499	-98.66718	372
+	0	Alva	1039	56.15284	-3.80505	367
+	0	Alva	3621	26.71562	-81.61008	342
+	2	São Pedro de Alva	2688	40.30044	-8.16623	326
+alvaca	1	Vaţa de Jos	2751	46.18333	22.6	363
+alvaiazere	0	Alvaiázere	2678	39.82256	-8.37999	100
+alvalade	0	Alvalade	2672	38.75328	-9.14397	450
+alvan	1	Boneh-ye ‘Alvān	1417	32.11171	48.45877	384
+	1	‘Abdol Khān-e Pā'īn	1417	31.87431	48.34156	349
+alvand	0	Alvand	1429	36.1893	50.0643	495
+	0	Alvand	191	40.10735	47.87369	301
+alvangen	0	Älvängen	2935	57.95872	12.1235	368
+alvar	1	Alwar	1375	27.56246	76.625	551
+	1	Alvār-e Pā’īn	1420	38.1446	46.1465	384
+	1	Allevard	1020	45.39449	6.07519	358
+alvar ashaqi	1	Alvār-e Pā’īn	1420	38.1446	46.1465	384
+alvar bozorg	1	Alvār-e Pā’īn	1420	38.1446	46.1465	384
+alvar e pain	0	Alvār-e Pā’īn	1420	38.1446	46.1465	384
+alvar e sofla	1	Alvār-e Pā’īn	1420	38.1446	46.1465	384
+alvar pain	1	Alvār-e Pā’īn	1420	38.1446	46.1465	384
+alvar sofla	1	Alvār-e Pā’īn	1420	38.1446	46.1465	384
+alvar tirunagari	1	Alwa Tirunagari	1363	8.60635	77.93983	397
+alvara	1	Alwar	1375	27.56246	76.625	551
+alvarado	0	Alvarado	2271	18.77143	-95.76181	436
+	0	Alvarado	653	4.56826	-74.9523	394
+	0	Alvarado	3618	32.40653	-97.21168	360
+alvarado aramburo	2	Villa Alberto Andrés Alvarado Arámburo	2297	27.64444	-113.38472	384
+alvaraes	0	Alvarães	368	-3.22083	-64.80417	422
+alvaras	1	Alwar	1375	27.56246	76.625	551
+alvard	0	Alvard	1418	35.6017	51.1329	317
+alvarejdo	1	Alvarado	3618	32.40653	-97.21168	360
+alvarenga	0	Alvarenga	378	-19.41722	-41.72861	360
+alvareno	2	El Alvareño	2294	20.30171	-102.43934	326
+alvares florence	0	Álvares Florence	373	-20.32083	-49.91056	360
+alvares machado	0	Álvares Machado	373	-22.07944	-51.47194	445
+alvarez	2	Ciudad de Villa de Álvarez	2296	19.26722	-103.73778	507
+	2	General Mariano Alvarez	2557	14.29348	121.00336	453
+	2	Chilapa de Álvarez	2270	17.59444	-99.17719	449
+	2	Atoyac de Álvarez	2270	17.20667	-100.43306	433
+	2	Zimatlán de Álvarez	2275	16.86707	-96.78484	404
+	2	Coacoyula de Álvarez	2270	18.07682	-99.63011	344
+alvarez arenal de paco	2	Arenal de Álvarez (Arenal de Paco)	2270	17.12611	-100.455	312
+alvarez station	1	Saraland	3617	30.82074	-88.07056	414
+alvaro	2	Don Álvaro	948	38.84837	-6.27475	280
+alvaro de carvalho	0	Álvaro de Carvalho	373	-22.08917	-49.71889	369
+alvaro obregon	0	Álvaro Obregón	2280	19.35867	-99.20329	556
+	0	Álvaro Obregón	2294	19.82498	-101.03936	395
+	0	Álvaro Obregón	2274	14.92299	-92.37775	376	Tapachula
+	0	Álvaro Obregón	2275	16.29811	-95.08392	355
+	0	Álvaro Obregón	2279	18.299	-88.65145	346
+	0	Álvaro Obregón	2274	16.09486	-91.84287	326	La Trinitaria
+	0	Álvaro Obregón	2272	19.02781	-97.90219	322
+	0	Álvaro Obregón	2292	25.51417	-103.505	314
+	0	Álvaro Obregón	2274	16.84361	-93.19278	306	San Fernando
+	0	Álvaro Obregón	2273	20.70662	-99.37323	302
+	1	San José Iturbide	2286	21.00022	-100.3858	437
+	1	Frontera	2281	18.53467	-92.64628	436
+	1	Colonia Álvaro Obregón Tlalmimilolpan	2269	19.37741	-99.49393	359
+	1	Colonia Álvaro Obregón	2268	22.25183	-99.67416	309
+	1	Zoh-Laguna	2284	18.59313	-89.41755	304
+	2	Colonia Agrícola Álvaro Obregón	2269	19.22806	-99.55583	329
+	2	Libertad Álvaro Obregón	2272	19.13452	-97.76728	304
+alvaro obregon 2da seccion el lechugal	0	Álvaro Obregón 2da. Sección (El Lechugal)	2281	18.39287	-92.79119	303
+alvaro obregon 2da sekson ehl lechugal	1	Álvaro Obregón 2da. Sección (El Lechugal)	2281	18.39287	-92.79119	303
+alvaro obregon dos	1	Álvaro Obregón	2279	18.299	-88.65145	346
+alvaro obregon santa cruz	0	Álvaro Obregón (Santa Cruz)	2281	18.39422	-92.79982	312
+alvaro obregon santa krus	1	Álvaro Obregón (Santa Cruz)	2281	18.39422	-92.79982	312
+alvaro obregon tlalmimilolpan	2	Colonia Álvaro Obregón Tlalmimilolpan	2269	19.37741	-99.49393	359
+alvdal	0	Alvdal	2424	62.10766	10.63073	339
+alvdal kommun	1	Alvdal	2424	62.10766	10.63073	339
+alvdalen	0	Älvdalen	2941	61.22774	14.03935	327
+alvear	0	Alvear	115	-29.09689	-56.55038	390
+	2	General Alvear	132	-34.97747	-67.69618	455
+	2	General Alvear	114	-36.02174	-60.0145	396
+	2	Intendente Alvear	127	-35.23468	-63.59209	392
+	2	General Alvear	116	-27.42611	-55.16916	316
+alveavila de la ribera	1	Aldeadávila de la Ribera	959	41.21769	-6.61786	318
+alvechurch	0	Alvechurch	1038	52.35173	-1.96531	355
+alvelde	1	Alfeld	754	51.98382	9.81989	428
+alveley	0	Alveley	1038	52.45709	-2.35434	320
+alvend	1	Alvand	191	40.10735	47.87369	301
+alverejdo	1	Alvarado	3618	32.40653	-97.21168	360
+alveringem	0	Alveringem	255	51.01238	2.71117	369
+alveringhem	1	Alveringem	255	51.01238	2.71117	369
+alverna	0	Alverna	2411	51.80417	5.75972	321
+	1	Alwernia	2574	50.06056	19.53953	353
+alvernja	1	Alwernia	2574	50.06056	19.53953	353
+alves	2	Miguel Alves	367	-4.16556	-42.89528	453
+	2	Castro Alves	369	-12.76556	-39.42833	439
+	2	Rodrigues Alves	385	-7.7356	-72.65135	417
+	2	Luiz Alves	374	-26.72056	-48.93278	407
+	2	Francisco Alves	376	-24.06583	-53.84778	391
+	2	Cocal dos Alves	367	-3.60147	-41.44311	381
+	2	Firmino Alves	369	-14.98528	-39.92361	369
+	2	Presidente Alves	373	-22.1	-49.43806	358
+	2	Protásio Alves	380	-28.75722	-51.47278	331
+alvesloeh	1	Alveslohe	756	53.7904	9.91487	339
+alveslohe	0	Alveslohe	756	53.7904	9.91487	339
+alveslokhe	1	Alveslohe	756	53.7904	9.91487	339
+alvesta	0	Alvesta	2934	56.89935	14.55559	394
+alveston	0	Alveston	1038	51.58806	-2.53139	343
+alvets	1	Alvito	1469	41.69002	13.74795	300
+alviano	0	Alviano	1475	42.59084	12.29775	260
+alvianu	1	Alviano	1475	42.59084	12.29775	260
+alvide	0	Alvide	2672	38.71497	-9.42366	362
+alvidelega	1	Aveley	1038	51.49987	0.25174	390
+alvignano	0	Alvignano	1461	41.24427	14.33671	349
+alvijano	1	Alviano	1475	42.59084	12.29775	260
+alvim	2	Artur Alvim	373	-23.54015	-46.48581	472
+alvimlandia	1	Alvinlândia	373	-22.44417	-49.76306	347
+alvin	0	Alvin	3618	29.42385	-95.2441	441
+alvinandia	1	Alvinlândia	373	-22.44417	-49.76306	347
+alvinc	1	Vințu de Jos	2741	45.99462	23.48612	349
+alvinlandia	0	Alvinlândia	373	-22.44417	-49.76306	347
+alvinopolis	0	Alvinópolis	378	-20.10667	-43.04889	418
+alvito	0	Alvito	2671	38.25611	-7.99158	340
+	0	Alvito	1469	41.69002	13.74795	300
+alvjano	1	Alviano	1475	42.59084	12.29775	260
+alvkarleby	0	Älvkarleby	2931	60.57081	17.44895	318
+alvor	0	Alvor	2675	37.12994	-8.59174	372
+alvorada	0	Alvorada	380	-30.00018	-51.07632	527
+	0	Alvorada	361	-12.48	-49.12472	396
+	1	Nova Alvorada	380	-28.6769	-52.16663	100
+alvorada de minas	0	Alvorada de Minas	378	-18.73611	-43.36528	362
+alvorada do gurgueia	0	Alvorada do Gurguéia	367	-8.44839	-43.86661	373
+alvorada do norte	0	Alvorada do Norte	381	-14.48083	-46.49222	393
+alvorada do sul	0	Alvorada do Sul	376	-22.78028	-51.23111	406
+	2	Nova Alvorada do Sul	375	-21.46583	-54.38389	434
+alvorada doeste	0	Alvorada d'Oeste	384	-11.34139	-62.28639	412
+alvord	0	Alvord	3618	33.35845	-97.69475	315
+alvorninha	0	Alvorninha	2678	39.38224	-9.03674	348
+alvsbyn	0	Älvsbyn	2930	65.67624	21.00162	370
+alvurkurchi	1	Ālwārkurichchi	1363	8.7838	77.39524	400
+alvǝnd	1	Alvand	191	40.10735	47.87369	301
+alw	1	Walla Walla	3663	46.06458	-118.34302	451
+alwa tirunagari	0	Alwa Tirunagari	1363	8.60635	77.93983	397
+alwar	0	Alwar	1375	27.56246	76.625	551
+alwar city	1	Alwar	1375	27.56246	76.625	551
+alwar tirunagari	1	Alwa Tirunagari	1363	8.60635	77.93983	397
+alwarkurichchi	0	Ālwārkurichchi	1363	8.7838	77.39524	400
+alwarkurichi	1	Ālwārkurichchi	1363	8.7838	77.39524	400
+alwarthirunagiri	1	Alwa Tirunagari	1363	8.60635	77.93983	397
+alwaye	0	Alwaye	1379	10.10649	76.35484	437
+alwejh	1	Al Wajh	2868	26.23094	36.46492	443
+alwernia	0	Alwernia	2574	50.06056	19.53953	353
+alwington	0	Alwington	469	44.22258	-76.50541	271
+alwjt	1	Al ‘Awjah	1400	34.53333	43.73333	100
+alwkrہ	1	Al Wakrah	2726	25.17151	51.60337	442
+alwksnې	1	Alūksne	1868	57.4215	27.04672	379
+alx	1	Alexander City	3617	32.94401	-85.95385	417
+alxa youqi	1	Ehen Hudag	636	39.21074	101.66898	423
+alxa zuoqi	1	Bayan Hot	636	38.83861	105.66861	498
+alxan curtskii	1	Alkhan-Churt	2832	43.35194	44.78694	389
+alxeciras	1	Algeciras	947	36.13326	-5.45051	508
+alxer	1	Algiers	817	36.73225	3.08746	667
+aly	1	Alexandria	935	31.20176	29.91582	672
+aly bayramly	1	Şirvan	187	39.93778	48.929	485
+aly shhr	1	‘Ālī Shahr	1440	28.93125	51.06571	437
+alyabadi gwnih	1	‘Alīābād Gūneh	1430	35.757	50.8788	351
+alyagach	1	Altiaghaj	205	40.85785	48.9354	323
+alyamoun	1	Al Yāmūn	2669	32.48563	35.23011	421
+alyangula	0	Alyangula	153	-13.85413	136.42129	308
+alyeksandrovskoe	1	Aleksandrovskoye	2805	44.71417	43.00083	445
+alyh	1	Aley	1747	33.80528	35.6	511
+alyka	1	Olyka	3604	50.72272	25.81208	349
+alyn	1	Al Ain City	11	24.19167	55.76056	593
+alyn alskhnt	1	Ain Sukhna	936	29.60018	32.31671	466
+alyshyuka	1	Olyshivka	3607	51.21862	31.33582	326
+alyt	1	Yüzbaşılar	3461	39.99759	44.05096	329
+alyta	2	Batagay-Alyta	2851	67.7986	130.40363	322
+alytaus	1	Alytus	1812	54.39574	24.03885	469
+alytay bataga	1	Batagay-Alyta	2851	67.7986	130.40363	322
+alyth	0	Alyth	1039	56.62209	-3.23005	338
+alytus	0	Alytus	1812	54.39574	24.03885	469
+alyynt	1	Al ‘Uyaynah	2874	24.9074	46.3846	394
+alz	2	Trostberg an der Alz	747	48.02802	12.55804	407
+	2	Burgkirchen an der Alz	747	48.16753	12.7325	404
+	2	Garching an der Alz	747	48.13451	12.58152	394
+alzaga	0	Altzaga	960	43.06468	-2.154	100
+alzalan	1	Atzalan	2271	19.78864	-97.24195	329
+alzamaj	1	Alzamay	2844	55.5562	98.6644	385
+alzamay	0	Alzamay	2844	55.5562	98.6644	385
+alzamayskoye	1	Alzamay	2844	55.5562	98.6644	385
+alzano	1	Alzano Lombardo	1466	45.73681	9.72638	411
+alzano lombardo	0	Alzano Lombardo	1466	45.73681	9.72638	411
+alzano maggiore	1	Alzano Lombardo	1466	45.73681	9.72638	411
+alzano scrivia	0	Alzano Scrivia	1467	45.01806	8.88065	253
+alzatate	1	San Carlos Alzatate	1155	14.49778	-90.06028	100
+alzate	2	Ozumba de Alzate	2269	19.03689	-98.79516	422
+alzate brianza	0	Alzate Brianza	1466	45.76978	9.18204	357
+alzati colonia nueva	2	San Felipe los Alzati (Colonia Nueva)	2294	19.48972	-100.37389	344
+alzawyہ	1	Az Zāwīyah	1887	32.7571	12.72764	530
+alzayacan	1	Altzayanca	2282	19.43121	-97.79555	353
+alzayanca	1	Altzayanca	2282	19.43121	-97.79555	353
+alzen	1	Alțâna	2758	45.93333	24.46667	304
+alzenau	1	Alzenau in Unterfranken	747	50.0888	9.06455	428
+alzenau in unterfranken	0	Alzenau in Unterfranken	747	50.0888	9.06455	428
+alzenay	1	Aizenay	1021	46.74048	-1.60911	382
+alzenc	1	Alsenz	749	49.71667	7.81667	326
+alzeng	1	Alzingen	1818	49.565	6.16361	348
+alzer	1	Algiers	817	36.73225	3.08746	667
+alzette	2	Esch-sur-Alzette	1825	49.49583	5.98056	456
+alzey	0	Alzey	749	49.74657	8.11513	426
+alzhir	1	Algiers	817	36.73225	3.08746	667
+alzhir khot	1	Algiers	817	36.73225	3.08746	667
+alzhir shaary	1	Algiers	817	36.73225	3.08746	667
+alzhyr	1	Algiers	817	36.73225	3.08746	667
+alziir	1	Algiers	817	36.73225	3.08746	667
+alzingen	0	Alzingen	1818	49.565	6.16361	348
+alzir	1	Algiers	817	36.73225	3.08746	667
+alzira	0	Alzira	949	39.15	-0.43333	465
+	1	Algiers	817	36.73225	3.08746	667
+alzirs	1	Algiers	817	36.73225	3.08746	667
+alzntan	1	Zintan	1881	31.93155	12.25291	452
+alzon	1	Alzonne	1027	43.25379	2.17577	312
+alzona	1	Alzonne	1027	43.25379	2.17577	312
+alzonn	1	Alzonne	1027	43.25379	2.17577	312
+alzonne	0	Alzonne	1027	43.25379	2.17577	312
+alzwaydt	1	Az Zuwāydah	2668	31.43954	34.38053	422
+alzwya	0	AlZwya	1400	35.26083	43.40669	418
+alzym	1	Az̧ Z̧a‘āyin	2730	25.57744	51.48306	474
+alzyr	1	‘Uzayr	1331	32.79074	35.3247	355
+alzyras	1	Algiers	817	36.73225	3.08746	667
+alzyzyh	1	Al ‘Azīzīyah	1889	32.53194	13.0175	472
+alzyzyt	1	Al ‘Azīzīyah	1889	32.53194	13.0175	472
+alzyzyہ	1	Al ‘Azīzīyah	1889	32.53194	13.0175	472
+alٹa gryshya	1	Alta Gracia	128	-31.64978	-64.42972	461
+alٹa ګryshya	1	Alta Gracia	128	-31.64978	-64.42972	461
+alٹw ryw sngwr	1	Alto Río Senguer	136	-45.04188	-70.82338	323
+alٹw ryw syngr	1	Alto Río Senguer	136	-45.04188	-70.82338	323
+alټw ryw snګr	1	Alto Río Senguer	136	-45.04188	-70.82338	323
+alګarwbw ډyl aګyla	1	Algarrobo del Águila	127	-36.40053	-67.14457	270
+am adrykt	1	Oum Dreyga	939	24.10094	-13.2965	350
+am alqutuf	1	Umm el Quṭūf	1335	32.46718	35.05811	310
+am altamir	0	Ām Ālṭamīr	1417	31.25026	48.55545	370
+am aqir	1	Al ‘Āqir	3818	14.56816	45.91156	100
+am baile meadhanach	1	Middleton	471	44.94284	-65.07022	327	Annapolis County
+am bealach	1	Balloch	1039	56	-4.58333	324	West Dunbartonshire
+am broch	1	Burghead	1039	57.70113	-3.48992	327
+am btyn	1	Umm Batin	1334	31.27735	34.88246	361
+am bukr	1	Hames-Boucres	1016	50.88178	1.84338	309
+am dam	0	Am Dam	3288	12.76667	20.48333	389
+am djarass	1	Amdjarass	3307	16.06666	22.83536	447
+am fionn bhealach	1	Faifley	1039	55.92853	-4.38509	370
+am hagenring	0	Am Hagenring	754	52.27256	10.54213	380
+am magh baoghail	1	Maybole	1039	55.35503	-4.68026	368
+am magh fada	1	Moffat	1039	55.33527	-3.44142	341
+am melenze	1	Am Mellensee	753	52.18333	13.4	386
+am mellensee	0	Am Mellensee	753	52.18333	13.4	386
+am mellenze	1	Am Mellensee	753	52.18333	13.4	386
+am port leathann	1	Portlethen	1039	57.06942	-2.13246	391
+am shat	1	Ash Shaţţ	3819	12.89357	44.03571	100
+am shatt	1	Ash Shaţţ	3819	12.89357	44.03571	100
+am slal ly	1	Umm Şalāl ‘Alī	2725	25.46972	51.3975	100
+am timan	0	Am Timan	3289	11.0433	20.28342	487
+am timane	1	Am Timan	3289	11.0433	20.28342	487
+am timmane	1	Am Timan	3289	11.0433	20.28342	487
+am wuday	1	Al Wuday‘	3816	13.7721	46.01785	100
+am wuthia	1	Al Wuday‘	3816	13.7721	46.01785	100
+am ہajr	1	Umm Hājar	3291	13.2954	19.6966	458
+ama	0	Ama	1547	35.18307	136.7997	494
+	0	Ama	1533	36.09317	133.09159	336
+	0	Ama	3625	29.95215	-90.29647	312
+	1	Amman	1499	31.95522	35.94503	641
+	1	Amarillo	3618	35.222	-101.8313	530
+	1	Hamme	255	51.09822	4.13705	436
+	1	Amay	256	50.54829	5.30974	412
+amable	2	Saint-Amable	470	45.65008	-73.29916	398
+amacalan	0	Amacalan	2549	15.5815	120.6112	343
+amacaran	1	Amacalan	2549	15.5815	120.6112	343
+amacozac	1	Amacuzac	2277	18.59861	-99.36944	373
+amacueca	0	Amacueca	2288	20.0116	-103.60015	346
+amacuitlapilco	0	Amacuitlapilco	2277	18.69611	-98.81167	337
+amacuzac	0	Amacuzac	2277	18.59861	-99.36944	373
+amadavad	1	Ahmedabad	1378	23.02579	72.58727	680
+amadeo	0	Amadeo	2557	14.17056	120.92361	465
+amadi ounare	1	Amady Ounaré	3201	15.34714	-13.01647	401
+amadia	1	Al ‘Amādīyah	1398	37.09214	43.48769	100
+amadiya	1	Al ‘Amādīyah	1398	37.09214	43.48769	100
+amadiyah	1	Al ‘Amādīyah	1398	37.09214	43.48769	100
+amadiyeh	1	Al ‘Amādīyah	1398	37.09214	43.48769	100
+amado gomes	1	Amado Gómez	2281	18.14773	-93.35579	309
+amado gomez	0	Amado Gómez	2281	18.14773	-93.35579	309
+amado nervo	0	Amado Nervo	2274	17.23107	-92.24581	314
+amador	1	Dublin	3656	37.70215	-121.93579	476
+	1	Lagarterita	2480	9.07944	-79.91389	100
+amadora	0	Amadora	2672	38.75382	-9.23083	525
+amady ounare	0	Amady Ounaré	3201	15.34714	-13.01647	401
+amaga	0	Amagá	644	6.04001	-75.70315	409
+	0	Amaga	2561	8.53083	126.07028	335
+amagansett	0	Amagansett	3645	40.97371	-72.14369	307
+amagasaki	0	Amagasaki	1510	34.71667	135.41667	566
+amagbagan	0	Amagbagan	2548	16.0914	120.5232	339
+amagi	0	Amagi	1520	33.41804	130.65413	463
+	0	Amagi	1522	27.81667	128.9	380
+amagi cho	1	Amagi	1522	27.81667	128.9	380
+amagoro	1	Amagoru	1592	0.63157	34.32773	362
+amagoru	0	Amagoru	1592	0.63157	34.32773	362
+amagunze	0	Amagunze	2374	6.33063	7.65247	398
+amahai	0	Amahai	1298	-3.33984	128.91975	470
+amahani	1	Amahusu	1298	-3.72525	128.1471	100
+amahei	1	Amahai	1298	-3.33984	128.91975	470
+amahoesoe	1	Amahusu	1298	-3.72525	128.1471	100
+amahusu	0	Amahusu	1298	-3.72525	128.1471	100
+amaigbo	0	Amaigbo	2375	5.78917	7.83829	510
+	0	Amaigbo	2373	5.73016	7.1151	100
+amajac	1	Santa María Amajac	2273	20.22852	-98.99823	318	San Salvador
+	1	Santa María Amajac	2273	20.3244	-98.74172	317	Atotonilco el Grande
+	2	Hidalgo Amajac	2271	20.905	-97.62944	310
+amajapuja	1	Amarapura	2109	21.90709	96.04894	538
+amajari	0	Amajari	372	3.65222	-61.37056	414
+amaji	0	Amaji	1510	34.99147	134.75852	405
+amajuka	1	Amayuca	2277	18.72413	-98.79762	372
+amaki	1	Amagi	1520	33.41804	130.65413	463
+amaksak de gerrero	1	Amaxac de Guerrero	2282	19.34661	-98.17057	396
+amakueka	1	Amacueca	2288	20.0116	-103.60015	346
+amakuitlapilko	1	Amacuitlapilco	2277	18.69611	-98.81167	337
+amakusa	0	Amakusa	1515	32.45861	130.19306	492
+amakusak	1	Amacuzac	2277	18.59861	-99.36944	373
+amakuzak	1	Amacuzac	2277	18.59861	-99.36944	373
+amal	0	Åmål	2935	59.051	12.70492	397
+amalapuram	0	Amalāpuram	1371	16.57868	82.00609	473
+amalfhm	1	Umm el Faḥm	1335	32.51758	35.15397	478
+amalfi	0	Amalfi	644	6.91016	-75.07764	399
+	0	Amalfi	1461	40.6349	14.60238	369
+amalfis	1	Amalfi	1461	40.6349	14.60238	369
+amalia	0	Amalia	3843	-27.24836	25.04581	382
+	1	Åmål	2935	59.051	12.70492	397
+	2	Santa Amalia	948	39.01118	-6.01158	364
+amaliada	0	Amaliáda	1125	37.79842	21.35068	422
+amalias	1	Amaliáda	1125	37.79842	21.35068	422
+amalie	2	Charlotte Amalie	3734	18.3419	-64.9307	460
+amalienborg	1	Charlotte Amalie	3734	18.3419	-64.9307	460
+amalienburg	1	Charlotte Amalie	3734	18.3419	-64.9307	460
+amalinalco	2	San Lucas Amalinalco	2269	19.27007	-98.86493	356
+amalner	0	Amalner	1369	21.03983	75.05887	499
+amalou	0	Amalou	1901	30.19153	-8.74873	100
+amambai	0	Amambai	375	-23.10417	-55.22583	459
+amambera	1	Santa Bárbara do Sul	380	-28.35833	-53.24722	391
+amami	0	Amami	1522	28.3769	129.49379	462
+amamlu	1	Spitak	92	40.83131	44.27019	413
+amamth	1	Spitak	92	40.83131	44.27019	413
+aman	1	Amman	1499	31.95522	35.94503	641
+	1	Komtikas	973	6.95766	35.55746	447
+	2	Sri Aman	2309	1.24722	111.45278	468
+	2	Tsagan Aman	2828	47.56276	46.72014	376
+aman garh	1	Amangarh	2565	34.00584	71.92971	462
+aman salekro	0	Aman Salékro	573	7.25208	-5.58005	366
+amanabad	0	Amānābād	1434	34.00784	49.91456	333
+amanalco	2	San Jerónimo Amanalco	2269	19.51796	-98.76158	381
+amanalco de becerra	0	Amanalco de Becerra	2269	19.31667	-100.01667	378	Villa de Allende
+	0	Amanalco de Becerra	2269	19.25316	-100.02011	313	Amanalco
+amanalko de beserra	1	Amanalco de Becerra	2269	19.31667	-100.01667	378	Villa de Allende
+	1	Amanalco de Becerra	2269	19.25316	-100.02011	313	Amanalco
+amanas	1	Amman	1499	31.95522	35.94503	641
+amanat charoem	1	Amnat Charoen	3386	15.85851	104.62883	454
+amancio	0	Amancio	695	20.82876	-77.5786	462
+amancio rodriguez	1	Amancio	695	20.82876	-77.5786	462
+amancy	0	Amancy	1020	46.07294	6.3289	329
+amand	2	Saint-Amand	1023	49.04338	-0.96491	331
+	2	Bruille-Saint-Amand	1016	50.46605	3.50013	318
+	2	Lieu-Saint-Amand	1016	50.27318	3.34624	311
+	2	Saint-Amand	256	50.50611	4.54988	303
+	2	Thun-Saint-Amand	1016	50.47276	3.45115	303
+amand en puisaye	2	Saint-Amand-en-Puisaye	1025	47.52913	3.074	315
+amand les eaux	2	Saint-Amand-les-Eaux	1016	50.44718	3.43076	425
+amand longpre	2	Saint-Amand-Longpré	1019	47.68333	1.01667	304
+amand montrond	2	Saint-Amand-Montrond	1019	46.72284	2.50494	408
+amand sur sevre	2	Saint-Amand-sur-Sèvre	1015	46.86933	-0.79572	312
+amanda	1	Cuba	3634	38.06282	-91.40348	353
+amandara	1	Amondara	3392	39.51435	67.8108	413
+amandelbult	0	Amandelbult	3845	-24.81811	27.29659	441
+amandola	0	Amandola	1472	42.97826	13.35453	327
+amands	2	Sint-Amands	255	51.05645	4.20957	388
+amandsberg	2	Sint-Amandsberg	255	51.05947	3.74943	451
+amanduba	1	Umundugba	2373	5.67597	7.07184	100
+amandugba	1	Umundugba	2373	5.67597	7.07184	100
+amanford	1	Ammanford	1037	51.79279	-3.98833	438
+amanfordas	1	Ammanford	1037	51.79279	-3.98833	438
+amanfornt	1	Ammanford	1037	51.79279	-3.98833	438
+amanfro	1	Amanfrom	1081	5.53532	-0.39827	508
+amanfrom	0	Amanfrom	1081	5.53532	-0.39827	508
+amanganj	0	Amānganj	1377	24.42664	80.03579	414
+amangarh	0	Amangarh	2565	34.00584	71.92971	462
+amangba	1	Bossangoa	520	6.49263	17.45518	474
+amangbo	0	Amangbo	578	6.0206	-4.37141	375
+amangeldi	0	Amangeldi	1712	50.18271	65.18966	100
+amangeldin	1	Amangeldi	1712	50.18271	65.18966	100
+amangeldy	1	Amangeldi	1712	50.18271	65.18966	100
+amangouakro	0	Amangouakro	573	6.86664	-3.76973	340
+amangouakrou	1	Amangouakro	573	6.86664	-3.76973	340
+amani	0	Amani	578	5.69753	-4.72254	384
+	1	Amman	1499	31.95522	35.94503	641
+amani nguessankro	0	Amani-N'Guessankro	578	6.17448	-4.41683	318
+amanikro	0	Amanikro	578	6.17933	-4.63629	337
+amankeldy	1	Amangeldi	1712	50.18271	65.18966	100
+amankro	0	Amankro	573	7.41642	-3.99542	305
+amanli	1	Amanlis	1022	48.00627	-1.47642	320
+amanlis	0	Amanlis	1022	48.00627	-1.47642	320
+amanlix	1	Amanlis	1022	48.00627	-1.47642	320
+amanliz	1	Amanlis	1022	48.00627	-1.47642	320
+amano	1	Amman	1499	31.95522	35.94503	641
+amanpur	0	Amānpur	1366	27.71222	78.73788	402
+amans	1	Amman	1499	31.95522	35.94503	641
+amans soult	2	Saint-Amans-Soult	1027	43.4775	2.48712	327
+amans valtoret	2	Saint-Amans-Valtoret	1027	43.48171	2.49074	302
+amansha	1	Kommunizm	3416	37.61185	61.92482	323
+amant de boixe	2	Saint-Amant-de-Boixe	1015	45.79775	0.13444	307

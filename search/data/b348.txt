@@ -1,0 +1,1304 @@
+#9b12d0181f73
+sul	2	Santa Cruz do Sul	380	-29.7175	-52.42583	514
+	2	Sapucaia do Sul	380	-29.81782	-51.14551	512
+	2	Cruzeiro do Sul	385	-7.62759	-72.67756	495
+	2	São Bento do Sul	374	-26.25028	-49.37861	492
+	2	Cachoeira do Sul	380	-30.03917	-52.89389	490
+	2	Rio do Sul	374	-27.21417	-49.64306	486
+	2	São Francisco do Sul	374	-26.24333	-48.63806	472
+	2	São Mateus do Sul	376	-25.87417	-50.38278	467
+	2	Paraíba do Sul	377	-22.15847	-43.29321	465
+	2	São Lourenço do Sul	380	-31.36528	-51.97833	464
+	2	Campina Grande do Sul	376	-25.30556	-49.05528	464
+	2	Eldorado do Sul	380	-30.08389	-51.61611	462	30.08° S 51.62° W
+	2	Vargem Grande do Sul	373	-21.83222	-46.89361	460
+	2	Rosário do Sul	380	-30.25833	-54.91417	459
+	2	Santa Fé do Sul	373	-20.21111	-50.92583	454
+	2	Caçapava do Sul	380	-30.51436	-53.48496	453
+	2	Rio Branco do Sul	376	-25.19	-49.31417	451
+	2	Laranjeiras do Sul	376	-25.40778	-52.41611	451
+	2	Chapadão do Sul	375	-18.79417	-52.62278	449
+	2	Pilar do Sul	373	-23.81306	-47.71639	444
+	2	Lago Sul	383	-15.84577	-47.88369	442
+	2	Piraí do Sul	376	-24.52611	-49.94861	441
+	2	Encruzilhada do Sul	380	-30.54389	-52.52194	441
+	2	Mimoso do Sul	379	-21.06417	-41.36639	439
+	2	Nova Alvorada do Sul	375	-21.46583	-54.38389	434
+	2	Jandaia do Sul	376	-23.60306	-51.64333	432
+	2	Fátima do Sul	375	-22.37417	-54.51389	431
+	2	Tijucas do Sul	376	-25.92842	-49.18008	425
+	2	Cocal do Sul	374	-28.59914	-49.32334	424
+	2	Tibau do Sul	364	-6.18667	-35.09194	423
+	2	São Pedro do Sul	380	-29.62056	-54.17889	419
+	2	São Benedito do Sul	360	-8.80728	-35.93348	412
+	2	Bocaiúva do Sul	376	-25.20611	-49.115	412
+	2	Boa Esperança do Sul	373	-21.9925	-48.39083	411
+	2	Bom Retiro do Sul	380	-29.60889	-51.94306	409
+	2	Cruzeiro do Sul	380	-29.51278	-51.98528	406
+	2	Alvorada do Sul	376	-22.78028	-51.23111	406
+	2	Palmares do Sul	380	-30.25778	-50.50972	405
+	2	Rio Novo do Sul	379	-20.8625	-40.93639	404
+	2	Centenário do Sul	376	-22.82111	-51.59528	403
+	2	Santa Rosa do Sul	374	-29.13611	-49.7	399
+	2	Agudos do Sul	376	-25.9925	-49.33528	398
+	2	Cerro Grande do Sul	380	-30.59722	-51.75121	396
+	2	São João do Sul	374	-29.22333	-49.81	394
+	2	Monte Alegre do Sul	373	-22.68194	-46.68083	394
+	2	Marilândia do Sul	376	-23.74472	-51.30778	394
+	2	Santa Bárbara do Sul	380	-28.35833	-53.24722	391
+	2	São Vicente do Sul	380	-29.69167	-54.67944	391
+	2	Ametista do Sul	380	-27.36056	-53.18167	388
+	2	Lavras do Sul	380	-30.81306	-53.895	387
+	2	Campo Belo do Sul	374	-27.89917	-50.76083	386
+	2	Santa Clara do Sul	380	-29.46889	-52.0875	384
+	2	Estrela do Sul	378	-18.74556	-47.69278	384
+	2	Salvador do Sul	380	-29.43833	-51.51139	384
+	2	Paraíso do Sul	380	-29.66861	-53.14889	381
+	2	Cambará do Sul	380	-29.04758	-50.14302	380
+	2	São Cristovão do Sul	374	-27.26667	-50.44056	378
+	2	Bandeira do Sul	378	-21.72806	-46.38583	377
+	2	São Pedro do Sul	2681	40.75537	-8.07265	374
+	2	Sentinela do Sul	380	-30.6124	-51.58123	373
+	2	Timbé do Sul	374	-28.83161	-49.84575	373
+	2	Campinas do Sul	380	-27.71583	-52.6275	372
+	2	Tiradentes do Sul	380	-27.39439	-54.08654	371
+	2	Nova Esperança do Sul	380	-29.40994	-54.8285	369
+	2	Caxambu do Sul	374	-27.16027	-52.88094	367
+	2	Novo Horizonte do Sul	375	-22.67222	-53.86056	367
+	2	Ribeirão do Sul	373	-22.78417	-49.93361	367
+	2	Lindóia do Sul	374	-27.05333	-52.06667	366
+	2	Cruzeiro do Sul	376	-22.96194	-52.16056	365
+	2	Cafezal do Sul	376	-23.90222	-53.5125	365
+	2	Flor da Serra do Sul	376	-26.26028	-53.30361	364
+	2	Bom Jesus do Sul	376	-26.19285	-53.59953	360
+	2	Capivari do Sul	380	-30.145	-50.51472	360
+	2	União do Sul	382	-11.53306	-54.35333	359
+	2	Vila Nova do Sul	380	-30.34389	-53.88278	359
+	2	Corumbataí do Sul	376	-24.10111	-52.11972	358
+	2	Murutinga do Sul	373	-20.99333	-51.2775	357
+	2	Brasilândia do Sul	376	-24.19694	-53.52472	357
+	2	Itaúna do Sul	376	-22.73056	-52.88722	355
+	2	Bocaina do Sul	374	-27.74444	-49.94444	355
+	2	Nova Roma do Sul	380	-28.9892	-51.40854	354
+	2	Jundiaí do Sul	376	-23.43667	-50.2475	352
+	2	Itatiba do Sul	380	-27.38504	-52.45556	351
+	2	Esperança do Sul	380	-27.36299	-53.99001	351
+	2	Bom Sucesso do Sul	376	-26.07488	-52.83385	351
+	2	Taquaruçu do Sul	380	-27.39991	-53.46748	350
+	2	Sebastianópolis do Sul	373	-20.655	-49.92111	350
+	2	Diamante do Sul	376	-25.04322	-52.68019	350
+	2	Morrinhos do Sul	380	-29.365	-49.93472	349
+	2	Boa Vista do Sul	380	-29.35083	-51.67583	345
+	2	São Domingos do Sul	380	-28.53083	-51.88778	344
+	2	Cristal do Sul	380	-27.45389	-53.24639	343
+	2	Entre Rios do Sul	380	-27.52806	-52.7325	343
+	2	Formosa do Sul	374	-26.64694	-52.79417	343
+	2	Santa Margarida do Sul	380	-30.33969	-54.08157	342
+	2	Monte Belo do Sul	380	-29.16317	-51.63272	341
+	2	São Valério do Sul	380	-27.78722	-53.93694	341
+	2	São José do Sul	380	-29.53857	-51.48468	338
+	2	Santo Expedito do Sul	380	-27.90833	-51.64472	337
+	2	Pantano do Sul	374	-27.77972	-48.50861	336
+	2	São Valentim do Sul	380	-29.05097	-51.76791	335
+	2	Coqueiros do Sul	380	-28.11875	-52.78185	335
+	2	Lagoa Bonita do Sul	380	-29.49	-53.01333	335
+	2	Benjamin Constant do Sul	380	-27.51	-52.59778	332
+	2	Almirante Tamandaré do Sul	380	-28.11361	-52.91222	330
+	2	Capão Bonito do Sul	380	-28.12667	-51.39389	324
+	2	Ipiranga do Sul	380	-27.93667	-52.42639	324
+	2	Santa Cecília do Sul	380	-28.16111	-51.93111	323
+	2	Santiago do Sul	374	-26.63944	-52.68472	322
+	2	Tupanci do Sul	380	-27.92528	-51.53639	314
+	2	Cassai-Sul	93	-10.58891	21.96974	100
+	2	Buenga-Sul	101	-6.94804	15.86225	100
+	2	Trindade do Sul	380	-27.52104	-52.89495	100
+	2	Guarujá do Sul	374	-26.38482	-53.52589	100
+	2	Colinas do Sul	381	-14.1538	-48.07353	100
+	2	Balneário Barra do Sul	374	-26.4626	-48.61319	100
+	2	Eldorado do Sul	380	-29.99932	-51.30822	100	30.00° S 51.31° W
+sul a	1	Xul-Ha	2279	18.55108	-88.46363	331
+sul brasil	0	Sul Brasil	374	-26.73611	-52.96472	345
+sul brenta	2	Piazzola sul Brenta	1462	45.53845	11.78437	364
+	2	Campolongo sul Brenta	1462	45.8271	11.7008	281
+sul calore	2	Castelvetere sul Calore	1461	40.9298	14.9864	323
+	2	San Mango sul Calore	1461	40.9589	14.97251	282
+sul chiese	2	Acquanegra sul Chiese	1466	45.16404	10.43323	337
+sul clisi	2	Villanuova sul Clisi	1466	45.59938	10.45275	371
+sul clitunno	2	Campello sul Clitunno	1475	42.82685	12.76931	332
+sul crostolo	2	Vezzano sul Crostolo	1463	44.60241	10.54469	338
+sul garda	2	Padenghe sul Garda	1466	45.50787	10.51857	358
+	2	Puegnago sul Garda	1466	45.56679	10.50977	344
+	2	Limone sul Garda	1466	45.8145	10.79278	306
+	2	Torbole sul Garda	1468	45.86951	10.87561	100
+sul garigliano	2	Sant'Ambrogio sul Garigliano	1469	41.39423	13.86891	280
+sul gizio	2	Pettorano sul Gizio	1471	41.97326	13.96001	272
+sul lambro	2	Salerano sul Lambro	1466	45.29657	9.38515	342
+sul mare	2	Vietri sul Mare	1461	40.6702	14.72661	359
+sul metauro	2	Mercatello sul Metauro	1472	43.64677	12.33619	308
+sul mincio	2	Valeggio sul Mincio	1462	45.35333	10.73635	394
+	2	Ponti sul Mincio	1466	45.41208	10.68508	309
+sul naviglio	2	Cernusco sul Naviglio	1466	45.52526	9.33297	446
+	2	Trezzano sul Naviglio	1466	45.42212	9.06342	430
+	2	Ronchetto Sul Naviglio	1466	45.43779	9.13761	386
+	2	Robecco sul Naviglio	1466	45.43662	8.88573	362
+	2	Cumignano sul Naviglio	1466	45.35459	9.83621	263
+sul nera	2	Castelsantangelo sul Nera	1472	42.89379	13.15462	236
+sul panaro	2	San Felice sul Panaro	1463	44.83671	11.13791	386
+	2	Marano sul Panaro	1463	44.45924	10.96879	352
+	2	San Cesario sul Panaro	1463	44.56352	11.03508	351
+	2	Savignano sul Panaro	1463	44.48036	11.0351	343
+sul piave	2	Maserada sul Piave	1462	45.75195	12.31773	362
+sul po	2	Morano sul Po	1467	45.16621	8.36674	310
+	2	Borgofranco sul Po	1466	45.04658	11.2093	263
+sul rubicone	2	Savignano sul Rubicone	1463	44.09009	12.39935	417
+sul sangro	2	Montebello sul Sangro	1471	41.98663	14.32402	211
+sul santerno	2	Sant'Agata sul Santerno	1463	44.44351	11.86112	338
+sul sarno	2	San Marzano sul Sarno	1461	40.77801	14.58006	398
+sul senio	2	Palazzuolo sul Senio	1470	44.11298	11.5427	295
+sul seveso	2	Lentate sul Seveso	1466	45.67637	9.11774	404
+sul sile	2	Casale sul Sile	1462	45.59638	12.32655	390
+sul tavo	2	Cappelle sul Tavo	1471	42.47709	14.10735	353
+sul tirino	2	Bussi sul Tirino	1471	42.21321	13.82511	339
+sul trasimeno	2	Passignano sul Trasimeno	1475	43.19043	12.13535	365
+	2	Tuoro sul Trasimeno	1475	43.20654	12.07465	336
+sul trigno	2	Celenza sul Trigno	1471	41.87198	14.57893	297
+sul tusciano	2	Olevano sul Tusciano	1461	40.65721	15.02305	381
+sul velino	2	Colli sul Velino	1469	42.49828	12.78153	273
+sula	0	Sula	2549	15.45725	120.39553	354
+	0	Sula	1231	15.24765	-88.56047	340
+	1	Rajcë	74	41.09028	20.57639	393
+	1	Santiago Zula	2269	19.21931	-98.8898	336
+	2	San Pedro Sula	1218	15.50585	-88.02588	590
+sulaco	0	Sulaco	1223	14.91667	-87.26667	426
+sulahan	0	Sulahan	1310	-8.421	115.3479	100
+sulaija	1	Suleja	2355	9.18059	7.17939	521
+sulaimaniya	1	Sulaymaniyah	1406	35.56496	45.4329	594
+sulaimaniyya	1	Sulaymaniyah	1406	35.56496	45.4329	594
+sulaiyil	1	As Sulayyil	2874	20.46067	45.57792	438
+sulak	0	Sulak	2819	43.27342	47.51463	383
+	0	Sulak	3482	37.41399	41.96156	316	İdil İlçesi
+	0	Sulak	3482	37.29508	42.13425	316	Cizre İlçesi
+	1	Novyy Sulak	2819	43.21	46.823	344
+sulak sjur mer	1	Soulac-sur-Mer	1015	45.51068	-1.12524	348
+sulakli	1	Of	3508	40.94055	40.25918	450
+sulakujurt	1	Sulakyurt	3493	40.15733	33.716	382
+sulakyurt	0	Sulakyurt	3493	40.15733	33.716	382
+sulam	0	Sūlam	1331	32.60598	35.33435	347
+sulam tsor	1	Kfar Rosh HaNiqra	1331	33.08571	35.11588	314
+sulana	1	Sullana	2499	-4.90389	-80.68528	521
+sulang	1	Sulang Tengah	1295	-6.8065	111.3806	100
+sulang tengah	0	Sulang Tengah	1295	-6.8065	111.3806	100
+sulangan	0	Sulangan	2550	11.1373	123.7228	366
+	0	Sulangan	2546	10.936	125.8264	348
+	0	Sulangan	2547	10.83	122.69	336
+sularesti	1	Poienile-Mogoş	2741	46.28333	23.28333	304
+sulat	0	Sulat	2546	11.81028	125.45444	367
+sulau	1	Sułów	2582	51.49966	17.16811	315
+sulaveh	1	Sarvābād	1423	35.3126	46.3669	371
+sulaver	1	Shaumiani	1057	41.35134	44.7645	349
+sulayman	1	Soliman	3423	36.69639	10.49167	465
+sulaymaniyah	0	Sulaymaniyah	1406	35.56496	45.4329	594
+sulaymaniyya	1	Sulaymaniyah	1406	35.56496	45.4329	594
+sulayyil	2	As Sulayyil	2874	20.46067	45.57792	438
+sulbiate	0	Sulbiate	1466	45.64047	9.42762	361
+sulbiny gorne	0	Sulbiny Górne	2572	51.87321	21.63174	301
+sulc o ren	1	Soultz-Haut-Rhin	1018	47.88849	7.2286	384
+sulc su fore	1	Soultz-sous-Forêts	1018	48.93693	7.8811	343
+sulcmat	1	Soultzmatt	1018	47.96188	7.23759	334
+suldeh	1	Nūr	1419	36.57168	52.0153	443
+sulduz	1	Fesendūz	1422	37.109	45.8639	339
+sule tankar kar	1	Sule Tankarkar	2379	12.66686	9.22828	100
+sule tankarka	1	Sule Tankarkar	2379	12.66686	9.22828	100
+sule tankarkar	0	Sule Tankarkar	2379	12.66686	9.22828	100
+sulebhavi	0	Sulebhāvi	1370	15.89572	74.65494	393
+sulebkent	1	Mayrtup	2794	43.20348	46.13215	403
+sulechow	0	Sulechów	2580	52.08362	15.62513	426
+sulechuvas	1	Sulechów	2580	52.08362	15.62513	426
+sulecin	0	Sulęcin	2574	52.44429	15.11676	400
+suleczyno	0	Sulęczyno	2581	54.23302	17.7733	318
+sulehdeh	1	Nūr	1419	36.57168	52.0153	443
+sulehova	1	Sulechów	2580	52.08362	15.62513	426
+suleija	1	Suleja	2355	9.18059	7.17939	521
+suleimanaga	1	Myrsíni	1125	37.92117	21.237	309
+suleimania	1	Sulaymaniyah	1406	35.56496	45.4329	594
+suleimaniya	1	Sulaymaniyah	1406	35.56496	45.4329	594
+suleimaniyah	1	Sulaymaniyah	1406	35.56496	45.4329	594
+suleimanlak	1	Spasovo	293	43.70168	28.30399	100
+suleja	0	Suleja	2355	9.18059	7.17939	521
+	1	Mezhevoy	2799	55.17111	58.78139	370
+sulejewo	1	Sułów	2582	51.49966	17.16811	315
+sulejmanie	1	Sulaymaniyah	1406	35.56496	45.4329	594
+sulejmanija	1	Sulaymaniyah	1406	35.56496	45.4329	594
+sulejov	1	Sulejów	2576	51.35436	19.88538	380
+sulejova	1	Sulejów	2576	51.35436	19.88538	380
+sulejovek	1	Sulejówek	2572	52.25221	21.26902	427
+sulejow	0	Sulejów	2576	51.35436	19.88538	380
+sulejowek	0	Sulejówek	2572	52.25221	21.26902	427
+sulejuv	1	Sulejów	2576	51.35436	19.88538	380
+sulejuvek	1	Sulejówek	2572	52.25221	21.26902	427
+sulejuveka	1	Sulejówek	2572	52.25221	21.26902	427
+sulek	0	Sülek	3450	36.81989	31.48016	305
+sulekhau	1	Sulechów	2580	52.08362	15.62513	426
+sulekhov	1	Sulechów	2580	52.08362	15.62513	426
+sulekhuv	1	Sulechów	2580	52.08362	15.62513	426
+sulekler	0	Sülekler	3450	37.13333	30.08333	304
+suleman	1	Sleman	1292	-7.71556	110.35556	475
+sulemannagar	2	Kirāri Sulemānnagar	1393	28.69736	77.0648	545
+sulen sjur obans	1	Soulaines-sur-Aubance	1021	47.3643	-0.5229	310
+sulencin	1	Sulęcin	2574	52.44429	15.11676	400
+suleoglu	1	Süloğlu	3521	41.76901	26.90999	100
+suleqan	0	Sūleqān	1418	35.82209	51.26476	370
+suler e bur	1	Soulaire	1021	47.57901	-0.55281	310
+suleswaranpatti	0	Sūleswaranpatti	1363	10.63885	77.00843	430
+suleta	1	Solothurn	546	47.20791	7.53714	422
+suletea	0	Şuletea	2736	46.289	27.912	341
+suleya	1	Mezhevoy	2799	55.17111	58.78139	370
+suleymania	1	Sulaymaniyah	1406	35.56496	45.4329	594
+suleymaniye	1	Sulaymaniyah	1406	35.56496	45.4329	594
+suleymaniyya	1	Sulaymaniyah	1406	35.56496	45.4329	594
+suleymanli	0	Süleymanlı	3452	38.98389	27.77556	357
+	0	Süleymanlı	3481	37.87607	36.83276	272
+	1	Çardak	3481	38.09171	36.82356	100
+suleymanobasi	0	Süleymanobası	3468	37.25167	37.55121	327
+sulfeld	0	Sülfeld	756	53.8008	10.23072	353
+sulferinum	1	Solferino	1466	45.37236	10.56648	325
+sulfri	1	Solferino	1466	45.37236	10.56648	325
+sulfur creek	1	Turtle Creek	3639	40.4059	-79.82505	372
+sulgar	1	Shelū Gerd	1427	36.57305	59.23547	313
+sulgen	0	Sulgen	553	47.53967	9.18585	353
+sulgen tg	1	Sulgen	553	47.53967	9.18585	353
+sulgerd	1	Shelū Gerd	1427	36.57305	59.23547	313
+sulgird	1	Shelū Gerd	1427	36.57305	59.23547	313
+suli	1	Sult	74	40.88472	20.09944	100
+sulibele	0	Sūlibele	1370	13.1844	77.80141	398
+sulice	0	Sulice	731	49.92562	14.55663	344
+sulieg	1	Sucé-sur-Erdre	1021	47.33333	-1.53333	380
+suligata	1	Racoviţa	2752	45.3	27.45	315
+sulikow	0	Sulików	2582	51.07624	15.06792	331
+sulin	1	Shulin	3552	24.99085	121.42199	526
+	2	Krasnyy Sulin	2786	47.89246	40.07185	464
+sulina	0	Sulina	2750	45.15564	29.65403	365
+	0	Sulina	376	-25.70194	-52.72222	354
+sulinas	1	Shulin	3552	24.99085	121.42199	526
+suline su ballon	1	Souligné-sous-Ballon	1021	48.13988	0.2361	303
+sulingen	0	Sulingen	754	52.68291	8.81268	411
+sulinowo	1	Borne Sulinowo	2585	53.57661	16.53395	364
+sulit	0	Sulit	2554	6.23611	125.02056	370
+sulita	0	Sulița	2740	47.65	26.91667	314
+	1	Novoselytsya	3609	48.21812	26.26766	388	Chernivetskyi Raion
+	1	Novoselytsya	3609	48.43355	26.98904	340	Dnistrovskyi Raion
+	2	Moldova Suliţa	2734	47.68333	25.25	332
+sulita targ	1	Novoselytsya	3609	48.21812	26.26766	388	Chernivetskyi Raion
+	1	Sulița	2740	47.65	26.91667	314
+sulita tirg	1	Sulița	2740	47.65	26.91667	314
+sulitair	0	Sulitair	1288	-0.61258	100.64788	100
+sulitsa noua	1	Novoselytsya	3609	48.21812	26.26766	388	Chernivetskyi Raion
+sulitsa nova	1	Novoselytsya	3609	48.21812	26.26766	388	Chernivetskyi Raion
+sulitu	1	Soleto	1460	40.18781	18.2063	371
+sulitz	1	Sulice	731	49.92562	14.55663	344
+suljana	1	Sullana	2499	-4.90389	-80.68528	521
+suljukta	1	Suluktu	1604	39.93652	69.56779	418
+sulkava	0	Sulkava	991	61.78691	28.37299	337
+sulkovice	1	Sułkowice	2574	49.84053	19.80097	380	Powiat myślenicki
+sulkowice	0	Sułkowice	2574	49.84053	19.80097	380	Powiat myślenicki
+	0	Sułkowice	2574	49.81932	19.35988	369	Powiat wadowicki
+	0	Sułkowice	2572	51.9231	21.08929	305
+sulla marcellana	2	Montesano sulla Marcellana	1461	40.2761	15.7039	320
+sulla marrucina	2	San Martino sulla Marrucina	1471	42.22419	14.21577	271
+sulla secchia	2	Concordia sulla Secchia	1463	44.91258	10.98802	369
+	2	Prignano sulla Secchia	1463	44.43836	10.6919	355
+sulla sponda del lago maggiore	2	Pino sulla Sponda del Lago Maggiore	1466	46.10078	8.73873	241
+sulla strada del vino	2	Caldaro sulla Strada del Vino	1468	46.41326	11.24616	379
+	2	Magrè sulla Strada del Vino	1468	46.28791	11.21068	302
+	2	Cortaccia sulla Strada del Vino	1468	46.31401	11.22388	297
+	2	Cortina sulla Strada del Vino	1468	46.26941	11.22188	281
+sulladda	2	Trezzo sull'Adda	1466	45.60523	9.51417	407
+sullana	0	Sullana	2499	-4.90389	-80.68528	521
+	2	Nuevo Sullana	2499	-4.92108	-80.72695	374
+sullarno	2	Santa Croce sull'Arno	1470	43.71709	10.77242	407
+	2	Rignano sull'Arno	1470	43.72145	11.45183	353
+sulldorf	0	Sülldorf	757	53.5786	9.79985	397
+sullia	1	Sullya	1370	12.561	75.38741	430
+sulligent	0	Sulligent	3617	33.90177	-88.13448	327
+sullija	1	Sullya	1370	12.561	75.38741	430
+sullivan	0	Sullivan	3634	38.2081	-91.16042	385
+	0	Sullivan	3633	39.59948	-88.60784	365
+	0	Sullivan	3622	39.09532	-87.40585	362
+	0	Sullivan	3643	44.52036	-68.19668	309
+	1	Phelps	3645	42.95756	-77.05747	329
+	2	Tam O'Shanter-Sullivan	469	43.77977	-79.29502	414
+sullivan city	0	Sullivan City	3618	26.27757	-98.56363	362
+sullivan harbor	1	Sullivan	3643	44.52036	-68.19668	309
+sullivans island	0	Sullivans Island	3628	32.76323	-79.83675	326
+sullivans station	1	Sullivan	3634	38.2081	-91.16042	385
+sullivanuv ostrov	1	Sullivans Island	3628	32.76323	-79.83675	326
+sullo ionio	2	San Vito Sullo Ionio	1456	38.70749	16.40862	321
+	2	Isca sullo Ionio	1456	38.60103	16.5201	260
+sulloglio	2	Palazzolo sull'Oglio	1466	45.59665	9.88688	425
+	2	Canneto sull'Oglio	1466	45.15163	10.38282	360
+sullurium	1	Sanluri	1457	39.56176	8.89969	389
+sully	1	Sully-sur-Loire	1019	47.76372	2.37238	380
+	2	Vallon-en-Sully	1020	46.53629	2.60804	325
+sully sur loire	0	Sully-sur-Loire	1019	47.76372	2.37238	380
+sullya	0	Sullya	1370	12.561	75.38741	430
+sulm	2	Kaindorf an der Sulm	145	46.79248	15.53879	339
+sulmezhice	1	Sulmierzyce	2584	51.60594	17.53053	345
+sulmezice	1	Sulmierzyce	2584	51.60594	17.53053	345
+sulmierzyce	0	Sulmierzyce	2584	51.60594	17.53053	345
+	0	Sulmierzyce	2576	51.18456	19.19595	315
+sulmjezhice	1	Sulmierzyce	2584	51.60594	17.53053	345
+sulmo	1	Sulmona	1471	42.04945	13.92578	432
+sulmona	0	Sulmona	1471	42.04945	13.92578	432
+sulmtal	2	Sankt Peter im Sulmtal	145	46.756	15.252	274
+	2	Sankt Martin im Sulmtal	145	46.75611	15.29722	100
+sulniac	0	Sulniac	1022	47.67589	-2.57201	338
+sulnieg	1	Sulniac	1022	47.67589	-2.57201	338
+suloglu	0	Süloğlu	3521	41.76901	26.90999	100
+sulop	0	Sulop	2556	6.59861	125.34361	382
+suloszowa	0	Sułoszowa	2574	50.26789	19.73282	362
+sulow	0	Sułów	2582	51.49966	17.16811	315
+	0	Sułów	2571	50.90661	22.36061	305	Powiat kraśnicki
+	0	Sułów	2571	50.77099	22.95593	267	Powiat zamojski
+sulpher hill	1	Geneva	3622	39.39172	-85.71998	312	Shelby County
+sulpher spring	1	Arbutus	3626	39.25455	-76.69997	431
+sulphur	0	Sulphur	3625	30.23659	-93.37738	431
+	0	Sulphur	3638	34.50787	-96.96835	371
+	2	Port Sulphur	3625	29.48049	-89.69395	325
+sulphur city	1	Sulphur	3625	30.23659	-93.37738	431
+sulphur hill	1	Geneva	3622	39.39172	-85.71998	312	Shelby County
+sulphur mine station	1	Sulphur	3625	30.23659	-93.37738	431
+sulphur springs	0	Sulphur Springs	3618	33.13845	-95.60107	421
+	0	Sulphur Springs	3630	34.18065	-92.12348	305
+	1	Arbutus	3626	39.25455	-76.69997	431
+	1	Clifton Springs	3645	42.96173	-77.13998	332
+	1	New Windsor	3626	39.54205	-77.10804	315
+	1	Olla	3625	31.90294	-92.24319	314
+	1	Gretna	3619	36.95375	-79.35891	310
+	2	White Sulphur Springs	3640	37.79651	-80.29757	339
+	2	White Sulphur Springs	3664	46.54828	-110.90216	296
+	2	Hot Sulphur Springs	3659	40.07304	-106.1028	284
+sulpice	1	Saint-Sulpice-de-Pommeray	1019	47.6	1.26667	329
+	2	Saint-Sulpice	1015	44.91272	-0.39576	363
+	2	Saint-Sulpice	1016	49.35049	2.12314	306
+sulpice de cognac	2	Saint-Sulpice-de-Cognac	1015	45.76024	-0.38223	309
+sulpice de faleyrens	2	Saint-Sulpice-de-Faleyrens	1015	44.87454	-0.19045	326
+sulpice de pommeray	2	Saint-Sulpice-de-Pommeray	1019	47.6	1.26667	329
+sulpice de royan	2	Saint-Sulpice-de-Royan	1015	45.67162	-1.01218	339
+sulpice la foret	2	Saint-Sulpice-la-Forêt	1022	48.21769	-1.57961	316
+sulpice la montagne	1	Saint-Sulpice-sur-Risle	1023	48.78063	0.65739	320
+sulpice la pointe	2	Saint-Sulpice-la-Pointe	1027	43.775	1.68511	383
+sulpice le gueretois	2	Saint-Sulpice-le-Guérétois	1015	46.20028	1.82868	329
+sulpice les feuilles	2	Saint-Sulpice-les-Feuilles	1015	46.31826	1.36753	310
+sulpice sur leze	2	Saint-Sulpice-sur-Lèze	1027	43.32888	1.32227	327
+sulpice sur risle	2	Saint-Sulpice-sur-Risle	1023	48.78063	0.65739	320
+sulsted	0	Sulsted	766	57.16343	9.95667	317
+sulstorf	0	Sülstorf	750	53.51009	11.37584	301
+sult	0	Sult	74	40.88472	20.09944	100
+sulta	1	Sult	74	40.88472	20.09944	100
+sultah al jadidah	2	As Sulţah al Jadīdah	2724	25.2604	51.51403	414
+sultan	0	Sultan	3663	47.8626	-121.81651	368
+	0	Sulţān	1873	31.09396	20.22329	357
+	0	Sultan	3521	41.0254	26.45235	307
+	2	Shahr Sultan	2564	29.57517	71.02209	421
+	2	Kot Sultan	2564	30.7737	70.93125	400
+sultan abdal mahallesi	2	Pir Sultan Abdal Mahallesi	3461	39.93992	44.05516	337
+sultan bakhwa	1	Markaz-e Ḩukūmat-e Sulţān-e Bakwāh	33	32.24139	62.94936	100
+sultan bakwa	1	Markaz-e Ḩukūmat-e Sulţān-e Bakwāh	33	32.24139	62.94936	100
+sultan bochala	1	Krymka	3586	45.70453	34.18782	318
+sultan e bakwah	1	Markaz-e Ḩukūmat-e Sulţān-e Bakwāh	33	32.24139	62.94936	100
+sultan hamud	0	Sultan Hamud	1557	-2.02042	37.37212	394
+sultan kudarat	0	Sultan Kudarat	2558	7.22889	124.25778	510
+sultan naga dimaporo	0	Sultan Naga Dimaporo	2552	7.7959	123.7145	378
+sultan pur	0	Sultan Pur	1393	28.49555	77.16112	418
+	1	Sulţānpūr-e ‘Ulyā	20	34.41204	70.29634	100
+sultan pur majra	0	Sultan Pur Majra	1393	28.68966	77.07648	526
+sultan sa barongis	0	Sultan sa Barongis	2558	6.8	124.63667	459
+sultana	0	Sultana	2769	44.26062	26.85424	306
+sultanabad	1	Arāk	1434	34.09493	49.69809	570
+	1	Eqbāliyeh	1429	36.23081	49.92499	474
+	1	Sultonobod	3700	40.76461	72.97647	430
+	1	Solţānābād	1427	36.40352	58.03894	100	36.40° N 58.04° E
+sultanah	0	Sulţānah	2866	24.49258	39.58572	598
+sultanahmet	0	Sultanahmet	3503	41.00397	28.97884	285
+sultanakh	1	Sulţānah	2866	24.49258	39.58572	598
+sultanbejlij	1	Sultanbeyli	3503	40.96072	29.27067	555
+sultanbeyli	0	Sultanbeyli	3503	40.96072	29.27067	555
+sultandagi	0	Sultandağı	3457	38.53111	31.22806	388
+sultane bakwa	1	Markaz-e Ḩukūmat-e Sulţān-e Bakwāh	33	32.24139	62.94936	100
+sultanganj	0	Sultānganj	1376	25.23831	86.73559	472
+sultangazi	0	Sultangazi	3503	41.10652	28.86847	564
+sultangazij	1	Sultangazi	3503	41.10652	28.86847	564
+sultanhani	0	Sultanhanı	3472	38.2471	33.54961	100
+sultanhisar	0	Sultanhisar	3477	37.88989	28.15436	380
+sultani	2	Sumusţā as Sulţānī	919	28.91667	30.85	457
+sultani parni	1	Anushavan	86	40.65008	43.98053	331
+sultaniye	1	Karapınar	3458	37.71596	33.55064	469
+	1	Solţānīyeh	1438	36.43318	48.79471	388
+sultaniyeh	1	Solţānīyeh	1438	36.43318	48.79471	388
+sultankoey	0	Sultanköy	3507	41.02139	27.98861	343
+sultankoy	0	Sultanköy	3507	41.02139	27.98861	343
+	1	Sultan	3521	41.0254	26.45235	307
+sultanmut	1	Doğansu	3451	39.13248	42.73249	369
+sultanpur	0	Sultānpur	1366	26.25788	82.07269	504
+	0	Sultanpur	1383	31.21468	75.19602	423
+	0	Sultānpur	1377	23.13812	77.93404	401
+	0	Sultanpur	1369	20.08695	76.5187	394
+	0	Sultānpur	1381	29.75534	78.11034	393
+	1	Kulu	1368	31.95835	77.10823	430
+sultanpur e uelya	1	Sulţānpūr-e ‘Ulyā	20	34.41204	70.29634	100
+sultanpur e ulja	1	Sulţānpūr-e ‘Ulyā	20	34.41204	70.29634	100
+sultanpur e ulya	0	Sulţānpūr-e ‘Ulyā	20	34.41204	70.29634	100
+sultanpur lodhi	1	Sultanpur	1383	31.21468	75.19602	423
+sultanpure ulya	1	Sulţānpūr-e ‘Ulyā	20	34.41204	70.29634	100
+sultanpuri ulia	1	Sulţānpūr-e ‘Ulyā	20	34.41204	70.29634	100
+sulte	1	Sult	74	40.88472	20.09944	100
+sultepec	1	Sultepec de Pedro Ascencio de Alquisiras	2269	18.85852	-99.96628	356
+	2	San Felipe Sultepec	2282	19.59083	-98.61528	305
+sultepec de alquiciras	1	Sultepec de Pedro Ascencio de Alquisiras	2269	18.85852	-99.96628	356
+sultepec de pedro	1	Sultepec de Pedro Ascencio de Alquisiras	2269	18.85852	-99.96628	356
+sultepec de pedro ascencio	1	Sultepec de Pedro Ascencio de Alquisiras	2269	18.85852	-99.96628	356
+sultepec de pedro ascencio alquisiras	1	Sultepec de Pedro Ascencio de Alquisiras	2269	18.85852	-99.96628	356
+sultepec de pedro ascencio de alquisiras	0	Sultepec de Pedro Ascencio de Alquisiras	2269	18.85852	-99.96628	356
+sultepek	1	Sultepec de Pedro Ascencio de Alquisiras	2269	18.85852	-99.96628	356
+sulti	1	Sult	74	40.88472	20.09944	100
+sultonobod	0	Sultonobod	3700	40.76461	72.97647	430
+sultonpur e uljo	1	Sulţānpūr-e ‘Ulyā	20	34.41204	70.29634	100
+sultukovo	1	Koprinka	295	42.63333	25.33333	336
+sultz	1	Soultz-Haut-Rhin	1018	47.88849	7.2286	384
+sulu	1	Jolo	2558	6.05222	121.00222	500
+suluca	0	Suluca	3453	36.97812	35.57527	366
+	1	Suluova	3519	40.83129	35.64788	468
+sulucan	0	Sulucan	2549	14.79448	120.92594	376
+suluk	0	Sulūk	3266	36.59596	39.1299	100
+	1	Jolo	2558	6.05222	121.00222	500
+suluklu	0	Sülüklü	3458	38.88111	32.3425	100
+suluktu	0	Suluktu	1604	39.93652	69.56779	418
+sulukulskiy	1	Yul’yevka	1712	52.11775	64.27539	100
+sulung	2	Parit Sulung	2303	1.976	102.8835	492
+suluova	0	Suluova	3519	40.83129	35.64788	468
+suluq	1	Qaryat Sulūq	1873	31.66818	20.25205	430
+	1	Sulūk	3266	36.59596	39.1299	100
+sulur	0	Sulur	1363	11.02427	77.12565	445
+sulurpet	1	Sūlūru	1371	13.7	80.01667	458
+sulurpeta	1	Sūlūru	1371	13.7	80.01667	458
+suluru	0	Sūlūru	1371	13.7	80.01667	458
+sulusaray	0	Sulusaray	3499	39.99389	36.08404	361
+sulya	1	Sullya	1370	12.561	75.38741	430
+sulysap	0	Sülysáp	1276	47.45206	19.53369	393
+sulyukta	1	Suluktu	1604	39.93652	69.56779	418
+sulz	0	Sulz	150	47.28721	9.65183	344
+	0	Sulz	543	47.53954	8.78887	310
+	0	Sulz	542	47.53602	8.09628	309
+	1	Sulz am Neckar	748	48.36241	8.63309	411
+	1	Soultz-Haut-Rhin	1018	47.88849	7.2286	384
+sulz ag	1	Sulz	542	47.53602	8.09628	309
+sulz am neckar	0	Sulz am Neckar	748	48.36241	8.63309	411
+sulz unterm wald	1	Soultz-sous-Forêts	1018	48.93693	7.8811	343
+sulza	2	Bad Sulza	744	51.08929	11.62474	348
+sulzano	0	Sulzano	1466	45.68732	10.09988	321
+sulzbach	0	Sulzbach	758	49.29882	7.05696	421
+	0	Sulzbach	746	50.13396	8.52797	395
+	0	Sülzbach	748	49.14704	9.34006	326
+	1	Sulzbach-Rosenberg	747	49.50126	11.74598	429
+	1	Sulzbach am Main	747	49.91149	9.15315	385
+	1	Sulzbach an der Murr	748	49.00303	9.5003	374
+	1	Solčava	3010	46.41955	14.69369	235
+sulzbach am main	0	Sulzbach am Main	747	49.91149	9.15315	385
+sulzbach an der murr	0	Sulzbach an der Murr	748	49.00303	9.5003	374
+sulzbach rosenberg	0	Sulzbach-Rosenberg	747	49.50126	11.74598	429
+sulzbach saar	1	Sulzbach	758	49.29882	7.05696	421
+sulzberg	0	Sulzberg	747	47.66033	10.34991	366
+	0	Sulzberg	150	47.52178	9.91353	317
+sulzburg	0	Sulzburg	748	47.84116	7.70777	344
+sulzdorf	0	Sulzdorf	747	49.65002	9.90389	311
+sulze	2	Bad Sülze	750	54.11084	12.66054	329
+sulzemoos	0	Sulzemoos	747	48.29107	11.26356	340
+sulzermoos	1	Sulzemoos	747	48.29107	11.26356	340
+sulzfeld	0	Sulzfeld	748	49.10472	8.85583	367
+	0	Sulzfeld	747	50.25972	10.40525	326
+sulzfeld am main	0	Sulzfeld am Main	747	49.70694	10.13248	311
+sulzhe sjur uett	1	Soulgé-sur-Ouette	1021	48.06106	-0.57059	301
+sulzheim	0	Sulzheim	747	49.95	10.33333	331
+	0	Sulzheim	749	49.84306	8.09167	303
+sulzmatt	1	Soultzmatt	1018	47.96188	7.23759	334
+sulztal	1	Sulztal an der Weinstraße	145	46.676	15.549	209
+sulztal an der weinstrasse	0	Sulztal an der Weinstraße	145	46.676	15.549	209
+sum	2	Tan Sum	3355	15.31569	105.15464	100
+sum ag	1	Sumag	2547	10.60139	122.91924	427
+suma	1	Suma de Hidalgo	2278	21.08643	-89.14766	327
+	2	Noyon Suma	2125	43.17361	102.13194	100
+	2	San Pedro de Suma	884	-0.21776	-79.54118	100
+suma de hidalgo	0	Suma de Hidalgo	2278	21.08643	-89.14766	327
+suma de idalgo	1	Suma de Hidalgo	2278	21.08643	-89.14766	327
+sumabnit	0	Sumabnit	2548	16.0303	120.5832	363
+sumacarcel	1	Sumacàrcer	949	39.1	-0.63333	312
+sumacarcer	0	Sumacàrcer	949	39.1	-0.63333	312
+sumad	1	Sumy	3589	50.91741	34.79906	541
+sumae	1	Sumy	3589	50.91741	34.79906	541
+sumag	0	Sumag	2547	10.60139	122.91924	427
+sumagui	0	Sumagui	2553	12.79532	121.47401	354
+sumai	1	Sumy	3589	50.91741	34.79906	541
+sumaicha	1	Ad Dujayl	1400	33.84667	44.23444	442
+sumaichah	1	Ad Dujayl	1400	33.84667	44.23444	442
+sumaika	1	Ad Dujayl	1400	33.84667	44.23444	442
+sumaikcheh	1	Ad Dujayl	1400	33.84667	44.23444	442
+sumaila	0	Sumaila	2360	11.53011	8.95593	100
+sumaitheerthapuram	1	Shenkottai	1363	8.97741	77.24633	443
+sumajl	1	Sumayl	1398	36.85823	42.8482	518
+sumalig	0	Sumalig	2551	7.9986	123.6627	350
+sumampa	0	Sumampa	130	-29.38243	-63.47683	368
+suman	1	Soumagne	256	50.61385	5.74679	418
+	1	Tsuman	3604	50.83059	25.88336	100
+sumandang	0	Sumandang	1322	-6.5068	106.329	100
+sumar	0	Sumar	2410	53.18333	6	314
+sumaraga	1	Zumarraga	960	43.08858	-2.31408	399
+sumaras	1	Sumar	2410	53.18333	6	314
+sumare	0	Sumaré	373	-22.82194	-47.26694	545
+sumarraga	1	Zumarraga	960	43.08858	-2.31408	399
+sumaruie puri jerusafu	1	Šmarje pri Jelšah	3016	46.22722	15.51917	325
+sumarutono obu paki	1	Šmartno ob Paki	3014	46.33333	15.03333	281
+sumarutono puri ritiji	1	Šmartno pri Litiji	3013	46.04399	14.84482	316
+sumas	0	Sumas	3663	49.00012	-122.26488	314
+sumas city	1	Sumas	3663	49.00012	-122.26488	314
+sumatac	0	Šumatac	234	45.09743	15.85818	370
+sumatar	1	Yardımcı	3486	37.02091	39.00533	100
+sumave	2	Kout na Šumavě	740	49.40255	13.00208	306
+sumayil	1	Samā’il	2471	23.29838	57.9531	491
+sumaykah	1	Ad Dujayl	1400	33.84667	44.23444	442
+sumayl	0	Sumayl	1398	36.85823	42.8482	518
+sumaምፓ	1	Sumampa	130	-29.38243	-63.47683	368
+sumbadora	1	La Zumbadora	1230	15.01433	-88.90117	304
+sumbal	0	Sumbal	1362	34.23072	74.6472	418
+sumbas	0	Sumbas	3488	37.4513	36.02349	100
+sumbatan diza	0	Sumbatan-diza	164	38.94804	45.82572	301
+sumbauanga	1	Sumbawanga	3571	-7.96667	31.61667	548
+sumbavanga	1	Sumbawanga	3571	-7.96667	31.61667	548
+sumbawa	1	Sumbawa Besar	1305	-8.49317	117.42024	480
+sumbawa besar	0	Sumbawa Besar	1305	-8.49317	117.42024	480
+sumbawanga	0	Sumbawanga	3571	-7.96667	31.61667	548
+sumbe	0	Sumbe	104	-11.20605	13.84371	531
+sumber	0	Sumber	1297	-6.76028	108.48306	499
+	0	Sumber	1295	-6.7978	111.2572	100
+	0	Sümber	2134	47.65858	118.51014	100
+	1	Choyr	2138	46.36111	108.36111	402	46.36° N 108.36° E
+	1	Javhlant	2129	48.80189	105.924	100
+sumber suma	1	Choyr	2138	46.36111	108.36111	402	46.36° N 108.36° E
+sumberan	0	Sumberan	1291	-8.3426	113.606	100	Kabupaten Jember
+	0	Sumberan	1291	-8.4003	114.2681	100	Kabupaten Banyuwangi
+sumberanjar	1	Sumberanyar	1291	-7.7824	114.2997	100
+sumberanyar	0	Sumberanyar	1291	-7.7824	114.2997	100
+sumberbaba	0	Sumberbaba	1301	-1.8188	136.7576	100
+sumberbaru	0	Sumberbaru	1291	-8.1177	113.3887	100
+sumberdjambe	1	Sumberjambe	1291	-8.0699	113.9002	100
+sumberdjati	1	Sumberjati	1291	-8.1873	113.8799	100
+sumbergedong	0	Sumbergedong	1291	-8.0525	111.7078	100
+sumberjambe	0	Sumberjambe	1291	-8.0699	113.9002	100
+sumberjati	0	Sumberjati	1291	-8.1873	113.8799	100
+sumbermandjing	1	Sumbermanjing Wetan	1291	-8.2807	112.6896	100
+sumbermandjing wetan	1	Sumbermanjing Wetan	1291	-8.2807	112.6896	100
+sumbermanjing wetan	0	Sumbermanjing Wetan	1291	-8.2807	112.6896	100
+sumberpucung	0	Sumberpucung	1291	-8.15856	112.48292	455
+sumberputjung	1	Sumberpucung	1291	-8.15856	112.48292	455
+sumberrejo	0	Sumberrejo	1291	-8.1868	113.0718	100
+sumbilca	0	Sumbilca	2507	-11.4075	-76.82	266
+sumbilla	1	Sunbilla	958	43.16667	-1.66667	100
+sumbul	0	Sumbul	1289	2.741	98.3975	100
+sumbur	1	Choyr	2138	46.36111	108.36111	402	46.36° N 108.36° E
+sumbur somon	1	Choyr	2138	46.36111	108.36111	402	46.36° N 108.36° E
+sumbur sume	1	Choyr	2138	46.36111	108.36111	402	46.36° N 108.36° E
+sumbur sumu	1	Choyr	2138	46.36111	108.36111	402	46.36° N 108.36° E
+sumbuya	0	Sumbuya	3182	7.64789	-11.9606	385
+sumcuius	1	Şuncuiuş	2765	46.93333	22.53333	354
+sume	0	Sumé	359	-7.67167	-36.88	423
+	2	Undur Sume	2123	50.47278	100.92778	100
+sumea	2	Kisra - Sume'a	1331	32.97262	35.29877	395
+sumedang	0	Sumedang	1297	-6.85861	107.91639	530
+sumedang utara	0	Sumedang Utara	1297	-6.85	107.91667	470
+sumeeh sara	1	Ṣowme‘eh Sarā	1421	37.30134	49.31504	467
+sumeg	0	Sümeg	1279	46.97703	17.28209	383
+sumehsara	1	Ṣowme‘eh Sarā	1421	37.30134	49.31504	467
+sumeicha	1	Ad Dujayl	1400	33.84667	44.23444	442
+sumeikeh	1	Ad Dujayl	1400	33.84667	44.23444	442
+sumekche	1	Ad Dujayl	1400	33.84667	44.23444	442
+sumel	1	Sumayl	1398	36.85823	42.8482	518
+sumen	1	Shumen	282	43.27064	26.92286	486
+sumena	1	Sumène	1027	43.98091	3.71563	321
+sumene	0	Sumène	1027	43.98091	3.71563	321
+sumenep	0	Sumenep	1291	-7.01152	113.86042	493
+sumerganj mandi	0	Sumerganj Mandi	1375	25.72985	76.23143	356
+sumerl	1	Shumerlya	2830	55.5005	46.41288	455
+sumerla	1	Shumerlya	2830	55.5005	46.41288	455
+sumerlja	1	Shumerlya	2830	55.5005	46.41288	455
+sumerpur	0	Sumerpur	1375	25.1543	73.08157	459
+sumersworth	1	Somersworth	3652	43.26175	-70.86534	407
+sumesera	1	Ṣowme‘eh Sarā	1421	37.30134	49.31504	467
+sumgait	1	Sumgayit	203	40.58972	49.66861	563
+sumgajyt	1	Sumgayit	203	40.58972	49.66861	563
+sumgayit	0	Sumgayit	203	40.58972	49.66861	563
+sumgjajet	1	Sumgayit	203	40.58972	49.66861	563
+sumgojit	1	Sumgayit	203	40.58972	49.66861	563
+sumi	1	Sumy	3589	50.91741	34.79906	541
+	2	Sveti Petar u Šumi	1241	45.18361	13.86833	303
+sumiac	0	Šumiac	3176	48.84009	20.1297	313
+sumiainen	0	Sumiainen	993	62.65736	26.04642	310
+sumiajnen	1	Sumiainen	993	62.65736	26.04642	310
+sumiana e caulonga	1	Simiane-Collongue	1026	43.43067	5.43454	374
+sumice	0	Šumice	733	49.02858	17.72205	325
+	2	Viničné Šumice	734	49.21358	16.82541	314
+sumicha	1	Shumikha	2835	55.22874	63.28552	427
+sumida	0	Sumida	1528	35.73289	139.82085	516
+sumida city	1	Sumida	1528	35.73289	139.82085	516
+sumidacho	1	Sumida	1528	35.73289	139.82085	516
+sumidamachi	1	Sumida	1528	35.73289	139.82085	516
+sumidero	0	Sumidero	2271	18.90397	-97.02223	360
+	0	Sumidero	2594	18.21857	-66.12878	306
+sumidouro	0	Sumidouro	377	-22.04972	-42.67472	420
+sumiha	1	Shumikha	2835	55.22874	63.28552	427
+sumijn bulak	1	Sümiyn Bulag	2134	49.13333	114.88333	100
+sumilao	0	Sumilao	2552	8.28722	124.94556	373
+sumio	1	Sumy	3589	50.91741	34.79906	541
+sumipsip	1	Sumisip	2558	6.41972	121.97139	357
+sumirago	0	Sumirago	1466	45.73651	8.78356	375
+sumisip	0	Sumisip	2558	6.41972	121.97139	357
+sumiswald	0	Sumiswald	540	47.02747	7.74526	371
+sumita	1	Setamai	1554	39.13333	141.58333	370
+sumiton	0	Sumiton	3617	33.75566	-87.05	339
+sumixa	1	Shumikha	2835	55.22874	63.28552	427
+sumiyn bulag	0	Sümiyn Bulag	2134	49.13333	114.88333	100
+sumiyoshi	0	Sumiyoshi	1538	34.75	138.25	446
+	0	Sumiyoshi	1528	35.68868	139.81471	370
+sumkino	0	Sumkino	2843	58.11083	68.32444	362
+sumla	1	Shumen	282	43.27064	26.92286	486
+sumlog	1	Lupon	2556	6.89814	126.00961	484
+summaga	0	Summaga	1462	45.77406	12.79792	321
+summail	1	Sumayl	1398	36.85823	42.8482	518
+summaq	2	Umm as Summāq	1499	31.88542	35.8543	426
+summariva perno	1	Sommariva Perno	1467	44.74564	7.90063	342
+summatinu	1	Sommatino	1458	37.33471	13.99739	384
+summayl	1	Sumayl	1398	36.85823	42.8482	518
+summeicha	1	Ad Dujayl	1400	33.84667	44.23444	442
+summel	1	Sumayl	1398	36.85823	42.8482	518
+summer	1	Landing	3637	40.9051	-74.66516	381
+summer hill	0	Summer Hill	155	-33.89146	151.13825	356
+	1	Rising Sun	3626	39.69789	-76.06273	346
+summer place	1	Upernavik	1093	72.78358	-56.14933	306
+summer spring	1	Salem	3658	40.05301	-111.67354	387
+summer town	1	Lookout Mountain	3629	34.99424	-85.3494	328
+summerdale	0	Summerdale	3617	30.4877	-87.69971	306
+summerfield	0	Summerfield	3636	36.20875	-79.90476	404
+	0	Summerfield	3626	38.90454	-76.8683	404
+	2	New Summerfield	3618	31.98072	-95.09383	305
+summerhill	0	Summerhill	157	-41.46747	147.12796	318
+	1	Rising Sun	3626	39.69789	-76.06273	346
+summerhouse	0	Summerhouse	1038	54.56728	-1.68923	100
+summerland	0	Summerland	467	49.59977	-119.66911	407
+	0	Summerland	3656	34.42138	-119.59652	316
+summerland point	0	Summerland Point	155	-33.14091	151.56561	309
+summerlea	0	Summerlea	468	53.525	-113.62222	302
+summerlin	1	Summerlin South	3660	36.11708	-115.33001	438
+summerlin south	0	Summerlin South	3660	36.11708	-115.33001	438
+summerlin south cdp	1	Summerlin South	3660	36.11708	-115.33001	438
+summerset	0	Summerset	3646	44.18998	-103.34384	335
+	1	Somerset	3639	40.00841	-79.07808	378
+	2	Lake Summerset	3633	42.45446	-89.38956	331
+summerside	0	Summerside	472	46.3912	-63.78869	417
+	0	Summerside	3627	39.119	-84.289	371
+	0	Summerside	468	53.41726	-113.46108	360
+	2	Irishtown-Summerside	476	48.98331	-57.9817	310
+summersville	0	Summersville	3640	38.28122	-80.8526	354
+summersworth	1	Somersworth	3652	43.26175	-70.86534	407
+summertown	1	Lookout Mountain	3629	34.99424	-85.3494	328
+summerville	0	Summerville	3628	33.0185	-80.17565	469
+	0	Summerville	3632	34.48064	-85.34773	365
+	0	Summerville	476	47.56597	-52.74269	283
+summit	0	Summit	3637	40.71562	-74.36468	434
+	0	Summit	3633	41.78809	-87.81033	406
+	0	Summit	3663	47.16177	-122.35707	390
+	0	Summit	3655	32.06702	-110.95148	373
+	0	Summit	3635	31.28379	-90.46843	323
+	1	Beaumont	3656	33.92946	-116.97725	464
+	1	Clinton	3658	41.13967	-112.0505	433
+	1	Summit Hill	3639	40.82481	-75.87103	347
+	1	Twin City	3632	32.58294	-82.15512	323
+	1	Occidental	3656	38.40741	-122.94833	305
+	2	Lee's Summit	3634	38.91084	-94.38217	498
+	2	Humber Summit	469	43.7579	-79.57501	379
+	2	Clarks Summit	3639	41.48869	-75.70852	370
+	2	Holts Summit	3634	38.64032	-92.12241	356
+	2	Silver Summit	3658	40.74144	-111.48775	356
+	2	Gray Summit	3634	38.48978	-90.8168	343
+summit city	1	Shasta Lake	3656	40.68043	-122.37084	401
+summit hill	0	Summit Hill	3639	40.82481	-75.87103	347
+summit knoll	1	Pasadena	3626	39.119	-76.57108	439
+summit park	0	Summit Park	3658	40.74578	-111.61159	389
+	1	Woodland Park	3659	38.99388	-105.05693	386
+summit view	0	Summit View	3663	47.13632	-122.35202	386
+summitville	1	Akron	3627	41.08144	-81.51901	530
+summonte	0	Summonte	1461	40.94874	14.74458	289
+summus lacus	1	Samolaco	1466	46.24249	9.39404	345
+sumner	0	Sumner	3663	47.20316	-122.2404	399
+	0	Sumner	2451	-43.56833	172.76013	355
+	0	Sumner	3633	38.71699	-87.86142	350
+	0	Sumner	3648	42.84748	-92.09156	331
+	2	Fort Sumner	3657	34.47173	-104.24553	297
+sumnu	1	Shumen	282	43.27064	26.92286	486
+sumnur	1	Sumner	3663	47.20316	-122.2404	399
+sumo	1	Sumy	3589	50.91741	34.79906	541
+sumohai	0	Sumohai	1304	-4.68944	139.35472	100
+sumoto	0	Sumoto	1510	34.34322	134.88911	462
+sumoyn khuren sume	1	Uliastai	636	45.55	116.83333	100
+sumpango	0	Sumpango	1149	14.64623	-90.73427	445
+	1	Zumpango	2282	19.5577	-98.22407	312
+	1	Zumpango	2270	17.93361	-98.68328	306
+sumpauakan	1	Zumpahuacán	2269	18.91642	-99.56568	365	Tenancingo
+	1	Zumpahuacán	2269	18.84067	-99.58595	361
+sumperk	0	Šumperk	732	49.96528	16.97061	439
+sumperka	1	Šumperk	732	49.96528	16.97061	439
+sumperkas	1	Šumperk	732	49.96528	16.97061	439
+sumpong	0	Sumpong	2552	8.16333	125.11833	387
+sumpterville	1	Oceana	3640	37.69206	-81.624	312
+sumpur	1	Sumpur Kudus	1288	-0.4418	100.9088	100
+sumpur kudus	0	Sumpur Kudus	1288	-0.4418	100.9088	100
+sumqayit	1	Sumgayit	203	40.58972	49.66861	563
+sumqayyt	1	Sumgayit	203	40.58972	49.66861	563
+sumqoyit	1	Sumgayit	203	40.58972	49.66861	563
+sumrall	0	Sumrall	3635	31.41739	-89.54229	324
+sumter	0	Sumter	3628	33.92044	-80.34147	461
+	2	South Sumter	3628	33.881	-80.345	338
+	2	East Sumter	3628	33.92544	-80.29619	313
+sumterville	1	Sumter	3628	33.92044	-80.34147	461
+sumu	2	Bayan Uula Sumu	2133	45.16667	101.4	100
+sumulic	1	Sumulicë	2775	42.38682	21.734	337
+sumulice	0	Sumulicë	2775	42.38682	21.734	337
+	1	Samoljica	2775	42.38445	21.73708	346
+sumulu	1	Soumoulou	1015	43.26675	-0.19029	304
+sumun	1	Sungai Sumun	2301	3.8915	100.8532	403
+sumur spanyol	1	Spanish Wells	388	25.54717	-76.76405	318
+sumurup	1	Semurup	1324	-1.9917	101.369	100
+sumurvil	1	Somerville	3642	42.3876	-71.0995	490
+sumusta al waqf	0	Sumusţā al Waqf	919	28.92095	30.85367	481
+sumusta as sultani	0	Sumusţā as Sulţānī	919	28.91667	30.85	457
+sumusta el sultani	1	Sumusţā as Sulţānī	919	28.91667	30.85	457
+sumusta el waqf	1	Sumusţā al Waqf	919	28.92095	30.85367	481
+sumvald	0	Šumvald	732	49.83104	17.13275	322
+sumwald	1	Šumvald	732	49.83104	17.13275	322
+sumy	0	Sumy	3589	50.91741	34.79906	541
+sumyyn khuren sume	1	Uliastai	636	45.55	116.83333	100
+sun	1	Hailey	3661	43.51963	-114.31532	391
+	2	Rising Sun	3626	39.69789	-76.06273	346
+	2	War Yon Sun	2102	17.08466	96.34039	337
+	2	Rising Sun	3622	38.9495	-84.85384	335
+sun chia pao tzu	1	Sunjia Buzi	639	42.01707	126.58513	100
+sun chia pu tzu	1	Sunjia Buzi	639	42.01707	126.58513	100
+sun chia tai	1	Kaiyuan	631	42.53306	124.04028	505
+sun chow fu	1	Guiping	633	23.39483	110.07434	485
+sun chuen	2	Mei Foo Sun Chuen	1202	22.33636	114.14018	457
+	2	Lok Man Sun Chuen	1207	22.3163	114.18616	394
+	2	Nam Fung Sun Chuen	1209	22.28247	114.21475	384
+sun city	0	Sun City	3655	33.59754	-112.27182	457
+	0	Sun City	3656	33.70919	-117.19726	399
+	0	Sun City	3843	-25.33997	27.09738	319
+sun city center	0	Sun City Center	3621	27.71809	-82.35176	428
+sun city west	0	Sun City West	3655	33.66198	-112.34127	439
+sun fa su	1	Huế	3770	16.4619	107.59546	614
+sun kunda	0	Sun Kunda	1101	13.38333	-13.85	312
+sun lakes	0	Sun Lakes	3655	33.21116	-111.87542	415
+sun lebanon	2	Rising Sun-Lebanon	3620	39.09977	-75.50488	353
+sun peaks	0	Sun Peaks	467	50.8762	-119.91075	315
+sun prairie	0	Sun Prairie	3647	43.1836	-89.21373	451
+	0	Sun Prairie	3664	47.5369	-111.48136	321
+sun quams	1	Melville	3645	40.79343	-73.41512	428
+sun river	1	Sunriver	3665	43.88401	-121.43864	315
+sun tin wai	0	Sun Tin Wai	1206	22.37058	114.18696	422
+sun vali	1	Sun Valley	3661	43.69713	-114.35172	316
+sun valley	0	Sun Valley	3660	39.5963	-119.77602	429
+	0	Sun Valley	3639	40.98203	-75.46602	338	40.98° N 75.47° W
+	0	Sun Valley	3639	41.0112	-75.46963	338	41.01° N 75.47° W
+	0	Sun Valley	3655	34.2542	-111.26125	325
+	0	Sun Valley	3661	43.69713	-114.35172	316
+	0	Sun Valley	154	-23.87516	151.25752	279
+sun village	0	Sun Village	3656	34.55952	-117.95676	406
+	0	Sun Village	3843	-25.35916	27.10296	320
+sun wu chen	1	Sunwu	638	49.42282	127.32911	100
+sun wu hsien	1	Sunwu	638	49.42282	127.32911	100
+suna	0	Suna	2789	57.83233	50.0591	338
+	2	Pallanza-Intra-Suna	1467	45.93778	8.57088	446
+sunabeda	0	Sunabeda	1387	18.7284	82.82932	470
+sunacolan	1	Songculan	2550	9.62965	123.82897	352
+sunacum	1	Sonnaz	1020	45.61765	5.91505	312
+sunagava	1	Sunagawa	1551	43.48639	141.90556	430
+sunagawa	0	Sunagawa	1551	43.48639	141.90556	430
+sunagawa chhi	1	Sunagawa	1551	43.48639	141.90556	430
+sunakawa	1	Sunagawa	1551	43.48639	141.90556	430
+sunakhala	0	Sunākhala	1387	20.16677	85.33227	380
+sunakhalla	1	Sunākhala	1387	20.16677	85.33227	380
+sunalta	0	Sunalta	468	51.0415	-114.09885	298
+sunam	0	Sunām	1383	30.12883	75.79943	484
+sunamganj	0	Sunāmganj	250	25.06889	91.40243	487
+sunampe	0	Sunampe	2512	-13.42704	-76.16363	100
+sunan	0	Sunan	1662	39.20323	125.69312	456
+	1	Hongwansi	613	38.83514	99.59865	100
+sunan dong	1	Sunan	1662	39.20323	125.69312	456
+sunan ni	1	Sunan	1662	39.20323	125.69312	456
+sunan up	1	Sunan	1662	39.20323	125.69312	456
+sunan yuguzu zizhixian	1	Hongwansi	613	38.83514	99.59865	100
+sunapee	0	Sunapee	3652	43.38757	-72.08786	351
+sunapi	1	Sunapee	3652	43.38757	-72.08786	351
+sunaq	1	Kodiak	3662	57.78852	-152.40533	380
+sunaqava	1	Sunagawa	1551	43.48639	141.90556	430
+sunar khurd	0	Sunār Khurd	1383	31.15721	75.70271	302
+sunari kalan	0	Sunāri Kalān	1372	28.86103	76.56898	388
+sunbeam	1	Frenchtown	3637	40.52621	-75.06156	314
+sunbilla	0	Sunbilla	958	43.16667	-1.66667	100
+sunburn	1	Milford	3637	40.56871	-75.09462	308
+sunbury	0	Sunbury	156	-37.57742	144.72607	429
+	0	Sunbury	3639	40.86259	-76.79441	399
+	0	Sunbury	3627	40.24256	-82.85907	371
+	1	Bangor	3643	44.79884	-68.77265	451
+	1	Sunbury-on-Thames	1038	51.40424	-0.41817	444
+sunbury on thames	0	Sunbury-on-Thames	1038	51.40424	-0.41817	444
+sunbury york south	0	Sunbury-York South	477	45.83776	-66.60984	387
+suncha corral	1	Suncho Corral	130	-27.93195	-63.43021	379
+sunchales	0	Sunchales	119	-30.94478	-61.5597	427
+sunchan	1	Xunchang	614	28.45433	104.71498	507
+sunchehn	1	Songcheng	626	26.88194	120.00111	522
+suncheon	0	Suncheon	1674	34.9505	127.48784	544
+sunchiang	1	Songjiang	628	31.03443	121.22326	630
+sunching	0	Sünching	747	48.87855	12.35129	329
+sunchkhon	1	Suncheon	1674	34.9505	127.48784	544
+suncho corral	0	Suncho Corral	130	-27.93195	-63.43021	379
+suncho koraru	1	Suncho Corral	130	-27.93195	-63.43021	379
+suncho korral	1	Suncho Corral	130	-27.93195	-63.43021	379
+sunchon	0	Sunch’ŏn	1661	39.43167	125.93278	564
+	1	Suncheon	1674	34.9505	127.48784	544
+sunchon dong	1	Sunch’ŏn	1661	39.43167	125.93278	564
+sunchon up	1	Sunch’ŏn	1661	39.43167	125.93278	564
+sunchow	1	Guiping	633	23.39483	110.07434	485
+sunchun	1	Suncheon	1674	34.9505	127.48784	544
+suncoast estates	0	Suncoast Estates	3621	26.71174	-81.86897	364
+suncook	0	Suncook	3652	43.13064	-71.45312	373
+	1	Pembroke	3652	43.14675	-71.45757	387
+suncrest	0	Suncrest	467	49.21667	-123.01667	293
+suncuius	0	Şuncuiuş	2765	46.93333	22.53333	354
+sunculan	1	Songculan	2550	9.62965	123.82897	352
+sunczjan	1	Songjiang	628	31.03443	121.22326	630
+sund	0	Sund	161	60.25	20.11667	301
+	1	Sundsbruk	2942	62.45806	17.34889	332
+sunda kelapa	1	Jakarta	1306	-6.21462	106.84513	723
+sundakkampalaiyam	0	Sundakkāmpālaiyam	1363	10.56659	77.21354	422
+sundalsoren	1	Sunndalsøra	2423	62.67519	8.56327	361
+sundance	0	Sundance	468	50.9	-114.03889	368
+	0	Sundance	3666	44.40637	-104.37578	311
+sundapura	1	Jakarta	1306	-6.21462	106.84513	723
+sundar	0	Sundar	2309	4.88953	115.20752	383
+sundar bazaar	1	Sundar	2309	4.88953	115.20752	383
+sundarapandianpatnam	1	Sundarapāndiyanpattanam	1363	9.84139	79.09836	360
+sundarapandiyam	0	Sundarapāndiyam	1363	9.61267	77.67378	393
+sundarapandiyanpattanam	0	Sundarapāndiyanpattanam	1363	9.84139	79.09836	360
+sundargarh	1	Sundergarh	1387	22.11667	84.03333	465
+sundargarkh	1	Sundergarh	1387	22.11667	84.03333	465
+sundarnagar	0	Sundarnagar	1368	31.53523	76.905	440
+sundby	0	Sundby	767	54.76711	11.84979	351
+sundbyberg	0	Sundbyberg	2944	59.36128	17.97114	454
+sunde	1	Sunds	770	56.20743	9.01386	355
+sunderbani	0	Sunderbani	1362	33.04841	74.48846	384
+sunderbyn	1	Södra Sunderbyn	2930	65.65983	21.94004	350
+sundergarh	0	Sundergarh	1387	22.11667	84.03333	465
+sunderland	0	Sunderland	1038	54.90465	-1.38222	523
+	0	Sunderland	3642	42.24454	-71.77174	359
+	2	North Sunderland	1038	55.57688	-1.66436	327
+sundern	0	Sundern	751	51.3281	8.00369	444
+sunders	1	Sondrio	1466	46.16852	9.87134	428
+sundhausen	1	Sundhouse	1018	48.2511	7.60427	309
+sundhoffen	0	Sundhoffen	1018	48.04263	7.4132	331
+sundhouse	0	Sundhouse	1018	48.2511	7.60427	309
+sundhuese	1	Sundhouse	1018	48.2511	7.60427	309
+sundhuse	1	Sundhouse	1018	48.2511	7.60427	309
+sundi vald	1	Sund	161	60.25	20.11667	301
+sundna	1	Sudnā	1389	24.05255	84.07202	386
+sundown	0	Sundown	3618	33.45621	-102.48936	316
+sundre	0	Sundre	468	51.8001	-114.63532	343
+sundridge	0	Sundridge	1038	51.27797	0.12231	314
+sundrium	1	Sondrio	1466	46.16852	9.87134	428
+sundrof	1	Schattendorf	146	47.70973	16.50979	337
+sunds	0	Sunds	770	56.20743	9.01386	355
+sundsbruk	0	Sundsbruk	2942	62.45806	17.34889	332
+sundsval	1	Sundsvall	2942	62.39129	17.3063	476
+sundsval fa	1	Sundsvall	2942	62.39129	17.3063	476
+sundsvalis	1	Sundsvall	2942	62.39129	17.3063	476
+sundsvall	0	Sundsvall	2942	62.39129	17.3063	476
+sundumbili	0	Sundumbili	3847	-29.13371	31.39752	410
+sundurland	1	Sunderland	1038	54.90465	-1.38222	523
+sundyberg	1	Sundbyberg	2944	59.36128	17.97114	454
+sundzhera	1	Sîngera	1912	46.91557	28.96673	392
+sune	1	Sunyer	964	41.52268	0.59197	100
+suneiki	1	Ad Dujayl	1400	33.84667	44.23444	442
+suneka	1	Nyambunwa	1571	-0.67783	34.70722	413
+sunel	0	Sunel	1375	24.37065	75.95708	420
+sunflower	0	Sunflower	3635	33.5429	-90.53703	304
+sunflower city	1	Sunflower	3635	33.5429	-90.53703	304
+sung	2	Saphan Sung	3357	13.77002	100.6848	495
+	2	Non Sung	3347	15.18014	102.25695	427
+	2	Bến Sung	3756	19.63141	105.57815	100
+	2	Nong Sung	3372	16.48299	104.34712	100
+	2	Khok Sung	3370	13.83851	102.62232	100
+	2	Sam Sung	3353	16.5432	103.07992	100
+sung cheng	1	Songyuan	626	27.5273	118.77657	100
+sung chi	1	Songyuan	626	27.5273	118.77657	100
+sung chi hsien	1	Songyuan	626	27.5273	118.77657	100
+sung chiang	1	Songjiang	628	31.03443	121.22326	630
+sung chiang ho	1	Songjianghe	639	42.1859	127.47895	483
+sung chiang hsien	1	Songjiang	628	31.03443	121.22326	630
+sung hsi	1	Songyuan	626	27.5273	118.77657	100
+sung hsiang ping	1	Songbai	625	31.75685	110.67252	449
+sung hsien	1	Song Xian	619	34.13232	112.07964	100
+sung kai	1	Songgai	624	29.05762	105.89209	415
+sung kai chang	1	Songgai	624	29.05762	105.89209	415
+sung kai chen	1	Songgai	624	29.05762	105.89209	415
+sung kan	1	Songkan	616	28.54972	106.85972	364
+sung kang	1	Songgang	634	22.77866	113.8454	438
+sung kla	1	Songkhla	3356	7.19882	100.5951	479
+sung ling	1	Songlingcun	627	40.29394	118.27143	472
+sung men	0	Sung Men	3339	18.0494	100.11457	100
+sung ming	1	Songyang	610	25.32511	103.02981	100
+sung ming cheng	1	Songyang	610	25.32511	103.02981	100
+sung ming hsien	1	Songyang	610	25.32511	103.02981	100
+sung noen	0	Sung Noen	3347	14.8992	101.82075	416
+sung pan	1	Jin’an	614	32.63941	103.59683	100
+sung pan hsien	1	Jin’an	614	32.63941	103.59683	100
+sung tao	1	Liaogao	616	28.17	109.195	100
+sung tao hsien	1	Liaogao	616	28.17	109.195	100
+sung tao miao tsu tzu chih hsien	1	Liaogao	616	28.17	109.195	100
+sung wong toi	0	Sung Wong Toi	1207	22.32466	114.19149	428
+sung yang chen	1	Songyang	610	25.32511	103.02981	100
+sunga	1	Sungai	2552	8.45139	124.40278	332
+	1	Shun’ga	2820	62.594	34.946	321
+sungai	0	Sungai	2552	8.45139	124.40278	332
+	2	Kuala Baru Sungai	1290	2.40779	97.74047	100
+sungai acheh	2	Kampung Sungai Acheh	2305	5.15172	100.42482	312
+sungai ara	2	Kampung Sungai Ara	2305	5.32699	100.27348	515
+sungai baharu	0	Sungai Baharu	2299	6.16399	100.33392	319
+sungai bakap	0	Sungai Bakap	2305	5.22231	100.49541	360
+sungai baru	2	Kuala Sungai Baru	2311	2.3594	102.0353	409
+sungai batu	2	Kampong Sungai Batu	2299	5.31764	100.70043	362
+sungai benut	2	Kawasan Penempatan Ulu Sungai Benut	2303	1.7541	103.2798	451
+sungai besar	0	Sungai Besar	2302	3.6746	100.9867	443
+sungai buloh	0	Sungai Buloh	2302	3.21	101.561	535
+sungai bulokh	1	Sungai Buloh	2302	3.21	101.561	535
+sungai buluh	1	Sungai Buloh	2302	3.21	101.561	535
+sungai chenaam	0	Sungai Chenaam	2305	5.14609	100.4092	333
+sungai dua	0	Sungai Dua	2305	5.44266	100.42972	445
+sungai durian	0	Sungai Durian	2301	4.31667	101.05	335
+sungai dusun	1	FELDA Soeharto	2302	3.67963	101.39261	378
+sungai glugur	2	Kampung Sungai Glugur	2305	5.36966	100.31353	516
+sungai hanching	0	Sungai Hanching	344	4.96806	114.97753	379
+sungai iyu	0	Sungai Iyu	1290	4.40515	98.13249	100
+sungai jawi	0	Sungai Jawi	2305	5.19779	100.49244	429
+sungai kajang	2	Kampung Sungai Kajang	2302	3.4161	101.173	492
+sungai kechil ulu	2	Kampong Sungai Kechil Ulu	2299	5.10962	100.5438	316
+sungai kob	0	Sungai Kob	2299	5.42998	100.64484	376
+sungai kolok	1	Su-ngai Kolok	3361	6.02977	101.96586	463
+sungai koyan	0	Sungai Koyan	2300	4.21864	101.8015	413
+sungai koyan 1	1	Sungai Koyan	2300	4.21864	101.8015	413
+sungai koyan 2	1	Sungai Koyan	2300	4.21864	101.8015	413
+sungai koyan 3	1	Sungai Koyan	2300	4.21864	101.8015	413
+sungai lalang	0	Sungai Lalang	2299	5.6998	100.51449	454
+sungai lembing	0	Sungai Lembing	2300	3.9178	103.0361	370
+sungai mati	1	Bandar Sungai Mati	2303	2.1467	102.5655	324
+sungai nyamuk	0	Sungai Nyamuk	1309	4.14383	117.91087	100
+sungai padi	1	Ban Su-ngai Pa Di	3361	6.07239	101.87172	415
+	1	Su-ngai Padi	3361	6.0857	101.87959	100
+sungai pancing selatan	1	Kemajuan Tanah Sungai Pancing Selatan	2300	3.7866	103.1683	326
+sungai pancing timur	1	Kemajuan Tanah Sungai Pancing Timur	2300	3.8177	103.1993	331
+sungai pancing utara	1	Kemajuan Tanah Sungai Pancing Utara	2300	3.8382	103.1598	335
+sungai patani	1	Sungai Petani	2299	5.647	100.48772	574
+sungai pelek new village	0	Sungai Pelek New Village	2302	2.65	101.7	414
+sungai penchala	1	Kampung Sungai Penchala	2312	3.16236	101.62696	370
+sungai penuh	0	Sungai Penuh	1324	-2.0561	101.3913	501
+sungai petani	0	Sungai Petani	2299	5.647	100.48772	574
+sungai pinyuh	0	Sungai Pinyuh	1313	0.2832	109.07859	100
+sungai raya	0	Sungai Raya	1313	0.7	108.9	468	Kabupaten Bengkayang
+	0	Sungai Raya	1290	4.76116	97.91165	100
+	0	Sungai Raya	1313	-0.12694	109.40389	100	Kabupaten Kubu Raya
+sungai rusa	2	Kampong Sungai Rusa	2305	5.38333	100.21667	345
+	2	Kampung Sungai Rusa	2305	5.38193	100.21729	329
+sungai rusa bukit sungai pinang	1	Kampung Sungai Rusa	2305	5.38193	100.21729	329
+sungai salak	0	Sungai Salak	1316	-0.4381	103.0075	100
+sungai selim	1	Slim River	2301	3.83333	101.4	380
+sungai simpang	0	Sungai Simpang	2951	1.43806	103.82667	430
+sungai siput	0	Sungai Siput	2301	4.3945	101.1947	469
+sungai sumun	0	Sungai Sumun	2301	3.8915	100.8532	403
+sungai tengi	1	FELDA Soeharto	2302	3.67963	101.39261	378
+sungai teraban	2	Kampung Sungai Teraban	343	4.58445	114.18117	304
+sungai terap	2	Kampung Sungai Terap	2299	5.29352	100.6283	360
+sungai udang	0	Sungai Udang	2311	2.269	102.1427	442
+sungai udang besar	1	Kampung Sungai Udang Besar	2305	5.16129	100.42677	354
+sungai ujong	1	Seremban	2310	2.7297	101.9381	557
+sungai way subang 2	1	SS2	2312	3.12036	101.62246	441
+sungaibali	0	Sungaibali	1320	-3.4027	116.4044	100
+sungaiboh	0	Sungaiboh	1315	1.63863	115.23319	100
+sungaiduri	0	Sungaiduri	1313	0.5664	108.92891	100
+sungaigampa	0	Sungaigampa	1320	-3.0849	114.6996	100
+sungaigerong	0	Sungaigerong	1311	-2.9817	104.8483	100
+sungaigerung	1	Sungaigerong	1311	-2.9817	104.8483	100
+sungaikakap	0	Sungaikakap	1313	-0.05193	109.20741	100
+sungaikupang	0	Sungaikupang	1320	-3.0438	115.9918	100
+sungailiat	0	Sungailiat	1319	-1.85442	106.12215	500
+sungailimau	0	Sungailimau	1288	-0.51638	100.06171	100
+sungaipenju	1	Sungai Pinyuh	1313	0.2832	109.07859	100
+sungaipenyu	1	Sungai Pinyuh	1313	0.2832	109.07859	100
+sungaipuntik	0	Sungaipuntik	1320	-3.169	114.683	100
+sungairaja	1	Sungai Raya	1313	0.7	108.9	468	Kabupaten Bengkayang
+	1	Sungairaya	1320	-2.8566	115.2474	100	Kabupaten Hulu Sungai Selatan
+sungairampah	1	Sei Rampah	1289	3.4845	99.1366	100
+sungairampah 2	1	Sei Rampah	1289	3.4845	99.1366	100
+sungairaya	0	Sungairaya	1320	-2.8566	115.2474	100	Kabupaten Hulu Sungai Selatan
+	0	Sungairaya	1320	-3.2864	115.0561	100	Kabupaten Banjar
+	1	Sungai Raya	1313	0.7	108.9	468	Kabupaten Bengkayang
+sungairotan	0	Sungairotan	1311	-3.10245	104.27802	100
+sungaisarik	0	Sungaisarik	1288	-0.57358	100.22464	100
+sungaitabuk	0	Sungaitabuk	1320	-3.2473	114.7709	100
+sungaitatas	0	Sungaitatas	1321	-2.8353	114.4887	100
+sungaiturak	0	Sungaiturak	1320	-2.3535	115.3866	100
+sungaj petani	1	Sungai Petani	2299	5.647	100.48772	574
+sungajliat	1	Sungailiat	1319	-1.85442	106.12215	500
+sungajpenukh	1	Sungai Penuh	1324	-2.0561	101.3913	501
+sungal	1	Sunggal	1289	3.5765	98.6151	520
+sungam ni	1	Sŭngam-nodongjagu	1666	41.66972	129.66889	406
+sungam nodongjagu	0	Sŭngam-nodongjagu	1666	41.66972	129.66889	406
+sungan	1	Songgangdong	1671	36.43387	127.37587	370
+sungassu	1	Songassou	573	6.63212	-4.61797	338
+sungay	1	Sungai	2552	8.45139	124.40278	332
+sungayang	0	Sungayang	1288	-0.40756	100.59718	100
+sungculan	1	Songculan	2550	9.62965	123.82897	352
+sungei acheh	1	Kampung Sungai Acheh	2305	5.15172	100.42482	312
+sungei ara	1	Kampung Sungai Ara	2305	5.32699	100.27348	515
+sungei gerong	1	Sungaigerong	1311	-2.9817	104.8483	100
+sungei kolok	1	Su-ngai Kolok	3361	6.02977	101.96586	463
+sungei padi	1	Ban Su-ngai Pa Di	3361	6.07239	101.87172	415
+sungei patani	1	Sungai Petani	2299	5.647	100.48772	574
+sungei rusa	1	Kampong Sungai Rusa	2305	5.38333	100.21667	345
+	1	Kampung Sungai Rusa	2305	5.38193	100.21729	329
+sungei simpang village	1	Sungai Simpang	2951	1.43806	103.82667	430
+sungei sipid	1	Sungai Siput	2301	4.3945	101.1947	469
+sungei udang besar	1	Kampung Sungai Udang Besar	2305	5.16129	100.42677	354
+sungeikakop	1	Sungaikakap	1313	-0.05193	109.20741	100
+sungeipenu	1	Sungai Penuh	1324	-2.0561	101.3913	501
+sunggal	0	Sunggal	1289	3.5765	98.6151	520
+sungguhminasa	1	Sungguminasa	1293	-5.1971	119.451	100
+sungguminasa	0	Sungguminasa	1293	-5.1971	119.451	100
+sungho	1	Sŭngho 1-tong	1662	38.99139	125.97778	460
+sungho 1 tong	0	Sŭngho 1-tong	1662	38.99139	125.97778	460
+sungho dong	1	Sŭngho 1-tong	1662	38.99139	125.97778	460
+sungi liput	0	Sungi Liput	1290	4.20737	98.01275	100
+sungjibaegam	0	Sŭngjibaegam	1669	41.24278	128.79889	407
+sungjipaegam	1	Sŭngjibaegam	1669	41.24278	128.79889	407
+sungkai	0	Sungkai	2301	4	101.31667	451
+sungkaj	1	Sungkai	2301	4	101.31667	451
+sungkei	1	Sungkai	2301	4	101.31667	451
+sungki	1	Songyuan	626	27.5273	118.77657	100
+sungki hsien	1	Songyuan	626	27.5273	118.77657	100
+sungkiang	1	Songjiang	628	31.03443	121.22326	630
+sungkiang hsien	1	Songjiang	628	31.03443	121.22326	630
+sungmen	1	Sung Men	3339	18.0494	100.11457	100
+sungno ri	1	Sŭngho 1-tong	1662	38.99139	125.97778	460
+sungqu	1	Jin’an	614	32.63941	103.59683	100
+sungsang	0	Sungsang	1311	-2.3629	104.9038	100
+sungul	1	Zonguldak	3504	41.45139	31.79305	501
+sungulare	1	Sungurlare	284	42.76667	26.78333	358
+sungulari	1	Sungurlare	284	42.76667	26.78333	358
+sungurlar	1	Sungurlare	284	42.76667	26.78333	358
+sungurlare	0	Sungurlare	284	42.76667	26.78333	358
+sungurlari	1	Sungurlare	284	42.76667	26.78333	358
+sungurlu	0	Sungurlu	3523	40.1675	34.37389	457
+sungwongtoi	1	Sung Wong Toi	1207	22.32466	114.19149	428
+sunhing	1	Xincheng	634	22.70155	112.22464	100
+sunhing hsien	1	Xincheng	634	22.70155	112.22464	100
+sunhohsien	1	Sanhe	627	39.98049	117.06887	598
+suni	0	Suni	1457	40.28085	8.54942	305
+sunico kweraል	1	Suncho Corral	130	-27.93195	-63.43021	379
+sunigawa	1	Sunagawa	1551	43.48639	141.90556	430
+sunin	1	Suning	627	38.4253	115.83482	100
+suning	0	Suning	627	38.4253	115.83482	100
+sunisajd	1	Sunnyside	3663	46.32374	-120.00865	421
+suniteyou qi	1	Saihan Tal	636	42.73583	112.65139	100
+sunitezuo qi	1	Mandalt	636	43.84028	113.71556	100
+sunivejl	1	Sunnyvale	3618	32.79652	-96.56082	378
+sunja	0	Sunja	1251	45.3685	16.56702	307
+	1	Sunzha	2832	43.32059	45.04903	486
+	1	Itoman	1512	26.12647	127.66918	479
+sunjani	1	Sunyani	1079	7.33991	-2.32676	497
+sunjanis	1	Sunyani	1079	7.33991	-2.32676	497
+sunjia	0	Sunjia	624	30.72977	108.01374	399
+sunjia buzi	0	Sunjia Buzi	639	42.01707	126.58513	100
+sunjia zhen	1	Sunjia	624	30.72977	108.01374	399
+sunjiapuzi	1	Sunjia Buzi	639	42.01707	126.58513	100
+sunk island	0	Sunk Island	1038	53.65168	-0.08407	100
+sunk lands	1	Lake City	3630	35.81619	-90.43427	337
+sunkani	0	Sunkani	2357	8.70298	11.25757	100
+sunkiang	1	Songjiang	628	31.03443	121.22326	630
+sunkiangfu	1	Songjiang	628	31.03443	121.22326	630
+sunkon	1	Sukma	1382	18.39014	81.65941	100	18.39° N 81.66° E
+sunland	0	Sunland	3656	34.26695	-118.3023	389
+sunland park	0	Sunland Park	3657	31.7965	-106.57999	420
+sunlehnd	1	Sunland	3656	34.26695	-118.3023	389
+sunlin	1	Songling	615	31.1933	120.71758	489
+sunlou	0	Sunlou	615	34.66667	116.58333	467
+sunlucar de barrameda	1	Sanlúcar de Barrameda	947	36.77808	-6.3515	483
+sunman	0	Sunman	3622	39.237	-85.09468	302
+sunnan	1	Songnan	628	31.35043	121.48218	511
+sunndalsora	0	Sunndalsøra	2423	62.67519	8.56327	361
+sunndalsoyra	1	Sunndalsøra	2423	62.67519	8.56327	361
+sunne	0	Sunne	2948	59.83764	13.14302	370
+sunnebueel eich	1	Hegnau / Sunnebüel-Eich	543	47.39246	8.6791	321
+sunnebuel eich	1	Hegnau / Sunnebüel-Eich	543	47.39246	8.6791	321
+sunnikolau mare	1	Sânnicolau Mare	2767	46.08333	20.63333	411
+sunning	1	Taishan	634	22.25135	112.7799	516
+sunningdale	0	Sunningdale	1038	51.39878	-0.62944	100
+sunninghill	0	Sunninghill	1038	51.40135	-0.65557	406
+sunninghsien	1	Taishan	634	22.25135	112.7799	516
+sunny brae	0	Sunny Brae	477	46.10352	-64.7768	333
+sunny isles	1	Sunny Isles Beach	3621	25.95065	-80.12282	435
+sunny isles beach	0	Sunny Isles Beach	3621	25.95065	-80.12282	435
+sunny side	1	Manorhaven	3645	40.84316	-73.71485	383
+sunnybank	0	Sunnybank	154	-27.58003	153.06064	364
+sunnybank hills	0	Sunnybank Hills	154	-27.61025	153.05388	395
+sunnybrook york mills	2	Bridle Path-Sunnybrook-York Mills	469	43.73101	-79.37891	367
+sunnyhills	0	Sunnyhills	2454	-36.8982	174.88019	347
+sunnyside	0	Sunnyside	3645	40.73982	-73.93542	440
+	0	Sunnyside	3663	46.32374	-120.00865	421
+	0	Sunnyside	469	44.23263	-76.50809	345
+	0	Sunnyside	3656	36.731	-119.695	333
+	0	Sunnyside	468	51.05801	-114.07705	330
+	0	Sunnyside	3632	31.23938	-82.34207	312
+	1	Ross	3656	37.96242	-122.55498	340
+	1	Fort Sumner	3657	34.47173	-104.24553	297
+sunnyside tahoe city	0	Sunnyside-Tahoe City	3656	39.15023	-120.1612	320
+sunnyside tahoe city cdp	1	Sunnyside-Tahoe City	3656	39.15023	-120.1612	320
+sunnyslope	0	Sunnyslope	3656	34.01196	-117.43338	371
+	0	Sunnyslope	3663	47.4729	-120.33674	351
+sunnyvale	0	Sunnyvale	3656	37.36883	-122.03635	519
+	0	Sunnyvale	3618	32.79652	-96.56082	378
+	0	Sunnyvale	2454	-36.8882	174.63019	353
+suno	0	Suno	1467	45.63137	8.54437	323
+	1	Boca Suno	885	-0.69832	-77.14083	431
+sunok	1	Sanok	2573	49.55573	22.2056	460
+sunon	1	Xixiang	634	22.59306	113.8889	489
+sunpatan dize	1	Sumbatan-diza	164	38.94804	45.82572	301
+sunpeichow	1	Picheng	615	34.46667	117.96667	481
+sunqur	1	Sonqor	1436	34.78187	47.59945	465
+sunray	0	Sunray	3618	36.0167	-101.82462	329
+sunrise	0	Sunrise	3621	26.13397	-80.1131	493
+	2	Hastings-Sunrise	467	49.28333	-123.03333	424
+sunrise beach	0	Sunrise Beach	154	-26.41646	153.10305	323
+sunrise lake	0	Sunrise Lake	3639	41.30981	-74.96656	315
+sunrise manor	0	Sunrise Manor	3660	36.21108	-115.07306	528
+sunrise ridge	1	Wonder Lake	3633	42.3853	-88.34731	361
+sunriver	0	Sunriver	3665	43.88401	-121.43864	315
+sunsang	1	Sungsang	1311	-2.3629	104.9038	100
+sunscha	1	Sunzha	2832	43.32059	45.04903	486
+sunschenskaja	1	Sunzha	2832	43.32059	45.04903	486
+sunset	0	Sunset	467	49.22104	-123.09546	426
+	0	Sunset	3621	25.70594	-80.35228	421
+	0	Sunset	3658	41.13633	-112.03105	372
+	0	Sunset	3625	30.41131	-92.06845	347
+	0	Sunset	154	-20.71026	139.50824	304
+	1	Shandon	3656	35.65525	-120.37543	312
+	1	Westwood	3656	34.05612	-118.43063	301	Los Angeles County
+sunset acres	0	Sunset Acres	471	44.69384	-63.48712	314
+	0	Sunset Acres	477	45.9785	-66.67939	305
+sunset beach	0	Sunset Beach	3636	33.88073	-78.51223	358
+	0	Sunset Beach	3842	-33.85395	18.49231	300
+	0	Sunset Beach	151	-28.71907	114.62297	287
+sunset beach pupukea	0	Sunset Beach-Pūpūkea	3667	21.66223	-158.05406	372
+sunset hills	0	Sunset Hills	3634	38.53894	-90.40734	393
+sunset park	0	Sunset Park	3645	40.64548	-74.01241	480
+	1	Asheville	3636	35.60095	-82.55402	498
+sunshine	0	Sunshine	156	-37.78333	144.83333	368
+sunshine bay	0	Sunshine Bay	155	-35.7454	150.20792	279
+sunshine beach	0	Sunshine Beach	154	-26.40579	153.10779	341
+sunshine coast	0	Sunshine Coast	154	-26.65682	153.07955	560
+sunshine hills	0	Sunshine Hills	467	49.11667	-122.9	370
+sunshine north	0	Sunshine North	156	-37.76987	144.82787	378
+sunshine ranches	0	Sunshine Ranches	3621	26.04592	-80.32894	328
+sunshine west	0	Sunshine West	156	-37.79117	144.81637	397
+sunshow	1	Guiping	633	23.39483	110.07434	485
+suntar	0	Suntar	2851	62.16083	117.65547	394
+suntarsk	1	Suntar	2851	62.16083	117.65547	394
+suntarskoye	1	Suntar	2851	62.16083	117.65547	394
+suntien hsien	1	Rende	610	25.55821	103.27604	100
+suntienchow	1	Rende	610	25.55821	103.27604	100
+suntikoppa	0	Suntikoppa	1370	12.45594	75.8297	355
+suntu	0	Suntu	967	8.1	36.95	432
+sunu	1	Sunwu	638	49.42282	127.32911	100
+sunuapa	0	Sunuapa	2274	17.49151	-93.24394	100
+sunujuan	1	Songyuan	639	45.12902	124.82769	506
+sunusa	1	Uluköy	3519	40.78556	36.41806	302
+sunusu	1	Uluköy	3519	40.78556	36.41806	302
+sunway	1	Bandar Sunway	2302	3.0693	101.6074	500
+sunway city	1	Bandar Sunway	2302	3.0693	101.6074	500
+sunwu	0	Sunwu	638	49.42282	127.32911	100
+	1	Changning	635	24.95491	115.64463	100
+sunwu hsien	1	Changning	635	24.95491	115.64463	100
+sunwu zhen	1	Sunwu	638	49.42282	127.32911	100
+sunwui	1	Jiangmen	634	22.58333	113.08333	625
+sunyang hsien	1	Xunyang	621	32.82389	109.36528	483
+sunyani	0	Sunyani	1079	7.33991	-2.32676	497
+sunyer	0	Sunyer	964	41.52268	0.59197	100
+sunza	1	Sunzha	2832	43.32059	45.04903	486
+	1	Itoman	1512	26.12647	127.66918	479
+sunzha	0	Sunzha	2832	43.32059	45.04903	486
+	0	Sunzha	2797	43.05862	44.82281	406
+	2	Staraya Sunzha	2794	43.33542	45.74377	390
+sunzhae	1	Sunzha	2832	43.32059	45.04903	486
+sunzhenskaja	1	Sunzha	2832	43.32059	45.04903	486
+sunzhenskaya	1	Sunzha	2832	43.32059	45.04903	486
+sunzja	1	Sunzha	2832	43.32059	45.04903	486
+	1	Sunzha	2797	43.05862	44.82281	406
+suo	1	Sunriver	3665	43.88401	-121.43864	315
+suo oshima	1	Ōshima	1536	33.93975	132.19085	417
+suo xian	1	Zaindainxoi	609	31.85	93.66667	100
+suochi	0	Suochi	613	33.64586	105.51363	396
+suodenniemi	0	Suodenniemi	984	61.5581	22.78526	311
+suofeje	1	Sofia	294	42.69751	23.32415	636
+suogu wan	1	Sok Kwu Wan	1199	22.20453	114.13159	371
+suohe	1	Xingyang	619	34.7883	113.39345	100
+suoi nghe	0	Suối Nghệ	3746	10.59194	107.21619	408
+suojaervi	1	Suoyarvi	2820	62.08807	32.37327	404
+suojarvi	1	Suoyarvi	2820	62.08807	32.37327	404
+suoju	1	Shuya	2820	61.95251	34.23271	351
+suolahti	0	Suolahti	993	62.56421	25.85363	373
+suolakhti	1	Suolahti	993	62.56421	25.85363	373
+suomua	1	Belomorsk	2820	64.53	34.76292	409
+suomusalmi	1	Suomussalmi	990	64.88685	28.90778	385
+suomusjaervi	0	Suomusjärvi	987	60.35	23.65	312
+suomusjarvi	0	Suomusjärvi	987	60.35	23.65	312
+suomussahni	1	Suomussalmi	990	64.88685	28.90778	385
+suomussalmi	0	Suomussalmi	990	64.88685	28.90778	385
+suomussalmi vald	1	Suomussalmi	990	64.88685	28.90778	385
+suon hil	1	Swan Hill	156	-35.33781	143.5544	406
+suon hill	1	Swan Hill	156	-35.33781	143.5544	406
+suon khill	1	Swan Hill	156	-35.33781	143.5544	406
+suonan	0	Suonan	613	35.66653	103.39792	100
+suonanba	1	Suonan	613	35.66653	103.39792	100
+suonenjoki	0	Suonenjoki	994	62.61667	27.13333	382
+suong	0	Suong	1621	11.91178	105.65821	448
+suonidzh	1	Swanage	1038	50.60827	-1.95664	402
+suoniግ	1	Suong	1621	11.91178	105.65821	448
+suonsi	1	Swansea	1037	51.62079	-3.94323	548
+	1	Swansea	3642	41.74816	-71.18977	422
+	1	Swansea	3633	38.53394	-89.98899	413
+suonzi	1	Swansea	1037	51.62079	-3.94323	548
+suords	1	Swords	1329	53.45972	-6.21806	461
+suorta	1	Sortland	2427	68.69569	15.40498	402
+suosaari	1	Shushary	2778	59.80917	30.38167	419
+suosuari	1	Shushary	2778	59.80917	30.38167	419
+suovvaguoika	1	Savukoski	985	67.2925	28.15806	300
+suoyarvi	0	Suoyarvi	2820	62.08807	32.37327	404
+suozhen	0	Suozhen	622	36.95389	118.10472	477
+suozhencun	1	Suozhen	622	36.95389	118.10472	477
+sup	1	Sumenep	1291	-7.01152	113.86042	493
+	2	Ea Súp	3762	13.06616	107.88546	387
+supallipattu	1	Pallippattu	1363	12.4785	78.54595	370
+supan	1	Suphan Buri	3329	14.47418	100.12218	473
+supanburi	1	Suphan Buri	3329	14.47418	100.12218	473

@@ -1,0 +1,1307 @@
+#9b12d0181f73
+stockton	0	Stockton	3634	37.69893	-93.79604	327
+	0	Stockton	3633	42.34974	-90.00679	326
+	0	Stockton	1038	52.27181	-1.36055	313	Warwickshire
+	0	Stockton	3623	39.43807	-99.2651	312
+	0	Stockton	1038	51.14528	-2.03194	100	Wiltshire
+	1	Stockton-on-Tees	1038	54.56848	-1.3187	490
+	1	Camden	3637	39.92595	-75.11962	488
+	2	Fort Stockton	3618	30.89404	-102.87932	394
+stockton heath	0	Stockton Heath	1038	53.37084	-2.57406	381
+stockton on tees	0	Stockton-on-Tees	1038	54.56848	-1.3187	490
+stockton springs	0	Stockton Springs	3643	44.48952	-68.85698	319
+stockton station	1	Flemingsburg	3624	38.4223	-83.73381	346
+stockum	0	Stockum	751	51.46997	7.36833	374
+stockvik	0	Stockvik	2942	62.33667	17.36583	341
+stockviksverken	1	Stockvik	2942	62.33667	17.36583	341
+stockville	0	Stockville	3651	40.53279	-100.38348	153
+stocolm	1	Stockholm	2944	59.32938	18.06871	648
+stocolma	1	Stockholm	2944	59.32938	18.06871	648
+stoczek	0	Stoczek	2572	52.54332	21.90013	295
+	1	Stoczek Łukowski	2571	51.96135	21.97137	344
+stoczek lukovski	1	Stoczek Łukowski	2571	51.96135	21.97137	344
+stoczek lukowski	0	Stoczek Łukowski	2571	51.96135	21.97137	344
+stoczing	1	Stotzing	146	47.90688	16.5458	293
+stod	0	Stod	740	49.63909	13.16474	355
+stoddards town	1	Pelham	3642	42.39315	-72.4037	316
+stodolichi	0	Stodolichi	457	51.73114	28.49106	100
+stodolishche	0	Stodolishche	2824	54.18594	32.64925	351
+	1	Pokrovskoye	2785	56.68972	28.25483	100
+	1	Stodolichi	457	51.73114	28.49106	100
+stodolishe	1	Stodolishche	2824	54.18594	32.64925	351
+stodolishhe	1	Stodolishche	2824	54.18594	32.64925	351
+stodolisjtsje	1	Stodolishche	2824	54.18594	32.64925	351
+stodtlen	0	Stödtlen	748	49	10.3	329
+stodulky	0	Stodůlky	737	50.05	14.31667	478
+stoecken	0	Stöcken	754	52.41101	9.65904	381
+stoeckheim	0	Stöckheim	754	52.21055	10.52216	363
+stoedtlen	1	Stödtlen	748	49	10.3	329
+stoehll	1	Stawell	156	-37.05632	142.78088	377
+stoenesti	0	Stoeneşti	2761	45.25	25.16667	366
+	0	Stoeneşti	2742	45.11667	24.16667	359
+	0	Stoeneşti	2737	44.14444	25.895	341
+	0	Stoeneşti	2733	44.11667	24.5	338
+	0	Stoenești	2737	44.48569	25.71196	328
+	0	Stoenești	2772	44.92422	25.85881	313
+stoenestii	1	Stoeneşti	2761	45.25	25.16667	366
+	1	Stoeneşti	2733	44.11667	24.5	338
+stoeng treng	1	Stung Treng	1622	13.52586	105.9683	440
+stoepen	0	Stöpen	2935	58.47802	13.86611	314
+stoepino	1	Stupino	2788	54.89735	38.06796	479
+stoeresti	1	Stoeneşti	2737	44.14444	25.895	341
+stoernstein	0	Störnstein	747	49.73232	12.20547	316
+stoessen	0	Stößen	752	51.1144	11.92405	308
+stoessing	0	Stössing	143	48.12267	15.81379	245
+stoettwang	1	Stöttwang	747	47.88333	10.71667	327
+stogummor	1	Falmouth	3643	43.72953	-70.24199	327
+stoholm	0	Stoholm	770	56.48454	9.14617	341
+stoicanesti	0	Stoicăneşti	2733	44.18333	24.63333	348
+stoilesti	0	Stoileşti	2742	44.9	24.38333	364
+stoina	0	Stoina	2766	44.68333	23.63333	345
+stojakovo	0	Stojakovo	2044	41.15556	22.5775	333
+stok	2	Złoty Stok	2582	50.44472	16.87586	344
+stok ajland	1	Stock Island	3621	24.56709	-81.73842	359
+stok ajlend	1	Stock Island	3621	24.56709	-81.73842	359
+stok on trehnt	1	Stoke-on-Trent	1038	53.00415	-2.18538	541
+stok on trent	1	Stoke-on-Trent	1038	53.00415	-2.18538	541
+stok on trento	1	Stoke-on-Trent	1038	53.00415	-2.18538	541
+stoka pie trentas	1	Stoke-on-Trent	1038	53.00415	-2.18538	541
+stokas prie trento	1	Stoke-on-Trent	1038	53.00415	-2.18538	541
+stokbridz	1	Stockbridge	3632	33.54428	-84.23381	445
+stokbridzh	1	Stockbridge	3632	33.54428	-84.23381	445
+	1	Stockbridge	3642	42.28759	-73.32039	337
+	1	Stockbridge	3644	42.45115	-84.18051	309
+stokcholme	1	Stockholm	2944	59.32938	18.06871	648
+stokdejl	1	Stockdale	3618	29.23691	-97.96	320
+stoke	0	Stoke	2464	-41.31667	173.23333	431
+	0	Stoke	1038	53.25	-2.86667	100
+	1	Stoke-on-Trent	1038	53.00415	-2.18538	541
+	1	Stoke upon Tern	1038	52.85	-2.53333	100
+	2	Limpley Stoke	1038	51.34487	-2.31409	304
+	2	Winterbourne Stoke	1038	51.16729	-1.89806	100
+	2	Upper Stoke	1038	51.44679	0.61824	100
+stoke ferry	0	Stoke Ferry	1038	52.57051	0.5132	315
+stoke gabriel	0	Stoke Gabriel	1038	50.40328	-3.62111	305
+stoke gifford	0	Stoke Gifford	1038	51.51686	-2.54053	413
+stoke golding	0	Stoke Golding	1038	52.5706	-1.41124	323
+stoke goldington	0	Stoke Goldington	1038	52.13133	-0.77814	277
+stoke on trent	0	Stoke-on-Trent	1038	53.00415	-2.18538	541
+	2	Basford – Stoke-on-Trent	1038	53.01628	-2.2123	387
+stoke poges	0	Stoke Poges	1038	51.54441	-0.5888	362
+stoke prior	0	Stoke Prior	1038	52.29978	-2.08034	325
+stoke sub hamdon	0	Stoke-sub-Hamdon	1038	50.95397	-2.74971	330
+stoke upon tern	0	Stoke upon Tern	1038	52.85	-2.53333	100
+stoke upon trent	1	Stoke-on-Trent	1038	53.00415	-2.18538	541
+stokelyville	1	Parkersburg	3640	39.26674	-81.56151	449
+stokenchurch	0	Stokenchurch	1038	51.65831	-0.8974	361
+stokerau	1	Stockerau	143	48.38333	16.21667	422
+stokes	1	Irrigon	3665	45.89569	-119.49141	326
+stokes valley	0	Stokes Valley	2456	-41.17827	174.9802	373
+stokesdale	0	Stokesdale	3636	36.23708	-79.97948	373
+stokesdejl	1	Stokesdale	3636	36.23708	-79.97948	373
+stokesley	0	Stokesley	1038	54.46998	-1.1933	368
+stokgolm	1	Stockholm	2944	59.32938	18.06871	648
+stokgolm osh	1	Stockholm	2944	59.32938	18.06871	648
+stokholm	1	Stockholm	2944	59.32938	18.06871	648
+stokholma	1	Stockholm	2944	59.32938	18.06871	648
+stokholmas	1	Stockholm	2944	59.32938	18.06871	648
+stokholmi	1	Stockholm	2944	59.32938	18.06871	648
+stokholmo	1	Stockholm	2944	59.32938	18.06871	648
+stokke	0	Stokke	2431	59.22255	10.30055	407
+stokkem	0	Stokkem	255	51.02326	5.74499	357
+stokkholm	1	Stockholm	2944	59.32938	18.06871	648
+stokkholmur	1	Stockholm	2944	59.32938	18.06871	648
+stokkmarknes	1	Stokmarknes	2427	68.56462	14.91075	353
+stokkolma	1	Stockholm	2944	59.32938	18.06871	648
+stokmarknes	0	Stokmarknes	2427	68.56462	14.91075	353
+stokolm	1	Stockholm	2944	59.32938	18.06871	648
+stokolma	1	Stockholm	2944	59.32938	18.06871	648
+stokpart	1	Stockport	1038	53.40979	-2.15761	514
+stokport	1	Stockport	1038	53.40979	-2.15761	514
+stokportas	1	Stockport	1038	53.40979	-2.15761	514
+stokporto	1	Stockport	1038	53.40979	-2.15761	514
+stokrooie	0	Stokrooie	255	50.96637	5.28142	331
+stoktn	1	Stockton	3656	37.9577	-121.29078	549
+stokton	1	Stockton	3656	37.9577	-121.29078	549
+	1	Stockton	3633	42.34974	-90.00679	326
+stokton na tizu	1	Stockton-on-Tees	1038	54.56848	-1.3187	490
+stokton on tis	1	Stockton-on-Tees	1038	54.56848	-1.3187	490
+stokton springs	1	Stockton Springs	3643	44.48952	-68.85698	319
+stoktono	1	Stockton	3656	37.9577	-121.29078	549
+stoktun	1	Stockton	3634	37.69893	-93.79604	327
+	1	Stockton	3633	42.34974	-90.00679	326
+	1	Stockton	3623	39.43807	-99.2651	312
+stoktun on tijs	1	Stockton-on-Tees	1038	54.56848	-1.3187	490
+stokvill	1	Stockville	3651	40.53279	-100.38348	153
+stoky	0	Štoky	739	49.50249	15.58863	319
+stol	2	Generalski Stol	1244	45.34196	15.37557	269
+stolac	0	Stolac	234	43.084	17.95995	389
+stolacas	1	Stolac	234	43.084	17.95995	389
+stolbci	1	Stowbtsy	456	53.47994	26.7351	425
+stolbcy	1	Stowbtsy	456	53.47994	26.7351	425
+stolberg	0	Stolberg	751	50.77368	6.22595	476
+	0	Stolberg	752	51.57426	10.95582	315
+stolberg rheinland	1	Stolberg	751	50.77368	6.22595	476
+stolbersch	1	Stolberg	751	50.77368	6.22595	476
+stolbishche	1	Stolbishchi	2811	55.64679	49.21595	356
+stolbishchi	0	Stolbishchi	2811	55.64679	49.21595	356
+stolbishhi	1	Stolbishchi	2811	55.64679	49.21595	356
+stolbisjtsje	1	Stolbishchi	2811	55.64679	49.21595	356
+stolbovaja	1	Stolbovaya	2788	55.25021	37.49249	371
+stolbovaya	0	Stolbovaya	2788	55.25021	37.49249	371
+stolbovoe	1	Stolbovoye	3586	45.3627	33.49584	304
+stolbovoye	0	Stolbovoye	3586	45.3627	33.49584	304
+stolbtsy	1	Stowbtsy	456	53.47994	26.7351	425
+stolbtzy	1	Stowbtsy	456	53.47994	26.7351	425
+stolby	2	Belyye Stolby	2788	55.33136	37.854	375
+stolica jumora	1	Odesa	3591	46.48572	30.74383	596
+stolicny belehrad	1	Székesfehérvár	1280	47.18995	18.41034	501
+stolin	0	Stolin	455	51.89008	26.83596	415
+stolina	1	Stolin	455	51.89008	26.83596	415
+stoline	1	Stolin	455	51.89008	26.83596	415
+stollberg	0	Stollberg	745	50.70999	12.78034	405
+stollberg erzgeb	1	Stollberg	745	50.70999	12.78034	405
+stollberga rudu kalni	1	Stollberg	745	50.70999	12.78034	405
+stollhofen	0	Stollhofen	143	48.35226	15.75963	303
+stolni beograd	1	Székesfehérvár	1280	47.18995	18.41034	501
+stolni biograd	1	Székesfehérvár	1280	47.18995	18.41034	501
+stolniceni	0	Stolniceni	2742	45.03948	24.3064	328
+	1	Vânători	2739	47.3598	26.76423	307	Comuna Vânãtori
+stolniceni ghitescu	1	Vânători	2739	47.3598	26.76423	307	Comuna Vânãtori
+stolniceni prajescu	0	Stolniceni-Prăjescu	2739	47.19858	26.7481	375
+stolnici	0	Stolnici	2761	44.56667	24.78333	358
+stolp	1	Słupsk	2581	54.46405	17.02872	499
+stolp in pommern	1	Słupsk	2581	54.46405	17.02872	499
+stolpcai	1	Stowbtsy	456	53.47994	26.7351	425
+stolpce	1	Stowbtsy	456	53.47994	26.7351	425
+stolpe	0	Stolpe	756	54.12724	10.2213	312
+	1	Słupsk	2581	54.46405	17.02872	499
+stolpe dorf	1	Wannsee	755	52.41915	13.15531	371
+stolpeken	1	Wannsee	755	52.41915	13.15531	371
+stolpen	0	Stolpen	745	51.04901	14.07943	380
+stolpene	1	Stolpen	745	51.04901	14.07943	380
+stolpin	1	Stolpen	745	51.04901	14.07943	380
+stolpmuende	1	Ustka	2581	54.58048	16.86194	421
+stolpmunde	1	Ustka	2581	54.58048	16.86194	421
+stolpsk	1	Słupsk	2581	54.46405	17.02872	499
+stolptse	1	Stowbtsy	456	53.47994	26.7351	425
+stolptsy	1	Stowbtsy	456	53.47994	26.7351	425
+stolpze	1	Stowbtsy	456	53.47994	26.7351	425
+stolwijk	0	Stolwijk	2408	51.9725	4.77361	357
+stolzenau	0	Stolzenau	754	52.51722	9.06987	387
+stolzenberg	1	Sławoborze	2585	53.88992	15.70667	331
+stolzl	1	Sulztal an der Weinstraße	145	46.676	15.549	209
+stomfa	1	Stupava	3181	48.27474	17.03173	411
+stompetoren	0	Stompetoren	2409	52.61333	4.82083	332
+stomporkuv	1	Stąporków	2575	51.13762	20.57173	377
+stomsberg	1	Stromsburg	3651	41.11418	-97.59894	306
+ston	0	Ston	1239	42.83861	17.69639	271
+stonava	0	Stonava	742	49.81691	18.52518	324
+stonawa	1	Stonava	742	49.81691	18.52518	324
+stondon	0	Stondon	1038	52.0015	-0.31933	100
+stone	0	Stone	1038	52.9059	-2.15409	415	Staffordshire
+	0	Stone	1038	51.45032	0.2647	379	51.45° N 0.26° E
+	0	Stone	1038	51	0.76667	379	51.00° N 0.77° E
+	0	Stone	1038	51.80246	-0.87032	331	Buckinghamshire
+	2	Watton at Stone	1038	51.85842	-0.11381	337
+stone bay	1	Kivenlahti	989	60.15372	24.63264	392
+stone city	1	Lannon	3647	43.14612	-88.1662	304
+stone gap	2	Big Stone Gap	3619	36.88176	-82.7471	375
+stone i staffordshire	1	Stone	1038	52.9059	-2.15409	415	Staffordshire
+stone mountain	0	Stone Mountain	3632	33.80816	-84.1702	379
+stone mtn	1	Stone Mountain	3632	33.80816	-84.1702	379
+stone park	0	Stone Park	3633	41.90559	-87.88367	369
+stone ridge	0	Stone Ridge	3645	41.85315	-74.13903	307
+	1	Herkimer	3645	43.02563	-74.98599	388
+stoneboro	0	Stoneboro	3639	41.33922	-80.10506	301
+stonebridge	0	Stonebridge	473	52.08454	-106.62266	391
+stonecrest	0	Stonecrest	3632	33.70849	-84.13485	470
+stonegate	0	Stonegate	3656	33.70534	-117.74009	398
+	0	Stonegate	3659	39.53082	-104.80386	395
+stonegate queensway	0	Stonegate-Queensway	469	43.63552	-79.50113	410
+stoneham	0	Stoneham	3642	42.4801	-71.0995	433
+stonehaven	0	Stonehaven	1039	56.96365	-2.21177	405
+stonehouse	0	Stonehouse	1038	51.75	-2.28333	387
+	0	Stonehouse	1039	55.69435	-3.9878	374
+stonepark	0	Stonepark	472	46.26856	-63.1206	294
+stonepile	1	Baldwin	3632	34.49177	-83.53739	352
+stoner	1	Fostoria	3627	41.157	-83.41687	412
+	1	Lakeside	3664	48.01939	-114.22457	343
+stoneridge	0	Stoneridge	471	44.63441	-63.6329	308
+	1	Stone Ridge	3645	41.85315	-74.13903	307
+stoners	1	Lakeside	3664	48.01939	-114.22457	343
+stonesfield	0	Stonesfield	1038	51.85142	-1.4296	319
+stoneville	0	Stoneville	151	-31.8783	116.17072	307
+	0	Stoneville	3636	36.46653	-79.90698	302
+stonewall	0	Stonewall	474	50.13441	-97.32676	362
+	0	Stonewall	3625	32.28183	-93.82407	332
+	0	Stonewall	3635	32.13181	-88.79338	302
+	1	Custer	3646	43.76665	-103.59881	329
+stonewall park	1	Nutter Fort	3640	39.26342	-80.31981	320
+stonewall station	1	Stonewall	3635	32.13181	-88.79338	302
+stonewood	0	Stonewood	3640	39.25092	-80.31231	325
+stoney creek	0	Stoney Creek	469	43.21681	-79.76633	488
+	1	Fredonia	3647	43.47056	-87.95065	335
+stoney ground	0	Stoney Ground	60	18.22026	-63.04607	100
+stoney point	0	Stoney Point	469	44.26681	-79.53292	304
+stoney point pointe aux roches	0	Stoney Point/Pointe-aux-Roches	469	42.30472	-82.54861	315
+stoney stanton	0	Stoney Stanton	1038	52.54839	-1.2793	358
+stoneyburn	0	Stoneyburn	1039	55.84371	-3.63862	330
+stongejt	1	Stonegate	3659	39.53082	-104.80386	395
+stongejven	1	Stonehaven	1039	56.96365	-2.21177	405
+stonhevenas	1	Stonehaven	1039	56.96365	-2.21177	405
+stoni bruk	1	Stony Brook	3645	40.92565	-73.14094	414
+stoni graund	1	Stoney Ground	60	18.22026	-63.04607	100
+stoni krik mils	1	Stony Creek Mills	3639	40.34565	-75.86993	302
+stoni plejn	1	Stony Plain	468	53.53343	-114.00205	426
+stoni point	1	Stony Point	3645	41.22954	-73.98708	408
+	1	Stony Point	3644	42.49698	-85.42668	327	Barry County
+	1	Stony Point	3644	41.94143	-83.26493	324	Monroe County
+	1	Stony Point	3636	35.86347	-81.0473	312
+stoni pojnt	1	Stony Point	3645	41.22954	-73.98708	408
+	1	Stony Point	3644	41.94143	-83.26493	324	Monroe County
+	1	Stoney Point/Pointe-aux-Roches	469	42.30472	-82.54861	315
+	1	Stony Point	3636	35.86347	-81.0473	312
+stoni preri	1	Stony Prairie	3627	41.345	-83.141	311
+stonijbruk	1	Stonybrook	3639	39.985	-76.642	338
+stonington	0	Stonington	3643	44.15619	-68.66669	308
+stonkham	1	Stoneham	3642	42.4801	-71.0995	433
+stono	1	Stone	1038	52.9059	-2.15409	415	Staffordshire
+stonton	1	Staunton	3619	38.14991	-79.0732	439
+	1	Staunton	3633	39.01227	-89.79121	370
+stonvud	1	Stonewood	3640	39.25092	-80.31231	325
+stony brook	0	Stony Brook	3645	40.92565	-73.14094	414
+	1	Princeton	3637	40.34872	-74.65905	447
+stony creek	1	Edinburg	3619	38.82095	-78.56585	303
+stony creek mills	0	Stony Creek Mills	3639	40.34565	-75.86993	302
+stony hill	0	Stony Hill	1486	18.07716	-76.79	393
+	1	Ludlow	3642	42.16009	-72.47592	435
+stony plain	0	Stony Plain	468	53.53343	-114.00205	426
+stony point	0	Stony Point	3645	41.22954	-73.98708	408
+	0	Stony Point	3644	42.49698	-85.42668	327	Barry County
+	0	Stony Point	3644	41.94143	-83.26493	324	Monroe County
+	0	Stony Point	3636	35.86347	-81.0473	312
+	1	Lakeport	3656	39.04295	-122.91583	368
+stony prairie	0	Stony Prairie	3627	41.345	-83.141	311
+stony stratford	0	Stony Stratford	1038	52.05682	-0.85281	100
+stonybrook	0	Stonybrook	3639	39.985	-76.642	338
+	1	Stony Brook	3645	40.92565	-73.14094	414
+stonyfell	0	Stonyfell	152	-34.93422	138.67674	277
+stonypoint	1	Stony Point	3645	41.22954	-73.98708	408
+stoob	0	Stoob	146	47.52845	16.4776	314
+stoouk on trent	1	Stoke-on-Trent	1038	53.00415	-2.18538	541
+stooungount	1	Stonewood	3640	39.25092	-80.31231	325
+stopen	0	Stöpen	2935	58.47802	13.86611	314
+stopes	1	Hellertown	3639	40.57954	-75.34073	377
+stopnica	0	Stopnica	2575	50.44018	20.9378	319
+	1	Stepnica	2585	53.65187	14.62555	332
+stor kuppis	1	Broby	992	60.5	26.71667	100
+stora	0	Storå	2938	59.71409	15.13169	330
+	1	Isojoki	986	62.11319	21.95884	325
+stora hoega	0	Stora Höga	2935	58.01667	11.83333	346
+stora hoga	0	Stora Höga	2935	58.01667	11.83333	346
+storabo	1	Storebø	2422	60.09485	5.22705	320
+storavik	1	Storvik	2929	65.15	20.73333	335
+storchnest	1	Osieczna	2584	51.9042	16.67862	333
+stordal	0	Stordal	2423	62.38203	6.98629	100
+stordalen	1	Stordal	2423	62.38203	6.98629	100
+stordalskhalsen	1	Stjørdalshalsen	2429	63.4681	10.92618	420
+store	0	Štore	3005	46.22083	15.31389	336
+store heddinge	0	Store Heddinge	767	55.30965	12.38885	357
+store hedinge	1	Store Heddinge	767	55.30965	12.38885	357
+store marina	2	Burnt Store Marina	3621	26.76507	-82.05092	326
+store merlose	0	Store Merløse	767	55.54382	11.71303	308
+store solt	1	Großsolt	756	54.7	9.51667	327
+store trzebiatowo	1	Altentreptow	750	53.69269	13.25605	381
+store vi	1	Großenwiehe	756	54.7	9.25	345
+storebo	0	Storebø	2422	60.09485	5.22705	320
+storebro	0	Storebro	2937	57.58333	15.85	301
+storen	0	Støren	2429	63.0391	10.28501	100
+stores	2	Old Stores	1693	19.39273	-81.39358	348
+storesti	0	Storeşti	2740	47.55	26.86667	407
+storevorde	1	Storvorde	766	57.00392	10.10125	354
+storfors	0	Storfors	2948	59.53183	14.27201	335
+storgard	1	Stargard	2585	53.33672	15.0499	485
+storheikkila	1	Iso-Heikkilä	987	60.44971	22.22025	298
+storheikkilae	1	Iso-Heikkilä	987	60.44971	22.22025	298
+stori siti	1	Story City	3648	42.18721	-93.59577	354
+storin ag bas	1	Arevshat	83	40.03963	44.54179	324
+storin ag pas	1	Arevshat	83	40.03963	44.54179	324
+storin agca gale	1	Nerkin Bazmaberd	90	40.33893	44.01392	319
+storin agcagale	1	Nerkin Bazmaberd	90	40.33893	44.01392	319
+storin agcakent	1	Ashaghi Aghjakand	222	40.41792	46.56478	305
+storkov	1	Storkow	753	52.25662	13.93337	398
+storkow	0	Storkow	753	52.25662	13.93337	398
+storkyro	1	Isokyrö	986	63.01172	22.33332	363
+storm hill	1	Lansford	3639	40.83176	-75.88242	358
+storm lake	0	Storm Lake	3648	42.64109	-95.20972	404
+storm lehjk	1	Storm Lake	3648	42.64109	-95.20972	404
+storm lejk	1	Storm Lake	3648	42.64109	-95.20972	404
+storms bridge	1	Elmsford	3645	41.0551	-73.82013	368
+storms river	1	Stormsrivier	3848	-33.97041	23.88247	330
+stormsrivier	0	Stormsrivier	3848	-33.97041	23.88247	330
+stormstaun	1	Stormstown	3639	40.79339	-78.01667	338
+stormstown	0	Stormstown	3639	40.79339	-78.01667	338
+stornara	0	Stornara	1460	41.28672	15.77003	371
+stornarella	0	Stornarella	1460	41.25591	15.73023	370
+stornavey	1	Stornoway	1039	58.20925	-6.38649	388
+stornesti	0	Stornești	2739	47.11667	27.18333	302
+stornovej	1	Stornoway	1039	58.20925	-6.38649	388
+stornovejus	1	Stornoway	1039	58.20925	-6.38649	388
+stornoway	0	Stornoway	1039	58.20925	-6.38649	388
+stornstein	0	Störnstein	747	49.73232	12.20547	316
+storo	0	Storo	1468	45.84925	10.58022	338
+storobaneasa	0	Storobăneasa	2744	43.88333	25.45	356
+storojinet	1	Storozhynets	3609	48.15938	25.72144	415
+storojnicja	1	Storozhnytsia	3599	48.60403	22.23269	342
+storojnitea	1	Storozhnytsia	3599	48.60403	22.23269	342
+storojnytsia	1	Storozhnytsia	3599	48.60403	22.23269	342
+storojynets	1	Storozhynets	3609	48.15938	25.72144	415
+storona	2	Korabelna Storona	3612	44.60948	33.54348	452
+storonets putilla	1	Putyla	3609	47.99343	25.08757	354
+storozhevaja	1	Storozhevaya	2813	43.87886	41.45143	390
+storozhevaya	0	Storozhevaya	2813	43.87886	41.45143	390
+storozhinec	1	Storozhynets	3609	48.15938	25.72144	415
+storozhnica	1	Storozhnytsia	3599	48.60403	22.23269	342
+storozhnicja	1	Storozhnytsia	3599	48.60403	22.23269	342
+storozhnitsa	1	Storozhnytsia	3599	48.60403	22.23269	342
+storozhnytsia	0	Storozhnytsia	3599	48.60403	22.23269	342
+storozhnytsya	1	Storozhnytsia	3599	48.60403	22.23269	342
+storozhynets	0	Storozhynets	3609	48.15938	25.72144	415
+storozjevaja	1	Storozhevaya	2813	43.87886	41.45143	390
+storozjnytsia	1	Storozhnytsia	3599	48.60403	22.23269	342
+storoznica	1	Storozhnytsia	3599	48.60403	22.23269	342
+storoznycja	1	Storozhnytsia	3599	48.60403	22.23269	342
+storoznytsja	1	Storozhnytsia	3599	48.60403	22.23269	342
+storozynetz	1	Storozhynets	3609	48.15938	25.72144	415
+storozyniec	1	Storozhynets	3609	48.15938	25.72144	415
+storrington	0	Storrington	1038	50.91765	-0.45473	394
+storrs	0	Storrs	3641	41.80843	-72.24952	419
+storrsville	1	Storrs	3641	41.80843	-72.24952	419
+stors	1	Storrs	3641	41.80843	-72.24952	419
+storskog	1	Suurmetsä	989	60.26961	25.05395	392
+storslet	1	Storslett	2420	69.76783	21.02466	317
+storslett	0	Storslett	2420	69.76783	21.02466	317
+storsteinnes	0	Storsteinnes	2420	69.24081	19.23437	304
+stortford	2	Bishops Stortford	1038	51.87113	0.15868	461
+storuman	0	Storuman	2929	65.0959	17.11731	334
+storvik	0	Storvik	2929	65.15	20.73333	335
+	0	Storvik	2947	60.58333	16.53333	334
+storvik i sandviken	1	Storvik	2947	60.58333	16.53333	334
+storvorde	0	Storvorde	766	57.00392	10.10125	354
+storvreld	1	Storvreta	2931	59.95933	17.70588	380
+storvreta	0	Storvreta	2931	59.95933	17.70588	380
+story	1	Rochelle	3633	41.92392	-89.06871	397
+story city	0	Story City	3648	42.18721	-93.59577	354
+storzhevaya	1	Storozhevaya	2813	43.87886	41.45143	390
+stossdorf	0	Stoßdorf	751	50.78248	7.25126	324
+stossen	0	Stößen	752	51.1144	11.92405	308
+stossing	0	Stössing	143	48.12267	15.81379	245
+stossvir	1	Stosswihr	1018	48.05389	7.09964	314
+stossweier	1	Stosswihr	1018	48.05389	7.09964	314
+stosswihr	0	Stosswihr	1018	48.05389	7.09964	314
+stoszowice	0	Stoszowice	2582	50.59986	16.73896	305
+stotfold	0	Stotfold	1038	52.01632	-0.23209	384
+stoton	1	Stoughton	3647	42.91695	-89.21789	412
+stotten	1	Stötten am Auerberg	747	47.73871	10.68881	327
+stotten am auerberg	0	Stötten am Auerberg	747	47.73871	10.68881	327
+stotternheim	0	Stotternheim	744	51.05485	11.04242	352
+stottsville	1	Monette	3630	35.89063	-90.34427	319
+	1	Stottville	3645	42.2862	-73.73873	314
+stottvill	1	Stottville	3645	42.2862	-73.73873	314
+stottville	0	Stottville	3645	42.2862	-73.73873	314
+stottwang	0	Stöttwang	747	47.88333	10.71667	327
+stotvil	1	Stottville	3645	42.2862	-73.73873	314
+stotzheim	0	Stotzheim	1018	48.37868	7.49235	301
+stotzing	0	Stotzing	146	47.90688	16.5458	293
+stou	1	Stow	3627	41.1595	-81.44039	454
+	1	Stow	3642	42.43704	-71.50562	378
+	1	Stowe	3654	44.46533	-72.68456	364
+	1	Stowe	3639	40.2526	-75.67741	357
+stoubcy	1	Stowbtsy	456	53.47994	26.7351	425
+stoubtsy	1	Stowbtsy	456	53.47994	26.7351	425
+stoufferstown	1	Mechanicsburg	3639	40.21426	-77.00859	395
+stouffville	0	Stouffville	469	43.96682	-79.2496	457
+	2	Whitchurch-Stouffville	469	44.00012	-79.3163	470
+stoufvile	1	Stouffville	469	43.96682	-79.2496	457
+stoughton	0	Stoughton	3642	42.1251	-71.10227	443
+	0	Stoughton	3647	42.91695	-89.21789	412
+stoughton centre	1	Stoughton	3642	42.1251	-71.10227	443
+stouk na trent	1	Stoke-on-Trent	1038	53.00415	-2.18538	541
+stouk na trentu	1	Stoke-on-Trent	1038	53.00415	-2.18538	541
+stouk on trent	1	Stoke-on-Trent	1038	53.00415	-2.18538	541
+stoumont	0	Stoumont	256	50.40667	5.80838	347
+stoun mauntin	1	Stone Mountain	3632	33.80816	-84.1702	379
+stoun park	1	Stone Park	3633	41.90559	-87.88367	369
+stoun ridzh	1	Stone Ridge	3645	41.85315	-74.13903	307
+stounboro	1	Stoneboro	3639	41.33922	-80.10506	301
+stoung	0	Stoung	1616	12.9404	104.57072	100
+stoungejt	1	Stonegate	3656	33.70534	-117.74009	398
+	1	Stonegate	3659	39.53082	-104.80386	395
+stouni bruk	1	Stony Brook	3645	40.92565	-73.14094	414
+stouni krik mills	1	Stony Creek Mills	3639	40.34565	-75.86993	302
+stouni pojnt	1	Stony Point	3644	41.94143	-83.26493	324	Monroe County
+	1	Stony Point	3636	35.86347	-81.0473	312
+stouni preri	1	Stony Prairie	3627	41.345	-83.141	311
+stounkham	1	Stow	3642	42.43704	-71.50562	378
+stounkhem	1	Stoneham	3642	42.4801	-71.0995	433
+stounkrest	1	Stonecrest	3632	33.70849	-84.13485	470
+stounvall	1	Stonewall	3625	32.28183	-93.82407	332
+	1	Stonewall	3635	32.13181	-88.79338	302
+stounvill	1	Stoneville	3636	36.46653	-79.90698	302
+stounvol	1	Stonewall	474	50.13441	-97.32676	362
+stounvud	1	Stonewood	3640	39.25092	-80.31231	325
+stoupi	1	Néa Éfesos	1132	40.22923	22.49811	313
+stoupino	1	Stupino	2788	54.89735	38.06796	479
+stoupion	1	Néa Éfesos	1132	40.22923	22.49811	313
+stoupki	1	Ivanivs'ke	3587	48.57218	37.91742	324
+stoupky	1	Ivanivs'ke	3587	48.57218	37.91742	324
+stour	2	Shipston on Stour	1038	52.06057	-1.62778	370
+stourbridge	0	Stourbridge	1038	52.45608	-2.14317	476
+stourbridzh	1	Stourbridge	1038	52.45608	-2.14317	476
+stourport	1	Stourport-on-Severn	1038	52.33976	-2.28034	431
+stourport on severn	0	Stourport-on-Severn	1038	52.33976	-2.28034	431
+stoutenburgh	1	Hyde Park	3645	41.78482	-73.93319	328
+stoutnkarde	1	Stuttgart	748	48.78232	9.17702	579
+stouton	1	Stoughton	3642	42.1251	-71.10227	443
+	1	Stoughton	3647	42.91695	-89.21789	412
+stovanit	1	Stravaj	74	41.00528	20.42306	339
+stovbci	1	Stowbtsy	456	53.47994	26.7351	425
+stovel	1	Stowell	3618	29.78994	-94.38324	325
+stovell	1	Stowell	3618	29.78994	-94.38324	325
+stover	0	Stover	3634	38.44086	-92.99187	304
+stovers town	1	Strasburg	3619	38.98872	-78.35862	382
+stoverstown	1	Strasburg	3619	38.98872	-78.35862	382
+stovertown	1	Strasburg	3619	38.98872	-78.35862	382
+stovpci	1	Stowbtsy	456	53.47994	26.7351	425
+stovpove	1	Stolbovoye	3586	45.3627	33.49584	304
+stovring	0	Støvring	766	56.88536	9.83839	396
+stow	0	Stow	3627	41.1595	-81.44039	454
+	0	Stow	3642	42.43704	-71.50562	378
+	1	Stowe	3654	44.46533	-72.68456	364
+stow castle	1	Conneaut	3627	41.94756	-80.55424	410
+stow corners	1	Stow	3627	41.1595	-81.44039	454
+stow ohium	1	Stow	3627	41.1595	-81.44039	454
+stow on the wold	0	Stow on the Wold	1038	51.93008	-1.72382	331
+stowbtsy	0	Stowbtsy	456	53.47994	26.7351	425
+stowe	0	Stowe	3654	44.46533	-72.68456	364
+	0	Stowe	3639	40.2526	-75.67741	357
+	1	Stow	3627	41.1595	-81.44039	454
+	1	Stow	3642	42.43704	-71.50562	378
+stowe centre	1	Stow	3642	42.43704	-71.50562	378
+stowe village	1	Stowe	3654	44.46533	-72.68456	364
+stowell	0	Stowell	3618	29.78994	-94.38324	325
+stowey	2	Nether Stowey	1038	51.15101	-3.15676	314
+stowmarket	0	Stowmarket	1038	52.18893	0.99774	432
+stows corners	1	Stow	3627	41.1595	-81.44039	454
+stoybishche belushya	1	Belush’ya Guba	2822	71.54048	52.33338	330
+stoykina	1	Godech	273	43.01682	23.04852	371
+stoyno	1	Stroine	3599	48.52405	23.03805	344
+stozhkovo	1	Stizhkivske	3587	48.11857	38.46693	365
+stozhkovskoye	1	Stizhkivske	3587	48.11857	38.46693	365
+stq	1	Saint Marys	3639	41.42784	-78.56086	412
+stqhweyiyep	1	Lewiston	3661	46.41655	-117.01766	451
+str	1	Stuttgart	748	48.78232	9.17702	579
+stra	0	Stra	1462	45.41123	12.01418	379
+stra montanara pieve	0	Strà-Montanara-Pieve	1462	45.42367	11.15749	366
+straasburch	1	Strasbourg	1018	48.58392	7.74553	544
+straasbuurich	1	Strasbourg	1018	48.58392	7.74553	544
+straatsburg	1	Strasbourg	1018	48.58392	7.74553	544
+straban	1	Strabane	1040	54.82373	-7.46916	415
+strabane	0	Strabane	1040	54.82373	-7.46916	415
+strabery banke	1	Portsmouth	3652	43.07704	-70.75766	433
+strabichevo	1	Strabychovo	3599	48.38993	22.5494	351
+strabichovo	1	Strabychovo	3599	48.38993	22.5494	351
+strabychove	1	Strabychovo	3599	48.38993	22.5494	351
+strabychovo	0	Strabychovo	3599	48.38993	22.5494	351
+strachocin wojnow	0	Strachocin-Wojnów	2582	51.10486	17.15073	339
+strachocina	0	Strachocina	2573	49.60815	22.08836	305
+strachowice osiniec	2	Jerzmanowo-Jarnołtów-Strachowice-Osiniec	2582	51.12278	16.8635	334
+strachowka	0	Strachówka	2572	52.42692	21.635	260
+straconka	0	Straconka	2579	49.79711	19.09458	322
+strada	0	Strada	1472	43.40337	13.22077	319
+	1	Strada in Casentino	1470	43.74452	11.71007	302
+	2	Pozzo Strada	1467	45.06837	7.62503	444
+	2	San Nicola la Strada	1461	41.05237	14.33334	433
+	2	Castions di Strada	1464	45.91247	13.18167	356
+	2	San Martino in Strada	1466	45.27497	9.52636	353
+strada del vino	2	Caldaro sulla Strada del Vino	1468	46.41326	11.24616	379
+	2	Magrè sulla Strada del Vino	1468	46.28791	11.21068	302
+	2	Cortaccia sulla Strada del Vino	1468	46.31401	11.22388	297
+	2	Cortina sulla Strada del Vino	1468	46.26941	11.22188	281
+strada in casentino	0	Strada in Casentino	1470	43.74452	11.71007	302
+strada in chianti	0	Strada in Chianti	1470	43.65874	11.29678	333
+stradau	1	Środa Śląska	2582	51.16406	16.59508	395
+stradbalis	1	Stradbally	1329	53.01556	-7.15278	313
+stradballi	1	Stradbally	1329	53.01556	-7.15278	313
+stradbally	0	Stradbally	1329	53.01556	-7.15278	313
+stradbroke	0	Stradbroke	1038	52.31819	1.27278	304
+strade	2	Quattro Strade	1466	45.6955	9.37681	328
+	2	Quattro Strade	1470	43.70936	10.65824	313	Province of Pisa
+	2	Quattro Strade	1470	43.74148	11.0807	309	Province of Florence
+stradela	1	Stradella	1466	45.07445	9.30169	403	Provincia di Pavia
+stradella	0	Stradella	1466	45.07445	9.30169	403	Provincia di Pavia
+	0	Stradella	1466	45.17245	10.87327	303	Provincia di Mantova
+	1	Ponte Taro	1463	44.82872	10.21037	338
+straden	0	Straden	145	46.80917	15.86806	245
+	2	Hof bei Straden	145	46.8	15.93333	253
+	2	Stainz bei Straden	145	46.82444	15.89222	239
+stradleia	1	Streatley	1038	51.52316	-1.1491	303	West Berkshire
+straejmie	1	Strömsund	2946	63.85206	15.55583	357
+straele	1	Straelen	751	51.4419	6.26639	419
+straelen	0	Straelen	751	51.4419	6.26639	419
+straellae	1	Étrelles	1022	48.06057	-1.19377	338
+straengnaes	0	Strängnäs	2939	59.37741	17.03119	414
+straetburg	1	Strasbourg	1018	48.58392	7.74553	544
+strafford	0	Strafford	3652	43.32703	-71.18423	359
+	0	Strafford	3634	37.26838	-93.11713	337
+straford	1	Strafford	3634	37.26838	-93.11713	337
+strahlenburg	1	Dumont	3637	40.94065	-73.99681	426
+strahoninec	0	Strahoninec	1253	46.36889	16.415	342
+strai	0	Strai	2421	58.1893	7.92826	311
+strait shores	0	Strait Shores	477	46.08969	-64.07635	332
+straja	0	Straja	2734	47.91667	25.55	373
+	0	Straja	2749	46.43989	26.36258	312
+straja vas	1	Hohenthurn	147	46.55774	13.66038	236
+strajestii de jos	1	Strejeşti	2733	44.53333	24.26667	353
+strajestii de sus	1	Strejeștii de Sus	2733	44.54389	24.22772	328
+strajitsa	1	Strazhitsa	274	43.23333	25.96667	376
+strajitza	1	Strazhitsa	274	43.23333	25.96667	376
+strakhuvka	1	Strachówka	2572	52.42692	21.635	260
+strakonice	0	Strakonice	736	49.26141	13.90237	435
+strakonitse	1	Strakonice	736	49.26141	13.90237	435
+strakonitz	1	Strakonice	736	49.26141	13.90237	435
+straldsha	1	Straldzha	278	42.6	26.68333	377
+straldza	1	Straldzha	278	42.6	26.68333	377
+straldzha	0	Straldzha	278	42.6	26.68333	377
+stralendorf	0	Stralendorf	750	53.57498	11.30356	319
+strallc i eperm	1	Strellc i Epërm	3798	42.57843	20.29398	379
+strallegg	0	Strallegg	145	47.41165	15.72534	298
+stralsund	0	Stralsund	750	54.30911	13.0818	477
+stralsunda	1	Stralsund	750	54.30911	13.0818	477
+stralzunde	1	Stralsund	750	54.30911	13.0818	477
+stramba	1	Dealu Aluniș	2742	44.98252	23.86749	343
+	1	Hulubești	2737	44.16748	25.94146	325
+	2	Valea Strâmbă	2748	46.69429	25.59956	317
+strambeni	0	Strâmbeni	2761	44.46897	24.97315	311
+	1	Ostrovu	2772	45.20351	25.90345	303
+stramberg	1	Štramberk	742	49.59181	18.11741	354
+stramberk	0	Štramberk	742	49.59181	18.11741	354
+strambin	1	Strambino	1467	45.3799	7.88967	367
+strambinello	0	Strambinello	1467	45.42306	7.76992	235
+strambino	0	Strambino	1467	45.3799	7.88967	367
+strambino romano	1	Strambino	1467	45.3799	7.88967	367
+strambu	1	Lunca	2738	45.00494	27.21335	318
+strambul	1	Lunca	2738	45.00494	27.21335	318
+stramproij	1	Stramproy	2418	51.19417	5.71944	366
+stramproy	0	Stramproy	2418	51.19417	5.71944	366
+stramtura	0	Strâmtura	2771	47.78333	24.13333	362
+	0	Strâmtura	2734	47.58082	25.68144	306
+strana	2	Malá Strana	737	50.08774	14.40449	380
+strancice	0	Strančice	731	49.94811	14.67745	346
+strand	0	Strand	2425	59.05	5.93333	413
+	2	Greve Strand	767	55.58333	12.3	468
+	2	Brøndby Strand	769	55.61782	12.42219	408
+	2	Timmendorfer Strand	756	53.9953	10.77676	396
+	2	Solrød Strand	767	55.53285	12.22227	394
+strand kommune	1	Strand	2425	59.05	5.93333	413
+stranda	0	Stranda	2423	62.30864	6.93717	347
+strandby	0	Strandby	766	57.4915	10.49609	340
+strande	0	Strande	756	54.44017	10.17418	319
+stranden	1	Stranda	2423	62.30864	6.93717	347
+strandhill	0	Strandhill	1330	54.27194	-8.59333	325
+strandkhil	1	Strandhill	1330	54.27194	-8.59333	325
+strandkhill	1	Strandhill	1330	54.27194	-8.59333	325
+strands kommun	1	Strand	2425	59.05	5.93333	413
+stranghella	1	Stanghella	1462	45.13509	11.75741	343
+strangnas	0	Strängnäs	2939	59.37741	17.03119	414
+strangnass	1	Strängnäs	2939	59.37741	17.03119	414
+strangolagalli	0	Strangolagalli	1469	41.59992	13.49228	276
+strangsville centre	1	Strongsville	3627	41.3145	-81.83569	465
+strani	0	Strání	733	48.90216	17.70671	358
+strann	1	Strand	2425	59.05	5.93333	413
+stranoanii de jos	1	Străoane	2759	45.93333	27.05	361
+stranraer	0	Stranraer	1039	54.90234	-5.02731	402
+stranrar	1	Stranraer	1039	54.90234	-5.02731	402
+stranrawer	1	Stranraer	1039	54.90234	-5.02731	402
+stranschitz	1	Strančice	731	49.94811	14.67745	346
+straoane	0	Străoane	2759	45.93333	27.05	361
+straoane de jos	1	Străoane	2759	45.93333	27.05	361
+straousmpernk	1	Strausberg	753	52.57859	13.88741	443
+strasam stejshen	1	Stratham Station	3652	43.05287	-70.89533	384
+strasborg	1	Strasbourg	1018	48.58392	7.74553	544
+strasborgh	1	Strasbourg	1018	48.58392	7.74553	544
+strasbourg	0	Strasbourg	1018	48.58392	7.74553	544
+strasbourgo	1	Strasbourg	1018	48.58392	7.74553	544
+strasbur	1	Strasbourg	1018	48.58392	7.74553	544
+strasbura	1	Strasbourg	1018	48.58392	7.74553	544
+strasburas	1	Strasbourg	1018	48.58392	7.74553	544
+strasburg	0	Strasburg	3619	38.98872	-78.35862	382
+	0	Strasburg	750	53.5069	13.74446	380
+	0	Strasburg	3639	39.98316	-76.18412	346
+	0	Strasburg	3627	40.59478	-81.52679	343
+	0	Strasburg	3659	39.73832	-104.32329	339
+	1	Strasbourg	1018	48.58392	7.74553	544
+	1	Kuchurhan	3591	46.72193	29.97757	357
+	1	Thorsby	3617	32.91568	-86.71582	331
+strasburg uckermark	1	Strasburg	750	53.5069	13.74446	380
+strasburgh	1	Strasburg	3619	38.98872	-78.35862	382
+	1	Strasburg	3627	40.59478	-81.52679	343
+	1	Thorsby	3617	32.91568	-86.71582	331
+strasburgo	1	Strasbourg	1018	48.58392	7.74553	544
+strasburgu	1	Strasbourg	1018	48.58392	7.74553	544
+strasburk	1	Strasbourg	1018	48.58392	7.74553	544
+strasburq	1	Strasbourg	1018	48.58392	7.74553	544
+strasbwrg	1	Strasbourg	1018	48.58392	7.74553	544
+straschin	1	Straszyn	2581	54.27214	18.58114	347
+straschitz	1	Strašice	740	49.73552	13.75755	339
+straseci	2	Nové Strašecí	731	50.15272	13.90043	376
+straseni	0	Strășeni	1922	47.14216	28.60774	428
+strasers	1	Struthers	3627	41.05256	-80.60785	402
+strasheni	1	Strășeni	1922	47.14216	28.60774	428
+strasheny	1	Strășeni	1922	47.14216	28.60774	428
+strashiza	1	Strazhitsa	274	43.23333	25.96667	376
+strashke	1	Strážske	3175	48.8735	21.83668	362
+strasice	0	Strašice	740	49.73552	13.75755	339
+straske	1	Strážske	3175	48.8735	21.83668	362
+straskov vodochody	0	Straškov-Vodochody	738	50.36383	14.25003	305
+strasmor	1	Strathmore	3637	40.39594	-74.21348	386
+strasnice	1	Staré Strašnice	737	50.07649	14.51037	458
+strass	0	Strass	143	48.46667	15.73333	323
+	1	Straß in Steiermark	145	46.72722	15.62444	322
+	1	Strass im Zillertal	149	47.39556	11.81966	293
+strass bei jenbach	1	Strass im Zillertal	149	47.39556	11.81966	293
+strass im strassertale	1	Strass	143	48.46667	15.73333	323
+strass im zillertal	0	Strass im Zillertal	149	47.39556	11.81966	293
+strass in steiermark	0	Straß in Steiermark	145	46.72722	15.62444	322
+strass sommerein	1	Hegyeshalom	1287	47.91338	17.15388	358
+strassberg	0	Straßberg	748	48.17805	9.09059	344
+strassborg	1	Strasbourg	1018	48.58392	7.74553	544
+strassbourg	1	Strasbourg	1018	48.58392	7.74553	544
+strassburg	1	Strasbourg	1018	48.58392	7.74553	544
+	1	Aiud	2741	46.31006	23.72128	445
+	1	Kuchurhan	3591	46.72193	29.97757	357
+	1	Straßburg-Stadt	147	46.89444	14.32861	307
+strassburg am mieresch	1	Aiud	2741	46.31006	23.72128	445
+strassburg im karnten	1	Straßburg-Stadt	147	46.89444	14.32861	307
+strassburg in karnten	1	Straßburg-Stadt	147	46.89444	14.32861	307
+strassburg stadt	0	Straßburg-Stadt	147	46.89444	14.32861	307
+strassburgh	1	Strasburg	3627	40.59478	-81.52679	343
+strasse	2	Steinau an der Straße	746	50.31401	9.46335	405
+strassen	0	Strassen	1818	49.62056	6.07333	378
+	0	Strassen	149	46.75389	12.48417	291
+strassengel	0	Strassengel	145	47.11573	15.33288	314
+strassgang	0	Straßgang	145	47.03333	15.4	391
+strassham	0	Strassham	148	48.28348	14.14524	331
+strasshof	1	Strasshof an der Nordbahn	143	48.31667	16.66667	409
+strasshof an der nordbahn	0	Strasshof an der Nordbahn	143	48.31667	16.66667	409
+strasskirchen	0	Straßkirchen	747	48.83071	12.72105	353
+strasslach	1	Straßlach-Dingharting	747	48.00491	11.5141	346
+strasslach dingharting	0	Straßlach-Dingharting	747	48.00491	11.5141	346
+strassnitz	1	Strážnice	734	48.90102	17.3168	372
+strasssommerein	1	Hegyeshalom	1287	47.91338	17.15388	358
+strasswalchen	0	Strasswalchen	144	47.97947	13.25535	364
+strasz walchen	1	Strasswalchen	144	47.97947	13.25535	364
+straszburg	1	Strasbourg	1018	48.58392	7.74553	544
+straszydle	0	Straszydle	2573	49.90038	21.98124	332
+straszyn	0	Straszyn	2581	54.27214	18.58114	347
+stratella	1	Stradella	1466	45.07445	9.30169	403	Provincia di Pavia
+strateni	0	Străteni	2740	47.93677	26.29664	301
+stratfard on ehjvan	1	Stratford-upon-Avon	1038	52.19166	-1.70734	448
+stratfield	1	Bridgeport	3641	41.17923	-73.18945	517
+stratfield mortimer	0	Stratfield Mortimer	1038	51.37339	-1.03495	357
+stratford	0	Stratford	3641	41.18454	-73.13317	471
+	0	Stratford	1038	51.53333	0	456
+	0	Stratford	469	43.36679	-80.94972	450
+	0	Stratford	472	46.21792	-63.07948	404
+	0	Stratford	3637	39.82678	-75.01545	385
+	0	Stratford	2466	-39.33762	174.28368	381
+	0	Stratford	156	-37.9634	147.0826	340
+	0	Stratford	3618	36.33614	-102.07212	332
+	0	Stratford	3647	44.80108	-90.0793	320
+	0	Stratford	3638	34.79675	-96.95946	319
+	0	Stratford	3656	36.1894	-119.82319	311
+	0	Stratford	470	45.79153	-71.33552	302
+	0	Stratford	3652	44.65505	-71.55564	301
+	1	Stratford-upon-Avon	1038	52.19166	-1.70734	448
+	1	Strafford	3634	37.26838	-93.11713	337
+	2	Stony Stratford	1038	52.05682	-0.85281	100
+stratford apon ehjvon	1	Stratford-upon-Avon	1038	52.19166	-1.70734	448
+stratford ehjvonekh	1	Stratford-upon-Avon	1038	52.19166	-1.70734	448
+stratford hollow	1	Stratford	3652	44.65505	-71.55564	301
+stratford na ehjvone	1	Stratford-upon-Avon	1038	52.19166	-1.70734	448
+stratford na ejvn	1	Stratford-upon-Avon	1038	52.19166	-1.70734	448
+stratford na ejvonu	1	Stratford-upon-Avon	1038	52.19166	-1.70734	448
+stratford on avon	1	Stratford-upon-Avon	1038	52.19166	-1.70734	448
+stratford pa new zealand	1	Stratford	2466	-39.33762	174.28368	381
+stratford upon avon	0	Stratford-upon-Avon	1038	52.19166	-1.70734	448
+stratfordia super avonam	1	Stratford-upon-Avon	1038	52.19166	-1.70734	448
+strath aibhne	1	Strathaven	1039	55.6771	-4.0668	387
+strath bhlathain	1	Strathblane	1039	55.98596	-4.30658	329
+strathalbyn	0	Strathalbyn	152	-35.25979	138.89247	380
+	0	Strathalbyn	151	-28.75168	114.64576	278
+stratham station	0	Stratham Station	3652	43.05287	-70.89533	384
+strathaven	0	Strathaven	1039	55.6771	-4.0668	387
+strathblane	0	Strathblane	1039	55.98596	-4.30658	329
+strathcona	0	Strathcona	467	49.27655	-123.09117	380
+	0	Strathcona	468	53.52083	-113.48333	365
+strathcona park	0	Strathcona Park	469	44.25528	-76.52444	350
+	0	Strathcona Park	468	51.04722	-114.175	300
+strathdale	0	Strathdale	156	-36.76572	144.31548	345
+strathearn	0	Strathearn	468	53.53421	-113.46281	312
+strathern	0	Strathern	2462	-46.42842	168.36009	332
+strathfield	0	Strathfield	155	-33.88096	151.07986	411
+	2	North Strathfield	155	-33.85693	151.09124	336
+strathfield south	0	Strathfield South	155	-33.89252	151.08334	325
+strathfieldsaye	0	Strathfieldsaye	156	-36.80667	144.35487	342
+strathmere	1	Sea Isle City	3637	39.15345	-74.69294	332
+strathmerton	0	Strathmerton	156	-35.92533	145.47865	302
+strathmore	0	Strathmore	468	51.05011	-113.38523	413
+	0	Strathmore	3637	40.39594	-74.21348	386
+	0	Strathmore	156	-37.73563	144.92065	362
+	0	Strathmore	3656	36.14551	-119.06066	345
+strathmore park	0	Strathmore Park	2456	-41.32887	174.81986	329
+strathpeffer	0	Strathpeffer	1039	57.58522	-4.54195	303
+strathpine	0	Strathpine	154	-27.30414	152.98977	367
+strathroy	0	Strathroy	469	42.9551	-81.62232	438
+strathroy caradoc	1	Strathroy	469	42.9551	-81.62232	438
+stratmoor	0	Stratmoor	3659	38.77388	-104.7797	384
+stratmor	1	Strathmore	468	51.05011	-113.38523	413
+	1	Stratmoor	3659	38.77388	-104.7797	384
+	1	Strathmore	3656	36.14551	-119.06066	345
+stratmur	1	Stratmoor	3659	38.77388	-104.7797	384
+stratopedo synkentroses phlosenmpernk	1	Flossenbürg	747	49.73333	12.35	324
+stratos	0	Strátos	1125	38.66735	21.31535	364
+stratschowa	1	Starčevo	2776	44.80729	20.70546	382
+stratton	0	Stratton	1038	51.73394	-1.97968	341
+	0	Stratton	151	-31.86828	116.04066	322
+	1	Stratford	3656	36.1894	-119.82319	311
+	2	Long Stratton	1038	52.48803	1.23478	365
+strattonport point	1	College Point	3645	40.7876	-73.84597	414
+strattonsport	1	College Point	3645	40.7876	-73.84597	414
+stratus	1	Strátos	1125	38.66735	21.31535	364
+stratzing	0	Stratzing	143	48.45	15.6	295
+straubing	0	Straubing	747	48.88126	12.57385	465
+straud	1	Stroud	1038	51.75	-2.2	478
+	1	Stroud	3638	35.74868	-96.65807	344
+straudsberg	1	Stroudsburg	3639	40.98676	-75.19462	374
+straume	0	Straume	2427	68.6888	14.47205	254
+	0	Straume	2422	60.36131	5.12199	100
+straumen	0	Straumen	2429	63.87163	11.29617	323
+	0	Straumen	2427	67.34769	15.60493	296
+straumnes	1	Stromness	1039	58.96498	-3.29601	340
+straupitz	0	Straupitz	753	51.91357	14.12275	304
+straupitz tsupc	1	Straupitz	753	51.91357	14.12275	304
+strausberg	0	Strausberg	753	52.57859	13.88741	443
+strausbergum	1	Strausberg	753	52.57859	13.88741	443
+straussfurt	0	Straußfurt	744	51.16667	10.98333	330
+stravaj	0	Stravaj	74	41.00528	20.42306	339
+stravaje	1	Stravaj	74	41.00528	20.42306	339
+stravaji	1	Stravaj	74	41.00528	20.42306	339
+stravan	1	Stravaj	74	41.00528	20.42306	339
+stravani	1	Stravaj	74	41.00528	20.42306	339
+stravberri mansion	1	Strawberry Mansion	3639	39.98345	-75.18268	390
+stravignino	0	Stravignino	1466	45.77469	10.23838	302
+straw	1	Alpha	3637	40.66704	-75.1574	336
+strawberry	0	Strawberry	3656	37.89687	-122.50886	373
+strawberry banck	1	Portsmouth	3652	43.07704	-70.75766	433
+strawberry bancke	1	Portsmouth	3652	43.07704	-70.75766	433
+strawberry bank	1	Portsmouth	3652	43.07704	-70.75766	433
+strawberry hill	0	Strawberry Hill	467	49.13333	-122.88333	461
+strawberry mansion	0	Strawberry Mansion	3639	39.98345	-75.18268	390
+strawberry point	0	Strawberry Point	3648	42.6836	-91.53403	310
+strawberry pt	1	Strawberry Point	3648	42.6836	-91.53403	310
+strawberry valley	1	Idyllwild	3656	33.74002	-116.71891	356
+	1	Mount Shasta	3656	41.31024	-122.31225	352
+strawbery banke	1	Portsmouth	3652	43.07704	-70.75766	433
+strawczyn	0	Strawczyn	2575	50.94177	20.42135	300
+straz	0	Stráž	740	49.66878	12.77546	303
+straz nad nisou	0	Stráž nad Nisou	741	50.79099	15.02683	339
+straz pod ralskem	0	Stráž pod Ralskem	741	50.7028	14.80102	358
+straza	0	Straža	3133	45.78115	15.07571	330
+strazbur	1	Strasbourg	1018	48.58392	7.74553	544
+strazburg	1	Strasbourg	1018	48.58392	7.74553	544
+	1	Strasburg	3619	38.98872	-78.35862	382
+	1	Strasburg	3659	39.73832	-104.32329	339
+strazburgu	1	Strasbourg	1018	48.58392	7.74553	544
+straze	2	Šaštín-Stráže	3177	48.63721	17.1453	369
+strazh pod ralskem	1	Stráž pod Ralskem	741	50.7028	14.80102	358
+strazh pod ralskom	1	Stráž pod Ralskem	741	50.7028	14.80102	358
+strazhevoy	1	Strezhevoy	2837	60.7333	77.5889	465
+strazhica	1	Strazhitsa	274	43.23333	25.96667	376
+strazhitsa	0	Strazhitsa	274	43.23333	25.96667	376
+strazhnice	1	Strážnice	734	48.90102	17.3168	372
+strazhske	1	Strážske	3175	48.8735	21.83668	362
+strazica	1	Strazhitsa	274	43.23333	25.96667	376
+strazna	0	Strážná	743	49.91099	16.71057	208
+straznice	0	Strážnice	734	48.90102	17.3168	372
+strazov	0	Strážov	740	49.30326	13.24623	313
+strazske	0	Strážske	3175	48.8735	21.83668	362
+strazsnyz	1	Storozhynets	3609	48.15938	25.72144	415
+strba	0	Štrba	3174	49.05913	20.07975	356
+streaky bay	0	Streaky Bay	152	-32.79554	134.20928	316
+stream	2	Carol Stream	3633	41.91253	-88.13479	461
+	2	Valley Stream	3645	40.66427	-73.70846	458
+	2	North Valley Stream	3645	40.6851	-73.7018	422
+	2	Merry Pebble Stream	3845	-24.76647	31.21869	384
+	2	South Valley Stream	3645	40.65594	-73.71763	378
+streamer point	1	At Tawāhī	3823	12.78471	44.9802	100
+streamwood	0	Streamwood	3633	42.02558	-88.17841	461
+streatham	0	Streatham	1038	51.42897	-0.13184	476
+streatley	0	Streatley	1038	51.52316	-1.1491	303	West Berkshire
+	0	Streatley	1038	51.94628	-0.44374	276	Central Bedfordshire
+streator	0	Streator	3633	41.12087	-88.83535	412
+stred	2	Brno střed	734	49.19343	16.60712	494
+streda	2	Dunajská Streda	3177	47.99268	17.61211	436
+	2	Dolná Streda	3177	48.26914	17.74994	315
+stredell	1	Étrelles	1022	48.06057	-1.19377	338
+stredokluk	1	Středokluky	731	50.13218	14.23419	311
+stredokluky	0	Středokluky	731	50.13218	14.23419	311
+stree	0	Strée	256	50.28078	4.29394	319
+	1	Strée-lez-Huy	256	50.49039	5.32348	316
+stree lez huy	0	Strée-lez-Huy	256	50.49039	5.32348	316
+street	0	Street	1038	51.12472	-2.74	411
+	2	Chester-le-Street	1038	54.85862	-1.57408	457
+	2	Adwick le Street	1038	53.57077	-1.18454	429
+	2	Kennedy Street	3631	38.9563	-77.01799	418
+	2	Willow Street	3639	39.97927	-76.27635	388
+	2	Church Street	1038	51.5239	-0.16968	377
+	2	Boyle Street	468	53.55	-113.47917	354
+	2	Park Street	1038	51.71667	-0.33333	346
+	2	Second Street	467	49.22372	-122.92205	345
+	2	Fifth Street	3618	29.59829	-95.55133	340
+	2	Bow Street	1037	52.44213	-4.02783	320
+	2	Bodle Street	1038	50.91299	0.34332	314
+	2	Light Street	3639	41.0362	-76.42356	304
+	2	Gay Street	3626	39.30123	-76.59683	294
+street corridor	2	Bay Street Corridor	469	43.65751	-79.38572	411
+street courthouse annex	2	Washington Street Courthouse Annex	3617	34.80264	-86.97298	100
+street ne	2	H Street NE	3631	38.90015	-76.99587	433
+street outreach	2	Penrose/Fayette Street Outreach	3626	39.29112	-76.65739	310
+street spring road	2	Central 14th Street / Spring Road	3631	38.93707	-77.03265	441
+street village	2	Wood Street Village	1038	51.25098	-0.63695	321
+street wmata northern bus barn	2	Central 14th Street / WMATA Northern Bus Barn	3631	38.94467	-77.03262	405
+streetcar	2	Kenosha Streetcar	3647	42.5869	-87.81021	375
+streetly	0	Streetly	1038	52.58333	-1.88333	412
+streetsboro	0	Streetsboro	3627	41.23922	-81.34594	421
+streetsboro center	1	Streetsboro	3627	41.23922	-81.34594	421
+streetsborough	1	Streetsboro	3627	41.23922	-81.34594	421
+strefa	1	Pylaía	1132	40.59918	22.98613	457
+stregna	0	Stregna	1464	46.12689	13.57761	183
+stregne	1	Stregna	1464	46.12689	13.57761	183
+stregnesia	1	Strängnäs	2939	59.37741	17.03119	414
+strehaia	0	Strehaia	2763	44.61667	23.2	407
+strehla	0	Strehla	745	51.35248	13.2266	363
+strehlen	1	Strzelin	2582	50.78157	17.06477	409
+strehlitz	1	Strzelce Opolskie	2586	50.5107	18.30056	431
+strehlka	1	Strelka	2838	58.07278	93.03444	375
+strehtford	1	Stratford	3641	41.18454	-73.13317	471
+	1	Stratford	156	-37.9634	147.0826	340
+strehza	1	Stresa	1467	45.88158	8.53834	360
+streja cartisoara	1	Cârţişoara	2758	45.71667	24.58333	306
+strejesti	0	Strejeşti	2733	44.53333	24.26667	353
+strejestii de jos	1	Strejeşti	2733	44.53333	24.26667	353
+strejestii de sus	0	Strejeștii de Sus	2733	44.54389	24.22772	328
+strejnic	1	Strejnicu	2772	44.91676	25.95109	370
+strejnicu	0	Strejnicu	2772	44.91676	25.95109	370
+strejnicul	1	Strejnicu	2772	44.91676	25.95109	370
+strekov	0	Strekov	3179	47.9042	18.41652	329
+strela	1	Strehla	745	51.35248	13.2266	363
+strelca	1	Strelcha	287	42.5	24.31667	366
+strelcha	0	Strelcha	287	42.5	24.31667	366
+strelci	0	Strelci	2023	41.54046	21.00563	320
+strelechja	1	Strilecha	3598	50.30106	36.39886	332
+strelechya	1	Strilecha	3598	50.30106	36.39886	332
+strelechye	1	Strilecha	3598	50.30106	36.39886	332
+streleckij kut	1	Striletskyy Kut	3609	48.33192	25.82043	332
+strelica	1	Strelitsa	2780	51.60538	38.90601	368
+strelice	0	Střelice	734	49.15221	16.50399	352
+strelice u brna	1	Střelice	734	49.15221	16.50399	352
+strelitsa	0	Strelitsa	2780	51.60538	38.90601	368
+strelitz	1	Střelice	734	49.15221	16.50399	352
+strelka	0	Strelka	2838	58.07278	93.03444	375
+	0	Strelka	2821	45.20633	37.2865	374
+strelki	1	Strilky	3590	49.33196	22.97852	100
+strelkovoye	1	Strilkove	3610	45.89593	34.88301	315
+strellc i eperm	0	Strellc i Epërm	3798	42.57843	20.29398	379
+strellc i poshtem	1	Strellc i Ulët	3798	42.58063	20.31619	346
+strellc i ulet	0	Strellc i Ulët	3798	42.58063	20.31619	346
+strelna	0	Strel'na	2778	59.85189	30.03611	411
+strelno	1	Strzelno	2583	52.62789	18.17246	378
+streltscha	1	Strelcha	287	42.5	24.31667	366
+strem	0	Strem	146	47.04498	16.41426	282
+strema mitrovica	1	Sremska Mitrovica	2776	44.97639	19.61222	459
+strembo	0	Strembo	1468	46.1203	10.75087	273
+stremen	1	Strømmen	2428	59.95063	11.01009	406
+stremm	1	Strem	146	47.04498	16.41426	282
+stremt	0	Stremţ	2741	46.21667	23.63333	344
+strenchi	1	Strenči	1827	57.62574	25.68535	299
+strenci	0	Strenči	1827	57.62574	25.68535	299
+strencis	1	Strenči	1827	57.62574	25.68535	299
+strengberg	0	Strengberg	143	48.143	14.652	281
+strengelbach	0	Strengelbach	542	47.27917	7.92895	364
+strengen	0	Strengen	149	47.12589	10.46199	308
+strengen am arlberg	1	Strengen	149	47.12589	10.46199	308
+strengnes	1	Strängnäs	2939	59.37741	17.03119	414
+strengnesas	1	Strängnäs	2939	59.37741	17.03119	414
+strensall	0	Strensall	1038	54.03999	-1.03512	378
+streoneshalh	1	Whitby	1038	54.48774	-0.61498	412
+strepy	1	Strépy-Bracquegnies	256	50.4728	4.12022	395
+strepy bracquegnies	0	Strépy-Bracquegnies	256	50.4728	4.12022	395
+stresa	0	Stresa	1467	45.88158	8.53834	360
+stresa borromeo	1	Stresa	1467	45.88158	8.53834	360
+streschowitz	1	Střešovice	737	50.09526	14.38268	382
+streshnevo	2	Pokrovskoye-Streshnëvo	2782	55.80797	37.45814	444
+stresovice	0	Střešovice	737	50.09526	14.38268	382
+stretford	0	Stretford	1038	53.45	-2.31667	462
+	1	Stratford	469	43.36679	-80.94972	450
+stretford na ejvoni	1	Stratford-upon-Avon	1038	52.19166	-1.70734	448
+stretham	0	Stretham	1038	52.34709	0.21852	327
+stretto	1	Tisno	1254	43.80417	15.64333	308
+strettoia	0	Strettoia	1470	43.98987	10.19357	344
+strettoja	1	Strettoia	1470	43.98987	10.19357	344
+stretton	0	Stretton	154	-27.62205	153.06609	333
+	0	Stretton	1038	53.33333	-2.56667	100
+	2	Church Stretton	1038	52.53778	-2.80149	357
+strevan	1	Stravaj	74	41.00528	20.42306	339
+strevi	0	Strevi	1467	44.69985	8.5247	318
+streza	1	Stresa	1467	45.88158	8.53834	360
+streza cartisoara	1	Cârţişoara	2758	45.71667	24.58333	306
+streza cirtisoara	1	Cârţişoara	2758	45.71667	24.58333	306
+strezenice	0	Streženice	3180	49.1078	18.30581	304
+strezhevoj	1	Strezhevoy	2837	60.7333	77.5889	465
+strezhevoy	0	Strezhevoy	2837	60.7333	77.5889	465
+strezhevoye	1	Strezhevoy	2837	60.7333	77.5889	465
+strezhevsy	1	Strezhevoy	2837	60.7333	77.5889	465
+strezjevoj	1	Strezhevoy	2837	60.7333	77.5889	465
+strhn	1	Astrakhan	2808	46.34968	48.04076	573
+stria	1	Stryi	3590	49.26103	23.84845	479
+striano	0	Striano	1461	40.81543	14.57534	388
+strib	0	Strib	768	55.54021	9.76748	372
+stribrne hory	1	Nalžovské Hory	740	49.33097	13.54481	307
+stribro	0	Stříbro	740	49.75565	12.997	389
+stricboro	1	Streetsboro	3627	41.23922	-81.34594	421
+strice	1	Štrpce	3796	42.23944	21.02722	384
+stridau	1	Štrigova	1253	46.50222	16.28833	265
+stride hill	0	Stride Hill	467	49.20957	-122.96379	348
+strido	1	Štrigova	1253	46.50222	16.28833	265
+stridovar	1	Štrigova	1253	46.50222	16.28833	265
+striegau	1	Strzegom	2582	50.96264	16.35006	421
+strielka	1	Strelka	2838	58.07278	93.03444	375
+striesau	1	Fordon	2583	53.14821	18.17036	485
+strieva	1	Stryieva	3605	50.52737	27.62493	100
+strighari	1	San Cosmo Albanese	1456	39.58363	16.41469	277
+strigno	0	Strigno	1468	46.0669	11.52224	314
+strigoni	1	Esztergom	1284	47.7928	18.74148	446
+strigonia	1	Esztergom	1284	47.7928	18.74148	446
+strigonie	1	Esztergom	1284	47.7928	18.74148	446
+strigonio	1	Esztergom	1284	47.7928	18.74148	446
+strigoniu	1	Esztergom	1284	47.7928	18.74148	446
+strigonium	1	Esztergom	1284	47.7928	18.74148	446
+strigova	0	Štrigova	1253	46.50222	16.28833	265
+strigovo	1	Štrigova	1253	46.50222	16.28833	265
+striharet	1	Slatina	2733	44.43333	24.36667	480
+strij	1	Stryi	3590	49.26103	23.84845	479
+strijen	0	Strijen	2408	51.74521	4.55083	397
+strijker	1	Stryker	3627	41.50366	-84.41412	312
+strijp	0	Strijp	2408	52.03083	4.30139	360
+strijpen	0	Strijpen	255	50.86801	3.78797	364
+strijtli	1	Streetly	1038	52.58333	-1.88333	412
+striki bej	1	Streaky Bay	152	-32.79554	134.20928	316
+strikov	1	Stryków	2576	51.90224	19.60536	352
+strikova	1	Stryków	2576	51.90224	19.60536	352
+strikuv	1	Stryków	2576	51.90224	19.60536	352
+strilecha	0	Strilecha	3598	50.30106	36.39886	332
+strileckij kut	1	Striletskyy Kut	3609	48.33192	25.82043	332
+striletskyi kout	1	Striletskyy Kut	3609	48.33192	25.82043	332
+striletskyy kut	0	Striletskyy Kut	3609	48.33192	25.82043	332
+strilki	1	Strilky	3590	49.33196	22.97852	100
+strilkove	0	Strilkove	3610	45.89593	34.88301	315
+strilky	0	Strilky	3590	49.33196	22.97852	100
+strimba	1	Dealu Aluniș	2742	44.98252	23.86749	343
+	1	Strymba	3599	48.04204	23.92203	313
+strimbeni	1	Strâmbeni	2761	44.46897	24.97315	311
+	1	Ostrovu	2772	45.20351	25.90345	303
+strimbu	1	Lunca	2738	45.00494	27.21335	318
+strimnica	0	Strimnica	2021	41.96719	21.03598	327
+strimonikon	1	Strymonikó	1132	41.04144	23.31487	340
+strimtura	1	Strâmtura	2771	47.78333	24.13333	362
+	1	Strâmtura	2734	47.58082	25.68144	306
+strimvud	1	Streamwood	3633	42.02558	-88.17841	461
+stringleika	1	Limnokhórion	1125	38.14115	21.48047	309
+stringtown on the pike	1	Fern Creek	3624	38.15979	-85.58774	427
+striomenas	1	Strømmen	2428	59.95063	11.01009	406
+strip	2	Pembina Strip	474	49.82394	-97.15154	328
+strisaili	2	Villagrande Strisaili	1457	39.95929	9.50943	341
+stritborou	1	Streetsboro	3627	41.23922	-81.34594	421
+stritor	1	Streator	3633	41.12087	-88.83535	412
+stritsboro	1	Streetsboro	3627	41.23922	-81.34594	421
+striuelin	1	Stirling	1039	56.11903	-3.93682	458
+striukove	0	Striukove	3591	47.37388	30.57639	332
+strixia	1	Stresa	1467	45.88158	8.53834	360
+striyeva	1	Stryieva	3605	50.52737	27.62493	100
+striyno	1	Stroine	3599	48.52405	23.03805	344
+strizhavka	1	Stryzhavka	3592	49.30955	28.47208	396
+strizhi	0	Strizhi	2789	58.465	49.261	359
+strizhi pervyye	1	Strizhi	2789	58.465	49.261	359
+strizhiv	1	Strzyżów	2573	49.87074	21.79413	394
+strizivojna	0	Strizivojna	1248	45.22611	18.42389	331
+strizji	1	Strizhi	2789	58.465	49.261	359
+strizkov	0	Střížkov	737	50.12674	14.49363	420
+strjela	1	Strehla	745	51.35248	13.2266	363
+strjelca	1	Strelcha	287	42.5	24.31667	366
+strjomstad	1	Strömstad	2935	58.93945	11.1712	386
+strjukove	1	Striukove	3591	47.37388	30.57639	332
+strjun	1	Stryn	2422	61.90259	6.7179	386
+strmec	0	Strmec	1238	45.81702	15.78993	363
+strmec samoborski	1	Strmec	1238	45.81702	15.78993	363
+strmelov	1	Strmilov	736	49.15846	15.19934	315
+strmilov	0	Strmilov	736	49.15846	15.19934	315
+strnisce	1	Kidričevo	3112	46.40315	15.79869	310
+stroatsburg	1	Strasbourg	1018	48.58392	7.74553	544
+strobeck	0	Ströbeck	752	51.91406	10.94445	308
+strobehrri pojnt	1	Strawberry Point	3648	42.6836	-91.53403	310
+stroberi	1	Strawberry	3656	37.89687	-122.50886	373
+stroberri	1	Strawberry	3656	37.89687	-122.50886	373
+stroberri pojnt	1	Strawberry Point	3648	42.6836	-91.53403	310
+strobl	0	Strobl	144	47.71667	13.48333	350
+stroby egede	0	Strøby Egede	767	55.41382	12.24502	343
+strochitsy ozertso	1	Azyartso	456	53.8397	27.3917	310
+stroe beloescu	1	Trestiana	2736	46.2	27.65	309
+stroebeck	0	Ströbeck	752	51.91406	10.94445	308
+stroeder	0	Stroeder	114	-40.18583	-62.62031	333
+stroemfors	1	Ruotsinpyhtää	989	60.5268	26.46203	345
+stroemma	0	Strömma	2944	59.28333	18.53333	339
+stroemsdal	1	Juankoski	994	63.06475	28.32917	374
+stroemsnaesbruk	0	Strömsnäsbruk	2934	56.55	13.71667	335
+stroemstad	0	Strömstad	2935	58.93945	11.1712	386
+stroemsund	0	Strömsund	2946	63.85206	15.55583	357
+stroessner	2	Colonia General Alfredo Stroessner	2708	-25.36395	-55.7069	406
+stroesti	0	Stroeşti	2742	45.08333	23.9	349
+	0	Stroești	2761	45.12953	24.79418	308
+	1	Stroyntsi	3609	48.24555	26.25563	319
+stroestii	1	Stroești	2761	45.12953	24.79418	308
+stroevelstorp	0	Strövelstorp	2932	56.16979	12.83925	309
+stroganove	1	Balabyne	3593	47.73686	35.21361	377
+strogino	0	Strogino	2782	55.81838	37.41224	488
+strogonivka	1	Strogonovka	3586	44.9497	34.17924	352
+strogonovka	0	Strogonovka	3586	44.9497	34.17924	352
+stroiesti	0	Stroiești	2734	47.61667	26.13333	338
+	0	Stroiești	2740	47.61042	26.96562	301
+stroinci	1	Stroyntsi	3609	48.24555	26.25563	319
+stroincy	1	Stroyntsi	3609	48.24555	26.25563	319
+stroine	0	Stroine	3599	48.52405	23.03805	344
+strointsi	1	Stroyntsi	3609	48.24555	26.25563	319
+stroitel	0	Stroitel	2816	50.78816	36.47751	427
+stroitelj	1	Stroitel	2816	50.78816	36.47751	427
+strojne	1	Stroine	3599	48.52405	23.03805	344
+strolongos	1	Néa Mádytos	1132	40.62275	23.56102	314
+strombeek	1	Strombeek-Bever	255	50.91039	4.35582	414
+strombeek bever	0	Strombeek-Bever	255	50.91039	4.35582	414
+strombek bever	1	Strombeek-Bever	255	50.91039	4.35582	414
+stromberg	0	Stromberg	749	49.94389	7.77286	355	49.94° N 7.77° E
+	0	Stromberg	749	50.45779	7.60041	351	50.46° N 7.60° E
+stromburg	1	Stromsburg	3651	41.11418	-97.59894	306
+stromburgh	1	Stromsburg	3651	41.11418	-97.59894	306
+stromfors	1	Ruotsinpyhtää	989	60.5268	26.46203	345
+stromiec	0	Stromiec	2572	51.647	21.09229	296
+stromitza	1	Strumica	2031	41.43763	22.64288	453
+stromma	0	Strömma	2944	59.28333	18.53333	339
+stromme	1	Straume	2427	68.6888	14.47205	254
+strommen	0	Strømmen	2428	59.95063	11.01009	406
+	1	Straumen	2429	63.87163	11.29617	323
+stromnaes	1	Stromness	1039	58.96498	-3.29601	340
+stromnes	1	Stromness	1039	58.96498	-3.29601	340
+stromness	0	Stromness	1039	58.96498	-3.29601	340
+stromnitsa	1	Strumica	2031	41.43763	22.64288	453
+stromnitza	1	Strumica	2031	41.43763	22.64288	453
+stromsburg	0	Stromsburg	3651	41.11418	-97.59894	306
+stromsdal	1	Juankoski	994	63.06475	28.32917	374
+stromsnasbruk	0	Strömsnäsbruk	2934	56.55	13.71667	335
+stromstad	0	Strömstad	2935	58.93945	11.1712	386
+stromsund	0	Strömsund	2946	63.85206	15.55583	357
+stromyn	0	Stromyn’	2788	56.04347	38.48318	382
+	1	Noginsk-9	2788	56.06681	38.50013	400
+stroncone	0	Stroncone	1475	42.51196	12.6477	337
+strone shlonski	1	Stronie Śląskie	2582	50.29554	16.87397	379
+strone sljonske	1	Stronie Śląskie	2582	50.29554	16.87397	379
+strone slonske	1	Stronie Śląskie	2582	50.29554	16.87397	379
+strong	0	Strong	3643	44.80756	-70.2209	312
+strongoli	0	Strongoli	1456	39.26576	17.05413	359
+strongpoint 86	1	Maggal	1335	32.38533	35.03381	306
+strongs bluff	1	Orange	3618	30.09299	-93.73655	429
+strongs landing	1	Berlin	3647	43.96804	-88.94345	373
+strongsburg	1	Windham	3627	41.23506	-81.04926	335
+strongsvil	1	Strongsville	3627	41.3145	-81.83569	465
+strongsvill	1	Strongsville	3627	41.3145	-81.83569	465
+strongsville	0	Strongsville	3627	41.3145	-81.83569	465
+strongville	1	Strongsville	3627	41.3145	-81.83569	465
+	1	Berlin	3647	43.96804	-88.94345	373
+stronie	0	Stronie	2574	49.83056	19.67497	308
+stronie slaskie	0	Stronie Śląskie	2582	50.29554	16.87397	379
+stronkone	1	Stroncone	1475	42.51196	12.6477	337
+stronsdorf	0	Stronsdorf	143	48.65157	16.2989	281
+strood	0	Strood	1038	51.39323	0.47713	422
+stroosburi	1	Strasbourg	1018	48.58392	7.74553	544
+strooskerke	1	Serooskerke	2415	51.54833	3.59444	321
+stroossbuerg	1	Strasbourg	1018	48.58392	7.74553	544
+stropesterovo	1	Staropesterevo	2836	54.5001	86.4094	355
+stropkov	0	Stropkov	3174	49.20211	21.65216	399
+stropkova	1	Stropkov	3174	49.20211	21.65216	399
+stropkovas	1	Stropkov	3174	49.20211	21.65216	399
+stropnice	1	Horní Stropnice	736	48.76124	14.73502	320
+stroppiana	0	Stroppiana	1467	45.23037	8.45461	310
+stroppo	0	Stroppo	1467	44.50653	7.12652	207
+strossburg	1	Strasbourg	1018	48.58392	7.74553	544
+strother	1	Lee's Summit	3634	38.91084	-94.38217	498
+stroud	0	Stroud	1038	51.75	-2.2	478
+	0	Stroud	3638	35.74868	-96.65807	344
+stroud green	0	Stroud Green	1038	51.57509	-0.11057	377
+stroud oklahoma	1	Stroud	3638	35.74868	-96.65807	344
+strouds store	1	Pea Ridge	3630	36.45396	-94.1152	372	Benton County
+stroudsburg	0	Stroudsburg	3639	40.98676	-75.19462	374
+	2	East Stroudsburg	3639	40.99954	-75.18129	401
+stroudsburgh	1	Stroudsburg	3639	40.98676	-75.19462	374
+strouga	1	Struga	2032	41.17787	20.67894	457
+stroumitsa	1	Strumica	2031	41.43763	22.64288	453
+stroumok	1	Strumok	3591	45.72378	29.44076	328
+strounino	1	Strunino	2781	56.37328	38.58321	419
+strovelstorp	0	Strövelstorp	2932	56.16979	12.83925	309
+strovilo	1	Stróvolos	726	35.14867	33.33384	483
+strovolo	1	Stróvolos	726	35.14867	33.33384	483
+strovolos	0	Stróvolos	726	35.14867	33.33384	483
+strowan	0	Strowan	2451	-43.51014	172.60624	326
+stroyne	1	Stroine	3599	48.52405	23.03805	344
+stroyno	1	Stroine	3599	48.52405	23.03805	344
+stroynoye	1	Stroine	3599	48.52405	23.03805	344
+stroyntsi	0	Stroyntsi	3609	48.24555	26.25563	319
+stroza	0	Stróża	2574	49.79628	19.92379	346
+strozanac donji	0	Strožanac - Donji	1236	43.499	16.537	323
+strozza	0	Strozza	1466	45.77294	9.57886	288
+strpce	0	Štrpce	3796	42.23944	21.02722	384
+strshibro	1	Stříbro	740	49.75565	12.997	389
+strubi	1	Strum	79	40.75111	19.7375	100
+struda	0	Strudà	1460	40.31991	18.28176	321
+strudengau	2	Waldhausen im Strudengau	148	48.27377	14.9475	345
+struehr	1	Struer	770	56.49205	8.59397	405
+struer	0	Struer	770	56.49205	8.59397	405
+struer chu ti chhi	1	Struer	770	56.49205	8.59397	405
+struer kommune	1	Struer	770	56.49205	8.59397	405
+struer komuun	1	Struer	770	56.49205	8.59397	405
+struer municipality	1	Struer	770	56.49205	8.59397	405
+struerin kunta	1	Struer	770	56.49205	8.59397	405
+struga	0	Struga	2032	41.17787	20.67894	457
+strugari	0	Strugari	2749	46.53333	26.71667	342
+strugi krasnye	1	Strugi-Krasnyye	2785	58.2707	29.11172	393
+strugi krasnyye	0	Strugi-Krasnyye	2785	58.2707	29.11172	393
+struis bay	1	Struisbaai	3842	-34.80365	20.05474	373
+struisbaai	0	Struisbaai	3842	-34.80365	20.05474	373
+strulendorf	1	Strullendorf	747	49.84429	10.97208	390
+strullendorf	0	Strullendorf	747	49.84429	10.97208	390
+strum	0	Strum	3647	44.54969	-91.39266	305
+	0	Strum	79	40.75111	19.7375	100
+strume	1	Strum	79	40.75111	19.7375	100
+strumi	1	Strum	79	40.75111	19.7375	100
+strumica	0	Strumica	2031	41.43763	22.64288	453
+strumien	0	Strumień	2579	49.92103	18.76637	354
+strumitsa	1	Strumica	2031	41.43763	22.64288	453
+strumitza	1	Strumica	2031	41.43763	22.64288	453
+strumjani	1	Strumyani	279	41.63333	23.2	303
+strumkivka	1	Siurte	3599	48.50175	22.22855	328
+strumkovka	1	Siurte	3599	48.50175	22.22855	328
+strumok	0	Strumok	3591	45.72378	29.44076	328
+strumyani	0	Strumyani	279	41.63333	23.2	303
+struncuni	1	Stroncone	1475	42.51196	12.6477	337
+strunga	0	Strunga	2739	47.16667	26.98333	365
+strunina	1	Strunino	2781	56.37328	38.58321	419
+strunino	0	Strunino	2781	56.37328	38.58321	419
+strunkiv	1	Hayvoron	3600	48.34323	29.86592	416
+strunkivskij tashlik	1	Hayvoron	3600	48.34323	29.86592	416
+strunkivskyi tashlyk	1	Hayvoron	3600	48.34323	29.86592	416
+strunkivskyy tashlyk	1	Hayvoron	3600	48.34323	29.86592	416
+strunkovice	1	Strunkovice nad Blanicí	736	49.08402	14.05522	309
+strunkovice nad blanici	0	Strunkovice nad Blanicí	736	49.08402	14.05522	309
+strunkowitz	1	Strunkovice nad Blanicí	736	49.08402	14.05522	309
+struos	1	Hegyeshalom	1287	47.91338	17.15388	358
+struppen	0	Struppen	745	50.93333	14.01667	344
+struther	1	Struthers	3627	41.05256	-80.60785	402
+struthers	0	Struthers	3627	41.05256	-80.60785	402
+strutz	1	Troubsko	734	49.16951	16.51078	326
+struvenhutten	0	Struvenhütten	756	53.86538	10.05632	303
+stry	1	Stryi	3590	49.26103	23.84845	479
+stry sur seine	1	Saintry-sur-Seine	1024	48.5964	2.49515	373
+stryelcha	1	Strelcha	287	42.5	24.31667	366
+stryelna	1	Strel'na	2778	59.85189	30.03611	411
+stryi	0	Stryi	3590	49.26103	23.84845	479
+stryieva	0	Stryieva	3605	50.52737	27.62493	100
+strying	1	Stiring-Wendel	1018	49.20198	6.9317	412
+stryj	1	Stryi	3590	49.26103	23.84845	479
+stryjavka	1	Stryzhavka	3592	49.30955	28.47208	396
+stryker	0	Stryker	3627	41.50366	-84.41412	312
+strykow	0	Stryków	2576	51.90224	19.60536	352
+strykuv	1	Stryków	2576	51.90224	19.60536	352
+strylky	1	Strilky	3590	49.33196	22.97852	100
+strymba	0	Strymba	3599	48.04204	23.92203	313
+strymoniko	0	Strymonikó	1132	41.04144	23.31487	340
+strymonikon	1	Strymonikó	1132	41.04144	23.31487	340
+stryn	0	Stryn	2422	61.90259	6.7179	386
+stryni vald	1	Stryn	2422	61.90259	6.7179	386
+stryns kommun	1	Stryn	2422	61.90259	6.7179	386
+strypen	1	Strijpen	255	50.86801	3.78797	364
+stryszawa	0	Stryszawa	2574	49.71327	19.52185	372
+stryszow	0	Stryszów	2574	49.82569	19.61763	332
+stryukove	1	Striukove	3591	47.37388	30.57639	332
+stryukovo	1	Striukove	3591	47.37388	30.57639	332
+stryy	1	Stryi	3590	49.26103	23.84845	479
+stryyeva	1	Stryieva	3605	50.52737	27.62493	100
+stryzhavka	0	Stryzhavka	3592	49.30955	28.47208	396
+stryzhi	1	Strizhi	2789	58.465	49.261	359
+strzalkowo	0	Strzałkowo	2584	52.30701	17.81811	371
+strzalowo	1	Stralsund	750	54.30911	13.0818	477
+strzebin	0	Strzebiń	2579	50.61647	18.89794	360
+strzegom	0	Strzegom	2582	50.96264	16.35006	421
+strzegowo	0	Strzegowo	2572	52.89394	20.28548	330
+strzegowo osada	1	Strzegowo	2572	52.89394	20.28548	330
+strzelce	0	Strzelce	2576	52.31478	19.40701	288
+	1	Strzelce Opolskie	2586	50.5107	18.30056	431
+	1	Strzelce Krajeńskie	2580	52.87726	15.52978	400
+strzelce krainskie	1	Strzelce Krajeńskie	2580	52.87726	15.52978	400
+strzelce krajenskie	0	Strzelce Krajeńskie	2580	52.87726	15.52978	400
+strzelce opolskie	0	Strzelce Opolskie	2586	50.5107	18.30056	431
+strzelce wielki	1	Strzelce Wielkie	2576	51.1394	19.14539	305
+strzelce wielkie	0	Strzelce Wielkie	2576	51.1394	19.14539	305
+strzeleczki	0	Strzeleczki	2586	50.46215	17.85665	323
+strzelin	0	Strzelin	2582	50.78157	17.06477	409
+strzelno	0	Strzelno	2583	52.62789	18.17246	378
+	0	Strzelno	2581	54.78564	18.32515	303
+strzizuw	1	Strzyżów	2573	49.87074	21.79413	394
+strzyglow	1	Strzegom	2582	50.96264	16.35006	421
+strzylki	1	Strilky	3590	49.33196	22.97852	100
+strzyza	0	Strzyża	2581	54.38648	18.58647	371
+strzyzewski	2	Rzepiennik Strzyżewski	2574	49.80542	21.03599	313
+strzyzow	0	Strzyżów	2573	49.87074	21.79413	394
+strzyzowice	0	Strzyżowice	2579	50.38725	19.08038	325
+	0	Strzyżowice	2571	51.0483	22.44018	282
+strzyzowska	2	Wysoka Strzyżowska	2573	49.83056	21.74074	334
+strіlky	1	Strilky	3590	49.33196	22.97852	100
+sts	1	Santa Rosa	3656	38.44047	-122.71443	525
+	1	Sīs	1420	38.1998	45.8126	379
+stsavnitsa	1	Szczawnica	2574	49.42437	20.48487	378
+stsegoma	1	Strzegom	2582	50.96264	16.35006	421
+stselce krajenske	1	Strzelce Krajeńskie	2580	52.87726	15.52978	400
+stselce opolske	1	Strzelce Opolskie	2586	50.5107	18.30056	431
+stselno	1	Strzelno	2583	52.62789	18.17246	378
+stsetsin	1	Szczecin	2585	53.42894	14.55302	560
+stshegom	1	Strzegom	2582	50.96264	16.35006	421
+stshegovo osada	1	Strzegowo	2572	52.89394	20.28548	330
+stshelce kraenske	1	Strzelce Krajeńskie	2580	52.87726	15.52978	400
+stshelce krajenske	1	Strzelce Krajeńskie	2580	52.87726	15.52978	400
+stshelce krajenskje	1	Strzelce Krajeńskie	2580	52.87726	15.52978	400
+stshelce opolske	1	Strzelce Opolskie	2586	50.5107	18.30056	431
+stshelce opolski	1	Strzelce Opolskie	2586	50.5107	18.30056	431
+stshelce opolskje	1	Strzelce Opolskie	2586	50.5107	18.30056	431
+stshelin	1	Strzelin	2582	50.78157	17.06477	409
+stshelno	1	Strzelno	2583	52.62789	18.17246	378
+stshizhov	1	Strzyżów	2573	49.87074	21.79413	394
+stshizhuv	1	Strzyżów	2573	49.87074	21.79413	394
+stsigro	1	Shchigry	2791	51.87598	36.90535	428

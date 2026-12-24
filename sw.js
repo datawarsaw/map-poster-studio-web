@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 // VERSION and FILES are written by tools/stamp.py. Each release is cached whole and
 // replaced whole, so an open page never mixes files from two versions.
-const VERSION = '5908ec16c26d';
+const VERSION = '32ed1610871c';
 const FILES = [
   './',
   'about.html',
@@ -16,16 +16,25 @@ const FILES = [
   'js/app.js',
   'js/export.js',
   'js/scene.js',
+  'js/world.js',
   'LICENSE',
   'licenses/DATA-LICENSE.txt',
   'licenses/MIT-maposter.txt',
   'licenses/OFL-Archivo.txt',
   'licenses/OFL-BodoniModa.txt',
   'manifest.webmanifest',
+  'maps/maps.js',
+  'maps/mvt.js',
+  'maps/vendor/clipper2-LICENSE.txt',
+  'maps/vendor/clipper2.js',
   'NOTICE.md',
-  'styles.css'
+  'search/NOTICE.md',
+  'search/search.js',
+  'styles.css',
+  'ui/picker.css',
+  'ui/picker.js'
 ];
-const PREFIX = 'map-poster-studio-web-'; // github.io project sites share one origin
+const PREFIX = 'map-poster-studio-world-'; // github.io project sites share one origin
 
 self.addEventListener('install', (e) => e.waitUntil(
   caches.open(PREFIX + VERSION).then((c) => c.addAll(FILES.map((f) => new Request(f, { cache: 'reload' })))),
@@ -36,6 +45,13 @@ self.addEventListener('activate', (e) => e.waitUntil(
 self.addEventListener('fetch', (e) => {
   if (e.request.method !== 'GET' || !e.request.url.startsWith(self.registration.scope)) return;
   e.respondWith(caches.open(PREFIX + VERSION)
-    .then((c) => c.match(e.request, { ignoreSearch: true }))
-    .then((hit) => hit || fetch(e.request)));
+    .then(async (c) => {
+      // The place index is large, so its files are kept only once they have been used.
+      const index = new URL(e.request.url).pathname.includes('/search/data/');
+      const hit = await c.match(e.request, { ignoreSearch: !index });
+      if (hit) return hit;
+      const answer = await fetch(e.request);
+      if (index && answer.status === 200) await c.put(e.request, answer.clone()).catch(() => {}); // a full disk is no reason to fail
+      return answer;
+    }));
 });

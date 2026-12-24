@@ -1,0 +1,1313 @@
+#9b12d0181f73
+kiangning hsien	1	Dongshan	615	31.95568	118.83269	100
+kiangpu	1	Jiangpu	615	32.06149	118.62399	100
+kiangtan	1	Gongtan	624	28.90772	108.34856	424
+kiangtsin	1	Jijiang	624	29.28993	106.25001	529
+kiangtsing hsien	1	Jijiang	624	29.28993	106.25001	529
+kiangtu	1	Yangzhou	615	32.39722	119.43583	666
+kiangtze	1	Jiangzi	609	28.92026	89.59956	400
+kiangyen	1	Jiangyan	615	32.50611	120.14278	485
+kiangyin	1	Jiangyin	615	31.91102	120.26302	625
+kianton	1	Kiantone	3645	42.022	-79.1981	313
+kiantone	0	Kiantone	3645	42.022	-79.1981	313
+kianyaga	0	Kianyaga	1561	-0.49546	37.35027	347
+kianyagga	1	Kianyaga	1561	-0.49546	37.35027	347
+kiaochenghsien	1	Tianning	620	37.54722	112.16053	100
+kiaochow	1	Jiaozhou	622	36.28389	120.00333	579
+kiaoho	1	Jiaohe	639	43.72133	127.33473	509
+kiaohsien	1	Jiaozhou	622	36.28389	120.00333	579
+kiaokia	1	Xinhua	610	26.88838	102.93324	100	Zhaotong Shi
+kiaokia hsien	1	Xinhua	610	26.88838	102.93324	100	Zhaotong Shi
+kiar	1	Qaşr Khiyār	1884	32.69677	13.84634	422
+kiara	0	Kiara	151	-31.88156	115.93893	296
+	2	Mont Kiara	2312	3.16866	101.65076	449
+kiaramonti	1	Chiaramonti	1457	40.74829	8.82114	322
+kiarga	1	Karkaj	1420	38.0364	46.4316	393
+kiasar	0	Kīāsar	1419	36.2381	53.54101	353
+kiashahr	0	Kīāshahr	1421	37.42047	49.94692	415
+kiasiang	1	Jiaxiang	622	35.40827	116.35238	100
+kiaso	1	Chiasso	556	45.83203	9.03119	391
+kiat	2	Chaloem Phra Kiat	3347	15.00508	102.27033	100
+	2	Chaloem Phra Kiat	3369	19.57881	101.08011	100
+	2	Chaloem Phra Kiat	3316	8.17689	100.03581	100
+	2	Chaloem Phra Kiat	3367	14.6115	100.90825	100
+	2	Chaloem Phra Kiat	3351	14.55839	102.92475	100
+kiat iong chhi	1	Jieyang	634	23.5418	116.36581	628
+kiat lim chhi	1	Jilin	639	43.84652	126.5608	628
+kiating	1	Jiading	628	31.38575	121.24465	628
+	1	Leshan	614	29.56227	103.76386	582
+kiating ku	1	Jiading	628	31.38575	121.24465	628
+kiatingfu	1	Leshan	614	29.56227	103.76386	582
+kiato	0	Kiáto	1123	38.01321	22.74839	399
+kiaton	1	Kiáto	1123	38.01321	22.74839	399
+kiau	1	Kea‘au	3667	19.62265	-155.03744	335
+kiavakh islehnd	1	Kiawah Island	3628	32.60824	-80.08482	325
+kiavari	1	Chiavari	1465	44.31771	9.32241	442
+kiawah island	0	Kiawah Island	3628	32.60824	-80.08482	325
+kiayu	1	Yuyue	625	30.0182	113.96325	100
+kiayuhsien	1	Yuyue	625	30.0182	113.96325	100
+kiayukwan	1	Jiayuguan	613	39.81121	98.28618	537
+kiba	0	Kiba	1528	35.6706	139.80697	374
+kibabcha	1	Shyroke	3591	45.96499	30.0903	314
+kibaek	0	Kibæk	770	56.0317	8.85697	343
+kibaha	0	Kibaha	3558	-6.76667	38.91667	542
+kibaigwa	0	Kibaigwa	3579	-6.08125	36.64657	470
+kibaish	1	Al Jabāyish	1403	30.96588	47.00196	100
+kibakha	1	Kibaha	3558	-6.76667	38.91667	542
+kibakwe	0	Kibakwe	3579	-6.71667	36.36667	429
+kibala	1	Quibala	104	-10.73366	14.97995	443
+kibala loje	1	Quibala Norte	102	-7.18714	13.86032	100
+kibala norte	1	Quibala Norte	102	-7.18714	13.86032	100
+kibalchich	1	Kybalchych	3611	50.49288	30.59756	391
+kibale	0	Kibale	3615	0.8	31.06667	372
+kibangay	0	Kibangay	2552	8.04972	124.89306	382
+kibangou	0	Kibangou	533	-4.16667	12.06667	349
+kibara	0	Kibara	3569	-2.15	33.45	424
+kibarra	1	Kibara	3569	-2.15	33.45	424
+kibarta	1	Kybartai	1810	54.63858	22.76316	375
+kibartaj	1	Kybartai	1810	54.63858	22.76316	375
+kibartay	1	Kybartai	1810	54.63858	22.76316	375
+kibartehj	1	Kybartai	1810	54.63858	22.76316	375
+kibarti	1	Kybartai	1810	54.63858	22.76316	375
+kibarty	1	Kybartai	1810	54.63858	22.76316	375
+kibawe	0	Kibawe	2552	7.56861	124.98778	371
+kibaya	0	Kibaya	3578	-5.3	36.56667	370
+kibbi	1	Kibi	1084	6.16494	-0.55376	397
+kibbia	1	Qibyah	2669	31.97734	35.00984	368
+kibbutz afikim	1	Afiqim	1331	32.68064	35.57719	306
+kibdo	1	Quibdó	647	5.69188	-76.65835	511
+kibed	1	Chibed	2754	46.53328	24.96215	327
+kiberen	1	Quiberon	1022	47.48368	-3.11986	374
+kiberon	1	Quiberon	1022	47.48368	-3.11986	374
+kibi	0	Kibi	1084	6.16494	-0.55376	397
+	1	Gumi	1670	36.1136	128.336	561
+kibichuo	1	Shimogamo	1537	34.86223	133.81175	404
+kibiito	0	Kibiito	3615	0.47722	30.1925	417
+kibiliyah	1	Rabī‘ah	3276	35.78656	36.03825	100
+kibilli	1	Rabī‘ah	3276	35.78656	36.03825	100
+kibinci	1	Kybyntsi	3595	49.95651	33.45686	313
+kibincy	1	Kybyntsi	3595	49.95651	33.45686	313
+kibingo	0	Kibingo	3615	-0.62602	30.43594	100
+kibintsy	1	Kybyntsi	3595	49.95651	33.45686	313
+kibiti	0	Kibiti	3558	-7.72178	38.93749	448
+kibiya	0	Kibiya	2360	11.528	8.66108	393
+kiblagon	1	Kiblawan	2556	6.61417	125.23667	365
+kiblawan	0	Kiblawan	2556	6.61417	125.23667	365
+kible sukhokumsk	1	Yuzhno-Sukhokumsk	2819	44.66033	45.6475	403
+kiblic	1	Ziersdorf	143	48.5303	15.92691	320
+kiblie	1	‘Aşīrah al Qiblīyah	2669	32.17842	35.21569	337
+kibliyeh	1	‘Aşīrah al Qiblīyah	2669	32.17842	35.21569	337
+kiboga	0	Kiboga	3614	0.91611	31.77417	435
+kiboko	0	Kiboko	1557	-2.21053	37.72026	343
+kibokolo	1	Quibocolo	101	-6.27441	15.06746	100
+kibondo	0	Kibondo	3561	-3.58639	30.72028	446
+kibongsod	1	Kibonsod	2552	9.00694	125.20944	344
+kibonsod	0	Kibonsod	2552	9.00694	125.20944	344
+kibouende	1	Baratier	532	-4.15417	14.90194	329
+kibouo	0	Kibouo	566	6.82898	-6.51516	328
+kibrai	1	Qibray	3694	41.38972	69.465	444
+kibraj	1	Qibray	3694	41.38972	69.465	444
+kibray	1	Qibray	3694	41.38972	69.465	444
+kibre mengist	0	Kibre Mengist	967	5.88333	38.98333	468
+kibriscik	0	Kıbrıscık	3513	40.40778	31.85194	349
+kibue	1	Kibuye	2863	-2.06028	29.34778	468
+kibuende	1	Baratier	532	-4.15417	14.90194	329
+kibuje	1	Kibuye	2863	-2.06028	29.34778	468
+kibuku	0	Kibuku	3616	1.04333	33.7975	100
+kibungan	0	Kibungan	2560	16.695	120.6553	390
+kibungo	0	Kibungo	2860	-2.1597	30.5427	467
+kibungu	1	Kibungo	2860	-2.1597	30.5427	467
+kibureao	1	Kibureau	2552	7.6975	125.2325	368
+kibureau	0	Kibureau	2552	7.6975	125.2325	368
+kibuye	0	Kibuye	2863	-2.06028	29.34778	468
+kibwezi	0	Kibwezi	1557	-2.40935	37.96631	391
+kibworth	1	Kibworth Harcourt	1038	52.54439	-0.99491	376
+kibworth harcourt	0	Kibworth Harcourt	1038	52.54439	-0.99491	376
+kibzak le pont	1	Cubzac-les-Ponts	1015	44.97117	-0.45364	329
+kic	1	King City	3656	36.21274	-121.12603	414
+kicbil	1	Kitzbühel	149	47.44637	12.39215	392
+kicbiuhelis	1	Kitzbühel	149	47.44637	12.39215	392
+kicbjuehl	1	Kitzbühel	149	47.44637	12.39215	392
+kicbjuel	1	Kitzbühel	149	47.44637	12.39215	392
+kiccowtan	1	Hampton	3619	37.02987	-76.34522	514
+kiceneris	1	Kitchener	469	43.42537	-80.5112	541
+kicenero	1	Kitchener	469	43.42537	-80.5112	541
+kicere	1	Kitzscher	745	51.16444	12.5526	379
+kicevas	1	Kičevo	2023	41.51274	20.95867	449
+kicevo	0	Kičevo	2023	41.51274	20.95867	449
+kichang	1	Gijang	1681	35.24417	129.21389	525
+kichener	1	Kitchener	469	43.42537	-80.5112	541
+kicher	1	Kitzscher	745	51.16444	12.5526	379
+kichera	0	Kichera	2849	55.93874	110.10122	320
+kichevo	1	Kičevo	2023	41.51274	20.95867	449
+kichha	0	Kichha	1381	28.91154	79.52009	454
+kichijoji	1	Kichijōji-honchō	1528	35.70558	139.57694	406
+kichijoji honcho	0	Kichijōji-honchō	1528	35.70558	139.57694	406
+kichik kayman	1	Little Cayman	1695	19.66114	-80.10984	100
+kichik vedi	1	Pokr Vedi	83	39.90289	44.6029	355
+kichikan	1	Ketchikan	3662	55.3418	-131.64757	391
+kichishu	1	Kilju	1666	40.96417	129.32778	480
+kichkine	1	Malen’koye	3586	45.07585	33.99942	319
+kichmengskij gorodok	1	Kichmengskiy Gorodok	2790	59.98164	45.78543	382
+kichmengskiy gorodok	0	Kichmengskiy Gorodok	2790	59.98164	45.78543	382
+kichmenskiy gorodok	1	Kichmengskiy Gorodok	2790	59.98164	45.78543	382
+kicho	1	Gijang	1681	35.24417	129.21389	525
+kichotan	1	Hampton	3619	37.02987	-76.34522	514
+kichow	1	Jichang	620	36.10111	110.67333	100
+kichownan	1	Jizhou	627	37.55054	115.56871	556
+kichwa	2	Tomay Kichwa	2497	-10.07722	-76.21194	100
+kichүүchүk kajman	1	Little Cayman	1695	19.66114	-80.10984	100
+kici hedjes	1	Mali Iđoš	2776	45.70833	19.66528	100
+kicilano	1	Kitsilano	467	49.26667	-123.16667	433
+kicingen	1	Kitzingen	747	49.73973	10.15072	433
+kickany	1	Chiţcani	1916	46.78296	29.61682	395
+kicman	1	Kitsman	3609	48.43867	25.76111	380
+kicsevo	1	Kičevo	2023	41.51274	20.95867	449
+kicsher	1	Kitzscher	745	51.16444	12.5526	379
+kicuki	1	Kitsuki	1530	33.41998	131.61837	445
+kiczewo	1	Kičevo	2023	41.51274	20.95867	449
+kid	1	Kristianstad	2932	56.03129	14.15242	460
+kidade ademar	1	Cidade Ademar	373	-23.67379	-46.65681	510
+kidade dutra	1	Cidade Dutra	373	-23.72576	-46.7024	496
+kidade lider	1	Cidade Lider	373	-23.56202	-46.4913	484
+kidade tiradentes	1	Cidade Tiradentes	373	-23.58481	-46.40084	498
+kidal	0	Kidal	2097	18.44345	1.40921	460
+kidali	1	Kidal	2097	18.44345	1.40921	460
+kidalis	1	Kidal	2097	18.44345	1.40921	460
+kidame	2	Ādīs K’idamē	971	11.08333	36.88333	430
+kidapavan	1	Kidapawan	2554	7.00833	125.08944	490
+kidapawan	0	Kidapawan	2554	7.00833	125.08944	490
+kidapawan lakanbalen	1	Kidapawan	2554	7.00833	125.08944	490
+kidarakulam	0	Kidarakulam	1379	8.56688	76.99129	447
+kidatu	0	Kidatu	3577	-7.69916	36.95722	457
+kidaynay	1	Kėdainiai	1805	55.28782	23.97275	436
+kidaል	1	Kidal	2097	18.44345	1.40921	460
+kidbrooke	0	Kidbrooke	1038	51.46723	0.02708	416
+kidderminster	0	Kidderminster	1038	52.38819	-2.25	476
+	1	Mount Holly Springs	3639	40.11842	-77.18998	331
+kideksha	0	Kideksha	2781	56.42381	40.52146	392
+kiderminster	1	Kidderminster	1038	52.38819	-2.25	476
+kiderminsteris	1	Kidderminster	1038	52.38819	-2.25	476
+kides	1	Kitee	997	62.1	30.15	398
+kidijsvill	1	Keedysville	3626	39.48621	-77.69971	307
+kidira	0	Kidira	3203	14.45668	-12.21659	413
+kidlington	0	Kidlington	1038	51.82166	-1.2886	413
+kidman park	0	Kidman Park	152	-34.91224	138.52693	322
+kidodi	0	Kidodi	3577	-7.60361	37.00438	456
+kidricevo	0	Kidričevo	3112	46.40315	15.79869	310
+kidrichevo	1	Kidričevo	3112	46.40315	15.79869	310
+kidrikh	1	Kiedrich	746	50.03965	8.08531	359
+kidron	1	Qidron	1333	31.81405	34.79714	324
+kidsgrouv	1	Kidsgrove	1038	53.08691	-2.23777	447
+kidsgrove	0	Kidsgrove	1038	53.08691	-2.23777	447
+kidueli	1	Kidwelly	1037	51.73639	-4.30333	345
+kidul	2	Karangharjo Kidul	1291	-8.3125	114.0483	100
+	2	Karangbadar Kidul	1295	-7.70556	109.03083	100
+	2	Sukamaju Kidul	1297	-7.2831	108.1867	100
+	2	Sidowayah Kidul	1295	-6.7202	111.347	100
+	2	Bejagung Kidul	1291	-6.9205	112.0636	100
+kidwelly	0	Kidwelly	1037	51.73639	-4.30333	345
+kie	0	Kie	1296	-9.8448	124.5481	100
+	1	Kieta	2533	-6.21462	155.63251	356
+kiebitzreihe	0	Kiebitzreihe	756	53.78196	9.61465	336
+kiebo	1	Kyiv	3611	50.45466	30.5238	677
+kiedaine	1	Kėdainiai	1805	55.28782	23.97275	436
+kiedrich	0	Kiedrich	746	50.03965	8.08531	359
+kief	1	Kyiv	3611	50.45466	30.5238	677
+kiefer	0	Kiefer	3638	35.94482	-96.06528	329
+kiefernstadtel	1	Sośnicowice	2579	50.27214	18.52982	323
+kiefersfelden	0	Kiefersfelden	747	47.61409	12.19096	384
+kieferstadtel	1	Sośnicowice	2579	50.27214	18.52982	323
+kiegumos	1	Ķegums	1857	56.7451	24.72439	332
+kiehsiu	1	Jiexiu	620	37.02444	111.9125	535
+kiehsuihsien	1	Jiexiu	620	37.02444	111.9125	535
+kiehyang	1	Jieyang	634	23.5418	116.36581	628
+kiejdany	1	Kėdainiai	1805	55.28782	23.97275	436
+kiel	0	Kiel	756	54.32133	10.13489	540
+	0	Kiel	3647	43.91249	-88.03565	357
+	1	Kehl	748	48.57297	7.81523	460
+kiel harith	1	Kifil Ḩāris	2669	32.11827	35.15719	350
+kielanowka	0	Kielanówka	2573	50.02616	21.92905	304
+kielce	0	Kielce	2575	50.87033	20.62752	528
+	1	Kelč	733	49.47844	17.81533	343
+kielczow	0	Kiełczów	2582	51.13999	17.17798	357
+	2	Psie Pole Południe-Kiełczów	2582	51.14783	17.12744	342
+kieldrecht	0	Kieldrecht	255	51.28914	4.17587	360
+kiele	0	Kiélé	565	7.50805	-7.6658	356
+kielen	1	Kehlen	1826	49.66833	6.03583	322
+kielia	1	Kiel	756	54.32133	10.13489	540
+kielmy	1	Kelmė	1808	55.63009	22.9349	392
+kielo	1	Kiel	756	54.32133	10.13489	540
+kielpin	0	Kiełpin	2572	52.35796	20.86214	314
+kieltse	1	Kielce	2575	50.87033	20.62752	528
+kiem	2	Hoàn Kiếm	3739	21.02857	105.85064	513
+	2	Cung Kiệm	3758	21.18697	106.16076	490
+kiemedi	1	Kémédi	575	8.06059	-3.27861	317
+kiemou	0	Kiémou	571	9.0605	-5.54983	371
+kien an	0	Kiến An	3771	20.80528	106.62556	507
+	0	Kiến An	3754	10.56667	105.36667	445
+kien binh	1	Giồng Riềng	3754	9.90974	105.31433	100
+kien chrey	0	Kien Chrey	1635	12.06929	105.49638	348
+kien giang	0	Kiến Giang	3747	17.22328	106.79011	100
+kien hai	0	Kiên Hải	3754	9.97274	104.8475	437
+kien hung	0	Kiến Hưng	3739	20.95833	105.78972	485
+	1	Gò Quao	3754	9.7332	105.27393	100
+kien luong	0	Kiên Lương	3754	10.28624	104.64616	100
+kien nan	1	Chengxiang	635	24.74676	114.52543	100
+kien shih	1	Yezhou	625	30.60369	109.72333	502
+kienberg	0	Kienberg	747	48.03481	12.4633	312
+kienchang	1	Lingyuan	631	41.24	119.40111	581
+	1	Jianchang	635	27.55831	116.63978	504
+kienchangfu	1	Jianchang	635	27.55831	116.63978	504
+kienchow	1	Jiancheng	614	30.39097	104.54912	100
+kienchow nan	1	Jiancheng	614	30.39097	104.54912	100
+kienchow peh	1	Pu’an	614	32.03728	105.46686	463
+kienchwan hsien	1	Jinhua	610	26.538	99.91715	473
+kienchwanchow	1	Jinhua	610	26.538	99.91715	473
+kiendi	0	Kièndi	575	8.16925	-2.77586	318
+kiendi ba	0	Kiendi-Ba	575	8.15	-2.91667	327
+kienes	1	Chienes	1468	46.8068	11.84002	284
+kienka	1	Kyinka	3607	51.45329	31.19371	341
+kienko	1	Pu’an	614	32.03728	105.46686	463
+kienko hsien	1	Pu’an	614	32.03728	105.46686	463
+kiennan hsien	1	Chengxiang	635	24.74676	114.52543	100
+kienning	1	Jian’ou	626	27.04146	118.31897	477
+	1	Jianning	626	26.83448	116.83848	100
+kienningfu	1	Jian’ou	626	27.04146	118.31897	477
+kienninghsien	1	Jianning	626	26.83448	116.83848	100
+kienow	1	Jian’ou	626	27.04146	118.31897	477
+kienowhsien	1	Jian’ou	626	27.04146	118.31897	477
+kiens	1	Chienes	1468	46.8068	11.84002	284
+kienshih hsien	1	Yezhou	625	30.60369	109.72333	502
+kienshui	1	Lin’an	610	23.60255	102.83092	100
+kienshui hsien	1	Lin’an	610	23.60255	102.83092	100
+kienwei	1	Yujin	614	29.20909	103.94556	100
+kienwei hsien	1	Yujin	614	29.20909	103.94556	100
+kienyagga	1	Kianyaga	1561	-0.49546	37.35027	347
+kienyang	1	Qiancheng	623	27.18501	109.76543	397
+kienyang hsien	1	Qiancheng	623	27.18501	109.76543	397
+	1	Jiancheng	614	30.39097	104.54912	100
+kier	1	Németkér	1278	46.71637	18.76311	328
+kieratea	1	Keratéa	1130	37.80585	23.9774	416
+kierchbierg	1	Kirchberg	1818	49.62389	6.14944	373
+kierchdorf	1	Kirchdorf	754	52.59523	8.8349	331
+kiere	0	Kiéré	571	9.09609	-6.06171	353
+	1	Kirn	749	49.78912	7.45765	394
+kieri	1	Chieri	1467	45.01054	7.82133	457
+kierling	0	Kierling	143	48.30997	16.27616	350
+kiernozia	0	Kiernozia	2576	52.26858	19.87092	297
+kierspe	0	Kierspe	751	51.13403	7.59075	426
+kierteminde	1	Kerteminde	768	55.44903	10.65769	376
+kies	1	Cēsis	1836	57.31188	25.27456	418
+kieselbronn	0	Kieselbronn	748	48.93333	8.75	345
+kiesow	1	Groß Kiesow	750	54.01261	13.47851	320
+kiesu	1	Kiyosu	1547	35.21667	136.83333	483
+kieta	0	Kieta	2533	-6.21462	155.63251	356
+kieth	1	Keith	1039	57.53633	-2.94811	368
+kieti	0	Kiéti	575	8.05	-3.48333	306
+kietrz	0	Kietrz	2586	50.08042	18.00432	380
+kieu	1	Kyiv	3611	50.45466	30.5238	677
+kiev	1	Kyiv	3611	50.45466	30.5238	677
+kiev osh	1	Kyiv	3611	50.45466	30.5238	677
+kievi	1	Kyiv	3611	50.45466	30.5238	677
+kieviet	2	De Kieviet	2408	52.12333	4.35839	312
+kievit	1	De Kieviet	2408	52.12333	4.35839	312
+kievka	1	Nura	1706	50.26159	71.54802	385
+kievom	1	Kyiv	3611	50.45466	30.5238	677
+kievren	1	Quiévrain	256	50.40737	3.68351	382
+kievskaya	1	Kiyevskoye	2821	45.03829	37.88829	368
+kievskij	1	Kievskiy	2788	55.42999	36.8666	399
+kievskiy	0	Kievskiy	2788	55.42999	36.8666	399
+kievskoe	1	Kiyevskoye	2821	45.03829	37.88829	368
+kievskoi	1	Kiyevskoye	2821	45.03829	37.88829	368
+kievu	1	Kyiv	3611	50.45466	30.5238	677
+kiew	1	Kyiv	3611	50.45466	30.5238	677
+kiewskaja	1	Nura	1706	50.26159	71.54802	385
+kiewskoje	1	Kiyevskoye	2821	45.03829	37.88829	368
+kieza	2	Kima Kieza	100	-8.83411	13.29517	563
+kieza in valmalenko	1	Chiesa in Valmalenco	1466	46.26715	9.84905	334
+kiezanuova	1	Poggio di Chiesanuova	3189	43.90451	12.42142	298
+kiezegem	2	Meensel-Kiezegem	255	50.89621	4.92496	308
+kiezenet	1	Quesnoy-sur-Deûle	1016	50.71359	2.99996	381
+kiezmark	1	Kežmarok	3174	49.13571	20.43352	418
+kifa	1	Kiffa	2153	16.62073	-11.40208	479
+kifah	1	Kiffa	2153	16.62073	-11.40208	479
+kifangondo	1	Quifangondo	100	-8.76514	13.4331	100
+kifersfelden	1	Kiefersfelden	747	47.61409	12.19096	384
+kiff	1	Kiffa	2153	16.62073	-11.40208	479
+kiffa	0	Kiffa	2153	16.62073	-11.40208	479
+kiffan	2	Bordj el Kiffan	817	36.74871	3.19249	509
+kiffri	1	Kifrī	1407	34.68963	44.96057	448
+kifil haris	0	Kifil Ḩāris	2669	32.11827	35.15719	350
+kifisia	0	Kifisiá	1130	38.07438	23.81106	468
+kifisija	1	Kifisiá	1130	38.07438	23.81106	468
+kifisokhori	1	Káto Tithoréa	1127	38.60751	22.71348	344
+kifisokhorion	1	Káto Tithoréa	1127	38.60751	22.71348	344
+kifissia	1	Kifisiá	1130	38.07438	23.81106	468
+kifissokhori	1	Káto Tithoréa	1127	38.60751	22.71348	344
+kifl hareth	1	Kifil Ḩāris	2669	32.11827	35.15719	350
+kifl harith	1	Kifil Ḩāris	2669	32.11827	35.15719	350
+kifrabhum	1	Kafr Buhum	3265	35.05965	36.69905	409
+kifri	0	Kifrī	1407	34.68963	44.96057	448
+kigaktowruk	1	Kotzebue	3662	66.89846	-162.59809	352
+kigale	1	Kigali	2864	-1.94995	30.05885	635
+kigali	0	Kigali	2864	-1.94995	30.05885	635
+kigalis	1	Kigali	2864	-1.94995	30.05885	635
+kigalo	1	Kigali	2864	-1.94995	30.05885	635
+kigaly	1	Kigali	2864	-1.94995	30.05885	635
+kigamani	0	Kigamani	1307	-3.96139	135.94361	100
+kigan	1	Cugand	1021	47.06353	-1.25463	351
+kiganjo	0	Kiganjo	1570	-0.39626	37.00006	360
+kiggin	1	Auyo	2379	12.33338	9.93891	100
+kigi	0	Kiğı	3485	39.31361	40.35028	100
+	2	Verkhniye Kigi	2800	55.40772	58.60131	384
+kigo garbor	1	Keego Harbor	3644	42.60809	-83.34382	348
+kigo kharbor	1	Keego Harbor	3644	42.60809	-83.34382	348
+kigoma	0	Kigoma	3561	-4.87694	29.62667	537
+kigoma ujiji	1	Kigoma	3561	-4.87694	29.62667	537
+kigomba	1	Kigumba	3615	1.80838	32.00502	434
+kigome	1	Kigoma	3561	-4.87694	29.62667	537
+kigomo	1	Kigoma	3561	-4.87694	29.62667	537
+kigonsera	0	Kigonsera	3582	-10.8	35.05	435
+kigorobya	0	Kigorobya	3615	1.6162	31.3089	373
+kigumba	0	Kigumba	3615	1.80838	32.00502	434
+kigzi	1	Gürpınar	3492	38.32372	43.40991	100
+kih	1	Kīsh	1443	26.55778	54.01944	460
+kihancha	0	Kihancha	1584	-1.19347	34.61967	435
+kihangara	0	Kihangara	3566	-2.58333	33.35	428
+kihara	0	Kihara	1521	36.01667	140.3	416
+kihei	0	Kīhei	3667	20.76462	-156.44578	432
+kihei mauka	0	Kihei Mauka	3667	20.74305	-156.43995	338
+kihi	1	Kihihi	3615	-0.75	29.7	431
+kihihi	0	Kihihi	3615	-0.75	29.7	431
+kihiihi	1	Kihihi	3615	-0.75	29.7	431
+kihikihi	0	Kihikihi	2453	-38.03333	175.35	358
+kihikihi town district	1	Kihikihi	2453	-38.03333	175.35	358
+kihita	1	Quihita	111	-15.38022	13.96436	100
+kihnio	0	Kihniö	984	62.2	23.18333	323
+kihnioe	0	Kihniö	984	62.2	23.18333	323
+kiho	1	Udono	1529	33.737	136.01113	401
+kihoku	0	Kihoku	1529	34.21052	136.33475	416
+	1	Kihoku-chō	1542	33.25592	132.68343	403
+kihoku cho	0	Kihoku-chō	1542	33.25592	132.68343	403
+kihsien	1	Jizhou	627	37.55054	115.56871	556
+	1	Zhaoyu	620	37.35528	112.31667	100
+	1	Qi Xian	619	34.55492	114.76995	100
+	1	Weihui	619	35.40747	114.0592	100
+kihurio	0	Kihurio	3565	-4.46667	38.06667	392
+kiiev	1	Kyiv	3611	50.45466	30.5238	677
+kiihtelysvaara	0	Kiihtelysvaara	997	62.49525	30.25081	344
+kiikala	0	Kiikala	987	60.46667	23.56667	325
+kiikoinen	0	Kiikoinen	984	61.45385	22.57699	310
+kiili	0	Kiili	899	59.30775	24.83776	320
+kiima	2	Zhana Kiima	1709	51.59611	67.58944	100
+kiiminki	0	Kiiminki	981	65.13139	25.79744	408
+kiinka	1	Kyinka	3607	51.45329	31.19371	341
+kiirua	0	Kiirua	1568	0.12079	37.55953	334
+kiiruna	1	Kiruna	2930	67.85572	20.22513	423
+kiiv	1	Kyiv	3611	50.45466	30.5238	677
+kiivskij	1	Kyivskyi	3587	48.04646	37.77571	484
+kiivskij kvartal	1	Kyiv Quarter	3606	51.52019	30.75008	296
+kiivskij rajon	1	Kyivskyi	3587	48.04646	37.77571	484
+	1	Kyivskyi	3595	49.60902	34.52933	474
+kij	1	Niigata	1513	37.92259	139.04125	590
+kij ankh	1	Kỳ Anh	3738	18.06243	106.29832	518
+kijaba	1	Kizhaba	180	38.53461	48.80546	366
+kijabe	0	Kijabe	1572	-0.948	36.598	367
+kijakolo	1	Quillacollo	351	-17.39228	-66.27838	524
+kijan	1	Quillan	1027	42.87549	2.18142	359
+kijang	1	Gijang	1681	35.24417	129.21389	525
+	2	Pulau Kijang	1316	-0.6868	103.1841	100
+kijanly	1	Ilyichevo	3586	45.24524	35.07127	298
+kijasovo	1	Kiyasovo	2814	56.34907	53.12439	352
+kijat	1	Ostrovskoye	3586	45.74232	34.06607	305
+	1	Uvarovo	3586	45.2626	35.66506	294
+kije	0	Kije	2575	50.60721	20.57121	266
+kijev	1	Kyiv	3611	50.45466	30.5238	677
+kijeva	1	Kyiv	3611	50.45466	30.5238	677
+kijevas	1	Kyiv	3611	50.45466	30.5238	677
+kijevo	0	Kijevo	1254	43.97725	16.3571	245
+kijevskoje	1	Kiyevskoye	2821	45.03829	37.88829	368
+kijew	1	Kyiv	3611	50.45466	30.5238	677
+kijiji cha asau	1	Asau Village	3549	-7.49026	178.68016	241
+kijiji cha atafu	1	Atafu Village	3398	-8.54212	-172.51591	273
+kijiji cha blowing point	1	Blowing Point Village	68	18.17648	-63.09375	298
+kijiji cha east end	1	East End Village	67	18.23333	-63	283
+kijiji cha imeong	1	Imeong Hamlet	2694	7.53134	134.52713	215
+kijiji cha kulia	1	Kulia Village	3547	-6.10819	177.33393	237
+kijiji cha melekeok	1	Melekeok Village	2692	7.49567	134.63671	245
+kijiji cha ngchesar	1	Ngchesar Hamlet	2695	7.46932	134.60991	249
+kijiji cha north hill	1	North Hill Village	64	18.20542	-63.07847	100
+kijiji cha san jose	1	San Jose Village	2143	14.96823	145.61998	418
+kijiji cha sandy	1	Sandy Ground Village	62	18.20118	-63.08998	245
+kijiji cha savave	1	Savave Village	3550	-8.02731	178.31351	278
+kijiji cha sonsorol	1	Sonsorol Village	2700	5.32608	132.21943	160
+kijiji cha south hill	1	South Hill Village	61	18.19201	-63.08779	100
+kijiji cha tanrake	1	Tanrake Village	3546	-7.24562	177.14511	262
+kijiji cha tobi	1	Tobi Village	2699	3.00488	131.12168	173
+kijiji cha toga	1	Toga Village	3545	-6.28764	176.31472	243
+kijiji cha west end	1	West End Village	56	18.17191	-63.14941	100
+kijiji kipya cha zhongxing	1	Zhongxing New Village	3551	23.95908	120.68516	441
+kijimadaira	1	Kamikijima	1545	36.83529	138.40825	364
+kijini	0	Kijini	3580	-5.85	39.31667	357
+kijiv	1	Kyiv	3611	50.45466	30.5238	677
+kijivo	1	Kyiv	3611	50.45466	30.5238	677
+kijkduin	0	Kijkduin	2408	52.06765	4.22188	288
+kijli	1	Kiili	899	59.30775	24.83776	320
+kijmijndine	1	Kyimyindine	2102	16.80852	96.12415	475
+kijn	1	Keene	3652	42.93369	-72.27814	437
+kijo	1	Kyiv	3611	50.45466	30.5238	677
+	1	Kusŏng-si	1658	39.97969	125.2529	449
+	1	Takajō	1548	32.16667	131.48333	369
+kijoba	1	Kizhaba	180	38.53461	48.80546	366
+kijosu	1	Kiyosu	1547	35.21667	136.83333	483
+kijota	1	Kyoto	1523	35.02107	135.75385	617
+	1	Quillota	586	-32.88341	-71.24882	483
+kijov	1	Kyjov	734	49.01018	17.12253	402
+kijova	1	Kyjov	734	49.01018	17.12253	402
+kijow	1	Kyiv	3611	50.45466	30.5238	677
+kijuw	1	Kyiv	3611	50.45466	30.5238	677
+kijv	1	Kyiv	3611	50.45466	30.5238	677
+kijvskij	1	Kyivskyi	3587	48.04646	37.77571	484
+	1	Kyivskyi	3595	49.60902	34.52933	474
+kik	1	Kirkuk	1401	35.46806	44.39222	601
+	1	Cucq	1016	50.47733	1.62018	370
+kikai	1	Akaren	1522	28.31667	129.93333	382
+kikako	1	Chicago	3633	41.85003	-87.65005	643
+kikampek	1	Cikampek	1297	-6.41972	107.45583	510
+kikana	0	Kīkāna	1379	12.38251	75.05577	399
+kikarang	1	Cikarang	1297	-6.26111	107.15278	503
+kikerino	0	Kikerino	2826	59.46466	29.62729	330
+kikgouit	1	Kikwit	504	-5.04098	18.81619	571
+kikhbakh	1	Kühbach	747	48.49101	11.18691	360
+kikhei mauka	1	Kihei Mauka	3667	20.74305	-156.43995	338
+kikhnijo	1	Kihniö	984	62.2	23.18333	323
+kikhteljusvara	1	Kiihtelysvaara	997	62.49525	30.25081	344
+kiki	1	Barra da Tijuca	377	-22.99835	-43.36545	562
+kikiang	1	Gunan	624	29.0231	106.648	532
+kikianghsien	1	Gunan	624	29.0231	106.648	532
+kikikhtagyut	1	Kotzebue	3662	66.89846	-162.59809	352
+kikiktagamute	1	Kotzebue	3662	66.89846	-162.59809	352
+kikiktaruk	1	Kotzebue	3662	66.89846	-162.59809	352
+kikima	0	Kikima	1557	-1.66208	37.4469	352
+kikinda	0	Kikinda	2776	45.82972	20.46528	462
+	1	Bašaid	2776	45.64102	20.41434	359
+kikinta	1	Kikinda	2776	45.82972	20.46528	462
+kikiron	1	Cucuron	1026	43.77298	5.43858	329
+kikitak	1	Kotzebue	3662	66.89846	-162.59809	352
+kikitaruk	1	Kotzebue	3662	66.89846	-162.59809	352
+kikitaruk mission	1	Kotzebue	3662	66.89846	-162.59809	352
+kikkeri	1	Kikerino	2826	59.46466	29.62729	330
+kiklah	0	Kiklah	1881	32.08333	12.7	407
+kiknur	0	Kiknur	2789	57.30405	47.20037	372
+kikoeroe	1	Kiruru	1299	-3.9389	134.9696	100
+kikois	1	Kiikoinen	984	61.45385	22.57699	310
+kikol	0	Kikół	2583	52.90994	19.12016	318
+kikolo	0	Kikolo	100	-8.7815	13.33384	586
+kikombo	1	Quicombo	104	-11.31944	13.81671	100
+kikonai	0	Kikonai	1551	41.68283	140.43032	365
+kikondja	1	Kipamba	489	-8.20591	26.42036	467
+kiksak kabarde	1	Cuxac-Cabardès	1027	43.37081	2.28324	301
+kikube	0	Kikube	3615	1.35639	31.22222	426
+kikuchi	0	Kikuchi	1515	32.98333	130.81667	469
+kikugawa	0	Kikugawa	1538	34.70291	138.11978	469
+kikuju	1	Kikuyu	1567	-1.24627	36.66291	551
+kikul	1	Kikół	2583	52.90994	19.12016	318
+kikuna	0	Kikuna	1509	35.50355	139.63499	416
+kikunacho	1	Kikuna	1509	35.50355	139.63499	416
+kikupa	1	Cikupa	1297	-6.23639	106.50833	524
+kikusui	1	Kikusuichō	1551	43.55	141.88333	381
+kikusuicho	0	Kikusuichō	1551	43.55	141.88333	381
+kikusuimachi	1	Kikusuichō	1551	43.55	141.88333	381
+kikuti	1	Kikuchi	1515	32.98333	130.81667	469
+kikuti chhi	1	Kikuchi	1515	32.98333	130.81667	469
+kikuyo	1	Okino	1515	32.87009	130.7917	464
+kikuyu	0	Kikuyu	1567	-1.24627	36.66291	551
+kikvidse	1	Preobrazhenskaya	2802	50.74068	43.0526	374
+kikvidze	1	Preobrazhenskaya	2802	50.74068	43.0526	374
+kikvit	1	Kikwit	504	-5.04098	18.81619	571
+kikvita	1	Kikwit	504	-5.04098	18.81619	571
+kikvitas	1	Kikwit	504	-5.04098	18.81619	571
+kikvite	1	Kikwit	504	-5.04098	18.81619	571
+kikwit	0	Kikwit	504	-5.04098	18.81619	571
+kil	0	Kil	2948	59.50234	13.31277	388
+	1	Kiel	756	54.32133	10.13489	540
+	1	Kadaiyam	1363	8.82044	77.37291	374
+	1	Kiel	3647	43.91249	-88.03565	357
+kil bhuvanagiri	0	Kīl Bhuvanagiri	1363	11.44216	79.64763	434
+kil dschu	1	Kilju	1666	40.96417	129.32778	480
+kil pidagai	2	Vadakarai Kīl Pidāgai	1363	9.04008	77.27413	432
+kil valur	1	Kilvelur	1363	10.76721	79.74186	392
+kila	1	Quilá	2291	24.42273	-107.22139	376
+	2	Kfar Kila	1746	33.27734	35.55197	377
+kila ambur	0	Kila Ambur	1363	8.76105	77.40095	380
+kila saifulla	1	Qila Saifullah	2568	30.70077	68.35984	100
+kilaban	1	Uludere	3482	37.44074	42.85236	395
+kilaben bay	0	Kilaben Bay	155	-33.02395	151.59197	284
+kilafors	0	Kilafors	2947	61.23333	16.56667	308
+kilageniፉriti eም weriterise	1	Klagenfurt am Wörthersee	147	46.62472	14.30528	500
+kilakap	1	Cilacap	1295	-7.72639	109.00944	541
+kilakarai	0	Kilakarai	1363	9.23183	78.78545	458
+kilakari	1	Kilakarai	1363	9.23183	78.78545	458
+kilalo	1	Killaloe	1328	52.80667	-8.44361	317
+kilamba	0	Kilamba	100	-8.84861	13.275	538
+kilamba kiaxi	1	Kilamba	100	-8.84861	13.275	538
+kilampadi	0	Kilampadi	1363	11.20403	77.84269	381
+kilan	0	Kīlān	1418	35.5503	52.16813	346
+kilandiras	1	Karadirek	3457	38.56834	30.18417	100
+kilapavoor	0	Kilapavoor	1363	8.90862	77.43112	435
+kilattingal	0	Kīlattingal	1379	8.69264	76.79332	418
+kilauea	0	Kīlauea	3667	22.21208	-159.41342	345
+kilavuz	0	Kılavuz	3465	37.48413	41.779	340
+kilayiፔda	1	Klaipėda	1806	55.7068	21.13912	524
+kilb	0	Kilb	143	48.10101	15.4085	312
+kilbarchan	0	Kilbarchan	1039	55.8362	-4.55356	356
+kilbasan	0	Kılbasan	3476	37.32488	33.18634	320
+kilbegan	1	Kilbeggan	1329	53.36944	-7.50333	311
+kilbeganas	1	Kilbeggan	1329	53.36944	-7.50333	311
+kilbeggan	0	Kilbeggan	1329	53.36944	-7.50333	311
+kilbirni	1	Kilbirnie	1039	55.75082	-4.68791	388
+kilbirnie	0	Kilbirnie	1039	55.75082	-4.68791	388
+	0	Kilbirnie	2456	-41.31824	174.79506	369
+kilbjorn	1	Kilburn	1038	51.55295	-0.19157	416	Greater London
+kilbourn	1	Kilburn	1038	53.0058	-1.43869	375	Derbyshire
+	1	Wisconsin Dells	3647	43.62748	-89.77096	343
+kilbourn city	1	Wisconsin Dells	3647	43.62748	-89.77096	343
+kilbourne	1	Kilburn	1038	53.0058	-1.43869	375	Derbyshire
+kilbourntown	1	Milwaukee	3647	43.0389	-87.90647	575
+kilbride	0	Kilbride	476	47.50649	-52.75596	347
+	2	East Kilbride	1039	55.76412	-4.17669	488
+	2	West Kilbride	1039	55.69004	-4.85771	368
+kilburg	1	Kyllburg	749	50.03864	6.59478	303
+kilburn	0	Kilburn	1038	51.55295	-0.19157	416	Greater London
+	0	Kilburn	1038	53.0058	-1.43869	375	Derbyshire
+	0	Kilburn	152	-34.8597	138.58559	343
+kilcak	0	Kılçak	3504	41.16903	31.37869	317
+kilchberg	0	Kilchberg	543	47.32438	8.54548	381
+kilchberg bachler stocken	0	Kilchberg / Bächler-Stocken	543	47.32728	8.53957	276
+kilchberg baechler stocken	0	Kilchberg / Bächler-Stocken	543	47.32728	8.53957	276
+kilchberg dorfkern	1	Kilchberg / Kilchberg (Dorfkern)	543	47.32012	8.54306	305
+kilchberg i zuerich	1	Kilchberg	543	47.32438	8.54548	381
+kilchberg i zurich	1	Kilchberg	543	47.32438	8.54548	381
+kilchberg kilchberg dorfkern	0	Kilchberg / Kilchberg (Dorfkern)	543	47.32012	8.54306	305
+kilchberg zh	1	Kilchberg	543	47.32438	8.54548	381
+kilchu	1	Kilju	1666	40.96417	129.32778	480
+kilchu up	1	Kilju	1666	40.96417	129.32778	480
+kilcock	0	Kilcock	1329	53.40222	-6.67083	374
+kilcoole	0	Kilcoole	1329	53.10278	-6.065	363
+kilcoy	0	Kilcoy	154	-26.943	152.56545	328
+kilcreggan	0	Kilcreggan	1039	55.9846	-4.821	311
+kilcullen	0	Kilcullen	1329	53.13028	-6.74444	357
+	2	Old Kilcullen	1329	53.10639	-6.76528	333
+kilda	2	Saint Kilda	156	-37.8676	144.98099	399
+	2	Saint Kilda	2452	-45.90188	170.50176	346
+kilda east	2	St Kilda East	156	-37.86594	145.00018	380
+kilda west	2	St Kilda West	156	-37.85988	144.97108	319
+kildare	0	Kildare	1329	53.15611	-6.91444	394
+	0	Kildare	468	53.6029	-113.45512	313
+	2	Saint-Ambroise-de-Kildare	470	46.07647	-73.55636	361
+kildare redonda	0	Kildare-Redonda	474	49.90262	-96.98759	350
+kildeer	0	Kildeer	3633	42.17058	-88.04785	361
+kildehr	1	Kildare	1329	53.15611	-6.91444	394
+kilderas	1	Kildare	1329	53.15611	-6.91444	394
+kildeur	1	Kildare	1329	53.15611	-6.91444	394
+kildir	1	Kildeer	3633	42.17058	-88.04785	361
+	1	Killdeer	3650	47.37196	-102.75408	310
+kildzhu	1	Kilju	1666	40.96417	129.32778	480
+kile	1	Kiel	756	54.32133	10.13489	540
+kilemary	0	Kilemary	2787	56.77848	46.86499	359
+kilembe	0	Kilembe	3615	0.19835	30.01302	390
+kilengesh	1	Quilengues	111	-14.07526	14.07642	100
+kiler farm	1	Keeler Farm	3657	32.31607	-107.76023	312
+kilester	1	Killester	1329	53.37322	-6.20431	371
+kileungsir	1	Cileungsi	1297	-6.39472	106.95917	546
+kileunii	1	Cileunyi	1297	-6.93889	107.75278	505
+kileፍ	1	Chlef	831	36.16525	1.33452	525
+kilga	1	Āykel	971	12.55	37.06667	453
+kilgetty	0	Kilgetty	1037	51.73203	-4.71983	330
+kilgor	1	Kilgore	3618	32.38626	-94.87577	417
+kilgore	0	Kilgore	3618	32.38626	-94.87577	417
+kilgoris	0	Kilgoris	1588	-1.00819	34.87809	404
+kilham	0	Kilham	1038	54.06413	-0.38057	299
+kili	0	Kili	2014	5.64387	169.12109	279
+	1	Kiliya	3591	45.44445	29.26396	429
+	1	Kiili	899	59.30775	24.83776	320
+kili katir	1	Katir	2568	30.34196	66.92169	421
+kilia	1	Şile	3503	41.17891	29.61085	430
+	1	Kiliya	3591	45.44445	29.26396	429
+kilian	2	Sankt Kilian	744	50.52749	10.76301	351
+kilibegs	1	Killybegs	1327	54.63333	-8.45	310
+kilic	0	Kılıç	3516	40.63306	29.39472	295
+kilickaya	0	Kılıçkaya	3459	37.79602	40.01446	329
+	0	Kılıçkaya	3505	40.70471	41.47385	100
+kilicli	0	Kılıçlı	3453	37.07917	35.45315	335
+	1	Rakovski	276	42.28819	24.96779	420
+kilifarevo	0	Kilifarevo	274	42.98333	25.63333	340
+kilifarewo	1	Kilifarevo	274	42.98333	25.63333	340
+kilifi	0	Kilifi	1560	-3.63045	39.84992	487
+kiliia	1	Kiliya	3591	45.44445	29.26396	429
+kilija	1	Kiliya	3591	45.44445	29.26396	429
+kilikura	1	Quilicura	588	-33.36799	-70.71388	532
+kilikyan aleksandria	1	İskenderun	3466	36.58718	36.17347	540
+kilim	0	Kilim	2546	10.7118	124.7968	351
+	1	Kampung Kilim	2299	6.4055	99.8502	370
+kilimatinde	0	Kilimatinde	3574	-5.85	34.95	378
+kilimli	0	Kilimli	3504	41.49111	31.83861	100
+kilimoukro	0	Kilimoukro	568	6.67691	-4.32499	360
+kilin	1	Jilin	639	43.84652	126.5608	628
+	1	Killeen	3618	31.11712	-97.7278	515
+kilinas	1	Killeen	3618	31.11712	-97.7278	515
+kilinc	1	Kılıç	3516	40.63306	29.39472	295
+kilindoni	0	Kilindoni	3558	-7.91446	39.66204	437
+kilingi nemme	1	Kilingi-Nõmme	895	58.15028	24.96417	323
+kilingi nomme	0	Kilingi-Nõmme	895	58.15028	24.96417	323
+kilingi nymme	1	Kilingi-Nõmme	895	58.15028	24.96417	323
+kilinochchi	0	Kilinochchi	1772	9.3961	80.3982	411
+kilios	1	Kumköy	3503	41.24535	29.04006	359
+kilis	0	Kilis	3491	36.71611	37.115	505
+kilisas	1	Kilis	3491	36.71611	37.115	505
+kilisseli	1	Sveti Nikole	2041	41.86956	21.95274	412
+kilita	1	Kilis	3491	36.71611	37.115	505
+kiliti	1	Dunakiliti	1287	47.96545	17.28662	327
+kiliya	0	Kiliya	3591	45.44445	29.26396	429
+kiliya veki	1	Chilia Veche	2750	45.41667	29.28333	356
+kiljakoljas	1	Quillacollo	351	-17.39228	-66.27838	524
+kiljakoljo	1	Quillacollo	351	-17.39228	-66.27838	524
+kiljakolo	1	Quillacollo	351	-17.39228	-66.27838	524
+kiljaloe	1	Killaloe	1328	52.80667	-8.44361	317
+kiljasi	1	Gilazi	205	40.87392	49.34376	353
+kiljazi	1	Gilazi	205	40.87392	49.34376	353
+kiljota	1	Quillota	586	-32.88341	-71.24882	483
+kilju	0	Kilju	1666	40.96417	129.32778	480
+kilkallen	1	Kilcullen	1329	53.13028	-6.74444	357
+kilke	1	Kilkee	1328	52.67976	-9.64344	309
+kilkee	0	Kilkee	1328	52.67976	-9.64344	309
+kilkeel	0	Kilkeel	1040	54.06196	-6.00308	381
+kilkeni	1	Kilkenny	1329	52.65417	-7.25222	433
+kilkenis	1	Kilkenny	1329	52.65417	-7.25222	433
+kilkenni	1	Kilkenny	1329	52.65417	-7.25222	433
+kilkenny	0	Kilkenny	1329	52.65417	-7.25222	433
+	0	Kilkenny	468	53.60833	-113.45278	346
+	0	Kilkenny	152	-34.87914	138.5529	291
+kilkershausen	1	Hilgertshausen-Tandern	747	48.4296	11.35428	351
+kilkhberg	1	Kilchberg	543	47.32438	8.54548	381
+kilki	1	Kilkee	1328	52.67976	-9.64344	309
+kilkis	0	Kilkís	1132	40.99302	22.87433	436
+kilkok	1	Kilcock	1329	53.40222	-6.67083	374
+kilkokas	1	Kilcock	1329	53.40222	-6.67083	374
+kilkoris	1	Kilgoris	1588	-1.00819	34.87809	404
+kilkuk	1	Kilcock	1329	53.40222	-6.67083	374
+kilkul	1	Kilcoole	1329	53.10278	-6.065	363
+kilkunda	0	Kilkunda	1363	11.26321	76.65418	395
+kill	0	Kill	1329	53.25139	-6.59167	353
+kill devil hills	0	Kill Devil Hills	3636	36.03072	-75.67601	385
+kill devil khills	1	Kill Devil Hills	3636	36.03072	-75.67601	385
+killa	1	Barranquilla	661	10.96854	-74.78132	608
+killa abdullah	1	Qila Abdullah	2568	30.72803	66.66117	100
+killa saifulla	1	Qila Saifullah	2568	30.70077	68.35984	100
+killa saifulla bazar	1	Qila Saifullah	2568	30.70077	68.35984	100
+killai	0	Killai	1363	11.44929	79.76679	413
+killalo	1	Killaloe	1328	52.80667	-8.44361	317
+killaloa	1	Killaloe	1328	52.80667	-8.44361	317
+killaloe	0	Killaloe	1328	52.80667	-8.44361	317
+killam	0	Killam	468	52.78344	-111.85175	303
+killamarsh	0	Killamarsh	1038	53.32395	-1.31688	398
+killannur	0	Killannur	1379	10.59918	76.21801	431
+killaqullu	1	Quillacollo	351	-17.39228	-66.27838	524
+killara	0	Killara	155	-33.76604	151.16213	372
+	2	East Killara	155	-33.75535	151.18154	317
+killarney	0	Killarney	392	25.05	-77.41667	425
+	0	Killarney	467	49.22594	-123.04282	417
+	0	Killarney	1328	52.0598	-9.50858	416
+	0	Killarney	468	51.03065	-114.13997	360	Calgary
+	0	Killarney	474	49.18332	-99.66364	338
+	0	Killarney	468	53.58909	-113.47984	330	Edmonton
+killarney glengarry	1	Killarney	468	51.03065	-114.13997	360	Calgary
+killarney heights	0	Killarney Heights	155	-33.77451	151.22028	335
+killarney vale	0	Killarney Vale	155	-33.36319	151.45799	355
+killburg	1	Kyllburg	749	50.03864	6.59478	303
+killcowade	1	Kilquade	1329	53.09743	-6.08411	417
+killdeer	0	Killdeer	3650	47.37196	-102.75408	310
+killdir	1	Killdeer	3650	47.37196	-102.75408	310
+killean	1	Killeen	3618	31.11712	-97.7278	515
+killearn	0	Killearn	1039	56.04239	-4.3684	323
+killeen	0	Killeen	3618	31.11712	-97.7278	515
+killem	0	Killem	1016	50.95779	2.56068	302
+killenges	1	Quilengues	111	-14.07526	14.07642	100
+killester	0	Killester	1329	53.37322	-6.20431	371
+killian	0	Killian	3625	30.35881	-90.5862	312
+killibegs	1	Killybegs	1327	54.63333	-8.45	310
+killig	1	Quilly	1021	47.46182	-1.95411	300
+killin	1	Killeen	3618	31.11712	-97.7278	515
+killingi nymme	1	Kilingi-Nõmme	895	58.15028	24.96417	323
+killingli centr	1	Killingly Center	3641	41.83871	-71.86924	424
+killingly	1	Killingly Center	3641	41.83871	-71.86924	424
+killingly center	0	Killingly Center	3641	41.83871	-71.86924	424
+killingvors	1	Killingworth	3641	41.35815	-72.5637	379
+killingworth	0	Killingworth	3641	41.35815	-72.5637	379
+	1	Clinton	3641	41.27871	-72.52759	353
+killini	1	Kyllíni	1125	37.93542	21.14503	304
+killinochchi	1	Kilinochchi	1772	9.3961	80.3982	411
+killiyoor	1	Marthandam	1363	8.30812	77.22144	432
+killorglin	0	Killorglin	1328	52.1	-9.78333	334
+kills	2	Great Kills	3645	40.55427	-74.15153	404
+killucan	0	Killucan	1329	53.51439	-7.14194	314
+killucan rathwire	1	Killucan	1329	53.51439	-7.14194	314
+killumney	0	Killumney	1328	51.87243	-8.64781	306
+killwangen	0	Killwangen	542	47.43223	8.35097	325
+killybegs	0	Killybegs	1327	54.63333	-8.45	310
+killyleagh	0	Killyleagh	1040	54.40135	-5.648	342
+kilma	1	Kil’mez’	2789	56.94459	51.06363	378
+kilmacanoge	0	Kilmacanoge	1329	53.16722	-6.13361	302
+kilmacanogue	1	Kilmacanoge	1329	53.16722	-6.13361	302
+kilmacolm	0	Kilmacolm	1039	55.8947	-4.62643	360
+kilmailock	1	Kilmallock	1328	52.4	-8.57722	323
+kilmallock	0	Kilmallock	1328	52.4	-8.57722	323
+kilmanagh	0	Kilmanagh	3644	43.75613	-83.3569	347
+kilmanagkh	1	Kilmanagh	3644	43.75613	-83.3569	347
+kilmarnock	0	Kilmarnock	1039	55.61171	-4.49581	467
+	0	Kilmarnock	3619	37.71041	-76.37967	316
+kilmarnock scotland	1	Kilmarnock	1039	55.61171	-4.49581	467
+kilmarnock virginia	1	Kilmarnock	3619	37.71041	-76.37967	316
+kilmarnok	1	Kilmarnock	1039	55.61171	-4.49581	467
+	1	Kilmarnock	3619	37.71041	-76.37967	316
+kilmarnokas	1	Kilmarnock	1039	55.61171	-4.49581	467
+kilmaurs	0	Kilmaurs	1039	55.63801	-4.5273	345
+kilmes	1	Quilmes	114	-34.72065	-58.25454	542
+kilmesas	1	Quilmes	114	-34.72065	-58.25454	542
+kilmez	0	Kil’mez’	2789	56.94459	51.06363	378
+kilmia	0	Kilmia	3803	12.18576	52.23332	331
+kilmija	1	Kilmia	3803	12.18576	52.23332	331
+kilmington	0	Kilmington	1038	51.12694	-2.32694	100
+kilmore	0	Kilmore	156	-37.29577	144.95252	390
+kiln	0	Kiln	3635	30.40908	-89.43505	335
+kilo	0	Kilo	989	60.21746	24.78151	372
+	1	Kiel	756	54.32133	10.13489	540
+	1	Culoz	1020	45.84886	5.78537	346
+kiloloran	0	Kiloloran	2557	14.63571	121.60617	340
+kiloloron	1	Kiloloran	2557	14.63571	121.60617	340
+kilolorum	1	Kiloloran	2557	14.63571	121.60617	340
+kilometre	2	Septième Kilomètre	2340	-22.23135	166.48082	330
+	2	Sixième Kilomètre	2340	-22.24626	166.47204	317
+	2	Quatrième Kilomètre	2340	-22.24616	166.46159	306
+kilometro 10	2	La Isla (Kilómetro 10)	2271	20.60806	-97.50139	306
+kilometro 101	1	Conscripto Bernardi	117	-31.04686	-59.08404	317
+kilometro 12	1	Nuevo Progreso	2271	20.61664	-97.50657	339
+kilometro 17	1	Atenas de San Cristóbal	1232	15.68333	-87.31667	325
+	1	Miguel Hidalgo	2271	20.55286	-97.50207	305
+kilometro 20	2	Nueve de Julio Kilómetro 20	116	-26.41472	-54.49586	337
+kilometro 25	1	Manlio Fabio Altamirano	2271	20.74787	-97.32142	307	Cazones de Herrera
+kilometro 267	1	Marull	128	-30.99391	-62.82537	325
+kilometro 30	0	Kilómetro 30	2270	16.99778	-99.78	380
+kilometro 325	1	Pampa de los Guanacos	130	-26.23002	-61.83774	364
+kilometro 40	0	Kilómetro 40	2270	17.04944	-99.77056	304
+kilometro 45	1	Escárcega	2284	18.60891	-90.74544	447
+kilometro 99	1	Kilómetro Noventa y Nueve	2290	28.1272	-105.5801	304
+kilometro cincuenta y siete	1	Ciudad Coahuila	2293	32.19351	-114.99959	388
+	2	Ciudad Coahuila (Kilómetro Cincuenta y Siete)	2293	32.19556	-115.0025	375
+kilometro cuarenta y tres	1	Ciudad Guadalupe Victoria	2293	32.28885	-115.1031	423
+kilometro diecisiete	1	Miguel Hidalgo	2271	20.55286	-97.50207	305
+kilometro doce	1	Nuevo Progreso	2271	20.61664	-97.50657	339
+kilometro noventa i nueve	1	Kilómetro Noventa y Nueve	2290	28.1272	-105.5801	304
+kilometro noventa y dos	2	Colonia Nicolás Bravo (Kilómetro Noventa y Dos)	2290	28.09222	-105.52778	325
+kilometro noventa y nueve	0	Kilómetro Noventa y Nueve	2290	28.1272	-105.5801	304
+kilometro noventinueve	1	Kilómetro Noventa y Nueve	2290	28.1272	-105.5801	304
+kilometro treinta y nueve	1	Estación Pescaderos	2293	32.31088	-115.13819	303
+kilometro veinticinco	1	Manlio Fabio Altamirano	2271	20.74787	-97.32142	307	Cazones de Herrera
+kilonia	1	Kiel	756	54.32133	10.13489	540
+kilorglin	1	Killorglin	1328	52.1	-9.78333	334
+kilorglinas	1	Killorglin	1328	52.1	-9.78333	334
+kilosa	0	Kilosa	3577	-6.83333	36.98333	496
+kilossa	1	Kilosa	3577	-6.83333	36.98333	496
+kilota	1	Quillota	586	-32.88341	-71.24882	483
+kiloua masoko	1	Kilwa Masoko	3584	-8.9251	39.5131	433
+kiloልkilubedi	1	Kloulklubed	2702	7.04192	134.25561	285
+kilpatrick	1	Old Kilpatrick	1039	55.92241	-4.45567	369
+kilpedder	0	Kilpedder	1329	53.10917	-6.10667	311
+kilpennathur	1	Pennāthur	1363	12.24681	79.22592	414
+kilpin	0	Kilpin	1038	53.7328	-0.83397	100
+kilpuduppakkam	0	Kīlpuduppākkam	1363	12.67981	79.5452	384
+kilpueh	1	Quilpué	586	-33.04752	-71.44249	511
+kilquade	0	Kilquade	1329	53.09743	-6.08411	417
+kilrash	1	Kilrush	1328	52.64011	-9.48509	344
+kilrea	0	Kilrea	1040	54.95091	-6.55695	321
+kilrush	0	Kilrush	1328	52.64011	-9.48509	344
+kilsby	0	Kilsby	1038	52.33375	-1.17505	308
+kilshtet	1	Kilstett	1018	48.676	7.85471	331
+	1	Küllstedt	744	51.27582	10.2804	320
+kilsitas	1	Kilsyth	1039	55.97596	-4.05916	399
+kilskhajm	1	Külsheim	748	49.66942	9.52361	377
+kilstet	1	Kilstett	1018	48.676	7.85471	331
+kilstett	0	Kilstett	1018	48.676	7.85471	331
+kilsyth	0	Kilsyth	1039	55.97596	-4.05916	399
+	0	Kilsyth	156	-37.8	145.31667	377
+kilsyth south	0	Kilsyth South	156	-37.82033	145.31599	317
+kiltama	1	Kiltamagh	1330	53.85	-9	303
+kiltamagh	0	Kiltamagh	1330	53.85	-9	303
+kiltamagkh	1	Kiltamagh	1330	53.85	-9	303
+kiltan	0	Kiltan	1395	11.48577	73.00384	360
+kilten	1	Nadlak	3600	48.73221	31.13046	313
+kiltimagh	1	Kiltamagh	1330	53.85	-9	303
+kiluinning	1	Kilwinning	1039	55.65333	-4.70666	421
+kilun	1	Kīlān	1418	35.5503	52.16813	346
+kiluዝ naፖka	1	Cluj-Napoca	2762	46.76667	23.6	546
+kilvaithinankuppam	1	Kīlvayattanānkuppam	1363	12.95549	78.98686	373
+kilvan	1	Ovabağ	3459	37.70849	39.98697	100
+kilvana	1	Kolvānaq	1420	38.1002	46.9894	387
+kilvangen	1	Killwangen	542	47.43223	8.35097	325
+kilvayattanankuppam	0	Kīlvayattanānkuppam	1363	12.95549	78.98686	373
+kilvelur	0	Kilvelur	1363	10.76721	79.74186	392
+kilvelure	1	Kilvelur	1363	10.76721	79.74186	392
+kilvinning	1	Kilwinning	1039	55.65333	-4.70666	421
+kilwa masoko	0	Kilwa Masoko	3584	-8.9251	39.5131	433
+kilwal	1	Bentiu	3245	9.25722	29.79833	388
+kilwinning	0	Kilwinning	1039	55.65333	-4.70666	421
+kilworth	0	Kilworth	1328	52.17639	-8.24417	303
+kilyazi	1	Gilazi	205	40.87392	49.34376	353
+kilyos	1	Kumköy	3503	41.24535	29.04006	359
+kim	0	Kim	1378	21.40081	72.92682	427
+	0	Kim	3392	40.20798	70.46882	321
+	1	Kimberley	3849	-28.73226	24.76232	515
+	2	Hồng Kim	3770	16.33523	107.23719	316
+kim bai	0	Kim Bài	3739	20.85265	105.76963	100
+kim chhiong chhi	1	Jinchang	613	38.50062	102.19379	536
+kim chiu chhi	1	Jinzhou	631	41.10778	121.14167	618	Jinzhou Shi
+kim fa su	1	Jinhua	629	29.10678	119.64421	617
+kim hoa	1	Jinhua	629	29.10678	119.64421	617
+kim hoa chhi	1	Jinhua	629	29.10678	119.64421	617
+kim lien	0	Kim Liên	3737	18.88333	105.31667	439
+kim loc	0	Kim Lộc	3738	18.49069	105.68313	355
+kim son	0	Kim Sơn	3737	19.60409	104.91903	100
+kim song truong	0	Kim Song Trường	3738	18.46343	105.68731	395
+kim tan	0	Kim Tân	3756	20.13053	105.67454	100
+kim xuong	1	Jinchang	613	38.50062	102.19379	536
+kima	1	Kemah	3618	29.54273	-95.02048	330
+kima kieza	0	Kima Kieza	100	-8.83411	13.29517	563
+kimaam	0	Kimaam	1325	-7.98507	138.84689	100
+kimakhi	1	Cimahi	1297	-6.87222	107.5425	576
+kimalapamba	1	Uvinza	3561	-5.10361	30.39111	439
+kimamba	0	Kimamba	3577	-6.78333	37.13333	405
+kimana	0	Kimana	1578	-2.79884	37.53708	401
+kimanait	1	Kimanuit	2552	7.76039	124.72497	356
+kimanuit	0	Kimanuit	2552	7.76039	124.72497	356
+kimausk	1	Kimovsk	2806	53.97312	38.53502	450
+kimaya	0	Kimaya	2552	8.56472	124.83972	360
+kimbal	1	Kimball	3651	41.23581	-103.663	338
+kimball	0	Kimball	3651	41.23581	-103.663	338
+	0	Kimball	3629	35.04786	-85.67191	315
+kimball city	1	Parker	3646	43.39748	-97.13645	300
+kimbango	1	Quimbango	99	-10.96384	17.57469	100
+kimbe	0	Kimbe	2544	-5.55085	150.13766	428
+kimbele	1	Quimbele	101	-6.52334	16.21625	100
+kimberley	0	Kimberley	3849	-28.73226	24.76232	515
+	0	Kimberley	1038	52.98333	-1.26667	405
+	0	Kimberley	467	49.67071	-115.9776	387
+kimberley i nottinghamshire	1	Kimberley	1038	52.98333	-1.26667	405
+kimberley reefs	1	Bindura	3863	-17.30192	31.33056	470
+kimberli	1	Kimberley	3849	-28.73226	24.76232	515
+	1	Kimberley	467	49.67071	-115.9776	387
+	1	Kimberly	3647	44.27221	-88.339	383
+	1	Kimberly	3661	42.5338	-114.36476	356
+	1	Kimberly	3617	33.77344	-86.81388	346
+kimberling city	0	Kimberling City	3634	36.6334	-93.41685	337
+kimberling siti	1	Kimberling City	3634	36.6334	-93.41685	337
+kimberlis	1	Kimberley	3849	-28.73226	24.76232	515
+kimberly	0	Kimberly	3647	44.27221	-88.339	383
+	0	Kimberly	3661	42.5338	-114.36476	356
+	0	Kimberly	3617	33.77344	-86.81388	346
+	1	Karumba	154	-17.48691	140.84262	311
+kimbila	0	Kimbila	2278	20.93403	-89.1247	356
+kimbimbi	0	Kimbimbi	1561	-0.62233	37.36482	383
+kimbirala	1	Kimbirila	574	9.70649	-7.60894	327
+kimbiri	0	Kimbiri	2511	-12.61935	-73.78814	364
+kimbirila	0	Kimbirila	574	9.70649	-7.60894	327
+kimble	1	Bradford	3629	36.07645	-88.81006	301
+kimbo	0	Kimbo	1105	10.4	-13.55	397
+kimboll	1	Kimball	3651	41.23581	-103.663	338
+kimbolton	0	Kimbolton	1038	52.29704	-0.38916	305	Cambridgeshire
+	0	Kimbolton	1038	52.25	-2.7	100	Herefordshire
+kimbre	1	Cambrai	1016	50.17596	3.23472	456
+kimbunyan	1	Kibungan	2560	16.695	120.6553	390
+kimburli	1	Kimberley	3849	-28.73226	24.76232	515
+	1	Kimberly	3661	42.5338	-114.36476	356
+kimcchon	1	Gimcheon	1670	36.12176	128.11981	518
+kimchkhon	1	Gimcheon	1670	36.12176	128.11981	518
+kimchon si	1	Gimcheon	1670	36.12176	128.11981	518
+kimen	1	Qishan	617	29.84431	117.71937	474
+kimende	0	Kimende	1567	-0.98294	36.63091	364
+kimenhsien	1	Qishan	617	29.84431	117.71937	474
+kimersbruk	1	Kümmersbruck	747	49.41917	11.88833	402
+kimgaui asau	1	Aschau im Chiemgau	747	47.77689	12.32297	373
+kimhae	0	Kimhae	1678	35.23417	128.88111	573
+kimi	1	Kými	1127	38.63477	24.10287	383
+	1	Bankim	607	6.08303	11.4905	376
+kimichis	1	Quimichis	2295	22.36075	-105.53883	353
+kimicu	1	Kimitsu	1544	35.35043	139.87029	492
+kimili	1	Quimilí	130	-27.64615	-62.41655	404
+kimilili	0	Kimilili	1559	0.78775	34.71562	475
+kimilli	1	Çiçektepe	3457	38.28639	30.54222	310
+kimiltei	1	Kimil’tey	2844	54.1337	101.9811	327
+kimiltej	1	Kimil’tey	2844	54.1337	101.9811	327
+kimiltey	0	Kimil’tey	2844	54.1337	101.9811	327
+kimina	1	Kýmina	1132	40.61354	22.69278	351
+kiming	1	Chieming	747	47.89258	12.54012	365
+kiminini	0	Kiminini	1600	0.89284	34.92468	422
+kiminki	1	Kiiminki	981	65.13139	25.79744	408
+kimino	1	Nishino	1508	34.16889	135.35297	392
+kimisset	1	Khemisset	1903	33.82404	-6.06627	516
+kimito	0	Kimito	987	60.16047	22.729	352
+kimitsu	0	Kimitsu	1544	35.35043	139.87029	492
+kimitu chhi	1	Kimitsu	1544	35.35043	139.87029	492
+kimje	0	Kimje	1675	35.80167	126.88889	465
+kimkang	1	Jinjiang	618	19.73782	110.00928	484
+kimkheh	1	Kimhae	1678	35.23417	128.88111	573
+kimle	0	Kimle	1287	47.81726	17.36642	337
+kimling	1	Kimle	1287	47.81726	17.36642	337
+kimmeria	0	Kimméria	1134	41.14788	24.93869	354
+kimmu	1	Kin	1512	26.45222	127.91778	405
+kimobetsu	0	Kimobetsu	1551	42.79028	140.935	336
+kimokawa	0	Kimokawa	1510	34.87969	135.36698	447
+kimolas	1	Kímolos	1128	36.79368	24.57577	293
+kimolo	1	Kímolos	1128	36.79368	24.57577	293
+kimolos	0	Kímolos	1128	36.79368	24.57577	293
+kimongo	0	Kimongo	534	-4.475	12.9425	363
+kimotsuki	1	Maeda	1522	31.33186	130.93723	415
+kimoukro	0	Kimoukro	573	6.51274	-5.30009	359
+kimovsk	0	Kimovsk	2806	53.97312	38.53502	450
+kimowsk	1	Kimovsk	2806	53.97312	38.53502	450
+kimpanana	1	Kinmparana	2095	12.84217	-4.9245	378
+kimpany	1	Câmpani	2765	46.51415	22.52186	301
+kimparala	1	Kinmparana	2095	12.84217	-4.9245	378
+kimparana	1	Kinmparana	2095	12.84217	-4.9245	378
+kimpartas	1	Kybartai	1810	54.63858	22.76316	375
+kimpcho	1	Gimpo-si	1676	37.62361	126.71417	531
+kimpdo	1	Quibdó	647	5.69188	-76.65835	511
+kimpen	1	Câmpeni	2741	46.36667	23.05	390
+kimpeni	1	Câmpeni	2741	46.36667	23.05	390
+kimpese	0	Kimpese	501	-5.5615	14.43159	490
+kimpesse	1	Kimpese	501	-5.5615	14.43159	490
+kimpija turzij	1	Câmpia Turzii	2762	46.55	23.88333	442
+kimpija turzis	1	Câmpia Turzii	2762	46.55	23.88333	442
+kimpina	1	Câmpina	2772	45.12619	25.73496	462
+kimpinen	0	Kimpinen	988	61.06318	28.19997	310
+kimpolung	1	Câmpulung Moldovenesc	2734	47.53333	25.56667	430
+kimpong pranak	1	Tbeng Meanchey	1631	13.80731	104.98046	439
+kimpton	0	Kimpton	1038	51.85089	-0.2998	316
+kimpulung	1	Câmpulung	2761	45.26667	25.05	100
+kimpulung moldawski	1	Câmpulung Moldovenesc	2734	47.53333	25.56667	430
+kimpulung moldovanesk	1	Câmpulung Moldovenesc	2734	47.53333	25.56667	430
+kimpulung moldovenesk	1	Câmpulung Moldovenesc	2734	47.53333	25.56667	430
+kimpulung moldoveneskas	1	Câmpulung Moldovenesc	2734	47.53333	25.56667	430
+kimpulung muschel	1	Câmpulung	2761	45.26667	25.05	100
+kimpulungas	1	Câmpulung	2761	45.26667	25.05	100
+kimrai	1	Kimry	2777	56.87456	37.35957	472
+kimri	1	Kimry	2777	56.87456	37.35957	472
+kimro	1	Kimry	2777	56.87456	37.35957	472
+kimry	0	Kimry	2777	56.87456	37.35957	472
+kimsantin llaqta	1	Trinidad	354	-14.83223	-64.90335	493
+kimstad	0	Kimstad	2940	58.54967	15.96296	317
+kimu	1	Kin	1512	26.45222	127.91778	405
+kimzeei bernau	1	Bernau am Chiemsee	747	47.81167	12.37566	382
+kimzeei prin	1	Prien am Chiemsee	747	47.85602	12.34623	404
+kin	0	Kin	1512	26.45222	127.91778	405
+	1	Kingston	1493	17.99702	-76.79358	627
+	1	Jinzhou	631	39.1	121.71667	533	Dalian Shi
+	1	Keene	3652	42.93369	-72.27814	437
+	1	Keene	3618	32.39681	-97.3239	379
+kin cho	1	Kin	1512	26.45222	127.91778	405
+kin dootlizhi	1	Towaoc	3659	37.20444	-108.72954	304
+kin gyi	2	San Kin Gyi	2102	17.05589	95.86647	320
+kin hon	1	Qui Nhon	3755	13.77648	109.22367	572
+kin klekai ni	1	Santo Domingo Pueblo	3657	35.51476	-106.36586	339
+kin kora	0	Kin Kora	154	-23.87705	151.24722	310
+kin lani	1	Durango	3659	37.27528	-107.88007	426
+kin libai	1	Atwater	3656	37.34772	-120.60908	447
+kin lichii	1	Columbia	3656	38.03631	-120.40131	336
+kin noodooz	1	Bernalillo	3657	35.30004	-106.55114	395
+kin taw	0	Kin Taw	2105	26.03124	95.82293	315
+kina	1	Kinna	2935	57.50728	12.69463	418
+kinaam	1	Kimaam	1325	-7.98507	138.84689	100
+kinabad	1	Kīānābād	1441	29.54473	52.46473	370
+kinabalu	1	Kota Kinabalu	2306	5.9749	116.0724	570
+kinabatangan	0	Kinabatangan	2306	5.58602	117.85083	401
+kinabhangan	0	Kinabhangan	2561	8.96917	125.3575	342
+kinabhangon	1	Kinabhangan	2561	8.96917	125.3575	342
+kinabjangan	1	Kinabhangan	2561	8.96917	125.3575	342
+kinablangan	0	Kinablangan	2556	7.6928	126.54912	374
+kinagaringan	1	Quinagaringan	2547	11.1222	122.5875	334
+kinaj	1	Kenai	3662	60.55444	-151.25833	388
+kinak	0	Kīnak	1435	31.61608	50.78603	310
+kinakin	0	Kinakin	2560	16.90796	121.09974	301
+kinalaglagan	0	Kinalaglagan	2557	14.00149	121.09772	338
+kinalaglagon	1	Kinalaglagan	2557	14.00149	121.09772	338
+kinalansan	0	Kinalansan	2559	13.7036	123.5531	333
+kinali	0	Kınalı	3503	40.90713	29.05499	331
+	1	Kokkinóchoma	1134	40.9269	24.30805	317
+kinaliada	1	Kınalı	3503	40.90713	29.05499	331
+kinamayan	0	Kinamayan	2556	7.49944	125.67361	363
+kinana	0	Kināna	2916	14.0361	33.1712	442
+kinanah	1	Kināna	2916	14.0361	33.1712	442
+kinancha	1	Kihancha	1584	-1.19347	34.61967	435
+kinangan	0	Kinangan	2556	6.30139	125.585	366
+kinango	0	Kinango	1565	-4.13723	39.31528	391
+kinangop	2	South Kinangop	1573	-0.7264	36.65258	360
+kinarehsar	1	Kenār Sar-e Bozorg	1421	37.30913	49.79136	314
+kinarut	0	Kinarut	2306	5.8231	116.0466	420
+kinarut station	1	Kinarut	2306	5.8231	116.0466	420
+kinatakutan	0	Kinatakutan	2557	13.955	122.4678	343
+kinathukadavu	1	Kinattukkadavu	1363	10.82248	77.01962	394
+kinattukkadavu	0	Kinattukkadavu	1363	10.82248	77.01962	394
+kinberg	1	Gaming	143	47.929	15.08818	328
+kinbirila	1	Kimbirila	574	9.70649	-7.60894	327
+kincaid	0	Kincaid	3633	39.58866	-89.41454	316
+kincardine	0	Kincardine	469	44.18339	-81.63307	383
+	0	Kincardine	1039	56.06945	-3.71964	345
+kincasa	1	Kinshasa	505	-4.32758	15.31357	750
+kincel	1	Künzell	746	50.5442	9.71792	421
+kincelsau	1	Künzelsau	748	49.2818	9.68352	418
+kinchasa	1	Kinshasa	505	-4.32758	15.31357	750
+kinchassa	1	Kinshasa	505	-4.32758	15.31357	750
+kinchenwei	1	Jinxiang	629	27.43265	120.60625	493
+kinchil	0	Kinchil	2278	20.91354	-89.95018	380
+kinchou	1	Jinzhou	631	41.10778	121.14167	618	Jinzhou Shi
+kinchow	1	Jinzhou	631	39.1	121.71667	533	Dalian Shi
+kinckhajm	1	Kintzheim	1018	48.2548	7.39491	320
+kincora	0	Kincora	468	51.15943	-114.1337	355
+kincses	1	Kincsesbánya	1280	47.26444	18.2779	318
+kincsesbanya	0	Kincsesbánya	1280	47.26444	18.2779	318
+kindamba	0	Kindamba	532	-3.7275	14.52111	394
+kindanba	1	Kindamba	532	-3.7275	14.52111	394
+kindberg	0	Kindberg	145	47.505	15.451	374
+kindeje	1	Quindeje	102	-7.15648	13.63689	100
+kindelbrik	1	Kindelbrück	744	51.26171	11.08999	330
+kindelbrjuk	1	Kindelbrück	744	51.26171	11.08999	330
+kindelbruck	0	Kindelbrück	744	51.26171	11.08999	330
+kindelbrueck	0	Kindelbrück	744	51.26171	11.08999	330
+kindemba	1	Kindamba	532	-3.7275	14.52111	394
+kindenheim	0	Kindenheim	749	49.61111	8.16417	302
+kinder	0	Kinder	3625	30.48548	-92.8507	339
+	1	Granite City	3633	38.70144	-90.14872	446
+kinderbeuern	0	Kinderbeuern	749	50.00935	7.02355	305
+kinderhook	0	Kinderhook	3645	42.39536	-73.6979	308
+kinderhook station	1	Niverville	3645	42.44092	-73.66095	322
+kinderi	0	Kinderi	2811	55.8611	49.24265	294
+kinderkhuk	1	Kinderhook	3645	42.39536	-73.6979	308
+kindersley	0	Kindersley	473	51.46681	-109.16818	363
+kindhausen	1	Kindhausen / Kindhausen (Dorf)	543	47.40644	8.68296	275
+kindhausen dorf	1	Kindhausen / Kindhausen (Dorf)	543	47.40644	8.68296	275
+kindhausen kindhausen dorf	0	Kindhausen / Kindhausen (Dorf)	543	47.40644	8.68296	275
+kindi	0	Kindi	264	12.4386	-2.03279	422
+kindia	0	Kindia	1109	10.05692	-12.86576	521
+	1	Kindi	264	12.4386	-2.03279	422
+kindirip	0	Kindirip	3465	37.44706	41.21976	389
+kindla	1	Kindia	1109	10.05692	-12.86576	521
+kindo	1	Kindu	494	-2.94373	25.92237	537
+kindorf	1	Kühndorf	744	50.6086	10.4894	305
+kindrashivka	0	Kindrashivka	3598	49.76569	37.58311	293
+kindrashovka	1	Kindrashivka	3598	49.76569	37.58311	293
+kindrativskij	1	Kindrativskyi	3587	48.30282	38.05475	471
+kindrativskij rajon	1	Kindrativskyi	3587	48.30282	38.05475	471
+kindrativskyi	0	Kindrativskyi	3587	48.30282	38.05475	471
+kindrativskyi district	1	Kindrativskyi	3587	48.30282	38.05475	471
+kindrativskyi rayon	1	Kindrativskyi	3587	48.30282	38.05475	471
+kindratove	1	Kondratyevo	3586	45.63125	34.47387	291
+kindsbach	0	Kindsbach	749	49.41667	7.61667	340
+kindu	0	Kindu	494	-2.94373	25.92237	537
+	1	Kendu Bay	1577	-0.3618	34.65272	378
+kindu port empain	1	Kindu	494	-2.94373	25.92237	537
+kinechma	1	Kineshma	2815	57.43665	42.12766	497
+kinecpil	1	Kinetspil	3601	48.00426	30.78659	355
+kinegad	1	Kinnegad	1329	53.455	-7.103	343
+kinegadas	1	Kinnegad	1329	53.455	-7.103	343
+kineixma	1	Kineshma	2815	57.43665	42.12766	497
+kinel	0	Kinel’	2792	53.22658	50.62614	454
+kinel cherkassy	0	Kinel’-Cherkassy	2792	53.4669	51.4941	426
+kinel cherkasy	1	Kinel’-Cherkassy	2792	53.4669	51.4941	426
+kinelon	1	Kinnelon	3637	41.00176	-74.3671	402
+kinelskiy	2	Ust’-Kinel’skiy	2792	53.2682	50.57815	403
+kinerser	1	Kenār Sar-e Bozorg	1421	37.30913	49.79136	314
+kinesburg	1	Keenesburg	3659	40.10832	-104.51996	308
+kineschma	1	Kineshma	2815	57.43665	42.12766	497
+kineshima	1	Kineshma	2815	57.43665	42.12766	497
+kineshma	0	Kineshma	2815	57.43665	42.12766	497
+kineshme	1	Kineshma	2815	57.43665	42.12766	497
+kinesima	1	Kineshma	2815	57.43665	42.12766	497
+kinesjma	1	Kineshma	2815	57.43665	42.12766	497
+kinesma	1	Kineshma	2815	57.43665	42.12766	497
+kineszma	1	Kineshma	2815	57.43665	42.12766	497
+kineta	0	Kinéta	1130	37.96843	23.21351	322
+kineton	0	Kineton	1038	52.15645	-1.51148	331
+kinetspil	0	Kinetspil	3601	48.00426	30.78659	355
+kineussie	1	Kingussie	1039	57.07996	-4.05231	317
+kineyekaha	0	Kinéyèkaha	571	9.43605	-5.14094	307
+kinfowhsien	1	Qufu	622	35.59667	116.99111	493
+king	0	King	3636	36.28069	-80.35922	385
+	0	King	469	43.96514	-79.59011	384
+	0	King	3647	44.33748	-89.14178	325
+	2	Wu King	1210	22.37607	113.96537	412
+	2	Lower King	151	-34.95778	117.93833	295
+king abdullah city	0	King Abdullah City	2871	22.44633	39.12455	400
+king abdullah economic city	1	King Abdullah City	2871	22.44633	39.12455	400
+king amphoe akat amnuai	1	Akat Amnuai	3359	17.59639	103.9816	100
+king amphoe akat amnui	1	Si Songkhram	3378	17.62745	104.25069	100
+king amphoe ba hoi	1	Saba Yoi	3356	6.6175	100.95189	100
+king amphoe bacho	1	Bacho	3361	6.51678	101.651	100
+king amphoe bamnet narong	1	Bamnet Narong	3377	15.50189	101.68982	417
+king amphoe ban bueng	1	Ban Bueng	3384	13.31191	101.11271	437
+king amphoe ban chang	1	Ban Chang	3374	12.72497	101.05549	445
+king amphoe ban chuan	1	Bamnet Narong	3377	15.50189	101.68982	417
+king amphoe ban dan	1	Ban Dan	3351	15.10839	103.17551	100
+	1	Khong Chiam	3355	15.31856	105.49506	100
+king amphoe ban dan lan hoi	1	Ban Dan Lan Hoi	3332	17.00683	99.57497	376
+king amphoe ban dung	1	Ban Dung	3352	17.699	103.25957	429
+king amphoe ban fang	1	Ban Fang	3353	16.45331	102.63892	100
+king amphoe ban haet	1	Ban Haet	3353	16.19648	102.75959	100
+king amphoe ban hong	1	Ban Hong	3338	18.33086	98.81925	100
+king amphoe ban hua hin	1	Hua Hin	3318	12.57065	99.95876	510
+king amphoe ban kha	1	Ban Kha	3327	13.43047	99.40967	100
+king amphoe ban khok	1	Ban Khok	3375	18.02614	101.06772	100
+king amphoe ban khwao	1	Ban Khwao	3377	15.77772	101.9072	100
+king amphoe ban kruat	1	Ban Kruat	3351	14.42313	103.09974	100
+king amphoe ban luang	1	Ban Luang	3369	18.84969	100.43725	100
+king amphoe ban lueam	1	Ban Lueam	3347	15.60916	102.12928	100
+king amphoe ban mai chaiyaphot	1	Ban Mai Chaiyaphot	3351	15.57361	102.83331	100
+king amphoe ban muang	1	Ban Muang	3359	17.8508	103.56939	100
+king amphoe ban na doem	1	Ban Na Doem	3314	8.88361	99.31014	100
+king amphoe ban phachi	1	Phachi	3373	14.44968	100.72881	100
+king amphoe ban phaeng	1	Ban Phaeng	3378	17.96507	104.21534	100
+king amphoe ban phai	1	Ban Phai	3353	16.05997	102.73097	455
+king amphoe ban phon ngam	1	Buntharik	3355	14.75639	105.41147	100
+king amphoe ban phraek	1	Ban Phraek	3373	14.6463	100.57751	100
+king amphoe ban takhun	1	Ban Takhun	3314	8.90364	98.8845	100
+king amphoe ban thaen	1	Ban Thaen	3377	16.40506	102.34239	100
+king amphoe ban thi	1	Ban Thi	3338	18.63186	99.11661	100
+king amphoe bang kaeo	1	Bang Kaeo	3336	7.42947	100.17803	100
+king amphoe bang khan	1	Bang Khan	3316	8.02689	99.47372	100
+king amphoe bang kok yai	1	Bangkok Yai	3357	13.72319	100.476	486
+king amphoe bang krathum	1	Bang Krathum	3371	16.57831	100.30034	428
+king amphoe bang sai	1	Bang Sai	3373	14.33385	100.30279	100
+king amphoe bang sao thong	1	Bang Sao Thong	3360	13.59539	100.8305	100
+king amphoe bang saphan noi	1	Bang Saphan Noi	3318	11.07535	99.44152	100
+king amphoe barijabhum	1	Warichaphum	3359	17.29409	103.63816	420
+king amphoe benchalak	1	Siao	3348	14.79583	104.67017	100
+	1	Benchalak	3348	14.79583	104.67017	100
+king amphoe beung na rang	1	Bueng Na Rang	3349	16.1712	100.12531	370
+king amphoe bhonngam	1	Buntharik	3355	14.75639	105.41147	100
+king amphoe bo kluea	1	Bo Kluea	3369	19.15029	101.1556	100
+king amphoe bo thong	1	Bo Thong	3384	13.27886	101.44187	100
+king amphoe bua lai	1	Bua Lai	3347	15.66548	102.49881	100
+king amphoe buachet	1	Bua Chet	3379	14.52814	103.94567	100
+king amphoe bueng bun	1	Bueng Bun	3348	15.3303	104.04485	100
+king amphoe bueng khong long	1	Bueng Khong Long	3383	17.96129	104.04667	100
+king amphoe bueng samakkhi	1	Bueng Samakkhi	3315	16.18728	99.97525	100
+king amphoe bung bun	1	Bueng Bun	3348	15.3303	104.04485	100
+king amphoe bung khla	1	Bung Khla	3383	18.30232	103.97418	100
+king amphoe buntharik	1	Buntharik	3355	14.75639	105.41147	100
+king amphoe cha thing phra	1	Ranot	3356	7.77768	100.32134	430
+king amphoe cha uat	1	Cha-uat	3316	7.96773	99.99985	100
+king amphoe chae	1	Khon Buri	3347	14.52541	102.24591	427
+king amphoe chai buri	1	Chai Buri	3314	8.46222	99.07631	379
+king amphoe chai prakan	1	Chai Prakan	3322	19.73136	99.13997	100
+king amphoe chai wan	1	Chaiwan	3352	17.29447	103.23385	100
+king amphoe chaison	1	Khao Chaison	3336	7.46125	100.13372	100
+king amphoe chaiya	1	Tha Chang	3314	9.26418	99.19218	100
+king amphoe chakkarat	1	Chakkarat	3347	15.01353	102.41289	100
+king amphoe chamni	1	Chamni	3351	14.78629	102.82277	100
+king amphoe chana	1	Na Thawi	3356	6.74192	100.69139	100
+king amphoe chanae	1	Chanae	3361	6.09914	101.69353	100
+king amphoe chang klang	1	Chang Klang	3316	8.37094	99.56249	100
+king amphoe changhan	1	Changhan	3354	16.13873	103.60388	100
+king amphoe chanuman	1	Chanuman	3386	16.23356	105.0005	100
+king amphoe charoen sin	1	Charoen Sin	3359	17.57925	103.54033	100
+king amphoe chat trakan	1	Chat Trakan	3371	17.27606	100.60022	366
+king amphoe chathing phra	1	Sathing Phra	3356	7.47303	100.43908	100
+king amphoe chian yai	1	Chian Yai	3316	8.16936	100.14469	100
+king amphoe chiang khwan	1	Chiang Khwan	3354	16.16328	103.75359	100
+king amphoe chiang muan	1	Chiang Muan	3324	18.88969	100.30589	100
+king amphoe chiang mun	1	Chiang Muan	3324	18.88969	100.30589	100
+king amphoe chiang yun	1	Chiang Yuen	3346	16.41042	103.09767	100
+king amphoe cho airong	1	Cho-airong	3361	6.22553	101.81128	100
+king amphoe chom bueng	1	Chom Bueng	3327	13.62	99.59169	418
+king amphoe chom phra	1	Chom Phra	3379	15.11814	103.60743	100
+king amphoe chon daen	1	Chon Daen	3368	16.18953	100.85958	424
+king amphoe chuen chom	1	Chuen Chom	3346	16.55488	103.17661	100
+king amphoe chum phuang	1	Chum Phuang	3347	15.34861	102.74161	100
+king amphoe chum ta bong	1	Chum Ta Bong	3340	15.63194	99.55231	100
+king amphoe chumphon	1	Srinagarindra	3336	7.56991	99.94353	100
+king amphoe chumphon buri	1	Chumphon Buri	3379	15.34862	103.39217	100
+king amphoe dan chang	1	Dan Chang	3329	14.84183	99.69756	100
+king amphoe dan makham tia	1	Dan Makham Tia	3319	13.85339	99.41042	100
+king amphoe dhashang	1	Tha Chang	3314	9.26418	99.19218	100
+king amphoe doi lo	1	Doi Lo	3322	18.46098	98.77767	100
+king amphoe doi tao	1	Doi Tao	3322	17.95286	98.68458	100
+king amphoe dok kham tai	1	Dok Kham Tai	3324	19.16242	99.99342	438
+king amphoe don chan	1	Don Chan	3345	16.45711	103.69558	100
+king amphoe don chedi	1	Don Chedi	3329	14.63497	100.02097	100
+king amphoe don mot daeng	1	Don Mot Daeng	3355	15.37903	105.02786	100
+king amphoe don phut	1	Don Phut	3367	14.59135	100.62818	100
+king amphoe don sak	1	Don Sak	3314	9.31676	99.69184	409
+king amphoe don tan	1	Don Tan	3372	16.31697	104.92	100
+king amphoe don tum	1	Don Tum	3343	13.9609	100.07888	100
+king amphoe dong charoen	1	Dong Charoen	3349	16.02058	100.66286	100
+king amphoe dong luang	1	Dong Luang	3372	16.81589	104.538	100
+king amphoe erawan	1	Erawan	3350	17.30181	101.95382	418
+king amphoe fao rai	1	Fao Rai	3358	18.01791	103.30388	100
+king amphoe hang dong	1	Hang Dong	3322	18.68703	98.91939	425
+king amphoe hat samran	1	Hat Samran	3325	7.24034	99.57621	100
+king amphoe hua hin	1	Hua Hin	3318	12.57065	99.95876	510
+king amphoe hua sai	1	Hua Sai	3316	8.04408	100.30586	405
+king amphoe hua taphan	1	Hua Taphan	3386	15.6971	104.4916	100
+king amphoe huai khot	1	Huai Khot	3333	15.29095	99.61661	377
+king amphoe huai krachao	1	Huai Krachao	3319	14.3275	99.66767	100
+king amphoe huai mek	1	Huai Mek	3345	16.58975	103.23547	409
+king amphoe huai phueng	1	Huai Phueng	3345	16.65038	103.91005	100
+king amphoe huai rat	1	Huai Rat	3351	14.96039	103.18911	100
+king amphoe huai thalaeng	1	Huai Thalaeng	3347	14.99701	102.64746	100
+king amphoe huai thap than	1	Huai Thap Than	3348	15.05333	104.02754	100
+king amphoe kabang	1	Ka Bang	3365	6.41536	101.05456	100
+king amphoe kae dam	1	Kae Dam	3346	16.02397	103.38444	100
+king amphoe kaeng hang maeo	1	Kaeng Hang Maeo	3381	13.00721	101.90423	100
+king amphoe kaeng krachan	1	Kaeng Krachan	3323	12.90742	99.64795	100
+king amphoe kaeng sanam nang	1	Kaeng Sanam Nang	3347	15.74954	102.25484	100
+king amphoe kalabhoh	1	Kapho	3364	6.55968	101.53426	100
+king amphoe kao liao	1	Kao Liao	3340	15.85053	100.07914	370
+king amphoe kap choeng	1	Kap Choeng	3379	14.47486	103.59439	100
+king amphoe kapho	1	Kapho	3364	6.55968	101.53426	100
+king amphoe kapoe	1	Kapoe	3337	9.58522	98.59611	100
+king amphoe kaset sombun	1	Kaset Sombun	3377	16.28053	101.95422	423
+king amphoe khaen dong	1	Khaen Dong	3351	15.32476	103.13343	100
+king amphoe kham muang	1	Kham Muang	3345	16.92902	103.63518	100
+king amphoe kham sakae saeng	1	Kham Sakae Saeng	3347	15.33221	102.17278	404
+king amphoe kham ta kla	1	Kham Ta Kla	3359	17.85231	103.75657	100
+king amphoe kham thale so	1	Kham Thale So	3347	14.96083	101.94789	100
+king amphoe khamcha i	1	Khamcha-i	3372	16.57764	104.41956	100
+king amphoe khanu woralaksaburi	1	Khanu Woralaksaburi	3315	16.0617	99.86058	434
+king amphoe khao chakan	1	Khao Chakan	3370	13.65278	102.08763	100
+king amphoe khao chamao	1	Khao Chamao	3374	12.97586	101.68511	100
+king amphoe khao kaeo	1	Lan Saka	3316	8.37097	99.80564	100
+king amphoe khao khitchakut	1	Khao Khitchakut	3381	12.80481	102.11514	100
+king amphoe khao phanom	1	Khao Phanom	3320	8.26549	99.05124	100
+king amphoe khao wong	1	Khao Wong	3345	16.70008	104.09019	418
+king amphoe khara buri	1	Khura Buri	3334	9.19397	98.41514	100
+king amphoe khian sa	1	Khian Sa	3314	8.84295	99.19856	100
+king amphoe khlong hat	1	Khlong Hat	3370	13.45132	102.29924	100
+king amphoe khlong hoi khong	1	Khlong Hoi Khong	3356	6.89865	100.38885	100
+king amphoe khlong khuean	1	Khlong Khuean	3387	13.79021	101.16385	357
+king amphoe khlong lan	1	Khlong Lan	3315	16.20331	99.31997	100
+king amphoe khlong yai	1	Khlong Yai	3376	11.77653	102.88728	458
+king amphoe khok charoen	1	Khok Charoen	3344	15.37917	100.81735	100
+king amphoe khok pho chai	1	Khok Pho Chai	3353	16.08375	102.399	100
+king amphoe khok pip	1	Si Mahosot	3385	13.8878	101.40501	428
+king amphoe khok samrong	1	Khok Samrong	3344	15.06646	100.72192	100
+king amphoe khok si suphan	1	Khok Si Suphan	3359	17.04507	104.2756	100
+king amphoe khok sung	1	Khok Sung	3370	13.83851	102.62232	100
+king amphoe khon san	1	Khon San	3377	16.61286	101.91944	100
+king amphoe khong	1	Khong	3347	15.44393	102.32862	100
+king amphoe khong chai	1	Khong Chai	3345	16.26025	103.45828	100
+king amphoe khu mueang	1	Khu Mueang	3351	15.2716	103.00167	100
+king amphoe khuan don	1	Khuan Don	3335	6.78758	100.07778	100
+king amphoe khuan kalong	1	Khuan Kalong	3335	6.84538	100.07148	100
+king amphoe khuan niang	1	Khuan Niang	3356	7.19138	100.35355	100
+king amphoe khun han	1	Khun Han	3348	14.61739	104.42506	100
+king amphoe khun tan	1	Khun Tan	3326	19.83353	100.25858	100
+king amphoe khwao sinarin	1	Khwao Sinarin	3379	15.00244	103.59154	100

@@ -1,0 +1,1262 @@
+#9b12d0181f73
+chang pei cheng kuan	1	Zhangbei	627	41.16261	114.70514	100
+chang pei hsien	1	Zhangbei	627	41.16261	114.70514	100
+chang ping	1	Zhangping	626	25.29513	117.41464	100
+chang ping chen	1	Changping	637	40.21612	116.23471	497
+chang ping chu	1	Changping	637	40.21612	116.23471	497
+chang ping hsien	1	Changping	637	40.21612	116.23471	497
+	1	Zhangping	626	25.29513	117.41464	100
+chang ping hsien cheng	1	Zhangping	626	25.29513	117.41464	100
+chang pu	1	Sui’an	626	24.08698	117.60912	100
+chang pu chen	1	Changpu	623	26.57584	110.10785	100
+chang pu cheng	1	Sui’an	626	24.08698	117.60912	100
+chang pu hsien	1	Sui’an	626	24.08698	117.60912	100
+chang pu tzu	1	Changpu	623	26.57584	110.10785	100
+chang rai	1	Chiang Rai	3326	19.90858	99.8325	490
+chang saen	1	Chiang Saen	3326	20.27511	100.08689	403
+chang sha chang	1	Changsha	616	28.68778	105.98972	322
+chang sha chen	1	Changsha	634	22.38124	112.68492	584
+chang sha hsien	1	Changsha	623	28.19874	112.97087	649
+chang sha shih	1	Changsha	623	28.19874	112.97087	649
+chang shan	1	Dachang Shandao	631	39.27556	122.6	447
+chang tai	2	Ko Chang Tai	3376	12.00171	102.37267	337
+chang tai hsien	1	Wu’an	626	24.60387	117.74539	100
+chang tao	1	Nanchangshan	622	37.91522	120.73247	100	37.92° N 120.73° E
+chang te	1	Changde	623	29.03205	111.69844	616
+	1	Anyang	619	36.096	114.38278	606	36.10° N 114.38° E
+chang te cheng	1	Changde	623	29.03205	111.69844	616
+chang te hsien	1	Changde	623	29.03205	111.69844	616
+chang te shih	1	Changde	623	29.03205	111.69844	616
+chang tien	1	Zibo	622	36.79056	118.06333	667
+chang tien shih	1	Zibo	622	36.79056	118.06333	667
+chang tou ling	1	Changleng	635	28.7	115.81667	475
+chang tu	1	Qamdo	609	31.1304	97.17982	494
+chang tu chan	1	Changtu	631	42.77884	124.09545	485
+chang tu chen	1	Changtu	631	42.77884	124.09545	485
+chang tu hsien	1	Qamdo	609	31.1304	97.17982	494
+chang tu tsung	1	Qamdo	609	31.1304	97.17982	494
+chang tzu	1	Danzhu	620	36.1245	112.86101	100
+chang tzu chen	1	Danzhu	620	36.1245	112.86101	100
+chang tzu hsien	1	Danzhu	620	36.1245	112.86101	100
+chang tzu hsien cheng	1	Danzhu	620	36.1245	112.86101	100
+chang wan	1	Zhangwan	626	26.71139	119.59194	382
+chang wil	1	Zhaoren	621	35.20667	107.79139	100
+chang wu hsien	1	Zhaoren	621	35.20667	107.79139	100
+chang wu hsien cheng	1	Zhaoren	621	35.20667	107.79139	100
+chang yeh	1	Zhangye	613	38.93417	100.45167	571
+chang yeh hsien	1	Zhangye	613	38.93417	100.45167	571
+chang yeh shih	1	Zhangye	613	38.93417	100.45167	571
+chang yuan hsien	1	Changyuan	619	35.19988	114.67576	100
+changaeur	2	Damnak Chang’aeur	1636	10.53021	104.36881	100
+changaimina	0	Changaimina	876	-4.22216	-79.52404	100
+changainima	1	Changaimina	876	-4.22216	-79.52404	100
+changal li	1	Jangan	1681	35.31296	129.24244	100
+changam chon	0	Changam-ch’on	1664	40.60611	128.78194	532
+changan	0	Chang’an	639	43.02719	129.66855	416
+	0	Chang’an	624	30.83085	109.55812	408
+	0	Chang’an	621	34.15111	108.945	100
+	0	Chang’an	623	29.48128	113.44032	100
+	0	Chang’an	634	22.80648	113.80278	100
+	0	Chang’an	627	38.0533	114.52626	100
+	1	Rong’an	633	25.22052	109.40274	100
+	1	Jangan	1681	35.31296	129.24244	100
+changan qu	1	Chang’an	621	34.15111	108.945	100
+changan tujiazu xiang	1	Chang’an	624	30.83085	109.55812	408
+changan zhen	1	Chang’an	639	43.02719	129.66855	416
+	1	Chang’an	623	29.48128	113.44032	100
+	1	Chang’an	634	22.80648	113.80278	100
+changanacheri	0	Changanācheri	1379	9.44203	76.53604	471
+changanacherry	1	Changanācheri	1379	9.44203	76.53604	471
+changanasseri	1	Changanācheri	1379	9.44203	76.53604	471
+changanassery	1	Changanācheri	1379	9.44203	76.53604	471
+changar talai	0	Changar Talai	1368	31.45295	76.5231	338
+changata	0	Changata	2270	18.27306	-100.58528	349
+changaymina	1	Changaimina	876	-4.22216	-79.52404	100
+changba	0	Changba	624	29.33466	107.47496	418
+	0	Changba	613	33.42843	105.43458	410
+changba zhen	1	Changba	624	29.33466	107.47496	418
+	1	Changba	613	33.42843	105.43458	410
+changbai	0	Changbai	639	41.41772	128.19624	477
+changbang	1	Trảng Bàng	3750	11.02987	106.35751	521
+changcheng	0	Changcheng	622	36.09056	119.45167	480
+changchi	0	Changchi	614	32.16377	106.65814	326
+changchiakow	1	Zhangjiakou	627	40.78341	114.87139	584
+changchizhen	1	Changchi	614	32.16377	106.65814	326
+changchow	1	Changzhou	615	31.77359	119.95401	652
+	1	Zhangzhou	626	24.51333	117.65556	577
+changchowfu	1	Zhangzhou	626	24.51333	117.65556	577
+changchuan	0	Changchuan	613	34.71543	103.4297	400
+changchuan huizuxiang	1	Changchuan	613	34.71543	103.4297	400
+changchuen	1	Changchun	639	43.88	125.32278	676
+changchun	0	Changchun	639	43.88	125.32278	676
+changchun shi	1	Changchun	639	43.88	125.32278	676
+changdan	1	Ch’ŏngdan-ŭp	1659	37.97028	125.9375	515
+changdao	0	Changdao	613	34.20488	105.33651	438
+	1	Nanchangshan	622	37.91522	120.73247	100	37.92° N 120.73° E
+changdao xian	1	Nanchangshan	622	37.91522	120.73247	100	37.92° N 120.73° E
+changde	0	Changde	623	29.03205	111.69844	616
+changde shi	1	Changde	623	29.03205	111.69844	616
+changdian	0	Changdian	615	34.77586	116.58339	470
+changdu	1	Qamdo	609	31.1304	97.17982	494
+changdzi	1	Changzhi	620	36.18389	113.10528	608	Changzhi Shi
+changdzou	1	Changzhou	615	31.77359	119.95401	652
+change	0	Changé	1021	47.98714	0.28275	374	Sarthe
+	0	Changé	1021	48.09924	-0.78966	372	Mayenne
+changeon	2	Livré-sur-Changeon	1022	48.21919	-1.34409	314
+changfengkai	1	Zhangfeng	610	24.19064	97.80191	473
+changge	0	Changge	619	34.22402	113.76953	100
+changgui	0	Changgui	624	31.49405	109.36666	368
+changgui xiang	1	Changgui	624	31.49405	109.36666	368
+changhai	1	Dachang Shandao	631	39.27556	122.6	447
+changhan	0	Changhan	3354	16.13873	103.60388	100
+changhing	1	Zhicheng	629	31.00751	119.90851	480
+changhing hsien	1	Zhicheng	629	31.00751	119.90851	480
+changhongjie	0	Changhongjie	630	39.13727	117.14748	100
+changhongjie jiedao	1	Changhongjie	630	39.13727	117.14748	100
+changhsien	1	Cangzhou	627	38.31124	116.85334	572
+changhua	0	Changhua	3551	24.0692	120.5512	536
+	1	Chang-hua	3551	24.07327	120.56276	536
+	1	Mengjin	619	34.82646	112.43643	100
+changhung	1	Jangheung	1674	34.68164	126.90694	454
+changi	1	Changi Village	2955	1.39037	103.98674	327
+	1	Somapah	2950	1.34167	103.96361	297
+changi village	0	Changi Village	2955	1.39037	103.98674	327
+changinola	1	Changuinola	2491	9.43	-82.52	426
+changis	1	Changis-sur-Marne	1024	48.95816	3.02191	302
+changis sur marne	0	Changis-sur-Marne	1024	48.95816	3.02191	302
+changji	0	Changji	611	44.00782	87.30461	530
+changji shi	1	Changji	611	44.00782	87.30461	530
+changjiang	1	Shilu	618	19.25984	109.04884	100
+changjiang lizu zizhi xian	1	Shilu	618	19.25984	109.04884	100
+changjianglu jiedao	0	Changjianglu Jiedao	622	35.966	120.17317	100
+changju	1	Sangju	1670	36.41528	128.16056	501
+changjung	1	Jungpyong	1673	36.78472	127.58194	457
+changkat jering	1	Kampung Cangkat Jering	2301	4.78333	100.71667	384
+changkat jong	1	Cangkat Jong	2301	3.9851	101.1237	441
+changkat keruing	1	Kampung Cangkat Keruing	2301	4.3775	100.6891	307
+changkat kruing	1	Kampung Cangkat Keruing	2301	4.3775	100.6891	307
+changkhua	1	Changhua	3551	24.0692	120.5512	536
+changki	1	Changji	611	44.00782	87.30461	530
+changkiakow	1	Zhangjiakou	627	40.78341	114.87139	584
+changku	1	Xindou	614	31.39648	100.67847	100
+changlang	0	Changlang	1365	27.13177	95.73486	380
+changle	0	Changle	622	36.70583	118.8275	541
+	0	Changle	633	21.83333	109.41667	480
+changleng	0	Changleng	635	28.7	115.81667	475
+changli	0	Changli	627	39.70647	119.1603	481
+changling	0	Changling	639	44.27295	123.97559	475
+	0	Changling	624	30.76835	108.48439	454
+changlingpi	0	Changlingpi	634	22.60068	114.00705	389
+changlo fu	1	Wufeng	625	30.2	110.69081	100
+changlok	1	Huacheng	634	24.06703	115.61309	501
+changlong	0	Changlong	624	30.30618	107.41296	422
+changlong xiang	1	Changlong	624	30.30618	107.41296	422
+changloon	0	Changloon	2299	6.43422	100.43133	428
+changlun	1	Changloon	2299	6.43422	100.43133	428
+changning	0	Changning	628	31.21739	121.42105	584
+	0	Changning	614	28.57773	104.92087	491
+	0	Changning	620	35.97983	110.82211	100
+	0	Changning	635	24.95491	115.64463	100
+	1	Youdian	610	24.82894	99.59232	100
+	1	Yiyang	623	26.38893	112.37925	100
+changning zhen	1	Changning	620	35.97983	110.82211	100
+	1	Changning	635	24.95491	115.64463	100
+changninghsien	1	Changning	635	24.95491	115.64463	100
+changnyeong	0	Changnyeong	1678	35.54145	128.49506	487
+changnyong	1	Changnyeong	1678	35.54145	128.49506	487
+chango	1	Xindou	614	31.39648	100.67847	100
+changpai fu	1	Changbai	639	41.41772	128.19624	477
+changpaishan	1	Changbai	639	41.41772	128.19624	477
+changpeh	1	Zhangbei	627	41.16261	114.70514	100
+changping	0	Changping	637	40.21612	116.23471	497
+	0	Changping	624	30.44274	108.24841	393
+changping qu	1	Chengbei	637	40.22303	116.24584	100
+changping xiang	1	Changping	624	30.44274	108.24841	393
+changpu	0	Changpu	623	26.57584	110.10785	100
+changputze	1	Changpu	623	26.57584	110.10785	100
+changpuzhen	1	Changpu	623	26.57584	110.10785	100
+changpyeong	0	Changpyeong	1674	35.23904	127.01792	100
+changpyong	1	Changpyeong	1674	35.23904	127.01792	100
+	1	Jangpyeong	1677	36.3414	126.893	100
+changpyong ni	1	Changpyeong	1674	35.23904	127.01792	100
+changqiao	0	Changqiao	626	26.82139	118.84361	350
+changqing	0	Changqing	622	36.5575	116.72722	492
+changra	0	Changra	3247	0.34985	6.68657	309
+	1	Çankırı	3515	40.59995	33.6153	496
+changrachhari	1	Khagrachhari	248	23.10787	91.97007	470
+changri	1	Çankırı	3515	40.59995	33.6153	496
+changsari	0	Chāngsāri	1386	26.26433	91.6839	373
+changsha	0	Changsha	623	28.19874	112.97087	649
+	0	Changsha	634	22.38124	112.68492	584
+	0	Changsha	624	30.99997	108.30463	467
+	0	Changsha	616	28.68778	105.98972	322
+changsha city	1	Changsha	623	28.19874	112.97087	649
+changsha jiedao	1	Changsha	634	22.38124	112.68492	584
+changsha shەھyr	1	Changsha	623	28.19874	112.97087	649
+changsha wan	1	Cheung Sha Wan	1202	22.33447	114.1558	418
+changsha xian	1	Xingsha	623	28.23972	113.08778	100
+changsha zhen	1	Changsha	624	30.99997	108.30463	467
+	1	Changsha	616	28.68778	105.98972	322
+changsheng	0	Changsheng	624	29.35484	108.32368	389
+changsheng zhen	1	Changsheng	624	29.35484	108.32368	389
+changshohein	1	Fengcheng	624	29.82587	107.06019	524
+changshou	1	Xinle	627	38.34898	114.68531	500
+changshou qu	1	Fengcheng	624	29.82587	107.06019	524
+changshouhu	0	Changshouhu	624	29.90536	107.23789	458
+changshouhu zhen	1	Changshouhu	624	29.90536	107.23789	458
+changshu	0	Changshu	615	31.64615	120.74221	622
+changshu shi	1	Yushan	615	31.67748	120.80134	100
+changshun	0	Changshun	636	41.89139	113.99222	100
+changshun zhen	1	Changshun	636	41.89139	113.99222	100
+changsin	1	Jinping	613	35.31435	107.02923	100
+changsja	1	Changsha	623	28.19874	112.97087	649
+changsong	1	Jangseong	1674	35.29778	126.78444	462
+changsu	0	Changsu	1675	35.64842	127.51523	442
+changsu ri	1	Changsu	1675	35.64842	127.51523	442
+changtai	1	Wu’an	626	24.60387	117.74539	100
+changtan	0	Changtan	624	30.73916	108.59976	425	30.74° N 108.60° E
+	0	Changtan	624	29.34659	108.22027	416	29.35° N 108.22° E
+changtan xiang	1	Changtan	624	29.34659	108.22027	416	29.35° N 108.22° E
+changtan zhen	1	Changtan	624	30.73916	108.59976	425	30.74° N 108.60° E
+changte fu	1	Anyang	619	36.096	114.38278	606	36.10° N 114.38° E
+changteh	1	Changde	623	29.03205	111.69844	616
+	1	Anyang	619	36.096	114.38278	606	36.10° N 114.38° E
+changteh hsien	1	Changde	623	29.03205	111.69844	616
+changten	1	Anyang	619	36.096	114.38278	606	36.10° N 114.38° E
+changtongya	1	Chantongia	1364	26.54588	94.6856	388
+changtsing	1	Changqing	622	36.5575	116.72722	492
+changtsjou	1	Changzhou	615	31.77359	119.95401	652
+changtu	0	Changtu	631	42.77884	124.09545	485
+changtu xian	1	Changtu	631	42.77884	124.09545	485
+changtun	0	Changtun	630	39.44333	117.07056	338
+changuillo	0	Changuillo	2512	-14.66417	-75.22333	241
+changuinola	0	Changuinola	2491	9.43	-82.52	426
+changuon	1	Changwon	1678	35.22806	128.68111	601
+changwat ang thong	1	Ang Thong	3366	14.58839	100.45283	414
+changwat buriram	1	Buri Ram	3351	14.99433	103.10392	445
+changwat chachoengsao	1	Chachoengsao	3387	13.6882	101.07156	470
+changwat chainat	1	Chai Nat	3341	15.18636	100.12353	419
+changwat chaiyaphum	1	Chaiyaphum	3377	15.81047	102.02881	477
+changwat chaiyaphun	1	Chaiyaphum	3377	15.81047	102.02881	477
+changwat chanthaburi	1	Chanthaburi	3381	12.60961	102.10447	500
+changwat chiang mai	1	Chiang Mai	3322	18.79038	98.98468	510
+changwat chiang rai	1	Chiang Rai	3326	19.90858	99.8325	490
+changwat chon buri	1	Chon Buri	3384	13.3622	100.98345	534
+changwat chumphon	1	Chumphon	3331	10.4957	99.17971	475
+changwat kalasin	1	Kalasin	3345	16.43281	103.50658	474
+changwat kamphaeng phet	1	Kamphaeng Phet	3315	16.48344	99.52153	477
+changwat kanchanaburi	1	Kanchanaburi	3319	14.00412	99.54832	480
+changwat khon kaen	1	Khon Kaen	3353	16.44671	102.833	506
+changwat khu khan	1	Si Sa Ket	3348	15.11481	104.32938	465
+changwat krabi	1	Krabi	3320	8.07257	98.91052	449
+changwat lampang	1	Lampang	3328	18.29232	99.49277	519
+changwat lamphun	1	Lamphun	3338	18.58054	99.00745	464
+changwat loei	1	Loei	3350	17.49052	101.72749	455
+changwat lop buri	1	Lop Buri	3344	14.79808	100.65397	476
+changwat mae hong son	1	Mae Hong Son	3321	19.30029	97.96852	396
+changwat maha sarakham	1	Maha Sarakham	3346	16.18483	103.30067	471
+changwat me hohng sohn	1	Mae Hong Son	3321	19.30029	97.96852	396
+changwat muang bheia burn	1	Phetchabun	3368	16.41904	101.16056	470
+changwat muang bhre	1	Phrae	3339	18.14589	100.14103	459
+changwat muang bichit	1	Phichit	3349	16.44184	100.34879	455
+changwat muang chainat	1	Chai Nat	3341	15.18636	100.12353	419
+changwat muang chiang rai	1	Chiang Rai	3326	19.90858	99.8325	490
+changwat muang hlom sak	1	Lom Sak	3368	16.77983	101.24225	424
+changwat muang jieng rai	1	Chiang Rai	3326	19.90858	99.8325	490
+changwat muang kalasin	1	Kalasin	3345	16.43281	103.50658	474
+changwat muang kam bheng bhej	1	Kamphaeng Phet	3315	16.48344	99.52153	477
+changwat muang khon kaen	1	Khon Kaen	3353	16.44671	102.833	506
+changwat muang lai	1	Loei	3350	17.49052	101.72749	455
+changwat muang lampang	1	Lampang	3328	18.29232	99.49277	519
+changwat muang lamphun	1	Lamphun	3338	18.58054	99.00745	464
+changwat muang loei	1	Loei	3350	17.49052	101.72749	455
+changwat muang lom sak	1	Lom Sak	3368	16.77983	101.24225	424
+changwat muang nagorn lambang	1	Lampang	3328	18.29232	99.49277	519
+changwat muang nakhon phanom	1	Nakhon Phanom	3378	17.41081	104.77856	454
+changwat muang nakhon sawan	1	Nakhon Sawan	3340	15.70472	100.13717	492
+changwat muang nan	1	Nan	3369	18.78378	100.77899	439
+changwat muang phetchabun	1	Phetchabun	3368	16.41904	101.16056	470
+changwat muang phichit	1	Phichit	3349	16.44184	100.34879	455
+changwat muang phrae	1	Phrae	3339	18.14589	100.14103	459
+changwat muang sakhon nakhon	1	Sakon Nakhon	3359	17.16116	104.14725	488
+changwat muang sawarngalok	1	Sawankhalok	3332	17.31597	99.83186	430
+changwat muang ubon	1	Ubon Ratchathani	3355	15.23844	104.84866	509
+changwat muang utaradith	1	Uttaradit	3375	17.62557	100.09421	477
+changwat muang uthai thani	1	Uthai Thani	3333	15.37939	100.0245	435
+changwat nakhon chai si	1	Nakhon Pathom	3343	13.8196	100.04427	507
+changwat nakhon nayok	1	Nakhon Nayok	3390	14.20463	101.21295	433
+changwat nakhon pathom	1	Nakhon Pathom	3343	13.8196	100.04427	507
+changwat nakhon phanom	1	Nakhon Phanom	3378	17.41081	104.77856	454
+changwat nakhon rarchasima	1	Nakhon Ratchasima	3347	14.97066	102.10196	510
+changwat nakhon rat sima	1	Nakhon Ratchasima	3347	14.97066	102.10196	510
+changwat nakhon sawan	1	Nakhon Sawan	3340	15.70472	100.13717	492
+changwat nakhon si thammarat	1	Nakhon Si Thammarat	3316	8.43333	99.96667	501
+changwat nan	1	Nan	3369	18.78378	100.77899	439
+changwat nana	1	Nan	3369	18.78378	100.77899	439
+changwat nang khai	1	Nong Khai	3358	17.87847	102.742	480
+changwat naradhiwas	1	Narathiwat	3361	6.42639	101.82308	468
+changwat narathiwat	1	Narathiwat	3361	6.42639	101.82308	468
+changwat nong bua lamphu	1	Nong Bua Lamphu	3362	17.20406	102.44068	454
+changwat nong khai	1	Nong Khai	3358	17.87847	102.742	480
+changwat pathum thani	1	Pathum Thani	3380	14.01346	100.53049	439
+changwat pattani	1	Pattani	3364	6.86814	101.25009	464
+changwat phangnga	1	Phang Nga	3334	8.45091	98.52985	399
+changwat phattalung	1	Phatthalung	3336	7.61786	100.07792	464
+changwat phatthalung	1	Phatthalung	3336	7.61786	100.07792	464
+changwat phayao	1	Phayao	3324	19.19203	99.87883	432
+changwat phet buri	1	Phetchaburi	3323	13.11189	99.94467	467
+changwat phetchabun	1	Phetchabun	3368	16.41904	101.16056	470
+changwat phichit	1	Phichit	3349	16.44184	100.34879	455
+changwat phitsanulok	1	Phitsanulok	3371	16.82481	100.25858	480
+changwat phra nakhon	1	Bangkok	3357	13.75398	100.50144	701
+changwat phra nakhon si ayutthaya	1	Phra Nakhon Si Ayutthaya	3373	14.35167	100.57739	471
+changwat phrae	1	Phrae	3339	18.14589	100.14103	459
+changwat phuket	1	Phuket	3317	7.89059	98.3981	490
+changwat prachin buri	1	Prachin Buri	3385	14.04992	101.36864	451
+changwat prachuap khiri khan	1	Prachuap Khiri Khan	3318	11.82098	99.7841	453
+changwat ranong	1	Ranong	3337	9.96583	98.63476	439
+changwat rat buri	1	Ratchaburi	3327	13.53671	99.81712	497
+changwat sakon nakhon	1	Sakon Nakhon	3359	17.16116	104.14725	488
+changwat samut sakhon	1	Samut Sakhon	3388	13.54753	100.27362	480
+changwat samut songkkhram	1	Samut Songkhram	3342	13.41456	100.00264	454
+changwat sara buri	1	Saraburi	3367	14.53333	100.91667	483
+changwat satun	1	Satun	3335	6.62314	100.06676	454
+changwat sawankhalok	1	Sawankhalok	3332	17.31597	99.83186	430
+changwat si sa ket	1	Si Sa Ket	3348	15.11481	104.32938	465
+changwat sing buri	1	Sing Buri	3382	14.88786	100.40464	430
+changwat songkhla	1	Songkhla	3356	7.19882	100.5951	479
+changwat sukhobhai	1	Sukhothai	3332	17.00778	99.823	457
+changwat sukhodhai	1	Sukhothai	3332	17.00778	99.823	457
+changwat sukhothai	1	Sukhothai	3332	17.00778	99.823	457
+changwat suphan buri	1	Suphan Buri	3329	14.47418	100.12218	473
+changwat surat	1	Surat Thani	3314	9.14011	99.33311	512
+changwat surat thani	1	Surat Thani	3314	9.14011	99.33311	512
+changwat surin	1	Surin	3379	14.88181	103.49364	467
+changwat tak	1	Tak	3330	16.86968	99.12898	438
+changwat thahanbok lop buri	1	Lop Buri	3344	14.79808	100.65397	476
+changwat thon buri	1	Thon Buri	3357	13.725	100.48511	508
+changwat trang	1	Trang	3325	7.55633	99.61141	482
+changwat trat	1	Trat	3376	12.24364	102.51514	433
+changwat ubon ratchathani	1	Ubon Ratchathani	3355	15.23844	104.84866	509
+changwat udaunthani	1	Udon Thani	3352	17.41567	102.78589	512
+changwat udon thani	1	Udon Thani	3352	17.41567	102.78589	512
+changwat uthai thani	1	Uthai Thani	3333	15.37939	100.0245	435
+changwat uttaradit	1	Uttaradit	3375	17.62557	100.09421	477
+changwat yala	1	Yala	3365	6.53995	101.28128	497
+changwat yasothon	1	Yasothon	3363	15.79408	104.1451	434
+changwon	0	Changwon	1678	35.22806	128.68111	601
+changwu	1	Zhaoren	621	35.20667	107.79139	100
+changwu xian	1	Zhaoren	621	35.20667	107.79139	100
+changxihe	1	Longxi	624	31.30223	109.63552	421	31.30° N 109.64° E
+changxin	0	Changxin	632	38.67472	106.32972	440
+changxing xian	1	Zhicheng	629	31.00751	119.90851	480
+changxingpu	1	Changxin	632	38.67472	106.32972	440
+changy	1	Changy-les-Bois	1019	47.85793	2.68543	316
+changy les bois	0	Changy-les-Bois	1019	47.85793	2.68543	316
+changyen	1	Zhangye	613	38.93417	100.45167	571
+changyi	0	Changyi	622	36.85361	119.39083	548
+	0	Changyi	639	43.87943	126.56852	100
+changyon	0	Changyŏn	1659	38.25083	125.09611	460
+changyon up	1	Changyŏn	1659	38.25083	125.09611	460
+changyuan	0	Changyuan	624	29.40499	105.58827	527
+	0	Changyuan	619	35.19988	114.67576	100
+changyuan county	0	Changyuan County	619	35.2125	114.735	100
+changyuan jiedao	1	Changyuan	624	29.40499	105.58827	527
+changzheng	0	Changzheng	628	31.23913	121.36779	536
+changzheng zhen	1	Changzheng	628	31.23913	121.36779	536
+changzhi	0	Changzhi	620	36.18389	113.10528	608	Changzhi Shi
+	0	Changzhi	620	35.20889	111.73861	584	Yuncheng Shi
+	1	Handian	620	36.04583	113.04417	100
+changzhi shi	1	Changzhi	620	36.18389	113.10528	608	Changzhi Shi
+changzhi xian	1	Handian	620	36.04583	113.04417	100
+changzhou	0	Changzhou	615	31.77359	119.95401	652
+	0	Changzhou	633	23.48492	111.27413	100
+chanh	2	Ấp Bình Chánh	3754	10.55329	105.25808	400
+	2	Lang Chánh	3756	20.15611	105.24223	100
+chanhassen	0	Chanhassen	3649	44.86219	-93.53079	440
+chanhe	0	Chanhe	613	33.53667	105.65666	369
+	0	Chanhe	619	34.69676	112.49716	100
+chani	1	Chany	2842	55.31193	76.76024	395
+	2	Kokkíni Cháni	1122	35.32827	25.2581	325
+chani tou kokkini	1	Kokkíni Cháni	1122	35.32827	25.2581	325
+chania	0	Chaniá	1122	35.51124	24.02921	473
+chaniers	0	Chaniers	1015	45.71822	-0.55772	354
+chanika	0	Chanika	3570	-5.41667	38.01667	449
+chanion	1	Chaniá	1122	35.51124	24.02921	473
+chanion tou kokkini	1	Kokkíni Cháni	1122	35.32827	25.2581	325
+chaniot	1	Chiniot	2564	31.72091	72.97836	550
+chanjaral	1	Chañaral	590	-26.34298	-70.61648	100
+chanje	1	Chanaje	1369	18.86131	72.95257	422
+chanjuan	1	Changyuan	624	29.40499	105.58827	527
+chanka	1	Geghanist	86	40.68467	44.02333	309
+chankaendi	1	Khankendi	169	39.8177	46.7528	332
+chankaja	1	Çankaya	3478	39.9179	32.86268	590
+chankandi	1	Khankendi	169	39.8177	46.7528	332
+chankenti	1	Khankendi	169	39.8177	46.7528	332
+chankhasen	1	Chanhassen	3649	44.86219	-93.53079	440
+chankhassehn	1	Chanhassen	3649	44.86219	-93.53079	440
+chanki	1	Changji	611	44.00782	87.30461	530
+chankiang	1	Zhanjiang	634	21.23391	110.38749	615
+chankiri	1	Çankırı	3515	40.59995	33.6153	496
+chankova	1	Cankova	3150	46.72028	16.02245	266
+chankuri	1	Çankırı	3515	40.59995	33.6153	496
+chankuzo	1	Cankuzo	311	-3.2186	30.5528	375
+chankyry	1	Çankırı	3515	40.59995	33.6153	496
+chankˌiri	1	Çankırı	3515	40.59995	33.6153	496
+chankˌyry	1	Çankırı	3515	40.59995	33.6153	496
+chanla	1	Tsil’na	2807	54.59533	48.1414	362
+chanle	1	Changle	622	36.70583	118.8275	541
+chanli	1	Changli	627	39.70647	119.1603	481
+channagiri	0	Channagiri	1370	14.02399	75.92577	433
+channahon	0	Channahon	3633	41.42948	-88.22867	410
+channakhon	1	Channahon	3633	41.42948	-88.22867	410
+channampo	1	Namp’o	1657	38.7375	125.40778	566
+channapatan	1	Channapatna	1370	12.65143	77.20672	486
+channapatna	0	Channapatna	1370	12.65143	77.20672	486
+channarayapatna	0	Channarāyapatna	1370	12.90642	76.38775	461
+channel	2	Broad Channel	3645	40.60316	-73.82041	309
+channel islands beach	0	Channel Islands Beach	3656	34.15806	-119.22316	349
+channel islands bich	1	Channel Islands Beach	3656	34.15806	-119.22316	349
+channel lake	0	Channel Lake	3633	42.47863	-88.13759	322
+channel land	0	Channel Land	1693	19.34365	-81.21762	410
+channel lejk	1	Channel Lake	3633	42.47863	-88.13759	322
+channel port aux basques	0	Channel-Port aux Basques	476	47.57286	-59.13808	355
+channelview	0	Channelview	3618	29.77606	-95.11465	458
+channelvju	1	Channelview	3618	29.77606	-95.11465	458
+channin	1	Changning	628	31.21739	121.42105	584
+channing	0	Channing	3618	35.68365	-102.3302	257
+channktsoou	1	Hangzhou	629	30.29365	120.16142	708
+channo	1	Hannō	1525	35.85194	139.31806	491
+channun	2	Mian Channun	2564	30.44067	72.35679	515
+chano bugeries	1	Chêne-Bougeries	558	46.19843	6.18642	402
+chanod	0	Chanod	1378	20.34673	72.92825	427
+chanok	1	Chana	3356	6.91542	100.74039	100
+chanona	2	Doctor Domingo Chanona	2274	16.34611	-93.41667	347
+chanonac	1	Chanonat	1020	45.69299	3.09351	318
+chanonat	0	Chanonat	1020	45.69299	3.09351	318
+chanoqqala	1	Çanakkale	3467	40.15552	26.41271	516
+chanos curson	0	Chanos-Curson	1020	45.06057	4.92381	301
+chanpatia	0	Chanpatia	1376	26.94442	84.5377	443
+chanpin	1	Changping	637	40.21612	116.23471	497
+chanpin hsien	1	Napo Chengxiangzhen	633	23.47944	105.79157	100
+chanpu	1	Changpu	623	26.57584	110.10785	100
+chanpuhs	1	Sui’an	626	24.08698	117.60912	100
+chanputun	1	Champotón	2284	19.34241	-90.72272	449
+chansha	1	Changsha	623	28.19874	112.97087	649
+	1	Changsha	634	22.38124	112.68492	584
+	1	Changsha	616	28.68778	105.98972	322
+chanshu	1	Changshu	615	31.64615	120.74221	622
+chanskaja	1	Khanskaya	2831	44.67702	39.9616	405
+chanstakhova	1	Częstochowa	2579	50.79646	19.12409	539
+chant dang	1	Baldeopur	1366	28.65573	79.85737	316
+chantaboun	1	Chanthaburi	3381	12.60961	102.10447	500
+chantabun	1	Chanthaburi	3381	12.60961	102.10447	500
+chantaburi	1	Chanthaburi	3381	12.60961	102.10447	500
+chantaco	0	Chantaco	876	-3.87879	-79.32894	100
+chantada	0	Chantada	962	42.60876	-7.77115	397
+chantal	0	Chantal	1259	18.20169	-73.88957	327
+chantaloba	1	Cantalupa	1467	44.94594	7.33032	332
+chantarpur	1	Chhatarpur	1377	24.9177	79.58871	515
+chante	2	El Chante	2288	19.71783	-104.20113	328
+chanteau	0	Chanteau	1019	47.96651	1.97129	311
+chanteheux	0	Chanteheux	1018	48.59722	6.52783	322
+chantelle	0	Chantelle	1020	46.23806	3.15318	303
+chanteloup	0	Chanteloup	1022	47.96585	-1.61489	312
+	1	Chanteloup-les-Vignes	1024	48.97614	2.03261	398
+chanteloup en brie	0	Chanteloup-en-Brie	1024	48.85478	2.73929	329
+chanteloup les vignes	0	Chanteloup-les-Vignes	1024	48.97614	2.03261	398
+chantenay	1	Chantenay-Saint-Imbert	1025	46.73333	3.18333	308
+chantenay saint imbert	0	Chantenay-Saint-Imbert	1025	46.73333	3.18333	308
+chantepie	0	Chantepie	1022	48.08818	-1.61691	388
+chantereine	2	Brou-sur-Chantereine	1024	48.88333	2.63333	367
+chantersfilnt	1	Huddersfield	1038	53.64904	-1.78416	517
+chanthaburi	0	Chanthaburi	3381	12.60961	102.10447	500
+chanti mansiisk	1	Khanty-Mansiysk	2841	61.00187	69.02728	501
+chantier	2	Aka-Chantier	578	5.67535	-3.32939	345
+chantilly	0	Chantilly	3619	38.89428	-77.4311	436
+	0	Chantilly	1016	49.19461	2.47124	405
+chantilly creek	1	Chantilly	3619	38.89428	-77.4311	436
+chantkhaburi	1	Chanthaburi	3381	12.60961	102.10447	500
+chantome	0	Chantôme	1019	46.41067	1.5559	314
+	2	Éguzon-Chantôme	1019	46.45	1.58333	314
+chantongia	0	Chantongia	1364	26.54588	94.6856	388
+chantonnay	0	Chantonnay	1021	46.68716	-1.05109	392
+chantorf	1	Hahndorf	152	-35.02863	138.80779	344
+chantraine	0	Chantraine	1018	48.17157	6.43538	350
+chantrea	0	Chantrea	1619	10.98431	106.12486	100
+chantson	1	Hudson	3627	41.24006	-81.44067	435
+chantszi	1	Changji	611	44.00782	87.30461	530
+chantszo	1	Danzhu	620	36.1245	112.86101	100
+chantu	1	Changtu	631	42.77884	124.09545	485
+chanty mansiejsk	1	Khanty-Mansiysk	2841	61.00187	69.02728	501
+chanty mansijsk	1	Khanty-Mansiysk	2841	61.00187	69.02728	501
+chanty mansijskas	1	Khanty-Mansiysk	2841	61.00187	69.02728	501
+chanty mansyjsk	1	Khanty-Mansiysk	2841	61.00187	69.02728	501
+chanu	0	Chanu	1023	48.72914	-0.67603	310
+	1	Zhaoren	621	35.20667	107.79139	100
+chanui	1	Changyi	622	36.85361	119.39083	548
+chanuman	0	Chanuman	3386	16.23356	105.0005	100
+chanute	0	Chanute	3623	37.67921	-95.4572	397
+chanvon	1	Changwon	1678	35.22806	128.68111	601
+chany	0	Chany	2842	55.31193	76.76024	395
+chanyi	1	Xiping	610	25.59784	103.79613	100
+chanyi hsien	1	Xiping	610	25.59784	103.79613	100
+chanyichow	1	Xiping	610	25.59784	103.79613	100
+chanyj	1	Chany	2842	55.31193	76.76024	395
+chanzarayapatna	1	Channarāyapatna	1370	12.90642	76.38775	461
+chanzhehn	1	Changzheng	628	31.23913	121.36779	536
+chanzhou khot	1	Changzhou	615	31.77359	119.95401	652
+chanzler chlini chaseren	2	Kloten / Freienberg (Chanzler-Chlini Chaseren)	543	47.46584	8.58145	290
+chao	0	Chao	2500	-8.54306	-78.67917	100
+	1	Chaohu	617	31.6	117.86667	514
+	1	Zhaozhou	627	37.75286	114.76913	100
+	2	Alter do Chão	363	-2.50361	-54.9525	383
+	2	Alter do Chão	2679	39.19741	-7.65893	342
+	2	Wang Chao	3330	16.67441	99.26903	100
+chao an	1	Nanzhao	626	23.7199	117.17103	100
+chao an hsien	1	Chaozhou	634	23.65396	116.62262	624
+	1	Nanzhao	626	23.7199	117.17103	100
+chao bom	0	Chão Bom	702	15.25554	-23.73948	369
+chao chen	1	Zhaozhen	614	30.8563	104.43606	100
+chao chi	1	Zhaozhou	638	45.70595	125.26606	506
+chao chia	1	Xinhua	610	26.88838	102.93324	100	Zhaotong Shi
+chao chia chuang	1	Zhaogezhuang	627	39.76538	118.41191	494
+chao chia tu	1	Zhaozhen	614	30.8563	104.43606	100
+chao chiao hsien	1	Xincheng	614	28.01512	102.84233	100
+chao ching	1	Zhaoqing	634	23.04893	112.46091	619
+chao ching chen	1	Zhaoqing	634	23.04893	112.46091	619
+chao chio	1	Xincheng	614	28.01512	102.84233	100
+chao chou	1	Chaozhou	634	23.65396	116.62262	624
+	1	Zhaoqing	634	23.04893	112.46091	619
+	1	Zhaozhou	638	45.70595	125.26606	506
+	1	Zhaoyuan	638	45.51971	125.07633	497
+	1	Fengyi	610	25.58399	100.31181	479
+	1	Chaozhou	3551	22.54987	120.54067	473
+	1	Zhaozhou	627	37.75286	114.76913	100
+chao chou chang	1	Chaozhou	3551	22.54987	120.54067	473
+chao chou chen	1	Chaozhou	634	23.65396	116.62262	624
+	1	Zhaozhou	638	45.70595	125.26606	506
+chao chou hsien	1	Zhaozhou	638	45.70595	125.26606	506
+chao chou shih	1	Chaozhou	634	23.65396	116.62262	624
+chao chow	1	Zhaozhou	638	45.70595	125.26606	506
+chao chueh	1	Xincheng	614	28.01512	102.84233	100
+chao de matias	0	Chão de Matias	706	16.7632	-22.94012	337
+chao hsien	1	Chaohu	617	31.6	117.86667	514
+	1	Zhaozhou	627	37.75286	114.76913	100
+chao hsien cheng kuan	1	Zhaozhou	627	37.75286	114.76913	100
+chao i	1	Yongji	620	34.86611	110.44028	566
+chao i chen	1	Yongji	620	34.86611	110.44028	566
+chao i tsun	1	Yongji	620	34.86611	110.44028	566
+chao king	1	Zhaoqing	634	23.04893	112.46091	619
+chao ko	1	Zhaoge	619	35.60795	114.19363	100
+chao ko chen	1	Zhaoge	619	35.60795	114.19363	100
+chao ko chuang	1	Zhaogezhuang	627	39.76538	118.41191	494
+	1	Zhaogezhuang	630	39.78444	117.19583	339
+chao kou	1	Yingjiang	610	24.71022	97.93671	491
+chao kuan	1	Shaoguan	634	24.8	113.58333	601
+chao su	1	Zhaosu	611	43.15295	81.11777	100
+chao su cheng	1	Zhaosu	611	43.15295	81.11777	100
+chao su hsien	1	Zhaosu	611	43.15295	81.11777	100
+chao tien	1	Chaotian	614	32.64462	105.88501	447
+chao tien i	1	Chaotian	614	32.64462	105.88501	447
+chao tien kuan	1	Chaotian	614	32.64462	105.88501	447
+chao tun	1	Zhaodun	615	34.3027	117.85699	488
+chao tung	1	Zhaotong	610	27.31667	103.71667	590
+	1	Zhaodong	638	46.05223	125.9552	519
+chao tung chen	1	Zhaodong	638	46.05223	125.9552	519
+chao tung hsien	1	Zhaotong	610	27.31667	103.71667	590
+chao yang chen	1	Chaoyang	631	41.57028	120.45861	561
+	1	Chaoyang	639	42.66223	126.0263	488	Tonghua Shi
+chao yang hsien	1	Chaoyang	631	41.57028	120.45861	561
+chao yang shen	1	Chaoyang	639	42.66223	126.0263	488	Tonghua Shi
+chao yang shih	1	Chaoyang	631	41.57028	120.45861	561
+chao yuan	1	Zhaoyuan	622	37.36497	120.40997	508
+	1	Zhaoyuan	638	45.51971	125.07633	497
+chao yuan chen	1	Zhaoyuan	638	45.51971	125.07633	497
+chao yuan hsien	1	Zhaoyuan	622	37.36497	120.40997	508
+	1	Zhaoyuan	638	45.51971	125.07633	497
+chaoan	1	Chaozhou	634	23.65396	116.62262	624
+chaochou	1	Chaozhou	3551	22.54987	120.54067	473
+chaochow	1	Chaozhou	634	23.65396	116.62262	624
+	1	Zhaoyuan	638	45.51971	125.07633	497
+	1	Fengyi	610	25.58399	100.31181	479
+	1	Zhaozhou	627	37.75286	114.76913	100
+chaochowfu	1	Chaozhou	634	23.65396	116.62262	624
+chaochzhou	1	Chaozhou	634	23.65396	116.62262	624
+chaodzou	1	Chaozhou	634	23.65396	116.62262	624
+chaoge	1	Zhaoge	619	35.60795	114.19363	100
+chaohu	0	Chaohu	617	31.6	117.86667	514
+chaojan	1	Chaoyang	631	41.57028	120.45861	561
+	1	Chaoyang	639	42.66223	126.0263	488	Tonghua Shi
+chaojhou	1	Chaozhou	3551	22.54987	120.54067	473
+chaokhu	1	Chaohu	617	31.6	117.86667	514
+chaokiatu	1	Zhaozhen	614	30.8563	104.43606	100
+chaokioh	1	Xincheng	614	28.01512	102.84233	100
+chaokochwang	1	Zhaogezhuang	627	39.76538	118.41191	494
+chaoshan	1	Shantou	634	23.35489	116.67876	658
+chaotian	0	Chaotian	614	32.64462	105.88501	447
+chaotianyi	1	Chaotian	614	32.64462	105.88501	447
+chaotsjou	1	Chaozhou	634	23.65396	116.62262	624
+chaouen	1	Chefchaouen	1894	35.16878	-5.2636	467
+chaoui	2	Dar Chaoui	1894	35.5377	-5.71742	315
+chaoukipountas	1	Haukipudas	981	65.17654	25.35233	424
+chaounta	1	Gouda	2408	52.01667	4.70833	486
+chaource	0	Chaource	1018	48.05915	4.13738	305
+chaowai	0	Chaowai	637	39.91812	116.43242	100
+chaowai jiedao	1	Chaowai	637	39.91812	116.43242	100
+chaoxian	1	Chaohu	617	31.6	117.86667	514
+chaoyang	0	Chaoyang	631	41.57028	120.45861	561
+	0	Chaoyang	639	42.66223	126.0263	488	Tonghua Shi
+	0	Chaoyang	624	31.4064	109.05122	413
+	0	Chaoyang	620	37.90801	113.15044	100
+	0	Chaoyang	639	43.83126	125.28342	100
+	1	Jiayin	638	48.88698	130.39413	100
+chaoyang qu	1	Chaowai	637	39.91812	116.43242	100
+chaoyang zhen	1	Chaoyang	620	37.90801	113.15044	100
+chaozhou	0	Chaozhou	634	23.65396	116.62262	624
+	0	Chaozhou	3551	22.54987	120.54067	473
+	1	Maoming	634	21.66625	110.91364	612
+chap	1	Kampong Chap	2308	6.05	102.35	345
+	2	Kut Chap	3352	17.4257	102.56692	439
+chap ian chhi	1	Shiyan	625	32.6475	110.77806	654
+chapa	0	Chapa	2294	19.37976	-101.66462	303
+	1	Sa Pa	3745	22.34023	103.84415	402
+	1	San José Chiapa	2272	19.24105	-97.76642	368
+chapa de mota	0	Chapa de Mota	2269	19.81356	-99.526	297
+chapab	0	Chapab	2278	20.45863	-89.45727	333
+chapachapa	2	La Isla de Chapachapa	2271	20.12186	-96.88208	301
+chapacoto	1	Magdalena	890	-1.66364	-79.06802	100
+chapada	0	Chapada	380	-28.05528	-53.06778	398
+	1	Chapada dos Guimarães	382	-15.46056	-55.74972	429
+	1	Jussara	369	-11.04404	-41.97102	421
+	1	Chapada do Norte	378	-17.09295	-42.54134	401
+	1	Cristalândia	361	-10.60028	-49.19306	381
+	1	Chapada da Natividade	361	-11.61258	-47.74987	350
+chapada da natividade	0	Chapada da Natividade	361	-11.61258	-47.74987	350
+chapada de areia	0	Chapada de Areia	361	-10.14198	-49.17954	320
+chapada do guimaraes	1	Chapada dos Guimarães	382	-15.46056	-55.74972	429
+chapada do norte	0	Chapada do Norte	378	-17.09295	-42.54134	401
+chapada dos guimaraes	0	Chapada dos Guimarães	382	-15.46056	-55.74972	429
+chapada gaucha	0	Chapada Gaúcha	378	-15.30556	-45.61833	409
+chapadao do ceu	0	Chapadão do Céu	381	-18.3897	-52.67254	411
+chapadao do lageado	0	Chapadão do Lageado	374	-27.59056	-49.55389	347
+chapadao do sul	0	Chapadão do Sul	375	-18.79417	-52.62278	449
+chapadinha	0	Chapadinha	362	-3.74167	-43.36028	490
+chapaehve	1	Slobozhanske	3598	49.36693	35.86944	345	49.37° N 35.87° E
+chapaehvka	1	Voskresenka	3593	47.46503	36.35868	355
+chapaeusk	1	Chapayevsk	2792	52.9771	49.7086	485
+chapaev	1	Chapayev	1705	50.18888	51.16978	378
+chapaeve	1	Slobozhanske	3598	49.36693	35.86944	345	49.37° N 35.87° E
+	1	Petrivka	3595	49.74256	34.98442	320
+chapaevka	1	Voskresenka	3593	47.46503	36.35868	355
+	1	Blahodatne	3594	49.55604	32.09772	352
+	1	Kalynove	3606	49.38036	30.44139	348
+	1	Vita-Lytovska	3611	50.32629	30.55079	336
+	1	Chapayevka	3586	45.28119	34.89428	297
+chapaevo	1	Slobozhanske	3598	49.36693	35.86944	345	49.37° N 35.87° E
+chapaevsk	1	Chapayevsk	2792	52.9771	49.7086	485
+chapai	1	Nawābganj	252	24.59025	88.27444	530
+chapai nawabganj	1	Nawābganj	252	24.59025	88.27444	530
+chapaievka	1	Voskresenka	3593	47.46503	36.35868	355
+	1	Blahodatne	3594	49.55604	32.09772	352
+	1	Kalynove	3606	49.38036	30.44139	348
+	1	Vita-Lytovska	3611	50.32629	30.55079	336
+chapainawabganj	1	Nawābganj	252	24.59025	88.27444	530
+chapais	0	Chapais	470	49.78344	-74.84919	326
+chapaitor	0	Chāpāitor	247	25.80929	88.49303	328
+chapajevsk	1	Chapayevsk	2792	52.9771	49.7086	485
+chapakhowa town	0	Chapakhowa Town	1386	27.91525	95.76641	401
+chapala	0	Chapala	2288	20.29246	-103.18963	433
+chapali bhadrakali	0	Chapali̇̄ Bhaḍrakāli̇̄	2439	27.7821	85.37426	403
+chapalilja	1	Chapalilla	2295	21.18775	-104.63806	312
+chapalilla	0	Chapalilla	2295	21.18775	-104.63806	312
+chapaljal grande	1	Chapallal Grande	2274	17.29631	-92.94519	305
+chapallal grande	0	Chapallal Grande	2274	17.29631	-92.94519	305
+chapanay	0	Chapanay	132	-32.98306	-68.46672	325
+chapancingo	1	Chiaucingo	2270	17.74123	-98.69671	313
+chapantongo	0	Chapantongo	2273	20.28544	-99.41226	327
+chapapote	1	Chapopote Núñez	2271	20.93223	-97.68405	343
+	1	Chapopote Chico	2271	21.13741	-98.24757	316
+chapar	0	Chāpar	1386	26.27266	90.44556	431
+chaparaco	0	Chaparaco	2294	19.96002	-102.26036	345
+chaparako	1	Chaparaco	2294	19.96002	-102.26036	345
+chapare	1	Tsapêraī	23	33.83003	69.9192	100
+chapareillan	0	Chapareillan	1020	45.46513	5.99171	337
+chaparra	1	Jesús Menéndez	695	21.16153	-76.4777	471
+chaparral	0	Chaparral	653	3.72412	-75.48386	430
+	0	Chaparral	3657	32.02376	-106.38566	417
+	0	Chaparral	468	50.88611	-114.03333	380
+	2	Paraje Trejo (El Chaparral)	2269	19.40556	-99.31222	303
+chaparro	2	El Chaparro	3711	9.15204	-65.01732	100
+chaparron	1	San Manuel Chaparrón	1155	14.51987	-89.76917	342
+chaparrosa	0	Chaparrosa	2289	23.08447	-102.27688	358
+chapayal	2	San José Chapayal	2274	17.30056	-92.89028	332
+chapayal grande	1	Chapallal Grande	2274	17.29631	-92.94519	305
+chapayev	0	Chapayev	1705	50.18888	51.16978	378
+	1	Atyrau	1704	47.1048	51.88427	546
+chapayeve	1	Slobozhanske	3598	49.36693	35.86944	345	49.37° N 35.87° E
+	1	Petrivka	3595	49.74256	34.98442	320
+chapayevka	0	Chapayevka	3586	45.28119	34.89428	297
+	1	Viitivka	3592	48.42257	29.54497	365
+	1	Voskresenka	3593	47.46503	36.35868	355
+	1	Kalynove	3606	49.38036	30.44139	348
+	1	Vita-Lytovska	3611	50.32629	30.55079	336
+chapayevo	1	Chapayev	1705	50.18888	51.16978	378
+	1	Slobozhanske	3598	49.36693	35.86944	345	49.37° N 35.87° E
+chapayevsk	0	Chapayevsk	2792	52.9771	49.7086	485
+chapchal	0	Chapchal	611	43.83555	81.14758	434
+chapdes	1	Chapdes-Beaufort	1020	45.89277	2.86362	301
+chapdes beaufort	0	Chapdes-Beaufort	1020	45.89277	2.86362	301
+chapeco	0	Chapecó	374	-27.09639	-52.61833	545
+	1	Águas de Chapecó	374	-27.07028	-52.98667	378
+chapel	2	Wesley Chapel	3621	28.23973	-82.32787	464
+	2	Mays Chapel	3626	39.43316	-76.64941	406
+	2	Wesley Chapel	3636	35.00709	-80.67451	392
+	2	Holmes Chapel	1038	53.2014	-2.35742	375
+	2	Fox Chapel	3639	40.5134	-79.87977	373
+	2	Briar Chapel	3636	35.82417	-79.11694	371
+	2	Heaton Chapel	1038	53.43015	-2.17538	322
+	2	Moulton Chapel	1038	52.74668	-0.08274	303
+chapel a	1	Chapel Allerton	1038	53.82901	-1.53834	426
+chapel allerton	0	Chapel Allerton	1038	53.82901	-1.53834	426
+chapel ar geuniou	1	La Chapelle-des-Marais	1021	47.44773	-2.24161	350
+chapel ar wern	1	La Chapelle-Launay	1021	47.37195	-1.9715	339
+chapel baz meur	1	La Chapelle-Basse-Mer	1021	47.27203	-1.3384	366
+chapel en le frith	0	Chapel en le Frith	1038	53.32407	-1.91291	382
+chapel erzh	1	La Chapelle-sur-Erdre	1021	47.29964	-1.55239	427
+chapel felgeriz	1	La Chapelle-des-Fougeretz	1022	48.17732	-1.7318	356
+chapel hill	0	Chapel Hill	3636	35.9132	-79.05584	478
+	0	Chapel Hill	154	-27.50264	152.95012	369
+	0	Chapel Hill	3629	35.62646	-86.69333	317
+chapel huelin	1	La Chapelle-Heulin	1021	47.1768	-1.3407	330
+chapel khill	1	Chapel Hill	3636	35.9132	-79.05584	478
+	1	Chapel Hill	3629	35.62646	-86.69333	317
+chapel saint leonards	0	Chapel Saint Leonards	1038	53.21667	0.31667	354
+chapel yent	1	La Chapelle-Janson	1022	48.34771	-1.10171	311
+chapelhall	0	Chapelhall	1039	55.84349	-3.94881	382
+chapelhill	1	Chapel Hill	3629	35.62646	-86.69333	317
+chapelizod	0	Chapelizod	1329	53.34846	-6.34301	372
+chapelle	2	Vieille Chapelle	1026	43.245	5.378	361
+	2	Henri-Chapelle	256	50.67688	5.93009	342
+	2	Flogny-la-Chapelle	1025	47.95	3.86667	307
+chapelle achard	2	La Chapelle-Achard	1021	46.58876	-1.64731	304
+chapelle au bois	1	Kapelle-op-den-Bos	255	51.0097	4.36303	395
+chapelle aubry	2	La Salle-et-Chapelle-Aubry	1021	47.25013	-0.97512	304
+chapelle basse mer	2	La Chapelle-Basse-Mer	1021	47.27203	-1.3384	366
+chapelle de guinchay	1	La Chapelle-de-Guinchay	1025	46.20841	4.76245	342
+chapelle de la tour	1	La Chapelle-de-la-Tour	1020	45.58484	5.4636	320
+chapelle des fougeretz	1	La Chapelle-des-Fougeretz	1022	48.17732	-1.7318	356
+chapelle des marais	1	La Chapelle-des-Marais	1021	47.44773	-2.24161	350
+chapelle du genet	2	La Chapelle-du-Genêt	1021	47.18203	-1.01857	307
+chapelle du noyer	2	La Chapelle-du-Noyer	1019	48.03191	1.30953	310
+chapelle du seigneur	1	Capilla del Señor	114	-34.29169	-59.10126	405
+chapelle en serval	1	La Chapelle-en-Serval	1016	49.12842	2.53405	342
+chapelle gauthier	2	La Chapelle-Gauthier	1024	48.54947	2.89776	314
+chapelle heulin	1	La Chapelle-Heulin	1021	47.1768	-1.3407	330
+chapelle janson	2	La Chapelle-Janson	1022	48.34771	-1.10171	311
+chapelle la reine	1	La Chapelle-la-Reine	1024	48.31813	2.57152	348
+chapelle launay	2	La Chapelle-Launay	1021	47.37195	-1.9715	339
+chapelle lez herlaimont	0	Chapelle-lez-Herlaimont	256	50.4713	4.28227	416
+chapelle reanville	2	La Chapelle-Réanville	1023	49.09752	1.38209	303
+chapelle saint aubin	2	La Chapelle-Saint-Aubin	1021	48.03556	0.15993	334
+chapelle saint florent	1	La Chapelle-Saint-Florent	1021	47.33393	-1.05631	306
+chapelle saint lambert	2	Lasne-Chapelle-Saint-Lambert	256	50.69298	4.50105	363
+chapelle saint laurent	1	La Chapelle-Saint-Laurent	1015	46.74612	-0.47665	325
+chapelle saint luc	1	La Chapelle-Saint-Luc	1018	48.31734	4.03988	417
+chapelle saint mesmin	1	La Chapelle-Saint-Mesmin	1019	47.88648	1.8345	398
+chapelle saint ulric	1	Sint-Ulriks-Kapelle	255	50.87899	4.21884	327
+chapelle saint ursin	2	La Chapelle-Saint-Ursin	1019	47.06248	2.32447	351
+chapelle sur crecy	2	La Chapelle-sur-Crécy	1024	48.85879	2.92597	363
+chapelle sur erdre	1	La Chapelle-sur-Erdre	1021	47.29964	-1.55239	427
+chapelle sur loire	2	La Chapelle-sur-Loire	1019	47.25063	0.21887	319
+chapelle thouarault	2	La Chapelle-Thouarault	1022	48.12409	-1.86609	333
+chapelles	2	Javron-les-Chapelles	1021	48.41797	-0.33742	317
+chapelpique	1	Chapeltique	3259	13.63333	-88.26667	350
+chapels cove lakeview	2	Harbour Main-Chapel's Cove-Lakeview	476	47.41659	-53.16478	303
+chapelska dacha	1	Askaniya-Nova	3610	46.45406	33.87128	343
+chapeltique	0	Chapeltique	3259	13.63333	-88.26667	350
+chapelton	0	Chapelton	1491	18.08333	-77.26667	366
+chapeltown	0	Chapeltown	1038	53.46506	-1.47217	436
+chapeo	1	Monte Alegre de Goiás	381	-13.2597	-46.88844	383
+	1	Barra do Chapéu	373	-24.47306	-49.02444	372
+	1	Jaquirana	380	-28.88472	-50.35778	357
+chapeshlu	0	Chāpeshlū	1427	37.35174	59.0767	338
+chapet	0	Chapet	1024	48.96667	1.93333	308
+chapeton	2	Cana Chapetón	784	19.60703	-71.25734	325
+chapeu	1	Monte Alegre de Goiás	381	-13.2597	-46.88844	383
+	1	Jaquirana	380	-28.88472	-50.35778	357
+	2	Morro do Chapéu	369	-11.54852	-41.15804	453
+	2	Barra do Chapéu	373	-24.47306	-49.02444	372
+	2	Tira Chapeu	698	14.91389	-23.52278	337
+chapeu do piaui	2	Morro do Chapéu do Piauí	367	-3.74272	-42.31139	100
+chapeu industrial	2	Tira Chapeu Industrial	698	14.91737	-23.52142	280
+chapimarca	0	Chapimarca	2510	-13.97484	-73.065	255
+chapin	0	Chapin	3628	34.16598	-81.34982	319
+chapineria	0	Chapinería	963	40.37891	-4.21009	327
+chapintown	1	Madison	3627	41.77116	-81.04982	350
+chapishlu	1	Chāpeshlū	1427	37.35174	59.0767	338
+chapitiro	2	Santa Ana Chapitiro	2294	19.52611	-101.6525	302
+chapitre	2	Le Chapitre	1026	43.30053	5.38433	355
+chapleau	0	Chapleau	469	47.84053	-83.4034	329
+chapletown	1	Chapeltown	1038	53.46506	-1.47217	436
+chapli	0	Chapli	3588	48.41714	35.15523	338
+	1	Askaniya-Nova	3610	46.45406	33.87128	343
+chaplin	2	Greenway-Chaplin	469	43.3842	-80.31139	385
+chaplina	1	Čapljina	234	43.12139	17.68444	390
+chapline	1	Chaplyne	3588	48.12827	36.23007	346
+chaplinek	1	Czaplinek	2585	53.55775	16.23333	384
+chaplinka	1	Chaplynka	3610	46.36454	33.54087	399
+chaplinkae	1	Chaplynka	3610	46.36454	33.54087	399
+chaplino	1	Chaplyne	3588	48.12827	36.23007	346
+chaplygin	0	Chaplygin	2818	53.244	39.965	413
+chaplyne	0	Chaplyne	3588	48.12827	36.23007	346
+chaplynka	0	Chaplynka	3610	46.36454	33.54087	399
+chapman	0	Chapman	3623	38.97222	-97.02251	314
+	0	Chapman	158	-35.35621	149.03742	311
+	1	New Castle	3659	39.57276	-107.53644	367
+chapman ferry	1	East Haddam	3641	41.45315	-72.4612	396
+chapmans creek	1	Chapman	3623	38.97222	-97.02251	314
+chapmanslade	0	Chapmanslade	1038	51.22917	-2.24889	281
+chapmanvill	1	Chapmanville	3640	37.97371	-82.01735	308
+chapmanville	0	Chapmanville	3640	37.97371	-82.01735	308
+chapmen	1	Chapman	3623	38.97222	-97.02251	314
+chaponnay	0	Chaponnay	1020	45.62762	4.93615	354
+chaponost	0	Chaponost	1020	45.7102	4.74221	392
+chapopote	1	Chapopote Núñez	2271	20.93223	-97.68405	343
+	1	Chapopote Chico	2271	21.13741	-98.24757	316
+chapopote chico	0	Chapopote Chico	2271	21.13741	-98.24757	316
+chapopote chiko	1	Chapopote Chico	2271	21.13741	-98.24757	316
+chapopote nunes	1	Chapopote Núñez	2271	20.93223	-97.68405	343
+chapopote nunez	0	Chapopote Núñez	2271	20.93223	-97.68405	343
+chapori	2	Gerimari Chapori	1386	26.42783	92.02511	404
+chapovichi	1	Chopovychi	3605	50.82969	28.95482	325
+chapovychy	1	Chopovychi	3605	50.82969	28.95482	325
+chappakva	1	Chappaqua	3645	41.15954	-73.76485	316
+chappaqua	0	Chappaqua	3645	41.15954	-73.76485	316
+chapparal	1	Chaparral	3657	32.02376	-106.38566	417
+chappell	0	Chappell	3651	41.09277	-102.47074	297
+chappes	0	Chappes	1020	45.86848	3.22068	315
+chapra	0	Chāpra	1376	25.78031	84.74709	531
+	0	Chapra	1386	24.87042	92.55788	405
+chapray	1	Tsapêraī	23	33.83003	69.9192	100
+chapser	1	Changshun	636	41.89139	113.99222	100
+chapsyr	1	Changshun	636	41.89139	113.99222	100
+chaptalac	1	Chaptelat	1015	45.91011	1.2585	318
+chaptelat	0	Chaptelat	1015	45.91011	1.2585	318
+chaptes	2	Saint-Chaptes	1027	43.97165	4.27838	311
+chapteuil	2	Saint-Julien-Chapteuil	1020	45.03486	4.0611	328
+chapuco	1	Chapulco	2272	18.62586	-97.40474	373
+chapuhuacanito	1	Chapulhuacanito	2268	21.20911	-98.67016	354
+chapulco	0	Chapulco	2272	18.62586	-97.40474	373
+chapulhuacan	0	Chapulhuacán	2273	21.15567	-98.90368	362
+chapulhuacanito	0	Chapulhuacanito	2268	21.20911	-98.67016	354
+chapulko	1	Chapulco	2272	18.62586	-97.40474	373
+chapultenango	0	Chapultenango	2274	17.34015	-93.12981	350
+chapultepec	0	Chapultepec	2269	19.20119	-99.56167	378
+	2	Lomas de Chapultepec	2270	16.71499	-99.60963	334
+	2	Héroes de Chapultepec	2274	16.0692	-92.28621	307
+	2	Loma Chapultepec	2275	18.11972	-96.83917	302
+chapultepec rodeo de san antonio	2	Héroes de Chapultepec (Rodeo de San Antonio)	2294	20.31111	-101.5025	322
+chapultepek	1	Chapultepec	2269	19.20119	-99.56167	378
+chapuluakan	1	Chapulhuacán	2273	21.15567	-98.90368	362
+chapuluakanito	1	Chapulhuacanito	2268	21.20911	-98.67016	354
+chapus	2	Bourcefranc-le-Chapus	1015	45.85	-1.15	352
+chapvonga	1	Siavonga	3855	-16.53818	28.70876	443
+chaqabal	1	Chaqābol	1432	33.28175	47.50979	100
+chaqabol	0	Chaqābol	1432	33.28175	47.50979	100
+chaqiliq	1	Ruoqiang	611	39.0197	88.16629	399
+chaqlla	1	Chaglla	2497	-9.84361	-75.90306	100
+chaqqa	1	Shaqqā	3267	32.89773	36.69653	371
+chaquena	2	Misión Chaqueña	134	-23.26094	-63.74038	315
+char	1	Chara	2850	56.90328	118.25899	330
+	2	Ou Char	1632	13.10691	103.18723	415
+	2	Nawāb Char	249	23.71461	90.36684	407
+	2	Telkheh Chār	1439	29.28351	56.64366	348
+	2	Bara Pātār Char	254	22.9498	90.39094	301
+char bagh	1	Chahār Bāgh	18	37.00108	65.22392	100
+char bhadrasan	0	Char Bhadrāsan	249	23.30916	90.22698	454
+char burj	1	Chahār Burj	17	34.24475	62.19165	408
+char darah	1	Dowr-e Rabāţ	44	36.69132	68.79093	100
+char darreh	1	Dowr-e Rabāţ	44	36.69132	68.79093	100
+char doani	2	Taluker Char Doani	253	22.14002	89.94137	439
+char fasson	2	Uttar Char Fasson	253	22.22647	90.71275	468
+char lakkhipur	0	Char Lakkhipur	254	22.9007	90.37919	385
+char lakshmi	1	Uttar Char Lakshmi	254	21.94714	90.55137	316
+char lakshmipur	1	Uttar Char Lakshmi	254	21.94714	90.55137	316
+char laksmi	1	Uttar Char Lakshmi	254	21.94714	90.55137	316
+char lalmohan	1	Lālmohan	254	22.33774	90.73708	463
+char lalmohun	1	Lālmohan	254	22.33774	90.73708	463
+char para	0	Char Para	253	23.76591	89.10634	317
+chara	0	Chara	2850	56.90328	118.25899	330
+	1	Charo	2294	19.74772	-101.0461	372
+	2	Novaya Chara	2850	56.79675	118.26948	364
+charabali	1	Kharabali	2808	47.40769	47.25391	426
+charabalinskoje	1	Kharabali	2808	47.40769	47.25391	426
+characato	0	Characato	2505	-16.46874	-71.48411	100
+charadai	0	Charadai	121	-27.65503	-59.86291	341
+charadaj	1	Charadai	121	-27.65503	-59.86291	341
+charaday	1	Charadai	121	-27.65503	-59.86291	341
+charagua	0	Charagua	347	-19.79028	-63.19775	348
+charagua chhi	1	Charagua	347	-19.79028	-63.19775	348
+charaj	1	Charay	2291	26.02092	-108.83141	349
+charak	1	Bandar-e Chārak	1443	26.73049	54.27483	361
+	2	Sang-e Chārak	19	35.84972	66.43694	419
+charaki	2	Violí Charáki	1122	35.35864	24.43857	345
+charala	0	Charalá	645	6.28581	-73.14722	100
+charaljave	1	Charallave	3728	10.24247	-66.85723	511
+charallave	0	Charallave	3728	10.24247	-66.85723	511
+charam	0	Charām	1442	30.75561	50.74522	418
+charama	0	Charāma	1382	20.49318	81.36747	399
+charamaddi	0	Charāmaddi	254	22.642	90.42598	426
+charan	1	Harran	3486	36.86	39.03139	414
+charanchi	0	Charanchi	2358	12.67155	7.72929	100
+charannli	1	Sharān	3273	36.62336	36.93659	100
+charantonnay	0	Charantonnay	1020	45.53705	5.11005	328
+charantsavan	1	Charentsavan	88	40.40289	44.64447	434
+charapaco	1	Charapan	2294	19.65041	-102.25169	360
+charapan	0	Charapan	2294	19.65041	-102.25169	360
+charapavec	1	Cherepovets	2790	59.13333	37.9	550
+charapendo	0	Charapendo	2294	19.26465	-102.06597	305
+charapoto	0	Charapotó	884	-0.83744	-80.48782	100
+charar	1	Harar	976	9.31387	42.11815	520
+charar i sharief	1	Tsrār Sharīf	1362	33.86319	74.76524	406
+charar i sharif	1	Tsrār Sharīf	1362	33.86319	74.76524	406
+charar sharif	1	Tsrār Sharīf	1362	33.86319	74.76524	406
+charare	1	Harare	3868	-17.82772	31.05337	649
+charat	0	Charat	2500	-7.83333	-78.45	230
+charata	0	Charata	121	-27.21787	-61.18738	444
+charatas	1	Charata	121	-27.21787	-61.18738	444
+charavines	0	Charavines	1020	45.42891	5.51492	319
+charavines les bains	1	Charavines	1020	45.42891	5.51492	319
+charawa	1	Charagua	347	-19.79028	-63.19775	348
+charay	0	Charay	2291	26.02092	-108.83141	349
+charbak	1	Chorbogh	3392	39.42621	67.76025	380
+charbin	1	Harbin	638	45.75	126.65	700
+charbinas	1	Harbin	638	45.75	126.65	700
+charbish	1	Chahār Borj	1422	37.1254	45.9782	397
+charboneiras las novas	1	Charbonnières-les-Varennes	1020	45.90786	2.99976	313
+charbonnieres	1	Charbonnières-les-Bains	1020	45.78053	4.74637	366
+	1	Charbonnières-les-Varennes	1020	45.90786	2.99976	313
+charbonnieres les bains	0	Charbonnières-les-Bains	1020	45.78053	4.74637	366
+charbonnieres les varennes	0	Charbonnières-les-Varennes	1020	45.90786	2.99976	313
+charburdzh	1	Chahār Burj	17	34.24475	62.19165	408
+charbuy	0	Charbuy	1025	47.82282	3.46617	320
+charbysh	1	Chahār Borj	1422	37.1254	45.9782	397
+charca	2	El Paraíso (La Charca)	2271	19.42889	-96.355	305
+charcana	0	Charcana	2505	-15.24056	-73.07111	258
+charcas	0	Charcas	2268	23.12943	-101.11346	411
+	1	Doctor Mora	2286	21.14204	-100.3211	371
+	2	Las Charcas	781	18.45026	-70.61724	367
+	2	Villa Charcas	349	-20.72278	-64.88478	100
+charch khill	1	Church Hill	3629	36.52232	-82.71349	383
+	1	Church Hill	3639	40.68201	-77.59861	321
+charch point	1	Church Point	3625	30.40298	-92.21513	366
+charch rok	1	Church Rock	3657	35.53391	-108.5998	306
+charcha	2	Shivpur Charcha	1382	23.32888	82.52809	437
+charchan	1	Qiemo	611	38.13387	85.52992	428
+charchan bazar	1	Qiemo	611	38.13387	85.52992	428
+charchill	1	Churchill	3639	40.4384	-79.8431	348
+	1	Churchill	3627	41.162	-80.6648	333
+charchvill	1	Churchville	3639	40.194	-75.004	362
+	1	Churchville	3645	43.10423	-77.88445	331
+charco	1	El Charco	650	2.48075	-78.10972	446
+	1	Charco de Pantoja	2286	20.38965	-101.35367	325
+charco blanco	0	Charco Blanco	2289	23.86306	-103.6575	342
+	0	Charco Blanco	2283	20.43411	-100.47183	325
+charco de pantoja	0	Charco de Pantoja	2286	20.38965	-101.35367	325
+charco pantoja	1	Charco de Pantoja	2286	20.38965	-101.35367	325
+charcos	2	Los Charcos	2294	20.26559	-102.40766	315
+charcovia	1	Kharkiv	3598	49.98177	36.25475	615
+chard	0	Chard	1038	50.8727	-2.96597	416
+chardara	1	Shardara	1717	41.25832	67.96991	440
+chardeh	1	Dībāj	1426	36.42695	54.2237	375
+chardena	1	Chardonne	549	46.47676	6.8268	343
+chardin amerika	1	Jardín América	116	-27.04346	-55.22698	440
+chardon	0	Chardon	3627	41.61422	-81.14899	371
+chardon center	1	Chardon	3627	41.61422	-81.14899	371
+chardon centre	1	Chardon	3627	41.61422	-81.14899	371
+chardon village	1	Chardon	3627	41.61422	-81.14899	371
+chardonne	0	Chardonne	549	46.47676	6.8268	343
+chardonne vd	1	Chardonne	549	46.47676	6.8268	343
+chardonniere	0	Chardonnière	1259	18.27484	-74.16613	360
+chardonnieres	1	Chardonnière	1259	18.27484	-74.16613	360
+chardzha	1	Türkmenabat	3418	39.07328	63.57861	536
+chardzhev	1	Türkmenabat	3418	39.07328	63.57861	536
+	1	Çärjew	3418	39.09159	63.49338	326
+chardzhou	1	Türkmenabat	3418	39.07328	63.57861	536
+chardzhui	1	Türkmenabat	3418	39.07328	63.57861	536
+chardzhuy	1	Türkmenabat	3418	39.07328	63.57861	536
+charef	0	Charef	857	34.62098	2.79503	444
+charehncavan	1	Charentsavan	88	40.40289	44.64447	434
+charek	1	Qarek	611	38.37222	76.99028	448
+charekar	1	Charikar	34	35.01361	69.17139	473
+charencavan	1	Charentsavan	88	40.40289	44.64447	434
+charensac	2	Brives-Charensac	1020	45.0478	3.92878	367
+charentay	0	Charentay	1020	46.08897	4.67921	305
+charente	2	Tonnay-Charente	1015	45.94395	-0.89193	386
+	2	Saint-Yrieix-sur-Charente	1015	45.67521	0.12706	384
+	2	Châteauneuf-sur-Charente	1015	45.59849	-0.05398	355
+	2	Bussac-sur-Charente	1015	45.78333	-0.63333	309
+charentilly	0	Charentilly	1019	47.46981	0.60903	302
+charenton	0	Charenton	3625	29.88159	-91.52511	328
+	1	Charenton-le-Pont	1024	48.82209	2.41217	449
+	1	Charenton-du-Cher	1019	46.73007	2.64438	305
+charenton du cher	0	Charenton-du-Cher	1019	46.73007	2.64438	305
+charenton le pont	0	Charenton-le-Pont	1024	48.82209	2.41217	449
+charenton republicain	1	Charenton-le-Pont	1024	48.82209	2.41217	449
+charenton saint maurice	1	Saint-Maurice	1024	48.82182	2.42716	416
+charenton sur cher	1	Charenton-du-Cher	1019	46.73007	2.64438	305
+charentonnay	1	Charantonnay	1020	45.53705	5.11005	328
+charentsavan	0	Charentsavan	88	40.40289	44.64447	434
+charentsawan	1	Charentsavan	88	40.40289	44.64447	434
+charet	1	Charef	857	34.62098	2.79503	444
+charfield	0	Charfield	1038	51.62722	-2.40667	338
+charge	0	Chargé	1019	47.4327	1.03037	301
+chargeada	1	Charqueada	373	-22.50972	-47.77806	419
+charhi	0	Charhi	1389	23.85384	85.44529	384
+charhoi	0	Charhoi	2567	33.30185	73.95484	388
+charhorod	1	Sharhorod	3592	48.73562	28.08459	385
+chariali	2	Biswanath Chariali	1386	26.72577	93.14659	428
+charibatia	0	Charibatia	1387	20.55887	85.93883	360
+charikar	0	Charikar	34	35.01361	69.17139	473
+charikor	1	Charikar	34	35.01361	69.17139	473
+charikot	0	Chari̇̄koṭ	2439	27.66824	86.0519	460
+charim	2	Mae Charim	3369	18.70614	101.0057	100
+charing	0	Charing	1038	51.21073	0.79466	327
+charingia gaon	0	Charingia Gaon	1386	26.73342	94.14595	371
+charipara	0	Charipara	1388	23.80914	91.24805	429
+charishskaya	1	Charyshskoye	2839	51.39845	83.56168	353
+charite sur loire	2	La Charité-sur-Loire	1025	47.18333	3.01667	374
+chariton	0	Chariton	3648	41.01389	-93.3066	363
+charitonovo	1	Kharitonovo	2822	61.40092	47.49779	315
+charjah	1	Sharjah	12	25.3342	55.41221	626
+charjew	1	Türkmenabat	3418	39.07328	63.57861	536
+charjou	1	Türkmenabat	3418	39.07328	63.57861	536
+charkari	1	Chakaray	38	34.34099	69.4377	100
+charkas	1	Charcas	2268	23.12943	-101.11346	411
+charkasy	1	Cherkasy	3594	49.44452	32.05738	543
+charkh	0	Charkh	47	33.79712	68.93749	100
+charkh falak	1	Bāghān	1440	28.21	51.88186	320
+charkhari	0	Charkhāri	1366	25.40304	79.74877	440
+charkhi dadri	0	Charkhi Dādri	1372	28.59166	76.27161	475
+charkhik	1	Ruoqiang	611	39.0197	88.16629	399
+charkhin	1	Charxin	3691	39.69413	66.827	414
+charkhlig	1	Ruoqiang	611	39.0197	88.16629	399
+charkhlik	1	Ruoqiang	611	39.0197	88.16629	399
+charkhliq	1	Ruoqiang	611	39.0197	88.16629	399
+charkhlok	1	Ruoqiang	611	39.0197	88.16629	399
+charkhlu	2	Qeshlāq-e Charkhlū	1429	35.80054	49.80102	314
+charkhlyk	1	Ruoqiang	611	39.0197	88.16629	399
+charki dadrai	1	Charkhi Dādri	1372	28.59166	76.27161	475
+charki dadri	1	Charkhi Dādri	1372	28.59166	76.27161	475
+charkiv	1	Kharkiv	3598	49.98177	36.25475	615
+charkiw	1	Kharkiv	3598	49.98177	36.25475	615
+charklig	1	Ruoqiang	611	39.0197	88.16629	399
+charklik	1	Ruoqiang	611	39.0197	88.16629	399
+charkliq	1	Ruoqiang	611	39.0197	88.16629	399
+charklyk	1	Ruoqiang	611	39.0197	88.16629	399
+charko blanko	1	Charco Blanco	2289	23.86306	-103.6575	342
+	1	Charco Blanco	2283	20.43411	-100.47183	325
+charko de pantokha	1	Charco de Pantoja	2286	20.38965	-101.35367	325
+charkov	1	Kharkiv	3598	49.98177	36.25475	615
+charkovas	1	Kharkiv	3598	49.98177	36.25475	615
+charkovista	1	Dodóni	1131	39.54336	20.77283	386
+charkow	1	Kharkiv	3598	49.98177	36.25475	615
+charlack	0	Charlack	3634	38.70255	-90.34345	314
+charlak	1	Charlack	3634	38.70255	-90.34345	314
+charlbury	0	Charlbury	1038	51.8727	-1.48247	345
+charlek	1	Charlack	3634	38.70255	-90.34345	314
+charlemagne	0	Charlemagne	470	45.71678	-73.48247	375
+charlemont	0	Charlemont	3642	42.62786	-72.86982	314
+charleroi	0	Charleroi	256	50.41136	4.44448	530
+	0	Charleroi	3639	40.13785	-79.8981	360
+	2	North Charleroi	3639	40.15118	-79.90755	311
+charleroi couillet	1	Couillet	256	50.39139	4.45908	406
+charleroi dampremy	1	Dampremy	256	50.41705	4.43092	383
+charleroi gilly	1	Gilly	256	50.42449	4.4789	430
+charleroi gosselies	1	Gosselies	256	50.46936	4.43324	404
+charleroi goutroux	1	Goutroux	256	50.41333	4.36226	347
+charleroi jumet	1	Jumet	256	50.4422	4.43745	439
+charleroi lodelinsart	1	Lodelinsart	256	50.43138	4.44886	393
+charleroi marchienne au pont	1	Marchienne-au-Pont	256	50.40573	4.3953	418
+charleroi marcinelle	1	Marcinelle	256	50.39216	4.44388	437
+charleroi monceau sur sambre	1	Monceau-sur-Sambre	256	50.41694	4.37668	399
+charleroi mont sur marchienne	1	Mont-sur-Marchienne	256	50.38997	4.40732	411
+charleroi montignies sur sambre	1	Montignies-sur-Sambre	256	50.401	4.479	427
+charleroi ransart	1	Ransart	256	50.46166	4.47616	395
+charleroi roux	1	Roux	256	50.44111	4.3917	395
+charles	2	Lake Charles	3625	30.21309	-93.2044	488
+	2	Saint Charles	3634	38.78394	-90.48123	482
+	2	La Haute-Saint-Charles	470	46.89028	-71.37222	465
+	2	Saint Charles	3626	38.60317	-76.93858	456
+	2	St. Charles	3633	41.91419	-88.30869	452
+	2	St. Charles	3626	38.60728	-76.92478	452
+	2	Pointe-Saint-Charles	470	45.48072	-73.55485	384
+	2	Saint-Charles	1026	43.30199	5.38405	363
+	2	Saint Charles	3649	43.96941	-92.06433	357
+	2	Saint Charles	3644	43.29697	-84.14053	331
+	2	Saint-Charles	470	45.70288	-73.55417	317
+	2	Cape Charles	3619	37.27008	-76.01649	301
+	2	Prince Charles	468	53.57778	-113.53472	281
+charles borromee	2	Saint-Charles-Borromée	470	46.05007	-73.46586	418
+charles city	0	Charles City	3648	43.06636	-92.67241	387
+	0	Charles City	3619	37.34348	-77.07303	216
+charles city court house	1	Charles City	3619	37.34348	-77.07303	216
+charles de bellechasse	2	Saint-Charles-de-Bellechasse	470	46.76926	-70.94364	341
+charles hill	0	Charles Hill	449	-22.27639	20.09278	371
+charles north	0	Charles North	3626	39.31058	-76.61709	274
+charles town	0	Charles Town	3640	39.28899	-77.85972	377
+	1	Charleston	3628	32.77632	-79.93275	512
+	1	Charleston	3640	38.34982	-81.63262	467
+	1	Wellsburg	3640	40.27201	-80.60952	343
+	1	Charlestown	3626	39.57373	-75.97495	308	Cecil County
+charles towne	1	Charleston	3628	32.77632	-79.93275	512
+	1	Charlestown	3642	42.37787	-71.062	431
+	1	Charleston	3630	35.29704	-94.03632	340
+charles village	0	Charles Village	3626	39.32316	-76.6133	392
+charlesbourg	0	Charlesbourg	470	46.899	-71.305	462
+charlesland	0	Charlesland	1329	53.12771	-6.06347	326
+charlestaun	1	Charlestown	3626	39.57373	-75.97495	308	Cecil County
+	1	Charlestown	3652	43.23869	-72.42453	307
+	1	Charlestown	3626	39.26816	-76.70525	305	Baltimore County
+charleston	0	Charleston	3628	32.77632	-79.93275	512
+	0	Charleston	3640	38.34982	-81.63262	467
+	0	Charleston	3633	39.49615	-88.17615	433
+	0	Charleston	3634	36.92089	-89.35063	377
+	0	Charleston	3630	35.29704	-94.03632	340
+	0	Charleston	3635	34.00678	-90.05676	331
+	0	Charleston	3643	45.08506	-69.04059	316
+	0	Charleston	3645	40.53677	-74.23737	290
+	1	Lorain	3627	41.45282	-82.18237	480
+	1	St. Charles	3633	41.91419	-88.30869	452
+	1	Charlestown	3642	42.37787	-71.062	431
+	1	Charlton	3642	42.13565	-71.97007	411
+	1	Townsend	3620	39.39511	-75.6916	334
+	1	South Charleston	3627	39.82534	-83.63437	322
+	1	Bryson City	3636	35.43127	-83.44944	317
+	2	North Charleston	3628	32.85462	-79.97481	503
+	2	South Charleston	3640	38.36843	-81.69957	412
+charleston i sor carolina	1	Charleston	3628	32.77632	-79.93275	512
+charleston i vest virginia	1	Charleston	3640	38.34982	-81.63262	467
+charleston on the kanawha	1	Charleston	3640	38.34982	-81.63262	467
+charlestown	0	Charlestown	3642	42.37787	-71.062	431
+	0	Charlestown	3653	41.38316	-71.64173	393
+	0	Charlestown	3622	38.45312	-85.67024	391
+	0	Charlestown	155	-32.96828	151.69318	377
+	0	Charlestown	3847	-27.41112	29.87375	372
+	0	Charlestown	1654	17.13333	-62.61667	319
+	0	Charlestown	3626	39.57373	-75.97495	308	Cecil County
+	0	Charlestown	3652	43.23869	-72.42453	307
+	0	Charlestown	3626	39.26816	-76.70525	305	Baltimore County
+	0	Charlestown	1330	53.96417	-8.79417	302
+	1	Lake Charles	3625	30.21309	-93.2044	488
+	1	Lorain	3627	41.45282	-82.18237	480
+	1	Charleston	3640	38.34982	-81.63262	467
+	1	Charles Town	3640	39.28899	-77.85972	377
+	1	Wellsburg	3640	40.27201	-80.60952	343
+	1	Charleston	3630	35.29704	-94.03632	340
+	1	South Charleston	3627	39.82534	-83.63437	322
+	1	Bradford	3653	41.39899	-71.73701	315
+	1	Charleston	3645	40.53677	-74.23737	290
+charlestown heights	1	Charlestown	3642	42.37787	-71.062	431
+charlestown hopkinton depot	1	Bradford	3653	41.39899	-71.73701	315
+charlestown of aberlour	0	Charlestown of Aberlour	1039	57.47076	-3.22509	301
+charlestowne	1	Charleston	3628	32.77632	-79.93275	512
+charleswood	0	Charleswood	468	51.08991	-114.11666	326
+charlesworth	0	Charlesworth	468	53.42856	-113.41819	317
+charleval	0	Charleval	1026	43.71864	5.24546	334
+	0	Charleval	1023	49.3729	1.38369	330
+charleval de provence	1	Charleval	1026	43.71864	5.24546	334
+charleville	0	Charleville	1328	52.35	-8.68333	359
+	0	Charleville	154	-26.40542	146.24274	355
+	1	Charleville-Mézières	1018	49.7685	4.72487	472
+	1	Banatsko Veliko Selo	2776	45.81961	20.60772	352
+charleville mezieres	0	Charleville-Mézières	1018	49.7685	4.72487	472
+charlevoix	0	Charlevoix	3644	45.31806	-85.2584	341
+charley town	1	Townsend	3620	39.39511	-75.6916	334
+charleytown	1	Townsend	3620	39.39511	-75.6916	334
+charlieu	0	Charlieu	1020	46.16202	4.17228	358
+	2	Pouilly-sous-Charlieu	1020	46.14551	4.11287	345
+	2	Saint-Nizier-sous-Charlieu	1020	46.1529	4.12399	322
+charlik	1	Ruoqiang	611	39.0197	88.16629	399
+charlmount	1	Charlemont	3642	42.62786	-72.86982	314
+charlo	0	Charlo	477	48.00072	-66.32875	312
+charlott hall	1	Charlotte Hall	3626	38.48096	-76.77802	316
+charlott kholl	1	Charlotte Hall	3626	38.48096	-76.77802	316
+charlotta	1	Charlotte	3654	44.30977	-73.26096	359
+charlotte	0	Charlotte	3636	35.22709	-80.84313	596
+	0	Charlotte	3644	42.56365	-84.83582	396
+	0	Charlotte	3654	44.30977	-73.26096	359
+	0	Charlotte	3618	28.86192	-98.70641	326
+	0	Charlotte	3629	36.17728	-87.33973	318
+	1	Newfane	3645	43.28672	-78.71031	358
+	1	Charlotte Court House	3619	37.05654	-78.63833	273
+	2	Port Charlotte	3621	26.97617	-82.09064	474
+	2	Eastern Charlotte	477	45.10301	-66.79484	387
+charlotte amalia	1	Charlotte Amalie	3734	18.3419	-64.9307	460
+charlotte amalie	0	Charlotte Amalie	3734	18.3419	-64.9307	460
+charlotte amalie pa dei amerikanske jomfruoyane	1	Charlotte Amalie	3734	18.3419	-64.9307	460
+charlotte court house	0	Charlotte Court House	3619	37.05654	-78.63833	273
+charlotte courthouse	1	Charlotte Court House	3619	37.05654	-78.63833	273
+charlotte crossing	1	Claremont	3636	35.71458	-81.14619	314
+charlotte four corners	1	Charlotte	3654	44.30977	-73.26096	359
+charlotte hall	0	Charlotte Hall	3626	38.48096	-76.77802	316
+charlotte harbor	0	Charlotte Harbor	3621	26.95839	-82.06703	357
+charlotte i nord carolina	1	Charlotte	3636	35.22709	-80.84313	596
+charlotte park	0	Charlotte Park	3621	26.91006	-82.05398	337
+charlotte town	1	Roseau	774	15.30174	-61.38808	452
+	1	Gouyave	1048	12.16462	-61.72965	353
+charlottenberg	0	Charlottenberg	2948	59.88422	12.30398	338
+charlottenbrunn	1	Jedlina-Zdrój	2582	50.72005	16.34645	371
+charlottenbrunn zdroj	1	Jedlina-Zdrój	2582	50.72005	16.34645	371
+charlottenburg	0	Charlottenburg	755	52.51667	13.28333	481
+charlottenburg nord	0	Charlottenburg-Nord	755	52.533	13.295	399
+charlottenlund	0	Charlottenlund	769	55.75238	12.5745	460
+charlottesburg	1	Charlotte	3636	35.22709	-80.84313	596
+charlottesburgh	1	Charlotte	3636	35.22709	-80.84313	596
+charlottesville	0	Charlottesville	3619	38.02931	-78.47668	467
+	1	Newfane	3645	43.28672	-78.71031	358
+	1	Charlotte	3629	36.17728	-87.33973	318
+charlottesvle	1	Charlottesville	3619	38.02931	-78.47668	467
+charlottetown	0	Charlottetown	472	46.23459	-63.1256	459
+	2	Downtown Charlottetown	472	46.23253	-63.12734	344
+charls siti	1	Charles City	3648	43.06636	-92.67241	387
+	1	Charles City	3619	37.34348	-77.07303	216
+charls taun	1	Charles Town	3640	39.28899	-77.85972	377
+charlstan	1	Charleston	3640	38.34982	-81.63262	467
+charlstaun	1	Charlestown	3622	38.45312	-85.67024	391
+charlston	1	Charleston	3628	32.77632	-79.93275	512
+	1	Charleston	3640	38.34982	-81.63262	467
+	1	Charleston	3633	39.49615	-88.17615	433
+	1	Charleston	3634	36.92089	-89.35063	377
+	1	Charleston	3630	35.29704	-94.03632	340
+	1	Charleston	3635	34.00678	-90.05676	331
+	1	Charleston	3643	45.08506	-69.04059	316
+charlstoun	1	Charleston	3628	32.77632	-79.93275	512
+charlstown	1	Charleston	3628	32.77632	-79.93275	512
+charlstun	1	Charleston	3628	32.77632	-79.93275	512
+	1	Charleston	3640	38.34982	-81.63262	467
+charlton	0	Charlton	1038	51.485	0.04032	416	Greater London
+	0	Charlton	3642	42.13565	-71.97007	411
+	0	Charlton	156	-36.26437	143.34901	301
+	0	Charlton	1038	51.59917	-2.05639	100	Wiltshire
+	1	Charlestown	3642	42.37787	-71.062	431
+	1	Chagrin Falls	3627	41.43616	-81.3865	361
+charlton centre	1	Charlton	3642	42.13565	-71.97007	411
+charlton heights	1	Berwyn Heights	3626	38.994	-76.91053	352
+charlton kings	0	Charlton Kings	1038	51.88374	-2.04239	407
+charlton marshall	0	Charlton Marshall	1038	50.83591	-2.14231	302
+charlu	1	Çorlu	3507	41.16069	27.80093	531
+charlvojks	1	Charlevoix	3644	45.31806	-85.2584	341
+charlwټ ټawn	1	Charlottetown	472	46.23459	-63.1256	459
+charly	0	Charly	1020	45.64887	4.79461	361
+	1	Charly-sur-Marne	1016	48.97749	3.28464	344
+charly sur marne	0	Charly-sur-Marne	1016	48.97749	3.28464	344
+charlyk	1	Ruoqiang	611	39.0197	88.16629	399
+charlz nord	1	Charles North	3626	39.31058	-76.61709	274
+charlz siti	1	Charles City	3648	43.06636	-92.67241	387
+charlz taun	1	Charles Town	3640	39.28899	-77.85972	377
+charlz viladzh	1	Charles Village	3626	39.32316	-76.6133	392
+charlz ٹawn	1	Charlestown	1654	17.13333	-62.61667	319
+charlz ټawn	1	Charlestown	1654	17.13333	-62.61667	319
+charlztaun	1	Charlestown	3642	42.37787	-71.062	431

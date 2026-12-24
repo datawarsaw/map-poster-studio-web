@@ -1,0 +1,1309 @@
+#9b12d0181f73
+rosa	2	Santa Rosa	2288	20.41507	-103.23504	311
+	2	El Espino de Santa Rosa	2479	8.09286	-80.8238	305
+	2	Fratte Rosa	1472	43.63346	12.90236	273
+	2	Santa Rosa	2494	-8.52669	-78.06849	259
+	2	Santa Rosa	2510	-14.14002	-72.65681	253
+	2	Santa Rosa	2483	8.60306	-82.68456	234
+	2	Santa Rosa	3712	8.44033	-69.70105	100
+	2	Santa Rosa	879	-1.28199	-78.66371	100
+	2	Santa Rosa	654	1.70267	-76.57389	100
+	2	Santa Rosa	2498	-6.45194	-77.455	100
+	2	Santa Rosa	2501	-6.88111	-79.91972	100	6.88° S 79.92° W
+	2	Santa Rosa	2495	-6.68333	-76.61667	100
+	2	Santa Rosa	132	-33.25407	-68.15066	100
+	2	Santa Rosa	2504	-14.60741	-70.78747	100
+	2	Santa Rosa	2507	-11.79917	-77.17333	100
+	2	Santa Rosa	2496	-5.43355	-78.56696	100
+rosa 1 baco oriental mindoro	2	Centro1 – Santa. Rosa 1 – Baco – Oriental Mindoro	2553	13.37442	121.06289	333
+rosa abata	2	Santa Rosa Abata	2271	18.46155	-95.16767	306
+rosa beach	2	Santa Rosa Beach	3621	30.39603	-86.22883	451
+rosa blanca	0	Rosa Blanca	2295	21.12258	-104.35826	343
+rosa blanka	1	Rosa Blanca	2295	21.12258	-104.35826	343
+rosa caxtlahuaca	2	Santa Rosa Caxtlahuaca	2275	17.30306	-98.01694	302
+rosa da serra	2	Santa Rosa da Serra	378	-19.52972	-45.96639	353
+rosa de aguan	2	Santa Rosa de Aguán	1220	15.95	-85.71667	374
+rosa de alto yanajanca	2	Santa Rosa de Alto Yanajanca	2497	-8.65458	-76.31508	100
+rosa de cabal	2	Santa Rosa de Cabal	666	4.86889	-75.62195	476
+rosa de calamuchita	2	Santa Rosa de Calamuchita	128	-32.06439	-64.53961	398
+rosa de calchines	2	Santa Rosa de Calchines	119	-31.42066	-60.33339	376
+rosa de copan	2	Santa Rosa de Copán	1230	14.77388	-88.7756	444
+rosa de flandes	2	Santa Rosa de Flandes	880	-2.63689	-79.64748	100
+rosa de goias	2	Santa Rosa de Goiás	381	-16.085	-49.49361	345
+rosa de lima	2	Santa Rosa de Lima	3261	13.62472	-87.89361	412
+	2	Santa Rosa de Lima	1148	14.38806	-90.29556	378
+	2	Santa Rosa de Lima	371	-10.64639	-37.19389	360
+	2	Santa Rosa de Lima	2275	16.07111	-97.62333	334
+	2	Santa Rosa de Lima	374	-28.03917	-49.12778	332
+	2	Santa Rosa de Lima	2283	20.66551	-99.97836	323
+	2	Santa Rosa de Lima	2269	19.78277	-100.10264	319
+	2	Santa Rosa de Lima	2286	21.07187	-101.19732	304
+rosa de ocopa	2	Santa Rosa de Ocopa	2508	-11.87678	-75.29513	100
+rosa de osos	2	Santa Rosa de Osos	644	6.64738	-75.46031	458
+rosa de rio primero	2	Santa Rosa de Río Primero	128	-31.15353	-63.39938	383
+rosa de rivas	2	Santa Rosa de Rivas	2286	20.78095	-101.53674	314
+rosa de sacco	2	Santa Rosa de Sacco	2508	-11.55067	-75.94255	405
+rosa de tambo	2	Santa Rosa de Tambo	2513	-13.68944	-75.27556	100
+rosa de tastil	2	Santa Rosa de Tastil	134	-24.45078	-65.95183	330
+rosa de viterbo	2	Santa Rosa de Viterbo	373	-21.47278	-47.36306	437
+	2	Santa Rosa de Viterbo	642	5.87401	-72.98217	405
+rosa de yacuma	2	Santa Rosa de Yacuma	354	-14.07719	-66.79349	365
+rosa del conlara	2	Santa Rosa del Conlara	133	-32.3428	-65.20506	365
+rosa del penon	2	Santa Rosa del Peñón	2401	12.80116	-86.36994	347
+rosa del sara	2	Santa Rosa del Sara	347	-17.10805	-63.59967	372
+rosa del sur	2	Santa Rosa del Sur	646	7.96444	-74.05444	395
+rosa do piaui	2	Santa Rosa do Piauí	367	-6.79726	-42.27932	367
+rosa do purus	2	Santa Rosa do Purus	385	-9.4383	-70.49104	100
+rosa do sul	2	Santa Rosa do Sul	374	-29.13611	-49.7	399
+rosa do tocantins	2	Santa Rosa do Tocantins	361	-11.44889	-48.12056	368
+rosa el huizache	2	Santa Rosa (El Huizache)	2298	21.935	-102.02194	303
+rosa jauregui	2	Santa Rosa Jáuregui	2283	20.7421	-100.44783	427
+rosa loma larga	2	Santa Rosa Loma Larga	2271	18.2296	-95.08797	324
+rosa numero uno	2	Santa Rosa Número Uno	2480	8.86834	-80.09771	100
+rosa sanchez	0	Rosa Sanchez	2626	18.06163	-65.9135	309
+rosa santa barbara	2	Santa Rosa (Santa Bárbara)	2294	19.38333	-102.03611	356
+rosa segundo	2	Santa Rosa Segundo	2279	19.97778	-88.2625	303
+rosa sur	2	Santa Rosa Sur	2559	14.259	122.7233	336
+rosa treinta	2	Santa Rosa Treinta	2277	18.70184	-99.18239	422
+rosa village	2	Santa Rosa Village	464	16.6662	-88.45437	329
+rosa xajay	2	Santa Rosa Xajay	2283	20.43623	-99.89949	355
+rosa zarate	0	Rosa Zarate	874	0.32779	-79.47407	462
+rosado	2	Governador Dix-Sept Rosado	364	-5.45889	-37.52083	408
+rosairinho	0	Rosairinho	2680	38.67734	-9.00836	338
+rosajm	1	Rosheim	1018	48.4971	7.47105	368
+rosajt	1	Rosyth	1039	56.03689	-3.438	413
+rosal	1	Rosal de la Frontera	947	37.96754	-7.21889	327
+	2	O Rosal	962	41.93536	-8.83677	378
+	2	El Rosal	641	4.85314	-74.25996	375
+	2	San Pedro del Rosal	2269	19.77806	-99.8125	363
+	2	Cañada Rosal	947	37.59924	-5.21016	349
+	2	El Rosal	2269	20.09922	-99.68447	309
+rosal de la frontera	0	Rosal de la Frontera	947	37.96754	-7.21889	327
+rosalandia	2	Nova Rosalândia	361	-10.56667	-48.91417	353
+rosaldo	1	Tayabo	2549	15.8345	121.0309	365
+rosalejo	0	Rosalejo	948	39.4366	-4.90821	314
+rosales	0	Rosales	2548	15.89444	120.63278	483
+	0	Rosales	2287	27.13239	-109.44021	309
+	1	Santa Cruz de Rosales	2290	28.18717	-105.556	375
+	1	Villa Unión	2285	28.22228	-100.72624	373
+	2	Víctor Rosales	2289	22.94889	-102.70222	451
+	2	Los Rosales	963	40.35572	-3.68855	428
+	2	Ario de Rosales	2294	19.2083	-101.70904	422
+	2	Antonio Rosales	2287	27.35111	-109.85306	336	Cajeme
+	2	Estación Rosales	2291	24.83682	-107.57985	304
+	2	Antonio Rosales	2287	28.0767	-110.61171	301	Empalme
+rosales de pangasinan	1	Rosales	2548	15.89444	120.63278	483
+rosalia	2	Santa Rosalía	2297	27.34035	-112.26706	407
+	2	Santa Rosalía	2281	18.08851	-93.35806	374
+	2	Santa Rosalia	667	5.13356	-70.86233	314
+	2	Santa Rosalía	2288	20.81695	-104.08591	308
+rosalia de camargo	2	Santa Rosalía de Camargo	2290	27.67891	-105.17158	460
+rosalie	0	Rosalie	775	15.36667	-61.26667	291
+rosamond	0	Rosamond	3656	34.86414	-118.16341	426
+rosamorada	0	Rosamorada	2295	22.12272	-105.20389	356
+rosana	0	Rosana	373	-22.57972	-53.05917	424
+rosanes	2	Castellví de Rosanes	964	41.45	1.9	312
+rosanna	0	Rosanna	156	-37.73895	145.06735	364
+rosapata	1	Rosaspata	2504	-15.23443	-69.52738	269
+rosarijas	1	Rosario	119	-32.94682	-60.63932	598
+rosarijvill	1	Rosaryville	3626	38.758	-76.829	403
+rosario	0	Rosario	119	-32.94682	-60.63932	598
+	0	Rosario	2557	13.6323	121.2207	511	13.63° N 121.22° E
+	0	Rosário	362	-2.94047	-44.24898	463
+	0	Rosario	3674	-34.31667	-57.35	400
+	0	Rosario	2557	13.8635	122.2731	375	Province of Quezon
+	0	Rosario	2287	27.84111	-109.36806	345
+	0	Rosario	2547	11.5832	122.3019	337
+	0	Rosario	1456	39.29104	16.23125	305
+	0	Rosario	2548	16.2304	120.4863	100
+	0	Rosario	2557	14.41827	120.8577	100	Province of Cavite
+	0	Rosario	2557	13.84544	121.20478	100	13.85° N 121.20° E
+	0	Rosario	2546	12.5223	124.425	100
+	0	Rosario	2561	8.38694	126.00333	100
+	0	Rosario	2513	-12.72115	-74.58245	100
+	1	Rosarito	2293	32.36044	-117.04645	500
+	1	La Villa del Rosario	3726	10.3258	-72.31343	492
+	1	Villa del Rosario	655	7.83389	-72.47417	481
+	1	Rosário do Sul	380	-30.25833	-54.91417	459
+	1	El Rosario	1229	14.57909	-87.72677	448
+	1	Ibatiba	379	-20.23389	-41.51056	440
+	1	El Rosario	2291	22.99032	-105.85419	420	Rosario
+	1	El Rosario	2275	17.04271	-96.69209	407
+	1	Rosário do Catete	371	-10.69611	-37.03056	397
+	1	El Rosario	650	1.74404	-77.33481	381
+	1	Rosairinho	2680	38.67734	-9.00836	338
+	1	El Rosario	2283	20.52462	-100.30896	317	El Marqués
+	1	Valle del Rosario	2290	27.31929	-106.29525	244
+	1	El Rosario	2402	11.8328	-86.16526	100	Municipio de El Rosario
+	2	Puerto del Rosario	952	28.50038	-13.86272	455
+	2	Pedro do Rosário	362	-2.97236	-45.35126	439
+	2	Playas del Rosario	2281	17.85289	-92.93243	434
+	2	Villa del Rosario	128	-31.55416	-63.53562	424
+	2	El Rosario	2291	24.25556	-107.18278	416	Culiacán
+	2	Santo Rosario	2549	15.6447	120.8612	380	15.64° N 120.86° E
+	2	Santo Rosario	2549	15.43425	120.88981	378	15.43° N 120.89° E
+	2	El Rosario	3250	13.49778	-89.02972	375
+	2	Altos del Rosario	646	8.79162	-74.16556	372
+	2	Puerto Rosario	2712	-24.44127	-57.14272	371
+	2	El Rosario	2273	20.24297	-99.02405	364
+	2	Santisimo Rosario	2557	13.99661	121.30918	362
+	2	Itacurubí del Rosario	2712	-24.53541	-56.82352	359
+	2	Villa Rosario	2480	8.77972	-79.87351	359
+	2	Villa del Rosario	117	-30.7957	-57.91234	354
+	2	Villanueva del Rosario	947	36.99679	-4.36535	353
+	2	El Rosario	2268	21.73411	-100.92631	350
+	2	El Rosario	2402	11.778	-86.3738	348
+	2	Del Rosario	2559	13.3057	123.3133	341
+	2	El Rosario	1229	14.8	-87.76667	341	Meámbar
+	2	El Rosario	2282	19.66109	-98.22892	338
+	2	El Rosario	2283	20.3935	-100.06725	333	San Juan del Río
+	2	Trapiche del Rosario	2271	19.54306	-96.74111	314
+	2	San Antonio del Rosario	2269	18.40014	-100.30908	314
+	2	El Rosario	2295	20.89083	-104.46809	313
+	2	Presa del Rosario	2294	19.06689	-102.40897	309
+	2	Prados del Rosario	2286	21.02194	-100.3925	309
+	2	Constancia del Rosario	2275	17.03824	-97.94105	308
+	2	Ejido el Rosario	2294	19.57185	-100.27673	304
+	2	Vega del Rosario	2274	15.52083	-92.3072	301
+	2	Villaluenga del Rosario	947	36.69644	-5.38601	270
+	2	El Rosario	2508	-11.78507	-75.67484	251
+	2	Quebrada del Rosario	2490	7.71238	-80.74222	212
+	2	Santa María del Rosario	2275	17.35168	-97.59476	181
+	2	El Rosario	876	-3.78495	-79.60649	100
+	2	El Rosario	880	-1.05166	-79.8122	100
+rosario arriba	2	Quebrada del Rosario Arriba	2490	7.71758	-80.73888	100
+rosario da limeira	0	Rosário da Limeira	378	-20.97889	-42.51194	368
+rosario de arriba	2	El Rosario de Arriba	2293	30.06028	-115.72351	323
+rosario de caa cati	2	Nuestra Señora del Rosario de Caá Catí	115	-27.75215	-57.622	388
+rosario de la frontera	0	Rosario de la Frontera	134	-25.79856	-64.97386	447
+rosario de la paz	1	El Rosario	3250	13.49778	-89.02972	375
+rosario de la union	1	Rosario	2548	16.2304	120.4863	100
+rosario de laberinto	2	Puerto Rosario de Laberinto	2516	-12.71732	-69.58694	356
+rosario de lerma	0	Rosario de Lerma	134	-24.98583	-65.5784	442
+rosario de mora	0	Rosario de Mora	3254	13.57528	-89.20889	371
+rosario de ra furontera	1	Rosario de la Frontera	134	-25.79856	-64.97386	447
+rosario de reruma	1	Rosario de Lerma	134	-24.98583	-65.5784	442
+rosario de tala	1	Rosario del Tala	117	-32.30073	-59.13928	414
+rosario de tesopaco	1	Rosario	2287	27.84111	-109.36806	345
+rosario del tala	0	Rosario del Tala	117	-32.30073	-59.13928	414
+rosario del tama	1	Tama	129	-30.50726	-66.52954	100
+rosario deru tara	1	Rosario del Tala	117	-32.30073	-59.13928	414
+rosario do catete	0	Rosário do Catete	371	-10.69611	-37.03056	397
+rosario do ivai	0	Rosário do Ivaí	376	-24.25568	-51.2493	374
+rosario do rio acima	1	Rosário Oeste	382	-14.83611	-56.4275	418
+rosario do sul	0	Rosário do Sul	380	-30.25833	-54.91417	459
+rosario du sul	1	Rosário do Sul	380	-30.25833	-54.91417	459
+rosario oeste	0	Rosário Oeste	382	-14.83611	-56.4275	418
+rosario oueste	1	Rosário Oeste	382	-14.83611	-56.4275	418
+rosario tala	1	Rosario del Tala	117	-32.30073	-59.13928	414
+rosarito	0	Rosarito	2293	32.36044	-117.04645	500
+rosarito beach baja	1	Rosarito	2293	32.36044	-117.04645	500
+rosariyo de la ፍronitera	1	Rosario de la Frontera	134	-25.79856	-64.97386	447
+rosariyo deል tala	1	Rosario del Tala	117	-32.30073	-59.13928	414
+rosarno	0	Rosarno	1456	38.48717	15.97956	411
+rosaryville	0	Rosaryville	3626	38.758	-76.829	403
+rosas	0	Rosas	963	40.42752	-3.59426	419
+	0	Rosas	654	2.26093	-76.73986	397
+	1	Roses	964	42.26199	3.17689	429
+	1	Rosso	2149	16.51378	-15.80503	420
+	2	Juventino Rosas	2286	20.6435	-100.9952	463
+	2	Las Rosas	2274	16.36554	-92.37063	427
+	2	Rios Rosas	963	40.44239	-3.69773	413
+	2	Las Rosas	119	-32.47547	-61.57737	411
+	2	Salto de las Rosas	132	-34.72409	-68.22778	365
+	2	Villa de las Rosas	128	-31.94714	-65.05213	341
+	2	Las Rosas	2269	19.5462	-100.15708	325
+	2	Las Rosas	952	28.01539	-16.65373	300
+rosas magallon	2	Salvador Rosas Magallón	2293	31.90139	-116.54778	318
+rosasco	0	Rosasco	1466	45.25031	8.5793	275
+rosaspata	0	Rosaspata	2504	-15.23443	-69.52738	269
+rosate	0	Rosate	1466	45.34965	9.01659	371
+rosaville	1	Cambria	3656	35.56414	-121.08075	378
+rosazza	0	Rosazza	1467	45.67576	7.97712	199
+rosazzo	2	Corno di Rosazzo	1464	45.9911	13.44368	348
+rosbach	1	Rosbach vor der Höhe	746	50.30332	8.68976	407
+rosbach vor der hoehe	0	Rosbach vor der Höhe	746	50.30332	8.68976	407
+rosbach vor der hohe	0	Rosbach vor der Höhe	746	50.30332	8.68976	407
+rosbacum	1	Roubaix	1016	50.69421	3.17456	500
+rosbakh for der gee	1	Rosbach vor der Höhe	746	50.30332	8.68976	407
+rosbakh for der khee	1	Rosbach vor der Höhe	746	50.30332	8.68976	407
+rosbakh for der khjoeh	1	Rosbach vor der Höhe	746	50.30332	8.68976	407
+rosberg	1	Roseburg	3665	43.2165	-123.34174	434
+rosburgo	1	Roseto degli Abruzzi	1471	42.67164	14.01481	422
+rosca	2	Vadu Roșca	2759	45.63864	27.45716	311
+roscani	0	Roșcani	2734	47.53346	26.54909	309
+	0	Roșcani	2739	47.45581	27.40021	284
+roscanvel	0	Roscanvel	1022	48.3152	-4.54937	302
+rosch pina	1	Rosh Pinna	1331	32.96892	35.54184	352
+rosche	0	Rosche	754	52.98663	10.75184	334
+roschenz	0	Röschenz	539	47.42366	7.48024	325
+roschildia	1	Roskilde	767	55.64152	12.08035	472
+roschinskiy	0	Roschinskiy	2792	53.05111	50.49667	404
+roschitz	0	Röschitz	143	48.66569	15.88659	288
+roschniw	1	Rozhniv	3608	48.36501	25.22838	373
+roschnjatiw	1	Rozhniativ	3608	48.93975	24.15627	359
+roschwoog	1	Roeschwoog	1018	48.82676	8.03684	334
+rosciano	0	Rosciano	1472	43.8162	12.99992	320
+	0	Rosciano	1471	42.32227	14.04555	280
+roscianum	1	Rossano	1456	39.57622	16.63447	372
+roscigion	1	Rossiglione	1465	44.56358	8.66956	341
+roscigno	0	Roscigno	1461	40.39997	15.34585	292
+roscishevo	1	Rościszewo	2572	52.90331	19.77419	283
+rosciszewo	0	Rościszewo	2572	52.90331	19.77419	283
+roscoe	0	Roscoe	3633	42.41335	-89.00927	402
+	0	Roscoe	3618	32.44595	-100.53872	313
+roscoff	0	Roscoff	1022	48.72381	-3.98709	358
+roscommon	0	Roscommon	1330	53.63333	-8.18333	382
+	0	Roscommon	3644	44.49835	-84.59197	303
+roscovec	1	Roskovec	79	40.7375	19.70222	382
+roscovia	1	Roscoff	1022	48.72381	-3.98709	358
+roscrea	0	Roscrea	1328	52.95111	-7.80167	374
+rosdil	1	Rozdil	3590	49.46201	24.06236	346
+rosdorf	0	Rosdorf	754	51.5	9.9	407
+rose	0	Rose	1456	39.39932	16.29446	310
+	1	Ruše	3034	46.54013	15.5179	365
+	2	Sainte-Rose	1113	16.33264	-61.6969	431
+	2	Saint Rose	3625	29.94687	-90.32313	391
+	2	Sainte-Rose	2732	-21.12858	55.79616	385
+	2	La Rose	1026	43.32889	5.42859	384
+	2	Wild Rose	468	53.4708	-113.38119	361
+	2	Glen Rose	3618	32.23459	-97.75531	341
+	2	Belle Rose	3625	30.05048	-91.04149	328
+rose bay	0	Rose Bay	155	-33.86877	151.2706	370
+rose belle	0	Rose Belle	2238	-20.40028	57.59667	410
+rose clare	1	Rosiclare	3633	37.42366	-88.34615	304
+rose hall	0	Rose Hall	1189	6.25577	-57.35502	390	6.26° N 57.36° W
+	0	Rose Hall	1189	6.23774	-57.35879	366	6.24° N 57.36° W
+rose hall town	1	Rose Hall	1189	6.25577	-57.35502	390	6.26° N 57.36° W
+rose hall village	1	Rose Hall	1189	6.25577	-57.35502	390	6.26° N 57.36° W
+rose hill	0	Rose Hill	3619	38.78872	-77.11276	431
+	0	Rose Hill	3623	37.55835	-97.13504	360
+	0	Rose Hill	3636	34.82822	-78.02304	322
+	1	Okolona	3635	34.00178	-88.75533	342
+	2	Beau Bassin-Rose Hill	2232	-20.23325	57.46609	505
+rose lawn	1	Roselawn	3622	41.162	-87.284	362
+rose lodge	0	Rose Lodge	3665	45.01039	-123.88039	328
+rose of new england	1	Norwich	3641	41.52426	-72.07591	460
+rose park	0	Rose Park	152	-34.93039	138.62825	283
+rose to bangor branch	1	Roseto	3639	40.88065	-75.21462	319
+roseau	0	Roseau	774	15.30174	-61.38808	452
+	0	Roseau	3649	48.84609	-95.76277	344
+rosebank	0	Rosebank	3842	-33.95556	18.47417	400
+	0	Rosebank	2454	-36.87495	174.66991	336
+	0	Rosebank	3645	40.61399	-74.06625	332
+rosebank peninsula	1	Rosebank	2454	-36.87495	174.66991	336
+roseberry	1	Mansa	3850	-11.19976	28.89431	523
+rosebery	0	Rosebery	153	-12.51046	130.9878	332
+roseboro	0	Roseboro	3636	34.95295	-78.50862	308
+rosebud	0	Rosebud	156	-38.35542	144.9068	386
+	0	Rosebud	3646	43.23278	-100.85348	320
+	0	Rosebud	3618	31.07296	-96.9786	314
+rosebud west	0	Rosebud West	156	-38.36444	144.87748	339
+roseburg	0	Roseburg	3665	43.2165	-123.34174	434
+roseburg north	0	Roseburg North	3665	43.269	-123.351	377
+roseburg north cdp	1	Roseburg North	3665	43.269	-123.351	377
+roseclair	1	Rosiclare	3633	37.42366	-88.34615	304
+rosecommon	1	Roscommon	1330	53.63333	-8.18333	382
+rosedale	0	Rosedale	3626	39.32011	-76.51552	428
+	0	Rosedale	3656	35.38357	-119.14538	415
+	0	Rosedale	3645	40.66205	-73.73541	411
+	0	Rosedale	3663	47.33149	-122.65235	361
+	0	Rosedale	2454	-36.75143	174.70714	360
+	0	Rosedale	2462	-46.38841	168.36009	358
+	0	Rosedale	467	49.18333	-121.8	346
+	0	Rosedale	3635	33.85344	-91.02789	325
+	0	Rosedale	156	-38.15452	146.7886	321
+	0	Rosedale	468	51.06356	-114.07908	288
+rosedale moore park	0	Rosedale-Moore Park	469	43.68282	-79.37967	402
+rosedale plantation	1	Rosedale	3635	33.85344	-91.02789	325
+rosegaferro	0	Rosegaferro	1462	45.34361	10.80854	309
+rosegg	0	Rosegg	147	46.58833	14.01718	268
+rosehall	1	Rose Hall	1189	6.23774	-57.35879	366	6.24° N 57.36° W
+rosehearty	0	Rosehearty	1039	57.697	-2.11322	312
+rosehill	0	Rosehill	155	-33.82009	151.0245	331
+	1	Rose Hill	3623	37.55835	-97.13504	360
+rosehll	1	Roselle	3637	40.65223	-74.25882	434
+rosehll park	1	Roselle Park	3637	40.66455	-74.26431	414
+rosehnkhaun	1	Rosenhayn	3637	39.47817	-75.13129	304
+roseira	0	Roseira	373	-22.89806	-45.30528	404
+roseiral	1	Roseira	373	-22.89806	-45.30528	404
+roseires	2	Er Roseires	2924	11.8659	34.3869	477
+roseland	0	Roseland	3637	40.82066	-74.29376	377
+	0	Roseland	3656	38.42213	-122.72804	350
+	0	Roseland	3621	27.83586	-80.49311	317
+	0	Roseland	3625	30.76491	-90.51176	308
+roselands	0	Roselands	155	-33.93317	151.0732	376
+roselare	1	Roeselare	255	50.94653	3.12269	475
+roselavn	1	Roselawn	3622	41.162	-87.284	362
+roselawn	0	Roselawn	3622	41.162	-87.284	362
+roselehnd	1	Roseland	3637	40.82066	-74.29376	377
+	1	Roseland	3656	38.42213	-122.72804	350
+	1	Roseland	3625	30.76491	-90.51176	308
+roselies	0	Roselies	256	50.43028	4.57203	339
+rosell	1	Roselle	3633	41.98475	-88.07979	436
+	1	Roselle	3637	40.65223	-74.25882	434
+	1	Rochelle	3633	41.92392	-89.06871	397
+rosell park	1	Roselle Park	3637	40.66455	-74.26431	414
+roselle	0	Roselle	3633	41.98475	-88.07979	436
+	0	Roselle	3637	40.65223	-74.25882	434
+	1	Bagno Roselle	1470	42.81114	11.13859	327
+roselle park	0	Roselle Park	3637	40.66455	-74.26431	414
+rosello	0	Rosello	1471	41.90116	14.34919	235
+	1	Rosselló	964	41.69374	0.59515	352
+	2	Monte Rosello	1457	40.73542	8.56771	435
+rosellon	1	Roussillon	1026	43.90239	5.29274	310
+roselyo	1	Roussillon	1026	43.90239	5.29274	310
+rosema	0	Rosema	3247	0.3509	6.56948	341
+rosemary	1	Andrews	3628	33.45128	-79.5609	346
+	2	South Rosemary	3636	36.45154	-77.6972	345
+rosemead	0	Rosemead	3656	34.08057	-118.07285	474
+rosemeadow	0	Rosemeadow	155	-34.10414	150.79282	359
+rosemere	0	Rosemère	470	45.63338	-73.79919	415
+rosemont	0	Rosemont	3656	38.55185	-121.36467	436
+	0	Rosemont	3633	41.99531	-87.88451	362
+	0	Rosemont	3626	39.30443	-76.67054	305
+	0	Rosemont	468	51.07797	-114.09079	277
+	1	Windsor	3636	35.99849	-76.94606	358	Bertie County
+	1	Rosemount	3627	38.78619	-82.97906	333
+rosemont east	0	Rosemont East	3626	39.35557	-76.53841	299
+rosemont hollow	1	Rosemount	3627	38.78619	-82.97906	333
+rosemont homeowners tenants	0	Rosemont Homeowners/Tenants	3626	39.29434	-76.65759	281
+rosemont ist	1	Rosemont East	3626	39.35557	-76.53841	299
+rosemont la petite patrie	0	Rosemont–La Petite-Patrie	470	45.53661	-73.60686	517
+rosemont mount royal	0	Rosemont-Mount Royal	473	50.46288	-104.66477	364
+rosemont park	1	Mount Pleasant	3631	38.93067	-77.04081	455
+rosemount	0	Rosemount	3649	44.73941	-93.12577	437
+	0	Rosemount	469	43.45694	-80.46361	345
+	0	Rosemount	3627	38.78619	-82.97906	333
+	0	Rosemount	154	-26.6303	152.9997	289
+rosemount hollow	1	Rosemount	3627	38.78619	-82.97906	333
+rosena	1	Fontana	3656	34.09223	-117.43505	533
+rosenau	0	Rosenau	1018	47.63688	7.53598	329
+	1	Rožňava	3175	48.66009	20.53758	423
+	1	Râşnov	2743	45.58333	25.45	418
+rosenau am sonntagberg	0	Rosenau am Sonntagberg	143	48.00778	14.73927	307
+rosenberg	0	Rosenberg	3618	29.55718	-95.80856	455
+	0	Rosenberg	748	49.01892	10.0296	343
+	1	Ružomberok	3178	49.0748	19.30751	443
+	1	Olesno	2586	50.87698	18.42094	401
+	1	Shchyrets	3590	49.65254	23.85793	376
+	1	Susz	2578	53.71743	19.33645	375
+	1	Rozivka	3593	47.3954	37.07078	350
+	1	Veltheim (Kreis 5) / Rosenberg	543	47.51386	8.71583	338
+	2	Sulzbach-Rosenberg	747	49.50126	11.74598	429
+rosenburg	1	Susz	2578	53.71743	19.33645	375
+	2	Groß Rosenburg	752	51.91696	11.89184	326
+rosendaal	1	Rozendaal	2411	52.00583	5.9625	317
+rosendael	1	Roosendaal	2412	51.53083	4.46528	489
+rosendal	0	Rosendal	3844	-28.50481	27.93293	370
+	0	Rosendal	2422	59.98589	6.01157	291
+	1	Tammisto	989	60.27429	24.95888	354
+rosendale	0	Rosendale	3647	43.80776	-88.67483	302
+	1	Rosendale Village	3645	41.85038	-74.07379	313
+rosendale hamlet	1	Rosendale Village	3645	41.85038	-74.07379	313
+rosendale village	0	Rosendale Village	3645	41.85038	-74.07379	313
+rosendale village cdp	1	Rosendale Village	3645	41.85038	-74.07379	313
+rosendale village census designated place	1	Rosendale Village	3645	41.85038	-74.07379	313
+rosendejl	1	Rosendale	3647	43.80776	-88.67483	302
+rosendejl khamlet	1	Rosendale Village	3645	41.85038	-74.07379	313
+rosendejl viladzh	1	Rosendale Village	3645	41.85038	-74.07379	313
+roseneath	0	Roseneath	2456	-41.2909	174.80081	296
+	1	Rosneath	1039	56.00985	-4.80151	310
+rosenfeld	0	Rosenfeld	748	48.28639	8.72357	381
+	1	Rozivka	3591	46.04445	29.89882	301
+rosenhayn	0	Rosenhayn	3637	39.47817	-75.13129	304
+rosenheim	0	Rosenheim	747	47.85637	12.12247	478
+rosenkhajn	1	Rosenhayn	3637	39.47817	-75.13129	304
+rosenow	0	Rosenow	750	53.62966	13.03849	309
+rosental	0	Rosental	748	48.72599	9.09033	326
+	2	Sankt Stefan im Rosental	145	46.90389	15.71	358
+	2	Feistritz im Rosental	147	46.5225	14.16826	300
+	2	Sankt Margareten im Rosental	147	46.54417	14.42444	242
+rosental an der kainach	0	Rosental an der Kainach	145	47.05192	15.122	322
+rosenthal	0	Rosenthal	755	52.59976	13.37774	370
+	0	Rosenthal	744	50.40441	11.70293	357
+	0	Rosenthal	746	50.97439	8.86736	335
+	1	Aromatne	3586	45.03678	34.39921	325	Bilohirsk Raion
+	1	Ružindol	3177	48.37177	17.49113	325
+	1	Rožna Dolina	2976	45.94194	13.66779	305
+rosenthal heights	0	Rosenthal Heights	154	-28.24013	152.01327	335
+roseo	1	Roseau	774	15.30174	-61.38808	452
+rosepin	1	Rosepine	3625	30.91991	-93.28239	322
+rosepine	0	Rosepine	3625	30.91991	-93.28239	322
+roseport	1	Elwood	3623	39.75555	-94.87247	308
+rosera	0	Rosera	1376	25.75494	86.03155	449
+	0	Rosera	1377	22.94206	79.21482	383
+rosersberg	0	Rosersberg	2944	59.58333	17.88333	325
+roses	0	Roses	964	42.26199	3.17689	429
+	2	L'Haÿ-les-Roses	1024	48.77935	2.33729	447
+	2	Fontenay-aux-Roses	1024	48.79325	2.29275	439
+	2	Mandres-les-Roses	1024	48.70198	2.54662	363
+roses corner	1	North Collins	3645	42.59534	-78.94115	309
+roset	1	Roseţi	2769	44.21482	27.44848	377
+roseta	1	Rosetta	922	31.39951	30.41718	548
+	1	Uglerodovskiy	2786	48.14558	40.06352	348
+rosethorn	2	Princess-Rosethorn	469	43.66605	-79.54456	374
+roseti	0	Roseţi	2769	44.21482	27.44848	377
+roseto	0	Roseto	3639	40.88065	-75.21462	319
+	1	Roseto Valfortore	1460	41.37544	15.09824	306
+	1	Roseto Capo Spulico	1456	39.98643	16.60363	279
+roseto capo spulico	0	Roseto Capo Spulico	1456	39.98643	16.60363	279
+roseto degli abruzzi	0	Roseto degli Abruzzi	1471	42.67164	14.01481	422
+roseto valfortore	0	Roseto Valfortore	1460	41.37544	15.09824	306
+rosetown	0	Rosetown	473	51.5501	-108.00136	337
+rosetta	0	Rosetta	922	31.39951	30.41718	548
+	0	Rosetta	157	-42.82105	147.25258	313
+rosette	1	Rosetta	922	31.39951	30.41718	548
+rosetti	1	Roseţi	2769	44.21482	27.44848	377
+	2	C.A. Rosetti	2750	45.3	29.56667	307
+	2	C.a. Rosetti	2738	45.04622	27.1664	299
+roseville	0	Roseville	3656	38.75212	-121.28801	511
+	0	Roseville	3644	42.49726	-82.93714	468
+	0	Roseville	3649	45.00608	-93.15661	455
+	0	Roseville	155	-33.78333	151.18333	370
+	0	Roseville	3627	39.80729	-82.07125	327
+roseville chase	0	Roseville Chase	155	-33.77852	151.19677	290
+roseville junction	1	Roseville	3656	38.75212	-121.28801	511
+rosevud khajts	1	Rosewood Heights	3633	38.887	-90.078	361
+rosewater	0	Rosewater	152	-34.852	138.52158	321
+rosewell	0	Rosewell	1039	55.85075	-3.13625	331
+rosewood	0	Rosewood	473	52.09269	-106.5542	358
+	0	Rosewood	154	-27.6335	152.58949	315
+rosewood heights	0	Rosewood Heights	3633	38.887	-90.078	361
+rosfa	2	Djebilet Rosfa	830	34.86375	0.83496	369
+rosford	1	Rossford	3627	41.60977	-83.56438	381
+rosh ha ayin	1	Rosh Ha‘Ayin	1333	32.09547	34.95444	490
+rosh haayin	0	Rosh Ha‘Ayin	1333	32.09547	34.95444	490
+rosh hanikra	1	Kfar Rosh HaNiqra	1331	33.08571	35.11588	314
+rosh haniqra	1	Kfar Rosh HaNiqra	1331	33.08571	35.11588	314
+rosh haniqrah	1	Kfar Rosh HaNiqra	1331	33.08571	35.11588	314
+rosh khanikra	1	Kfar Rosh HaNiqra	1331	33.08571	35.11588	314
+rosh la moler	1	Roche-la-Molière	1020	45.43088	4.3282	402
+rosh pina	1	Rosh Pinna	1331	32.96892	35.54184	352
+rosh pinah	0	Rosh Pinah	2331	-27.96605	16.76136	382
+	1	Rosh Pinna	1331	32.96892	35.54184	352
+rosh pinna	0	Rosh Pinna	1331	32.96892	35.54184	352
+rosh pinnah	1	Rosh Pinna	1331	32.96892	35.54184	352
+rosh premari andile	1	Roches-Prémarie-Andillé	1015	46.48451	0.36979	321
+rosh tzurim	1	Rosh Ẕurim	2669	31.66796	35.12634	305
+rosh zurim	0	Rosh Ẕurim	2669	31.66796	35.12634	305
+roshal	0	Roshal’	2788	55.66853	39.87488	434
+roshalya	1	Mariyenburg	2826	59.57139	30.06472	348
+roshanpura	0	Roshanpura	1393	28.60057	76.98918	476
+rosharon	0	Rosharon	3618	29.35218	-95.46022	307
+roshchino	0	Roshchino	2826	60.25191	29.6085	397
+	0	Roshchino	2799	55.31012	61.26363	372
+	0	Roshchino	3586	45.60916	34.37992	297
+roshe	1	Rosche	754	52.98663	10.75184	334
+rosheath	1	Rosneath	1039	56.00985	-4.80151	310
+rosheim	0	Rosheim	1018	48.4971	7.47105	368
+roshejron	1	Rosharon	3618	29.35218	-95.46022	307
+roshel	1	Rochelle	3633	41.92392	-89.06871	397
+roshell	1	Rochelle	3633	41.92392	-89.06871	397
+rosheron	1	Rosharon	3618	29.35218	-95.46022	307
+roshfor	1	Rochefort	1015	45.94304	-0.96774	447
+	1	Rochefort	256	50.1631	5.2216	408
+roshfor dju gar	1	Rochefort-du-Gard	1027	43.97452	4.68977	380
+roshfor sjur luar	1	Rochefort-sur-Loire	1021	47.35691	-0.65569	332
+roshhine	1	Roshchino	3586	45.60916	34.37992	297
+roshhino	1	Roshchino	2826	60.25191	29.6085	397
+	1	Roshchino	2799	55.31012	61.26363	372
+	1	Roshchino	3586	45.60916	34.37992	297
+roshhinskij	1	Roschinskiy	2792	53.05111	50.49667	404
+roshhok	1	Rostock	750	54.0887	12.14049	530
+roshija montane	1	Roșia Montană	2741	46.30669	23.13373	319
+roshja montana	1	Roșia Montană	2741	46.30669	23.13373	319
+roshkhvar	1	Roshtkhvār	1427	34.97512	59.62482	388
+roshkorbon	1	Rochecorbon	1019	47.41658	0.75521	350
+roshmor	1	Rochemaure	1020	44.58747	4.70391	330
+roshni chu	0	Roshni-Chu	2794	43.08954	45.45435	363
+roshnic	1	Roshnik Qender	76	40.73278	20.03944	340
+roshnik	1	Roshnik Qender	76	40.73278	20.03944	340
+roshnik qender	0	Roshnik Qender	76	40.73278	20.03944	340
+roshniku	1	Roshnik Qender	76	40.73278	20.03944	340
+rosht e bozorg	1	Ravesht-e Bozorg	1420	37.373	46.1105	335
+rosht kala	1	Roshtqal’a	3394	37.25827	71.82591	100
+roshtehkhvar	1	Roshtkhvār	1427	34.97512	59.62482	388
+roshtkalua	1	Roshtqal’a	3394	37.25827	71.82591	100
+roshtkhar	1	Roshtkhvār	1427	34.97512	59.62482	388
+roshtkhvar	0	Roshtkhvār	1427	34.97512	59.62482	388
+roshtok	1	Rostock	750	54.0887	12.14049	530
+roshtqala	0	Roshtqal’a	3394	37.25827	71.82591	100
+rosia	0	Roşia	2758	45.81667	24.31667	368
+	0	Roşia	2765	46.8	22.4	342
+	0	Rosia	1470	43.24611	11.22176	341
+	1	Krasna Kosa	3591	46.3329	30.10016	301
+rosia de amaradia	0	Roşia de Amaradia	2766	45.05	23.75	354
+rosia de amaradia de sus	1	Roşia de Amaradia	2766	45.05	23.75	354
+rosia de secas	0	Roşia de Secaş	2741	46.05	23.88333	322
+rosia de sus	1	Roşia de Amaradia	2766	45.05	23.75	354
+rosia montana	0	Roșia Montană	2741	46.30669	23.13373	319
+rosia saseasca	1	Roşia	2758	45.81667	24.31667	368
+rosice	0	Rosice	734	49.18232	16.38787	383
+	0	Rosice	743	49.92226	15.95127	314
+rosice u brna	1	Rosice	734	49.18232	16.38787	383
+rosiclare	0	Rosiclare	3633	37.42366	-88.34615	304
+rosie	2	Dumbrava Roşie	2755	46.88333	26.43333	385
+	2	Valea Roșie	2769	44.17755	26.63457	339
+rosielna	2	Jasienica Rosielna	2573	49.75144	21.94176	332
+rosienie	1	Raseiniai	1805	55.37973	23.12386	399
+rosier	2	Saint-Hilaire-du-Rosier	1020	45.09942	5.24946	328
+rosiere	2	Geest-Gérompont-Petit-Rosière	256	50.64043	4.8587	319
+rosieres	0	Rosières	256	50.73097	4.54473	334
+	0	Rosières	1020	45.13287	3.98826	314	Haute-Loire
+	0	Rosières	1020	44.48325	4.25763	302	Ardèche
+	1	Rosières-près-Troyes	1018	48.26182	4.07396	348
+	1	Rosières-en-Santerre	1016	49.81433	2.70095	348
+	1	Rosières-aux-Salines	1018	48.59301	6.33199	346
+rosieres aux salines	0	Rosières-aux-Salines	1018	48.59301	6.33199	346
+rosieres en santerre	0	Rosières-en-Santerre	1016	49.81433	2.70095	348
+rosieres pres troyes	0	Rosières-près-Troyes	1018	48.26182	4.07396	348
+rosieres saint andre	1	Rosières	256	50.73097	4.54473	334
+rosiers	2	Saint-Julien-les-Rosiers	1027	44.17445	4.10803	343
+rosiers sur loire	2	Les Rosiers-sur-Loire	1021	47.3516	-0.22502	338
+rosiesti	0	Roşieşti	2736	46.43333	27.88333	358
+rosignal	1	Rosignol	1190	6.27095	-57.53697	376
+rosignano	1	Rosignano Marittimo	1470	43.40686	10.47231	448
+	1	Rosignano Solvay-Castiglioncello	1470	43.38946	10.43615	430
+rosignano marittimo	0	Rosignano Marittimo	1470	43.40686	10.47231	448
+rosignano monferrato	0	Rosignano Monferrato	1467	45.08055	8.39974	261
+rosignano solvay	1	Rosignano Solvay-Castiglioncello	1470	43.38946	10.43615	430
+rosignano solvay castiglioncello	0	Rosignano Solvay-Castiglioncello	1470	43.38946	10.43615	430
+rosignol	0	Rosignol	1190	6.27095	-57.53697	376
+rosignolas	1	Rosignol	1190	6.27095	-57.53697	376
+rosiile	0	Roşiile	2742	44.86667	23.93333	348
+rosin	2	Mühl Rosin	750	53.76383	12.21388	307
+rosina	0	Rosina	3178	49.18333	18.76667	352
+rosinja	1	Rocinha	377	-22.98887	-43.24934	439
+rosiori	0	Roşiori	2752	44.8	27.38333	349
+	0	Roşiori	2749	46.71667	27.08333	333
+	0	Roșiori	2768	44.61265	26.53496	333
+	0	Roșiori	2740	47.76095	26.72167	314
+	0	Roșiori	2763	44.25633	22.92838	309
+	0	Roșiori	2765	47.25677	21.95209	307
+rosiori de vede	1	Roșiorii de Vede	2744	44.11667	24.98333	444
+rosiorii de vede	0	Roșiorii de Vede	2744	44.11667	24.98333	444
+rosishka	0	Rosishka	3599	47.98809	24.06881	310
+rosita	1	Nueva Rosita	2285	27.93712	-101.21746	458
+	1	Rosita South	3618	28.62375	-100.42837	343
+rosita nord	1	Rosita North	3618	28.65644	-100.42218	358
+rosita north	0	Rosita North	3618	28.65644	-100.42218	358
+rosita north census designated place	1	Rosita North	3618	28.65644	-100.42218	358
+rosita south	0	Rosita South	3618	28.62375	-100.42837	343
+rosita south census designated place	1	Rosita South	3618	28.62375	-100.42837	343
+rosito	1	Roseto Capo Spulico	1456	39.98643	16.60363	279
+rosito capo spulico	1	Roseto Capo Spulico	1456	39.98643	16.60363	279
+rositten	1	Rēzekne	1854	56.51028	27.34	442
+rositz	0	Rositz	744	51.01728	12.36354	351
+	1	Rosice	743	49.92226	15.95127	314
+rosiu	1	Roseau	3649	48.84609	-95.76277	344
+rosiul	1	Rociu	2761	44.66667	25.03333	348
+rosjal	1	Roshal’	2788	55.66853	39.87488	434
+rosjni tsju	1	Roshni-Chu	2794	43.08954	45.45435	363
+rosjtsjino	1	Roshchino	2826	60.25191	29.6085	397
+roska	1	Râșca	2762	46.73967	23.10625	296
+roskanvel	1	Roscanvel	1022	48.3152	-4.54937	302
+roske	1	Röszke	1273	46.18796	20.03372	351
+roskilde	0	Roskilde	767	55.64152	12.08035	472
+roskile	1	Roskilde	767	55.64152	12.08035	472
+roskille	1	Roskilde	767	55.64152	12.08035	472
+rosko	1	Roscoff	1022	48.72381	-3.98709	358
+	1	Roscoe	3618	32.44595	-100.53872	313
+roskoe	1	Roscoe	3633	42.41335	-89.00927	402
+roskof	1	Roscoff	1022	48.72381	-3.98709	358
+roskoff	1	Roscoff	1022	48.72381	-3.98709	358
+roskommon	1	Roscommon	1330	53.63333	-8.18333	382
+	1	Roscommon	3644	44.49835	-84.59197	303
+roskomon	1	Roscommon	1330	53.63333	-8.18333	382
+	1	Roscommon	3644	44.49835	-84.59197	303
+roskomonas	1	Roscommon	1330	53.63333	-8.18333	382
+roskomun	1	Roscommon	1330	53.63333	-8.18333	382
+roskoshnaja	1	Rozkishna	3606	49.36899	30.19398	350
+roskoshnaya	1	Rozkishna	3606	49.36899	30.19398	350
+roskoshno	1	Rozkishna	3606	49.36899	30.19398	350
+roskoshnoe	1	Rozkishne	3597	48.48959	39.27881	379
+	1	Roskoshnoye	3586	45.65187	34.11552	276
+roskoshnoye	0	Roskoshnoye	3586	45.65187	34.11552	276
+	1	Rozkishne	3597	48.48959	39.27881	379
+roskoshnyy	1	Rozkishna	3606	49.36899	30.19398	350
+roskov	1	Roskow	753	52.47237	12.71886	311
+roskovec	0	Roskovec	79	40.7375	19.70222	382
+roskoveci	1	Roskovec	79	40.7375	19.70222	382
+roskow	0	Roskow	753	52.47237	12.71886	311
+roskrej	1	Roscrea	1328	52.95111	-7.80167	374
+rosla	1	Roßla	752	51.46331	11.07576	338
+rosland	1	Rossland	467	49.08313	-117.80224	362
+	1	La Pine	3665	43.6704	-121.50364	325
+roslau	0	Röslau	747	50.08333	11.98333	338
+	1	Roßlau	752	51.88736	12.24192	379
+roslavl	0	Roslavl’	2824	53.95387	32.86409	476
+roslawl	1	Roslavl’	2824	53.95387	32.86409	476
+rosleben	1	Roßleben	744	51.29886	11.43435	379
+roslijn ehstejts	1	Roslyn Estates	3645	40.79427	-73.66041	311
+roslin	0	Roslin	1039	55.85749	-3.16895	321
+roslin khajts	1	Roslyn Heights	3645	40.78871	-73.64735	382
+roslindale	0	Roslindale	3642	42.29121	-71.1245	444
+rosliva	1	Razliv	2778	60.07919	29.97206	279
+rosljakova	1	Roslyakovo	2812	69.04303	33.19906	395
+rosljakovo	1	Roslyakovo	2812	69.04303	33.19906	395
+roslyakova	1	Roslyakovo	2812	69.04303	33.19906	395
+roslyakovo	0	Roslyakovo	2812	69.04303	33.19906	395
+roslyn	0	Roslyn	3645	40.79982	-73.65096	345
+	0	Roslyn	474	49.87969	-97.15031	334
+	0	Roslyn	2452	-45.86667	170.48333	318
+	0	Roslyn	2455	-40.33817	175.62521	312
+roslyn estates	0	Roslyn Estates	3645	40.79427	-73.66041	311
+roslyn harbor	0	Roslyn Harbor	3645	40.81649	-73.63707	304
+roslyn heights	0	Roslyn Heights	3645	40.78871	-73.64735	382
+rosmarino	2	Militello Rosmarino	1458	38.04575	14.67584	282
+rosmaunt	1	Rosemount	3649	44.73941	-93.12577	437
+rosmur	1	Rossmoor	3656	33.78557	-118.08506	401
+	1	Rossmoor	3637	40.3365	-74.47349	343
+rosna	1	Coșna	2734	47.37098	25.18133	317
+rosne	1	Rusnė	1806	55.2982	21.3712	340
+rosneath	0	Rosneath	1039	56.00985	-4.80151	310
+rosni cu	1	Roshni-Chu	2794	43.08954	45.45435	363
+rosnicu	1	Roshni-Chu	2794	43.08954	45.45435	363
+rosniki	1	Roshnik Qender	76	40.73278	20.03944	340
+rosnou	1	Râşnov	2743	45.58333	25.45	418
+rosnovia	1	Râşnov	2743	45.58333	25.45	418
+rosny	1	Rosny-sous-Bois	1024	48.87017	2.4991	462
+	1	Rosny-sur-Seine	1024	48.99808	1.6313	369
+rosny sous bois	0	Rosny-sous-Bois	1024	48.87017	2.4991	462
+rosny sur seine	0	Rosny-sur-Seine	1024	48.99808	1.6313	369
+roso	1	Rosso	2149	16.51378	-15.80503	420
+	1	Roseau	3649	48.84609	-95.76277	344
+rosolina	0	Rosolina	1462	45.07674	12.22977	372
+rosolini	0	Rosolini	1458	36.82145	14.95132	430
+rosolinia	1	Rosolina	1462	45.07674	12.22977	372
+rosoman	0	Rosoman	2055	41.51671	21.94585	361
+rosomani	1	Rosoman	2055	41.51671	21.94585	361
+roson	1	Rawson	136	-43.30031	-65.10564	442
+rosona	1	Rawson	136	-43.30031	-65.10564	442
+rosonas	1	Rawson	136	-43.30031	-65.10564	442
+rosora	0	Rosora	1472	43.48336	13.06819	244
+rosornas och ruinernas stad	1	Visby	2936	57.64089	18.29602	437
+rososani	1	Rososhany	3609	48.39905	27.00197	333
+rososh	0	Rososh	3599	48.49695	23.14428	335
+rososha	1	Rozsosha	3603	49.34036	26.8863	100
+rososhan	1	Rososhany	3609	48.39905	27.00197	333
+rososhani	1	Rososhany	3609	48.39905	27.00197	333
+rososhany	0	Rososhany	3609	48.39905	27.00197	333
+rososhka	1	Rosishka	3599	47.98809	24.06881	310
+rososhki	1	Rozsishky	3594	48.77695	30.03666	312
+rospez	0	Rospez	1022	48.72943	-3.38453	321
+rospezh	1	Rospez	1022	48.72943	-3.38453	321
+rospordan	1	Rosporden	1022	47.96062	-3.83493	383
+rosporden	0	Rosporden	1022	47.96062	-3.83493	383
+rosport	0	Rosport	1821	49.8047	6.50532	284
+rosrath	0	Rösrath	751	50.89559	7.18175	443
+rosrod	1	Rösrath	751	50.89559	7.18175	443
+ross	0	Ross’	454	53.28411	24.40721	379
+	0	Ross	3627	39.31228	-84.6505	353
+	0	Ross	3656	37.96242	-122.55498	340
+	0	Ross	153	-23.74424	133.90358	290
+	1	Ross-Bétio	3205	16.27333	-16.13778	406
+	1	Ross on Wye	1038	51.91667	-2.56667	402
+	1	New Ross	1329	52.39667	-6.93667	391
+ross bethio	1	Ross-Bétio	3205	16.27333	-16.13778	406
+ross betio	0	Ross-Bétio	3205	16.27333	-16.13778	406
+ross creek	0	Ross Creek	156	-37.65	143.75	305
+ross landing	1	Chattanooga	3629	35.04563	-85.30968	526
+	1	Kentfield	3656	37.95215	-122.5572	381
+ross on wye	0	Ross on Wye	1038	51.91667	-2.56667	402
+rossa	0	Rossa	1467	45.83327	8.12432	210
+rossana	0	Rossana	1467	44.5447	7.43193	280
+rossano	0	Rossano	1456	39.57622	16.63447	372
+rossano stazione	0	Rossano Stazione	1456	39.59855	16.63485	438
+rossano veneto	0	Rossano Veneto	1462	45.70308	11.80369	388
+rossau	0	Rossau	745	51	13.06667	359
+rossbach	0	Rossbach	747	48.58333	12.95	347
+	1	Hranice	735	50.30459	12.17577	332
+rosscarrock	0	Rosscarrock	468	51.04156	-114.14718	324
+rosschild	1	Rothschild	3647	44.88719	-89.62012	373
+rossdorf	0	Roßdorf	746	49.85972	8.76167	409
+rossel	1	Reszel	2578	54.05042	21.14585	372
+rosselange	0	Rosselange	1018	49.2578	6.0689	350
+rosselgene	1	Saint-Avold	1018	49.10465	6.70402	426
+rosselle	2	Petite-Rosselle	1018	49.21177	6.85607	384
+rossello	0	Rosselló	964	41.69374	0.59515	352
+rossendale	0	Rossendale	1038	53.68456	-2.2769	483
+rossendale district	1	Rossendale	1038	53.68456	-2.2769	483
+rosset	1	Rossett	1037	53.10921	-2.94478	336
+rossett	0	Rossett	1037	53.10921	-2.94478	336
+rossford	0	Rossford	3627	41.60977	-83.56438	381
+	1	Fort Thomas	3624	39.07506	-84.44716	422
+rosshaupten	0	Roßhaupten	747	48.42943	10.46911	334
+rossi	0	Rossi	1465	44.00029	8.05884	257
+	2	Roata Rossi	1467	44.44383	7.52572	303
+rossienie	1	Raseiniai	1805	55.37973	23.12386	399
+rossieny	1	Raseiniai	1805	55.37973	23.12386	399
+rossiglione	0	Rossiglione	1465	44.56358	8.66956	341
+	1	Roussillon	1026	43.90239	5.29274	310
+rossilhao	1	Roussillon	1026	43.90239	5.29274	310
+rossingen	1	Raseiniai	1805	55.37973	23.12386	399
+rossington	0	Rossington	1038	53.47931	-1.0619	100
+rossitz	1	Rosice	734	49.18232	16.38787	383
+rossiyeny	1	Raseiniai	1805	55.37973	23.12386	399
+rossla	0	Roßla	752	51.46331	11.07576	338
+rossland	0	Rossland	467	49.08313	-117.80224	362
+rosslare	0	Rosslare	1329	52.27184	-6.38989	319
+rosslau	0	Roßlau	752	51.88736	12.24192	379
+rosslau elbe	1	Roßlau	752	51.88736	12.24192	379
+rosslea	0	Rosslea	154	-19.29871	146.79824	296
+rossleben	0	Roßleben	744	51.29886	11.43435	379
+rosslin	1	Rosslyn	3619	38.89678	-77.07248	398
+rosslingen	1	Kobierzyce	2582	50.97054	16.93508	332
+rosslyn	0	Rosslyn	3619	38.89678	-77.07248	398
+	0	Rosslyn	468	53.59551	-113.50422	316
+	1	Roslin	1039	55.85749	-3.16895	321
+rosslyn farm	1	Rosslyn	3619	38.89678	-77.07248	398
+rosslyn park	0	Rosslyn Park	152	-34.92194	138.67553	285
+rosslynn	1	Rosslyn	3619	38.89678	-77.07248	398
+rossmojn	1	Rossmoyne	3627	39.21367	-84.38688	335
+rossmoor	0	Rossmoor	3656	33.78557	-118.08506	401
+	0	Rossmoor	3626	39.10372	-77.07109	393
+	0	Rossmoor	3637	40.3365	-74.47349	343
+rossmoor cdp	1	Leisure World	3626	39.1023	-77.06898	394
+rossmoor census designated place	1	Leisure World	3626	39.1023	-77.06898	394
+rossmor	1	Rossmoor	3656	33.78557	-118.08506	401
+	1	Rossmoor	3637	40.3365	-74.47349	343
+rossmore	0	Rossmore	155	-33.94046	150.77281	306
+rossmoyne	0	Rossmoyne	3627	39.21367	-84.38688	335
+	0	Rossmoyne	151	-32.03965	115.86781	321
+rossmur	1	Rossmoor	3656	33.78557	-118.08506	401
+	1	Rossmoor	3626	39.10372	-77.07109	393
+	1	Rossmoor	3637	40.3365	-74.47349	343
+rosso	0	Rosso	2149	16.51378	-15.80503	420
+	0	Rosso	3205	16.42028	-15.79834	400
+rossochany	1	Rososhany	3609	48.39905	27.00197	333
+rossochori	1	Drosiá	1130	38.11977	23.86428	389
+rossoh	1	Rossosh’	2780	50.19645	39.56631	479	50.20° N 39.57° E
+rossokhorion	1	Drosiá	1130	38.11977	23.86428	389
+rossono	1	Rossony	459	55.90603	28.81332	373
+rossony	0	Rossony	459	55.90603	28.81332	373
+rossos	1	Rossosh’	2780	50.19645	39.56631	479	50.20° N 39.57° E
+rossosh	0	Rossosh’	2780	51.1209	38.5116	481	51.12° N 38.51° E
+	0	Rossosh’	2780	50.19645	39.56631	479	50.20° N 39.57° E
+	1	Rososh	3599	48.49695	23.14428	335
+rossosh pervaya	1	Rossosh’	2780	51.1209	38.5116	481	51.12° N 38.51° E
+rossosha	1	Rozsosha	3603	49.34036	26.8863	100
+rossoshi	1	Rossosh’	2780	51.1209	38.5116	481	51.12° N 38.51° E
+rossoshki	1	Rozsishky	3594	48.77695	30.03666	312
+rossosj	1	Rossosh’	2780	50.19645	39.56631	479	50.20° N 39.57° E
+rossosji	1	Rossosh’	2780	51.1209	38.5116	481	51.12° N 38.51° E
+rossosz	0	Rossosz	2571	51.85836	23.1374	100
+rosss landing	1	Chattanooga	3629	35.04563	-85.30968	526
+rosss store	1	Chattanooga	3629	35.04563	-85.30968	526
+rosss warehouse	1	Chattanooga	3629	35.04563	-85.30968	526
+rosss wharf	1	Chattanooga	3629	35.04563	-85.30968	526
+rosstal	0	Roßtal	747	49.39567	10.88848	400
+rosstrevor	1	Rostrevor	1040	54.1	-6.2	340
+rossum	0	Rossum	2411	51.80083	5.33333	334
+	0	Rossum	2407	52.35167	6.92222	314
+rossvill	1	Rossville	3626	39.337	-76.488	418
+	1	Rossville	3645	40.54929	-74.21019	397
+	1	Rossville	3622	40.41698	-86.59472	322
+	1	Rossville	3633	40.3792	-87.66863	311
+	1	Rossville	3623	39.13611	-95.95166	306
+rossville	0	Rossville	3626	39.337	-76.488	418
+	0	Rossville	3645	40.54929	-74.21019	397
+	0	Rossville	3632	34.98313	-85.28607	360
+	0	Rossville	3622	40.41698	-86.59472	322
+	0	Rossville	3633	40.3792	-87.66863	311
+	0	Rossville	3623	39.13611	-95.95166	306
+	1	Hamilton	3627	39.3995	-84.56134	480
+	1	Danville	3627	40.44756	-82.26016	301
+rosswein	0	Roßwein	745	51.06589	13.18308	388
+rost	0	Røst	2427	67.51754	12.1176	100
+	1	Rust	146	47.80122	16.67158	329
+rosta	0	Rosta	1467	45.06795	7.46512	364
+rostak	1	Rostock	750	54.0887	12.14049	530
+	1	Rustaq	2477	23.39083	57.42444	508
+rostal	1	Roßtal	747	49.39567	10.88848	400
+rostam kala	1	Rostam Kolā	1419	36.67784	53.42859	407
+	1	Sarkhonkalāteh	1424	36.89149	54.56875	388
+rostam kalateh ye khaleseh	1	Chahār Chenār	1424	36.90842	54.55276	303
+rostam kola	0	Rostam Kolā	1419	36.67784	53.42859	407
+rostam kula	1	Rostam Kolā	1419	36.67784	53.42859	407
+rostamabad	0	Rostamābād	1421	36.90222	49.49748	414
+	0	Rostamābād	1435	32.08913	50.54655	302
+	1	Narmāshīr	1439	28.95216	58.69773	372
+rostami	1	Bandar-e Rostamī	1440	28.5728	51.0847	323
+	1	Rostamābād	1435	32.08913	50.54655	302
+rostamkola	1	Rostam Kolā	1419	36.67784	53.42859	407
+rostaq	1	Rustāq	28	37.12604	69.83045	441
+rostckino	1	Rostokino	2782	55.83333	37.66667	427
+rosthern	0	Rosthern	473	52.66679	-106.33446	315
+rosto de cao	0	Rosto de Cão	2689	37.74447	-25.64049	390
+rosto do cao	1	Rosto de Cão	2689	37.74447	-25.64049	390
+rostochium	1	Rostock	750	54.0887	12.14049	530
+rostock	0	Rostock	750	54.0887	12.14049	530
+rostof aan die don	1	Rostov-on-Don	2786	47.21997	39.70769	605
+rostof epi tou nton	1	Rostov-on-Don	2786	47.21997	39.70769	605
+rostok	1	Rostock	750	54.0887	12.14049	530
+	1	Roztoky	731	50.15841	14.3976	396	Okres Praha-západ
+	1	Roztoky	731	50.02671	13.86787	302	Okres Rakovník
+rostoka	1	Rostock	750	54.0887	12.14049	530
+	1	Roztoka	3599	48.8945	22.87823	311
+rostokas	1	Rostock	750	54.0887	12.14049	530
+rostoki	1	Roztoky	731	50.15841	14.3976	396	Okres Praha-západ
+	1	Roztoky	3599	48.06618	24.29051	345
+	1	Roztoky	3609	48.17414	25.13305	318
+rostokino	0	Rostokino	2782	55.83333	37.66667	427
+rostoph	1	Rostov Veliky	2829	57.19081	39.41307	449
+rostoucha	1	Rostusa	2054	41.61	20.6	396
+rostov	1	Rostov-on-Don	2786	47.21997	39.70769	605
+	1	Rostov Veliky	2829	57.19081	39.41307	449
+rostov aan de don	1	Rostov-on-Don	2786	47.21997	39.70769	605
+rostov an don	1	Rostov-on-Don	2786	47.21997	39.70769	605
+rostov ar ddon	1	Rostov-on-Don	2786	47.21997	39.70769	605
+rostov de don	1	Rostov-on-Don	2786	47.21997	39.70769	605
+rostov del don	1	Rostov-on-Don	2786	47.21997	39.70769	605
+rostov do don	1	Rostov-on-Don	2786	47.21997	39.70769	605
+rostov don	1	Rostov-on-Don	2786	47.21997	39.70769	605
+rostov donal	1	Rostov-on-Don	2786	47.21997	39.70769	605
+rostov doni aares	1	Rostov-on-Don	2786	47.21997	39.70769	605
+rostov doni aeaeres	1	Rostov-on-Don	2786	47.21997	39.70769	605
+rostov donyl	1	Rostov-on-Don	2786	47.21997	39.70769	605
+rostov na don	1	Rostov-on-Don	2786	47.21997	39.70769	605
+rostov na donu	1	Rostov-on-Don	2786	47.21997	39.70769	605
+rostov nad donom	1	Rostov-on-Don	2786	47.21997	39.70769	605
+rostov on don	0	Rostov-on-Don	2786	47.21997	39.70769	605
+rostov pe don	1	Rostov-on-Don	2786	47.21997	39.70769	605
+rostov sopra u donu	1	Rostov-on-Don	2786	47.21997	39.70769	605
+rostov sul don	1	Rostov-on-Don	2786	47.21997	39.70769	605
+rostov sur le don	1	Rostov-on-Don	2786	47.21997	39.70769	605
+rostov tan cinchi	1	Rostov-on-Don	2786	47.21997	39.70769	605
+rostov tren song dong	1	Rostov-on-Don	2786	47.21997	39.70769	605
+rostov tren song gjong	1	Rostov-on-Don	2786	47.21997	39.70769	605
+rostov ved don	1	Rostov-on-Don	2786	47.21997	39.70769	605
+rostov veliki	1	Rostov Veliky	2829	57.19081	39.41307	449
+rostov velikij	1	Rostov Veliky	2829	57.19081	39.41307	449
+rostov velikiy	1	Rostov Veliky	2829	57.19081	39.41307	449
+rostov veliky	0	Rostov Veliky	2829	57.19081	39.41307	449
+rostov yaroslavskiy	1	Rostov Veliky	2829	57.19081	39.41307	449
+rostova	1	Rostov Veliky	2829	57.19081	39.41307	449
+rostova pie donas	1	Rostov-on-Don	2786	47.21997	39.70769	605
+rostovas	1	Rostov Veliky	2829	57.19081	39.41307	449
+rostovas prie dono	1	Rostov-on-Don	2786	47.21997	39.70769	605
+rostovia	1	Rostov Veliky	2829	57.19081	39.41307	449
+rostovia ad tanaim	1	Rostov-on-Don	2786	47.21997	39.70769	605
+rostovka	0	Rostovka	2840	55.3842	71.88913	374	55.38° N 71.89° E
+	0	Rostovka	2840	55.01685	73.58118	100	55.02° N 73.58° E
+rostovtsevo	1	Bulung’ur Shahri	3691	39.76003	67.27441	447
+rostow	1	Rostov-on-Don	2786	47.21997	39.70769	605
+	1	Rostov Veliky	2829	57.19081	39.41307	449
+rostow am don	1	Rostov-on-Don	2786	47.21997	39.70769	605
+rostow na donu	1	Rostov-on-Don	2786	47.21997	39.70769	605
+rostow nad donem	1	Rostov-on-Don	2786	47.21997	39.70769	605
+rostow nad donom	1	Rostov-on-Don	2786	47.21997	39.70769	605
+rostrenen	0	Rostrenen	1022	48.23618	-3.31724	360
+rostrenenn	1	Rostrenen	1022	48.23618	-3.31724	360
+rostrevor	0	Rostrevor	152	-34.89386	138.69183	358
+	0	Rostrevor	1040	54.1	-6.2	340
+	1	Campbelltown	152	-34.88333	138.66667	391
+rostusa	0	Rostusa	2054	41.61	20.6	396
+rostusha	1	Rostusa	2054	41.61	20.6	396
+rostusja	1	Rostusa	2054	41.61	20.6	396
+rosu	0	Roșu	2764	44.45025	26.01122	347
+	2	Oţelu Roşu	2735	45.53333	22.36667	406
+	2	Turnu Roşu	2758	45.63333	24.3	341
+	2	Malu Roșu	2768	44.78088	26.57945	327
+rosu teraresu	1	Los Telares	130	-28.98507	-63.4504	331
+rosu torudosu	1	Los Toldos	114	-34.99997	-61.03874	425
+rosuchka	1	Rosishka	3599	47.98809	24.06881	310
+rosul	1	Roșu	2764	44.45025	26.01122	347
+rosult	0	Rosult	1016	50.45888	3.35902	328
+rosvajn	1	Roßwein	745	51.06589	13.18308	388
+rosvar	1	Rusovce	3181	48.05495	17.14457	334
+rosvehll	1	Roswell	3657	33.39437	-104.52491	469
+rosveina	1	Roßwein	745	51.06589	13.18308	388
+rosvik	0	Rosvik	2930	65.43333	21.7	327
+rosvil	1	Rossville	3632	34.98313	-85.28607	360
+	1	Rossville	3623	39.13611	-95.95166	306
+roswell	0	Roswell	3632	34.02316	-84.36159	498
+	0	Roswell	3657	33.39437	-104.52491	469
+roswell junction	1	Chamblee	3632	33.89205	-84.29881	445
+roswin	1	Roßwein	745	51.06589	13.18308	388
+rosyth	0	Rosyth	1039	56.03689	-3.438	413
+rosz curim	1	Rosh Ẕurim	2669	31.66796	35.12634	305
+rosz pina	1	Rosh Pinna	1331	32.96892	35.54184	352
+roszke	0	Röszke	1273	46.18796	20.03372	351
+rosztov	1	Rostov Veliky	2829	57.19081	39.41307	449
+rosztov na donu	1	Rostov-on-Don	2786	47.21997	39.70769	605
+rot	0	Rot	748	47.92278	9.10485	364	Tübingen Region
+	0	Rot	748	49.26389	8.63444	354	Karlsruhe Region
+	1	Rotorua	2463	-38.13874	176.24516	482
+	1	Roth	747	49.24762	11.09111	440
+	1	Rot am See	748	49.25	10.01667	371
+	2	Sankt Leon-Rot	748	49.26593	8.61803	409
+	2	Babah Rot	1290	3.9288	96.68902	100
+rot am see	0	Rot am See	748	49.25	10.01667	371
+rot am ze	1	Rot am See	748	49.25	10.01667	371
+rot front	1	Zavetnoye	2805	44.7492	41.5995	360
+rot pod ritburgom	1	Rhodt unter Rietburg	749	49.26972	8.10778	304
+rota	0	Rota	947	36.62364	-6.35997	446
+	1	Roth	747	49.24762	11.09111	440
+	1	Dürrenroth	540	47.08953	7.7917	302
+	2	Manta Rota	2675	37.16849	-7.51804	308
+	2	Caldierino-Rota	1462	45.41616	11.15696	306
+rota dimagna	0	Rota d'Imagna	1466	45.83088	9.51225	294
+rota greca	0	Rota Greca	1456	39.46703	16.11412	306
+rotakh egern	1	Rottach-Egern	747	47.68966	11.77065	371
+rotalminster	1	Rotthalmünster	747	48.35825	13.20162	371
+rotan	0	Rotan	3618	32.85205	-100.46566	316
+rotaria	2	Villa Rotaria	2270	17.19444	-100.66917	315
+rotava	0	Rotava	735	50.29627	12.57341	344
+roteglia	0	Roteglia	1463	44.48417	10.68832	350
+roteh	2	Ou Bak Roteh	1623	11.1496	103.98253	347
+rotehnburg na fuldze	1	Rotenburg an der Fulda	746	50.99556	9.72838	411
+roteiro	0	Roteiro	366	-9.83278	-35.97778	382
+rotella	0	Rotella	1472	42.95435	13.55849	262
+rotello	0	Rotello	1473	41.74776	15.00608	303
+rotem	0	Rotem	255	51.05289	5.74096	357
+rotemburgo do fulda	1	Rotenburg an der Fulda	746	50.99556	9.72838	411
+rotenaker	1	Rottenacker	748	48.23485	9.68956	334
+rotenberg	1	Rothenberg	746	49.49917	8.91917	340
+rotenbukh	1	Rothenbuch	747	49.96528	9.39389	330
+	1	Rottenbuch	747	47.73333	10.96667	325
+rotenburg	0	Rotenburg	754	53.11032	9.4036	435
+	1	Pilisvörösvár	1276	47.61386	18.90893	416
+	1	Rotenburg an der Fulda	746	50.99556	9.72838	411
+rotenburg an der fulda	0	Rotenburg an der Fulda	746	50.99556	9.72838	411
+rotenburg an der laber	1	Rottenburg an der Laaber	747	48.70233	12.02717	389
+rotenburg an der wuemme	1	Rotenburg	754	53.11032	9.4036	435
+rotenburg an der wumme	1	Rotenburg	754	53.11032	9.4036	435
+rotenburg na fulda	1	Rotenburg an der Fulda	746	50.99556	9.72838	411
+rotenburg na fulde	1	Rotenburg an der Fulda	746	50.99556	9.72838	411
+rotenburg na fuldi	1	Rotenburg an der Fulda	746	50.99556	9.72838	411
+rotenburg na taubere	1	Rothenburg ob der Tauber	747	49.37885	10.18711	405
+rotenburg na tauberi	1	Rothenburg ob der Tauber	747	49.37885	10.18711	405
+rotenburg ob der tauber	1	Rothenburg ob der Tauber	747	49.37885	10.18711	405
+rotenburg povrkh taubera	1	Rothenburg ob der Tauber	747	49.37885	10.18711	405
+rotenburg tauber langso	1	Rothenburg ob der Tauber	747	49.37885	10.18711	405
+rotenburg wuemme	1	Rotenburg	754	53.11032	9.4036	435
+rotenburg wumme	1	Rotenburg	754	53.11032	9.4036	435
+rotenburga pie tauberes	1	Rothenburg ob der Tauber	747	49.37885	10.18711	405
+rotenburgsort	1	Rothenburgsort	757	53.535	10.04082	366
+rotenbux	1	Rothenbuch	747	49.96528	9.39389	330
+rotendorf	1	Rottendorf	747	49.7923	10.02593	372
+rotenfels	1	Rothenfels	747	49.89135	9.5926	304
+rotenturm	1	Rothenthurm	550	47.1042	8.67585	332
+	1	Rotenturm an der Pinka	146	47.25	16.25	299
+rotenturm an der pinka	0	Rotenturm an der Pinka	146	47.25	16.25	299
+rotenturm an der raab	1	Sárvár	1285	47.25395	16.93525	419
+rotenturm na pinke	1	Rotenturm an der Pinka	146	47.25	16.25	299
+roteram	1	Rotherham	1038	53.43012	-1.35678	507
+roterbaum	1	Rotherbaum	757	53.56707	9.98097	393
+roterdam	1	Rotterdam	2408	51.9225	4.47917	594
+roterdama	1	Rotterdam	2408	51.9225	4.47917	594
+roterdamas	1	Rotterdam	2408	51.9225	4.47917	594
+roterdami	1	Rotterdam	2408	51.9225	4.47917	594
+roterdamo	1	Rotterdam	2408	51.9225	4.47917	594
+roterdan	1	Rotterdam	2408	51.9225	4.47917	594
+roterdao	1	Rotterdam	2408	51.9225	4.47917	594
+roterem	1	Rotherham	1038	53.43012	-1.35678	507
+rotergem	1	Rotherham	1038	53.43012	-1.35678	507
+roterkhit	1	Rotherhithe	1038	51.5	-0.05	384
+roterntam	1	Rotterdam	2408	51.9225	4.47917	594
+roterodamum	1	Rotterdam	2408	51.9225	4.47917	594
+rotevale	1	Rottevalle	2410	53.14523	6.10411	315
+rotgen	1	Roetgen	751	50.65	6.2	391
+rotgesbuttel	0	Rötgesbüttel	754	52.41651	10.53313	335
+rotgla i corbera	1	Rotglá y Corbera	949	39.00465	-0.56482	305
+rotgla y corbera	0	Rotglá y Corbera	949	39.00465	-0.56482	305
+roth	0	Roth	747	49.24762	11.09111	440
+	0	Roth	749	50.7623	7.70016	319
+	2	Pfaffenhofen an der Roth	747	48.35454	10.16184	386
+roth aujezd	1	Červený Újezd	731	50.0697	14.16591	322
+roth bei nuernberg	1	Roth	747	49.24762	11.09111	440
+roth bei nurnberg	1	Roth	747	49.24762	11.09111	440
+rotha	0	Rötha	745	51.19783	12.41447	362
+rothau	0	Rothau	1018	48.45687	7.20772	322
+	1	Rotava	735	50.29627	12.57341	344
+rothbach	1	Żórawina	2582	50.9808	17.03671	332
+rothbury	0	Rothbury	1038	55.31059	-1.90845	337
+rothe	0	Rothe	1797	-29.57239	27.46044	369
+rothelstein	0	Röthelstein	145	47.31667	15.36667	232
+rothem	0	Rothem	2418	50.87667	5.73889	320
+rothenbach	0	Röthenbach	747	47.62303	9.97387	325
+	1	Röthenbach an der Pegnitz	747	49.48301	11.24116	409
+rothenbach allgau	1	Röthenbach	747	47.62303	9.97387	325
+rothenbach an der pegnitz	0	Röthenbach an der Pegnitz	747	49.48301	11.24116	409
+rothenberg	0	Rothenberg	746	49.49917	8.91917	340
+rothenbergen	0	Rothenbergen	746	50.19899	9.11179	360
+rothenbuch	0	Rothenbuch	747	49.96528	9.39389	330
+rothenburg	0	Rothenburg	745	51.334	14.96874	377
+	0	Rothenburg	754	52.24351	10.47833	369
+	1	Rothenburg ob der Tauber	747	49.37885	10.18711	405
+	1	Czerwieńsk	2580	52.01289	15.42317	362
+rothenburg an der oder	1	Czerwieńsk	2580	52.01289	15.42317	362
+rothenburg nad tauber	1	Rothenburg ob der Tauber	747	49.37885	10.18711	405
+rothenburg ob der tauber	0	Rothenburg ob der Tauber	747	49.37885	10.18711	405
+rothenburg oberlausitz	1	Rothenburg	745	51.334	14.96874	377
+rothenburg upon tauber	1	Rothenburg ob der Tauber	747	49.37885	10.18711	405
+rothenburgsort	0	Rothenburgsort	757	53.535	10.04082	366
+rothenfelde	2	Bad Rothenfelde	754	52.11667	8.16667	386
+rothenfels	0	Rothenfels	747	49.89135	9.5926	304
+rothenstein	0	Rothenstein	744	50.85	11.6	316
+rothenthurm	0	Rothenthurm	550	47.1042	8.67585	332
+	1	Rotenturm an der Pinka	146	47.25	16.25	299
+rotherbaum	0	Rotherbaum	757	53.56707	9.98097	393
+rotherdam	1	Rotherham	1038	53.43012	-1.35678	507
+rotherfield peppard	0	Rotherfield Peppard	1038	51.53064	-0.97847	318
+rotherham	0	Rotherham	1038	53.43012	-1.35678	507
+rotherhithe	0	Rotherhithe	1038	51.5	-0.05	384
+rothes	0	Rothes	1039	57.52624	-3.20663	309
+rothesay	0	Rothesay	477	45.38046	-65.96744	408
+	0	Rothesay	1039	55.83648	-5.05508	364
+rothesay bay	0	Rothesay Bay	2454	-36.72602	174.74064	319
+rotheux	1	Rotheux-Rimière	256	50.53356	5.48063	346
+rotheux rimiere	0	Rotheux-Rimière	256	50.53356	5.48063	346
+rothfliess	1	Czerwonka	2578	53.91627	20.89685	304
+rothienorman	0	Rothienorman	1039	57.41145	-2.46455	303
+rothis	0	Röthis	150	47.29332	9.65484	336
+rothkosteletz	1	Červený Kostelec	730	50.47626	16.09289	393
+rothlein	0	Röthlein	747	49.98333	10.21667	369
+rothley	0	Rothley	1038	52.70916	-1.13739	359	Leicestershire
+	0	Rothley	1038	55.18333	-1.91667	100	Northumberland
+rothmuhl	1	Radiměř	743	49.6985	16.4407	310
+rothomagus	1	Rouen	1023	49.44313	1.09932	507
+rothrist	0	Rothrist	542	47.30508	7.89196	387
+rothrist dorf	1	Rothrist	542	47.30508	7.89196	387
+roths spur	1	Strathmore	3656	36.14551	-119.06066	345
+rothschild	0	Rothschild	3647	44.88719	-89.62012	373
+rothsey	1	Rothesay	1039	55.83648	-5.05508	364
+rothsurben	1	Żórawina	2582	50.9808	17.03671	332
+rothsville	0	Rothsville	3639	40.15121	-76.25107	348
+rothwasser	1	Červená Voda	743	50.04029	16.74268	347
+rothwell	0	Rothwell	1038	52.41667	-0.8	389
+	0	Rothwell	154	-27.21433	153.04676	355
+rothwesten	0	Rothwesten	746	51.38523	9.52266	331
+rotifunk	0	Rotifunk	3182	8.22591	-12.6776	369
+rotisvila	1	Rottenschwil	542	47.31375	8.36137	100
+rotkreuz	0	Rotkreuz	545	47.14283	8.4314	402
+rotleberode	1	Rottleberode	752	51.51636	10.94658	321
+rotmanka	0	Rotmanka	2581	54.27425	18.6038	325
+rotmistrivka	0	Rotmistrivka	3594	49.14828	31.71277	100
+rotmistrovka	1	Rotmistrivka	3594	49.14828	31.71277	100
+rotnacum	1	Ronse	255	50.74574	3.6005	438
+rotne	1	Rottne	2934	57.01667	14.9	338
+rotnes	0	Rotnes	2428	60.05707	10.86135	367
+roto	1	Rothau	1018	48.45687	7.20772	322
+rotonda	0	Rotonda	2554	6.49179	124.88616	343
+	0	Rotonda	1459	39.95215	16.03904	323
+	1	Rotonda West	3621	26.88368	-82.29009	394
+	2	Barrio La Rotonda	134	-25.08263	-65.53763	328
+rotonda vest	1	Rotonda West	3621	26.88368	-82.29009	394
+rotonda west	0	Rotonda West	3621	26.88368	-82.29009	394
+rotondella	0	Rotondella	1459	40.17136	16.52491	317
+rotondi	0	Rotondi	1461	41.03293	14.59548	348
+rotondo	2	San Giovanni Rotondo	1460	41.70643	15.7277	443
+rotorua	0	Rotorua	2463	-38.13874	176.24516	482
+rotorua nui a kahu	1	Rotorua	2463	-38.13874	176.24516	482
+rotostoy	1	Tekirdağ	3507	40.9781	27.51101	509
+rotova	0	Rótova	949	38.93205	-0.25765	311
+rotrist	1	Rothrist	542	47.30508	7.89196	387
+rotrou	2	Nogent-le-Rotrou	1019	48.32157	0.82177	412
+rots	0	Rots	1023	49.21235	-0.47319	315
+rotsansilta	1	Gorelovo	2778	59.77234	30.13455	405
+rotsej	1	Rothesay	1039	55.83648	-5.05508	364
+rotselaar	0	Rotselaar	255	50.95302	4.71665	418
+rotselaar wezemaal	1	Wezemaal	255	50.94848	4.75536	365
+rotselaer	1	Rotselaar	255	50.95302	4.71665	418
+rotselar	1	Rotselaar	255	50.95302	4.71665	418
+rotsester	1	Rochester	3645	43.15478	-77.61556	532
+	1	Rochester	3652	43.30453	-70.97562	448
+	1	Rochester	1038	51.38764	0.50546	446	Medway
+	1	Rochester	3644	42.68059	-83.13382	411
+rotsjegda	1	Rochegda	2822	62.6678	43.4133	338
+rotstein	2	Sohland am Rotstein	745	51.11643	14.78372	316
+rotsvil	1	Rothsville	3639	40.15121	-76.25107	348
+rotsvill	1	Rothsville	3639	40.15121	-76.25107	348
+rott	0	Rott	747	47.92008	12.08771	356
+rotta	0	Rotta	1466	45.16242	9.14564	311
+	2	La Rotta	1470	43.6585	10.67837	325
+rottach egern	0	Rottach-Egern	747	47.68966	11.77065	371
+rottakh egern	1	Rottach-Egern	747	47.68966	11.77065	371
+rottakh ehgern	1	Rottach-Egern	747	47.68966	11.77065	371
+rottalmjunster	1	Rotthalmünster	747	48.35825	13.20162	371
+rottanova	0	Rottanova	1462	45.14361	12.01849	302
+rottaro	2	Settimo Rottaro	1467	45.40776	7.99352	268
+rottefalle	1	Rottevalle	2410	53.14523	6.10411	315
+rottenacker	0	Rottenacker	748	48.23485	9.68956	334
+rottenaker	1	Rottenacker	748	48.23485	9.68956	334
+rottenakker	1	Rottenacker	748	48.23485	9.68956	334
+rottenbach	0	Röttenbach	747	49.66429	10.92607	367	49.66° N 10.93° E
+	0	Röttenbach	747	49.15	11.03333	346	49.15° N 11.03° E
+	0	Rottenbach	744	50.68782	11.16674	331
+rottenbuch	0	Rottenbuch	747	47.73333	10.96667	325
+rottenbukh	1	Rottenbuch	747	47.73333	10.96667	325
+rottenburg	0	Rottenburg	748	48.47629	8.93528	463
+	1	Rottenburg an der Laaber	747	48.70233	12.02717	389
+rottenburg an der laaber	0	Rottenburg an der Laaber	747	48.70233	12.02717	389
+rottenburg an der laber	1	Rottenburg an der Laaber	747	48.70233	12.02717	389
+rottenburg na labere	1	Rottenburg an der Laaber	747	48.70233	12.02717	389
+rottendorf	0	Rottendorf	747	49.7923	10.02593	372
+rottenman	1	Rottenmann	145	47.52529	14.35747	330
+rottenmann	0	Rottenmann	145	47.52529	14.35747	330
+rottenschwil	0	Rottenschwil	542	47.31375	8.36137	100
+rottenshvil	1	Rottenschwil	542	47.31375	8.36137	100
+rotterdam	0	Rotterdam	2408	51.9225	4.47917	594
+	0	Rotterdam	3645	42.78702	-73.97096	432
+	1	Constantia	3645	43.24785	-76.0002	308
+rottevalle	0	Rottevalle	2410	53.14523	6.10411	315
+rottgen	0	Röttgen	751	50.678	7.07132	373
+rotthalmuenster	1	Rotthalmünster	747	48.35825	13.20162	371
+rotthalmunster	0	Rotthalmünster	747	48.35825	13.20162	371
+rottingdean	0	Rottingdean	1038	50.80984	-0.05939	434
+rottingen	0	Röttingen	747	49.50969	9.97082	323
+rottleberode	0	Rottleberode	752	51.51636	10.94658	321
+rottne	0	Rottne	2934	57.01667	14.9	338
+rottofreno	0	Rottofreno	1463	45.05527	9.55007	327
+rottovilla	1	Rottweil	748	48.16783	8.62719	441
+rottweil	0	Rottweil	748	48.16783	8.62719	441
+	2	Zimmern ob Rottweil	748	48.1666	8.59436	378
+rotunda	0	Rotunda	2733	43.98333	24.31667	351
+	0	Rotunda	2734	47.48745	26.52466	332
+	0	Rotunda	2755	47.0221	26.96266	318
+	1	Rotonda	2554	6.49179	124.88616	343
+rotundus mons	1	Romont	555	46.69652	6.91898	372
+roturas	0	Roturas	959	41.66791	-4.11901	162
+rotvajl	1	Rottweil	748	48.16783	8.62719	441
+rotweil	1	Crvenka	2776	45.66098	19.45435	393
+rotz	0	Rötz	747	49.34316	12.52963	355
+	1	Retz	143	48.75712	15.95485	338
+rotzo	0	Rotzo	1462	45.8619	11.39619	271
+rou	1	Ruse	286	43.84872	25.9534	508
+rou fu	1	Juru	2305	5.31201	100.44229	409
+rou fu zai ye	1	Johor Jaya	2303	1.5392	103.8092	482
+rouached	0	Rouached	832	36.45774	6.04267	461
+rouad	1	Arwād	3271	34.85604	35.85854	100
+rouadi	0	Rouadi	1894	35.14119	-4.13631	100
+rouagian	1	Royan	1015	45.62811	-1.03153	428
+rouairoux	2	Labastide-Rouairoux	1027	43.4763	2.63929	327
+rouamankana	1	Rwamagana	2860	-1.9487	30.4347	467
+rouan	1	Rouen	1023	49.44313	1.09932	507
+rouana	1	Roanne	1020	46.03624	4.06802	460
+rouans	0	Rouans	1021	47.1854	-1.86022	336
+roubaix	0	Roubaix	1016	50.69421	3.17456	500
+roubak	1	Roebuck	3628	34.87957	-81.96621	334
+roubes	1	Roubaix	1016	50.69421	3.17456	500
+roubling	1	Roebling	3637	40.11594	-74.78627	357
+roubtsovsk	1	Rubtsovsk	2839	51.51473	81.20613	521
+roucas blanc	2	Marseille Roucas-Blanc	1026	43.27652	5.36519	327
+rouchovany	0	Rouchovany	739	49.07036	16.1076	309
+rouchowan	1	Rouchovany	739	49.07036	16.1076	309
+roud taun	1	Road Town	3733	18.42693	-64.62079	423
+roudbar	1	Khalīlābād	1421	36.80905	49.41486	402
+roudnice na labi	1	Roudnice nad Labem	738	50.42528	14.26175	410
+roudnice nad labem	0	Roudnice nad Labem	738	50.42528	14.26175	410
+roudnytsia	1	Rudnytsya	3592	48.25964	28.93372	306
+roudon	1	Rawdon	470	46.05007	-73.71587	372
+rouen	0	Rouen	1023	49.44313	1.09932	507
+	2	Sotteville-lès-Rouen	1023	49.40972	1.09005	449
+	2	Déville-lès-Rouen	1023	49.46942	1.05214	402
+rouergue	2	Villefranche-de-Rouergue	1027	44.35166	2.03702	415
+rouet	0	Rouet	1026	43.27808	5.39158	379
+	2	Carry-le-Rouet	1026	43.33139	5.15237	381
+roufe	1	Ronfe	2682	41.44146	-8.38412	369
+rouffach	0	Rouffach	1018	47.95786	7.30016	367
+rouffiac	1	Rouffiac-Tolosan	1027	43.66576	1.52521	320
+rouffiac tolosan	0	Rouffiac-Tolosan	1027	43.66576	1.52521	320
+rouffignac saint cernin de reilhac	0	Rouffignac-Saint-Cernin-de-Reilhac	1015	45.05	0.96667	318
+rouffire	1	Rouffiac-Tolosan	1027	43.66576	1.52521	320
+roufisk	1	Rufisque	3197	14.71542	-17.27334	547
+roufu zaiye	1	Johor Jaya	2303	1.5392	103.8092	482
+roug rivur	1	Rogue River	3665	42.43595	-123.172	335
+rouge	0	Rouge	469	43.80406	-79.16571	437
+	0	Rougé	1021	47.78291	-1.44782	337
+	0	Rõuge	896	57.72778	26.90972	266
+	2	Baton Rouge	3625	30.44332	-91.18747	536
+	2	Sainte-Foy–Sillery–Cap-Rouge	470	46.75756	-71.3491	475
+	2	Terrier Rouge	1258	19.63634	-71.95483	433
+	2	Terre Rouge	2233	-20.1283	57.53116	405
+	2	Pont-Rouge	470	46.75468	-71.69566	394
+	2	Cap-Rouge	470	46.74804	-71.3524	394
+	2	River Rouge	3644	42.27337	-83.13437	388
+	2	Pont Rouge	470	48.88332	-72.08247	388
+	2	Le Morne-Rouge	2145	14.7761	-61.13564	374
+	2	Rivière-Rouge	470	46.41679	-74.86596	367
+	2	Anse Rouge	1257	19.63382	-73.0553	365
+	2	La Pointe Rouge	1026	43.23853	5.37679	362
+	2	La Croix-Rouge	1026	43.33329	5.45403	350
+	2	Châteauneuf-le-Rouge	1026	43.48936	5.56921	333
+rouge river	1	River Rouge	3644	42.27337	-83.13437	388
+rouge terre	0	Rouge Terre	2233	-20.04333	57.56833	403
+rougemont	0	Rougemont	470	45.43338	-73.04914	317
+	0	Rougemont	1025	47.48211	6.35574	309
+	1	Rougemont-le-Château	1025	47.73532	6.9669	311
+rougemont le chateau	0	Rougemont-le-Château	1025	47.73532	6.9669	311
+rougiers	0	Rougiers	1026	43.39233	5.85112	306
+rouginki	1	Ruyigi	310	-3.47639	30.24861	404
+rouhaibe	1	Ar Ruḩaybah	3269	33.74424	36.70394	100
+rouhia	0	Rouhia	3437	35.69778	9.14561	367
+rouhling	0	Rouhling	1018	49.13888	7.00446	331
+rouiba	0	Rouiba	817	36.73829	3.28079	507
+rouillac	0	Rouillac	1015	45.77553	-0.06392	326
+rouille	0	Rouillé	1015	46.42042	0.04032	342
+rouillon	0	Rouillon	1021	48.00629	0.13527	339
+rouis	2	Sidi Bou Rouis	3437	36.17665	9.1235	352
+rouissat	0	Rouissat	848	31.92427	5.35018	491
+roujan	0	Roujan	1027	43.50471	3.31063	323
+roukchyn	1	Rukshyn	3609	48.48872	26.40028	354
+roukela	1	Rourkela	1387	22.22496	84.86414	544
+roul	1	Alto	3632	34.46732	-83.57378	307
+rouland park	1	Roeland Park	3623	39.03751	-94.63218	383
+roulans	0	Roulans	1025	47.31553	6.22901	303
+roulans le grand	1	Roulans	1025	47.31553	6.22901	303
+roulej	1	Rowley	3642	42.71676	-70.87866	315
+roulers	1	Roeselare	255	50.94653	3.12269	475
+roulet	2	Villa Roulet	116	-26.44328	-54.63924	303
+rouli	1	Rowley	3642	42.71676	-70.87866	315
+roullet saint estephe	0	Roullet-Saint-Estèphe	1015	45.58333	0.05	356
+roum	1	Rome	1469	41.89193	12.51133	667
+	1	Rome	3632	34.25704	-85.16467	456
+	1	Rome	3645	43.21285	-75.45573	451
+	1	Rhome	3618	33.05346	-97.47197	321
+rouma	1	Ruma	2776	45.00806	19.82222	451
+roumare	0	Roumare	1023	49.51008	0.97422	306
+roumat al hayyib	1	Rumat al-Hayb	1331	32.77749	35.30457	331
+roumazieres loubert	0	Roumazières-Loubert	1015	45.8869	0.58125	339
+roumdji	2	Guidan Roumdji	2348	13.6576	6.69567	438
+roumois	2	Le Bosc-Roger-en-Roumois	1023	49.28333	0.93333	350
+roun	1	Roan Mountain	3629	36.19623	-82.0704	314
+roun mauntin	1	Roan Mountain	3629	36.19623	-82.0704	314
+rouna	1	Rivne	3602	50.62036	26.23695	539
+round lake	0	Round Lake	3633	42.35336	-88.09341	427
+	2	Little Round Lake	3647	45.96495	-91.36795	304
+round lake beach	0	Round Lake Beach	3633	42.37169	-88.09008	445
+round lake heights	0	Round Lake Heights	3633	42.38002	-88.10425	344
+round lake park	0	Round Lake Park	3633	42.35697	-88.07675	387
+round prairie	1	Kahoka	3634	40.42032	-91.71961	331
+round rock	0	Round Rock	3618	30.50826	-97.6789	506
+round town	1	Circleville	3627	39.60062	-82.94601	414
+roundabout	1	Sayreville	3637	40.45927	-74.36098	465
+roundrock	1	Round Rock	3618	30.50826	-97.6789	506
+roundtown	1	Terenure	1329	53.30972	-6.28528	389
+roundup	0	Roundup	3664	46.44524	-108.5418	327
+rounok rapids	1	Roanoke Rapids	3636	36.46154	-77.65415	419
+rounterport	1	Roodepoort	3841	-26.1625	27.8725	551
+roura	0	Roura	1062	4.72874	-52.32495	335
+roure	0	Roure	1467	45.00214	7.13161	296
+rourella	1	Rourkela	1387	22.22496	84.86414	544
+rouret	2	Le Rouret	1026	43.67873	7.01521	355
+rouring spring	1	Roaring Spring	3639	40.33591	-78.39085	341
+rourkela	0	Rourkela	1387	22.22496	84.86414	544
+rourkera	1	Rourkela	1387	22.22496	84.86414	544
+rourki	1	Roorkee	1381	29.86632	77.89118	502
+rousaiika	1	Neápolis	1125	38.67144	21.36274	316
+rousbrugge haringhe	1	Roesbrugge-Haringe	255	50.9181	2.62538	300
+rousburg	1	Roseburg	3665	43.2165	-123.34174	434
+rousdehjl	1	Rosedale	3626	39.32011	-76.51552	428
+rouse	1	Ruse	286	43.84872	25.9534	508
+rouse hill	0	Rouse Hill	155	-33.68207	150.9154	360
+rouse point	1	Rouses Point	3645	44.99393	-73.36486	334
+rouseifa	1	Russeifa	1505	32.01778	36.04639	543
+rouseika	1	Neápolis	1125	38.67144	21.36274	316
+rouselare	1	Roeselare	255	50.94653	3.12269	475

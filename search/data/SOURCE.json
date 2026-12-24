@@ -1,0 +1,11 @@
+{
+  "version": "9b12d0181f73",
+  "licence": "CC BY 4.0",
+  "from": "https://download.geonames.org/export/dump/",
+  "sha256": {
+    "countryInfo.txt": "79f8f59ea01cbb40438bf1856dd6c2ff201f03f8fc72d0530b2646aaf603ef04",
+    "admin1CodesASCII.txt": "f8f097f17c62ce2d751a235be3cae5ca5d099c5794d8eab3afb0385f08f05813",
+    "admin2Codes.txt": "5fb2703af6f0055f038922f54f6601c7fbedcb1b2c0631da4c233a6f12bcfea7",
+    "cities1000.txt": "f5f558f7d1cf1e1e778982f16177f2035a9370f3a4859d7219dbce32758d428c"
+  }
+}

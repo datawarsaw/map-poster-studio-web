@@ -1,0 +1,1360 @@
+#9b12d0181f73
+czartorysk	1	Staryi Chortoryisk	3604	51.22536	25.87894	327
+czaslau	1	Čáslav	731	49.91099	15.38972	400
+czastary	0	Czastary	2576	51.25869	18.31953	301
+czaszyn	0	Czaszyn	2573	49.44854	22.2165	316
+czauk	1	Chauk	2106	20.89921	94.81784	496
+czausy	1	Chausy	458	53.80737	30.96584	399
+czb	1	Cruz Alta	380	-28.64397	-53.60633	477
+czchow	0	Czchów	2574	49.83726	20.68056	336
+czchowice	1	Czechowice-Dziedzice	2579	49.91342	19.00479	454
+cze	1	Coro	3716	11.40769	-69.67822	539
+czeboksary	1	Cheboksary	2830	56.13218	47.246	569
+czechohrad	1	Chekhohrad	3593	46.82747	35.1189	308
+czechow	1	Chekhov	2788	55.14552	37.46193	488
+czechowice	1	Czechowice-Dziedzice	2579	49.91342	19.00479	454
+czechowice dziedzice	0	Czechowice-Dziedzice	2579	49.91342	19.00479	454
+czechowice dzydzice	1	Czechowice-Dziedzice	2579	49.91342	19.00479	454
+czeczelnik	1	Chechelnyk	3592	48.21558	29.36469	370
+czeczersk	1	Chachersk	457	52.9164	30.9179	395
+czedzu	1	Jeju City	1679	33.50972	126.52194	569
+czegled	1	Cegléd	1276	47.17266	19.79952	456
+czehnchehn	1	Licheng	634	23.29549	113.82465	524
+czejan	1	Jieyang	634	23.5418	116.36581	628
+czelabinsk	1	Chelyabinsk	2799	55.1611	61.42877	608
+czeladz	0	Czeladź	2579	50.31542	19.07824	454
+czeladz piaski	1	Czeladź	2579	50.31542	19.07824	454
+czelldomolk	1	Celldömölk	1285	47.25713	17.15027	406
+czemerowce	1	Chemerivtsi	3603	49.00914	26.34002	372
+czemierniki	0	Czemierniki	2571	51.67298	22.63887	357
+czempin	0	Czempiń	2584	52.14404	16.76408	371
+czengczou	1	Zhengzhou	619	34.75778	113.64861	682
+czenstochau	1	Częstochowa	2579	50.79646	19.12409	539
+czepelare	1	Chepelare	272	41.73333	24.68333	374
+czerapundzi	1	Cherrapunjee	1384	25.30089	91.69619	407
+czeremcha	0	Czeremcha	2577	52.51667	23.35	342
+czerepowiec	1	Cherepovets	2790	59.13333	37.9	550
+czerkask	1	Starocherkasskaya	2786	47.24077	40.04186	371
+czerkasy	1	Cherkasy	3594	49.44452	32.05738	543
+czerkiesk	1	Cherkessk	2813	44.22375	42.04624	509
+czermin	0	Czermin	2573	50.33911	21.33356	320
+	0	Czermin	2584	51.95008	17.74957	290
+czerna	1	Cerna	1237	45.18194	18.68944	348
+czernacz	1	Crnac	1243	45.69611	17.93722	262
+czernawczyce	1	Charnawchytsy	455	52.21948	23.74043	338
+czernelica	1	Chernelytsia	3608	48.81302	25.42682	319
+czerniachowsk	1	Chernyakhovsk	2795	54.63345	21.81557	466
+czerniatyn	1	Cherniatyn	3608	48.66034	25.44832	349
+czernica	0	Czernica	2579	50.08391	18.40068	332
+	0	Czernica	2582	51.04609	17.2451	308
+czernice borowe	0	Czernice Borowe	2572	53.03197	20.71944	269
+czernichow	0	Czernichów	2574	49.9892	19.68115	323
+	0	Czernichów	2579	49.75443	19.20947	301
+czerniejewo	0	Czerniejewo	2584	52.4264	17.48925	342
+czerniejow	1	Cherniiv	3608	48.85589	24.71557	358
+czerniejowce	1	Chernivtsi	3592	48.54104	28.12465	343
+czerniewice	0	Czerniewice	2583	52.51157	19.08694	302
+	0	Czerniewice	2576	51.65419	20.15553	287
+czernihovia	1	Chernihiv	3607	51.50541	31.28656	545
+czernihow	1	Chernihiv	3607	51.50541	31.28656	545
+czernikowo	0	Czernikowo	2583	52.94688	18.93803	344
+czerniowce	1	Chernivtsi	3609	48.29045	25.93241	542
+czernogolowka	1	Chernogolovka	2788	56.00121	38.36492	431
+czernovicum	1	Chernivtsi	3609	48.29045	25.93241	542
+czernowitz	1	Chernivtsi	3609	48.29045	25.93241	542
+	1	Černovice	734	49.18232	16.63716	383
+czernya	1	Srpska Crnja	2776	45.72538	20.69008	374
+czersk	0	Czersk	2581	53.79589	17.97647	397
+czersk pomorski	1	Czersk	2581	53.79589	17.97647	397
+czersko	1	Czersk	2581	53.79589	17.97647	397
+czerwiensk	0	Czerwieńsk	2580	52.01289	15.42317	362
+czerwin	0	Czerwin	2572	52.94905	21.75842	285
+czerwinsk	1	Czerwieńsk	2580	52.01289	15.42317	362
+	1	Czerwińsk Nad Wisłą	2572	52.39828	20.3096	308
+czerwinsk nad wisla	0	Czerwińsk Nad Wisłą	2572	52.39828	20.3096	308
+czerwionka	1	Czerwionka-Leszczyny	2579	50.15007	18.67762	446
+czerwionka leszczyny	0	Czerwionka-Leszczyny	2579	50.15007	18.67762	446
+czerwonak	0	Czerwonak	2584	52.46459	16.98169	374
+czerwone	1	Chervone	3605	49.96201	28.87094	344
+czerwonka	0	Czerwonka	2578	53.91627	20.89685	304
+	0	Czerwonka	2572	52.89254	21.21494	220
+czerwonka wloscianska do 1999	1	Czerwonka	2572	52.89254	21.21494	220
+czerwonogrod	1	Sheptytskyi	3590	50.39403	24.23935	481
+czerwonohrad	1	Sheptytskyi	3590	50.39403	24.23935	481
+czerwony dwor	1	Raudondvaris	1805	54.94356	23.77141	363
+czeshou	1	Jieshou	617	33.26338	115.36108	515
+czesju	1	Jiexiu	620	37.02444	111.9125	535
+czeska lipa	1	Česká Lípa	741	50.68551	14.53764	456
+czeski cieszyn	1	Český Těšín	742	49.74613	18.62613	441
+czeskie budziejowice	1	České Budějovice	736	48.97447	14.47434	497
+czestochowa	0	Częstochowa	2579	50.79646	19.12409	539
+czh	1	Corozal	462	18.39375	-88.38849	399
+czian	1	Ji’an	635	27.11716	114.97927	573
+cziang maj	1	Chiang Mai	3322	18.79038	98.98468	510
+cziang raj	1	Chiang Rai	3326	19.90858	99.8325	490
+cziashan	1	Jiashan	629	30.84918	120.92583	484
+cziavan	1	Jiawang	615	34.43278	117.44194	513
+cziazi	1	Jiazi	634	22.87932	116.07318	511
+czichzhou	1	Jizhou	627	37.55054	115.56871	556
+czidu	1	Yidu	622	36.77121	118.42454	502
+czieshi	1	Jieshi	634	22.81027	115.83058	514
+czijuan	1	Jiyuan	619	35.08912	112.58815	538
+czilin	1	Jilin	639	43.84652	126.5608	628
+czilun	1	Keelung	3551	25.13089	121.74094	556
+czinan	1	Jinan	622	36.66833	116.99722	692
+	1	Xinyang	619	32.12278	114.06556	615
+	1	Jing’an	628	31.22	121.41583	567
+czinchan	1	Jinchang	613	38.50062	102.19379	536
+czinchehn	1	Jincheng	620	35.50222	112.83278	568
+	1	Jincheng	3553	24.43415	118.31712	457
+czinchzhou	1	Jinzhou	631	41.10778	121.14167	618	Jinzhou Shi
+	1	Jingzhou	625	30.35028	112.19028	602
+	1	Jinzhou	631	39.1	121.71667	533	Dalian Shi
+czinchzhun	1	Jinzhong	620	37.68403	112.75471	609
+czinczjan	1	Jinjiang	626	24.81978	118.57415	615
+czindehchzhehn	1	Jingdezhen	635	29.2947	117.20789	568
+czinfehn	1	Jinfeng	635	28.2385	116.60054	510
+czinin	1	Jining	622	35.405	116.58139	609
+	1	Jining	636	41.0275	113.10583	541
+czinkhua	1	Jinhua	629	29.10678	119.64421	617
+czinkhun	1	Yunjinghong	610	22.01479	100.79843	531
+czinlin	1	Jingling	625	30.65	113.1	535
+czinmehn	1	Jingmen	625	31.03361	112.20472	580
+czinsbarg	1	Chojna	2585	52.96389	14.42797	387
+czinsha	1	Jinsha	615	32.08982	121.07355	498
+czinshan	1	Jinshan	628	30.83556	121.29373	592
+czintai	1	Yintai	621	35.11524	109.09702	534
+czinzhi	1	Jingzhi	622	36.31	119.3875	510
+cziprowci	1	Chiprovtsi	280	43.38417	22.88083	329
+czirkvenicza	1	Crikvenica	1252	45.17722	14.69278	380
+cziselece	1	Kisielice	2578	53.60855	19.2635	335
+czishou	1	Jishou	623	28.31925	109.73346	501
+czishu	1	Jishu	639	44.31667	126.8	502
+czisi	1	Jixi	638	45.29322	130.96217	561
+czissek	1	Cisek	2586	50.28232	18.19988	317
+czitral	1	Chitral	2565	35.8518	71.78636	476
+cziupu	1	Jiupu	631	41.06667	122.95	509
+czizer	1	Cizer	2745	47.06667	22.88333	339
+czizhou	1	Yizhou	633	24.5	108.66667	519
+czjadin	1	Jiading	628	31.38575	121.24465	628
+czjai	1	Pizitou	3551	23.48556	120.44472	340
+czjajujguan	1	Jiayuguan	613	39.81121	98.28618	537
+czjamusy	1	Jiamusi	638	46.79711	130.31118	574
+czjanczin	1	Jijiang	624	29.28993	106.25001	529
+czjanjou	1	Jiangyou	614	31.76667	104.71667	510
+czjanmehn	1	Jiangmen	634	22.58333	113.08333	625
+czjanmen	1	Jiangmen	634	22.58333	113.08333	625
+czjanmyn	1	Jiangmen	634	22.58333	113.08333	625
+czjanshuj	1	Jianshui	610	24.2774	101.224	569
+czjanuin	1	Jiangyin	615	31.91102	120.26302	625
+czjaochzhou	1	Jiaozhou	622	36.28389	120.00333	579
+czjaoczjan	1	Jiaojiang	629	28.69844	121.47331	562
+czjaoczo	1	Jiaozuo	619	35.23925	113.23914	594
+czjaokheh	1	Jiaohe	639	43.72133	127.33473	509
+czjasin	1	Jiaxing	629	30.7522	120.75	607
+czjucjuan	1	Jiuquan	613	39.74318	98.51736	563
+czjuczjan	1	Jiujiang	635	29.70475	116.00206	607
+czjulun	1	Kowloon	1216	22.31667	114.18333	605
+czjutaj	1	Jiutai	639	44.15127	125.82975	524
+czk	1	Cascade Locks	3665	45.66984	-121.89064	307
+czl	1	Constantine	814	36.365	6.61472	565
+czlopa	0	Człopa	2585	53.08856	16.12098	338
+czluchow	0	Człuchów	2581	53.66722	17.35883	413
+czluchowo	1	Człuchów	2581	53.66722	17.35883	413
+czm	1	Cozumel	2279	20.50038	-86.94272	489
+czokurdach	1	Chokurdakh	2851	70.61828	147.89693	340
+czop	1	Chop	3599	48.4316	22.20446	394
+czoplenko	1	Czaplinek	2585	53.55775	16.23333	384
+czopowyczi	1	Chopovychi	3605	50.82969	28.95482	325
+czorcze	1	Cherche	3604	51.73964	24.87566	323
+czorne	1	Czarne	2581	53.6842	16.93834	378
+czornkowo	1	Czarnków	2584	52.90214	16.56413	406
+czorno dabrowka	1	Czarna Dąbrówka	2581	54.35631	17.56456	305
+czornobajiwka	1	Chornobaivka	3610	46.69641	32.54507	395
+czornuchy	1	Chornukhy	3595	50.26817	32.93602	340
+czornuchyne	1	Chornukhyne	3597	48.32281	38.51744	376
+czortkow	1	Chortkiv	3596	49.01701	25.79808	445
+czouchehn	1	Zoucheng	622	35.40056	116.96556	605
+czouchen	1	Zoucheng	622	35.40056	116.96556	605
+czr	1	Chara	2850	56.90328	118.25899	330
+czrepaj	1	Crepaja	2776	45.00984	20.63702	373
+czrepaja	1	Crepaja	2776	45.00984	20.63702	373
+czs	1	Cruzeiro do Sul	385	-7.62759	-72.67756	495
+czt	1	Carrizo Springs	3618	28.52193	-99.86061	377
+czu	1	Corozal	662	9.31847	-75.2933	460
+czudec	0	Czudec	2573	49.94487	21.84134	346
+czudowo	1	Chudovo	2817	59.12225	31.68125	424
+czudyn	1	Chudei	3609	48.05095	25.62212	372
+czukarica	1	Čukarica	2775	44.7825	20.42028	100
+czulow	0	Czułów	2574	50.05956	19.70106	305
+czuni	1	Zunyi	616	27.68667	106.90722	631
+czusowoj	1	Chusovoy	2783	58.28915	57.81261	470
+czw	1	Częstochowa	2579	50.79646	19.12409	539
+czx	1	Changzhou	615	31.77359	119.95401	652
+czybo	1	Zibo	622	36.79056	118.06333	667
+czygun	1	Zigong	614	29.34162	104.77689	610
+czyjan	1	Ziyang	614	30.12108	104.64811	596
+czynadijowo	1	Chynadiyovo	3599	48.48666	22.83368	383
+czynstochowy	1	Częstochowa	2579	50.79646	19.12409	539
+czyrwjunka leszczyny	1	Czerwionka-Leszczyny	2579	50.15007	18.67762	446
+czystylow	1	Chystyliv	3596	49.6095	25.56602	304
+czyzew	0	Czyżew	2577	52.79768	22.31237	343
+czyzew osada	1	Czyżew	2577	52.79768	22.31237	343
+czyzewo	1	Czyżew	2577	52.79768	22.31237	343
+czyzowice	0	Czyżowice	2579	49.9849	18.40433	350
+cтерлe	1	Sterlitamak	2800	53.63793	55.9533	543
+d aww smndrwnw aډnbra	1	Edinburgh of the Seven Seas	2958	-37.06757	-12.31155	346
+d bwټm	1	The Bottom	356	17.62652	-63.24971	270
+d c	1	Washington	3631	38.89511	-77.03637	614
+d d pwhې ځmkې kly	1	Blowing Point Village	68	18.17648	-63.09375	298
+d falې pratې skwnt	1	Fale old settlement	3396	-9.38516	-171.24675	211
+d jzyrې bndr	1	Island Harbour	65	18.25601	-63.0102	100
+d kak brn sˌar	1	City of Cockburn	151	-32.10261	115.84422	100
+d khtyځ aynډ kly	1	East End Village	67	18.23333	-63	283
+d kraljevec	1	Donji Kraljevec	1253	46.36734	16.64936	315
+d lomnica	1	Donja Lomnica	1238	45.71155	16.02137	321
+d martijanec	1	Martijanec	1255	46.26583	16.54	255
+d n	1	Dierkow-Neu	750	54.10571	12.16753	372
+d sawawې kly	1	Savave Village	3550	-8.02731	178.31351	278
+d shmaly ھyl kly	1	North Hill Village	64	18.20542	-63.07847	100
+d shny ځmkې kly	1	Sandy Ground Village	62	18.20118	-63.08998	245
+d snګy ځmkh	1	Stoney Ground	60	18.22026	-63.04607	100
+d stupnik	1	Donji Stupnik	1238	45.73971	15.85975	316
+d swt ھyl kly	1	South Hill Village	61	18.19201	-63.08779	100
+d town	1	Detroit	3644	42.33143	-83.04575	581
+d twګa kly	1	Toga Village	3545	-6.28764	176.31472	243
+d velez	1	Dalmacio Vélez	128	-32.60858	-63.58344	313
+d velez sarsfield	1	Dalmacio Vélez	128	-32.60858	-63.58344	313
+d w	1	Dierkow-West	750	54.10608	12.15041	278
+d wanzenoei	1	La Wantzenau	1018	48.65786	7.83068	376
+d wanzenoi	1	La Wantzenau	1018	48.65786	7.83068	376
+d wysټ aynډ kly	1	West End Village	56	18.17191	-63.14941	100
+da	0	Da	565	6.97453	-7.5465	366
+da an	1	Da-an Sur	2547	11.2612	122.4202	332
+da an banwa	1	Viejo Daan Banua	2547	10.90354	123.0597	361
+da an sur	0	Da-an Sur	2547	11.2612	122.4202	332
+da bac	0	Đà Bắc	3743	20.87714	105.25417	100
+da hueryee	1	Ulan Bator	2131	47.90771	106.88324	623
+da huryee	1	Ulan Bator	2131	47.90771	106.88324	623
+da jian 々 ding da jian 々	1	Ōmamachō-ōmama	1526	36.43181	139.27534	433
+da khure	1	Ulan Bator	2131	47.90771	106.88324	623
+da kure	1	Ulan Bator	2131	47.90771	106.88324	623
+da la ban	0	Da La Ban	2102	16.94398	96.3602	303
+da lat	0	Ðà Lạt	3752	11.94646	108.44193	541
+da nang	0	Da Nang	3766	16.06778	108.22083	611
+da naniግ	1	Da Nang	3766	16.06778	108.22083	611
+da noke san pya	0	Da Noke San Pya	2102	16.61758	96.21713	297
+da nyin gone	1	Da Nyin Kone	2102	16.93342	96.0931	406
+da nyin gone ward	1	Da Nyin Kone	2102	16.93342	96.0931	406
+da nyin kone	0	Da Nyin Kone	2102	16.93342	96.0931	406
+da nyin kone ward	1	Da Nyin Kone	2102	16.93342	96.0931	406
+da tangqu	1	Sé	2142	22.19089	113.54733	472
+da teh	0	Đạ Tẻh	3752	11.51148	107.49092	100
+da town	1	Culebra	2631	18.30301	-65.30099	317
+da ude no sa gwa nose	1	Hamilton	3645	42.82701	-75.54462	362
+da yei lu	0	Da Yei Lu	2102	16.43762	96.1941	329
+daa	1	Fort Belvoir	3619	38.7119	-77.14589	385
+daabrowa	1	Doubrava	742	49.85873	18.48018	305
+daaden	0	Daaden	749	50.73333	7.96667	365
+daaif	1	Ta’if	2871	21.27028	40.41583	584
+daail	1	Dā‘il	3270	32.75355	36.13076	447
+daaka	1	Dhaka	249	23.7104	90.40744	732
+daakeh haltso	1	Greenfield	3656	36.3208	-121.24381	424	Monterey County
+daakeh haltsooi	1	Dinuba	3656	36.54328	-119.38707	437
+daakehtahi	1	Somerton	3655	32.59644	-114.70968	418
+daako	0	Daako	570	6.07822	-5.18439	360
+daal	1	Dā‘il	3270	32.75355	36.13076	447
+daalac chebir	1	Dehalak’ Kebīr	942	15.68333	40.01667	340
+daan	0	Da’an	624	29.3831	106.01476	468
+	1	Dalai	639	45.5	124.3	497
+daan banua	1	Viejo Daan Banua	2547	10.90354	123.0597	361
+daan catmon	1	Catmondaan	2550	10.68692	124.01494	346
+daan zhen	1	Da’an	624	29.3831	106.01476	468
+daanbantayan	0	Daanbantayan	2550	11.24681	124.01462	498
+daanchang	1	Da’an	624	29.3831	106.01476	468
+daao	1	Tai O	1199	22.25515	113.86309	352
+daarwin	1	Darwin	153	-12.46113	130.84185	515
+dab	1	Dabou	578	5.32556	-4.37685	514
+	1	Daytona Beach	3621	29.21081	-81.02283	486
+	2	Suchy Dąb	2581	54.20809	18.76731	293
+daba	1	Dubbo	155	-32.24295	148.60484	464
+	1	Dibba Al-Hisn	9	25.61955	56.27291	442
+	1	Duba	2868	27.35134	35.69014	434
+	1	Mīnā’ Dabā	2473	25.65056	56.26516	399
+	1	Khulo	1049	41.64517	42.31464	295
+daba al hisn	1	Dibba Al-Hisn	9	25.61955	56.27291	442
+daba kunda	0	Daba Kunda	1101	13.31667	-14.3	312
+dabaa	2	El Dabaa	911	31.02819	28.44498	444
+dabaca	0	Dăbâca	2762	46.98333	23.66667	326
+dabachang	0	Dabachang	616	27.7425	108.34333	304
+dabadia	2	Sítio dAbadia	381	-14.80528	-46.25306	347
+dabagou	0	Dabagou	636	46.06946	121.91632	100
+dabagou zhen	1	Dabagou	636	46.06946	121.91632	100
+dabai	0	Dabai	2353	11.47651	5.20625	378
+dabaishu	1	Shuren	624	29.98661	107.73923	432
+dabaizhuang	0	Dabaizhuang	630	39.44472	117.38028	312
+dabajuro	0	Dabajuro	3716	11.02273	-70.67769	445
+dabakala	0	Dabakala	567	8.36321	-4.42863	426
+dabakla	1	Dabakala	567	8.36321	-4.42863	426
+daban	0	Daban	636	43.53333	118.66667	100
+daban zhen	1	Daban	636	43.53333	118.66667	100
+dabancheng	0	Dabancheng	611	43.35623	88.30464	100
+dabancheng qu	1	Dabancheng	611	43.35623	88.30464	100
+dabancheng zhen	1	Dabancheng	611	43.35623	88.30464	100
+dabanshan	1	Daban	636	43.53333	118.66667	100
+dabao	0	Dabao	613	33.4706	105.57654	398
+	1	Jinshan	624	29.66575	105.88206	404	29.67° N 105.88° E
+dabao zhen	1	Dabao	613	33.4706	105.57654	398
+dabaoan	1	Dabao’anzhen	630	39.89944	117.47639	342
+dabaoanzhen	0	Dabao’anzhen	630	39.89944	117.47639	342
+dabaochang	1	Jinshan	624	29.66575	105.88206	404	29.67° N 105.88° E
+dabaozi	0	Dabaozi	623	26.69556	109.44778	316
+dabaozi xiang	1	Dabaozi	623	26.69556	109.44778	316
+dabark	1	Debark’	971	13.15611	37.89806	467
+dabarq	1	Debark’	971	13.15611	37.89806	467
+dabaryky khaja	1	Dzhebariki-Khaya	2851	62.21084	135.84876	332
+dabas	0	Dabas	1276	47.18594	19.31091	425
+dabasata suma	1	Dzüünhövöö	2120	50.60977	92.4024	100
+dabash	1	Dabas	1276	47.18594	19.31091	425
+dabat	0	Dabat	971	12.98417	37.765	445
+	1	Amba Giorgis	971	12.76889	37.62389	444
+dabat 1	1	Amba Giorgis	971	12.76889	37.62389	444
+dabat 2	1	Dabat	971	12.98417	37.765	445
+dabbah	1	Ad Dabbah	2911	18.05	30.95	407
+dabbo	1	Dubbo	155	-32.24295	148.60484	464
+dabbotsford	2	Saint-Paul-d'Abbotsford	470	45.43541	-72.8827	346
+dabbs	1	South Boston	3619	36.69875	-78.9014	390
+dabburiya	0	Dabbūrīya	1331	32.69256	35.37123	392
+dabburiyah	1	Dabbūrīya	1331	32.69256	35.37123	392
+dabburye	1	Dabbūrīya	1331	32.69256	35.37123	392
+dabdou	1	Debdou	1895	33.98228	-3.04263	373
+dabeau	2	L'Isle-d'Abeau	1020	45.6196	5.22466	408
+dabego	0	Dabégo	569	4.9956	-5.97392	360
+dabei	1	Dubai	7	25.07725	55.30927	658
+dabeiba	0	Dabeiba	644	7.00017	-76.26915	436
+dabek	1	Dubuque	3648	42.50056	-90.66457	477
+dabel	0	Dabel	750	53.66112	11.90025	316
+	1	Dabhel	1392	20.40953	72.88339	472
+dabelba	1	Dabeiba	644	7.00017	-76.26915	436
+dabele	1	Débélé	571	10.61306	-6.59528	362
+daber	1	Dobra	2585	53.58625	15.30977	337	Powiat łobeski
+	1	Dobra	2585	53.48835	14.38617	298	Powiat policki
+dabestan e khvajeh marvast	1	Marvast	1444	30.47833	54.21167	397
+dabhade	1	Talegaon Dābhāde	1369	18.73502	73.67561	475
+dabhel	0	Dabhel	1392	20.40953	72.88339	472
+dabhoi	0	Dabhoi	1378	22.18333	73.43333	475
+dabhol	0	Dābhol	1369	17.58971	73.18001	396
+dabhra	1	Dabra	1382	21.78036	83.08237	390
+dabie	0	Dąbie	2585	53.40027	14.67644	382
+	0	Dąbie	2584	52.08668	18.8225	330
+	0	Dąbie	2582	51.10573	17.08108	278
+	0	Dąbie	2580	52.01056	15.15221	263
+dabie bartoszowice	2	Biskupin-Sępolno-Dąbie-Bartoszowice	2582	51.10833	17.09134	430
+dabiran	0	Dabīrān	1441	28.40612	54.18797	414
+dabizhuang	0	Dabizhuang	630	39.19306	117.25583	377
+dabizhuang zhen	1	Dabizhuang	630	39.19306	117.25583	377
+dabjaka	1	Dobbiaco	1468	46.72878	12.22225	338
+dabl springs	1	Double Springs	3617	34.14637	-87.40247	303
+dablin	1	Dublin	1329	53.33306	-6.24889	631
+	1	Dublin	3656	37.70215	-121.93579	476
+	1	Dublin	3627	40.09923	-83.11408	465
+	1	Dublin	3632	32.54044	-82.90375	421
+	1	Dublin	3618	32.08514	-98.34199	357
+	1	Dublin	3619	37.10568	-80.68534	343
+	1	Dublin	3652	42.90758	-72.06258	320
+dabnica kaszebsko	1	Dębnica Kaszubska	2581	54.37831	17.16116	351
+dabnik	2	Dolni Dabnik	297	43.4	24.43333	372
+dabo	0	Dabo	1317	-0.49306	104.56306	402
+	0	Dabo	3198	12.88333	-14.48333	378
+	0	Dabo	1018	48.65373	7.23611	346
+	1	Dubbo	155	-32.24295	148.60484	464
+daboh	0	Daboh	1377	26.00239	78.87658	426
+daboitie	1	Taboitien	578	5.93806	-4.84222	360
+daboitre	1	Taboitien	578	5.93806	-4.84222	360
+dabok	1	Dabo	1317	-0.49306	104.56306	402
+dabola	0	Dabola	1107	10.7433	-11.10778	447
+dabolim	0	Dabolim	1374	15.39911	73.8559	383
+dabong	0	Dabong	2308	5.37676	102.00968	349
+dabori	0	Dabori	570	5.83606	-5.43984	342
+dabos	2	Abū Dabos	1417	31.24917	48.62849	315
+dabou	0	Dabou	578	5.32556	-4.37685	514
+daboungbeu	1	Daoungbeu	566	6.76839	-6.85474	333
+dabouyo	1	Dagbao I	569	5.56025	-6.02111	434
+dabouzra	0	Dabouzra	566	6.93826	-5.98661	304
+dabra	0	Dabra	1377	25.88572	78.33221	479
+	0	Dabra	1382	21.78036	83.08237	390
+	0	Dabra	1301	-3.2453	138.5878	100
+dabra 7arqos	1	Debre Mark’os	971	10.35	37.73333	515
+dabra berham	1	Debre Birhan	971	9.67954	39.53262	517
+dabra berhan	1	Debre Birhan	971	9.67954	39.53262	517
+dabra markos	1	Debre Mark’os	971	10.35	37.73333	515
+dabra tabor	1	Debre Tabor	971	11.85	38.01667	510
+dabra wark	1	Debre Werk’	971	10.66667	38.16667	402
+dabra warq	1	Debre Werk’	971	10.66667	38.16667	402
+dabranka	1	Dobrianka	3607	52.06238	31.18264	351
+dabratvir	1	Dobrotvir	3590	50.20526	24.3835	381
+dabravica	1	Dubravica	1238	45.95686	15.73245	209
+dabrowa	0	Dąbrowa	2583	52.74668	17.94342	305
+	0	Dąbrowa	2586	50.68352	17.74957	305
+	1	Dąbrowa Tarnowska	2574	50.17462	20.98633	405
+	1	Dąbrowa Białostocka	2577	53.65364	23.34792	378
+	1	Tuczępy	2575	50.51676	20.99187	277
+	2	Jabłoń Dąbrowa	2577	52.91037	22.69665	368
+	2	Stara Dąbrowa	2585	53.42191	15.14405	280
+dabrowa bialostocka	0	Dąbrowa Białostocka	2577	53.65364	23.34792	378
+dabrowa chelminska	0	Dąbrowa Chełmińska	2583	53.17518	18.30537	315
+dabrowa gornicza	0	Dąbrowa Górnicza	2579	50.33394	19.20479	507
+dabrowa grodzienska wies	1	Dąbrowa Białostocka	2577	53.65364	23.34792	378
+dabrowa tarnowska	0	Dąbrowa Tarnowska	2574	50.17462	20.98633	405
+dabrowa zielona	0	Dąbrowa Zielona	2579	50.84394	19.55652	295
+dabrowica	1	Dubrovytsya	3602	51.57076	26.56369	397
+dabrowice	0	Dąbrowice	2576	52.31142	19.08437	312
+dabrowice lipiny	1	Dąbrowice	2576	52.31142	19.08437	312
+dabrowka	0	Dąbrówka	2572	52.48388	21.29794	274
+	2	Czarna Dąbrówka	2581	54.35631	17.56456	305
+dabrowka chelminska	1	Dąbrowa Chełmińska	2583	53.17518	18.30537	315
+dabrowno	0	Dąbrówno	2578	53.43408	20.03529	315
+dabu	1	Dabou	578	5.32556	-4.37685	514
+	1	Liucheng	633	24.66739	109.23547	100
+dabudasht	0	Dabudasht	1419	36.47982	52.45056	325
+dabuleni	0	Dăbuleni	2753	43.8	24.08333	414
+dabung	1	Dabong	2308	5.37676	102.00968	349
+daburija	1	Dabbūrīya	1331	32.69256	35.37123	392
+daburiyah	1	Dabbūrīya	1331	32.69256	35.37123	392
+daburiye	1	Dabbūrīya	1331	32.69256	35.37123	392
+daburiyya	1	Dabbūrīya	1331	32.69256	35.37123	392
+dabustu uula sumu	1	Dzüünhövöö	2120	50.60977	92.4024	100
+dabusutu somon	1	Dzüünhövöö	2120	50.60977	92.4024	100
+dabusutu uula	1	Dzüünhövöö	2120	50.60977	92.4024	100
+dabuzi	1	Dabaozi	623	26.69556	109.44778	316
+dabwali	0	Dabwāli	1372	29.94906	74.73832	479
+	2	Mandi Dabwāli	1372	29.96633	74.70025	472
+dabyan	1	Dhībān	3268	35.01498	40.51028	100
+dabzac	2	Saint-Ciers-d'Abzac	1015	45.03136	-0.2783	308
+dac	1	Dhaka	249	23.7104	90.40744	732
+dac khu kien hai	1	Kiên Hải	3754	9.97274	104.8475	437
+dac to	1	Đắk Tô	3763	14.66092	107.8389	100
+daca	1	Dhaka	249	23.7104	90.40744	732
+dacar	1	Dakar	3197	14.6937	-17.44406	672
+dacca	1	Dhaka	249	23.7104	90.40744	732
+dacca ramna	1	Ramna Maidan	249	23.73333	90.4	486
+daceyville	0	Daceyville	155	-33.92879	151.22577	279
+dacha	2	Nova Dacha	3588	48.5575	36.2157	312
+dachan	1	Dachang	628	31.30873	121.41526	557
+dachang	0	Dachang	628	31.30873	121.41526	557
+	0	Dachang	624	31.26861	109.8021	456
+	0	Dachang	627	39.88686	116.98203	100
+	1	Xiaochang	624	29.34272	108.51231	384
+dachang shandao	0	Dachang Shandao	631	39.27556	122.6	447
+dachang shandao zhen	1	Dachang Shandao	631	39.27556	122.6	447
+dachang zhen	1	Dachang	624	31.26861	109.8021	456
+dachangshan	1	Dachang Shandao	631	39.27556	122.6	447
+dachanum	1	Dachau	747	48.26	11.43402	460
+dachau	0	Dachau	747	48.26	11.43402	460
+dachbashi	1	Dağbaşı	3508	40.72763	39.91177	100
+dachen	1	Pingshu	627	38.69656	116.63909	100
+dacheng	0	Dacheng	618	19.50927	109.39275	493
+dacheng zhen	1	Dacheng	618	19.50927	109.39275	493
+dachi	1	Huwei	624	29.90565	107.63853	423
+	2	Karavayevi Dachi	3611	50.43044	30.43659	425
+	2	Vishnyakovskiye Dachi	2788	55.7647	38.13334	325
+dachi bucha	1	Bucha	3606	50.54741	30.20879	463
+dachi irpen	1	Irpin	3606	50.52201	30.24037	481
+dachi irpin	1	Irpin	3606	50.52201	30.24037	481
+dachi klavdiyevo	1	Klavdiievo-Tarasove	3606	50.58416	30.01134	367
+dachi kolotovo	1	Kulautuva	1805	54.94212	23.64218	316
+dachi vorzel	1	Vorzel	3606	50.5444	30.15305	384
+dachice	1	Dačice	736	49.08154	15.43727	386
+dachin	1	Daqing	638	46.58333	125	621
+dachios kolotovo	1	Kulautuva	1805	54.94212	23.64218	316
+dachiv	1	Dashiv	3592	49.00351	29.43971	359
+dachne	0	Dachne	3591	46.58226	30.54747	393
+	0	Dachne	3586	44.88448	34.98333	342
+dachneh	1	Dachne	3591	46.58226	30.54747	393
+dachni	1	Dachne	3591	46.58226	30.54747	393
+dachnoe	1	Dachnoye	2778	59.84167	30.25583	456
+	1	Dachne	3591	46.58226	30.54747	393
+	1	Dachnoye	2797	43.08468	44.7358	366
+	1	Dachne	3586	44.88448	34.98333	342
+dachnoye	0	Dachnoye	2778	59.84167	30.25583	456
+	0	Dachnoye	2797	43.08468	44.7358	366
+	1	Dachne	3591	46.58226	30.54747	393
+dachsbach	0	Dachsbach	747	49.64051	10.70652	326
+dachsen	0	Dachsen	543	47.66515	8.6179	317
+dachsenhausen	0	Dachsenhausen	749	50.25415	7.72725	303
+dachstein	0	Dachstein	1018	48.56127	7.53233	313
+	2	Ramsau am Dachstein	145	47.4215	13.65545	346
+dachswald	0	Dachswald	748	48.74524	9.11844	367
+dachuan	0	Dachuan	613	33.7162	104.4362	376
+	0	Dachuan	614	31.19821	107.50597	100
+dachwig	0	Dachwig	744	51.0777	10.85479	321
+dachzhou	1	Dazhou	614	31.2106	107.46308	620
+dacia romana	1	Daia Română	2741	46.01667	23.66667	349
+dacice	0	Dačice	736	49.08154	15.43727	386
+dacilor	2	Valea Dacilor	2760	44.19495	28.31776	279
+dacin	1	Daqing	638	46.58333	125	621
+dacine	1	Dachne	3591	46.58226	30.54747	393
+dacing	1	Daqing	638	46.58333	125	621
+dacne	1	Dachne	3591	46.58226	30.54747	393
+dacono	0	Dacono	3659	40.08471	-104.93942	368
+dacqui	2	Montechiaro d'Acqui	1467	44.59444	8.37865	166
+dacudao	0	Dacudao	2556	7.21528	125.47139	357
+dacula	0	Dacula	3632	33.98872	-83.89796	373
+dacyn	1	Daqing	638	46.58333	125	621
+daczne	1	Dachne	3591	46.58226	30.54747	393
+dad	0	Dād	1375	23.36909	73.8942	304
+	0	Dad	1284	47.51913	18.22627	301
+	1	Da Nang	3766	16.06778	108.22083	611
+dad nakued dupir	1	San Ignacio de Tupile	2487	9.29505	-78.15501	316
+dad siti	1	Dade City	3621	28.36472	-82.19592	384
+dadaab	0	Dadaab	1598	0.05244	40.30855	406
+dadadakallahalli	0	Dadadakallahalli	1370	12.38435	76.48233	323
+dadal	1	Bayan-Ovoo	2126	49.01667	111.63333	100
+dadamtu	0	Dadamtu	611	43.98028	81.31417	456
+dadamtu xiang	1	Dadamtu	611	43.98028	81.31417	456
+dadamutu	1	Dadamtu	611	43.98028	81.31417	456
+dadamutu xiang	1	Dadamtu	611	43.98028	81.31417	456
+dadan	1	Al-`Ula	2866	26.60853	37.92316	451
+dadan khan	2	Pind Dadan Khan	2564	32.58662	73.04456	448
+dadar	1	Deder	967	9.31168	41.44301	443
+	1	Dāvrapāda	1369	18.7961	73.07783	373
+dadara	1	Dadra	1392	20.32504	72.96618	412
+dadas	1	Dadaşköy	3497	39.94489	41.25465	100
+dadaskent	1	Dadaşköy	3497	39.94489	41.25465	100
+dadaskoey	0	Dadaşköy	3497	39.94489	41.25465	100
+dadaskoy	0	Dadaşköy	3497	39.94489	41.25465	100
+daday	0	Daday	3525	41.47866	33.46667	372
+dadda	2	Cassano d'Adda	1466	45.52637	9.51528	424
+	2	Cornate d'Adda	1466	45.62811	9.47378	395
+	2	Calusco d'Adda	1466	45.68841	9.47109	391
+	2	Vaprio d'Adda	1466	45.5764	9.52407	390
+	2	Rivolta d'Adda	1466	45.46962	9.51251	386
+	2	Spino d'Adda	1466	45.40086	9.48674	382
+	2	Fara Gera d'Adda	1466	45.55656	9.53656	382
+	2	Brignano Gera d'Adda	1466	45.54324	9.64424	377
+	2	Castiglione d'Adda	1466	45.21702	9.69279	366
+	2	Villa d'Adda	1466	45.71398	9.46165	366
+	2	Canonica d'Adda	1466	45.57568	9.54165	361
+	2	Paderno d'Adda	1466	45.67879	9.44491	358
+	2	Casirate d'Adda	1466	45.49535	9.56932	355
+	2	Misano di Gera d'Adda	1466	45.46946	9.62129	345
+	2	Pozzo d'Adda	1466	45.57258	9.50295	345
+	2	Arzago d'Adda	1466	45.48137	9.56415	342
+	2	Cervignano d'Adda	1466	45.37387	9.42405	332
+	2	Cavenago d'Adda	1466	45.28253	9.59872	323
+	2	Boffalora d'Adda	1466	45.35851	9.49628	323
+	2	Alaïli Ḏaḏḏa‘	763	12.42167	42.89556	317
+	2	Castelnuovo Bocca d'Adda	1466	45.11147	9.86359	316
+	2	Porto d'Adda	1466	45.66241	9.47563	303
+	2	Crotta d'Adda	1466	45.15888	9.85684	274
+dade	0	Dade	624	31.21288	108.34026	450
+	1	Deda	2754	46.93333	24.9	363
+dade city	0	Dade City	3621	28.36472	-82.19592	384
+dade city north	0	Dade City North	3621	28.38334	-82.19389	349
+dade city north cdp	1	Dade City North	3621	28.38334	-82.19389	349
+dade xiang	1	Dade	624	31.21288	108.34026	450
+dadeestlin hotsaa	1	Boulder City	3660	35.97859	-114.83249	419
+dadeguhe	0	Dadéguhé	566	6.51917	-6.75076	362
+dadeldhura	1	Amargaḍhi̇̄	2436	29.29922	80.58333	428
+daden	1	Daaden	749	50.73333	7.96667	365
+dadeng	0	Dadeng	626	24.54386	118.32753	340
+dades	2	Boumalne Dades	1896	31.37986	-5.98819	413
+dadeville	0	Dadeville	3617	32.83124	-85.76357	350
+dadhapatna	0	Dadhapatna	1387	20.41129	85.82704	370
+dadhar	0	Dadhar	2568	29.47489	67.65167	424
+dadhel	1	Dabhel	1392	20.40953	72.88339	472
+dadi	1	Amfíkleia	1127	38.63912	22.59171	348
+dadi bango	1	Daridougou	575	8.17492	-3.62796	356
+dadiangas	1	General Santos	2554	6.11278	125.17167	586
+dadiasse	0	Dadiassé	575	7.8128	-2.94769	327
+dadiassi	1	Dadiassé	575	7.8128	-2.94769	327
+dadiekro	0	Dadiékro	573	7.68058	-4.34516	301
+dadige	2	Albaredo d'Adige	1462	45.31859	11.27843	345
+	2	Santa Margherita d'Adige	1462	45.2121	11.55759	315
+	2	Piacenza d'Adige	1462	45.12749	11.54333	301
+dadion	1	Amfíkleia	1127	38.63912	22.59171	348
+dadiya	0	Dadiya	2380	9.61947	11.44118	386
+dadizeele	1	Dadizele	255	50.85138	3.09468	358
+dadizele	0	Dadizele	255	50.85138	3.09468	358
+dadlehj	1	Dudley	3642	42.0451	-71.93007	405
+dadli	1	Dudley	1038	52.5	-2.08333	530
+dadlis	1	Dudley	1038	52.5	-2.08333	530
+dado	0	Dado	2558	7.05	124.45972	372
+dadoma	1	Dodoma	3579	-6.17221	35.73947	618
+dadong	1	Xinxing	631	39.86694	124.12304	100
+dadonghe	1	Tiekuang	624	29.23969	107.43815	351
+dadonghe xiang	1	Tiekuang	624	29.23969	107.43815	351
+dadonvil	1	Dadonville	1019	48.15776	2.2715	331
+dadonville	0	Dadonville	1019	48.15776	2.2715	331
+dados	1	Dadus	2558	7.0575	124.32167	337
+dadra	0	Dadra	1392	20.32504	72.96618	412
+dadressio	0	Dadressio	568	5.50288	-2.83359	340
+dadri	0	Dādri	1366	28.55257	77.55403	485
+	1	Charkhi Dādri	1372	28.59166	76.27161	475
+	1	Gjadër – Dajc	77	41.88	19.59139	330
+dadu	0	Dadu	2566	26.73033	67.7769	530
+dadui	2	Ha’ergai Dadui	612	37.2515	100.42133	405
+dadukou	0	Dadukou	614	26.5479	101.70539	100
+	1	Xinshancun	624	29.486	106.47861	100
+dadukou jiedao	1	Dadukou	614	26.5479	101.70539	100
+dadukou qu	1	Xinshancun	624	29.486	106.47861	100
+dadungou	1	Xinxing	631	39.86694	124.12304	100
+dadunqiu	0	Dadunqiu	630	39.40611	117.03306	336
+dadus	0	Dadus	2558	7.0575	124.32167	337
+daduwal	0	Daduwāl	1383	31.20831	75.67022	350
+dadz siti	1	Dodge City	3623	37.7528	-100.01708	445
+dadzajfu	1	Dazaifu	1520	33.51278	130.52389	486
+dae	1	Daye	625	30.08333	114.95	594
+dae llas	1	Dallas	3618	32.78306	-96.80667	612
+daegeling	1	Dägeling	756	53.87808	9.53249	302
+daegu	0	Daegu	1682	35.87102	128.60121	637
+daegu kong hek chhi	1	Daegu	1682	35.87102	128.60121	637
+daegu si	1	Daegu	1682	35.87102	128.60121	637
+daehap	0	Daehap	1678	35.61365	128.47165	100
+daehli	1	Delhi	1393	28.65195	77.23149	704
+daehr	1	Dyer	3629	36.06673	-88.99395	336
+daehrsvill	1	Dyersville	3648	42.48444	-91.12291	362
+daein	2	El Daein	2928	11.46186	26.12583	542
+daeitsch oth	1	Audun-le-Tiche	1018	49.47217	5.9555	377
+daeiz	1	Bad Tölz	747	47.76111	11.5589	424
+daejeon	0	Daejeon	1671	36.35022	127.3848	616
+daejeon si	1	Daejeon	1671	36.35022	127.3848	616
+daejon	1	Daejeon	1671	36.35022	127.3848	616
+daek	2	Leuk Daek	1617	11.1751	105.2292	100
+dael	1	Dā‘il	3270	32.75355	36.13076	447
+	1	Aiello del Friuli	1464	45.87276	13.36038	334
+daellikon	1	Dällikon / Dällikon (Dorf)	543	47.43983	8.43813	290
+daellikon daellikon dorf	0	Dällikon / Dällikon (Dorf)	543	47.43983	8.43813	290
+daellikon dorf	1	Dällikon / Dällikon (Dorf)	543	47.43983	8.43813	290
+daema	0	Daema	1674	35.30183	126.57748	100
+daemmam	1	Dammam	2869	26.43442	50.10326	610
+daen	2	Chon Daen	3368	16.18953	100.85958	424
+daen din	2	Sawang Daen Din	3359	17.47531	103.45753	423
+daen sai	1	Dan Sai	3350	17.28011	101.14686	100
+daenew	0	Dänew	3418	39.26284	63.18429	419
+daeng	2	Din Daeng	3357	13.7904	100.57014	511
+	2	Wihan Daeng	3367	14.3416	100.99374	100
+	2	Pluak Daeng	3374	12.97167	101.2147	100
+	2	Nong Bua Daeng	3377	16.07978	101.80225	100
+	2	Thung Yang Daeng	3364	6.61822	101.4265	100
+	2	Non Din Daeng	3351	14.31353	102.74814	100
+	2	Non Daeng	3347	15.41061	102.54025	100
+	2	Don Mot Daeng	3355	15.37903	105.02786	100
+daeni	0	Dăeni	2750	44.83333	28.11667	340
+daenikon	0	Dänikon	543	47.44674	8.40648	323
+daenischenhagen	0	Dänischenhagen	756	54.42775	10.12596	353
+daer	1	Dyer	3629	36.06673	-88.99395	336
+daerah balkh	1	Balkh	22	36.75635	66.8972	506
+daerah hastings	1	Hastings	2465	-39.6381	176.84918	495
+daerah istimewa yogyakarta	1	Yogyakarta	1292	-7.80139	110.36472	557
+daerah khojali	1	Khojaly	181	39.91361	46.79213	376
+daerah khusus ibukota jakarta	1	Jakarta	1306	-6.21462	106.84513	723
+daerah maymana	1	Maymana	18	35.92139	64.78361	488
+daerentamuda	1	Dartmouth	1038	50.3522	-3.5794	375
+daerligen	1	Därligen	540	46.66175	7.80808	260
+daernae	1	Darnah	1871	32.76704	22.63669	501
+daersvill	1	Dyersville	3648	42.48444	-91.12291	362
+daertang	1	Dartang	609	31.93333	94	100
+daesan	0	Daesan	1675	35.34168	126.60327	100
+daesti	0	Dăeşti	2742	44.96786	24.11448	345
+	0	Dăești	2742	45.20107	24.38684	297
+	1	Prundeni	2742	44.73333	24.26667	366
+daet	0	Daet	2559	14.1122	122.9553	489
+	2	Pa Daet	3326	19.50489	99.99241	413
+daettwil	0	Dättwil	542	47.45506	8.28474	355
+daeuha	1	Doha	2724	25.28545	51.53096	584
+daeum	2	Ampil Pram Daeum	1632	13.26005	102.76972	411
+daeum doung	0	Daeum Doung	1629	10.703	104.64896	342
+dafchah	0	Dāfchāh	1421	37.35618	49.70114	313
+dafeng	1	Dazhong	615	33.19973	120.4578	493
+	1	Shanglin	633	23.43481	108.59793	100
+dafeng zhen	1	Shanglin	633	23.43481	108.59793	100
+dafengdong	0	Dafengdong	616	26.71194	107.81139	442
+dafengman	1	Fengman	639	43.82307	126.55777	100
+daffermo	2	Motta d'Affermo	1458	37.98096	14.30337	280
+dafin ajlend	1	Dauphin Island	3617	30.25548	-88.10972	310
+dafn	1	Daphne	3617	30.60353	-87.9036	440
+dafna	0	Dafna	1331	33.23013	35.63846	302
+dafnah	1	Dafna	1331	33.23013	35.63846	302
+dafneh	1	Dafna	1331	33.23013	35.63846	302
+dafni	1	Daphne	3617	30.60353	-87.9036	440
+	1	Dhafní	1130	37.95002	23.73437	436
+dafog	2	Umm Dafog	2920	10.46339	23.31748	383
+dafrahinou	1	Dafrahinou Darinsala	569	6.43243	-7.08849	412
+dafrahinou darinsala	0	Dafrahinou Darinsala	569	6.43243	-7.08849	412
+daftardar	1	Māri‘	3273	36.48259	37.19709	100
+daftaun	1	Dufftown	1039	57.44571	-3.12708	322
+dafu	1	Daphu	427	26.96667	89.38333	322
+dag	0	Dağ	3450	37.19306	30.50417	100
+daga	0	Daga	423	27.07529	89.87688	335
+dagabur	1	Degeh Bur	966	8.22056	43.55722	467
+dagadji	0	Dagadji	569	5.12569	-6.81483	433
+dagahabur	1	Degeh Bur	966	8.22056	43.55722	467
+dagahai	1	Dagshai	1368	30.88431	77.05228	348
+dagami	0	Dagami	2546	11.06083	124.90278	364
+dagan	2	Bet Dagan	1333	32.001	34.82974	385
+dagana	0	Dagana	3205	16.47667	-15.6	434
+	1	Massakory	3297	12.99809	15.73195	460
+dagang	2	Kampung Labohan Dagang	2302	2.80209	101.61963	348
+	2	Pelabuhan Dagang	1324	-1.1463	103.08494	100
+daganzo de arriba	0	Daganzo de Arriba	963	40.54293	-3.45457	386
+dagap	1	Dagup	2548	16.63722	120.44556	332
+dagar	1	Daggar	2565	34.51106	72.48438	100
+dagardi	0	Dağardı	3480	39.4308	28.99558	100
+dagash	1	Dragash	3797	42.0265	20.65333	454
+dagata	0	Dagâţa	2739	46.93333	27.18333	100
+dagatan	0	Dagatan	2557	14.0017	121.3767	347	Province of Quezon
+	0	Dagatan	2557	13.7389	121.199	342	Province of Batangas
+dagba	0	Dagba	571	9.24503	-5.96465	367
+dagbaboua	0	Dagbaboua	566	6.73594	-6.47014	322
+dagbao i	0	Dagbao I	569	5.56025	-6.02111	434
+dagbaple	0	Dagbaplé	571	9.57357	-5.82126	319
+dagbas	1	Zandak	2794	43.0571	46.45566	355
+dagbash	1	Zandak	2794	43.0571	46.45566	355
+dagbasi	0	Dağbaşı	3486	37.89825	39.33366	100
+	0	Dağbaşı	3508	40.72763	39.91177	100
+dagbeli	1	Dağ	3450	37.19306	30.50417	100
+dagbid	1	Dahbed	3691	39.7644	66.91626	391
+dagbit	1	Dahbed	3691	39.7644	66.91626	391
+dagbo	1	Dagbao I	569	5.56025	-6.02111	434
+dagbohio	1	Dagbao I	569	5.56025	-6.02111	434
+dagbouyo	1	Dagbao I	569	5.56025	-6.02111	434
+dagcagoin	1	Dazhasi	614	33.57795	102.96412	100
+dagcanglhamo	1	Langmusi	613	34.08778	102.62806	370
+dagda	0	Dagda	1861	56.09512	27.53723	325
+dagde	2	Le Cap d'Agde	1027	43.27796	3.51357	366
+dagdibi	1	Kurtuluş	3477	37.94317	28.61683	313
+dagdosu	1	Serhatta	3490	37.66278	42.14064	301
+dage	1	Fengning	627	41.21079	116.64039	100
+dageling	0	Dägeling	756	53.87808	9.53249	302
+dagenais	2	Le Mas-d'Agenais	1015	44.41108	0.21739	316
+dagenem	1	Dagenham	1038	51.55	0.16667	503
+dagenham	0	Dagenham	1038	51.55	0.16667	503
+dagesburg	1	Dabo	1018	48.65373	7.23611	346
+dagestanskie ogni	1	Dagestanskiye Ogni	2819	42.11585	48.19192	444
+dagestanskije ogni	1	Dagestanskiye Ogni	2819	42.11585	48.19192	444
+dagestanskiye ogni	0	Dagestanskiye Ogni	2819	42.11585	48.19192	444
+daggakraal	0	Daggakraal	3846	-27.13246	29.97635	420
+daggar	0	Daggar	2565	34.51106	72.48438	100
+daghagheleh	0	Daghāgheleh	1417	31.3889	48.68882	371
+dagheleh	1	Daghāgheleh	1417	31.3889	48.68882	371
+dagi	2	Süphan Dağı	3451	39.21152	42.8443	302
+dagisburgum	1	Dabo	1018	48.65373	7.23611	346
+dagita	1	Dagâţa	2739	46.93333	27.18333	100
+dagjuehsn	1	Duquesne	3634	37.07673	-94.45939	324
+dagkizilca	0	Dağkızılca	3454	38.311	27.39081	100
+dagkoy	1	Dağ	3450	37.19306	30.50417	100
+daglas	1	Douglas	1353	54.15	-4.48333	472
+	1	Douglas	3655	31.34455	-109.54534	422
+	1	Douglas	3632	31.50881	-82.84987	407
+	1	Douglas	3666	42.75969	-105.38221	382
+	1	Douglass	3623	37.51946	-97.01281	323
+	1	Douglas	3644	42.64336	-86.20059	311
+daglas khils	1	Douglass Hills	3624	38.23785	-85.55274	375
+daglasa	1	Douglas	1353	54.15	-4.48333	472
+daglasas	1	Douglas	1353	54.15	-4.48333	472
+daglaso	1	Douglas	1353	54.15	-4.48333	472
+daglasvil	1	Douglasville	3632	33.7515	-84.74771	452
+dagliano	2	Civitella d'Agliano	1469	42.60296	12.18624	277
+daglica	0	Dağlıca	3482	37.43179	42.77611	311
+	0	Dağlıca	3449	37.36658	44.08528	100
+daglik	1	Çey	3449	37.2621	44.04086	411
+daglish	0	Daglish	151	-31.95177	115.8088	285
+dagman	1	Damgan	1022	47.51981	-2.57781	315
+dagmersellen	0	Dagmersellen	548	47.21405	7.98519	352
+dagmerzelen	1	Dagmersellen	548	47.21405	7.98519	352
+dagmerzellen	1	Dagmersellen	548	47.21405	7.98519	352
+dagneux	0	Dagneux	1020	45.8514	5.0778	361
+dagnieu	1	Dagneux	1020	45.8514	5.0778	361
+dagnijer	1	La Daguenière	1021	47.41934	-0.43128	312
+dagogna	2	Cavaglio D'Agogna	1467	45.61317	8.48613	311
+	2	Fontaneto D'Agogna	1467	45.64347	8.47879	308
+	2	Castello d'Agogna	1466	45.23456	8.68714	303
+	2	Vaprio D'Agogna	1467	45.60322	8.55402	296
+dagohoy	0	Dagohoy	2550	9.90016	124.28322	344
+dagombaan	1	Dagumba-an	2552	8.15306	124.59083	382
+dagomys	0	Dagomys	2821	43.66974	39.66863	430
+dagon	1	Yangon	2102	16.80528	96.15611	665
+dagordo	2	Canale d'Agordo	1462	46.35693	11.91429	286
+dagotiere	0	Dagotière	2231	-20.24476	57.56188	387
+dagpadou	1	Dakpadou	569	5.25664	-6.06774	417
+dagquillan	1	Digkilaan	2554	8.25111	124.31722	364
+dagri	2	Villa d'Agri	1459	40.35426	15.8277	356
+	2	San Martino d'Agri	1459	40.23913	16.05216	274
+dagro	2	Forza d'Agrò	1458	37.91539	15.33409	272
+dagsbourg	1	Dabo	1018	48.65373	7.23611	346
+dagsburg	1	Dabo	1018	48.65373	7.23611	346
+dagshai	0	Dagshai	1368	30.88431	77.05228	348
+dagu	1	Datong	620	40.09361	113.29139	649
+dagua	0	Dagua	643	3.65716	-76.68899	409
+	2	Olho d'Água	359	-7.22778	-37.75056	378
+	2	Olhos d'Água	378	-17.39694	-43.57333	373
+	2	Pingo-d’Água	378	-19.72805	-42.41136	367
+	2	Mãe d'Água	359	-7.25861	-37.42694	356
+dagua das cunhas	2	Olho d’Água das Cunhãs	362	-4.13873	-45.11881	425
+dagua das flores	2	Olho d'Água das Flores	366	-9.53611	-37.29389	433
+dagua do borges	2	Olho d'Água do Borges	364	-5.95639	-37.70556	359
+dagua do casado	2	Olho d'Água do Casado	366	-9.50194	-37.83389	393
+dagua do piaui	2	Olho d'Água do Piauí	367	-5.84139	-42.575	342
+dagua grande	2	Olho d'Água Grande	366	-10.05833	-36.81667	364
+daguan	0	Daguan	624	29.255	106.97694	431	29.25° N 106.98° E
+	0	Daguan	624	30.5547	107.80603	403	30.55° N 107.81° E
+	1	Cuihua	610	27.73766	103.85738	100
+daguan zhen	1	Daguan	624	30.5547	107.80603	403	30.55° N 107.81° E
+daguao	0	Daguao	2632	18.22635	-65.68322	318
+daguas	0	Daguas	2498	-6.22667	-77.74056	178
+dagueniere	1	La Daguenière	1021	47.41934	-0.43128	312
+daguikoi	0	Daguikoi	578	6.28497	-3.98031	346
+daguilar	0	D’Aguilar	154	-26.98333	152.8	278
+daguioman	0	Daguioman	2560	17.45093	120.91505	331
+daguit	0	Daguit	2559	14.1895	122.7266	353
+dagultu	2	Trinità d'Agultu	1457	40.98589	8.91377	311
+dagultu e vignola	2	Trinità d'Agultu e Vignola	1457	40.98377	8.91562	331
+daguma	0	Daguma	2554	6.60345	124.5702	358
+dagumba an	0	Dagumba-an	2552	8.15306	124.59083	382
+dagunahi	1	Muscle Shoals	3617	34.74481	-87.66753	414
+dagup	0	Dagup	2548	16.63722	120.44556	332
+dagupan	0	Dagupan	2548	16.04313	120.33325	523
+	0	Dagupan	2555	17.70039	121.50448	336
+dagupan city	1	Dagupan	2548	16.04313	120.33325	523
+dagupan lakanbalen	1	Dagupan	2548	16.04313	120.33325	523
+dagupanas	1	Dagupan	2548	16.04313	120.33325	523
+dagwa	1	Daru	2536	-9.07786	143.20893	418
+dagyolu	0	Dağyolu	3471	39.53845	39.90765	100
+dagze	0	Dagzê	609	29.67329	91.34531	451
+dah azkaniiii	1	La Mesa	3656	32.76783	-117.02308	478
+dah cheshmeh	1	Deh Cheshmeh	1435	32.22709	50.55414	366
+dah daazkidi hayazhi	1	San Carlos	3656	37.50716	-122.26052	448
+dah woozh biteeh ndishchii nastlah	1	Idyllwild-Pine Cove	3656	33.74429	-116.72587	359
+dahab	0	Dahab	923	28.48208	34.49505	390
+dahabas	1	Dahab	923	28.48208	34.49505	390
+dahahron	1	Dhahran	2869	26.28864	50.11396	500
+dahali	0	Dahali	1386	26.09694	91.49835	392
+dahan e carf	1	Dahan-e Jarf	34	34.92891	68.46273	100
+dahan e jarf	0	Dahan-e Jarf	34	34.92891	68.46273	100
+dahan e jarufu	1	Dahan-e Jarf	34	34.92891	68.46273	100
+dahana	1	Ḩukūmatī Dahanah-ye Ghōrī	46	35.90617	68.48869	352
+dahana ghori	1	Ḩukūmatī Dahanah-ye Ghōrī	46	35.90617	68.48869	352
+dahana i ghori	1	Ḩukūmatī Dahanah-ye Ghōrī	46	35.90617	68.48869	352
+dahanae ghori	1	Ḩukūmatī Dahanah-ye Ghōrī	46	35.90617	68.48869	352
+dahanah ye ghori	2	Ḩukūmatī Dahanah-ye Ghōrī	46	35.90617	68.48869	352
+dahanak	2	Now Dahānak	48	35.62398	70.00511	100
+dahaneh now dezh	1	Nowdezh	1439	27.52728	57.45709	375
+dahaneh sar	1	Dahaneh Sar-e Shījān	1421	37.42784	49.5751	301
+dahaneh sar e sheykhan	1	Dahaneh Sar-e Shījān	1421	37.42784	49.5751	301
+dahaneh sar e shijan	0	Dahaneh Sar-e Shījān	1421	37.42784	49.5751	301
+dahaneh ye ghowri	1	Ḩukūmatī Dahanah-ye Ghōrī	46	35.90617	68.48869	352
+dahaneh ye nowdezh	1	Nowdezh	1439	27.52728	57.45709	375
+dahani we jariፍ	1	Dahan-e Jarf	34	34.92891	68.46273	100
+dahanjerd	1	Dahnejerd	1433	34.9662	48.50455	301
+dahanu	0	Dāhānu	1369	19.96778	72.71263	470
+dahar	2	Kebri Dahar	966	6.74	44.27806	466
+daharki	0	Daharki	2566	28.05361	69.70249	496
+daharpara	0	Dahārpāra	253	23.24299	89.18393	344
+dahasuhiss	1	Daḩasuways	3802	15.72389	50.72944	100
+dahasuways	0	Daḩasuways	3802	15.72389	50.72944	100
+dahat	1	Dabat	971	12.98417	37.765	445
+dahay	0	Dahay	2554	6.39067	124.71464	388
+dahba bikooh	1	Toquerville	3658	37.25332	-113.28467	318
+dahba tohi	1	Naples	3658	40.42691	-109.4993	335
+dahbanli bibaah	1	Chowchilla	3656	37.123	-120.26018	427
+dahbed	0	Dahbed	3691	39.7644	66.91626	391
+dahe	0	Dahe	624	31.50302	109.62094	392
+	1	Tianhe	624	31.28761	108.19341	417
+	1	Ziyuan	633	26.03767	110.63911	100
+dahebei	1	Ningchegu	630	39.15889	117.6625	378
+dahedian	0	Dahedian	613	33.65333	106.04972	392
+dahegam	0	Dahegām	1378	23.16903	72.82161	463
+daheli	0	Daheli	1378	20.2697	72.87884	402
+dahi	0	Dahi	1377	22.11217	74.5879	393
+	2	Aḑ Ḑaḩī	3817	15.21518	43.0702	100
+dahiepa kehi	0	Dahiépa-Kéhi	570	6.21256	-5.84627	339
+dahigouine	1	Dakougoume	565	7.10375	-7.98071	333
+dahili	0	Dahili	569	5.50267	-6.78421	382
+dahira	0	Dahira	566	6.54137	-6.32131	399
+dahiri	0	Dahiri	569	5.26206	-5.52897	404
+dahiropa	1	Kpapekou	570	6.25143	-5.95054	360
+dahiskid yazhi	1	Loma	3659	39.19581	-108.81316	311
+dahiyat al barid	2	Ar Rām wa Ḑāḩiyat al Barīd	2669	31.84945	35.2342	440
+dahlac chebir	1	Dehalak’ Kebīr	942	15.68333	40.01667	340
+dahlak kebir	1	Dehalak’ Kebīr	942	15.68333	40.01667	340
+dahlem	0	Dahlem	755	52.4581	13.28702	393
+	0	Dahlem	751	50.38607	6.54768	363
+dahlen	0	Dahlen	745	51.36495	12.99881	372
+dahlenburg	0	Dahlenburg	754	53.1884	10.73738	354
+dahlenburg flecken	1	Dahlenburg	754	53.1884	10.73738	354
+dahlenwarsleben	0	Dahlenwarsleben	752	52.19519	11.53736	316
+dahlewitz	0	Dahlewitz	753	52.32093	13.44007	339
+dahlgren	0	Dahlgren	3619	38.33124	-77.05109	343
+dahlhausen	0	Dahlhausen	751	51.427	7.14808	381
+dahli	1	Delhi	1393	28.65195	77.23149	704
+dahlonega	0	Dahlonega	3632	34.53259	-83.98491	381
+dahmani	0	Dahmani	3435	35.94388	8.82778	449
+	2	Douar Dahmani	3426	37.09556	9.8075	440
+dahme	0	Dahme	753	51.87008	13.42743	377
+	0	Dahme	756	54.2218	11.08478	305
+dahme mark	1	Dahme	753	51.87008	13.42743	377
+dahn	0	Dahn	749	49.15098	7.77843	370
+dahna	1	Ḩukūmatī Dahanah-ye Ghōrī	46	35.90617	68.48869	352
+dahnejerd	0	Dahnejerd	1433	34.9662	48.50455	301
+dahny jrf	1	Dahan-e Jarf	34	34.92891	68.46273	100
+dahod	1	Dohad	1378	22.83283	74.25986	508
+dahopa	0	Dahopa	570	6.15742	-5.8486	331
+dahoua	0	Dahoua	565	6.68253	-7.34761	370
+dahra	1	Dara	3209	15.34844	-15.47993	466
+	2	Ndibène Dahra	3209	15.3338	-15.4766	452
+dahran	1	Dhahran	2869	26.28864	50.11396	500
+dahua	0	Dahua	633	23.73773	107.9941	100
+dahuaishu	0	Dahuaishu	620	36.26556	111.67528	100
+dahuaishu zhen	1	Dahuaishu	620	36.26556	111.67528	100
+dahuangba	1	Mengman	610	22.32157	100.88785	428
+dahuangbu	1	Dahuangpu	630	39.44111	117.27778	310
+dahuangpu	0	Dahuangpu	630	39.44111	117.27778	310
+dahuangshan	0	Dahuangshan	615	34.29341	117.34436	465
+dahuek	1	Dihok	1398	36.86608	42.9879	553
+dahuk	1	Dihok	1398	36.86608	42.9879	553
+dai	2	Bình Đại	3751	10.18964	106.69149	100
+dai bac	1	Taipei	3551	25.05306	121.52639	720
+dai cuong	0	Đại Cường	3766	15.85	108.08333	393
+dai dong	0	Đại Đồng	3766	15.87439	108.02133	403
+	1	Datong	620	40.09361	113.29139	649
+	1	Taitung	3551	22.75991	121.14457	501
+dai dou	1	Beijing	637	39.9075	116.39723	758
+dai ha	2	Ming Wah Dai Ha	1209	22.27778	114.23108	373
+dai keng	1	Daqing	638	46.58333	125	621
+dai khanh	1	Daqing	638	46.58333	125	621
+dai khau	1	Daegu	1682	35.87102	128.60121	637
+dai loc	0	Đại Lộc	3766	15.88214	108.12092	421
+	1	Nghèn	3738	18.45119	105.77969	428
+dai mo	0	Dại Mỗ	3739	20.988	105.767	478
+dai nam	1	Tainan	3551	22.99259	120.20507	627
+dai nang	1	Tainan	3551	22.99259	120.20507	627
+dai nghia	0	Đại Nghĩa	3766	15.87901	108.08903	403
+	0	Đại Nghĩa	3739	20.68667	105.74471	100
+dai phuoc an	1	Đại Quang	3766	15.86667	108.05	403
+dai quang	0	Đại Quang	3766	15.86667	108.05	403
+dai son	1	Taishan	634	22.25135	112.7799	516
+dai tan	0	Đại Tân	3766	15.83333	108.05	377
+dai trung	1	Taichung	3551	24.1469	120.6839	645
+dai tu	1	Thị Trấn Đại Từ	3742	21.63384	105.63766	525
+dai vehlli	1	Day Valley	3656	37.03578	-121.86246	353
+dai xian	1	Shangguan	620	39.06901	112.92913	100
+daia	0	Daia	2737	44	25.98333	349
+daia nova	1	Daya Nueva	949	38.11313	-0.76028	318
+daia romana	0	Daia Română	2741	46.01667	23.66667	349
+daia romina	1	Daia Română	2741	46.01667	23.66667	349
+daia vella	1	Daya Vieja	949	38.1048	-0.73804	248
+daiano	0	Daiano	1468	46.30161	11.44908	284
+	2	Castel d'Aiano	1463	44.27751	11.00097	277
+daiba	0	Daiba	1528	35.62772	139.77326	344
+daicheng	1	Pingshu	627	38.69656	116.63909	100
+daicoviciu	2	Constantin Daicoviciu	2735	45.55	22.15	346
+daiden	1	Daejeon	1671	36.35022	127.3848	616
+daido	1	Datong	620	40.09361	113.29139	649
+daiello	2	Serra d'Aiello	1456	39.09004	16.12612	266
+daier	2	Sakiet ed Daier	3440	34.79435	10.80617	510
+daif	2	Dayr Abū Ḑa‘īf	2669	32.45601	35.36164	374
+daigo	0	Daigo	1521	36.76667	140.35	420
+daigono	1	Daejeon	1671	36.35022	127.3848	616
+daigyoji	0	Daigyōji	1520	33.59811	130.85118	370
+daihai	0	Daihai	636	40.52111	112.49306	100
+daihai zhen	1	Daihai	636	40.52111	112.49306	100
+daiji	1	Taiji	1508	33.58333	135.95	345
+daik	1	Daik Lingga	1317	-0.21451	104.61824	100
+daik ciu	1	Dezhou	622	37.44661	116.36706	583
+daik iong	1	Deyang	614	31.13019	104.38198	587
+daik lingga	0	Daik Lingga	1317	-0.21451	104.61824	100
+daik u	0	Daik-u	2103	17.79506	96.66983	459
+daikan yama	1	Daikan’yamachō	1528	35.65125	139.70502	332
+daikanyama	1	Daikan’yamachō	1528	35.65125	139.70502	332
+daikanyamacho	0	Daikan’yamachō	1528	35.65125	139.70502	332
+daikyu	1	Daegu	1682	35.87102	128.60121	637
+dail	0	Dā‘il	3270	32.75355	36.13076	447
+	2	Cap-d'Ail	1026	43.72126	7.40556	370
+dail bheithe	1	Dalbeattie	1039	54.93278	-3.82271	363
+dail che	1	Dalkeith	1039	55.89317	-3.06806	410
+dail cheith	1	Dalkeith	1039	55.89317	-3.06806	410
+dail mfhaolain	1	Dalmellington	1039	55.32419	-4.402	315
+dail ruigh	1	Dalry	1039	55.70956	-4.72167	375
+dail ruighe	1	Dalry	1039	55.70956	-4.72167	375
+dailekh	0	Dailekh	2438	28.84434	81.71011	432
+dailiman	1	Deylamān	1421	36.88887	49.90568	324
+dailing	0	Dailing	638	47.02389	129.01904	100
+dailing jiedao	1	Dailing	638	47.02389	129.01904	100
+dailing qu	1	Dailing	638	47.02389	129.01904	100
+dailpara	0	Dailpāra	248	20.81373	92.31014	318
+daima estate	2	Imara Daima Estate	1569	-1.32323	36.88021	472
+daimi	1	Sürekli	3465	37.19633	40.39847	333
+daimiel	0	Daimiel	951	39.07004	-3.61498	427
+daimus	0	Daimús	949	38.96667	-0.15	335
+daimuz	1	Daimús	949	38.96667	-0.15	335
+dain	2	Pont-d'Ain	1020	46.05583	5.33974	346
+dainava kaunas	0	Dainava (Kaunas)	1805	54.91525	23.96831	455
+daine ii	0	Dainé II	565	7.42997	-7.60525	373
+daing	2	Ta Gun Daing	2102	16.74474	95.88041	350
+daingean	0	Daingean	1329	53.29611	-7.28944	302
+daingean ui chuis	1	Dingle	1328	52.14083	-10.26889	331
+daingerfield	0	Daingerfield	3618	33.03179	-94.72187	339
+daingerfild	1	Daingerfield	3618	33.03179	-94.72187	339
+dainville	0	Dainville	1016	50.28097	2.72603	375
+daiquitin	1	Daykitin	2553	13.27073	121.91086	344
+dair az zaur	1	Deir ez-Zor	3268	35.33588	40.14084	543
+dair balut	1	Dayr Ballūţ	2669	32.06551	35.02451	355
+daira	1	Dayrah	7	25.27143	55.30207	530
+daira de meghila	2	Mehdia daira de meghila	830	35.43058	1.75714	450
+daira din panah	0	Daira Din Panah	2564	30.57053	70.93722	417
+daira din pannah mustaqil	1	Daira Din Panah	2564	30.57053	70.93722	417
+dairago	0	Dairago	1466	45.5658	8.86265	374
+dairah	1	Dayrah	7	25.27143	55.30207	530
+daire	2	Castro Daire	2681	40.8984	-7.93381	368
+daireaux	0	Daireaux	114	-36.60023	-61.74997	414
+dairen	1	Dalian	631	38.91222	121.60222	687
+dairi	1	Dahiri	569	5.26206	-5.52897	404
+dairo	0	Dairo	570	5.66059	-5.47393	385
+dairut	1	Dayrūţ	921	27.55642	30.81057	501
+dairut el mahatta	1	Dayrūţ	921	27.55642	30.81057	501
+dairy farm	0	Dairy Farm	2953	1.36639	103.77449	390
+dairy flat	0	Dairy Flat	2454	-36.66667	174.65	371
+dairy valley	1	Cerritos	3656	33.85835	-118.06479	470
+dairyland	1	La Palma	3656	33.8464	-118.04673	420
+dais	2	Qaryat ad Da‘īs	3807	13.9877	44.2749	100
+daisem	1	Deidesheim	749	49.40782	8.18445	358
+daisen	0	Daisen	1550	39.44116	140.48961	496
+	1	Boryeong	1677	36.34931	126.59772	497
+	1	Mikuriya	1517	35.51242	133.49737	419
+daisen chhi	1	Daisen	1550	39.44116	140.48961	496
+daisendorf	0	Daisendorf	748	47.71265	9.26783	318
+daishan	0	Daishan	629	30.24589	122.19895	100
+daisy	1	Soddy-Daisy	3629	35.2359	-85.19079	412
+daisy hill	0	Daisy Hill	154	-27.63026	153.15784	352
+	1	Hillston	155	-33.48266	145.53525	316
+daitari	0	Daitari	1387	21.1	85.75	362
+daito	0	Daitō	1534	34.71378	135.62033	508
+daitocho	0	Daitōchō	1534	34.71542	135.62012	280
+daitsch oth	1	Audun-le-Tiche	1018	49.47217	5.9555	377
+daix	0	Daix	1025	47.35081	5.00052	316
+daixi	0	Daixi	626	26.8125	119.11417	311
+daixian	1	Shangguan	620	39.06901	112.92913	100
+daiyienz	1	Taiyuan	620	37.86944	112.56028	672
+daiyir	1	Bandar-e Deyr	1440	27.8399	51.9378	438
+daiyue	0	Daiyue	620	39.52038	112.81684	100
+daiyue zhen	1	Daiyue	620	39.52038	112.81684	100
+daiz	1	Bad Tölz	747	47.76111	11.5589	424
+daizhuang	0	Daizhuang	615	34.51389	117.85278	463
+dajabon	0	Dajabón	806	19.54811	-71.70821	422
+dajal	0	Dajal	2564	29.55769	70.37614	530
+dajan	2	Bayt Dajan	2669	32.19303	35.37127	354
+dajan tangluk	0	Dajan Tangluk	1310	-8.6458	115.2389	100
+dajbol	1	Diboll	3618	31.18713	-94.78104	373
+dajc	0	Dajç	78	41.99167	19.41056	100
+	0	Dajç	77	41.91556	19.60444	100
+	2	Gjadër – Dajc	77	41.88	19.59139	330
+dajci	1	Dajç	78	41.99167	19.41056	100
+	1	Dajç	77	41.91556	19.60444	100
+dajcisau	1	Deizisau	748	48.7122	9.3861	382
+dajcizau	1	Deizisau	748	48.7122	9.3861	382
+dajdeskhajm	1	Deidesheim	749	49.40782	8.18445	358
+dajedi	1	Dajiedhi	2273	20.3121	-98.93956	331
+dajehrsvill	1	Dyersville	3648	42.48444	-91.12291	362
+dajeon loehoer	1	Dayeuhluhur	1295	-7.2594	108.6108	100
+dajer	1	Dyer	3622	41.4942	-87.52171	421
+	1	Dyer	3629	36.06673	-88.99395	336
+dajersberg	1	Dyersburg	3629	36.03452	-89.38563	423
+dajeuh loehoer	1	Dayeuhluhur	1295	-7.2594	108.6108	100
+dajeuh luhur	1	Dayeuhluhur	1295	-7.2594	108.6108	100
+daji	0	Daji	1641	-12.32583	44.48861	343
+dajia	0	Dajia	616	26.36667	108.85	399
+dajianchang	0	Dajianchang	630	39.47778	117.08306	304
+dajiaozui	1	Tai Kok Tsui	1204	22.32146	114.163	453
+dajie	0	Dajie	610	24.29623	102.75064	100
+	1	Weiyuan	610	23.46831	100.68354	100
+dajie zhen	1	Dajie	610	24.29623	102.75064	100
+dajiedhi	0	Dajiedhi	2273	20.3121	-98.93956	331
+dajiedi	1	Dajiedhi	2273	20.3121	-98.93956	331
+dajin	0	Dajin	624	31.50955	108.44579	451
+dajin zhen	1	Dajin	624	31.50955	108.44579	451
+dajinchang	1	Dajin	624	31.50955	108.44579	451
+dajk	1	Dike	3648	42.46415	-92.62825	311
+dajker khajts	1	Dyker Heights	3645	40.62149	-74.00958	424
+dajla	1	Dakhla	940	23.68477	-15.95798	503
+	1	Dakhla	1901	30.41145	-9.55344	445
+dajmel	1	Daimiel	951	39.07004	-3.61498	427
+dajmond bar	1	Diamond Bar	3656	34.02862	-117.81034	476
+dajmond springs	1	Diamond Springs	3656	38.69463	-120.81494	404
+dajmondkhed	1	Diamondhead	3635	30.39464	-89.36394	391
+dajmund bar	1	Diamond Bar	3656	34.02862	-117.81034	476
+dajne	1	Daýna	3412	38.19219	57.00729	307
+dajning	1	Deining	747	49.22556	11.53968	363
+dajnste	1	Deinste	754	53.52903	9.44376	336
+dajnuba	1	Dinuba	3656	36.54328	-119.38707	437
+dajnze	1	Deinze	255	50.98175	3.53096	447
+dajr az zaur	1	Deir ez-Zor	3268	35.33588	40.14084	543
+dajr ehz zaur	1	Deir ez-Zor	3268	35.33588	40.14084	543
+dajr ez zaur	1	Deir ez-Zor	3268	35.33588	40.14084	543
+dajro	1	Daireaux	114	-36.60023	-61.74997	414
+dajsen	1	Daisen	1550	39.44116	140.48961	496
+dajsen japonija	1	Daisen	1550	39.44116	140.48961	496
+dajslingen	1	Deißlingen	748	48.1123	8.60736	379
+dajssingen	1	Deißlingen	748	48.1123	8.60736	379
+dajt	0	Dajt	80	41.39361	19.91583	100
+dajti	1	Dajt	80	41.39361	19.91583	100
+dajtingen	1	Deitingen	546	47.21515	7.6188	333
+dajton	1	Dighton	3642	41.81399	-71.12032	380
+	1	Dayton	3643	43.54972	-70.57555	326
+dajtona bich shors	1	Daytona Beach Shores	3621	29.17609	-80.98283	364
+dajtono	1	Dayton	3627	39.75895	-84.19161	513
+dajuda	2	Itaporanga d'Ajuda	371	-10.99806	-37.31056	454
+dajzart	1	Dysart	3648	42.17166	-92.3063	313
+dajzendorf	1	Daisendorf	748	47.71265	9.26783	318
+dak cheung	0	Dak Cheung	1735	15.46667	107.26667	356
+dak ciu	1	Dazhou	614	31.2106	107.46308	620
+dak dam	0	Dak Dam	1625	12.42107	107.30858	307
+dak doa	0	Đăk Đoa	3755	13.99501	108.11207	100
+dak glei	0	Đắk Glei	3763	15.08642	107.73577	100
+dak ha	0	Đắk Hà	3763	14.51345	107.92102	100
+dak khill	1	Duck Hill	3635	33.63318	-89.71119	309
+dak mam	0	Đắk Mâm	3752	12.45789	107.86246	100
+dak mil	0	Đắk Mil	3752	12.44957	107.62237	100
+dak por	0	Dak Por	1628	11.4498	104.18947	344
+dak rve	0	Đắk Rve	3763	14.50717	108.2473	100
+dak song	0	Đắk Song	3752	12.25518	107.60924	100
+dak to	0	Đắk Tô	3763	14.66092	107.8389	100
+daka	1	Dhaka	249	23.7104	90.40744	732
+dakaa	1	Dakar	3197	14.6937	-17.44406	672
+dakabin	0	Dakabin	154	-27.22594	152.99097	324
+dakah	1	Dhaka	249	23.7104	90.40744	732
+dakar	0	Dakar	3197	14.6937	-17.44406	672
+dakara	1	Dakar	3197	14.6937	-17.44406	672
+dakaras	1	Dakar	3197	14.6937	-17.44406	672
+dakaro	1	Dakar	3197	14.6937	-17.44406	672
+dakarta	1	Jakarta	1306	-6.21462	106.84513	723
+dakatia	0	Dākātia	253	23.20445	89.19627	355
+dakbanwa sang la carlota	1	La Carlota	2547	10.4242	122.9212	483
+dakbanwa sang talisay	1	Talisay	2547	10.7375	122.9666	504
+dakbanwa syudad sang bago	1	Bago City	2547	10.53333	122.83333	529
+dakbayan sa bacolod	1	Bacolod City	2547	10.66667	122.95	566
+dakbayan sa baguio	1	Baguio	2560	16.41639	120.59306	544
+dakbayan sa bayawan	1	Bayawan	2550	9.3649	122.804	510
+dakbayan sa bayugan	1	Bayugan	2561	8.75611	125.7675	504
+dakbayan sa bislig	1	Bislig	2561	8.21528	126.31639	500
+dakbayan sa bombay	1	Mumbai	1369	19.07283	72.88261	710
+dakbayan sa butuan	1	Butuan	2561	8.94917	125.54361	549
+dakbayan sa cagayan de oro	1	Cagayan de Oro	2552	8.48222	124.64722	587
+dakbayan sa calapan	1	Calapan	2553	13.4117	121.1803	482
+dakbayan sa calbayog	1	Calbayog City	2546	12.0668	124.5962	483
+dakbayan sa cavite	1	Cavite City	2557	14.48369	120.89878	506
+dakbayan sa chihuahua	1	Chihuahua	2290	28.63528	-106.08889	597
+dakbayan sa cotabato	1	Cotabato	2558	7.22361	124.24639	558
+dakbayan sa dagupan	1	Dagupan	2548	16.04313	120.33325	523
+dakbayan sa dapitan	1	Dapitan	2551	8.6561	123.4227	494
+dakbayan sa davao	1	Davao	2556	7.07306	125.61278	627
+dakbayan sa dipolog	1	Dipolog	2551	8.56697	123.33471	497
+dakbayan sa esfahan	1	Isfahan	1428	32.65246	51.67462	619
+dakbayan sa gaza	1	Gaza	2668	31.50161	34.46672	561
+dakbayan sa general santos	1	General Santos	2554	6.11278	125.17167	586
+dakbayan sa gingoog	1	Gingoog	2552	8.82778	125.09972	514
+dakbayan sa iligan	1	Iligan	2552	8.2289	124.24344	553
+dakbayan sa kerman	1	Kerman	1439	30.28321	57.07879	576
+dakbayan sa la carlota	1	La Carlota	2547	10.4242	122.9212	483
+dakbayan sa laoag	1	Laoag	2548	18.1978	120.5957	505
+dakbayan sa lapu lapu	1	Lapu-Lapu City	2550	10.31028	123.94944	570
+dakbayan sa londres	1	City of London	1038	51.51279	-0.09184	391
+dakbayan sa lucena	1	Lucena	2557	13.93139	121.61722	536
+dakbayan sa malaybalay	1	Malaybalay	2552	8.1575	125.12778	479
+dakbayan sa malolos	1	Malolos	2549	14.8443	120.81039	543
+dakbayan sa mandaue	1	Mandaue City	2550	10.32361	123.92222	552
+dakbayan sa manila	1	Manila	2562	14.6042	120.9822	650
+dakbayan sa naga	1	Naga	2559	13.61917	123.18139	524
+dakbayan sa olongapo	1	Olongapo	2549	14.82917	120.28278	534
+dakbayan sa ormoc	1	Ormoc	2546	11.00639	124.6075	538
+dakbayan sa puerto princesa	1	Puerto Princesa	2553	9.73917	118.73528	535
+dakbayan sa qazvin	1	Qazvin	1429	36.26877	50.0041	552
+dakbayan sa qom	1	Qom	1446	34.6401	50.8764	595
+dakbayan sa san fernando	1	San Fernando	2549	15.03425	120.68445	540
+	1	San Fernando	2548	16.61591	120.31663	492
+dakbayan sa sugbo	1	Cebu City	2550	10.31672	123.89071	598
+dakbayan sa surigao	1	Surigao	2561	9.789	125.495	494
+dakbayan sa tacloban	1	Tacloban	2546	11.24333	125.00472	541
+dakbayan sa tagbilaran	1	Tagbilaran City	2550	9.65556	123.85219	494
+dakbayan sa talisay	1	Toledo	2550	10.3773	123.6386	532
+	1	Talisay	2547	10.7375	122.9666	504
+dakbayan sa tandag	1	Tandag	2561	9.07833	126.19861	446
+dakbayan sa tanjay	1	Tanjay	2550	9.5162	123.158	493
+dakbayan sa toledo	1	Toledo	2550	10.3773	123.6386	532
+dakbayan sa valencia	1	NIA Valencia	2552	7.90639	125.09417	535
+dakbayan sa valparaiso	1	Valparaíso	586	-33.036	-71.62963	545
+dakbayan sa victorias	1	Victorias	2547	10.90154	123.0705	494
+dakbayan sa vigan	1	Vigan	2548	17.57472	120.38694	469
+dakbayan sa yazd	1	Yazd	1444	31.89722	54.3675	568
+dakbayan sa zamboanga	1	Zamboanga	2551	6.91028	122.07389	601
+dake onsen	0	Dake-onsen	1535	37.60609	140.35512	394
+dakeng	1	Tai Hang	1209	22.27851	114.1922	406
+dakeonsen	1	Dake-onsen	1535	37.60609	140.35512	394
+dakhab	1	Dahab	923	28.48208	34.49505	390
+dakhabon	1	Dajabón	806	19.54811	-71.70821	422
+dakhan e zhaf	1	Dahan-e Jarf	34	34.92891	68.46273	100
+dakhan e zharf	1	Dahan-e Jarf	34	34.92891	68.46273	100
+dakhani dzharf	1	Dahan-e Jarf	34	34.92891	68.46273	100
+dakhau	1	Dachau	747	48.26	11.43402	460
+dakhbed	1	Dahbed	3691	39.7644	66.91626	391
+dakhbet	1	Dahbed	3691	39.7644	66.91626	391
+dakhi nau	1	Deh-e Now	38	34.74767	69.04784	100
+dakhiedi	1	Dajiedhi	2273	20.3121	-98.93956	331
+dakhil	1	Dikhil	760	11.10454	42.36971	452
+dakhinpara	1	Dakshinpāra	248	20.75729	92.33341	362
+dakhla	0	Dakhla	940	23.68477	-15.95798	503
+	0	Dakhla	1901	30.41145	-9.55344	445
+dakhlah	1	Dakhla	940	23.68477	-15.95798	503
+dakhna	1	Lakhnā	1366	26.64822	79.1477	406
+dakhod	1	Dohad	1378	22.83283	74.25986	508
+dakhra	1	Dara	3209	15.34844	-15.47993	466
+dakhran	1	Dhahran	2869	26.28864	50.11396	500
+dakhsbakh	1	Dachsbach	747	49.64051	10.70652	326
+dakhuk	1	Dihok	1398	36.86608	42.9879	553
+dakingari	0	Dakingari	2353	11.64809	4.06177	410
+dakk	1	Dhaka	249	23.7104	90.40744	732
+dakka	1	Dhaka	249	23.7104	90.40744	732
+dakkae	1	Dhaka	249	23.7104	90.40744	732
+dakke	1	Dhaka	249	23.7104	90.40744	732
+dakkhin magura	1	Dakshin Māgura	253	23.77842	89.00764	319
+dakkhinpara	1	Dakshinpāra	248	20.75729	92.33341	362
+dako	1	Dhaka	249	23.7104	90.40744	732
+dakono	1	Dacono	3659	40.08471	-104.93942	368
+dakor	0	Dākor	1378	22.75268	73.14967	441
+dakoro	0	Dakoro	2348	14.51056	6.765	460
+dakota	0	Dakota	3647	43.99025	-89.35651	309
+	1	Dakota City	3648	42.72219	-94.19718	292
+dakota city	0	Dakota City	3651	42.41555	-96.41836	328
+	0	Dakota City	3648	42.72219	-94.19718	292
+dakota crossing	0	Dakota Crossing	474	49.81272	-97.08246	380
+	1	Fort Lincoln	3631	38.92233	-76.95636	380
+dakota djuns	1	Dakota Dunes	3646	42.48749	-96.48642	341
+dakota dunes	0	Dakota Dunes	3646	42.48749	-96.48642	341
+dakota duns	1	Dakota Dunes	3646	42.48749	-96.48642	341
+dakota ridge	0	Dakota Ridge	3659	39.61638	-105.13934	453
+dakota ridzh	1	Dakota Ridge	3659	39.61638	-105.13934	453
+dakota siti	1	Dakota City	3651	42.41555	-96.41836	328
+	1	Dakota City	3648	42.72219	-94.19718	292
+dakotah	1	Dakota City	3648	42.72219	-94.19718	292
+dakotaurbo	1	Dakota City	3648	42.72219	-94.19718	292
+dakouepleu	0	Dakouépleu	565	7.18522	-7.5726	362
+dakougoume	0	Dakougoume	565	7.10375	-7.98071	333
+dakoulitrohoin	0	Dakoulitrohoin	570	5.97105	-5.59673	316
+dakoutun	0	Dakoutun	630	39.58333	117.22889	377
+dakovacka	2	Satnica Ðakovačka	1248	45.35583	18.37806	309
+dakovacka satnica	1	Satnica Ðakovačka	1248	45.35583	18.37806	309
+dakovacka slatnica	1	Satnica Ðakovačka	1248	45.35583	18.37806	309
+dakovacki	2	Selci Ðakovački	1248	45.30917	18.35028	315
+dakovacki selci	1	Selci Ðakovački	1248	45.30917	18.35028	315
+dakovica	1	Gjakovë	3798	42.38028	20.43083	497
+dakovo	0	Đakovo	1248	45.30833	18.41056	423
+dakpadou	0	Dakpadou	569	5.25664	-6.06774	417
+dakri	1	Dokri	2566	27.37421	68.09715	510
+daks	1	Dax	1015	43.71032	-1.05366	435
+daksbakh	1	Dachsbach	747	49.64051	10.70652	326
+daksbari	1	Duxbury	3642	42.04177	-70.67226	418
+daksburu	1	Duxbury	3642	42.04177	-70.67226	418
+dakshin char fasson	1	Uttar Char Fasson	253	22.22647	90.71275	468
+dakshin magura	0	Dakshin Māgura	253	23.77842	89.00764	319
+dakshin rajapur	1	Sarankhola	253	22.31006	89.79113	456
+dakshinpara	0	Dakshinpāra	248	20.75729	92.33341	362
+dakuban	1	Tacloban	2546	11.24333	125.00472	541
+dakula	1	Dacula	3632	33.98872	-83.89796	373
+	2	Parian Dakula	2558	5.55667	120.77194	360
+dal	1	Gyál	1276	47.38449	19.2214	438
+	1	Aḑ Ḑāli‘	3806	13.69572	44.73137	417
+	1	Dalj	1248	45.48438	18.9861	346
+	1	Laakso	989	60.19219	24.91364	304
+	2	Berg en Dal	2411	51.82167	5.91667	329
+dala	0	Dala	93	-11.03333	20.2	388
+	0	Dala	109	-13.78333	16.71667	388
+	0	Dala	613	33.88333	103.33333	333
+	1	Tála	725	34.83632	32.43097	322
+dala cachiba	1	Dala Cachibo	104	-10.4652	14.64595	100
+dala cachibo	0	Dala Cachibo	104	-10.4652	14.64595	100
+dalaas	0	Dalaas	150	47.12446	9.99104	300
+dalaba	0	Dalaba	1111	10.69249	-12.24967	400
+dalaban	1	Da La Ban	2102	16.94398	96.3602	303
+dalabo	1	Silo Number 1	2528	-8.03727	145.88479	308
+dalacant	2	Sant Joan d'Alacant	949	38.40148	-0.43623	434
+dalachow	0	Dalachów	2586	51.07732	18.5784	312
+dalad qi	1	Shulinzhao	636	40.39278	110.02694	100
+dalaga	2	Sapang Dalaga	2552	8.5399	123.5624	344
+dalaguete	0	Dalaguete	2550	9.7612	123.5349	391
+dalai	0	Dalai	639	45.5	124.3	497
+dalai hob	1	Dalain Hob	636	41.96528	101.06389	423
+dalai hob zhen	1	Dalain Hob	636	41.96528	101.06389	423
+dalai sain shanda	1	Saynshand	2127	44.88239	110.11631	430
+dalaihubu	1	Dalain Hob	636	41.96528	101.06389	423
+dalaihubu zhen	1	Dalain Hob	636	41.96528	101.06389	423
+dalain hob	0	Dalain Hob	636	41.96528	101.06389	423
+dalainur	1	Jalai Nur	636	49.45	117.7	503
+dalaki	0	Dālakī	1440	29.4294	51.2931	381
+dalakovo	0	Dalakovo	2832	43.23759	44.58964	400
+dalam	2	Teluk Dalam	1289	0.5729	97.8034	441
+	2	Teluk Dalam	1316	0.53275	103.26645	100
+	2	Gunungmegang Dalam	1311	-3.44968	103.8699	100
+	2	Blang Dalam	1290	4.89615	95.61974	100
+dalama	0	Dalama	3477	37.79028	28.06639	326
+dalaman	0	Dalaman	3470	36.76591	28.8028	429
+dalan dsadagad	1	Dalandzadgad	2125	43.57083	104.425	440
+dalan dzadagad	1	Dalandzadgad	2125	43.57083	104.425	440
+dalan tszadagad	1	Dalandzadgad	2125	43.57083	104.425	440
+dalan tzadagad	1	Dalandzadgad	2125	43.57083	104.425	440
+dalan zadagad	1	Dalandzadgad	2125	43.57083	104.425	440
+dalandzadgad	0	Dalandzadgad	2125	43.57083	104.425	440
+dalane	2	Hauge i Dalane	2425	58.34361	6.28121	333
+dalangbo	0	Dalangbo	571	9.06605	-5.61332	328
+dalangin	0	Dalangin	2551	7.85056	122.57833	350
+dalanjargalan	1	Tsomog	2127	45.91667	109.06667	100
+dalankebu	1	Dalain Hob	636	41.96528	101.06389	423
+dalanzadgad	1	Dalandzadgad	2125	43.57083	104.425	440
+dalanzadgaڈ	1	Dalandzadgad	2125	43.57083	104.425	440
+dalanzadګad	1	Dalandzadgad	2125	43.57083	104.425	440
+dalaoig	0	Dalaoig	2555	17.94917	121.7148	340
+dalap uliga dorrit	0	Dalap-Uliga-Dorrit	1997	7.087	171.377	431
+dalapaon	1	Dalupaon	2559	13.5517	122.9457	359
+dalaquete	1	Dalaguete	2550	9.7612	123.5349	391
+dalar	0	Dalar	83	39.97539	44.52784	344
+dalarik	0	Dalarik	87	40.22648	43.8719	367
+dalaro	0	Dalarö	2944	59.13306	18.40639	327
+dalaroe	0	Dalarö	2944	59.13306	18.40639	327
+dalas	1	Dallas	3618	32.78306	-96.80667	612
+	1	Dallas	3665	44.91928	-123.31705	418
+	1	Dallas	3632	33.92371	-84.84077	411
+	1	Dallas	3636	35.31653	-81.17619	367
+dalasa	1	Dallas	3618	32.78306	-96.80667	612
+dalasas	1	Dallas	3618	32.78306	-96.80667	612
+dalaso	1	Dallas	3618	32.78306	-96.80667	612
+dalat	0	Dalat	2309	2.66667	112.08333	433
+	1	Ðà Lạt	3752	11.94646	108.44193	541
+	1	Shulinzhao	636	40.39278	110.02694	100
+dalatando	1	N'dalatando	97	-9.29782	14.91162	521
+dalate qi	1	Shulinzhao	636	40.39278	110.02694	100
+dalauig	1	Dalaoig	2555	17.94917	121.7148	340
+dalavaipatti	0	Dalavaipatti	1363	11.66138	78.0834	389
+dalavaypattanam	1	Dalavaipatti	1363	11.66138	78.0834	389
+dalavaypuram	0	Dalavaypuram	1363	9.39182	77.4977	374
+dalavoipatnam	1	Dalavaipatti	1363	11.66138	78.0834	389
+dalawangan	1	Dalwangan	2552	8.20056	125.04056	369
+dalaware	0	Dalawaré	575	8.16251	-3.83426	322
+dalay	0	Dalay	2125	43.46787	103.51284	100
+	2	Sangiyn Dalay	2121	45.13333	97.75	100
+	2	Sangiyn Dalay	2133	46.65	103.31667	100
+	2	Sangiyn Dalay	2128	46.00793	104.94209	100
+	2	Sangiyn Dalay	2125	42.84199	105.13796	100
+dalay sayn shanda	1	Saynshand	2127	44.88239	110.11631	430
+dalaynur	1	Jalai Nur	636	49.45	117.7	503
+dalaysyan	1	Dalai	639	45.5	124.3	497
+dalba	2	Santa Vittoria d'Alba	1467	44.69864	7.93733	340
+	2	Monticello d'Alba	1467	44.71894	7.94263	328
+	2	Corneliano d'Alba	1467	44.73614	7.95723	323
+	2	Morro d'Alba	1472	43.6	13.21331	320
+	2	Vezza d'Alba	1467	44.76274	8.00793	315
+	2	Piobesi d'Alba	1467	44.73444	7.97937	304
+	2	Monforte d'Alba	1467	44.58271	7.96793	301
+	2	Diano d'Alba	1467	44.65294	8.02704	286
+	2	Baldissero d'Alba	1467	44.76184	7.90863	270
+	2	Serralunga d'Alba	1467	44.61004	7.99944	224
+dalbaida	2	Atzeneta d'Albaida	949	38.83333	-0.5	313
+dalbandin	0	Dalbandin	2568	28.88846	64.40616	417

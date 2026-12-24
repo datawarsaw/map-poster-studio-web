@@ -1,0 +1,1307 @@
+#9b12d0181f73
+podlaski	1	Bielsk Podlaski	2577	52.76512	23.18647	442
+	2	Sokołów Podlaski	2572	52.40677	22.25307	426
+	2	Międzyrzec Podlaski	2571	51.9864	22.78248	423
+	2	Radzyń Podlaski	2571	51.78333	22.61667	421
+	2	Janów Podlaski	2571	52.19398	23.21218	343
+podlehnik	0	Podlehnik	3063	46.33542	15.87909	259
+podlekhnik	1	Podlehnik	3063	46.33542	15.87909	259
+podlesna	2	Wólka Podleśna	2573	50.11785	22.11213	318
+podlesnoe	1	Serzhen’-Yurt	2794	43.12265	45.98583	368
+	1	Podlesnoye	2823	51.8161	47.009	362
+	1	Pidlisne	3600	48.78384	32.25212	301
+podlesnoje	1	Podlesnoye	2823	51.8161	47.009	362
+podlesnoye	0	Podlesnoye	2823	51.8161	47.009	362
+	1	Serzhen’-Yurt	2794	43.12265	45.98583	368
+	1	Pidlisne	3600	48.78384	32.25212	301
+podlesnyj	1	Podlesnyy	2806	53.94003	38.26872	324
+podlesnyy	0	Podlesnyy	2806	53.94003	38.26872	324
+podleze	0	Podłęże	2574	50.01458	20.16781	330
+podliman	1	Pidlyman	3598	49.33689	37.60461	317
+podlipnoe	1	Pidlypne	3589	51.19799	33.21157	360
+podlipnoye	1	Pidlypne	3589	51.19799	33.21157	360
+podloztsy	1	Pidloztsi	3602	50.58142	25.36262	100
+podluzi	2	Dolní Podluží	738	50.87988	14.59503	308
+podnebi kostelec nad orlici	1	Kostelec nad Orlicí	730	50.12267	16.21319	379
+podnove	1	Podnov’ye	2810	56.3061	44.09244	309
+podnovle	1	Podnovlje	233	44.9483	18.11669	310
+podnovlje	0	Podnovlje	233	44.9483	18.11669	310
+podnovye	0	Podnov’ye	2810	56.3061	44.09244	309
+podol	1	Podolí	737	50.05504	14.42033	413
+	1	Podil	3611	50.46936	30.51627	411
+podoleni	0	Podoleni	2755	46.8	26.61667	374
+	0	Podoleni	2770	45.7483	27.44661	308
+podoleni de sus	1	Podolenii de Sus	2739	46.85716	28.01545	302
+podolenii de sus	0	Podolenii de Sus	2739	46.85716	28.01545	302
+podoli	0	Podolí	737	50.05504	14.42033	413
+	0	Podolí	734	49.19042	16.72084	315
+	1	Podoly	3598	49.69129	37.67771	338
+podolin	1	Podolínec	3174	49.25869	20.536	349
+podolinec	0	Podolínec	3174	49.25869	20.536	349
+podolineca	1	Podolínec	3174	49.25869	20.536	349
+podoliniec	1	Podolínec	3174	49.25869	20.536	349
+podolinjec	1	Podolínec	3174	49.25869	20.536	349
+podolsk	0	Podolsk	2788	55.42419	37.55472	525
+	1	Polotsk	459	55.4879	28.7856	490
+	1	Podilsk	3591	47.74988	29.53074	459
+podoly	0	Podoly	3598	49.69129	37.67771	338
+podomskoye	2	Il’insko-Podomskoye	2822	61.12022	47.97627	347
+podor	0	Podor	3205	16.64892	-14.96073	407
+podorozhne	1	Podorozhnie	3600	49.04916	33.06713	323
+podorozhnie	0	Podorozhnie	3600	49.04916	33.06713	323
+podorozhnoe	1	Podorozhnie	3600	49.04916	33.06713	323
+podorozhnoye	1	Podorozhnie	3600	49.04916	33.06713	323
+podorozhnye	1	Podorozhnie	3600	49.04916	33.06713	323
+podosinki	0	Podosinki	2788	56.20837	37.54741	320
+podosinovec	1	Podosinovets	2789	60.27593	47.07173	361
+podosinovets	0	Podosinovets	2789	60.27593	47.07173	361
+podosinovskiy	1	Podosinovets	2789	60.27593	47.07173	361
+podoue	0	Podoué	569	4.8229	-7.55142	323
+podpe	1	Port-de-Paix	1265	19.93984	-72.83037	549
+podplesha	1	Pidplesha	3599	48.13067	23.79978	310
+podporoshje	1	Podporozh’ye	2826	60.91	34.16188	429
+podporozhe	1	Podporozh’ye	2826	60.91	34.16188	429
+podporozhye	0	Podporozh’ye	2826	60.91	34.16188	429
+podporozhye verkhneye	1	Podporozh’ye	2826	60.91	34.16188	429
+podporozje	1	Podporozh’ye	2826	60.91	34.16188	429
+podqoritsa	1	Podgorica	1952	42.44124	19.26309	567
+podravska moslavina	0	Podravska Moslavina	1248	45.78608	17.98339	282
+podravska slatina	1	Slatina	1243	45.70333	17.70278	394
+podravske sesvete	0	Podravske Sesvete	1247	46.005	17.21167	316
+podravski	2	Novigrad Podravski	1247	46.07806	16.95389	320
+	2	Kloštar Podravski	1247	45.98111	17.15583	311
+podravski novi grad	1	Novigrad Podravski	1247	46.07806	16.95389	320
+podrebar	0	Podrebar	1244	45.39803	15.28796	136
+podrido	2	San Andrés Playa Encantada (El Podrido)	2270	16.69222	-99.63389	313
+podsinee	1	Podsineye	2846	53.66583	91.53639	351
+podsineje	1	Podsineye	2846	53.66583	91.53639	351
+podsineye	0	Podsineye	2846	53.66583	91.53639	351
+podsinyaya	1	Podsineye	2846	53.66583	91.53639	351
+podsolnechnoe	1	Podsolnechnoye	2792	53.15	52.0191	306
+podsolnechnoye	0	Podsolnechnoye	2792	53.15	52.0191	306
+podsolnetsjnoje	1	Podsolnechnoye	2792	53.15	52.0191	306
+podsosnovo	0	Podsosnovo	2839	53.3721	78.9184	335
+podstepki	0	Podstepki	2792	53.5151	49.1355	350
+podstepnoye	1	Prymorske	3593	47.6449	35.29074	359
+	1	Podstepki	2792	53.5151	49.1355	350
+podstrana	0	Podstrana	1236	43.48668	16.55013	396
+podstrana grljevac	1	Grljevac	1236	43.487	16.551	319
+podstrana miljevac	0	Podstrana - Miljevac	1236	43.49244	16.54261	304
+podstrana sita	0	Podstrana - Sita	1236	43.50365	16.53729	333
+podstrana strozanac donji	1	Strožanac - Donji	1236	43.499	16.537	323
+podstrana zminjaca	0	Podstrana - Žminjača	1236	43.509	16.539	301
+podstupim	1	Potsdam	753	52.39886	13.06566	527
+podturen	0	Podturen	1253	46.46472	16.54306	312
+podu iloaei	1	Podu Iloaiei	2739	47.21667	27.26667	399
+podu iloaej	1	Podu Iloaiei	2739	47.21667	27.26667	399
+podu iloaie	1	Podu Iloaiei	2739	47.21667	27.26667	399
+podu iloaiei	0	Podu Iloaiei	2739	47.21667	27.26667	399
+podu turcului	0	Podu Turcului	2749	46.2	27.38333	371
+podugorica	1	Podgorica	1952	42.44124	19.26309	567
+podujeva	0	Podujeva	3799	42.91056	21.19306	454
+podujeve	1	Podujeva	3799	42.91056	21.19306	454
+podujevo	1	Podujeva	3799	42.91056	21.19306	454
+podul de piatr	1	Vypasne	3591	46.19092	30.25615	389
+podul iloaei	1	Podu Iloaiei	2739	47.21667	27.26667	399
+podul iloaiei	1	Podu Iloaiei	2739	47.21667	27.26667	399
+podul lupi	1	Nicolae Bălcescu	2769	44.28604	27.07877	316	Comuna Alexandru Odobescu
+podul turcului	1	Podu Turcului	2749	46.2	27.38333	371
+podulloae	1	Podu Iloaiei	2739	47.21667	27.26667	399
+podunaj biskupice	1	Podunajské Biskupice	3181	48.13246	17.20963	437
+podunajske biskupice	0	Podunajské Biskupice	3181	48.13246	17.20963	437
+podunk	1	South Amherst	3627	41.35588	-82.25377	322
+poduri	0	Poduri	2749	46.46667	26.53333	390
+	0	Poduri	2754	46.61667	24.06667	352
+podvelka	0	Podvelka	3062	46.58838	15.3279	255
+podvilk	1	Podwilk	2574	49.5476	19.73874	338
+podvine	1	Podvinje	1249	45.19028	18.02694	349
+podvinj	1	Podvinje	1249	45.19028	18.02694	349
+podvinje	0	Podvinje	1249	45.19028	18.02694	349
+podvinjsko bukovlje	1	Bukovlje	1249	45.18528	18.07	324
+podvinogradov	1	Pidvynohradiv	3599	48.13843	22.97304	362
+podvirivka	1	Podviryvka	3609	48.31969	26.78609	337
+podvirki	1	Podvirky	3598	49.97987	36.09238	390
+podvirky	0	Podvirky	3598	49.97987	36.09238	390
+podvirne	0	Podvirne	3609	48.29848	26.62016	339
+podviryvka	0	Podviryvka	3609	48.31969	26.78609	337
+podvolochisk	1	Pidvolochysk	3596	49.53131	26.14401	390
+podvorevka	1	Podviryvka	3609	48.31969	26.78609	337
+podvorki	1	Podvirky	3598	49.97987	36.09238	390
+podvornoe	1	Podvirne	3609	48.29848	26.62016	339
+podvysoka	0	Podvysoká	3178	49.41269	18.66458	309
+podwe	1	Podoué	569	4.8229	-7.55142	323
+podwilk	0	Podwilk	2574	49.5476	19.73874	338
+podwoloczyska	1	Pidvolochysk	3596	49.53131	26.14401	390
+pody	2	Hrechani Pody	3588	47.78507	33.46238	281
+podyo	1	Boyo	571	9.95478	-6.37826	369
+podyuga	0	Podyuga	2822	61.095	40.86472	348
+podzamok	2	Oravský Podzámok	3178	49.25939	19.3569	314
+podzha pichehnceh	1	Poggio Picenze	1471	42.32061	13.54036	302
+podzhibonsi	1	Poggibonsi	1470	43.47064	11.14804	434
+podzhio kezanuova	1	Poggio di Chiesanuova	3189	43.90451	12.42142	298
+podzho di kezanuova	1	Poggio di Chiesanuova	3189	43.90451	12.42142	298
+podzho pichence	1	Poggio Picenze	1471	42.32061	13.54036	302
+podzvizd	0	Podzvizd	234	45.17417	15.87361	382
+poe de leskar	1	Poey-de-Lescar	1015	43.35072	-0.46957	322
+poeana copaciului	1	Poiana Copăceni	2772	45.16392	26.06918	301
+poeberoe	1	Rubaru	1291	-6.9581	113.753	100
+poechlarn	0	Pöchlarn	143	48.21	15.213	356
+poederle	1	Poederlee	255	51.22769	4.84034	346
+poederlee	0	Poederlee	255	51.22769	4.84034	346
+poedjoengan	1	Long Pujungan	1315	2.58769	115.79478	100
+poedogo	1	Nagréongo	258	12.47847	-1.20129	100
+poedozj	1	Pudozh	2820	61.80415	36.5277	403
+poefele	1	Kpéfélé	567	8.14317	-5.03599	313
+poeger	1	Puger	1291	-8.3702	113.4752	100
+poeger koelon	1	Puger	1291	-8.3702	113.4752	100
+poeggstall	0	Pöggstall	143	48.31734	15.20405	297
+poeh de leskar	1	Poey-de-Lescar	1015	43.35072	-0.46957	322
+poehla	0	Pöhla	745	50.51143	12.81889	311
+poelangpisau	1	Pulang Pisau	1321	-2.7671	114.2406	100
+poelauberingin	1	Pulauberingin	1311	-4.49982	103.63662	100
+poelaubringin	1	Pulauberingin	1311	-4.49982	103.63662	100
+poelaukidjang	1	Pulau Kijang	1316	-0.6868	103.1841	100
+poelcappelle	1	Poelkapelle	255	50.9179	2.95677	334
+poeldijk	0	Poeldijk	2408	52.02417	4.21944	376
+poele	1	Pule	1291	-8.1238	111.5614	100	Kabupaten Trenggalek
+poele 1	1	Pule	1291	-8.1238	111.5614	100	Kabupaten Trenggalek
+poelelane	1	Inharrime	2317	-24.47694	35.03028	397
+poeles	2	Villedieu-les-Poêles	1023	48.83333	-1.21667	360
+poelit	1	Kangar	2313	6.4414	100.19862	481
+poelitz	0	Pölitz	756	53.77303	10.38276	307
+poelkapelle	0	Poelkapelle	255	50.9179	2.95677	334
+poellau	0	Pöllau	145	47.3	15.83333	331
+poellau bei hartberg	1	Pöllau	145	47.3	15.83333	331
+poellauberg	0	Pöllauberg	145	47.31667	15.85	100
+poels	0	Pöls	145	47.21667	14.58333	313
+poelten	1	Sankt Pölten	143	48.20762	15.63725	439
+poelzig	1	Pölzig	744	50.95	12.2	315
+poemmerle	1	Povrly	738	50.67276	14.16033	336
+poen	2	Mae Poen	3340	15.65789	99.46981	100
+poenari	1	Poienari	2761	45.21667	25.05	356	Comuna Poienarii de Muscel
+	1	Poienari	2755	46.88777	27.12765	352
+poenari apostoli	1	Poienarii Apostoli	2772	44.77204	26.05388	320
+poenarii	1	Poienari	2761	45.21667	25.05	356	Comuna Poienarii de Muscel
+poenarii apostoli	1	Poienarii Apostoli	2772	44.77204	26.05388	320
+poendoeng	1	Pundong	1292	-7.95222	110.34861	438
+poendong	1	Pundong	1292	-7.95222	110.34861	438
+poenesti	1	Poieneşti	2736	46.61667	27.53333	350
+poenesti ghica	1	Poieneşti	2736	46.61667	27.53333	350
+poenesti manastirei	1	Poieneşti	2736	46.61667	27.53333	350
+poenesti minastire	1	Poieneşti	2736	46.61667	27.53333	350
+poenestii manastirei	1	Poieneşti	2736	46.61667	27.53333	350
+poeni	0	Poeni	2744	44.4	25.33333	352
+	1	Poieni-Solca	2734	47.68626	25.89374	331
+	1	Poieni	2762	46.9188	22.85826	303
+poeni pe solca	1	Poieni-Solca	2734	47.68626	25.89374	331
+poeni solca	1	Poieni-Solca	2734	47.68626	25.89374	331
+poenita	1	Poienari	2755	46.88777	27.12765	352
+poent a pitr	1	Pointe-à-Pitre	1113	16.23638	-61.53459	418
+poent kler	1	Pointe-Claire	470	45.44868	-73.81669	448
+poerbalingga	1	Purbalingga	1295	-7.38806	109.36389	476
+poerbolinggo	1	Purbalingga	1295	-7.38806	109.36389	476
+poergoeleny	1	Pilgersdorf	146	47.44106	16.3492	276
+poernbach	1	Pörnbach	747	48.61667	11.46667	330
+poeroektjahoe	1	Puruk Cahu	1321	-0.58333	114.58333	100
+poeroektjanoe	1	Puruk Cahu	1321	-0.58333	114.58333	100
+poeroektjaoe	1	Puruk Cahu	1321	-0.58333	114.58333	100
+poertschach am woerther see	1	Pörtschach am Wörthersee	147	46.63639	14.14639	344
+poertschach am woerthersee	0	Pörtschach am Wörthersee	147	46.63639	14.14639	344
+poerwadadi	1	Purwodadi	1295	-7.0868	110.9158	514
+poerwakarta	1	Purwakarta	1297	-6.55694	107.44333	525
+poerwakerta	1	Purwokerto	1295	-7.42139	109.23444	536
+poerwaredja	1	Purworejo	1295	-7.71139	110.01028	100
+poerwodadi	1	Purwodadi	1295	-7.0868	110.9158	514
+poerwokerto	1	Purwokerto	1295	-7.42139	109.23444	536
+poerworedjo	1	Purworejo	1295	-7.71139	110.01028	100
+poesjkino	1	Pushkino	2788	55.99456	37.82897	501
+poessneck	0	Pößneck	744	50.69358	11.59229	408
+poestenkill	0	Poestenkill	3645	42.69036	-73.56456	303
+poestii de jos	1	Puieștii de Jos	2738	45.40267	27.22013	318
+poestosjka	1	Pustoshka	2785	56.33535	29.36891	372
+poestyen	1	Piešťany	3177	48.59479	17.82591	443
+poeta jose galvez barrenechea	2	Villa Poeta José Gálvez Barrenechea	2507	-12.21312	-76.90522	479
+poetas	1	Ulmu	2752	44.95	27.31667	364
+poetjanglaban	1	Pucanglaban	1291	-8.2626	112.0153	100
+poetoessibau	1	Putussibau	1313	0.83333	112.93333	100
+poettelsdorf	0	Pöttelsdorf	146	47.75369	16.43864	289
+poetting	0	Pötting	148	48.28325	13.77059	244
+poettmes	1	Pöttmes	747	48.58383	11.08762	380
+poettsching	0	Pöttsching	146	47.80445	16.37109	348
+poey	1	Poey-de-Lescar	1015	43.35072	-0.46957	322
+poey de lescar	0	Poey-de-Lescar	1015	43.35072	-0.46957	322
+poeytyae	0	Pöytyä	987	60.76667	22.66667	390
+pof	1	Poplar Bluff	3634	36.757	-90.39289	424
+pofadder	0	Pofadder	3849	-29.1283	19.39492	352
+pofi	0	Pofi	1469	41.56542	13.4146	295
+pofire	1	Ferkessédougou	571	9.5928	-5.19449	486
+pofoun	0	Pofoun	571	10.38846	-5.70884	306
+pog	1	Port-Gentil	1029	-0.71933	8.78151	521
+pogaceana	1	Pogăceaua	2754	46.68333	24.3	329
+pogaceaua	0	Pogăceaua	2754	46.68333	24.3	329
+pogana	0	Pogana	2736	46.31667	27.56667	353
+poganeshty	1	Pogăneşti	1930	46.69249	28.23192	317
+poganesti	0	Pogăneşti	1930	46.69249	28.23192	317
+	0	Pogănești	2736	46.69237	28.16779	306
+pogar	0	Pogar	2798	52.55287	33.25961	405
+pogazkesan	1	Dzorakap	86	40.56811	43.88068	308
+poge	1	Santa Fe	3657	35.68698	-105.9378	494
+pogegen	1	Pagėgiai	1813	55.13793	21.91378	320
+poges	2	Stoke Poges	1038	51.54441	-0.5888	362
+poggersdorf	0	Poggersdorf	147	46.65	14.45	298
+poggetto	0	Poggetto	1470	43.8279	11.03847	320
+poggiardo	0	Poggiardo	1460	40.05315	18.37819	377
+poggibonsi	0	Poggibonsi	1470	43.47064	11.14804	434
+poggio a caiano	0	Poggio A Caiano	1470	43.81378	11.05186	390
+poggio berni	0	Poggio Berni	1463	44.02639	12.40944	222
+poggio bustone	0	Poggio Bustone	1469	42.5033	12.88524	293
+poggio catino	0	Poggio Catino	1469	42.2942	12.69838	281
+poggio chiesanuova	1	Poggio di Chiesanuova	3189	43.90451	12.42142	298
+poggio dei pini	0	Poggio dei Pini	1457	39.14717	8.97139	339
+poggio di chiesanuova	0	Poggio di Chiesanuova	3189	43.90451	12.42142	298
+poggio ellera	0	Poggio Ellera	1469	42.1138	12.37174	303
+poggio imperiale	0	Poggio Imperiale	1460	41.82503	15.3668	344
+poggio lorenzo	1	Poggio San Lorenzo	1469	42.25174	12.84343	259
+poggio mirteto	0	Poggio Mirteto	1469	42.26763	12.68837	353
+poggio moiano	0	Poggio Moiano	1469	42.20411	12.88136	336
+poggio nativo	0	Poggio Nativo	1469	42.21783	12.79691	290
+poggio picenze	0	Poggio Picenze	1471	42.32061	13.54036	302
+poggio renatico	0	Poggio Renatico	1463	44.76581	11.48695	373
+poggio reratico	1	Poggio Renatico	1463	44.76581	11.48695	373
+poggio rusco	0	Poggio Rusco	1466	44.96693	11.10419	376
+poggio san lorenzo	0	Poggio San Lorenzo	1469	42.25174	12.84343	259
+poggio san marcello	0	Poggio San Marcello	1472	43.51116	13.07367	266
+poggio san vicino	0	Poggio San Vicino	1472	43.37466	13.07964	215
+poggio sannita	0	Poggio Sannita	1473	41.77939	14.41485	274
+poggio verde nuova comunita	2	Mimosa-Poggio Verde-Nuova Comunità	1473	41.53871	14.66879	311
+poggiodomo	0	Poggiodomo	1475	42.71237	12.93251	196
+poggiofiorito	0	Poggiofiorito	1471	42.25414	14.32082	284
+poggiola	2	Battifolle-Ruscello-Poggiola	1470	43.45	11.8	343
+poggiomarino	0	Poggiomarino	1461	40.80114	14.54066	429
+poggioreale	0	Poggioreale	1461	40.86543	14.28877	437
+	1	Nuovo Centro Urbano Poggioreale	1458	37.76404	13.03594	318
+poggioreale del carso	1	Opicina	1464	45.6878	13.78861	390
+poggiorsini	0	Poggiorsini	1460	40.91403	16.25605	314
+poggiridenti	1	Poggiridenti Alto	1466	46.1748	9.92605	280
+poggiridenti alto	0	Poggiridenti Alto	1466	46.1748	9.92605	280
+poggiridenti piano	0	Poggiridenti Piano	1466	46.16991	9.92671	306
+poggiu picenzi	1	Poggio Picenze	1471	42.32061	13.54036	302
+poggstall	0	Pöggstall	143	48.31734	15.20405	297
+pogius	1	Buchs	541	47.16743	9.47794	402
+pogliana	1	Povljana	1246	44.34667	15.11556	283
+pogliano milanese	0	Pogliano Milanese	1466	45.53786	8.99403	391
+pognana	1	Pognana Lario	1466	45.88044	9.15762	289
+pognana lario	0	Pognana Lario	1466	45.88044	9.15762	289
+pognano	0	Pognano	1466	45.58638	9.63996	317
+pogno	0	Pogno	1467	45.75806	8.38559	316
+pogo	0	Pogo	571	10.43669	-5.63062	400
+pogoanele	0	Pogoanele	2738	44.91667	27	389
+	1	Pogonele	2738	45.08645	26.86454	318
+pogonele	0	Pogonele	2738	45.08645	26.86454	318
+pogonesti	0	Pogonești	2736	46.15229	27.53225	308
+pogonestii	1	Pogonești	2736	46.15229	27.53225	308
+pogonich	1	Sambir	3590	49.51624	23.20133	453
+pogonicz	1	Sambir	3590	49.51624	23.20133	453
+pogonion	1	Delvináki	1131	39.93408	20.46461	321
+pogonsili	0	Pogonsili	2548	15.82048	120.26017	335
+pogonycz	1	Sambir	3590	49.51624	23.20133	453
+pogoracs	1	Podgorač	1248	45.45861	18.22278	290
+pogorelovka	1	Pohorilivka	3609	48.54744	25.96418	321
+pogorilivka	1	Pohorilivka	3609	48.54744	25.96418	321
+pogorilovka	1	Pohorilivka	3609	48.54744	25.96418	321
+pogorlouti	1	Pohorilivka	3609	48.54744	25.96418	321
+pogorska wola	0	Pogórska Wola	2574	50.01855	21.15795	343
+pogoryluvka	1	Pohorilivka	3609	48.54744	25.96418	321
+pogorze	0	Pogórze	2579	49.79961	18.84327	327
+	0	Pogórze	2581	54.5644	18.48209	305
+pogorzela	0	Pogorzela	2584	51.8222	17.23017	331
+pogorzhelice	1	Pohořelice	734	48.98119	16.52445	379
+pogorzyce	0	Pogorzyce	2574	50.10186	19.42228	315
+pogost	2	Il’inskiy Pogost	2788	55.47785	38.90906	360
+	2	Dmitrovskiy Pogost	2788	55.31333	39.83358	332
+pogost zarechnyy	1	Zarichne	3602	51.81385	26.13085	387
+pogost zazhechny	1	Zarichne	3602	51.81385	26.13085	387
+pogouei	1	Poway	3656	32.96282	-117.03586	470
+pogouza springs	1	Pagosa Springs	3659	37.26945	-107.00976	325
+pogozela	1	Pogorzela	2584	51.8222	17.23017	331
+pogozhela	1	Pogorzela	2584	51.8222	17.23017	331
+pogozhelja	1	Pogorzela	2584	51.8222	17.23017	331
+pogradec	0	Pogradec	72	40.9025	20.6525	466
+pogradeci	1	Pogradec	72	40.9025	20.6525	466
+pogradecis	1	Pogradec	72	40.9025	20.6525	466
+pogradets	1	Pogradec	72	40.9025	20.6525	466
+pogranice	1	Pohranice	3179	48.33095	18.17912	304
+pogranichinaya	1	Suifenhe	638	44.39982	131.14775	500
+pogranichnaya	1	Suifenhe	638	44.39982	131.14775	500
+pogranichnyj	1	Pogranichnyy	2852	44.41041	131.37847	408
+pogranichnyy	0	Pogranichnyy	2852	44.41041	131.37847	408
+pogranitsjnyj	1	Pogranichnyy	2852	44.41041	131.37847	408
+pogrebeni	1	Pohrebeni	1921	47.55629	28.90942	314
+pogrebeny	1	Pohrebeni	1921	47.55629	28.90942	314
+pogrebi	1	Pohreby	3606	50.55453	30.64455	332
+	1	Pohreby	3595	49.25197	33.31873	330
+	1	Pohreby	3594	50.09182	32.18982	304
+pogrebishhe	1	Pohrebyshche	3592	49.48508	29.25988	398
+pogreby	1	Pohreby	3606	50.55453	30.64455	332
+	1	Pohreby	3595	49.25197	33.31873	330
+	1	Pohreby	3594	50.09182	32.18982	304
+pogriben	1	Pohrebeni	1921	47.55629	28.90942	314
+pogribeni	1	Pohrebeni	1921	47.55629	28.90942	314
+pogrylowka	1	Pohorilivka	3609	48.54744	25.96418	321
+pogrzebien	0	Pogrzebień	2579	50.06722	18.29876	309
+poguie	0	Poguié	578	6.06121	-4.09003	327
+pogwizdow	0	Pogwizdów	2579	49.80382	18.60106	354
+pogyil	1	Podil	3611	50.46936	30.51627	411
+pogyilszkij keruelet	1	Podil	3611	50.46936	30.51627	411
+pogyilszkij kerulet	1	Podil	3611	50.46936	30.51627	411
+poh	1	Pocahontas	3648	42.73553	-94.66915	324
+pohan	0	Pohan	565	6.58803	-8.09317	305
+pohang	0	Pohang	1670	36.02917	129.36481	569
+pohang dong	1	Pohang	1670	36.02917	129.36481	569
+pohatcong	2	Upper Pohatcong	3637	40.67747	-75.1558	325
+pohenegamook	0	Pohénégamook	470	47.46315	-69.22666	344
+poher	2	Cléden-Poher	1022	48.23575	-3.66925	305
+pohgending kawan	0	Pohgending Kawan	1310	-8.4359	115.1426	100
+pohizra	0	Pohizra	566	7.64475	-5.91627	328
+pohja	1	Põhja-Tallinn	899	59.44901	24.69812	450
+	1	Pojo	989	60.09626	23.52757	372
+pohja tallinn	0	Põhja-Tallinn	899	59.44901	24.69812	450
+pohjis	1	Pohjois-Tapiola	989	60.18694	24.797	385
+pohjois haaga	0	Pohjois-Haaga	989	60.22694	24.89605	369
+pohjois hervanta	0	Pohjois-Hervanta	984	61.45347	23.84744	391
+pohjois kyttaelae	0	Pohjois-Kyttälä	984	61.50011	23.7686	293
+pohjois kyttala	0	Pohjois-Kyttälä	984	61.50011	23.7686	293
+pohjois tapiola	0	Pohjois-Tapiola	989	60.18694	24.797	385
+pohjola	0	Pohjola	987	60.45813	22.25276	290
+pohla	0	Pöhla	745	50.51143	12.81889	311
+pohlitz	0	Pohlitz	744	50.66486	12.22276	349
+poho	0	Poho	577	8.29805	-8.08617	345
+	1	Pogo	571	10.43669	-5.63062	400
+pohonych	1	Sambir	3590	49.51624	23.20133	453
+pohorelice	0	Pohořelice	734	48.98119	16.52445	379
+pohorilivka	0	Pohorilivka	3609	48.54744	25.96418	321
+pohorilove	2	Mishkovo-Pohorilove	3601	46.9946	32.1099	374
+pohorju	2	Lovrenc na Pohorju	3093	46.54134	15.39166	330
+	2	Ribnica na Pohorju	3038	46.535	15.27278	262
+pohorlauti	1	Pohorilivka	3609	48.54744	25.96418	321
+pohoryloowka	1	Pohorilivka	3609	48.54744	25.96418	321
+pohorzelice	1	Pohořelice	734	48.98119	16.52445	379
+pohost zarzeczny	1	Zarichne	3602	51.81385	26.13085	387
+pohranice	0	Pohranice	3179	48.33095	18.17912	304
+pohrebeni	0	Pohrebeni	1921	47.55629	28.90942	314
+pohreby	0	Pohreby	3606	50.55453	30.64455	332
+	0	Pohreby	3595	49.25197	33.31873	330
+	0	Pohreby	3594	50.09182	32.18982	304
+pohrebychtche	1	Pohrebyshche	3592	49.48508	29.25988	398
+pohrebyschtsche	1	Pohrebyshche	3592	49.48508	29.25988	398
+pohrebyshche	0	Pohrebyshche	3592	49.48508	29.25988	398
+pohrebyszcze	1	Pohrebyshche	3592	49.48508	29.25988	398
+pohrlitz	1	Pohořelice	734	48.98119	16.52445	379
+pohronsky ruskov	0	Pohronský Ruskov	3179	47.97364	18.6563	308
+pohtola	0	Pohtola	984	61.5373	23.67579	285
+pohvistnevo	1	Pokhvistnevo	2792	53.65237	52.12738	445
+pohvisztnyevo	1	Pokhvistnevo	2792	53.65237	52.12738	445
+pohwake	1	Pojoaque	3657	35.8928	-106.02308	328
+poi	1	Potosí	353	-19.58361	-65.75306	515
+poian	0	Poian	2757	46.06667	26.15	346
+poiana	0	Poiana	2747	44.56667	25.68333	360
+	0	Poiana	2772	45.24536	25.66302	358
+	0	Poiana	2740	47.56436	26.86387	329	Oraş Flãmânzi
+	0	Poiana	2766	44.65174	23.53148	321
+	0	Poiana	2749	46.69819	27.01765	320
+	0	Poiana	2740	47.60149	26.60826	318	Comuna Vorona
+	0	Poiana	2770	45.99228	27.25609	317
+	0	Poiana	2739	47.49299	26.86387	310
+	0	Poiana	2744	43.74192	24.95244	302
+	1	Poiana Câmpina	2772	45.127	25.711	372
+	1	Poiana Crăcăoani	2755	47.06667	26.31667	365
+	1	Poieneşti	2736	46.61667	27.53333	350
+	1	Poiana Sibiului	2758	45.8	23.73333	344
+	1	Poliana	3609	48.4862	26.23527	309
+poiana almasului	1	Poiana Crăcăoani	2755	47.06667	26.31667	365
+poiana blenchii	0	Poiana Blenchii	2745	47.3	23.75	312
+poiana campina	0	Poiana Câmpina	2772	45.127	25.711	372
+poiana cimpina	1	Poiana Câmpina	2772	45.127	25.711	372
+poiana codrului	0	Poiana Codrului	2773	47.62667	23.25056	320
+poiana comarnic	1	Poiana	2772	45.24536	25.66302	358
+poiana copaceni	0	Poiana Copăceni	2772	45.16392	26.06918	301
+poiana cracaoani	0	Poiana Crăcăoani	2755	47.06667	26.31667	365
+poiana cristei	0	Poiana Cristei	2759	45.65	26.98333	344
+poiana de prahova	1	Poiana Câmpina	2772	45.127	25.711	372
+poiana de sus	1	Poiana	2747	44.56667	25.68333	360
+	1	Poiana	2766	44.65174	23.53148	321
+poiana ilvei	0	Poiana Ilvei	2756	47.35749	24.74104	322
+poiana iurascu	1	Poiana	2749	46.69819	27.01765	320
+poiana lacului	0	Poiana Lacului	2761	44.81667	24.73333	383
+poiana lui iurascu	1	Poiana	2749	46.69819	27.01765	320
+poiana lui jurascu	1	Poiana	2749	46.69819	27.01765	320
+poiana maggiore	0	Poiana Maggiore	1462	45.29039	11.5025	337
+poiana mare	0	Poiana Mare	2753	43.91667	23.06667	410
+poiana marului	0	Poiana Mărului	2743	45.6	25.3	352
+	0	Poiana Mărului	2734	47.41188	26.04077	310
+	0	Poiana Mărului	2739	47.37951	26.89243	303
+poiana sibiului	0	Poiana Sibiului	2758	45.8	23.73333	344
+poiana stampei	0	Poiana Stampei	2734	47.31667	25.13333	337
+poiana stampii	1	Poiana Stampei	2734	47.31667	25.13333	337
+poiana tapului	0	Poiana Țapului	2772	45.39344	25.54066	315
+poiana teiului	0	Poiana Teiului	2755	47.1	25.96667	371
+poiana teiuluui	1	Poiana Teiului	2755	47.1	25.96667	371
+poiana teului	1	Poiana Teiului	2755	47.1	25.96667	371
+poiana vadului	0	Poiana Vadului	2741	46.4	22.88333	311
+poianella	0	Poianella	1462	45.63041	11.62853	314
+poiani	1	Pojan	72	40.72583	20.8375	100
+poiano	0	Poiano	1462	45.47029	11.01875	327
+poiares	0	Poiares	2688	40.21026	-8.25746	374
+	2	Milheirós de Poiares	2685	40.92163	-8.46788	364
+poienari	0	Poienari	2761	45.21667	25.05	356	Comuna Poienarii de Muscel
+	0	Poienari	2755	46.88777	27.12765	352
+	0	Poienari	2761	45.07034	24.53056	273	Comuna Poienarii de Argeş
+poienarii apostoli	0	Poienarii Apostoli	2772	44.77204	26.05388	320
+poienarii burchii	0	Poienarii Burchii	2772	44.75	26.01667	311
+poienele de sub munte	1	Poienile de sub Munte	2771	47.81667	24.43333	399
+poienesti	0	Poieneşti	2736	46.61667	27.53333	350
+poienesti ghica	1	Poieneşti	2736	46.61667	27.53333	350
+poieni	0	Poieni	2755	46.83333	26.35	309
+	0	Poieni	2762	46.9188	22.85826	303
+	1	Poieni-Solca	2734	47.68626	25.89374	331
+poieni de sub munte	1	Poienile de sub Munte	2771	47.81667	24.43333	399
+poieni solca	0	Poieni-Solca	2734	47.68626	25.89374	331
+poienile	0	Poienile	2739	46.93333	27.18333	369
+poienile de sub munte	0	Poienile de sub Munte	2771	47.81667	24.43333	399
+poienile glodului	1	Poienile Izei	2771	47.7	24.11667	301
+poienile izei	0	Poienile Izei	2771	47.7	24.11667	301
+poienile mogos	0	Poienile-Mogoş	2741	46.28333	23.28333	304
+poigar	0	Poigar	1294	1.02082	124.30894	100	Kabupaten Minahasa Selatan
+	0	Poigar	1294	0.9957	124.2827	100	Kabupaten Bolaang Mongondow
+poilina	1	Pollina	1458	37.99309	14.14586	298
+poilly	1	Poilly-lez-Gien	1019	47.67724	2.59743	337
+poilly lez gien	0	Poilly-lez-Gien	1019	47.67724	2.59743	337
+poim	0	Poim	2809	53.02639	43.18721	350
+poinciana	0	Poinciana	3621	28.14029	-81.45841	473
+poinconnet	1	Le Poinçonnet	1019	46.7641	1.7179	371
+poindimie	0	Poindimié	2342	-20.93714	165.33121	370
+poine du chene	1	Algonac	3644	42.61858	-82.5323	361
+poing	0	Poing	747	48.17004	11.81863	406
+poinsettia city	1	Ventura	3656	34.27834	-119.29317	499
+poinsiana	1	Poinciana	3621	28.14029	-81.45841	473
+point	2	High Point	3636	35.95569	-80.00532	504
+	2	Brookes Point	2553	8.77201	117.8371	488
+	2	East Point	3632	33.67955	-84.43937	455
+	2	Bayview-Hunters Point	3656	37.72855	-122.38107	454
+	2	Dana Point	3656	33.46697	-117.69811	453
+	2	Crown Point	3622	41.41698	-87.36531	446
+	2	Stevens Point	3647	44.52358	-89.57456	443
+	2	Bayonet Point	3621	28.32667	-82.68343	437
+	2	Bay Point	3656	38.02909	-121.96163	433
+	2	ʻEwa Beach-Iroquois Point	3667	21.31532	-157.99133	432
+	2	Central Point	3665	42.37596	-122.91643	426
+	2	Center Point	3617	33.64566	-86.6836	422
+	2	Rocky Point	3645	40.9526	-72.92538	415
+	2	Moss Point	3635	30.41159	-88.53446	414
+	2	College Point	3645	40.7876	-73.84597	414
+	2	Hunts Point	3645	40.8126	-73.88402	413
+	2	Kings Point	3621	26.44535	-80.13977	409
+	2	Stony Point	3645	41.22954	-73.98708	408
+	2	Chesapeake Ranch Estates-Drum Point	3626	38.35022	-76.41889	406
+	2	Lighthouse Point	3621	26.27564	-80.08727	405
+	2	West Point	3635	33.60762	-88.65033	404
+	2	Somers Point	3637	39.31762	-74.5946	403
+	2	West Point	3658	41.11828	-112.08411	402
+	2	Gloucester Point	3619	37.25403	-76.49689	397
+	2	Jeffries Point	3642	42.36538	-71.03283	395
+	2	Eagle Point	3665	42.47263	-122.80282	395
+	2	Picnic Point	3663	47.88111	-122.3284	395
+	2	Banora Point	155	-28.21298	153.53634	390
+	2	Victoria Point	154	-27.58329	153.31172	387
+	2	Carneys Point	3637	39.71122	-75.4702	387
+	2	Sanctuary Point	155	-35.10361	150.62667	385
+	2	West Point	3645	41.39148	-73.95597	383
+	2	Fox Point	3647	43.15751	-87.90175	383
+	2	Potts Point	155	-33.86701	151.22586	379
+	2	Wellington Point	154	-27.48333	153.25	378
+	2	Kings Point	3645	40.81982	-73.73513	371
+	2	Fells Point	3626	39.28261	-76.5933	370
+	2	Blue Point	3645	40.74399	-73.03455	368
+	2	Church Point	3625	30.40298	-92.21513	366
+	2	Iroquois Point	3667	21.32776	-157.98301	366
+	2	Jack's Point	2452	-45.07356	168.74828	363
+	2	Kangaroo Point	154	-27.47679	153.0367	362
+	2	Pilot Point	3618	33.3965	-96.96056	361
+	2	Castle Point	3634	38.75811	-90.24817	360
+	2	Lambton Baby Point	469	43.65742	-79.49605	360
+	2	South Point	3627	38.41786	-82.58627	359
+	2	West Point	3632	32.87791	-85.18327	357	Troup County
+	2	High Point	3621	28.54687	-82.52468	357
+	2	Wills Point	3618	32.7093	-96.0083	355
+	2	Wentworth Point	155	-33.8308	151.07441	354
+	2	Oak Point	3618	33.19012	-96.99167	353
+	2	West Point	3651	41.84167	-96.70864	353
+	2	West Point	3619	37.53153	-76.79635	352
+	2	Green Point	155	-33.444	151.3682	351
+	2	West Point	3632	32.79347	-83.80741	351	Bibb County
+	2	Paradise Point	154	-27.88663	153.3933	351
+	2	Rocky Point	1491	17.774	-77.26107	350
+	2	Tiger Point	3621	30.37853	-87.05552	349
+	2	Picnic Point	155	-33.98062	150.99661	348
+	2	Wolf Point	3664	48.09057	-105.64056	346
+	2	Shell Point	3628	32.78907	-80.10676	345	Charleston County
+	2	Midway Point	157	-42.7948	147.52883	345
+	2	Drum Point	3626	38.32679	-76.42606	344
+	2	Sands Point	3645	40.85177	-73.71874	344
+	2	Center Point	3648	42.19083	-91.78518	340
+	2	Mineral Point	3647	42.86	-90.17985	340
+	2	Myrtle Point	3665	43.06483	-124.13899	340
+	2	Grand Point	3625	30.06131	-90.75343	339
+	2	Shell Point	3628	32.373	-80.75	337	Beaufort County
+	2	Breezy Point	3649	46.59001	-94.21982	337
+	2	Rouses Point	3645	44.99393	-73.36486	334
+	2	Woody Point	154	-27.25608	153.10427	334
+	2	Sewall's Point	3621	27.19949	-80.20227	333
+	2	Darling Point	155	-33.87064	151.23895	332
+	2	Elk Point	3646	42.68333	-96.68365	332
+	2	Rockaway Point	3645	40.56066	-73.91514	331
+	2	Breakfast Point	155	-33.84286	151.11072	331
+	2	Upper Fells Point	3626	39.28796	-76.58888	330
+	2	Anchor Point	3662	59.77667	-151.83139	329
+	2	Crown Point	3645	43.95034	-73.43707	328
+	2	Sandstone Point	154	-27.08374	153.13235	328
+	2	Stony Point	3644	42.49698	-85.42668	327	Barry County
+	2	Union Point	3632	33.61568	-83.0746	324
+	2	Stony Point	3644	41.94143	-83.26493	324	Monroe County
+	2	Wind Point	3647	42.78446	-87.76619	324
+	2	Buff Point	155	-33.22285	151.53125	323
+	2	Slade Point	154	-21.075	149.225	321
+	2	Rocky Point	3636	34.43517	-77.88776	321
+	2	Commercial Point	3627	39.7684	-83.05713	321
+	2	Speers Point	155	-32.96383	151.62618	321
+	2	Powhatan Point	3627	39.86008	-80.81537	320
+	2	Rocky Point	3663	47.59287	-122.66848	320
+	2	Smokey Point	3663	48.15232	-122.18264	320
+	2	Crib Point	156	-38.35	145.2	319
+	2	Grays Point	155	-34.05873	151.08604	319
+	2	Alfords Point	155	-33.98744	151.02526	319
+	2	Pleasant Point	2451	-44.26667	171.13333	317
+	2	Locust Point	3626	39.26945	-76.59204	316
+	2	Connells Point	155	-33.98827	151.09094	315
+	2	Elk Point	468	53.90017	-110.9017	315
+	2	Salter Point	151	-32.02384	115.86582	315
+	2	South Point	3618	25.86869	-97.38359	314
+	2	Russells Point	3627	40.47116	-83.89272	314
+	2	Cedar Point	3636	34.68766	-77.07245	312
+	2	Stony Point	3636	35.86347	-81.0473	312
+	2	Black Point-Green Point	3656	38.11547	-122.51318	312
+	2	North Oyster/Yellow Point	467	49.04807	-123.83395	312
+	2	Kits Point	467	49.27493	-123.14708	312
+	2	Arthurs Point	2452	-44.98333	168.66667	311
+	2	Hay Point	154	-21.29646	149.27368	310
+	2	Strawberry Point	3648	42.6836	-91.53403	310
+	2	Dollar Point	3656	39.18796	-120.09991	309
+	2	Summerland Point	155	-33.14091	151.56561	309
+	2	Beauty Point	157	-41.16216	146.82146	308
+	2	Browns Point	3663	47.30038	-122.44124	308
+	2	Cremorne Point	155	-33.84008	151.22698	308
+	2	Greenwell Point	155	-34.90751	150.73113	307
+	2	Darlington Point	155	-34.56942	145.9987	307
+	2	McMahons Point	155	-33.84492	151.20307	306
+	2	Friars Point	3635	34.37088	-90.63834	305
+	2	Camp Point	3633	40.03921	-91.0693	305
+	2	Golden Point	156	-37.57493	143.8687	305
+	2	Yarrow Point	3663	47.64621	-122.21735	304
+	2	Stoney Point	469	44.26681	-79.53292	304
+	2	Milsons Point	155	-33.846	151.21192	304
+	2	Rum Point	1700	19.36415	-81.26145	304
+	2	Sand Point	3662	55.33597	-160.50071	303
+	2	Battery Point	157	-42.88995	147.33324	303
+	2	Eagle Point	156	-37.9	147.68333	302
+	2	Bolton Point	155	-33.00177	151.61013	302
+	2	Kittery Point	3643	43.08299	-70.71009	301
+	2	Marks Point	155	-33.05645	151.64955	295
+	2	Taren Point	155	-34.01936	151.11826	294
+	2	Nichols Point	156	-34.21028	142.21122	294
+	2	Voyager Point	155	-33.95871	150.97417	292
+	2	Millers Point	155	-33.85957	151.20406	291
+	2	Dolls Point	155	-33.99341	151.14474	291
+	2	Coal Point	155	-33.04225	151.61159	291
+	2	Barkers Point	477	45.95165	-66.62339	290
+	2	Kurraba Point	155	-33.84235	151.22256	287
+	2	Soldiers Point	155	-32.7105	152.06979	286
+	2	Rodd Point	155	-33.86662	151.13995	284
+	2	Bluff Point	151	-28.7374	114.62278	283
+	2	Lemoine Point	469	44.23154	-76.59932	283
+	2	Tennyson Point	155	-33.83172	151.11682	278
+	2	Sandy Point	389	26.02052	-77.39	275
+	2	Lewis Point	472	46.25202	-63.16059	275
+	2	Barellan Point	154	-27.57196	152.84379	275
+	2	Barney Point	154	-23.84793	151.26577	275
+	2	Wyee Point	155	-33.14585	151.50783	274
+	2	Black Point	411	24.09045	-76.39134	263
+point aux loupes	1	Iota	3625	30.33131	-92.49569	317
+point baker	0	Point Baker	3621	30.69019	-87.05358	348
+point basse	1	Nekoosa	3647	44.31246	-89.90429	340
+point bejker	1	Point Baker	3621	30.69019	-87.05358	348
+point boss	1	Nekoosa	3647	44.31246	-89.90429	340
+point breeze	0	Point Breeze	3639	39.93345	-75.17796	393
+point briz	1	Point Breeze	3639	39.93345	-75.17796	393
+point chevalier	0	Point Chevalier	2454	-36.86328	174.70493	366
+point clare	0	Point Clare	155	-33.44378	151.32732	327
+point clear	0	Point Clear	3617	30.47408	-87.91916	333
+point cook	0	Point Cook	156	-37.91482	144.75088	452
+point douglas	0	Point Douglas	474	49.91281	-97.14541	432
+point fortin	0	Point Fortin	3539	10.17411	-61.68407	428
+point frederick	0	Point Frederick	155	-33.44036	151.34322	297
+point green point	2	Black Point-Green Point	3656	38.11547	-122.51318	312
+point grey	2	West Point Grey	467	49.26667	-123.2	382
+point hill	0	Point Hill	1487	18.08988	-77.10759	373
+point hope	1	Newport News	3619	36.98038	-76.42975	527
+point housing	2	Barbers Point Housing	3667	21.32132	-158.08091	338
+point kitsap lake	2	Erlands Point-Kitsap Lake	3663	47.59719	-122.70225	347
+point klir	1	Point Clear	3617	30.47408	-87.91916	333
+point labaddie	1	Gray Summit	3634	38.48978	-90.8168	343
+point lonsdale	0	Point Lonsdale	156	-38.28173	144.61055	340
+point lookout	0	Point Lookout	3645	40.59233	-73.58068	309
+point marion	0	Point Marion	3639	39.73897	-79.89867	306
+point mckay	0	Point McKay	468	51.05833	-114.14722	283
+point noir	1	Black Point	411	24.09045	-76.39134	263
+point noire	1	Pointe-Noire	1113	16.23218	-61.78917	389
+point north lynnwood	2	Picnic Point-North Lynnwood	3663	47.86278	-122.29497	436
+point of rocks	0	Point of Rocks	3626	39.27594	-77.53915	317
+point of the mountains	1	Suffern	3645	41.11482	-74.14959	404
+point pedro	0	Point Pedro	1772	9.81667	80.23333	495
+point piper	0	Point Piper	155	-33.86667	151.25	285
+point placentia	1	Placencia	464	16.51419	-88.36647	363
+point pleasant	0	Point Pleasant	3637	40.08317	-74.06819	427
+	0	Point Pleasant	3640	38.84453	-82.13709	363
+	1	Brownsville	3624	37.19255	-86.26775	292
+point pleasant beach	0	Point Pleasant Beach	3637	40.09123	-74.04791	366
+point plesant	1	Point Pleasant	3640	38.84453	-82.13709	363
+point pointe aux roches	2	Stoney Point/Pointe-aux-Roches	469	42.30472	-82.54861	315
+point resort	2	Morgans Point Resort	3618	31.14823	-97.46334	362
+point road	0	Point Road	474	49.84815	-97.14835	298
+point roberc	1	Point Roberts	3663	48.98538	-123.07797	312
+point roberts	0	Point Roberts	3663	48.98538	-123.07797	312
+point town	2	Sandy Point Town	1644	17.35908	-62.84858	350
+point vancouver	1	Washougal	3663	45.58262	-122.35342	418
+point vernon	0	Point Vernon	154	-25.25727	152.81725	376
+point village	2	Piney Point Village	3618	29.75995	-95.51716	323
+	2	Blowing Point Village	68	18.17648	-63.09375	298
+pointclear	1	Point Clear	3617	30.47408	-87.91916	333
+pointe	2	Ocean Pointe	3667	21.31066	-158.03638	392
+	2	Saint-Sulpice-la-Pointe	1027	43.775	1.68511	383
+	2	Grosse Pointe	3644	42.38615	-82.91186	372
+	2	Basse-Pointe	2145	14.86935	-61.11521	361
+	2	Boca Pointe	3621	26.33313	-80.15949	361
+	2	South Pointe	474	49.77918	-97.17979	358
+	2	Heritage Pointe	468	50.84213	-114.00493	332
+	2	La Pointe	1751	13.846	-60.90236	311
+	2	Prairie Pointe	474	49.77826	-97.19629	306
+pointe a la croix	0	Pointe-à-la-Croix	470	48.01634	-66.68186	313
+pointe a pitre	0	Pointe-à-Pitre	1113	16.23638	-61.53459	418
+pointe aux loupe	1	Iota	3625	30.33131	-92.49569	317
+pointe aux piments	0	Pointe aux Piments	2233	-20.06494	57.52347	388
+pointe aux roches	2	Stoney Point/Pointe-aux-Roches	469	42.30472	-82.54861	315
+pointe aux trembles	2	Rivière-des-Prairies–Pointe-aux-Trembles	470	45.64064	-73.58463	506
+pointe bas	1	Nekoosa	3647	44.31246	-89.90429	340
+pointe calumet	0	Pointe-Calumet	470	45.50008	-73.9659	381
+pointe claire	0	Pointe-Claire	470	45.44868	-73.81669	448
+pointe du lac	0	Pointe-du-Lac	470	48.50009	-71.78241	385
+pointe farms	2	Grosse Pointe Farms	3644	42.4092	-82.89186	397
+pointe hope	1	Newport News	3619	36.98038	-76.42975	527
+pointe la rue	0	Pointe La Rue	2901	-4.67323	55.5131	358
+pointe michel	0	Pointe Michel	778	15.25976	-61.37452	308
+pointe noire	0	Pointe-Noire	530	-4.77609	11.86352	601
+	0	Pointe-Noire	1113	16.23218	-61.78917	389
+pointe park	2	Grosse Pointe Park	3644	42.37587	-82.93742	405
+pointe pescade	1	Rais Hamidou	817	36.81688	3.0127	448
+pointe rouge	2	La Pointe Rouge	1026	43.23853	5.37679	362
+pointe saint charles	0	Pointe-Saint-Charles	470	45.48072	-73.55485	384
+pointe shores	2	Grosse Pointe Shores	3644	42.4367	-82.87686	344
+pointe woods	2	Grosse Pointe Woods	3644	42.44365	-82.90686	420
+pointindoux	2	Saint-Georges-de-Pointindoux	1021	46.64458	-1.62271	309
+points	2	Three Points	3655	32.07675	-111.31371	375
+	2	Five Points	3627	39.56867	-84.19299	326
+	2	Seven Points	3618	32.32042	-96.21303	316
+	2	Five Points	3621	30.20912	-82.63735	311
+poio	0	Poio	962	42.44775	-8.68594	423	42.45° N 8.69° W
+	0	Poio	962	42.42929	-8.66075	100	42.43° N 8.66° W
+poipet	1	Paoy Paet	1620	13.65805	102.56365	500
+poipu	0	Po‘ipū	3667	21.8735	-159.44857	312
+	2	Koloa-Poipu	3667	21.89449	-159.46467	347
+poire sur vie	2	Le Poiré-sur-Vie	1021	46.76868	-1.50911	380
+poirin	1	Poirino	1467	44.92047	7.84465	383
+poirino	0	Poirino	1467	44.92047	7.84465	383
+poisat	0	Poisat	1020	45.15852	5.76051	332
+poiso alto	1	Pouso Alto	378	-22.19361	-44.9725	382
+poison switch	1	Yerington	3660	38.98575	-119.16293	349
+poissy	0	Poissy	1024	48.92902	2.04952	456
+	2	Carrières-sous-Poissy	1024	48.94952	2.04068	419
+poisy	0	Poisy	1020	45.92142	6.06356	381
+poitan	0	Poitan	2560	16.90389	121.08083	318
+poitevine	2	Bussière-Poitevine	1015	46.23537	0.90481	301
+poitiers	0	Poitiers	1015	46.58261	0.34348	493
+poitou	2	Neuville-de-Poitou	1015	46.68505	0.24474	364
+	2	Chasseneuil-du-Poitou	1015	46.65131	0.37233	364
+	2	Vendeuvre-du-Poitou	1015	46.73576	0.30942	341
+	2	Usson-du-Poitou	1015	46.27803	0.52773	317
+poix	1	Poix-du-Nord	1016	50.18927	3.60956	332
+poix de picardie	0	Poix-de-Picardie	1016	49.78333	1.98333	337
+poix du nord	0	Poix-du-Nord	1016	50.18927	3.60956	332
+poizra	1	Pohizra	566	7.64475	-5.91627	328
+poj	1	Patos de Minas	378	-18.57889	-46.51806	520
+pojague	1	Pojoaque	3657	35.8928	-106.02308	328
+pojak	1	Pauillac	1015	45.20023	-0.74876	376
+pojakonda	1	Poyakonda	2812	66.59428	32.82088	349
+pojakontu	1	Poyakonda	2812	66.59428	32.82088	349
+pojan	0	Pojan	72	40.72583	20.8375	100
+	1	Poian	2757	46.06667	26.15	346
+pojana	1	Poiana Maggiore	1462	45.29039	11.5025	337
+pojani	1	Pojan	72	40.72583	20.8375	100
+pojankhu	1	Poyang	635	28.99242	116.66754	485
+pojarata	1	Pojorâta	2734	47.51667	25.45	349
+pojarkovo	1	Poyarkovo	2853	49.62544	128.6505	385
+pojatno	0	Pojatno	1238	45.905	15.80056	307
+pojcol	2	Santiago Pojcol	2274	16.99148	-91.98071	300
+pojdras	1	Poydras	3625	29.86937	-89.88895	337
+pojedupie	1	Juodupė	1814	56.087	25.607	330
+pojegi	1	Pagėgiai	1813	55.13793	21.91378	320
+pojejena	0	Pojejena	2735	44.77417	21.57917	350
+pojejena de jos	1	Pojejena	2735	44.77417	21.57917	350
+pojerbakh	1	Peuerbach	148	48.3453	13.77205	324
+pojgoҳi nerui ҳavoii robinz	1	Robins Air Force Base	3632	32.60911	-83.58444	307
+pojjak	1	Pauillac	1015	45.20023	-0.74876	376
+pojkovskij	1	Poykovskiy	2841	61.00136	71.89187	445
+pojnett	1	Poynette	3647	43.39026	-89.4029	340
+pojnt fortin	1	Point Fortin	3539	10.17411	-61.68407	428
+pojnt lukaut	1	Point Lookout	3645	40.59233	-73.58068	309
+pojnt of roks	1	Point of Rocks	3626	39.27594	-77.53915	317
+pojnt pedro	1	Point Pedro	1772	9.81667	80.23333	495
+pojnt plezant	1	Point Pleasant	3637	40.08317	-74.06819	427
+	1	Point Pleasant	3640	38.84453	-82.13709	363
+pojnt plezant bich	1	Point Pleasant Beach	3637	40.09123	-74.04791	366
+pojnt plezunt	1	Point Pleasant	3637	40.08317	-74.06819	427
+pojnt plizhant bich	1	Point Pleasant Beach	3637	40.09123	-74.04791	366
+pojnt roberts	1	Point Roberts	3663	48.98538	-123.07797	312
+pojo	0	Pojo	989	60.09626	23.52757	372
+pojoakve	1	Pojoaque	3657	35.8928	-106.02308	328
+pojoaque	0	Pojoaque	3657	35.8928	-106.02308	328
+pojogeni	0	Pojogeni	2766	44.99119	23.48425	305
+pojorata	0	Pojorâta	2734	47.51667	25.45	349
+pojorita	1	Pojorâta	2734	47.51667	25.45	349
+pojouque	1	Pojoaque	3657	35.8928	-106.02308	328
+pojpet	1	Paoy Paet	1620	13.65805	102.56365	500
+pojsdorf	1	Poysdorf	143	48.66667	16.63333	343
+pojuague	1	Pojoaque	3657	35.8928	-106.02308	328
+pojuca	0	Pojuca	369	-12.43056	-38.32778	460
+	1	Ipojuca	360	-8.39889	-35.06389	502
+pojvistnevo	1	Pokhvistnevo	2792	53.65237	52.12738	445
+pok	1	Sankt Pölten	143	48.20762	15.63725	439
+pok chiu chhi	1	Bozhou	617	33.87722	115.77028	615
+pok fu lam	0	Pok Fu Lam	1201	22.26861	114.12924	489
+pok hong	0	Pok Hong	1206	22.37558	114.19584	420
+pok pa	0	Pok Pa	2102	16.47037	95.89495	326
+pokachi	0	Pokachi	2841	61.71982	75.36827	423
+pokaha	0	Pokaha	571	9.40853	-5.46385	335
+pokak	0	Pokak	1295	-7.68694	110.66194	348
+pokakhontas	1	Pocahontas	3630	36.26146	-90.97123	381
+	1	Pocahontas	3648	42.73553	-94.66915	324
+pokalle ding	1	Pakali Nding	1099	13.46667	-15.55	341
+pokara	1	Pokhara	2434	28.26689	83.96851	578
+pokaran	0	Pokaran	1375	26.92007	71.91631	437
+pokaset	1	Pocasset	3642	41.68622	-70.61614	346
+pokasset	1	Pocasset	3642	41.68622	-70.61614	346
+pokatello	1	Pocatello	3661	42.8713	-112.44553	474
+pokatelo	1	Pocatello	3661	42.8713	-112.44553	474
+pokatilovka	1	Pokotylivka	3598	49.91343	36.17511	400
+pokau	1	Pockau	745	50.7	13.23333	363
+pokbok	1	Pocboc	2284	20.23731	-90.10326	321
+poke bayou	1	Batesville	3630	35.7698	-91.64097	403
+pokekona	1	Boston	3642	42.35843	-71.05977	582
+pokeno	0	Pokeno	2453	-37.24502	175.02049	371
+poketytown	1	Lewistown	3639	40.59924	-77.57138	392
+pokfolum	1	Pok Fu Lam	1201	22.26861	114.12924	489
+pokfulam gardens	0	Pokfulam Gardens	1201	22.25776	114.13751	348
+pokhar	1	Pokhara	2434	28.26689	83.96851	578
+pokhara	0	Pokhara	2434	28.26689	83.96851	578
+pokhjis	1	Pohjois-Tapiola	989	60.18694	24.797	385
+pokhlarn	1	Pöchlarn	143	48.21	15.213	356
+pokhorzhelice	1	Pohořelice	734	48.98119	16.52445	379
+pokhpa	1	Pok Pa	2102	16.47037	95.89495	326
+pokhra	1	Pokhara	2434	28.26689	83.96851	578
+pokhran	1	Pokaran	1375	26.92007	71.91631	437
+pokhrane	1	Pocrane	378	-19.61972	-41.63694	392
+pokhtola	1	Pohtola	984	61.5373	23.67579	285
+pokhvicne	1	Pokhvistnevo	2792	53.65237	52.12738	445
+pokhvistnevo	0	Pokhvistnevo	2792	53.65237	52.12738	445
+poking	1	Pocking	747	48.40149	13.31315	417
+pokipsi	1	Poughkeepsie	3645	41.70037	-73.92097	448
+pokkau	1	Pockau	745	50.7	13.23333	363
+pokkhara	1	Pokhara	2434	28.26689	83.96851	578
+pokkinen	0	Pokkinen	981	65.01306	25.47253	310
+pokking	1	Pocking	747	48.40149	13.31315	417
+poklo	1	Luoyang	634	23.16244	114.27342	509
+poklohsien	1	Luoyang	634	23.16244	114.27342	509
+poko	0	Poko	575	7.50075	-2.95995	354
+pokoinoe	1	Pokoynoye	2805	44.80972	44.25167	396
+pokoinoje	1	Pokoynoye	2805	44.80972	44.25167	396
+pokoj	0	Pokój	2586	50.90265	17.83751	315
+pokojnoe	1	Pokoynoye	2805	44.80972	44.25167	396
+pokojnoje	1	Pokoynoye	2805	44.80972	44.25167	396
+pokok sena	0	Pokok Sena	2299	6.17055	100.51885	429
+pokola	0	Pokola	529	1.405	16.31833	418
+	1	Pocola	3638	35.23121	-94.478	361
+pokolbin	0	Pokolbin	155	-32.8	151.28333	282
+pokomok	1	Pocomoke City	3626	38.07568	-75.56798	362
+pokomok siti	1	Pocomoke City	3626	38.07568	-75.56798	362
+pokomoke	1	Pocomoke City	3626	38.07568	-75.56798	362
+pokomouk siti	1	Pocomoke City	3626	38.07568	-75.56798	362
+pokono pajns	1	Pocono Pines	3639	41.10675	-75.45435	315
+pokono ranch lands	1	Pocono Ranch Lands	3639	41.16454	-74.95212	303
+pokosnoe	1	Pokosnoye	2844	55.52583	101.05361	349
+pokosnoje	1	Pokosnoye	2844	55.52583	101.05361	349
+pokosnoye	0	Pokosnoye	2844	55.52583	101.05361	349
+pokosnyy	1	Pokosnoye	2844	55.52583	101.05361	349
+pokoson	1	Poquoson	3619	37.12237	-76.34578	408
+pokotilivka	1	Pokotylivka	3598	49.91343	36.17511	400
+pokotilovka	1	Pokotylivka	3598	49.91343	36.17511	400
+pokotylivka	0	Pokotylivka	3598	49.91343	36.17511	400
+pokotyliwka	1	Pokotylivka	3598	49.91343	36.17511	400
+pokouagui	0	Pokouagui	569	5.73616	-6.72698	358
+pokoutou	0	Pokoutou	577	8.17182	-5.81329	309
+pokoynoye	0	Pokoynoye	2805	44.80972	44.25167	396
+pokpak	1	Bobai	633	22.2757	109.97163	100
+pokpak hsien	1	Bobai	633	22.2757	109.97163	100
+pokr ajlur	1	Pokr Mantash	86	40.64026	44.04666	332
+pokr aleksandria	1	İskenderun	3466	36.58718	36.17347	540
+pokr araxvali	1	Pokr Mantash	86	40.64026	44.04666	332
+pokr araxveli	1	Pokr Mantash	86	40.64026	44.04666	332
+pokr arikhvali	1	Pokr Mantash	86	40.64026	44.04666	332
+pokr arixvali	1	Pokr Mantash	86	40.64026	44.04666	332
+pokr arkhvali	1	Pokr Mantash	86	40.64026	44.04666	332
+pokr armalu	1	Abovyan	83	40.04851	44.54742	312
+pokr arxvali	1	Pokr Mantash	86	40.64026	44.04666	332
+pokr aylur	1	Pokr Mantash	86	40.64026	44.04666	332
+pokr baskend	1	Saralanj	86	40.62116	44.02041	311
+pokr bekand	1	Anushavan	86	40.65008	43.98053	331
+pokr bekyand	1	Anushavan	86	40.65008	43.98053	331
+pokr dili	1	Dilijan	91	40.74037	44.86344	420
+pokr garakilisa	1	Azatan	86	40.71959	43.82727	375
+	1	Lernahovit	92	41.1619	44.36979	302
+pokr gharakilisa	1	Lernahovit	92	41.1619	44.36979	302
+pokr karakilisa	1	Azatan	86	40.71959	43.82727	375
+	1	Lernahovit	92	41.1619	44.36979	302
+pokr mantas	1	Pokr Mantash	86	40.64026	44.04666	332
+pokr mantash	0	Pokr Mantash	86	40.64026	44.04666	332
+pokr parni	1	Anushavan	86	40.65008	43.98053	331
+pokr shorlu demurchi	1	Darbnik	83	40.10828	44.37793	306
+pokr vedi	0	Pokr Vedi	83	39.90289	44.6029	355
+pokravan	1	Zoravan	88	40.35553	44.52228	324
+pokrce	1	Poggersdorf	147	46.65	14.45	298
+pokroje	1	Pakruojis	1808	55.97889	23.85508	364
+pokrov	0	Pokrov	3588	47.65361	34.11488	457
+	0	Pokrov	2781	55.91797	39.17242	420
+pokrovka	0	Pokrovka	2852	43.95134	131.63848	403
+	0	Pokrovka	1609	42.7362	71.60982	393
+	0	Pokrovka	3601	47.35326	31.52365	302
+	1	Kyzyl-Suu	1606	42.34211	78.00644	418
+	1	Pokrovsk	2851	61.47923	129.13864	399
+	1	Priamurskiy	2855	48.52672	134.90699	355
+	1	Ivanivka	3601	46.6541	31.66495	313
+	1	Chuy	1607	42.81973	75.28233	100
+	2	Uryv-Pokrovka	2780	51.1159	39.16394	371
+	2	Podgorodnyaya Pokrovka	2827	51.82808	54.9874	350
+pokrovka druga	1	Pryazovske	3593	46.73123	35.64082	382
+pokrovka vtoraja	1	Pryazovske	3593	46.73123	35.64082	382
+pokrovo prigorodnoe	1	Pokrovo-Prigorodnoye	2796	52.68304	41.42348	370
+pokrovo prigorodnoje	1	Pokrovo-Prigorodnoye	2796	52.68304	41.42348	370
+pokrovo prigorodnoye	0	Pokrovo-Prigorodnoye	2796	52.68304	41.42348	370
+pokrovsk	0	Pokrovsk	3587	48.28014	37.17706	478
+	0	Pokrovsk	2851	61.47923	129.13864	399
+	1	Engels	2823	51.48389	46.10528	529
+pokrovsk streshnevo	1	Pokrovskoye-Streshnëvo	2782	55.80797	37.45814	444
+pokrovska	1	Pokrovsk	2851	61.47923	129.13864	399
+pokrovska bagachka	1	Pokrovska Bahachka	3595	49.86127	33.14946	314
+pokrovska bahachka	0	Pokrovska Bahachka	3595	49.86127	33.14946	314
+pokrovska sloboda	1	Engels	2823	51.48389	46.10528	529
+pokrovskaj	1	Pokrovsk	2851	61.47923	129.13864	399
+pokrovskaja bogachka	1	Pokrovska Bahachka	3595	49.86127	33.14946	314
+pokrovskas	1	Pokrovsk	2851	61.47923	129.13864	399
+pokrovskaya	1	Engels	2823	51.48389	46.10528	529
+pokrovskaya bagachka	1	Pokrovska Bahachka	3595	49.86127	33.14946	314
+pokrovskaya bogachka	1	Pokrovska Bahachka	3595	49.86127	33.14946	314
+pokrovskaya sloboda	1	Engels	2823	51.48389	46.10528	529
+pokrovske	0	Pokrovske	3588	47.98126	36.23446	399	Synelnykove Raion
+	0	Pokrovske	3588	47.55211	34.15212	344	Nikopol Raion
+	0	Pokrovske	3595	49.64403	34.13317	338
+	0	Pokrovske	3597	49.73795	38.22486	330
+	0	Pokrovske	3587	47.04956	37.46653	327	Mariupolskyi Raion
+	0	Pokrovske	3587	48.62351	38.1427	313	Bakhmut Raion
+	2	Svyato-Pokrovske	3587	47.16531	37.17017	304
+pokrovskiy	1	Pokrovskoye	2819	43.28872	46.66527	358
+pokrovsko	1	Pokrovsk	2851	61.47923	129.13864	399
+pokrovsko prigorodnoye	1	Pokrovo-Prigorodnoye	2796	52.68304	41.42348	370
+pokrovsko streshnevo	1	Pokrovskoye-Streshnëvo	2782	55.80797	37.45814	444
+pokrovskoe	1	Pokrovskoye	2786	47.41436	38.89883	410
+	1	Pokrovske	3588	47.98126	36.23446	399	Synelnykove Raion
+	1	Pokrovskoye	2793	52.60669	36.86751	366
+	1	Pokrovskoye	2819	43.28872	46.66527	358
+	1	Pokrovskoye	2825	56.4704	61.6092	355
+	1	Pokrovske	3588	47.55211	34.15212	344	Nikopol Raion
+	1	Pokrovske	3595	49.64403	34.13317	338
+	1	Pokrovske	3597	49.73795	38.22486	330
+	1	Pokrovske	3587	48.62351	38.1427	313	Bakhmut Raion
+	1	Pokrovskoye	2785	56.68972	28.25483	100
+pokrovskoe leninskij	1	Pokrovskoye	2793	52.60669	36.86751	366
+pokrovskoe streshnjovo	1	Pokrovskoye-Streshnëvo	2782	55.80797	37.45814	444
+pokrovskoje	1	Pokrovskoye	2786	47.41436	38.89883	410
+	1	Pokrovskoye	2793	52.60669	36.86751	366
+	1	Pokrovskoye	2825	56.4704	61.6092	355
+	1	Pokrovskoye	2785	56.68972	28.25483	100
+pokrovskoye	0	Pokrovskoye	2786	47.41436	38.89883	410
+	0	Pokrovskoye	2793	52.60669	36.86751	366
+	0	Pokrovskoye	2819	43.28872	46.66527	358
+	0	Pokrovskoye	2825	56.4704	61.6092	355
+	0	Pokrovskoye	2785	56.68972	28.25483	100
+	1	Pokrovka	1609	42.7362	71.60982	393
+	1	Pokrovske	3588	47.55211	34.15212	344	Nikopol Raion
+	1	Pokrovske	3597	49.73795	38.22486	330
+	1	Pokrovske	3587	48.62351	38.1427	313	Bakhmut Raion
+	1	Pokrovka	3601	47.35326	31.52365	302
+pokrovskoye leninskiy	1	Pokrovskoye	2793	52.60669	36.86751	366
+pokrovskoye lintsy	1	Pokrovskoye	2793	52.60669	36.86751	366
+pokrovskoye streshnevo	0	Pokrovskoye-Streshnëvo	2782	55.80797	37.45814	444
+pokrow	1	Pokrov	3588	47.65361	34.11488	457
+	1	Pokrov	2781	55.91797	39.17242	420
+pokrowka	0	Pokrówka	2571	51.09479	23.46345	321
+pokrowsk	1	Pokrovsk	3587	48.28014	37.17706	478
+	1	Pokrovsk	2851	61.47923	129.13864	399
+pokrowskoje	1	Pokrovskoye	2786	47.41436	38.89883	410
+	1	Pokrovske	3597	49.73795	38.22486	330
+pokrzywnica	0	Pokrzywnica	2572	52.62072	21.01925	272
+pokthinnyo	0	Pokthinnyo	2102	17.32161	96.13567	343
+pokupsko	0	Pokupsko	1238	45.48722	15.99333	229
+pokvonok bridzh	1	Poquonock Bridge	3641	41.3451	-72.0248	324
+pokwan	1	Shangyu	629	30.01556	120.87111	592
+pokwindiwe onwi	1	Laguna	3657	35.03671	-107.38282	310
+pokwindiweongwi	1	Laguna	3657	35.03671	-107.38282	310
+pol	0	Pol	962	43.14892	-7.33022	100
+	1	Pemba	2321	-12.97395	40.51775	537
+	1	Saint-Pol-sur-Ternoise	1016	50.38113	2.33407	375
+	1	Paul	3661	42.60796	-113.78335	308
+	2	Gālesh Pol	1419	36.5828	52.28556	314
+	2	Villers-Pol	1016	50.2846	3.61449	311
+pol dasht	1	Poldasht	1422	39.348	45.071	463
+pol de leon	2	Saint-Pol-de-Léon	1022	48.68494	-3.98764	388
+pol de mar	2	Sant Pol de Mar	964	41.60177	2.61741	371
+pol dokhtar	1	Poldokhtar	1432	33.15249	47.71014	442
+pol e alam	1	Pul-e ‘Alam	47	33.99529	69.02274	412
+pol e dasht	1	Poldasht	1422	39.348	45.071	463
+pol e dokhtar	1	Poldokhtar	1432	33.15249	47.71014	442
+pol e gardan	0	Pol-e Gardan	1419	36.54397	53.07983	345
+pol e hesar	1	Pul-e Ḩişār	46	35.61794	69.47134	100
+pol e khomri	1	Pul-e Khumrī	46	35.94458	68.71512	475
+pol e lowshan	1	Lowshān	1421	36.62981	49.51282	412
+pol e sangi	1	Pul-e Sangī	38	34.59972	69.25993	100
+pol e sefid	0	Pol-e Sefīd	1419	36.11787	53.05531	392
+pol e sharqi	0	Pol-e Sharqī	1443	27.009	55.7394	377
+pol e vargan	1	Falāvarjān	1428	32.5553	51.50973	458
+pol e varqan	1	Falāvarjān	1428	32.5553	51.50973	458
+pol e zahab	1	Sarpol-e Z̄ahāb	1436	34.46109	45.86264	466
+pol e zohab	1	Sarpol-e Z̄ahāb	1436	34.46109	45.86264	466
+pol sefid	1	Pol-e Sefīd	1419	36.11787	53.05531	392
+pol sur mer	2	Saint-Pol-sur-Mer	1016	51.03116	2.33983	437
+pol sur ternoise	2	Saint-Pol-sur-Ternoise	1016	50.38113	2.33407	375
+pola	0	Pola	2553	13.14379	121.44152	100
+	1	Pula	1241	44.86833	13.84806	472
+	1	Polla	1461	40.51433	15.49715	372
+	1	Becsehely	1282	46.44755	16.7771	336
+	2	Santa Pola	949	38.19165	-0.5658	450
+pola de allande	0	Pola de Allande	965	43.27307	-6.62152	335
+pola de gordon	2	La Pola de Gordón	959	42.85658	-5.66768	363
+pola de labiana	1	Pola de Laviana	965	43.24538	-5.5629	396
+pola de laviana	0	Pola de Laviana	965	43.24538	-5.5629	396
+pola de lena	0	Pola de Lena	965	43.16089	-5.82878	405
+pola de llena	1	Pola de Lena	965	43.16089	-5.82878	405
+pola de sero	1	Pola de Siero	965	43.39228	-5.66335	410
+pola de siero	0	Pola de Siero	965	43.39228	-5.66335	410
+pola de somieda	1	Pola de Somiedo	965	43.0929	-6.25629	318
+pola de somiedo	0	Pola de Somiedo	965	43.0929	-6.25629	318
+polabongon	1	Polahongon	2546	10.5288	124.9694	344
+polaca	0	Polača	1246	44.01833	15.5175	300
+polacha	1	Polača	1246	44.01833	15.5175	300
+polack	1	Polotsk	459	55.4879	28.7856	490
+poladpur	0	Poladpur	1369	17.98424	73.46443	377
+polaga	1	Palanga	1806	55.9175	21.06861	426
+polahongon	0	Polahongon	2546	10.5288	124.9694	344
+polaia kalan	0	Polāia Kalān	1377	23.21189	76.55286	409
+polaiewo	1	Połajewo	2584	52.79923	16.73347	335
+polajewo	0	Połajewo	2584	52.79923	16.73347	335
+polan	0	Polán	951	39.78765	-4.16792	355
+polana	1	Poliana	3599	48.62113	22.9669	344
+	2	Velika Polana	2988	46.57215	16.3472	294
+polanco	0	Polanco	2280	19.43332	-99.19919	440
+	0	Polanco	2551	8.5329	123.3617	358
+	0	Polanco	957	43.38524	-4.01642	300
+	2	San Gregorio de Polanco	3679	-32.61667	-55.83333	353
+polanczyk	0	Polańczyk	2573	49.36969	22.42112	292
+poland	0	Poland	3643	44.06063	-70.39367	373
+	0	Poland	3627	41.02423	-80.6148	340
+	1	Terryville	3641	41.67815	-73.01094	373
+polanec	1	Połaniec	2575	50.43324	21.2812	391
+polanga	1	Palanga	1806	55.9175	21.06861	426
+polange	0	Polañge	2546	12.39667	124.63111	342
+polangen	1	Palanga	1806	55.9175	21.06861	426
+polangi	1	Polañge	2546	12.39667	124.63111	342
+polangui	0	Polangui	2559	13.2923	123.4855	495
+	1	Polañge	2546	12.39667	124.63111	342
+polanica	1	Polianytsia	3608	48.35053	24.4315	280
+polanica zdroj	0	Polanica-Zdrój	2582	50.40373	16.51271	384
+polanicazdroja	1	Polanica-Zdrój	2582	50.40373	16.51271	384
+polaniec	0	Połaniec	2575	50.43324	21.2812	391
+polanka	1	Polianka	3605	50.25836	27.68809	323
+	1	Valašská Polanka	733	49.26215	17.99667	313
+	2	Różanka-Polanka	2582	51.14344	17.01987	390
+polanka wielka	0	Polanka Wielka	2574	49.98501	19.32615	358
+polannaruvai	1	Polonnaruwa	1777	7.93965	81.00274	414
+polanov	1	Polanów	2585	54.1193	16.68512	347
+polanova	1	Polanów	2585	54.1193	16.68512	347
+polanow	0	Polanów	2585	54.1193	16.68512	347
+polanowice	2	Widawa-Lipa Piotrowska-Polanowice	2582	51.17093	17.02164	330
+polanowice poswietne ligota	0	Polanowice-Poświętne-Ligota	2582	51.15951	17.03902	379
+polanowo	1	Polanów	2585	54.1193	16.68512	347
+polantera	2	San Cristóbal de la Polantera	959	42.39041	-5.90732	298
+polarvaram	1	Polavaram	1371	17.24754	81.64372	464
+polasara	0	Polasara	1387	19.69386	84.81401	436
+polasna	1	Polazna	2783	58.2922	56.4156	411
+polastron	1	Miélan	1027	43.42942	0.30785	314
+polatane	1	Akçaabat	3508	41.02121	39.57146	465
+polateli	0	Polateli	3491	36.84137	37.14407	100
+polath	1	Polatlı	3478	39.57715	32.14132	497
+polathane	1	Akçaabat	3508	41.02121	39.57146	465
+polatli	0	Polatlı	3478	39.57715	32.14132	497
+	1	Dazkırı	3457	37.91861	29.86056	381
+polatly	1	Polatlı	3478	39.57715	32.14132	497
+polatsk	1	Polotsk	459	55.4879	28.7856	490
+polavaram	0	Polavaram	1371	17.24754	81.64372	464
+polavarjan	1	Falāvarjān	1428	32.5553	51.50973	458
+polaveno	0	Polaveno	1466	45.66148	10.12396	330
+polaykalan	1	Polāia Kalān	1377	23.21189	76.55286	409
+polazk	1	Polotsk	459	55.4879	28.7856	490
+polazna	0	Polazna	2783	58.2922	56.4156	411
+polbeth	0	Polbeth	1039	55.86072	-3.54901	337
+polcenigo	0	Polcenigo	1464	46.03822	12.50321	317
+polch	0	Polch	749	50.29973	7.31315	382
+polcha	1	Povcha	3602	50.37429	25.50947	300
+polchane	1	Poljčane	3061	46.31428	15.57808	307
+polchin zdroj	1	Połczyn-Zdrój	2585	53.76424	16.09574	394
+polchin zdruj	1	Połczyn-Zdrój	2585	53.76424	16.09574	394
+polchow	1	Pilchowo	2585	53.49583	14.48025	311
+polcinzdroja	1	Połczyn-Zdrój	2585	53.76424	16.09574	394
+polcnica	1	Pulsnitz	745	51.1832	14.01416	386
+polczeno	1	Połczyn-Zdrój	2585	53.76424	16.09574	394
+polczyn zdroj	0	Połczyn-Zdrój	2585	53.76424	16.09574	394
+poldasht	0	Poldasht	1422	39.348	45.071	463
+poldesht	1	Poldasht	1422	39.348	45.071	463
+polding	1	Paulding	3627	41.13811	-84.58051	354
+poldnevkoye	1	Poldnëvoye	2808	45.85568	47.95241	306
+poldnevoe	1	Poldnëvoye	2808	45.85568	47.95241	306
+poldnevoje	1	Poldnëvoye	2808	45.85568	47.95241	306
+poldnevoye	0	Poldnëvoye	2808	45.85568	47.95241	306
+poldnjovoe	1	Poldnëvoye	2808	45.85568	47.95241	306
+poldokhtar	0	Poldokhtar	1432	33.15249	47.71014	442
+pole	1	Polje	234	43.88014	18.07452	358
+	1	Polle	754	51.89871	9.40386	308
+	1	Polje	233	44.98716	17.95824	305
+	1	Campo	956	42.40956	0.39615	100
+	2	Psie Pole	2582	51.14595	17.03519	468
+	2	Královo Pole	734	49.22522	16.58987	438
+	2	Lodeynoye Pole	2826	60.72564	33.56063	435
+	2	Ruske Pole	3599	48.05734	23.53513	379
+	2	Yarkoye Pole	3586	45.20581	35.19848	369	Feodosiya Raion
+	2	Bilyche Pole	3611	50.49251	30.43871	359
+	2	Slivo Pole	286	43.94248	26.20464	351
+	2	Zolotoye Pole	3586	45.12774	34.99148	341
+	2	North Pole	3662	64.75111	-147.34944	334
+	2	Stare Pole	2581	54.05667	19.20874	327
+	2	Legnickie Pole	2582	51.14419	16.24208	312
+	2	Turze Pole	2573	49.66329	22.00476	302
+	2	Yarkoye Pole	3586	45.61293	34.31834	298	Dzhankoyskiy rayon
+pole ojea	0	Pole Ojea	2610	17.97496	-67.18518	326
+pole poludnie kielczow	2	Psie Pole Południe-Kiełczów	2582	51.14783	17.12744	342
+pole tes gouatemalas	1	Guatemala City	1143	14.64072	-90.51327	630
+pole tou koubeit	1	Kuwait City	1689	29.367	47.97429	508
+pole tou mexikou	1	Mexico City	2280	19.42847	-99.12766	739
+pole tou panama	1	Panama City	2488	8.9936	-79.51973	591
+pole zawidawie	2	Psie Pole Zawidawie	2582	51.14756	17.11438	447
+poleanka	1	Polianka	3605	50.25836	27.68809	323
+poleca	1	Police	2585	53.55214	14.57182	454
+polehnd	1	Poland	3643	44.06063	-70.39367	373
+	1	Poland	3627	41.02423	-80.6148	340
+polei kan	1	Plei Kần	3763	14.70495	107.6862	100
+polel diaoube	0	Polel Diaoubé	3205	15.26667	-13	348
+polem	1	Polémi	725	34.88613	32.50712	293
+polemi	0	Polémi	725	34.88613	32.50712	293
+polemidhia	1	Káto Polemídia	724	34.69721	32.99324	437
+polemidia	1	Káto Polemídia	724	34.69721	32.99324	437
+	1	Páno Polemídia	724	34.70559	32.99269	358
+polemonium	1	Fatsa	3511	41.02886	37.49977	491
+polen	0	Polen	1296	-9.687	124.4804	100
+polena	1	Palena	1471	41.98353	14.13696	312
+polendos	2	Escobar de Polendos	959	41.09079	-4.13117	241
+	2	Cabañas de Polendos	959	41.06667	-4.1101	212
+polenica	1	Polenitsa	279	41.56667	23.3	311
+polenino	0	Poleñino	956	41.86972	-0.31009	241
+polenitsa	0	Polenitsa	279	41.56667	23.3	311
+poleniza	1	Polenitsa	279	41.56667	23.3	311
+polenk	1	Piolenc	1026	44.17765	4.76157	366
+polenkes miendziziecos	1	Międzyrzec Podlaski	2571	51.9864	22.78248	423
+polentinos	0	Polentinos	959	42.93932	-4.52887	193
+polepy	0	Polepy	738	50.50563	14.26447	307
+poleschowitz	1	Polešovice	733	49.0339	17.34064	329
+polesella	0	Polesella	1462	44.96457	11.74887	354
+polesia quarter	1	Polesian Quarter	3606	51.52248	30.76137	288
+polesian quarter	0	Polesian Quarter	3606	51.52248	30.76137	288
+polesine	2	Badia Polesine	1462	45.09508	11.49443	384
+	2	Grignano Polesine	1462	45.0435	11.74682	343
+	2	São João do Polêsine	380	-29.61389	-53.44556	342
+	2	Fratta Polesine	1462	45.02819	11.64265	329
+	2	Arquà Polesine	1462	45.01008	11.73981	324
+	2	Pontecchio Polesine	1462	45.0202	11.81321	321
+	2	Frassinelle Polesine	1462	44.99518	11.69881	264
+polesine parmense	0	Polesine Parmense	1463	45.01682	10.09015	285
+polesk	1	Polessk	2795	54.86205	21.10279	389
+poleska	1	Polessk	2795	54.86205	21.10279	389
+poleskas	1	Polessk	2795	54.86205	21.10279	389
+polesnik	1	Poličnik	1246	44.17806	15.37556	301
+polesovice	0	Polešovice	733	49.0339	17.34064	329
+polessk	0	Polessk	2795	54.86205	21.10279	389
+polesworth	0	Polesworth	1038	52.61962	-1.61036	398
+poletaevo	1	Poletayevo	2799	55.0336	61.1138	382
+poletajevo	1	Poletayevo	2799	55.0336	61.1138	382
+poletayevo	0	Poletayevo	2799	55.0336	61.1138	382
+poletayevo pervoye	1	Poletayevo	2799	55.0336	61.1138	382
+polevskoj	1	Polevskoy	2825	56.44222	60.18778	482
+polevskoy	0	Polevskoy	2825	56.44222	60.18778	482
+polewali	0	Polewali	1318	-3.4324	119.3435	482
+polgar	0	Polgár	1272	47.86667	21.11667	392
+polgardi	0	Polgárdi	1280	47.06099	18.302	382
+polgyo	1	Beolgyo	1674	34.84897	127.34052	430
+polhora	1	Oravská Polhora	3178	49.52721	19.44069	361
+poli	0	Poli	3567	-3.36146	36.81751	398
+	0	Poli	604	8.4756	13.24097	376
+	0	Poli	1469	41.88913	12.89037	330
+	1	Pólis	725	35.03403	32.4255	330
+poli 10is ramantan	1	Al ‘Āshir min Ramaḑān	924	30.29636	31.74633	539
+poli hajji	0	Polī Ḩājjī	1424	37.26677	55.18972	349
+poli kos	1	Kos	1128	36.89295	27.28768	428
+poli tis zanzivaris	1	Zanzibar	3555	-6.16394	39.19793	585
+poli tou beliz	1	Belize City	465	17.49952	-88.19756	481
+polia	0	Polia	1456	38.75118	16.3122	250
+poliampil	1	Dolynivka	3600	48.3821	29.918	303
+poliana	0	Poliana	3599	48.62113	22.9669	344
+	0	Poliana	3609	48.4862	26.23527	309
+	2	Ruska Poliana	3594	49.417	31.92009	389
+	2	Kosivska Poliana	3599	48.00451	24.11054	363
+	2	Lypetska Poliana	3599	48.33121	23.35853	347
+	2	Turia Poliana	3599	48.701	22.80458	317
+	2	Synevyrska Poliana	3599	48.58484	23.6891	314
+poliana megali	1	Pigí	1126	39.51061	21.70103	307
+polianetske	1	Polyanetske	3591	48.07338	30.12205	320
+	1	Polyanetske	3594	48.7017	30.21064	311
+poliani	1	Polykárpi	1132	40.92598	22.01634	302
+polianka	0	Polianka	3605	50.25836	27.68809	323
+poliany	1	Poienile de sub Munte	2771	47.81667	24.43333	399
+polianytsia	0	Polianytsia	3608	48.35053	24.4315	280
+poliarny	1	Polyarnyy	2812	69.20279	33.43697	424
+polican	0	Poliçan	76	40.61222	20.09806	364
+policani	1	Poliçan	76	40.61222	20.09806	364
+policar	0	Polícar	947	37.25759	-3.23375	238
+policarpa	0	Policarpa	650	1.62843	-77.45956	391
+policarpio	1	San Policarpo	2546	12.1791	125.5072	356
+	2	San Policarpio	2546	12.0686	124.5695	375
+policarpo	2	San Policarpo	2546	12.1791	125.5072	356
+policastro	1	Policastro Bussentino	1461	40.07511	15.52165	321
+	2	Petilia Policastro	1456	39.11293	16.78167	376
+policastro bussentino	0	Policastro Bussentino	1461	40.07511	15.52165	321
+policastro del golfo	1	Policastro Bussentino	1461	40.07511	15.52165	321
+policastron	1	Polýkastro	1132	40.99444	22.56909	385
+police	0	Police	2585	53.55214	14.57182	454
+	1	Polytsi	3602	51.26585	26.05961	100
+police academy officers housing	1	Jam‘īyat Iskān aḑ Ḑubbāţ bi Akādīmīyat ash Shurţah	937	30.05618	31.42256	279
+police dept	2	Sugarcreek Police Dept	3627	40.50253	-81.64176	335
+police i polen	1	Police	2585	53.55214	14.57182	454
+police na metuji	1	Police nad Metují	730	50.53687	16.2335	364
+police nad metui	1	Police nad Metují	730	50.53687	16.2335	364
+police nad metuji	0	Police nad Metují	730	50.53687	16.2335	364
+polichalur	0	Polichalur	1363	12.98913	80.14177	434
+polichani	1	Poliçan	76	40.61222	20.09806	364
+polichka	1	Polička	743	49.71465	16.26543	396
+polichna	1	Policzna	2572	51.45545	21.62684	318
+polichni	0	Políchni	1132	40.66671	22.94881	459
+polichnik	1	Poličnik	1246	44.17806	15.37556	301
+polichnitos	0	Polichnítos	1129	39.07911	26.18215	354
+polici	1	Polytsi	3602	51.26585	26.05961	100
+policija	1	Police	2585	53.55214	14.57182	454
+policka	0	Polička	743	49.71465	16.26543	396
+policna	0	Poličná	733	49.46619	17.93965	325
+policnik	0	Poličnik	1246	44.17806	15.37556	301
+policoro	0	Policoro	1459	40.2128	16.67795	407
+policzna	0	Policzna	2572	51.45545	21.62684	318
+polidhendhri	1	Polydéndri	1130	38.216	23.86806	309
+polidhendri	1	Polydéndri	1130	38.216	23.86806	309
+polidhendrion	1	Polydéndri	1130	38.216	23.86806	309
+polidhroson	1	Polídhrosos	1127	38.64015	22.53174	302
+polidhrosos	0	Polídhrosos	1127	38.64015	22.53174	302
+poligero	1	Polýgyros	1132	40.37704	23.44135	400
+poligiros	1	Polýgyros	1132	40.37704	23.44135	400
+polignac	0	Polignac	1020	45.0709	3.86031	344
+	1	Illizi	861	26.48333	8.46667	412
+polignan	2	Gourdan-Polignan	1027	43.07092	0.57482	325
+polignano	1	Polignano a Mare	1460	40.99221	17.22149	413
+polignano a mare	0	Polignano a Mare	1460	40.99221	17.22149	413
+poligny	0	Poligny	1025	46.83712	5.70505	363
+poligon	1	Polihon	3601	46.97777	32.129	344
+poligonos	0	Polígonos	2269	19.41612	-98.99091	340
+polihni	1	Políchni	1132	40.66671	22.94881	459
+polihon	0	Polihon	3601	46.97777	32.129	344
+poliiros	1	Polýgyros	1132	40.37704	23.44135	400
+polija	1	Polia	1456	38.75118	16.3122	250
+polijiros	1	Polýgyros	1132	40.37704	23.44135	400
+polikarpi	1	Polykárpi	1132	40.92598	22.01634	302
+polikarpion	1	Polykárpi	1132	40.92598	22.01634	302
+polikastron	1	Polýkastro	1132	40.99444	22.56909	385
+polikhni	1	Políchni	1132	40.66671	22.94881	459
+polikhnitos	1	Polichnítos	1129	39.07911	26.18215	354
+polikhron	1	Políkhronon	1132	40.01657	23.52834	310
+polikhrono	1	Políkhronon	1132	40.01657	23.52834	310
+polikhronon	0	Políkhronon	1132	40.01657	23.52834	310
+polikhronou	1	Políkhronon	1132	40.01657	23.52834	310
+polillo	0	Polillo	2557	14.71699	121.94889	374
+polin	2	Yvré-le-Pôlin	1021	47.81953	0.15253	324
+	2	Parigné-le-Pôlin	1021	47.85041	0.10783	302
+polina	1	Polinyà de Xúquer	949	39.2	-0.36667	335
+polina de jucar	1	Polinyà de Xúquer	949	39.2	-0.36667	335
+polina del jucar	1	Polinyà de Xúquer	949	39.2	-0.36667	335
+polinago	0	Polinago	1463	44.34502	10.72597	276
+polingmiao	1	Bailingmiao	636	41.69194	110.43556	100
+polinhac	1	Polignac	1020	45.0709	3.86031	344
+polino	0	Polino	1475	42.58423	12.84437	234
+polinu	1	Polino	1475	42.58423	12.84437	234
+poliny osipenko	2	Imeni Poliny Osipenko	2854	52.4242	136.48681	340
+polinya	0	Polinyà	964	41.55	2.15	379
+polinya de xuquer	0	Polinyà de Xúquer	949	39.2	-0.36667	335
+polinya del valles	1	Polinyà	964	41.55	2.15	379
+polis	0	Pólis	725	35.03403	32.4255	330
+	1	Polis-Gostimë	74	41.13333	20.25833	100
+polis chrysochous	1	Pólis	725	35.03403	32.4255	330
+polis gostime	0	Polis-Gostimë	74	41.13333	20.25833	100
+polis i madh	1	Polis-Gostimë	74	41.13333	20.25833	100
+polisi	1	Polis-Gostimë	74	41.13333	20.25833	100
+polisi mazi	1	Polis-Gostimë	74	41.13333	20.25833	100
+poliskij kvartal	1	Polesian Quarter	3606	51.52248	30.76137	288
+poliskyi kvartal	1	Polesian Quarter	3606	51.52248	30.76137	288
+polisseno	1	Poličnik	1246	44.17806	15.37556	301
+polistena	0	Polistena	1456	38.40544	16.0733	399
+polit	1	Kangar	2313	6.4414	100.19862	481
+politika	0	Politiká	1127	38.59673	23.54457	318
+politse	1	Polytsi	3602	51.26585	26.05961	100
+politsy	1	Polytsi	3602	51.26585	26.05961	100
+politz	0	Pölitz	756	53.77303	10.38276	307

@@ -1,0 +1,1297 @@
+#9b12d0181f73
+franklin depot	1	Franklinton	3636	36.10182	-78.45805	333
+franklin falls	1	Franklin	3652	43.44424	-71.6473	393
+franklin farnak	1	Franklin Furnace	3627	38.626	-82.847	322
+franklin furnace	0	Franklin Furnace	3627	38.626	-82.847	322
+	1	Franklin	3637	41.12204	-74.58044	369
+franklin lakes	0	Franklin Lakes	3637	41.01676	-74.2057	404
+franklin lehjks	1	Franklin Lakes	3637	41.01676	-74.2057	404
+franklin lejks	1	Franklin Lakes	3637	41.01676	-74.2057	404
+franklin mills	1	Kent	3627	41.15367	-81.35789	447
+franklin park	0	Franklin Park	3633	41.93531	-87.86562	426
+	0	Franklin Park	3639	40.5834	-80.08784	416
+	0	Franklin Park	3637	40.436	-74.555	412
+franklin senter	1	Franklin Center	3637	40.53153	-74.54141	365
+franklin skver	1	Franklin Square	3645	40.70732	-73.67596	447
+	1	Franklin Square	3626	39.2904	-76.64277	308
+franklin springs	0	Franklin Springs	3632	34.28483	-83.14432	307
+franklin square	0	Franklin Square	3645	40.70732	-73.67596	447
+	0	Franklin Square	3626	39.2904	-76.64277	308
+franklin town	1	Santa Rosa	3656	38.44047	-122.71443	525
+franklin village	1	Franklin	3642	42.08343	-71.39673	449
+	1	Franklin	3644	42.52226	-83.30604	351
+franklinsville	1	Franklinville	3636	35.74375	-79.69225	307
+franklintaun	1	Franklintown	3626	39.30584	-76.70145	282
+franklintaun roud	1	Franklintown Road	3626	39.29738	-76.66758	283
+franklinton	0	Franklinton	3625	30.84731	-90.15527	358
+	0	Franklinton	3636	36.10182	-78.45805	333
+	1	Columbus	3627	39.96118	-82.99879	596
+franklintown	0	Franklintown	3626	39.30584	-76.70145	282
+	1	Nutley	3637	40.82232	-74.15987	444
+franklintown road	0	Franklintown Road	3626	39.29738	-76.66758	283
+franklinvill	1	Franklinville	3645	42.33701	-78.45808	323
+	1	Franklinville	3636	35.74375	-79.69225	307
+franklinville	0	Franklinville	3645	42.33701	-78.45808	323
+	0	Franklinville	3636	35.74375	-79.69225	307
+	1	Nutley	3637	40.82232	-74.15987	444
+	1	Franklin	3636	35.72125	-80.49895	356	Rowan County
+	1	Laurel	3645	40.96954	-72.56203	315
+franko	1	Franca	373	-20.53861	-47.40083	556
+	1	Franco	2286	20.94407	-101.45275	364
+franko da rocha	1	Franco da Rocha	373	-23.32167	-46.72694	516
+franko tavera	1	Franco Tavera	2286	20.60546	-100.92681	321
+frankonija	1	Franconia	3619	38.78206	-77.14637	426
+frankove	2	Ivano-Frankove	3590	49.92167	23.72495	379
+franks villa	1	Franksville	3647	42.76002	-87.91341	327
+frankstadt	1	Frenštát pod Radhoštěm	742	49.54835	18.21078	402
+	1	Nový Malín	732	49.94262	17.03191	356
+frankstadt am radhost	1	Frenštát pod Radhoštěm	742	49.54835	18.21078	402
+frankstat	1	Nový Malín	732	49.94262	17.03191	356
+frankston	0	Frankston	156	-38.14458	145.12291	427
+	0	Frankston	3618	32.05266	-95.50635	307
+frankston east	0	Frankston East	156	-38.13333	145.13333	454
+frankston north	0	Frankston North	156	-38.12352	145.14836	346
+frankston south	0	Frankston South	156	-38.16604	145.13643	397
+franksvill	1	Franksville	3647	42.76002	-87.91341	327
+franksville	0	Franksville	3647	42.76002	-87.91341	327
+frankton	0	Frankton	2452	-45.02125	168.73361	358
+	0	Frankton	3622	40.22282	-85.77887	326
+frankton junction	0	Frankton Junction	2453	-37.8	175.26667	364
+frankton wharf	1	Frankton	2452	-45.02125	168.73361	358
+franktown	1	Coldwater	3627	40.47977	-84.62829	365
+frankulle pashajt	1	Frakulla e Madhe	79	40.65583	19.5025	100
+frankurt na odri	1	Frankfurt (Oder)	753	52.34714	14.55062	476
+frannach	0	Frannach	145	46.91306	15.63361	234
+franois	0	Franois	1025	47.23055	5.92869	327
+franqueses del valles	2	Les Franqueses del Vallès	964	41.61929	2.29829	100
+franquez	0	Franquez	2603	18.34023	-66.42767	331
+franqui	1	Ilebo	484	-4.33111	20.58638	507
+frans	0	Frans	1020	45.99291	4.7782	331
+franschhoek	0	Franschhoek	3842	-33.91075	19.1198	430
+franshvil	1	La Francheville	1018	49.72923	4.71273	320
+fransisko morasan	1	Morazán	1223	15.31667	-87.6	404
+fransisku beltran	1	Francisco Beltrão	376	-26.08111	-53.055	501
+fransistaoun	1	Francistown	451	-21.17	27.50778	501
+fransistaun	1	Francistown	451	-21.17	27.50778	501
+fransisvil	1	Francisville	3624	39.10506	-84.72439	390
+franskhuk	1	Franschhoek	3842	-33.91075	19.1198	430
+fransobli	0	Fransobli	565	7.52986	-7.24973	362
+fransta	0	Fränsta	2942	62.49855	16.17016	332
+franstaun	1	Francestown	3652	42.98758	-71.81258	320
+fransvil	1	Franceville	1035	-1.63333	13.58357	512
+fransvilis	1	Franceville	1035	-1.63333	13.58357	512
+frantiskovy lazne	0	Františkovy Lázně	735	50.12033	12.35174	375
+franz	1	Vransko	2978	46.24436	14.95098	291
+franzburg	0	Franzburg	750	54.18559	12.88235	325
+franzensbad	1	Františkovy Lázně	735	50.12033	12.35174	375
+franzensfeste	1	Fortezza	1468	46.78963	11.60998	284
+franzfeld	1	Nadlymanske	3591	46.37404	30.33329	326
+franzhi	1	Frangy	1020	46.02	5.9322	325
+franzi	1	Frangy	1020	46.02	5.9322	325
+franzoesisch buchholz	0	Französisch Buchholz	755	52.60242	13.43019	403
+franzosisch buchholz	0	Französisch Buchholz	755	52.60242	13.43019	403
+frascaro	0	Frascaro	1467	44.82575	8.53127	257
+frascarolo	0	Frascarolo	1466	45.04666	8.68204	305
+frascati	0	Frascati	1469	41.8091	12.67942	430
+frasceri	1	Frashër	71	40.36889	20.42444	100
+frasche	1	Frascaro	1467	44.82575	8.53127	257
+frascineto	0	Frascineto	1456	39.83382	16.26378	335
+frasdorf	0	Frasdorf	747	47.80376	12.28512	348
+fraser	0	Fraser	3644	42.5392	-82.94937	417
+	0	Fraser	468	53.61038	-113.37255	322
+	0	Fraser	3659	39.94499	-105.81723	309
+	0	Fraser	158	-35.1917	149.04534	299
+fraser heights	0	Fraser Heights	467	49.2	-122.78333	410
+fraser lands	2	East Richmond-Fraser Lands	467	49.15971	-123.02973	336
+fraserburg	0	Fraserburg	3849	-31.91566	21.51335	348
+fraserburgh	0	Fraserburgh	1039	57.68744	-2.01844	410
+fraserpet	1	Kushālnagar	1370	12.45795	75.95904	419
+fraserview	2	Victoria-Fraserview	467	49.21667	-123.06667	449
+frasher	0	Frashër	71	40.36889	20.42444	100
+frasheri	1	Frashër	71	40.36889	20.42444	100
+frashtanc	1	Frastanz	150	47.21735	9.62995	382
+frasin	0	Frasin	2734	47.53333	25.8	381
+	1	Yasinya	3599	48.2726	24.36029	393
+frasinet	0	Frăsinet	2744	44.18038	25.38238	338
+	0	Frăsinet	2769	44.31667	26.8	331
+frasinetu	1	Frăsinet	2744	44.18038	25.38238	338
+frasinetul	1	Frăsinet	2769	44.31667	26.8	331
+frasinoro	1	Frassinoro	1463	44.29451	10.57117	278
+frasne	0	Frasne	1025	46.85641	6.1594	323
+frasnes	0	Frasnes	256	50.08022	4.51384	310
+	1	Frasnes-lez-Buissenal	256	50.66783	3.62047	404
+frasnes lez buissenal	0	Frasnes-lez-Buissenal	256	50.66783	3.62047	404
+frasnes lez gosselies	0	Frasnes-lez-Gosselies	256	50.53838	4.45232	353
+frasnita	1	Frascineto	1456	39.83382	16.26378	335
+frasse	2	Arâches-la-Frasse	1020	46.04297	6.63145	328
+frassilongo	0	Frassilongo	1468	46.08991	11.29718	162
+frassinej	1	Frassinetto	1467	45.43834	7.60886	218
+frassinelle polesine	0	Frassinelle Polesine	1462	44.99518	11.69881	264
+frassinello monferrato	0	Frassinello Monferrato	1467	45.03322	8.38666	266
+frassinello olivola	1	Frassinello Monferrato	1467	45.03322	8.38666	266
+frassineto	1	Frassinetto	1467	45.43834	7.60886	218
+frassineto po	0	Frassineto Po	1467	45.13271	8.53525	314
+frassinetto	0	Frassinetto	1467	45.43834	7.60886	218
+frassino	0	Frassino	1467	44.57211	7.27536	226
+	2	Lunetta-Frassino	1466	45.16016	10.82059	362
+frassinoro	0	Frassinoro	1463	44.29451	10.57117	278
+frasso sabino	0	Frasso Sabino	1469	42.22927	12.80658	237
+frasso telesino	0	Frasso Telesino	1461	41.15682	14.52783	334
+frastanc	1	Frastanz	150	47.21735	9.62995	382
+frastanz	0	Frastanz	150	47.21735	9.62995	382
+frata	0	Frata	2762	46.7	24.05	364
+frata todina	1	Fratta Todina	1475	42.85684	12.36366	284
+fratar	0	Fratar	79	40.5	19.81667	100
+fratari	1	Fratar	79	40.5	19.81667	100
+fratauti noi	1	Frătăuţii Noi	2734	47.94257	25.84465	374
+fratautii noi	0	Frătăuţii Noi	2734	47.94257	25.84465	374
+fratautii noui	1	Frătăuţii Noi	2734	47.94257	25.84465	374
+fratautii vechi	0	Frătăuţii Vechi	2734	47.9	25.88333	367
+fratautii vechi german	1	Frătăuţii Vechi	2734	47.9	25.88333	367
+fratautii vechi roman	1	Frătăuţii Vechi	2734	47.9	25.88333	367
+fratello	1	San Fratello	1458	38.01556	14.59818	360
+fraternidad	2	Zacate Colorado Segundo (Fraternidad)	2271	18.68333	-95.97111	304
+fraternite	1	Saint-Père-en-Retz	1021	47.20703	-2.04497	359
+fraternity village	1	Searsmont	3643	44.36174	-69.19504	309
+fratesti	0	Frăteşti	2737	43.96667	25.96667	374
+frati	2	Corte de' Frati	1466	45.21847	10.10187	309
+	2	Patru Frați	2768	44.73672	26.47059	307
+fratiwci nowi	1	Frătăuţii Noi	2734	47.94257	25.84465	374
+fratiwci stari nimecki	1	Frătăuţii Vechi	2734	47.9	25.88333	367
+fratostita	0	Fratoștița	2753	44.58671	23.57044	338
+fratta	1	Fratte	1462	45.58333	11.9	351
+	1	Fratta Polesine	1462	45.02819	11.64265	329
+	1	Fratta Todina	1475	42.85684	12.36366	284
+	2	Valera Fratta	1466	45.25717	9.33615	320
+fratta polesine	0	Fratta Polesine	1462	45.02819	11.64265	329
+fratta terme	0	Fratta Terme	1463	44.14157	12.10213	318
+fratta todina	0	Fratta Todina	1475	42.85684	12.36366	284
+frattamadzhore	1	Frattamaggiore	1461	40.9414	14.27588	447
+frattamaggiore	0	Frattamaggiore	1461	40.9414	14.27588	447
+frattaminore	0	Frattaminore	1461	40.9558	14.27201	419
+fratte	0	Fratte	1462	45.58333	11.9	351
+	2	Sant'Angelo le Fratte	1459	40.5449	15.56156	291
+fratte rosa	0	Fratte Rosa	1472	43.63346	12.90236	273
+fratterosa	1	Fratte Rosa	1472	43.63346	12.90236	273
+fraua	1	Axente Sever	2758	46.1	24.21667	360
+fraubrunnen	0	Fraubrunnen	540	47.0862	7.52727	321
+frauehnau	1	Frauenau	747	48.98895	13.30067	347
+frauehnfeld	1	Frauenfeld	553	47.55776	8.89893	441
+frauehnkappelen	1	Frauenkappelen	540	46.95425	7.33835	311
+frauehnkirkhen	1	Frauenkirchen	146	47.83678	16.92581	347
+frauehnprisnic	1	Frauenprießnitz	744	51.01667	11.73333	307
+frauehnshtajn	1	Frauenstein	745	50.80279	13.5379	353
+frauenau	0	Frauenau	747	48.98895	13.30067	347
+frauenbach	1	Baia Mare	2771	47.65729	23.56808	504
+frauenberg	0	Frauenberg	145	47.42855	15.34206	198
+	1	Hluboká nad Vltavou	736	49.05225	14.43427	376
+frauenburg	1	Saldus	1849	56.66363	22.48807	398
+	1	Frombork	2578	54.35766	19.68029	340
+frauenburgum	1	Frombork	2578	54.35766	19.68029	340
+frauendorf	1	Dunakiliti	1287	47.96545	17.28662	327
+frauenfeld	0	Frauenfeld	553	47.55776	8.89893	441
+frauenfelda	1	Frauenfeld	553	47.55776	8.89893	441
+frauenkappelen	0	Frauenkappelen	540	46.95425	7.33835	311
+frauenkirchen	0	Frauenkirchen	146	47.83678	16.92581	347
+frauenneuharting	0	Frauenneuharting	747	48.03873	12.0478	315
+frauenpriessnitz	0	Frauenprießnitz	744	51.01667	11.73333	307
+frauenprisnic	1	Frauenprießnitz	744	51.01667	11.73333	307
+frauenreuth	1	Fraureuth	745	50.7	12.35	377
+frauenshtajn	1	Frauenstein	745	50.80279	13.5379	353
+frauenstein	0	Frauenstein	745	50.80279	13.5379	353
+	0	Frauenstein	746	50.06419	8.15312	338
+	0	Frauenstein	147	46.81417	14.29417	126
+frauenwald	0	Frauenwald	744	50.5843	10.85841	276
+	1	Rettenegg	145	47.52694	15.78104	273
+fraunberg	0	Fraunberg	747	48.36667	12	351
+fraureuth	0	Fraureuth	745	50.7	12.35	377
+fraustadt	1	Wschowa	2580	51.80705	16.31663	416
+fraviano	0	Fraviano	1468	46.29691	10.69197	320
+frawici stari rumunski	1	Frătăuţii Vechi	2734	47.9	25.88333	367
+frawnfylڈ	1	Frauenfeld	553	47.55776	8.89893	441
+frawstadt	1	Wschowa	2580	51.80705	16.31663	416
+fraxern	0	Fraxern	150	47.31498	9.67391	290
+fraxinetum ad buxeriam	1	Frasnes-lez-Buissenal	256	50.66783	3.62047	404
+fraxinorium	1	Frassinoro	1463	44.29451	10.57117	278
+fraxinus	1	Fresno	3656	36.74773	-119.77237	573
+fray bartolome de las casas	0	Fray Bartolomé de Las Casas	1145	15.8051	-89.8605	100
+fray bentos	0	Fray Bentos	3668	-33.11651	-58.31067	442
+fray bernardino de sahagun	0	Fray Bernardino de Sahagún	2273	19.77268	-98.58227	446
+fray bernardino de sahagun ciudad sahagun	1	Fray Bernardino de Sahagún	2273	19.77268	-98.58227	446
+fray l beltran	1	Fray Luis Beltrán	132	-33.0069	-68.65715	389
+	1	Fray Luis Beltrán	131	-39.31369	-65.76002	380
+fray luis a beltran	0	Fray Luis A. Beltrán	119	-32.79122	-60.72819	416
+fray luis beltran	0	Fray Luis Beltrán	132	-33.0069	-68.65715	389
+	0	Fray Luis Beltrán	131	-39.31369	-65.76002	380
+	1	Fray Luis A. Beltrán	119	-32.79122	-60.72819	416
+fray marcos	0	Fray Marcos	3673	-34.19388	-55.7345	343
+frayberq	1	Freiberg	745	50.91089	13.33881	464
+fraylasing	1	Freilassing	747	47.84085	12.98114	420
+frayle muerto	1	Fraile Muerto	3675	-32.51667	-54.53333	350
+frayung	1	Freihung	747	49.62134	11.90817	342
+frayzing	1	Freising	747	48.40351	11.74876	463
+frazao	0	Frazão	2683	41.25866	-8.40014	364
+fraze	1	Fraize	1018	48.1866	6.99787	348
+frazee	0	Frazee	3649	46.72801	-95.70088	314
+frazejsburg	1	Frazeysburg	3627	40.11729	-82.11931	312
+frazerburgh	1	Fraserburgh	1039	57.68744	-2.01844	410
+frazersburg	1	Frazeysburg	3627	40.11729	-82.11931	312
+frazerville	1	Florence	3659	38.39028	-105.1186	359
+frazeyburg	1	Frazeysburg	3627	40.11729	-82.11931	312
+frazeysburg	0	Frazeysburg	3627	40.11729	-82.11931	312
+frazeysburgh	1	Frazeysburg	3627	40.11729	-82.11931	312
+frazi	1	Frazee	3649	46.72801	-95.70088	314
+frazier	1	Altus	3638	34.63813	-99.33398	428
+	1	Fraser	3659	39.94499	-105.81723	309
+frazier park	0	Frazier Park	3656	34.82276	-118.94482	343
+fraziers station	1	Carlsbad	3656	33.15809	-117.35059	506
+frazione chiesa	0	Frazione Chiesa	1467	45.69405	8.21228	172
+frazzano	0	Frazzanò	1458	38.07202	14.74407	287
+fraہ	1	Farah	33	32.37451	62.11638	464
+frb	1	Forbes	155	-33.38436	148.0076	393
+frc	1	Franca	373	-20.53861	-47.40083	556
+frd	1	Friday Harbor	3663	48.53427	-123.01712	337
+fre	1	Freguesia do Ó	373	-23.49877	-46.69983	484
+freamunde	0	Freamunde	2683	41.28835	-8.33533	390
+freborg	1	Friedeburg	754	53.45362	7.83146	403
+frecatei	0	Frecăţei	2750	45.1	28.66667	358
+	0	Frecăţei	2752	44.9	28.11667	318
+	1	Lymans’ke	3591	45.42951	28.41331	352
+frecheiras	1	Flexeiras	366	-9.1975	-35.78083	389
+frecheirinha	0	Frecheirinha	365	-3.76	-40.81639	415
+frecheirinhas	1	Frecheirinha	365	-3.76	-40.81639	415
+frechem	1	Frechen	751	50.91485	6.8118	472
+frechen	0	Frechen	751	50.91485	6.8118	472
+frechilla	0	Frechilla	959	42.13768	-4.84112	241
+	1	Frechilla de Almazán	959	41.42656	-2.51444	164
+frechilla de almazan	0	Frechilla de Almazán	959	41.42656	-2.51444	164
+freckenfeld	0	Freckenfeld	749	49.065	8.11389	321
+freckleton	0	Freckleton	1038	53.75433	-2.86489	391
+freda	1	Freha	823	36.75234	4.3155	449
+freddana monsagrati	2	San Martino in Freddana-Monsagrati	1470	43.90921	10.43778	308
+fredeburg	1	Bad Fredeburg	751	51.1893	8.30978	360
+fredehriktaun	1	Fredericktown	3634	37.55978	-90.29401	361
+freden	0	Freden	754	51.92771	9.8935	354
+	1	Vreden	751	52.03792	6.828	435
+fredensborg	0	Fredensborg	769	55.97558	12.40314	395
+fredepo	0	Fredepo	2271	18.88056	-96.97694	334
+frederic	0	Frederic	3647	45.65912	-92.46714	305
+	2	Villiers-Saint-Fréderic	1024	48.81667	1.88333	341
+	2	Saint-Frédéric	470	46.29609	-70.97527	303
+frederic town	1	Frederick	3626	39.41427	-77.41054	484
+fredericia	0	Fredericia	768	55.56568	9.75257	461
+	1	João Pessoa	359	-7.115	-34.86306	591
+	1	Hamina	992	60.56974	27.19794	429
+fredericija	1	Fredericia	768	55.56568	9.75257	461
+frederick	0	Frederick	3626	39.41427	-77.41054	484
+	0	Frederick	3659	40.09915	-104.9372	406
+	0	Frederick	3638	34.39203	-99.01841	357
+	1	Fredericktown	3627	40.48117	-82.54072	340
+	1	Frederic	3647	45.65912	-92.46714	305
+	2	Prince Frederick	3626	38.5404	-76.5844	341
+	2	Central Frederick	469	43.45466	-80.47902	328
+	2	Point Frederick	155	-33.44036	151.34322	297
+frederick city	1	Frederick	3626	39.41427	-77.41054	484
+frederick i maryland	1	Frederick	3626	39.41427	-77.41054	484
+frederick station	1	Fredericktown	3627	40.48117	-82.54072	340
+frederick subdivision	1	Anacostia	3631	38.8665	-76.98386	407
+frederick town	1	Frederick	3626	39.41427	-77.41054	484
+	1	Winchester	3619	39.18566	-78.16333	444
+	1	Fredericktown	3627	40.48117	-82.54072	340
+fredericksbrg	1	Fredericksburg	3618	30.2752	-98.87198	405
+fredericksburg	0	Fredericksburg	3619	38.30318	-77.46054	445
+	0	Fredericksburg	3618	30.2752	-98.87198	405
+	0	Fredericksburg	3639	40.4437	-76.42829	314
+	1	Camden	3628	34.24654	-80.60702	385
+fredericksburg city	1	Fredericksburg	3619	38.30318	-77.46054	445
+fredericksburgh	1	Fredericksburg	3619	38.30318	-77.46054	445
+frederickson	0	Frederickson	3663	47.09621	-122.35873	427
+frederickstown	1	Holmen	3647	43.9633	-91.25625	399
+	1	Hummelstown	3639	40.26537	-76.7083	366
+	1	Centerville	3639	40.04535	-79.97561	351
+	1	Fredericktown	3627	40.48117	-82.54072	340
+frederickton	0	Frederickton	155	-31.03749	152.8753	315
+fredericktown	0	Fredericktown	3634	37.55978	-90.29401	361
+	0	Fredericktown	3627	40.48117	-82.54072	340
+	1	Frederick	3626	39.41427	-77.41054	484
+	1	Winchester	3619	39.18566	-78.16333	444
+frederico westphalen	0	Frederico Westphalen	380	-27.35917	-53.39444	450
+fredericopolis	1	Fredericton	477	45.94541	-66.66558	480
+fredericton	0	Fredericton	477	45.94541	-66.66558	480
+	2	Downtown Fredericton	477	45.96201	-66.64047	342
+	2	Uptown Fredericton	477	45.94259	-66.67021	331
+fredericton northside	0	Fredericton Northside	477	45.97594	-66.64117	415
+frederik	1	Frederick	3626	39.41427	-77.41054	484
+	1	Frederick	3659	40.09915	-104.9372	406
+	1	Frederick	3638	34.39203	-99.01841	357
+	1	Frederic	3647	45.65912	-92.46714	305
+frederikas	1	Frederick	3626	39.41427	-77.41054	484
+frederiksberg	0	Frederiksberg	769	55.67938	12.53463	498
+	0	Frederiksberg	767	55.41618	11.56934	350
+	1	Fredericksburg	3619	38.30318	-77.46054	445
+	1	Fredericksburg	3618	30.2752	-98.87198	405
+frederiksberg kommune	1	Frederiksberg	769	55.67938	12.53463	498
+frederiksbergin kunta	1	Frederiksberg	769	55.67938	12.53463	498
+frederiksburg	1	Fredericksburg	3619	38.30318	-77.46054	445
+	1	Fredericksburg	3618	30.2752	-98.87198	405
+	1	Fredericksburg	3639	40.4437	-76.42829	314
+frederikshaab	1	Paamiut	1097	61.99402	-49.66776	312
+frederikshab	1	Paamiut	1097	61.99402	-49.66776	312
+frederikshaunas	1	Frederikshavn	766	57.44073	10.53661	436
+frederikshavn	0	Frederikshavn	766	57.44073	10.53661	436
+frederikshavn kommuna	1	Frederikshavn	766	57.44073	10.53661	436
+frederikskhavn	1	Frederikshavn	766	57.44073	10.53661	436
+frederikson	1	Frederickson	3663	47.09621	-122.35873	427
+frederiksstad	1	Friedrichstadt	756	54.37566	9.08672	341
+frederikssund	0	Frederikssund	769	55.83956	12.06896	423
+frederikssunn	1	Frederikssund	769	55.83956	12.06896	423
+frederikstad	1	Fredrikstad	2432	59.2181	10.9298	492
+frederiksund	1	Frederikssund	769	55.83956	12.06896	423
+frederiksvaerk	0	Frederiksværk	769	55.97073	12.0225	410
+frederiktaun	1	Fredericktown	3634	37.55978	-90.29401	361
+	1	Fredericktown	3627	40.48117	-82.54072	340
+frederikton	1	Fredericton	477	45.94541	-66.66558	480
+frederiktonas	1	Fredericton	477	45.94541	-66.66558	480
+frederiktono	1	Fredericton	477	45.94541	-66.66558	480
+frederiktun	1	Fredericton	477	45.94541	-66.66558	480
+frederisija	1	Fredericia	768	55.56568	9.75257	461
+fredlad	1	Debrzno	2581	53.53817	17.23643	372
+fredladk	1	Mirosławiec	2585	53.34071	16.08793	342
+fredonia	0	Fredonia	644	5.92583	-75.67056	427
+	0	Fredonia	3645	42.44006	-79.33171	403
+	0	Fredonia	3623	37.53394	-95.82665	337
+	0	Fredonia	3647	43.47056	-87.95065	335
+	0	Fredonia	3655	36.94554	-112.52659	312
+	1	Carlyle	3633	38.61033	-89.37258	351
+fredonia station	1	Fredonia	3647	43.47056	-87.95065	335
+fredonija	1	Fredonia	3655	36.94554	-112.52659	312
+fredricksburg	1	Fredericksburg	3619	38.30318	-77.46054	445
+	1	Warsaw	3624	38.7834	-84.90162	323
+fredricktown	1	Fredericktown	3627	40.48117	-82.54072	340
+fredriksberg	1	Pasila	989	60.19897	24.93218	381
+fredrikshald	1	Halden	2432	59.12478	11.38754	434
+fredrikshamn	1	Frederikshavn	766	57.44073	10.53661	436
+	1	Hamina	992	60.56974	27.19794	429
+fredrikstad	0	Fredrikstad	2432	59.2181	10.9298	492
+fredriksvaern	1	Stavern	2431	59	10.03333	377
+fredriksvern	1	Stavern	2431	59	10.03333	377
+fredropol	0	Fredropol	2573	49.69578	22.74625	279
+free haven	1	Lawnside	3637	39.8665	-75.02823	347
+freeburg	0	Freeburg	3633	38.42755	-89.91371	363
+freeburgh	1	Freeburg	3633	38.42755	-89.91371	363
+freedom	0	Freedom	3639	40.68562	-80.25173	319
+	0	Freedom	3656	36.93523	-121.77301	319
+	0	Freedom	3652	43.8123	-71.03562	315
+	1	Alliance	3627	40.91534	-81.10593	434
+	1	New Freedom	3639	39.73788	-76.70136	366
+freedom forge	1	Burnham	3639	40.63868	-77.56861	331
+freedom hill	1	Princeville	3636	35.8896	-77.53219	330
+	1	Princeton	3636	35.46599	-78.16055	311
+freehold	0	Freehold	3637	40.26011	-74.27376	408
+	1	Freeland	3639	41.01675	-75.89714	354
+	2	West Freehold	3637	40.24206	-74.30126	413
+	2	East Freehold	3637	40.28094	-74.25126	369
+freehold borough	1	Freehold	3637	40.26011	-74.27376	408
+freek	1	Avrig	2758	45.71667	24.38333	415
+freeland	0	Freeland	3644	43.52503	-84.12276	384
+	0	Freeland	3639	41.01675	-75.89714	354
+	0	Freeland	3663	48.00954	-122.52598	331
+	1	Collegeville	3639	40.18566	-75.45157	372
+freelandgunj	0	Freelandgunj	1378	22.8384	74.2363	407
+freeling	0	Freeling	152	-34.45407	138.80868	335
+freeman	0	Freeman	3646	43.35249	-97.43729	311
+	1	Dacula	3632	33.98872	-83.89796	373
+freemans bay	0	Freemans Bay	2454	-36.8482	174.74019	334
+freemans land	1	Freetown	3642	41.76677	-71.03282	393
+freemans plantation	1	Accomac	3619	37.71957	-75.66548	270
+freemans reach	0	Freemans Reach	155	-33.55794	150.79553	299
+freemansburg	0	Freemansburg	3639	40.62649	-75.34574	342
+freemansburgh	1	Freemansburg	3639	40.62649	-75.34574	342
+freemantown	1	West Orange	3637	40.79871	-74.23904	468
+	1	Dacula	3632	33.98872	-83.89796	373
+freemens land	1	Freetown	3642	41.76677	-71.03282	393
+freemont	1	Fremont	3627	41.35033	-83.12186	421
+freeport	0	Freeport	3645	40.6576	-73.58318	464
+	0	Freeport	397	26.53333	-78.7	443
+	0	Freeport	3633	42.29669	-89.62123	439
+	0	Freeport	3618	28.95414	-95.35966	409
+	0	Freeport	3621	30.49825	-86.13605	331
+	0	Freeport	3639	40.67395	-79.68477	324
+	0	Freeport	3643	43.85702	-70.10311	317
+	1	Albion	3645	43.24645	-78.19363	378
+freeport city	1	Freeport	397	26.53333	-78.7	443
+freeport zone	2	Subic Bay Freeport Zone	2549	14.78899	120.27987	100
+freer	0	Freer	3618	27.8828	-98.61779	344
+freeren	1	Vreren	255	50.75168	5.49588	333
+freesdoerp	1	Friesdorf	751	50.69608	7.12874	362
+freesdorp	1	Friesdorf	751	50.69608	7.12874	362
+freetown	0	Freetown	3185	8.48714	-13.2356	620
+	0	Freetown	3642	41.76677	-71.03282	393
+	0	Freetown	415	24.77894	-76.27705	350
+	0	Freetown	49	17.04791	-61.70332	280
+	1	Brooklyn	3626	39.23039	-76.60219	398
+	1	Assonet	3642	41.79594	-71.06782	361
+	1	Curtis Bay	3626	39.22677	-76.58802	358
+	1	Raymond	3652	43.0362	-71.1834	346
+freetown village	1	Freetown	49	17.04791	-61.70332	280
+freetung	1	Freetown	49	17.04791	-61.70332	280
+freewater	1	Milton-Freewater	3665	45.93263	-118.38774	385
+freeze out	1	Ione	3656	38.35269	-120.93272	385
+freezeout	1	Ione	3656	38.35269	-120.93272	385
+fregenal	1	Fregenal de la Sierra	948	38.16922	-6.6537	369
+fregenal de la siera	1	Fregenal de la Sierra	948	38.16922	-6.6537	369
+fregenal de la sierra	0	Fregenal de la Sierra	948	38.16922	-6.6537	369
+fregene	0	Fregene	1469	41.85051	12.19671	383
+fregona	0	Fregona	1462	46.00795	12.33864	325
+fregono	1	Fregona	1462	46.00795	12.33864	325
+freguesia	0	Freguesia	377	-22.78955	-43.17206	429
+freguesia de nossa senhora de fatima	1	Nossa Senhora de Fátima	634	22.20769	113.54831	510
+freguesia do o	0	Freguesia do Ó	373	-23.49877	-46.69983	484
+freguesia do ribeirao da ilha	0	Freguesia do Ribeirao da Ilha	374	-27.71773	-48.56266	432
+freguezia	1	Freguesia	377	-22.78955	-43.17206	429
+freh	1	Phrae	3339	18.14589	100.14103	459
+freha	0	Freha	823	36.75234	4.3155	449
+frehdehryktan	1	Fredericton	477	45.94541	-66.66558	480
+frehderik	1	Frederick	3626	39.41427	-77.41054	484
+frehel	0	Fréhel	1022	48.63333	-2.36667	319
+frehjser	1	Fraser	3644	42.5392	-82.94937	417
+frehjzer	1	Fraser	3659	39.94499	-105.81723	309
+frehmont	1	Fremont	3651	41.43333	-96.49808	442
+	1	Fremont	3627	41.35033	-83.12186	421
+	1	Fremont	3644	43.46752	-85.942	361
+	1	Fremont	3652	42.99092	-71.14256	357
+frehnchtaun	1	Frenchtown	3637	40.52621	-75.06156	314
+frehnd	1	Friend	3651	40.65362	-97.28616	301
+frehndli	1	Friendly	3626	38.75178	-76.97859	397
+frehnkfort	1	Frankfort	3624	38.20091	-84.87328	445
+frehnklin	1	Franklin	3624	36.72226	-86.57722	394
+frehnsis	1	Francis	3658	40.61051	-111.28074	310
+frehold	1	Freehold	3637	40.26011	-74.27376	408
+frehsna	1	Fresno	3656	36.74773	-119.77237	573
+frei	2	Villa Presidente Frei	588	-33.46069	-70.58024	388
+frei gaspar	0	Frei Gaspar	378	-18.06611	-41.42944	375
+frei inocencio	0	Frei Inocêncio	378	-18.56472	-41.91444	392
+frei lagonegro	0	Frei Lagonegro	378	-18.16778	-42.76611	353
+frei laubersheim	0	Frei-Laubersheim	749	49.8	7.9	302
+frei martinho	0	Frei Martinho	359	-6.40306	-36.45556	346
+frei miguelinho	0	Frei Miguelinho	360	-7.93972	-35.91222	415
+frei paulo	0	Frei Paulo	371	-10.54944	-37.53444	416
+frei rogerio	0	Frei Rogério	374	-27.17472	-50.80472	338
+freiberg	0	Freiberg	745	50.91089	13.33881	464
+	1	Freiberg am Neckar	748	48.93196	9.2024	418
+	1	Příbor	742	49.64094	18.14499	394
+freiberg am neckar	0	Freiberg am Neckar	748	48.93196	9.2024	418
+freiberga	1	Freiberg	745	50.91089	13.33881	464
+freiborg	1	Freiburg (Elbe) Flecken	754	53.82491	9.28798	328
+freiburg	0	Freiburg	748	47.9959	7.85222	538
+	1	Freiberg	745	50.91089	13.33881	464
+	1	Fribourg	555	46.80237	7.15128	458
+	1	Świebodzice	2582	50.85974	16.31966	437
+	1	Freiburg (Elbe) Flecken	754	53.82491	9.28798	328
+freiburg an der elbe	1	Freiburg (Elbe) Flecken	754	53.82491	9.28798	328
+freiburg elbe	1	Freiburg (Elbe) Flecken	754	53.82491	9.28798	328
+freiburg elbe flecken	0	Freiburg (Elbe) Flecken	754	53.82491	9.28798	328
+freiburg im breisgau	1	Freiburg	748	47.9959	7.85222	538
+freiburg im uechtland	1	Fribourg	555	46.80237	7.15128	458
+freiburg im ueechtland	1	Fribourg	555	46.80237	7.15128	458
+freiburg in schlesien	1	Świebodzice	2582	50.85974	16.31966	437
+freidewald	1	Friedewald	746	50.88333	9.86667	339
+freidis	1	Furaydis	1335	32.59727	34.9527	413
+freidorf	1	Timişoara	2767	45.75372	21.22571	540
+	1	Freidorf an der Laßnitz	145	46.81667	15.25	311
+freidorf an der lassnitz	0	Freidorf an der Laßnitz	145	46.81667	15.25	311
+freienbach	0	Freienbach	550	47.20534	8.75842	416
+freienbach sz	1	Freienbach	550	47.20534	8.75842	416
+freienberg chanzler chlini chaseren	1	Kloten / Freienberg (Chanzler-Chlini Chaseren)	543	47.46584	8.58145	290
+freienbessingen	0	Freienbessingen	744	51.23333	10.76667	303
+freienfeld	1	Campo di Trens	1468	46.87412	11.48605	293
+freienstein	0	Freienstein	543	47.53307	8.58455	321
+	2	Sankt Peter-Freienstein	145	47.396	15.032	300
+freiensteinau	0	Freiensteinau	746	50.42509	9.40267	353
+freienwalde	1	Bad Freienwalde	753	52.7873	14.0304	412
+freienwalde in pommern	1	Chociwel	2585	53.46696	15.33342	352
+freienwaldum	1	Bad Freienwalde	753	52.7873	14.0304	412
+freienwill	0	Freienwill	756	54.72752	9.49414	317
+freiestrasse	1	Schlieren / Freiestrasse	543	47.39598	8.44202	279
+freigne	0	Freigné	1021	47.54858	-1.12274	302
+freiheit	1	Svoboda nad Úpou	730	50.62596	15.81648	329
+freihung	0	Freihung	747	49.62134	11.90817	342
+freila	0	Freila	947	37.5299	-2.90828	303
+freiland	1	Freiland bei Deutschlandsberg	145	46.83333	15.13333	222
+freiland bei deutschlandsberg	0	Freiland bei Deutschlandsberg	145	46.83333	15.13333	222
+freilassing	0	Freilassing	747	47.84085	12.98114	420
+freilendorf	1	Frielendorf	746	50.97073	9.32269	392
+freilev	1	Frejlev	766	57.00623	9.81711	349
+freimacker	1	Kœnigsmacker	1018	49.39386	6.27727	329
+freindorf	0	Freindorf	148	48.2257	14.2951	308
+freinet	2	La Garde-Freinet	1026	43.3171	6.46946	325
+freinsheim	0	Freinsheim	749	49.50649	8.21186	370
+freiras	2	Curral das Freiras	2677	32.72029	-16.96993	323
+freire	0	Freire	587	-38.95252	-72.62653	435
+	1	Freyre	128	-31.16459	-62.09632	388
+	2	Vitorino Freire	362	-4.28805	-45.24611	450
+	2	Governador Nunes Freire	362	-2.12583	-45.88528	436
+	2	Muniz Freire	379	-20.46417	-41.41306	426
+freire alemao	1	Palmeiras de Goiás	381	-16.805	-49.92583	450
+freirina	0	Freirina	590	-28.50917	-71.08124	378
+freisbach	0	Freisbach	749	49.27167	8.27194	302
+freisco de espada a cinta	1	Freixo de Espada à Cinta	2676	41.09033	-6.80648	358
+freisen	0	Freisen	758	49.55	7.25	394
+freiseng	1	Frisange	1825	49.51616	6.18858	314
+freising	0	Freising	747	48.40351	11.74876	463
+	2	Neufahrn bei Freising	747	48.31588	11.66316	426
+freistadt	0	Freistadt	148	48.51103	14.50453	389
+	1	Karviná	742	49.854	18.54169	469
+	1	Slobozia	2768	44.5647	27.3633	462
+	2	Sankt Oswald bei Freistadt	148	48.5	14.58333	323
+	2	Windhaag bei Freistadt	148	48.58774	14.56186	273
+freistadtl	1	Fryšták	733	49.2852	17.68346	358
+freital	0	Freital	745	51.00166	13.6488	459
+freitale	1	Freital	745	51.00166	13.6488	459
+freitas	2	Lauro de Freitas	369	-12.89444	-38.32722	531
+	2	Teixeira de Freitas	369	-17.535	-39.74194	516
+	2	José de Freitas	367	-4.75639	-42.57556	459
+	2	Coronel Freitas	374	-26.90861	-52.70306	402
+	2	Paula Freitas	376	-26.20833	-50.93806	375
+freithal	1	Freital	745	51.00166	13.6488	459
+freithof	1	Britof	2966	46.26024	14.39037	328
+freiwaldau	1	Jeseník	732	50.22937	17.20464	401
+	1	Gozdnica	2580	51.4363	15.09856	353
+freixenet	2	Sant Guim de Freixenet	964	41.65573	1.42024	100
+freixo de espada a cinta	0	Freixo de Espada à Cinta	2676	41.09033	-6.80648	358
+freixo de espada a cinta municipality	1	Freixo de Espada à Cinta	2676	41.09033	-6.80648	358
+freixo de espada cinta	1	Freixo de Espada à Cinta	2676	41.09033	-6.80648	358
+freixo de espado a cinta	1	Freixo de Espada à Cinta	2676	41.09033	-6.80648	358
+freizerburgas	1	Fraserburgh	1039	57.68744	-2.01844	410
+freizingas	1	Freising	747	48.40351	11.74876	463
+frej	2	Oulad Frej	1902	32.95956	-8.2274	416
+frej bentos	1	Fray Bentos	3668	-33.11651	-58.31067	442
+frejairolles	0	Fréjairolles	1027	43.88094	2.23151	306
+frejburg	1	Vryburg	3843	-26.95659	24.7284	475
+	1	Freyburg	752	51.21362	11.76804	365
+frejburga	1	Vryburg	3843	-26.95659	24.7284	475
+frejdental	1	Myrne	3591	46.4681	30.37136	339	Odeskyi Raion
+frejkhejd	1	Vryheid	3847	-27.76952	30.79165	518
+frejlev	0	Frejlev	766	57.00623	9.81711	349
+frejmingam	1	Framingham	3642	42.27926	-71.41617	483
+frejmingem	1	Framingham	3642	42.27926	-71.41617	483
+frejminggam	1	Framingham	3642	42.27926	-71.41617	483
+frejmingkham	1	Framingham	3642	42.27926	-71.41617	483
+frejno	1	Cieszków	2582	51.63104	17.35726	326
+frejrina	1	Freirina	590	-28.50917	-71.08124	378
+frejshu di ehshpada a sinta	1	Freixo de Espada à Cinta	2676	41.09033	-6.80648	358
+frejshu di eshpada a sinta	1	Freixo de Espada à Cinta	2676	41.09033	-6.80648	358
+frejung	1	Freyung	747	48.80952	13.54768	384
+frejus	0	Fréjus	1026	43.43325	6.73555	473
+frejzer	1	Fraser	3644	42.5392	-82.94937	417
+	1	Fraser	3659	39.94499	-105.81723	309
+frejzerburg	1	Fraserburgh	1039	57.68744	-2.01844	410
+frejzher	1	Frazier Park	3656	34.82276	-118.94482	343
+frejzi	1	Frazee	3649	46.72801	-95.70088	314
+frejzier	1	Frazier Park	3656	34.82276	-118.94482	343
+frekatei	1	Frecăţei	2750	45.1	28.66667	358
+frekenfeld	1	Freckenfeld	749	49.065	8.11389	321
+frekhaug	0	Frekhaug	2422	60.51321	5.24252	321
+frekhen	1	Frechen	751	50.91485	6.8118	472
+frekhenal de la serra	1	Fregenal de la Sierra	948	38.16922	-6.6537	369
+frekkenfeld	1	Freckenfeld	749	49.065	8.11389	321
+frelan	1	Fréland	1018	48.17215	7.19167	314
+freland	0	Fréland	1018	48.17215	7.19167	314
+frelengjan	1	Frelinghien	1016	50.71667	2.93333	337
+frelinghien	0	Frelinghien	1016	50.71667	2.93333	337
+fremantle	0	Fremantle	151	-32.05632	115.74557	364
+	2	East Fremantle	151	-32.03823	115.7676	386
+	2	North Fremantle	151	-32.03333	115.75	321
+	2	South Fremantle	151	-32.06907	115.75453	319
+fremdingen	0	Fremdingen	747	48.97241	10.45754	334
+fremington	0	Fremington	1038	51.06955	-4.1366	364
+fremont	0	Fremont	3656	37.54827	-121.98857	537
+	0	Fremont	3651	41.43333	-96.49808	442
+	0	Fremont	3627	41.35033	-83.12186	421
+	0	Fremont	3644	43.46752	-85.942	361
+	0	Fremont	3652	42.99092	-71.14256	357
+	0	Fremont	3622	41.73088	-84.93274	334
+	0	Fremont	3636	35.54544	-77.97471	311
+	1	Stockton	3634	37.69893	-93.79604	327
+	1	Cripple Creek	3659	38.74666	-105.17831	307
+fremontas	1	Fremont	3656	37.54827	-121.98857	537
+fremount	1	Fremont	3622	41.73088	-84.93274	334
+fren	1	Fresnes	1024	48.75568	2.32241	439
+fren sjur ehsko	1	Fresnes-sur-Escaut	1016	50.43382	3.57752	388
+fren sjur esko	1	Fresnes-sur-Escaut	1016	50.43382	3.57752	388
+frenaro	1	Frénaros	723	35.04121	33.92242	354
+frenaros	0	Frénaros	723	35.04121	33.92242	354
+french ajland	1	French Island	3647	43.8583	-91.26042	363
+french ajlend	1	French Island	3647	43.8583	-91.26042	363
+french camp	0	French Camp	3656	37.88409	-121.27106	353
+french city	1	Gallipolis	3627	38.8098	-82.20237	354
+french creek	0	French Creek	467	49.34123	-124.35541	301
+	1	Avon	3627	41.45171	-82.03542	435
+	1	Clayton	3645	44.23949	-76.08578	329
+french harbor	0	French Harbor	1233	16.35	-86.43333	343
+french harbour	1	French Harbor	1233	16.35	-86.43333	343
+french hoek	1	Franschhoek	3842	-33.91075	19.1198	430
+french island	0	French Island	3647	43.8583	-91.26042	363
+french kehmp	1	French Camp	3656	37.88409	-121.27106	353
+french kemp	1	French Camp	3656	37.88409	-121.27106	353
+french lick	0	French Lick	3622	38.54894	-86.61999	326
+	1	Nashville	3629	36.16589	-86.78444	584
+french lick springs	1	French Lick	3622	38.54894	-86.61999	326
+french lik	1	French Lick	3622	38.54894	-86.61999	326
+french rocks	0	French Rocks	1370	12.50094	76.67416	431
+french settlement	0	French Settlement	3625	30.29599	-90.7963	306
+french town	1	Havre de Grace	3626	39.54928	-76.09162	413
+	1	Frenchtown	3664	47.01492	-114.22984	326
+frenchberg	1	Frenchburg	3624	37.95092	-83.62575	273
+frenchburg	0	Frenchburg	3624	37.95092	-83.62575	273
+frenchlick	1	French Lick	3622	38.54894	-86.61999	326
+frenchs forest	0	Frenchs Forest	155	-33.74821	151.22322	382
+frenchtaun	1	Frenchtown	3664	47.01492	-114.22984	326
+	1	Frenchtown	3637	40.52621	-75.06156	314
+frenchton	1	Minden	154	-27.55965	152.54493	309
+frenchtown	0	Frenchtown	3664	47.01492	-114.22984	326
+	0	Frenchtown	3637	40.52621	-75.06156	314
+	1	Fort Wayne	3622	41.1306	-85.12886	542
+	1	Reynoldsburg	3627	39.95479	-82.81212	457
+	1	Port Edwards	3647	44.3508	-89.8654	324
+frenchvill	1	Frenchville	3643	47.28087	-68.37976	302
+frenchville	0	Frenchville	154	-23.34761	150.5445	364
+	0	Frenchville	3643	47.28087	-68.37976	302
+frend	1	Friend	3651	40.65362	-97.28616	301
+frenda	0	Frenda	830	35.06544	1.04945	469
+frendenberg	1	Fröndenberg	751	51.47563	7.76946	431
+frendli	1	Friendly	3626	38.75178	-76.97859	397
+frendlu	1	Friendly	3626	38.75178	-76.97859	397
+frendship	1	Friendship	3647	43.97053	-89.81679	283
+frendsvud	1	Friendswood	3618	29.5294	-95.20104	459
+frene	1	Frasnes-lez-Buissenal	256	50.66783	3.62047	404
+	1	Freigné	1021	47.54858	-1.12274	302
+	2	Saint-Martin-du-Frêne	1020	46.13591	5.55049	306
+frene sjur sart	1	Fresnay-sur-Sarthe	1021	48.28171	0.02148	339
+freneuse	0	Freneuse	1024	49.04832	1.60168	356
+frengi	1	Frangy	1020	46.02	5.9322	325
+frenkendorf	0	Frenkendorf	539	47.50686	7.71648	379
+frenkfort	1	Frankfort	3624	38.20091	-84.87328	445
+frenkish krumbakh	1	Fränkisch-Crumbach	746	49.74611	8.85861	353
+frenklin	1	Franklin	3647	42.88863	-88.03842	456
+	1	Franklin	3619	36.67765	-76.92246	393
+	1	Franklin	3652	43.44424	-71.6473	393
+	1	Franklin	3625	29.79604	-91.5015	386
+	1	Franklin	3639	41.39784	-79.83144	380
+	1	Franklin	3637	41.12204	-74.58044	369
+	1	Franklin	3618	31.02602	-96.48524	321
+	1	Franklin	3640	38.64289	-79.33115	284
+frenkston	1	Frankston East	156	-38.13333	145.13333	454
+frennaros	1	Frénaros	723	35.04121	33.92242	354
+frenouville	0	Frénouville	1023	49.13747	-0.24462	331
+frensdorf	0	Frensdorf	747	49.81667	10.86667	368
+frensistaun	1	Francistown	451	-21.17	27.50778	501
+frensistaunas	1	Francistown	451	-21.17	27.50778	501
+frensisvill	1	Francisville	3624	39.10506	-84.72439	390
+frenstat	1	Frenštát pod Radhoštěm	742	49.54835	18.21078	402
+frenstat pod radhostem	0	Frenštát pod Radhoštěm	742	49.54835	18.21078	402
+frentani	2	Montorio Nei Frentani	1473	41.75884	14.93314	263
+frentano	2	Castel Frentano	1471	42.19875	14.35643	351
+frente	2	Achada Grande Frente	698	14.91804	-23.50077	331
+	2	Segundo Frente	691	20.41384	-75.49635	100
+frenteriksmpernk	1	Frederiksberg	769	55.67938	12.53463	498
+frentones	2	Los Frentones	121	-26.40706	-61.41284	382
+frenua le gran	1	Fresnoy-le-Grand	1016	49.94757	3.41841	348
+frepillon	0	Frépillon	1024	49.05216	2.20528	338
+frer	1	Freer	3618	27.8828	-98.61779	344
+frere	2	Lady Frere	3848	-31.70312	27.2329	440
+	2	Mount Frere	3848	-30.90173	28.99238	407
+freren	0	Freren	754	52.48679	7.54417	371
+fres	1	Fraisses	1020	45.38838	4.26373	360
+	1	Vrees	754	52.88551	7.77242	320
+fresach	0	Fresach	147	46.71556	13.69083	278
+fresagrandinaria	0	Fresagrandinaria	1471	41.979	14.66211	289
+frescada	0	Frescada	1462	45.62878	12.23671	376
+frescainha	2	Vila Frescainha	2682	41.53846	-8.63971	361
+frescano	0	Fréscano	956	41.88333	-1.45	239
+fresco	0	Fresco	569	5.08226	-5.56938	100
+fresen	0	Fresen	147	46.70516	14.04513	132
+freser	2	Ribes de Freser	964	42.30417	2.16757	331
+fresh creek	1	Andros Town	390	24.70502	-77.76912	339
+fresh meadows	0	Fresh Meadows	3645	40.73482	-73.79347	415
+fresh medous	1	Fresh Meadows	3645	40.73482	-73.79347	415
+fresh pond	1	Baiting Hollow	3645	40.95621	-72.74427	322
+freshford	0	Freshford	1038	51.33917	-2.30306	100
+freshwater	0	Freshwater	1038	50.68365	-1.52616	389
+	0	Freshwater	155	-33.77867	151.28569	363
+	0	Freshwater	154	-16.88333	145.71667	301
+	1	Enfield	3641	41.97621	-72.59176	466
+freshwater brook	1	Thompsonville	3641	41.99704	-72.59898	393
+fresia	0	Fresia	594	-41.15364	-73.42102	406
+fresko	1	Fresco	569	5.08226	-5.56938	100
+fresnais	2	La Fresnais	1022	48.59555	-1.84333	333
+fresnas	1	Fresno	3656	36.74773	-119.77237	573
+fresnay	1	Fresnay-sur-Sarthe	1021	48.28171	0.02148	339
+fresnay sur sarthe	0	Fresnay-sur-Sarthe	1021	48.28171	0.02148	339
+fresneda de altarejos	0	Fresneda de Altarejos	951	39.92577	-2.31498	198
+fresneda de cuellar	0	Fresneda de Cuéllar	959	41.31905	-4.44938	235
+fresneda de la sierra	0	Fresneda de la Sierra	951	40.39101	-2.14233	192
+fresneda de la sierra tiron	0	Fresneda de la Sierra Tirón	959	42.31535	-3.13596	209
+fresnedila	1	Fresnedilla	959	40.23233	-4.62201	204
+fresnedilja	1	Fresnedilla	959	40.23233	-4.62201	204
+fresnedilla	0	Fresnedilla	959	40.23233	-4.62201	204
+fresnedillas	0	Fresnedillas	963	40.48704	-4.17146	306
+	1	Fresnedilla	959	40.23233	-4.62201	204
+fresnedilya	1	Fresnedilla	959	40.23233	-4.62201	204
+fresnedoso	0	Fresnedoso	959	40.43619	-5.70969	214
+fresnedoso de ibor	0	Fresnedoso de Ibor	948	39.68418	-5.50899	256
+fresnena	0	Fresneña	959	42.41366	-3.13453	206
+fresnes	0	Fresnes	1024	48.75568	2.32241	439
+	1	Fresnes-sur-Escaut	1016	50.43382	3.57752	388
+fresnes sur escaut	0	Fresnes-sur-Escaut	1016	50.43382	3.57752	388
+fresniljas	1	Fresnillo	2289	23.1749	-102.86785	516
+fresnillo	0	Fresnillo	2289	23.1749	-102.86785	516
+	1	Fresnillo de las Dueñas	959	41.647	-3.64558	259
+fresnillo de duero	1	Fresnillo de las Dueñas	959	41.647	-3.64558	259
+fresnillo de gonzalez echeverria	1	Fresnillo	2289	23.1749	-102.86785	516
+fresnillo de las duenas	0	Fresnillo de las Dueñas	959	41.647	-3.64558	259
+fresnilo	1	Fresnillo	2289	23.1749	-102.86785	516
+fresno	0	Fresno	3656	36.74773	-119.77237	573
+	0	Fresno	3618	29.53885	-95.44744	428
+	0	Fresno	653	5.15264	-75.03624	425
+	1	El Fresno	2286	20.27273	-100.49597	309
+	2	Villanueva del Fresno	948	38.376	-7.16753	356
+	2	Fuente el Fresno	951	39.22839	-3.77487	354
+	2	Ribera del Fresno	948	38.55177	-6.23768	352
+	2	Valverde del Fresno	948	40.2221	-6.87848	341
+	2	Aldea del Fresno	963	40.3236	-4.20319	330
+	2	El Fresno	2270	17.43167	-99.586	305
+	2	Málaga del Fresno	951	40.7874	-3.24465	231
+	2	Sequera de Fresno	959	41.3664	-3.54612	172
+fresno de cantespino	0	Fresno de Cantespino	959	41.3682	-3.4995	247
+fresno de caracena	0	Fresno de Caracena	959	41.45247	-3.09123	168
+fresno de la fuente	0	Fresno de la Fuente	959	41.39243	-3.64491	197
+fresno de la polvorosa	0	Fresno de la Polvorosa	959	42.0831	-5.76969	232
+fresno de la ribera	0	Fresno de la Ribera	959	41.52926	-5.56658	263
+fresno de la vega	0	Fresno de la Vega	959	42.34545	-5.53587	281
+fresno de rodilla	0	Fresno de Rodilla	959	42.42054	-3.48507	173
+fresno de sayago	0	Fresno de Sayago	959	41.31848	-5.97129	238
+fresno de torote	0	Fresno de Torote	963	40.5904	-3.41003	324
+fresno del rio	0	Fresno del Río	959	42.68176	-4.81734	100
+fresno el viejo	0	Fresno El Viejo	959	41.19752	-5.14413	307
+fresno flats	1	Oakhurst	3656	37.328	-119.64932	345
+fresno i california	1	Fresno	3656	36.74773	-119.77237	573
+fresno nichi	0	Fresno Nichi	2269	19.56694	-99.94889	339
+fresnos	2	Los Fresnos	3618	26.07174	-97.47637	382
+	2	Hacienda los Fresnos	2288	20.51944	-103.39306	366
+fresnot el grind	1	Fresnoy-le-Grand	1016	49.94757	3.41841	348
+fresnoy	1	Fresnoy-le-Grand	1016	49.94757	3.41841	348
+fresnoy le grand	0	Fresnoy-le-Grand	1016	49.94757	3.41841	348
+fresonara	0	Fresonara	1467	44.78295	8.68615	253
+fress	1	Fraisses	1020	45.38838	4.26373	360
+fress sjur mozel	1	Fresse-sur-Moselle	1018	47.87589	6.78589	335
+fresse	1	Fresse-sur-Moselle	1018	47.87589	6.78589	335
+fresse sur moselle	0	Fresse-sur-Moselle	1018	47.87589	6.78589	335
+fressenneville	0	Fressenneville	1016	50.06838	1.57816	338
+fresulone	1	Frosinone	1469	41.63976	13.34109	465
+freten	1	Fréthun	1016	50.91729	1.82505	309
+frethenna	1	Vreden	751	52.03792	6.828	435
+frethun	0	Fréthun	1016	50.91729	1.82505	309
+fretin	0	Fretin	1016	50.55745	3.13668	349
+frette sur seine	1	La Frette-sur-Seine	1024	48.98057	2.17866	367
+fretter	0	Fretter	751	51.19406	8.0483	313
+freuchie	0	Freuchie	1039	56.24688	-3.15861	310
+freudenberg	0	Freudenberg	751	50.89741	7.87415	427
+	0	Freudenberg	747	49.48333	11.98333	363
+	0	Freudenberg	748	49.75349	9.32748	361
+freudenberg am main	1	Freudenberg	748	49.75349	9.32748	361
+freudenburg	0	Freudenburg	749	49.54348	6.53292	318
+freudenstadt	0	Freudenstadt	748	48.46695	8.41371	438
+freudental	0	Freudental	748	49.00972	9.05917	337
+	1	Myrne	3591	46.4681	30.37136	339	Odeskyi Raion
+freudenthal	1	Bruntál	742	49.98844	17.4647	417
+freundorf	1	Freindorf	148	48.2257	14.2951	308
+freuvile esquerbotin	1	Friville-Escarbotin	1016	50.08602	1.5456	369
+freuvint	1	Frévent	1016	50.27608	2.28725	361
+frevan	1	Frévent	1016	50.27608	2.28725	361
+frevent	0	Frévent	1016	50.27608	2.28725	361
+frewsburg	0	Frewsburg	3645	42.0545	-79.1581	328
+frewsburgh	1	Frewsburg	3645	42.0545	-79.1581	328
+frexeirinha	1	Frecheirinha	365	-3.76	-40.81639	415
+freyburg	0	Freyburg	752	51.21362	11.76804	365
+freyburg unstrut	1	Freyburg	752	51.21362	11.76804	365
+freydental	1	Myrne	3591	46.4681	30.37136	339	Odeskyi Raion
+freyenstein	1	Sankt Peter-Freienstein	145	47.396	15.032	300
+freyhan	1	Cieszków	2582	51.63104	17.35726	326
+freyming	1	Freyming-Merlebach	1018	49.15	6.78333	416
+freyming merlebach	0	Freyming-Merlebach	1018	49.15	6.78333	416
+freyre	0	Freyre	128	-31.16459	-62.09632	388
+freysing	1	Freising	747	48.40351	11.74876	463
+freystadt	0	Freystadt	747	49.20007	11.33032	393
+	1	Kożuchów	2580	51.74558	15.59492	399
+	1	Kisielice	2578	53.60855	19.2635	335
+freyston	1	Freystrop	1037	51.76333	-4.96028	100
+freystrop	0	Freystrop	1037	51.76333	-4.96028	100
+freyung	0	Freyung	747	48.80952	13.54768	384
+frez	1	Fraize	1018	48.1866	6.99787	348
+frezhis	1	Fréjus	1026	43.43325	6.73555	473
+frezhjus	1	Fréjus	1026	43.43325	6.73555	473
+frezhus	1	Fréjus	1026	43.43325	6.73555	473
+frezno	1	Fresno	3656	36.74773	-119.77237	573
+frf	1	Oschersleben	752	52.03039	11.22898	428
+frg	1	Farmingdale	3645	40.7326	-73.4454	394
+frghanh	1	Fergana	3693	40.38421	71.78432	548
+frgs falz mynhswta	1	Fergus Falls	3649	46.28302	-96.07756	412
+frh	1	French Lick	3622	38.54894	-86.61999	326
+fri	1	Fry	1128	35.41623	26.92328	256
+fria	0	Fria	1105	10.36676	-13.58253	481
+	2	La Fría	3721	8.21523	-72.24888	479
+	2	Água Fria	369	-11.86667	-38.76667	416
+	2	Tierra Fría	2286	20.46135	-101.03994	353
+	2	Agua Fría	1235	13.46889	-87.55111	351
+	2	Agua Fria	3657	35.65448	-106.02224	345
+	2	Agua Fría	2283	21.15561	-99.79783	316
+fria de goias	2	Água Fria de Goiás	381	-14.97935	-47.78232	370
+fria numero uno	2	Agua Fría Número Uno	2481	8.85957	-78.19776	100
+friar point	1	Friars Point	3635	34.37088	-90.63834	305
+friars point	0	Friars Point	3635	34.37088	-90.63834	305
+friars pojnt	1	Friars Point	3635	34.37088	-90.63834	305
+frias	0	Frías	653	5.02973	-75.0086	309
+	0	Frías	2286	20.79872	-101.99748	308
+	0	Frías	959	42.76225	-3.29394	256
+	0	Frias	2499	-4.92958	-79.94796	100
+	0	Frías	130	-28.63754	-65.12873	100
+	2	Águas Frias	374	-26.88	-52.85917	345
+frias de albarracin	0	Frías de Albarracín	956	40.33754	-1.6147	226
+fribe	1	Friedberg	747	48.35693	10.98461	448
+friberga	1	Freiberg	745	50.91089	13.33881	464
+friborg	1	Fribourg	555	46.80237	7.15128	458
+friborgo	1	Fribourg	555	46.80237	7.15128	458
+fribourg	0	Fribourg	555	46.80237	7.15128	458
+fribourg en brisgau	1	Freiburg	748	47.9959	7.85222	538
+fribur	1	Fribourg	555	46.80237	7.15128	458
+friburas	1	Fribourg	555	46.80237	7.15128	458
+friburg	1	Fribourg	555	46.80237	7.15128	458
+	1	Freeburg	3633	38.42755	-89.91371	363
+friburg de brisgovia	1	Freiburg	748	47.9959	7.85222	538
+friburgo	1	Fribourg	555	46.80237	7.15128	458
+	2	Nova Friburgo	377	-22.28194	-42.53111	528
+friburgo de brisgovia	1	Freiburg	748	47.9959	7.85222	538
+friburgo in brisgovia	1	Freiburg	748	47.9959	7.85222	538
+friburgum	1	Fribourg	555	46.80237	7.15128	458
+fricdislaria	1	Fritzlar	746	51.13181	9.27557	417
+frich	1	Fritch	3618	35.63977	-101.60323	332
+frick	0	Frick	542	47.51169	8.02471	366
+frick ag	1	Frick	542	47.51169	8.02471	366
+frick i sveits	1	Frick	542	47.51169	8.02471	366
+frickengen	1	Frickingen	748	47.81438	9.27349	343
+frickenhausen	0	Frickenhausen	748	48.59353	9.36005	395
+	0	Frickenhausen	747	49.67089	10.09268	311
+frickingen	0	Frickingen	748	47.81438	9.27349	343
+friclar	1	Fritzlar	746	51.13181	9.27557	417
+fricovce	0	Fričovce	3174	49.0167	20.96302	305
+friday harbor	0	Friday Harbor	3663	48.53427	-123.01712	337
+fridays place	1	Friday Harbor	3663	48.53427	-123.01712	337
+fridberg	1	Friedberg	747	48.35693	10.98461	448
+	1	Friedberg	746	50.33739	8.75591	444
+	1	Friedberg	145	47.43333	16.05	255
+friddi	2	Lercara Friddi	1458	37.74657	13.60391	383
+frideburg	1	Friedeburg	754	53.45362	7.83146	403
+fridek mistek	1	Frýdek-Místek	742	49.68333	18.35	473
+fridekmisteka	1	Frýdek-Místek	742	49.68333	18.35	473
+fridenau	1	Friedenau	755	52.47133	13.32813	415
+fridens	1	Friedens	3639	40.05008	-78.99836	319
+fridenstal	1	Myrnopillia	3591	46.0584	29.39282	331
+fridenvajler	1	Friedenweiler	748	47.91778	8.25627	335
+fridenvayler	1	Friedenweiler	748	47.91778	8.25627	335
+fridericus	1	Frederick	3626	39.41427	-77.41054	484
+fridevald	1	Friedewald	746	50.88333	9.86667	339
+fridingen	1	Fridingen an der Donau	748	48.01955	8.92322	352
+fridingen an der donau	0	Fridingen an der Donau	748	48.01955	8.92322	352
+fridingen na dunae	1	Fridingen an der Donau	748	48.01955	8.92322	352
+fridingen na dunavu	1	Fridingen an der Donau	748	48.01955	8.92322	352
+fridlanczik	1	Mirosławiec	2585	53.34071	16.08793	342
+fridland	1	Pravdinsk	2795	54.44289	21.01785	366
+	1	Friedland	753	52.10493	14.26399	356
+fridlandt	1	Mirosławiec	2585	53.34071	16.08793	342
+fridlant	1	Frýdlant	741	50.92139	15.07974	387
+fridlant na ostravici	1	Frýdlant nad Ostravicí	742	49.5928	18.35967	399
+fridlant nad ostravici	1	Frýdlant nad Ostravicí	742	49.5928	18.35967	399
+fridlanta pie ostravices	1	Frýdlant nad Ostravicí	742	49.5928	18.35967	399
+fridlehj	1	Fridley	3649	45.08608	-93.26328	444
+fridley	0	Fridley	3649	45.08608	-93.26328	444
+fridli	1	Fridley	3649	45.08608	-93.26328	444
+fridlyand	1	Pravdinsk	2795	54.44289	21.01785	366
+fridolfing	0	Fridolfing	747	47.99773	12.82628	362
+fridom	1	Freedom	3639	40.68562	-80.25173	319
+	1	Freedom	3656	36.93523	-121.77301	319
+	1	Freedom	3652	43.8123	-71.03562	315
+fridonija	1	Fredonia	3645	42.44006	-79.33171	403
+	1	Fredonia	3655	36.94554	-112.52659	312
+fridrichsdorf	1	Klenovets’	3599	48.50729	22.76153	310
+fridrikhroda	1	Friedrichroda	744	50.85754	10.56507	387
+fridrikhsbrun	1	Friedrichsbrunn	752	51.69028	11.03737	304
+fridrikhsdorf	1	Friedrichsdorf	746	50.24962	8.64281	439
+fridrikhsfeld	1	Rozdol	3593	47.28277	35.39226	289
+fridrikhsgafen	1	Friedrichshafen	748	47.65689	9.47554	477
+fridrikhshtadt	1	Friedrichstadt	756	54.37566	9.08672	341
+	1	Jaunjelgava	1846	56.61319	25.08316	329
+fridrikhshtat	1	Friedrichstadt	756	54.37566	9.08672	341
+fridrikhskhafen	1	Friedrichshafen	748	47.65689	9.47554	477
+fridrikhskhajn	1	Friedrichshain	755	52.51559	13.45482	477
+fridrikhskog	1	Friedrichskoog	756	54.00854	8.88467	339
+fridriksbrun	1	Friedrichsbrunn	752	51.69028	11.03737	304
+fridrikskog	1	Friedrichskoog	756	54.00854	8.88467	339
+fridrixshafen	1	Friedrichshafen	748	47.65689	9.47554	477
+friedau	1	Ormož	3068	46.4121	16.1522	334
+friedberch	1	Friedberg	747	48.35693	10.98461	448
+	1	Friedberg	746	50.33739	8.75591	444
+friedberg	0	Friedberg	747	48.35693	10.98461	448
+	0	Friedberg	746	50.33739	8.75591	444
+	0	Friedberg	145	47.43333	16.05	255
+friedberg bei augsburg	1	Friedberg	747	48.35693	10.98461	448
+friedberg in boehmen	1	Frymburk	736	48.66094	14.16564	314
+friedberg in bohmen	1	Frymburk	736	48.66094	14.16564	314
+friedberg in hessen	1	Friedberg	746	50.33739	8.75591	444
+friedburg	1	Friedberg	746	50.33739	8.75591	444
+friedeberg	1	Strzelce Krajeńskie	2580	52.87726	15.52978	400
+	1	Mirsk	2582	50.97054	15.38567	362
+	1	Žulová	732	50.30933	17.09871	306
+friedeberg am queis	1	Mirsk	2582	50.97054	15.38567	362
+friedeberg in neumark	1	Strzelce Krajeńskie	2580	52.87726	15.52978	400
+friedeburg	0	Friedeburg	754	53.45362	7.83146	403
+friedeck	1	Frýdek-Místek	742	49.68333	18.35	473
+friedek	1	Frýdek-Místek	742	49.68333	18.35	473
+friedelsheim	0	Friedelsheim	749	49.44694	8.22306	318
+friedenau	0	Friedenau	755	52.47133	13.32813	415
+	1	Cisek	2586	50.28232	18.19988	317
+friedenau oberschlesien	1	Cisek	2586	50.28232	18.19988	317
+friedenfels	0	Friedenfels	747	49.8826	12.10124	313
+friedens	0	Friedens	3639	40.05008	-78.99836	319
+friedensburg	1	Oley	3639	40.38759	-75.78964	311
+friedenstal	1	Myrnopillia	3591	46.0584	29.39282	331
+friedenweiler	0	Friedenweiler	748	47.91778	8.25627	335
+friedersdorf	0	Friedersdorf	752	51.64809	12.36555	331
+	0	Friedersdorf	745	51.02416	14.56246	318
+friedewald	0	Friedewald	746	50.88333	9.86667	339
+	0	Friedewald	749	50.71106	7.9604	308
+friedewalde	1	Skoroszyce	2586	50.59648	17.38243	315
+friedheim	1	Miasteczko Krajeńskie	2584	53.09784	17.00478	307
+friedland	0	Friedland	754	51.41917	9.91762	410
+	0	Friedland	750	53.672	13.5506	384
+	0	Friedland	753	52.10493	14.26399	356
+	1	Frýdlant	741	50.92139	15.07974	387
+	1	Pravdinsk	2795	54.44289	21.01785	366
+	1	Mieroszów	2582	50.66589	16.18883	365
+	1	Břidličná	742	49.91167	17.37107	346
+	1	Korfantów	2586	50.48894	17.59898	329
+	2	Gemeinde Friedland	754	51.41667	9.93333	402
+friedland an der mohra	1	Břidličná	742	49.91167	17.37107	346
+friedland an der ostrawitza	1	Frýdlant nad Ostravicí	742	49.5928	18.35967	399
+friedland in bohmen	1	Frýdlant	741	50.92139	15.07974	387
+friedland in oberschlesien	1	Korfantów	2586	50.48894	17.59898	329
+friedland in schlesien	1	Mieroszów	2582	50.66589	16.18883	365
+friedolfing	1	Fridolfing	747	47.99773	12.82628	362
+friedrich wilhelms harbour	1	Madang	2539	-5.22152	145.78695	444
+friedrich wilhelmshafen	1	Madang	2539	-5.22152	145.78695	444
+friedrichroda	0	Friedrichroda	744	50.85754	10.56507	387
+friedrichsbrunn	0	Friedrichsbrunn	752	51.69028	11.03737	304
+friedrichsburg	1	Fredericksburg	3618	30.2752	-98.87198	405
+friedrichsdorf	0	Friedrichsdorf	746	50.24962	8.64281	439
+	0	Friedrichsdorf	751	51.938	8.487	375
+friedrichsfelde	0	Friedrichsfelde	755	52.50575	13.50812	444
+friedrichshafen	0	Friedrichshafen	748	47.65689	9.47554	477
+friedrichshagen	0	Friedrichshagen	755	52.45052	13.62463	398
+friedrichshain	0	Friedrichshain	755	52.51559	13.45482	477
+friedrichshain bezirk	0	Friedrichshain	755	52.51559	13.45482	477
+friedrichshall	2	Bad Friedrichshall	748	49.23065	9.21723	430
+friedrichshof	1	Rozogi	2578	53.48549	21.36223	315
+friedrichskoog	0	Friedrichskoog	756	54.00854	8.88467	339
+friedrichsort	0	Friedrichsort	756	54.394	10.176	332
+friedrichstadt	0	Friedrichstadt	745	51.06047	13.70787	370
+	0	Friedrichstadt	752	51.88751	12.66947	359
+	0	Friedrichstadt	756	54.37566	9.08672	341
+	1	Jaunjelgava	1846	56.61319	25.08316	329
+friedrichsthal	0	Friedrichsthal	758	49.32786	7.09622	406
+friedrichtown	1	Frederick	3626	39.41427	-77.41054	484
+frielendorf	0	Frielendorf	746	50.97073	9.32269	392
+friemar	0	Friemar	744	50.97702	10.78851	309
+friemersheim	0	Friemersheim	3842	-33.95528	22.1425	317
+friend	0	Friend	3651	40.65362	-97.28616	301
+friendli	1	Friendly	3626	38.75178	-76.97859	397
+friendly	0	Friendly	3626	38.75178	-76.97859	397
+friendly city	1	Fortuna	3656	40.59819	-124.15728	408
+friendly village	0	Friendly Village	3704	13.22821	-61.12819	304
+friends neck	1	Camden	3628	34.24654	-80.60702	385
+friendship	0	Friendship	3643	43.98369	-69.33394	310
+	0	Friendship	3645	42.20646	-78.13751	309
+	0	Friendship	3647	43.97053	-89.81679	283
+	1	Covington	3627	40.11727	-84.35384	342
+friendship viladzh	1	Friendship Village	3626	38.96289	-77.08887	368
+friendship village	0	Friendship Village	3626	38.96289	-77.08887	368
+friendship village cdp	1	Friendship Village	3626	38.96289	-77.08887	368
+friendship village census designated place	1	Friendship Village	3626	38.96289	-77.08887	368
+friendswood	0	Friendswood	3618	29.5294	-95.20104	459
+frienstedt	0	Frienstedt	744	50.95275	10.90625	313
+frier	1	Freer	3618	27.8828	-98.61779	344
+friera de valverde	0	Friera de Valverde	959	41.91214	-5.84153	240
+friern barnet	0	Friern Barnet	1038	51.61328	-0.15853	424
+friesach	0	Friesach	147	46.95528	14.40583	329
+friesack	0	Friesack	753	52.73764	12.57969	345
+frieschepalen	0	Frieschepalen	2410	53.10938	6.20642	301
+friesdorf	0	Friesdorf	751	50.69608	7.12874	362
+friesenberg	1	Zürich (Kreis 3) / Friesenberg	543	47.36372	8.50417	370
+friesenhagen	0	Friesenhagen	749	50.90377	7.80961	323
+friesenried	0	Friesenried	747	47.87477	10.53464	319
+friesepaolen	1	Frieschepalen	2410	53.10938	6.20642	301
+friesoythe	0	Friesoythe	754	53.02048	7.85879	431
+frigento	0	Frigento	1461	41.01103	15.10026	284
+frigiliana	0	Frigiliana	947	36.78747	-3.89441	341
+frignano	0	Frignano	1461	40.99811	14.17913	393
+	2	Pavullo nel Frignano	1463	44.33352	10.83544	396
+frignicourt	0	Frignicourt	1018	48.69966	4.59153	325
+frigyesfalva	1	Klenovets’	3599	48.50729	22.76153	310
+frihed	1	Klinteby Frihed	767	55.19705	11.59603	473
+friheden	1	Klinteby Frihed	767	55.19705	11.59603	473
+friherrs	1	Vapaala	989	60.26285	24.82515	360
+frijer	1	Freer	3618	27.8828	-98.61779	344
+frijtaun	1	Freetown	3185	8.48714	-13.2356	620
+frik	1	Frick	542	47.51169	8.02471	366
+frikacej	1	Lymans’ke	3591	45.42951	28.41331	352
+frikhold	1	Freehold	3637	40.26011	-74.27376	408
+frikingen	1	Frickingen	748	47.81438	9.27349	343
+frikkingen	1	Frickingen	748	47.81438	9.27349	343
+friland	1	Freeland	3644	43.52503	-84.12276	384
+	1	Freeland	3639	41.01675	-75.89714	354
+	1	Freeland	3663	48.00954	-122.52598	331
+frilend	1	Freeland	3644	43.52503	-84.12276	384
+	1	Freeland	3663	48.00954	-122.52598	331
+frilendorf	1	Frielendorf	746	50.97073	9.32269	392
+friling	1	Freeling	152	-34.45407	138.80868	335
+frillesas	0	Frillesås	2943	57.31667	12.16667	345
+frimaire	1	Tournefeuille	1027	43.58872	1.31922	446
+friman	1	Freeman	3646	43.35249	-97.43729	311
+frimansburg	1	Freemansburg	3639	40.62649	-75.34574	342
+frimantl	1	Fremantle	151	-32.05632	115.74557	364
+frimburk	1	Frymburk	736	48.66094	14.16564	314
+frimley	0	Frimley	1038	51.31667	-0.74544	411
+frimley green	0	Frimley Green	1038	51.30599	-0.73308	376
+frimont	1	Fremont	3656	37.54827	-121.98857	537
+	1	Fremont	3651	41.43333	-96.49808	442
+	1	Fremont	3627	41.35033	-83.12186	421
+	1	Fremont	3644	43.46752	-85.942	361
+	1	Fremont	3652	42.99092	-71.14256	357
+	1	Fremont	3622	41.73088	-84.93274	334
+	1	Fremont	3636	35.54544	-77.97471	311
+frimonta	1	Fremont	3656	37.54827	-121.98857	537
+frimu	1	Valea Argovei	2769	44.35	26.78333	344
+frin ne dlez bujnal	1	Frasnes-lez-Buissenal	256	50.66783	3.62047	404
+frina	1	Axente Sever	2758	46.1	24.21667	360
+frinco	0	Frinco	1467	45.00405	8.17193	229
+fring	1	Ering	747	48.29921	13.15029	328
+fringiacum	1	Frangy	1020	46.02	5.9322	325
+frinton	1	Frinton-on-Sea	1038	51.83061	1.24424	423
+frinton on sea	0	Frinton-on-Sea	1038	51.83061	1.24424	423
+frio	1	Friol	962	43.03213	-7.79514	366
+	2	Cabo Frio	377	-22.88717	-42.02622	538
+	2	Mesão Frio	2684	41.1598	-7.88954	365
+	2	Riacho Frio	367	-10.12528	-44.9525	362
+	2	Viento Frío	2485	9.58263	-79.4069	260
+frio de juarez	2	Río Frío de Juárez	2269	19.35418	-98.67067	376
+friockheim	0	Friockheim	1039	56.63688	-2.66806	301
+friol	0	Friol	962	43.03213	-7.79514	366
+friolcgajm	1	Friolzheim	748	48.83333	8.83333	355
+friolckhajm	1	Friolzheim	748	48.83333	8.83333	355
+friolzheim	0	Friolzheim	748	48.83333	8.83333	355
+friona	0	Friona	3618	34.64173	-102.7241	359
+friport	1	Freeport	3645	40.6576	-73.58318	464
+	1	Freeport	397	26.53333	-78.7	443
+	1	Freeport	3633	42.29669	-89.62123	439
+	1	Freeport	3618	28.95414	-95.35966	409
+	1	Freeport	3621	30.49825	-86.13605	331
+	1	Freeport	3639	40.67395	-79.68477	324
+	1	Freeport	3643	43.85702	-70.10311	317
+fripti	1	Radomireşti	2733	44.11667	24.68333	360
+frisa	0	Frisa	1471	42.26572	14.37625	316
+frisal	1	Prisal	1362	33.75581	75.04211	371
+frisanc	1	Frisanco	1464	46.21246	12.72626	237
+frisanco	0	Frisanco	1464	46.21246	12.72626	237
+frisange	0	Frisange	1825	49.51616	6.18858	314
+frischgewaagd	0	Frischgewaagd	3847	-27.38985	30.95469	421
+frisco	0	Frisco	3618	33.15067	-96.82361	519
+	0	Frisco	3659	39.57443	-106.09752	348
+	1	San Francisco	3656	37.77493	-122.41942	592
+	2	The Trails of Frisco	3618	33.16087	-96.87182	471
+frisco city	0	Frisco City	3617	31.4335	-87.40138	309
+frisdorf	1	Friesdorf	751	50.69608	7.12874	362
+frishtak	1	Fryšták	733	49.2852	17.68346	358
+frisinga	1	Freising	747	48.40351	11.74876	463
+friskhepalen	1	Frieschepalen	2410	53.10938	6.20642	301
+frisko	1	Frisco	3618	33.15067	-96.82361	519
+	1	Frisco	3659	39.57443	-106.09752	348
+frisko siti	1	Frisco City	3617	31.4335	-87.40138	309
+frissla	1	Fritsla	2935	57.55655	12.78457	336
+fristad	0	Fristad	2935	57.82483	13.01064	373
+fristaka	1	Fryšták	733	49.2852	17.68346	358
+fristat	1	Karviná	742	49.854	18.54169	469
+friston	0	Friston	1038	50.76402	0.1993	321
+fritaun	1	Freetown	3185	8.48714	-13.2356	620
+	1	Freetown	3642	41.76677	-71.03282	393
+	1	Freetown	49	17.04791	-61.70332	280
+fritauna	1	Freetown	3185	8.48714	-13.2356	620
+fritaunas	1	Freetown	3185	8.48714	-13.2356	620
+fritauno	1	Freetown	3185	8.48714	-13.2356	620
+fritch	0	Fritch	3618	35.63977	-101.60323	332
+fritclar	1	Fritzlar	746	51.13181	9.27557	417
+frith	2	Chapel en le Frith	1038	53.32407	-1.91291	382
+fritonn	1	Freetown	3185	8.48714	-13.2356	620
+fritschowitz	1	Fryčovice	742	49.66677	18.22321	339
+fritsla	0	Fritsla	2935	57.55655	12.78457	336
+fritslar	1	Fritzlar	746	51.13181	9.27557	417
+frittlingen	0	Frittlingen	748	48.12709	8.70774	333
+fritz creek	0	Fritz Creek	3662	59.73611	-151.29528	329
+fritz krik	1	Fritz Creek	3662	59.73611	-151.29528	329
+fritzendorf	1	Fryčovice	742	49.66677	18.22321	339
+fritzens	0	Fritzens	149	47.30535	11.5895	334
+fritzlar	0	Fritzlar	746	51.13181	9.27557	417
+friuli	2	Cervignano del Friuli	1464	45.82082	13.33929	409
+	2	Cividale del Friuli	1464	46.09019	13.42861	397
+	2	San Daniele del Friuli	1464	46.15714	13.00726	383
+	2	Aiello del Friuli	1464	45.87276	13.36038	334
+	2	Pozzuolo del Friuli	1464	45.98517	13.19724	323
+	2	Capriva del Friuli	1464	45.94093	13.51422	323
+	2	Mariano del Friuli	1464	45.91509	13.45947	311
+	2	Forgaria nel Friuli	1464	46.22036	12.9747	290
+frius	2	Sant'Andrea Frius	1457	39.47917	9.17	324
+frivil ehskarboten	1	Friville-Escarbotin	1016	50.08602	1.5456	369
+frivil eskarboten	1	Friville-Escarbotin	1016	50.08602	1.5456	369
+friville	1	Friville-Escarbotin	1016	50.08602	1.5456	369
+friville escarbotin	0	Friville-Escarbotin	1016	50.08602	1.5456	369
+friwold	1	Chociwel	2585	53.46696	15.33342	352
+frizak	1	Friesack	753	52.73764	12.57969	345
+frizenkhagen	1	Friesenhagen	749	50.90377	7.80961	323
+frizington	0	Frizington	1038	54.54185	-3.4946	324
+frizojte	1	Friesoythe	754	53.02048	7.85879	431
+frj	1	Fréjus	1026	43.43325	6.73555	473
+frjanovo	1	Fryanovo	2788	56.13333	38.45	405
+frjanowo	1	Fryanovo	2788	56.13333	38.45	405
+frjasino	1	Fryazino	2788	55.96131	38.04643	472
+frjazevo	1	Fryazevo	2788	55.73321	38.46458	473
+frjazino	1	Fryazino	2788	55.96131	38.04643	472
+frjentsjer	1	Franeker	2410	53.18546	5.54123	411
+frjondenberg na rure	1	Fröndenberg	751	51.47563	7.76946	431
+frjusburg	1	Frewsburg	3645	42.0545	-79.1581	328
+frjuzh	1	Fruges	1016	50.51501	2.13292	346
+frkikingen	1	Frickingen	748	47.81438	9.27349	343
+frl	1	Forlì	1463	44.22177	12.04144	507
+frm	1	Fairmont	3649	43.65218	-94.46108	401
+frnanڈyz	1	Fernández	130	-27.92532	-63.89459	100
+fro	1	Florø	2422	61.59957	5.0328	396
+froashapel	1	Froidchapelle	256	50.15106	4.32742	355
+frobisher bay	1	Iqaluit	475	63.74697	-68.51727	387
+froburg	1	Frohburg	745	51.05719	12.55746	390
+froburga	1	Frohburg	745	51.05719	12.55746	390
+frodsham	0	Frodsham	1038	53.29485	-2.72745	396
+froendenberg	0	Fröndenberg	751	51.47563	7.76946	431
+froendenberg ruhr	1	Fröndenberg	751	51.47563	7.76946	431
+froesakull	0	Frösakull	2943	56.68333	12.73333	336
+froevi	0	Frövi	2938	59.46667	15.36667	340
+frog hill	1	Cassville	3645	42.9459	-75.25433	311
+frog ievel	1	Prosperity	3628	34.20931	-81.53316	308
+frog level	1	Magnolia	3630	33.26707	-93.23933	407
+	1	Fayette	3617	33.68455	-87.83085	365
+	1	Choccolocco	3617	33.65927	-85.70357	345
+	1	Prosperity	3628	34.20931	-81.53316	308
+frog pond	1	Pleasant Grove	3617	33.49094	-86.97027	401
+froges	0	Froges	1020	45.27377	5.92098	355
+	2	Le Champ-près-Froges	1020	45.28045	5.93977	310
+froggy bottom	1	Foggy Bottom	3631	38.899	-77.053	435
+frogmore	0	Frogmore	1038	51.71802	-0.33485	308
+frogner	0	Frogner	2428	60.02463	11.10284	307
+frogner i lillestrom	1	Frogner	2428	60.02463	11.10284	307
+frogpond	1	Thomson	3632	33.47069	-82.50457	383
+frogtown	1	Mechanicsville	3639	40.96648	-76.58662	349
+	1	Richlandtown	3639	40.4701	-75.32046	312
+frohburg	0	Frohburg	745	51.05719	12.55746	390
+frohnau	0	Frohnau	755	52.63336	13.29024	392
+frohnen	0	Frohnen	749	50.63134	7.34417	367
+frohnleiten	0	Frohnleiten	145	47.26667	15.31667	351
+	2	Schrems bei Frohnleiten	145	47.28	15.362	249
+frohsdorf	0	Frohsdorf	143	47.75076	16.26383	308
+froidchapelle	0	Froidchapelle	256	50.15106	4.32742	355
+froideconche	0	Froideconche	1025	47.82121	6.41523	329
+froideville	0	Froideville	549	46.60123	6.68085	318
+froideville i sveits	1	Froideville	549	46.60123	6.68085	318
+froideville vd	1	Froideville	549	46.60123	6.68085	318
+froidfond	0	Froidfond	1021	46.86921	-1.75908	300
+frois	1	Bonfinópolis de Minas	378	-16.56632	-45.9866	374
+frojdenberg	1	Freudenberg	748	49.75349	9.32748	361
+frojdenburg	1	Freudenburg	749	49.54348	6.53292	318
+frojdenshtadt	1	Freudenstadt	748	48.46695	8.41371	438
+frojdenshtat	1	Freudenstadt	748	48.46695	8.41371	438
+frojdental	1	Freudental	748	49.00972	9.05917	337
+frokhburg	1	Frohburg	745	51.05719	12.55746	390
+frolava	1	Frolovo	2802	49.7688	43.65417	461
+frolishcheva pustyn	1	Frolishchi	2810	56.42177	42.65187	316
+frolishchi	0	Frolishchi	2810	56.42177	42.65187	316
+frolishhi	1	Frolishchi	2810	56.42177	42.65187	316
+frolisjtsji	1	Frolishchi	2810	56.42177	42.65187	316
+frollzins	1	Frouzins	1027	43.51482	1.32523	381
+frolovo	0	Frolovo	2802	49.7688	43.65417	461
+	1	Froly	2783	57.9214	56.2728	349
+frolowo	1	Frolovo	2802	49.7688	43.65417	461
+frolunda	2	Västra Frölunda	2935	57.64667	11.92944	420
+froly	0	Froly	2783	57.9214	56.2728	349
+from	1	Frome	1038	51.22834	-2.32211	442
+frombork	0	Frombork	2578	54.35766	19.68029	340
+fromborka	1	Frombork	2578	54.35766	19.68029	340
+frome	0	Frome	1038	51.22834	-2.32211	442
+fromelennes	0	Fromelennes	1018	50.12333	4.85952	306
+fromista	0	Frómista	959	42.26667	-4.40546	297
+frommes store	1	Cibolo	3618	29.56162	-98.22696	452
+fromonville	2	Moncourt-Fromonville	1024	48.30672	2.7046	340
+fronan	0	Fronan	567	8.21494	-5.12549	433
+froncles	0	Froncles	1018	48.29756	5.14586	322
+frondenberg	0	Fröndenberg	751	51.47563	7.76946	431
+frondenberg na rur	1	Fröndenberg	751	51.47563	7.76946	431
+frondenberg ruhr	1	Fröndenberg	751	51.47563	7.76946	431
+frondobo	1	Fronobo	568	6.70865	-4.37941	352
+frondoho	1	Fronobo	568	6.70865	-4.37941	352
+frongafoes	1	Frankenfels	143	47.98234	15.32593	327
+frongafos	1	Frankenfels	143	47.98234	15.32593	327
+frongauzen	1	Fronhausen	746	50.7	8.7	362
+frongedahl	1	Frankenthal	749	49.53414	8.35357	468
+fronhausen	0	Fronhausen	746	50.7	8.7	362
+fronkhauzen	1	Fronhausen	746	50.7	8.7	362
+fronkl	1	Froncles	1018	48.29756	5.14586	322
+fronlajten	1	Frohnleiten	145	47.26667	15.31667	351
+fronobo	0	Fronobo	568	6.70865	-4.37941	352
+fronreute	0	Fronreute	748	47.87053	9.56944	365
+fronsac	0	Fronsac	1015	44.92402	-0.27226	302
+	2	La Lande-de-Fronsac	1015	44.97972	-0.38149	331
+front	0	Front	1467	45.27941	7.66425	286
+	2	Neuilly-Saint-Front	1016	49.17012	3.26393	332
+front rojal	1	Front Royal	3619	38.91817	-78.19444	418
+front royal	0	Front Royal	3619	38.91817	-78.19444	418
+fronta	1	Front	1467	45.27941	7.66425	286
+frontale	2	Calchera-Frontale	1466	45.83415	9.51155	293
+frontas	1	Frontonas	1020	45.64487	5.19701	327
+frontehnak	1	Frontenac	3634	38.63561	-90.41512	355
+fronteira	0	Fronteira	378	-20.26778	-49.19944	416
+	0	Fronteira	2679	39.05629	-7.64868	353
+	2	São João da Fronteira	367	-3.95556	-41.2575	374
+fronteira dos vales	0	Fronteira dos Vales	378	-16.88975	-40.92532	364
+fronteiras	0	Fronteiras	367	-7.08806	-40.61639	407
+	2	Três Fronteiras	373	-20.235	-50.89028	383
+frontenac	0	Frontenac	3634	38.63561	-90.41512	355
+	0	Frontenac	3623	37.4556	-94.68913	354
+frontenak	1	Frontenac	3634	38.63561	-90.41512	355
+	1	Frontenac	3623	37.4556	-94.68913	354
+frontenay	1	Frontenay-Rohan-Rohan	1015	46.25276	-0.53833	344
+frontenay rohan rohan	0	Frontenay-Rohan-Rohan	1015	46.25276	-0.53833	344
+frontene roan roan	1	Frontenay-Rohan-Rohan	1015	46.25276	-0.53833	344
+frontenex	0	Frontenex	1020	45.63335	6.31168	324
+frontenex villard rosset	1	Frontenex	1020	45.63335	6.31168	324
+frontengauzen	1	Frontenhausen	747	48.54628	12.53118	365
+frontenhausen	0	Frontenhausen	747	48.54628	12.53118	365
+fronteniacum	1	Frontenay-Rohan-Rohan	1015	46.25276	-0.53833	344
+frontenkhauzen	1	Frontenhausen	747	48.54628	12.53118	365
+frontera	0	Frontera	2285	26.92814	-101.45212	484
+	0	Frontera	2281	18.53467	-92.64628	436
+	0	Frontera	952	27.75404	-18.00367	360
+	2	Jerez de la Frontera	947	36.68645	-6.13606	533

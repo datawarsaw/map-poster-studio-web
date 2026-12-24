@@ -1,0 +1,1269 @@
+#9b12d0181f73
+1 bezirk	1	Innere Stadt	145	47.0665	15.44051	328
+1 de mayo	1	Primero de Mayo	2267	22.96239	-98.95372	339
+1 decembrie	0	1 Decembrie	2764	44.29083	26.05806	389
+1 j mikrorajon	1	Mikrorayon I	3598	48.88174	36.29236	324
+1 j zanasip	1	Pershyi Zanasyp	3595	49.06516	33.43293	305
+1 y zanasyp	1	Pershyi Zanasyp	3595	49.06516	33.43293	305
+1 и занасип	1	Pershyi Zanasyp	3595	49.06516	33.43293	305
+1 и мікрораион	1	Mikrorayon I	3598	48.88174	36.29236	324
+10 asis ramadanas	1	Al ‘Āshir min Ramaḑān	924	30.29636	31.74633	539
+10 bezirk	1	Sankt Peter	147	46.62978	14.34016	401
+10 de abril	0	10 de Abril	2270	16.82917	-99.74083	303
+10 ramadan city	1	Al ‘Āshir min Ramaḑān	924	30.29636	31.74633	539
+10 ramadana	1	Al ‘Āshir min Ramaḑān	924	30.29636	31.74633	539
+10 ramazan sehri	1	Al ‘Āshir min Ramaḑān	924	30.29636	31.74633	539
+10 va ramadan nagaram	1	Al ‘Āshir min Ramaḑān	924	30.29636	31.74633	539
+10 رمضان شہر	1	Al ‘Āshir min Ramaḑān	924	30.29636	31.74633	539
+10 వ రమదాన్ నగరం	1	Al ‘Āshir min Ramaḑān	924	30.29636	31.74633	539
+100 mile house	0	100 Mile House	467	51.64982	-121.28594	330
+108 mile ranch	0	108 Mile Ranch	467	51.74891	-121.36895	302
+10e arrondissement	1	Paris 10 Entrepôt	1024	48.8709	2.3561	492
+	2	Paris 10e Arrondissement	1024	48.87668	2.35904	462
+10e arrondissement de budapest	1	Kőbánya	1277	47.48427	19.13913	459
+10e ramadan stad	1	Al ‘Āshir min Ramaḑān	924	30.29636	31.74633	539
+10ende ramadan by	1	Al ‘Āshir min Ramaḑān	924	30.29636	31.74633	539
+10ma ramadana sahara	1	Al ‘Āshir min Ramaḑān	924	30.29636	31.74633	539
+10th of ramadan	1	Al ‘Āshir min Ramaḑān	924	30.29636	31.74633	539
+10th of ramadan city	1	Al ‘Āshir min Ramaḑān	924	30.29636	31.74633	539
+10vatu ramatan nakaram	1	Al ‘Āshir min Ramaḑān	924	30.29636	31.74633	539
+10வது ராமதான் நகரம்	1	Al ‘Āshir min Ramaḑān	924	30.29636	31.74633	539
+11 bezirk	1	Sankt Ruprecht	147	46.6	14.31667	357
+11e arrondissement	1	Paris 11 Popincourt	1024	48.8574	2.3795	514
+	2	Paris 11e Arrondissement	1024	48.85834	2.37952	486
+11eme arr	1	Paris 11 Popincourt	1024	48.8574	2.3795	514
+11th district of budapest	1	Budapest XI. kerület	1277	47.47603	19.03605	484
+12e arrondissement	1	Paris 12 Reuilly	1024	48.8412	2.3876	514
+	2	Paris 12e Arrondissement	1024	48.83523	2.43505	485
+12eme arr	1	Paris 12 Reuilly	1024	48.8412	2.3876	514
+12eme arrondissement	1	Paris 12 Reuilly	1024	48.8412	2.3876	514
+12saquah	1	Issaquah	3663	47.5301	-122.03262	456
+13 de maio	1	Treze de Maio	374	-28.55889	-49.14778	387
+13e arrondissement	1	Paris 13 Gobelins	1024	48.8322	2.3561	526
+	2	Paris 13e Arrondissement	1024	48.8262	2.35986	495
+13eme arr	1	Paris 13 Gobelins	1024	48.8322	2.3561	526
+13eme arrondissement	1	Paris 13 Gobelins	1024	48.8322	2.3561	526
+14 kasim mahallesi	0	14 Kasım Mahallesi	3461	39.92962	44.05309	366
+14 nisan	0	14 Nisan	3451	39.22887	42.84382	313	Patnos İlçesi
+	0	14 Nisan	3451	39.55733	43.65455	287	Diyadin İlçesi
+14e arrondissement	1	Paris 14 Observatoire	1024	48.8331	2.3264	514
+14e arrondissement de budapest	1	Zugló	1277	47.51758	19.10549	481
+14eme arr	1	Paris 14 Observatoire	1024	48.8331	2.3264	514
+14th street spring road	2	Central 14th Street / Spring Road	3631	38.93707	-77.03265	441
+14th street wmata northern bus barn	2	Central 14th Street / WMATA Northern Bus Barn	3631	38.94467	-77.03262	405
+15 de novembro	1	Quinze de Novembro	380	-28.74833	-53.09361	359
+15 temmuz sehitler	0	15 Temmuz Şehitler	3451	39.64246	43.37494	279
+15e arrondissement	1	Paris 15 Vaugirard	1024	48.8412	2.3003	536
+15eme arr	1	Paris 15 Vaugirard	1024	48.8412	2.3003	536
+16 sierra	1	Bandar 16 Sierra	2302	2.97135	101.65464	408
+16e arrondissement	1	Paris 16 Passy	1024	48.8637	2.2769	520
+16eme arr	1	Paris 16 Passy	1024	48.8637	2.2769	520
+16eme arrondissement	1	Paris 16 Passy	1024	48.8637	2.2769	520
+17e arrondissement	1	Paris 17 Batignolles-Monceau	1024	48.8835	2.3219	520
+17eme arr	1	Paris 17 Batignolles-Monceau	1024	48.8835	2.3219	520
+17th mile bazaar	1	Siburan	2309	1.36667	110.4	444
+18 de marzo	0	18 de Marzo	2272	18.96889	-98.16028	302
+18eme arr	1	Paris 18 Buttes-Montmartre	1024	48.8925	2.3444	526
+18eme arrondissement	1	Paris 18 Buttes-Montmartre	1024	48.8925	2.3444	526
+19 mayis	1	Ondokuzmayıs	3518	41.5011	36.06887	100
+19a	2	Cross Lake 19A	474	54.65135	-97.76848	331
+19e arrondissement	1	Paris 19 Buttes-Chaumont	1024	48.8817	2.3822	525
+19eme arr	1	Paris 19 Buttes-Chaumont	1024	48.8817	2.3822	525
+1er arr	1	Paris 01 Louvre	1024	48.8592	2.3417	418
+1er arrondissement	1	Paris 01 Louvre	1024	48.8592	2.3417	418
+1ra seccion	2	Arena 1ra. Sección	2281	18.20139	-93.36694	349
+	2	Buena Vista 1ra. Sección	2281	18.14417	-92.74972	348
+	2	Cumuapa 1ra. Sección	2281	17.98519	-93.13806	333
+	2	Oriente 1ra. Sección	2281	18.33889	-93.20056	330
+	2	Lagartera 1ra. Sección	2281	18.06277	-92.88563	328
+	2	Solalpan 1ra. Sección	2269	19.49278	-99.57444	323
+	2	Chichicastle 1ra. Sección	2281	18.30417	-92.43139	318
+	2	Corriente 1ra. Sección	2281	18.15767	-92.99372	318
+	2	Aquiles Serdán 1ra. Sección	2281	17.82474	-92.73977	317
+	2	Monte Largo 1ra. Sección	2281	17.83567	-92.60664	316
+	2	Cebadilla 1ra. Sección	2274	14.86381	-92.27969	314
+	2	Huapacal 1ra. Sección	2281	17.92667	-93.76639	307
+	2	Tres Bocas 1ra. Sección	2281	17.93231	-93.87444	304
+	2	Tinajas 1ra. Sección	2274	14.7175	-92.32861	303
+	2	Ignacio Zaragoza 1ra. Sección	2281	18.33157	-93.33508	303
+1ra seccion cardona	2	El Triunfo 1ra. Sección (Cardona)	2274	17.60778	-93.23306	306
+1ra seccion de izapa	0	1ra. Sección de Izapa	2274	14.92083	-92.17083	313
+1ra seccion jahuactal	2	Ceiba 1ra. Sección (Jahuactal)	2281	18.06222	-93.11306	328
+1ra seccion la aurora	2	Tequila 1ra. Sección (La Aurora)	2281	17.88	-92.72306	309
+1ra seccion mezcalapa	2	Caobanal 1ra. Sección (Mezcalapa)	2281	17.64858	-93.39464	301
+1ra seccion nicolas bravo	2	Blasillo 1ra. Sección (Nicolás Bravo)	2281	18.07861	-93.91833	332
+1ra seccion plataforma	2	Pejelagartero 1ra. Sección (Plataforma)	2281	18.055	-93.82472	326
+1ra seccion san julian	2	Norte 1ra. Sección (San Julián)	2281	18.30139	-93.20944	318
+1ra seccion santo domingo	2	Oriente 1ra. Sección (Santo Domingo)	2281	18.26417	-93.20306	310
+1ra seccion venustiano carranza	2	Habanero 1ra. Sección (Venustiano Carranza)	2281	17.96778	-93.32806	322
+2 de mayo	1	Dos de Mayo	116	-27.01998	-54.68462	416
+2 j mikrorajon	1	Mikrorayon II	3598	48.88163	36.28534	334
+2 j zanasip	1	Druhyi Zanasyp	3595	49.07336	33.43691	304
+2 y zanasyp	1	Druhyi Zanasyp	3595	49.07336	33.43691	304
+2 и занасип	1	Druhyi Zanasyp	3595	49.07336	33.43691	304
+2 и мікрораион	1	Mikrorayon II	3598	48.88163	36.28534	334
+20 de noviembre	1	Veinte de Noviembre	2274	14.97682	-92.26475	364	Tapachula
+	1	Veinte de Noviembre	2274	16.54108	-92.89624	100	Acala
+20 miles east	1	Twen Te Wa	2102	16.66602	95.85877	370
+20 richchja zhovtnja	1	Zaliznychne	3593	47.64855	36.16715	304
+20 solagii istiklolijati tocikiston	0	20-solagii Istiḳlolijati Toçikiston	3391	37.54749	68.46055	390
+20 річчя жовтня	1	Zaliznychne	3593	47.64855	36.16715	304
+20e anniversaire doctobre	1	Zaliznychne	3593	47.64855	36.16715	304
+20e arrondissement	1	Paris 20 Ménilmontant	1024	48.8646	2.3984	527
+20eme arr	1	Paris 20 Ménilmontant	1024	48.8646	2.3984	527
+23 august	0	23 August	2760	43.91667	28.58333	346
+2394 kotlje	1	Kotlje	3043	46.52139	14.98694	302
+25 avgusta	1	25 de Agosto	3673	-34.41167	-56.40222	327
+25 de agosto	0	25 de Agosto	3673	-34.41167	-56.40222	327
+25 de junho a	1	Bairro 25 de Junho A	2324	-25.90028	32.55556	100
+25 de junho b	1	Bairro 25 de Junho B	2324	-25.90111	32.5775	100
+25 de mayo	0	25 de Mayo	3673	-34.18917	-56.33944	327
+	1	Veinticinco de Mayo	114	-35.43247	-60.17156	438
+	1	Veinticinco de Mayo	127	-37.77491	-67.71354	401
+	1	Veinticinco de Mayo	116	-27.37796	-54.74505	374
+	1	Veinticinco de Mayo	132	-34.58377	-68.54471	332
+25 maja	1	25 de Mayo	3673	-34.18917	-56.33944	327
+25 августа	1	25 de Agosto	3673	-34.41167	-56.40222	327
+25 мая	1	25 de Mayo	3673	-34.18917	-56.33944	327
+28 de mayo	1	Veintiocho de Mayo	875	-3.63617	-78.92654	100
+28 de noviembre	0	28 de Noviembre	126	-51.5839	-72.21382	367
+28 de septiembre	1	Hurlingham	114	-34.5904	-58.62904	478
+28 j uchastok	1	Luhanske	3586	45.8019	34.23786	306
+28 may	0	28 May	206	40.45761	49.64438	385
+28 oe aprelja	1	Aran	224	40.62528	46.97556	383
+28 и участок	1	Luhanske	3586	45.8019	34.23786	306
+28 ое апреля	1	Aran	224	40.62528	46.97556	383
+287 j kvartal	1	287-y Kvartal	3595	49.12855	33.44339	317
+287 y kvartal	0	287-y Kvartal	3595	49.12855	33.44339	317
+287 и квартал	1	287-y Kvartal	3595	49.12855	33.44339	317
+2da seccion	2	Villa del Prado 2da Sección	2293	32.42389	-116.97167	426
+	2	Anacleto Canabal 2da. Sección	2281	17.97556	-93.02417	371
+	2	Saloya 2da. Sección	2281	18.05306	-92.93639	356
+	2	Hermenegildo Galeana 2da. Sección	2281	18.17054	-93.13508	328
+	2	Tecoluta 2da. Sección	2281	18.24408	-93.01956	323
+	2	Cúlico 2da. Sección	2281	18.14116	-93.13222	315
+	2	Jolochero 2da. Sección	2281	18.12	-92.79833	312
+	2	Banderas (Guatacalca 2da. Sección)	2281	18.15167	-92.89881	310
+2da seccion b la natividad	2	Miguel Hidalgo 2da. Sección B (La Natividad)	2281	18.07861	-93.35056	313
+2da seccion b la palma	2	Santana 2da. Sección B (La Palma)	2281	18.17505	-93.4318	324
+2da seccion barrial	2	Paso de la Mina 2da. Sección (Barrial)	2281	17.95278	-93.69083	315
+2da seccion de medio monte	0	2da. Sección de Medio Monte	2274	14.88194	-92.18444	362
+2da seccion el chuzo	2	Sargento López 2da. Sección (El Chuzo)	2281	18.19953	-93.29235	304
+2da seccion el jobal	2	La Manga 2da. Sección (El Jobal)	2281	18.01917	-92.86944	311
+2da seccion el lechugal	2	Álvaro Obregón 2da. Sección (El Lechugal)	2281	18.39287	-92.79119	303
+2da seccion las cruces	2	Pechucalco 2da. Sección (Las Cruces)	2281	18.12694	-93.19056	308
+2da seccion palma huaca	2	Oriente 2da. Sección (Palma Huaca)	2281	18.32917	-93.18528	309
+2da seccion punta brava	2	Huapacal 2da. Sección (Punta Brava)	2281	18.19722	-93.17194	325
+2da seccion san cayetano	2	Oriente 2da. Sección (San Cayetano)	2281	18.18667	-93.22944	308
+2da seccion san lorenzo	2	Mecoacán 2da. Sección (San Lorenzo)	2281	18.2779	-93.09095	326
+2da seccion santiaguito	2	Río Seco 2da. Sección (Santiaguito)	2281	18.1375	-93.27583	306
+2e arrondissement	1	Paris 02 Bourse	1024	48.8655	2.3426	430
+2e exloermond	1	Tweede Exloërmond	2413	52.90917	6.93333	338
+2eme	1	Lyon 02	1020	45.75423	4.83089	420
+2eme arr	1	Paris 02 Bourse	1024	48.8655	2.3426	430
+3 de maio	1	Três de Maio	380	-27.77333	-54.24	440
+3 de mayo	1	Tres de Mayo	132	-32.68047	-68.63923	314
+3 do maio	1	Três de Maio	380	-27.77333	-54.24	440
+3 j mikrorajon	1	Mikrorayon III	3598	48.88281	36.27515	345
+	1	Tretiy Mikrorayon	3593	47.57576	35.36161	290
+3 j zanasip	1	Tretiy Zanasyp	3595	49.08078	33.45547	340
+3 marabouts	1	Sidi Ben Adda	841	35.30586	-1.18136	407
+3 y mikrorayon	1	Tretiy Mikrorayon	3593	47.57576	35.36161	290
+3 y zanasyp	1	Tretiy Zanasyp	3595	49.08078	33.45547	340
+3 и занасип	1	Tretiy Zanasyp	3595	49.08078	33.45547	340
+3 и мікрораион	1	Mikrorayon III	3598	48.88281	36.27515	345
+	1	Tretiy Mikrorayon	3593	47.57576	35.36161	290
+30 decembrie	1	1 Decembrie	2764	44.29083	26.05806	389
+30 ekim	0	30 Ekim	3527	40.5801	43.13922	304
+31 de janeiro	1	Nsosso	101	-6.89832	15.31704	100
+31 de octubre	0	31 de Octubre	2287	27.29583	-110.0375	316
+3e arrondissement	1	Paris 03 Temple	1024	48.8637	2.3615	451
+3eme	1	Lyon 03	1020	45.76124	4.85184	471
+3eme arr	1	Paris 03 Temple	1024	48.8637	2.3615	451
+3ra seccion	2	Anacleto Canabal 3ra. Sección	2281	18.0183	-92.98992	341
+	2	Morelos Piedra 3ra. Sección	2281	18.14389	-93.22	332
+	2	San Pedro Arriba 3ra. Sección	2269	19.50083	-99.55722	325
+	2	Acachapan y Colmena 3ra. Sección	2281	18.04858	-92.7775	313
+	2	Paso de la Mina 3ra. Sección	2281	17.96335	-93.66582	304
+	2	Barrancas y Amate 3ra. Sección	2281	17.971	-92.76173	304
+3ra seccion las calzadas	2	Encrucijada 3ra. Sección (Las Calzadas)	2281	18.25491	-93.55619	318
+3rd district of budapest	1	Budapest III. kerület	1277	47.54157	19.04501	479
+4 arm kharwali	0	4 Arm (Kharwali)	1375	28.7487	73.06703	333
+4 de diciembre	1	Cuatro de Diciembre	884	-0.25046	-79.48814	100
+4 j mikrorajon	1	Mikrorayon IV	3598	48.87731	36.2896	371
+4 и мікрораион	1	Mikrorayon IV	3598	48.87731	36.2896	371
+42nd hill	1	Harrismith	3844	-28.27276	29.12946	452
+4e arrondissement	1	Paris 04 Hôtel-de-Ville	1024	48.8601	2.3507	444
+4eme arr	1	Paris 04 Hôtel-de-Ville	1024	48.8601	2.3507	444
+4eme arrondissement	1	Paris 04 Hôtel-de-Ville	1024	48.8601	2.3507	444
+4eme kilometre	1	Quatrième Kilomètre	2340	-22.24616	166.46159	306
+4ta seccion	2	Occidente 4ta. Sección	2281	18.30347	-93.23388	307
+4to	2	Santiago Mexquititlán Barrio 4to.	2283	20.06306	-100.06833	308
+5 bezirk	1	St. Veiter Vorstadt	147	46.6317	14.30579	327
+5 de outubro	1	Xá Muteba	94	-9.52337	17.80839	100
+5 j mikrorajon	1	Mikrorayon V	3598	48.88502	36.28394	332
+5 и мікрораион	1	Mikrorayon V	3598	48.88502	36.28394	332
+5006917 redford html	2	Redford DUPLICATE OF https://www.geonames.org/5006917/redford.html	3644	42.39475	-83.29554	469
+52 heroor	1	Hērūr	1370	13.41907	74.7446	368
+5e arrondissement	1	Paris 05 Panthéon	1024	48.8448	2.3471	474
+5eme	1	Lyon 05	1020	45.76106	4.82677	440
+5eme arr	1	Paris 05 Panthéon	1024	48.8448	2.3471	474
+5ta seccion punta brava	2	Nicolás Bravo 5ta. Sección (Punta Brava)	2281	18.27827	-93.12872	311
+6 bezirk	1	Völkermarkter Vorstadt	147	46.62418	14.32081	336
+6 de septiembre	1	Morón	114	-34.65118	-58.62205	500
+6 martie	1	Sălcioara	2750	44.76667	28.88333	304
+6 october city	1	6th of October City	931	29.81667	31.05	557
+6e arrondissement	1	Paris 06 Luxembourg	1024	48.8493	2.33	461
+6eme	1	Lyon 06	1020	45.76788	4.85064	442
+6eme arr	1	Paris 06 Luxembourg	1024	48.8493	2.33	461
+6eme arrondissement	1	Paris 06 Luxembourg	1024	48.8493	2.33	461
+6eme kilometre	1	Sixième Kilomètre	2340	-22.24626	166.47204	317
+6ta seccion la bolsa	2	Arena 6ta. Sección (La Bolsa)	2281	18.16218	-93.39539	307
+6ta seccion los mulatos	2	Oriente 6ta. Sección (Los Mulatos)	2281	18.16722	-93.23583	315
+6th of october city	0	6th of October City	931	29.81667	31.05	557
+7 dwor	1	VII Dwór	2581	54.39299	18.57428	358
+7e arrondissement	1	Paris 07 Palais-Bourbon	1024	48.8565	2.321	468
+7e arrondissement de budapest	1	Erzsébetváros	1277	47.50207	19.07218	449
+7eme arr	1	Paris 07 Palais-Bourbon	1024	48.8565	2.321	468
+7eme kilometre	1	Septième Kilomètre	2340	-22.23135	166.48082	330
+7lc	0	7LC	1375	29.40303	73.60256	315
+7th manor house	1	VII Dwór	2581	54.39299	18.57428	358
+8 bereznja	1	Selyshche 8 Bereznya	3593	46.76892	36.81714	347
+8 bereznya	1	Selyshche 8 Bereznya	3593	46.76892	36.81714	347
+8 bezirk	1	Villacher Vorstadt	147	46.625	14.292	363
+8 march settlement	1	Selyshche 8 Bereznya	3593	46.76892	36.81714	347
+8 березня	1	Selyshche 8 Bereznya	3593	46.76892	36.81714	347
+8e arrondissement	1	Paris 08 Élysée	1024	48.8763	2.3183	455
+8eme	1	Lyon 08	1020	45.73626	4.86866	464
+8eme arr	1	Paris 08 Élysée	1024	48.8763	2.3183	455
+9 de julio	1	Nueve de Julio	114	-35.44394	-60.88463	462
+	1	Nueve de Julio	122	-31.6692	-68.39013	374
+	1	Nueve de Julio	115	-28.84081	-58.83019	343
+9 de julio kilometro 20	1	Nueve de Julio Kilómetro 20	116	-26.41472	-54.49586	337
+9 j mikrorajon	1	Mikrorayon IX	3598	48.88183	36.29836	309
+9 и мікрораион	1	Mikrorayon IX	3598	48.88183	36.29836	309
+9e arrondissement de budapest	1	Ferencváros	1277	47.47754	19.09081	447
+9eme	1	Lyon 09	1020	45.77255	4.80326	442
+9eme arr	1	Paris 09 Opéra	1024	48.8718	2.3399	476
+a	1	Å i Åfjord	2429	63.96068	10.22468	306
+a bana	0	A Baña	962	42.9618	-8.75784	355
+a bhruaich	1	Fraserburgh	1039	57.68744	-2.01844	410
+a bonifacio	1	Andres Bonifacio	2547	10.91667	123.25	381
+a burg	1	Aschaffenburg	747	49.97704	9.15214	484
+a ceive de soei	1	Pieve Ligure	1465	44.37494	9.0941	341
+a ceive de soi	1	Pieve Ligure	1465	44.37494	9.0941	341
+a chananaich	1	Fortrose	1039	57.58087	-4.13263	315
+a chao wu	1	Wufeng	3551	24.0637	120.698	482
+a cheng chen	1	Acheng	638	45.54558	126.95191	516
+a cheng hsien	1	Acheng	638	45.54558	126.95191	516
+a chi chiang	1	Aqqan	611	36.46667	81.96667	393
+a chi wen	1	Aqqan	611	36.46667	81.96667	393
+a chiang	1	Aqqan	611	36.46667	81.96667	393
+a chieng	1	Ban Achung	1726	16.28339	106.89321	331
+	1	Achiang (1)	1726	16.28333	106.91667	330
+a chieng la re	1	Ban Achung	1726	16.28339	106.89321	331
+a cho lao sa	1	Ban Acholaosa	1727	21.31944	102.16148	313
+a con hollo wa tal lofa	1	Fort Gaines	3632	31.60924	-85.04933	306
+a con hollo way tal lofa	1	Fort Gaines	3632	31.60924	-85.04933	306
+a coruna	0	A Coruña	962	43.37135	-8.396	540
+a costa	1	Costarainera	1465	43.85477	7.94106	259
+a croxe	1	Crocefieschi	1465	44.58077	9.0236	267
+a cruna	1	A Coruña	962	43.37135	-8.396	540
+a dos cunhados	0	A dos Cunhados	2672	39.15237	-9.2972	382
+a dos francos	0	A dos Francos	2678	39.32272	-9.04743	323
+a dun	0	A Dun	2102	16.71155	95.85189	346
+a erh shan	1	Bögdör	611	44.97299	81.02265	100
+a erh tai	1	Jinshanlu	611	47.8505	88.13286	528
+a erh tun chu ko chung hsin chu	1	Golmud	612	36.40672	94.90061	100
+a erh tun chu ko ha sa ko tsu tzu chih chu	1	Golmud	612	36.40672	94.90061	100
+a espunya	1	Laspuña	956	42.50374	0.15441	245
+a estrada	0	A Estrada	962	42.68911	-8.48842	432
+a ghualainn	1	Gullane	1039	56.03652	-2.82829	341
+a gokavaram	1	Akkupalle Gokavaram	1371	16.83783	81.34946	367
+a guarda	0	A Guarda	962	41.90131	-8.87423	100
+a habana	1	Havana	684	23.13302	-82.38304	664
+a haia	1	The Hague	2408	52.07667	4.29861	568
+a ho chi	1	Aqchi	611	40.9346	78.39975	100
+a ho chi cheng	1	Aqchi	611	40.9346	78.39975	100
+a ho chi hsien	1	Aqchi	611	40.9346	78.39975	100
+a hu chen	1	Ahu	615	34.37664	118.60308	474
+a i afjord	0	Å i Åfjord	2429	63.96068	10.22468	306
+a i aford	1	Å i Åfjord	2429	63.96068	10.22468	306
+a imeungs	1	Imeong Hamlet	2694	7.53134	134.52713	215
+a ko chi	1	Aqchi	611	40.9346	78.39975	100
+a ko chi hsien	1	Aqchi	611	40.9346	78.39975	100
+a ko su	1	Aqsu	611	41.18418	80.27921	573
+	1	Wensu	611	41.27548	80.23612	492
+a ko su chen	1	Aqsu	611	41.18418	80.27921	573
+a ko su chiu cheng	1	Wensu	611	41.27548	80.23612	492
+a ko su hsien	1	Aqsu	611	41.18418	80.27921	573
+a ko su hsin cheng	1	Aqsu	611	41.18418	80.27921	573
+a ko su lao cheng	1	Wensu	611	41.27548	80.23612	492
+a koruna	1	A Coruña	962	43.37135	-8.396	540
+a korunja	1	A Coruña	962	43.37135	-8.396	540
+a la erh	1	Ālā'ĕr	611	40.54184	81.26566	510
+a la shan chi	1	Bayan Hot	636	38.83861	105.66861	498
+a la shan tso chi	1	Bayan Hot	636	38.83861	105.66861	498
+a la shan yu chi	1	Ehen Hudag	636	39.21074	101.66898	423
+a laracha	1	Laracha	962	43.25375	-8.58535	405
+a le tai	1	Jinshanlu	611	47.8505	88.13286	528
+a ledesma	1	Alejo Ledesma	128	-33.60514	-62.62388	352
+a li	1	Oroqen Zizhiqi	636	50.56667	123.71667	479
+a li ho	1	Oroqen Zizhiqi	636	50.56667	123.71667	479
+a li kham thit	1	Alicante	949	38.34517	-0.48149	554
+a lo tai	1	Jinshanlu	611	47.8505	88.13286	528
+a lo tai chen	1	Jinshanlu	611	47.8505	88.13286	528
+a lo tai hsien	1	Jinshanlu	611	47.8505	88.13286	528
+a lo te erh	1	Aldar	2119	47.64226	96.53687	100
+a lu ko erh chin chi	1	Tianshan	636	43.88737	120.09336	100
+a luoi	0	A Lưới	3770	16.27228	107.23385	370
+a maldonado	1	San Roque	873	-3.72748	-79.66866	100
+a meca	1	Makkah	2871	21.42664	39.82563	620
+a mhanachainn	1	Beauly	1039	57.48345	-4.46144	314
+a mi	1	Kaiyuan	610	23.69767	103.30372	530
+a mu chan lang	1	Amgalang	636	48.25	118.2	100
+a mu ko lang	1	Amgalang	636	48.25	118.2	100
+a mu ku lang	1	Amgalang	636	48.25	118.2	100
+a mu ku liang	1	Amgalang	636	48.25	118.2	100
+a muong	1	Xiamen	626	24.47979	118.08187	666
+a ngo	0	A Ngo	3770	16.25772	107.2438	338
+a pa	1	Aba	614	32.90594	101.70625	100
+a pa ha na erh chi	1	Xilin Hot	636	43.96667	116.03333	533
+a pa ha na erh tso i chi	1	Xilin Hot	636	43.96667	116.03333	533
+a pa ha na erh yu i chi	1	Xilin Hot	636	43.96667	116.03333	533
+a pa ka pei tzu fu	1	Xilin Hot	636	43.96667	116.03333	533
+a pak ten	1	Aberdeen	1039	57.14369	-2.09814	530
+a paz	1	La Paz	352	-16.5	-68.15	630
+a penta di casinca	1	Penta-di-Casinca	1017	42.46579	9.45884	343
+a pobra do brollon	0	A Pobra do Brollon	962	42.55612	-7.3914	338
+a pobra do caraminal	0	A Pobra do Caramiñal	962	42.60295	-8.93824	398
+a pontenova	1	Puente Nuevo	962	43.34948	-7.19458	351
+a pria	1	Pietra Ligure	1465	44.1492	8.28206	393
+a pu that pi	1	Abu Dhabi	11	24.45118	54.39696	656
+a que bogue	1	Riverhead	3645	40.91704	-72.66204	412
+a ramallosa	0	A Ramallosa	962	42.11156	-8.81734	368
+a rioxa	1	La Rioja	129	-29.41328	-66.85637	525
+a roang	1	A Roàng Hai	3770	16.11247	107.39699	330
+a roang 2	1	A Roàng Hai	3770	16.11247	107.39699	330
+a roang hai	0	A Roàng Hai	3770	16.11247	107.39699	330
+a rocheta	1	Rocchetta di Vara	1465	44.25059	9.75791	220
+a rooi	0	A Rooi	3766	15.87548	107.62824	305
+a rooih	1	A Rooi	3766	15.87548	107.62824	305
+a rua	0	A Rúa	962	42.40048	-7.10268	370
+a saera	1	Serra Riccò	1465	44.51071	8.93806	390
+a seborca	1	Seborga	1465	43.8273	7.69585	231
+a secondigliano andiamo noi	1	Secondigliano	1461	40.9	14.26667	472
+a sesta	1	Sesta Godano	1465	44.29375	9.67535	287
+a shan	1	Jinshanlu	611	47.8505	88.13286	528
+a shih ho	1	Acheng	638	45.54558	126.95191	516
+a shih ko	1	Acheng	638	45.54558	126.95191	516
+a shih niu lu	1	Liaozhong	631	41.50611	122.72417	560
+a ssu niu	1	Liaozhong	631	41.50611	122.72417	560
+a ssu niu lu	1	Liaozhong	631	41.50611	122.72417	560
+a te chiang	1	Aqqan	611	36.46667	81.96667	393
+a tieng	0	A Tiêng	3766	15.90577	107.49077	341
+a ting	0	A Ting	3766	15.98626	107.82744	335
+a tu shih	1	Artux	611	39.70842	76.17971	545
+a tun	1	Shengping	610	28.48563	98.91139	100
+a tun tzu	1	Shengping	610	28.48563	98.91139	100
+a ulimang	1	Ulimang	2691	7.62416	134.64208	277
+a valeta	1	Valletta	2173	35.89968	14.5148	413
+a valletta	1	Valletta	2173	35.89968	14.5148	413
+a veiga	0	A Veiga	962	42.25004	-7.0261	100
+	1	Vegadeo	965	43.46834	-7.0539	365
+a veiga de espinareda	1	Vega de Espinareda	959	42.72537	-6.65439	342
+a veiga de valcarce	1	Vega de Valcarce	959	42.66068	-6.93785	291
+a vellalapatti	1	Vallālappatti	1363	10.05837	78.28728	392
+a ver o mar	1	Aver-o-Mar	2683	41.40607	-8.77958	402
+a vila faraodi	1	Villa Faraldi	1465	43.96843	8.08965	210
+a vuc hoo mar lish	1	Casa Blanca	3655	33.12033	-111.88819	315
+a vuong	0	A Vương	3766	15.96545	107.54911	326
+a wa ti	1	Awat	611	40.64092	80.39151	100
+a wa ti chen	1	Awat	611	40.64092	80.39151	100
+a wa ti hsien	1	Awat	611	40.64092	80.39151	100
+a wik	1	Wyk auf Föhr	756	54.6914	8.56702	365
+a xan	0	A Xan	3766	15.80769	107.31603	326
+a yabrahama be	1	Abraham’s Bay	414	22.36667	-72.96667	239
+a yadajuntasa	1	Adjuntas	2591	18.16274	-66.72212	371
+a yadena	1	Aden	3823	12.77957	45.03852	603
+a yadileda	1	Adelaide	152	-34.92866	138.59863	617
+a yalabani	1	Albany	3645	42.65258	-73.75623	501
+	1	Albany	151	-35.02692	117.88369	454
+a yalega	1	Aleg	2157	17.05314	-13.91312	428
+a yalisa sprinsa	1	Alice Springs	153	-23.69748	133.88362	441
+a yalisa tauna	1	Alice Town	413	25.728	-79.29721	298
+a yalumina	1	Aluminé	123	-39.23659	-70.91963	357
+a yam tham	1	Ang Thong	3366	14.58839	100.45283	414
+a yambatondrajaka	1	Ambatondrazaka	1990	-17.83333	48.41667	470
+a yambobhombe	1	Ambovombe	1976	-25.17838	46.08722	484
+a yambositra	1	Ambositra	1993	-20.53034	47.24344	464
+a yanapolisa	1	Annapolis	3626	38.97859	-76.49184	461
+a yandam	1	Andong	1670	36.56798	128.72972	519
+a yangaura rastra	1	Angaur State	2698	6.90601	134.12997	230
+a yansa la re	1	Anse La Raye	1757	13.94619	-61.03879	310
+a yantakiya	1	Antakya	3466	36.20655	36.15722	560
+a yantaliya	1	Antalya	3450	36.90812	30.69556	613
+a yapace	1	Apače	3160	46.69779	15.90932	274
+a yapenajela	1	Appenzell	563	47.33103	9.40996	375
+a yarakaju	1	Aracaju	371	-10.91111	-37.07167	582
+a yin ko	1	Aykol	611	40.95759	80.13574	405
+a yun pa	0	A Yun Pa	3755	13.40025	108.43503	454
+a1v 0a9	1	Gander	476	48.95624	-54.61647	408
+a2	1	Ann Arbor	3644	42.27756	-83.74088	507
+aa 2	1	Ottawa	469	45.41117	-75.69812	631
+aabelsm	1	Erpolzheim	749	49.48917	8.22472	309
+aabenra	1	Aabenraa	768	55.04434	9.41741	422
+aabenraa	0	Aabenraa	768	55.04434	9.41741	422
+aaber beit sif	1	‘Abr Bayt Sayf	3265	35.37826	36.31691	345
+aabrei	1	Aubrey	3618	33.30428	-96.98612	353
+aabybro	1	Åbybro	766	57.16249	9.72996	380
+aac	1	Arīsh	926	31.13159	33.79844	530
+aach	0	Aach	748	47.8424	8.85384	335
+	0	Aach	749	49.78333	6.6	306
+aachar leak	0	Aachar Leak	1616	12.72553	104.89426	376
+aachen	0	Aachen	751	50.77664	6.08342	542
+aaci	1	Aats’i	1053	43.13639	40.73222	303
+aad	1	Ādh	1366	28.86723	77.7924	351
+	1	Adado	3227	6.13603	46.62761	100
+aadorf	0	Aadorf	553	47.49204	8.90099	388
+aae	1	Annaba	863	36.9	7.76667	553
+aaf	1	Apalachicola	3621	29.726	-84.9856	336
+aafrine	1	‘Afrīn	3273	36.51194	36.86954	469
+aag	1	Arapoti	376	-24.15778	-49.82667	445
+aagtekerke	0	Aagtekerke	2415	51.54667	3.50972	310
+aah	1	Aachen	751	50.77664	6.08342	542
+aah yn ree	1	Athenry	1330	53.29639	-8.74306	365
+aahusium aarhusia aarhusiensis aarhusium aarhusum ahusa ahus	1	Århus	770	56.15674	10.21076	546
+aahusium aarhusum ahusa ahusia ahusium	1	Ahaus	751	52.07936	7.01344	458
+aai	1	Arraias	361	-12.93139	-46.93833	402
+aaigem	0	Aaigem	255	50.88921	3.93674	332
+aaitanit	0	Aaïtanît	1742	33.56139	35.67028	383
+aaium	1	Laayoune	939	27.1418	-13.18797	529
+aaiun	1	Laayoune	939	27.1418	-13.18797	529
+aajaltoun	0	Aajaltoûn	1747	33.96528	35.68278	400
+aajami	1	Al ‘Arīmah	3273	36.47296	37.72113	100
+aajeltoun	1	Aajaltoûn	1747	33.96528	35.68278	400
+aakar	1	Halba	1748	34.54278	36.07972	365
+aakera	1	Akaira	1372	28.23103	76.85081	385
+aakhen	1	Aachen	751	50.77664	6.08342	542
+aakirkeby	1	Åkirkeby	769	55.0708	14.91978	333
+aakra	1	Accra	1081	5.55602	-0.1969	659
+aakrehamn	1	Åkrehamn	2425	59.26053	5.18689	370
+aal	1	Aalborg	766	57.048	9.9187	516
+	1	Artur Alvim	373	-23.54015	-46.48581	472
+	1	Ål	2426	60.63024	8.56071	336
+aal sient	1	All Saints	53	17.06671	-61.79303	340
+aala	0	'A'ala	3667	21.31544	-157.86283	333
+aalanden	0	Aalanden	2407	52.53334	6.10069	383
+aalansee	1	Erlensee	746	50.16304	8.97823	410
+aalbaek	1	Ålbæk	768	55.48679	8.64168	316
+	1	Ålbæk	766	57.59253	10.40456	314
+aalbeke	0	Aalbeke	255	50.77848	3.22952	347
+aalborg	0	Aalborg	766	57.048	9.9187	516
+aalburg	0	Aalburg	2412	51.75482	5.13156	382
+aalden	0	Aalden	2413	52.79	6.71806	321
+aalen	0	Aalen	748	48.83777	10.0933	483
+	1	Ålen	2429	62.84185	11.3013	100
+aalessen	1	Adelebsen	754	51.58272	9.75461	382
+aalestrup	1	Ålestrup	766	56.6947	9.49336	344
+aalesund	1	Ålesund	2423	62.47225	6.15492	472
+aaley	1	Aley	1747	33.80528	35.6	511
+aalgaard	1	Ålgård	2425	58.76417	5.85253	100
+aalheidsdoerp	1	Adelheidsdorf	754	52.56404	10.06039	340
+aalheidsdorp	1	Adelheidsdorf	754	52.56404	10.06039	340
+aali	1	Ali	1393	28.5161	77.30993	443
+aalma ech chaab	0	Aalma ech Chaab	1743	33.10454	35.18195	304
+aalo	1	Jining	1365	28.21633	94.85389	432
+aals	1	Aalst	255	50.93604	4.0355	489
+aalsgaard	1	Ålsgårde	769	56.07559	12.53995	376
+aalsgaarde	1	Ålsgårde	769	56.07559	12.53995	376
+aalsmeer	0	Aalsmeer	2409	52.25917	4.75972	414
+aalst	0	Aalst	255	50.93604	4.0355	489
+	0	Aalst	2412	51.39667	5.47778	324
+	0	Aalst	2411	51.7825	5.12778	320
+	2	Mielen-boven-Aalst	255	50.75644	5.21421	302
+aalt	1	Ault	3659	40.58248	-104.73191	321
+aalt fild	1	Ault Field	3663	48.33812	-122.67441	319
+aalten	0	Aalten	2411	51.925	6.58056	428
+aalter	0	Aalter	255	51.09017	3.44693	427
+	2	Maria Aalter	255	51.09455	3.36917	330
+aamadi	0	Aamadi	1382	20.77097	81.48991	382
+aammourine	1	‘Ammūrīn	3265	35.32174	36.38164	306
+aamouda	1	‘Āmūdā	3272	37.10417	40.93	443
+aamsvill	1	Aumsville	3665	44.84095	-122.87092	360
+aan	1	Al Ain City	11	24.19167	55.76056	593
+aan de amstel	2	Ouderkerk aan de Amstel	2409	52.29504	4.90746	395
+aan de leie	2	Petegem-aan-de-Leie	255	50.96667	3.53333	401
+	2	Machelen-aan-de-Leie	255	50.95973	3.49046	362
+aan de maas	2	Mechelen-aan-de-Maas	255	50.96589	5.69144	419
+aan de schelde	2	Petegem-aan-de-Schelde	255	50.83344	3.55609	332
+aan de vecht	2	Loenen aan de Vecht	2416	52.21	5.02222	392
+aan de zaan	2	Koog aan de Zaan	2409	52.4604	4.80463	405
+aan den hoef	2	Egmond aan den Hoef	2409	52.62333	4.65278	353
+aan den ijssel	2	Capelle aan den IJssel	2408	51.92917	4.57778	481
+	2	Krimpen aan den IJssel	2408	51.91667	4.60278	446
+	2	Nieuwerkerk aan den IJssel	2408	51.96833	4.60972	400
+	2	Ouderkerk aan den IJssel	2408	51.93417	4.63611	361
+aan den rijn	2	Alphen aan den Rijn	2408	52.12917	4.65546	485
+	2	Katwijk aan den Rijn	2408	52.19417	4.42222	377
+	2	Nieuwerbrug aan den Rijn	2408	52.07833	4.81389	326
+aan zee	2	Katwijk aan Zee	2408	52.20333	4.39861	430
+	2	Egmond aan Zee	2409	52.6204	4.62705	340
+	2	Wijk aan Zee	2409	52.4936	4.59409	334
+aanaar	1	Inari	985	68.90596	27.02881	385
+aanavaen	1	Annaba	863	36.9	7.76667	553
+aaneby	1	Åneby	2428	60.08926	10.86998	314
+aanekoski	0	Äänekoski	993	62.6	25.73333	425
+aanekoski linn	1	Äänekoski	993	62.6	25.73333	425
+aaninen	1	Onega	2822	63.9057	38.09944	436
+aanislag	0	Aanislag	2559	13.0748	123.703	361
+aanislinna	1	Petrozavodsk	2820	61.78491	34.34691	545
+aanjar	0	Aanjar	1742	33.72778	35.93111	338
+aannaze	1	Al ‘Annāzah	3271	35.19503	36.06571	100
+aanshu	1	Anju	1661	39.61778	125.66472	470
+aao	1	Anaco	3711	9.42958	-64.46428	514
+aaouaj	1	‘Awaj	3265	34.90704	36.40444	100
+aap	1	Apen	754	53.22128	7.80947	404
+aaq	1	Anapa	2821	44.89497	37.31623	473
+aaqadari yosufkhel	1	‘Alāqahdārī Yōsuf Khēl	26	33.05195	68.65	100
+aaqerbate	1	‘Uqayribāt	3265	35.0431	37.46442	100
+aaqraba	1	‘Aqrabā	3270	33.10925	36.00722	365
+aar	0	Aar	1375	24.50774	73.57687	301
+	2	De Aar	3849	-30.64966	24.0123	451
+	2	Ter Aar	2408	52.16583	4.70694	398
+aarab peunar	1	‘Ayn al ‘Arab	3273	36.89095	38.35347	470
+aaraou	1	Aarau	542	47.39254	8.04422	433
+aarau	0	Aarau	542	47.39254	8.04422	433
+aarberg	0	Aarberg	540	47.04439	7.27578	359
+aarbil	1	‘Irbīn	3269	33.53719	36.36635	463
+aarburg	0	Aarburg	542	47.32067	7.89986	383
+aarden	1	Ardres	1016	50.85786	1.98168	363
+aardenburg	0	Aardenburg	2415	51.27333	3.44722	330
+aardenhout	1	Aerdenhout	2409	52.36167	4.59722	368
+aare	2	Wangen an der Aare	540	47.23208	7.65253	329
+aargub	1	El Aargub	939	23.60882	-15.86726	370
+aarhus	1	Århus	770	56.15674	10.21076	546
+aari	1	Ağrı	3451	39.71467	43.04015	510
+aarle	1	Arlon	256	49.68333	5.81667	442
+aarle rixtel	0	Aarle-Rixtel	2412	51.50976	5.63839	371
+aarlen	1	Arlon	256	49.68333	5.81667	442
+aarmpournk	1	Aarburg	542	47.32067	7.89986	383
+aarnes	1	Årnes	2428	60.12237	11.47005	352
+	1	Årnes	2429	63.96114	10.22601	100
+aarntenmpournk	1	Aardenburg	2415	51.27333	3.44722	330
+aaroui	2	Al Aaroui	1895	35.0109	-3.00938	472
+aarporte	1	Hattfjelldal	2427	65.59736	13.98791	100
+aars	0	Aars	766	56.80399	9.51441	393
+aarsal	0	Aarsâl	1744	34.17944	36.42083	470
+aarschot	0	Aarschot	255	50.98715	4.83695	444
+aarschot gelrode	1	Gelrode	255	50.96632	4.80412	329
+aarschot langdorp	1	Langdorp	255	50.99561	4.87175	388
+aarschoti vald	1	Aarschot	255	50.98715	4.83695	444
+aarsele	0	Aarsele	255	50.99663	3.41954	347
+aarshot	1	Aarschot	255	50.98715	4.83695	444
+aarslev	1	Årslev	768	55.30353	10.46428	365
+aartlessen a 1317	1	Aerzen	754	52.04953	9.25856	403
+aartrijke	0	Aartrijke	255	51.11915	3.09076	369
+aartselaar	0	Aartselaar	255	51.13412	4.38678	415
+aarup	1	Årup	768	55.37315	10.04131	351
+aarvangen	1	Aarwangen	540	47.23845	7.76854	362
+aarwangen	0	Aarwangen	540	47.23845	7.76854	362
+aas	0	Aas	2429	63.05	11.65	100
+	1	Ås	2428	59.66472	10.79465	390
+aasane	1	Åsane	2422	60.47444	5.325	460
+aasgaardstrand	1	Åsgårdstrand	2431	59.34938	10.46948	347
+aasiaat	0	Aasiaat	1095	68.70869	-52.86366	348
+aasiat	1	Aasiaat	1095	68.70869	-52.86366	348
+aassal el ouard	1	‘Assāl al Ward	3269	33.86453	36.4139	100
+aasterweede	1	Esterwegen	754	52.99288	7.63327	372
+aastrauderfeen	1	Ostrhauderfehn	754	53.13863	7.61938	403
+aat	1	Jinshanlu	611	47.8505	88.13286	528
+	1	Ath	256	50.62937	3.77801	443
+aataq	1	Ataq	3818	14.53767	46.83187	457
+aatsi	0	Aats’i	1053	43.13639	40.73222	303
+aatsy	1	Aats’i	1053	43.13639	40.73222	303
+aau	1	Asau	3793	-13.51963	-172.63784	382
+aauamara	1	Laouamra	1894	35.06938	-6.08835	393
+aav	1	Surallah	2554	6.37527	124.74521	496
+aavadzh	1	‘Awaj	3265	34.90704	36.40444	100
+aax	1	Araxá	378	-19.59333	-46.94056	507
+aaxen	1	Aachen	751	50.77664	6.08342	542
+aay	1	Al Ghayz̧ah	3802	16.20787	52.17605	404
+aaysharud	1	Ḩāshīyeh Rūd	1422	38.57113	45.06715	314
+aaz	1	Quetzaltenango	1138	14.84462	-91.52316	526
+aazaz	1	I‘zāz	3273	36.58742	37.04661	482
+ab bandan sar	0	Āb Bandān Sar	1419	36.55275	53.10979	331
+ab barik	0	Āb Bārīk	1441	30.70615	52.4825	318
+ab bariki	0	Āb Bārīkī	1432	33.5241	47.6505	322
+ab duzuyeh	1	Dūzeh	1441	28.7014	52.96136	313
+ab e bariki	1	Āb Bārīkī	1432	33.5241	47.6505	322
+ab e beyglu	1	Ābī Beyglū	1431	38.28126	48.55092	381
+ab e kamari	0	Āb-e Kamarī	40	35.08796	63.0678	100
+ab i bariki	1	Āb Bārīkī	1432	33.5241	47.6505	322
+ab i kamari	1	Āb-e Kamarī	40	35.08796	63.0678	100
+ab i kinar	1	Ābkenār	1421	37.45958	49.33155	329
+ab i zaman	1	Āvarzamān	1433	34.26614	48.51185	321
+ab kinar	1	Ābkenār	1421	37.45958	49.33155	329
+ab pakhsh	0	Āb Pakhsh	1440	29.35862	51.07423	428
+ab pakhshkon	1	Mehrīān	1442	30.6991	51.56398	367
+ab sard	0	Āb Sard	1418	35.62293	52.15323	403
+ab tavil	0	Āb Ţavīl	1440	29.1011	51.1213	318
+ab zamam	1	Āvarzamān	1433	34.26614	48.51185	321
+ab ے kmary	1	Āb-e Kamarī	40	35.08796	63.0678	100
+aba	0	Aba	2375	5.10658	7.36667	606
+	0	Aba	1280	47.02907	18.52172	366
+	0	Aba	614	32.90594	101.70625	100
+	1	Abakan	2846	53.7154	91.42593	527
+	1	Abba	525	5.33354	15.15199	430
+	2	Al Jazeera Aba	2915	13.31926	32.61316	434
+aba i nigeria	1	Aba	2375	5.10658	7.36667	606
+aba xian	1	Aba	614	32.90594	101.70625	100
+aba zhen	1	Aba	614	32.90594	101.70625	100
+abaad	2	Nasir Abaad	1418	35.6102	51.1611	446
+abaamang	0	Abaamang	1117	1.67558	10.63073	389
+ababa	2	Addis Ababa	979	9.02497	38.74689	689
+ababuj	0	Ababuj	956	40.54908	-0.80758	201
+abaca	0	Abaca	2550	9.9204	124.5051	340
+	0	Abaca	2547	11.1342	122.7156	333
+abach	1	Bad Abbach	747	48.93754	12.04494	410
+abacha	1	Abasha	1050	42.20453	42.20357	362
+abacher	1	Abéché	3287	13.82916	20.8324	515
+abacija	1	Opatija	1252	45.33658	14.30782	376
+abacum	1	Bad Abbach	747	48.93754	12.04494	410
+abad	1	Shahrabad	1440	29.0247	51.25263	358
+	1	Awat	611	40.64092	80.39151	100
+	2	San Benito Abad	662	8.92901	-75.02709	426
+	2	'Abās Ābād	1419	36.72769	51.10574	413
+	2	San Antonio Abad	950	37.61767	-0.99665	413
+	2	Allah Abad	2564	28.93333	70.96667	402
+	2	Saggez Ābād	1429	35.77326	49.93691	374
+	2	Ţāleb ābād	1418	35.5013	51.53147	369
+	2	Pedro Abad	947	37.96686	-4.4556	347
+	2	Torre de Juan Abad	951	38.58417	-3.05994	313
+abad e katul	2	'Alī Ābād-e Katūl	1424	36.91011	54.86737	472
+abad mostufi	2	Aḥmad Ābād Mostūfī	1418	35.63957	51.21273	415
+abadan	0	Abadan	1417	30.3392	48.3043	536
+	0	Ābādān	1447	27.32768	60.75041	344
+	1	Büzmeýin	3414	38.05415	58.19721	460
+abadana	1	Abadan	1417	30.3392	48.3043	536
+abadanas	1	Abadan	1417	30.3392	48.3043	536
+abadano	1	Abadan	1417	30.3392	48.3043	536
+abade	1	Abadeh	1441	31.1608	52.6506	477
+	2	São Bento Abade	378	-21.58392	-45.07227	367
+abade i tashk	1	Ābādeh Ţashk	1441	29.81083	53.7275	387
+abade je tashk	1	Ābādeh Ţashk	1441	29.81083	53.7275	387
+abade teshk	1	Ābādeh Ţashk	1441	29.81083	53.7275	387
+abadeh	0	Ābādeh	1441	28.83168	53.17276	477
+	0	Abadeh	1441	31.1608	52.6506	477
+	1	Ābādeh Ābgarm	1441	29.1355	52.8571	322
+abadeh abgarm	0	Ābādeh Ābgarm	1441	29.1355	52.8571	322
+abadeh i tashk	1	Ābādeh Ţashk	1441	29.81083	53.7275	387
+abadeh tashk	0	Ābādeh Ţashk	1441	29.81083	53.7275	387
+abadeh toshk	1	Ābādeh Ţashk	1441	29.81083	53.7275	387
+abadeh ye tashk	1	Ābādeh Ţashk	1441	29.81083	53.7275	387
+abades	0	Abades	959	40.91646	-4.26937	296
+abadesa	2	Torrecilla de la Abadesa	959	41.48498	-5.08762	252
+abadesses	2	Sant Joan de les Abadesses	964	42.23332	2.28524	356
+abadetask	1	Ābādeh Ţashk	1441	29.81083	53.7275	387
+abadetesk	1	Ābādeh Ţashk	1441	29.81083	53.7275	387
+abadi toshk	1	Ābādeh Ţashk	1441	29.81083	53.7275	387
+abadi ye tashk	1	Ābādeh Ţashk	1441	29.81083	53.7275	387
+abadia	0	Abadía	948	40.25922	-5.97828	247
+	2	El Abadia	855	36.26951	1.68609	443
+abadia de corbie	1	Corbie	1016	49.90672	2.50682	381
+abadia de goias	0	Abadia de Goiás	381	-16.75722	-49.4375	428
+abadia de pitangui	1	Martinho Campos	378	-19.33167	-45.23694	415
+abadia do pitangui	1	Martinho Campos	378	-19.33167	-45.23694	415
+abadia dos dourados	0	Abadia dos Dourados	378	-18.48556	-47.40306	380
+abadiania	0	Abadiânia	381	-16.20417	-48.70694	385
+abadiano	1	Abadiño	960	43.1511	-2.60942	100
+abadiano celayeta	1	Abadiño	960	43.1511	-2.60942	100
+abadii kuҳnai fale	1	Fale old settlement	3396	-9.38516	-171.24675	211
+abadin	0	Abadín	962	43.36667	-7.48333	351
+abadino	0	Abadiño	960	43.1511	-2.60942	100
+abadino zelaieta	1	Abadiño	960	43.1511	-2.60942	100
+abadji doume	1	Abadjin-Doumé	579	5.30962	-4.14669	327
+abadji koute	1	Abadjin-Kouté	579	5.33017	-4.15226	366
+abadjin doume	0	Abadjin-Doumé	579	5.30962	-4.14669	327
+abadjin koute	0	Abadjin-Kouté	579	5.33017	-4.15226	366
+abadla	0	Abadla	868	31.019	-2.72387	413
+abadlia	2	El Abadlia	3439	35.1399	9.85316	340
+abadou	0	Abadou	1897	31.57917	-7.31308	100
+abadsalok	1	Abádszalók	1268	47.46667	20.6	362
+abadsechskaja	1	Abadzekhskaya	2831	44.39389	40.22139	360
+abadszalok	0	Abádszalók	1268	47.46667	20.6	362
+abadzechskaja	1	Abadzekhskaya	2831	44.39389	40.22139	360
+abadzehskaya	1	Abadzekhskaya	2831	44.39389	40.22139	360
+abadzejskaya	1	Abadzekhskaya	2831	44.39389	40.22139	360
+abadzekhska	1	Abadzekhskaya	2831	44.39389	40.22139	360
+abadzekhskaia	1	Abadzekhskaya	2831	44.39389	40.22139	360
+abadzekhskaja	1	Abadzekhskaya	2831	44.39389	40.22139	360
+abadzekhskaya	0	Abadzekhskaya	2831	44.39389	40.22139	360
+abadzekhski	1	Abadzekhskaya	2831	44.39389	40.22139	360
+abadہ tshk	1	Ābādeh Ţashk	1441	29.81083	53.7275	387
+abaehte	1	Abaeté	378	-19.16	-45.44583	436
+abaete	0	Abaeté	378	-19.16	-45.44583	436
+	1	Abaetetuba	363	-1.71806	-48.8825	520
+	2	São Gonçalo do Abaeté	378	-18.33833	-45.83333	387
+	2	Cedro do Abaeté	378	-19.14833	-45.71139	304
+abaetetuba	0	Abaetetuba	363	-1.71806	-48.8825	520
+abafaja	1	Apalina	2754	46.75212	24.69447	316
+abag qi	1	Bieligutai	636	44.0303	114.98036	100
+abaga	0	Abaga	2552	7.9384	123.7724	366
+	1	Çaldıran	3492	39.14317	43.91068	100
+abaga pei tzu fu	1	Xilin Hot	636	43.96667	116.03333	533
+abaga qi	1	Bieligutai	636	44.0303	114.98036	100
+abagana	0	Abagana	2372	6.19031	6.99357	100
+abagha	1	Çaldıran	3492	39.14317	43.91068	100
+abagide	1	Ovakent	3454	38.10722	28.02111	100
+abagnar qi	1	Xilin Hot	636	43.96667	116.03333	533
+abagur	0	Abagur	2836	53.7308	87.2526	382
+abagwa aka	1	Ibagwa-Aka	2374	6.91854	7.39895	100
+abai	0	Abaí	2706	-26.03848	-55.94685	348
+abaiara	0	Abaiara	365	-7.36035	-39.04888	400
+abaigar	0	Abáigar	958	42.64823	-2.14182	204
+abaira	0	Abaíra	369	-13.24972	-41.66361	386
+abaixo	2	São Gonçalo do Rio Abaixo	378	-19.82611	-43.36222	407
+	2	Santo Antônio do Rio Abaixo	378	-19.22833	-43.25389	326
+abaj	1	Abay	1706	49.63539	72.86523	455
+	1	Abay	1717	41.34682	68.9504	438
+abajas	0	Abajas	959	42.6231	-3.58086	167
+abaji	0	Abaji	2389	8.47581	6.94321	100
+abajikolo	1	Abejukolo	2387	7.86808	7.50907	100
+abajo	2	San Rafael Abajo	678	9.831	-84.29008	444
+	2	Río Abajo	2488	9.02397	-79.49361	413
+	2	San Juan de Abajo	2295	20.81501	-105.19303	402
+	2	Jima Abajo	794	19.13292	-70.37607	380
+	2	San Pablo Viejo Abajo	2483	8.45461	-82.50487	378
+	2	San Pedro Abajo	2269	19.48541	-99.58067	375
+	2	Cercado Abajo	793	18.72681	-71.51742	373
+	2	San Juan de Abajo	2286	21.05551	-101.63403	366
+	2	Molino Abajo	2269	19.44972	-99.60222	364
+	2	Sioguí Abajo	2483	8.48141	-82.66303	343
+	2	Río Abajo	1221	14.16927	-87.20515	331
+	2	Chozas de Abajo	959	42.50657	-5.68656	330
+	2	Texalpan de Abajo	2271	18.42382	-95.25723	329
+	2	Piaxtla de Abajo	2291	23.83257	-106.65984	328
+	2	Juan López Abajo	792	19.43333	-70.5	319
+	2	Orduña de Abajo	2286	20.75806	-100.78278	319
+	2	El Sauz de Abajo	2294	20.075	-102.26833	318
+	2	San José de Abajo	2271	18.77583	-96.77722	314
+	2	Jaula de Abajo	2289	22.02853	-101.58916	313
+	2	Juncalito Abajo	789	19.2199	-70.81905	309
+	2	Potrerillos Abajo	2483	8.6452	-82.48567	308
+	2	Río Cañas Abajo	2596	18.0383	-66.46767	308
+	2	San Esteban de Abajo	2285	25.70802	-103.00034	307
+	2	Delgado de Abajo	2286	20.71759	-100.89317	307
+	2	Tulillo de Abajo	2286	21.08649	-100.48359	305
+	2	Calvarrasa de Abajo	959	40.94638	-5.55258	301
+	2	Palmas de Abajo	2271	19.59031	-96.43604	301
+	2	Encinas de Abajo	959	40.93493	-5.47037	282
+	2	Ferreras de Abajo	959	41.89651	-6.07904	280
+	2	Cochea Abajo	2483	8.50702	-82.36041	265
+	2	Las Guías Abajo	2479	8.19838	-80.75699	263
+	2	Mancera de Abajo	959	40.83974	-5.19933	251
+	2	Llano Abajo	2486	7.79387	-80.40763	250
+	2	Cilleruelo de Abajo	959	41.88405	-3.79723	247
+	2	Peleas de Abajo	959	41.3926	-5.68966	242
+	2	Arenzana de Abajo	961	42.38599	-2.7194	242
+	2	Bayubas de Abajo	959	41.52747	-2.89586	239
+	2	Cerezo de Abajo	959	41.21817	-3.59126	232
+	2	Piñel de Abajo	959	41.67459	-4.14655	230
+	2	Peralejos de Abajo	959	41.00469	-6.36238	229
+	2	Melgar de Abajo	959	42.24344	-5.14216	225
+	2	Viniegra de Abajo	961	42.15055	-2.8893	208
+	2	Tabera de Abajo	959	40.91021	-6.00227	206
+	2	Padilla de Abajo	959	42.40774	-4.17652	205
+	2	Canillas de Abajo	959	40.92266	-5.92905	205
+	2	Yélamos de Abajo	951	40.63092	-2.85803	196
+	2	Castroserna de Abajo	959	41.20835	-3.73387	175
+	2	Rublacedo de Abajo	959	42.55332	-3.50236	172
+	2	Carrascosa de Abajo	959	41.42338	-3.08955	162
+	2	Condemios de Abajo	951	41.21667	-3.1	160
+	2	Ciricito Abajo	2480	8.8204	-80.06866	100
+abajo unidad habitacional	2	San José de Abajo [Unidad Habitacional]	2271	18.91972	-96.96361	310
+abajukolo	1	Abejukolo	2387	7.86808	7.50907	100
+abak	0	Abak	2370	4.98236	7.78922	410
+abakaliki	0	Abakaliki	2388	6.32485	8.11368	513
+abakan	0	Abakan	2846	53.7154	91.42593	527
+	2	Ust’-Abakan	2846	53.83573	91.39047	417
+abakan shaary	1	Abakan	2846	53.7154	91.42593	527
+abakana	1	Abakan	2846	53.7154	91.42593	527
+abakanas	1	Abakan	2846	53.7154	91.42593	527
+abakanskoye	1	Abakan	2846	53.7154	91.42593	527
+abakumova	0	Abakumova	3587	48.00222	37.59721	388
+abakumovka	1	Zhansugurov	1714	45.39743	79.50345	100
+abakumovskaya	1	Zhansugurov	1714	45.39743	79.50345	100
+abakumovskoye	1	Zhansugurov	1714	45.39743	79.50345	100
+abal	1	‘Ubāl	3817	14.98808	43.54444	100
+abala	0	Abala	970	14.23333	37	440
+	0	Abala	2347	14.9369	3.4336	418
+	0	Abala	532	-3.36	15.47583	341
+	0	Abalá	2278	20.6478	-89.68065	328
+abalai	1	Abala	2347	14.9369	3.4336	418
+abalak	0	Abalak	2345	15.4509	6.2793	447
+	0	Abalak	2843	58.12861	68.59444	413
+abalakskoye	1	Abalak	2843	58.12861	68.59444	413
+abalcisqueta	0	Abaltzisketa	960	43.04744	-2.10532	100
+abali	0	Āb‘alī	1418	35.76322	51.96514	344
+aballo	1	Avallon	1025	47.49002	3.90832	394
+abalos	0	Ábalos	961	42.57154	-2.70956	250
+abaltzisketa	0	Abaltzisketa	960	43.04744	-2.10532	100
+aban	0	Aban	2838	56.67674	96.06506	399
+abana	0	Abana	3525	41.97858	34.011	360
+	1	Havana	684	23.13302	-82.38304	664
+abanades	0	Abánades	951	40.89261	-2.48526	206
+abancai	1	Abancay	2510	-13.63426	-72.8838	486
+abancaius	1	Abancay	2510	-13.63426	-72.8838	486
+abancana	1	Fındıklı	3528	41.269	41.14002	100
+abancay	0	Abancay	2510	-13.63426	-72.8838	486
+abandiano celayeta	1	Abadiño	960	43.1511	-2.60942	100
+abanero 1ra sekson venustiano karransa	1	Habanero 1ra. Sección (Venustiano Carranza)	2281	17.96778	-93.32806	322
+abang	0	Abang	1310	-8.3866	115.6013	100
+abangay	0	Abangay	2547	10.96667	122.65	335
+abanilja	1	Abanilla	950	38.20537	-1.04153	381
+abanilla	0	Abanilla	950	38.20537	-1.04153	381
+abankaj	1	Abancay	2510	-13.63426	-72.8838	486
+abankajus	1	Abancay	2510	-13.63426	-72.8838	486
+abankay	1	Abancay	2510	-13.63426	-72.8838	486
+abano	1	Abano Terme	1462	45.35753	11.78725	426
+abano terme	0	Abano Terme	1462	45.35753	11.78725	426
+abanto	0	Abanto	956	41.13751	-1.69818	221
+abaoji doume	1	Abadjin-Doumé	579	5.30962	-4.14669	327
+abapo	1	Abapó Viejo	347	-18.88562	-63.3829	339
+abapo viejo	0	Abapó Viejo	347	-18.88562	-63.3829	339
+abaqaiq	1	Abqaiq	2869	25.93402	49.6688	447
+abar	2	Bāgh-e Abar	1439	29.5372	56.7464	336
+abar qu	1	Abarkūh	1444	31.1289	53.2824	444
+abaran	0	Abarán	950	38.20551	-1.39907	412
+	1	Aparan	90	40.59297	44.35945	379
+abaran verin	1	Aparan	90	40.59297	44.35945	379
+abardeen	1	Aberdeen	3663	46.97537	-123.81572	421
+	1	Aberdeen	3626	39.50956	-76.16412	419
+abare	0	Abaré	369	-8.72028	-39.11389	431
+abarec	1	Abbaretz	1021	47.55254	-1.53301	321
+abarghoo	1	Abarkūh	1444	31.1289	53.2824	444
+abarku	1	Abarkūh	1444	31.1289	53.2824	444
+abarkuh	0	Abarkūh	1444	31.1289	53.2824	444
+abarne	1	Çermik	3459	38.13538	39.445	432
+abarquh	1	Abarkūh	1444	31.1289	53.2824	444
+abarrez	1	Abbaretz	1021	47.55254	-1.53301	321
+abarsaj	1	Abarsenj	1426	36.58174	54.91999	301
+abarsej	1	Abarsenj	1426	36.58174	54.91999	301
+abarsenj	0	Abarsenj	1426	36.58174	54.91999	301
+abarsij	1	Abarsenj	1426	36.58174	54.91999	301
+abas	1	Habas	1015	43.5717	-0.92975	317
+	1	Ales	1457	39.7683	8.8152	312
+abas abad	0	'Abās Ābād	1419	36.72769	51.10574	413
+abasa	1	Abaza	2846	52.65303	90.09454	426
+abasan	1	‘Abasān al Kabīrah	2668	31.31913	34.34005	426
+abasan al jadida	1	‘Abasān al Jadīdah	2668	31.34158	34.34592	378
+abasan al jadidah	0	‘Abasān al Jadīdah	2668	31.34158	34.34592	378
+abasan al kabera	1	‘Abasān al Kabīrah	2668	31.31913	34.34005	426
+abasan al kabir	1	‘Abasān al Kabīrah	2668	31.31913	34.34005	426
+abasan al kabirah	0	‘Abasān al Kabīrah	2668	31.31913	34.34005	426
+abasan alkabir	1	‘Abasān al Kabīrah	2668	31.31913	34.34005	426
+abasan as saghirah	1	‘Abasān al Jadīdah	2668	31.34158	34.34592	378
+abasan el kabir	1	‘Abasān al Kabīrah	2668	31.31913	34.34005	426
+abasan kabera	1	‘Abasān al Kabīrah	2668	31.31913	34.34005	426
+abasar	0	Abasár	1270	47.79705	20.00324	351
+abascha	1	Abasha	1050	42.20453	42.20357	362
+abasha	0	Abasha	1050	42.20453	42.20357	362
+abashiri	0	Abashiri	1551	44.02127	144.26971	455
+abasi	2	Ikot Abasi	2370	4.56851	7.55262	100
+abasiri	1	Abashiri	1551	44.02127	144.26971	455
+abasiri chhi	1	Abashiri	1551	44.02127	144.26971	455
+abasiris	1	Abashiri	1551	44.02127	144.26971	455
+abasolo	0	Abasolo	2286	20.45031	-101.53011	444
+	0	Abasolo	2267	24.05896	-98.37427	378
+	0	Abasolo	2274	16.8214	-92.21611	346
+	0	Abasolo	2276	25.94726	-100.39809	330
+	0	Abasolo	2292	25.31142	-104.6546	309
+	0	Abasolo	2285	27.18219	-101.42757	287
+	1	San Sebastián Abasolo	2275	16.99436	-96.58694	317
+abasolo del vale	1	Abasolo del Valle	2271	17.78306	-95.54556	357
+abasolo del valle	0	Abasolo del Valle	2271	17.78306	-95.54556	357
+abassabad	1	'Abās Ābād	1419	36.72769	51.10574	413
+abastecimento	2	Setor Complementar de Indústria e Abastecimento	383	-15.78218	-47.98819	456
+abastecimiento	2	Setor de Indústria e Abastecimiento	383	-15.80684	-47.95792	371
+abat	0	Abat	2370	4.61712	7.86639	100
+abata	0	Abata	579	5.3233	-3.91434	333
+	2	Santa Rosa Abata	2271	18.46155	-95.16767	306
+abate	1	Almirante Tamandaré do Sul	380	-28.11361	-52.91222	330
+	2	Sant'Antonio Abate	1461	40.72152	14.54021	428
+abatia	0	Abatiá	376	-23.30361	-50.3125	386
+abato	1	Escondido	3656	33.11921	-117.08642	518
+abatoulilie	0	Abatoulilié	570	5.99533	-5.60615	308
+abatskij	1	Abatskoye	2843	56.28765	70.45378	391
+abatskiy	1	Abatskoye	2843	56.28765	70.45378	391
+abatskoe	1	Abatskoye	2843	56.28765	70.45378	391
+abatskoye	0	Abatskoye	2843	56.28765	70.45378	391
+abaujdevecser	1	Encs	1271	48.33067	21.11169	384
+abaujsanta	1	Abaújszántó	1271	48.28333	21.2	350
+abaujsanto	1	Abaújszántó	1271	48.28333	21.2	350
+abaujszanto	0	Abaújszántó	1271	48.28333	21.2	350
+abawil	1	Al ‘Awābil	3806	13.83755	44.86431	100
+abay	0	Abay	1706	49.63539	72.86523	455
+	0	Abay	1717	41.34682	68.9504	438
+	1	Karaaul	1711	48.94509	79.25502	372
+	1	Abaí	2706	-26.03848	-55.94685	348
+abay bazar	1	Abay	1717	41.34682	68.9504	438
+abaya	1	Abaga	2552	7.9384	123.7724	366
+abaz	1	Abaza	2846	52.65303	90.09454	426
+abaza	0	Abaza	2846	52.65303	90.09454	426
+abazivka	0	Abazivka	3595	49.60461	34.34901	323
+abazovka	1	Abazivka	3595	49.60461	34.34901	323
+abb	1	Asaba	2368	6.19824	6.73187	487
+abba	0	Abba	525	5.33354	15.15199	430
+abba moti	1	Bambesi	975	9.75	34.73333	442
+abbach	1	Bad Abbach	747	48.93754	12.04494	410
+abbadesse	2	Grumolo delle Abbadesse	1462	45.51692	11.67198	335
+abbadia	1	Martinho Campos	378	-19.33167	-45.23694	415
+abbadia alpina	0	Abbadia Alpina	1467	44.88574	7.31486	330
+abbadia cerreto	0	Abbadia Cerreto	1466	45.31217	9.59416	238
+abbadia dos dourados	1	Abadia dos Dourados	378	-18.48556	-47.40306	380
+abbadia lariana	0	Abbadia Lariana	1466	45.89947	9.33518	342
+abbadia san salvadore	1	Abbadia San Salvatore	1470	42.8812	11.6722	380
+abbadia san salvatore	0	Abbadia San Salvatore	1470	42.8812	11.6722	380
+abbah qusur	1	Dahmani	3435	35.94388	8.82778	449
+abbar	0	Ābbar	1438	36.92627	48.95832	391
+abbare	1	Abbaretz	1021	47.55254	-1.53301	321
+abbares	1	Abbaretz	1021	47.55254	-1.53301	321
+abbaretiacum	1	Abbaretz	1021	47.55254	-1.53301	321
+abbaretz	0	Abbaretz	1021	47.55254	-1.53301	321
+abbas	1	Fort Abbas	2564	29.19344	72.85525	492
+	2	Bandar Abbas	1443	27.1865	56.2808	555
+	2	Gol ‘Abbās	1418	35.3647	51.6615	315
+abbasa	0	‘Abbāsā	1419	36.54596	51.99222	343
+abbasabad	0	‘Abbāsābād	1425	33.1152	47.35916	323
+	1	Ganja	227	40.68157	46.36134	552
+	1	'Abās Ābād	1419	36.72769	51.10574	413
+	1	‘Abbāsābād-e Sardār	1439	28.68295	59.07866	371
+abbasabad e amidi	1	‘Abbāsābād-e Farāmūshān	1427	35.05644	59.47025	347
+abbasabad e arab	0	‘Abbāsābād-e ‘Arab	1427	36.67282	57.48572	328
+abbasabad e faramishan	1	‘Abbāsābād-e Farāmūshān	1427	35.05644	59.47025	347
+abbasabad e faramushan	0	‘Abbāsābād-e Farāmūshān	1427	35.05644	59.47025	347
+abbasabad e sardar	0	‘Abbāsābād-e Sardār	1439	28.68295	59.07866	371
+abbasanta	0	Abbasanta	1457	40.12812	8.8176	344
+abbasapat	1	Ganja	227	40.68157	46.36134	552
+abbasi	2	Al ‘Abbāsī	1401	35.27517	43.59593	100
+abbasiya	1	Yehud Monosson	1333	32.0325	34.8884	441
+abbaspur	0	Abbaspur	1362	33.8174	73.97568	401
+abbateggio	0	Abbateggio	1471	42.22421	14.01001	231
+abbatia ladinorum	1	Badia	1468	46.60816	11.8963	296
+abbatis pons	1	Pont-l'Abbé	1022	47.8669	-4.22416	383
+abbatis villa	1	Abbeville	1016	50.10521	1.83547	442
+abbaye de koenigsbronn	1	Königsbronn	748	48.74317	10.11193	387
+abbaye de konigsbronn	1	Königsbronn	748	48.74317	10.11193	387
+abbazia	0	Abbazia	1466	45.748	9.84205	320
+	1	Opatija	1252	45.33658	14.30782	376
+	1	Abbazia Pisani	1462	45.6127	11.85429	308
+abbazia pisani	0	Abbazia Pisani	1462	45.6127	11.85429	308
+abbe	1	Abé	578	5.66047	-3.98753	353
+abbekerk	0	Abbekerk	2409	52.73167	5.01806	332
+abbenes	0	Abbenes	2409	52.235	4.59167	301
+abbes	2	Sidi Bel Abbes	842	35.18994	-0.63085	532
+	2	Béni Abbès	867	30.13306	-2.16611	406
+	2	Borj Mejen Bel Abbès	3432	34.7501	8.51976	381
+abbesbuettel	0	Abbesbüttel	754	52.35233	10.55649	308
+abbesbuttel	0	Abbesbüttel	754	52.35233	10.55649	308
+abbevil	1	Abbeville	1016	50.10521	1.83547	442
+abbevill	1	Abbeville	3625	29.97465	-92.13429	409
+	1	Abbeville	3617	31.57184	-85.25049	342
+abbeville	0	Abbeville	1016	50.10521	1.83547	442
+	0	Abbeville	3625	29.97465	-92.13429	409
+	0	Abbeville	3628	34.17817	-82.37901	372
+	0	Abbeville	3632	31.99212	-83.30682	345
+	0	Abbeville	3617	31.57184	-85.25049	342
+	1	Wytheville	3619	36.94845	-81.08481	391
+abbey	0	Abbey	1038	51.53971	0.07793	330
+	0	Abbey	151	-33.66364	115.25635	279
+	2	Waltham Abbey	1038	51.687	-0.00421	436
+abbey dore	0	Abbey Dore	1038	51.96667	-2.9	100
+abbey road	0	Abbey Road	1038	51.5349	-0.1782	382
+abbey wood	0	Abbey Wood	1038	51.48688	0.10747	425
+abbeydale	0	Abbeydale	468	51.0593	-113.92857	347
+abbeyfeale	0	Abbeyfeale	1328	52.38139	-9.3025	331
+abbeyleix	0	Abbeyleix	1329	52.91331	-7.34456	325
+abbi addi	1	Ābīy Ādī	970	13.56083	38.97389	453
+abbia	1	Abja-Paluoja	897	58.12528	25.34972	303
+abbiategrasso	0	Abbiategrasso	1466	45.39821	8.91678	452
+abbie	1	Abié	578	5.86647	-3.92574	380
+abbieville	1	Abbeville	3617	31.57184	-85.25049	342
+abbifil	1	Abbeyfeale	1328	52.38139	-9.3025	331
+abbilejks	1	Abbeyleix	1329	52.91331	-7.34456	325
+abbivill	1	Abbeville	3628	34.17817	-82.37901	372
+abborrberget	0	Abborrberget	2941	60.15	14.8	326
+abbot	2	Newton Abbot	1038	50.52858	-3.61186	456
+abbotabad	1	Abbottabad	2565	34.1463	73.21168	544
+abbotctaun	1	Abbottstown	3639	39.88649	-76.9847	301
+abbots ann	1	Abbotts Ann	1038	51.19016	-1.53234	333
+abbots bromley	0	Abbots Bromley	1038	52.81705	-1.87694	313
+abbots langley	0	Abbots Langley	1038	51.70573	-0.41757	402
+abbotsbury	0	Abbotsbury	155	-33.8701	150.86119	333
+abbotsdale	0	Abbotsdale	3842	-33.48694	18.67583	365
+abbotsford	0	Abbotsford	467	49.05798	-122.25257	515
+	0	Abbotsford	156	-37.8	145	361
+	0	Abbotsford	155	-33.84889	151.12801	343
+	0	Abbotsford	3647	44.94636	-90.31597	336
+abbotsford british columbia	1	Abbotsford	467	49.05798	-122.25257	515
+abbotskerswell	0	Abbotskerswell	1038	50.50816	-3.61342	311
+abbottabad	0	Abbottabad	2565	34.1463	73.21168	544
+abbotts ann	0	Abbotts Ann	1038	51.19016	-1.53234	333
+abbotts station	1	Zephyrhills	3621	28.23362	-82.18119	416
+abbottsfield	0	Abbottsfield	468	53.57273	-113.39195	295
+abbottstown	0	Abbottstown	3639	39.88649	-76.9847	301
+abbou	2	Jem’at Oulad ’Abbou	1902	33.1148	-7.9336	409
+abbtenau	1	Abtenau	144	47.56373	13.34599	310
+abbush	2	Kafr ‘Abbūsh	2669	32.22353	35.08504	316
+abc	1	Albacete	951	38.99424	-1.85643	524
+abcoude	0	Abcoude	2416	52.2725	4.96944	384
+abcoven	0	Abcoven	2412	51.5275	5.08333	313
+abd	1	Abadan	1417	30.3392	48.3043	536
+	2	Bi’r al ‘Abd	926	31.01887	33.0098	442
+abd ol momen	1	‘Abd ol Mow’men	1433	35.4318	48.34939	301
+abd ol mowmen	0	‘Abd ol Mow’men	1433	35.4318	48.34939	301
+abda	0	Abda	1287	47.69464	17.54489	348
+abdal	1	Piraziz	3514	40.95178	38.124	100	40.95° N 38.12° E
+abdal mahallesi	2	Pir Sultan Abdal Mahallesi	3461	39.93992	44.05516	337
+abdalagis	2	Valle de Abdalagís	947	36.93207	-4.68257	100
+abdali	1	Mazāri‘ al ‘Abdalī	1691	30.04219	47.72205	384
+abdaljar	1	Laçın	179	39.63742	46.54977	336
+abdalkuyusu	1	Yeşiltepe	3484	36.84424	34.89437	333
+abdalkuyusukoy	1	Yeşiltepe	3484	36.84424	34.89437	333
+abdallah	2	Moulay Abdallah	1902	33.19664	-8.58811	413
+	2	Sidi Abdallah	1897	32.53544	-7.83243	100
+abdallah ghiat	2	Sidi Abdallah Ghiat	1897	31.523	-7.833	100
+abdallah rhiat	2	Had Abdallah Rhiat	1897	31.51914	-7.83691	327
+abdallar	1	Acarlar	3477	37.82444	27.74667	409
+	1	Laçın	179	39.63742	46.54977	336
+abdalli	2	Al ‘Abdallī	1499	31.96501	35.90821	100
+abdan	0	Ābdān	1440	28.0799	51.76815	383
+abdanan	0	Ābdānān	1425	32.9926	47.4198	438
+abdel bagrou	1	Abdel Begrou	2100	15.4975	-6.95056	403
+abdel begrou	0	Abdel Begrou	2100	15.4975	-6.95056	403
+abdelli	2	Sidi Abdelli	822	35.06937	-1.13706	437
+abdenago c garcia	0	Abdenago C. García	2290	29.99215	-107.55247	333
+abdenago k garsija	1	Abdenago C. García	2290	29.99215	-107.55247	333
+abder rafi	1	Ābderafī	971	13.73333	36.45	439
+abdera	1	Adra	947	36.74831	-3.02076	439
+abderafi	0	Ābderafī	971	13.73333	36.45	439
+abderhaman	2	Menzel Abderhaman	3426	37.23737	9.86313	428
+abderraft	1	Ābderafī	971	13.73333	36.45	439
+abdi	0	Abdi	3287	12.8	21.3	396
+abdiacum	1	Füssen	747	47.57143	10.70171	419
+abdigoer	0	Abdigör	3451	39.53924	44.08032	278
+abdigor	0	Abdigör	3451	39.53924	44.08032	278
+abdij koenigsbronn	1	Königsbronn	748	48.74317	10.11193	387
+abdij konigsbronn	1	Königsbronn	748	48.74317	10.11193	387
+abdiogli	1	Abdioğlu	3453	36.90856	35.56888	315
+abdioglu	0	Abdioğlu	3453	36.90856	35.56888	315
+abdipasa	0	Abdipaşa	3522	41.51659	32.56116	342
+abdissenbosch	0	Abdissenbosch	2418	50.91667	6.03333	286
+abdogli	1	Abdioğlu	3453	36.90856	35.56888	315
+abdoglu	1	Abdioğlu	3453	36.90856	35.56888	315
+abdol fuman	1	‘Abd ol Mow’men	1433	35.4318	48.34939	301
+abdol khan	1	‘Abdol Khān-e Pā'īn	1417	31.87431	48.34156	349
+abdol khan alvan	1	‘Abdol Khān-e Pā'īn	1417	31.87431	48.34156	349
+abdol khan e pain	0	‘Abdol Khān-e Pā'īn	1417	31.87431	48.34156	349
+abdolabad	0	‘Abdolābād	1427	35.06807	58.79614	375
+abdollah	2	Kūt-e ‘Abdollāh	1417	31.23917	48.65639	475
+	2	Emāmzādeh ‘Abdollāh	1419	36.4061	52.30892	376
+abdollah khan e pain	1	‘Abdol Khān-e Pā'īn	1417	31.87431	48.34156	349
+abdollahabad	0	‘Abdollāhābād	1419	36.502	52.12746	314
+	1	‘Abdolābād	1427	35.06807	58.79614	375
+abdon batista	0	Abdon Batista	374	-27.61111	-51.0225	342
+abdon calderon	0	Abdón Calderón	884	-1.02979	-80.34285	100
+abdoon	1	Ābdān	1440	28.0799	51.76815	383
+abdoulino	1	Abdulino	2827	53.68581	53.65547	433
+abdowlabad	1	‘Abdolābād	1427	35.06807	58.79614	375
+abdu rahiman nagar	0	Abdu Rahiman Nagar	1379	11.06983	75.93879	462
+abdul ghani	2	Chak Abdul Ghani	1376	25.85595	85.73668	341
+abdul khel	0	Abdul Khel	2565	32.39967	70.91311	408
+abdul momin	1	‘Abd ol Mow’men	1433	35.4318	48.34939	301
+abdulimam	1	Gyundyukoru	3465	37.14207	40.50149	318
+abdulina	1	Abdulino	2827	53.68581	53.65547	433
+abdulinas	1	Abdulino	2827	53.68581	53.65547	433
+abdulino	0	Abdulino	2827	53.68581	53.65547	433
+abdulla	1	Abdulino	2827	53.68581	53.65547	433
+abdullah	2	Qila Abdullah	2568	30.72803	66.66117	100
+abdullah city	2	King Abdullah City	2871	22.44633	39.12455	400
+abdullahabad	1	‘Abdolābād	1427	35.06807	58.79614	375
+abdullahpur	1	Yamuna Nagar	1372	30.12796	77.28371	534
+abdullapur	1	Yamuna Nagar	1372	30.12796	77.28371	534
+abdulvehap kuefrevi	0	Abdulvehap Küfrevi	3451	39.23492	42.8925	290
+abdulvehap kufrevi	0	Abdulvehap Küfrevi	3451	39.23492	42.8925	290
+abdun	1	Ābdān	1440	28.0799	51.76815	383
+abdurahmoni jomi	0	Abdurahmoni Jomí	3391	37.94636	68.80878	400
+abduraҳmoni ҷomi	1	Abdurahmoni Jomí	3391	37.94636	68.80878	400
+abduuch	1	Cabudwaaq	3227	6.24585	46.2247	508
+abduuk	1	Cabudwaaq	3227	6.24585	46.2247	508
+abduwak	1	Cabudwaaq	3227	6.24585	46.2247	508
+abe	0	Abé	578	5.66047	-3.98753	353
+	1	Allentown	3639	40.60843	-75.49018	508
+	1	Katimasso	573	7.34226	-3.57435	340
+abe kamari	1	Āb-e Kamarī	40	35.08796	63.0678	100
+abe katemenso	1	Katimasso	573	7.34226	-3.57435	340
+abeanou	0	Abéanou	573	6.97326	-4.2328	371
+abeche	0	Abéché	3287	13.82916	20.8324	515
+abecher	1	Abéché	3287	13.82916	20.8324	515
+abedeni	0	Abédéni	573	7.68353	-4.06475	324
+abegondo	0	Abegondo	962	43.21667	-8.28333	374
+abehara	1	Abejar	959	41.80755	-2.78407	262
+abeibara	0	Abeïbara	2097	19.11667	1.75	100
+abeidh	1	Aboyne	1039	57.07546	-2.78023	342
+abeilhan	0	Abeilhan	1027	43.4499	3.29488	308
+abeiro	1	Aveiro	2685	40.64575	-8.64643	491
+abej	1	Abyei	2926	9.59525	28.43493	430
+abejales	0	Abejales	3721	7.6233	-71.51031	100
+abejan	1	Abeilhan	1027	43.4499	3.29488	308
+abejar	0	Abejar	959	41.80755	-2.78407	262
+abejfeale	1	Abbeyfeale	1328	52.38139	-9.3025	331
+abejonal	2	Arroyo Hondo Abejonal	2281	17.97727	-93.41037	322
+abejones	0	Abejones	2275	17.43694	-96.60907	301
+abejorral	0	Abejorral	644	5.78928	-75.42725	425
+abejukolo	0	Abejukolo	2387	7.86808	7.50907	100
+abekhar	1	Abejar	959	41.80755	-2.78407	262
+abekhones	1	Abejones	2275	17.43694	-96.60907	301
+abel figueiredo	0	Abel Figueiredo	363	-4.95361	-48.39333	379
+abela	1	Ávila	959	40.65724	-4.69951	476
+abelar do luz	1	Ouro	374	-27.34139	-51.61806	385
+abelard	1	Saint-Gildas-de-Rhuys	1022	47.50052	-2.8389	319
+abelardo l rodriges	1	Abelardo L. Rodríguez	2277	18.7375	-98.98528	329
+	1	Abelardo L. Rodríguez	2284	18.72738	-90.90456	306
+abelardo l rodriguez	0	Abelardo L. Rodríguez	2277	18.7375	-98.98528	329
+	0	Abelardo L. Rodríguez	2284	18.72738	-90.90456	306
+abelardo luz	0	Abelardo Luz	374	-26.56472	-52.32833	424
+abelhan	1	Abeilhan	1027	43.4499	3.29488	308
+abella de la conca	0	Abella de la Conca	964	42.16163	1.09228	230
+abellinum	1	Avellino	1461	40.91494	14.79103	468
+abelu	0	Ābelū	1419	36.64248	53.3191	315
+abenberg	0	Abenberg	747	49.24282	10.96401	374
+abenberq	1	Abenberg	747	49.24282	10.96401	374
+abengibre	0	Abengibre	951	39.21667	-1.53333	300
+abengoua	1	Abongoua	578	6.24709	-3.54335	404
+abengourou	0	Abengourou	568	6.72972	-3.49639	512
+abenguru	1	Abengourou	568	6.72972	-3.49639	512
+abenojar	0	Abenójar	951	38.88032	-4.35702	323
+abenra	1	Aabenraa	768	55.04434	9.41741	422
+abensberg	0	Abensberg	747	48.81684	11.8498	410
+abensberq	1	Abensberg	747	48.81684	11.8498	410
+abensperg	1	Abensberg	747	48.81684	11.8498	410
+abeokuta	0	Abeokuta	2377	7.15571	3.34509	587
+abepura	0	Abepura	1301	-2.5964	140.6324	479
+aber	0	Aber	1037	53.23333	-4.01667	100
+aber carn	1	Abercarn	1037	51.64733	-3.13476	401
+aberaeron	0	Aberaeron	1037	52.24247	-4.25871	316
+aberajron	1	Aberaeron	1037	52.24247	-4.25871	316
+aberaron	1	Aberaeron	1037	52.24247	-4.25871	316
+aberastain	1	Villa Aberastain	122	-31.65805	-68.57953	100
+aberayron	1	Aberaeron	1037	52.24247	-4.25871	316
+abercanaid	0	Abercanaid	1037	51.72361	-3.36611	371
+abercarn	0	Abercarn	1037	51.64733	-3.13476	401
+aberchirder	0	Aberchirder	1039	57.56012	-2.62856	310
+aberconway	1	Conwy	1037	53.28077	-3.83039	359
+abercorn	1	Mbala	3852	-8.84024	31.36587	463
+abercrombie	0	Abercrombie	155	-33.38867	149.5458	274
+abercynon	0	Abercynon	1037	51.64548	-3.32727	378
+aberdar	1	Aberdare	1037	51.71438	-3.44918	449
+aberdare	0	Aberdare	1037	51.71438	-3.44918	449
+	0	Aberdare	155	-32.84112	151.38168	309
+aberdare aberdar	1	Aberdare	1037	51.71438	-3.44918	449
+aberdaugleddau	1	Milford Haven	1037	51.71278	-5.0341	413
+aberdeen	0	Aberdeen	1039	57.14369	-2.09814	530
+	0	Aberdeen	1201	22.24802	114.15289	520
+	0	Aberdeen	3646	45.4647	-98.48648	445
+	0	Aberdeen	3663	46.97537	-123.81572	421
+	0	Aberdeen	3626	39.50956	-76.16412	419
+	0	Aberdeen	3848	-32.47588	24.06525	393
+	0	Aberdeen	3636	35.13155	-79.42948	387
+	0	Aberdeen	467	50.65	-120.36667	380
+	0	Aberdeen	3635	33.82511	-88.54366	373
+	0	Aberdeen	3642	42.34454	-71.1495	355
+	0	Aberdeen	3621	26.55063	-80.14866	343
+	0	Aberdeen	155	-32.16588	150.89003	331
+	0	Aberdeen	3661	42.94408	-112.83833	329
+	0	Aberdeen	3622	41.43893	-87.11142	328
+	0	Aberdeen	3627	38.65563	-83.76103	321
+aberdeen british columbia	1	Aberdeen	467	50.65	-120.36667	380
+aberdeen centre	0	Aberdeen Centre	1201	22.24842	114.15406	392
+aberdeen harbour	1	Aberdeen	1201	22.24802	114.15289	520
+aberdeen proving ground	0	Aberdeen Proving Ground	3626	39.46686	-76.13066	332
+aberdeen proving ground cdp	1	Aberdeen Proving Ground	3626	39.46686	-76.13066	332
+aberdeen proving grounds	1	Aberdeen Proving Ground	3626	39.46686	-76.13066	332
+aberdehr	1	Aberdare	1037	51.71438	-3.44918	449
+aberder	1	Aberdare	1037	51.71438	-3.44918	449
+aberderas	1	Aberdare	1037	51.71438	-3.44918	449
+aberdin	1	Aberdeen	1039	57.14369	-2.09814	530
+	1	Aberdeen	1201	22.24802	114.15289	520
+	1	Aberdeen	3646	45.4647	-98.48648	445
+	1	Aberdeen	3663	46.97537	-123.81572	421
+	1	Aberdeen	3626	39.50956	-76.16412	419
+	1	Aberdeen	3636	35.13155	-79.42948	387
+	1	Aberdeen	3635	33.82511	-88.54366	373
+	1	Aberdeen	3642	42.34454	-71.1495	355
+	1	Aberdeen	3621	26.55063	-80.14866	343
+	1	Aberdeen	155	-32.16588	150.89003	331
+	1	Aberdeen	3661	42.94408	-112.83833	329
+	1	Aberdeen	3622	41.43893	-87.11142	328
+	1	Aberdeen	3627	38.65563	-83.76103	321
+aberdin pruv gaund	1	Aberdeen Proving Ground	3626	39.46686	-76.13066	332
+aberdina	1	Aberdeen	1039	57.14369	-2.09814	530
+	1	Aberdeen	3663	46.97537	-123.81572	421
+aberdino	1	Aberdeen	1039	57.14369	-2.09814	530
+aberdins	1	Aberdeen	1039	57.14369	-2.09814	530
+aberdinskij ispytatelnyj poligon	1	Aberdeen Proving Ground	3626	39.46686	-76.13066	332
+aberdinskij poligon	1	Aberdeen Proving Ground	3626	39.46686	-76.13066	332
+aberdinskij viprobuvalnij poligon	1	Aberdeen Proving Ground	3626	39.46686	-76.13066	332
+aberdon	1	Aberdeen	1039	57.14369	-2.09814	530
+aberdonia	1	Aberdeen	1039	57.14369	-2.09814	530
+aberdour	0	Aberdour	1039	56.05417	-3.30058	322
+aberdynas	1	Aberdeen	1039	57.14369	-2.09814	530
+	1	Aberdeen	3663	46.97537	-123.81572	421
+aberdzin	1	Aberdeen	1039	57.14369	-2.09814	530
+	1	Aberdeen	3663	46.97537	-123.81572	421
+	1	Aberdeen	3626	39.50956	-76.16412	419
+aberearne	1	Abercarn	1037	51.64733	-3.13476	401
+aberfal	1	Falmouth	1038	50.15441	-5.07113	451
+aberfala	1	Falmouth	1038	50.15441	-5.07113	451
+aberfam	1	Aberfan	1037	51.68892	-3.34178	355
+aberfan	0	Aberfan	1037	51.68892	-3.34178	355
+aberfeldie	0	Aberfeldie	156	-37.75959	144.8974	329
+aberfeldy	0	Aberfeldy	1039	56.62196	-3.86693	329
+aberford	0	Aberford	1038	53.82604	-1.34231	318
+aberfoyle park	0	Aberfoyle Park	152	-35.0768	138.59163	373
+abergavenis	1	Abergavenny	1037	51.82098	-3.01743	414
+abergavenni	1	Abergavenny	1037	51.82098	-3.01743	414
+abergavenny	0	Abergavenny	1037	51.82098	-3.01743	414
+abergejvenni	1	Abergavenny	1037	51.82098	-3.01743	414
+abergele	0	Abergele	1037	53.28436	-3.5822	405
+abergil	1	Abergele	1037	53.28436	-3.5822	405
+aberglasslyn	0	Aberglasslyn	155	-32.7	151.53333	343
+abergwaun	1	Fishguard	1037	51.99376	-4.97631	354
+aberhonddu	1	Brecon	1037	51.94612	-3.38887	392
+aberistuit	1	Aberystwyth	1037	52.41548	-4.08292	427
+aberistvit	1	Aberystwyth	1037	52.41548	-4.08292	427
+aberistvitas	1	Aberystwyth	1037	52.41548	-4.08292	427
+aberkarn	1	Abercarn	1037	51.64733	-3.13476	401
+aberkarnas	1	Abercarn	1037	51.64733	-3.13476	401
+aberkenfig	0	Aberkenfig	1037	51.54	-3.59556	400
+aberkorn	1	Mbala	3852	-8.84024	31.36587	463
+	1	Abercarn	1037	51.64733	-3.13476	401
+aberkunon	1	Abercynon	1037	51.64548	-3.32727	378
+aberlady	0	Aberlady	1039	56.00884	-2.85851	308
+aberlour	1	Charlestown of Aberlour	1039	57.47076	-3.22509	301
+abermain	0	Abermain	155	-32.8074	151.4275	306
+abermaw	1	Barmouth	1037	52.72377	-4.05748	340
+abernant	0	Abernant	1037	51.88139	-4.41556	100
+abernathy	0	Abernathy	3618	33.8323	-101.84295	344
+abernati	1	Abernathy	3618	33.8323	-101.84295	344
+abernatkhj	1	Abernathy	3618	33.8323	-101.84295	344
+abernethy	0	Abernethy	1039	56.33247	-3.31226	317
+aberneti	1	Abernathy	3618	33.8323	-101.84295	344
+aberoynon	1	Abercynon	1037	51.64548	-3.32727	378
+aberpennar	1	Mountain Ash	1037	51.68361	-3.38008	405
+aberplymm	1	Plymouth	1038	50.37153	-4.14305	542
+aberplymm nowydh	1	New Plymouth	2466	-39.06667	174.08333	495
+aberporth	0	Aberporth	1037	52.13248	-4.54173	322
+abersa	1	Aversa	1370	14.73333	74.3	363
+abertawe	1	Swansea	1037	51.62079	-3.94323	548

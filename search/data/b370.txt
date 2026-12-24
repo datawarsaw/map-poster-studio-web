@@ -1,0 +1,1371 @@
+#9b12d0181f73
+tuin lejks	1	Twin Lakes	3656	36.96745	-121.99802	369
+	1	Twin Lakes	3621	26.18092	-80.16005	332
+	1	Twin Lakes	3619	38.24927	-78.44378	322
+	1	Twin Lakes	3657	35.70919	-108.77481	303
+tuin rivers	1	Twin Rivers	3637	40.264	-74.49126	387
+tuin siti	1	Twin City	3632	32.58294	-82.15512	323
+tuindorp	0	Tuindorp	2408	51.93032	4.3784	272
+tuindorp heyplaat	1	Heijplaat	2408	51.89333	4.42083	314
+tuine	1	Thuine	754	52.49825	7.48982	329
+tuineje	0	Tuineje	952	28.32372	-14.04722	413
+tuinis	1	Tunis	3431	36.81897	10.16579	614
+tuinsberg	1	Twinsburg	3627	41.31256	-81.44011	428
+tuir	1	Thuir	1027	42.6322	2.75577	390
+tuira	0	Tuira	981	65.02607	25.47064	359
+tuisarkan	1	Tūyserkān	1433	34.551	48.44353	470
+tuison	1	Tucson	3655	32.22174	-110.92648	573
+tuitjenhorn	0	Tuitjenhorn	2409	52.7375	4.75	359
+tuito	2	El Tuito	2288	20.31957	-105.32423	351
+tuiuti	0	Tuiuti	373	-22.81639	-46.69361	383
+tuj khoa	1	Tuy Hòa	3762	13.09546	109.32094	519
+tujanga	1	Tujunga	3656	34.25223	-118.28841	412
+tujen kuang	1	Tuyên Quang	3741	21.82356	105.21424	502
+tujereng	1	Tujering	1098	13.31889	-16.78548	395
+tujering	0	Tujering	1098	13.31889	-16.78548	395
+tujiabu	1	Tubu	635	29.04532	115.81267	100
+tujin	1	Tuin	2023	41.61944	21.04528	313
+tujmazi	1	Tuymazy	2800	54.60638	53.71179	484
+tujmazy	1	Tuymazy	2800	54.60638	53.71179	484
+tujna	1	Tuin	2023	41.61944	21.04528	313
+tujne	1	Thuine	754	52.49825	7.48982	329
+tujong	1	Nong Chik	3364	6.84356	101.17803	406
+tujunga	0	Tujunga	3656	34.25223	-118.28841	412
+tujurei	1	Tujering	1098	13.31889	-16.78548	395
+tuk	0	Tuk	2407	52.79667	6.09444	321
+	1	Turbat	2568	26.00122	63.04849	488
+	2	Tai Mei Tuk	1213	22.47447	114.23458	424
+tuk laak	1	Tœ̆k L’ák	1613	11.56717	104.90472	367
+tuk meas khang kaeut	0	Tuk Meas Khang Kaeut	1629	10.66505	104.60902	363
+tuka	0	Tuka	2554	6.51862	124.58736	360
+tukakgomo	0	Tukakgomo	3845	-24.74334	30.10764	383
+tukamo	1	Tukums	1843	56.96764	23.15554	421
+tukan	0	Tukan	624	29.37532	107.68434	391
+	0	Tukan	2800	53.8409	57.4552	326
+tukanu	1	Tucano	369	-10.95817	-38.79084	469
+tukapel	1	Tucapel	584	-37.29079	-71.94929	413
+tukat	1	Tokat	3499	40.31389	36.55444	511
+tukawal	1	Batutitik	2554	6.22333	125.25194	354
+tukh	0	Ţūkh	914	30.35487	31.20105	472
+tukh al malaq	1	Ţūkh	914	30.35487	31.20105	472
+tukh el malaq	1	Ţūkh	914	30.35487	31.20105	472
+tukhechapi	1	Tehachapi	3656	35.13219	-118.44897	411
+tukhel	1	Tuhelj	1242	46.07694	15.74722	231
+tukhenbakh	1	Tuchenbach	747	49.52794	10.85973	308
+tukhlia	0	Tukhlia	3590	48.91634	23.47386	326
+tukhlja	1	Tukhlia	3590	48.91634	23.47386	326
+tukhlya	1	Tukhlia	3590	48.91634	23.47386	326
+tukhmir pur	0	Tukhmir Pur	1393	28.71934	77.26006	375
+tukhola	1	Tuchola	2583	53.58792	17.85905	414
+tukholja	1	Tuchola	2583	53.58792	17.85905	414
+tukholma	1	Stockholm	2944	59.32938	18.06871	648
+tukholman vanha kaupunki	1	Gamla Stan	2944	59.32627	18.07251	318
+tukholman vanhakaupunki	1	Gamla Stan	2944	59.32627	18.07251	318
+tukhov	1	Tuchów	2574	49.89485	21.05407	383
+tukhuv	1	Tuchów	2574	49.89485	21.05407	383
+tukiafow	1	Tubu	635	29.04532	115.81267	100
+tukichang	1	Yuxi	616	28.889	107.594	100
+tukkum	1	Tukums	1843	56.96764	23.15554	421
+tukkurt	1	Touggourt	821	33.11083	6.07	516
+tuklaty	0	Tuklaty	731	50.08478	14.7695	304
+tukrah	0	Tūkrah	1874	32.53414	20.57911	410
+tuksar	1	Tukzār	19	35.94831	66.42132	408
+tuksburjo	1	Tewkesbury	1038	51.99244	-2.1601	431
+tukskakuesko	1	Tuxcacuesco	2288	19.69848	-103.98429	319
+tukskueka	1	Tuxcueca	2288	20.15362	-103.18557	312
+tuksonas	1	Tucson	3655	32.22174	-110.92648	573
+tukspangilo	1	Tuxpanguillo	2271	18.7819	-97.01249	356
+tukstilja	1	Tuxtilla	2271	18.23888	-95.89456	333
+tukstla gutijerez	1	Tuxtla	2274	16.75357	-93.11578	578
+tukta	1	Tucta	2281	18.19374	-92.99514	331
+tuktuk sonak	0	Tuktuk Sonak	1289	2.6689	98.8576	370
+tukuba chhi	1	Tsukuba	1521	36.08333	140.11667	538
+tukubamirai chhi	1	Tsukubamirai	1521	35.98411	140.00929	470
+tukuila	1	Tukwila	3663	47.47399	-122.26096	430
+tukula	1	Tököl	1276	47.32178	18.96249	405
+tukulja	1	Tököl	1276	47.32178	18.96249	405
+tukum	1	Tukums	1843	56.96764	23.15554	421
+tukuman	1	San Miguel de Tucumán	125	-26.81601	-65.21051	574
+tukumanas	1	San Miguel de Tucumán	125	-26.81601	-65.21051	574
+tukumas	1	Tukums	1843	56.96764	23.15554	421
+tukumes	1	Tukums	1843	56.96764	23.15554	421
+tukumi	1	Tsukumiura	1530	33.07539	131.86907	434
+tukumkehri	1	Tucumcari	3657	35.17191	-103.72686	370
+tukumkeri	1	Tucumcari	3657	35.17191	-103.72686	370
+tukums	0	Tukums	1843	56.96764	23.15554	421
+tukuntuma	1	Toukountouna	322	10.50279	1.37437	421
+tukupita	1	Tucupita	3724	9.06263	-62.05208	500
+tukuran	1	Tucuran	2551	7.8524	123.5743	412
+tukurvi	1	Tucuruí	363	-3.76585	-49.67923	506
+tukuyu	0	Tukuyu	3562	-9.25	33.65	470
+tukuምsi	1	Tukums	1843	56.96764	23.15554	421
+tukuፒta	1	Tucupita	3724	9.06263	-62.05208	500
+tukwila	0	Tukwila	3663	47.47399	-122.26096	430
+tukzar	0	Tukzār	19	35.94831	66.42132	408
+tul	1	Tula	2806	54.19609	37.61822	568
+	1	Tulsa	3638	36.15398	-95.99277	562
+	1	Toul	1018	48.68075	5.89115	425
+	1	Ţabl	1443	26.757	55.7256	361
+	1	Tool	3618	32.26792	-96.17025	336
+tul kerem	1	Ţūlkarm	2669	32.31156	35.0269	465
+tula	0	Tula	2806	54.19609	37.61822	568
+	0	Ţūlā	1443	26.9789	56.2112	377
+	0	Tula	1457	40.73246	8.98392	318
+	0	Tula	2271	18.58689	-95.37671	314
+	0	Tula	2272	18.53857	-97.90935	303
+	1	Tula de Allende	2273	20.05561	-99.34398	446
+	1	Tulle	1015	45.26582	1.77233	423
+	1	Ciudad Tula	2267	22.99679	-99.71187	400
+	1	Toulaké	569	4.53118	-7.21994	319
+	2	Garba Tula	1596	0.53392	38.51878	424
+	2	Unión de Tula	2288	19.95646	-104.26805	396
+	2	Atotonilco de Tula	2273	20.00731	-99.22012	391
+	2	Verkh-Tula	2842	54.8839	82.7762	375
+	2	Quebrada Tula	2489	8.83988	-81.9974	247
+tula de alende	1	Tula de Allende	2273	20.05561	-99.34398	446
+tula de allende	0	Tula de Allende	2273	20.05561	-99.34398	446
+tula i russland	1	Tula	2806	54.19609	37.61822	568
+tulach mhor	1	Tullamore	1329	53.27389	-7.48889	419
+tulae	1	Tula	2806	54.19609	37.61822	568
+tulaghi	1	Tulagi	2880	-9.10306	160.15056	325
+tulagi	0	Tulagi	2880	-9.10306	160.15056	325
+tulaigh alainn	1	Tullyallen	1329	53.73611	-6.42278	319
+tulak	0	Tūlak	30	33.97509	63.72868	100
+tulakhoma	1	Tullahoma	3629	35.36202	-86.20943	428
+tulalip	0	Tulalip	3663	48.06843	-122.29181	397
+tulalip bay	0	Tulalip Bay	3663	48.03732	-122.31014	321
+tulalip behj	1	Tulalip Bay	3663	48.03732	-122.31014	321
+tulam	1	Marjaghal	1421	37.27975	49.37267	383
+tulam shahr	1	Marjaghal	1421	37.27975	49.37267	383
+tulamba town	1	Talamba	2564	30.52693	72.24079	445
+tulamor	1	Tullamore	1329	53.27389	-7.48889	419
+tulancingo	0	Tulancingo	2273	20.08055	-98.36831	501
+tulancingo de bravo	1	Tulancingo	2273	20.08055	-98.36831	501
+tulancinguense	2	Fraccionamiento del Magisterio Tulancinguense	2273	20.07639	-98.39972	312
+tulangan	1	Tulangan Utara	1291	-7.4737	112.6505	481
+tulangan utara	0	Tulangan Utara	1291	-7.4737	112.6505	481
+tulansingo	1	Tulancingo	2273	20.08055	-98.36831	501
+tulantengo	1	Santa María Tulantongo	2269	19.5322	-98.87837	419
+tulantepec	2	Santiago Tulantepec	2273	20.03636	-98.35653	421
+tulantonga	1	Santiago Tilantongo	2275	17.28379	-97.3396	268
+tulantongo	1	Santa María Tulantongo	2269	19.5322	-98.87837	419
+tulapa	1	Tulapam	2271	18.31434	-95.22619	335
+tulapam	0	Tulapam	2271	18.31434	-95.22619	335
+tulapan	1	Tulapam	2271	18.31434	-95.22619	335
+tular	1	Tulare	3656	36.20773	-119.34734	479
+	2	El Tular	2281	18.15038	-93.33517	336
+	2	El Tular	1235	13.46639	-87.51528	329
+	2	Transito Tular	2281	18.33849	-93.40283	318
+tulare	0	Tulare	3656	36.20773	-119.34734	479
+tularosa	0	Tularosa	3657	33.07397	-106.0186	346
+tulash	1	Ţowlash	1431	37.54826	48.54361	325
+tulau	0	Tülau	754	52.57578	10.87818	318
+tulay	0	Tulay	2557	14.26969	120.76925	352
+	1	Tutay	2550	10.2463	123.5805	389
+tulay na lupa	0	Tulay na Lupa	2559	14.0934	122.7862	376
+tulbagh	0	Tulbagh	3842	-33.28596	19.14116	403
+tulbing	0	Tulbing	143	48.29336	16.12226	304
+tulburen	1	Krutenky	3609	48.37264	26.5479	303
+tulbureni	1	Krutenky	3609	48.37264	26.5479	303
+tulca	0	Tulca	2765	46.78333	21.78333	346
+	1	Tulcea	2750	45.1787	28.80501	482
+tulcan	0	Tulcán	883	0.8124	-77.71709	494
+tulcea	0	Tulcea	2750	45.1787	28.80501	482
+tulcha	1	Tulcea	2750	45.1787	28.80501	482
+tulchan	1	Tulcán	883	0.8124	-77.71709	494
+tulchin	1	Tulchyn	3592	48.67397	28.86848	418
+tulchyn	0	Tulchyn	3592	48.67397	28.86848	418
+tulcingo	0	Tulcingo	2272	18.83738	-98.59564	308
+	1	Tulcingo de Valle	2272	18.0437	-98.44074	372
+tulcingo de valle	0	Tulcingo de Valle	2272	18.0437	-98.44074	372
+tulcingo del valle	1	Tulcingo de Valle	2272	18.0437	-98.44074	372
+tulcsa	1	Tulcea	2750	45.1787	28.80501	482
+tulcsin	1	Tulchyn	3592	48.67397	28.86848	418
+tulcza	1	Tulcea	2750	45.1787	28.80501	482
+tulczyn	1	Tulchyn	3592	48.67397	28.86848	418
+tule	0	Tulé	577	7.93472	-6.13083	339
+	1	Santa María del Tule	2275	17.0468	-96.63629	388
+	2	El Tule	2288	20.02774	-105.24385	318
+	2	El Tule	2289	22.64016	-102.03818	314
+	2	Santa Clara del Tule	2294	19.82389	-100.82694	313
+	2	El Tule	2298	22.08438	-102.091	308
+	2	El Tule	2290	27.05356	-106.26598	291
+tulear	1	Toliara	1978	-23.35	43.66667	525
+tulebras	0	Tulebras	958	41.97695	-1.67618	206
+tuleburg	1	Stockton	3656	37.9577	-121.29078	549
+tuleh	1	Tūreh	1434	34.04468	49.28836	336
+tulehu	0	Tulehu	1298	-3.58803	128.32728	100
+tulejri	1	Tulare	3656	36.20773	-119.34734	479
+tuleri	1	Tulare	3656	36.20773	-119.34734	479
+tules	2	Barrio los Tules	2269	19.42917	-100.07472	316
+tuleta	1	Tulette	1020	44.28656	4.93122	326
+tulette	0	Tulette	1020	44.28656	4.93122	326
+tulfes	0	Tulfes	149	47.25806	11.53333	324
+tulghes	0	Tulgheş	2748	46.95	25.76667	355
+tulhas	1	Nova Fátima	376	-23.43222	-50.56389	386
+tuli	0	Tuli	1364	26.66426	94.64207	390
+	0	Tuli	2556	7.23333	125.41667	356
+tulia	0	Tulia	3618	34.53589	-101.75852	368
+tuliapa	1	Nuevo Celilac	1231	14.98333	-88.33333	391
+tuliara	1	Toliara	1978	-23.35	43.66667	525
+tulija	1	Tulia	3618	34.53589	-101.75852	368
+	2	San Jerónimo Tulijá	2274	17.22361	-91.78972	327
+tulik	1	Tupik	2850	54.42804	119.94198	300
+tulillo de abajo	0	Tulillo de Abajo	2286	21.08649	-100.48359	305
+tulillos de abajo	1	Tulillo de Abajo	2286	21.08649	-100.48359	305
+tulilo de abakho	1	Tulillo de Abajo	2286	21.08649	-100.48359	305
+tuliman	0	Tulimán	2270	18.02957	-99.2557	355
+tulimanca	0	Tulimanca	2272	18.46944	-97.14	308
+tulimanka	1	Tulimanca	2272	18.46944	-97.14	308
+tulin	1	El Tulín	2271	18.24648	-94.95399	312
+tulinge	1	Tullinge	2944	59.2	17.9	420
+tulinovo	1	Anna	2780	51.49007	40.42236	428
+tulinskoye	1	Tulyushka	2844	54.45851	101.17054	330
+tulipanes	0	Tulipanes	2273	20.06028	-98.76722	336
+tulis	1	Toul	1018	48.68075	5.89115	425
+tulishkuv	1	Tuliszków	2584	52.07658	18.29549	353
+tulisskowo	1	Tuliszków	2584	52.07658	18.29549	353
+tuliszkow	0	Tuliszków	2584	52.07658	18.29549	353
+tulitschew	1	Tupychiv	3607	51.77001	31.43271	333
+tulixtlahuaca	2	San Pedro Tulixtlahuaca	2275	16.53972	-98.03472	324
+tuljalen	1	Tullyallen	1329	53.73611	-6.42278	319
+tuljapur	0	Tuljāpur	1369	18.00804	76.07011	455
+tuljushka	1	Tulyushka	2844	54.45851	101.17054	330
+tuljusjka	1	Tulyushka	2844	54.45851	101.17054	330
+tulkan	1	Tulcán	883	0.8124	-77.71709	494
+tulkanas	1	Tulcán	883	0.8124	-77.71709	494
+tulkarem	1	Ţūlkarm	2669	32.31156	35.0269	465
+tulkarim	1	Ţūlkarm	2669	32.31156	35.0269	465
+tulkarm	0	Ţūlkarm	2669	32.31156	35.0269	465
+tulkarmas	1	Ţūlkarm	2669	32.31156	35.0269	465
+tulkibas	1	Tyul’kubas	1717	42.48578	70.29601	403
+tulkˌon	1	Tulcán	883	0.8124	-77.71709	494
+tulladega	1	Talladega	3617	33.43594	-86.1058	420
+tullahoma	0	Tullahoma	3629	35.36202	-86.20943	428
+	1	Grenada	3635	33.769	-89.80842	411
+tullamarine	0	Tullamarine	156	-37.70128	144.881	353
+tullamore	0	Tullamore	1329	53.27389	-7.48889	419
+tulle	0	Tulle	1015	45.26582	1.77233	423
+	2	Sainte-Tulle	1026	43.78619	5.76513	353
+tulle les durance	1	Sainte-Tulle	1026	43.78619	5.76513	353
+tullear	1	Toliara	1978	-23.35	43.66667	525
+tulli	0	Tulli	984	61.49704	23.7798	280
+tullibody	0	Tullibody	1039	56.13364	-3.83835	394
+tullinge	0	Tullinge	2944	59.2	17.9	420
+tullingen	0	Tüllingen	748	47.60211	7.64425	316
+tullins	0	Tullins	1020	45.30239	5.49077	389
+tullipurmbu	1	Taliparamba	1379	12.04161	75.35927	486
+tullisaari	0	Tullisaari	989	60.17989	25.03552	286
+tulln	0	Tulln	143	48.32829	16.05858	409
+tulln an der donau	1	Tulln	143	48.32829	16.05858	409
+tullnerbach lawies	0	Tullnerbach-Lawies	143	48.18912	16.09117	323
+tullow	0	Tullow	1329	52.80028	-6.73694	367
+tulluk	1	Sütlüce	3471	39.16228	39.544	100
+tullum	1	Toul	1018	48.68075	5.89115	425
+tullus	0	Tullus	2920	11.0904	24.53015	462
+tully	0	Tully	154	-17.93264	145.92277	339
+	1	Convoy	3627	40.91672	-84.70274	303
+tullyallen	0	Tullyallen	1329	53.73611	-6.42278	319
+tullytown	0	Tullytown	3639	40.13928	-74.81461	327
+tulman	1	Ţowlash	1431	37.54826	48.54361	325
+tulmont	2	Saint-Etienne-de-Tulmont	1027	44.05	1.46667	344
+tuln	1	Tulln	143	48.32829	16.05858	409
+tulnici	0	Tulnici	2759	45.91667	26.66667	376
+tulnicii	1	Tulnici	2759	45.91667	26.66667	376
+tulo	1	Tula	2806	54.19609	37.61822	568
+	2	Villanova Tulo	1457	39.77995	9.21424	306
+tulon	1	Toulon	1026	43.12442	5.92836	523
+tulon sjur ale	1	Toulon-sur-Allier	1020	46.51845	3.35989	305
+tulon sjur arru	1	Toulon-sur-Arroux	1025	46.69345	4.13869	322
+tulona	1	Toulon	1026	43.12442	5.92836	523
+tulonas	1	Toulon	1026	43.12442	5.92836	523
+tulong	1	Bayawan	2550	9.3649	122.804	510
+tulono	1	Toulon	1026	43.12442	5.92836	523
+tulos	1	Tuulos	983	61.15	24.8	317
+tulowice	0	Tułowice	2586	50.59577	17.65323	363
+tulpehocken	0	Tulpehocken	3639	40.03817	-75.19546	357
+tulpenhocken	1	Tulpehocken	3639	40.03817	-75.19546	357
+tulpohocken	1	Tulpehocken	3639	40.03817	-75.19546	357
+tulquson	1	Tucson	3655	32.22174	-110.92648	573
+tulsa	0	Tulsa	3638	36.15398	-95.99277	562
+tulsingo	1	Tulcingo	2272	18.83738	-98.59564	308
+tulsingo de vale	1	Tulcingo de Valle	2272	18.0437	-98.44074	372
+tulsipur	0	Tulsi̇̄pur	2435	28.13328	82.29803	459
+	0	Tulsīpur	1366	27.5337	82.41653	435
+tulskaya	1	Tul’skiy	2831	44.51665	40.17725	100
+tulskij	1	Tul’skiy	2831	44.51665	40.17725	100
+tulskiy	0	Tul’skiy	2831	44.51665	40.17725	100
+tulta	1	Jinshanlu	611	47.8505	88.13286	528
+tulteca teopan	2	Colonia Tulteca Teopan	2269	19.56139	-98.84417	328
+tultepec	0	Tultepec	2269	19.685	-99.12806	482
+	2	San Pedro Tultepec	2269	19.26635	-99.5105	413
+	2	San Ildefonso Tultepec	2283	20.1443	-99.95821	351
+tultepek	1	Tultepec	2269	19.685	-99.12806	482
+tultitla de mariano escobedo	1	Tultitlán de Mariano Escobedo	2269	19.64689	-99.1688	445
+tultitlan	1	Tultitlán de Mariano Escobedo	2269	19.64689	-99.1688	445
+tultitlan de mariano escobedo	0	Tultitlán de Mariano Escobedo	2269	19.64689	-99.1688	445
+tultscha	1	Tulcea	2750	45.1787	28.80501	482
+tultschyn	1	Tulchyn	3592	48.67397	28.86848	418
+tulu bolo	0	Tulu Bolo	967	8.66667	38.21667	448
+tulu nadu	1	Mangaluru	1370	12.91723	74.85603	570
+tulua	0	Tuluá	643	4.08484	-76.19548	535
+tulucesti	0	Tuluceşti	2770	45.56667	28.03333	388
+tulufanyuzi	1	Turpanyüzi	611	43.99874	81.47864	413
+tulul	2	Khirbat Abu Tulūl	1334	31.14229	34.91424	331
+tulum	0	Tulum	2279	20.21173	-87.46325	426
+tulumaya	1	Villa Tulumaya	132	-32.72145	-68.59578	409
+tulumba	1	Villa Tulumba	128	-30.39546	-64.12232	307
+tulun	0	Tulun	2844	54.56759	100.57659	471
+	1	Tulum	2279	20.21173	-87.46325	426
+tulunan	0	Tulunan	2554	6.83444	124.87694	398
+tulunas	1	Tulun	2844	54.56759	100.57659	471
+tulungagung	0	Tulungagung	1291	-8.0657	111.9025	481
+tuluni	1	Toulon	1026	43.12442	5.92836	523
+tulunskoye	1	Tulyushka	2844	54.45851	101.17054	330
+tulupan	1	Turpan	611	42.94769	89.17886	544
+tulupan xian	1	Turpan	611	42.94769	89.17886	544
+tulus	1	Tullus	2920	11.0904	24.53015	462
+tuluski	1	Pulaski	3629	35.1998	-87.03084	388
+tuluz	1	Toulouse	1027	43.60426	1.44367	571
+tuluza	1	Toulouse	1027	43.60426	1.44367	571
+tuluzae	1	Toulouse	1027	43.60426	1.44367	571
+tuluzh	1	Toulouges	1027	42.67077	2.83235	377
+tuluzo	1	Toulouse	1027	43.60426	1.44367	571
+tulyushka	0	Tulyushka	2844	54.45851	101.17054	330
+tum	1	Tumut	155	-35.30642	148.21818	379
+	1	Thum	745	50.67081	12.95091	377
+	2	Kon Tum	3763	14.35451	108.00759	531
+	2	Don Tum	3343	13.9609	100.07888	100
+	2	Tha Tum	3379	15.3195	103.67542	100
+tuma	0	Tuma	2779	55.14798	40.55374	381
+	1	Tsuma	1548	32.1	131.4	454
+	1	Thum	745	50.67081	12.95091	377
+tumaco	0	Tumaco	650	1.79112	-78.79275	494
+tumaganti	1	Cañita	2488	9.22236	-78.89509	281
+tumak	0	Tumak	2808	46.23436	48.50627	340
+tumakas	1	Tumaco	650	1.79112	-78.79275	494
+tumako	1	Tumaco	650	1.79112	-78.79275	494
+tumakooru	1	Tumkūr	1370	13.34136	77.1022	549
+tumakuru	1	Tumkūr	1370	13.34136	77.1022	549
+tumalaytay	0	Tumalaytay	2559	12.27584	123.23201	337
+tumalim	0	Tumalim	2557	14.0801	120.7231	357
+tuman	1	Thumanë	81	41.5475	19.67778	403
+tumani	2	Nishon Tumani	3690	38.69395	65.67512	402
+tumanian	1	Tumanyan	92	41.0019	44.6494	317
+tumanjan	1	Dsegh	92	40.9617	44.65003	333
+	1	Tumanyan	92	41.0019	44.6494	317
+tumanjani sovkhozin kic avan	1	Haghtanak	91	41.2172	44.91376	306
+tumanne dno	1	Foggy Bottom	3631	38.899	-77.053	435
+tumanyan	0	Tumanyan	92	41.0019	44.6494	317
+	1	Dsegh	92	40.9617	44.65003	333
+tumanyani sovkhozin kits avan	1	Haghtanak	91	41.2172	44.91376	306
+tumanyani sovxozin kic avan	1	Haghtanak	91	41.2172	44.91376	306
+tumarbong	0	Tumarbong	2553	10.37659	119.4579	351
+tumarza	1	Tomarza	3474	38.44722	35.79917	407
+tumasik	1	Singapore	2953	1.28967	103.85007	705
+tumastun	1	Thomaston	3641	41.67399	-73.07316	328
+tumauini	0	Tumauini	2555	17.27663	121.80854	355
+tumayr	0	Tumayr	2874	25.70347	45.86835	392
+tumba	0	Tumba	2944	59.19858	17.83317	461
+	1	Thomm	749	49.7414	6.80492	302
+	1	Cassanje	104	-11.05782	14.95392	100
+tumba pisaurensium	1	Tavullia	1472	43.89791	12.75108	337
+tumbabiro	0	Tumbabiro	882	0.46125	-78.19168	100
+tumbach	1	Kirchenthumbach	747	49.74866	11.72542	354
+tumbaco	0	Tumbaco	878	-0.21477	-78.40067	100
+tumbaden	0	Tumbadén	2496	-7.02494	-78.73972	100
+tumbador	1	El Tumbador	1147	14.86375	-91.93416	395
+tumbagaan	0	Tumbagaan	2558	5.3656	120.3139	336
+tumbajja	1	Tumbaya	124	-23.85814	-65.46704	100
+tumbala	0	Tumbala	2274	17.27746	-92.317	351
+tumbarumba	0	Tumbarumba	155	-35.77806	148.01172	326
+tumbaya	0	Tumbaya	124	-23.85814	-65.46704	100
+tumbe	0	Tumbe	1370	12.86801	74.98845	380
+tumbes	0	Tumbes	2492	-3.55592	-80.44258	499
+tumbesas	1	Tumbes	2492	-3.55592	-80.44258	499
+tumbez	1	Tumbes	2492	-3.55592	-80.44258	499
+tumbi	0	Tumbi	3563	-5.06667	32.73333	452
+tumbi umbi	1	Tumbi Vmbi	155	-33.36667	151.45	340
+tumbi vmbi	0	Tumbi Vmbi	155	-33.36667	151.45	340
+tumbio	2	Santa María Huiramangaro (San Juan Tumbio)	2294	19.51306	-101.76528	341
+tumbiscatio	1	Tumbiscatío de Ruiz	2294	18.52475	-102.37545	345
+tumbiscatio de ruiz	0	Tumbiscatío de Ruiz	2294	18.52475	-102.37545	345
+tumbiskatio de ruis	1	Tumbiscatío de Ruiz	2294	18.52475	-102.37545	345
+tumble	0	Tumble	1037	51.78361	-4.10972	361
+tumbler ridge	0	Tumbler Ridge	467	55.13027	-120.99415	339
+tumbo	1	El Tumbo	2274	17.07779	-91.62595	302
+tumbotino	0	Tumbotino	2810	55.99926	43.02359	383
+tumbou	1	Tubou	1002	-18.23652	-178.81232	100
+tumbrumba	1	Tumbarumba	155	-35.77806	148.01172	326
+tumbura	1	Tambura	3239	5.6	27.46667	398
+tumby	1	Tumby Bay	152	-34.3773	136.10065	323
+tumby bay	0	Tumby Bay	152	-34.3773	136.10065	323
+tumcon	1	Tumcon Ilawod	2547	10.91667	122.66667	371
+tumcon ilauod	1	Tumcon Ilawod	2547	10.91667	122.66667	371
+tumcon ilawod	0	Tumcon Ilawod	2547	10.91667	122.66667	371
+tumd youqi	1	Salaqi	636	40.54139	110.51083	502
+tumd zuoqi	1	Qasq	636	40.71222	111.12889	100
+tumein	1	Tamins	544	46.82964	9.40648	307
+tumen	0	Tumen	639	42.96562	129.84199	490
+	0	Tumen	613	34.76639	105.87833	413
+	1	Tyumen	2843	57.15222	65.52722	589
+tumentsogt	1	Hanhöhiy	2130	47.61667	112.13333	100
+tumenum	1	Tyumen	2843	57.15222	65.52722	589
+tumeremo	0	Tumeremo	3723	7.29861	-61.50497	458
+tumersbakh	1	Thumersbach	144	47.32952	12.81675	303
+tumgaon	0	Tumgaon	1382	21.19124	82.12296	387
+tumiat	1	Zaïo	1895	34.94282	-2.7329	459
+tumiat zaio	1	Zaïo	1895	34.94282	-2.7329	459
+tumiec	1	Tolmezzo	1464	46.39996	13.02051	391
+tuminhau	1	Tominhao	2550	11.23563	124.03526	326
+tuminhaw	1	Tominhao	2550	11.23563	124.03526	326
+tumini	1	Tomin	73	41.69083	20.42167	100
+tumipampa	1	Cuenca	889	-2.8953	-78.9963	580
+tumiritinga	0	Tumiritinga	378	-18.97917	-41.64528	377
+tumkur	0	Tumkūr	1370	13.34136	77.1022	549
+tummikapalle	0	Tummikāpalle	1371	17.91346	83.179	369
+tumodi	1	Toumodi	573	6.55799	-5.01769	475
+tumon harmon village	2	Tamuning-Tumon-Harmon Village	1163	13.48773	144.78138	429
+tumoteyou qi	1	Salaqi	636	40.54139	110.51083	502
+	1	Qasq	636	40.71222	111.12889	100
+tump	0	Tump	2568	26.10144	62.36587	469
+tumpang	0	Tumpang	1291	-8.0061	112.7639	100
+tumpat	0	Tumpat	2308	6.19775	102.17098	409
+tumpis	1	Tumbes	2492	-3.55592	-80.44258	499
+tumpiurbo	1	Tumbes	2492	-3.55592	-80.44258	499
+tumpung	2	Tuŏl Tumpung	1613	11.55118	104.90628	358
+tumsar	0	Tumsar	1369	21.38333	79.73333	465
+tumston	1	Tombstone	3655	31.71287	-110.06758	312
+tumstoun	1	Tombstone	3655	31.71287	-110.06758	312
+tumsuk	1	Tumxuk	611	39.86984	79.06118	513
+tumtum	1	Tuntum	362	-5.25806	-44.64889	462
+tumuoter	1	Tumwater	3663	47.00732	-122.90931	428
+tumuotur	1	Tumwater	3663	47.00732	-122.90931	428
+tumur bulag	1	Jargalant	2123	49.29591	100.25711	100
+tumur bulak somon	1	Jargalant	2123	49.29591	100.25711	100
+tumushuke	1	Tumxuk	611	39.86984	79.06118	513
+tumut	0	Tumut	155	-35.30642	148.21818	379
+tumutu	1	Timbuktu	2096	16.77348	-3.00742	493
+tumvoter	1	Tumwater	3663	47.00732	-122.90931	428
+tumwater	0	Tumwater	3663	47.00732	-122.90931	428
+tumwater falls	1	Tumwater	3663	47.00732	-122.90931	428
+tumxuk	0	Tumxuk	611	39.86984	79.06118	513
+tumyah	1	Ţāmiyah	917	29.47639	30.96119	486
+tun	1	Tunis	3431	36.81897	10.16579	614
+	1	Thun	540	46.75118	7.62166	464
+	1	Ferdows	1437	34.0185	58.17222	446
+	1	Tohoun	3310	7.03333	1.61667	383
+tun chang	1	Linjiang	620	36.3275	112.88194	100
+tun chang chen	1	Tuncheng	618	19.36333	110.09778	100
+tun chang shih	1	Tuncheng	618	19.36333	110.09778	100
+tun chi	1	Huangshan	617	29.71139	118.3125	566
+tun chi chen	1	Huangshan	617	29.71139	118.3125	566
+tun chi shih	1	Huangshan	617	29.71139	118.3125	566
+tun chuang	1	Dunhuang	613	40.16667	94.68333	527
+tun dr ismail	2	Taman Tun Dr Ismail	2312	3.14506	101.62617	457
+tun hou	1	Dunhou	635	27.05	114.9	498
+tun hsi	1	Huangshan	617	29.71139	118.3125	566
+tun hua	1	Dunhua	639	43.36954	128.22861	517
+tun hua chen	1	Dunhua	639	43.36954	128.22861	517
+tun hua hsien	1	Dunhua	639	43.36954	128.22861	517
+tun huang	1	Dunhuang	613	40.16667	94.68333	527
+tun huang hsien	1	Dunhuang	613	40.16667	94.68333	527
+tun hussein onn	1	Bandar Tun Hussein Onn	2302	3.05469	101.75939	460
+tun liu chen	1	Linjiang	620	36.3275	112.88194	100
+tun liu hsien	1	Linjiang	620	36.3275	112.88194	100
+tun liu hsien cheng	1	Linjiang	620	36.3275	112.88194	100
+tun razak	1	Bandar Tun Razak	2300	2.9029	102.8877	437
+tun tung	1	Dundong	616	26.0119	109.141	324
+tuna	1	Santiago de Tuna	2507	-11.98353	-76.52535	273
+	2	Joconoxtle (La Tuna)	2288	20.45222	-102.67639	303
+tunal	0	Tunal	2499	-5.21282	-79.67861	276
+	1	El Tunal	2286	20.5691	-100.62131	314
+	2	San José del Tunal	2269	19.79056	-99.84	320
+tunal hacienda	1	Tunal	2499	-5.21282	-79.67861	276
+tunal nenaxi	2	Ejido del Tunal Nenaxi	2269	19.74389	-99.90889	329
+tunan	2	San Jeronimo De Tunan	2508	-11.95591	-75.28411	394
+tunapolis	0	Tunápolis	374	-26.96889	-53.63917	369
+tunapui	1	Tunapuy	3717	10.5748	-63.10751	100
+tunapuna	0	Tunapuna	3530	10.65245	-61.38878	425
+tunapuna village	1	Tunapuna	3530	10.65245	-61.38878	425
+tunapuy	0	Tunapuy	3717	10.5748	-63.10751	100
+tunapy	1	Tallahassee	3621	30.43826	-84.28073	530
+tunari	0	Tunari	2764	44.55	26.15	359
+tunarii	1	Tunari	2764	44.55	26.15	359
+tunas	0	Tunas	380	-29.10306	-52.95611	357
+	1	Las Tunas	695	20.96135	-76.95192	531
+	1	Thun	540	46.75118	7.62166	464
+	2	San Pablo de las Tunas	2272	18.99556	-97.70972	350
+	2	Las Tunas	2270	17.11928	-100.48192	312
+tunas do parana	0	Tunas do Paraná	376	-24.97444	-49.08583	379
+tunasan	0	Tunasan	2557	14.37917	121.0525	479
+tunasancillo	1	Tunasan	2557	14.37917	121.0525	479
+tunaskit	1	Tonasket	3663	48.70515	-119.4395	301
+tunasuyu	1	Turnasuyu	3511	40.975	37.991	338
+tunaፑna	1	Tunapuna	3530	10.65245	-61.38878	425
+tunbin	1	Yanshou	638	45.44432	128.30451	100
+tunbridge wells	1	Royal Tunbridge Wells	1038	51.13321	0.26256	484
+tunbudha	1	La Mohammedia	3431	36.67446	10.15633	482
+tuncali	1	Tunceli	3471	39.09921	39.54351	455
+tunceli	0	Tunceli	3471	39.09921	39.54351	455
+tuncha	1	Tunja	642	5.54481	-73.35756	524
+tunchang	1	Tuncheng	618	19.36333	110.09778	100
+tuncheng	0	Tuncheng	618	19.36333	110.09778	100
+tuncheng zhen	1	Tuncheng	618	19.36333	110.09778	100
+tunchow	1	Nantong	615	32.03028	120.87472	636
+tunchuan	1	Tongchuan	621	34.8988	108.95056	562
+	1	Tongchuanshi	621	35.07474	109.08495	535
+	1	Tongchuan	614	31.09407	105.08731	477	Mianyang Shi
+tunchzhou	1	Tongzhou	637	39.90395	116.66183	521
+	1	Dali	621	34.79586	109.93895	100
+tuncingo	0	Tuncingo	2270	16.85083	-99.78917	341
+tuncurry	0	Tuncurry	155	-32.17443	152.49876	380
+tundarun	1	Tonderān	1428	32.78146	51.04707	305
+tunderes	1	Vilovo	2776	45.24859	20.15521	304
+tundhul	0	Tundhul	1389	23.32468	85.24474	405
+tundiul	1	Tundhul	1389	23.32468	85.24474	405
+tundjungan	1	Tunjungan	1295	-6.921	111.3698	100
+tundla	0	Tūndla	1366	27.2146	78.23683	471
+	0	Tūndla	1372	30.38042	76.85661	375
+tundod	1	Tondod	2549	15.7182	120.968	350
+tundorf	1	Thundorf	553	47.54594	8.96358	308
+	1	Thundorf in Unterfranken	747	50.20097	10.31906	308
+tundorf in unterfranken	1	Thundorf in Unterfranken	747	50.20097	10.31906	308
+tundra	0	Tundra	1382	21.67687	82.60919	391
+tunduma	0	Tunduma	3557	-9.3	32.76667	534
+tundurbej	1	Thunder Bay	469	48.38202	-89.25018	504
+tunduru	0	Tunduru	3582	-11.06667	37.35	468
+tunduru ja mwischo	1	Tunduru	3582	-11.06667	37.35	468
+tunduru ya mvisho	1	Tunduru	3582	-11.06667	37.35	468
+tunduru ya mwisho	1	Tunduru	3582	-11.06667	37.35	468
+tundzeli	1	Tunceli	3471	39.09921	39.54351	455
+tundzheli	1	Tunceli	3471	39.09921	39.54351	455
+tune	0	Tune	767	55.59287	12.16968	376
+	1	Thun	540	46.75118	7.62166	464
+	1	Tunjë	74	40.83417	20.11194	100
+tunehl	1	Bulag	2123	49.85946	100.62687	100
+tuneiras	1	Tuneiras do Oeste	376	-23.87056	-52.87611	391
+tuneiras do oeste	0	Tuneiras do Oeste	376	-23.87056	-52.87611	391
+tuneiras doeste	1	Tuneiras do Oeste	376	-23.87056	-52.87611	391
+tunel	1	Bulag	2123	49.85946	100.62687	100
+tunelu teliu	0	Tunelu-Teliu	2743	45.7	25.85	356
+tuner	1	Tønder	768	54.93306	8.86674	422
+tuneri	0	Tūnēri	1379	11.69699	75.63491	437
+tunes	0	Tunes	2675	37.16592	-8.25919	384
+	1	Tunis	3431	36.81897	10.16579	614
+tunes tamaneɣt	1	Tunis	3431	36.81897	10.16579	614
+tunez	1	Tunis	3431	36.81897	10.16579	614
+tung	1	Tongzhou	637	39.90395	116.66183	521
+	2	Kēng Tung	2108	21.63093	99.92676	523
+	2	Lei Tung	1201	22.24052	114.15757	442
+	2	Vân Tùng	3742	22.43082	105.99687	392
+	2	Huyền Tụng	3771	20.95	106.55	369
+tung an	1	Yunfu	634	22.92787	112.03809	642
+	1	Mishan	638	45.55	131.88333	494	45.55° N 131.88° E
+	1	Anci	627	39.4918	116.70358	100
+	1	Baiyashi	623	26.38883	111.26213	100
+tung an hsien	1	Baiyashi	623	26.38883	111.26213	100
+tung chang	1	Liaocheng	622	36.45064	116.00247	609
+tung chang shou	1	Xinle	627	38.34898	114.68531	500
+tung chen	1	Xinyi	634	22.37303	110.94746	601
+	1	Tongzhou	637	39.90395	116.66183	521
+tung chen chen	1	Xinyi	634	22.37303	110.94746	601
+tung chen hsu	1	Xinyi	634	22.37303	110.94746	601
+tung cheng	1	Tongcheng	617	31.03911	116.97367	100
+	1	Juanshui	625	29.30307	113.88676	100
+tung cheng hsien	1	Juanshui	625	29.30307	113.88676	100
+tung chi to	1	Dongjituo	630	39.42194	117.57417	315
+tung chiang	1	Donggang	3551	22.46515	120.44927	468
+	1	Nuojiang	614	31.91562	107.24273	100
+tung chiang chieh	1	Donggang	3551	22.46515	120.44927	468
+tung chiang hsien	1	Nuojiang	614	31.91562	107.24273	100
+tung chih	1	Yaodu	617	30.1	117.01667	100
+tung ching chen	1	Tongjing	624	29.85653	106.8448	449
+tung chou	1	Nantong	615	32.03028	120.87472	636
+	1	Tongzhou	637	39.90395	116.66183	521
+	1	Dali	621	34.79586	109.93895	100
+tung chou chu	1	Tongzhou	637	39.90395	116.66183	521
+tung chou shih	1	Tongzhou	637	39.90395	116.66183	521
+tung chuan	1	Tongchuanshi	621	35.07474	109.08495	535
+	1	Tongchuan	614	31.09407	105.08731	477	Mianyang Shi
+	1	Huize	610	26.41571	103.2931	100
+tung chuan chen	1	Tongquan	610	25.4	103.56667	100
+tung chuan shih	1	Tongchuanshi	621	35.07474	109.08495	535
+tung chuang	1	Linxi	627	36.86554	115.49474	100	Xingtai County
+tung chun court	0	Tung Chun Court	1209	22.27772	114.22206	351
+tung chung	0	Tung Chung	1199	22.28783	113.94243	506
+	1	San Tung Chung Hang	1199	22.27875	113.94307	506
+	1	Dongchongcun	626	26.54001	119.83257	339
+tung chung hang	1	San Tung Chung Hang	1199	22.27875	113.94307	506
+tung chung kou	1	Dongchongcun	626	26.54001	119.83257	339
+tung estate	2	Lei Tung Estate	1201	22.24115	114.15523	427
+	2	Yiu Tung Estate	1209	22.27849	114.22299	418
+	2	Oi Tung Estate	1209	22.28173	114.22786	396
+	2	Hing Tung Estate	1209	22.28151	114.21943	378
+	2	Mei Tung Estate	1205	22.33314	114.18986	365
+tung fang	1	Basuo	618	19.10267	108.66565	565
+tung fang hung kung she	1	Yingjiang	610	24.71022	97.93671	491
+tung feng	1	Dongfeng	639	42.67387	125.52885	483
+tung feng chen	1	Dongfeng	639	42.67387	125.52885	483
+tung feng hsien	1	Dongfeng	639	42.67387	125.52885	483
+tung feng kung she	1	Pisha	614	27.07057	102.75771	100
+tung hai	1	Haizhou	615	34.58167	119.12889	477
+	1	Xiushan	610	24.10999	102.76153	100
+	1	Niushan	615	34.52352	118.76495	100
+tung hai cheng	1	Haizhou	615	34.58167	119.12889	477
+tung hai hsien	1	Haizhou	615	34.58167	119.12889	477
+	1	Xiushan	610	24.10999	102.76153	100
+tung hei court	0	Tung Hei Court	1209	22.28031	114.21886	380
+tung ho	1	Tonghe	638	45.97953	128.75822	100
+tung ho chen	1	Tonghe	638	45.97953	128.75822	100
+tung ho hsien	1	Tonghe	638	45.97953	128.75822	100
+tung hsi	1	Dongxi	624	28.76139	106.66111	476
+	1	Tongxi	624	30.00047	106.13043	447
+tung hsi chen	1	Dongxi	614	32.06577	106.24843	360
+tung hsiang	1	Jinfeng	635	28.2385	116.60054	510
+	1	Wuzhen	629	30.74536	120.4851	478
+	1	Tongxiang	629	30.63287	120.56081	100
+	1	Suonan	613	35.66653	103.39792	100
+	1	Xuanhan	614	31.36302	107.70771	100
+tung hsiang hsien	1	Jinfeng	635	28.2385	116.60054	510
+tung hsiang tsu tzu chih hsien	1	Suonan	613	35.66653	103.39792	100
+tung hsiao tun	1	Hanshan	627	36.56667	114.53333	100
+tung hsien	1	Tongzhou	637	39.90395	116.66183	521
+tung hsien chen	1	Tongzhou	637	39.90395	116.66183	521
+tung hsin	1	Yuhai	632	36.98129	105.90606	100
+tung hsin cheng	1	Yuhai	632	36.98129	105.90606	100
+tung hsin hsien	1	Yuhai	632	36.98129	105.90606	100
+tung hsin pa chi	1	Amgalang	636	48.25	118.2	100
+tung hsing	1	Dongxing	633	21.55	107.96667	511
+tung hsing chen	1	Dongxing	633	21.55	107.96667	511
+tung hsing ko tsu tzu chih hsien	1	Dongxing	633	21.55	107.96667	511
+tung hsing shih	1	Dongxing	633	21.55	107.96667	511
+tung hsu	1	Tongxu	619	34.48658	114.46285	100
+tung hsu hsien	1	Tongxu	619	34.48658	114.46285	100
+tung hu	1	Yichang	625	30.71444	111.28472	613
+	1	Donghu	626	26.23453	119.5143	353
+tung hua	1	Tonghua	639	41.71972	125.92639	571
+	1	Dunhua	639	43.36954	128.22861	517
+tung hua hsien	1	Tonghua	639	41.71972	125.92639	571
+tung hua shih	1	Tonghua	639	41.71972	125.92639	571
+tung huang chang	1	Donghuang	616	28.33297	106.21557	100
+tung huang chen	1	Donghuang	616	28.33297	106.21557	100
+tung huang tien	1	Donghuang	616	28.33297	106.21557	100
+tung jen	1	Tongren	612	35.51483	102.016	502
+	1	Tongren	616	27.71722	109.18528	496
+	1	Lankao	619	34.8271	114.81603	100
+tung jen hsien	1	Tongren	612	35.51483	102.016	502
+	1	Tongren	616	27.71722	109.18528	496
+tung jing	1	Dongying	622	37.46271	118.49165	600
+tung kan	1	Dongkan	615	33.99972	119.83083	486
+tung kan chen	1	Dongkan	615	33.99972	119.83083	486
+tung kang	1	Donggang	3551	22.46515	120.44927	468
+tung kei	1	Hailun	638	47.44663	126.92475	504
+tung ken	1	Hailun	638	47.44663	126.92475	504
+tung ken ho	1	Hailun	638	47.44663	126.92475	504
+tung khru	1	Thung Khru	3357	13.62849	100.50952	507
+tung kon su	1	Dongguan	634	23.01797	113.74866	698
+tung kong	1	Donggang	3551	22.46515	120.44927	468
+tung kou	1	Ji’an	639	41.12818	126.19455	483
+	1	Yongning	635	28.52449	114.36576	100
+	1	Dongkou	623	27.05272	110.5361	100
+	1	Xinxing	631	39.86694	124.12304	100
+tung kou chen	1	Dongkou	623	27.05272	110.5361	100
+tung kou cheng	1	Ji’an	639	41.12818	126.19455	483
+tung ku	1	Tanggu	630	39.02111	117.64694	573
+	1	Yongning	635	28.52449	114.36576	100
+tung ku hsien	1	Yongning	635	28.52449	114.36576	100
+tung ku tzu pa ssu te	1	Darya Boyi	611	38.38333	82	311
+tung kuan	1	Dongguan	634	23.01797	113.74866	698
+tung kuang	1	Dongguang	627	37.88697	116.53535	100
+tung kuang cheng kuan	1	Dongguang	627	37.88697	116.53535	100
+tung kuang hsien	1	Dongguang	627	37.88697	116.53535	100
+tung lan	1	Donglan	633	24.51367	107.37295	100
+tung lan chen	1	Donglan	633	24.51367	107.37295	100
+tung lan hsien	1	Donglan	633	24.51367	107.37295	100
+tung lan hsien cheng	1	Donglan	633	24.51367	107.37295	100
+tung liang	1	Bachuan	624	29.84863	106.05046	532
+tung liang hsien	1	Bachuan	624	29.84863	106.05046	532
+tung liao	1	Longshan	639	42.88545	125.1367	567
+	1	Tongliao	636	43.6125	122.26528	542
+tung liao hsien	1	Tongliao	636	43.6125	122.26528	542
+tung liao shih	1	Tongliao	636	43.6125	122.26528	542
+tung lieu	1	Tongliao	636	43.6125	122.26528	542
+tung ling	1	Tongling	617	30.95	117.78333	560
+	1	Dongling	631	41.81444	123.57583	523
+tung ling hsien	1	Tongling	617	30.95	117.78333	560
+tung lo	1	Leye	633	24.80071	106.55801	100
+	1	Hongshui	613	38.42457	100.7926	100
+tung lo hsiang	1	Leye	633	24.80071	106.55801	100
+tung lo wan	1	Causeway Bay	1209	22.28189	114.18515	411
+tung loc	0	Tùng Lộc	3738	18.45761	105.81484	392
+tung lun tun	1	East London	3848	-33.01529	27.91162	568
+tung ming	1	Dongming Chengguanzhen	622	35.29145	115.09019	100
+tung ming hsien	1	Dongming Chengguanzhen	622	35.29145	115.09019	100
+tung nan	1	Zitong	624	30.1782	105.82991	533
+tung nan hsien	1	Zitong	624	30.1782	105.82991	533
+tung ni chan	1	Dongnigu	630	39.01655	117.44396	365
+tung ni ku	1	Dongnigu	630	39.01655	117.44396	365
+tung ning	1	Dongning	638	44.08436	131.11841	479
+tung ning chen	1	Dongning	638	44.08436	131.11841	479
+tung ning hsien	1	Dongning	638	44.08436	131.11841	479
+tung pai	1	Tongbai	619	32.37498	113.40407	100
+tung pai hsien	1	Tongbai	619	32.37498	113.40407	100
+tung pin	1	Yanshou	638	45.44432	128.30451	100
+tung ping	1	Dongping	622	35.93536	116.44442	100	Tai’an Shi
+	1	Dongping	623	28.37713	111.20753	100
+tung ping chen	1	Dongping	623	28.37713	111.20753	100
+tung ping hsien	1	Dongfeng	639	42.67387	125.52885	483
+	1	Dongping	622	35.93536	116.44442	100	Tai’an Shi
+tung shan	1	Tongshan	615	34.18045	117.15707	552
+	1	Damiao	615	34.26411	117.36379	489
+	1	Dongshan Dongzuxiang	623	26.595	109.89667	315
+	1	Xipu	626	23.69906	117.42511	100
+	1	Tongyang	625	29.67054	114.59694	100
+	1	Dongshan	615	31.95568	118.83269	100
+tung shan chen	1	Dongshan	615	31.95568	118.83269	100
+tung shan hsien	1	Tongyang	625	29.67054	114.59694	100
+tung sheng	1	Dongsheng	636	39.81609	109.97763	576
+tung sheng hsien	1	Dongsheng	636	39.81609	109.97763	576
+tung shih	1	Dongshi	3551	23.45689	120.15003	418
+tung tai	1	Dongtai	615	32.85231	120.30947	542
+	1	Dongdai	626	26.24366	119.61566	392
+tung tai chen	1	Dongtai	615	32.85231	120.30947	542
+tung tai hsien	1	Dongtai	615	32.85231	120.30947	542
+tung tao	1	Shuangjiang	623	26.15467	109.7138	392
+	1	Xianxi	623	26.33472	109.64306	347
+tung tao court	0	Tung Tao Court	1209	22.28181	114.22549	355
+tung tao tung tsu tzu chih hsien	1	Shuangjiang	623	26.15467	109.7138	392
+tung tau estate	0	Tung Tau Estate	1205	22.33212	114.19277	419
+tung tau tsuen	0	Tung Tau Tsuen	1200	22.45291	114.02873	414
+tung te	1	Gabasumdo	612	35.2589	100.54994	100
+tung ting hao	1	Douhudi	625	30.06056	112.22417	100
+tung to	1	Tungdor	609	29.2	94.08333	100
+tung to tsun	1	Tungdor	609	29.2	94.08333	100
+tung tsun	1	Dongcun	622	36.77667	121.15972	582
+	1	Linxi	627	36.86554	115.49474	100	Xingtai County
+	1	Dongcun	620	38.29442	111.70352	100
+tung tsun chen	1	Dongcun	620	38.29442	111.70352	100
+tung tsun chi	1	Dongcun	622	36.77667	121.15972	582
+tung tu	1	Dongdu	622	35.85	117.7	486
+tung tzu	1	Loushanguan	616	28.1368	106.822	491
+tung tzu cheng	1	Loushanguan	616	28.1368	106.822	491
+tung tzu hsien	1	Loushanguan	616	28.1368	106.822	491
+tung tzu shan	1	Tongzi	624	29.55899	107.95073	395
+tung wan	1	Tongwan	623	27.58111	110.27722	340
+tung wei	1	Pingxiang	613	35.2079	105.25058	100
+tung wei hien	1	Pingxiang	613	35.2079	105.25058	100
+tung wei hsien	1	Pingxiang	613	35.2079	105.25058	100
+tung wu chu mu chin chi	1	Uliastai	636	45.55	116.83333	100
+tung wui estate	0	Tung Wui Estate	1205	22.33228	114.19393	372
+tung yang	1	Dongyang	629	29.26778	120.22528	512
+tung yang hsien	1	Dongyang	629	29.26778	120.22528	512
+tung yang hsien cheng	1	Dongyang	629	29.26778	120.22528	512
+tung yen	1	Tongren	616	27.71722	109.18528	496
+tung ying	1	Dongying	622	37.46271	118.49165	600
+tung yu	1	Kaitong	639	44.80913	123.08108	480
+tung yuan	1	Dongyuan	626	24.91738	118.75236	379
+tung yuk court	0	Tung Yuk Court	1209	22.2824	114.22681	370
+tunga	0	Tunga	2546	11.24556	124.75167	347
+tungao	0	Tungao	2561	8.77841	125.5683	395
+tungareo	0	Tungareo	2294	19.90833	-100.36639	366
+tungartan	2	Ambivali T. Tungartan	1369	18.89775	73.17291	381
+tungasuca	0	Tungasuca	2503	-14.16389	-71.47667	358
+tungauan	1	Tungawan	2551	7.50806	122.37111	356
+tungawan	0	Tungawan	2551	7.50806	122.37111	356
+tungchangfu	1	Liaocheng	622	36.45064	116.00247	609
+tungchituo	1	Dongjituo	630	39.42194	117.57417	315
+tungchow	1	Nantong	615	32.03028	120.87472	636
+	1	Dali	621	34.79586	109.93895	100
+tungchowfu	1	Dali	621	34.79586	109.93895	100
+tungchuan	1	Tongchuanshi	621	35.07474	109.08495	535
+tungchwan	1	Tongchuan	614	31.09407	105.08731	477	Mianyang Shi
+	1	Huize	610	26.41571	103.2931	100
+tungchwan fu	1	Tongchuan	614	31.09407	105.08731	477	Mianyang Shi
+	1	Huize	610	26.41571	103.2931	100
+tungdor	0	Tungdor	609	29.2	94.08333	100
+tungendorf	0	Tungendorf	756	54.09878	9.9966	400
+tungga	1	Addis Ababa	979	9.02497	38.74689	689
+tunggal	2	Durian Tunggal	2311	2.3125	102.2805	463
+tunggol	0	Tunggol	2558	5.84458	121.15436	348
+	1	Tungol	2558	7.08083	124.75306	360
+tunghiang	1	Tongxiang	629	30.63287	120.56081	100
+tunghing	1	Dongxing	633	21.55	107.96667	511
+tunghwa	1	Tonghua	639	41.71972	125.92639	571
+tunghwang	1	Dunhuang	613	40.16667	94.68333	527
+tungi	0	Tungi	249	23.89154	90.40232	553
+tungidighi	0	Tungidighi	1385	25.78358	87.93268	310
+tungipara	0	Tungipara	249	22.89983	89.90326	506
+tungkal	2	Kuala Tungkal	1324	-0.81623	103.46111	453
+tungkiang	1	Nuojiang	614	31.91562	107.24273	100
+tungkiang hsien	1	Nuojiang	614	31.91562	107.24273	100
+tungkow	1	Dongkou	623	27.05272	110.5361	100
+tungkuan	1	Dongguan	634	23.01797	113.74866	698
+tungkun	1	Dongguan	634	23.01797	113.74866	698
+tungkuting	1	Yongning	635	28.52449	114.36576	100
+tungkwang	1	Dongguang	627	37.88697	116.53535	100
+tungkwanghsien	1	Dongguang	627	37.88697	116.53535	100
+tunglao	1	Tongliao	636	43.6125	122.26528	542
+tungliaochen	1	Tongliao	636	43.6125	122.26528	542
+tungol	0	Tungol	2558	7.08083	124.75306	360
+tungoo	0	Tungoo	1294	0.74692	124.26106	100
+tungor	0	Tungor	2857	53.38934	142.95539	312
+tungosong	1	Tongouson	2558	5.0214	120.1328	380
+tungpeh	1	Tongbai	619	32.37498	113.40407	100
+tungpeh hsien	1	Tongbai	619	32.37498	113.40407	100
+tungpingchow	1	Dongping	622	35.93536	116.44442	100	Tai’an Shi
+tungro	1	Tongeren	255	50.78054	5.46484	447
+tungsiang	1	Jinfeng	635	28.2385	116.60054	510
+	1	Xuanhan	614	31.36302	107.70771	100
+tungsianghsien	1	Jinfeng	635	28.2385	116.60054	510
+	1	Xuanhan	614	31.36302	107.70771	100
+tungsin	1	Yuhai	632	36.98129	105.90606	100
+tungsong	1	Thung Song	3316	8.16453	99.68039	445
+tungston town	1	Nederland	3659	39.96138	-105.51083	318
+tungsu	1	Tongxu	619	34.48658	114.46285	100
+tungsuihsien	1	Tongxu	619	34.48658	114.46285	100
+tungting hsu	1	Douhudi	625	30.06056	112.22417	100
+tungting tao	1	Douhudi	625	30.06056	112.22417	100
+tungtze	1	Loushanguan	616	28.1368	106.822	491
+tungtze hsien	1	Loushanguan	616	28.1368	106.822	491
+tunhuang	1	Dunhuang	613	40.16667	94.68333	527
+tunhwa	1	Dunhua	639	43.36954	128.22861	517
+tunhwang	1	Dunhuang	613	40.16667	94.68333	527
+tuni	0	Tuni	1371	17.35905	82.54607	473
+tunia	1	Tunjë	74	40.83417	20.11194	100
+tunica	0	Tunica	3635	34.68455	-90.38288	300
+	2	North Tunica	3635	34.70093	-90.37815	302
+tunica resorts	0	Tunica Resorts	3635	34.83613	-90.34723	328
+tunika	1	Tunica	3635	34.68455	-90.38288	300
+tunika resorc	1	Tunica Resorts	3635	34.83613	-90.34723	328
+tuningen	0	Tuningen	748	48.03333	8.6	349
+tunis	0	Tunis	3431	36.81897	10.16579	614
+	0	Tūnis	913	26.61238	31.68748	429
+tunis khot	1	Tunis	3431	36.81897	10.16579	614
+tunis shaary	1	Tunis	3431	36.81897	10.16579	614
+tunis ville	1	Tunis	3431	36.81897	10.16579	614
+tunisa	1	Tunis	3431	36.81897	10.16579	614
+tunisas	1	Tunis	3431	36.81897	10.16579	614
+tunisi	1	Tunis	3431	36.81897	10.16579	614
+tunisin orn	1	Tunis	3431	36.81897	10.16579	614
+tunisz	1	Tunis	3431	36.81897	10.16579	614
+tunititlan	0	Tunititlán	2273	20.25042	-99.24453	338
+tunixi	1	Tunis	3431	36.81897	10.16579	614
+tuniz	1	Tunis	3431	36.81897	10.16579	614
+tunizo	1	Tunis	3431	36.81897	10.16579	614
+tunja	0	Tunja	642	5.54481	-73.35756	524
+	1	Tunjë	74	40.83417	20.11194	100
+tunje	0	Tunjë	74	40.83417	20.11194	100
+tunjungan	0	Tunjungan	1295	-6.921	111.3698	100
+tunkas	0	Tunkás	2278	20.90227	-88.75135	345
+tunkha	1	Tunja	642	5.54481	-73.35756	524
+tunkhannock	0	Tunkhannock	3639	41.53869	-75.94659	325
+tunkhannock township	1	Tunkhannock	3639	41.53869	-75.94659	325
+tunkho	1	Tonghe	638	45.97953	128.75822	100
+tunkhua	1	Tonghua	639	41.71972	125.92639	571
+tunki	1	Huangshan	617	29.71139	118.3125	566
+tunkus	0	Tunkus	2364	9.02167	9.61384	100
+tunlangchow	1	Donglan	633	24.51367	107.37295	100
+tunlin	1	Tongling	617	30.95	117.78333	560
+tunliu	1	Linjiang	620	36.3275	112.88194	100
+tunliu xian	1	Linjiang	620	36.3275	112.88194	100
+tunljao	1	Tongliao	636	43.6125	122.26528	542
+tunmen xinxu	1	Tuen Mun San Hui	1210	22.39877	113.97596	429
+tunn	1	Tönning	756	54.31732	8.94096	370
+tunnan	1	Zitong	624	30.1782	105.82991	533
+tunoshna	0	Tunoshna	2829	57.54589	40.12543	350
+tunoshnoye	1	Tunoshna	2829	57.54589	40.12543	350
+tunosjna	1	Tunoshna	2829	57.54589	40.12543	350
+tunqi	1	Huangshan	617	29.71139	118.3125	566
+tunren	1	Tongren	612	35.51483	102.016	502
+tunshang	1	Wanmu	624	28.63275	108.50024	418
+tunshon vele	1	Tonshayevo	2810	57.73622	47.01226	366
+tunsi	1	Huangshan	617	29.71139	118.3125	566
+tunsin chen	1	Yuhai	632	36.98129	105.90606	100
+tunsingo	1	Tuncingo	2270	16.85083	-99.78917	341
+tunstall	0	Tunstall	1038	53.0583	-2.2114	380
+tunsyan	1	Tongzhou	637	39.90395	116.66183	521
+tuntange	0	Tuntange	1824	49.71778	6.01028	279
+tuntengauzen	1	Tuntenhausen	747	47.93509	12.01518	382
+tuntenhausen	0	Tuntenhausen	747	47.93509	12.01518	382
+tuntenkhauzen	1	Tuntenhausen	747	47.93509	12.01518	382
+tuntewa	1	Twen Te Wa	2102	16.66602	95.85877	370
+tuntingen	1	Tuntange	1824	49.71778	6.01028	279
+tuntum	0	Tuntum	362	-5.25806	-44.64889	462
+tunujan	1	Tunuyán	132	-33.58125	-69.01537	458
+tununga	1	Tununguá	642	5.72967	-73.94137	227
+tunungua	0	Tununguá	642	5.72967	-73.94137	227
+tunus	1	Tunis	3431	36.81897	10.16579	614
+	1	Tūnis	913	26.61238	31.68748	429
+tunuyan	0	Tunuyán	132	-33.58125	-69.01537	458
+tunuz	1	Tunis	3431	36.81897	10.16579	614
+tunwey	1	Pingxiang	613	35.2079	105.25058	100
+tunxi	1	Huangshan	617	29.71139	118.3125	566
+tunxi qu	1	Huangshan	617	29.71139	118.3125	566
+tunyog	1	Tunyogmatolcs	1267	47.96667	22.46667	342
+tunyogmatolcs	0	Tunyogmatolcs	1267	47.96667	22.46667	342
+tunzhen	1	Tongren	612	35.51483	102.016	502
+tuo	1	Taupo	2453	-38.68333	176.08333	443
+	1	Touho	2342	-20.79094	165.24987	336
+tuod	0	Tuod	2552	8.34333	124.35417	345
+tuodian	0	Tuodian	610	24.66667	101.63333	100
+tuogerigaizi	0	Tuogerigaizi	611	36.84839	81.47133	416
+tuohai	2	Bayan Tuohai	636	49.13333	119.73333	100
+tuohula	0	Tuohula	611	37.24227	79.69283	427
+tuojiang	0	Tuojiang	623	27.95472	109.56798	100	Xiangxi Tujiazu Miaozu Zizhizhou
+	0	Tuojiang	623	25.18667	111.57167	100	Yongzhou
+tuojiangzhen	1	Tuojiang	623	25.18667	111.57167	100	Yongzhou
+tuokexun	1	Toqsun	611	42.79157	88.65445	100
+tuokexun xian	1	Toqsun	611	42.79157	88.65445	100
+tuokezhake	1	Toqquzaq	611	39.37443	75.86153	100
+tuokou	0	Tuokou	623	27.12472	109.62472	337
+tuol kok	1	Boeng Kak Muoy	1613	11.57933	104.89817	414
+tuol kork	1	Boeng Kak Muoy	1613	11.57933	104.89817	414
+tuol tumpung	0	Tuŏl Tumpung	1613	11.55118	104.90628	358
+tuolemi siti	1	Tuolumne City	3656	37.9627	-120.2413	325
+tuoli	1	Toli	611	45.93267	83.60413	100
+tuoli zhen	1	Toli	611	45.93267	83.60413	100
+tuolumne city	0	Tuolumne City	3656	37.9627	-120.2413	325
+tuolumne siti	1	Tuolumne City	3656	37.9627	-120.2413	325
+tuomarinkyla	0	Tuomarinkylä	989	60.25659	24.9672	364
+tuomarinkylae	0	Tuomarinkylä	989	60.25659	24.9672	364
+tuomuwusitang	0	Tuomuwusitang	611	38.36309	77.23151	447
+tuong	2	Vĩnh Tường	3743	21.2165	105.51249	378
+tuong dam	1	Xiangtan	623	27.85	112.9	598
+tuong duong	1	Xiangyang	625	32.0422	112.14479	611
+	1	Hòa Bình	3737	19.26393	104.47232	100
+tuong gjam	1	Xiangtan	623	27.85	112.9	598
+tuong huong	1	Xiangxiang	623	27.73333	112.53333	537
+tuong mai	0	Tương Mai	3739	20.9888	105.85525	513
+tuopa	1	Taos Pueblo	3657	36.43864	-105.54445	306
+tuoputiereke	1	Topterek	611	47.43403	85.87113	100
+tuoputiereke xiang	1	Topterek	611	47.43403	85.87113	100
+tuoputiereke zhen	1	Topterek	611	47.43403	85.87113	100
+tuoro	1	Tuoro sul Trasimeno	1475	43.20654	12.07465	336
+tuoro sul trasimeno	0	Tuoro sul Trasimeno	1475	43.20654	12.07465	336
+tuotis	1	Császártöltés	1275	46.42194	19.18361	342
+tuozon	1	Tucson	3655	32.22174	-110.92648	573
+tup	1	Tupelo	3635	34.25807	-88.70464	455
+	1	Tyup	1606	42.7276	78.36476	409
+tup tarqan	1	Chaykino	3586	45.81111	34.59538	301
+tupa	0	Tupã	373	-21.93472	-50.51361	482
+	1	Tuparetama	360	-7.60222	-37.31139	390
+	1	Toupah	578	5.31891	-4.56552	373
+tupac amaru	0	Tupac Amaru	2512	-13.71135	-76.1498	405
+tupaceretan	1	Tupanciretã	380	-29.08056	-53.83583	430
+tupaciguara	0	Tupaciguara	378	-18.59222	-48.705	441
+tupacireta	1	Tupanciretã	380	-29.08056	-53.83583	430
+tupacyguara	1	Tupaciguara	378	-18.59222	-48.705	441
+tupambae	0	Tupambaé	3675	-32.83333	-54.76667	305
+tupambe	1	Tupambaé	3675	-32.83333	-54.76667	305
+tupan	1	Tupã	373	-21.93472	-50.51361	482
+tupanatinga	0	Tupanatinga	360	-8.75333	-37.33972	445
+tupanci	1	Santa Maria da Serra	373	-22.56722	-48.16056	372
+tupanci do sul	0	Tupanci do Sul	380	-27.92528	-51.53639	314
+tupancireta	0	Tupanciretã	380	-29.08056	-53.83583	430
+tupandi	0	Tupandi	380	-29.47639	-51.42111	370
+tupang	0	Tupang	2555	17.90483	121.64099	335
+tuparecetan	1	Tupanciretã	380	-29.08056	-53.83583	430
+tuparendi	0	Tuparendi	380	-27.75639	-54.48167	392
+tuparetama	0	Tuparetama	360	-7.60222	-37.31139	390
+tupasiguara	1	Tupaciguara	378	-18.59222	-48.705	441
+tupassi	0	Tupãssi	376	-24.58778	-53.51167	391
+tupataro	0	Tupátaro	2294	19.81353	-100.30728	320
+	0	Tupátaro	2286	20.59438	-101.64562	316
+tupe	0	Tupe	2507	-12.74136	-75.80942	249
+tupeli	0	Tupelí	122	-31.8364	-68.35822	318
+tupelo	0	Tupelo	3635	34.25807	-88.70464	455
+tupes	1	Tupesy	733	49.08427	17.36983	305
+tupesy	0	Tupesy	733	49.08427	17.36983	305
+tupi	0	Tupi	2554	6.33444	124.95278	490
+	1	Tupi Paulista	373	-21.38111	-51.57056	420
+tupi paulista	0	Tupi Paulista	373	-21.38111	-51.57056	420
+tupichev	1	Tupychiv	3607	51.77001	31.43271	333
+tupichiv	1	Tupychiv	3607	51.77001	31.43271	333
+tupicocha	0	Tupicocha	2507	-12.00125	-76.47389	100
+tupigachi	0	Tupigachi	878	0.077	-78.18108	100
+tupik	0	Tupik	2850	54.42804	119.94198	300
+	2	Usovo-Tupik	2788	55.72968	37.22014	309
+tupilati	0	Tupilaţi	2755	47.06667	26.63333	338
+tupile	2	San Ignacio de Tupile	2487	9.29505	-78.15501	316
+tupiltepeque	1	Yupiltepeque	1140	14.19705	-89.79262	348
+tupim	1	Boa Vista do Tupim	369	-12.6623	-40.60652	423
+tupirama	0	Tupirama	361	-8.97278	-48.18778	330
+tupiratins	0	Tupiratins	361	-8.39389	-48.11556	328
+tupisa	1	Tupiza	353	-21.44345	-65.71875	435
+tupiza	0	Tupiza	353	-21.44345	-65.71875	435
+tupkhana pt i	0	Tupkhana Pt I	1386	24.85584	92.76123	367
+tuplice	0	Tuplice	2580	51.67639	14.82914	318
+tupovara	1	Tuupovaara	997	62.48372	30.62731	332
+tupper lake	0	Tupper Lake	3645	44.22395	-74.46406	355
+tuprova	1	Dubrovka	2826	59.84472	30.93417	389
+tupsan	0	Tupsan	2552	9.19917	124.77694	338
+tupsan pequeno	1	Tupsan	2552	9.19917	124.77694	338
+tupungata	1	Tupungato	132	-33.36926	-69.14781	423
+tupungato	0	Tupungato	132	-33.36926	-69.14781	423
+tupychiv	0	Tupychiv	3607	51.77001	31.43271	333
+tuq	1	Tougan	263	13.07237	-3.06939	442
+tuqiang	0	Tuqiang	638	52.9	122.76667	430
+tuqiao	0	Tuqiao	624	29.76982	106.01312	413
+tuqiao zhen	1	Tuqiao	624	29.76982	106.01312	413
+tuquan	0	Tuquan	636	45.40304	121.60462	100
+tuquan xian	1	Tuquan	636	45.40304	121.60462	100
+tuquan zhen	1	Tuquan	636	45.40304	121.60462	100
+tuque	2	La Tuque	470	47.43337	-72.7824	404
+tuquerres	0	Túquerres	650	1.08647	-77.61858	460
+tuquian	1	Tuhian	2557	13.6222	122.2178	342
+tuquisson	1	Tucson	3655	32.22174	-110.92648	573
+tuqulson	1	Tucson	3655	32.22174	-110.92648	573
+tur	0	Tur	2773	47.88231	23.39045	331
+	1	Tours	1019	47.39484	0.70398	515
+	1	Tucuruí	363	-3.76585	-49.67923	506
+	1	Tureni	2762	46.62934	23.7024	341
+	2	Buôn Tur	3762	12.5	108.01667	388
+tur i remeti	1	Tur'i Remety	3599	48.7155	22.59079	353
+tur palaisina	1	Torre Pallavicina	1466	45.44638	9.87706	303
+tur sinai	1	El-Tor	923	28.24168	33.6222	458
+tur ya bystra	1	Turia-Bystra	3599	48.65744	22.81154	317
+tur ya polyana	1	Turia Poliana	3599	48.701	22.80458	317
+tur yi remety	1	Tur'i Remety	3599	48.7155	22.59079	353
+tura	0	Tura	1384	25.51421	90.20239	487
+	0	Tura	1276	47.60924	19.60279	389
+	0	Tura	2838	64.27769	100.21849	374
+	1	Tours	1019	47.39484	0.70398	515
+	2	Nizhnyaya Tura	2825	58.62369	59.8523	435
+	2	Verkhnyaya Tura	2825	58.36083	59.80667	403
+	2	Stará Turá	3180	48.77721	17.69433	393
+	2	Bol’shaya Tura	2850	51.61642	114.11242	305
+tura beach	0	Tura Beach	155	-36.86358	149.93027	348
+turaba	1	Turabah	2871	21.21406	41.6331	437
+turabah	0	Turabah	2871	21.21406	41.6331	437
+turagurghon	1	To‘rqao‘rg‘on	3698	40.99984	71.51162	448
+turagurghon shahri	0	Tŭragŭrghon Shahri	3698	41.00334	71.51056	100
+turaif	0	Turaif	2870	31.67252	38.66374	461
+	1	Ţurayf	2870	31.672	38.663	482
+turaiyur	0	Turaiyūr	1363	11.14968	78.5987	451
+turakurgan	1	To‘rqao‘rg‘on	3698	40.99984	71.51162	448
+turakˌurgon	1	To‘rqao‘rg‘on	3698	40.99984	71.51162	448
+turalyur	1	Turaiyūr	1363	11.14968	78.5987	451
+turan	0	Turan	2848	52.14551	93.91728	374
+	0	Tūrān	1443	26.8726	56.0174	337
+	1	Da Nang	3766	16.06778	108.22083	611
+	1	Turanj	1246	43.97111	15.41139	305
+turan i russland	1	Turan	2848	52.14551	93.91728	374
+turangi	0	Turangi	2453	-38.99037	175.80837	360
+turania	0	Turania	1469	42.13517	13.00983	240
+turanj	0	Turanj	1246	43.97111	15.41139	305
+turanli	0	Turanlı	3454	39.27682	27.3246	100
+turano lodigiano	0	Turano Lodigiano	1466	45.24785	9.62221	309
+turanskiy	1	Turan	2848	52.14551	93.91728	374
+turany	0	Tuřany	734	49.14758	16.66798	371
+	0	Turany	3178	49.11754	19.04029	362
+turany nad vahom	1	Turany	3178	49.11754	19.04029	362
+turar ryskulov	0	Turar Ryskulov	1717	42.5334	70.3496	427
+turar rysqulov	1	Turar Ryskulov	1717	42.5334	70.3496	427
+turara ryskulova	1	Turar Ryskulov	1717	42.5334	70.3496	427
+turaru	0	Turaru	365	-3.6	-39.43333	419
+turas	1	Tours	1019	47.39484	0.70398	515
+	1	Tuřany	734	49.14758	16.66798	371
+turate	0	Turate	1466	45.65727	9.00424	393
+turau	0	Turaŭ	457	52.0683	27.735	349
+turayf	0	Ţurayf	2870	31.672	38.663	482
+	1	Turaif	2870	31.67252	38.66374	461
+turba	0	Turba	899	59.08306	24.225	304
+turbaco	0	Turbaco	646	10.32944	-75.41137	475
+turbah	1	Turabah	2871	21.21406	41.6331	437
+	2	At Turbah	3809	13.2127	44.12415	100
+turballe	2	La Turballe	1021	47.34569	-2.50699	364
+turbana	0	Turbaná	646	10.27169	-75.44222	401
+turbat	0	Turbat	2568	26.00122	63.04849	488
+turbat i haidari	1	Torbat-e Ḩeydarīyeh	1427	35.27401	59.21949	515
+turbat i shaikh jam	1	Torbat-e Jām	1427	35.244	60.6225	500
+turbati	1	Siliștea Snagovului	2764	44.7392	26.17942	337
+turbatu	1	Cetatea	2737	43.95105	25.9345	302
+turbatul	1	Cetatea	2737	43.95105	25.9345	302
+turbe	0	Turbe	234	44.24352	17.57499	368
+turbe sipi	1	Al Qaḩţānīyah	3272	37.029	41.54596	100
+turbel	1	Torbole sul Garda	1468	45.86951	10.87561	100
+turbental	1	Turbenthal	543	47.43633	8.84629	349
+turbenthal	0	Turbenthal	543	47.43633	8.84629	349
+turbet i haidari	1	Torbat-e Ḩeydarīyeh	1427	35.27401	59.21949	515
+turbie	2	La Turbie	1026	43.7454	7.40046	350
+turbigo	0	Turbigo	1466	45.53076	8.73671	386
+turbio	2	Yacimientos Río Turbio	126	-51.53642	-72.33786	382
+	2	Río Turbio	126	-51.53587	-72.33673	382
+turbiu	1	Turbiv	3592	49.34078	28.71831	379
+turbiv	0	Turbiv	3592	49.34078	28.71831	379
+turbiw	1	Turbiv	3592	49.34078	28.71831	379
+turbo	0	Turbo	644	8.09263	-76.72822	470
+	0	Turbo	1566	0.63367	35.04815	341
+turbov	1	Turbiv	3592	49.34078	28.71831	379
+turbow	1	Turbiv	3592	49.34078	28.71831	379
+turbuku	1	Türkbükü	3470	37.13322	27.37364	341
+turburea	0	Turburea	2766	44.71667	23.51667	367
+turburea de jos	1	Turburea	2766	44.71667	23.51667	367
+turc murfat	1	Siminoc	2760	44.16866	28.35277	301
+turcanske teplice	1	Turčianske Teplice	3178	48.86225	18.86048	379
+turceni	0	Turceni	2766	44.68333	23.36667	393
+turcenii de sus	1	Turceni	2766	44.68333	23.36667	393
+turcesc	2	Sacoşu Turcesc	2767	45.65194	21.42889	350
+turcesti	0	Turcești	2742	45.04023	23.86574	314
+turchi	0	Tūrchī	1422	36.98333	46.2	319
+turchjanske teplice	1	Turčianske Teplice	3178	48.86225	18.86048	379
+turchjanske tjeplice	1	Turčianske Teplice	3178	48.86225	18.86048	379
+turcia	0	Turcia	959	42.53431	-5.87844	308
+turcianske klacany	0	Turčianske Kľačany	3178	49.11627	18.94921	303
+turcianske teplice	0	Turčianske Teplice	3178	48.86225	18.86048	379
+turciansky svaty martin	1	Martin	3178	49.06651	18.92399	471
+turcinesti	0	Turcineşti	2766	45.093	23.30333	338
+turcio segunda seccion	0	Turcio Segunda Sección	2269	19.3659	-99.96053	303
+turcjanske tjeplice	1	Turčianske Teplice	3178	48.86225	18.86048	379
+turckheim	0	Turckheim	1018	48.08748	7.27707	358
+turcoaia	0	Turcoaia	2750	45.10904	28.18759	356
+turcu	1	Turku	987	60.45148	22.26869	532
+turcului	2	Podu Turcului	2749	46.2	27.38333	371
+	2	Odaia Turcului	2747	44.69777	25.45082	311
+turcundium	1	Tourcoing	1016	50.72391	3.16117	500
+turda	0	Turda	2762	46.56667	23.78333	464
+	0	Turda	2750	44.97501	28.62402	311
+	1	Torda	2776	45.58423	20.459	343
+turdan	0	Ţūrdān	1447	27.18783	60.43273	330
+turdas	0	Turdaş	2751	45.85	23.11667	329
+turdine	2	Pontcharra-sur-Turdine	1020	45.87413	4.48989	336
+turdossin	1	Tvrdošín	3178	49.337	19.556	394
+ture	1	Turre	947	37.15224	-1.89497	344
+tureac	0	Tureac	2756	47.22967	24.80589	339
+tureatca	1	Turiatka	3609	48.04474	26.14471	328
+turegano	0	Turégano	959	41.1561	-4.00696	306
+tureh	0	Tūreh	1434	34.04468	49.28836	336
+turehc bajary	1	Turets-Bayary	456	54.3785	26.6581	321
+turek	0	Turek	2584	52.01548	18.50055	447
+	2	Mari-Turek	2787	56.79012	49.62244	377
+turen	0	Tureň	3181	48.19126	17.38941	312
+	0	Turen	1291	-8.17295	112.6861	100
+	1	Turin	1467	45.07049	7.68682	593
+	1	Villa Bruzual	3719	9.33186	-69.11968	474
+turengi	1	Turenki	983	60.91667	24.63333	100
+tureni	0	Tureni	2762	46.62934	23.7024	341
+turenki	0	Turenki	983	60.91667	24.63333	100
+turenum	1	Trani	1460	41.27733	16.41011	473
+tures	2	Campo Tures	1468	46.90844	11.96036	331
+tureta	0	Tureta	2367	12.59367	5.54391	100
+turets bayary	0	Turets-Bayary	456	54.3785	26.6581	321
+turets boyary	1	Turets-Bayary	456	54.3785	26.6581	321
+tureyan	1	Tūrān	1443	26.8726	56.0174	337
+tureyf	1	Turaif	2870	31.67252	38.66374	461
+turfan	1	Turpan	611	42.94769	89.17886	544
+turfang	1	Turpan	611	42.94769	89.17886	544
+turgai	1	Torghay	1712	49.63072	63.49035	372
+turgaj	1	Torghay	1712	49.63072	63.49035	372
+turgalium	1	Trujillo	2500	-8.11599	-79.02998	603
+turgay	1	Torghay	1712	49.63072	63.49035	372
+turgehn	1	Havtsal	2120	50.1	91.66667	100
+turgel	1	Türi	903	58.80861	25.4325	371
+turgen	0	Turgen	1718	43.40056	77.59333	411
+	1	Havtsal	2120	50.1	91.66667	100
+turgen sumun	1	Chapchal	611	43.83555	81.14758	434
+turgenevka	0	Turgenevka	3586	44.69747	33.83007	314
+turgenevo	0	Turgenevo	2784	54.84555	46.32968	371
+turgi	0	Turgi	542	47.49201	8.25412	348
+turgianum	1	Torgiano	1475	43.02761	12.44015	345
+turgnano	2	Muzzana del Turgnano	1464	45.81799	13.12751	338
+turgojak	1	Turgoyak	2799	55.15	60.11833	336
+turgojaksk	1	Turgoyak	2799	55.15	60.11833	336
+turgojakskaja	1	Turgoyak	2799	55.15	60.11833	336
+turgovishhe	1	Târgovişte	2747	44.92543	25.4567	483
+	1	Targovishte	290	43.2512	26.57215	454
+turgovishte	1	Targovishte	290	43.2512	26.57215	454
+turgoviste	1	Targovishte	290	43.2512	26.57215	454
+turgoyak	0	Turgoyak	2799	55.15	60.11833	336
+turgu muresh	1	Târgu Mureş	2754	46.54245	24.55747	533
+turgu sekujesk	1	Târgu Secuiesc	2757	46	26.13333	430
+turgu zhiu	1	Târgu Jiu	2766	45.05	23.28333	487
+turgul mures	1	Târgu Mureş	2754	46.54245	24.55747	533
+turgun	0	Turgun	611	46.97933	89.84335	415
+turgun xiang	1	Turgun	611	46.97933	89.84335	415
+turgut	0	Turgut	3470	37.375	28.03111	332
+	0	Turgut	3458	38.62694	31.81083	100
+turgut oezal mahallesi	0	Turgut Özal Mahallesi	3461	39.89255	43.99357	274
+turgut ozal mahallesi	0	Turgut Özal Mahallesi	3461	39.89255	43.99357	274
+turgutlu	0	Turgutlu	3452	38.49533	27.6997	501
+	0	Turgutlu	3453	37.51217	35.80113	318
+turgutreis	0	Turgutreis	3470	37.01667	27.26667	422
+	1	Karatoprak	3470	37.01385	27.25893	100
+turhal	0	Turhal	3499	40.3875	36.08111	504
+turholm	1	Tullisaari	989	60.17989	25.03552	286
+turholt	1	Torhout	255	51.0656	3.10085	428
+turi	0	Turi	1460	40.91657	17.02038	407
+	0	Türi	903	58.80861	25.4325	371
+	1	Turin	1467	45.07049	7.68682	593
+turi bystry	1	Turia-Bystra	3599	48.65744	22.81154	317
+turi polana	1	Turia Poliana	3599	48.701	22.80458	317
+turi pyshma	1	Verkhnyaya Pyshma	2825	56.97047	60.58219	477
+turi remety	0	Tur'i Remety	3599	48.7155	22.59079	353
+turi tura	1	Verkhnyaya Tura	2825	58.36083	59.80667	403
+turia	0	Turia	2757	46.03333	26.05	359
+	2	Ribarroja del Turia	949	39.54595	-0.57069	434
+turia bystra	0	Turia-Bystra	3599	48.65744	22.81154	317
+turia poliana	0	Turia Poliana	3599	48.701	22.80458	317
+turiac	1	Turriaco	1464	45.82119	13.44369	344
+turiacu	0	Turiaçu	362	-1.66333	-45.37167	457
+turialba	1	Turrialba	677	9.90371	-83.68361	446
+turian	1	Tūrān	1443	26.8726	56.0174	337
+turiasso	1	Tarazona	956	41.90475	-1.72678	405
+turiassu	1	Turiaçu	362	-1.66333	-45.37167	457
+turiatka	0	Turiatka	3609	48.04474	26.14471	328
+turicato	0	Turicato	2294	19.05411	-101.41979	333
+turicja	1	Turytsia	3599	48.72732	22.63884	304
+turicuaro	0	Turícuaro	2294	19.57173	-101.93911	353
+turicum	1	Zürich	543	47.36667	8.55	562
+turif	1	Turriff	1039	57.5384	-2.45932	371
+turiisk	0	Turiisk	3604	51.08724	24.5262	376
+turija	0	Turija	2775	44.52273	21.63945	302
+turijn	1	Turin	1467	45.07049	7.68682	593
+turijsk	1	Turiisk	3604	51.08724	24.5262	376
+turikato	1	Turicato	2294	19.05411	-101.41979	333
+turikesreet	1	Sherrill	3645	43.07368	-75.59824	349
+turikuaro	1	Turícuaro	2294	19.57173	-101.93911	353
+turilandia	0	Turilândia	362	-2.22031	-45.30643	450
+turim	1	Turin	1467	45.07049	7.68682	593
+turin	0	Turin	1467	45.07049	7.68682	593
+	0	Turín	3253	13.96639	-89.76611	407
+	2	Cit Turin	1467	45.07431	7.65914	380
+turin golin sume	1	Baruunturuun	2120	49.65963	94.40414	100
+turina	1	Turin	1467	45.07049	7.68682	593
+turinas	1	Turin	1467	45.07049	7.68682	593
+turino	1	Turin	1467	45.07049	7.68682	593
+turinsk	0	Turinsk	2825	58.04575	63.69605	427
+turinskaja sloboda	1	Turinskaya Sloboda	2825	57.62125	64.38252	378
+turinskaya kultbaza	1	Tura	2838	64.27769	100.21849	374
+turinskaya kutbaza	1	Tura	2838	64.27769	100.21849	374
+turinskaya sloboda	0	Turinskaya Sloboda	2825	57.62125	64.38252	378
+turinskiy	1	Krasnoturinsk	2825	59.7666	60.2086	480
+turinu	1	Turin	1467	45.07049	7.68682	593
+turis	0	Turís	949	39.38333	-0.7	373
+turisk	1	Turiisk	3604	51.08724	24.5262	376
+turisticheskogo pansionata klyazminskoe vodohranilische	2	Poselok Turisticheskogo pansionata "Klyazminskoe vodohranilische"	2788	55.99507	37.67199	318
+turitg	1	Zürich	543	47.36667	8.55	562
+turitsa	1	Turytsia	3599	48.72732	22.63884	304
+turiuba	0	Turiúba	373	-20.94919	-50.10774	326
+turiv	1	Turaŭ	457	52.0683	27.735	349
+turiya	0	Turiya	1377	21.7358	79.3675	330
+turiyan	1	Tūrān	1443	26.8726	56.0174	337
+turiysk	1	Turiisk	3604	51.08724	24.5262	376
+turja bistra	1	Turia-Bystra	3599	48.65744	22.81154	317
+turja pasika	1	Tur'ya Pasika	3599	48.68507	22.68368	353
+turja poljana	1	Turia Poliana	3599	48.701	22.80458	317
+turjaci	0	Turjaci	1236	43.65	16.66917	301
+turjake	1	Turjaci	1236	43.65	16.66917	301
+turjatka	1	Turiatka	3609	48.04474	26.14471	328
+turjavagas	1	Tur'ya Pasika	3599	48.68507	22.68368	353
+turje	0	Türje	1282	46.98366	17.10742	327
+turk	1	Angren	3694	41.01667	70.14361	528
+	2	’Aïn el Turk	840	35.74381	-0.7693	456
+	2	Mir Pur Turk	1393	28.70493	77.26424	428
+turk khalagi	1	Torkālakī	1417	32.24367	48.84688	376
+turka	0	Turka	3590	49.15355	23.02934	387
+	0	Turka	2849	52.9492	108.2217	317
+turkabad	1	Torkābād	1444	32.34141	53.96834	357
+turkakpinar	1	Akpınar	3502	39.45005	33.96484	100
+turkan	0	Türkan	190	40.3646	50.22075	399
+turkayamjal	1	Yamjāl	1367	17.26944	78.57667	420
+turkbesli	1	Mengen	3513	40.93877	32.07642	100
+turkbuku	0	Türkbükü	3470	37.13322	27.37364	341
+turkeli	0	Türkeli	3524	41.94764	34.33861	392
+turkenfeld	0	Türkenfeld	747	48.10531	11.08303	353
+turkenivka	1	Malynivka	3593	47.67951	36.48115	295
+turkenovka	1	Malynivka	3593	47.67951	36.48115	295
+turkestan	1	Turkistan	1717	43.29458	68.25685	536
+turkeve	0	Túrkeve	1268	47.1	20.75	400
+turkey	1	New Providence	3637	40.69843	-74.40154	410
+turkey foot mine	1	Manchester	3627	40.937	-81.56929	331	Summit County
+turkey street	1	Sherrill	3645	43.07368	-75.59824	349
+turkey tail	1	Glen Alpine	3636	35.72902	-81.77927	318
+turkeys neck	1	Gassville	3630	36.28312	-92.49405	333
+turkeytown	1	Magnolia	3637	39.85456	-75.03906	363	Camden County
+turkhal	1	Turhal	3499	40.3875	36.08111	504
+turkheim	0	Türkheim	747	48.06401	10.64156	382
+	1	Turckheim	1018	48.08748	7.27707	358
+turki	0	Turki	2823	51.98692	43.27482	383
+	1	Tourki	3423	36.57666	10.51632	356
+turki garakilisa	1	Akhurik	86	40.74212	43.77674	304
+turki gharakilisa	1	Akhurik	86	40.74212	43.77674	304
+turki karakilisa	1	Akhurik	86	40.74212	43.77674	304
+turkinski	1	Turka	2849	52.9492	108.2217	317
+turkisch betsche	1	Novi Bečej	2776	45.59861	20.13556	100
+turkistan	0	Turkistan	1717	43.29458	68.25685	536
+turkiston	1	Turkistan	1717	43.29458	68.25685	536
+turkler	0	Türkler	3450	36.60198	31.82067	386
+turkmanabad	1	Türkmenabat	3418	39.07328	63.57861	536
+turkmanbasi	1	Türkmenbaşy	3412	40.02216	52.95517	496	40.02° N 52.96° E
+turkmanboshi	1	Türkmenbaşy	3412	40.02216	52.95517	496	40.02° N 52.96° E
+turkmanchai	1	Torkamān	1420	37.5853	47.3896	387
+turkmanobod	1	Türkmenabat	3418	39.07328	63.57861	536
+turkmen kala	1	Türkmengala	3416	37.42469	62.33821	422
+turkmenabad	1	Türkmenabat	3418	39.07328	63.57861	536
+turkmenabat	0	Türkmenabat	3418	39.07328	63.57861	536
+turkmenabatas	1	Türkmenabat	3418	39.07328	63.57861	536
+turkmenbachi	1	Türkmenbaşy	3412	40.02216	52.95517	496	40.02° N 52.96° E
+turkmenbashi	1	Türkmenbaşy	3412	40.02216	52.95517	496	40.02° N 52.96° E
+turkmenbashy	1	Türkmenbaşy	3412	40.02216	52.95517	496	40.02° N 52.96° E
+turkmenbasi	1	Türkmenbaşy	3412	40.02216	52.95517	496	40.02° N 52.96° E
+turkmenbasis	1	Türkmenbaşy	3412	40.02216	52.95517	496	40.02° N 52.96° E
+turkmenbasy	0	Türkmenbaşy	3412	40.02216	52.95517	496	40.02° N 52.96° E
+	0	Türkmenbaşy	3412	40.00857	53.11245	387	40.01° N 53.11° E
+	2	Saparmyrat Türkmenbaşy	3415	42.37986	58.814	432
+turkmenbaszy	1	Türkmenbaşy	3412	40.02216	52.95517	496	40.02° N 52.96° E
+turkmengala	0	Türkmengala	3416	37.42469	62.33821	422
+turkmengala district	1	Türkmengala	3416	37.42469	62.33821	422
+turkmenhacikoyu	1	Çekerek	3463	40.07306	35.49472	403
+turkmenistan	0	Türkmenistan	3413	38.19906	57.94987	389
+	1	Gämi	3413	37.90735	58.47039	426
+turko	1	Turka	3590	49.15355	23.02934	387
+turkoan	1	Tourcoing	1016	50.72391	3.16117	500
+turkoglu	0	Türkoğlu	3481	37.38649	36.84262	100
+turku	0	Turku	987	60.45148	22.26869	532
+turku harbour	1	Turun satama	987	60.4352	22.2229	290
+turkuehn	1	Tourcoing	1016	50.72391	3.16117	500
+turkuen	1	Tourcoing	1016	50.72391	3.16117	500
+turkyany	1	Türkan	190	40.3646	50.22075	399
+turla akkerman	1	Bilhorod-Dnistrovskyi	3591	46.19484	30.34827	468
+turlak	1	Tsar Kaloyan	277	43.61667	26.25	360
+turlaki	1	Vypasne	3591	46.19092	30.25615	389
+turlavil	1	Tourlaville	1023	49.63829	-1.56639	426
+turleque	0	Turleque	951	39.60138	-3.61404	297
+turles	1	Thurles	1328	52.68194	-7.80222	390
+turley	0	Turley	3638	36.24204	-95.97583	344
+turli	1	Turley	3638	36.24204	-95.97583	344
+turlock	0	Turlock	3656	37.49466	-120.84659	486
+turlok	1	Turlock	3656	37.49466	-120.84659	486
+turloko	1	Turlock	3656	37.49466	-120.84659	486
+turluianu	0	Turluianu	2749	46.45298	26.64607	306
+turluk	0	Turluk	3486	37.00264	38.93919	316
+turmakadi	1	Toormakeady	1330	53.65	-9.36667	301
+turmalina	0	Turmalina	378	-17.28556	-42.73	430
+	0	Turmalina	373	-20.05167	-50.47611	323
+turmas aya	1	Turmus‘ayyā	2669	32.03538	35.28564	357
+turmay	1	Tōrmay	21	33.68847	68.40205	100
+turmeque	0	Turmequé	642	5.3236	-73.49067	346
+turmequo	1	Turmequé	642	5.3236	-73.49067	346
+turmeras	1	Turmero	3718	10.22856	-67.47421	554
+turmeric city	1	Sāngli	1369	16.85438	74.56417	578
+turmero	0	Turmero	3718	10.22856	-67.47421	554
+turmi	0	Turmi	968	4.96667	36.48333	304
+turmitz	1	Trmice	738	50.64286	13.99449	346
+turmosaayya	1	Turmus‘ayyā	2669	32.03538	35.28564	357
+turmus aiya	1	Turmus‘ayyā	2669	32.03538	35.28564	357
+turmus ayya	1	Turmus‘ayyā	2669	32.03538	35.28564	357
+turmus ayyah	1	Turmus‘ayyā	2669	32.03538	35.28564	357
+turmusayya	0	Turmus‘ayyā	2669	32.03538	35.28564	357
+turn	1	Angren	3694	41.01667	70.14361	528
+	2	Tibbetts Turn	1693	19.73345	-79.78374	312
+	2	Bell's Turn	476	47.59307	-52.72956	272
+turna	1	Trenčianska Turná	3180	48.85141	18.01974	355
+turna nad bodvou	0	Turňa nad Bodvou	3175	48.59999	20.88093	357
+turnacum	1	Tournai	256	50.60715	3.38932	484
+turnan an bri	1	Tournan-en-Brie	1024	48.74146	2.772	392
+turnastone	0	Turnastone	1038	52.02398	-2.94833	100
+turnasuyu	0	Turnasuyu	3511	40.975	37.991	338
+	1	Gülyalı	3511	40.96153	38.04937	100
+turnau	0	Turnau	145	47.55776	15.33739	298
+	1	Turnov	741	50.58356	15.15186	416

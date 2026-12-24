@@ -1,0 +1,1286 @@
+#9b12d0181f73
+felidu	1	Felidhoo	2261	3.47182	73.54699	274
+felie	1	Velen	751	51.89447	6.98807	412
+feliksdorf	1	Felixdorf	143	47.88159	16.24208	366
+felin	1	Viljandi	897	58.36319	25.59159	424
+	1	Velen	751	51.89447	6.98807	412
+felina	0	Felina	1463	44.45478	10.46067	317
+felines	0	Félines	1020	45.31668	4.72836	307
+felingi	1	Sillingy	1020	45.94781	6.04415	351
+felinheli	1	Y Felinheli	1037	53.18737	-4.20476	336
+felino	0	Felino	1463	44.69902	10.23828	363
+felipe	1	San Felipe Quiriceo	2286	20.44336	-101.28877	302
+	2	San Felipe	3715	10.3401	-68.74297	531
+	2	San Felipe	586	-32.74976	-70.72584	477
+	2	San Felipe	2286	21.47882	-101.21581	445
+	2	San Felipe	678	9.90444	-84.1062	440
+	2	San Felipe	1153	14.62304	-91.595	439
+	2	São Felipe	369	-12.84722	-39.08944	431
+	2	San Felipe	2293	31.02526	-114.84173	422
+	2	Poblacion – San Felipe	2549	15.06222	120.07	418
+	2	São Felipe	369	-14.84011	-41.39483	398	Caraíbas
+	2	San Felipe	2292	25.69278	-103.3825	366
+	2	San Felipe	2559	14.0184	122.9295	349
+	2	San Felipe	2549	15.82608	120.59755	341
+	2	El Rincón de San Felipe (Tercera Manzana San Felipe)	2294	19.50639	-100.37278	329
+	2	San Felipe	461	17.873	-88.77334	328
+	2	San Felipe	2278	21.56344	-88.23284	326
+	2	San Felipe	2488	8.95118	-79.53726	321
+	2	San Felipe	2496	-5.77044	-79.31372	259
+felipe angeles	0	Felipe Ángeles	2291	25.86805	-109.04064	315
+	1	Colonia Felipe Ángeles	2290	28.38573	-105.51252	310
+	1	Colonia Felipe Ángeles	2289	22.5459	-102.79308	302
+	2	Colonia Felipe Ángeles	2273	20.05417	-98.41861	331
+felipe angeles los angeles	2	General Felipe Ángeles (Los Ángeles)	2273	19.8975	-98.92611	358
+felipe ankheles	1	Felipe Ángeles	2291	25.86805	-109.04064	315
+felipe aztatan	2	San Felipe Aztatán	2295	22.38384	-105.41897	366
+felipe camarao	1	São Gonçalo do Amarante	364	-5.79333	-35.32944	506
+felipe carillo puerto	1	Felipe Carrillo Puerto	2279	19.5775	-88.04529	441
+felipe carrillo puerto	0	Felipe Carrillo Puerto	2279	19.5775	-88.04529	441
+	0	Felipe Carrillo Puerto	2294	19.16108	-102.70687	401	Buenavista
+	0	Felipe Carrillo Puerto	2271	20.13735	-96.95238	359
+	0	Felipe Carrillo Puerto	2292	24.33283	-104.01083	331
+	0	Felipe Carrillo Puerto	2295	21.1322	-104.86082	307
+	0	Felipe Carrillo Puerto	2282	19.39922	-97.8552	304
+	0	Felipe Carrillo Puerto	2294	19.89711	-101.0379	302	Álvaro Obregón
+felipe castellanos diaz san pedro	2	Capitán Felipe Castellanos Díaz (San Pedro)	2281	17.77306	-91.1475	324
+felipe cihualtepec	2	San Felipe Cihualtepec	2275	17.47763	-95.36767	332
+felipe coamango	2	San Felipe Coamango	2269	19.85902	-99.60675	367
+felipe de hijar	2	San Felipe de Híjar	2288	20.90119	-104.72164	309
+felipe de jesus	2	San Felipe de Jesús	2287	29.86255	-110.23868	260
+felipe de los herreros	2	San Felipe de los Herreros	2294	19.61701	-102.18128	328
+felipe de ona	2	San Felipe de Oña	889	-3.46986	-79.15436	100
+felipe del progreso	2	San Felipe del Progreso	2269	19.7133	-99.9529	364
+felipe doeste	2	São Felipe d'Oeste	384	-11.9025	-61.50222	372
+felipe dominguez suarez	2	General Luis Felipe Domínguez Suárez	2281	17.65639	-91.53667	302
+felipe guerra	0	Felipe Guerra	364	-5.59703	-37.69766	377
+felipe hidalgo	2	San Felipe Hidalgo	2272	19.46792	-98.55898	319
+felipe jalapa de diaz	2	San Felipe Jalapa de Díaz	2275	18.0712	-96.53562	379
+felipe karrilo puehrto	1	Felipe Carrillo Puerto	2279	19.5775	-88.04529	441
+	1	Felipe Carrillo Puerto	2294	19.16108	-102.70687	401	Buenavista
+	1	Felipe Carrillo Puerto	2271	20.13735	-96.95238	359
+	1	Felipe Carrillo Puerto	2292	24.33283	-104.01083	331
+	1	Felipe Carrillo Puerto	2295	21.1322	-104.86082	307
+	1	Felipe Carrillo Puerto	2282	19.39922	-97.8552	304
+	1	Felipe Carrillo Puerto	2294	19.89711	-101.0379	302	Álvaro Obregón
+felipe los alzati colonia nueva	2	San Felipe los Alzati (Colonia Nueva)	2294	19.48972	-100.37389	344
+felipe neri cuatepec	0	Felipe Neri (Cuatepec)	2277	19.03944	-98.94361	313
+felipe neri kuatepek	1	Felipe Neri (Cuatepec)	2277	19.03944	-98.94361	313
+felipe old	2	San Felipe Old	2549	15.5014	120.9078	357
+felipe orizatlan	2	San Felipe Orizatlán	2273	21.17106	-98.60776	383
+felipe otlaltepec	2	San Felipe Otlaltepec	2272	18.40152	-97.90786	328
+felipe pescador	1	Cañitas de Felipe Pescador	2289	23.60684	-102.72627	379
+felipe pueblo	2	San Felipe Pueblo	3657	35.43392	-106.44669	338
+felipe pueblo nuevo	2	San Felipe Pueblo Nuevo	2269	19.76778	-99.75833	326
+felipe quiriceo	2	San Felipe Quiriceo	2286	20.44336	-101.28877	302
+felipe santiago	2	San Felipe Santiago	2269	19.38932	-100.10679	352
+felipe sultepec	2	San Felipe Sultepec	2282	19.59083	-98.61528	305
+felipe tejalapam	2	San Felipe Tejalápam	2275	17.11134	-96.8542	337
+felipe teotitlan	2	San Felipe Teotitlán	2269	19.80286	-98.70154	360
+felipe tercera manzana san felipe	2	El Rincón de San Felipe (Tercera Manzana San Felipe)	2294	19.50639	-100.37278	329
+felipe tilpam	2	San Felipe Tílpam	2275	18.18889	-96.58639	305
+felipe tizapa	2	San Felipe Tizapa	2274	15.2768	-92.61329	304
+felipe tlalmimilolpan	2	San Felipe Tlalmimilolpan	2269	19.23773	-99.64354	398
+felipe usila	2	San Felipe Usila	2275	17.88546	-96.52684	369
+felipe villanueva	2	Tecámac de Felipe Villanueva	2269	19.71306	-98.96833	420
+felipe yofre	0	Felipe Yofré	115	-29.10339	-58.34124	329
+felisberto caldeira	1	São Gonçalo do Rio Preto	378	-18.00325	-43.37972	348
+felisberto caldeiro	1	São Gonçalo do Rio Preto	378	-18.00325	-43.37972	348
+felisburgo	0	Felisburgo	378	-16.63861	-40.76139	381
+felisval	1	Saint-Félicien	1020	45.086	4.62738	310
+felitto	0	Felitto	1461	40.37351	15.24306	291
+feliu davall	2	Saint-Féliu-d'Avall	1027	42.68168	2.73814	339
+feliu de codines	2	Sant Feliu de Codines	964	41.7	2.16667	100
+feliu de guixols	2	Sant Feliu de Guíxols	964	41.78333	3.03333	434
+feliu de llobregat	2	Sant Feliu de Llobregat	964	41.38333	2.05	463
+feliu de lobregat	1	Sant Feliu de Llobregat	964	41.38333	2.05	463
+feliu de pallerols	2	Sant Feliu de Pallerols	964	42.07708	2.50935	100
+feliu sasserra	2	Sant Feliu Sasserra	964	41.95	2.03333	100
+felix	2	Camocim de São Félix	360	-8.35861	-35.76194	426
+	2	Salgado de São Félix	359	-7.35694	-35.44056	408
+	2	São Félix	369	-12.60472	-38.97222	404
+	2	Saint-Félix	1020	45.80269	5.97714	325
+	2	San Félix	3684	-32.34631	-58.10094	324
+	2	San Félix	2483	8.29325	-81.86916	303
+felix da marinha	2	São Félix da Marinha	2683	41.03555	-8.62259	407
+felix de balsas	2	São Félix de Balsas	362	-7.08278	-44.81306	364
+felix de minas	2	São Félix de Minas	378	-18.59078	-41.488	351
+felix de valois	2	Saint-Félix-de-Valois	470	46.16977	-73.42525	378
+felix do araguaia	2	São Félix do Araguaia	382	-11.61722	-50.66944	416
+felix do coribe	2	São Félix do Coribe	369	-13.40056	-44.19472	418
+felix do piaui	2	São Félix do Piauí	367	-5.9325	-42.11389	346
+felix do tocantins	2	São Félix do Tocantins	361	-10.16833	-46.65944	328
+felix do xingu	2	São Félix do Xingu	363	-6.64472	-51.995	512
+felix hidalgo	2	San Félix Hidalgo	2272	18.89888	-98.39908	321
+felix lauragais	2	Saint-Félix-Lauragais	1027	43.44898	1.88756	318
+felix meritisbuurt	0	Felix Meritisbuurt	2409	52.37145	4.88588	303
+felix rijo	2	San Félix Rijo	2272	18.62028	-98.55028	305
+felixdorf	0	Felixdorf	143	47.88159	16.24208	366
+felixlandia	0	Felixlândia	378	-18.75806	-44.89889	415
+felixstow	0	Felixstow	152	-34.88902	138.64696	306
+felixstowe	0	Felixstowe	1038	51.96375	1.3511	439
+felixton	0	Felixton	3847	-28.82957	31.89125	309
+feliz	0	Feliz	380	-29.45083	-51.30639	414
+	1	Hagerman	3657	33.11511	-104.32691	310
+	2	Porto Feliz	373	-23.21472	-47.52389	473
+	2	Espera Feliz	378	-20.65028	-41.90722	438
+	2	Alto Feliz	380	-29.39194	-51.31222	349
+feliz deserto	0	Feliz Deserto	366	-10.29194	-36.30611	361
+feliz do deserto	1	Feliz Deserto	366	-10.29194	-36.30611	361
+feliz natal	0	Feliz Natal	382	-12.38611	-54.91972	402
+felizzano	0	Felizzano	1467	44.89935	8.43584	336
+felkermarkt	1	Völkermarkt	147	46.66222	14.63444	367
+felkhajm	1	Fellheim	747	48.0728	10.15224	308
+felklingen	1	Völklingen	758	49.25162	6.85873	461
+fell	0	Fell	749	49.76667	6.78333	337
+fellach	2	Untere Fellach	147	46.62504	13.82681	324
+fellahiye	1	Felahiye	3474	39.09056	35.56722	376
+fellbach	0	Fellbach	748	48.80912	9.27697	464
+fellbakh	1	Fellbach	748	48.80912	9.27697	464
+fellberg	1	Vellberg	748	49.0843	9.87914	363
+fellegara	0	Fellegara	1463	44.61052	10.697	301
+fellerdilln	0	Fellerdilln	746	50.79433	8.20335	308
+felleren	1	Fellering	1018	47.89659	6.98552	321
+felleri	1	Felleries	1016	50.14719	4.03322	317
+felleries	0	Felleries	1016	50.14719	4.03322	317
+fellering	0	Fellering	1018	47.89659	6.98552	321
+felleringen	1	Fellering	1018	47.89659	6.98552	321
+felletin	0	Felletin	1015	45.88415	2.17335	337
+fellheim	0	Fellheim	747	48.0728	10.15224	308
+fellin	1	Viljandi	897	58.36319	25.59159	424
+felline	0	Felline	1460	39.93651	18.11822	317
+felling	0	Felling	1038	54.95297	-1.57152	454
+fellingsbro	0	Fellingsbro	2938	59.43333	15.58333	317
+fellini	1	Felline	1460	39.93651	18.11822	317
+fellkhajm	1	Fellheim	747	48.0728	10.15224	308
+fellmar	1	Vellmar	746	51.35806	9.47974	427
+fells	2	Essex Fells	3637	40.82454	-74.28459	334
+fells point	0	Fells Point	3626	39.28261	-76.5933	370
+	2	Upper Fells Point	3626	39.28796	-76.58888	330
+fellsburg	0	Fellsburg	3639	40.18313	-79.82421	308
+fellsmer	1	Fellsmere	3621	27.76781	-80.60144	374
+fellsmere	0	Fellsmere	3621	27.76781	-80.60144	374
+felluce	1	Al Fallūjah	1409	33.34913	43.78599	528
+felm	0	Felm	756	54.41034	10.06119	306
+felmar	1	Vellmar	746	51.35806	9.47974	427
+felnac	0	Felnac	2746	46.11667	21.15	371
+felonica	0	Felonica	1466	44.97898	11.3537	301
+felonika	1	Felonica	1466	44.97898	11.3537	301
+feloon	1	Feiluan	626	26.5625	119.5975	350
+felp	1	Velp	2411	51.995	5.97361	425
+felpke	1	Velpke	754	52.40797	10.93637	365
+felps	1	Phelps	3645	42.95756	-77.05747	329
+fels	1	Fels am Wagram	143	48.43333	15.81667	322
+	1	Larochette	1824	49.78362	6.21891	315
+fels am wagram	0	Fels am Wagram	143	48.43333	15.81667	322
+felsberg	0	Felsberg	746	51.13763	9.42139	405
+	0	Felsberg	544	46.84566	9.47588	332
+felsberg gr	1	Felsberg	544	46.84566	9.47588	332
+felshe kerepets	1	Verkhnii Koropets	3599	48.43167	22.78738	314
+felshepakon	1	Felsőpakony	1276	47.34329	19.23698	357
+felshjopakon	1	Felsőpakony	1276	47.34329	19.23698	357
+felshjosentivan	1	Felsőszentiván	1275	46.19713	19.18686	330
+felshtin	1	Skelivka	3590	49.53686	22.96664	303
+	1	Hvardiiske	3603	49.33623	26.7035	100
+felshtyn	1	Skelivka	3590	49.53686	22.96664	303
+felsmere	1	Fellsmere	3621	27.76781	-80.60144	374
+felsmir	1	Fellsmere	3621	27.76781	-80.60144	374
+felso kovil	1	Kovilj	2776	45.23422	20.02327	372
+felso szeli	1	Horné Saliby	3177	48.12311	17.7589	351
+felsoapsa	1	Verkhnye Vodyane	3599	48.00384	23.9599	372
+felsoaradi	1	Aradac	2776	45.38346	20.30137	358
+felsobanya	1	Baia Sprie	2771	47.66189	23.69215	422
+felsoboldogfalva	1	Feliceni	2748	46.26667	25.26667	348
+felsobudak	1	Budacu de Sus	2756	47.06118	24.65752	320
+felsobulzesd	1	Bulzeștii de Sus	2751	46.3007	22.76118	176
+felsocsertes	1	Certeju de Sus	2751	45.96667	22.96667	354
+felsodomonya	1	Onokivtsi	3599	48.65695	22.34183	334
+felsoelemer	1	Elemir	2776	45.44263	20.30003	370
+felsofuld	1	Fildu de Jos	2745	46.93333	23.06667	316
+felsogirda	1	Gârda de Sus	2741	46.45	22.81667	326
+felsogod	1	Göd	1276	47.68324	19.13417	434
+felsohegy	1	Gornji Breg	2776	45.91995	20.01766	341
+felsoittebe	1	Srpski Itebej	2776	45.56715	20.7135	352
+felsokabol	1	Kovilj	2776	45.23422	20.02327	372
+felsokimpany	1	Câmpani	2765	46.51415	22.52186	301
+felsokozpont	1	Balástya	1273	46.42277	20.00816	354
+felsokristyor	1	Criştioru de Jos	2765	46.41937	22.53457	256
+felsolaszlo	1	Oberloisdorf	146	47.44736	16.50764	292
+felsolendva	1	Grad	3127	46.79762	16.09837	284
+felsolipnica	1	Lipnica Mała	2574	49.51507	19.63497	341
+felsoloevo	1	Oberschützen	146	47.35138	16.20732	307
+felsolovo	1	Oberschützen	146	47.35138	16.20732	307
+felsomedves	1	Kleinmürbisch	146	47.03299	16.32448	236
+felsomezos	1	Câmpani	2765	46.51415	22.52186	301
+felsonyarad	0	Felsőnyárád	1271	48.33333	20.6	303
+felsoor	1	Oberwart	146	47.28971	16.20595	389
+felsopakony	0	Felsőpakony	1276	47.34329	19.23698	357
+felsopulya	1	Oberpullendorf	146	47.50352	16.50447	333
+felsorakos	0	Felsőrákos	1277	47.496	19.16032	362
+felsorepa	1	Vătava	2754	46.96667	24.76667	332
+felsorona	1	Rona de Sus	2771	47.9	24.05	367
+felsosegesd	1	Segesd	1281	46.34142	17.35132	343
+felsosofalva	1	Ocna de Sus	2748	46.52729	25.15131	316
+felsoszelistye	1	Săliştea de Sus	2771	47.65	24.35	371
+felsoszentivan	0	Felsőszentiván	1275	46.19713	19.18686	330
+felsoszombatfalva	1	Sâmbăta de Sus	2743	45.76178	24.82053	317
+felsoszoos	1	Suciu de Sus	2771	47.43333	24.03333	379
+felsotag	0	Felsőtag	1276	47.38927	19.09277	308
+felsotarkany	0	Felsőtárkány	1270	47.96667	20.41667	351
+felsovidra	1	Avram Iancu	2741	46.38333	22.78333	326
+felsoviso	1	Vişeu de Sus	2771	47.7079	24.42953	419
+felsovizkoez	1	Svidník	3174	49.30819	21.5703	399
+felsovizkoz	1	Svidník	3174	49.30819	21.5703	399
+felsozsolca	0	Felsőzsolca	1271	48.1	20.86667	385
+felsozubrica	1	Zubrzyca Górna	2574	49.56174	19.64973	348
+felsteen	1	Skelivka	3590	49.53686	22.96664	303
+felstin	1	Skelivka	3590	49.53686	22.96664	303
+felszerfalva	1	Hirm	146	47.78652	16.4546	306
+felsztyn	1	Skelivka	3590	49.53686	22.96664	303
+	1	Hvardiiske	3603	49.33623	26.7035	100
+felten	1	Velten	753	52.68852	13.17682	406
+	1	Felletin	1015	45.88415	2.17335	337
+feltham	0	Feltham	1038	51.4462	-0.41388	480
+felticenis	1	Fălticeni	2734	47.45	26.3	447
+feltichen	1	Fălticeni	2734	47.45	26.3	447
+feltkhajm	1	Veltheim	754	52.21874	10.68327	302
+felton	0	Felton	3656	37.05134	-122.0733	361
+	0	Felton	3620	39.00845	-75.57798	315
+	0	Felton	1038	55.29768	-1.71143	306
+felton depot	1	Felton	3656	37.05134	-122.0733	361
+felton junction	1	Felton	3656	37.05134	-122.0733	361
+felton station	1	Felton	3656	37.05134	-122.0733	361
+feltonville	1	Hudson	3642	42.39176	-71.56618	417
+feltorony	1	Halbturn	146	47.87019	16.97542	327
+feltre	0	Feltre	1462	46.02085	11.90031	414
+feltria	2	Macerata Feltria	1472	43.80285	12.44204	317
+	2	Sant'Agata Feltria	1463	43.86282	12.2069	296
+feltun	1	Felton	3656	37.05134	-122.0733	361
+feltwell	0	Feltwell	1038	52.48581	0.51945	342
+feluce	1	Al Fallūjah	1409	33.34913	43.78599	528
+feludja	1	Al Fallūjah	1409	33.34913	43.78599	528
+feluja	1	Al Fallūjah	1409	33.34913	43.78599	528
+feluy	0	Feluy	256	50.56258	4.25098	341
+felvinc	1	Unirea	2741	46.40387	23.81314	359
+fem	1	Faimes	256	50.66252	5.26005	353
+femarn	1	Fehmarn	756	54.4378	11.19352	412
+femarnas	1	Fehmarn	756	54.4378	11.19352	412
+femern	1	Fehmarn	756	54.4378	11.19352	412
+femmine	2	Isola delle Femmine	1458	38.19123	13.24691	385
+fen hsi	1	Yong’an	620	36.65762	111.56643	100	Linfen Shi
+fen hsi hsien	1	Yong’an	620	36.65762	111.56643	100	Linfen Shi
+fen hsi hsien cheng	1	Yong’an	620	36.65762	111.56643	100	Linfen Shi
+fen hsin	1	Fengchuan	635	28.7	115.38333	100
+fen i	1	Fenyi	635	27.81117	114.66805	477
+fen i chen	1	Fenyi	635	27.81117	114.66805	477
+fen ling	1	Fanling	1214	22.49487	114.13949	542
+fen shui ling	1	Fenshui	624	30.7197	108.08333	478
+fen yong su	1	Hengyang	623	26.88946	112.61888	603
+fenaes da luz	1	Fenais da Luz	2689	37.8249	-25.64229	331
+fenaes dajuda	1	Fenais da Ajuda	2689	37.85128	-25.32406	306
+fenaes dajuda achadinha	1	Fenais da Ajuda	2689	37.85128	-25.32406	306
+fenain	0	Fenain	1016	50.36667	3.3	373
+fenais da ajuda	0	Fenais da Ajuda	2689	37.85128	-25.32406	306
+fenais da luz	0	Fenais da Luz	2689	37.8249	-25.64229	331
+fenais dajuda	1	Fenais da Ajuda	2689	37.85128	-25.32406	306
+fenay	0	Fénay	1025	47.23185	5.06211	311
+fendakumie	1	Al Fandaqūmīyah	2669	32.3206	35.20329	352
+fendakumiyeh	1	Al Fandaqūmīyah	2669	32.3206	35.20329	352
+fendalton	0	Fendalton	2451	-43.51667	172.6	369
+fendels	0	Fendels	149	47.0539	10.67777	249
+fendou	0	Fendou	638	46.64142	124.86283	505	Daqing Shi
+	0	Fendou	638	47.40955	129.42822	100	Yichun Shi
+	1	Hengshan	638	45.20837	130.89808	522
+fendou jiedao	1	Fendou	638	46.64142	124.86283	505	Daqing Shi
+	1	Fendou	638	47.40955	129.42822	100	Yichun Shi
+fene	0	Fene	962	43.45	-8.15	415
+	1	Feneu	1021	47.57211	-0.59321	328
+	1	Fénay	1025	47.23185	5.06211	311
+fenegro	0	Fenegrò	1466	45.70157	8.99964	349
+fenelon falls	0	Fenelon Falls	469	44.53342	-78.74957	328
+fenen	1	Fenain	1016	50.36667	3.3	373
+fener	1	Fenerköy	3503	41.15119	28.23577	318
+fenerive	1	Fenoarivo Atsinanana	1974	-17.38095	49.40826	465
+fenerive atsinanana	1	Fenoarivo Atsinanana	1974	-17.38095	49.40826	465
+fenerive est	1	Fenoarivo Atsinanana	1974	-17.38095	49.40826	465
+fenerkoey	0	Fenerköy	3503	41.15119	28.23577	318
+fenerkoy	0	Fenerköy	3503	41.15119	28.23577	318
+fenes	0	Feneș	2741	46.10431	23.29511	307
+	1	Finiş	2765	46.63333	22.31667	356
+fenestrehle	1	Fenestrelle	1467	45.03594	7.04941	251
+fenestrele	1	Fenestrelle	1467	45.03594	7.04941	251
+fenestrelle	0	Fenestrelle	1467	45.03594	7.04941	251
+feneu	0	Feneu	1021	47.57211	-0.59321	328
+fenevichi	1	Fenevychi	3606	50.85347	30.07082	313
+fenevychi	0	Fenevychi	3606	50.85347	30.07082	313
+feneyjar	1	Venice	1462	45.43713	12.33265	471
+feng	1	Fengcheng	615	34.70388	116.58717	521
+	1	Shuangshipu	621	33.91705	106.52466	100
+feng chen	1	Beichengqu	636	40.43944	113.15361	486
+feng chen hsien	1	Beichengqu	636	40.43944	113.15361	486
+feng cheng chen	1	Fengcheng	631	40.45361	124.07167	529
+	1	Fengshan	633	24.54971	107.03831	100
+feng cheng hsiang	1	Fengshan	633	24.54971	107.03831	100
+feng cheng hsien	1	Fengcheng	631	40.45361	124.07167	529
+	1	Jianguang	635	28.19377	115.7836	479
+feng chi	1	Chicheng	614	30.77936	105.71214	100
+feng chia pa	1	Donghe	614	32.23341	106.30126	491
+feng chieh	1	Yong’an	624	31.01894	109.45949	516	31.02° N 109.46° E
+feng chieh hsien	1	Yong’an	624	31.01894	109.45949	516	31.02° N 109.46° E
+feng chien	1	Yong’an	624	31.01894	109.45949	516	31.02° N 109.46° E
+feng ching	1	Fengshan	610	24.58333	99.9	100
+feng chiu	1	Fengqiu	619	35.03995	114.41649	100
+feng chiu hsien	1	Fengqiu	619	35.03995	114.41649	100
+feng chou	1	Xizhou	3551	24.27667	120.68917	446
+	1	Fengzhou	626	24.95762	118.53365	381
+feng hsiang	1	Luobei	638	47.57602	130.81311	462
+feng hsiang chen	1	Luobei	638	47.57602	130.81311	462
+feng hsien	1	Nanqiao	628	30.91611	121.44944	556
+	1	Fengcheng	615	34.70388	116.58717	521
+	1	Shuangshipu	621	33.91705	106.52466	100
+feng hsien cheng	1	Nanqiao	628	30.91611	121.44944	556
+feng hsien hsien	1	Nanqiao	628	30.91611	121.44944	556
+feng hsin	1	Fengchuan	635	28.7	115.38333	100
+feng hsin hsien	1	Fengchuan	635	28.7	115.38333	100
+feng hsin hsien cheng	1	Fengchuan	635	28.7	115.38333	100
+feng hua	1	Lishu	639	43.30727	124.33371	479
+feng hua hsien	1	Fenghua	629	29.65628	121.4064	488
+feng huang chen	1	Luobei	638	47.57602	130.81311	462
+feng huang cheng	1	Fengcheng	631	40.45361	124.07167	529
+feng huang hsien	1	Tuojiang	623	27.95472	109.56798	100	Xiangxi Tujiazu Miaozu Zizhizhou
+feng huang tsun	1	Fenghuang	620	38.9978	112.29779	100
+feng i	1	Fengyi	610	25.58399	100.31181	479
+	1	Tianzhou	633	23.74137	106.91311	100
+	1	Fengyi	614	31.68412	103.85382	100
+	1	Fengyi	616	28.5537	107.439	100
+feng i hsien	1	Fengyi	610	25.58399	100.31181	479
+feng jun	1	Fengrun	627	39.82664	118.13822	481
+	1	Fengnan	627	39.57342	118.08108	100
+feng jun cheng kuan	1	Fengrun	627	39.82664	118.13822	481
+feng jun hsien	1	Fengrun	627	39.82664	118.13822	481
+feng kao pu	1	Fenggao	624	29.42685	105.67506	450
+feng man	1	Fengman	639	43.82307	126.55777	100
+feng mi shan	1	Mishan	638	45.52812	131.84	100	45.53° N 131.84° E
+feng mi shan tzu	1	Mishan	638	45.52812	131.84	100	45.53° N 131.84° E
+feng ming chen	1	Fengyi	610	25.58399	100.31181	479
+feng pu	1	Shuangzhucun	626	26.62939	118.64721	353
+feng san	1	Fengshan	3554	22.62659	120.36126	555
+feng shan	1	Fengshan	3554	22.62659	120.36126	555
+feng shan chen	1	Fengshan	610	24.58333	99.9	100
+feng shan chieh	1	Fengshan	3554	22.62659	120.36126	555
+feng shan hsien	1	Fengshan	633	24.54971	107.03831	100
+feng shan hsien cheng	1	Fengshan	633	24.54971	107.03831	100
+feng tai chu	1	Fengtai	637	39.84757	116.27227	100
+feng tai hsien	1	Fengtai Chengguanzhen	617	32.70825	116.72956	100
+feng tien	1	Shenyang	631	41.79222	123.43278	696
+feng tu	1	Shuangzhucun	626	26.62939	118.64721	353
+feng wei pa	1	Nansan	610	23.79575	98.80397	100
+feng yang hsien	1	Fengyang Fuchengzhen	617	32.87969	117.54465	100
+feng yuan	1	Fengyuan	3551	24.25	120.71694	100
+feng yuan chen	1	Fengyuan	3551	24.25	120.71694	100
+feng yuan chieh	1	Fengyuan	3551	24.25	120.71694	100
+feng yung	1	Fengyuan	3551	24.25	120.71694	100
+fengcheng	0	Fengcheng	631	40.45361	124.07167	529
+	0	Fengcheng	624	29.82587	107.06019	524
+	0	Fengcheng	615	34.70388	116.58717	521
+	0	Fengcheng	620	37.43278	112.02333	100
+	0	Fengcheng	626	24.72365	116.72429	100
+	1	Jianguang	635	28.19377	115.7836	479
+	1	Yangcheng	620	35.4922	112.40428	100
+	1	Fengshan	633	24.54971	107.03831	100
+	1	Lianjiang	626	26.20113	119.53492	100
+	1	Anxi	626	25.05706	118.18203	100
+fengcheng jiedao	1	Fengcheng	624	29.82587	107.06019	524
+fengcheng shi	1	Jianguang	635	28.19377	115.7836	479
+fengcheng zhen	1	Yangcheng	620	35.4922	112.40428	100
+	1	Fengcheng	620	37.43278	112.02333	100
+	1	Anxi	626	25.05706	118.18203	100
+	1	Fengcheng	626	24.72365	116.72429	100
+fengchuan	0	Fengchuan	635	28.7	115.38333	100
+fengchuan zhen	1	Fengchuan	635	28.7	115.38333	100
+fengdie	0	Fengdie	613	33.81049	104.24507	404
+fengdu	1	Shuangzhucun	626	26.62939	118.64721	353
+fengdu xian	1	Sanhe	624	29.86864	107.73027	515	29.87° N 107.73° E
+fengfengkuang	0	Fengfengkuang	627	36.41939	114.21338	100
+fenggang	0	Fenggang	635	27.54566	116.21456	481
+fenggang zhen	1	Fenggang	635	27.54566	116.21456	481
+fenggao	0	Fenggao	624	29.42685	105.67506	450
+fenggao zhen	1	Fenggao	624	29.42685	105.67506	450
+fenggaopu	1	Fenggao	624	29.42685	105.67506	450
+fenghua	0	Fenghua	629	29.65628	121.4064	488
+fenghua shi	1	Fenghua	629	29.65628	121.4064	488
+fenghuang	0	Fenghuang	623	27.93557	109.59961	557
+	0	Fenghuang	624	31.40168	109.51377	416
+	0	Fenghuang	620	38.9978	112.29779	100
+	0	Fenghuang	627	37.61559	114.91641	100
+	1	Tuojiang	623	27.95472	109.56798	100	Xiangxi Tujiazu Miaozu Zizhizhou
+fenghuang zhen	1	Fenghuang	624	31.40168	109.51377	416
+	1	Fenghuang	620	38.9978	112.29779	100
+fenghuangshan	1	Taipingba	624	29.72979	108.15188	351
+fenghwa	1	Fenghua	629	29.65628	121.4064	488
+	1	Lishu	639	43.30727	124.33371	479
+fenghwahsien	1	Fenghua	629	29.65628	121.4064	488
+fenghwang	1	Tuojiang	623	27.95472	109.56798	100	Xiangxi Tujiazu Miaozu Zizhizhou
+fenghwang hsien	1	Tuojiang	623	27.95472	109.56798	100	Xiangxi Tujiazu Miaozu Zizhizhou
+fenghwangcheng	1	Fengcheng	631	40.45361	124.07167	529
+fenghwangtin	1	Tuojiang	623	27.95472	109.56798	100	Xiangxi Tujiazu Miaozu Zizhizhou
+fengjia	0	Fengjia	624	29.39313	108.78459	434
+fengjia jiedao	1	Fengjia	624	29.39313	108.78459	434
+fengjiaba	1	Donghe	614	32.23341	106.30126	491
+	1	Fengjia	624	29.39313	108.78459	434
+fengjie	1	Yong’an	624	31.01894	109.45949	516	31.02° N 109.46° E
+fengjie xian	1	Yong’an	624	31.01894	109.45949	516	31.02° N 109.46° E
+fengkai	1	Jiangkou	634	23.43916	111.4974	100
+fengkieh	1	Yong’an	624	31.01894	109.45949	516	31.02° N 109.46° E
+fengkieh hsien	1	Yong’an	624	31.01894	109.45949	516	31.02° N 109.46° E
+fengkiushien	1	Fengqiu	619	35.03995	114.41649	100
+fengkou	0	Fengkou	625	30.08268	113.33346	483
+fengkou zhen	1	Fengkou	625	30.08268	113.33346	483
+fengkow	1	Fengkou	625	30.08268	113.33346	483
+fenglai	0	Fenglai	624	29.39986	107.29652	404
+fenglai xiang	1	Fenglai	624	29.39986	107.29652	404
+fengle	0	Fengle	624	31.18975	108.41461	430
+fengle jiedao	1	Fengle	624	31.18975	108.41461	430
+fengling	0	Fengling	624	31.3194	109.55474	419
+fengling xiang	1	Fengling	624	31.3194	109.55474	419
+fenglu	0	Fenglu	610	24.67652	102.91129	100
+fenglu zhen	1	Fenglu	610	24.67652	102.91129	100
+fengman	0	Fengman	639	43.82307	126.55777	100
+fengming	0	Fengming	621	34.44139	107.61778	100
+fengming zhen	1	Fengming	621	34.44139	107.61778	100
+fengmu	0	Fengmu	624	30.24712	108.48336	398
+fengmu xiang	1	Fengmu	624	30.24712	108.48336	398
+fengnan	0	Fengnan	627	39.57342	118.08108	100
+fengning	0	Fengning	627	41.21079	116.64039	100
+fengolo	0	Fengolo	565	6.78634	-7.39338	457
+	0	Fengolo	574	9.92572	-6.90525	351
+fengping	0	Fengping	610	24.39735	98.5177	484
+	0	Fengping	624	30.83481	109.50499	419
+fengping xiang	1	Fengping	624	30.83481	109.50499	419
+fengpu	0	Fengpu	626	26.68276	118.76006	355
+fengpu xiang	1	Fengpu	626	26.68276	118.76006	355
+fengqing	1	Fengshan	610	24.58333	99.9	100
+fengqiu	0	Fengqiu	619	35.03995	114.41649	100
+fengqiu chengguanzhen	1	Fengqiu	619	35.03995	114.41649	100
+fengquan	0	Fengquan	619	35.38422	113.91158	100
+fengrun	0	Fengrun	627	39.82664	118.13822	481
+fengsanas	1	Fengshan	3554	22.62659	120.36126	555
+fengshan	0	Fengshan	3554	22.62659	120.36126	555
+	0	Fengshan	610	24.58333	99.9	100
+	0	Fengshan	625	30.88712	115.42091	100
+	0	Fengshan	626	26.48556	119.54917	100
+	0	Fengshan	633	24.54971	107.03831	100
+fengsheng	0	Fengsheng	624	29.53139	106.9325	414
+fengsheng zhen	1	Fengsheng	624	29.53139	106.9325	414
+fengshun tangqu	1	São Lourenço	634	22.18851	113.53488	471
+fengsiang	1	Luobei	638	47.57602	130.81311	462
+fengsien	1	Fengxiang	628	30.85841	121.46779	606
+	1	Nanqiao	628	30.91611	121.44944	556
+fengsin	1	Fengchuan	635	28.7	115.38333	100
+fengsin hsien	1	Fengchuan	635	28.7	115.38333	100
+fengtai	0	Fengtai	630	39.55806	117.74917	386
+	0	Fengtai	637	39.84757	116.27227	100
+	1	Fengtai Chengguanzhen	617	32.70825	116.72956	100
+fengtai chengguanzhen	0	Fengtai Chengguanzhen	617	32.70825	116.72956	100
+fengtai jiedao	1	Fengtai	637	39.84757	116.27227	100
+fengtai qu	1	Fengtai	637	39.84757	116.27227	100
+fengtaizhen	1	Fengtai	630	39.55806	117.74917	386
+fengtuhein	1	Sanhe	624	29.86864	107.73027	515	29.87° N 107.73° E
+fengwang	0	Fengwang	613	34.63844	105.98864	393
+	1	Tuojiang	623	27.95472	109.56798	100	Xiangxi Tujiazu Miaozu Zizhizhou
+fengwei	1	Nansan	610	23.79575	98.80397	100
+fengweiba	1	Nansan	610	23.79575	98.80397	100
+fengxian	1	Nanqiao	628	30.91611	121.44944	556
+	1	Fengcheng	615	34.70388	116.58717	521
+	1	Shuangshipu	621	33.91705	106.52466	100
+fengxiang	0	Fengxiang	628	30.85841	121.46779	606
+	0	Fengxiang	613	32.90194	105.3113	403
+	0	Fengxiang	621	34.52301	107.39127	100
+	1	Luobei	638	47.57602	130.81311	462
+fengxiang chengguanzhen	1	Fengxiang	621	34.52301	107.39127	100
+fengxiang xian	1	Fengxiang	621	34.52301	107.39127	100
+fengxiang zhen	1	Luobei	638	47.57602	130.81311	462
+fengxiangyuan	1	Fengxiang	613	32.90194	105.3113	403
+fengxin xian	1	Fengchuan	635	28.7	115.38333	100
+fengyan	0	Fengyan	624	29.29736	107.15189	381
+fengyan xiang	1	Fengyan	624	29.29736	107.15189	381
+fengyang	1	Fengyang Fuchengzhen	617	32.87969	117.54465	100
+fengyang fuchengzhen	0	Fengyang Fuchengzhen	617	32.87969	117.54465	100
+fengyi	0	Fengyi	610	25.58399	100.31181	479
+	0	Fengyi	614	31.68412	103.85382	100
+	0	Fengyi	616	28.5537	107.439	100
+fengyi zhen	1	Fengyi	616	28.5537	107.439	100
+fengyihsien	1	Fengyi	610	25.58399	100.31181	479
+fengyizhen	1	Fengyi	614	31.68412	103.85382	100
+fengyuan	0	Fengyuan	3551	24.25	120.71694	100
+fengzhen	1	Beichengqu	636	40.43944	113.15361	486
+fengzhen shi	1	Beichengqu	636	40.43944	113.15361	486
+fengzhou	0	Fengzhou	626	24.95762	118.53365	381
+	0	Fengzhou	620	36.84278	112.85417	100
+	1	Pingxiang	627	37.06687	115.02794	100
+fengzhou zhen	1	Fengzhou	620	36.84278	112.85417	100
+fenhe	0	Fenhe	624	31.13723	109.52206	451
+fenhe zhen	1	Fenhe	624	31.13723	109.52206	451
+fenhurst	1	Hewlett	3645	40.64316	-73.69569	383
+feni	0	Feni	248	23.0144	91.3966	492
+	0	Féni	571	10.53655	-6.5793	345
+	1	Feignies	1016	50.29806	3.91534	387
+feni bangladesh	1	Feni	248	23.0144	91.3966	492
+fenichi	1	Finiq	70	39.90639	20.05833	313
+feniks	1	Phoenix	3655	33.44838	-112.07404	622
+feniks siti	1	Phenix City	3617	32.47098	-85.00077	457
+fenikso	1	Phoenix	3655	33.44838	-112.07404	622
+fenile	0	Fenile	1472	43.84126	12.96747	306
+fenimor	1	Fennimore	3647	42.9836	-90.6554	340
+fenis	0	Fénis	1474	45.73469	7.49544	322
+	1	Finiş	2765	46.63333	22.31667	356
+	2	Petit Fenis	1474	45.75115	7.46391	184
+fenix	0	Fênix	376	-23.91611	-51.97917	365
+fenjan	1	Senjān	1434	34.05285	49.62144	409
+fenkhuan	1	Fenghuang	623	27.93557	109.59961	557
+fenkolo	1	Finnkolo	2091	11.26822	-5.51054	438
+fenlak	1	Felnac	2746	46.11667	21.15	371
+fenlo	1	Venlo	2418	51.37	6.16806	501
+fennell bay	0	Fennell Bay	155	-32.9922	151.60008	290
+fennels turnout	1	Trinity	3617	34.60676	-87.08835	334
+fennern	1	Vändra	895	58.64806	25.03611	341
+fennimor	1	Fennimore	3647	42.9836	-90.6554	340
+fennimore	0	Fennimore	3647	42.9836	-90.6554	340
+fennimore center	1	Fennimore	3647	42.9836	-90.6554	340
+fennpfuhl	0	Fennpfuhl	755	52.52921	13.47267	423
+fennvill	1	Fennville	3644	42.59392	-86.1017	315
+fennville	0	Fennville	3644	42.59392	-86.1017	315
+fenny	1	Feni	248	23.0144	91.3966	492
+fenoarivo	1	Fenoarivo Be	1975	-18.43333	46.56667	429
+fenoarivo afovoany	1	Fenoarivo Be	1975	-18.43333	46.56667	429
+fenoarivo atsinanana	0	Fenoarivo Atsinanana	1974	-17.38095	49.40826	465
+fenoarivo be	0	Fenoarivo Be	1975	-18.43333	46.56667	429
+fenoarivuo atsuinanana	1	Fenoarivo Atsinanana	1974	-17.38095	49.40826	465
+fenonica	1	Felonica	1466	44.97898	11.3537	301
+fenote selam	1	Finote Selam	971	10.7	37.26667	477
+fenouiller	2	Le Fenouiller	1021	46.71949	-1.90037	354
+fenouillet	0	Fenouillet	1027	43.68041	1.392	365
+	2	Saint-Paul-de-Fenouillet	1027	42.81052	2.50438	331
+fens	2	West Fens	3642	42.34298	-71.09839	382
+fensch	1	Fontoy	1018	49.35597	5.9925	351
+fenshui	0	Fenshui	624	30.7197	108.08333	478
+fenshui zhen	1	Fenshui	624	30.7197	108.08333	478
+fenshuichang	1	Fenshui	624	30.7197	108.08333	478
+fensi	1	Yong’an	620	36.65762	111.56643	100	Linfen Shi
+fensmark	0	Fensmark	767	55.27919	11.80382	362
+fenstanton	0	Fenstanton	1038	52.29903	-0.06712	342
+fentange	0	Fentange	1818	49.56278	6.15389	343
+fenteng	1	Fentange	1818	49.56278	6.15389	343
+fentes	2	General Pascual Fentes	2275	16.43472	-94.2627	304
+fentingen	1	Fentange	1818	49.56278	6.15389	343
+fenton	0	Fenton	3644	42.79781	-83.70495	406
+	0	Fenton	3634	38.51311	-90.43595	361
+	2	Lake Fenton	3644	42.84614	-83.70773	375
+	2	Church Fenton	1038	53.82626	-1.2189	314
+fentress	1	Pleasant Garden	3636	35.96208	-79.76225	367
+fentynnyow idaho	1	Idaho Springs	3659	39.74249	-105.51361	324
+fenuarivu atsinanana	1	Fenoarivo Atsinanana	1974	-17.38095	49.40826	465
+fenugheddu	2	Donigala Fenugheddu	1457	39.93501	8.57311	311
+fenvil	1	Fennville	3644	42.59392	-86.1017	315
+fenway kenmore	0	Fenway/Kenmore	3642	42.34491	-71.10017	428
+fenwick	0	Fenwick	1039	55.65823	-4.44342	303
+	0	Fenwick	1038	53.63868	-1.0976	100
+fenwicks colony	1	Salem	3637	39.57178	-75.46714	369
+fenxi	1	Yong’an	620	36.65762	111.56643	100	Linfen Shi
+fenxi xian	1	Yong’an	620	36.65762	111.56643	100	Linfen Shi
+feny	1	Foeni	2767	45.49861	20.87583	323
+fenyampleu	0	Fényampleu	565	7.4477	-7.40114	335
+fenyed	1	Brădeşti	2748	46.35	25.35	355
+fenyeslitke	0	Fényeslitke	1267	48.27133	22.10009	339
+fenyi	0	Fenyi	635	27.81117	114.66805	477
+fenyi xian	1	Fenyi	635	27.81117	114.66805	477
+fenyi zhen	1	Fenyi	635	27.81117	114.66805	477
+feodosia	1	Feodosiya	3586	45.03199	35.38153	484
+feodosia 13	1	Krasnokamyanka	3586	44.92446	35.0754	306	Feodosiya Raion
+feodosija	1	Feodosiya	3586	45.03199	35.38153	484
+feodosija 13	1	Krasnokamyanka	3586	44.92446	35.0754	306	Feodosiya Raion
+feodosiya	0	Feodosiya	3586	45.03199	35.38153	484
+feodosiya 13	1	Krasnokamyanka	3586	44.92446	35.0754	306	Feodosiya Raion
+feodossia	1	Feodosiya	3586	45.03199	35.38153	484
+feodossija	1	Feodosiya	3586	45.03199	35.38153	484
+feodosya	1	Feodosiya	3586	45.03199	35.38153	484
+feofania	1	Feofaniya	3611	50.35165	30.4765	333
+feofaniia	1	Feofaniya	3611	50.35165	30.4765	333
+feofanija	1	Feofaniya	3611	50.35165	30.4765	333
+feofaniya	0	Feofaniya	3611	50.35165	30.4765	333
+feotosia	1	Feodosiya	3586	45.03199	35.38153	484
+fep	1	Freeport	3633	42.29669	-89.62123	439
+fer	1	Feurs	1020	45.73337	4.22755	390
+	1	Portes de Fer	2340	-22.25796	166.46081	331
+fer an tardenua	1	Fère-en-Tardenois	1016	49.2	3.51667	353
+fer grouv	1	Fair Grove	3634	37.38393	-93.1513	317
+fer khejven	1	Fair Haven	3637	40.36067	-74.03819	378
+	1	Fair Haven	3654	43.59479	-73.26567	336
+fer lon	1	Fair Lawn	3637	40.94038	-74.13181	453
+fer ouks	1	Fair Oaks	3656	38.64463	-121.27217	449
+	1	Fair Oaks	3632	33.91649	-84.54465	392
+fer ouks ranch	1	Fair Oaks Ranch	3618	29.74578	-98.64336	387
+fer plejn	1	Fair Plain	3644	42.08699	-86.45586	388
+fer shampenuaz	1	Fère-Champenoise	1018	48.75431	3.99069	337
+feragha	1	Farāgheh	1444	31.05178	53.02946	302
+feraghah	1	Farāgheh	1444	31.05178	53.02946	302
+ferah	1	Farah	33	32.37451	62.11638	464
+ferai	1	Féres	1134	40.89305	26.17234	381
+feraltorf	1	Fehraltorf	543	47.38775	8.75149	358
+ferantella	1	Férantéra	577	8.23894	-7.79945	306
+ferantera	0	Férantéra	577	8.23894	-7.79945	306
+feraoun	0	Feraoun	828	36.56041	4.85454	434
+ferapontovo	0	Ferapontovo	2790	59.95425	38.56745	360
+ferastrau oituz	1	Ferestrău-Oituz	2749	46.20249	26.57629	302
+ferbane	0	Ferbane	1329	53.26944	-7.82694	307
+ferbanks	1	Fairbanks	3662	64.83778	-147.71639	451
+ferbejn	1	Ferbane	1329	53.26944	-7.82694	307
+ferbelin	1	Fehrbellin	753	52.8135	12.7644	397
+ferbellin	1	Fehrbellin	753	52.8135	12.7644	397
+ferbenks	1	Fairbanks	3662	64.83778	-147.71639	451
+ferbenksa	1	Fairbanks	3662	64.83778	-147.71639	451
+ferberi	1	Fairbury	3651	40.13722	-97.18059	358
+	1	Fairbury	3633	40.74726	-88.51478	356
+ferberlin	1	Fehrbellin	753	52.8135	12.7644	397
+ferbern	1	Fairburn	3632	33.56706	-84.58104	415
+ferbinti	1	Fierbinți	2747	44.50747	25.2876	325
+ferbinti tirg	1	Fierbinţi-Târg	2768	44.682	26.401	100
+ferborn	1	Fairborn	3627	39.82089	-84.01938	452
+fercal	0	Fercal	383	-15.59135	-47.8828	401
+ferchaud	2	Martigné-Ferchaud	1022	47.82918	-1.31802	342
+ferchenhaid	1	Borová Lada	736	48.98983	13.65986	246
+ferchenheid	1	Borová Lada	736	48.98983	13.65986	246
+ferde	1	Voerde	751	51.59703	6.6863	455
+ferdejl	1	Fairdale	3624	38.10507	-85.75885	391
+	1	Fairdale	3639	39.88702	-79.96811	332
+ferden	1	Verden	754	52.92334	9.23804	443
+ferdin	1	Kozjak	2776	45.18264	20.86381	307
+ferdinand	0	Ferdinand	3622	38.22394	-86.86222	334
+	1	Florissant	3634	38.78922	-90.32261	472
+	1	Montana	280	43.41285	23.22174	468
+	1	Oţelu Roşu	2735	45.53333	22.36667	406
+	1	Nicolae Bălcescu	2749	46.46667	26.91667	401
+ferdinand i	1	Mihail Kogălniceanu	2760	44.36798	28.46	400
+ferdinandfalva	1	Kozjak	2776	45.18264	20.86381	307
+ferdinandi	1	Mihail Kogălniceanu	2760	44.36798	28.46	400
+ferdinando	2	San Ferdinando	1461	40.83342	14.24751	397
+	2	San Ferdinando	1456	38.48403	15.91877	359
+ferdinando di puglia	2	San Ferdinando di Puglia	1460	41.30263	16.07046	414
+ferdinandorf	1	Ferdinandovac	1247	46.06054	17.19187	313
+ferdinandovac	0	Ferdinandovac	1247	46.06054	17.19187	313
+ferdinandovo	1	Montana	280	43.41285	23.22174	468
+ferdinandsdorf	1	Kozjak	2776	45.18264	20.86381	307
+ferdinandshof	0	Ferdinandshof	750	53.66124	13.88724	350
+ferdinandskhof	1	Ferdinandshof	750	53.66124	13.88724	350
+ferdj mzala	1	Fedj M’Zala	832	36.40937	5.94463	442
+ferdous	1	Ferdows	1437	34.0185	58.17222	446
+ferdows	0	Ferdows	1437	34.0185	58.17222	446
+	1	Ferdowsīyeh	1418	35.6011	51.0645	453
+ferdowsi	1	Ḩoseynābād	1445	37.4018	57.82738	347
+ferdowsiyeh	0	Ferdowsīyeh	1418	35.6011	51.0645	453
+ferdun	1	Verdun	1018	49.15964	5.3829	434
+fere	2	La Fère	1016	49.66286	3.36631	346
+fere champenoise	0	Fère-Champenoise	1018	48.75431	3.99069	337
+fere champenoise ii	1	Sadove	3591	46.01999	29.27624	301
+fere en tardenais	1	Fère-en-Tardenois	1016	49.2	3.51667	353
+fere en tardenois	0	Fère-en-Tardenois	1016	49.2	3.51667	353
+fere magandougou	1	Férémandougou	574	8.95805	-7.57167	321
+fere sur ourcq	1	Fère-en-Tardenois	1016	49.2	3.51667	353
+feredougou	0	Férédougou	574	9.84178	-7.74046	315
+ferefougoula	0	Féréfougoula	574	9.28537	-7.72973	320
+fereidun kenar	1	Fereydūn Kenār	1419	36.68489	52.51917	453
+ferekedougou	1	Fadiadougou	577	8.7	-6.62139	377
+ferekesedugu	1	Ferkessédougou	571	9.5928	-5.19449	486
+ferel	0	Férel	1022	47.48195	-2.34382	334
+feremahandougou	1	Férémandougou	574	8.95805	-7.57167	321
+feremandougou	0	Férémandougou	574	8.95805	-7.57167	321
+feren	1	Föhren	749	49.85929	6.7648	342
+ferenbakh	1	Vöhrenbach	748	48.05	8.3	362
+ferenbalm	0	Ferenbalm	540	46.9488	7.21124	312
+ferenc telep	2	Kossuth Ferenc-telep	1277	47.40647	19.17624	336
+ferencvaros	0	Ferencváros	1277	47.47754	19.09081	447
+	2	Középső-Ferencváros	1277	47.47305	19.07971	423
+	2	Belső-Ferencváros	1277	47.48528	19.0647	368
+	2	Külső-Ferencváros	1277	47.45697	19.09022	329
+ferencvarosh	1	Ferencváros	1277	47.47754	19.09081	447
+ferenczfalva	1	Văliug	2735	45.23333	22.03333	298
+ferentela	1	Férantéra	577	8.23894	-7.79945	306
+ferentella	1	Férantéra	577	8.23894	-7.79945	306
+ferentillo	0	Ferentillo	1475	42.62027	12.78726	311
+ferentino	0	Ferentino	1469	41.69119	13.2562	410
+fereole	2	Sainte-Féréole	1015	45.22932	1.58248	322
+ferer la grand	1	Ferrière-la-Grande	1016	50.25521	3.99288	377
+feres	0	Féres	1134	40.89305	26.17234	381
+ferestaden	1	Färjestaden	2937	56.6499	16.46859	375
+feresti	0	Ferești	2736	46.78179	27.70093	333
+ferestrau oituz	0	Ferestrău-Oituz	2749	46.20249	26.57629	302
+fereydun kenar	0	Fereydūn Kenār	1419	36.68489	52.51917	453
+fereydunkenar	1	Fereydūn Kenār	1419	36.68489	52.51917	453
+fereydunshahr	0	Fereydūnshahr	1428	32.94195	50.11991	413
+ferez	0	Férez	951	38.35	-2	291
+ferezaj	1	Ferizaj	3796	42.37056	21.15528	477
+ferfaks	1	Fairfax	3619	38.84622	-77.30637	438
+	1	Fairfax	3656	37.98715	-122.58887	388
+	1	Fairfax	3648	41.91945	-91.78101	340
+	1	Fairfax	3638	36.57366	-96.7042	313
+	1	Fairfax	3649	44.52913	-94.72082	307
+ferfaks stejshen	1	Fairfax Station	3619	38.80095	-77.32554	408
+ferfaks stejshon	1	Fairfax Station	3619	38.80095	-77.32554	408
+ferfild	1	Fairfield	3656	38.24936	-122.03997	505
+	1	Fairfield	3617	33.48594	-86.91194	404
+	1	Fairfield	3648	41.00863	-91.96267	400
+	1	Fairfield	3633	38.37894	-88.35977	370	Wayne County
+	1	Fairfield	3618	31.72461	-96.16525	347
+	1	Fairfield	3643	44.5884	-69.59866	342
+	1	Fairfield	3661	43.34657	-114.79173	260
+ferfild bej	1	Fairfield Bay	3630	35.59424	-92.27793	336
+ferfild bich	1	Fairfield Beach	3627	39.9159	-82.47516	311
+ferfild garbor	1	Fairfield Harbour	3636	35.07655	-76.96356	347
+ferfild glejd	1	Fairfield Glade	3629	36.00035	-84.88634	385
+ferfild kharbor	1	Fairfield Harbour	3636	35.07655	-76.96356	347
+ferfildas	1	Fairfield	3656	38.24936	-122.03997	505
+fergan	1	Fergana	3693	40.38421	71.78432	548
+fergana	0	Fergana	3693	40.38421	71.78432	548
+fergano	1	Fergana	3693	40.38421	71.78432	548
+fergas folls	1	Fergus Falls	3649	46.28302	-96.07756	412
+fergas fols	1	Fergus Falls	3649	46.28302	-96.07756	412
+fergaus	1	Firhouse	1329	53.28167	-6.33917	384
+ferghana	1	Fergana	3693	40.38421	71.78432	548
+fergjuson	1	Ferguson	3634	38.74422	-90.30539	432
+fergona	1	Fergana	3693	40.38421	71.78432	548
+fergus	0	Fergus	469	43.70604	-80.37761	432
+	2	Newmarket on Fergus	1328	52.76	-8.89556	325
+fergus cross roads	1	York	3628	34.9943	-81.24202	390
+fergus falls	0	Fergus Falls	3649	46.28302	-96.07756	412
+fergus fols	1	Fergus Falls	3649	46.28302	-96.07756	412
+ferguson	0	Ferguson	3634	38.74422	-90.30539	432
+	1	Silt	3659	39.54859	-107.65617	348
+fergusons cross roads	1	York	3628	34.9943	-81.24202	390
+fergusons wharf	1	Rushmere	3619	37.06681	-76.67635	301
+fergussons wharf	1	Rushmere	3619	37.06681	-76.67635	301
+ferhatli	0	Ferhatlı	3453	37.49761	35.87968	305
+feri pas	1	Ferry Pass	3621	30.5102	-87.21247	446
+feria	0	Feria	948	38.51151	-6.56416	314
+	2	La Feria	3618	26.15896	-97.82389	387
+feriana	0	Feriana	3432	34.94529	8.56789	488
+feribolt	1	Faribault	3649	44.29496	-93.26883	437
+feric	1	Föritz	744	50.34174	11.2318	357
+	2	Saint-Pierre-de-Féric	1026	43.71535	7.23839	360
+fericanci	0	Feričanci	1248	45.52889	17.97583	313
+ferichancze	1	Feričanci	1248	45.52889	17.97583	313
+feridej	1	Ferriday	3625	31.63017	-91.55456	353
+ferie	1	Ferrier	1258	19.61549	-71.77792	358
+feriedebergk	1	Strzelce Krajeńskie	2580	52.87726	15.52978	400
+ferihaza	1	Albeşti	2754	46.23333	24.85	373
+ferija	1	Feria	948	38.51151	-6.56416	314
+ferik	0	Ferik	87	40.1874	44.20952	261
+ferin	0	Férin	1016	50.32732	3.07415	315
+fering	1	Fehring	145	46.936	16.012	325
+feringenshtadt	1	Veringenstadt	748	48.18515	9.21079	337
+feringenshtat	1	Veringenstadt	748	48.18515	9.21079	337
+feringgi	2	Batu Feringgi	2305	5.4709	100.24529	430
+	2	Kampung Batu Feringgi	2305	5.46948	100.24449	360
+feriniging	1	Vereeniging	3841	-26.67313	27.92615	568
+ferinikhing	1	Vereeniging	3841	-26.67313	27.92615	568
+feritas milonis	1	La Ferté-Milon	1016	49.17453	3.12885	337
+ferizaj	0	Ferizaj	3796	42.37056	21.15528	477
+ferizli	0	Ferizli	3526	40.94082	30.48583	438
+ferizovic	1	Ferizaj	3796	42.37056	21.15528	477
+ferizovik	1	Ferizaj	3796	42.37056	21.15528	477
+ferk	1	Ferques	1016	50.83002	1.75994	327
+ferkens creek	1	Salem	3637	39.57178	-75.46714	369
+ferkesedugu	1	Ferkessédougou	571	9.5928	-5.19449	486
+ferkessedougou	0	Ferkessédougou	571	9.5928	-5.19449	486
+ferkhoup	1	Fairhope	3617	30.52297	-87.90333	427
+ferkrest	1	Fircrest	3663	47.23954	-122.51596	383
+ferl	1	Verl	751	51.88333	8.51667	438
+ferla	0	Ferla	1458	37.11978	14.93881	340
+ferlach	0	Ferlach	147	46.52694	14.30194	366
+ferlah	1	Ferlach	147	46.52694	14.30194	366
+ferlakh	1	Ferlach	147	46.52694	14.30194	366
+ferland	1	Fairland	3626	39.07622	-76.95775	437
+ferless gills	1	Fairless Hills	3639	40.17955	-74.85516	393
+ferli	1	Fairlea	3640	37.78068	-80.45702	324
+ferlon	1	Fairlawn	3627	41.12783	-81.60984	387
+	1	Fairlawn	3619	37.14846	-80.57839	338	Pulaski County
+ferma	0	Ferma	2783	57.9016	56.3064	353
+	1	Firmo	1456	39.72208	16.16344	330
+ferma laza	1	Laza	2736	46.65	27.58333	383
+fermana	2	Massa Fermana	1472	43.14691	13.47597	274
+fermanvil	1	Fermanville	1023	49.68673	-1.46284	316
+fermanville	0	Fermanville	1023	49.68673	-1.46284	316
+fermao dias	1	Fernão	373	-22.35861	-49.52083	322
+fermaunt	1	Fairmount	3645	43.04729	-76.23854	401
+ferme neuve	0	Ferme-Neuve	470	46.70011	-75.44929	333
+fermid	1	Fairmead	3656	37.07633	-120.19295	316
+fermignano	0	Fermignano	1472	43.69311	12.65437	386
+fermin	2	San Fermín	963	40.37059	-3.68912	407
+fermin rabadan cervantes	0	Fermín Rabadán Cervantes	2270	18.31528	-99.56722	317
+fermin rabadan servantes	1	Fermín Rabadán Cervantes	2270	18.31528	-99.56722	317
+fermina	2	La Fermina	2611	18.17551	-65.8535	350
+fermo	0	Fermo	1472	43.16296	13.72274	426
+	2	Lido di Fermo	1472	43.20556	13.78467	353
+	2	Berzo San Fermo	1466	45.71938	9.90316	309
+	2	Ponzano di Fermo	1472	43.1039	13.65979	261
+	2	Monteleone di Fermo	1472	43.04785	13.52948	234
+fermo della battaglia	2	San Fermo della Battaglia	1466	45.80868	9.04744	362
+fermoi	1	Fermoy	1328	52.13583	-8.27583	382
+fermoj	1	Fermoy	1328	52.13583	-8.27583	382
+fermojus	1	Fermoy	1328	52.13583	-8.27583	382
+fermont	0	Fermont	470	52.79445	-67.08378	347
+	1	Fairmont	3640	39.48508	-80.14258	427
+	1	Fairmont	3649	43.65218	-94.46108	401
+	1	Fairmont	3633	41.55614	-88.05923	339
+fermosele	1	Fermoselle	959	41.31738	-6.39584	319
+fermoselle	0	Fermoselle	959	41.31738	-6.39584	319
+fermoy	0	Fermoy	1328	52.13583	-8.27583	382
+fermoy mainistir fhear mai	1	Fermoy	1328	52.13583	-8.27583	382
+fern acres	0	Fern Acres	3667	19.51222	-155.08028	318
+fern bay	0	Fern Bay	155	-32.86428	151.81307	312
+fern creek	0	Fern Creek	3624	38.15979	-85.58774	427
+fern ehjkers	1	Fern Acres	3667	19.51222	-155.08028	318
+fern forest	0	Fern Forest	3667	19.46556	-155.13556	306
+fern hill	0	Fern Hill	155	-34.38294	150.88567	271
+fern krik	1	Fern Creek	3624	38.15979	-85.58774	427
+fern kryk	1	Fern Creek	3624	38.15979	-85.58774	427
+fern park	0	Fern Park	3621	28.64916	-81.35118	389
+fern prairie	0	Fern Prairie	3663	45.63651	-122.3987	328
+fern preri	1	Fern Prairie	3663	45.63651	-122.3987	328
+fernambucum	1	Recife	360	-8.05389	-34.88111	622
+fernamental	2	Melgar de Fernamental	959	42.40445	-4.24484	329
+fernan nunes	1	Fernán-Núñez	947	37.67044	-4.7264	397
+fernan nunez	0	Fernán-Núñez	947	37.67044	-4.7264	397
+fernan vaz	1	Omboué	1029	-1.57464	9.26184	338
+fernana	0	Fernana	3428	36.65547	8.69602	367
+fernand vaz	1	Omboué	1029	-1.57464	9.26184	338
+fernandes	1	Fernández	130	-27.92532	-63.89459	100
+	2	Rafael Fernandes	364	-6.19472	-38.22583	374
+	2	Bento Fernandes	364	-5.69389	-35.81972	368
+	2	Rodolfo Fernandes	364	-5.78806	-38.06	363
+fernandes pinheiro	0	Fernandes Pinheiro	376	-25.41333	-50.5475	380
+fernandes tourinho	0	Fernandes Tourinho	378	-19.15263	-42.08024	345
+fernandez	0	Fernández	130	-27.92532	-63.89459	100
+	1	Ciudad Fernández	2268	21.94045	-100.01153	451
+	2	Pedro R. Fernández	115	-28.75115	-58.6549	332
+	2	San Antonio de Fernández	2288	20.55247	-102.61771	313
+fernandez oro	2	General Fernández Oro	131	-38.95297	-67.92489	417
+fernandez salvador	0	Fernández Salvador	883	0.59999	-77.75227	100
+fernandina	1	Fernandina Beach	3621	30.66968	-81.46259	409
+	1	Arkansas City	3623	37.06197	-97.03837	408
+fernandina beach	0	Fernandina Beach	3621	30.66968	-81.46259	409
+fernandina bich	1	Fernandina Beach	3621	30.66968	-81.46259	409
+fernando	1	La Coste	3618	29.31079	-98.81003	305
+	2	San Fernando	2549	15.03425	120.68445	540
+	2	San Fernando	947	36.4759	-6.19817	498
+	2	San Fernando	2548	16.61591	120.31663	492
+	2	San Fernando	2502	-8.39818	-74.53774	483
+	2	San Fernando	3535	10.27969	-61.46835	474
+	2	San Fernando	2267	24.84713	-98.14885	447
+	2	San Fernando	2550	10.1624	123.7076	438
+	2	San Fernando	3656	34.28195	-118.43897	410
+	2	San Fernando	2274	16.87131	-93.20699	399
+	2	San Fernando	2559	13.5656	123.1453	380	Province of Camarines Sur
+	2	San Fernando	2559	12.4833	123.7622	379	Province of Masbate
+	2	Aquiles Serdán (San Fernando)	2281	17.80556	-92.48972	366
+	2	San Fernando	2391	13.67755	-86.31486	359
+	2	São Fernando	364	-6.37639	-37.18444	354
+	2	San Fernando	2547	10.709	123.0695	350	Province of Negros Occidental
+	2	San Fernando	2547	11.4585	123.2499	333	Province of Iloilo
+	2	San Fernando	2555	16.3892	121.1324	332
+	2	San Fernando	646	9.27972	-74.53389	321	9.28° N 74.53° W
+	2	San Fernando	2271	18.26968	-94.88434	316
+	2	San Fernando	1225	14.68333	-89.11667	302
+	2	San Fernando	2553	12.30364	122.60041	100
+	2	San Fernando	646	9.21093	-74.31797	100	9.21° N 74.32° W
+fernando alonso	2	Casas de Fernando Alonso	951	39.35065	-2.32402	312
+fernando de apure	2	San Fernando de Apure	3732	7.88963	-67.47181	536
+fernando de atabapo	2	San Fernando de Atabapo	3729	4.04564	-67.69934	408
+fernando de henares	2	San Fernando de Henares	963	40.42386	-3.53261	460
+fernando de la mor	1	Fernando de la Mora	2707	-25.3386	-57.52167	508
+fernando de la mora	0	Fernando de la Mora	2707	-25.3386	-57.52167	508
+fernando de la toba	1	Ciudad Insurgentes	2297	25.26345	-111.77444	394
+fernando de monte cristi	2	San Fernando de Monte Cristi	784	19.84799	-71.64604	423
+fernando de noronha distrito estadual	0	Fernando de Noronha (Distrito Estadual)	360	-3.84028	-32.41083	348
+fernando falcao	0	Fernando Falcão	362	-6.15114	-44.90184	404
+fernando pau	0	Fernando Pau	703	16.87369	-24.98102	292
+fernando pedroza	0	Fernando Pedroza	364	-5.69722	-36.53111	347
+fernando po	1	Fernando Pau	703	16.87369	-24.98102	292
+fernando prestes	0	Fernando Prestes	373	-21.26444	-48.68528	377
+fernandopolis	0	Fernandópolis	373	-20.28389	-50.24639	485
+fernano	2	San Fernano	2495	-5.90139	-77.27083	100
+fernao	0	Fernão	373	-22.35861	-49.52083	322
+fernao dias	1	Fernão	373	-22.35861	-49.52083	322
+fernao veloso	1	Nacala	2322	-14.56257	40.68538	538
+fernara	1	Fernana	3428	36.65547	8.69602	367
+ferndale	0	Ferndale	3644	42.46059	-83.13465	431
+	0	Ferndale	3626	39.18316	-76.64024	422
+	0	Ferndale	3663	48.8465	-122.59101	411
+	0	Ferndale	1037	51.66056	-3.4475	387
+	0	Ferndale	151	-32.03494	115.92233	332
+	0	Ferndale	3639	40.28896	-78.91475	320
+	0	Ferndale	3656	40.57624	-124.26394	314
+	1	Fullerton	3639	40.63176	-75.47324	417
+	2	Fairview-Ferndale	3639	40.78037	-76.57528	333
+ferndaun	1	Ferndown	1038	50.80743	-1.89975	425
+ferndehjl	1	Ferndale	3626	39.18316	-76.64024	422
+ferndejl	1	Ferndale	3644	42.46059	-83.13465	431
+	1	Ferndale	3626	39.18316	-76.64024	422
+	1	Ferndale	3663	48.8465	-122.59101	411
+	1	Ferndale	3639	40.28896	-78.91475	320
+	1	Ferndale	3656	40.57624	-124.26394	314
+ferndeyl	1	Ferndale	3663	48.8465	-122.59101	411
+ferndorf	0	Ferndorf	147	46.73651	13.62661	278
+ferndown	0	Ferndown	1038	50.80743	-1.89975	425
+ferne	2	Capel le Ferne	1038	51.10339	1.21165	314
+ferne volter	1	Ferney-Voltaire	1020	46.25858	6.11063	389
+fernelmont forville	1	Forville	256	50.57424	4.99861	314
+ferney	1	Ferney-Voltaire	1020	46.25858	6.11063	389
+ferney voltaire	0	Ferney-Voltaire	1020	46.25858	6.11063	389
+ferngejm	1	Urozhaynoye	3586	45.33625	35.06865	305	Feodosiya Raion
+fernhill	1	Fern Hill	155	-34.38294	150.88567	271
+fernhill heath	0	Fernhill Heath	1038	52.23002	-2.19659	351
+fernhurst	0	Fernhurst	1038	51.04873	-0.71789	333
+ferni	1	Fernie	467	49.49996	-115.06871	372
+fernie	0	Fernie	3846	-26.39015	30.78742	420
+	0	Fernie	467	49.49996	-115.06871	372
+fernitz	0	Fernitz	145	46.97389	15.50111	350
+fernkana	1	Fergana	3693	40.38421	71.78432	548
+fernlehj	1	Fernley	3660	39.60797	-119.25183	429
+fernley	0	Fernley	3660	39.60797	-119.25183	429
+fernli	1	Fernley	3660	39.60797	-119.25183	429
+ferno	0	Ferno	1466	45.61496	8.75695	378
+ferns	0	Ferns	1329	52.58833	-6.49972	315
+ferntree gully	0	Ferntree Gully	156	-37.88461	145.29539	414
+fernum	1	Ferno	1466	45.61496	8.75695	378
+fernvale	0	Fernvale	154	-27.45475	152.65321	351
+fernvej	1	Fernway	3639	40.69479	-80.13089	409
+fernway	0	Fernway	3639	40.69479	-80.13089	409
+fernwood	0	Fernwood	467	48.42979	-123.34424	371
+ferny creek	0	Ferny Creek	156	-37.88333	145.33333	287
+ferny grove	0	Ferny Grove	154	-27.4008	152.93475	345
+ferny hills	0	Ferny Hills	154	-27.39594	152.93737	363
+ferok	1	Ferokh	1379	11.17989	75.84141	451
+feroke	1	Ferokh	1379	11.17989	75.84141	451
+ferokh	0	Ferokh	1379	11.17989	75.84141	451
+ferol	1	Férolles	1019	47.83475	2.11113	308
+feroleto	1	Feroleto della Chiesa	1456	38.46609	16.07012	324
+feroleto antico	0	Feroleto Antico	1456	38.96239	16.3878	255
+feroleto della chiesa	0	Feroleto della Chiesa	1456	38.46609	16.07012	324
+ferolles	0	Férolles	1019	47.83475	2.11113	308
+ferolles attilly	0	Férolles-Attilly	1024	48.73184	2.63088	306
+feron	1	Ferron	3658	39.09358	-111.13322	320
+ferozepore	1	Firozpur	1383	30.92574	74.61311	504
+ferozepur	1	Firozpur	1383	30.92574	74.61311	504
+	1	Fīrozpur Jhirka	1372	27.78853	76.94496	439
+ferozepur jhirka	1	Fīrozpur Jhirka	1372	27.78853	76.94496	439
+ferozpur jhirka	1	Fīrozpur Jhirka	1372	27.78853	76.94496	439
+ferplej	1	Fairplay	3659	39.22471	-106.00196	284
+ferplejns	1	Fairplains	3636	36.196	-81.144	333
+ferques	0	Ferques	1016	50.83002	1.75994	327
+ferrada	0	Ferrada	1465	44.42008	9.21016	280
+ferrador	2	Amaral Ferrador	380	-30.87833	-52.2575	373
+ferragudo	0	Ferragudo	2675	37.12474	-8.51915	330
+ferrai	1	Féres	1134	40.89305	26.17234	381
+ferrain	1	Neuville-en-Ferrain	1016	50.74839	3.15676	397
+ferrajo	1	Portoferraio	1470	42.81233	10.31297	392
+ferrals	1	Ferrals-les-Corbières	1027	43.14766	2.72759	303
+ferrals les corbieres	0	Ferrals-les-Corbières	1027	43.14766	2.72759	303
+ferrand	2	Clermont-Ferrand	1020	45.77969	3.08682	517
+ferrandina	0	Ferrandina	1459	40.50084	16.45258	394
+ferrara	0	Ferrara	1463	44.83804	11.62057	512
+	1	Ferrara di Monte Baldo	1462	45.67408	10.85911	200
+ferrara di monte baldo	0	Ferrara di Monte Baldo	1462	45.67408	10.85911	200
+ferrare	1	Ferrara	1463	44.83804	11.62057	512
+ferraris	2	Livorno Ferraris	1467	45.28271	8.0778	359
+ferraro di monte baldo	1	Ferrara di Monte Baldo	1462	45.67408	10.85911	200
+ferrat	2	Saint-Jean-Cap-Ferrat	1026	43.68843	7.33361	333
+ferraz	2	Barbosa Ferraz	376	-24.03	-52.01167	403
+	2	Wall Ferraz	367	-7.23278	-41.91	361
+ferraz de vasconcelos	0	Ferraz de Vasconcelos	373	-23.54083	-46.36861	525
+ferraz de vaskonkelos	1	Ferraz de Vasconcelos	373	-23.54083	-46.36861	525
+ferrazzano	0	Ferrazzano	1473	41.53033	14.67223	281
+ferree	2	Bettancourt-la-Ferrée	1018	48.64898	4.96971	331
+ferreira	0	Ferreira	2683	41.26718	-8.34434	362
+	0	Ferreira	947	37.17247	-3.03539	254
+	2	Porto Ferreira	373	-21.85389	-47.47917	475
+	2	Pires Ferreira	365	-4.24667	-40.64528	404
+	2	Muniz Ferreira	369	-13.00278	-39.11	386
+	2	Paços de Ferreira	2683	41.27657	-8.37617	383
+	2	Prado Ferreira	376	-23.03944	-51.44222	357
+	2	Leandro Ferreira	378	-19.71806	-45.025	351
+	2	Lem Ferreira	698	14.92181	-23.50224	279
+ferreira do alentejo	0	Ferreira do Alentejo	2671	38.05972	-8.11408	367
+ferreira do zezere	0	Ferreira do Zêzere	2670	39.69406	-8.29213	100
+ferreira gomes	0	Ferreira Gomes	370	0.85833	-51.18	385
+ferreiras	0	Ferreiras	2675	37.12926	-8.23759	386
+ferreiros	0	Ferreiros	360	-7.4475	-35.24417	420
+	0	Ferreiros	2682	41.35	-8.55	390	Vila Nova de Famalicão
+	0	Ferreiros	2682	41.631	-8.36363	351	Amares
+	2	Moita dos Ferreiros	2672	39.24825	-9.22355	324
+ferrejra du alentezhu	1	Ferreira do Alentejo	2671	38.05972	-8.11408	367
+ferrel	0	Ferrel	2678	39.36398	-9.31541	342
+ferrem	1	Ferrum	3619	36.92292	-80.01337	331
+ferrenafe	0	Ferreñafe	2501	-6.63889	-79.78889	454
+ferrer	2	São Vicente Ferrer	362	-2.89417	-44.88028	435
+	2	São Vicente Férrer	360	-7.59111	-35.49139	422
+	2	Son Ferrer	953	39.49666	2.50102	378
+	2	Juchique de Ferrer	2271	19.83985	-96.69463	344
+	2	San Vicente Ferrer	2283	20.72703	-100.34584	334
+	2	Sot de Ferrer	949	39.8	-0.4	271
+ferrer an bri	1	Ferrières-en-Brie	1024	48.82352	2.70664	326
+ferrer la grand	1	Ferrière-la-Grande	1016	50.25521	3.99288	377
+ferrera di varese	0	Ferrera di Varese	1466	45.93278	8.78913	278
+ferrera erbognone	0	Ferrera Erbognone	1466	45.11456	8.86454	302
+ferreras de abajo	0	Ferreras de Abajo	959	41.89651	-6.07904	280
+ferreras de arriba	0	Ferreras de Arriba	959	41.89878	-6.19461	272
+ferrere	0	Ferrere	1467	44.87605	7.99421	271
+ferrerias	1	Ferreries	953	39.98324	4.01181	365
+ferreries	0	Ferreries	953	39.98324	4.01181	365
+ferrers	2	Higham Ferrers	1038	52.30596	-0.59342	379
+	2	Newton Ferrers	1038	50.31467	-4.0392	311
+ferreruela	0	Ferreruela	959	41.76673	-6.07215	277
+	1	Ferreruela de Huerva	956	41.06325	-1.2335	192
+ferreruela de huerva	0	Ferreruela de Huerva	956	41.06325	-1.2335	192
+ferret	1	Ferrette	1018	47.49436	7.31372	302
+ferrett	1	Ferrette	1018	47.49436	7.31372	302
+ferrette	0	Ferrette	1018	47.49436	7.31372	302
+ferreum castrum	1	Eisenstadt	146	47.84565	16.52327	402
+ferreyres	0	Ferreyres	549	46.65804	6.4852	100
+ferri	0	Ferri	131	-38.88781	-68.00835	328
+ferri pass	1	Ferry Pass	3621	30.5102	-87.21247	446
+ferriby	1	North Ferriby	1038	53.72124	-0.5052	387
+ferridai	1	Ferriday	3625	31.63017	-91.55456	353
+ferriday	0	Ferriday	3625	31.63017	-91.55456	353
+	2	West Ferriday	3625	31.64044	-91.57318	317
+ferrier	0	Ferrier	1258	19.61549	-71.77792	358
+ferrier an bri	1	Ferrières-en-Brie	1024	48.82352	2.70664	326
+ferriera	0	Ferriera	1467	45.08382	7.43017	346
+ferriere	0	Ferriere	1463	44.64385	9.49657	251
+	0	Ferriere	1465	44.44302	9.13675	192
+	1	Ferrière-la-Grande	1016	50.25521	3.99288	377
+	2	Ozoir-la-Ferrière	1024	48.76699	2.66871	435
+	2	La Ferrière	1021	46.71392	-1.31481	364
+ferriere aux etangs	2	La Ferrière-aux-Étangs	1023	48.66227	-0.51955	323
+ferriere la grande	0	Ferrière-la-Grande	1016	50.25521	3.99288	377
+ferrieres	0	Ferrières	256	50.40157	5.61092	365
+	1	Ferrières-en-Brie	1024	48.82352	2.70664	326
+ferrieres en brie	0	Ferrières-en-Brie	1024	48.82352	2.70664	326
+ferrieres la grande	1	Ferrière-la-Grande	1016	50.25521	3.99288	377
+ferrieres xhoris	1	Xhoris	256	50.44586	5.60431	322
+ferrijsburg	1	Ferrysburg	3644	43.08446	-86.22033	348
+ferriol	2	Son Ferriol	953	39.56667	2.71667	360
+	2	Sant Ferriol	964	42.2	2.66667	185
+ferris	0	Ferris	3618	32.53403	-96.66555	341
+ferrisbargkh	1	Ferrisburgh	3654	44.20561	-73.24623	344
+ferrisbourg	1	Ferrisburgh	3654	44.20561	-73.24623	344
+ferrisburg	1	Ferrisburgh	3654	44.20561	-73.24623	344
+ferrisburgh	0	Ferrisburgh	3654	44.20561	-73.24623	344
+ferrissburg	1	Ferrisburgh	3654	44.20561	-73.24623	344
+ferro	2	Castell de Ferro	947	36.72569	-3.355	347
+ferro mont	1	Kenvil	3637	40.87982	-74.61849	348
+ferrol	0	Ferrol	962	43.48451	-8.23293	482
+	0	Ferrol	2553	12.33833	121.94139	100
+	1	Ferrel	2678	39.36398	-9.31541	342
+ferron	0	Ferron	3658	39.09358	-111.13322	320
+	2	Azay-le-Ferron	1019	46.85097	1.07084	300
+ferrons city	1	Ferron	3658	39.09358	-111.13322	320
+ferros	0	Ferros	378	-19.23194	-43.02333	398
+	1	São Pedro dos Ferros	378	-20.17028	-42.52389	386
+	2	Pau dos Ferros	364	-6.10917	-38.20444	448
+ferruccano	1	Ferruzzano	1456	38.03699	16.08918	249
+ferrum	0	Ferrum	3619	36.92292	-80.01337	331
+ferrutianum	1	Ferruzzano	1456	38.03699	16.08918	249
+ferruzzano	0	Ferruzzano	1456	38.03699	16.08918	249
+ferruzzano vald	1	Ferruzzano	1456	38.03699	16.08918	249
+ferruzzanu	1	Ferruzzano	1456	38.03699	16.08918	249
+ferry	2	Briton Ferry	1037	51.63106	-3.81898	455
+	2	Dobbs Ferry	3645	41.01454	-73.87264	405
+	2	Little Ferry	3637	40.85288	-74.04208	404
+	2	Grays Ferry	3639	39.93511	-75.19212	387
+	2	Martins Ferry	3627	40.09591	-80.72453	383
+	2	New Ferry	1038	53.36046	-2.99377	343
+	2	Sneads Ferry	3636	34.55267	-77.39718	342
+	2	Bonners Ferry	3661	48.69133	-116.31631	341
+	2	Austins Ferry	157	-42.76667	147.25	334
+	2	Stoke Ferry	1038	52.57051	0.5132	315
+	2	Glenns Ferry	3661	42.9549	-115.3009	309
+	2	Dodges Ferry	157	-42.85315	147.62263	308
+	2	Owston Ferry	1038	53.49407	-0.78045	307
+	2	Gales Ferry	3641	41.42982	-72.08202	307
+	2	Tugela Ferry	3847	-28.74649	30.45126	100
+ferry hook	1	Troy	3645	42.72841	-73.69179	470
+ferry pass	0	Ferry Pass	3621	30.5102	-87.21247	446
+ferry port on craig	1	Tayport	1039	56.44699	-2.87966	359
+ferrybridge	0	Ferrybridge	1038	53.71058	-1.27948	318
+ferryden park	0	Ferryden Park	152	-34.86616	138.5618	332
+ferryhill	0	Ferryhill	1038	54.68333	-1.55	399
+ferrysburg	0	Ferrysburg	3644	43.08446	-86.22033	348
+ferryville	1	Menzel Bourguiba	3426	37.15368	9.78594	477
+fersampenuaz mare	1	Sadove	3591	46.01999	29.27624	301
+fersampenuazul mare	1	Sadove	3591	46.01999	29.27624	301
+ferschampenuas	1	Fershampenuaz	2799	53.52356	59.81844	364
+ferschnitz	0	Ferschnitz	143	48.09419	14.98454	327
+fershampenazul mare	1	Sadove	3591	46.01999	29.27624	301
+fershampenuaz	0	Fershampenuaz	2799	53.52356	59.81844	364
+fershteten	1	Vörstetten	748	48.06667	7.85	345
+fershtetten	1	Vörstetten	748	48.06667	7.85	345
+fersi	2	Menzel Fersi	3421	35.5515	10.86952	356
+fersina	2	Palù del Fersina	1468	46.12951	11.35088	231
+fersjampenuaz	1	Fershampenuaz	2799	53.52356	59.81844	364
+fersmele	1	Versmold	751	52.04009	8.15272	432
+fersmold	1	Versmold	751	52.04009	8.15272	432
+ferst mesa	1	First Mesa	3655	35.83667	-110.38152	319
+ferte	2	Ville-sous-la-Ferté	1018	48.1206	4.78957	311
+ferte alais	2	La Ferté-Alais	1024	48.48306	2.34802	361
+ferte bernard	2	La Ferté-Bernard	1021	48.18723	0.65247	401
+ferte gaucher	2	La Ferté-Gaucher	1024	48.7831	3.30678	366
+ferte imbault	2	La Ferté-Imbault	1019	47.38467	1.95344	303
+ferte mace	2	La Ferté-Macé	1023	48.58999	-0.358	387
+ferte milon	2	La Ferté-Milon	1016	49.17453	3.12885	337
+ferte saint aubin	1	La Ferté-Saint-Aubin	1019	47.71695	1.93904	386
+ferte sous jouarre	2	La Ferté-sous-Jouarre	1024	48.9514	3.12724	398
+fertesholmash	0	Fertesholmash	3599	47.98247	22.93049	303
+fertilia	1	Casaluce	1461	40.99785	14.19671	400
+fertilizer corporation of india township	0	Fertilizer Corporation of India Township	1387	20.90743	85.17188	314
+fertkliff	1	Firthcliffe	3645	41.43926	-74.04514	370
+fertod	0	Fertőd	1287	47.62173	16.87088	353
+fertofeheregyhaza	1	Donnerskirchen	146	47.89425	16.64635	327
+fertomeggyes	1	Mörbisch am See	146	47.75	16.66667	334
+fertorakos	0	Fertőrákos	1287	47.72017	16.6504	334
+fertosalmas	1	Fertesholmash	3599	47.98247	22.93049	303
+fertoszeleskut	1	Breitenbrunn	146	47.94452	16.73149	329
+fertoszentmiklos	0	Fertőszentmiklós	1287	47.58996	16.87517	359
+ferucano	1	Ferruzzano	1456	38.03699	16.08918	249
+ferum	1	Ferrum	3619	36.92292	-80.01337	331
+ferun	1	Ferron	3658	39.09358	-111.13322	320
+ferunabad	0	Ferūnābād	1418	35.5156	51.6232	434
+ferus	1	Feurs	1020	45.73337	4.22755	390
+feruzpur	1	Firozpur	1383	30.92574	74.61311	504
+fervedouro	0	Fervedouro	378	-20.72556	-42.27889	402
+fervej	1	Fairway	3623	39.02223	-94.6319	360
+fervju	1	Fairview	3637	40.8126	-73.99903	416	Bergen County
+	1	Fairview	3656	37.67854	-122.0458	400
+	1	Fairview	3665	45.53845	-122.43398	397
+	1	Fairview	3629	35.98201	-87.1214	392
+	1	Fairview	3645	41.7237	-73.91986	374	Dutchess County
+	1	Fairview	3645	41.04343	-73.79736	349	Westchester County
+	1	Fairview	468	56.06675	-118.38606	348
+	1	Fairview	3658	39.62635	-111.43963	310
+fervju ferndejl	1	Fairview-Ferndale	3639	40.78037	-76.57528	333
+fervju park	1	Fairview Park	3627	41.44144	-81.8643	422
+fervju shors	1	Fairview Shores	3621	28.59111	-81.39424	401
+fervud	1	Fairwood	3663	47.76684	-117.41744	390	Spokane County
+	1	Fairwood	3626	38.95665	-76.77772	370
+fervuju	1	Fairview	3656	37.67854	-122.0458	400
+	1	Fairview	3645	41.7237	-73.91986	374	Dutchess County
+	1	Fairview	3645	41.04343	-73.79736	349	Westchester County
+ferwert	0	Ferwert	2410	53.33784	5.82533	325
+ferye	1	Ferrier	1258	19.61549	-71.77792	358
+ferzikovo	0	Ferzikovo	2801	54.51913	36.75671	364
+fes	0	Fes	1899	34.03313	-5.00028	608
+	2	New Fes	1899	34.05466	-5.00725	405
+fes al bali	0	Fès al Bali	1899	34.0701	-4.95473	489
+fes djedid	1	New Fes	1899	34.05466	-5.00725	405
+fes ehl bali	1	Fès al Bali	1899	34.0701	-4.95473	489
+fes jdid	1	New Fes	1899	34.05466	-5.00725	405
+fes jedid	1	New Fes	1899	34.05466	-5.00725	405
+fes lancien	1	Fès al Bali	1899	34.0701	-4.95473	489
+fes le neuf	1	New Fes	1899	34.05466	-5.00725	405
+fes le nouveau	1	New Fes	1899	34.05466	-5.00725	405
+fes le vieux	1	Fès al Bali	1899	34.0701	-4.95473	489
+fesandooz	1	Fesendūz	1422	37.109	45.8639	339
+fesanduz	1	Fesendūz	1422	37.109	45.8639	339
+fesc	2	Saint-Gély-du-Fesc	1027	43.69293	3.8058	394
+fesches	1	Fesches-le-Châtel	1025	47.52415	6.90535	335
+fesches le chatel	0	Fesches-le-Châtel	1025	47.52415	6.90535	335
+fesenduz	0	Fesendūz	1422	37.109	45.8639	339
+feshen	1	Féchain	1016	50.26638	3.21024	329
+feshend	1	Fashand	1430	36.03278	50.75612	337
+fesherol	1	Feucherolles	1024	48.87002	1.97402	348
+feshi	1	Feuchy	1016	50.29439	2.84335	308
+fesonduz	1	Fesendūz	1422	37.109	45.8639	339
+fessard	2	Saint-Maurice-sur-Fessard	1019	47.99231	2.62157	304
+fessenden	0	Fessenden	3650	47.64917	-99.62929	268
+fessenheim	0	Fessenheim	1018	47.91565	7.53499	335
+festac	1	Festac Town	2381	6.4697	3.28299	100
+festac town	0	Festac Town	2381	6.4697	3.28299	100
+festas	1	Festus	3634	38.22061	-90.39595	408
+feste zons	1	Zons	751	51.12364	6.84468	372
+festenberg	1	Twardogóra	2582	51.36487	17.46878	384
+festiac	1	Feytiat	1015	45.81004	1.33107	374
+festival city	2	Dubai Festival City	7	25.22177	55.35733	459
+festubert	0	Festubert	1016	50.5425	2.73593	306
+festus	0	Festus	3634	38.22061	-90.39595	408
+fet	1	Fremont	3651	41.43333	-96.49808	442
+fetcaburi	1	Phetchaburi	3323	13.11189	99.94467	467
+fetchabun	1	Phetchabun	3368	16.41904	101.16056	470
+fetchaburi	1	Phetchaburi	3323	13.11189	99.94467	467
+fetcham	0	Fetcham	1038	51.28879	-0.35582	390
+fete	1	Faeto	1460	41.32489	15.16045	281
+fetehr saund	1	Feather Sound	3621	27.90079	-82.67349	354
+feteira	0	Feteira	2689	38.65429	-27.14995	310
+fetejra	1	Feteira	2689	38.65429	-27.14995	310
+fetekoy	1	Kavaklı	3503	41.09258	28.33172	470
+fetelshos	1	Vettelschoß	749	50.61667	7.35	355
+feter saund	1	Feather Sound	3621	27.90079	-82.67349	354
+feterne	1	Féternes	1020	46.35582	6.54829	311
+feternes	0	Féternes	1020	46.35582	6.54829	311
+fetesht	1	Feteşti	2768	44.38333	27.83333	452
+fetesti	0	Feteşti	2768	44.38333	27.83333	452
+	0	Fetești	2739	47.40932	26.90885	309
+fetesti gara	0	Fetești-Gară	2768	44.4196	27.82536	408
+fethard	0	Fethard	1328	52.46722	-7.69111	319
+fethieh	1	Fethiye	3470	36.64038	29.12758	478
+fethiye	0	Fethiye	3470	36.64038	29.12758	478
+fethiye calis	1	Fethiye	3470	36.64038	29.12758	478
+fethulislam	1	Kladovo	2775	44.61147	22.60955	100
+fethy	1	Fethiye	3470	36.64038	29.12758	478
+fetiye	1	Fethiye	3470	36.64038	29.12758	478
+fetkhie	1	Fethiye	3470	36.64038	29.12758	478
+fetsun	1	Fetsund	2428	59.92463	11.15711	381
+fetsund	0	Fetsund	2428	59.92463	11.15711	381
+fettahli	0	Fettahlı	3450	36.99171	30.81203	312
+fettelshos	1	Vettelschoß	749	50.61667	7.35	355
+fetters got springs agva kaliente	1	Fetters Hot Springs-Agua Caliente	3656	38.3214	-122.48682	362
+fetters hot springs agua caliente	0	Fetters Hot Springs-Agua Caliente	3656	38.3214	-122.48682	362
+fetters hot springs agua caliente cdp	1	Fetters Hot Springs-Agua Caliente	3656	38.3214	-122.48682	362
+fetters khot springs akva kalient	1	Fetters Hot Springs-Agua Caliente	3656	38.3214	-122.48682	362
+fettvajs	1	Vettweiß	751	50.73333	6.6	396
+fettweijss	1	Vettweiß	751	50.73333	6.6	396
+fettweiss	1	Vettweiß	751	50.73333	6.6	396
+fetvajs	1	Vettweiß	751	50.73333	6.6	396
+feucherolles	0	Feucherolles	1024	48.87002	1.97402	348
+feucht	0	Feucht	747	49.37597	11.21433	413
+feuchtwangen	0	Feuchtwangen	747	49.16287	10.3385	409
+feuchtwanger	1	Feuchtwangen	747	49.16287	10.3385	409
+feuchy	0	Feuchy	1016	50.29439	2.84335	308
+feuerbach	1	Stuttgart Feuerbach	748	48.80867	9.15719	415
+feuerthalen	0	Feuerthalen	543	47.69054	8.64357	334
+feuerthaleni vald	1	Feuerthalen	543	47.69054	8.64357	334
+feugerolles	2	Le Chambon-Feugerolles	1020	45.39145	4.32149	413
+feuglo	1	Fengolo	565	6.78634	-7.39338	457
+feuilles	2	Saint-Sulpice-les-Feuilles	1015	46.31826	1.36753	310
+feuillie	2	La Feuillie	1023	49.46415	1.51463	305
+feuillu	2	Chêne Feuillu	1024	48.95042	2.06803	341
+feulegass	1	Kiskunfélegyháza	1275	46.71213	19.84458	450
+feulen	1	Niederfeulen	1819	49.85556	6.04722	305
+feuquieres	0	Feuquières	1016	49.64677	1.84784	322
+	1	Feuquières-en-Vimeu	1016	50.05982	1.60465	339
+feuquieres en vimeu	0	Feuquières-en-Vimeu	1016	50.05982	1.60465	339
+feurbanks	1	Fairbanks	3662	64.83778	-147.71639	451
+feurfaks	1	Fairfax	3619	38.84622	-77.30637	438
+	1	Fairfax	3656	37.98715	-122.58887	388
+feurfijld	1	Fairfield	3656	38.24936	-122.03997	505
+	1	Fairfield	3641	41.14121	-73.26373	477
+	1	Fairfield	3661	43.34657	-114.79173	260
+feurfild	1	Fairfield	3641	41.14121	-73.26373	477
+	1	Fairfield	3627	39.34589	-84.5605	463
+	1	Fairfield	3617	33.48594	-86.91194	404
+	1	Fairfield	3648	41.00863	-91.96267	400
+	1	Fairfield	3637	40.88371	-74.30598	385
+	1	Fairfield	3633	38.37894	-88.35977	370	Wayne County
+	1	Fairfield	3618	31.72461	-96.16525	347
+	1	Fairfield	3643	44.5884	-69.59866	342
+	1	Fairfield	3661	43.34657	-114.79173	260
+feurs	0	Feurs	1020	45.73337	4.22755	390
+	2	Pouilly-lès-Feurs	1020	45.7976	4.23289	301

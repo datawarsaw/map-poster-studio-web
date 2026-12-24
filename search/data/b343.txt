@@ -1,0 +1,1246 @@
+#9b12d0181f73
+springs	0	Springs	3841	-26.25	28.4	497	26.25° S 28.40° E
+	0	Springs	3645	41.01621	-72.15924	382
+	0	Springs	3841	-26.25837	28.47173	348	26.26° S 28.47° E
+	1	Alice Springs	153	-23.69748	133.88362	441
+	2	Colorado Springs	3659	38.83388	-104.82136	566
+	2	Coral Springs	3621	26.27119	-80.2706	511
+	2	Sandy Springs	3632	33.92427	-84.37854	502
+	2	Blue Springs	3634	39.01695	-94.28161	473
+	2	Bonita Springs	3621	26.33981	-81.7787	471
+	2	Palm Springs	3656	33.8303	-116.54529	468
+	2	Altamonte Springs	3621	28.66111	-81.36562	464
+	2	Hot Springs	3630	34.5037	-93.05518	455
+	2	Winter Springs	3621	28.69889	-81.30812	454
+	2	Holly Springs	3636	35.65127	-78.83362	450
+	2	Desert Hot Springs	3656	33.96173	-116.50353	445
+	2	Saratoga Springs	3645	43.08313	-73.78457	444
+	2	Saratoga Springs	3658	40.34912	-111.90466	441
+	2	Balch Springs	3618	32.72874	-96.62277	440
+	2	Tarpon Springs	3621	28.14612	-82.75677	439
+	2	Rock Springs	3666	41.58746	-109.2029	438
+	2	Palm Springs	3621	26.6359	-80.09615	435
+	2	Wekiwa Springs	3621	28.69861	-81.42563	434
+	2	Sand Springs	3638	36.13981	-96.10889	430
+	2	Camp Springs	3626	38.804	-76.90664	428
+	2	Santa Fe Springs	3656	33.94724	-118.08535	426
+	2	Ocean Springs	3635	30.41131	-88.82781	425
+	2	Siloam Springs	3630	36.18814	-94.5405	421
+	2	Sulphur Springs	3618	33.13845	-95.60107	421
+	2	Highland Springs	3619	37.54598	-77.32776	420
+	2	Lithia Springs	3632	33.794	-84.66049	419
+	2	Spanish Springs	3660	39.64908	-119.70741	418
+	2	Powder Springs	3632	33.85955	-84.68382	417
+	2	Miami Springs	3621	25.82232	-80.2895	416
+	2	Sarasota Springs	3621	27.30894	-82.47954	416
+	2	Homosassa Springs	3621	28.80359	-82.57593	414
+	2	Western Springs	3633	41.80975	-87.90062	413
+	2	Steamboat Springs	3659	40.48498	-106.83172	409
+	2	Caroline Springs	156	-37.74124	144.73631	409
+	2	Excelsior Springs	3634	39.33917	-94.22606	406
+	2	Diamond Springs	3656	38.69463	-120.81494	404
+	2	Holly Springs	3632	34.17399	-84.50132	403
+	2	Silver Springs	3621	29.21664	-82.05759	401
+	2	Denham Springs	3625	30.4874	-90.95753	401
+	2	Glenwood Springs	3659	39.55054	-107.32478	400
+	2	Citrus Springs	3621	28.99748	-82.47065	394
+	2	Cold Springs	3660	39.68019	-119.97659	393
+	2	Boiling Springs	3628	35.04651	-81.98177	392	Spartanburg County
+	2	Holly Springs	3635	31.31573	-89.97786	390	Marion County
+	2	Bonner Springs	3623	39.05973	-94.88358	388
+	2	Holly Springs	3635	34.7676	-89.44869	388	Marshall County
+	2	Chester Springs	3639	40.0951	-75.61687	388
+	2	Clifton Springs	156	-38.1567	144.5551	386
+	2	Heber Springs	3630	35.49147	-92.03126	386
+	2	Green Cove Springs	3621	29.99191	-81.67815	386
+	2	Boyes Hot Springs	3656	38.3138	-122.48193	382
+	2	High Springs	3621	29.82691	-82.59678	377
+	2	Carrizo Springs	3618	28.52193	-99.86061	377
+	2	DeFuniak Springs	3621	30.72102	-86.11522	376
+	2	Willow Springs	3633	41.74087	-87.86033	376
+	2	West Springs	468	51.06114	-114.19807	376
+	2	Manitou Springs	3659	38.85971	-104.9172	373
+	2	Silver Springs	3660	39.41547	-119.22461	372
+	2	Bennett Springs	151	-31.85941	115.94512	372
+	2	Warm Mineral Springs	3621	27.05978	-82.26009	371
+	2	Boiling Springs	3628	33.13515	-81.43122	371	Barnwell County
+	2	Bear Valley Springs	3656	35.15913	-118.62842	371
+	2	Jordan Springs	155	-33.72138	150.72873	371
+	2	Stafford Springs	3641	41.95426	-72.3023	370
+	2	Crystal Springs	3635	31.98738	-90.35704	369
+	2	Massanetta Springs	3619	38.4004	-78.83419	369
+	2	Running Springs	3656	34.20779	-117.1092	369
+	2	Boiling Springs	3636	35.25429	-81.66704	367
+	2	Shingle Springs	3656	38.66574	-120.92605	365
+	2	Silver Springs	468	51.10417	-114.19155	363
+	2	Baxter Springs	3623	37.02368	-94.7355	361
+	2	Crescent Springs	3624	39.05145	-84.58161	360
+	2	Meadow Springs	151	-32.49718	115.75334	360
+	2	Union Springs	3617	32.14432	-85.71495	359
+	2	Yellow Springs	3627	39.80645	-83.88687	358
+	2	Canyon Springs	467	49.29148	-122.79542	358
+	2	Cedar Springs	3644	43.22336	-85.55142	356
+	2	El Dorado Springs	3634	37.87698	-94.02133	355
+	2	Valley Springs	3656	38.19159	-120.8291	355
+	2	Hot Springs	3646	43.43165	-103.47436	355
+	2	Red Springs	3636	34.81516	-79.18309	354
+	2	Borrego Springs	3656	33.25587	-116.37501	354
+	2	Howard Springs	153	-12.49576	131.04446	354
+	2	Peregian Springs	154	-26.48801	153.07577	354
+	2	Oliver Springs	3629	36.04452	-84.34437	351
+	2	Boiling Springs	3639	40.14981	-77.12831	351
+	2	Cave Springs	3630	36.26341	-94.23187	349
+	2	Warm Springs	3664	46.18131	-112.78476	348
+	2	Mineral Springs	3636	34.93793	-80.66868	347
+	2	Soda Springs	3661	42.65437	-111.60467	347
+	2	Warm Springs	3665	44.76345	-121.26616	347
+	2	Coral Springs	468	51.10139	-113.93056	345
+	2	Dawson Springs	3624	37.16727	-87.69251	344
+	2	Kingston Springs	3629	36.102	-87.11501	344
+	2	De Leon Springs	3621	29.11989	-81.35286	342
+	2	Cambridge Springs	3639	41.80367	-80.05644	341
+	2	Russell Springs	3624	37.05618	-85.08857	340
+	2	Abita Springs	3625	30.47864	-90.04008	340
+	2	Dripping Springs	3618	30.19021	-98.08668	340
+	2	Stallion Springs	3656	35.08886	-118.64259	340
+	2	White Sulphur Springs	3640	37.79651	-80.29757	339
+	2	Indian Springs	3632	33.24262	-83.92074	338	Butts County
+	2	River Springs	467	49.28333	-122.76667	337
+	2	Indian Springs	3632	34.95785	-85.1644	335	Catoosa County
+	2	North Rock Springs	3666	41.64358	-109.26568	335
+	2	Elm Springs	3630	36.20619	-94.23437	333
+	2	Willow Springs	3634	36.99228	-91.96987	333
+	2	Eureka Springs	3630	36.40118	-93.73797	332
+	2	Clifton Springs	3645	42.96173	-77.13998	332
+	2	Estill Springs	3629	35.27064	-86.12804	331
+	2	Mount Holly Springs	3639	40.11842	-77.18998	331
+	2	Dolan Springs	3655	35.59194	-114.27329	331
+	2	Desert Springs	153	-23.71554	133.88768	329
+	2	Teko Springs	3848	-32.37664	28.30316	328
+	2	Laurel Springs	3637	39.82011	-75.00628	328
+	2	Harrison Hot Springs	467	49.29969	-121.78586	328
+	2	Patrick Springs	3619	36.6418	-80.19505	327
+	2	Zolfo Springs	3621	27.49337	-81.79592	326
+	2	Cienega Springs	3655	34.18863	-114.22467	326
+	2	Murrieta Hot Springs	3656	33.56058	-117.15809	326
+	2	Hughes Springs	3618	32.99846	-94.63076	325
+	2	Berrien Springs	3644	41.94643	-86.3389	325
+	2	Pagosa Springs	3659	37.26945	-107.00976	325
+	2	Bay Springs	3635	31.97904	-89.28728	324
+	2	Idaho Springs	3659	39.74249	-105.51361	324
+	2	Radium Springs	3657	32.49	-106.911	323
+	2	Connelly Springs	3636	35.74291	-81.51343	322
+	2	Sylvan Springs	3617	33.51566	-87.01499	319
+	2	Stockton Springs	3643	44.48952	-68.85698	319
+	2	Sweet Springs	3634	38.96363	-93.41493	317
+	2	Nora Springs	3648	43.14275	-93.00437	315
+	2	Crystal Springs	3621	28.1814	-82.15758	313
+	2	Green Springs	3627	41.25616	-83.05158	313
+	2	Radium Hot Springs	467	50.61667	-116.06878	313
+	2	Rush Springs	3638	34.78257	-97.95698	311
+	2	Conway Springs	3623	37.3903	-97.64227	310
+	2	Rawls Springs	3635	31.38073	-89.37145	310
+	2	Richfield Springs	3645	42.85341	-74.98543	309
+	2	Fort Clark Springs	3618	29.30607	-100.42202	309
+	2	Hanmer Springs	2451	-42.51667	172.81667	308
+	2	Banks Springs	3625	32.0821	-92.09291	308
+	2	Krotz Springs	3625	30.53686	-91.75289	308
+	2	Harbor Springs	3644	45.43168	-84.992	308
+	2	Mineral Springs	3630	33.87512	-93.9138	307
+	2	Franklin Springs	3632	34.28483	-83.14432	307
+	2	Union Springs	3645	42.83979	-76.69328	307
+	2	Red Boiling Springs	3629	36.53339	-85.84998	306
+	2	Sulphur Springs	3630	34.18065	-92.12348	305
+	2	Peach Springs	3655	35.52916	-113.42549	304
+	2	Double Springs	3617	34.14637	-87.40247	303
+	2	Webster Springs	3640	38.47927	-80.41342	301
+	2	Wessington Springs	3646	44.07916	-98.56954	297
+	2	White Sulphur Springs	3664	46.54828	-110.90216	296
+	2	Berkeley Springs	3640	39.6248	-78.22472	289
+	2	Sharon Springs	3623	38.89779	-101.75212	289
+	2	Hot Sulphur Springs	3659	40.07304	-106.1028	284
+	2	Warm Springs	3619	38.04624	-79.79061	212
+springs agua caliente	2	Fetters Hot Springs-Agua Caliente	3656	38.3214	-122.48682	362
+springs north	2	Palm Springs North	3621	25.9351	-80.33383	372
+springs shores	2	Silver Springs Shores	3621	29.10442	-82.02064	382
+springs village	2	Hot Springs Village	3630	34.67204	-92.99879	411
+	2	Indian Springs Village	3617	33.35539	-86.75443	340
+springsboro	1	Springboro	3627	39.55228	-84.23327	426
+springside	0	Springside	1039	55.61514	-4.59062	310
+springsure	0	Springsure	154	-24.11478	148.08849	305
+springtaun	1	Spring	3618	30.07994	-95.41716	473
+	1	Springtown	3618	32.96596	-97.68364	345
+springtown	0	Springtown	3618	32.96596	-97.68364	345
+	1	Colquitt	3632	31.17129	-84.73325	328
+springurvil	1	Springerville	3655	34.13355	-109.28834	329
+springvale	0	Springvale	156	-37.94853	145.15274	405
+	0	Springvale	3643	43.46675	-70.79367	352
+	0	Springvale	155	-35.16687	147.33058	293
+	1	Humboldt	3648	42.7208	-94.21524	366
+springvale south	0	Springvale South	156	-37.96667	145.15	381
+springvalley	1	Spring Valley	3633	41.32754	-89.19981	373
+	1	Spring Valley	3647	44.84524	-92.2388	313
+springvehjl	1	Springvale	3643	43.46675	-70.79367	352
+springvejl	1	Springvale	3643	43.46675	-70.79367	352
+springview	0	Springview	3651	42.82444	-99.74901	239
+springvil	1	Springville	3658	40.16523	-111.61075	451
+	1	Springville	3645	42.5084	-78.66725	364
+	1	Springville	3617	33.77505	-86.47191	362
+	1	Springville	3619	37.19651	-81.40288	314
+springvill	1	Springville	3658	40.16523	-111.61075	451
+	1	Springville	3617	33.77505	-86.47191	362
+	1	Springville	3619	37.19651	-81.40288	314
+	1	Springville	3648	42.05945	-91.44267	306
+springville	0	Springville	3658	40.16523	-111.61075	451
+	0	Springville	3645	42.5084	-78.66725	364
+	0	Springville	3617	33.77505	-86.47191	362
+	0	Springville	3619	37.19651	-81.40288	314
+	0	Springville	3648	42.05945	-91.44267	306
+	1	Fortuna	3656	40.59819	-124.15728	408
+	1	New Springville	3645	40.59344	-74.1632	402
+	1	Spring City	3639	40.17677	-75.54769	352
+	1	Stottville	3645	42.2862	-73.73873	314
+springvju	1	Springview	3651	42.82444	-99.74901	239
+springwood	0	Springwood	154	-27.61183	153.12899	366
+	0	Springwood	155	-33.7	150.55	362
+sprinklesburgh	1	Newburgh	3622	37.94449	-87.40529	352
+sprinnkfilnt	1	Springfield	3633	39.80172	-89.64371	506
+sprinqfild	1	Springfield	3633	39.80172	-89.64371	506
+sprnګ fylډ	1	Springfield	3633	39.80172	-89.64371	506
+sproatley	0	Sproatley	1038	53.79379	-0.1913	313
+sprockhoevel	0	Sprockhövel	751	51.34669	7.24343	442
+sprockhovel	0	Sprockhövel	751	51.34669	7.24343	442
+sprotava	1	Szprotawa	2580	51.56563	15.53664	411
+sprotawa	1	Szprotawa	2580	51.56563	15.53664	411
+sprottau	1	Szprotawa	2580	51.56563	15.53664	411
+spruce avenue	0	Spruce Avenue	468	53.56254	-113.49993	303
+spruce cliff	0	Spruce Cliff	468	51.05035	-114.14048	332
+spruce creek	2	Samsula-Spruce Creek	3621	29.04932	-81.06192	370
+spruce grove	0	Spruce Grove	468	53.53344	-113.91874	459
+spruce hill	0	Spruce Hill	3639	39.95273	-75.21034	370
+spruce meadows	0	Spruce Meadows	476	47.60266	-52.72408	306
+spruce pine	0	Spruce Pine	3636	35.9154	-82.06456	333
+spruce run	1	Glen Gardner	3637	40.69677	-74.94072	322
+spruce swamp	1	Torrington	3641	41.80065	-73.12122	454
+sprundel	0	Sprundel	2412	51.5375	4.59722	356
+sprus grouv	1	Spruce Grove	468	53.53344	-113.91874	459
+sprus khill	1	Spruce Hill	3639	39.95273	-75.21034	370
+sprus pajn	1	Spruce Pine	3636	35.9154	-82.06456	333
+spry	0	Spry	3639	39.91843	-76.68497	369
+spryfield	0	Spryfield	471	44.61163	-63.61771	401
+spryngfild	1	Springfield	3642	42.10148	-72.58981	519
+	1	Springfield	3633	39.80172	-89.64371	506
+spryus qruv	1	Spruce Grove	468	53.53344	-113.91874	459
+sps	1	Wichita Falls	3618	33.91371	-98.49339	502
+spt	1	Sipitang	2306	5.07903	115.54964	459
+spu	1	Split	1236	43.50891	16.43915	518
+spulber	0	Spulber	2759	45.75186	26.7608	271
+spulberu	1	Spulber	2759	45.75186	26.7608	271
+spuletu	1	Spoleto	1475	42.74071	12.73899	429
+spulico	2	Roseto Capo Spulico	1456	39.98643	16.60363	279
+spuner	1	Spooner	3647	45.82245	-91.88934	341
+spur	0	Spur	3618	33.47648	-100.85569	308
+spurcani	1	Bistra	2765	47.25478	22.42295	304
+spurdzen	1	Spurgeon	3629	36.43955	-82.4557	360
+spurgeon	0	Spurgeon	3629	36.43955	-82.4557	360
+spuyten duyvil	0	Spuyten Duyvil	3645	40.88121	-73.91736	374
+spuz	0	Spuž	1949	42.515	19.195	310
+spuzh	1	Spuž	1949	42.515	19.195	310
+spw	1	Spencer	3648	43.14136	-95.14444	405
+spwdnjy ڈwplyk	1	Spodnji Duplek	2962	46.50362	15.74523	323
+spwdnjy ډwplېk	1	Spodnji Duplek	2962	46.50362	15.74523	323
+spwdnې hwsې	1	Spodnje Hoče	3008	46.49956	15.64886	341
+spwdnے ہwsے	1	Spodnje Hoče	3008	46.49956	15.64886	341
+spx	1	Giza	931	30.00944	31.20861	664
+spy	0	Spy	256	50.48143	4.70944	363
+	1	San-Pédro	569	4.74851	-6.6363	559
+spycker	0	Spycker	1016	50.96915	2.32184	313
+spydeberg	0	Spydeberg	2432	59.61709	11.08559	350
+spykiv	1	Shpykiv	3592	48.78411	28.56359	347
+spykіv	1	Shpykiv	3592	48.78411	28.56359	347
+spyr	1	Speyer	749	49.32083	8.43111	470
+spyridon	2	Ágios Spyrídon	1132	40.20778	22.44311	313
+spyrہ	1	Spērah	15	33.20204	69.5152	100
+spytihnev	0	Spytihněv	733	49.14115	17.49808	323
+spytinov	1	Spytihněv	733	49.14115	17.49808	323
+spytkewice	1	Spytkowice	2574	49.99671	19.51103	359	Powiat wadowicki
+spytkowice	0	Spytkowice	2574	49.99671	19.51103	359	Powiat wadowicki
+	0	Spytkowice	2574	49.57744	19.83341	353	Powiat nowotarski
+spytkowska	2	Poręba Spytkowska	2574	49.93995	20.55405	340
+spyts ټawn	1	Speightstown	240	13.25072	-59.64396	356
+spyٹs ٹawn	1	Speightstown	240	13.25072	-59.64396	356
+spz	1	Springdale	3630	36.18674	-94.12881	489
+spаs	1	Spas	3608	48.88717	24.06293	348
+spھan bry	1	Suphan Buri	3329	14.47418	100.12218	473
+sqa	1	Santa Ynez	3656	34.61443	-120.07987	365
+sqalbiye	1	As Suqaylibīyah	3265	35.36674	36.39359	414
+sqd	1	Shangrao	635	28.45179	117.94287	605
+sqe	1	San Luis de Palenque	648	5.42139	-71.73167	331
+sqf	1	Solano	658	0.69937	-75.25353	401
+sqg	1	Sintang	1313	0.06667	111.5	493
+sqh	1	Sơn La	3744	21.3256	103.91882	503
+sqi	1	Sterling	3633	41.78864	-89.69622	418
+sqj	1	Sanming	626	26.24861	117.61861	578
+sqk	1	Sīdī Barānī	911	31.61166	25.92539	458
+sql	1	San Carlos	3656	37.50716	-122.26052	448
+sqlwn	1	Ashkelon	1334	31.66926	34.57149	522
+sqm	1	São Miguel do Araguaia	381	-13.275	-50.16278	434
+sqn	1	Sanana	1300	-2.05853	125.97786	447
+sqo	1	Storuman	2929	65.0959	17.11731	334
+sqq	1	Šiauliai	1808	55.93333	23.31667	500
+sqs	1	San Ignacio	463	17.1588	-89.0696	433
+sqt	1	Samarai	2543	-10.61038	150.66207	322
+squ	1	Saposoa	2495	-6.93395	-76.77158	417
+squ o hal itch	1	Lynden	3663	48.9465	-122.45211	413
+squak	1	Issaquah	3663	47.5301	-122.03262	456
+squakheag	1	Northfield	3642	42.69592	-72.45287	304
+squamicut	1	Westerly	3653	41.3776	-71.82729	425
+squamish	0	Squamish	467	49.69925	-123.15631	438
+squan	1	Manasquan	3637	40.12623	-74.0493	377
+squan village	1	Manasquan	3637	40.12623	-74.0493	377
+squankum	1	Williamstown	3637	39.68623	-74.99517	419
+squankum neck	1	Williamstown	3637	39.68623	-74.99517	419
+squankum village	1	Williamstown	3637	39.68623	-74.99517	419
+square	2	Logan Square	3633	41.92337	-87.69922	457
+	2	Franklin Square	3645	40.70732	-73.67596	447
+	2	Mercerville-Hamilton Square	3637	40.23126	-74.67223	442
+	2	Vermont Square	3656	34.00204	-118.29896	438
+	2	Lincoln Square	3633	41.97587	-87.68922	431
+	2	Hamilton Square	3637	40.22733	-74.65321	411
+	2	Kendall Square	3642	42.365	-71.08554	399
+	2	Frankfort Square	3633	41.51892	-87.8031	397
+	2	Times Square	3645	40.75636	-73.98644	395
+	2	New Square	3645	41.13956	-74.02942	391
+	2	West Cambridge/Harvard Square	3642	42.37247	-71.11947	390
+	2	Beacon Square	3621	28.20862	-82.75538	386
+	2	Union Square	3642	42.37972	-71.09653	386
+	2	Washington Square	3639	39.95002	-75.16206	383
+	2	West Somerville/Davis Square	3642	42.39593	-71.12255	381
+	2	Kennett Square	3639	39.84678	-75.7116	379
+	2	Logan Square	3639	39.95569	-75.17054	375
+	2	Watertown Square	3642	42.36531	-71.18462	373
+	2	Vincent Square	1038	51.49292	-0.13179	371
+	2	Sports Square	634	22.72421	113.8311	370
+	2	Golden Square	156	-36.77265	144.25271	364
+	2	Central Square	3645	43.28674	-76.14604	326
+	2	Centre Square	473	50.44264	-104.60814	325
+	2	Franklin Square	3626	39.2904	-76.64277	308
+	2	Johnston Square	3626	39.30348	-76.60624	300
+	2	Mile Square	469	44.23709	-76.62243	298
+	2	Union Square	3626	39.28668	-76.64154	271
+	2	Queen Square	477	45.95566	-66.63922	271
+square mile	1	City of London	1038	51.51279	-0.09184	391
+square pond	1	Crystal Lake	3641	41.93176	-72.37842	329
+squatec	2	Saint-Michel-du-Squatec	470	47.88208	-68.7186	304
+squattersville	1	San Lorenzo	3656	37.67412	-122.13321	437
+squaw harbor	1	Anacortes	3663	48.5126	-122.61267	426
+squawk	1	Issaquah	3663	47.5301	-122.03262	456
+squawkeag	1	Northfield	3642	42.69592	-72.45287	304
+squhawky	1	Williamston	3636	35.8546	-77.05551	374
+squillace	0	Squillace	1456	38.78091	16.51175	322
+squillace lido	0	Squillace Lido	1456	38.77781	16.57007	311
+squinzano	0	Squinzano	1460	40.43513	18.04086	416
+squire	2	Rural East-Country Squire	469	43.52075	-80.49736	288
+squire lakes	2	Country Squire Lakes	3622	39.03478	-85.69858	355
+squirzina	1	Skwierzyna	2580	52.59914	15.50652	400
+squowh	1	Issaquah	3663	47.5301	-122.03262	456
+sqv	1	Sequim	3663	48.07963	-123.10234	383
+sqw	1	Skive	770	56.56699	9.02707	431
+sqx	1	São Miguel d'Oeste	374	-26.72528	-53.51806	465
+sqy	1	São Lourenço do Sul	380	-31.36528	-51.97833	464
+sr prym	1	Sha‘ar Efrayim	1333	32.28981	34.99699	331
+sra	1	Santa Rosa	380	-27.87083	-54.48139	489
+	1	Sao Rafael	373	-23.62821	-46.45395	487
+sra luang	1	Phichit	3349	16.44184	100.34879	455
+sracinec	0	Sračinec	1255	46.32944	16.27889	358
+sradets	1	Sredets	284	42.34747	27.17898	398
+srae ambel	0	Srae Ambel	1623	11.12212	103.75383	100
+srae chan	0	Srae Chan	1630	11.98329	104.37484	350
+sragen	0	Sragen	1295	-7.42639	111.02222	485
+sraid an mhuilinn	1	Millstreet	1328	52.05935	-9.06031	319
+srakeo	1	Sa Kaeo	3370	13.81411	102.07222	445
+sramkivka	1	Shramkivka	3594	50.13754	32.12572	343
+sramkovka	1	Shramkivka	3594	50.13754	32.12572	343
+sran belakro	0	Sran-Bélakro	567	7.35138	-5.59067	390
+sran bondossou	0	Sran-Bondossou	567	7.37929	-5.59593	350
+srandakan	0	Srandakan	1292	-7.93861	110.25056	447
+sranmessou	0	Sranmessou	567	7.64984	-4.87679	335
+srarhna	2	El Kelaa des Srarhna	1897	32.05121	-7.41079	502
+srath abhainn	1	Strathaven	1039	55.6771	-4.0668	387
+srath bhalgaidh	1	Huntly	1039	57.44741	-2.78608	366
+srath bhroc	1	Broxburn	1039	55.93415	-3.47133	420
+sravana belgola	0	Srāvana Belgola	1370	12.85737	76.48886	381
+srayے almgyr	1	Sarai Alamgir	2564	32.90495	73.75518	487
+srazra	0	Srazra	566	7.30087	-6.236	359
+srb	1	Santa Rosa de Yacuma	354	-14.07719	-66.79349	365
+srbac	0	Srbac	233	45.0973	17.52331	387
+srbacas	1	Srbac	233	45.0973	17.52331	387
+srbica	0	Srbica	3794	42.74667	20.78861	371
+	0	Srbica	2023	41.58672	21.03027	319
+srbinje	1	Foča	233	43.50646	18.77854	417
+srbinovo	0	Srbinovo	2024	41.70586	20.95859	356
+srbislavci	1	Hrtkovci	2776	44.88155	19.76374	346
+srbobran	0	Srbobran	2776	45.55389	19.80278	100
+	1	Donji Vakuf	234	44.14361	17.4	390
+src	1	Searcy	3630	35.25064	-91.73625	438
+sre	1	Sucre	349	-19.03332	-65.26274	565
+	2	Phumĭ Véal Srê	1618	10.98081	104.77828	465
+sre ambel	1	Srae Ambel	1623	11.12212	103.75383	100
+sre kan	1	Phumĭ Srê Kăn	1629	10.66588	104.60602	316
+sre umbell	1	Srae Ambel	1623	11.12212	103.75383	100
+srebnoe	1	Sribne	3607	50.66314	32.91906	355
+srebnoye	1	Sribne	3607	50.66314	32.91906	355
+srebrenica	0	Srebrenica	233	44.10748	19.29669	346
+srebrenicja	1	Srebrenica	233	44.10748	19.29669	346
+srebrenik	0	Srebrenik	234	44.70819	18.48834	383
+srebrenikas	1	Srebrenik	234	44.70819	18.48834	383
+srebrenitsa	1	Srebrenica	233	44.10748	19.29669	346
+srebreno	0	Srebreno	1239	42.62333	18.19611	259
+srebrnica	1	Srebrenik	234	44.70819	18.48834	383
+	1	Srebrenica	233	44.10748	19.29669	346
+srebrnik	1	Srebrenik	234	44.70819	18.48834	383
+srebrno	1	Srebreno	1239	42.62333	18.19611	259
+sredec	1	Sredets	284	42.34747	27.17898	398
+sredets	0	Sredets	284	42.34747	27.17898	398
+	1	Sofia	294	42.69751	23.32415	636
+sredetz	1	Sredets	284	42.34747	27.17898	398
+sredez	1	Sredets	284	42.34747	27.17898	398
+sredisce	1	Središče ob Dravi	3007	46.39417	16.26806	300
+	2	Mursko Središće	1253	46.5121	16.43938	352
+sredisce ob dravi	0	Središče ob Dravi	3007	46.39417	16.26806	300
+sredishe ob dravi	1	Središče ob Dravi	3007	46.39417	16.26806	300
+sredishhe ob dravi	1	Središče ob Dravi	3007	46.39417	16.26806	300
+sredishtje velke	1	Veliko Središte	2776	45.17919	21.40353	323
+srediste	2	Veliko Središte	2776	45.17919	21.40353	323
+sredmeste	1	Śródmieście	2572	52.22904	21.01644	500
+srednaya ahtuba	1	Srednyaya Akhtuba	2802	48.71004	44.86723	414
+sredne beloye	1	Srednebelaya	2853	50.65889	128.01132	379
+sredne ikorets	1	Sredniy Ikorets	2780	51.06749	39.75838	352
+sredne krayushkino	1	Pervomayskoye	2839	53.72111	84.01833	371	53.72° N 84.02° E
+srednebelaja	1	Srednebelaya	2853	50.65889	128.01132	379
+srednebelaya	0	Srednebelaya	2853	50.65889	128.01132	379
+srednee	1	Serednye	3599	48.54006	22.50441	364
+srednekolimsk	1	Srednekolymsk	2851	67.45588	153.70399	354
+srednekolymsk	0	Srednekolymsk	2851	67.45588	153.70399	354
+srednekolymskas	1	Srednekolymsk	2851	67.45588	153.70399	354
+sredneoeralsk	1	Sredneuralsk	2825	56.98921	60.46662	430
+sredneouralsk	1	Sredneuralsk	2825	56.98921	60.46662	430
+sredneuralsk	0	Sredneuralsk	2825	56.98921	60.46662	430
+sredneye vodyanoye	1	Serednie Vodiane	3599	47.98293	23.90904	374
+sredni	2	Barwałd Średni	2574	49.86632	19.5936	284
+sredni akhtuba	1	Srednyaya Akhtuba	2802	48.71004	44.86723	414
+srednij	1	Sredniy	2844	52.8884	103.4904	373
+srednij ikorec	1	Sredniy Ikorets	2780	51.06749	39.75838	352
+srednij ikorets	1	Sredniy Ikorets	2780	51.06749	39.75838	352
+sredniy	0	Sredniy	2844	52.8884	103.4904	373
+sredniy ikorets	0	Sredniy Ikorets	2780	51.06749	39.75838	352
+srednjaja achtoeba	1	Srednyaya Akhtuba	2802	48.71004	44.86723	414
+srednjaja achtuba	1	Srednyaya Akhtuba	2802	48.71004	44.86723	414
+srednjaja akhtuba	1	Srednyaya Akhtuba	2802	48.71004	44.86723	414
+srednjaja eljuzan	1	Srednyaya Yelyuzan’	2809	53.0241	45.9529	392
+srednjaja jeljuzan	1	Srednyaya Yelyuzan’	2809	53.0241	45.9529	392
+srednjeuralsk	1	Sredneuralsk	2825	56.98921	60.46662	430
+sredno konari	1	Sredno Konjari	2049	41.95743	21.71494	304
+sredno konjari	0	Sredno Konjari	2049	41.95743	21.71494	304
+srednyaya akhtuba	0	Srednyaya Akhtuba	2802	48.71004	44.86723	414
+srednyaya axtuba	1	Srednyaya Akhtuba	2802	48.71004	44.86723	414
+srednyaya yelyuzan	0	Srednyaya Yelyuzan’	2809	53.0241	45.9529	392
+sreehatta	1	Sylhet	250	24.89904	91.87198	537
+sreekaryam	0	Sreekaryam	1379	8.54884	76.91716	437
+sreepur	1	Srīpur	249	24.2	90.47314	541
+sregen	1	Sragen	1295	-7.42639	111.02222	485
+srehcensk	1	Sretensk	2850	52.24877	117.70889	389
+srehmski karlaucy	1	Sremski Karlovci	2776	45.20285	19.93373	395
+srei snam	0	Srei Snam	1615	13.8342	103.51315	100
+srem	0	Śrem	2584	52.08868	17.01508	448
+srem mitrovica	1	Sremska Mitrovica	2776	44.97639	19.61222	459
+sremcica	0	Sremčica	2775	44.67653	20.39232	436
+sremska kamenica	0	Sremska Kamenica	2776	45.22334	19.84263	415
+sremska kamenicja	1	Sremska Kamenica	2776	45.22334	19.84263	415
+sremska mitrovica	0	Sremska Mitrovica	2776	44.97639	19.61222	459
+sremski karlovci	0	Sremski Karlovci	2776	45.20285	19.93373	395
+sremski karlovtsi	1	Sremski Karlovci	2776	45.20285	19.93373	395
+srentneouralsk	1	Sredneuralsk	2825	56.98921	60.46662	430
+sretensk	0	Sretensk	2850	52.24877	117.70889	389
+sreumbel	1	Srae Ambel	1623	11.12212	103.75383	100
+srf	1	San Rafael	3656	37.97353	-122.53109	477
+srg	1	Semarang	1295	-6.99306	110.42083	623
+srgh	1	Sharjah	12	25.3342	55.41221	626
+srh	1	Sarh	3292	9.14555	18.38331	514
+sri	1	Samarinda	1309	-0.49167	117.14583	594
+	1	Sarigyugh	91	41.03531	45.14486	311
+sri aman	0	Sri Aman	2309	1.24722	111.45278	468
+sri bertam	1	Yong Peng	2303	2.0136	103.0659	443
+sri chiang mai	1	Si Chiang Mai	3358	17.95639	102.58667	415
+sri damansara	2	Bandar Sri Damansara	2302	3.1903	101.61061	469
+sri damansara city	1	Bandar Sri Damansara	2302	3.1903	101.61061	469
+sri dungargarh	0	Sri Dūngargarh	1375	28.09617	74.00868	473
+sri dzajavardenepura	1	Sri Jayewardenepura Kotte	1769	6.88297	79.90708	506
+sri ganganagar	0	Sri Ganganagar	1375	29.92009	73.87496	538
+sri govindpur	1	Srīgobindpur	1383	31.68945	75.47751	392
+sri hargobindpur	1	Srīgobindpur	1383	31.68945	75.47751	392
+sri indrapura	2	Siak Sri Indrapura	1316	0.79317	102.0511	100
+sri jaya	1	Kampung Sri Jaya	2300	3.8299	101.9277	326
+sri jayavardhanapura	1	Sri Jayewardenepura Kotte	1769	6.88297	79.90708	506
+sri jayawardenapura	1	Sri Jayewardenepura Kotte	1769	6.88297	79.90708	506
+sri jayawardenepura	1	Sri Jayewardenepura Kotte	1769	6.88297	79.90708	506
+sri jayawardenepura kotte	1	Sri Jayewardenepura Kotte	1769	6.88297	79.90708	506
+sri jayewardanapura kotte	1	Sri Jayewardenepura Kotte	1769	6.88297	79.90708	506
+sri jayewardanepura	1	Sri Jayewardenepura Kotte	1769	6.88297	79.90708	506
+sri jayewardanepura kotte	1	Sri Jayewardenepura Kotte	1769	6.88297	79.90708	506
+sri jayewardenepura kotte	0	Sri Jayewardenepura Kotte	1769	6.88297	79.90708	506
+sri karanpur	1	Karanpur	1375	29.84042	73.45519	433
+sri khon phoom	1	Si Khoraphum	3379	14.94418	103.79704	100
+sri kolayatji	1	Kolāyat	1375	27.83815	72.95975	399
+sri kra pum	1	Si Khoraphum	3379	14.94418	103.79704	100
+sri madhopur	0	Sri Mādhopur	1375	27.46599	75.59736	450
+sri maha raja	1	Si Racha	3384	13.17283	100.93159	525
+sri petaling	0	Sri Petaling	2312	3.06881	101.68971	470
+sri pra chan	1	Si Prachan	3329	14.61992	100.14483	100
+sri rama nagar	1	Srīrāmnagar	1367	17.26652	78.25544	429
+sri riveh	1	Three Rivers	3644	41.94394	-85.63249	389
+sri sawas	1	Si Sawat	3319	14.59922	99.11406	100
+sri sendayan	1	Bandar Sri Sendayan	2310	2.67375	101.8721	442
+sri sendayan city	1	Bandar Sri Sendayan	2310	2.67375	101.8721	442
+sri sinar	2	Taman Sri Sinar	2312	3.1868	101.65085	460
+sri vijaya puram	1	Port Blair	1394	11.66613	92.74635	505
+sribne	0	Sribne	3607	50.66314	32.91906	355
+sribnoye	1	Sribne	3607	50.66314	32.91906	355
+sriedniaja achtuba	1	Srednyaya Akhtuba	2802	48.71004	44.86723	414
+sriedniekolymsk	1	Srednekolymsk	2851	67.45588	153.70399	354
+sriednieuralsk	1	Sredneuralsk	2825	56.98921	60.46662	430
+srietiensk	1	Sretensk	2850	52.24877	117.70889	389
+srifa	0	Srîfa	1743	33.28095	35.39599	368
+sriganga najar	1	Sri Ganganagar	1375	29.92009	73.87496	538
+sriganganagar	1	Sri Ganganagar	1375	29.92009	73.87496	538
+srigeg	1	Sarigyugh	91	41.03531	45.14486	311
+srigekh	1	Sarigyugh	91	41.03531	45.14486	311
+srigobindpur	0	Srīgobindpur	1383	31.68945	75.47751	392
+srigyug	1	Sarigyugh	91	41.03531	45.14486	311
+srihotto	1	Sylhet	250	24.89904	91.87198	537
+sriindrapura	1	Jambi City	1324	-1.6	103.61667	580
+srijemska kamenica	1	Sremska Kamenica	2776	45.22334	19.84263	415
+srijemska mitrovica	1	Sremska Mitrovica	2776	44.97639	19.61222	459
+srijemski karlovci	1	Sremski Karlovci	2776	45.20285	19.93373	395
+srikakoulam	1	Srikakulam	1371	18.2989	83.89751	514
+srikakulam	0	Srikakulam	1371	18.2989	83.89751	514
+srikakulama	1	Srikakulam	1371	18.2989	83.89751	514
+srikakulamas	1	Srikakulam	1371	18.2989	83.89751	514
+srikalahasti	0	Srikalahasti	1371	13.75514	79.70143	490
+srikalikapuram	1	Rangāpuram	1363	13.14483	79.39768	370
+srikandamangalam	0	Srīkandamangalam	1379	9.65941	76.36335	437
+srikend	1	Sarigyugh	91	41.03531	45.14486	311
+srim	1	Śrem	2584	52.08868	17.01508	448
+srimahabhot	1	Si Maha Phot	3385	13.96563	101.51352	500
+srimahapho	1	Si Maha Phot	3385	13.96563	101.51352	500
+srimangal	0	Srimangal	250	24.30652	91.72955	437
+srimongkhon	1	Mukdahan	3372	16.54531	104.72351	461
+srimushnam	0	Srīmushnam	1363	11.40118	79.40384	415
+srimushnum	1	Srīmushnam	1363	11.40118	79.40384	415
+srinagar	0	Srinagar	1362	34.08565	74.80555	608
+	0	Srīnagar	1381	30.22243	78.78341	431
+srinagar garhwal	1	Srīnagar	1381	30.22243	78.78341	431
+srinagaras	1	Srinagar	1362	34.08565	74.80555	608
+srinagarindra	0	Srinagarindra	3336	7.56991	99.94353	100
+srinagaro	1	Srinagar	1362	34.08565	74.80555	608
+srinankar	1	Srinagar	1362	34.08565	74.80555	608
+sringeri	0	Sringeri	1370	13.41698	75.25271	363
+srinigar	1	Srinagar	1362	34.08565	74.80555	608
+srinivaspur	0	Srīnivāspur	1370	13.33914	78.21175	443
+srinjine	0	Srinjine	1236	43.49366	16.60311	308
+sriperumbubur	1	Srīperumbūdūr	1363	12.96763	79.94197	440
+sriperumbudur	0	Srīperumbūdūr	1363	12.96763	79.94197	440
+sripur	0	Srīpur	249	24.2	90.47314	541
+srira	1	Skhira	3440	34.2992	10.06999	408
+	2	Kalaa Srira	3420	35.82244	10.55739	465
+sriracha	1	Si Racha	3384	13.17283	100.93159	525
+srirachi	1	Si Racha	3384	13.17283	100.93159	525
+sriramnagar	0	Srīrāmnagar	1367	17.26652	78.25544	429
+	0	Sriramnagar	1371	18.28329	83.53422	428
+srirampur	0	Srirāmpur	1385	22.94849	88.01954	427
+srirampura	0	Srirampura	1370	12.25488	76.62152	405
+srirampuram	0	Srīrāmpuram	1363	10.43464	77.80754	403
+srirangapatna	1	Shrīrangapattana	1370	12.42264	76.68439	440
+srireh	1	Kalaa Srira	3420	35.82244	10.55739	465
+srisailain	0	Srīsailain	1371	16.07217	78.86816	438
+srisailam	1	Srīsailain	1371	16.07217	78.86816	438
+srisailam project rfc township	0	Srisailam Project RFC Township	1371	16.07331	78.87412	433
+srisakesa	1	Si Sa Ket	3348	15.11481	104.32938	465
+srisaket	1	Si Sa Ket	3348	15.11481	104.32938	465
+srivaikuntam	0	Srivaikuntam	1363	8.62931	77.91281	420
+srivardhan	0	Srīvardhan	1369	18.04592	73.01552	418
+srivijaya	1	Chaiya	3314	9.38625	99.19861	409
+sriviliputkhur	1	Srivilliputhur	1363	9.51272	77.63369	488
+srivilliputhur	0	Srivilliputhur	1363	9.51272	77.63369	488
+srj	1	San Borja	354	-14.85195	-66.74954	439
+srkljې na gwrnskm	1	Cerklje na Gorenjskem	3149	46.25007	14.4862	324
+srkljے na gwrnskm	1	Cerklje na Gorenjskem	3149	46.25007	14.4862	324
+srkwlyں	1	Cirkulane	3169	46.34408	15.99472	265
+srkwyںjk	1	Cerkvenjak	3148	46.56796	15.94374	216
+srl	1	Santa Rosalía	2297	27.34035	-112.26706	407
+srlwt mly	1	Charlotte Amalie	3734	18.3419	-64.9307	460
+srlwtswwyl	1	Charlottesville	3619	38.02931	-78.47668	467
+srm syyh	1	Sharm el-Sheikh	923	27.91582	34.32995	459
+srnie	2	Horné Srnie	3180	48.99183	18.10012	342
+srnitsa	1	Sarnitsa	287	41.73835	24.02435	355
+srobenhauzen	1	Schrobenhausen	747	48.56067	11.26071	421
+sroc nha bich	1	Nha Bích	3748	11.49117	106.69074	438
+sroc nha binh	1	Nha Bích	3748	11.49117	106.69074	438
+sroda	1	Środa Wielkopolska	2584	52.22843	17.27617	434
+	1	Środa Śląska	2582	51.16406	16.59508	395
+sroda shlonska	1	Środa Śląska	2582	51.16406	16.59508	395
+sroda slaska	0	Środa Śląska	2582	51.16406	16.59508	395
+sroda sljonska	1	Środa Śląska	2582	51.16406	16.59508	395
+sroda slonska	1	Środa Śląska	2582	51.16406	16.59508	395
+sroda velikopolska	1	Środa Wielkopolska	2584	52.22843	17.27617	434
+sroda velkapolska	1	Środa Wielkopolska	2584	52.22843	17.27617	434
+sroda velkopolska	1	Środa Wielkopolska	2584	52.22843	17.27617	434
+sroda vjelkopolska	1	Środa Wielkopolska	2584	52.22843	17.27617	434
+sroda wielkopolska	0	Środa Wielkopolska	2584	52.22843	17.27617	434
+srodmiescie	0	Śródmieście	2572	52.22904	21.01644	500
+	0	Śródmieście	2582	51.11316	17.08145	470
+	0	Środmieście	2581	54.35048	18.65556	407
+	1	Śródmieście Bielsko	2579	49.81943	19.04398	329
+	2	Biała Śródmieście	2579	49.82208	19.05273	303
+srodmiescie bielsko	0	Śródmieście Bielsko	2579	49.81943	19.04398	329
+sroimnis	1	Stromness	1039	58.96498	-3.29601	340
+srok	2	Phnum Srok	1620	13.74403	103.33892	100
+srok anlongweng	1	Anlong Veaeng	1633	14.23223	104.08107	476
+srok nha bich	1	Nha Bích	3748	11.49117	106.69074	438
+sroki	0	Sroki	1252	45.38873	14.38119	330
+srokmorton	1	Throckmorton	3618	33.17872	-99.17758	291
+srokovo	1	Srokowo	2578	54.21416	21.52282	315
+srokowo	0	Srokowo	2578	54.21416	21.52282	315
+srono	0	Srono	1291	-8.40003	114.26661	456
+srostinskoye	1	Srostki	2839	52.4209	85.69923	349
+srostki	0	Srostki	2839	52.4209	85.69923	349
+srpac	1	Srbac	233	45.0973	17.52331	387
+srpak	1	Srbac	233	45.0973	17.52331	387
+srpci	1	Dolno Srpci	2048	41.1748	21.36464	316
+srpska crnja	0	Srpska Crnja	2776	45.72538	20.69008	374
+srpska klarija	1	Radojevo	2776	45.74617	20.78917	327
+srpska kostajnica	1	Kostajnica	233	45.21956	16.53929	368
+srpska neuzina	1	Neuzina	2776	45.3446	20.71418	322
+srpska trnova	1	Donja Trnova	233	44.65778	19.10167	307
+srpski aradac	1	Aradac	2776	45.38346	20.30137	358
+srpski brod	1	Brod	233	45.13747	17.98722	397
+srpski caklovici	1	Ćaklovici Gornji	234	44.51855	18.75802	317
+srpski elemir	1	Elemir	2776	45.44263	20.30003	370
+srpski itebej	0	Srpski Itebej	2776	45.56715	20.7135	352
+srpski khidosh	1	Hidas	1283	46.2568	18.4954	336
+srpski kovin	1	Ráckeve	1276	47.16095	18.94478	404
+srpski mitrovica	1	Mačvanska Mitrovica	2776	44.96739	19.59314	356
+srpski padej	1	Padej	2776	45.82756	20.16279	354
+srpsko bukovica	1	Špišić-Bukovica	1243	45.85722	17.29944	313
+srpsko sarajevo	1	Lukavica	233	43.82693	18.38318	100
+srq	1	Sarasota	3621	27.33643	-82.53065	474
+	1	Soroca	1924	48.15659	28.28489	444
+srs	1	San Marcos	662	8.65972	-75.12809	478
+srt	1	Soroti	3616	1.71464	33.61113	478
+srtl mynhswta	1	Sartell	3649	45.62163	-94.20694	423
+srtwb	1	Saratov	2823	51.54048	45.9901	593
+sru	1	Falam	2110	22.91335	93.67779	373
+srubec	0	Srubec	736	48.94806	14.54131	348
+sruighle	1	Stirling	1039	56.11903	-3.93682	458
+sruighlea	1	Stirling	1039	56.11903	-3.93682	458
+sruoch	2	Phnum Sruoch	1628	11.385	104.37165	100
+srup	1	Throop	3639	41.45147	-75.61185	360
+srvanampatti	0	Srvanampatti	1363	11.07643	77.00449	452
+srw	1	Salisbury	3636	35.67097	-80.47423	453
+srx	1	Sirte	1886	31.20892	16.58866	503
+sry	1	Sari	1419	36.56332	53.06009	541
+sryedets	1	Sredets	284	42.34747	27.17898	398
+sryetensk	1	Sretensk	2850	52.24877	117.70889	389
+srygekh	1	Sarigyugh	91	41.03531	45.14486	311
+srynagar	1	Srinagar	1362	34.08565	74.80555	608
+sryڈskے awb ڈrawy	1	Središče ob Dravi	3007	46.39417	16.26806	300
+sryډsky aw b ډrawy	1	Središče ob Dravi	3007	46.39417	16.26806	300
+srz	1	Santa Cruz de la Sierra	347	-17.78629	-63.18117	626
+ss de los reyes	1	San Sebastián de los Reyes	963	40.55555	-3.62733	488
+ss2	0	SS2	2312	3.12036	101.62246	441
+ssa	1	Salvador	369	-12.97563	-38.49096	643
+ssabirabad	1	Sabirabad	182	40.00869	48.47701	449
+ssaljany	1	Salyan	172	39.59621	48.98479	456
+ssalsk	1	Sal’sk	2786	46.47494	41.54159	479
+ssame	1	Same	3565	-4.06667	37.73333	454
+ssamtredia	1	Samtredia	1051	42.1537	42.33517	432
+ssangchi	0	Ssangchi	1675	35.50202	127.00283	100
+ssarabasch	1	Sarabash	3587	47.7637	37.78904	301
+ssary agatsch	1	Saryaghash	1717	41.46042	69.16791	440
+ssatschcheri	1	Sachkhere	1051	42.33594	43.40575	372
+ssc	1	Sumter	3628	33.92044	-80.34147	461
+sse	1	Sholapur	1369	17.67152	75.91044	600
+ssembe	1	Sémbé	529	1.64806	14.58056	386
+ssemenowka	1	Semenivka	3607	52.1786	32.58181	375
+ssenik	1	Scenic	3655	36.79359	-114.01275	322
+ssenik ouks	1	Scenic Oaks	3618	29.71078	-98.67586	370
+ssergo	1	Kadiyivka	3597	48.56818	38.64352	456
+ssewan	1	Sevan	85	40.548	44.95314	429
+ssg	1	Malabo	1114	3.75578	8.78166	519
+ssh	1	Sharm el-Sheikh	923	27.91582	34.32995	459
+ssi	1	Brunswick	3632	31.15013	-81.49147	421
+ssignachi	1	Sighnaghi	1056	41.61918	45.92227	315
+ssituat	1	Scituate	3642	42.19593	-70.72587	372
+ssj	1	Sandnessjøen	2427	66.02166	12.63158	376
+ssl	1	Santa Rosalia	667	5.13356	-70.86233	314
+sslawgorod	1	Slavgorod	2839	52.99997	78.64733	453
+sslawjanskaja	1	Slavyansk-na-Kubani	2821	45.25145	38.12129	481
+ssloui	1	Slout	3589	51.75848	33.79306	309
+ssm	1	Sault Ste. Marie	3644	46.4953	-84.34532	414
+sso	1	São Lourenço	378	-22.11639	-45.05444	466
+ssongea	1	Songea	3582	-10.68333	35.65	546
+ssotschi	1	Sochi	2821	43.59699	39.72477	552
+ssq	1	La Sarre	470	48.80019	-79.19964	389
+sst	1	Santa Teresita	114	-36.54059	-56.69294	418
+ssu	1	Siyang	616	27.2116	108.745	100
+	1	Sicheng	617	33.48936	117.85679	100
+ssu cheng	1	Lingyun	633	24.34943	106.56174	100
+ssu chia fang	1	Shulan	639	44.41134	126.94827	489
+ssu chia tun	1	Sujiatun	631	41.65917	123.33917	517
+ssu chou	1	Sicheng	617	33.48936	117.85679	100
+ssu en	1	Si’en	633	24.84198	108.27162	100
+ssu fang tai	1	Sifangtai	638	46.59397	131.33045	100
+ssu hou tsun	1	Nanchangshan	622	37.91522	120.73247	100	37.92° N 120.73° E
+ssu hsien	1	Sicheng	617	33.48936	117.85679	100
+ssu hu	1	Sihu	615	34.62625	117.97139	461
+ssu hu chen	1	Sihu	615	34.62625	117.97139	461
+ssu kao chuang	1	Sigaozhuang	630	39.46778	117.25028	310
+ssu kuai shih	1	Dachang Shandao	631	39.27556	122.6	447
+ssu mao	1	Pu'er	610	22.78863	100.97481	547
+ssu mao chen	1	Pu'er	610	22.78863	100.97481	547
+ssu mao hsien	1	Pu'er	610	22.78863	100.97481	547
+ssu men chien	1	Simenqian	623	27.48722	110.88611	375
+ssu ming	1	Xiamen	626	24.47979	118.08187	666
+ssu ming hsien	1	Xiamen	626	24.47979	118.08187	666
+ssu pai shan	1	Mengmeng	610	23.46502	99.80206	100
+ssu pai shan hsien tso	1	Mengmeng	610	23.46502	99.80206	100
+ssu shih li cheng tzu	1	Sishilichengzi	611	41.96194	86.47667	394
+ssu shui	1	Sishui	622	35.64889	117.27583	574
+ssu shui hsien	1	Sishui	622	35.64889	117.27583	574
+ssu tu	1	Barkam	614	31.90059	102.22092	477
+ssu tzu wang chi	1	Ulan Hua	636	41.51306	111.69639	100
+ssu yang	1	Zhongxing	615	33.70389	118.67917	476
+	1	Siyang	616	27.2116	108.745	100
+ssu yang chen	1	Siyang	616	27.2116	108.745	100
+ssu yang hsien	1	Zhongxing	615	33.70389	118.67917	476
+ssuchou	1	Siyang	616	27.2116	108.745	100
+ssuchum	1	Sokhumi	1053	43.00697	40.9893	482
+ssudsha vtoraya	1	Sudzha	2791	51.191	35.271	384
+ssupingkai	1	Siping	639	43.16143	124.37785	580
+ssuromi	1	Surami	1058	42.02431	43.55556	388
+ssv	1	Siasi	2558	5.5462	120.8145	410
+ssx	1	Samsun	3518	41.27976	36.3361	560
+ssy	1	Mbanza Kongo	102	-6.26667	14.23833	517
+ssyr darja	1	Sirdaryo	3696	40.84361	68.66167	446
+ssz	1	Santos	373	-23.96083	-46.33361	562
+st adolphe	0	St. Adolphe	474	49.6744	-97.11124	314
+st aegidius	1	Sankt Gilgen	144	47.76667	13.36667	308
+st agathen und perau	0	St. Agathen und Perau	147	46.60627	13.85615	321
+st agnes	0	St Agnes	152	-34.83075	138.71074	331
+st agness	1	Saint Agnes	1038	50.31278	-5.20456	345
+st albans	0	St Albans	1038	51.75	-0.33333	493
+	0	St Albans	156	-37.74496	144.80049	458
+	0	St. Alban's	476	47.86665	-55.84832	308
+	1	Saint Albans	3640	38.38565	-81.83624	404
+st albans park	0	St Albans Park	156	-38.18802	144.39207	338
+st albert	0	St. Albert	468	53.63344	-113.63533	476
+st andra am zicksee	1	Sankt Andrä am Zicksee	146	47.7841	16.94195	314
+st andra vor dem hagenthale	1	Sankt Andrä vor dem Hagenthale	143	48.32202	16.20724	324
+st andrae am zicksee	1	Sankt Andrä am Zicksee	146	47.7841	16.94195	314
+st andrae vor dem hagenthale	1	Sankt Andrä vor dem Hagenthale	143	48.32202	16.20724	324
+st andre	0	St-André	477	47.10103	-67.7592	326
+st andreasberg	1	Sankt Andreasberg	754	51.71004	10.51867	331
+st andrew windfields	0	St. Andrew-Windfields	469	43.75625	-79.37904	395
+st andrews	0	St Andrews	155	-34.02243	150.82958	346
+	1	Saint Andrews	1039	56.33871	-2.79902	427
+	1	Saint Andrews	477	45.0737	-67.05312	331
+	1	Saint Andrews	156	-37.60151	145.27235	278
+	1	Saint Andrew	1070	49.44389	-2.58018	100
+st andrews beach	1	Saint Andrews Beach	156	-38.4141	144.82436	276
+st andrews heights	0	St. Andrews Heights	468	51.0626	-114.12392	283
+st ann	1	Saint Ann	3634	38.72727	-90.38317	411
+st anna am aigen	1	Sankt Anna am Aigen	145	46.83111	15.97139	100
+st annaparochie	1	Sint Annaparochie	2410	53.2762	5.65727	370
+st anne	0	St Anne	1067	49.71549	-2.20757	100
+	1	Saint Anne	3633	41.02503	-87.71392	310
+st annes	1	Lytham St Annes	1038	53.7426	-2.997	463
+st anns	0	St. Ann's	1038	51.58215	-0.09032	387
+st anns bay	1	Saint Ann’s Bay	1490	18.43581	-77.20098	414
+st anthony	0	St. Anthony	476	51.37039	-55.59743	331
+	1	Saint Anthony	3649	45.02052	-93.218	392
+st anton	1	St Anton am Arlberg	149	47.1275	10.26372	322
+st anton am arlberg	0	St Anton am Arlberg	149	47.1275	10.26372	322
+st anton im montafon	1	Sankt Anton im Montafon	150	47.11667	9.86667	287
+st antoni	1	Sankt Antoni	555	46.82207	7.26091	327
+st antoni fr	1	Sankt Antoni	555	46.82207	7.26091	327
+st antony	1	San Antonio de Palé	1115	-1.4068	5.63198	365
+st asaph	1	Saint Asaph	1037	53.25815	-3.44524	353
+st augustin	1	Sankt Augustin	751	50.77538	7.197	475
+st augustine	1	Saint Augustine	3621	29.89469	-81.31452	411
+st austell	0	St Austell	1038	50.3425	-4.77442	439
+st barbara	1	Wartberg	145	47.52717	15.48095	329
+st bees	1	Saint Bees	1038	54.49183	-3.58987	322
+st bernard	1	Saint Bernard	2546	10.28333	125.18333	100
+st blasien	1	Sankt Blasien	748	47.76252	8.12714	362
+st blazey	1	Saint Blazey	1038	50.36334	-4.71893	382
+st bonaventure	1	Saint Bonaventure	3645	42.08034	-78.47502	331
+st boniface	0	St. Boniface	474	49.86095	-97.06249	450
+st bonifacius	1	Saint Bonifacius	3649	44.90552	-93.74746	336
+st buryan	0	St. Buryan	1038	50.07441	-5.6226	100
+st catharines	0	St. Catharines	469	43.17126	-79.24267	514
+st catherine	1	Saint Catherine	923	28.56191	33.94934	366
+	1	Sānt Kātrīnā	923	28.56199	33.95005	100
+st chamas	1	Saint-Chamas	1026	43.55048	5.03501	384
+st charles	0	St. Charles	3633	41.91419	-88.30869	452
+	0	St. Charles	3626	38.60728	-76.92478	452
+	1	Kasongo	494	-4.42741	26.66656	491
+	1	Saint Charles	3634	38.78394	-90.48123	482
+	1	Saint Charles	3626	38.60317	-76.93858	456
+	1	Saint Charles	3649	43.96941	-92.06433	357
+st charles cdp	1	St. Charles	3626	38.60728	-76.92478	452
+st charlz	1	St. Charles	3626	38.60728	-76.92478	452
+st christina	1	Santa Cristina Valgardena	1468	46.56299	11.73216	317
+st christina in groden	1	Santa Cristina Valgardena	1468	46.56299	11.73216	317
+st christina in groeden	1	Santa Cristina Valgardena	1468	46.56299	11.73216	317
+st clair	0	St Clair	155	-33.79728	150.7847	400
+	0	St Clair	152	-34.87089	138.53543	294
+	1	Saint Clair	3634	38.34533	-90.98097	368
+st clair shores	1	Saint Clair Shores	3644	42.49698	-82.88881	478
+st clairsville	1	Saint Clairsville	3627	40.08063	-80.90009	372
+st clements	0	St. Clements	469	43.5168	-80.6497	310
+st cloud	1	Saint Cloud	3649	45.5608	-94.16249	482
+	1	Saint Cloud	3621	28.2489	-81.28118	455
+st columb	1	Saint Columb Major	1038	50.43163	-4.94336	357
+st croix	1	Saint Croix	3735	17.72751	-64.74698	470
+st cyr sur mer	1	Saint-Cyr-sur-Mer	1026	43.18048	5.7012	409
+st davids	1	Saint Davids	1037	51.88094	-5.26554	325
+st day	0	St. Day	1038	50.23958	-5.18572	285
+st denis	1	Saint-Denis	2732	-20.88231	55.4504	549
+st dzhons	1	St. Johns	3621	30.0815	-81.54774	430
+st egidien	1	Sankt Egidien	745	50.78617	12.62395	357
+st egreve	1	Saint-Égrève	1020	45.23313	5.68154	420
+st englmar	1	Sankt Englmar	747	49.00298	12.82658	320
+st etienne	1	Saint-Étienne	1020	45.43389	4.39	525
+st francis	1	Saint Francis	3649	45.38691	-93.3594	386
+st francis bay	0	St Francis Bay	3848	-34.16026	24.82618	347
+st francisville	1	Saint Francisville	3625	30.7799	-91.3765	325
+st gabriel	1	Saint Gabriel	3625	30.2577	-91.09927	383
+st gallen	1	Sankt Gallen	541	47.42391	9.37477	488
+st gallenkappel	1	Sankt Gallenkappel	541	47.24368	8.96438	326
+st gallenkirch	1	Sankt Gallenkirch	150	47.02102	9.97335	316
+st genevieve	1	Sainte Genevieve	3634	37.98144	-90.04178	365
+st genis laval	1	Saint-Genis-Laval	1020	45.69542	4.79316	432
+st georg	0	St. Georg	757	53.55513	10.01231	376
+st george	0	St. George	469	43.24495	-80.25144	351
+	0	St. George	477	45.12654	-66.83138	320
+	0	St George	154	-27.94763	148.60986	320
+	0	St. George	474	49.84834	-97.10572	317
+	1	Saint George	3658	37.10415	-113.58412	486
+	1	Saint George	3628	33.186	-80.57565	332
+st george parish	0	St. George Parish	52	17.11692	-61.79561	391
+st george ranges	0	St George Ranges	151	-18.98204	125.00873	280
+st georgen am laengsee	0	St. Georgen am Längsee	147	46.78061	14.43033	224
+st georgen am langsee	0	St. Georgen am Längsee	147	46.78061	14.43033	224
+st georgen am ybbsfelde	1	Sankt Georgen am Ybbsfelde	143	48.12892	14.95364	312
+st georgen an der leys	1	Sankt Georgen an der Leys	143	48.03149	15.22722	268
+st georgen im attergau	1	Sankt Georgen im Attergau	148	47.93595	13.48306	353
+st georgen im schwarzwald	0	St. Georgen im Schwarzwald	748	48.12716	8.33513	414
+st georgen leys	1	Sankt Georgen an der Leys	143	48.03149	15.22722	268
+st georgen ob judenburg	1	Sankt Georgen ob Judenburg	145	47.20744	14.49736	259
+st georgen ob murau	1	Sankt Georgen ob Murau	145	47.105	14.101	252
+st georges	0	St. George's	476	48.42852	-58.48151	306
+	0	St Georges	152	-34.952	138.64787	290
+	0	St. Georges	1038	51.36224	-2.89799	100
+	1	Saint George's	1044	12.05288	-61.75226	418
+st georges basin	0	St. Georges Basin	155	-35.08986	150.59801	345
+st georges parish	0	St George's Parish	337	32.37249	-64.69756	375
+st gilgen	1	Sankt Gilgen	144	47.76667	13.36667	308
+st goar	1	Sankt Goar	749	50.14878	7.7072	349
+st goarshausen	1	Sankt Goarshausen	749	50.15839	7.71374	318
+st hedwig	1	Saint Hedwig	3618	29.4144	-98.20001	332
+st helena	0	St Helena	156	-37.68988	145.12315	346
+	1	Saint Helena	3656	38.50519	-122.47026	377
+st helens	0	St Helens	1038	53.45	-2.73333	526
+	0	St Helens	157	-41.32028	148.23889	331
+	0	St. Helens	1038	50.69688	-1.11159	309
+	1	Saint Helens	3665	45.864	-122.80649	411
+st helens park	0	St Helens Park	155	-34.10474	150.81368	352
+st helier	0	St. Helier	1038	51.38223	-0.18341	378
+	1	Saint Helier	1477	49.18804	-2.10491	475
+st henry	1	Saint Henry	3627	40.41755	-84.63968	339
+st hippolyte	1	Saint-Hippolyte	470	45.93338	-74.0159	391
+st huberts island	0	St Huberts Island	155	-33.49562	151.34616	273
+st hyacinthe	1	Saint-Hyacinthe	470	45.63076	-72.95699	470
+st ives	0	St Ives	1038	50.20861	-5.4875	373
+	1	Saint Ives	1038	52.33251	-0.07656	423
+st ives chase	0	St Ives Chase	155	-33.70381	151.1646	319
+st ives i cornwall	1	St Ives	1038	50.20861	-5.4875	373
+st jacob	1	Saint Jacob	3633	38.71394	-89.76815	304
+st jacobiparochie	1	Sint Jacobiparochie	2410	53.27291	5.60354	321
+st jacobs	0	St. Jacobs	469	43.53162	-80.55725	329
+st jakob im walde	1	Sankt Jakob im Walde	145	47.46667	15.78333	100
+st jakob in defereggen	1	Sankt Jakob in Defereggen	149	46.91972	12.33139	100
+st james	0	St James	151	-32.00004	115.9098	338
+	1	Vũng Tàu	3746	10.34599	107.08426	567
+	1	Saint James	3645	40.87899	-73.15678	413
+	1	Saint James	3649	43.98246	-94.62692	366
+	1	Saint James	3634	37.99726	-91.61432	363
+	1	Saint James	3626	39.5626	-77.75805	347
+st james assiniboia east	0	St. James-Assiniboia East	474	49.88986	-97.22653	414
+st jamess	0	St James's	1038	51.5073	-0.13982	372
+st jean cap ferrat	1	Saint-Jean-Cap-Ferrat	1026	43.68843	7.33361	333
+st jean de luz	1	Saint-Jean-de-Luz	1015	43.38871	-1.66267	416
+st jean pied de port	1	Saint-Jean-Pied-de-Port	1015	43.16473	-1.23729	326
+st jean pla de corts	0	St. Jean-Pla-de-Corts	1027	42.51069	2.79091	329
+st jean port joli	0	St-Jean-Port-Joli	470	47.21418	-70.26969	352
+st joachimstal	1	Jáchymov	735	50.35846	12.93465	335
+st johann am tauern	1	Sankt Johann am Tauern	145	47.35	14.46667	100
+st johann im pongau	1	Sankt Johann im Pongau	144	47.35	13.2	369
+st johann in der haide	1	Sankt Johann in der Haide	145	47.2808	16.02579	299
+st johann in tirol	1	Sankt Johann in Tirol	149	47.5233	12.4232	400
+st john	1	Saint John	3622	41.45004	-87.47004	417
+	1	Saint John	1476	49.24556	-2.13861	349
+	1	Saint John	3623	38.00224	-98.76009	312
+st john s	1	Saint John’s	51	17.12096	-61.84329	501
+st johns	0	St. John's	476	47.56494	-52.70931	504
+	0	St. Johns	3621	30.0815	-81.54774	430
+	1	Saint John’s	51	17.12096	-61.84329	501
+	1	Saint Johns	3644	43.00114	-84.55915	390
+	1	Saint Johns	3634	38.71338	-90.34317	389
+	1	Saint Johns	3655	34.50587	-109.36093	354
+st johns church	1	Saint John	1476	49.24556	-2.13861	349
+st johns ecclesiastical district	1	Ecclesiastical District	476	47.56791	-52.7115	272
+st johns im pougau	1	Sankt Johann im Pongau	144	47.35	13.2	369
+st johns park	0	St Johns Park	155	-33.88295	150.90182	349
+st johnsbury	0	St Johnsbury	3654	44.42526	-72.01512	388
+	1	Saint Johnsbury	3654	44.41922	-72.01509	379
+st joseph	1	Saint Joseph	3634	39.76861	-94.84663	489
+	1	Saint Joseph	3649	45.56496	-94.31833	382
+st julians	1	San Ġiljan	2183	35.91839	14.48977	414
+st just	0	St Just	1038	50.12379	-5.68065	329
+st karins	1	Kaarina	987	60.40724	22.36904	456
+st kathrein	1	Sankt Kathrein am Offenegg	145	47.30078	15.57764	303
+st kilda	1	Saint Kilda	156	-37.8676	144.98099	399
+st kilda east	0	St Kilda East	156	-37.86594	145.00018	380
+st kilda west	0	St Kilda West	156	-37.85988	144.97108	319
+st lars	0	St Lars	2932	55.68568	13.1805	100
+st laurent	1	Saint-Laurent	470	45.50008	-73.66585	469
+st laurent des arbres	1	Saint-Laurent-des-Arbres	1027	44.05469	4.69976	328
+st lawrence	0	St Lawrence	1479	49.21583	-2.14139	375
+	0	St. Lawrence	476	46.91664	-55.39832	305
+st legier la chiesaz	0	St-Légier-La Chiésaz	549	46.47227	6.87366	100
+st leon rot	1	Sankt Leon-Rot	748	49.26593	8.61803	409
+st leonard	1	Saint-Léonard	477	47.16317	-67.9246	343
+	1	Saint-Léonard	547	46.25152	7.41714	329
+st leonards	0	St Leonards	1038	50.83077	-1.84377	378
+	0	St Leonards	155	-33.82344	151.19836	350
+	1	Saint Leonards-on-Sea	1038	50.85565	0.5452	400
+st leonards on sea	1	Saint Leonards-on-Sea	1038	50.85565	0.5452	400
+st leonhard	1	Sankt Leonhard	147	46.62528	13.85865	331
+	1	Sankt Leonhard	144	47.72587	13.04577	306
+st leonhard am forst	1	Sankt Leonhard am Forst	143	48.14232	15.28464	321
+st leonhard im passeiertal	1	San Leonardo in Passiria	1468	46.81282	11.24577	323
+st leonhard in passeier	1	San Leonardo in Passiria	1468	46.81282	11.24577	323
+st lorenz	1	Sankt Lorenz	148	47.8324	13.34839	323
+st lorenzen	1	San Lorenzo di Sebato	1468	46.78514	11.90812	309
+st loubes	1	Saint-Loubès	1015	44.91716	-0.42859	389
+st louis	0	St. Louis	3634	38.62727	-90.19789	545
+	1	Saint-Louis	3205	16.01793	-16.48962	541
+	1	Saint-Louis	1018	47.59206	7.55923	432
+	1	Saint Louis	2906	-4.62457	55.44441	327
+st louis heights	0	St. Louis Heights	3667	21.29837	-157.80393	362
+st louis park	1	Saint Louis Park	3649	44.9483	-93.34801	466
+st lucia	1	Saint Lucia	3847	-28.37622	32.41181	312
+st ludwig	1	Saint-Louis	1018	47.59206	7.55923	432
+st luis khajts	1	St. Louis Heights	3667	21.29837	-157.80393	362
+st lys	1	Saint-Lys	1027	43.51436	1.17745	379
+st maergen	1	Sankt Märgen	748	48.00805	8.09283	327
+st malo	0	St. Malo	474	49.31718	-96.94954	312
+	1	Saint-Malo	1022	48.64738	-2.00877	470
+st mande	1	Saint-Mandé	1024	48.83864	2.41579	433
+st margaret	0	St. Margaret	463	17.09047	-88.61096	315
+st margarethen im burgenland	1	Sankt Margarethen im Burgenland	146	47.80335	16.60875	343
+st margarethen im lungau	1	Sankt Margarethen im Lungau	144	47.07927	13.69613	289
+st margarets	1	St. Margaret	463	17.09047	-88.61096	315
+st margen	1	Sankt Märgen	748	48.00805	8.09283	327
+st margrethen	1	Sankt Margrethen	541	47.45253	9.63741	373
+st margrethen sg	1	Sankt Margrethen	541	47.45253	9.63741	373
+st maries	1	Saint Maries	3661	47.31435	-116.56267	338
+st marijs	1	St Marys	3632	30.75677	-81.57173	100
+st martin	0	St Martin	1480	49.22006	-2.05127	360
+	0	St Martin	1071	49.43713	-2.55479	100
+st martin am tennengebirge	1	St. Martin of Tennengebirge	144	47.465	13.37761	304
+st martin am ybbsfelde	1	Sankt Martin am Ybbsfelde	143	48.16425	15.02076	301
+st martin an der raab	1	Sankt Martin an der Raab	146	46.92022	16.13379	277
+st martin b lofer	1	Sankt Martin bei Lofer	144	47.56667	12.7	298
+st martin de bosherville	1	Saint-Martin-de-Boscherville	1023	49.44377	0.96271	319
+st martin in passeier	1	San Martino in Passiria	1468	46.78392	11.22727	325
+st martin in thurn	1	San Martino in Badia	1468	46.68153	11.89809	257
+st martin of tennengebirge	0	St. Martin of Tennengebirge	144	47.465	13.37761	304
+st martin waidmannsdorf	1	Sankt Martin	147	46.61667	14.28333	400	Klagenfurt am Wörthersee
+st martins	1	Saint Martins	3634	38.5942	-92.33713	306
+st martinville	1	Saint Martinville	3625	30.1252	-91.83345	379
+st mary parish	0	St. Mary Parish	55	17.07223	-61.87441	387
+st marylebone	1	Marylebone	1038	51.52541	-0.16806	379
+st marys	0	St. Marys	3632	30.73051	-81.54649	425
+	0	St. Marys	469	43.25009	-81.13304	387
+	0	St Mary's	1038	49.91719	-6.29517	322
+	0	St Marys	152	-35.00423	138.57983	314
+	0	St Marys	3632	30.75677	-81.57173	100
+	1	Saint Marys	3627	40.54227	-84.3894	392
+	1	Saint Marys	3623	39.19416	-96.0711	342	Pottawatomie County
+	1	Saint Marys	3640	39.39174	-81.20511	327
+st marys bay	0	St Mary's Bay	1038	51.01003	0.9771	348
+st mathews	1	St. Matthew's	463	17.27431	-88.64432	315
+st matthews	0	St. Matthews	474	49.88998	-97.16732	344
+	0	St. Matthew's	463	17.27431	-88.64432	315
+	1	Saint Matthews	3624	38.25285	-85.65579	424
+	1	Saint Matthews	3628	33.66488	-80.77787	331
+st michael	1	Saint Michael	3649	45.20996	-93.66496	422
+st michael im lungau	1	Sankt Michael im Lungau	144	47.1	13.63333	334
+st michaelisdonn	1	Sankt Michaelisdonn	756	53.98333	9.11667	358
+st michaels	1	Saint Michaels	3626	38.78512	-76.22439	302
+st michel	1	Mikkeli	991	61.68857	27.27227	471
+st michiel	0	St. Michiel	720	12.14335	-68.99487	376
+st moritz	0	St. Moritz	544	46.49937	9.84327	370
+st morris	0	St Morris	152	-34.91107	138.6536	287
+st neots	1	Saint Neots	1038	52.21667	-0.26667	449
+st nicolas les arras	1	Saint-Nicolas	1016	50.30413	2.77939	376
+st niklau	1	Fertőszentmiklós	1287	47.58996	16.87517	359
+st niklaus vs	1	Sankt Niklaus	547	46.17717	7.80349	337
+st nikolai im sausal	1	Sankt Nikolai im Sausal	145	46.82111	15.45194	251
+st norbert	0	St. Norbert	474	49.76575	-97.14628	294
+st oswald bei freistadt	1	Sankt Oswald bei Freistadt	148	48.5	14.58333	323
+st pankraz	1	San Pancrazio	1468	46.586	11.08571	252
+st pantaleon	1	Sankt Pantaleon	143	48.21058	14.56804	328
+st paris	1	Saint Paris	3627	40.12839	-83.95966	332
+st paul	0	St. Paul	468	53.98347	-111.28507	376
+	1	Saint Paul	3649	44.94441	-93.09327	548
+	1	Kodiak	3662	57.78852	-152.40533	380
+	1	Saint Paul	3622	39.4281	-85.62831	302
+st paul de loanda	1	Luanda	100	-8.83682	13.23432	674
+st paul de vence	1	Saint-Paul-de-Vence	1026	43.7	7.11667	348
+st paul gemeinde	1	St. Paul Parish	50	17.0234	-61.76928	391
+st paul harbor	1	Kodiak	3662	57.78852	-152.40533	380
+st paul kilisesi	1	St. Paul Parish	50	17.0234	-61.76928	391
+st paul kilsasi	1	St. Paul Parish	50	17.0234	-61.76928	391
+st paul parish	0	St. Paul Parish	50	17.0234	-61.76928	391
+st paul park	1	Saint Paul Park	3649	44.84219	-92.99132	372
+st paul priorati	1	St. Paul Parish	50	17.0234	-61.76928	391
+st pauli	0	St. Pauli	757	53.557	9.964	404
+st pauls	1	San Paolo	1468	46.47207	11.26021	317
+st pauls bay	1	San Pawl il-Baħar	2180	35.95064	14.41561	451
+st pete beach	1	Saint Pete Beach	3621	27.72531	-82.74121	397
+st peter	1	Saint Peter	3649	44.32358	-93.95801	405
+st peter am kammersberg	1	Sankt Peter am Kammersberg	145	47.18706	14.18464	281
+st peter in der au markt	1	Sankt Peter in der Au Markt	143	48.044	14.62182	329
+st peter of alcantara	1	San Pedro Alcántara	947	36.48839	-4.99123	454
+st peter ording	1	Sankt Peter-Ording	756	54.30363	8.64138	361
+st peter parish	0	St. Peter Parish	49	17.08487	-61.71223	373
+st peter port	1	Saint Peter Port	1066	49.45981	-2.53527	452
+st peter welzenegg	1	Sankt Peter	147	46.62978	14.34016	401
+st peters	0	St. Peter's	471	45.65659	-60.87421	342
+	0	St Peters	152	-34.90498	138.62255	320
+st petersburg	0	St. Petersburg	3621	27.77086	-82.67927	541
+	1	Saint Petersburg	2778	59.93863	30.31413	673
+st peterzell	1	Sankt Peterzell	541	47.31782	9.17599	309
+st philip parish	0	St. Philip Parish	49	17.05426	-61.72716	353
+st pierre	1	Saint-Pierre	2587	46.77914	-56.1773	409
+st pierre jolys	0	St-Pierre-Jolys	474	49.44029	-96.98504	312
+st poelten	1	Sankt Pölten	143	48.20762	15.63725	439
+st poetn	1	Sankt Pölten	143	48.20762	15.63725	439
+st polten	1	Sankt Pölten	143	48.20762	15.63725	439
+st potn	1	Sankt Pölten	143	48.20762	15.63725	439
+st remy provence	1	Saint-Rémy-de-Provence	1026	43.78848	4.83167	402
+st rose	1	Saint Rose	3625	29.94687	-90.32313	391
+st ruprecht falkendorf	0	St. Ruprecht-Falkendorf	145	47.1011	14.01752	100
+st sampson	1	Saint Sampson	1065	49.48389	-2.52333	395
+st saphorin lavaux	1	Saint Saphorin	549	46.47329	6.79601	100
+st saviour	1	Saint Saviour	1068	49.45694	-2.63583	100
+st simon mills	1	Saint Simon Mills	3632	31.17079	-81.40732	414
+st simons	1	Saint Simons Island	3632	31.15051	-81.36954	411
+st simons island	1	Saint Simons Island	3632	31.15051	-81.36954	411
+st stefan im lavanttal	1	Sankt Stefan	147	46.8075	14.85167	324
+st stephan	1	Sankt Stephan	540	46.50827	7.39559	313
+st stephen	0	St. Stephen	477	45.18044	-67.29529	365
+	1	Saint Stephen	3628	33.40433	-79.92174	323
+st sulpice	1	Paris 06 Luxembourg	1024	48.8493	2.33	461
+st thomas	0	St. Thomas	469	42.77361	-81.18038	459
+st thomas de montmagny	1	Montmagny	470	46.98043	-70.55493	407
+st thomas mount cum pallavaram	1	Saint Thomas Mount	1363	13.00334	80.19614	464
+st ulrich am pillersee	1	Sankt Ulrich am Pillersee	149	47.5274	12.57239	329
+st ulrich im grodnertal	1	Ortisei	1468	46.57603	11.67176	364
+st ulrich im groednertal	1	Ortisei	1468	46.57603	11.67176	364
+st ulrich in groden	1	Ortisei	1468	46.57603	11.67176	364
+st ulrich in groeden	1	Ortisei	1468	46.57603	11.67176	364
+st valentin	1	Sankt Valentin	143	48.16667	14.51667	397
+st veit	1	Sankt Veit im Pongau	144	47.33333	13.15	361
+st veit an der glan	1	Sankt Veit an der Glan	147	46.76806	14.36028	402
+st veit an der goelsen	1	Sankt Veit an der Gölsen	143	48.0432	15.66942	288
+st veit an der golsen	1	Sankt Veit an der Gölsen	143	48.0432	15.66942	288
+st veit im pongau	1	Sankt Veit im Pongau	144	47.33333	13.15	361
+st veiter vorstadt	0	St. Veiter Vorstadt	147	46.6317	14.30579	327
+st venera	1	Santa Venera	2178	35.88998	14.47291	388
+st vigil in enneberg	1	San Vigilio	1468	46.69884	11.93104	316
+st vital	0	St. Vital	474	49.83101	-97.09891	454
+st vital perimeter south	0	St. Vital Perimeter South	474	49.78151	-97.09376	296
+st vlas	1	Sveti Vlas	284	42.7136	27.75867	359
+st walburg	1	Santa Valburga	1468	46.55	11	292
+st willebrord	1	Sint Willebrord	2412	51.54833	4.58889	394
+st wolfgang im salzkammergut	1	Sankt Wolfgang im Salzkammergut	148	47.73932	13.44666	344
+sta	1	Skjern	770	55.95	8.5	385
+sta barbara	1	Santa Bárbara	584	-37.66824	-72.02252	413
+sta barbara do oeste	1	Santa Bárbara d'Oeste	373	-22.75361	-47.41361	528
+sta maria in calanca	1	Santa Maria in Calanca	544	46.26285	9.14485	100
+staab	1	Stod	740	49.63909	13.16474	355
+staad	0	Staad	748	47.68091	9.20794	325
+staaken	0	Staaken	755	52.53661	13.15057	437
+staangi	1	Mount Horeb	3647	43.00861	-89.73846	387
+staarbarg	1	Steyerberg	754	52.56822	9.02335	373
+staarem	1	Stadum	756	54.73333	9.05	303
+staat angaur	1	Angaur State	2698	6.90601	134.12997	230
+staat der vatikanstadt	1	Vatican City	3701	41.90268	12.45414	322
+staat vatikanstadt	1	Vatican City	3701	41.90268	12.45414	322
+staatsliedenkwartier	0	Staatsliedenkwartier	2411	52.19951	5.97691	319
+staatz	0	Staatz	143	48.67617	16.48726	100
+stabat	0	Stabat	1289	3.73335	98.45025	443
+stabatbaru	1	Stabat	1289	3.73335	98.45025	443
+stabbia	0	Stabbia	1470	43.78266	10.83475	325
+stabelow	0	Stäbelow	750	54.04119	12.02336	310
+stabi	1	Stabio	556	45.84846	8.93642	359
+stabia	2	Castellammare di Stabia	1461	40.70211	14.48685	482
+stabiae	1	Castellammare di Stabia	1461	40.70211	14.48685	482
+stabie	1	Castellammare di Stabia	1461	40.70211	14.48685	482
+stabigotten	1	Stawiguda	2578	53.6572	20.40041	317
+stabio	0	Stabio	556	45.84846	8.93642	359
+stables	1	New Llano	3625	31.11491	-93.27155	339
+stablo	1	Stavelot	256	50.395	5.93124	382
+stablowice	0	Stabłowice	2582	51.15375	16.9002	385
+stabroeck	1	Stabroek	255	51.33189	4.37127	424
+stabroek	0	Stabroek	255	51.33189	4.37127	424
+stabuli	1	Étables-sur-Mer	1022	48.63333	-2.83333	342
+stachanov	1	Kadiyivka	3597	48.56818	38.64352	456
+stachanovas	1	Kadiyivka	3597	48.56818	38.64352	456
+stachanow	1	Kadiyivka	3597	48.56818	38.64352	456
+stachau	1	Stachy	736	49.10179	13.66659	309
+stachy	0	Stachy	736	49.10179	13.66659	309
+stacja	2	Nurzec-Stacja	2577	52.46249	23.08571	330
+stacja nurzec	1	Nurzec-Stacja	2577	52.46249	23.08571	330
+stackeln	1	Strenči	1827	57.62574	25.68535	299
+stacy	0	Stacy	3649	45.39802	-92.98744	317
+stad	2	Almere Stad	2417	52.37025	5.21413	525
+	2	Herk-de-Stad	255	50.94013	5.16636	406
+stad hardenberg	1	Hardenberg	2407	52.57583	6.61944	476
+stad letzebuerg	1	Luxembourg	1818	49.60982	6.13268	518
+stadbergen	1	Stadtbergen	747	48.36641	10.84636	417
+stadbroek	0	Stadbroek	2418	51.00187	5.87656	310
+stade	1	Hansestadt Stade	754	53.59407	9.47302	466
+stadecken elsheim	0	Stadecken-Elsheim	749	49.91222	8.12528	365
+stadelhofen	0	Stadelhofen	747	50.00317	11.19757	311
+staden	0	Staden	255	50.97456	3.01469	403
+	1	Gamla Stan	2944	59.32627	18.07251	318
+stadensen	0	Stadensen	754	52.87571	10.55619	314
+stadensrus	2	Van Stadensrus	3844	-29.98737	27.0163	332
+stadera	0	Stadera	1466	45.42927	9.17879	417
+stadi	1	Helsinki	989	60.16952	24.93545	612
+stadion	2	Zalesie i Stadion	2582	51.1197	17.09194	282
+stadl	1	Stadl an der Mur	145	47.08333	13.96667	262
+stadl an der mur	0	Stadl an der Mur	145	47.08333	13.96667	262
+stadl hausruck	0	Stadl-Hausruck	148	48.08255	13.85213	310
+stadl paura	0	Stadl-Paura	148	48.08333	13.86667	100
+stadl traun	0	Stadl-Traun	148	48.07963	13.8614	360
+stadnicka	2	Brzóza Stadnicka	2573	50.19965	22.28233	308
+stadolichy	1	Stodolichi	457	51.73114	28.49106	100
+stadsberget	1	Kaupunginkallio	989	60.19847	24.64722	322
+stadsfenne	0	Stadsfenne	2410	53.03987	5.67844	319
+stadskanaal	0	Stadskanaal	2414	52.98947	6.9504	430
+stadt	2	Weil der Stadt	748	48.74953	8.87176	429
+	2	Innere Stadt	142	48.20906	16.37135	392
+	2	Villach-Innere Stadt	147	46.61275	13.84638	363
+	2	Zwettl Stadt	143	48.60726	15.16714	359
+	2	Innere Stadt	145	47.0665	15.44051	328
+	2	Straßburg-Stadt	147	46.89444	14.32861	307
+	2	Oberwölz Stadt	145	47.20117	14.28321	263
+stadt ahrensburg	1	Ahrensburg	756	53.67661	10.23705	448
+stadt andernach	1	Andernach	749	50.43109	7.40425	448
+stadt annaberg buchholz	1	Annaberg-Buchholz	745	50.57953	13.00627	436
+stadt apolda	1	Apolda	744	51.02624	11.51638	439
+stadt aue	1	Aue	745	50.59034	12.70657	427
+stadt bad harzburg	1	Bad Harzburg	754	51.88268	10.56157	436
+stadt bad nauheim	1	Bad Nauheim	746	50.36463	8.73859	448
+stadt bad neuenahr ahrweiler	1	Bad Neuenahr-Ahrweiler	749	50.54322	7.1113	444
+stadt bad wildbad im schwarzwald	1	Bad Wildbad	748	48.75071	8.5504	398
+stadt burg bei magdeburg	1	Burg bei Magdeburg	752	52.27152	11.85493	440
+stadt capri	1	Capri	1461	40.55073	14.24263	383
+stadt castrop rauxel	1	Castrop-Rauxel	751	51.55657	7.31155	489
+stadt cockburn	1	City of Cockburn	151	-32.10261	115.84422	100
+stadt crailsheim	1	Crailsheim	748	49.13444	10.07193	455
+stadt crimmitschau	1	Crimmitschau	745	50.81644	12.39045	426
+stadt delitzsch	1	Delitzsch	745	51.52546	12.34284	441
+stadt des 10 ramadan	1	Al ‘Āshir min Ramaḑān	924	30.29636	31.74633	539
+stadt dietzenbach	1	Dietzenbach	746	50.00976	8.77783	452
+stadt dobeln	1	Döbeln	745	51.1221	13.11027	438
+stadt einbeck	1	Einbeck	754	51.82018	9.86961	447
+stadt eisenstadt	1	Eisenstadt	146	47.84565	16.52327	402
+stadt emmerich	1	Emmerich	751	51.83933	6.24792	450
+stadt forst lausitz	1	Forst	753	51.73544	14.63971	436
+stadt geesthacht	1	Geesthacht	756	53.4366	10.37339	447
+stadt geislingen an der steige	1	Geislingen an der Steige	748	48.62423	9.82736	446
+stadt glauchau	1	Glauchau	745	50.81987	12.54493	433
+stadt haan	1	Haan	751	51.19382	7.0133	447
+stadt halbau	1	Iłowa	2580	51.5006	15.1998	359
+stadt hann muenden	1	Hannoversch Münden	754	51.41505	9.65046	440
+stadt hann munden	1	Hannoversch Münden	754	51.41505	9.65046	440
+stadt heiligenhaus	1	Heiligenhaus	751	51.32662	6.97106	444
+stadt helmstedt	1	Helmstedt	754	52.2279	11.00985	441
+stadt hennigsdorf	1	Hennigsdorf	753	52.63598	13.20419	442
+stadt ilmenau	1	Ilmenau	744	50.68322	10.91858	459
+stadt kehl	1	Kehl	748	48.57297	7.81523	460
+stadt kelkheim taunus	1	Kelkheim	746	50.13703	8.4502	445
+stadt kulmbach	1	Kulmbach	747	50.10068	11.45032	444
+stadt lauchhammer	1	Lauchhammer	753	51.48813	13.76623	428
+stadt lennestadt	1	Lennestadt	751	51.11721	8.06707	445
+stadt liebau	1	Město Libavá	732	49.72162	17.52013	309
+stadt luckenwalde	1	Luckenwalde	753	52.09029	13.16772	433
+stadt luxemburg	1	Luxembourg	1818	49.60982	6.13268	518
+stadt meiningen	1	Meiningen	744	50.56787	10.41521	433
+stadt naumburg	1	Naumburg	752	51.14987	11.80979	447
+stadt neukirchen vluyn	1	Neukirchen-Vluyn	751	51.44665	6.55194	445
+stadt neumarkt in der oberpfalz	1	Neumarkt in der Oberpfalz	747	49.28028	11.46278	460
+stadt neustrelitz	1	Neustrelitz	750	53.36024	13.07261	435
+stadt nordenham	1	Nordenham	754	53.50098	8.48965	441
+stadt oelde	1	Oelde	751	51.8289	8.14724	447
+stadt osterholz scharmbeck	1	Osterholz-Scharmbeck	754	53.22659	8.7923	450
+stadt osterode am harz	1	Osterode am Harz	754	51.72686	10.25089	100
+stadt penkun	1	Penkun	750	53.29848	14.23696	332
+stadt plettenberg	1	Plettenberg	751	51.20949	7.87261	445
+stadt preussisch eylau	1	Bagrationovsk	2795	54.38714	20.64372	386
+stadt quedlinburg	1	Quedlinburg	752	51.78843	11.15006	436
+stadt reichenbach vogtland	1	Reichenbach/Vogtland	745	50.62279	12.30344	435
+stadt rinteln	1	Rinteln	754	52.18604	9.07917	441
+stadt rust	1	Rust	146	47.80122	16.67158	329
+stadt san marino	1	San Marino	3188	43.93667	12.44639	395
+stadt schleswig	1	Schleswig	756	54.52021	9.56829	438
+stadt schwandorf	1	Schwandorf in Bayern	747	49.32534	12.1098	445
+stadt schwedt oder	1	Schwedt (Oder)	753	53.05963	14.28154	453
+stadt selm	1	Selm	751	51.69689	7.46809	444
+stadt sonneberg	1	Sonneberg	744	50.3592	11.17463	438
+stadt springe	1	Springe	754	52.20845	9.55416	447
+stadt stassfurt	1	Staßfurt	752	51.85186	11.58508	437
+stadt taunusstein	1	Taunusstein	746	50.14993	8.15206	448
+stadt tonisvorst	1	Tönisvorst	751	51.32092	6.49412	448
+stadt usedom	1	Usedom	750	53.87537	13.92394	329
+stadt waidhofen an der ybbs	1	Waidhofen an der Ybbs	143	47.96004	14.77361	356
+stadt warstein	1	Warstein	751	51.44488	8.34851	446
+stadt wehlen	0	Stadt Wehlen	745	50.95821	14.03091	324
+stadt weil am rhein	1	Weil am Rhein	748	47.59331	7.62082	451
+stadt wetter ruhr	1	Wetter	751	51.38747	7.39277	446
+stadt winterthur kreis 1	0	Stadt Winterthur (Kreis 1)	543	47.49494	8.71954	421
+stadt winterthur kreis 1 altstadt	0	Stadt Winterthur (Kreis 1) / Altstadt	543	47.49951	8.72872	292
+stadt winterthur kreis 1 bruehlberg	0	Stadt Winterthur (Kreis 1) / Brühlberg	543	47.49764	8.71272	287
+stadt winterthur kreis 1 bruhlberg	0	Stadt Winterthur (Kreis 1) / Brühlberg	543	47.49764	8.71272	287
+stadt winterthur kreis 1 heiligberg	0	Stadt Winterthur (Kreis 1) / Heiligberg	543	47.49409	8.72334	318
+stadt winterthur kreis 1 lind	0	Stadt Winterthur (Kreis 1) / Lind	543	47.50571	8.73372	337
+stadt winterthur kreis 1 neuwiesen	0	Stadt Winterthur (Kreis 1) / Neuwiesen	543	47.50207	8.71625	320
+stadt winterthur kreis 1 toessfeld	0	Stadt Winterthur (Kreis 1) / Tössfeld	543	47.4934	8.71512	305
+stadt winterthur kreis 1 tossfeld	0	Stadt Winterthur (Kreis 1) / Tössfeld	543	47.4934	8.71512	305

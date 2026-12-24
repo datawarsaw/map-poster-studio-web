@@ -1,0 +1,1192 @@
+#9b12d0181f73
+sen zhan de muaran	1	Saint-Jean-de-Moirans	1020	45.34506	5.58536	346
+sen zhan de nio	1	Saint-Jean-de-Niost	1020	45.83333	5.21667	314
+sen zhan de no	1	Saint-Jean-de-Niost	1020	45.83333	5.21667	314
+sen zhan de sov	1	Saint-Jean-de-Sauves	1015	46.84065	0.09224	315
+sen zhan de vedas	1	Saint-Jean-de-Védas	1027	43.57759	3.82603	396
+sen zhan dju gar	1	Saint-Jean-du-Gard	1027	44.10505	3.88584	347
+sen zhan kap ferra	1	Saint-Jean-Cap-Ferrat	1026	43.68843	7.33361	333
+sen zhan kappel	1	Saint-Jans-Cappel	1016	50.76387	2.72227	318
+sen zhan pe de por	1	Saint-Jean-Pied-de-Port	1015	43.16473	-1.23729	326
+sen zhan sir rishele	1	Saint-Jean-sur-Richelieu	470	45.30713	-73.26259	499
+sen zhan sjur maenn	1	Saint-Jean-sur-Mayenne	1021	48.13318	-0.75277	310
+sen zhan sjur rishele	1	Saint-Jean-sur-Richelieu	470	45.30713	-73.26259	499
+sen zhan sjur risheljo	1	Saint-Jean-sur-Richelieu	470	45.30713	-73.26259	499
+sen zhangu le nasonal	1	Saint-Gengoux-le-National	1025	46.61476	4.66261	303
+sen zhene ler	1	Saint-Genest-Lerpt	1020	45.44347	4.33968	376
+sen zhene malifo	1	Saint-Genest-Malifaux	1020	45.34064	4.41652	346
+sen zhene shampanel	1	Saint-Genès-Champanelle	1020	45.72037	3.01883	346
+sen zhenes de komolas	1	Saint-Geniès-de-Comolas	1027	44.06471	4.72207	327
+sen zhenes de murg	1	Saint-Geniès-des-Mourgues	1027	43.6978	4.0361	323
+sen zheni de sentonzh	1	Saint-Genis-de-Saintonge	1015	45.48219	-0.56832	304
+sen zheni laval	1	Saint-Genis-Laval	1020	45.69542	4.79316	432
+sen zheni pui	1	Saint-Genis-Pouilly	1020	46.24356	6.02119	387
+sen zheni puji	1	Saint-Genis-Pouilly	1020	46.24356	6.02119	387
+sen zheran le pjui	1	Saint-Gérand-le-Puy	1020	46.2579	3.5121	302
+sen zhermen an le	1	Saint-Germain-en-Laye	1024	48.89643	2.0904	461
+sen zhermen de fosse	1	Saint-Germain-des-Fossés	1020	46.20682	3.43374	358
+sen zhermen dju bua	1	Saint-Germain-du-Bois	1025	46.75287	5.2453	326
+sen zhermen dju pjui	1	Saint-Germain-du-Puy	1019	47.1	2.48333	370
+sen zhermen le korbej	1	Saint-Germain-lès-Corbeil	1024	48.62211	2.48775	387
+sen zhermen lez arpazhon	1	Saint-Germain-lès-Arpajon	1024	48.59733	2.26481	394
+sen zhermen sjur avr	1	Saint-Germain-sur-Avre	1023	48.76466	1.26776	308
+sen zhermen sjur muan	1	Saint-Germain-sur-Moine	1021	47.11746	-1.12223	342
+sen zhermen villazh	1	Saint-Germain-Village	1023	49.34908	0.50331	321
+sen zherom	1	Saint-Jérôme	470	45.78036	-74.00365	474
+sen zherve la fore	1	Saint-Gervais-la-Forêt	1019	47.56705	1.35493	354
+sen zherve le ben	1	Saint-Gervais-les-Bains	1020	45.89126	6.71678	377
+sen zherve le trua kloshe	1	Saint-Gervais-les-Trois-Clochers	1015	46.90065	0.4076	310
+sen zhil	1	Saint-Gilles	257	50.82763	4.34389	470
+sen zhil krua de vi	1	Saint-Gilles-Croix-de-Vie	1021	46.69967	-1.9465	386
+sen zhilda de rjui	1	Saint-Gildas-de-Rhuys	1022	47.50052	-2.8389	319
+sen zhju an shosse	1	Saint-Just-en-Chaussée	1016	49.50503	2.43285	376
+sen zhjulen an born	1	Saint-Julien-en-Born	1015	44.06287	-1.22579	316
+sen zhjulen an zhenevua	1	Saint-Julien-en-Genevois	1020	46.14434	6.08256	401
+sen zhjulen le mec	1	Saint-Julien-lès-Metz	1018	49.13288	6.2024	351
+sen zhjulen shaptjoj	1	Saint-Julien-Chapteuil	1020	45.03486	4.0611	328
+sen zhjust ljuzak	1	Saint-Just-Luzac	1015	45.8	-1.03333	322
+sen zhorjo	1	Saint-Jorioz	1020	45.83074	6.15792	375
+sen zhorzh	1	Saint-Georges	1062	3.88857	-51.80243	344
+sen zhorzh de didon	1	Saint-Georges-de-Didonne	1015	45.60541	-0.99968	373
+sen zhorzh de didonn	1	Saint-Georges-de-Didonne	1015	45.60541	-0.99968	373
+sen zhorzh de grozee	1	Saint-Georges-des-Groseillers	1023	48.76993	-0.56768	353
+sen zhorzh de koto	1	Saint-Georges-des-Coteaux	1015	45.7635	-0.71127	334
+sen zhorzh de luapok	1	Saint-Georges	1062	3.88857	-51.80243	344
+sen zhorzh de montegju	1	Saint-Georges-de-Montaigu	1021	46.94655	-1.29262	356
+sen zhorzh de rentambo	1	Saint-Georges-de-Reintembault	1022	48.50897	-1.24313	327
+sen zhorzh le bajarzho	1	Saint-Georges-lès-Baillargeaux	1015	46.67095	0.39842	353
+sen zhorzh na mezi	1	Saint-Georges-sur-Meuse	256	50.60007	5.3574	383
+sen zhorzh sjur luar	1	Saint-Georges-sur-Loire	1021	47.40826	-0.76331	350
+sen zhorzh sjur mjoz	1	Saint-Georges-sur-Meuse	256	50.60007	5.3574	383
+sen zhorzh sjur moz	1	Saint-Georges-sur-Meuse	256	50.60007	5.3574	383
+sen zhoss ten node	1	Saint-Josse-ten-Noode	257	50.8538	4.37282	444
+sen zhozef de bos	1	Saint-Joseph-de-Beauce	470	46.3	-70.86667	370
+sen zhu la pandju	1	Saint-Just-la-Pendue	1020	45.89423	4.24129	316
+sen zhu sen ramber	1	Saint-Just-Saint-Rambert	1020	45.49973	4.24141	416
+sen zhuar	1	Saint-Jeoire	1020	46.13733	6.46172	348
+sen zhuar an valden	1	Saint-Geoire-en-Valdaine	1020	45.45668	5.63515	334
+sen zhuen brjuneval	1	Saint-Jouin-Bruneval	1023	49.64275	0.164	321
+sen zhulen an born	1	Saint-Julien-en-Born	1015	44.06287	-1.22579	316
+sen zhulen an zhenevua	1	Saint-Julien-en-Genevois	1020	46.14434	6.08256	401
+sen zhulen de konsel	1	Saint-Julien-de-Concelles	1021	47.2536	-1.38568	383
+sen zhulen dju so	1	Saint-Julien-du-Sault	1025	48.03188	3.29556	338
+sen zhulen le mec	1	Saint-Julien-lès-Metz	1018	49.13288	6.2024	351
+sen zhulen molen molett	1	Saint-Julien-Molin-Molette	1020	45.32148	4.61692	307
+sen zhulen shaptej	1	Saint-Julien-Chapteuil	1020	45.03486	4.0611	328
+sen zhunjan	1	Saint-Junien	1015	45.88746	0.90158	406
+sen zhust	1	Saint-Just	1027	43.65806	4.11472	345
+sen zhust an shosse	1	Saint-Just-en-Chaussée	1016	49.50503	2.43285	376
+sen zhust ljuzak	1	Saint-Just-Luzac	1015	45.8	-1.03333	322
+sena	0	Sena	3373	14.32688	100.40522	100
+	1	Siena	1470	43.31822	11.33064	473
+	1	Espoon Keskus	989	60.20475	24.65233	302
+	2	Pokok Sena	2299	6.17055	100.51885	429
+	2	Marajá do Sena	362	-4.62364	-45.45201	385
+sena de luna	0	Sena de Luna	959	42.92906	-5.95267	265
+sena madureira	0	Sena Madureira	385	-9.06341	-68.67245	467
+sena madurejra	1	Sena Madureira	385	-9.06341	-68.67245	467
+sena nikhom	0	Sena Nikhom	3357	13.83655	100.57727	401
+senac	1	Sénas	1026	43.74375	5.078	378
+senac e sent julian	1	Cénac	1015	44.79982	1.20431	306	Dordogne
+senada	0	Senada	1894	35.07452	-4.21583	100
+senadan	0	Senadan	1296	-8.3855	123.2579	100
+senador alexandre costa	0	Senador Alexandre Costa	362	-5.25639	-44.05556	401
+senador amaral	0	Senador Amaral	378	-22.58722	-46.17667	379
+senador canedo	0	Senador Canedo	381	-16.70806	-49.09306	524
+senador cortes	0	Senador Cortes	378	-21.80056	-42.94556	335
+senador eloi de souza	0	Senador Elói de Souza	364	-6.03556	-35.69278	378
+senador firmino	0	Senador Firmino	378	-20.91194	-43.09667	389
+senador georgino avelino	0	Senador Georgino Avelino	364	-6.16278	-35.1225	361
+senador guiomard	0	Senador Guiomard	385	-10.1497	-67.73741	437
+senador jose bento	0	Senador José Bento	378	-22.16444	-46.17889	332
+senador jose porfirio	0	Senador José Porfírio	363	-2.59083	-51.95417	406
+senador kanedo	1	Senador Canedo	381	-16.70806	-49.09306	524
+senador la rocque	0	Senador La Rocque	362	-5.4425	-47.29083	417
+senador lemos	1	Heliodora	378	-22.06722	-45.54222	379
+senador modestino goncalves	0	Senador Modestino Gonçalves	378	-17.94795	-43.22318	360
+senador pompeu	0	Senador Pompeu	365	-5.58806	-39.37167	441
+senador rui palmeira	0	Senador Rui Palmeira	366	-9.4675	-37.4573	100
+senador sa	0	Senador Sá	365	-3.35056	-40.46333	386
+senador salgado filho	0	Senador Salgado Filho	380	-28.02653	-54.54411	343
+senador vitorino freire	1	Vitorino Freire	362	-4.28805	-45.24611	450
+senago	0	Senago	1466	45.57562	9.1262	431
+senahu	0	Senahú	1145	15.4164	-89.82215	408
+senai	1	Taman Senai	2303	1.6006	103.6419	486
+senak e sen zhulen	1	Cénac	1015	44.79982	1.20431	306	Dordogne
+senak et sen zhilijen	1	Cénac	1015	44.79982	1.20431	306	Dordogne
+senaki	0	Senaki	1050	42.27077	42.06334	418
+senala village	0	Senala Village	3548	-8.5174	179.19829	275
+senale	0	Senale	1468	46.51077	11.11012	189
+senales	0	Senales	1468	46.70602	10.90846	315
+senam	2	Kalaat es Senam	3435	35.76819	8.34234	391
+senan	0	Senan	964	41.46994	1.08541	100
+senandrija	1	Szentendre	1276	47.66943	19.07561	437
+senanga	0	Senanga	3856	-16.11667	23.26667	432
+senangkhanikhom	0	Senangkhanikhom	3386	16.03972	104.66939	100
+senans	2	Arc-et-Senans	1025	47.03127	5.77027	315
+senant	1	Senan	964	41.46994	1.08541	100
+senapiratti	1	Senapparetti	1363	10.96251	78.11324	435
+senapparetti	0	Senapparetti	1363	10.96251	78.11324	435
+senar	1	Sennar	2916	13.56907	33.56718	511
+senart	2	Épinay-sous-Sénart	1024	48.6897	2.51186	411
+	2	Quincy-sous-Sénart	1024	48.67294	2.53419	389
+senas	0	Sénas	1026	43.74375	5.078	378
+	1	Senath	3634	36.13423	-90.15982	324
+senath	0	Senath	3634	36.13423	-90.15982	324
+senatobia	0	Senatobia	3635	34.6176	-89.9687	390
+senatobija	1	Senatobia	3635	34.6176	-89.9687	390
+senava	1	Sieniawa	2573	50.1779	22.60954	334	Powiat przeworski
+senavan	1	Shenavan	90	40.48328	44.38348	329
+	1	Shenavan	87	40.05548	43.93048	325
+senawang	1	Taman Senawang Indah	2310	2.691	101.989	481
+senawang indah	2	Taman Senawang Indah	2310	2.691	101.989	481
+senayan	0	Senayan	1305	-8.6127	116.8505	100
+senayang	0	Senayang	1317	0.0375	104.65444	100
+senbui	1	Sanniquellie	1781	7.36215	-8.71326	425
+sencelles	0	Sencelles	953	39.64598	2.89769	343
+sencha	0	Sencha	3595	50.25473	33.34888	347
+senchuri siti	1	Century City	3656	34.05557	-118.41786	344
+senci	2	Kráľová pri Senci	3181	48.19621	17.45019	336
+sencjen	1	Shenzhen	634	22.54554	114.0683	724
+sencsen	1	Shenzhen	634	22.54554	114.0683	724
+sencur	0	Šenčur	3030	46.2471	14.4203	350
+send	0	Send	1038	51.28875	-0.52666	382
+sendafa	0	Sendafa	967	9.15203	39.02335	441
+sendagaya	0	Sendagaya	1528	35.67784	139.70822	372
+sendagi	0	Sendagi	1528	35.72812	139.76017	402
+sendahstina	1	Santa Cristina Gela	1458	37.98514	13.32747	280
+sendai	0	Sendai	1553	38.26667	140.86667	604
+	0	Sendai	1522	31.81667	130.3	497
+sendai shi	1	Sendai	1553	38.26667	140.86667	604
+sendaishi	1	Sendai	1553	38.26667	140.86667	604
+sendaj	1	Sendai	1553	38.26667	140.86667	604
+	1	Sendai	1522	31.81667	130.3	497
+sendajus	1	Sendai	1522	31.81667	130.3	497
+sendamangalam	0	Sendamangalam	1363	11.28111	78.23416	430
+sendarappatti	0	Sendārappatti	1363	11.43729	78.52146	416
+sendawa	1	Sadao	3356	6.63883	100.42342	467
+sendawar	0	Sendawar	1309	-0.23639	115.69472	100
+sendayan	1	Bandar Sri Sendayan	2310	2.67375	101.8721	442
+sende	0	Sende	103	-5.64469	12.21272	100
+sendefa	1	Sendafa	967	9.15203	39.02335	441
+senden	0	Senden	747	48.32441	10.04442	435
+	0	Senden	751	51.85645	7.48327	431
+sendenhorst	0	Sendenhorst	751	51.84303	7.82996	412
+sendeni	1	Saint-Denis	1024	48.93564	2.35387	498
+senderborg	1	Sønderborg	768	54.90896	9.78917	444
+senderd	1	Shëngjergj	80	41.18333	19.53333	100
+sendevud	1	Lyskovo	2810	56.02927	45.04233	437
+sendhawa	1	Sendhwa	1377	21.68562	75.09622	475
+sendhwa	0	Sendhwa	1377	21.68562	75.09622	475
+sendi	1	Shendi	2923	16.6915	33.4341	480
+	1	Sandy	3665	45.39734	-122.26148	403
+sendi springs	1	Sandy Springs	3632	33.92427	-84.37854	502
+sendim	0	Sendim	2676	41.38739	-6.42625	318
+sendin	1	Shëngjin	77	41.81361	19.59389	384	Bashkia Lezhë
+	1	Sendim	2676	41.38739	-6.42625	318
+sendis	1	Shendi	2923	16.6915	33.4341	480
+sendjar	1	Sinjār	3275	35.59011	37.00472	100
+sendjedevoza	1	Saint-Dié-des-Vosges	1018	48.28429	6.94921	439
+sendkhva	1	Sendhwa	1377	21.68562	75.09622	475
+sendo	2	Yonedacho Sendo	1510	34.7756	134.82551	348
+sendoera	1	Senduro	1291	-8.0936	113.0891	100
+sendoero	1	Senduro	1291	-8.0936	113.0891	100
+sendou	0	Séndou	3197	14.67193	-17.2048	350
+sendra	1	Szentendre	1276	47.66943	19.07561	437
+sendre	1	Sindéré-Sokoro	567	8.73043	-4.76199	312
+sendreni	0	Şendreni	2770	45.412	27.92667	350
+	1	Dranytsya	3609	48.22735	26.53286	328
+sendriceni	0	Şendriceni	2740	47.95171	26.32817	362
+sendrija	1	Szentendre	1276	47.66943	19.07561	437
+sendurjana	1	Shendurjana	1369	21.52488	78.2835	434
+senduro	0	Senduro	1291	-8.0936	113.0891	100
+sendvich	1	Sandwich	3633	41.64586	-88.62174	387
+	1	Sandwich	3642	41.759	-70.49392	347
+sendzejovice	1	Sędziejowice	2576	51.50677	19.02763	293
+sendzenas	1	Shenzhen	634	22.54554	114.0683	724
+sendzhishov malopolski	1	Sędziszów Małopolski	2573	50.07069	21.70062	385
+sendzishuv	1	Sędziszów	2575	50.5659	20.05563	383
+sendzishuv malopolski	1	Sędziszów Małopolski	2573	50.07069	21.70062	385
+sendzishuv malopolskij	1	Sędziszów Małopolski	2573	50.07069	21.70062	385
+sendzisova	1	Sędziszów	2575	50.5659	20.05563	383
+sendzisova malopolska	1	Sędziszów Małopolski	2573	50.07069	21.70062	385
+sene	0	Séné	1022	47.619	-2.737	393
+senec	0	Senec	3181	48.21951	17.40043	430
+	2	Zruč-Senec	740	49.80484	13.42153	354
+seneca	0	Seneca	3628	34.68566	-82.9532	392
+	0	Seneca	3634	36.84146	-94.61106	338
+	0	Seneca	3633	41.31114	-88.60979	336
+	0	Seneca	3623	39.83416	-96.06417	331
+	0	Seneca	3639	41.37867	-79.70394	303
+	2	West Seneca	3645	42.85006	-78.79975	465
+seneca city	1	Seneca	3628	34.68566	-82.9532	392
+seneca falls	0	Seneca Falls	3645	42.91062	-76.79662	383
+seneca knolls	0	Seneca Knolls	3645	43.12007	-76.28632	331
+senecas	1	Senec	3181	48.21951	17.40043	430
+senechataconet	1	Cumberland	3653	41.96677	-71.43284	454
+sened	1	As Sanad	3430	34.4628	9.26404	398
+senede a 1216	1	Sehnde	754	52.31394	9.9682	436
+senef	1	Seneffe	256	50.53135	4.26301	404
+seneffe	0	Seneffe	256	50.53135	4.26301	404
+senega de flores	1	Ciénega de Flores	2276	25.9545	-100.16617	418
+senega de nuestra senora de guadalupe	1	Ciénega de Nuestra Señora de Guadalupe	2292	25.06256	-106.32926	324
+senega de simatlan	1	Ciénega de Zimatlán	2275	16.89303	-96.76732	344
+senega grande	1	Ciénega Grande	2298	22.19413	-102.01856	353
+senegalyn sen lui	1	Saint-Louis	3205	16.01793	-16.48962	541
+senegaunis	1	Sargans	541	47.04896	9.44103	379
+seneghe	0	Seneghe	1457	40.08128	8.61353	327
+seneka	1	Seneca	3628	34.68566	-82.9532	392
+	1	Seneca	3634	36.84146	-94.61106	338
+	1	Seneca	3633	41.31114	-88.60979	336
+	1	Seneca	3623	39.83416	-96.06417	331
+	1	Seneca	3639	41.37867	-79.70394	303
+seneka fols	1	Seneca Falls	3645	42.91062	-76.79662	383
+seneka knolls	1	Seneca Knolls	3645	43.12007	-76.28632	331
+seneka nolls	1	Seneca Knolls	3645	43.12007	-76.28632	331
+senekal	0	Senekal	3844	-28.31971	27.62082	460
+senemoglu	0	Senemoğlu	3517	40.78052	42.66354	331
+senendec	1	Sanandaj	1423	35.31495	46.99883	554
+senendedzas	1	Sanandaj	1423	35.31495	46.99883	554
+senendedzh	1	Sanandaj	1423	35.31495	46.99883	554
+senendehdzh	1	Sanandaj	1423	35.31495	46.99883	554
+senera	1	Senyera	949	39.06667	-0.5	302
+senerchia	0	Senerchia	1461	40.74133	15.20502	275
+senes de alcubierre	0	Senés de Alcubierre	956	41.90731	-0.48906	176
+senethe a 1147	1	Sehnde	754	52.31394	9.9682	436
+senets	1	Senec	3181	48.21951	17.40043	430
+senevo	1	Senovo	286	43.65	26.36667	317
+seneyi trakay	1	Senieji Trakai	1809	54.609	24.98	318
+senford	1	Sanford	3621	28.80055	-81.27312	476
+	1	Sanford	3636	35.47988	-79.1803	446
+senftenberg	0	Senftenberg	753	51.52517	14.00164	446
+	0	Senftenberg	143	48.45222	15.54452	299
+	1	Žamberk	743	50.08601	16.46738	376
+senfuegos	1	Cienfuegos	694	22.14681	-80.4481	527
+senfuehgas	1	Cienfuegos	694	22.14681	-80.4481	527
+senfuehgos	1	Cienfuegos	694	22.14681	-80.4481	527
+seng	2	Tai Seng	2950	1.33611	103.90361	384
+seng ak sang	1	Shuangyashan	638	46.67686	131.13273	578
+seng tek chhi	1	Chengde	627	40.9519	117.95883	596
+seng to chhi	1	Chengdu	614	30.66667	104.06667	732
+senga	1	Singa	2916	13.1483	33.93117	540
+sengaa	1	San Carlos	3655	33.34562	-110.45504	361	Gila County
+sengan	0	Sengān	1422	37.0136	45.0644	308
+sengata	1	Sangatta	1309	0.5049	117.5279	100
+sengavit varcakan srjan	1	Shengavit	89	40.1557	44.4779	485
+senge juweihui	1	Gar	609	32.50124	80.09758	440
+sengelei	1	Sengiley	2807	53.95849	48.79503	390
+sengen	1	Schengen	1820	49.47	6.362	372
+sengenas	1	Schengen	1820	49.47	6.362	372
+sengenthal	0	Sengenthal	747	49.23333	11.46667	342
+sengerema	0	Sengerema	3566	-2.66667	32.65	504
+senges	0	Sengés	376	-24.11335	-49.46315	429
+sengeti	0	Sengeti	1324	-1.4772	103.50765	100
+senggapi	0	Senggapi	1296	-8.298	120.4623	100
+senggarang	0	Senggarang	2303	1.7511	103.0494	330
+sengge	0	Sengge	1301	-3.4475	140.7751	100
+senggi	1	Sengge	1301	-3.4475	140.7751	100
+senggigi	0	Senggigi	1305	-8.4919	116.0424	370
+senggora	1	Songkhla	3356	7.19882	100.5951	479
+sengi baland	1	High Rock	400	26.62651	-78.28209	357
+sengiannk	1	Shenyang	631	41.79222	123.43278	696
+sengigi	1	Senggigi	1305	-8.4919	116.0424	370
+sengilej	1	Sengiley	2807	53.95849	48.79503	390
+sengiley	0	Sengiley	2807	53.95849	48.79503	390
+sengin	1	Shëngjin	77	41.81361	19.59389	384	Bashkia Lezhë
+sengio	1	Senguio	2294	19.73408	-100.35316	343
+sengiti	1	Sengeti	1324	-1.4772	103.50765	100
+sengkang	0	Sengkang	1293	-4.1279	120.0297	477
+	1	Sengkang New Town	2954	1.39167	103.89444	543
+sengkang new town	0	Sengkang New Town	2954	1.39167	103.89444	543
+sengkang novyj gorod	1	Sengkang New Town	2954	1.39167	103.89444	543
+sengkarai	0	Sengkarai	342	4.80476	114.64558	323
+sengkurong	0	Sengkurong	344	4.88333	114.83333	461
+senglea	0	Senglea	2205	35.88777	14.51588	344
+senglej	1	Senglea	2205	35.88777	14.51588	344
+sengleja	1	Senglea	2205	35.88777	14.51588	344
+sengmai	0	Sengmai	1373	24.94563	93.8814	371
+sengouine	1	Singouiné	565	7.16088	-7.88159	345
+senguer	2	Alto Río Senguer	136	-45.04188	-70.82338	323
+senguio	0	Senguio	2294	19.73408	-100.35316	343
+sengur	1	Sanger	3656	36.70801	-119.55597	440
+senheim	1	Sentheim	1018	47.7556	7.05305	316
+senhor bom jesus da lapa	1	Bom Jesus da Lapa	369	-13.255	-43.41806	482
+senhor do bonfim	0	Senhor do Bonfim	369	-10.46139	-40.18944	490
+senhor porto	1	Senhora do Porto	378	-18.89222	-43.08417	349
+senhora	1	Senhora do Porto	2683	41.16667	-8.63333	404
+	2	Livramento de Nossa Senhora	369	-13.64136	-41.84319	464
+senhora aparecida	2	Nossa Senhora Aparecida	371	-10.4425	-37.48917	397	10.44° S 37.49° W
+	2	Nossa Senhora Aparecida	371	-10.39761	-37.4537	100	10.40° S 37.45° W
+senhora da gloria	2	Nossa Senhora da Glória	371	-10.21833	-37.42028	457
+senhora da graca dos padroes	0	Senhora da Graça dos Padrões	2671	37.56481	-7.97133	100
+senhora da hora	0	Senhora da Hora	2683	41.18641	-8.65172	446
+senhora da luz	0	Senhora da Luz	2675	37.08771	-8.72649	355
+senhora das dores	2	Nossa Senhora das Dores	371	-10.49167	-37.19333	440
+senhora das gracas	2	Nossa Senhora das Graças	376	-22.91361	-51.79444	357
+senhora de fatima	2	Nossa Senhora de Fátima	634	22.20769	113.54831	510
+senhora de lourdes	2	Nossa Senhora de Lourdes	371	-10.07944	-37.05778	380
+senhora de nazare	2	Nossa Senhora de Nazaré	367	-4.63346	-42.17156	372
+senhora de oliveira	0	Senhora de Oliveira	378	-20.79389	-43.34444	374
+senhora do carmo	2	Bairro Parque Nossa Senhora do Carmo	373	-23.40598	-46.31611	454
+senhora do livramento	2	Nossa Senhora do Livramento	382	-15.775	-56.34556	407
+senhora do monte	2	Nossa Senhora do Monte	2677	32.66667	-16.9	387
+senhora do porto	0	Senhora do Porto	2683	41.16667	-8.63333	404
+	0	Senhora do Porto	378	-18.89222	-43.08417	349
+senhora do rosario	1	Nordeste	2689	37.83333	-25.15	369
+senhora do rozario	1	Nordeste	2689	37.83333	-25.15	369
+senhora do socorro	2	Nossa Senhora do Socorro	371	-10.855	-37.12611	531
+senhora dos remedios	0	Senhora dos Remédios	378	-21.02806	-43.5825	402
+	2	Nossa Senhora dos Remédios	367	-3.97944	-42.62056	393
+senhorim	2	Canas de Senhorim	2681	40.50012	-7.89874	355
+senhossa	1	Seignosse	1015	43.6894	-1.37328	346
+seni	1	Segni	1469	41.68893	13.01934	383
+seni monoroም	1	Sen Monorom	1625	12.45583	107.18811	390
+senia	1	Senj	1250	44.98944	14.90583	362
+	2	Es Senia	840	35.64779	-0.62397	459
+senica	0	Senica	3177	48.67922	17.36697	429
+	1	Syenitsa	456	53.8313	27.5343	370
+	1	Sjenica	2775	43.27306	19.99944	100
+senice	1	Senice na Hané	732	49.62401	17.08578	325
+	1	Sjenica	2775	43.27306	19.99944	100
+senice na hane	0	Senice na Hané	732	49.62401	17.08578	325
+senieji trakai	0	Senieji Trakai	1809	54.609	24.98	318
+senier sous avranches	2	Saint-Senier-sous-Avranches	1023	48.68399	-1.33126	303
+seniga	0	Seniga	1466	45.24479	10.17759	309
+senigallia	0	Senigallia	1472	43.71626	13.20882	449
+senigallija	1	Senigallia	1472	43.71626	13.20882	449
+senihio	1	Sérihio	570	5.90051	-6.11755	395
+senija	0	Senija	949	38.72804	0.04176	278
+senijan	1	Senjān	1434	34.05285	49.62144	409
+senik	1	Shenik	87	40.213	43.77033	306
+senika nols	1	Seneca Knolls	3645	43.12007	-76.28632	331
+senikent	1	Senirkent	3460	38.10444	30.54861	420
+senillosa	0	Senillosa	123	-39.01412	-68.43281	398
+sening	1	Felda Gugusan Adela	2303	1.47877	104.17744	383
+senio	2	Palazzuolo sul Senio	1470	44.11298	11.5427	295
+senirkent	0	Senirkent	3460	38.10444	30.54861	420
+senis	0	Senis	1457	39.82318	8.93916	269
+	1	Senj	1250	44.98944	14.90583	362
+senise	0	Senise	1459	40.14616	16.28867	380
+senisuniteፔቁ	1	Sensuntepeque	3251	13.87583	-88.62727	431
+senitari zuፓ	1	Centar Župa	2090	41.47849	20.55945	466
+seniteri de ፍlaki	1	Centre de Flacq	2237	-20.18972	57.71444	425
+seniti ena vi silovi goricahi	1	Sv. Ana v Slov. Goricah	3004	46.64917	15.84417	222
+seniti joseፍ	1	Saint Joseph	773	15.4061	-61.42374	334
+seniti ፒterisiberiግ	1	Saint Petersburg	2778	59.93863	30.31413	673
+	1	Saint Peters	2162	16.7727	-62.21729	100
+seniti ፖል	1	Saint Paul	3649	44.94441	-93.09327	548
+seniti ፖል wegeni	1	St. Paul Parish	50	17.0234	-61.76928	391
+seniti ፖልsi	1	Saint Paul’s	1645	17.40605	-62.83562	339
+senitiruፔriti nahi dolenisikiም	1	Šentrupert na Dolenjskem	3025	45.97801	15.093	253
+senitiyeriነyi	1	Šentjernej	3027	45.84207	15.33412	316
+senitiልji vi silovi goricahi	1	Šentilj v Slov. Goricah	3028	46.68167	15.64806	393
+senitsa	1	Syenitsa	456	53.8313	27.5343	370
+seniግle	1	Senglea	2205	35.88777	14.51588	344
+senj	0	Senj	1250	44.98944	14.90583	362
+	0	Senj	2127	44.71667	110.76667	100
+senja	0	Senja	2953	1.38516	103.76073	408
+senja dsong	1	Jiajuedibu	609	30.93333	88.63333	100
+senja dzong	1	Jiajuedibu	609	30.93333	88.63333	100
+senjan	0	Senjān	1434	34.05285	49.62144	409
+senjana	1	Shenyang	631	41.79222	123.43278	696
+senjang	1	Shenyang	631	41.79222	123.43278	696
+senjangas	1	Shenyang	631	41.79222	123.43278	696
+senjango	1	Shenyang	631	41.79222	123.43278	696
+senjar	1	Sinjār	3275	35.59011	37.00472	100
+senjava	1	Sieniawa	2573	50.1779	22.60954	334	Powiat przeworski
+senjec	1	Senec	3181	48.21951	17.40043	430
+senjeno	1	Shenzhen	634	22.54554	114.0683	724
+senjica	1	Senica	3177	48.67922	17.36697	429
+senju	0	Senju	1528	35.74888	139.80261	369
+senjucho	1	Senju	1528	35.74888	139.80261	369
+senjyu	1	Senju	1528	35.74888	139.80261	369
+senkaya	0	Şenkaya	3497	40.55652	42.34266	360
+senke	1	Cinqueux	1016	49.31739	2.52997	321
+senkendyobern	1	Schenkendöbern	753	51.95723	14.63541	365
+senkivka	0	Senkivka	3606	50.43857	31.08694	303
+senklu	1	Saint-Cloud	1024	48.84598	2.20289	446
+senkoc	1	Šenkvice	3181	48.29817	17.34959	373
+senkoey	0	Şenköy	3465	37.46437	41.19058	395
+	0	Şenköy	3466	36.04841	36.14366	295
+senkou	1	Ségou	2095	13.44032	-6.25947	531
+senkovec	0	Šenkovec	1253	46.40501	16.42026	337
+senkovia	1	Segovia	959	40.94808	-4.11839	471
+senkovka	1	Senkivka	3606	50.43857	31.08694	303
+senkoy	0	Şenköy	3465	37.46437	41.19058	395
+	0	Şenköy	3466	36.04841	36.14366	295
+senkursk	1	Shenkursk	2822	62.10896	42.90065	377
+senkvice	0	Šenkvice	3181	48.29817	17.34959	373
+senlis	0	Senlis	1016	49.20724	2.58661	428
+senmalo	1	Saint-Malo	1022	48.64738	-2.00877	470
+senmanorum	1	Sen Monorom	1625	12.45583	107.18811	390
+senming shehiri	1	Sanming	626	26.24861	117.61861	578
+senmonorom	1	Sen Monorom	1625	12.45583	107.18811	390
+senmonourom	1	Sen Monorom	1625	12.45583	107.18811	390
+senna	1	Sanandaj	1423	35.31495	46.99883	554
+senna comasco	0	Senna Comasco	1466	45.76298	9.11104	328
+senna lodigiana	0	Senna Lodigiana	1466	45.15023	9.59379	310
+senna madureira	1	Sena Madureira	385	-9.06341	-68.67245	467
+sennan	0	Sennan	1534	34.34835	135.26842	478
+	1	Sennen	1038	50.07777	-5.70117	100
+sennar	0	Sennar	2916	13.56907	33.56718	511
+sennariolo	0	Sennariolo	1457	40.21235	8.55572	226
+sennatoba	1	Senatobia	3635	34.6176	-89.9687	390
+sennecey	1	Sennecey-le-Grand	1025	46.64137	4.86707	348
+	1	Sennecey-lès-Dijon	1025	47.28984	5.10485	338
+sennecey le grand	0	Sennecey-le-Grand	1025	46.64137	4.86707	348
+sennecey les dijon	0	Sennecey-lès-Dijon	1025	47.28984	5.10485	338
+senneh	1	Sanandaj	1423	35.31495	46.99883	554
+sennen	0	Sennen	1038	50.07777	-5.70117	100
+sennengerbierg	1	Senningerberg	1818	49.64907	6.22607	327
+senneterre	0	Senneterre	470	48.39302	-77.23951	335
+sennett estate	0	Sennett Estate	2950	1.33194	103.87167	356
+sennewitz	0	Sennewitz	752	51.54326	11.95218	323
+sennfeld	0	Sennfeld	747	50.03895	10.25986	361
+sennheim	1	Cernay	1018	47.8097	7.17699	405
+sennica	1	Syenitsa	456	53.8313	27.5343	370
+	1	Siennica	2572	52.09164	21.61921	342
+senningerberg	0	Senningerberg	1818	49.64907	6.22607	327
+sennklea	1	Senglea	2205	35.88777	14.51588	344
+senno	0	Senno	459	54.81175	29.70061	384
+	1	Sienno	2572	51.08773	21.48325	288
+sennoj	1	Sennoy	2823	52.1509	46.96309	384
+sennori	0	Sennori	1457	40.7878	8.59285	384
+sennoy	0	Sennoy	2823	52.1509	46.96309	384
+sennwald	0	Sennwald	541	47.26063	9.50268	368
+seno	0	Seno	956	40.81225	-0.33816	175
+	1	Ban Xénô	1725	16.6759	104.98798	440
+senoba	0	Şenoba	3482	37.46286	42.72279	388
+senobio agilar la trinidad	1	Cenobio Aguilar (La Trinidad)	2274	17.40472	-92.31944	301
+senobio moreno	1	Cenobio Moreno	2294	19.09572	-102.50341	342
+senocak	0	Şenocak	3465	37.65035	40.69441	320
+senoia	0	Senoia	3632	33.30234	-84.55382	361
+senoji goa	1	Goa Velha	1374	15.44384	73.88572	375
+senoji varena	0	Senoji Varėna	1812	54.25044	24.55088	303
+senokosnoe	1	Senokosnoye	3586	45.73277	33.51552	303
+senokosnoye	0	Senokosnoye	3586	45.73277	33.51552	303
+senon	1	Cenon	1015	44.85614	-0.53355	435
+	1	Saignon	1026	43.86308	5.42838	301
+senon sir vjen	1	Cenon-sur-Vienne	1015	46.77409	0.53663	327
+senon sjur venn	1	Cenon-sur-Vienne	1015	46.77409	0.53663	327
+senonches	0	Senonches	1019	48.55999	1.03069	351
+senondrej	1	Szentendre	1276	47.66943	19.07561	437
+senones	0	Senones	1018	48.39475	6.97818	347
+senonsh	1	Senonches	1019	48.55999	1.03069	351
+senor	0	Señor	2279	19.84424	-88.13524	349
+	2	Capilla del Señor	114	-34.29169	-59.10126	405
+senor del poso	1	Señor del Pozo	2274	16.29625	-92.11165	313
+senor del pozo	0	Señor del Pozo	2274	16.29625	-92.11165	313
+senora	2	Agua Señora	2268	22.2375	-101.04222	305
+senora de guadalupe	2	Ciénega de Nuestra Señora de Guadalupe	2292	25.06256	-106.32926	324
+senora de talavera	2	Nuestra Señora de Talavera	134	-25.45975	-63.77892	315
+senora del rosario de caa cati	2	Nuestra Señora del Rosario de Caá Catí	115	-27.75215	-57.622	388
+senorbi	0	Senorbì	1457	39.53341	9.13168	362
+senori	0	Senori	1291	-7.0157	111.7244	100
+senoss	1	Seignosse	1015	43.6894	-1.37328	346
+senotilo	1	Cenotillo	2278	20.96592	-88.60478	352
+senoussi سيدي سنوسي	2	Sidi Senoussi سيدي سنوسي	822	34.99691	-1.09449	388
+senoux	2	Saint-Senoux	1022	47.90485	-1.78847	307
+senov	0	Šenov	742	49.79315	18.37607	382
+	1	Velký Šenov	738	50.99078	14.37428	330
+	2	Kamenický Šenov	741	50.77359	14.47287	360
+senov u noveho jicina	0	Šenov u Nového Jičína	742	49.61321	17.99458	332
+senovo	0	Senovo	3029	46.02361	15.47694	337
+	0	Senovo	286	43.65	26.36667	317
+senowbar	0	Şenowbar	1427	35.41868	59.13232	342
+senowo	1	Senovo	286	43.65	26.36667	317
+senpazar	0	Şenpazar	3525	41.8089	33.23135	100
+senpazari	1	Şenpazar	3525	41.8089	33.23135	100
+senpere	1	Saint-Pée-sur-Nivelle	1015	43.35645	-1.55058	367
+senpie	1	Saint-Pierre	2145	14.74309	-61.17541	362
+senpiyer	1	Narlıca	3466	36.23533	36.21458	427
+senpolno krajenskje	1	Sępólno Krajeńskie	2583	53.45198	17.53169	397
+senpopol	1	Sępopol	2578	54.26903	21.01453	331
+sens	0	Sens	1025	48.19738	3.28328	446
+	1	Sens-de-Bretagne	1022	48.33308	-1.5362	327
+sens de bretagne	0	Sens-de-Bretagne	1022	48.33308	-1.5362	327
+sens sur yonne	1	Sens	1025	48.19738	3.28328	446
+sensa	1	Sehnsa	2567	33.51366	73.75479	402
+sensamona	1	Saint-Chamond	1020	45.4759	4.51294	458
+sensburg	1	Mrągowo	2578	53.86437	21.30507	434
+senseney town	1	Middletown	3619	39.02761	-78.28056	312
+sensenti	0	Sensenti	1225	14.49379	-88.93761	407
+senseny town	1	Middletown	3619	39.02761	-78.28056	312
+sensom	1	Sansom Park	3618	32.80596	-97.40307	369
+sensuntepeke	1	Sensuntepeque	3251	13.87583	-88.62727	431
+sensuntepeque	0	Sensuntepeque	3251	13.87583	-88.62727	431
+sensuntepque	1	Sensuntepeque	3251	13.87583	-88.62727	431
+sensutepeke	1	Sensuntepeque	3251	13.87583	-88.62727	431
+sent abre	1	Tocane-Saint-Apre	1015	45.25354	0.49369	319
+sent adress	1	Sainte-Adresse	1023	49.5089	0.08446	385
+sent affrik	1	Saint-Affrique	1027	43.95575	2.88915	393
+sent afrik	1	Saint-Affrique	1027	43.95575	2.88915	393
+sent agat de mon	1	Sainte-Agathe-des-Monts	470	46.05009	-74.28252	401
+sent agaton	1	Saint-Agathon	1022	48.55939	-3.10511	328
+sent agrev	1	Saint-Agrève	1020	45.01003	4.39612	345
+sent ajvs	1	St Ives	1038	50.20861	-5.4875	373
+sent alban lejss	1	Saint-Alban-Leysse	1020	45.58333	5.95	374
+sent alban les	1	Saint-Alban-Leysse	1020	45.58333	5.95	374
+sent albanas	1	St Albans	1038	51.75	-0.33333	493
+sent albans	1	Saint Albans	3640	38.38565	-81.83624	404
+	1	Saint Albans	3654	44.81088	-73.08319	384
+	1	Saint Albans	3643	44.91006	-69.41005	328
+sent albert	1	St. Albert	468	53.63344	-113.63533	476
+sent almpans	1	St Albans	1038	51.75	-0.33333	493
+sent aman de buaks	1	Saint-Amant-de-Boixe	1015	45.79775	0.13444	307
+sent aman lez o	1	Saint-Amand-les-Eaux	1016	50.44718	3.43076	425
+sent aman lonpre	1	Saint-Amand-Longpré	1019	47.68333	1.01667	304
+sent aman monron	1	Saint-Amand-Montrond	1019	46.72284	2.50494	408
+sent aman montron	1	Saint-Amand-Montrond	1019	46.72284	2.50494	408
+sent aman su	1	Saint-Amans-Soult	1027	43.4775	2.48712	327
+sent amaren	1	Saint-Amarin	1018	47.87494	7.0294	341
+sent ame	1	Saint-Amé	1018	48.02388	6.66416	331
+sent an de belvi	1	Sainte-Anne-de-Bellevue	470	45.40618	-73.9456	372
+sent an de mon	1	Sainte-Anne-des-Monts	470	49.12402	-66.49243	375
+sent an de plen	1	Sainte-Anne-des-Plaines	470	45.76468	-73.81156	403
+sent andeol le shato	1	Saint-Andéol-le-Château	1020	45.58597	4.69504	316
+sent andjol	1	Saint-Andiol	1026	43.83484	4.94453	344
+sent andol	1	Saint-Andiol	1026	43.83484	4.94453	344
+sent andre de la marsh	1	Saint-André-de-la-Marche	1021	47.09952	-0.99441	343
+sent andre le lill	1	Saint-André-lez-Lille	1016	50.66667	3.05	404
+sent andre na orni	1	Saint-André-sur-Orne	1023	49.11741	-0.38227	323
+sent andre sjur orn	1	Saint-André-sur-Orne	1023	49.11741	-0.38227	323
+sent andrus	1	Saint Andrews	1039	56.33871	-2.79902	427
+sent anduer	1	Saint-Andéol-le-Château	1020	45.58597	4.69504	316
+sent ann	1	Saint Anne	3633	41.02503	-87.71392	310
+sent ann de belvju	1	Sainte-Anne-de-Bellevue	470	45.40618	-73.9456	372
+sent ann sjur brive	1	Sainte-Anne-sur-Brivet	1021	47.46071	-2.00415	332
+sent ansgar	1	Saint Ansgar	3648	43.3783	-92.91881	305
+sent antuan labbei	1	Saint-Antoine-l'Abbaye	1020	45.16667	5.21667	301
+sent apolliner	1	Saint-Apollinaire	1025	47.33333	5.08333	372
+sent arnu an ivelin	1	Saint-Arnoult-en-Yvelines	1024	48.57111	1.9395	376
+sent arnu an ivlin	1	Saint-Arnoult-en-Yvelines	1024	48.57111	1.9395	376
+sent augasta	1	Saint Augusta	3649	45.47858	-94.15415	352	45.48° N 94.15° W
+	1	Saint Augusta	3649	45.4583	-94.19804	352	45.46° N 94.20° W
+sent augastin bich	1	Saint Augustine Beach	3621	29.85053	-81.26535	379
+sent augastin saus	1	Saint Augustine South	3621	29.84249	-81.31448	370
+sent augastin shors	1	Saint Augustine Shores	3621	29.8108	-81.31035	387
+sent ave	1	Saint-Avé	1022	47.6865	-2.7349	395
+sent averten	1	Saint-Avertin	1019	47.36357	0.73993	420
+sent avit de tisac	1	Port-Sainte-Foy-et-Ponchapt	1015	44.84428	0.2096	341
+sent avold	1	Saint-Avold	1018	49.10465	6.70402	426
+sent bauseli	1	Saint-Bauzille-de-Putois	1027	43.89551	3.73618	311
+sent bauseli de pedoci	1	Saint-Bauzille-de-Putois	1027	43.89551	3.73618	311
+sent bazej	1	Sainte-Bazeille	1015	44.53051	0.09388	346
+sent bernard	1	Saint Bernard	3627	39.167	-84.49855	364
+sent bon tarentesa	1	Saint-Bon-Tarentaise	1020	45.43373	6.63686	330
+sent bonavechur	1	Saint Bonaventure	3645	42.08034	-78.47502	331
+sent bonaventjur	1	Saint Bonaventure	3645	42.08034	-78.47502	331
+sent bonaventur	1	Saint Bonaventure	3645	42.08034	-78.47502	331
+sent bonifasius	1	Saint Bonifacius	3649	44.90552	-93.74746	336
+sent brie	1	Saint-Brieuc	1022	48.51513	-2.76838	472
+sent caprasi	1	Saint-Caprais-de-Bordeaux	1015	44.75056	-0.43635	344
+sent caprasi de bordeu	1	Saint-Caprais-de-Bordeaux	1015	44.75056	-0.43635	344
+sent ceyms	1	St James's	1038	51.5073	-0.13982	372
+sent charls	1	Saint Charles	3634	38.78394	-90.48123	482
+	1	St. Charles	3633	41.91419	-88.30869	452
+	1	St. Charles	3626	38.60728	-76.92478	452
+sent charlz	1	Saint Charles	3634	38.78394	-90.48123	482
+	1	Saint Charles	3626	38.60317	-76.93858	456
+	1	St. Charles	3633	41.91419	-88.30869	452
+	1	Saint Charles	3649	43.96941	-92.06433	357
+	1	Saint Charles	3644	43.29697	-84.14053	331
+sent claud	1	Saint-Claud	1015	45.89543	0.46492	305
+sent cons	1	St. John's	476	47.56494	-52.70931	504
+	1	Saint John’s	51	17.12096	-61.84329	501
+sent cosef	1	Saint Joseph	773	15.4061	-61.42374	334
+sent cristou dales	1	Saint-Christol-les-Alès	1027	44.08411	4.07691	379
+sent cristou dalest	1	Saint-Christol-les-Alès	1027	44.08411	4.07691	379
+sent david	1	Saint David	3655	31.90425	-110.21424	323
+sent de flack	1	Centre de Flacq	2237	-20.18972	57.71444	425
+sent dehvidz	1	Saint Davids	1037	51.88094	-5.26554	325
+sent deividsas	1	Saint Davids	1037	51.88094	-5.26554	325
+sent dejvids	1	Saint Davids	1037	51.88094	-5.26554	325
+sent dennis	1	Saint Dennis	3624	38.1884	-85.8458	396
+sent dzejms	1	Saint James	3634	37.99726	-91.61432	363
+sent dzhakob	1	Saint Jacob	3633	38.71394	-89.76815	304
+sent dzhehjms	1	St James's	1038	51.5073	-0.13982	372
+sent dzhejms	1	Saint James	3645	40.87899	-73.15678	413
+	1	St James's	1038	51.5073	-0.13982	372
+	1	Saint James	3649	43.98246	-94.62692	366
+	1	Saint James	3634	37.99726	-91.61432	363
+	1	Saint James	3636	33.92934	-78.11638	350
+	1	Saint James	3626	39.5626	-77.75805	347
+sent dzhejms siti	1	Saint James City	3621	26.49758	-82.07843	358
+sent dzho	1	Saint Jo	3618	33.69483	-97.52252	302
+sent dzhokhnsbari	1	Saint Johnsbury	3654	44.41922	-72.01509	379
+sent dzhokhnsvill	1	Saint Johnsville	3645	42.99813	-74.68292	324
+sent dzhon	1	Saint John	477	45.27076	-66.05616	486
+	1	Saint John	3622	41.45004	-87.47004	417
+	1	Saint John	3634	38.71484	-90.34627	382
+	1	Saint John	3623	38.00224	-98.76009	312
+sent dzhons	1	St. John's	476	47.56494	-52.70931	504
+	1	Saint John’s	51	17.12096	-61.84329	501
+	1	Saint Johns	3644	43.00114	-84.55915	390
+	1	Saint Johns	3634	38.71338	-90.34317	389
+	1	Saint Johns	3655	34.50587	-109.36093	354
+sent dzhonsberi	1	St Johnsbury	3654	44.42526	-72.01512	388
+sent dzhordzh	1	Saint George	3658	37.10415	-113.58412	486
+	1	Saint George	3621	28.05641	-82.72788	343
+	1	Saint George	331	32.38167	-64.67806	328
+	1	Saint George	3634	38.53672	-90.31484	313
+sent dzhorzhes	1	Saint George's	1044	12.05288	-61.75226	418
+sent dzhosefs	1	Saint Josephs	3626	39.28535	-76.67516	291
+sent dzhozef	1	Saint Joseph	3634	39.76861	-94.84663	489
+	1	Saint-Joseph	2732	-21.3777	55.61691	459
+	1	Saint Joseph	3644	42.10976	-86.48002	392
+	1	Saint Joseph	3649	45.56496	-94.31833	382
+	1	Saint Joseph	3633	40.1117	-88.0417	360
+	1	Saint Joseph	773	15.4061	-61.42374	334
+	1	Saint Joseph	3625	31.91849	-91.23345	307
+sent dzhulians	1	San Ġiljan	2183	35.91839	14.48977	414
+sent dzon	1	Saint John	477	45.27076	-66.05616	486
+sent dzons	1	St. John's	476	47.56494	-52.70931	504
+sent dzonsas	1	St. John's	476	47.56494	-52.70931	504
+	1	Saint John’s	51	17.12096	-61.84329	501
+sent dzordzas	1	Saint George's	1044	12.05288	-61.75226	418
+	1	Saint George	331	32.38167	-64.67806	328
+sent dzozef	1	Saint Joseph	3634	39.76861	-94.84663	489
+sent dе flack	1	Centre de Flacq	2237	-20.18972	57.71444	425
+sent egjulen	1	Saint-Aigulin	1015	45.15735	-0.00863	333
+sent egrev	1	Saint-Égrève	1020	45.23313	5.68154	420
+sent ehcen	1	Saint-Étienne	1020	45.43389	4.39	525
+sent ehgjulen	1	Saint-Aigulin	1015	45.15735	-0.00863	333
+sent ehgrev	1	Saint-Égrève	1020	45.23313	5.68154	420
+sent ehlbans	1	St Albans	1038	51.75	-0.33333	493
+sent ehmilon	1	Saint-Émilion	1015	44.89258	-0.15609	342
+sent ehndrjus	1	Saint Andrews	3628	34.043	-81.101	433
+sent ehnn	1	Saint Ann	3634	38.72727	-90.38317	411
+sent ehntoni	1	Saint Anthony	3649	45.02052	-93.218	392
+	1	Saint Anthony	3661	43.9663	-111.68218	355
+sent ehrm utr eh ramekur	1	Saint-Erme-Outre-et-Ramecourt	1016	49.51464	3.8406	328
+sent ehstash	1	Saint-Eustache	470	45.565	-73.90554	462
+sent ehten	1	Saint-Étienne	1020	45.43389	4.39	525
+sent ehten de baigorri	1	Saint-Étienne-de-Baïgorry	1015	43.17547	-1.34679	322
+sent ehten de tine	1	Saint-Étienne-de-Tinée	1026	44.25643	6.92499	312
+sent ehten dju gres	1	Saint-Étienne-du-Grès	1026	43.78045	4.72534	335
+sent ehten dju ruvreh	1	Saint-Étienne-du-Rouvray	1023	49.37794	1.10467	446
+sent ehtenn o mon	1	Saint-Étienne-au-Mont	1016	50.67794	1.63084	371
+sent elmo	1	Saint Elmo	3633	39.02727	-88.84811	316
+sent emiljon	1	Saint-Émilion	1015	44.89258	-0.15609	342
+sent epen	1	Saint-Épain	1019	47.14482	0.53668	317
+sent erblen	1	Saint-Herblain	1021	47.21154	-1.651	467
+sent erm utr e ramkur	1	Saint-Erme-Outre-et-Ramecourt	1016	49.51464	3.8406	328
+sent estash	1	Saint-Eustache	470	45.565	-73.90554	462
+sent estev	1	Saint-Estève	1027	42.7131	2.84152	402
+sent esteve de baigorri	1	Saint-Étienne-de-Baïgorry	1015	43.17547	-1.34679	322
+sent eten	1	Saint-Étienne	1020	45.43389	4.39	525
+sent etenn de baigorri	1	Saint-Étienne-de-Baïgorry	1015	43.17547	-1.34679	322
+sent etenn de mer mort	1	Saint-Étienne-de-Mer-Morte	1021	46.92886	-1.74272	304
+sent etenn de monljuk	1	Saint-Étienne-de-Montluc	1021	47.27622	-1.78013	383
+sent etenn de tine	1	Saint-Étienne-de-Tinée	1026	44.25643	6.92499	312
+sent etenn dju gre	1	Saint-Étienne-du-Grès	1026	43.78045	4.72534	335
+sent etenn dju ruvre	1	Saint-Étienne-du-Rouvray	1023	49.37794	1.10467	446
+sent etenn le remirmon	1	Saint-Étienne-lès-Remiremont	1018	48.02287	6.60868	362
+sent etenn o mon	1	Saint-Étienne-au-Mont	1016	50.67794	1.63084	371
+sent etien	1	Saint-Étienne	1020	45.43389	4.39	525
+sent etjen	1	Saint-Étienne	1020	45.43389	4.39	525
+sent etjen di ruvre	1	Saint-Étienne-du-Rouvray	1023	49.37794	1.10467	446
+sent etjenas	1	Saint-Étienne	1020	45.43389	4.39	525
+sent etyen	1	Saint-Étienne	1020	45.43389	4.39	525
+sent evarzek	1	Saint-Évarzec	1022	47.93725	-4.0208	349
+sent florin	1	Sainte-Florine	1020	45.40519	3.31732	352
+sent foa le lion	1	Sainte-Foy-lès-Lyon	1020	45.73375	4.80259	434
+sent fortjunad	1	Sainte-Fortunade	1015	45.20691	1.77117	326
+sent fransisvill	1	Saint Francisville	3625	30.7799	-91.3765	325
+sent frehnsis	1	Saint Francis	3647	42.96752	-87.87758	397
+	1	Saint Francis	3649	45.38691	-93.3594	386
+	1	Saint Francis	3623	39.77222	-101.7999	313
+sent fua	1	Sainte-Foy	470	46.78139	-71.29217	475
+sent fua la grand	1	Sainte-Foy-la-Grande	1015	44.84073	0.2172	351
+sent fua le lion	1	Sainte-Foy-lès-Lyon	1020	45.73375	4.80259	434
+sent gabriel	1	Saint Gabriel	3625	30.2577	-91.09927	383
+sent gaudenc	1	Saint-Gaudens	1027	43.10813	0.72318	409
+sent gelina	1	Saint Helena	3656	38.50519	-122.47026	377
+sent genieis de comolac	1	Saint-Geniès-de-Comolas	1027	44.06471	4.72207	327
+sent gobjurzh sent kolomb	1	Sainte-Gauburge-Sainte-Colombe	1023	48.71722	0.43126	310
+sent helina	1	Saint Helena	3656	38.50519	-122.47026	377
+sent i	1	Saint-Ay	1019	47.8589	1.75137	348
+sent iasent	1	Saint-Hyacinthe	470	45.63076	-72.95699	470
+sent ignak	1	Saint Ignace	3644	45.86614	-84.72751	339
+sent ijasent	1	Saint-Hyacinthe	470	45.63076	-72.95699	470
+sent iler de vilfransh	1	Saint-Hilaire-de-Villefranche	1015	45.85053	-0.52966	306
+sent iler dju arkueh	1	Saint-Hilaire-du-Harcouët	1023	48.577	-1.09004	369
+sent ime	1	Saint-Imier	540	47.15284	6.99692	372
+sent ipolit	1	Saint-Hippolyte-du-Fort	1027	43.96562	3.85597	357
+sent ire la persh	1	Saint-Yrieix-la-Perche	1015	45.5145	1.20329	390
+sent ire sjur sharant	1	Saint-Yrieix-sur-Charente	1015	45.67521	0.12706	384
+sent ireks sjur sharant	1	Saint-Yrieix-sur-Charente	1015	45.67521	0.12706	384
+sent irieg de glandon	1	Saint-Yrieix-la-Perche	1015	45.5145	1.20329	390
+sent iries	1	Saint-Yrieix-la-Perche	1015	45.5145	1.20329	390
+sent ivi	1	Saint-Yvi	1022	47.96751	-3.93465	344
+sent jacme dambes	1	Ambès	1015	45.01127	-0.53219	349
+sent jan de gardonenca	1	Saint-Jean-du-Gard	1027	44.10505	3.88584	347
+sent janz	1	Starše	3006	46.46583	15.76722	291
+sent jernej	1	Šentjernej	3027	45.84207	15.33412	316
+sent jian de moriena	1	Saint-Jean-de-Maurienne	1020	45.27534	6.35293	398
+sent joan de lus	1	Saint-Jean-de-Luz	1015	43.38871	-1.66267	416
+sent joan pe de port	1	Saint-Jean-Pied-de-Port	1015	43.16473	-1.23729	326
+sent jons	1	St. John's	476	47.56494	-52.70931	504
+sent jor	1	Saint-Yorre	1020	46.06598	3.4643	346
+sent julhan de serras	1	Serres-Castet	1015	43.38647	-0.35497	352
+sent julian de born	1	Saint-Julien-en-Born	1015	44.06287	-1.22579	316
+sent julian dempara e livinhac lo baish	1	Capdenac-Gare	1027	44.57567	2.08079	304
+sent junian	1	Saint-Junien	1015	45.88746	0.90158	406
+sent junian de chalhac	1	Saint-Junien	1015	45.88746	0.90158	406
+sent jurij	1	Šentjur	3026	46.21722	15.3975	369
+sent jurveva	1	Sainte-Geneviève-sur-Argence	1027	44.80311	2.7581	301
+sent just	1	Saint-Just-le-Martel	1015	45.86252	1.38658	331
+sent juz	1	Saint-Uze	1020	45.18409	4.86	323
+sent juzjuzh	1	Saint-Usuge	1025	46.679	5.25089	303
+sent katarins	1	St. Catharines	469	43.17126	-79.24267	514
+sent kataryns	1	St. Catharines	469	43.17126	-79.24267	514
+sent katerinsas	1	St. Catharines	469	43.17126	-79.24267	514
+sent katrin	1	Sainte-Catherine	470	45.40008	-73.58248	422	Montérégie
+sent keterins	1	St. Catharines	469	43.17126	-79.24267	514
+sent ketrins	1	St. Catharines	469	43.17126	-79.24267	514
+sent khedvig	1	Saint Hedwig	3618	29.4144	-98.20001	332
+sent khelen	1	Saint Helen	3644	44.36363	-84.41029	343
+sent khelena	1	Saint Helena	3656	38.50519	-122.47026	377
+sent khelens	1	St Helens	1038	53.45	-2.73333	526
+	1	Saint Helens	3665	45.864	-122.80649	411
+	1	St Helens	157	-41.32028	148.23889	331
+sent kheler	1	Saint Helier	1477	49.18804	-2.10491	475
+sent khelina	1	Saint Helena	3656	38.50519	-122.47026	377
+sent khenri	1	Saint Henry	3627	40.41755	-84.63968	339
+sent klairsvill	1	Saint Clairsville	3627	40.08063	-80.90009	372
+sent klaud	1	Saint Cloud	3649	45.5608	-94.16249	482
+	1	Saint Cloud	3621	28.2489	-81.28118	455
+sent klehr	1	Saint Clair	3644	42.82087	-82.48602	374
+	1	Saint Clair	3634	38.34533	-90.98097	368
+	1	Saint Clair	3639	40.72065	-76.19105	348
+sent klehr shors	1	Saint Clair Shores	3644	42.49698	-82.88881	478
+sent kler	1	Saint Clair	3634	38.34533	-90.98097	368
+sent kolomb an brjuiua	1	Sainte-Colombe-en-Bruilhois	1015	44.17806	0.51527	315
+sent kroiks fols	1	Saint Croix Falls	3647	45.40996	-92.63965	333
+sent kroj	1	Saint Croix	3735	17.72751	-64.74698	470
+sent krua en plen	1	Sainte-Croix-en-Plaine	1018	48.00876	7.38556	338
+sent krua o min	1	Sainte-Croix-aux-Mines	1018	48.26249	7.22739	333
+sent lari e sola	1	Saint-Lary-Soulan	1027	42.81713	0.32238	303
+sent laurenc deis aubres	1	Saint-Laurent-des-Arbres	1027	44.05469	4.69976	328
+sent lavrens	1	Saint Lawrence	3639	40.32704	-75.87187	326
+sent lenart	1	Lenart v Slovenskih Goricah	3102	46.57676	15.83172	352
+sent leo	1	Saint Leo	3621	28.33723	-82.25842	313
+sent lis	1	Saint-Lys	1027	43.51436	1.17745	379
+sent liser	1	Saint-Lizier	1027	43.00185	1.13739	323
+sent liunard	1	Saint-Léonard-de-Noblat	1015	45.8371	1.49025	367
+sent livrad sjur lot	1	Sainte-Livrade-sur-Lot	1015	44.39824	0.58931	381
+sent lizen	1	Sainte-Lizaigne	1019	47.00695	2.02266	307
+sent ljus sjur luar	1	Sainte-Luce-sur-Loire	1021	47.25508	-1.48269	412
+sent lobes	1	Saint-Loubès	1015	44.91716	-0.42859	389
+sent lois de mont ferrand	1	Saint-Louis-de-Montferrand	1015	44.95261	-0.53459	331
+sent lois de montferrand	1	Saint-Louis-de-Montferrand	1015	44.95261	-0.53459	331
+sent loisos	1	St. Louis	3634	38.62727	-90.19789	545
+sent luis	1	St. Louis	3634	38.62727	-90.19789	545
+	1	Saint Louis	3644	43.40836	-84.60667	387
+	1	San Luis	3659	37.20085	-105.4239	280
+sent luis park	1	Saint Louis Park	3649	44.9483	-93.34801	466
+sent luisas	1	St. Louis	3634	38.62727	-90.19789	545
+sent majkl	1	Saint Michael	3649	45.20996	-93.66496	422
+sent maksim	1	Sainte-Maxime	1026	43.30907	6.63849	413
+sent mari	1	Sainte-Marie	2732	-20.89686	55.55056	454
+	1	Sainte-Marie	2145	14.78352	-60.99227	431
+sent mari de la mer	1	Saintes-Maries-de-la-Mer	1026	43.45214	4.42913	337
+sent mari de re	1	Sainte-Marie-de-Ré	1015	46.15023	-1.31084	345
+sent mari kerk	1	Sainte-Marie-Kerque	1016	50.89917	2.13664	316
+sent mari o min	1	Sainte-Marie-aux-Mines	1018	48.24649	7.18385	379
+sent mari o shen	1	Sainte-Marie-aux-Chênes	1018	49.19262	6.0015	354
+sent maries	1	Saint Maries	3661	47.31435	-116.56267	338
+sent maris	1	St. Marys	469	43.25009	-81.13304	387
+sent martin	1	Saint Martin	3635	30.43798	-88.86809	389
+sent martin de hins	1	Saint-Martin-de-Hinx	1015	43.58171	-1.2709	305
+sent martin de senhans	1	Saint-Martin-de-Seignanx	1015	43.54306	-1.38718	364
+sent martins	1	Saint Martins	3634	38.5942	-92.33713	306
+sent martinvill	1	Saint Martinville	3625	30.1252	-91.83345	379
+sent medard de jalas	1	Saint-Médard-en-Jalles	1015	44.8955	-0.71779	447
+sent mehris	1	St. Marys	3632	30.73051	-81.54649	425
+	1	Saint Marys	3639	41.42784	-78.56086	412
+	1	Saint Marys	3627	40.54227	-84.3894	392
+	1	Saint Marys	3623	39.19416	-96.0711	342	Pottawatomie County
+	1	Saint Marys	3623	37.70668	-97.64005	336	Sedgwick County
+	1	Saint Marys	3640	39.39174	-81.20511	327
+sent mehtjus	1	Saint Matthews	3624	38.25285	-85.65579	424
+	1	Saint Matthews	3628	33.66488	-80.77787	331
+sent menu	1	Sainte-Menehould	1018	49.09008	4.89733	372
+sent mer egliz	1	Sainte-Mère-Église	1023	49.41	-1.31726	321
+sent mer ehgliz	1	Sainte-Mère-Église	1023	49.41	-1.31726	321
+sent meris	1	Saint Marys	3627	40.54227	-84.3894	392
+	1	Saint Marys	3623	39.19416	-96.0711	342	Pottawatomie County
+sent meriz	1	St. Marys	3632	30.73051	-81.54649	425
+	1	Saint Marys	3627	40.54227	-84.3894	392
+	1	Saint Marys	3623	39.19416	-96.0711	342	Pottawatomie County
+sent michaels	1	Saint Michaels	3655	35.64474	-109.09565	316
+	1	Saint Michaels	3626	38.78512	-76.22439	302
+sent micolau	1	Saint-Nicolas-de-la-Grave	1027	44.06412	1.02252	333
+sent micolau de la grava	1	Saint-Nicolas-de-la-Grave	1027	44.06412	1.02252	333
+sent mihai	1	Lokve	2776	45.15198	21.03073	355
+sent milion	1	Saint-Émilion	1015	44.89258	-0.15609	342
+sent moris	1	Saint-Maurice	547	46.21826	7.0032	357
+sent nteivints	1	Saint Davids	1037	51.88094	-5.26554	325
+sent oben	1	Saint Aubin	2236	-20.496	57.55	322
+sent oben an bre	1	Saint-Aubin-en-Bray	1016	49.42051	1.87782	306
+sent oben de shato	1	Saint-Aubin-des-Châteaux	1021	47.72024	-1.48654	315
+sent oben dju korme	1	Saint-Aubin-du-Cormier	1022	48.25967	-1.39983	352
+sent od	1	Sainte-Ode	256	50.01723	5.51926	337
+sent ogastin	1	Saint Augustine	3621	29.89469	-81.31452	411
+sent ogisten de demor	1	Saint-Augustin-de-Desmaures	470	46.74064	-71.45131	424
+sent olbans	1	St Albans	1038	51.75	-0.33333	493
+sent ole	1	Saint-Aulaye	1015	45.20292	0.13509	318
+sent olej	1	Saint-Aulaye	1015	45.20292	0.13509	318
+sent omer an shosse	1	Saint-Omer-en-Chaussée	1016	49.53142	2.00335	310
+sent ones	1	Saint-Aunès	1027	43.64083	3.96583	350
+sent oran de gamevil	1	Saint-Orens-de-Gameville	1027	43.55182	1.53413	410
+sent orenc	1	Saint-Orens-de-Gameville	1027	43.55182	1.53413	410
+sent orens de gamvil	1	Saint-Orens-de-Gameville	1027	43.55182	1.53413	410
+sent ostell	1	St Austell	1038	50.3425	-4.77442	439
+sent paals	1	Saint Pauls	3636	34.80655	-78.97114	331
+sent pardol de la ribiera	1	Saint-Pardoux-la-Rivière	1015	45.4944	0.74588	306
+sent pardol la ribiera	1	Saint-Pardoux-la-Rivière	1015	45.4944	0.74588	306
+sent paris	1	Saint Paris	3627	40.12839	-83.95966	332
+sent pau dacs	1	Saint-Paul-lès-Dax	1015	43.72566	-1.05283	407
+sent pau de dacs	1	Saint-Paul-lès-Dax	1015	43.72566	-1.05283	407
+sent paulet de caisson	1	Saint-Paulet-de-Caisson	1027	44.26276	4.59748	324
+sent pazann	1	Sainte-Pazanne	1021	47.10355	-1.81045	357
+sent per	1	Saint-Pierre	2732	-21.3393	55.47811	492
+sent per de nivela	1	Saint-Pée-sur-Nivelle	1015	43.35645	-1.55058	367
+sent pet bich	1	Saint Pete Beach	3621	27.72531	-82.74121	397
+sent peter	1	Saint Peter	3649	44.32358	-93.95801	405
+	1	Šempeter pri Gorici	2976	45.92927	13.64125	357
+	1	Pivka	3065	45.68292	14.19588	332
+	1	Saint Peter	3647	43.83638	-88.34149	318
+	1	Bistrica ob Sotli	3158	46.05755	15.66326	239
+sent peter na krasu	1	Pivka	3065	45.68292	14.19588	332
+sent pit bich	1	Saint Pete Beach	3621	27.72531	-82.74121	397
+sent pitehr port	1	Saint Peter Port	1066	49.45981	-2.53527	452
+sent piter port	1	Saint Peter Port	1066	49.45981	-2.53527	452
+sent piter portas	1	Saint Peter Port	1066	49.45981	-2.53527	452
+sent pitersberg	1	St. Petersburg	3621	27.77086	-82.67927	541
+sent pol	1	Saint Paul	3649	44.94441	-93.09327	548
+	1	Saint Paul	3651	41.21473	-98.45812	336
+	1	Saint Paul	3634	38.86144	-90.74179	326
+	1	Saint Paul	3618	33.04123	-96.55027	303
+	1	Saint Paul	3622	39.4281	-85.62831	302
+sent pol audandygy	1	St. Paul Parish	50	17.0234	-61.76928	391
+sent pol park	1	Saint Paul Park	3649	44.84219	-92.99132	372
+sent pol prikhoda	1	St. Paul Parish	50	17.0234	-61.76928	391
+sent pol synchasy	1	St. Paul Parish	50	17.0234	-61.76928	391
+sent polas	1	Saint Paul	3649	44.94441	-93.09327	548
+sent pols	1	Saint Paul	3649	44.94441	-93.09327	548
+	1	Saint Paul’s	1645	17.40605	-62.83562	339
+sent proget e sent constanc	1	Saint-Projet	1015	45.73794	0.36083	302
+sent regis park	1	Saint Regis Park	3624	38.22674	-85.61663	317
+sent robert	1	Saint Robert	3634	37.8281	-92.17767	364
+sent ros	1	Saint Rose	3625	29.94687	-90.32313	391
+sent roz	1	Sainte-Rose	1113	16.33264	-61.6969	431
+sent savin	1	Sainte-Savine	1018	48.29637	4.04642	405
+sent sesil le vin	1	Sainte-Cécile-les-Vignes	1026	44.24542	4.88613	336
+sent seuve	1	Saint-Selve	1015	44.67087	-0.48077	325
+sent sever	1	Saint-Sever	1015	43.75726	-0.57181	369
+sent sigolen	1	Sainte-Sigolène	1020	45.24329	4.23343	376
+sent simon mills	1	Saint Simon Mills	3632	31.17079	-81.40732	414
+sent simons islehnd	1	Saint Simons Island	3632	31.15051	-81.36954	411
+sent stefen	1	Saint Stephen	3628	33.40433	-79.92174	323
+sent stefens	1	Saint Stephens	3636	35.76458	-81.27314	394
+sent sulpici de faleirens	1	Saint-Sulpice-de-Faleyrens	1015	44.87454	-0.19045	326
+sent sulpici e camairac	1	Saint-Sulpice	1015	44.91272	-0.39576	363
+sent tjul	1	Sainte-Tulle	1026	43.78619	5.76513	353
+sent tomas	1	St. Thomas	469	42.77361	-81.18038	459
+sent truden	1	Sint-Truiden	255	50.81679	5.18647	458
+sent trueden	1	Sint-Truiden	255	50.81679	5.18647	458
+sent tzons	1	Saint John’s	51	17.12096	-61.84329	501
+sent tzortzes	1	Saint George's	1044	12.05288	-61.75226	418
+sent uan lomon	1	Saint-Ouen-l'Aumône	1024	49.04353	2.12134	436
+sent vincenc de tirossa	1	Saint-Vincent-de-Tyrosse	1015	43.66071	-1.30428	377
+sent zhamm sjur sart	1	Sainte-Jamme-sur-Sarthe	1021	48.14213	0.1672	324
+sent zhemm sjur luar	1	Sainte-Gemmes-sur-Loire	1021	47.4229	-0.55684	362
+sent zhenevev de bua	1	Sainte-Geneviève-des-Bois	1024	48.64682	2.31965	453
+	1	Sainte-Geneviève-des-Bois	1019	47.81777	2.81652	304
+sent zhenevev sjur arzhans	1	Sainte-Geneviève-sur-Argence	1027	44.80311	2.7581	301
+sent zhili	1	Sainte-Julie	470	45.58338	-73.33246	446
+senta	0	Senta	2776	45.9275	20.07722	431
+senta baselha	1	Sainte-Bazeille	1015	44.53051	0.09388	346
+senta coloma de brulhes	1	Sainte-Colombe-en-Bruilhois	1015	44.17806	0.51527	315
+senta colomba de la pluma	1	Sainte-Colombe-en-Bruilhois	1015	44.17806	0.51527	315
+senta eulalia	1	Saint-Aulaye	1015	45.20292	0.13509	318
+senta eulalia de pueimangor	1	Saint-Aulaye	1015	45.20292	0.13509	318
+senta fe la granda	1	Sainte-Foy-la-Grande	1015	44.84073	0.2172	351
+senta fortunada	1	Sainte-Fortunade	1015	45.20691	1.77117	326
+senta gabela	1	Cintegabelle	1027	43.31386	1.53146	340
+senta liurada	1	Sainte-Livrade-sur-Lot	1015	44.39824	0.58931	381
+senta peironelha de la reula	1	Gironde-sur-Dropt	1015	44.58333	-0.08333	305
+senta vaselha	1	Sainte-Bazeille	1015	44.53051	0.09388	346
+sental	1	Centallo	1467	44.50153	7.58783	360
+sentalbana	1	St Albans	1038	51.75	-0.33333	493
+sentandraz v labotski dolini	1	Sankt Andrä	147	46.76829	14.81991	313
+sentandreja	1	Szentendre	1276	47.66943	19.07561	437
+sentani	0	Sentani	1301	-2.5691	140.5127	465
+sentari	1	Century	3621	30.97324	-87.26386	325
+sentari siti	1	Century City	3656	34.05557	-118.41786	344
+sentdeividsa	1	Saint Davids	1037	51.88094	-5.26554	325
+sentegabel	1	Cintegabelle	1027	43.31386	1.53146	340
+sentendre	1	Szentendre	1276	47.66943	19.07561	437
+sentenera de andalus	1	Centenera de Andaluz	959	41.50679	-2.71813	152
+sentenial	1	Centennial	3659	39.57916	-104.87692	504
+sentenijal	1	Centennial	3659	39.57916	-104.87692	504
+sentenijal park	1	Centennial Park	3655	36.95381	-112.98132	311
+sentennial	1	Centennial	3659	39.57916	-104.87692	504
+sentennial park	1	Centennial Park	3655	36.95381	-112.98132	311
+sentenniel park	1	Centennial Park	3655	36.95381	-112.98132	311
+senter	1	Center	3618	31.79545	-94.17909	372	Shelby County
+	1	Centre	3617	34.15204	-85.67885	355
+	1	Center	3659	37.75306	-106.10864	335
+	1	Senneterre	470	48.39302	-77.23951	335
+senter gill	1	Center Hill	3621	28.64999	-81.99258	308
+senter harbour	1	Center Harbor	3652	43.7098	-71.46035	303
+senter kharbor	1	Center Harbor	3652	43.7098	-71.46035	303
+senter khil	1	Center Hill	3621	28.64999	-81.99258	308
+senter lajn	1	Center Line	3644	42.48504	-83.0277	392
+senter moriches	1	Center Moriches	3645	40.80038	-72.78982	388
+senter pojnt	1	Center Point	3617	33.64566	-86.6836	422
+	1	Center Point	3648	42.19083	-91.78518	340
+senterada	0	Senterada	964	42.32549	0.93641	100
+senterburg	1	Centerburg	3627	40.30451	-82.69628	331
+senterfild	1	Centerfield	3658	39.12524	-111.81909	315	Sanpete County
+	1	Centerfield	3658	40.69134	-111.89799	304	Salt Lake County
+senteri	1	Lubao	488	-5.38771	25.74885	458
+senterich	1	Centereach	3645	40.85843	-73.09955	450
+senternaj	1	Šentjernej	3027	45.84207	15.33412	316
+senternej	1	Šentjernej	3027	45.84207	15.33412	316
+senterport	1	Centerport	3645	43.0409	-76.59272	374	Cayuga County
+	1	Centerport	3645	40.88538	-73.37623	374	Suffolk County
+sentertaun	1	Centretown	469	45.41534	-75.69639	411
+senterton	1	Centerton	3630	36.3598	-94.28521	408
+sentervil	1	Centreville	3619	38.84039	-77.42888	485
+	1	Centerville	3627	39.62839	-84.15938	438
+	1	Centerville	3658	40.918	-111.87216	423
+	1	Centerville	3648	40.73418	-92.87409	373	Appanoose County
+	1	Centreville	3633	38.58338	-90.12511	370
+	1	Centreville	3626	39.04178	-76.06633	367
+	1	Centerville	3649	45.16302	-93.05578	360
+	1	Centreville	3617	32.9462	-87.11669	343
+	1	Centerville	3622	39.81782	-84.99635	341
+	1	Centreville	3635	31.08962	-91.06844	320
+sentervill	1	Centerville	3627	39.62839	-84.15938	438
+	1	Centerville	3658	40.918	-111.87216	423
+	1	Centerville	3642	41.64872	-70.34808	396
+	1	Centerville	3632	32.63014	-83.68963	388
+	1	Centerville	3628	34.53205	-82.70402	382	Anderson County
+	1	Centerville	3648	42.09276	-93.93551	376	Boone County
+	1	Centerville	3648	40.73418	-92.87409	373	Appanoose County
+	1	Centerville	3628	32.99573	-80.17037	372	Dorchester County
+	1	Centerville	3649	45.16302	-93.05578	360
+	1	Centerville	3629	35.77896	-87.46696	356
+	1	Centerville	3639	40.04535	-79.97561	351
+	1	Centreville	3617	32.9462	-87.11669	343
+	1	Centerville	3618	31.25796	-95.97829	296
+	1	Centerville	3634	37.43505	-90.95846	230
+sentery	1	Lubao	488	-5.38771	25.74885	458
+sentetjena	1	Saint-Étienne	1020	45.43389	4.39	525
+sentgabel	1	Cintegabelle	1027	43.31386	1.53146	340
+senthamangalam	1	Sendamangalam	1363	11.28111	78.23416	430
+sentharapatti	1	Sendārappatti	1363	11.43729	78.52146	416
+sentheim	0	Sentheim	1018	47.7556	7.05305	316
+senti	1	Shendi	2923	16.6915	33.4341	480
+sentiacum	1	Sinzig	749	50.54384	7.24639	425
+sentianivka	1	Sentyanivka	3597	48.67043	38.75406	350
+sentianiwka	1	Sentyanivka	3597	48.67043	38.75406	350
+sentij	1	Santee	3656	32.83838	-116.97392	476
+sentil v sl goricakh	1	Šentilj v Slov. Goricah	3028	46.68167	15.64806	393
+sentilj	1	Šentilj v Slov. Goricah	3028	46.68167	15.64806	393
+sentilj v slov goricah	0	Šentilj v Slov. Goricah	3028	46.68167	15.64806	393
+sentinel hill	0	Sentinel Hill	467	49.33732	-123.14597	273
+sentinela do sul	0	Sentinela do Sul	380	-30.6124	-51.58123	373
+sentinelle	2	La Sentinelle	1016	50.35115	3.48425	351
+sentinelle de lagly	1	Saint-Laurent-de-la-Salanque	1027	42.77399	2.99041	392
+sentiry	1	Lubao	488	-5.38771	25.74885	458
+sentispac	0	Sentispac	2295	21.8053	-105.34574	342
+sentispak	1	Sentispac	2295	21.8053	-105.34574	342
+sentjanivka	1	Sentyanivka	3597	48.67043	38.75406	350
+sentjaniwka	1	Sentyanivka	3597	48.67043	38.75406	350
+sentjanovka	1	Sentyanivka	3597	48.67043	38.75406	350
+sentjernej	0	Šentjernej	3027	45.84207	15.33412	316
+sentjur	0	Šentjur	3026	46.21722	15.3975	369
+sentjur pri celju	1	Šentjur	3026	46.21722	15.3975	369
+sentlalpan	1	San Francisco Zentlalpan	2269	19.14908	-98.78614	326
+sentljorinckata	1	Szentlőrinckáta	1276	47.51947	19.75286	328
+sentluisa	1	St. Louis	3634	38.62727	-90.19789	545
+sentmartonkata	1	Szentmártonkáta	1276	47.45419	19.70143	369
+sentmenat	0	Sentmenat	964	41.60862	2.13532	388
+sento andoruzu	1	Saint Andrews	1039	56.33871	-2.79902	427
+sento josefu	1	Saint Joseph	773	15.4061	-61.42374	334
+sento kuroi	1	Saint Croix	3735	17.72751	-64.74698	470
+sento poru jiao qu	1	St. Paul Parish	50	17.0234	-61.76928	391
+sento se	0	Sento Sé	369	-9.74583	-41.88528	458
+sentoana vu surofu gorichafu	1	Sv. Ana v Slov. Goricah	3004	46.64917	15.84417	222
+sentoru zupa	1	Centar Župa	2090	41.47849	20.55945	466
+sentoruperuto na dorensukemu	1	Šentrupert na Dolenjskem	3025	45.97801	15.093	253
+sentosa	0	Sentosa	2953	1.24969	103.83119	299
+sentovo	1	Rodnykivka	3600	48.74982	32.08302	325
+sentpiterporta	1	Saint Peter Port	1066	49.45981	-2.53527	452
+sentpola	1	Saint Paul	3649	44.94441	-93.09327	548
+sentr	1	Centre	3617	34.15204	-85.67885	355
+sentr de flacq	1	Centre de Flacq	2237	-20.18972	57.71444	425
+sentr kholl	1	Centre Hall	3639	40.84756	-77.68611	310
+sentr pojnt	1	Center Point	3617	33.64566	-86.6836	422
+sentral	1	Central	3628	34.72427	-82.78125	371
+	1	Central	3629	36.32622	-82.28958	336	Carter County
+sentral ajslip	1	Central Islip	3645	40.79065	-73.20178	454
+sentral folls	1	Central Falls	3653	41.89066	-71.39228	429
+sentral fols	1	Central Falls	3653	41.89066	-71.39228	429
+sentral gajts midlend siti	1	Central Heights-Midland City	3655	33.40372	-110.81541	341
+sentral garazh	1	Central Garage	3619	37.74403	-77.13164	312
+sentral gardens	1	Central Gardens	3618	29.99549	-94.01406	364
+sentral geradzh	1	Central Garage	3619	37.74403	-77.13164	312
+sentral khajts midland siti	1	Central Heights-Midland City	3655	33.40372	-110.81541	341
+sentral koast	1	Central Coast	155	-33.42979	151.37144	554
+sentral pojnt	1	Central Point	3665	42.37596	-122.91643	426
+sentral siti	1	Central City	3624	37.29393	-87.12333	377
+	1	Central City	3651	41.11585	-98.00172	346
+	1	Central City	3648	42.20388	-91.52406	311
+	1	Central City	3659	39.80193	-105.51416	287
+sentral vali	1	Central Valley	3645	41.33176	-74.12098	326
+sentralija	1	Centralia	3663	46.71621	-122.9543	422
+	1	Centralia	3633	38.52505	-89.1334	410
+sentre	1	Cintré	1022	48.10569	-1.87153	321
+sentrehjlija	1	Centralia	3633	38.52505	-89.1334	410
+sentrejlija	1	Centralia	3663	46.71621	-122.9543	422
+	1	Centralia	3633	38.52505	-89.1334	410
+	1	Centralia	3634	39.21032	-92.13795	362
+sentrevill	1	Centreville	3626	39.04178	-76.06633	367
+	1	Centreville	3635	31.08962	-91.06844	320
+	1	Centreville	3644	41.92338	-85.52832	315
+sentri sjur sen	1	Saintry-sur-Seine	1024	48.5964	2.49515	373
+sentro	1	Madrid Centro	963	40.41831	-3.70275	488
+sentro de arriba	1	Centro de Arriba	2298	21.73166	-102.49909	303
+sentro de readaptason sosial	1	Centro de Readaptación Social	2288	20.55444	-103.19361	412
+	1	Centro de Readaptación Social	2271	19.625	-97.22028	339	Perote
+	1	Centro de Readaptación Social	2271	18.13667	-94.51861	323	Coatzacoalcos
+	1	Centro de Readaptación Social	2271	18.83806	-96.93944	302	Amatlán de los Reyes
+sentro de readaptason sosial nuehvo	1	Centro de Readaptación Social Nuevo	2287	31.18444	-110.96778	334
+sentro familiar la soledad	1	Centro Familiar la Soledad	2286	21.135	-101.74972	451
+sentruper na dolenskom	1	Šentrupert na Dolenjskem	3025	45.97801	15.093	253
+sentrupert	1	Šentrupert na Dolenjskem	3025	45.97801	15.093	253
+sentrupert na dolenjskem	0	Šentrupert na Dolenjskem	3025	45.97801	15.093	253
+sentrvill	1	Centreville	3626	39.04178	-76.06633	367
+	1	Centreville	3617	32.9462	-87.11669	343
+	1	Centreville	3635	31.08962	-91.06844	320
+sentti	1	Espoon Keskus	989	60.20475	24.65233	302
+sentul	0	Sentul	2312	3.18333	101.68333	500
+sentur	1	Center	3659	37.75306	-106.10864	335
+senturfijld	1	Centerfield	3658	39.12524	-111.81909	315	Sanpete County
+senturvil	1	Centerville	3658	40.918	-111.87216	423
+sentvid	1	Šentvid pri Stični	3024	45.95004	14.84344	301
+sentvid ob glini	1	Sankt Veit an der Glan	147	46.76806	14.36028	402
+sentvid pri sticni	0	Šentvid pri Stični	3024	45.95004	14.84344	301
+sentyanivka	0	Sentyanivka	3597	48.67043	38.75406	350
+sentyanovka	1	Sentyanivka	3597	48.67043	38.75406	350
+sentр de flacq	1	Centre de Flacq	2237	-20.18972	57.71444	425
+senur	0	Senur	1363	12.94702	79.10705	396
+senwabarwana	1	Bochum	3845	-23.28609	29.13964	408
+senwamokgope	0	Senwamokgope	3845	-23.40924	30.16038	373
+senwari	1	Qāshqāl	34	35.03975	69.00685	100
+senya	1	Isinya	1578	-1.6792	36.85056	416
+	1	Senj	1250	44.98944	14.90583	362
+senya shehiri	1	Sanya	618	18.25435	109.50947	601
+senyanq	1	Shenyang	631	41.79222	123.43278	696
+senyera	0	Senyera	949	39.06667	-0.5	302
+senyurt	0	Şenyurt	3465	37.07932	40.64246	329
+	0	Şenyurt	3497	40.42645	41.42826	100
+senyuva	1	Yuva	3472	38.24476	34.15368	313
+senza	1	Zenza do Itombe	97	-9.28726	14.21138	100
+senzden	1	Shenzhen	634	22.54554	114.0683	724
+senzekro	0	Senzékro	567	7.7769	-5.21007	314
+senzen	1	Shenzhen	634	22.54554	114.0683	724
+senzherey	1	Sîngerei	1923	47.63694	28.1407	416
+senzoku	0	Senzoku	1528	35.72205	139.79206	375
+seo	1	Séguéla	577	7.96111	-6.67306	502
+seo de urgel	1	La Seu d'Urgell	964	42.35877	1.46144	408
+seoci	1	Otrić-Seoci	1239	43.15861	17.45083	284
+seodong	0	Seodong	1679	33.48443	126.49252	463
+seodor	1	Theodore	3617	30.54769	-88.17528	379
+seoel	1	Seoul	1683	37.566	126.9784	731
+seogwipo	0	Seogwipo	1679	33.25333	126.56181	525
+seohara	0	Seohāra	1366	29.20904	78.58837	467
+seol	1	Seoul	1683	37.566	126.9784	731
+seolcheon	0	Seolcheon	1675	36.009	127.7901	100
+seon	0	Seon	542	47.34848	8.16072	365
+seon seebruck	1	Seeon-Seebruck	747	47.96667	12.46667	366
+seonbong	1	Sŏnbong	1667	42.35118	130.38307	444
+seondha	0	Seondha	1377	26.15422	78.7812	436
+seondkha	1	Seondha	1377	26.15422	78.7812	436
+seonghwan	0	Seonghwan	1677	36.91556	127.13139	447
+seongnaeri	1	Sŏngnae-ri	1666	42.81243	130.15401	410
+seongnam	1	Seongnam-si	1676	37.43861	127.13778	596
+seongnam si	0	Seongnam-si	1676	37.43861	127.13778	596
+seongsu	0	Seongsu	1675	35.6309	127.33344	100
+seoni	0	Seoni	1377	22.08503	79.55037	501
+	0	Seoni	1368	31.237	77.119	342
+	1	Seoni Chhapāra	1377	22.39388	79.54236	419
+seoni chhapara	0	Seoni Chhapāra	1377	22.39388	79.54236	419
+seoni malwa	0	Seoni Mālwa	1377	22.45046	77.4665	448
+seoni marwa	1	Seoni Mālwa	1377	22.45046	77.4665	448
+seonsan	1	Jenzan	1670	36.24083	128.2975	432
+seonwon	0	Seonwon	1685	37.71223	126.48439	100
+seora	1	Seondha	1377	26.15422	78.7812	436
+seorinarayan	0	Seorīnārāyan	1382	21.72055	82.59344	399
+seorinaryan	1	Seorīnārāyan	1382	21.72055	82.59344	399
+seosan	0	Seosan	1677	36.78167	126.45222	487
+seosan city	1	Seosan	1677	36.78167	126.45222	487
+seosang	0	Seosang	1678	35.68185	127.68774	100
+seoseok	0	Seoseok	1672	37.7119	128.18713	100
+seota	0	Seota	1389	23.66798	85.52051	382
+seoul	0	Seoul	1683	37.566	126.9784	731
+seoul si	1	Seoul	1683	37.566	126.9784	731
+seoville	1	Sedalia	3634	38.70446	-93.22826	433
+sep	1	Stephenville	3618	32.2207	-98.20226	430
+	2	Saryg-Sep	2848	51.49074	95.56081	366
+sepa forte	1	Jandaíra	369	-11.56417	-37.78444	397
+sepaenkylae	0	Sepänkylä	989	60.20443	24.73366	292
+sepahua	0	Sepahua	2502	-11.14583	-73.04278	100
+sepaitan	1	Sepatan	1297	-6.11889	106.575	507
+sepandan	1	Abū Dabos	1417	31.24917	48.62849	315
+sepang	0	Sepang	2302	2.6931	101.7498	533
+sepang putra	1	Taman Sepang Putra	2302	2.623	101.7027	359
+sepankyla	0	Sepänkylä	989	60.20443	24.73366	292
+	1	Smedsby	982	63.11667	21.7	100
+separa	1	Sèvres	1024	48.82292	2.21757	438
+separeam	1	Shefar‘am	1331	32.80583	35.16895	464
+separton	1	Shepparton	156	-36.38047	145.39867	451
+separtona	1	Shepparton	156	-36.38047	145.39867	451
+separtonas	1	Shepparton	156	-36.38047	145.39867	451
+sepat	1	Sapat	1316	-0.3235	103.3101	100
+	2	Tanjung Sepat	2302	2.6579	101.5629	435
+sepatan	0	Sepatan	1297	-6.11889	106.575	507
+sepe	2	São Sepé	380	-30.16056	-53.56528	423
+sepeda	1	Cepeda	2278	20.50815	-90.11014	349
+	1	Cepeda	959	40.466	-6.041	268
+sepekan	1	Sapeken	1291	-7.00468	115.70619	100
+sepekau	1	Sepekov	736	49.42865	14.41815	313
+sepekov	0	Sepekov	736	49.42865	14.41815	313
+sepenediokaha	1	Sépénédyokaha	571	9.84286	-5.15788	379
+sepenedyokaha	0	Sépénédyokaha	571	9.84286	-5.15788	379
+sepetan	1	Altınsu	3449	37.32166	44.55212	370
+sepetang	2	Kampung Kuala Sepetang	2301	4.5429	100.6597	311
+sepetiba	0	Sepetiba	377	-22.97931	-43.69794	426
+sepetivka	1	Shepetivka	3603	50.18118	27.06517	461
+sepetovas	1	Szepietowo	2577	52.87032	22.54392	337
+sepetovo	1	Szepietowo	2577	52.87032	22.54392	337
+sepicy	1	Schwepnitz	745	51.32809	13.95772	345
+sepidan	1	Ārdaḵān	1441	30.25961	51.98491	417
+sepidar	0	Sepīdār	1442	30.5958	51.36341	318
+sepidouo	0	Sépidouo	575	8.98441	-3.12509	327
+sepikaha	0	Sépikaha	567	8.90829	-5.04494	353
+sepino	0	Sepino	1473	41.40782	14.61938	297
+sepleu	1	Seupleu	565	7.40409	-7.47553	305
+sepoa	1	Cepoy	1019	48.04795	2.73782	335
+sepoeloe	1	Sepulu	1291	-6.8976	112.9593	100
+sepolno	0	Sępolno	2582	51.10995	17.102	359
+	1	Sępólno Krajeńskie	2583	53.45198	17.53169	397
+sepolno dabie bartoszowice	2	Biskupin-Sępolno-Dąbie-Bartoszowice	2582	51.10833	17.09134	430
+sepolno krainskie	1	Sępólno Krajeńskie	2583	53.45198	17.53169	397
+sepolno krajenskie	0	Sępólno Krajeńskie	2583	53.45198	17.53169	397
+sepon	0	Sepon	1386	27.11068	94.84947	363

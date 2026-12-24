@@ -1,0 +1,1356 @@
+#9b12d0181f73
+oranzh	1	Orange	3618	30.09299	-93.73655	429
+	1	Orange	3641	41.27843	-73.02566	415
+	1	Orange	3619	38.24541	-78.11083	370
+	1	Orange	3642	42.59036	-72.30981	361
+	1	Orange	3627	41.44978	-81.48067	352
+oranzh bich	1	Orange Beach	3617	30.29437	-87.57359	377
+oranzh kouv	1	Orange Cove	3656	36.62439	-119.31373	398
+oranzh lejk	1	Orange Lake	3645	41.53982	-74.0982	384
+oranzh park	1	Orange Park	3621	30.16607	-81.70648	394
+oranzh siti	1	Orange City	3621	28.94888	-81.29867	405
+	1	Orange City	3648	43.00721	-96.05835	379
+oranzh uok	1	Orange Walk	461	18.08124	-88.56328	418
+oranzhberg	1	Orangeburg	3628	33.49182	-80.85565	413
+oranzherei	0	Oranzherei	2808	45.84756	47.56635	364
+oranzherey	1	Oranzherei	2808	45.84756	47.56635	364
+oranzhereynoye	1	Oranzherei	2808	45.84756	47.56635	364
+oranzhvejl	1	Orangevale	3656	38.67851	-121.22578	453
+oranzjerei	1	Oranzherei	2808	45.84756	47.56635	364
+oraovica	0	Oraovica	2059	41.62583	22.51333	358
+orapa	0	Orapa	439	-21.3115	25.37642	394
+oras	0	Oras	2546	12.1406	125.4397	396
+orasa	0	Orășa	2749	46.42225	26.7437	302
+orasa mare	1	Orășa	2749	46.42225	26.7437	302
+orasac	0	Orašac	234	44.63039	16.07443	359
+orasch	1	Diósd	1276	47.4095	18.94898	407
+orasec	1	Orashac	2062	42.0625	21.79972	308
+oraseni	1	Orshivtsi	3609	48.4196	25.63075	338
+	1	Orășeni-Deal	2740	47.67597	26.67671	302
+oraseni deal	0	Orășeni-Deal	2740	47.67597	26.67671	302
+oraseni din deal	1	Orășeni-Deal	2740	47.67597	26.67671	302
+orasenii deal	1	Orășeni-Deal	2740	47.67597	26.67671	302
+orashac	0	Orashac	2062	42.0625	21.79972	308
+orashe	1	Orašje	234	45.03366	18.69334	356
+orashije	1	Orašje	234	45.03366	18.69334	356
+orashye	1	Orašje	234	45.03366	18.69334	356
+orasje	0	Orašje	234	45.03366	18.69334	356
+orastie	0	Orăştie	2751	45.83333	23.2	432
+orastioara de sus	0	Orăştioara de Sus	2751	45.73333	23.16667	339
+orastiora de sus	1	Orăştioara de Sus	2751	45.73333	23.16667	339
+orasu nou	0	Oraşu Nou	2773	47.83333	23.28333	383
+	1	Minieri	2772	44.98372	25.76083	317
+orasu stalin	1	Braşov	2743	45.64861	25.60613	540
+orasul nou	1	Oraşu Nou	2773	47.83333	23.28333	383
+orasul san marino	1	San Marino	3188	43.93667	12.44639	395
+orasul stalin	1	Braşov	2743	45.64861	25.60613	540
+orathanadu	0	Orathanadu	1363	10.62324	79.25494	401
+oratia	0	Oratia	2454	-36.91667	174.61667	334
+oratino	0	Oratino	1473	41.58598	14.59463	297
+orativ	0	Orativ	3592	49.18594	29.52889	345
+oratorio	0	Oratorio	1148	14.22806	-90.17583	401
+	1	Oratórios	378	-20.43056	-42.80556	369
+oratorios	0	Oratórios	378	-20.43056	-42.80556	369
+oratorium boterelli	1	Le Loroux-Bottereau	1021	47.23797	-1.34963	373
+oratov	1	Orativ	3592	49.18594	29.52889	345
+orattanad	1	Orathanadu	1363	10.62324	79.25494	401
+orattanadu	1	Orathanadu	1363	10.62324	79.25494	401
+oravainen	1	Oravais	982	63.30135	22.37821	333
+oravais	0	Oravais	982	63.30135	22.37821	333
+oravica	1	Oraviţa	2735	45.0325	21.68944	409
+oravicabanya	1	Oraviţa	2735	45.0325	21.68944	409
+oravicsa	1	Oraviţa	2735	45.0325	21.68944	409
+oravicza	1	Oraviţa	2735	45.0325	21.68944	409
+oravita	0	Oraviţa	2735	45.0325	21.68944	409
+oravitza	1	Oraviţa	2735	45.0325	21.68944	409
+oravska lesna	0	Oravská Lesná	3178	49.36753	19.18416	354
+oravska polhora	0	Oravská Polhora	3178	49.52721	19.44069	361
+oravske vesele	0	Oravské Veselé	3178	49.46601	19.38338	348
+oravski podzamok	1	Oravský Podzámok	3178	49.25939	19.3569	314
+oravsky podzamok	0	Oravský Podzámok	3178	49.25939	19.3569	314
+orawskie zamki	1	Oravský Podzámok	3178	49.25939	19.3569	314
+oraz	1	Kolosky	3586	45.271	33.29972	305
+orazaj osh	1	Ruzayevka	2784	54.06004	44.94899	469
+orazow	0	Orazow	3413	38.11936	58.34878	358
+orazow ad	1	Orazow	3413	38.11936	58.34878	358
+orazow adyndaky	1	Orazow	3413	38.11936	58.34878	358
+oraል	1	Oral	1705	51.24601	51.42558	552
+orb	1	Örebro	2938	59.27412	15.2066	519
+	2	Bad Orb	746	50.22788	9.34782	401
+	2	Lignan-sur-Orb	1027	43.38395	3.16981	351
+	2	Cessenon-sur-Orb	1027	43.45011	3.05154	330
+	2	La Tour-sur-Orb	1027	43.65304	3.14911	308
+	2	Le Poujol-sur-Orb	1027	43.57954	3.06044	301
+orba	0	Orba	949	38.78041	-0.06278	332
+orba infiernito	0	Orba (Infiernito)	2291	25.68944	-108.36278	315
+orbada	2	Espino de la Orbada	959	41.10693	-5.42515	251
+orbaek	0	Ørbæk	768	55.25849	10.67075	324
+orbaf	1	Orbaff	578	5.40157	-4.41398	362
+orbaff	0	Orbaff	578	5.40157	-4.41398	362
+orbais	0	Orbais	256	50.63798	4.76352	307
+orbanhegy	0	Orbánhegy	1277	47.49539	19.00583	348
+orbara	0	Orbara	958	42.96728	-1.24213	183
+orbassan	1	Orbassano	1467	45.00547	7.53813	434
+orbassano	0	Orbassano	1467	45.00547	7.53813	434
+	2	Barriera di Orbassano	1467	45.04908	7.63455	410
+orbe	0	Orbe	549	46.72504	6.53069	371
+	1	Orbey	1018	48.12651	7.16455	357
+orbeasca de jos	0	Orbeasca de Jos	2744	44.12177	25.32952	345
+orbeasca de sus	0	Orbeasca de Sus	2744	44.15	25.31667	391
+orbec	0	Orbec	1023	49.01667	0.41667	343
+orbec en auge	1	Orbec	1023	49.01667	0.41667	343
+orbek	1	Orbec	1023	49.01667	0.41667	343
+orbeni	0	Orbeni	2749	46.28333	27.01667	362
+orbeni de jos	1	Orbeni	2749	46.28333	27.01667	362
+orbenii de jos	1	Orbeni	2749	46.28333	27.01667	362
+orbetello	0	Orbetello	1470	42.44158	11.2214	376
+orbetello scalo	0	Orbetello Scalo	1470	42.44828	11.2481	319
+orbetellu	1	Orbetello	1470	42.44158	11.2214	376
+orbey	0	Orbey	1018	48.12651	7.16455	357
+orbiel	2	Conques-sur-Orbiel	1027	43.26667	2.41667	335
+orbigo	2	Villarejo de Órbigo	959	42.44559	-5.90462	352
+	2	Hospital de Órbigo	959	42.46354	-5.88636	303
+	2	Villares de Órbigo	959	42.46955	-5.91002	293
+orbita	0	Orbita	959	40.99846	-4.64833	205
+orbost	0	Orbost	156	-37.69644	148.457	334
+orbottyan	0	Őrbottyán	1276	47.68711	19.28239	393
+orbuh	1	Rohrbach bei Mattersburg	146	47.7052	16.43005	343
+orbyhus	0	Örbyhus	2931	60.22407	17.70138	331
+orc	1	Orocué	648	4.79035	-71.33917	345
+orcajo	0	Orcajo	956	41.10975	-1.48933	166
+orcalim	1	Jerusalem	1332	31.76904	35.21633	599
+orcasitas	0	Orcasitas	963	40.36863	-3.71242	406
+orcasur	0	Orcasur	963	40.37221	-3.69815	386
+orce	0	Orce	947	37.7212	-2.47752	313
+orcenico inferiore	0	Orcenico Inferiore	1464	45.94977	12.76452	332
+orcera	0	Orcera	947	38.31742	-2.66487	333
+orcet	0	Orcet	1020	45.70355	3.16884	345
+orcha	1	Orchha	1377	25.35192	78.64033	406
+orchamps	0	Orchamps	1025	47.14751	5.65873	302
+	1	Orchamps-Vennes	1025	47.13042	6.52468	322
+orchamps vennes	0	Orchamps-Vennes	1025	47.13042	6.52468	322
+orchanie	1	Botevgrad	273	42.90799	23.79274	432
+orchard	1	Gentry	3630	36.26758	-94.48466	353
+	2	Port Orchard	3663	47.54037	-122.63625	413
+	2	East Port Orchard	3663	47.52343	-122.6243	377
+	2	Cherry Orchard	1329	53.33605	-6.37799	360
+	2	Crab Orchard	3640	37.74067	-81.23066	343
+	2	Old Orchard	3639	40.65788	-75.26212	339
+orchard beach	1	Manorhaven	3645	40.84316	-73.71485	383
+	2	Old Orchard Beach	3643	43.51731	-70.37755	394
+orchard city	0	Orchard City	3659	38.82832	-107.9709	348
+orchard grass hills	0	Orchard Grass Hills	3624	38.32368	-85.52135	324
+orchard grass khills	1	Orchard Grass Hills	3624	38.32368	-85.52135	324
+orchard hills	0	Orchard Hills	3639	40.58618	-79.53143	329
+	0	Orchard Hills	155	-33.7823	150.71088	298
+	2	Fountainhead-Orchard Hills	3626	39.68636	-77.71901	375
+orchard homes	0	Orchard Homes	3664	46.86326	-114.04844	372
+orchard khills	1	Orchard Hills	3639	40.58618	-79.53143	329
+	1	Orchard Grass Hills	3624	38.32368	-85.52135	324
+orchard khomes	1	Orchard Homes	3664	46.86326	-114.04844	372
+orchard lake	0	Orchard Lake	3644	42.58309	-83.35938	335
+orchard lake village	1	Orchard Lake	3644	42.58309	-83.35938	335
+orchard lejk	1	Orchard Lake	3644	42.58309	-83.35938	335
+orchard mesa	0	Orchard Mesa	3659	39.048	-108.529	384
+orchard park	0	Orchard Park	3645	42.76756	-78.74392	351
+orchard place	1	Englewood	3659	39.64777	-104.98776	452
+	1	Rosemont	3633	41.99531	-87.88451	362
+orchard ridge	0	Orchard Ridge	3626	39.31324	-76.55828	272
+orchard ridzh	1	Orchard Ridge	3626	39.31324	-76.55828	272
+orchard siti	1	Orchard City	3659	38.82832	-107.9709	348
+orchards	0	Orchards	3663	45.66651	-122.56093	429
+	2	Lewiston Orchards	3661	46.38044	-116.97543	450
+	2	Park Orchards	156	-37.77688	145.21463	327
+orchards east farms	2	Otis Orchards-East Farms	3663	47.70988	-117.07975	379
+orcherd goums	1	Orchard Homes	3664	46.86326	-114.04844	372
+orcherd grass gills	1	Orchard Grass Hills	3624	38.32368	-85.52135	324
+orcheta	0	Orcheta	949	38.56397	-0.26299	312
+orchga	1	Orchha	1377	25.35192	78.64033	406
+orchha	0	Orchha	1377	25.35192	78.64033	406
+orchidlands estates	0	Orchidlands Estates	3667	19.56084	-155.01527	345
+orchies	0	Orchies	1016	50.46667	3.23333	389
+orchkha	1	Orchha	1377	25.35192	78.64033	406
+orchomene	1	Orchomenós	1127	38.4929	22.97962	397
+orchomenos	0	Orchomenós	1127	38.4929	22.97962	397
+orchomenus	1	Orchomenós	1127	38.4929	22.97962	397
+orchowo	0	Orchowo	2584	52.50938	18.01578	309
+orciano di pesaro	0	Orciano di Pesaro	1472	43.68938	12.97206	315
+orciano pisano	0	Orciano Pisano	1470	43.49444	10.51151	263
+orcines	0	Orcines	1020	45.78246	3.01234	351
+orco feglino	0	Orco Feglino	1465	44.22023	8.32455	292
+orcochiri	2	Jatun Orcochiri	2505	-15.75003	-71.34641	364
+orcomeno	1	Orchomenós	1127	38.4929	22.97962	397
+orconikidze	1	Orjonikidze	174	39.63571	47.71199	320
+orcopampa	0	Orcopampa	2505	-15.26611	-72.34167	375
+orcotuna	0	Orcotuna	2508	-11.96886	-75.3078	362
+orcoyen	1	Orkoien	958	42.8238	-1.70485	360
+orcq	0	Orcq	256	50.60322	3.34924	338
+orcsha	1	Orchha	1377	25.35192	78.64033	406
+orcutt	0	Orcutt	3656	34.86526	-120.436	446
+orczidorf	1	Orţişoara	2767	45.96361	21.19833	361
+orczifalva	1	Orţişoara	2767	45.96361	21.19833	361
+orczy negyed	1	Orczynegyed	1277	47.48541	19.08847	367
+orczydorf	1	Orţişoara	2767	45.96361	21.19833	361
+orczyfalva	1	Orţişoara	2767	45.96361	21.19833	361
+orczynegyed	0	Orczynegyed	1277	47.48541	19.08847	367
+ord	0	Ord	3651	41.60334	-98.9262	332
+	2	Muir of Ord	1039	57.51976	-4.45939	342
+orda	0	Orda	2783	57.19197	56.90462	372
+ordak	1	Ardāq	1429	36.05273	49.82412	370
+ordaklu	0	Ordaklū	1420	38.4254	45.8077	378
+	1	Lchashen	85	40.51947	44.93048	363
+ordaq	1	Ardāq	1429	36.05273	49.82412	370
+ordarma	1	Storozhnytsia	3599	48.60403	22.23269	342
+ordas	2	Santa María de Ordás	959	42.72653	-5.82301	257
+ordaz	2	Ciudad Gustavo Díaz Ordaz	2267	26.2318	-98.59647	406
+	2	Villa Díaz Ordaz	2275	16.99631	-96.43266	344
+	2	Licenciado Gustavo Díaz Ordaz	2293	30.97506	-116.15565	315
+	2	Gustavo Díaz Ordaz	2291	25.26723	-108.09559	308
+	2	La Paz de Ordaz	2288	20.34522	-102.53085	308
+ordaz 18 de marzo	2	Licenciado Gustavo Díaz Ordaz (18 de Marzo)	2284	18.63222	-91.00278	310
+orden	0	Orden	2411	52.20113	5.93417	351
+	1	Hordain	1016	50.26306	3.31358	309
+	2	Quintanar de la Orden	951	39.59369	-3.04165	411
+	2	Torrecilla de la Orden	959	41.21885	-5.22384	253
+	2	Pozuelo de la Orden	959	41.82138	-5.25891	194
+ordena	2	La Ordeña	2286	20.68978	-101.11822	310
+ordes	0	Ordes	962	43.07654	-8.409	410
+ordhonikidzeabad	1	Vahdat	3393	38.55632	69.01354	466	38.56° N 69.01° E
+ordiinskoe	1	Ordynskoye	2842	54.36225	81.88658	401
+ording	2	Sankt Peter-Ording	756	54.30363	8.64138	361
+ordino	0	Ordino	4	42.55623	1.53319	349
+ordinske	1	Ordynskoye	2842	54.36225	81.88658	401
+ordinskoe	1	Ordynskoye	2842	54.36225	81.88658	401
+ordinskoje	1	Ordynskoye	2842	54.36225	81.88658	401
+ordinskoye	1	Ordynskoye	2842	54.36225	81.88658	401
+ordinszkoje	1	Ordynskoye	2842	54.36225	81.88658	401
+ordis	0	Ordis	964	42.2183	2.90705	253
+ordizia	0	Ordizia	960	43.0541	-2.17632	100
+ordnance factory itarsi	0	Ordnance Factory Itarsi	1377	22.5733	77.86529	390
+ordnance factory khamaria	1	Khamaria	1377	23.21287	80.03134	399
+ordnav	1	Jrashen	92	40.79028	44.18664	357
+ordona	0	Ordona	1460	41.31501	15.62832	343
+ordones	1	Ondores	2508	-11.08369	-76.14705	295
+ordonez	0	Ordoñez	128	-32.84114	-62.86595	337
+	2	Tapachula de Córdova y Ordóñez	2274	14.91074	-92.26452	555
+	2	José Batlle y Ordóñez	3681	-33.474	-55.146	334
+ordongosfuzes	1	Fizeşu Gherlii	2762	47.01667	23.98333	342
+ordos	0	Ordos	636	39.6086	109.78157	633
+ordos barun gar domda	1	Ulan	636	39.09374	107.98022	100
+ordos khot	1	Ordos	636	39.6086	109.78157	633
+ordot village	2	Chalan Pago-Ordot Village	1170	13.44741	144.75902	383
+ordoubad	1	Ordubad	164	38.90961	46.02274	403
+ordoubat	1	Ordubad	164	38.90961	46.02274	403
+ordshonikidse	1	Vladikavkaz	2797	43.04101	44.66986	549
+	1	Yenakiyeve	3587	48.23857	38.20403	488
+ordshonikidsewskaja	1	Sunzha	2832	43.32059	45.04903	486
+ordszko	1	Repedea	2771	47.83333	24.4	367
+ordu	0	Ordu	3511	40.97782	37.89047	536
+	1	Yayladağı	3466	35.9025	36.06272	392
+orduar	1	Ordubad	164	38.90961	46.02274	403
+ordubad	0	Ordubad	164	38.90961	46.02274	403
+ordubadas	1	Ordubad	164	38.90961	46.02274	403
+ordubat	1	Ordubad	164	38.90961	46.02274	403
+ordugah e nezami manjil	1	Pādegān-e Manjīl	1421	36.7415	49.4161	424
+orduna	1	Urduña / Orduña	960	42.99435	-3.00974	361
+	2	La Orduña	2271	19.45183	-96.93582	320
+orduna de abajo	0	Orduña de Abajo	2286	20.75806	-100.78278	319
+orduna de abakho	1	Orduña de Abajo	2286	20.75806	-100.78278	319
+orduna de arriba	0	Orduña de Arriba	2286	20.7654	-100.79294	309
+ordvej	1	Ordway	3659	38.21806	-103.75606	302
+ordway	0	Ordway	3659	38.21806	-103.75606	302
+ordynskiy	2	Ust’-Ordynskiy	2844	52.80878	104.74705	416
+ordynskoe	1	Ordynskoye	2842	54.36225	81.88658	401
+ordynskoie	1	Ordynskoye	2842	54.36225	81.88658	401
+ordynskoje	1	Ordynskoye	2842	54.36225	81.88658	401
+ordynskoye	0	Ordynskoye	2842	54.36225	81.88658	401
+ordzhak dzhabu	1	Abrikosovo	3586	45.69236	34.10156	290
+ordzhonikidve	1	Vladikavkaz	2797	43.04101	44.66986	549
+ordzhonikidze	0	Ordzhonikidze	2838	58.45833	95.45944	314
+	1	Vladikavkaz	2797	43.04101	44.66986	549
+	1	Yenakiyeve	3587	48.23857	38.20403	488
+	1	Pokrov	3588	47.65361	34.11488	457
+	1	Denisovka	1712	52.44772	61.74942	369
+	1	Kayhador	3586	44.96401	35.35576	341
+	1	Orjonikidze	174	39.63571	47.71199	320
+ordzhonikidzeabad	1	Vahdat	3393	38.55632	69.01354	466	38.56° N 69.01° E
+ordzhonikidzevskaja	1	Sunzha	2832	43.32059	45.04903	486
+ordzhonikidzevskaya	1	Sunzha	2832	43.32059	45.04903	486
+ordzhonikidzevski	1	Sunzha	2832	43.32059	45.04903	486
+ordzhonikidzevskij	1	Livyi Bereh	3587	47.1093	37.64306	452
+	1	Ordzhonikidzevskiy	2813	43.84233	41.89636	351
+ordzhonikidzevskij rajon	1	Livyi Bereh	3587	47.1093	37.64306	452
+ordzhonikidzevskiy	0	Ordzhonikidzevskiy	2813	43.84233	41.89636	351
+ordzhonikidzevskoye	1	Sunzha	2832	43.32059	45.04903	486
+ordzhonikidzevskyi	1	Livyi Bereh	3587	47.1093	37.64306	452
+ordzhonikidzevskyi district	1	Livyi Bereh	3587	47.1093	37.64306	452
+ordzhonikidzevskyi rayon	1	Livyi Bereh	3587	47.1093	37.64306	452
+ordzjonikidze	1	Ordzhonikidze	2838	58.45833	95.45944	314
+ordzjonikidzevskaja	1	Sunzha	2832	43.32059	45.04903	486
+ordzjonikidzevskij	1	Ordzhonikidzevskiy	2813	43.84233	41.89636	351
+ore	0	Ore	2386	6.74716	4.8761	414
+	1	Orléans	1019	47.90248	1.90407	507
+	1	Auray	1022	47.66692	-2.98421	409
+	1	Åre	2946	63.39911	13.07995	355
+	1	Oreye	256	50.73187	5.35818	353
+ore city	0	Ore City	3618	32.80014	-94.72076	308
+orea	0	Orea	951	40.55725	-1.72738	244
+oreang	1	Ou Reang	1625	12.33283	107.17018	301
+oreavu	0	Oreavu	2738	45.36826	27.02301	335
+orebem	2	Třebechovice pod Orebem	730	50.20097	15.99223	375
+orebic	0	Orebić	1239	42.9767	17.18619	326
+orebich	1	Orebić	1239	42.9767	17.18619	326
+orebiro	1	Örebro	2938	59.27412	15.2066	519
+orebro	0	Örebro	2938	59.27412	15.2066	519
+orebro isvec	1	Örebro	2938	59.27412	15.2066	519
+orebro kommuna	1	Örebro	2938	59.27412	15.2066	519
+orebrogia	1	Örebro	2938	59.27412	15.2066	519
+orechov	0	Ořechov	734	49.11118	16.52329	338
+orechova poton	0	Orechová Potôň	3177	48.01708	17.53806	324
+orechovas zujevas	1	Orekhovo-Zuyevo	2788	55.81242	38.99155	508
+orechovo	1	Oryahovo	283	43.73805	23.95874	370
+orechovo zoejevo	1	Orekhovo-Zuyevo	2788	55.81242	38.99155	508
+orechovo zuevo	1	Orekhovo-Zuyevo	2788	55.81242	38.99155	508
+orechovo zujevo	1	Orekhovo-Zuyevo	2788	55.81242	38.99155	508
+orechowo	1	Oryahovo	283	43.73805	23.95874	370
+orechowo sujewo	1	Orekhovo-Zuyevo	2788	55.81242	38.99155	508
+oregon	0	Oregon	3627	41.64366	-83.48688	430
+	0	Oregon	3647	42.92611	-89.38456	400
+	0	Oregon	3633	42.01475	-89.33233	356
+	0	Oregon	3634	39.98694	-95.14498	290
+oregon city	0	Oregon City	3665	45.35734	-122.60676	455
+oregon ohio buckeyes on the bay city of duck hunters	1	Oregon	3627	41.64366	-83.48688	430
+oregon siti	1	Oregon City	3665	45.35734	-122.60676	455
+oregono	1	Oregon	3647	42.92611	-89.38456	400
+oregrund	0	Öregrund	2931	60.33333	18.43333	320
+orehhovo zujevo	1	Orekhovo-Zuyevo	2788	55.81242	38.99155	508
+orehovec	2	Sveti Petar Orehovec	1247	46.07949	16.45431	237
+orehovica	0	Orehovica	1253	46.33167	16.50694	326
+orehovo	1	Oryahovo	283	43.73805	23.95874	370
+orehovo zuevo	1	Orekhovo-Zuyevo	2788	55.81242	38.99155	508
+orehovo zujevo	1	Orekhovo-Zuyevo	2788	55.81242	38.99155	508
+orehovo zuyevo	1	Orekhovo-Zuyevo	2788	55.81242	38.99155	508
+orehovozujeva	1	Orekhovo-Zuyevo	2788	55.81242	38.99155	508
+orehshtie	1	Orăştie	2751	45.83333	23.2	432
+orej	1	Oreye	256	50.73187	5.35818	353
+	1	Aureille	1026	43.70821	4.94728	316
+oreja	0	Orexa	960	43.09382	-2.01119	100
+	1	Orenjë	74	41.28472	20.21194	100
+	2	Colmenar de Oreja	963	40.10675	-3.38547	384
+orejekhovo	1	Oryahovo	283	43.73805	23.95874	370
+orejovo zuyevo	1	Orekhovo-Zuyevo	2788	55.81242	38.99155	508
+orek na loari	1	Aurec-sur-Loire	1020	45.36908	4.20161	372
+orek sjur luar	1	Aurec-sur-Loire	1020	45.36908	4.20161	372
+orekhov	1	Orikhiv	3593	47.57613	35.78333	416
+orekhovka	1	Orikhivka	3591	45.80679	28.90336	339
+	1	Orikhivka	3597	48.29083	39.20306	322
+	1	Orikhivka	3595	49.96968	33.27312	321
+orekhovo	1	Orekhovo-Zuyevo	2788	55.81242	38.99155	508
+	1	Orekhovo-Borisovo Severnoye	2782	55.61667	37.68333	481
+	1	Oryahovo	283	43.73805	23.95874	370
+	1	Orikhove	3586	45.12944	33.6318	349
+	1	Orikhivka	3597	48.29083	39.20306	322
+orekhovo bolshoye	1	Samary-Orikhovi	3604	51.84548	24.67517	304
+orekhovo borisovo	0	Orekhovo-Borisovo	2782	55.61252	37.72639	486
+orekhovo borisovo juzhnoe	1	Orekhovo-Borisovo Yuzhnoye	2782	55.63333	37.73333	100
+orekhovo borisovo severnoe	1	Orekhovo-Borisovo Severnoye	2782	55.61667	37.68333	481
+orekhovo borisovo severnoye	0	Orekhovo-Borisovo Severnoye	2782	55.61667	37.68333	481
+orekhovo borisovo yuzhnoye	0	Orekhovo-Borisovo Yuzhnoye	2782	55.63333	37.73333	100
+orekhovo zouievo	1	Orekhovo-Zuyevo	2788	55.81242	38.99155	508
+orekhovo zuevo	1	Orekhovo-Zuyevo	2788	55.81242	38.99155	508
+orekhovo zujevo	1	Orekhovo-Zuyevo	2788	55.81242	38.99155	508
+orekhovo zuyevo	0	Orekhovo-Zuyevo	2788	55.81242	38.99155	508
+orekhovshchina	1	Orikhivka	3595	49.96968	33.27312	321
+orel	0	Orël	2793	52.96879	36.0791	548
+	1	Oerel	754	53.48261	9.06142	327
+orel izumrud	0	Orël-Izumrud	2821	43.46005	39.92377	367
+orelana la viekha	1	Orellana la Vieja	948	39.00617	-5.53441	351
+oreland	0	Oreland	3639	40.11844	-75.17768	375
+orelehnd	1	Oreland	3639	40.11844	-75.17768	375
+orelia	0	Orelia	151	-32.2333	115.82227	336
+oreljana la vekha	1	Orellana la Vieja	948	39.00617	-5.53441	351
+orellana	0	Orellana	2493	-6.9	-75.16667	100
+	2	Puerto Francisco de Orellana	885	-0.44967	-76.99724	468
+orellana la vieja	0	Orellana la Vieja	948	39.00617	-5.53441	351
+orem	0	Orem	3658	40.2969	-111.69465	498
+oremas	1	Orem	3658	40.2969	-111.69465	498
+oremburgo	1	Orenburg	2827	51.76712	55.09883	575
+oremce	1	Ürümqi	611	43.80096	87.60046	661
+oren	0	Ören	3470	37.03609	27.96723	100
+orenbourg	1	Orenburg	2827	51.76712	55.09883	575
+orenburg	0	Orenburg	2827	51.76712	55.09883	575
+orenburg osh	1	Orenburg	2827	51.76712	55.09883	575
+orenburga	1	Orenburg	2827	51.76712	55.09883	575
+orenburgas	1	Orenburg	2827	51.76712	55.09883	575
+orenburgo	1	Orenburg	2827	51.76712	55.09883	575
+orenburgum	1	Orenburg	2827	51.76712	55.09883	575
+orenburq	1	Orenburg	2827	51.76712	55.09883	575
+orencik	0	Örencik	3486	37.21313	38.89835	329
+	0	Örencik	3478	39.77999	32.83255	304
+	0	Örencik	3480	39.2625	29.54389	100
+orendain	0	Orendain	960	43.07896	-2.11201	224
+orendzhik	1	Örencik	3478	39.77999	32.83255	304
+orene	1	Orenjë	74	41.28472	20.21194	100
+oreng	1	Årjäng	2948	59.39217	12.13336	352
+orenhofen	0	Orenhofen	749	49.9	6.65	313
+oreniberiግ	1	Orenburg	2827	51.76712	55.09883	575
+oreniji waልki	1	Orange Walk	461	18.08124	-88.56328	418
+orenja	1	Orenjë	74	41.28472	20.21194	100
+orenje	0	Orenjë	74	41.28472	20.21194	100
+orenkaya	0	Örenkaya	3457	38.37028	30.15917	313
+orens de gameville	2	Saint-Orens-de-Gameville	1027	43.55182	1.53413	410
+orense	1	Ourense	962	42.33669	-7.86407	502
+orensehir	0	Örenşehir	3474	38.99843	36.64929	100
+orenso	1	Ourense	962	42.33669	-7.86407	502
+orentano	0	Orentano	1470	43.77907	10.65939	323
+oreoi	0	Oreoí	1127	38.95034	23.09191	345
+oreorastron	1	Oraiókastro	1132	40.73083	22.91722	432
+orera	0	Orera	956	41.29842	-1.47849	215
+orereta	1	Errenteria	960	43.31195	-1.90234	459
+orero	0	Orero	1465	44.40835	9.26707	203
+orerokpe	0	Orerokpe	2368	5.63747	5.89013	377
+orerukpe	1	Orerokpe	2368	5.63747	5.89013	377
+ores	0	Orés	956	42.27765	-1.0015	205
+ores krobou	1	Oress-Krobou	578	5.7324	-4.3947	388
+oresany	2	Horné Orešany	3177	48.46738	17.44101	329
+	2	Dolné Orešany	3177	48.43966	17.42942	316
+oresje	0	Orešje	1238	45.81618	15.80246	304
+oress krobou	0	Oress-Krobou	578	5.7324	-4.3947	388
+oress krobous	1	Oress-Krobou	578	5.7324	-4.3947	388
+orestiada	0	Orestiáda	1134	41.50306	26.52972	421
+orestias	1	Orestiáda	1134	41.50306	26.52972	421
+orestiko	2	Argos Orestiko	1133	40.45354	21.25889	387
+oreuse	2	Thorigny-sur-Oreuse	1025	48.29297	3.40128	312
+orevita mare	0	Orevița Mare	2763	44.45715	22.91317	307
+orewa	0	Orewa	2454	-36.581	174.679	410
+orexa	0	Orexa	960	43.09382	-2.01119	100
+orexovo zuyevo	1	Orekhovo-Zuyevo	2788	55.81242	38.99155	508
+oreye	0	Oreye	256	50.73187	5.35818	353
+oreye lens sur geer	1	Lens-sur-Geer	256	50.72162	5.35086	340
+oreል	1	Orël	2793	52.96879	36.0791	548
+orf	1	Norfolk	3619	36.84681	-76.28522	538
+orfa	1	Şanlıurfa	3486	37.16708	38.79392	565
+orfelinat	1	Orphelinat	2340	-22.28238	166.44437	285
+orford	0	Orford	470	45.38314	-72.20069	370
+	0	Orford	3652	43.90535	-72.14009	307
+	1	Orfordville	3647	42.62751	-89.25317	318
+	2	Port Orford	3665	42.74566	-124.49733	306
+orford village	1	Orford	3652	43.90535	-72.14009	307
+orfordvill	1	Orfordville	3647	42.62751	-89.25317	318
+orfordville	0	Orfordville	3647	42.62751	-89.25317	318
+org 5006917 redford html	2	Redford DUPLICATE OF https://www.geonames.org/5006917/redford.html	3644	42.39475	-83.29554	469
+orga	1	Argun	2794	43.29289	45.86691	445
+organal	2	El Organal	2283	20.47656	-100.05365	340
+	2	San Diego el Organal	2272	18.73083	-98.51667	330
+organdzi	1	Kýria	1134	41.099	24.28915	319
+organji	1	Kýria	1134	41.099	24.28915	319
+organjilar	1	Chrysochóri	1134	40.93328	24.71088	326
+organjion	1	Kýria	1134	41.099	24.28915	319
+organos	1	Los Órganos de San Agustín	2270	16.93483	-99.82352	318
+	2	Los Organos	2499	-4.17806	-81.12472	100
+organos de san agustin	2	Los Órganos de San Agustín	2270	16.93483	-99.82352	318
+organtzi	1	Kýria	1134	41.099	24.28915	319
+orgao	0	Orgao	1374	15.51397	73.95939	366
+orgas	1	Orgaz	951	39.64826	-3.87577	344
+orgaz	0	Orgaz	951	39.64826	-3.87577	344
+orge	2	Savigny-sur-Orge	1024	48.67677	2.34835	460
+	2	Brétigny-sur-Orge	1024	48.61135	2.30593	439
+	2	Saint-Michel-sur-Orge	1024	48.63479	2.30831	432
+	2	Morsang-sur-Orge	1024	48.66181	2.35338	430
+	2	Juvisy-sur-Orge	1024	48.68333	2.38333	409
+	2	Épinay-sur-Orge	1024	48.67338	2.31074	398
+	2	Villemoisson-sur-Orge	1024	48.66632	2.33657	386
+	2	Longpont-sur-Orge	1024	48.64171	2.29278	379
+	2	Villiers-sur-Orge	1024	48.65953	2.30002	360
+	2	Leuville-sur-Orge	1024	48.6173	2.26685	360
+orgeev	1	Orhei	1921	47.38503	28.82535	440
+orgelet	0	Orgelet	1025	46.52096	5.61049	325
+orgellis civitas	1	La Seu d'Urgell	964	42.35877	1.46144	408
+orgellum	1	La Seu d'Urgell	964	42.35877	1.46144	408
+orgeo	0	Orgeo	256	49.8339	5.30646	312
+orgeres	0	Orgères	1022	47.99847	-1.66828	350
+	1	Orgères-en-Beauce	1019	48.14636	1.6838	303
+orgeres en beauce	0	Orgères-en-Beauce	1019	48.14636	1.6838	303
+orgerus	0	Orgerus	1024	48.83851	1.70132	338
+orgeval	0	Orgeval	1024	48.92162	1.9779	371
+orgeyev	1	Orhei	1921	47.38503	28.82535	440
+orgiano	0	Orgiano	1462	45.33366	11.45953	328
+orgiejow	1	Orhei	1921	47.38503	28.82535	440
+orgiiv	1	Orhei	1921	47.38503	28.82535	440
+orgil	0	Orgil	2123	48.58722	99.35083	100
+	0	Orgil	2129	48.4538	105.31769	100
+orgiva	0	Órgiva	947	36.90259	-3.42379	375
+orgnano	2	Spinea-Orgnano	1462	45.49107	12.155	438
+orgon	0	Orgon	1026	43.79108	5.03869	347
+	0	Örgön	2124	44.73637	100.39135	100
+	1	Senj	2127	44.71667	110.76667	100
+orgoo	1	Ulan Bator	2131	47.90771	106.88324	623
+orgor	1	Suveren	3461	39.80479	44.06151	353
+orgosolo	0	Orgosolo	1457	40.2053	9.35445	364
+orgovany	0	Orgovány	1275	46.75087	19.47259	354
+orgreave	0	Orgreave	1038	53.38333	-1.36667	100
+orgtrud	0	Orgtrud	2781	56.1832	40.6149	364
+orgueil	0	Orgueil	1027	43.90618	1.41071	302
+orgues	2	Bort-les-Orgues	1015	45.3998	2.49579	357
+orgun	1	Urgun	26	32.9515	69.1828	100
+orguz	0	Orguz	234	43.77414	16.86329	364
+orh	1	Worcester	3642	42.26259	-71.80229	531
+orhaneli	0	Orhaneli	3483	39.90333	28.99056	395
+orhangazi	0	Orhangazi	3483	40.48917	29.30889	471
+orhanie	1	Botevgrad	273	42.90799	23.79274	432
+orhanje	1	Botevgrad	273	42.90799	23.79274	432
+orhanli	0	Orhanlı	3454	38.16758	26.952	311
+orhanye	1	Kačanik	3796	42.23194	21.25944	399
+orhei	0	Orhei	1921	47.38503	28.82535	440
+orheiu	1	Orhei	1921	47.38503	28.82535	440
+orhejus	1	Orhei	1921	47.38503	28.82535	440
+orhely	1	Orhei	1921	47.38503	28.82535	440
+orhenja	1	Orenjë	74	41.28472	20.21194	100
+orhenje	1	Orenjë	74	41.28472	20.21194	100
+orhon	0	Orhon	2136	49.8325	106.13639	351
+	1	Nart	2135	49.145	105.38833	100
+	1	Mandal	2132	48.63111	103.52917	100
+orhon tuula suma	1	Orhontuul	2135	48.94972	104.97583	100
+orhontuul	0	Orhontuul	2135	48.94972	104.97583	100
+orhusa	1	Århus	770	56.15674	10.21076	546
+oria	0	Oria	960	43.25541	-2.01873	425
+	0	Oria	1460	40.49999	17.6428	417
+	0	Oria	947	37.4853	-2.29292	338
+oria arriba	0	Oria Arriba	2486	7.50749	-80.20603	211
+oribo sir sjan	1	Auribeau-sur-Siagne	1026	43.60063	6.90992	344
+oribo sjur sjan	1	Auribeau-sur-Siagne	1026	43.60063	6.90992	344
+orica	0	Orica	1221	14.7	-86.95	337
+orichi	0	Orichi	2789	58.40138	49.05982	389
+orichiw	1	Orikhiv	3593	47.57613	35.78333	416
+oricola	0	Oricola	1471	42.04922	13.03939	263
+oridino	1	Ordino	4	42.55623	1.53319	349
+oridiu	1	Ovidiu	2760	44.258	28.56083	412
+oridu	1	Ordu	3511	40.97782	37.89047	536
+oridubadi	1	Ordubad	164	38.90961	46.02274	403
+oriechowo zujewo	1	Orekhovo-Zuyevo	2788	55.81242	38.99155	508
+oriens	1	Lorient	1022	47.74817	-3.37177	476
+orient	1	Knox City	3618	33.41815	-99.81898	308
+orient bostono	1	East Boston	3642	42.3751	-71.03922	463
+orient heights	0	Orient Heights	3642	42.3876	-71.00366	420
+orient hills	0	Orient Hills	3841	-26.03137	27.60266	331
+orient khajts	1	Orient Heights	3642	42.3876	-71.00366	420
+orient klevlando	1	East Cleveland	3627	41.53311	-81.57901	424
+	1	East Cleveland	3629	35.16091	-84.85772	321
+orient londono	1	East London	3848	-33.01529	27.91162	568
+orient park	2	East Lake-Orient Park	3621	27.98269	-82.37878	436
+orienta ahmedpur	1	Ahmadpur East	2564	29.14269	71.25771	529
+orienta cikago	1	East Chicago	3622	41.6392	-87.45476	446
+orienta honoluluo	1	East Honolulu	3667	21.28906	-157.71734	470
+orienta jerusalemo	1	East Jerusalem	2669	31.78336	35.23388	533
+orienta lansingtono	1	East Lansing	3644	42.73698	-84.48387	469
+orienta losangeleso	1	East Los Angeles	3656	34.0239	-118.17202	510
+oriental	0	Oriental	2272	19.37614	-97.62051	400
+	2	Bonito Oriental	1220	15.74765	-85.73559	357
+	2	Bálsamo Oriental	1223	15.48333	-86.33333	317
+oriental bay	0	Oriental Bay	2456	-41.29174	174.79385	286
+oriental de sapata	1	Oriental de Zapata	2273	19.98528	-99.03167	301
+oriental de zapata	0	Oriental de Zapata	2273	19.98528	-99.03167	301
+oriental mindoro	2	Centro1 – Santa. Rosa 1 – Baco – Oriental Mindoro	2553	13.37442	121.06289	333
+oriente	0	Oriente	373	-22.15278	-50.09083	378
+	2	Novo Oriente	365	-5.53444	-40.77417	444
+	2	Belo Oriente	378	-19.22	-42.48361	438
+	2	San Rafael Oriente	3259	13.38333	-88.35	428
+	2	São João do Oriente	378	-19.33861	-42.15778	385
+	2	San Juan de Oriente	2398	11.90624	-86.07343	333
+	2	Mercedes de Oriente	1224	13.91028	-87.77583	305
+oriente 1ra seccion	0	Oriente 1ra. Sección	2281	18.33889	-93.20056	330
+oriente 1ra seccion santo domingo	0	Oriente 1ra. Sección (Santo Domingo)	2281	18.26417	-93.20306	310
+oriente 1ra sekson	1	Oriente 1ra. Sección	2281	18.33889	-93.20056	330
+oriente 1ra sekson santo domingo	1	Oriente 1ra. Sección (Santo Domingo)	2281	18.26417	-93.20306	310
+oriente 2da seccion palma huaca	0	Oriente 2da. Sección (Palma Huaca)	2281	18.32917	-93.18528	309
+oriente 2da seccion san cayetano	0	Oriente 2da. Sección (San Cayetano)	2281	18.18667	-93.22944	308
+oriente 2da sekson palma uaka	1	Oriente 2da. Sección (Palma Huaca)	2281	18.32917	-93.18528	309
+oriente 2da sekson san kajetano	1	Oriente 2da. Sección (San Cayetano)	2281	18.18667	-93.22944	308
+oriente 6ta seccion los mulatos	0	Oriente 6ta. Sección (Los Mulatos)	2281	18.16722	-93.23583	315
+oriente 6ta sekson los mulatos	1	Oriente 6ta. Sección (Los Mulatos)	2281	18.16722	-93.23583	315
+oriente de minas	2	Novo Oriente de Minas	378	-17.41528	-41.21528	401
+oriente do piaui	2	Novo Oriente do Piauí	367	-6.4501	-41.92876	379
+oriente segunda seccion	1	Oriente 1ra. Sección	2281	18.33889	-93.20056	330
+origgio	0	Origgio	1466	45.59676	9.01645	387
+original nordvud	1	Original Northwood	3626	39.33982	-76.59678	277
+original northwood	0	Original Northwood	3626	39.33982	-76.59678	277
+origny	1	Origny-Sainte-Benoite	1016	49.83333	3.5	325
+	1	Origny-en-Thiérache	1016	49.89327	4.01644	317
+origny en thierache	0	Origny-en-Thiérache	1016	49.89327	4.01644	317
+origny sainte benoite	0	Origny-Sainte-Benoite	1016	49.83333	3.5	325
+origny sur le thon	1	Origny-en-Thiérache	1016	49.89327	4.01644	317
+origny sur oise	1	Origny-Sainte-Benoite	1016	49.83333	3.5	325
+oriheyi	1	Orhei	1921	47.38503	28.82535	440
+orihiv	1	Orikhiv	3593	47.57613	35.78333	416
+orihodos	1	Nazarje	3170	46.319	14.95012	295
+	1	Hodoš	3125	46.82178	16.32592	238
+orihuela	0	Orihuela	949	38.08483	-0.94401	501
+orihuela del tremedal	0	Orihuela del Tremedal	956	40.55	-1.65	278
+orihvesi	1	Orivesi	984	61.67766	24.3572	395
+orijak	1	Aurillac	1020	44.92539	2.43983	454
+orijivka	1	Orikhivka	3591	45.80679	28.90336	339
+orik	1	Orikum	70	40.32528	19.47139	342
+orikhiv	0	Orikhiv	3593	47.57613	35.78333	416
+orikhivka	0	Orikhivka	3591	45.80679	28.90336	339
+	0	Orikhivka	3597	48.29083	39.20306	322
+	0	Orikhivka	3595	49.96968	33.27312	321
+orikhove	0	Orikhove	3586	45.12944	33.6318	349
+orikhovi	2	Samary-Orikhovi	3604	51.84548	24.67517	304
+orikkai	0	Orīkkai	1363	12.80164	79.71106	410
+oriku	1	Orikum	70	40.32528	19.47139	342
+orikum	0	Orikum	70	40.32528	19.47139	342
+orikumi	1	Orikum	70	40.32528	19.47139	342
+orilak	1	Aurillac	1020	44.92539	2.43983	454
+orilija	1	Orillia	469	44.60868	-79.42068	449
+orilja del monte	1	Orilla del Monte	2271	19.65777	-97.29291	340
+orilla	2	La Orilla	2294	17.99583	-102.22694	430
+orilla del monte	0	Orilla del Monte	2271	19.65777	-97.29291	340
+orillia	0	Orillia	469	44.60868	-79.42068	449
+orillija	1	Orillia	469	44.60868	-79.42068	449
+orilske	0	Orilske	3588	48.58649	34.81417	342
+orimattila	0	Orimattila	998	60.80487	25.72964	419
+orimattila linn	1	Orimattila	998	60.80487	25.72964	419
+orimoዝ	1	Ormož	3068	46.4121	16.1522	334
+orin	1	Ovrīn	1418	35.5477	51.1282	425
+orinak	1	Aurignac	1027	43.21722	0.88168	309
+orinansavotta	1	Druzhnaya Gorka	2826	59.28018	30.12709	357
+orinc	1	Orange	155	-33.28397	149.10018	462
+orinda	0	Orinda	3656	37.87715	-122.17969	429
+orinda park	1	Orinda	3656	37.87715	-122.17969	429
+orindiuva	0	Orindiúva	373	-20.18222	-49.35139	378
+orindz	1	Orange	3656	33.78779	-117.85311	515
+	1	Orange	155	-33.28397	149.10018	462
+orindz grouv	1	Orange Grove	3618	27.95668	-97.93694	313
+orindz kouv	1	Orange Cove	3656	36.62439	-119.31373	398
+orindz lejk	1	Orange Lake	3645	41.53982	-74.0982	384
+orindzburg	1	Orangeburg	3645	41.04649	-73.94958	366
+orindzh	1	Orange	3656	33.78779	-117.85311	515
+orindzh kouv	1	Orange Cove	3656	36.62439	-119.31373	398
+orindzh uolk	1	Orange Walk	461	18.08124	-88.56328	418
+orindzhtri	1	Orangetree	3621	26.29286	-81.58842	365
+orindzhvil	1	Orangeville	3658	39.22719	-111.0535	315
+orindztri	1	Orangetree	3621	26.29286	-81.58842	365
+orindzvil	1	Orangeville	3658	39.22719	-111.0535	315
+orinik	1	Orynyn	3603	48.76071	26.39544	100
+orinin	1	Orynyn	3603	48.76071	26.39544	100
+orinjak	1	Aurignac	1027	43.21722	0.88168	309
+orinjus	1	Ourinhos	373	-22.97889	-49.87056	502
+orino	0	Orino	1466	45.88148	8.71563	287
+orinoco	2	Caicara del Orinoco	3723	7.63501	-66.16815	483
+orinoco a	0	Orinoco A	3846	-24.76259	31.06516	377
+orinoco b	0	Orinoco B	3846	-24.73137	31.06501	332
+orinoco c	0	Orinoco C	3846	-24.73987	31.10057	346
+orio	0	Orio	960	43.2787	-2.12537	366
+orio al serio	0	Orio al Serio	1466	45.6749	9.69083	322
+orio canavese	0	Orio Canavese	1467	45.32883	7.85991	291
+orio litta	0	Orio Litta	1466	45.16244	9.55447	330
+oriol	1	Orël	2793	52.96879	36.0791	548
+	1	Auriol	1026	43.37161	5.6341	399
+oriol bich	1	Oriole Beach	3621	30.37381	-87.09136	316
+oriola	1	Orihuela	949	38.08483	-0.94401	501
+oriolas	1	Orël	2793	52.96879	36.0791	548
+oriole	2	Villages of Oriole	3621	26.4623	-80.15282	368
+oriole beach	0	Oriole Beach	3621	30.37381	-87.09136	316
+oriolo	0	Oriolo	1456	40.0532	16.44663	334
+	1	Oriolo Romano	1469	42.16261	12.13859	349
+oriolo romano	0	Oriolo Romano	1469	42.16261	12.13859	349
+orion	0	Orion	2549	14.62056	120.58167	480
+	0	Orion	3633	41.35476	-90.38152	326
+	1	Lake Orion	3644	42.78448	-83.23966	349
+oriouela	1	Orihuela	949	38.08483	-0.94401	501
+oriovac	0	Oriovac	1249	45.16611	17.76	318
+oriovaci	1	Oriovac	1249	45.16611	17.76	318
+oripaa	0	Oripää	987	60.85	22.68333	312
+oripaeae	0	Oripää	987	60.85	22.68333	312
+oripjaa	1	Oripää	987	60.85	22.68333	312
+oris	0	Orís	964	42.05967	2.22066	100
+	1	Arys	1717	42.43015	68.8087	456
+orisaara	1	Orissaare	905	58.55917	23.08262	303
+orisaare	1	Orissaare	905	58.55917	23.08262	303
+orisaba	1	Orizaba	2271	18.85195	-97.09957	509
+	1	Orizaba	2292	23.9575	-104.07389	316
+orisabita	1	Orizabita	2273	20.58294	-99.20822	302
+orisar	1	Orissaare	905	58.55917	23.08262	303
+orisare	1	Orissaare	905	58.55917	23.08262	303
+orisje	0	Orišje	1244	45.40485	15.29114	169
+oriskani	1	Oriskany	3645	43.15729	-75.33267	314
+oriskany	0	Oriskany	3645	43.15729	-75.33267	314
+orisoain	0	Orísoain	958	42.60122	-1.60403	197
+orissaar	1	Orissaare	905	58.55917	23.08262	303
+orissaare	0	Orissaare	905	58.55917	23.08262	303
+orissare	1	Orissaare	905	58.55917	23.08262	303
+orista	0	Oristà	964	41.93333	2.06667	278
+oristagn	1	Arnoldstein	147	46.54611	13.71	332
+oristano	0	Oristano	1457	39.9036	8.59257	450
+oristanum	1	Oristano	1457	39.9036	8.59257	450
+oristany	1	Oristano	1457	39.9036	8.59257	450
+orita eruwa	0	Orita-Eruwa	2378	7.55632	3.44107	485
+orito	0	Orito	657	0.66749	-76.87297	476
+oritsji	1	Orichi	2789	58.40138	49.05982	389
+orituco	2	Altagracia de Orituco	3714	9.86005	-66.38139	483
+oriuehla	1	Orihuela	949	38.08483	-0.94401	501
+oriuela	1	Orihuela	949	38.08483	-0.94401	501
+orival	0	Orival	1023	49.72429	1.20512	304
+orivela	1	Orihuela	949	38.08483	-0.94401	501
+orivesi	0	Orivesi	984	61.67766	24.3572	395
+orivesi linn	1	Orivesi	984	61.67766	24.3572	395
+oriximina	0	Oriximiná	363	-1.76556	-55.86611	487
+oriyahovo	1	Oryahovo	283	43.73805	23.95874	370
+orizaba	0	Orizaba	2271	18.85195	-97.09957	509
+	0	Orizaba	2292	23.9575	-104.07389	316
+orizabita	0	Orizabita	2273	20.58294	-99.20822	302
+orizania	0	Orizânia	378	-20.50639	-42.21	393
+orizare	1	Orizari	2028	41.92262	22.44628	363
+	2	Šuto Orizare	2028	42.04	21.425	432
+orizari	0	Orizari	2028	41.92262	22.44628	363
+	2	Gorno Orizari	2038	41.68583	21.73475	330
+	2	Dolno Orizari	2073	41.05028	21.37944	310
+	2	Gorno Orizari	2073	41.05188	21.34548	302
+orizari i kotsjani	1	Orizari	2028	41.92262	22.44628	363
+orizatlan	1	San Felipe Orizatlán	2273	21.17106	-98.60776	383
+orizona	0	Orizona	381	-17.03139	-48.29583	420
+orjahovo	1	Oryahovo	283	43.73805	23.95874	370
+orjakhovo	1	Oryahovo	283	43.73805	23.95874	370
+orje	0	Ørje	2432	59.48023	11.66016	324
+orjechovo	1	Oryahovo	283	43.73805	23.95874	370
+orjechowo sujewo	1	Orekhovo-Zuyevo	2788	55.81242	38.99155	508
+orjekhovo	1	Oryahovo	283	43.73805	23.95874	370
+orjiv	1	Orzhiv	3602	50.75227	26.11907	358
+orjjes raisa	1	Sørreisa	2420	69.14527	18.15292	100
+orjol	1	Orël	2793	52.96879	36.0791	548
+	1	Auriol	1026	43.37161	5.6341	399
+orjol izumrud	1	Orël-Izumrud	2821	43.46005	39.92377	367
+orjonikidze	0	Orjonikidze	174	39.63571	47.71199	320
+	1	Vladikavkaz	2797	43.04101	44.66986	549
+orjonikidzeabad	1	Vahdat	3393	38.55632	69.01354	466	38.56° N 69.01° E
+orjonikidzeobod	1	Vahdat	3393	38.55632	69.01354	466	38.56° N 69.01° E
+orjytsia	1	Orzhytsya	3595	49.78949	32.69794	354
+ork	1	Cork	1328	51.89797	-8.47061	535
+orkanger	0	Orkanger	2429	63.30668	9.85025	391
+orkasitas	1	Horcasitas	2270	16.88874	-98.74612	327
+orkatt	1	Orcutt	3656	34.86526	-120.436	446
+orkelljunga	0	Örkelljunga	2932	56.28338	13.27773	372
+orkenez	1	Bağkonak	3460	38.2175	31.27222	302
+orkeny	0	Örkény	1276	47.12991	19.43324	369
+orkhanie	1	Botevgrad	273	42.90799	23.79274	432
+orkhej	1	Orhei	1921	47.38503	28.82535	440
+orkhey	1	Orhei	1921	47.38503	28.82535	440
+orkhomen	1	Orchomenós	1127	38.4929	22.97962	397
+orkhomenos	1	Orchomenós	1127	38.4929	22.97962	397
+orkhon	1	Orhon	2136	49.8325	106.13639	351
+	1	Nart	2135	49.145	105.38833	100
+	1	Mandal	2132	48.63111	103.52917	100
+orkhon tola	1	Orhontuul	2135	48.94972	104.97583	100
+orkhontola somon	1	Orhontuul	2135	48.94972	104.97583	100
+orkhontuul	1	Orhontuul	2135	48.94972	104.97583	100
+orkhus	1	Århus	770	56.15674	10.21076	546
+orkidlands estejts	1	Orchidlands Estates	3667	19.56084	-155.01527	345
+orkidlends estejts	1	Orchidlands Estates	3667	19.56084	-155.01527	345
+orkidlends istejts	1	Orchidlands Estates	3667	19.56084	-155.01527	345
+orknejskie	1	Orkney	3843	-26.98023	26.67272	504
+orkney	0	Orkney	3843	-26.98023	26.67272	504
+orkoen	1	Orkoien	958	42.8238	-1.70485	360
+orkof	1	Suveren	3461	39.80479	44.06151	353
+orkoien	0	Orkoien	958	42.8238	-1.70485	360
+orkojen	1	Orkoien	958	42.8238	-1.70485	360
+orl	1	Orlando	3621	28.53834	-81.37924	552
+orla	0	Orla	1389	23.72261	85.48862	376
+	0	Orla	2577	52.70546	23.33213	305
+	1	Ärla	2939	59.27983	16.67896	311
+	2	Neustadt an der Orla	744	50.7364	11.74619	386
+orlak	1	Strymonikó	1132	41.04144	23.31487	340
+orlamuende	0	Orlamünde	744	50.77486	11.51929	311
+orlamunde	0	Orlamünde	744	50.77486	11.51929	311
+orland	0	Orland	3656	39.74738	-122.19637	388
+	0	Orland	3643	44.57035	-68.73586	335
+	1	Orland Park	3633	41.63031	-87.85394	477
+	1	Oreland	3639	40.11844	-75.17768	375
+orland hills	0	Orland Hills	3633	41.58531	-87.84311	386
+orland park	0	Orland Park	3633	41.63031	-87.85394	477
+orlandas	1	Orlando	3621	28.53834	-81.37924	552
+orlandia	0	Orlândia	373	-20.72028	-47.88667	458
+orlando	0	Orlando	3621	28.53834	-81.37924	552
+	1	Orland	3656	39.74738	-122.19637	388
+orlanto	1	Orlando	3621	28.53834	-81.37924	552
+orlat	0	Orlat	2758	45.75	23.96667	351
+orlau	1	Orlová	742	49.84527	18.43011	444
+orle	0	Orle	2581	54.64022	18.17057	314
+	0	Orle	1238	45.68333	16.23333	191
+orlea	0	Orlea	2733	43.75	24.38333	366
+	2	Bucium-Orlea	2751	45.58333	22.96667	354
+	2	Sântămăria-Orlea	2751	45.58874	22.97042	299
+orlea noua	0	Orlea Nouă	2733	43.75522	24.35834	302
+orleaes	1	Orléans	1019	47.90248	1.90407	507
+orlean	1	Orléans	469	45.45732	-75.50433	510
+	1	Orléans	1019	47.90248	1.90407	507
+	1	Orleans	3642	41.78983	-69.98974	321
+orleana	1	Orléans	1019	47.90248	1.90407	507
+orleanas	1	Orléans	1019	47.90248	1.90407	507
+orleani	1	Orléans	1019	47.90248	1.90407	507
+orleano	1	Orléans	1019	47.90248	1.90407	507
+orleans	0	Orléans	469	45.45732	-75.50433	510
+	0	Orléans	1019	47.90248	1.90407	507
+	0	Orleans	374	-28.35889	-49.29139	437
+	0	Orleans	3622	38.66172	-86.45166	333
+	0	Orleans	3642	41.78983	-69.98974	321
+	1	Quartier d’Orléans	1969	18.06912	-63.03542	353
+	2	New Orleans	3625	29.95465	-90.07507	556
+orleans do sul	1	Orleans	374	-28.35889	-49.29139	437
+orleans of the north	1	Perrysburg	3627	41.557	-83.62716	433
+orleans parish	1	New Orleans	3625	29.95465	-90.07507	556
+orleans village	1	Orleans	3642	41.78983	-69.98974	321
+orleansville	1	Chlef	831	36.16525	1.33452	525
+orleat	0	Orléat	1020	45.86059	3.42083	326
+orlehnd	1	Orland	3656	39.74738	-122.19637	388
+	1	Orland	3643	44.57035	-68.73586	335
+orlehnd khills	1	Orland Hills	3633	41.58531	-87.84311	386
+orleix	0	Orleix	1027	43.27945	0.12043	325
+orlenbach	1	Oerlenbach	747	50.15	10.13333	373
+orlend	1	Oreland	3639	40.11844	-75.17768	375
+orlesti	0	Orleşti	2742	44.8	24.21667	353
+orlestii de sus	1	Orleşti	2742	44.8	24.21667	353
+orleton	0	Orleton	1038	52.3	-2.75	277
+orlhac	1	Aurillac	1020	44.92539	2.43983	454
+orli	1	Orly	1024	48.74792	2.39253	431
+orliakon	1	Strymonikó	1132	41.04144	23.31487	340
+orlianske	0	Orlianske	3593	47.3339	35.09869	347
+orlici	2	Ústí nad Orlicí	743	49.97387	16.39361	415
+	2	Týniště nad Orlicí	730	50.15136	16.0777	380
+	2	Kostelec nad Orlicí	730	50.12267	16.21319	379
+	2	Jablonné nad Orlicí	743	50.02964	16.60059	349
+	2	Doudleby nad Orlicí	730	50.10742	16.26131	326
+	2	Brandýs nad Orlicí	743	50.00194	16.28528	316
+	2	Čermná nad Orlicí	730	50.07495	16.13171	304
+	2	Albrechtice nad Orlicí	730	50.13979	16.06437	303
+orlickych horach	2	Rokytnice v Orlických Horách	730	50.16473	16.46567	333
+orlienas	0	Orliénas	1020	45.65886	4.71832	332
+orliens	1	Orléans	1019	47.90248	1.90407	507
+orlik	0	Orlik	2849	52.51537	99.82574	330
+	1	Orlyk	3595	48.85964	34.23279	325
+orline	1	Orlyne	3612	44.44685	33.77588	333
+orlinoe	1	Orlyne	3612	44.44685	33.77588	333
+orlins	1	Orleans	3642	41.78983	-69.98974	321
+orlivka	0	Orlivka	3591	45.31659	28.44046	349
+orlivske	1	Orlovskoye	3586	45.8107	33.97308	301
+orliwka	1	Orlivka	3591	45.31659	28.44046	349
+orlja	1	Orla	2577	52.70546	23.33213	305
+orljak	1	Strymonikó	1132	41.04144	23.31487	340
+orljanske	1	Orlianske	3593	47.3339	35.09869	347
+orljanskoe	1	Orlianske	3593	47.3339	35.09869	347
+orlod	1	Orlovat	2776	45.24171	20.58089	334
+orlos valscius	1	Orla	2577	52.70546	23.33213	305
+orlov	0	Orlov	2789	58.53917	48.89166	392
+	1	Orlove	3593	47.06816	35.58398	305
+orlov i russland	1	Orlov	2789	58.53917	48.89166	392
+orlova	0	Orlová	742	49.84527	18.43011	444
+orlovat	0	Orlovat	2776	45.24171	20.58089	334
+orlove	0	Orlove	3593	47.06816	35.58398	305
+orlovista	0	Orlovista	3621	28.53834	-81.46035	379
+orlovka	0	Orlovka	2805	44.69139	44.17444	351
+	1	Orlovskiy	2786	46.87441	42.05223	429
+	1	Orlivka	3591	45.31659	28.44046	349
+orlovo	0	Orlovo	2780	51.7592	39.5882	361
+	1	Orlove	3593	47.06816	35.58398	305
+orlovskaya	1	Orlovskiy	2786	46.87441	42.05223	429
+orlovskij	1	Orlovskiy	2786	46.87441	42.05223	429
+	1	Orlovskiy	2850	51.0419	114.84818	331
+orlovskiy	0	Orlovskiy	2786	46.87441	42.05223	429
+	0	Orlovskiy	2850	51.0419	114.84818	331
+orlovskoe	1	Orlovskoye	3586	45.8107	33.97308	301
+orlovskoye	0	Orlovskoye	3586	45.8107	33.97308	301
+orlow	1	Orlov	2789	58.53917	48.89166	392
+orlowa	1	Orlová	742	49.84527	18.43011	444
+orlu	0	Orlu	2373	5.79565	7.03513	397
+orlund	1	Orland	3656	39.74738	-122.19637	388
+orly	0	Orly	1024	48.74792	2.39253	431
+	0	Orły	2573	49.87107	22.80298	300
+orlyansk	1	Orlianske	3593	47.3339	35.09869	347
+orlyanske	1	Orlianske	3593	47.3339	35.09869	347
+orlyanskoye	1	Orlianske	3593	47.3339	35.09869	347
+orlyk	0	Orlyk	3595	48.85964	34.23279	325
+orlyne	0	Orlyne	3612	44.44685	33.77588	333
+orm	1	Northampton	1038	52.25	-0.88333	539
+ormaiztegi	0	Ormaiztegi	960	43.04339	-2.25673	100
+ormaiztegui	0	Ormaiztegi	960	43.04339	-2.25673	100
+ormalingen	0	Ormalingen	539	47.46936	7.87248	326
+orman	1	Furmanivka	3591	45.63562	29.2349	317
+orman adzhi	1	Kalinino	3586	45.74262	33.77676	322	45.74° N 33.78° E
+orman beshevli	1	Gorichevo	277	43.85	26.45	100
+ormankadi	0	Ormankadı	3483	40.14773	28.45182	302
+ormanli	0	Ormanlı	3503	41.39383	28.45256	302
+	0	Ormanlı	3504	41.16472	31.61417	100
+ormar	1	Urmary	2830	55.67894	47.94396	380
+ormara	0	Ormara	2568	25.21018	64.63626	412
+ormara tehsil	1	Ormara	2568	25.21018	64.63626	412
+ormara tesilas	1	Ormara	2568	25.21018	64.63626	412
+ormco	1	Ormoc	2546	11.00639	124.6075	538
+ormea	0	Ormea	1467	44.1487	7.91199	311
+ormeau	0	Ormeau	154	-27.76791	153.2428	385
+ormeau hills	0	Ormeau Hills	154	-27.79653	153.2567	319
+ormeaux	2	Dollard-Des Ormeaux	470	45.49452	-73.82419	469
+	2	Lumigny-Nesles-Ormeaux	1024	48.73333	2.95	316
+	2	Saint-Aubin-des-Ormeaux	1021	46.99194	-1.04316	309
+ormeignies	0	Ormeignies	256	50.59501	3.75183	305
+ormelle	0	Ormelle	1462	45.7778	12.42429	335
+ormenis	0	Ormeniş	2743	46.01667	25.55	352
+ormenyvaros	1	Gherla	2762	47.03333	23.91667	438
+ormes	0	Ormes	1019	47.94152	1.81823	351
+	2	Les Ormes	1015	46.97211	0.60608	319
+ormesby saint margaret	1	Ormesby St Margaret	1038	52.67506	1.6885	345
+ormesby st margaret	0	Ormesby St Margaret	1038	52.67506	1.6885	345
+ormesson	1	Ormesson-sur-Marne	1024	48.7863	2.54471	400
+ormesson sjur marn	1	Ormesson-sur-Marne	1024	48.7863	2.54471	400
+ormesson sur marne	0	Ormesson-sur-Marne	1024	48.7863	2.54471	400
+ormezo	1	Strážske	3175	48.8735	21.83668	362
+ormi	1	Qormi	2189	35.87601	14.472	423
+ormideia	1	Ormidhia	727	34.99176	33.77721	362
+ormidhia	0	Ormidhia	727	34.99176	33.77721	362
+ormidia	1	Ormidhia	727	34.99176	33.77721	362
+ormidya	1	Ormidhia	727	34.99176	33.77721	362
+ormigero	1	Hormigueros	2645	18.13968	-67.1274	408
+	1	Hormiguero	2285	25.68303	-103.34212	332
+ormigeros	1	Hormigueros	2645	18.13968	-67.1274	408
+ormilia	1	Ormýlia	1132	40.29451	23.54332	363
+ormilija	1	Ormýlia	1132	40.29451	23.54332	363
+ormingen	1	Oermingen	1018	49.00043	7.129	313
+ormiston	0	Ormiston	154	-27.51667	153.25	345
+	0	Ormiston	1039	55.91302	-2.93985	331
+ormiteia	1	Ormidhia	727	34.99176	33.77721	362
+ormitya	1	Ormidhia	727	34.99176	33.77721	362
+ormob	1	Ormož	3068	46.4121	16.1522	334
+ormoc	0	Ormoc	2546	11.00639	124.6075	538
+ormoc city	1	Ormoc	2546	11.00639	124.6075	538
+ormoc lakanbalen	1	Ormoc	2546	11.00639	124.6075	538
+ormok	1	Ormoc	2546	11.00639	124.6075	538
+ormond	0	Ormond	156	-37.904	145.039	362
+	1	Ormond Beach	3621	29.28581	-81.05589	461
+ormond beach	0	Ormond Beach	3621	29.28581	-81.05589	461
+ormond bi ze sea	1	Ormond-by-the-Sea	3621	29.34914	-81.06645	387
+ormond bich	1	Ormond Beach	3621	29.28581	-81.05589	461
+ormond by the sea	0	Ormond-by-the-Sea	3621	29.34914	-81.06645	387
+ormont	1	Gérardmer	1018	48.07346	6.87787	400
+ormos	1	Ormož	3068	46.4121	16.1522	334
+ormosbanya	0	Ormosbánya	1271	48.35	20.65	317
+ormosh	0	Ormosh	1604	39.94591	71.26086	100
+ormospuszta	1	Ormosbánya	1271	48.35	20.65	317
+ormoy	0	Ormoy	1024	48.57489	2.45206	312
+ormoz	0	Ormož	3068	46.4121	16.1522	334
+ormozhe	1	Ormož	3068	46.4121	16.1522	334
+ormsby	1	Mount Oliver	3639	40.41424	-79.98783	353
+ormsby place	0	Ormsby Place	468	53.49861	-113.64167	343
+ormskirk	0	Ormskirk	1038	53.56685	-2.88178	438
+ormstown	0	Ormstown	470	45.13338	-73.99922	324
+ormunk	1	Armonk	3645	41.12648	-73.71402	364
+ormy	2	Von Ormy	3618	29.28913	-98.64446	307
+ormylia	0	Ormýlia	1132	40.29451	23.54332	363
+orn	1	Oran	840	35.69906	-0.63588	590
+ornachos	1	Hornachos	948	38.55428	-6.06829	358
+ornacum	1	Ornans	1025	47.10749	6.14306	363
+ornaes	0	Ornäs	2941	60.50944	15.54128	304
+ornago	0	Ornago	1466	45.59987	9.42099	365
+ornain	2	Revigny-sur-Ornain	1018	48.83016	4.98558	357
+ornaisons	0	Ornaisons	1027	43.18093	2.83724	306
+ornak	1	Odzun	92	41.05321	44.61341	362
+ornan	1	Ornans	1025	47.10749	6.14306	363
+ornans	0	Ornans	1025	47.10749	6.14306	363
+ornas	0	Ornäs	2941	60.50944	15.54128	304
+ornavasso	0	Ornavasso	1467	45.96795	8.41584	349
+ornbau	0	Ornbau	747	49.17623	10.65797	324
+ornberget	1	Kotkavuori	989	60.1631	24.88414	359
+orne	1	Ornex	1020	46.2727	6.09982	347
+	2	Blainville-sur-Orne	1023	49.22913	-0.30061	366
+	2	Fleury-sur-Orne	1023	49.14851	-0.37508	365
+	2	Vitry-sur-Orne	1018	49.26595	6.11074	338
+	2	May-sur-Orne	1023	49.10107	-0.37471	326
+	2	Saint-André-sur-Orne	1023	49.11741	-0.38227	323
+	2	Clinchamps-sur-Orne	1023	49.07857	-0.40156	301
+ornek	0	Örnek	3527	40.59025	43.09142	336
+ornekkoy	1	Tepetarla	3503	41.14401	29.1466	362
+ornelas	1	San José de Gracia	2294	19.98959	-103.02148	398
+ornen	1	Hornaing	1016	50.36835	3.33707	348
+ornes	0	Ørnes	2427	66.86878	13.70579	321
+orneta	0	Orneta	2578	54.11483	20.13328	397
+ornex	0	Ornex	1020	46.2727	6.09982	347
+ornica	0	Ornica	1466	45.98892	9.57848	234
+ornitos	1	Hornitos	2271	19.46083	-96.42111	307
+ornontowice	0	Ornontowice	2579	50.19377	18.75435	372
+ornontowitz	1	Ornontowice	2579	50.19377	18.75435	372
+ornos	0	Ornós	1128	37.42391	25.32248	301
+ornovgay	1	Esso	2856	55.92736	158.70731	330
+ornskoldsvik	0	Örnsköldsvik	2942	63.29091	18.71525	451
+ornskolntsvik	1	Örnsköldsvik	2942	63.29091	18.71525	451
+orntou	1	Ordu	3511	40.97782	37.89047	536
+ornua le bur	1	Hornoy-le-Bourg	1016	49.85	1.9	318
+orny	0	Orny	549	46.66758	6.52639	100
+orny i sveits	1	Orny	549	46.66758	6.52639	100
+orny vd	1	Orny	549	46.66758	6.52639	100
+oro	1	Yŏnggwang-ŭp	1664	40.01833	127.45472	434
+	1	Yoro	1223	15.13824	-87.12838	420
+	1	Oroville	3663	48.93905	-119.43562	323
+	2	Cagayan de Oro	2552	8.48222	124.64722	587
+	2	Ciénaga de Oro	660	8.87443	-75.62028	425
+	2	General Fernández Oro	131	-38.95297	-67.92489	417
+	2	Río de Oro	659	8.29223	-73.3849	416
+	2	Minas de Oro	1229	14.79611	-87.34654	413
+	2	Concepción del Oro	2289	24.61317	-101.42048	386
+	2	Santa María del Oro	2292	25.94944	-105.36444	377
+	2	Santa María del Oro	2295	21.33352	-104.58685	365
+	2	San Francisco del Oro	2290	26.8632	-105.84838	363
+	2	Fuente de Oro	652	3.46263	-73.62162	356
+	2	San Francisco del Monte de Oro	133	-32.60029	-66.12713	352
+	2	Faja de Oro	2274	15.03309	-92.15625	337
+	2	Soyatlán del Oro	2288	20.30194	-104.28056	334
+	2	Zamora Pico de Oro	2274	16.33205	-90.7656	324
+	2	Nueva Tenochtitlán (Rizo de Oro)	2274	16.47639	-94.08056	322
+	2	Placeres del Oro	2270	18.23773	-100.90147	321
+	2	Agua de Oro	128	-31.06224	-64.30064	319
+	2	Navas de Oro	959	41.19627	-4.43754	316
+	2	Rizo de Oro	2274	15.97075	-92.48283	316
+	2	San Nicolás el Oro	2269	19.80523	-100.11926	316
+	2	Pascala del Oro	2270	17.05472	-98.80972	309
+	2	Mezquital del Oro	2289	21.21667	-103.36278	306
+	2	Ixtapan del Oro	2269	19.26225	-100.26407	299
+	2	Bustillo del Oro	959	41.6746	-5.46158	216
+	2	Salinas de Oro	958	42.77487	-1.88999	209
+	2	Quebrada de Oro	2479	8.03548	-81.38692	192
+	2	Playa de Oro	874	0.87582	-78.79493	100
+	2	San Juan del Oro	2504	-14.221	-69.15444	100
+	2	Santa María del Oro	2288	19.58626	-102.9088	100
+oro city	1	Leadville	3659	39.25082	-106.29252	342
+oro de hidalgo	1	El Oro de Hidalgo	2269	19.80216	-100.13052	376
+oro grosso	1	Coarsegold	3656	37.26217	-119.70098	327
+oro mount helix	2	Casa de Oro-Mount Helix	3656	32.76397	-116.96877	427
+oro pretas	1	Ouro Preto	378	-20.39484	-43.50517	489
+oro preto	1	Ouro Preto	378	-20.39484	-43.50517	489
+oro ri	1	Yŏnggwang-ŭp	1664	40.01833	127.45472	434
+oro up	1	Yŏnggwang-ŭp	1664	40.01833	127.45472	434
+oro vali	1	Oro Valley	3655	32.39091	-110.96649	466
+oro valley	0	Oro Valley	3655	32.39091	-110.96649	466
+oro vejli	1	Oro Valley	3655	32.39091	-110.96649	466
+oro verde	0	Oro Verde	117	-31.82462	-60.51633	341
+orobo	0	Orobó	360	-7.745	-35.60222	435
+oroboue	1	Arobo	568	6.89341	-3.85799	370
+oroco	0	Orocó	360	-8.61563	-39.60035	413
+orocovis	0	Orocovis	2661	18.2269	-66.391	298
+orocue	0	Orocué	648	4.79035	-71.33917	345
+orocuina	0	Orocuina	1234	13.48167	-87.105	322
+orodara	0	Orodara	269	10.98115	-4.91885	452
+orodel	0	Orodel	2753	44.23333	23.23333	308
+orodinum	1	Arad	2746	46.18333	21.31667	523
+orodo	0	Orodo	2373	5.61667	7.03333	393
+orofino	0	Orofino	3661	46.47935	-116.25514	349
+orofreana de sus	1	Oroftiana	2740	48.17758	26.34856	309
+oroftiana	0	Oroftiana	2740	48.17758	26.34856	309
+oroftiana de sus	1	Oroftiana	2740	48.17758	26.34856	309
+oroguieta	1	Oroquieta	2552	8.4859	123.8048	485
+orojo seko	1	Arroyo Seco	3657	36.51669	-105.56918	325
+orok	2	Ol Joro Orok	1573	-0.07473	36.36288	333
+oroklini	1	Voróklini	727	34.98138	33.65648	354
+orokovis	1	Orocovis	2661	18.2269	-66.391	298
+orokwevisi	1	Orocovis	2661	18.2269	-66.391	298
+orol	1	Auriol	1026	43.37161	5.6341	399
+	1	Sekili	3468	36.97876	37.67174	342
+	1	Ourol	962	42.87013	-7.61447	313
+orol bandari	1	Island Harbour	65	18.25601	-63.0102	100
+orolaunum	1	Arlon	256	49.68333	5.81667	442
+orom	1	Horom	86	40.65973	43.89032	334
+oromoc	1	Ormoc	2546	11.00639	124.6075	538
+oromocto	0	Oromocto	477	45.83512	-66.47917	395
+oron	0	Oron	2370	4.82171	8.23504	100
+	2	Esuk Oron	2370	4.80293	8.25341	505
+oron la ville	0	Oron-la-Ville	549	46.57094	6.82557	308
+oron town	1	Oron	2370	4.82171	8.23504	100
+oronccoy	0	Oronccoy	2511	-13.38028	-73.43528	100
+orong	0	Orong	2547	9.9373	122.829	383
+orono	0	Orono	3643	44.88312	-68.67198	398
+	0	Orono	3649	44.97135	-93.6044	390
+oronoco	0	Oronoco	3649	44.16608	-92.53491	316
+oronogo	0	Oronogo	3634	37.18839	-94.47023	339
+oronoko	1	Oronoco	3649	44.16608	-92.53491	316
+oronsk	1	Orońsko	2572	51.31339	20.99067	308
+oronske	1	Orońsko	2572	51.31339	20.99067	308
+oronsko	0	Orońsko	2572	51.31339	20.99067	308
+oronz	0	Oronz	958	42.86873	-1.09683	182
+oropendolas	0	Oropéndolas	1218	15.01667	-87.93333	313
+oropendolo	1	Oropéndolas	1218	15.01667	-87.93333	313
+oropesa	0	Oropesa	2503	-13.59454	-71.7636	361
+	0	Oropesa	951	39.91726	-5.17371	345
+	0	Oropesa	2510	-14.25611	-72.555	100
+	2	Herreruela de Oropesa	951	39.88928	-5.24279	272
+	2	Torralba de Oropesa	951	39.93384	-5.15404	244
+oropesa del mar	0	Oropesa del Mar	949	40.09134	0.14115	395
+oropesa y corchueta	1	Oropesa	951	39.91726	-5.17371	345
+oropesay corchuela	1	Oropesa	951	39.91726	-5.17371	345
+oropeza	1	Oropesa	2510	-14.25611	-72.555	100
+oropi	0	Oropi	2463	-37.83948	176.16105	340
+oropoli	0	Oropolí	1222	13.81667	-86.81667	378
+oropos	0	Oropós	1130	38.30326	23.75549	305
+	2	Néos Oropós	1131	39.15064	20.73636	314
+oropou	2	Markópoulo Oropoú	1130	38.2898	23.82475	337
+	2	Skála Oropoú	1130	38.31964	23.78763	316
+oropus	1	Oropós	1130	38.30326	23.75549	305
+oroqen zizhiqi	0	Oroqen Zizhiqi	636	50.56667	123.71667	479
+oroquieta	0	Oroquieta	2552	8.4859	123.8048	485
+oroquieta city	1	Oroquieta	2552	8.4859	123.8048	485
+oroquieta lakanbalen	1	Oroquieta	2552	8.4859	123.8048	485
+orora	1	Aurora	3659	39.72943	-104.83192	556
+	1	Aurora	469	44.00011	-79.46632	474
+	1	Aurora	3627	41.31755	-81.34539	420
+	1	Aurora	3634	36.97089	-93.71798	387
+	1	Aurora	3651	40.86723	-98.00422	365
+	1	Aurora	3622	39.057	-84.90134	357
+	1	Aurora	3649	47.52993	-92.23712	322
+	1	Aurora	3658	38.92219	-111.93409	302
+oros	0	Orós	365	-6.24444	-38.91361	433
+orosei	0	Orosei	1457	40.37826	9.69248	376
+orosh	0	Orosh	77	41.83333	20.08333	100
+oroshaza	0	Orosháza	1269	46.56667	20.66667	450
+	1	Rusovce	3181	48.05495	17.14457	334
+oroshazi	1	Orosháza	1269	46.56667	20.66667	450
+oroshi	1	Orosh	77	41.83333	20.08333	100
+oroshkhaza	1	Orosháza	1269	46.56667	20.66667	450
+orosi	0	Orosi	3656	36.54495	-119.28734	394
+	0	Orosi	677	9.79617	-83.85383	364
+oroska	1	Pohronský Ruskov	3179	47.97364	18.6563	308
+oroslane	1	Oroszlány	1284	47.48671	18.31225	431
+oroslavje	0	Oroslavje	1242	45.99672	15.91507	351
+oroso	0	Oroso	962	42.98333	-8.43333	381
+oroszhegy	1	Dealu	2748	46.4	25.3	359
+oroszin	1	Rusko Selo	2776	45.76291	20.57117	356
+oroszinezo	1	Rus	2745	47.28333	23.6	342
+oroszlany	0	Oroszlány	1284	47.48671	18.31225	431
+oroszmezo	1	Rus	2745	47.28333	23.6	342
+oroszmokra	1	Ruska Mokra	3599	48.35121	23.8987	318
+oroszvar	1	Rusovce	3181	48.05495	17.14457	334
+orota	0	Orota	2819	42.65915	46.53772	323
+orotava	1	La Orotava	952	28.39076	-16.52309	462
+	1	Puerto de la Cruz	952	28.41686	-16.55085	451
+orotelli	0	Orotelli	1457	40.30663	9.1215	333
+orotina	0	Orotina	674	9.91193	-84.52337	379
+orotoukan	1	Orotukan	2858	62.26392	151.6698	341
+orotukan	0	Orotukan	2858	62.26392	151.6698	341
+orotukanas	1	Orotukan	2858	62.26392	151.6698	341
+orovil	1	Oroville	3656	39.51394	-121.55776	421
+	1	Oroville	3663	48.93905	-119.43562	323
+orovill	1	Oroville	3656	39.51394	-121.55776	421
+orovill ist	1	Oroville East	3656	39.51126	-121.47519	392
+oroville	0	Oroville	3656	39.51394	-121.55776	421
+	0	Oroville	3663	48.93905	-119.43562	323
+	2	South Oroville	3656	39.481	-121.536	376
+oroville east	0	Oroville East	3656	39.51126	-121.47519	392
+oroville east cdp	1	Oroville East	3656	39.51126	-121.47519	392
+orowitz	1	Orahovica	1243	45.52954	17.87977	353
+oroya	1	La Oroya	2508	-11.51893	-75.89935	452
+orozay	1	Ruzayevka	2784	54.06004	44.94899	469
+orozbekov	1	Orozbekovo	1604	40.05689	71.66945	355
+orozbekovo	0	Orozbekovo	1604	40.05689	71.66945	355
+orozgan	1	Uruzgān	31	32.92775	66.63253	413
+orp	1	Orapa	439	-21.3115	25.37642	394
+orp jauche jandrain jandrenouille	1	Jandrain-Jandrenouille	256	50.67177	4.97801	308
+orp jauche noduwez	1	Noduwez	256	50.72863	4.96779	302
+orp le grand	0	Orp-le-Grand	256	50.70331	4.9891	340
+orpesa	1	Oropesa del Mar	949	40.09134	0.14115	395
+orphelinat	0	Orphelinat	2340	-22.28238	166.44437	285
+orpheum village	1	Paia	3667	20.90333	-156.36944	343
+orpi	0	Orpí	964	41.5187	1.57536	233
+orpington	0	Orpington	1038	51.37457	0.09785	418
+orpke	1	Arpke	754	52.38597	10.10047	347
+orpond	1	Orpund	540	47.13891	7.30775	340
+orpund	0	Orpund	540	47.13891	7.30775	340
+orq	1	Norwalk	3641	41.1176	-73.4079	495
+orqaliq	1	Arkalyk	1712	50.25031	66.90384	462
+orr	1	Kersey	3659	40.38748	-104.56163	320
+orradeen	1	Clinton	3627	40.92672	-81.6304	309
+orranteno	0	Orranteño	2290	28.18325	-105.33863	322
+orri la vil	1	Orry-la-Ville	1016	49.13345	2.51139	354
+orria	0	Orria	1461	40.29971	15.17116	280
+orrington	0	Orrington	3643	44.73118	-68.82643	357
+orrios	0	Orrios	956	40.58945	-0.98614	227
+orrisar	1	Orissaare	905	58.55917	23.08262	303
+orrissaar	1	Orissaare	905	58.55917	23.08262	303
+orrissar	1	Orissaare	905	58.55917	23.08262	303
+orrius	0	Òrrius	964	41.55	2.35	250
+orrnaes	1	Teeriniemi	982	63.09705	21.6959	318
+orrnas	1	Teeriniemi	982	63.09705	21.6959	318
+orroli	0	Orroli	1457	39.69237	9.24995	338
+orrsville	1	Pittsboro	3635	33.94039	-89.33757	232
+orrvill	1	Orrville	3627	40.84367	-81.76402	393
+orrville	0	Orrville	3627	40.84367	-81.76402	393
+orry	1	Orry-la-Ville	1016	49.13345	2.51139	354
+orry la ville	0	Orry-la-Ville	1016	49.13345	2.51139	354
+ors	1	Oulx	1467	45.03641	6.83372	336
+orsa	0	Orsa	2941	61.12034	14.6155	373
+	1	Orsha	459	54.51362	30.40365	501
+	1	Orsha	2777	56.91196	36.22862	336
+orsago	0	Orsago	1462	45.92965	12.42712	355
+orsaia	2	Torre Orsaia	1461	40.13277	15.4725	315
+orsan	0	Orsan	1027	44.13181	4.66594	306
+orsantia	0	Orsant’ia	1050	42.46777	41.67377	308
+orsara bormida	0	Orsara Bormida	1467	44.69015	8.56275	238
+orsara danno irpina	1	Orsara di Puglia	1460	41.28163	15.26765	340
+orsara di puglia	0	Orsara di Puglia	1460	41.28163	15.26765	340
+orsaria	0	Orsaria	1464	46.03862	13.38247	302
+orsay	0	Orsay	1024	48.69572	2.18727	425
+orscha	1	Orsha	459	54.51362	30.40365	501
+orschiw	1	Orzhiv	3602	50.75227	26.11907	358
+orscholz	0	Orscholz	758	49.50593	6.52502	356
+orschowa	1	Orşova	2763	44.72299	22.39619	409
+orschweier	1	Orschwihr	1018	47.93489	7.23304	302
+orschwihr	0	Orschwihr	1018	47.93489	7.23304	302
+orschwir	1	Orschwihr	1018	47.93489	7.23304	302
+orse	1	Orsay	1024	48.69572	2.18727	425
+orselim	1	Jerusalem	1332	31.76904	35.21633	599
+orsenigh	1	Orsenigo	1466	45.77839	9.17963	333
+orsenigo	0	Orsenigo	1466	45.77839	9.17963	333
+orsenigum	1	Orsenigo	1466	45.77839	9.17963	333
+orsera	1	Vrsar	1241	45.14917	13.60528	319
+	1	Andermatt	560	46.63565	8.59388	310
+orsett	0	Orsett	1038	51.51232	0.36753	311
+orsha	0	Orsha	459	54.51362	30.40365	501
+	0	Orsha	2777	56.91196	36.22862	336
+	1	Orsa	2941	61.12034	14.6155	373
+orsha pervaya	1	Orsha	2777	56.91196	36.22862	336
+orsham venn	1	Orchamps-Vennes	1025	47.13042	6.52468	322
+orshanka	0	Orshanka	2787	56.91729	47.89636	383
+orshava	1	Orşova	2763	44.72299	22.39619	409
+orshevtsy	1	Orshivtsi	3609	48.4196	25.63075	338
+orshi	1	Orchies	1016	50.46667	3.23333	389
+orshivci	1	Orshivtsi	3609	48.4196	25.63075	338
+orshivtsi	0	Orshivtsi	3609	48.4196	25.63075	338
+orshova	1	Orşova	2763	44.72299	22.39619	409
+orshovtsy	1	Orshivtsi	3609	48.4196	25.63075	338
+orshvir	1	Orschwihr	1018	47.93489	7.23304	302
+orsieres	0	Orsières	547	46.02903	7.14437	344
+orsin	1	Orcines	1020	45.78246	3.01234	351
+orsingen nencingen	1	Orsingen-Nenzingen	748	47.84272	8.95909	349
+orsingen nenzingen	0	Orsingen-Nenzingen	748	47.84272	8.95909	349
+orsja	1	Orsha	2777	56.91196	36.22862	336
+orsjanka	1	Orshanka	2787	56.91729	47.89636	383
+orsk	0	Orsk	2827	51.23206	58.48802	539
+orska	1	Orsk	2827	51.23206	58.48802	539
+orskas	1	Orsk	2827	51.23206	58.48802	539
+orski	1	Orsk	2827	51.23206	58.48802	539
+orsko	1	Orsk	2827	51.23206	58.48802	539
+orslev	0	Ørslev	767	55.04356	11.96792	326
+orsogna	0	Orsogna	1471	42.22344	14.28085	355
+orsomarso	0	Orsomarso	1456	39.7991	15.90748	297
+orsova	0	Orşova	2763	44.72299	22.39619	409
+orsta	0	Ørsta	2423	62.19983	6.12904	380
+orstad	0	Orstad	2425	58.78526	5.70411	387
+orsuiyeh	1	Orzū’īyeh	1439	28.45318	56.35994	384
+orsundsbro	0	Örsundsbro	2931	59.73333	17.3	312
+orsvaldum	1	Orvault	1021	47.27117	-1.62361	440
+orsza	1	Orsha	459	54.51362	30.40365	501
+	1	Orsha	2777	56.91196	36.22862	336
+orszagut	0	Országút	1277	47.51129	19.02691	377
+orszallas	1	Stanišić	2776	45.93895	19.16709	374
+orszentmiklos	1	Őrbottyán	1276	47.68711	19.28239	393
+ort	1	Ort im Innkreis	148	48.31654	13.43362	297
+ort im innkreis	0	Ort im Innkreis	148	48.31654	13.43362	297
+orta	0	Orta	3515	40.6242	33.10928	378
+	1	Horta	2689	38.53737	-28.62615	382
+	1	Cevizli	3469	37.01722	29.29861	352
+	1	Orta San Giulio	1467	45.79727	8.41437	284
+orta chioi	1	Horia	2750	45.01667	28.45	320
+orta di atella	0	Orta di Atella	1461	40.96441	14.26854	439
+orta keui	1	Ivaylovgrad	292	41.52672	26.1249	360
+orta kioi	1	Ivaylovgrad	292	41.52672	26.1249	360
+orta kioj	1	Ivaylovgrad	292	41.52672	26.1249	360
+orta koy	1	Ivaylovgrad	292	41.52672	26.1249	360
+orta kyoy	1	Ivaylovgrad	292	41.52672	26.1249	360
+orta nova	0	Orta Nova	1460	41.32879	15.70994	422
+orta quyu	1	Rykove	3610	46.33067	34.74855	355
+orta san giulio	0	Orta San Giulio	1467	45.79727	8.41437	284
+orta sobla	1	Partizanskoye	3586	44.83379	34.08465	332
+orta yaylya	1	Ahal	3413	38.21978	58.01605	421
+ortabag	0	Ortabağ	3482	37.39671	42.9101	330
+ortaca	0	Ortaca	3470	36.83915	28.76457	430
+	0	Ortaca	3465	37.47417	41.55596	342
+ortacalar	0	Ortacalar	3505	41.27896	41.37887	201
+ortacesus	0	Ortacesus	1457	39.53904	9.08695	297
+ortafa	1	Ortaffa	1027	42.58025	2.92502	308
+ortaffa	0	Ortaffa	1027	42.58025	2.92502	308
+ortahanak	1	Hanak	3517	41.23344	42.84037	371
+ortakand	1	Gladzor	82	39.7807	45.34729	340
+ortakapi	0	Ortakapı	3527	40.60324	43.09347	323
+ortakej	1	Ortaköy	3465	37.22296	40.78404	387
+	1	Ortaköy	3505	41.25104	41.98363	100
+ortakend	1	Gladzor	82	39.7807	45.34729	340
+ortakent	0	Ortakent	3456	40.39367	38.01028	100
+	1	Yalıkavak	3470	37.10528	27.29722	405
+ortakent yahsi	1	Ortyakent Yahşi	3470	37.04944	27.34833	100
+ortakilisa	1	Mayisyan	86	40.84715	43.83938	312
+ortaklar	0	Ortaklar	3477	37.88788	27.50234	100
+ortaklar nesetiye	1	Ortaklar	3477	37.88788	27.50234	100
+ortakoey	0	Ortaköy	3472	38.73728	34.03866	449
+	0	Ortaköy	3465	37.22296	40.78404	387
+	0	Ortaköy	3503	41.10154	28.37588	358
+	0	Ortaköy	3470	37.18193	28.42309	341
+	0	Ortaköy	3482	37.32783	43.28061	301
+	0	Ortaköy	3456	39.42153	36.23403	100
+	0	Ortaköy	3505	41.25104	41.98363	100
+	0	Ortaköy	3523	40.27352	35.25175	100
+	0	Ortaköy	3526	40.97305	30.67686	100
+	1	Ivaylovgrad	292	41.52672	26.1249	360
+	1	Altunhisar	3475	37.99159	34.37334	356
+ortakoi	1	Ivaylovgrad	292	41.52672	26.1249	360
+ortakoj	1	Ortaköy	3465	37.22296	40.78404	387
+ortakoy	0	Ortaköy	3472	38.73728	34.03866	449
+	0	Ortaköy	3465	37.22296	40.78404	387
+	0	Ortaköy	3503	41.10154	28.37588	358
+	0	Ortaköy	3470	37.18193	28.42309	341
+	0	Ortaköy	3482	37.32783	43.28061	301
+	0	Ortaköy	3456	39.42153	36.23403	100
+	0	Ortaköy	3505	41.25104	41.98363	100
+	0	Ortaköy	3523	40.27352	35.25175	100
+	0	Ortaköy	3526	40.97305	30.67686	100
+	1	Ivaylovgrad	292	41.52672	26.1249	360
+	1	Altunhisar	3475	37.99159	34.37334	356
+	1	Hemşin	3528	41.04777	40.8984	310
+	1	Ortakent	3456	40.39367	38.01028	100
+ortakoy bucak	1	Ortacalar	3505	41.27896	41.37887	201
+ortalan	1	Zemlyanichnoye	3586	44.97444	34.83553	283
+ortamahalle	1	Tonya	3508	40.88402	39.28486	416
+ortaovul	1	Ŭrtaowul	3694	41.18667	69.14528	415
+ortav	1	Jrashen	92	40.79028	44.18664	357
+orte	0	Orte	1469	42.46117	12.38635	359
+orte scalo	0	Orte Scalo	1469	42.43483	12.40783	351
+ortega	0	Ortega	653	3.93429	-75.21989	384
+	2	Cerro de Ortega	2296	18.75017	-103.719	388
+	2	Villa González Ortega	2289	22.51312	-101.91395	379
+	2	Gonzales Ortega	2289	23.18056	-102.47589	362
+	2	Teúl de González Ortega	2289	21.46381	-103.46098	353
+	2	González Ortega	2272	19.34268	-97.27023	331
+	2	Alicún de Ortega	947	37.60898	-3.13648	276
+ortega san mateo	2	J. Jesús González Ortega (San Mateo)	2289	22.88722	-103.48528	305
+ortelle	0	Ortelle	1460	40.03371	18.39125	301
+ortelsberg	1	Szczytno	2578	53.56259	20.98747	442
+ortelsburg	1	Szczytno	2578	53.56259	20.98747	442
+ortenberg	0	Ortenberg	746	50.35584	9.05602	396
+	0	Ortenberg	748	48.45158	7.97178	352
+ortenburg	0	Ortenburg	747	48.54597	13.2225	386
+	1	Ortenberg	746	50.35584	9.05602	396
+ortes	1	Orthez	1015	43.48834	-0.77266	407
+ortesium	1	Orthez	1015	43.48834	-0.77266	407
+ortez	1	Orthez	1015	43.48834	-0.77266	407
+ortezzano	0	Ortezzano	1472	43.03042	13.60531	248
+ortgraben	0	Ortgraben	145	47.45	16.05	312
+orth	1	Orth an der Donau	143	48.14524	16.70089	335
+	1	Ort im Innkreis	148	48.31654	13.43362	297
+orth a d donau	1	Orth an der Donau	143	48.14524	16.70089	335
+orth an der donau	0	Orth an der Donau	143	48.14524	16.70089	335
+orthe	1	Orthez	1015	43.48834	-0.77266	407
+orthen	0	Orthen	2412	51.70613	5.30468	288
+orthez	0	Orthez	1015	43.48834	-0.77266	407
+ortheze	1	Orthez	1015	43.48834	-0.77266	407
+orti	0	Orti	1467	44.9282	8.62379	331
+ortiga	2	La Ortiga	2286	19.96222	-101.00056	310
+ortigeira	1	Ortigueira	376	-24.20833	-50.94944	434
+ortignano raggiolo	0	Ortignano Raggiolo	1470	43.67995	11.74883	294
+ortigos de pestano	1	Ortigosa de Pestaño	959	41.08741	-4.39516	206
+ortigosa	0	Ortigosa	961	42.17568	-2.70513	100
+ortigosa de cameros	1	Ortigosa	961	42.17568	-2.70513	100
+ortigosa de pestano	0	Ortigosa de Pestaño	959	41.08741	-4.39516	206
+ortigosa del monte	0	Ortigosa del Monte	959	40.84182	-4.17724	267
+ortigueira	0	Ortigueira	376	-24.20833	-50.94944	434
+	1	Santa Marta de Ortigueira	962	43.68333	-7.85	388

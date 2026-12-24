@@ -1,0 +1,1102 @@
+#9b12d0181f73
+saint hilaire	1	Saint-Hilaire-Saint-Mesmin	1019	47.86614	1.83351	341
+	1	Saint-Hilaire-du-Rosier	1020	45.09942	5.24946	328
+	1	Saint-Hilaire-des-Loges	1021	46.4714	-0.66437	325
+	1	Saint-Hilaire-de-Clisson	1021	47.06197	-1.30946	325
+	1	Saint-Hilaire-de-Chaléons	1021	47.10328	-1.86577	325
+	1	Saint-Hilaire-lez-Cambrai	1016	50.18419	3.41327	323
+	1	Saint-Hilaire-Petitville	1023	49.3025	-1.21995	315
+	1	Saint-Hilaire-la-Palud	1015	46.26391	-0.71313	314
+	1	Saint-Hilaire-de-la-Côte	1020	45.39162	5.3159	309
+	1	Saint-Hilaire-de-Villefranche	1015	45.85053	-0.52966	306
+	2	Mont-Saint-Hilaire	470	45.56515	-73.1868	420
+	2	Barbezieux-Saint-Hilaire	1015	45.47265	-0.15218	372
+	2	Fargues-Saint-Hilaire	1015	44.82383	-0.44495	313
+saint hilaire de brethmas	0	Saint-Hilaire-de-Brethmas	1027	44.08114	4.1247	360
+saint hilaire de chaleons	0	Saint-Hilaire-de-Chaléons	1021	47.10328	-1.86577	325
+saint hilaire de clisson	0	Saint-Hilaire-de-Clisson	1021	47.06197	-1.30946	325
+saint hilaire de la cote	0	Saint-Hilaire-de-la-Côte	1020	45.39162	5.3159	309
+saint hilaire de loulay	0	Saint-Hilaire-de-Loulay	1021	47.0019	-1.33079	359
+saint hilaire de riez	0	Saint-Hilaire-de-Riez	1021	46.72106	-1.94594	397
+saint hilaire de talmont	0	Saint-Hilaire de Talmont	1021	46.47006	-1.60332	376
+saint hilaire de villefranche	0	Saint-Hilaire-de-Villefranche	1015	45.85053	-0.52966	306
+saint hilaire des loges	0	Saint-Hilaire-des-Loges	1021	46.4714	-0.66437	325
+saint hilaire du bois	1	Saint-Hilaire-de-Clisson	1021	47.06197	-1.30946	325
+saint hilaire du harcouet	0	Saint-Hilaire-du-Harcouët	1023	48.577	-1.09004	369
+saint hilaire du harcout	1	Saint-Hilaire-du-Harcouët	1023	48.577	-1.09004	369
+saint hilaire du rosier	0	Saint-Hilaire-du-Rosier	1020	45.09942	5.24946	328
+saint hilaire du touvet	1	Saint-Hilaire	1020	45.3	5.88333	327
+saint hilaire la pallud	1	Saint-Hilaire-la-Palud	1015	46.26391	-0.71313	314
+saint hilaire la palud	0	Saint-Hilaire-la-Palud	1015	46.26391	-0.71313	314
+saint hilaire lez cambrai	0	Saint-Hilaire-lez-Cambrai	1016	50.18419	3.41327	323
+saint hilaire petitville	0	Saint-Hilaire-Petitville	1023	49.3025	-1.21995	315
+saint hilaire saint mesmin	0	Saint-Hilaire-Saint-Mesmin	1019	47.86614	1.83351	341
+saint hippolyte	0	Saint-Hippolyte	470	45.93338	-74.0159	391
+	0	Saint-Hippolyte	1027	42.78461	2.96668	331
+	0	Saint-Hippolyte	1015	45.91857	-0.89289	310
+	0	Saint-Hippolyte	1018	48.23156	7.37121	305
+	0	Saint-Hippolyte	1025	47.3188	6.81617	304
+	1	Saint-Hippolyte-du-Fort	1027	43.96562	3.85597	357
+saint hippolyte du fort	0	Saint-Hippolyte-du-Fort	1027	43.96562	3.85597	357
+saint honore	0	Saint-Honoré	470	48.53338	-71.08236	381
+saint hubert	0	Saint-Hubert	470	45.50008	-73.41583	462
+	0	Saint-Hubert	256	50.02668	5.37401	374
+	0	Saint Hubert	2238	-20.36417	57.63833	362
+	1	Banatsko Veliko Selo	2776	45.81961	20.60772	352
+saint hyacinthe	0	Saint-Hyacinthe	470	45.63076	-72.95699	470
+saint ignace	0	Saint Ignace	3644	45.86614	-84.72751	339
+saint ignace de loyola	0	Saint-Ignace-de-Loyola	470	46.06292	-73.12993	331
+saint imbert	2	Chantenay-Saint-Imbert	1025	46.73333	3.18333	308
+saint imier	0	Saint-Imier	540	47.15284	6.99692	372
+saint innocent	2	Brison-Saint-Innocent	1020	45.7244	5.88895	331
+saint isidore	0	Saint-Isidore	470	46.58234	-71.09019	352	Chaudière-Appalaches
+	0	Saint-Isidore	470	45.30008	-73.67998	344	Montérégie
+	0	Saint-Isidore	470	47.43345	-79.29965	305	Abitibi-Témiscamingue
+saint isidore de laprairie	1	Saint-Isidore	470	45.30008	-73.67998	344	Montérégie
+saint ismier	0	Saint-Ismier	1020	45.25227	5.83073	382
+saint iuan	1	San Juan	2636	18.46633	-66.10572	592
+saint ives	0	Saint Ives	1038	52.33251	-0.07656	423
+	0	Saint Ives	155	-33.72976	151.15977	396
+	1	St Ives	1038	50.20861	-5.4875	373
+saint jacob	0	Saint Jacob	3633	38.71394	-89.76815	304
+saint jacobs	1	Saint Jacob	3633	38.71394	-89.76815	304
+saint jacques	0	Saint-Jacques	470	45.94867	-73.57026	100
+	1	Saint-Jacques-de-la-Lande	1022	48.0647	-1.72088	393
+	1	Saint-Jacques-sur-Darnétal	1023	49.4398	1.20359	341
+saint jacques de compostelle	1	Santiago de Compostela	962	42.88052	-8.54569	500
+saint jacques de la lande	0	Saint-Jacques-de-la-Lande	1022	48.0647	-1.72088	393
+saint jacques le mineur	0	Saint-Jacques-le-Mineur	470	45.28338	-73.41587	323
+saint jacques sur darnetal	0	Saint-Jacques-sur-Darnétal	1023	49.4398	1.20359	341
+saint jacut les pins	0	Saint-Jacut-les-Pins	1022	47.68543	-2.21473	323
+saint jago de la vega	1	Spanish Town	1487	17.99107	-76.95742	516
+saint james	0	Saint James	3645	40.87899	-73.15678	413
+	0	Saint James	1693	19.26713	-81.28887	394
+	0	Saint James	3649	43.98246	-94.62692	366
+	0	Saint James	3634	37.99726	-91.61432	363
+	0	Saint James	3636	33.92934	-78.11638	350
+	0	Saint-James	1023	48.5218	-1.32629	348
+	0	Saint James	3626	39.5626	-77.75805	347
+	0	Saint-James	1969	18.06454	-63.08554	324
+	1	Vũng Tàu	3746	10.34599	107.08426	567
+saint james city	0	Saint James City	3621	26.49758	-82.07843	358
+saint james station	1	Saint James	3626	39.5626	-77.75805	347
+saint jamesville	1	Saint James	3645	40.87899	-73.15678	413
+saint jans cappel	0	Saint-Jans-Cappel	1016	50.76387	2.72227	318
+saint janvier de joly	0	Saint-Janvier-de-Joly	470	46.48379	-71.66603	304
+saint jean	0	Saint-Jean	1027	43.66519	1.50459	396
+	0	Saint-Jean	1021	47.24553	-0.38413	317
+	1	St. John's	476	47.56494	-52.70931	504
+	1	Saint John	477	45.27076	-66.05616	486
+	1	Saint-Jean-de-la-Ruelle	1019	47.91127	1.86483	424
+	1	Saint-Jean-de-Luz	1015	43.38871	-1.66267	416
+	1	Saint-Jean-de-Maurienne	1020	45.27534	6.35293	398
+	1	Saint-Jean-de-Védas	1027	43.57759	3.82603	396
+	1	Saint-Jean-de-Monts	1021	46.79313	-2.06076	387
+	1	Saint-Jean-de-Boiseau	1021	47.19424	-1.72485	369
+	1	Saint-Jean-de-Bournay	1020	45.50093	5.13818	363
+	1	Saint-Jean-en-Royans	1020	45.01968	5.29223	349
+	1	Saint John	1476	49.24556	-2.13861	349
+	1	Saint-Jean-du-Gard	1027	44.10505	3.88584	347
+	1	Saint-Jean-de-Moirans	1020	45.34506	5.58536	346
+	1	Saint-Jean-Brévelay	1022	47.84507	-2.72293	342
+	1	Saint-Jean-de-Muzols	1020	45.08179	4.81396	340
+	1	Saint-Jean-du-Falga	1027	43.08647	1.6278	339
+	1	Saint-Jean-Cap-Ferrat	1026	43.68843	7.33361	333
+	1	Saint-Jean-de-Liversay	1015	46.26912	-0.87549	326
+	1	Saint-Jean-des-Mauvrets	1021	47.39857	-0.44929	319
+	1	Saint-Jean-le-Vieux	1020	46.03005	5.38798	318
+	1	Saint-Jean-la-Poterie	1022	47.63618	-2.12603	317
+	1	Saint-Jean-de-Thouars	1015	46.96392	-0.21161	315
+	1	Saint-Jean-de-Sauves	1015	46.84065	0.09224	315
+	1	Saint-Jean-de-Niost	1020	45.83333	5.21667	314
+	1	Saint-Jean-les-Deux-Jumeaux	1024	48.9514	3.01959	313
+	1	Saint-Jean-du-Cardonnay	1023	49.50455	1.0114	313
+	1	Saint-Jean-de-Losne	1025	47.10247	5.26556	312
+	1	Saint-Jean-de-Gonville	1020	46.21298	5.95047	312
+	1	Saint-Jean-de-Fos	1027	43.70065	3.55132	312
+	1	Saint-Jean-sur-Mayenne	1021	48.13318	-0.75277	310
+	1	Saint-Jean-des-Champs	1023	48.828	-1.46487	306
+	1	Saint-Jean-de-Sixt	1020	45.92312	6.4118	305
+	1	Saint-Jean-sur-Veyle	1020	46.25902	4.91712	303
+	1	Saint-Jean-de-Soudain	1020	45.5677	5.4288	303
+	1	Sint-Jan	255	50.86503	2.90478	301
+	1	Saint-Jean-sur-Couesnon	1022	48.28988	-1.36911	301
+	2	Molenbeek-Saint-Jean	257	50.8499	4.31248	499
+	2	Masnuy-Saint-Jean	256	50.53209	3.94032	343
+	2	La Motte-Saint-Jean	1025	46.49594	3.96396	308
+	2	Gressoney-Saint-Jean	1474	45.77272	7.82802	261
+saint jean baptiste	0	Saint-Jean-Baptiste	470	45.3806	-74.0121	323
+saint jean bonnefonds	0	Saint-Jean-Bonnefonds	1020	45.45609	4.44223	378
+saint jean brevalay	1	Saint-Jean-Brévelay	1022	47.84507	-2.72293	342
+saint jean brevelay	0	Saint-Jean-Brévelay	1022	47.84507	-2.72293	342
+saint jean cap ferrat	0	Saint-Jean-Cap-Ferrat	1026	43.68843	7.33361	333
+saint jean dacre	1	Acre	1331	32.92814	35.07647	472
+saint jean dangely	0	Saint-Jean-d'Angély	1015	45.94408	-0.52133	385
+saint jean daulps	0	Saint-Jean-d'Aulps	1020	46.23438	6.65327	307
+saint jean de boiseau	0	Saint-Jean-de-Boiseau	1021	47.19424	-1.72485	369
+saint jean de bournay	0	Saint-Jean-de-Bournay	1020	45.50093	5.13818	363
+saint jean de braye	0	Saint-Jean-de-Braye	1019	47.91303	1.97705	430
+saint jean de fedala	1	Beni Yakhlef	1902	33.68407	-7.33924	429
+saint jean de fos	0	Saint-Jean-de-Fos	1027	43.70065	3.55132	312
+saint jean de gonville	0	Saint-Jean-de-Gonville	1020	46.21298	5.95047	312
+saint jean de la ruelle	0	Saint-Jean-de-la-Ruelle	1019	47.91127	1.86483	424
+saint jean de liversay	0	Saint-Jean-de-Liversay	1015	46.26912	-0.87549	326
+saint jean de losne	0	Saint-Jean-de-Losne	1025	47.10247	5.26556	312
+saint jean de luz	0	Saint-Jean-de-Luz	1015	43.38871	-1.66267	416
+saint jean de matha	0	Saint-Jean-de-Matha	470	46.23147	-73.53416	369
+saint jean de maurienne	0	Saint-Jean-de-Maurienne	1020	45.27534	6.35293	398
+saint jean de moirans	0	Saint-Jean-de-Moirans	1020	45.34506	5.58536	346
+saint jean de monts	0	Saint-Jean-de-Monts	1021	46.79313	-2.06076	387
+saint jean de muzols	0	Saint-Jean-de-Muzols	1020	45.08179	4.81396	340
+saint jean de niost	0	Saint-Jean-de-Niost	1020	45.83333	5.21667	314
+saint jean de sauves	0	Saint-Jean-de-Sauves	1015	46.84065	0.09224	315
+saint jean de sixt	0	Saint-Jean-de-Sixt	1020	45.92312	6.4118	305
+saint jean de soudain	0	Saint-Jean-de-Soudain	1020	45.5677	5.4288	303
+saint jean de soudin	1	Saint-Jean-de-Soudain	1020	45.5677	5.4288	303
+saint jean de terre neuve	1	St. John's	476	47.56494	-52.70931	504
+saint jean de thouars	0	Saint-Jean-de-Thouars	1015	46.96392	-0.21161	315
+saint jean de vedas	0	Saint-Jean-de-Védas	1027	43.57759	3.82603	396
+saint jean des baisants	0	Saint-Jean-des-Baisants	1023	49.09371	-0.97289	301
+saint jean des champs	0	Saint-Jean-des-Champs	1023	48.828	-1.46487	306
+saint jean des mauvrets	0	Saint-Jean-des-Mauvrets	1021	47.39857	-0.44929	319
+saint jean dillac	0	Saint-Jean-d'Illac	1015	44.80978	-0.78394	383
+saint jean du cardonnay	0	Saint-Jean-du-Cardonnay	1023	49.50455	1.0114	313
+saint jean du desert	0	Saint-Jean du Désert	1026	43.29331	5.42134	328
+saint jean du falga	0	Saint-Jean-du-Falga	1027	43.08647	1.6278	339
+saint jean du gard	0	Saint-Jean-du-Gard	1027	44.10505	3.88584	347
+saint jean en royans	0	Saint-Jean-en-Royans	1020	45.01968	5.29223	349
+saint jean in eremo	1	Sint-Jan-in-Eremo	255	51.27161	3.58062	305
+saint jean la poterie	0	Saint-Jean-la-Poterie	1022	47.63618	-2.12603	317
+saint jean le blanc	0	Saint-Jean-le-Blanc	1019	47.89327	1.9154	396
+saint jean le vieux	0	Saint-Jean-le-Vieux	1020	46.03005	5.38798	318
+saint jean les deux jumeaux	0	Saint-Jean-les-Deux-Jumeaux	1024	48.9514	3.01959	313
+saint jean pied de port	0	Saint-Jean-Pied-de-Port	1015	43.16473	-1.23729	326
+saint jean pla de corts	1	St. Jean-Pla-de-Corts	1027	42.51069	2.79091	329
+saint jean port joli	1	St-Jean-Port-Joli	470	47.21418	-70.26969	352
+saint jean sur couesnon	0	Saint-Jean-sur-Couesnon	1022	48.28988	-1.36911	301
+saint jean sur mayenne	0	Saint-Jean-sur-Mayenne	1021	48.13318	-0.75277	310
+saint jean sur mer	1	Le Havre	1023	49.49346	0.10785	527
+saint jean sur richelieu	0	Saint-Jean-sur-Richelieu	470	45.30713	-73.26259	499
+saint jean sur veyle	0	Saint-Jean-sur-Veyle	1020	46.25902	4.91712	303
+saint jeannet	0	Saint-Jeannet	1026	43.74718	7.14299	358
+saint jeoire	0	Saint-Jeoire	1020	46.13733	6.46172	348
+saint jeoire en faucigny	1	Saint-Jeoire	1020	46.13733	6.46172	348
+saint jeoire faucigny	1	Saint-Jeoire	1020	46.13733	6.46172	348
+saint jerome	0	Saint-Jérôme	470	45.78036	-74.00365	474
+	0	Saint-Jérôme	1026	43.33404	5.41733	370
+saint jo	0	Saint Jo	3618	33.69483	-97.52252	302
+saint joachim	0	Saint-Joachim	1021	47.38234	-2.20133	361
+	0	Saint-Joachim	470	47.05636	-70.85598	316
+saint job in t goor	1	Sint-Job-in-'t-Goor	255	51.29907	4.57289	393
+saint joe	2	Port Saint Joe	3621	29.81188	-85.30297	354
+saint joe mines	1	Bonne Terre	3634	37.92311	-90.5554	385
+saint joesph	1	Joseph City	3655	34.95586	-110.33401	314
+saint johm	1	Saint Johns	3634	38.71338	-90.34317	389
+saint john	0	Saint John	477	45.27076	-66.05616	486
+	0	Saint John	3622	41.45004	-87.47004	417
+	0	Saint John	3634	38.71484	-90.34627	382
+	0	Saint John	1476	49.24556	-2.13861	349
+	0	Saint John	3623	38.00224	-98.76009	312
+	1	St. John's	476	47.56494	-52.70931	504
+	1	Saint John’s	51	17.12096	-61.84329	501
+	1	Saint Johns	3634	38.71338	-90.34317	389
+	1	Highwood	3633	42.19975	-87.80923	373
+	1	Saint Johns	3655	34.50587	-109.36093	354
+	1	Edgard	3625	30.04326	-90.56009	339
+	2	Port Saint John	3621	28.47695	-80.78867	409
+	2	Peasedown Saint John	1038	51.31667	-2.42417	380
+	2	Uptown Saint John	477	45.2728	-66.05945	362
+	2	Terrington Saint John	1038	52.70546	0.27389	324
+saint john baptist	1	Marakabeis	1796	-29.54498	28.14148	322
+saint john de porto rico	1	San Juan	2636	18.46633	-66.10572	592
+saint john east	0	Saint John East	477	45.2878	-66.04066	416
+saint john north end	1	North End	477	45.27017	-66.08137	343
+saint john settlement	1	Edgard	3625	30.04326	-90.56009	339
+saint john west	0	Saint John West	477	45.25937	-66.07776	418
+saint johns	0	Saint John’s	51	17.12096	-61.84329	501
+	0	Saint Johns	3644	43.00114	-84.55915	390
+	0	Saint Johns	3634	38.71338	-90.34317	389
+	0	Saint Johns	3655	34.50587	-109.36093	354
+	0	Saint Johns	2454	-36.8682	174.84019	350
+	1	St. John's	476	47.56494	-52.70931	504
+	1	Saint John	1476	49.24556	-2.13861	349
+	2	Port Saint John’s	3848	-31.62291	29.54477	377
+saint johns church	1	Saint John	1476	49.24556	-2.13861	349
+saint johns station	1	Saint Johns	3634	38.71338	-90.34317	389
+saint johns village	1	Saint Johns	3644	43.00114	-84.55915	390
+saint johnsbury	0	Saint Johnsbury	3654	44.41922	-72.01509	379
+saint johnsbury plain	1	Saint Johnsbury	3654	44.41922	-72.01509	379
+saint johnstown	1	Greenwood	3620	38.80706	-75.59132	303
+saint johnsville	0	Saint Johnsville	3645	42.99813	-74.68292	324
+saint jorioz	0	Saint-Jorioz	1020	45.83074	6.15792	375
+saint jory	0	Saint-Jory	1027	43.74146	1.37089	366
+saint joseph	0	Saint Joseph	3634	39.76861	-94.84663	489
+	0	Saint-Joseph	2732	-21.3777	55.61691	459
+	0	Saint-Joseph	2145	14.67099	-61.03905	423
+	0	Saint Joseph	3644	42.10976	-86.48002	392
+	0	Saint Joseph	3649	45.56496	-94.31833	382
+	0	Saint Joseph	3633	40.1117	-88.0417	360
+	0	Saint-Joseph	1026	43.34617	5.37976	342
+	0	Saint-Joseph	470	45.95817	-73.22025	341
+	0	Saint Joseph	773	15.4061	-61.42374	334
+	0	Saint-Joseph	1020	45.55757	4.62076	325
+	0	Saint Joseph	3625	31.91849	-91.23345	307
+	1	Three Rivers	3644	41.94394	-85.63249	389
+	1	Saint-Joseph-de-Rivière	1020	45.37572	5.69643	305
+saint joseph de beauce	0	Saint-Joseph-de-Beauce	470	46.3	-70.86667	370
+saint joseph de coleraine	0	Saint-Joseph-de-Coleraine	470	45.96677	-71.36577	312
+saint joseph de riviere	0	Saint-Joseph-de-Rivière	1020	45.37572	5.69643	305
+saint joseph de sorel	0	Saint-Joseph-de-Sorel	470	46.03336	-73.11585	320
+saint joseph du lac	0	Saint-Joseph-du-Lac	470	45.53338	-73.9992	379
+saint josephs	0	Saint Josephs	3626	39.28535	-76.67516	291
+	1	South Bend	3622	41.68338	-86.25001	501
+	1	Lubwe	3850	-11.11654	29.64619	410
+saint josse	0	Saint-Josse	1016	50.46801	1.6618	304
+saint josse ten noode	0	Saint-Josse-ten-Noode	257	50.8538	4.37282	444
+saint josse ten noode sint joost ten node	1	Saint-Josse-ten-Noode	257	50.8538	4.37282	444
+saint jouan	1	Saint-Jouan-des-Guérets	1022	48.5989	-1.97361	344
+saint jouan des guerets	0	Saint-Jouan-des-Guérets	1022	48.5989	-1.97361	344
+saint jouin	1	Saint-Jouin-Bruneval	1023	49.64275	0.164	321
+saint jouin bruneval	0	Saint-Jouin-Bruneval	1023	49.64275	0.164	321
+saint jouin sur mer	1	Saint-Jouin-Bruneval	1023	49.64275	0.164	321
+saint jouvent	0	Saint-Jouvent	1015	45.95749	1.20472	316
+saint juery	0	Saint-Juéry	1027	43.94838	2.20913	385
+saint juery les azalate	1	Saint-Juéry	1027	43.94838	2.20913	385
+saint julian	1	San Ġiljan	2183	35.91839	14.48977	414
+saint julians	1	San Ġiljan	2183	35.91839	14.48977	414
+saint julien	0	Saint-Julien	1026	43.31334	5.44935	370	Bouches-du-Rhône
+	0	Saint Julien	2237	-20.208	57.676	350
+	0	Saint-Julien	1022	48.45219	-2.81462	328
+	0	Saint-Julien	1026	43.691	5.90719	322	Var
+	0	Saint-Julien	1025	47.40029	5.14163	311
+	1	Saint-Julien-en-Genevois	1020	46.14434	6.08256	401
+	1	Saint-Julien-de-Concelles	1021	47.2536	-1.38568	383
+	1	Saint-Julien-les-Villas	1018	48.27127	4.09901	382
+	1	Saint-Julien-lès-Metz	1018	49.13288	6.2024	351
+	1	Saint-Julien-les-Rosiers	1027	44.17445	4.10803	343
+	1	Saint-Julien-du-Sault	1025	48.03188	3.29556	338
+	1	Saint-Julien-Chapteuil	1020	45.03486	4.0611	328
+	1	Saint-Julien-en-Born	1015	44.06287	-1.22579	316
+	1	Saint-Julien-des-Landes	1021	46.64058	-1.71425	308
+	1	Saint-Julien-de-Peyrolas	1027	44.2882	4.56487	308
+	1	Saint-Julien-Molin-Molette	1020	45.32148	4.61692	307
+	1	Saint-Julien-en-Saint-Alban	1020	44.75417	4.69678	304
+saint julien chapteuil	0	Saint-Julien-Chapteuil	1020	45.03486	4.0611	328
+saint julien de concelles	0	Saint-Julien-de-Concelles	1021	47.2536	-1.38568	383
+saint julien de peyrolas	0	Saint-Julien-de-Peyrolas	1027	44.2882	4.56487	308
+saint julien de valgalgues	1	Saint-Julien-les-Rosiers	1027	44.17445	4.10803	343
+saint julien des landes	0	Saint-Julien-des-Landes	1021	46.64058	-1.71425	308
+saint julien du sault	0	Saint-Julien-du-Sault	1025	48.03188	3.29556	338
+saint julien en born	0	Saint-Julien-en-Born	1015	44.06287	-1.22579	316
+saint julien en genevois	0	Saint-Julien-en-Genevois	1020	46.14434	6.08256	401
+saint julien en saint alban	0	Saint-Julien-en-Saint-Alban	1020	44.75417	4.69678	304
+saint julien le montagne	1	Saint-Julien	1026	43.691	5.90719	322	Var
+saint julien les metz	0	Saint-Julien-lès-Metz	1018	49.13288	6.2024	351
+saint julien les rosiers	0	Saint-Julien-les-Rosiers	1027	44.17445	4.10803	343
+saint julien les villas	0	Saint-Julien-les-Villas	1018	48.27127	4.09901	382
+saint julien molin molette	0	Saint-Julien-Molin-Molette	1020	45.32148	4.61692	307
+saint julien village	1	Saint Julien	2237	-20.208	57.676	350
+saint junien	0	Saint-Junien	1015	45.88746	0.90158	406
+saint just	0	Saint-Just	1026	43.317	5.40587	386
+	0	Saint-Just	1027	43.65806	4.11472	345
+	0	Saint-Just	1023	49.10852	1.44101	315
+	0	Saint-Just	1022	47.76531	-1.96117	301
+	1	Saint-Just-en-Chaussée	1016	49.50503	2.43285	376
+	1	Saint-Just-Malmont	1020	45.33932	4.31275	362
+	1	Saint-Just-le-Martel	1015	45.86252	1.38658	331
+	1	Saint-Just-Sauvage	1018	48.55478	3.78449	316
+	1	Saint-Just-la-Pendue	1020	45.89423	4.24129	316
+	1	Saint-Just-en-Chevalet	1020	45.91477	3.84234	313
+	1	Saint-Just-d'Ardèche	1020	44.30438	4.61106	310
+	1	Saint-Just-de-Claix	1020	45.07562	5.28309	305
+saint just chaleyssin	0	Saint-Just-Chaleyssin	1020	45.59421	4.99852	339
+saint just dardeche	0	Saint-Just-d'Ardèche	1020	44.30438	4.61106	310
+saint just de claix	0	Saint-Just-de-Claix	1020	45.07562	5.28309	305
+saint just en chaussee	0	Saint-Just-en-Chaussée	1016	49.50503	2.43285	376
+saint just en chevalet	0	Saint-Just-en-Chevalet	1020	45.91477	3.84234	313
+saint just in coeuchie	1	Saint-Just-en-Chaussée	1016	49.50503	2.43285	376
+saint just la pendue	0	Saint-Just-la-Pendue	1020	45.89423	4.24129	316
+saint just le martel	0	Saint-Just-le-Martel	1015	45.86252	1.38658	331
+saint just luzac	0	Saint-Just-Luzac	1015	45.8	-1.03333	322
+saint just malmont	0	Saint-Just-Malmont	1020	45.33932	4.31275	362
+saint just saint rambert	0	Saint-Just-Saint-Rambert	1020	45.49973	4.24141	416
+saint just sauvage	0	Saint-Just-Sauvage	1018	48.55478	3.78449	316
+saint just sur loire	1	Saint-Just-Saint-Rambert	1020	45.49973	4.24141	416
+saint karin	1	Kaarina	987	60.40724	22.36904	456
+saint kilda	0	Saint Kilda	156	-37.8676	144.98099	399
+	0	Saint Kilda	2452	-45.90188	170.50176	346
+saint kilda west	1	St Kilda West	156	-37.85988	144.97108	319
+saint lambert	0	Saint-Lambert	1026	43.28606	5.36	368
+	1	Saint-Lambert-la-Potherie	1021	47.48315	-0.67791	338
+	1	Saint-Lambert-du-Lattay	1021	47.30227	-0.63309	319
+	2	Woluwe-Saint-Lambert	257	50.84389	4.42912	475
+	2	Lasne-Chapelle-Saint-Lambert	256	50.69298	4.50105	363
+	2	Tourinnes-Saint-Lambert	256	50.64021	4.72361	333
+saint lambert de lattay	1	Saint-Lambert-du-Lattay	1021	47.30227	-0.63309	319
+saint lambert de lauzon	0	Saint-Lambert-de-Lauzon	470	46.58624	-71.20892	339
+saint lambert du lattay	0	Saint-Lambert-du-Lattay	1021	47.30227	-0.63309	319
+saint lambert la potherie	0	Saint-Lambert-la-Potherie	1021	47.48315	-0.67791	338
+saint larenzen	1	Lovrenc na Pohorju	3093	46.54134	15.39166	330
+saint lary	1	Saint-Lary-Soulan	1027	42.81713	0.32238	303
+saint lary soulan	0	Saint-Lary-Soulan	1027	42.81713	0.32238	303
+saint lattier	0	Saint-Lattier	1020	45.08815	5.20352	305
+saint lauis de terrebonne	1	Saint-Louis-de-Terrebonne	470	45.70198	-73.78669	508
+saint laurent	0	Saint-Laurent	470	45.50008	-73.66585	469
+	0	Saint-Laurent	1018	49.76449	4.77193	308
+	1	Saint-Laurent-du-Var	1026	43.67323	7.19	447
+	1	Saint-Laurent-du-Maroni	1062	5.50153	-54.02916	439
+	1	Saint-Laurent-de-la-Salanque	1027	42.77399	2.99041	392
+	1	Sint-Laureins	255	51.24202	3.52441	382
+	1	Saint-Laurent-Blangy	1016	50.29446	2.80698	376
+	1	Saint-Laurent-sur-Sèvre	1021	46.95859	-0.8934	368
+	1	Saint-Laurent-de-Mure	1020	45.68563	5.04484	368
+	1	Saint-Laurent-du-Pont	1020	45.3924	5.73312	366
+	1	Saint-Laurent-Nouan	1019	47.71667	1.6	358
+	1	Saint-Laurent-des-Arbres	1027	44.05469	4.69976	328
+	1	Saint-Laurent-de-Chamousset	1020	45.73827	4.46415	328
+	1	Saint-Laurent-sur-Saône	1020	46.30532	4.84119	326
+	1	Saint-Laurent-en-Grandvaux	1025	46.58333	5.95	325
+	1	Saint-Laurent-de-la-Plaine	1021	47.31738	-0.80333	322
+	1	Saint-Laurent-des-Autels	1021	47.28524	-1.18881	320
+	1	Saint-Laurent-de-Brévedent	1023	49.52564	0.25458	319
+	1	Saint-Laurent-sur-Gorre	1015	45.76956	0.95792	318
+	1	Saint-Laurent-de-la-Prée	1015	45.98181	-1.04106	317
+	1	Saint-Laurent-du-Pape	1020	44.82328	4.76679	314
+	1	Saint-Laurent-en-Royans	1020	45.02653	5.32669	313
+	2	La Chapelle-Saint-Laurent	1015	46.74612	-0.47665	325
+	2	Sart-Saint-Laurent	256	50.40236	4.74217	302
+saint laurent blangy	0	Saint-Laurent-Blangy	1016	50.29446	2.80698	376
+saint laurent de brevedent	0	Saint-Laurent-de-Brévedent	1023	49.52564	0.25458	319
+saint laurent de cerdans	1	Sant Llorenç de Cerdans	1027	42.38473	2.6132	311
+saint laurent de chamousset	0	Saint-Laurent-de-Chamousset	1020	45.73827	4.46415	328
+saint laurent de la plaine	0	Saint-Laurent-de-la-Plaine	1021	47.31738	-0.80333	322
+saint laurent de la pree	0	Saint-Laurent-de-la-Prée	1015	45.98181	-1.04106	317
+saint laurent de la salanque	0	Saint-Laurent-de-la-Salanque	1027	42.77399	2.99041	392
+saint laurent de lain	1	Saint-Laurent-sur-Saône	1020	46.30532	4.84119	326
+saint laurent de lile dorleans	0	Saint-Laurent-de-l'Île-d'Orléans	470	46.8606	-71.00496	319
+saint laurent de mure	0	Saint-Laurent-de-Mure	1020	45.68563	5.04484	368
+saint laurent des arbres	0	Saint-Laurent-des-Arbres	1027	44.05469	4.69976	328
+saint laurent des autels	0	Saint-Laurent-des-Autels	1021	47.28524	-1.18881	320
+saint laurent des eaux	1	Saint-Laurent-Nouan	1019	47.71667	1.6	358
+saint laurent du jura	1	Saint-Laurent-en-Grandvaux	1025	46.58333	5.95	325
+saint laurent du maroni	0	Saint-Laurent-du-Maroni	1062	5.50153	-54.02916	439
+saint laurent du pape	0	Saint-Laurent-du-Pape	1020	44.82328	4.76679	314
+saint laurent du pont	0	Saint-Laurent-du-Pont	1020	45.3924	5.73312	366
+saint laurent du var	0	Saint-Laurent-du-Var	1026	43.67323	7.19	447
+saint laurent en grandvaux	0	Saint-Laurent-en-Grandvaux	1025	46.58333	5.95	325
+saint laurent en royans	0	Saint-Laurent-en-Royans	1020	45.02653	5.32669	313
+saint laurent les macon	1	Saint-Laurent-sur-Saône	1020	46.30532	4.84119	326
+saint laurent nouan	0	Saint-Laurent-Nouan	1019	47.71667	1.6	358
+saint laurent sur gorre	0	Saint-Laurent-sur-Gorre	1015	45.76956	0.95792	318
+saint laurent sur saone	0	Saint-Laurent-sur-Saône	1020	46.30532	4.84119	326
+saint laurent sur sevre	0	Saint-Laurent-sur-Sèvre	1021	46.95859	-0.8934	368
+saint lawrence	0	Saint Lawrence	3639	40.32704	-75.87187	326
+	1	San Lawrenz	2182	36.05538	14.20388	273
+saint lawrence ford	1	Ronceverte	3640	37.74984	-80.46285	325
+saint lazare	0	Saint-Lazare	470	45.40008	-74.13256	430
+	0	Saint-Lazare	1026	43.30545	5.37443	370
+	2	Le Lardin-Saint-Lazare	1015	45.13333	1.21667	328
+saint lazare de bellechasse	0	Saint-Lazare-de-Bellechasse	470	46.65306	-70.80701	100
+saint leger	0	Saint-Léger	256	49.61196	5.65688	349
+	1	Saint-Léger-du-Bourg-Denis	1023	49.43345	1.15803	351
+	1	Saint-Léger-sous-Cholet	1021	47.09339	-0.91031	345
+	1	Saint-Léger-des-Vignes	1025	46.84063	3.45488	332
+	1	Saint-Léger-lès-Domart	1016	50.05208	2.14067	325
+	1	Saint-Léger-des-Bois	1021	47.4606	-0.71017	317
+	1	Saint-Léger-en-Yvelines	1024	48.72173	1.76638	315
+	1	Saint-Léger-sur-Dheune	1025	46.84548	4.63607	312
+	1	Saint-Léger-les-Vignes	1021	47.13576	-1.73166	310
+	1	Saint-Léger-de-Montbrun	1015	47	-0.13333	307
+	1	Saint-Léger-sur-Roanne	1020	46.04174	3.99644	301
+	2	Boissy-Saint-Léger	1024	48.75149	2.51163	420
+	2	Trith-Saint-Léger	1016	50.31667	3.48333	380
+saint leger de montbrun	0	Saint-Léger-de-Montbrun	1015	47	-0.13333	307
+saint leger des bois	0	Saint-Léger-des-Bois	1021	47.4606	-0.71017	317
+saint leger des vignes	0	Saint-Léger-des-Vignes	1025	46.84063	3.45488	332
+saint leger du bourg denis	0	Saint-Léger-du-Bourg-Denis	1023	49.43345	1.15803	351
+saint leger en yveline	1	Saint-Léger-en-Yvelines	1024	48.72173	1.76638	315
+saint leger en yvelines	0	Saint-Léger-en-Yvelines	1024	48.72173	1.76638	315
+saint leger les domart	0	Saint-Léger-lès-Domart	1016	50.05208	2.14067	325
+saint leger les vignes	0	Saint-Léger-les-Vignes	1021	47.13576	-1.73166	310
+saint leger sous cholet	0	Saint-Léger-sous-Cholet	1021	47.09339	-0.91031	345
+saint leger sur dheune	0	Saint-Léger-sur-Dheune	1025	46.84548	4.63607	312
+saint leger sur roanne	0	Saint-Léger-sur-Roanne	1020	46.04174	3.99644	301
+saint leo	0	Saint Leo	3621	28.33723	-82.25842	313
+saint leon	1	Saint-Léon-sur-l'Isle	1015	45.11464	0.5043	331
+saint leon sur lisle	0	Saint-Léon-sur-l'Isle	1015	45.11464	0.5043	331
+saint leonard	0	Saint-Léonard	470	45.58773	-73.59501	460
+	0	Saint-Léonard	1016	50.69058	1.62536	361
+	0	Saint-Léonard	477	47.16317	-67.9246	343
+	0	Saint-Léonard	547	46.25152	7.41714	329
+	0	Saint-Léonard	1023	49.74252	0.35907	324
+	0	Saint-Léonard	1018	48.21638	6.94355	310
+	1	Sint-Lenaarts	255	51.34868	4.68009	383
+	1	Saint-Léonard-de-Noblat	1015	45.8371	1.49025	367
+	1	San Leonardo	1474	45.82366	7.1814	222
+	2	Avilly-Saint-Léonard	1016	49.19449	2.54148	301
+saint leonard daston	0	Saint-Léonard-d'Aston	470	46.10723	-72.3735	313
+saint leonard de noblat	0	Saint-Léonard-de-Noblat	1015	45.8371	1.49025	367
+saint leonard i sveits	1	Saint-Léonard	547	46.25152	7.41714	329
+saint leonard vs	1	Saint-Léonard	547	46.25152	7.41714	329
+saint leonards	0	Saint Leonards	156	-38.17051	144.71803	338
+	0	Saint Leonards	157	-41.45672	147.19952	300
+	1	Saint Leonards-on-Sea	1038	50.85565	0.5452	400
+	2	Chapel Saint Leonards	1038	53.21667	0.31667	354
+saint leonards on sea	0	Saint Leonards-on-Sea	1038	50.85565	0.5452	400
+saint leonhard in passeier	1	San Leonardo in Passiria	1468	46.81282	11.24577	323
+saint leu	0	Saint-Leu	2732	-21.17059	55.28824	454
+	0	Saint-Leu	1025	46.7306	4.50083	447
+	1	Arzew	840	35.85048	-0.318	476
+	1	Saint-Leu-la-Forêt	1024	49.01667	2.25	421
+	2	Piton Saint-Leu	2732	-21.21962	55.31513	447
+	2	Villers-sous-Saint-Leu	1016	49.21235	2.39485	331
+saint leu la foret	0	Saint-Leu-la-Forêt	1024	49.01667	2.25	421
+saint leurint blangy	1	Saint-Laurent-Blangy	1016	50.29446	2.80698	376
+saint lewis	1	St. Louis	3634	38.62727	-90.19789	545
+saint liboire	0	Saint-Liboire	470	45.65068	-72.76348	325
+saint liguori	0	Saint-Liguori	470	46.00726	-73.57171	332
+saint lin laurentides	0	Saint-Lin-Laurentides	470	45.85008	-73.76588	424
+saint livres	0	Saint-Livres	549	46.50794	6.38753	276
+saint lizier	0	Saint-Lizier	1027	43.00185	1.13739	323
+saint lo	0	Saint-Lô	1023	49.11624	-1.09031	434
+saint lorenzen	1	San Lorenzo di Sebato	1468	46.78514	11.90812	309
+saint loubes	0	Saint-Loubès	1015	44.91716	-0.42859	389
+saint louis	0	Saint-Louis	3205	16.01793	-16.48962	541
+	0	Saint-Louis	2732	-21.28585	55.41124	473
+	0	Saint-Louis	1018	47.59206	7.55923	432
+	0	Saint Louis	3644	43.40836	-84.60667	387
+	0	Saint-Louis	1026	43.345	5.359	366
+	0	Saint Louis	2906	-4.62457	55.44441	327
+	1	St. Louis	3634	38.62727	-90.19789	545
+	1	Saint-Louis du Nord	1265	19.93397	-72.72138	407
+	1	Port-Saint-Louis-du-Rhône	1026	43.38819	4.8036	393
+	1	Louisburg	3623	38.61946	-94.68079	363
+	1	Saint-Louis-de-Montferrand	1015	44.95261	-0.53459	331
+	1	Saint-Louis du Sud	1259	18.26241	-73.54603	319
+	2	East Saint Louis	3633	38.6245	-90.15094	443
+	2	Lake Saint Louis	3634	38.79755	-90.78568	416
+	2	Hôpital Saint-Louis	1024	48.8772	2.36689	413
+	2	Bay Saint Louis	3635	30.30881	-89.33005	397
+	2	Braud-et-Saint-Louis	1015	45.24781	-0.62576	316
+saint louis city	1	St. Louis	3634	38.62727	-90.19789	545
+saint louis de blandford	0	Saint-Louis-de-Blandford	470	46.25484	-72.00969	304
+saint louis de gonzague	0	Saint-Louis-de-Gonzague	470	45.21389	-74.00043	329
+saint louis de monferrand	1	Saint-Louis-de-Montferrand	1015	44.95261	-0.53459	331
+saint louis de montferrand	0	Saint-Louis-de-Montferrand	1015	44.95261	-0.53459	331
+saint louis de terrebonne	0	Saint-Louis-de-Terrebonne	470	45.70198	-73.78669	508
+saint louis du ha ha	0	Saint-Louis-du-Ha! Ha!	470	47.66602	-68.97638	312
+saint louis du nord	0	Saint-Louis du Nord	1265	19.93397	-72.72138	407
+saint louis du rhone	1	Port-Saint-Louis-du-Rhône	1026	43.38819	4.8036	393
+saint louis du sud	0	Saint-Louis du Sud	1259	18.26241	-73.54603	319
+saint louis heights	1	St. Louis Heights	3667	21.29837	-157.80393	362
+	2	Diamond Head / Kapahulu / Saint Louis Heights	3667	21.27697	-157.81127	430
+saint louis les aygalades	1	Saint-Louis	1026	43.345	5.359	366
+saint louis park	0	Saint Louis Park	3649	44.9483	-93.34801	466
+saint loup	0	Saint-Loup	1026	43.27766	5.43133	391
+	1	Saint-Loup-sur-Semouse	1025	47.88345	6.2753	365
+	1	Saint-Loup-Cammas	1027	43.69767	1.48127	329
+saint loup cammas	0	Saint-Loup-Cammas	1027	43.69767	1.48127	329
+saint loup sur semouse	0	Saint-Loup-sur-Semouse	1025	47.88345	6.2753	365
+saint lubin	1	Saint-Lubin-des-Joncherets	1019	48.76667	1.21667	366
+saint lubin des joncherets	0	Saint-Lubin-des-Joncherets	1019	48.76667	1.21667	366
+saint luc	2	Côte-Saint-Luc	470	45.46536	-73.66585	450
+	2	La Chapelle-Saint-Luc	1018	48.31734	4.03988	417
+saint lucia	0	Saint Lucia	3847	-28.37622	32.41181	312
+saint lucie	2	Port Saint Lucie	3621	27.29393	-80.35033	522
+saint lucien	0	Saint-Lucien	470	45.87449	-72.26907	320
+saint ludwig	1	Saint-Louis	1018	47.59206	7.55923	432
+saint luke	1	Elgin	3628	34.67293	-80.71896	342	Lancaster County
+saint lumine	1	Saint-Lumine-de-Coutais	1021	47.05471	-1.7269	325
+	1	Saint-Lumine-de-Clisson	1021	47.08284	-1.33716	316
+saint lumine de clisson	0	Saint-Lumine-de-Clisson	1021	47.08284	-1.33716	316
+saint lumine de coutais	0	Saint-Lumine-de-Coutais	1021	47.05471	-1.7269	325
+saint lunaire	0	Saint-Lunaire	1022	48.63433	-2.10939	340
+saint lupicin	0	Saint-Lupicin	1025	46.40034	5.7922	334
+saint lye	0	Saint-Lyé	1018	48.36502	3.999	344
+saint lyphard	0	Saint-Lyphard	1021	47.39806	-2.30907	354
+saint lys	0	Saint-Lys	1027	43.51436	1.17745	379
+saint macaire	0	Saint-Macaire	1015	44.56645	-0.22374	325
+	1	Saint-Macaire-en-Mauges	1021	47.12375	-0.9916	378
+saint macaire en mauges	0	Saint-Macaire-en-Mauges	1021	47.12375	-0.9916	378
+saint maixant	0	Saint-Maixant	1015	44.57908	-0.26096	316
+saint majorique de grantham	0	Saint-Majorique-de-Grantham	470	45.93239	-72.58357	314
+saint malo	0	Saint-Malo	1022	48.64738	-2.00877	470
+	1	Saint-Malo-de-Guersac	1021	47.35121	-2.17962	353
+	1	Saint-Malô-du-Bois	1021	46.92891	-0.90004	311
+saint malo de guersac	0	Saint-Malo-de-Guersac	1021	47.35121	-2.17962	353
+saint malo du bois	0	Saint-Malô-du-Bois	1021	46.92891	-0.90004	311
+saint mamert	1	Saint-Mamert-du-Gard	1027	43.88761	4.18876	308
+saint mamert du gard	0	Saint-Mamert-du-Gard	1027	43.88761	4.18876	308
+saint mamet	1	Saint-Mamet-la-Salvetat	1020	44.85813	2.30688	313
+saint mamet la salvetat	0	Saint-Mamet-la-Salvetat	1020	44.85813	2.30688	313
+saint mammes	0	Saint-Mammès	1024	48.38458	2.81578	354
+saint mande	0	Saint-Mandé	1024	48.83864	2.41579	433
+saint mandrier	1	Saint-Mandrier-sur-Mer	1026	43.078	5.929	384
+saint mandrier sur mer	0	Saint-Mandrier-sur-Mer	1026	43.078	5.929	384
+saint manvieu	0	Saint-Manvieu	1023	49.18067	-0.50211	320
+saint manvieu norrey	0	Saint-Manvieu-Norrey	1023	49.18139	-0.5	315
+saint marc	0	Saint-Marc	1257	19.11136	-72.70078	543
+	0	Saint-Marc	256	50.49218	4.84749	316
+	1	Saint-Marc-le-Blanc	1022	48.36498	-1.40921	308
+	1	Saint-Marc-Jaumegarde	1026	43.54718	5.5228	306
+saint marc des carrieres	0	Saint-Marc-des-Carrières	470	46.68335	-72.0491	337
+saint marc jaumegarde	0	Saint-Marc-Jaumegarde	1026	43.54718	5.5228	306
+saint marc le blanc	0	Saint-Marc-le-Blanc	1022	48.36498	-1.40921	308
+saint marcel	0	Saint-Marcel	1023	49.1	1.45	372
+	0	Saint-Marcel	1026	43.28745	5.46604	371
+	0	Saint-Marcel	1025	46.77371	4.89205	369
+	0	Saint-Marcel	1019	46.60193	1.51324	323
+	0	Saint Marcel	1474	45.73146	7.4482	297
+	1	Saint-Marcel-lès-Valence	1020	44.97132	4.95316	365
+	1	Saint-Marcel-d'Ardèche	1020	44.32726	4.61769	338
+	1	Saint-Marcel-lès-Annonay	1020	45.28613	4.62616	309
+	1	Saint-Marcel-lès-Sauzet	1020	44.59752	4.80541	308
+	2	Espaly-Saint-Marcel	1020	45.0479	3.86557	360
+saint marcel dardeche	0	Saint-Marcel-d'Ardèche	1020	44.32726	4.61769	338
+saint marcel les annonay	0	Saint-Marcel-lès-Annonay	1020	45.28613	4.62616	309
+saint marcel les rues	1	Saint-Marcel	1025	46.77371	4.89205	369
+saint marcel les sauzet	0	Saint-Marcel-lès-Sauzet	1020	44.59752	4.80541	308
+saint marcel les valence	0	Saint-Marcel-lès-Valence	1020	44.97132	4.95316	365
+saint marcel sur aude	0	Saint-Marcel-sur-Aude	1027	43.25	2.93333	314
+saint marcellin	0	Saint-Marcellin	1020	45.14914	5.31673	388
+	1	Saint-Marcellin-en-Forez	1020	45.49676	4.17233	354
+saint marcellin en forez	0	Saint-Marcellin-en-Forez	1020	45.49676	4.17233	354
+saint mard	0	Saint-Mard	1024	49.03701	2.69645	358
+	0	Saint-Mard	256	49.55403	5.53427	346
+saint marie	1	Hartford	3633	38.83338	-90.09594	314
+saint mariens	0	Saint-Mariens	1015	45.11704	-0.40295	311
+saint maries	0	Saint Maries	3661	47.31435	-116.56267	338
+saint marin	1	San Marino	3188	43.93667	12.44639	395
+saint mark	1	Ashland	3647	46.59244	-90.8838	391
+	1	Victoria	1042	12.19021	-61.70677	336
+saint mark village	1	Victoria	1042	12.19021	-61.70677	336
+saint marks	1	Victoria	1042	12.19021	-61.70677	336
+	1	Piggotts	52	17.11667	-61.8	328
+saint marks village	1	Piggotts	52	17.11667	-61.8	328
+saint mars	1	Saint-Mars-du-Désert	1021	47.3645	-1.4101	360
+	1	Saint-Mars-la-Brière	1021	48.03046	0.37319	339
+	1	Saint-Mars-la-Jaille	1021	47.52538	-1.18465	338
+	1	Saint-Mars-de-Coutais	1021	47.11266	-1.73552	337
+	1	Saint-Mars-d'Outillé	1021	47.87147	0.33224	335
+	2	Chalo-Saint-Mars	1024	48.42328	2.06491	307
+saint mars de coutais	0	Saint-Mars-de-Coutais	1021	47.11266	-1.73552	337
+saint mars doutille	0	Saint-Mars-d'Outillé	1021	47.87147	0.33224	335
+saint mars du desert	0	Saint-Mars-du-Désert	1021	47.3645	-1.4101	360
+saint mars la briere	0	Saint-Mars-la-Brière	1021	48.03046	0.37319	339
+saint mars la jaille	0	Saint-Mars-la-Jaille	1021	47.52538	-1.18465	338
+saint martha	1	Chilworth	1038	51.21635	-0.53129	327	Surrey
+saint martin	0	Saint Martin	3635	30.43798	-88.86809	389
+	1	Saint-Martin-d'Hères	1020	45.1787	5.76281	455
+	1	Saint-Martin-Boulogne	1016	50.72691	1.61864	409
+	1	Saint-Martin-de-Crau	1026	43.63955	4.8127	406
+	1	Saint-Martin-le-Vinoux	1020	45.20297	5.7163	375
+	1	Saint-Martin-des-Champs	1022	48.57665	-3.84533	370
+	1	Saint-Martin-de-Valgalgues	1027	44.16308	4.08203	367
+	1	Saint-Martin-de-Seignanx	1015	43.54306	-1.38718	364
+	1	Saint-Martin-au-Laërt	1016	50.75179	2.24051	359
+	1	Saint-Martin-en-Haut	1020	45.65984	4.5618	357
+	1	Saint-Martin-la-Plaine	1020	45.54635	4.59749	354
+	1	Saint-Martin-de-Belleville	1020	45.38175	6.50519	351
+	1	Saint-Martin-de-Ré	1015	46.2031	-1.36746	345
+	1	Saint-Martin-le-Beau	1019	47.35566	0.90953	342
+	1	Saint-Martin-du-Tertre	1024	49.10743	2.34533	340
+	1	Saint-Martin-du-Var	1026	43.81846	7.19062	336
+	1	Saint-Martin-des-Champs	1023	48.66841	-1.33393	334
+	1	Saint-Martin-des-Noyers	1021	46.72191	-1.1788	333
+	1	Saint-Martin-de-Londres	1027	43.79127	3.73117	333
+	1	Saint-Martin-d'Auxigny	1019	47.20371	2.41553	333
+	1	Saint-Martin-de-Fontenay	1023	49.11523	-0.37391	329
+	1	Saint-Martin-Bellevue	1020	45.96262	6.15763	329
+	1	Saint-Martin-en-Bresse	1025	46.81725	5.06027	326
+	1	Saint-Martin-du-Vivier	1023	49.46667	1.16667	319
+	1	Saint-Martin-de-Boscherville	1023	49.44377	0.96271	319
+	1	Saint-Martin-du-Tertre	1025	48.21659	3.26151	318
+	1	Saint-Martin-du-Manoir	1023	49.53213	0.23759	317
+	1	Saint-Martin-du-Fouilloux	1021	47.43114	-0.70473	317
+	1	Saint-Martin-du-Mont	1020	46.10261	5.32801	316
+	1	Saint-Martin-sur-Oust	1022	47.74594	-2.25431	314
+	1	Saint-Martin-de-Valamas	1020	44.93718	4.36865	314
+	1	Saint-Martin-Vésubie	1026	44.06892	7.25583	313
+	1	Saint-Martin-de-Landelles	1023	48.5453	-1.1724	310
+	1	Saint-Martin-sur-Ocre	1019	47.65942	2.6581	309
+	1	Saint-Martin-Lacaussade	1015	45.14692	-0.64292	308
+	1	Saint-Martin-de-Nigelles	1019	48.61234	1.6092	308
+	1	Saint-Martin sous Mouzeuil	1021	46.45978	-0.98822	307
+	1	Saint-Martin-Belle-Roche	1025	46.38312	4.85539	307
+	1	Saint-Martin-de-la-Place	1021	47.31747	-0.14849	306
+	1	Saint Martins	3634	38.5942	-92.33713	306
+	1	Saint-Martin-des-Besaces	1023	49.01091	-0.845	305
+	1	Saint-Martin-de-Hinx	1015	43.58171	-1.2709	305
+	1	Saint-Martin-Lalande	1027	43.29999	2.0183	302
+	1	Saint-Martin-en-Campagne	1023	49.95648	1.22233	302
+	1	Saint-Martin-de-Queyrières	1026	44.82319	6.57901	301
+	2	Porte Saint-Martin	1024	48.87153	2.36015	403
+	2	Mont-Saint-Martin	1018	49.54363	5.78337	393
+	2	Pont-Saint-Martin	1021	47.12421	-1.58476	371
+	2	Montbonnot-Saint-Martin	1020	45.22537	5.8017	367
+	2	Le Ban Saint-Martin	1018	49.1225	6.15111	364
+	2	Pont-Saint-Martin	1474	45.59536	7.79451	358
+	2	Fontaines-Saint-Martin	1020	45.8442	4.85305	346
+	2	Nil-Saint-Vincent-Saint-Martin	256	50.64331	4.68172	336
+	2	Chézard-Saint-Martin	559	47.06629	6.93332	322
+	2	La Motte-Saint-Martin	1020	44.95131	5.71814	322
+	2	Tournon-Saint-Martin	1019	46.73423	0.95514	309
+	2	Béthisy-Saint-Martin	1016	49.2948	2.81743	308
+	2	Neaufles-Saint-Martin	1023	49.2765	1.72794	304
+saint martin au laert	0	Saint-Martin-au-Laërt	1016	50.75179	2.24051	359
+saint martin belle roche	0	Saint-Martin-Belle-Roche	1025	46.38312	4.85539	307
+saint martin bellevue	0	Saint-Martin-Bellevue	1020	45.96262	6.15763	329
+saint martin boulogne	0	Saint-Martin-Boulogne	1016	50.72691	1.61864	409
+saint martin chezard	1	Chézard-Saint-Martin	559	47.06629	6.93332	322
+saint martin dauxigny	0	Saint-Martin-d'Auxigny	1019	47.20371	2.41553	333
+saint martin de belleville	0	Saint-Martin-de-Belleville	1020	45.38175	6.50519	351
+saint martin de boscherville	0	Saint-Martin-de-Boscherville	1023	49.44377	0.96271	319
+saint martin de crau	0	Saint-Martin-de-Crau	1026	43.63955	4.8127	406
+saint martin de fontenay	0	Saint-Martin-de-Fontenay	1023	49.11523	-0.37391	329
+saint martin de hinx	0	Saint-Martin-de-Hinx	1015	43.58171	-1.2709	305
+saint martin de la place	0	Saint-Martin-de-la-Place	1021	47.31747	-0.14849	306
+saint martin de landelle	1	Saint-Martin-de-Landelles	1023	48.5453	-1.1724	310
+saint martin de landelles	0	Saint-Martin-de-Landelles	1023	48.5453	-1.1724	310
+saint martin de londres	0	Saint-Martin-de-Londres	1027	43.79127	3.73117	333
+saint martin de nigelles	0	Saint-Martin-de-Nigelles	1019	48.61234	1.6092	308
+saint martin de queyrieres	0	Saint-Martin-de-Queyrières	1026	44.82319	6.57901	301
+saint martin de re	0	Saint-Martin-de-Ré	1015	46.2031	-1.36746	345
+saint martin de seignanx	0	Saint-Martin-de-Seignanx	1015	43.54306	-1.38718	364
+saint martin de seignaux	1	Saint-Martin-de-Seignanx	1015	43.54306	-1.38718	364
+saint martin de valamas	0	Saint-Martin-de-Valamas	1020	44.93718	4.36865	314
+saint martin de valgalgues	0	Saint-Martin-de-Valgalgues	1027	44.16308	4.08203	367
+saint martin de vesubie	1	Saint-Martin-Vésubie	1026	44.06892	7.25583	313
+saint martin den haut	1	Saint-Martin-en-Haut	1020	45.65984	4.5618	357
+saint martin des besaces	0	Saint-Martin-des-Besaces	1023	49.01091	-0.845	305
+saint martin des champs	0	Saint-Martin-des-Champs	1022	48.57665	-3.84533	370
+	0	Saint-Martin-des-Champs	1023	48.66841	-1.33393	334
+saint martin des noyers	0	Saint-Martin-des-Noyers	1021	46.72191	-1.1788	333
+saint martin dheres	0	Saint-Martin-d'Hères	1020	45.1787	5.76281	455
+saint martin du fouilloux	0	Saint-Martin-du-Fouilloux	1021	47.43114	-0.70473	317
+saint martin du frene	0	Saint-Martin-du-Frêne	1020	46.13591	5.55049	306
+saint martin du fresne	1	Saint-Martin-du-Frêne	1020	46.13591	5.55049	306
+saint martin du manoir	0	Saint-Martin-du-Manoir	1023	49.53213	0.23759	317
+saint martin du mont	0	Saint-Martin-du-Mont	1020	46.10261	5.32801	316
+saint martin du tertre	0	Saint-Martin-du-Tertre	1024	49.10743	2.34533	340
+	0	Saint-Martin-du-Tertre	1025	48.21659	3.26151	318
+saint martin du var	0	Saint-Martin-du-Var	1026	43.81846	7.19062	336
+saint martin du vivier	0	Saint-Martin-du-Vivier	1023	49.46667	1.16667	319
+saint martin en bresse	0	Saint-Martin-en-Bresse	1025	46.81725	5.06027	326
+saint martin en campagne	0	Saint-Martin-en-Campagne	1023	49.95648	1.22233	302
+saint martin en haut	0	Saint-Martin-en-Haut	1020	45.65984	4.5618	357
+saint martin la plaine	0	Saint-Martin-la-Plaine	1020	45.54635	4.59749	354
+saint martin lacaussade	0	Saint-Martin-Lacaussade	1015	45.14692	-0.64292	308
+saint martin lalande	0	Saint-Martin-Lalande	1027	43.29999	2.0183	302
+saint martin landelles	1	Saint-Martin-de-Landelles	1023	48.5453	-1.1724	310
+saint martin le beau	0	Saint-Martin-le-Beau	1019	47.35566	0.90953	342
+saint martin le genereux	1	Beuzeville-la-Grenier	1023	49.59157	0.42684	303
+saint martin le vinoux	0	Saint-Martin-le-Vinoux	1020	45.20297	5.7163	375
+saint martin longueau	0	Saint-Martin-Longueau	1016	49.34281	2.60276	317
+saint martin omonville	1	Saint-Martin-Osmonville	1023	49.63873	1.29952	303
+saint martin osmonville	0	Saint-Martin-Osmonville	1023	49.63873	1.29952	303
+saint martin sous mouzeuil	0	Saint-Martin sous Mouzeuil	1021	46.45978	-0.98822	307
+saint martin sur ocre	0	Saint-Martin-sur-Ocre	1019	47.65942	2.6581	309
+saint martin sur oust	0	Saint-Martin-sur-Oust	1022	47.74594	-2.25431	314
+saint martin vesubie	0	Saint-Martin-Vésubie	1026	44.06892	7.25583	313
+saint martins	0	Saint Martins	2451	-43.55533	172.64967	316
+	0	Saint Martins	3634	38.5942	-92.33713	306
+saint martinsville	1	Saint Martinville	3625	30.1252	-91.83345	379
+saint martinus	1	Sint-Martens	255	50.83889	4.92436	315
+saint martinville	0	Saint Martinville	3625	30.1252	-91.83345	379
+saint mary	1	St. Marys	3632	30.73051	-81.54649	425
+	2	Capel Saint Mary	1038	52.00369	1.04482	347
+	2	Bures Saint Mary	1038	51.9724	0.77488	316
+	2	Port Saint Mary	1342	54.07405	-4.73858	100
+saint mary aleppo	1	Saint Marys	3623	39.19416	-96.0711	342	Pottawatomie County
+saint marylebone	1	Marylebone	1038	51.52541	-0.16806	379
+saint marys	0	Saint Marys	3639	41.42784	-78.56086	412
+	0	Saint Marys	3627	40.54227	-84.3894	392
+	0	Saint Marys	3623	39.19416	-96.0711	342	Pottawatomie County
+	0	Saint Marys	3623	37.70668	-97.64005	336	Sedgwick County
+	0	Saint Marys	3640	39.39174	-81.20511	327
+	1	St. Marys	3632	30.73051	-81.54649	425
+	1	St. Marys	469	43.25009	-81.13304	387
+	1	New Roads	3625	30.70157	-91.43622	367
+	1	St Mary's	1038	49.91719	-6.29517	322
+saint marys bay	0	Saint Marys Bay	2454	-36.8382	174.74019	302
+saint marys catholic mission	1	Saint Marys	3623	39.19416	-96.0711	342	Pottawatomie County
+saint marys falls	1	Sault Ste. Marie	3644	46.4953	-84.34532	414
+saint mathieu	0	Saint-Mathieu	470	45.31678	-73.51587	328
+	0	Saint-Mathieu	1015	45.70619	0.75865	308
+	1	Saint-Mathieu-de-Tréviers	1027	43.76862	3.85773	365
+saint mathieu de treviers	0	Saint-Mathieu-de-Tréviers	1027	43.76862	3.85773	365
+saint mathurin	0	Saint-Mathurin	1021	46.56491	-1.71457	313
+	1	Saint-Mathurin-sur-Loire	1021	47.41176	-0.31957	337
+saint mathurin sur loire	0	Saint-Mathurin-sur-Loire	1021	47.41176	-0.31957	337
+saint matthews	0	Saint Matthews	3624	38.25285	-85.65579	424
+	0	Saint Matthews	3628	33.66488	-80.77787	331
+saint maughold	1	Maughold	1347	54.29877	-4.31844	100
+saint maur	0	Saint-Maur	1019	46.80657	1.63904	353
+	1	Saint-Maur-des-Fossés	1024	48.79395	2.49323	488
+saint maur des fosses	0	Saint-Maur-des-Fossés	1024	48.79395	2.49323	488
+saint maur les fosses	1	Saint-Maur-des-Fossés	1024	48.79395	2.49323	488
+saint maurice	0	Saint-Maurice	1024	48.82182	2.42716	416
+	0	Saint-Maurice	1026	43.72384	7.26293	369
+	0	Saint-Maurice	547	46.21826	7.0032	357
+	0	Saint Maurice	1474	45.71771	7.25547	334
+	1	Saint-Maurice-de-Beynost	1020	45.8344	4.9775	364
+	1	Saint-Maurice-de-Gourdans	1020	45.82248	5.1945	333
+	1	Saint-Maurice-de-Lignon	1020	45.2243	4.1388	328
+	1	Saint-Maurice-sur-Moselle	1018	47.85889	6.82477	318
+	1	Saint-Maurice-Montcouronne	1024	48.58288	2.12504	316
+	1	Saint-Maurice-en-Gourgois	1020	45.40127	4.18253	312
+	1	Saint-Maurice-sur-Fessard	1019	47.99231	2.62157	304
+	1	Saint-Maurice-la-Clouère	1015	46.3795	0.4118	304
+	1	Saint-Maurice-la-Souterraine	1015	46.21406	1.42995	303
+	2	Bourg-Saint-Maurice	1020	45.61463	6.76845	391
+saint maurice de beynost	0	Saint-Maurice-de-Beynost	1020	45.8344	4.9775	364
+saint maurice de gourdan	1	Saint-Maurice-de-Gourdans	1020	45.82248	5.1945	333
+saint maurice de gourdans	0	Saint-Maurice-de-Gourdans	1020	45.82248	5.1945	333
+saint maurice de lignon	0	Saint-Maurice-de-Lignon	1020	45.2243	4.1388	328
+saint maurice en gourgois	0	Saint-Maurice-en-Gourgois	1020	45.40127	4.18253	312
+saint maurice i sveits	1	Saint-Maurice	547	46.21826	7.0032	357
+saint maurice la clouere	0	Saint-Maurice-la-Clouère	1015	46.3795	0.4118	304
+saint maurice la souterraine	0	Saint-Maurice-la-Souterraine	1015	46.21406	1.42995	303
+saint maurice montcouronne	0	Saint-Maurice-Montcouronne	1024	48.58288	2.12504	316
+saint maurice sur fessard	0	Saint-Maurice-sur-Fessard	1019	47.99231	2.62157	304
+saint maurice sur moselle	0	Saint-Maurice-sur-Moselle	1018	47.85889	6.82477	318
+saint maurice vs	1	Saint-Maurice	547	46.21826	7.0032	357
+saint mauront	0	Saint-Mauront	1026	43.31552	5.37538	378
+saint max	0	Saint-Max	1018	48.70426	6.20686	405
+saint maximin	0	Saint-Maximin	1016	49.22182	2.45359	343
+	1	Saint-Maximin-la-Sainte-Baume	1026	43.44813	5.86081	418
+saint maximin la sainte baume	0	Saint-Maximin-la-Sainte-Baume	1026	43.44813	5.86081	418
+saint maxine	1	Sainte-Maxime	1026	43.30907	6.63849	413
+saint maxire	0	Saint-Maxire	1015	46.39952	-0.4785	307
+saint medard	1	Saint-Médard-en-Jalles	1015	44.8955	-0.71779	447
+	1	Saint-Médard-d'Eyrans	1015	44.71667	-0.51667	344
+	1	Saint-Médard-de-Guizières	1015	45.01558	-0.05921	334
+	1	Saint-Médard-de-Mussidan	1015	45.04375	0.34647	320
+	1	Saint-Médard-sur-Ille	1022	48.27265	-1.65989	310
+saint medard de guizieres	0	Saint-Médard-de-Guizières	1015	45.01558	-0.05921	334
+saint medard de mussidan	0	Saint-Médard-de-Mussidan	1015	45.04375	0.34647	320
+saint medard deyrans	0	Saint-Médard-d'Eyrans	1015	44.71667	-0.51667	344
+saint medard en jalles	0	Saint-Médard-en-Jalles	1015	44.8955	-0.71779	447
+saint medard sur ille	0	Saint-Médard-sur-Ille	1022	48.27265	-1.65989	310
+saint mediers	2	Montaren-et-Saint-Médiers	1027	44.02869	4.3803	313
+saint meen	1	Saint-Méen-le-Grand	1022	48.18977	-2.1925	361
+saint meen le grand	0	Saint-Méen-le-Grand	1022	48.18977	-2.1925	361
+saint melaine	1	Saint-Melaine-sur-Aubance	1021	47.3702	-0.49518	331
+saint melaine sur aubance	0	Saint-Melaine-sur-Aubance	1021	47.3702	-0.49518	331
+saint meloir des ondes	0	Saint-Méloir-des-Ondes	1022	48.6379	-1.90439	352
+saint meloir des ondres	1	Saint-Méloir-des-Ondes	1022	48.6379	-1.90439	352
+saint meme	1	Saint-Même-le-Tenu	1021	47.02089	-1.79409	306
+	1	Saint-Même-les-Carrières	1015	45.64447	-0.14207	304
+saint meme le tenu	0	Saint-Même-le-Tenu	1021	47.02089	-1.79409	306
+saint meme les carrieres	0	Saint-Même-les-Carrières	1015	45.64447	-0.14207	304
+saint memmie	0	Saint-Memmie	1018	48.95247	4.38409	377
+saint menet	0	Saint-Menet	1026	43.28997	5.50427	301
+saint menges	0	Saint-Menges	1018	49.73873	4.92628	302
+saint mer enkliz	1	Sainte-Mère-Église	1023	49.41	-1.31726	321
+saint mesmin	0	Saint-Mesmin	1021	46.79375	-0.73383	328
+	2	La Chapelle-Saint-Mesmin	1019	47.88648	1.8345	398
+	2	Saint-Pryvé-Saint-Mesmin	1019	47.88177	1.8695	373
+	2	Saint-Hilaire-Saint-Mesmin	1019	47.86614	1.83351	341
+saint mexant	0	Saint-Mexant	1015	45.28514	1.65799	303
+saint michael	0	Saint Michael	3649	45.20996	-93.66496	422
+	1	Port Allen	3625	30.45214	-91.21011	371
+	1	San Michele al Tagliamento	1462	45.76435	12.99494	357
+	2	Creech Saint Michael	1038	51.02333	-3.03833	326
+saint michaelisdonn	1	Sankt Michaelisdonn	756	53.98333	9.11667	358
+saint michaels	0	Saint Michaels	3655	35.64474	-109.09565	316
+	0	Saint Michaels	3626	38.78512	-76.22439	302
+	1	Fredericktown	3634	37.55978	-90.29401	361
+saint michel	0	Saint-Michel	470	45.56758	-73.62168	475
+	0	Saint-Michel	1016	49.91952	4.13278	355
+	0	Saint-Michel	1015	45.64212	0.10594	350
+	1	Saint-Michel de l'Atalaye	1257	19.37084	-72.33472	498
+	1	Saint-Michel-sur-Orge	1024	48.63479	2.30831	432
+	1	Sint-Michiels	255	51.18806	3.21142	409
+	1	Saint-Michel-Chef-Chef	1021	47.18047	-2.15709	354
+	1	Saint-Michel-de-Maurienne	1020	45.22011	6.46868	350
+	1	Saint-Michel-Mont-Mercure	1021	46.82941	-0.88298	332
+	1	Saint-Michel-sur-Meurthe	1018	48.32219	6.89024	330
+	1	Saint-Michel-le-Cloucq	1021	46.48482	-0.75344	312
+	1	Saint-Michel-l'Observatoire	1026	43.90977	5.71584	306
+saint michel chef chef	0	Saint-Michel-Chef-Chef	1021	47.18047	-2.15709	354
+saint michel de latalaye	0	Saint-Michel de l'Atalaye	1257	19.37084	-72.33472	498
+saint michel de lattaiaye	1	Saint-Michel de l'Atalaye	1257	19.37084	-72.33472	498
+saint michel de maurienne	0	Saint-Michel-de-Maurienne	1020	45.22011	6.46868	350
+saint michel des saints	0	Saint-Michel-des-Saints	470	46.67702	-73.91881	306
+saint michel du squatec	0	Saint-Michel-du-Squatec	470	47.88208	-68.7186	304
+saint michel gestel	1	Sint-Michielsgestel	2412	51.64167	5.35278	341
+saint michel le cloucq	0	Saint-Michel-le-Cloucq	1021	46.48482	-0.75344	312
+saint michel lez bruges	1	Sint-Michiels	255	51.18806	3.21142	409
+saint michel lobservatoire	0	Saint-Michel-l'Observatoire	1026	43.90977	5.71584	306
+saint michel mont mercure	0	Saint-Michel-Mont-Mercure	1021	46.82941	-0.88298	332
+saint michel parc extension	2	Villeray–Saint-Michel–Parc-Extension	470	45.55869	-73.60535	516
+saint michel sur meurthe	0	Saint-Michel-sur-Meurthe	1018	48.32219	6.89024	330
+saint michel sur orge	0	Saint-Michel-sur-Orge	1024	48.63479	2.30831	432
+saint mihiel	0	Saint-Mihiel	1018	48.88746	5.55099	373
+saint mitre	0	Saint-Mitre	1026	43.3464	5.42274	361
+	1	Saint-Mitre-les-Remparts	1026	43.45503	5.01429	376
+saint mitre les remparts	0	Saint-Mitre-les-Remparts	1026	43.45503	5.01429	376
+saint molf	0	Saint-Molf	1021	47.39157	-2.42556	346
+saint monans	0	Saint Monans	1039	56.20651	-2.76821	309
+saint morillon	0	Saint-Morillon	1015	44.64984	-0.50294	308
+saint moritz	1	St. Moritz	544	46.49937	9.84327	370
+saint nabord	0	Saint-Nabord	1018	48.05171	6.58248	360
+saint narcisse	0	Saint-Narcisse	470	46.56395	-72.47051	326
+saint narcisse de beaurivage	0	Saint-Narcisse-de-Beaurivage	470	46.48343	-71.23339	307
+saint nauphary	0	Saint-Nauphary	1027	43.96462	1.42839	312
+saint nazaire	0	Saint-Nazaire	1021	47.27506	-2.2179	483
+	0	Saint-Nazaire	1027	42.66743	2.99134	342	Pyrénées-Orientales
+	0	Saint-Nazaire	1027	44.19833	4.62413	309	Gard
+	0	Saint-Nazaire	470	48.58944	-71.55247	100
+	1	Saint-Nazaire-les-Eymes	1020	45.24921	5.85254	341
+	1	Saint-Nazaire-d'Aude	1027	43.24451	2.89441	327
+	2	Ablain-Saint-Nazaire	1016	50.3932	2.7088	328
+saint nazaire daude	0	Saint-Nazaire-d'Aude	1027	43.24451	2.89441	327
+saint nazaire les eymes	0	Saint-Nazaire-les-Eymes	1020	45.24921	5.85254	341
+saint neots	0	Saint Neots	1038	52.21667	-0.26667	449
+saint nicholas	1	Tínos	1128	37.53753	25.16343	366
+saint nicholas fort	1	Kenai	3662	60.55444	-151.25833	388
+saint nicolas	0	Saint-Nicolas	256	50.62837	5.53243	435
+	0	Saint-Nicolas	1016	50.30413	2.77939	376
+	0	Saint-Nicolas	1474	45.71656	7.1667	251
+	1	Sint-Niklaas	255	51.16509	4.1437	484
+	1	Saint-Nicolas-de-Port	1018	48.62857	6.29668	388
+	1	Saint-Nicolas-d'Aliermont	1023	49.87857	1.22486	361
+	1	Saint-Nicolas-de-Redon	1021	47.64408	-2.06637	349
+	1	Saint-Nicolas-de-la-Grave	1027	44.06412	1.02252	333
+	1	Saint-Nicolas-du-Pélem	1022	48.31279	-3.16605	329
+	1	Saint-Nicolas-de-Bourgueil	1019	47.28493	0.12727	310
+	1	Saint-Nicolas-de-la-Taille	1023	49.51085	0.47405	303
+	2	Môle Saint-Nicolas	1265	19.80794	-73.37786	351
+saint nicolas daliermont	0	Saint-Nicolas-d'Aliermont	1023	49.87857	1.22486	361
+saint nicolas de bourgueil	0	Saint-Nicolas-de-Bourgueil	1019	47.28493	0.12727	310
+saint nicolas de la grave	0	Saint-Nicolas-de-la-Grave	1027	44.06412	1.02252	333
+saint nicolas de la taille	0	Saint-Nicolas-de-la-Taille	1023	49.51085	0.47405	303
+saint nicolas de port	0	Saint-Nicolas-de-Port	1018	48.62857	6.29668	388
+saint nicolas de redon	0	Saint-Nicolas-de-Redon	1021	47.64408	-2.06637	349
+saint nicolas du pelem	0	Saint-Nicolas-du-Pélem	1022	48.31279	-3.16605	329
+saint nicolas du port	1	Saint-Nicolas-de-Port	1018	48.62857	6.29668	388
+saint nicolas la grave	1	Saint-Nicolas-de-la-Grave	1027	44.06412	1.02252	333
+saint nicolas les arras	1	Saint-Nicolas	1016	50.30413	2.77939	376
+saint nicolas lez arras	1	Saint-Nicolas	1016	50.30413	2.77939	376
+saint nicolas montegnee	1	Montegnée	256	50.64576	5.51411	406
+saint nicolas tilleur	1	Tilleur	256	50.619	5.53	362
+saint nizier	1	Saint-Nizier-sous-Charlieu	1020	46.1529	4.12399	322
+saint nizier sous charlieu	0	Saint-Nizier-sous-Charlieu	1020	46.1529	4.12399	322
+saint nolff	0	Saint-Nolff	1022	47.70393	-2.65182	355
+saint nom	2	Lévis-Saint-Nom	1024	48.71667	1.95	326
+saint nom la breteche	0	Saint-Nom-la-Bretêche	1024	48.85942	2.02233	368
+saint norbert	0	Saint-Norbert	470	46.16949	-73.31494	303
+	1	St. Norbert	474	49.76575	-97.14628	294
+saint norbert darthabaska	0	Saint-Norbert-d'Arthabaska	470	46.09215	-71.76871	310
+saint oblas	2	Oytier-Saint-Oblas	1020	45.55757	5.03083	317
+saint ode	1	Sainte-Ode	256	50.01723	5.51926	337
+saint olaf	1	Baltic	3646	43.76136	-96.74033	306
+saint omer	0	Saint-Omer	1016	50.74834	2.26091	426
+	1	Saint-Omer-en-Chaussée	1016	49.53142	2.00335	310
+saint omer en chaussee	0	Saint-Omer-en-Chaussée	1016	49.53142	2.00335	310
+saint orens	1	Saint-Orens-de-Gameville	1027	43.55182	1.53413	410
+saint orens de gameville	0	Saint-Orens-de-Gameville	1027	43.55182	1.53413	410
+saint osyth	0	Saint Osyth	1038	51.8	1.08333	332
+saint ouen	0	Saint-Ouen	1024	48.90654	2.33339	460
+	0	Saint-Ouen	1019	47.81404	1.08067	351
+	0	Saint-Ouen	1016	50.03819	2.12088	335
+	1	Saint-Ouen-de-Thouberville	1023	49.35726	0.88848	326
+	1	Saint-Ouen-du-Tilleul	1023	49.29723	0.9476	318
+	1	Saint-Ouën-des-Toits	1021	48.138	-0.90396	318
+	1	Saint-Ouen-en-Belin	1021	47.83307	0.21035	311
+	1	Saint-Ouen-des-Alleux	1022	48.32824	-1.42562	301
+	2	Lacroix-Saint-Ouen	1016	49.35685	2.78803	367
+	2	Les Authieux-sur-le-Port-Saint-Ouen	1023	49.341	1.13465	308
+saint ouen de thouberville	0	Saint-Ouen-de-Thouberville	1023	49.35726	0.88848	326
+saint ouen des alleux	0	Saint-Ouen-des-Alleux	1022	48.32824	-1.42562	301
+saint ouen des toits	0	Saint-Ouën-des-Toits	1021	48.138	-0.90396	318
+saint ouen du tilleul	0	Saint-Ouen-du-Tilleul	1023	49.29723	0.9476	318
+saint ouen en belin	0	Saint-Ouen-en-Belin	1021	47.83307	0.21035	311
+saint ouen laumone	0	Saint-Ouen-l'Aumône	1024	49.04353	2.12134	436
+saint ouen sur seine	1	Saint-Ouen	1024	48.90654	2.33339	460
+saint ours	0	Saint-Ours	1020	45.85024	2.89163	316
+saint oyen	0	Saint-Oyen	1474	45.82439	7.21372	236
+saint pabu	0	Saint-Pabu	1022	48.56495	-4.60034	320
+saint pacome	0	Saint-Pacôme	470	47.40457	-69.95025	304
+saint paer	0	Saint-Paër	1023	49.51452	0.87935	310
+saint paimboeuf	1	Paimboeuf	1021	47.28654	-2.03048	348
+saint pair	1	Saint-Pair-sur-Mer	1023	48.81455	-1.56761	357
+saint pair sur mer	0	Saint-Pair-sur-Mer	1023	48.81455	-1.56761	357
+saint pal	1	Saint-Pal-de-Mons	1020	45.24634	4.27416	326
+saint pal de mans	1	Saint-Pal-de-Mons	1020	45.24634	4.27416	326
+saint pal de mons	0	Saint-Pal-de-Mons	1020	45.24634	4.27416	326
+saint palais	0	Saint-Palais	1015	43.32828	-1.03397	331
+	1	Saint-Palais-sur-Mer	1015	45.64255	-1.0881	356
+saint palais sur mer	0	Saint-Palais-sur-Mer	1015	45.64255	-1.0881	356
+saint pamphile	0	Saint-Pamphile	470	46.9578	-69.7806	336
+saint pancrace	0	Saint-Pancrace	1026	43.74406	7.23967	371
+	2	Villar-Saint-Pancrace	1026	44.87318	6.62669	319
+saint pankraz	1	San Pancrazio	1468	46.586	11.08571	252
+saint pantaleon	1	Saint-Pantaléon-de-Larche	1015	45.14122	1.44652	359
+saint pantaleon de larche	0	Saint-Pantaléon-de-Larche	1015	45.14122	1.44652	359
+saint pardoux	0	Saint-Pardoux	1015	46.5714	-0.306	313
+	1	Saint-Pardoux-Isaac	1015	44.61174	0.37283	311
+	1	Saint-Pardoux-la-Rivière	1015	45.4944	0.74588	306
+saint pardoux isaac	0	Saint-Pardoux-Isaac	1015	44.61174	0.37283	311
+saint pardoux la riviere	0	Saint-Pardoux-la-Rivière	1015	45.4944	0.74588	306
+saint pargoire	0	Saint-Pargoire	1027	43.52847	3.51972	319
+saint paris	0	Saint Paris	3627	40.12839	-83.95966	332
+saint parize	1	Saint-Parize-le-Châtel	1025	46.85447	3.18267	312
+saint parize le chatel	0	Saint-Parize-le-Châtel	1025	46.85447	3.18267	312
+saint parres	1	Saint-Parres-aux-Tertres	1018	48.2978	4.11752	343
+saint parres aux tertres	0	Saint-Parres-aux-Tertres	1018	48.2978	4.11752	343
+saint pascal	0	Saint-Pascal	470	47.51813	-69.80301	354
+saint paterne	0	Saint-Paterne	1021	48.41654	0.11108	322
+	1	Saint-Paterne-Racan	1019	47.60213	0.48478	320
+saint paterne racan	0	Saint-Paterne-Racan	1019	47.60213	0.48478	320
+saint pathus	0	Saint-Pathus	1024	49.07136	2.79886	372
+saint patrick	1	St. Marys	3632	30.73051	-81.54649	425
+	1	Patrick	1345	54.20447	-4.69417	100
+saint paul	0	Saint Paul	3649	44.94441	-93.09327	548
+	0	Saint-Paul	2732	-21.00961	55.27134	502
+	0	Saint Paul	3651	41.21473	-98.45812	336
+	0	Saint Paul	3634	38.86144	-90.74179	326
+	0	Saint-Paul	1016	49.42962	2.00755	318
+	0	Saint-Paul	1020	45.3984	4.22617	313
+	0	Saint-Paul	1015	45.7505	1.43198	307
+	0	Saint Paul	3618	33.04123	-96.55027	303
+	0	Saint Paul	3622	39.4281	-85.62831	302
+	1	Saint-Paul-lès-Dax	1015	43.72566	-1.05283	407
+	1	Saint-Paul-Trois-Châteaux	1020	44.34594	4.76356	391
+	1	Kodiak	3662	57.78852	-152.40533	380
+	1	Sint-Pauwels	255	51.19391	4.09649	366
+	1	Saint-Paul-en-Jarez	1020	45.48512	4.57113	360
+	1	Saint-Paul-d'Abbotsford	470	45.43541	-72.8827	346
+	1	Saint-Paul-de-Fenouillet	1027	42.81052	2.50438	331
+	1	Saint-Paul-de-Varces	1020	45.07175	5.64247	330
+	1	Saint-Paul-en-Chablais	1020	46.37958	6.62483	328
+	1	Saint-Paul-lès-Romans	1020	45.06725	5.13213	321
+	1	Saint-Paul-de-Varax	1020	46.09692	5.12959	312
+	1	Saint-Paul-de-Jarrat	1027	42.91353	1.66026	312
+	1	Saint-Paul-en-Forêt	1026	43.56709	6.69206	309
+	1	Saint-Paul-des-Landes	1020	44.94356	2.31439	305
+	1	Saint-Paul-en-Pareds	1021	46.82381	-0.98644	301
+	1	Saint-Paul-Cap-de-Joux	1027	43.64695	1.97543	301
+	2	South Saint Paul	3649	44.89274	-93.03494	430
+	2	West Saint Paul	3649	44.91608	-93.10161	429
+	2	North Saint Paul	3649	45.01247	-92.99188	406
+	2	Haine-Saint-Paul	256	50.45544	4.1885	386
+	2	Baie-Saint-Paul	470	47.44109	-70.49858	385
+	2	Villers-Saint-Paul	1016	49.28885	2.48968	379
+	2	Walhain-Saint-Paul	256	50.62627	4.69837	378
+saint paul 74500	1	Saint-Paul-en-Chablais	1020	46.37958	6.62483	328
+saint paul cap de joux	0	Saint-Paul-Cap-de-Joux	1027	43.64695	1.97543	301
+saint paul capisterre	1	Saint Paul’s	1645	17.40605	-62.83562	339
+saint paul dabbotsford	0	Saint-Paul-d'Abbotsford	470	45.43541	-72.8827	346
+saint paul de fenouillet	0	Saint-Paul-de-Fenouillet	1027	42.81052	2.50438	331
+saint paul de jarrat	0	Saint-Paul-de-Jarrat	1027	42.91353	1.66026	312
+saint paul de lile aux noix	0	Saint-Paul-de-l'Île-aux-Noix	470	45.12929	-73.27874	333
+saint paul de loanda	1	Luanda	100	-8.83682	13.23432	674
+saint paul de varax	0	Saint-Paul-de-Varax	1020	46.09692	5.12959	312
+saint paul de varces	0	Saint-Paul-de-Varces	1020	45.07175	5.64247	330
+saint paul de vence	0	Saint-Paul-de-Vence	1026	43.7	7.11667	348
+saint paul des landes	0	Saint-Paul-des-Landes	1020	44.94356	2.31439	305
+saint paul deyjeaux	1	Saint-Paul	1015	45.7505	1.43198	307
+saint paul en chablais	0	Saint-Paul-en-Chablais	1020	46.37958	6.62483	328
+saint paul en cornillon	1	Saint-Paul	1020	45.3984	4.22617	313
+saint paul en foret	0	Saint-Paul-en-Forêt	1026	43.56709	6.69206	309
+saint paul en jarez	0	Saint-Paul-en-Jarez	1020	45.48512	4.57113	360
+saint paul en pareds	0	Saint-Paul-en-Pareds	1021	46.82381	-0.98644	301
+saint paul harbor	1	Kodiak	3662	57.78852	-152.40533	380
+saint paul i alpes maritimes	1	Saint-Paul-de-Vence	1026	43.7	7.11667	348
+saint paul les dax	0	Saint-Paul-lès-Dax	1015	43.72566	-1.05283	407
+saint paul les romans	0	Saint-Paul-lès-Romans	1020	45.06725	5.13213	321
+saint paul park	0	Saint Paul Park	3649	44.84219	-92.99132	372
+saint paul trois chateaux	0	Saint-Paul-Trois-Châteaux	1020	44.34594	4.76356	391
+saint paulet	1	Saint-Paulet-de-Caisson	1027	44.26276	4.59748	324
+saint paulet de caisson	0	Saint-Paulet-de-Caisson	1027	44.26276	4.59748	324
+saint paulet des caissons	1	Saint-Paulet-de-Caisson	1027	44.26276	4.59748	324
+saint paulien	0	Saint-Paulien	1020	45.13629	3.8129	334
+saint pauls	0	Saint Paul’s	1645	17.40605	-62.83562	339
+	0	Saint Pauls	3636	34.80655	-78.97114	331
+saint pauls bay	1	San Pawl il-Baħar	2180	35.95064	14.41561	451
+saint pauls village	1	Saint Paul’s	1645	17.40605	-62.83562	339
+saint pe	1	Saint-Pé-de-Bigorre	1027	43.10357	-0.15988	315
+saint pe de bigorre	0	Saint-Pé-de-Bigorre	1027	43.10357	-0.15988	315
+saint pee	1	Saint-Pée-sur-Nivelle	1015	43.35645	-1.55058	367
+saint pee sur nivelle	0	Saint-Pée-sur-Nivelle	1015	43.35645	-1.55058	367
+saint peray	0	Saint-Péray	1020	44.94866	4.8451	384
+saint perdon	0	Saint-Perdon	1015	43.8656	-0.59069	304
+saint pere	1	Saint-Père-Marc-en-Poulet	1022	48.588	-1.92403	330
+	1	Saint-Père-sur-Loire	1019	47.76667	2.36667	303
+	2	Port-Saint-Père	1021	47.13354	-1.74911	336
+	2	Le Val-Saint-Père	1023	48.66177	-1.37653	322
+	2	Le Champ-Saint-Père	1021	46.50835	-1.34633	315
+saint pere en retz	0	Saint-Père-en-Retz	1021	47.20703	-2.04497	359
+saint pere marc en poulet	0	Saint-Père-Marc-en-Poulet	1022	48.588	-1.92403	330
+saint pere sur loire	0	Saint-Père-sur-Loire	1019	47.76667	2.36667	303
+saint perreux	0	Saint-Perreux	1022	47.66875	-2.10783	306
+saint pete	1	St. Petersburg	3621	27.77086	-82.67927	541
+saint pete beach	0	Saint Pete Beach	3621	27.72531	-82.74121	397
+saint peter	0	Saint Peter	3649	44.32358	-93.95801	405
+	0	Saint Peter	3647	43.83638	-88.34149	318
+	1	Wellton	3655	32.67283	-114.14688	347
+	2	Chalfont Saint Peter	1038	51.60885	-0.55618	430
+saint peter extra	1	Saint Peters	1038	51.36667	1.41667	510
+saint peter port	0	Saint Peter Port	1066	49.45981	-2.53527	452
+saint peters	0	Saint Peters	1038	51.36667	1.41667	510
+	0	Saint Peters	3634	38.80033	-90.62651	472
+	0	Saint Peters	155	-33.91667	151.18333	321
+	0	Saint Peters	2162	16.7727	-62.21729	100
+	1	St. Peter's	471	45.65659	-60.87421	342
+saint peters village	1	Saint Peters	2162	16.7727	-62.21729	100
+saint petersbourg	1	Saint Petersburg	2778	59.93863	30.31413	673
+	1	Saint Peters	2162	16.7727	-62.21729	100
+saint petersburg	0	Saint Petersburg	2778	59.93863	30.31413	673
+	1	St. Petersburg	3621	27.77086	-82.67927	541
+	1	Saint Peters	2162	16.7727	-62.21729	100
+saint petersburg beach	1	Saint Pete Beach	3621	27.72531	-82.74121	397
+saint philbert	1	Saint-Philbert-de-Grand-Lieu	1021	47.03573	-1.64088	383
+	1	Saint-Philbert-de-Bouaine	1021	46.98748	-1.51961	338
+	1	Saint-Philbert-du-Peuple	1021	47.39295	-0.04415	308
+saint philbert de bouaine	0	Saint-Philbert-de-Bouaine	1021	46.98748	-1.51961	338
+saint philbert de grand lieu	0	Saint-Philbert-de-Grand-Lieu	1021	47.03573	-1.64088	383
+saint philbert du peuple	0	Saint-Philbert-du-Peuple	1021	47.39295	-0.04415	308
+saint philibert	0	Saint-Philibert	1022	47.58685	-3.00032	313
+saint philip	1	São Filipe	704	14.8961	-24.49556	400
+saint philippe	0	Saint-Philippe	470	45.37597	-73.48111	388
+	0	Saint-Philippe	2732	-21.36086	55.7679	374
+saint philippe de la prairie	0	Saint-Philippe-de-La Prairie	470	45.35723	-73.47706	100
+saint phillipe de torteval	1	Torteval	1064	49.43333	-2.65	100
+saint phillippe	1	Saint-Philippe	2732	-21.36086	55.7679	374
+saint piat	0	Saint-Piat	1019	48.54668	1.58363	305
+saint pie	0	Saint-Pie	470	45.50277	-72.9089	374
+saint pie v	0	Saint-Pie-V	470	46.00351	-72.74689	100
+saint pierre	0	Saint-Pierre	2732	-21.3393	55.47811	492
+	0	Saint Pierre	2231	-20.2215	57.53431	422
+	0	Saint-Pierre	2587	46.77914	-56.1773	409
+	0	Saint-Pierre	1026	43.29282	5.40682	365
+	0	Saint-Pierre	2145	14.74309	-61.17541	362
+	0	Saint-Pierre	1474	45.71153	7.22683	345
+	0	Saint-Pierre	256	49.90376	5.3875	325
+	1	Ouled Moussa	813	36.68394	3.36661	461
+	1	Saint-Pierre-des-Corps	1019	47.38623	0.74849	418
+	1	Saint-Pierre-lès-Elbeuf	1023	49.27901	1.04305	394
+	1	Carencro	3625	30.31714	-92.04901	393
+	1	Saint-Pierre-du-Mont	1015	43.88453	-0.52185	388
+	1	Saint-Pierre-d'Oléron	1015	45.94374	-1.3059	383
+	1	Saint-Pierre-lès-Nemours	1024	48.26733	2.67966	381
+	1	Saint-Pierre-du-Perray	1024	48.61064	2.49429	379
+	1	Saint-Pierre-d'Irube	1015	43.47392	-1.45263	377
+	1	Saint-Pierre-de-Chandieu	1020	45.64625	5.01481	364
+	1	Saint-Pierre-sur-Dives	1023	49.01667	-0.03333	356
+	1	Saint-Pierre-Montlimart	1021	47.26976	-1.02738	351
+	1	Saint-Pierre-de-Varengeville	1023	49.5024	0.93118	337
+	1	Saint-Pierre-de-Plesguen	1022	48.44699	-1.91369	334
+	1	Saint-Pierre-la-Palud	1020	45.79092	4.61177	333
+	1	Saint-Pierre-le-Moûtier	1025	46.79277	3.11657	331
+	1	Saint-Pierre-Église	1023	49.66848	-1.40358	326
+	1	Saint-Pierre-des-Nids	1021	48.39932	-0.09958	326
+	1	Saint-Pierre-la-Cour	1021	48.11479	-1.02649	324
+	1	Saint-Pierre-du-Chemin	1021	46.69548	-0.70168	318
+	1	Saint-Pierre-du-Vauvray	1023	49.23208	1.22125	315
+	1	Saint-Pierre-des-Fleurs	1023	49.25	0.96667	313
+	1	Saint-Pierre-de-Bœuf	1020	45.38372	4.74601	313
+	1	Saint-Pierre-d'Aurillac	1015	44.57177	-0.19186	312
+	1	Saint-Pierre-du-Regard	1023	48.84286	-0.54631	311

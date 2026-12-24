@@ -1,0 +1,1241 @@
+#9b12d0181f73
+portio	2	Vezzi Portio	1465	44.22933	8.36505	285
+portiragnes	0	Portiragnes	1027	43.30467	3.33523	341
+portiran	1	Portiragnes	1027	43.30467	3.33523	341
+portiranhas	1	Portiragnes	1027	43.30467	3.33523	341
+portishead	0	Portishead	1038	51.48199	-2.76973	442
+portishead i somerset	1	Portishead	1038	51.48199	-2.76973	442
+portiskhed	1	Portishead	1038	51.48199	-2.76973	442
+portivechju	1	Porto-Vecchio	1017	41.59101	9.27947	407
+portivene	1	Portovenere	1465	44.05083	9.83431	301
+portkanuni	1	Portocannone	1473	41.91441	15.00845	341
+portkaul	1	Porthcawl	1037	51.47903	-3.70362	420
+portknockie	0	Portknockie	1039	57.70248	-2.85989	311
+portkoul	1	Porthcawl	1037	51.47903	-3.70362	420
+portkovl	1	Porthcawl	1037	51.47903	-3.70362	420
+portkovlis	1	Porthcawl	1037	51.47903	-3.70362	420
+portland	0	Portland	3665	45.52345	-122.67621	581
+	0	Portland	3643	43.65737	-70.2589	483
+	0	Portland	3618	27.87725	-97.32388	421
+	0	Portland	1038	50.56748	-2.44472	410
+	0	Portland	3629	36.58171	-86.51638	409
+	0	Portland	156	-38.3462	141.60257	397
+	0	Portland	3622	40.43449	-84.97775	379
+	0	Portland	3641	41.57288	-72.64065	377
+	0	Portland	3645	42.37978	-79.46755	367
+	0	Portland	3644	42.8692	-84.90305	359
+	0	Portland	155	-33.35709	149.98148	337
+	0	Portland	3647	43.76886	-90.85819	303
+	1	Sandusky	3627	41.44894	-82.70796	440
+	1	Blue Island	3633	41.65726	-87.68005	437
+	1	Terra Alta	3640	39.44565	-79.54644	318
+	2	South Portland	3643	43.64147	-70.24088	441
+	2	North Portland	3665	45.61039	-122.70343	385
+portland center	1	Portland	3641	41.57288	-72.64065	377
+portland estates	0	Portland Estates	471	44.66426	-63.51774	319
+portland gardens	2	South Portland Gardens	3643	43.63897	-70.31533	438
+portland hills	0	Portland Hills	471	44.66402	-63.50475	323
+portland i maine	1	Portland	3643	43.65737	-70.2589	483
+portland i oregon	1	Portland	3665	45.52345	-122.67621	581
+portland point	1	Atlantic Highlands	3637	40.40789	-74.03431	364
+portland poynt	1	Atlantic Highlands	3637	40.40789	-74.03431	364
+portlanda	1	Portland	3618	27.87725	-97.32388	421
+portlandas	1	Portland	3665	45.52345	-122.67621	581
+	1	Portland	3618	27.87725	-97.32388	421
+portlandia	1	Portland	3665	45.52345	-122.67621	581
+	1	Portland	3643	43.65737	-70.2589	483
+portlando	1	Portland	3665	45.52345	-122.67621	581
+portlant	1	Portland	3665	45.52345	-122.67621	581
+	1	Portland	3643	43.65737	-70.2589	483
+	1	Portland	3618	27.87725	-97.32388	421
+portlaoise	0	Portlaoise	1329	53.03441	-7.29979	437
+portlaw	0	Portlaw	1328	52.28833	-7.32056	323
+portlehnd	1	Portland	3644	42.8692	-84.90305	359
+portlend	1	Portland	3665	45.52345	-122.67621	581
+	1	Portland	3643	43.65737	-70.2589	483
+	1	Portland	3618	27.87725	-97.32388	421
+	1	Portland	3629	36.58171	-86.51638	409
+	1	Portland	156	-38.3462	141.60257	397
+	1	Portland	3622	40.43449	-84.97775	379
+	1	Portland	3641	41.57288	-72.64065	377
+	1	Portland	3645	42.37978	-79.46755	367
+	1	Portland	3644	42.8692	-84.90305	359
+	1	Portland	3647	43.76886	-90.85819	303
+portlenda	1	Portland	3665	45.52345	-122.67621	581
+	1	Portland	3643	43.65737	-70.2589	483
+portlethen	0	Portlethen	1039	57.06942	-2.13246	391
+portlo	1	Portlaw	1328	52.28833	-7.32056	323
+portlock	0	Portlock	3667	21.27118	-157.70655	324
+portlok	1	Portlock	3667	21.27118	-157.70655	324
+portlui	1	Port Louis	2239	-20.16194	57.49889	549
+portmadoc	1	Porthmadog	1037	52.92924	-4.13137	348
+portmadog	1	Porthmadog	1037	52.92924	-4.13137	348
+portmadogas	1	Porthmadog	1037	52.92924	-4.13137	348
+portmany	2	Sant Antoni de Portmany	953	38.98068	1.30362	434
+portmarnock	0	Portmarnock	1329	53.42306	-6.1375	397
+portmarnok	1	Portmarnock	1329	53.42306	-6.1375	397
+portmarnuk	1	Portmarnock	1329	53.42306	-6.1375	397
+portmor	1	Portmore	1487	17.97102	-76.88691	501
+portmore	0	Portmore	1487	17.97102	-76.88691	501
+portmorsbi	1	Port Moresby	2531	-9.47723	147.15089	575
+portneuf	0	Portneuf	470	46.69058	-71.89011	349
+porto	0	Porto	2683	41.1485	-8.61097	540
+	0	Porto	367	-3.89333	-42.71	408
+	0	Porto	1461	40.84395	14.25724	337
+	0	Porto	959	42.16737	-6.89934	100
+	1	Santana	370	-0.03816	-51.17476	507
+	1	Nehe	638	48.4793	124.87016	503
+	1	Portogruaro	1462	45.78071	12.84052	424
+	2	Ischia Porto	1461	40.73913	13.951	426
+	2	Senhora do Porto	2683	41.16667	-8.63333	404
+	2	Castelnuovo di Porto	1469	42.1228	12.51043	358
+	2	Senhora do Porto	378	-18.89222	-43.08417	349
+	2	São Martinho do Porto	2678	39.51444	-9.13111	346
+	2	San Rocco al Porto	1466	45.08197	9.69717	346
+	2	Ponterio-Pian di Porto	1475	42.80769	12.41024	317
+porto 4 e ponce	1	Ponce	2629	18.01031	-66.62398	514
+porto acre	0	Porto Acre	385	-9.58833	-67.5325	427
+porto alegre	0	Porto Alegre	380	-30.03283	-51.23019	617
+	1	Mucuri	369	-18.08639	-39.55083	463
+	1	Luzilândia	367	-3.45778	-42.37028	441
+	1	Porto Alegre do Piauí	367	-6.97091	-44.1983	338
+porto alegre do norte	0	Porto Alegre do Norte	382	-10.87694	-51.6325	410
+porto alegre do piaui	0	Porto Alegre do Piauí	367	-6.97091	-44.1983	338
+porto alegre do tocantins	0	Porto Alegre do Tocantins	361	-11.60861	-47.04861	347
+porto alegri	1	Porto Alegre	380	-30.03283	-51.23019	617
+porto alegro	1	Porto Alegre	380	-30.03283	-51.23019	617
+porto alenkre	1	Porto Alegre	380	-30.03283	-51.23019	617
+porto alexandre	1	Tômbua	108	-15.80394	11.84485	467
+porto alvorada	1	Alvorada do Sul	376	-22.78028	-51.23111	406
+porto amazonas	0	Porto Amazonas	376	-25.54472	-49.89028	361
+porto amboim	0	Porto Amboim	104	-10.73251	13.76844	496
+porto amelia	1	Pemba	2321	-12.97395	40.51775	537
+porto angelica	1	Angélica	375	-22.15988	-53.77217	100
+porto arxentino stanley	1	Stanley	1004	-51.69382	-57.85701	365
+porto azzuro	1	Porto Azzurro	1470	42.76754	10.39723	349
+porto azzurro	0	Porto Azzurro	1470	42.76754	10.39723	349
+porto barra do ivinheima	0	Pôrto Barra do Ivinheima	375	-22.96667	-53.66667	416
+porto barreiro	0	Porto Barreiro	376	-25.54722	-52.40833	349
+porto bello	1	Porto Belo	374	-27.15778	-48.55306	444
+	1	Portobelillo	2490	8.01746	-80.59781	271
+porto belo	0	Porto Belo	374	-27.15778	-48.55306	444
+porto bodega	1	Bodega Bay	3656	38.33325	-123.04806	304
+porto calvo	0	Porto Calvo	366	-9.045	-35.39833	439
+porto ceresi	1	Porto Ceresio	1466	45.91285	8.89684	347
+porto ceresio	0	Porto Ceresio	1466	45.91285	8.89684	347
+porto cervo	0	Porto Cervo	1457	41.14063	9.53267	331
+porto cesareo	0	Porto Cesareo	1460	40.26228	17.89896	363
+porto cesario	1	Porto Cesareo	1460	40.26228	17.89896	363
+porto cheli	0	Pórto Chéli	1123	37.32786	23.14384	342
+porto chelion	1	Pórto Chéli	1123	37.32786	23.14384	342
+porto cherezio	1	Porto Ceresio	1466	45.91285	8.89684	347
+porto chervo	1	Porto Cervo	1457	41.14063	9.53267	331
+porto civitanova	1	Civitanova Marche	1472	43.30491	13.72068	463
+porto colom	1	Portocolom	953	39.41589	3.25697	366
+porto corsin	1	Porto Corsini	1463	44.4941	12.27875	317
+porto corsini	0	Porto Corsini	1463	44.4941	12.27875	317
+porto covo	0	Porto Covo	2680	37.85256	-8.79018	315
+porto cristo	0	Porto Cristo	953	39.53953	3.33302	387
+porto cristo novo	1	Porto Cristo	953	39.53953	3.33302	387
+porto da cruz	0	Porto da Cruz	2677	32.76667	-16.83333	342
+porto da folha	0	Porto da Folha	371	-9.91722	-37.27833	446
+	1	Traipu	366	-9.97056	-37.00333	444
+porto da ilha	1	Island Harbour	65	18.25601	-63.0102	100
+porto da paz	1	Port-de-Paix	1265	19.93984	-72.83037	549
+porto dadda	0	Porto d'Adda	1466	45.66241	9.47563	303
+porto das barcas	1	Parnaíba	367	-2.90472	-41.77667	523
+porto de favignana	1	Favignana	1458	37.92951	12.32958	339
+porto de guanhaes	1	Senhora do Porto	378	-18.89222	-43.08417	349
+porto de las salinas	1	Salinas	2622	17.97747	-66.29795	381
+porto de mos	0	Porto de Mós	2675	37.08534	-8.68366	437
+	0	Porto de Mós	2678	39.60191	-8.81839	378
+	1	Porto de Moz	363	-1.74833	-52.23833	462
+porto de moz	0	Porto de Moz	363	-1.74833	-52.23833	462
+	1	Porto de Mós	2675	37.08534	-8.68366	437
+porto de pedras	0	Porto de Pedras	366	-9.15833	-35.295	398
+porto de santa cruz	1	Pavão	378	-17.42778	-40.99889	391
+porto de santana	1	Santana	370	-0.03816	-51.17476	507
+porto de santo antonio	1	Astolfo Dutra	378	-21.31528	-42.86222	415
+porto de sao francisco dos casaes	1	Porto Alegre	380	-30.03283	-51.23019	617
+porto de tapes	1	Tapes	380	-30.67333	-51.39583	417
+porto di gonone	1	Cala Gonone	1457	40.28086	9.62971	321
+porto di potenza picena	1	Porto Potenza Picena	1472	43.35751	13.69746	388
+porto dischia	1	Ischia Porto	1461	40.73913	13.951	426
+porto do mangue	0	Porto do Mangue	364	-5.06778	-36.78167	372
+porto do moniz	1	Porto Moniz	2677	32.86681	-17.16667	344
+porto do prado	1	Vicente Dutra	380	-27.16194	-53.40528	367
+porto do rincao	1	Rincão	710	15.06115	-23.76475	309
+porto do son	0	Porto do Son	962	42.72482	-9.00527	398
+porto do taboado	1	Rubinéia	373	-20.17944	-51.00222	358
+porto do uniao	1	Porto União	374	-26.23806	-51.07833	455
+porto dos garruchos	1	Garruchos	380	-28.18361	-55.63889	343
+porto dos gauchos	0	Porto dos Gaúchos	382	-11.53528	-57.41444	376
+porto edda	1	Sarandë	70	39.87534	20.00477	435
+porto elizabeth	1	Gqeberha	3848	-33.96109	25.61494	602
+porto empedocle	0	Porto Empedocle	1458	37.28942	13.52494	422
+porto ercole	0	Porto Ercole	1470	42.40171	11.20523	343
+porto espana	1	Port of Spain	3538	10.66668	-61.51889	499
+porto esperediao	1	Porto Esperidião	382	-15.85278	-58.46028	401
+porto esperidao	1	Porto Esperidião	382	-15.85278	-58.46028	401
+porto esperidiao	0	Porto Esperidião	382	-15.85278	-58.46028	401
+porto espiridao	1	Porto Esperidião	382	-15.85278	-58.46028	401
+porto espiridiao	1	Porto Esperidião	382	-15.85278	-58.46028	401
+porto estrela	0	Porto Estrela	382	-15.32444	-57.2275	350
+porto euclides da cunha	1	Euclides da Cunha Paulista	373	-22.5572	-52.58972	390
+porto farina	1	Rhar el Melah	3426	37.16939	10.19064	402
+porto feliz	0	Porto Feliz	373	-23.21472	-47.52389	473
+porto ferreira	0	Porto Ferreira	373	-21.85389	-47.47917	475
+porto ferreiro	1	Porto Ferreira	373	-21.85389	-47.47917	475
+porto firme	0	Porto Firme	378	-20.67333	-43.08444	402
+porto formoso	1	Achada Tenda	702	15.24754	-23.66034	310
+porto franco	0	Porto Franco	362	-6.33833	-47.39917	438
+	1	Couto Magalhães	361	-8.36102	-49.17784	374
+	1	Botuverá	374	-27.19944	-49.07472	373
+porto fuori	0	Porto Fuori	1463	44.40557	12.25218	353
+porto garibaldi	0	Porto Garibaldi	1463	44.68123	12.23678	368
+porto gonone	1	Cala Gonone	1457	40.28086	9.62971	321
+porto grande	0	Porto Grande	370	0.71333	-51.41333	435
+porto guaira	1	Guaíra	376	-24.08204	-54.24622	452
+porto heli	1	Pórto Chéli	1123	37.32786	23.14384	342
+porto hmboim	1	Porto Amboim	104	-10.73251	13.76844	496
+porto ingles	1	Vila do Maio	699	15.13823	-23.21158	365
+porto inglez	1	Vila do Maio	699	15.13823	-23.21158	365
+porto itapopo	1	Eldorado	375	-23.78694	-54.28361	406
+porto jacare	1	Itacarambi	378	-15.10222	-44.09194	424
+porto judeu	0	Porto Judeu	2689	38.64814	-27.11944	340
+porto kheli	1	Pórto Chéli	1123	37.32786	23.14384	342
+porto longone	1	Porto Azzurro	1470	42.76754	10.39723	349
+porto lucena	0	Porto Lucena	380	-27.85611	-55.01639	364
+porto luiza	1	Naviraí	375	-23.065	-54.19056	475
+porto mansoa	1	Mansôa	1185	12.07333	-15.31889	397
+porto mao de pao	1	Três Ranchos	381	-18.35389	-47.7825	347
+porto mao de pau	1	Três Ranchos	381	-18.35389	-47.7825	347
+porto marghera	1	Marghera	1462	45.45111	12.22389	446
+porto martins	0	Porto Martins	2689	38.68146	-27.05835	300
+porto maua	0	Porto Mauá	380	-27.57528	-54.66806	333
+porto moniz	0	Porto Moniz	2677	32.86681	-17.16667	344
+porto morone	2	Pieve Porto Morone	1466	45.10979	9.44019	335
+porto morrinhos	1	Matias Cardoso	378	-14.85472	-43.92194	395
+porto moz	1	Porto de Mós	2675	37.08534	-8.68366	437
+porto murtinho	0	Porto Murtinho	375	-21.69889	-57.8825	411
+porto nacional	0	Porto Nacional	361	-10.70806	-48.41722	473
+porto nelson	1	Port Nelson	391	23.64967	-74.84157	200
+porto neuvo	1	Porto-Novo	318	6.49646	2.60359	572
+porto nobo	1	Porto-Novo	318	6.49646	2.60359	572
+porto novas	1	Porto-Novo	318	6.49646	2.60359	572
+porto novo	0	Porto-Novo	318	6.49646	2.60359	572
+	0	Porto Novo	712	17.01969	-25.06471	405
+	1	Ponto Novo	369	-10.86278	-40.13361	417
+porto potenza picena	0	Porto Potenza Picena	1472	43.35751	13.69746	388
+porto presidente vargas	1	Rubinéia	373	-20.17944	-51.00222	358
+porto primeiro	1	Caarapó	375	-22.63417	-54.82222	449
+porto principe	1	Port-au-Prince	1261	18.54349	-72.33881	639
+porto rafti	1	Limín Mesoyaías	1130	37.89108	24.00307	402
+porto re	1	Kraljevica	1252	45.27395	14.5683	338
+porto real	0	Porto Real	377	-22.41972	-44.29028	432
+	1	Iguatama	378	-20.17444	-45.71139	383
+porto real da sao francisco	1	Iguatama	378	-20.17444	-45.71139	383
+porto real de sao francisco	1	Iguatama	378	-20.17444	-45.71139	383
+porto real do colegio	0	Porto Real do Colégio	366	-10.18583	-36.84	430
+porto real do collegio	1	Porto Real do Colégio	366	-10.18583	-36.84	430
+porto recanati	0	Porto Recanati	1472	43.43296	13.66165	401
+porto rico	0	Porto Rico	376	-22.77222	-53.26694	350
+	1	Puerto Rico	116	-26.8089	-55.02147	424
+porto rico do maranhao	0	Porto Rico do Maranhão	362	-1.85972	-44.58598	378
+porto riko	1	Puerto Rico	116	-26.8089	-55.02147	424
+porto rincao	1	Rincão	710	15.06115	-23.76475	309
+porto said	1	Port Said	934	31.26531	32.3019	589
+porto salvo	0	Porto Salvo	2672	38.72293	-9.30473	414
+	2	Melito di Porto Salvo	1456	37.92629	15.7499	399
+porto san giorgio	0	Porto San Giorgio	1472	43.17784	13.79411	419
+porto san paolo	2	Loiri Porto San Paolo	1457	40.84262	9.4982	335
+porto santa helena	1	Santa Helena	376	-24.86028	-54.33278	443
+porto santelpidio	0	Porto Sant'Elpidio	1472	43.25297	13.7597	435
+porto santelpidio a mare	1	Porto Sant'Elpidio	1472	43.25297	13.7597	435
+porto santo stefano	0	Porto Santo Stefano	1470	42.43825	11.11542	395
+porto sapucahy	1	Santa Rita do Sapucaí	378	-22.25222	-45.70333	461
+porto seguro	0	Porto Seguro	369	-16.44972	-39.06472	526
+	1	Porto Firme	378	-20.67333	-43.08444	402
+	1	Guadalupe	367	-6.79092	-43.57064	100
+porto sudan	1	Port Sudan	2921	19.61745	37.21644	569
+porto sudao	1	Port Sudan	2921	19.61745	37.21644	569
+porto tolero	1	Ploče	1239	43.05611	17.43278	367
+porto tolle	0	Porto Tolle	1462	44.94969	12.32453	403
+porto torres	0	Porto Torres	1457	40.83375	8.40531	434
+porto uniao	0	Porto União	374	-26.23806	-51.07833	455
+porto unicao	1	Porto União	374	-26.23806	-51.07833	455
+porto valter	1	Porto Walter	385	-8.26861	-72.74389	409
+porto valtravaglia	0	Porto Valtravaglia	1466	45.96088	8.68109	337
+porto vecchio	0	Porto-Vecchio	1017	41.59101	9.27947	407
+porto vekko	1	Porto-Vecchio	1017	41.59101	9.27947	407
+porto velho	0	Porto Velho	384	-8.76194	-63.90389	574
+porto veljas	1	Porto Velho	384	-8.76194	-63.90389	574
+porto velo	1	Porto Velho	384	-8.76194	-63.90389	574
+porto velyo	1	Porto Velho	384	-8.76194	-63.90389	574
+porto vera cruz	0	Porto Vera Cruz	380	-27.73611	-54.90056	320
+porto viro	0	Porto Viro	1462	45.02678	12.21754	414
+	1	Taglio	1462	45.02222	12.21083	416
+porto vitoria	0	Porto Vitória	376	-26.16111	-51.23167	355
+porto walter	0	Porto Walter	385	-8.26861	-72.74389	409
+porto xavier	0	Porto Xavier	380	-27.90556	-55.1375	400
+portobelas	1	Portobelo	2485	9.55303	-79.65693	315
+portobelillo	0	Portobelillo	2490	8.01746	-80.59781	271
+portobello	0	Portobello	2452	-45.85	170.65	307
+	1	Portobelo	2485	9.55303	-79.65693	315
+portobelo	0	Portobelo	2485	9.55303	-79.65693	315
+	1	Portovelo	873	-3.71601	-79.61893	399
+portobuffole	0	Portobuffolè	1462	45.85665	12.53761	281
+portocannone	0	Portocannone	1473	41.91441	15.00845	341
+portocheli	1	Pórto Chéli	1123	37.32786	23.14384	342
+portochelion	1	Pórto Chéli	1123	37.32786	23.14384	342
+portocolom	0	Portocolom	953	39.41589	3.25697	366
+portocristo	1	Porto Cristo	953	39.53953	3.33302	387
+portoferraio	0	Portoferraio	1470	42.81233	10.31297	392
+portofin	1	Portofino	1465	44.30349	9.20942	262
+portofino	0	Portofino	1465	44.30349	9.20942	262
+portofranse	1	Port-aux-Français	3308	-49.34916	70.21937	204
+portofspeina	1	Port of Spain	3538	10.66668	-61.51889	499
+portogasta	1	Port Augusta	152	-32.49597	137.77281	411
+portogruaro	0	Portogruaro	1462	45.78071	12.84052	424
+	2	Fossalta di Portogruaro	1462	45.79329	12.90998	344
+portokhelion	1	Pórto Chéli	1123	37.32786	23.14384	342
+portola	0	Portola	3656	39.81046	-120.4691	328
+	1	Portola Valley	3656	37.38411	-122.23524	366
+portola hills	0	Portola Hills	3656	33.67919	-117.63116	366
+portola khills	1	Portola Hills	3656	33.67919	-117.63116	366
+portola vali	1	Portola Valley	3656	37.38411	-122.23524	366
+portola valley	0	Portola Valley	3656	37.38411	-122.23524	366
+portolago	1	Lakkí	1128	37.13344	26.85237	332
+portole	1	Oprtalj	1241	45.38167	13.82611	193
+portolita	1	Tortolita	3655	32.41035	-111.01732	363
+portolo valley	1	Portola Valley	3656	37.38411	-122.23524	366
+portomaggiore	0	Portomaggiore	1463	44.69763	11.8076	387
+portomarin	0	Portomarín	962	42.8062	-7.61644	100
+portonovo	0	Portonovo	962	42.39424	-8.82563	334
+	1	Porto-Novo	318	6.49646	2.60359	572
+portopalo di capo passero	0	Portopalo di Capo Passero	1458	36.68219	15.13378	353
+portoprensa	1	Port-au-Prince	1261	18.54349	-72.33881	639
+portoprinco	1	Port-au-Prince	1261	18.54349	-72.33881	639
+portorico	1	San Juan	2636	18.46633	-66.10572	592
+portorose	1	Portorož	3059	45.51429	13.59206	347
+portoroz	0	Portorož	3059	45.51429	13.59206	347
+portorozh	1	Portorož	3059	45.51429	13.59206	347
+portoscuso	0	Portoscuso	1457	39.20739	8.38086	365
+portospeno	1	Port of Spain	3538	10.66668	-61.51889	499
+portovekho	1	Portoviejo	884	-1.05764	-80.45145	551
+portovelo	0	Portovelo	873	-3.71601	-79.61893	399
+portovenere	0	Portovenere	1465	44.05083	9.83431	301
+portoviejo	0	Portoviejo	884	-1.05764	-80.45145	551
+	1	Portovelo	873	-3.71601	-79.61893	399
+portovjechas	1	Portoviejo	884	-1.05764	-80.45145	551
+portraine	0	Portraine	1329	53.49667	-6.11111	314
+portrane	1	Portraine	1329	53.49667	-6.11111	314
+portrash	1	Portrush	1040	55.19592	-6.6493	383
+portree	0	Portree	1039	57.41288	-6.19418	337
+portri	1	Portree	1039	57.41288	-6.19418	337
+portrieux	2	Saint-Quay-Portrieux	1022	48.65165	-2.83178	348
+portrush	0	Portrush	1040	55.19592	-6.6493	383
+portsa	1	Port Arthur	987	60.44736	22.24247	351
+portsaint	1	Port Said	934	31.26531	32.3019	589
+portscatho	0	Portscatho	1038	50.17271	-4.97356	318
+portschach	1	Pörtschach am Wörthersee	147	46.63639	14.14639	344
+portschach am worther see	1	Pörtschach am Wörthersee	147	46.63639	14.14639	344
+portschach am worthersee	0	Pörtschach am Wörthersee	147	46.63639	14.14639	344
+portslade	0	Portslade	1038	50.84286	-0.21608	430
+portslade by sea	1	Portslade	1038	50.84286	-0.21608	430
+portslejd	1	Portslade	1038	50.84286	-0.21608	430
+portsmaus	1	Portsmouth	3652	43.07704	-70.75766	433
+	1	Portsmouth	3627	38.73174	-82.99767	431
+portsmouth	0	Portsmouth	1038	50.79899	-1.09125	532
+	0	Portsmouth	3619	36.83543	-76.29827	498
+	0	Portsmouth	3652	43.07704	-70.75766	433
+	0	Portsmouth	3627	38.73174	-82.99767	431
+	0	Portsmouth	3653	41.60232	-71.25033	425
+	0	Portsmouth	776	15.58288	-61.45592	356
+	2	West Portsmouth	3627	38.75841	-83.02906	350
+portsmouth heights	0	Portsmouth Heights	3619	36.82098	-76.36883	500
+portsmut	1	Portsmouth	1038	50.79899	-1.09125	532
+	1	Portsmouth	3619	36.83543	-76.29827	498
+	1	Portsmouth	3652	43.07704	-70.75766	433
+	1	Portsmouth	3627	38.73174	-82.99767	431
+	1	Portsmouth	3653	41.60232	-71.25033	425
+	1	Portsmouth	776	15.58288	-61.45592	356
+portsmut khajts	1	Portsmouth Heights	3619	36.82098	-76.36883	500
+portsmuta	1	Portsmouth	1038	50.79899	-1.09125	532
+portsmutas	1	Portsmouth	1038	50.79899	-1.09125	532
+portsmuto	1	Portsmouth	1038	50.79899	-1.09125	532
+portsoy	0	Portsoy	1039	57.68144	-2.68956	324
+portstewart	0	Portstewart	1040	55.18132	-6.71402	392
+portstjuart	1	Portstewart	1040	55.18132	-6.71402	392
+portsvud	1	Portswood	1038	50.92722	-1.39029	417
+portswood	0	Portswood	1038	50.92722	-1.39029	417
+portu	1	Porto	2683	41.1485	-8.61097	540
+	1	Portugalete	960	43.32099	-3.02064	466
+portu alegre	1	Porto Alegre	380	-30.03283	-51.23019	617
+portu alegri	1	Porto Alegre	380	-30.03283	-51.23019	617
+portu alegry	1	Porto Alegre	380	-30.03283	-51.23019	617
+portu amboim	1	Porto Amboim	104	-10.73251	13.76844	496
+portu de spania	1	Port of Spain	3538	10.66668	-61.51889	499
+portu empedocli	1	Porto Empedocle	1458	37.28942	13.52494	422
+portu felis	1	Porto Feliz	373	-23.21472	-47.52389	473
+portu ferrejra	1	Porto Ferreira	373	-21.85389	-47.47917	475
+portu kovu	1	Porto Covo	2680	37.85256	-8.79018	315
+portu monish	1	Porto Moniz	2677	32.86681	-17.16667	344
+portu seguru	1	Porto Seguro	369	-16.44972	-39.06472	526
+portu velju	1	Porto Velho	384	-8.76194	-63.90389	574
+portualegri	1	Porto Alegre	380	-30.03283	-51.23019	617
+portuario do igarape da fortaleza	0	Portuário do Igarapé da Fortaleza	370	0.05083	-51.12639	374
+portugal	2	Jesús Gómez Portugal	2298	21.9988	-102.29087	393
+	2	Little Portugal	469	43.64663	-79.42956	389
+portugal cove st phillips	0	Portugal Cove-St. Phillip’s	476	47.62944	-52.84801	393
+portugal margaritas	2	Jesús Gómez Portugal (Margaritas)	2298	21.99917	-102.29139	406
+portugalete	0	Portugalete	960	43.32099	-3.02064	466
+portugaleto	1	Portugalete	960	43.32099	-3.02064	466
+portugalia	1	Chitato	94	-7.34469	20.82008	100	7.34° S 20.82° E
+portuges de galves	1	Portugués de Gálvez	2291	25.72748	-108.3964	329
+portugos	0	Pórtugos	947	36.94193	-3.31066	262
+portugues	1	Portugués de Gálvez	2291	25.72748	-108.3964	329
+portugues de galvez	0	Portugués de Gálvez	2291	25.72748	-108.3964	329
+portugues de horzagaray	1	Portugués de Gálvez	2291	25.72748	-108.3964	329
+portuguez	1	Portugués de Gálvez	2291	25.72748	-108.3964	329
+portula	0	Portula	1467	45.67512	8.17244	279
+portula andre	2	Bioglio-Portula-Andrè	1467	45.61516	8.13602	271
+portulae	1	Oprtalj	1241	45.38167	13.82611	193
+portumna	0	Portumna	1330	53.08917	-8.21889	316
+porturvil	1	Porterville	3656	36.06523	-119.01677	475
+portus	1	Porto Ceresio	1466	45.91285	8.89684	347
+portus alacer	1	Porto Alegre	380	-30.03283	-51.23019	617
+portus blairensis	1	Port Blair	1394	11.66613	92.74635	505
+portus cabellensis	1	Puerto Cabello	3710	10.47306	-68.0125	524
+portus cale	1	Porto	2683	41.1485	-8.61097	540
+	1	Vila Nova de Gaia	2683	41.12401	-8.61241	485
+portus elisabethae	1	Gqeberha	3848	-33.96109	25.61494	602
+portus gallorum	1	Portugalete	960	43.32099	-3.02064	466
+portus itius	1	Boulogne-sur-Mer	1016	50.72485	1.61373	467
+portus laetitiae	1	Porlezza	1466	46.03714	9.12921	363
+portus ludovici	1	Port Louis	2239	-20.16194	57.49889	549
+portus maldonatus	1	Puerto Maldonado	2516	-12.58946	-69.19948	493
+portus monttii	1	Puerto Montt	594	-41.4693	-72.94237	539
+portus moresbiensis	1	Port Moresby	2531	-9.47723	147.15089	575
+portus namnetus	1	Nantes	1021	47.21725	-1.55336	551
+portus naonis	1	Pordenone	1464	45.95689	12.66051	470
+portus narentae	1	Metković	1239	43.05417	17.64833	415
+portus noumensis	1	Neum	234	42.92333	17.61556	362
+portus novus	1	Porto-Novo	318	6.49646	2.60359	572
+portus ostium	1	Portsmouth	1038	50.79899	-1.09125	532
+portus principis	1	Port-au-Prince	1261	18.54349	-72.33881	639
+portus sanctae mariae	1	El Puerto de Santa María	947	36.59389	-6.23298	495
+portus sancti petri	1	Port-Saint-Père	1021	47.13354	-1.74911	336
+portus syracusanus	1	Porto-Vecchio	1017	41.59101	9.27947	407
+portus victoriae iuliobrigensium	1	Santander	957	43.46589	-3.80493	524
+portvendres	0	Portvendres	1027	42.51792	3.10553	365
+portvue	1	Port Vue	3639	40.3359	-79.86977	357
+poruba	0	Poruba	3180	48.83218	18.5913	314
+	2	Horná Poruba	3180	48.94147	18.30497	353
+porubne	1	Terebleche	3609	48.01615	26.05299	316
+poruco	1	Portico di Romagna	1463	44.02657	11.78133	251
+porumbacu de jos	0	Porumbacu de Jos	2758	45.75	24.45	350
+porumbacul de jos	1	Porumbacu de Jos	2758	45.75	24.45	350
+porumbenii mare	1	Porumbenii Mari	2748	46.27549	25.1362	308
+porumbenii mari	0	Porumbenii Mari	2748	46.27549	25.1362	308
+porumbescu	2	Ciprian Porumbescu	2734	47.56667	26.06667	381
+porumbesti	0	Porumbești	2773	47.98305	22.98076	320
+poruns	1	Pārūn	45	35.42064	70.92261	300
+porur	0	Porur	1363	13.03565	80.15821	467
+porura	1	Aflao	1089	6.11982	1.19012	482
+porus	0	Porus	1484	18.03535	-77.41166	377
+porusuki firuvuaruki	1	Polski Filvarky	3603	48.67641	26.56849	331
+poruto mateyuran	1	Port Mathurin	2241	-19.68333	63.41667	392
+porva	1	Porvoo	989	60.39233	25.66507	471
+porvas	1	Porvoo	989	60.39233	25.66507	471
+porvenir	0	Porvenir	596	-53.296	-70.36629	383
+	0	Porvenir	3684	-32.39273	-57.96961	307
+	1	Jericó	2274	16.28803	-92.96669	339
+	1	El Porvenir	1232	15.75	-86.93333	336
+	1	General Calixto Contreras	2292	24.42957	-104.04575	335
+	1	El Porvenir de Velasco Suárez	2274	15.4576	-92.28079	316
+	1	El Porvenir	2290	31.23943	-105.87949	310
+	1	Estación Porvenir	3684	-32.37085	-57.85371	303
+	2	Cuitzeo del Porvenir	2294	19.96912	-101.14053	401
+	2	El Porvenir	2295	20.75379	-105.24196	378
+	2	Cuto del Porvenir	2294	19.87126	-101.14418	362
+	2	El Porvenir	1221	13.76167	-87.34583	350
+	2	El Porvenir	1218	15.83333	-87.93333	347
+	2	El Porvenir	2275	17.47446	-95.25596	320
+	2	El Porvenir	2293	32.07668	-116.62462	315
+	2	Santa Cruz el Porvenir	2282	19.33178	-98.34801	314
+	2	El Porvenir	1229	14.58775	-87.89253	313
+	2	El Porvenir	2271	18.92083	-96.92583	310
+	2	Rincón del Porvenir	2268	22.32306	-101.17639	307
+	2	El Ramal (Porvenir)	2274	15.86583	-92.94556	303
+	2	El Porvenir	2483	8.232	-81.83353	283
+	2	El Porvenir	2487	9.55276	-78.9523	130
+	2	El Porvenir	2500	-8.08333	-79	100
+porvenir agrarista	1	El Porvenir Agrarista	2274	16.16465	-91.83575	339
+porvenir de arriba	2	El Porvenir (El Porvenir de Arriba)	2285	25.77444	-103.32528	323
+porvenir de velasco suarez	2	El Porvenir de Velasco Suárez	2274	15.4576	-92.28079	316
+porvenir del carmen	2	El Porvenir del Carmen	875	-4.54671	-79.03472	100
+porvenir el porvenir de arriba	2	El Porvenir (El Porvenir de Arriba)	2285	25.77444	-103.32528	323
+porvenir i	2	El Porvenir I	2269	19.31694	-99.72889	318
+porvenir i chile	1	Porvenir	596	-53.296	-70.36629	383
+porvenir vallejo	2	Vallejo (Porvenir Vallejo)	2291	25.88278	-109.07361	304
+porvilostu	1	Pāvilosta	1841	56.88791	21.18593	294
+porvo	1	Porvoo	989	60.39233	25.66507	471
+porvoo	0	Porvoo	989	60.39233	25.66507	471
+pory	1	Pori	996	61.48072	21.78518	492
+poryck	1	Pavlivka	3604	50.62586	24.4588	292
+poryeche	1	Porech’ye-Rybnoye	2829	57.09805	39.38354	329
+poryong	1	Boryeong	1677	36.34931	126.59772	497
+porz	1	Porz am Rhein	751	50.88637	7.0583	475
+porz am rhein	0	Porz am Rhein	751	50.88637	7.0583	475
+porzh lae	1	Le Palais	1022	47.3463	-3.15583	342
+porzh loeiz	1	Port-Louis	1022	47.70638	-3.35334	348
+porzh per	1	Port-Saint-Père	1021	47.13354	-1.74911	336
+porzhig	1	Pordic	1022	48.57089	-2.81714	374
+porzio	2	Monte Porzio	1472	43.69116	13.04686	309
+porzio catone	2	Monte Porzio Catone	1469	41.81585	12.71432	383
+porzuna	0	Porzuna	951	39.14618	-4.15407	360
+pos	1	Port of Spain	3538	10.66668	-61.51889	499
+	1	Poth	3618	29.06969	-98.08195	334
+pos chikito	1	Pos Chiquito	159	12.46497	-69.96233	372
+pos chikitu	1	Pos Chiquito	159	12.46497	-69.96233	372
+pos chiquito	0	Pos Chiquito	159	12.46497	-69.96233	372
+pos hendrop	1	Hendrop	2308	4.719	101.5521	312
+posa de la sal	1	Poza de la Sal	959	42.66542	-3.5014	259
+posa rika	1	Poza Rica de Hidalgo	2271	20.53315	-97.45946	527
+posa rika de idalgo	1	Poza Rica de Hidalgo	2271	20.53315	-97.45946	527
+posac	1	Pouzac	1027	43.08606	0.13444	305
+posad	2	Sergiyev Posad	2788	56.31204	38.13869	504
+	2	Pavlovskiy Posad	2788	55.78187	38.65025	478
+	2	Mariinskiy Posad	2830	56.11497	47.71805	401
+	2	Gavrilov Posad	2815	56.55894	40.12039	384
+	2	Opechenskiy Posad	2817	58.2751	34.11731	329
+posada	0	Posada	1457	40.63203	9.71904	331
+	0	Posada	965	43.424	-4.86291	321
+	0	Posada	2772	45.28714	25.61882	317
+posada de valdeon	0	Posada de Valdeón	959	43.15154	-4.92102	271
+posadas	0	Posadas	116	-27.39184	-55.92379	549
+	0	Posadas	947	37.80205	-5.10726	387
+	2	Martín Muñoz de las Posadas	959	40.99546	-4.59672	263
+	2	Santo Domingo de las Posadas	959	40.812	-4.63383	201
+posadasa	1	Posadas	116	-27.39184	-55.92379	549
+posadasas	1	Posadas	116	-27.39184	-55.92379	549
+posaga de sus	0	Poşaga de Sus	2741	46.46667	23.38333	314
+posano	1	Possagno	1462	45.84795	11.88467	333
+posas	1	Quartzsite	3655	33.66391	-114.22995	356
+posatora	0	Posatora	1472	43.59917	13.48984	307
+posay	2	La Roche-Posay	1015	46.78649	0.8122	319
+poschega	1	Požega	1256	45.34028	17.68528	423
+poschegg	1	Požega	1256	45.34028	17.68528	423
+poschiavo	0	Poschiavo	544	46.32441	10.05823	354
+poschiavu	1	Poschiavo	544	46.32441	10.05823	354
+poschtowe	1	Poshtove	3586	44.8354	33.96159	349
+pose sjur siss	1	Pocé-sur-Cisse	1019	47.4433	0.99142	318
+posedarija	1	Posedarje	1246	44.21361	15.47667	311
+posedarje	0	Posedarje	1246	44.21361	15.47667	311
+posega	1	Požega	1256	45.34028	17.68528	423
+poseh	1	Baise	633	23.89013	106.62684	584
+poseh hsien	1	Baise	633	23.89013	106.62684	584
+poseiok gorelki	1	Gorelki	2806	54.25617	37.6108	358
+posejvill	1	Poseyville	3622	38.17004	-87.78308	302
+poselenie de positos	1	Ranchería de Pocitos	2282	19.39389	-97.75944	311
+poselki	0	Poselki	2809	53.13236	46.50307	349
+poselkovo sargatskoye	1	Sargatskoye	2840	55.61008	73.49869	392
+poselok	1	Soledar	3587	48.6921	38.07098	402
+poselok afrikanda	1	Afrikanda	2812	67.44289	32.78279	326
+poselok andreyevskiy	1	Andreyevo	2781	55.9465	41.1505	372
+poselok annin	1	Annino	2782	55.58333	37.6	418
+poselok anopenskiy	1	Anopino	2781	55.69809	40.66707	330
+poselok arkhangelskoye	1	Arkhangel’skoye	2788	55.78791	37.29984	356	55.79° N 37.30° E
+poselok babynino	1	Babynino	2801	54.38898	35.74037	360
+poselok belino	1	Bilyne	3591	47.87478	29.62535	332
+poselok delidovo	1	Nelidovo	2777	56.22761	32.77474	440
+poselok druzhnyy	1	Druzhny	456	53.6238	27.8977	395
+poselok dulyapino	1	Dulyapino	2815	57.25783	40.81471	317
+poselok emmaus	1	Emmaus	2777	56.775	36.126	353
+poselok ferzikovo	1	Ferzikovo	2801	54.51913	36.75671	364
+poselok goryacheva	1	Abram Mys	2812	68.97839	33.01926	330
+poselok ilicha	1	Il’ich	2821	45.42488	36.77402	330
+poselok imeni dvadtsati shesti	1	Pirallahı	190	40.47013	50.32476	413
+poselok imeni dzerzhinskogo	1	Lyubymivka	3597	48.04638	39.43855	393
+poselok imeni kaganovicha	1	Qaraçuxur	190	40.39667	49.97361	494
+	1	Chernyshevsk	2850	52.52225	117.01745	410
+poselok imeni kalinina	1	Noramarg	83	40.02228	44.42511	336
+	1	Imeni M. I. Kalinina	2810	56.17926	44.33098	331
+poselok imeni kirova	1	Yeni Suraxanı	190	40.43026	50.03598	421
+poselok imeni lenina	1	Mariia	3597	48.42944	39.14556	309
+poselok imeni poliny osipenko	1	Imeni Poliny Osipenko	2854	52.4242	136.48681	340
+poselok imeni shvartsa	1	Shvartsevskiy	2806	54.09174	37.99053	371
+poselok imeni telmana	1	Im. Telmana Posyolok	2788	55.56444	38.03902	357
+poselok imeni tsyurupy	1	Imeni Tsyurupy	2788	55.49567	38.65064	360
+poselok imeni vorovskogo	1	Imeni Vorovskogo	2781	55.7237	41.119	333
+poselok karelgranita	1	Kvartsitnyy	2820	61.49321	35.02888	305
+poselok kosaya gora	1	Kosaya Gora	2806	54.11896	37.54459	395
+poselok krasnolesnyy	1	Krasnolesnyy	2780	51.8829	39.5771	373
+poselok krasnyy oktyabr	1	Krasnyy Oktyabr’	2781	56.10347	41.38395	308	56.10° N 41.38° E
+poselok kryukovskiy	1	Sovetsk	2806	53.93601	37.62774	388
+poselok kukuyskiy	1	Kokuy	2850	52.20818	117.55341	389
+poselok lemeshki	1	Orgtrud	2781	56.1832	40.6149	364
+poselok lesnoy	1	Umba	2812	66.68706	34.34291	379
+poselok lesobirzhi	1	Zelenoborskiy	2812	66.845	32.36222	386
+poselok lugomeliorativnoj stancii	1	LMS	2782	55.31425	37.18546	372
+poselok marino	0	Posëlok Mar’ino	2788	55.55	37.32	318
+poselok marupe	1	Jaunmārupe	1855	56.87459	23.93869	354
+poselok mendeleyevskiy	1	Mendeleyevskiy	2806	54.13745	37.58742	367
+poselok metrostroya	1	Metrogorodok	2782	55.80961	37.78739	440
+poselok mezinovka	1	Mezinovskiy	2781	55.5042	40.35932	333
+poselok mgachi	1	Mgachi	2857	51.04764	142.27251	322
+poselok mosgazoprovod	1	Chertanovo Yuzhnoye	2782	55.59072	37.59519	485
+poselok nazran	1	Nazran	2832	43.22597	44.77323	522
+poselok nelidovo	1	Nelidovo	2777	56.22761	32.77474	440
+poselok novo zaridovskiy	1	Novozavidovskiy	2777	56.55	36.43333	388
+poselok opytno pokazatelnogo khozyaystva yermolino	1	Yermolino	2788	56.14887	37.49112	313
+poselok pansionat kljazminskoe vodokhranilishhe	1	Poselok Turisticheskogo pansionata "Klyazminskoe vodohranilische"	2788	55.99507	37.67199	318
+poselok petrovskogo	1	Buialyk	3591	46.91057	30.72032	366
+poselok pyrskiy	1	Pyra	2810	56.29527	43.35274	330
+poselok roshalya	1	Mariyenburg	2826	59.57139	30.06472	348
+poselok samokhvalovichi	1	Samakhvalavichy	456	53.7396	27.5037	340
+poselok segezha	1	Segezha	2820	63.74549	34.31614	452
+poselok seobody	1	Svobody	2805	44.02556	43.05028	425
+poselok shakhta nomer shestoy	1	Shakhta	2783	59.0905	57.6575	344
+poselok shakhty nomer dva	1	Pervomayskyi	3587	47.97331	38.78999	349
+poselok shakhty uglerod	1	Uglerodovskiy	2786	48.14558	40.06352	348
+poselok simno	1	Simnas	1812	54.382	23.646	327
+poselok slatino	1	Slatyne	3598	50.21041	36.15376	382
+poselok slobodka	1	Slobidka	3591	47.88372	29.344	337
+poselok svobody	1	Svobody	2805	44.02556	43.05028	425
+poselok tekstilshchiki	1	Tekstil’shchiki	2782	55.70033	37.74271	470
+poselok terioki	1	Zelenogorsk	2778	60.19968	29.70183	418
+poselok tolstopaltsevo	1	Tolstopal’tsevo	2782	55.61026	37.21834	282
+poselok tresta	1	Neftçala	175	39.3768	49.247	427
+poselok tsentralnyy	1	Shaturtorf	2788	55.56711	39.42129	352
+poselok turanskiy	1	Turan	2848	52.14551	93.91728	374
+poselok turisticheskogo pansionata klyazminskoe vodohranilis	0	Poselok Turisticheskogo pansionata "Klyazminskoe vodohranilische"	2788	55.99507	37.67199	318
+poselok vasilkov	1	Kalynivka	3606	50.22526	30.22637	100	Fastiv Raion
+poselok vatutinki	1	Vatutinki	2782	55.4965	37.32988	398
+poselok vidnoye	1	Vidnoye	2788	55.5523	37.70885	471
+poselok volodarskogo	1	Volodarskogo	2788	55.50349	37.94174	355
+poselok vorovskogo	1	Imeni Vorovskogo	2788	55.7319	38.32368	373
+poselok voskhod	0	Posëlok Voskhod	458	53.7766	30.3497	330
+poselok yargora	1	Iargara	1909	46.4252	28.42676	375
+poselok zaokskiy	1	Zaokskiy	2806	54.73028	37.39729	381
+poselok zavoda mosrentgen	1	Mosrentgen	2782	55.61831	37.46619	372
+poselok zelenyy gay	0	Posëlok Zelënyy Gay	2796	52.95528	40.39639	304
+poselok zil	1	Kotlovka	2782	55.65928	37.60404	451
+posen	0	Posen	3633	41.6317	-87.68144	378
+	1	Poznań	2584	52.40692	16.92993	573
+posenti	1	Pozantı	3453	37.42778	34.87167	402
+poseritz	0	Poseritz	750	54.29919	13.27464	307
+poses	0	Poses	1023	49.30539	1.24353	307
+posestii pamanteni	0	Poseștii-Pământeni	2772	45.26667	26.15	236
+posestii paminteni	1	Poseștii-Pământeni	2772	45.26667	26.15	236
+poset	1	Pos’yet	2852	42.65391	130.80547	317
+poseyville	0	Poseyville	3622	38.17004	-87.78308	302
+posgam	1	Zepu	611	38.18867	77.27075	471
+posgriunas	1	Porsgrunn	2430	59.14054	9.6561	454
+poshekhone	1	Poshekhon’ye	2829	58.49928	39.13531	384
+poshekhonic	1	Poshekhon’ye	2829	58.49928	39.13531	384
+poshekhonye	0	Poshekhon’ye	2829	58.49928	39.13531	384
+poshekhonye volodarsk	1	Poshekhon’ye	2829	58.49928	39.13531	384
+poshgrun	1	Porsgrunn	2430	59.14054	9.6561	454
+poshnja	1	Poshnjë	76	40.78028	19.84417	387
+poshnje	0	Poshnjë	76	40.78028	19.84417	387
+posht	2	Pey Posht	1443	26.88	55.9269	325
+	2	Sūrā Posht	1421	37.79988	48.92959	319
+posht e pian	0	Posht-e Pīān	1417	31.96609	49.77605	337
+posht peyun	1	Posht-e Pīān	1417	31.96609	49.77605	337
+posht peyvan	1	Posht-e Pīān	1417	31.96609	49.77605	337
+posht qalat	1	Manūjān	1439	27.39893	57.49722	419
+poshtak	1	Moḩammadī	1447	27.3167	62.3796	375
+poshteh	0	Poshteh	1421	37.8576	48.9449	309
+poshteh isin	0	Poshteh Īsīn	1443	27.3067	56.2937	347
+poshteh ye isin	1	Poshteh Īsīn	1443	27.3067	56.2937	347
+poshtme	2	Lagja e Poshtme	2775	42.38853	21.72971	308
+	2	Krutja e Poshtme	79	40.87194	19.68083	100
+poshtok	1	Moḩammadī	1447	27.3167	62.3796	375
+poshtova	2	Vita-Poshtova	3606	50.319	30.38084	320
+poshtove	0	Poshtove	3586	44.8354	33.96159	349
+poshtvan	1	Paskūhān	1438	36.07814	48.53537	308
+posiacum	1	Poisy	1020	45.92142	6.06356	381
+posic	0	Posic	2495	-6.01389	-77.16361	100
+posidianum	1	Positano	1461	40.62829	14.48427	337
+posiet	1	Pos’yet	2852	42.65391	130.80547	317
+posillipo	0	Posillipo	1461	40.81279	14.20001	436
+posina	0	Posina	1462	45.79106	11.26244	238
+posinjus	1	Pocinhos	359	-7.07667	-36.06111	427
+posio	0	Posio	985	66.10856	28.17186	346
+posio vald	1	Posio	985	66.10856	28.17186	346
+positano	0	Positano	1461	40.62829	14.48427	337
+positanu	1	Positano	1461	40.62829	14.48427	337
+positos	1	Pocitos	2298	21.92167	-102.33472	371
+positsely	1	Pasytsely	3591	47.83015	29.68384	314
+posjekhonje	1	Poshekhon’ye	2829	58.49928	39.13531	384
+posjet	1	Pos’yet	2852	42.65391	130.80547	317
+posjolok french	1	French Settlement	3625	30.29599	-90.7963	306
+posjolok im vorovskogo	1	Imeni Vorovskogo	2781	55.7237	41.119	333
+posjolok imeni gorkogo	1	Zhylivka	3597	48.49172	38.7712	317
+posjolok imeni morozova	1	Imeni Morozova	2826	59.97572	31.03762	403
+posjolok imeni sverdlova	1	Imeni Sverdlova	2826	59.79611	30.66583	396
+posjolok imeni telmana	1	Im. Telmana Posyolok	2788	55.56444	38.03902	357
+posjolok marino	1	Posëlok Mar’ino	2788	55.55	37.32	318
+posjolok opytno pokazatelnogo khozjajstva ermolino	1	Yermolino	2788	56.14887	37.49112	313
+posjolok sovkhoza petrovskij	1	Petrovskiy	2818	52.24159	40.64976	312
+posjolok svobodi	1	Svobody	2805	44.02556	43.05028	425
+posjolok turisticheskogo pansionata kljazminskoe vodokhranil	1	Poselok Turisticheskogo pansionata "Klyazminskoe vodohranilische"	2788	55.99507	37.67199	318
+posjolok voskhod	1	Posëlok Voskhod	458	53.7766	30.3497	330
+posjolok zeljonyj gaj	1	Posëlok Zelënyy Gay	2796	52.95528	40.39639	304
+poskam	1	Zepu	611	38.18867	77.27075	471
+poskjavo	1	Poschiavo	544	46.32441	10.05823	354
+poslowitz	1	Pozlovice	733	49.12921	17.76925	308
+posma	1	Pyshma	2825	56.95327	63.25231	400
+posnania	1	Poznań	2584	52.40692	16.92993	573
+poso	0	Poso	1312	-1.3959	120.7524	468
+poso de gamboa	1	Pozo de Gamboa	2289	22.94862	-102.57086	372
+poso de ibarra	1	Pozo de Ibarra	2295	21.86648	-105.27957	351
+poso de khariljas	1	Pozo de Jarillas	2289	22.65279	-102.19782	309
+poso dulse	1	Pozo Dulce	2287	26.84508	-109.75259	312
+posoblanko	1	Pozoblanco	947	38.37906	-4.84827	425
+posoelok imeni morozova	1	Imeni Morozova	2826	59.97572	31.03762	403
+posoelok svobodi	1	Svobody	2805	44.02556	43.05028	425
+posof	0	Posof	3517	41.51111	42.72917	346
+posoletega	1	Posoltega	2394	12.54422	-86.97982	381
+posolok imeni morozova	1	Imeni Morozova	2826	59.97572	31.03762	403
+posolok svobodi	1	Svobody	2805	44.02556	43.05028	425
+posoltega	0	Posoltega	2394	12.54422	-86.97982	381
+posonium	1	Bratislava	3181	48.14816	17.10674	593
+posonwu	1	Pojoaque	3657	35.8928	-106.02308	328
+posoong wa gay	1	Pojoaque	3657	35.8928	-106.02308	328
+posoritz	1	Pozořice	734	49.20976	16.79074	339
+posorja	0	Posorja	880	-2.70924	-80.24719	449
+posorrubio	1	Pozorrubio	951	39.81645	-2.94936	266
+posos	1	Pozos	2286	20.62012	-100.89584	344
+pospelikha	0	Pospelikha	2839	51.95	81.76667	413
+possagno	0	Possagno	1462	45.84795	11.88467	333
+possai	1	Fëdorovskoye	2826	59.66306	30.53222	348
+possata	1	Rozhdestveno	2826	59.32457	29.94901	330
+posse	0	Posse	381	-14.09306	-46.36944	457
+	1	Santo Antônio de Posse	373	-22.60611	-46.91944	437
+	2	Justiniano Posse	128	-32.88344	-62.67965	387
+	2	Alba Posse	116	-27.56942	-54.68383	382
+posse de ressaca	1	Santo Antônio de Posse	373	-22.60611	-46.91944	437
+possedaria	1	Posedarje	1246	44.21361	15.47667	311
+possen	1	Poznań	2584	52.40692	16.92993	573
+posses	1	Itamogi	378	-21.07806	-47.04833	403
+possessern	1	Pozezdrze	2578	54.14147	21.8597	312
+possession	1	La Possession	2732	-20.92909	55.3348	455
+possidonio	2	San Possidonio	1463	44.87402	10.98087	350
+possitz	1	Božice	734	48.83687	16.28875	316
+possjolok imeni morosowa	1	Imeni Morozova	2826	59.97572	31.03762	403
+possneck	0	Pößneck	744	50.69358	11.59229	408
+possnitz hofen	1	Pesnica	3066	46.60694	15.67667	297
+posso	1	Poso	1312	-1.3959	120.7524	468
+posso ondo	1	Pozo Hondo	130	-27.16707	-64.49076	100
+possonniere	2	La Possonnière	1021	47.37446	-0.68755	335
+possum snout	1	Tallapoosa	3632	33.74455	-85.28801	350
+possum town	1	Columbus	3635	33.49567	-88.42726	437
+possyelok ulyanovka	1	Ul’yanovka	2826	59.63944	30.76472	396
+post	0	Post	3618	33.19122	-101.379	373
+	2	Archers Post	1563	0.63967	37.66596	367
+	2	Painted Post	3645	42.16202	-77.09414	330
+post coronie	1	Totness	3229	5.87618	-56.32572	333
+post falls	0	Post Falls	3661	47.71796	-116.95159	448
+post folls	1	Post Falls	3661	47.71796	-116.95159	448
+post fols	1	Post Falls	3661	47.71796	-116.95159	448
+post hill	2	Bell Post Hill	156	-38.09564	144.31968	338
+post kruati	1	Krutja e Poshtme	79	40.87194	19.68083	100
+post miami	1	Fort Wayne	3622	41.1306	-85.12886	542
+post novo mariinskiy	1	Anadyr	2859	64.73424	177.5103	419
+post oak	1	La Vernia	3618	29.35635	-98.11556	310
+post of atakapas	1	Saint Francisville	3625	30.7799	-91.3765	325
+post of concord	1	Vidalia	3625	31.56544	-91.42595	362
+post of concordia	1	Vidalia	3625	31.56544	-91.42595	362
+post of flacq	1	Poste de Flacq	2237	-20.16306	57.73056	394
+post of new concordia	1	Vidalia	3625	31.56544	-91.42595	362
+post of ouachita	1	Monroe	3625	32.50931	-92.1193	470
+post ouabache	1	Vincennes	3622	38.67727	-87.52863	426
+post pamirskiy	1	Murghob	3394	38.17023	73.96674	403
+post saint ange	1	Vincennes	3622	38.67727	-87.52863	426
+post saint vincent	1	Vincennes	3622	38.67727	-87.52863	426
+post town	1	Springfield	3627	39.92423	-83.80882	478
+post vincennes	1	Vincennes	3622	38.67727	-87.52863	426
+post volinskij	1	Post-Volynskyi	3611	50.41691	30.42795	347
+post volynskyi	0	Post-Volynskyi	3611	50.41691	30.42795	347
+post volynskyy	1	Post-Volynskyi	3611	50.41691	30.42795	347
+posta	0	Posta	1469	42.52562	13.09723	239
+	1	Poşta Câlnău	2738	45.23333	26.85	378
+posta calnau	0	Poşta Câlnău	2738	45.23333	26.85	378
+posta cilnau	1	Poşta Câlnău	2738	45.23333	26.85	378
+posta de san martin	1	Arroyo Seco	119	-33.15365	-60.51168	431
+posta fibreno	0	Posta Fibreno	1469	41.69189	13.68013	292
+postaki khajlands	1	Pistakee Highlands	3633	42.40863	-88.20648	354
+postal	0	Postal	1468	46.60949	11.19313	319
+postalesio	0	Postalesio	1466	46.17379	9.77659	250
+postau	0	Postau	747	48.65	12.33333	322
+postavi	1	Pastavy	459	55.11676	26.83263	427
+postavy	1	Pastavy	459	55.11676	26.83263	427
+postawy	1	Pastavy	459	55.11676	26.83263	427
+postbauehr kheng	1	Postbauer-Heng	747	49.30528	11.35722	387
+postbauer geng	1	Postbauer-Heng	747	49.30528	11.35722	387
+postbauer heng	0	Postbauer-Heng	747	49.30528	11.35722	387
+postbauer kheng	1	Postbauer-Heng	747	49.30528	11.35722	387
+poste	2	Karang Poste	3204	13.60661	-16.42427	417
+	2	Paray-Vieille-Poste	1024	48.71402	2.36283	388
+	2	Rivière du Poste	2236	-20.42417	57.56694	334
+	2	Arnac-la-Poste	1015	46.26609	1.37338	301
+poste danghor	1	Khôr Angar	763	12.38725	43.3347	355
+poste de djamap	1	Phước Hòa	3748	12.1	107.11667	419
+poste de flacq	0	Poste de Flacq	2237	-20.16306	57.73056	394
+poste de minh long	1	Minh Long	3763	14.93218	108.70328	100
+poste douachita	1	Monroe	3625	32.50931	-92.1193	470
+poste du lac	1	Liên Sơn	3762	12.41086	108.17682	374
+poste du ouachita	1	Monroe	3625	32.50931	-92.1193	470
+poste du rapides	1	Pineville	3625	31.3224	-92.4343	416
+poste ouabache	1	Vincennes	3622	38.67727	-87.52863	426
+postec	1	Liqenas	72	40.78667	20.90222	100
+postelberg	1	Postoloprty	738	50.35979	13.70291	369
+posten no 14	1	Alandskoye	2827	52.22611	59.79389	315
+posten no 3	1	Fershampenuaz	2799	53.52356	59.81844	364
+posten no 4	1	Parizh	2799	53.2974	60.1005	334
+posten no 5	1	Velikopetrovka	2799	53.25042	60.48606	307
+posterholt	0	Posterholt	2418	51.12333	6.03472	355
+postes	2	Tres Postes	880	-1.98745	-79.60451	385
+postiglione	0	Postiglione	1461	40.55901	15.23236	304
+postigo	2	Leon Postigo	2551	8.1551	122.9311	358
+postioma	0	Postioma	1462	45.71753	12.15218	341
+postira	0	Postira	1236	43.37551	16.63091	316
+postire	1	Postira	1236	43.37551	16.63091	316
+postmasburg	0	Postmasburg	3849	-28.33392	23.06541	448
+postminster	1	Postmünster	747	48.41667	12.9	338
+postmjunster	1	Postmünster	747	48.41667	12.9	338
+postmuenster	1	Postmünster	747	48.41667	12.9	338
+postmunster	0	Postmünster	747	48.41667	12.9	338
+posto	2	Sol Posto	2685	40.63339	-8.61794	391
+posto da mata	0	Posto da Mata	369	-17.88608	-39.85887	435
+posto fiscal rolim de moura	1	Rolim de Moura do Guaporé	384	-13.08271	-62.27726	458
+posto peruviano	1	Pantoja	2493	-0.96435	-75.18144	276
+postojna	0	Postojna	3058	45.77435	14.21528	398
+postoloprti	1	Postoloprty	738	50.35979	13.70291	369
+postoloprty	0	Postoloprty	738	50.35979	13.70291	369
+postrana	1	Podstrana	1236	43.48668	16.55013	396
+postranje	0	Postranje	1236	43.47318	17.14093	304
+postrekov	0	Postřekov	740	49.45827	12.80678	305
+postrelmov	0	Postřelmov	732	49.90756	16.91226	346
+postrer rio	0	Postrer Río	807	18.54374	-71.63561	349
+postrer rios	1	Postrer Río	807	18.54374	-71.63561	349
+postua	0	Postua	1467	45.71355	8.22853	263
+postumia	1	Postojna	3058	45.77435	14.21528	398
+postunich	1	Pustunich	2278	20.36916	-89.51156	340
+postupice	0	Postupice	731	49.72798	14.77722	314
+postupim	1	Potsdam	753	52.39886	13.06566	527
+postupitz	1	Postupice	731	49.72798	14.77722	314
+postvill	1	Postville	3648	43.0847	-91.5682	333
+postville	0	Postville	3648	43.0847	-91.5682	333
+	1	Lincoln	3633	40.14838	-89.36482	415
+postyen	1	Piešťany	3177	48.59479	17.82591	443
+posuehlo de alarkon	1	Pozuelo de Alarcón	963	40.43293	-3.81338	492
+posuehlo de kalatrava	1	Pozuelo de Calatrava	951	38.58333	-3.83333	344
+posuehlo de sarson	1	Pozuelo de Zarzón	948	40.14805	-6.41458	278
+posuelo de alarkon	1	Pozuelo de Alarcón	963	40.43293	-3.81338	492
+posuelo de kalatrava	1	Pozuelo de Calatrava	951	38.58333	-3.83333	344
+posuelo de sarson	1	Pozuelo de Zarzón	948	40.14805	-6.41458	278
+posuelos	1	Pozuelos	2268	22.08943	-101.11523	304
+	1	Pozuelos	2273	20.49406	-99.0597	303
+posunwaege	1	Pojoaque	3657	35.8928	-106.02308	328
+posus di kaldas	1	Poços de Caldas	378	-21.78778	-46.56139	524
+posusje	0	Posušje	234	43.47281	17.32621	380
+posuso	1	Pozuzo	2509	-10.06667	-75.53333	100
+posvol	1	Pasvalys	1814	56.06251	24.39965	380
+poswietne	0	Poświętne	2582	51.15702	17.02904	318
+	0	Poświętne	2576	51.53203	20.36453	263
+	0	Poświętne	2572	52.32967	21.42137	248
+poswietne ligota	2	Polanowice-Poświętne-Ligota	2582	51.15951	17.03902	379
+poswol	1	Pasvalys	1814	56.06251	24.39965	380
+posyet	0	Pos’yet	2852	42.65391	130.80547	317
+posyeta	1	Pos’yet	2852	42.65391	130.80547	317
+posyolok	1	Boshnyakovo	2857	49.65108	142.17612	318
+	2	Im. Telmana Posyolok	2788	55.56444	38.03902	357
+posyolok imeni vorovskogo	1	Imeni Vorovskogo	2781	55.7237	41.119	333
+posеlok imeni gorkogo	1	Zhylivka	3597	48.49172	38.7712	317
+pot	1	Port Antonio	1494	18.17889	-76.45215	416
+pot cheese hollow	1	Spring Valley	3645	41.11315	-74.04375	451
+pot mosbi	1	Port Moresby	2531	-9.47723	147.15089	575
+pot okonnor	1	Port O'Connor	3618	28.44834	-96.40581	310
+pot oukonnor	1	Port O'Connor	3618	28.44834	-96.40581	310
+pot town	1	Strasburg	3619	38.98872	-78.35862	382
+pot vert	1	Saint-Venant	1016	50.61955	2.53946	353
+pota	0	Pota	1296	-8.3414	120.7607	100
+pota vilij	1	Potters Village	51	17.11337	-61.81962	316
+potah	1	Pota	1296	-8.3414	120.7607	100
+potaisa	1	Turda	2762	46.56667	23.78333	464
+potaissa	1	Turda	2762	46.56667	23.78333	464
+potaket	1	Pawtucket	3653	41.87871	-71.38256	485
+potaketa	1	Pawtucket	3653	41.87871	-71.38256	485
+potaketas	1	Pawtucket	3653	41.87871	-71.38256	485
+potala pastillo	0	Potala Pastillo	2596	17.99135	-66.49656	358
+potalovo	1	Pytalovo	2785	57.06925	27.91542	383
+potam	0	Pótam	2287	27.62579	-110.41774	385
+potamia	0	Potamiá	1134	40.71633	24.72859	311
+potamos	0	Potamós	1124	39.6242	19.87826	359
+	1	Plomári	1129	38.97527	26.37137	369
+potan	1	Balaban	3459	38.17292	40.20902	302
+potanino	0	Potanino	2799	55.1786	61.6222	394
+potaria	1	Portariá	1132	40.28405	23.29549	308
+potatlan	1	Petatlán	2270	17.53819	-101.26922	434
+potau	0	Potău	2773	47.75673	23.1209	304
+potaul	1	Potău	2773	47.75673	23.1209	304
+potcboro	1	Pottsboro	3618	33.75927	-96.66944	335
+potcgrov	1	Pottsgrove	3639	40.26482	-75.61185	354
+potchaiv	1	Pochayiv	3596	50.00412	25.5093	389
+potchefstroom	0	Potchefstroom	3843	-26.71667	27.1	525
+potchefstrum	1	Potchefstroom	3843	-26.71667	27.1	525
+potchinok	1	Pochinok	2824	54.40539	32.43909	397
+potcoava	0	Potcoava	2733	44.48333	24.65	378
+	0	Potcoava	2769	44.26332	27.13223	302
+potcoava cirstesti	1	Potcoava	2733	44.48333	24.65	378
+potcoava falcoeni	0	Potcoava Fălcoeni	2733	44.49484	24.6165	306
+potcoava falcoieni	1	Potcoava Fălcoeni	2733	44.49484	24.6165	306
+potcvill	1	Pottsville	3630	35.24814	-93.04906	349
+pote	0	Poté	378	-17.80667	-41.78639	414
+	1	Pothé	2269	19.47417	-99.60306	322
+poteau	0	Poteau	3638	35.05371	-94.62356	394
+potecase bridge	1	Jackson	3636	36.3896	-77.42136	269
+poteet	0	Poteet	3618	29.04052	-98.56807	354
+potegowo	0	Potęgowo	2581	54.48285	17.4862	315
+poteidaia	2	Néa Poteídaia	1132	40.19409	23.32832	319
+potelich	1	Potelych	3590	50.20804	23.54674	340
+potelu	0	Potelu	2733	43.76577	24.20535	320
+potelul	1	Potelu	2733	43.76577	24.20535	320
+potelych	0	Potelych	3590	50.20804	23.54674	340
+potengi	0	Potengi	365	-7.09056	-40.02667	395
+	2	São Paulo do Potengi	364	-5.895	-35.76278	423
+potengovo	1	Potęgowo	2581	54.48285	17.4862	315
+potengy	1	São Paulo do Potengi	364	-5.895	-35.76278	423
+potenji	1	Potengi	365	-7.09056	-40.02667	395
+potentia	1	Potenza	1459	40.64175	15.80794	475
+potenza	0	Potenza	1459	40.64175	15.80794	475
+	2	Villa Potenza	1472	43.32149	13.42649	332
+	2	Vietri di Potenza	1459	40.60027	15.50787	327
+potenza picena	0	Potenza Picena	1472	43.36635	13.62249	364
+	2	Porto Potenza Picena	1472	43.35751	13.69746	388
+poter lejk	1	Potter Lake	3647	42.82168	-88.34898	305
+poterie	2	Saint-Quentin-la-Poterie	1027	44.0454	4.44112	348
+	2	Saint-Jean-la-Poterie	1022	47.63618	-2.12603	317
+	2	Villers-Poterie	256	50.35379	4.54885	311
+poteries	2	Sars-Poteries	1016	50.16928	4.02676	317
+potervil	1	Potterville	3644	42.6292	-84.73887	342
+potes	0	Potes	957	43.15457	-4.62055	317
+potgietersrus	1	Mokopane	3845	-24.19436	29.00974	500
+potgietersrust	1	Mokopane	3845	-24.19436	29.00974	500
+potgitersrus	1	Mokopane	3845	-24.19436	29.00974	500
+poth	0	Poth	3618	29.06969	-98.08195	334
+pothaia	1	Kálymnos	1128	36.9503	26.98388	409
+pothat	1	Sloatsburg	3645	41.15454	-74.19292	350
+pothatturpettai	1	Podaturpet	1363	13.28169	79.48538	454
+pothe	0	Pothé	2269	19.47417	-99.60306	322
+potherie	2	Saint-Lambert-la-Potherie	1021	47.48315	-0.67791	338
+pothia	1	Kálymnos	1128	36.9503	26.98388	409
+pothod	1	Sloatsburg	3645	41.15454	-74.19292	350
+pothreddipalle	1	Potreddipalli	1367	17.58803	78.07984	406
+pothum	1	Podhum	1252	45.38722	14.47944	314
+poti	0	Poti	1050	42.14272	41.67384	461
+	1	Teresina	367	-5.08917	-42.80194	594
+potia	0	Potia	2560	16.85	121.48333	100
+potidaia	1	Néa Potídhaia	1132	40.19428	23.32874	320
+	1	Néa Poteídaia	1132	40.19409	23.32832	319
+potidhaia	2	Néa Potídhaia	1132	40.19428	23.32874	320
+potier	2	Jouy-le-Potier	1019	47.74553	1.81115	315
+potievka	1	Potiivka	3605	50.6196	28.97481	100
+potigny	0	Potigny	1023	48.96925	-0.24166	324
+potigraf	1	Potigrafu	2772	44.78504	26.10014	317
+potigrafu	0	Potigrafu	2772	44.78504	26.10014	317
+potiguar	2	Triunfo Potiguar	364	-5.86694	-37.18861	353
+potiguara	1	Novo Hamburgo	380	-29.67833	-51.13056	540
+potiivka	0	Potiivka	3605	50.6196	28.97481	100
+potijivka	1	Potiivka	3605	50.6196	28.97481	100
+potijiwka	1	Potiivka	3605	50.6196	28.97481	100
+potijt	1	Poteet	3618	29.04052	-98.56807	354
+potik	2	Hlybokyi Potik	3599	48.05774	23.89592	374
+	2	Zolotyi Potik	3596	48.90672	25.3419	338
+	2	Chornyi Potik	3599	48.18285	22.90191	304	Berehove Raion
+	2	Chornyi Potik	3599	48.40301	22.99684	301	Khust Raion
+potim	0	Potim	373	-22.84278	-45.25139	431
+potin	1	Poteet	3618	29.04052	-98.56807	354
+potiragua	0	Potiraguá	369	-15.59472	-39.87667	384
+potirendaba	0	Potirendaba	373	-21.04278	-49.37722	427
+potiretama	0	Potiretama	365	-5.72389	-38.15611	379
+potiski sveti nikola	1	Ostojićevo	2776	45.88863	20.16642	353
+potiskum	0	Potiskum	2382	11.71391	11.08108	493
+potit	1	Poteet	3618	29.04052	-98.56807	354
+potito	2	Casali-San Potito	1461	40.7639	14.67501	344
+potito sannitico	2	San Potito Sannitico	1461	41.33698	14.39185	306
+potito ultra	2	San Potito Ultra	1461	40.92796	14.87124	303
+potiu	1	Poteau	3638	35.05371	-94.62356	394
+potiyevka	1	Potiivka	3605	50.6196	28.97481	100
+potiyivka	1	Potiivka	3605	50.6196	28.97481	100
+potlogeni	0	Potlogeni	2733	43.87995	24.63092	325
+potlogi	0	Potlogi	2747	44.55	25.58333	392
+poto	1	Poteau	3638	35.05371	-94.62356	394
+	1	Ananea	2504	-14.67851	-69.53514	100
+poto erizabesu	1	Port Elizabeth	3703	13.01102	-61.23548	293
+poto novo	1	Porto-Novo	318	6.49646	2.60359	572
+poto tano	1	Pototano	1305	-8.4126	117.4811	370
+potoceni	0	Potoceni	2738	45.1966	26.77649	321
+potoceni de jos	1	Potoceni	2738	45.1966	26.77649	321
+potocenii de jos	1	Potoceni	2738	45.1966	26.77649	321
+potoci	0	Potoci	234	43.40953	17.87855	392
+	0	Potoci	233	44.39261	16.62001	100
+potoiweongwi	1	Laguna	3657	35.03671	-107.38282	310
+potok	1	Potok Złoty	2579	50.70676	19.43091	305
+	1	Potok Wielki	2571	50.7915	22.21642	271
+	2	Zubin Potok	3794	42.91444	20.68972	417
+	2	Rakov Potok	1238	45.73806	15.79722	304
+	2	Hrib-Loški Potok	3122	45.70688	14.61674	258
+potok gorny	0	Potok Górny	2571	50.38477	22.56188	313
+potok velki	1	Potok Wielki	2571	50.7915	22.21642	271
+potok wielki	0	Potok Wielki	2571	50.7915	22.21642	271
+potok zloty	0	Potok Złoty	2579	50.70676	19.43091	305
+	1	Zolotyi Potik	3596	48.90672	25.3419	338
+potoki	1	Potoky	3595	49.0996	33.57899	325
+potoky	0	Potoky	3595	49.0996	33.57899	325
+	2	Kamiani Potoky	3595	48.97933	33.52667	356
+potolsk	1	Polotsk	459	55.4879	28.7856	490
+potom	0	Potom	76	40.48833	20.37333	296
+potomac	0	Potomac	3626	39.01817	-77.20859	465
+	2	North Potomac	3626	39.101	-77.244	439
+potomac heights	0	Potomac Heights	3626	38.60873	-77.14053	305
+potomac mills	0	Potomac Mills	3619	38.64595	-77.29415	375
+potomac park	0	Potomac Park	3626	39.61176	-78.80585	340
+potomac valley junction	1	Williamsport	3626	39.60065	-77.82055	334
+potomack	1	Shepherdstown	3640	39.4301	-77.80416	332
+potomak	1	Potomac	3626	39.01817	-77.20859	465
+potomak khajts	1	Potomac Heights	3626	38.60873	-77.14053	305
+potomak khehjts	1	Potomac	3626	39.01817	-77.20859	465
+potomak mills	1	Potomac Mills	3619	38.64595	-77.29415	375
+potomak park	1	Potomac Park	3626	39.61176	-78.80585	340
+potomi	1	Potom	76	40.48833	20.37333	296
+potomoke	1	Shepherdstown	3640	39.4301	-77.80416	332
+poton	2	Horná Potôň	3177	48.0389	17.49038	333
+	2	Orechová Potôň	3177	48.01708	17.53806	324
+potong	1	Patong	2546	12.33643	125.28521	340
+potong pasir	2	Kampong Potong Pasir	2950	1.33333	103.86667	377
+potoni	0	Potoni	2504	-14.39017	-70.10529	263
+potoprens	1	Port-au-Prince	1261	18.54349	-72.33881	639
+potoru	0	Potoru	3182	7.50596	-11.47897	369
+potosi	0	Potosí	353	-19.58361	-65.75306	515
+	0	Potosí	650	0.80739	-77.57216	401
+	0	Potosí	2397	11.49416	-85.8568	372
+	0	Potosi	3618	32.3293	-99.65647	348
+	0	Potosi	3634	37.93644	-90.78791	342
+	1	Catarino Rodríguez	2276	24.84473	-100.31905	329
+	1	Pleasanton	3623	38.17781	-94.71135	307
+	2	San Luis Potosí	2268	22.15234	-100.97135	586
+potosil	1	Patosil	2274	16.7521	-92.74133	316
+potoskuy	1	Ordzhonikidze	2838	58.45833	95.45944	314
+potossou	0	Potossou	573	7.28856	-4.41823	319
+potot	0	Potot	2559	12.20345	123.43191	340
+	1	San Francisco	2559	12.72472	123.90639	341	Province of Sorsogon
+pototan	0	Pototan	2547	10.9437	122.6352	401
+pototano	0	Pototano	1305	-8.4126	117.4811	370
+potou	0	Potou	634	21.26841	110.43545	100
+potou valley	1	Waldron	3630	34.89843	-94.09076	354
+potou zhen	1	Potou	634	21.26841	110.43545	100
+potowanek	1	Fort Madison	3648	40.62976	-91.31515	403
+potowchen	1	Botou	627	38.07366	116.56667	480
+potowmack	1	Shepherdstown	3640	39.4301	-77.80416	332
+potreddipalli	0	Potreddipalli	1367	17.58803	78.07984	406
+potrerillo	0	Potrerillo	2274	15.63101	-92.02094	332
+	0	Potrerillo	2281	18.25472	-93.13472	312
+	1	Potrerillo del Norote	2291	24.02093	-106.97392	319
+	2	Santa Lucía Potrerillo	2271	18.96917	-97.02417	321
+potrerillo del norote	0	Potrerillo del Norote	2291	24.02093	-106.97392	319
+potrerillo del rincon	2	El Potrerillo (Potrerillo del Rincón)	2270	16.95806	-98.73083	317
+potrerillo potrerillo del rincon	2	El Potrerillo (Potrerillo del Rincón)	2270	16.95806	-98.73083	317
+potrerillos	0	Potrerillos	1218	15.23008	-87.96386	443
+	0	Potrerillos	2288	20.33793	-103.37775	319
+	0	Potrerillos	1229	14.55137	-87.8774	313
+	0	Potrerillos	1218	15.63333	-88.3	305	Omoa
+	1	Potrerillos (Guanajal)	2286	21.08154	-101.86986	330
+	1	Potrerillos Abajo	2483	8.6452	-82.48567	308
+potrerillos abajo	0	Potrerillos Abajo	2483	8.6452	-82.48567	308
+potrerillos arriba	0	Potrerillos Arriba	2483	8.68832	-82.4924	304
+potrerillos guanajal	0	Potrerillos (Guanajal)	2286	21.08154	-101.86986	330
+potrerilo	1	Potrerillo	2274	15.63101	-92.02094	332
+	1	Potrerillo	2281	18.25472	-93.13472	312
+potrerilo del norote	1	Potrerillo del Norote	2291	24.02093	-106.97392	319
+potrerilos	1	Potrerillos	2288	20.33793	-103.37775	319
+potrerilos guanakhal	1	Potrerillos (Guanajal)	2286	21.08154	-101.86986	330
+potrerito	1	Potreritos	2281	18.31039	-93.28222	309
+potreritos	0	Potreritos	2281	18.31039	-93.28222	309
+potrero	1	Potrero del Llano	2271	21.07268	-97.73299	365
+	1	Potrero Viejo	2271	18.87741	-96.84308	334
+	2	Merced del Potrero	2275	16.04679	-96.07048	334
+	2	San José del Potrero	2286	21.12793	-101.59787	320
+	2	Arroyo del Potrero	2271	20.14547	-97.06554	314
+	2	El Potrero	2271	18.67829	-97.25607	311
+	2	San José del Potrero	1229	14.83999	-87.28405	304
+	2	Praderas del Potrero	2273	19.88472	-99.23028	303
+	2	El Potrero	2269	19.30635	-99.9939	302
+	2	El Potrero	2484	8.52199	-80.5209	275
+	2	El Potrero	2479	8.38498	-80.80074	225
+potrero de cana	0	Potrero de Caña	2489	8.29102	-81.69698	100
+potrero de la virgen	1	Valle de La Virgen	880	-1.7405	-80.19562	100
+potrero de los sanches stancija techa	1	Potrero de los Sánchez (Estación Techa)	2291	25.11	-107.90111	308
+potrero de los sanchez estacion techa	0	Potrero de los Sánchez (Estación Techa)	2291	25.11	-107.90111	308
+potrero de san diego	0	Potrero de San Diego	2269	19.48557	-100.08205	301
+potrero de sataya	2	El Potrero de Sataya	2291	24.69	-107.70917	313
+potrero del ljano	1	Potrero del Llano	2271	21.07268	-97.73299	365
+potrero del llano	0	Potrero del Llano	2271	21.07268	-97.73299	365
+potrero grande	0	Potrero Grande	2480	8.88305	-79.83006	331
+potrero la esperanza	1	Puerto Esperanza	683	22.76879	-83.73159	352
+potrero nuevo	1	General Miguel Alemán	2271	18.8921	-96.79665	416
+	1	Guadalupe Victoria	2271	20.16729	-96.91458	340	San Rafael
+potrero vekho	1	Potrero Viejo	2271	18.87741	-96.84308	334
+potrero viejo	0	Potrero Viejo	2271	18.87741	-96.84308	334
+potreros	0	Potreros	2286	20.25438	-101.65674	319
+potreros de la virgen	1	Valle de La Virgen	880	-1.7405	-80.19562	100
+potries	0	Potríes	949	38.91617	-0.19594	296
+potrreillo abajo	1	Potrerillos Abajo	2483	8.6452	-82.48567	308
+pots	2	Lachapelle-aux-Pots	1016	49.44905	1.90228	321
+potschep	1	Pochep	2798	52.9331	33.44702	418
+potschinok	1	Pochinok	2824	54.40539	32.43909	397
+potsdam	0	Potsdam	753	52.39886	13.06566	527
+	0	Potsdam	3645	44.66978	-74.98131	399
+potsdam junction	1	Norwood	3645	44.75145	-74.99436	321
+potsdam new york	1	Potsdam	3645	44.66978	-74.98131	399
+potsdam station	1	Norwood	3645	44.75145	-74.99436	321
+potsdam west	0	Potsdam West	753	52.38788	13.02262	388
+potsdamo	1	Potsdam	753	52.39886	13.06566	527
+potsgrov	1	Pottsgrove	3639	40.26482	-75.61185	354
+potsgrove	0	Potsgrove	1038	51.95939	-0.61755	100
+potshtat	1	Potštát	732	49.63693	17.65174	310
+potsinok	1	Pochinok	2824	54.40539	32.43909	397
+potsjep	1	Pochep	2798	52.9331	33.44702	418
+potsjinki	1	Pochinki	2810	54.70146	44.85762	407
+potsjinok	1	Pochinok	2824	54.40539	32.43909	397
+potstat	0	Potštát	732	49.63693	17.65174	310
+potstata	1	Potštát	732	49.63693	17.65174	310
+potstaun	1	Pottstown	3639	40.24537	-75.64963	436
+potsvil	1	Pottsville	3639	40.68565	-76.1955	414
+pott shrigley	0	Pott Shrigley	1038	53.30957	-2.08405	100
+pottaneri nallakavundanpatti	0	Pottaneri Nallakavundanpatti	1363	11.80388	77.85673	440
+pottanur	0	Pottanūr	1363	11.10983	77.98883	427
+pottehrvill	1	Potterville	3644	42.6292	-84.73887	342
+pottelsdorf	0	Pöttelsdorf	146	47.75369	16.43864	289
+pottenberg	0	Pottenberg	2418	50.85135	5.65668	308
+pottenbrunn	0	Pottenbrunn	143	48.23333	15.7	313
+pottendorf	0	Pottendorf	143	47.9	16.38333	371
+pottenstein	0	Pottenstein	747	49.77131	11.40784	374
+	0	Pottenstein	143	47.9582	16.0948	342
+potter greens	0	Potter Greens	468	53.51787	-113.67218	288
+potter lake	0	Potter Lake	3647	42.82168	-88.34898	305
+potter lejk	1	Potter Lake	3647	42.82168	-88.34898	305
+potterne	0	Potterne	1038	51.32917	-2.00519	321
+potters	1	Potters Village	51	17.11337	-61.81962	316
+potters bar	0	Potters Bar	1038	51.69353	-0.17835	436
+potters creek	1	Bayville	3637	39.90929	-74.15486	431
+potters villadzh	1	Potters Village	51	17.11337	-61.81962	316
+potters village	0	Potters Village	51	17.11337	-61.81962	316
+potterspury	0	Potterspury	1038	52.08288	-0.89676	317
+pottervill	1	Potterville	3644	42.6292	-84.73887	342
+potterville	0	Potterville	3644	42.6292	-84.73887	342
+pottery center of america	1	East Liverpool	3627	40.61868	-80.57729	404
+pottes	0	Pottes	256	50.73294	3.40703	312
+potting	0	Pötting	148	48.28325	13.77059	244
+pottmes	0	Pöttmes	747	48.58383	11.08762	380
+potton	0	Potton	1038	52.12911	-0.21561	369
+pottor	0	Pottōr	1379	10.57914	76.20257	390
+pottore	1	Pottōr	1379	10.57914	76.20257	390
+pottown	1	Strasburg	3619	38.98872	-78.35862	382
+potts point	0	Potts Point	155	-33.86701	151.22586	379
+potts station	1	Pottsville	3630	35.24814	-93.04906	349
+pottsboro	0	Pottsboro	3618	33.75927	-96.66944	335
+pottschach	0	Pottschach	143	47.69856	16.00725	369
+pottsching	0	Pöttsching	146	47.80445	16.37109	348
+pottsgrouv	1	Pottsgrove	3639	40.26482	-75.61185	354
+pottsgrove	0	Pottsgrove	3639	40.26482	-75.61185	354
+	1	Pottstown	3639	40.24537	-75.64963	436
+pottstown	0	Pottstown	3639	40.24537	-75.64963	436
+	2	South Pottstown	3639	40.23954	-75.65102	332
+pottsville	0	Pottsville	3639	40.68565	-76.1955	414
+	0	Pottsville	155	-28.3874	153.55857	383
+	0	Pottsville	3630	35.24814	-93.04906	349
+pottsville beach	0	Pottsville Beach	155	-28.38853	153.56564	322
+pottsylvania	1	Pottstown	3639	40.24537	-75.64963	436
+pottum	0	Pottum	749	50.6	8	302
+pottuvil	0	Pottuvil	1773	6.8762	81.8267	466
+pottuville	1	Pottuvil	1773	6.8762	81.8267	466
+potuga	0	Potuga	2490	8.06588	-80.6209	291
+poturkov tribunalski	1	Piotrków Trybunalski	2576	51.40547	19.70321	490
+poturo	0	Poturo	2294	18.82645	-101.61319	308
+potusani	1	Botoşani	2740	47.75	26.66667	495
+potvoruv	1	Potworów	2572	51.50874	20.72176	300
+potworow	0	Potworów	2572	51.50874	20.72176	300
+potyjowka	1	Potiivka	3605	50.6196	28.97481	100
+potylich	1	Potelych	3590	50.20804	23.54674	340
+potylicz	1	Potelych	3590	50.20804	23.54674	340
+potyrendaba	1	Potirendaba	373	-21.04278	-49.37722	427
+potzneusiedl	0	Potzneusiedl	146	48.04504	16.9477	284
+potzua ge	1	Pojoaque	3657	35.8928	-106.02308	328
+pou	1	Poughkeepsie	3645	41.70037	-73.92097	448
+	2	Andoung Pou	1616	12.28309	105.12236	362
+pou vieng	1	Phu Wiang	3353	16.65259	102.37555	100
+pouance	0	Pouancé	1021	47.7402	-1.1763	355
+pouange	2	Saint-Pouange	1018	48.22656	4.03979	304
+pouant a pitr	1	Pointe-à-Pitre	1113	16.23638	-61.53459	418
+pouatie	1	Poitiers	1015	46.58261	0.34348	493
+pouca de aguiar	2	Vila Pouca de Aguiar	2684	41.50018	-7.64383	100
+pouch	0	Pouch	752	51.62324	12.40133	323
+pouch cove	0	Pouch Cove	476	47.76659	-52.76474	332
+pouchkino	1	Pushkino	2788	55.99456	37.82897	501
+pouchtchino	1	Pushchino	2788	54.83373	37.61138	430
+poudhucherry	1	Puducherry	1380	11.93381	79.82979	582
+poudistoaf	1	Podersdorf am See	146	47.85412	16.83706	333
+poudoj	1	Pudozh	2820	61.80415	36.5277	403
+poudre dor	0	Poudre d’Or	2234	-20.06	57.67667	338
+poudre dor village	1	Poudre d’Or	2234	-20.06	57.67667	338
+pouebo	0	Pouébo	573	7.28889	-4.71889	364
+	0	Pouébo	2342	-20.39201	164.57931	338
+pouehj	1	Poway	3656	32.96282	-117.03586	470
+pouekekro	1	Kpékekro	567	7.74204	-4.7842	307
+pouembout	0	Pouembout	2342	-21.13333	164.9	318
+pouempla	1	Puebla	2272	19.04778	-98.20723	623
+pouerto agiakoutso	1	Puerto Ayacucho	3729	5.66049	-67.58343	510
+pouerto limon	1	Limón	679	9.99074	-83.03596	480
+pouerto madrin	1	Puerto Madryn	136	-42.76848	-65.03827	481
+pouerto mont	1	Puerto Montt	594	-41.4693	-72.94237	539
+pouerto natales	1	Puerto Natales	596	-51.72987	-72.50603	427
+pouerto valarta	1	Puerto Vallarta	2288	20.617	-105.23018	535
+pouetiers	1	Poitiers	1015	46.58261	0.34348	493
+poueze	2	La Pouëze	1021	47.55357	-0.80928	318
+pouezra	0	Pouézra	566	7.43398	-6.22133	303
+pouget	2	Le Pouget	1027	43.59197	3.5245	318
+poughkeepsie	0	Poughkeepsie	3645	41.70037	-73.92097	448
+pougkipsi	1	Poughkeepsie	3645	41.70037	-73.92097	448
+pougues	1	Pougues-les-Eaux	1025	47.07518	3.1015	340
+pougues les eaux	0	Pougues-les-Eaux	1025	47.07518	3.1015	340
+pouilley	1	Pouilley-les-Vignes	1025	47.2577	5.93581	327
+pouilley les vignes	0	Pouilley-les-Vignes	1025	47.2577	5.93581	327
+pouillon	0	Pouillon	1015	43.6049	-0.99625	347
+pouilly	1	Pouilly-sous-Charlieu	1020	46.14551	4.11287	345
+	1	Pouilly-sur-Loire	1025	47.28377	2.95442	325
+	1	Pouilly-les-Nonains	1020	46.04508	3.98247	322
+	1	Pouilly-en-Auxois	1025	47.26238	4.55583	316
+	1	Pouilly-lès-Feurs	1020	45.7976	4.23289	301
+	2	Saint-Genis-Pouilly	1020	46.24356	6.02119	387
+pouilly en auxois	0	Pouilly-en-Auxois	1025	47.26238	4.55583	316
+pouilly en montagne	1	Pouilly-en-Auxois	1025	47.26238	4.55583	316
+pouilly les feurs	0	Pouilly-lès-Feurs	1020	45.7976	4.23289	301
+pouilly les nonains	0	Pouilly-les-Nonains	1020	46.04508	3.98247	322
+pouilly sous charlieu	0	Pouilly-sous-Charlieu	1020	46.14551	4.11287	345
+pouilly sur loire	0	Pouilly-sur-Loire	1025	47.28377	2.95442	325
+pouitenga	1	Pouytenga	260	12.25162	-0.42565	498
+pouitenga tanlili	1	Pouytenga	260	12.25162	-0.42565	498
+poujaikove	1	Puzhaykovo	3591	48.10883	29.82747	334
+poujol sur orb	2	Le Poujol-sur-Orb	1027	43.57954	3.06044	301
+poukatelou	1	Pocatello	3661	42.8713	-112.44553	474
+poukham	1	Poukham Un	3204	14.35751	-16.41235	438
+poukham 1	1	Poukham Un	3204	14.35751	-16.41235	438
+poukham un	0	Poukham Un	3204	14.35751	-16.41235	438
+poukham1	1	Poukham Un	3204	14.35751	-16.41235	438
+poukhamun	0	Poukham Un	3204	14.35751	-16.41235	438
+poukipzi	1	Poughkeepsie	3645	41.70037	-73.92097	448

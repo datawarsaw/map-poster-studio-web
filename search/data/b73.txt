@@ -1,0 +1,1166 @@
+#9b12d0181f73
+city	2	Sardis City	3617	34.17426	-86.12275	325
+	2	Cambridge City	3622	39.81255	-85.17163	325
+	2	Archer City	3618	33.59566	-98.62561	325
+	2	Tawas City	3644	44.26946	-83.5147	325
+	2	Evans City	3639	40.76923	-80.06284	325
+	2	Huachuca City	3655	31.62787	-110.33397	325
+	2	Hamilton City	3656	39.74266	-122.01359	325
+	2	Tuolumne City	3656	37.9627	-120.2413	325
+	2	Delaware City	3620	39.57775	-75.58945	324
+	2	Calhoun City	3635	33.85539	-89.31146	324
+	2	Bluff City	3629	36.47427	-82.26097	324
+	2	Prairie City	3648	41.59943	-93.23521	324
+	2	Cross City	3621	29.63465	-83.12694	323
+	2	Twin City	3632	32.58294	-82.15512	323
+	2	Lake City	3648	42.26748	-94.73387	323
+	2	Homer City	3639	40.5434	-79.16226	322
+	2	Vatican City	3701	41.90268	12.45414	322
+	2	Garden City	3634	38.56112	-94.19133	321
+	2	Union City	3627	40.19938	-84.80353	321
+	2	Union City	3644	42.06671	-85.13609	320
+	2	Sunnyside-Tahoe City	3656	39.15023	-120.1612	320
+	2	Crescent City	3621	29.43025	-81.51063	319
+	2	Sun City	3843	-25.33997	27.09738	319
+	2	Hill City	3623	39.36473	-99.84206	317
+	2	Bryson City	3636	35.43127	-83.44944	317
+	2	Queen City	3618	33.14874	-94.15019	317
+	2	Tracy City	3629	35.26036	-85.73608	316
+	2	Kettleman City	3656	36.00829	-119.9618	316
+	2	Ness City	3623	38.45279	-99.90651	315
+	2	Wolfe City	3618	33.37067	-96.06886	315
+	2	Cottage City	3626	38.93817	-76.94831	314
+	2	Central City	3633	41.23781	-88.28173	314	Grundy County
+	2	Parker City	3622	40.18893	-85.20413	314
+	2	Rome City	3622	41.49616	-85.37665	314
+	2	Joseph City	3655	34.95586	-110.33401	314
+	2	Dawson City	479	64.06013	-139.43328	314
+	2	Elm City	3636	35.80655	-77.86332	313
+	2	Rapid City	3644	44.83445	-85.28256	313
+	2	Sugar City	3661	43.87297	-111.7483	313
+	2	Bay City	3665	45.5226	-123.8893	313
+	2	Dunes City	3665	43.88318	-124.11512	313
+	2	Maharishi Vedic City	3648	41.05252	-91.9949	312
+	2	Clara City	3649	44.95496	-95.3664	312
+	2	Tower City	3639	40.58925	-76.55246	312
+	2	Pierce City	3634	36.9459	-94.00021	311
+	2	Weber City	3619	37.75514	-78.28389	311	Fluvanna County
+	2	Central City	3648	42.20388	-91.52406	311
+	2	Brown City	3644	43.21225	-82.98966	311
+	2	East Carbon City	3658	39.54774	-110.41488	311
+	2	Lumber City	3632	31.92935	-82.67958	310
+	2	Norris City	3633	37.98116	-88.32921	310
+	2	Weber City	3619	36.62288	-82.5621	310	Scott County
+	2	Frisco City	3617	31.4335	-87.40138	309
+	2	Hanna City	3633	40.6917	-89.79511	309
+	2	Glenwood City	3647	45.05857	-92.17241	309
+	2	Surf City	3637	39.66206	-74.16514	308
+	2	Knox City	3618	33.41815	-99.81898	308
+	2	Ore City	3618	32.80014	-94.72076	308
+	2	Whitley City	3624	36.72341	-84.47049	307
+	2	Central City	3633	38.54894	-89.12701	306	Marion County
+	2	Boise City	3638	36.72947	-102.51324	306
+	2	Kent City	3644	43.22002	-85.75115	305
+	2	Clay City	3624	37.85925	-83.91853	304
+	2	Appleton City	3634	38.19058	-94.02939	304
+	2	Carson City	3644	43.17698	-84.84639	304
+	2	Basin City	3663	46.59403	-119.15223	304
+	2	Charters Towers City	154	-20.07774	146.26275	304
+	2	Mountain City	3632	34.91815	-83.38544	303
+	2	Ray City	3632	31.07464	-83.19932	303
+	2	Mound City	3634	40.13111	-95.23164	303
+	2	Central City	3639	40.11063	-78.80197	303
+	2	Flint City	3617	34.52315	-86.97029	302
+	2	Sterling City	3618	31.83625	-100.98483	302
+	2	Pacific City	3665	45.20233	-123.96289	302
+	2	Wayne City	3633	38.34533	-88.58783	301
+	2	King City	3634	40.05138	-94.52412	301
+	2	Loup City	3651	41.27557	-98.96675	301
+	2	Beach City	3627	40.65312	-81.58096	301
+	2	Spring City	3658	39.48246	-111.49602	301
+	2	Island City	3665	45.34097	-118.04466	301
+	2	Electric City	3663	47.93237	-119.03808	301
+	2	Lower Pearl City	3667	21.40293	-157.95758	300
+	2	Virginia City	3660	39.30963	-119.64962	294
+	2	Lake City	3644	44.33529	-85.21505	293
+	2	Dakota City	3648	42.72219	-94.19718	292
+	2	Pawnee City	3651	40.10833	-96.15445	292
+	2	Grant City	3634	40.48749	-94.41107	291
+	2	Central City	3659	39.80193	-105.51416	287
+	2	Mound City	3623	38.14281	-94.81357	284
+	2	Canyon City	3665	44.3896	-118.95023	283
+	2	Center City	3649	45.39385	-92.8166	280
+	2	Beaver City	3651	40.13751	-99.82956	278
+	2	Mound City	3633	37.08533	-89.16257	274
+	2	Zürich (Kreis 1) / City	543	47.37269	8.53576	274
+	2	Idaho City	3661	43.8285	-115.83455	268
+	2	Lake City	3659	38.03	-107.31533	258
+	2	Garden City	3618	31.86402	-101.48123	254
+	2	Arkansas City	3630	33.60872	-91.20678	253
+	2	Virginia City	3664	45.29381	-111.94609	232
+	2	Charles City	3619	37.34348	-77.07303	216
+	2	Mound City	3646	45.72527	-100.06845	189
+	2	Jhang City	2564	31.30568	72.32594	100
+	2	Garden City	2919	15.6108	32.5653	100
+city and borough of sitka	1	Sitka	3662	57.05315	-135.33088	395
+city beach	0	City Beach	151	-31.9344	115.76174	351
+	2	Panama City Beach	3621	30.17659	-85.80549	410
+city berkeley	2	Holiday City-Berkeley	3637	39.9638	-74.27803	411
+city center	2	Sun City Center	3621	27.71809	-82.35176	428
+city center morada	1	City Center of Mindelo	703	16.88599	-24.98772	277
+city center of mindelo	0	City Center of Mindelo	703	16.88599	-24.98772	277
+city centre	2	Kowloon City Centre	1207	22.32979	114.18889	499
+	2	Shenzhen City Centre	634	22.53589	114.0771	485
+	2	Brighouse-City Centre	467	49.16667	-123.13333	450
+	2	Melbourne City Centre	156	-37.81501	144.96657	448
+	2	Surrey City Centre	467	49.18542	-122.84659	423
+	2	Adelaide city centre	152	-34.92873	138.60334	400
+	2	Wollongong city centre	155	-34.4279	150.89268	398
+	2	Manchester City Centre	1038	53.48097	-2.24555	395
+	2	Rockingham city centre	151	-32.28407	115.7354	385
+	2	Perth city centre	151	-31.95289	115.85152	384
+	2	Mandurah city centre	151	-32.52644	115.73361	359
+	2	Bathurst city centre	155	-33.41816	149.57621	354
+	2	Yeppoon city centre	154	-23.1295	150.73639	351
+	2	Geelong city centre	156	-38.14996	144.36176	347
+	2	Bendigo city centre	156	-36.75698	144.27957	346
+	2	Hobart city centre	157	-42.8828	147.32582	330
+	2	Launceston city centre	157	-41.43352	147.1378	328
+	2	Geraldton city centre	151	-28.77754	114.61494	324
+	2	Maitland city centre	155	-32.73263	151.55331	301
+	2	Busselton city centre	151	-33.65078	115.34932	297
+	2	Albany city centre	151	-35.02479	117.88472	285
+city centre of mindelo	1	City Center of Mindelo	703	16.88599	-24.98772	277
+city centre west	2	Islington-City Centre West	469	43.63347	-79.54332	434
+city commercial core	0	City Commercial Core	469	43.44865	-80.48678	317
+city garden	0	City Garden	1209	22.28997	114.19259	418
+city island	0	City Island	3645	40.84732	-73.78652	334
+city life	0	City Life	1466	45.47729	9.15565	312
+city new township	2	Metro City New Township	2309	1.56798	110.30588	318
+city north	2	Dade City North	3621	28.38334	-82.19389	349
+city of ada	1	Ada	3649	47.29969	-96.51535	322
+city of adrian	1	Adrian	3649	43.63497	-95.9328	309
+city of afton	1	Afton	3649	44.90275	-92.78354	347
+city of aitkin	1	Aitkin	3649	46.53301	-93.71025	331
+city of albany	1	Albany	3649	45.62996	-94.57	342
+city of albert lea	1	Albert Lea	3649	43.64801	-93.36827	425
+city of albertville	1	Albertville	3649	45.23774	-93.65441	387
+city of alexandria	1	Alexandria	3649	45.88524	-95.37754	407
+city of andover	1	Andover	3649	45.2333	-93.29134	451
+city of angels	1	Angels Camp	3656	38.06826	-120.53965	343
+city of annandale	1	Annandale	3649	45.26274	-94.12443	352
+city of anoka	1	Anoka	3649	45.19774	-93.38718	424
+city of apple valley	1	Apple Valley	3649	44.73191	-93.21772	471
+city of appleton	1	Appleton	3649	45.19691	-96.01977	313
+city of arden hills	1	Arden Hills	3649	45.05024	-93.15661	400
+city of arlington	1	Arlington	3649	44.6083	-94.08053	334
+city of atwater	1	Atwater	3649	45.13885	-94.77806	305
+city of aurora	1	Aurora	3622	39.057	-84.90134	357
+city of austin	1	Austin	3649	43.66663	-92.97464	439
+city of avon	1	Avon	3649	45.60913	-94.45167	317
+city of azaleas	1	Takoma Park	3626	38.97789	-77.00748	425
+city of babbitt	1	Babbitt	3649	47.70853	-91.9446	318
+city of bagley	1	Bagley	3649	47.52162	-95.39835	315
+city of bago	1	Bago City	2547	10.53333	122.83333	529
+city of bainbridge island	1	Bainbridge Island	3663	47.62621	-122.52124	438
+city of barnesville	1	Barnesville	3649	46.65218	-96.41979	341
+city of batac	1	Batac City	2548	18.0554	120.56489	475
+city of baudette	1	Baudette	3649	48.71247	-94.59993	303
+city of baxter	1	Baxter	3649	46.3433	-94.28667	390
+city of bayawan	1	Bayawan	2550	9.3649	122.804	510
+city of bayport	1	Bayport	3649	45.02136	-92.78104	357
+city of bayugan	1	Bayugan	2561	8.75611	125.7675	504
+city of becker	1	Becker	3649	45.3933	-93.87692	367
+city of belle plaine	1	Belle Plaine	3649	44.62274	-93.76857	384
+city of bemidji	1	Bemidji	3649	47.47356	-94.88028	416
+city of benson	1	Benson	3649	45.315	-95.6025	351
+city of big lake	1	Big Lake	3649	45.33246	-93.74608	402
+city of birchwood village	1	Birchwood	3649	45.06108	-92.97605	306
+city of blaine	1	Blaine	3649	45.1608	-93.23495	479
+city of blooming prairie	1	Blooming Prairie	3649	43.86663	-93.05103	330
+city of bloomington	1	Bloomington	3649	44.8408	-93.29828	494
+city of blue earth	1	Blue Earth	3649	43.63746	-94.10218	351
+city of braham	1	Braham	3649	45.72274	-93.17078	325
+city of brainerd	1	Brainerd	3649	46.35802	-94.20083	413
+city of branch	1	Branch	3649	45.48524	-92.96188	313
+city of breckenridge	1	Breckenridge	3649	46.26357	-96.58813	352
+city of breezy point	1	Breezy Point	3649	46.59001	-94.21982	337
+city of brooklyn center	1	Brooklyn Center	3649	45.07608	-93.33273	449
+city of brooklyn park	1	Brooklyn Park	3649	45.09413	-93.35634	490
+city of broomfield	1	Broomfield	3659	39.92054	-105.08665	481
+city of brussels	1	Brussels	257	50.85045	4.34878	631
+city of burnsville	1	Burnsville	3649	44.76774	-93.27772	479
+city of butuan	1	Butuan	2561	8.94917	125.54361	549
+city of byron	1	Byron	3649	44.03274	-92.64546	373
+city of caledonia	1	Caledonia	3649	43.63469	-91.49681	345
+city of cambridge	1	Cambridge	3649	45.57274	-93.22439	393
+city of canby	1	Canby	3649	44.70885	-96.27643	324
+city of cannon falls	1	Cannon Falls	3649	44.50691	-92.90548	361
+city of carlton	1	Carlton	3649	46.66383	-92.42491	302
+city of carver	1	Carver	3649	44.76357	-93.62579	364
+city of cebu	1	Cebu City	2550	10.31672	123.89071	598
+city of centerville	1	Centerville	3649	45.16302	-93.05578	360
+city of champlin	1	Champlin	3649	45.18885	-93.39745	438
+city of chanhassen	1	Chanhassen	3649	44.86219	-93.53079	440
+city of chaska	1	Chaska	3649	44.78941	-93.60218	440
+city of chatfield	1	Chatfield	3649	43.84552	-92.18905	345
+city of chisholm	1	Chisholm	3649	47.4891	-92.8838	370
+city of circle pines	1	Circle Pines	3649	45.14858	-93.15161	370
+city of clearwater	1	Clearwater	3649	45.41941	-94.04887	325
+city of cloquet	1	Cloquet	3649	46.72161	-92.45936	408
+city of cockburn	0	City of Cockburn	151	-32.10261	115.84422	100
+city of cokato	1	Cokato	3649	45.0758	-94.18998	344
+city of cold spring	1	Cold Spring	3649	45.4558	-94.42888	361
+city of coleraine	1	Coleraine	3649	47.28883	-93.42771	330
+city of cologne	1	Cologne	3649	44.77163	-93.78135	321
+city of columbia heights	1	Columbia Heights	3649	45.0408	-93.263	430
+city of columbus	1	Columbus	3649	45.26522	-93.05015	360
+city of commerce	1	Commerce	3656	34.00057	-118.15979	412
+city of coon rapids	1	Coon Rapids	3649	45.11997	-93.28773	479
+city of corcoran	1	Corcoran	3649	45.09524	-93.54746	375
+city of cottage grove	1	Cottage Grove	3649	44.82774	-92.94382	456
+city of cottonwood	1	Cottonwood	3649	44.60885	-95.67419	309
+city of crookston	1	Crookston	3649	47.77414	-96.60812	389
+city of crosby	1	Crosby	3649	46.48218	-93.95776	337
+city of crosslake	1	Crosslake	3649	46.65941	-94.11387	333
+city of crystal	1	Crystal	3649	45.03274	-93.36023	436
+city of cut noses	1	Arīsh	926	31.13159	33.79844	530
+city of damascus	1	Damascus	3665	45.41762	-122.45898	404
+city of dansalan	1	Marawi City	2558	8.0034	124.28395	541
+city of darius	1	Dārāb	1441	28.75171	54.54065	485
+city of dassel	1	Dassel	3649	45.08163	-94.30693	316
+city of david	1	Jerusalem	1332	31.76904	35.21633	599
+city of dawson	1	Dawson	3649	44.93274	-96.05448	316
+city of dayton	1	Dayton	3649	45.24385	-93.51496	371
+city of deephaven	1	Deephaven	3649	44.92969	-93.52246	359
+city of delano	1	Delano	3649	45.04191	-93.78913	377
+city of dellwood	1	Dellwood	3649	45.08997	-92.97244	304
+city of detroit lakes	1	Detroit Lakes	3649	46.81718	-95.84533	395
+city of devils lake	1	Devils Lake	3650	48.11278	-98.86512	387
+city of dilworth	1	Dilworth	3649	46.87663	-96.70341	364
+city of dodge center	1	Dodge Center	3649	44.02802	-92.85464	343
+city of duluth	1	Duluth	3649	46.78327	-92.10658	494
+city of dundas	1	Dundas	3649	44.42941	-93.20188	317
+city of eagan	1	Eagan	3649	44.80413	-93.16689	482
+city of eagle lake	1	Eagle Lake	3649	44.16497	-93.88134	345
+city of east bethel	1	East Bethel	3649	45.31941	-93.20245	407
+city of east grand forks	1	East Grand Forks	3649	47.92998	-97.02452	394
+city of east gull lake	1	East Gull Lake	3649	46.40802	-94.35584	301
+city of eden prairie	1	Eden Prairie	3649	44.85469	-93.47079	480
+city of eden valley	1	Eden Valley	3649	45.32607	-94.54611	302
+city of edgerton	1	Edgerton	3649	43.87247	-96.12864	306
+city of edina	1	Edina	3649	44.88969	-93.34995	470
+city of elbow lake	1	Elbow Lake	3649	45.99413	-95.97672	306
+city of elgin	1	Elgin	3649	44.13024	-92.25156	303
+city of elk river	1	Elk River	3649	45.30385	-93.56718	438
+city of elko new market	1	Elko New Market	3649	44.56472	-93.32694	367
+city of ely	1	Ely	3649	47.90324	-91.86709	353
+city of erie	1	Erie	3639	42.12922	-80.08506	500
+city of eveleth	1	Eveleth	3649	47.46243	-92.53991	357
+city of excelsior	1	Excelsior	3649	44.9033	-93.56635	336
+city of eyota	1	Eyota	3649	43.9883	-92.2285	331
+city of fairfax	1	Fairfax	3619	38.84622	-77.30637	438
+	1	Fairfax	3649	44.52913	-94.72082	307
+city of fairmont	1	Fairmont	3649	43.65218	-94.46108	401
+city of falcon heights	1	Falcon Heights	3649	44.99163	-93.16633	375
+city of faribault	1	Faribault	3649	44.29496	-93.26883	437
+city of farmington	1	Farmington	3649	44.64024	-93.14355	436
+city of fergus falls	1	Fergus Falls	3649	46.28302	-96.07756	412
+city of flowers	1	Palmyra	3634	39.79421	-91.52321	356
+city of flowing wells	1	Elba	3617	31.41461	-86.06772	359
+city of foley	1	Foley	3649	45.66469	-93.9097	343
+city of forest lake	1	Forest Lake	3649	45.27886	-92.98522	429
+city of fosston	1	Fosston	3649	47.57635	-95.75141	318
+city of frazee	1	Frazee	3649	46.72801	-95.70088	314
+city of fridley	1	Fridley	3649	45.08608	-93.26328	444
+city of fulda	1	Fulda	3649	43.87052	-95.60029	310
+city of gaylord	1	Gaylord	3649	44.55302	-94.22053	335
+city of gilbert	1	Gilbert	3649	47.48882	-92.46491	326
+city of glencoe	1	Glencoe	3649	44.76913	-94.15164	374
+city of glenwood	1	Glenwood	3649	45.65024	-95.38976	341
+city of glyndon	1	Glyndon	3649	46.87524	-96.57896	314
+city of gold coast	1	Gold Coast	154	-28.00029	153.43088	581
+city of golden valley	1	Golden Valley	3649	45.00969	-93.34912	433
+city of goodhue	1	Goodhue	3649	44.40052	-92.6238	307
+city of goodview	1	Goodview	3649	44.06246	-91.69571	362
+city of grand marais	1	Grand Marais	3649	47.75045	-90.33427	313
+city of grand meadow	1	Grand Meadow	3649	43.7058	-92.57212	306
+city of granite falls	1	Granite Falls	3649	44.80996	-95.54558	344
+city of greater wollongong	1	Wollongong	155	-34.424	150.89345	545
+city of greenfield	1	Greenfield	3649	45.1033	-93.69135	347
+city of hallock	1	Hallock	3649	48.77443	-96.94645	298
+city of ham lake	1	Ham Lake	3649	45.25024	-93.24995	421
+city of hanover	1	Hanover	3649	45.1558	-93.66635	352
+city of harris	1	Harris	3649	45.58635	-92.97466	305
+city of hastings	1	Hastings	3649	44.7433	-92.85243	435
+city of hawley	1	Hawley	3649	46.88079	-96.31673	334
+city of hayfield	1	Hayfield	3649	43.89052	-92.84769	312
+city of hector	1	Hector	3649	44.74385	-94.71555	304
+city of hermantown	1	Hermantown	3649	46.80689	-92.23825	399
+city of hibbing	1	Hibbing	3649	47.42715	-92.93769	421
+city of high forest	1	Hohenwald	3629	35.54785	-87.55196	357
+city of himamaylan	1	Himamaylan	2547	10.09889	122.87056	507
+city of hinckley	1	Hinckley	3649	46.01134	-92.94437	326
+city of hopkins	1	Hopkins	3649	44.92496	-93.46273	425
+city of howard lake	1	Howard Lake	3649	45.0608	-94.07331	331
+city of hoyt lakes	1	Hoyt Lakes	3649	47.51965	-92.13851	330
+city of hugo	1	Hugo	3649	45.15997	-92.99327	416
+city of hutchinson	1	Hutchinson	3649	44.88774	-94.36971	414
+city of ignacio de agana	1	Hagåtña	1175	13.47567	144.74886	333
+city of iligan	1	Iligan City	2554	8.25	124.4	549
+city of independence	1	Independence	3649	45.02524	-93.70746	357
+city of international falls	1	International Falls	3649	48.60105	-93.41098	379
+city of inver grove heights	1	Inver Grove Heights	3649	44.84802	-93.04272	454
+city of isabela	0	City of Isabela	2558	6.70407	121.97117	483
+city of isanti	1	Isanti	3649	45.49024	-93.24773	374
+city of ivanhoe	1	Ivanhoe	3649	44.4633	-96.24726	275
+city of jackson	1	Jackson	3649	43.62079	-94.9886	351
+city of janesville	1	Janesville	3649	44.11608	-93.708	335
+city of jefferson	1	Jefferson City	3634	38.5767	-92.17352	463
+city of johns creek	1	Johns Creek	3632	34.02893	-84.19858	492
+city of jordan	1	Jordan	3649	44.66691	-93.6269	378
+city of kansas	1	Kansas City	3634	39.09973	-94.57857	568
+city of kasson	1	Kasson	3649	44.02996	-92.75074	379
+city of keewatin	1	Keewatin	3649	47.39966	-93.07242	302
+city of kenyon	1	Kenyon	3649	44.27219	-92.98548	326
+city of king	1	King City	3656	36.21274	-121.12603	414
+city of la carlota	1	La Carlota	2547	10.4242	122.9212	483
+city of la crescent	1	La Crescent	3649	43.82802	-91.30403	368
+city of lagrange	1	LaGrange	3632	33.03929	-85.03133	447
+city of lake crystal	1	Lake Crystal	3649	44.1058	-94.21885	340
+city of lake elmo	1	Lake Elmo	3649	44.9958	-92.87938	393
+city of lake shore	1	Lake Shore	3649	46.48552	-94.36056	301
+city of lake st croix beach	1	Lake Saint Croix Beach	3649	44.9208	-92.76687	303
+city of lakefield	1	Lakefield	3649	43.67746	-95.17166	322
+city of lakeland	1	Lakeland	3649	44.95636	-92.76576	327
+city of lakeville	1	Lakeville	3649	44.64969	-93.24272	478
+city of las pinas	1	Las Piñas	2562	14.45056	120.98278	579
+city of lauderdale	1	Lauderdale	3649	44.99858	-93.20578	340
+city of le center	1	Le Center	3649	44.38941	-93.73023	339
+city of le sueur	1	Le Sueur	3649	44.46135	-93.91524	360
+city of lester prairie	1	Lester Prairie	3649	44.88385	-94.04164	323
+city of lewiston	1	Lewiston	3649	43.98441	-91.86932	320
+city of lexington	1	Lexington	3649	45.14247	-93.16328	331
+city of ligao	0	City of Ligao	2559	13.21684	123.51418	100
+city of lindstrom	1	Lindstrom	3649	45.38941	-92.84799	364
+city of lino lakes	1	Lino Lakes	3649	45.16024	-93.08883	432
+city of litchfield	1	Litchfield	3649	45.12718	-94.52805	382
+city of little canada	1	Little Canada	3649	45.02691	-93.08772	401
+city of little falls	1	Little Falls	3649	45.97635	-94.3625	394
+city of london	0	City of London	1038	51.51279	-0.09184	391
+city of long lake	1	Long Lake	3649	44.98663	-93.57162	326
+city of long prairie	1	Long Prairie	3649	45.97469	-94.86558	353
+city of lonsdale	1	Lonsdale	3649	44.48024	-93.42856	359
+city of lord anantha	1	Thiruvananthapuram	1379	8.4855	76.94924	590
+city of luverne	1	Luverne	3649	43.65414	-96.21281	367
+city of maasin	1	Maasin	2546	10.13272	124.84082	426
+city of madelia	1	Madelia	3649	44.05079	-94.4183	335
+city of madison	1	Madison	3649	45.00968	-96.19588	317
+city of madison lake	1	Madison Lake	3649	44.20441	-93.81551	304
+city of mahnomen	1	Mahnomen	3649	47.31524	-95.96865	309
+city of mahtomedi	1	Mahtomedi	3649	45.06969	-92.9516	391
+city of manila	1	Manila	2562	14.6042	120.9822	650
+city of mankato	1	Mankato	3649	44.15906	-94.00915	461
+city of mantorville	1	Mantorville	3649	44.06913	-92.75575	308
+city of maple grove	1	Maple Grove	3649	45.07246	-93.45579	484
+city of maple lake	1	Maple Lake	3649	45.22913	-94.00192	332
+city of maple plain	1	Maple Plain	3649	45.00719	-93.65579	325
+city of mapleton	1	Mapleton	3649	43.92885	-93.95606	324
+city of maplewood	1	Maplewood	3649	44.95302	-92.99522	461
+city of marshall	1	Marshall	3649	44.4469	-95.78835	414
+city of mayer	1	Mayer	3649	44.88496	-93.88775	328
+city of medford	1	Medford	3649	44.17413	-93.24632	310
+city of medina	1	Medina	3649	45.03524	-93.58246	378
+city of melrose	1	Melrose	3649	45.67469	-94.80752	356
+city of menahga	1	Menahga	3649	46.75385	-95.09808	313
+city of mendota heights	1	Mendota Heights	3649	44.88358	-93.13827	405
+city of milaca	1	Milaca	3649	45.7558	-93.65441	346
+city of milford balance	0	City of Milford (balance)	3641	41.22374	-73.06164	471
+city of milton	1	Milton	3632	34.13216	-84.30067	457
+city of minneapolis	1	Minneapolis	3649	44.97997	-93.26384	561
+city of minneota	1	Minneota	3649	44.55885	-95.98559	314
+city of minnetonka	1	Minnetonka	3649	44.9133	-93.50329	471
+city of minnetrista	1	Minnetrista	3649	44.9383	-93.71774	386
+city of montevideo	1	Montevideo	3649	44.94803	-95.71701	372
+city of montgomery	1	Montgomery	3649	44.43885	-93.58134	347
+city of monticello	1	Monticello	3649	45.30552	-93.79414	412
+city of montrose	1	Montrose	3649	45.06496	-93.91108	349
+city of moorhead	1	Moorhead	3649	46.87386	-96.76951	462
+city of moose lake	1	Moose Lake	3649	46.45411	-92.76187	344
+city of mora	1	Mora	3649	45.8769	-93.29384	354
+city of mound	1	Mound	3649	44.93663	-93.66607	397
+city of mounds view	1	Mounds View	3649	45.10497	-93.20856	411
+city of mountain iron	1	Mountain Iron	3649	47.53243	-92.62351	346
+city of mountain lake	1	Mountain Lake	3649	43.93885	-94.92971	333
+city of muntinlupa	1	Muntinlupa	2557	14.39028	121.0475	574
+city of naga	1	Naga	2550	10.20898	123.758	514
+city of nassau	1	Nassau	392	25.05823	-77.34306	566
+city of new brighton	1	New Brighton	3649	45.06552	-93.20189	435
+city of new hope	1	New Hope	3649	45.03802	-93.38662	432
+city of new london	1	New London	3649	45.30108	-94.94418	313
+city of new prague	1	New Prague	3649	44.5433	-93.57607	388
+city of new richland	1	New Richland	3649	43.89385	-93.49383	308
+city of new ulm	1	New Ulm	3649	44.31246	-94.46053	413
+city of new york	1	New York City	3645	40.71427	-74.00597	694
+city of new york mills	1	New York Mills	3649	46.51802	-95.37615	309
+city of new york of the pacific	1	Pittsburg	3656	38.02798	-121.88468	484
+city of newport	1	Newport	3649	44.86636	-93.00049	354
+city of nicollet	1	Nicollet	3649	44.27608	-94.18746	306
+city of nisswa	1	Nisswa	3649	46.52052	-94.28861	331
+city of north branch	1	North Branch	3649	45.51135	-92.98022	401
+city of north mankato	1	North Mankato	3649	44.1733	-94.03385	413
+city of north oaks	1	North Oaks	3649	45.10274	-93.07911	370
+city of north redwood	1	Redwood Falls	3649	44.5394	-95.11694	371
+city of north saint paul	1	North Saint Paul	3649	45.01247	-92.99188	406
+city of northfield	1	Northfield	3649	44.4583	-93.1616	431
+city of norwood	1	Norwood Young America	3649	44.77357	-93.92163	357
+city of norwood young america	1	Norwood Young America	3649	44.77357	-93.92163	357
+city of oak park heights	1	Oak Park Heights	3649	45.03136	-92.79298	368
+city of oakdale	1	Oakdale	3649	44.96302	-92.96494	445
+city of olivia	1	Olivia	3649	44.77635	-94.98972	337
+city of opportunity	1	Albany	3632	31.57851	-84.15574	487
+city of orono	1	Orono	3649	44.97135	-93.6044	390
+city of oronoco	1	Oronoco	3649	44.16608	-92.53491	316
+city of osakis	1	Osakis	3649	45.86691	-95.15225	324
+city of osseo	1	Osseo	3649	45.11941	-93.40245	344
+city of owatonna	1	Owatonna	3649	44.08385	-93.22604	441
+city of park rapids	1	Park Rapids	3649	46.92218	-95.05863	360
+city of parramatta	1	Parramatta	155	-33.8178	151.00348	448
+city of paynesville	1	Paynesville	3649	45.38052	-94.71195	339
+city of pelican rapids	1	Pelican Rapids	3649	46.57079	-96.08311	339
+city of pequot lakes	1	Pequot Lakes	3649	46.60302	-94.30944	335
+city of perham	1	Perham	3649	46.5944	-95.57254	352
+city of pewaukee	1	Pewaukee	3647	43.08057	-88.2612	391
+city of pierz	1	Pierz	3649	45.98163	-94.10471	314
+city of pine island	1	Pine Island	3649	44.20135	-92.6463	352
+city of pipestone	1	Pipestone	3649	44.00053	-96.31753	362
+city of plainview	1	Plainview	3649	44.16497	-92.17156	351
+city of plymouth	1	Plymouth	3649	45.01052	-93.45551	488
+city of port of spain	1	Port of Spain	3538	10.66668	-61.51889	499
+city of port phillip	0	City of Port Phillip	156	-37.83382	144.93834	475
+city of preston	1	Preston	3661	42.09631	-111.87662	372
+	1	Preston	3649	43.67024	-92.08322	312
+city of princeton	1	Princeton	3649	45.56997	-93.58163	367
+city of prior lake	1	Prior Lake	3649	44.7133	-93.42273	440
+city of proctor	1	Proctor	3649	46.74716	-92.22547	349
+city of ramsey	1	Ramsey	3649	45.2611	-93.45	441
+city of red lake falls	1	Red Lake Falls	3649	47.88219	-96.27421	315
+city of red wing	1	Red Wing	3649	44.56247	-92.5338	422
+city of redwood falls	1	Redwood Falls	3649	44.5394	-95.11694	371
+city of renville	1	Renville	3649	44.78913	-95.21167	309
+city of rice	1	Rice	3649	45.75191	-94.22027	314
+city of richfield	1	Richfield	3649	44.8833	-93.283	456
+city of richmond	1	Richmond	3649	45.45413	-94.51833	316
+city of robbinsdale	1	Robbinsdale	3649	45.03219	-93.33856	416
+city of rochester	1	Rochester	3649	44.02163	-92.4699	505
+city of rock creek	1	Rock Creek	3649	45.75746	-92.96243	321
+city of rockaway	1	Rockaway Beach	3665	45.61344	-123.94291	313
+city of rockford	1	Rockford	3649	45.0883	-93.73441	364
+city of rockville	1	Rockville	3649	45.47191	-94.34083	340
+city of rogers	1	Rogers	3649	45.18885	-93.55301	410
+city of roseau	1	Roseau	3649	48.84609	-95.76277	344
+city of rosemount	1	Rosemount	3649	44.73941	-93.12577	437
+city of roseville	1	Roseville	3649	45.00608	-93.15661	455
+city of royalton	1	Royalton	3649	45.82997	-94.29361	309
+city of rushford	1	Rushford	3649	43.8083	-91.75293	324
+city of rutland	1	Rutland	3654	43.61062	-72.97261	420
+city of saint anthony	1	Saint Anthony	3649	45.02052	-93.218	392
+city of saint bonifacius	1	Saint Bonifacius	3649	44.90552	-93.74746	336
+city of saint charles	1	Saint Charles	3634	38.78394	-90.48123	482
+	1	Saint Charles	3649	43.96941	-92.06433	357
+city of saint cloud	1	Saint Cloud	3649	45.5608	-94.16249	482
+city of saint francis	1	Saint Francis	3649	45.38691	-93.3594	386
+city of saint ignacio de agana	1	Hagåtña	1175	13.47567	144.74886	333
+city of saint james	1	Saint James	3649	43.98246	-94.62692	366
+city of saint joseph	1	Saint Joseph	3649	45.56496	-94.31833	382
+city of saint louis	1	St. Louis	3634	38.62727	-90.19789	545
+city of saint louis park	1	Saint Louis Park	3649	44.9483	-93.34801	466
+city of saint michael	1	Saint Michael	3649	45.20996	-93.66496	422
+city of saint paul	1	Saint Paul	3649	44.94441	-93.09327	548
+city of saint paul park	1	Saint Paul Park	3649	44.84219	-92.99132	372
+city of saint peter	1	Saint Peter	3649	44.32358	-93.95801	405
+city of saint peters	1	Saint Peters	3634	38.80033	-90.62651	472
+city of sammamish	0	City of Sammamish	3663	47.60444	-122.03768	466
+city of san marino	1	San Marino	3188	43.93667	12.44639	395
+city of sandstone	1	Sandstone	3649	46.13106	-92.86742	344
+city of sartell	1	Sartell	3649	45.62163	-94.20694	423
+city of sauk centre	1	Sauk Centre	3649	45.73747	-94.95252	364
+city of sauk rapids	1	Sauk Rapids	3649	45.59191	-94.1661	413
+city of savage	1	Savage	3649	44.77913	-93.33634	448
+city of shafer	1	Shafer	3649	45.38691	-92.74771	302
+city of shakopee	1	Shakopee	3649	44.79802	-93.5269	460
+city of shasta lake	1	Shasta Lake	3656	40.68043	-122.37084	401
+city of sherburn	1	Sherburn	3649	43.65218	-94.72692	304
+city of shoreview	1	Shoreview	3649	45.07913	-93.14717	442
+city of shorewood	1	Shorewood	3649	44.9008	-93.58912	388
+city of silver bay	1	Silver Bay	3649	47.29436	-91.25739	326
+city of slayton	1	Slayton	3649	43.98774	-95.75585	331
+city of sleepy eye	1	Sleepy Eye	3649	44.29718	-94.72415	354
+city of south saint paul	1	South Saint Paul	3649	44.89274	-93.03494	430
+city of spicer	1	Spicer	3649	45.23302	-94.94001	308
+city of spices	1	Kozhikode	1379	11.24802	75.7804	574
+city of spring grove	1	Spring Grove	3649	43.56108	-91.63598	311
+city of spring lake park	1	Spring Lake Park	3649	45.10774	-93.238	381
+city of spring park	1	Spring Park	3649	44.93524	-93.63218	323
+city of spring valley	1	Spring Valley	3649	43.68691	-92.38906	338
+city of springfield	1	Springfield	3649	44.23885	-94.97582	332
+city of stacy	1	Stacy	3649	45.39802	-92.98744	317
+city of staples	1	Staples	3649	46.35552	-94.79224	346
+city of starbuck	1	Starbuck	3649	45.6144	-95.53115	311
+city of stewartville	1	Stewartville	3649	43.85552	-92.48851	378
+city of stillwater	1	Stillwater	3649	45.05636	-92.80604	428
+city of summerset	1	Summerset	3646	44.18998	-103.34384	335
+city of tagbilaran	1	Tagbilaran City	2550	9.65556	123.85219	494
+city of taguig	1	Taguig	2562	14.5243	121.0792	612
+city of tayabas	1	Tayabas	2557	14.0259	121.5929	506
+city of taylors falls	1	Taylors Falls	3649	45.40191	-92.65243	301
+city of the dalles	1	The Dalles	3665	45.59456	-121.17868	419
+city of the hodag	1	Rhinelander	3647	45.63662	-89.41208	388
+city of the holy cross	1	Santa Cruz	3656	36.97412	-122.0308	481
+city of the lakes	1	Laconia	3652	43.52785	-71.47035	421
+city of thief river falls	1	Thief River Falls	3649	48.11914	-96.18115	394
+city of tonka bay	1	Tonka Bay	3649	44.90857	-93.59301	319
+city of tracy	1	Tracy	3649	44.23329	-95.61918	333
+city of truman	1	Truman	3649	43.82773	-94.43719	303
+city of two harbors	1	Two Harbors	3649	47.02271	-91.67073	355
+city of tyler	1	Tyler	3649	44.2783	-96.13475	305
+city of vadnais heights	1	Vadnais Heights	3649	45.05747	-93.07383	412
+city of victoria	1	Central	1215	22.28299	114.15846	404
+	1	Victoria	3649	44.85857	-93.66163	394
+city of virginia	1	Virginia	3649	47.52326	-92.53657	393
+city of wabasha	1	Wabasha	3649	44.38386	-92.03294	339
+city of waconia	1	Waconia	3649	44.8508	-93.78691	408
+city of wadena	1	Wadena	3649	46.44246	-95.13614	362
+city of waite park	1	Waite Park	3649	45.55719	-94.22416	388
+city of walker	1	Walker	3649	47.10135	-94.58722	297
+city of wanamingo	1	Wanamingo	3649	44.30441	-92.79047	304
+city of warren	1	Warren	3649	48.19664	-96.77284	320
+city of warroad	1	Warroad	3649	48.90527	-95.3144	326
+city of waseca	1	Waseca	3649	44.07774	-93.50744	397
+city of watertown	1	Watertown	3649	44.96357	-93.84719	363
+city of waterville	1	Waterville	3649	44.21885	-93.568	327
+city of waverly	1	Waverly	3649	45.06663	-93.96636	315
+city of wayzata	1	Wayzata	3649	44.97413	-93.50662	366
+city of wells	1	Wells	3649	43.74607	-93.72884	335
+city of west saint paul	1	West Saint Paul	3649	44.91608	-93.10161	429
+city of westminster	0	City of Westminster	1038	51.4975	-0.1357	539
+city of wheaton	1	Wheaton	3649	45.80441	-96.49923	314
+city of white bear lake	1	White Bear Lake	3649	45.08469	-93.00994	440
+city of willmar	1	Willmar	3649	45.12191	-95.04334	429
+city of windom	1	Windom	3649	43.86635	-95.11694	366
+city of winnebago	1	Winnebago	3649	43.76773	-94.16579	314
+city of winona	1	Winona	3649	44.04996	-91.63932	443
+city of winsted	1	Winsted	3649	44.96385	-94.04747	336
+city of winthrop	1	Winthrop	3649	44.54302	-94.36637	314
+city of witches	1	Guayama	2627	17.98413	-66.11378	433
+city of woodbury	1	Woodbury	3649	44.92386	-92.95938	483
+city of worcester	1	Worcester	1038	52.18935	-2.22001	501
+city of worthington	1	Worthington	3649	43.61996	-95.5964	412
+city of wyoming	1	Wyoming	3649	45.33636	-92.99716	389
+city of young america	1	Norwood Young America	3649	44.77357	-93.92163	357
+city of zimmerman	1	Zimmerman	3649	45.4433	-93.58996	373
+city of zumbrota	1	Zumbrota	3649	44.29413	-92.66908	353
+city one	0	City One	1206	22.38679	114.20275	419
+city one shatin	1	City One	1206	22.38679	114.20275	419
+city park	0	City Park	473	52.13825	-106.65447	339
+	2	Garden City Park	3645	40.74093	-73.66263	389
+city phase i	2	Electronic City Phase I	1370	12.85492	77.6633	488
+city philadelphia	2	Southwest Center City Philadelphia	3639	39.94281	-75.18086	375
+city presidents	1	Quincy	3642	42.25288	-71.00227	497
+city south	2	Garden City South	3645	40.71232	-73.66096	361
+	2	Holiday City South	3637	39.95324	-74.23778	357
+city view	0	City View	3628	34.86151	-82.43151	313
+city west	1	Tanglin	2950	1.31667	103.81667	404
+	2	Sun City West	3655	33.66198	-112.34127	439
+cityangov	1	Dzithankov	86	40.50848	43.82092	309
+ciu ciong	1	Jiuquan	613	39.74318	98.51736	563
+ciu kau	1	Zhoukou	619	33.61473	114.64986	570
+ciu san	1	Shantou	634	23.35489	116.67876	658
+ciuandzou	1	Quanzhou	626	24.91389	118.58583	617
+ciuani	0	Ciuani	2744	44.23333	25.65	352
+ciuaua	1	Chihuahua	2290	28.63528	-106.08889	597
+ciuc	2	Miercurea-Ciuc	2748	46.35	25.8	454
+	2	Păuleni-Ciuc	2748	46.4	25.83333	324
+ciucani	0	Ciucani	2748	46.25701	25.94744	305
+ciucea	0	Ciucea	2762	46.95	22.81667	364
+ciuchici	0	Ciuchici	2735	44.94139	21.61	309
+ciuchiciu	1	Ciuchici	2735	44.94139	21.61	309
+ciuciang	1	Jiujiang	635	29.70475	116.00206	607
+ciucsangeorgiu	0	Ciucsângeorgiu	2748	46.31667	25.95	368
+ciucsingeorgiu	1	Ciucsângeorgiu	2748	46.31667	25.95	368
+ciucurova	0	Ciucurova	2750	44.93333	28.48333	337
+ciuda de dublin	1	Dublin	1329	53.33306	-6.24889	631
+ciuda de llion	1	León	959	42.60003	-5.57032	510
+ciuda de mendoza	1	Mendoza	132	-32.88946	-68.84582	506
+ciuda de neuquen	1	Neuquén	123	-38.95078	-68.0592	536
+ciuda de san marino	1	San Marino	3188	43.93667	12.44639	395
+ciuda del cabu	1	Cape Town	3842	-33.92584	18.42322	668
+ciuda lineal	1	Ciudad Lineal	963	40.44505	-3.65132	536
+ciuda real	1	Ciudad Real	951	38.98626	-3.92907	487
+ciudad	2	La Ciudad	2292	23.7328	-105.69121	342
+ciudad acuna	0	Ciudad Acuña	2285	29.32322	-100.95217	533
+ciudad aleman	1	Ciudad Miguel Alemán	2267	26.39823	-99.02857	430
+ciudad altamirano	0	Ciudad Altamirano	2270	18.35662	-100.66966	440
+ciudad anahuac	1	Anáhuac	2276	27.24123	-100.13337	422
+ciudad antigua	0	Ciudad Antigua	2391	13.6406	-86.30815	325
+ciudad apaxtla de castrejon	0	Ciudad Apaxtla de Castrejón	2270	18.13012	-99.93161	385
+ciudad apodaca	0	Ciudad Apodaca	2276	25.78143	-100.18911	567
+ciudad arce	0	Ciudad Arce	3249	13.84028	-89.44722	400
+ciudad arizpe	1	Arizpe	2287	30.33698	-110.16632	324
+ciudad autonoma de buenos aires	1	Buenos Aires	118	-34.61315	-58.37723	676
+ciudad autonoma de melilla	1	Melilla	954	35.29369	-2.93833	493
+ciudad ayala	0	Ciudad Ayala	2277	18.76694	-98.98222	383
+ciudad barrios	0	Ciudad Barrios	3259	13.76667	-88.26667	393
+ciudad benito juarez	0	Ciudad Benito Juárez	2276	25.6466	-100.09142	549
+ciudad bernardino de sahagun	1	Fray Bernardino de Sahagún	2273	19.77268	-98.58227	446
+ciudad bolivar	0	Ciudad Bolívar	3723	8.12366	-63.54694	562
+	0	Ciudad Bolívar	644	5.85389	-76.02528	437
+ciudad bolivia	0	Ciudad Bolivia	3712	8.35304	-70.57121	472
+ciudad bravos	1	Chilpancingo	2270	17.55228	-99.50124	527
+ciudad camargo	0	Ciudad Camargo	2267	26.31481	-98.83313	390
+	1	Santa Rosalía de Camargo	2290	27.67891	-105.17158	460
+ciudad camilo cienfuegos	0	Ciudad Camilo Cienfuegos	684	23.16076	-82.32798	495
+ciudad canas	1	Cañas	675	10.43105	-85.09825	431
+ciudad cancun	1	Cancún	2279	21.17429	-86.84656	595
+ciudad cardel	1	José Cardel	2271	19.3681	-96.36951	428
+ciudad carmel	1	Daliyat al Karmel	1335	32.69383	35.04686	440
+ciudad cerralvo	0	Ciudad Cerralvo	2276	26.08596	-99.6165	386
+ciudad chetumal	1	Chetumal	2279	18.51957	-88.30397	523
+ciudad choluteca	0	Ciudad Choluteca	1234	13.30569	-87.17882	488
+ciudad coahuila	0	Ciudad Coahuila	2293	32.19351	-114.99959	388
+ciudad coahuila kilometro cincuenta y siete	0	Ciudad Coahuila (Kilómetro Cincuenta y Siete)	2293	32.19556	-115.0025	375
+ciudad cochabamba	1	Cochabamba	351	-17.38195	-66.15995	592
+ciudad colquechaca	1	Colquechaca	353	-18.70031	-66.00397	323
+ciudad constitucion	0	Ciudad Constitución	2297	25.0321	-111.66256	461
+ciudad cortes	1	Puerto Cortés	676	8.96171	-83.52463	359
+ciudad cotagaita	1	Santiago de Cotagaita	353	-20.81724	-65.66087	328
+ciudad cotagayta	1	Santiago de Cotagaita	353	-20.81724	-65.66087	328
+ciudad cuauhtemoc	0	Ciudad Cuauhtémoc	2271	22.18439	-97.83472	399
+	0	Ciudad Cuauhtémoc	2274	15.66598	-92.00451	337
+	1	Cuauhtémoc	2290	28.4063	-106.86667	523
+	1	San Pedro Piedra Gorda	2289	22.45001	-102.34558	392
+ciudad dario	0	Ciudad Darío	2400	12.73143	-86.12402	412
+ciudad de aguascalientes	1	Aguascalientes	2298	21.88262	-102.2843	586
+ciudad de ajalpan	1	Ajalpan	2272	18.37908	-97.25867	445
+ciudad de aksu	1	Aqsu	611	41.18418	80.27921	573
+ciudad de allende	0	Ciudad de Allende	2276	25.28123	-100.01928	442
+ciudad de apizaco	1	Apizaco	2282	19.41333	-98.14358	469
+ciudad de armeria	0	Ciudad de Armería	2296	18.93695	-103.96482	420
+ciudad de atlixco	0	Ciudad de Atlixco	2272	18.90372	-98.43922	100
+ciudad de aysen	1	Puerto Aysén	597	-45.40303	-72.69184	423
+ciudad de battambang	1	Battambang	1632	13.10271	103.19822	508
+ciudad de belice	1	Belize City	465	17.49952	-88.19756	481
+ciudad de benin	1	Benin City	2371	6.33815	5.62575	625
+ciudad de capri	1	Capri	1461	40.55073	14.24263	383
+ciudad de cebu	1	Cebu City	2550	10.31672	123.89071	598
+ciudad de chanaral	1	Chañaral	590	-26.34298	-70.61648	100
+ciudad de chiautla de tapia	0	Ciudad de Chiautla de Tapia	2272	18.3	-98.60389	401
+ciudad de chignahuapan	1	Chignahuapan	2272	19.83866	-98.03171	429
+ciudad de cockburn	1	City of Cockburn	151	-32.10261	115.84422	100
+ciudad de colon	1	Colón	2485	9.36025	-79.90019	489
+ciudad de colquechaca	1	Colquechaca	353	-18.70031	-66.00397	323
+ciudad de concepcion	1	Concepción	584	-36.82699	-73.04977	535
+ciudad de coquimbo	1	Coquimbo	589	-29.95332	-71.33947	521
+ciudad de cordoba	1	Córdoba	128	-31.40648	-64.18853	632
+ciudad de corral	1	Corral	591	-39.8873	-73.43101	371
+ciudad de corrientes	1	Corrientes	115	-27.46784	-58.8344	554
+ciudad de cotagaita	1	Santiago de Cotagaita	353	-20.81724	-65.66087	328
+ciudad de cuetzalan	0	Ciudad de Cuetzalan	2272	20.01861	-97.52111	378
+	1	Cuetzalan	2272	20.01766	-97.52277	376
+ciudad de dapitan	1	Dapitan	2551	8.6561	123.4227	494
+ciudad de david	1	David	2483	8.42729	-82.43085	492
+ciudad de dolores hidalgo	1	Dolores Hidalgo	2286	21.15611	-100.9325	483
+ciudad de durango	1	Victoria de Durango	2292	24.02032	-104.65756	571
+ciudad de ejutla de crespo	2	Heroica Ciudad de Ejutla de Crespo	2275	16.56516	-96.73185	399
+ciudad de formosa	1	Formosa	120	-26.18489	-58.17313	535
+ciudad de general roca	1	General Roca	131	-39.03333	-67.58333	486
+ciudad de gomez	1	Cañada de Gómez	119	-32.82033	-61.39513	456
+ciudad de guatemala	1	Guatemala City	1143	14.64072	-90.51327	630
+ciudad de heredia	1	Heredia	680	9.99872	-84.11587	434
+ciudad de huajuapam de leon	1	Ciudad de Huajuapan de León	2275	17.80787	-97.77956	472
+ciudad de huajuapan de leon	0	Ciudad de Huajuapan de León	2275	17.80787	-97.77956	472
+ciudad de huitzuco	0	Ciudad de Huitzuco	2270	18.30589	-99.33388	424
+ciudad de jilin	1	Jilin	639	43.84652	126.5608	628
+ciudad de jocotitlan	0	Ciudad de Jocotitlán	2269	19.71141	-99.78624	388
+ciudad de jotan	1	Gujangbagh	611	37.10927	79.93433	561
+ciudad de juchitan de zaragoza	2	Heroica Ciudad de Juchitán de Zaragoza	2275	16.43375	-95.02181	495
+ciudad de juigalpa	1	Juigalpa	2393	12.10591	-85.36549	470
+ciudad de kuwait	1	Kuwait City	1689	29.367	47.97429	508
+ciudad de la colonia del sacramento	1	Colonia del Sacramento	3674	-34.46262	-57.83976	451
+ciudad de la florida	1	Florida	3673	-34.10032	-56.21477	456
+ciudad de la paz	0	Ciudad de la Paz	1121	1.5925	10.82361	360
+ciudad de la rioja	1	La Rioja	129	-29.41328	-66.85637	525
+ciudad de la s lomas	1	San Germán	2665	18.08163	-67.0449	408
+ciudad de la santisima trinidad y puerto de santa maria del	1	Buenos Aires	118	-34.61315	-58.37723	676
+ciudad de langley	1	Langley	467	49.10107	-122.65883	512
+ciudad de las casas	1	San Cristóbal de las Casas	2274	16.73006	-92.63825	533
+ciudad de las heras	0	Ciudad de Las Heras	132	-32.85094	-68.83602	498
+ciudad de lazaro cardenas	1	Villa Lázaro Cárdenas	2272	20.46193	-97.70024	409
+ciudad de le paz	1	Ciudad de la Paz	1121	1.5925	10.82361	360
+ciudad de lebu	1	Lebu	584	-37.60825	-73.65356	435
+ciudad de leon	1	León de los Aldama	2286	21.12183	-101.68253	620
+ciudad de libres	1	Libres	2272	19.46574	-97.68737	419
+ciudad de limon	1	Limón	679	9.99074	-83.03596	480
+ciudad de los angelos	1	Los Angeles	3656	34.05223	-118.24368	658
+ciudad de los anjeles	1	Los Ángeles	584	-37.46973	-72.35366	510
+ciudad de luba	1	Luba	1120	3.45683	8.55465	394
+ciudad de luxemburgo	1	Luxembourg	1818	49.60982	6.13268	518
+ciudad de machachi	1	Machachi	878	-0.51273	-78.57066	441
+ciudad de malabo	1	Malabo	1114	3.75578	8.78166	519
+ciudad de mejico	1	Mexico City	2280	19.42847	-99.12766	739
+ciudad de melilla	1	Melilla	954	35.29369	-2.93833	493
+ciudad de melo	1	Melo	3675	-32.3682	-54.16409	475
+ciudad de mendoza	1	Mendoza	132	-32.88946	-68.84582	506
+ciudad de mercedes	1	Mercedes	3680	-33.2524	-58.03047	464
+ciudad de merida	1	Mérida	2278	20.967	-89.62318	608
+ciudad de mexico	1	Mexico City	2280	19.42847	-99.12766	739
+ciudad de minas	1	Minas	3681	-34.37589	-55.23771	459
+ciudad de mizqu	1	Mizque	351	-17.94101	-65.34016	448
+ciudad de mizque	1	Mizque	351	-17.94101	-65.34016	448
+ciudad de montevideo	1	Montevideo	3682	-34.90328	-56.18816	640
+ciudad de mutis	1	Bahía Solano	647	6.22622	-77.40439	397
+ciudad de nagua	1	Nagua	804	19.3832	-69.8474	453
+ciudad de nanacamilpa	0	Ciudad de Nanacamilpa	2282	19.49339	-98.53665	409
+ciudad de neuquen	1	Neuquén	123	-38.95078	-68.0592	536
+ciudad de nueva san salvador	1	Santa Tecla	3249	13.67741	-89.28335	510
+ciudad de nutrias	0	Ciudad De Nutrias	3712	8.09535	-69.30798	100
+ciudad de ocotal	1	Ocotal	2391	13.63222	-86.47399	453
+ciudad de pailin	1	Pailin	1634	12.84895	102.60928	425
+ciudad de panama	1	Panama City	2488	8.9936	-79.51973	591
+ciudad de paysandu	1	Paysandú	3684	-32.3171	-58.08072	491
+ciudad de penco	1	Penco	584	-36.74075	-72.99528	466
+ciudad de porvenir	1	Porvenir	596	-53.296	-70.36629	383
+ciudad de puerto montt	1	Puerto Montt	594	-41.4693	-72.94237	539
+ciudad de puerto rico	1	San Juan	2636	18.46633	-66.10572	592
+ciudad de quillacollo	1	Quillacollo	351	-17.39228	-66.27838	524
+ciudad de rafael lara grajales	1	Grajales	2272	19.22796	-97.80307	400
+ciudad de rapotin	1	Rapotín	732	50.01094	17.03121	352
+ciudad de resistencia	1	Resistencia	121	-27.46363	-58.98665	546
+ciudad de rio bueno	1	Río Bueno	591	-40.33494	-72.95564	450
+ciudad de rio cuarto	1	Río Cuarto	128	-33.13044	-64.35272	520
+ciudad de rocha	1	Rocha	3672	-34.47995	-54.33064	443
+ciudad de salta	1	Salta	134	-24.80645	-65.41999	572
+ciudad de san ignacio de agana	1	Hagåtña	1175	13.47567	144.74886	333
+ciudad de san jose	1	San José de Mayo	3683	-34.33898	-56.71339	456
+ciudad de san juan	1	San Juan	122	-31.53726	-68.52568	504
+ciudad de san luis	1	San Luis	133	-33.2914	-66.32467	523
+ciudad de san marino	1	San Marino	3188	43.93667	12.44639	395
+ciudad de santa cruz de la sierra	1	Santa Cruz de la Sierra	347	-17.78629	-63.18117	626
+ciudad de santa fe	1	Santa Fe	119	-31.64881	-60.70868	559
+ciudad de santa rosa	1	Santa Rosa	127	-36.61617	-64.28991	501
+ciudad de santiago del estero	1	Santiago del Estero	130	-27.80047	-64.26285	540
+ciudad de siem riep	1	Siem Reap	1615	13.36179	103.86056	514
+ciudad de sihanoukville	1	Sihanoukville	1637	10.60932	103.52958	486
+ciudad de sonsonate	1	Sonsonate	3257	13.71726	-89.72304	477
+ciudad de teustepe	1	Teustepe	2399	12.4203	-85.79798	363
+ciudad de tlatlauquitepec	0	Ciudad de Tlatlauquitepec	2272	19.85278	-97.49528	396
+ciudad de tlaxiaco	2	Heroica Ciudad de Tlaxiaco	2275	17.26868	-97.68032	424
+ciudad de udong	1	Ŏdŏngk	1616	11.82252	104.74359	390
+ciudad de valdivia	1	Valdivia	591	-39.81422	-73.24589	513
+ciudad de vallegrande	1	Vallegrande	347	-18.48887	-64.10827	393
+ciudad de valles	1	Ciudad Valles	2268	21.99631	-99.01093	510
+ciudad de valparaiso	1	Valparaíso	586	-33.036	-71.62963	545
+ciudad de villa de alvarez	0	Ciudad de Villa de Álvarez	2296	19.26722	-103.73778	507
+ciudad de villa montes	1	Villamontes	350	-21.26235	-63.46903	460
+ciudad de villaldama	0	Ciudad de Villaldama	2276	26.50136	-100.42708	347
+ciudad de wuyishan	1	Wuyishan	626	27.75995	118.03066	514
+ciudad de yilan	1	Yilan	3551	24.757	121.753	497
+ciudad del cabo	1	Cape Town	3842	-33.92584	18.42322	668
+ciudad del carmen	0	Ciudad del Carmen	2284	18.64592	-91.82991	528
+ciudad del cuzco	1	Cusco	2503	-13.53188	-71.96701	563
+ciudad del este	0	Ciudad del Este	2718	-25.5036	-54.65067	548
+ciudad del libertador general san martin	0	Ciudad del Libertador General San Martín	114	-34.57789	-58.53864	100
+ciudad del maiz	0	Ciudad del Maíz	2268	22.40187	-99.60468	402
+ciudad del ramadon 10	1	Al ‘Āshir min Ramaḑān	924	30.29636	31.74633	539
+ciudad del salto	1	Salto	3686	-31.38811	-57.95983	506
+ciudad del vaticano	1	Vatican City	3701	41.90268	12.45414	322
+ciudad delicias	0	Ciudad Delicias	2290	28.19013	-105.47012	517
+ciudad diaz ordaz	1	Ciudad Gustavo Díaz Ordaz	2267	26.2318	-98.59647	406
+ciudad doctor hernandez alvarez	1	San Felipe	2286	21.47882	-101.21581	445
+ciudad evita	1	Cañada de Gómez	119	-32.82033	-61.39513	456
+ciudad fernandez	0	Ciudad Fernández	2268	21.94045	-100.01153	451
+ciudad fernandina	1	Vigan	2548	17.57472	120.38694	469
+ciudad fray bernardino sahagun	1	Fray Bernardino de Sahagún	2273	19.77268	-98.58227	446
+ciudad frontera	1	Frontera	2285	26.92814	-101.45212	484
+ciudad garcia	1	Jerez de García Salinas	2289	22.6497	-102.98979	463
+ciudad garcia salinas	1	Jerez de García Salinas	2289	22.6497	-102.98979	463
+ciudad general escobedo	0	Ciudad General Escobedo	2276	25.79663	-100.31767	566
+ciudad general teran	0	Ciudad General Terán	2276	25.25902	-99.68276	380
+ciudad gonzales	1	San Felipe	2286	21.47882	-101.21581	445
+ciudad guadalupe	1	Guadalupe	2276	25.67663	-100.25907	583
+ciudad guadalupe victoria	0	Ciudad Guadalupe Victoria	2293	32.28885	-115.1031	423
+	1	Guadalupe Victoria	2292	24.44676	-104.12336	422
+ciudad guadalupe victoria kilometro cuarenta y tres	1	Ciudad Guadalupe Victoria	2293	32.28885	-115.1031	423
+ciudad guanajuato	1	Guanajuato	2286	21.01858	-101.2591	486
+ciudad guatemala	1	Guatemala City	1143	14.64072	-90.51327	630
+ciudad guayana	0	Ciudad Guayana	3723	8.35122	-62.64102	599
+ciudad guerrero	0	Ciudad Guerrero	2290	28.54929	-107.48403	389
+	2	Nueva Ciudad Guerrero	2267	26.56414	-99.22624	364
+ciudad guiana	1	Ciudad Guayana	3723	8.35122	-62.64102	599
+ciudad gustavo diaz ordaz	0	Ciudad Gustavo Díaz Ordaz	2267	26.2318	-98.59647	406
+ciudad guzman	0	Ciudad Guzmán	2288	19.70413	-103.46383	505
+ciudad guzman cereso	0	Ciudad Guzmán [CERESO]	2288	19.65194	-103.5	304
+ciudad hidalgo	0	Ciudad Hidalgo	2294	19.68957	-100.55502	478
+	0	Ciudad Hidalgo	2274	14.67974	-92.15083	416
+ciudad ho chi minh	1	Ho Chi Minh City	3746	10.82302	106.62965	715
+ciudad huitzuco	1	Ciudad de Huitzuco	2270	18.30589	-99.33388	424
+ciudad insurgentes	0	Ciudad Insurgentes	2297	25.26345	-111.77444	394
+ciudad ixtepec	1	Ixtepec	2275	16.56052	-95.10375	440
+ciudad jardin	0	Ciudad Jardín	963	40.4483	-3.673	397
+ciudad juarez	0	Ciudad Juárez	2290	31.72024	-106.46084	618
+	1	Villa Juárez	2292	25.49203	-103.59389	385
+ciudad la paz	1	La Paz	352	-16.5	-68.15	630
+ciudad la union	1	La Unión	591	-40.29313	-73.08167	442
+ciudad las casas	1	San Cristóbal de las Casas	2274	16.73006	-92.63825	533
+ciudad lazaro cardenas	0	Ciudad Lázaro Cárdenas	2294	17.96256	-102.19887	529
+ciudad lerdo	1	Lerdo	2292	25.53611	-103.52485	490
+ciudad lineal	0	Ciudad Lineal	963	40.44505	-3.65132	536
+ciudad lineal distritu	1	Ciudad Lineal	963	40.44505	-3.65132	536
+ciudad lopez mateos	0	Ciudad López Mateos	2269	19.54367	-99.23449	569
+ciudad los andes	1	Los Andes	586	-32.83369	-70.59827	480
+ciudad madera	1	Madera	2290	29.19269	-108.14334	419
+ciudad madero	0	Ciudad Madero	2267	22.2475	-97.83665	529
+ciudad mante	0	Ciudad Mante	2267	22.74277	-98.97172	493
+ciudad manuel doblado	0	Ciudad Manuel Doblado	2286	20.72778	-101.95303	415
+ciudad mazatlan	1	Mazatlán	2291	23.22163	-106.41885	558
+ciudad melchor de mencos	1	Melchor de Mencos	1152	17.06606	-89.15229	406
+ciudad melchor muzquiz	0	Ciudad Melchor Múzquiz	2285	27.87933	-101.51615	454
+ciudad mendoza	0	Ciudad Mendoza	2271	18.80645	-97.1787	455
+ciudad mexico	1	Mexico City	2280	19.42847	-99.12766	739
+ciudad mier	1	Mier	2267	26.43017	-99.15159	368
+ciudad miguel alaman	1	Ciudad Miguel Alemán	2267	26.39823	-99.02857	430
+ciudad miguel aleman	0	Ciudad Miguel Alemán	2267	26.39823	-99.02857	430
+ciudad mitras	2	Parque Industrial Ciudad Mitras	2276	25.78861	-100.44778	426
+ciudad mizque	1	Mizque	351	-17.94101	-65.34016	448
+ciudad morelos	0	Ciudad Morelos	2293	32.34389	-117.01056	331
+ciudad mutis	1	Bahía Solano	647	6.22622	-77.40439	397
+ciudad netzahualcoyotl	1	Ciudad Nezahualcoyotl	2269	19.40061	-99.01483	603
+	1	Nezahualcóyotl	2269	19.38763	-98.99264	100
+ciudad neza	1	Ciudad Nezahualcoyotl	2269	19.40061	-99.01483	603
+ciudad nezahualcoyotl	0	Ciudad Nezahualcoyotl	2269	19.40061	-99.01483	603
+	1	Nezahualcóyotl	2269	19.38763	-98.99264	100
+ciudad nicolas romero	1	Villa Nicolás Romero	2269	19.62585	-99.31574	545
+ciudad nin binan	1	Biñan	2557	14.34267	121.08071	548
+ciudad nin naga	1	Naga	2559	13.61917	123.18139	524
+ciudad nueva	0	Ciudad Nueva	790	18.46707	-69.89339	397
+ciudad nueva guerrero	1	Nueva Ciudad Guerrero	2267	26.56414	-99.22624	364
+ciudad obregon	0	Ciudad Obregón	2287	27.48642	-109.94079	552
+	1	Tecax	2278	20.2052	-89.28522	441
+ciudad ocampo	1	Ocampo	2267	22.84585	-99.33566	371
+ciudad ojeda	0	Ciudad Ojeda	3726	10.20161	-71.3148	538
+ciudad olmeca	2	Fraccionamiento Ciudad Olmeca	2271	18.15056	-94.5525	421
+ciudad oruro	1	Oruro	355	-17.97153	-67.0932	532
+ciudad pemex	1	Pemex	2281	17.88302	-92.47947	377
+ciudad penex	1	Pemex	2281	17.88302	-92.47947	377
+ciudad piar	0	Ciudad Piar	3723	7.45209	-63.31992	472
+ciudad potosi	1	Potosí	353	-19.58361	-65.75306	515
+ciudad presidente stroessner	1	Ciudad del Este	2718	-25.5036	-54.65067	548
+ciudad procer	1	Chiquimula	1157	14.8009	-89.54641	505
+ciudad punata	1	Punata	351	-17.54234	-65.83472	418
+ciudad puruandiro	1	Puruándiro	2294	20.08879	-101.5156	449
+ciudad queretaro	1	Santiago de Querétaro	2283	20.58806	-100.38806	620
+ciudad quesada	0	Ciudad Quesada	949	38.06499	-0.71669	407
+	1	Quesada	674	10.3266	-84.432	444
+ciudad quezon	1	Quezon City	2562	14.6488	121.0509	649
+ciudad quillacollo	1	Quillacollo	351	-17.39228	-66.27838	524
+ciudad real	0	Ciudad Real	951	38.98626	-3.92907	487
+ciudad rio bravo	0	Ciudad Río Bravo	2267	25.98507	-98.08964	498
+ciudad rodrigo	0	Ciudad Rodrigo	959	40.6	-6.53333	415
+	2	Herguijuela de Ciudad Rodrigo	959	40.4586	-6.52075	221
+ciudad sabinas	1	Sabinas	2285	27.85591	-101.11738	474
+ciudad sabinas hidalgo	0	Ciudad Sabinas Hidalgo	2276	26.50193	-100.18121	452
+ciudad sahagun	1	Fray Bernardino de Sahagún	2273	19.77268	-98.58227	446
+ciudad salamanca	1	Salamanca	2286	20.56979	-101.1977	521
+ciudad salvatierra	1	Salvatierra	2286	20.21615	-100.88208	457
+ciudad san vito	1	San Vito	676	8.82079	-82.97092	360
+ciudad sandino	0	Ciudad Sandino	2395	12.15889	-86.34417	470
+ciudad santa catarina	1	Santa Catarina	2276	25.67325	-100.45813	548
+ciudad santa cruz	1	Santa Cruz de la Sierra	347	-17.78629	-63.18117	626
+ciudad santo domingo tehuantepec	1	Santo Domingo Tehuantepec	2275	16.32463	-95.24104	483
+ciudad santos	1	Tancanhuitz	2268	21.5979	-98.96773	347
+ciudad satelite	0	Ciudad Satelite	2505	-16.43085	-71.52921	488
+	0	Ciudad Satélite	2268	22.11083	-100.79583	316
+ciudad satelite del norte	0	Ciudad Satélite del Norte	2276	25.9147	-100.2656	353
+ciudad serdan	0	Ciudad Serdán	2272	18.98856	-97.44643	438
+ciudad sucre	1	Sucre	349	-19.03332	-65.26274	565
+ciudad taltal	1	Taltal	592	-25.40713	-70.48554	405
+ciudad tarija	1	Tarija	350	-21.53549	-64.72956	520
+ciudad tecun uman	0	Ciudad Tecún Umán	1147	14.67737	-92.14039	406
+ciudad temuco	1	Temuco	587	-38.73628	-72.59738	538
+ciudad ti bacolod	1	Bacolod City	2547	10.66667	122.95	566
+ciudad ti baguio	1	Baguio	2560	16.41639	120.59306	544
+ciudad ti batac	1	Batac City	2548	18.0554	120.56489	475
+ciudad ti cabanatuan	1	Cabanatuan City	2549	15.48586	120.96648	554
+ciudad ti cavite	1	Cavite City	2557	14.48369	120.89878	506
+ciudad ti concepcion	1	Concepción	584	-36.82699	-73.04977	535
+ciudad ti davao	1	Davao	2556	7.07306	125.61278	627
+ciudad ti lipa	1	Lipa City	2557	13.9411	121.1631	533
+ciudad ti olongapo	1	Olongapo	2549	14.82917	120.28278	534
+ciudad ti ormoc	1	Ormoc	2546	11.00639	124.6075	538
+ciudad ti surigao	1	Surigao	2561	9.789	125.495	494
+ciudad ti tacloban	1	Tacloban	2546	11.24333	125.00472	541
+ciudad ti talisay	1	Talisay	2550	10.24472	123.84944	512	10.24° N 123.85° E
+ciudad ti toledo	1	Toledo	2550	10.3773	123.6386	532
+ciudad ti zamboanga	1	Zamboanga	2551	6.91028	122.07389	601
+ciudad trinidad	1	Trinidad	354	-14.83223	-64.90335	493
+ciudad trujillo	1	Santo Domingo	790	18.47186	-69.89232	664
+ciudad tula	0	Ciudad Tula	2267	22.99679	-99.71187	400
+ciudad universitaria	0	Ciudad Universitaria	963	40.45595	-3.73839	391
+ciudad valle de santiago	1	Valle de Santiago	2286	20.39148	-101.19103	483
+ciudad valles	0	Ciudad Valles	2268	21.99631	-99.01093	510
+ciudad victoria	0	Ciudad Victoria	2267	23.74061	-99.14364	552
+ciudad vieja	0	Ciudad Vieja	1149	14.52396	-90.76308	452
+	1	Staré Mesto	3181	48.15039	17.09002	436
+	1	Staré Město	737	50.087	14.42024	380
+ciudad villa de merlo	1	Merlo	133	-32.34288	-65.01396	405
+ciudad yagul	2	Fraccionamiento Ciudad Yagul	2275	16.9775	-96.46194	338
+ciudada ocampo	1	Ocampo	2267	22.84585	-99.33566	371
+ciudadela	1	Ciutadella	953	40.00112	3.84144	446
+ciudadela blanca	1	Alba Iulia	2741	46.06667	23.58333	481
+ciudadsantiago	1	Santiago	588	-33.45694	-70.64827	698
+ciudanovita	0	Ciudanoviţa	2735	45.14472	21.79778	288
+ciudat do cabo	1	Cape Town	3842	-33.92584	18.42322	668
+ciudat guayana	1	Ciudad Guayana	3723	8.35122	-62.64102	599
+ciudat ojeda	1	Ciudad Ojeda	3726	10.20161	-71.3148	538
+ciudeiu	1	Chudei	3609	48.05095	25.62212	372
+ciuffenna	2	Loro Ciuffenna	1470	43.58827	11.62885	348
+ciufud	1	Izvoarele	2741	46.17011	23.90377	332
+ciughes	0	Ciugheș	2749	46.5222	26.1197	331
+ciugud	0	Ciugud	2741	46.05	23.61667	342
+ciulakivka	1	Chulakivka	3610	46.35857	32.35093	347
+ciuleni	1	Vynohradivka	3591	46.08029	29.12035	321	46.08° N 29.12° E
+ciulnita	0	Ciulniţa	2768	44.53333	27.35	340
+	0	Ciulnița	2761	44.78769	25.15388	302
+ciulnita eustatiade	1	Ciulnița	2761	44.78769	25.15388	302
+ciumani	0	Ciumani	2748	46.68333	25.51667	365
+ciumbrud	0	Ciumbrud	2741	46.3081	23.76222	318
+ciumeghiu	0	Ciumeghiu	2765	46.73333	21.58333	365
+ciumeghiul	1	Ciumeghiu	2765	46.73333	21.58333	365
+ciumesti	0	Ciumești	2773	47.66382	22.34069	314
+	1	Argeșelu	2761	44.9274	24.87115	318
+ciumidinisi	1	Fiumedinisi	1458	38.02596	15.38099	308
+ciumifriddu	1	Fiumefreddo Sicilia	1458	37.79146	15.20919	398
+ciumulesti	1	Vadu Moldovei	2734	47.38333	26.36667	387
+ciunga	1	Uioara de Jos	2741	46.37087	23.83863	313
+ciunghes	1	Ciugheș	2749	46.5222	26.1197	331
+ciuperceni	0	Ciuperceni	2744	43.76667	24.95	327	Comuna Ciuperceni
+	0	Ciuperceni	2766	44.93333	23.01667	324
+	0	Ciuperceni	2744	44.3175	25.37869	321	Comuna Cosmeşti
+	1	Ciupercenii Noi	2753	43.90972	22.94833	378
+	1	Ciupercenii Vechi	2753	43.94512	22.89469	341
+ciupercenii noi	0	Ciupercenii Noi	2753	43.90972	22.94833	378
+ciupercenii noui	1	Ciupercenii Noi	2753	43.90972	22.94833	378
+ciupercenii vechi	0	Ciupercenii Vechi	2753	43.94512	22.89469	341
+ciura	1	Chur	544	46.84986	9.53287	455
+ciurea	0	Ciurea	2739	47.05	27.56667	401
+ciurichas	1	Zürich	543	47.36667	8.55	562
+ciuriddia	1	Floridia	1458	37.08343	15.15332	434
+ciurila	0	Ciurila	2762	46.65	23.55	318
+ciuruleasa	0	Ciuruleasa	2741	46.25	23.03333	313
+cius	1	Gemlik	3483	40.43094	29.15969	485
+ciusanego	1	Chiusanico	1465	43.97303	7.99185	236
+ciusavegia	1	Chiusavecchia	1465	43.96726	7.98443	257
+ciuslea	0	Ciușlea	2759	45.78761	27.30644	306
+ciusovoi	1	Chusovoy	2783	58.28915	57.81261	470
+ciutadella	0	Ciutadella	953	40.00112	3.84144	446
+ciutadilla	0	Ciutadilla	964	41.56113	1.13935	242
+ciutat dargos	1	Árgos	1123	37.63333	22.73333	435
+ciutat dautun	1	Autun	1025	46.95104	4.29869	426
+ciutat de dongola	1	Dongola	2911	19.18163	30.47689	475
+ciutat de goiania	1	Goiânia	381	-16.67861	-49.25389	619
+ciutat de guatemala	1	Guatemala City	1143	14.64072	-90.51327	630
+ciutat de luxemburg	1	Luxembourg	1818	49.60982	6.13268	518
+ciutat de mallorca	1	Palma	953	39.56939	2.65024	564
+ciutat de mexic	1	Mexico City	2280	19.42847	-99.12766	739
+ciutat de murcia	1	Murcia	950	37.98704	-1.13004	567
+ciutat de panama	1	Panama City	2488	8.9936	-79.51973	591
+ciutat de quebec	1	Québec	470	46.81228	-71.21454	573
+ciutat de rio de janeiro	1	Rio de Janeiro	377	-22.90642	-43.18223	683
+ciutat de san marino	1	San Marino	3188	43.93667	12.44639	395
+ciutat del cap	1	Cape Town	3842	-33.92584	18.42322	668
+ciutat dudong	1	Ŏdŏngk	1616	11.82252	104.74359	390
+ciutat meridiana	0	Ciutat Meridiana	964	41.46119	2.17494	372
+ciutat vella	0	Ciutat Vella	964	41.38022	2.17319	471
+ciutat vella de barcelona	1	Ciutat Vella	964	41.38022	2.17319	471
+ciutelec	0	Ciutelec	2765	47.262	22.3869	301
+civ	1	Kyiv	3611	50.45466	30.5238	677
+civankan	1	Gökçebağ	3490	37.90343	41.87737	341
+civasium	1	Chiasso	556	45.83203	9.03119	391
+civass	1	Chivasso	1467	45.19093	7.88981	436
+civate	0	Civate	1466	45.82808	9.34294	360
+civava	1	Chihuahua	2290	28.63528	-106.08889	597
+civens	0	Civens	1020	45.77964	4.2517	307
+civesio	0	Civesio	1466	45.39556	9.2668	366
+civessa	1	Civezza	1465	43.87982	7.95165	256
+civezza	0	Civezza	1465	43.87982	7.95165	256
+civezzano	0	Civezzano	1468	46.09133	11.18468	327
+civiasco	0	Civiasco	1467	45.80786	8.29386	238
+cividale	1	Cividale del Friuli	1464	46.09019	13.42861	397
+cividale del friuli	0	Cividale del Friuli	1464	46.09019	13.42861	397
+cividale dfriu	1	Cividale del Friuli	1464	46.09019	13.42861	397
+cividat	1	Cividale del Friuli	1464	46.09019	13.42861	397
+cividate	1	Cividate Camuno	1466	45.94087	10.2661	343
+cividate al piano	0	Cividate al Piano	1466	45.55465	9.83024	370
+cividate camuno	0	Cividate Camuno	1466	45.94087	10.2661	343
+civil	2	Manaca Civil	2483	8.32548	-82.81807	309
+civil station	1	Surendranagar	1378	22.72706	71.64856	525
+civile	2	Genio Civile	1469	41.54807	12.69161	363
+civilizacao tiahuanaco	1	Tiahuanaco	352	-16.55228	-68.67953	348
+civilkoy	1	Chivilcoy	114	-34.8969	-60.01909	482
+civilsk	1	Tsivil’sk	2830	55.86974	47.47874	412
+civinikan	1	Gökçebağ	3490	37.90343	41.87737	341
+civiral	1	El Siviral	2287	27.10076	-109.50341	301
+civit	1	Doğanlı	3510	40.80091	31.23661	332
+civita	0	Civita	1456	39.82804	16.31337	296
+civita castellana	0	Civita Castellana	1469	42.29304	12.40885	407
+civita dantino	0	Civita d'Antino	1471	41.88629	13.47215	237
+civitacampomarano	0	Civitacampomarano	1473	41.78032	14.68919	266
+civitaluparella	0	Civitaluparella	1471	41.9449	14.30135	249
+civitanova	1	Civitanova Alta	1472	43.31619	13.67978	342
+civitanova alta	0	Civitanova Alta	1472	43.31619	13.67978	342
+civitanova del sannio	0	Civitanova del Sannio	1473	41.66829	14.40285	282
+civitanova marche	0	Civitanova Marche	1472	43.30491	13.72068	463
+	1	Civitanova Alta	1472	43.31619	13.67978	342
+civitanova marche alta	1	Civitanova Alta	1472	43.31619	13.67978	342
+civitaquana	0	Civitaquana	1471	42.32578	13.90012	266
+civitas camunorum	1	Cividate Camuno	1466	45.94087	10.2661	343
+civitas capitis	1	Cape Town	3842	-33.92584	18.42322	668
+civitas gdinensis	1	Gdynia	2581	54.51889	18.53188	541
+civitas in medio monte	1	Baia Sprie	2771	47.66189	23.69215	422
+civitas lacus salsi	1	Salt Lake City	3658	40.76078	-111.89105	533
+civitas londinium	1	City of London	1038	51.51279	-0.09184	391
+civitas sancti leonis	1	San Leo	1463	43.89637	12.3446	233
+civitas sancti marini	1	San Marino	3188	43.93667	12.44639	395
+civitas sobariae	1	Citerna	1475	43.49882	12.11376	249
+civitas vetus	1	Stari Grad	1236	43.18387	16.59784	329
+civitate	2	San Paolo di Civitate	1460	41.73893	15.2608	377
+civitavecchia	0	Civitavecchia	1469	42.09325	11.79674	468
+civitela in val de chiana	1	Civitella in Val di Chiana	1470	43.41731	11.7229	229
+civitella	1	Civitella di Romagna	1463	44.00785	11.94398	319
+	1	Civitella Marittima	1470	42.99408	11.28116	273
+	1	Civitella in Val di Chiana	1470	43.41731	11.7229	229
+civitella alfedena	0	Civitella Alfedena	1471	41.76533	13.94271	249
+civitella casanova	0	Civitella Casanova	1471	42.36391	13.88514	267
+civitella dagliano	0	Civitella d'Agliano	1469	42.60296	12.18624	277
+civitella del tronto	0	Civitella del Tronto	1471	42.77298	13.67626	285
+civitella della chiana	1	Civitella in Val di Chiana	1470	43.41731	11.7229	229
+civitella di romagna	0	Civitella di Romagna	1463	44.00785	11.94398	319
+civitella in val di chiana	0	Civitella in Val di Chiana	1470	43.41731	11.7229	229
+civitella marittima	0	Civitella Marittima	1470	42.99408	11.28116	273
+civitella messer raimondo	0	Civitella Messer Raimondo	1471	42.08893	14.21701	243
+civitella n val di chiana	1	Civitella in Val di Chiana	1470	43.41731	11.7229	229
+civitella paganico	1	Civitella Marittima	1470	42.99408	11.28116	273
+	1	Paganico Sabino	1469	42.18963	12.99689	228
+civitella pellare	2	Moio della Civitella-Pellare	1461	40.2471	15.26886	321
+civitella roveto	0	Civitella Roveto	1471	41.91329	13.42396	343
+civitella sa val di chiana	1	Civitella in Val di Chiana	1470	43.41731	11.7229	229
+civitella san paolo	0	Civitella San Paolo	1469	42.19935	12.57455	309
+civitella val di chiana	1	Civitella in Val di Chiana	1470	43.41731	11.7229	229
+civitella vicecomitatus vallis ambrae	1	Civitella in Val di Chiana	1470	43.41731	11.7229	229
+civitianum	1	Civezzano	1468	46.09133	11.18468	327
+civiልkweyi	1	Chivilcoy	114	-34.8969	-60.01909	482
+civljane	0	Civljane	1254	43.95	16.4	176
+civray	0	Civray	1015	46.14801	0.29513	349
+	1	Civray-de-Touraine	1019	47.33253	1.04952	320
+civray de touraine	0	Civray-de-Touraine	1019	47.33253	1.04952	320
+civray sur cher	1	Civray-de-Touraine	1019	47.33253	1.04952	320
+civrieux	0	Civrieux	1020	45.92086	4.88249	313
+civril	0	Çivril	3469	38.30139	29.73861	415
+ciwaru	0	Ciwaru	1297	-7.0777	108.6278	100
+	0	Ciwaru	1322	-6.93272	106.24502	100
+ciwbao	1	Cubatão	373	-23.895	-46.42528	506
+ciwni	1	Jounieh	1747	33.98083	35.61778	498
+cix	1	Chiclayo	2501	-6.77008	-79.85495	578
+cixi	0	Cixi	629	30.1764	121.2457	616
+cixi city	1	Cixi	629	30.1764	121.2457	616
+cixi shi	1	Cixi	629	30.1764	121.2457	616
+ciy	1	Comiso	1458	36.94893	14.60731	442
+ciyaniግ mayi	1	Chiang Mai	3322	18.79038	98.98468	510
+ciyaniግ rayi	1	Chiang Rai	3326	19.90858	99.8325	490
+ciyayi	1	Çey	3449	37.2621	44.04086	411
+ciyun	0	Ciyun	624	29.07541	106.2056	427
+ciyun zhen	1	Ciyun	624	29.07541	106.2056	427
+ciyunshan	1	Tsz Wan Shan	1205	22.35247	114.20016	457
+ciz	1	Coari	368	-4.085	-63.14139	493
+cizan	1	Jizan	2865	16.88917	42.55111	502
+cizar	1	Ziesar	753	52.26616	12.28997	346
+cizer	0	Cizer	2745	47.06667	22.88333	339
+cizevo valscius	1	Czyżew	2577	52.79768	22.31237	343
+cizhu	0	Cizhu	624	29.9854	106.73982	436	29.99° N 106.74° E
+	0	Cizhu	624	30.66028	108.50506	372	30.66° N 108.51° E
+cizhu zhen	1	Cizhu	624	29.9854	106.73982	436	29.99° N 106.74° E
+cizkovice	0	Čížkovice	738	50.48418	14.02839	312
+cizre	0	Cizre	3482	37.33024	42.18484	513
+cizur mayor	1	Zizur Mayor	958	42.78795	-1.69065	413
+cizzago	0	Cizzago	1466	45.47128	9.95006	100
+cizzago comezzano	0	Cizzago-Comezzano	1466	45.4688	9.95816	354
+cizzak	1	Jizzax	3689	40.13351	67.82956	525
+cizzax	1	Jizzax	3689	40.13351	67.82956	525
+ciልፓnisinigo	1	Chilpancingo	2270	17.55228	-99.50124	527
+ciምbasi	1	Chimbas	122	-31.49313	-68.53263	487
+ciምtaል	1	Chimtāl	22	36.67818	66.80325	100
+ciፓta	1	Chipata	3854	-13.63333	32.65	551
+cja	1	Cajamarca	2496	-7.16378	-78.50027	530
+cjalanjtunj	1	Zhalantun	636	48.00945	122.73651	512
+cjalshehj	1	Telsiai	1811	55.98139	22.24722	433
+cjamin dal tiliment	1	Camino al Tagliamento	1464	45.92767	12.94489	287
+cjampfuarmit	1	Campoformido	1464	46.01952	13.1575	338
+cjamplunc	1	Campolongo al Torre	1464	45.86389	13.39667	286
+cjamplunc de tor	1	Campolongo al Torre	1464	45.86389	13.39667	286
+cjanczjan	1	Qianjiang	624	29.53284	108.77478	516
+cjanive	1	Caneva	1464	45.97078	12.45261	379
+cjaotou	1	Qiaotou	612	36.935	101.67361	506
+cjarehspal	1	Terespol	2571	52.0755	23.61614	378
+cjarleva	1	Tyarlevo	2778	59.70777	30.44543	319
+cjarlins	1	Carlino	1464	45.80321	13.18874	313
+cjasarse	1	Casarsa della Delizia	1464	45.95091	12.8425	392
+cjassa	1	Piazza Armerina	1458	37.38417	14.36921	425
+	1	Cassacco	1464	46.17345	13.19236	345
+cjasteons di stradalte	1	Castions di Strada	1464	45.91247	13.18167	356
+cjauret	1	Kobarid	3111	46.24761	13.57907	305
+cjaurlis	1	Caorle	1462	45.59656	12.8758	388
+cjavac	1	Cavazzo Carnico	1464	46.36793	13.04075	285
+cjavas	1	Cavasso Nuovo	1464	46.19441	12.77193	312
+cjb	1	Coimbatore	1363	11.00555	76.96612	633
+cjc	1	Calama	592	-22.45667	-68.92371	522
+cjencjou	1	Zhengzhou	619	34.75778	113.64861	682
+cjindao	1	Qingdao	622	36.06488	120.38042	686
+cjinhuandao	1	Qinhuangdao	627	39.94104	119.58936	588
+cjj	1	Cheongju-si	1673	36.63722	127.48972	593
+cjk	1	Zhangjiagang	615	31.865	120.53889	616
+cjl	1	Chitral	2565	35.8518	71.78636	476
+cjm	1	Chumphon	3331	10.4957	99.17971	475
+cjn	1	El Cajon	3656	32.79477	-116.96253	502
+	1	Cijulang	1297	-7.7273	108.4733	100
+cjoblic	1	Zöblitz	745	50.65912	13.22981	323
+cjons	1	Chions	1464	45.84546	12.71232	323
+cjonsberg	1	Tønsberg	2431	59.26754	10.40762	474
+cjorbig	1	Zörbig	752	51.62894	12.1174	361
+cjs	1	Ciudad Juárez	2290	31.72024	-106.46084	618
+cjt	1	Comitán	2274	16.24004	-92.13668	522
+cju	1	Jeju City	1679	33.50972	126.52194	569
+cjuanchzhou	1	Quanzhou	626	24.91389	118.58583	617
+cjubingen	1	Tübingen	748	48.52266	9.05222	497
+cjujchzhou	1	Quzhou	629	28.95944	118.86861	596
+cjujczin	1	Qujing	610	25.48333	103.78333	615
+cjujfu	1	Qufu	622	35.59667	116.99111	493
+cjulpikh	1	Zülpich	751	50.69447	6.65414	431
+cjum	1	Tzum	2410	53.15899	5.56277	305
+cjumen	1	Tyumen	2843	57.15222	65.52722	589
+cjummarjum	1	Tzummarum	2410	53.23733	5.54612	315
+cjunkhaj	1	Qionghai	618	19.2425	110.46417	572
+cjurikh	1	Zürich	543	47.36667	8.55	562
+cjurikh khot	1	Zürich	543	47.36667	8.55	562
+cjurikhtal	1	Zolotoye Pole	3586	45.12774	34.99148	341
+cjurupinsk	1	Oleshky	3610	46.62553	32.72426	439
+cjurykh	1	Zürich	543	47.36667	8.55	562
+cjussov	1	Züssow	750	53.97709	13.54855	311
+cjz	1	Cajazeiras	359	-6.89028	-38.55528	480
+cka	1	Cherokee	3638	36.75447	-98.35674	320
+ckalovo	1	Kurchaloy	2794	43.20487	46.08784	432
+ckb	1	Clarksburg	3640	39.28065	-80.34453	421
+ckc	1	Cherkasy	3594	49.44452	32.05738	543
+cke	1	Lakeport	3656	39.04295	-122.91583	368
+ckg	1	Chongqing	624	29.56026	106.55771	734
+	1	Jiangbei	624	29.7283	106.63506	478
+ckh	1	Chokurdakh	2851	70.61828	147.89693	340

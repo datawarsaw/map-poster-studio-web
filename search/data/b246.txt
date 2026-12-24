@@ -1,0 +1,1303 @@
+#9b12d0181f73
+nieu causeland	1	New Castle	3620	39.65948	-75.56359	373
+nieu haarlem	1	Harlem	3645	40.80788	-73.94542	477
+nieu plymouth	1	New Plymouth	2466	-39.06667	174.08333	495
+nieul	0	Nieul	1015	45.92668	1.17494	314
+	1	Nieul-sur-Mer	1015	46.20378	-1.1678	378
+	1	Nieul-le-Dolent	1021	46.57482	-1.50975	330
+	1	Nieul-lès-Saintes	1015	45.76041	-0.73215	303
+nieul le dolent	0	Nieul-le-Dolent	1021	46.57482	-1.50975	330
+nieul les saintes	0	Nieul-lès-Saintes	1015	45.76041	-0.73215	303
+nieul les xantes	1	Nieul-lès-Saintes	1015	45.76041	-0.73215	303
+nieul sur mer	0	Nieul-sur-Mer	1015	46.20378	-1.1678	378
+nieuport	1	Nieuwpoort	255	51.13008	2.75135	404
+nieuw amsterdam	0	Nieuw Amsterdam	3230	5.88573	-55.08871	369
+	0	Nieuw-Amsterdam	2413	52.71167	6.85556	368
+nieuw appelsga	1	Appelscha	2410	52.95526	6.35053	361
+nieuw beets	1	Nij Beets	2410	53.07041	6.00128	322
+nieuw beierland	1	Nieuw-Beijerland	2408	51.8125	4.34306	355
+nieuw beijerland	0	Nieuw-Beijerland	2408	51.8125	4.34306	355
+nieuw bergen	0	Nieuw-Bergen	2418	51.60333	6.05417	372
+nieuw buinen	0	Nieuw-Buinen	2413	52.9625	6.95	367
+nieuw dordrecht	0	Nieuw-Dordrecht	2413	52.74833	6.96806	314
+nieuw dorp	1	Hurley	3645	41.92454	-74.06125	354
+nieuw en sint joosland	0	Nieuw- en Sint Joosland	2415	51.48333	3.65694	306
+nieuw haarlem	1	Harlem	3645	40.80788	-73.94542	477
+nieuw koudekerke	1	Coudekerque-Branche	1016	51.02288	2.39359	440
+nieuw koukerke	1	Coudekerque-Branche	1016	51.02288	2.39359	440
+nieuw lekkerland	0	Nieuw-Lekkerland	2408	51.88915	4.68653	398
+nieuw leusden	1	Leusden-Zuid	2416	52.1175	5.40556	372
+nieuw loosdrecht	0	Nieuw-Loosdrecht	2409	52.19917	5.13889	378
+nieuw lotbroek	0	Nieuw-Lotbroek	2418	50.91283	5.92798	337
+nieuw naman	1	Nieuw-Namen	2415	51.2925	4.16111	303
+nieuw namen	0	Nieuw-Namen	2415	51.2925	4.16111	303
+nieuw naomen	1	Nieuw-Namen	2415	51.2925	4.16111	303
+nieuw nickerie	0	Nieuw Nickerie	3228	5.92606	-56.97297	411
+nieuw orleans	1	New Orleans	3625	29.95465	-90.07507	556
+nieuw roden	0	Nieuw-Roden	2413	53.13167	6.39722	312
+nieuw singkel	1	Singkil	1290	2.2874	97.7884	467
+nieuw singkil	1	Singkil	1290	2.2874	97.7884	467
+nieuw taipei	1	New Taipei City	3552	25.06199	121.45703	660
+nieuw vennep	0	Nieuw-Vennep	2409	52.26417	4.63056	450
+nieuw vennep getsewoud	0	Nieuw-Vennep - Getsewoud	2409	52.26696	4.61165	392
+nieuw vosmeer	1	Nieuw-Vossemeer	2412	51.59	4.21806	330
+nieuw vossemeer	0	Nieuw-Vossemeer	2412	51.59	4.21806	330
+nieuw wehl	0	Nieuw-Wehl	2411	51.9675	6.17361	312
+nieuw west	2	Amsterdam Nieuw-West	2409	52.3565	4.80636	488
+nieuwdorp	0	Nieuwdorp	2418	50.96216	5.77297	309
+nieuwe niedorp	0	Nieuwe Niedorp	2409	52.74	4.89861	352
+nieuwe pekela	0	Nieuwe Pekela	2414	53.07917	6.96528	359
+nieuwe stad	1	Nové Město	737	50.07829	14.42089	443
+nieuwe zijde	2	Burgwallen-Nieuwe Zijde	2409	52.37522	4.89072	334
+nieuwedijk	1	Nieuwendijk	2412	51.775	4.92083	356
+nieuwegein	0	Nieuwegein	2416	52.02917	5.08056	479
+nieuwegein zuid	1	Vreeswijk	2416	52.01088	5.09285	324
+nieuwegen	1	Nieuwegein	2416	52.02917	5.08056	479
+nieuwehorne	0	Nieuwehorne	2410	52.95113	6.06342	317
+nieuwendijk	0	Nieuwendijk	2412	51.775	4.92083	356
+nieuwenhoorn	0	Nieuwenhoorn	2408	51.85417	4.14306	306
+nieuwenrode	0	Nieuwenrode	255	50.97961	4.35282	326
+nieuwer amstel	1	Amstelveen	2409	52.30083	4.86389	490
+	1	New Castle	3620	39.65948	-75.56359	373
+nieuwerbrug	1	Nieuwerbrug aan den Rijn	2408	52.07833	4.81389	326
+nieuwerbrug aan den rijn	0	Nieuwerbrug aan den Rijn	2408	52.07833	4.81389	326
+nieuwerkerk	0	Nieuwerkerk	2415	51.65083	4.00139	336
+	1	Nieuwerkerk aan den IJssel	2408	51.96833	4.60972	400
+nieuwerkerk a d ijssel	1	Nieuwerkerk aan den IJssel	2408	51.96833	4.60972	400
+nieuwerkerk a d yssel	1	Nieuwerkerk aan den IJssel	2408	51.96833	4.60972	400
+nieuwerkerk aan de ijssel	1	Nieuwerkerk aan den IJssel	2408	51.96833	4.60972	400
+nieuwerkerk aan de yssel	1	Nieuwerkerk aan den IJssel	2408	51.96833	4.60972	400
+nieuwerkerk aan den ijssel	0	Nieuwerkerk aan den IJssel	2408	51.96833	4.60972	400
+nieuwerkerk aan den yssel	1	Nieuwerkerk aan den IJssel	2408	51.96833	4.60972	400
+nieuwerkerken	0	Nieuwerkerken	255	50.8638	5.19467	381	Provincie Limburg
+	0	Nieuwerkerken	255	50.92386	4.00433	379	Provincie Oost-Vlaanderen
+nieuwerkerken kozen	1	Kozen	255	50.8752	5.24005	322
+nieuwkerke	0	Nieuwkerke	255	50.74709	2.8286	317
+nieuwkerken waas	0	Nieuwkerken-Waas	255	51.19358	4.17776	378
+nieuwkerken waes	1	Nieuwkerken-Waas	255	51.19358	4.17776	378
+nieuwkoop	0	Nieuwkoop	2408	52.15083	4.77639	315
+nieuwkuijk	0	Nieuwkuijk	2412	51.69	5.18194	333
+nieuwkuik	1	Nieuwkuijk	2412	51.69	5.18194	333
+nieuwland	0	Nieuwland	2416	51.90167	5.01389	315
+nieuwmarkt lastage	0	Nieuwmarkt/Lastage	2409	52.37066	4.90393	370
+nieuwmarktbuurt	0	Nieuwmarktbuurt	2409	52.37253	4.90095	290
+nieuwolda	0	Nieuwolda	2414	53.24417	6.975	305
+nieuwoord	0	Nieuwoord	2407	52.46667	6.55	311
+nieuwpoort	0	Nieuwpoort	255	51.13008	2.75135	404
+	0	Nieuwpoort	2408	51.93583	4.86806	315
+nieuwrhode	1	Nieuwrode	255	50.95	4.83333	345
+nieuwrode	0	Nieuwrode	255	50.95	4.83333	345
+nieuwveen	0	Nieuwveen	2408	52.19667	4.75694	313
+nieva	0	Nieva	959	41.08191	-4.42501	256
+	2	Santa María la Real de Nieva	959	41.06998	-4.40709	312
+nieva de cameros	0	Nieva de Cameros	961	42.21835	-2.667	222
+nievas	2	Villa Basilio Nievas	122	-31.55	-68.73333	361
+nieves	0	Nieves	2549	15.32842	120.94892	394
+	0	Nieves	2289	23.99461	-103.02005	375
+	1	Las Nieves	889	-3.34186	-79.11528	100
+	2	Hondón de las Nieves	949	38.30844	-0.8533	340
+	2	Las Nieves	2272	18.18361	-98.04611	311
+	2	Ixpantepec Nieves	2275	17.50617	-98.04285	284
+nieves ixpantepec	1	Ixpantepec Nieves	2275	17.50617	-98.04285	284
+nievole	2	Pieve a Nievole	1470	43.88119	10.7999	394
+nievro	1	Niévroz	1020	45.82576	5.06108	317
+nievroz	0	Niévroz	1020	45.82576	5.06108	317
+niew amstel	1	New Castle	3620	39.65948	-75.56359	373
+niew dorp	1	New Dorp	3645	40.57399	-74.11598	356
+niew port	1	Newport	3653	41.4901	-71.31283	438
+niewinnomyssk	1	Nevinnomyssk	2805	44.6333	41.9444	513
+nieworke	1	Newark	3637	40.73566	-74.17237	545
+niezyn	1	Nizhyn	3607	51.04772	31.88844	483
+nif	1	Kemalpaşa	3454	38.42621	27.41731	448
+	2	Assi Bou Nif	840	35.69222	-0.49944	473
+nifas mewcha	1	Nefas Mewch’a	971	11.73333	38.46667	465
+nifern ehshelbronn	1	Niefern-Öschelbronn	748	48.91667	8.78333	409
+nifern eselbron	1	Niefern-Öschelbronn	748	48.91667	8.78333	409
+nifern eshelbron	1	Niefern-Öschelbronn	748	48.91667	8.78333	409
+nifern eshelbronn	1	Niefern-Öschelbronn	748	48.91667	8.78333	409
+niga naም	1	Ngã Năm	3753	9.56513	105.59897	477
+nigajm	1	Nieheim	751	51.80499	9.11302	384
+nigamina	1	N'Djamena	3299	12.10672	15.0444	643
+nigaውnidere	1	Ngaoundéré	607	7.32765	13.58472	538
+nigbahoa	1	Nigbaoa	570	6.06684	-6.3286	333
+nigbaoa	0	Nigbaoa	570	6.06684	-6.3286	333
+nigbolu	1	Nikopol	297	43.70528	24.89521	356
+nigda	1	Niğde	3475	37.96583	34.67935	496
+nigdah	1	Niğde	3475	37.96583	34.67935	496
+nigde	0	Niğde	3475	37.96583	34.67935	496
+nigdeh	1	Niğde	3475	37.96583	34.67935	496
+nigdi	1	Niğde	3475	37.96583	34.67935	496
+nigel	0	Nigel	3841	-26.43138	28.47713	515
+nigelles	2	Saint-Martin-de-Nigelles	1019	48.61234	1.6092	308
+nigemienigeል	1	Ngchemiangel	2704	7.44613	134.47678	245
+nigerekiልmadeል	1	Ngereklmadel	2693	7.48826	134.48562	100
+nigg	0	Nigg	1039	57.11601	-2.09252	392
+niggen	1	Nõo	902	58.27556	26.5375	317
+niggenroe	1	Neuenrade	751	51.28278	7.7825	410
+nightcliff	0	Nightcliff	153	-12.38299	130.8517	328
+nigica	1	Nidzica	2578	53.36052	20.42749	417
+nigini	1	San Antonio Nixini	2269	19.67472	-99.68472	308
+nigita	1	Niigata	1513	37.92259	139.04125	590
+nigoline bonomelli	0	Nigoline-Bonomelli	1466	45.62908	9.98682	314
+nigor	1	Negūr	1447	25.38882	61.13834	375
+nigra	2	Castelnuovo Nigra	1467	45.43816	7.69461	213
+nigramuro	1	Blackwall	1038	51.50971	-0.0016	399
+nigran	0	Nigrán	962	42.14153	-8.80656	426
+nigre	0	Nigré	569	5.62033	-7.3578	344
+nigril	1	Negril	1485	18.26844	-78.3481	414
+nigrita	0	Nigríta	1132	40.90528	23.49944	370
+nigromante	0	Nigromante	2286	20.96194	-100.78028	306
+	2	El Nigromante	2271	17.76472	-95.75722	342
+	2	El Nigromante	2289	22.15373	-101.71056	334
+nigromate	1	El Nigromante	2271	17.76472	-95.75722	342
+nigtevecht	0	Nigtevecht	2416	52.27417	5.02778	315
+nigua	2	San Gregorio de Nigua	783	18.38336	-70.05241	406
+niguel	2	Laguna Niguel	3656	33.52253	-117.70755	482
+niguelas	0	Nigüelas	947	36.9776	-3.53949	297
+niguella	0	Nigüella	956	41.53621	-1.5245	201
+niguero	1	Niquero	682	20.04592	-77.58042	427
+nigui assoko	0	Nigui Assoko	578	5.26692	-4.59111	338
+nigui nanon	0	Nigui Nanon	578	5.28087	-4.61276	333
+nigui saff	0	Nigui Saff	578	5.2475	-4.61528	350
+niguil	1	El Nihuil	132	-35.02998	-68.67351	313
+nigvar	1	Negūr	1447	25.38882	61.13834	375
+niha tiraniግ	1	Nha Trang	3760	12.24507	109.19432	576
+nihah	1	Tortum	3497	40.28892	41.54096	397
+nihalpur simba	0	Nihālpur Simba	1362	32.62361	74.78194	359
+nihammatsu	0	Nihammatsu	1509	35.37278	139.39167	468
+nihanawate	1	Hannawa Falls	3645	44.61228	-74.97103	302
+nihang	2	Kotla Nihang	1383	30.9532	76.53815	367
+niharra	0	Niharra	959	40.58945	-4.83895	227
+nihavand	1	Nahāvand	1433	34.19088	48.37446	488
+niheliya	2	Dêrelûk Devera Nihêliya	1398	37.05598	43.65188	465
+niherne	0	Niherne	1019	46.82768	1.56384	321
+nihombashi	2	Higashi-nihombashi	1528	35.69322	139.78628	375
+nihombashi bakurocho	1	Nihonbashi-bakurochō	1528	35.69328	139.78172	328
+nihombashi kayabacho	1	Nihonbashi-Kayabachō	1528	35.67923	139.77872	312
+nihombashi ryogoku	1	Higashi-nihombashi	1528	35.69322	139.78628	375
+nihommatsu	0	Nihommatsu	1535	37.58333	140.43333	473
+nihonbashi bakurocho	0	Nihonbashi-bakurochō	1528	35.69328	139.78172	328
+nihonbashi kayabacho	0	Nihonbashi-Kayabachō	1528	35.67923	139.77872	312
+nihonmatsu	1	Nihommatsu	1535	37.58333	140.43333	473
+nihotupu	1	Waiatarua	2454	-36.93333	174.58333	337
+nihrip	1	Sulak	3482	37.29508	42.13425	316	Cizre İlçesi
+nihtaur	0	Nihtaur	1366	29.32416	78.38724	468
+nihuil	1	El Nihuil	132	-35.02998	-68.67351	313
+niida	2	Naka-niida	1553	38.56861	140.85361	434
+niide	1	Niğde	3475	37.96583	34.67935	496
+niidza	1	Niiza	1525	35.82088	139.55791	522
+niigata	0	Niigata	1513	37.92259	139.04125	590
+niihama	0	Niihama	1542	33.96047	133.30522	509
+niihama chhi	1	Niihama	1542	33.96047	133.30522	509
+niiijihi	1	Navajo	3657	35.90001	-109.03398	322	McKinley County
+niiijihi diilid	1	Clovis	3656	36.82523	-119.70292	502
+niijima	1	Shikinejima	1528	34.32713	139.21823	339
+niikappu	0	Niikappu	1551	42.35	142.31667	376
+niikhama	1	Niihama	1542	33.96047	133.30522	509
+niimachi	2	Ono-niimachi	1535	37.28749	140.6328	398
+niimi	0	Niimi	1537	34.98333	133.46667	449
+niipperi	0	Niipperi	989	60.284	24.746	351
+niisa	1	Niiza	1525	35.82088	139.55791	522
+niitsu	1	Niitsu-honchō	1513	37.80024	139.1224	482
+niitsu honcho	0	Niitsu-honchō	1513	37.80024	139.1224	482
+niittari	1	Niittykumpu	989	60.17093	24.76421	365
+niittykumpu	0	Niittykumpu	989	60.17093	24.76421	365
+niitu	1	Niitsu-honchō	1513	37.80024	139.1224	482
+niiza	0	Niiza	1525	35.82088	139.55791	522
+niiza chhi	1	Niiza	1525	35.82088	139.55791	522
+niizu	1	Niitsu-honchō	1513	37.80024	139.1224	482
+nij amsterdam	1	Nieuw-Amsterdam	2413	52.71167	6.85556	368
+nij beets	0	Nij Beets	2410	53.07041	6.00128	322
+nij hajo	1	Hājo	1386	26.2452	91.52525	420
+nij namen	1	Nieuw-Namen	2415	51.2925	4.16111	303
+nij roan	1	Nieuw-Roden	2413	53.13167	6.39722	312
+nija	1	Niya	611	37.06543	82.68041	100
+nijala	1	Nyala	2920	12.04888	24.88069	575
+nijamej	1	Niamey	2349	13.51366	2.1098	642
+nijar	0	Níjar	947	36.96655	-2.20595	442
+nijazovsk	1	Şabat	3417	41.83271	60.12932	429
+nijdeh	1	Niğde	3475	37.96583	34.67935	496
+nijduls	1	Needles	3656	34.84806	-114.61413	370
+nijehoorn	1	Nieuwehorne	2410	52.95113	6.06342	317
+nijehorne	1	Nieuwehorne	2410	52.95113	6.06342	317
+nijemci	0	Nijemci	1237	45.14028	19.03556	313
+nijenheim	0	Nijenheim	2416	52.08689	5.21852	313
+nijhoarne	1	Nieuwehorne	2410	52.95113	6.06342	317
+nijihama	1	Niihama	1542	33.96047	133.30522	509
+nijin	1	Nizhyn	3607	51.04772	31.88844	483
+nijini novugorodo	1	Nizhniy Novgorod	2810	56.32867	44.00205	610
+nijino	1	Nizhyn	3607	51.04772	31.88844	483
+nijkerk	0	Nijkerk	2411	52.22	5.48611	458
+nijkerkerveen	0	Nijkerkerveen	2411	52.195	5.46667	346
+nijland	1	Neyland	1037	51.71014	-4.95155	357
+nijlen	0	Nijlen	255	51.16096	4.67008	432
+nijlen kessel	1	Kessel	255	51.13892	4.62962	388
+nijmegen	0	Nijmegen	2411	51.8425	5.85278	525
+nijmeyen	1	Nijmegen	2411	51.8425	5.85278	525
+nijna duvanka	1	Nyzhnia Duvanka	3597	49.58558	38.17233	337
+nijna krinka	1	Nyzhnya Krynka	3587	48.11376	38.15962	415
+nijnaya maktama	1	Nizhnyaya Maktama	2811	54.86356	52.4281	403
+nijnaya poyma	1	Nizhnyaya Poyma	2838	56.1643	97.2065	398
+nijnburg	1	Nienburg	754	52.64437	9.21658	451
+nijne dneprovsk	1	Nyzhnodniprovsk	3588	48.47546	35.1167	490
+nijnea duvanka	1	Nyzhnia Duvanka	3597	49.58558	38.17233	337
+nijneangarsk	1	Nizhneangarsk	2849	55.79326	109.58029	374
+nijneivkino	1	Nizhneivkino	2789	58.19398	49.52137	335
+nijnekamsk	1	Nizhnekamsk	2811	55.63794	51.81502	537
+nijneoudinsk	1	Nizhneudinsk	2844	54.90725	99.03396	459
+nijneudinsk	1	Nizhneudinsk	2844	54.90725	99.03396	459
+nijnevartovsk	1	Nizhnevartovsk	2841	60.9344	76.5531	539
+nijni novgorod	1	Nizhniy Novgorod	2810	56.32867	44.00205	610
+nijni sirogozi	1	Nyzhni Sirohozy	3610	46.84585	34.37489	367
+nijni sirohozi	1	Nyzhni Sirohozy	3610	46.84585	34.37489	367
+nijniaia toura	1	Nizhnyaya Tura	2825	58.62369	59.8523	435
+nijnie sergui	1	Nizhniye Sergi	2825	56.66134	59.29979	408
+nijnii novgorod	1	Nizhniy Novgorod	2810	56.32867	44.00205	610
+nijnije sergi	1	Nizhniye Sergi	2825	56.66134	59.29979	408
+nijniye serqi	1	Nizhniye Sergi	2825	56.66134	59.29979	408
+nijnjaja tura	1	Nizhnyaya Tura	2825	58.62369	59.8523	435
+nijnsel	0	Nijnsel	2412	51.55083	5.48333	315
+nijnyaya tura	1	Nizhnyaya Tura	2825	58.62369	59.8523	435
+nijoni	0	Nijoní	3392	39.95943	68.92421	402
+nijoምbe	1	Njombe	3576	-9.34917	34.77167	497
+nijrees	0	Nijrees	2407	52.335	6.66389	305
+nijrsel	1	Nijnsel	2412	51.55083	5.48333	315
+nijssa	1	Nyssa	3665	43.87683	-116.99488	350
+nijsted	1	Nysted	767	54.66513	11.73426	310
+nijt	1	Neath	1037	51.66317	-3.80443	466
+nijvel	1	Nivelles	256	50.59833	4.32848	438
+nijverdal	0	Nijverdal	2407	52.36	6.46806	440
+nijyn	1	Nizhyn	3607	51.04772	31.88844	483
+nik	1	Nīkshahr	1447	26.2258	60.2143	423
+	1	Nice	3656	39.12323	-122.84833	344
+nik cieu	1	Rizhao	622	35.41414	119.52908	582
+nik fejrvju	1	Knik-Fairview	3662	61.51262	-149.60012	417
+nik fejrvuju	1	Knik-Fairview	3662	61.51262	-149.60012	417
+nik fervju	1	Knik-Fairview	3662	61.51262	-149.60012	417
+nika	1	Nekā	1419	36.65079	53.29905	479
+nikaa	1	İznik	3483	40.42861	29.72111	435
+nikaea	1	İznik	3483	40.42861	29.72111	435
+nikaho	0	Nikaho	1550	39.27077	139.93949	437
+nikaho chhi	1	Nikaho	1550	39.27077	139.93949	437
+nikaia	0	Níkaia	1130	37.96667	23.65	495
+	0	Níkaia	1126	39.56667	22.46667	352
+	1	Nice	1026	43.70313	7.26608	553
+	1	İznik	3483	40.42861	29.72111	435
+nikaj	1	Nicaj-Shosh	78	42.24444	19.75806	100
+nikakho	1	Nikaho	1550	39.27077	139.93949	437
+nikalaeuka	1	Nikolayevka	2807	53.1309	47.21153	381
+nikapoly	1	Nikopol	297	43.70528	24.89521	356
+nikasija	1	Nicosia	726	35.17284	33.35397	560
+nikastro	1	Nicastro	1456	38.97089	16.31285	430
+nike	2	Nkwo Nike	2374	6.50921	7.51006	100
+nikea	1	Níkaia	1130	37.96667	23.65	495
+nikebing falster	1	Nykøbing Falster	767	54.76906	11.87425	430
+nikeh	0	Nīkêh	26	33.18934	69.27179	100
+nikekh	1	Nīkêh	26	33.18934	69.27179	100
+nikel	0	Nikel	2812	69.41285	30.22198	419
+	0	Nikël	81	41.44417	19.74833	398
+nikelandija	1	Niquelândia	381	-14.47389	-48.45972	454
+nikelino	1	Nichelino	1467	45.00031	7.65305	468
+nikelsdorf	1	Nickelsdorf	146	47.94056	17.06944	326
+nikenikh	1	Nickenich	749	50.41421	7.32728	356
+nikentsiake	1	Massena	3645	44.9281	-74.89186	403
+nikerson	1	Nickerson	3623	38.14723	-98.08367	302
+nikes	1	Fremont	3656	37.54827	-121.98857	537
+nikfer	0	Nikfer	3469	37.40542	29.13727	374
+nikhajm	1	Nieheim	751	51.80499	9.11302	384
+nikhama	1	Niihama	1542	33.96047	133.30522	509
+nikhar	1	Níjar	947	36.96655	-2.20595	442
+nikhom	2	Phanat Nikhom	3384	13.44655	101.18454	434
+	2	Sena Nikhom	3357	13.83655	100.57727	401
+	2	Phatthana Nikhom	3344	14.856	100.98893	100
+	2	Phanna Nikhom	3359	17.35245	103.85032	100
+nikhom kham soi	0	Nikhom Kham Soi	3372	16.37167	104.55147	100
+nikhom nam un	0	Nikhom Nam Un	3359	17.18314	103.71842	100
+nikhom phattana	0	Nikhom Phattana	3374	12.82743	101.2028	100
+niki	0	Niki	1551	43.15	140.76667	359
+nikiboko	1	Dorp Nikiboko	358	12.14444	-68.26121	354
+nikich	1	Nikitsch	146	47.53615	16.66017	286
+nikiforion	1	Ar Raqqah	3266	35.95283	39.00788	573
+nikinci	0	Nikinci	2776	44.85017	19.82321	339
+nikiniki	0	Nikiniki	1296	-9.81361	124.47649	100
+nikinmaeki	0	Nikinmäki	989	60.34071	25.13878	364
+nikinmaki	0	Nikinmäki	989	60.34071	25.13878	364
+nikinmjaki	1	Nikinmäki	989	60.34071	25.13878	364
+nikishhan	1	Nikísiani	1134	40.94739	24.14311	335
+nikishjan	1	Nikísiani	1134	40.94739	24.14311	335
+nikishka	1	Nikiski	3662	60.69028	-151.28889	365
+nikishka number two	1	Nikiski	3662	60.69028	-151.28889	365
+nikisiani	0	Nikísiani	1134	40.94739	24.14311	335
+nikiski	0	Nikiski	3662	60.69028	-151.28889	365
+nikiski wharf	1	Nikiski	3662	60.69028	-151.28889	365
+nikita	0	Nikita	3586	44.51335	34.23517	336
+nikitas	1	Níkiti	1132	40.22204	23.66837	343
+nikiti	0	Níkiti	1132	40.22204	23.66837	343
+nikitin	1	Fioletovo	92	40.72365	44.71664	309
+nikitinka	1	Fioletovo	92	40.72365	44.71664	309
+nikitino	1	Fioletovo	92	40.72365	44.71664	309
+nikitinskij	1	Nikitinskiy	2836	54.5845	86.0115	339
+nikitinskiy	0	Nikitinskiy	2836	54.5845	86.0115	339
+nikito	1	Nikita	3586	44.51335	34.23517	336
+nikitsch	0	Nikitsch	146	47.53615	16.66017	286
+nikkeli	1	Nikel	2812	69.41285	30.22198	419
+nikkelsdorf	1	Nickelsdorf	146	47.94056	17.06944	326
+nikkenikh	1	Nickenich	749	50.41421	7.32728	356
+nikki	0	Nikki	323	9.94009	3.21075	482
+nikkila	1	Nickby	989	60.38333	25.28333	100
+nikko	0	Nikkō	1539	36.75	139.61667	489
+nikko chhi	1	Nikkō	1539	36.75	139.61667	489
+nikla	1	Nikël	81	41.44417	19.74833	398
+niklaas	2	Sint-Niklaas	255	51.16509	4.1437	484
+niklasdorf	0	Niklasdorf	145	47.394	15.152	337
+	1	Mikulovice	732	50.29854	17.32155	339
+niklaskirchen	1	Mikołajki Pomorskie	2581	53.85131	19.16574	315
+niklaus	2	Sankt Niklaus	547	46.17717	7.80349	337
+niklla	1	Nikël	81	41.44417	19.74833	398
+niklle	1	Nikël	81	41.44417	19.74833	398
+niknamdeh	0	Nīknāmdeh	1418	35.8185	51.7317	354
+niko	1	Nikkō	1539	36.75	139.61667	489
+nikogia	1	Nicoya	675	10.15038	-85.45093	419
+nikoja	1	Nicoya	675	10.15038	-85.45093	419
+nikola	1	Chernomorets	284	42.44408	27.63902	334
+nikola lenivec	1	Nikola-Lenivets	2801	54.74943	35.60133	308
+nikola lenivets	0	Nikola-Lenivets	2801	54.74943	35.60133	308
+nikola lennvets	1	Nikola-Lenivets	2801	54.74943	35.60133	308
+nikola pazlovsky	1	Nikolo-Pavlovskoye	2825	57.78306	60.05778	367
+nikola taun	1	Nicola Town	1648	17.37956	-62.75318	332
+nikolaev	1	Mykolayiv	3601	46.97625	31.99296	567
+	1	Mykolayiv	3590	49.5255	23.9779	416
+nikolaevka	1	Mykolaivka	3587	48.86193	37.76835	415
+	1	Nikolayevka	2807	53.1309	47.21153	381
+	1	Nikolayevka	2855	48.55651	134.78359	379
+	1	Nikolayevka	2784	54.1451	45.1444	371
+	1	Mykolaivka	3589	50.94141	34.37373	365	50.94° N 34.37° E
+	1	Mykolayivka	3591	47.53898	30.76007	356	47.54° N 30.76° E
+	1	Nikolayevka	3586	44.96213	33.61061	345
+	1	Mykolayivka	3591	46.37305	29.40531	323	Bolhrad Raion
+	1	Mykolayivka	3591	45.90706	30.22221	318	Bilhorod-Dnistrovskyy Raion
+	1	Mykolaivka	3601	47.75293	32.84704	311
+	1	Nikolayevka	2839	51.92556	79.41583	305
+	1	Mykolaivka	3588	48.36143	34.68506	100
+nikolaevka novorossijskaja	1	Mykolayivka-Novorosiyska	3591	46.13444	29.90417	309
+nikolaevka novorossiysk	1	Mykolayivka-Novorosiyska	3591	46.13444	29.90417	309
+nikolaevo	0	Nikolaevo	295	42.63333	25.8	350
+	1	Lom	280	43.8317	23.23793	427
+nikolaevsk	1	Nikolayevsk-on-Amure	2854	53.14657	140.72287	443
+	1	Nikolayevsk	2802	50.02805	45.46115	421
+nikolaevsk na amur	1	Nikolayevsk-on-Amure	2854	53.14657	140.72287	443
+nikolaevsk na amure	1	Nikolayevsk-on-Amure	2854	53.14657	140.72287	443
+nikolaevsk on amur	1	Nikolayevsk-on-Amure	2854	53.14657	140.72287	443
+nikolaevsk ussuri	1	Ussuriysk	2852	43.80467	131.95734	520
+nikolaevskaja	1	Nikolayevskaya	2786	47.61391	41.5023	356
+nikolaevskaya	1	Nikolayevsk	2802	50.02805	45.46115	421
+nikolaevski	1	Nikolayevsk	2802	50.02805	45.46115	421
+nikolaevskij	1	Nikolayevskiy	2849	51.65526	107.80068	318
+nikolaevskoe	1	Mykolayivske	3601	46.92924	32.1256	301
+nikolaewo	1	Lom	280	43.8317	23.23793	427
+	1	Nikolaevo	295	42.63333	25.8	350
+nikolai	1	Mikołów	2579	50.17103	18.9041	459
+nikolai im sausal	2	Sankt Nikolai im Sausal	145	46.82111	15.45194	251
+nikolai im solktal	2	Sankt Nikolai im Sölktal	145	47.31667	14.05	266
+nikolai ob drassling	2	Sankt Nikolai ob Draßling	145	46.80841	15.66054	287
+nikolaievka	1	Nikolayevka	2807	53.1309	47.21153	381
+nikolaievsk	1	Nikolayevsk-on-Amure	2854	53.14657	140.72287	443
+nikolaievsk sur lamour	1	Nikolayevsk-on-Amure	2854	53.14657	140.72287	443
+nikolaiken	1	Mikołajki	2578	53.80288	21.57011	359
+	1	Mikołajki Pomorskie	2581	53.85131	19.16574	315
+nikolainkaupunki	1	Vaasa	982	63.096	21.61577	484
+nikolaistad	1	Vaasa	982	63.096	21.61577	484
+nikolajevka	1	Nikolayevka	2807	53.1309	47.21153	381
+	1	Nikolayevka	2855	48.55651	134.78359	379
+	1	Nikolayevka	2784	54.1451	45.1444	371
+nikolajevo	1	Nikolaevo	295	42.63333	25.8	350
+nikolajevsk	1	Nikolayevsk	2802	50.02805	45.46115	421
+nikolajevsk aan de amoer	1	Nikolayevsk-on-Amure	2854	53.14657	140.72287	443
+nikolajevsk na amure	1	Nikolayevsk-on-Amure	2854	53.14657	140.72287	443
+nikolajevsk na amuru	1	Nikolayevsk-on-Amure	2854	53.14657	140.72287	443
+nikolajevska	1	Nikolayevsk	2802	50.02805	45.46115	421
+nikolajevskaja	1	Nikolayevskaya	2786	47.61391	41.5023	356
+nikolajevskij	1	Nikolayevskiy	2849	51.65526	107.80068	318
+nikolajewka	1	Nikolayevka	2807	53.1309	47.21153	381
+nikolajewsk nad amurem	1	Nikolayevsk-on-Amure	2854	53.14657	140.72287	443
+nikolajewskaja	1	Nikolayevsk	2802	50.02805	45.46115	421
+nikolaos	2	Ágios Nikólaos	1122	35.19106	25.71524	406
+	2	Áyios Nikólaos	1127	38.42051	23.64772	354
+	2	Ágios Nikólaos	1132	40.24926	23.69616	330
+nikolas blanko san pancho	1	Nicolás Blanco (San Pancho)	2271	19.3525	-96.33833	304
+nikolas bravo	1	Nicolás Bravo	2279	18.4591	-88.92802	360
+	1	Nicolás Bravo	2272	19.01636	-97.82295	347	Acatzingo
+	1	Nicolás Bravo	2281	18.16084	-93.08173	337	Jalpa de Méndez
+	1	Nicolás Bravo	2281	18.29202	-93.13103	333	Paraíso
+	1	Nicolás Bravo	2290	29.35124	-107.93312	327
+	1	Nicolás Bravo	2282	19.42213	-97.96759	323
+	1	Nicolás Bravo	2292	24.39052	-104.74294	310
+	1	Nicolás Bravo	2274	16.51058	-92.99222	308
+	1	Nicolás Bravo	2267	24.00232	-98.26085	307
+	1	Nicolás Bravo	2272	18.61718	-97.30783	304
+	1	Nicolás Bravo	2281	17.71621	-92.61843	300	Macuspana
+nikolas bravo 5ta sekson punta brava	1	Nicolás Bravo 5ta. Sección (Punta Brava)	2281	18.27827	-93.12872	311
+nikolas flores	1	Nicolás Flores	2273	20.76795	-99.15067	257
+nikolas khisl	1	Nichols Hills	3638	35.55089	-97.54893	359
+nikolas ruis	1	Nicolás Ruiz	2274	16.4389	-92.58218	363
+nikolassee	0	Nikolassee	755	52.4227	13.18508	377
+nikolasvil	1	Nicholasville	3624	37.88063	-84.573	447
+nikolasvill	1	Nicholasville	3624	37.88063	-84.573	447
+nikolasze	1	Nikolassee	755	52.4227	13.18508	377
+nikolaus	1	Mikołów	2579	50.17103	18.9041	459
+nikolayev	1	Mykolayiv	3590	49.5255	23.9779	416
+	1	Mykolaivka	3587	48.86193	37.76835	415
+nikolayevka	0	Nikolayevka	2807	53.1309	47.21153	381
+	0	Nikolayevka	2855	48.55651	134.78359	379
+	0	Nikolayevka	2784	54.1451	45.1444	371
+	0	Nikolayevka	3586	44.96213	33.61061	345
+	0	Nikolayevka	2839	51.92556	79.41583	305
+	1	Nikolayevsk	2802	50.02805	45.46115	421
+	1	Mykolaivka	3587	48.86193	37.76835	415
+	1	Krasnogvardeyskoye	2831	45.13235	39.57438	396
+	1	Novobureyskiy	2853	49.79988	129.87805	393
+	1	Mykolaivka	3589	50.94141	34.37373	365	50.94° N 34.37° E
+	1	Novomykolaivka	3610	46.229	32.73427	356
+	1	Mykolayivka	3591	47.53898	30.76007	356	47.54° N 30.76° E
+	1	Mykolaivka	3597	48.59042	39.52212	333
+	1	Mykolaivka	3591	46.30549	30.33226	316
+	1	Mykolaivka	3601	47.75293	32.84704	311
+	1	Aidar-Mykolaivka	3597	48.97457	38.96938	303
+	1	Mykolaivka	3589	51.05614	34.66442	100	51.06° N 34.66° E
+	1	Mykolaivka	3588	48.36143	34.68506	100
+nikolayevka virivskaya	1	Mykolaivka	3589	50.94141	34.37373	365	50.94° N 34.37° E
+nikolayevka virovskaya	1	Mykolaivka	3589	50.94141	34.37373	365	50.94° N 34.37° E
+nikolayevka vtoraya	1	Mykolayivka	3591	47.53898	30.76007	356	47.54° N 30.76° E
+nikolayevsk	0	Nikolayevsk	2802	50.02805	45.46115	421
+	1	Kostanay	1712	53.21435	63.62463	532
+	1	Pugachëv	2823	52.01664	48.79895	462
+	1	Nikolayevsk-on-Amure	2854	53.14657	140.72287	443
+	1	Nikolayevka	2855	48.55651	134.78359	379
+nikolayevsk on amur	1	Nikolayevsk-on-Amure	2854	53.14657	140.72287	443
+nikolayevsk on amure	0	Nikolayevsk-on-Amure	2854	53.14657	140.72287	443
+nikolayevskaya	0	Nikolayevskaya	2786	47.61391	41.5023	356
+	1	Nikolayevsk	2802	50.02805	45.46115	421
+nikolayevski zavod	1	Nikolayevskiy	2849	51.65526	107.80068	318
+nikolayevskiy	0	Nikolayevskiy	2849	51.65526	107.80068	318
+	1	Nikolayevsk	2802	50.02805	45.46115	421
+nikolayevskiy zavod	1	Nikolayevskiy	2849	51.65526	107.80068	318
+nikolayevskoye	1	Krasnogvardeyskoye	2831	45.13235	39.57438	396
+	1	Bautino	1702	44.54479	50.24629	351
+nikole	1	Nicolet	470	46.23085	-72.61292	375
+	2	Sveti Nikole	2041	41.86956	21.95274	412
+nikolet	1	Nicolet	470	46.23085	-72.61292	375
+	1	Nicollet	3649	44.27608	-94.18746	306
+nikolina gora	0	Nikolina Gora	2788	55.73433	37.04364	385
+nikolince	1	Nikolinci	2776	45.05245	21.06695	328
+nikolinci	0	Nikolinci	2776	45.05245	21.06695	328
+nikolincze	1	Nikolinci	2776	45.05245	21.06695	328
+nikolleht	1	Nicollet	3649	44.27608	-94.18746	306
+nikollet	1	Nicollet	3649	44.27608	-94.18746	306
+nikolo	0	Nikolo	567	8.19677	-5.07084	326
+nikolo berezovka	0	Nikolo-Berëzovka	2800	56.12422	54.15573	378
+nikolo berezovskoye	1	Nikolo-Berëzovka	2800	56.12422	54.15573	378
+nikolo lenivec	1	Nikola-Lenivets	2801	54.74943	35.60133	308
+nikolo moshenskoye	1	Moshenskoye	2817	58.51253	34.58061	343
+nikolo pavlovskoe	1	Nikolo-Pavlovskoye	2825	57.78306	60.05778	367
+nikolo pavlovskoje	1	Nikolo-Pavlovskoye	2825	57.78306	60.05778	367
+nikolo pavlovskoye	0	Nikolo-Pavlovskoye	2825	57.78306	60.05778	367
+nikologory	0	Nikologory	2781	56.1413	41.99218	380
+nikolov	1	Mikulov	734	48.80556	16.6378	388
+nikolozi	1	Nicolosi	1458	37.62148	15.02785	385
+nikols gills	1	Nichols Hills	3638	35.55089	-97.54893	359
+nikols khills	1	Nichols Hills	3638	35.55089	-97.54893	359
+nikolsburg	1	Mikulov	734	48.80556	16.6378	388
+nikolsdorf	0	Nikolsdorf	149	46.78583	12.91333	276
+nikolsk	0	Nikol’sk	2809	53.71886	46.07118	439
+	0	Nikol’sk	2790	59.53531	45.45743	393
+	0	Nikol’sk	2849	51.19017	108.32558	318
+nikolsk ussuriyskiy	1	Ussuriysk	2852	43.80467	131.95734	520
+nikolskae	1	Mykilske	3587	47.20533	37.32139	389
+nikolskaje	1	Mykilske	3587	47.20533	37.32139	389
+nikolskaya	1	Nikol’sk	2849	51.19017	108.32558	318
+nikolskaya pestravka	1	Nikol’sk	2809	53.71886	46.07118	439
+nikolske	1	Mykilske	3587	47.20533	37.32139	389
+nikolski	1	Nikol’skoye	2856	55.19683	165.99779	279
+nikolskie	1	Nikol’skoye	2856	55.19683	165.99779	279
+nikolskij	1	Satpayev	1710	47.90409	67.54112	484
+nikolskiy	1	Satpayev	1710	47.90409	67.54112	484
+	1	Nikol’skoye	2782	55.68333	37.48333	440
+nikolskiy khutor	1	Sursk	2809	53.07542	45.68461	388
+nikolskoe	1	Nikol’skoye	2782	55.68333	37.48333	440
+	1	Nikol’skoye	2826	59.70056	30.78472	429
+	1	Mykilske	3587	47.20533	37.32139	389
+	1	Yanino-1	2826	59.94808	30.55914	365
+	1	Mykilske	3600	48.96655	33.05003	301
+	1	Nikol’skoye	2856	55.19683	165.99779	279
+nikolskoe na cheremshane	1	Nikol’skoye-na-Cheremshane	2807	54.05	49.23333	322
+nikolskoje	1	Nikol’skoye	2826	59.70056	30.78472	429
+	1	Nikol’skoye	2856	55.19683	165.99779	279
+nikolskoje na tsjeremsjane	1	Nikol’skoye-na-Cheremshane	2807	54.05	49.23333	322
+nikolskoye	0	Nikol’skoye	2782	55.68333	37.48333	440
+	0	Nikol’skoye	2826	59.70056	30.78472	429
+	0	Nikol’skoye	2856	55.19683	165.99779	279
+	1	Sheksna	2790	59.20998	38.51066	433
+	1	Yanino-1	2826	59.94808	30.55914	365
+	1	Nikol’skoye-na-Cheremshane	2807	54.05	49.23333	322
+	1	Nikol’sk	2849	51.19017	108.32558	318
+	1	Mykilske	3600	48.96655	33.05003	301
+	2	Novo-Nikol’skoye	2788	56.56667	37.53333	302
+nikolskoye na cheremshane	0	Nikol’skoye-na-Cheremshane	2807	54.05	49.23333	322
+nikolson	1	Nicholson	3635	30.47714	-89.69367	349
+nikom	2	Soutr Nikom	1615	13.23879	104.13784	100
+nikoma park	1	Nicoma Park	3638	35.49117	-97.32309	339
+nikomedeia	1	İzmit	3506	40.76499	29.92928	529
+nikomedia	1	İzmit	3506	40.76499	29.92928	529
+nikopil	1	Nikopol	3588	47.56826	34.39126	502
+	1	Nikopol	297	43.70528	24.89521	356
+nikopol	0	Nikopol	3588	47.56826	34.39126	502
+	0	Nikopol	297	43.70528	24.89521	356
+nikopoli	1	Koyulhisar	3456	40.30184	37.82336	374
+	1	Nikopol	297	43.70528	24.89521	356
+nikopolis	1	Nikopol	3588	47.56826	34.39126	502
+	1	Şebin Karahisar	3514	40.28833	38.42361	468
+nikopolis armenias	1	Koyulhisar	3456	40.30184	37.82336	374
+nikopolj	1	Nikopol	3588	47.56826	34.39126	502
+nikosi	1	Nicosia	726	35.17284	33.35397	560
+nikosia	1	Nicosia	726	35.17284	33.35397	560
+nikosie	1	Nicosia	726	35.17284	33.35397	560
+nikosii	1	Nicosia	726	35.17284	33.35397	560
+nikosij	1	Nicosia	726	35.17284	33.35397	560
+nikosija	1	Nicosia	726	35.17284	33.35397	560
+nikosija osh	1	Nicosia	726	35.17284	33.35397	560
+nikosiya	1	Nicosia	726	35.17284	33.35397	560
+nikoya	1	Nicoya	675	10.15038	-85.45093	419
+nikozi	1	Nicosia	726	35.17284	33.35397	560
+nikozia	1	Nicosia	726	35.17284	33.35397	560
+nikozija	1	Nicosia	726	35.17284	33.35397	560
+nikozio	1	Nicosia	726	35.17284	33.35397	560
+nikozja	1	Nicosia	726	35.17284	33.35397	560
+nikri	1	Gar	609	32.50124	80.09758	440
+niksa	1	Nixa	3634	37.04339	-93.29435	432
+niksar	0	Niksar	3499	40.59167	36.95167	470
+nikshahr	0	Nīkshahr	1447	26.2258	60.2143	423
+nikshic	1	Nikšić	1958	42.7731	18.94446	477
+nikshich	1	Nikšić	1958	42.7731	18.94446	477
+nikshik	1	Nikšić	1958	42.7731	18.94446	477
+nikshiqi	1	Nikšić	1958	42.7731	18.94446	477
+niksic	0	Nikšić	1958	42.7731	18.94446	477
+niksicius	1	Nikšić	1958	42.7731	18.94446	477
+nikson	1	Nixon	3618	29.26746	-97.76444	339
+	1	Nixon	3639	40.7834	-79.9295	314
+nikwela taውni	1	Nicola Town	1648	17.37956	-62.75318	332
+nikweፖል	1	Nikopol	297	43.70528	24.89521	356
+nil saint vincent saint martin	0	Nil-Saint-Vincent-Saint-Martin	256	50.64331	4.68172	336
+nilagiri	0	Nilagiri	1387	21.46235	86.76794	424
+nilai	1	Kampung Baharu Nilai	2310	2.8033	101.7972	459
+nilaiyur	0	Nilaiyūr	1363	9.85721	78.05976	417
+nilaiyur i bit	1	Nilaiyūr	1363	9.85721	78.05976	417
+nilakkottai	1	Nilakottai	1363	10.165	77.85024	435
+nilakkottai madura	1	Nilakottai	1363	10.165	77.85024	435
+nilakottai	0	Nilakottai	1363	10.165	77.85024	435
+nilambur	0	Nilambūr	1379	11.27271	76.22571	467
+	0	Nīlambūr	1363	11.059	77.08383	392
+nilambur taluk	1	Nilambūr	1379	11.27271	76.22571	467
+niland	0	Niland	3656	33.24004	-115.51888	301
+nilandhoo	0	Nilandhoo	2263	3.05667	72.89	100
+nilandu	1	Nilandhoo	2263	3.05667	72.89	100
+nilanga	0	Nilanga	1369	18.11675	76.75279	456
+nilankaraj	1	Neelankarai	1363	12.9495	80.2592	488
+nildoh	0	Nildoh	1369	21.11075	78.98915	458
+nileha	1	Nilka	611	43.78894	82.49599	100
+nileike	1	Nilka	611	43.78894	82.49599	100
+nileke xian	1	Nilka	611	43.78894	82.49599	100
+niles	0	Niles	3633	42.01892	-87.80284	448
+	0	Niles	3627	41.18284	-80.76536	427
+	0	Niles	3644	41.82977	-86.25418	405
+niles center	1	Skokie	3633	42.03336	-87.73339	481
+niles centre	1	Skokie	3633	42.03336	-87.73339	481
+niles city	1	Niles	3627	41.18284	-80.76536	427
+	1	Wiggins	3635	30.85824	-89.13533	366
+nileshwar	0	Nīlēshwar	1379	12.25953	75.1352	441
+nilestown	1	Niles	3627	41.18284	-80.76536	427
+nilfamari	1	Nilphamari	247	25.94167	88.84667	100
+nilgiri	1	Nilagiri	1387	21.46235	86.76794	424
+nili	0	Nīlī	37	33.72178	66.13023	448
+	0	Nili	1339	31.96396	35.04853	336
+nilin	0	Ni‘līn	2669	31.94746	35.02031	366
+nilithi	0	Nilithi	1393	28.65201	77.05644	464
+niljufer	1	Nilüfer	3483	40.21401	28.91567	573
+nilka	0	Nilka	611	43.78894	82.49599	100
+nilka xian	1	Nilka	611	43.78894	82.49599	100
+nilkha	1	Nilka	611	43.78894	82.49599	100
+nilki	1	Nilka	611	43.78894	82.49599	100
+nill	1	Nhill	156	-36.33333	141.65006	334
+nilo	0	Nilo	641	4.30604	-74.62083	402
+	1	El Nilo	2285	25.73339	-102.94276	304
+nilo pecanha	0	Nilo Peçanha	369	-13.59944	-39.10694	415
+nilokeri	1	Nīlokheri	1372	29.83671	76.93191	425
+nilokhera	1	Nīlokheri	1372	29.83671	76.93191	425
+nilokheri	0	Nīlokheri	1372	29.83671	76.93191	425
+nilombot	0	Nilombot	2548	16.0306	120.43685	388
+nilombot golden	1	Nilombot	2548	16.0306	120.43685	388
+nilopolis	0	Nilópolis	377	-22.8075	-43.41389	519
+nilothi	1	Nilithi	1393	28.65201	77.05644	464
+nilphamari	0	Nilphamari	247	25.94167	88.84667	100
+nilpur	0	Nīlpur	1383	30.46889	76.57972	392
+nilqa	1	Nilka	611	43.78894	82.49599	100
+nilsia	0	Nilsiä	994	63.20746	28.08222	381
+nilsiae	0	Nilsiä	994	63.20746	28.08222	381
+nilsija	1	Nilsiä	994	63.20746	28.08222	381
+nilsvil	1	Neillsville	3647	44.55996	-90.59625	338
+niltepec	0	Niltepec	2275	16.56401	-94.61373	352
+niltepek	1	Niltepec	2275	16.56401	-94.61373	352
+nilu kheri	1	Nīlokheri	1372	29.83671	76.93191	425
+niluefer	0	Nilüfer	3483	40.21401	28.91567	573
+nilufer	0	Nilüfer	3483	40.21401	28.91567	573
+nilvange	0	Nilvange	1018	49.34224	6.04964	374
+nim	1	Niamey	2349	13.51366	2.1098	642
+	1	Nîmes	1027	43.83665	4.35788	517
+nima	0	Nima	613	34.00065	102.07127	425
+	1	Nîmes	1027	43.83665	4.35788	517
+nima zhen	1	Nima	613	34.00065	102.07127	425
+nimabalia	0	Nimabalia	1385	22.6456	88.10574	343
+nimach	0	Nimach	1375	24.45949	74.86625	511
+	1	Neemuch	1375	24.47639	74.86241	100
+nimaima	0	Nimaima	641	5.12614	-74.38495	279
+nimaj	0	Nīmāj	1375	26.14995	74.00094	431
+nimakkh	1	Nimach	1375	24.45949	74.86625	511
+niman	1	Neman	2795	55.03111	22.02639	410
+nimapara	1	Nimāparha	1387	20.05756	86.00436	429
+nimaparha	0	Nimāparha	1387	20.05756	86.00436	429
+nimas	1	Nîmes	1027	43.83665	4.35788	517
+	2	An Nimas	2872	19.14547	42.12009	438
+nimbahera	0	Nīmbāhera	1375	24.62166	74.67999	479
+nimbaj	1	Nīmāj	1375	26.14995	74.00094	431
+nimbeluk	0	Nīmbelūk	1437	33.91397	58.93054	368
+nimberg	1	Niemberg	752	51.55035	12.09089	318
+nimbhora budrukh	0	Nimbhora Budrukh	1369	21.04863	75.8419	388
+nimbi	1	Nembe	2363	4.53673	6.40332	100
+nimbiasso	0	Nimbiasso	571	9.96667	-6.43333	335
+nimbin	0	Nimbin	155	-28.59545	153.22336	319
+nimbrekht	1	Nümbrecht	751	50.90427	7.54063	424
+nimburg	1	Nymburk	731	50.18605	15.04167	420
+nimburk	1	Nymburk	731	50.18605	15.04167	420
+nime	0	Nimé	566	6.76015	-6.89336	309
+	1	Nîmes	1027	43.83665	4.35788	517
+nimeg	1	Niemegk	753	52.07388	12.68947	337
+nimega	1	Nijmegen	2411	51.8425	5.85278	525
+nimegen	1	Nijmegen	2411	51.8425	5.85278	525
+nimegk	1	Niemegk	753	52.07388	12.68947	337
+nimegue	1	Nijmegen	2411	51.8425	5.85278	525
+nimeh kar	0	Nīmeh Kār	1443	27.234	55.7517	325
+nimeh var	1	Nīmvar	1434	33.8871	50.5728	388
+nimehvan	1	Nīmvar	1434	33.8871	50.5728	388
+nimek	1	Niemegk	753	52.07388	12.68947	337
+nimes	0	Nîmes	1027	43.83665	4.35788	517
+nimfai	1	Nýmfes	1124	39.75594	19.78492	302
+nimigea de jos	0	Nimigea de Jos	2756	47.25357	24.30084	318
+nimigea de sus	0	Nimigea de Sus	2756	47.28333	24.31667	374
+nimis	0	Nimis	1464	46.20659	13.26777	335
+nimisilia	1	Manchester	3627	40.937	-81.56929	331	Summit County
+nimisilla	1	Manchester	3627	40.937	-81.56929	331	Summit County
+nimme	1	Nõmme	899	59.37757	24.68587	430
+nimo	1	Nîmes	1027	43.83665	4.35788	517
+nimpani	1	Nipāni	1369	16.399	74.38285	480
+nimpleu	1	Nimpleu I	565	7.47162	-8.09281	339
+nimpleu i	0	Nimpleu I	565	7.47162	-8.09281	339
+nimpomo	1	Nipomo	3656	35.04275	-120.476	422
+nimponnk tempal	1	Nibong Tebal	2305	5.16586	100.47793	460
+nimptsch	1	Niemcza	2582	50.72007	16.83573	349
+nimrana	1	Neemrana	1375	27.99193	76.38543	385
+nimski ogrun	1	Deutsch-Wagram	143	48.29972	16.56667	397
+nimu	1	Nyêmo	609	29.43736	90.14849	448
+nimu xian	1	Nyêmo	609	29.43736	90.14849	448
+nimvar	0	Nīmvar	1434	33.8871	50.5728	388
+nimwar	1	Nīmvar	1434	33.8871	50.5728	388
+nimwege	1	Nijmegen	2411	51.8425	5.85278	525
+nimwegen	1	Nijmegen	2411	51.8425	5.85278	525
+nimy	0	Nimy	256	50.47668	3.95516	368
+nin	0	Nin	1246	44.24139	15.17833	305
+nin anspu	1	Ning’an	632	37.49753	105.6765	100
+nin bin	1	Hoa Lư	3740	20.25809	105.97965	550
+nin lin	1	Ningling Chengguanzhen	619	34.45	115.31667	100
+nina	1	Neenah	3647	44.18582	-88.46261	441
+	1	Nenagh	1328	52.86284	-8.19953	400
+nina rodrigues	0	Nina Rodrigues	362	-3.46611	-43.905	415
+ninabamba	0	Ninabamba	2496	-6.65014	-78.78756	100
+ninacaca	0	Ninacaca	2509	-10.85	-76.11667	100
+ninakh	1	Neenah	3647	44.18582	-88.46261	441
+ninakini	1	Ninakiri	577	8.17916	-5.79923	321
+ninakiri	0	Ninakiri	577	8.17916	-5.79923	321
+ninan	1	Ning’an	638	44.33811	129.47429	100
+ninanpu	1	Ning’an	632	37.49753	105.6765	100
+ninante	1	Minante Segundo	2555	16.9022	121.76191	383
+ninbiasso	1	Nimbiasso	571	9.96667	-6.43333	335
+ninbinh	1	Hoa Lư	3740	20.25809	105.97965	550
+ninbo	1	Ningbo	629	29.87819	121.54945	657
+ninburg	1	Nienburg	754	52.64437	9.21658	451
+ninburga pie vezeres	1	Nienburg	754	52.64437	9.21658	451
+ninchen	1	Tianyi	636	41.56667	119.33333	100
+nincicevo	1	Međa	2776	45.53815	20.80677	322
+ninda	0	Ninda	96	-14.80669	21.38364	100
+nindeh	1	Ningde	626	26.66167	119.52278	563
+ninderry	0	Ninderry	154	-26.54094	152.9752	272
+nindin	1	Guanghe Chengguanzhen	613	35.48153	103.57604	100
+nindiri	0	Nindirí	2398	12.00324	-86.12051	385
+nindorf	0	Nindorf	756	54.08723	9.11948	306
+	1	Niendorf	757	53.61769	9.95032	431
+nindri	2	Magnassini-Nindri	1641	-12.27806	44.41583	335
+nine	0	Nine	2682	41.45883	-8.54598	370
+nine a left	2	Chak One Hundred Ninety Nine A Left	2564	30.62561	72.9248	392
+	2	Chak One Hundred Eighty-eight Nine A Left	2564	30.62234	72.96035	371
+nine left	2	Chak One Hundred Twenty Nine Left	2564	30.42919	73.04522	438
+	2	Chak One Hundred Thirty-eight Nine Left	2564	30.55988	72.96739	412
+	2	Chak One Hundred Twelve -Nine Left	2564	30.53561	73.13924	398
+	2	Chak Ninety-eight -Nine Left	2564	30.595	73.11335	398
+	2	Chak Ninety-nine -Nine Left	2564	30.61742	73.12186	391
+	2	Chak One Hundred Eighty-six Nine Left	2564	30.58736	72.95292	390
+	2	Chak One Hundred Eighty-five A Nine Left	2564	30.56427	72.92878	389
+	2	Chak One Hundred Eighty-seven Nine Left	2564	30.60569	72.95684	386
+	2	Chak One Hundred Twenty-nine -Nine Left	2564	30.56816	73.01283	386
+	2	Chak One Hundred Eight -Nine Left	2564	30.56043	73.09316	383
+	2	Chak One Hundred Forty-two Nine Left	2564	30.55177	72.94758	381
+	2	Chak One Hundred Thirty-nine Nine Left	2564	30.52962	72.98869	380
+	2	Chak One Hundred Eighteen Nine Left	2564	30.47779	73.056	380
+	2	Chak One Hundred -Nine Left	2564	30.59378	73.09016	378
+	2	Chak One Hundred Ten -Nine Left	2564	30.56437	73.13949	376
+	2	Chak One Hundred Forty Nine Left	2564	30.4977	72.98525	375
+	2	Chak One Hundred Four -Nine Left	2564	30.59539	73.03006	374
+	2	Chak One Hundred Fifty-three -Nine Left	2564	30.44539	72.99238	373
+	2	Chak One Hundred Twenty-one Nine Left	2564	30.42899	73.00773	373
+	2	Chak One Hundred Forty-three Nine Left	2564	30.52978	72.93996	372
+	2	Chak One Hundred Seventeen Nine Left	2564	30.49799	73.0799	372
+	2	Chak One Hundred Forty-one Nine Left	2564	30.51562	72.96403	371
+	2	Chak One Hundred Thirty-two -Nine Left	2564	30.62251	73.0127	371
+	2	Chak One Hundred Six -Nine Left	2564	30.56919	73.05113	370
+nine mile creek	1	East Cleveland	3627	41.53311	-81.57901	424
+	1	Camillus	3645	43.03923	-76.3041	309
+nine miles	1	Kea‘au	3667	19.62265	-155.03744	335
+nine nine left	2	Chak Ninety-nine -Nine Left	2564	30.61742	73.12186	391
+	2	Chak One Hundred Twenty-nine -Nine Left	2564	30.56816	73.01283	386
+	2	Chak One Hundred Thirty-nine Nine Left	2564	30.52962	72.98869	380
+nine six right	2	Chak Ninety-nine -Six Right	2564	30.6362	73.00173	371
+ninea	2	San Donato di Ninea	1456	39.71156	16.04742	275
+niner	1	Ning’er	610	23.04053	101.03683	521
+nineshamnas	1	Nynäshamn	2944	58.90337	17.94793	416
+nineskhamn	1	Nynäshamn	2944	58.90337	17.94793	416
+nineti siks	1	Ninety Six	3628	34.17513	-82.02401	331
+ninety eight nine left	2	Chak Ninety-eight -Nine Left	2564	30.595	73.11335	398
+ninety nine a left	2	Chak One Hundred Ninety Nine A Left	2564	30.62561	72.9248	392
+ninety nine nine left	2	Chak Ninety-nine -Nine Left	2564	30.61742	73.12186	391
+ninety nine six right	2	Chak Ninety-nine -Six Right	2564	30.6362	73.00173	371
+ninety six	0	Ninety Six	3628	34.17513	-82.02401	331
+ninetysix	1	Ninety Six	3628	34.17513	-82.02401	331
+nineveh	1	Calcutta	3627	40.6734	-80.57646	357
+	1	Perry	3645	42.71562	-78.00556	355
+ninfa	2	Santa Ninfa	1458	37.77042	12.87744	369
+ninfield	0	Ninfield	1038	50.88641	0.42529	312
+ning	1	Xinning	613	35.49506	107.92038	100
+ning an	1	Ning’an	632	37.49753	105.6765	100
+ning an chen	1	Ning’an	638	44.33811	129.47429	100
+ning an hsien	1	Ning’an	638	44.33811	129.47429	100
+ning an pao	1	Ning’an	632	37.49753	105.6765	100
+ning an pto	1	Ning’an	632	37.49753	105.6765	100
+ning an pu	1	Ning’an	632	37.49753	105.6765	100
+ning che ku	1	Ningchegu	630	39.15889	117.6625	378
+ning chiang	1	Hanyuan	621	32.834	106.25035	470
+ning chiang hsien	1	Hanyuan	621	32.834	106.25035	470
+ning chin	1	Ningjin	622	37.62678	116.79655	100	Dezhou Shi
+	1	Fenghuang	627	37.61559	114.91641	100
+ning chin cheng kuan	1	Fenghuang	627	37.61559	114.91641	100
+ning chin hsien	1	Fenghuang	627	37.61559	114.91641	100
+ning chin so	1	Ningjin	622	36.9863	122.502	100	Weihai Shi
+ning ching	1	Gartog	609	29.68451	98.59473	100
+	1	Ningjin	622	37.62678	116.79655	100	Dezhou Shi
+ning ching cheng kuan	1	Ningjin	622	37.62678	116.79655	100	Dezhou Shi
+ning ching hsien	1	Gartog	609	29.68451	98.59473	100
+	1	Ningjin	622	37.62678	116.79655	100	Dezhou Shi
+ning ching so	1	Ningjin	622	36.9863	122.502	100	Weihai Shi
+ning chou	1	Ningzhou	610	24.1877	102.917	100
+	1	Xinning	613	35.49506	107.92038	100
+ning erh	1	Ning’er	610	23.04053	101.03683	521
+ning erh chen	1	Ning’er	610	23.04053	101.03683	521
+ning erh hsien	1	Ning’er	610	23.04053	101.03683	521
+ning hai	1	Ninghai	622	37.38422	121.60859	476
+ning hai hsien	1	Ninghai	629	29.28917	121.42472	483
+ning ho	1	Ninghe	630	39.46194	117.7625	357
+	1	Hezheng Chengguanzhen	613	35.42999	103.35725	100
+ning ho hsien	1	Ninghe	630	39.46194	117.7625	357
+ning ho pao	1	Hezheng Chengguanzhen	613	35.42999	103.35725	100
+ning hsi	1	Chapchal	611	43.83555	81.14758	434
+ning hsi hsien	1	Chapchal	611	43.83555	81.14758	434
+ning hsia	1	Yinchuan	632	38.46806	106.27306	646
+ning hsiang	1	Yutan	623	28.25831	112.56048	474
+	1	Ningxiang	620	37.34	111.20523	100
+ning hsiang hsien	1	Yutan	623	28.25831	112.56048	474
+ning hsien	1	Ningbo	629	29.87819	121.54945	657
+	1	Xinning	613	35.49506	107.92038	100
+ning hua cheng kuan	1	Ninghua	626	26.26667	116.65024	100
+ning hua hsien	1	Ninghua	626	26.26667	116.65024	100
+ning hua hsien cheng	1	Ninghua	626	26.26667	116.65024	100
+ning ku ta	1	Ning’an	638	44.33811	129.47429	100
+ning kuo	1	Xuancheng	617	30.9525	118.75528	589
+	1	Helixi	617	30.62841	118.98124	100
+ning kuo hsien	1	Helixi	617	30.62841	118.98124	100
+ning lang hsien	1	Daxing	610	27.26369	100.86387	472	Lijiang Shi
+ning lang i tsu tzu chih hsien	1	Daxing	610	27.26369	100.86387	472	Lijiang Shi
+ning lang she chih chu	1	Daxing	610	27.26369	100.86387	472	Lijiang Shi
+ning ling hsien	1	Ningling Chengguanzhen	619	34.45	115.31667	100
+ning ming hsien	1	Chengzhong	633	22.13546	107.06466	100	Chongzuo Shi
+ning nan hsien	1	Pisha	614	27.07057	102.75771	100
+ning nien	1	Fuyu	638	47.79494	124.45773	488
+ning nien chan	1	Fuyu	638	47.79494	124.45773	488
+ning pien i	1	Changji	611	44.00782	87.30461	530
+ning po	1	Ningbo	629	29.87819	121.54945	657
+ning po shih	1	Ningbo	629	29.87819	121.54945	657
+ning shan hsien	1	Ningshan Chengguanzhen	621	33.33153	108.30685	100
+ning te	1	Ningde	626	26.66167	119.52278	563
+ning te hsien	1	Ningde	626	26.66167	119.52278	563
+ning ting	1	Guanghe Chengguanzhen	613	35.48153	103.57604	100
+ning ting hsien	1	Guanghe Chengguanzhen	613	35.48153	103.57604	100
+ning tu	1	Meijiang	635	26.47583	116.015	100
+ning tu hsien	1	Meijiang	635	26.47583	116.015	100
+ning wu hsien	1	Fenghuang	620	38.9978	112.29779	100
+ning xian	1	Xinning	613	35.49506	107.92038	100
+ning yang hsien	1	Ningyang	622	35.76417	116.79139	492
+ning yuan	1	Xichang	614	27.89642	102.26341	568
+	1	Xingcheng	631	40.61667	120.71667	500
+	1	Wushan	613	34.72083	104.88583	484
+	1	Yining	611	43.97799	81.51804	100
+ning yuan chou	1	Xingcheng	631	40.61667	120.71667	500
+ning yuan hien	1	Wushan	613	34.72083	104.88583	484
+ning yuan hsien	1	Shunling	623	25.59167	111.93028	100
+ning yuen	1	Yining	611	43.97799	81.51804	100
+ningan	0	Ning’an	632	37.49753	105.6765	100
+	0	Ning’an	638	44.33811	129.47429	100
+ningan shi	1	Ning’an	638	44.33811	129.47429	100
+ningan zhen	1	Ning’an	632	37.49753	105.6765	100
+ningata	1	Ning’an	638	44.33811	129.47429	100
+ningbo	0	Ningbo	629	29.87819	121.54945	657
+ningbo shi	1	Ningbo	629	29.87819	121.54945	657
+ningchang	0	Ningchang	624	31.48208	109.64029	371
+ningchang zhen	1	Ningchang	624	31.48208	109.64029	371
+ningchegu	0	Ningchegu	630	39.15889	117.6625	378
+ningcheng	1	Tianyi	636	41.56667	119.33333	100
+ningcheng xian	1	Tianyi	636	41.56667	119.33333	100
+ningchi	1	Nyingchi	609	29.64885	94.35509	530
+ningchow	1	Ningzhou	610	24.1877	102.917	100
+	1	Xinning	613	35.49506	107.92038	100
+ningde	0	Ningde	626	26.66167	119.52278	563
+ningdong	0	Ningdong	632	38.16143	106.58502	469
+ningdu xian	1	Meijiang	635	26.47583	116.015	100
+ninger	0	Ning’er	610	23.04053	101.03683	521
+ningguo	1	Helixi	617	30.62841	118.98124	100
+ningguo shi	1	Helixi	617	30.62841	118.98124	100
+ninghai	0	Ninghai	629	29.28917	121.42472	483
+	0	Ninghai	622	37.38422	121.60859	476
+ninghai jiedao	1	Ninghai	622	37.38422	121.60859	476
+ninghaichow	1	Ninghai	622	37.38422	121.60859	476
+ninghe	0	Ninghe	630	39.46194	117.7625	357
+ninghezhen	1	Ninghe	630	39.46194	117.7625	357
+ninghochwang	1	Hezheng Chengguanzhen	613	35.42999	103.35725	100
+ninghsien	1	Xiayang	623	26.48885	113.76796	100
+ninghua	0	Ninghua	626	26.26667	116.65024	100
+ninghua xian	1	Ninghua	626	26.26667	116.65024	100
+ninghwa	1	Ninghua	626	26.26667	116.65024	100
+ninghwa hsien	1	Ninghua	626	26.26667	116.65024	100
+ningi	0	Ningi	154	-27.06108	153.07883	336
+	0	Ningi	2359	11.07837	9.56886	100
+ningjiang	0	Ningjiang	639	45.16997	124.82369	100
+ningjin	0	Ningjin	622	36.9863	122.502	100	Weihai Shi
+	0	Ningjin	622	37.62678	116.79655	100	Dezhou Shi
+	1	Fenghuang	627	37.61559	114.91641	100
+ningjin jiedao	1	Ningjin	622	36.9863	122.502	100	Weihai Shi
+ningjin zhen	1	Ningjin	622	36.9863	122.502	100	Weihai Shi
+ningjinsuo	1	Ningjin	622	36.9863	122.502	100	Weihai Shi
+ningkiang	1	Hanyuan	621	32.834	106.25035	470
+ningkiang hsien	1	Hanyuan	621	32.834	106.25035	470
+ningkiangchow	1	Hanyuan	621	32.834	106.25035	470
+ningkwo	1	Xuancheng	617	30.9525	118.75528	589
+	1	Helixi	617	30.62841	118.98124	100
+ningkwofu	1	Xuancheng	617	30.9525	118.75528	589
+ningkwohsien	1	Helixi	617	30.62841	118.98124	100
+ninglang	1	Daxing	610	27.26369	100.86387	472	Lijiang Shi
+ningling	1	Ningling Chengguanzhen	619	34.45	115.31667	100
+ningling chengguanzhen	0	Ningling Chengguanzhen	619	34.45	115.31667	100
+ningming	1	Chengzhong	633	22.13546	107.06466	100	Chongzuo Shi
+ningnan	0	Ningnan	615	31.98504	118.78147	100
+	1	Pisha	614	27.07057	102.75771	100
+ningnan jiedao	1	Ningnan	615	31.98504	118.78147	100
+ningpo	1	Ningbo	629	29.87819	121.54945	657
+ningqiang	1	Hanyuan	621	32.834	106.25035	470
+ningqiang xian	1	Hanyuan	621	32.834	106.25035	470
+ningshan	1	Ningshan Chengguanzhen	621	33.33153	108.30685	100
+ningshan chengguanzhen	0	Ningshan Chengguanzhen	621	33.33153	108.30685	100
+ningshan xian	1	Ningshan Chengguanzhen	621	33.33153	108.30685	100
+ningshen hsien	1	Ningshan Chengguanzhen	621	33.33153	108.30685	100
+ningsia	1	Yinchuan	632	38.46806	106.27306	646
+ningsia hsien	1	Yinchuan	632	38.46806	106.27306	646
+ningsiafu	1	Yinchuan	632	38.46806	106.27306	646
+ningsiang	1	Yutan	623	28.25831	112.56048	474
+ningsiang hsien	1	Yutan	623	28.25831	112.56048	474
+ningsianhsien	1	Ningxiang	620	37.34	111.20523	100
+ningsiating	1	Ningshan Chengguanzhen	621	33.33153	108.30685	100
+ningteh	1	Ningde	626	26.66167	119.52278	563
+ningtehhsien	1	Ningde	626	26.66167	119.52278	563
+ningthoukhong	0	Ningthoukhong	1373	24.57173	93.76406	412
+ningthri	1	Nyingchi	609	29.64885	94.35509	530
+ningtsin	1	Gartog	609	29.68451	98.59473	100
+	1	Fenghuang	627	37.61559	114.91641	100
+ningtsing	1	Ningjin	622	37.62678	116.79655	100	Dezhou Shi
+ningtsinhsien	1	Fenghuang	627	37.61559	114.91641	100
+ninguie	0	Ninguié	568	5.48893	-3.13641	333
+ninguno centro de readaptacion social de atlacholoaya	0	Ninguno [Centro de Readaptación Social de Atlacholoaya]	2277	18.75778	-99.22944	340
+ninguno cereso	0	Ninguno [CERESO]	2290	28.60972	-105.94028	331
+	0	Ninguno [CERESO]	2283	20.67361	-100.36028	319
+ninguno sentro de readaptason sosial de atlacholoaja	1	Ninguno [Centro de Readaptación Social de Atlacholoaya]	2277	18.75778	-99.22944	340
+ninguno sereso	1	Ninguno [CERESO]	2290	28.60972	-105.94028	331
+	1	Ninguno [CERESO]	2283	20.67361	-100.36028	319
+ninguta	1	Ning’an	638	44.33811	129.47429	100
+ningwu	1	Fenghuang	620	38.9978	112.29779	100
+ningwu xian	1	Fenghuang	620	38.9978	112.29779	100
+ningwufu	1	Fenghuang	620	38.9978	112.29779	100
+ningxian	1	Xinning	613	35.49506	107.92038	100
+ningxiang	0	Ningxiang	620	37.34	111.20523	100
+	1	Yutan	623	28.25831	112.56048	474
+ningxiang xian	1	Yutan	623	28.25831	112.56048	474
+ningxiang zhen	1	Ningxiang	620	37.34	111.20523	100
+ningyang	0	Ningyang	622	35.76417	116.79139	492
+ningyuan	1	Shunling	623	25.59167	111.93028	100
+ningyuanfu	1	Xichang	614	27.89642	102.26341	568
+ningyuanhsien	1	Yining	611	43.97799	81.51804	100
+ningzhou	0	Ningzhou	610	24.1877	102.917	100
+ningzhou zhen	1	Ningzhou	610	24.1877	102.917	100
+ninh	2	Bắc Ninh	3758	21.18608	106.07631	546
+	2	Tây Ninh	3750	11.31004	106.09828	513
+	2	Hàm Ninh	3754	10.18058	104.04769	453
+	2	Lộc Ninh	3748	11.84476	106.59073	402
+	2	Tân Ninh	3757	10.33353	106.4449	390
+	2	Phù Ninh	3739	21.08333	105.95	360
+	2	Yên Ninh	3740	20.18396	106.06121	100
+	2	Phú Ninh	3766	15.55473	108.41142	100
+ninh ba	1	Ningbo	629	29.87819	121.54945	657
+ninh binh	1	Hoa Lư	3740	20.25809	105.97965	550
+ninh giang	0	Ninh Giang	3771	20.73083	106.39789	100
+ninh hiep	1	Phù Ninh	3739	21.08333	105.95	360
+ninh hoa	0	Ninh Hòa	3760	12.49187	109.12495	536
+ninh thanh loi	1	Ông Yến	3749	9.483	105.34588	415
+ninheira	0	Ninheira	378	-15.32111	-41.75361	403
+ninhue	0	Ninhue	583	-36.39418	-72.3987	372
+ninia	1	Knin	1254	44.04063	16.19662	392
+niniferoua	0	Niniféroua	569	5.78202	-6.44184	335
+ninioro	0	Ninioro	571	10.06057	-6.5318	307
+ninjitsu	1	Imsil	1675	35.61306	127.27944	441
+ninkh khoa	1	Ninh Hòa	3760	12.49187	109.12495	536
+ninkhe	1	Hezheng Chengguanzhen	613	35.42999	103.35725	100
+ninkhric	1	Nünchritz	745	51.29993	13.38555	384
+ninlinghsien	1	Ningling Chengguanzhen	619	34.45	115.31667	100
+ninnekah	0	Ninnekah	3638	34.94785	-97.92393	302
+ninnekakh	1	Ninnekah	3638	34.94785	-97.92393	302
+ninnktsi	1	Nyingchi	609	29.64885	94.35509	530
+nino	2	Santo Niño	2554	6.435	124.6975	399
+	2	Santo Niño	2556	7.62361	125.62528	398	7.62° N 125.63° E
+	2	El Niño	2293	32.5075	-116.79194	395
+	2	Santo Niño	2555	17.8861	121.5691	369
+	2	Santo Niño	2556	7.32778	125.70528	358	7.33° N 125.71° E
+	2	Santo Niño	2557	13.8489	121.1328	349	13.85° N 121.13° E
+	2	Santo Niño	2549	15.33433	120.62619	347	Province of Tarlac
+	2	Santo Niño	2546	11.9263	124.4492	346	Province of Samar
+	2	Vizal Santo Niño	2549	15.02924	120.90505	340
+	2	Santo Niño	2549	15.23664	120.71204	338	Province of Pampanga
+	2	Santa Nino	2550	10.689	123.7884	337
+	2	Santo Niño	2557	13.7018	121.0949	335	13.70° N 121.09° E
+	2	Santo Niño	2559	13.1043	123.9682	331
+	2	Santo Niño	2546	11.06306	124.56167	331	Province of Leyte
+	2	Seis de Octubre (Santo Niño)	2285	25.76389	-103.23889	331
+nino aguanaval	2	Santo Niño Aguanaval	2285	25.4313	-103.27925	334
+nino jesus	0	Niño Jesús	963	40.41161	-3.67343	388
+nino perdido	2	Alquerías del Niño Perdido	949	39.89466	-0.12943	359
+ninocminda	1	Ninotsminda	1054	41.26697	43.58959	359
+ninohe	0	Ninohe	1554	40.29081	141.31334	441
+ninokata	2	Sueyoshichō-ninokata	1522	31.65	131.01667	430
+ninomija	1	Ninomiya	1509	35.3015	139.25581	444
+ninomiya	0	Ninomiya	1509	35.3015	139.25581	444
+ninos	2	Villa de los Niños	2288	20.40667	-103.54167	318
+ninos ehroes	1	Niños Héroes	2271	17.43457	-94.49974	303
+ninos heroes	0	Niños Héroes	2271	17.43457	-94.49974	303
+ninotsminda	0	Ninotsminda	1054	41.26697	43.58959	359
+ninove	0	Ninove	255	50.82776	4.02657	454
+ninoy	0	Ninoy	2548	15.8596	120.2478	354
+ninshan	1	Ningshan Chengguanzhen	621	33.33153	108.30685	100
+ninsyan	1	Xinning	613	35.49506	107.92038	100
+nintsyan	1	Hanyuan	621	32.834	106.25035	470
+nintszin	1	Ningjin	622	37.62678	116.79655	100	Dezhou Shi
+	1	Fenghuang	627	37.61559	114.91641	100
+ninu	1	Fenghuang	620	38.9978	112.29779	100
+niny	0	Niny	2805	44.48778	43.94889	369
+ninyan	1	Ningyang	622	35.76417	116.79139	492
+ninyuan	1	Wushan	613	34.72083	104.88583	484
+ninہ binہ	1	Hoa Lư	3740	20.25809	105.97965	550
+nio	0	Nío	2291	25.62532	-108.39999	348
+	1	Nioki	502	-2.72037	17.69001	479
+	1	Íos	1128	36.72293	25.2817	331
+nioac	1	Nioaque	375	-21.13528	-55.83	412
+nioaque	0	Nioaque	375	-21.13528	-55.83	412
+nioboguhe	0	Nioboguhé	566	6.58109	-6.61395	332
+niodesha	1	Neodesha	3623	37.41839	-95.68026	337
+niofoin	0	Niofoin	571	9.615	-6.07778	305
+niofouin	1	Niofoin	571	9.615	-6.07778	305
+niog	2	Pandan Niog	2558	6.2282	120.5631	351
+nioga	1	Neoga	3633	39.31948	-88.45283	321
+niogan	1	Niugan	2549	14.94607	120.9672	360
+	1	Niugan	2562	14.66444	120.95528	360
+niokhori	1	Oichalía	1126	39.60827	21.97996	352
+nioki	0	Nioki	502	-2.72037	17.69001	479
+nioko i	0	Nioko I	259	12.39501	-1.43861	481
+niokosso	0	Niokosso	577	8.68795	-7.67069	342
+niom	1	Nyons	1020	44.36082	5.14052	387
+niomachoi	1	Nioumachoua	1640	-12.36139	43.71528	343
+nion	1	Nyons	1020	44.36082	5.14052	387
+niongonon	0	Niongonon	577	8.20785	-6.66585	349
+nionle gouepleu	0	Nionlé Gouépleu	565	7.16147	-7.79018	344
+nionle kpampleu	0	Nionlé Kpampleu	565	7.15479	-7.77811	336
+niono	0	Niono	2095	14.25054	-5.98679	472
+niopoli	1	İnebolu	3525	41.97893	33.76012	400
+niopolis	1	İnebolu	3525	41.97893	33.76012	400
+nior	1	Niort	1015	46.32313	-0.45877	474
+nioro	0	Nioro	2093	15.23074	-9.59356	472
+	0	Nioro	1099	13.35	-15.75	324
+	1	Nioro du Rip	3206	13.75	-15.8	432
+nioro du pup	1	Nioro du Rip	3206	13.75	-15.8	432
+nioro du rip	0	Nioro du Rip	3206	13.75	-15.8	432
+nioro du sahel	1	Nioro	2093	15.23074	-9.59356	472
+nioroningue	1	Nyoroningé	571	9.98227	-5.22131	351
+niorouhio	0	Niorouhio	569	5.76837	-6.12006	384
+niort	0	Niort	1015	46.32313	-0.45877	474
+	2	Beauvoir-sur-Niort	1015	46.18198	-0.47396	314
+niortium	1	Niort	1015	46.32313	-0.45877	474
+niosho	1	Neosho	3634	36.86896	-94.368	409
+niost	2	Saint-Jean-de-Niost	1020	45.83333	5.21667	314
+niou	0	Niou	258	12.76975	-1.93376	100
+niou cheiven	1	New Haven	3641	41.30815	-72.92816	512
+niou iork	1	Nyu-York	3587	48.33027	37.84114	399
+niou lampton	1	New Lambton	155	-32.92838	151.7085	400
+niou malnten	1	New Malden	1038	51.40065	-0.2617	408
+niouark	1	Newark	3637	40.73566	-74.17237	545
+	1	Newark	3620	39.68372	-75.74966	453
+niouboua	0	Niouboua	566	6.70075	-6.43672	344
+niougoni	0	Niougoni	571	10.54202	-6.4224	311
+niougrouboue	1	Niégrouboué	569	5.41386	-5.9	328
+nioukasl	1	Newcastle upon Tyne	1038	54.97328	-1.61396	548
+nioulde	0	Niouldé	565	6.55196	-7.69047	365
+nioumachoi	1	Nioumachoua	1640	-12.36139	43.71528	343
+nioumachoua	0	Nioumachoua	1640	-12.36139	43.71528	343
+nioumamilima	0	Nioumamilima	1642	-11.85461	43.44607	303
+nioumgchoi	1	Nioumachoua	1640	-12.36139	43.71528	343
+nioupinbeniekro	0	Nioupinbéniékro	568	6.13178	-3.33857	333
+niouport	1	Newport	1037	51.58774	-2.99835	521
+	1	Newport	3653	41.4901	-71.31283	438
+niouton	1	Newton	3642	42.33704	-71.20922	495
+nipah panjang	0	Nipah Panjang	1324	-1.07518	104.19438	100
+nipahpandiang	1	Nipah Panjang	1324	-1.07518	104.19438	100
+nipahpanjang	1	Nipah Panjang	1324	-1.07518	104.19438	100
+nipani	0	Nipāni	1369	16.399	74.38285	480
+nipawin	0	Nipawin	473	53.36678	-104.00092	364
+nipech	2	Phumĭ Nĭpéch	1616	12.9223	104.78128	348
+nipert	1	Niipperi	989	60.284	24.746	351
+nipigon	0	Nipigon	469	49.01681	-88.26673	317
+nipissing	2	West Nipissing	469	46.37157	-79.92451	416
+niple	0	Niplé	571	9.48706	-5.86138	309
+niplou	0	Niplou	569	4.79735	-7.3942	314
+nipoa	0	Nipoã	373	-20.91333	-49.77778	368
+nipoan	1	Nipoã	373	-20.91333	-49.77778	368
+nipolandia	1	Bilac	373	-21.40333	-50.47056	387
+nipoma	1	Nipomo	3656	35.04275	-120.476	422
+nipomo	0	Nipomo	3656	35.04275	-120.476	422
+nippes	0	Nippes	751	50.96545	6.95314	475
+	2	Petit Trou de Nippes	1266	18.52535	-73.50815	333
+	2	Petite Rivière de Nippes	1266	18.47611	-73.23495	326
+nippori	1	Nishinippori	1528	35.73264	139.76961	409
+nipporimachi	1	Nishinippori	1528	35.73264	139.76961	409
+niquelandia	0	Niquelândia	381	-14.47389	-48.45972	454
+niquero	0	Niquero	682	20.04592	-77.58042	427
+niqui	1	Niquinohomo	2398	11.90518	-86.09446	389
+niquinohomo	0	Niquinohomo	2398	11.90518	-86.09446	389
+niquinomo	1	Niquinohomo	2398	11.90518	-86.09446	389
+niqusya	1	Nicosia	726	35.17284	33.35397	560
+nir	0	Nīr	1431	38.0346	47.9986	377
+	1	Beeville	3618	28.40095	-97.74974	412
+nir galim	1	Nir Gallim	1334	31.82542	34.68282	310
+nir gallim	0	Nir Gallim	1334	31.82542	34.68282	310
+nir nord sajd	1	Near North Side	3633	41.90003	-87.6345	463
+nir saus sajd	1	Near South Side	3633	41.8567	-87.62477	405
+nir saut sajd	1	Near South Side	3633	41.8567	-87.62477	405
+nir tsvi	0	Nir Tsvi	1333	31.95279	34.86319	311
+nir vegal	1	Nir Gallim	1334	31.82542	34.68282	310
+nir wagal	1	Nir Gallim	1334	31.82542	34.68282	310
+nir zevi	1	Nir Tsvi	1333	31.95279	34.86319	311
+nira	1	Bet Yitsẖaq Sha’ar H̱efer	1333	32.33445	34.89009	336
+nirah	1	Bet Yitsẖaq Sha’ar H̱efer	1333	32.33445	34.89009	336
+nirajului	2	Miercurea Nirajului	2754	46.53333	24.8	376
+niramargar	0	Nīramārgar	1370	12.88568	74.9151	374
+nirasaki	0	Nirasaki	1546	35.7	138.45	447
+nirasakimachi	1	Nirasaki	1546	35.7	138.45	447
+nirazaki	1	Nirasaki	1546	35.7	138.45	447
+nirazakimachi	1	Nirasaki	1546	35.7	138.45	447
+niredgaza	1	Nyíregyháza	1267	47.95539	21.71671	507
+niredhaza	1	Nyíregyháza	1267	47.95539	21.71671	507
+niredkhaza	1	Nyíregyháza	1267	47.95539	21.71671	507
+nireghaza	1	Nyíregyháza	1267	47.95539	21.71671	507
+nirehdzkhaza	1	Nyíregyháza	1267	47.95539	21.71671	507
+nires	0	Nireș	2762	47.11499	23.98092	309
+nirgua	0	Nirgua	3715	10.15039	-68.56478	473
+nirhi	1	Çakırkaş	3489	38.76733	39.97147	309
+niribiagan	1	Kuyular	3459	38.43098	40.27544	348
+niriz	1	Neyrīz	1441	29.1988	54.3278	466
+nirja	1	Narjeh	1429	35.99121	49.62519	375
+nirkiv	1	Nyrkiv	3596	48.81433	25.59909	301
+nirkolumpu	1	Negombo	1769	7.2083	79.8358	514
+nirmal	0	Nirmal	1367	19.09685	78.34407	495
+nirmala	1	Nirmal	1367	19.09685	78.34407	495
+nirmali	0	Nirmāli	1376	26.31397	86.58537	431
+nirnberg	1	Nuremberg	747	49.45421	11.07752	571
+nirnberga	1	Nuremberg	747	49.45421	11.07752	571
+nirob	1	Nyrob	2783	60.733	56.72024	386
+nirsa	0	Nirsā	1389	23.78438	86.70692	417
+nirsko	1	Nýrsko	740	49.29387	13.14353	370
+nirtingen	1	Nürtingen	748	48.62565	9.34203	460
+niruungra	1	Neryungri	2851	56.65836	124.72499	482
+nis	0	Niš	2775	43.32472	21.90333	540
+	1	Nice	1026	43.70313	7.26608	553
+nisa	0	Nisa	2679	39.51499	-7.64908	387
+	1	Nice	1026	43.70313	7.26608	553
+	1	Nysa	2586	50.47379	17.33437	467
+	1	Nyssa	3665	43.87683	-116.99488	350
+nisab	0	Nişāb	3818	14.50743	46.49349	100
+nisabur	1	Neyshābūr	1427	36.21329	58.79575	534
+nisan	2	14 Nisan	3451	39.22887	42.84382	313	Patnos İlçesi
+	2	14 Nisan	3451	39.55733	43.65455	287	Diyadin İlçesi
+nisang	0	Nīsang	1372	29.69229	76.75464	424
+niscemi	0	Niscemi	1458	37.14649	14.39381	443
+nisch	1	Niš	2775	43.32472	21.90333	540
+nischapur	1	Neyshābūr	1427	36.21329	58.79575	534
+nischneangarsk	1	Nizhneangarsk	2849	55.79326	109.58029	374
+nischnekamsk	1	Nizhnekamsk	2811	55.63794	51.81502	537
+nischneudinsk	1	Nizhneudinsk	2844	54.90725	99.03396	459
+nischnewartowsk	1	Nizhnevartovsk	2841	60.9344	76.5531	539
+nischni nowgorod	1	Nizhniy Novgorod	2810	56.32867	44.00205	610
+nischnije sergi	1	Nizhniye Sergi	2825	56.66134	59.29979	408
+nischnjaja maktama	1	Nizhnyaya Maktama	2811	54.86356	52.4281	403
+nischnjaja poima	1	Nizhnyaya Poyma	2838	56.1643	97.2065	398
+nischnjaja tura	1	Nizhnyaya Tura	2825	58.62369	59.8523	435
+nischyn	1	Nizhyn	3607	51.04772	31.88844	483
+niseko	0	Niseko	1551	42.80894	140.68596	341
+niseko town	0	Niseko Town	1551	42.77871	140.66903	367
+nisekoa	1	Niseko Town	1551	42.77871	140.66903	367
+nisekoan	1	Niseko Town	1551	42.77871	140.66903	367
+nisenik	1	Petekkaya	3459	38.09482	39.43552	312
+nish	1	Niš	2775	43.32472	21.90333	540
+nishabur	1	Neyshābūr	1427	36.21329	58.79575	534
+nishankowizy	1	Nyzhankovychi	3590	49.6797	22.8117	324
+nishapur	1	Neyshābūr	1427	36.21329	58.79575	534
+nishemi	1	Niscemi	1458	37.14649	14.39381	443
+nisheping	1	Nyköping	2939	58.753	17.00788	459
+nishi ashiyoro	1	Ashoro	1551	43.23722	143.54278	385
+nishi ginza	1	Ginza	1528	35.67184	139.76717	326
+nishi mombetsu	1	Date	1551	42.46806	140.86806	454
+nishi nippori	1	Nishinippori	1528	35.73264	139.76961	409
+nishi okoppe	1	Nishiokoppe	1551	44.33051	142.94857	305
+nishi okubo	1	Ōkubo	1528	35.70307	139.70436	391
+nishi sakutan	1	Boshnyakovo	2857	49.65108	142.17612	318
+nishi tawara	1	Nishitawara	1510	34.95556	134.76835	429
+nishi tokyo shi	0	Nishi-Tokyo-shi	1528	35.72526	139.5383	532
+nishiaizu	1	Nozawa	1535	37.58725	139.64676	376
+nishiarai	0	Nishiarai	1528	35.78469	139.77882	404
+nishiaraicho	1	Nishiarai	1528	35.78469	139.77882	404
+nishiawakura	0	Nishiawakura	1537	35.17942	134.35043	316
+nishiawakura son	1	Nishiawakura	1537	35.17942	134.35043	316
+nishibara	1	Nishihara	1512	26.25353	127.74352	454
+nishibaru	1	Nishihara	1512	26.25353	127.74352	454
+nishicho	2	Ōyama-nishichō	1528	35.74683	139.6948	370
+nishida	0	Nishida	1533	36.19999	133.30508	413
+nishifukuma	0	Nishifukuma	1520	33.76627	130.47461	464
+nishigo	1	Kumakura	1535	37.15252	140.16845	432
+nishihara	0	Nishihara	1512	26.25353	127.74352	454
+	1	Kawahara	1515	32.80667	130.89747	381
+nishihara cho	1	Nishihara	1512	26.25353	127.74352	454
+nishiizu	1	Nishina	1538	34.77528	138.77523	385
+nishikatsura	1	Onuma	1546	35.51667	138.85	361
+nishikawa	1	Mizusawa	1514	38.43417	140.10139	370
+nishiki	1	Kinoenishi	1515	32.22326	130.82155	401
+nishikubo	1	Saikubo	1526	36.52239	138.54044	395
+	1	Toranomon	1528	35.66821	139.7442	322
+nishimagome	0	Nishimagome	1528	35.58878	139.70397	351
+nishimonai	0	Nishimonai	1550	39.19517	140.40512	414
+nishina	0	Nishina	1538	34.77528	138.77523	385
+nishinippori	0	Nishinippori	1528	35.73264	139.76961	409
+nishino	0	Nishino	1508	34.16889	135.35297	392
+nishinomiya	0	Nishinomiya	1510	34.71562	135.33199	569
+nishinomiya hama	1	Nishinomiya	1510	34.71562	135.33199	569
+nishinoomote	0	Nishinoomote	1522	30.73333	131	425
+nishinoshima	1	Funagoshi	1533	36.10533	133.00928	345
+nishio	0	Nishio	1547	34.86667	137.05	523
+nishiokoppe	0	Nishiokoppe	1551	44.33051	142.94857	305
+nishisakovtan	1	Boshnyakovo	2857	49.65108	142.17612	318
+nishishinminato	0	Nishishinminato	1532	36.77957	137.07576	456
+nishitawara	0	Nishitawara	1510	34.95556	134.76835	429
+nishitokorozawa	0	Nishitokorozawa	1525	35.78931	139.45854	346
+nishitokyo	0	Nishitōkyō	1528	35.73355	139.54761	100
+	1	Nishi-Tokyo-shi	1528	35.72526	139.5383	532
+nishitokyo shi	1	Nishi-Tokyo-shi	1528	35.72526	139.5383	532
+nishivaki	1	Nishiwaki	1510	34.98419	134.97407	459
+nishiwaga	1	Ōta	1554	39.43185	140.75093	371
+nishiwaki	0	Nishiwaki	1510	34.98419	134.97407	459
+nishiya	0	Nishiya	1537	35.16667	133.88333	408
+nishka bana	1	Niška Banja	2775	43.29507	22.0057	100
+nishka banja	1	Niška Banja	2775	43.29507	22.0057	100
+nishlak	1	Neshlaj	1428	33.98933	51.07356	348
+nishne tschirskaja	1	Nizhniy Chir	2802	48.35973	43.0865	368
+nishnedewizk	1	Nizhnedevitsk	2780	51.54413	38.36436	380
+nishnedneprovsk	1	Nyzhnodniprovsk	3588	48.47546	35.1167	490
+nishni nowgorod	1	Nizhniy Novgorod	2810	56.32867	44.00205	610
+nishnii nowgorod	1	Nizhniy Novgorod	2810	56.32867	44.00205	610
+nishnij nowgorod	1	Nizhniy Novgorod	2810	56.32867	44.00205	610
+nishnjaja duwanka	1	Nyzhnia Duvanka	3597	49.58558	38.17233	337
+nisho	1	Neosho	3634	36.86896	-94.368	409
+nishon district	1	Nishon Tumani	3690	38.69395	65.67512	402
+nishon shahri	2	Yangi-Nishon Shahri	3690	38.64501	65.68952	100
+nishon tumani	0	Nishon Tumani	3690	38.69395	65.67512	402
+nishopur	1	Neyshābūr	1427	36.21329	58.79575	534
+nishor	0	Nishor	3797	42.42389	20.80167	307
+nisi	0	Nisí	1132	40.6361	22.38884	317
+	1	Messíni	1123	37.05111	22.00778	383
+nisia floresta	0	Nísia Floresta	364	-6.09111	-35.20861	450
+nisibin	1	Nusaybin	3465	37.07028	41.21465	495
+nisibis	1	Nusaybin	3465	37.07028	41.21465	495
+nisida nkros	1	Gros Islet	1753	14.06667	-60.95	440
+nisinomija	1	Nishinomiya	1510	34.71562	135.33199	569
+nisinoomote	1	Nishinoomote	1522	30.73333	131	425
+nisinoomote chhi	1	Nishinoomote	1522	30.73333	131	425
+nisio	1	Nishio	1547	34.86667	137.05	523
+nisio chhi	1	Nishio	1547	34.86667	137.05	523
+nision	1	Messíni	1123	37.05111	22.00778	383
+	1	Nisí	1132	40.6361	22.38884	317
+nisiopingas	1	Nyköping	2939	58.753	17.00788	459
+nisipari	0	Nisipari	2760	44.25964	28.3984	323
+nisipenii	1	Racoviţeni	2738	45.36667	26.9	317
+nisiporeni	1	Nisporeni	1932	47.08025	28.17098	407
+nisiporesti	0	Nisiporești	2755	47.0772	26.73791	332
+nisiporesti zapodia	1	Nisiporești	2755	47.0772	26.73791	332
+nisisakutan	1	Boshnyakovo	2857	49.65108	142.17612	318
+nisitokjo	1	Nishi-Tokyo-shi	1528	35.72526	139.5383	532
+nisiፖreni	1	Nisporeni	1932	47.08025	28.17098	407
+niska	1	Niesky	745	51.29241	14.82107	405
+niska banja	0	Niška Banja	2775	43.29507	22.0057	100
+niskajuna	1	Niskayuna	3645	42.805	-73.893	369
+niskayuna	0	Niskayuna	3645	42.805	-73.893	369
+niski	1	Niesky	745	51.29241	14.82107	405
+nisko	0	Nisko	2573	50.51987	22.13968	419
+nismes	0	Nismes	256	50.07523	4.54767	326
+	1	Nîmes	1027	43.83665	4.35788	517
+niso	1	Niš	2775	43.32472	21.90333	540
+nisor	1	Nishor	3797	42.42389	20.80167	307
+nisou	2	Jablonec nad Nisou	741	50.72431	15.17108	466
+	2	Hrádek nad Nisou	741	50.85279	14.84455	390
+	2	Rychnov u Jablonce nad Nisou	741	50.68263	15.15124	346
+	2	Stráž nad Nisou	741	50.79099	15.02683	339
+	2	Lučany nad Nisou	741	50.74136	15.22046	322

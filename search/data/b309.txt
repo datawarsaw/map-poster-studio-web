@@ -1,0 +1,1008 @@
+#9b12d0181f73
+san felice	1	San Felice del Benaco	1466	45.58276	10.5538	349
+	1	San Felice del Molise	1473	41.89	14.70088	277
+	2	San Bovio-San Felice	1466	45.46282	9.31263	360
+	2	Novegro-Tregarezzo-San Felice	1466	45.46778	9.28122	337
+	2	Rocca San Felice	1461	40.95014	15.16656	257
+san felice a cancello	0	San Felice A Cancello	1461	41.01702	14.48736	422
+san felice circeo	0	San Felice Circeo	1469	41.23716	13.09416	381
+san felice del benaco	0	San Felice del Benaco	1466	45.58276	10.5538	349
+san felice del littorio	1	San Felice del Molise	1473	41.89	14.70088	277
+san felice del molise	0	San Felice del Molise	1473	41.89	14.70088	277
+san felice di scovolo	1	San Felice del Benaco	1466	45.58276	10.5538	349
+san felice slavo	1	San Felice del Molise	1473	41.89	14.70088	277
+san felice sul panaro	0	San Felice sul Panaro	1463	44.83671	11.13791	386
+san felices	0	San Felices	959	41.93708	-2.02638	100
+	1	San Felices de los Gallegos	959	40.84954	-6.70804	277
+san felices de gallegos	1	San Felices de los Gallegos	959	40.84954	-6.70804	277
+san felices de los gallegos	0	San Felices de los Gallegos	959	40.84954	-6.70804	277
+san feliks	1	San Félix	3684	-32.34631	-58.10094	324
+san feliks idalgo	1	San Félix Hidalgo	2272	18.89888	-98.39908	321
+san feliks rikho	1	San Félix Rijo	2272	18.62028	-98.55028	305
+san felip puehblo	1	San Felipe Pueblo	3657	35.43392	-106.44669	338
+san felipe	0	San Felipe	3715	10.3401	-68.74297	531
+	0	San Felipe	586	-32.74976	-70.72584	477
+	0	San Felipe	2286	21.47882	-101.21581	445
+	0	San Felipe	678	9.90444	-84.1062	440
+	0	San Felipe	1153	14.62304	-91.595	439
+	0	San Felipe	2293	31.02526	-114.84173	422
+	0	San Felipe	2292	25.69278	-103.3825	366
+	0	San Felipe	2559	14.0184	122.9295	349
+	0	San Felipe	2549	15.82608	120.59755	341
+	0	San Felipe	461	17.873	-88.77334	328
+	0	San Felipe	2278	21.56344	-88.23284	326
+	0	San Felipe	2488	8.95118	-79.53726	321
+	0	San Felipe	2496	-5.77044	-79.31372	259
+	1	Mandaluyong City	2562	14.5832	121.0409	567
+	1	Villa Mariano Matamoros	2282	19.32659	-98.37827	382
+	1	Teotlaltzingo	2272	19.23088	-98.50077	379
+	1	San Felipe Jalapa de Díaz	2275	18.0712	-96.53562	379
+	1	San Felipe Usila	2275	17.88546	-96.52684	369
+	1	San Felipe Aztatán	2295	22.38384	-105.41897	366
+	1	San Felipe del Progreso	2269	19.7133	-99.9529	364
+	1	San Felipe Old	2549	15.5014	120.9078	357
+	1	San Felipe Santiago	2269	19.38932	-100.10679	352
+	1	San Felipe Otlaltepec	2272	18.40152	-97.90786	328
+	1	San Felipe Tizapa	2274	15.2768	-92.61329	304
+	1	San Felipe Quiriceo	2286	20.44336	-101.28877	302
+	1	San Felipe de Jesús	2287	29.86255	-110.23868	260
+	2	Poblacion – San Felipe	2549	15.06222	120.07	418
+	2	El Rincón de San Felipe (Tercera Manzana San Felipe)	2294	19.50639	-100.37278	329
+san felipe astatan	1	San Felipe Aztatán	2295	22.38384	-105.41897	366
+san felipe aztatan	0	San Felipe Aztatán	2295	22.38384	-105.41897	366
+san felipe cihualtepec	0	San Felipe Cihualtepec	2275	17.47763	-95.36767	332
+san felipe coamango	0	San Felipe Coamango	2269	19.85902	-99.60675	367
+san felipe cuamango	1	San Felipe Coamango	2269	19.85902	-99.60675	367
+san felipe de hijar	0	San Felipe de Híjar	2288	20.90119	-104.72164	309
+san felipe de iesus	1	San Felipe de Jesús	2287	29.86255	-110.23868	260
+san felipe de ikhar	1	San Felipe de Híjar	2288	20.90119	-104.72164	309
+san felipe de jesus	0	San Felipe de Jesús	2287	29.86255	-110.23868	260
+san felipe de keres	1	San Felipe Pueblo	3657	35.43392	-106.44669	338
+san felipe de los ehrreros	1	San Felipe de los Herreros	2294	19.61701	-102.18128	328
+san felipe de los herreros	0	San Felipe de los Herreros	2294	19.61701	-102.18128	328
+san felipe de neri	1	Albuquerque	3657	35.08449	-106.65114	575
+san felipe de ona	0	San Felipe de Oña	889	-3.46986	-79.15436	100
+san felipe de puehrto plata	1	Puerto Plata	788	19.79344	-70.6884	516
+san felipe de puerto plata	1	Puerto Plata	788	19.79344	-70.6884	516
+san felipe del progreso	0	San Felipe del Progreso	2269	19.7133	-99.9529	364
+san felipe ehl mirasol	1	El Mirasol	2269	19.20207	-99.42191	326
+san felipe el mirasol	1	El Mirasol	2269	19.20207	-99.42191	326
+san felipe hidalgo	0	San Felipe Hidalgo	2272	19.46792	-98.55898	319
+san felipe idalgo	1	San Felipe Hidalgo	2272	19.46792	-98.55898	319
+san felipe ixtacuixtla	1	Villa Mariano Matamoros	2282	19.32659	-98.37827	382
+san felipe jalapa de diaz	0	San Felipe Jalapa de Díaz	2275	18.0712	-96.53562	379
+san felipe jalpa de diaz	1	San Felipe Jalapa de Díaz	2275	18.0712	-96.53562	379
+san felipe khalapa de dias	1	San Felipe Jalapa de Díaz	2275	18.0712	-96.53562	379
+san felipe kiriseo	1	San Felipe Quiriceo	2286	20.44336	-101.28877	302
+san felipe koamango	1	San Felipe Coamango	2269	19.85902	-99.60675	367
+san felipe los alsati kolonija nuehva	1	San Felipe los Alzati (Colonia Nueva)	2294	19.48972	-100.37389	344
+san felipe los alzati colonia nueva	0	San Felipe los Alzati (Colonia Nueva)	2294	19.48972	-100.37389	344
+san felipe neri	1	Mandaluyong City	2562	14.5832	121.0409	567
+san felipe old	0	San Felipe Old	2549	15.5014	120.9078	357
+san felipe orisatlan	1	San Felipe Orizatlán	2273	21.17106	-98.60776	383
+san felipe orizatlan	0	San Felipe Orizatlán	2273	21.17106	-98.60776	383
+san felipe otlaltepec	0	San Felipe Otlaltepec	2272	18.40152	-97.90786	328
+san felipe otlaltepek	1	San Felipe Otlaltepec	2272	18.40152	-97.90786	328
+san felipe pueblo	0	San Felipe Pueblo	3657	35.43392	-106.44669	338
+san felipe pueblo nuevo	0	San Felipe Pueblo Nuevo	2269	19.76778	-99.75833	326
+san felipe puehblo nuehvo	1	San Felipe Pueblo Nuevo	2269	19.76778	-99.75833	326
+san felipe quiriceo	0	San Felipe Quiriceo	2286	20.44336	-101.28877	302
+san felipe santiago	0	San Felipe Santiago	2269	19.38932	-100.10679	352
+san felipe santjago	1	San Felipe Santiago	2269	19.38932	-100.10679	352
+san felipe siualtepek	1	San Felipe Cihualtepec	2275	17.47763	-95.36767	332
+san felipe sultepec	0	San Felipe Sultepec	2282	19.59083	-98.61528	305
+san felipe sultepek	1	San Felipe Sultepec	2282	19.59083	-98.61528	305
+san felipe tejalapam	0	San Felipe Tejalápam	2275	17.11134	-96.8542	337
+san felipe tejalapan	1	San Felipe Tejalápam	2275	17.11134	-96.8542	337
+san felipe tekhalapam	1	San Felipe Tejalápam	2275	17.11134	-96.8542	337
+san felipe teotitlan	0	San Felipe Teotitlán	2269	19.80286	-98.70154	360
+san felipe teotlalcingo	1	Teotlaltzingo	2272	19.23088	-98.50077	379
+san felipe teotlaltzingo	1	Teotlaltzingo	2272	19.23088	-98.50077	379
+san felipe tercera manzana san felipe	2	El Rincón de San Felipe (Tercera Manzana San Felipe)	2294	19.50639	-100.37278	329
+san felipe tilpam	0	San Felipe Tílpam	2275	18.18889	-96.58639	305
+san felipe tisapa	1	San Felipe Tizapa	2274	15.2768	-92.61329	304
+san felipe tizapa	0	San Felipe Tizapa	2274	15.2768	-92.61329	304
+san felipe tlalmimilolpan	0	San Felipe Tlalmimilolpan	2269	19.23773	-99.64354	398
+san felipe tlamimilolpan	1	San Felipe Tlalmimilolpan	2269	19.23773	-99.64354	398
+san felipe tlamimiolpan	1	San Felipe Tlalmimilolpan	2269	19.23773	-99.64354	398
+san felipe torres mochas	1	San Felipe	2286	21.47882	-101.21581	445
+san felipe usila	0	San Felipe Usila	2275	17.88546	-96.52684	369
+san felipe xochiltepec	1	Xochiltepec	2272	18.65095	-98.3445	314
+san felipe zihualtepec	1	San Felipe Cihualtepec	2275	17.47763	-95.36767	332
+san felipeteotitlan	1	San Felipe Teotitlán	2269	19.80286	-98.70154	360
+san feliu de codinas	1	Sant Feliu de Codines	964	41.7	2.16667	100
+san feliu de gishols	1	Sant Feliu de Guíxols	964	41.78333	3.03333	434
+san feliu de gisols	1	Sant Feliu de Guíxols	964	41.78333	3.03333	434
+san feliu de guixols	1	Sant Feliu de Guíxols	964	41.78333	3.03333	434
+san feliu de llobregat	1	Sant Feliu de Llobregat	964	41.38333	2.05	463
+san feliu saserra	1	Sant Feliu Sasserra	964	41.95	2.03333	100
+san felix	0	San Félix	3684	-32.34631	-58.10094	324
+	0	San Félix	2483	8.29325	-81.86916	303
+	1	Nigrán	962	42.14153	-8.80656	426
+	1	Monfero	962	43.33333	-8.01667	339
+	1	San Félix Hidalgo	2272	18.89888	-98.39908	321
+san felix de guayana	1	Ciudad Guayana	3723	8.35122	-62.64102	599
+san felix hidalgo	0	San Félix Hidalgo	2272	18.89888	-98.39908	321
+san felix rijo	0	San Félix Rijo	2272	18.62028	-98.55028	305
+san ferdinando	0	San Ferdinando	1461	40.83342	14.24751	397
+	0	San Ferdinando	1456	38.48403	15.91877	359
+san ferdinando di puglia	0	San Ferdinando di Puglia	1460	41.30263	16.07046	414
+san feripe	1	San Felipe	3715	10.3401	-68.74297	531
+san fermin	0	San Fermín	963	40.37059	-3.68912	407
+san fermo	1	San Fermo della Battaglia	1466	45.80868	9.04744	362
+	2	Berzo San Fermo	1466	45.71938	9.90316	309
+san fermo della battaglia	0	San Fermo della Battaglia	1466	45.80868	9.04744	362
+san fermo della battalja	1	San Fermo della Battaglia	1466	45.80868	9.04744	362
+san fermu	1	Cesana Brianza	1466	45.81678	9.29954	335
+san fernanando	1	San Fernando	947	36.4759	-6.19817	498
+san fernanda	1	San Fernando	3656	34.28195	-118.43897	410
+san fernandas	1	San Fernando	2548	16.61591	120.31663	492
+san fernando	0	San Fernando	2549	15.03425	120.68445	540
+	0	San Fernando	947	36.4759	-6.19817	498
+	0	San Fernando	2548	16.61591	120.31663	492
+	0	San Fernando	2502	-8.39818	-74.53774	483
+	0	San Fernando	3535	10.27969	-61.46835	474
+	0	San Fernando	2267	24.84713	-98.14885	447
+	0	San Fernando	2550	10.1624	123.7076	438
+	0	San Fernando	3656	34.28195	-118.43897	410
+	0	San Fernando	2274	16.87131	-93.20699	399
+	0	San Fernando	2559	13.5656	123.1453	380	Province of Camarines Sur
+	0	San Fernando	2559	12.4833	123.7622	379	Province of Masbate
+	0	San Fernando	2391	13.67755	-86.31486	359
+	0	San Fernando	2547	10.709	123.0695	350	Province of Negros Occidental
+	0	San Fernando	2547	11.4585	123.2499	333	Province of Iloilo
+	0	San Fernando	2555	16.3892	121.1324	332
+	0	San Fernando	646	9.27972	-74.53389	321	9.28° N 74.53° W
+	0	San Fernando	2271	18.26968	-94.88434	316
+	0	San Fernando	1225	14.68333	-89.11667	302
+	0	San Fernando	2553	12.30364	122.60041	100
+	0	San Fernando	646	9.21093	-74.31797	100	9.21° N 74.32° W
+	1	San Fernando de Apure	3732	7.88963	-67.47181	536
+	1	Saint Charles	3634	38.78394	-90.48123	482
+	1	Florissant	3634	38.78922	-90.32261	472
+	2	Aquiles Serdán (San Fernando)	2281	17.80556	-92.48972	366
+san fernando apure	1	San Fernando de Apure	3732	7.88963	-67.47181	536
+san fernando atabapo	1	San Fernando de Atabapo	3729	4.04564	-67.69934	408
+san fernando city	1	San Fernando	2549	15.03425	120.68445	540
+	1	San Fernando	2548	16.61591	120.31663	492
+san fernando de apure	0	San Fernando de Apure	3732	7.88963	-67.47181	536
+san fernando de atabapo	0	San Fernando de Atabapo	3729	4.04564	-67.69934	408
+san fernando de ehnares	1	San Fernando de Henares	963	40.42386	-3.53261	460
+san fernando de enares	1	San Fernando de Henares	963	40.42386	-3.53261	460
+san fernando de florissant	1	Florissant	3634	38.78922	-90.32261	472
+san fernando de henares	0	San Fernando de Henares	963	40.42386	-3.53261	460
+san fernando de henaro	1	San Fernando de Henares	963	40.42386	-3.53261	460
+san fernando de la carolina	1	Carolina	2616	18.38078	-65.95739	523
+san fernando de maldonado	1	Maldonado	3685	-34.89791	-54.95021	501
+san fernando de monte cristi	0	San Fernando de Monte Cristi	784	19.84799	-71.64604	423
+san fernando de monte kristi	1	San Fernando de Monte Cristi	784	19.84799	-71.64604	423
+san fernando de presas	1	San Fernando	2267	24.84713	-98.14885	447
+san fernando del vaje de katamarka	1	Catamarca	137	-28.46957	-65.78524	520
+san fernando del vale de katamarka	1	Catamarca	137	-28.46957	-65.78524	520
+san fernando del valle de catamarca	1	Catamarca	137	-28.46957	-65.78524	520
+san fernando del valle de katamarkae	1	Catamarca	137	-28.46957	-65.78524	520
+san fernando del valye de katamarka	1	Catamarca	137	-28.46957	-65.78524	520
+san fernando i spania	1	San Fernando	947	36.4759	-6.19817	498
+san fernando lakanbalen	1	San Fernando	2549	15.03425	120.68445	540
+	1	San Fernando	2548	16.61591	120.31663	492
+san fernano	0	San Fernano	2495	-5.90139	-77.27083	100
+san ferreol	1	Sant Ferriol	964	42.2	2.66667	185
+san ferunando de apure	1	San Fernando de Apure	3732	7.88963	-67.47181	536
+san ferunando de monte kurisuti	1	San Fernando de Monte Cristi	784	19.84799	-71.64604	423
+san fidenzio	0	San Fidenzio	1462	45.21622	11.51802	278
+	2	Megliadino San Fidenzio	1462	45.21739	11.516	327
+san fili	0	San Fili	1456	39.33971	16.14448	311
+san filipi	1	São Filipe	704	14.8961	-24.49556	400
+san filippo	2	Villa San Filippo	1472	43.25981	13.59337	303
+san filippo del mela	0	San Filippo del Mela	1458	38.17007	15.27338	330
+san fior	1	San Fior di Sopra	1462	45.92219	12.36137	346
+san fior di sopra	0	San Fior di Sopra	1462	45.92219	12.36137	346
+san fiorano	0	San Fiorano	1466	45.13815	9.72063	321
+san fiurenzu	1	Saint-Florent	1017	42.6815	9.30396	321
+san flaro	1	San Floro	1456	38.83799	16.5187	266
+san florean dai cuei	1	San Floriano del Collio	1464	45.98088	13.58875	249
+san florean dal cuei	1	San Floriano del Collio	1464	45.98088	13.58875	249
+san floriano	0	San Floriano	1462	45.51796	10.90817	330
+san floriano del collio	0	San Floriano del Collio	1464	45.98088	13.58875	249
+san floriano olmi	0	San Floriano-Olmi	1462	45.67349	12.33039	357
+san floro	0	San Floro	1456	38.83799	16.5187	266
+san fracisco	1	San Francisco	641	4.97876	-74.2927	345
+san francesco	0	San Francesco	1470	43.77483	11.44842	345
+san francesco al campo	0	San Francesco al Campo	1467	45.22732	7.65479	364
+san francisco	0	San Francisco	3656	37.77493	-122.41942	592
+	0	San Francisco	2561	8.53556	125.95	490	Province of Agusan del Sur
+	0	San Francisco	128	-31.42497	-62.08404	477
+	0	San Francisco	680	9.9938	-84.12742	445
+	0	San Francisco	2549	15.35566	120.84001	429	Province of Nueva Ecija
+	0	San Francisco	3258	13.69408	-88.10407	421
+	0	San Francisco	1228	14.11667	-88.36667	396
+	0	San Francisco	2550	10.6461	124.3816	395	Province of Cebu
+	0	San Francisco	2550	10.16018	124.31098	370	Bohol
+	0	San Francisco	657	1.17644	-76.87838	364
+	0	San Francisco	2549	14.96154	120.54526	360	Province of Pampanga
+	0	San Francisco	1152	16.7978	-89.93507	360
+	0	San Francisco	2271	20.55241	-98.00209	353	Ixhuatlán de Madero
+	0	San Francisco	2269	18.94715	-99.64759	350
+	0	San Francisco	2272	19.77722	-97.32806	349
+	0	San Francisco	2557	13.7911	122.2876	348	Province of Quezon
+	0	San Francisco	2559	13.0367	123.7832	346	13.04° N 123.78° E
+	0	San Francisco	2547	11.31961	122.05051	346
+	0	San Francisco	1232	15.65	-87.05	345
+	0	San Francisco	644	6.11667	-75.98333	345	Betulia
+	0	San Francisco	641	4.97876	-74.2927	345
+	0	San Francisco	2546	10.06	125.16056	343
+	0	San Francisco	2557	13.89806	121.24806	341	Province of Batangas
+	0	San Francisco	2559	12.72472	123.90639	341	Province of Sorsogon
+	0	San Francisco	2561	9.52806	125.48556	336	9.53° N 125.49° E
+	0	San Francisco	2549	15.6289	120.43637	334	Province of Tarlac
+	0	San Francisco	2559	13.31667	123.75	334	13.32° N 123.75° E
+	0	San Francisco	2297	27.645	-113.41917	333
+	0	San Francisco	2479	8.05836	-81.37431	328	Distrito de Soná
+	0	San Francisco	2273	21.01865	-98.48638	327	Huazalingo
+	0	San Francisco	2295	20.90196	-105.41279	326
+	0	San Francisco	2479	8.24541	-80.97368	325	Distrito de San Francisco
+	0	San Francisco	2271	21.2873	-97.95314	324	Chontla
+	0	San Francisco	2273	20.47368	-99.73576	323	Tecozautla
+	0	San Francisco	2270	17.00583	-99.28306	323
+	0	San Francisco	2268	22.07479	-99.86001	320	Rioverde
+	0	San Francisco	2268	21.99897	-101.15915	313	Villa de Arriaga
+	0	San Francisco	2502	-8.27571	-74.64114	310
+	0	San Francisco	2286	21.6337	-101.06007	303
+	0	San Francisco	2268	21.27958	-98.89056	302	Tamazunchale
+	0	San Francisco	2561	9.77694	125.42472	100	9.78° N 125.42° E
+	0	San Francisco	3726	10.55363	-71.70364	100
+	0	San Francisco	644	5.96426	-75.10165	100
+	0	San Francisco	2488	8.99235	-79.50818	100
+	0	San Francisco	2511	-12.62456	-73.78777	100
+	1	San Francisco El Alto	1146	14.9449	-91.4431	476
+	1	Xonacatlán	2269	19.40455	-99.53004	432
+	1	Aurora	2557	13.3476	122.5195	421
+	1	San Francisco Telixtlahuaca	2275	17.29627	-96.90478	403
+	1	San Francisco del Valle	1225	14.43542	-88.95608	399
+	1	San Francisco Zacacalco	2269	19.92874	-98.98188	387
+	1	San Francisco de Ojuera	1231	14.75	-88.18333	385
+	1	Luis Moya	2289	22.43237	-102.24864	380
+	1	Cuetzalan	2272	20.01766	-97.52277	376
+	1	Angamacutiro de la Unión	2294	20.15062	-101.71024	370
+	1	Atexcatzingo	2282	19.46882	-98.14716	365
+	1	San Francisco del Oro	2290	26.8632	-105.84838	363
+	1	Altos de San Francisco	2480	8.86167	-79.79	361
+	1	San Francisco del Monte de Oro	133	-32.60029	-66.12713	352
+	1	Tepeyanco	2282	19.24558	-98.23409	351
+	1	San Francisco Tepexoxuca	2269	19.05957	-99.5477	350
+	1	Sant Francesc de Formentera	953	38.70566	1.42893	343
+	1	San Francisco Curungueo	2294	19.46406	-100.34355	343
+	1	San Francisco Peribán	2294	19.55612	-102.39855	331
+	1	San Francisco Cheje	2269	19.68264	-99.75191	328
+	1	San Francisco Grande	2278	20.70063	-88.47322	321
+	1	San Francisco Coatlán	2275	16.18175	-96.76099	320
+	1	San Francisco de Guzmán	2269	19.62028	-99.77472	320
+	1	San Francisco Oxtotilpan	2269	19.16849	-99.90176	316
+	1	San Francisco de Rivas	2288	20.34092	-102.57194	315
+	1	San Francisco de Arriba	2285	25.7503	-103.15739	307
+	1	San Francisco Logueche	2275	16.3537	-96.37753	304
+	1	San Francisco Sola	2275	16.51556	-96.9744	303
+	1	San Francisco Ozolotepec	2275	16.10032	-96.22071	294
+	1	San Francisco Chindúa	2275	17.42873	-97.31218	288
+	1	San Pedro Jaltepetongo	2275	17.6877	-97.03515	267
+	1	Ixtacamaxtitlán	2272	19.62352	-97.81539	253
+	1	San Francisco Cajonos	2275	17.17055	-96.25026	244
+	1	San Francisco Libre	2395	12.50497	-86.29942	100
+	1	San Francisco del Norte	2394	13.19921	-86.77101	100
+	1	San Francisco de Onzole	874	0.88721	-79.07775	100
+	1	Abdón Calderón	884	-1.02979	-80.34285	100
+	2	South San Francisco	3656	37.65466	-122.40775	483
+	2	Villa de San Francisco	1221	14.16667	-86.96667	403
+	2	Prados San Francisco	2269	19.72154	-99.08366	342
+	2	Valle San Francisco	2395	12.5248	-86.28872	335
+	2	Cerro de San Francisco	2269	19.37038	-99.35162	318
+	2	Ejido Palma (Ejido San Francisco)	2269	19.56889	-99.40889	313
+	2	Colonia San Francisco (San Francisco)	2289	22.30361	-101.82056	312
+	2	Loma de San Francisco	2269	19.28333	-99.80917	310
+	2	Occidente (San Francisco)	2281	18.3313	-93.25238	309
+	2	Praderas de San Francisco	2276	25.81833	-100.4025	309
+	2	Estación de San Francisco	2286	21.03722	-101.82472	306
+	2	Rinconadas de San Francisco	2273	20.06611	-98.76806	301
+	2	Colonia San Francisco	2277	18.89611	-98.90361	301
+san francisco acuautla	0	San Francisco Acuautla	2269	19.34671	-98.85553	445
+san francisco altepexi	1	Altepexi	2272	18.37035	-97.29966	426
+san francisco atezcatzinco	1	Atexcatzingo	2282	19.46882	-98.14716	365
+san francisco atotonilco	0	San Francisco Atotonilco	2273	20.19472	-98.15167	320
+san francisco ayotuzco	0	San Francisco Ayotuzco	2269	19.36583	-99.35694	354
+san francisco banos de agua caliente	0	San Francisco (Baños de Agua Caliente)	2286	21.07389	-101.47278	331
+san francisco becerra	1	San Francisco de Becerra	1219	14.63333	-86.1	338
+san francisco borja	1	San Francisco de Borja	2290	27.90106	-106.68346	307
+san francisco cajonos	0	San Francisco Cajonos	2275	17.17055	-96.25026	244
+san francisco chalchihuapan	0	San Francisco Chalchihuapan	2269	19.77	-99.82167	334
+san francisco cheje	0	San Francisco Cheje	2269	19.68264	-99.75191	328
+san francisco chimalpa	0	San Francisco Chimalpa	2269	19.44258	-99.34253	395
+san francisco chimapla	1	San Francisco Chimalpa	2269	19.44258	-99.34253	395
+san francisco chindua	0	San Francisco Chindúa	2275	17.42873	-97.31218	288
+san francisco coacalco	0	San Francisco Coacalco	2269	19.62962	-99.10448	544
+san francisco coapan	1	San Francisco Cuapa	2272	19.06835	-98.36562	342
+san francisco coatlan	0	San Francisco Coatlán	2275	16.18175	-96.76099	320
+san francisco coaxusco	0	San Francisco Coaxusco	2269	19.26809	-99.6226	410
+san francisco coray	1	San Francisco de Coray	1235	13.66139	-87.53278	399
+san francisco cozoaltepec	0	San Francisco Cozoaltepec	2275	15.81476	-96.72396	333
+san francisco cuapa	0	San Francisco Cuapa	2272	19.06835	-98.36562	342
+san francisco cuautlancingo	0	San Francisco Cuautlancingo	2272	18.9969	-97.41491	343
+san francisco cuautlanzingo	1	San Francisco Cuautlancingo	2272	18.9969	-97.41491	343
+san francisco cuaxusco	1	San Francisco Coaxusco	2269	19.26809	-99.6226	410
+san francisco cuaxuxco	1	San Francisco Coaxusco	2269	19.26809	-99.6226	410
+san francisco cuayalab	0	San Francisco Cuayalab	2268	21.7326	-98.71754	323
+san francisco cuexcontl	1	San Francisco Cuexcontzi	2282	19.32023	-97.71092	301
+san francisco cuexcontzi	0	San Francisco Cuexcontzi	2282	19.32023	-97.71092	301
+san francisco curungueo	0	San Francisco Curungueo	2294	19.46406	-100.34355	343
+san francisco de albuquerque	1	Albuquerque	3657	35.08449	-106.65114	575
+san francisco de arriba	0	San Francisco de Arriba	2285	25.7503	-103.15739	307
+san francisco de asis	0	San Francisco de Asís	2288	20.59694	-102.56361	372
+	2	Colonia San Francisco de Asís	2269	19.57861	-99.75444	325
+san francisco de becerra	0	San Francisco de Becerra	1219	14.63333	-86.1	338
+san francisco de borja	0	San Francisco De Borja	2507	-12.08911	-76.99876	502
+	0	San Francisco de Borja	2290	27.90106	-106.68346	307
+san francisco de borjas	1	San Francisco de Borja	2290	27.90106	-106.68346	307
+san francisco de caleta	1	San Francisco	2488	8.99235	-79.50818	100
+san francisco de campeche	1	Campeche	2284	19.84073	-90.51676	534
+san francisco de chanar	1	San Francisco del Chañar	128	-29.7883	-63.94411	332
+san francisco de chinimbimi	0	San Francisco de Chinimbimi	871	-2.67913	-78.2145	100
+san francisco de conchos	0	San Francisco de Conchos	2290	27.58804	-105.33439	282
+san francisco de cones	0	San Francisco de Cones	1225	14.51667	-88.9	303
+san francisco de coray	0	San Francisco de Coray	1235	13.66139	-87.53278	399
+san francisco de cuaginiquilapa	1	San Francisco del Norte	2394	13.19921	-86.77101	100
+san francisco de cuajiniquilapa	1	San Francisco del Norte	2394	13.19921	-86.77101	100
+san francisco de cuapa	0	San Francisco de Cuapa	2393	12.26875	-85.38205	338
+san francisco de duran	0	San Francisco de Durán	2286	21.00437	-101.62083	337
+san francisco de guaniquilapa	1	San Francisco del Norte	2394	13.19921	-86.77101	100
+san francisco de guemez	1	Güémez	2267	23.91862	-99.0062	329
+san francisco de guzman	0	San Francisco de Guzmán	2269	19.62028	-99.77472	320
+san francisco de heredia	1	Heredia	680	9.99872	-84.11587	434
+san francisco de hoaizonte	1	San Francisco de Horizonte (Horizonte)	2292	25.9369	-103.41688	322
+san francisco de horizonte horizonte	0	San Francisco de Horizonte (Horizonte)	2292	25.9369	-103.41688	322
+san francisco de la caleta	1	San Francisco	2488	8.99235	-79.50818	100
+san francisco de la palma	0	San Francisco de la Palma	2283	20.66028	-100.51528	326
+san francisco de la paz	0	San Francisco de la Paz	1219	14.9	-86.2	373
+san francisco de laishi	0	San Francisco de Laishi	120	-26.24399	-58.62962	364
+san francisco de los adame	1	Luis Moya	2289	22.43237	-102.24864	380
+san francisco de los ranchos	1	San Francisco Oxtotilpan	2269	19.16849	-99.90176	316
+san francisco de los romo	0	San Francisco de los Romo	2298	22.07209	-102.27216	421
+san francisco de los romos	1	San Francisco de los Romo	2298	22.07209	-102.27216	421
+san francisco de macoris	0	San Francisco de Macorís	786	19.29377	-70.25285	510
+san francisco de milagro	1	Milagro	880	-2.13396	-79.59337	513
+san francisco de mostazal	0	San Francisco de Mostazal	593	-33.98219	-70.7104	408
+san francisco de natabuela	0	San Francisco de Natabuela	882	0.3384	-78.19378	100
+san francisco de ojuera	0	San Francisco de Ojuera	1231	14.75	-88.18333	385
+san francisco de onzole	0	San Francisco de Onzole	874	0.88721	-79.07775	100
+san francisco de paula	0	San Francisco de Paula	684	23.06325	-82.29619	316
+san francisco de quajiniquilapa	1	San Francisco del Norte	2394	13.19921	-86.77101	100
+san francisco de quito	1	Quito	878	-0.22985	-78.52495	674
+san francisco de ravacayco	0	San Francisco de Ravacayco	2511	-14.997	-73.35132	226
+san francisco de rivas	0	San Francisco de Rivas	2288	20.34092	-102.57194	315
+san francisco de romos	1	San Francisco de los Romo	2298	22.07209	-102.27216	421
+san francisco de sangaltayco	1	San Francisco de Sangayaico	2513	-13.79523	-75.24816	100
+san francisco de sangayaico	0	San Francisco de Sangayaico	2513	-13.79523	-75.24816	100
+san francisco de satipo	1	Satipo	2508	-11.25222	-74.63861	419
+san francisco de tacuichamona	0	San Francisco de Tacuichamona	2291	24.36124	-107.07704	305
+san francisco de yare	0	San Francisco de Yare	3728	10.17793	-66.74649	100
+san francisco de yojoa	0	San Francisco de Yojoa	1218	15.01442	-87.9716	439
+san francisco del carnerico	1	San Francisco Libre	2395	12.50497	-86.29942	100
+san francisco del carnicero	1	San Francisco Libre	2395	12.50497	-86.29942	100
+san francisco del chanar	0	San Francisco del Chañar	128	-29.7883	-63.94411	332
+san francisco del mar	0	San Francisco del Mar	2275	16.33987	-94.51529	368
+	1	San Francisco del Mar Viejo	2275	16.23185	-94.63297	361
+san francisco del mar viejo	0	San Francisco del Mar Viejo	2275	16.23185	-94.63297	361
+san francisco del mezquital	0	San Francisco del Mezquital	2292	23.47335	-104.39589	324
+san francisco del monte	1	Del Monte	2557	14.6418	121.0177	404
+san francisco del monte de oro	0	San Francisco del Monte de Oro	133	-32.60029	-66.12713	352
+san francisco del norte	0	San Francisco del Norte	2394	13.19921	-86.77101	100
+san francisco del oro	0	San Francisco del Oro	2290	26.8632	-105.84838	363
+san francisco del rancho de taos	1	Ranchos de Taos	3657	36.35864	-105.60946	340
+san francisco del rincon	0	San Francisco del Rincón	2286	21.01889	-101.85844	485
+san francisco del sur	1	São Francisco do Sul	374	-26.24333	-48.63806	472
+san francisco del valle	0	San Francisco del Valle	1225	14.43542	-88.95608	399
+san francisco del vergel	0	San Francisco del Vergel	875	-4.67844	-79.0455	100
+san francisco el alto	0	San Francisco El Alto	1146	14.9449	-91.4431	476
+san francisco el calvito	0	San Francisco (El Calvito)	2274	16.32167	-92.56194	338
+san francisco gotera	1	San Francisco	3258	13.69408	-88.10407	421
+san francisco grande	0	San Francisco Grande	2278	20.70063	-88.47322	321
+san francisco huehuetlan	0	San Francisco Huehuetlán	2275	18.19703	-96.94791	239
+san francisco independencia santa maria aserradero	0	San Francisco Independencia (Santa María Aserradero)	2272	19.06889	-97.43028	342
+san francisco ixhuatan	0	San Francisco Ixhuatan	2275	16.35109	-94.48402	373
+san francisco ixtlahuaca	1	San Francisco de Guzmán	2269	19.62028	-99.77472	320
+san francisco jacona	0	San Francisco Jaconá	2274	17.26278	-93.0325	312
+san francisco jaltepetongo	0	San Francisco Jaltepetongo	2275	17.38594	-97.26344	244
+	1	San Pedro Jaltepetongo	2275	17.6877	-97.03515	267
+san francisco javier	0	San Francisco Javier	2292	23.72609	-104.03431	323
+	0	San Francisco Javier	2275	17.02861	-96.7775	307
+	1	Sant Francesc de Formentera	953	38.70566	1.42893	343
+	1	Ncue	1118	2.01643	10.47066	323
+san francisco koben	0	San Francisco Kobén	2284	19.9154	-90.41549	302
+san francisco la albarrada	2	La Albarrada (San Francisco la Albarrada)	2269	19.0675	-100.07528	306
+san francisco la paz	1	San Francisco de la Paz	1219	14.9	-86.2	373
+san francisco la union	0	San Francisco la Unión	1138	14.9235	-91.54157	307
+san francisco lachigolo	0	San Francisco Lachigoló	2275	17.0153	-96.5991	352
+san francisco lempira	1	San Francisco	1228	14.11667	-88.36667	396
+san francisco libre	0	San Francisco Libre	2395	12.50497	-86.29942	100
+san francisco logueche	0	San Francisco Logueche	2275	16.3537	-96.37753	304
+san francisco loqueche	1	San Francisco Logueche	2275	16.3537	-96.37753	304
+san francisco loxicha	0	San Francisco Loxicha	2275	15.90658	-96.61295	302
+san francisco magu	0	San Francisco Magú	2269	19.68893	-99.35561	370
+san francisco mata clara	0	San Francisco (Mata Clara)	2271	18.81444	-96.74611	333
+san francisco mazapa	0	San Francisco Mazapa	2269	19.69113	-98.83415	353
+san francisco menendez	0	San Francisco Menéndez	3253	13.84306	-90.01583	311
+san francisco mihualtepec	0	San Francisco Mihualtepec	2269	19.24413	-100.09652	337
+san francisco mixtla	1	Mixtla	2272	18.90502	-97.89554	316
+san francisco motozintla	1	Motozintla de Mendoza	2274	15.36419	-92.24727	438
+san francisco nacaxtle	0	San Francisco Nacaxtle	2271	19.11083	-96.59583	303
+san francisco nuxano	0	San Francisco Nuxaño	2275	17.3806	-97.34416	257
+san francisco ocotlan	0	San Francisco Ocotlán	2272	19.13411	-98.28345	407
+san francisco ojuera	1	San Francisco de Ojuera	1231	14.75	-88.18333	385
+san francisco ostutla	1	San Francisco Oztutla	2270	17.96135	-98.98535	315
+san francisco oxtotilpan	0	San Francisco Oxtotilpan	2269	19.16849	-99.90176	316
+san francisco oxtutla	1	San Francisco Oztutla	2270	17.96135	-98.98535	315
+san francisco ozolotepec	0	San Francisco Ozolotepec	2275	16.10032	-96.22071	294
+san francisco ozomatlan	0	San Francisco Ozomatlán	2270	17.92537	-99.33902	315
+san francisco oztutla	0	San Francisco Oztutla	2270	17.96135	-98.98535	315
+san francisco pajague	1	Pojoaque	3657	35.8928	-106.02308	328
+san francisco periban	0	San Francisco Peribán	2294	19.55612	-102.39855	331
+san francisco pichataro	0	San Francisco Pichátaro	2294	19.57266	-101.80688	370
+san francisco pujiltic	0	San Francisco Pujiltic	2274	16.27922	-92.45319	385
+san francisco putla	0	San Francisco Putla	2269	19.12778	-99.63556	354
+san francisco san francisco	2	Colonia San Francisco (San Francisco)	2289	22.30361	-101.82056	312
+san francisco sola	0	San Francisco Sola	2275	16.51556	-96.9744	303
+san francisco solis	0	San Francisco Solís	2269	19.92905	-100.04582	305
+san francisco soyaniquilpan	0	San Francisco Soyaniquilpan	2269	20.0129	-99.52706	363
+san francisco suc tuc	1	Suc-Tuc	2284	19.7124	-90.03731	308
+san francisco tecoxpa	0	San Francisco Tecoxpa	2280	19.19167	-99.00639	406
+san francisco telixtlahuaca	0	San Francisco Telixtlahuaca	2275	17.29627	-96.90478	403
+san francisco temetzontla	0	San Francisco Temetzontla	2282	19.35028	-98.28861	336
+san francisco tenopalco	0	San Francisco Tenopalco	2269	19.71288	-99.11688	354
+san francisco tepeolulco	0	San Francisco Tepeolulco	2269	19.83291	-99.98834	384
+san francisco tepexoxica	1	San Francisco Tepexoxuca	2269	19.05957	-99.5477	350
+san francisco tepexoxuca	0	San Francisco Tepexoxuca	2269	19.05957	-99.5477	350
+san francisco tepeyanco	1	Tepeyanco	2282	19.24558	-98.23409	351
+san francisco tepeyecac	0	San Francisco Tepeyecac	2272	19.24861	-98.43833	361
+san francisco tepoiaco	1	Cuautitlán Izcalli	2269	19.64388	-99.21598	574
+san francisco tesistan	0	San Francisco Tesistán	2288	20.79729	-103.47712	450
+san francisco tetetla	0	San Francisco Tetetla	2269	19.11614	-99.60028	336
+san francisco tetlanohca	1	San Francisco Tetlanohcan	2282	19.2602	-98.1637	399
+	1	Tetlanohcán	2282	19.2603	-98.16433	399
+san francisco tetlanohcan	0	San Francisco Tetlanohcan	2282	19.2602	-98.1637	399
+san francisco tlacuilohcan	0	San Francisco Tlacuilohcan	2282	19.40167	-98.19278	330
+san francisco tlahuelompa	2	Tlahuelompa (San Francisco Tlahuelompa)	2273	20.65082	-98.57522	301
+san francisco tlalcilalcalpa	1	San Francisco Tlalcilalcalpan	2269	19.29329	-99.76801	422
+san francisco tlalcilalcalpan	0	San Francisco Tlalcilalcalpan	2269	19.29329	-99.76801	422
+san francisco tlaloc	0	San Francisco Tláloc	2272	19.36972	-98.47722	316
+san francisco tlaltica	0	San Francisco Tlaltica	2269	19.65833	-98.775	332
+san francisco tutla	0	San Francisco Tutla	2275	17.07092	-96.6681	352
+san francisco uricho	0	San Francisco Uricho	2294	19.5712	-101.7158	327
+san francisco xavier	1	Albuquerque	3657	35.08449	-106.65114	575
+san francisco xochicuaulta	1	San Francisco Xochicuautla	2269	19.37286	-99.44531	356
+san francisco xochicuautla	0	San Francisco Xochicuautla	2269	19.37286	-99.44531	356
+san francisco xonacatlan	1	Xonacatlán	2269	19.40455	-99.53004	432
+san francisco yojoa	1	San Francisco de Yojoa	1218	15.01442	-87.9716	439
+san francisco zacacalco	0	San Francisco Zacacalco	2269	19.92874	-98.98188	387
+san francisco zacapexpan	0	San Francisco Zacapexpan	2272	19.88028	-97.59611	332
+san francisco zapotitlan	0	San Francisco Zapotitlán	1137	14.58939	-91.52144	435
+san francisco zentlalpan	0	San Francisco Zentlalpan	2269	19.14908	-98.78614	326
+san francisco zentlapa	1	San Francisco Zentlalpan	2269	19.14908	-98.78614	326
+san franciscu	1	San Francisco	3656	37.77493	-122.41942	592
+san francisko	1	San Francisco	3656	37.77493	-122.41942	592
+	1	San Francisco	128	-31.42497	-62.08404	477
+	1	San Francisco	3258	13.69408	-88.10407	421
+	1	San Francisco Zacacalco	2269	19.92874	-98.98188	387
+	1	San Francisco	2271	20.55241	-98.00209	353	Ixhuatlán de Madero
+	1	San Francisco	2269	18.94715	-99.64759	350
+	1	San Francisco	2272	19.77722	-97.32806	349
+	1	San Francisco	2297	27.645	-113.41917	333
+	1	San Francisco Cheje	2269	19.68264	-99.75191	328
+	1	San Francisco	2273	21.01865	-98.48638	327	Huazalingo
+	1	San Francisco	2295	20.90196	-105.41279	326
+	1	San Francisco	2271	21.2873	-97.95314	324	Chontla
+	1	San Francisco	2273	20.47368	-99.73576	323	Tecozautla
+	1	San Francisco	2270	17.00583	-99.28306	323
+	1	San Francisco	2268	22.07479	-99.86001	320	Rioverde
+	1	San Francisco	2268	21.99897	-101.15915	313	Villa de Arriaga
+	1	San Francisco	2286	21.6337	-101.06007	303
+	1	San Francisco	2268	21.27958	-98.89056	302	Tamazunchale
+san francisko ajotusko	1	San Francisco Ayotuzco	2269	19.36583	-99.35694	354
+san francisko atotonilko	1	San Francisco Atotonilco	2273	20.19472	-98.15167	320
+san francisko banos de agua kaliente	1	San Francisco (Baños de Agua Caliente)	2286	21.07389	-101.47278	331
+san francisko chalchiuapan	1	San Francisco Chalchihuapan	2269	19.77	-99.82167	334
+san francisko chimalpa	1	San Francisco Chimalpa	2269	19.44258	-99.34253	395
+san francisko chindua	1	San Francisco Chindúa	2275	17.42873	-97.31218	288
+san francisko de arriba	1	San Francisco de Arriba	2285	25.7503	-103.15739	307
+san francisko de asis	1	San Francisco de Asís	2288	20.59694	-102.56361	372
+san francisko de borkha	1	San Francisco de Borja	2290	27.90106	-106.68346	307
+san francisko de duran	1	San Francisco de Durán	2286	21.00437	-101.62083	337
+san francisko de gusman	1	San Francisco de Guzmán	2269	19.62028	-99.77472	320
+san francisko de konchos	1	San Francisco de Conchos	2290	27.58804	-105.33439	282
+san francisko de la palma	1	San Francisco de la Palma	2283	20.66028	-100.51528	326
+san francisko de los romo	1	San Francisco de los Romo	2298	22.07209	-102.27216	421
+san francisko de orisonte orisonte	1	San Francisco de Horizonte (Horizonte)	2292	25.9369	-103.41688	322
+san francisko de rivas	1	San Francisco de Rivas	2288	20.34092	-102.57194	315
+san francisko de takuichamona	1	San Francisco de Tacuichamona	2291	24.36124	-107.07704	305
+san francisko del chanar	1	San Francisco del Chañar	128	-29.7883	-63.94411	332
+san francisko del mar	1	San Francisco del Mar	2275	16.33987	-94.51529	368
+san francisko del mar vekho	1	San Francisco del Mar Viejo	2275	16.23185	-94.63297	361
+san francisko del meskital	1	San Francisco del Mezquital	2292	23.47335	-104.39589	324
+san francisko del monte de oro	1	San Francisco del Monte de Oro	133	-32.60029	-66.12713	352
+san francisko del oro	1	San Francisco del Oro	2290	26.8632	-105.84838	363
+san francisko del rinkon	1	San Francisco del Rincón	2286	21.01889	-101.85844	485
+san francisko ehl kalvito	1	San Francisco (El Calvito)	2274	16.32167	-92.56194	338
+san francisko grande	1	San Francisco Grande	2278	20.70063	-88.47322	321
+san francisko iksuatan	1	San Francisco Ixhuatan	2275	16.35109	-94.48402	373
+san francisko independensija santa marija aserradero	1	San Francisco Independencia (Santa María Aserradero)	2272	19.06889	-97.43028	342
+san francisko kakhonos	1	San Francisco Cajonos	2275	17.17055	-96.25026	244
+san francisko khakona	1	San Francisco Jaconá	2274	17.26278	-93.0325	312
+san francisko khaltepetongo	1	San Francisco Jaltepetongo	2275	17.38594	-97.26344	244
+san francisko khavier	1	San Francisco Javier	2292	23.72609	-104.03431	323
+	1	San Francisco Javier	2275	17.02861	-96.7775	307
+san francisko koatlan	1	San Francisco Coatlán	2275	16.18175	-96.76099	320
+san francisko koben	1	San Francisco Kobén	2284	19.9154	-90.41549	302
+san francisko kosoaltepek	1	San Francisco Cozoaltepec	2275	15.81476	-96.72396	333
+san francisko ksochikuautla	1	San Francisco Xochicuautla	2269	19.37286	-99.44531	356
+san francisko kuajalab	1	San Francisco Cuayalab	2268	21.7326	-98.71754	323
+san francisko kuapa	1	San Francisco Cuapa	2272	19.06835	-98.36562	342
+san francisko kuautlansingo	1	San Francisco Cuautlancingo	2272	18.9969	-97.41491	343
+san francisko kuekskontsi	1	San Francisco Cuexcontzi	2282	19.32023	-97.71092	301
+san francisko kurungeo	1	San Francisco Curungueo	2294	19.46406	-100.34355	343
+san francisko lachigolo	1	San Francisco Lachigoló	2275	17.0153	-96.5991	352
+san francisko logeche	1	San Francisco Logueche	2275	16.3537	-96.37753	304
+san francisko loksicha	1	San Francisco Loxicha	2275	15.90658	-96.61295	302
+san francisko magu	1	San Francisco Magú	2269	19.68893	-99.35561	370
+san francisko makushpana	1	Macuspana	2281	17.76052	-92.59539	451
+san francisko masapa	1	San Francisco Mazapa	2269	19.69113	-98.83415	353
+san francisko mata klara	1	San Francisco (Mata Clara)	2271	18.81444	-96.74611	333
+san francisko miualtepek	1	San Francisco Mihualtepec	2269	19.24413	-100.09652	337
+san francisko nakakstle	1	San Francisco Nacaxtle	2271	19.11083	-96.59583	303
+san francisko nuksano	1	San Francisco Nuxaño	2275	17.3806	-97.34416	257
+san francisko okotlan	1	San Francisco Ocotlán	2272	19.13411	-98.28345	407
+san francisko okstotilpan	1	San Francisco Oxtotilpan	2269	19.16849	-99.90176	316
+san francisko okstutla	1	San Francisco Oztutla	2270	17.96135	-98.98535	315
+san francisko osolotepek	1	San Francisco Ozolotepec	2275	16.10032	-96.22071	294
+san francisko osomatlan	1	San Francisco Ozomatlán	2270	17.92537	-99.33902	315
+san francisko periban	1	San Francisco Peribán	2294	19.55612	-102.39855	331
+san francisko pichataro	1	San Francisco Pichátaro	2294	19.57266	-101.80688	370
+san francisko pukhiltik	1	San Francisco Pujiltic	2274	16.27922	-92.45319	385
+san francisko putla	1	San Francisco Putla	2269	19.12778	-99.63556	354
+san francisko sakapekspan	1	San Francisco Zacapexpan	2272	19.88028	-97.59611	332
+san francisko sola	1	San Francisco Sola	2275	16.51556	-96.9744	303
+san francisko solis	1	San Francisco Solís	2269	19.92905	-100.04582	305
+san francisko tekokspa	1	San Francisco Tecoxpa	2280	19.19167	-99.00639	406
+san francisko telikstlauaka	1	San Francisco Telixtlahuaca	2275	17.29627	-96.90478	403
+san francisko temetsontla	1	San Francisco Temetzontla	2282	19.35028	-98.28861	336
+san francisko tenopalko	1	San Francisco Tenopalco	2269	19.71288	-99.11688	354
+san francisko tepejekak	1	San Francisco Tepeyecac	2272	19.24861	-98.43833	361
+san francisko tepeksoksika	1	San Francisco Tepexoxuca	2269	19.05957	-99.5477	350
+san francisko tepeolulko	1	San Francisco Tepeolulco	2269	19.83291	-99.98834	384
+san francisko tetetla	1	San Francisco Tetetla	2269	19.11614	-99.60028	336
+san francisko tetlanokan	1	San Francisco Tetlanohcan	2282	19.2602	-98.1637	399
+san francisko tlakuilokan	1	San Francisco Tlacuilohcan	2282	19.40167	-98.19278	330
+san francisko tlalok	1	San Francisco Tláloc	2272	19.36972	-98.47722	316
+san francisko tlalsilalkalpan	1	San Francisco Tlalcilalcalpan	2269	19.29329	-99.76801	422
+san francisko tlaltika	1	San Francisco Tlaltica	2269	19.65833	-98.775	332
+san francisko tutla	1	San Francisco Tutla	2275	17.07092	-96.6681	352
+san francisko ueuetlan	1	San Francisco Huehuetlán	2275	18.19703	-96.94791	239
+san francisko uricho	1	San Francisco Uricho	2294	19.5712	-101.7158	327
+san francyska	1	San Francisco	3656	37.77493	-122.41942	592
+san frankisko de borkha	1	San Francisco De Borja	2507	-12.08911	-76.99876	502
+san fransesch	1	San Francesco al Campo	1467	45.22732	7.65479	364
+san fransico papalotla	1	Papalotla	2282	19.16861	-98.20389	436
+san fransisco	1	San Francisco	3656	37.77493	-122.41942	592
+san fransiskas	1	San Francisco	3656	37.77493	-122.41942	592
+	1	San Francisco	128	-31.42497	-62.08404	477
+san fransisko	1	San Francisco	3656	37.77493	-122.41942	592
+	1	San Francisco	128	-31.42497	-62.08404	477
+	1	San Francisco	3258	13.69408	-88.10407	421
+san fransisko akvautla	1	San Francisco Acuautla	2269	19.34671	-98.85553	445
+san fransisko de laishi	1	San Francisco de Laishi	120	-26.24399	-58.62962	364
+san fransisko de makoris	1	San Francisco de Macorís	786	19.29377	-70.25285	510
+san fransisko del chanar	1	San Francisco del Chañar	128	-29.7883	-63.94411	332
+san fransisko del monte de oro	1	San Francisco del Monte de Oro	133	-32.60029	-66.12713	352
+san fransisku	1	São Francisco	378	-15.94861	-44.86444	475
+san fransisku di asis	1	São Francisco de Assis	380	-29.55028	-55.13111	426
+san fransisku di paula	1	São Francisco de Paula	380	-29.44806	-50.58361	434
+san fransisku du konde	1	São Francisco do Conde	369	-12.6275	-38.68	459
+san fransisku du sul	1	São Francisco do Sul	374	-26.24333	-48.63806	472
+san fransisku du uehsti	1	São Francisco do Oeste	364	-5.975	-38.15167	362	5.97° S 38.15° W
+san fransskw ڈy mkwrys	1	San Francisco de Macorís	786	19.29377	-70.25285	510
+san fransskw ڈyl chanar	1	San Francisco del Chañar	128	-29.7883	-63.94411	332
+san fransskw ڈyl mwnٹے ڈے awrw	1	San Francisco del Monte de Oro	133	-32.60029	-66.12713	352
+san fransskw ڈے layshy	1	San Francisco de Laishi	120	-26.24399	-58.62962	364
+san fransskw ډy layshy	1	San Francisco de Laishi	120	-26.24399	-58.62962	364
+san fransskw ډyl chanar	1	San Francisco del Chañar	128	-29.7883	-63.94411	332
+san fransskw ډyl mwntے ډے awrw	1	San Francisco del Monte de Oro	133	-32.60029	-66.12713	352
+san fransyskۆ	1	San Francisco	3656	37.77493	-122.41942	592
+san frantzisko	1	San Francisco	3656	37.77493	-122.41942	592
+san fratello	0	San Fratello	1458	38.01556	14.59818	360
+san frnandw dy mwntې krysty	1	San Fernando de Monte Cristi	784	19.84799	-71.64604	423
+san frnandw ڈy apywr	1	San Fernando de Apure	3732	7.88963	-67.47181	536
+san frnanڈw	1	San Fernando	3535	10.27969	-61.46835	474
+san frnanڈw ڈy mwnٹے krsty	1	San Fernando de Monte Cristi	784	19.84799	-71.64604	423
+san fructuoso	1	Tacuarembó	3679	-31.71882	-55.97925	478
+	1	Sant Fruitós de Bages	964	41.75	1.86667	100
+san fructuoso de bages	1	Sant Fruitós de Bages	964	41.75	1.86667	100
+san frutos	1	Sant Fruitós de Bages	964	41.75	1.86667	100
+san fuan de ra maguana	1	San Juan de la Maguana	793	18.8064	-71.22626	486
+san fuan de rosu morosu	1	San Juan de los Morros	3714	9.91246	-67.35398	521
+san furanshisuko de makorisu	1	San Francisco de Macorís	786	19.29377	-70.25285	510
+san gaban	1	Lanlacuni Bajo	2504	-13.43862	-70.40236	100
+san gabriehl	1	San Gabriel	3656	34.09611	-118.10583	461
+san gabriel	0	San Gabriel	3656	34.09611	-118.10583	461
+	0	San Gabriel	883	0.59354	-77.83066	416
+	0	San Gabriel	2559	13.56667	123.1	371
+	0	San Gabriel	2548	16.67556	120.40306	367
+	0	San Gabriel	2288	19.74795	-103.76731	366
+	0	San Gabriel	2288	21.01847	-103.01426	364	Cuquío
+	0	San Gabriel	1137	14.51076	-91.50745	362
+	0	San Gabriel	2273	20.17307	-99.33564	341
+	0	San Gabriel	2286	21.13222	-100.83423	314
+	1	San Gabriel Mixtepec	2275	16.09593	-97.08237	355
+	1	San Gabriel First	2548	15.7665	120.45655	348
+	1	San Gabriel y San Ignacio	2286	20.44015	-101.60842	306
+	1	San Gabriel Azteca	2273	19.88024	-98.61532	301
+	2	South San Gabriel	3656	34.04915	-118.09462	391
+	2	East San Gabriel	3656	34.113	-118.085	387
+	2	El Palmar (San Gabriel)	2274	16.84556	-93.01639	317
+	2	La Palmita (La Palmita de San Gabriel)	2286	20.49806	-100.87806	307
+san gabriel asteka	1	San Gabriel Azteca	2273	19.88024	-98.61532	301
+san gabriel azteca	0	San Gabriel Azteca	2273	19.88024	-98.61532	301
+san gabriel chilac	0	San Gabriel Chilac	2272	18.32596	-97.34697	408
+san gabriel chilak	1	San Gabriel Chilac	2272	18.32596	-97.34697	408
+san gabriel first	0	San Gabriel First	2548	15.7665	120.45655	348
+san gabriel i san ignasio	1	San Gabriel y San Ignacio	2286	20.44015	-101.60842	306
+san gabriel ikstla	1	San Gabriel Ixtla	2269	19.25881	-100.12446	321
+san gabriel ixtla	0	San Gabriel Ixtla	2269	19.25881	-100.12446	321
+san gabriel las palmas	0	San Gabriel las Palmas	2277	18.61417	-99.34694	348
+san gabriel mikstepek	1	San Gabriel Mixtepec	2275	16.09593	-97.08237	355
+san gabriel mixtepec	0	San Gabriel Mixtepec	2275	16.09593	-97.08237	355
+san gabriel sepajautla	1	San Gabriel Zepayautla	2269	19.01306	-99.55194	336
+san gabriel tetsojokan	1	San Gabriel Tetzoyocán	2272	18.75727	-97.70324	378
+san gabriel tetzoyocan	0	San Gabriel Tetzoyocán	2272	18.75727	-97.70324	378
+san gabriel y san ignacio	0	San Gabriel y San Ignacio	2286	20.44015	-101.60842	306
+san gabriel zepayautla	0	San Gabriel Zepayautla	2269	19.01306	-99.55194	336
+san gabriele mondonuovo	0	San Gabriele-Mondonuovo	1463	44.66667	11.58333	322
+san gabrielis	1	San Gabriel	3656	34.09611	-118.10583	461
+san galindo	2	Casas de San Galindo	951	40.87234	-2.9575	162
+san gallo	1	Sankt Gallen	541	47.42391	9.37477	488
+san gallu	1	Sankt Gallen	541	47.42391	9.37477	488
+san galo	1	Sankt Gallen	541	47.42391	9.37477	488
+	1	San Pedro One	2557	14.05341	121.14536	360
+san garcia de ingelmos	0	San García de Ingelmos	959	40.76912	-5.11523	216
+san gaspar	0	San Gaspar	2269	18.7775	-99.54861	328	Zumpahuacán
+	0	San Gaspar	2269	18.95192	-99.70118	318	Villa Guerrero
+	1	San Gaspar Ixchil	1144	15.38796	-91.72564	275
+	2	Cliserio Alanís (San Gaspar)	2277	18.86111	-99.16	332
+san gaspar hahuililoan	1	San Gaspar Tlahuelilpan	2269	19.24292	-99.54703	393
+san gaspar ixchil	0	San Gaspar Ixchil	1144	15.38796	-91.72564	275
+san gaspar tlahuelilpan	0	San Gaspar Tlahuelilpan	2269	19.24292	-99.54703	393
+san gaspar tlahuililpan	1	San Gaspar Tlahuelilpan	2269	19.24292	-99.54703	393
+san gaspar tlauelilpan	1	San Gaspar Tlahuelilpan	2269	19.24292	-99.54703	393
+san gaspar tonatico	0	San Gaspar Tonatico	2269	18.80671	-99.66917	388
+san gaspar tonatiko	1	San Gaspar Tonatico	2269	18.80671	-99.66917	388
+san gauk	1	San Kauk	2102	16.5331	96.0019	318
+san gavino monreale	0	San Gavino Monreale	1457	39.55008	8.79065	394
+san gejbrijel	1	San Gabriel	3656	34.09611	-118.10583	461
+san gejbryel	1	San Gabriel	3656	34.09611	-118.10583	461
+san gemini	0	San Gemini	1475	42.61378	12.54528	353
+san genesio	0	San Genesio	1468	46.658	11.92456	259
+	1	San Genesio Atesino	1468	46.5346	11.32971	310
+san genesio atesino	0	San Genesio Atesino	1468	46.5346	11.32971	310
+san genesio ed uniti	0	San Genesio ed Uniti	1466	45.23414	9.17997	348
+san gennaro vesuviano	0	San Gennaro Vesuviano	1461	40.86226	14.52414	403
+san gerardo de pacaicaguan	0	San Gerardo de Pacaicaguán	877	-1.63919	-78.61637	100
+san german	0	San Germán	689	20.59971	-76.1347	464
+	0	San Germán	2665	18.08163	-67.0449	408
+	0	San Germán	2267	25.21639	-97.92175	306
+san germano	1	San Germano Vercellese	1467	45.3509	8.24717	321
+	2	Piedimonte San Germano	1469	41.49796	13.75017	340
+san germano alta	2	Piedimonte San Germano Alta	1469	41.50446	13.74909	324
+san germano chisone	0	San Germano Chisone	1467	44.90204	7.23662	317
+san germano dei berici	0	San Germano dei Berici	1462	45.40179	11.4713	260
+san germano vercellese	0	San Germano Vercellese	1467	45.3509	8.24717	321
+san geronimo	1	San Jeronimo De Tunan	2508	-11.95591	-75.28411	394
+	1	San Jerónimo	2510	-13.65138	-73.36388	375
+	1	San Jerónimo Ixtapantongo	2269	19.53981	-99.76851	354
+	1	San Jerónimo de Araceo	2286	20.32551	-101.18197	329
+	1	San Jerónimo	1229	14.62674	-87.60671	326
+	1	San Jerónimo Coatlán	2275	16.23173	-96.8693	299
+san geronimo de los tahos	1	Taos Pueblo	3657	36.43864	-105.54445	306
+san geronimo de los taos	1	Taos Pueblo	3657	36.43864	-105.54445	306
+san geronimo de taos	1	Taos Pueblo	3657	36.43864	-105.54445	306
+san geronimo ixtepec	1	Ixtepec	2275	16.56052	-95.10375	440
+san geronimo thaos	1	Taos Pueblo	3657	36.43864	-105.54445	306
+san geronimo tlamaco	2	Tlamaco (San Gerónimo Tlamaco)	2273	20.03472	-99.22917	352
+san gervasio	2	Capriate San Gervasio	1466	45.61281	9.52974	389
+	2	Palazzo San Gervasio	1459	40.93156	15.98149	369
+san gervasio bresciano	0	San Gervasio Bresciano	1466	45.30774	10.14652	336
+san giacomo	0	San Giacomo	1468	46.45624	11.33365	353
+	0	San Giacomo	1475	42.79387	12.75243	331
+	0	San Giacomo	1464	46.17311	12.98344	329
+	0	San Giacomo	1466	46.16019	10.02532	304	Provincia di Sondrio
+	0	San Giacomo	1466	45.59379	10.47689	302	Provincia di Brescia
+	1	Shijak	81	41.34556	19.56722	415
+	2	Zibido San Giacomo	1466	45.36041	9.11119	357
+	2	Borgo San Giacomo	1466	45.34798	9.96817	357
+	2	Monte San Giacomo	1461	40.34411	15.54221	321
+	2	Pieve San Giacomo	1466	45.13204	10.18775	315
+	2	Tovo San Giacomo	1465	44.17593	8.27045	315
+san giacomo degli schiavoni	0	San Giacomo degli Schiavoni	1473	41.96234	14.94481	298
+san giacomo delle segnate	0	San Giacomo delle Segnate	1466	44.97418	11.03434	311
+san giacomo di spoleto	1	San Giacomo	1475	42.79387	12.75243	331
+san giacomo filippo	0	San Giacomo Filippo	1466	46.33769	9.37124	234
+san giacomo vercellese	0	San Giacomo Vercellese	1467	45.49816	8.32673	243
+san gil	0	San Gil	645	6.55952	-73.13637	466
+san gilian	1	San Ġiljan	2183	35.91839	14.48977	414
+san giljan	0	San Ġiljan	2183	35.91839	14.48977	414
+san gillio	0	San Gillio	1467	45.1405	7.53285	342
+san gimignano	0	San Gimignano	1470	43.4738	11.02975	351
+san gines	1	San Genesio ed Uniti	1466	45.23414	9.17997	348
+san gines de la jara	0	San Ginés de la Jara	950	37.64106	-0.82278	371
+san ginesio	0	San Ginesio	1472	43.10752	13.32121	302
+	2	Ripe San Ginesio	1472	43.14202	13.36724	223
+san gioan	1	Saint John’s	51	17.12096	-61.84329	501
+san giorgio	0	San Giorgio	1460	41.09399	16.97202	330
+	0	San Giorgio	1458	38.16834	14.94825	328
+	0	San Giorgio	1461	41.27065	14.31278	318
+	0	San Giorgio	1467	45.10778	8.41421	278
+	1	San Giorgio Piacentino	1463	44.95198	9.73773	364
+	1	San Giorgio Morgeto	1456	38.3919	16.0879	347
+	1	San Giorgio Canavese	1467	45.33557	7.79823	335
+	1	San Giorgio in Bosco	1462	45.58863	11.80736	334
+	1	San Giorgio a Liri	1469	41.40584	13.75979	332
+	1	San Giorgio di Lomellina	1466	45.17486	8.79014	305
+	1	San Giorgio Albanese	1456	39.5823	16.45349	286
+	2	Porto San Giorgio	1472	43.17784	13.79411	419
+	2	Carrara San Giorgio	1462	45.29259	11.81841	391
+	2	Castel San Giorgio	1461	40.78198	14.7009	385
+	2	Monforte San Giorgio	1458	38.15733	15.38132	314
+	2	Torre San Giorgio	1467	44.73574	7.52813	277
+san giorgio a cremano	0	San Giorgio a Cremano	1461	40.83261	14.34162	466
+san giorgio a liri	0	San Giorgio a Liri	1469	41.40584	13.75979	332
+san giorgio al tagliamento pozzi	0	San Giorgio al Tagliamento-Pozzi	1462	45.79639	12.96361	325
+san giorgio albanese	0	San Giorgio Albanese	1456	39.5823	16.45349	286
+san giorgio canavese	0	San Giorgio Canavese	1467	45.33557	7.79823	335
+san giorgio del sannio	0	San Giorgio del Sannio	1461	41.06844	14.85322	393
+san giorgio della richinvelda	0	San Giorgio della Richinvelda	1464	46.04778	12.86867	288
+san giorgio delle pertiche	0	San Giorgio delle Pertiche	1462	45.541	11.89401	385
+san giorgio di livenza	0	San Giorgio di Livenza	1462	45.6533	12.79692	307
+san giorgio di lomellina	0	San Giorgio di Lomellina	1466	45.17486	8.79014	305
+san giorgio di nogaro	0	San Giorgio di Nogaro	1464	45.82745	13.21088	379
+san giorgio di pesaro	0	San Giorgio di Pesaro	1472	43.72248	12.97969	290
+san giorgio di piano	0	San Giorgio di Piano	1463	44.64724	11.37446	377
+san giorgio in bosco	0	San Giorgio in Bosco	1462	45.58863	11.80736	334
+san giorgio in salice	1	San Giorgio in Salici	1462	45.42676	10.78906	315
+san giorgio in salici	0	San Giorgio in Salici	1462	45.42676	10.78906	315
+san giorgio ionico	0	San Giorgio Ionico	1460	40.45796	17.38034	417
+san giorgio jonico	1	San Giorgio Ionico	1460	40.45796	17.38034	417
+san giorgio la molara	0	San Giorgio la Molara	1461	41.27667	14.93099	308
+san giorgio lomellina	1	San Giorgio di Lomellina	1466	45.17486	8.79014	305
+san giorgio lucano	0	San Giorgio Lucano	1459	40.11132	16.3893	310
+san giorgio monferrato	0	San Giorgio Monferrato	1467	45.10735	8.41614	311
+san giorgio montagna	1	San Giorgio del Sannio	1461	41.06844	14.85322	393
+san giorgio morgeto	0	San Giorgio Morgeto	1456	38.3919	16.0879	347
+san giorgio piacentino	0	San Giorgio Piacentino	1463	44.95198	9.73773	364
+san giorgio scarampi	0	San Giorgio Scarampi	1467	44.61094	8.24244	151
+san giorgio sotto taranto	1	San Giorgio Ionico	1460	40.45796	17.38034	417
+san giorgio su legnano	0	San Giorgio Su Legnano	1466	45.57377	8.91374	383
+san giorio	0	San Giorio	1467	45.12752	7.17683	292
+san giors canaveis	1	San Giorgio Canavese	1467	45.33557	7.79823	335
+san giovanni	0	San Giovanni	1458	37.73538	15.15887	326
+	0	San Giovanni	1464	46.02104	12.51556	314
+	0	San Giovanni	1465	44.39367	8.49701	251
+	1	San Giovanni la Punta	1458	37.5769	15.09371	434
+	1	San Giovanni in Marignano	1463	43.93989	12.71166	373
+	1	San Giovanni Suergiu	1457	39.10955	8.52039	351
+	1	Samo	1456	38.07399	16.05933	294
+	1	San Giovanni del Dosso	1466	44.96627	11.08114	294
+	2	Sesto San Giovanni	1466	45.53329	9.22585	491
+	2	Villa San Giovanni	1456	38.21991	15.63689	414
+	2	Castel San Giovanni	1463	45.06014	9.43784	405
+	2	Li Punti-San Giovanni	1457	40.76338	8.489	399
+	2	Campora San Giovanni	1456	39.06798	16.09566	348
+	2	Fornovo San Giovanni	1466	45.49742	9.67739	347
+	2	Borgo San Giovanni	1466	45.27787	9.43496	331
+	2	Motta San Giovanni	1456	38.01027	15.71262	327
+	2	Beltiglio-San Giovanni	1461	41.06239	14.75273	324
+	2	Monte San Giovanni	1463	44.42014	11.1717	314
+	2	Torre San Giovanni	1460	39.89001	18.11159	310
+	2	Rocca San Giovanni	1471	42.24604	14.46162	283
+	2	Penna San Giovanni	1472	43.05608	13.42539	275
+	2	Sale San Giovanni	1467	44.39914	8.07794	164
+san giovanni a piro	0	San Giovanni A Piro	1461	40.0515	15.4462	328
+san giovanni a teduccio	0	San Giovanni a Teduccio	1461	40.83808	14.30606	438
+san giovanni al natisone	0	San Giovanni al Natisone	1464	45.97079	13.40182	361
+san giovanni bianco	0	San Giovanni Bianco	1466	45.87342	9.6542	346
+san giovanni campano	2	Monte San Giovanni Campano	1469	41.6431	13.51088	285
+san giovanni dasso	0	San Giovanni d'Asso	1470	43.15334	11.58938	253
+san giovanni del dosso	0	San Giovanni del Dosso	1466	44.96627	11.08114	294
+san giovanni di gerace	0	San Giovanni di Gerace	1456	38.36508	16.2777	274
+san giovanni di jeraci	1	San Giovanni di Gerace	1456	38.36508	16.2777	274
+san giovanni di manzano	1	San Giovanni al Natisone	1464	45.97079	13.40182	361
+san giovanni di mauzano	1	San Giovanni al Natisone	1464	45.97079	13.40182	361
+san giovanni di medua	1	Shëngjin	77	41.81361	19.59389	384	Bashkia Lezhë
+san giovanni di moriana	1	Saint-Jean-de-Maurienne	1020	45.27534	6.35293	398
+san giovanni di polcenigo	1	San Giovanni	1464	46.02104	12.51556	314
+san giovanni gemini	0	San Giovanni Gemini	1458	37.62785	13.64357	389
+san giovanni ilarione	0	San Giovanni Ilarione	1462	45.51927	11.23707	342
+san giovanni in croce	0	San Giovanni in Croce	1466	45.07396	10.37315	326
+san giovanni in fiore	0	San Giovanni in Fiore	1456	39.25446	16.69699	424
+san giovanni in galdo	0	San Giovanni in Galdo	1473	41.5911	14.75202	264
+san giovanni in marianano	1	San Giovanni in Marignano	1463	43.93989	12.71166	373
+san giovanni in marignano	0	San Giovanni in Marignano	1463	43.93989	12.71166	373
+san giovanni in persiceto	0	San Giovanni in Persiceto	1463	44.63838	11.18419	420
+san giovanni in sabina	2	Monte San Giovanni in Sabina	1469	42.32703	12.77858	213
+san giovanni in tuscia	2	Villa San Giovanni in Tuscia	1469	42.27882	12.05346	310
+san giovanni incarico	0	San Giovanni Incarico	1469	41.50001	13.55864	312
+san giovanni la punta	0	San Giovanni la Punta	1458	37.5769	15.09371	434
+san giovanni lipioni	0	San Giovanni Lipioni	1471	41.84383	14.56271	234
+san giovanni lupatoto	0	San Giovanni Lupatoto	1462	45.38193	11.04474	430
+san giovanni patoni	0	San Giovanni-Patoni	1469	41.77223	13.2751	304
+san giovanni rotondo	0	San Giovanni Rotondo	1460	41.70643	15.7277	443
+san giovanni samo	1	Samo	1456	38.07399	16.05933	294
+san giovanni san bernardino	0	San Giovanni-San Bernardino	1463	44.79297	9.60871	325
+san giovanni suergiu	0	San Giovanni Suergiu	1457	39.10955	8.52039	351
+san giovanni v no	1	San Giovanni Valdarno	1470	43.56757	11.52987	420
+san giovanni valdarno	0	San Giovanni Valdarno	1470	43.56757	11.52987	420
+san giuanne a teduccio	1	San Giovanni a Teduccio	1461	40.83808	14.30606	438
+san giuliano	1	San Giuliano Milanese	1466	45.39402	9.29109	449
+	1	San Giuliano Terme	1470	43.76372	10.43856	338
+san giuliano del sannio	0	San Giuliano del Sannio	1473	41.45752	14.64169	279
+san giuliano di puglia	0	San Giuliano di Puglia	1473	41.68796	14.96231	301
+san giuliano milanese	0	San Giuliano Milanese	1466	45.39402	9.29109	449
+san giuliano terme	0	San Giuliano Terme	1470	43.76372	10.43856	338
+san giuliano vecchio	0	San Giuliano Vecchio	1467	44.88902	8.76057	306
+san giulio	2	Orta San Giulio	1467	45.79727	8.41437	284
+san giuseppe	0	San Giuseppe	1463	44.72202	12.21712	343
+	0	San Giuseppe	1461	40.84507	14.2517	342
+	0	San Giuseppe	1467	45.14701	7.04271	257
+	1	San Giuseppe Vesuviano	1461	40.8356	14.50487	443
+	2	San Zeno-San Giuseppe	1462	45.75727	11.76208	397
+	2	San Marzano di San Giuseppe	1460	40.45455	17.50351	395
+	2	Villa San Giuseppe	1472	42.86862	13.74481	331
+san giuseppe jato	0	San Giuseppe Jato	1458	37.97331	13.18889	392
+san giuseppe le prata cotropagno	0	San Giuseppe le Prata-Cotropagno	1469	41.67788	13.39664	322
+san giuseppe vesuviano	0	San Giuseppe Vesuviano	1461	40.8356	14.50487	443
+san giustino	0	San Giustino	1475	43.5466	12.17528	369
+	1	San Giustino Valdarno	1470	43.55269	11.70497	319
+san giustino umbro	1	San Giustino	1475	43.5466	12.17528	369
+san giustino valdarno	0	San Giustino Valdarno	1470	43.55269	11.70497	319
+san giusto	1	San Giusto Canavese	1467	45.31535	7.81001	353
+	2	Monte San Giusto	1472	43.23565	13.59316	379
+san giusto canavese	0	San Giusto Canavese	1467	45.31535	7.81001	353
+san giuvanni	1	San Giovanni Gemini	1458	37.62785	13.64357	389
+san giuvanni dacri	1	Acre	1331	32.92814	35.07647	472
+san giuvanni la punta	1	San Giovanni la Punta	1458	37.5769	15.09371	434
+san gjau	1	Shantou	634	23.35489	116.67876	658
+san godenzo	0	San Godenzo	1470	43.92504	11.61982	270
+san gonsalas	1	São Gonçalo	377	-22.82694	-43.05389	546
+san gonsalu	1	São Gonçalo	377	-22.82694	-43.05389	546
+san gorgonio	1	Beaumont	3656	33.92946	-116.97725	464
+san goronimito	1	San Jeronimito	2270	17.56708	-101.34476	384
+san gregorio	0	San Gregorio	2557	14.0297	121.2639	349
+	0	San Gregorio	1462	45.34286	11.29933	337
+	0	San Gregorio	2294	20.19465	-102.54979	332	Pajacuarán
+	0	San Gregorio	2273	20.49677	-98.01833	313
+	0	San Gregorio	2294	19.40331	-101.53792	308	Salvador Escalante
+	0	San Gregorio	2270	18.62898	-99.5926	304
+	0	San Gregorio	2286	20.54544	-101.62891	302
+	0	San Gregorio	2496	-7.05716	-79.09508	230
+	0	San Gregorio	874	0.5283	-79.97049	100
+	0	San Gregorio	2505	-16.57308	-72.71619	100
+	1	San Gregorio Cuautzingo	2269	19.25731	-98.85831	412
+	1	San Gregorio di Catania	1458	37.56764	15.1112	371
+	1	San Gregorio de Polanco	3679	-32.61667	-55.83333	353
+	1	San Gregorio d'Ippona	1456	38.64528	16.10356	336
+	1	San Gregorio da Sassola	1469	41.91881	12.87447	305
+	1	San Juan Atzompa	2272	18.74497	-98.02451	295
+	1	Sant Gregori	964	41.98333	2.73333	100
+	2	Gravedona-San Gregorio	1466	46.14639	9.30094	357
+san gregorio astotoakan	1	San Gregorio Aztotoacan	2272	19.26444	-98.49194	341
+san gregorio atsompa	1	San Gregorio Atzompa	2272	19.02349	-98.34822	364
+san gregorio atzompa	0	San Gregorio Atzompa	2272	19.02349	-98.34822	364
+	1	San Juan Atzompa	2272	18.74497	-98.02451	295
+san gregorio aztotoacan	0	San Gregorio Aztotoacan	2272	19.26444	-98.49194	341
+san gregorio cuautzingo	0	San Gregorio Cuautzingo	2269	19.25731	-98.85831	412
+san gregorio da sassola	0	San Gregorio da Sassola	1469	41.91881	12.87447	305
+san gregorio de nigua	0	San Gregorio de Nigua	783	18.38336	-70.05241	406
+san gregorio de polanco	0	San Gregorio de Polanco	3679	-32.61667	-55.83333	353
+san gregorio di catania	0	San Gregorio di Catania	1458	37.56764	15.1112	371
+san gregorio dippona	0	San Gregorio d'Ippona	1456	38.64528	16.10356	336
+san gregorio kuautsingo	1	San Gregorio Cuautzingo	2269	19.25731	-98.85831	412
+san gregorio magno	0	San Gregorio Magno	1461	40.65992	15.39914	353
+san gregorio matese	0	San Gregorio Matese	1461	41.38556	14.37217	296
+san gregorio nelle alpi	0	San Gregorio nelle Alpi	1462	46.10391	12.0267	251
+san gregorio zacapechpan	1	Zacapechpan	2272	19.05441	-98.35109	384
+san gregory springs	1	Borrego Springs	3656	33.25587	-116.37501	354
+san grigoriu	1	San Gregorio di Catania	1458	37.56764	15.1112	371
+san guillermo	0	San Guillermo	119	-30.35905	-61.91678	394
+	0	San Guillermo	2555	16.7254	121.8098	360
+	1	Juárez Hidalgo	2273	20.78558	-98.82852	100
+	2	Doctor Miguel Silva (San Guillermo)	2294	19.96583	-101.17417	301
+san gustavo	0	San Gustavo	117	-30.68979	-59.39881	312
+san guwan	1	San Ġwann	2228	35.90556	14.47611	417
+san gvann	1	San Ġwann	2228	35.90556	14.47611	417
+san gwann	0	San Ġwann	2228	35.90556	14.47611	417
+san gyi wa	0	San Gyi Wa	2102	16.93503	96.13747	369
+san gyi wa ward	1	San Gyi Wa	2102	16.93503	96.13747	369
+san herman	1	San Germán	2665	18.08163	-67.0449	408
+san hilario sacalm	1	Sant Hilari Sacalm	964	41.88333	2.51667	100
+san hipolito	0	San Hipólito	2272	18.94069	-97.87322	395
+san hipolito chimalpa	0	San Hipólito Chimalpa	2282	19.31963	-98.25004	341
+san hipolito xochiltenango	1	San Hipólito	2272	18.94069	-97.87322	395
+san ho	1	Sanhe	627	39.98049	117.06887	598
+san ho cha	1	Fuyu	639	44.98336	126.03386	100	44.98° N 126.03° E
+san ho cheng kuan	1	Sanhe	627	39.98049	117.06887	598
+san ho hsien	1	Sanhe	627	39.98049	117.06887	598
+san hose	1	San José	678	9.93388	-84.08489	583
+san hose de las hahas	1	San José de las Lajas	692	22.96121	-82.15151	474
+san hose de mayo	1	San José de Mayo	3683	-34.33898	-56.71339	456
+san hose de metan	1	San José de Metán	134	-25.49711	-64.97106	454
+san hose de okoa	1	San José de Ocoa	799	18.54685	-70.50692	433
+san hose de rasu rahasu	1	San José de las Lajas	692	22.96121	-82.15151	474
+san hose deru guabiare	1	San José del Guaviare	672	2.56799	-72.63972	472
+san hsi chang	1	Sanjiang	624	28.94472	106.71056	460
+san hsia	1	Sanxia	3552	24.93448	121.37139	506
+san hsia chen	1	Sanxia	3552	24.93448	121.37139	506
+san hsing	1	Yilan	638	46.3223	129.56081	485
+san huan	1	San Juan	2636	18.46633	-66.10572	592
+san hui	1	Tuen Mun San Hui	1210	22.39877	113.97596	429
+	2	Yuen Long San Hui	1200	22.43333	114.03333	530
+san hui pa	1	Sanhui	624	30.08167	106.5912	471
+san hwsې ډې mtan	1	San José de Metán	134	-25.49711	-64.97106	454
+san ian de porto rico	1	San Juan	2636	18.46633	-66.10572	592
+san idefonso	1	San Ildefonso Amatlán	2275	16.3339	-96.4916	295
+san idlefonso	1	San Ildefonso	2273	19.99684	-99.36975	365
+san ignacia de acosta	1	San Ignacio	678	9.79853	-84.16173	349
+san ignacio	0	San Ignacio	463	17.1588	-89.0696	433
+	0	San Ignacio	116	-27.25865	-55.53897	406
+	0	San Ignacio	2496	-5.14583	-79.00139	390
+	0	San Ignacio	2556	7.1189	126.48838	380
+	0	San Ignacio	2291	23.93985	-106.42502	366
+	0	San Ignacio	678	9.79853	-84.16173	349
+	0	San Ignacio	583	-36.79971	-72.03153	348
+	0	San Ignacio	1221	14.65	-87.03333	337
+	0	San Ignacio	2285	25.73637	-103.08999	332
+	0	San Ignacio	2298	21.89195	-102.33986	314
+	0	San Ignacio	2286	21.28194	-100.53722	308
+	0	San Ignacio	2287	30.6965	-110.9218	306
+	1	San Ignacio de Velasco	347	-16.37767	-60.96472	437
+	1	San Ignacio de Moxo	354	-14.9947	-65.64074	400
+	1	San Ignacio Cerro Gordo	2288	20.74322	-102.53658	399
+	1	San Ignacio de Hidalgo	2286	20.91167	-101.86056	334
+	1	Praxedis G. Guerrero	2290	31.37007	-106.0056	333
+	1	San Gabriel y San Ignacio	2286	20.44015	-101.60842	306
+	2	Marcelino Rodríguez (San Ignacio)	2277	18.57889	-98.74361	327
+san ignacio cayo	1	San Ignacio	463	17.1588	-89.0696	433
+san ignacio cerro gordo	0	San Ignacio Cerro Gordo	2288	20.74322	-102.53658	399
+san ignacio de acosta	1	San Ignacio	678	9.79853	-84.16173	349
+san ignacio de agana	1	Hagåtña	1175	13.47567	144.74886	333
+san ignacio de hidalgo	0	San Ignacio de Hidalgo	2286	20.91167	-101.86056	334
+san ignacio de loyola	1	San Ignacio de Velasco	347	-16.37767	-60.96472	437
+san ignacio de moxo	0	San Ignacio de Moxo	354	-14.9947	-65.64074	400
+san ignacio de penuelas	1	San Ignacio de Hidalgo	2286	20.91167	-101.86056	334
+san ignacio de rivera	1	San Ignacio de Rivera (Ojo de Agua)	2286	20.55926	-101.46127	301
+san ignacio de rivera ojo de agua	0	San Ignacio de Rivera (Ojo de Agua)	2286	20.55926	-101.46127	301
+san ignacio de sabaneta	0	San Ignacio de Sabaneta	800	19.47837	-71.33932	421
+san ignacio de san jose	1	San Ignacio de San José Parangueo	2286	20.41395	-101.2979	310
+san ignacio de san jose parangueo	0	San Ignacio de San José Parangueo	2286	20.41395	-101.2979	310
+san ignacio de tupile	0	San Ignacio de Tupile	2487	9.29505	-78.15501	316
+san ignacio de velasco	0	San Ignacio de Velasco	347	-16.37767	-60.96472	437
+san ignacio nopala	0	San Ignacio Nopala	2273	19.83528	-99.34556	319
+san ignacio penuelas	1	San Ignacio de Hidalgo	2286	20.91167	-101.86056	334
+san ignacio rio muerto	0	San Ignacio Río Muerto	2287	27.41611	-110.24468	389
+san ignacio santa elena	1	San Ignacio	463	17.1588	-89.0696	433
+san ignacio velasco	1	San Ignacio de Velasco	347	-16.37767	-60.96472	437
+san ignasia	1	San Ignacio	463	17.1588	-89.0696	433
+san ignasijas	1	San Ignacio	463	17.1588	-89.0696	433
+san ignasio	1	San Ignacio	463	17.1588	-89.0696	433
+	1	San Ignacio	116	-27.25865	-55.53897	406
+	1	San Ignacio	2291	23.93985	-106.42502	366
+	1	San Ignacio	1221	14.65	-87.03333	337
+	1	San Ignacio	2285	25.73637	-103.08999	332
+	1	San Ignacio	2298	21.89195	-102.33986	314
+	1	San Ignacio	2286	21.28194	-100.53722	308
+	1	San Ignacio	2287	30.6965	-110.9218	306
+san ignasio de idalgo	1	San Ignacio de Hidalgo	2286	20.91167	-101.86056	334
+san ignasio de rivera okho de agua	1	San Ignacio de Rivera (Ojo de Agua)	2286	20.55926	-101.46127	301
+san ignasio de sabaneta	1	San Ignacio de Sabaneta	800	19.47837	-71.33932	421

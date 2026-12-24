@@ -1,0 +1,1260 @@
+#9b12d0181f73
+marina	2	Rio Marina	1470	42.81395	10.426	309
+	2	Isca Marina	1456	38.60341	16.55733	308
+	2	Riace Marina	1456	38.39186	16.53033	306
+	2	Sant'Andrea Ionio Marina	1456	38.62001	16.54927	304
+	2	Borgata Marina	1456	39.97136	16.62091	301
+	2	Deiva Marina	1465	44.21931	9.52064	285
+	2	Santa Marina	1461	40.1052	15.54153	268
+marina badolato	1	Badolato Marina	1456	38.57613	16.56527	340
+marina bay	0	Marina Bay	2953	1.28105	103.85972	318
+marina da baia	1	Marina Bay	2953	1.28105	103.85972	318
+marina de dubai	1	Dubai Marina	7	25.08525	55.14646	478
+marina de pisa	1	Marina di Pisa	1470	43.67265	10.27316	360
+marina de port	2	la Marina de Port	964	41.36	2.13986	418
+marina del prat vermell	2	la Marina del Prat Vermell	964	41.33937	2.14262	276
+marina del rei	1	Marina del Rey	3656	33.98162	-118.45371	365
+marina del rej	1	Marina del Rey	3656	33.98162	-118.45371	365
+marina del rey	0	Marina del Rey	3656	33.98162	-118.45371	365
+	2	Santa Marina del Rey	959	42.51334	-5.86065	336
+marina di altidona	0	Marina di Altidona	1472	43.10602	13.83454	334
+marina di andora	0	Marina di Andora	1465	43.95353	8.1546	370
+marina di ardea tor san lorenzo	0	Marina di Ardea-Tor San Lorenzo	1469	41.55439	12.54115	431
+marina di badolato	1	Badolato Marina	1456	38.57613	16.56527	340
+marina di belvedere	1	Belvedere Marittimo	1456	39.6193	15.8622	379
+marina di bovalino	1	Bovalino	1456	38.15376	16.17232	388
+marina di brancaleone	1	Brancaleone-Marina	1456	37.96667	16.1	349
+marina di camerota	0	Marina di Camerota	1461	40.00356	15.36717	343
+marina di campo	0	Marina di Campo	1470	42.7426	10.23428	333
+	1	Campo nell'Elba	1470	42.74802	10.23332	362
+marina di caronia	0	Marina di Caronia	1458	38.03545	14.44182	301
+marina di carrara	0	Marina di Carrara	1470	44.03837	10.04142	440
+marina di casal velino	0	Marina di Casal Velino	1461	40.17665	15.12218	310
+marina di cerveteri	0	Marina di Cerveteri	1469	41.97997	12.05295	389
+marina di ciro	1	Cirò Marina	1456	39.36876	17.12477	417
+marina di davoli	0	Marina di Davoli	1456	38.66361	16.54825	355
+marina di fuscaldo	0	Marina di Fuscaldo	1456	39.42418	16.00694	349
+marina di ginosa	0	Marina di Ginosa	1460	40.42833	16.88003	370
+marina di gioiosa	1	Marina di Gioiosa Ionica	1456	38.30159	16.33148	376
+marina di gioiosa ionica	0	Marina di Gioiosa Ionica	1456	38.30159	16.33148	376
+marina di gioiosa jonica	1	Marina di Gioiosa Ionica	1456	38.30159	16.33148	376
+marina di grosseto	0	Marina di Grosseto	1470	42.71908	10.98138	333
+marina di massa	0	Marina di Massa	1470	44.0038	10.10674	428
+marina di monasterace	1	Monasterace Marina	1456	38.43489	16.57025	341
+marina di montemarciano	0	Marina di Montemarciano	1472	43.65063	13.3364	370
+marina di montignoso	1	Capanne-Prato-Cinquale	1470	43.9972	10.15636	392
+marina di nicotera	1	Nicotera	1456	38.54915	15.93584	368
+marina di palizzi	1	Palizzi Marina	1456	37.91995	15.97927	322
+marina di pisa	0	Marina di Pisa	1470	43.67265	10.27316	360
+marina di pisa tirrenia calambrone	1	Tirrenia	1470	43.62719	10.29204	383
+marina di piza	1	Marina di Pisa	1470	43.67265	10.27316	360
+marina di ragusa	0	Marina di Ragusa	1458	36.78575	14.55474	354
+marina di raguza	1	Marina di Ragusa	1458	36.78575	14.55474	354
+marina di ravenna	0	Marina di Ravenna	1463	44.48625	12.28087	354
+marina di san vito	0	Marina di San Vito	1471	42.30514	14.44844	308
+marina di schiavonea	0	Marina di Schiavonea	1456	39.65	16.53333	389
+marina di soverato	1	Soverato Marina	1456	38.68498	16.54991	385
+marina di vasto	0	Marina di Vasto	1471	42.09373	14.72683	340
+marina e cammarota	1	Marina di Camerota	1461	40.00356	15.36717	343
+marina gorka	0	Mar’ina Gorka	456	53.509	28.147	430
+marina horka	1	Mar’ina Gorka	456	53.509	28.147	430
+marina monasterace	1	Monasterace Marina	1456	38.43489	16.57025	341
+marina romea	0	Marina Romea	1463	44.51494	12.27113	308
+marina salina	2	Santa Marina Salina	1458	38.56117	14.87077	281
+marina san nicola	0	Marina San Nicola	1469	41.93102	12.12024	293
+marina san vito	1	Marina di San Vito	1471	42.30514	14.44844	308
+marina schiavonia	1	Marina di Schiavonea	1456	39.65	16.53333	389
+marinaleda	0	Marinaleda	947	37.3712	-4.95949	343
+marinan	1	Marignane	1026	43.41727	5.21462	455
+marinaot	1	Marinaut	2558	7.99278	124.29583	341
+marinaut	0	Marinaut	2558	7.99278	124.29583	341
+marinberg	1	Marienberg	745	50.65051	13.16122	422
+marinda	1	Caxinga	99	-9.5437	17.02021	100
+marindia	0	Marindia	3678	-34.77433	-55.82406	355
+marine	1	Marine City	3644	42.71948	-82.49213	362
+	2	Arjyapalli Marine	1387	19.3167	84.97373	390
+	2	Aqua Marine	1202	22.33258	114.14867	364
+	2	Clarendon Marine	3848	-34.01235	25.36577	344
+marine city	0	Marine City	3644	42.71948	-82.49213	362
+marine corps air facility kaneohe bay	1	Marine Corps Base Hawaii - MCBH	3667	21.44336	-157.74981	398
+marine corps air station kaneohe bay	1	Marine Corps Base Hawaii - MCBH	3667	21.44336	-157.74981	398
+marine corps base hawaii kaneohe bay	1	Marine Corps Base Hawaii - MCBH	3667	21.44336	-157.74981	398
+marine corps base hawaii mcbh	0	Marine Corps Base Hawaii - MCBH	3667	21.44336	-157.74981	398
+marine parade	0	Marine Parade	2951	1.30306	103.90778	467
+marine parade estate	1	Marine Parade	2951	1.30306	103.90778	467
+marineiro	1	Álvares Florence	373	-20.32083	-49.91056	360
+marinella	0	Marinella	1458	37.59475	12.84434	318
+	2	Santa Marinella	1469	42.03425	11.85416	415
+marinella di selinunte	1	Marinella	1458	37.59475	12.84434	318
+marinella selinunte	1	Marinella	1458	37.59475	12.84434	318
+marineo	0	Marineo	1458	37.95185	13.41781	380
+mariners harbor	0	Mariners Harbor	3645	40.63677	-74.15875	400
+mariners kharbor	1	Mariners Harbor	3645	40.63677	-74.15875	400
+mariners ridge	0	Mariner's Ridge	3667	21.28812	-157.7037	287
+marines	0	Marines	1024	49.14485	1.98226	350
+	0	Marines	949	39.74165	-0.53103	326
+marines el viejo	1	Marines	949	39.74165	-0.53103	326
+marinet	1	Marinette	3647	45.09998	-87.63066	403
+marinette	0	Marinette	3647	45.09998	-87.63066	403
+	1	Sun City	3655	33.59754	-112.27182	457
+maring noviand	0	Maring-Noviand	749	49.93333	7	318
+maringa	0	Maringá	376	-23.42528	-51.93861	561
+	1	Miringa	2366	10.73115	12.14626	408
+	2	Nova Maringá	382	-13.02583	-57.07389	376
+maringajde	1	Marienheide	751	51.08317	7.53087	414
+maringas	1	Maringues	1020	45.92164	3.33029	342
+maringauin	1	Maringouin	3625	30.4913	-91.51955	303
+maringgai	1	Labuhanmaringgai	1308	-5.35074	105.80993	100
+maringouin	0	Maringouin	3625	30.4913	-91.51955	303
+maringues	0	Maringues	1020	45.92164	3.33029	342
+marinha	1	São Félix da Marinha	2683	41.03555	-8.62259	407
+marinha grande	0	Marinha Grande	2678	39.74769	-8.93228	446
+marinhais	0	Marinhais	2670	39.0473	-8.70236	376
+marinhana	1	Marignane	1026	43.41727	5.21462	455
+marinhas	0	Marinhas	2682	41.55906	-8.78297	378
+marinho	2	Ielmo Marinho	364	-5.82417	-35.55278	407
+	2	Cônego Marinho	378	-15.29417	-44.41806	386
+	2	Saldanha Marinho	380	-28.39333	-53.09472	341
+	2	Olho Marinho	2678	39.32791	-9.23179	307
+marini	2	Conca dei Marini	1461	40.61754	14.57311	278
+marini brize	1	Marigny-Brizay	1015	46.7466	0.37658	305
+marini le shatel	1	Marigny-le-Châtel	1018	48.40291	3.73588	319
+marini lez juzazh	1	Marigny-les-Usages	1019	47.95799	2.01462	309
+marinichi	1	Marinići	1252	45.365	14.39389	359
+marinici	0	Marinići	1252	45.365	14.39389	359
+marinilla	0	Marinilla	644	6.17358	-75.33621	476
+marinivka	1	Marynivka	3601	47.77597	30.88745	339
+marinjan	1	Marignane	1026	43.41727	5.21462	455
+marinka	1	Mar'yinka	3587	47.94527	37.50544	396
+marinkhafe	1	Marienhafe	754	53.5229	7.27368	331
+marinko	1	Marigot	1969	18.06819	-63.08302	406
+marino	0	Mar’ino	2782	55.65	37.71667	509
+	0	Marino	1469	41.76984	12.65917	464
+	0	Marino	1329	53.37022	-6.23646	374
+	0	Marino	2071	41.98776	21.59148	340
+	0	Marino	152	-35.04468	138.51236	302
+	1	Pristen’	2791	51.23738	36.69796	374
+	2	San Marino	3656	34.1214	-118.10646	413
+	2	San Marino	3188	43.93667	12.44639	395
+	2	Castiglione Messer Marino	1471	41.86833	14.44996	322
+	2	Posëlok Mar’ino	2788	55.55	37.32	318
+	2	San Marino	1463	44.80738	10.91438	317
+	2	Monte San Marino	1469	41.712	13.31199	310
+	2	Ardole San Marino	1466	45.15633	10.10546	305
+marino selo	1	Marino	2071	41.98776	21.59148	340
+marinone	2	Lurago Marinone	1466	45.70482	8.9833	339
+marinopil	1	Mariyampil	3608	49.03727	24.85528	301
+marinopol	1	Mariyampil	3608	49.03727	24.85528	301
+marinopolis	0	Marinópolis	373	-20.44056	-50.82306	327
+marinos ilanka	1	Marina Bay	2953	1.28105	103.85972	318
+marinovka	1	Marynivka	3601	47.77597	30.88745	339
+marintal	1	Marienthal	757	53.56667	10.08333	516
+marintoc	0	Marintoc	2559	12.28554	123.72281	333
+marinwood	2	Lucas Valley-Marinwood	3656	38.04011	-122.5755	379
+mario campos	0	Mário Campos	378	-20.05639	-44.18833	420
+marioepol	1	Mariupol	3587	47.09514	37.54131	536
+mariolana	1	Plandište	2776	45.22722	21.12167	362
+mariom	1	Maruim	371	-10.7375	-37.08167	420
+marion	0	Marion	3648	42.03417	-91.59768	457
+	0	Marion	3627	40.58867	-83.12852	456
+	0	Marion	3622	40.55837	-85.65914	446
+	0	Marion	3633	37.73061	-88.93313	425
+	0	Marion	3630	35.21453	-90.19648	409
+	0	Marion	3636	35.68401	-82.00927	390
+	0	Marion	3628	34.17822	-79.40061	383
+	0	Marion	3619	36.83484	-81.51484	378
+	0	Marion	3642	41.7001	-70.76281	372
+	0	Marion	152	-35.00423	138.55313	358
+	0	Marion	3617	32.63235	-87.31917	354
+	0	Marion	3624	37.33283	-88.08113	348
+	0	Marion	3623	38.34835	-97.01725	327
+	0	Marion	3635	32.41736	-88.64782	320
+	0	Marion	3645	43.1434	-77.18915	318
+	0	Marion	3647	44.67081	-88.88927	309
+	0	Marion	3618	29.57134	-98.14029	305
+	1	Reseda	3656	34.20112	-118.53647	451
+	1	Ashburn	3632	31.70601	-83.65322	358
+	1	Marienville	3639	41.46895	-79.1231	350
+	2	West Marion	3636	35.6579	-82.02539	313
+	2	Point Marion	3639	39.73897	-79.89867	306
+marion bridge	0	Marion Bridge	471	45.98088	-60.21232	324
+marion center	0	Marion Center	3642	41.70424	-70.76286	305
+	1	Marion	3623	38.34835	-97.01725	327
+marion center cdp	1	Marion Center	3642	41.70424	-70.76286	305
+marion centre	1	Marienville	3639	41.46895	-79.1231	350
+	1	Marion	3623	38.34835	-97.01725	327
+marion city	1	Marion	3630	35.21453	-90.19648	409
+marion court house	1	Marion	3627	40.58867	-83.12852	456
+	1	Marion	3628	34.17822	-79.40061	383
+marion ma	1	Marion	3642	41.7001	-70.76281	372
+marion oaks	0	Marion Oaks	3621	29.00859	-82.18315	428
+marion ouks	1	Marion Oaks	3621	29.00859	-82.18315	428
+marion senter	1	Marion Center	3642	41.70424	-70.76286	305
+marion station	1	Marion	3635	32.41736	-88.64782	320
+mariones	1	Moriones	2549	15.46116	120.46579	347
+marionette park	1	Merrionette Park	3633	41.6842	-87.70033	328
+marionvil	1	Marionville	3634	37.00311	-93.63742	334
+marionvile	1	Marionville	3634	37.00311	-93.63742	334
+marionvill	1	Marionville	3634	37.00311	-93.63742	334
+marionville	0	Marionville	3634	37.00311	-93.63742	334
+	1	Marienville	3639	41.46895	-79.1231	350
+mariopolis	0	Mariópolis	376	-26.35472	-52.55861	380
+mariotta	1	Mariotto	1460	41.05028	16.56142	317
+mariotto	0	Mariotto	1460	41.05028	16.56142	317
+marioupol	1	Mariupol	3587	47.09514	37.54131	536
+marioupoli	1	Mariupol	3587	47.09514	37.54131	536
+maripa	0	Maripá	376	-24.41833	-53.83	382
+	0	Maripa	2291	25.86395	-108.15773	314
+	0	Maripa	3723	7.41584	-65.19034	100
+	1	Maripá de Minas	378	-21.69695	-42.96263	353
+maripa de minas	0	Maripá de Minas	378	-21.69695	-42.96263	353
+maripasoula	0	Maripasoula	1062	3.64155	-54.03167	393
+maripasula	1	Maripasoula	1062	3.64155	-54.03167	393
+maripe	1	Wales	3846	-24.7	30.98333	347
+maripi	0	Maripí	642	5.55194	-74.00861	306
+maripipi	0	Maripipi	2546	11.77917	124.34917	100
+mariposa	0	Mariposa	3656	37.48494	-119.96628	334
+	0	Mariposa	2508	-11.40571	-74.75198	272
+maripousa	1	Mariposa	3656	37.48494	-119.96628	334
+mariqo	1	Marigot	1969	18.06819	-63.08302	406
+mariquina	2	San José de la Mariquina	591	-39.53635	-72.9657	370
+mariquita	1	San Sebastián de Mariquita	653	5.19889	-74.89295	452
+marir	1	Markaz al Marīr	3817	13.98178	43.59547	100
+mariroc	1	Miliroc	2559	13.3449	123.702	364
+marisa	0	Marisa	1314	0.4655	121.9386	100
+mariscal caceres	0	Mariscal Cáceres	2513	-12.53413	-74.93335	289	Provincia de Huancavelica
+	0	Mariscal Cáceres	2513	-12.39013	-74.85835	100	Provincia de Tayacaja
+mariscal subikuski	0	Mariscal Subikuski	2274	17.3325	-92.38083	302
+mariscal suchiate	1	Ciudad Hidalgo	2274	14.67974	-92.15083	416
+mariscala	0	Mariscala	3681	-34.04085	-54.77732	321
+mariscala de juarez	0	Mariscala de Juárez	2275	17.85972	-98.14083	331
+marisel	0	Mărişel	2762	46.65	23.13333	322
+mariselu	0	Mărişelu	2756	47.01667	24.51667	341
+	1	Mărişel	2762	46.65	23.13333	322
+mariselul	1	Mărişelu	2756	47.01667	24.51667	341
+	1	Mărişel	2762	46.65	23.13333	322
+mariskal subikuski	1	Mariscal Subikuski	2274	17.3325	-92.38083	302
+mariskala de khuares	1	Mariscala de Juárez	2275	17.85972	-98.14083	331
+marissa	0	Marissa	3633	38.25005	-89.7501	327
+marisvil	1	Murraysville	3636	34.29572	-77.84748	415
+maritaing	0	Maritaing	1296	-8.2907	125.1242	100
+marite	0	Marite	3846	-24.97161	31.11249	394
+maritei	0	Măriței	2734	47.7527	26.14626	323
+marith	1	Mareth	3419	33.61794	10.28536	424
+maritsa	0	Maritsá	1128	36.36045	28.1171	327
+	1	Simeonovgrad	292	42.03333	25.83333	387
+marittima	0	Marittima	1460	39.99609	18.39895	326
+	2	Falconara Marittima	1472	43.62558	13.39954	441
+	2	Massa Marittima	1470	43.04779	10.89293	376
+	2	Cupra Marittima	1472	43.01905	13.86171	361
+	2	Francavilla Marittima	1456	39.8161	16.39499	339
+	2	Saponara Marittima	1458	38.23121	15.42621	321
+	2	Milano Marittima	1463	44.27409	12.35172	319
+	2	Campiglia Marittima	1470	43.06001	10.61453	314
+	2	Castellina Marittima	1470	43.41301	10.57594	292
+	2	Civitella Marittima	1470	42.99408	11.28116	273
+marittimo	2	Rosignano Marittimo	1470	43.40686	10.47231	448
+	2	Belvedere Marittimo	1456	39.6193	15.8622	379
+	2	Monterotondo Marittimo	1470	43.14556	10.85591	300
+	2	Casale Marittimo	1470	43.29727	10.61658	282
+	2	Monteverdi Marittimo	1470	43.17787	10.71133	257
+marituba	0	Marituba	363	-1.35528	-48.34194	508
+maritzburg	1	Pietermaritzburg	3847	-29.61679	30.39278	592
+mariuhoefn	1	Mariehamn	163	60.09726	19.93481	433
+mariuhofn	1	Mariehamn	163	60.09726	19.93481	433
+mariupol	0	Mariupol	3587	47.09514	37.54131	536
+mariupolj	1	Mariupol	3587	47.09514	37.54131	536
+mariupolya	2	Heroyiv Mariupolya	3595	49.08771	33.42431	375
+marival	2	Lacapelle-Marival	1027	44.72853	1.92529	314
+marivan	0	Marīvān	1423	35.51829	46.18298	514
+mariveles	0	Mariveles	2549	14.43385	120.48569	519
+marivka	1	Maryevka	3586	45.1133	36.23992	278
+	1	Maryivka	3587	48.70189	37.49233	276
+mariyampil	0	Mariyampil	3608	49.03727	24.85528	301
+mariyampol	1	Marijampolė	1810	54.55787	23.35004	454
+	1	Mariyampil	3608	49.03727	24.85528	301
+mariyampole	1	Marijampolė	1810	54.55787	23.35004	454
+mariyat	0	Māriyāt	1379	12.17639	75.16796	367
+mariyekhamn	1	Mariehamn	163	60.09726	19.93481	433
+mariyenburg	0	Mariyenburg	2826	59.57139	30.06472	348
+mariyenitaል	1	Mariental	2335	-24.62705	17.96471	417
+mariyental	1	Sovetskoye	2823	51.44281	46.74336	354
+mariz	0	Mariz	2682	41.52823	-8.67081	309
+marizopolis	0	Marizópolis	359	-6.84167	-38.34722	383
+marj	2	Al Marj	1874	32.49257	20.82909	493
+marj al hamam	0	Marj Al Hamam	1499	31.90274	35.84645	492
+marj ayoun	1	Marjayoun	1746	33.36028	35.59111	100
+marjaayoun	1	Marjayoun	1746	33.36028	35.59111	100
+marjaghal	0	Marjaghal	1421	37.27975	49.37267	383
+marjaliza	0	Marjaliza	951	39.56329	-3.93499	249
+marjamaa	0	Märjamaa	906	58.90389	24.43056	349
+marjampol	1	Marijampolė	1810	54.55787	23.35004	454
+	1	Velyka Hlusha	3604	51.81586	25.0517	321
+	1	Mariyampil	3608	49.03727	24.85528	301
+marjampole	1	Marijampolė	1810	54.55787	23.35004	454
+marjan	1	Maryānaj	1433	34.831	48.4593	404
+	1	Mārgown	1442	30.99237	51.08253	350
+marjana	1	Maryānaj	1433	34.831	48.4593	404
+marjanauka	1	Maryanivka	3604	50.45263	24.80071	345
+marjanci	0	Marjanci	1248	45.66694	18.29222	284
+marjaniemi	0	Marjaniemi	989	60.2018	25.08275	300
+marjanivka	1	Maryanivka	3604	50.45263	24.80071	345
+	1	Mar’yanovka	3586	45.44627	34.29474	340
+	1	Maryanivka	3591	47.44371	30.15011	312
+marjanovka	1	Mar’yanovka	2840	54.96157	72.64467	393
+	1	Maryanivka	3604	50.45263	24.80071	345
+	1	Mar’yanovka	3586	45.44627	34.29474	340
+	1	Marazliyivka	3591	46.09596	30.04941	315
+	1	Maryanivka	3591	47.44371	30.15011	312
+marjanskaja	1	Mar’yanskaya	2821	45.10342	38.63999	409
+marjaqal	1	Marjaghal	1421	37.27975	49.37267	383
+marjayoun	0	Marjayoun	1746	33.36028	35.59111	100
+marjinka	1	Mar'yinka	3587	47.94527	37.50544	396
+marjiyun	1	Marjayoun	1746	33.36028	35.59111	100
+marjoj	1	Marœuil	1016	50.32519	2.70504	342
+marjovo	1	Marëvo	2817	57.31072	32.07858	341
+mark	0	Mark	256	50.6914	4.01559	352
+mark an barel	1	Marcq-en-Barœul	1016	50.66667	3.08333	459
+mark an barjol	1	Marcq-en-Barœul	1016	50.66667	3.08333	459
+mark an baro	1	Marcq-en-Barœul	1016	50.66667	3.08333	459
+marka	0	Marka	3213	1.71594	44.77166	536
+markada	1	Markadah	3272	35.74607	40.75304	100
+markadah	0	Markadah	3272	35.74607	40.75304	100
+markadeh	1	Mārkdeh	1435	32.65584	50.83451	321
+markadeh pain	1	Mārkdeh	1435	32.65584	50.83451	321
+markakol	1	Marqaköl	1707	48.42648	85.73474	100
+markala	0	Markala	2095	13.68427	-6.07352	473
+markam	1	Markham	469	43.86682	-79.2663	553
+	1	Markham	3633	41.59365	-87.69477	410
+	1	Markham	3618	28.96026	-96.06524	304
+	1	Gartog	609	29.68451	98.59473	100
+markan	1	Mārgown	1442	30.99237	51.08253	350
+markanum	1	Marakkanam	1363	12.19214	79.94193	434
+markapur	0	Mārkāpur	1371	15.73534	79.26848	485
+markara	1	Margara	87	40.03332	44.18048	317
+markarjud	1	Markaryd	2934	56.46135	13.59644	367
+markaryd	0	Markaryd	2934	56.46135	13.59644	367
+markat	0	Markat	70	39.73278	20.19528	327
+markati	1	Markat	70	39.73278	20.19528	327
+markaz	0	Markaz	1270	47.81667	20.06667	324
+	0	Markaz	1604	40.24019	71.89983	100
+	2	Al Markaz	2869	25.4	49.73333	381
+markaz al marir	0	Markaz al Marīr	3817	13.98178	43.59547	100
+markaz al muqawamah	1	Washḩah	3813	16.30774	43.41066	100
+markaz aynkawah	1	‘Aynkāwah	1405	36.2306	43.99442	100
+markaz bahirkah	1	Baḥarkah	1405	36.31556	44.03533	512
+markaz bilad at taam	0	Markaz Bilād aţ Ţa‘ām	3810	14.83361	43.53639	100
+markaz daratu	1	Dare Tû	1405	36.12633	44.04612	100
+markaz dikirnis	1	Dikirnis	915	31.08898	31.59478	500
+markaz e bargiri ye bandar e mah shahr	1	Bandar-e Māhshahr	1417	30.55655	49.18852	521
+markaz e bihsud	1	Wulêswālī Bihsūd	16	34.3436	67.90567	100
+markaz e hokumat e soltan e bakva	1	Markaz-e Ḩukūmat-e Sulţān-e Bakwāh	33	32.24139	62.94936	100
+markaz e hukumat e darwayshan	1	Markaz-e Ḩukūmat-e Darwēshān	29	31.13231	64.1934	396
+markaz e hukumat e darweshan	0	Markaz-e Ḩukūmat-e Darwēshān	29	31.13231	64.1934	396
+markaz e hukumat e sultan e bakwa	1	Markaz-e Ḩukūmat-e Sulţān-e Bakwāh	33	32.24139	62.94936	100
+markaz e hukumat e sultan e bakwah	0	Markaz-e Ḩukūmat-e Sulţān-e Bakwāh	33	32.24139	62.94936	100
+markaz e hukumati darwayshan	1	Markaz-e Ḩukūmat-e Darwēshān	29	31.13231	64.1934	396
+markaz e khukumat e sultan e bakua	1	Markaz-e Ḩukūmat-e Sulţān-e Bakwāh	33	32.24139	62.94936	100
+markaz e sajidabad	1	Markaz-e Sayyidābād	16	34.00037	68.71346	386
+markaz e sayyidabad	0	Markaz-e Sayyidābād	16	34.00037	68.71346	386
+markaz e seyydabad	1	Markaz-e Sayyidābād	16	34.00037	68.71346	386
+markaz e seyyedabad	1	Markaz-e Sayyidābād	16	34.00037	68.71346	386
+markaz e shahrak	1	Shahrak	30	34.10737	64.3052	420
+markaz e sorubi	1	Sarōbī	38	34.58962	69.76005	100
+markaz e wilayat e shibirghan	1	Shibirghān	35	36.66757	65.7529	475
+markaz e woluswali ye achin	0	Markaz-e Woluswalī-ye Āchīn	20	34.12583	70.70778	418
+markaz e һagүmat e sүltan e bakua	1	Markaz-e Ḩukūmat-e Sulţān-e Bakwāh	33	32.24139	62.94936	100
+markaz e һұkˌұmat e sұltan e bakˌua	1	Markaz-e Ḩukūmat-e Sulţān-e Bakwāh	33	32.24139	62.94936	100
+markaz fikik	1	Figuig	1895	32.10891	-1.22855	410
+markaz kasnazan	1	Khasnahzān	1405	36.2009	44.14235	517
+markaz mudhaykirah	0	Markaz Mudhaykirah	3807	13.88953	43.9688	100
+markaz nahiyat khushan	1	Hīrān	1405	36.27634	44.4943	100
+markaz qada al qaim	1	Al Qā’im	1409	34.39251	40.98945	487
+markaz qushtabah	1	Qushtepe	1405	36.00887	44.03205	100
+markaz sirwah	1	Sūq Şirwāḩ	3805	15.44933	45.01891	100
+markaz thamarid	1	Thamarīt	2468	17.67	54.03333	402
+markaze hokumate sultane bakwa	1	Markaz-e Ḩukūmat-e Sulţān-e Bakwāh	33	32.24139	62.94936	100
+markaze hokumati darwesan	1	Markaz-e Ḩukūmat-e Darwēshān	29	31.13231	64.1934	396
+markaze saydabad	1	Markaz-e Sayyidābād	16	34.00037	68.71346	386
+markazi khukumati sultani bakva	1	Markaz-e Ḩukūmat-e Sulţān-e Bakwāh	33	32.24139	62.94936	100
+markazi saidabad	1	Markaz-e Sayyidābād	16	34.00037	68.71346	386
+markazi sajidobod	1	Markaz-e Sayyidābād	16	34.00037	68.71346	386
+markazi һukumati sulҭoni bakˌua	1	Markaz-e Ḩukūmat-e Sulţān-e Bakwāh	33	32.24139	62.94936	100
+markchelenberg	1	Marktschellenberg	747	47.69657	13.0434	327
+markchorgast	1	Marktschorgast	747	50.09475	11.65465	322
+markcojln	1	Marktzeuln	747	50.16673	11.16692	326
+markd tri	1	Marked Tree	3630	35.53286	-90.42066	340
+markdale	0	Markdale	469	44.3168	-80.64971	309
+markdeh	0	Mārkdeh	1435	32.65584	50.83451	321
+markdorf	0	Markdorf	748	47.71916	9.39028	410
+marke	0	Marke	255	50.80678	3.23344	388
+marke in bareul	1	Marcq-en-Barœul	1016	50.66667	3.08333	459
+marked tree	0	Marked Tree	3630	35.53286	-90.42066	340
+marked tri	1	Marked Tree	3630	35.53286	-90.42066	340
+markelija	1	Marquelia	2270	16.58244	-98.81566	382
+markelo	0	Markelo	2407	52.235	6.49861	358
+markelse	1	Marckolsheim	1018	48.16471	7.544	359
+markem	1	Markham	469	43.86682	-79.2663	553
+	1	Markham	3633	41.59365	-87.69477	410
+	1	Markham	3618	28.96026	-96.06524	304
+marken	0	Marken	2409	52.45833	5.10278	327
+markers acres	0	Markers Acres	469	44.26967	-76.48499	315
+markersbach	0	Markersbach	745	50.53545	12.86149	328
+markersdorf	0	Markersdorf	745	51.13333	14.88333	365
+	1	Markvartovice	742	49.90595	18.23602	335
+	1	Markersdorf an der Pielach	143	48.18333	15.5	316
+markersdorf an der pielach	0	Markersdorf an der Pielach	143	48.18333	15.5	316
+markesan	0	Markesan	3647	43.7072	-88.99011	315
+market	1	Marquette	3644	46.54354	-87.39542	433
+	2	Union Market	3631	38.90857	-76.99819	409
+	2	Downham Market	1038	52.60714	0.38375	404
+	2	Elko New Market	3649	44.56472	-93.32694	367
+	2	Needham Market	1038	52.1555	1.0516	366
+	2	Punjabi Market	467	49.23303	-123.10161	351
+	2	ByWard Market	469	45.4271	-75.69234	349
+	2	New Market	3619	38.6479	-78.67141	335
+	2	Wickham Market	1038	52.15298	1.36299	334
+	2	Elmstead Market	1038	51.88219	0.99482	322
+	2	New Market	3617	34.91003	-86.42779	321
+	2	New Market	3626	39.3826	-77.26943	319
+	2	New Market	3629	36.10398	-83.55268	314
+	2	Hollins Market	3626	39.28733	-76.63319	294
+market bosworth	0	Market Bosworth	1038	52.62428	-1.40174	332
+market deeping	0	Market Deeping	1038	52.67654	-0.31629	413
+market drayton	0	Market Drayton	1038	52.90538	-2.49012	407
+market harborough	0	Market Harborough	1038	52.4776	-0.92053	439
+market khajts	1	Marquette Heights	3633	40.61754	-89.60038	344
+market kharburo	1	Market Harborough	1038	52.4776	-0.92053	439
+market lavington	0	Market Lavington	1038	51.28756	-1.97729	340
+market overton	0	Market Overton	1038	52.73806	-0.6863	277
+market rasen	0	Market Rasen	1038	53.38764	-0.33781	368
+market shop	0	Market Shop	1651	17.13218	-62.57267	341
+market warsop	0	Market Warsop	1038	53.20516	-1.15257	396
+market weighton	0	Market Weighton	1038	53.8631	-0.66505	381
+markett	1	Marquette	3644	46.54354	-87.39542	433
+markett gajts	1	Marquette Heights	3633	40.61754	-89.60038	344
+markett le lill	1	Marquette-lez-Lille	1016	50.67628	3.06613	404
+markfield	0	Markfield	1038	52.68747	-1.27476	370
+markgrafen	1	Mērsrags	1840	57.33535	23.12455	327
+markgrafneusiedl	0	Markgrafneusiedl	143	48.26667	16.63333	297
+markgreningen	1	Markgröningen	748	48.90493	9.08059	416
+markgrjoningen	1	Markgröningen	748	48.90493	9.08059	416
+markgroeningen	1	Markgröningen	748	48.90493	9.08059	416
+markgroningen	0	Markgröningen	748	48.90493	9.08059	416
+markgronningen	1	Markgröningen	748	48.90493	9.08059	416
+markha	0	Markha	2851	62.11454	129.74403	407
+markham	0	Markham	469	43.86682	-79.2663	553
+	0	Markham	3633	41.59365	-87.69477	410
+	0	Markham	3618	28.96026	-96.06524	304
+	1	East Markham	1038	53.25221	-0.89385	307
+	1	Gartog	609	29.68451	98.59473	100
+markhamat	1	Marhamat	3700	40.48048	72.31388	417	40.48° N 72.31° E
+	1	Marhamat	3700	40.50236	72.32646	409	40.50° N 72.33° E
+markhamat pervyy	1	Marhamat	3700	40.48048	72.31388	417	40.48° N 72.31° E
+markhamat vtoroy	1	Marhamat	3700	40.50236	72.32646	409	40.50° N 72.33° E
+markhamo	1	Markham	469	43.86682	-79.2663	553
+markhaura	1	Marhaura	1376	25.97349	84.86796	448
+markheg	1	Marchegg	143	48.26217	16.91045	338
+markhiyah	2	Al Markhīyah	2724	25.32488	51.49836	375
+markhl	1	Marktl	747	48.25516	12.8447	343
+markhlevsk	1	Dovbysh	3605	50.37131	27.9883	362
+markhtrenk	1	Marchtrenk	148	48.19022	14.10908	399
+marki	0	Marki	2572	52.32065	21.10474	437
+markid	0	Markīd	1420	38.49899	45.6265	349
+markii	1	Marquillies	1016	50.55577	2.87067	322
+markina	1	Markina-Xemein	960	43.26667	-2.5	100
+markina khemejn	1	Markina-Xemein	960	43.26667	-2.5	100
+markina shemejn	1	Markina-Xemein	960	43.26667	-2.5	100
+markina xemein	0	Markina-Xemein	960	43.26667	-2.5	100
+markinch	0	Markinch	1039	56.20214	-3.13517	339
+markirch	1	Sainte-Marie-aux-Mines	1018	48.24649	7.18385	379
+markisch friedland	1	Mirosławiec	2585	53.34071	16.08793	342
+markisch rietz	1	Wendisch Rietz	753	52.21613	14.00845	317
+markisches viertel	0	Märkisches Viertel	755	52.59841	13.35766	430
+markit	1	Markīd	1420	38.49899	45.6265	349
+	1	Mekit	611	38.89697	77.63911	100
+markiuka	1	Markivka	3597	49.52503	39.56999	385
+markivci	1	Markivtsi	3607	50.73298	31.25101	318
+markivka	0	Markivka	3597	49.52503	39.56999	385
+markivtsi	0	Markivtsi	3607	50.73298	31.25101	318
+markiwka	1	Markivka	3597	49.52503	39.56999	385
+markjon	1	Marquion	1016	50.21126	3.08719	302
+markkayankottai	0	Mārkkayankottai	1363	9.85262	77.3603	379
+markkleberg	1	Markkleeberg	745	51.2755	12.36906	440
+markkleeberg	0	Markkleeberg	745	51.2755	12.36906	440
+markkleeberg west	1	Markkleeberg	745	51.2755	12.36906	440
+markl	1	Markle	3622	40.82462	-85.33884	304
+markland wood	0	Markland Wood	469	43.63347	-79.57569	372
+markle	0	Markle	3622	40.82462	-85.33884	304
+markle place	1	Cloverdale	3656	38.80546	-123.01722	395
+markleberg	1	Markkleeberg	745	51.2755	12.36906	440
+markleberga	1	Markkleeberg	745	51.2755	12.36906	440
+markles flats	1	Ithaca	3645	42.44063	-76.49661	449
+markles place	1	Cloverdale	3656	38.80546	-123.01722	395
+markleville	1	Cloverdale	3656	38.80546	-123.01722	395
+marklissa	1	Leśna	2582	51.02431	15.26413	367
+marklissa schlesian	1	Leśna	2582	51.02431	15.26413	367
+marklkofen	0	Marklkofen	747	48.55	12.56667	358
+markloeh	1	Marklohe	754	52.66857	9.14219	364
+marklohe	0	Marklohe	754	52.66857	9.14219	364
+marklokhe	1	Marklohe	754	52.66857	9.14219	364
+marklowice	0	Markłowice	2579	50.01695	18.52098	371
+markneikirhene	1	Markneukirchen	745	50.31144	12.32951	385
+marknesse	0	Marknesse	2417	52.70833	5.87083	360
+markneukirchen	0	Markneukirchen	745	50.31144	12.32951	385
+marknojkirkhen	1	Markneukirchen	745	50.31144	12.32951	385
+marko	1	Marco	3621	25.9726	-81.72898	417
+marko ajland	1	Marco Island	3621	25.94121	-81.71842	425
+marko ajlend	1	Marco Island	3621	25.94121	-81.71842	425
+markolsajm	1	Marckolsheim	1018	48.16471	7.544	359
+markolsheim	1	Marckolsheim	1018	48.16471	7.544	359
+markon	1	Marcon-Gaggio-Colmello	1462	45.56444	12.29889	410
+	1	Marquion	1016	50.21126	3.08719	302
+markopoulo	0	Markópoulo	1130	37.88333	23.93333	398
+markopoulo mesogaias	1	Markópoulo	1130	37.88333	23.93333	398
+markopoulo oropou	0	Markópoulo Oropoú	1130	38.2898	23.82475	337
+markopoulon	1	Markópoulo	1130	37.88333	23.93333	398
+	1	Markópoulo Oropoú	1130	38.2898	23.82475	337
+markopoulon oropion	1	Markópoulo Oropoú	1130	38.2898	23.82475	337
+markopoulon oropou	1	Markópoulo Oropoú	1130	38.2898	23.82475	337
+markopulo	1	Markópoulo	1130	37.88333	23.93333	398
+markori	1	Marcory	579	5.31198	-3.99363	533
+markos	1	Marki	2572	52.32065	21.10474	437
+	2	Debre Mark’os	971	10.35	37.73333	515
+markos khuares	1	Marcos Juárez	128	-32.6978	-62.10672	438
+markos pas	1	Marcos Paz	114	-34.78233	-58.83777	100
+markos paz	1	Marcos Paz	114	-34.78233	-58.83777	100
+markov	1	Markovo	2815	57.0185	40.49465	310
+markov grad	0	Markov Grad	2035	41.35722	21.5325	320
+markova	0	Markova	2844	52.20667	104.2177	425
+	0	Markova	3608	48.68392	24.42583	346
+	1	Markovo	2844	57.32056	107.08806	380
+	1	Markowa	2573	50.02633	22.3316	361
+markovac	1	Markovac Našički	1248	45.49998	18.12006	315
+	1	Markovac Trojstveni	1240	45.91667	16.88333	309
+markovac nasicki	0	Markovac Našički	1248	45.49998	18.12006	315
+markovac trojstveni	0	Markovac Trojstveni	1240	45.91667	16.88333	309
+markovci	0	Markovci	3088	46.39557	15.92831	270
+markovcy	1	Markivtsi	3607	50.73298	31.25101	318
+markovka	1	Markivka	3597	49.52503	39.56999	385
+markovo	0	Markovo	2844	57.32056	107.08806	380
+	0	Markovo	2815	57.0185	40.49465	310
+	1	Markova	2844	52.20667	104.2177	425
+markovo sbornoye	1	Markovo	2815	57.0185	40.49465	310
+markovskoye	1	Markovo	2844	57.32056	107.08806	380
+markovtsi	1	Markivtsi	3607	50.73298	31.25101	318
+	1	Markovci	3088	46.39557	15.92831	270
+markovtsy	1	Markivtsi	3607	50.73298	31.25101	318
+markowa	0	Markowa	2573	50.02633	22.3316	361
+	1	Markova	3608	48.68392	24.42583	346
+markowka	1	Markivka	3597	49.52503	39.56999	385
+markranshtedt	1	Markranstädt	745	51.30146	12.2202	412
+markranshtet	1	Markranstädt	745	51.30146	12.2202	412
+markranstadt	0	Markranstädt	745	51.30146	12.2202	412
+markranstaedt	0	Markranstädt	745	51.30146	12.2202	412
+markranstete	1	Markranstädt	745	51.30146	12.2202	412
+marks	0	Marks	2823	51.71018	46.74553	452
+	0	Marks	3635	34.25683	-90.27298	320
+	2	Four Marks	1038	51.10735	-1.04945	375
+marks mill	1	Patton	3639	40.63396	-78.6503	323
+marks point	0	Marks Point	155	-33.05645	151.64955	295
+marks tey	0	Marks Tey	1038	51.87628	0.76424	357
+marksgajm	1	Marxheim	747	48.74153	10.94504	341
+markskhajm	1	Marxheim	747	48.74153	10.94504	341
+marksshtadt	1	Marks	2823	51.71018	46.74553	452
+marksstadt	1	Marks	2823	51.71018	46.74553	452
+markstay warren	0	Markstay-Warren	469	46.46678	-80.483	343
+marksuhl	0	Marksuhl	744	50.91667	10.2	351
+marksul	1	Marksuhl	744	50.91667	10.2	351
+marksvil	1	Marksville	3625	31.12797	-92.06624	374
+marksville	0	Marksville	3625	31.12797	-92.06624	374
+marksville station	1	Stanley	3619	38.5754	-78.50251	322
+markt	2	Stetten am Kalten Markt	748	48.12419	9.07775	374
+	2	Seitenstetten Markt	143	48.03333	14.65	353
+	2	Krumbach Markt	143	47.52183	16.19419	337
+	2	Fischamend-Markt	143	48.11667	16.6	337
+	2	Sankt Peter in der Au Markt	143	48.044	14.62182	329
+	2	Aspang Markt	143	47.55	16.08333	326
+	2	Aschbach Markt	143	48.07234	14.75395	324
+	2	Zell-Markt	143	47.95878	14.78318	276
+markt aggsbach	1	Aggsbach	143	48.29404	15.40382	260
+markt ajnersgajm	1	Markt Einersheim	747	49.68663	10.29155	308
+markt ajnerskhajm	1	Markt Einersheim	747	49.68663	10.29155	308
+markt alkhau	1	Markt Allhau	146	47.28333	16.08333	319
+markt allhau	0	Markt Allhau	146	47.28333	16.08333	319
+markt berolcgajm	1	Markt Berolzheim	747	49.00955	10.84473	314
+markt berolckhajm	1	Markt Berolzheim	747	49.00955	10.84473	314
+markt berolzheim	0	Markt Berolzheim	747	49.00955	10.84473	314
+markt bibart	0	Markt Bibart	747	49.64787	10.42492	330
+markt diessen am ammersee	1	Dießen am Ammersee	747	47.95085	11.10306	400
+markt ehrlbakh	1	Markt Erlbach	747	49.49367	10.65265	376
+markt einersheim	0	Markt Einersheim	747	49.68663	10.29155	308
+markt eisenstein	1	Železná Ruda	740	49.13743	13.2352	320
+markt erlbach	0	Markt Erlbach	747	49.49367	10.65265	376
+	1	Erlbach	745	50.31667	12.36667	328
+markt erlbakh	1	Markt Erlbach	747	49.49367	10.65265	376
+markt garmisch partenkirchen	1	Garmisch-Partenkirchen	747	47.49209	11.09576	442
+markt grafing	1	Grafing bei München	747	48.04596	11.96797	414
+markt hartmannsdorf	1	Hartmannsdorf	145	47.05461	15.83941	318
+markt hodis	1	Markt Neuhodis	146	47.29565	16.39564	272
+markt indersdorf	0	Markt Indersdorf	747	48.36058	11.37789	397
+markt kastl	1	Kastl	747	49.3696	11.68261	343	49.37° N 11.68° E
+markt lengast	1	Marktleugast	747	50.17306	11.63389	357
+markt neuhodis	0	Markt Neuhodis	146	47.29565	16.39564	272
+markt nojkhodis	1	Markt Neuhodis	146	47.29565	16.39564	272
+markt nordgajm	1	Markt Nordheim	747	49.59095	10.35564	308
+markt nordheim	0	Markt Nordheim	747	49.59095	10.35564	308
+markt nordkhajm	1	Markt Nordheim	747	49.59095	10.35564	308
+markt piesting	0	Markt Piesting	143	47.87358	16.1251	338
+markt pirawarth	1	Bad Pirawarth	143	48.45194	16.59833	312
+markt pisting	1	Markt Piesting	143	47.87358	16.1251	338
+markt retenbakh	1	Markt Rettenbach	747	47.94733	10.39608	357
+markt rettenbach	0	Markt Rettenbach	747	47.94733	10.39608	357
+markt rettenbakh	1	Markt Rettenbach	747	47.94733	10.39608	357
+markt sankt florian	1	Sankt Florian	148	48.20568	14.37836	353
+markt sankt martin	0	Markt Sankt Martin	146	47.56205	16.42508	291
+markt schwaben	0	Markt Schwaben	747	48.18949	11.8691	404
+markt shvaben	1	Markt Schwaben	747	48.18949	11.8691	404
+markt simbach	1	Simbach	747	48.56606	12.73888	357
+markt taschendorf	0	Markt Taschendorf	747	49.70111	10.55557	304
+markt tashendorf	1	Markt Taschendorf	747	49.70111	10.55557	304
+markt turnau	1	Městečko Trnávka	743	49.70926	16.72744	316
+markt ubelbach	1	Übelbach	145	47.22534	15.23615	304
+markt uebelbach	1	Übelbach	145	47.22534	15.23615	304
+markt vald	1	Markt Wald	747	48.1368	10.58198	337
+markt wald	0	Markt Wald	747	48.1368	10.58198	337
+marktajdenfeld	1	Marktheidenfeld	747	49.8454	9.60359	404
+marktbergel	0	Marktbergel	747	49.44156	10.36355	323
+marktbrajt	1	Marktbreit	747	49.66541	10.14811	357
+marktbreit	0	Marktbreit	747	49.66541	10.14811	357
+marktcojln	1	Marktzeuln	747	50.16673	11.16692	326
+marktgajdenfeld	1	Marktheidenfeld	747	49.8454	9.60359	404
+marktgraitz	0	Marktgraitz	747	50.18358	11.19441	313
+marktgrajc	1	Marktgraitz	747	50.18358	11.19441	313
+marktheidenfeld	0	Marktheidenfeld	747	49.8454	9.60359	404
+marktkhajdenfeld	1	Marktheidenfeld	747	49.8454	9.60359	404
+marktl	0	Marktl	747	48.25516	12.8447	343
+marktl am inn	1	Marktl	747	48.25516	12.8447	343
+marktleugast	0	Marktleugast	747	50.17306	11.63389	357
+marktleuthen	0	Marktleuthen	747	50.13007	12.00226	357
+marktljojgast	1	Marktleugast	747	50.17306	11.63389	357
+marktljojten	1	Marktleuthen	747	50.13007	12.00226	357
+marktlojgast	1	Marktleugast	747	50.17306	11.63389	357
+marktlojten	1	Marktleuthen	747	50.13007	12.00226	357
+marktlyoyten	1	Marktleuthen	747	50.13007	12.00226	357
+marktoberdorf	0	Marktoberdorf	747	47.77964	10.61713	427
+marktobi	1	Mart’q’opi	1057	41.78733	45.02305	387
+marktoffingen	0	Marktoffingen	747	48.92566	10.47078	314
+marktredvic	1	Marktredwitz	747	50.00443	12.08593	426
+marktredwitz	0	Marktredwitz	747	50.00443	12.08593	426
+marktrodach	0	Marktrodach	747	50.25	11.38333	360
+marktrodakh	1	Marktrodach	747	50.25	11.38333	360
+marktschellenberg	0	Marktschellenberg	747	47.69657	13.0434	327
+marktschellnberg	1	Marktschellenberg	747	47.69657	13.0434	327
+marktschorgast	0	Marktschorgast	747	50.09475	11.65465	322
+marktselenberg	1	Marktschellenberg	747	47.69657	13.0434	327
+marktshellenberg	1	Marktschellenberg	747	47.69657	13.0434	327
+marktshorgast	1	Marktschorgast	747	50.09475	11.65465	322
+marktsteft	0	Marktsteft	747	49.69606	10.13626	325
+marktstett	1	Marktsteft	747	49.69606	10.13626	325
+marktzeuln	0	Marktzeuln	747	50.16673	11.16692	326
+markulesht kolon	1	Mărculeşti	1933	47.86897	28.24109	338
+markuleshti kolon	1	Mărculeşti	1933	47.86897	28.24109	338
+markuleshty	1	Mărculeşti	1933	47.86897	28.24109	338
+markuleshty kolon	1	Mărculeşti	1933	47.86897	28.24109	338
+markum	1	Markham	469	43.86682	-79.2663	553
+markus	1	Marcus	3648	42.82582	-95.80751	303
+markus khuk	1	Marcus Hook	3639	39.81928	-75.41853	338
+markusica	0	Markušica	1237	45.37389	18.70583	287
+markusovce	0	Markušovce	3175	48.91193	20.6307	367
+markussi	1	Marcoussis	1024	48.64026	2.23858	389
+markuszow	0	Markuszów	2571	51.37457	22.25804	321
+markvartovice	0	Markvartovice	742	49.90595	18.23602	335
+markvartshtajn	1	Marquartstein	747	47.75857	12.46219	350
+markvett khajts	1	Marquette Heights	3633	40.61754	-89.60038	344
+markville	1	Marksville	3625	31.12797	-92.06624	374
+markyate	0	Markyate	1038	51.83846	-0.46345	347
+markyatestreet	1	Markyate	1038	51.83846	-0.46345	347
+markyٹ shap	1	Market Shop	1651	17.13218	-62.57267	341
+markzul	1	Marksuhl	744	50.91667	10.2	351
+marl	0	Marl	751	51.65671	7.09038	496
+	1	Marlhes	1020	45.28307	4.39616	317
+marl an bri	1	Marles-en-Brie	1024	48.72783	2.88003	317
+marl le min	1	Marles-les-Mines	1016	50.50478	2.50882	379
+marlboro	0	Marlboro	3637	40.31539	-74.24626	460
+	0	Marlboro	3645	41.60565	-73.97153	357
+	1	Marlborough	3642	42.34593	-71.55229	460
+	1	Runnemede	3637	39.85234	-75.06795	392
+	1	Marlborough	3634	38.57033	-90.33706	334
+	1	Marlborough	3652	42.90425	-72.20786	304
+	1	Upper Marlboro	3626	38.81595	-76.74969	283
+	2	Greater Upper Marlboro	3626	38.83142	-76.74827	427
+marlboro meadows	0	Marlboro Meadows	3626	38.83622	-76.71497	357
+marlboro medous	1	Marlboro Meadows	3626	38.83622	-76.71497	357
+marlboro vilidz	1	Marlboro Village	3626	38.83054	-76.76965	398
+marlboro village	0	Marlboro Village	3626	38.83054	-76.76965	398
+marlboro villedzh	1	Marlboro Village	3626	38.83054	-76.76965	398
+marlborough	0	Marlborough	3642	42.34593	-71.55229	460
+	0	Marlborough	1038	51.42027	-1.72949	392
+	0	Marlborough	467	49.22946	-122.98986	385
+	0	Marlborough	468	51.05925	-113.96813	365
+	0	Marlborough	3634	38.57033	-90.33706	334
+	0	Marlborough	3652	42.90425	-72.20786	304
+	1	Marlboro	3637	40.31539	-74.24626	460
+	1	Marlboro	3645	41.60565	-73.97153	357
+	1	Upper Marlboro	3626	38.81595	-76.74969	283
+	2	New Marlborough	3642	42.12287	-73.22872	318
+marlborough i wiltshire	1	Marlborough	1038	51.42027	-1.72949	392
+marlborough park	0	Marlborough Park	468	51.05833	-113.94444	362
+marlborough town	1	Upper Marlboro	3626	38.81595	-76.74969	283
+marldon	0	Marldon	1038	50.45512	-3.59678	327
+marle	0	Marle	1016	49.74006	3.7706	341
+marle et behaine	1	Marle	1016	49.74006	3.7706	341
+marleanu	1	Dunăreni	2760	44.20463	27.79058	322
+marleanul	1	Dunăreni	2760	44.20463	27.79058	322
+marlehtt	1	Marlette	3644	43.32697	-83.08022	326
+marlem hodar	1	Malèm Hodar	3208	14.08873	-15.29197	390
+marleme hodar	1	Malèm Hodar	3208	14.08873	-15.29197	390
+marlenajm	1	Marlenheim	1018	48.62134	7.49096	355
+marlengo	0	Marlengo	1468	46.65262	11.14546	329
+marlenheim	0	Marlenheim	1018	48.62134	7.49096	355
+marles	1	Marles-les-Mines	1016	50.50478	2.50882	379
+	1	Marles-en-Brie	1024	48.72783	2.88003	317
+marles en brie	0	Marles-en-Brie	1024	48.72783	2.88003	317
+marles les mines	0	Marles-les-Mines	1016	50.50478	2.50882	379
+marleston	0	Marleston	152	-34.94763	138.55957	296
+marlet	1	Marlette	3644	43.32697	-83.08022	326
+marlett	1	Marlette	3644	43.32697	-83.08022	326
+marlette	0	Marlette	3644	43.32697	-83.08022	326
+marlhas	1	Marlhes	1020	45.28307	4.39616	317
+marlhes	0	Marlhes	1020	45.28307	4.39616	317
+marli la vil	1	Marly-la-Ville	1024	49.08201	2.50347	378
+marli le roa	1	Marly-le-Roi	1024	48.86667	2.08333	424
+marli le rua	1	Marly-le-Roi	1024	48.86667	2.08333	424
+marliana	0	Marliana	1470	43.93385	10.77021	216
+marlieria	0	Marliéria	378	-19.71222	-42.73222	366
+marlin	0	Marlin	3618	31.30629	-96.89804	376
+marling	1	Marlengo	1468	46.65262	11.14546	329
+marling bottom	1	Marlinton	3640	38.22345	-80.09451	302
+marlings	1	Marlinton	3640	38.22345	-80.09451	302
+marlington	1	Marlinton	3640	38.22345	-80.09451	302
+marlinne	1	Mechelen-Bovelingen	255	50.74081	5.26278	319
+marlins	1	Marlinton	3640	38.22345	-80.09451	302
+marlins bottom	1	Marlinton	3640	38.22345	-80.09451	302
+marlinton	0	Marlinton	3640	38.22345	-80.09451	302
+marloffshtajn	1	Marloffstein	747	49.61794	11.06323	321
+marloffstein	0	Marloffstein	747	49.61794	11.06323	321
+marlofshtajn	1	Marloffstein	747	49.61794	11.06323	321
+marloth park	0	Marloth Park	3846	-25.36512	31.78465	308
+marlotte	2	Bourron-Marlotte	1024	48.34051	2.70041	349
+marlou	1	Marlow	3638	34.64813	-97.95809	366
+marlou gajts	1	Marlow Heights	3626	38.821	-76.954	375
+marlou khajts	1	Marlow Heights	3626	38.821	-76.954	375
+marlou khehjts	1	Marlow Heights	3626	38.821	-76.954	375
+marlov khajts	1	Marlow Heights	3626	38.821	-76.954	375
+marlow	0	Marlow	1038	51.56933	-0.77415	426
+	0	Marlow	750	54.15439	12.57261	369
+	0	Marlow	3638	34.64813	-97.95809	366
+	2	Little Marlow	1038	51.584	-0.74046	318
+marlow heights	0	Marlow Heights	3626	38.821	-76.954	375
+marlton	0	Marlton	3637	39.89122	-74.92183	401
+	0	Marlton	3626	38.77373	-76.78997	396
+marly	0	Marly	1016	50.34556	3.54959	407
+	0	Marly	1018	49.06382	6.15427	404
+	0	Marly	555	46.77611	7.16459	388
+	1	Marly-le-Roi	1024	48.86667	2.08333	424
+	1	Marly-la-Ville	1024	49.08201	2.50347	378
+	2	Le Port-Marly	1024	48.89016	2.11139	367
+	2	Mareil-Marly	1024	48.88213	2.07351	353
+marly la machine	1	Marly-le-Roi	1024	48.86667	2.08333	424
+marly la ville	0	Marly-la-Ville	1024	49.08201	2.50347	378
+marly le roi	0	Marly-le-Roi	1024	48.86667	2.08333	424
+marly sur seille	1	Marly	1018	49.06382	6.15427	404
+marma	0	Marma	1389	23.76462	86.73409	367
+marmadjuk	1	Marmaduke	3630	36.18701	-90.38316	309
+marmaduke	0	Marmaduke	3630	36.18701	-90.38316	309
+marmadyuk	1	Marmaduke	3630	36.18701	-90.38316	309
+marmagao	1	Mormugao	1374	15.38914	73.81491	501
+marmagne	0	Marmagne	1019	47.1	2.28333	329
+	0	Marmagne	1025	46.83666	4.35892	313
+marmagoa	1	Mormugao	1374	15.38914	73.81491	501
+marmand	1	Marmande	1015	44.50361	0.16546	428
+marmanda	1	Marmande	1015	44.50361	0.16546	428
+marmande	0	Marmande	1015	44.50361	0.16546	428
+marmara	0	Marmara	3479	40.58633	27.55541	333
+	1	Gölmarmara	3452	38.71389	27.91417	411
+marmara ereglisi	0	Marmara Ereğlisi	3507	40.96907	27.95503	404
+marmaracik	0	Marmaracık	3507	41.20667	27.75444	379
+marmaras	1	Néos Marmarás	1132	40.0961	23.78323	348
+marmarasen	1	Marmarashen	83	40.05829	44.47229	357
+marmarashen	0	Marmarashen	83	40.05829	44.47229	357
+marmari	1	Marmárion	1127	38.04839	24.32039	330
+marmarice	1	Marmaris	3470	36.855	28.27417	453
+marmarion	0	Marmárion	1127	38.04839	24.32039	330
+marmaris	0	Marmaris	3470	36.855	28.27417	453
+marmaros sihot	1	Sighetu Marmaţiei	2771	47.93195	23.88603	461
+marmarosska	1	Sighetu Marmaţiei	2771	47.93195	23.88603	461
+marmasen	1	Marmashen	86	40.83486	43.7779	321
+marmashen	0	Marmashen	86	40.83486	43.7779	321
+marmat	0	Marmat	1419	36.51224	53.11957	329
+marmatiei	2	Sighetu Marmaţiei	2771	47.93195	23.88603	461
+marmato	0	Marmato	651	5.47501	-75.6004	317
+marmeiade	1	Marmelade	1257	19.51736	-72.36133	334
+marmelade	0	Marmelade	1257	19.51736	-72.36133	334
+marmeleiro	0	Marmeleiro	376	-26.14944	-53.02611	416
+marmelete	0	Marmelete	2675	37.31014	-8.66813	304
+marmelopolis	0	Marmelópolis	378	-22.44934	-45.165	351
+marmentino	0	Marmentino	1466	45.75499	10.28467	286
+marmet	0	Marmet	3640	38.24538	-81.56706	316
+marmi	2	Forte dei Marmi	1470	43.96388	10.17478	388
+marmiesse	2	Sansac-de-Marmiesse	1020	44.88376	2.34768	305
+marmion	0	Marmion	151	-31.84158	115.75692	305
+	2	Fontenay-le-Marmion	1023	49.09346	-0.35294	319
+marmirolo	0	Marmirolo	1466	45.21928	10.75609	372
+marmolejo	0	Marmolejo	947	38.04549	-4.17029	388
+marmolekho	1	Marmolejo	947	38.04549	-4.17029	388
+marmolexo	1	Marmolejo	947	38.04549	-4.17029	388
+marmora	0	Marmora	469	44.48342	-77.68279	318
+	0	Marmora	1467	44.45833	7.09402	156
+	1	El Maamoura	3423	36.46499	10.80612	391
+marmorashen	1	Marmarashen	83	40.05829	44.47229	357
+marmorito	2	Passerano Marmorito	1467	45.05585	8.01873	266
+marmoucha	2	Imouzzer des Marmoucha	1899	33.47024	-4.29571	366
+	2	Almis Marmoucha	1899	33.32	-4.18	100
+marmount	1	Culver	3622	41.21893	-86.42306	315
+marmoutier	0	Marmoutier	1018	48.69005	7.38195	341
+marmplchent	1	Marblehead	3642	42.5001	-70.85783	430
+marmpournk	1	Marburg an der Lahn	746	50.80904	8.77069	490
+marmugao	1	Mormugao	1374	15.38914	73.81491	501
+marn la koket	1	Marnes-la-Coquette	1024	48.82732	2.17151	321
+marn la kokett	1	Marnes-la-Coquette	1024	48.82732	2.17151	321
+marna	1	Marnes-la-Coquette	1024	48.82732	2.17151	321
+marnate	0	Marnate	1466	45.62855	8.90916	386
+marnay	0	Marnay	1025	47.29088	5.77277	312
+marnaz	0	Marnaz	1020	46.06356	6.52653	369
+marne	2	Champigny-sur-Marne	1024	48.81642	2.49366	488
+	2	Neuilly-sur-Marne	1024	48.85373	2.54903	454
+	2	Le Perreux-sur-Marne	1024	48.85	2.5	451
+	2	Nogent-sur-Marne	1024	48.83669	2.48255	449
+	2	Villiers-sur-Marne	1024	48.831	2.54844	448
+	2	Champs-sur-Marne	1024	48.85	2.6	444
+	2	Lagny-sur-Marne	1024	48.86667	2.71667	432
+	2	Bonneuil-sur-Marne	1024	48.7695	2.4793	427
+	2	Chennevières-sur-Marne	1024	48.79702	2.54046	426
+	2	Bry-sur-Marne	1024	48.83811	2.52488	421
+	2	Vaires-sur-Marne	1024	48.87649	2.63982	410
+	2	Thorigny-sur-Marne	1024	48.88689	2.71806	400
+	2	Ormesson-sur-Marne	1024	48.7863	2.54471	400
+	2	Gournay-sur-Marne	1024	48.86223	2.58452	378
+	2	Charly-sur-Marne	1016	48.97749	3.28464	344
+	2	Annet-sur-Marne	1024	48.92669	2.71959	344
+	2	Essômes-sur-Marne	1016	49.02881	3.37571	340
+	2	Saâcy-sur-Marne	1024	48.9621	3.21083	327
+	2	Bayard-sur-Marne	1018	48.5541	5.0768	317
+	2	Chézy-sur-Marne	1016	48.98881	3.36786	314
+	2	Étampes-sur-Marne	1016	49.03464	3.41893	312
+	2	Mary-sur-Marne	1024	49.01591	3.02788	311
+	2	Tours-sur-Marne	1018	49.04873	4.1206	309
+	2	Changis-sur-Marne	1024	48.95816	3.02191	302
+	2	Châtillon-sur-Marne	1018	49.10048	3.76023	301
+marne la vallee	0	Marne La Vallée	1024	48.83584	2.64241	550
+marnea	1	Marlengo	1468	46.65262	11.14546	329
+marnes	1	Marnes-la-Coquette	1024	48.82732	2.17151	321
+marnes la coquette	0	Marnes-la-Coquette	1024	48.82732	2.17151	321
+marneuli	0	Marneuli	1057	41.48758	44.79845	442
+marnhao	2	Nova Olina do Marnhao	362	-2.84206	-45.69789	100
+marnheim	0	Marnheim	749	49.63278	8.04	322
+marnhull	0	Marnhull	1038	50.97045	-2.31327	317
+marni le kompen	1	Margny-lès-Compiègne	1016	49.42559	2.81806	385
+marnia	1	Maghnia	822	34.84969	-1.72753	494
+marnixbuurt noord	0	Marnixbuurt-Noord	2409	52.38161	4.88085	286
+marnkhajm	1	Marnheim	749	49.63278	8.04	322
+marntin	1	Mardin	3465	37.31309	40.74357	511
+maro	0	Maro	3301	9.22349	17.71018	433
+	0	Māro	1382	21.86665	81.85888	382
+maro o pre	1	Mareau-aux-Prés	1019	47.86667	1.78333	309
+maroa	0	Maroa	1386	26.35114	91.45094	360
+	0	Maroa	3633	40.03643	-88.95703	324
+	0	Maroa	3729	2.7188	-67.56046	100
+maroang	1	Buakayu	1293	-3.1995	119.7232	100
+maroangin	1	Buakayu	1293	-3.1995	119.7232	100
+maroanging	0	Maroanging	1293	-4.1961	120.0984	100
+	1	Buakayu	1293	-3.1995	119.7232	100
+maroantsetra	0	Maroantsetra	1974	-15.43527	49.73794	465
+maroba	1	Nova Viçosa	369	-17.89194	-39.37194	464
+marocchi	0	Marocchi	1467	44.94201	7.81888	307
+maroesoe	1	Maros	1293	-5.006	119.5727	448
+maroeuil	0	Marœuil	1016	50.32519	2.70504	342
+marof	2	Novi Marof	1255	46.16194	16.33028	326
+	2	Kućan Marof	1255	46.28944	16.37222	311
+marogong	0	Marogong	2558	7.66667	124.15	358
+maroilles	0	Maroilles	1016	50.13508	3.76132	316
+maroilles en thierache	1	Maroilles	1016	50.13508	3.76132	316
+maroim	1	Maruim	371	-10.7375	-37.08167	420
+marol an jurepua	1	Marolles-en-Hurepoix	1024	48.56232	2.29885	369
+marol le bro	1	Marolles-les-Braults	1021	48.25242	0.31426	336
+marola	0	Marola	1462	45.53994	11.62593	330
+marolambo	0	Marolambo	1971	-20.05	48.11667	442
+maroldsvajsakh	1	Maroldsweisach	747	50.19578	10.66003	358
+maroldsvajzakh	1	Maroldsweisach	747	50.19578	10.66003	358
+maroldsweisach	0	Maroldsweisach	747	50.19578	10.66003	358
+marolles	1	Marolles-en-Hurepoix	1024	48.56232	2.29885	369
+	1	Marolles-les-Braults	1021	48.25242	0.31426	336
+	1	Marolles-sur-Seine	1024	48.38662	3.03562	318
+marolles en hurepoix	0	Marolles-en-Hurepoix	1024	48.56232	2.29885	369
+marolles les braults	0	Marolles-les-Braults	1021	48.25242	0.31426	336
+marolles sur seine	0	Marolles-sur-Seine	1024	48.38662	3.03562	318
+maromandia	0	Maromandia	1988	-14.21667	48.08333	453
+maromica	1	Maromitsa	2789	59.86828	48.01227	327
+maromilla	2	Ejido la Piña (Maromilla)	2271	19.02861	-96.78361	305
+maromitsa	0	Maromitsa	2789	59.86828	48.01227	327
+maromm	1	Maromme	1023	49.47925	1.02375	409
+maromme	0	Maromme	1023	49.47925	1.02375	409
+maron	1	Megion	2841	61.03429	76.10683	469
+marondera	0	Marondera	3864	-18.18527	31.55193	482
+marone	0	Marone	1466	45.73719	10.09579	347
+marong	0	Marong	156	-36.73333	144.13333	315
+maroni	1	Moroni	1642	-11.70216	43.25506	517
+	1	Saint-Laurent-du-Maroni	1062	5.50153	-54.02916	439
+maroochy river	0	Maroochy River	154	-26.57767	153.01884	287
+maroochydore	0	Maroochydore	154	-26.66008	153.09953	396
+maroon town	0	Maroon Town	1495	18.34464	-77.79544	349
+maropati	0	Maropati	1456	38.44178	16.0975	300
+maropolis	1	Mariópolis	376	-26.35472	-52.55861	380
+maros	0	Maros	1293	-5.006	119.5727	448
+maros szent kiraly	1	Sâncraiu de Mureş	2754	46.55119	24.52663	379
+maros vasarhely	1	Târgu Mureş	2754	46.54245	24.55747	533
+marosaszo	1	Ususău	2746	46.07063	21.81371	273
+marosborsa	1	Bârzava	2746	46.11667	21.98333	347
+marosheviz	1	Topliţa	2748	46.9243	25.3519	410
+maroskarna	1	Blândiana	2741	45.97943	23.38543	307
+maroskeresztur	1	Cristeşti	2754	46.5	24.48333	374
+maroslele	0	Maroslele	1273	46.26667	20.35	334
+maroslelle	1	Maroslele	1273	46.26667	20.35	334
+marosnagyvolgy	1	Vărădia de Mureş	2746	46.01667	22.15	332
+marosoroszfalu	1	Ruşii Munţi	2754	46.91667	24.85	335
+marospetres	1	Petriş	2746	46.05	22.38333	327
+marossan	1	Maraussan	1027	43.36686	3.15777	350
+marossolymos	1	Şoimuş	2751	45.91667	22.9	355
+marosszentanna	1	Sântana de Mureş	2754	46.581	24.56	100
+marosszentgyoergy	1	Sângeorgiu de Mureş	2754	46.5696	24.59453	389
+marosszentgyorgy	1	Sângeorgiu de Mureş	2754	46.5696	24.59453	389
+marosszentimre	1	Sântimbru	2748	46.28126	25.85439	332
+marosszentkiraly	1	Sâncraiu de Mureş	2754	46.55119	24.52663	379
+marostica	0	Marostica	1462	45.74541	11.66237	397
+marosugra	1	Ogra	2754	46.43333	24.31667	338
+marosujvar	1	Ocna Mureş	2741	46.38333	23.85	419
+marosvasarhely	1	Târgu Mureş	2754	46.54245	24.55747	533
+marosvecs	1	Brâncoveneşti	2754	46.85632	24.75941	100
+maroto	1	Moroto	3613	2.53453	34.66659	421
+marotta	0	Marotta	1472	43.76397	13.14772	381
+	1	Ponte Sasso	1472	43.79893	13.09452	378
+maroua	0	Maroua	601	10.59095	14.31593	550
+maroubra	0	Maroubra	155	-33.95	151.23333	418
+maroubra beach	1	Maroubra	155	-33.95	151.23333	418
+marousi	0	Maroúsi	1130	38.05	23.8	486
+maroussi	1	Maroúsi	1130	38.05	23.8	486
+marovantaza	0	Marovantaza	1988	-15.38333	47.66667	402
+marovatolena	0	Marovatolena	1988	-15.18333	47.65	394
+marovoay	0	Marovoay	1982	-16.11064	46.64383	462
+marowa	1	Maroa	1386	26.35114	91.45094	360
+marozausk	1	Morozovsk	2786	48.35103	41.829	447
+marpan	1	Marpent	1016	50.29252	4.07936	344
+marpara north	0	Marpara North	1390	23.26992	92.40433	333
+marpara south	1	Mar?S?	1390	23.26118	92.40112	340
+marpen	1	Marpent	1016	50.29252	4.07936	344
+marpent	0	Marpent	1016	50.29252	4.07936	344
+marpingen	0	Marpingen	758	49.45228	7.0582	406
+marple	0	Marple	1038	53.39452	-2.06292	411
+marpod	0	Marpod	2758	45.86667	24.5	293
+marpole	0	Marpole	467	49.21359	-123.12979	414
+marpole south	0	Marpole South	467	49.20613	-123.13182	355
+marpې	1	Mārupe	1855	56.90544	24.05113	428
+marpے	1	Mārupe	1855	56.90544	24.05113	428
+marq	1	Marcq-en-Barœul	1016	50.66667	3.08333	459
+marq en baroeul	1	Marcq-en-Barœul	1016	50.66667	3.08333	459
+marqada	1	Markadah	3272	35.74607	40.75304	100
+marqadah	1	Markadah	3272	35.74607	40.75304	100
+marqakol	0	Marqaköl	1707	48.42648	85.73474	100
+marquain	0	Marquain	256	50.60679	3.32087	309
+marquard	0	Marquard	3844	-28.66449	27.43048	427
+	1	Marquardt	753	52.45884	12.96729	307
+marquardt	0	Marquardt	753	52.45884	12.96729	307
+marquartstein	0	Marquartstein	747	47.75857	12.46219	350
+marquartstoa	1	Marquartstein	747	47.75857	12.46219	350
+marque	2	La Marque	3618	29.36857	-94.97131	420
+	2	Forest-sur-Marque	1016	50.63341	3.18939	321
+marquefave	0	Marquefave	1027	43.31739	1.24607	302
+marquelia	0	Marquelia	2270	16.58244	-98.81566	382
+marques	1	Hacienda de Márquez	2286	20.7807	-101.36013	336
+	2	Capitão Leônidas Marques	376	-25.47917	-53.61417	417
+	2	Costa Marques	384	-12.445	-64.22722	410
+	2	Santa María Jalapa del Marqués	2275	16.43993	-95.44374	395
+	2	Enéas Marques	376	-25.94222	-53.16444	378
+	2	Joca Marques	367	-3.49785	-42.43282	373
+	2	Las Navas del Marqués	959	40.60244	-4.33449	370
+	2	Viso del Marqués	951	38.52208	-3.56348	347
+	2	Paseos del Marqués	2283	20.60389	-100.24028	313
+	2	Mota del Marqués	959	41.63247	-5.17681	263
+marques de souza	0	Marques de Souza	380	-29.3275	-52.0925	360
+marques de valenca	1	Valença	377	-22.24556	-43.70028	489
+marquesado	2	Jérez del Marquesado	947	37.18382	-3.15961	303
+	2	Almonacid del Marquesado	951	39.82344	-2.7677	273
+	2	Huerta del Marquesado	951	40.15	-1.68333	239
+	2	Villalgordo del Marquesado	951	39.68245	-2.50885	209
+	2	Laguna del Marquesado	951	40.17749	-1.67167	192
+marquetalia	0	Marquetalia	651	5.29659	-75.05496	408
+marquette	0	Marquette	3644	46.54354	-87.39542	433
+	1	Marquette-lez-Lille	1016	50.67628	3.06613	404
+	1	Marquette-en-Ostrevant	1016	50.28333	3.26667	322
+marquette en baroeul	1	Marcq-en-Barœul	1016	50.66667	3.08333	459
+marquette en ostrevant	0	Marquette-en-Ostrevant	1016	50.28333	3.26667	322
+marquette heights	0	Marquette Heights	3633	40.61754	-89.60038	344
+marquette lez lille	0	Marquette-lez-Lille	1016	50.67628	3.06613	404
+marquez	1	Hacienda de Márquez	2286	20.7807	-101.36013	336
+	2	Villa de García Márquez	2288	20.43114	-102.49508	334
+marquillies	0	Marquillies	1016	50.55577	2.87067	322
+marquina jemein	1	Markina-Xemein	960	43.26667	-2.5	100
+marquinho	0	Marquinho	376	-25.11333	-52.25417	365
+marquion	0	Marquion	1016	50.21126	3.08719	302
+marquise	0	Marquise	1016	50.81294	1.70786	367
+marr	0	Marr	1038	53.54296	-1.22051	217
+marrachi	1	Marratxí	953	39.62142	2.7253	457
+marracos	0	Marracos	956	42.08826	-0.77587	206
+marracuene	0	Marracuene	2319	-25.73694	32.67639	412
+marradi	0	Marradi	1470	44.07353	11.61092	329
+marrajsvill	1	Murraysville	3636	34.29572	-77.84748	415
+marrakech	1	Marrakesh	1897	31.63416	-7.99994	600
+marrakes	1	Marrakesh	1897	31.63416	-7.99994	600
+marrakesch	1	Marrakesh	1897	31.63416	-7.99994	600
+marrakesh	0	Marrakesh	1897	31.63416	-7.99994	600
+marrakesz	1	Marrakesh	1897	31.63416	-7.99994	600
+marran	2	Bayt Marrān	3811	15.69312	44.2053	100
+marraqueix	1	Marrakesh	1897	31.63416	-7.99994	600
+marraquexe	1	Marrakesh	1897	31.63416	-7.99994	600
+marrara	0	Marrara	153	-12.40041	130.8929	303
+marrat	1	Marāt	2874	25.07064	45.45775	395
+marratxi	0	Marratxí	953	39.62142	2.7253	457
+marrero	0	Marrero	3625	29.89937	-90.10035	452
+marreties hoeck	1	Marcus Hook	3639	39.81928	-75.41853	338
+marreties hook	1	Marcus Hook	3639	39.81928	-75.41853	338
+marri	2	Darya Khan Marri	2566	26.67765	68.28666	395
+marri bridzh	1	Murray Bridge	152	-35.11986	139.27345	416
+marri brij	1	Murray Bridge	152	-35.11986	139.27345	416
+marrianhamina	1	Mariehamn	163	60.09726	19.93481	433
+marrib	1	Ma'rib	3805	15.46253	45.32581	423
+marrickville	0	Marrickville	155	-33.90741	151.15546	412
+marrieta khot springs	1	Murrieta Hot Springs	3656	33.56058	-117.15809	326
+marrinho	1	Morrinhos	365	-3.22944	-40.125	436
+marriott	1	Marriott-Slaterville	3658	41.25161	-112.0255	324
+marriott slatervill	1	Marriott-Slaterville	3658	41.25161	-112.0255	324
+marriott slaterville	0	Marriott-Slaterville	3658	41.25161	-112.0255	324
+marrisvill	1	Murrysville	3639	40.4284	-79.69755	430
+marrokesh	1	Marrakesh	1897	31.63416	-7.99994	600
+marrokin	1	Marroquín	2286	20.51157	-100.55947	308
+marromeu	0	Marromeu	2316	-18.29083	35.94528	466
+marroquin	0	Marroquín	2286	20.51157	-100.55947	308
+	1	Yopal	648	5.33573	-72.3939	523
+marroquina	0	Marroquina	963	40.41073	-3.64061	412
+marrow	1	Morrow	3632	33.58317	-84.33937	387
+marrubiu	0	Marrubiu	1457	39.75124	8.63766	362
+marrucina	2	San Martino sulla Marrucina	1471	42.22419	14.21577	271
+marruecoa	1	Padre Hurtado	588	-33.56839	-70.80584	480
+marruecos	1	Padre Hurtado	588	-33.56839	-70.80584	480
+marrum	0	Marrum	2410	53.32277	5.80198	315
+marrumbala	1	Morrumbala	2320	-17.32694	35.58417	438
+marrumeu	1	Marromeu	2316	-18.29083	35.94528	466
+marrupa	0	Marrupa	2323	-13.18877	37.50453	398
+mars	0	Mars	3639	40.6959	-80.01173	322
+	2	Le Mars	3648	42.79416	-96.16558	399
+	2	Petit-Mars	1021	47.39439	-1.45492	342
+	2	Chalo-Saint-Mars	1024	48.42328	2.06491	307
+mars de coutais	2	Saint-Mars-de-Coutais	1021	47.11266	-1.73552	337
+mars doutille	2	Saint-Mars-d'Outillé	1021	47.87147	0.33224	335
+mars du desert	2	Saint-Mars-du-Désert	1021	47.3645	-1.4101	360
+mars hill	0	Mars Hill	3636	35.8265	-82.5493	336
+mars khill	1	Mars Hill	3636	35.8265	-82.5493	336
+mars la briere	2	Saint-Mars-la-Brière	1021	48.03046	0.37319	339
+mars la jaille	2	Saint-Mars-la-Jaille	1021	47.52538	-1.18465	338
+mars la pile	2	Cinq-Mars-la-Pile	1019	47.34638	0.45873	346
+marsa	0	Marsa	2203	35.87925	14.49462	374
+	0	Mârșa	2758	45.70002	24.37046	351
+	0	Mârşa	2737	44.37417	25.55694	344
+	1	El Marsa	938	27.09611	-13.41583	446
+	1	Marsat	1020	45.87645	3.08173	308
+	2	La Marsa	3431	36.87818	10.32466	497
+marsa al alam	1	Marsa Alam	912	25.06305	34.89005	400
+marsa al burayqah	1	Al Burayqah	1875	30.40624	19.57386	450
+marsa al kantawi	1	Port el Kantaoui	3420	35.89239	10.59434	378
+marsa al qantawi	1	Port el Kantaoui	3420	35.89239	10.59434	378
+marsa alam	0	Marsa Alam	912	25.06305	34.89005	400
+marsa allam	1	Marsa Alam	912	25.06305	34.89005	400
+marsa brega	1	Al Burayqah	1875	30.40624	19.57386	450
+marsa bregha	1	Al Burayqah	1875	30.40624	19.57386	450
+marsa el brega	1	Al Burayqah	1875	30.40624	19.57386	450
+marsa el kantavi	1	Port el Kantaoui	3420	35.89239	10.59434	378
+marsa matruh	0	Marsá Maţrūḩ	911	31.3529	27.23725	525
+marsa matrukh	1	Marsá Maţrūḩ	911	31.3529	27.23725	525
+marsa scala	1	Marsaskala	2202	35.8622	14.56701	400
+marsa scirocco	1	Marsaxlokk	2164	35.84214	14.54296	356
+marsa shlok	1	Marsaxlokk	2164	35.84214	14.54296	356
+marsa susa	1	Sūsah	1872	32.89702	21.96583	386
+marsa susah	1	Sūsah	1872	32.89702	21.96583	386
+marsa uasili	1	Az Zuwaytīnah	1875	30.9522	20.12022	432
+marsabit	0	Marsabit	1590	2.33468	37.99086	456
+marsac	1	Marsac-en-Livradois	1020	45.47886	3.72783	316
+	1	Marsac-sur-Don	1021	47.59481	-1.68031	312
+marsac en livradois	0	Marsac-en-Livradois	1020	45.47886	3.72783	316
+marsac sur don	0	Marsac-sur-Don	1021	47.59481	-1.68031	312
+marsada	0	Marsada	2558	5.93139	121.10694	341
+marsaglia	0	Marsaglia	1463	44.71228	9.38353	256
+	0	Marsaglia	1467	44.45284	7.97994	200
+marsak sjur don	1	Marsac-sur-Don	1021	47.59481	-1.68031	312
+marsakslomk	1	Marsaxlokk	2164	35.84214	14.54296	356
+marsal jukov soq mikrorayoni	1	Marshala Zhukova	3586	44.9454	34.05647	344
+marsala	0	Marsala	1458	37.7992	12.4367	489
+marsan	2	Mont-de-Marsan	1015	43.89022	-0.49713	456
+	2	Villeneuve-de-Marsan	1015	43.89287	-0.3069	336
+marsani	0	Mârşani	2753	44.01667	24.01667	100
+marsannay	1	Marsannay-la-Côte	1025	47.27095	4.98895	372
+marsannay la cote	0	Marsannay-la-Côte	1025	47.27095	4.98895	372
+marsanne	0	Marsanne	1020	44.64204	4.87529	303
+marsanne la kot	1	Marsannay-la-Côte	1025	47.27095	4.98895	372
+marsascala	1	Marsaskala	2202	35.8622	14.56701	400
+marsashlokk	1	Marsaxlokk	2164	35.84214	14.54296	356
+marsaskala	0	Marsaskala	2202	35.8622	14.56701	400
+marsassoum	0	Marsassoum	3198	12.8275	-15.98056	399
+marsasvill	1	Marthasville	3634	38.62838	-91.05764	307
+marsat	0	Marsat	1020	45.87645	3.08173	308
+marsaxlok	1	Marsaxlokk	2164	35.84214	14.54296	356
+marsaxlokk	0	Marsaxlokk	2164	35.84214	14.54296	356
+marsberg	0	Marsberg	751	51.46171	8.84949	434
+marschacht	0	Marschacht	754	53.4152	10.37524	356
+marschenen	1	Volochayevskoye	2795	54.70034	20.21966	320
+marsciano	0	Marsciano	1475	42.92093	12.35066	398
+marsden	0	Marsden	154	-27.67342	153.09732	384
+	0	Marsden	1038	53.6	-1.91667	359
+marsdijk	0	Marsdijk	2413	53.01766	6.58527	379
+marseggia	1	Marseille	1026	43.29695	5.38107	594
+marsegia	1	Marseille	1026	43.29695	5.38107	594
+marseglia	1	Marseille	1026	43.29695	5.38107	594
+marsehlin	1	Marceline	3634	39.71197	-92.94825	334
+marseilla	1	Marseille	1026	43.29695	5.38107	594
+marseillan	0	Marseillan	1027	43.35674	3.52804	384
+marseille	0	Marseille	1026	43.29695	5.38107	594
+marseille 01	0	Marseille 01	1026	43.29814	5.38407	461
+marseille 02	0	Marseille 02	1026	43.29664	5.37034	441
+marseille 03	0	Marseille 03	1026	43.30257	5.37583	466
+marseille 04	0	Marseille 04	1026	43.30213	5.40141	467
+marseille 05	0	Marseille 05	1026	43.29551	5.40055	465
+marseille 06	0	Marseille 06	1026	43.28764	5.37918	464
+marseille 07	0	Marseille 07	1026	43.28289	5.36021	456
+marseille 08	0	Marseille 08	1026	43.27083	5.3821	490
+marseille 09	0	Marseille 09	1026	43.25433	5.4057	489
+marseille 1	1	Marseille 01	1026	43.29814	5.38407	461
+marseille 10	0	Marseille 10	1026	43.27889	5.41523	471
+marseille 10e	1	Marseille 10	1026	43.27889	5.41523	471
+marseille 10e arrondissement	1	Marseille 10	1026	43.27889	5.41523	471
+marseille 10eme	1	Marseille 10	1026	43.27889	5.41523	471
+marseille 11	0	Marseille 11	1026	43.2907	5.4384	475
+marseille 11e	1	Marseille 11	1026	43.2907	5.4384	475
+marseille 11eme	1	Marseille 11	1026	43.2907	5.4384	475
+marseille 12	0	Marseille 12	1026	43.29614	5.43617	477
+marseille 12e	1	Marseille 12	1026	43.29614	5.43617	477
+marseille 12eme	1	Marseille 12	1026	43.29614	5.43617	477
+marseille 13	0	Marseille 13	1026	43.31856	5.40836	495
+marseille 13e	1	Marseille 13	1026	43.31856	5.40836	495
+marseille 13eme	1	Marseille 13	1026	43.31856	5.40836	495
+marseille 14	0	Marseille 14	1026	43.34447	5.38004	479
+marseille 14e	1	Marseille 14	1026	43.34447	5.38004	479
+marseille 14eme	1	Marseille 14	1026	43.34447	5.38004	479
+marseille 15	0	Marseille 15	1026	43.37224	5.35386	489
+marseille 15e	1	Marseille 15	1026	43.37224	5.35386	489
+marseille 15eme	1	Marseille 15	1026	43.37224	5.35386	489
+marseille 16	0	Marseille 16	1026	43.35982	5.33421	425
+marseille 16e	1	Marseille 16	1026	43.35982	5.33421	425
+marseille 16eme	1	Marseille 16	1026	43.35982	5.33421	425
+marseille 1er	1	Marseille 01	1026	43.29814	5.38407	461
+marseille 2	1	Marseille 02	1026	43.29664	5.37034	441
+marseille 2e	1	Marseille 02	1026	43.29664	5.37034	441
+marseille 2eme	1	Marseille 02	1026	43.29664	5.37034	441
+marseille 3	1	Marseille 03	1026	43.30257	5.37583	466
+marseille 3e	1	Marseille 03	1026	43.30257	5.37583	466
+marseille 3eme	1	Marseille 03	1026	43.30257	5.37583	466
+marseille 4	1	Marseille 04	1026	43.30213	5.40141	467
+marseille 4e	1	Marseille 04	1026	43.30213	5.40141	467
+marseille 4eme	1	Marseille 04	1026	43.30213	5.40141	467
+marseille 5	1	Marseille 05	1026	43.29551	5.40055	465
+marseille 5e	1	Marseille 05	1026	43.29551	5.40055	465
+marseille 5eme	1	Marseille 05	1026	43.29551	5.40055	465
+marseille 6	1	Marseille 06	1026	43.28764	5.37918	464
+marseille 6e	1	Marseille 06	1026	43.28764	5.37918	464
+marseille 6eme	1	Marseille 06	1026	43.28764	5.37918	464
+marseille 7	1	Marseille 07	1026	43.28289	5.36021	456
+marseille 7e	1	Marseille 07	1026	43.28289	5.36021	456
+marseille 7e arrondissement	1	Marseille 07	1026	43.28289	5.36021	456
+marseille 7eme	1	Marseille 07	1026	43.28289	5.36021	456
+marseille 8	1	Marseille 08	1026	43.27083	5.3821	490
+marseille 8e	1	Marseille 08	1026	43.27083	5.3821	490
+marseille 8eme	1	Marseille 08	1026	43.27083	5.3821	490
+marseille 9	1	Marseille 09	1026	43.25433	5.4057	489
+marseille 9e	1	Marseille 09	1026	43.25433	5.4057	489
+marseille 9eme	1	Marseille 09	1026	43.25433	5.4057	489
+marseille bompard	0	Marseille Bompard	1026	43.2812	5.36081	333
+marseille endoume	0	Marseille Endoume	1026	43.2832	5.35159	340
+marseille prefecture	0	Marseille Prefecture	1026	43.29092	5.37901	326
+marseille roucas blanc	0	Marseille Roucas-Blanc	1026	43.27652	5.36519	327
+marseille saint victor	0	Marseille Saint-Victor	1026	43.28955	5.36845	354
+marseille vauban	0	Marseille Vauban	1026	43.28408	5.3754	369
+marseilles	0	Marseilles	3633	41.33087	-88.70813	370
+	1	Marseille	1026	43.29695	5.38107	594
+marsej	1	Marseille	1026	43.29695	5.38107	594
+marseja	1	Marseille	1026	43.29695	5.38107	594
+marsejlo	1	Marseille	1026	43.29695	5.38107	594
+marsejls	1	Marseilles	3633	41.33087	-88.70813	370
+marsejlz	1	Marseilles	3633	41.33087	-88.70813	370
+marsel	1	Marseille	1026	43.29695	5.38107	594
+marsela	1	Marseille	1026	43.29695	5.38107	594
+marsele	1	Marseille	1026	43.29695	5.38107	594
+marselha	1	Marseille	1026	43.29695	5.38107	594
+marselin	1	Marceline	3634	39.71197	-92.94825	334
+marselino rodriges san ignasio	1	Marcelino Rodríguez (San Ignacio)	2277	18.57889	-98.74361	327
+marselinu viejra	1	Marcelino Vieira	364	-6.29417	-38.16722	390
+marselis	1	Marseille	1026	43.29695	5.38107	594
+marsella	0	Marsella	666	4.93697	-75.73793	419
+	1	Marseille	1026	43.29695	5.38107	594
+marsella albane	1	Marcellaz-Albanais	1020	45.87546	5.9988	320
+marsella marseille	1	Marseille	1026	43.29695	5.38107	594
+marsellus	1	Marcellus	3645	42.98284	-76.34049	325
+	1	Marcellus	3644	42.02588	-85.81556	307
+marselye	1	Marseille	1026	43.29695	5.38107	594
+marsenita	1	Marshyntsi	3609	48.21191	26.29934	373
+marsens	0	Marsens	555	46.65644	7.05948	320
+marsey	1	Marseille	1026	43.29695	5.38107	594
+marseya	1	Marseille	1026	43.29695	5.38107	594
+marseyl	1	Marseille	1026	43.29695	5.38107	594
+marsfield	0	Marsfield	155	-33.77784	151.10574	382
+marsgna	1	Marcignago	1466	45.25306	9.07935	328
+marsh	1	March	24	37.52845	70.4482	100
+	2	Bacchus Marsh	156	-37.67268	144.43829	439
+	2	White Marsh	3626	39.38372	-76.43218	398
+	2	Moreton in Marsh	1038	51.98964	-1.70297	354
+	2	Romney Marsh	1038	51.02299	0.91504	336
+	2	Burgh le Marsh	1038	53.16158	0.24484	331
+	2	Barmby on the Marsh	1038	53.74896	-0.95607	258
+marsh an famen	1	Marche-en-Famenne	256	50.22678	5.34416	423
+marsh bandari	1	Marsh Harbour	395	26.54124	-77.0636	373
+marsh harbour	0	Marsh Harbour	395	26.54124	-77.0636	373
+marsh kharbor	1	Marsh Harbour	395	26.54124	-77.0636	373
+marsh limani	1	Marsh Harbour	395	26.54124	-77.0636	373
+marsh limany	1	Marsh Harbour	395	26.54124	-77.0636	373
+marsh portusu	1	Marsh Harbour	395	26.54124	-77.0636	373
+marsh ہarbr	1	Marsh Harbour	395	26.54124	-77.0636	373
+marshakht	1	Marschacht	754	53.4152	10.37524	356
+marshal	1	Marshall	3618	32.54487	-94.36742	438
+	1	Marshall	3649	44.4469	-95.78835	414
+	1	Marshall	3634	39.12308	-93.19687	412
+	1	Marshall	3644	42.27226	-84.96331	385
+	1	Marshall	3633	39.39143	-87.69364	359
+	1	Marshall	3630	35.90896	-92.63127	312
+marshala zhukova	0	Marshala Zhukova	3586	44.9454	34.05647	344

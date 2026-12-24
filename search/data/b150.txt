@@ -1,0 +1,1296 @@
+#9b12d0181f73
+island	2	St Huberts Island	155	-33.49562	151.34616	273
+	2	West Island	480	-12.15681	96.82251	241
+	2	Sunk Island	1038	53.65168	-0.08407	100
+	2	Lagos Island	2381	6.46614	3.41838	100
+island bay	0	Island Bay	2456	-41.33616	174.77351	356
+island center	2	Pine Island Center	3621	26.61369	-82.11815	327
+island city	0	Island City	3665	45.34097	-118.04466	301
+	1	Cumberland	3647	45.53218	-92.01935	333
+	1	Eastport	3643	44.90449	-66.98438	311
+	1	North Hero	3654	44.83125	-73.27323	290
+	2	Long Island City	3645	40.74482	-73.94875	411
+island cove	2	Upper Island Cove	476	47.64989	-53.21478	306
+island crossing	1	Livingston	3664	45.66244	-110.56104	386
+island flats	1	Kingsport	3629	36.54843	-82.56182	472
+island garden city of samal	1	Samal	2556	7.07444	125.70833	464
+island harbour	0	Island Harbour	65	18.25601	-63.0102	100
+island harbourview	0	Island Harbourview	1204	22.31842	114.15745	380
+island heights	0	Island Heights	3637	39.94206	-74.14986	322
+	2	Shelter Island Heights	3645	41.08399	-72.35592	302
+island lake	0	Island Lake	3633	42.27613	-88.19203	391
+island lakes	0	Island Lakes	474	49.83459	-97.06135	356
+island limani	1	Island Harbour	65	18.25601	-63.0102	100
+island park	0	Island Park	3645	40.60427	-73.65541	368
+island resort	0	Island Resort	1209	22.26665	114.2508	396
+island ridge	2	Pine Island Ridge	3621	26.09481	-80.27394	372
+island shores	2	White Island Shores	3642	41.8001	-70.63475	333
+island south	2	Hutchinson Island South	3621	27.29949	-80.22045	372
+island town	1	Trion	3632	34.54397	-85.31051	325
+island trees	1	Levittown	3645	40.72593	-73.51429	472
+island trust area	2	Denman Island Trust Area	467	49.55189	-124.79881	307
+island view heights	0	Island View Heights	477	45.23366	-66.12661	306
+island walk	0	Island Walk	3621	26.25099	-81.71101	348
+island waters	2	Clear Island Waters	154	-28.05308	153.39815	331
+islandia	0	Islandia	3645	40.80426	-73.169	353
+	0	Islandia	2493	-4.35345	-70.04149	100
+islands	2	Bay Harbor Islands	3621	25.88759	-80.13116	378
+	2	Wellesley Islands	154	-16.63184	139.4014	276
+islands beach	2	Channel Islands Beach	3656	34.15806	-119.22316	349
+islantilla	0	Islantilla	947	37.20572	-7.23742	310
+islas agrarias	1	Islas Agrarias Grupo A	2293	32.61141	-115.33148	330
+islas agrarias b	1	Islas Agrarias Grupo B	2293	32.59994	-115.27111	303
+islas agrarias grupo a	0	Islas Agrarias Grupo A	2293	32.61141	-115.33148	330
+islas agrarias grupo b	0	Islas Agrarias Grupo B	2293	32.59994	-115.27111	303
+islaved	1	Gislaved	2933	57.3044	13.54078	401
+islay	1	Islay (Matarani)	2505	-16.9961	-72.1011	368
+	1	Isle of Islay	1039	55.78526	-6.23886	354
+islay matarani	0	Islay (Matarani)	2505	-16.9961	-72.1011	368
+islaz	0	Islaz	2744	43.72006	24.76436	378
+	0	Islaz	2764	44.46117	26.38724	311
+islazu	1	Islaz	2744	43.72006	24.76436	378
+islazul	1	Islaz	2744	43.72006	24.76436	378
+isle	0	Isle	1015	45.80461	1.22621	391
+	2	Presque Isle	3643	46.68115	-68.01586	396
+	2	Eden Isle	3625	30.22853	-89.79867	385
+	2	Belle Isle	3621	28.45834	-81.35924	383
+	2	Emerald Isle	3636	34.67794	-76.95078	357
+	2	Deer Isle	3643	44.22397	-68.67753	329
+	2	Grand Isle	3625	29.23662	-89.98729	315
+	2	Harbor Isle	3645	40.60344	-73.66457	312
+isle au hooksett falls	1	Hooksett	3652	43.09675	-71.46507	362
+isle city	2	Sea Isle City	3637	39.15345	-74.69294	332
+isle dabeau	1	L'Isle-d'Abeau	1020	45.6196	5.22466	408
+isle de tranches	1	Hilton Head Island	3628	32.19382	-80.73816	461
+isle en terre	2	Belle-Isle-en-Terre	1022	48.54477	-3.39583	306
+isle franciade	1	L'Île-Saint-Denis	1024	48.93666	2.33944	385
+isle of arran	0	Isle of Arran	1039	55.58145	-5.21233	370
+isle of barra	1	Barra	1039	56.98035	-7.45731	304
+isle of benbecula	1	Benbecula	1039	57.44737	-7.34273	309
+isle of bute	0	Isle of Bute	1039	55.83663	-5.05586	386
+isle of cumbrae	0	Isle of Cumbrae	1039	55.76933	-4.91913	316
+isle of hooksett	1	Hooksett	3652	43.09675	-71.46507	362
+isle of hope	0	Isle of Hope	3632	31.98188	-81.06094	338
+isle of islay	0	Isle of Islay	1039	55.78526	-6.23886	354
+isle of lewis	0	Isle of Lewis	1039	58.21901	-6.38803	427
+isle of mull	0	Isle Of Mull	1039	56.44703	-5.77404	343
+isle of normandy	0	Isle of Normandy	3621	25.85287	-80.13505	395
+isle of north uist	0	Isle of North Uist	1039	57.60581	-7.34024	311
+isle of palms	0	Isle of Palms	3628	32.78684	-79.7948	362
+isle of portland	1	Portland	1038	50.56748	-2.44472	410
+isle of south uist	0	Isle of South Uist	1039	57.24562	-7.33337	326
+isle of wight	0	Isle of Wight	3619	36.90765	-76.70773	100
+isle of wight court house	1	Isle of Wight	3619	36.90765	-76.70773	100
+isle sur la sorgue	1	L'Isle-sur-la-Sorgue	1026	43.91971	5.05141	423
+isle sur sorgue	1	L'Isle-sur-la-Sorgue	1026	43.91971	5.05141	423
+islebia	1	Eisleben Lutherstadt	752	51.52754	11.54835	435
+isleham	0	Isleham	1038	52.34289	0.41212	335
+islehnd lejk	1	Island Lake	3633	42.27613	-88.19203	391
+islehnd park	1	Island Park	3645	40.60427	-73.65541	368
+islehnd siti	1	Island City	3665	45.34097	-118.04466	301
+islehnd valk	1	Island Walk	3621	26.25099	-81.71101	348
+isles	2	Punta Gorda Isles	3621	26.91756	-82.07842	426
+isles beach	2	Sunny Isles Beach	3621	25.95065	-80.12282	435
+isles of scilly	0	Isles of Scilly	1038	49.92515	-6.29894	335
+islet	2	Gros Islet	1753	14.06667	-60.95	440
+isletas	2	Tres Isletas	121	-26.34067	-60.43207	439
+isleue a 1528	1	Eisleben Lutherstadt	752	51.52754	11.54835	435
+islevo a 994	1	Eisleben Lutherstadt	752	51.52754	11.54835	435
+isleworth	0	Isleworth	1038	51.47518	-0.34246	440
+isliam terek	1	Islyam-Terek	3586	45.22967	35.19987	385
+islimea	1	Sliven	288	42.68607	26.32558	492
+islimiye	1	Sliven	288	42.68607	26.32558	492
+islimje	1	Sliven	288	42.68607	26.32558	492
+islington	0	Islington	1038	51.53622	-0.10304	550
+	0	Islington	3846	-24.62412	31.26708	366
+	0	Islington	1492	18.30922	-76.85482	347
+	0	Islington	155	-32.91388	151.74739	296
+islington city centre west	0	Islington-City Centre West	469	43.63347	-79.54332	434
+islingtono	1	Islington	1038	51.53622	-0.10304	550
+islinqton	1	Islington	1038	51.53622	-0.10304	550
+islip	0	Islip	3645	40.72982	-73.21039	427
+	2	Central Islip	3645	40.79065	-73.20178	454
+	2	West Islip	3645	40.70621	-73.30623	445
+	2	East Islip	3645	40.73204	-73.18567	416
+islip terrace	0	Islip Terrace	3645	40.75	-73.194	373
+islita	0	Islita	2287	32.38476	-114.86668	326
+	1	La Islita	588	-33.75	-70.86667	384
+isliten	1	Zliten	1878	32.46739	14.56874	531
+isljam terek	1	Islyam-Terek	3586	45.22967	35.19987	385
+islokolo	1	Isiokolo	2368	5.59586	6.00028	100
+islomchumgar	1	Islām Chumgar	22	37.3011	66.46181	370
+islote	2	Santa Cruz del Islote	646	9.78594	-75.85899	310
+isluczinsk	1	Izluchinsk	2841	60.97944	76.92421	426
+islutschinsk	1	Izluchinsk	2841	60.97944	76.92421	426
+islyam terek	0	Islyam-Terek	3586	45.22967	35.19987	385
+ismail	1	Izmayil	3591	45.35058	28.83751	484
+	2	Bou Ismaïl	825	36.64262	2.69007	461
+	2	Taman Tun Dr Ismail	2312	3.14506	101.62617	457
+ismail khan	2	Dera Ismail Khan	2565	31.83129	70.9017	588
+ismailabad	0	Ismāilābād	1372	30.11721	76.66903	414
+ismaili	1	Ismayilli	225	40.78485	48.15141	444
+ismailia	0	Ismailia	933	30.60427	32.27225	563
+ismailieh	1	Ismailia	933	30.60427	32.27225	563
+ismailija	1	Ismailia	933	30.60427	32.27225	563
+ismailio	1	Izmayil	3591	45.35058	28.83751	484
+ismailiya	1	Ismailia	933	30.60427	32.27225	563
+ismailiyah	1	Ismailia	933	30.60427	32.27225	563
+ismailiye	1	Ismailia	933	30.60427	32.27225	563
+	1	Izmayil	3591	45.35058	28.83751	484
+	1	Köklüce	3453	36.94008	35.42281	304
+ismailli	1	Ismayilli	225	40.78485	48.15141	444
+	1	Yuntdağ	3454	38.93167	27.21361	100
+ismaillisi	1	Ismayilli	225	40.78485	48.15141	444
+ismailly	1	Ismayilli	225	40.78485	48.15141	444
+ismaily	1	Ismayilli	225	40.78485	48.15141	444
+ismajil	1	Izmayil	3591	45.35058	28.83751	484
+ismalia	1	Ismailia	933	30.60427	32.27225	563
+ismaning	0	Ismaning	747	48.23333	11.68333	416
+ismanlli	1	Ismayilli	225	40.78485	48.15141	444
+ismasil	1	Izmayil	3591	45.35058	28.83751	484
+ismatabad	1	‘Eşmatābād	1429	35.848	50.065	348
+ismayil	1	Izmayil	3591	45.35058	28.83751	484
+ismayilia	1	Ismailia	933	30.60427	32.27225	563
+ismayilli	0	Ismayilli	225	40.78485	48.15141	444
+ismayylly	1	Ismayilli	225	40.78485	48.15141	444
+ismetpasa	1	Yeşilyurt	3464	38.29602	38.24526	414
+ismid	1	İzmit	3506	40.76499	29.92928	529
+ismier	2	Saint-Ismier	1020	45.25227	5.83073	382
+ismir	1	İzmir	3454	38.41273	27.13838	647
+ismit	1	İzmit	3506	40.76499	29.92928	529
+ismoili somon	1	Ismoili Somoní	3391	37.76627	68.80126	100
+ismoili somoni	0	Ismoili Somoní	3391	37.76627	68.80126	100
+ismoiliya	1	Ismailia	933	30.60427	32.27225	563
+ismoylly	1	Ismayilli	225	40.78485	48.15141	444
+isn	1	Williston	3650	48.14697	-103.61797	443
+isna	1	Esna	927	25.29336	32.55402	567
+	1	Isny	748	47.6926	10.03857	416
+isnapur	1	Isnapuram	1367	17.54236	78.19947	392
+isnapuram	0	Isnapuram	1367	17.54236	78.19947	392
+isneauville	0	Isneauville	1023	49.49832	1.15431	338
+isneddu	1	Isnello	1458	37.94324	14.00724	313
+isnello	0	Isnello	1458	37.94324	14.00724	313
+isni	1	Isny	748	47.6926	10.03857	416
+isni im algoj	1	Isny	748	47.6926	10.03857	416
+isni im allgoj	1	Isny	748	47.6926	10.03857	416
+isnik	1	İznik	3483	40.42861	29.72111	435
+isnimid	1	İzmit	3506	40.76499	29.92928	529
+isniq	0	Isniq	3798	42.5575	20.30278	374
+isniqi	1	Isniq	3798	42.5575	20.30278	374
+isnos	0	Isnos	649	1.93556	-76.24056	439	1.94° N 76.24° W
+	0	Isnos	649	1.92874	-76.21104	100	1.93° N 76.21° W
+isny	0	Isny	748	47.6926	10.03857	416
+isny im allgaeu	1	Isny	748	47.6926	10.03857	416
+isny im allgau	1	Isny	748	47.6926	10.03857	416
+iso	1	Kinston	3636	35.26266	-77.58164	433
+iso heikkila	0	Iso-Heikkilä	987	60.44971	22.22025	298
+iso heikkilae	0	Iso-Heikkilä	987	60.44971	22.22025	298
+isobol	1	Isòvol	964	42.37763	1.81807	100
+isodrus	1	Yzeure	1020	46.56596	3.35446	413
+isogni	1	Tsogni	1028	-2.80365	10.16058	414
+isogo	0	Isogo	1509	35.4082	139.61906	422
+isogocho	1	Isogo	1509	35.4082	139.61906	422
+isogomachi	1	Isogo	1509	35.4082	139.61906	422
+isojoki	0	Isojoki	986	62.11319	21.95884	325
+isoka	0	Isoka	3851	-10.16062	32.63353	450
+isokjurjo	1	Isokyrö	986	63.01172	22.33332	363
+isokyro	0	Isokyrö	986	63.01172	22.33332	363
+isokyroe	0	Isokyrö	986	63.01172	22.33332	363
+isola	0	Isola	1466	45.49022	9.18996	406
+	0	Isola	1464	46.25573	13.17906	233
+	1	Izola	3118	45.53661	13.66015	405
+	1	Isola di Capo Rizzuto	1456	38.95844	17.09242	404
+	1	Otok	1236	43.68643	16.73329	345
+	1	Isola del Gran Sasso d'Italia	1471	42.50324	13.65721	334
+	2	Casano-Dogana-Isola	1465	44.07565	10.03381	383
+	2	Capraia Isola	1470	43.05064	9.84298	248
+isola darbia	0	Isola D'Arbia	1470	43.25864	11.37866	303
+isola dasti	0	Isola d'Asti	1467	44.83315	8.18024	331
+isola del cantone	0	Isola del Cantone	1465	44.64783	8.95746	298
+isola del giglio	0	Isola del Giglio	1470	42.35791	10.90724	315
+isola del gran sasso	1	Isola del Gran Sasso d'Italia	1471	42.50324	13.65721	334
+isola del gran sasso ditalia	0	Isola del Gran Sasso d'Italia	1471	42.50324	13.65721	334
+isola del liri	0	Isola del Liri	1469	41.68678	13.59679	403
+isola del piano	0	Isola del Piano	1472	43.73776	12.78406	259
+isola della scala	0	Isola della Scala	1462	45.26943	11.00824	392
+isola delle femmine	0	Isola delle Femmine	1458	38.19123	13.24691	385
+isola di capo rizzuto	0	Isola di Capo Rizzuto	1456	38.95844	17.09242	404
+isola di curzola	1	Korčula	1239	42.96038	17.13525	343
+isola di fondra	0	Isola di Fondra	1466	45.97859	9.74735	229
+isola di liri	1	Isola del Liri	1469	41.68678	13.59679	403
+isola di pago	1	Pag	1246	44.445	15.0575	337
+isola di sullivan	1	Sullivans Island	3628	32.76323	-79.83675	326
+isola di unalaska	1	Unalaska	3662	53.87413	-166.53408	365
+isola distria	1	Izola	3118	45.53661	13.66015	405
+isola dovarese	0	Isola Dovarese	1466	45.17292	10.30879	307
+isola rizza	0	Isola Rizza	1462	45.29228	11.199	338
+isola rossa	1	L'Île-Rousse	1017	42.63371	8.93764	344
+isola santantonio	0	Isola Sant'Antonio	1467	45.03019	8.84928	263
+isola vicentina	0	Isola Vicentina	1462	45.6293	11.44608	364
+isolabela	1	Isolabella	1467	44.90645	7.90903	259
+isolabella	0	Isolabella	1467	44.90645	7.90903	259
+isolabona	0	Isolabona	1465	43.88076	7.63993	271
+isolaccia	0	Isolaccia	1466	46.48901	10.29405	306
+isole tremiti	0	Isole Tremiti	1460	42.12085	15.50424	258
+isolye sibirskoye	1	Usol’ye-Sibirskoye	2844	52.75194	103.64528	493
+isoneu	1	Issoneu	565	7.23843	-7.848	306
+isonidhion	1	Leonídio	1123	37.16679	22.85773	348
+isonidion	1	Leonídio	1123	37.16679	22.85773	348
+isontino	2	San Lorenzo Isontino	1464	45.9302	13.52517	319
+isora	2	Guía de Isora	952	28.21154	-16.77947	431
+isorella	0	Isorella	1466	45.30912	10.32281	355
+isotepek	1	Izotepec	2270	17.585	-99.95444	309
+isoverde	0	Isoverde	1465	44.52941	8.86049	304
+isovol	0	Isòvol	964	42.37763	1.81807	100
+isp	1	Islip	3645	40.72982	-73.21039	427
+ispahan	1	Isfahan	1428	32.65246	51.67462	619
+ispakeh	1	Espakeh	1447	26.84004	60.1731	367
+ispan kˌұdykˌtary	1	Spanish Wells	388	25.54717	-76.76405	318
+ispan kˌұnduktary	1	Spanish Wells	388	25.54717	-76.76405	318
+ispan quyulari	1	Spanish Wells	388	25.54717	-76.76405	318
+ispani	0	Ispani	1461	40.0873	15.55827	215
+ispaniyaning quduqlari	1	Spanish Wells	388	25.54717	-76.76405	318
+ispanmezo	1	Spermezeu	2756	47.3	24.15	341
+ispanskie kolodcy	1	Spanish Wells	388	25.54717	-76.76405	318
+ispanyol kuyulari	1	Spanish Wells	388	25.54717	-76.76405	318
+isparta	0	Isparta	3460	37.76444	30.55222	524
+ispartah	1	Isparta	3460	37.76444	30.55222	524
+isparto	1	Esparto	3656	38.69213	-122.01719	349
+ispas	0	Ispas	3609	48.29881	25.26941	375
+ispeminq	1	Ishpeming	3644	46.48855	-87.66764	381
+ispendere	1	Çolaklı	3464	38.33351	38.51946	100
+isper	1	Ysper	143	48.28865	15.06131	306
+isperich	1	Isperih	277	43.71667	26.83333	399
+isperih	0	Isperih	277	43.71667	26.83333	399
+isperikh	1	Isperih	277	43.71667	26.83333	399
+ispica	0	Ispica	1458	36.78622	14.9053	414
+ispir	0	İspir	3497	40.47981	40.99373	411
+ispra	0	Ispra	1466	45.8148	8.61294	365
+ispravnaja	1	Ispravnaya	2813	44.0682	41.6102	366
+ispravnaya	0	Ispravnaya	2813	44.0682	41.6102	366
+ispringen	0	Ispringen	748	48.91667	8.66667	378
+isq	1	Manistique	3644	45.95775	-86.24625	348
+isquah	1	Issaquah	3663	47.5301	-122.03262	456
+isques	0	Isques	1016	50.67391	1.65445	307
+isquowh	1	Issaquah	3663	47.5301	-122.03262	456
+israel	2	Monte Israel	2493	-3.88389	-71.4425	378
+israelandia	0	Israelândia	381	-16.31778	-50.90806	341
+isri	0	Isri	1389	23.98733	86.02925	399
+isrutis	1	Chernyakhovsk	2795	54.63345	21.81557	466
+iss	1	Wiscasset	3643	44.00286	-69.6656	304
+issa	0	Issa	2809	53.87049	44.85781	374
+issad	0	Issad	2826	60.06743	32.34331	305
+issafjordur	1	Ísafjörður	1455	66.07475	-23.13498	344
+issaguen	0	Issaguen	1894	34.91875	-4.56889	343
+issaieve	1	Isayeve	3591	47.47537	30.50152	318
+issakvakh	1	Issaquah	3663	47.5301	-122.03262	456
+issambre	1	Izambré	570	6.26527	-6.02112	346
+issaquah	0	Issaquah	3663	47.5301	-122.03262	456
+isse	0	Issé	1021	47.62328	-1.45141	329
+isseksi	0	Isseksi	1898	32.22981	-6.27661	100
+isselburg	0	Isselburg	751	51.83232	6.46428	405
+isselburq	1	Isselburg	751	51.83232	6.46428	405
+issele uku	0	Issele-Uku	2368	6.31584	6.47599	100
+isselstejn	1	IJsselstein	2416	52.02	5.04306	453
+issenajm	1	Issenheim	1018	47.90357	7.25235	354
+issenheim	0	Issenheim	1018	47.90357	7.25235	354
+issenye	0	Issenye	3569	-2	34.33333	389
+issenzho	1	Yssingeaux	1020	45.14282	4.12372	386
+issfiya	1	‘Isfiyā	1335	32.71836	35.06509	413
+issfiyah	1	‘Isfiyā	1335	32.71836	35.06509	413
+isshiki	1	Ishiki	1547	34.8	137.01667	438
+isshochi	0	Isshōchi	1515	32.24232	130.64497	339
+issi le mulino	1	Issy-les-Moulineaux	1024	48.82104	2.27718	479
+issia	0	Issia	566	6.49224	-6.58558	483
+issiglio	0	Issiglio	1467	45.44626	7.75322	254
+issikro	0	Issikro	575	7.9217	-3.31764	304
+issime	0	Issime	1474	45.68546	7.85411	218
+issingeaux	1	Yssingeaux	1020	45.14282	4.12372	386
+isso	0	Isso	1466	45.47678	9.75866	247
+issogne	0	Issogne	1474	45.65496	7.68571	313
+issoire	0	Issoire	1020	45.54422	3.24901	420
+issok	1	Esik	1718	43.3552	77.45245	452
+issole	2	Flassans-sur-Issole	1026	43.36856	6.22154	343
+	2	Besse-sur-Issole	1026	43.34892	6.17656	329
+	2	Sainte-Anastasie-sur-Issole	1026	43.34266	6.12493	322
+issoneu	0	Issoneu	565	7.23843	-7.848	306
+issosyan aleksandria	1	İskenderun	3466	36.58718	36.17347	540
+issou	0	Issou	1024	48.98994	1.79292	365
+issoudun	0	Issoudun	1019	46.94848	1.99362	416
+issquah	1	Issaquah	3663	47.5301	-122.03262	456
+issu	1	Issou	1024	48.98994	1.79292	365
+issuar	1	Issoire	1020	45.54422	3.24901	420
+issuden	1	Issoudun	1019	46.94848	1.99362	416
+issum	0	Issum	751	51.53333	6.43333	375
+issy	1	Issy-les-Moulineaux	1024	48.82104	2.27718	479
+issy les moulineau	1	Issy-les-Moulineaux	1024	48.82104	2.27718	479
+issy les moulineaux	0	Issy-les-Moulineaux	1024	48.82104	2.27718	479
+issyk	1	Esik	1718	43.3552	77.45245	452
+issyk kul	1	Balykchy	1606	42.46017	76.18709	463
+ist	1	Istanbul	3503	41.01384	28.94966	720
+ist ajslip	1	East Islip	3645	40.73204	-73.18567	416
+ist alton	1	East Alton	3633	38.88033	-90.11122	379
+ist amkherst	1	East Amherst	3645	43.01839	-78.6967	440
+ist angus	1	East Angus	470	45.48338	-71.66577	356
+ist arlington	1	East Arlington	3626	39.33147	-76.66848	304
+ist atlantik bich	1	East Atlantic Beach	3645	40.78982	-73.74708	331
+ist baltimor midvej	1	East Baltimore Midway	3626	39.31485	-76.60323	307
+ist bangor	1	East Bangor	3639	40.87954	-75.18379	320
+ist berlin	1	East Berlin	3639	39.9376	-76.97859	319
+ist bernard	1	East Bernard	3618	29.53107	-96.07107	336
+ist bervik	1	East Berwick	3639	41.06203	-76.22243	330
+ist betel	1	East Bethel	3649	45.31941	-93.20245	407
+ist bezehl	1	East Bethel	3649	45.31941	-93.20245	407
+ist bostan	1	East Boston	3642	42.3751	-71.03922	463
+ist boston	1	East Boston	3642	42.3751	-71.03922	463
+ist brainerd	1	East Brainerd	3629	34.99591	-85.15023	418
+ist bransvik	1	East Brunswick	3637	40.42788	-74.41598	469
+ist bransvik taunship	1	East Brunswick	3637	40.42788	-74.41598	469
+ist bridzhuateh	1	East Bridgewater	3642	42.03343	-70.95921	415
+ist bridzhvater	1	East Bridgewater	3642	42.03343	-70.95921	415
+ist brjuton	1	East Brewton	3617	31.09323	-87.06275	339
+ist bronson	1	East Bronson	3621	29.45928	-82.5904	329
+ist brukfild	1	East Brookfield	3642	42.22787	-72.04674	312
+ist bruklin	1	East Brooklyn	3641	41.79677	-71.89729	322
+ist bruton	1	East Brewton	3617	31.09323	-87.06275	339
+ist chikago	1	East Chicago	3622	41.6392	-87.45476	446
+ist dablin	1	East Dublin	3632	32.54822	-82.87181	338
+ist daglas	1	East Douglas	3642	42.07232	-71.7134	341
+ist dandi	1	East Dundee	3633	42.09891	-88.27147	351
+ist denis	1	East Dennis	3642	41.74261	-70.16196	344
+ist dennis	1	East Dennis	3642	41.74261	-70.16196	344
+ist djubuk	1	East Dubuque	3633	42.49223	-90.64291	322
+ist dubjuk	1	East Dubuque	3633	42.49223	-90.64291	322
+ist dubukve	1	East Dubuque	3633	42.49223	-90.64291	322
+ist duglas	1	East Douglas	3642	42.07232	-71.7134	341
+ist dzhordan	1	East Jordan	3644	45.15806	-85.12423	338
+ist dzhorden	1	East Jordan	3644	45.15806	-85.12423	338
+ist dzordan	1	East Jordan	3644	45.15806	-85.12423	338
+ist ehnd	1	East End	3630	34.55065	-92.34099	385
+ist ehnd villidzh	1	East End Village	67	18.23333	-63	283
+ist elmkharst	1	East Elmhurst	3645	40.76121	-73.86514	406
+ist end	1	East End	3630	34.55065	-92.34099	385
+ist erl	1	East Earl	3639	40.1101	-76.03272	306
+ist falmut	1	East Falmouth	3642	41.57844	-70.55864	378
+ist farmingdejl	1	East Farmingdale	3645	40.72927	-73.41679	381
+ist flat rok	1	East Flat Rock	3636	35.28012	-82.42206	370
+ist flehtbush	1	East Flatbush	3645	40.65371	-73.93042	495
+ist flet rok	1	East Flat Rock	3636	35.28012	-82.42206	370
+ist florens	1	East Florence	3617	34.80953	-87.64947	455
+ist fols	1	East Falls	3639	40.01456	-75.19157	368
+ist franklin	1	East Franklin	3637	40.4933	-74.4711	394
+ist frikhold	1	East Freehold	3637	40.28094	-74.25126	369
+ist frimantl	1	East Fremantle	151	-32.03823	115.7676	386
+ist futgills	1	East Foothills	3656	37.38105	-121.81745	392
+ist futkhils	1	East Foothills	3656	37.38105	-121.81745	392
+ist gaffnei	1	East Gaffney	3628	35.08013	-81.63287	349
+ist gaffni	1	East Gaffney	3628	35.08013	-81.63287	349
+ist gafni	1	East Gaffney	3628	35.08013	-81.63287	349
+ist gal lejk	1	East Gull Lake	3649	46.40802	-94.35584	301
+ist gall lejk	1	East Gull Lake	3649	46.40802	-94.35584	301
+ist gampton nort	1	East Hampton North	3645	40.97276	-72.18911	362
+ist ganover	1	East Hanover	3637	40.8201	-74.36487	409
+ist garden siti	1	East Garden City	3645	40.73083	-73.59806	379
+ist garfild park	1	East Garfield Park	3633	41.88087	-87.70283	402
+ist garvich	1	East Harwich	3642	41.70011	-70.02724	369
+ist gemet	1	East Hemet	3656	33.74002	-116.93891	424
+ist gill meridian	1	East Hill-Meridian	3663	47.41052	-122.17369	448
+ist glenvill	1	East Glenville	3645	42.89452	-73.9279	382
+ist gonolulu	1	East Honolulu	3667	21.28906	-157.71734	470
+ist grand forks	1	East Grand Forks	3649	47.92998	-97.02452	394
+ist grand rapids	1	East Grand Rapids	3644	42.94114	-85.61003	405
+ist griffin	1	East Griffin	3632	33.24373	-84.22881	316
+ist grifin	1	East Griffin	3632	33.24373	-84.22881	316
+ist grinbush	1	East Greenbush	3645	42.59091	-73.70179	365
+ist grinvich	1	East Greenwich	3653	41.66038	-71.45589	414
+ist grinvill	1	East Greenville	3639	40.40649	-75.50185	348
+ist gull lehjk	1	East Gull Lake	3649	46.40802	-94.35584	301
+ist gvilimberi	1	East Gwillimbury	469	44.10087	-79.43785	438
+ist gvillimberi	1	Whitchurch-Stouffville	469	44.00012	-79.3163	470
+	1	East Gwillimbury	469	44.10087	-79.43785	438
+ist independense	1	East Independence	3634	39.09556	-94.35523	474
+ist isaka	1	East Ithaca	3645	42.427	-76.464	335
+ist jork	1	East York	3639	39.97371	-76.68636	394
+ist juniontaun	1	East Uniontown	3639	39.8998	-79.69782	339
+ist kambridzh	1	East Cambridge	3642	42.36676	-71.08005	412
+ist kanton	1	East Canton	3627	40.78728	-81.28261	321
+ist kapolei	1	East Kapolei	3667	21.3586	-158.05126	373
+ist karbon siti	1	East Carbon City	3658	39.54774	-110.41488	311
+ist kaus	1	East Cowes	1038	50.75774	-1.28815	393
+ist khaddam	1	East Haddam	3641	41.45315	-72.4612	396
+ist khajlehnd park	1	East Highland Park	3619	37.58098	-77.40693	417
+ist khampton	1	East Hampton	3619	37.03737	-76.33161	517
+ist khampton nort	1	East Hampton North	3645	40.97276	-72.18911	362
+ist kharich	1	East Harwich	3642	41.70011	-70.02724	369
+ist khartford	1	East Hartford	3641	41.78232	-72.61203	471
+ist khazel krest	1	East Hazel Crest	3633	41.57365	-87.64643	319
+ist khehmpton	1	East Hampton	3641	41.57593	-72.50259	343
+	1	East Hampton	3645	40.96343	-72.1848	305
+ist khehven	1	East Haven	3641	41.27621	-72.86843	447
+ist khejven	1	East Haven	3641	41.27621	-72.86843	447
+ist khelena	1	East Helena	3664	46.58966	-111.91555	332
+ist khemit	1	East Hemet	3656	33.74002	-116.93891	424
+ist khempton	1	East Hampton	3641	41.57593	-72.50259	343
+	1	East Hampton	3645	40.96343	-72.1848	305
+ist khil meridijan	1	East Hill-Meridian	3663	47.41052	-122.17369	448
+ist khill meridian	1	East Hill-Meridian	3663	47.41052	-122.17369	448
+ist khills	1	East Hills	3645	40.79371	-73.62707	386
+ist khonolulu	1	East Honolulu	3667	21.28906	-157.71734	470
+ist kilbraidas	1	East Kilbride	1039	55.76412	-4.17669	488
+ist kilbrajd	1	East Kilbride	1039	55.76412	-4.17669	488
+ist kilbrayd	1	East Kilbride	1039	55.76412	-4.17669	488
+ist kingston	1	East Kingston	3652	42.92564	-71.01672	328
+ist kkhattanuga	1	East Chattanooga	3629	35.06535	-85.24912	519
+ist klivland	1	East Cleveland	3627	41.53311	-81.57901	424
+	1	East Cleveland	3629	35.16091	-84.85772	321
+ist klivlehnd	1	East Cleveland	3627	41.53311	-81.57901	424
+ist klivlend	1	East Cleveland	3627	41.53311	-81.57901	424
+	1	East Cleveland	3629	35.16091	-84.85772	321
+ist konkord	1	East Concord	3652	43.24202	-71.53813	463
+ist kvinsi	1	East Quincy	3656	39.93406	-120.89801	340
+ist la mirada	1	East La Mirada	3656	33.92446	-117.98895	399
+ist lansdovn	1	East Lansdowne	3639	39.94567	-75.26129	343
+ist lansing	1	East Lansing	3644	42.73698	-84.48387	469
+	1	East Tawas	3644	44.27946	-83.49025	344
+ist lansinnk	1	East Lansing	3644	42.73698	-84.48387	469
+ist lejk	1	East Lake	3621	28.11085	-82.69482	449
+ist lejk orient park	1	East Lake-Orient Park	3621	27.98269	-82.37878	436
+ist lejk orijent park	1	East Lake-Orient Park	3621	27.98269	-82.37878	436
+ist leksington	1	East Lexington	3619	37.79291	-79.42532	317
+ist lensinq	1	East Lansing	3644	42.73698	-84.48387	469
+ist liverpul	1	East Liverpool	3627	40.61868	-80.57729	404
+ist londan	1	East London	3848	-33.01529	27.91162	568
+ist london	1	East London	3848	-33.01529	27.91162	568
+ist longmidou	1	East Longmeadow	3642	42.06454	-72.51259	418
+ist los andzeles	1	East Los Angeles	3656	34.0239	-118.17202	510
+ist los andzheles	1	East Los Angeles	3656	34.0239	-118.17202	510
+ist machias	1	East Machias	3643	44.73924	-67.38999	313
+ist makkisport	1	East McKeesport	3639	40.38312	-79.80644	333
+ist manoa	1	East Manoa	3667	21.30544	-157.81145	305
+ist masapikva	1	East Massapequa	3645	40.67343	-73.43651	428
+ist massapekua	1	East Massapequa	3645	40.67343	-73.43651	428
+ist massapekva	1	East Massapequa	3645	40.67343	-73.43651	428
+ist maunt ehjri	1	East Mount Airy	3639	40.0645	-75.1875	397
+ist medou	1	East Meadow	3645	40.71399	-73.55902	458
+ist merrimak	1	East Merrimack	3652	42.86814	-71.4834	362
+ist millinoket	1	East Millinocket	3643	45.62755	-68.57448	320
+ist millkrik	1	East Millcreek	3658	40.69995	-111.81049	432
+ist milton	1	East Milton	3621	30.61519	-87.02163	404
+ist missula	1	East Missoula	3664	46.87076	-113.94455	334
+ist mizula	1	East Missoula	3664	46.87076	-113.94455	334
+ist molin	1	East Moline	3633	41.50087	-90.4443	433
+ist moriches	1	East Moriches	3645	40.8051	-72.76093	372
+ist naples	1	East Naples	3621	26.13842	-81.76648	436
+ist nehvark	1	East Newark	3637	40.74843	-74.16181	338
+ist nju jork	1	East New York	3645	40.66677	-73.88236	494
+ist njuman	1	East Newnan	3632	33.35067	-84.7766	312
+ist njunan	1	East Newnan	3632	33.35067	-84.7766	312
+ist njunen	1	East Newnan	3632	33.35067	-84.7766	312
+ist norriton	1	East Norriton	3639	40.15043	-75.33637	413
+ist nortport	1	East Northport	3645	40.87676	-73.32456	431
+ist norvalk	1	East Norwalk	3641	41.10565	-73.39845	493
+ist norvich	1	East Norwich	3645	40.84677	-73.53512	343
+ist oak lehjn	1	East Oak Lane	3639	40.05011	-75.13295	370
+ist olton	1	East Alton	3633	38.88033	-90.11122	379
+ist oouk lein	1	East Oak Lane	3639	40.05011	-75.13295	370
+ist oranzh	1	East Orange	3637	40.76732	-74.20487	481
+ist orora	1	East Aurora	3645	42.76784	-78.61336	380
+ist ouk lejn	1	East Oak Lane	3639	40.05011	-75.13295	370
+ist ouk leyn	1	East Oak Lane	3639	40.05011	-75.13295	370
+ist oukdejl	1	East Oakdale	3656	37.78798	-120.80382	344
+ist palatka	1	East Palatka	3621	29.6583	-81.59841	322
+ist palestajn	1	East Palestine	3627	40.83395	-80.54035	366
+ist palestin	1	East Palestine	3627	40.83395	-80.54035	366
+ist palo alto	1	East Palo Alto	3656	37.46883	-122.14108	447
+ist pasadena	1	East Pasadena	3656	34.13814	-118.07384	379
+ist pasadina	1	East Pasadena	3656	34.13814	-118.07384	379
+ist pensakola khajts	1	East Pensacola Heights	3621	30.42881	-87.17997	473
+ist peoria	1	East Peoria	3633	40.66615	-89.5801	436
+ist peperel	1	East Pepperell	3642	42.66537	-71.57312	332
+ist pepperell	1	East Pepperell	3642	42.66537	-71.57312	332
+ist perrin	1	East Perrine	3621	25.60872	-80.33894	386
+ist petersburg	1	East Petersburg	3639	40.1001	-76.35413	366
+ist piorija	1	East Peoria	3633	40.66615	-89.5801	436
+ist pitcbargkh	1	East Pittsburgh	3639	40.39562	-79.83866	326
+ist point	1	East Point	3632	33.67955	-84.43937	455
+ist pojnt	1	East Point	3632	33.67955	-84.43937	455
+ist port orchard	1	East Port Orchard	3663	47.52343	-122.6243	377
+ist portervil	1	East Porterville	3656	36.05745	-118.97566	383
+ist portervill	1	East Porterville	3656	36.05745	-118.97566	383
+ist prehjraj	1	East Prairie	3634	36.77978	-89.38563	350
+ist preri	1	East Prairie	3634	36.77978	-89.38563	350
+ist providens	1	East Providence	3653	41.81371	-71.37005	468
+ist provintens	1	East Providence	3653	41.81371	-71.37005	468
+ist raderford	1	East Rutherford	3637	40.83399	-74.09709	396
+ist raderfornt	1	East Rutherford	3637	40.83399	-74.09709	396
+ist rancho dominges	1	East Rancho Dominguez	3656	33.89807	-118.19535	418
+ist rancho domingez	1	East Rancho Dominguez	3656	33.89807	-118.19535	418
+ist raterford	1	East Rutherford	3637	40.83399	-74.09709	396
+ist renton gajlends	1	East Renton Highlands	3663	47.48482	-122.11234	405
+ist renton khajlands	1	East Renton Highlands	3663	47.48482	-122.11234	405
+ist rezerford	1	East Rutherford	3637	40.83399	-74.09709	396
+ist richmond gajts	1	East Richmond Heights	3656	37.94492	-122.31358	352
+ist richmond khajts	1	East Richmond Heights	3656	37.94492	-122.31358	352
+ist ridzh	1	East Ridge	3629	35.01424	-85.2519	432
+ist rivadehjl	1	East Riverdale	3626	38.958	-76.911	419
+ist riverdejl	1	East Riverdale	3626	38.958	-76.911	419
+ist riversajd	1	East Riverdale	3626	38.958	-76.911	419
+ist rochester	1	East Rochester	3645	43.10867	-77.4875	382
+ist rokingam	1	East Rockingham	3636	34.908	-79.758	357
+ist rokingem	1	East Rockingham	3636	34.908	-79.758	357
+ist rokuehj	1	East Rockaway	3645	40.64205	-73.66957	400
+ist ruzehrford	1	East Rutherford	3637	40.83399	-74.09709	396
+ist saguarita	1	East Sahuarita	3655	31.94286	-110.92842	321
+ist sakhuarita	1	East Sahuarita	3655	31.94286	-110.92842	321
+ist samter	1	East Sumter	3628	33.92544	-80.29619	313
+ist san gabriel	1	East San Gabriel	3656	34.113	-118.085	387
+ist sandvich	1	East Sandwich	3642	41.74177	-70.45169	360
+ist sent luis	1	East Saint Louis	3633	38.6245	-90.15094	443
+ist setauket	1	East Setauket	3645	40.939	-73.103	423
+ist shoram	1	East Shoreham	3645	40.94482	-72.87955	382
+ist shorem	1	East Shoreham	3645	40.94482	-72.87955	382
+ist sirakjus	1	East Syracuse	3645	43.06534	-76.07853	348
+ist somervill	1	East Somerville	3642	42.38673	-71.0839	391
+ist sonora	1	East Sonora	3656	37.9777	-120.3613	336
+ist spenser	1	East Spencer	3636	35.68181	-80.43228	319
+ist straudsberg	1	East Stroudsburg	3639	40.99954	-75.18129	401
+ist tavas	1	East Tawas	3644	44.27946	-83.49025	344
+ist tremont	1	East Tremont	3645	40.84538	-73.89097	406
+ist troi	1	East Troy	3647	42.78529	-88.4051	363
+ist uehnatchi	1	East Wenatchee	3663	47.41568	-120.29313	414
+ist uehnatchi bench	1	East Wenatchee Bench	3663	47.42568	-120.28118	395
+ist uinachi	1	East Wenatchee	3663	47.41568	-120.29313	414
+ist vashington	1	East Washington	3639	40.17368	-80.23756	330
+ist vehlli	1	East Valley	3660	38.9434	-119.69923	317
+ist venachi	1	East Wenatchee	3663	47.41568	-120.29313	414
+ist venatchi	1	East Wenatchee	3663	47.41568	-120.29313	414
+ist villidzh	1	East Village	3645	40.72927	-73.98736	450
+ist villiston	1	East Williston	3645	40.75843	-73.63485	341
+ist vindsor	1	East Windsor	3641	41.91232	-72.54509	361
+istad	1	Ystad	2932	55.42966	13.82041	427
+istadas	1	Ystad	2932	55.42966	13.82041	427
+istaguacan	1	Ixtahuacán	1144	15.41688	-91.76927	357
+istakapa	1	Iztacapa	2268	21.37	-98.94167	311
+istalef	1	Istālif	38	34.83268	69.07756	462
+istalif	0	Istālif	38	34.83268	69.07756	462
+istamboul	1	Istanbul	3503	41.01384	28.94966	720
+istambul	1	Istanbul	3503	41.01384	28.94966	720
+istampoul	1	Istanbul	3503	41.01384	28.94966	720
+istan	0	Istán	947	36.58273	-4.94956	317
+istanbu	1	Istanbul	3503	41.01384	28.94966	720
+istanbul	0	Istanbul	3503	41.01384	28.94966	720
+istanos	1	Korkuteli	3450	37.06498	30.19565	431
+istanpul	1	Istanbul	3503	41.01384	28.94966	720
+istapa	1	Iztapa	1151	13.93333	-90.7075	361
+istapalapa	1	Iztapalapa	2280	19.35529	-99.06224	626
+istapaluka	1	Ixtapaluca	2269	19.31334	-98.88421	551
+istaravchan	1	Istaravshan	3392	39.9142	69.00328	544
+istaravsan	1	Istaravshan	3392	39.9142	69.00328	544
+istaravsanas	1	Istaravshan	3392	39.9142	69.00328	544
+istaravshan	0	Istaravshan	3392	39.9142	69.00328	544
+istaravsjan	1	Istaravshan	3392	39.9142	69.00328	544
+istaravson	1	Istaravshan	3392	39.9142	69.00328	544
+istarawschan	1	Istaravshan	3392	39.9142	69.00328	544
+istarawshan	1	Istaravshan	3392	39.9142	69.00328	544
+istarawszan	1	Istaravshan	3392	39.9142	69.00328	544
+istaro	0	Istaro	2294	19.32806	-101.75361	320
+istarovsan	1	Istaravshan	3392	39.9142	69.00328	544
+istasyon	0	İstasyon	3527	40.60883	43.10381	369	Kars
+	0	İstasyon	3527	40.3397	42.5758	273	Sarıkamış İlçesi
+istasyonalti	1	Ataşehir	3454	38.48855	27.06132	416
+istborn	1	Eastbourne	1038	50.76871	0.28453	501
+istbornas	1	Eastbourne	1038	50.76871	0.28453	501
+istchester	1	Eastchester	3645	40.95833	-73.80861	399	Westchester County
+	1	Eastchester	3645	40.88601	-73.82804	340	Bronx County
+istead rise	0	Istead Rise	1038	51.40556	0.35076	354
+istebna	0	Istebna	2579	49.56319	18.90567	369
+istebno	1	Istebna	2579	49.56319	18.90567	369
+istehbanat	1	Estahbān	1441	29.1266	54.0421	456
+istel	1	Estelle	3625	29.84576	-90.10674	421
+istempna	1	Istebna	2579	49.56319	18.90567	369
+istepek	1	Ixtepec	2275	16.56052	-95.10375	440
+isterek	1	Čestereg	2776	45.56361	20.53194	320
+istero	1	Estero	3621	26.43814	-81.80675	449
+istervud	1	Easterwood	3626	39.30744	-76.65029	277
+istgah e garmsar	1	Īstgāh-e Rāh Āhan-e Garmsār	1426	35.23455	52.30942	469
+istgah e rah ahan e garmsar	0	Īstgāh-e Rāh Āhan-e Garmsār	1426	35.23455	52.30942	469
+istgah e rah ahan garmsar	1	Īstgāh-e Rāh Āhan-e Garmsār	1426	35.23455	52.30942	469
+istgat	1	Eastgate	3663	47.57266	-122.14578	370
+istgejt	1	Eastgate	3663	47.57266	-122.14578	370
+istgem	1	Eastham	3642	41.83011	-69.97391	374
+istgempton	1	Easthampton	3642	42.26676	-72.66898	422
+isthempton	1	Easthampton	3642	42.26676	-72.66898	422
+isthmia	0	Isthmía	1123	37.91356	23.0046	343
+isthmos	1	Isthmía	1123	37.91356	23.0046	343
+isti su	1	Jermuk	82	39.83948	45.67112	361
+istia	1	Istia D'Ombrone-Le Stiacciole	1470	42.78243	11.1882	317
+istia dombrone le stiacciole	0	Istia D'Ombrone-Le Stiacciole	1470	42.78243	11.1882	317
+istiaia	0	Istiaía	1127	38.9552	23.1521	364
+istibulag	1	Ijevan	91	40.88037	45.14776	429
+istibulagh	1	Ijevan	91	40.88037	45.14776	429
+istibulakh	1	Ijevan	91	40.88037	45.14776	429
+istiea	1	Istiaía	1127	38.9552	23.1521	364
+istifan	1	Ayancık	3524	41.94472	34.58611	407
+istiklal	0	İstiklal	3527	40.32759	42.62364	302
+	0	İstiklal	3451	39.79746	42.69041	290
+istiklolijati tocikiston	2	20-solagii Istiḳlolijati Toçikiston	3391	37.54749	68.46055	390
+istikˌlol	1	Istiqlol	3392	40.57017	69.64175	425
+istilif	1	Istālif	38	34.83268	69.07756	462
+istilil	1	Akarsu	3465	37.22616	41.05138	374
+istintino	1	Stintino	1457	40.95201	8.21978	307
+istinye	0	İstinye	3503	41.11008	29.05094	390
+istip	1	Shtip	2045	41.74583	22.19583	468
+istiqlol	0	Istiqlol	3392	40.57017	69.64175	425
+istisu	1	Jermuk	82	39.83948	45.67112	361
+istithmar al aqari	2	Masākin Shirkat Abū al Wafā lil Muqāwalāt wa al Istithmār al ‘Aqārī	930	30.03253	31.29625	311
+istiya	2	Dayr Istiyā	2669	32.13096	35.13963	357
+istkham	1	Eastham	3642	41.83011	-69.97391	374
+istkhampton	1	Easthampton	3642	42.26676	-72.66898	422
+istkhehm	1	Eastham	3642	41.83011	-69.97391	374
+istkhempton	1	Easthampton	3642	42.26676	-72.66898	422
+istlan del rio	1	Ixtlán del Río	2295	21.03514	-104.3688	437
+istland	1	Eastland	3618	32.40152	-98.81756	358
+istlehjk	1	Eastlake	3627	41.65394	-81.45039	426
+istlejk	1	Eastlake	3627	41.65394	-81.45039	426
+istli	1	Eastleigh	1038	50.96667	-1.35	473
+istlon gardens	1	Eastlawn Gardens	3639	40.75065	-75.29573	352
+istman	1	Eastman	3632	32.19767	-83.17765	372
+istmia	1	Istmina	647	5.15964	-76.68611	414
+istmina	0	Istmina	647	5.15964	-76.68611	414
+istmino	1	Istmina	647	5.15964	-76.68611	414
+istmont	1	Eastmont	3663	47.8974	-122.18154	430
+istochen erusalim	1	East Jerusalem	2669	31.78336	35.23388	533
+istochni london	1	East London	3848	-33.01529	27.91162	568
+istocni jerusalem	1	East Jerusalem	2669	31.78336	35.23388	533
+istocni jeruzalem	1	East Jerusalem	2669	31.78336	35.23388	533
+istog	1	Istok	3800	42.78083	20.4875	460
+istogu	1	Istok	3800	42.78083	20.4875	460
+istok	0	Istok	3800	42.78083	20.4875	460
+	0	Istok	2825	56.79086	60.77889	375
+	0	Istok	2849	52.09528	106.2475	349
+	2	Bystryy Istok	2839	52.37329	84.38596	365
+iston	1	Easton	3639	40.68843	-75.22073	443
+	1	Easton	3642	42.02454	-71.12866	437
+	1	Easton	3626	38.77428	-76.07633	422
+	1	Easton	3641	41.25287	-73.29734	388
+	1	Easton	3656	36.65023	-119.7907	332
+	1	Easton	3643	46.64115	-67.90947	312
+	1	Easton	3647	43.83803	-89.80679	304
+istonio	1	Vasto	1471	42.1115	14.70649	462
+istover	1	Eastover	3636	35.1	-78.8	357
+istpojnt	1	Eastpointe	3644	42.46837	-82.95547	451
+	1	Eastpoint	3621	29.7366	-84.87852	337
+istport	1	Eastport	3645	40.82593	-72.73177	327
+	1	Eastport	3643	44.90449	-66.98438	311
+istprovidensa	1	East Providence	3653	41.81371	-71.37005	468
+istr	1	Istres	1026	43.51345	4.98747	465
+istra	0	Istra	2788	55.91979	36.86876	452
+	1	Istres	1026	43.51345	4.98747	465
+istrana	0	Istrana	1462	45.67691	12.10119	357
+istras	1	Istres	1026	43.51345	4.98747	465
+istre	1	Istres	1026	43.51345	4.98747	465
+istres	0	Istres	1026	43.51345	4.98747	465
+istria	0	Istria	2760	44.56667	28.71667	342
+istrovolos	1	Stróvolos	726	35.14867	33.33384	483
+istrovulo	1	Stróvolos	726	35.14867	33.33384	483
+istrus	1	Istria	2760	44.56667	28.71667	342
+istun	1	Easton	3641	41.25287	-73.29734	388
+istvanfalva	1	Darova	2767	45.642	21.77333	315
+istvanfold	1	Krajišnik	2776	45.45283	20.72976	340
+istvanfolde	1	Krajišnik	2776	45.45283	20.72976	340
+istvanmezo	0	Istvánmező	1277	47.5047	19.09554	377
+istvanvoelgy	1	Hajdučica	2776	45.2501	20.96016	318
+istvanvolgy	1	Hajdučica	2776	45.2501	20.96016	318
+istveil	1	Eastvale	3656	33.96358	-117.56418	477
+istvejl	1	Eastvale	3656	33.96358	-117.56418	477
+istvela	1	Eastvale	3656	33.96358	-117.56418	477
+istvik	1	Eastwick	3639	39.89039	-75.2424	343
+istvil	1	Eastville	3619	37.35264	-75.94576	225
+istvud	1	Eastwood	3644	42.3031	-85.55028	380
+	1	Eastwood	3625	32.55626	-93.56712	361
+isu	0	Isu	2388	6.15002	7.80131	100
+	1	Sulaymaniyah	1406	35.56496	45.4329	594
+	1	Izu	1538	34.97159	138.94643	449
+isua	0	Isua	2386	7.45361	5.91047	100
+isua akoko	1	Isua	2386	7.45361	5.91047	100
+isudjon	1	Issoudun	1019	46.94848	1.99362	416
+isuela	2	Mesones de Isuela	956	41.55119	-1.53858	254
+isuerre	0	Isuerre	956	42.48729	-1.054	179
+isugod	0	Isugod	2553	9.34077	118.1196	357
+isukar de matamoros	1	Izúcar de Matamoros	2272	18.60157	-98.46152	463
+isula	1	Isola delle Femmine	1458	38.19123	13.24691	385
+isula di u gigliu	1	Isola del Giglio	1470	42.35791	10.90724	315
+isula du gigghiu	1	Isola del Giglio	1470	42.35791	10.90724	315
+isula e capri	1	Capri	1461	40.55073	14.24263	383
+isulan	0	Isulan	2554	6.62944	124.605	501
+isum	1	Issum	751	51.53333	6.43333	375
+isumi	0	Isumi	1544	35.23005	140.40492	455
+isumi chhi	1	Isumi	1544	35.23005	140.40492	455
+isumo	1	Izumo	1533	35.36667	132.76667	524
+isungwi	1	Misungwi	3566	-2.85	33.08333	455
+isuochi	1	Nkwoagu Isuochi	2375	5.99125	7.39445	100
+isuto gurinsuteddo	1	East Grinstead	1038	51.12382	-0.0061	442
+isverna	0	Isverna	2763	44.97972	22.62917	340
+isvoare	1	Izvoare	2755	46.91013	26.47014	306	Comuna Dumbrava Roşie
+isvoarele	1	Izvoarele	2747	45.03333	25.26667	384
+	1	Izvoarele	2733	44.26667	24.51667	358
+	1	Izvoarele	2737	44.16968	26.31374	318	Comuna Isvoarele
+	1	Izvoarele	2763	44.30958	22.66348	309
+isvoarele sucevii	1	Izvoarele Sucevei	2734	47.75	25.18333	336
+isvor	1	Izvoarele Sucevei	2734	47.75	25.18333	336
+isvoru de sus	1	Izvoru	2761	44.49414	25.0647	347
+isvorul	1	Izvoarele Sucevei	2734	47.75	25.18333	336
+isvorul de sus	1	Izvoru	2761	44.49414	25.0647	347
+	1	Izvoru de Sus	2761	44.81667	24.65	342
+isvorul dulce	1	Izvoru Dulce	2738	45.34178	26.7773	304
+isw	1	Wisconsin Rapids	3647	44.38358	-89.81735	425
+iswaryne	1	Izvaryne	3597	48.28754	39.89573	320
+iswepe	0	Iswepe	3846	-26.8406	30.53511	353
+isxoyn avla	1	Ishkhoy-Yurt	2794	43.21278	46.38936	349
+isxoyn evla	1	Ishkhoy-Yurt	2794	43.21278	46.38936	349
+isxoyn yurt	1	Ishkhoy-Yurt	2794	43.21278	46.38936	349
+isyan	1	Liwu	627	38.48774	115.57474	100
+isyangulovo	0	Isyangulovo	2800	52.18925	56.58676	387
+isyinomaki	1	Ishinomaki	1553	38.41667	141.3	515
+iszfahan	1	Isfahan	1428	32.65246	51.67462	619
+iszka	1	Izky	3599	48.64992	23.36482	310
+iszkoroszteny	1	Korosten	3605	50.9512	28.63859	479
+iszlamabad	1	Islamabad	2570	33.72148	73.04329	608
+iszmailija	1	Ismailia	933	30.60427	32.27225	563
+isztambul	1	Istanbul	3503	41.01384	28.94966	720
+iszym	1	Ishim	2843	56.11254	69.48722	483
+iszymbaj	1	Ishimbay	2800	53.44769	56.03873	485
+it	1	Narman	3497	40.34449	41.86088	400
+it hearrenfean	1	Heerenveen	2410	52.95929	5.91854	463
+it ong	0	Ít Ong	3744	21.5175	104.02701	421
+it oranjewald	1	Oranjewoud	2410	52.94579	5.95038	320
+ita	0	Itá	2707	-25.50054	-57.36717	427
+	0	Itá	374	-27.27782	-52.32737	385
+	1	Itacoatiara	368	-3.14306	-58.44417	506
+	2	Oko Ita	2370	5.192	7.89531	100
+ita bena	1	Itta Bena	3635	33.49512	-90.31981	329
+ita hakkila	0	Itä-Hakkila	989	60.29243	25.11397	344
+ita helsinki	1	East Helsinki	989	60.21043	25.08289	493
+ita ibate	0	Itá Ibaté	115	-27.42589	-57.33826	362
+ita ogbolu	0	Ita-Ogbolu	2386	7.36838	5.24684	100
+ita pakila	0	Itä-Pakila	989	60.24825	24.95811	323
+ita pasila	0	Itä-Pasila	989	60.19884	24.94008	356
+itaara	0	Itaara	380	-29.60972	-53.76472	375
+itabaiana	0	Itabaiana	371	-10.685	-37.42528	501
+	0	Itabaiana	359	-7.32861	-35.3325	439
+itabaianinha	0	Itabaianinha	371	-11.27389	-37.79	461
+itabapoana	2	São Francisco de Itabapoana	377	-21.30194	-40.96139	468	21.30° S 40.96° W
+	2	Bom Jesus do Itabapoana	377	-21.13389	-41.67972	457
+	2	São Francisco de Itabapoana	377	-21.47745	-41.10784	100	21.48° S 41.11° W
+itabashi	0	Itabashi	1528	35.74893	139.71497	547
+itabashi ku	1	Itabashi	1528	35.74893	139.71497	547
+itabashicho	1	Itabashi	1528	35.74893	139.71497	547
+itabashimachi	1	Itabashi	1528	35.74893	139.71497	547
+itabayanna	1	Itabaiana	359	-7.32861	-35.3325	439
+itabayanninha	1	Itabaianinha	371	-11.27389	-37.79	461
+itabayat	1	Itbayat	2555	20.78733	121.84177	350
+itabela	0	Itabela	369	-16.575	-39.55333	445
+itabera	0	Itaberá	373	-23.86194	-49.13722	426
+itaberaba	0	Itaberaba	369	-12.5275	-40.30694	481
+	2	Nova Itaberaba	374	-26.93972	-52.81222	366
+itaberahy	1	Itaberaí	381	-16.02028	-49.81028	464
+itaberai	0	Itaberaí	381	-16.02028	-49.81028	464
+itabi	0	Itabi	371	-10.12639	-37.10306	368
+itabira	0	Itabira	378	-19.61917	-43.22694	507
+	2	Santa Maria de Itabira	378	-19.44944	-43.1125	402
+itabira de mato dentro	1	Itabira	378	-19.61917	-43.22694	507
+itabira de matto dentro	1	Itabira	378	-19.61917	-43.22694	507
+itabirinha	0	Itabirinha	378	-18.56639	-41.23306	402
+itabirito	0	Itabirito	378	-20.25333	-43.80139	473
+itaborahy	1	Itaboraí	377	-22.74444	-42.85944	538
+	1	Itaberaí	381	-16.02028	-49.81028	464
+itaborai	0	Itaboraí	377	-22.74444	-42.85944	538
+itabuna	0	Itabuna	369	-14.78556	-39.28028	529
+itacaja	0	Itacajá	361	-8.39167	-47.76778	384
+itacamba	1	Jericó	359	-6.55361	-37.80861	388
+itacambira	0	Itacambira	378	-17.06472	-43.30889	363
+itacarambi	0	Itacarambi	378	-15.10222	-44.09194	424
+itacaramby	1	Itacarambi	378	-15.10222	-44.09194	424
+itacare	0	Itacaré	369	-14.2789	-38.99584	446
+	1	Coaraci	369	-14.64083	-39.55111	422
+itace	1	Pilar de Goiás	381	-14.76389	-49.57833	337
+itacoara	1	Itaocara	377	-21.66917	-42.07611	437
+itacoatiara	0	Itacoatiara	368	-3.14306	-58.44417	506
+	1	Paranatama	360	-8.92083	-36.65806	411
+itacolomi	1	Bom Jesus	380	-28.66778	-50.41667	405
+	2	Novo Itacolomi	376	-23.76389	-51.50694	350
+itacorubi	0	Itacorubi	374	-27.58315	-48.49503	408
+itacurabi	1	Itacurubí del Rosario	2712	-24.53541	-56.82352	359
+itacuru	1	Itambé do Mato Dentro	378	-19.41444	-43.32111	333
+itacuruba	0	Itacuruba	360	-8.72722	-38.68333	365
+itacurubi	0	Itacurubi	380	-28.79528	-55.23528	348
+	1	Itacurubí de la Cordillera	2717	-25.46158	-56.85333	355
+itacurubi de la cordillera	0	Itacurubí de la Cordillera	2717	-25.46158	-56.85333	355
+itacurubi del rosario	0	Itacurubí del Rosario	2712	-24.53541	-56.82352	359
+itae hakkila	0	Itä-Hakkila	989	60.29243	25.11397	344
+itae helsinki	1	East Helsinki	989	60.21043	25.08289	493
+itae pakila	0	Itä-Pakila	989	60.24825	24.95811	323
+itae pasila	0	Itä-Pasila	989	60.19884	24.94008	356
+itaeharju	0	Itäharju	987	60.45208	22.30943	317
+itaekeskus	0	Itäkeskus	989	60.21015	25.08144	338
+itaenga	2	Lagoa do Itaenga	360	-7.93611	-35.29028	430
+itaeranta	0	Itäranta	987	60.43652	22.24251	327
+itaete	0	Itaeté	369	-12.98639	-40.9725	421
+itagi	0	Itagi	369	-14.16278	-40.00611	409
+	1	Itagimirim	369	-16.08756	-39.61629	380
+itagiba	0	Itagibá	369	-14.28361	-39.84278	416
+itagimirim	0	Itagimirim	369	-16.08756	-39.61629	380
+itagoui	1	Itagüí	644	6.18461	-75.59913	545
+itaguacu	0	Itaguaçu	379	-19.80194	-40.85556	413
+itaguacu da bahia	0	Itaguaçu da Bahia	369	-11.01299	-42.39859	409
+itaguai	0	Itaguaí	377	-22.85222	-43.77528	509
+itaguaje	0	Itaguajé	376	-22.61806	-51.96611	365
+itaguara	0	Itaguara	378	-20.39222	-44.4875	414
+itaguari	0	Itaguari	381	-15.91861	-49.60444	370
+itaguaru	0	Itaguaru	381	-15.75833	-49.63417	369
+itaguassu	1	Itaguaçu	379	-19.80194	-40.85556	413
+itaguatins	0	Itaguatins	361	-5.76889	-47.48333	372
+itaguei	0	Itagüí	644	6.18461	-75.59913	545
+itagui	0	Itagüí	644	6.18461	-75.59913	545
+itahari	0	Īṭahari̇̄	2440	26.66371	87.27403	468
+	0	Itahāri	1376	26.07195	86.67391	357
+itaharju	0	Itäharju	987	60.45208	22.30943	317
+itahu	1	Itaú	364	-5.83972	-37.99278	373
+itahy	1	Itaí	373	-23.41778	-49.09056	440
+itahype	1	Itaipé	378	-17.40194	-41.66861	402
+itai	0	Itaí	373	-23.41778	-49.09056	440
+itai el barud	1	Ītāy al Bārūd	922	30.88697	30.66724	489
+itaiba	0	Itaíba	360	-8.9475	-37.42278	453
+itaicaba	0	Itaiçaba	365	-4.67444	-37.8225	388
+itaim	2	Aroeiras do Itaim	367	-7.27951	-41.56358	343
+itaim bibi	0	Itaim Bibi	373	-23.58581	-46.68241	471
+itaim paulista	0	Itaim Paulista	373	-23.50308	-46.38566	501
+itainopolis	0	Itainópolis	367	-7.44694	-41.47833	406
+itaiopolis	0	Itaiópolis	374	-26.33639	-49.90639	434
+itaipava	1	Itaipava do Grajaú	362	-5.14325	-45.78914	100
+itaipava do grajau	0	Itaipava do Grajaú	362	-5.14325	-45.78914	100
+itaipe	0	Itaipé	378	-17.40194	-41.66861	402
+itaipu	2	Santa Terezinha de Itaipu	376	-25.43998	-54.40161	439
+itaipulandia	0	Itaipulândia	376	-25.13722	-54.30222	406
+itaitinga	0	Itaitinga	365	-3.96944	-38.52806	458
+itaituba	0	Itaituba	363	-4.27611	-55.98361	513
+itaja	0	Itajá	364	-5.64417	-36.87139	386
+	0	Itajá	381	-19.0675	-51.54444	364
+itajahi	1	Itajaí	374	-26.90778	-48.66194	547
+itajahy	1	Itajaí	374	-26.90778	-48.66194	547
+itajahy do sul	1	Rio do Sul	374	-27.21417	-49.64306	486
+itajai	0	Itajaí	374	-26.90778	-48.66194	547
+itaji	1	Itagi	369	-14.16278	-40.00611	409
+itajobi	0	Itajobi	373	-21.31806	-49.05444	423
+itajoby	1	Itajobi	373	-21.31806	-49.05444	423
+itajtuba	1	Itaituba	363	-4.27611	-55.98361	513
+itaju	0	Itaju	373	-21.98111	-48.80472	356
+itaju do colonia	0	Itaju do Colônia	369	-15.1425	-39.72444	378
+itajuba	0	Itajubá	378	-22.42556	-45.45278	497
+	1	Iporá	381	-16.44194	-51.11778	455
+itajuby	1	Itajobi	373	-21.31806	-49.05444	423
+itajui	1	Formosa do Rio Preto	369	-11.04833	-45.19306	441
+itajuipe	0	Itajuípe	369	-14.67806	-39.375	431
+itak	1	Ithaca	3645	42.44063	-76.49661	449
+	1	Ithaca	3644	43.2917	-84.6075	345
+itaka	1	Itaqui	380	-29.12528	-56.55306	455
+	1	Ithaca	3645	42.44063	-76.49661	449
+	1	Ithaca	3644	43.2917	-84.6075	345
+itakakeketuba	1	Itaquaquecetuba	373	-23.48611	-46.34833	557
+itakera	1	Itaquera	373	-23.53194	-46.44417	502
+itakeskus	0	Itäkeskus	989	60.21015	25.08144	338
+itako	0	Itako	1521	35.93333	140.55	444
+	1	Ithaca	3645	42.44063	-76.49661	449
+itako chhi	1	Itako	1521	35.93333	140.55	444
+itakoatiara	1	Itacoatiara	368	-3.14306	-58.44417	506
+itakura	0	Itakura	1526	36.22295	139.61027	415
+itakyry	0	Itakyry	2718	-24.98401	-55.1493	348
+itala	0	Itala	1458	38.05144	15.43706	269
+	1	Cadale	3220	2.7603	46.3222	373
+italbate	1	Itá Ibaté	115	-27.42589	-57.33826	362
+itali	1	Italy	3618	32.18404	-96.88472	328
+italia	2	Nueva Italia	2707	-25.6108	-57.46563	345
+	2	Alta Italia	127	-35.33442	-64.11714	317
+	2	Bella Italia	119	-31.28182	-61.41092	305
+italia davenport	2	Corso Italia-Davenport	469	43.67766	-79.44747	385
+italia de ruiz	2	Nueva Italia de Ruiz	2294	19.02473	-102.09314	451
+italia toano	1	Toano	1463	44.37601	10.56311	285
+italiae campilionum	1	Campione	1466	45.96818	8.97181	333
+italo	0	Italó	128	-34.79204	-63.78134	306
+italva	0	Italva	377	-21.42083	-41.69083	416
+italy	0	Italy	3618	32.18404	-96.88472	328
+	1	Louisa	3624	38.11425	-82.60321	339
+	2	Palmerston-Little Italy	469	43.65916	-79.41841	384
+itam	2	Ayer Itam	2305	5.40158	100.27815	423
+	2	Bandar Baru Ayer Itam	2305	5.38907	100.28177	401
+	2	Batu Itam	2305	5.39513	100.21659	355
+itamar	0	Itamar	2669	32.17474	35.30941	310
+itamaraca	2	Ilha de Itamaracá	360	-7.74778	-34.82556	439
+itamaraju	0	Itamaraju	369	-17.03917	-39.53111	481
+itamarandiba	0	Itamarandiba	378	-17.85722	-42.85889	452
+itamarandyba	1	Itamarandiba	378	-17.85722	-42.85889	452
+itamarati	0	Itamarati	368	-6.425	-68.25333	389
+	1	Itapebi	369	-15.96909	-39.5334	396
+	1	Itamarati de Minas	378	-21.41659	-42.81649	357
+itamarati de minas	0	Itamarati de Minas	378	-21.41659	-42.81649	357
+itamaraty	1	Pedro II	367	-4.42472	-41.45861	458
+	1	Itamarati de Minas	378	-21.41659	-42.81649	357
+itamari	0	Itamari	369	-13.77806	-39.68361	385
+itamati	0	Itāmāti	1387	20.13777	85.15243	401
+itambacuri	0	Itambacuri	378	-18.03111	-41.685	432
+itambacury	1	Itambacuri	378	-18.03111	-41.685	432
+itambakuri	1	Itambacuri	378	-18.03111	-41.685	432
+itambaraca	0	Itambaracá	376	-23.01778	-50.40639	377
+itambe	0	Itambé	360	-7.41028	-35.11278	456
+	0	Itambé	369	-15.245	-40.62444	436
+	0	Itambé	376	-23.66111	-51.99028	379
+	1	Itabaiana	359	-7.32861	-35.3325	439
+	1	Santo Antônio do Itambé	378	-18.46583	-43.30667	359
+	1	Itambé do Mato Dentro	378	-19.41444	-43.32111	333
+itambe do mato dentro	0	Itambé do Mato Dentro	378	-19.41444	-43.32111	333
+itami	0	Itami	1510	34.78427	135.40126	530
+itami chhi	1	Itami	1510	34.78427	135.40126	530
+itamirim	1	Firmino Alves	369	-14.98528	-39.92361	369
+itamogi	0	Itamogi	378	-21.07806	-47.04833	403
+itamoji	1	Itamogi	378	-21.07806	-47.04833	403
+itamonte	0	Itamonte	378	-22.28389	-44.87	417
+itamorotinga	1	Serra Branca	359	-7.48333	-36.665	414
+itampolo	0	Itampolo	1978	-24.68333	43.95	451
+itan	1	Itami	1510	34.78427	135.40126	530
+itanagar	0	Itanagar	1365	27.08694	93.60987	477
+itanagra	0	Itanagra	369	-12.26306	-38.04167	377
+itancourt	0	Itancourt	1016	49.80664	3.34427	303
+itanhaem	0	Itanhaém	373	-24.18306	-46.78889	505
+itanhaen	1	Itanhaém	373	-24.18306	-46.78889	505
+itanhandu	0	Itanhandu	378	-22.29583	-44.93472	418
+itanhanga	0	Itanhangá	382	-12.23548	-56.64566	100
+itanhem	0	Itanhém	369	-17.16639	-40.33	425
+itanhomi	0	Itanhomi	378	-19.17194	-41.86528	405
+itanhomy	1	Itanhomi	378	-19.17194	-41.86528	405
+itanhy	2	Santa Luzia do Itanhy	371	-11.35525	-37.44943	413
+itanjaehn	1	Itanhaém	373	-24.18306	-46.78889	505
+itano	1	Okuno	1527	34.12245	134.4927	412
+itanomi	1	Itanhomi	378	-19.17194	-41.86528	405
+itaobi	1	Brejinho de Nazaré	361	-11	-48.56556	368
+itaobim	0	Itaobim	378	-16.56167	-41.50333	428
+itaoca	0	Itaoca	373	-24.64	-48.84278	354
+itaocara	0	Itaocara	377	-21.66917	-42.07611	437
+itaogbolu	1	Ita-Ogbolu	2386	7.36838	5.24684	100
+itapaci	0	Itapaci	381	-14.95083	-49.54944	437
+itapage	0	Itapagé	365	-3.68667	-39.58611	472
+itapagipe	0	Itapagipe	378	-19.90861	-49.38139	414
+itapaje	1	Itapagé	365	-3.68667	-39.58611	472
+itapajipe	1	Itapagipe	378	-19.90861	-49.38139	414
+itapare	1	Coronel Murta	378	-16.61889	-42.18222	391
+itaparica	0	Itaparica	369	-12.88833	-38.67861	430
+	1	Jatobá	360	-9.18306	-38.26889	416
+itape	0	Itapé	369	-14.89833	-39.42111	393
+	0	Itapé	2713	-25.85172	-56.61385	322
+	1	Sentinela do Sul	380	-30.6124	-51.58123	373
+itapebi	0	Itapebi	369	-15.96909	-39.5334	396
+itapecerica	0	Itapecerica	378	-20.4725	-45.12556	432
+	1	Itapecerica da Serra	373	-23.71694	-46.84917	521
+itapecerica da serra	0	Itapecerica da Serra	373	-23.71694	-46.84917	521
+itapeco	1	Barra de Guabiraba	360	-8.41649	-35.66287	410
+itapecuru mirim	0	Itapecuru Mirim	362	-3.3925	-44.35861	484
+itapejara	1	Itapejara d’Oeste	376	-25.96616	-52.81601	409
+itapejara doeste	0	Itapejara d’Oeste	376	-25.96616	-52.81601	409
+itapema	0	Itapema	374	-27.09028	-48.61139	488
+itapemirim	0	Itapemirim	379	-21.01111	-40.83389	454
+	2	Cachoeiro de Itapemirim	379	-20.84889	-41.11278	530
+itapemirin	1	Itapemirim	379	-21.01111	-40.83389	454
+itaperapoan	1	Itapirapuã	381	-15.82333	-50.61333	390
+itaperapua	1	Itapirapuã	381	-15.82333	-50.61333	390
+itaperapuan	1	Itapirapuã	381	-15.82333	-50.61333	390
+itaperiu	2	São João do Itaperiú	374	-26.61778	-48.76806	365
+itaperucu	0	Itaperuçu	376	-25.22	-49.34778	446
+itaperuna	0	Itaperuna	377	-21.205	-41.88778	503
+itapeserika da serra	1	Itapecerica da Serra	373	-23.71694	-46.84917	521
+itapetim	0	Itapetim	360	-7.37833	-37.19028	414
+itapetinga	0	Itapetinga	369	-15.24889	-40.24778	489
+	1	Itapetininga	373	-23.59167	-48.05306	522
+itapetininga	0	Itapetininga	373	-23.59167	-48.05306	522
+	1	Itapetim	360	-7.37833	-37.19028	414
+itapeva	0	Itapeva	373	-23.98222	-48.87556	495
+	0	Itapeva	378	-22.76806	-46.22083	410
+	1	Itati	380	-29.48972	-50.10056	342
+itapevi	0	Itapevi	373	-23.54889	-46.93417	538
+itapevy	1	Itapevi	373	-23.54889	-46.93417	538
+itapicuma	1	Itapissuma	360	-7.77639	-34.89222	447
+itapicuru	0	Itapicuru	369	-11.31667	-38.23333	451
+	1	Itapecuru Mirim	362	-3.3925	-44.35861	484
+itapicuru de baixo	1	Conde	369	-11.81361	-37.61056	442
+itapicuru mirim	1	Itapecuru Mirim	362	-3.3925	-44.35861	484
+itapipoca	0	Itapipoca	365	-3.49444	-39.57861	514
+itapipoka	1	Itapipoca	365	-3.49444	-39.57861	514
+itapira	0	Itapira	373	-22.43611	-46.82167	486
+	1	Ubaitaba	369	-14.3125	-39.32333	425
+itapiranga	0	Itapiranga	374	-27.16944	-53.71222	422
+	0	Itapiranga	368	-2.74889	-58.02194	397
+itapirapua	0	Itapirapuã	381	-15.82333	-50.61333	390
+	1	Itapirapuã Paulista	373	-24.57397	-49.17076	364
+itapirapua paulista	0	Itapirapuã Paulista	373	-24.57397	-49.17076	364
+itapirapuan	1	Itapirapuã	381	-15.82333	-50.61333	390
+itapiratins	0	Itapiratins	361	-8.38389	-48.11139	357
+itapiru	1	Teofilândia	369	-11.4835	-38.99681	433
+itapiruna	1	Fernandes Tourinho	378	-19.15263	-42.08024	345
+itapissuma	0	Itapissuma	360	-7.77639	-34.89222	447
+itapitanga	0	Itapitanga	369	-14.42278	-39.565	401
+itapiuna	0	Itapiúna	365	-4.56444	-38.92222	431
+itapival	1	Itaipava do Grajaú	362	-5.14325	-45.78914	100
+itapoa	0	Itapoã	383	-15.74937	-47.7686	482
+	0	Itapoá	374	-26.11694	-48.61611	433	26.12° S 48.62° W
+	0	Itapoá	374	-26.06955	-48.61737	100	26.07° S 48.62° W
+itapoama	1	Rio Novo do Sul	379	-20.8625	-40.93639	404
+itapolis	0	Itápolis	373	-21.59556	-48.81278	460
+itapopo	1	Eldorado	375	-23.78694	-54.28361	406
+itapora	0	Itaporã	375	-22.07889	-54.78944	438
+	1	Itaporã do Tocantins	361	-8.57139	-48.68917	339
+itapora do tocantins	0	Itaporã do Tocantins	361	-8.57139	-48.68917	339
+itaporanga	0	Itaporanga	359	-7.30444	-38.15028	440
+	0	Itaporanga	373	-23.70778	-49.48972	415
+	1	Itaporanga d'Ajuda	371	-10.99806	-37.31056	454
+	1	Itapiranga	368	-2.74889	-58.02194	397
+	1	Sericita	378	-20.47389	-42.48194	387
+itaporanga dajuda	0	Itaporanga d'Ajuda	371	-10.99806	-37.31056	454
+itapore	1	Coronel Murta	378	-16.61889	-42.18222	391
+itapororoca	0	Itapororoca	359	-6.82972	-35.24722	427
+itapua do oeste	0	Itapuã do Oeste	384	-9.18616	-63.18514	393
+itapuca	0	Itapuca	380	-28.78015	-52.1723	329
+itapui	0	Itapuí	373	-22.23333	-48.71917	414
+	1	Itororó	369	-15.11694	-40.07028	431
+	1	Ibicaré	374	-27.09194	-51.365	352
+itapura	0	Itapura	373	-20.64611	-51.50889	360
+itapuranga	0	Itapuranga	381	-15.56222	-49.94861	442
+itaquahy	1	Itaguaí	377	-22.85222	-43.77528	509
+itaquaquecetuba	0	Itaquaquecetuba	373	-23.48611	-46.34833	557
+itaquaquicetuba	1	Itaquaquecetuba	373	-23.48611	-46.34833	557
+itaquara	0	Itaquara	369	-13.45083	-39.94111	391
+itaquatiara	1	Paranatama	360	-8.92083	-36.65806	411
+itaquera	0	Itaquera	373	-23.53194	-46.44417	502
+itaqui	0	Itaqui	380	-29.12528	-56.55306	455
+itaquirai	0	Itaquiraí	375	-23.47444	-54.185	429
+itaquitinga	0	Itaquitinga	360	-7.66778	-35.10167	423
+itaquy	1	Itaqui	380	-29.12528	-56.55306	455
+itaquyry	1	Itakyry	2718	-24.98401	-55.1493	348
+itarana	0	Itarana	379	-19.87389	-40.87528	403
+	2	Nova Itarana	369	-13.02694	-40.06861	389
+itaranta	0	Itäranta	987	60.43652	22.24251	327
+itarantim	0	Itarantim	369	-15.65972	-40.06556	430
+itarare	0	Itararé	373	-24.1125	-49.33167	465
+	2	Santana do Itararé	376	-23.755	-49.62917	374
+	2	Salto do Itararé	376	-23.60139	-49.62583	372
+	2	Bom Sucesso de Itararé	373	-24.31864	-49.14375	355
+itarema	0	Itarema	365	-2.92028	-39.915	463
+itaretama	1	Lajes	364	-5.7	-36.24472	399
+itariri	0	Itariri	373	-24.28917	-47.17444	419
+itariry	1	Itariri	373	-24.28917	-47.17444	419
+itarsi	0	Itārsi	1377	22.61477	77.76222	500
+	2	Ordnance Factory Itarsi	1377	22.5733	77.86529	390
+itaruma	0	Itarumã	381	-18.76917	-51.34806	379
+itas	0	Itas	2359	11.8575	9.96394	100
+	1	Itō	1538	34.96667	139.08333	484
+itasca	0	Itasca	3633	41.97503	-88.00729	394
+	0	Itasca	3618	32.15959	-97.15001	321
+itaska	1	Itasca	3633	41.97503	-88.00729	394
+itass	1	Itas	2359	11.8575	9.96394	100
+itat	1	Itatskiy	2836	56.07	89.03694	363
+itati	0	Itatí	115	-27.26915	-58.24249	390
+	0	Itati	380	-29.48972	-50.10056	342
+itatiaia	0	Itatiaia	377	-22.49611	-44.56333	451
+itatiaia do alto bonito	1	São José do Jacuípe	369	-11.42316	-39.88503	100	11.42° S 39.89° W
+itatiaiucu	0	Itatiaiuçu	378	-20.19667	-44.42111	411
+itatiaiussu	1	Itatiaiuçu	378	-20.19667	-44.42111	411
+itatiayassu	1	Itatiaiuçu	378	-20.19667	-44.42111	411
+itatiba	0	Itatiba	373	-23.00583	-46.83889	509
+	1	Itatiba do Sul	380	-27.38504	-52.45556	351
+itatiba do sul	0	Itatiba do Sul	380	-27.38504	-52.45556	351
+itatim	0	Itatim	369	-12.71194	-39.69806	416
+itatinga	0	Itatinga	373	-23.10167	-48.61583	428
+	1	Itapetinga	369	-15.24889	-40.24778	489
+itatira	0	Itatira	365	-4.52889	-39.62222	431
+itatskaya	1	Itatskiy	2836	56.07	89.03694	363
+itatskij	1	Itatskiy	2836	56.07	89.03694	363
+itatskiy	0	Itatskiy	2836	56.07	89.03694	363
+itatuba	0	Itatuba	359	-7.375	-35.62833	402
+itau	0	Itaú	364	-5.83972	-37.99278	373
+itau de minas	0	Itaú de Minas	378	-20.73944	-46.75222	416
+itauba	0	Itaúba	382	-11.00781	-55.24224	371
+itaubal	0	Itaubal	370	0.71167	-50.8	375
+itaucu	0	Itauçu	381	-16.20056	-49.60806	389
+itaueira	0	Itaueira	367	-7.60333	-43.02556	404
+itaugua	0	Itauguá	2707	-25.39258	-57.35421	481
+itaugva	1	Itauguá	2707	-25.39258	-57.35421	481
+itauna	0	Itaúna	378	-20.07528	-44.57639	499
+	1	Itapiúna	365	-4.56444	-38.92222	431
+	1	Itapé	369	-14.89833	-39.42111	393
+	1	Itaúna do Sul	376	-22.73056	-52.88722	355
+itauna do sul	0	Itaúna do Sul	376	-22.73056	-52.88722	355
+itaunja	0	Itaunja	1366	27.08347	80.89672	383
+itavanagi	1	Itayanagi	1552	40.69546	140.45502	413
+itavera	1	Rio Claro	377	-22.72306	-44.13556	425
+itaverava	0	Itaverava	378	-20.67806	-43.61	375
+itay al barud	0	Ītāy al Bārūd	922	30.88697	30.66724	489
+itaya	1	Īteya	967	8.13333	39.23333	449
+itayanagi	0	Itayanagi	1552	40.69546	140.45502	413
+itayanagi machi	1	Itayanagi	1552	40.69546	140.45502	413
+itayopolis	1	Itaiópolis	374	-26.33639	-49.90639	434
+itazhai	1	Itajaí	374	-26.90778	-48.66194	547
+itazhuba	1	Itajubá	378	-22.42556	-45.45278	497
+itb	1	Itaituba	363	-4.27611	-55.98361	513
+itbayat	0	Itbayat	2555	20.78733	121.84177	350
+itcekho	1	Itzehoe	756	53.92099	9.51529	452
+itcekhoe	1	Itzehoe	756	53.92099	9.51529	452
+itchington	2	Long Itchington	1038	52.28396	-1.39243	323
+ite	1	Ituberá	369	-13.73538	-39.14785	446
+	1	Ittre	256	50.64396	4.26476	378
+ite ibata	1	Itá Ibaté	115	-27.42589	-57.33826	362
+itea	0	Itéa	1127	38.43201	22.42443	378
+	0	Itéa	1126	39.45669	22.16577	312
+itebej	1	Srpski Itebej	2776	45.56715	20.7135	352
+	2	Novi Itebej	2776	45.55918	20.7003	319
+itebo	1	Srpski Itebej	2776	45.56715	20.7135	352
+	1	Novi Itebej	2776	45.55918	20.7003	319
+itedoijowa	2	Isanlu-Itedoijowa	2387	8.27338	5.83526	418
+itegem	0	Itegem	255	51.10328	4.72855	377
+iteghem	1	Itegem	255	51.10328	4.72855	377
+itej	1	Iteuil	1015	46.48849	0.31124	348
+itekeng	0	Itekeng	3843	-26.35931	25.90688	383
+iten	0	Iten	1601	0.67028	35.50806	462
+itendorf	1	Uetendorf	540	46.77392	7.57251	375
+iteng	0	Iteng	1296	-8.812	120.4219	100
+itero de la vega	0	Itero de la Vega	959	42.28804	-4.25677	235
+itero del castillo	0	Itero del Castillo	959	42.28988	-4.24441	206
+itersen	1	Uetersen	756	53.68878	9.66197	425
+iterzen	1	Uetersen	756	53.68878	9.66197	425
+iterzene	1	Uetersen	756	53.68878	9.66197	425
+iterzens	1	Uetersen	756	53.68878	9.66197	425
+itesti	0	Iteşti	2749	46.65309	26.87256	100
+iteuil	0	Iteuil	1015	46.48849	0.31124	348
+iteya	0	Īteya	967	8.13333	39.23333	449
+itezhi tezhi	0	Itezhi-Tezhi	3855	-15.73691	26.04155	435
+itezhitezhi	1	Itezhi-Tezhi	3855	-15.73691	26.04155	435
+ith	1	Ithaca	3645	42.44063	-76.49661	449
+ithaca	0	Ithaca	3645	42.44063	-76.49661	449
+	0	Ithaca	3644	43.2917	-84.6075	345
+	1	Itháki	1124	38.36421	20.71848	327
+	2	Northeast Ithaca	3645	42.47032	-76.46228	342
+	2	East Ithaca	3645	42.427	-76.464	335
+	2	Northwest Ithaca	3645	42.47059	-76.54145	315
+ithake	1	Itháki	1124	38.36421	20.71848	327
+ithaki	0	Itháki	1124	38.36421	20.71848	327
+ithari	1	Īṭahari̇̄	2440	26.66371	87.27403	468
+itheku	1	Durban	3847	-29.8579	31.0292	652
+ithier	2	Camp Ithier	2237	-20.21583	57.74556	364
+itho	2	San José Ithó	2283	20.16419	-100.12709	320
+iti	1	Itambacuri	378	-18.03111	-41.685	432
+itig	1	Idtig	2558	6.79889	124.77278	360
+itigi	0	Itigi	3574	-5.7	34.48333	438
+itigidi	0	Itigidi	2376	5.89147	8.02187	100
+itihara chhi	1	Ichihara	1544	35.51667	140.08333	545
+itijutaba	1	Ituiutaba	378	-18.97428	-49.46212	503
+itikhara	1	Ichihara	1544	35.51667	140.08333	545
+itilo	1	Oítilon	1123	36.70624	22.3896	356
+itilon	1	Oítilon	1123	36.70624	22.3896	356
+itinga	0	Itinga	378	-16.61306	-41.76528	414
+	1	Antônio Gonçalves	369	-10.57154	-40.27589	404
+itinga da serra	1	Antônio Gonçalves	369	-10.57154	-40.27589	404
+itinga do maranhao	0	Itinga do Maranhão	362	-4.44972	-47.52556	435
+itinga do para	0	Itingá do Pará	363	-4.43697	-47.53929	100
+itingen	0	Itingen	539	47.46651	7.78502	325
+itinohe	1	Ichinohe	1554	40.21965	141.28986	408
+itinomija	1	Ichinomiya	1547	35.3	136.8	558
+itinomiya	1	Ichinomiya	1547	35.3	136.8	558
+	1	Ichinomiya	1544	35.37211	140.37998	410
+itinomiya chhi	1	Ichinomiya	1547	35.3	136.8	558
+itinoseki	1	Ichinoseki	1554	38.91667	141.13333	506
+itinoseki chhi	1	Ichinoseki	1554	38.91667	141.13333	506
+itiquira	0	Itiquira	382	-17.20889	-54.15028	410
+itirapina	0	Itirapina	373	-22.25278	-47.82278	421
+itirapua	0	Itirapuã	373	-20.64083	-47.21917	376
+itirapuan	1	Itirapuã	373	-20.64083	-47.21917	376
+itirucu	0	Itiruçu	369	-13.53167	-40.15028	410
+itirussu	1	Itiruçu	369	-13.53167	-40.15028	410
+itis	1	Itäkeskus	989	60.21015	25.08144	338
+itiuba	0	Itiúba	369	-10.69167	-39.85361	453
+itius portus	1	Boulogne-sur-Mer	1016	50.72485	1.61373	467
+itiya	1	Īteya	967	8.13333	39.23333	449
+itja khakkila	1	Itä-Hakkila	989	60.29243	25.11397	344
+itja khelsinki	1	East Helsinki	989	60.21043	25.08289	493
+itja pasila	1	Itä-Pasila	989	60.19884	24.94008	356
+itjakharju	1	Itäharju	987	60.45208	22.30943	317
+itksassu	1	Itxassou	1015	43.32959	-1.4055	329
+itksasu	1	Itxassou	1015	43.32959	-1.4055	329
+itlingen	1	Ittlingen	748	49.19083	8.93083	339
+itm	1	Itami	1510	34.78427	135.40126	530
+itmlily	1	Imlili	1893	23.23441	-16.08041	336
+itn	1	Itabuna	369	-14.78556	-39.28028	529
+ito	0	Itō	1538	34.96667	139.08333	484
+	1	Hilo	3667	19.72991	-155.09073	464
+	1	Obarike-Ito	2361	7.0245	8.32358	100
+ito chhi	1	Itō	1538	34.96667	139.08333	484
+itobi	0	Itobi	373	-21.73694	-46.975	391
+itoby	1	Itobi	373	-21.73694	-46.975	391
+itoda	1	Kamiitoda	1520	33.65617	130.78224	393
+itogawa	0	Itogawa	1508	34.02619	135.25281	440
+itogon	0	Itogon	2560	16.36389	120.67694	478
+itoigava	1	Itoigawa	1513	37.03333	137.85	461
+itoigawa	0	Itoigawa	1513	37.03333	137.85	461
+itoigawa chhi	1	Itoigawa	1513	37.03333	137.85	461
+itoikawa	1	Itoigawa	1513	37.03333	137.85	461
+itoman	0	Itoman	1512	26.12647	127.66918	479
+itombe	2	Zenza do Itombe	97	-9.28726	14.21138	100
+iton	1	Eaton	3627	39.74394	-84.63662	392
+	1	Eton	1038	51.48833	-0.60905	348
+	2	La Bonneville-sur-Iton	1023	49	1.03333	337
+	2	Arnières-sur-Iton	1023	48.99678	1.10384	321
+iton kkhalla	1	Itum-Kali	2794	42.73599	45.57706	347
+iton kkhelli	1	Itum-Kali	2794	42.73599	45.57706	347
+iton qalla	1	Itum-Kali	2794	42.73599	45.57706	347
+iton qelli	1	Itum-Kali	2794	42.73599	45.57706	347
+iton rapids	1	Eaton Rapids	3644	42.5092	-84.65581	372
+itonas	1	Eton	1038	51.48833	-0.60905	348
+itongaat	1	Tongaat	3847	-29.57366	31.11552	481
+itonia	1	Altônia	376	-23.87444	-53.90167	427
+itons nek	1	Eatons Neck	3645	40.93065	-73.40151	315
+itontaun	1	Eatontown	3637	40.29622	-74.05097	409
+itonton	1	Eatonton	3632	33.3268	-83.3885	381
+itonvil	1	Eatonville	3663	46.86733	-122.2665	346
+	1	Eatonville	3621	28.61472	-81.38062	336
+itonvill	1	Eatonville	3663	46.86733	-122.2665	346
+	1	Eatonville	3621	28.61472	-81.38062	336
+itori	0	Itori	2377	6.93123	3.22147	100
+itororo	0	Itororó	369	-15.11694	-40.07028	431
+itoshima	0	Itoshima	1520	33.54225	130.18421	500
+itp	1	Itaperuna	377	-21.205	-41.88778	503
+itq	1	Itaquera	373	-23.53194	-46.44417	502
+	1	Itaqui	380	-29.12528	-56.55306	455
+itr	1	Itumbiara	381	-18.41917	-49.21528	505
+	1	Ittre	256	50.64396	4.26476	378
+itrabo	0	Ítrabo	947	36.79998	-3.63899	301
+itri	0	Itri	1469	41.29034	13.53	392
+itsa	0	Iţsā	917	29.2376	30.78944	487
+itsamatitlan	1	Itzamatitlán	2277	18.90876	-99.02434	312
+itsandha	1	Itsandra	1642	-11.67638	43.26466	343
+itsandra	0	Itsandra	1642	-11.67638	43.26466	343
+itsandra mdjini	1	Itsandra	1642	-11.67638	43.26466	343
+itsandzeni	0	Itsandzéni	1642	-11.47278	43.38444	314
+itsasondo	0	Itsasondo	960	43.06909	-2.16464	100
+itsasou	1	Itxassou	1015	43.32959	-1.4055	329
+itsasu	1	Itxassou	1015	43.32959	-1.4055	329
+itschinohe	1	Ichinohe	1554	40.21965	141.28986	408
+itschinoseki	1	Ichinoseki	1554	38.91667	141.13333	506
+itschnach	1	Küsnacht / Itschnach	543	47.32714	8.60068	308
+itschnja	1	Ichnia	3607	50.85908	32.39129	402
+itshak	2	Tsur Itshak	1333	32.24047	34.99788	378
+itsmina	1	Istmina	647	5.15964	-76.68611	414
+itsoseng	0	Itsoseng	3843	-26.08159	25.88124	438
+itsoteno	1	Itzoteno	2272	19.41656	-97.43776	313
+itsukaichi	0	Itsukaichi	1528	35.72528	139.21778	440
+itsukushima	1	Miyajima	1540	34.29907	132.32186	331
+itsumo	1	Izumo	1533	35.36667	132.76667	524
+itta bena	0	Itta Bena	3635	33.49512	-90.31981	329
+ittabena	1	Itta Bena	3635	33.49512	-90.31981	329
+ittebe	1	Srpski Itebej	2776	45.56715	20.7135	352
+	1	Novi Itebej	2776	45.55918	20.7003	319
+ittenheim	0	Ittenheim	1018	48.60508	7.59372	332

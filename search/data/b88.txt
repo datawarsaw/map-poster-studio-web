@@ -1,0 +1,1290 @@
+#9b12d0181f73
+der riedmark	2	Alberndorf in der Riedmark	148	48.40607	14.41441	290
+der riss	2	Biberach an der Riß	748	48.09345	9.79053	451
+der rittschein	2	Breitenfeld an der Rittschein	145	47.03035	15.95753	258
+der rodach	2	Redwitz an der Rodach	747	50.17323	11.20833	353
+der rodalb	2	Münchweiler an der Rodalb	749	49.21798	7.70295	348
+der rodl	2	Zwettl an der Rodl	148	48.46552	14.27133	296
+der roth	2	Pfaffenhofen an der Roth	747	48.35454	10.16184	386
+der saale	2	Bad Neustadt an der Saale	747	50.32174	10.20673	419
+	2	Schwarzenbach an der Saale	747	50.22279	11.93504	406
+	2	Saal an der Saale	747	50.31673	10.35769	321
+der salzach	2	Golling an der Salzach	144	47.6	13.16667	333
+der schmida	2	Sitzendorf an der Schmida	143	48.59841	15.94254	282
+der schneebergbahn	2	Brunn an der Schneebergbahn	143	47.82376	16.15934	310
+der sierning	2	Sankt Margarethen an der Sierning	143	48.1591	15.49055	279
+der stadt	2	Weil der Stadt	748	48.74953	8.87176	429
+der steiermark	2	Pischelsdorf in der Steiermark	145	47.17417	15.80572	325
+	2	Dürnstein in der Steiermark	145	46.98833	14.39167	237
+der steige	2	Geislingen an der Steige	748	48.62423	9.82736	446
+der steyr	2	Aschach an der Steyr	148	48.01312	14.33544	324
+der stiefing	2	Sankt Georgen an der Stiefing	145	46.87333	15.57972	277
+der strasse	2	Steinau an der Straße	746	50.31401	9.46335	405
+der sulm	2	Kaindorf an der Sulm	145	46.79248	15.53879	339
+der tauber	2	Rothenburg ob der Tauber	747	49.37885	10.18711	405
+der teck	2	Weilheim an der Teck	748	48.61572	9.53751	398
+	2	Bissingen an der Teck	748	48.59915	9.49146	357
+der thaya	2	Laa an der Thaya	143	48.71667	16.38333	368
+	2	Waidhofen an der Thaya	143	48.81667	15.28333	361
+	2	Raabs an der Thaya	143	48.85	15.5	291
+	2	Waldkirchen an der Thaya	143	48.93333	15.35	269
+der traisen	2	Ratzersdorf an der Traisen	143	48.22639	15.66629	293
+der trattnach	2	Wallern an der Trattnach	148	48.23296	13.9462	330
+	2	Taufkirchen an der Trattnach	148	48.24731	13.74767	257
+der traun	2	Au an der Traun	148	48.1802	14.11248	330
+	2	Weisskirchen an der Traun	148	48.16202	14.12395	304
+	2	Steinerkirchen an der Traun	148	48.07911	13.95796	296
+der triesting	2	Schönau an der Triesting	143	47.93452	16.25376	318
+	2	Weissenbach an der Triesting	143	47.98211	16.03935	297
+	2	Altenmarkt an der Triesting	143	48.01553	15.99661	276
+	2	Furth an der Triesting	143	47.97326	15.97326	246
+der vockla	2	Neukirchen an der Vöckla	148	48.04053	13.5376	259
+der wachau	2	Weißenkirchen in der Wachau	143	48.3979	15.46931	295
+der waldnaab	2	Neustadt an der Waldnaab	747	49.73287	12.17773	379
+	2	Altenstadt an der Waldnaab	747	49.71592	12.1598	367
+der weinstrasse	2	Neustadt an der Weinstraße	749	49.35009	8.13886	473
+	2	Kirchheim an der Weinstraße	749	49.53722	8.18083	324
+	2	Ratsch an der Weinstraße	145	46.68944	15.57111	250
+	2	Sulztal an der Weinstraße	145	46.676	15.549	209
+der wild	2	Göpfritz an der Wild	143	48.72497	15.40236	288
+	2	Brunn an der Wild	143	48.69425	15.52008	255
+der wohra	2	Gemünden an der Wohra	746	50.97401	8.96946	361
+der wulka	2	Trausdorf an der Wulka	146	47.8135	16.5576	333
+der xaui	1	Dar Chaoui	1894	35.5377	-5.71742	315
+der ybbs	2	Waidhofen an der Ybbs	143	47.96004	14.77361	356
+	2	Kematen an der Ybbs	143	48.02541	14.76468	342
+	2	Neumarkt an der Ybbs	143	48.14103	15.05758	316
+	2	Neuhofen an der Ybbs	143	48.05795	14.85489	308
+	2	Göstling an der Ybbs	143	47.80664	14.93797	277
+	2	Hollenstein an der Ybbs	143	47.80305	14.77312	275
+der zaya	2	Asparn an der Zaya	143	48.58333	16.5	306
+	2	Neusiedl an der Zaya	143	48.5992	16.7799	305
+der zenn	2	Neuhof an der Zenn	747	49.4569	10.64548	332
+der zor	1	Deir ez-Zor	3268	35.33588	40.14084	543
+dera	0	Dēra	967	8.4	38.85	449
+	1	Dar‘ā	3270	32.61889	36.10213	499
+	1	Dera Māndi	1393	28.43597	77.17601	422
+dera allahyar	0	Dera Allahyar	2568	28.37353	68.35078	100
+dera baba nanak	1	Derā Nānak	1383	32.03733	75.02787	388
+dera bagti	1	Dera Bugti	2568	29.03619	69.15849	426
+dera basi	1	Basi	1383	30.58813	76.84498	442	Ajitgarh
+dera bassi	1	Basi	1383	30.58813	76.84498	442	Ajitgarh
+dera bugti	0	Dera Bugti	2568	29.03619	69.15849	426
+dera colliery township	0	Dera Colliery Township	1387	20.95283	85.17174	420
+dera gazi chanas	1	Dera Ghazi Khan	2564	30.04587	70.64029	569
+dera gazi hano	1	Dera Ghazi Khan	2564	30.04587	70.64029	569
+dera gazi khan	1	Dera Ghazi Khan	2564	30.04587	70.64029	569
+dera gepipur	1	Dera Gopipur	1368	31.87919	76.21871	368
+dera ghazi khan	0	Dera Ghazi Khan	2564	30.04587	70.64029	569
+dera ghoz khan	1	Dera Ghazi Khan	2564	30.04587	70.64029	569
+dera gopipur	0	Dera Gopipur	1368	31.87919	76.21871	368
+dera ismail khan	0	Dera Ismail Khan	2565	31.83129	70.9017	588
+dera mandi	0	Dera Māndi	1393	28.43597	77.17601	422
+dera murad dzhamali	1	Dera Murad Jamali	2568	28.54657	68.22308	503
+dera murad jamali	0	Dera Murad Jamali	2568	28.54657	68.22308	503
+dera nanak	0	Derā Nānak	1383	32.03733	75.02787	388
+deraa	1	Dar‘ā	3270	32.61889	36.10213	499
+derac	0	Dérac	1258	19.65476	-71.81451	327
+deradun	1	Dehradun	1381	30.32443	78.03392	572
+derae	1	Derry	1040	54.9981	-7.30934	492
+deragon	0	Déragon	566	7.54179	-6.51454	334
+derahin	1	Uzungeçit	3482	37.49425	42.99303	377
+derahio	1	Dérayo	566	6.45132	-6.3887	346
+derahouan	1	Déraouan	566	6.89087	-6.4232	367
+derajne	1	Derazhne	3602	50.86242	26.04676	100
+derajnia	1	Derazhnya	3603	49.26915	27.42909	399
+derakhin	1	Uzungeçit	3482	37.49425	42.99303	377
+deralok davara nihele	1	Dêrelûk Devera Nihêliya	1398	37.05598	43.65188	465
+deraouan	0	Déraouan	566	6.89087	-6.4232	367
+deras	1	Győr	1287	47.68333	17.63512	511
+deras mudik	2	Siulak Deras Mudik	1324	-1.89514	101.3	100
+deraschne	1	Derazhne	3602	50.86242	26.04676	100
+deraya	1	Dārayyā	3269	33.45835	36.23256	485
+	1	Ad Dir‘īyah	2874	24.75187	46.53874	479
+derayo	0	Dérayo	566	6.45132	-6.3887	346
+deraz	2	Shahr Derāz	1447	27.18326	60.72576	367
+derazhne	0	Derazhne	3602	50.86242	26.04676	100
+derazhnja	1	Derazhnya	3603	49.26915	27.42909	399
+derazhno	1	Derazhne	3602	50.86242	26.04676	100
+derazhnoe	1	Derazhne	3602	50.86242	26.04676	100
+derazhnoye	1	Derazhne	3602	50.86242	26.04676	100
+derazhnya	0	Derazhnya	3603	49.26915	27.42909	399
+derazjne	1	Derazhne	3602	50.86242	26.04676	100
+derazne	1	Derazhne	3602	50.86242	26.04676	100
+derba	2	Lurago d'Erba	1466	45.75097	9.21817	369
+	2	Caslino d'Erba	1466	45.83899	9.22554	321
+derbassiye	1	Ad Darbāsīyah	3272	37.07279	40.65199	433
+derbekeh	1	Darībekeh	1422	36.7318	45.1785	330
+derbend	1	Derbent	2819	42.06622	48.28759	503
+	1	Derventa	233	44.97839	17.90779	399
+	1	Klisura	276	42.69334	24.45019	317
+derbend khan	1	Derbendîxan	1406	35.11207	45.68663	474
+derbendixan	0	Derbendîxan	1406	35.11207	45.68663	474
+derbent	0	Derbent	2819	42.06622	48.28759	503
+	0	Derbent	3458	38.01422	32.01639	390
+	1	Büyükderbent	3506	40.70753	30.11434	100
+derbenta	1	Derbent	2819	42.06622	48.28759	503
+derbentas	1	Derbent	2819	42.06622	48.28759	503
+derbente	1	Derbent	2819	42.06622	48.28759	503
+derbentum	1	Derbent	2819	42.06622	48.28759	503
+derbesie	1	Şenyurt	3465	37.07932	40.64246	329
+derbesiye	1	Şenyurt	3465	37.07932	40.64246	329
+derbety	2	Malyye Derbety	2828	47.95518	44.68133	377
+derbi	1	Derby	1038	52.92277	-1.47663	543
+	1	Derby	3623	37.54557	-97.26893	437
+	1	Derby	3641	41.32065	-73.089	410
+	1	Derby	3659	39.83943	-104.91859	389
+	1	Derby	151	-17.30295	123.62864	361
+derbia	1	Derby	1038	52.92277	-1.47663	543
+derbinsk	1	Tymovskoye	2857	50.84767	142.66256	391
+derbinskoye	1	Tymovskoye	2857	50.84767	142.66256	391
+derbio	1	Derby	1038	52.92277	-1.47663	543
+derbis	1	Derby	1038	52.92277	-1.47663	543
+	1	Derby	151	-17.30295	123.62864	361
+derbisiye	1	Ad Darbāsīyah	3272	37.07279	40.65199	433
+derbno	1	Schenkendöbern	753	51.95723	14.63541	365
+derbu	1	Durbuy	256	50.35291	5.45631	401
+derby	0	Derby	1038	52.92277	-1.47663	543
+	0	Derby	3623	37.54557	-97.26893	437
+	0	Derby	3641	41.32065	-73.089	410
+	0	Derby	3659	39.83943	-104.91859	389
+	0	Derby	3843	-25.90913	27.04157	362
+	0	Derby	151	-17.30295	123.62864	361
+	1	Commerce City	3659	39.80832	-104.93387	473
+	2	West Derby	1038	53.43279	-2.90963	414
+derby city	1	Festus	3634	38.22061	-90.39595	408
+derby i derbyshire	1	Derby	1038	52.92277	-1.47663	543
+derby thiar	1	West Derby	1038	53.43279	-2.90963	414
+derby town	1	Darby	3639	39.91845	-75.25907	403
+dercbakh	1	Dörzbach	748	49.38355	9.70732	339
+dercen	1	Dertsen	3599	48.33647	22.68258	345
+derdara	0	Derdara	1894	35.11041	-5.29015	100
+derdonnai	1	Dardanelle	3630	35.22314	-93.15795	367
+dere	0	Dere	3471	38.98295	39.30017	100
+dere kish	1	Ad Duraykīsh	3271	34.89514	36.14303	408
+dere salyn	1	Chistopolye	3586	45.36541	36.18312	323
+derebkeh	1	Darībekeh	1422	36.7318	45.1785	330
+derebucak	0	Derebucak	3458	37.39179	31.50918	370
+derecha	2	Las Grullas Margen Derecha	2291	25.87827	-109.33767	314
+derecik	0	Derecik	3508	40.9459	39.59401	100
+derecske	0	Derecske	1272	47.35	21.56667	396
+deredzhik	1	Derecik	3508	40.9459	39.59401	100
+deregecit	1	Dargeçit	3465	37.54616	41.71652	432
+dereham	1	East Dereham	1038	52.68333	0.93333	428
+dereio	2	Mikró Déreio	1134	41.31564	26.09982	327
+dereishakli	1	Eynesil	3514	41.06436	39.14274	412
+derekoey	0	Dereköy	3509	41.93008	27.37052	100
+derekoy	0	Dereköy	3509	41.93008	27.37052	100
+	1	Turanlı	3454	39.27682	27.3246	100
+dereli	0	Dereli	3514	40.7389	38.44337	393
+	1	Gónnoi	1126	39.86153	22.47647	333
+derelok devera niheliya	1	Dêrelûk Devera Nihêliya	1398	37.05598	43.65188	465
+dereluk devera niheliya	0	Dêrelûk Devera Nihêliya	1398	37.05598	43.65188	465
+deremenas	1	Dërmënas	79	40.74556	19.49389	100
+deren	1	Tsant	2128	46.18333	106.71667	100
+deren somon	1	Tsant	2128	46.18333	106.71667	100
+deren suma	1	Tsant	2128	46.18333	106.71667	100
+deren sumu	1	Tsant	2128	46.18333	106.71667	100
+derenbakh	1	Dörrenbach	749	49.08972	7.9614	301
+derenburg	0	Derenburg	752	51.87086	10.91029	344
+derendingen	0	Derendingen	546	47.1985	7.58844	379
+derendingen i sveits	1	Derendingen	546	47.1985	7.58844	379
+derendingen so	1	Derendingen	546	47.1985	7.58844	379
+dereng	1	Tsant	2128	46.18333	106.71667	100
+derenkovets	1	Shom	3599	48.28849	22.43719	304
+derenkoyen	1	Shom	3599	48.28849	22.43719	304
+derento	1	Otranto	1460	40.14789	18.48682	369
+derentrup	1	Dörentrup	751	52.04109	9.00278	394
+dereova	1	Büyükyurt	3471	39.25042	39.86916	100
+derepazar	1	Derepazarı	3528	41.02398	40.42332	100
+derepazari	0	Derepazarı	3528	41.02398	40.42332	100
+deresakli	1	Eynesil	3514	41.06436	39.14274	412
+deresehr	1	Darreh Shahr	1425	33.14447	47.3799	440
+dereseki	0	Dereseki	3503	41.15195	29.12898	322
+deresia	1	Déressia	3302	9.7602	16.2698	470
+deressia	0	Déressia	3302	9.7602	16.2698	470
+derevnja asau	1	Asau Village	3549	-7.49026	178.68016	241
+derevnja atafu	1	Atafu Village	3398	-8.54212	-172.51591	273
+derevnja kulia	1	Kulia Village	3547	-6.10819	177.33393	237
+derevnja melekeok	1	Melekeok Village	2692	7.49567	134.63671	245
+derevnja savave	1	Savave Village	3550	-8.02731	178.31351	278
+derevnja sonsorol	1	Sonsorol Village	2700	5.32608	132.21943	160
+derevnja tanrake	1	Tanrake Village	3546	-7.24562	177.14511	262
+derevnja tobi	1	Tobi Village	2699	3.00488	131.12168	173
+derevnja toga	1	Toga Village	3545	-6.28764	176.31472	243
+derevnja ukovskaja	1	Zavodoukovsk	2843	56.50328	66.54672	441
+derevnya	2	Staraya Derevnya	2778	59.98834	30.24296	424
+	2	Novaya Derevnya	2778	59.98748	30.28682	400
+derevnya aftova	1	Avtovo	2778	59.87167	30.26583	435
+derevnya nes	1	Nes’	2834	66.6004	44.68094	314
+derevnya ukovskaya	1	Zavodoukovsk	2843	56.50328	66.54672	441
+derevushka imeong	1	Imeong Hamlet	2694	7.53134	134.52713	215
+derevushka ngchesar	1	Ngchesar Hamlet	2695	7.46932	134.60991	249
+dereyani	0	Dereyanı	3465	37.4248	40.86233	305
+derezor	1	Deir ez-Zor	3268	35.33588	40.14084	543
+derg	1	Daraj	1882	30.16502	10.45804	378
+derga	0	Derga	2299	6.12092	100.3893	365
+dergachi	0	Dergachi	2823	51.23497	48.76598	398
+	1	Derhachi	3598	50.10789	36.1209	423
+dergaci	1	Derhachi	3598	50.10789	36.1209	423
+dergacze	1	Derhachi	3598	50.10789	36.1209	423
+dergano	0	Dergano	1466	45.50139	9.1783	407
+dergaon	0	Dergaon	1386	26.7	93.96667	430
+dergatschi	1	Derhachi	3598	50.10789	36.1209	423
+dergatsji	1	Dergachi	2823	51.23497	48.76598	398
+derge	1	Gengqing	614	31.81668	98.5806	495
+dergneau	0	Dergneau	256	50.71399	3.58004	302
+dergul	1	Kumçatı	3482	37.47334	42.31626	370
+dergyul	1	Kumçatı	3482	37.47334	42.31626	370
+derhachi	0	Derhachi	3598	50.10789	36.1209	423
+derhachy	1	Derhachi	3598	50.10789	36.1209	423
+derhaci	1	Derhachi	3598	50.10789	36.1209	423
+derhaciai	1	Derhachi	3598	50.10789	36.1209	423
+derhatchi	1	Derhachi	3598	50.10789	36.1209	423
+derhatschi	1	Derhachi	3598	50.10789	36.1209	423
+derhatsji	1	Derhachi	3598	50.10789	36.1209	423
+deri	0	Deri	1037	51.70812	-3.26312	301
+	1	Derry	1040	54.9981	-7.30934	492
+	1	Derry	3652	42.88064	-71.32729	434
+deri ghazi khan	1	Dera Ghazi Khan	2564	30.04587	70.64029	569
+derian	1	Darien	3633	41.75198	-87.97395	435
+	1	Darien	3641	41.07871	-73.46929	432
+deridder	0	DeRidder	3625	30.84631	-93.28905	404
+deridja	1	Darıca	3506	40.77973	29.39454	100
+derigeri han	1	Hujirt	2129	46.6	104.58333	100
+derigeri tsofuta	1	Amardalay	2128	46.12572	106.37426	100
+derigeru hangai	1	Hashaat	2128	45.24323	104.80511	100
+derigoue	0	Dérigoué	570	5.92439	-5.89992	310
+derigovo	1	Polýgyros	1132	40.37704	23.44135	400
+derija	1	Darıca	3506	40.77973	29.39454	100
+derijen	1	Darien	3633	41.75198	-87.97395	435
+	1	Darien	3641	41.07871	-73.46929	432
+	1	Darien	3632	31.37023	-81.43399	327
+derik	0	Derik	3465	37.36336	40.26473	100
+	1	Al Mālikīyah	3272	37.17701	42.14006	442
+derikeh	1	Darībekeh	1422	36.7318	45.1785	330
+derince	0	Derince	3506	40.75694	29.81472	510
+derindip	1	Yolağzı	3462	37.5248	41.35308	342
+derindzhe	1	Derince	3506	40.75694	29.81472	510
+derington	1	Darrington	3663	48.25539	-121.60151	314
+derinia	1	Derýneia	723	35.06484	33.96083	380
+derinji	1	Derince	3506	40.75694	29.81472	510
+derinkoy	1	Derýneia	723	35.06484	33.96083	380
+derinkuyu	0	Derinkuyu	3496	38.3751	34.73419	409
+derinsu	0	Derinsu	3465	37.45645	40.08279	315
+derinya	1	Derýneia	723	35.06484	33.96083	380
+derio	0	Derio	960	43.30544	-2.88116	369
+derizbin	1	Acırlı	3465	37.45619	41.29509	388
+derj	1	Daraj	1882	30.16502	10.45804	378
+derjan	0	Derjan	73	41.67361	20.05833	100
+	1	Tercan	3494	39.77709	40.37783	409
+derjani	1	Derjan	73	41.67361	20.05833	100
+derjbeg	1	Derrybeg	1327	55.08333	-8.28944	319
+derkar	0	Derkar	1398	37.19989	42.82361	100
+derkem	1	Bad Dürkheim	749	49.4618	8.17236	427
+derkos	1	Durusu	3503	41.301	28.677	345
+derkouch	1	Darkūsh	3275	35.9918	36.39361	100
+derkouk	1	Darkūsh	3275	35.9918	36.39361	100
+derkush	1	Darkūsh	3275	35.9918	36.39361	100
+derligen	1	Därligen	540	46.66175	7.80808	260
+derlowo	1	Darłowo	2585	54.42095	16.4107	412
+derma	0	Derma	3635	33.85567	-89.28452	301
+dermbach	0	Dermbach	744	50.71383	10.11839	351
+dermbakh	1	Dermbach	744	50.71383	10.11839	351
+dermena	1	Dërmënas	79	40.74556	19.49389	100
+dermenas	0	Dërmënas	79	40.74556	19.49389	100
+dermenasi	1	Dërmënas	79	40.74556	19.49389	100
+dermendere	1	Kalanchak	3591	45.54058	28.79374	309
+dermendere 1	1	Botiieve	3593	46.68214	35.8379	321
+dermeval lobao	1	Demerval Lobão	367	-5.35833	-42.67639	421
+dermi	1	Dhërmi	70	40.15139	19.63889	326
+dermot	1	Dermott	3630	33.52539	-91.43595	344
+dermott	0	Dermott	3630	33.52539	-91.43595	344
+dermschda	1	Dirmstein	749	49.56333	8.24472	349
+dermschdae	1	Dirmstein	749	49.56333	8.24472	349
+derna	0	Derna	2765	47.2	22.3	347
+	1	Darnah	1871	32.76704	22.63669	501
+derna voevozi	1	Voivozi	2765	47.21562	22.39024	330
+dernali station	1	Darnall	3847	-29.26679	31.35755	401
+dernancourt	0	Dernancourt	152	-34.86199	138.67658	328
+dernau	0	Dernau	749	50.53333	7.05	328
+dernbach	0	Dernbach	749	50.45551	7.79003	341	50.46° N 7.79° E
+	0	Dernbach	749	50.55	7.6	301	50.55° N 7.60° E
+derne	0	Derne	751	51.57081	7.52013	384
+	1	Darnah	1871	32.76704	22.63669	501
+dernekpazari	0	Dernekpazarı	3508	40.79658	40.2446	384
+dernice	0	Dernice	1467	44.7666	9.05001	188
+dernis	1	Drniš	1254	43.8625	16.15556	344
+dernisium	1	Drniš	1254	43.8625	16.15556	344
+dernovskiy	1	Siverskiy	2826	59.35444	30.07833	408
+dero	1	Ratodero	2566	27.80227	68.28902	491
+deroch	1	Hajdúdorog	1272	47.81667	21.5	398
+derong	1	Songmai	614	28.71471	99.28633	100
+deroua	1	Ad Darwa	1902	33.37487	-7.5356	472
+derovere	0	Derovere	1466	45.10997	10.24798	208
+derpen	1	Dörpen	754	52.96469	7.32273	369
+derpt	1	Tartu	902	58.38062	26.72509	496
+derramadero	1	Derramaderos	2268	22.57025	-100.93226	316
+derramadero segundo infiernillo	0	Derramadero Segundo (Infiernillo)	2286	21.0975	-100.51417	301
+derramadero segundo infiernilo	1	Derramadero Segundo (Infiernillo)	2286	21.0975	-100.51417	301
+derramaderos	0	Derramaderos	2268	22.57025	-100.93226	316
+derrebach	1	Dörrenbach	749	49.08972	7.9614	301
+derri	1	Derry	1040	54.9981	-7.30934	492
+	1	Derry	3652	42.88064	-71.32729	434
+	1	Derry	3639	40.33396	-79.29976	342
+derri viladzh	1	Derry Village	3652	42.89175	-71.31201	454
+derricksons cross roads	1	Pittsville	3626	38.39539	-75.41297	316
+derrien	2	La Roche-Derrien	1022	48.74694	-3.26056	303
+derrimut	0	Derrimut	156	-37.79238	144.76994	361
+derrinturn	0	Derrinturn	1329	53.34167	-6.94111	321
+derro	2	Castelletto d'Erro	1467	44.62597	8.39442	152
+derroua	1	Ad Darwa	1902	33.37487	-7.5356	472
+derrstown	1	Lewisburg	3639	40.96453	-76.88441	376
+derrubadas	0	Derrubadas	380	-27.26472	-53.86083	344
+derry	0	Derry	1040	54.9981	-7.30934	492
+	0	Derry	3652	42.88064	-71.32729	434
+	0	Derry	3639	40.33396	-79.29976	342
+	1	Derry Village	3652	42.89175	-71.31201	454
+derry city	1	Derry	1040	54.9981	-7.30934	492
+derry depot	1	Derry	3652	42.88064	-71.32729	434
+derry londonderry	1	Derry	1040	54.9981	-7.30934	492
+derry village	0	Derry Village	3652	42.89175	-71.31201	454
+derrybeg	0	Derrybeg	1327	55.08333	-8.28944	319
+derryfield	1	Manchester	3652	42.99564	-71.45479	504
+dersca	0	Dersca	2740	47.98333	26.2	371
+derschen	0	Derschen	749	50.71667	7.98333	304
+dersekow	0	Dersekow	750	54.04583	13.29243	306
+dersida	0	Derșida	2745	47.3881	22.8017	328
+dersim	1	Hozat	3471	39.10029	39.20816	391
+dersingham	0	Dersingham	1038	52.84549	0.50339	367
+derstemuta	1	Dartmouth	1038	50.3522	-3.5794	375
+dersum	0	Dersum	754	52.96112	7.27394	318
+dersvill	1	Dyersville	3648	42.48444	-91.12291	362
+derszewo	1	Tczew	2581	54.09242	18.77787	478
+dertsen	0	Dertsen	3599	48.33647	22.68258	345
+derua	1	Dar‘ā	3270	32.61889	36.10213	499
+derubi	1	Darvi	2117	46.93678	93.61673	100
+deruta	0	Deruta	1475	42.98465	12.4176	362
+derval	0	Derval	1021	47.66772	-1.67176	350
+dervent	1	Derventa	233	44.97839	17.90779	399
+derventa	0	Derventa	233	44.97839	17.90779	399
+derverden	1	Dörverden	754	52.84824	9.23698	399
+dervio	0	Dervio	1466	46.07696	9.30659	343
+dervitsiana	1	Dervíziana	1131	39.39906	20.78228	328
+derviziana	0	Dervíziana	1131	39.39906	20.78228	328
+dervud	1	Derwood	3626	39.11733	-77.16109	338
+derwal	1	Derval	1021	47.66772	-1.67176	350
+derwen	0	Derwen	1037	53.03333	-3.4	100
+derwent	2	Sutton upon Derwent	1038	53.91314	-0.92465	278
+derwood	0	Derwood	3626	39.11733	-77.16109	338
+deryneia	0	Derýneia	723	35.06484	33.96083	380
+derynia	1	Derýneia	723	35.06484	33.96083	380
+derzekov	1	Dersekow	750	54.04583	13.29243	306
+derzen	1	Drezdenko	2580	52.83831	15.83079	402
+derzhavin	1	Derzhavinsk	1709	51.09718	66.31875	414
+derzhavinsk	0	Derzhavinsk	1709	51.09718	66.31875	414
+derzhavinskiy	1	Derzhavinsk	1709	51.09718	66.31875	414
+des	1	Dej	2762	47.15	23.86667	458
+des aigles	2	Lac-des-Aigles	470	47.99038	-68.67777	281
+des ait baha	2	Souk El Arba Des Aït Baha	1901	30.06958	-9.15465	379
+des alberes	2	Laroque-des-Albères	1027	42.5213	2.93374	332
+des alemands	1	Des Allemands	3625	29.82382	-90.47508	340
+des allemands	0	Des Allemands	3625	29.82382	-90.47508	340
+des alleux	2	Saint-Ouen-des-Alleux	1022	48.32824	-1.42562	301
+des amourettes	2	Bois des Amourettes	2238	-20.36306	57.73111	330
+des anguilles	2	Rivière des Anguilles	2236	-20.493	57.563	400
+des arbres	2	Val-des-Arbres	470	45.59837	-73.67542	461
+	2	Saint-Laurent-des-Arbres	1027	44.05469	4.69976	328
+des arc	0	Des Arc	3630	34.97704	-91.49513	322
+des argues	1	Des Arc	3630	34.97704	-91.49513	322
+des arnauds	2	La Roche-des-Arnauds	1026	44.56188	5.95541	301
+des autels	2	Saint-Laurent-des-Autels	1021	47.28524	-1.18881	320
+des baisants	2	Saint-Jean-des-Baisants	1023	49.09371	-0.97289	301
+des barques	2	Port-des-Barques	1015	45.94763	-1.07795	322
+des besaces	2	Saint-Martin-des-Besaces	1023	49.01091	-0.845	305
+des blancs	2	Fond des Blancs	1259	18.27782	-73.12733	343
+des bois	2	Sainte-Geneviève-des-Bois	1024	48.64682	2.31965	453
+	2	Saint-Gildas-des-Bois	1021	47.51622	-2.03659	351
+	2	Saint-Florent-des-Bois	1021	46.59364	-1.316	344
+	2	Saint-Léger-des-Bois	1021	47.4606	-0.71017	317
+	2	Saint-Gatien-des-Bois	1023	49.35	0.18333	309
+	2	Sainte-Geneviève-des-Bois	1019	47.81777	2.81652	304
+	2	Saint-Aubin-des-Bois	1019	48.46549	1.35784	302
+des bouquets	2	Croix-des-Bouquets	1261	18.57677	-72.22625	536
+des cardassar	2	Sant Llorenç des Cardassar	953	39.61009	3.2838	100
+des carrieres	2	Saint-Marc-des-Carrières	470	46.68335	-72.0491	337
+des champs	2	Saint-Martin-des-Champs	1022	48.57665	-3.84533	370
+	2	Saint-Martin-des-Champs	1023	48.66841	-1.33393	334
+	2	Sainte-Marie-des-Champs	1023	49.6212	0.77904	320
+	2	Saint-Jean-des-Champs	1023	48.828	-1.46487	306
+des chateaux	2	Saint-Aubin-des-Châteaux	1021	47.72024	-1.48654	315
+des chenes	2	Ile des Chênes	474	49.7106	-96.98893	319
+des chutes	1	Tumwater	3663	47.00732	-122.90931	428
+des citrons	2	Baie Des Citrons	2343	-22.29072	166.43639	302
+des colons	2	Vallée des Colons	2340	-22.27727	166.45803	365
+des comptes	2	Bourg-des-Comptes	1022	47.92955	-1.74298	334
+des corbieres	2	Portel-des-Corbières	1027	43.05	2.91667	305
+des corps	2	Saint-Pierre-des-Corps	1019	47.38623	0.74849	418
+des coteaux	2	Saint-Georges-des-Coteaux	1015	45.7635	-0.71127	334
+des dorfbachs oberhalb bahnlinie	2	Erlenbach / links des Dorfbachs oberhalb Bahnlinie	543	47.2995	8.60188	294
+	2	Erlenbach / rechts des Dorfbachs oberhalb Bahnlinie	543	47.30658	8.60271	287
+des eaux	2	Saint-André-des-Eaux	1021	47.31401	-2.31122	359
+des echaubrognes	2	Saint-Pierre-des-Échaubrognes	1015	46.98922	-0.74444	311
+des filion	2	Bois-des-Filion	470	45.66678	-73.74918	392
+des fleurs	2	Saint-Pierre-des-Fleurs	1023	49.25	0.96667	313
+des fontaines	2	Saint-Génis-des-Fontaines	1027	42.54325	2.9206	342
+des fosses	2	Saint-Maur-des-Fossés	1024	48.79395	2.49323	488
+	2	Saint-Germain-des-Fossés	1020	46.20682	3.43374	358
+des fougeretz	2	La Chapelle-des-Fougeretz	1022	48.17732	-1.7318	356
+des gres	2	Saint-Étienne-des-Grès	470	46.44226	-72.77646	366
+des groseillers	2	Saint-Georges-des-Groseillers	1023	48.76993	-0.56768	353
+des guerets	2	Saint-Jouan-des-Guérets	1022	48.5989	-1.97361	344
+des joncherets	2	Saint-Lubin-des-Joncherets	1019	48.76667	1.21667	366
+des jourdans	2	La Bastide-des-Jourdans	1026	43.78531	5.63446	305
+des lacs	2	Sainte-Anne-des-Lacs	470	45.85366	-74.13745	359
+des landes	2	Rion-des-Landes	1015	43.93449	-0.92388	338
+	2	Notre-Dame-des-Landes	1021	47.38113	-1.70949	325
+	2	Saint-Vincent-des-Landes	1021	47.65578	-1.49547	316
+	2	Saint-Sauveur-des-Landes	1022	48.34241	-1.31308	310
+	2	Saint-Julien-des-Landes	1021	46.64058	-1.71425	308
+	2	La Boissière-des-Landes	1021	46.56436	-1.45948	307
+	2	Saint-Paul-des-Landes	1020	44.94356	2.31439	305
+des levees	2	Saint-Clément-des-Levées	1021	47.3318	-0.18373	303
+des loges	2	Saint-Hilaire-des-Loges	1021	46.4714	-0.66437	325
+des loulad	2	Souq at Tlata des Loulad	1902	32.99471	-7.11982	382
+des loups	2	Sainte-Flaive-des-Loups	1021	46.61208	-1.57978	328
+des marais	2	La Chapelle-des-Marais	1021	47.44773	-2.24161	350
+des marmoucha	2	Imouzzer des Marmoucha	1899	33.47024	-4.29571	366
+des maures	2	Le Cannet-des-Maures	1026	43.39236	6.33966	360
+des mauvrets	2	Saint-Jean-des-Mauvrets	1021	47.39857	-0.44929	319
+des moines	0	Des Moines	3648	41.60054	-93.60911	533
+	0	Des Moines	3663	47.40177	-122.32429	449
+	2	West Des Moines	3648	41.57721	-93.71133	481
+des moines washington	1	Des Moines	3663	47.40177	-122.32429	449
+des mojns	1	Des Moines	3648	41.60054	-93.60911	533
+des monts	2	Sainte-Agathe-des-Monts	470	46.05009	-74.28252	401
+	2	Val-des-Monts	470	45.6501	-75.66604	398
+	2	Saint-Sauveur-des-Monts	470	45.90008	-74.16591	390
+	2	Sainte-Anne-des-Monts	470	49.12402	-66.49243	375
+des mourgues	2	Saint-Geniès-des-Mourgues	1027	43.6978	4.0361	323
+des neiges	2	Notre-Dame-des-Neiges	470	48.10281	-69.20834	308
+des nids	2	Saint-Pierre-des-Nids	1021	48.39932	-0.09958	326
+des nouveaux venus	1	Newcomerstown	3627	40.27229	-81.60595	358
+des noyers	2	Saint-Martin-des-Noyers	1021	46.72191	-1.1788	333
+des ondes	2	Saint-Méloir-des-Ondes	1022	48.6379	-1.90439	352
+des ormeaux	2	Dollard-Des Ormeaux	470	45.49452	-73.82419	469
+	2	Saint-Aubin-des-Ormeaux	1021	46.99194	-1.04316	309
+des oullieres	2	Saint-Étienne-des-Oullières	1020	46.06731	4.64945	327
+des palmistes	2	La Plaine-des-Palmistes	2732	-21.13425	55.62819	383
+des paluds	2	Althen-des-Paluds	1026	44.00405	4.95861	333
+des papayes	2	Plaine des Papayes	2233	-20.065	57.5725	390
+des peres	0	Des Peres	3634	38.60089	-90.4329	393
+des pins	2	Terrasse-des-Pins	470	45.86449	-74.06627	363
+	2	Notre-Dame-des-Pins	470	46.18778	-70.70943	326
+des plaines	0	Des Plaines	3633	42.03336	-87.8834	477
+	2	Sainte-Anne-des-Plaines	470	45.76468	-73.81156	403
+des pleinsas	1	Des Plaines	3633	42.03336	-87.8834	477
+des plejns	1	Des Plaines	3633	42.03336	-87.8834	477
+des prairies	2	Notre-Dame-des-Prairies	470	46.05007	-73.43245	392
+des prairies pointe aux trembles	2	Rivière-des-Prairies–Pointe-aux-Trembles	470	45.64064	-73.58463	506
+des pres	2	Saint-Germain-des-Prés	1019	47.95384	2.84846	326
+	2	Saint-Germain-des-Prés	1021	47.40977	-0.83355	308
+des rapides	2	Laval-des-Rapides	470	45.55642	-73.70007	457
+des ravins	1	Saint-Martin-de-Belleville	1020	45.38175	6.50519	351
+des riu	2	Santa Eulària des Riu	953	38.98457	1.53409	450
+des rivieres	2	Vallée-des-Rivières	477	47.21512	-67.96074	363
+des roches	2	Plaines des Roches	2234	-20.118	57.696	363
+des saints	2	Saint-Michel-des-Saints	470	46.67702	-73.91881	306
+des sarts	2	Cul-des-Sarts	256	49.96248	4.45427	305
+des soeurs	2	Ile-des-Soeurs	470	45.46033	-73.54817	401
+des sources	2	Val-des-Sources	470	45.76678	-71.9324	385
+des srarhna	2	El Kelaa des Srarhna	1897	32.05121	-7.41079	502
+des toits	2	Saint-Ouën-des-Toits	1021	48.138	-0.90396	318
+des vieux	2	Saint-Privat-des-Vieux	1027	44.14435	4.12885	365
+des vignes	2	Saint-Thibault-des-Vignes	1024	48.87111	2.68041	382
+	2	Saint-Léger-des-Vignes	1025	46.84063	3.45488	332
+des vosges	2	Saint-Dié-des-Vosges	1018	48.28429	6.94921	439
+desa	0	Desa	2753	43.86667	23.03333	370
+	1	Deza	959	41.46373	-2.02046	255
+	2	Taman Desa	2312	3.10591	101.68683	440
+desa asau	1	Asau Village	3549	-7.49026	178.68016	241
+desa atafu	1	Atafu Village	3398	-8.54212	-172.51591	273
+desa baru zhongxing	1	Zhongxing New Village	3551	23.95908	120.68516	441
+desa blowing point	1	Blowing Point Village	68	18.17648	-63.09375	298
+desa east end	1	East End Village	67	18.23333	-63	283
+desa kulia	1	Kulia Village	3547	-6.10819	177.33393	237
+desa lenangguar	1	Lenangguar	1305	-8.7356	117.3653	100
+desa melekeok	1	Melekeok Village	2692	7.49567	134.63671	245
+desa north hill	1	North Hill Village	64	18.20542	-63.07847	100
+desa parkcity	0	Desa Parkcity	2312	3.18611	101.62875	422
+desa petaling	0	Desa Petaling	2312	3.08385	101.70895	430
+desa san jose	1	San Jose Village	2143	14.96823	145.61998	418
+desa sandy ground	1	Sandy Ground Village	62	18.20118	-63.08998	245
+desa savave	1	Savave Village	3550	-8.02731	178.31351	278
+desa sonsorol	1	Sonsorol Village	2700	5.32608	132.21943	160
+desa south hill	1	South Hill Village	61	18.19201	-63.08779	100
+desa tanah pasir	1	Sandy Ground Village	62	18.20118	-63.08998	245
+desa tanrake	1	Tanrake Village	3546	-7.24562	177.14511	262
+desa tobi	1	Tobi Village	2699	3.00488	131.12168	173
+desa toga	1	Toga Village	3545	-6.28764	176.31472	243
+desa west end	1	West End Village	56	18.17191	-63.14941	100
+desaguadero	0	Desaguadero	352	-16.56834	-69.03415	394
+	0	Desaguadero	2504	-16.56609	-69.042	373
+desaiganj	0	Desāīganj	1369	20.62354	79.96454	446
+desaignes	0	Désaignes	1020	44.99466	4.51695	306
+desakna	1	Ocna Dejului	2762	47.11581	23.85934	305
+desalin	1	Dessalines	1257	19.26177	-72.51611	526
+desamangalam	0	Dēsamangalam	1379	10.7549	76.23211	392
+desamparados	0	Desamparados	674	9.94727	-84.50626	416
+desana	0	Desana	1467	45.26915	8.35777	301
+desanovacz	1	Dežanovac	1240	45.57056	17.08667	279
+desantne	0	Desantne	3591	45.57422	29.53961	326
+desantnoye	1	Desantne	3591	45.57422	29.53961	326
+desarc	1	Des Arc	3630	34.97704	-91.49513	322
+desarcs	1	Des Arc	3630	34.97704	-91.49513	322
+desarmes	0	Désarmes	1257	18.99345	-72.39058	419
+desaru	1	Bandar Penawar	2303	1.5513	104.226	400
+desau	1	Dessau	752	51.83864	12.24555	483
+desava	1	Dessau	752	51.83864	12.24555	483
+desbiens	0	Desbiens	470	48.41792	-71.9477	302
+desbordesville	1	Impfondo	537	1.61804	18.05981	469
+desborough	0	Desborough	1038	52.44183	-0.82126	403
+desc	1	Deszk	1273	46.21802	20.24322	361
+descalvado	0	Descalvado	373	-21.90389	-47.61944	450
+descanso	0	Descanso	374	-26.82611	-53.50167	393
+	0	Descanso	3656	32.85283	-116.61585	316
+	1	El Descanso	2503	-14.5344	-71.30687	100
+descargamaria	0	Descargamaría	948	40.30446	-6.48666	247
+descarp	2	la Granja d'Escarp	964	41.41667	0.36667	100
+descartes	0	Descartes	1019	46.96667	0.7	359
+deschambault grondines	0	Deschambault-Grondines	470	46.64802	-71.9268	335
+deschowitz	1	Zdzieszowice	2586	50.42482	18.12349	413
+deschutes river vuds	1	Deschutes River Woods	3665	43.99151	-121.35836	371
+deschutes river woods	0	Deschutes River Woods	3665	43.99151	-121.35836	371
+descla	1	Deskle	3113	46.05307	13.61382	311
+descoberto	0	Descoberto	378	-21.45972	-42.9675	369
+	1	Porangatu	381	-13.44083	-49.14861	466
+	2	Santo Antônio do Descoberto	381	-15.93972	-48.255	488
+descornalbou	2	Vilanova d'Escornalbou	964	41.11667	0.93333	100
+descubierta	1	La Descubierta	807	18.57053	-71.72967	374
+dese	0	Dese	1462	45.52962	12.30363	312
+	1	Dessie	971	11.13333	39.63333	543
+	1	Deshaies	1113	16.30672	-61.79435	358
+	2	Piombino Dese	1462	45.60964	11.99416	369
+deseado	1	Puerto Deseado	126	-47.75131	-65.89674	422
+desen sharpje	1	Décines-Charpieu	1020	45.76873	4.95883	439
+desenzano	1	Desenzano del Garda	1466	45.47127	10.53559	436
+desenzano del garda	0	Desenzano del Garda	1466	45.47127	10.53559	436
+desenzano sul lago	1	Desenzano del Garda	1466	45.47127	10.53559	436
+deseronto	0	Deseronto	469	44.20012	-77.04944	328
+desert	2	Palm Desert	3656	33.72255	-116.37697	471
+	2	Louvigné-du-Désert	1022	48.48155	-1.12414	365
+	2	Saint-Mars-du-Désert	1021	47.3645	-1.4101	360
+	2	Saint-Jean du Désert	1026	43.29331	5.42134	328
+	2	Magny-le-Désert	1023	48.57015	-0.32732	312
+desert aire	0	Desert Aire	3663	46.6793	-119.91727	321
+desert edge	0	Desert Edge	3656	33.92417	-116.44139	358
+desert ehjr	1	Desert Aire	3663	46.6793	-119.91727	321
+desert hills	0	Desert Hills	3655	34.5539	-114.37246	335
+desert hot springs	0	Desert Hot Springs	3656	33.96173	-116.50353	445
+desert shores	0	Desert Shores	3656	33.4042	-116.03972	305
+desert shors	1	Desert Shores	3656	33.4042	-116.03972	305
+desert springs	0	Desert Springs	153	-23.71554	133.88768	329
+	1	Piñon Hills	3656	34.43333	-117.64672	386
+desert view highlands	0	Desert View Highlands	3656	34.59082	-118.15257	337
+desertines	0	Désertines	1020	46.35456	2.61924	368
+deserto	2	Feliz Deserto	366	-10.29194	-36.30611	361
+	2	Santana do Deserto	378	-21.95	-43.16639	357
+desesti	0	Deseşti	2771	47.76667	23.85	341
+desfalva	1	Deaj	2754	46.34711	24.40206	314
+desfina	0	Desfína	1127	38.41685	22.52928	325
+desford	0	Desford	1038	52.62598	-1.29395	350
+desghinge	1	Dezghingea	1910	46.42207	28.61791	356
+deshaies	0	Deshaies	1113	16.30672	-61.79435	358
+deshayes	1	Deshaies	1113	16.30672	-61.79435	358
+desherd	1	Decherd	3629	35.2098	-86.07943	339
+deshi	1	Dechy	1016	50.35	3.11667	374
+deshinge	1	Dezghingea	1910	46.42207	28.61791	356
+deshjut river vuds	1	Deschutes River Woods	3665	43.99151	-121.35836	371
+deshlagar	1	Sergokala	2819	42.45384	47.66017	391
+deshlar cross roads	1	Tuscumbia	3617	34.7312	-87.70253	393
+deshler	0	Deshler	3627	41.20755	-83.89911	325
+deshna	1	Dishnā	927	26.12242	32.46749	481
+deshnica	1	Dishnicë	72	40.65139	20.81361	100
+deshnok	1	Deshnoke	1375	27.79836	73.34297	427
+deshnoke	0	Deshnoke	1375	27.79836	73.34297	427
+deshovka	1	Deshovki	2801	54.00192	35.78812	302
+deshovki	0	Deshovki	2801	54.00192	35.78812	302
+deshu	1	Haines	3662	59.23595	-135.44533	324
+deshun	0	Deshun	616	26.18222	109.32028	405
+desi	1	Kocatepe	3465	37.22922	40.16104	100
+	2	Cerreto d'Esi	1472	43.31668	12.98771	354
+desiderio	2	São Desidério	369	-12.36333	-44.97333	453
+desierto del carmen	2	El Carmen (El Desierto del Carmen)	2269	18.92028	-99.55667	302
+desin sharpe	1	Décines-Charpieu	1020	45.76873	4.95883	439
+desinganadu	1	Kollam	1379	8.88113	76.58469	556
+desinic	0	Desinić	1242	46.14861	15.66861	253
+desinich	1	Desinić	1242	46.14861	15.66861	253
+desio	0	Desio	1466	45.61831	9.20249	462
+desir	2	Saint-Désir	1023	49.14056	0.21398	325
+desire	2	Maple Heights-Lake Desire	3663	47.44413	-122.09736	350
+desiz	1	Decize	1025	46.82852	3.46192	382
+desje	1	Dessie	971	11.13333	39.63333	543
+desjovki	1	Deshovki	2801	54.00192	35.78812	302
+desk	1	Deszk	1273	46.21802	20.24322	361
+deska	1	Deszk	1273	46.21802	20.24322	361
+deskanso	1	Descanso	3656	32.85283	-116.61585	316
+deskate	1	Deskáti	1133	39.92422	21.81031	359
+deskati	0	Deskáti	1133	39.92422	21.81031	359
+deskle	0	Deskle	3113	46.05307	13.61382	311
+deslog	1	Desloge	3634	37.87088	-90.52735	369
+desloge	0	Desloge	3634	37.87088	-90.52735	369
+desmarais	2	Wabasca-Desmarais	468	55.96667	-113.85	321
+desmarchais crawford	0	Desmarchais-Crawford	470	45.44554	-73.58163	417
+desmaures	2	Saint-Augustin-de-Desmaures	470	46.74064	-71.45131	424
+desmet	1	De Smet	3646	44.38747	-97.55035	303
+desmoines	1	Des Moines	3663	47.40177	-122.32429	449
+desmond	1	Port Huron	3644	42.97086	-82.42491	447
+desmont	1	Piñon Hills	3656	34.43333	-117.64672	386
+desmontes	2	Los Desmontes	2286	19.95688	-100.7397	301
+desna	0	Desna	3611	50.52207	30.68228	527
+	0	Desna	3607	50.92744	30.76678	384
+	0	Desná	741	50.75987	15.30284	354
+	0	Desna	3592	49.28166	28.54034	312
+	1	Mayskiy	2854	48.99855	140.20624	346
+desna quarter	0	Desna Quarter	3606	51.525	30.76108	278
+desnianskyi	1	Desnyanskyi	3607	51.50631	31.3168	495
+desnianskyi district	1	Desnyanskyi	3607	51.50631	31.3168	495
+desnianskyi kvartal	1	Desna Quarter	3606	51.525	30.76108	278
+desnianskyi raion	1	Desnyanskyi	3607	51.50631	31.3168	495
+desnjanskij	1	Desnyanskyi	3607	51.50631	31.3168	495
+desnjanskij kvartal	1	Desna Quarter	3606	51.525	30.76108	278
+desnjanskij rajon	1	Desna	3611	50.52207	30.68228	527
+	1	Desnyanskyi	3607	51.50631	31.3168	495
+desnogorsk	0	Desnogorsk	2824	54.15077	33.28151	451
+desnoqorsk	1	Desnogorsk	2824	54.15077	33.28151	451
+desnou	2	Loučná nad Desnou	732	50.07433	17.09052	329
+	2	Petrov nad Desnou	732	50.00581	17.04413	310
+desnyanskyi	0	Desnyanskyi	3607	51.50631	31.3168	495
+	1	Desna	3611	50.52207	30.68228	527
+desnyanskyi district	1	Desna	3611	50.52207	30.68228	527
+	1	Desnyanskyi	3607	51.50631	31.3168	495
+desnyanskyi kvartal	1	Desna Quarter	3606	51.525	30.76108	278
+desnyanskyi rayon	1	Desna	3611	50.52207	30.68228	527
+	1	Desnyanskyi	3607	51.50631	31.3168	495
+deso anyar zhongxing	1	Zhongxing New Village	3551	23.95908	120.68516	441
+desojo	0	Desojo	958	42.5879	-2.27438	212
+desoola	1	Desūla	1375	27.53197	76.67934	386
+desoto	0	DeSoto	3618	32.58986	-96.85695	472
+	1	De Soto	3634	38.1395	-90.55513	381
+	1	De Soto	3623	38.97917	-94.96858	378
+	1	De Soto	3633	37.81755	-89.22786	320
+desoto lakes	0	Desoto Lakes	3621	27.37143	-82.48982	356
+desoto lejks	1	Desoto Lakes	3621	27.37143	-82.48982	356
+desovo	0	Desovo	2020	41.46278	21.49111	312
+despacho	2	Bom Despacho	378	-19.73639	-45.25222	474
+despard	0	Despard	3640	39.2887	-80.30592	301
+despatch	0	Despatch	3848	-33.80172	25.46284	460
+despenaderos	0	Despeñaderos	128	-31.81431	-64.29491	375
+despensa	1	La Despensa	2291	25.9917	-109.27234	316
+desphina	1	Desfína	1127	38.41685	22.52928	325
+despi	2	Sant Joan Despí	964	41.36718	2.0574	451
+desplaines station	1	Des Plaines	3633	42.03336	-87.8834	477
+despot sankt iwan	1	Despotovo	2776	45.45983	19.52653	332
+despot sent ivan	1	Despotovo	2776	45.45983	19.52653	332
+despot sveti ivan	1	Despotovo	2776	45.45983	19.52653	332
+despot szent ivan	1	Despotovo	2776	45.45983	19.52653	332
+despotovac	0	Despotovac	2775	44.0925	21.44694	100
+	2	Banatski Despotovac	2776	45.36606	20.66407	330
+despotovats	1	Despotovac	2775	44.0925	21.44694	100
+despotovo	0	Despotovo	2776	45.45983	19.52653	332
+desrobitii minastirea	1	Mânăstirea Caşin	2749	46.15	26.68333	100
+dessa	1	Dessie	971	11.13333	39.63333	543
+	1	Desa	2753	43.86667	23.03333	370
+dessalines	0	Dessalines	1257	19.26177	-72.51611	526
+dessau	0	Dessau	752	51.83864	12.24555	483
+dessau rosslau	1	Dessau	752	51.83864	12.24555	483
+dessavia	1	Dessau	752	51.83864	12.24555	483
+desschel	1	Dessel	255	51.23855	5.11448	341
+desse	1	Dessie	971	11.13333	39.63333	543
+dessel	0	Dessel	255	51.23855	5.11448	341
+desselbrunn	0	Desselbrunn	148	48.02145	13.77027	266
+desselgem	0	Desselgem	255	50.88611	3.35958	372
+desselghem	1	Desselgem	255	50.88611	3.35958	372
+dessendorf	1	Desná	741	50.75987	15.30284	354
+dessenheim	0	Dessenheim	1018	47.97767	7.48891	304
+dessi	1	Dessie	971	11.13333	39.63333	543
+dessie	0	Dessie	971	11.13333	39.63333	543
+dessoilu	1	Essoyla	2820	61.86983	33.14901	352
+dessouk	1	Disūq	920	31.13259	30.64784	517
+dessous	2	Auxon-Dessous	1025	47.3	5.95	306
+dessye	1	Dessie	971	11.13333	39.63333	543
+destampina	1	Itagibá	369	-14.28361	-39.84278	416
+deste	0	Deste	164	38.88375	45.90963	363
+	2	Santa Caterina D'este	1462	45.19583	11.62093	337
+	2	Vighizzolo d'Este	1462	45.17629	11.62471	280
+destedt	0	Destedt	754	52.23801	10.71063	317
+destek	0	Destek	3519	40.84667	36.18306	100
+destelbergen	0	Destelbergen	255	51.05952	3.79899	423
+desteldonck	1	Desteldonk	255	51.12193	3.78705	302
+desteldonk	0	Desteldonk	255	51.12193	3.78705	302
+dester	1	Destin	3621	30.39353	-86.49578	413
+desternik	1	Destrnik	3144	46.49254	15.87893	226
+destero	1	Florianópolis	374	-27.59667	-48.54917	571
+desterro	0	Desterro	359	-7.29056	-37.09389	391
+	1	Florianópolis	374	-27.59667	-48.54917	571
+desterro de entre rios	0	Desterro de Entre Rios	378	-20.66	-44.3325	388
+desterro do mello	1	Desterro do Melo	378	-21.14722	-43.51778	348
+desterro do melo	0	Desterro do Melo	378	-21.14722	-43.51778	348
+destin	0	Destin	3621	30.39353	-86.49578	413
+destino	2	Santa Rita do Novo Destino	381	-15.13528	-49.12028	343
+destrac	2	Caldes d'Estrac	964	41.56667	2.53333	100
+destrehan	0	Destrehan	3625	29.94322	-90.35345	406
+destrekhan	1	Destrehan	3625	29.94322	-90.35345	406
+destretefonds	2	Castelnau-d'Estrétefonds	1027	43.78367	1.35904	350
+destriana	0	Destriana	959	42.32729	-6.09573	286
+destrnik	0	Destrnik	3144	46.49254	15.87893	226
+destrousse	1	La Destrousse	1026	43.37505	5.6056	342
+destrus	1	La Destrousse	1026	43.37505	5.6056	342
+destua	1	Deustua	2504	-15.64134	-70.34838	100
+desua	2	Bhagwānpur Desua	1376	25.81242	85.83818	404
+desula	0	Desūla	1375	27.53197	76.67934	386
+desulo	0	Desulo	1457	40.01462	9.23061	339
+desur	0	Desūr	1363	12.43727	79.48145	373
+desvalls	2	Sant Jordi Desvalls	964	42.06667	2.95	100
+desvern	2	Sant Just Desvern	964	41.38389	2.06758	420
+desvio la escondida	1	La Escondida	121	-27.10554	-59.44603	360
+desvres	0	Desvres	1016	50.66884	1.83478	371
+deszczno	0	Deszczno	2580	52.66988	15.31975	305
+deszk	0	Deszk	1273	46.21802	20.24322	361
+deszka	1	Deszk	1273	46.21802	20.24322	361
+deszna	1	Desna	3607	50.92744	30.76678	384
+desznai keruelet	1	Desna	3611	50.52207	30.68228	527
+desznai kerulet	1	Desna	3611	50.52207	30.68228	527
+deszpot szent ivan	1	Despotovo	2776	45.45983	19.52653	332
+det	1	Det Udom	3355	14.90598	105.07836	455
+det udom	0	Det Udom	3355	14.90598	105.07836	455
+det udon	1	Det Udom	3355	14.90598	105.07836	455
+deta	0	Deta	2767	45.38889	21.22444	380
+detchino	0	Detchino	2801	54.80923	36.3075	369
+dete	0	Dete	3861	-18.61667	26.86667	348
+	2	Casette d'Ete	1472	43.25385	13.68319	352
+	2	Francavilla d'Ete	1472	43.18837	13.54033	285
+detelbakh	1	Dettelbach	747	49.80295	10.16519	384
+detenkhauzen	1	Dettenhausen	748	48.60758	9.10041	373
+detern	0	Detern	754	53.21144	7.66269	343
+detern flecken	1	Detern	754	53.21144	7.66269	343
+detikaha	0	Détikaha	571	9.92581	-5.16847	328
+detina	2	Detiña (San Antonio Detiña)	2269	19.97028	-99.88389	339
+detina san antonio detina	0	Detiña (San Antonio Detiña)	2269	19.97028	-99.88389	339
+detingen an der erms	1	Dettingen an der Erms	748	48.53077	9.34458	397
+detingen pod tekom	1	Dettingen unter Teck	748	48.61667	9.45	375
+detlingen	1	Dötlingen	754	52.93631	8.38157	379
+detmarovice	0	Dětmarovice	742	49.89412	18.46079	366
+detmerode	0	Detmerode	754	52.39016	10.7448	388
+detmold	0	Detmold	751	51.93855	8.87318	487
+detmolda	1	Detmold	751	51.93855	8.87318	487
+detmoldas	1	Detmold	751	51.93855	8.87318	487
+detowal	1	Dittewal	2564	32.5969	73.9905	340
+detrekocsuetoertoek	1	Plavecký Štvrtok	3181	48.37512	16.99863	342
+detrekocsutortok	1	Plavecký Štvrtok	3181	48.37512	16.99863	342
+detroit	0	Detroit	3644	42.33143	-83.04575	581
+detroit beach	0	Detroit Beach	3644	41.93116	-83.32688	332
+detroit bich	1	Detroit Beach	3644	41.93116	-83.32688	332
+detroit ezera	1	Detroit Lakes	3649	46.81718	-95.84533	395
+detroit lakes	0	Detroit Lakes	3649	46.81718	-95.84533	395
+detroit shoreway	0	Detroit-Shoreway	3627	41.47772	-81.72991	424
+detroit shorvej	1	Detroit-Shoreway	3627	41.47772	-81.72991	424
+detroita	1	Detroit	3644	42.33143	-83.04575	581
+detroitas	1	Detroit	3644	42.33143	-83.04575	581
+detroiti	1	Detroit	3644	42.33143	-83.04575	581
+detroitum	1	Detroit	3644	42.33143	-83.04575	581
+detrojt	1	Detroit	3644	42.33143	-83.04575	581
+detrojt bich	1	Detroit Beach	3644	41.93116	-83.32688	332
+detrojt lehjks	1	Detroit Lakes	3649	46.81718	-95.84533	395
+detrojt lejks	1	Detroit Lakes	3649	46.81718	-95.84533	395
+detrojto	1	Detroit	3644	42.33143	-83.04575	581
+detroya	0	Détroya	566	6.68297	-6.82599	346
+detroyt	1	Detroit	3644	42.33143	-83.04575	581
+detsjou	1	Dezhou	622	37.44661	116.36706	583
+detskoye selo	1	Pushkin	2778	59.71417	30.39642	497
+dett	1	Dete	3861	-18.61667	26.86667	348
+detta	1	Deta	2767	45.38889	21.22444	380
+dettelbach	0	Dettelbach	747	49.80295	10.16519	384
+dettelbakh	1	Dettelbach	747	49.80295	10.16519	384
+dettengauzen	1	Dettenhausen	748	48.60758	9.10041	373
+dettenhausen	0	Dettenhausen	748	48.60758	9.10041	373
+dettenkhauzen	1	Dettenhausen	748	48.60758	9.10041	373
+dettighofen	0	Dettighofen	748	47.62333	8.48512	302
+dettingen	0	Dettingen	748	48.26246	9.72161	335	Tübingen Region
+	0	Dettingen	748	47.73367	9.11647	332	Freiburg Region
+	1	Dettingen an der Erms	748	48.53077	9.34458	397
+	1	Dettingen unter Teck	748	48.61667	9.45	375
+dettingen an der erms	0	Dettingen an der Erms	748	48.53077	9.34458	397
+dettingen na ehrmse	1	Dettingen an der Erms	748	48.53077	9.34458	397
+dettingen unter teck	0	Dettingen unter Teck	748	48.61667	9.45	375
+dettingen unter tek	1	Dettingen unter Teck	748	48.61667	9.45	375
+dettsjino	1	Detchino	2801	54.80923	36.3075	369
+dettum	0	Dettum	754	52.17246	10.66807	314
+dettviller	1	Dettwiller	1018	48.75415	7.46633	344
+dettweiler	1	Dettwiller	1018	48.75415	7.46633	344
+dettwiller	0	Dettwiller	1018	48.75415	7.46633	344
+detum	1	Dettum	754	52.17246	10.66807	314
+detung	0	Detung	1296	-8.664	122.2157	100
+detusoko	0	Detusoko	1296	-8.7166	121.7609	100
+detva	0	Detva	3176	48.56082	19.41954	414
+detviler	1	Dettwiller	1018	48.75415	7.46633	344
+deuben	0	Deuben	752	51.10968	12.07259	310
+deuchendorf	0	Deuchendorf	145	47.46593	15.32172	375
+deuerling	0	Deuerling	747	49.0372	11.91045	333
+deuil	1	Deuil-la-Barre	1024	48.97674	2.32722	433
+deuil la barre	0	Deuil-la-Barre	1024	48.97674	2.32722	433
+deukhuri	0	Deukhurī	2435	27.83043	82.72858	100
+deule	2	Quesnoy-sur-Deûle	1016	50.71359	2.99996	381
+deulemont	0	Deûlémont	1016	50.73333	2.95	318
+deulgaon raja	0	Deūlgaon Rāja	1369	20.01757	76.03755	449
+deum bang	1	Doembang Nangbuat	3329	14.83333	100.1	417
+deumoni	1	Domoni	1641	-12.25958	44.52996	409
+deuna	0	Deuna	744	51.3545	10.47439	305
+deurle	0	Deurle	255	51.00411	3.61475	339
+deurne	0	Deurne	255	51.22134	4.46595	490	Provincie Antwerpen
+	0	Deurne	255	51.03907	5.09654	334	Provincie Vlaams-Brabant
+deus	2	Brejo da Madre de Deus	360	-8.14583	-36.37111	471
+	2	Madre de Deus	369	-12.74083	-38.62083	433
+	2	Bairro da Madre de Deus	2672	38.73539	-9.11761	379
+deus de minas	2	Madre de Deus de Minas	378	-21.4825	-44.33028	372
+deusen	0	Deusen	751	51.54413	7.42907	324
+deustia	1	Tauste	956	41.91804	-1.25343	387
+	1	Deustua	2504	-15.64134	-70.34838	100
+deustua	0	Deustua	2504	-15.64134	-70.34838	100
+deuteren	0	Deuteren	2412	51.68667	5.26667	289
+deutsch	1	Kravaře	742	49.93203	18.00472	383
+deutsch alftratautz	1	Frătăuţii Vechi	2734	47.9	25.88333	367
+deutsch altenburg	1	Bad Deutsch-Altenburg	143	48.13425	16.90624	329
+deutsch baja	1	Riđica	2776	45.99088	19.10635	350
+deutsch beneschau	1	Benešov nad Černou	736	48.7294	14.62737	310
+deutsch bogschan	1	Bocşa	2735	45.37333	21.70917	421
+deutsch bokschan	1	Bocşa	2735	45.37333	21.70917	421
+deutsch brod	1	Havlíčkův Brod	739	49.6069	15.57937	437
+deutsch damno	1	Dąbrowa	2586	50.68352	17.74957	305
+deutsch etschka	1	Ečka	2776	45.32328	20.44294	372
+deutsch evern	0	Deutsch Evern	754	53.20057	10.4333	357
+deutsch eylau	1	Iława	2578	53.59601	19.56849	451
+deutsch gabel	1	Jablonné v Podještědí	741	50.76528	14.76052	357
+deutsch goritz	0	Deutsch Goritz	145	46.75083	15.82944	256
+deutsch griffen	0	Deutsch Griffen	147	46.85606	14.07501	256
+deutsch jahrndorf	0	Deutsch Jahrndorf	146	48.0112	17.1062	282
+deutsch jassnik	1	Jeseník nad Odrou	742	49.61194	17.90526	328
+deutsch kaltenbrunn	0	Deutsch Kaltenbrunn	146	47.0888	16.1069	308
+deutsch krone	1	Wałcz	2585	53.27787	16.47122	441
+deutsch lugosch	1	Lugoj	2767	45.68861	21.90306	464
+deutsch modos	1	Jaša Tomić	2776	45.44725	20.85546	356
+deutsch palanka	1	Bačka Palanka	2776	45.24966	19.39664	447
+deutsch pravno	1	Nitrianske Pravno	3180	48.86839	18.63364	349
+deutsch proben	1	Nitrianske Pravno	3180	48.86839	18.63364	349
+deutsch rasselwitz	1	Racławice Śląskie	2586	50.31204	17.77528	321
+deutsch sankt michael	1	Sânmihaiu Român	2767	45.70444	21.08889	364
+deutsch sankt nikolaus	1	Sânnicolau Mare	2767	46.08333	20.63333	411
+deutsch sankt peter	1	Sânpetru German	2746	46.11327	21.04932	329
+deutsch sartscha	1	Sutjeska	2776	45.38312	20.6962	333
+deutsch schuetzen	1	Deutsch Schützen-Eisenberg	146	47.16667	16.45	306
+deutsch schuetzen eisenberg	0	Deutsch Schützen-Eisenberg	146	47.16667	16.45	306
+deutsch schutzen	1	Deutsch Schützen-Eisenberg	146	47.16667	16.45	306
+deutsch schutzen eisenberg	0	Deutsch Schützen-Eisenberg	146	47.16667	16.45	306
+deutsch tschanad	1	Cenad	2767	46.13333	20.58333	363
+deutsch tschernja	1	Srpska Crnja	2776	45.72538	20.69008	374
+deutsch wagram	0	Deutsch-Wagram	143	48.29972	16.56667	397
+deutsch wartenberg	1	Otyń	2580	51.84766	15.71105	308
+deutschdorf	1	Nijemci	1237	45.14028	19.03556	313
+deutschendorf	1	Poprad	3174	49.06144	20.29798	469
+deutscheneck	1	Sompolno	2584	52.38832	18.50282	356
+deutschfeistritz	0	Deutschfeistritz	145	47.19852	15.33623	338
+deutschkreutz	0	Deutschkreutz	146	47.6	16.63333	345
+deutschlandberg	1	Deutschlandsberg	145	46.816	15.215	393
+deutschlandsberg	0	Deutschlandsberg	145	46.816	15.215	393
+	2	Freiland bei Deutschlandsberg	145	46.83333	15.13333	222
+deutschnofen	1	Nova Ponente	1468	46.41404	11.42523	317
+deutschpereg	1	Peregu Mare	2746	46.23333	20.9	325
+deutschschuetzen	1	Deutsch Schützen-Eisenberg	146	47.16667	16.45	306
+deutschschutzen	1	Deutsch Schützen-Eisenberg	146	47.16667	16.45	306
+deutschwachenheim	1	Stanišić	2776	45.93895	19.16709	374
+deutweg	1	Mattenbach (Kreis 7) / Deutweg	543	47.49419	8.73948	347
+deutz	0	Deutz	751	50.93463	6.97495	388
+deutzen	0	Deutzen	745	51.11217	12.42541	334
+deutzeni vald	1	Deutzen	745	51.11217	12.42541	334
+deux	2	Monoko Zohi Deux	566	7.06992	-6.84476	412
+	2	Entre-Deux	2732	-21.23333	55.46667	385
+deux acren	0	Deux-Acren	256	50.73026	3.85315	359
+deux alpes	2	Les Deux Alpes	1020	45.0116	6.12548	318
+deux guiers	2	Entre-Deux-Guiers	1020	45.43061	5.75209	321
+deux jumeaux	2	Saint-Jean-les-Deux-Jumeaux	1024	48.9514	3.01959	313
+deux montagnes	0	Deux-Montagnes	470	45.53455	-73.90168	424
+deux ponts	1	Zweibrücken	749	49.24686	7.36977	455
+dev	2	Rakhabh Dev	1375	24.07564	73.69304	396
+deva	0	Deva	2751	45.88333	22.9	483
+	1	Chester	1038	53.1905	-2.89189	496
+	1	Deba	960	43.29571	-2.35213	372
+deva i romania	1	Deva	2751	45.88333	22.9	483
+devadanapatti	0	Devadanapatti	1363	10.14673	77.6439	429
+devadanappatti	1	Devadanapatti	1363	10.14673	77.6439	429
+devadurga	0	Devadurga	1370	16.42314	76.93577	446
+devadzhak	1	Dowagiac	3644	41.98421	-86.10862	377
+devajn	1	Devine	3618	29.13996	-98.90531	367
+devakapuram	1	Devikāpuram	1363	12.49807	79.25308	399
+devakotai	1	Devakottai	1363	9.94704	78.8233	471
+devakottai	0	Devakottai	1363	9.94704	78.8233	471
+devanahalli	0	Devanahalli	1370	13.24655	77.71183	445
+devanesti	1	Dévaványa	1269	47.03333	20.96667	394
+devangere	1	Davangere	1370	14.46693	75.92694	564
+devanha	1	Aberdeen	1039	57.14369	-2.09814	530
+devanhalli	1	Devanahalli	1370	13.24655	77.71183	445
+devant nancy	2	Laneuveville-devant-Nancy	1018	48.65659	6.22658	371
+	2	Fléville-devant-Nancy	1018	48.62495	6.20325	343
+devant romont	2	Vuisternens-devant-Romont	555	46.65312	6.92958	100
+devant virton	2	Meix-devant-Virton	256	49.60581	5.48045	342
+devaprayag	0	Devaprayāg	1381	30.14603	78.60272	333
+devapur	0	Devāpur	1367	19.04426	79.34989	399
+devark	1	Debark’	971	13.15611	37.89806	467
+devarkonda	0	Devarkonda	1367	16.69186	78.92073	447
+devarshola	0	Devarshola	1363	11.54366	76.44037	440
+devas	1	Dewas	1377	22.96585	76.05526	546
+devasthanam	0	Devasthanam	1363	12.66833	78.5822	370
+devavanja	1	Dévaványa	1269	47.03333	20.96667	394
+devavanya	0	Dévaványa	1269	47.03333	20.96667	394
+devdelijad	1	Gevgelija	2069	41.14289	22.50108	432
+devecey	0	Devecey	1025	47.32169	6.019	318
+devecher	1	Devecser	1279	47.10316	17.43802	371
+devecikonagi	0	Devecikonağı	3483	39.91486	28.56176	100
+devecser	0	Devecser	1279	47.10316	17.43802	371
+devedzhi	1	Dyviziya	3591	45.94382	29.96516	332
+devei	1	Dewey	3638	36.79592	-95.93554	355
+devei khamboldt	1	Dewey-Humboldt	3655	34.53	-112.24222	359
+devejvill	1	Deweyville	3618	30.29771	-93.7435	301
+develi	0	Develi	3474	38.39056	35.49222	455
+deven	1	Devín	3181	48.17444	16.98418	333
+devendranagar	0	Devendranagar	1377	24.61688	80.37889	411
+devenport	1	Devonport	157	-41.17695	146.35152	442
+	1	Davenport	3621	28.1614	-81.60174	355
+devens	0	Devens	3642	42.5447	-71.61318	327
+deventer	0	Deventer	2407	52.255	6.16389	499
+deventeris	1	Deventer	2407	52.255	6.16389	499
+deveny	1	Devín	3181	48.17444	16.98418	333
+devenyujfalu	1	Devínska Nová Ves	3181	48.20711	16.9786	423
+dever inder bug	0	Dever Inder Bug	1362	34.45581	74.45072	404
+devera niheliya	2	Dêrelûk Devera Nihêliya	1398	37.05598	43.65188	465
+devergennesburg	1	Vergennes	3654	44.16728	-73.25401	342
+devergensburg	1	Vergennes	3654	44.16728	-73.25401	342
+devesel	0	Devesel	2763	44.46889	22.66722	355
+deveselu	0	Deveselu	2733	44.06667	24.38333	352
+	1	Devesel	2763	44.46889	22.66722	355
+deveselul	1	Deveselu	2733	44.06667	24.38333	352
+devetak	0	Devetak	234	44.55058	18.4568	334
+devgad baria	1	Devgadh Bāriya	1378	22.70517	73.90882	432
+devgadh bariya	0	Devgadh Bāriya	1378	22.70517	73.90882	432
+devgarh	0	Devgarh	1375	25.52533	73.90812	425
+devi	1	Davie	3621	26.06287	-80.2331	500
+	2	Naina Devi	1368	31.30603	76.53639	308
+deviatyi mikroraion	1	Mikrorayon IX	3598	48.88183	36.29836	309
+devica	1	Devitsa	2780	51.63505	38.95607	364
+devichki	1	Divychky	3606	50.07508	31.27645	100
+devidhi	1	Gjerbës	76	40.62917	20.25111	292
+devidsvill	1	Davidsville	3639	40.22702	-78.93641	306
+devikapuram	0	Devikāpuram	1363	12.49807	79.25308	399
+devil hills	2	Kill Devil Hills	3636	36.03072	-75.67601	385
+devill	1	Deville	3625	31.3574	-92.16541	325
+deville	0	Deville	3625	31.3574	-92.16541	325
+	0	Deville	1018	49.87893	4.7061	307
+	1	Déville-lès-Rouen	1023	49.46942	1.05214	402
+deville les rouen	0	Déville-lès-Rouen	1023	49.46942	1.05214	402
+devils halfacre	1	Stamford	3645	42.4073	-74.61432	303
+devils lake	0	Devils Lake	3650	48.11278	-98.86512	387
+	2	Manitou Beach-Devils Lake	3644	41.97565	-84.28616	331
+devils lejk	1	Devils Lake	3650	48.11278	-98.86512	387
+devils race track	1	Sewickley	3639	40.53646	-80.1845	358
+devin	0	Devin	272	41.74327	24.40003	387
+	0	Devín	3181	48.17444	16.98418	333
+	1	Devine	3618	29.13996	-98.90531	367
+	1	Duino	1464	45.77342	13.60436	314
+devine	0	Devine	3618	29.13996	-98.90531	367
+	1	Devin	272	41.74327	24.40003	387
+devinska nova ves	0	Devínska Nová Ves	3181	48.20711	16.9786	423
+devinskanova vesmlyl	1	Devínska Nová Ves	3181	48.20711	16.9786	423
+devinuvara	1	Devinuwara	1770	5.92825	80.5888	465
+devinuwara	0	Devinuwara	1770	5.92825	80.5888	465
+devipatam	1	Devipattinam	1363	9.47763	78.89558	406
+devipattana	1	Devipattinam	1363	9.47763	78.89558	406
+devipattanam	1	Devipattinam	1363	9.47763	78.89558	406
+devipattinam	0	Devipattinam	1363	9.47763	78.89558	406
+devir	1	Az̧ Z̧āhirīyah	2669	31.40967	34.97329	444
+	1	Dvira	1334	31.41222	34.8254	308
+devira	1	Dvira	1334	31.41222	34.8254	308
+devis	1	Davis	3656	38.54491	-121.74052	483
+devises	1	Due West	3628	34.33345	-82.3879	310
+devises corner	1	Due West	3628	34.33345	-82.3879	310
+devison	1	Davison	3644	43.03475	-83.51801	370
+devit	1	DeWitt	3644	42.84226	-84.56915	367
+	1	De Witt	3630	34.29288	-91.3379	352
+devitsa	0	Devitsa	2780	51.63505	38.95607	364
+devitt	1	DeWitt	3644	42.84226	-84.56915	367
+devizes	0	Devizes	1038	51.35084	-1.99421	423
+devjatij mikrorajon	1	Mikrorayon IX	3598	48.88183	36.29836	309
+devkar	1	Deokar	1382	21.56667	81.31667	380
+devkar ehvla	1	Tolstoy-Yurt	2794	43.4444	45.7794	389
+devkar elva	1	Tolstoy-Yurt	2794	43.4444	45.7794	389
+devladove	0	Devladove	3588	48.10316	33.75469	100
+devladovo	1	Devladove	3588	48.10316	33.75469	100
+devlali pravra	1	Deolali	1369	19.47393	74.62063	449
+devlet sah	1	Dowlat Shāh	43	34.9504	70.07102	100
+devletabad	1	Dowlatābād	22	36.98821	66.82069	100
+	1	Dowlatābād	18	36.43259	64.92071	100
+devletagach	1	Delen	3591	45.91525	29.19656	332
+devletiyar	1	Dowlatyār	30	34.55132	65.79302	100
+devli	1	Deoli	1375	25.75728	75.37991	434
+devne	1	Devnya	271	43.22222	27.56944	391
+devnja	1	Devnya	271	43.22222	27.56944	391
+devnya	0	Devnya	271	43.22222	27.56944	391
+devo	1	Batangafo	521	7.30082	18.2833	438
+devol	1	Devola	3627	39.47369	-81.47901	343
+devola	0	Devola	3627	39.47369	-81.47901	343
+devon	0	Devon	3841	-26.35576	28.77837	406
+	0	Devon	468	53.36683	-113.73533	382
+	0	Devon	3639	40.04928	-75.42908	318
+	0	Devon	477	45.96378	-66.61696	317
+	2	North Devon	477	45.97081	-66.63255	322
+devon meadows	0	Devon Meadows	156	-38.16667	145.3	290
+devondale	1	Graymoor-Devondale	3624	38.27313	-85.62302	347
+devonport	0	Devonport	157	-41.17695	146.35152	442
+	2	East Devonport	157	-41.18792	146.3866	360
+devonporta	1	Devonport	157	-41.17695	146.35152	442
+devonportas	1	Devonport	157	-41.17695	146.35152	442
+devonshire parish	0	Devonshire Parish	334	32.30582	-64.7575	387
+devoto	0	Devoto	128	-31.40167	-62.30622	375
+devr	1	Desvres	1016	50.66884	1.83478	371
+devrek	0	Devrek	3504	41.21917	31.95583	439
+devrekani	0	Devrekani	3525	41.60303	33.83922	382
+devrieg	1	Drefféac	1021	47.476	-2.05783	316
+devrukh	0	Devrukh	1369	17.06715	73.61518	410
+devsar	0	Devsar	1378	20.78507	72.98398	402
+	1	Patha Deōsar	1362	33.63401	75.07186	399
+devyatka	1	Zheleznogorsk	2838	56.25109	93.53142	497
+devyatkino	2	Novoye Devyatkino	2826	60.06364	30.48328	404
+devyatogo maya	1	Mayskiy	2806	53.96216	38.21165	331
+devyatyi mikrorayon	1	Mikrorayon IX	3598	48.88183	36.29836	309
+dewa	0	Dewā	1366	27.03621	81.16692	416
+dewaim	1	Ad Douiem	2915	14.0012	32.3116	494
+dewake	0	Déwaké	569	4.8002	-7.45821	326
+dewanpasa	1	Dharmaragar	1388	24.34911	92.13139	394
+dewart	0	Dewart	3639	41.10925	-76.87663	317
+dewas	0	Dewas	1377	22.96585	76.05526	546
+dewdney east	0	Dewdney East	473	50.45428	-104.54671	397
+dewedgi	1	Dyviziya	3591	45.94382	29.96516	332
+dewele	0	Dewelē	966	11.03472	42.63139	353
+dewetscher	1	Devecser	1279	47.10316	17.43802	371
+dewetsdorp	0	Dewetsdorp	3844	-29.58274	26.66511	406
+dewey	0	Dewey	3638	36.79592	-95.93554	355
+	1	Wasco	3656	35.59412	-119.34095	442
+	1	Dewey-Humboldt	3655	34.53	-112.24222	359
+	1	Culebra	2631	18.30301	-65.30099	317
+	1	Eureka	3664	48.87996	-115.0535	304
+dewey humboldt	0	Dewey-Humboldt	3655	34.53	-112.24222	359
+deweyville	0	Deweyville	3618	30.29771	-93.7435	301
+	1	Wasco	3656	35.59412	-119.34095	442
+	1	Eureka	3664	48.87996	-115.0535	304
+dewhe	1	Doha	2724	25.28545	51.53096	584
+dewin	1	Devin	272	41.74327	24.40003	387
+dewing park	1	Saranap	3656	37.88492	-122.07607	372
+dewinuwara	1	Devinuwara	1770	5.92825	80.5888	465
+dewises	1	Due West	3628	34.33345	-82.3879	310
+dewises corner	1	Due West	3628	34.33345	-82.3879	310
+dewiss corner	1	Due West	3628	34.33345	-82.3879	310
+dewitt	0	DeWitt	3644	42.84226	-84.56915	367
+	1	De Witt	3648	41.82336	-90.53819	372
+	1	De Witt	3630	34.29288	-91.3379	352
+	1	Due West	3628	34.33345	-82.3879	310
+dewitts	1	Due West	3628	34.33345	-82.3879	310
+dewitts corner	1	Due West	3628	34.33345	-82.3879	310
+dewnja	1	Devnya	271	43.22222	27.56944	391
+dewrige	1	Divriği	3456	39.371	38.1137	412
+dewsbury	0	Dewsbury	1038	53.69076	-1.62907	479
+dewundara	1	Devinuwara	1770	5.92825	80.5888	465
+dexa ataga	1	Novyye Atagi	2794	43.13528	45.77306	394
+dexheim	0	Dexheim	749	49.84722	8.31667	319
+dexing	0	Dexing	635	28.95364	117.57281	100
+dexter	0	Dexter	3634	36.79589	-89.95787	390
+	0	Dexter	3644	42.33834	-83.88954	361
+	0	Dexter	3643	45.02395	-69.28977	334
+	0	Dexter	3657	33.19733	-104.37302	311
+	0	Dexter	3645	44.00784	-76.04437	304
+	1	Ellington	3641	41.90399	-72.46981	417
+dextho de victoria	0	Déxtho de Victoria	2273	20.32528	-99.02389	316
+dey	1	Deyang	614	31.13019	104.38198	587
+dey oboguie	0	Dey-Oboguié	578	6.0044	-4.25499	308
+deyan	1	Deyang	614	31.13019	104.38198	587
+deyanatpur	1	Rāipur	248	23.0391	90.76808	481
+deyang	0	Deyang	614	31.13019	104.38198	587
+deyang sichuan	2	Mianzhu – Deyang – Sichuan	614	31.33786	104.22057	571
+deyhuk	0	Deyhūk	1437	33.29399	57.51859	347
+deylam	1	Bandar-e Deylam	1440	30.0542	50.159	441
+deylaman	0	Deylamān	1421	36.88887	49.90568	324
+deynau	1	Denov	3692	38.26746	67.89886	489
+	1	Dänew	3418	39.26284	63.18429	419
+deynze	1	Deinze	255	50.98175	3.53096	447
+deyr	1	Bandar-e Deyr	1440	27.8399	51.9378	438
+deyr az zor	1	Deir ez-Zor	3268	35.33588	40.14084	543
+deyr el asad	1	Deir el Asad	1331	32.9362	35.26383	410
+deyr el zor	1	Deir ez-Zor	3268	35.33588	40.14084	543
+deyr hana	1	Deir Ḥannā	1331	32.86196	35.36365	403
+deyrans	2	Saint-Médard-d'Eyrans	1015	44.71667	-0.51667	344
+deyrizor	1	Deir ez-Zor	3268	35.33588	40.14084	543
+deysbrook	0	Deysbrook	1038	53.43333	-2.88333	365
+deyskoye	0	Deyskoye	2804	43.47546	44.16182	368
+deyventer	1	Deventer	2407	52.255	6.16389	499
+deyvillers	0	Deyvillers	1018	48.20013	6.51533	317
+dez	1	Deir ez-Zor	3268	35.33588	40.14084	543
+	1	Dieuze	1018	48.81263	6.7178	362
+dez allemands	1	Des Allemands	3625	29.82382	-90.47508	340
+dez e kord	1	Dezhkord	1441	30.72077	51.95906	359
+dez gerd	1	Dezhkord	1441	30.72077	51.95906	359
+dez kard	1	Dezhkord	1441	30.72077	51.95906	359
+dez kord	1	Dezhkord	1441	30.72077	51.95906	359
+deza	0	Deza	959	41.46373	-2.02046	255
+	2	Bālā Dezā	1419	36.51084	53.07402	356
+	2	Pā’īn Dezā	1419	36.53006	53.08001	329
+dezak	0	Dezak	1435	32.08056	50.9636	347
+dezanovac	0	Dežanovac	1240	45.57056	17.08667	279
+dezas	1	Dej	2762	47.15	23.86667	458
+dezencano del garda	1	Desenzano del Garda	1466	45.47127	10.53559	436
+dezert edz	1	Desert Edge	3656	33.92417	-116.44139	358
+dezert edzh	1	Desert Edge	3656	33.92417	-116.44139	358
+dezert ejr	1	Desert Aire	3663	46.6793	-119.91727	321
+dezert er	1	Desert Aire	3663	46.6793	-119.91727	321
+dezert got springs	1	Desert Hot Springs	3656	33.96173	-116.50353	445
+dezert khils	1	Desert Hills	3655	34.5539	-114.37246	335
+dezert khot springs	1	Desert Hot Springs	3656	33.96173	-116.50353	445
+dezert shors	1	Desert Shores	3656	33.4042	-116.03972	305
+dezert vju gajlends	1	Desert View Highlands	3656	34.59082	-118.15257	337
+dezert vju khajlands	1	Desert View Highlands	3656	34.59082	-118.15257	337
+dezert vju khajlends	1	Desert View Highlands	3656	34.59082	-118.15257	337
+dezert vuju gajlends	1	Desert View Highlands	3656	34.59082	-118.15257	337
+dezesseis de novembro	0	Dezesseis de Novembro	380	-28.22528	-55.04583	340
+dezfoul	1	Dezful	1417	32.38114	48.40581	542
+dezful	0	Dezful	1417	32.38114	48.40581	542
+dezghinge	1	Dezghingea	1910	46.42207	28.61791	356
+dezghingea	0	Dezghingea	1910	46.42207	28.61791	356
+dezgindzhe	1	Dezghingea	1910	46.42207	28.61791	356
+dezginzha	1	Dezghingea	1910	46.42207	28.61791	356
+dezginzhe	1	Dezghingea	1910	46.42207	28.61791	356
+dezh	1	Dej	2762	47.15	23.86667	458
+	2	Shāhīn Dezh	1422	36.6793	46.5669	462
+dezh shahpur	1	Marīvān	1423	35.51829	46.18298	514
+dezh shapoor	1	Marīvān	1423	35.51829	46.18298	514
+dezhkord	0	Dezhkord	1441	30.72077	51.95906	359
+dezhli	1	Dégelis	470	47.54734	-68.64309	346
+dezhou	0	Dezhou	622	37.44661	116.36706	583
+	0	Dezhou	614	27.40809	102.18001	100
+dezidougou	0	Dézidougou	573	7.73139	-4.26861	303
+dezio	1	Desio	1466	45.61831	9.20249	462
+dezmer	1	Dezmir	2762	46.76475	23.72451	306
+dezmir	0	Dezmir	2762	46.76475	23.72451	306
+dezmiru	1	Dezmir	2762	46.76475	23.72451	306
+dezna	0	Dezna	2746	46.4	22.25	317
+dezra	0	Dézra	566	7.54449	-6.36244	352
+dezurt khot springs	1	Desert Hot Springs	3656	33.96173	-116.50353	445
+dezzelino	2	Romano d'Ezzelino	1462	45.77902	11.76657	410
+deҳai blowing point	1	Blowing Point Village	68	18.17648	-63.09375	298
+deҳai east end	1	East End Village	67	18.23333	-63	283
+deҳai north hill	1	North Hill Village	64	18.20542	-63.07847	100
+deҳai san khose	1	San Jose Village	2143	14.96823	145.61998	418
+deҳai sandy ground	1	Sandy Ground Village	62	18.20118	-63.08998	245
+deҳai south hill	1	South Hill Village	61	18.19201	-63.08779	100
+deҳai west end	1	West End Village	56	18.17191	-63.14941	100
+deልcevo	1	Delcevo	2085	41.96722	22.76944	424
+deልvina	1	Delvinë	70	39.95111	20.09778	379
+deምbeni	1	Dembeni	3828	-12.8436	45.18436	401
+dfa	1	Shangluo	621	33.86667	109.93056	573
+dfi	1	Defiance	3627	41.28449	-84.35578	422
+dfw	1	Dallas	3618	32.78306	-96.80667	612
+dga	1	Dangriga	464	16.9697	-88.23313	400
+dgaka	1	Dhaka	249	23.7104	90.40744	732
+dgc	1	Degeh Bur	966	8.22056	43.55722	467
+dge	1	Mudgee	155	-32.59426	149.5871	406
+dgh	1	Deoghar	1389	24.48983	86.69902	531
+dgheyay kaq	1	Anchorage	3662	61.21806	-149.90028	546
+dgieppe	1	Dieppe	1023	49.9216	1.07772	455
+dgn	1	Dahlgren	3619	38.33124	-77.05109	343
+dgo	1	Victoria de Durango	2292	24.02032	-104.65756	571
+dgp	1	Daugavpils	1867	55.88333	26.53333	489
+dgr	1	Dargaville	2459	-35.93333	173.88333	371
+dgt	1	Dumaguete	2550	9.30646	123.30769	506
+dgu	1	Dédougou	263	12.4636	-3.46075	480
+dgw	1	Douglas	3666	42.75969	-105.38221	382
+dha	1	Dhahran	2869	26.28864	50.11396	500
+dha chin	1	Samut Sakhon	3388	13.54753	100.27362	480
+dha khanohn	1	Tha Khanon	3314	9.0302	98.95286	386
+dha khanun	1	Thong Pha Phum	3319	14.74345	98.63101	100
+dha roea	1	Tha Ruea	3373	14.56739	100.72598	428
+dha sohis	1	Daḩasuways	3802	15.72389	50.72944	100
+dha wung	1	Tha Wung	3344	14.81196	100.50309	100
+dhaain	1	Az̧ Z̧a‘āyin	2730	25.57744	51.48306	474
+dhaan	1	Az̧ Z̧a‘āyin	2730	25.57744	51.48306	474
+dhab pud	1	Thap Put	3334	8.51625	98.63972	100
+dhab sake	1	Thap Sakae	3318	11.49964	99.6217	100
+dhaba	1	Duba	2868	27.35134	35.69014	434
+dhabad	0	Dhabad	3227	6.43167	46.46194	456
+dhabat	1	Dhabad	3227	6.43167	46.46194	456
+dhabbad	1	Dhabad	3227	6.43167	46.46194	456
+dhabi	2	Abu Dhabi	11	24.45118	54.39696	656
+dhadar	1	Dadhar	2568	29.47489	67.65167	424
+dhadhion	1	Amfíkleia	1127	38.63912	22.59171	348
+dhafni	0	Dhafní	1130	37.95002	23.73437	436
+dhagaxbuur	1	Degeh Bur	966	8.22056	43.55722	467
+dhahab	1	Dahab	923	28.48208	34.49505	390
+	2	Mahd adh Dhahab	2866	23.49966	40.88408	431
+dhahaban	0	Dhahabān	2865	18.09976	41.61605	398
+dhahara	1	Ad Dir‘īyah	2874	24.75187	46.53874	479
+dhahi	1	Aḑ Ḑaḩī	3817	15.21518	43.0702	100
+	2	ALdinigila wad dhahi	2915	13.88232	32.37714	418
+dhahiriya	1	Az̧ Z̧āhirīyah	2669	31.40967	34.97329	444
+dhahram	1	Dhahran	2869	26.28864	50.11396	500
+dhahran	0	Dhahran	2869	26.28864	50.11396	500
+dhai hmoeang	1	Thai Mueang	3334	8.39914	98.26061	100
+dhaid	1	Adh Dhayd	12	25.28812	55.88157	430
+dhaine	2	Bois-d'Haine	256	50.5018	4.21555	365
+dhajang	1	Ban Lat	3323	13.0515	99.91701	100
+dhak	2	Aujla Dhak	1383	31.13943	75.89487	307
+dhaka	0	Dhaka	249	23.7104	90.40744	732
+	0	Dhāka	1376	26.67479	85.16698	462
+dhaki	0	Dhāki	1383	32.25694	75.62596	362
+dhakuakhana	0	Dhakuākhanā	1386	27.20114	94.45712	413
+dhala	1	Aḑ Ḑāli‘	3806	13.69572	44.73137	417
+dhalavoipuram	1	Dalavaypuram	1363	9.39182	77.4977	374
+dhale	1	Aḑ Ḑāli‘	3806	13.69572	44.73137	417
+dhali	0	Dhali	1363	10.51049	77.18806	381
+	1	Dáli	726	35.02294	33.42195	409
+	1	Tha Li	3350	17.62355	101.42099	100
+dhalie	1	Aḑ Ḑāli‘	3806	13.69572	44.73137	417
+dhaliwal	0	Dhāliwāl	1383	31.17079	75.59525	350
+dhaliyur	1	Talaiyūr	1363	11.01016	76.84896	406
+dham	2	Chitrakoot Dham	1366	25.21473	80.91645	437
+dhamaka	1	Tha Maka	3319	13.92081	99.76553	100	13.92° N 99.77° E
+dhamalas	1	Troizína	1130	37.49727	23.36295	367
+dhamanagar	0	Dhamanagar	1387	20.9167	86.45	436
+dhamar	0	Dhamār	3808	14.54274	44.40514	520
+dhamas	0	Dhamas	3221	3.15296	41.33565	443
+dhamaso	1	Dhamas	3221	3.15296	41.33565	443
+dhamda	0	Dhamda	1382	21.45	81.31667	400
+dhamdha	1	Dhamda	1382	21.45	81.31667	400
+dhamnod	0	Dhāmnod	1377	22.20928	75.47057	451
+dhampur	0	Dhāmpur	1366	29.30883	78.51083	470
+dhamtari	0	Dhamtari	1382	20.70718	81.54874	501
+dhana	0	Dhāna	1377	23.74697	78.86234	403
+dhanabad	1	Dhanbad	1389	23.79759	86.42992	608
+dhanaid	0	Dhanāid	249	23.94926	90.31472	386
+dhanal	0	Dhānal	1369	21.15141	79.5424	380
+dhanaula	0	Dhanaula	1383	30.28216	75.57341	430
+dhanaura	0	Dhanaura	1366	28.95912	78.25629	445
+dhanbad	0	Dhanbad	1389	23.79759	86.42992	608
+dhanbaid	1	Dhanbad	1389	23.79759	86.42992	608
+dhanda	0	Dhanda	1383	31.11595	75.74837	321
+dhandhuka	0	Dhandhuka	1378	22.38185	71.98664	451
+dhanegaon	0	Dhanegaon	1369	19.12726	77.33705	399
