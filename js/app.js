@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: MIT
 import {
-  SIZES, THEMES, LETTERING, MIN_HALF, loadData, layout, clampView, draw, canvasPen,
+  SIZES, THEMES, LETTERING, LAYOUTS, MIN_HALF, loadData, layout, clampView, draw, canvasPen,
   toLatLon, fromLatLon, missingGlyphs, scaleOf, coordinates, simplify,
 } from './scene.js';
 import { makePNG, makePDF, makeSVG, pixelSize } from './export.js';
@@ -18,7 +18,7 @@ const PLACES = [ // name, lat, lon, half width in metres
   ['Whole city', 52.2350, 21.0150, 12500, 'Miasto stołeczne'],
 ];
 const DEFAULTS = {
-  title: 'Warszawa', subtitle: 'Śródmieście', autoSubtitle: true, lettering: 'didone', theme: 'ivory',
+  title: 'Warszawa', subtitle: 'Śródmieście', autoSubtitle: true, layout: 'gallery', lettering: 'didone', theme: 'ivory',
   size: 'a3', landscape: false, border: true, marker: false, dpi: 300, lat: 52.2330, lon: 21.0160, half: 3000,
 };
 
@@ -36,6 +36,9 @@ function restore() {
   if (!Object.hasOwn(SIZES, s.size)) s.size = DEFAULTS.size;
   if (!Object.hasOwn(THEMES, s.theme)) s.theme = DEFAULTS.theme;
   if (!Object.hasOwn(LETTERING, s.lettering)) s.lettering = DEFAULTS.lettering;
+  // Posters saved before there was a choice were all Classic, and stay so.
+  if (!Object.hasOwn(saved, 'layout') && Object.keys(DEFAULTS).some((k) => Object.hasOwn(saved, k))) s.layout = 'classic';
+  if (!Object.hasOwn(LAYOUTS, s.layout)) s.layout = DEFAULTS.layout;
   if (![150, 300].includes(s.dpi)) s.dpi = DEFAULTS.dpi;
   const p = saved.place;
   if (p && Number.isFinite(p.lat) && Number.isFinite(p.lon) && Math.abs(p.lat) <= 90 && Math.abs(p.lon) <= 180) {
@@ -66,7 +69,18 @@ function set(change, { moving = false } = {}) {
   schedule(moving);
 }
 
+/** Change the layout without losing the place. Near the edge of the Warsaw map a layout may need the
+ *  frame nudged; going on to another layout starts again from where the frame was put by hand. */
+let put = null, nudged = null;
+function setLayout(layout) {
+  const same = (v) => v && ['cx', 'cy', 'half'].every((k) => v[k] === state[k]);
+  if (!same(nudged)) put = { cx: state.cx, cy: state.cy, half: state.half };
+  set({ layout, ...put });
+  nudged = { cx: state.cx, cy: state.cy, half: state.half };
+}
+
 function syncOutputs(max) {
+  drawMinis();
   syncExport();
   $('span').disabled = !data;
   const km = (state.half * 2) / 1000, text = `${km < 10 ? km.toFixed(1) : Math.round(km)} km`;
@@ -74,7 +88,7 @@ function syncOutputs(max) {
   $('span').setAttribute('aria-valuetext', text);
   $('span-out').textContent = `${text} · 1:${scaleOf(state).toLocaleString('en-GB')}`;
   const [lat, lon] = data ? toLatLon(data.meta.origin, state.cx, state.cy) : [0, 0];
-  $('poster').setAttribute('aria-label', !data ? 'Poster preview, no map loaded' : `Poster preview: “${state.title}”, ${THEMES[state.theme].name} theme, ${text} of streets around ${coordinates(lat, lon, ', ')}`);
+  $('poster').setAttribute('aria-label', !data ? 'Poster preview, no map loaded' : `Poster preview: “${state.title}”, ${THEMES[state.theme].name} theme, ${state.layout === 'classic' ? '' : `${LAYOUTS[state.layout].name} layout, `}${text} of streets around ${coordinates(lat, lon, ', ')}`);
   const bad = missingGlyphs(home.type, state.title + state.subtitle);
   const note = bad.length ? `The poster typefaces have no ${bad.map((c) => `“${c}”`).join(', ')}, so ${bad.length > 1 ? 'they are' : 'it is'} left out. Latin letters, including Polish, all work.` : '';
   if ($('glyph-note').textContent !== note) $('glyph-note').textContent = note;
@@ -87,7 +101,7 @@ function syncOutputs(max) {
 function syncInputs() {
   for (const id of ['title', 'subtitle', 'size', 'dpi']) $(id).value = state[id];
   for (const id of ['landscape', 'border', 'marker']) $(id).checked = state[id];
-  for (const id of ['theme', 'lettering']) document.querySelector(`input[name=${id}][value=${state[id]}]`).checked = true;
+  for (const id of ['layout', 'theme', 'lettering']) document.querySelector(`input[name=${id}][value=${state[id]}]`).checked = true;
 }
 
 /* ---------- preview ---------- */
@@ -110,7 +124,7 @@ function fit() {
 function render(quick) {
   if (!data) return;
   const { L, scale } = fit();
-  if (quick && cached && cached.scale === scale) {
+  if (quick && cached && cached.scale === scale && cached.layout === state.layout) {
     // While the map is moving, slide the last full drawing; redraw when it rests.
     const k = cached.half / state.half, m = L.map, T = THEMES[state.theme], mm = m.w / 2 / state.half;
     ctx.setTransform(1, 0, 0, 1, 0, 0);
@@ -123,17 +137,24 @@ function render(quick) {
     ctx.drawImage(cache, m.x * scale, m.y * scale, m.w * scale, m.h * scale, cx - (m.w * k) / 2, cy - (m.h * k) / 2, m.w * k, m.h * k);
     ctx.restore();
     ctx.fillStyle = T.bg; ctx.fillRect(0, m.y + m.h, L.w, L.h);
+    if (L.head) ctx.fillRect(0, 0, L.w, L.head); // the masthead carries the coordinates
     draw(canvasPen(ctx, scale), state, data, null, { skipMap: true });
     return;
   }
   const t = performance.now();
   // The dot stays put while the map moves, so it is kept out of the cached drawing.
   draw(canvasPen(ctx, scale), { ...state, marker: false }, data);
+  // The sheet can end inside the last row and column. Fill them last: a larger sheet fill first would
+  // let the graphics card round pixels elsewhere differently from one repaint to the next.
+  ctx.setTransform(1, 0, 0, 1, 0, 0);
+  ctx.fillStyle = THEMES[state.theme].bg;
+  ctx.fillRect(0, canvas.height - 1, canvas.width, 1);
+  if (state.border) ctx.fillRect(canvas.width - 1, 0, 1, canvas.height);
   cache.width = canvas.width; cache.height = canvas.height;
   cache.getContext('2d', { alpha: false }).drawImage(canvas, 0, 0);
   if (state.marker) draw(canvasPen(ctx, scale), state, data, null, { skipMap: true });
   cost = performance.now() - t;
-  cached = { scale, half: state.half, cx: state.cx, cy: state.cy };
+  cached = { scale, layout: state.layout, half: state.half, cx: state.cx, cy: state.cy };
   save();
   clearTimeout(wait);
   if (covers(data, state)) { if (gap) describe(); } else if (!stuck) {
@@ -388,6 +409,37 @@ function setupStreets() {
   $('street-go').addEventListener('click', submit);
 }
 
+/* ---------- layout miniatures ---------- */
+
+// Drawn by the poster's own code from a few made-up streets, so they show the real composition
+// in the current words, colours, lettering and paper.
+const MINI = (() => {
+  const shape = (...rings) => {
+    const xs = rings.flatMap((r) => r.filter((_, i) => !(i % 2))), ys = rings.flatMap((r) => r.filter((_, i) => i % 2));
+    return { rings, box: [Math.min(...xs), Math.min(...ys), Math.max(...xs), Math.max(...ys)] };
+  };
+  const E = 4000, lanes = [];
+  for (let i = -9; i <= 9; i++) lanes.push(shape([i * 420, -E, i * 420 + 260, E]), shape([-E, i * 420 - 300, E, i * 420 + 300]));
+  return {
+    water: [shape([700, E, 1250, E, 820, 900, 1300, -500, 1000, -E, 480, -E, 780, -500, 300, 900])],
+    parks: [shape([-1500, 300, -620, 420, -560, 1200, -1440, 1080])],
+    road0: [shape([-E, -2100, E, 1700])], road1: [shape([-420, -E, -160, E])],
+    road2: [shape([-E, 900, E, 500]), shape([-E, -1300, E, -700])], road3: [], road4: lanes,
+  };
+})();
+let miniKey = '';
+function drawMinis() {
+  const { title, subtitle, lettering, theme, size, landscape, border } = state;
+  const key = JSON.stringify([title, subtitle, lettering, theme, size, landscape, border]);
+  if (key === miniKey) return;
+  miniKey = key;
+  for (const c of document.querySelectorAll('#layouts canvas')) {
+    const s = { ...state, layout: c.dataset.layout, marker: false, half: 1700, cx: 0, cy: 0 }, L = layout(s);
+    c.width = 264; c.height = Math.round((264 * L.h) / L.w);
+    draw({ ...canvasPen(c.getContext('2d', { alpha: false }), 264 / L.w), px: L.w / 264 }, s, { type: home.type, layers: MINI, meta: { origin: home.meta.origin } });
+  }
+}
+
 /* ---------- controls ---------- */
 
 function buildControls() {
@@ -403,6 +455,15 @@ function buildControls() {
     return span;
   };
   for (const [id, l] of Object.entries(LETTERING)) radio($('lettering'), 'lettering', id, l.name).className = `f-${id}`;
+  for (const [id, l] of Object.entries(LAYOUTS)) {
+    const mini = document.createElement('canvas');
+    mini.dataset.layout = id;
+    mini.setAttribute('aria-hidden', 'true');
+    radio($('layouts'), 'layout', id, l.name, mini);
+    const about = Object.assign(document.createElement('span'), { id: `about-${id}`, className: 'vh', textContent: l.about });
+    $('layouts').append(about);
+    document.querySelector(`input[name=layout][value=${id}]`).setAttribute('aria-describedby', about.id);
+  }
   const NS = 'http://www.w3.org/2000/svg';
   for (const [id, t] of Object.entries(THEMES)) {
     const svg = document.createElementNS(NS, 'svg');
@@ -430,6 +491,7 @@ function setupControls() {
   $('dpi').addEventListener('change', (e) => set({ dpi: Number(e.target.value) }));
   for (const id of ['landscape', 'border', 'marker']) $(id).addEventListener('change', (e) => set({ [id]: e.target.checked }));
   for (const id of ['themes', 'lettering']) $(id).addEventListener('change', (e) => set({ [e.target.name]: e.target.value }));
+  $('layouts').addEventListener('change', (e) => setLayout(e.target.value));
   $('span').addEventListener('input', (e) => {
     if (!data) return;
     const { max } = clampView(state, data.meta);
@@ -454,7 +516,7 @@ const say = (text) => { if ($('status').textContent !== text) $('status').textCo
 
 function fileName(ext, extra = '') {
   const slug = fold(state.title).replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') || 'map-poster';
-  return `${slug}-${state.size}${state.landscape ? '-landscape' : ''}${extra}.${ext}`;
+  return `${slug}-${state.size}${state.landscape ? '-landscape' : ''}${state.layout === 'classic' ? '' : `-${state.layout}`}${extra}.${ext}`;
 }
 
 /** Why the poster cannot be saved right now, or ''. */

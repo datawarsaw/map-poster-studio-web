@@ -26,6 +26,13 @@ export const LETTERING = {
   condensed: { name: 'Condensed', caps: true, track: 0.012 },
 };
 
+/** How the sheet is composed. Classic is the original poster and must never change; a state without a layout is Classic. */
+export const LAYOUTS = {
+  classic: { name: 'Classic', about: 'Title at the lower left, map above.' },
+  gallery: { name: 'Gallery', about: 'Centred, spaced capitals below the map, with wide margins.' },
+  editorial: { name: 'Editorial', about: 'Large title and a fine rule above the map.' },
+};
+
 /** Printed on every poster and written into every file. Live maps bring their own in meta.credit. */
 export const HOME_CREDIT = { text: 'Map data © OpenStreetMap contributors, ODbL', url: 'www.openstreetmap.org/copyright', links: [] };
 export const creditOf = (data) => data.meta.credit || HOME_CREDIT;
@@ -91,12 +98,15 @@ function decode(b, at, count, step) {
 export function layout(state) {
   let { w, h } = SIZES[state.size];
   if (state.landscape) [w, h] = [h, w];
-  const u = Math.min(w, h) / 100;
-  const m = 6 * u, block = 28 * u;
+  const u = Math.min(w, h) / 100, tall = h > 1.2 * w; // square and landscape sheets have less height to share
+  // m: side margin, head: from the top edge to the map, block: from the map to the bottom edge
+  let m = 6 * u, head = 0, block = 28 * u;
+  if (state.layout === 'gallery') { m = (tall ? 10 : 8) * u; block = (tall ? 37 : 30) * u; }
+  if (state.layout === 'editorial') { m = (tall ? 7 : 6) * u; head = (tall ? 40 : 31) * u; block = (tall ? 11 : 9) * u; }
   const map = state.border
-    ? { x: m, y: m, w: w - 2 * m, h: h - m - block }
-    : { x: 0, y: 0, w, h: h - block };
-  return { w, h, u, m, map };
+    ? { x: m, y: head || m, w: w - 2 * m, h: h - (head || m) - block }
+    : { x: 0, y: head, w, h: h - head - block };
+  return { w, h, u, m, map, tall, head };
 }
 
 /** Keep the map window inside the packaged data. Live maps load more instead, so only size and latitude are limited. */
@@ -171,33 +181,95 @@ function depth(run) {
   return -low;
 }
 
+/** The same above the baseline. Accents on capitals count. */
+const rise = (run) => depth(run.map(([x, t]) => [x, flip(t)]));
+const flips = new WeakMap();
+function flip(t) {
+  let out = flips.get(t);
+  if (!out) {
+    out = t.slice();
+    for (let i = 0; i < t.length;) {
+      if (t[i] === 3) { i++; continue; }
+      const end = i + (t[i] === 2 ? 5 : 3);
+      for (let y = i + 2; y < end; y += 2) out[y] = -t[y];
+      i = end;
+    }
+    flips.set(t, out);
+  }
+  return out;
+}
+
+/** Capitals, except where the typeface has none for a letter. */
+const capitals = (face, str) => [...str.normalize('NFC')].map((c) => {
+  const C = c.toLocaleUpperCase('pl');
+  return [...C].every((g) => face.g[g]) ? C : c;
+}).join('');
+
+/** Set a title as large as cap height, width and height allow. A long one breaks into two lines
+ *  where that makes it clearly larger. hang: how far tails may reach below the baseline before the
+ *  title has to move up. Returns lines with their distance above the last baseline. */
+function setTitle(F, str, track, cap, width, height, hang) {
+  const compose = (parts) => {
+    const lines = parts.map((s) => setLine(F, s, track)).filter((t) => t.run.length);
+    if (!lines.length) return { lines, size: 0, lift: 0 };
+    const last = lines.at(-1), lead = lines.length < 2 ? 0 : Math.max(1.42 * F.cap, depth(lines[0].run) + rise(last.run) + 0.16 * F.cap);
+    lines[0].up = lead; last.up = 0;
+    const wide = Math.max(...lines.map((t) => t.width));
+    const size = Math.min((cap * F.upm) / F.cap, width / wide, (height * F.upm) / (lead + rise(lines[0].run)),
+      ((height + hang) * F.upm) / (lead + rise(lines[0].run) + depth(last.run)));
+    return { lines, size, wide, lift: Math.max(0, (depth(last.run) * size) / F.upm - hang) };
+  };
+  const text = str.trim();
+  let best = compose([text]);
+  const one = best.size;
+  for (const { index, 0: gap } of text.matchAll(/\s+|(?<=\S)[-–](?=\S)/g)) {
+    const two = compose([text.slice(0, index + (gap.trim() ? 1 : 0)), text.slice(index + gap.length)]);
+    if (two.size < one * 1.2) continue;
+    // Of breaks that come out about the same size, take the more even one.
+    if (best.lines.length < 2 || two.size > best.size * 1.04 || (two.size > best.size * 0.96 && two.wide < best.wide)) best = two;
+  }
+  return best;
+}
+
 /* ---------- drawing ---------- */
 
 /** pen: M L Q Z, fill(color, evenodd), stroke(color, mm), clip(rect), unclip(), link(rect, url)
+ *  pen.px (optional, PNG and miniatures): mm per pixel. A sheet is rarely a whole number of pixels, so the paper's edge
+ *  can cut through the last row and column. Those are painted whole, or old canvas would show through.
  *  view (optional): only this part of the page is needed; used for PNG strips. */
 export function draw(pen, state, data, view, { skipMap = false } = {}) {
   const L = layout(state), T = THEMES[state.theme], { map, u } = L;
   view ||= { x: 0, y: 0, w: L.w, h: L.h };
   if (!skipMap) {
-    rect(pen, 0, 0, L.w, L.h); pen.fill(T.bg);
+    const px = pen.px || 0;
+    rect(pen, 0, 0, L.w + px, L.h + px); pen.fill(T.bg);
     pen.clip(map);
     drawMap(pen, state, data, map, view, T, L.w);
     pen.unclip();
+    // A map that runs off the right edge fills the cut column too. (None runs off the bottom.)
+    const cut = px && Math.floor(L.w / px + 1e-6) * px;
+    if (cut && cut < L.w - 1e-6 * px && map.x + map.w >= L.w && view.x + view.w > cut + px / 2) {
+      const w = 2 * px; // past the canvas, so that no edge is smoothed inside the column
+      rect(pen, cut, 0, w, L.h + px); pen.fill(T.bg);
+      pen.clip({ x: cut, y: map.y, w, h: map.h });
+      drawMap(pen, state, data, map, { ...view, x: cut, w }, T, L.w, cut + w);
+      pen.unclip();
+    }
   }
   if (state.marker) {
     const x = map.x + map.w / 2, y = map.y + map.h / 2;
     disc(pen, x, y, 1.9 * u); pen.fill(T.bg);
     disc(pen, x, y, 1.3 * u); pen.fill(T.accent);
   }
-  drawText(pen, state, data, L, T);
+  (TEXT[state.layout] || classicText)(pen, state, data, L, T);
 }
 
-function drawMap(pen, state, data, map, view, T, pageW) {
+function drawMap(pen, state, data, map, view, T, pageW, right = map.x + map.w) {
   const k = map.w / 2 / state.half; // mm per metre
   const X = map.x + map.w / 2 - state.cx * k, Y = map.y + map.h / 2 + state.cy * k;
   const v = {
     x0: Math.max(view.x, map.x), y0: Math.max(view.y, map.y),
-    x1: Math.min(view.x + view.w, map.x + map.w), y1: Math.min(view.y + view.h, map.y + map.h),
+    x1: Math.min(view.x + view.w, right), y1: Math.min(view.y + view.h, map.y + map.h),
   };
   if (v.x0 >= v.x1 || v.y0 >= v.y1) return;
   const eps = pen.eps || 0;
@@ -250,17 +322,81 @@ function drawMap(pen, state, data, map, view, T, pageW) {
   }
 }
 
-function drawText(pen, state, data, L, T) {
+/** One line of lettering, no wider than max. align: 0 starts at x, 0.5 is centred on it, 1 ends there. */
+const liner = (pen, data, T) => (font, str, track, size, max, x, y, align = 0) => {
+  const t = setLine(data.type[font], str, track);
+  const s = Math.min(size, t.width ? max / t.width : size), f = s / t.upm;
+  const x0 = x - t.width * s * align;
+  for (const [dx, path] of t.run) glyph(pen, path, x0 + dx * f, y, f);
+  if (t.run.length) pen.fill(T.text);
+  return { x: x0, y: y - s, w: t.width * s, h: s * 1.3 };
+};
+
+const scaleText = (state) => `1:${scaleOf(state).toLocaleString('en-GB').replaceAll(',', ' ')}`;
+
+function drawCredit(pen, data, line, size, max, x, y) {
+  const owed = creditOf(data), printed = `${owed.text} · ${owed.url}`;
+  const credit = line('text', printed, 0.01, size, max, x, y);
+  pen.link?.(credit, `https://${owed.url}`);
+  for (const [words, url] of pen.link ? owed.links : []) { // later links lie on top
+    const at = printed.indexOf(words), widthOf = (s) => (setLine(data.type.text, s, 0.01).width * credit.w) / setLine(data.type.text, printed, 0.01).width;
+    if (at >= 0) pen.link({ ...credit, x: credit.x + widthOf(printed.slice(0, at)), w: widthOf(words) }, url);
+  }
+}
+
+function drawTitle(pen, set, F, T, x, y, align) {
+  const f = set.size / F.upm;
+  for (const t of set.lines) for (const [dx, path] of t.run) glyph(pen, path, x - t.width * set.size * align + dx * f, y - t.up * f, f);
+  if (set.lines.length) pen.fill(T.text);
+}
+
+/** Everything on one axis: spaced capitals, the line beneath, coordinates, and the small print at the foot. */
+function galleryText(pen, state, data, L, T) {
+  const { u, m, w, h, map, tall } = L, line = liner(pen, data, T), mid = w / 2, inner = w - 2 * m;
+  const F = data.type[state.lettering], track = { didone: 0.13, grotesk: 0.17, condensed: 0.2 }[state.lettering];
+  const foot = map.y + map.h, at = (portrait, other) => foot + (tall ? portrait : other) * u;
+  const set = setTitle(F, capitals(F, state.title), track, (tall ? 6.4 : 5.4) * u, inner, (tall ? 9.8 : 8) * u, 1.4 * u);
+  drawTitle(pen, set, F, T, mid, at(15.6, 12.4) - set.lift, 0.5);
+
+  const sub = capitals(data.type.text, state.subtitle.trim()), [lat, lon] = toLatLon(data.meta.origin, state.cx, state.cy);
+  if (sub) line('text', sub, 0.2, 2.2 * u, inner * 0.9, mid, at(20.8, 17), 0.5);
+  line('text', coordinates(lat, lon), 0.1, 1.75 * u, inner, mid, sub ? at(24.6, 20.4) : at(20.6, 16.8), 0.5);
+
+  // Credit and scale share one centred line.
+  const owed = creditOf(data), scale = scaleText(state), size = 1.25 * u, gap = 2.4 * u, y = h - (tall ? 5.6 : 4.2) * u;
+  const wide = (s, t) => setLine(data.type.text, s, t).width * size;
+  const a = wide(`${owed.text} · ${owed.url}`, 0.01), b = wide(scale, 0.03), k = Math.min(1, inner / (a + gap + b));
+  const x = mid - ((a + gap + b) * k) / 2;
+  drawCredit(pen, data, line, size * k, a * k, x, y);
+  line('text', scale, 0.03, size * k, b * k, x + (a + gap) * k, y);
+}
+
+/** A masthead: fine rule, small facts on an uneven two-column grid, white space, then the title at full size. */
+function editorialText(pen, state, data, L, T) {
+  const { u, m, w, h, map, tall, head } = L, line = liner(pen, data, T), inner = w - 2 * m;
+  const F = data.type[state.lettering], { caps } = LETTERING[state.lettering];
+  const track = { didone: -0.015, grotesk: 0, condensed: 0.005 }[state.lettering];
+  rect(pen, m, m, inner, 0.14 * u); pen.fill(T.text);
+
+  const sub = state.subtitle.trim(), first = m + 3.9 * u, col = w > 1.2 * h ? 0.76 : 0.68;
+  line('text', sub, 0.01, 2.5 * u, inner * (col - 0.06), m, first);
+  const [lat, lon] = toLatLon(data.meta.origin, state.cx, state.cy), x = sub ? m + inner * col : m;
+  coordinates(lat, lon, '|').split('|').forEach((s, i) => line('text', s, 0.03, 1.9 * u, inner * (1 - col), x, first + i * 2.7 * u));
+
+  const base = head - (tall ? 4.6 : 3.8) * u, room = base - (first + (tall ? 6.4 : 5) * u);
+  const set = setTitle(F, caps ? capitals(F, state.title) : state.title, track, (tall ? 11 : 8.4) * u, inner, room, (tall ? 2.4 : 1.8) * u);
+  drawTitle(pen, set, F, T, m, base - set.lift, 0); // letters like the y of Kyoto keep clear of the map
+
+  const y = map.y + map.h + (tall ? 4.2 : 3.6) * u;
+  drawCredit(pen, data, line, 1.25 * u, inner * 0.8, m, y);
+  line('text', scaleText(state), 0.03, 1.25 * u, inner * 0.18, w - m, y, 1);
+}
+
+const TEXT = { gallery: galleryText, editorial: editorialText };
+
+function classicText(pen, state, data, L, T) {
   const { u, m, w, h } = L, face = LETTERING[state.lettering];
-  const top = h - 28 * u, inner = w - 2 * m;
-  const line = (font, str, track, size, max, x, y, right) => {
-    const t = setLine(data.type[font], str, track);
-    const s = Math.min(size, t.width ? max / t.width : size), f = s / t.upm;
-    const x0 = right ? x - t.width * s : x;
-    for (const [dx, path] of t.run) glyph(pen, path, x0 + dx * f, y, f);
-    if (t.run.length) pen.fill(T.text);
-    return { x: x0, y: y - s, w: t.width * s, h: s * 1.3 };
-  };
+  const top = h - 28 * u, inner = w - 2 * m, line = liner(pen, data, T);
   const title = face.caps ? state.title.toLocaleUpperCase('pl') : state.title;
   const F = data.type[state.lettering], full = (9.2 * u * F.upm) / F.cap;
   const set = setLine(F, title, face.track), size = Math.min(full, set.width ? inner / set.width : full);
@@ -270,16 +406,10 @@ function drawText(pen, state, data, L, T) {
 
   const [lat, lon] = toLatLon(data.meta.origin, state.cx, state.cy);
   line('text', state.subtitle, 0.01, 3 * u, inner * 0.6, m, top + 18.6 * u);
-  line('text', coordinates(lat, lon), 0.03, 2 * u, inner * 0.36, w - m, top + 18.6 * u, true);
+  line('text', coordinates(lat, lon), 0.03, 2 * u, inner * 0.36, w - m, top + 18.6 * u, 1);
 
-  const owed = creditOf(data), printed = `${owed.text} · ${owed.url}`;
-  const credit = line('text', printed, 0.01, 1.3 * u, inner * 0.8, m, top + 23 * u);
-  pen.link?.(credit, `https://${owed.url}`);
-  for (const [words, url] of pen.link ? owed.links : []) { // later links lie on top
-    const at = printed.indexOf(words), widthOf = (s) => (setLine(data.type.text, s, 0.01).width * credit.w) / setLine(data.type.text, printed, 0.01).width;
-    if (at >= 0) pen.link({ ...credit, x: credit.x + widthOf(printed.slice(0, at)), w: widthOf(words) }, url);
-  }
-  line('text', `1:${scaleOf(state).toLocaleString('en-GB').replaceAll(',', ' ')}`, 0.03, 1.3 * u, inner * 0.18, w - m, top + 23 * u, true);
+  drawCredit(pen, data, line, 1.3 * u, inner * 0.8, m, top + 23 * u);
+  line('text', scaleText(state), 0.03, 1.3 * u, inner * 0.18, w - m, top + 23 * u, 1);
 }
 
 /** Scale of the printed sheet, rounded to three significant figures. */

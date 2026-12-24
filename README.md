@@ -15,12 +15,27 @@ no tracking, no build step.
 1. Search for a town, or paste coordinates such as `-33.9249, 18.4241`.
 2. Drag, scroll or pinch to frame it. Keyboard: focus the poster, then arrow
    keys (Shift for bigger steps), `+`, `-`. The map grows as you move.
-3. Set the title and the line beneath, the lettering, the colours and the paper.
+3. Pick a layout, then set the title and the line beneath, the lettering, the
+   colours and the paper.
 4. **Save PDF** for a print shop, **Save PNG** for screens and photo labs, or
    **Print…** for your own printer.
 
 Choosing a new place sets the title, the line beneath and the map width afresh.
-Colours, lettering and paper stay. The last poster is remembered in this browser.
+Layout, colours, lettering and paper stay. The last poster is remembered in this browser.
+
+## Layouts
+
+| Layout | Composition |
+| --- | --- |
+| **Classic** | Map above, title at the lower left. |
+| **Gallery** (default) | Wide margins; spaced capitals, the line beneath and the coordinates centred below the map. |
+| **Editorial** | A masthead above the map: fine rule, small facts, then a large title. |
+
+Each works with every paper size, orientation, theme, lettering and border
+setting. Changing the layout keeps the place and the map width. Long titles break
+into two lines in Gallery and Editorial where that keeps them larger. The files
+of those two carry the layout in their name. Posters saved in this browser before
+layouts existed open as Classic.
 
 ## Host it
 

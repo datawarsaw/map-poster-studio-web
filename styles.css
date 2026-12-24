@@ -93,6 +93,10 @@ legend { padding: 0 0 .3rem; }
 .swatches label:has(:checked) svg { outline: 2px solid var(--ink); outline-offset: 3px; }
 .swatches label:has(:checked) span { font-weight: 650; }
 
+.layouts { align-items: end; }
+.layouts canvas { width: 100%; height: auto; display: block; outline: 1px solid var(--rule); }
+.layouts label:has(:checked) canvas { outline: 2px solid var(--ink); outline-offset: 3px; }
+
 .quiet { border: 0; padding: 0; justify-self: start; text-decoration: underline; text-decoration-color: var(--red); text-underline-offset: .18em; }
 .colophon { display: grid; gap: .5rem; padding: 1.25rem 0 1.5rem; font-size: .8125rem; color: var(--soft); }
 #offline:empty { display: none; }

@@ -51,7 +51,7 @@ export async function makePNG(state, data, dpi, onProgress = () => {}) {
   let above = new Uint8Array(W * 3);
   for (let y = 0; y < H; y += STRIP) {
     const rows = Math.min(STRIP, H - y);
-    draw(canvasPen(ctx, scale, 0, y), state, data, { x: 0, y: y / scale, w: W / scale, h: rows / scale });
+    draw({ ...canvasPen(ctx, scale, 0, y), px: 1 / scale }, state, data, { x: 0, y: y / scale, w: W / scale, h: rows / scale });
     const px = ctx.getImageData(0, 0, W, rows).data;
     const out = new Uint8Array(rows * (W * 3 + 1));
     for (let r = 0, o = 0, i = 0; r < rows; r++) {
