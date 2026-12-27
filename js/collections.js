@@ -10,6 +10,7 @@ import {
 } from './scene.js';
 import { atHome, covers, explain, loadWorld } from './world.js';
 import { STORY_SHAPES } from './story.js';
+import { routeLength } from './route.js';
 import { archive } from './zip.js';
 
 const FORMAT = 'map-poster-collection', VERSION = 1, MIN = 2, MAX = 4;
@@ -30,7 +31,7 @@ const button = (text, act, props) => make('button', { type: 'button', textConten
 
 const setText = (items) => `${JSON.stringify({ format: FORMAT, version: VERSION, items }, null, 2)}\n`;
 
-/** Check one project and return it as a plain copy, sharing nothing with whoever made it. A personal story sits beside `poster`. */
+/** Check one project and return it as a plain copy, sharing nothing with whoever made it. A personal story and a route sit beside `poster`. */
 function checked(text, home) {
   const { poster, view, place } = readProject(text, home);
   return JSON.parse(projectText({ ...poster, half: view.half }, view.lat, view.lon, place));
@@ -67,7 +68,8 @@ export function collections(home, download, current) {
     canvas: make('canvas', { 'aria-hidden': 'true' }), cache: document.createElement('canvas'), cached: null, cost: 0, frame: 0, settle: 0,
   });
   let prints = [], focus = -1, before = null, note = '', exporting = false, saving = 0;
-  const personal = (items) => items.some((item) => item.story);
+  /** What the items hold of a private nature, in words, or ''. */
+  const personal = (items) => [items.some((item) => item.story) && 'personal story', items.some((item) => item.route) && 'travel route'].filter(Boolean).join(' and ');
   const nameOf = (p) => p.item.poster.title.trim() || p.item.place?.label || 'Untitled';
 
   function restore() {
@@ -104,9 +106,9 @@ export function collections(home, download, current) {
   /* ---------- maps ---------- */
 
   /** A print's settings, measured from a map's origin. */
-  function stateOf({ item: { poster, view: v, story = null } }, { meta }) {
+  function stateOf({ item: { poster, view: v, story = null, route = null } }, { meta }) {
     const [cx, cy] = fromLatLon(meta.origin, v.lat, v.lon);
-    return { ...poster, story, half: v.half, cx, cy };
+    return { ...poster, story, route, half: v.half, cx, cy };
   }
   const nowhere = Object.fromEntries(LAYERS.map((name) => [name, []]));
   /** Stands in until there is a map: the right place, no streets. */
@@ -374,7 +376,7 @@ export function collections(home, download, current) {
     }));
     $('foot').replaceChildren(
       ...(n < MAX ? [button(`+   Add a ${NTH[n + 1]} city`, chooseCity, { className: 'cs-plain' }),
-        button('Add current poster', addCurrent, { id: 'cs-add-current', className: 'cs-plain', title: 'A copy of the poster open in the studio, any personal story included' })] : []),
+        button('Add current poster', addCurrent, { id: 'cs-add-current', className: 'cs-plain', title: 'A copy of the poster open in the studio, any personal story or route included' })] : []),
       button('Undo', undo, { id: 'cs-undo', className: 'cs-plain', hidden: true }),
       make('p', { textContent: `${n} of ${MAX} places` }),
     );
@@ -434,6 +436,7 @@ export function collections(home, download, current) {
       make('p', { id: 'cs-help', className: 'cs-hint' }, 'Drag the map to adjust its position.',
         make('span', { className: 'vh', textContent: ' Scroll or pinch to zoom. With the keyboard: arrow keys, plus and minus.' })),
       ...(p.item.story ? [make('p', { id: 'cs-story', className: 'cs-hint', textContent: `${storyText(p.item.story)}. To change it, save this print as a project and open that in the studio.` })] : []),
+      ...(p.item.route ? [make('p', { id: 'cs-route', className: 'cs-hint', textContent: `Travel route, ${routeLength(p.item.route)}. To change it, save this print as a project and open that in the studio.` })] : []),
       button('Save as project', () => saveProject(p), { className: 'cs-plain' }),
       ...(n > MIN ? [button('Remove print', remove, { className: 'cs-plain' })] : []),
       button('Return to collection', () => { const i = focus; go(-1, () => $('row').children[i]); }, { className: 'cs-main' }),
@@ -476,7 +479,7 @@ export function collections(home, download, current) {
       note = `The poster was not added. ${err instanceof ProjectError ? err.message : ''} Your prints are unchanged.`;
       return sync();
     }
-    add(next, `${nameOf(next)} was added${next.item.story ? ' with its personal story' : ''}.`);
+    add(next, `${nameOf(next)} was added${personal([next.item]) && ` with its ${personal([next.item])}`}.`);
   }
 
   function remove() {
@@ -511,7 +514,7 @@ export function collections(home, download, current) {
       e.target.value = ''; // so that the same file can be chosen again
     }
     question(`Open “${items.map((i) => i.poster.title.trim() || 'Untitled').join(', ')}”?`,
-      `It replaces the ${COUNT[prints.length].toLowerCase()} prints here. You can undo this until your next edit.${personal(items) ? ' The file holds a personal story.' : ''}`, [],
+      `It replaces the ${COUNT[prints.length].toLowerCase()} prints here. You can undo this until your next edit.${personal(items) && ` The file holds a ${personal(items)}.`}`, [],
       button('Open set', () => {
         ask.close();
         keep('open'); note = 'Set opened.';
@@ -535,8 +538,11 @@ export function collections(home, download, current) {
     sync();
   }
 
-  /** Marker positions, dates and dedications leave with a file, so say so. */
-  const warning = () => (personal(prints.map((p) => p.item)) ? ' It holds your personal story, so mind who gets it.' : '');
+  /** Marker positions, dates, dedications and routes leave with a file, so say so. */
+  const warning = () => {
+    const what = personal(prints.map((p) => p.item));
+    return what && ` It holds your ${what}, so mind who gets it.`;
+  };
 
   function saveSet() {
     try {

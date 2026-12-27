@@ -21,7 +21,7 @@ no tracking, no build step.
 2. Drag, scroll or pinch to frame it. Keyboard: focus the poster, then arrow
    keys (Shift for bigger steps), `+`, `-`. The map grows as you move.
 3. Pick a layout, then set the title and the line beneath, the lettering, the
-   colours and the paper. Optionally add a personal story.
+   colours and the paper. Optionally add a personal story or a travel route.
 4. **Save PDF** for a print shop, **Save PNG** for screens and photo labs, or
    **Save SVG** to keep working in a drawing program, or **Print…** for your own
    printer.
@@ -29,7 +29,7 @@ no tracking, no build step.
    brings them back, here or on another device.
 
 Choosing a new place sets the title, the line beneath and the map width afresh.
-Layout, colours, lettering and paper stay. A personal story whose marker would be off
+Layout, colours, lettering and paper stay. A personal story or a route that would be off
 the new sheet stays with the previous poster, which Undo brings back. The last poster is remembered in this browser.
 
 ## Layouts
@@ -52,22 +52,43 @@ One marker per poster: a heart, home, star or pin at a spot you pick, with an op
 date (24 characters) and dedication (40). The words appear in a small plaque on the map
 in every preview and file. The studio sends none of it anywhere.
 
+## Travel route
+
+One GPX file per poster. Its tracks (`trk`, every `trkseg` by itself) and routes (`rte`)
+are drawn over the streets in the theme's accent colour, in every preview and file.
+Gaps stay gaps: separate parts are never joined. Points of one part are joined by
+straight lines, so a planned route with few points looks angular; nothing is routed
+along streets.
+
+The file is read in the browser and never uploaded. Only the line is kept, to within
+about a metre; times, heights, sensor data, names and waypoints are not. A route
+with more than 10,000 points left is thinned further. The studio asks before it adds
+a route, moves the map to show all of it, and offers Undo. If the packaged Warsaw map
+cannot show it, the streets around it are loaded from OpenFreeMap, which can then see
+roughly where it is. A file that is refused, or a map that does not come, changes
+nothing.
+
+Limits: 15 MB, 100,000 points, 500 parts, and an area that fits the poster, about
+24 km wide. Files with a document type declaration, or with a point whose position is
+missing or impossible, are refused whole.
+
 ## Project files
 
 `<title>-project.json` is plain JSON: `format`, `version` (now 1), `poster` (words,
 layout, lettering, theme, paper, border, dot, PNG resolution), `view` (centre and
 half the map width in metres), `place` (name and country, `null` for Warsaw) and, only
-if the poster has one, `story` (`shape`, `lat`, `lon`, `date`, `dedication`).
+if the poster has them, `story` (`shape`, `lat`, `lon`, `date`, `dedication`) and `route`
+(`lines`: one text per part, in the encoded polyline format with five decimals).
 It holds no map data, searches or device details, and is never uploaded.
-The centre and the place name do say where the poster is, and a story gives its exact
-spot, date and words, so share a file as you would the poster.
+The centre and the place name do say where the poster is, a story gives its exact
+spot, date and words, and a route shows exactly where it runs, so share a file as you would the poster.
 
 A file is checked whole and confirmed before anything changes. A live map is
 loaded first and swapped in only when complete, so a bad file, a lost connection
 or Cancel leaves the current poster as it was. A Warsaw project opens offline;
 others need a connection and show the streets as mapped on the day they are
 opened. A version 1 file without `poster.layout` opens as Classic, and one without
-`story` has none, whatever was on screen before. A damaged story is refused. Files from a
+`story` or `route` has none, whatever was on screen before. A damaged one is refused. Files from a
 newer version are refused, not guessed at. The format is in `js/project.js`.
 
 ## Collections
@@ -76,8 +97,8 @@ newer version are refused, not guessed at. The format is in `js/project.js`.
 wall changes palette, layout, lettering and paper for all of them. Choosing a print
 opens the focus editor: its own words, zoom and crop, with the studio's gestures and
 keys. **Add current poster** puts a copy of the studio's poster in the set, with its
-personal story and loaded map; later changes to either do not touch the other. A story
-belongs to its own print and is never shared with the rest. To change it, use **Save as
+personal story, route and loaded map; later changes to either do not touch the other. A story
+or route belongs to its own print and is never shared with the rest. To change it, use **Save as
 project** in the focus editor and open that file in the studio. The set is kept in this browser apart from the studio's poster, so closing,
 reloading or losing the connection costs no edits.
 
@@ -85,7 +106,7 @@ reloading or losing the connection costs no edits.
 (now 1) and `items`, each of which is a project file as described above. **Open set**
 checks the whole file, asks, and can be undone. **Export set** makes a ZIP with one
 SVG per print and the set file. It waits until every map is complete. Both include the
-personal stories in the set, and the studio says so.
+personal stories and routes in the set, and the studio says so.
 
 ## Host it
 

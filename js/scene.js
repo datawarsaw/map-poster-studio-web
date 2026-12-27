@@ -2,6 +2,7 @@
 // Everything that decides what a poster looks like. Units are millimetres on paper.
 // The same draw() feeds the screen, the PNG, the PDF and the print sheet through a "pen".
 import { drawStory } from './story.js';
+import { drawRoute } from './route.js';
 
 export const SIZES = {
   a4: { label: 'A4 · 210 × 297 mm', w: 210, h: 297 },
@@ -39,6 +40,7 @@ export const HOME_CREDIT = { text: 'Map data © OpenStreetMap contributors, ODbL
 export const creditOf = (data) => data.meta.credit || HOME_CREDIT;
 export const MIN_HALF = 600;
 export const LIVE_MAX_HALF = 12500; // widest live map: 25 km across
+export const WIDEST_BOX = (2 * LIVE_MAX_HALF) / 1.03; // what fits in it without touching the edge
 const ROAD_MM = [2.05, 1.6, 1.15, 0.78, 0.46]; // at A3 width, 6 km across
 
 /* ---------- data ---------- */
@@ -124,6 +126,13 @@ export function clampView(state, { live, half, origin }) {
   const hw = Math.min(max, Math.max(MIN_HALF, state.half));
   const lim = (v, r) => Math.max(-half + r, Math.min(half - r, v));
   return { half: hw, max, cx: lim(state.cx, hw), cy: lim(state.cy, hw * ratio) };
+}
+
+/** The frame that shows a whole box ({ lat, lon, w, h }, in metres) with some room around it,
+ *  or null where even the widest map is too small. */
+export function frameFor(state, { lat, lon, w, h }) {
+  const { map } = layout(state), need = Math.max(w, (h * map.w) / map.h);
+  return need > WIDEST_BOX ? null : { lat, lon, half: Math.min(LIVE_MAX_HALF, Math.max(MIN_HALF, (need / 2) * 1.15)) };
 }
 
 /** Half side of the square a view needs, in metres from its own centre. */
@@ -328,6 +337,7 @@ function drawMap(pen, state, data, map, view, T, pageW, right = map.x + map.w) {
     }
     pen.stroke(T.roads[c], width);
   }
+  if (state.route) drawRoute(pen, state.route, { origin: data.meta.origin, X, Y, k, v, u: layout(state).u, T });
 }
 
 /** One line of lettering, no wider than max. align: 0 starts at x, 0.5 is centred on it, 1 ends there. */

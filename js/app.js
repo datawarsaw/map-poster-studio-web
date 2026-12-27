@@ -2,12 +2,13 @@
 import { collections } from './collections.js';
 import {
   SIZES, THEMES, LETTERING, LAYOUTS, MIN_HALF, loadData, layout, clampView, draw, canvasPen,
-  toLatLon, fromLatLon, missingGlyphs, scaleOf, coordinates, simplify,
+  toLatLon, fromLatLon, missingGlyphs, scaleOf, coordinates, simplify, frameFor, WIDEST_BOX,
 } from './scene.js';
 import { makePNG, makePDF, makeSVG, makeSVGFile, pixelSize } from './export.js';
 import { projectText, readProject, ProjectError, MAX_BYTES, FORMAT, VERSION } from './project.js';
 import { loadWorld, covers, atHome, carry, explain, mountWorldPicker } from './world.js';
 import { STORY_SHAPES, STORY_ICON_PATHS, validateStory, serializeStory, parseCoordinate } from './story.js';
+import { readGPX, makeRoute, validateRoute, routeBox, routeLength, RouteError, MAX_GPX_BYTES } from './route.js';
 
 const $ = (id) => document.getElementById(id);
 const BASE = new URL('../', import.meta.url);
@@ -24,8 +25,9 @@ const PLACES = [ // name, lat, lon, half width in metres
 const DEFAULTS = {
   title: 'Warszawa', subtitle: 'Śródmieście', autoSubtitle: true, layout: 'gallery', lettering: 'didone', theme: 'ivory',
   size: 'a3', landscape: false, border: true, marker: false, dpi: 300, lat: 52.2330, lon: 21.0160, half: 3000,
-  story: null,
+  story: null, route: null,
 };
+const ROUTE_NAME = 'My route'; // title and place name when a route leads somewhere new
 
 // home: the packaged Warsaw map, always there. data: the map on screen, null while there is none.
 // place: the live place being shown or fetched, null for Warsaw. Only one of the two maps is ever drawn.
@@ -37,8 +39,9 @@ function restore() {
   let saved = {};
   try { saved = JSON.parse(localStorage.getItem(STORE)) || {}; } catch { /* private mode or damaged entry */ }
   const s = { ...DEFAULTS };
-  for (const k in s) if (k !== 'story' && typeof saved[k] === typeof s[k]) s[k] = saved[k];
+  for (const k in s) if (k !== 'story' && k !== 'route' && typeof saved[k] === typeof s[k]) s[k] = saved[k];
   s.story = validateStory(saved.story, { strict: false });
+  s.route = validateRoute(saved.route);
   if (!Object.hasOwn(SIZES, s.size)) s.size = DEFAULTS.size;
   if (!Object.hasOwn(THEMES, s.theme)) s.theme = DEFAULTS.theme;
   if (!Object.hasOwn(LETTERING, s.lettering)) s.lettering = DEFAULTS.lettering;
@@ -62,9 +65,9 @@ const withXY = ({ lat, lon, ...s }) => {
 const centre = () => (data ? toLatLon(data.meta.origin, state.cx, state.cy) : [aim.lat, aim.lon]);
 
 function save() {
-  const { cx, cy, story, ...rest } = state, [lat, lon] = centre();
+  const { cx, cy, story, route, ...rest } = state, [lat, lon] = centre();
   const cleanStory = serializeStory(story);
-  try { localStorage.setItem(STORE, JSON.stringify({ ...rest, lat, lon, place, ...(cleanStory && { story: cleanStory }) })); } catch { /* still usable unsaved */ }
+  try { localStorage.setItem(STORE, JSON.stringify({ ...rest, lat, lon, place, ...(cleanStory && { story: cleanStory }), ...(route && { route }) })); } catch { /* still usable unsaved */ }
 }
 
 /** Apply a change, keep the framing inside the data, refresh what depends on it. */
@@ -99,11 +102,12 @@ function syncOutputs(max) {
   $('span-out').textContent = `${text} · 1:${scaleOf(state).toLocaleString('en-GB')}`;
   const [lat, lon] = data ? toLatLon(data.meta.origin, state.cx, state.cy) : [0, 0];
   const storyText = state.story ? ` ${STORY_SHAPES[state.story.shape].name} story marker${state.story.dedication ? ` “${state.story.dedication}”` : ''}.` : '';
-  $('poster').setAttribute('aria-label', !data ? 'Poster preview, no map loaded' : `Poster preview: “${state.title}”, ${THEMES[state.theme].name} theme, ${state.layout === 'classic' ? '' : `${LAYOUTS[state.layout].name} layout, `}${text} of streets around ${coordinates(lat, lon, ', ')}.${storyText}`);
+  $('poster').setAttribute('aria-label', !data ? 'Poster preview, no map loaded' : `Poster preview: “${state.title}”, ${THEMES[state.theme].name} theme, ${state.layout === 'classic' ? '' : `${LAYOUTS[state.layout].name} layout, `}${text} of streets around ${coordinates(lat, lon, ', ')}.${state.route ? ` Travel route of ${routeLength(state.route)}.` : ''}${storyText}`);
   const bad = missingGlyphs(home.type, state.title + state.subtitle);
   const note = bad.length ? `The poster typefaces have no ${bad.map((c) => `“${c}”`).join(', ')}, so ${bad.length > 1 ? 'they are' : 'it is'} left out. Latin letters, including Polish, all work.` : '';
   if ($('glyph-note').textContent !== note) $('glyph-note').textContent = note;
   syncStory();
+  syncRoute();
   for (const o of $('dpi').options) {
     const [w, h] = pixelSize(state, Number(o.value));
     o.textContent = `${o.value} dpi · ${w} × ${h} px`;
@@ -314,17 +318,23 @@ function choosePlace(next) {
   else goLive(next);
 }
 
-/** A personal story belongs to one poster. Where a new place would leave its marker off the sheet, the date
+/** Does a frame reach a box ({ lat, lon, w, h }; a story has no size)? whole: does it hold all of it? */
+function reaches({ lat, lon, half }, { lat: at, lon: on, w = 0, h = 0 }, whole = false) {
+  const { map } = layout(state), here = { lat, lon, mPerLat: 111320, mPerLon: 111320 * Math.cos((lat * Math.PI) / 180) };
+  const [x, y] = fromLatLon(here, at, on), side = whole ? 0.5 : -0.5;
+  return Math.abs(x) + side * w <= half && Math.abs(y) + side * h <= (half * map.h) / map.w;
+}
+
+/** A personal story and a route belong to one poster. Where a new place would leave them off the sheet, the date
  *  and dedication must not be printed over another town: the new poster starts without them, and Undo is offered. */
 function partStory(lat, lon) {
-  const { story } = state, { half } = DEFAULTS;
-  if (!story) return;
-  const { map } = layout(state), here = { lat, lon, mPerLat: 111320, mPerLon: 111320 * Math.cos((lat * Math.PI) / 180) };
-  const [x, y] = fromLatLon(here, story.lat, story.lon);
-  if (Math.abs(x) <= half && Math.abs(y) <= (half * map.h) / map.w) return;
+  const { story, route } = state, view = { lat, lon, half: DEFAULTS.half };
+  const lost = { ...(story && !reaches(view, story) && { story: null }), ...(route && !reaches(view, routeBox(route)) && { route: null }) };
+  const what = ['story' in lost && 'personal story', 'route' in lost && 'route'].filter(Boolean).join(' and ');
+  if (!what) return;
   backUp();
-  state.story = null;
-  showBackup('New place, new poster. Your personal story stayed with the previous one.');
+  Object.assign(state, lost);
+  showBackup(`New place, new poster. Your ${what} stayed with the previous one.`);
 }
 
 /* ---------- framing by hand ---------- */
@@ -482,7 +492,7 @@ function drawMinis() {
   if (key === miniKey) return;
   miniKey = key;
   for (const c of document.querySelectorAll('#layouts canvas')) {
-    const s = { ...state, layout: c.dataset.layout, marker: false, half: 1700, cx: 0, cy: 0 }, L = layout(s);
+    const s = { ...state, layout: c.dataset.layout, marker: false, route: null, half: 1700, cx: 0, cy: 0 }, L = layout(s);
     c.width = 264; c.height = Math.round((264 * L.h) / L.w);
     draw({ ...canvasPen(c.getContext('2d', { alpha: false }), 264 / L.w), px: L.w / 264 }, s, { type: home.type, layers: MINI, meta: { origin: home.meta.origin } });
   }
@@ -619,6 +629,154 @@ function setupStories() {
   });
 }
 
+/* ---------- travel route (P4) ---------- */
+
+function syncRoute() {
+  const { route, half } = state;
+  $('route-empty').hidden = !!route;
+  $('route-editor').hidden = !route;
+  if (!route) return;
+  const n = route.lines.length, info = `${routeLength(route)}${n > 1 ? ` in ${n} separate parts` : ''}`;
+  if ($('route-info').textContent !== info) $('route-info').textContent = info;
+  let note = '';
+  if (data) {
+    const [lat, lon] = centre(), box = routeBox(route);
+    if (!frameFor(state, box)) note = 'The route is too long for this layout and paper, so part of it is cut off.';
+    else if (!reaches({ lat, lon, half }, box, true)) note = 'Part of the route is outside the frame.';
+  }
+  if ($('route-note').textContent !== note) $('route-note').textContent = note;
+}
+
+/** Can the packaged map show this frame exactly as it is? */
+function homeHolds({ lat, lon, half }) {
+  const [cx, cy] = fromLatLon(home.meta.origin, lat, lon), fit = clampView({ ...state, cx, cy, half }, home.meta);
+  return Math.hypot(fit.cx - cx, fit.cy - cy) < 1 && Math.abs(fit.half - half) < 1;
+}
+
+/** Where a route would put the poster, and which map that takes: the packaged one, the one on screen, or a new one. */
+function planRoute(route) {
+  const box = routeBox(route), view = frameFor(state, box);
+  if (!view) {
+    const { map } = layout(state), km = (m) => (m / 1000).toFixed(m < 1e5 ? 1 : 0);
+    throw new RouteError(`It spans ${km(box.w)} × ${km(box.h)} km. With this layout and paper a poster holds up to ${Math.floor(WIDEST_BOX / 1000)} × ${Math.floor((WIDEST_BOX * map.h) / map.w / 1000)} km.`);
+  }
+  if (homeHolds(view)) return { route, view, from: 'home' };
+  if (data?.meta.live && !loader) {
+    const [cx, cy] = fromLatLon(data.meta.origin, view.lat, view.lon);
+    if (covers(data, { ...state, cx, cy, half: view.half })) return { route, view, from: 'screen' };
+  }
+  return { route, view, from: 'net' };
+}
+
+/** Put a route on the poster and frame it. map: the live map loaded for it, if it needed one. */
+function adoptRoute({ route, view, from }, map) {
+  const { story } = state, [lat, lon] = centre();
+  // Around the same place the poster keeps its name. Somewhere else it is a new poster, as after a search.
+  const same = from === 'screen' || (from === 'home' && !place) || reaches({ lat, lon, half: state.half }, routeBox(route));
+  const fresh = state.autoSubtitle && (!place || place.label === ROUTE_NAME); // else the line beneath names a country, or was typed
+  const lost = !same && story && !reaches(view, story);
+  backUp();
+  stopLoading();
+  put = nudged = null;
+  Object.assign(state, { route, half: view.half }, lost && { story: null },
+    (!same || fresh) && { subtitle: routeLength(route), autoSubtitle: true }, !same && { title: ROUTE_NAME });
+  aim = { lat: view.lat, lon: view.lon };
+  if (from === 'home') showHome(view.lat, view.lon);
+  else if (from === 'net') {
+    if (!same) place = { ...aim, label: ROUTE_NAME, country: '' };
+    else place ||= { ...aim, label: 'Warszawa', country: 'Poland' }; // it reaches past the packaged map
+    showMap({ ...map, type: home.type });
+    set({ cx: 0, cy: 0 });
+    describe();
+  } else {
+    const [cx, cy] = fromLatLon(data.meta.origin, view.lat, view.lon);
+    set({ cx, cy });
+  }
+  syncInputs();
+  picker.clear(); picker.show(place);
+  $('place').value = $('street').value = $('street-note').textContent = '';
+  showBackup(`Route added.${lost ? ' Your personal story stayed with the previous poster.' : ''} Your previous poster is backed up.`);
+  say(`Route added, ${routeLength(route)}.`);
+  $('route-fit').focus({ preventScroll: true }); // the button that began this may be gone
+}
+
+function setupRoute() {
+  const dialog = $('router'), yes = $('router-yes'), note = $('router-note'), input = $('route-file');
+  let next = null, job = null, turn = 0;
+  const busy = (on) => { yes.setAttribute('aria-disabled', on); dialog.setAttribute('aria-busy', on); };
+  const ask = (route) => {
+    const { from } = planRoute(route), { w, h } = routeBox(route), n = route.lines.length, km = (m) => (m / 1000).toFixed(1);
+    next = route;
+    $('router-about').textContent = `${routeLength(route)} long, ${km(w)} km wide and ${km(h)} km high${n > 1 ? `, in ${n} parts that stay separate` : ''}.`;
+    $('router-net').hidden = from !== 'net';
+    note.textContent = '';
+    yes.textContent = 'Add route';
+    busy(false);
+    say('');
+    if (!dialog.open) dialog.showModal();
+  };
+
+  for (const id of ['route-add', 'route-change']) $(id).addEventListener('click', () => input.click());
+  input.addEventListener('change', async () => {
+    const [file] = input.files;
+    if (!file) return;
+    const mine = ++turn;
+    say(`Reading ${file.name}…`);
+    try {
+      if (file.size > MAX_GPX_BYTES) throw new RouteError(`It is larger than ${MAX_GPX_BYTES / 1e6} MB.`);
+      const text = await file.text();
+      await new Promise((r) => { setTimeout(r, 30); }); // let the message paint
+      if (mine === turn) ask(makeRoute(readGPX(text)));
+    } catch (err) {
+      if (!(err instanceof RouteError)) console.warn('Route not added:', err);
+      if (mine === turn) say(`${file.name} was not added. ${err instanceof RouteError ? err.message : 'The file could not be read.'} Your poster is unchanged.`);
+    } finally {
+      if (mine === turn) input.value = ''; // so that the same file can be chosen again
+    }
+  });
+
+  // As with a project: the new map is fetched while the old poster is still in place, so a failure costs nothing.
+  yes.addEventListener('click', async () => {
+    if (job || !next) return;
+    const mine = job = new AbortController(), plan = planRoute(next);
+    let map = null;
+    try {
+      if (plan.from === 'net') {
+        busy(true);
+        note.textContent = 'Loading its streets…';
+        map = await loadWorld({ ...plan.view, view: { ...state, half: plan.view.half }, signal: mine.signal });
+      }
+      if (job !== mine) return;
+      dialog.close();
+      adoptRoute(plan, map);
+    } catch (err) {
+      if (job !== mine) return;
+      job = null;
+      console.warn('Route not added:', err);
+      busy(false);
+      note.textContent = `The route was not added. ${explain(err)} Your poster is unchanged.`;
+      yes.textContent = 'Try again';
+    }
+  });
+  $('router-no').addEventListener('click', () => dialog.close());
+  dialog.addEventListener('close', () => { job?.abort(); job = next = null; }); // Esc and the Back gesture end here too
+
+  $('route-fit').addEventListener('click', () => {
+    const { route } = state, view = frameFor(state, routeBox(route));
+    if (!view) return say('The route is too long for this layout and paper. Try another layout, or turn the sheet.');
+    if (!data) return say('There is no map yet.');
+    if (!place && !homeHolds(view)) return ask(route); // it takes a map from the network, so ask first
+    const [cx, cy] = fromLatLon(data.meta.origin, view.lat, view.lon);
+    set({ cx, cy, half: view.half }, { moving: true });
+    say('The whole route is in the frame.');
+  });
+  $('route-remove').addEventListener('click', () => {
+    set({ route: null });
+    say('Route removed.');
+    $('route-add').focus();
+  });
+}
+
 function setupControls() {
   $('controls').addEventListener('submit', (e) => e.preventDefault());
   $('title').addEventListener('input', (e) => set({ title: e.target.value }));
@@ -663,7 +821,7 @@ function saveProject() {
     readProject(text, home.meta); // never hand out a file that could not be opened again
     const name = `${slug()}-project.json`;
     download(new Blob([text], { type: 'application/json' }), name);
-    say(`${name} is ready. Use Open project to come back to this poster.`);
+    say(`${name} is ready. Use Open project to come back to this poster.${state.route ? ' It holds your travel route, so mind who gets it.' : ''}`);
   } catch (err) {
     console.error(err);
     say('The project could not be saved. The poster is unchanged.');
@@ -677,7 +835,7 @@ function adopt({ poster, view, place: next }, map) {
   place = next;
   aim = { lat: view.lat, lon: view.lon };
   put = nudged = null;
-  Object.assign(state, poster, { half: view.half });
+  Object.assign(state, { route: null }, poster, { half: view.half });
   syncInputs();
   picker.clear(); picker.show(place);
   $('street').value = $('street-note').textContent = '';
@@ -714,7 +872,7 @@ function setupProjects() {
     const { poster, place: to } = project;
     $('opener-name').textContent = poster.title.trim() || 'Untitled poster';
     const storyInfo = poster.story ? ` Includes a ${STORY_SHAPES[poster.story.shape].name.toLowerCase()} story marker${poster.story.dedication ? ' with a dedication' : poster.story.date ? ' with a date' : ''}.` : '';
-    $('opener-about').textContent = `${to ? [to.label, to.country].filter(Boolean).join(', ') || 'A place without a name' : 'Warsaw'}. ${LAYOUTS[poster.layout].name} layout, ${THEMES[poster.theme].name} colours, ${SIZES[poster.size].label}${poster.landscape && poster.size !== 'square' ? ', landscape' : ''}.${storyInfo}`;
+    $('opener-about').textContent = `${to ? [to.label, to.country].filter(Boolean).join(', ') || 'A place without a name' : 'Warsaw'}. ${LAYOUTS[poster.layout].name} layout, ${THEMES[poster.theme].name} colours, ${SIZES[poster.size].label}${poster.landscape && poster.size !== 'square' ? ', landscape' : ''}.${storyInfo}${poster.route ? ` Includes a travel route of ${routeLength(poster.route)}.` : ''}`;
     $('opener-net').hidden = !to;
     note.textContent = '';
     yes.textContent = 'Open project';
@@ -888,7 +1046,7 @@ function applyPreset(preset) {
   const { poster, view, place: next } = preset;
   put = nudged = null;
   // Not choosePlace: it would replace the preset's words and width with the place's own.
-  Object.assign(state, poster, { half: view.half });
+  Object.assign(state, { route: null }, poster, { half: view.half });
   syncInputs();
   picker.clear();
   $('street').value = $('street-note').textContent = '';
@@ -968,7 +1126,7 @@ async function start() {
   if (preset) showPresetBanner(preset);
   syncInputs();
   markDistrict();
-  setupControls(); setupStories(); setupFraming(); setupStreets(); setupProjects(); setupExport();
+  setupControls(); setupStories(); setupRoute(); setupFraming(); setupStreets(); setupProjects(); setupExport();
   collections(home, download, () => ({ text: projectText(state, ...centre(), place), map: data }));
   picker = mountWorldPicker($('picker'), choosePlace);
   $('panel').inert = false;

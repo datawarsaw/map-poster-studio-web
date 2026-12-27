@@ -106,6 +106,26 @@
         </div>
       </section>
 
+      <section aria-labelledby="h-route" id="route-section">
+        <h2 id="h-route">Travel route</h2>
+        <p class="note" id="route-about">Draw your own GPX track or route on the map. The file is read on this device and never uploaded. Only its line is kept, without times, heights or names.</p>
+        <div id="route-empty">
+          <button type="button" id="route-add" aria-describedby="route-about">Choose a GPX file…</button>
+        </div>
+        <div class="story-box" id="route-editor" hidden>
+          <p class="story-coords-val" id="route-info"></p>
+          <p class="note warn" id="route-note" role="status"></p>
+          <div class="pair">
+            <button type="button" id="route-fit">Fit in frame</button>
+            <button type="button" id="route-change">Change file…</button>
+          </div>
+          <p class="note">The files you save show exactly where it runs, perhaps from your door.</p>
+          <button type="button" class="quiet" id="route-remove">Remove route</button>
+        </div>
+        <!-- No accept list: many phones do not know the GPX type and would grey the files out. -->
+        <input id="route-file" type="file" aria-label="GPX file" hidden>
+      </section>
+
       <section aria-labelledby="h-layout">
         <h2 id="h-layout">Layout</h2>
         <fieldset><legend class="vh">Poster layout</legend><div class="swatches layouts" id="layouts"></div></fieldset>
@@ -172,6 +192,17 @@
   <div class="pair">
     <button type="button" id="opener-no" autofocus>Cancel</button>
     <button type="button" class="primary" id="opener-yes">Open project</button>
+  </div>
+</dialog>
+<dialog id="router" aria-labelledby="router-title" aria-describedby="router-about router-warn">
+  <h2 id="router-title">Put this route on the poster?</h2>
+  <p id="router-about"></p>
+  <p id="router-warn">The map moves to show all of it. Files you save will contain its exact position, so mind who gets them.</p>
+  <p class="note" id="router-net">The streets around it have to be loaded from OpenFreeMap, which can then see your internet address and roughly where the route is. The route itself is not sent.</p>
+  <p class="note warn" id="router-note" role="status"></p>
+  <div class="pair">
+    <button type="button" id="router-no" autofocus>Cancel</button>
+    <button type="button" class="primary" id="router-yes">Add route</button>
   </div>
 </dialog>
 <div id="sheet"></div>

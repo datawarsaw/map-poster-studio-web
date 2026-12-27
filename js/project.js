@@ -1,13 +1,14 @@
 // SPDX-License-Identifier: MIT
 // Project files: a poster's settings as versioned JSON, to reopen or move to another device.
 // A file holds only what is listed in projectText(): no map data, searches or device details.
-// A personal story (marker position, date, dedication) is in it only if the poster has one.
+// A personal story (marker position, date, dedication) and a travel route (its line) are in it only if the poster has them.
 import { SIZES, THEMES, LETTERING, LAYOUTS, MIN_HALF, LIVE_MAX_HALF, clampView, fromLatLon } from './scene.js';
 import { validateStory, serializeStory } from './story.js';
+import { validateRoute } from './route.js';
 
 export const FORMAT = 'map-poster-studio-project';
 export const VERSION = 1; // raise only when older studios would misread a file; optional additions keep it
-export const MAX_BYTES = 65536;
+export const MAX_BYTES = 262144; // room for the longest route
 const TEXT = { title: 40, subtitle: 60 }, FLAGS = ['landscape', 'border', 'marker'];
 const CHOICES = { layout: LAYOUTS, lettering: LETTERING, theme: THEMES, size: SIZES };
 
@@ -21,7 +22,7 @@ const tidy = (s) => s.replace(/\p{Cc}+/gu, ' ');
  *  Where the place itself was found is left out on purpose: the frame may have been moved away from a home address. */
 export function projectText(state, lat, lon, place) {
   const pick = (keys) => Object.fromEntries(keys.map((k) => [k, state[k]]));
-  const story = serializeStory(state.story);
+  const story = serializeStory(state.story), route = validateRoute(state.route);
   return `${JSON.stringify({
     format: FORMAT,
     version: VERSION,
@@ -29,11 +30,12 @@ export function projectText(state, lat, lon, place) {
     view: { lat, lon, half: state.half },
     place: place && { label: place.label.slice(0, 300), country: place.country.slice(0, 300) },
     ...(story && { story }),
+    ...(route && { route }),
   }, null, 2)}\n`;
 }
 
 /** Check a whole file before anything is changed. home: the packaged map's meta.
- *  Returns { poster, view, place }, or throws a ProjectError. */
+ *  Returns { poster, view, place }, or throws a ProjectError. poster.route is there only if the file has a route. */
 export function readProject(text, home) {
   let file;
   try { file = JSON.parse(text.replace(/^\uFEFF/, '')); } catch { bad('It is not a project file, or it is damaged.'); }
@@ -67,6 +69,9 @@ export function readProject(text, home) {
     try { story = validateStory(file.story, { strict: true }); } catch (err) { bad(err.message); }
   }
   poster.story = story;
+  if (Object.hasOwn(file, 'route') && file.route !== null) {
+    try { poster.route = validateRoute(file.route, { strict: true }); } catch (err) { bad(err.message); }
+  }
 
   if (![v.lat, v.lon, v.half].every(Number.isFinite) || Math.abs(v.lat) > 90 || Math.abs(v.lon) > 180) bad('Its map position is damaged.');
   const view = { lat: v.lat, lon: v.lon, half: v.half };
