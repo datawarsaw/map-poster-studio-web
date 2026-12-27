@@ -48,7 +48,7 @@ export const themeOf = (state) => recolour(THEMES[state.theme], state.palette);
 export const HOME_CREDIT = { text: 'Map data © OpenStreetMap contributors, ODbL', url: 'www.openstreetmap.org/copyright', links: [] };
 export const creditOf = (data) => data.meta.credit || HOME_CREDIT;
 export const MIN_HALF = 600;
-export const LIVE_MAX_HALF = 12500; // widest live map: 25 km across
+export const LIVE_MAX_HALF = 19500; // widest live map: 39 km across (matches maps/maps.js MAX_RADIUS = 20 km)
 export const WIDEST_BOX = (2 * LIVE_MAX_HALF) / 1.03; // what fits in it without touching the edge
 const ROAD_MM = [2.05, 1.6, 1.15, 0.78, 0.46]; // at A3 width, 6 km across
 
@@ -371,9 +371,15 @@ const liner = (pen, data, T) => (font, str, track, size, max, x, y, align = 0) =
 const scaleText = (state) => `1:${scaleOf(state).toLocaleString('en-GB').replaceAll(',', ' ')}`;
 
 /** In the lettering's colour, unless that would be hard to read on the paper. */
-function drawCredit(pen, data, T, size, max, x, y) {
+function creditLineText(data, state) {
+  const owed = creditOf(data);
+  const transit = state?.transit?.attribution ? ` · Transit: ${state.transit.attribution}` : '';
+  return { owed, printed: `${owed.text} · ${owed.url}${transit}` };
+}
+
+function drawCredit(pen, data, T, size, max, x, y, state) {
   const line = liner(pen, data, T.credit ? { ...T, text: T.credit } : T);
-  const owed = creditOf(data), printed = `${owed.text} · ${owed.url}`;
+  const { owed, printed } = creditLineText(data, state);
   const credit = line('text', printed, 0.01, size, max, x, y);
   pen.link?.(credit, `https://${owed.url}`);
   for (const [words, url] of pen.link ? owed.links : []) { // later links lie on top
@@ -401,11 +407,11 @@ function galleryText(pen, state, data, L, T) {
   line('text', coordinates(lat, lon), 0.1, 1.75 * u, inner, mid, sub ? at(24.6, 20.4) : at(20.6, 16.8), 0.5);
 
   // Credit and scale share one centred line.
-  const owed = creditOf(data), scale = scaleText(state), size = 1.25 * u, gap = 2.4 * u, y = h - (tall ? 5.6 : 4.2) * u;
+  const { printed } = creditLineText(data, state), scale = scaleText(state), size = 1.25 * u, gap = 2.4 * u, y = h - (tall ? 5.6 : 4.2) * u;
   const wide = (s, t) => setLine(data.type.text, s, t).width * size;
-  const a = wide(`${owed.text} · ${owed.url}`, 0.01), b = wide(scale, 0.03), k = Math.min(1, inner / (a + gap + b));
+  const a = wide(printed, 0.01), b = wide(scale, 0.03), k = Math.min(1, inner / (a + gap + b));
   const x = mid - ((a + gap + b) * k) / 2;
-  drawCredit(pen, data, T, size * k, a * k, x, y);
+  drawCredit(pen, data, T, size * k, a * k, x, y, state);
   line('text', scale, 0.03, size * k, b * k, x + (a + gap) * k, y);
 }
 
@@ -426,7 +432,7 @@ function editorialText(pen, state, data, L, T) {
   drawTitle(pen, set, F, T, m, base - set.lift, 0); // letters like the y of Kyoto keep clear of the map
 
   const y = map.y + map.h + (tall ? 4.2 : 3.6) * u;
-  drawCredit(pen, data, T, 1.25 * u, inner * 0.8, m, y);
+  drawCredit(pen, data, T, 1.25 * u, inner * 0.8, m, y, state);
   line('text', scaleText(state), 0.03, 1.25 * u, inner * 0.18, w - m, y, 1);
 }
 
@@ -446,7 +452,7 @@ function classicText(pen, state, data, L, T) {
   line('text', state.subtitle, 0.01, 3 * u, inner * 0.6, m, top + 18.6 * u);
   line('text', coordinates(lat, lon), 0.03, 2 * u, inner * 0.36, w - m, top + 18.6 * u, 1);
 
-  drawCredit(pen, data, T, 1.3 * u, inner * 0.8, m, top + 23 * u);
+  drawCredit(pen, data, T, 1.3 * u, inner * 0.8, m, top + 23 * u, state);
   line('text', scaleText(state), 0.03, 1.3 * u, inner * 0.18, w - m, top + 23 * u, 1);
 }
 

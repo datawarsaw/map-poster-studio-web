@@ -1,5 +1,6 @@
 // SPDX-License-Identifier: MIT
 import { collections } from './collections.js';
+import { TRANSIT_PRESETS } from '../gallery/transit-presets.js';
 import {
   SIZES, THEMES, LETTERING, LAYOUTS, MIN_HALF, loadData, layout, clampView, draw, canvasPen,
   toLatLon, fromLatLon, missingGlyphs, scaleOf, coordinates, simplify, frameFor, WIDEST_BOX, themeOf,
@@ -1385,7 +1386,7 @@ function applyPreset(preset) {
 
 function showPresetApplied(preset) {
   const name = document.createElement('strong');
-  name.textContent = preset.place.label || preset.poster.title;
+  name.textContent = preset.place?.label || preset.poster.title;
   showBackup('Preset ', name, ' loaded. Your previous poster is backed up.');
 }
 
@@ -1447,7 +1448,9 @@ async function start() {
   buildControls(); setupStyle();
   const saved = restore();
   state = withXY(saved);
-  const preset = readPreset();
+  const transitId = new URLSearchParams(location.search).get('transit');
+  const transitEntry = transitId && TRANSIT_PRESETS.find((p) => p.id === transitId);
+  const preset = !transitEntry && readPreset();
   if (preset) showPresetBanner(preset);
   syncInputs();
   markDistrict();
@@ -1456,7 +1459,20 @@ async function start() {
   picker = mountWorldPicker($('picker'), choosePlace);
   $('panel').inert = false;
   $('studio').removeAttribute('aria-busy');
-  if (place) { picker.show(place); goLive(place, saved.lat, saved.lon); } else { showMap(home); set({}); }
+  if (transitEntry) {
+    try {
+      const resp = await fetch(new URL(transitEntry.file, BASE));
+      if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
+      const loaded = readProject(await resp.text(), home.meta);
+      history.replaceState(null, '', location.pathname);
+      applyPreset(loaded);
+      say(`Transit poster opened: ${transitEntry.city} — ${transitEntry.subtitle}.`);
+    } catch (err) {
+      console.warn('Transit preset failed:', err);
+      if (place) { picker.show(place); goLive(place, saved.lat, saved.lon); } else { showMap(home); set({}); }
+      say('That transit poster could not be loaded. Your poster is unchanged.');
+    }
+  } else if (place) { picker.show(place); goLive(place, saved.lat, saved.lon); } else { showMap(home); set({}); }
   new ResizeObserver(() => { if (data) schedule(false); }).observe($('wall'));
   setupOffline();
 }

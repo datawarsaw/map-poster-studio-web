@@ -48,3 +48,20 @@
   .gallery-card-actions { padding: 0 .75rem .75rem; }
   .gallery-card-actions button { min-height: 2.75rem; font-size: .85rem; }
 }
+
+/* ---------- Transit Gallery (P7) ---------- */
+.transit-gallery-section { margin-bottom: 2.5rem; }
+.gallery-page section > h2 { margin: 0 0 .35rem; font-size: 1.35rem; }
+.gallery-open-link {
+  display: inline-flex; align-items: center; justify-content: center; width: 100%;
+  min-height: 44px; padding: .6rem 1rem; border-radius: 6px;
+  background: #1b1a17; color: #f5efe0; text-decoration: none; font-weight: 600; font-size: .92rem;
+}
+.gallery-open-link:hover { opacity: .9; }
+.gallery-open-link:focus-visible { outline: 2px solid #d93a1e; outline-offset: 2px; }
+.transit-card canvas { aspect-ratio: 297 / 420; object-fit: contain; background: #ebe4d6; }
+.transit-card .gallery-card-body { flex: 1; }
+.transit-card .gallery-card-meta { flex-wrap: wrap; overflow-wrap: anywhere; }
+@media (max-width: 520px) {
+  .transit-gallery-section .gallery-grid { grid-template-columns: 1fr; }
+}
