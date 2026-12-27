@@ -1,10 +1,12 @@
 // SPDX-License-Identifier: MIT
 // Project files: a poster's settings as versioned JSON, to reopen or move to another device.
 // A file holds only what is listed in projectText(): no map data, searches or device details.
-// A personal story (marker position, date, dedication) and a travel route (its line) are in it only if the poster has them.
+// A personal story (marker position, date, dedication) and a travel route (its line) are in it only if the poster has them,
+// and so are its own colours and hidden map layers (style).
 import { SIZES, THEMES, LETTERING, LAYOUTS, MIN_HALF, LIVE_MAX_HALF, clampView, fromLatLon } from './scene.js';
 import { validateStory, serializeStory } from './story.js';
 import { validateRoute } from './route.js';
+import { validateStyle, serializeStyle } from './style.js';
 
 export const FORMAT = 'map-poster-studio-project';
 export const VERSION = 1; // raise only when older studios would misread a file; optional additions keep it
@@ -22,7 +24,7 @@ const tidy = (s) => s.replace(/\p{Cc}+/gu, ' ');
  *  Where the place itself was found is left out on purpose: the frame may have been moved away from a home address. */
 export function projectText(state, lat, lon, place) {
   const pick = (keys) => Object.fromEntries(keys.map((k) => [k, state[k]]));
-  const story = serializeStory(state.story), route = validateRoute(state.route);
+  const story = serializeStory(state.story), route = validateRoute(state.route), style = serializeStyle(state);
   return `${JSON.stringify({
     format: FORMAT,
     version: VERSION,
@@ -31,11 +33,13 @@ export function projectText(state, lat, lon, place) {
     place: place && { label: place.label.slice(0, 300), country: place.country.slice(0, 300) },
     ...(story && { story }),
     ...(route && { route }),
+    ...(style && { style }),
   }, null, 2)}\n`;
 }
 
 /** Check a whole file before anything is changed. home: the packaged map's meta.
- *  Returns { poster, view, place }, or throws a ProjectError. poster.route is there only if the file has a route. */
+ *  Returns { poster, view, place }, or throws a ProjectError. poster.route is there only if the file has a route,
+ *  poster.palette and poster.hidden only if it has a style. */
 export function readProject(text, home) {
   let file;
   try { file = JSON.parse(text.replace(/^\uFEFF/, '')); } catch { bad('It is not a project file, or it is damaged.'); }
@@ -71,6 +75,9 @@ export function readProject(text, home) {
   poster.story = story;
   if (Object.hasOwn(file, 'route') && file.route !== null) {
     try { poster.route = validateRoute(file.route, { strict: true }); } catch (err) { bad(err.message); }
+  }
+  if (Object.hasOwn(file, 'style') && file.style !== null) {
+    try { Object.assign(poster, validateStyle(file.style, { strict: true })); } catch (err) { bad(err.message); }
   }
 
   if (![v.lat, v.lon, v.half].every(Number.isFinite) || Math.abs(v.lat) > 90 || Math.abs(v.lon) > 180) bad('Its map position is damaged.');

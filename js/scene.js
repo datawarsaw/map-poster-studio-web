@@ -3,6 +3,7 @@
 // The same draw() feeds the screen, the PNG, the PDF and the print sheet through a "pen".
 import { drawStory } from './story.js';
 import { drawRoute } from './route.js';
+import { recolour, GROUPS } from './style.js';
 
 export const SIZES = {
   a4: { label: 'A4 · 210 × 297 mm', w: 210, h: 297 },
@@ -13,6 +14,8 @@ export const SIZES = {
 };
 
 // roads: motorway, trunk + primary, secondary, tertiary, local
+// Optional: land: the ground under the map, where it is not the paper; casing: an outline around every street;
+// weight: how much wider than usual the streets are
 export const THEMES = {
   ivory: { name: 'Ivory', bg: '#F5EFE0', text: '#1B1A17', water: '#CFCBBB', park: '#E7E1CD', accent: '#D93A1E', roads: ['#1B1A17', '#1B1A17', '#2E2C27', '#4B4840', '#7B766A'] },
   ink: { name: 'Ink', bg: '#17181B', text: '#F3ECDC', water: '#2B2E34', park: '#1F2124', accent: '#E8472A', roads: ['#F3ECDC', '#F3ECDC', '#D6CFBF', '#A8A296', '#6D6A64'] },
@@ -20,6 +23,8 @@ export const THEMES = {
   arteries: { name: 'Arteries', bg: '#F5EFE0', text: '#1B1A17', water: '#D9D5C6', park: '#EBE6D5', accent: '#1B1A17', roads: ['#D93A1E', '#D93A1E', '#DD5B40', '#8F897B', '#B3AD9E'] },
   vistula: { name: 'Vistula', bg: '#EEF0EA', text: '#17344A', water: '#2C5F80', park: '#DCE3D3', accent: '#D93A1E', roads: ['#17344A', '#17344A', '#2F4A5D', '#587080', '#8B9CA6'] },
   blueprint: { name: 'Blueprint', bg: '#1C3F75', text: '#F2F5FA', water: '#163360', park: '#22487F', accent: '#FF7A5C', roads: ['#F2F5FA', '#F2F5FA', '#CBD8EA', '#9DB4D3', '#6C8ABA'] },
+  atlas: { name: 'Atlas', bg: '#FBF7EC', land: '#F0E4CB', text: '#2B2A33', water: '#9CC3CF', park: '#C3D2A4', accent: '#8E1F3A', casing: '#75644F', weight: 1.35, roads: ['#EFA046', '#EFA046', '#FBE7A6', '#FFFDF5', '#FFFDF5'] },
+  linocut: { name: 'Linocut', bg: '#F4EFE4', land: '#20352F', text: '#20352F', water: '#8FB0A6', park: '#3A5C50', accent: '#E4572E', weight: 1.3, roads: ['#F4EFE4', '#F4EFE4', '#F4EFE4', '#F4EFE4', '#F4EFE4'] },
 };
 
 export const LETTERING = {
@@ -34,6 +39,9 @@ export const LAYOUTS = {
   gallery: { name: 'Gallery', about: 'Centred, spaced capitals below the map, with wide margins.' },
   editorial: { name: 'Editorial', about: 'Large title and a fine rule above the map.' },
 };
+
+/** The colours and manner a poster is drawn in: its theme, with its own colours if it has any. */
+export const themeOf = (state) => recolour(THEMES[state.theme], state.palette);
 
 /** Printed on every poster and written into every file. Live maps bring their own in meta.credit. */
 export const HOME_CREDIT = { text: 'Map data © OpenStreetMap contributors, ODbL', url: 'www.openstreetmap.org/copyright', links: [] };
@@ -248,13 +256,14 @@ function setTitle(F, str, track, cap, width, height, hang) {
  *  can cut through the last row and column. Those are painted whole, or old canvas would show through.
  *  view (optional): only this part of the page is needed; used for PNG strips. */
 export function draw(pen, state, data, view, { skipMap = false } = {}) {
-  const L = layout(state), T = THEMES[state.theme], { map, u } = L;
+  const L = layout(state), T = themeOf(state), { map, u } = L;
   const storyHelpers = { fromLatLon, setLine, glyph };
   view ||= { x: 0, y: 0, w: L.w, h: L.h };
   if (!skipMap) {
     const px = pen.px || 0;
     rect(pen, 0, 0, L.w + px, L.h + px); pen.fill(T.bg);
     pen.clip(map);
+    if (T.land) { rect(pen, map.x - 1, map.y - 1, map.w + 2, map.h + 2); pen.fill(T.land); } // the clip gives it its edge
     drawMap(pen, state, data, map, view, T, L.w);
     if (state.story) drawStory(pen, state, data, L, T, storyHelpers);
     pen.unclip();
@@ -264,6 +273,7 @@ export function draw(pen, state, data, view, { skipMap = false } = {}) {
       const w = 2 * px; // past the canvas, so that no edge is smoothed inside the column
       rect(pen, cut, 0, w, L.h + px); pen.fill(T.bg);
       pen.clip({ x: cut, y: map.y, w, h: map.h });
+      if (T.land) { rect(pen, cut, map.y - 1, w, map.h + 2); pen.fill(T.land); }
       drawMap(pen, state, data, map, { ...view, x: cut, w }, T, L.w, cut + w);
       if (state.story) drawStory(pen, state, data, L, T, storyHelpers);
       pen.unclip();
@@ -289,11 +299,12 @@ function drawMap(pen, state, data, map, view, T, pageW, right = map.x + map.w) {
     x1: Math.min(view.x + view.w, right), y1: Math.min(view.y + view.h, map.y + map.h),
   };
   if (v.x0 >= v.x1 || v.y0 >= v.y1) return;
-  const eps = pen.eps || 0;
+  const eps = pen.eps || 0, off = new Set((state.hidden || []).flatMap((name) => GROUPS[name].layers));
   const visible = (s, pad) => s.box[2] * k + X >= v.x0 - pad && s.box[0] * k + X <= v.x1 + pad
     && Y - s.box[1] * k >= v.y0 - pad && Y - s.box[3] * k <= v.y1 + pad;
 
   for (const [name, color] of [['parks', T.park], ['water', T.water]]) {
+    if (off.has(name)) continue;
     let n = 0;
     for (const s of data.layers[name]) {
       if (!visible(s, 0)) continue;
@@ -314,8 +325,9 @@ function drawMap(pen, state, data, map, view, T, pageW, right = map.x + map.w) {
   }
 
   const zoom = (pageW / 297) * (3000 / state.half) ** 0.72;
-  for (let c = 4; c >= 0; c--) {
-    const width = ROAD_MM[c] * zoom, pad = width;
+  const streets = (c, color, width) => {
+    if (off.has(`road${c}`)) return;
+    const pad = width;
     let n = 0;
     for (const s of data.layers[`road${c}`]) {
       if (!visible(s, pad)) continue;
@@ -333,10 +345,14 @@ function drawMap(pen, state, data, map, view, T, pageW, right = map.x + map.w) {
         }
         px = x; py = y;
       }
-      if (++n % 200 === 0) pen.stroke(T.roads[c], width);
+      if (++n % 200 === 0) pen.stroke(color, width);
     }
-    pen.stroke(T.roads[c], width);
-  }
+    pen.stroke(color, width);
+  };
+  const wide = zoom * (T.weight || 1);
+  // All outlines go first, so that streets run into each other where they meet.
+  if (T.casing) for (let c = 4; c >= 0; c--) streets(c, T.casing, ROAD_MM[c] * wide + 0.3 * zoom);
+  for (let c = 4; c >= 0; c--) streets(c, T.roads[c], ROAD_MM[c] * wide);
   if (state.route) drawRoute(pen, state.route, { origin: data.meta.origin, X, Y, k, v, u: layout(state).u, T });
 }
 
@@ -352,7 +368,9 @@ const liner = (pen, data, T) => (font, str, track, size, max, x, y, align = 0) =
 
 const scaleText = (state) => `1:${scaleOf(state).toLocaleString('en-GB').replaceAll(',', ' ')}`;
 
-function drawCredit(pen, data, line, size, max, x, y) {
+/** In the lettering's colour, unless that would be hard to read on the paper. */
+function drawCredit(pen, data, T, size, max, x, y) {
+  const line = liner(pen, data, T.credit ? { ...T, text: T.credit } : T);
   const owed = creditOf(data), printed = `${owed.text} · ${owed.url}`;
   const credit = line('text', printed, 0.01, size, max, x, y);
   pen.link?.(credit, `https://${owed.url}`);
@@ -385,7 +403,7 @@ function galleryText(pen, state, data, L, T) {
   const wide = (s, t) => setLine(data.type.text, s, t).width * size;
   const a = wide(`${owed.text} · ${owed.url}`, 0.01), b = wide(scale, 0.03), k = Math.min(1, inner / (a + gap + b));
   const x = mid - ((a + gap + b) * k) / 2;
-  drawCredit(pen, data, line, size * k, a * k, x, y);
+  drawCredit(pen, data, T, size * k, a * k, x, y);
   line('text', scale, 0.03, size * k, b * k, x + (a + gap) * k, y);
 }
 
@@ -406,7 +424,7 @@ function editorialText(pen, state, data, L, T) {
   drawTitle(pen, set, F, T, m, base - set.lift, 0); // letters like the y of Kyoto keep clear of the map
 
   const y = map.y + map.h + (tall ? 4.2 : 3.6) * u;
-  drawCredit(pen, data, line, 1.25 * u, inner * 0.8, m, y);
+  drawCredit(pen, data, T, 1.25 * u, inner * 0.8, m, y);
   line('text', scaleText(state), 0.03, 1.25 * u, inner * 0.18, w - m, y, 1);
 }
 
@@ -426,7 +444,7 @@ function classicText(pen, state, data, L, T) {
   line('text', state.subtitle, 0.01, 3 * u, inner * 0.6, m, top + 18.6 * u);
   line('text', coordinates(lat, lon), 0.03, 2 * u, inner * 0.36, w - m, top + 18.6 * u, 1);
 
-  drawCredit(pen, data, line, 1.3 * u, inner * 0.8, m, top + 23 * u);
+  drawCredit(pen, data, T, 1.3 * u, inner * 0.8, m, top + 23 * u);
   line('text', scaleText(state), 0.03, 1.3 * u, inner * 0.18, w - m, top + 23 * u, 1);
 }
 

@@ -79,7 +79,7 @@
 #cs-layouts label { font-size: .875rem; font-weight: 600; }
 #cs-letterings label { font-size: 1rem; }
 #cs-panel :is(#cs-layouts, #cs-letterings) label:has(:checked) { background: var(--ink); border-color: var(--ink); color: var(--field); }
-#cs-panel #cs-themes > div { gap: .9rem; }
+#cs-panel #cs-themes > div { flex-wrap: wrap; gap: .5rem .35rem; }
 #cs-themes label { width: 2.5rem; aspect-ratio: 1; border-radius: 50%; border: 1px solid var(--edge); background: linear-gradient(135deg, var(--sheet) 50%, var(--street) 50%); }
 #cs-themes label:has(:checked) { outline: 2px solid var(--ink); outline-offset: 3px; }
 #cs-panel fieldset label:has(:focus-visible) { outline: 3px solid var(--red); outline-offset: 3px; }
@@ -90,6 +90,8 @@
 #cs-themes .f-arteries { --sheet: #F5EFE0; --street: #D93A1E; }
 #cs-themes .f-vistula { --sheet: #EEF0EA; --street: #2C5F80; }
 #cs-themes .f-blueprint { --sheet: #1C3F75; --street: #F2F5FA; }
+#cs-themes .f-atlas { --sheet: #F0E4CB; --street: #EFA046; }
+#cs-themes .f-linocut { --sheet: #20352F; --street: #8FB0A6; }
 .cs-hint { color: var(--soft); overflow-wrap: anywhere; }
 .cs-zoom { display: grid; grid-template-columns: minmax(0, 1fr) 3rem; align-items: center; gap: 1rem; }
 .cs-pan { display: grid; grid-template-columns: repeat(4, 1fr); gap: .5rem; }
@@ -154,7 +156,7 @@
   #collection h2 { font-size: 1.375rem; white-space: nowrap; }
   #cs-spec { font-size: .6875rem; text-align: right; }
   .cs-focus #cs-row { --side: 3.25rem; gap: .75rem; }
-  #cs-panel #cs-themes > div { gap: 0; justify-content: space-between; }
+  #cs-panel #cs-themes > div { display: grid; grid-template-columns: repeat(4, auto); justify-content: space-between; }
   #cs-letterings label { font-size: .875rem; }
 }
 @media (forced-colors: active) {

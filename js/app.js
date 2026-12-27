@@ -2,13 +2,14 @@
 import { collections } from './collections.js';
 import {
   SIZES, THEMES, LETTERING, LAYOUTS, MIN_HALF, loadData, layout, clampView, draw, canvasPen,
-  toLatLon, fromLatLon, missingGlyphs, scaleOf, coordinates, simplify, frameFor, WIDEST_BOX,
+  toLatLon, fromLatLon, missingGlyphs, scaleOf, coordinates, simplify, frameFor, WIDEST_BOX, themeOf,
 } from './scene.js';
 import { makePNG, makePDF, makeSVG, makeSVGFile, pixelSize } from './export.js';
 import { projectText, readProject, ProjectError, MAX_BYTES, FORMAT, VERSION } from './project.js';
 import { loadWorld, covers, atHome, carry, explain, mountWorldPicker } from './world.js';
 import { STORY_SHAPES, STORY_ICON_PATHS, validateStory, serializeStory, parseCoordinate } from './story.js';
 import { readGPX, makeRoute, validateRoute, routeBox, routeLength, RouteError, MAX_GPX_BYTES } from './route.js';
+import { HUES, GROUPS, CREDIT_CONTRAST, contrast, huesOf, parseColour, validateStyle, serializeStyle, styleText } from './style.js';
 
 const $ = (id) => document.getElementById(id);
 const BASE = new URL('../', import.meta.url);
@@ -25,8 +26,9 @@ const PLACES = [ // name, lat, lon, half width in metres
 const DEFAULTS = {
   title: 'Warszawa', subtitle: 'Śródmieście', autoSubtitle: true, layout: 'gallery', lettering: 'didone', theme: 'ivory',
   size: 'a3', landscape: false, border: true, marker: false, dpi: 300, lat: 52.2330, lon: 21.0160, half: 3000,
-  story: null, route: null,
+  story: null, route: null, palette: null, hidden: [],
 };
+const PLAIN = { route: null, palette: null, hidden: [] }; // what a project without them means
 const ROUTE_NAME = 'My route'; // title and place name when a route leads somewhere new
 
 // home: the packaged Warsaw map, always there. data: the map on screen, null while there is none.
@@ -39,9 +41,10 @@ function restore() {
   let saved = {};
   try { saved = JSON.parse(localStorage.getItem(STORE)) || {}; } catch { /* private mode or damaged entry */ }
   const s = { ...DEFAULTS };
-  for (const k in s) if (k !== 'story' && k !== 'route' && typeof saved[k] === typeof s[k]) s[k] = saved[k];
+  for (const k in s) if (!['story', 'route', 'palette', 'hidden'].includes(k) && typeof saved[k] === typeof s[k]) s[k] = saved[k];
   s.story = validateStory(saved.story, { strict: false });
   s.route = validateRoute(saved.route);
+  Object.assign(s, validateStyle(saved.style));
   if (!Object.hasOwn(SIZES, s.size)) s.size = DEFAULTS.size;
   if (!Object.hasOwn(THEMES, s.theme)) s.theme = DEFAULTS.theme;
   if (!Object.hasOwn(LETTERING, s.lettering)) s.lettering = DEFAULTS.lettering;
@@ -65,9 +68,9 @@ const withXY = ({ lat, lon, ...s }) => {
 const centre = () => (data ? toLatLon(data.meta.origin, state.cx, state.cy) : [aim.lat, aim.lon]);
 
 function save() {
-  const { cx, cy, story, route, ...rest } = state, [lat, lon] = centre();
-  const cleanStory = serializeStory(story);
-  try { localStorage.setItem(STORE, JSON.stringify({ ...rest, lat, lon, place, ...(cleanStory && { story: cleanStory }), ...(route && { route }) })); } catch { /* still usable unsaved */ }
+  const { cx, cy, story, route, palette, hidden, ...rest } = state, [lat, lon] = centre();
+  const cleanStory = serializeStory(story), style = serializeStyle(state);
+  try { localStorage.setItem(STORE, JSON.stringify({ ...rest, lat, lon, place, ...(cleanStory && { story: cleanStory }), ...(route && { route }), ...(style && { style }) })); } catch { /* still usable unsaved */ }
 }
 
 /** Apply a change, keep the framing inside the data, refresh what depends on it. */
@@ -102,12 +105,13 @@ function syncOutputs(max) {
   $('span-out').textContent = `${text} · 1:${scaleOf(state).toLocaleString('en-GB')}`;
   const [lat, lon] = data ? toLatLon(data.meta.origin, state.cx, state.cy) : [0, 0];
   const storyText = state.story ? ` ${STORY_SHAPES[state.story.shape].name} story marker${state.story.dedication ? ` “${state.story.dedication}”` : ''}.` : '';
-  $('poster').setAttribute('aria-label', !data ? 'Poster preview, no map loaded' : `Poster preview: “${state.title}”, ${THEMES[state.theme].name} theme, ${state.layout === 'classic' ? '' : `${LAYOUTS[state.layout].name} layout, `}${text} of streets around ${coordinates(lat, lon, ', ')}.${state.route ? ` Travel route of ${routeLength(state.route)}.` : ''}${storyText}`);
+  $('poster').setAttribute('aria-label', !data ? 'Poster preview, no map loaded' : `Poster preview: “${state.title}”, ${THEMES[state.theme].name} theme${styleText(state) && ` (${styleText(state)})`}, ${state.layout === 'classic' ? '' : `${LAYOUTS[state.layout].name} layout, `}${text} of streets around ${coordinates(lat, lon, ', ')}.${state.route ? ` Travel route of ${routeLength(state.route)}.` : ''}${storyText}`);
   const bad = missingGlyphs(home.type, state.title + state.subtitle);
   const note = bad.length ? `The poster typefaces have no ${bad.map((c) => `“${c}”`).join(', ')}, so ${bad.length > 1 ? 'they are' : 'it is'} left out. Latin letters, including Polish, all work.` : '';
   if ($('glyph-note').textContent !== note) $('glyph-note').textContent = note;
   syncStory();
   syncRoute();
+  syncStyle();
   for (const o of $('dpi').options) {
     const [w, h] = pixelSize(state, Number(o.value));
     o.textContent = `${o.value} dpi · ${w} × ${h} px`;
@@ -143,13 +147,13 @@ function render(quick) {
   const { L, scale } = fit();
   if (quick && cached && cached.scale === scale && cached.layout === state.layout) {
     // While the map is moving, slide the last full drawing; redraw when it rests.
-    const k = cached.half / state.half, m = L.map, T = THEMES[state.theme], mm = m.w / 2 / state.half;
+    const k = cached.half / state.half, m = L.map, T = themeOf(state), mm = m.w / 2 / state.half;
     ctx.setTransform(1, 0, 0, 1, 0, 0);
     ctx.drawImage(cache, 0, 0);
     ctx.setTransform(scale, 0, 0, scale, 0, 0);
     ctx.save();
     ctx.beginPath(); ctx.rect(m.x, m.y, m.w, m.h); ctx.clip();
-    ctx.fillStyle = T.bg; ctx.fillRect(m.x, m.y, m.w, m.h);
+    ctx.fillStyle = T.land || T.bg; ctx.fillRect(m.x, m.y, m.w, m.h);
     const cx = m.x + m.w / 2 + (cached.cx - state.cx) * mm, cy = m.y + m.h / 2 - (cached.cy - state.cy) * mm;
     ctx.drawImage(cache, m.x * scale, m.y * scale, m.w * scale, m.h * scale, cx - (m.w * k) / 2, cy - (m.h * k) / 2, m.w * k, m.h * k);
     ctx.restore();
@@ -164,7 +168,7 @@ function render(quick) {
   // The sheet can end inside the last row and column. Fill them last: a larger sheet fill first would
   // let the graphics card round pixels elsewhere differently from one repaint to the next.
   ctx.setTransform(1, 0, 0, 1, 0, 0);
-  ctx.fillStyle = THEMES[state.theme].bg;
+  ctx.fillStyle = themeOf(state).bg;
   ctx.fillRect(0, canvas.height - 1, canvas.width, 1);
   if (state.border) ctx.fillRect(canvas.width - 1, 0, 1, canvas.height);
   cache.width = canvas.width; cache.height = canvas.height;
@@ -487,8 +491,8 @@ const MINI = (() => {
 })();
 let miniKey = '';
 function drawMinis() {
-  const { title, subtitle, lettering, theme, size, landscape, border } = state;
-  const key = JSON.stringify([title, subtitle, lettering, theme, size, landscape, border]);
+  const { title, subtitle, lettering, theme, size, landscape, border, palette, hidden } = state;
+  const key = JSON.stringify([title, subtitle, lettering, theme, size, landscape, border, palette, hidden]);
   if (key === miniKey) return;
   miniKey = key;
   for (const c of document.querySelectorAll('#layouts canvas')) {
@@ -532,11 +536,12 @@ function buildControls() {
       for (const [k, v] of Object.entries({ d, stroke, 'stroke-width': width, fill })) p.setAttribute(k, v);
       svg.append(p);
     };
-    add('M0 0h60v44H0z', 'none', 0, t.bg);
+    add('M0 0h60v44H0z', 'none', 0, t.land || t.bg);
     add('M44-4c-6 12 4 20 0 30s4 14 2 22', t.water, 9);
-    add('M0 9h36M0 18h34M0 36h38M8 0v44M26 0v44M53 0v44M53 14h7M53 34h7', t.roads[4], 0.9);
-    add('M17 0v44M0 27h60', t.roads[2], 1.7);
-    add('M0 42 60 6', t.roads[0], 2.8);
+    const wide = t.weight || 1, streets = [['M0 9h36M0 18h34M0 36h38M8 0v44M26 0v44M53 0v44M53 14h7M53 34h7', t.roads[4], 0.9], ['M17 0v44M0 27h60', t.roads[2], 1.7], ['M0 42 60 6', t.roads[0], 2.8]];
+    if (t.casing) for (const [d, , width] of streets) add(d, t.casing, width * wide + 0.9);
+    for (const [d, color, width] of streets) add(d, color, width * wide);
+    if (t.land) add('M1.5 1.5h57v41h-57z', t.bg, 3); // the paper shows around it
     radio($('themes'), 'theme', id, t.name, svg);
   }
   for (const [id, l] of Object.entries(STORY_SHAPES)) {
@@ -777,6 +782,91 @@ function setupRoute() {
   });
 }
 
+/* ---------- map style (P5) ---------- */
+
+/** What the current colours make hard to see, or ''. */
+function styleWarning() {
+  const T = themeOf(state), warn = [];
+  if (contrast(T.text, T.bg) < CREDIT_CONTRAST) warn.push(`The lettering is hard to read on this paper. The map credit stays readable, in ${T.credit === '#000000' ? 'black' : 'white'}.`);
+  if (contrast(T.roads[0], T.land || T.bg) < 1.3) warn.push('The main streets hardly show on the land.');
+  return warn.join(' ');
+}
+
+function syncStyle() {
+  const hues = huesOf(themeOf(state)), own = state.palette, n = own ? Object.keys(own).length : 0;
+  for (const [key, value] of Object.entries(hues)) {
+    const pick = $(`hue-${key}`), hex = $(`hex-${key}`);
+    if (pick.value !== value.toLowerCase()) pick.value = value;
+    if (document.activeElement !== hex && !hex.hasAttribute('aria-invalid')) hex.value = value;
+  }
+  $('hues-count').textContent = n ? `${n} of ${Object.keys(hues).length} changed` : '';
+  $('hues-reset').hidden = !own;
+  $('hues-reset').textContent = `Back to ${THEMES[state.theme].name} colours`;
+  const wrong = document.querySelector('#hues [aria-invalid]'), note = wrong ? 'That is not a colour, so the last one stays. Write it like #C9321A.' : own ? styleWarning() : '';
+  if ($('hues-note').textContent !== note) $('hues-note').textContent = note;
+  for (const key of Object.keys(GROUPS)) $(`layer-${key}`).checked = !state.hidden.includes(key);
+  const all = state.hidden.length === Object.keys(GROUPS).length ? 'Every layer is hidden, so the map is empty.' : '';
+  if ($('layers-note').textContent !== all) $('layers-note').textContent = all;
+}
+
+/** Replace one colour. Going back to what the theme has takes it off the list of changes. */
+function setHue(key, value) {
+  const { [key]: _, ...rest } = state.palette || {};
+  if (huesOf(themeOf({ ...state, palette: rest }))[key] !== value) rest[key] = value;
+  set({ palette: Object.keys(rest).length ? rest : null });
+}
+
+/** Themes replace own colours, so those are kept for Undo. */
+function dropPalette(change, words) {
+  if (state.palette) {
+    backUp();
+    showBackup(`${words} Your own colours are backed up.`);
+  }
+  for (const el of document.querySelectorAll('#hues [aria-invalid]')) el.removeAttribute('aria-invalid');
+  set({ ...change, palette: null });
+}
+
+function setupStyle() {
+  for (const [key, name] of Object.entries(HUES)) {
+    const box = document.createElement('div'), label = Object.assign(document.createElement('label'), { htmlFor: `hex-${key}`, textContent: name });
+    const pick = Object.assign(document.createElement('input'), { type: 'color', id: `hue-${key}` });
+    const hex = Object.assign(document.createElement('input'), { type: 'text', id: `hex-${key}`, maxLength: 9, spellcheck: false });
+    pick.setAttribute('aria-label', `${name}, colour picker`);
+    hex.setAttribute('aria-describedby', 'hues-note');
+    box.className = 'hue';
+    box.append(pick, label, hex);
+    $('hues').append(box);
+    pick.addEventListener('input', () => { hex.removeAttribute('aria-invalid'); setHue(key, pick.value.toUpperCase()); });
+    hex.addEventListener('input', () => { // three digits may be half of six, so they wait until the field is left
+      const value = parseColour(hex.value);
+      if (!value) return;
+      hex.removeAttribute('aria-invalid');
+      if (hex.value.trim().length > 5) setHue(key, value);
+    });
+    hex.addEventListener('change', () => {
+      const value = parseColour(hex.value);
+      if (value) { hex.removeAttribute('aria-invalid'); hex.value = value; setHue(key, value); } else { hex.setAttribute('aria-invalid', 'true'); syncStyle(); }
+    });
+    hex.addEventListener('blur', () => { // a wrong entry gives way to the colour in use once it has been left; the note says why
+      if (!hex.hasAttribute('aria-invalid')) return syncStyle();
+      hex.value = huesOf(themeOf(state))[key];
+    });
+    hex.addEventListener('focus', () => { if (hex.hasAttribute('aria-invalid')) { hex.removeAttribute('aria-invalid'); syncStyle(); } });
+  }
+  $('hues-reset').addEventListener('click', () => {
+    dropPalette({}, 'Theme colours are back.');
+    say(`${THEMES[state.theme].name} colours are back.`);
+    $('hues-box').querySelector('summary').focus();
+  });
+  for (const [key, { name }] of Object.entries(GROUPS)) {
+    const label = document.createElement('label'), box = Object.assign(document.createElement('input'), { type: 'checkbox', id: `layer-${key}` });
+    label.className = 'check';
+    label.append(box, Object.assign(document.createElement('span'), { textContent: name }));
+    $('layers').append(label);
+    box.addEventListener('change', () => set({ hidden: Object.keys(GROUPS).filter((k) => (k === key ? !box.checked : state.hidden.includes(k))) }));
+  }
+}
+
 function setupControls() {
   $('controls').addEventListener('submit', (e) => e.preventDefault());
   $('title').addEventListener('input', (e) => set({ title: e.target.value }));
@@ -784,7 +874,8 @@ function setupControls() {
   $('size').addEventListener('change', (e) => set({ size: e.target.value }));
   $('dpi').addEventListener('change', (e) => set({ dpi: Number(e.target.value) }));
   for (const id of ['landscape', 'border', 'marker']) $(id).addEventListener('change', (e) => set({ [id]: e.target.checked }));
-  for (const id of ['themes', 'lettering']) $(id).addEventListener('change', (e) => set({ [e.target.name]: e.target.value }));
+  $('lettering').addEventListener('change', (e) => set({ lettering: e.target.value }));
+  $('themes').addEventListener('change', (e) => dropPalette({ theme: e.target.value }, 'Theme changed.'));
   $('layouts').addEventListener('change', (e) => setLayout(e.target.value));
   $('span').addEventListener('input', (e) => {
     if (!data) return;
@@ -835,7 +926,7 @@ function adopt({ poster, view, place: next }, map) {
   place = next;
   aim = { lat: view.lat, lon: view.lon };
   put = nudged = null;
-  Object.assign(state, { route: null }, poster, { half: view.half });
+  Object.assign(state, PLAIN, poster, { half: view.half });
   syncInputs();
   picker.clear(); picker.show(place);
   $('street').value = $('street-note').textContent = '';
@@ -872,7 +963,7 @@ function setupProjects() {
     const { poster, place: to } = project;
     $('opener-name').textContent = poster.title.trim() || 'Untitled poster';
     const storyInfo = poster.story ? ` Includes a ${STORY_SHAPES[poster.story.shape].name.toLowerCase()} story marker${poster.story.dedication ? ' with a dedication' : poster.story.date ? ' with a date' : ''}.` : '';
-    $('opener-about').textContent = `${to ? [to.label, to.country].filter(Boolean).join(', ') || 'A place without a name' : 'Warsaw'}. ${LAYOUTS[poster.layout].name} layout, ${THEMES[poster.theme].name} colours, ${SIZES[poster.size].label}${poster.landscape && poster.size !== 'square' ? ', landscape' : ''}.${storyInfo}${poster.route ? ` Includes a travel route of ${routeLength(poster.route)}.` : ''}`;
+    $('opener-about').textContent = `${to ? [to.label, to.country].filter(Boolean).join(', ') || 'A place without a name' : 'Warsaw'}. ${LAYOUTS[poster.layout].name} layout, ${THEMES[poster.theme].name} ${poster.palette ? 'theme with its own colours' : 'colours'}, ${SIZES[poster.size].label}${poster.landscape && poster.size !== 'square' ? ', landscape' : ''}.${storyInfo}${poster.route ? ` Includes a travel route of ${routeLength(poster.route)}.` : ''}${poster.hidden?.length ? ` Map layers ${styleText({ hidden: poster.hidden })}.` : ''}`;
     $('opener-net').hidden = !to;
     note.textContent = '';
     yes.textContent = 'Open project';
@@ -1046,7 +1137,7 @@ function applyPreset(preset) {
   const { poster, view, place: next } = preset;
   put = nudged = null;
   // Not choosePlace: it would replace the preset's words and width with the place's own.
-  Object.assign(state, { route: null }, poster, { half: view.half });
+  Object.assign(state, PLAIN, poster, { half: view.half });
   syncInputs();
   picker.clear();
   $('street').value = $('street-note').textContent = '';
@@ -1119,7 +1210,7 @@ async function start() {
   } finally {
     clearTimeout(slow);
   }
-  buildControls();
+  buildControls(); setupStyle();
   const saved = restore();
   state = withXY(saved);
   const preset = readPreset();

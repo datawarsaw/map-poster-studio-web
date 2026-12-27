@@ -6,11 +6,12 @@ import { makeSVGFile } from './export.js';
 import { projectText, readProject, ProjectError, MAX_BYTES, FORMAT as PROJECT } from './project.js';
 import {
   SIZES, THEMES, LETTERING, LAYOUTS, LAYERS, MIN_HALF, LIVE_MAX_HALF, layout, clampView, draw, canvasPen,
-  toLatLon, fromLatLon, missingGlyphs,
+  toLatLon, fromLatLon, missingGlyphs, themeOf,
 } from './scene.js';
 import { atHome, covers, explain, loadWorld } from './world.js';
 import { STORY_SHAPES } from './story.js';
 import { routeLength } from './route.js';
+import { styleText } from './style.js';
 import { archive } from './zip.js';
 
 const FORMAT = 'map-poster-collection', VERSION = 1, MIN = 2, MAX = 4;
@@ -31,7 +32,7 @@ const button = (text, act, props) => make('button', { type: 'button', textConten
 
 const setText = (items) => `${JSON.stringify({ format: FORMAT, version: VERSION, items }, null, 2)}\n`;
 
-/** Check one project and return it as a plain copy, sharing nothing with whoever made it. A personal story and a route sit beside `poster`. */
+/** Check one project and return it as a plain copy, sharing nothing with whoever made it. A personal story, a route and a style of its own sit beside `poster`. */
 function checked(text, home) {
   const { poster, view, place } = readProject(text, home);
   return JSON.parse(projectText({ ...poster, half: view.half }, view.lat, view.lon, place));
@@ -106,9 +107,9 @@ export function collections(home, download, current) {
   /* ---------- maps ---------- */
 
   /** A print's settings, measured from a map's origin. */
-  function stateOf({ item: { poster, view: v, story = null, route = null } }, { meta }) {
+  function stateOf({ item: { poster, view: v, story = null, route = null, style } }, { meta }) {
     const [cx, cy] = fromLatLon(meta.origin, v.lat, v.lon);
-    return { ...poster, story, route, half: v.half, cx, cy };
+    return { ...poster, story, route, palette: style?.palette || null, hidden: style?.hidden || [], half: v.half, cx, cy };
   }
   const nowhere = Object.fromEntries(LAYERS.map((name) => [name, []]));
   /** Stands in until there is a map: the right place, no streets. */
@@ -172,7 +173,7 @@ export function collections(home, download, current) {
 
   /** quick: while the map is moving, slide the last full drawing, as the studio does. */
   function paint(p, quick = false) {
-    const { canvas, cache } = p, map = p.map || blank(p), s = stateOf(p, map), L = layout(s), T = THEMES[s.theme];
+    const { canvas, cache } = p, map = p.map || blank(p), s = stateOf(p, map), L = layout(s), T = themeOf(s);
     canvas.style.setProperty('--ratio', L.w / L.h);
     const width = Math.round(canvas.clientWidth * Math.min(window.devicePixelRatio || 1, 2));
     if (!width) return; // not on screen
@@ -186,6 +187,7 @@ export function collections(home, download, current) {
       ctx.fillStyle = T.bg; ctx.fillRect(0, 0, L.w + 1, L.h + 1);
       ctx.save();
       ctx.beginPath(); ctx.rect(m.x, m.y, m.w, m.h); ctx.clip();
+      if (T.land) { ctx.fillStyle = T.land; ctx.fillRect(m.x, m.y, m.w, m.h); }
       ctx.drawImage(cache, m.x * scale, m.y * scale, m.w * scale, m.h * scale, x - (m.w * k) / 2, y - (m.h * k) / 2, m.w * k, m.h * k);
       ctx.restore();
       draw(canvasPen(ctx, scale), s, map, null, { skipMap: true });
@@ -286,6 +288,9 @@ export function collections(home, download, current) {
   /** The one value all prints share, or null. */
   const shared = (key) => (prints.every((p) => p.item.poster[key] === prints[0].item.poster[key]) ? prints[0].item.poster[key] : null);
 
+  /** The theme all prints share, or null. Own colours are not a theme's. */
+  const sharedTheme = () => (prints.some((p) => p.item.style?.palette) ? null : shared('theme'));
+
   /** Bring words, buttons and messages in line with the set. Never rebuilds, so focus and typing are safe. */
   function sync() {
     const n = prints.length, busy = prints.filter(loading);
@@ -327,10 +332,10 @@ export function collections(home, download, current) {
 
   function syncStyle(size) {
     for (const key of ['theme', 'layout', 'lettering']) {
-      const value = shared(key);
+      const value = key === 'theme' ? sharedTheme() : shared(key);
       for (const input of dialog.querySelectorAll(`input[name=cs-${key}]`)) input.checked = input.value === value;
     }
-    const theme = shared('theme'), select = $('size'), mixed = select.querySelector('[value=""]');
+    const theme = sharedTheme(), select = $('size'), mixed = select.querySelector('[value=""]');
     put($('palette'), theme ? THEMES[theme].name : 'Original city colours');
     if (size) mixed?.remove();
     else if (!mixed) select.prepend(make('option', { value: '', textContent: 'Mixed sizes', disabled: true }));
@@ -343,6 +348,10 @@ export function collections(home, download, current) {
     keep('style'); note = '';
     for (const p of prints) {
       p.item.poster[key] = value;
+      if (key === 'theme' && p.item.style?.palette) { // the palette is for the whole set; Undo brings own colours back
+        const { palette, ...rest } = p.item.style;
+        if (rest.hidden) p.item.style = rest; else delete p.item.style;
+      }
       schedule(p);
       if (key === 'layout' || key === 'size') want(p);
     }
@@ -437,6 +446,7 @@ export function collections(home, download, current) {
         make('span', { className: 'vh', textContent: ' Scroll or pinch to zoom. With the keyboard: arrow keys, plus and minus.' })),
       ...(p.item.story ? [make('p', { id: 'cs-story', className: 'cs-hint', textContent: `${storyText(p.item.story)}. To change it, save this print as a project and open that in the studio.` })] : []),
       ...(p.item.route ? [make('p', { id: 'cs-route', className: 'cs-hint', textContent: `Travel route, ${routeLength(p.item.route)}. To change it, save this print as a project and open that in the studio.` })] : []),
+      ...(p.item.style ? [make('p', { id: 'cs-own', className: 'cs-hint', textContent: `Its own map style: ${styleText(p.item.style)}. To change it, save this print as a project and open that in the studio.` })] : []),
       button('Save as project', () => saveProject(p), { className: 'cs-plain' }),
       ...(n > MIN ? [button('Remove print', remove, { className: 'cs-plain' })] : []),
       button('Return to collection', () => { const i = focus; go(-1, () => $('row').children[i]); }, { className: 'cs-main' }),

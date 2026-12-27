@@ -140,8 +140,17 @@
       </section>
 
       <section aria-labelledby="h-colour">
-        <h2 id="h-colour">Colour</h2>
-        <fieldset><legend class="vh">Colour theme</legend><div class="swatches" id="themes"></div></fieldset>
+        <h2 id="h-colour">Map style</h2>
+        <fieldset><legend class="vh">Theme</legend><div class="swatches" id="themes"></div></fieldset>
+        <details class="fold" id="hues-box">
+          <summary>Your own colours <span class="mono" id="hues-count"></span></summary>
+          <p class="note">Change any colour of the theme. Other posters keep theirs.</p>
+          <div class="hues" id="hues"></div>
+          <button type="button" class="quiet" id="hues-reset" hidden></button>
+        </details>
+        <p class="note warn" id="hues-note" role="status"></p>
+        <fieldset aria-describedby="layers-note"><legend>Map layers</legend><div class="checks" id="layers"></div></fieldset>
+        <p class="note" id="layers-note" role="status"></p>
       </section>
 
       <section aria-labelledby="h-paper">

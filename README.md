@@ -22,6 +22,7 @@ no tracking, no build step.
    keys (Shift for bigger steps), `+`, `-`. The map grows as you move.
 3. Pick a layout, then set the title and the line beneath, the lettering, the
    colours and the paper. Optionally add a personal story or a travel route.
+   Under **Map style**, change single colours or hide map layers.
 4. **Save PDF** for a print shop, **Save PNG** for screens and photo labs, or
    **Save SVG** to keep working in a drawing program, or **Print…** for your own
    printer.
@@ -45,6 +46,26 @@ setting. Changing the layout keeps the place and the map width. Long titles brea
 into two lines in Gallery and Editorial where that keeps them larger. The files
 of those two carry the layout in their name. Posters saved in this browser before
 layouts existed open as Classic.
+
+## Map style
+
+Eight themes. Six draw the streets as plain lines on the paper. Two also change the manner:
+**Atlas** gives the land its own ground and outlines every street, as a printed city map
+does; **Linocut** cuts pale streets out of a dark block.
+
+**Your own colours** replaces any of eight colours of the theme: paper, land, lettering,
+water, parks, main streets, side streets, and route and markers. Connecting streets take
+shades between the main and the side ones. Pick a colour or type it as `#C9321A`; what is
+not a colour is refused and the last one stays. One button returns to the theme, and so
+does choosing another theme; both can be undone.
+
+**Map layers** hides water, parks, main, connecting or side streets. The map credit cannot
+be hidden, and where the lettering would be hard to read on the paper (contrast under
+4.5 to 1) the credit is printed in black or white instead.
+
+Colours and layers belong to one poster. They go along to every file, project and print
+of a set. In Collections, choosing a shared palette replaces own colours; Undo brings
+them back.
 
 ## Personal story
 
@@ -78,7 +99,9 @@ missing or impossible, are refused whole.
 layout, lettering, theme, paper, border, dot, PNG resolution), `view` (centre and
 half the map width in metres), `place` (name and country, `null` for Warsaw) and, only
 if the poster has them, `story` (`shape`, `lat`, `lon`, `date`, `dedication`) and `route`
-(`lines`: one text per part, in the encoded polyline format with five decimals).
+(`lines`: one text per part, in the encoded polyline format with five decimals), and
+`style` (`palette`: replaced colours as `#RRGGBB` under `paper`, `land`, `text`, `water`,
+`parks`, `main`, `side`, `accent`; `hidden`: any of `water`, `parks`, `main`, `middle`, `side`).
 It holds no map data, searches or device details, and is never uploaded.
 The centre and the place name do say where the poster is, a story gives its exact
 spot, date and words, and a route shows exactly where it runs, so share a file as you would the poster.
@@ -88,7 +111,7 @@ loaded first and swapped in only when complete, so a bad file, a lost connection
 or Cancel leaves the current poster as it was. A Warsaw project opens offline;
 others need a connection and show the streets as mapped on the day they are
 opened. A version 1 file without `poster.layout` opens as Classic, and one without
-`story` or `route` has none, whatever was on screen before. A damaged one is refused. Files from a
+`story`, `route` or `style` has none, whatever was on screen before. A damaged one is refused. Files from a
 newer version are refused, not guessed at. The format is in `js/project.js`.
 
 ## Collections
