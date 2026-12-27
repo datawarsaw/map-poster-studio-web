@@ -9,6 +9,10 @@ import { projectText, readProject, ProjectError, MAX_BYTES, FORMAT, VERSION } fr
 import { loadWorld, covers, atHome, carry, explain, mountWorldPicker } from './world.js';
 import { STORY_SHAPES, STORY_ICON_PATHS, validateStory, serializeStory, parseCoordinate } from './story.js';
 import { readGPX, makeRoute, validateRoute, routeBox, routeLength, RouteError, MAX_GPX_BYTES } from './route.js';
+import {
+  loadGtfsZip, buildTransit, validateTransit, transitBox, transitSummary,
+  ROUTE_TYPES, TransitError, MAX_ZIP_BYTES, MAX_ROUTES,
+} from './transit.js';
 import { HUES, GROUPS, CREDIT_CONTRAST, contrast, huesOf, parseColour, validateStyle, serializeStyle, styleText } from './style.js';
 
 const $ = (id) => document.getElementById(id);
@@ -26,9 +30,9 @@ const PLACES = [ // name, lat, lon, half width in metres
 const DEFAULTS = {
   title: 'Warszawa', subtitle: 'Śródmieście', autoSubtitle: true, layout: 'gallery', lettering: 'didone', theme: 'ivory',
   size: 'a3', landscape: false, border: true, marker: false, dpi: 300, lat: 52.2330, lon: 21.0160, half: 3000,
-  story: null, route: null, palette: null, hidden: [],
+  story: null, route: null, transit: null, palette: null, hidden: [],
 };
-const PLAIN = { route: null, palette: null, hidden: [] }; // what a project without them means
+const PLAIN = { route: null, transit: null, palette: null, hidden: [] }; // what a project without them means
 const ROUTE_NAME = 'My route'; // title and place name when a route leads somewhere new
 
 // home: the packaged Warsaw map, always there. data: the map on screen, null while there is none.
@@ -41,9 +45,10 @@ function restore() {
   let saved = {};
   try { saved = JSON.parse(localStorage.getItem(STORE)) || {}; } catch { /* private mode or damaged entry */ }
   const s = { ...DEFAULTS };
-  for (const k in s) if (!['story', 'route', 'palette', 'hidden'].includes(k) && typeof saved[k] === typeof s[k]) s[k] = saved[k];
+  for (const k in s) if (!['story', 'route', 'transit', 'palette', 'hidden'].includes(k) && typeof saved[k] === typeof s[k]) s[k] = saved[k];
   s.story = validateStory(saved.story, { strict: false });
   s.route = validateRoute(saved.route);
+  s.transit = validateTransit(saved.transit);
   Object.assign(s, validateStyle(saved.style));
   if (!Object.hasOwn(SIZES, s.size)) s.size = DEFAULTS.size;
   if (!Object.hasOwn(THEMES, s.theme)) s.theme = DEFAULTS.theme;
@@ -68,9 +73,9 @@ const withXY = ({ lat, lon, ...s }) => {
 const centre = () => (data ? toLatLon(data.meta.origin, state.cx, state.cy) : [aim.lat, aim.lon]);
 
 function save() {
-  const { cx, cy, story, route, palette, hidden, ...rest } = state, [lat, lon] = centre();
+  const { cx, cy, story, route, transit, palette, hidden, ...rest } = state, [lat, lon] = centre();
   const cleanStory = serializeStory(story), style = serializeStyle(state);
-  try { localStorage.setItem(STORE, JSON.stringify({ ...rest, lat, lon, place, ...(cleanStory && { story: cleanStory }), ...(route && { route }), ...(style && { style }) })); } catch { /* still usable unsaved */ }
+  try { localStorage.setItem(STORE, JSON.stringify({ ...rest, lat, lon, place, ...(cleanStory && { story: cleanStory }), ...(route && { route }), ...(transit && { transit }), ...(style && { style }) })); } catch { /* still usable unsaved */ }
 }
 
 /** Apply a change, keep the framing inside the data, refresh what depends on it. */
@@ -105,12 +110,13 @@ function syncOutputs(max) {
   $('span-out').textContent = `${text} · 1:${scaleOf(state).toLocaleString('en-GB')}`;
   const [lat, lon] = data ? toLatLon(data.meta.origin, state.cx, state.cy) : [0, 0];
   const storyText = state.story ? ` ${STORY_SHAPES[state.story.shape].name} story marker${state.story.dedication ? ` “${state.story.dedication}”` : ''}.` : '';
-  $('poster').setAttribute('aria-label', !data ? 'Poster preview, no map loaded' : `Poster preview: “${state.title}”, ${THEMES[state.theme].name} theme${styleText(state) && ` (${styleText(state)})`}, ${state.layout === 'classic' ? '' : `${LAYOUTS[state.layout].name} layout, `}${text} of streets around ${coordinates(lat, lon, ', ')}.${state.route ? ` Travel route of ${routeLength(state.route)}.` : ''}${storyText}`);
+  $('poster').setAttribute('aria-label', !data ? 'Poster preview, no map loaded' : `Poster preview: “${state.title}”, ${THEMES[state.theme].name} theme${styleText(state) && ` (${styleText(state)})`}, ${state.layout === 'classic' ? '' : `${LAYOUTS[state.layout].name} layout, `}${text} of streets around ${coordinates(lat, lon, ', ')}.${state.route ? ` Travel route of ${routeLength(state.route)}.` : ''}${state.transit ? ` Transit: ${transitSummary(state.transit)}.` : ''}${storyText}`);
   const bad = missingGlyphs(home.type, state.title + state.subtitle);
   const note = bad.length ? `The poster typefaces have no ${bad.map((c) => `“${c}”`).join(', ')}, so ${bad.length > 1 ? 'they are' : 'it is'} left out. Latin letters, including Polish, all work.` : '';
   if ($('glyph-note').textContent !== note) $('glyph-note').textContent = note;
   syncStory();
   syncRoute();
+  syncTransit();
   syncStyle();
   for (const o of $('dpi').options) {
     const [w, h] = pixelSize(state, Number(o.value));
@@ -332,9 +338,13 @@ function reaches({ lat, lon, half }, { lat: at, lon: on, w = 0, h = 0 }, whole =
 /** A personal story and a route belong to one poster. Where a new place would leave them off the sheet, the date
  *  and dedication must not be printed over another town: the new poster starts without them, and Undo is offered. */
 function partStory(lat, lon) {
-  const { story, route } = state, view = { lat, lon, half: DEFAULTS.half };
-  const lost = { ...(story && !reaches(view, story) && { story: null }), ...(route && !reaches(view, routeBox(route)) && { route: null }) };
-  const what = ['story' in lost && 'personal story', 'route' in lost && 'route'].filter(Boolean).join(' and ');
+  const { story, route, transit } = state, view = { lat, lon, half: DEFAULTS.half };
+  const lost = {
+    ...(story && !reaches(view, story) && { story: null }),
+    ...(route && !reaches(view, routeBox(route)) && { route: null }),
+    ...(transit && !reaches(view, transitBox(transit)) && { transit: null }),
+  };
+  const what = ['story' in lost && 'personal story', 'route' in lost && 'route', 'transit' in lost && 'transit layer'].filter(Boolean).join(' and ');
   if (!what) return;
   backUp();
   Object.assign(state, lost);
@@ -782,6 +792,231 @@ function setupRoute() {
   });
 }
 
+/* ---------- transit art (P6) ---------- */
+
+let transitCatalog = null; // kept in memory only, never saved to localStorage
+
+function syncTransit() {
+  const t = state.transit, has = Boolean(t);
+  $('transit-empty').hidden = has;
+  $('transit-editor').hidden = !has;
+  if (!has) { $('transit-note').textContent = ''; return; }
+  $('transit-info').textContent = transitSummary(t);
+  $('transit-attr').hidden = !t.attribution;
+  $('transit-attr').textContent = t.attribution ? `Source: ${t.attribution}` : '';
+  $('transit-select').hidden = !transitCatalog;
+  let note = '';
+  if (data) {
+    const box = transitBox(t), [lat, lon] = toLatLon(data.meta.origin, state.cx, state.cy);
+    if (!frameFor(state, box)) note = 'The transit network is larger than this layout and paper can hold.';
+    else if (!reaches({ lat, lon, half: state.half }, box, true)) note = 'Part of the transit network is outside the frame.';
+  }
+  if ($('transit-note').textContent !== note) $('transit-note').textContent = note;
+}
+
+function planTransit(transit) {
+  const box = transitBox(transit), view = frameFor(state, box);
+  if (!view) {
+    const { map } = layout(state), km = (m) => (m / 1000).toFixed(m < 1e5 ? 1 : 0);
+    throw new TransitError(`It spans ${km(box.w)} × ${km(box.h)} km. With this layout and paper a poster holds up to ${Math.floor(WIDEST_BOX / 1000)} × ${Math.floor((WIDEST_BOX * map.h) / map.w / 1000)} km.`);
+  }
+  if (homeHolds(view)) return { transit, view, from: 'home' };
+  if (data?.meta.live && !loader) {
+    const [cx, cy] = fromLatLon(data.meta.origin, view.lat, view.lon);
+    if (covers(data, { ...state, cx, cy, half: view.half })) return { transit, view, from: 'screen' };
+  }
+  return { transit, view, from: 'net' };
+}
+
+function adoptTransit({ transit, view, from }, map) {
+  const { story } = state, [lat, lon] = centre();
+  const same = from === 'screen' || (from === 'home' && !place) || reaches({ lat, lon, half: state.half }, transitBox(transit));
+  const titleName = transit.attribution || 'Transit network';
+  const fresh = state.autoSubtitle && (!place || place.label === titleName);
+  const lost = !same && story && !reaches(view, story);
+  backUp();
+  stopLoading();
+  put = nudged = null;
+  Object.assign(state, { transit, half: view.half }, lost && { story: null },
+    (!same || fresh) && { subtitle: transitSummary(transit), autoSubtitle: true }, !same && { title: titleName.slice(0, 40) });
+  aim = { lat: view.lat, lon: view.lon };
+  if (from === 'home') showHome(view.lat, view.lon);
+  else if (from === 'net') {
+    if (!same) place = { ...aim, label: titleName.slice(0, 300), country: '' };
+    else place ||= { ...aim, label: 'Warszawa', country: 'Poland' };
+    showMap({ ...map, type: home.type });
+    set({ cx: 0, cy: 0 });
+    describe();
+  } else {
+    const [cx, cy] = fromLatLon(data.meta.origin, view.lat, view.lon);
+    set({ cx, cy });
+  }
+  syncInputs();
+  picker.clear(); picker.show(place);
+  $('place').value = $('street').value = $('street-note').textContent = '';
+  showBackup(`Transit added: ${transitSummary(transit)}.${lost ? ' Your personal story stayed with the previous poster.' : ''} Your previous poster is backed up.`);
+  say(`Transit added: ${transitSummary(transit)}.`);
+  $('transit-fit').focus({ preventScroll: true });
+}
+
+function setupTransit() {
+  const dialog = $('transiter'), yes = $('transiter-yes'), note = $('transiter-note'), input = $('transit-file');
+  const filtersEl = $('transiter-filters'), listEl = $('transiter-list'), countEl = $('transiter-count');
+  let selected = new Set(), filter = 'all', job = null, turn = 0;
+
+  const busy = (on) => { yes.setAttribute('aria-disabled', on); dialog.setAttribute('aria-busy', on); };
+  const visibleRoutes = () => (transitCatalog ? transitCatalog.routes.filter((r) => filter === 'all' || r.family === filter) : []);
+
+  const renderCount = () => {
+    countEl.textContent = `${selected.size} selected (max ${MAX_ROUTES}).`;
+    yes.disabled = selected.size === 0 || selected.size > MAX_ROUTES;
+  };
+
+  const renderList = () => {
+    listEl.replaceChildren();
+    for (const r of visibleRoutes()) {
+      const label = document.createElement('label');
+      label.className = 'transit-item';
+      const cb = Object.assign(document.createElement('input'), { type: 'checkbox', checked: selected.has(r.id) });
+      cb.addEventListener('change', () => {
+        if (cb.checked) selected.add(r.id); else selected.delete(r.id);
+        renderCount();
+      });
+      const swatch = document.createElement('span');
+      swatch.className = 'transit-swatch';
+      swatch.style.backgroundColor = r.color || themeOf(state).accent;
+      const name = Object.assign(document.createElement('span'), { className: 'transit-name', textContent: r.name });
+      const long = Object.assign(document.createElement('span'), { className: 'transit-long', textContent: r.longName || '' });
+      const badge = Object.assign(document.createElement('span'), {
+        className: `transit-src${r.source === 'schematic' ? ' schematic' : ''}`,
+        textContent: r.source === 'schematic' ? 'stops' : 'shape',
+      });
+      label.append(cb, swatch, name, long, badge);
+      listEl.append(label);
+    }
+    renderCount();
+  };
+
+  const renderFilters = () => {
+    filtersEl.replaceChildren();
+    if (!transitCatalog) return;
+    const opts = [['all', 'All'], ...transitCatalog.families.map((k) => [k, ROUTE_TYPES.find((f) => f.key === k)?.label || k])];
+    for (const [key, label] of opts) {
+      const btn = Object.assign(document.createElement('button'), { type: 'button', textContent: label });
+      btn.setAttribute('aria-pressed', String(filter === key));
+      btn.addEventListener('click', () => { filter = key; renderFilters(); renderList(); });
+      filtersEl.append(btn);
+    }
+  };
+
+  const openPicker = () => {
+    if (!transitCatalog) return;
+    const total = transitCatalog.routes.length;
+    $('transiter-about').textContent = `${total} ${total === 1 ? 'route' : 'routes'} found${transitCatalog.attribution ? ` (${transitCatalog.attribution})` : ''}. Choose lines to draw on the poster.`;
+    const modeEl = $('transiter-mode');
+    if (transitCatalog.mode === 'schematic') {
+      modeEl.hidden = false;
+      modeEl.textContent = 'Schematic mode: this feed has no shapes.txt, so lines connect ordered stops from stops.txt and stop_times.txt.';
+    } else if (transitCatalog.mode === 'mixed') {
+      modeEl.hidden = false;
+      modeEl.textContent = 'Some routes have shapes.txt geometry and others use schematic stop-to-stop lines.';
+    } else {
+      modeEl.hidden = true;
+    }
+    $('transiter-net').hidden = false;
+    note.textContent = '';
+    yes.textContent = 'Apply to poster';
+    busy(false);
+    renderFilters();
+    renderList();
+    if (!dialog.open) dialog.showModal();
+  };
+
+  for (const id of ['transit-add', 'transit-change']) $(id).addEventListener('click', () => input.click());
+  $('transit-select').addEventListener('click', () => { if (transitCatalog) openPicker(); else input.click(); });
+
+  input.addEventListener('change', async () => {
+    const [file] = input.files;
+    if (!file) return;
+    const mine = ++turn;
+    say(`Reading ${file.name}…`);
+    try {
+      if (file.size > MAX_ZIP_BYTES) throw new TransitError(`It is larger than ${Math.round(MAX_ZIP_BYTES / 1048576)} MB.`);
+      const buf = await file.arrayBuffer();
+      const catalog = await loadGtfsZip(buf);
+      if (mine !== turn) return;
+      transitCatalog = catalog;
+      filter = 'all';
+      selected = new Set(catalog.routes.slice(0, Math.min(catalog.routes.length, MAX_ROUTES)).map((r) => r.id));
+      say('');
+      openPicker();
+    } catch (err) {
+      if (!(err instanceof TransitError)) console.warn('GTFS not loaded:', err);
+      if (mine === turn) say(`${file.name} was not opened. ${err instanceof TransitError ? err.message : 'The ZIP file could not be read.'} Your poster is unchanged.`);
+    } finally {
+      if (mine === turn) input.value = '';
+    }
+  });
+
+  $('transiter-all').addEventListener('click', () => {
+    for (const r of visibleRoutes()) {
+      if (selected.size >= MAX_ROUTES) break;
+      selected.add(r.id);
+    }
+    renderList();
+  });
+  $('transiter-none').addEventListener('click', () => { selected.clear(); renderList(); });
+
+  yes.addEventListener('click', async () => {
+    if (job || !transitCatalog) return;
+    let plan;
+    try {
+      const transit = buildTransit(transitCatalog, selected);
+      plan = planTransit(transit);
+    } catch (err) {
+      note.textContent = err instanceof TransitError ? err.message : 'Could not build the transit layer.';
+      return;
+    }
+    const mine = job = new AbortController();
+    let map = null;
+    try {
+      if (plan.from === 'net') {
+        busy(true);
+        note.textContent = 'Loading its streets…';
+        map = await loadWorld({ ...plan.view, view: { ...state, half: plan.view.half }, signal: mine.signal });
+      }
+      if (job !== mine) return;
+      dialog.close();
+      adoptTransit(plan, map);
+    } catch (err) {
+      if (job !== mine) return;
+      job = null;
+      console.warn('Transit not added:', err);
+      busy(false);
+      note.textContent = `The transit layer was not added. ${explain(err)} Your poster is unchanged.`;
+      yes.textContent = 'Try again';
+    }
+  });
+  $('transiter-no').addEventListener('click', () => dialog.close());
+  dialog.addEventListener('close', () => { job?.abort(); job = null; });
+
+  $('transit-fit').addEventListener('click', () => {
+    const { transit } = state;
+    if (!transit) return;
+    const view = frameFor(state, transitBox(transit));
+    if (!view) return say('The transit network is too wide for this layout and paper.');
+    if (!data) return say('There is no map yet.');
+    const [cx, cy] = fromLatLon(data.meta.origin, view.lat, view.lon);
+    set({ cx, cy, half: view.half }, { moving: true });
+    say('The transit network is in the frame.');
+  });
+  $('transit-remove').addEventListener('click', () => {
+    set({ transit: null });
+    say('Transit layer removed.');
+    $('transit-add').focus();
+  });
+}
+
 /* ---------- map style (P5) ---------- */
 
 /** What the current colours make hard to see, or ''. */
@@ -963,7 +1198,7 @@ function setupProjects() {
     const { poster, place: to } = project;
     $('opener-name').textContent = poster.title.trim() || 'Untitled poster';
     const storyInfo = poster.story ? ` Includes a ${STORY_SHAPES[poster.story.shape].name.toLowerCase()} story marker${poster.story.dedication ? ' with a dedication' : poster.story.date ? ' with a date' : ''}.` : '';
-    $('opener-about').textContent = `${to ? [to.label, to.country].filter(Boolean).join(', ') || 'A place without a name' : 'Warsaw'}. ${LAYOUTS[poster.layout].name} layout, ${THEMES[poster.theme].name} ${poster.palette ? 'theme with its own colours' : 'colours'}, ${SIZES[poster.size].label}${poster.landscape && poster.size !== 'square' ? ', landscape' : ''}.${storyInfo}${poster.route ? ` Includes a travel route of ${routeLength(poster.route)}.` : ''}${poster.hidden?.length ? ` Map layers ${styleText({ hidden: poster.hidden })}.` : ''}`;
+    $('opener-about').textContent = `${to ? [to.label, to.country].filter(Boolean).join(', ') || 'A place without a name' : 'Warsaw'}. ${LAYOUTS[poster.layout].name} layout, ${THEMES[poster.theme].name} ${poster.palette ? 'theme with its own colours' : 'colours'}, ${SIZES[poster.size].label}${poster.landscape && poster.size !== 'square' ? ', landscape' : ''}.${storyInfo}${poster.route ? ` Includes a travel route of ${routeLength(poster.route)}.` : ''}${poster.transit ? ` Includes transit: ${transitSummary(poster.transit)}.` : ''}${poster.hidden?.length ? ` Map layers ${styleText({ hidden: poster.hidden })}.` : ''}`;
     $('opener-net').hidden = !to;
     note.textContent = '';
     yes.textContent = 'Open project';
@@ -1217,7 +1452,7 @@ async function start() {
   if (preset) showPresetBanner(preset);
   syncInputs();
   markDistrict();
-  setupControls(); setupStories(); setupRoute(); setupFraming(); setupStreets(); setupProjects(); setupExport();
+  setupControls(); setupStories(); setupRoute(); setupTransit(); setupFraming(); setupStreets(); setupProjects(); setupExport();
   collections(home, download, () => ({ text: projectText(state, ...centre(), place), map: data }));
   picker = mountWorldPicker($('picker'), choosePlace);
   $('panel').inert = false;

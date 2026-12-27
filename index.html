@@ -126,6 +126,26 @@
         <input id="route-file" type="file" aria-label="GPX file" hidden>
       </section>
 
+      <section aria-labelledby="h-transit" id="transit-section">
+        <h2 id="h-transit">Transit art</h2>
+        <p class="note" id="transit-about">Draw public transit lines from a static GTFS ZIP file. The file is read locally on this device and never uploaded.</p>
+        <div id="transit-empty">
+          <button type="button" id="transit-add" aria-describedby="transit-about">Import GTFS ZIP…</button>
+        </div>
+        <div class="story-box" id="transit-editor" hidden>
+          <p class="story-coords-val" id="transit-info"></p>
+          <p class="note" id="transit-attr" hidden></p>
+          <p class="note warn" id="transit-note" role="status"></p>
+          <div class="pair">
+            <button type="button" id="transit-fit">Fit in frame</button>
+            <button type="button" id="transit-select">Select routes…</button>
+            <button type="button" id="transit-change">Change ZIP…</button>
+          </div>
+          <button type="button" class="quiet" id="transit-remove">Remove transit</button>
+        </div>
+        <input id="transit-file" type="file" accept=".zip,application/zip" aria-label="GTFS ZIP file" hidden>
+      </section>
+
       <section aria-labelledby="h-layout">
         <h2 id="h-layout">Layout</h2>
         <fieldset><legend class="vh">Poster layout</legend><div class="swatches layouts" id="layouts"></div></fieldset>
@@ -212,6 +232,24 @@
   <div class="pair">
     <button type="button" id="router-no" autofocus>Cancel</button>
     <button type="button" class="primary" id="router-yes">Add route</button>
+  </div>
+</dialog>
+<dialog id="transiter" aria-labelledby="transiter-title" aria-describedby="transiter-about">
+  <h2 id="transiter-title">Choose transit lines</h2>
+  <p id="transiter-about"></p>
+  <p class="note warn" id="transiter-mode" hidden></p>
+  <div class="transit-filters" id="transiter-filters" role="group" aria-label="Filter by route type"></div>
+  <div class="pair transit-bulk">
+    <button type="button" id="transiter-all">Select visible</button>
+    <button type="button" id="transiter-none">Clear selection</button>
+  </div>
+  <div class="transit-list" id="transiter-list" role="group" aria-label="Transit routes"></div>
+  <p class="note" id="transiter-count" aria-live="polite"></p>
+  <p class="note" id="transiter-net" hidden>The streets around the selected lines will be loaded from OpenFreeMap. Your GTFS ZIP file is never sent.</p>
+  <p class="note warn" id="transiter-note" role="status"></p>
+  <div class="pair">
+    <button type="button" id="transiter-no" autofocus>Cancel</button>
+    <button type="button" class="primary" id="transiter-yes">Apply to poster</button>
   </div>
 </dialog>
 <div id="sheet"></div>

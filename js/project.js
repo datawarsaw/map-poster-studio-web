@@ -6,11 +6,12 @@
 import { SIZES, THEMES, LETTERING, LAYOUTS, MIN_HALF, LIVE_MAX_HALF, clampView, fromLatLon } from './scene.js';
 import { validateStory, serializeStory } from './story.js';
 import { validateRoute } from './route.js';
+import { validateTransit } from './transit.js';
 import { validateStyle, serializeStyle } from './style.js';
 
 export const FORMAT = 'map-poster-studio-project';
 export const VERSION = 1; // raise only when older studios would misread a file; optional additions keep it
-export const MAX_BYTES = 262144; // room for the longest route
+export const MAX_BYTES = 524288; // room for the longest route and transit layer
 const TEXT = { title: 40, subtitle: 60 }, FLAGS = ['landscape', 'border', 'marker'];
 const CHOICES = { layout: LAYOUTS, lettering: LETTERING, theme: THEMES, size: SIZES };
 
@@ -24,7 +25,7 @@ const tidy = (s) => s.replace(/\p{Cc}+/gu, ' ');
  *  Where the place itself was found is left out on purpose: the frame may have been moved away from a home address. */
 export function projectText(state, lat, lon, place) {
   const pick = (keys) => Object.fromEntries(keys.map((k) => [k, state[k]]));
-  const story = serializeStory(state.story), route = validateRoute(state.route), style = serializeStyle(state);
+  const story = serializeStory(state.story), route = validateRoute(state.route), transit = validateTransit(state.transit), style = serializeStyle(state);
   return `${JSON.stringify({
     format: FORMAT,
     version: VERSION,
@@ -33,6 +34,7 @@ export function projectText(state, lat, lon, place) {
     place: place && { label: place.label.slice(0, 300), country: place.country.slice(0, 300) },
     ...(story && { story }),
     ...(route && { route }),
+    ...(transit && { transit }),
     ...(style && { style }),
   }, null, 2)}\n`;
 }
@@ -75,6 +77,9 @@ export function readProject(text, home) {
   poster.story = story;
   if (Object.hasOwn(file, 'route') && file.route !== null) {
     try { poster.route = validateRoute(file.route, { strict: true }); } catch (err) { bad(err.message); }
+  }
+  if (Object.hasOwn(file, 'transit') && file.transit !== null) {
+    try { poster.transit = validateTransit(file.transit, { strict: true }); } catch (err) { bad(err.message); }
   }
   if (Object.hasOwn(file, 'style') && file.style !== null) {
     try { Object.assign(poster, validateStyle(file.style, { strict: true })); } catch (err) { bad(err.message); }

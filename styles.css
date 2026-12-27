@@ -196,3 +196,23 @@ dialog [aria-disabled=true] { opacity: .55; cursor: progress; }
   .preset-banner { padding: .6rem 1rem; font-size: .8rem; }
   .preset-banner .preset-actions { margin-left: 0; width: 100%; }
 }
+
+/* ---------- transit art (P6) ---------- */
+#transiter { max-width: min(520px, calc(100vw - 24px)); width: 100%; }
+.transit-filters { display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 0; }
+.transit-filters button { min-height: 44px; padding: 6px 12px; border: 1px solid currentColor; background: transparent; color: inherit; border-radius: 999px; font: inherit; font-size: .88rem; cursor: pointer; opacity: .78; }
+.transit-filters button[aria-pressed="true"] { opacity: 1; font-weight: 600; background: #1b1a17; color: #f5efe0; }
+.transit-bulk { margin-bottom: 8px; }
+.transit-list { max-height: 40vh; overflow-y: auto; border: 1px solid rgba(27,26,23,.22); border-radius: 6px; padding: 4px; display: flex; flex-direction: column; gap: 2px; }
+.transit-item { display: flex; align-items: center; gap: 10px; min-height: 44px; padding: 6px 8px; border-radius: 4px; cursor: pointer; }
+.transit-item:hover { background: rgba(27,26,23,.06); }
+.transit-item input { width: 18px; height: 18px; flex: none; }
+.transit-swatch { width: 14px; height: 14px; border-radius: 3px; flex: none; border: 1px solid rgba(0,0,0,.2); }
+.transit-name { font-weight: 600; min-width: 2.2em; }
+.transit-long { opacity: .78; font-size: .88rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; flex: 1; min-width: 0; }
+.transit-src { font-size: .72rem; text-transform: uppercase; letter-spacing: .04em; padding: 2px 6px; border: 1px solid rgba(27,26,23,.28); border-radius: 999px; flex: none; }
+.transit-src.schematic { background: rgba(217,58,30,.12); border-color: rgba(217,58,30,.45); }
+@media (max-width: 480px) {
+  #transit-editor .pair { flex-wrap: wrap; }
+  .transit-item { gap: 8px; }
+}

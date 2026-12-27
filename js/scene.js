@@ -3,6 +3,7 @@
 // The same draw() feeds the screen, the PNG, the PDF and the print sheet through a "pen".
 import { drawStory } from './story.js';
 import { drawRoute } from './route.js';
+import { drawTransit } from './transit.js';
 import { recolour, GROUPS } from './style.js';
 
 export const SIZES = {
@@ -353,6 +354,7 @@ function drawMap(pen, state, data, map, view, T, pageW, right = map.x + map.w) {
   // All outlines go first, so that streets run into each other where they meet.
   if (T.casing) for (let c = 4; c >= 0; c--) streets(c, T.casing, ROAD_MM[c] * wide + 0.3 * zoom);
   for (let c = 4; c >= 0; c--) streets(c, T.roads[c], ROAD_MM[c] * wide);
+  if (state.transit) drawTransit(pen, state.transit, { origin: data.meta.origin, X, Y, k, v, u: layout(state).u, T });
   if (state.route) drawRoute(pen, state.route, { origin: data.meta.origin, X, Y, k, v, u: layout(state).u, T });
 }
 
