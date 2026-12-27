@@ -942,8 +942,7 @@ function setupTransit() {
     say(`Reading ${file.name}…`);
     try {
       if (file.size > MAX_ZIP_BYTES) throw new TransitError(`It is larger than ${Math.round(MAX_ZIP_BYTES / 1048576)} MB.`);
-      const buf = await file.arrayBuffer();
-      const catalog = await loadGtfsZip(buf);
+      const catalog = await loadGtfsZip(file, { onProgress: (msg) => { if (mine === turn) say(msg); } });
       if (mine !== turn) return;
       transitCatalog = catalog;
       filter = 'all';
