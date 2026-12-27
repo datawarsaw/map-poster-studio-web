@@ -235,6 +235,11 @@ function showMap(map) {
   $('go-home').hidden = !(map.meta.live || map.meta.regional);
 }
 
+function mapNote(text, ...more) {
+  const note = $('map-note');
+  if (note.textContent !== text || more.length) note.replaceChildren(text, ...more);
+}
+
 function makeRegionalMap(view) {
   const mPerLat = 111195.08;
   const mPerLon = mPerLat * Math.cos((view.lat * Math.PI) / 180);
