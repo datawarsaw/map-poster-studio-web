@@ -3,12 +3,14 @@ import {
   SIZES, THEMES, LETTERING, LAYOUTS, MIN_HALF, loadData, layout, clampView, draw, canvasPen,
   toLatLon, fromLatLon, missingGlyphs, scaleOf, coordinates, simplify,
 } from './scene.js';
-import { makePNG, makePDF, makeSVG, pixelSize } from './export.js';
+import { makePNG, makePDF, makeSVG, makeSVGFile, pixelSize } from './export.js';
+import { projectText, readProject, ProjectError, MAX_BYTES, FORMAT, VERSION } from './project.js';
 import { loadWorld, covers, atHome, carry, explain, mountWorldPicker } from './world.js';
 
 const $ = (id) => document.getElementById(id);
 const BASE = new URL('../', import.meta.url);
 const STORE = 'map-poster-studio-world:v1';
+const STORE_PRESET = 'map-poster-studio:preset';
 const PLACES = [ // name, lat, lon, half width in metres
   ['Śródmieście', 52.2330, 21.0160, 3000], ['Stare Miasto', 52.2497, 21.0125, 1100],
   ['Praga', 52.2535, 21.0400, 1900], ['Saska Kępa', 52.2325, 21.0560, 1500],
@@ -52,8 +54,11 @@ const withXY = ({ lat, lon, ...s }) => {
   return { ...s, cx, cy };
 };
 
+/** Centre of the frame. While there is no map, the centre that was asked for. */
+const centre = () => (data ? toLatLon(data.meta.origin, state.cx, state.cy) : [aim.lat, aim.lon]);
+
 function save() {
-  const { cx, cy, ...rest } = state, [lat, lon] = data ? toLatLon(data.meta.origin, cx, cy) : [aim.lat, aim.lon];
+  const { cx, cy, ...rest } = state, [lat, lon] = centre();
   try { localStorage.setItem(STORE, JSON.stringify({ ...rest, lat, lon, place })); } catch { /* still usable unsaved */ }
 }
 
@@ -510,13 +515,126 @@ function setupControls() {
   });
 }
 
+/* ---------- projects ---------- */
+
+/** Step the district list to the one on screen, if any. */
+function markDistrict() {
+  const here = place ? -1 : PLACES.findIndex(([, lat, lon, half]) => {
+    const [x, y] = fromLatLon(home.meta.origin, lat, lon);
+    return Math.hypot(x - state.cx, y - state.cy) < 5 && Math.abs(half - state.half) < 1;
+  });
+  $('place').value = here < 0 ? '' : here;
+}
+
+function saveProject() {
+  try {
+    const text = projectText(state, ...centre(), place);
+    readProject(text, home.meta); // never hand out a file that could not be opened again
+    const name = `${slug()}-project.json`;
+    download(new Blob([text], { type: 'application/json' }), name);
+    say(`${name} is ready. Use Open project to come back to this poster.`);
+  } catch (err) {
+    console.error(err);
+    say('The project could not be saved. The poster is unchanged.');
+  }
+}
+
+/** Swap the poster on screen for a checked project. map: its live map, already loaded, or null for Warsaw. */
+function adopt({ poster, view, place: next }, map) {
+  stopLoading();
+  dropUndo(); // Undo belongs to the preset, not to the project that replaces it
+  place = next;
+  aim = { lat: view.lat, lon: view.lon };
+  put = nudged = null;
+  Object.assign(state, poster, { half: view.half });
+  syncInputs();
+  picker.clear(); picker.show(place);
+  $('street').value = $('street-note').textContent = '';
+  if (map) {
+    showMap({ ...map, type: home.type });
+    set({ cx: 0, cy: 0 });
+    describe();
+  } else showHome(view.lat, view.lon);
+  markDistrict();
+}
+
+function setupProjects() {
+  const dialog = $('opener'), yes = $('opener-yes'), note = $('opener-note'), input = $('project-file');
+  let project = null, job = null;
+  const busy = (on) => { yes.setAttribute('aria-disabled', on); dialog.setAttribute('aria-busy', on); };
+  const failed = (name, err) => {
+    if (!(err instanceof ProjectError)) console.warn('Project not opened:', err);
+    say(`${name} was not opened. ${err instanceof ProjectError ? err.message : 'The file could not be read.'} Your poster is unchanged.`);
+  };
+
+  $('project-save').addEventListener('click', saveProject);
+  $('project-open').addEventListener('click', () => input.click());
+  input.addEventListener('change', async () => {
+    const [file] = input.files;
+    if (!file) return;
+    try {
+      if (file.size > MAX_BYTES) throw new ProjectError('It is too large to be a project.');
+      project = readProject(await file.text(), home.meta);
+    } catch (err) {
+      return failed(file.name, err);
+    } finally {
+      input.value = ''; // so that the same file can be chosen again
+    }
+    const { poster, place: to } = project;
+    $('opener-name').textContent = poster.title.trim() || 'Untitled poster';
+    $('opener-about').textContent = `${to ? [to.label, to.country].filter(Boolean).join(', ') || 'A place without a name' : 'Warsaw'}. ${LAYOUTS[poster.layout].name} layout, ${THEMES[poster.theme].name} colours, ${SIZES[poster.size].label}${poster.landscape && poster.size !== 'square' ? ', landscape' : ''}.`;
+    $('opener-net').hidden = !to;
+    note.textContent = '';
+    yes.textContent = 'Open project';
+    busy(false);
+    say('');
+    if (!dialog.open) dialog.showModal();
+  });
+
+  // The new map is fetched while the old poster is still in place, so a failure costs nothing.
+  yes.addEventListener('click', async () => {
+    if (job || !project) return;
+    const mine = job = new AbortController(), next = project;
+    let map = null;
+    try {
+      if (next.place) {
+        busy(true);
+        note.textContent = 'Loading its streets…';
+        map = await loadWorld({ ...next.view, view: { ...next.poster, half: next.view.half }, signal: mine.signal });
+      }
+      if (job !== mine) return;
+      dialog.close();
+      adopt(next, map);
+      say('Project opened.');
+    } catch (err) {
+      if (job !== mine) return;
+      job = null;
+      console.warn('Project not opened:', err);
+      busy(false);
+      note.textContent = `The project was not opened. ${explain(err)} Your poster is unchanged.`;
+      yes.textContent = 'Try again';
+    }
+  });
+  $('opener-no').addEventListener('click', () => dialog.close());
+  dialog.addEventListener('close', () => { job?.abort(); job = project = null; }); // Esc and the Back gesture end here too
+}
+
 /* ---------- export ---------- */
 
 const say = (text) => { if ($('status').textContent !== text) $('status').textContent = text; };
 
+const slug = () => fold(state.title).replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') || 'map-poster';
+
 function fileName(ext, extra = '') {
-  const slug = fold(state.title).replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') || 'map-poster';
-  return `${slug}-${state.size}${state.landscape ? '-landscape' : ''}${state.layout === 'classic' ? '' : `-${state.layout}`}${extra}.${ext}`;
+  return `${slug()}-${state.size}${state.landscape ? '-landscape' : ''}${state.layout === 'classic' ? '' : `-${state.layout}`}${extra}.${ext}`;
+}
+
+function download(blob, name) {
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = name;
+  a.click();
+  setTimeout(() => URL.revokeObjectURL(a.href), 60000);
 }
 
 /** Why the poster cannot be saved right now, or ''. */
@@ -528,7 +646,7 @@ function notReady() {
 
 function syncExport() {
   const busy = exporting || !!notReady();
-  for (const id of ['png', 'pdf', 'print']) $(id).setAttribute('aria-disabled', busy);
+  for (const id of ['png', 'pdf', 'svg', 'print']) $(id).setAttribute('aria-disabled', busy);
 }
 
 async function exportFile(kind, name, make) {
@@ -541,11 +659,7 @@ async function exportFile(kind, name, make) {
   try {
     await new Promise((r) => setTimeout(r, 30)); // let the message paint
     const blob = await make(view, map);
-    const a = document.createElement('a');
-    a.href = URL.createObjectURL(blob);
-    a.download = name;
-    a.click();
-    setTimeout(() => URL.revokeObjectURL(a.href), 60000);
+    download(blob, name);
     say(`${name} is ready, ${(blob.size / 1e6).toFixed(1)} MB.`);
   } catch (err) {
     console.error(err);
@@ -568,13 +682,14 @@ function fillSheet() {
 function setupExport() {
   if (!('CompressionStream' in window)) {
     $('png').disabled = $('pdf').disabled = true;
-    say('This browser is too old to make files. Update it, or use Print.');
+    say('This browser is too old to make files. Update it, or use SVG or Print.');
   }
   $('png').addEventListener('click', () => {
     const { dpi } = state;
     exportFile('PNG', fileName('png', `-${dpi}dpi`), (s, map) => makePNG(s, map, dpi, (p) => say(`Drawing the PNG, ${Math.floor(p * 5) * 20}%`)));
   });
   $('pdf').addEventListener('click', () => exportFile('PDF', fileName('pdf'), makePDF));
+  $('svg').addEventListener('click', () => exportFile('SVG', fileName('svg'), makeSVGFile));
   $('print').addEventListener('click', () => { if (notReady()) say(notReady()); else if (!exporting) window.print(); });
   window.addEventListener('beforeprint', fillSheet); // also covers Ctrl+P
   window.addEventListener('afterprint', () => { $('sheet').replaceChildren(); document.body.classList.remove('has-sheet'); });
@@ -590,6 +705,108 @@ async function setupOffline() {
 }
 
 /* ---------- start ---------- */
+
+
+/* ---------- gallery preset handoff (P1) ---------- */
+// The gallery stores a preset in sessionStorage and links here. We show a confirmation
+// banner; the visitor's saved poster is never touched until they explicitly accept.
+
+/** The waiting preset, checked as strictly as a project file, or null. A damaged one is dropped. */
+function readPreset() {
+  try {
+    const p = JSON.parse(sessionStorage.getItem(STORE_PRESET));
+    if (!p) return null;
+    const file = { format: FORMAT, version: VERSION, poster: p, view: p, place: { label: p.city, country: p.country } };
+    return readProject(JSON.stringify(file), home.meta);
+  } catch (err) {
+    console.warn('Gallery preset ignored:', err);
+    clearPreset();
+    return null;
+  }
+}
+
+function clearPreset() {
+  try { sessionStorage.removeItem(STORE_PRESET); } catch { /* ignore */ }
+}
+
+function showPresetBanner(preset) {
+  const banner = $('preset-banner');
+  banner.hidden = false;
+  banner.replaceChildren();
+  const text = document.createElement('span');
+  text.innerHTML = `Open gallery preset: <strong></strong>? Your saved poster will not change until you confirm.`;
+  text.querySelector('strong').textContent = preset.place.label || preset.poster.title;
+  const actions = document.createElement('div');
+  actions.className = 'preset-actions';
+  const accept = Object.assign(document.createElement('button'), { type: 'button', textContent: 'Open preset' });
+  const decline = Object.assign(document.createElement('button'), { type: 'button', textContent: 'Not now', className: 'preset-secondary' });
+  accept.addEventListener('click', () => applyPreset(preset));
+  decline.addEventListener('click', () => { clearPreset(); banner.hidden = true; });
+  actions.append(accept, decline);
+  banner.append(text, actions);
+  accept.focus();
+}
+
+let before = null; // the poster a preset replaced, with its map, so Undo needs no connection
+
+function applyPreset(preset) {
+  before = { state: { ...state }, place, data, aim };
+  clearPreset();
+  const { poster, view, place: next } = preset;
+  put = nudged = null;
+  // Not choosePlace: it would replace the preset's words and width with the place's own.
+  Object.assign(state, poster, { half: view.half });
+  syncInputs();
+  picker.clear();
+  $('street').value = $('street-note').textContent = '';
+  say('');
+  if (atHome(home, view.lat, view.lon, state)) showHome(view.lat, view.lon);
+  else goLive(next);
+  picker.show(place);
+  markDistrict();
+  showPresetApplied(preset);
+}
+
+function showPresetApplied(preset) {
+  const banner = $('preset-banner');
+  banner.hidden = false;
+  banner.replaceChildren();
+  const text = document.createElement('span');
+  text.innerHTML = `Preset <strong></strong> loaded. Your previous poster is backed up.`;
+  text.querySelector('strong').textContent = preset.place.label || preset.poster.title;
+  const actions = document.createElement('div');
+  actions.className = 'preset-actions';
+  const undo = Object.assign(document.createElement('button'), { type: 'button', textContent: 'Undo' });
+  const dismiss = Object.assign(document.createElement('button'), { type: 'button', textContent: 'Keep editing', className: 'preset-secondary' });
+  undo.addEventListener('click', undoPreset);
+  dismiss.addEventListener('click', dropUndo);
+  actions.append(undo, dismiss);
+  banner.append(text, actions);
+}
+
+function dropUndo() {
+  if (before) $('preset-banner').hidden = true;
+  before = null;
+}
+
+function undoPreset() {
+  const old = before;
+  if (!old) return;
+  dropUndo();
+  stopLoading();
+  ({ place, aim } = old);
+  put = nudged = null;
+  Object.assign(state, old.state);
+  syncInputs();
+  picker.clear(); picker.show(place);
+  $('street').value = $('street-note').textContent = '';
+  if (old.data) {
+    showMap(old.data);
+    set({});
+    describe();
+  } else goLive(place, aim.lat, aim.lon);
+  markDistrict();
+}
 
 async function start() {
   const offerRetry = (text) => {
@@ -608,13 +825,11 @@ async function start() {
   buildControls();
   const saved = restore();
   state = withXY(saved);
+  const preset = readPreset();
+  if (preset) showPresetBanner(preset);
   syncInputs();
-  const here = place ? -1 : PLACES.findIndex(([, lat, lon, half]) => {
-    const [x, y] = fromLatLon(home.meta.origin, lat, lon);
-    return Math.hypot(x - state.cx, y - state.cy) < 5 && Math.abs(half - state.half) < 1;
-  });
-  $('place').value = here < 0 ? '' : here;
-  setupControls(); setupFraming(); setupStreets(); setupExport();
+  markDistrict();
+  setupControls(); setupFraming(); setupStreets(); setupProjects(); setupExport();
   picker = mountWorldPicker($('picker'), choosePlace);
   $('panel').inert = false;
   $('studio').removeAttribute('aria-busy');

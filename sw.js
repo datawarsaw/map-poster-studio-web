@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 // VERSION and FILES are written by tools/stamp.py. Each release is cached whole and
 // replaced whole, so an open page never mixes files from two versions.
-const VERSION = 'a5622bb37dfb';
+const VERSION = 'e98f001644b1';
 const FILES = [
   './',
   'about.html',
@@ -11,10 +11,27 @@ const FILES = [
   'fonts/archivo-latin-ext-wdth-normal.woff2',
   'fonts/archivo-latin-wdth-normal.woff2',
   'fonts/bodoni-moda-latin-opsz-normal.woff2',
+  'gallery/presets.js',
+  'gallery/thumbs/buenosaires.webp',
+  'gallery/thumbs/capetown.webp',
+  'gallery/thumbs/copenhagen.webp',
+  'gallery/thumbs/helsinki.webp',
+  'gallery/thumbs/krakow.webp',
+  'gallery/thumbs/london.webp',
+  'gallery/thumbs/newyork.webp',
+  'gallery/thumbs/paris.webp',
+  'gallery/thumbs/sanfrancisco.webp',
+  'gallery/thumbs/sydney.webp',
+  'gallery/thumbs/tokyo.webp',
+  'gallery/thumbs/warsaw.webp',
+  'gallery.css',
+  'gallery.html',
   'icon.svg',
   'index.html',
   'js/app.js',
   'js/export.js',
+  'js/gallery.js',
+  'js/project.js',
   'js/scene.js',
   'js/world.js',
   'LICENSE',

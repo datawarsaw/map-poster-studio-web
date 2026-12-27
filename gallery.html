@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' blob: data:; connect-src 'self' https://tiles.openfreemap.org; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Inspiration Gallery · Map Poster Studio</title>
+<meta name="description" content="Twelve ready-made street-map posters from cities around the world. Pick one and make it yours.">
+<meta name="theme-color" content="#F8F4EA">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="gallery.css">
+<script type="module" src="js/gallery.js"></script>
+</head>
+<body>
+<main class="gallery-page">
+  <header class="gallery-header">
+    <p><a href="./">← Back to the studio</a></p>
+    <h1>Inspiration Gallery</h1>
+    <p class="gallery-intro">Twelve cities, twelve posters. Each is a starting point — pick one, then make it yours.</p>
+  </header>
+  <div class="gallery-grid" id="gallery-grid" role="list" aria-label="Poster presets"></div>
+  <footer class="gallery-footer">
+    <p>Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>, ODbL. Place names © GeoNames, CC BY 4.0.</p>
+    <p><a href="about.html">About, printing tips and licences</a></p>
+  </footer>
+</main>
+<noscript><p class="noscript">The gallery needs JavaScript to draw the poster previews.</p></noscript>
+</body>
+</html>

@@ -136,10 +136,16 @@ export async function makePDF(state, data) {
   return new Blob(chunks, { type: 'application/pdf' });
 }
 
-/* ---------- SVG, for the browser's own print dialog ---------- */
+/* ---------- SVG, for the browser's own print dialog and as a file ---------- */
 
-export function makeSVG(state, data) {
-  const { w, h } = layout(state), out = [];
+/** Text safe to put in XML: escaped, and without characters XML does not allow. */
+const xml = (s) => s.replace(/[^\t\n\r\u0020-\uD7FF\uE000-\uFFFD\u{10000}-\u{10FFFF}]/gu, '').replace(/[&<>"]/g, (c) => `&#${c.charCodeAt(0)};`);
+
+export const makeSVGFile = (state, data) => new Blob([makeSVG(state, data, true)], { type: 'image/svg+xml' });
+
+/** file: also carry the title, the map credit and its links, and clip in the way drawing programs understand. */
+export function makeSVG(state, data, file = false) {
+  const { w, h } = layout(state), out = [], links = [];
   let d = [];
   const emit = (attrs) => { if (d.length) out.push(`<path d="${d.join('')}" ${attrs}/>`); d = []; };
   draw({
@@ -150,8 +156,9 @@ export function makeSVG(state, data) {
     Z: () => d.push('Z'),
     fill: (c, eo) => emit(`fill="${c}"${eo ? ' fill-rule="evenodd"' : ''}`),
     stroke: (c, width) => emit(`fill="none" stroke="${c}" stroke-width="${n(width)}"`),
-    clip: (r) => out.push(`<svg x="${n(r.x)}" y="${n(r.y)}" width="${n(r.w)}" height="${n(r.h)}" viewBox="${n(r.x)} ${n(r.y)} ${n(r.w)} ${n(r.h)}">`),
-    unclip: () => out.push('</svg>'),
+    clip: (r) => out.push(file ? `<clipPath id="map"><rect x="${n(r.x)}" y="${n(r.y)}" width="${n(r.w)}" height="${n(r.h)}"/></clipPath><g clip-path="url(#map)">` : `<svg x="${n(r.x)}" y="${n(r.y)}" width="${n(r.w)}" height="${n(r.h)}" viewBox="${n(r.x)} ${n(r.y)} ${n(r.w)} ${n(r.h)}">`),
+    unclip: () => out.push(file ? '</g>' : '</svg>'),
+    ...(file && { link: (r, url) => links.push(`<a href="${xml(url)}"><rect x="${n(r.x)}" y="${n(r.y)}" width="${n(r.w)}" height="${n(r.h)}" fill="none" pointer-events="all"/></a>`) }),
   }, state, data);
-  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}" width="${w}mm" height="${h}mm" stroke-linecap="round" stroke-linejoin="round">${out.join('')}</svg>`;
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}" width="${w}mm" height="${h}mm" stroke-linecap="round" stroke-linejoin="round">${file ? `<title>${xml(state.title || 'Map poster')}</title><desc>${xml(notice(data))}</desc>` : ''}${out.join('')}${links.join('')}</svg>`;
 }

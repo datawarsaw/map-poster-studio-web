@@ -6,7 +6,7 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' blob: data:; connect-src 'self' https://tiles.openfreemap.org; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <title>Map Poster Studio: street-map posters of any place</title>
-<meta name="description" content="Search for any place in the world, frame its streets, set the title and colours, and download a print-ready PNG or PDF.">
+<meta name="description" content="Search for any place in the world, frame its streets, set the title and colours, and download a print-ready PNG, PDF or SVG.">
 <meta name="theme-color" content="#F8F4EA">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="manifest" href="manifest.webmanifest">
@@ -16,6 +16,7 @@
 </head>
 <body>
 <main class="studio" id="studio" aria-busy="true">
+  <div class="preset-banner" id="preset-banner" role="alert" hidden></div>
   <section class="stage" id="stage" aria-label="Poster preview">
     <div class="wall" id="wall">
       <div class="frame" id="frame" tabindex="0" role="group" aria-label="Map framing" aria-describedby="frame-help">
@@ -38,6 +39,7 @@
   <div class="panel" id="panel" inert>
     <header>
       <h1>Map Poster Studio</h1>
+      <p><a href="gallery.html" class="gallery-link">Inspiration Gallery</a></p>
       <p>Any place, street by street. Find it, frame it, print it.</p>
     </header>
 
@@ -94,6 +96,16 @@
         <label class="field"><span>PNG resolution</span><select id="dpi"></select></label>
         <button type="button" class="quiet" id="reset">Start over</button>
       </section>
+
+      <section aria-labelledby="h-project">
+        <h2 id="h-project">Project</h2>
+        <p class="note" id="project-about">Keep this poster as a small file, to change it later or on another device. The file is made here and sent nowhere.</p>
+        <div class="pair">
+          <button type="button" id="project-save" aria-describedby="project-about">Save project</button>
+          <button type="button" id="project-open">Open project…</button>
+        </div>
+        <input id="project-file" type="file" accept=".json,application/json" aria-label="Project file" hidden>
+      </section>
     </form>
 
     <footer class="colophon">
@@ -105,12 +117,24 @@
     <div class="export" role="group" aria-label="Export">
       <button type="button" class="primary" id="png">Save PNG</button>
       <button type="button" class="primary" id="pdf">Save PDF</button>
+      <button type="button" id="svg">Save SVG</button>
       <button type="button" id="print">Print…</button>
       <p id="status" role="status"></p>
     </div>
   </div>
 </main>
 <noscript><p class="noscript">Map Poster Studio draws the poster in your browser, so it needs JavaScript switched on.</p></noscript>
+<dialog id="opener" aria-labelledby="opener-title" aria-describedby="opener-about opener-warn">
+  <h2 id="opener-title">Open “<span id="opener-name"></span>”?</h2>
+  <p id="opener-about"></p>
+  <p id="opener-warn">It replaces the poster on screen. To keep that one, cancel and save it as a project first.</p>
+  <p class="note" id="opener-net">Its streets are loaded from OpenFreeMap, so this needs a connection.</p>
+  <p class="note warn" id="opener-note" role="status"></p>
+  <div class="pair">
+    <button type="button" id="opener-no" autofocus>Cancel</button>
+    <button type="button" class="primary" id="opener-yes">Open project</button>
+  </div>
+</dialog>
 <div id="sheet"></div>
 </body>
 </html>

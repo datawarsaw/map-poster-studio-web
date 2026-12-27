@@ -1,0 +1,50 @@
+/* SPDX-License-Identifier: MIT */
+/* P1 inspiration gallery styles. Responsive grid, desktop + mobile. */
+
+.gallery-page { max-width: 80rem; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
+.gallery-header { margin-bottom: 2rem; }
+.gallery-header h1 { font: 500 2.5rem/1.05 'Bodoni Moda', Didot, serif; letter-spacing: -.015em; margin: .5rem 0; }
+.gallery-intro { color: var(--soft); max-width: 55ch; }
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 1.5rem;
+}
+
+.gallery-card {
+  display: flex; flex-direction: column;
+  background: var(--field); border: 1px solid var(--rule);
+  border-radius: 2px; overflow: hidden;
+  transition: box-shadow .15s ease;
+}
+.gallery-card:hover { box-shadow: 0 4px 20px -6px #1b1a1740; }
+.gallery-card canvas {
+  width: 100%; height: auto; display: block;
+  background: var(--wall); border-bottom: 1px solid var(--rule);
+}
+.gallery-card-body { padding: .85rem 1rem; display: grid; gap: .35rem; flex: 1; }
+.gallery-card-city { font: 650 1.05rem/1.2 Archivo, sans-serif; margin: 0; }
+.gallery-card-meta { font-size: .8rem; color: var(--soft); display: flex; flex-wrap: wrap; gap: .25rem .6rem; }
+.gallery-card-meta span { white-space: nowrap; }
+.gallery-card-swatch { display: inline-block; width: .7rem; height: .7rem; border-radius: 50%; vertical-align: -1px; margin-right: .25rem; border: 1px solid #0002; }
+.gallery-card-actions { padding: 0 1rem 1rem; }
+.gallery-card-actions button {
+  width: 100%; min-height: 2.5rem;
+  background: var(--red); border-color: var(--red); color: #fff;
+  font-weight: 550; cursor: pointer;
+}
+.gallery-card-actions button:hover { background: var(--red-deep); border-color: var(--red-deep); }
+
+.gallery-footer { margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid var(--rule); font-size: .8rem; color: var(--soft); display: grid; gap: .4rem; }
+
+@media (max-width: 52rem) {
+  .gallery-page { padding: 1.25rem 1rem 3rem; }
+  .gallery-header h1 { font-size: 1.8rem; }
+  .gallery-grid { grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: .75rem; }
+  .gallery-card-body { padding: .6rem .75rem; }
+  .gallery-card-city { font-size: .9rem; }
+  .gallery-card-meta { font-size: .7rem; }
+  .gallery-card-actions { padding: 0 .75rem .75rem; }
+  .gallery-card-actions button { min-height: 2.75rem; font-size: .85rem; }
+}

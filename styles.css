@@ -101,9 +101,9 @@ legend { padding: 0 0 .3rem; }
 .colophon { display: grid; gap: .5rem; padding: 1.25rem 0 1.5rem; font-size: .8125rem; color: var(--soft); }
 #offline:empty { display: none; }
 
-.export { position: sticky; bottom: 0; margin: 0 -1.75rem; padding: 1rem 1.75rem max(.75rem, env(safe-area-inset-bottom)); background: var(--paper); border-top: 1px solid var(--ink); display: grid; grid-template-columns: 1fr 1fr auto; gap: .5rem; z-index: 3; }
-.export button { padding-inline: .5rem; min-height: 2.75rem; }
-.export #print { padding-inline: .8rem; }
+.export { position: sticky; bottom: 0; margin: 0 -1.75rem; padding: 1rem 1.75rem max(.75rem, env(safe-area-inset-bottom)); background: var(--paper); border-top: 1px solid var(--ink); display: grid; grid-template-columns: repeat(3, 1fr) auto; gap: .5rem; z-index: 3; }
+.export button { padding-inline: .25rem; min-height: 2.75rem; font-size: .9375rem; white-space: nowrap; }
+.export #print { padding-inline: .5rem; }
 .primary { background: var(--red); border-color: var(--red); color: #fff; }
 .primary:hover { background: var(--red-deep); border-color: var(--red-deep); color: #fff; }
 .export [aria-disabled=true] { opacity: .55; cursor: progress; }
@@ -122,6 +122,20 @@ legend { padding: 0 0 .3rem; }
   html { scroll-padding-top: 0; }
 }
 
+@media (max-width: 23rem) {
+  .export { gap: .35rem; }
+  .export button { font-size: .8125rem; }
+}
+
+/* projects */
+.pair { display: grid; grid-template-columns: 1fr 1fr; gap: .5rem; }
+.pair button { padding-inline: .5rem; min-height: 2.75rem; }
+dialog { width: min(27rem, 100vw - 2rem); max-height: calc(100dvh - 2rem); overflow-y: auto; overscroll-behavior: contain; padding: 1.5rem; border: 1px solid var(--ink); background: var(--paper); color: inherit; box-shadow: 0 18px 34px -14px #1b1a1780; }
+dialog[open] { display: grid; gap: .85rem; }
+dialog::backdrop { background: #1b1a178c; overflow: hidden; overscroll-behavior: contain; }
+dialog h2 { font: 500 1.5rem/1.15 'Bodoni Moda', Didot, serif; overflow-wrap: anywhere; }
+dialog [aria-disabled=true] { opacity: .55; cursor: progress; }
+
 /* about page */
 .page { max-width: 42rem; margin: 0 auto; padding: 3rem 1.25rem 4rem; }
 .page h1 { font-size: 2.75rem; margin: 1rem 0; }
@@ -135,4 +149,25 @@ legend { padding: 0 0 .3rem; }
   body.has-sheet > :not(#sheet) { display: none; }
   body.has-sheet #sheet { display: block; overflow: hidden; line-height: 0; print-color-adjust: exact; -webkit-print-color-adjust: exact; }
   #sheet svg { display: block; }
+}
+
+/* P1 gallery: preset confirmation banner + gallery link */
+.gallery-link { font-size: .8rem; color: var(--red); text-decoration: underline; text-underline-offset: .18em; }
+.preset-banner {
+  grid-column: 1 / -1; display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1rem;
+  padding: .75rem 1.25rem; background: var(--ink); color: var(--paper); font-size: .875rem;
+}
+.preset-banner[hidden] { display: none; }
+.preset-banner strong { font-weight: 650; }
+.preset-banner .preset-actions { display: flex; gap: .5rem; margin-left: auto; }
+.preset-banner button {
+  min-height: 2rem; padding: .2rem .8rem; font-size: .8rem; font-weight: 550;
+  background: var(--paper); color: var(--ink); border: 1px solid var(--paper); cursor: pointer;
+}
+.preset-banner button:hover { background: var(--red); border-color: var(--red); color: #fff; }
+.preset-banner button.preset-secondary { background: none; color: var(--paper); }
+.preset-banner button.preset-secondary:hover { background: #ffffff22; color: var(--paper); }
+@media (max-width: 52rem) {
+  .preset-banner { padding: .6rem 1rem; font-size: .8rem; }
+  .preset-banner .preset-actions { margin-left: 0; width: 100%; }
 }

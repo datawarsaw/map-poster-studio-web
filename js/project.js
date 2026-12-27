@@ -1,0 +1,72 @@
+// SPDX-License-Identifier: MIT
+// Project files: a poster's settings as versioned JSON, to reopen or move to another device.
+// A file holds only what is listed in projectText(): no map data, dates, searches or device details.
+import { SIZES, THEMES, LETTERING, LAYOUTS, MIN_HALF, LIVE_MAX_HALF, clampView, fromLatLon } from './scene.js';
+
+export const FORMAT = 'map-poster-studio-project';
+export const VERSION = 1; // raise only when older studios would misread a file; optional additions keep it
+export const MAX_BYTES = 65536;
+const TEXT = { title: 40, subtitle: 60 }, FLAGS = ['landscape', 'border', 'marker'];
+const CHOICES = { layout: LAYOUTS, lettering: LETTERING, theme: THEMES, size: SIZES };
+
+/** Thrown with a message meant for people. */
+export class ProjectError extends Error { name = 'ProjectError'; }
+const bad = (why) => { throw new ProjectError(why); };
+const isObject = (v) => typeof v === 'object' && v !== null && !Array.isArray(v);
+const tidy = (s) => s.replace(/\p{Cc}+/gu, ' ');
+
+/** state: the studio's settings; lat, lon: the centre of the frame; place: the live place, null for Warsaw.
+ *  Where the place itself was found is left out on purpose: the frame may have been moved away from a home address. */
+export function projectText(state, lat, lon, place) {
+  const pick = (keys) => Object.fromEntries(keys.map((k) => [k, state[k]]));
+  return `${JSON.stringify({
+    format: FORMAT,
+    version: VERSION,
+    poster: { ...pick(['title', 'subtitle']), autoSubtitle: state.autoSubtitle, ...pick([...Object.keys(CHOICES), ...FLAGS, 'dpi']) },
+    view: { lat, lon, half: state.half },
+    place: place && { label: place.label.slice(0, 300), country: place.country.slice(0, 300) },
+  }, null, 2)}\n`;
+}
+
+/** Check a whole file before anything is changed. home: the packaged map's meta.
+ *  Returns { poster, view, place }, or throws a ProjectError. */
+export function readProject(text, home) {
+  let file;
+  try { file = JSON.parse(text.replace(/^\uFEFF/, '')); } catch { bad('It is not a project file, or it is damaged.'); }
+  if (!isObject(file) || file.format !== FORMAT) bad('It is not a Map Poster Studio project.');
+  if (!Number.isInteger(file.version) || file.version < 1) bad('Its version number is missing or damaged.');
+  if (file.version > VERSION) bad('It was made by a newer version of the studio. Reload this page to update, then try again.');
+  const { poster: p, view: v, place: where = null } = file;
+  if (!isObject(p) || !isObject(v)) bad('Part of the project is missing.');
+
+  const poster = {};
+  for (const [k, max] of Object.entries(TEXT)) {
+    if (typeof p[k] !== 'string' || [...p[k]].length > max) bad(`Its ${k} is missing or longer than ${max} characters.`);
+    poster[k] = tidy(p[k]);
+  }
+  for (const [k, options] of Object.entries(CHOICES)) {
+    // Posters from before there was a choice of layout were all Classic.
+    const value = k === 'layout' && !Object.hasOwn(p, k) ? 'classic' : p[k];
+    if (typeof value !== 'string' || !Object.hasOwn(options, value)) bad(`Its ${k} is not one this studio has.`);
+    poster[k] = value;
+  }
+  for (const k of FLAGS) {
+    if (typeof p[k] !== 'boolean') bad(`Its ${k} setting is damaged.`);
+    poster[k] = p[k];
+  }
+  if (![150, 300].includes(p.dpi)) bad('Its PNG resolution is not one this studio has.');
+  poster.dpi = p.dpi;
+  poster.autoSubtitle = p.autoSubtitle === true;
+
+  if (![v.lat, v.lon, v.half].every(Number.isFinite) || Math.abs(v.lat) > 90 || Math.abs(v.lon) > 180) bad('Its map position is damaged.');
+  const view = { lat: v.lat, lon: v.lon, half: v.half };
+  if (where === null) {
+    // The packaged map must hold the whole frame, or another part of Warsaw would be shown in its place.
+    const [cx, cy] = fromLatLon(home.origin, v.lat, v.lon), fit = clampView({ ...poster, cx, cy, half: v.half }, home);
+    if (Math.hypot(fit.cx - cx, fit.cy - cy) > 1 || Math.abs(fit.half - v.half) > 1) bad('Its frame lies outside the map of Warsaw.');
+    return { poster, view, place: null };
+  }
+  if (!isObject(where) || ![where.label, where.country].every((s) => typeof s === 'string' && s.length <= 300)) bad('Its place is damaged.');
+  if (Math.abs(v.lat) > 85.001 || v.half < MIN_HALF || v.half > LIVE_MAX_HALF) bad('Its map position is out of range.');
+  return { poster, view, place: { lat: v.lat, lon: v.lon, label: tidy(where.label), country: tidy(where.country) } };
+}

@@ -2,7 +2,7 @@
 
 Make a street-map poster of any place on Earth. Search for it or give its
 coordinates, choose the framing, words, colours and paper size, then download a
-PNG or a vector PDF. The poster is made in the browser: no account, no API key,
+PNG, a vector PDF or an SVG. The poster is made in the browser: no account, no API key,
 no tracking, no build step.
 
 - **Warsaw** is packaged and works offline after the first visit.
@@ -18,7 +18,10 @@ no tracking, no build step.
 3. Pick a layout, then set the title and the line beneath, the lettering, the
    colours and the paper.
 4. **Save PDF** for a print shop, **Save PNG** for screens and photo labs, or
-   **Print…** for your own printer.
+   **Save SVG** to keep working in a drawing program, or **Print…** for your own
+   printer.
+5. **Save project** keeps the poster's settings as a small file. **Open project…**
+   brings them back, here or on another device.
 
 Choosing a new place sets the title, the line beneath and the map width afresh.
 Layout, colours, lettering and paper stay. The last poster is remembered in this browser.
@@ -36,6 +39,22 @@ setting. Changing the layout keeps the place and the map width. Long titles brea
 into two lines in Gallery and Editorial where that keeps them larger. The files
 of those two carry the layout in their name. Posters saved in this browser before
 layouts existed open as Classic.
+
+## Project files
+
+`<title>-project.json` is plain JSON: `format`, `version` (now 1), `poster` (words,
+layout, lettering, theme, paper, border, dot, PNG resolution), `view` (centre and
+half the map width in metres) and `place` (name and country, `null` for Warsaw).
+It holds no map data, dates, searches or device details, and is never uploaded.
+The centre and the place name do say where the poster is, so share a file as you
+would the poster.
+
+A file is checked whole and confirmed before anything changes. A live map is
+loaded first and swapped in only when complete, so a bad file, a lost connection
+or Cancel leaves the current poster as it was. A Warsaw project opens offline;
+others need a connection and show the streets as mapped on the day they are
+opened. A version 1 file without `poster.layout` opens as Classic. Files from a
+newer version are refused, not guessed at. The format is in `js/project.js`.
 
 ## Host it
 
@@ -56,7 +75,7 @@ and `FILES` in `sw.js` must change too, or returning visitors keep the old copy.
 - Warsaw: a 40 × 40 km square, OpenStreetMap of 17 October 2026.
 - Elsewhere: up to 25 km across, between 85° south and 85° north.
 - Sizes: A4, A3, A2, 50 × 70 cm and a 30 cm square, portrait or landscape.
-- PDF colours are RGB. There is no bleed and there are no crop marks.
+- PDF and SVG colours are RGB. There is no bleed and there are no crop marks.
 - Poster lettering is Latin only.
 
 ## Licences
