@@ -49,6 +49,7 @@ export const HOME_CREDIT = { text: 'Map data © OpenStreetMap contributors, ODbL
 export const creditOf = (data) => data.meta.credit || HOME_CREDIT;
 export const MIN_HALF = 600;
 export const LIVE_MAX_HALF = 19500; // widest live map: 39 km across (matches maps/maps.js MAX_RADIUS = 20 km)
+export const REGIONAL_MAX_HALF = 250000; // neutral vector canvas for full metropolitan/suburban transit (no street tiles)
 export const WIDEST_BOX = (2 * LIVE_MAX_HALF) / 1.03; // what fits in it without touching the edge
 const ROAD_MM = [2.05, 1.6, 1.15, 0.78, 0.46]; // at A3 width, 6 km across
 
@@ -122,12 +123,13 @@ export function layout(state) {
 }
 
 /** Keep the map window inside the packaged data. Live maps load more instead, so only size and latitude are limited. */
-export function clampView(state, { live, half, origin }) {
+export function clampView(state, { live, regional, half, origin }) {
   const { map } = layout(state), ratio = map.h / map.w;
-  if (live) {
+  if (live || regional) {
+    const limit = regional ? REGIONAL_MAX_HALF : LIVE_MAX_HALF;
     const lat = Math.max(-85, Math.min(85, toLatLon(origin, 0, state.cy)[0]));
     return {
-      half: Math.min(LIVE_MAX_HALF, Math.max(MIN_HALF, state.half)), max: LIVE_MAX_HALF,
+      half: Math.min(limit, Math.max(MIN_HALF, state.half)), max: limit,
       cx: state.cx, cy: (lat - origin.lat) * origin.mPerLat,
     };
   }
@@ -139,9 +141,9 @@ export function clampView(state, { live, half, origin }) {
 
 /** The frame that shows a whole box ({ lat, lon, w, h }, in metres) with some room around it,
  *  or null where even the widest map is too small. */
-export function frameFor(state, { lat, lon, w, h }) {
-  const { map } = layout(state), need = Math.max(w, (h * map.w) / map.h);
-  return need > WIDEST_BOX ? null : { lat, lon, half: Math.min(LIVE_MAX_HALF, Math.max(MIN_HALF, (need / 2) * 1.15)) };
+export function frameFor(state, { lat, lon, w, h }, maxHalf = LIVE_MAX_HALF) {
+  const { map } = layout(state), need = Math.max(w, (h * map.w) / map.h), widest = (2 * maxHalf) / 1.03;
+  return need > widest ? null : { lat, lon, half: Math.min(maxHalf, Math.max(MIN_HALF, (need / 2) * 1.15)) };
 }
 
 /** Half side of the square a view needs, in metres from its own centre. */
@@ -354,6 +356,24 @@ function drawMap(pen, state, data, map, view, T, pageW, right = map.x + map.w) {
   // All outlines go first, so that streets run into each other where they meet.
   if (T.casing) for (let c = 4; c >= 0; c--) streets(c, T.casing, ROAD_MM[c] * wide + 0.3 * zoom);
   for (let c = 4; c >= 0; c--) streets(c, T.roads[c], ROAD_MM[c] * wide);
+  // Regional mode: clean neutral cartographic grid (zero street tiles fetched)
+  if (data.meta.regional) {
+    const rawStep = (state.half * 2) / 6;
+    const step = [5000, 10000, 20000, 50000, 100000].find((s) => s >= rawStep) || 100000;
+    const xMin = Math.floor((v.x0 - X) / k / step) * step;
+    const xMax = Math.ceil((v.x1 - X) / k / step) * step;
+    const yMin = Math.floor((Y - v.y1) / k / step) * step;
+    const yMax = Math.ceil((Y - v.y0) / k / step) * step;
+    for (let gx = xMin; gx <= xMax; gx += step) {
+      const px = gx * k + X;
+      pen.M(px, v.y0); pen.L(px, v.y1);
+    }
+    for (let gy = yMin; gy <= yMax; gy += step) {
+      const py = Y - gy * k;
+      pen.M(v.x0, py); pen.L(v.x1, py);
+    }
+    pen.stroke(T.water, 0.22 * layout(state).u);
+  }
   if (state.transit) drawTransit(pen, state.transit, { origin: data.meta.origin, X, Y, k, v, u: layout(state).u, T });
   if (state.route) drawRoute(pen, state.route, { origin: data.meta.origin, X, Y, k, v, u: layout(state).u, T });
 }
@@ -374,14 +394,15 @@ const scaleText = (state) => `1:${scaleOf(state).toLocaleString('en-GB').replace
 function creditLineText(data, state) {
   const owed = creditOf(data);
   const transit = state?.transit?.attribution ? ` · Transit: ${state.transit.attribution}` : '';
-  return { owed, printed: `${owed.text} · ${owed.url}${transit}` };
+  const url = owed.url ? ` · ${owed.url}` : '';
+  return { owed, printed: `${owed.text}${url}${transit}` };
 }
 
 function drawCredit(pen, data, T, size, max, x, y, state) {
   const line = liner(pen, data, T.credit ? { ...T, text: T.credit } : T);
   const { owed, printed } = creditLineText(data, state);
   const credit = line('text', printed, 0.01, size, max, x, y);
-  pen.link?.(credit, `https://${owed.url}`);
+  if (owed.url) pen.link?.(credit, `https://${owed.url}`);
   for (const [words, url] of pen.link ? owed.links : []) { // later links lie on top
     const at = printed.indexOf(words), widthOf = (s) => (setLine(data.type.text, s, 0.01).width * credit.w) / setLine(data.type.text, printed, 0.01).width;
     if (at >= 0) pen.link({ ...credit, x: credit.x + widthOf(printed.slice(0, at)), w: widthOf(words) }, url);

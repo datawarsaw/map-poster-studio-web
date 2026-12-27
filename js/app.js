@@ -2,7 +2,7 @@
 import { collections } from './collections.js';
 import { TRANSIT_PRESETS } from '../gallery/transit-presets.js';
 import {
-  SIZES, THEMES, LETTERING, LAYOUTS, MIN_HALF, loadData, layout, clampView, draw, canvasPen,
+  SIZES, THEMES, LETTERING, LAYOUTS, LAYERS, MIN_HALF, REGIONAL_MAX_HALF, loadData, layout, clampView, draw, canvasPen,
   toLatLon, fromLatLon, missingGlyphs, scaleOf, coordinates, simplify, frameFor, WIDEST_BOX, themeOf,
 } from './scene.js';
 import { makePNG, makePDF, makeSVG, makeSVGFile, pixelSize } from './export.js';
@@ -60,7 +60,7 @@ function restore() {
   if (![150, 300].includes(s.dpi)) s.dpi = DEFAULTS.dpi;
   const p = saved.place;
   if (p && Number.isFinite(p.lat) && Number.isFinite(p.lon) && Math.abs(p.lat) <= 90 && Math.abs(p.lon) <= 180) {
-    place = { lat: p.lat, lon: p.lon, label: String(p.label ?? ''), country: String(p.country ?? '') };
+    place = { lat: p.lat, lon: p.lon, label: String(p.label ?? ''), country: String(p.country ?? ''), ...(p.regional === true && s.transit && { regional: true }) };
   }
   return s;
 }
@@ -232,17 +232,30 @@ function showMap(map) {
   $('stage').classList.remove('blank');
   $('loading').hidden = true;
   $('home-tools').hidden = !!map.meta.live;
-  $('go-home').hidden = !map.meta.live;
+  $('go-home').hidden = !(map.meta.live || map.meta.regional);
 }
 
-function mapNote(text, ...more) {
-  const note = $('map-note');
-  if (note.textContent !== text || more.length) note.replaceChildren(text, ...more);
+function makeRegionalMap(view) {
+  const mPerLat = 111195.08;
+  const mPerLon = mPerLat * Math.cos((view.lat * Math.PI) / 180);
+  const layers = Object.fromEntries(LAYERS.map((name) => [name, []]));
+  return {
+    layers,
+    type: home.type,
+    meta: {
+      live: false,
+      regional: true,
+      origin: { lat: view.lat, lon: view.lon, mPerLat, mPerLon },
+      half: Math.max(view.half * 2, REGIONAL_MAX_HALF),
+      credit: { text: 'Regional transit diagram (no street tiles)', url: '', links: [] },
+    },
+  };
 }
 
 function describe() {
   gap = false;
-  const { live, snapshot, hasStreets } = data.meta;
+  const { live, regional, snapshot, hasStreets } = data.meta;
+  if (regional) return mapNote('Regional view: wide transit network drawn on a neutral vector canvas (no street tiles fetched).');
   if (!live) return mapNote('');
   if (hasStreets === false) return mapNote('No streets are mapped here, so the poster shows only land and water.');
   const day = snapshot && new Date(`${snapshot}T00:00Z`).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
@@ -809,7 +822,8 @@ function syncTransit() {
   let note = '';
   if (data) {
     const box = transitBox(t), [lat, lon] = toLatLon(data.meta.origin, state.cx, state.cy);
-    if (!frameFor(state, box)) note = 'The transit network is larger than this layout and paper can hold.';
+    if (data.meta.regional) note = 'Regional view (no street tiles).';
+    else if (!frameFor(state, box)) note = 'Wide network: click Fit in frame to switch to Regional view.';
     else if (!reaches({ lat, lon, half: state.half }, box, true)) note = 'Part of the transit network is outside the frame.';
   }
   if ($('transit-note').textContent !== note) $('transit-note').textContent = note;
@@ -817,9 +831,13 @@ function syncTransit() {
 
 function planTransit(transit) {
   const box = transitBox(transit), view = frameFor(state, box);
-  if (!view) {
-    const { map } = layout(state), km = (m) => (m / 1000).toFixed(m < 1e5 ? 1 : 0);
-    throw new TransitError(`It spans ${km(box.w)} × ${km(box.h)} km. With this layout and paper a poster holds up to ${Math.floor(WIDEST_BOX / 1000)} × ${Math.floor((WIDEST_BOX * map.h) / map.w / 1000)} km.`);
+  // Wide metropolitan/suburban networks (>35 km span or exceeding street-tile radius) use Regional view (zero street tiles).
+  const needsRegional = !view || Math.max(box.w, box.h) > 35000;
+  if (needsRegional) {
+    const regView = frameFor(state, box, REGIONAL_MAX_HALF);
+    if (regView) return { transit, view: regView, from: 'regional' };
+    const km = (m) => (m / 1000).toFixed(m < 1e5 ? 1 : 0);
+    throw new TransitError(`It spans ${km(box.w)} × ${km(box.h)} km, which exceeds even the regional transit canvas.`);
   }
   if (homeHolds(view)) return { transit, view, from: 'home' };
   if (data?.meta.live && !loader) {
@@ -838,10 +856,16 @@ function adoptTransit({ transit, view, from }, map) {
   backUp();
   stopLoading();
   put = nudged = null;
+  const sub = from === 'regional' ? `${transitSummary(transit)} · Regional` : transitSummary(transit);
   Object.assign(state, { transit, half: view.half }, lost && { story: null },
-    (!same || fresh) && { subtitle: transitSummary(transit), autoSubtitle: true }, !same && { title: titleName.slice(0, 40) });
+    (!same || fresh || from === 'regional') && { subtitle: sub, autoSubtitle: true }, !same && { title: titleName.slice(0, 40) });
   aim = { lat: view.lat, lon: view.lon };
-  if (from === 'home') showHome(view.lat, view.lon);
+  if (from === 'regional') {
+    place = { ...aim, label: titleName.slice(0, 300), country: '', regional: true };
+    showMap(makeRegionalMap(view));
+    set({ cx: 0, cy: 0 });
+    describe();
+  } else if (from === 'home') showHome(view.lat, view.lon);
   else if (from === 'net') {
     if (!same) place = { ...aim, label: titleName.slice(0, 300), country: '' };
     else place ||= { ...aim, label: 'Warszawa', country: 'Poland' };
@@ -855,8 +879,9 @@ function adoptTransit({ transit, view, from }, map) {
   syncInputs();
   picker.clear(); picker.show(place);
   $('place').value = $('street').value = $('street-note').textContent = '';
-  showBackup(`Transit added: ${transitSummary(transit)}.${lost ? ' Your personal story stayed with the previous poster.' : ''} Your previous poster is backed up.`);
-  say(`Transit added: ${transitSummary(transit)}.`);
+  const modeMsg = from === 'regional' ? ' (regional view, no street tiles)' : '';
+  showBackup(`Transit added: ${transitSummary(transit)}${modeMsg}.${lost ? ' Your personal story stayed with the previous poster.' : ''} Your previous poster is backed up.`);
+  say(`Transit added: ${transitSummary(transit)}${modeMsg}.`);
   $('transit-fit').focus({ preventScroll: true });
 }
 
@@ -1003,11 +1028,17 @@ function setupTransit() {
   $('transit-fit').addEventListener('click', () => {
     const { transit } = state;
     if (!transit) return;
-    const view = frameFor(state, transitBox(transit));
-    if (!view) return say('The transit network is too wide for this layout and paper.');
+    const plan = planTransit(transit);
+    if (plan.from === 'regional') {
+      place = { lat: plan.view.lat, lon: plan.view.lon, label: (transit.attribution || 'Transit network').slice(0, 300), country: '', regional: true };
+      showMap(makeRegionalMap(plan.view));
+      set({ cx: 0, cy: 0, half: plan.view.half });
+      describe();
+      return say('Switched to Regional view to fit the entire transit network.');
+    }
     if (!data) return say('There is no map yet.');
-    const [cx, cy] = fromLatLon(data.meta.origin, view.lat, view.lon);
-    set({ cx, cy, half: view.half }, { moving: true });
+    const [cx, cy] = fromLatLon(data.meta.origin, plan.view.lat, plan.view.lon);
+    set({ cx, cy, half: plan.view.half }, { moving: true });
     say('The transit network is in the frame.');
   });
   $('transit-remove').addEventListener('click', () => {
@@ -1199,7 +1230,7 @@ function setupProjects() {
     $('opener-name').textContent = poster.title.trim() || 'Untitled poster';
     const storyInfo = poster.story ? ` Includes a ${STORY_SHAPES[poster.story.shape].name.toLowerCase()} story marker${poster.story.dedication ? ' with a dedication' : poster.story.date ? ' with a date' : ''}.` : '';
     $('opener-about').textContent = `${to ? [to.label, to.country].filter(Boolean).join(', ') || 'A place without a name' : 'Warsaw'}. ${LAYOUTS[poster.layout].name} layout, ${THEMES[poster.theme].name} ${poster.palette ? 'theme with its own colours' : 'colours'}, ${SIZES[poster.size].label}${poster.landscape && poster.size !== 'square' ? ', landscape' : ''}.${storyInfo}${poster.route ? ` Includes a travel route of ${routeLength(poster.route)}.` : ''}${poster.transit ? ` Includes transit: ${transitSummary(poster.transit)}.` : ''}${poster.hidden?.length ? ` Map layers ${styleText({ hidden: poster.hidden })}.` : ''}`;
-    $('opener-net').hidden = !to;
+    $('opener-net').hidden = !to || to.regional === true;
     note.textContent = '';
     yes.textContent = 'Open project';
     busy(false);
@@ -1213,7 +1244,9 @@ function setupProjects() {
     const mine = job = new AbortController(), next = project;
     let map = null;
     try {
-      if (next.place) {
+      if (next.place?.regional) {
+        map = makeRegionalMap(next.view);
+      } else if (next.place) {
         busy(true);
         note.textContent = 'Loading its streets…';
         map = await loadWorld({ ...next.view, view: { ...next.poster, half: next.view.half }, signal: mine.signal });
@@ -1472,7 +1505,8 @@ async function start() {
       if (place) { picker.show(place); goLive(place, saved.lat, saved.lon); } else { showMap(home); set({}); }
       say('That transit poster could not be loaded. Your poster is unchanged.');
     }
-  } else if (place) { picker.show(place); goLive(place, saved.lat, saved.lon); } else { showMap(home); set({}); }
+  } else if (place?.regional) { showMap(makeRegionalMap({ lat: saved.lat, lon: saved.lon, half: saved.half })); set({}); describe(); }
+  else if (place) { picker.show(place); goLive(place, saved.lat, saved.lon); } else { showMap(home); set({}); }
   new ResizeObserver(() => { if (data) schedule(false); }).observe($('wall'));
   setupOffline();
 }

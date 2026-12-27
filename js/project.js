@@ -3,7 +3,7 @@
 // A file holds only what is listed in projectText(): no map data, searches or device details.
 // A personal story (marker position, date, dedication) and a travel route (its line) are in it only if the poster has them,
 // and so are its own colours and hidden map layers (style).
-import { SIZES, THEMES, LETTERING, LAYOUTS, MIN_HALF, LIVE_MAX_HALF, clampView, fromLatLon } from './scene.js';
+import { SIZES, THEMES, LETTERING, LAYOUTS, MIN_HALF, LIVE_MAX_HALF, REGIONAL_MAX_HALF, clampView, fromLatLon } from './scene.js';
 import { validateStory, serializeStory } from './story.js';
 import { validateRoute } from './route.js';
 import { validateTransit } from './transit.js';
@@ -31,7 +31,11 @@ export function projectText(state, lat, lon, place) {
     version: VERSION,
     poster: { ...pick(['title', 'subtitle']), autoSubtitle: state.autoSubtitle, ...pick([...Object.keys(CHOICES), ...FLAGS, 'dpi']) },
     view: { lat, lon, half: state.half },
-    place: place && { label: place.label.slice(0, 300), country: place.country.slice(0, 300) },
+    place: place && {
+      label: place.label.slice(0, 300),
+      country: place.country.slice(0, 300),
+      ...(place.regional && { regional: true }),
+    },
     ...(story && { story }),
     ...(route && { route }),
     ...(transit && { transit }),
@@ -94,6 +98,12 @@ export function readProject(text, home) {
     return { poster, view, place: null };
   }
   if (!isObject(where) || ![where.label, where.country].every((s) => typeof s === 'string' && s.length <= 300)) bad('Its place is damaged.');
-  if (Math.abs(v.lat) > 85.001 || v.half < MIN_HALF || v.half > LIVE_MAX_HALF) bad('Its map position is out of range.');
-  return { poster, view, place: { lat: v.lat, lon: v.lon, label: tidy(where.label), country: tidy(where.country) } };
+  const isRegional = where.regional === true && Boolean(poster.transit);
+  const maxHalf = isRegional ? REGIONAL_MAX_HALF : LIVE_MAX_HALF;
+  if (Math.abs(v.lat) > 85.001 || v.half < MIN_HALF || v.half > maxHalf) bad('Its map position is out of range.');
+  return {
+    poster,
+    view,
+    place: { lat: v.lat, lon: v.lon, label: tidy(where.label), country: tidy(where.country), ...(isRegional && { regional: true }) },
+  };
 }
