@@ -5,13 +5,15 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' blob: data:; connect-src 'self' https://tiles.openfreemap.org; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
-<title>Map Poster Studio: street-map posters of any place</title>
+<title>Cartographication: turn places into art</title>
 <meta name="description" content="Search for any place in the world, frame its streets, set the title and colours, and download a print-ready PNG, PDF or SVG.">
-<meta name="theme-color" content="#F8F4EA">
+<meta name="theme-color" content="#F6F1E7">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="stylesheet" href="styles.css">
 <link rel="stylesheet" href="ui/picker.css">
+<link rel="stylesheet" href="stories.css">
+<link rel="stylesheet" href="collections.css">
 <script type="module" src="js/app.js"></script>
 </head>
 <body>
@@ -38,9 +40,10 @@
 
   <div class="panel" id="panel" inert>
     <header>
-      <h1>Map Poster Studio</h1>
+      <h1>Cartographication</h1>
       <p><a href="gallery.html" class="gallery-link">Inspiration Gallery</a></p>
-      <p>Any place, street by street. Find it, frame it, print it.</p>
+      <p>Turn places into art.</p>
+      <p class="byline">by Warsaw Digital Studio</p>
     </header>
 
     <form id="controls" autocomplete="off">
@@ -66,6 +69,41 @@
           <input id="span" type="range" min="0" max="100" step="0.5">
         </div>
         <label class="check"><input id="marker" type="checkbox"><span>Mark the centre with a dot</span></label>
+      </section>
+
+      <section aria-labelledby="h-story" id="story-section">
+        <h2 id="h-story">Personal story</h2>
+        <p class="note" id="story-about">Mark a meaningful spot with an icon, optional date and short dedication. Kept on this device and in the project, set and poster files you save; never sent anywhere.</p>
+        <div id="story-empty">
+          <button type="button" id="story-add" aria-describedby="story-about">Add a story marker</button>
+        </div>
+        <div class="story-box" id="story-editor" hidden>
+          <fieldset>
+            <legend>Marker icon</legend>
+            <div class="story-shapes" id="story-shapes"></div>
+          </fieldset>
+          <div class="story-coords-row">
+            <span class="story-coords-val" id="story-coords" aria-live="polite"></span>
+          </div>
+          <div class="pair">
+            <button type="button" class="story-pick" id="story-pick" aria-pressed="false">Pick on map</button>
+            <button type="button" id="story-centre">Use centre</button>
+          </div>
+          <details class="story-coords-edit" id="story-coords-edit">
+            <summary>Edit coordinates</summary>
+            <div class="story-coords-grid">
+              <label class="field"><span>Latitude</span><input id="story-lat" type="text" inputmode="decimal" autocomplete="off" placeholder="52.2330"></label>
+              <label class="field"><span>Longitude</span><input id="story-lon" type="text" inputmode="decimal" autocomplete="off" placeholder="21.0160"></label>
+            </div>
+            <button type="button" class="story-coords-apply" id="story-coords-apply">Set position</button>
+          </details>
+          <label class="field"><span>Date (optional)</span><input id="story-date" type="text" maxlength="24" placeholder="e.g. 14 June 2024" aria-describedby="story-note"></label>
+          <label class="field"><span>Dedication (optional)</span><input id="story-dedication" type="text" maxlength="40" placeholder="e.g. Where we first met" aria-describedby="story-note"></label>
+          <p class="note warn" id="story-note" role="status"></p>
+          <div class="story-actions">
+            <button type="button" class="quiet" id="story-remove">Remove marker</button>
+          </div>
+        </div>
       </section>
 
       <section aria-labelledby="h-layout">
@@ -101,6 +139,7 @@
         <h2 id="h-project">Project</h2>
         <p class="note" id="project-about">Keep this poster as a small file, to change it later or on another device. The file is made here and sent nowhere.</p>
         <div class="pair">
+          <button type="button" id="collections">Collections</button>
           <button type="button" id="project-save" aria-describedby="project-about">Save project</button>
           <button type="button" id="project-open">Open project…</button>
         </div>
@@ -123,7 +162,7 @@
     </div>
   </div>
 </main>
-<noscript><p class="noscript">Map Poster Studio draws the poster in your browser, so it needs JavaScript switched on.</p></noscript>
+<noscript><p class="noscript">Cartographication draws the poster in your browser, so it needs JavaScript switched on.</p></noscript>
 <dialog id="opener" aria-labelledby="opener-title" aria-describedby="opener-about opener-warn">
   <h2 id="opener-title">Open “<span id="opener-name"></span>”?</h2>
   <p id="opener-about"></p>

@@ -1,11 +1,11 @@
 {
-  "name": "Map Poster Studio",
-  "short_name": "Map Posters",
-  "description": "Street-map posters of any place, made in your browser.",
+  "name": "Cartographication",
+  "short_name": "Cartographication",
+  "description": "Turn places into art. Street-map posters of any place, made in your browser.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#F8F4EA",
-  "theme_color": "#F8F4EA",
+  "background_color": "#F6F1E7",
+  "theme_color": "#F6F1E7",
   "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" }]
 }

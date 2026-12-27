@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// Standalone accessible global place picker & coordinate entry for Map Poster Studio.
+// Standalone accessible global place picker & coordinate entry for Cartographication.
 
 let instanceCounter = 0;
 

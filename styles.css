@@ -1,22 +1,30 @@
 /* SPDX-License-Identifier: MIT */
+/* Carto Display and Carto Mono are subsets of Playfair Display and IBM Plex Mono, renamed as their licences ask of changed copies. */
+@font-face { font-family: 'Carto Display'; src: url(fonts/carto-display-latin-normal.woff2) format('woff2'); font-weight: 400 900; font-display: swap; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2212; }
+@font-face { font-family: 'Carto Display'; src: url(fonts/carto-display-latin-ext-normal.woff2) format('woff2'); font-weight: 400 900; font-display: swap; unicode-range: U+0100-0130, U+0132-0151, U+0154-02BA; }
+@font-face { font-family: 'DM Sans'; src: url(fonts/dm-sans-latin-normal.woff2) format('woff2'); font-weight: 100 900; font-display: swap; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2212; }
+@font-face { font-family: 'DM Sans'; src: url(fonts/dm-sans-latin-ext-normal.woff2) format('woff2'); font-weight: 100 900; font-display: swap; unicode-range: U+0100-0130, U+0132-0151, U+0154-02BA; }
+@font-face { font-family: 'Carto Mono'; src: url(fonts/carto-mono-latin-normal.woff2) format('woff2'); font-weight: 400; font-display: swap; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2212; }
+@font-face { font-family: 'Carto Mono'; src: url(fonts/carto-mono-latin-ext-normal.woff2) format('woff2'); font-weight: 400; font-display: swap; unicode-range: U+0100-0130, U+0132-0151, U+0154-02BA; }
 @font-face { font-family: Archivo; src: url(fonts/archivo-latin-wdth-normal.woff2) format('woff2'); font-weight: 100 900; font-stretch: 62% 125%; font-display: swap; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2212; }
 @font-face { font-family: Archivo; src: url(fonts/archivo-latin-ext-wdth-normal.woff2) format('woff2'); font-weight: 100 900; font-stretch: 62% 125%; font-display: swap; unicode-range: U+0100-0130, U+0132-0151, U+0154-02BA; }
 @font-face { font-family: 'Bodoni Moda'; src: url(fonts/bodoni-moda-latin-opsz-normal.woff2) format('woff2'); font-weight: 400 900; font-display: swap; }
 
 :root {
-  --paper: #F8F4EA; --field: #FFFDF7; --wall: #D9D1BF; --ink: #1B1A17; --soft: #5A554A;
-  --rule: #CFC7B4; --edge: #857E6E; --red: #BF2F18; --red-deep: #98220F;
+  --paper: #F6F1E7; --field: #FDFBF5; --wall: #CFDCE0; --ink: #141311; --soft: #4A453D;
+  --rule: #D8D0C0; --edge: #8A8178; --red: #C83E2B; --red-deep: #A02D1D;
   --target: 2.25rem;
   color-scheme: light;
 }
 @media (pointer: coarse) { :root { --target: 2.75rem; } }
 
 *, ::before, ::after { box-sizing: border-box; }
-html { font: 400 100%/1.45 Archivo, 'Helvetica Neue', Arial, sans-serif; color: var(--ink); background: var(--paper); accent-color: var(--red); -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+html { font: 400 100%/1.45 'DM Sans', Archivo, 'Helvetica Neue', Arial, sans-serif; color: var(--ink); background: var(--paper); accent-color: var(--red); -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+.mono { font-family: 'Carto Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace; font-variant-numeric: tabular-nums; }
 body { margin: 0; overflow-wrap: break-word; }
 p { margin: 0; text-wrap: pretty; }
 a { color: inherit; text-decoration-color: var(--red); text-underline-offset: .18em; }
-a:hover { color: var(--red); }
+a:hover { color: var(--red-deep); }
 :focus-visible { outline: 3px solid var(--red); outline-offset: 2px; }
 ::selection { background: var(--red); color: #fff; }
 .vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
@@ -31,24 +39,25 @@ a:hover { color: var(--red); }
 .frame { line-height: 0; touch-action: none; cursor: grab; box-shadow: 0 1px 1px #1b1a1733, 0 18px 34px -14px #1b1a1780; }
 .frame:active { cursor: grabbing; }
 .frame:focus-visible { outline-offset: 5px; }
-.loading { position: absolute; font: 500 1.25rem 'Bodoni Moda', Didot, serif; text-align: center; }
+.loading { position: absolute; font: 500 1.25rem 'Carto Display', 'Bodoni Moda', Didot, serif; text-align: center; }
 .loading[hidden] { display: none; }
 .loading p { max-width: 26ch; margin: 0 auto; }
 .loading div { display: flex; flex-wrap: wrap; justify-content: center; gap: .5rem; margin-top: 1rem; }
-.loading button { font: 550 1rem Archivo, 'Helvetica Neue', Arial, sans-serif; background: var(--field); }
+.loading button { font: 550 1rem 'DM Sans', Archivo, 'Helvetica Neue', Arial, sans-serif; background: var(--field); }
 :is([aria-busy], .blank) :is(.frame, .tools, .help) { visibility: hidden; }
 [aria-busy] :is(form, .export button) { opacity: .45; }
 .tools { display: flex; flex-wrap: wrap; justify-content: center; }
 .tools .gap { width: 1rem; }
 .tools button { width: 2.75rem; height: 2.75rem; padding: 0; border: 0; background: none; display: grid; place-items: center; }
-.tools button:hover { background: var(--paper); color: var(--red); }
+.tools button:hover { background: var(--paper); color: var(--red-deep); }
 .tools svg { width: 1.15rem; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: square; }
 .help { font-size: .8125rem; color: #4A463C; text-align: center; }
 
 /* the panel */
 .panel { position: relative; overflow-y: auto; display: flex; flex-direction: column; padding: 2rem 1.75rem 0; scroll-padding-bottom: 8.5rem; }
-h1 { margin: 0 0 .35rem; font: 500 2.125rem/1.05 'Bodoni Moda', Didot, serif; letter-spacing: -.015em; text-wrap: balance; }
+h1 { margin: 0 0 .35rem; font: 500 2.125rem/1.05 'Carto Display', 'Bodoni Moda', Didot, serif; letter-spacing: -.015em; text-wrap: balance; }
 header p { color: var(--soft); }
+.byline { font-size: .8125rem; letter-spacing: .04em; text-transform: uppercase; color: var(--red-deep); margin-top: .15rem; }
 form { flex: 1; }
 form section { display: grid; gap: .95rem; padding: 1.5rem 0; border-bottom: 1px solid var(--rule); }
 h2 { margin: 0; font-size: 1.0625rem; font-weight: 650; }
@@ -61,10 +70,10 @@ input[type=text], input[type=search], select, button {
 input::placeholder { color: #746E60; opacity: 1; }
 input[type=range] { width: 100%; min-height: var(--target); margin: 0; }
 button { width: auto; cursor: pointer; font-weight: 550; background: none; padding-inline: 1rem; }
-button:hover { border-color: var(--red); color: var(--red); }
+button:hover { border-color: var(--red); color: var(--red-deep); }
 .join { display: grid; grid-template-columns: 1fr auto; }
 .join button { border-left: 0; }
-.split { display: flex; justify-content: space-between; font-variant-numeric: tabular-nums; }
+.split { display: flex; justify-content: space-between; font-family: 'Carto Mono', 'SFMono-Regular', Consolas, monospace; font-variant-numeric: tabular-nums; font-size: .8125rem; }
 .note { font-size: .8125rem; color: var(--soft); }
 .note:empty { display: none; }
 .note button { min-height: 0; padding: 0; border: 0; font-size: inherit; text-decoration: underline; }
@@ -83,7 +92,9 @@ legend { padding: 0 0 .3rem; }
 .segments input, .swatches input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
 .segments label:has(:checked) { background: var(--ink); color: var(--paper); }
 .segments label:has(:focus-visible), .swatches label:has(:focus-visible) { outline: 3px solid var(--red); outline-offset: 3px; z-index: 1; }
+/* samples of the poster's own typefaces, not of the interface */
 .f-didone { font: 500 1.125rem 'Bodoni Moda', Didot, serif; }
+.f-grotesk, .f-condensed { font-family: Archivo, 'Helvetica Neue', Arial, sans-serif; }
 .f-grotesk { font-weight: 600; font-stretch: 112%; font-size: .9375rem; }
 .f-condensed { font-weight: 700; font-stretch: 62%; font-size: 1.0625rem; }
 
@@ -107,7 +118,7 @@ legend { padding: 0 0 .3rem; }
 .primary { background: var(--red); border-color: var(--red); color: #fff; }
 .primary:hover { background: var(--red-deep); border-color: var(--red-deep); color: #fff; }
 .export [aria-disabled=true] { opacity: .55; cursor: progress; }
-#status { grid-column: 1 / -1; font-size: .8125rem; font-variant-numeric: tabular-nums; min-height: 1.45em; }
+#status { grid-column: 1 / -1; font-size: .8125rem; font-family: 'Carto Mono', 'SFMono-Regular', Consolas, monospace; font-variant-numeric: tabular-nums; min-height: 1.45em; }
 
 @media (max-width: 52rem) {
   .studio { display: block; height: auto; }
@@ -133,13 +144,13 @@ legend { padding: 0 0 .3rem; }
 dialog { width: min(27rem, 100vw - 2rem); max-height: calc(100dvh - 2rem); overflow-y: auto; overscroll-behavior: contain; padding: 1.5rem; border: 1px solid var(--ink); background: var(--paper); color: inherit; box-shadow: 0 18px 34px -14px #1b1a1780; }
 dialog[open] { display: grid; gap: .85rem; }
 dialog::backdrop { background: #1b1a178c; overflow: hidden; overscroll-behavior: contain; }
-dialog h2 { font: 500 1.5rem/1.15 'Bodoni Moda', Didot, serif; overflow-wrap: anywhere; }
+dialog h2 { font: 500 1.5rem/1.15 'Carto Display', 'Bodoni Moda', Didot, serif; overflow-wrap: anywhere; }
 dialog [aria-disabled=true] { opacity: .55; cursor: progress; }
 
 /* about page */
 .page { max-width: 42rem; margin: 0 auto; padding: 3rem 1.25rem 4rem; }
 .page h1 { font-size: 2.75rem; margin: 1rem 0; }
-.page h2 { font: 500 1.625rem/1.15 'Bodoni Moda', Didot, serif; margin: 2.25rem 0 .6rem; }
+.page h2 { font: 500 1.625rem/1.15 'Carto Display', 'Bodoni Moda', Didot, serif; margin: 2.25rem 0 .6rem; }
 .page p, .page li { max-width: 65ch; }
 .page p + p { margin-top: .75rem; }
 .page ul { padding-left: 1.1rem; margin: .5rem 0; }
@@ -152,7 +163,7 @@ dialog [aria-disabled=true] { opacity: .55; cursor: progress; }
 }
 
 /* P1 gallery: preset confirmation banner + gallery link */
-.gallery-link { font-size: .8rem; color: var(--red); text-decoration: underline; text-underline-offset: .18em; }
+.gallery-link { font-size: .8rem; color: var(--red-deep); text-decoration: underline; text-underline-offset: .18em; }
 .preset-banner {
   grid-column: 1 / -1; display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1rem;
   padding: .75rem 1.25rem; background: var(--ink); color: var(--paper); font-size: .875rem;

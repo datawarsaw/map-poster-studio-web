@@ -1,4 +1,9 @@
-# Map Poster Studio, browser edition
+# Cartographication
+
+Turn places into art. · by Warsaw Digital Studio
+
+Formerly Map Poster Studio. File formats, storage keys and the cache prefix keep their
+`map-poster-…` names on purpose, so saved posters, project files and sets still open.
 
 Make a street-map poster of any place on Earth. Search for it or give its
 coordinates, choose the framing, words, colours and paper size, then download a
@@ -16,7 +21,7 @@ no tracking, no build step.
 2. Drag, scroll or pinch to frame it. Keyboard: focus the poster, then arrow
    keys (Shift for bigger steps), `+`, `-`. The map grows as you move.
 3. Pick a layout, then set the title and the line beneath, the lettering, the
-   colours and the paper.
+   colours and the paper. Optionally add a personal story.
 4. **Save PDF** for a print shop, **Save PNG** for screens and photo labs, or
    **Save SVG** to keep working in a drawing program, or **Print…** for your own
    printer.
@@ -24,7 +29,8 @@ no tracking, no build step.
    brings them back, here or on another device.
 
 Choosing a new place sets the title, the line beneath and the map width afresh.
-Layout, colours, lettering and paper stay. The last poster is remembered in this browser.
+Layout, colours, lettering and paper stay. A personal story whose marker would be off
+the new sheet stays with the previous poster, which Undo brings back. The last poster is remembered in this browser.
 
 ## Layouts
 
@@ -40,21 +46,46 @@ into two lines in Gallery and Editorial where that keeps them larger. The files
 of those two carry the layout in their name. Posters saved in this browser before
 layouts existed open as Classic.
 
+## Personal story
+
+One marker per poster: a heart, home, star or pin at a spot you pick, with an optional
+date (24 characters) and dedication (40). The words appear in a small plaque on the map
+in every preview and file. The studio sends none of it anywhere.
+
 ## Project files
 
 `<title>-project.json` is plain JSON: `format`, `version` (now 1), `poster` (words,
 layout, lettering, theme, paper, border, dot, PNG resolution), `view` (centre and
-half the map width in metres) and `place` (name and country, `null` for Warsaw).
-It holds no map data, dates, searches or device details, and is never uploaded.
-The centre and the place name do say where the poster is, so share a file as you
-would the poster.
+half the map width in metres), `place` (name and country, `null` for Warsaw) and, only
+if the poster has one, `story` (`shape`, `lat`, `lon`, `date`, `dedication`).
+It holds no map data, searches or device details, and is never uploaded.
+The centre and the place name do say where the poster is, and a story gives its exact
+spot, date and words, so share a file as you would the poster.
 
 A file is checked whole and confirmed before anything changes. A live map is
 loaded first and swapped in only when complete, so a bad file, a lost connection
 or Cancel leaves the current poster as it was. A Warsaw project opens offline;
 others need a connection and show the streets as mapped on the day they are
-opened. A version 1 file without `poster.layout` opens as Classic. Files from a
+opened. A version 1 file without `poster.layout` opens as Classic, and one without
+`story` has none, whatever was on screen before. A damaged story is refused. Files from a
 newer version are refused, not guessed at. The format is in `js/project.js`.
+
+## Collections
+
+**Collections** in the Project section edits two to four posters side by side. The
+wall changes palette, layout, lettering and paper for all of them. Choosing a print
+opens the focus editor: its own words, zoom and crop, with the studio's gestures and
+keys. **Add current poster** puts a copy of the studio's poster in the set, with its
+personal story and loaded map; later changes to either do not touch the other. A story
+belongs to its own print and is never shared with the rest. To change it, use **Save as
+project** in the focus editor and open that file in the studio. The set is kept in this browser apart from the studio's poster, so closing,
+reloading or losing the connection costs no edits.
+
+**Save set** writes `city-series.json`: `format` (`map-poster-collection`), `version`
+(now 1) and `items`, each of which is a project file as described above. **Open set**
+checks the whole file, asks, and can be undone. **Export set** makes a ZIP with one
+SVG per print and the set file. It waits until every map is complete. Both include the
+personal stories in the set, and the studio says so.
 
 ## Host it
 
@@ -83,6 +114,10 @@ and `FILES` in `sw.js` must change too, or returning visitors keep the old copy.
 Source code: MIT (`LICENSE`). Map data: Open Database License, © OpenStreetMap
 contributors. Place names: GeoNames, CC BY 4.0. Typefaces: SIL Open Font License.
 Details in `NOTICE.md` and `licenses/`.
+
+The interface uses DM Sans, Carto Display and Carto Mono; the last two are subsets of
+Playfair Display and IBM Plex Mono, renamed because those names are reserved. Posters
+are lettered in Bodoni Moda and Archivo. All are served from `fonts/`.
 
 Posters may be shared and sold. The map credit at the foot of each poster has to
 stay readable.

@@ -122,7 +122,7 @@ export async function makePDF(state, data) {
     ['<</Type/Pages/Kids[3 0 R]/Count 1>>'],
     [`<</Type/Page/Parent 2 0 R/MediaBox${page}/TrimBox${page}/Resources<<>>/Contents 4 0 R/Annots[${annots.join('')}]>>`],
     [`<</Length ${body.length}/Filter/FlateDecode>>\nstream\n`, body, '\nendstream'],
-    [`<</Title${utf16(state.title || 'Map poster')}/Subject${utf16(notice(data))}/Creator${utf16('Map Poster Studio, browser edition')}>>`],
+    [`<</Title${utf16(state.title || 'Map poster')}/Subject${utf16(notice(data))}/Creator${utf16('Cartographication by Warsaw Digital Studio')}>>`],
   ];
   const chunks = [], offsets = [];
   let size = 0;

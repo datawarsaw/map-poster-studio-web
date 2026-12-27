@@ -1,0 +1,40 @@
+/* SPDX-License-Identifier: MIT */
+/* P3 Personal Stories controls — uses the design tokens of styles.css. */
+
+.story-box { display: grid; gap: .9rem; }
+.story-shapes { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0; }
+.story-shapes label {
+  position: relative; display: grid; justify-items: center; align-content: center; gap: .25rem;
+  min-height: calc(var(--target) + .9rem); padding: .35rem .25rem;
+  border: 1px solid var(--edge); background: var(--field); cursor: pointer; font-size: .75rem;
+}
+.story-shapes label + label { margin-left: -1px; }
+.story-shapes input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
+.story-shapes svg { width: 1.25rem; height: 1.25rem; display: block; fill: currentColor; }
+.story-shapes label:has(:checked) { background: var(--ink); color: var(--paper); z-index: 1; }
+.story-shapes label:has(:focus-visible) { outline: 3px solid var(--red); outline-offset: 2px; z-index: 2; }
+
+.story-coords-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .35rem .75rem; }
+.story-coords-val { font-family: 'Carto Mono', 'SFMono-Regular', Consolas, monospace; font-size: .8125rem; color: var(--soft); font-variant-numeric: tabular-nums; }
+.story-pick[aria-pressed=true] { background: var(--ink); border-color: var(--ink); color: var(--paper); }
+.story-pick[aria-pressed=true]:hover { background: var(--red); border-color: var(--red); color: #fff; }
+
+.story-coords-edit { border-top: 1px solid var(--rule); padding-top: .6rem; }
+.story-coords-edit summary {
+  cursor: pointer; font-size: .8125rem; color: var(--soft); min-height: 2rem;
+  display: inline-flex; align-items: center; gap: .35rem;
+}
+.story-coords-edit summary:hover { color: var(--red-deep); }
+.story-coords-grid { display: grid; grid-template-columns: 1fr 1fr; gap: .5rem; margin-top: .6rem; }
+.story-coords-grid input[type=text] { font-variant-numeric: tabular-nums; }
+.story-coords-apply { margin-top: .5rem; justify-self: start; }
+
+.story-actions { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .5rem 1rem; }
+
+.frame.picking { cursor: crosshair; }
+.frame.picking:active { cursor: crosshair; }
+
+@media (max-width: 23rem) {
+  .story-shapes label { font-size: .6875rem; padding-inline: .1rem; }
+  .story-coords-grid { grid-template-columns: 1fr; }
+}

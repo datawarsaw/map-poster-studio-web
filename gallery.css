@@ -3,7 +3,7 @@
 
 .gallery-page { max-width: 80rem; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
 .gallery-header { margin-bottom: 2rem; }
-.gallery-header h1 { font: 500 2.5rem/1.05 'Bodoni Moda', Didot, serif; letter-spacing: -.015em; margin: .5rem 0; }
+.gallery-header h1 { font: 500 2.5rem/1.05 'Carto Display', 'Bodoni Moda', Didot, serif; letter-spacing: -.015em; margin: .5rem 0; }
 .gallery-intro { color: var(--soft); max-width: 55ch; }
 
 .gallery-grid {
@@ -24,7 +24,7 @@
   background: var(--wall); border-bottom: 1px solid var(--rule);
 }
 .gallery-card-body { padding: .85rem 1rem; display: grid; gap: .35rem; flex: 1; }
-.gallery-card-city { font: 650 1.05rem/1.2 Archivo, sans-serif; margin: 0; }
+.gallery-card-city { font: 650 1.05rem/1.2 'DM Sans', Archivo, sans-serif; margin: 0; }
 .gallery-card-meta { font-size: .8rem; color: var(--soft); display: flex; flex-wrap: wrap; gap: .25rem .6rem; }
 .gallery-card-meta span { white-space: nowrap; }
 .gallery-card-swatch { display: inline-block; width: .7rem; height: .7rem; border-radius: 50%; vertical-align: -1px; margin-right: .25rem; border: 1px solid #0002; }

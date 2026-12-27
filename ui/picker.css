@@ -1,23 +1,23 @@
 /* SPDX-License-Identifier: MIT */
-/* Standalone stylesheet for Map Poster Studio global place picker.
+/* Standalone stylesheet for Cartographication global place picker.
    Inherits launch24/web/site :root design tokens with built-in fallbacks. */
 
 .mps-picker {
-  --_paper: var(--paper, #F8F4EA);
-  --_field: var(--field, #FFFDF7);
-  --_ink: var(--ink, #1B1A17);
-  --_soft: var(--soft, #5A554A);
-  --_rule: var(--rule, #CFC7B4);
-  --_edge: var(--edge, #857E6E);
-  --_red: var(--red, #BF2F18);
-  --_red-deep: var(--red-deep, #98220F);
+  --_paper: var(--paper, #F6F1E7);
+  --_field: var(--field, #FDFBF5);
+  --_ink: var(--ink, #141311);
+  --_soft: var(--soft, #4A453D);
+  --_rule: var(--rule, #D8D0C0);
+  --_edge: var(--edge, #8A8178);
+  --_red: var(--red, #C83E2B);
+  --_red-deep: var(--red-deep, #A02D1D);
   --_target: var(--target, 2.25rem);
 
   display: grid;
   gap: 0.75rem;
   min-width: 0;
   color: var(--_ink);
-  font-family: Archivo, 'Helvetica Neue', Arial, sans-serif;
+  font-family: 'DM Sans', Archivo, 'Helvetica Neue', Arial, sans-serif;
   line-height: 1.45;
   box-sizing: border-box;
 }
@@ -67,7 +67,7 @@
 
 .mps-picker__tab:hover {
   border-color: var(--_red);
-  color: var(--_red);
+  color: var(--_red-deep);
   position: relative;
   z-index: 1;
 }
@@ -145,7 +145,7 @@
 }
 
 .mps-picker__input::placeholder {
-  color: #746E60;
+  color: #6B6558;
   opacity: 1;
 }
 
@@ -181,7 +181,7 @@
 }
 
 .mps-picker__clear:hover {
-  color: var(--_red);
+  color: var(--_red-deep);
   background: var(--_paper);
 }
 
@@ -206,7 +206,7 @@
 
 .mps-picker__go:hover {
   border-color: var(--_red);
-  color: var(--_red);
+  color: var(--_red-deep);
 }
 
 .mps-picker__apply {
@@ -341,6 +341,7 @@
 }
 
 .mps-picker__opt-coords {
+  font-family: 'Carto Mono', 'SFMono-Regular', Consolas, monospace;
   font-variant-numeric: tabular-nums;
   font-size: 0.75rem;
   color: var(--_soft);
@@ -397,7 +398,7 @@
 }
 
 .mps-picker__btn-inline:hover {
-  color: var(--_red);
+  color: var(--_red-deep);
 }
 
 /* Coordinate grid */
@@ -459,6 +460,7 @@
 }
 
 .mps-picker__selected-coords {
+  font-family: 'Carto Mono', 'SFMono-Regular', Consolas, monospace;
   font-variant-numeric: tabular-nums;
   color: var(--_soft);
   margin-inline-start: auto;
@@ -495,7 +497,7 @@
 }
 
 .mps-picker__attribution a:hover {
-  color: var(--_red);
+  color: var(--_red-deep);
 }
 
 /* Forced Colors (Windows High Contrast Mode) */

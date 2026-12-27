@@ -1,0 +1,163 @@
+/* SPDX-License-Identifier: MIT */
+/* Collections: A, the gallery wall, and C, the focus editor. Colours and type come from styles.css. */
+#collection { width: 100vw; max-width: none; height: 100dvh; max-height: none; padding: 0; border: 0; box-shadow: none; font-size: .9375rem; }
+#collection[open] { display: grid; gap: 0; grid-template: auto minmax(0, 1fr) / minmax(0, 1fr) clamp(20rem, 29.86%, 27rem); }
+#collection :is(button, select, input[type=text]) { min-height: 2.875rem; }
+#collection button { font-size: .875rem; font-weight: 600; white-space: nowrap; border-radius: 5px; }
+
+#collections { grid-column: 1 / -1; } /* its button in the Project section */
+
+/* top bar */
+#collection header { grid-column: 1 / -1; display: flex; align-items: center; gap: .5rem; padding: 1.05rem 2.25rem; border-bottom: 1px solid var(--rule); }
+#collection header p { color: inherit; }
+#collection .cs-brand { font: 500 1.875rem/1.1 'Carto Display', 'Bodoni Moda', Didot, serif; }
+#collection .cs-brand .byline { display: block; margin: .3rem 0 0; font: 400 .6875rem/1.2 'DM Sans', Archivo, sans-serif; letter-spacing: .04em; color: var(--red-deep); }
+#collection header .cs-crumbs { margin: 0 auto 0 2rem; font-weight: 600; font-size: .875rem; color: var(--soft); white-space: nowrap; }
+.cs-crumbs span { margin: 0 .5rem; }
+#cs-open, #cs-save { order: 2; border-color: transparent; }
+.cs-out { display: contents; }
+#collection #cs-export { order: 3; min-width: 10.625rem; }
+#cs-close { order: 4; flex: none; width: 2.875rem; padding: 0; display: grid; place-items: center; border-color: transparent; }
+#cs-close svg { width: 1.15rem; fill: none; stroke: currentColor; stroke-width: 1.6; }
+#cs-status { order: 1; flex: 0 1 24rem; font-size: .8125rem; text-align: right; }
+
+/* the wall */
+#cs-wall { --tall: clamp(11rem, 100dvh - 30.5rem, 46rem); background: var(--wall); display: flex; flex-direction: column; gap: 1rem; padding: 1.75rem 2.65rem 1.5rem; min-width: 0; overflow-y: auto; }
+.cs-focus #cs-wall { --tall: clamp(13rem, 100dvh - 21.8rem, 52rem); }
+.cs-head { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; }
+#collection h2 { font-size: 2.875rem; line-height: 1.1; }
+#cs-count:focus { outline: none; }
+#cs-spec { font-family: 'Carto Mono', 'SFMono-Regular', Consolas, monospace; font-size: .8125rem; color: var(--soft); text-transform: uppercase; }
+#cs-alert { display: flex; align-items: center; gap: 1rem; padding: .6rem .6rem .6rem 1rem; background: var(--paper); border-left: 4px solid var(--red); }
+#cs-alert:empty { display: none; }
+#cs-alert p { flex: 1; }
+#cs-row { flex: 1; display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: 1.7rem; align-content: center; align-items: end; }
+#cs-row canvas { display: block; width: min(100%, var(--tall) * var(--ratio, .7)); aspect-ratio: var(--ratio, .7); box-shadow: 1px 6px 12px #1f170f36; }
+#collection .cs-pick { position: relative; min-height: 0; padding: 0; border: 0; border-radius: 0; background: none; text-align: left; display: grid; gap: 1.25rem; justify-items: center; white-space: normal; }
+.cs-caption { display: grid; grid-template-columns: 2.1rem minmax(0, 1fr); align-items: baseline; width: 100%; color: var(--ink); }
+.cs-no, .cs-eyebrow { color: var(--red-deep); font-weight: 650; font-size: .875rem; }
+.cs-name { font: 500 1.6875rem/1.2 'Carto Display', 'Bodoni Moda', Didot, serif; overflow-wrap: anywhere; }
+.cs-edit { grid-column: 2; font-size: .9375rem; font-weight: 400; color: var(--soft); }
+.cs-pick:hover .cs-edit { color: var(--red-deep); text-decoration: underline; }
+[data-map]:not([data-map=""])::before { content: attr(data-map); position: absolute; top: calc(var(--tall) * .3); left: 50%; translate: -50%; padding: .2rem .6rem; background: var(--paper); color: var(--ink); font: 550 .8125rem/1.4 'DM Sans', Archivo, sans-serif; white-space: nowrap; }
+.cs-foot { display: flex; flex-wrap: wrap; align-items: center; gap: 0 1.5rem; min-height: 2.875rem; }
+.cs-foot p { margin-left: auto; color: var(--soft); }
+#collection .cs-plain { border: 0; padding: 0; font-size: 1rem; white-space: pre; }
+#cs-undo, #cs-panel .cs-plain { text-decoration: underline; text-decoration-color: var(--red); text-underline-offset: .18em; }
+
+/* the focus editor */
+.cs-focus #cs-row { grid-auto-flow: row; grid-template-columns: minmax(4.75rem, 1fr) auto minmax(4.75rem, 1fr); align-items: center; }
+.cs-frame { position: relative; touch-action: none; cursor: grab; user-select: none; -webkit-user-select: none; }
+.cs-frame:active { cursor: grabbing; }
+.cs-frame:focus-visible { outline-offset: 5px; }
+#cs-row .cs-frame canvas { width: min(38vw, var(--tall) * var(--ratio, .7)); }
+.cs-side { display: grid; gap: 1.75rem; justify-items: center; }
+.cs-side .cs-pick { width: 100%; }
+#cs-row .cs-side canvas { --tall: min(13.5rem, 25dvh); }
+#collection .cs-step { width: min(100%, 8.25rem); padding: 0; background: var(--paper); border-color: transparent; }
+.cs-focus .cs-foot { justify-content: center; gap: .7rem; }
+.cs-focus .cs-foot > * { min-height: 2.875rem; background: var(--field); border: 1px solid transparent; border-radius: 5px; }
+.cs-focus .cs-foot > button { width: 3.125rem; padding: 0; }
+.cs-foot output { width: 8rem; display: grid; place-items: center; }
+.cs-percent { font-family: 'Carto Mono', 'SFMono-Regular', Consolas, monospace; font-weight: 400; font-size: .875rem; font-variant-numeric: tabular-nums; }
+
+/* the inspector */
+#cs-panel { display: flex; flex-direction: column; gap: 1.35rem; padding: 2.1rem 2rem 2.25rem; min-width: 0; overflow-y: auto; }
+#cs-panel > * { flex: none; }
+.cs-eyebrow { font-size: .8125rem; text-transform: uppercase; margin-bottom: -1.1rem; }
+#collection h3 { margin: 0; font: 500 2.5625rem/1.15 'Carto Display', 'Bodoni Moda', Didot, serif; overflow-wrap: anywhere; }
+#cs-panel :is(legend, .cs-field) { color: var(--ink); font-weight: 600; font-size: .875rem; }
+#cs-panel legend { padding-bottom: .55rem; }
+.cs-field { display: grid; gap: .5rem; }
+.cs-field label { color: inherit; }
+.cs-field input[type=text] { font-weight: 400; }
+#collection select { font-weight: 600; font-size: .875rem; border-radius: 5px; text-align: center; text-align-last: center; }
+#cs-panel fieldset > div { display: flex; gap: .55rem; }
+#cs-panel fieldset label { position: relative; cursor: pointer; }
+#cs-panel fieldset input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
+#cs-panel :is(#cs-layouts, #cs-letterings) label { flex: 1; min-width: 0; min-height: 2.875rem; display: grid; place-items: center; background: var(--field); border: 1px solid var(--edge); border-radius: 5px; }
+#cs-layouts label { font-size: .875rem; font-weight: 600; }
+#cs-letterings label { font-size: 1rem; }
+#cs-panel :is(#cs-layouts, #cs-letterings) label:has(:checked) { background: var(--ink); border-color: var(--ink); color: var(--field); }
+#cs-panel #cs-themes > div { gap: .9rem; }
+#cs-themes label { width: 2.5rem; aspect-ratio: 1; border-radius: 50%; border: 1px solid var(--edge); background: linear-gradient(135deg, var(--sheet) 50%, var(--street) 50%); }
+#cs-themes label:has(:checked) { outline: 2px solid var(--ink); outline-offset: 3px; }
+#cs-panel fieldset label:has(:focus-visible) { outline: 3px solid var(--red); outline-offset: 3px; }
+/* sheet and main streets of each theme in js/scene.js */
+#cs-themes .f-ivory { --sheet: #F5EFE0; --street: #1B1A17; }
+#cs-themes .f-ink { --sheet: #17181B; --street: #F3ECDC; }
+#cs-themes .f-vermillion { --sheet: #C9321A; --street: #FFF6E6; }
+#cs-themes .f-arteries { --sheet: #F5EFE0; --street: #D93A1E; }
+#cs-themes .f-vistula { --sheet: #EEF0EA; --street: #2C5F80; }
+#cs-themes .f-blueprint { --sheet: #1C3F75; --street: #F2F5FA; }
+.cs-hint { color: var(--soft); overflow-wrap: anywhere; }
+.cs-zoom { display: grid; grid-template-columns: minmax(0, 1fr) 3rem; align-items: center; gap: 1rem; }
+.cs-pan { display: grid; grid-template-columns: repeat(4, 1fr); gap: .5rem; }
+#collection .cs-pan button { background: var(--field); font-size: 1.125rem; padding: 0; }
+#cs-panel .cs-plain { align-self: start; }
+#cs-panel .cs-main { margin-top: auto; background: var(--ink); border-color: var(--ink); color: var(--field); }
+#cs-panel .cs-main:hover { background: var(--red-deep); border-color: var(--red-deep); }
+
+/* questions */
+.cs-cities { display: grid; grid-template-columns: repeat(auto-fill, minmax(7.5rem, 1fr)); gap: .5rem; }
+#cs-ask button { min-height: 2.75rem; padding-inline: .5rem; }
+
+@media (max-width: 75rem) {
+  #collection header { padding-inline: 1.25rem; }
+  #collection .cs-brand { font-size: 1.5rem; white-space: nowrap; }
+  #collection header .cs-crumbs { margin-left: 1rem; }
+  #cs-status { flex-basis: 14rem; }
+  #cs-wall { padding-inline: 1.5rem; }
+}
+
+@media (max-width: 60rem) {
+  #collection[open] { grid-template: auto auto 1fr / minmax(0, 1fr); padding-bottom: 6.75rem; scroll-padding: 1rem 0 7.5rem; }
+  #collection header { padding: .6rem 1.1rem; gap: .1rem; min-height: 4.1rem; }
+  #collection .cs-brand { font-size: 1.25rem; margin-right: auto; white-space: normal; }
+  #collection header .cs-crumbs, #collection .cs-brand .byline { display: none; }
+  #collection :is(#cs-open, #cs-save) { padding-inline: .4rem; font-size: .8125rem; }
+  .cs-out { display: grid; gap: .3rem; position: fixed; inset: auto 0 0; z-index: 3; padding: .5rem 1.1rem max(.75rem, env(safe-area-inset-bottom)); background: var(--paper); border-top: 1px solid var(--rule); }
+  #cs-status { text-align: left; }
+  #cs-wall { --tall: clamp(11rem, 26dvh, 26rem); overflow: visible; padding: .75rem 1.1rem .5rem; gap: .5rem; }
+  .cs-focus #cs-wall { --tall: clamp(14rem, 34dvh, 32rem); padding-bottom: 1.25rem; }
+  #collection h2 { font-size: 1.5625rem; }
+  #cs-spec { font-size: .75rem; }
+  #cs-row { gap: .7rem; }
+  .cs-focus #cs-row { --side: 4.75rem; gap: 1.1rem; grid-template-columns: minmax(var(--side), 1fr) auto minmax(var(--side), 1fr); }
+  #collection .cs-pick { gap: .6rem; }
+  .cs-caption { grid-template-columns: minmax(0, 1fr); }
+  .cs-name { font: 600 .8125rem/1.35 'DM Sans', Archivo, 'Helvetica Neue', Arial, sans-serif; }
+  .cs-no, .cs-edit { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  #cs-row .cs-frame canvas { width: min(100vw - 2 * var(--side) - 4.4rem, var(--tall) * var(--ratio, .7)); }
+  #cs-row .cs-side canvas { --tall: 9rem; }
+  .cs-side { gap: .8rem; }
+  #collection .cs-step, .cs-focus .cs-foot { display: none; }
+  #cs-alert { flex-wrap: wrap; font-size: .8125rem; gap: .4rem 1rem; }
+  #cs-alert p { flex: 1 1 12rem; }
+  #cs-panel { padding: 1.1rem 1.1rem 1.25rem; gap: 1.1rem; overflow: visible; }
+  .cs-eyebrow { display: none; }
+  #collection h3 { font-size: 1.875rem; }
+}
+/* a phone on its side: too low for a bar of its own */
+@media (max-width: 60rem) and (max-height: 30rem) {
+  #collection[open] { padding-bottom: 0; }
+  #collection .cs-out { display: contents; }
+  #collection #cs-export { min-width: 0; }
+  #cs-status { text-align: right; }
+}
+@media (pointer: coarse) { #cs-themes label { width: 2.75rem; } }
+@media (max-width: 23rem) {
+  /* the name on a row of its own, the buttons below it */
+  #collection header { flex-wrap: wrap; row-gap: 0; }
+  #collection .cs-brand { flex: 1 0 100%; }
+  #cs-close { margin-left: auto; }
+  #collection h2 { font-size: 1.375rem; white-space: nowrap; }
+  #cs-spec { font-size: .6875rem; text-align: right; }
+  .cs-focus #cs-row { --side: 3.25rem; gap: .75rem; }
+  #cs-panel #cs-themes > div { gap: 0; justify-content: space-between; }
+  #cs-letterings label { font-size: .875rem; }
+}
+@media (forced-colors: active) {
+  #cs-themes label { forced-color-adjust: none; }
+  #cs-panel fieldset label:has(:checked) { outline: 3px solid Highlight; }
+}

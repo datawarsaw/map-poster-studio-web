@@ -1,4 +1,5 @@
 // SPDX-License-Identifier: MIT
+import { collections } from './collections.js';
 import {
   SIZES, THEMES, LETTERING, LAYOUTS, MIN_HALF, loadData, layout, clampView, draw, canvasPen,
   toLatLon, fromLatLon, missingGlyphs, scaleOf, coordinates, simplify,
@@ -6,6 +7,7 @@ import {
 import { makePNG, makePDF, makeSVG, makeSVGFile, pixelSize } from './export.js';
 import { projectText, readProject, ProjectError, MAX_BYTES, FORMAT, VERSION } from './project.js';
 import { loadWorld, covers, atHome, carry, explain, mountWorldPicker } from './world.js';
+import { STORY_SHAPES, STORY_ICON_PATHS, validateStory, serializeStory, parseCoordinate } from './story.js';
 
 const $ = (id) => document.getElementById(id);
 const BASE = new URL('../', import.meta.url);
@@ -22,6 +24,7 @@ const PLACES = [ // name, lat, lon, half width in metres
 const DEFAULTS = {
   title: 'Warszawa', subtitle: 'Śródmieście', autoSubtitle: true, layout: 'gallery', lettering: 'didone', theme: 'ivory',
   size: 'a3', landscape: false, border: true, marker: false, dpi: 300, lat: 52.2330, lon: 21.0160, half: 3000,
+  story: null,
 };
 
 // home: the packaged Warsaw map, always there. data: the map on screen, null while there is none.
@@ -34,7 +37,8 @@ function restore() {
   let saved = {};
   try { saved = JSON.parse(localStorage.getItem(STORE)) || {}; } catch { /* private mode or damaged entry */ }
   const s = { ...DEFAULTS };
-  for (const k in s) if (typeof saved[k] === typeof s[k]) s[k] = saved[k];
+  for (const k in s) if (k !== 'story' && typeof saved[k] === typeof s[k]) s[k] = saved[k];
+  s.story = validateStory(saved.story, { strict: false });
   if (!Object.hasOwn(SIZES, s.size)) s.size = DEFAULTS.size;
   if (!Object.hasOwn(THEMES, s.theme)) s.theme = DEFAULTS.theme;
   if (!Object.hasOwn(LETTERING, s.lettering)) s.lettering = DEFAULTS.lettering;
@@ -58,8 +62,9 @@ const withXY = ({ lat, lon, ...s }) => {
 const centre = () => (data ? toLatLon(data.meta.origin, state.cx, state.cy) : [aim.lat, aim.lon]);
 
 function save() {
-  const { cx, cy, ...rest } = state, [lat, lon] = centre();
-  try { localStorage.setItem(STORE, JSON.stringify({ ...rest, lat, lon, place })); } catch { /* still usable unsaved */ }
+  const { cx, cy, story, ...rest } = state, [lat, lon] = centre();
+  const cleanStory = serializeStory(story);
+  try { localStorage.setItem(STORE, JSON.stringify({ ...rest, lat, lon, place, ...(cleanStory && { story: cleanStory }) })); } catch { /* still usable unsaved */ }
 }
 
 /** Apply a change, keep the framing inside the data, refresh what depends on it. */
@@ -93,10 +98,12 @@ function syncOutputs(max) {
   $('span').setAttribute('aria-valuetext', text);
   $('span-out').textContent = `${text} · 1:${scaleOf(state).toLocaleString('en-GB')}`;
   const [lat, lon] = data ? toLatLon(data.meta.origin, state.cx, state.cy) : [0, 0];
-  $('poster').setAttribute('aria-label', !data ? 'Poster preview, no map loaded' : `Poster preview: “${state.title}”, ${THEMES[state.theme].name} theme, ${state.layout === 'classic' ? '' : `${LAYOUTS[state.layout].name} layout, `}${text} of streets around ${coordinates(lat, lon, ', ')}`);
+  const storyText = state.story ? ` ${STORY_SHAPES[state.story.shape].name} story marker${state.story.dedication ? ` “${state.story.dedication}”` : ''}.` : '';
+  $('poster').setAttribute('aria-label', !data ? 'Poster preview, no map loaded' : `Poster preview: “${state.title}”, ${THEMES[state.theme].name} theme, ${state.layout === 'classic' ? '' : `${LAYOUTS[state.layout].name} layout, `}${text} of streets around ${coordinates(lat, lon, ', ')}.${storyText}`);
   const bad = missingGlyphs(home.type, state.title + state.subtitle);
   const note = bad.length ? `The poster typefaces have no ${bad.map((c) => `“${c}”`).join(', ')}, so ${bad.length > 1 ? 'they are' : 'it is'} left out. Latin letters, including Polish, all work.` : '';
   if ($('glyph-note').textContent !== note) $('glyph-note').textContent = note;
+  syncStory();
   for (const o of $('dpi').options) {
     const [w, h] = pixelSize(state, Number(o.value));
     o.textContent = `${o.value} dpi · ${w} × ${h} px`;
@@ -107,6 +114,7 @@ function syncInputs() {
   for (const id of ['title', 'subtitle', 'size', 'dpi']) $(id).value = state[id];
   for (const id of ['landscape', 'border', 'marker']) $(id).checked = state[id];
   for (const id of ['layout', 'theme', 'lettering']) document.querySelector(`input[name=${id}][value=${state[id]}]`).checked = true;
+  syncStory();
 }
 
 /* ---------- preview ---------- */
@@ -147,8 +155,8 @@ function render(quick) {
     return;
   }
   const t = performance.now();
-  // The dot stays put while the map moves, so it is kept out of the cached drawing.
-  draw(canvasPen(ctx, scale), { ...state, marker: false }, data);
+  // The dot and story marker stay live above the cached map drawing.
+  draw(canvasPen(ctx, scale), { ...state, marker: false, story: null }, data);
   // The sheet can end inside the last row and column. Fill them last: a larger sheet fill first would
   // let the graphics card round pixels elsewhere differently from one repaint to the next.
   ctx.setTransform(1, 0, 0, 1, 0, 0);
@@ -157,7 +165,7 @@ function render(quick) {
   if (state.border) ctx.fillRect(canvas.width - 1, 0, 1, canvas.height);
   cache.width = canvas.width; cache.height = canvas.height;
   cache.getContext('2d', { alpha: false }).drawImage(canvas, 0, 0);
-  if (state.marker) draw(canvasPen(ctx, scale), state, data, null, { skipMap: true });
+  if (state.marker || state.story) draw(canvasPen(ctx, scale), state, data, null, { skipMap: true });
   cost = performance.now() - t;
   cached = { scale, layout: state.layout, half: state.half, cx: state.cx, cy: state.cy };
   save();
@@ -283,6 +291,7 @@ function showHome(lat, lon) {
 }
 
 function goHome() {
+  partStory(DEFAULTS.lat, DEFAULTS.lon);
   const { title, subtitle, autoSubtitle, half, lat, lon } = DEFAULTS;
   Object.assign(state, { title, subtitle, autoSubtitle, half });
   syncInputs();
@@ -295,6 +304,7 @@ const leave = () => { goHome(); $('frame').focus({ preventScroll: true }); }; //
 
 /** A new place starts afresh: its own name and the starting width. Colours, lettering and paper stay. */
 function choosePlace(next) {
+  partStory(next.lat, next.lon);
   const neat = (s, max) => [...simplify(home.type, s)].slice(0, max).join('').trim();
   Object.assign(state, { title: neat(next.label, 40), subtitle: neat(next.country, 60), autoSubtitle: true, half: DEFAULTS.half });
   syncInputs();
@@ -302,6 +312,19 @@ function choosePlace(next) {
   say('');
   if (atHome(home, next.lat, next.lon, state)) showHome(next.lat, next.lon);
   else goLive(next);
+}
+
+/** A personal story belongs to one poster. Where a new place would leave its marker off the sheet, the date
+ *  and dedication must not be printed over another town: the new poster starts without them, and Undo is offered. */
+function partStory(lat, lon) {
+  const { story } = state, { half } = DEFAULTS;
+  if (!story) return;
+  const { map } = layout(state), here = { lat, lon, mPerLat: 111320, mPerLon: 111320 * Math.cos((lat * Math.PI) / 180) };
+  const [x, y] = fromLatLon(here, story.lat, story.lon);
+  if (Math.abs(x) <= half && Math.abs(y) <= (half * map.h) / map.w) return;
+  backUp();
+  state.story = null;
+  showBackup('New place, new poster. Your personal story stayed with the previous one.');
 }
 
 /* ---------- framing by hand ---------- */
@@ -316,6 +339,15 @@ function zoom(factor, fx = 0, fy = 0) {
   set({ half, cx: state.cx + fx * (old - half), cy: state.cy + fy * (old - half) }, { moving: true });
 }
 
+let pickingStory = false;
+function setPickingStory(on) {
+  pickingStory = Boolean(on && state.story && data);
+  $('frame').classList.toggle('picking', pickingStory);
+  $('story-pick').setAttribute('aria-pressed', String(pickingStory));
+  $('story-pick').textContent = pickingStory ? 'Click map… (Esc)' : 'Pick on map';
+  if (pickingStory) say('Click or tap on the map to place the story marker. Press Escape to cancel.');
+}
+
 function setupFraming() {
   const el = $('frame'), pointers = new Map();
   const at = (e) => { // position in map half-widths from the map centre
@@ -325,6 +357,16 @@ function setupFraming() {
   };
   el.addEventListener('pointerdown', (e) => {
     if (e.pointerType === 'mouse' && e.button !== 0) return;
+    if (pickingStory && state.story && data) {
+      e.preventDefault();
+      const [fx, fy] = at(e);
+      const [lat, lon] = toLatLon(data.meta.origin, state.cx + fx * state.half, state.cy + fy * state.half);
+      const clampedLat = Math.max(-85, Math.min(85, lat));
+      setPickingStory(false);
+      updateStory({ lat: clampedLat, lon });
+      say(`Story marker placed at ${coordinates(clampedLat, lon, ', ')}.`);
+      return;
+    }
     el.setPointerCapture(e.pointerId);
     pointers.set(e.pointerId, at(e));
   });
@@ -346,6 +388,7 @@ function setupFraming() {
     zoom(Math.exp(Math.max(-120, Math.min(120, px)) * (e.ctrlKey ? 0.01 : 0.0018)), ...at(e));
   }, { passive: false });
   el.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && pickingStory) { e.preventDefault(); setPickingStory(false); say('Marker placement cancelled.'); return; }
     if (e.ctrlKey || e.metaKey || e.altKey) return;
     const step = e.shiftKey ? 0.4 : 0.1;
     const act = {
@@ -486,6 +529,94 @@ function buildControls() {
     add('M0 42 60 6', t.roads[0], 2.8);
     radio($('themes'), 'theme', id, t.name, svg);
   }
+  for (const [id, l] of Object.entries(STORY_SHAPES)) {
+    const svg = document.createElementNS(NS, 'svg');
+    svg.setAttribute('viewBox', '-1.3 -1.3 2.6 2.6');
+    svg.setAttribute('aria-hidden', 'true');
+    const p = document.createElementNS(NS, 'path');
+    p.setAttribute('d', STORY_ICON_PATHS[id]);
+    svg.append(p);
+    radio($('story-shapes'), 'story-shape', id, l.name, svg);
+  }
+}
+
+/* ---------- personal stories (P3) ---------- */
+
+function syncStory() {
+  const has = Boolean(state.story);
+  $('story-empty').hidden = has;
+  $('story-editor').hidden = !has;
+  if (!has) {
+    if (pickingStory) setPickingStory(false);
+    $('story-note').textContent = '';
+    return;
+  }
+  const st = state.story;
+  const radioEl = document.querySelector(`input[name=story-shape][value=${st.shape}]`);
+  if (radioEl && !radioEl.checked) radioEl.checked = true;
+  if (document.activeElement !== $('story-date')) $('story-date').value = st.date;
+  if (document.activeElement !== $('story-dedication')) $('story-dedication').value = st.dedication;
+  $('story-coords').textContent = coordinates(st.lat, st.lon, ', ');
+  if (document.activeElement !== $('story-lat')) $('story-lat').value = st.lat.toFixed(5);
+  if (document.activeElement !== $('story-lon')) $('story-lon').value = st.lon.toFixed(5);
+  const bad = missingGlyphs(home.type, st.date + st.dedication);
+  const note = bad.length ? `The poster typeface has no ${bad.map((c) => `“${c}”`).join(', ')}, so ${bad.length > 1 ? 'they are' : 'it is'} left out. Latin letters, including Polish, all work.` : '';
+  if ($('story-note').dataset.error !== '1' && $('story-note').textContent !== note) $('story-note').textContent = note;
+}
+
+function updateStory(patch) {
+  if (!state.story) return;
+  $('story-note').dataset.error = '';
+  const next = validateStory({ ...state.story, ...patch }, { strict: false });
+  if (!next) return;
+  set({ story: next });
+}
+
+function setupStories() {
+  $('story-add').addEventListener('click', () => {
+    const [lat, lon] = centre();
+    set({ story: { shape: 'heart', lat: Math.max(-85, Math.min(85, lat)), lon, date: '', dedication: '' } });
+    say('Story marker added at the map centre.');
+    $('story-dedication').focus();
+  });
+  $('story-remove').addEventListener('click', () => {
+    setPickingStory(false);
+    set({ story: null });
+    say('Story marker removed.');
+    $('story-add').focus();
+  });
+  $('story-shapes').addEventListener('change', (e) => {
+    if (e.target.name === 'story-shape') updateStory({ shape: e.target.value });
+  });
+  $('story-pick').addEventListener('click', () => setPickingStory(!pickingStory));
+  $('story-centre').addEventListener('click', () => {
+    setPickingStory(false);
+    const [lat, lon] = centre();
+    updateStory({ lat: Math.max(-85, Math.min(85, lat)), lon });
+    say('Story marker moved to the map centre.');
+  });
+  $('story-date').addEventListener('input', (e) => updateStory({ date: e.target.value }));
+  $('story-dedication').addEventListener('input', (e) => updateStory({ dedication: e.target.value }));
+  $('story-coords-apply').addEventListener('click', () => {
+    const lat = parseCoordinate($('story-lat').value, 85);
+    const lon = parseCoordinate($('story-lon').value, 180);
+    if (!Number.isFinite(lat) || !Number.isFinite(lon)) {
+      $('story-note').dataset.error = '1';
+      $('story-note').textContent = 'Enter a latitude between −85 and 85, and a longitude between −180 and 180.';
+      return;
+    }
+    $('story-note').dataset.error = '';
+    setPickingStory(false);
+    updateStory({ lat, lon });
+    say(`Story marker moved to ${coordinates(lat, lon, ', ')}.`);
+  });
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && pickingStory) {
+      e.preventDefault();
+      setPickingStory(false);
+      say('Marker placement cancelled.');
+    }
+  });
 }
 
 function setupControls() {
@@ -582,7 +713,8 @@ function setupProjects() {
     }
     const { poster, place: to } = project;
     $('opener-name').textContent = poster.title.trim() || 'Untitled poster';
-    $('opener-about').textContent = `${to ? [to.label, to.country].filter(Boolean).join(', ') || 'A place without a name' : 'Warsaw'}. ${LAYOUTS[poster.layout].name} layout, ${THEMES[poster.theme].name} colours, ${SIZES[poster.size].label}${poster.landscape && poster.size !== 'square' ? ', landscape' : ''}.`;
+    const storyInfo = poster.story ? ` Includes a ${STORY_SHAPES[poster.story.shape].name.toLowerCase()} story marker${poster.story.dedication ? ' with a dedication' : poster.story.date ? ' with a date' : ''}.` : '';
+    $('opener-about').textContent = `${to ? [to.label, to.country].filter(Boolean).join(', ') || 'A place without a name' : 'Warsaw'}. ${LAYOUTS[poster.layout].name} layout, ${THEMES[poster.theme].name} colours, ${SIZES[poster.size].label}${poster.landscape && poster.size !== 'square' ? ', landscape' : ''}.${storyInfo}`;
     $('opener-net').hidden = !to;
     note.textContent = '';
     yes.textContent = 'Open project';
@@ -747,10 +879,11 @@ function showPresetBanner(preset) {
   accept.focus();
 }
 
-let before = null; // the poster a preset replaced, with its map, so Undo needs no connection
+let before = null; // the poster a preset or a new place replaced, with its map, so Undo needs no connection
+const backUp = () => { before = { state: { ...state }, place, data, aim }; };
 
 function applyPreset(preset) {
-  before = { state: { ...state }, place, data, aim };
+  backUp();
   clearPreset();
   const { poster, view, place: next } = preset;
   put = nudged = null;
@@ -768,12 +901,18 @@ function applyPreset(preset) {
 }
 
 function showPresetApplied(preset) {
+  const name = document.createElement('strong');
+  name.textContent = preset.place.label || preset.poster.title;
+  showBackup('Preset ', name, ' loaded. Your previous poster is backed up.');
+}
+
+/** Say what replaced the poster and offer the old one back. */
+function showBackup(...words) {
   const banner = $('preset-banner');
   banner.hidden = false;
   banner.replaceChildren();
   const text = document.createElement('span');
-  text.innerHTML = `Preset <strong></strong> loaded. Your previous poster is backed up.`;
-  text.querySelector('strong').textContent = preset.place.label || preset.poster.title;
+  text.append(...words);
   const actions = document.createElement('div');
   actions.className = 'preset-actions';
   const undo = Object.assign(document.createElement('button'), { type: 'button', textContent: 'Undo' });
@@ -829,7 +968,8 @@ async function start() {
   if (preset) showPresetBanner(preset);
   syncInputs();
   markDistrict();
-  setupControls(); setupFraming(); setupStreets(); setupProjects(); setupExport();
+  setupControls(); setupStories(); setupFraming(); setupStreets(); setupProjects(); setupExport();
+  collections(home, download, () => ({ text: projectText(state, ...centre(), place), map: data }));
   picker = mountWorldPicker($('picker'), choosePlace);
   $('panel').inert = false;
   $('studio').removeAttribute('aria-busy');

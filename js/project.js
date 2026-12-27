@@ -1,7 +1,9 @@
 // SPDX-License-Identifier: MIT
 // Project files: a poster's settings as versioned JSON, to reopen or move to another device.
-// A file holds only what is listed in projectText(): no map data, dates, searches or device details.
+// A file holds only what is listed in projectText(): no map data, searches or device details.
+// A personal story (marker position, date, dedication) is in it only if the poster has one.
 import { SIZES, THEMES, LETTERING, LAYOUTS, MIN_HALF, LIVE_MAX_HALF, clampView, fromLatLon } from './scene.js';
+import { validateStory, serializeStory } from './story.js';
 
 export const FORMAT = 'map-poster-studio-project';
 export const VERSION = 1; // raise only when older studios would misread a file; optional additions keep it
@@ -19,12 +21,14 @@ const tidy = (s) => s.replace(/\p{Cc}+/gu, ' ');
  *  Where the place itself was found is left out on purpose: the frame may have been moved away from a home address. */
 export function projectText(state, lat, lon, place) {
   const pick = (keys) => Object.fromEntries(keys.map((k) => [k, state[k]]));
+  const story = serializeStory(state.story);
   return `${JSON.stringify({
     format: FORMAT,
     version: VERSION,
     poster: { ...pick(['title', 'subtitle']), autoSubtitle: state.autoSubtitle, ...pick([...Object.keys(CHOICES), ...FLAGS, 'dpi']) },
     view: { lat, lon, half: state.half },
     place: place && { label: place.label.slice(0, 300), country: place.country.slice(0, 300) },
+    ...(story && { story }),
   }, null, 2)}\n`;
 }
 
@@ -33,7 +37,7 @@ export function projectText(state, lat, lon, place) {
 export function readProject(text, home) {
   let file;
   try { file = JSON.parse(text.replace(/^\uFEFF/, '')); } catch { bad('It is not a project file, or it is damaged.'); }
-  if (!isObject(file) || file.format !== FORMAT) bad('It is not a Map Poster Studio project.');
+  if (!isObject(file) || file.format !== FORMAT) bad('It is not a Cartographication project.');
   if (!Number.isInteger(file.version) || file.version < 1) bad('Its version number is missing or damaged.');
   if (file.version > VERSION) bad('It was made by a newer version of the studio. Reload this page to update, then try again.');
   const { poster: p, view: v, place: where = null } = file;
@@ -57,6 +61,12 @@ export function readProject(text, home) {
   if (![150, 300].includes(p.dpi)) bad('Its PNG resolution is not one this studio has.');
   poster.dpi = p.dpi;
   poster.autoSubtitle = p.autoSubtitle === true;
+
+  let story = null;
+  if (Object.hasOwn(file, 'story') && file.story !== null) {
+    try { story = validateStory(file.story, { strict: true }); } catch (err) { bad(err.message); }
+  }
+  poster.story = story;
 
   if (![v.lat, v.lon, v.half].every(Number.isFinite) || Math.abs(v.lat) > 90 || Math.abs(v.lon) > 180) bad('Its map position is damaged.');
   const view = { lat: v.lat, lon: v.lon, half: v.half };

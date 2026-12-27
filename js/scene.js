@@ -1,6 +1,7 @@
 // SPDX-License-Identifier: MIT
 // Everything that decides what a poster looks like. Units are millimetres on paper.
 // The same draw() feeds the screen, the PNG, the PDF and the print sheet through a "pen".
+import { drawStory } from './story.js';
 
 export const SIZES = {
   a4: { label: 'A4 · 210 × 297 mm', w: 210, h: 297 },
@@ -239,12 +240,14 @@ function setTitle(F, str, track, cap, width, height, hang) {
  *  view (optional): only this part of the page is needed; used for PNG strips. */
 export function draw(pen, state, data, view, { skipMap = false } = {}) {
   const L = layout(state), T = THEMES[state.theme], { map, u } = L;
+  const storyHelpers = { fromLatLon, setLine, glyph };
   view ||= { x: 0, y: 0, w: L.w, h: L.h };
   if (!skipMap) {
     const px = pen.px || 0;
     rect(pen, 0, 0, L.w + px, L.h + px); pen.fill(T.bg);
     pen.clip(map);
     drawMap(pen, state, data, map, view, T, L.w);
+    if (state.story) drawStory(pen, state, data, L, T, storyHelpers);
     pen.unclip();
     // A map that runs off the right edge fills the cut column too. (None runs off the bottom.)
     const cut = px && Math.floor(L.w / px + 1e-6) * px;
@@ -253,8 +256,13 @@ export function draw(pen, state, data, view, { skipMap = false } = {}) {
       rect(pen, cut, 0, w, L.h + px); pen.fill(T.bg);
       pen.clip({ x: cut, y: map.y, w, h: map.h });
       drawMap(pen, state, data, map, { ...view, x: cut, w }, T, L.w, cut + w);
+      if (state.story) drawStory(pen, state, data, L, T, storyHelpers);
       pen.unclip();
     }
+  } else if (state.story) {
+    pen.clip(map);
+    drawStory(pen, state, data, L, T, storyHelpers);
+    pen.unclip();
   }
   if (state.marker) {
     const x = map.x + map.w / 2, y = map.y + map.h / 2;
