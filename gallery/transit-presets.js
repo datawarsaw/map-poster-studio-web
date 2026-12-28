@@ -69,7 +69,7 @@ export const TRANSIT_PRESETS = [
     routeCount: 18,
     span: '16.4 × 10.4 km',
     transitStyle: 'classic',
-    attribution: 'ZTP Kraków (GTFS)',
+    attribution: 'ZTP w Krakowie (ztp.krakow.pl), CC BY 4.0',
     sourceUrl: 'https://gtfs.ztp.krakow.pl/',
     file: 'gallery/transit/krakow-trams.json',
     thumb: 'gallery/thumbs/transit-krakow.webp',
@@ -95,7 +95,7 @@ export const TRANSIT_PRESETS = [
   {
     id: 'tampere-trams',
     city: 'Tampere',
-    subtitle: 'Ratikka & Lines',
+    subtitle: 'Ratikka & Buses',
     country: 'Finland',
     theme: 'atlas',
     layout: 'gallery',

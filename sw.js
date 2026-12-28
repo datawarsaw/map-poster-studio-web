@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 // VERSION and FILES are written by tools/stamp.py. Each release is cached whole and
 // replaced whole, so an open page never mixes files from two versions.
-const VERSION = '29ec402b20da';
+const VERSION = 'ba5f0d23bb05';
 const FILES = [
   './',
   'about.html',
