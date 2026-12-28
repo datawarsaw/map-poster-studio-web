@@ -10,6 +10,14 @@ export const MAX_ENTRY_BYTES = 128 * 1024 * 1024; // per-entry limit for agency/
 export const MAX_STOP_TIMES_BYTES = 600 * 1024 * 1024; // streamed line-by-line only when shapes are missing
 export const MAX_ZIP_ENTRIES = 200;
 export const MAX_ROUTES = 60; // max selected routes kept on one poster
+
+/** Selectable graphic styles for the transit layer (P8). 'classic' is the P6/P7 default. */
+export const TRANSIT_STYLES = {
+  classic: { name: 'Classic', about: 'Route colours with a tight paper halo.' },
+  metro: { name: 'Metro', about: 'Bold transit-map strokes with stronger separation.' },
+  monochrome: { name: 'Accent', about: 'Every line drawn in the poster accent colour.' },
+  schematic: { name: 'Technical', about: 'Fine technical lines with terminal stop nodes.' },
+};
 export const MAX_SHAPES_PER_ROUTE = 12; // representative unique shapes kept per route in catalog
 export const MAX_LINES_PER_ROUTE = 40;
 export const MAX_TOTAL_LINES = 240;
@@ -812,8 +820,12 @@ function geometry(transit) {
 export function validateTransit(raw, { strict = false } = {}) {
   if (raw === undefined || raw === null) return null;
   if (isObject(raw) && geometry(raw)) {
+    if (raw.style !== undefined && raw.style !== null && (typeof raw.style !== 'string' || !Object.hasOwn(TRANSIT_STYLES, raw.style))) {
+      return strict ? bad('Its transit style is not one this studio has.') : null;
+    }
     const clean = {
       mode: raw.mode,
+      ...(raw.style && raw.style !== 'classic' && { style: raw.style }),
       ...(typeof raw.attribution === 'string' && raw.attribution.trim() && { attribution: tidy(raw.attribution, 120) }),
       routes: raw.routes.map((r) => ({
         id: r.id,
@@ -856,10 +868,12 @@ export function transitStrokeWidth(routeCount, u) {
 export function drawTransit(pen, transit, { origin, X, Y, k, v, u, T }) {
   const shape = geometry(transit);
   if (!shape) return;
+  const style = Object.hasOwn(TRANSIT_STYLES, transit.style) ? transit.style : 'classic';
   const { routes, mid, mode } = shape, eps = pen.eps || 0;
   const ordered = [...routes].sort((a, b) => (Z_ORDER[a.family] ?? 0) - (Z_ORDER[b.family] ?? 0));
-  const width = transitStrokeWidth(ordered.length, u);
-  const halo = width + 0.30 * u; // tight crisp halo: separates overlaps without washing out streets
+  const baseW = transitStrokeWidth(ordered.length, u);
+  const width = style === 'metro' ? baseW * 1.48 : style === 'schematic' ? baseW * 0.78 : style === 'monochrome' ? baseW * 0.92 : baseW;
+  const halo = style === 'metro' ? width + 0.46 * u : style === 'schematic' ? width + 0.24 * u : width + 0.30 * u;
   const pad = halo;
   const kx = origin.mPerLon * k, ky = origin.mPerLat * k;
   const left = X + (turn(mid - origin.lon) - mid) * kx, base = Y + origin.lat * ky;
@@ -879,6 +893,8 @@ export function drawTransit(pen, transit, { origin, X, Y, k, v, u, T }) {
     }
   };
 
+  const colourOf = (r) => (style === 'monochrome' ? T.accent : (r.color || T.accent));
+
   // 1. Single unified paper halo beneath all transit lines
   for (const r of ordered) traceRoute(r);
   pen.stroke(T.bg, halo);
@@ -886,25 +902,48 @@ export function drawTransit(pen, transit, { origin, X, Y, k, v, u, T }) {
   // 2. Continuous route strokes ordered by transit hierarchy (bus -> tram -> rail -> metro)
   for (const r of ordered) {
     traceRoute(r);
-    pen.stroke(r.color || T.accent, width);
+    pen.stroke(colourOf(r), width);
   }
 
-  // 3. Crisp small stop dots ON TOP of continuous lines in schematic mode
+  const circle = (x, y, rad) => {
+    pen.M(x + rad, y);
+    pen.Q(x + rad, y + rad, x, y + rad);
+    pen.Q(x - rad, y + rad, x - rad, y);
+    pen.Q(x - rad, y - rad, x, y - rad);
+    pen.Q(x + rad, y - rad, x + rad, y);
+    pen.Z();
+  };
+
+  // 3. Technical style: crisp terminal stop nodes at line ends
+  if (style === 'schematic' && mode === 'shapes') {
+    const outerR = Math.max(0.42 * u, width * 1.15), innerR = outerR * 0.56;
+    const seen = new Set();
+    let count = 0;
+    for (const r of ordered) {
+      const color = colourOf(r);
+      for (const p of r.lines) {
+        for (const idx of [0, p.length - 2]) {
+          if (count >= MAX_STOPS_DRAWN) break;
+          const x = left + p[idx + 1] * kx, y = base - p[idx] * ky;
+          if (x < v.x0 - outerR || x > v.x1 + outerR || y < v.y0 - outerR || y > v.y1 + outerR) continue;
+          const key = `${Math.round(p[idx] * 1e4)},${Math.round(p[idx + 1] * 1e4)}`;
+          if (seen.has(key)) continue;
+          seen.add(key); count++;
+          circle(x, y, outerR); pen.fill(color);
+          circle(x, y, innerR); pen.fill(T.bg);
+        }
+      }
+    }
+  }
+
+  // 4. Crisp small stop dots ON TOP of continuous lines in schematic (stops/stop_times) mode
   if (mode === 'schematic' || mode === 'mixed') {
     const outerR = Math.max(0.28 * u, width * 0.62);
     const innerR = outerR * 0.56;
     const seen = new Set();
     let count = 0;
-    const circle = (x, y, rad) => {
-      pen.M(x + rad, y);
-      pen.Q(x + rad, y + rad, x, y + rad);
-      pen.Q(x - rad, y + rad, x - rad, y);
-      pen.Q(x - rad, y - rad, x, y - rad);
-      pen.Q(x + rad, y - rad, x + rad, y);
-      pen.Z();
-    };
     for (const r of ordered) {
-      const color = r.color || T.accent;
+      const color = colourOf(r);
       for (const p of r.lines) {
         for (let i = 0; i < p.length && count < MAX_STOPS_DRAWN; i += 2) {
           const x = left + p[i + 1] * kx, y = base - p[i] * ky;

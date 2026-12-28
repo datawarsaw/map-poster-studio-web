@@ -12,7 +12,7 @@ import { STORY_SHAPES, STORY_ICON_PATHS, validateStory, serializeStory, parseCoo
 import { readGPX, makeRoute, validateRoute, routeBox, routeLength, RouteError, MAX_GPX_BYTES } from './route.js';
 import {
   loadGtfsZip, buildTransit, validateTransit, transitBox, transitSummary,
-  ROUTE_TYPES, TransitError, MAX_ZIP_BYTES, MAX_ROUTES,
+  ROUTE_TYPES, TRANSIT_STYLES, TransitError, MAX_ZIP_BYTES, MAX_ROUTES,
 } from './transit.js';
 import { HUES, GROUPS, CREDIT_CONTRAST, contrast, huesOf, parseColour, validateStyle, serializeStyle, styleText } from './style.js';
 
@@ -824,6 +824,9 @@ function syncTransit() {
   $('transit-attr').hidden = !t.attribution;
   $('transit-attr').textContent = t.attribution ? `Source: ${t.attribution}` : '';
   $('transit-select').hidden = !transitCatalog;
+  const activeStyle = t.style || 'classic';
+  const styleRadio = document.querySelector(`input[name=transit-style][value=${activeStyle}]`);
+  if (styleRadio && !styleRadio.checked) styleRadio.checked = true;
   let note = '';
   if (data) {
     const box = transitBox(t), [lat, lon] = toLatLon(data.meta.origin, state.cx, state.cy);
@@ -1051,6 +1054,24 @@ function setupTransit() {
     say('Transit layer removed.');
     $('transit-add').focus();
   });
+  const stylesBox = $('transit-styles');
+  if (stylesBox) {
+    for (const [id, info] of Object.entries(TRANSIT_STYLES)) {
+      const label = document.createElement('label');
+      const input = Object.assign(document.createElement('input'), { type: 'radio', name: 'transit-style', value: id });
+      const span = Object.assign(document.createElement('span'), { textContent: info.name });
+      label.title = info.about;
+      label.append(input, span);
+      stylesBox.append(label);
+    }
+    stylesBox.addEventListener('change', (e) => {
+      if (e.target.name !== 'transit-style' || !state.transit) return;
+      const val = e.target.value;
+      const next = validateTransit({ ...state.transit, style: val }, { strict: true });
+      set({ transit: next });
+      say(`Transit style: ${TRANSIT_STYLES[val].name}.`);
+    });
+  }
 }
 
 /* ---------- map style (P5) ---------- */

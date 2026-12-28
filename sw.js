@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 // VERSION and FILES are written by tools/stamp.py. Each release is cached whole and
 // replaced whole, so an open page never mixes files from two versions.
-const VERSION = '17853a82df7f';
+const VERSION = '29ec402b20da';
 const FILES = [
   './',
   'about.html',
@@ -30,12 +30,24 @@ const FILES = [
   'gallery/thumbs/sanfrancisco.webp',
   'gallery/thumbs/sydney.webp',
   'gallery/thumbs/tokyo.webp',
+  'gallery/thumbs/transit-berlin.webp',
+  'gallery/thumbs/transit-gdansk.webp',
   'gallery/thumbs/transit-helsinki-metro.webp',
   'gallery/thumbs/transit-helsinki-trams.webp',
+  'gallery/thumbs/transit-krakow.webp',
+  'gallery/thumbs/transit-stockholm.webp',
+  'gallery/thumbs/transit-tampere.webp',
+  'gallery/thumbs/transit-turku.webp',
   'gallery/thumbs/transit-warsaw.webp',
   'gallery/thumbs/warsaw.webp',
+  'gallery/transit/berlin-ubahn.json',
+  'gallery/transit/gdansk-trams.json',
   'gallery/transit/helsinki-metro.json',
   'gallery/transit/helsinki-trams.json',
+  'gallery/transit/krakow-trams.json',
+  'gallery/transit/stockholm-rail.json',
+  'gallery/transit/tampere-trams.json',
+  'gallery/transit/turku-transit.json',
   'gallery/transit/warsaw-transit.json',
   'gallery/transit-presets.js',
   'gallery.css',
