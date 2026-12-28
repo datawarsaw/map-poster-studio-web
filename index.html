@@ -280,6 +280,18 @@
       <fieldset>
         <legend>Interior</legend>
         <div class="segments" id="mockup-rooms"></div>
+        <div class="pair mockup-custom-room-btns">
+          <button type="button" class="quiet" id="mockup-room-upload">Upload wall photo…</button>
+          <button type="button" class="quiet" id="mockup-room-clear" hidden>Remove custom photo</button>
+          <input id="mockup-room-file" type="file" accept="image/png,image/jpeg,image/webp" aria-label="Custom interior wall photo" hidden>
+        </div>
+        <div id="custom-zone-controls" class="custom-zone-controls" hidden>
+          <label class="field"><span>Wall X (%)</span><input id="cz-x" type="range" min="4" max="78" step="1" value="14"></label>
+          <label class="field"><span>Wall Y (%)</span><input id="cz-y" type="range" min="4" max="78" step="1" value="10"></label>
+          <label class="field"><span>Width (%)</span><input id="cz-w" type="range" min="18" max="92" step="1" value="72"></label>
+          <label class="field"><span>Height (%)</span><input id="cz-h" type="range" min="18" max="88" step="1" value="70"></label>
+          <button type="button" class="quiet" id="cz-reset">Reset placement</button>
+        </div>
       </fieldset>
       <fieldset>
         <legend>Posters on wall</legend>
@@ -298,11 +310,20 @@
         <select id="mockup-size"></select>
       </label>
       <label class="check"><input id="mockup-compare" type="checkbox"><span>Compare A4 / A3 / A2 / A1 outlines</span></label>
+      <p class="note" id="mockup-quality-note" role="status"></p>
       <div class="pair">
         <button type="button" id="mockup-png">Save PNG (1600×900)</button>
         <button type="button" class="primary" id="mockup-uhd">Save UHD (3840×2160)</button>
       </div>
       <input id="mockup-local-file" type="file" accept="image/png,image/jpeg,image/webp" aria-label="Local poster image" hidden>
+
+      <hr class="studio-sep">
+      <h3>Saved compositions (My Studio)</h3>
+      <div class="join">
+        <input id="mockup-comp-name" type="text" maxlength="80" placeholder="e.g. Living room triptych" aria-label="Composition name">
+        <button type="button" id="mockup-comp-save">Save composition</button>
+      </div>
+      <div class="comp-list" id="mockup-comp-list"></div>
 
       <hr class="studio-sep">
       <h3>Print PDF (poster only — no frame or room)</h3>

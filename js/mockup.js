@@ -10,6 +10,30 @@ export const PRINT_SIZES = {
   a1: { label: 'A1 · 594 × 841 mm', w: 594, h: 841 },
 };
 
+export const DEFAULT_CUSTOM_ZONE = { x: 0.14, y: 0.10, w: 0.72, h: 0.70 };
+
+/** Clamp a normalized custom wall zone so posters always stay safely inside the frame. */
+export function clampCustomZone(z = DEFAULT_CUSTOM_ZONE) {
+  const w = Math.max(0.18, Math.min(0.92, Number(z.w) || DEFAULT_CUSTOM_ZONE.w));
+  const h = Math.max(0.18, Math.min(0.88, Number(z.h) || DEFAULT_CUSTOM_ZONE.h));
+  const x = Math.max(0.04, Math.min(0.96 - w, Number.isFinite(Number(z.x)) ? Number(z.x) : DEFAULT_CUSTOM_ZONE.x));
+  const y = Math.max(0.04, Math.min(0.96 - h, Number.isFinite(Number(z.y)) ? Number(z.y) : DEFAULT_CUSTOM_ZONE.y));
+  return { x, y, w, h };
+}
+
+/** Check whether a raster image meets the target export slot/background pixel dimensions. */
+export function checkImageResolution(srcW, srcH, targetW, targetH, label = 'Image') {
+  if (!srcW || !srcH || !targetW || !targetH) return { lowRes: false, warning: '' };
+  const ratioW = srcW / targetW, ratioH = srcH / targetH;
+  if (ratioW < 0.85 || ratioH < 0.85) {
+    return {
+      lowRes: true,
+      warning: `${label} is ${Math.round(srcW)}×${Math.round(srcH)} px (below target ${Math.round(targetW)}×${Math.round(targetH)} px); it may look soft in UHD export.`,
+    };
+  }
+  return { lowRes: false, warning: '' };
+}
+
 export const ROOMS = {
   photo_plaster: {
     name: 'Sunlit Plaster',
@@ -258,12 +282,22 @@ function drawCover(ctx, img, W, H) {
 export function renderWallMockup(canvas, artworks, {
   roomId = 'photo_plaster',
   roomImage = null,
+  customZone = null,
   frameId = 'black',
   sizeId = 'a3',
   landscape = false,
   compare = false,
 } = {}) {
-  const room = ROOMS[roomId] || ROOMS.photo_plaster;
+  const isCustom = roomId === 'custom' && Boolean(roomImage);
+  const room = isCustom
+    ? {
+        name: 'Custom Wall',
+        zone: clampCustomZone(customZone || DEFAULT_CUSTOM_ZONE),
+        shadow: 'rgba(20, 18, 16, 0.30)', ambient: 'rgba(20, 18, 16, 0.14)',
+        shadowDir: [0.75, 0.9], guide: 'rgba(30, 30, 30, 0.55)',
+        wallScaleMm: 2400, dark: false, isPhoto: true,
+      }
+    : (ROOMS[roomId] || ROOMS.photo_plaster);
   const frame = FRAMES[frameId] || FRAMES.black;
   const sz = PRINT_SIZES[sizeId] || PRINT_SIZES.a3;
   const W = canvas.width, H = canvas.height;

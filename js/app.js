@@ -3,12 +3,13 @@ import { collections } from './collections.js';
 import { initSmartUpdates, getTabId, readTabSnapshot, clearTabSnapshot } from './updates.js';
 import { mountMyStudio } from './studio-ui.js';
 import { TRANSIT_PRESETS } from '../gallery/transit-presets.js';
+import { PRESETS } from '../gallery/presets.js';
 import {
   SIZES, THEMES, LETTERING, LAYOUTS, LAYERS, MIN_HALF, REGIONAL_MAX_HALF, loadData, layout, clampView, draw, canvasPen,
   toLatLon, fromLatLon, missingGlyphs, scaleOf, coordinates, simplify, frameFor, WIDEST_BOX, themeOf,
 } from './scene.js';
 import { makePNG, makePDF, makePrintPDF, makeSVG, makeSVGFile, pixelSize } from './export.js';
-import { PRINT_SIZES, ROOMS, FRAMES, renderWallMockup, exportMockupPNG } from './mockup.js';
+import { PRINT_SIZES, ROOMS, FRAMES, DEFAULT_CUSTOM_ZONE, clampCustomZone, checkImageResolution, renderWallMockup, exportMockupPNG } from './mockup.js';
 import { projectText, readProject, ProjectError, MAX_BYTES, FORMAT, VERSION } from './project.js';
 import { loadWorld, covers, atHome, carry, explain, mountWorldPicker } from './world.js';
 import { STORY_SHAPES, STORY_ICON_PATHS, validateStory, serializeStory, parseCoordinate } from './story.js';
@@ -1383,41 +1384,158 @@ function setupPrintStudio() {
   const countEl = $('mockup-count'), slotsEl = $('mockup-slots'), localFileIn = $('mockup-local-file');
   const sizeSel = $('mockup-size'), compareCb = $('mockup-compare');
   const bleedIn = $('print-bleed'), marginIn = $('print-margin'), cropsCb = $('print-crops');
-  const infoEl = $('print-pdf-info');
+  const infoEl = $('print-pdf-info'), qualityEl = $('mockup-quality-note');
+  const roomUploadBtn = $('mockup-room-upload'), roomClearBtn = $('mockup-room-clear'), roomFileIn = $('mockup-room-file');
+  const czWrap = $('custom-zone-controls'), czX = $('cz-x'), czY = $('cz-y'), czW = $('cz-w'), czH = $('cz-h'), czReset = $('cz-reset');
+  const compNameIn = $('mockup-comp-name'), compSaveBtn = $('mockup-comp-save'), compListEl = $('mockup-comp-list');
   if (!modal || !opener) return;
 
   let roomId = 'photo_plaster', frameId = 'black';
-  // Slots: { kind: 'current' } | { kind: 'thumb', id, url, label, ratio } | { kind: 'local', img, label, ratio }
-  let slots = [{ kind: 'current' }];
+  let customRoom = null; // { dataUrl, name, width, height, img }
+  let customZone = { ...DEFAULT_CUSTOM_ZONE };
+  // Slots: { kind: 'current'|'studio'|'transit'|'city'|'local', value, refId?, label, ratio, snapshotJson?, localDataUrl?, localWidth?, localHeight?, img?, previewCanvas?, resolved? }
+  let slots = [{ kind: 'current', value: 'current', label: 'Current poster' }];
   let pendingLocalSlot = -1;
+  let studioProjects = [];
   const roomImages = new Map();
   const thumbImages = new Map();
+  const sourceCache = new Map(); // key -> { state, map, projectJson, ratio, label, isFallback }
 
-  const ART_CHOICES = [
+  const staticChoices = () => [
     { value: 'current', label: 'Current poster (live UHD)' },
+    ...studioProjects.map((p) => ({
+      value: `studio:${p.id}`,
+      refId: p.id,
+      label: `My Studio: ${p.name}`,
+      projectJson: p.projectJson,
+      ratio: 297 / 420,
+    })),
     ...TRANSIT_PRESETS.map((p) => ({
       value: `transit:${p.id}`,
+      refId: p.id,
       label: `Transit: ${p.city} — ${p.subtitle}`,
+      file: p.file,
       url: new URL(p.thumb, BASE).href,
       ratio: p.landscape ? 420 / 297 : 297 / 420,
     })),
-    ...['paris', 'london', 'newyork', 'tokyo', 'copenhagen', 'sydney'].map((id) => ({
-      value: `city:${id}`,
-      label: `City map: ${id.charAt(0).toUpperCase() + id.slice(1)}`,
-      url: new URL(`gallery/thumbs/${id}.webp`, BASE).href,
-      ratio: 297 / 420,
+    ...PRESETS.slice(0, 6).map((p) => ({
+      value: `city:${p.id}`,
+      refId: p.id,
+      label: `City map: ${p.city}`,
+      preset: p,
+      url: new URL(`gallery/thumbs/${p.id}.webp`, BASE).href,
+      ratio: p.landscape ? 420 / 297 : 297 / 420,
     })),
     { value: 'local', label: 'Local image file (PNG/JPG/WebP)…' },
   ];
 
   const loadImage = (cache, key, url) => {
-    if (cache.has(key)) return Promise.resolve(cache.get(key));
+    if (cache && cache.has(key)) return Promise.resolve(cache.get(key));
     return new Promise((resolve) => {
       const img = new Image();
-      img.onload = () => { cache.set(key, img); resolve(img); };
+      img.onload = () => { if (cache) cache.set(key, img); resolve(img); };
       img.onerror = () => resolve(null);
       img.src = url;
     });
+  };
+
+  const makeSlotPreview = (slotState, slotMap, maxPx = 900) => {
+    const { w, h } = layout(slotState);
+    const sc = Math.min(maxPx / w, maxPx / h);
+    const off = document.createElement('canvas');
+    off.width = Math.max(1, Math.round(w * sc));
+    off.height = Math.max(1, Math.round(h * sc));
+    draw(canvasPen(off.getContext('2d', { alpha: false }), sc), slotState, slotMap);
+    return off;
+  };
+
+  const presetToProjectJson = (p) => {
+    const st = {
+      ...DEFAULTS,
+      title: p.title, subtitle: p.subtitle, layout: p.layout, theme: p.theme,
+      lettering: p.lettering, size: p.size, landscape: Boolean(p.landscape),
+      border: Boolean(p.border), marker: Boolean(p.marker), dpi: p.dpi || 300, half: p.half,
+    };
+    const pl = p.id === 'warsaw' ? null : { lat: p.lat, lon: p.lon, label: p.city, country: p.country || '' };
+    return projectText(st, p.lat, p.lon, pl);
+  };
+
+  /** Resolve full vector map + state for a slot (NO thumbnail upscaling when source data is available!). */
+  const resolveSlotSource = async (slot) => {
+    if (slot.kind === 'current' || slot.kind === 'local') return slot;
+    const cacheKey = slot.snapshotJson ? `snap:${slot.value}:${slot.snapshotJson.length}:${slot.snapshotJson.slice(0, 48)}` : slot.value;
+    if (sourceCache.has(cacheKey)) {
+      const hit = sourceCache.get(cacheKey);
+      slot.resolved = hit;
+      slot.snapshotJson = hit.projectJson;
+      slot.ratio = hit.ratio;
+      slot.previewCanvas = hit.previewCanvas;
+      return slot;
+    }
+
+    let projJson = slot.snapshotJson || null;
+    try {
+      if (!projJson) {
+        if (slot.kind === 'studio') {
+          const rec = await myStudio?.store.getProject(slot.refId);
+          projJson = rec?.projectJson || null;
+        } else if (slot.kind === 'transit') {
+          const tp = TRANSIT_PRESETS.find((p) => p.id === slot.refId);
+          if (tp) {
+            const resp = await fetch(new URL(tp.file, BASE));
+            if (resp.ok) projJson = await resp.text();
+          }
+        } else if (slot.kind === 'city') {
+          const cp = PRESETS.find((p) => p.id === slot.refId);
+          if (cp) projJson = presetToProjectJson(cp);
+        }
+      }
+      if (!projJson) throw new Error('Source data missing');
+      const loaded = readProject(projJson, home.meta);
+      let slotMap = home;
+      let isFallback = false;
+      if (loaded.place?.regional) {
+        slotMap = makeRegionalMap(loaded.view);
+      } else if (loaded.place) {
+        try {
+          slotMap = await loadWorld({ ...loaded.view, view: { ...loaded.poster, half: loaded.view.half } });
+          slotMap = { ...slotMap, type: home.type };
+        } catch {
+          slotMap = makeRegionalMap(loaded.view);
+          isFallback = true;
+        }
+      }
+      const [cx, cy] = fromLatLon(slotMap.meta.origin, loaded.view.lat, loaded.view.lon);
+      const rawState = {
+        ...DEFAULTS, ...loaded.poster,
+        cx, cy, half: loaded.view.half,
+      };
+      const v = clampView(rawState, slotMap.meta);
+      const slotState = { ...rawState, cx: v.cx, cy: v.cy, half: v.half };
+      const srcL = layout(slotState);
+      const entry = {
+        state: slotState,
+        map: slotMap,
+        projectJson: projJson,
+        ratio: srcL.w / srcL.h,
+        label: slot.label,
+        isFallback,
+        previewCanvas: makeSlotPreview(slotState, slotMap),
+      };
+      sourceCache.set(cacheKey, entry);
+      slot.resolved = entry;
+      slot.snapshotJson = projJson;
+      slot.ratio = entry.ratio;
+      slot.previewCanvas = entry.previewCanvas;
+      return slot;
+    } catch (err) {
+      console.warn('Slot vector resolve fallback:', slot.value, err);
+      // Graceful fallback to thumbnail only if source cannot be loaded
+      const ch = staticChoices().find((c) => c.value === slot.value);
+      if (ch?.url && !slot.img) slot.img = await loadImage(thumbImages, ch.value, ch.url);
+      slot.resolved = null;
+      return slot;
+    }
   };
 
   for (const [id, r] of Object.entries(ROOMS)) {
@@ -1426,6 +1544,13 @@ function setupPrintStudio() {
     label.append(inp, Object.assign(document.createElement('span'), { textContent: r.isPhoto ? `${r.name} (Photo)` : r.name }));
     roomsEl.append(label);
   }
+  const customRoomLabel = document.createElement('label');
+  customRoomLabel.id = 'mockup-room-custom-label';
+  customRoomLabel.hidden = true;
+  const customRoomInp = Object.assign(document.createElement('input'), { type: 'radio', name: 'mockup-room', value: 'custom' });
+  customRoomLabel.append(customRoomInp, Object.assign(document.createElement('span'), { textContent: 'Custom Wall (Photo)' }));
+  roomsEl.append(customRoomLabel);
+
   for (const [id, f] of Object.entries(FRAMES)) {
     const label = document.createElement('label');
     const inp = Object.assign(document.createElement('input'), { type: 'radio', name: 'mockup-frame', value: id, checked: id === frameId });
@@ -1434,9 +1559,23 @@ function setupPrintStudio() {
   }
   for (const [id, sz] of Object.entries(PRINT_SIZES)) sizeSel.add(new Option(sz.label, id));
 
+  const syncCustomZoneUi = () => {
+    const show = roomId === 'custom' && Boolean(customRoom?.img);
+    if (czWrap) czWrap.hidden = !show;
+    if (roomClearBtn) roomClearBtn.hidden = !customRoom;
+    customRoomLabel.hidden = !customRoom;
+    if (customRoom && roomId === 'custom') customRoomInp.checked = true;
+    const cz = clampCustomZone(customZone);
+    if (czX) czX.value = Math.round(cz.x * 100);
+    if (czY) czY.value = Math.round(cz.y * 100);
+    if (czW) czW.value = Math.round(cz.w * 100);
+    if (czH) czH.value = Math.round(cz.h * 100);
+  };
+
   const currentOpts = (roomImage = null) => ({
     roomId,
     roomImage,
+    customZone: roomId === 'custom' ? clampCustomZone(customZone) : null,
     frameId,
     sizeId: sizeSel.value || 'a3',
     landscape: Boolean(state.landscape && state.size !== 'square'),
@@ -1451,36 +1590,70 @@ function setupPrintStudio() {
     infoEl.textContent = `Trim ${w} × ${h} mm · Media/Bleed ${(w + 2 * b).toFixed(1)} × ${(h + 2 * b).toFixed(1)} mm · Margin ${m} mm.`;
   };
 
+  const refreshQualityNote = () => {
+    if (!qualityEl) return;
+    const warnings = [];
+    let fullCount = 0;
+    for (const s of slots) {
+      if (s.kind === 'current' || s.resolved) {
+        fullCount++;
+        if (s.resolved?.isFallback) warnings.push(`${s.label}: offline base map (full vector route kept).`);
+      } else if (s.kind === 'local' && s.img) {
+        const chk = checkImageResolution(s.img.naturalWidth, s.img.naturalHeight, 1200, 1600, s.label);
+        if (chk.lowRes) warnings.push(chk.warning);
+      } else {
+        warnings.push(`${s.label}: preview thumbnail fallback.`);
+      }
+    }
+    if (roomId === 'custom' && customRoom) {
+      const rChk = checkImageResolution(customRoom.width, customRoom.height, 3840, 2160, 'Custom wall photo');
+      if (rChk.lowRes) warnings.push(rChk.warning);
+    }
+    qualityEl.textContent = warnings.length
+      ? warnings.join(' ')
+      : `Full source vector rendering active for ${fullCount}/${slots.length} slot(s) at export resolution.`;
+    qualityEl.classList.toggle('warn', warnings.length > 0);
+  };
+
+  const refreshStudioProjects = async () => {
+    try { studioProjects = await myStudio?.store.listProjects() || []; } catch { studioProjects = []; }
+  };
+
   const renderSlotControls = () => {
     slotsEl.replaceChildren();
     const radio = countEl.querySelector(`input[value="${slots.length}"]`);
     if (radio) radio.checked = true;
+    const choices = staticChoices();
     slots.forEach((slot, idx) => {
       const row = document.createElement('div');
       row.className = 'mockup-slot-row';
       const sel = document.createElement('select');
       sel.setAttribute('aria-label', `Poster slot ${idx + 1}`);
-      for (const ch of ART_CHOICES) {
+      let matched = false;
+      for (const ch of choices) {
         const opt = new Option(ch.label, ch.value);
-        if (slot.kind === 'current' && ch.value === 'current') opt.selected = true;
-        if (slot.kind === 'thumb' && ch.value === slot.value) opt.selected = true;
+        if (ch.value === slot.value) { opt.selected = true; matched = true; }
         sel.add(opt);
       }
-      if (slot.kind === 'local') {
-        const opt = new Option(`Local: ${slot.label}`, 'local_loaded', true, true);
-        sel.add(opt);
+      if (!matched && slot.kind === 'local') {
+        sel.add(new Option(`Local: ${slot.label}`, 'local_loaded', true, true));
+      } else if (!matched && slot.snapshotJson) {
+        sel.add(new Option(`Saved: ${slot.label}`, slot.value, true, true));
       }
       sel.addEventListener('change', async () => {
         const val = sel.value;
-        if (val === 'current') slots[idx] = { kind: 'current' };
+        if (val === 'current') slots[idx] = { kind: 'current', value: 'current', label: 'Current poster' };
         else if (val === 'local') { pendingLocalSlot = idx; localFileIn.click(); return; }
         else {
-          const ch = ART_CHOICES.find((c) => c.value === val);
+          const ch = choices.find((c) => c.value === val);
           if (ch) {
-            const img = await loadImage(thumbImages, ch.value, ch.url);
-            slots[idx] = { kind: 'thumb', value: ch.value, url: ch.url, label: ch.label, img, ratio: img ? img.width / img.height : ch.ratio };
+            const kind = val.split(':')[0];
+            slots[idx] = { kind, value: ch.value, refId: ch.refId, label: ch.label, ratio: ch.ratio, snapshotJson: ch.projectJson || null };
+            if (qualityEl) qualityEl.textContent = `Loading full source data for ${ch.label}…`;
+            await resolveSlotSource(slots[idx]);
           }
         }
+        renderSlotControls();
         paint();
       });
       row.append(sel);
@@ -1506,28 +1679,83 @@ function setupPrintStudio() {
       infoEl.textContent = 'Choose a PNG, JPEG or WebP image file.';
       return;
     }
-    const url = URL.createObjectURL(file);
-    const img = new Image();
-    img.onload = () => {
-      slots[pendingLocalSlot] = { kind: 'local', img, label: file.name.slice(0, 32), ratio: img.width / img.height };
-      pendingLocalSlot = -1;
-      renderSlotControls();
-      paint();
+    const reader = new FileReader();
+    reader.onload = () => {
+      const dataUrl = String(reader.result);
+      const img = new Image();
+      img.onload = () => {
+        slots[pendingLocalSlot] = {
+          kind: 'local', value: 'local_loaded', img, localDataUrl: dataUrl,
+          localWidth: img.naturalWidth, localHeight: img.naturalHeight,
+          label: file.name.slice(0, 32), ratio: img.naturalWidth / img.naturalHeight,
+        };
+        pendingLocalSlot = -1;
+        renderSlotControls();
+        paint();
+      };
+      img.onerror = () => { infoEl.textContent = 'Could not read that image.'; };
+      img.src = dataUrl;
     };
-    img.onerror = () => { URL.revokeObjectURL(url); infoEl.textContent = 'Could not read that image.'; };
-    img.src = url;
+    reader.readAsDataURL(file);
   });
 
-  // Render the current studio poster DIRECTLY at exact target pixel dimensions (sharp at 4K UHD — zero upscaling!)
-  const renderCurrentPosterInto = (ctx, x, y, w, h, snapState, snapData) => {
-    const srcL = layout(snapState);
+  roomUploadBtn?.addEventListener('click', () => roomFileIn?.click());
+  roomFileIn?.addEventListener('change', () => {
+    const [file] = roomFileIn.files;
+    roomFileIn.value = '';
+    if (!file) return;
+    if (!/^image\/(png|jpeg|webp)$/i.test(file.type)) {
+      qualityEl.textContent = 'Choose a PNG, JPEG or WebP wall photo.';
+      return;
+    }
+    const reader = new FileReader();
+    reader.onload = () => {
+      const dataUrl = String(reader.result);
+      const img = new Image();
+      img.onload = () => {
+        customRoom = { dataUrl, name: file.name.slice(0, 48), width: img.naturalWidth, height: img.naturalHeight, img };
+        roomId = 'custom';
+        syncCustomZoneUi();
+        paint();
+      };
+      img.onerror = () => { qualityEl.textContent = 'Could not load that wall photo.'; };
+      img.src = dataUrl;
+    };
+    reader.readAsDataURL(file);
+  });
+  roomClearBtn?.addEventListener('click', () => {
+    customRoom = null;
+    if (roomId === 'custom') {
+      roomId = 'photo_plaster';
+      const defRadio = roomsEl.querySelector('input[value="photo_plaster"]');
+      if (defRadio) defRadio.checked = true;
+    }
+    syncCustomZoneUi();
+    paint();
+  });
+
+  for (const [el, key] of [[czX, 'x'], [czY, 'y'], [czW, 'w'], [czH, 'h']]) {
+    el?.addEventListener('input', () => {
+      customZone = clampCustomZone({ ...customZone, [key]: Number(el.value) / 100 });
+      paint();
+    });
+  }
+  czReset?.addEventListener('click', () => {
+    customZone = { ...DEFAULT_CUSTOM_ZONE };
+    syncCustomZoneUi();
+    paint();
+  });
+
+  // Render ANY vector poster DIRECTLY at exact target pixel dimensions (sharp at 4K UHD — zero upscaling!)
+  const renderVectorPosterInto = (ctx, x, y, w, h, pState, pData) => {
+    const srcL = layout(pState);
     const targetW = Math.max(1, Math.round(w));
     const targetH = Math.max(1, Math.round(h));
     const off = document.createElement('canvas');
     off.width = targetW;
     off.height = targetH;
     const scale = Math.min(targetW / srcL.w, targetH / srcL.h);
-    draw(canvasPen(off.getContext('2d', { alpha: false }), scale), snapState, snapData);
+    draw(canvasPen(off.getContext('2d', { alpha: false }), scale), pState, pData);
     ctx.drawImage(off, x, y, w, h);
   };
 
@@ -1538,21 +1766,27 @@ function setupPrintStudio() {
       if (slot.kind === 'current') {
         return {
           ratio: curRatio,
-          draw: (ctx, x, y, w, h) => renderCurrentPosterInto(ctx, x, y, w, h, snapState, snapData),
+          draw: (ctx, x, y, w, h) => renderVectorPosterInto(ctx, x, y, w, h, snapState, snapData),
+        };
+      }
+      if (slot.resolved?.state && slot.resolved?.map) {
+        const rs = slot.resolved.state, rm = slot.resolved.map;
+        return {
+          ratio: slot.resolved.ratio,
+          draw: (ctx, x, y, w, h) => renderVectorPosterInto(ctx, x, y, w, h, rs, rm),
         };
       }
       const img = slot.img;
       return {
-        ratio: img ? img.width / img.height : (slot.ratio || 297 / 420),
-        draw: (ctx, x, y, w, h) => {
-          if (img) ctx.drawImage(img, x, y, w, h);
-        },
+        ratio: img ? img.naturalWidth / img.naturalHeight : (slot.ratio || 297 / 420),
+        draw: (ctx, x, y, w, h) => { if (img) ctx.drawImage(img, x, y, w, h); },
       };
     });
   };
 
   let cachedPreview = null;
   const ensureRoomImage = async () => {
+    if (roomId === 'custom' && customRoom?.img) return customRoom.img;
     const r = ROOMS[roomId];
     if (!r?.isPhoto) return null;
     return loadImage(roomImages, roomId, new URL(r.photo, BASE).href);
@@ -1565,63 +1799,162 @@ function setupPrintStudio() {
     const curRatio = srcL.w / srcL.h;
     const arts = slots.map((slot) => {
       if (slot.kind === 'current') {
-        return {
-          ratio: curRatio,
-          draw: (ctx, x, y, w, h) => {
-            if (cachedPreview) ctx.drawImage(cachedPreview, x, y, w, h);
-          },
-        };
+        return { ratio: curRatio, draw: (ctx, x, y, w, h) => { if (cachedPreview) ctx.drawImage(cachedPreview, x, y, w, h); } };
+      }
+      if (slot.previewCanvas) {
+        return { ratio: slot.ratio, draw: (ctx, x, y, w, h) => { ctx.drawImage(slot.previewCanvas, x, y, w, h); } };
       }
       const img = slot.img;
-      return {
-        ratio: img ? img.width / img.height : (slot.ratio || 297 / 420),
-        draw: (ctx, x, y, w, h) => { if (img) ctx.drawImage(img, x, y, w, h); },
-      };
+      return { ratio: img ? img.width / img.height : (slot.ratio || 297 / 420), draw: (ctx, x, y, w, h) => { if (img) ctx.drawImage(img, x, y, w, h); } };
     });
     renderWallMockup(mc, arts, currentOpts(roomImage));
+    syncCustomZoneUi();
     refreshInfo();
+    refreshQualityNote();
   };
 
   const refreshPreviewCache = () => {
     if (!data) return;
-    const { w, h } = layout(state);
-    const maxPx = 900, scale = Math.min(maxPx / w, maxPx / h);
-    const off = document.createElement('canvas');
-    off.width = Math.max(1, Math.round(w * scale));
-    off.height = Math.max(1, Math.round(h * scale));
-    draw(canvasPen(off.getContext('2d', { alpha: false }), scale), state, data);
-    cachedPreview = off;
+    cachedPreview = makeSlotPreview(state, data, 900);
   };
+
+  const renderSavedCompositions = async () => {
+    if (!compListEl) return;
+    compListEl.replaceChildren();
+    let list = [];
+    try { list = await myStudio?.store.listCompositions() || []; } catch { list = []; }
+    if (!list.length) {
+      const em = document.createElement('p');
+      em.className = 'note'; em.textContent = 'No saved compositions yet.';
+      compListEl.append(em);
+      return;
+    }
+    for (const c of list) {
+      const row = document.createElement('div');
+      row.className = 'comp-row';
+      const title = document.createElement('strong');
+      title.textContent = `${c.name} (${c.slots.length}p)`;
+      const openB = Object.assign(document.createElement('button'), { type: 'button', textContent: 'Open' });
+      openB.addEventListener('click', async () => {
+        roomId = c.roomId || 'photo_plaster';
+        frameId = c.frameId || 'black';
+        sizeSel.value = c.sizeId || 'a3';
+        compareCb.checked = Boolean(c.compare);
+        customZone = c.customZone ? clampCustomZone(c.customZone) : { ...DEFAULT_CUSTOM_ZONE };
+        if (c.customRoom?.dataUrl) {
+          const img = await loadImage(null, 'custom', c.customRoom.dataUrl);
+          customRoom = img ? { ...c.customRoom, img } : null;
+        } else {
+          customRoom = null;
+        }
+        const rRadio = roomsEl.querySelector(`input[value="${roomId}"]`);
+        if (rRadio) rRadio.checked = true;
+        const fRadio = framesEl.querySelector(`input[value="${frameId}"]`);
+        if (fRadio) fRadio.checked = true;
+
+        slots = [];
+        for (const s of c.slots) {
+          const ns = {
+            kind: s.kind === 'current' && s.snapshotJson ? 'studio' : s.kind,
+            value: s.value,
+            refId: s.refId,
+            label: s.label,
+            ratio: s.ratio,
+            snapshotJson: s.snapshotJson || null,
+            localDataUrl: s.localDataUrl || null,
+          };
+          if (ns.kind === 'local' && ns.localDataUrl) {
+            ns.img = await loadImage(null, 'local', ns.localDataUrl);
+          } else {
+            await resolveSlotSource(ns);
+          }
+          slots.push(ns);
+        }
+        await refreshStudioProjects();
+        renderSlotControls();
+        syncCustomZoneUi();
+        paint();
+        if (qualityEl) qualityEl.textContent = `Opened composition “${c.name}” from embedded snapshots.`;
+      });
+      const delB = Object.assign(document.createElement('button'), { type: 'button', textContent: 'Delete', className: 'quiet' });
+      delB.addEventListener('click', async () => {
+        await myStudio?.store.deleteComposition(c.id);
+        renderSavedCompositions();
+      });
+      row.append(title, openB, delB);
+      compListEl.append(row);
+    }
+  };
+
+  compSaveBtn?.addEventListener('click', async () => {
+    if (!data || !myStudio) return;
+    const name = (compNameIn?.value || '').trim() || `Wall ${slots.length}p (${ROOMS[roomId]?.name || 'Custom'})`;
+    const snapCurrentJson = projectText(state, ...centre(), place);
+    const serializedSlots = slots.map((s) => ({
+      kind: s.kind,
+      value: s.value,
+      refId: s.refId || null,
+      label: s.label || 'Poster',
+      ratio: s.ratio || (297 / 420),
+      snapshotJson: s.kind === 'current' ? snapCurrentJson : (s.snapshotJson || null),
+      localDataUrl: s.kind === 'local' ? (s.localDataUrl || null) : null,
+      localWidth: s.localWidth || 0,
+      localHeight: s.localHeight || 0,
+    }));
+    try {
+      const thumb = mc.toDataURL('image/webp', 0.72);
+      await myStudio.store.saveComposition({
+        name,
+        roomId,
+        frameId,
+        sizeId: sizeSel.value || 'a3',
+        landscape: Boolean(state.landscape && state.size !== 'square'),
+        compare: compareCb.checked,
+        customZone: roomId === 'custom' ? clampCustomZone(customZone) : null,
+        customRoom: customRoom ? { dataUrl: customRoom.dataUrl, name: customRoom.name, width: customRoom.width, height: customRoom.height } : null,
+        thumbnail: thumb,
+        slots: serializedSlots,
+      });
+      if (compNameIn) compNameIn.value = '';
+      if (qualityEl) qualityEl.textContent = `Saved composition “${name}” to My Studio.`;
+      await renderSavedCompositions();
+    } catch (err) {
+      if (qualityEl) { qualityEl.textContent = err?.message || 'Could not save composition.'; qualityEl.classList.add('warn'); }
+    }
+  });
 
   countEl.addEventListener('change', async (e) => {
     if (e.target.name !== 'mockup-count') return;
     const n = Number(e.target.value);
     const defaults = [
-      ART_CHOICES.find((c) => c.value === 'transit:helsinki-trams'),
-      ART_CHOICES.find((c) => c.value === 'transit:berlin-ubahn'),
+      { kind: 'transit', value: 'transit:helsinki-trams', refId: 'helsinki-trams', label: 'Transit: Helsinki — Tram Network', ratio: 297 / 420 },
+      { kind: 'transit', value: 'transit:berlin-ubahn', refId: 'berlin-ubahn', label: 'Transit: Berlin — U-Bahn', ratio: 420 / 297 },
     ];
     while (slots.length < n) {
-      const pick = defaults[(slots.length - 1) % defaults.length];
-      const img = await loadImage(thumbImages, pick.value, pick.url);
-      slots.push({ kind: 'thumb', value: pick.value, url: pick.url, label: pick.label, img, ratio: img ? img.width / img.height : pick.ratio });
+      const pick = { ...defaults[(slots.length - 1) % defaults.length] };
+      await resolveSlotSource(pick);
+      slots.push(pick);
     }
     if (slots.length > n) slots = slots.slice(0, n);
     renderSlotControls();
     paint();
   });
 
-  opener.addEventListener('click', () => {
+  opener.addEventListener('click', async () => {
     if (notReady()) return say(notReady());
     sizeSel.value = Object.hasOwn(PRINT_SIZES, state.size) ? state.size : 'a3';
     refreshPreviewCache();
+    await refreshStudioProjects();
     renderSlotControls();
+    await renderSavedCompositions();
+    syncCustomZoneUi();
     paint();
     if (!modal.open) modal.showModal();
   });
   close.addEventListener('click', () => modal.close());
   modal.addEventListener('close', () => { cachedPreview = null; });
 
-  roomsEl.addEventListener('change', (e) => { if (e.target.name === 'mockup-room') { roomId = e.target.value; paint(); } });
+  roomsEl.addEventListener('change', (e) => { if (e.target.name === 'mockup-room') { roomId = e.target.value; syncCustomZoneUi(); paint(); } });
   framesEl.addEventListener('change', (e) => { if (e.target.name === 'mockup-frame') { frameId = e.target.value; paint(); } });
   sizeSel.addEventListener('change', paint);
   compareCb.addEventListener('change', paint);
@@ -1633,9 +1966,10 @@ function setupPrintStudio() {
     const roomImage = await ensureRoomImage();
     const opts = currentOpts(roomImage);
     const snapState = structuredClone(state), snapData = data;
-    infoEl.textContent = `Rendering ${width} × ${height} PNG…`;
+    infoEl.textContent = `Rendering ${width} × ${height} PNG from full source data…`;
     await new Promise((r) => setTimeout(r, 30));
     try {
+      for (const s of slots) if (s.kind !== 'current' && s.kind !== 'local' && !s.resolved) await resolveSlotSource(s);
       const arts = buildArtworks(snapState, snapData);
       const blob = await exportMockupPNG(arts, opts, { width, height });
       const name = `${slug()}-mockup-${opts.roomId}-${opts.frameId}-${slots.length}p-${suffix}.png`;

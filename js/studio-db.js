@@ -5,9 +5,9 @@
 import { archive, readZip } from './zip.js';
 
 export const STUDIO_DB_NAME = 'cartographication-studio-v1';
-export const STUDIO_DB_VERSION = 1;
+export const STUDIO_DB_VERSION = 2;
 export const LIBRARY_FORMAT = 'cartographication-library';
-export const LIBRARY_VERSION = 1;
+export const LIBRARY_VERSION = 2;
 export const MAX_HISTORY_PER_PROJECT = 25;
 export const MAX_LIBRARY_ZIP_BYTES = 40 * 1024 * 1024;
 
@@ -59,6 +59,9 @@ function openIdbBackend() {
       if (!db.objectStoreNames.contains('tab_snapshots')) {
         db.createObjectStore('tab_snapshots', { keyPath: 'tabId' });
       }
+      if (!db.objectStoreNames.contains('compositions')) {
+        db.createObjectStore('compositions', { keyPath: 'id' });
+      }
     };
     req.onerror = () => reject(mapStorageError(req.error));
     req.onblocked = () => reject(new StudioUnavailableError('Local database is busy in another tab.'));
@@ -92,7 +95,7 @@ function openIdbBackend() {
 
 /** In-memory backend (used by deterministic Node unit tests and testing quota errors). */
 export function createMemoryBackend({ quotaBytes = Infinity, failWrite = false } = {}) {
-  const stores = { projects: new Map(), history: new Map(), meta: new Map(), tab_snapshots: new Map() };
+  const stores = { projects: new Map(), history: new Map(), meta: new Map(), tab_snapshots: new Map(), compositions: new Map() };
   const keyOf = (s) => (s === 'meta' ? 'key' : s === 'tab_snapshots' ? 'tabId' : 'id');
   const approxSize = () => {
     let n = 0;
@@ -278,12 +281,96 @@ export function createStudioStore({ backend = null } = {}) {
     await db.put('tab_snapshots', { tabId, projectJson, meta, updatedAt: Date.now() });
   };
 
+  /* ---------- P11.2 Saved Mockup Compositions ---------- */
+  const listCompositions = async () => {
+    const db = await getDb();
+    return (await db.getAll('compositions')).sort((a, b) => (b.updatedAt || 0) - (a.updatedAt || 0));
+  };
+
+  const getComposition = async (id) => {
+    const db = await getDb();
+    return (await db.get('compositions', id)) || null;
+  };
+
+  const saveComposition = async (comp) => {
+    if (!comp || !Array.isArray(comp.slots) || comp.slots.length < 1 || comp.slots.length > 3) {
+      throw new StudioError('Composition must contain 1 to 3 poster slots.');
+    }
+    const db = await getDb();
+    const now = Date.now();
+    const cleanName = String(comp.name || 'Wall composition').trim().slice(0, 80) || 'Wall composition';
+    const existing = comp.id ? await db.get('compositions', comp.id) : null;
+    const saved = {
+      id: existing ? existing.id : (comp.id || genId('c')),
+      name: cleanName,
+      roomId: String(comp.roomId || 'photo_plaster'),
+      frameId: String(comp.frameId || 'black'),
+      sizeId: String(comp.sizeId || 'a3'),
+      landscape: Boolean(comp.landscape),
+      compare: Boolean(comp.compare),
+      customZone: comp.customZone && typeof comp.customZone === 'object' ? {
+        x: Number(comp.customZone.x) || 0.14,
+        y: Number(comp.customZone.y) || 0.10,
+        w: Number(comp.customZone.w) || 0.72,
+        h: Number(comp.customZone.h) || 0.72,
+      } : null,
+      customRoom: comp.customRoom?.dataUrl ? {
+        dataUrl: String(comp.customRoom.dataUrl),
+        name: String(comp.customRoom.name || 'Custom photo').slice(0, 80),
+        width: Number(comp.customRoom.width) || 0,
+        height: Number(comp.customRoom.height) || 0,
+      } : null,
+      thumbnail: comp.thumbnail || existing?.thumbnail || null,
+      slots: comp.slots.slice(0, 3).map((s) => ({
+        kind: String(s.kind || 'current'),
+        value: String(s.value || 'current'),
+        refId: s.refId ? String(s.refId) : null,
+        label: String(s.label || 'Poster').slice(0, 120),
+        ratio: Number.isFinite(s.ratio) && s.ratio > 0 ? s.ratio : (297 / 420),
+        snapshotJson: typeof s.snapshotJson === 'string' ? s.snapshotJson : null,
+        localDataUrl: typeof s.localDataUrl === 'string' ? s.localDataUrl : null,
+        localWidth: Number(s.localWidth) || 0,
+        localHeight: Number(s.localHeight) || 0,
+      })),
+      createdAt: existing?.createdAt || now,
+      updatedAt: now,
+    };
+    try {
+      await db.put('compositions', saved);
+    } catch (err) {
+      throw mapStorageError(err);
+    }
+    return saved;
+  };
+
+  const deleteComposition = async (id) => {
+    const db = await getDb();
+    await db.del('compositions', id);
+  };
+
+  const dataUrlToBlob = (url) => {
+    const m = /^data:(image\/(png|jpeg|webp));base64,(.+)$/.exec(url || '');
+    if (!m) return null;
+    const ext = m[2] === 'jpeg' ? 'jpg' : m[2];
+    const bin = Uint8Array.from(atob(m[3]), (c) => c.charCodeAt(0));
+    return { blob: new Blob([bin], { type: m[1] }), ext };
+  };
+
+  const bytesToDataUrl = (bytes, path) => {
+    const ext = path.endsWith('.jpg') ? 'jpeg' : path.endsWith('.webp') ? 'webp' : 'png';
+    let b64 = '';
+    for (let i = 0; i < bytes.length; i++) b64 += String.fromCharCode(bytes[i]);
+    return `data:image/${ext};base64,${btoa(b64)}`;
+  };
+
   const exportLibraryZip = async () => {
     const db = await getDb();
     const projects = await db.getAll('projects');
     const history = await db.getAll('history');
+    const compositions = await db.getAll('compositions');
     const files = [];
     const manifestProjects = [];
+    const manifestComps = [];
     const enc = (s) => new Blob([s], { type: 'application/json' });
 
     for (const p of projects) {
@@ -296,14 +383,10 @@ export function createStudioStore({ backend = null } = {}) {
       if (histPath) files.push([histPath, enc(JSON.stringify(pHist))]);
 
       let thumbPath = null;
-      if (typeof p.thumbnail === 'string' && p.thumbnail.startsWith('data:image/')) {
-        const m = /^data:(image\/(png|jpeg|webp));base64,(.+)$/.exec(p.thumbnail);
-        if (m) {
-          const ext = m[2] === 'jpeg' ? 'jpg' : m[2];
-          thumbPath = `thumbs/${safeId}.${ext}`;
-          const bin = Uint8Array.from(atob(m[3]), (c) => c.charCodeAt(0));
-          files.push([thumbPath, new Blob([bin], { type: m[1] })]);
-        }
+      const tb = dataUrlToBlob(p.thumbnail);
+      if (tb) {
+        thumbPath = `thumbs/${safeId}.${tb.ext}`;
+        files.push([thumbPath, tb.blob]);
       }
       manifestProjects.push({
         id: p.id, name: p.name, place: p.place || '', favorite: Boolean(p.favorite),
@@ -312,20 +395,62 @@ export function createStudioStore({ backend = null } = {}) {
       });
     }
 
-    const manifest = { format: LIBRARY_FORMAT, version: LIBRARY_VERSION, exportedAt: new Date().toISOString(), projects: manifestProjects };
+    for (const c of compositions) {
+      const safeId = String(c.id).replace(/[^a-zA-Z0-9_-]/g, '_');
+      const compPath = `compositions/${safeId}.json`;
+      let roomPath = null;
+      const rb = dataUrlToBlob(c.customRoom?.dataUrl);
+      if (rb) {
+        roomPath = `composition-rooms/${safeId}.${rb.ext}`;
+        files.push([roomPath, rb.blob]);
+      }
+      let compThumbPath = null;
+      const ctb = dataUrlToBlob(c.thumbnail);
+      if (ctb) {
+        compThumbPath = `composition-thumbs/${safeId}.${ctb.ext}`;
+        files.push([compThumbPath, ctb.blob]);
+      }
+      const slotsOut = [];
+      for (let i = 0; i < (c.slots || []).length; i++) {
+        const s = c.slots[i];
+        let artPath = null;
+        const ab = dataUrlToBlob(s.localDataUrl);
+        if (ab) {
+          artPath = `composition-art/${safeId}-${i}.${ab.ext}`;
+          files.push([artPath, ab.blob]);
+        }
+        slotsOut.push({ ...s, localDataUrl: null, artPath });
+      }
+      const payload = {
+        ...c,
+        thumbnail: null,
+        customRoom: c.customRoom ? { name: c.customRoom.name, width: c.customRoom.width, height: c.customRoom.height, roomPath } : null,
+        slots: slotsOut,
+      };
+      files.push([compPath, enc(JSON.stringify(payload, null, 2))]);
+      manifestComps.push({ id: c.id, name: c.name, compPath, roomPath, compThumbPath });
+    }
+
+    const manifest = {
+      format: LIBRARY_FORMAT,
+      version: LIBRARY_VERSION,
+      exportedAt: new Date().toISOString(),
+      projects: manifestProjects,
+      compositions: manifestComps,
+    };
     files.unshift(['manifest.json', enc(JSON.stringify(manifest, null, 2))]);
-    return { blob: await archive(files), count: projects.length, historyCount: history.length };
+    return { blob: await archive(files), count: projects.length, historyCount: history.length, compositionCount: compositions.length };
   };
 
   /**
    * Validate and import a library ZIP safely without overwriting existing user data.
-   * validateProject: (text) => object (throws on invalid project JSON).
+   * Compatible with both v1 (projects only) and v2 (projects + compositions) backups.
    */
   const importLibraryZip = async (arrayBuffer, { validateProject = (t) => JSON.parse(t) } = {}) => {
     if (!arrayBuffer || arrayBuffer.byteLength > MAX_LIBRARY_ZIP_BYTES) {
       throw new StudioError('Library ZIP exceeds the 40 MB safety limit.');
     }
-    const entries = await readZip(arrayBuffer, { maxEntries: 1200, maxEntryBytes: 5 * 1024 * 1024, maxTotalBytes: 60 * 1024 * 1024 });
+    const entries = await readZip(arrayBuffer, { maxEntries: 1500, maxEntryBytes: 10 * 1024 * 1024, maxTotalBytes: 60 * 1024 * 1024 });
     const manifestBytes = entries.get('manifest.json');
     if (!manifestBytes) throw new StudioError('Backup ZIP is missing manifest.json.');
 
@@ -339,6 +464,7 @@ export function createStudioStore({ backend = null } = {}) {
 
     // Validate ALL entries BEFORE mutating IndexedDB (atomic safety against partial bad imports)
     const staged = [];
+    const stagedComps = [];
     const warnings = [];
     for (const meta of manifest.projects) {
       if (!meta || typeof meta.projectPath !== 'string') { warnings.push('Skipped malformed manifest entry.'); continue; }
@@ -348,14 +474,7 @@ export function createStudioStore({ backend = null } = {}) {
       try { validateProject(projectJson); }
       catch (err) { warnings.push(`Skipped invalid project “${meta.name || meta.id}”: ${err.message}`); continue; }
 
-      let thumbnail = null;
-      if (meta.thumbPath && entries.has(meta.thumbPath)) {
-        const tBytes = entries.get(meta.thumbPath);
-        const ext = meta.thumbPath.endsWith('.jpg') ? 'jpeg' : meta.thumbPath.endsWith('.webp') ? 'webp' : 'png';
-        let b64 = '';
-        for (let i = 0; i < tBytes.length; i++) b64 += String.fromCharCode(tBytes[i]);
-        thumbnail = `data:image/${ext};base64,${btoa(b64)}`;
-      }
+      const thumbnail = meta.thumbPath && entries.has(meta.thumbPath) ? bytesToDataUrl(entries.get(meta.thumbPath), meta.thumbPath) : null;
       let hist = [];
       if (meta.historyPath && entries.has(meta.historyPath)) {
         try {
@@ -366,14 +485,36 @@ export function createStudioStore({ backend = null } = {}) {
       staged.push({ meta, projectJson, thumbnail, hist });
     }
 
-    if (!staged.length && manifest.projects.length > 0) {
-      throw new StudioError('No valid projects found in backup ZIP. Your library was not changed.');
+    for (const cm of (Array.isArray(manifest.compositions) ? manifest.compositions : [])) {
+      if (!cm || typeof cm.compPath !== 'string' || !entries.has(cm.compPath)) {
+        warnings.push('Skipped missing composition entry.');
+        continue;
+      }
+      try {
+        const parsed = JSON.parse(td.decode(entries.get(cm.compPath)));
+        if (!parsed || !Array.isArray(parsed.slots) || !parsed.slots.length) continue;
+        const customRoom = parsed.customRoom && cm.roomPath && entries.has(cm.roomPath)
+          ? { name: parsed.customRoom.name, width: parsed.customRoom.width, height: parsed.customRoom.height, dataUrl: bytesToDataUrl(entries.get(cm.roomPath), cm.roomPath) }
+          : null;
+        const thumbnail = cm.compThumbPath && entries.has(cm.compThumbPath) ? bytesToDataUrl(entries.get(cm.compThumbPath), cm.compThumbPath) : null;
+        const slots = parsed.slots.map((s) => ({
+          ...s,
+          localDataUrl: s.artPath && entries.has(s.artPath) ? bytesToDataUrl(entries.get(s.artPath), s.artPath) : null,
+        }));
+        stagedComps.push({ ...parsed, customRoom, thumbnail, slots });
+      } catch {
+        warnings.push(`Skipped damaged composition “${cm.name || cm.id}”.`);
+      }
+    }
+
+    if (!staged.length && !stagedComps.length && (manifest.projects.length > 0 || (manifest.compositions || []).length > 0)) {
+      throw new StudioError('No valid projects or compositions found in backup ZIP. Your library was not changed.');
     }
 
     const db = await getDb();
     const existingAll = await db.getAll('projects');
     const existingById = new Map(existingAll.map((p) => [p.id, p]));
-    let added = 0, skipped = 0;
+    let added = 0, skipped = 0, compositionsAdded = 0;
 
     for (const item of staged) {
       const { meta, projectJson, thumbnail, hist } = item;
@@ -408,13 +549,27 @@ export function createStudioStore({ backend = null } = {}) {
       }
       added++;
     }
-    return { added, skipped, failed: warnings.length, warnings };
+
+    const existingComps = new Map((await db.getAll('compositions')).map((c) => [c.id, c]));
+    for (const c of stagedComps) {
+      const prev = existingComps.get(c.id);
+      if (prev && prev.name === c.name && JSON.stringify(prev.slots) === JSON.stringify(c.slots)) {
+        skipped++;
+        continue;
+      }
+      const newId = prev ? genId('c') : (c.id || genId('c'));
+      const newName = prev ? `${String(c.name || 'Composition').slice(0, 68)} (imported)` : String(c.name || 'Composition').slice(0, 80);
+      await db.put('compositions', { ...c, id: newId, name: newName, updatedAt: Date.now() });
+      compositionsAdded++;
+    }
+    return { added, compositionsAdded, skipped, failed: warnings.length, warnings };
   };
 
   return {
     listProjects, getProject, saveProject, renameProject, duplicateProject,
     toggleFavorite, deleteProject, listHistory, restoreHistoryVersion,
     setLastSession, getLastSession, saveTabSnapshotIdb,
+    listCompositions, getComposition, saveComposition, deleteComposition,
     exportLibraryZip, importLibraryZip,
   };
 }

@@ -278,3 +278,13 @@ dialog [aria-disabled=true] { opacity: .55; cursor: progress; }
   .studio-lib-grid { grid-template-columns: 1fr; }
   .update-banner { bottom: 8px; padding: 10px 12px; }
 }
+
+/* P11.2 Premium Mockups 2.0 */
+.mockup-custom-room-btns { margin-top: 8px; }
+.custom-zone-controls { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 12px; margin-top: 8px; padding: 10px; border: 1px solid var(--line, #D7CFC2); background: rgba(255,255,255,0.6); }
+.custom-zone-controls .field { margin: 0; font-size: 12px; }
+.custom-zone-controls #cz-reset { grid-column: 1 / -1; justify-self: start; }
+.comp-list { display: flex; flex-direction: column; gap: 6px; margin-top: 8px; }
+.comp-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px; padding: 6px 8px; border: 1px solid var(--line, #D7CFC2); background: #fff; font-size: 12px; }
+.comp-row strong { overflow-wrap: anywhere; flex: 1 1 120px; }
+.comp-row button { padding: 4px 8px; font-size: 12px; }
