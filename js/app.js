@@ -1,5 +1,7 @@
 // SPDX-License-Identifier: MIT
 import { collections } from './collections.js';
+import { initSmartUpdates, getTabId, readTabSnapshot, clearTabSnapshot } from './updates.js';
+import { mountMyStudio } from './studio-ui.js';
 import { TRANSIT_PRESETS } from '../gallery/transit-presets.js';
 import {
   SIZES, THEMES, LETTERING, LAYOUTS, LAYERS, MIN_HALF, REGIONAL_MAX_HALF, loadData, layout, clampView, draw, canvasPen,
@@ -39,7 +41,7 @@ const ROUTE_NAME = 'My route'; // title and place name when a route leads somewh
 
 // home: the packaged Warsaw map, always there. data: the map on screen, null while there is none.
 // place: the live place being shown or fetched, null for Warsaw. Only one of the two maps is ever drawn.
-let home, data = null, place = null, state, picker, exporting = false;
+let home, data = null, place = null, state, picker, exporting = false, myStudio = null, updater = null;
 
 /* ---------- state ---------- */
 
@@ -78,6 +80,7 @@ function save() {
   const { cx, cy, story, route, transit, palette, hidden, ...rest } = state, [lat, lon] = centre();
   const cleanStory = serializeStory(story), style = serializeStyle(state);
   try { localStorage.setItem(STORE, JSON.stringify({ ...rest, lat, lon, place, ...(cleanStory && { story: cleanStory }), ...(route && { route }), ...(transit && { transit }), ...(style && { style }) })); } catch { /* still usable unsaved */ }
+  myStudio?.scheduleAutosave();
 }
 
 /** Apply a change, keep the framing inside the data, refresh what depends on it. */
@@ -1660,12 +1663,32 @@ function setupPrintStudio() {
 }
 
 async function setupOffline() {
-  if (!('serviceWorker' in navigator)) return;
-  try {
-    await navigator.serviceWorker.register(new URL('sw.js', BASE), { scope: BASE });
-    await navigator.serviceWorker.ready;
-    $('offline').textContent = 'Saved on this device. Warsaw now works without a connection; other places need one.';
-  } catch (err) { console.warn('Offline copy not available:', err); }
+  const banner = $('update-banner'), bannerText = $('update-banner-text');
+  const updateBtn = $('update-now'), laterBtn = $('update-later');
+  const versionEl = $('app-version'), checkBtn = $('check-updates');
+
+  updater = initSmartUpdates({
+    base: BASE,
+    getSnapshot: () => ({
+      projectJson: projectText(state, ...centre(), place),
+      meta: myStudio?.getActiveMeta() || {},
+    }),
+    saveSnapshotIdb: (tId, json, meta) => myStudio?.saveTabSnapshotIdb(tId, json, meta),
+    onVersion: (v) => { if (versionEl) versionEl.textContent = `Version: ${v}`; },
+    onStatus: (msg) => { if ($('offline')) $('offline').textContent = msg; },
+    onBanner: ({ show, version, busy, message }) => {
+      if (!banner) return;
+      banner.hidden = !show;
+      if (bannerText) bannerText.textContent = message || `New version available${version ? ` (${version})` : ''}. Save your tabs & update safely.`;
+      if (updateBtn) updateBtn.disabled = Boolean(busy);
+      if (laterBtn) laterBtn.disabled = Boolean(busy);
+    },
+  });
+
+  updateBtn?.addEventListener('click', () => updater.updateNow());
+  laterBtn?.addEventListener('click', () => updater.dismiss());
+  checkBtn?.addEventListener('click', () => updater.checkForUpdates({ manual: true }));
+  await updater.register();
 }
 
 /* ---------- start ---------- */
@@ -1794,15 +1817,53 @@ async function start() {
     clearTimeout(slow);
   }
   buildControls(); setupStyle();
+  const tabId = getTabId();
+  const pendingTabSnap = readTabSnapshot(tabId);
+  let restoredTabProject = null;
+  if (pendingTabSnap) {
+    try { restoredTabProject = readProject(pendingTabSnap.projectJson, home.meta); } catch { restoredTabProject = null; }
+  }
   const saved = restore();
-  state = withXY(saved);
+  state = restoredTabProject
+    ? withXY({ ...DEFAULTS, ...restoredTabProject.poster, lat: restoredTabProject.view.lat, lon: restoredTabProject.view.lon, half: restoredTabProject.view.half })
+    : withXY(saved);
+  if (restoredTabProject) place = restoredTabProject.place;
   const transitId = new URLSearchParams(location.search).get('transit');
-  const transitEntry = transitId && TRANSIT_PRESETS.find((p) => p.id === transitId);
-  const preset = !transitEntry && readPreset();
+  const transitEntry = !restoredTabProject && transitId && TRANSIT_PRESETS.find((p) => p.id === transitId);
+  const preset = !restoredTabProject && !transitEntry && readPreset();
   if (preset) showPresetBanner(preset);
   syncInputs();
   markDistrict();
   setupControls(); setupStories(); setupRoute(); setupTransit(); setupFraming(); setupStreets(); setupProjects(); setupExport(); setupPrintStudio();
+  myStudio = mountMyStudio({
+    getCurrentProject: () => ({
+      projectJson: projectText(state, ...centre(), place),
+      name: `${state.title || 'Poster'}${state.subtitle ? ` — ${state.subtitle}` : ''}`,
+      place: place?.label || 'Warsaw',
+    }),
+    getThumbnail: () => {
+      if (!data) return null;
+      const { w, h } = layout(state);
+      const maxPx = 320, sc = Math.min(maxPx / w, maxPx / h);
+      const c = document.createElement('canvas');
+      c.width = Math.max(1, Math.round(w * sc));
+      c.height = Math.max(1, Math.round(h * sc));
+      draw(canvasPen(c.getContext('2d', { alpha: false }), sc), state, data);
+      return c.toDataURL('image/webp', 0.78);
+    },
+    applyProject: (json) => {
+      const loaded = readProject(json, home.meta);
+      applyPreset(loaded);
+    },
+    validateProject: (text) => readProject(text, home.meta),
+    download,
+    onStatus: (msg) => say(msg),
+  });
+  if (pendingTabSnap && restoredTabProject) {
+    myStudio.setActiveMeta(pendingTabSnap.meta);
+    clearTabSnapshot(tabId);
+    say(`Updated smoothly. Restored “${state.title}”.`);
+  }
   collections(home, download, () => ({ text: projectText(state, ...centre(), place), map: data }));
   picker = mountWorldPicker($('picker'), choosePlace);
   $('panel').inert = false;
@@ -1820,8 +1881,23 @@ async function start() {
       if (place) { picker.show(place); goLive(place, saved.lat, saved.lon); } else { showMap(home); set({}); }
       say('That transit poster could not be loaded. Your poster is unchanged.');
     }
-  } else if (place?.regional) { showMap(makeRegionalMap({ lat: saved.lat, lon: saved.lon, half: saved.half })); set({}); describe(); }
-  else if (place) { picker.show(place); goLive(place, saved.lat, saved.lon); } else { showMap(home); set({}); }
+  } else if (place?.regional) { showMap(makeRegionalMap({ lat: restoredTabProject ? restoredTabProject.view.lat : saved.lat, lon: restoredTabProject ? restoredTabProject.view.lon : saved.lon, half: restoredTabProject ? restoredTabProject.view.half : saved.half })); set({}); describe(); }
+  else if (place) { picker.show(place); goLive(place, restoredTabProject ? restoredTabProject.view.lat : saved.lat, restoredTabProject ? restoredTabProject.view.lon : saved.lon); } else { showMap(home); set({}); }
+  if (!restoredTabProject && !transitEntry && !preset) {
+    let hasLocal = false;
+    try { hasLocal = Boolean(localStorage.getItem(STORE)); } catch { hasLocal = false; }
+    if (!hasLocal) {
+      const last = await myStudio.restoreLastSession();
+      if (last?.projectJson) {
+        try {
+          const loaded = readProject(last.projectJson, home.meta);
+          applyPreset(loaded);
+          myStudio.setActiveMeta({ id: last.projectId, name: last.name, rev: last.rev });
+          say(`Restored last session: “${last.name || state.title}”.`);
+        } catch { /* ignore damaged session */ }
+      }
+    }
+  }
   new ResizeObserver(() => { if (data) schedule(false); }).observe($('wall'));
   setupOffline();
 }

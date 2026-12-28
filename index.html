@@ -19,6 +19,13 @@
 <body>
 <main class="studio" id="studio" aria-busy="true">
   <div class="preset-banner" id="preset-banner" role="alert" hidden></div>
+  <div class="update-banner" id="update-banner" role="status" aria-live="polite" hidden>
+    <span id="update-banner-text">New version available.</span>
+    <div class="update-actions">
+      <button type="button" class="primary" id="update-now">Update now</button>
+      <button type="button" class="quiet" id="update-later">Later</button>
+    </div>
+  </div>
   <section class="stage" id="stage" aria-label="Poster preview">
     <div class="wall" id="wall">
       <div class="frame" id="frame" tabindex="0" role="group" aria-label="Map framing" aria-describedby="frame-help">
@@ -192,6 +199,7 @@
         <h2 id="h-project">Project</h2>
         <p class="note" id="project-about">Keep this poster as a small file, to change it later or on another device. The file is made here and sent nowhere.</p>
         <div class="pair">
+          <button type="button" class="primary" id="my-studio-open">My Studio</button>
           <button type="button" id="collections">Collections</button>
           <button type="button" id="project-save" aria-describedby="project-about">Save project</button>
           <button type="button" id="project-open">Open project…</button>
@@ -204,6 +212,7 @@
       <p>Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>, available under the <a href="https://opendatacommons.org/licenses/odbl/1-0/">Open Database License</a>. Warsaw is packaged, as of 17 October 2026. Every other place is loaded live: <a href="https://openfreemap.org">OpenFreeMap</a> <a href="https://www.openmaptiles.org/">© OpenMapTiles</a> Data from <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>.</p>
       <p><a href="about.html">About, printing tips and licences</a></p>
       <p id="offline"></p>
+      <p class="update-meta"><span id="app-version">Version: loading…</span> · <button type="button" class="link-btn" id="check-updates">Check for updates</button></p>
     </footer>
 
     <div class="export" role="group" aria-label="Export">
@@ -307,6 +316,38 @@
       <p class="note">Limits: RGB vector PDF (not CMYK or ICC-profiled). Check your print shop’s bleed, trim and paper profile requirements before ordering.</p>
     </div>
   </div>
+</dialog>
+<dialog id="my-studio-modal" aria-labelledby="my-studio-title">
+  <div class="studio-modal-head">
+    <h2 id="my-studio-title">My Studio</h2>
+    <button type="button" class="quiet" id="my-studio-close" aria-label="Close My Studio">Close</button>
+  </div>
+  <p class="note">All projects, thumbnails and version history are stored locally in this browser (IndexedDB). No accounts, no uploads. Export a ZIP backup regularly so clearing browser data never loses your work.</p>
+  <div class="studio-lib-toolbar">
+    <div class="pair">
+      <button type="button" class="primary" id="my-studio-save">Save current</button>
+      <button type="button" id="my-studio-save-new">Save as new</button>
+    </div>
+    <div class="pair">
+      <button type="button" id="my-studio-export-zip">Export backup ZIP</button>
+      <button type="button" id="my-studio-import-zip">Import ZIP…</button>
+      <input id="my-studio-zip-file" type="file" accept=".zip,application/zip" aria-label="Library backup ZIP" hidden>
+    </div>
+  </div>
+  <div class="studio-lib-filters">
+    <input id="my-studio-search" type="search" placeholder="Search saved projects…">
+    <label class="check"><input id="my-studio-fav-only" type="checkbox"><span>Favorites only</span></label>
+  </div>
+  <div class="studio-conflict" id="my-studio-conflict" role="alert" hidden></div>
+  <p class="note" id="my-studio-status" role="status"></p>
+  <div class="studio-lib-grid" id="my-studio-list"></div>
+  <section class="studio-hist-wrap" id="my-studio-history" hidden>
+    <div class="studio-modal-head">
+      <h3 id="my-studio-history-title">History</h3>
+      <button type="button" class="quiet" id="my-studio-history-close">Hide history</button>
+    </div>
+    <div id="my-studio-history-list"></div>
+  </section>
 </dialog>
 <div id="sheet"></div>
 </body>

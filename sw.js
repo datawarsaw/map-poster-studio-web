@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 // VERSION and FILES are written by tools/stamp.py. Each release is cached whole and
 // replaced whole, so an open page never mixes files from two versions.
-const VERSION = 'af253eec8382';
+const VERSION = 'cd930e9b50be';
 const FILES = [
   './',
   'about.html',
@@ -63,8 +63,11 @@ const FILES = [
   'js/route.js',
   'js/scene.js',
   'js/story.js',
+  'js/studio-db.js',
+  'js/studio-ui.js',
   'js/style.js',
   'js/transit.js',
+  'js/updates.js',
   'js/world.js',
   'js/zip.js',
   'LICENSE',
@@ -94,12 +97,36 @@ const FILES = [
 ];
 const PREFIX = 'map-poster-studio-world-'; // github.io project sites share one origin
 
+function isOwnObsoleteCache(key, prefix = PREFIX, version = VERSION) {
+  return typeof key === 'string' && key.startsWith(prefix) && key !== prefix + version;
+}
+
 self.addEventListener('install', (e) => e.waitUntil(
   caches.open(PREFIX + VERSION).then((c) => c.addAll(FILES.map((f) => new Request(f, { cache: 'reload' })))),
 ));
+
 self.addEventListener('activate', (e) => e.waitUntil(
-  caches.keys().then((keys) => Promise.all(keys.filter((k) => k.startsWith(PREFIX) && k !== PREFIX + VERSION).map((k) => caches.delete(k)))),
+  caches.keys()
+    .then((keys) => Promise.all(keys.filter((k) => isOwnObsoleteCache(k)).map((k) => caches.delete(k))))
+    .then(() => self.clients.claim())
+    .then(() => self.clients.matchAll({ type: 'window', includeUncontrolled: false }))
+    .then((clients) => {
+      for (const client of clients) client.postMessage({ type: 'ACTIVATED', version: VERSION });
+    }),
 ));
+
+self.addEventListener('message', (e) => {
+  const data = e.data;
+  if (!data || typeof data !== 'object') return;
+  if (data.type === 'GET_VERSION') {
+    const reply = { type: 'VERSION', version: VERSION };
+    if (e.ports && e.ports[0]) e.ports[0].postMessage(reply);
+    else if (e.source && e.source.postMessage) e.source.postMessage(reply);
+  } else if (data.type === 'SKIP_WAITING') {
+    self.skipWaiting();
+  }
+});
+
 self.addEventListener('fetch', (e) => {
   if (e.request.method !== 'GET' || !e.request.url.startsWith(self.registration.scope)) return;
   e.respondWith(caches.open(PREFIX + VERSION)
