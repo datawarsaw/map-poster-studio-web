@@ -2,6 +2,7 @@
 // Everything that decides what a poster looks like. Units are millimetres on paper.
 // The same draw() feeds the screen, the PNG, the PDF and the print sheet through a "pen".
 import { drawStory } from './story.js';
+import { drawPlaces } from './places.js';
 import { drawRoute } from './route.js';
 import { drawTransit } from './transit.js';
 import { recolour, GROUPS } from './style.js';
@@ -269,6 +270,7 @@ export function draw(pen, state, data, view, { skipMap = false } = {}) {
     if (T.land) { rect(pen, map.x - 1, map.y - 1, map.w + 2, map.h + 2); pen.fill(T.land); } // the clip gives it its edge
     drawMap(pen, state, data, map, view, T, L.w);
     if (state.story) drawStory(pen, state, data, L, T, storyHelpers);
+    if (state.places?.length) drawPlaces(pen, state, data, L, T, storyHelpers);
     pen.unclip();
     // A map that runs off the right edge fills the cut column too. (None runs off the bottom.)
     const cut = px && Math.floor(L.w / px + 1e-6) * px;
@@ -281,9 +283,10 @@ export function draw(pen, state, data, view, { skipMap = false } = {}) {
       if (state.story) drawStory(pen, state, data, L, T, storyHelpers);
       pen.unclip();
     }
-  } else if (state.story) {
+  } else if (state.story || state.places?.length) {
     pen.clip(map);
-    drawStory(pen, state, data, L, T, storyHelpers);
+    if (state.story) drawStory(pen, state, data, L, T, storyHelpers);
+    if (state.places?.length) drawPlaces(pen, state, data, L, T, storyHelpers);
     pen.unclip();
   }
   if (state.marker) {

@@ -13,6 +13,11 @@ import { PRINT_SIZES, ROOMS, FRAMES, DEFAULT_CUSTOM_ZONE, clampCustomZone, check
 import { projectText, readProject, ProjectError, MAX_BYTES, FORMAT, VERSION } from './project.js';
 import { loadWorld, covers, atHome, carry, explain, mountWorldPicker } from './world.js';
 import { STORY_SHAPES, STORY_ICON_PATHS, validateStory, serializeStory, parseCoordinate } from './story.js';
+import {
+  PLACE_ICONS, PLACE_SIZES, PLACE_STYLES, PLACE_SWATCHES, MAX_PLACES, PLACE_LABEL_MAX, PLACE_DATE_MAX,
+  validatePlaces, serializePlaces,
+} from './places.js';
+import { MEMORY_TEMPLATES } from './memory-templates.js';
 import { readGPX, makeRoute, validateRoute, routeBox, routeLength, RouteError, MAX_GPX_BYTES } from './route.js';
 import {
   loadGtfsZip, buildTransit, validateTransit, transitBox, transitSummary,
@@ -35,9 +40,9 @@ const PLACES = [ // name, lat, lon, half width in metres
 const DEFAULTS = {
   title: 'Warszawa', subtitle: 'Śródmieście', autoSubtitle: true, layout: 'gallery', lettering: 'didone', theme: 'ivory',
   size: 'a3', landscape: false, border: true, marker: false, dpi: 300, lat: 52.2330, lon: 21.0160, half: 3000,
-  story: null, route: null, transit: null, palette: null, hidden: [],
+  story: null, places: [], route: null, transit: null, palette: null, hidden: [],
 };
-const PLAIN = { route: null, transit: null, palette: null, hidden: [] }; // what a project without them means
+const PLAIN = { places: [], route: null, transit: null, palette: null, hidden: [] }; // what a project without them means
 const ROUTE_NAME = 'My route'; // title and place name when a route leads somewhere new
 
 // home: the packaged Warsaw map, always there. data: the map on screen, null while there is none.
@@ -50,8 +55,9 @@ function restore() {
   let saved = {};
   try { saved = JSON.parse(localStorage.getItem(STORE)) || {}; } catch { /* private mode or damaged entry */ }
   const s = { ...DEFAULTS };
-  for (const k in s) if (!['story', 'route', 'transit', 'palette', 'hidden'].includes(k) && typeof saved[k] === typeof s[k]) s[k] = saved[k];
+  for (const k in s) if (!['story', 'places', 'route', 'transit', 'palette', 'hidden'].includes(k) && typeof saved[k] === typeof s[k]) s[k] = saved[k];
   s.story = validateStory(saved.story, { strict: false });
+  s.places = validatePlaces(saved.places, { strict: false });
   s.route = validateRoute(saved.route);
   s.transit = validateTransit(saved.transit);
   Object.assign(s, validateStyle(saved.style));
@@ -78,9 +84,9 @@ const withXY = ({ lat, lon, ...s }) => {
 const centre = () => (data ? toLatLon(data.meta.origin, state.cx, state.cy) : [aim.lat, aim.lon]);
 
 function save() {
-  const { cx, cy, story, route, transit, palette, hidden, ...rest } = state, [lat, lon] = centre();
-  const cleanStory = serializeStory(story), style = serializeStyle(state);
-  try { localStorage.setItem(STORE, JSON.stringify({ ...rest, lat, lon, place, ...(cleanStory && { story: cleanStory }), ...(route && { route }), ...(transit && { transit }), ...(style && { style }) })); } catch { /* still usable unsaved */ }
+  const { cx, cy, story, places, route, transit, palette, hidden, ...rest } = state, [lat, lon] = centre();
+  const cleanStory = serializeStory(story), cleanPlaces = serializePlaces(places), style = serializeStyle(state);
+  try { localStorage.setItem(STORE, JSON.stringify({ ...rest, lat, lon, place, ...(cleanStory && { story: cleanStory }), ...(cleanPlaces && { places: cleanPlaces }), ...(route && { route }), ...(transit && { transit }), ...(style && { style }) })); } catch { /* still usable unsaved */ }
   myStudio?.scheduleAutosave();
 }
 
@@ -1785,6 +1791,7 @@ function setupPrintStudio() {
   };
 
   let cachedPreview = null;
+  let paintToken = 0;
   const ensureRoomImage = async () => {
     if (roomId === 'custom' && customRoom?.img) return customRoom.img;
     const r = ROOMS[roomId];
@@ -1794,7 +1801,9 @@ function setupPrintStudio() {
 
   const paint = async () => {
     if (!data) return;
+    const myToken = ++paintToken;
     const roomImage = await ensureRoomImage();
+    if (myToken !== paintToken) return; // discard stale async paint so custom wall never flickers back
     const srcL = layout(state);
     const curRatio = srcL.w / srcL.h;
     const arts = slots.map((slot) => {
@@ -2136,6 +2145,259 @@ function undoPreset() {
   markDistrict();
 }
 
+function setupPlaces() {
+  const listEl = $('places-list'), noteEl = $('places-note');
+  const inputEl = $('place-add-input'), searchBtn = $('place-add-search');
+  const clickBtn = $('place-add-click'), centreBtn = $('place-add-centre');
+  const frameEl = $('frame');
+  if (!listEl || !clickBtn) return;
+
+  let pickMode = false;
+  let draggingId = null;
+
+  const setNote = (msg) => { if (noteEl) noteEl.textContent = msg || ''; };
+
+  const clientToLatLon = (clientX, clientY) => {
+    if (!data) return null;
+    const rect = frameEl.getBoundingClientRect();
+    if (!rect.width || !rect.height) return null;
+    const L = layout(state);
+    const px = ((clientX - rect.left) / rect.width) * L.w;
+    const py = ((clientY - rect.top) / rect.height) * L.h;
+    const { map } = L;
+    const k = map.w / 2 / state.half;
+    const wx = state.cx + (px - (map.x + map.w / 2)) / k;
+    const wy = state.cy - (py - (map.y + map.h / 2)) / k;
+    const [lat, lon] = toLatLon(data.meta.origin, wx, wy);
+    return { lat: Math.max(-85, Math.min(85, lat)), lon };
+  };
+
+  const addPlace = ({ lat, lon, label = 'My place', date = '', icon = 'pin', color = '' }) => {
+    const cur = validatePlaces(state.places, { strict: false });
+    if (cur.length >= MAX_PLACES) { setNote(`Limit reached (${MAX_PLACES} places per poster).`); return; }
+    const next = [...cur, {
+      id: `pl-${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 6)}`,
+      lat, lon, label: String(label).slice(0, PLACE_LABEL_MAX), date: String(date).slice(0, PLACE_DATE_MAX),
+      icon, size: 'm', style: 'badge', color,
+    }];
+    set({ places: next });
+    renderList();
+    setNote(`Added “${label}” (${next.length}/${MAX_PLACES}). Drag any marker on the map to adjust.`);
+  };
+
+  const renderList = () => {
+    listEl.replaceChildren();
+    const cur = validatePlaces(state.places, { strict: false });
+    cur.forEach((p, idx) => {
+      const card = document.createElement('div');
+      card.className = 'place-card';
+      const head = document.createElement('div');
+      head.className = 'place-card-head';
+      const title = document.createElement('strong');
+      title.textContent = `${idx + 1}. ${p.label || 'Untitled place'}`;
+      const del = Object.assign(document.createElement('button'), { type: 'button', textContent: 'Delete', className: 'quiet' });
+      del.addEventListener('click', () => {
+        const next = validatePlaces(state.places).filter((x) => x.id !== p.id);
+        set({ places: next });
+        renderList();
+      });
+      head.append(title, del);
+
+      const update = (patch) => {
+        const next = validatePlaces(state.places).map((x) => (x.id === p.id ? { ...x, ...patch } : x));
+        set({ places: next });
+        title.textContent = `${idx + 1}. ${(patch.label !== undefined ? patch.label : p.label) || 'Untitled place'}`;
+      };
+
+      const lblIn = Object.assign(document.createElement('input'), { type: 'text', value: p.label, maxLength: PLACE_LABEL_MAX, placeholder: 'Label (e.g. First Coffee)' });
+      lblIn.setAttribute('aria-label', `Place ${idx + 1} label`);
+      lblIn.addEventListener('input', () => update({ label: lblIn.value }));
+
+      const dateIn = Object.assign(document.createElement('input'), { type: 'text', value: p.date, maxLength: PLACE_DATE_MAX, placeholder: 'Optional date' });
+      dateIn.setAttribute('aria-label', `Place ${idx + 1} date`);
+      dateIn.addEventListener('input', () => update({ date: dateIn.value }));
+
+      const r1 = document.createElement('div');
+      r1.className = 'place-card-row';
+      r1.append(lblIn, dateIn);
+
+      const iconSel = document.createElement('select');
+      iconSel.setAttribute('aria-label', `Place ${idx + 1} icon`);
+      for (const [k, v] of Object.entries(PLACE_ICONS)) iconSel.add(new Option(v.name, k, false, k === p.icon));
+      iconSel.addEventListener('change', () => update({ icon: iconSel.value }));
+
+      const sizeSel = document.createElement('select');
+      sizeSel.setAttribute('aria-label', `Place ${idx + 1} size`);
+      for (const [k, v] of Object.entries(PLACE_SIZES)) sizeSel.add(new Option(v.name, k, false, k === p.size));
+      sizeSel.addEventListener('change', () => update({ size: sizeSel.value }));
+
+      const r2 = document.createElement('div');
+      r2.className = 'place-card-row';
+      r2.append(iconSel, sizeSel);
+
+      const styleSel = document.createElement('select');
+      styleSel.setAttribute('aria-label', `Place ${idx + 1} style`);
+      for (const [k, v] of Object.entries(PLACE_STYLES)) styleSel.add(new Option(v.name, k, false, k === p.style));
+      styleSel.addEventListener('change', () => update({ style: styleSel.value }));
+
+      const swWrap = document.createElement('div');
+      swWrap.className = 'place-swatches';
+      for (const hex of PLACE_SWATCHES) {
+        const b = document.createElement('button');
+        b.type = 'button'; b.className = 'place-swatch';
+        b.style.background = hex;
+        b.setAttribute('aria-label', `Colour ${hex}`);
+        b.setAttribute('aria-pressed', (p.color || '').toUpperCase() === hex ? 'true' : 'false');
+        b.addEventListener('click', () => {
+          update({ color: hex });
+          swWrap.querySelectorAll('.place-swatch').forEach((el) => el.setAttribute('aria-pressed', el === b ? 'true' : 'false'));
+        });
+        swWrap.append(b);
+      }
+
+      const r3 = document.createElement('div');
+      r3.className = 'place-card-row';
+      r3.append(styleSel, swWrap);
+
+      card.append(head, r1, r2, r3);
+      listEl.append(card);
+    });
+  };
+
+  clickBtn.addEventListener('click', () => {
+    pickMode = !pickMode;
+    clickBtn.setAttribute('aria-pressed', pickMode ? 'true' : 'false');
+    setNote(pickMode ? 'Click anywhere on the map to place a marker.' : '');
+  });
+
+  centreBtn?.addEventListener('click', () => {
+    const [lat, lon] = centre();
+    addPlace({ lat: Math.max(-85, Math.min(85, lat)), lon, label: `Spot ${validatePlaces(state.places).length + 1}` });
+  });
+
+  searchBtn?.addEventListener('click', () => {
+    const q = (inputEl?.value || '').trim();
+    if (!q) return setNote('Type a Warsaw street name or coordinates like 52.2330, 21.0160.');
+    const m = /^(-?\d+[.,]?\d*)\s*[,;\s]\s*(-?\d+[.,]?\d*)$/.exec(q);
+    if (m) {
+      const lat = parseCoordinate(m[1], 85), lon = parseCoordinate(m[2], 180);
+      if (Number.isFinite(lat) && Number.isFinite(lon)) {
+        inputEl.value = '';
+        return addPlace({ lat, lon, label: `${lat.toFixed(4)}, ${lon.toFixed(4)}` });
+      }
+    }
+    const low = q.toLowerCase();
+    const streets = (home?.meta?.streets || []).map(([name, x, y]) => ({ name: String(name || ''), x, y }));
+    const hit = streets.find((s) => s.name.toLowerCase() === low) || streets.find((s) => s.name.toLowerCase().includes(low));
+    if (hit) {
+      const [lat, lon] = toLatLon(home.meta.origin, hit.x, hit.y);
+      inputEl.value = '';
+      return addPlace({ lat, lon, label: hit.name.slice(0, PLACE_LABEL_MAX) });
+    }
+    setNote('No local match found. Enter coordinates (lat, lon) or choose a Warsaw street.');
+  });
+
+  // Map click-to-add & pointer drag for existing markers (mouse + touch)
+  frameEl.addEventListener('pointerdown', (e) => {
+    if (!data) return;
+    if (pickMode) {
+      const pos = clientToLatLon(e.clientX, e.clientY);
+      if (pos) {
+        pickMode = false;
+        clickBtn.setAttribute('aria-pressed', 'false');
+        addPlace({ ...pos, label: `Spot ${validatePlaces(state.places).length + 1}` });
+        e.stopPropagation();
+        e.preventDefault();
+      }
+      return;
+    }
+    const cur = validatePlaces(state.places, { strict: false });
+    if (!cur.length) return;
+    const rect = frameEl.getBoundingClientRect();
+    const L = layout(state), { map, u } = L, k = map.w / 2 / state.half;
+    const px = ((e.clientX - rect.left) / rect.width) * L.w;
+    const py = ((e.clientY - rect.top) / rect.height) * L.h;
+    const hit = cur.find((p) => {
+      const [wx, wy] = fromLatLon(data.meta.origin, p.lat, p.lon);
+      const mx = map.x + map.w / 2 + (wx - state.cx) * k;
+      const my = map.y + map.h / 2 - (wy - state.cy) * k;
+      return Math.hypot(px - mx, py - my) <= 5.5 * u;
+    });
+    if (hit) {
+      draggingId = hit.id;
+      try { frameEl.setPointerCapture(e.pointerId); } catch { /* ignore */ }
+      e.stopPropagation();
+      e.preventDefault();
+    }
+  }, true);
+
+  frameEl.addEventListener('pointermove', (e) => {
+    if (!draggingId) return;
+    const pos = clientToLatLon(e.clientX, e.clientY);
+    if (!pos) return;
+    const next = validatePlaces(state.places).map((x) => (x.id === draggingId ? { ...x, lat: pos.lat, lon: pos.lon } : x));
+    set({ places: next });
+    e.stopPropagation();
+  }, true);
+
+  const stopDrag = () => { draggingId = null; };
+  frameEl.addEventListener('pointerup', stopDrag, true);
+  frameEl.addEventListener('pointercancel', stopDrag, true);
+
+  renderList();
+  return { refresh: renderList };
+}
+
+function setupMemoryTemplates(placesUi) {
+  const modal = $('memory-modal'), opener = $('memory-templates-open'), close = $('memory-modal-close'), grid = $('memory-grid');
+  if (!modal || !opener || !grid) return;
+
+  for (const tpl of MEMORY_TEMPLATES) {
+    const card = document.createElement('article');
+    card.className = 'memory-card';
+    const sw = document.createElement('div');
+    sw.className = 'memory-swatch';
+    sw.style.background = tpl.accent;
+    const h = document.createElement('h3');
+    h.textContent = tpl.name;
+    const p = document.createElement('p');
+    p.textContent = tpl.tagline;
+    const m = document.createElement('div');
+    m.className = 'memory-meta';
+    m.textContent = `${tpl.theme} · ${tpl.layout}${tpl.landscape ? ' · landscape' : ''} · ${tpl.places.length} places`;
+    const btn = Object.assign(document.createElement('button'), { type: 'button', className: 'primary', textContent: 'Use template' });
+    btn.addEventListener('click', () => {
+      if (!confirm(`Open template “${tpl.name}”? This replaces the current poster on screen.`)) return;
+      place = null;
+      showMap(home);
+      const [cx, cy] = fromLatLon(home.meta.origin, tpl.lat, tpl.lon);
+      Object.assign(state, {
+        ...DEFAULTS,
+        title: tpl.title,
+        subtitle: tpl.subtitle,
+        layout: tpl.layout,
+        theme: tpl.theme,
+        lettering: tpl.lettering,
+        size: tpl.size,
+        landscape: tpl.landscape,
+        border: tpl.border,
+        cx, cy, half: tpl.half,
+        places: tpl.places.map((x) => ({ ...x })),
+      });
+      syncInputs();
+      placesUi?.refresh();
+      set({});
+      modal.close();
+      say(`Opened Memory Map template: ${tpl.name}.`);
+    });
+    card.append(sw, h, p, m, btn);
+    grid.append(card);
+  }
+
+  opener.addEventListener('click', () => { if (!modal.open) modal.showModal(); });
+  close?.addEventListener('click', () => modal.close());
+}
+
 async function start() {
   const offerRetry = (text) => {
     $('loading').replaceChildren(`${text} `, button('Try again', () => location.reload()));
@@ -2168,7 +2430,7 @@ async function start() {
   if (preset) showPresetBanner(preset);
   syncInputs();
   markDistrict();
-  setupControls(); setupStories(); setupRoute(); setupTransit(); setupFraming(); setupStreets(); setupProjects(); setupExport(); setupPrintStudio();
+  setupControls(); setupStories(); const placesUi = setupPlaces(); setupMemoryTemplates(placesUi); setupRoute(); setupTransit(); setupFraming(); setupStreets(); setupProjects(); setupExport(); setupPrintStudio();
   myStudio = mountMyStudio({
     getCurrentProject: () => ({
       projectJson: projectText(state, ...centre(), place),

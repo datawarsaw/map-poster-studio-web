@@ -343,7 +343,8 @@ export function mountMyStudio({
       try {
         const buf = await file.arrayBuffer();
         const res = await store.importLibraryZip(buf, { validateProject });
-        const msg = `Imported ${res.added} project(s), skipped ${res.skipped} duplicate(s)${res.failed ? `, ${res.failed} warning(s)` : ''}. Existing projects were protected.`;
+        const compPart = res.compositionsAdded ? `, ${res.compositionsAdded} composition(s)` : '';
+        const msg = `Imported ${res.added} project(s)${compPart}, skipped ${res.skipped} duplicate(s)${res.failed ? `, ${res.failed} warning(s)` : ''}. Existing projects were protected.`;
         setMsg(msg, res.failed > 0);
         await renderList();
       } catch (e) { handleErr(e); }

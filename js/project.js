@@ -5,6 +5,7 @@
 // and so are its own colours and hidden map layers (style).
 import { SIZES, THEMES, LETTERING, LAYOUTS, MIN_HALF, LIVE_MAX_HALF, REGIONAL_MAX_HALF, clampView, fromLatLon } from './scene.js';
 import { validateStory, serializeStory } from './story.js';
+import { validatePlaces, serializePlaces } from './places.js';
 import { validateRoute } from './route.js';
 import { validateTransit } from './transit.js';
 import { validateStyle, serializeStyle } from './style.js';
@@ -25,7 +26,7 @@ const tidy = (s) => s.replace(/\p{Cc}+/gu, ' ');
  *  Where the place itself was found is left out on purpose: the frame may have been moved away from a home address. */
 export function projectText(state, lat, lon, place) {
   const pick = (keys) => Object.fromEntries(keys.map((k) => [k, state[k]]));
-  const story = serializeStory(state.story), route = validateRoute(state.route), transit = validateTransit(state.transit), style = serializeStyle(state);
+  const story = serializeStory(state.story), places = serializePlaces(state.places), route = validateRoute(state.route), transit = validateTransit(state.transit), style = serializeStyle(state);
   return `${JSON.stringify({
     format: FORMAT,
     version: VERSION,
@@ -37,6 +38,7 @@ export function projectText(state, lat, lon, place) {
       ...(place.regional && { regional: true }),
     },
     ...(story && { story }),
+    ...(places && { places }),
     ...(route && { route }),
     ...(transit && { transit }),
     ...(style && { style }),
@@ -79,6 +81,9 @@ export function readProject(text, home) {
     try { story = validateStory(file.story, { strict: true }); } catch (err) { bad(err.message); }
   }
   poster.story = story;
+  if (Object.hasOwn(file, 'places') && file.places !== null) {
+    try { poster.places = validatePlaces(file.places, { strict: true }); } catch (err) { bad(err.message); }
+  }
   if (Object.hasOwn(file, 'route') && file.route !== null) {
     try { poster.route = validateRoute(file.route, { strict: true }); } catch (err) { bad(err.message); }
   }

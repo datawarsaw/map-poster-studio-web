@@ -48,7 +48,7 @@
   <div class="panel" id="panel" inert>
     <header>
       <h1>Cartographication</h1>
-      <p><a href="gallery.html" class="gallery-link">Inspiration Gallery</a></p>
+      <p><a href="gallery.html" class="gallery-link">Inspiration Gallery</a> · <button type="button" class="link-btn" id="memory-templates-open">Memory Maps</button></p>
       <p>Turn places into art.</p>
       <p class="byline">by Warsaw Digital Studio</p>
     </header>
@@ -76,6 +76,21 @@
           <input id="span" type="range" min="0" max="100" step="0.5">
         </div>
         <label class="check"><input id="marker" type="checkbox"><span>Mark the centre with a dot</span></label>
+      </section>
+
+      <section aria-labelledby="h-places" id="places-section">
+        <h2 id="h-places">My Places</h2>
+        <p class="note" id="places-about">Pin multiple meaningful spots anchored to the map, with custom icons, labels, dates, colours and automatic collision-free placement. Search uses local Warsaw streets or coordinates only — your projects and private labels are never uploaded.</p>
+        <div class="join">
+          <input id="place-add-input" type="search" list="street-list" placeholder="Warsaw street or lat, lon" aria-label="Search Warsaw street or coordinates">
+          <button type="button" id="place-add-search">Add</button>
+        </div>
+        <div class="pair place-actions-top">
+          <button type="button" id="place-add-click" aria-pressed="false">Add by clicking map</button>
+          <button type="button" id="place-add-centre">Add at centre</button>
+        </div>
+        <p class="note" id="places-note" role="status"></p>
+        <div class="places-list" id="places-list"></div>
       </section>
 
       <section aria-labelledby="h-story" id="story-section">
@@ -369,6 +384,14 @@
     </div>
     <div id="my-studio-history-list"></div>
   </section>
+</dialog>
+<dialog id="memory-modal" aria-labelledby="memory-modal-title">
+  <div class="studio-modal-head">
+    <h2 id="memory-modal-title">Memory Maps — 7 Templates</h2>
+    <button type="button" class="quiet" id="memory-modal-close" aria-label="Close Memory Maps">Close</button>
+  </div>
+  <p class="note">Editable starter posters built on public Warsaw landmarks (instant offline load). Choosing a template asks before replacing your current poster.</p>
+  <div class="memory-grid" id="memory-grid"></div>
 </dialog>
 <div id="sheet"></div>
 </body>
