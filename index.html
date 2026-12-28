@@ -210,6 +210,7 @@
       <button type="button" class="primary" id="png">Save PNG</button>
       <button type="button" class="primary" id="pdf">Save PDF</button>
       <button type="button" id="svg">Save SVG</button>
+      <button type="button" id="print-studio">Mockup &amp; Print…</button>
       <button type="button" id="print">Print…</button>
       <p id="status" role="status"></p>
     </div>
@@ -254,6 +255,44 @@
   <div class="pair">
     <button type="button" id="transiter-no" autofocus>Cancel</button>
     <button type="button" class="primary" id="transiter-yes">Apply to poster</button>
+  </div>
+</dialog>
+<dialog id="studio-modal" aria-labelledby="studio-modal-title">
+  <div class="studio-modal-head">
+    <h2 id="studio-modal-title">Mockup &amp; Print Studio</h2>
+    <button type="button" class="quiet" id="studio-modal-close" aria-label="Close Mockup and Print Studio">Close</button>
+  </div>
+  <div class="studio-modal-body">
+    <div class="studio-mockup-wrap">
+      <canvas id="mockup-canvas" width="960" height="720" aria-label="Framed poster room mockup preview"></canvas>
+      <p class="note" id="mockup-caption">Preview updates live from your current poster. Everything stays on this device.</p>
+    </div>
+    <div class="studio-modal-controls">
+      <fieldset>
+        <legend>Interior</legend>
+        <div class="segments" id="mockup-rooms"></div>
+      </fieldset>
+      <fieldset>
+        <legend>Frame</legend>
+        <div class="segments mockup-frames" id="mockup-frames"></div>
+      </fieldset>
+      <label class="field"><span>Format (true-to-scale on 2.1 m wall)</span>
+        <select id="mockup-size"></select>
+      </label>
+      <label class="check"><input id="mockup-compare" type="checkbox"><span>Compare A4 / A3 / A2 / A1 outlines</span></label>
+      <button type="button" class="primary" id="mockup-png">Save Mockup PNG (1600 × 1200)</button>
+
+      <hr class="studio-sep">
+      <h3>Print PDF (poster only — no frame or room)</h3>
+      <div class="pair">
+        <label class="field"><span>Bleed (mm)</span><input id="print-bleed" type="number" min="0" max="15" step="0.5" value="3"></label>
+        <label class="field"><span>Safe margin (mm)</span><input id="print-margin" type="number" min="0" max="30" step="1" value="0"></label>
+      </div>
+      <label class="check"><input id="print-crops" type="checkbox" checked><span>Corner crop marks (outside trim box)</span></label>
+      <button type="button" class="primary" id="print-pdf-export">Save Print PDF</button>
+      <p class="note" id="print-pdf-info" role="status"></p>
+      <p class="note">Limits: RGB vector PDF (not CMYK or ICC-profiled). Check your print shop’s bleed, trim and paper profile requirements before ordering.</p>
+    </div>
   </div>
 </dialog>
 <div id="sheet"></div>

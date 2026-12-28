@@ -5,7 +5,8 @@ import {
   SIZES, THEMES, LETTERING, LAYOUTS, LAYERS, MIN_HALF, REGIONAL_MAX_HALF, loadData, layout, clampView, draw, canvasPen,
   toLatLon, fromLatLon, missingGlyphs, scaleOf, coordinates, simplify, frameFor, WIDEST_BOX, themeOf,
 } from './scene.js';
-import { makePNG, makePDF, makeSVG, makeSVGFile, pixelSize } from './export.js';
+import { makePNG, makePDF, makePrintPDF, makeSVG, makeSVGFile, pixelSize } from './export.js';
+import { PRINT_SIZES, ROOMS, FRAMES, renderMockup, exportMockupPNG } from './mockup.js';
 import { projectText, readProject, ProjectError, MAX_BYTES, FORMAT, VERSION } from './project.js';
 import { loadWorld, covers, atHome, carry, explain, mountWorldPicker } from './world.js';
 import { STORY_SHAPES, STORY_ICON_PATHS, validateStory, serializeStory, parseCoordinate } from './story.js';
@@ -1321,7 +1322,10 @@ function notReady() {
 
 function syncExport() {
   const busy = exporting || !!notReady();
-  for (const id of ['png', 'pdf', 'svg', 'print']) $(id).setAttribute('aria-disabled', busy);
+  for (const id of ['png', 'pdf', 'svg', 'print', 'print-studio']) {
+    const el = $(id);
+    if (el) el.setAttribute('aria-disabled', busy);
+  }
 }
 
 async function exportFile(kind, name, make) {
@@ -1368,6 +1372,108 @@ function setupExport() {
   $('print').addEventListener('click', () => { if (notReady()) say(notReady()); else if (!exporting) window.print(); });
   window.addEventListener('beforeprint', fillSheet); // also covers Ctrl+P
   window.addEventListener('afterprint', () => { $('sheet').replaceChildren(); document.body.classList.remove('has-sheet'); });
+}
+
+function setupPrintStudio() {
+  const modal = $('studio-modal'), opener = $('print-studio'), close = $('studio-modal-close');
+  const mc = $('mockup-canvas'), roomsEl = $('mockup-rooms'), framesEl = $('mockup-frames');
+  const sizeSel = $('mockup-size'), compareCb = $('mockup-compare');
+  const bleedIn = $('print-bleed'), marginIn = $('print-margin'), cropsCb = $('print-crops');
+  const infoEl = $('print-pdf-info');
+  if (!modal || !opener) return;
+
+  let roomId = 'gallery', frameId = 'black';
+
+  for (const [id, r] of Object.entries(ROOMS)) {
+    const label = document.createElement('label');
+    const inp = Object.assign(document.createElement('input'), { type: 'radio', name: 'mockup-room', value: id, checked: id === roomId });
+    label.append(inp, Object.assign(document.createElement('span'), { textContent: r.name }));
+    roomsEl.append(label);
+  }
+  for (const [id, f] of Object.entries(FRAMES)) {
+    const label = document.createElement('label');
+    const inp = Object.assign(document.createElement('input'), { type: 'radio', name: 'mockup-frame', value: id, checked: id === frameId });
+    label.append(inp, Object.assign(document.createElement('span'), { textContent: f.name }));
+    framesEl.append(label);
+  }
+  for (const [id, sz] of Object.entries(PRINT_SIZES)) sizeSel.add(new Option(sz.label, id));
+
+  const currentOpts = () => ({
+    roomId,
+    frameId,
+    sizeId: sizeSel.value || 'a3',
+    landscape: Boolean(state.landscape && state.size !== 'square'),
+    compare: compareCb.checked,
+  });
+
+  const refreshInfo = () => {
+    const opts = currentOpts(), dim = PRINT_SIZES[opts.sizeId];
+    const w = opts.landscape ? dim.h : dim.w, h = opts.landscape ? dim.w : dim.h;
+    const b = Math.max(0, Math.min(15, Number(bleedIn.value) || 0));
+    const m = Math.max(0, Math.min(30, Number(marginIn.value) || 0));
+    infoEl.textContent = `Trim ${w} × ${h} mm · Media/Bleed ${(w + 2 * b).toFixed(1)} × ${(h + 2 * b).toFixed(1)} mm · Margin ${m} mm.`;
+  };
+
+  // Render an up-to-date clean poster canvas (unclipped, high-res) for the mockup preview & PNG export
+  const buildPosterSource = () => {
+    const { w, h } = layout(state);
+    const maxPx = 1200, scale = Math.min(maxPx / w, maxPx / h);
+    const src = document.createElement('canvas');
+    src.width = Math.max(1, Math.round(w * scale));
+    src.height = Math.max(1, Math.round(h * scale));
+    draw(canvasPen(src.getContext('2d', { alpha: false }), scale), state, data);
+    return src;
+  };
+
+  let cachedPoster = null;
+  const paint = () => {
+    if (!data || !cachedPoster) return;
+    renderMockup(mc, cachedPoster, currentOpts());
+    refreshInfo();
+  };
+
+  opener.addEventListener('click', () => {
+    if (notReady()) return say(notReady());
+    sizeSel.value = Object.hasOwn(PRINT_SIZES, state.size) ? state.size : 'a3';
+    cachedPoster = buildPosterSource();
+    paint();
+    if (!modal.open) modal.showModal();
+  });
+  close.addEventListener('click', () => modal.close());
+  modal.addEventListener('close', () => { cachedPoster = null; });
+
+  roomsEl.addEventListener('change', (e) => { if (e.target.name === 'mockup-room') { roomId = e.target.value; paint(); } });
+  framesEl.addEventListener('change', (e) => { if (e.target.name === 'mockup-frame') { frameId = e.target.value; paint(); } });
+  sizeSel.addEventListener('change', paint);
+  compareCb.addEventListener('change', paint);
+  bleedIn.addEventListener('input', refreshInfo);
+  marginIn.addEventListener('input', refreshInfo);
+
+  $('mockup-png').addEventListener('click', async () => {
+    if (!data) return;
+    const opts = currentOpts(), src = cachedPoster || buildPosterSource();
+    infoEl.textContent = 'Rendering Mockup PNG…';
+    try {
+      const blob = await exportMockupPNG(src, opts);
+      const name = `${slug()}-mockup-${opts.roomId}-${opts.frameId}-${opts.sizeId}.png`;
+      download(blob, name);
+      infoEl.textContent = `${name} ready (${(blob.size / 1e6).toFixed(2)} MB).`;
+    } catch (err) {
+      console.error(err);
+      infoEl.textContent = 'Could not export the mockup PNG.';
+    }
+  });
+
+  $('print-pdf-export').addEventListener('click', async () => {
+    if (!data || exporting) return;
+    const opts = currentOpts();
+    const bleedMm = Math.max(0, Math.min(15, Number(bleedIn.value) || 0));
+    const marginMm = Math.max(0, Math.min(30, Number(marginIn.value) || 0));
+    const cropMarks = cropsCb.checked;
+    const name = `${slug()}-print-${opts.sizeId}${opts.landscape ? '-landscape' : ''}-b${bleedMm}-m${marginMm}.pdf`;
+    await exportFile('Print PDF', name, (s, map) => makePrintPDF(s, map, { size: opts.sizeId, bleedMm, marginMm, cropMarks }));
+    infoEl.textContent = `${name} ready.`;
+  });
 }
 
 async function setupOffline() {
@@ -1513,7 +1619,7 @@ async function start() {
   if (preset) showPresetBanner(preset);
   syncInputs();
   markDistrict();
-  setupControls(); setupStories(); setupRoute(); setupTransit(); setupFraming(); setupStreets(); setupProjects(); setupExport();
+  setupControls(); setupStories(); setupRoute(); setupTransit(); setupFraming(); setupStreets(); setupProjects(); setupExport(); setupPrintStudio();
   collections(home, download, () => ({ text: projectText(state, ...centre(), place), map: data }));
   picker = mountWorldPicker($('picker'), choosePlace);
   $('panel').inert = false;
