@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 // VERSION and FILES are written by tools/stamp.py. Each release is cached whole and
 // replaced whole, so an open page never mixes files from two versions.
-const VERSION = 'f1d34fefca79';
+const VERSION = 'af253eec8382';
 const FILES = [
   './',
   'about.html',
@@ -80,6 +80,10 @@ const FILES = [
   'maps/mvt.js',
   'maps/vendor/clipper2-LICENSE.txt',
   'maps/vendor/clipper2.js',
+  'mockups/room-clay.webp',
+  'mockups/room-museum.webp',
+  'mockups/room-plaster.webp',
+  'mockups/SOURCES.md',
   'NOTICE.md',
   'search/NOTICE.md',
   'search/search.js',

@@ -6,7 +6,7 @@ import {
   toLatLon, fromLatLon, missingGlyphs, scaleOf, coordinates, simplify, frameFor, WIDEST_BOX, themeOf,
 } from './scene.js';
 import { makePNG, makePDF, makePrintPDF, makeSVG, makeSVGFile, pixelSize } from './export.js';
-import { PRINT_SIZES, ROOMS, FRAMES, renderMockup, exportMockupPNG } from './mockup.js';
+import { PRINT_SIZES, ROOMS, FRAMES, renderWallMockup, exportMockupPNG } from './mockup.js';
 import { projectText, readProject, ProjectError, MAX_BYTES, FORMAT, VERSION } from './project.js';
 import { loadWorld, covers, atHome, carry, explain, mountWorldPicker } from './world.js';
 import { STORY_SHAPES, STORY_ICON_PATHS, validateStory, serializeStory, parseCoordinate } from './story.js';
@@ -1377,17 +1377,50 @@ function setupExport() {
 function setupPrintStudio() {
   const modal = $('studio-modal'), opener = $('print-studio'), close = $('studio-modal-close');
   const mc = $('mockup-canvas'), roomsEl = $('mockup-rooms'), framesEl = $('mockup-frames');
+  const countEl = $('mockup-count'), slotsEl = $('mockup-slots'), localFileIn = $('mockup-local-file');
   const sizeSel = $('mockup-size'), compareCb = $('mockup-compare');
   const bleedIn = $('print-bleed'), marginIn = $('print-margin'), cropsCb = $('print-crops');
   const infoEl = $('print-pdf-info');
   if (!modal || !opener) return;
 
-  let roomId = 'gallery', frameId = 'black';
+  let roomId = 'photo_plaster', frameId = 'black';
+  // Slots: { kind: 'current' } | { kind: 'thumb', id, url, label, ratio } | { kind: 'local', img, label, ratio }
+  let slots = [{ kind: 'current' }];
+  let pendingLocalSlot = -1;
+  const roomImages = new Map();
+  const thumbImages = new Map();
+
+  const ART_CHOICES = [
+    { value: 'current', label: 'Current poster (live UHD)' },
+    ...TRANSIT_PRESETS.map((p) => ({
+      value: `transit:${p.id}`,
+      label: `Transit: ${p.city} — ${p.subtitle}`,
+      url: new URL(p.thumb, BASE).href,
+      ratio: p.landscape ? 420 / 297 : 297 / 420,
+    })),
+    ...['paris', 'london', 'newyork', 'tokyo', 'copenhagen', 'sydney'].map((id) => ({
+      value: `city:${id}`,
+      label: `City map: ${id.charAt(0).toUpperCase() + id.slice(1)}`,
+      url: new URL(`gallery/thumbs/${id}.webp`, BASE).href,
+      ratio: 297 / 420,
+    })),
+    { value: 'local', label: 'Local image file (PNG/JPG/WebP)…' },
+  ];
+
+  const loadImage = (cache, key, url) => {
+    if (cache.has(key)) return Promise.resolve(cache.get(key));
+    return new Promise((resolve) => {
+      const img = new Image();
+      img.onload = () => { cache.set(key, img); resolve(img); };
+      img.onerror = () => resolve(null);
+      img.src = url;
+    });
+  };
 
   for (const [id, r] of Object.entries(ROOMS)) {
     const label = document.createElement('label');
     const inp = Object.assign(document.createElement('input'), { type: 'radio', name: 'mockup-room', value: id, checked: id === roomId });
-    label.append(inp, Object.assign(document.createElement('span'), { textContent: r.name }));
+    label.append(inp, Object.assign(document.createElement('span'), { textContent: r.isPhoto ? `${r.name} (Photo)` : r.name }));
     roomsEl.append(label);
   }
   for (const [id, f] of Object.entries(FRAMES)) {
@@ -1398,8 +1431,9 @@ function setupPrintStudio() {
   }
   for (const [id, sz] of Object.entries(PRINT_SIZES)) sizeSel.add(new Option(sz.label, id));
 
-  const currentOpts = () => ({
+  const currentOpts = (roomImage = null) => ({
     roomId,
+    roomImage,
     frameId,
     sizeId: sizeSel.value || 'a3',
     landscape: Boolean(state.landscape && state.size !== 'square'),
@@ -1414,33 +1448,175 @@ function setupPrintStudio() {
     infoEl.textContent = `Trim ${w} × ${h} mm · Media/Bleed ${(w + 2 * b).toFixed(1)} × ${(h + 2 * b).toFixed(1)} mm · Margin ${m} mm.`;
   };
 
-  // Render an up-to-date clean poster canvas (unclipped, high-res) for the mockup preview & PNG export
-  const buildPosterSource = () => {
-    const { w, h } = layout(state);
-    const maxPx = 1200, scale = Math.min(maxPx / w, maxPx / h);
-    const src = document.createElement('canvas');
-    src.width = Math.max(1, Math.round(w * scale));
-    src.height = Math.max(1, Math.round(h * scale));
-    draw(canvasPen(src.getContext('2d', { alpha: false }), scale), state, data);
-    return src;
+  const renderSlotControls = () => {
+    slotsEl.replaceChildren();
+    const radio = countEl.querySelector(`input[value="${slots.length}"]`);
+    if (radio) radio.checked = true;
+    slots.forEach((slot, idx) => {
+      const row = document.createElement('div');
+      row.className = 'mockup-slot-row';
+      const sel = document.createElement('select');
+      sel.setAttribute('aria-label', `Poster slot ${idx + 1}`);
+      for (const ch of ART_CHOICES) {
+        const opt = new Option(ch.label, ch.value);
+        if (slot.kind === 'current' && ch.value === 'current') opt.selected = true;
+        if (slot.kind === 'thumb' && ch.value === slot.value) opt.selected = true;
+        sel.add(opt);
+      }
+      if (slot.kind === 'local') {
+        const opt = new Option(`Local: ${slot.label}`, 'local_loaded', true, true);
+        sel.add(opt);
+      }
+      sel.addEventListener('change', async () => {
+        const val = sel.value;
+        if (val === 'current') slots[idx] = { kind: 'current' };
+        else if (val === 'local') { pendingLocalSlot = idx; localFileIn.click(); return; }
+        else {
+          const ch = ART_CHOICES.find((c) => c.value === val);
+          if (ch) {
+            const img = await loadImage(thumbImages, ch.value, ch.url);
+            slots[idx] = { kind: 'thumb', value: ch.value, url: ch.url, label: ch.label, img, ratio: img ? img.width / img.height : ch.ratio };
+          }
+        }
+        paint();
+      });
+      row.append(sel);
+      if (slots.length > 1) {
+        const rm = Object.assign(document.createElement('button'), { type: 'button', textContent: 'Remove', className: 'quiet' });
+        rm.setAttribute('aria-label', `Remove poster slot ${idx + 1}`);
+        rm.addEventListener('click', () => {
+          slots.splice(idx, 1);
+          renderSlotControls();
+          paint();
+        });
+        row.append(rm);
+      }
+      slotsEl.append(row);
+    });
   };
 
-  let cachedPoster = null;
-  const paint = () => {
-    if (!data || !cachedPoster) return;
-    renderMockup(mc, cachedPoster, currentOpts());
+  localFileIn.addEventListener('change', async () => {
+    const [file] = localFileIn.files;
+    localFileIn.value = '';
+    if (!file || pendingLocalSlot < 0) return;
+    if (!/^image\/(png|jpeg|webp)$/i.test(file.type)) {
+      infoEl.textContent = 'Choose a PNG, JPEG or WebP image file.';
+      return;
+    }
+    const url = URL.createObjectURL(file);
+    const img = new Image();
+    img.onload = () => {
+      slots[pendingLocalSlot] = { kind: 'local', img, label: file.name.slice(0, 32), ratio: img.width / img.height };
+      pendingLocalSlot = -1;
+      renderSlotControls();
+      paint();
+    };
+    img.onerror = () => { URL.revokeObjectURL(url); infoEl.textContent = 'Could not read that image.'; };
+    img.src = url;
+  });
+
+  // Render the current studio poster DIRECTLY at exact target pixel dimensions (sharp at 4K UHD — zero upscaling!)
+  const renderCurrentPosterInto = (ctx, x, y, w, h, snapState, snapData) => {
+    const srcL = layout(snapState);
+    const targetW = Math.max(1, Math.round(w));
+    const targetH = Math.max(1, Math.round(h));
+    const off = document.createElement('canvas');
+    off.width = targetW;
+    off.height = targetH;
+    const scale = Math.min(targetW / srcL.w, targetH / srcL.h);
+    draw(canvasPen(off.getContext('2d', { alpha: false }), scale), snapState, snapData);
+    ctx.drawImage(off, x, y, w, h);
+  };
+
+  const buildArtworks = (snapState, snapData) => {
+    const srcL = layout(snapState);
+    const curRatio = srcL.w / srcL.h;
+    return slots.map((slot) => {
+      if (slot.kind === 'current') {
+        return {
+          ratio: curRatio,
+          draw: (ctx, x, y, w, h) => renderCurrentPosterInto(ctx, x, y, w, h, snapState, snapData),
+        };
+      }
+      const img = slot.img;
+      return {
+        ratio: img ? img.width / img.height : (slot.ratio || 297 / 420),
+        draw: (ctx, x, y, w, h) => {
+          if (img) ctx.drawImage(img, x, y, w, h);
+        },
+      };
+    });
+  };
+
+  let cachedPreview = null;
+  const ensureRoomImage = async () => {
+    const r = ROOMS[roomId];
+    if (!r?.isPhoto) return null;
+    return loadImage(roomImages, roomId, new URL(r.photo, BASE).href);
+  };
+
+  const paint = async () => {
+    if (!data) return;
+    const roomImage = await ensureRoomImage();
+    const srcL = layout(state);
+    const curRatio = srcL.w / srcL.h;
+    const arts = slots.map((slot) => {
+      if (slot.kind === 'current') {
+        return {
+          ratio: curRatio,
+          draw: (ctx, x, y, w, h) => {
+            if (cachedPreview) ctx.drawImage(cachedPreview, x, y, w, h);
+          },
+        };
+      }
+      const img = slot.img;
+      return {
+        ratio: img ? img.width / img.height : (slot.ratio || 297 / 420),
+        draw: (ctx, x, y, w, h) => { if (img) ctx.drawImage(img, x, y, w, h); },
+      };
+    });
+    renderWallMockup(mc, arts, currentOpts(roomImage));
     refreshInfo();
   };
+
+  const refreshPreviewCache = () => {
+    if (!data) return;
+    const { w, h } = layout(state);
+    const maxPx = 900, scale = Math.min(maxPx / w, maxPx / h);
+    const off = document.createElement('canvas');
+    off.width = Math.max(1, Math.round(w * scale));
+    off.height = Math.max(1, Math.round(h * scale));
+    draw(canvasPen(off.getContext('2d', { alpha: false }), scale), state, data);
+    cachedPreview = off;
+  };
+
+  countEl.addEventListener('change', async (e) => {
+    if (e.target.name !== 'mockup-count') return;
+    const n = Number(e.target.value);
+    const defaults = [
+      ART_CHOICES.find((c) => c.value === 'transit:helsinki-trams'),
+      ART_CHOICES.find((c) => c.value === 'transit:berlin-ubahn'),
+    ];
+    while (slots.length < n) {
+      const pick = defaults[(slots.length - 1) % defaults.length];
+      const img = await loadImage(thumbImages, pick.value, pick.url);
+      slots.push({ kind: 'thumb', value: pick.value, url: pick.url, label: pick.label, img, ratio: img ? img.width / img.height : pick.ratio });
+    }
+    if (slots.length > n) slots = slots.slice(0, n);
+    renderSlotControls();
+    paint();
+  });
 
   opener.addEventListener('click', () => {
     if (notReady()) return say(notReady());
     sizeSel.value = Object.hasOwn(PRINT_SIZES, state.size) ? state.size : 'a3';
-    cachedPoster = buildPosterSource();
+    refreshPreviewCache();
+    renderSlotControls();
     paint();
     if (!modal.open) modal.showModal();
   });
   close.addEventListener('click', () => modal.close());
-  modal.addEventListener('close', () => { cachedPoster = null; });
+  modal.addEventListener('close', () => { cachedPreview = null; });
 
   roomsEl.addEventListener('change', (e) => { if (e.target.name === 'mockup-room') { roomId = e.target.value; paint(); } });
   framesEl.addEventListener('change', (e) => { if (e.target.name === 'mockup-frame') { frameId = e.target.value; paint(); } });
@@ -1449,20 +1625,27 @@ function setupPrintStudio() {
   bleedIn.addEventListener('input', refreshInfo);
   marginIn.addEventListener('input', refreshInfo);
 
-  $('mockup-png').addEventListener('click', async () => {
+  const doMockupExport = async (width, height, suffix) => {
     if (!data) return;
-    const opts = currentOpts(), src = cachedPoster || buildPosterSource();
-    infoEl.textContent = 'Rendering Mockup PNG…';
+    const roomImage = await ensureRoomImage();
+    const opts = currentOpts(roomImage);
+    const snapState = structuredClone(state), snapData = data;
+    infoEl.textContent = `Rendering ${width} × ${height} PNG…`;
+    await new Promise((r) => setTimeout(r, 30));
     try {
-      const blob = await exportMockupPNG(src, opts);
-      const name = `${slug()}-mockup-${opts.roomId}-${opts.frameId}-${opts.sizeId}.png`;
+      const arts = buildArtworks(snapState, snapData);
+      const blob = await exportMockupPNG(arts, opts, { width, height });
+      const name = `${slug()}-mockup-${opts.roomId}-${opts.frameId}-${slots.length}p-${suffix}.png`;
       download(blob, name);
-      infoEl.textContent = `${name} ready (${(blob.size / 1e6).toFixed(2)} MB).`;
+      infoEl.textContent = `${name} ready (${width} × ${height}, ${(blob.size / 1e6).toFixed(2)} MB).`;
     } catch (err) {
       console.error(err);
       infoEl.textContent = 'Could not export the mockup PNG.';
     }
-  });
+  };
+
+  $('mockup-png').addEventListener('click', () => doMockupExport(1600, 900, '1600x900'));
+  $('mockup-uhd').addEventListener('click', () => doMockupExport(3840, 2160, 'uhd'));
 
   $('print-pdf-export').addEventListener('click', async () => {
     if (!data || exporting) return;

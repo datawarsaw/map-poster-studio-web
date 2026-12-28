@@ -264,8 +264,8 @@
   </div>
   <div class="studio-modal-body">
     <div class="studio-mockup-wrap">
-      <canvas id="mockup-canvas" width="960" height="720" aria-label="Framed poster room mockup preview"></canvas>
-      <p class="note" id="mockup-caption">Preview updates live from your current poster. Everything stays on this device.</p>
+      <canvas id="mockup-canvas" width="960" height="540" aria-label="Framed poster room mockup preview"></canvas>
+      <p class="note" id="mockup-caption">Preview matches the 16:9 UHD export. Everything stays on this device.</p>
     </div>
     <div class="studio-modal-controls">
       <fieldset>
@@ -273,14 +273,27 @@
         <div class="segments" id="mockup-rooms"></div>
       </fieldset>
       <fieldset>
+        <legend>Posters on wall</legend>
+        <div class="segments" id="mockup-count">
+          <label><input type="radio" name="mockup-count" value="1" checked><span>1</span></label>
+          <label><input type="radio" name="mockup-count" value="2"><span>2</span></label>
+          <label><input type="radio" name="mockup-count" value="3"><span>3</span></label>
+        </div>
+      </fieldset>
+      <div class="mockup-slots" id="mockup-slots"></div>
+      <fieldset>
         <legend>Frame</legend>
         <div class="segments mockup-frames" id="mockup-frames"></div>
       </fieldset>
-      <label class="field"><span>Format (true-to-scale on 2.1 m wall)</span>
+      <label class="field"><span>Format (single poster in procedural rooms)</span>
         <select id="mockup-size"></select>
       </label>
       <label class="check"><input id="mockup-compare" type="checkbox"><span>Compare A4 / A3 / A2 / A1 outlines</span></label>
-      <button type="button" class="primary" id="mockup-png">Save Mockup PNG (1600 × 1200)</button>
+      <div class="pair">
+        <button type="button" id="mockup-png">Save PNG (1600×900)</button>
+        <button type="button" class="primary" id="mockup-uhd">Save UHD (3840×2160)</button>
+      </div>
+      <input id="mockup-local-file" type="file" accept="image/png,image/jpeg,image/webp" aria-label="Local poster image" hidden>
 
       <hr class="studio-sep">
       <h3>Print PDF (poster only — no frame or room)</h3>
