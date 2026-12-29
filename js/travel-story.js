@@ -2,6 +2,7 @@
 // P12.2 Travel Stories: local multi-format parser (GPX, KML, GeoJSON), exact stats
 // computed BEFORE geometry simplification, numbered stops, and optional elevation
 // profile rendering. Never fetches remote resources or fabricates missing data.
+import { layoutPlaceLabels } from './places.js';
 
 export const MAX_TRAVEL_BYTES = 15e6;
 export const MAX_TRAVEL_POINTS = 100000;
@@ -446,13 +447,59 @@ export function drawTravelOverlay(pen, state, data, L, T, helpers) {
   const F = data.type.text;
   const accent = TRAVEL_TYPES[travel.type]?.accent || T.accent;
 
-  // 1. Numbered stops
+  // 1. Pre-compute elevation/stats strip rectangle so stop labels NEVER collide with it (MIC-455)
+  const hasProf = travel.showProfile && Array.isArray(travel.profile) && travel.profile.length >= 2;
+  const statsTxt = travel.showStats ? formatTravelStats(travel) : '';
+  const hasStrip = Boolean(hasProf || statsTxt);
+  const pad = 2.6 * u;
+  const stripW = Math.min(map.w - pad * 2, map.w * 0.92);
+  const stripX = map.x + (map.w - stripW) / 2;
+  const profH = hasProf ? 11.5 * u : 0;
+  const headH = statsTxt ? 4.2 * u : 0;
+  const boxH = profH + headH + 2.2 * u;
+  const boxY = map.y + map.h - pad - boxH;
+  const labelBounds = hasStrip
+    ? { x: map.x, y: map.y, w: map.w, h: Math.max(20 * u, boxY - map.y - 1.2 * u) }
+    : map;
+
+  // 2. Project numbered stops & place labels using deterministic collision avoidance (MIC-455)
   if (travel.showStops && travel.stops.length) {
+    const projected = [];
+    const labelItems = [];
+    const labelMeta = new Map();
+    const r = 2.1 * u;
+
     for (const s of travel.stops) {
       const [wx, wy] = fromLatLon(data.meta.origin, s.lat, s.lon);
       const mx = map.x + map.w / 2 + (wx - state.cx) * k;
       const my = map.y + map.h / 2 - (wy - state.cy) * k;
-      const r = 2.1 * u;
+      const id = `stop-${s.num}`;
+      projected.push({ s, id, mx, my, r });
+      if (s.label) {
+        const lSet = setLine(F, s.label, 0.01);
+        const ls = 1.65 * u;
+        const lw = lSet.width * ls + 2.4 * u, lh = ls * 1.45;
+        labelItems.push({ id, mx, my, r, w: lw, h: lh });
+        labelMeta.set(id, { lSet, ls });
+      }
+    }
+
+    // Draw collision-free labels first so stop numbers always stay 100% legible on top
+    const placed = layoutPlaceLabels(labelItems, labelBounds, 1.4 * u);
+    for (const box of placed) {
+      const m = labelMeta.get(box.id);
+      if (!m) continue;
+      const f = m.ls / m.lSet.upm;
+      pen.M(box.x, box.y); pen.L(box.x + box.w, box.y); pen.L(box.x + box.w, box.y + box.h); pen.L(box.x, box.y + box.h); pen.Z();
+      pen.fill(T.bg);
+      pen.M(box.x, box.y); pen.L(box.x + box.w, box.y); pen.L(box.x + box.w, box.y + box.h); pen.L(box.x, box.y + box.h); pen.Z();
+      pen.stroke(T.text, 0.12 * u);
+      for (const [dx, path] of m.lSet.run) glyph(pen, path, box.x + 1.2 * u + dx * f, box.y + m.ls * 1.08, f);
+      pen.fill(T.text);
+    }
+
+    // Draw numbered stop discs on top of label edges
+    for (const { s, mx, my } of projected) {
       smallDisc(pen, mx, my, r + 0.6 * u); pen.fill(T.bg);
       smallDisc(pen, mx, my, r); pen.fill(accent);
       const nSet = setLine(F, String(s.num), 0);
@@ -462,34 +509,11 @@ export function drawTravelOverlay(pen, state, data, L, T, helpers) {
         for (const [dx, path] of nSet.run) glyph(pen, path, tx + dx * f, ty, f);
         pen.fill(T.bg);
       }
-      if (s.label) {
-        const lSet = setLine(F, s.label, 0.01);
-        const ls = 1.65 * u, f = ls / lSet.upm;
-        const lw = lSet.width * ls + 2.4 * u, lh = ls * 1.45;
-        const bx = Math.max(map.x + 1.5 * u, Math.min(map.x + map.w - 1.5 * u - lw, mx + r + 0.9 * u));
-        const by = Math.max(map.y + 1.5 * u, Math.min(map.y + map.h - 1.5 * u - lh, my - lh / 2));
-        pen.M(bx, by); pen.L(bx + lw, by); pen.L(bx + lw, by + lh); pen.L(bx, by + lh); pen.Z();
-        pen.fill(T.bg);
-        pen.M(bx, by); pen.L(bx + lw, by); pen.L(bx + lw, by + lh); pen.L(bx, by + lh); pen.Z();
-        pen.stroke(T.text, 0.12 * u);
-        for (const [dx, path] of lSet.run) glyph(pen, path, bx + 1.2 * u + dx * f, by + ls * 1.08, f);
-        pen.fill(T.text);
-      }
     }
   }
 
-  // 2. Elevation profile strip (ONLY when real profile data exists!)
-  const hasProf = travel.showProfile && Array.isArray(travel.profile) && travel.profile.length >= 2;
-  const statsTxt = travel.showStats ? formatTravelStats(travel) : '';
-  if (!hasProf && !statsTxt) return;
-
-  const pad = 2.6 * u;
-  const stripW = Math.min(map.w - pad * 2, map.w * 0.92);
-  const stripX = map.x + (map.w - stripW) / 2;
-  const profH = hasProf ? 11.5 * u : 0;
-  const headH = statsTxt ? 4.2 * u : 0;
-  const boxH = profH + headH + 2.2 * u;
-  const boxY = map.y + map.h - pad - boxH;
+  // 3. Elevation profile strip (ONLY when real profile data exists!)
+  if (!hasStrip) return;
 
   pen.M(stripX, boxY); pen.L(stripX + stripW, boxY); pen.L(stripX + stripW, boxY + boxH); pen.L(stripX, boxY + boxH); pen.Z();
   pen.fill(T.bg);

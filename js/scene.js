@@ -4,6 +4,7 @@
 import { drawStory } from './story.js';
 import { drawPlaces } from './places.js';
 import { drawTravelOverlay } from './travel-story.js';
+import { drawTypographyOverlay } from './typography.js';
 import { drawRoute } from './route.js';
 import { drawTransit } from './transit.js';
 import { recolour, GROUPS } from './style.js';
@@ -273,6 +274,7 @@ export function draw(pen, state, data, view, { skipMap = false } = {}) {
     if (state.story) drawStory(pen, state, data, L, T, storyHelpers);
     if (state.places?.length) drawPlaces(pen, state, data, L, T, storyHelpers);
     if (state.travel) drawTravelOverlay(pen, state, data, L, T, storyHelpers);
+    if (state.typography) drawTypographyOverlay(pen, state, data, L, T, storyHelpers);
     pen.unclip();
     // A map that runs off the right edge fills the cut column too. (None runs off the bottom.)
     const cut = px && Math.floor(L.w / px + 1e-6) * px;
@@ -285,13 +287,15 @@ export function draw(pen, state, data, view, { skipMap = false } = {}) {
       if (state.story) drawStory(pen, state, data, L, T, storyHelpers);
       if (state.places?.length) drawPlaces(pen, state, data, L, T, storyHelpers);
       if (state.travel) drawTravelOverlay(pen, state, data, L, T, storyHelpers);
+      if (state.typography) drawTypographyOverlay(pen, state, data, L, T, storyHelpers);
       pen.unclip();
     }
-  } else if (state.story || state.places?.length || state.travel) {
+  } else if (state.story || state.places?.length || state.travel || state.typography) {
     pen.clip(map);
     if (state.story) drawStory(pen, state, data, L, T, storyHelpers);
     if (state.places?.length) drawPlaces(pen, state, data, L, T, storyHelpers);
     if (state.travel) drawTravelOverlay(pen, state, data, L, T, storyHelpers);
+    if (state.typography) drawTypographyOverlay(pen, state, data, L, T, storyHelpers);
     pen.unclip();
   }
   if (state.marker) {

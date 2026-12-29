@@ -23,6 +23,9 @@ import {
   parseTravelFile, validateTravel, serializeTravel, formatTravelStats, TravelError, MAX_TRAVEL_BYTES,
 } from './travel-story.js';
 import {
+  validateFontBuffer, validateTypography, serializeTypography,
+} from './typography.js';
+import {
   loadGtfsZip, buildTransit, validateTransit, transitBox, transitSummary,
   ROUTE_TYPES, TRANSIT_STYLES, TransitError, MAX_ZIP_BYTES, MAX_ROUTES,
 } from './transit.js';
@@ -43,14 +46,14 @@ const PLACES = [ // name, lat, lon, half width in metres
 const DEFAULTS = {
   title: 'Warszawa', subtitle: 'Śródmieście', autoSubtitle: true, layout: 'gallery', lettering: 'didone', theme: 'ivory',
   size: 'a3', landscape: false, border: true, marker: false, dpi: 300, lat: 52.2330, lon: 21.0160, half: 3000,
-  story: null, places: [], travel: null, route: null, transit: null, palette: null, hidden: [],
+  story: null, places: [], travel: null, typography: null, route: null, transit: null, palette: null, hidden: [],
 };
-const PLAIN = { places: [], travel: null, route: null, transit: null, palette: null, hidden: [] }; // what a project without them means
+const PLAIN = { places: [], travel: null, typography: null, route: null, transit: null, palette: null, hidden: [] }; // what a project without them means
 const ROUTE_NAME = 'My route'; // title and place name when a route leads somewhere new
 
 // home: the packaged Warsaw map, always there. data: the map on screen, null while there is none.
 // place: the live place being shown or fetched, null for Warsaw. Only one of the two maps is ever drawn.
-let home, data = null, place = null, state, picker, exporting = false, myStudio = null, updater = null;
+let home, data = null, place = null, state, picker, exporting = false, myStudio = null, updater = null, placesUi = null, typoUi = null;
 
 /* ---------- state ---------- */
 
@@ -58,10 +61,11 @@ function restore() {
   let saved = {};
   try { saved = JSON.parse(localStorage.getItem(STORE)) || {}; } catch { /* private mode or damaged entry */ }
   const s = { ...DEFAULTS };
-  for (const k in s) if (!['story', 'places', 'travel', 'route', 'transit', 'palette', 'hidden'].includes(k) && typeof saved[k] === typeof s[k]) s[k] = saved[k];
+  for (const k in s) if (!['story', 'places', 'travel', 'typography', 'route', 'transit', 'palette', 'hidden'].includes(k) && typeof saved[k] === typeof s[k]) s[k] = saved[k];
   s.story = validateStory(saved.story, { strict: false });
   s.places = validatePlaces(saved.places, { strict: false });
   s.travel = validateTravel(saved.travel, { strict: false });
+  s.typography = validateTypography(saved.typography, { strict: false });
   s.route = validateRoute(saved.route);
   s.transit = validateTransit(saved.transit);
   Object.assign(s, validateStyle(saved.style));
@@ -88,9 +92,9 @@ const withXY = ({ lat, lon, ...s }) => {
 const centre = () => (data ? toLatLon(data.meta.origin, state.cx, state.cy) : [aim.lat, aim.lon]);
 
 function save() {
-  const { cx, cy, story, places, travel, route, transit, palette, hidden, ...rest } = state, [lat, lon] = centre();
-  const cleanStory = serializeStory(story), cleanPlaces = serializePlaces(places), cleanTravel = serializeTravel(travel), style = serializeStyle(state);
-  try { localStorage.setItem(STORE, JSON.stringify({ ...rest, lat, lon, place, ...(cleanStory && { story: cleanStory }), ...(cleanPlaces && { places: cleanPlaces }), ...(cleanTravel && { travel: cleanTravel }), ...(route && { route }), ...(transit && { transit }), ...(style && { style }) })); } catch { /* still usable unsaved */ }
+  const { cx, cy, story, places, travel, typography, route, transit, palette, hidden, ...rest } = state, [lat, lon] = centre();
+  const cleanStory = serializeStory(story), cleanPlaces = serializePlaces(places), cleanTravel = serializeTravel(travel), cleanTypo = serializeTypography(typography), style = serializeStyle(state);
+  try { localStorage.setItem(STORE, JSON.stringify({ ...rest, lat, lon, place, ...(cleanStory && { story: cleanStory }), ...(cleanPlaces && { places: cleanPlaces }), ...(cleanTravel && { travel: cleanTravel }), ...(cleanTypo && { typography: cleanTypo }), ...(route && { route }), ...(transit && { transit }), ...(style && { style }) })); } catch { /* still usable unsaved */ }
   myStudio?.scheduleAutosave();
 }
 
@@ -1273,6 +1277,8 @@ function adopt({ poster, view, place: next }, map) {
   put = nudged = null;
   Object.assign(state, PLAIN, poster, { half: view.half });
   syncInputs();
+  placesUi?.refresh();
+  typoUi?.sync();
   picker.clear(); picker.show(place);
   $('street').value = $('street-note').textContent = '';
   if (map) {
@@ -2130,6 +2136,8 @@ function applyPreset(preset) {
   // Not choosePlace: it would replace the preset's words and width with the place's own.
   Object.assign(state, PLAIN, poster, { half: view.half });
   syncInputs();
+  placesUi?.refresh();
+  typoUi?.sync();
   picker.clear();
   $('street').value = $('street-note').textContent = '';
   say('');
@@ -2440,6 +2448,86 @@ function setupMemoryTemplates(placesUi) {
   close?.addEventListener('click', () => modal.close());
 }
 
+function setupTypography() {
+  const compSel = $('typo-composition'), coordSel = $('typo-coord-style');
+  const arcIn = $('typo-arc-text'), curveIn = $('typo-arc-curve');
+  const offXIn = $('typo-off-x'), offYIn = $('typo-off-y');
+  const fontBtn = $('typo-font-btn'), fontFile = $('typo-font-file'), resetBtn = $('typo-reset');
+  const noteEl = $('typo-note');
+  if (!compSel) return null;
+
+  let loadedFontName = '';
+  const setNote = (msg, warn = false) => {
+    if (!noteEl) return;
+    noteEl.textContent = msg || '';
+    noteEl.classList.toggle('warn', warn);
+  };
+
+  const sync = () => {
+    const t = validateTypography(state.typography) || {
+      composition: 'classic', coordStyle: 'plain', arcText: '', arcCurve: 0, offsetX: 0, offsetY: 0, customFontName: '',
+    };
+    compSel.value = t.composition;
+    coordSel.value = t.coordStyle;
+    arcIn.value = t.arcText;
+    curveIn.value = t.arcCurve;
+    offXIn.value = t.offsetX;
+    offYIn.value = t.offsetY;
+    if (t.customFontName && t.customFontName !== loadedFontName) {
+      setNote(`Custom font “${t.customFontName}” is referenced by this project — re-select the local TTF/OTF file on this device to apply it.`, true);
+    } else if (loadedFontName) {
+      setNote(`Local font “${loadedFontName}” loaded in this browser (never uploaded).`);
+    } else {
+      setNote('');
+    }
+  };
+
+  const apply = (patch) => {
+    const cur = validateTypography(state.typography) || {
+      composition: 'classic', coordStyle: 'plain', arcText: '', arcCurve: 0, offsetX: 0, offsetY: 0, customFontName: '',
+    };
+    set({ typography: validateTypography({ ...cur, ...patch }) });
+  };
+
+  compSel.addEventListener('change', () => apply({ composition: compSel.value }));
+  coordSel.addEventListener('change', () => apply({ coordStyle: coordSel.value }));
+  arcIn.addEventListener('input', () => apply({ arcText: arcIn.value }));
+  curveIn.addEventListener('input', () => apply({ arcCurve: Number(curveIn.value) || 0 }));
+  offXIn.addEventListener('input', () => apply({ offsetX: Number(offXIn.value) || 0 }));
+  offYIn.addEventListener('input', () => apply({ offsetY: Number(offYIn.value) || 0 }));
+
+  resetBtn?.addEventListener('click', () => {
+    loadedFontName = '';
+    set({ typography: null });
+    sync();
+  });
+
+  fontBtn?.addEventListener('click', () => fontFile?.click());
+  fontFile?.addEventListener('change', async () => {
+    const [file] = fontFile.files;
+    fontFile.value = '';
+    if (!file) return;
+    try {
+      const buf = new Uint8Array(await file.arrayBuffer());
+      const check = validateFontBuffer(buf, file.name);
+      if (!check.ok) return setNote(check.error, true);
+      if (typeof FontFace === 'function') {
+        const ff = new FontFace(check.name, buf);
+        await ff.load();
+        document.fonts.add(ff);
+      }
+      loadedFontName = check.name;
+      apply({ customFontName: check.name });
+      setNote(`Loaded “${check.name}” (${check.format.toUpperCase()}) locally. Confirm you have embedding rights. Vector SVG/PDF exports use packaged studio outlines for portability.`);
+    } catch (err) {
+      setNote(`Could not load font: ${err?.message || 'invalid file'}.`, true);
+    }
+  });
+
+  sync();
+  return { sync };
+}
+
 async function start() {
   const offerRetry = (text) => {
     $('loading').replaceChildren(`${text} `, button('Try again', () => location.reload()));
@@ -2472,7 +2560,7 @@ async function start() {
   if (preset) showPresetBanner(preset);
   syncInputs();
   markDistrict();
-  setupControls(); setupStories(); const placesUi = setupPlaces(); setupMemoryTemplates(placesUi); setupRoute(); setupTransit(); setupFraming(); setupStreets(); setupProjects(); setupExport(); setupPrintStudio();
+  setupControls(); setupStories(); placesUi = setupPlaces(); setupMemoryTemplates(placesUi); typoUi = setupTypography(); setupRoute(); setupTransit(); setupFraming(); setupStreets(); setupProjects(); setupExport(); setupPrintStudio();
   myStudio = mountMyStudio({
     getCurrentProject: () => ({
       projectJson: projectText(state, ...centre(), place),

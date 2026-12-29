@@ -212,6 +212,42 @@
         <p class="note" id="layers-note" role="status"></p>
       </section>
 
+      <section aria-labelledby="h-typo" id="typo-section">
+        <h2 id="h-typo">Creative Typography</h2>
+        <p class="note">Add curved banner text, ornamental coordinates or a local TTF/OTF font. Local fonts stay strictly in this browser (never uploaded); check your font’s embedding rights before printing.</p>
+        <label class="field"><span>Composition</span>
+          <select id="typo-composition">
+            <option value="classic">Standard</option>
+            <option value="editorial-arc">Editorial Arc</option>
+            <option value="cartographic">Cartographic Crest</option>
+            <option value="monogram">Modern Monogram</option>
+          </select>
+        </label>
+        <label class="field"><span>Coordinates ornament</span>
+          <select id="typo-coord-style">
+            <option value="plain">Plain</option>
+            <option value="ornate">Ornate rules</option>
+            <option value="boxed">Framed pill</option>
+          </select>
+        </label>
+        <label class="field"><span>Curved banner text</span>
+          <input id="typo-arc-text" type="text" maxlength="48" placeholder="Optional arc text">
+        </label>
+        <label class="field"><span>Arc curvature</span>
+          <input id="typo-arc-curve" type="range" min="-100" max="100" step="2" value="0">
+        </label>
+        <div class="pair">
+          <label class="field"><span>Offset X (mm)</span><input id="typo-off-x" type="number" min="-80" max="80" step="1" value="0"></label>
+          <label class="field"><span>Offset Y (mm)</span><input id="typo-off-y" type="number" min="-80" max="80" step="1" value="0"></label>
+        </div>
+        <div class="pair">
+          <button type="button" id="typo-font-btn">Load local TTF/OTF…</button>
+          <button type="button" class="quiet" id="typo-reset">Reset typography</button>
+        </div>
+        <input id="typo-font-file" type="file" accept=".ttf,.otf,font/ttf,font/otf" aria-label="Custom TTF or OTF font file" hidden>
+        <p class="note" id="typo-note" role="status"></p>
+      </section>
+
       <section aria-labelledby="h-paper">
         <h2 id="h-paper">Paper</h2>
         <label class="field"><span>Size</span><select id="size"></select></label>
