@@ -129,13 +129,26 @@
       </section>
 
       <section aria-labelledby="h-route" id="route-section">
-        <h2 id="h-route">Travel route</h2>
-        <p class="note" id="route-about">Draw your own GPX track or route on the map. The file is read on this device and never uploaded. Only its line is kept, without times, heights or names.</p>
+        <h2 id="h-route">Travel Stories</h2>
+        <p class="note" id="route-about">Import GPX (track/route/waypoints), KML or GeoJSON locally. Files stay on this device and are never uploaded. Remote links inside files are ignored; missing elevation or times are never invented.</p>
         <div id="route-empty">
-          <button type="button" id="route-add" aria-describedby="route-about">Choose a GPX file…</button>
+          <button type="button" id="route-add" aria-describedby="route-about">Import GPX / KML / GeoJSON…</button>
         </div>
         <div class="story-box" id="route-editor" hidden>
           <p class="story-coords-val" id="route-info"></p>
+          <label class="field"><span>Activity type</span>
+            <select id="travel-type">
+              <option value="run">Walk / Run</option>
+              <option value="bike">Cycling</option>
+              <option value="rail">Rail / Train</option>
+              <option value="car">Drive / Road trip</option>
+            </select>
+          </label>
+          <div class="checks">
+            <label class="check"><input id="travel-show-stops" type="checkbox" checked><span>Numbered stops</span></label>
+            <label class="check"><input id="travel-show-stats" type="checkbox" checked><span>Stats strip</span></label>
+            <label class="check"><input id="travel-show-profile" type="checkbox" checked><span>Elevation profile</span></label>
+          </div>
           <p class="note warn" id="route-note" role="status"></p>
           <div class="pair">
             <button type="button" id="route-fit">Fit in frame</button>
@@ -144,8 +157,8 @@
           <p class="note">The files you save show exactly where it runs, perhaps from your door.</p>
           <button type="button" class="quiet" id="route-remove">Remove route</button>
         </div>
-        <!-- No accept list: many phones do not know the GPX type and would grey the files out. -->
-        <input id="route-file" type="file" aria-label="GPX file" hidden>
+        <!-- No accept list: many phones do not know GPX/KML types and would grey the files out. -->
+        <input id="route-file" type="file" aria-label="GPX, KML or GeoJSON file" hidden>
       </section>
 
       <section aria-labelledby="h-transit" id="transit-section">

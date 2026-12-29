@@ -3,6 +3,7 @@
 // The same draw() feeds the screen, the PNG, the PDF and the print sheet through a "pen".
 import { drawStory } from './story.js';
 import { drawPlaces } from './places.js';
+import { drawTravelOverlay } from './travel-story.js';
 import { drawRoute } from './route.js';
 import { drawTransit } from './transit.js';
 import { recolour, GROUPS } from './style.js';
@@ -271,6 +272,7 @@ export function draw(pen, state, data, view, { skipMap = false } = {}) {
     drawMap(pen, state, data, map, view, T, L.w);
     if (state.story) drawStory(pen, state, data, L, T, storyHelpers);
     if (state.places?.length) drawPlaces(pen, state, data, L, T, storyHelpers);
+    if (state.travel) drawTravelOverlay(pen, state, data, L, T, storyHelpers);
     pen.unclip();
     // A map that runs off the right edge fills the cut column too. (None runs off the bottom.)
     const cut = px && Math.floor(L.w / px + 1e-6) * px;
@@ -281,12 +283,15 @@ export function draw(pen, state, data, view, { skipMap = false } = {}) {
       if (T.land) { rect(pen, cut, map.y - 1, w, map.h + 2); pen.fill(T.land); }
       drawMap(pen, state, data, map, { ...view, x: cut, w }, T, L.w, cut + w);
       if (state.story) drawStory(pen, state, data, L, T, storyHelpers);
+      if (state.places?.length) drawPlaces(pen, state, data, L, T, storyHelpers);
+      if (state.travel) drawTravelOverlay(pen, state, data, L, T, storyHelpers);
       pen.unclip();
     }
-  } else if (state.story || state.places?.length) {
+  } else if (state.story || state.places?.length || state.travel) {
     pen.clip(map);
     if (state.story) drawStory(pen, state, data, L, T, storyHelpers);
     if (state.places?.length) drawPlaces(pen, state, data, L, T, storyHelpers);
+    if (state.travel) drawTravelOverlay(pen, state, data, L, T, storyHelpers);
     pen.unclip();
   }
   if (state.marker) {

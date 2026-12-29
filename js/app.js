@@ -20,6 +20,9 @@ import {
 import { MEMORY_TEMPLATES } from './memory-templates.js';
 import { readGPX, makeRoute, validateRoute, routeBox, routeLength, RouteError, MAX_GPX_BYTES } from './route.js';
 import {
+  parseTravelFile, validateTravel, serializeTravel, formatTravelStats, TravelError, MAX_TRAVEL_BYTES,
+} from './travel-story.js';
+import {
   loadGtfsZip, buildTransit, validateTransit, transitBox, transitSummary,
   ROUTE_TYPES, TRANSIT_STYLES, TransitError, MAX_ZIP_BYTES, MAX_ROUTES,
 } from './transit.js';
@@ -40,9 +43,9 @@ const PLACES = [ // name, lat, lon, half width in metres
 const DEFAULTS = {
   title: 'Warszawa', subtitle: 'Śródmieście', autoSubtitle: true, layout: 'gallery', lettering: 'didone', theme: 'ivory',
   size: 'a3', landscape: false, border: true, marker: false, dpi: 300, lat: 52.2330, lon: 21.0160, half: 3000,
-  story: null, places: [], route: null, transit: null, palette: null, hidden: [],
+  story: null, places: [], travel: null, route: null, transit: null, palette: null, hidden: [],
 };
-const PLAIN = { places: [], route: null, transit: null, palette: null, hidden: [] }; // what a project without them means
+const PLAIN = { places: [], travel: null, route: null, transit: null, palette: null, hidden: [] }; // what a project without them means
 const ROUTE_NAME = 'My route'; // title and place name when a route leads somewhere new
 
 // home: the packaged Warsaw map, always there. data: the map on screen, null while there is none.
@@ -55,9 +58,10 @@ function restore() {
   let saved = {};
   try { saved = JSON.parse(localStorage.getItem(STORE)) || {}; } catch { /* private mode or damaged entry */ }
   const s = { ...DEFAULTS };
-  for (const k in s) if (!['story', 'places', 'route', 'transit', 'palette', 'hidden'].includes(k) && typeof saved[k] === typeof s[k]) s[k] = saved[k];
+  for (const k in s) if (!['story', 'places', 'travel', 'route', 'transit', 'palette', 'hidden'].includes(k) && typeof saved[k] === typeof s[k]) s[k] = saved[k];
   s.story = validateStory(saved.story, { strict: false });
   s.places = validatePlaces(saved.places, { strict: false });
+  s.travel = validateTravel(saved.travel, { strict: false });
   s.route = validateRoute(saved.route);
   s.transit = validateTransit(saved.transit);
   Object.assign(s, validateStyle(saved.style));
@@ -84,9 +88,9 @@ const withXY = ({ lat, lon, ...s }) => {
 const centre = () => (data ? toLatLon(data.meta.origin, state.cx, state.cy) : [aim.lat, aim.lon]);
 
 function save() {
-  const { cx, cy, story, places, route, transit, palette, hidden, ...rest } = state, [lat, lon] = centre();
-  const cleanStory = serializeStory(story), cleanPlaces = serializePlaces(places), style = serializeStyle(state);
-  try { localStorage.setItem(STORE, JSON.stringify({ ...rest, lat, lon, place, ...(cleanStory && { story: cleanStory }), ...(cleanPlaces && { places: cleanPlaces }), ...(route && { route }), ...(transit && { transit }), ...(style && { style }) })); } catch { /* still usable unsaved */ }
+  const { cx, cy, story, places, travel, route, transit, palette, hidden, ...rest } = state, [lat, lon] = centre();
+  const cleanStory = serializeStory(story), cleanPlaces = serializePlaces(places), cleanTravel = serializeTravel(travel), style = serializeStyle(state);
+  try { localStorage.setItem(STORE, JSON.stringify({ ...rest, lat, lon, place, ...(cleanStory && { story: cleanStory }), ...(cleanPlaces && { places: cleanPlaces }), ...(cleanTravel && { travel: cleanTravel }), ...(route && { route }), ...(transit && { transit }), ...(style && { style }) })); } catch { /* still usable unsaved */ }
   myStudio?.scheduleAutosave();
 }
 
@@ -677,12 +681,24 @@ function setupStories() {
 /* ---------- travel route (P4) ---------- */
 
 function syncRoute() {
-  const { route, half } = state;
+  const { route, travel, half } = state;
   $('route-empty').hidden = !!route;
   $('route-editor').hidden = !route;
   if (!route) return;
-  const n = route.lines.length, info = `${routeLength(route)}${n > 1 ? ` in ${n} separate parts` : ''}`;
+  const n = route.lines.length;
+  const tSummary = travel ? formatTravelStats(travel) : '';
+  const info = tSummary
+    ? `${tSummary}${n > 1 ? ` · ${n} parts` : ''}${travel?.stops?.length ? ` · ${travel.stops.length} stops` : ''}`
+    : `${routeLength(route)}${n > 1 ? ` in ${n} separate parts` : ''}`;
   if ($('route-info').textContent !== info) $('route-info').textContent = info;
+  if ($('travel-type') && travel) $('travel-type').value = travel.type;
+  if ($('travel-show-stops')) $('travel-show-stops').checked = travel ? travel.showStops !== false : false;
+  if ($('travel-show-stats')) $('travel-show-stats').checked = travel ? travel.showStats !== false : false;
+  if ($('travel-show-profile')) {
+    const hasProf = Boolean(travel?.profile?.length >= 2);
+    $('travel-show-profile').disabled = !hasProf;
+    $('travel-show-profile').checked = hasProf && travel.showProfile !== false;
+  }
   let note = '';
   if (data) {
     const [lat, lon] = centre(), box = routeBox(route);
@@ -747,12 +763,14 @@ function adoptRoute({ route, view, from }, map) {
 
 function setupRoute() {
   const dialog = $('router'), yes = $('router-yes'), note = $('router-note'), input = $('route-file');
-  let next = null, job = null, turn = 0;
+  let next = null, nextTravel = null, job = null, turn = 0;
   const busy = (on) => { yes.setAttribute('aria-disabled', on); dialog.setAttribute('aria-busy', on); };
-  const ask = (route) => {
+  const ask = (route, travel = null) => {
     const { from } = planRoute(route), { w, h } = routeBox(route), n = route.lines.length, km = (m) => (m / 1000).toFixed(1);
-    next = route;
-    $('router-about').textContent = `${routeLength(route)} long, ${km(w)} km wide and ${km(h)} km high${n > 1 ? `, in ${n} parts that stay separate` : ''}.`;
+    next = route; nextTravel = travel;
+    const stats = travel ? formatTravelStats(travel) : routeLength(route);
+    const stopPart = travel?.stops?.length ? `, ${travel.stops.length} numbered stops` : '';
+    $('router-about').textContent = `${stats}, ${km(w)} km wide and ${km(h)} km high${n > 1 ? `, in ${n} parts that stay separate` : ''}${stopPart}.`;
     $('router-net').hidden = from !== 'net';
     note.textContent = '';
     yes.textContent = 'Add route';
@@ -771,10 +789,23 @@ function setupRoute() {
       if (file.size > MAX_GPX_BYTES) throw new RouteError(`It is larger than ${MAX_GPX_BYTES / 1e6} MB.`);
       const text = await file.text();
       await new Promise((r) => { setTimeout(r, 30); }); // let the message paint
-      if (mine === turn) ask(makeRoute(readGPX(text)));
+      if (mine === turn) {
+        const parsed = parseTravelFile(text, file.name);
+        const route = makeRoute(parsed.lines);
+        const travel = validateTravel({
+          type: 'run',
+          ...parsed.stats,
+          stops: parsed.stops,
+          showProfile: Boolean(parsed.stats.profile),
+          showStops: Boolean(parsed.stops.length),
+          showStats: true,
+        });
+        ask(route, travel);
+      }
     } catch (err) {
-      if (!(err instanceof RouteError)) console.warn('Route not added:', err);
-      if (mine === turn) say(`${file.name} was not added. ${err instanceof RouteError ? err.message : 'The file could not be read.'} Your poster is unchanged.`);
+      if (!(err instanceof RouteError) && !(err instanceof TravelError)) console.warn('Route not added:', err);
+      const why = (err instanceof RouteError || err instanceof TravelError) ? err.message : 'The file could not be read.';
+      if (mine === turn) say(`${file.name} was not added. ${why} Your poster is unchanged.`);
     } finally {
       if (mine === turn) input.value = ''; // so that the same file can be chosen again
     }
@@ -794,6 +825,7 @@ function setupRoute() {
       if (job !== mine) return;
       dialog.close();
       adoptRoute(plan, map);
+      if (nextTravel) set({ travel: nextTravel });
     } catch (err) {
       if (job !== mine) return;
       job = null;
@@ -816,10 +848,20 @@ function setupRoute() {
     say('The whole route is in the frame.');
   });
   $('route-remove').addEventListener('click', () => {
-    set({ route: null });
+    set({ route: null, travel: null });
     say('Route removed.');
     $('route-add').focus();
   });
+  $('travel-type')?.addEventListener('change', (e) => {
+    if (!state.travel) return;
+    set({ travel: { ...state.travel, type: e.target.value } });
+  });
+  for (const [id, key] of [['travel-show-stops', 'showStops'], ['travel-show-stats', 'showStats'], ['travel-show-profile', 'showProfile']]) {
+    $(id)?.addEventListener('change', (e) => {
+      if (!state.travel) return;
+      set({ travel: { ...state.travel, [key]: Boolean(e.target.checked) } });
+    });
+  }
 }
 
 /* ---------- transit art (P6) ---------- */

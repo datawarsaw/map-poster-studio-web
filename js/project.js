@@ -7,6 +7,7 @@ import { SIZES, THEMES, LETTERING, LAYOUTS, MIN_HALF, LIVE_MAX_HALF, REGIONAL_MA
 import { validateStory, serializeStory } from './story.js';
 import { validatePlaces, serializePlaces } from './places.js';
 import { validateRoute } from './route.js';
+import { validateTravel, serializeTravel } from './travel-story.js';
 import { validateTransit } from './transit.js';
 import { validateStyle, serializeStyle } from './style.js';
 
@@ -26,7 +27,7 @@ const tidy = (s) => s.replace(/\p{Cc}+/gu, ' ');
  *  Where the place itself was found is left out on purpose: the frame may have been moved away from a home address. */
 export function projectText(state, lat, lon, place) {
   const pick = (keys) => Object.fromEntries(keys.map((k) => [k, state[k]]));
-  const story = serializeStory(state.story), places = serializePlaces(state.places), route = validateRoute(state.route), transit = validateTransit(state.transit), style = serializeStyle(state);
+  const story = serializeStory(state.story), places = serializePlaces(state.places), travel = serializeTravel(state.travel), route = validateRoute(state.route), transit = validateTransit(state.transit), style = serializeStyle(state);
   return `${JSON.stringify({
     format: FORMAT,
     version: VERSION,
@@ -39,6 +40,7 @@ export function projectText(state, lat, lon, place) {
     },
     ...(story && { story }),
     ...(places && { places }),
+    ...(travel && { travel }),
     ...(route && { route }),
     ...(transit && { transit }),
     ...(style && { style }),
@@ -86,6 +88,9 @@ export function readProject(text, home) {
   }
   if (Object.hasOwn(file, 'route') && file.route !== null) {
     try { poster.route = validateRoute(file.route, { strict: true }); } catch (err) { bad(err.message); }
+  }
+  if (Object.hasOwn(file, 'travel') && file.travel !== null) {
+    try { poster.travel = validateTravel(file.travel, { strict: true }); } catch (err) { bad(err.message); }
   }
   if (Object.hasOwn(file, 'transit') && file.transit !== null) {
     try { poster.transit = validateTransit(file.transit, { strict: true }); } catch (err) { bad(err.message); }
