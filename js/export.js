@@ -1,11 +1,12 @@
 // SPDX-License-Identifier: MIT
 // PNG, PDF and SVG writers. No libraries: CompressionStream('deflate') is exactly the
 // zlib stream both PNG IDAT and PDF FlateDecode expect.
-import { draw, layout, canvasPen, creditOf } from './scene.js';
+import { draw, layout, canvasPen, creditOf, CITY_CREDIT } from './scene.js';
 import { DEM_ATTRIBUTION } from './topo.js';
 
 const enc = new TextEncoder();
-const notice = (data, state) => `${creditOf(data).text}, https://${creditOf(data).url}${state?.topo?.enabled ? `; ${DEM_ATTRIBUTION}` : ''}`;
+const owedBy = (data, state) => (state?.city ? CITY_CREDIT : creditOf(data));
+const notice = (data, state) => `${owedBy(data, state).text}, https://${owedBy(data, state).url}${state?.topo?.enabled ? `; ${DEM_ATTRIBUTION}` : ''}`;
 const breathe = () => new Promise((r) => setTimeout(r));
 
 export function pixelSize(state, dpi) {
@@ -123,7 +124,7 @@ export async function makePDF(state, data) {
     ['<</Type/Pages/Kids[3 0 R]/Count 1>>'],
     [`<</Type/Page/Parent 2 0 R/MediaBox${page}/TrimBox${page}/Resources<<>>/Contents 4 0 R/Annots[${annots.join('')}]>>`],
     [`<</Length ${body.length}/Filter/FlateDecode>>\nstream\n`, body, '\nendstream'],
-    [`<</Title${utf16(state.title || 'Map poster')}/Subject${utf16(notice(data))}/Creator${utf16('Cartographication by Warsaw Digital Studio')}>>`],
+    [`<</Title${utf16(state.title || 'Map poster')}/Subject${utf16(notice(data, state))}/Creator${utf16('Cartographication by Warsaw Digital Studio')}>>`],
   ];
   const chunks = [], offsets = [];
   let size = 0;
@@ -224,7 +225,7 @@ export async function makePrintPDF(state, data, { size = state.size, bleedMm = 3
     ['<</Type/Pages/Kids[3 0 R]/Count 1>>'],
     [`<</Type/Page/Parent 2 0 R/MediaBox${mediaBox}/BleedBox${mediaBox}/TrimBox${trimBox}/Resources<<>>/Contents 4 0 R/Annots[${annots.join('')}]>>`],
     [`<</Length ${body.length}/Filter/FlateDecode>>\nstream\n`, body, '\nendstream'],
-    [`<</Title${utf16(`${state.title || 'Map poster'} (Print ${size.toUpperCase()})`)}/Subject${utf16(`${notice(data)}${state.transit?.attribution ? ` | Transit: ${state.transit.attribution}` : ''} | Bleed ${bleed} mm, margin ${margin} mm`)}/Creator${utf16('Cartographication Print Studio by Warsaw Digital Studio')}>>`],
+    [`<</Title${utf16(`${state.title || 'Map poster'} (Print ${size.toUpperCase()})`)}/Subject${utf16(`${notice(data, state)}${state.transit?.attribution ? ` | Transit: ${state.transit.attribution}` : ''} | Bleed ${bleed} mm, margin ${margin} mm`)}/Creator${utf16('Cartographication Print Studio by Warsaw Digital Studio')}>>`],
   ];
   const chunks = [], offsets = [];
   let sizeBytes = 0;

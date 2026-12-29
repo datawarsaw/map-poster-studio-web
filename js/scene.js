@@ -11,6 +11,7 @@ import { computeOutdoorMetrics, outdoorCard, drawOutdoorProfile, drawOutdoorSeri
 import { drawRoute, routeLines } from './route.js';
 import { drawTransit } from './transit.js';
 import { recolour, GROUPS } from './style.js';
+import { drawCity, cityData, CITY_STYLES, HIGHLIGHTS } from './city-scene.js';
 
 export const SIZES = {
   a4: { label: 'A4 · 210 × 297 mm', w: 210, h: 297 },
@@ -48,11 +49,18 @@ export const LAYOUTS = {
 };
 
 /** The colours and manner a poster is drawn in: its theme, with its own colours if it has any. */
-export const themeOf = (state) => recolour(THEMES[state.theme], state.palette);
+export const themeOf = (state) => {
+  const T = recolour(THEMES[state.theme], state.palette);
+  if (!state.city) return T;
+  const s = CITY_STYLES[state.city.style]; // City art brings the colours of its style
+  return { ...T, bg: s.bg, text: s.text, credit: s.text, accent: HIGHLIGHTS[state.city.highlight], land: null, casing: null };
+};
 
 /** Printed on every poster and written into every file. Live maps bring their own in meta.credit. */
 export const HOME_CREDIT = { text: 'Map data © OpenStreetMap contributors, ODbL', url: 'www.openstreetmap.org/copyright', links: [] };
 export const creditOf = (data) => data.meta.credit || HOME_CREDIT;
+/** City art draws OpenStreetMap buildings, whatever map is loaded behind it. */
+export const CITY_CREDIT = { text: 'Buildings and streets © OpenStreetMap contributors, ODbL', url: 'www.openstreetmap.org/copyright', links: [] };
 export const MIN_HALF = 600;
 export const LIVE_MAX_HALF = 19500; // widest live map: 39 km across (matches maps/maps.js MAX_RADIUS = 20 km)
 export const REGIONAL_MAX_HALF = 250000; // neutral vector canvas for full metropolitan/suburban transit (no street tiles)
@@ -133,6 +141,7 @@ export function layout(state) {
  *  so a frame saved before loses nothing, and switching the card off restores it exactly. */
 function roomForCard(state, full, u) {
   const foot = full.y + full.h;
+  if (state.city) return { map: full, card: null, zoom: 1, foot };
   const outdoor = outdoorCard(state.outdoor, state.travel, state.route, u, full.h);
   const height = outdoor?.h ?? travelStripHeight(state.travel, u);
   if (!height) return { map: full, card: null, zoom: 1, foot };
@@ -281,12 +290,13 @@ function setTitle(F, str, track, cap, width, height, hang) {
  *  pen.px (optional, PNG and miniatures): mm per pixel. A sheet is rarely a whole number of pixels, so the paper's edge
  *  can cut through the last row and column. Those are painted whole, or old canvas would show through.
  *  view (optional): only this part of the page is needed; used for PNG strips. */
-export function draw(pen, state, data, view, { skipMap = false } = {}) {
+export function draw(pen, state, data, view, { skipMap = false, draft = false } = {}) {
   const L = layout(state), T = themeOf(state), { map, u } = L;
+  if (draft) pen = { ...pen, draft: true };
   const storyHelpers = { fromLatLon, setLine, glyph };
   const terrain = terrainScene(state, data, L);
   const overlays = () => {
-    if (!terrain.project) {
+    if (!terrain.project && !state.city) {
       if (state.story) drawStory(pen, state, data, L, T, storyHelpers);
       if (state.places?.length) drawPlaces(pen, state, data, L, T, storyHelpers);
       if (state.travel) drawTravelOverlay(pen, state, data, L, T, storyHelpers);
@@ -321,8 +331,8 @@ export function draw(pen, state, data, view, { skipMap = false } = {}) {
   // Under the map, outside its clip: the figures and the profile.
   const metrics = L.card?.outdoor ? computeOutdoorMetrics(state.travel, state.route, state.outdoor.activity) : null;
   if (metrics) drawOutdoorProfile(pen, state.outdoor, metrics, L, T, { setLine, glyph, face: data.type.text });
-  else if (state.travel) drawTravelStrip(pen, state, data, L, T, storyHelpers);
-  if (state.marker && !terrain.project) {
+  else if (state.travel && !state.city) drawTravelStrip(pen, state, data, L, T, storyHelpers);
+  if (state.marker && !terrain.project && !state.city) {
     const x = map.x + map.w / 2, y = map.y + map.h / 2;
     disc(pen, x, y, 1.9 * u); pen.fill(T.bg);
     disc(pen, x, y, 1.3 * u); pen.fill(T.accent);
@@ -333,7 +343,7 @@ export function draw(pen, state, data, view, { skipMap = false } = {}) {
 /** Where a point of the ground stands in a terrain drawing (3D, paper, ridgeline); project is null on a
  *  flat map, or while the elevations are still on their way. */
 export function terrainScene(state, data, L) {
-  const mode = state.topo?.enabled && data.dem ? state.topo.mode : '2d';
+  const mode = !state.city && state.topo?.enabled && data.dem ? state.topo.mode : '2d';
   const { map, u } = L;
   if (mode === '3d-relief') return { mode, project: terrainView(state.topo, data.dem, map, view3D(state.topo, data.dem, map, u)) };
   if (mode === 'layered-paper') return { mode, project: planView(data.dem, map) };
@@ -372,6 +382,10 @@ function drawMap(pen, state, data, map, view, T, pageW, right = map.x + map.w) {
     x1: Math.min(view.x + view.w, right), y1: Math.min(view.y + view.h, map.y + map.h),
   };
   if (v.x0 >= v.x1 || v.y0 >= v.y1) return;
+  if (state.city) {
+    if (pen.cityLayer) return pen.cityLayer(); // the screen keeps the model while only words change
+    return drawCity(pen, state.city, cityData(state.city), layout(state), { setLine, glyph, face: data.type.text }, { draft: pen.draft });
+  }
   const eps = pen.eps || 0, off = new Set((state.hidden || []).flatMap((name) => GROUPS[name].layers));
   const visible = (s, pad) => s.box[2] * k + X >= v.x0 - pad && s.box[0] * k + X <= v.x1 + pad
     && Y - s.box[1] * k >= v.y0 - pad && Y - s.box[3] * k <= v.y1 + pad;
@@ -511,10 +525,15 @@ const liner = (pen, data, T) => (font, str, track, size, max, x, y, align = 0) =
   return { x: x0, y: y - s, w: t.width * s, h: s * 1.3 };
 };
 
-const scaleText = (state) => `1:${scaleOf(state).toLocaleString('en-GB').replaceAll(',', ' ')}`;
+const scaleText = (state) => (state.city ? 'Axonometric' : `1:${scaleOf(state).toLocaleString('en-GB').replaceAll(',', ' ')}`);
 
 /** In the lettering's colour, unless that would be hard to read on the paper. */
 function creditLineText(data, state) {
+  if (state?.city) {
+    const asOf = cityData(state.city)?.asOf;
+    const owed = CITY_CREDIT;
+    return { owed, printed: `${owed.text} · ${owed.url}${asOf ? ` · data of ${asOf}` : ''}` };
+  }
   const owed = creditOf(data);
   const transit = state?.transit?.attribution ? ` · Transit: ${state.transit.attribution}` : '';
   const topo = state?.topo?.enabled ? ` · ${DEM_ATTRIBUTION}` : '';
@@ -622,7 +641,7 @@ function disc(pen, x, y, r) {
   pen.Z();
 }
 
-function glyph(pen, t, x, y, f) {
+export function glyph(pen, t, x, y, f) {
   for (let i = 0; i < t.length;) {
     switch (t[i]) {
       case 0: pen.M(x + t[i + 1] * f, y - t[i + 2] * f); i += 3; break;

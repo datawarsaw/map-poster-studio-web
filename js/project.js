@@ -13,10 +13,11 @@ import { validateTopo, serializeTopo } from './topo.js';
 import { validateOutdoor, serializeOutdoor } from './outdoor.js';
 import { validateTransit } from './transit.js';
 import { validateStyle, serializeStyle } from './style.js';
+import { validateCity } from './city-scene.js';
 
 export const FORMAT = 'map-poster-studio-project';
 export const VERSION = 1; // raise only when older studios would misread a file; optional additions keep it
-export const MAX_BYTES = 524288; // room for the longest route and transit layer
+export const MAX_BYTES = 2097152; // room for the buildings of a city frame (kept compact, on one line)
 const TEXT = { title: 40, subtitle: 60 }, FLAGS = ['landscape', 'border', 'marker'];
 const CHOICES = { layout: LAYOUTS, lettering: LETTERING, theme: THEMES, size: SIZES };
 
@@ -31,7 +32,8 @@ const tidy = (s) => s.replace(/\p{Cc}+/gu, ' ');
 export function projectText(state, lat, lon, place) {
   const pick = (keys) => Object.fromEntries(keys.map((k) => [k, state[k]]));
   const story = serializeStory(state.story), places = serializePlaces(state.places), travel = serializeTravel(state.travel), typography = serializeTypography(state.typography), topo = serializeTopo(state.topo), outdoor = serializeOutdoor(state.outdoor), route = validateRoute(state.route), transit = validateTransit(state.transit), style = serializeStyle(state);
-  return `${JSON.stringify({
+  const city = validateCity(state.city), own = city?.data.own; // building data goes in on one line, not indented
+  const text = JSON.stringify({
     format: FORMAT,
     version: VERSION,
     poster: { ...pick(['title', 'subtitle']), autoSubtitle: state.autoSubtitle, ...pick([...Object.keys(CHOICES), ...FLAGS, 'dpi']) },
@@ -50,7 +52,9 @@ export function projectText(state, lat, lon, place) {
     ...(route && { route }),
     ...(transit && { transit }),
     ...(style && { style }),
-  }, null, 2)}\n`;
+    ...(city && { city: own ? { ...city, data: { own: '__city_data__' } } : city }),
+  }, null, 2);
+  return `${own ? text.replace('"__city_data__"', () => JSON.stringify(own)) : text}\n`;
 }
 
 /** Check a whole file before anything is changed. home: the packaged map's meta.
@@ -114,6 +118,10 @@ export function readProject(text, home) {
     try { Object.assign(poster, validateStyle(file.style, { strict: true })); } catch (err) { bad(err.message); }
   }
 
+  if (Object.hasOwn(file, 'city') && file.city !== null) {
+    try { poster.city = validateCity(file.city, { strict: true }); } catch (err) { bad(err.message); }
+  }
+
   if (![v.lat, v.lon, v.half].every(Number.isFinite) || Math.abs(v.lat) > 90 || Math.abs(v.lon) > 180) bad('Its map position is damaged.');
   const view = { lat: v.lat, lon: v.lon, half: v.half };
   if (where === null) {
@@ -123,7 +131,7 @@ export function readProject(text, home) {
     return { poster, view, place: null };
   }
   if (!isObject(where) || ![where.label, where.country].every((s) => typeof s === 'string' && s.length <= 300)) bad('Its place is damaged.');
-  const isRegional = where.regional === true && Boolean(poster.transit);
+  const isRegional = where.regional === true && Boolean(poster.transit || poster.city);
   const maxHalf = isRegional ? REGIONAL_MAX_HALF : LIVE_MAX_HALF;
   if (Math.abs(v.lat) > 85.001 || v.half < MIN_HALF || v.half > maxHalf) bad('Its map position is out of range.');
   return {

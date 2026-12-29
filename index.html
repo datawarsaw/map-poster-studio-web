@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' blob: data:; connect-src 'self' https://tiles.openfreemap.org https://s3.amazonaws.com; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' blob: data:; connect-src 'self' https://tiles.openfreemap.org https://s3.amazonaws.com https://overpass-api.de https://overpass.kumi.systems; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <title>Cartographication: turn places into art</title>
 <meta name="description" content="Search for any place in the world, frame its streets, set the title and colours, and download a print-ready PNG, PDF or SVG.">
@@ -183,6 +183,46 @@
           <button type="button" class="quiet" id="transit-remove">Remove transit</button>
         </div>
         <input id="transit-file" type="file" accept=".zip,application/zip" aria-label="GTFS ZIP file" hidden>
+      </section>
+
+      <section aria-labelledby="h-city" id="city-section">
+        <h2 id="h-city">Architectural &amp; City Art</h2>
+        <p class="note">Axonometric posters of real OpenStreetMap buildings. Warsaw and Helsinki are packaged; for any other place the area around the map centre is asked from a public <a href="https://wiki.openstreetmap.org/wiki/Overpass_API">Overpass</a> server, which then sees those coordinates and your internet address.</p>
+        <div class="pair">
+          <button type="button" id="city-open-warsaw">Warsaw · Śródmieście</button>
+          <button type="button" id="city-open-helsinki">Helsinki · centre</button>
+        </div>
+        <label class="field"><span>Area around the map centre</span><select id="city-size"></select></label>
+        <button type="button" id="city-build">Build from the current map centre</button>
+        <p class="note" id="city-note" role="status"></p>
+        <div id="city-editor" hidden>
+          <label class="field"><span>Style</span><select id="city-style"></select></label>
+          <label class="field"><span>Rotation (<output id="city-yaw-out">30°</output>)</span><input id="city-yaw" type="range" min="0" max="359" step="1" value="30"></label>
+          <div class="pair">
+            <button type="button" id="city-turn-left">Turn 45° left</button>
+            <button type="button" id="city-turn-right">Turn 45° right</button>
+          </div>
+          <label class="field"><span>Tilt (<output id="city-pitch-out">40°</output>)</span><input id="city-pitch" type="range" min="20" max="75" step="1" value="40"></label>
+          <label class="field"><span>Sun direction (<output id="city-sun-az-out">225°</output> from north)</span><input id="city-sun-az" type="range" min="0" max="359" step="1" value="225"></label>
+          <label class="field"><span>Sun height (<output id="city-sun-alt-out">38°</output>)</span><input id="city-sun-alt" type="range" min="10" max="80" step="1" value="38"></label>
+          <label class="field"><span>Frame radius (<output id="city-radius-out">250 m</output>)</span><input id="city-radius" type="range" min="40" max="700" step="5" value="250"></label>
+          <label class="field"><span>Frame shape</span><select id="city-shape"><option value="circle">Round</option><option value="square">Square</option></select></label>
+          <div class="checks">
+            <label class="check"><input id="city-shadows" type="checkbox" checked><span>Ground shadows</span></label>
+            <label class="check"><input id="city-marks" type="checkbox" checked><span>Stripe estimated heights</span></label>
+            <label class="check"><input id="city-legend" type="checkbox" checked><span>Height key on the poster</span></label>
+          </div>
+          <label class="field"><span>Highlighted building (or tap one on the poster)</span><select id="city-building"></select></label>
+          <label class="field"><span>Highlight colour</span><select id="city-highlight"></select></label>
+          <div id="city-selected" hidden>
+            <p class="note" id="city-selected-text"></p>
+            <p class="note"><a id="city-selected-link" href="https://www.openstreetmap.org/" rel="noopener" target="_blank">This building on OpenStreetMap</a></p>
+            <button type="button" id="city-frame-selected">Frame this building</button>
+          </div>
+          <p class="note" id="city-stats"></p>
+          <p class="note">Heights come from the <code>height</code> tag, or else floors × 3 m (striped); buildings with neither are drawn flat with a dashed outline. Roofs are drawn flat, the ground is level and shadows fall on the ground only.</p>
+          <button type="button" class="quiet" id="city-leave">Leave City art</button>
+        </div>
       </section>
 
       <section aria-labelledby="h-layout">

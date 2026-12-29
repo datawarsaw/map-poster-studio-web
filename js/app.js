@@ -6,7 +6,7 @@ import { TRANSIT_PRESETS } from '../gallery/transit-presets.js';
 import { PRESETS } from '../gallery/presets.js';
 import {
   SIZES, THEMES, LETTERING, LAYOUTS, LAYERS, MIN_HALF, REGIONAL_MAX_HALF, loadData, layout, clampView, draw, canvasPen,
-  terrainScene, toLatLon, fromLatLon, missingGlyphs, scaleOf, coordinates, simplify, frameFor, WIDEST_BOX, themeOf, setLine,
+  terrainScene, glyph, toLatLon, fromLatLon, missingGlyphs, scaleOf, coordinates, simplify, frameFor, WIDEST_BOX, themeOf, setLine,
 } from './scene.js';
 import { makePNG, makePDF, makePrintPDF, makeSVG, makeSVGFile, pixelSize } from './export.js';
 import { PRINT_SIZES, ROOMS, FRAMES, DEFAULT_CUSTOM_ZONE, clampCustomZone, checkImageResolution, renderWallMockup, exportMockupPNG } from './mockup.js';
@@ -34,6 +34,9 @@ import { getMountainPreset, SUMMIT_SERIES } from './mountains.js';
 import {
   DEFAULT_OUTDOOR, validateOutdoor, computeOutdoorMetrics, formatOutdoorStatsLine,
 } from './outdoor.js';
+import { validateCity, cityData, drawCity } from './city-scene.js';
+import { CITY_FRAMES, loadPackaged } from './city-data.js';
+import { setupCity } from './city-ui.js';
 import {
   loadGtfsZip, buildTransit, validateTransit, transitBox, transitSummary,
   ROUTE_TYPES, TRANSIT_STYLES, TransitError, MAX_ZIP_BYTES, MAX_ROUTES,
@@ -53,17 +56,18 @@ const PLACES = [ // name, lat, lon, half width in metres
   ['Whole city', 52.2350, 21.0150, 12500, 'Miasto stołeczne'],
 ];
 const DEFAULTS = {
+  city: null,
   title: 'Warszawa', subtitle: 'Śródmieście', autoSubtitle: true, layout: 'gallery', lettering: 'didone', theme: 'ivory',
   size: 'a3', landscape: false, border: true, marker: false, dpi: 300, lat: 52.2330, lon: 21.0160, half: 3000,
   story: null, places: [], travel: null, typography: null, route: null, transit: null, palette: null, hidden: [],
   topo: null, outdoor: null,
 };
-const PLAIN = { places: [], travel: null, typography: null, route: null, transit: null, palette: null, hidden: [], topo: null, outdoor: null }; // what a project without them means
+const PLAIN = { city: null, places: [], travel: null, typography: null, route: null, transit: null, palette: null, hidden: [], topo: null, outdoor: null }; // what a project without them means
 const ROUTE_NAME = 'My route'; // title and place name when a route leads somewhere new
 
 // home: the packaged Warsaw map, always there. data: the map on screen, null while there is none.
 // place: the live place being shown or fetched, null for Warsaw. Only one of the two maps is ever drawn.
-let home, data = null, place = null, state, picker, exporting = false, myStudio = null, updater = null, placesUi = null, typoUi = null, topoUi = null, outdoorUi = null;
+let home, data = null, place = null, state, picker, exporting = false, myStudio = null, updater = null, placesUi = null, typoUi = null, topoUi = null, outdoorUi = null, cityUi = null;
 
 /* ---------- state ---------- */
 
@@ -71,7 +75,7 @@ function restore() {
   let saved = {};
   try { saved = JSON.parse(localStorage.getItem(STORE)) || {}; } catch { /* private mode or damaged entry */ }
   const s = { ...DEFAULTS };
-  for (const k in s) if (!['story', 'places', 'travel', 'typography', 'route', 'transit', 'palette', 'hidden', 'topo', 'outdoor'].includes(k) && typeof saved[k] === typeof s[k]) s[k] = saved[k];
+  for (const k in s) if (!['story', 'places', 'travel', 'typography', 'route', 'transit', 'palette', 'hidden', 'topo', 'outdoor', 'city'].includes(k) && typeof saved[k] === typeof s[k]) s[k] = saved[k];
   s.story = validateStory(saved.story, { strict: false });
   s.places = validatePlaces(saved.places, { strict: false });
   s.travel = validateTravel(saved.travel, { strict: false });
@@ -80,6 +84,7 @@ function restore() {
   s.transit = validateTransit(saved.transit);
   s.topo = serializeTopo(saved.topo);
   s.outdoor = validateOutdoor(saved.outdoor);
+  s.city = validateCity(saved.city);
   Object.assign(s, validateStyle(saved.style));
   if (!Object.hasOwn(SIZES, s.size)) s.size = DEFAULTS.size;
   if (!Object.hasOwn(THEMES, s.theme)) s.theme = DEFAULTS.theme;
@@ -90,7 +95,7 @@ function restore() {
   if (![150, 300].includes(s.dpi)) s.dpi = DEFAULTS.dpi;
   const p = saved.place;
   if (p && Number.isFinite(p.lat) && Number.isFinite(p.lon) && Math.abs(p.lat) <= 90 && Math.abs(p.lon) <= 180) {
-    place = { lat: p.lat, lon: p.lon, label: String(p.label ?? ''), country: String(p.country ?? ''), ...(p.regional === true && s.transit && { regional: true }) };
+    place = { lat: p.lat, lon: p.lon, label: String(p.label ?? ''), country: String(p.country ?? ''), ...(p.regional === true && (s.transit || s.city) && { regional: true }) };
   }
   return s;
 }
@@ -104,10 +109,10 @@ const withXY = ({ lat, lon, ...s }) => {
 const centre = () => (data ? toLatLon(data.meta.origin, state.cx, state.cy) : [aim.lat, aim.lon]);
 
 function save() {
-  const { cx, cy, story, places, travel, typography, route, transit, palette, hidden, topo, outdoor, ...rest } = state, [lat, lon] = centre();
+  const { cx, cy, story, places, travel, typography, route, transit, palette, hidden, topo, outdoor, city, ...rest } = state, [lat, lon] = centre();
   const cleanTopo = serializeTopo(topo), cleanOutdoor = validateOutdoor(outdoor);
   const cleanStory = serializeStory(story), cleanPlaces = serializePlaces(places), cleanTravel = serializeTravel(travel), cleanTypo = serializeTypography(typography), style = serializeStyle(state);
-  try { localStorage.setItem(STORE, JSON.stringify({ ...rest, lat, lon, place, ...(cleanStory && { story: cleanStory }), ...(cleanPlaces && { places: cleanPlaces }), ...(cleanTravel && { travel: cleanTravel }), ...(cleanTypo && { typography: cleanTypo }), ...(route && { route }), ...(transit && { transit }), ...(cleanTopo && { topo: cleanTopo }), ...(cleanOutdoor && { outdoor: cleanOutdoor }), ...(style && { style }) })); } catch { /* still usable unsaved */ }
+  try { localStorage.setItem(STORE, JSON.stringify({ ...rest, lat, lon, place, ...(cleanStory && { story: cleanStory }), ...(cleanPlaces && { places: cleanPlaces }), ...(cleanTravel && { travel: cleanTravel }), ...(cleanTypo && { typography: cleanTypo }), ...(route && { route }), ...(transit && { transit }), ...(cleanTopo && { topo: cleanTopo }), ...(cleanOutdoor && { outdoor: cleanOutdoor }), ...(city && { city }), ...(style && { style }) })); } catch { /* still usable unsaved */ }
   myStudio?.scheduleAutosave();
 }
 
@@ -119,6 +124,7 @@ function set(change, { moving = false } = {}) {
   const v = clampView(state, data.meta);
   Object.assign(state, { half: v.half, cx: v.cx, cy: v.cy });
   if (moving) $('place').value = $('street-note').textContent = '';
+  if (state.city) Object.assign(state, cityCentre(state.city)); // the sheet's coordinates are the frame's
   syncOutputs(v.max);
   const reframes = ['cx', 'cy', 'half', 'size', 'landscape', 'layout', 'border', 'route', 'travel', 'outdoor']; // the last three: room for the card
   if (state.topo?.enabled && reframes.some((k) => k in change)) topoUi?.ensureDem(false);
@@ -138,7 +144,7 @@ function setLayout(layout) {
 function syncOutputs(max) {
   drawMinis();
   syncExport();
-  $('span').disabled = !data;
+  $('span').disabled = !data || Boolean(state.city); // City art has its own width
   const km = (state.half * layout(state).zoom * 2) / 1000, text = `${km < 10 ? km.toFixed(1) : Math.round(km)} km`;
   if (data) $('span').value = (100 * Math.log(state.half / MIN_HALF)) / Math.log(max / MIN_HALF);
   $('span').setAttribute('aria-valuetext', text);
@@ -152,6 +158,7 @@ function syncOutputs(max) {
   syncStory();
   syncRoute();
   outdoorUi?.note();
+  cityUi?.sync();
   syncTransit();
   syncStyle();
   for (const o of $('dpi').options) {
@@ -184,10 +191,27 @@ function fit() {
   return { L, scale: w / L.w };
 }
 
+/** The city model as last drawn on screen. Thousands of walls take a while, and typing a title or
+ *  changing the lettering does not move any of them. */
+const model = document.createElement('canvas');
+let modelKey = '', modelData = null;
+function cityLayer(L, scale) {
+  const src = cityData(state.city), key = JSON.stringify([{ ...state.city, data: null }, L.map, L.u, scale, canvas.width, canvas.height]);
+  if (key !== modelKey || src !== modelData) {
+    model.width = canvas.width; model.height = canvas.height;
+    drawCity(canvasPen(model.getContext('2d'), scale), state.city, src, L, { setLine, glyph, face: data.type.text });
+    modelKey = key; modelData = src;
+  }
+  ctx.save();
+  ctx.setTransform(1, 0, 0, 1, 0, 0);
+  ctx.drawImage(model, 0, 0);
+  ctx.restore();
+}
+
 function render(quick) {
   if (!data) return;
   const { L, scale } = fit();
-  if (quick && cached && cached.scale === scale && cached.layout === state.layout) {
+  if (quick && !state.city && cached && cached.scale === scale && cached.layout === state.layout) {
     // While the map is moving, slide the last full drawing; redraw when it rests.
     const k = cached.half / state.half, m = L.map, T = themeOf(state), mm = m.w / 2 / (state.half * L.zoom);
     ctx.setTransform(1, 0, 0, 1, 0, 0);
@@ -204,10 +228,17 @@ function render(quick) {
     draw(canvasPen(ctx, scale), state, data, null, { skipMap: true });
     return;
   }
+  if (quick && state.city) { // a lighter drawing while a control moves; the full one follows
+    draw(canvasPen(ctx, scale), state, data, null, { draft: true });
+    cached = null;
+    return;
+  }
   const t = performance.now();
   // The dot and story marker stay live above the cached map drawing.
-  const whole = Boolean(terrain()); // there the points are laid out together, with the drawing
-  draw(canvasPen(ctx, scale), whole ? state : { ...state, marker: false, story: null }, data);
+  const whole = Boolean(terrain() || state.city); // there the points are laid out together, with the drawing
+  const pen = canvasPen(ctx, scale);
+  if (state.city && cityData(state.city)) pen.cityLayer = () => cityLayer(L, scale);
+  draw(pen, whole ? state : { ...state, marker: false, story: null }, data);
   // The sheet can end inside the last row and column. Fill them last: a larger sheet fill first would
   // let the graphics card round pixels elsewhere differently from one repaint to the next.
   ctx.setTransform(1, 0, 0, 1, 0, 0);
@@ -297,6 +328,7 @@ function makeRegionalMap(view) {
 function describe() {
   gap = false;
   const { live, regional, snapshot, hasStreets } = data.meta;
+  if (state.city) return mapNote('');
   if (regional) return mapNote('Regional view: wide transit network drawn on a neutral vector canvas (no street tiles fetched).');
   if (!live) return mapNote('');
   if (hasStreets === false) return mapNote('No streets are mapped here, so the poster shows only land and water.');
@@ -363,7 +395,7 @@ function showHome(lat, lon) {
 function goHome() {
   partStory(DEFAULTS.lat, DEFAULTS.lon);
   const { title, subtitle, autoSubtitle, half, lat, lon } = DEFAULTS;
-  Object.assign(state, { title, subtitle, autoSubtitle, half });
+  Object.assign(state, { title, subtitle, autoSubtitle, half, city: null });
   syncInputs();
   picker.clear(); picker.show(null);
   $('place').value = '0'; $('street').value = $('street-note').textContent = '';
@@ -376,7 +408,7 @@ const leave = () => { goHome(); $('frame').focus({ preventScroll: true }); }; //
 function choosePlace(next) {
   partStory(next.lat, next.lon);
   const neat = (s, max) => [...simplify(home.type, s)].slice(0, max).join('').trim();
-  Object.assign(state, { title: neat(next.label, 40), subtitle: neat(next.country, 60), autoSubtitle: true, half: DEFAULTS.half });
+  Object.assign(state, { title: neat(next.label, 40), subtitle: neat(next.country, 60), autoSubtitle: true, half: DEFAULTS.half, city: null });
   syncInputs();
   $('place').value = $('street').value = $('street-note').textContent = '';
   say('');
@@ -447,11 +479,16 @@ function onPlace(x, y, place) {
 /** Ground half-width the map window shows: state.half, or more where a profile card takes room from it. */
 const shown = () => state.half * layout(state).zoom;
 
-function pan(dx, dy) { if (data) set({ cx: state.cx + dx * shown(), cy: state.cy + dy * shown() }, { moving: true }); }
+function pan(dx, dy) {
+  if (!data) return;
+  if (state.city) return cityUi.pan(dx, dy);
+  set({ cx: state.cx + dx * shown(), cy: state.cy + dy * shown() }, { moving: true });
+}
 
 /** Zoom by a factor, keeping the point (fx, fy), in map half-widths from the centre, where it is. */
 function zoom(factor, fx = 0, fy = 0) {
   if (!data) return;
+  if (state.city) return cityUi.zoom(factor);
   const old = state.half, { max } = clampView(state, data.meta);
   const half = Math.min(max, Math.max(MIN_HALF, old * factor));
   const f = layout(state).zoom;
@@ -490,11 +527,23 @@ function setupFraming() {
     }
     el.setPointerCapture(e.pointerId);
     pointers.set(e.pointerId, at(e));
+    press = state.city && pointers.size === 1 ? { id: e.pointerId, x: e.clientX, y: e.clientY } : null;
+  });
+  let press = null;
+  el.addEventListener('pointerup', (e) => {
+    if (!press || press.id !== e.pointerId) return;
+    const { x, y } = press;
+    press = null;
+    if (!state.city || Math.hypot(e.clientX - x, e.clientY - y) > 6) return;
+    const r = canvas.getBoundingClientRect(), L = layout(state);
+    cityUi.tap(((e.clientX - r.left) / r.width) * L.w, ((e.clientY - r.top) / r.height) * L.h, L);
   });
   el.addEventListener('pointermove', (e) => {
     const was = pointers.get(e.pointerId);
     if (!was) return;
     const now = at(e), other = [...pointers].find(([id]) => id !== e.pointerId)?.[1];
+    if (press && Math.hypot(e.clientX - press.x, e.clientY - press.y) <= 6) return; // still a tap
+    press = null;
     pointers.set(e.pointerId, now);
     if (!other) return pan(was[0] - now[0], was[1] - now[1]);
     const mid = (p) => [(p[0] + other[0]) / 2, (p[1] + other[1]) / 2], a = mid(was), b = mid(now);
@@ -531,6 +580,7 @@ function setupFraming() {
 const fold = (s) => s.normalize('NFD').replace(/\p{M}/gu, '').replace(/[łŁ]/g, 'l').toLowerCase().trim();
 
 function goTo(name, x, y, half) {
+  state.city = null;
   $('street-note').textContent = '';
   const change = { cx: x, cy: y, half };
   if (state.autoSubtitle) $('subtitle').value = change.subtitle = name;
@@ -603,7 +653,7 @@ function drawMinis() {
   if (key === miniKey) return;
   miniKey = key;
   for (const c of document.querySelectorAll('#layouts canvas')) {
-    const s = { ...state, layout: c.dataset.layout, marker: false, route: null, half: 1700, cx: 0, cy: 0 }, L = layout(s);
+    const s = { ...state, layout: c.dataset.layout, marker: false, route: null, city: null, topo: null, half: 1700, cx: 0, cy: 0 }, L = layout(s);
     c.width = 264; c.height = Math.round((264 * L.h) / L.w);
     draw({ ...canvasPen(c.getContext('2d', { alpha: false }), 264 / L.w), px: L.w / 264 }, s, { type: home.type, layers: MINI, meta: { origin: home.meta.origin } });
   }
@@ -820,7 +870,7 @@ function adoptRoute({ route, travel, view, from }, map) {
   backUp();
   stopLoading();
   put = nudged = null;
-  Object.assign(state, { route, travel, half: view.half }, lost && { story: null },
+  Object.assign(state, { route, travel, half: view.half, city: null }, lost && { story: null },
     (!same || fresh) && { subtitle: routeLength(route), autoSubtitle: true }, !same && { title: ROUTE_NAME });
   aim = { lat: view.lat, lon: view.lon };
   if (from === 'home') showHome(view.lat, view.lon);
@@ -998,7 +1048,7 @@ function adoptTransit({ transit, view, from }, map) {
   stopLoading();
   put = nudged = null;
   const sub = from === 'regional' ? `${transitSummary(transit)} · Regional` : transitSummary(transit);
-  Object.assign(state, { transit, half: view.half }, lost && { story: null },
+  Object.assign(state, { transit, half: view.half, city: null }, lost && { story: null },
     (!same || fresh || from === 'regional') && { subtitle: sub, autoSubtitle: true }, !same && { title: titleName.slice(0, 40) });
   aim = { lat: view.lat, lon: view.lon };
   if (from === 'regional') {
@@ -1452,6 +1502,7 @@ function download(blob, name) {
 /** Why the poster cannot be saved right now, or ''. */
 function notReady() {
   if (!data) return 'There is no map to save yet.';
+  if (state.city && !cityData(state.city)) return 'The buildings are still loading. Try again in a moment.';
   if (!covers(data, state)) return stuck ? 'Part of the frame has no map yet. Try loading it again, or move back.' : 'The rest of the map is still loading. Try again in a moment.';
   return '';
 }
@@ -2221,7 +2272,14 @@ function applyPreset(preset) {
   picker.clear();
   $('street').value = $('street-note').textContent = '';
   say('');
-  if (atHome(home, view.lat, view.lon, state)) showHome(view.lat, view.lon);
+  if (next?.regional) { // a neutral canvas: transit across a region, or City art; no street tiles
+    stopLoading();
+    place = next;
+    aim = { lat: view.lat, lon: view.lon };
+    showMap(makeRegionalMap(view));
+    set({ cx: 0, cy: 0 });
+    describe();
+  } else if (atHome(home, view.lat, view.lon, state)) showHome(view.lat, view.lon);
   else goLive(next);
   picker.show(place);
   markDistrict();
@@ -3010,6 +3068,55 @@ function setupOutdoor() {
   return { sync, note: () => updateNote(validateOutdoor(state.outdoor) || DEFAULT_OUTDOOR) };
 }
 
+/* ---------- city art (P15) ---------- */
+
+/** The frame's centre as the studio measures it, from the map on screen. */
+function cityCentre(city) {
+  const [cx, cy] = fromLatLon(data.meta.origin, city.lat, city.lon);
+  return { cx, cy };
+}
+
+/** Put a city frame on the poster, as a preset would: the paper and lettering stay, the rest is backed up. */
+function enterCity(city, { title, subtitle, country }) {
+  backUp();
+  clearPreset();
+  stopLoading();
+  put = nudged = null;
+  Object.assign(state, PLAIN, { city, title, subtitle, autoSubtitle: false, half: Math.max(MIN_HALF, city.radius) });
+  aim = { lat: city.lat, lon: city.lon };
+  place = { ...aim, label: title, country, regional: true };
+  showMap(makeRegionalMap({ lat: city.lat, lon: city.lon, half: state.half })); // no street tiles are fetched
+  set({ cx: 0, cy: 0 });
+  describe();
+  syncInputs();
+  placesUi?.refresh(); typoUi?.sync(); topoUi?.sync(); outdoorUi?.sync();
+  picker.clear(); picker.show(place);
+  $('place').value = $('street').value = $('street-note').textContent = '';
+  showBackup('City art opened. Your previous poster is backed up.');
+  say(`City art: ${title} ${subtitle}.`.trim());
+}
+
+const cityApp = {
+  city: () => state.city,
+  update(patch, options) {
+    if (!state.city) return;
+    const next = validateCity({ ...state.city, ...patch });
+    if (next) set({ city: next }, options);
+  },
+  enter: enterCity,
+  leave() {
+    const { lat, lon } = state.city;
+    state.city = null;
+    place = { lat, lon, label: state.title, country: '' };
+    goLive(place, lat, lon);
+    syncInputs();
+    say('Back to the street map of this place.');
+  },
+  centre: () => centre(),
+  say,
+  redraw() { syncOutputs(); schedule(false); },
+};
+
 async function start() {
   const offerRetry = (text) => {
     $('loading').replaceChildren(`${text} `, button('Try again', () => location.reload()));
@@ -3042,7 +3149,7 @@ async function start() {
   if (preset) showPresetBanner(preset);
   syncInputs();
   markDistrict();
-  setupControls(); setupStories(); placesUi = setupPlaces(); setupMemoryTemplates(placesUi); typoUi = setupTypography(); topoUi = setupTopo(); outdoorUi = setupOutdoor(); setupRoute(); setupTransit(); setupFraming(); setupStreets(); setupProjects(); setupExport(); setupPrintStudio();
+  setupControls(); setupStories(); placesUi = setupPlaces(); setupMemoryTemplates(placesUi); typoUi = setupTypography(); topoUi = setupTopo(); outdoorUi = setupOutdoor(); cityUi = setupCity(cityApp); setupRoute(); setupTransit(); setupFraming(); setupStreets(); setupProjects(); setupExport(); setupPrintStudio();
   myStudio = mountMyStudio({
     getCurrentProject: () => ({
       projectJson: projectText(state, ...centre(), place),
@@ -3056,7 +3163,9 @@ async function start() {
       const c = document.createElement('canvas');
       c.width = Math.max(1, Math.round(w * sc));
       c.height = Math.max(1, Math.round(h * sc));
-      draw(canvasPen(c.getContext('2d', { alpha: false }), sc), state, data);
+      // A city model is slow to draw again; the screen already shows it.
+      if (state.city && canvas.width) c.getContext('2d', { alpha: false }).drawImage(canvas, 0, 0, c.width, c.height);
+      else draw(canvasPen(c.getContext('2d', { alpha: false }), sc), state, data);
       return c.toDataURL('image/webp', 0.78);
     },
     applyProject: (json) => {
@@ -3107,6 +3216,9 @@ async function start() {
     }
   }
   new ResizeObserver(() => { if (data) schedule(false); }).observe($('wall'));
+  // The packaged city frames are in the offline cache anyway; with them in memory, saved city posters
+  // draw at once wherever they are shown (My Studio, mockups, collections).
+  setTimeout(() => { for (const id of Object.keys(CITY_FRAMES)) loadPackaged(id).catch(() => {}); }, 1500);
   setupOffline();
 }
 start();
