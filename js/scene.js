@@ -4,7 +4,7 @@
 import { drawStory } from './story.js';
 import { drawPlaces } from './places.js';
 import { drawTravelOverlay } from './travel-story.js';
-import { drawTypographyOverlay } from './typography.js';
+import { drawTypographyOverlay, getCustomFontFace, makeCustomFaceAdapter, getTitleOffset } from './typography.js';
 import { drawRoute } from './route.js';
 import { drawTransit } from './transit.js';
 import { recolour, GROUPS } from './style.js';
@@ -177,7 +177,7 @@ export function simplify(type, text) {
   }).join('');
 }
 
-function setLine(face, str, track) {
+export function setLine(face, str, track) {
   const run = [];
   let x = 0, prev = '';
   for (const c of str.normalize('NFC')) {
@@ -390,9 +390,17 @@ function drawMap(pen, state, data, map, view, T, pageW, right = map.x + map.w) {
   if (state.route) drawRoute(pen, state.route, { origin: data.meta.origin, X, Y, k, v, u: layout(state).u, T });
 }
 
+const titleFaceOf = (state, data) => {
+  const base = data.type[state.lettering];
+  const customName = state?.typography?.customFontName;
+  const custom = customName ? getCustomFontFace(customName) : null;
+  return custom ? makeCustomFaceAdapter(custom, base) : base;
+};
+
 /** One line of lettering, no wider than max. align: 0 starts at x, 0.5 is centred on it, 1 ends there. */
 const liner = (pen, data, T) => (font, str, track, size, max, x, y, align = 0) => {
-  const t = setLine(data.type[font], str, track);
+  const face = typeof font === 'string' ? data.type[font] : font;
+  const t = setLine(face, str, track);
   const s = Math.min(size, t.width ? max / t.width : size), f = s / t.upm;
   const x0 = x - t.width * s * align;
   for (const [dx, path] of t.run) glyph(pen, path, x0 + dx * f, y, f);
@@ -430,10 +438,11 @@ function drawTitle(pen, set, F, T, x, y, align) {
 /** Everything on one axis: spaced capitals, the line beneath, coordinates, and the small print at the foot. */
 function galleryText(pen, state, data, L, T) {
   const { u, m, w, h, map, tall } = L, line = liner(pen, data, T), mid = w / 2, inner = w - 2 * m;
-  const F = data.type[state.lettering], track = { didone: 0.13, grotesk: 0.17, condensed: 0.2 }[state.lettering];
+  const [tox, toy] = getTitleOffset(state);
+  const F = titleFaceOf(state, data), track = { didone: 0.13, grotesk: 0.17, condensed: 0.2 }[state.lettering];
   const foot = map.y + map.h, at = (portrait, other) => foot + (tall ? portrait : other) * u;
   const set = setTitle(F, capitals(F, state.title), track, (tall ? 6.4 : 5.4) * u, inner, (tall ? 9.8 : 8) * u, 1.4 * u);
-  drawTitle(pen, set, F, T, mid, at(15.6, 12.4) - set.lift, 0.5);
+  drawTitle(pen, set, F, T, mid + tox, at(15.6, 12.4) - set.lift + toy, 0.5);
 
   const sub = capitals(data.type.text, state.subtitle.trim()), [lat, lon] = toLatLon(data.meta.origin, state.cx, state.cy);
   if (sub) line('text', sub, 0.2, 2.2 * u, inner * 0.9, mid, at(20.8, 17), 0.5);
@@ -451,7 +460,8 @@ function galleryText(pen, state, data, L, T) {
 /** A masthead: fine rule, small facts on an uneven two-column grid, white space, then the title at full size. */
 function editorialText(pen, state, data, L, T) {
   const { u, m, w, h, map, tall, head } = L, line = liner(pen, data, T), inner = w - 2 * m;
-  const F = data.type[state.lettering], { caps } = LETTERING[state.lettering];
+  const [tox, toy] = getTitleOffset(state);
+  const F = titleFaceOf(state, data), { caps } = LETTERING[state.lettering];
   const track = { didone: -0.015, grotesk: 0, condensed: 0.005 }[state.lettering];
   rect(pen, m, m, inner, 0.14 * u); pen.fill(T.text);
 
@@ -462,7 +472,7 @@ function editorialText(pen, state, data, L, T) {
 
   const base = head - (tall ? 4.6 : 3.8) * u, room = base - (first + (tall ? 6.4 : 5) * u);
   const set = setTitle(F, caps ? capitals(F, state.title) : state.title, track, (tall ? 11 : 8.4) * u, inner, room, (tall ? 2.4 : 1.8) * u);
-  drawTitle(pen, set, F, T, m, base - set.lift, 0); // letters like the y of Kyoto keep clear of the map
+  drawTitle(pen, set, F, T, m + tox, base - set.lift + toy, 0); // letters like the y of Kyoto keep clear of the map
 
   const y = map.y + map.h + (tall ? 4.2 : 3.6) * u;
   drawCredit(pen, data, T, 1.25 * u, inner * 0.8, m, y, state);
@@ -473,13 +483,14 @@ const TEXT = { gallery: galleryText, editorial: editorialText };
 
 function classicText(pen, state, data, L, T) {
   const { u, m, w, h } = L, face = LETTERING[state.lettering];
+  const [tox, toy] = getTitleOffset(state);
   const top = h - 28 * u, inner = w - 2 * m, line = liner(pen, data, T);
   const title = face.caps ? state.title.toLocaleUpperCase('pl') : state.title;
-  const F = data.type[state.lettering], full = (9.2 * u * F.upm) / F.cap;
+  const F = titleFaceOf(state, data), full = (9.2 * u * F.upm) / F.cap;
   const set = setLine(F, title, face.track), size = Math.min(full, set.width ? inner / set.width : full);
   // Tails longer than the gap (Kyoto, Nagoya) lift the title off the line beneath.
   const lift = state.subtitle ? Math.min(2.6 * u, Math.max(0, (depth(set.run) * size) / F.upm - 2.2 * u)) : 0;
-  line(state.lettering, title, face.track, full, inner, m, top + 13.6 * u - lift);
+  line(F, title, face.track, full, inner, m + tox, top + 13.6 * u - lift + toy);
 
   const [lat, lon] = toLatLon(data.meta.origin, state.cx, state.cy);
   line('text', state.subtitle, 0.01, 3 * u, inner * 0.6, m, top + 18.6 * u);

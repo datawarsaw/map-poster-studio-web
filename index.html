@@ -214,7 +214,7 @@
 
       <section aria-labelledby="h-typo" id="typo-section">
         <h2 id="h-typo">Creative Typography</h2>
-        <p class="note">Add curved banner text, ornamental coordinates or a local TTF/OTF font. Local fonts stay strictly in this browser (never uploaded); check your font’s embedding rights before printing.</p>
+        <p class="note">Add curved banner text, ornamental coordinates or a local TTF/OTF font. Drag the banner or title directly on the poster (mouse or touch) to reposition. Local fonts stay strictly in this browser (never uploaded); check your font’s embedding rights before printing.</p>
         <label class="field"><span>Composition</span>
           <select id="typo-composition">
             <option value="classic">Standard</option>
@@ -237,8 +237,12 @@
           <input id="typo-arc-curve" type="range" min="-100" max="100" step="2" value="0">
         </label>
         <div class="pair">
-          <label class="field"><span>Offset X (mm)</span><input id="typo-off-x" type="number" min="-80" max="80" step="1" value="0"></label>
-          <label class="field"><span>Offset Y (mm)</span><input id="typo-off-y" type="number" min="-80" max="80" step="1" value="0"></label>
+          <label class="field"><span>Banner X (mm)</span><input id="typo-off-x" type="number" min="-80" max="80" step="0.5" value="0"></label>
+          <label class="field"><span>Banner Y (mm)</span><input id="typo-off-y" type="number" min="-80" max="80" step="0.5" value="0"></label>
+        </div>
+        <div class="pair">
+          <label class="field"><span>Title X (mm)</span><input id="typo-title-off-x" type="number" min="-80" max="80" step="0.5" value="0"></label>
+          <label class="field"><span>Title Y (mm)</span><input id="typo-title-off-y" type="number" min="-80" max="80" step="0.5" value="0"></label>
         </div>
         <div class="pair">
           <button type="button" id="typo-font-btn">Load local TTF/OTF…</button>

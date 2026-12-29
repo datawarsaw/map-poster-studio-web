@@ -6,7 +6,7 @@ import { TRANSIT_PRESETS } from '../gallery/transit-presets.js';
 import { PRESETS } from '../gallery/presets.js';
 import {
   SIZES, THEMES, LETTERING, LAYOUTS, LAYERS, MIN_HALF, REGIONAL_MAX_HALF, loadData, layout, clampView, draw, canvasPen,
-  toLatLon, fromLatLon, missingGlyphs, scaleOf, coordinates, simplify, frameFor, WIDEST_BOX, themeOf,
+  toLatLon, fromLatLon, missingGlyphs, scaleOf, coordinates, simplify, frameFor, WIDEST_BOX, themeOf, setLine,
 } from './scene.js';
 import { makePNG, makePDF, makePrintPDF, makeSVG, makeSVGFile, pixelSize } from './export.js';
 import { PRINT_SIZES, ROOMS, FRAMES, DEFAULT_CUSTOM_ZONE, clampCustomZone, checkImageResolution, renderWallMockup, exportMockupPNG } from './mockup.js';
@@ -23,7 +23,9 @@ import {
   parseTravelFile, validateTravel, serializeTravel, formatTravelStats, TravelError, MAX_TRAVEL_BYTES,
 } from './travel-story.js';
 import {
-  validateFontBuffer, validateTypography, serializeTypography,
+  validateFontBuffer, parseCustomFont, checkFontMissingGlyphs,
+  setCustomFontFace, getCustomFontFace, clearCustomFontFace,
+  validateTypography, serializeTypography, hitTestTypography, OFFSET_LIMIT,
 } from './typography.js';
 import {
   loadGtfsZip, buildTransit, validateTransit, transitBox, transitSummary,
@@ -2452,51 +2454,69 @@ function setupTypography() {
   const compSel = $('typo-composition'), coordSel = $('typo-coord-style');
   const arcIn = $('typo-arc-text'), curveIn = $('typo-arc-curve');
   const offXIn = $('typo-off-x'), offYIn = $('typo-off-y');
+  const titleOffXIn = $('typo-title-off-x'), titleOffYIn = $('typo-title-off-y');
   const fontBtn = $('typo-font-btn'), fontFile = $('typo-font-file'), resetBtn = $('typo-reset');
+  const frameEl = $('frame');
   const noteEl = $('typo-note');
   if (!compSel) return null;
 
   let loadedFontName = '';
+  const defaultTypo = () => ({
+    composition: 'classic', coordStyle: 'plain', arcText: '', arcCurve: 0,
+    offsetX: 0, offsetY: 0, titleOffsetX: 0, titleOffsetY: 0, customFontName: '',
+  });
   const setNote = (msg, warn = false) => {
     if (!noteEl) return;
     noteEl.textContent = msg || '';
     noteEl.classList.toggle('warn', warn);
   };
 
+  const describeFontStatus = (t) => {
+    if (!t.customFontName) return ['', false];
+    const face = getCustomFontFace(t.customFontName);
+    if (!face) {
+      return [`Custom font “${t.customFontName}” is referenced by this project — re-select the local TTF/OTF file on this device to apply it.`, true];
+    }
+    const label = t.arcText || (t.composition === 'editorial-arc' ? (state.title || '') : '');
+    const sample = `${state.title || ''} ${label}`.trim();
+    const missing = checkFontMissingGlyphs(face, sample);
+    if (missing.length) {
+      return [`Local font “${face.name}” (${face.format.toUpperCase()}) active — missing glyphs: ${missing.join(' ')} (using studio fallback for those characters).`, true];
+    }
+    return [`Local font “${face.name}” (${face.format.toUpperCase()}) active in preview, SVG, PNG, PDF, Print PDF & UHD (never uploaded).`, false];
+  };
+
   const sync = () => {
-    const t = validateTypography(state.typography) || {
-      composition: 'classic', coordStyle: 'plain', arcText: '', arcCurve: 0, offsetX: 0, offsetY: 0, customFontName: '',
-    };
+    const t = validateTypography(state.typography) || defaultTypo();
+    if (t.customFontName && getCustomFontFace(t.customFontName)) loadedFontName = t.customFontName;
     compSel.value = t.composition;
     coordSel.value = t.coordStyle;
     arcIn.value = t.arcText;
     curveIn.value = t.arcCurve;
     offXIn.value = t.offsetX;
     offYIn.value = t.offsetY;
-    if (t.customFontName && t.customFontName !== loadedFontName) {
-      setNote(`Custom font “${t.customFontName}” is referenced by this project — re-select the local TTF/OTF file on this device to apply it.`, true);
-    } else if (loadedFontName) {
-      setNote(`Local font “${loadedFontName}” loaded in this browser (never uploaded).`);
-    } else {
-      setNote('');
-    }
+    if (titleOffXIn) titleOffXIn.value = t.titleOffsetX || 0;
+    if (titleOffYIn) titleOffYIn.value = t.titleOffsetY || 0;
+    const [msg, warn] = describeFontStatus(t);
+    setNote(msg, warn);
   };
 
-  const apply = (patch) => {
-    const cur = validateTypography(state.typography) || {
-      composition: 'classic', coordStyle: 'plain', arcText: '', arcCurve: 0, offsetX: 0, offsetY: 0, customFontName: '',
-    };
-    set({ typography: validateTypography({ ...cur, ...patch }) });
+  const apply = (patch, opts) => {
+    const cur = validateTypography(state.typography) || defaultTypo();
+    set({ typography: validateTypography({ ...cur, ...patch }) }, opts);
   };
 
   compSel.addEventListener('change', () => apply({ composition: compSel.value }));
   coordSel.addEventListener('change', () => apply({ coordStyle: coordSel.value }));
-  arcIn.addEventListener('input', () => apply({ arcText: arcIn.value }));
+  arcIn.addEventListener('input', () => { apply({ arcText: arcIn.value }); sync(); });
   curveIn.addEventListener('input', () => apply({ arcCurve: Number(curveIn.value) || 0 }));
   offXIn.addEventListener('input', () => apply({ offsetX: Number(offXIn.value) || 0 }));
   offYIn.addEventListener('input', () => apply({ offsetY: Number(offYIn.value) || 0 }));
+  titleOffXIn?.addEventListener('input', () => apply({ titleOffsetX: Number(titleOffXIn.value) || 0 }));
+  titleOffYIn?.addEventListener('input', () => apply({ titleOffsetY: Number(titleOffYIn.value) || 0 }));
 
   resetBtn?.addEventListener('click', () => {
+    if (loadedFontName) clearCustomFontFace(loadedFontName);
     loadedFontName = '';
     set({ typography: null });
     sync();
@@ -2509,20 +2529,115 @@ function setupTypography() {
     if (!file) return;
     try {
       const buf = new Uint8Array(await file.arrayBuffer());
-      const check = validateFontBuffer(buf, file.name);
-      if (!check.ok) return setNote(check.error, true);
-      if (typeof FontFace === 'function') {
-        const ff = new FontFace(check.name, buf);
-        await ff.load();
-        document.fonts.add(ff);
-      }
-      loadedFontName = check.name;
-      apply({ customFontName: check.name });
-      setNote(`Loaded “${check.name}” (${check.format.toUpperCase()}) locally. Confirm you have embedding rights. Vector SVG/PDF exports use packaged studio outlines for portability.`);
+      const parsed = parseCustomFont(buf, file.name);
+      if (!parsed.ok) return setNote(parsed.error, true);
+      setCustomFontFace(parsed.name, parsed.face);
+      loadedFontName = parsed.name;
+      apply({ customFontName: parsed.name });
+      sync();
     } catch (err) {
       setNote(`Could not load font: ${err?.message || 'invalid file'}.`, true);
     }
   });
+
+  // Direct mouse & touch drag for curved/straight banner text and poster title on #frame.
+  // Independent from map pan/zoom and My Places pins (pins & pick modes keep priority).
+  if (frameEl) {
+    let drag = null;
+    const clientToPosterMm = (cx, cy) => {
+      const r = frameEl.getBoundingClientRect();
+      const L = layout(state);
+      if (!r.width || !r.height) return null;
+      return [((cx - r.left) / r.width) * L.w, ((cy - r.top) / r.height) * L.h, L, r];
+    };
+    const hitsPlacePin = (px, py, L) => {
+      const cur = validatePlaces(state.places, { strict: false });
+      if (!cur.length || !data) return false;
+      const { map, u } = L, k = map.w / 2 / state.half;
+      return cur.some((p) => {
+        const [wx, wy] = fromLatLon(data.meta.origin, p.lat, p.lon);
+        const mx = map.x + map.w / 2 + (wx - state.cx) * k;
+        const my = map.y + map.h / 2 - (wy - state.cy) * k;
+        return Math.hypot(px - mx, py - my) <= 5.5 * u;
+      });
+    };
+
+    const isPicking = () => frameEl.classList.contains('picking') || $('place-add-click')?.getAttribute('aria-pressed') === 'true';
+
+    frameEl.addEventListener('pointerdown', (e) => {
+      if (!data) return;
+      if (e.pointerType === 'mouse' && e.button !== 0) return;
+      if (isPicking()) return;
+      const pt = clientToPosterMm(e.clientX, e.clientY);
+      if (!pt) return;
+      const [px, py, L] = pt;
+      if (hitsPlacePin(px, py, L)) return;
+      const target = hitTestTypography(px, py, state, data, L, setLine);
+      if (!target) return;
+      const cur = validateTypography(state.typography) || defaultTypo();
+      drag = {
+        pointerId: e.pointerId,
+        target,
+        startX: e.clientX,
+        startY: e.clientY,
+        startOffX: target === 'arc' ? cur.offsetX : (cur.titleOffsetX || 0),
+        startOffY: target === 'arc' ? cur.offsetY : (cur.titleOffsetY || 0),
+      };
+      e.stopPropagation();
+      e.preventDefault();
+      try { frameEl.setPointerCapture(e.pointerId); } catch {}
+      frameEl.style.cursor = 'grabbing';
+    }, true);
+
+    frameEl.addEventListener('pointermove', (e) => {
+      if (drag && e.pointerId === drag.pointerId) {
+        const r = frameEl.getBoundingClientRect();
+        const L = layout(state);
+        if (!r.width || !r.height) return;
+        const dxMm = ((e.clientX - drag.startX) / r.width) * L.w;
+        const dyMm = ((e.clientY - drag.startY) / r.height) * L.h;
+        const clampOff = (v) => Math.round(Math.max(-OFFSET_LIMIT, Math.min(OFFSET_LIMIT, v)) * 10) / 10;
+        if (drag.target === 'arc') {
+          const nextX = clampOff(drag.startOffX + dxMm / L.u);
+          const nextY = clampOff(drag.startOffY + dyMm / L.u);
+          offXIn.value = nextX;
+          offYIn.value = nextY;
+          apply({ offsetX: nextX, offsetY: nextY }, { moving: true });
+        } else {
+          const nextX = clampOff(drag.startOffX + dxMm);
+          const nextY = clampOff(drag.startOffY + dyMm);
+          if (titleOffXIn) titleOffXIn.value = nextX;
+          if (titleOffYIn) titleOffYIn.value = nextY;
+          apply({ titleOffsetX: nextX, titleOffsetY: nextY }, { moving: true });
+        }
+        e.stopPropagation();
+        e.preventDefault();
+        return;
+      }
+      if (e.pointerType === 'mouse' && data && !drag && !isPicking()) {
+        const pt = clientToPosterMm(e.clientX, e.clientY);
+        if (!pt) return;
+        const [px, py, L] = pt;
+        const over = !hitsPlacePin(px, py, L) && Boolean(hitTestTypography(px, py, state, data, L, setLine));
+        frameEl.style.cursor = over ? 'grab' : '';
+      }
+    }, true);
+
+    const endDrag = (e) => {
+      if (!drag || e.pointerId !== drag.pointerId) return;
+      const d = drag;
+      drag = null;
+      frameEl.style.cursor = '';
+      try { frameEl.releasePointerCapture(e.pointerId); } catch {}
+      const cur = validateTypography(state.typography) || defaultTypo();
+      if (d.target === 'arc') apply({ offsetX: cur.offsetX, offsetY: cur.offsetY });
+      else apply({ titleOffsetX: cur.titleOffsetX || 0, titleOffsetY: cur.titleOffsetY || 0 });
+      sync();
+      e.stopPropagation();
+    };
+    frameEl.addEventListener('pointerup', endDrag, true);
+    frameEl.addEventListener('pointercancel', endDrag, true);
+  }
 
   sync();
   return { sync };

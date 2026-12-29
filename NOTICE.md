@@ -6,6 +6,7 @@
 | Live maps | loaded while the site is used, not part of these files | ODbL 1.0 (data), OpenMapTiles schema | [OpenFreeMap](https://openfreemap.org) [© OpenMapTiles](https://www.openmaptiles.org/) Data from [OpenStreetMap](https://www.openstreetmap.org/copyright) |
 | Place names | `search/data/` | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); turned into a search index | © [GeoNames](https://www.geonames.org/) |
 | Clipper2 | `maps/vendor/clipper2.js` | Boost Software License 1.0, see `maps/vendor/clipper2-LICENSE.txt` | © Angus Johnson |
+| opentype.js | `js/vendor/opentype.module.min.js` | MIT, see `licenses/MIT-opentype.txt` | © 2020 Frederik De Bleser and opentype.js contributors |
 | Carto Display, a renamed subset of Playfair Display | `fonts/carto-display-*.woff2` | SIL OFL 1.1, see `licenses/OFL-PlayfairDisplay.txt` | © 2017 The Playfair Display Project Authors |
 | DM Sans | `fonts/dm-sans-*.woff2` | SIL OFL 1.1, see `licenses/OFL-DMSans.txt` | © 2014 The DM Sans Project Authors |
 | Carto Mono, a renamed subset of IBM Plex Mono | `fonts/carto-mono-*.woff2` | SIL OFL 1.1, see `licenses/OFL-IBMPlexMono.txt` | © 2017 IBM Corp. |

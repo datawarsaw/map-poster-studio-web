@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 // VERSION and FILES are written by tools/stamp.py. Each release is cached whole and
 // replaced whole, so an open page never mixes files from two versions.
-const VERSION = '6d8a018ec933';
+const VERSION = 'd24559fb6308';
 const FILES = [
   './',
   'about.html',
@@ -18,6 +18,8 @@ const FILES = [
   'fonts/carto-mono-latin-normal.woff2',
   'fonts/dm-sans-latin-ext-normal.woff2',
   'fonts/dm-sans-latin-normal.woff2',
+  'gallery.css',
+  'gallery.html',
   'gallery/presets.js',
   'gallery/thumbs/buenosaires.webp',
   'gallery/thumbs/capetown.webp',
@@ -40,6 +42,7 @@ const FILES = [
   'gallery/thumbs/transit-turku.webp',
   'gallery/thumbs/transit-warsaw.webp',
   'gallery/thumbs/warsaw.webp',
+  'gallery/transit-presets.js',
   'gallery/transit/berlin-ubahn.json',
   'gallery/transit/gdansk-trams.json',
   'gallery/transit/helsinki-metro.json',
@@ -49,9 +52,6 @@ const FILES = [
   'gallery/transit/tampere-trams.json',
   'gallery/transit/turku-transit.json',
   'gallery/transit/warsaw-transit.json',
-  'gallery/transit-presets.js',
-  'gallery.css',
-  'gallery.html',
   'icon.svg',
   'index.html',
   'js/app.js',
@@ -72,11 +72,13 @@ const FILES = [
   'js/travel-story.js',
   'js/typography.js',
   'js/updates.js',
+  'js/vendor/opentype.module.min.js',
   'js/world.js',
   'js/zip.js',
   'LICENSE',
   'licenses/DATA-LICENSE.txt',
   'licenses/MIT-maposter.txt',
+  'licenses/MIT-opentype.txt',
   'licenses/OFL-Archivo.txt',
   'licenses/OFL-BodoniModa.txt',
   'licenses/OFL-DMSans.txt',
