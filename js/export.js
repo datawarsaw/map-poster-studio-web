@@ -2,9 +2,10 @@
 // PNG, PDF and SVG writers. No libraries: CompressionStream('deflate') is exactly the
 // zlib stream both PNG IDAT and PDF FlateDecode expect.
 import { draw, layout, canvasPen, creditOf } from './scene.js';
+import { DEM_ATTRIBUTION } from './topo.js';
 
 const enc = new TextEncoder();
-const notice = (data) => `${creditOf(data).text}, https://${creditOf(data).url}`;
+const notice = (data, state) => `${creditOf(data).text}, https://${creditOf(data).url}${state?.topo?.enabled ? `; ${DEM_ATTRIBUTION}` : ''}`;
 const breathe = () => new Promise((r) => setTimeout(r));
 
 export function pixelSize(state, dpi) {
@@ -74,7 +75,7 @@ export async function makePNG(state, data, dpi, onProgress = () => {}) {
   const phys = new DataView(new ArrayBuffer(9));
   const ppm = Math.round(dpi / 0.0254);
   phys.setUint32(0, ppm); phys.setUint32(4, ppm); phys.setUint8(8, 1);
-  const note = enc.encode(`Copyright\0\0\0\0\0${notice(data)}`);
+  const note = enc.encode(`Copyright\0\0\0\0\0${notice(data, state)}`);
   return new Blob([
     new Uint8Array([137, 80, 78, 71, 13, 10, 26, 10]),
     chunk('IHDR', new Uint8Array(head.buffer)), chunk('sRGB', new Uint8Array([0])),
@@ -261,5 +262,5 @@ export function makeSVG(state, data, file = false) {
     unclip: () => out.push(file ? '</g>' : '</svg>'),
     ...(file && { link: (r, url) => links.push(`<a href="${xml(url)}"><rect x="${n(r.x)}" y="${n(r.y)}" width="${n(r.w)}" height="${n(r.h)}" fill="none" pointer-events="all"/></a>`) }),
   }, state, data);
-  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}" width="${w}mm" height="${h}mm" stroke-linecap="round" stroke-linejoin="round">${file ? `<title>${xml(state.title || 'Map poster')}</title><desc>${xml(notice(data))}</desc>` : ''}${out.join('')}${links.join('')}</svg>`;
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}" width="${w}mm" height="${h}mm" stroke-linecap="round" stroke-linejoin="round">${file ? `<title>${xml(state.title || 'Map poster')}</title><desc>${xml(notice(data, state))}</desc>` : ''}${out.join('')}${links.join('')}</svg>`;
 }

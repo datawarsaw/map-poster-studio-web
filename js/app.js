@@ -28,6 +28,9 @@ import {
   validateTypography, serializeTypography, hitTestTypography, OFFSET_LIMIT,
 } from './typography.js';
 import {
+  TOPO_STYLES, DEFAULT_TOPO, validateTopo, loadDemForFrame,
+} from './topo.js';
+import {
   loadGtfsZip, buildTransit, validateTransit, transitBox, transitSummary,
   ROUTE_TYPES, TRANSIT_STYLES, TransitError, MAX_ZIP_BYTES, MAX_ROUTES,
 } from './transit.js';
@@ -55,7 +58,7 @@ const ROUTE_NAME = 'My route'; // title and place name when a route leads somewh
 
 // home: the packaged Warsaw map, always there. data: the map on screen, null while there is none.
 // place: the live place being shown or fetched, null for Warsaw. Only one of the two maps is ever drawn.
-let home, data = null, place = null, state, picker, exporting = false, myStudio = null, updater = null, placesUi = null, typoUi = null;
+let home, data = null, place = null, state, picker, exporting = false, myStudio = null, updater = null, placesUi = null, typoUi = null, topoUi = null;
 
 /* ---------- state ---------- */
 
@@ -109,6 +112,7 @@ function set(change, { moving = false } = {}) {
   Object.assign(state, { half: v.half, cx: v.cx, cy: v.cy });
   if (moving) $('place').value = $('street-note').textContent = '';
   syncOutputs(v.max);
+  if (state.topo?.enabled && ('cx' in change || 'cy' in change || 'half' in change || 'size' in change || 'landscape' in change || 'layout' in change)) topoUi?.ensureDem(false);
   schedule(moving);
 }
 
@@ -1281,6 +1285,7 @@ function adopt({ poster, view, place: next }, map) {
   syncInputs();
   placesUi?.refresh();
   typoUi?.sync();
+  topoUi?.sync();
   picker.clear(); picker.show(place);
   $('street').value = $('street-note').textContent = '';
   if (map) {
@@ -2140,6 +2145,7 @@ function applyPreset(preset) {
   syncInputs();
   placesUi?.refresh();
   typoUi?.sync();
+  topoUi?.sync();
   picker.clear();
   $('street').value = $('street-note').textContent = '';
   say('');
@@ -2643,6 +2649,160 @@ function setupTypography() {
   return { sync };
 }
 
+function setupTopo() {
+  const enIn = $('topo-enabled');
+  const styleSel = $('topo-style'), palSel = $('topo-palette');
+  const cIn = $('topo-contours'), hIn = $('topo-hillshade'), hypIn = $('topo-hypsometry');
+  const intSel = $('topo-interval');
+  const intenIn = $('topo-intensity'), intenOut = $('topo-intensity-out');
+  const azIn = $('topo-azimuth'), azOut = $('topo-azimuth-out');
+  const noteEl = $('topo-note');
+  if (!enIn) return null;
+
+  let activeCtrl = null;
+  let timer = 0;
+  let lastKey = '';
+
+  const setNote = (msg, warn = false) => {
+    if (!noteEl) return;
+    noteEl.textContent = msg || '';
+    noteEl.classList.toggle('warn', warn);
+  };
+
+  const currentBounds = () => {
+    if (!data?.meta?.origin) return null;
+    const L = layout(state);
+    const { map } = L;
+    const k = map.w / 2 / state.half; // mm per metre
+    const halfW = state.half;
+    const halfH = map.h / 2 / k;
+    const [north, west] = toLatLon(data.meta.origin, state.cx - halfW, state.cy + halfH);
+    const [south, east] = toLatLon(data.meta.origin, state.cx + halfW, state.cy - halfH);
+    const padLon = (east - west) * 0.04;
+    const padLat = (north - south) * 0.04;
+    return {
+      west: west - padLon,
+      east: east + padLon,
+      south: Math.max(-85, south - padLat),
+      north: Math.min(85, north + padLat),
+      cellWidthM: (halfW * 2) / 96,
+      key: `${Number(data.meta.origin.lat).toFixed(4)},${Number(data.meta.origin.lon).toFixed(4)}:${Math.round(state.cx)},${Math.round(state.cy)},${Math.round(state.half)}:${state.size}:${state.landscape ? 1 : 0}`,
+    };
+  };
+
+  const ensureDem = (force = false) => {
+    const t = validateTopo(state.topo);
+    if (!t) {
+      clearTimeout(timer);
+      if (activeCtrl) { activeCtrl.abort(); activeCtrl = null; }
+      lastKey = '';
+      if (data && data.dem) { data.dem = null; schedule(false); }
+      return;
+    }
+    const b = currentBounds();
+    if (!b) return;
+    if (!force && b.key === lastKey && data.dem) return;
+    clearTimeout(timer);
+    if (activeCtrl) { activeCtrl.abort(); activeCtrl = null; }
+    setNote('Loading real elevation data (DEM)…');
+    timer = setTimeout(async () => {
+      const ctrl = new AbortController();
+      activeCtrl = ctrl;
+      try {
+        const res = await loadDemForFrame(b, ctrl.signal);
+        if (ctrl.signal.aborted || res.status === 'aborted') return;
+        if (res.status === 'ready' || res.status === 'partial') {
+          lastKey = b.key;
+          if (data) data.dem = res;
+          setNote(res.message, res.status === 'partial');
+          schedule(false);
+        } else {
+          lastKey = b.key;
+          if (data) data.dem = null;
+          setNote(res.message || 'Elevation data unavailable.', true);
+          schedule(false);
+        }
+      } catch (err) {
+        if (ctrl.signal.aborted) return;
+        if (data) data.dem = null;
+        setNote(`DEM load error: ${err?.message || 'network failure'}. No fake terrain generated.`, true);
+        schedule(false);
+      } finally {
+        if (activeCtrl === ctrl) activeCtrl = null;
+      }
+    }, force ? 10 : 280);
+  };
+
+  const sync = () => {
+    const t = validateTopo(state.topo) || DEFAULT_TOPO;
+    enIn.checked = Boolean(t.enabled);
+    styleSel.value = t.style;
+    palSel.value = t.palette;
+    cIn.checked = t.contours;
+    hIn.checked = t.hillshade;
+    hypIn.checked = t.hypsometry;
+    intSel.value = String(t.interval);
+    intenIn.value = String(t.intensity);
+    if (intenOut) intenOut.textContent = String(t.intensity);
+    azIn.value = String(t.azimuth);
+    if (azOut) azOut.textContent = String(t.azimuth);
+    if (t.enabled) ensureDem(false);
+    else {
+      if (data && data.dem) data.dem = null;
+      setNote('');
+    }
+  };
+
+  const apply = (patch, opts) => {
+    const cur = validateTopo(state.topo) || { ...DEFAULT_TOPO, enabled: true };
+    const next = validateTopo({ ...cur, ...patch });
+    set({ topo: next }, opts);
+    if (next?.enabled) ensureDem(false);
+    else {
+      clearTimeout(timer);
+      if (activeCtrl) { activeCtrl.abort(); activeCtrl = null; }
+      lastKey = '';
+      if (data) data.dem = null;
+      setNote('');
+    }
+  };
+
+  enIn.addEventListener('change', () => apply({ enabled: enIn.checked }));
+  styleSel.addEventListener('change', () => {
+    const s = TOPO_STYLES[styleSel.value] || TOPO_STYLES['swiss-relief'];
+    apply({
+      enabled: true,
+      style: styleSel.value,
+      palette: s.palette,
+      contours: s.contours,
+      hillshade: s.hillshade,
+      hypsometry: s.hypsometry,
+      interval: s.interval,
+      intensity: s.intensity,
+      azimuth: s.azimuth,
+    });
+    sync();
+  });
+  palSel.addEventListener('change', () => apply({ enabled: true, palette: palSel.value }));
+  cIn.addEventListener('change', () => apply({ enabled: true, contours: cIn.checked }));
+  hIn.addEventListener('change', () => apply({ enabled: true, hillshade: hIn.checked }));
+  hypIn.addEventListener('change', () => apply({ enabled: true, hypsometry: hypIn.checked }));
+  intSel.addEventListener('change', () => apply({ enabled: true, interval: Number(intSel.value) || 50 }));
+  intenIn.addEventListener('input', () => {
+    if (intenOut) intenOut.textContent = intenIn.value;
+    apply({ enabled: true, intensity: Number(intenIn.value) || 0 }, { moving: true });
+  });
+  intenIn.addEventListener('change', () => apply({ enabled: true, intensity: Number(intenIn.value) || 0 }));
+  azIn.addEventListener('input', () => {
+    if (azOut) azOut.textContent = azIn.value;
+    apply({ enabled: true, azimuth: Number(azIn.value) || 0 }, { moving: true });
+  });
+  azIn.addEventListener('change', () => apply({ enabled: true, azimuth: Number(azIn.value) || 0 }));
+
+  sync();
+  return { sync, ensureDem };
+}
+
 async function start() {
   const offerRetry = (text) => {
     $('loading').replaceChildren(`${text} `, button('Try again', () => location.reload()));
@@ -2675,7 +2835,7 @@ async function start() {
   if (preset) showPresetBanner(preset);
   syncInputs();
   markDistrict();
-  setupControls(); setupStories(); placesUi = setupPlaces(); setupMemoryTemplates(placesUi); typoUi = setupTypography(); setupRoute(); setupTransit(); setupFraming(); setupStreets(); setupProjects(); setupExport(); setupPrintStudio();
+  setupControls(); setupStories(); placesUi = setupPlaces(); setupMemoryTemplates(placesUi); typoUi = setupTypography(); topoUi = setupTopo(); setupRoute(); setupTransit(); setupFraming(); setupStreets(); setupProjects(); setupExport(); setupPrintStudio();
   myStudio = mountMyStudio({
     getCurrentProject: () => ({
       projectJson: projectText(state, ...centre(), place),

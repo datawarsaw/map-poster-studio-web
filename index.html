@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' blob: data:; connect-src 'self' https://tiles.openfreemap.org; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' blob: data:; connect-src 'self' https://tiles.openfreemap.org https://s3.amazonaws.com; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <title>Cartographication: turn places into art</title>
 <meta name="description" content="Search for any place in the world, frame its streets, set the title and colours, and download a print-ready PNG, PDF or SVG.">
@@ -250,6 +250,54 @@
         </div>
         <input id="typo-font-file" type="file" accept=".ttf,.otf,font/ttf,font/otf" aria-label="Custom TTF or OTF font file" hidden>
         <p class="note" id="typo-note" role="status"></p>
+      </section>
+
+      <section aria-labelledby="h-topo" id="topo-section">
+        <h2 id="h-topo">Topographic Art</h2>
+        <p class="note">Real elevation contours, hillshade relief and hypsometric tinting from public <a href="https://registry.opendata.aws/terrain-tiles/" target="_blank" rel="noopener noreferrer">Mapzen/AWS Open Data Terrarium DEM</a> (~30 m global, SRTM/GMTED/ETOPO1). Only tile indices are requested; no project data is sent.</p>
+        <label class="check"><input id="topo-enabled" type="checkbox"><span>Enable topographic terrain</span></label>
+        <label class="field"><span>Artistic style</span>
+          <select id="topo-style">
+            <option value="swiss-relief">Swiss Relief</option>
+            <option value="minimal-contours">Minimal Contours</option>
+            <option value="vintage-atlas">Vintage Atlas</option>
+            <option value="monochrome-engraving">Engraved Relief</option>
+            <option value="alpine-hypsometry">Alpine Bands</option>
+            <option value="nocturne-ridge">Nocturne Ridge</option>
+          </select>
+        </label>
+        <label class="field"><span>Hypsometric palette</span>
+          <select id="topo-palette">
+            <option value="alpine">Alpine</option>
+            <option value="nordic">Nordic Fjord</option>
+            <option value="atlas">Classic Atlas</option>
+            <option value="ember">Warm Ember</option>
+            <option value="ink-mono">Nocturne Slate</option>
+            <option value="parchment">Parchment</option>
+          </select>
+        </label>
+        <div class="checks">
+          <label class="check"><input id="topo-contours" type="checkbox" checked><span>Contour lines (major &amp; minor)</span></label>
+          <label class="check"><input id="topo-hillshade" type="checkbox" checked><span>Hillshade relief</span></label>
+          <label class="check"><input id="topo-hypsometry" type="checkbox" checked><span>Hypsometric tint</span></label>
+        </div>
+        <label class="field"><span>Contour interval</span>
+          <select id="topo-interval">
+            <option value="10">10 m (major 50 m)</option>
+            <option value="20">20 m (major 100 m)</option>
+            <option value="25">25 m (major 125 m)</option>
+            <option value="50" selected>50 m (major 250 m)</option>
+            <option value="100">100 m (major 500 m)</option>
+            <option value="200">200 m (major 1000 m)</option>
+          </select>
+        </label>
+        <label class="field"><span>Hillshade intensity (<output id="topo-intensity-out">65</output>%)</span>
+          <input id="topo-intensity" type="range" min="0" max="100" step="5" value="65">
+        </label>
+        <label class="field"><span>Light direction (<output id="topo-azimuth-out">315</output>°)</span>
+          <input id="topo-azimuth" type="range" min="0" max="360" step="5" value="315">
+        </label>
+        <p class="note" id="topo-note" role="status"></p>
       </section>
 
       <section aria-labelledby="h-paper">

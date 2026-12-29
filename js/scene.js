@@ -5,6 +5,7 @@ import { drawStory } from './story.js';
 import { drawPlaces } from './places.js';
 import { drawTravelOverlay } from './travel-story.js';
 import { drawTypographyOverlay, getCustomFontFace, makeCustomFaceAdapter, getTitleOffset } from './typography.js';
+import { drawTopoSurface, drawTopoContours, DEM_ATTRIBUTION } from './topo.js';
 import { drawRoute } from './route.js';
 import { drawTransit } from './transit.js';
 import { recolour, GROUPS } from './style.js';
@@ -318,6 +319,15 @@ function drawMap(pen, state, data, map, view, T, pageW, right = map.x + map.w) {
   const visible = (s, pad) => s.box[2] * k + X >= v.x0 - pad && s.box[0] * k + X <= v.x1 + pad
     && Y - s.box[1] * k >= v.y0 - pad && Y - s.box[3] * k <= v.y1 + pad;
 
+  const dem = state.topo?.enabled && data.dem ? {
+    ...data.dem,
+    toPoster: (lat, lon) => {
+      const [wx, wy] = fromLatLon(data.meta.origin, lat, lon);
+      return [wx * k + X, Y - wy * k];
+    },
+  } : null;
+  if (dem) drawTopoSurface(pen, state.topo, dem, data, layout(state), T, v);
+
   for (const [name, color] of [['parks', T.park], ['water', T.water]]) {
     if (off.has(name)) continue;
     let n = 0;
@@ -338,6 +348,8 @@ function drawMap(pen, state, data, map, view, T, pageW, right = map.x + map.w) {
     }
     pen.fill(color, true);
   }
+
+  if (dem) drawTopoContours(pen, state.topo, dem, layout(state), T);
 
   const zoom = (pageW / 297) * (3000 / state.half) ** 0.72;
   const streets = (c, color, width) => {
@@ -414,8 +426,9 @@ const scaleText = (state) => `1:${scaleOf(state).toLocaleString('en-GB').replace
 function creditLineText(data, state) {
   const owed = creditOf(data);
   const transit = state?.transit?.attribution ? ` · Transit: ${state.transit.attribution}` : '';
+  const topo = state?.topo?.enabled ? ` · ${DEM_ATTRIBUTION}` : '';
   const url = owed.url ? ` · ${owed.url}` : '';
-  return { owed, printed: `${owed.text}${url}${transit}` };
+  return { owed, printed: `${owed.text}${url}${transit}${topo}` };
 }
 
 function drawCredit(pen, data, T, size, max, x, y, state) {
