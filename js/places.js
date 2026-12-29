@@ -217,7 +217,7 @@ export function drawPlaces(pen, state, data, L, T, helpers) {
   if (!places.length) return;
   const { map, u } = L;
   const { fromLatLon, setLine, glyph } = helpers;
-  const k = map.w / 2 / state.half;
+  const k = map.w / 2 / (state.half * (L.zoom || 1));
   const F = data.type.text;
 
   // 1. Project markers and draw them

@@ -132,24 +132,24 @@ export function formatOutdoorStatsLine(metrics) {
   return parts.join(' · ');
 }
 
-/** The card at the foot of the map with the figures and the profile, or null when there is nothing to show. */
-export function outdoorPanel(outdoor, metrics, L) {
-  if (!outdoor?.enabled || !metrics) return null;
-  const { map, u } = L;
+/** What the card under the map holds, or null when there is nothing to show. It must not depend on the
+ *  layout: the layout asks it how much room to leave. mapH: height of the map window before the card. */
+export function outdoorCard(outdoor, travel, route, u, mapH) {
+  if (!outdoor?.enabled || !(travel?.distanceM > 0 || route)) return null;
   const stats = outdoor.showStats !== false;
-  const chart = outdoor.showProfile !== false && metrics.hasEle && metrics.profile.length >= 2;
+  const chart = outdoor.showProfile !== false && Number.isFinite(travel?.maxEleM) && Number.isFinite(travel?.minEleM)
+    && travel.profile?.length >= 2;
   if (!stats && !chart) return null;
   const headH = stats ? 4.4 * u : 0;
-  const chartH = chart ? Math.min(14 * u, map.h * 0.14) : 0;
-  const h = headH + chartH + 1.6 * u;
-  return { x: map.x + 3 * u, y: map.y + map.h - h - 2.5 * u, w: map.w - 6 * u, h, headH, chartH, stats, chart };
+  const chartH = chart ? Math.min(14 * u, mapH * 0.14) : 0;
+  return { h: headH + chartH + 1.6 * u, headH, chartH, stats, chart };
 }
 
 /**
  * Draw the Outdoor card: figures and elevation profile (works across SVG/PDF/PNG/UHD).
  */
 export function drawOutdoorProfile(pen, outdoor, metrics, L, T, helpers) {
-  const card = outdoorPanel(outdoor, metrics, L);
+  const card = L.card?.outdoor && metrics ? L.card : null;
   if (!card) return;
   const { u } = L;
   const { x, y, w, h, headH, chartH } = card;

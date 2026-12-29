@@ -120,7 +120,8 @@ function set(change, { moving = false } = {}) {
   Object.assign(state, { half: v.half, cx: v.cx, cy: v.cy });
   if (moving) $('place').value = $('street-note').textContent = '';
   syncOutputs(v.max);
-  if (state.topo?.enabled && ('cx' in change || 'cy' in change || 'half' in change || 'size' in change || 'landscape' in change || 'layout' in change)) topoUi?.ensureDem(false);
+  const reframes = ['cx', 'cy', 'half', 'size', 'landscape', 'layout', 'border', 'route', 'travel', 'outdoor']; // the last three: room for the card
+  if (state.topo?.enabled && reframes.some((k) => k in change)) topoUi?.ensureDem(false);
   schedule(moving);
 }
 
@@ -138,7 +139,7 @@ function syncOutputs(max) {
   drawMinis();
   syncExport();
   $('span').disabled = !data;
-  const km = (state.half * 2) / 1000, text = `${km < 10 ? km.toFixed(1) : Math.round(km)} km`;
+  const km = (state.half * layout(state).zoom * 2) / 1000, text = `${km < 10 ? km.toFixed(1) : Math.round(km)} km`;
   if (data) $('span').value = (100 * Math.log(state.half / MIN_HALF)) / Math.log(max / MIN_HALF);
   $('span').setAttribute('aria-valuetext', text);
   $('span-out').textContent = `${text} · 1:${scaleOf(state).toLocaleString('en-GB')}`;
@@ -188,7 +189,7 @@ function render(quick) {
   const { L, scale } = fit();
   if (quick && cached && cached.scale === scale && cached.layout === state.layout) {
     // While the map is moving, slide the last full drawing; redraw when it rests.
-    const k = cached.half / state.half, m = L.map, T = themeOf(state), mm = m.w / 2 / state.half;
+    const k = cached.half / state.half, m = L.map, T = themeOf(state), mm = m.w / 2 / (state.half * L.zoom);
     ctx.setTransform(1, 0, 0, 1, 0, 0);
     ctx.drawImage(cache, 0, 0);
     ctx.setTransform(scale, 0, 0, scale, 0, 0);
@@ -383,8 +384,8 @@ function choosePlace(next) {
 }
 
 /** Does a frame reach a box ({ lat, lon, w, h }; a story has no size)? whole: does it hold all of it? */
-function reaches({ lat, lon, half }, { lat: at, lon: on, w = 0, h = 0 }, whole = false) {
-  const { map } = layout(state), here = { lat, lon, mPerLat: 111320, mPerLon: 111320 * Math.cos((lat * Math.PI) / 180) };
+function reaches({ lat, lon, half: frame }, { lat: at, lon: on, w = 0, h = 0 }, whole = false) {
+  const { map, zoom } = layout(state), half = frame * zoom, here = { lat, lon, mPerLat: 111320, mPerLon: 111320 * Math.cos((lat * Math.PI) / 180) };
   const [x, y] = fromLatLon(here, at, on), side = whole ? 0.5 : -0.5;
   return Math.abs(x) + side * w <= half && Math.abs(y) + side * h <= (half * map.h) / map.w;
 }
@@ -407,14 +408,18 @@ function partStory(lat, lon) {
 
 /* ---------- framing by hand ---------- */
 
-function pan(dx, dy) { if (data) set({ cx: state.cx + dx * state.half, cy: state.cy + dy * state.half }, { moving: true }); }
+/** Ground half-width the map window shows: state.half, or more where a profile card takes room from it. */
+const shown = () => state.half * layout(state).zoom;
+
+function pan(dx, dy) { if (data) set({ cx: state.cx + dx * shown(), cy: state.cy + dy * shown() }, { moving: true }); }
 
 /** Zoom by a factor, keeping the point (fx, fy), in map half-widths from the centre, where it is. */
 function zoom(factor, fx = 0, fy = 0) {
   if (!data) return;
   const old = state.half, { max } = clampView(state, data.meta);
   const half = Math.min(max, Math.max(MIN_HALF, old * factor));
-  set({ half, cx: state.cx + fx * (old - half), cy: state.cy + fy * (old - half) }, { moving: true });
+  const f = layout(state).zoom;
+  set({ half, cx: state.cx + fx * (old - half) * f, cy: state.cy + fy * (old - half) * f }, { moving: true });
 }
 
 let pickingStory = false;
@@ -438,7 +443,7 @@ function setupFraming() {
     if (pickingStory && state.story && data) {
       e.preventDefault();
       const [fx, fy] = at(e);
-      const [lat, lon] = toLatLon(data.meta.origin, state.cx + fx * state.half, state.cy + fy * state.half);
+      const [lat, lon] = toLatLon(data.meta.origin, state.cx + fx * shown(), state.cy + fy * shown());
       const clampedLat = Math.max(-85, Math.min(85, lat));
       setPickingStory(false);
       updateStory({ lat: clampedLat, lon });
@@ -729,15 +734,16 @@ function syncRoute() {
 }
 
 /** Can the packaged map show this frame exactly as it is? */
-function homeHolds({ lat, lon, half }) {
-  const [cx, cy] = fromLatLon(home.meta.origin, lat, lon), fit = clampView({ ...state, cx, cy, half }, home.meta);
-  return Math.hypot(fit.cx - cx, fit.cy - cy) < 1 && Math.abs(fit.half - half) < 1;
+function homeHolds({ lat, lon, half }, poster = state) {
+  const [cx, cy] = fromLatLon(home.meta.origin, lat, lon), fit = clampView({ ...poster, cx, cy, half }, home.meta);
+  const wide = half * layout(poster).zoom; // the window beside a card shows more east and west
+  return Math.hypot(fit.cx - cx, fit.cy - cy) < 1 && Math.abs(fit.half - half) < 1
+    && (wide === half || Math.abs(cx) + wide <= home.meta.half);
 }
 
 /** The box a route poster shows: the track, the poster's labelled summits next to it (a track can stop short
- *  of the top it is named for) and, on a flat map, room under them for the Outdoor card. Where that is too
- *  much for the sheet, the track alone. */
-function frameBox(route) {
+ *  of the top it is named for). Where that is too much for the sheet, the track alone. */
+function frameBox(route, poster = state) {
   const box = routeBox(route), topo = validateTopo(state.topo);
   const M = 111195, mx = M * Math.cos((box.lat * Math.PI) / 180), reach = Math.max(3000, Math.max(box.w, box.h) / 2);
   let x0 = -box.w / 2, x1 = box.w / 2, y0 = -box.h / 2, y1 = box.h / 2;
@@ -746,28 +752,28 @@ function frameBox(route) {
     if (Math.hypot(Math.max(0, Math.abs(x) - box.w / 2), Math.max(0, Math.abs(y) - box.h / 2)) > reach) continue;
     x0 = Math.min(x0, x); x1 = Math.max(x1, x); y0 = Math.min(y0, y); y1 = Math.max(y1, y);
   }
-  if (validateOutdoor(state.outdoor)?.enabled && !(topo && topo.mode === '3d-relief')) y0 -= (y1 - y0) * 0.3;
   const wide = { lat: box.lat + (y0 + y1) / 2 / M, lon: box.lon + (x0 + x1) / 2 / mx, w: x1 - x0, h: y1 - y0 };
-  return frameFor(state, wide) ? wide : box;
+  return frameFor(poster, wide) ? wide : box;
 }
 
 /** Where a route would put the poster, and which map that takes: the packaged one, the one on screen, or a new one. */
-function planRoute(route) {
-  const box = routeBox(route), view = frameFor(state, frameBox(route));
+function planRoute(route, travel = state.travel) {
+  const poster = { ...state, route, travel }; // the card they bring takes room from the map
+  const box = routeBox(route), view = frameFor(poster, frameBox(route, poster));
   if (!view) {
     const { map } = layout(state), km = (m) => (m / 1000).toFixed(m < 1e5 ? 1 : 0);
     throw new RouteError(`It spans ${km(box.w)} × ${km(box.h)} km. With this layout and paper a poster holds up to ${Math.floor(WIDEST_BOX / 1000)} × ${Math.floor((WIDEST_BOX * map.h) / map.w / 1000)} km.`);
   }
-  if (homeHolds(view)) return { route, view, from: 'home' };
+  if (homeHolds(view, poster)) return { route, travel, view, from: 'home' };
   if (data?.meta.live && !loader) {
     const [cx, cy] = fromLatLon(data.meta.origin, view.lat, view.lon);
-    if (covers(data, { ...state, cx, cy, half: view.half })) return { route, view, from: 'screen' };
+    if (covers(data, { ...poster, cx, cy, half: view.half })) return { route, travel, view, from: 'screen' };
   }
-  return { route, view, from: 'net' };
+  return { route, travel, view, from: 'net' };
 }
 
 /** Put a route on the poster and frame it. map: the live map loaded for it, if it needed one. */
-function adoptRoute({ route, view, from }, map) {
+function adoptRoute({ route, travel, view, from }, map) {
   const { story } = state, [lat, lon] = centre();
   // Around the same place the poster keeps its name. Somewhere else it is a new poster, as after a search.
   const same = from === 'screen' || (from === 'home' && !place) || reaches({ lat, lon, half: state.half }, routeBox(route));
@@ -776,7 +782,7 @@ function adoptRoute({ route, view, from }, map) {
   backUp();
   stopLoading();
   put = nudged = null;
-  Object.assign(state, { route, half: view.half }, lost && { story: null },
+  Object.assign(state, { route, travel, half: view.half }, lost && { story: null },
     (!same || fresh) && { subtitle: routeLength(route), autoSubtitle: true }, !same && { title: ROUTE_NAME });
   aim = { lat: view.lat, lon: view.lon };
   if (from === 'home') showHome(view.lat, view.lon);
@@ -803,7 +809,7 @@ function setupRoute() {
   let next = null, nextTravel = null, job = null, turn = 0;
   const busy = (on) => { yes.setAttribute('aria-disabled', on); dialog.setAttribute('aria-busy', on); };
   const ask = (route, travel = null) => {
-    const { from } = planRoute(route), { w, h } = routeBox(route), n = route.lines.length, km = (m) => (m / 1000).toFixed(1);
+    const { from } = planRoute(route, travel || state.travel), { w, h } = routeBox(route), n = route.lines.length, km = (m) => (m / 1000).toFixed(1);
     next = route; nextTravel = travel;
     const stats = travel ? formatTravelStats(travel) : routeLength(route);
     const stopPart = travel?.stops?.length ? `, ${travel.stops.length} numbered stops` : '';
@@ -851,18 +857,17 @@ function setupRoute() {
   // As with a project: the new map is fetched while the old poster is still in place, so a failure costs nothing.
   yes.addEventListener('click', async () => {
     if (job || !next) return;
-    const mine = job = new AbortController(), plan = planRoute(next);
+    const mine = job = new AbortController(), plan = planRoute(next, nextTravel || state.travel);
     let map = null;
     try {
       if (plan.from === 'net') {
         busy(true);
         note.textContent = 'Loading its streets…';
-        map = await loadWorld({ ...plan.view, view: { ...state, half: plan.view.half }, signal: mine.signal });
+        map = await loadWorld({ ...plan.view, view: { ...state, route: plan.route, travel: plan.travel, half: plan.view.half }, signal: mine.signal });
       }
       if (job !== mine) return;
       dialog.close();
       adoptRoute(plan, map);
-      if (nextTravel) set({ travel: nextTravel });
     } catch (err) {
       if (job !== mine) return;
       job = null;
@@ -2252,7 +2257,7 @@ function setupPlaces() {
     const px = ((clientX - rect.left) / rect.width) * L.w;
     const py = ((clientY - rect.top) / rect.height) * L.h;
     const { map } = L;
-    const k = map.w / 2 / state.half;
+    const k = map.w / 2 / shown();
     const wx = state.cx + (px - (map.x + map.w / 2)) / k;
     const wy = state.cy - (py - (map.y + map.h / 2)) / k;
     const [lat, lon] = toLatLon(data.meta.origin, wx, wy);
@@ -2401,7 +2406,7 @@ function setupPlaces() {
     const cur = validatePlaces(state.places, { strict: false });
     if (!cur.length) return;
     const rect = frameEl.getBoundingClientRect();
-    const L = layout(state), { map, u } = L, k = map.w / 2 / state.half;
+    const L = layout(state), { map, u } = L, k = map.w / 2 / shown();
     const px = ((e.clientX - rect.left) / rect.width) * L.w;
     const py = ((e.clientY - rect.top) / rect.height) * L.h;
     const hit = cur.find((p) => {
@@ -2588,7 +2593,7 @@ function setupTypography() {
     const hitsPlacePin = (px, py, L) => {
       const cur = validatePlaces(state.places, { strict: false });
       if (!cur.length || !data) return false;
-      const { map, u } = L, k = map.w / 2 / state.half;
+      const { map, u } = L, k = map.w / 2 / shown();
       return cur.some((p) => {
         const [wx, wy] = fromLatLon(data.meta.origin, p.lat, p.lon);
         const mx = map.x + map.w / 2 + (wx - state.cx) * k;
@@ -2707,8 +2712,8 @@ function setupTopo() {
     if (!data?.meta?.origin) return null;
     const L = layout(state);
     const { map } = L;
-    const k = map.w / 2 / state.half; // mm per metre
-    const halfW = state.half;
+    const halfW = shown();
+    const k = map.w / 2 / halfW; // mm per metre
     const halfH = map.h / 2 / k;
     const [north, west] = toLatLon(data.meta.origin, state.cx - halfW, state.cy + halfH);
     const [south, east] = toLatLon(data.meta.origin, state.cx + halfW, state.cy - halfH);
@@ -2722,7 +2727,7 @@ function setupTopo() {
       north: Math.min(85, north + padLat),
       cellWidthM: (halfW * 2) / gRes,
       gridRes: gRes,
-      key: `${Number(data.meta.origin.lat).toFixed(4)},${Number(data.meta.origin.lon).toFixed(4)}:${Math.round(state.cx)},${Math.round(state.cy)},${Math.round(state.half)}:${state.size}:${state.landscape ? 1 : 0}:g${gRes}`,
+      key: `${Number(data.meta.origin.lat).toFixed(4)},${Number(data.meta.origin.lon).toFixed(4)}:${Math.round(state.cx)},${Math.round(state.cy)},${Math.round(halfW)}:${Math.round(map.h)}:${state.size}:${state.landscape ? 1 : 0}:g${gRes}`,
     };
   };
 

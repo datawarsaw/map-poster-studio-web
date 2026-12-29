@@ -768,6 +768,46 @@ export function sampleGridElev(dem, lat, lon) {
   return (v00 * (1 - dx) + v10 * dx) * (1 - dy) + (v01 * (1 - dx) + v11 * dx) * dy;
 }
 
+const camera = (topo) => ({
+  yawRad: ((topo.yaw ?? 0) * Math.PI) / 180,
+  pitchRad: (clamp(topo.pitch ?? 42, 10, 80) * Math.PI) / 180,
+  lift: 0.22 * clamp(topo.exag ?? 1.8, 0.5, 4.0),
+});
+
+/** Width and depth of the DEM area on the ground, as shares of the longer side. A degree of longitude
+ *  shortens with latitude, so degrees alone would squash the land. */
+export function groundShape(dem) {
+  const { west, south, east, north } = dem.bounds;
+  const w = (east - west) * Math.cos((((north + south) / 2) * Math.PI) / 180), h = north - south;
+  const big = Math.max(1e-9, w, h);
+  return { wide: w / big, deep: h / big };
+}
+
+/** The grid lines the 3D mesh is built on: at most about 60 each way, whatever was sampled. */
+function meshLines(n) {
+  const step = Math.max(1, Math.ceil((n - 1) / 58)), out = [];
+  for (let i = 0; i < n; i += step) out.push(i);
+  if (out[out.length - 1] !== n - 1) out.push(n - 1);
+  return out;
+}
+
+/** Height of the surface as drawn in 3D (between the mesh corners), so that what lies on it, and what
+ *  hides it, is the same ground the eye sees. fx, fy: 0..1 from the west and north edges. */
+function meshHeight(dem) {
+  const cols = meshLines(dem.cols), rows = meshLines(dem.rows);
+  const at = (lines, x) => {
+    const i = Math.min(lines.length - 2, Math.floor(x / (lines[1] - lines[0])));
+    return [lines[i], lines[i + 1], (x - lines[i]) / (lines[i + 1] - lines[i])];
+  };
+  return (fx, fy) => {
+    const [c0, c1, dx] = at(cols, clamp(fx, 0, 1) * (dem.cols - 1));
+    const [r0, r1, dy] = at(rows, clamp(fy, 0, 1) * (dem.rows - 1));
+    const v = [dem.grid[r0 * dem.cols + c0], dem.grid[r0 * dem.cols + c1], dem.grid[r1 * dem.cols + c0], dem.grid[r1 * dem.cols + c1]]
+      .map((h) => (Number.isFinite(h) ? h : dem.minE));
+    return (v[0] * (1 - dx) + v[1] * dx) * (1 - dy) + (v[2] * (1 - dx) + v[3] * dx) * dy;
+  };
+}
+
 /**
  * Pure shared 3D projection: maps geographic (lat, lon, elev) into poster (x, y) mm and depth.
  * Used identically by the 3D quad mesh, peak labels, GPX-on-3D track, and Start/Finish/Highest pins.
@@ -779,18 +819,17 @@ export function projectPoint3D(lat, lon, elev, dem, topo, map, fit = null) {
   const range = Math.max(10, dem.maxE - dem.minE);
   const hNorm = Number.isFinite(elev) ? Math.max(0, (elev - dem.minE) / range) : 0;
 
-  const yawRad = (((topo.yaw ?? 0) * Math.PI) / 180);
-  const pitchRad = ((clamp(topo.pitch ?? 42, 10, 80) * Math.PI) / 180);
-  const exag = clamp(topo.exag ?? 1.8, 0.5, 4.0);
+  const { yawRad, pitchRad, lift } = camera(topo);
+  const { wide, deep } = groundShape(dem);
 
-  // Rotate around Z (vertical axis) by yaw
+  // Rotate around Z (vertical axis) by yaw, on the ground in its true proportions
   const cs = Math.cos(yawRad), sn = Math.sin(yawRad);
-  const rx = u * cs - v * sn;
-  const ry = u * sn + v * cs;
+  const rx = u * wide * cs - v * deep * sn;
+  const ry = u * wide * sn + v * deep * cs;
 
   // Scale to fit comfortably inside the poster map frame
   const span = Math.min(map.w, map.h) * 0.78;
-  const zHeight = hNorm * span * 0.22 * exag;
+  const zHeight = hNorm * span * lift;
   const sx = map.x + map.w / 2 + rx * span;
   const sy = map.y + map.h * 0.56 + ry * span * Math.sin(pitchRad) - zHeight * Math.cos(pitchRad * 0.7);
   if (!fit) return { x: sx, y: sy, depth: ry, z: zHeight };
@@ -798,16 +837,16 @@ export function projectPoint3D(lat, lon, elev, dem, topo, map, fit = null) {
 }
 
 /**
- * Scale and shift that hold the whole turned and tilted terrain, and so the track on it, inside the map
- * above a card `reserve` mm high. Room is left over the summit for its label.
+ * Scale and shift that hold the whole turned and tilted terrain inside the map, with room over the
+ * summit for its label.
  */
-export function view3D(topoRaw, dem, map, u, reserve = 0) {
+export function view3D(topoRaw, dem, map, u) {
   const topo = validateTopo(topoRaw, { strict: false });
   if (!topo || !dem?.grid || !dem.bounds) return null;
   const { west, south, east, north } = dem.bounds;
   let x0 = Infinity, x1 = -Infinity, y0 = Infinity, y1 = -Infinity;
-  for (let r = 0; r < dem.rows; r++) {
-    for (let c = 0; c < dem.cols; c++) {
+  for (const r of meshLines(dem.rows)) {
+    for (const c of meshLines(dem.cols)) {
       const elev = dem.grid[r * dem.cols + c];
       if (!Number.isFinite(elev)) continue;
       const p = projectPoint3D(north - (r / (dem.rows - 1)) * (north - south), west + (c / (dem.cols - 1)) * (east - west), elev, dem, topo, map);
@@ -815,18 +854,100 @@ export function view3D(topoRaw, dem, map, u, reserve = 0) {
     }
   }
   if (!(x1 > x0 && y1 > y0)) return null;
-  const w = map.w - 6 * u, top = map.y + 8 * u, h = map.y + map.h - reserve - 3 * u - top;
+  const w = map.w - 6 * u, top = map.y + 8 * u, h = map.y + map.h - 3 * u - top;
   const s = Math.min(w / (x1 - x0), h / (y1 - y0));
   return { s, cx: (x0 + x1) / 2, cy: (y0 + y1) / 2, x: map.x + map.w / 2, y: top + h / 2 };
 }
 
-/** Where a geographic point stands on the 3D terrain, or null off it. */
-export function pointOnTerrain(lat, lon, dem, topoRaw, map, fit) {
+/**
+ * The 3D terrain as a place to put things on: (lat, lon) → { x, y, visible } or null off it. A point is
+ * not visible when nearer ground stands in the line of sight to it.
+ */
+export function terrainView(topoRaw, dem, map, fit) {
   const topo = validateTopo(topoRaw, { strict: false });
   const { west, south, east, north } = dem.bounds;
-  if (lat < south || lat > north || lon < west || lon > east) return null;
-  const elev = sampleGridElev(dem, lat, lon);
-  return projectPoint3D(lat, lon, Number.isFinite(elev) ? elev : dem.minE, dem, topo, map, fit);
+  const height = meshHeight(dem), range = Math.max(10, dem.maxE - dem.minE);
+  const { yawRad, pitchRad, lift } = camera(topo), { wide, deep } = groundShape(dem);
+  const cs = Math.cos(yawRad), sn = Math.sin(yawRad);
+  // Towards the eye, the line of sight climbs this much (in lifted height) per unit of ground.
+  const climb = Math.sin(pitchRad) / Math.cos(pitchRad * 0.7);
+  const step = 0.4 * Math.min(wide / 58, deep / 58), slack = 0.001;
+  const zOf = (elev) => Math.max(0, (elev - dem.minE) / range) * lift;
+  return (lat, lon) => {
+    if (lat < south || lat > north || lon < west || lon > east) return null;
+    const fx = (lon - west) / (east - west), fy = (north - lat) / (north - south);
+    const elev = height(fx, fy), z = zOf(elev);
+    const X = (fx - 0.5) * wide, Y = (fy - 0.5) * deep;
+    let visible = true;
+    for (let t = step; visible; t += step) {
+      // t units nearer to the eye on the turned ground, turned back onto the map
+      const gx = (X + t * sn) / wide + 0.5, gy = (Y + t * cs) / deep + 0.5, sight = z + t * climb;
+      if (gx < 0 || gx > 1 || gy < 0 || gy > 1 || sight > lift) break;
+      if (zOf(height(gx, gy)) > sight + slack) visible = false;
+    }
+    const p = projectPoint3D(lat, lon, elev, dem, topo, map, fit);
+    return { x: p.x, y: p.y, visible };
+  };
+}
+
+/** A plan of the terrain (layered paper): the DEM area laid on the map window, which has its proportions. */
+export function planView(dem, map) {
+  const { west, south, east, north } = dem.bounds;
+  return (lat, lon) => (lat < south || lat > north || lon < west || lon > east ? null : {
+    x: map.x + ((lon - west) / (east - west)) * map.w, y: map.y + ((north - lat) / (north - south)) * map.h, visible: true,
+  });
+}
+
+/** How the ridgelines lie: one scale for east and north, centred, with room above for the lifted heights. */
+function ridgeFrame(topo, dem, map, u) {
+  const lines = 44;
+  const maxLift = (map.h / lines) * 2.8 * (0.6 + clamp(topo.exag ?? 1.8, 0.5, 4.0) * 0.35);
+  const { wide, deep } = groundShape(dem);
+  const room = { w: map.w * 0.9, h: map.h - maxLift - 8 * u };
+  const s = Math.min(room.w / wide, room.h / deep), w = wide * s, h = deep * s;
+  return { lines, maxLift, x: map.x + (map.w - w) / 2, y: map.y + maxLift + 4 * u + (room.h - h) / 2, w, h };
+}
+
+export function ridgeView(topoRaw, dem, map, u) {
+  const topo = validateTopo(topoRaw, { strict: false });
+  const { west, south, east, north } = dem.bounds, f = ridgeFrame(topo, dem, map, u), range = Math.max(1, dem.maxE - dem.minE);
+  return (lat, lon) => {
+    if (lat < south || lat > north || lon < west || lon > east) return null;
+    const elev = sampleGridElev(dem, lat, lon), norm = Number.isFinite(elev) ? (elev - dem.minE) / range : 0;
+    return { x: f.x + ((lon - west) / (east - west)) * f.w, y: f.y + ((north - lat) / (north - south)) * f.h - norm * f.maxLift, visible: true };
+  };
+}
+
+/**
+ * The track on a terrain drawing. Each part is its own line, followed cell by cell between its points;
+ * what the terrain hides is left out and comes back where the track shows again.
+ */
+export function drawRouteOnTerrain(pen, route, project, dem, { color, halo, u }) {
+  const { west, south, east, north } = dem.bounds;
+  const cell = Math.min((east - west) / (dem.cols - 1), (north - south) / (dem.rows - 1)) / 2;
+  const pieces = [];
+  for (const line of routeLines(route)) {
+    let piece = null;
+    for (let i = 0; i < line.length; i++) {
+      const [lat, lon] = line[i], [plat, plon] = line[i - 1] || line[i];
+      const n = Math.max(1, Math.ceil(Math.hypot(lat - plat, lon - plon) / cell));
+      for (let j = i ? 1 : n; j <= n; j++) {
+        const q = project(plat + ((lat - plat) * j) / n, plon + ((lon - plon) * j) / n);
+        if (!q?.visible) piece = null;
+        else if (!piece) pieces.push(piece = [q]);
+        else piece.push(q);
+      }
+    }
+  }
+  for (const [ink, width] of [[halo, 1.05 * u], [color, 0.55 * u]]) {
+    let any = false;
+    for (const piece of pieces) {
+      if (piece.length < 2) continue;
+      piece.forEach((q, i) => { if (i) pen.L(q.x, q.y); else pen.M(q.x, q.y); });
+      any = true;
+    }
+    if (any) pen.stroke(ink, width);
+  }
 }
 
 /** Start, finish and highest point. A start and finish on one spot are drawn one inside the other. */
@@ -834,21 +955,28 @@ export function drawRouteMarkers(pen, metrics, project, bg, u) {
   if (!metrics) return;
   const at = (p) => (p ? project(p.lat, p.lon) : null);
   const start = at(metrics.startPt), finish = at(metrics.finishPt), high = at(metrics.highestPt);
-  const diamond = (p, r, color) => {
-    pen.M(p.x + r, p.y); pen.L(p.x, p.y - r); pen.L(p.x - r, p.y); pen.L(p.x, p.y + r); pen.Z();
-    pen.fill(color);
+  const trace = (p, r) => { pen.M(p.x + r, p.y); pen.L(p.x, p.y - r); pen.L(p.x - r, p.y); pen.L(p.x, p.y + r); pen.Z(); };
+  // A point behind the terrain keeps its place, drawn as an outline only.
+  const mark = (p, outer, inner, color) => {
+    if (p.visible === false) {
+      trace(p, inner); pen.stroke(bg, 0.75 * u);
+      trace(p, inner); pen.stroke(color, 0.34 * u);
+    } else {
+      trace(p, outer); pen.fill(bg);
+      trace(p, inner); pen.fill(color);
+    }
   };
   const near = start && finish && Math.hypot(start.x - finish.x, start.y - finish.y) < 2.2 * u;
-  if (start) { diamond(start, (near ? 2.5 : 1.55) * u, bg); diamond(start, (near ? 2.1 : 1.15) * u, '#2D7D46'); }
-  if (finish) { diamond(finish, (near ? 1.3 : 1.55) * u, bg); diamond(finish, (near ? 0.95 : 1.15) * u, '#D93A1E'); }
-  if (high) { diamond(high, 1.75 * u, bg); diamond(high, 1.3 * u, '#1B1A17'); }
+  if (start) mark(start, (near ? 2.5 : 1.55) * u, (near ? 2.1 : 1.15) * u, '#2D7D46');
+  if (finish) mark(finish, (near ? 1.3 : 1.55) * u, (near ? 0.95 : 1.15) * u, '#D93A1E');
+  if (high) mark(high, 1.75 * u, 1.3 * u, '#1B1A17');
 }
 
 /**
  * Draw 3D Relief rotated & tilted terrain mesh (back-to-front painter's algorithm)
  * with optional draped P14 GPX route, Start/Finish/Highest markers, and peak labels.
  */
-export function drawTopo3D(pen, topoRaw, dem, L, T, overlay = {}) {
+export function drawTopo3D(pen, topoRaw, dem, L, T) {
   const topo = validateTopo(topoRaw, { strict: false });
   if (!topo || !dem?.grid || !dem.bounds) return;
   const { map, u } = L;
@@ -862,20 +990,13 @@ export function drawTopo3D(pen, topoRaw, dem, L, T, overlay = {}) {
   pen.fill(bg);
 
   // Cap rendered 3D mesh to ≤ 62 cols for silky-smooth SVG/PDF/UHD performance even when sampling 384
-  const stepX = Math.max(1, Math.ceil((dem.cols - 1) / 58));
-  const stepY = Math.max(1, Math.ceil((dem.rows - 1) / 58));
-  const mCols = [];
-  for (let c = 0; c < dem.cols; c += stepX) mCols.push(c);
-  if (mCols[mCols.length - 1] !== dem.cols - 1) mCols.push(dem.cols - 1);
-  const mRows = [];
-  for (let r = 0; r < dem.rows; r += stepY) mRows.push(r);
-  if (mRows[mRows.length - 1] !== dem.rows - 1) mRows.push(dem.rows - 1);
+  const mCols = meshLines(dem.cols), mRows = meshLines(dem.rows), fit = view3D(topo, dem, map, u);
 
   const proj = (c, r) => {
     const lat = north - (r / (dem.rows - 1)) * (north - south);
     const lon = west + (c / (dem.cols - 1)) * (east - west);
     const elev = dem.grid[r * dem.cols + c];
-    return projectPoint3D(lat, lon, elev, dem, topo, map, overlay.fit);
+    return projectPoint3D(lat, lon, elev, dem, topo, map, fit);
   };
 
   // Build quad list sorted back-to-front by projected depth
@@ -920,29 +1041,6 @@ export function drawTopo3D(pen, topoRaw, dem, L, T, overlay = {}) {
       }
     }
     if (any) pen.stroke(pal.contour, 0.1 * u);
-  }
-
-  // P14: the track lies on the terrain. Each part is its own line, followed cell by cell between its points.
-  const lines = routeLines(overlay.route);
-  if (lines.length) {
-    const cell = Math.min((east - west) / (dem.cols - 1), (north - south) / (dem.rows - 1));
-    const routeColor = overlay.routeColor || '#D93A1E';
-    for (const [color, width] of [[bg, 1.05 * u], [routeColor, 0.55 * u]]) {
-      for (const line of lines) {
-        let open = false;
-        for (let i = 0; i < line.length; i++) {
-          const [lat, lon] = line[i], [plat, plon] = line[i - 1] || line[i];
-          const n = Math.max(1, Math.ceil(Math.hypot(lat - plat, lon - plon) / cell));
-          for (let j = i ? 1 : n; j <= n; j++) {
-            const q = pointOnTerrain(plat + ((lat - plat) * j) / n, plon + ((lon - plon) * j) / n, dem, topo, map, overlay.fit);
-            if (!q) open = false;
-            else if (!open) { pen.M(q.x, q.y); open = true; }
-            else pen.L(q.x, q.y);
-          }
-        }
-      }
-      pen.stroke(color, width);
-    }
   }
 }
 
@@ -1040,28 +1138,22 @@ export function drawRidgeline(pen, topoRaw, dem, L, T) {
   const bg = isDark ? '#14171C' : (T.bg || '#F5EFE0');
   const strokeCol = isDark ? '#F0ECE2' : ((TOPO_PALETTES[topo.palette] || TOPO_PALETTES.alpine).contour || '#1B1A17');
   const range = Math.max(1, dem.maxE - dem.minE);
-  const lines = 44;
-  const exag = clamp(topo.exag ?? 1.8, 0.5, 4.0);
-  const maxLift = (map.h / lines) * 2.8 * (0.6 + exag * 0.35);
+  const frame = ridgeFrame(topo, dem, map, u), { lines, maxLift } = frame;
 
   pen.M(map.x - 1, map.y - 1); pen.L(map.x + map.w + 1, map.y - 1);
   pen.L(map.x + map.w + 1, map.y + map.h + 1); pen.L(map.x - 1, map.y + map.h + 1); pen.Z();
   pen.fill(bg);
 
-  const padX = map.w * 0.05;
-  const innerW = map.w - padX * 2;
-  const topY = map.y + maxLift * 0.8 + 4 * u;
-  const spanY = map.h - maxLift * 0.8 - 8 * u;
 
   for (let i = 0; i < lines; i++) {
     const gr = Math.min(dem.rows - 1, Math.round((i / (lines - 1)) * (dem.rows - 1)));
-    const baseY = topY + (i / (lines - 1)) * spanY;
+    const baseY = frame.y + (i / (lines - 1)) * frame.h;
     const stepX = Math.max(1, Math.ceil(dem.cols / 84));
     const pts = [];
     for (let c = 0; c < dem.cols; c += stepX) {
       const h = dem.grid[gr * dem.cols + c];
       const norm = Number.isFinite(h) ? (h - dem.minE) / range : 0;
-      const px = map.x + padX + (c / Math.max(1, dem.cols - 1)) * innerW;
+      const px = frame.x + (c / Math.max(1, dem.cols - 1)) * frame.w;
       const py = baseY - norm * maxLift;
       pts.push([px, py]);
     }
@@ -1086,7 +1178,7 @@ export function drawRidgeline(pen, topoRaw, dem, L, T) {
 /**
  * Draw summit peak labels (name, elevation m, coordinates) for 2D, 3D Relief, Layered Paper & Ridgeline.
  */
-export function drawPeakLabels(pen, topoRaw, dem, L, T, helpers, { fit = null, floor = null, avoid = [] } = {}) {
+export function drawPeakLabels(pen, topoRaw, dem, L, T, helpers, { project = null, avoid = [] } = {}) {
   const topo = validateTopo(topoRaw, { strict: false });
   if (!topo?.showPeaks || !topo.peaks?.length || !dem?.bounds || !helpers?.setLine || !helpers?.glyph) return;
   const { map, u } = L;
@@ -1099,22 +1191,18 @@ export function drawPeakLabels(pen, topoRaw, dem, L, T, helpers, { fit = null, f
   const pins = [];
   const labels = [];
   const seen = [];
-  const bottom = floor ?? map.y + map.h;
+  const bottom = map.y + map.h;
 
   for (const pk of topo.peaks) {
     if (pk.lat < south || pk.lat > north || pk.lon < west || pk.lon > east) continue;
     let px, py;
-    if (is3D) {
-      const demEle = sampleGridElev(dem, pk.lat, pk.lon);
-      const elev = Number.isFinite(demEle) ? demEle : (pk.elev ?? dem.minE);
-      const p3 = projectPoint3D(pk.lat, pk.lon, elev, dem, topo, map, fit);
-      px = p3.x; py = p3.y;
-    } else if (dem.toPoster && (topo.mode || '2d') === '2d') {
+    if (project) {
+      const q = project(pk.lat, pk.lon);
+      if (!q) continue;
+      px = q.x; py = q.y;
+    } else if (dem.toPoster) {
       [px, py] = dem.toPoster(pk.lat, pk.lon);
-    } else {
-      px = map.x + ((pk.lon - west) / Math.max(1e-9, east - west)) * map.w;
-      py = map.y + ((north - pk.lat) / Math.max(1e-9, north - south)) * map.h;
-    }
+    } else continue;
     if (px < map.x + 2 * u || px > map.x + map.w - 2 * u || py < map.y + 2 * u || py > bottom - 2 * u) continue;
     pins.push({ px, py });
     seen.push({ pk, px, py });

@@ -3,10 +3,10 @@
 // The same draw() feeds the screen, the PNG, the PDF and the print sheet through a "pen".
 import { drawStory } from './story.js';
 import { drawPlaces } from './places.js';
-import { drawTravelOverlay, travelStripHeight } from './travel-story.js';
+import { drawTravelOverlay, drawTravelStrip, travelStripHeight } from './travel-story.js';
 import { drawTypographyOverlay, getCustomFontFace, makeCustomFaceAdapter, getTitleOffset } from './typography.js';
-import { drawTopoSurface, drawTopoContours, drawTopo3D, view3D, pointOnTerrain, drawRouteMarkers, drawLayeredPaper, drawRidgeline, drawPeakLabels, DEM_ATTRIBUTION } from './topo.js';
-import { computeOutdoorMetrics, outdoorPanel, drawOutdoorProfile, drawOutdoorSeriesBadge, ACTIVITY_TYPES } from './outdoor.js';
+import { drawTopoSurface, drawTopoContours, drawTopo3D, view3D, terrainView, planView, ridgeView, drawRouteOnTerrain, drawRouteMarkers, drawLayeredPaper, drawRidgeline, drawPeakLabels, DEM_ATTRIBUTION } from './topo.js';
+import { computeOutdoorMetrics, outdoorCard, drawOutdoorProfile, drawOutdoorSeriesBadge, ACTIVITY_TYPES } from './outdoor.js';
 import { drawRoute, routeLines } from './route.js';
 import { drawTransit } from './transit.js';
 import { recolour, GROUPS } from './style.js';
@@ -124,7 +124,21 @@ export function layout(state) {
   const map = state.border
     ? { x: m, y: head || m, w: w - 2 * m, h: h - (head || m) - block }
     : { x: 0, y: head, w, h: h - head - block };
-  return { w, h, u, m, map, tall, head };
+  return { w, h, u, m, tall, head, ...roomForCard(state, map, u) };
+}
+
+/** A profile card gets its own room at the foot of the map window, so it can never hide the track. The
+ *  window gets shorter and shows the same height of ground at a smaller scale (zoom ≥ 1 on state.half),
+ *  so a frame saved before loses nothing, and switching the card off restores it exactly. */
+function roomForCard(state, full, u) {
+  const foot = full.y + full.h;
+  const outdoor = outdoorCard(state.outdoor, state.travel, state.route, u, full.h);
+  const height = outdoor?.h ?? travelStripHeight(state.travel, u);
+  if (!height) return { map: full, card: null, zoom: 1, foot };
+  const gap = 1.6 * u, edge = state.border ? 0 : 3 * u, under = state.border ? 0 : gap;
+  const map = { ...full, h: full.h - height - gap - under };
+  const card = { ...outdoor, outdoor: Boolean(outdoor), x: full.x + edge, y: map.y + map.h + gap, w: full.w - 2 * edge, h: height };
+  return { map, card, zoom: full.h / map.h, foot };
 }
 
 /** Keep the map window inside the packaged data. Live maps load more instead, so only size and latitude are limited. */
@@ -147,14 +161,17 @@ export function clampView(state, { live, regional, half, origin }) {
 /** The frame that shows a whole box ({ lat, lon, w, h }, in metres) with some room around it,
  *  or null where even the widest map is too small. */
 export function frameFor(state, { lat, lon, w, h }, maxHalf = LIVE_MAX_HALF) {
-  const { map } = layout(state), need = Math.max(w, (h * map.w) / map.h), widest = (2 * maxHalf) / 1.03;
-  return need > widest ? null : { lat, lon, half: Math.min(maxHalf, Math.max(MIN_HALF, (need / 2) * 1.15)) };
+  const { map, zoom } = layout(state);
+  // state.half is measured on the window without a card, and there the box must still fit once it is off.
+  const bare = Math.max(w, (h * map.w) / (map.h * zoom)), widest = (2 * maxHalf) / 1.03;
+  const half = Math.max((Math.max(w, (h * map.w) / map.h) / zoom / 2) * 1.15, (bare / 2) * 1.03);
+  return bare > widest ? null : { lat, lon, half: Math.min(maxHalf, Math.max(MIN_HALF, half)) };
 }
 
 /** Half side of the square a view needs, in metres from its own centre. */
 export function reach(state) {
-  const { map } = layout(state);
-  return state.half * Math.max(1, map.h / map.w);
+  const { map, zoom } = layout(state);
+  return state.half * zoom * Math.max(1, map.h / map.w);
 }
 
 const wrap = (lon) => (lon >= -180 && lon < 180 ? lon : ((((lon + 180) % 360) + 360) % 360) - 180);
@@ -266,7 +283,7 @@ function setTitle(F, str, track, cap, width, height, hang) {
 export function draw(pen, state, data, view, { skipMap = false } = {}) {
   const L = layout(state), T = themeOf(state), { map, u } = L;
   const storyHelpers = { fromLatLon, setLine, glyph };
-  const outdoor = outdoorScene(state, data, L);
+  const terrain = terrainScene(state, data, L);
   view ||= { x: 0, y: 0, w: L.w, h: L.h };
   if (!skipMap) {
     const px = pen.px || 0;
@@ -276,7 +293,7 @@ export function draw(pen, state, data, view, { skipMap = false } = {}) {
     drawMap(pen, state, data, map, view, T, L.w);
     if (state.story) drawStory(pen, state, data, L, T, storyHelpers);
     if (state.places?.length) drawPlaces(pen, state, data, L, T, storyHelpers);
-    if (state.travel) drawTravelOverlay(pen, state, data, L, T, storyHelpers, outdoor.travel);
+    if (state.travel) drawTravelOverlay(pen, state, data, L, T, storyHelpers, terrain);
     if (state.typography) drawTypographyOverlay(pen, state, data, L, T, storyHelpers);
     pen.unclip();
     // A map that runs off the right edge fills the cut column too. (None runs off the bottom.)
@@ -289,7 +306,7 @@ export function draw(pen, state, data, view, { skipMap = false } = {}) {
       drawMap(pen, state, data, map, { ...view, x: cut, w }, T, L.w, cut + w);
       if (state.story) drawStory(pen, state, data, L, T, storyHelpers);
       if (state.places?.length) drawPlaces(pen, state, data, L, T, storyHelpers);
-      if (state.travel) drawTravelOverlay(pen, state, data, L, T, storyHelpers, outdoor.travel);
+      if (state.travel) drawTravelOverlay(pen, state, data, L, T, storyHelpers, terrain);
       if (state.typography) drawTypographyOverlay(pen, state, data, L, T, storyHelpers);
       pen.unclip();
     }
@@ -297,10 +314,14 @@ export function draw(pen, state, data, view, { skipMap = false } = {}) {
     pen.clip(map);
     if (state.story) drawStory(pen, state, data, L, T, storyHelpers);
     if (state.places?.length) drawPlaces(pen, state, data, L, T, storyHelpers);
-    if (state.travel) drawTravelOverlay(pen, state, data, L, T, storyHelpers, outdoor.travel);
+    if (state.travel) drawTravelOverlay(pen, state, data, L, T, storyHelpers, terrain);
     if (state.typography) drawTypographyOverlay(pen, state, data, L, T, storyHelpers);
     pen.unclip();
   }
+  // Under the map, outside its clip: the figures and the profile.
+  const metrics = L.card?.outdoor ? computeOutdoorMetrics(state.travel, state.route, state.outdoor.activity) : null;
+  if (metrics) drawOutdoorProfile(pen, state.outdoor, metrics, L, T, { setLine, glyph, face: data.type.text });
+  else if (state.travel) drawTravelStrip(pen, state, data, L, T, storyHelpers);
   if (state.marker) {
     const x = map.x + map.w / 2, y = map.y + map.h / 2;
     disc(pen, x, y, 1.9 * u); pen.fill(T.bg);
@@ -309,21 +330,20 @@ export function draw(pen, state, data, view, { skipMap = false } = {}) {
   (TEXT[state.layout] || classicText)(pen, state, data, L, T);
 }
 
-/** What the Outdoor card and the 3D terrain ask of each other: the card, the fit that keeps terrain and
- *  track above it, and how the Travel Stories layer follows (no second strip; stops on the terrain). */
-function outdoorScene(state, data, L) {
-  const metrics = state.outdoor?.enabled ? computeOutdoorMetrics(state.travel, state.route, state.outdoor.activity) : null;
-  const card = outdoorPanel(state.outdoor, metrics, L);
-  const is3D = Boolean(state.topo?.enabled && data.dem && state.topo.mode === '3d-relief');
-  const strip = card ? 0 : travelStripHeight(state.travel, L.u);
-  const reserve = card ? card.h + 2.5 * L.u : strip;
-  const fit = is3D && state.route ? view3D(state.topo, data.dem, L.map, L.u, reserve) : null;
-  const project = is3D ? (lat, lon) => pointOnTerrain(lat, lon, data.dem, state.topo, L.map, fit) : null;
-  return { metrics, card, fit, project, floor: card ? card.y : null, travel: { hideStrip: Boolean(card), project: fit ? project : null } };
+/** Where a point of the ground stands in a terrain drawing (3D, paper, ridgeline); project is null on a
+ *  flat map, or while the elevations are still on their way. */
+function terrainScene(state, data, L) {
+  const mode = state.topo?.enabled && data.dem ? state.topo.mode : '2d';
+  const { map, u } = L;
+  if (mode === '3d-relief') return { mode, project: terrainView(state.topo, data.dem, map, view3D(state.topo, data.dem, map, u)) };
+  if (mode === 'layered-paper') return { mode, project: planView(data.dem, map) };
+  if (mode === 'ridgeline') return { mode, project: ridgeView(state.topo, data.dem, map, u) };
+  return { mode: '2d', project: null };
 }
 
 function drawMap(pen, state, data, map, view, T, pageW, right = map.x + map.w) {
-  const k = map.w / 2 / state.half; // mm per metre
+  const Lnow = layout(state), half = state.half * Lnow.zoom; // the ground half-width the window shows
+  const k = map.w / 2 / half; // mm per metre
   const X = map.x + map.w / 2 - state.cx * k, Y = map.y + map.h / 2 + state.cy * k;
   const v = {
     x0: Math.max(view.x, map.x), y0: Math.max(view.y, map.y),
@@ -341,11 +361,11 @@ function drawMap(pen, state, data, map, view, T, pageW, right = map.x + map.w) {
       return [wx * k + X, Y - wy * k];
     },
   } : null;
-  const topoMode = state.topo?.mode || '2d';
-  const Lnow = layout(state);
   const labelHelpers = { setLine, glyph, face: data.type.text };
-  const outdoor = outdoorScene(state, data, Lnow), outdoorMetrics = outdoor.metrics;
-  const markers = outdoorMetrics && state.outdoor?.showMarkers !== false ? outdoorMetrics : null;
+  const terrain = terrainScene(state, { dem }, Lnow);
+  const markers = state.outdoor?.enabled && state.outdoor.showMarkers !== false
+    ? computeOutdoorMetrics(state.travel, state.route, state.outdoor.activity) : null;
+  const trackColor = (ACTIVITY_TYPES[state.outdoor?.activity] || ACTIVITY_TYPES.hiking).color;
   // Where labels should not go: heavily the markers, lightly the track.
   const busy = (project) => [
     ...routeLines(state.route).flatMap((line) => line.map((p) => project(...p)).filter(Boolean).map((q) => [q.x, q.y, 1])),
@@ -353,23 +373,14 @@ function drawMap(pen, state, data, map, view, T, pageW, right = map.x + map.w) {
       .map((p) => project(p.lat, p.lon)).filter(Boolean).map((q) => [q.x, q.y, 1000]),
   ];
 
-  if (dem && (topoMode === '3d-relief' || topoMode === 'layered-paper' || topoMode === 'ridgeline')) {
-    if (topoMode === '3d-relief') {
-      drawTopo3D(pen, state.topo, dem, Lnow, T, {
-        route: state.route,
-        fit: outdoor.fit,
-        routeColor: (ACTIVITY_TYPES[state.outdoor?.activity] || ACTIVITY_TYPES.hiking).color,
-      });
-    } else if (topoMode === 'layered-paper') {
-      drawLayeredPaper(pen, state.topo, dem, Lnow, T);
-    } else {
-      drawRidgeline(pen, state.topo, dem, Lnow, T);
-    }
-    const solid = topoMode === '3d-relief';
-    drawPeakLabels(pen, state.topo, dem, Lnow, T, labelHelpers,
-      { fit: outdoor.fit, floor: outdoor.floor, avoid: solid ? busy(outdoor.project) : [] });
-    if (solid) drawRouteMarkers(pen, markers, outdoor.project, T.bg, Lnow.u);
-    if (outdoorMetrics) drawOutdoorProfile(pen, state.outdoor, outdoorMetrics, Lnow, T, labelHelpers);
+  if (terrain.project) {
+    const { project } = terrain;
+    if (terrain.mode === '3d-relief') drawTopo3D(pen, state.topo, dem, Lnow, T);
+    else if (terrain.mode === 'layered-paper') drawLayeredPaper(pen, state.topo, dem, Lnow, T);
+    else drawRidgeline(pen, state.topo, dem, Lnow, T);
+    if (state.route) drawRouteOnTerrain(pen, state.route, project, dem, { color: trackColor, halo: T.bg, u: Lnow.u });
+    drawPeakLabels(pen, state.topo, dem, Lnow, T, labelHelpers, { project, avoid: busy(project) });
+    drawRouteMarkers(pen, markers, project, T.bg, Lnow.u);
     if (state.outdoor?.seriesId) drawOutdoorSeriesBadge(pen, state.outdoor, Lnow, T, labelHelpers);
     return;
   }
@@ -399,7 +410,7 @@ function drawMap(pen, state, data, map, view, T, pageW, right = map.x + map.w) {
 
   if (dem) drawTopoContours(pen, state.topo, dem, layout(state), T);
 
-  const zoom = (pageW / 297) * (3000 / state.half) ** 0.72;
+  const zoom = (pageW / 297) * (3000 / half) ** 0.72;
   const streets = (c, color, width) => {
     if (off.has(`road${c}`)) return;
     const pad = width;
@@ -430,7 +441,7 @@ function drawMap(pen, state, data, map, view, T, pageW, right = map.x + map.w) {
   for (let c = 4; c >= 0; c--) streets(c, T.roads[c], ROAD_MM[c] * wide);
   // Regional mode: clean neutral cartographic grid (zero street tiles fetched)
   if (data.meta.regional) {
-    const rawStep = (state.half * 2) / 6;
+    const rawStep = (half * 2) / 6;
     const step = [5000, 10000, 20000, 50000, 100000].find((s) => s >= rawStep) || 100000;
     const xMin = Math.floor((v.x0 - X) / k / step) * step;
     const xMax = Math.ceil((v.x1 - X) / k / step) * step;
@@ -452,9 +463,8 @@ function drawMap(pen, state, data, map, view, T, pageW, right = map.x + map.w) {
     const [wx, wy] = fromLatLon(data.meta.origin, lat, lon);
     return { x: wx * k + X, y: Y - wy * k };
   };
-  if (dem) drawPeakLabels(pen, state.topo, dem, Lnow, T, labelHelpers, { floor: outdoor.floor, avoid: state.route ? busy(flat) : [] });
+  if (dem) drawPeakLabels(pen, state.topo, dem, Lnow, T, labelHelpers, { avoid: state.route ? busy(flat) : [] });
   drawRouteMarkers(pen, markers, flat, T.bg, Lnow.u);
-  if (outdoorMetrics) drawOutdoorProfile(pen, state.outdoor, outdoorMetrics, Lnow, T, labelHelpers);
   if (state.outdoor?.seriesId) drawOutdoorSeriesBadge(pen, state.outdoor, Lnow, T, labelHelpers);
 }
 
@@ -509,7 +519,7 @@ function galleryText(pen, state, data, L, T) {
   const { u, m, w, h, map, tall } = L, line = liner(pen, data, T), mid = w / 2, inner = w - 2 * m;
   const [tox, toy] = getTitleOffset(state);
   const F = titleFaceOf(state, data), track = { didone: 0.13, grotesk: 0.17, condensed: 0.2 }[state.lettering];
-  const foot = map.y + map.h, at = (portrait, other) => foot + (tall ? portrait : other) * u;
+  const foot = L.foot, at = (portrait, other) => foot + (tall ? portrait : other) * u;
   const set = setTitle(F, capitals(F, state.title), track, (tall ? 6.4 : 5.4) * u, inner, (tall ? 9.8 : 8) * u, 1.4 * u);
   drawTitle(pen, set, F, T, mid + tox, at(15.6, 12.4) - set.lift + toy, 0.5);
 
@@ -543,7 +553,7 @@ function editorialText(pen, state, data, L, T) {
   const set = setTitle(F, caps ? capitals(F, state.title) : state.title, track, (tall ? 11 : 8.4) * u, inner, room, (tall ? 2.4 : 1.8) * u);
   drawTitle(pen, set, F, T, m + tox, base - set.lift + toy, 0); // letters like the y of Kyoto keep clear of the map
 
-  const y = map.y + map.h + (tall ? 4.2 : 3.6) * u;
+  const y = L.foot + (tall ? 4.2 : 3.6) * u;
   drawCredit(pen, data, T, 1.25 * u, inner * 0.8, m, y, state);
   line('text', scaleText(state), 0.03, 1.25 * u, inner * 0.18, w - m, y, 1);
 }
@@ -571,7 +581,8 @@ function classicText(pen, state, data, L, T) {
 
 /** Scale of the printed sheet, rounded to three significant figures. */
 export function scaleOf(state) {
-  return Number(((state.half * 2000) / layout(state).map.w).toPrecision(3));
+  const { map, zoom } = layout(state);
+  return Number(((state.half * zoom * 2000) / map.w).toPrecision(3));
 }
 
 function rect(pen, x, y, w, h) { pen.M(x, y); pen.L(x + w, y); pen.L(x + w, y + h); pen.L(x, y + h); pen.Z(); }

@@ -167,7 +167,7 @@ export function drawStory(pen, state, data, L, T, helpers) {
   const { fromLatLon, setLine, glyph } = helpers;
 
   const [wx, wy] = fromLatLon(data.meta.origin, story.lat, story.lon);
-  const k = map.w / 2 / state.half; // mm per metre
+  const k = map.w / 2 / (state.half * (L.zoom || 1)); // mm per metre
   const mx = map.x + map.w / 2 + (wx - state.cx) * k;
   const my = map.y + map.h / 2 - (wy - state.cy) * k;
 

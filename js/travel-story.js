@@ -451,11 +451,11 @@ export function profileRuns(profile, breaks = []) {
   return cuts.slice(1).map((end, i) => profile.slice(cuts[i], end)).filter((run) => run.length);
 }
 
-/** Height of the bottom strip and whether it shows at all, so that others can keep clear of it. */
+/** Height of the stats and profile strip under the map, 0 when there is nothing to show. */
 export function travelStripHeight(travel, u) {
-  const hasProf = travel?.showProfile && travel.profile?.length >= 2;
-  const hasStats = travel?.showStats && formatTravelStats(travel);
-  return hasProf || hasStats ? (hasProf ? 11.5 * u : 0) + (hasStats ? 4.2 * u : 0) + 4.8 * u : 0;
+  const hasProf = travel?.showProfile !== false && travel?.profile?.length >= 2;
+  const hasStats = travel && travel.showStats !== false && formatTravelStats(travel);
+  return hasProf || hasStats ? (hasProf ? 11.5 * u : 0) + (hasStats ? 4.2 * u : 0) + 2.2 * u : 0;
 }
 
 function smallDisc(pen, x, y, r) {
@@ -468,30 +468,15 @@ function smallDisc(pen, x, y, r) {
   pen.Z();
 }
 
-/** Draw numbered stops, stats plaque, and optional elevation profile strip inside map clip. */
-export function drawTravelOverlay(pen, state, data, L, T, helpers, { hideStrip = false, project = null } = {}) {
+/** Numbered stops, inside the map's clip. project: where a point stands on a terrain drawing. */
+export function drawTravelOverlay(pen, state, data, L, T, helpers, { project = null } = {}) {
   const travel = validateTravel(state.travel, { strict: false });
   if (!travel) return;
   const { map, u } = L;
   const { fromLatLon, setLine, glyph } = helpers;
-  const k = map.w / 2 / state.half;
+  const k = map.w / 2 / (state.half * (L.zoom || 1));
   const F = data.type.text;
   const accent = TRAVEL_TYPES[travel.type]?.accent || T.accent;
-
-  // 1. Pre-compute elevation/stats strip rectangle so stop labels NEVER collide with it (MIC-455)
-  const hasProf = !hideStrip && travel.showProfile && Array.isArray(travel.profile) && travel.profile.length >= 2;
-  const statsTxt = !hideStrip && travel.showStats ? formatTravelStats(travel) : '';
-  const hasStrip = Boolean(hasProf || statsTxt);
-  const pad = 2.6 * u;
-  const stripW = Math.min(map.w - pad * 2, map.w * 0.92);
-  const stripX = map.x + (map.w - stripW) / 2;
-  const profH = hasProf ? 11.5 * u : 0;
-  const headH = statsTxt ? 4.2 * u : 0;
-  const boxH = profH + headH + 2.2 * u;
-  const boxY = map.y + map.h - pad - boxH;
-  const labelBounds = hasStrip
-    ? { x: map.x, y: map.y, w: map.w, h: Math.max(20 * u, boxY - map.y - 1.2 * u) }
-    : map;
 
   // 2. Project numbered stops & place labels using deterministic collision avoidance (MIC-455)
   if (travel.showStops && travel.stops.length) {
@@ -517,7 +502,7 @@ export function drawTravelOverlay(pen, state, data, L, T, helpers, { hideStrip =
     }
 
     // Draw collision-free labels first so stop numbers always stay 100% legible on top
-    const placed = layoutPlaceLabels(labelItems, labelBounds, 1.4 * u);
+    const placed = layoutPlaceLabels(labelItems, map, 1.4 * u);
     for (const box of placed) {
       const m = labelMeta.get(box.id);
       if (!m) continue;
@@ -544,8 +529,20 @@ export function drawTravelOverlay(pen, state, data, L, T, helpers, { hideStrip =
     }
   }
 
-  // 3. Elevation profile strip (ONLY when real profile data exists!)
-  if (!hasStrip) return;
+}
+
+/** The stats and elevation profile strip, in its own room under the map. */
+export function drawTravelStrip(pen, state, data, L, T, helpers) {
+  const travel = validateTravel(state.travel, { strict: false });
+  if (!travel || !L.card || L.card.outdoor) return;
+  const { u } = L, { x: stripX, y: boxY, w: stripW, h: boxH } = L.card;
+  const { setLine, glyph } = helpers;
+  const F = data.type.text;
+  const accent = TRAVEL_TYPES[travel.type]?.accent || T.accent;
+  const hasProf = travel.showProfile && travel.profile?.length >= 2;
+  const statsTxt = travel.showStats ? formatTravelStats(travel) : '';
+  const profH = hasProf ? 11.5 * u : 0;
+  const headH = statsTxt ? 4.2 * u : 0;
 
   pen.M(stripX, boxY); pen.L(stripX + stripW, boxY); pen.L(stripX + stripW, boxY + boxH); pen.L(stripX, boxY + boxH); pen.Z();
   pen.fill(T.bg);

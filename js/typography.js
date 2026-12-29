@@ -430,7 +430,7 @@ export function titleBounds(state, data, L) {
   const inner = w - 2 * m;
   const pad = 2.0 * u;
   if (state.layout === 'gallery') {
-    const foot = map.y + map.h;
+    const foot = L.foot ?? map.y + map.h;
     const base = foot + (tall ? 15.6 : 12.4) * u;
     const bh = (tall ? 11.0 : 9.0) * u;
     return { x: m + ox - pad, y: base - bh + oy - pad, w: inner + pad * 2, h: bh + 2.5 * u + pad * 2 };
