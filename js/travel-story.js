@@ -468,8 +468,8 @@ function smallDisc(pen, x, y, r) {
   pen.Z();
 }
 
-/** Numbered stops, inside the map's clip. project: where a point stands on a terrain drawing. */
-export function drawTravelOverlay(pen, state, data, L, T, helpers, { project = null } = {}) {
+/** Numbered stops on a flat map, inside its clip (a terrain drawing sets them with its other points). */
+export function drawTravelOverlay(pen, state, data, L, T, helpers) {
   const travel = validateTravel(state.travel, { strict: false });
   if (!travel) return;
   const { map, u } = L;
@@ -487,9 +487,8 @@ export function drawTravelOverlay(pen, state, data, L, T, helpers, { project = n
 
     for (const s of travel.stops) {
       const [wx, wy] = fromLatLon(data.meta.origin, s.lat, s.lon);
-      let mx = map.x + map.w / 2 + (wx - state.cx) * k;
-      let my = map.y + map.h / 2 - (wy - state.cy) * k;
-      if (project) { const q = project(s.lat, s.lon); if (!q) continue; mx = q.x; my = q.y; } // 3D terrain
+      const mx = map.x + map.w / 2 + (wx - state.cx) * k;
+      const my = map.y + map.h / 2 - (wy - state.cy) * k;
       const id = `stop-${s.num}`;
       projected.push({ s, id, mx, my, r });
       if (s.label) {

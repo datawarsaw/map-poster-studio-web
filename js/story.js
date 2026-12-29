@@ -91,7 +91,7 @@ export const STORY_ICON_PATHS = {
 
 /* ---------- shared pen geometry ---------- */
 
-function traceShape(pen, shape, x, y, s) {
+export function traceShape(pen, shape, x, y, s) {
   switch (shape) {
     case 'heart':
       pen.M(x, y + 0.92 * s);
@@ -145,7 +145,7 @@ function smallDisc(pen, x, y, r) {
   pen.Z();
 }
 
-function traceShapeDetail(pen, shape, x, y, s, bg) {
+export function traceShapeDetail(pen, shape, x, y, s, bg) {
   if (shape === 'pin') {
     smallDisc(pen, x, y - 1.38 * s, 0.33 * s);
     pen.fill(bg);
@@ -159,29 +159,9 @@ function traceShapeDetail(pen, shape, x, y, s, bg) {
   }
 }
 
-/** Draw the personal story marker (and optional dedication/date plaque) inside the map clip. */
-export function drawStory(pen, state, data, L, T, helpers) {
-  const story = validateStory(state.story, { strict: false });
-  if (!story) return;
+function storyPlaque(story, data, L, { setLine }) {
+  if (!story.dedication && !story.date) return null;
   const { map, u } = L;
-  const { fromLatLon, setLine, glyph } = helpers;
-
-  const [wx, wy] = fromLatLon(data.meta.origin, story.lat, story.lon);
-  const k = map.w / 2 / (state.half * (L.zoom || 1)); // mm per metre
-  const mx = map.x + map.w / 2 + (wx - state.cx) * k;
-  const my = map.y + map.h / 2 - (wy - state.cy) * k;
-
-  // Draw the marker with a uniform paper halo (works identically on Canvas, PDF, SVG, Print).
-  const s = 2.6 * u;
-  const halo = 1.15 * u;
-  traceShape(pen, story.shape, mx, my, s);
-  pen.stroke(T.bg, halo);
-  traceShape(pen, story.shape, mx, my, s);
-  pen.fill(T.accent);
-  traceShapeDetail(pen, story.shape, mx, my, s, T.bg);
-
-  // Optional caption plaque for dedication and/or date.
-  if (!story.dedication && !story.date) return;
   const F = data.type.text;
   const padX = 2.4 * u, padY = 1.7 * u, iconS = 1.35 * u, iconGap = 1.8 * u;
   const iconCol = iconS * 2.1 + iconGap;
@@ -202,11 +182,58 @@ export function drawStory(pen, state, data, L, T, helpers) {
 
   const boxW = Math.min(maxBoxW, 2 * padX + iconCol + textW);
   const boxH = Math.max(iconS * 2.2 + padY * 1.4, textH + 2 * padY);
-  const edgePad = 3.2 * u;
+  return { boxW, boxH, dedSet, dateSet, dedSize, dateSize, textH, lineGap, padX, iconS, iconCol };
+}
+
+const plaqueBox = ({ boxW, boxH }, { map, u }, atTop) => ({
+  x: map.x + (map.w - boxW) / 2, y: atTop ? map.y + 3.2 * u : map.y + map.h - 3.2 * u - boxH, w: boxW, h: boxH,
+});
+
+/** The edge of the map with fewer points { x, y, r } under the plaque; the foot when equal. */
+function plaqueAtTop(plaque, L, points) {
+  const under = (b) => points.filter((p) => p.x + p.r > b.x && p.x - p.r < b.x + b.w && p.y + p.r > b.y && p.y - p.r < b.y + b.h).length;
+  return under(plaqueBox(plaque, L, true)) < under(plaqueBox(plaque, L, false));
+}
+
+/** Where the plaque of a terrain drawing will stand, so that labels keep off it; null without one. */
+export function storyPlaqueBox(state, data, L, helpers, points) {
+  const story = validateStory(state.story, { strict: false });
+  const plaque = story && storyPlaque(story, data, L, helpers);
+  return plaque ? plaqueBox(plaque, L, plaqueAtTop(plaque, L, points)) : null;
+}
+
+/** Draw the personal story marker (and optional dedication/date plaque) inside the map clip. */
+export function drawStory(pen, state, data, L, T, helpers, { plaqueOnly = false, avoid = null } = {}) {
+  const story = validateStory(state.story, { strict: false });
+  if (!story) return;
+  const { map, u } = L;
+  const { fromLatLon, setLine, glyph } = helpers;
+
+  const [wx, wy] = fromLatLon(data.meta.origin, story.lat, story.lon);
+  const k = map.w / 2 / (state.half * (L.zoom || 1)); // mm per metre
+  const mx = map.x + map.w / 2 + (wx - state.cx) * k;
+  const my = map.y + map.h / 2 - (wy - state.cy) * k;
+
+  // Draw the marker with a uniform paper halo (works identically on Canvas, PDF, SVG, Print).
+  const s = 2.6 * u;
+  const halo = 1.15 * u;
+  if (!plaqueOnly) { // on a terrain drawing the marker stands with the other points
+    traceShape(pen, story.shape, mx, my, s);
+    pen.stroke(T.bg, halo);
+    traceShape(pen, story.shape, mx, my, s);
+    pen.fill(T.accent);
+    traceShapeDetail(pen, story.shape, mx, my, s, T.bg);
+  }
+
+  // Optional caption plaque for dedication and/or date.
+  const plaque = storyPlaque(story, data, L, helpers);
+  if (!plaque) return;
+  const { boxW, boxH, dedSet, dateSet, dedSize, dateSize, textH, lineGap, padX, iconS, iconCol } = plaque;
   const bx = map.x + (map.w - boxW) / 2;
-  // Flip plaque to the top edge if the marker is sitting in the lower 30% of the map.
-  const nearBottom = my > map.y + map.h * 0.7;
-  const by = nearBottom ? map.y + edgePad : map.y + map.h - edgePad - boxH;
+  // Flip plaque to the top edge if the marker is sitting in the lower 30% of the map; on a terrain
+  // drawing, to whichever edge hides no point.
+  const box = plaqueBox(plaque, L, avoid ? plaqueAtTop(plaque, L, avoid) : my > map.y + map.h * 0.7);
+  const by = box.y;
 
   // Background plaque + crisp border
   pen.M(bx, by); pen.L(bx + boxW, by); pen.L(bx + boxW, by + boxH); pen.L(bx, by + boxH); pen.Z();

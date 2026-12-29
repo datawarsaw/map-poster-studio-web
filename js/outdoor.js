@@ -191,6 +191,16 @@ export function drawOutdoorProfile(pen, outdoor, metrics, L, T, helpers) {
   pen.stroke(T.text, 0.08 * u);
 }
 
+/** The room the collector badge takes at the top of the map, or null without one. */
+export function seriesBadgeBox(outdoor, L, helpers) {
+  const series = outdoor?.seriesId ? SUMMIT_SERIES[outdoor.seriesId] : null;
+  if (!series) return null;
+  const { map, u } = L;
+  const done = series.peaks.filter((pk) => outdoor.conquered?.includes(pk.id) || outdoor.conquered?.includes(pk.name)).length;
+  const set = helpers.setLine(helpers.face, `${series.name.toUpperCase()}  ·  ${done} / ${series.peaks.length}`, 0.08);
+  return { x: map.x + 3 * u, y: map.y + 3 * u, w: Math.min(map.w - 6 * u, set.width * 1.9 * u + 5 * u), h: 4.4 * u };
+}
+
 /**
  * Draw subtle collector badge for Seven Summits / Korona Gór Polski checklists.
  */

@@ -1,12 +1,13 @@
 // SPDX-License-Identifier: MIT
 // Everything that decides what a poster looks like. Units are millimetres on paper.
 // The same draw() feeds the screen, the PNG, the PDF and the print sheet through a "pen".
-import { drawStory } from './story.js';
+import { drawStory, storyPlaqueBox } from './story.js';
+import { terrainPoints, drawCallouts, footprint } from './callouts.js';
 import { drawPlaces } from './places.js';
 import { drawTravelOverlay, drawTravelStrip, travelStripHeight } from './travel-story.js';
 import { drawTypographyOverlay, getCustomFontFace, makeCustomFaceAdapter, getTitleOffset } from './typography.js';
 import { drawTopoSurface, drawTopoContours, drawTopo3D, view3D, terrainView, planView, ridgeView, drawRouteOnTerrain, drawRouteMarkers, drawLayeredPaper, drawRidgeline, drawPeakLabels, DEM_ATTRIBUTION } from './topo.js';
-import { computeOutdoorMetrics, outdoorCard, drawOutdoorProfile, drawOutdoorSeriesBadge, ACTIVITY_TYPES } from './outdoor.js';
+import { computeOutdoorMetrics, outdoorCard, drawOutdoorProfile, drawOutdoorSeriesBadge, seriesBadgeBox, ACTIVITY_TYPES } from './outdoor.js';
 import { drawRoute, routeLines } from './route.js';
 import { drawTransit } from './transit.js';
 import { recolour, GROUPS } from './style.js';
@@ -284,6 +285,14 @@ export function draw(pen, state, data, view, { skipMap = false } = {}) {
   const L = layout(state), T = themeOf(state), { map, u } = L;
   const storyHelpers = { fromLatLon, setLine, glyph };
   const terrain = terrainScene(state, data, L);
+  const overlays = () => {
+    if (!terrain.project) {
+      if (state.story) drawStory(pen, state, data, L, T, storyHelpers);
+      if (state.places?.length) drawPlaces(pen, state, data, L, T, storyHelpers);
+      if (state.travel) drawTravelOverlay(pen, state, data, L, T, storyHelpers);
+    }
+    if (state.typography) drawTypographyOverlay(pen, state, data, L, T, storyHelpers);
+  };
   view ||= { x: 0, y: 0, w: L.w, h: L.h };
   if (!skipMap) {
     const px = pen.px || 0;
@@ -291,10 +300,7 @@ export function draw(pen, state, data, view, { skipMap = false } = {}) {
     pen.clip(map);
     if (T.land) { rect(pen, map.x - 1, map.y - 1, map.w + 2, map.h + 2); pen.fill(T.land); } // the clip gives it its edge
     drawMap(pen, state, data, map, view, T, L.w);
-    if (state.story) drawStory(pen, state, data, L, T, storyHelpers);
-    if (state.places?.length) drawPlaces(pen, state, data, L, T, storyHelpers);
-    if (state.travel) drawTravelOverlay(pen, state, data, L, T, storyHelpers, terrain);
-    if (state.typography) drawTypographyOverlay(pen, state, data, L, T, storyHelpers);
+    overlays();
     pen.unclip();
     // A map that runs off the right edge fills the cut column too. (None runs off the bottom.)
     const cut = px && Math.floor(L.w / px + 1e-6) * px;
@@ -304,25 +310,19 @@ export function draw(pen, state, data, view, { skipMap = false } = {}) {
       pen.clip({ x: cut, y: map.y, w, h: map.h });
       if (T.land) { rect(pen, cut, map.y - 1, w, map.h + 2); pen.fill(T.land); }
       drawMap(pen, state, data, map, { ...view, x: cut, w }, T, L.w, cut + w);
-      if (state.story) drawStory(pen, state, data, L, T, storyHelpers);
-      if (state.places?.length) drawPlaces(pen, state, data, L, T, storyHelpers);
-      if (state.travel) drawTravelOverlay(pen, state, data, L, T, storyHelpers, terrain);
-      if (state.typography) drawTypographyOverlay(pen, state, data, L, T, storyHelpers);
+      overlays();
       pen.unclip();
     }
   } else if (state.story || state.places?.length || state.travel || state.typography) {
     pen.clip(map);
-    if (state.story) drawStory(pen, state, data, L, T, storyHelpers);
-    if (state.places?.length) drawPlaces(pen, state, data, L, T, storyHelpers);
-    if (state.travel) drawTravelOverlay(pen, state, data, L, T, storyHelpers, terrain);
-    if (state.typography) drawTypographyOverlay(pen, state, data, L, T, storyHelpers);
+    overlays();
     pen.unclip();
   }
   // Under the map, outside its clip: the figures and the profile.
   const metrics = L.card?.outdoor ? computeOutdoorMetrics(state.travel, state.route, state.outdoor.activity) : null;
   if (metrics) drawOutdoorProfile(pen, state.outdoor, metrics, L, T, { setLine, glyph, face: data.type.text });
   else if (state.travel) drawTravelStrip(pen, state, data, L, T, storyHelpers);
-  if (state.marker) {
+  if (state.marker && !terrain.project) {
     const x = map.x + map.w / 2, y = map.y + map.h / 2;
     disc(pen, x, y, 1.9 * u); pen.fill(T.bg);
     disc(pen, x, y, 1.3 * u); pen.fill(T.accent);
@@ -332,13 +332,35 @@ export function draw(pen, state, data, view, { skipMap = false } = {}) {
 
 /** Where a point of the ground stands in a terrain drawing (3D, paper, ridgeline); project is null on a
  *  flat map, or while the elevations are still on their way. */
-function terrainScene(state, data, L) {
+export function terrainScene(state, data, L) {
   const mode = state.topo?.enabled && data.dem ? state.topo.mode : '2d';
   const { map, u } = L;
   if (mode === '3d-relief') return { mode, project: terrainView(state.topo, data.dem, map, view3D(state.topo, data.dem, map, u)) };
   if (mode === 'layered-paper') return { mode, project: planView(data.dem, map) };
   if (mode === 'ridgeline') return { mode, project: ridgeView(state.topo, data.dem, map, u) };
   return { mode: '2d', project: null };
+}
+
+/** Summits, My Places, travel stops, story marker and centre dot on a terrain drawing, with their labels. */
+function drawTerrainPoints(pen, state, data, dem, L, T, project, markers, helpers) {
+  const { map, u } = L;
+  const dark = state.topo.palette === 'ink-mono' && state.topo.mode !== 'layered-paper';
+  const bg = dark ? '#14191F' : (T.bg || '#F5EFE0'), ink = dark ? '#F3ECDC' : (T.text || '#1B1A17');
+  const [clat, clon] = toLatLon(data.meta.origin, state.cx, state.cy);
+  const points = terrainPoints({
+    state, project, peaks: state.topo.showPeaks ? state.topo.peaks || [] : [],
+    centre: state.marker ? { lat: clat, lon: clon } : null, T, bg, helpers, u, max: map.w * 0.48,
+  });
+  const marks = [markers?.startPt, markers?.finishPt, markers?.highestPt]
+    .map((p) => p && project(p.lat, p.lon)).filter(Boolean);
+  const storyHelpers = { fromLatLon, setLine, glyph };
+  const under = [...points.map(footprint), ...marks.map((m) => ({ x: m.x, y: m.y, r: 1.75 * u }))];
+  const reserved = [storyPlaqueBox(state, data, L, storyHelpers, under), seriesBadgeBox(state.outdoor, L, helpers)].filter(Boolean);
+  const soft = routeLines(state.route).flatMap((line) => line.map((p) => project(...p)).filter((q) => q?.visible).map((q) => [q.x, q.y]));
+  drawCallouts(pen, points, map, {
+    markers: marks, drawMarkers: () => drawRouteMarkers(pen, markers, project, T.bg, u), reserved, soft, T, bg, ink, u,
+  });
+  if (state.story) drawStory(pen, state, data, L, T, storyHelpers, { plaqueOnly: true, avoid: under });
 }
 
 function drawMap(pen, state, data, map, view, T, pageW, right = map.x + map.w) {
@@ -374,13 +396,16 @@ function drawMap(pen, state, data, map, view, T, pageW, right = map.x + map.w) {
   ];
 
   if (terrain.project) {
-    const { project } = terrain;
-    if (terrain.mode === '3d-relief') drawTopo3D(pen, state.topo, dem, Lnow, T);
-    else if (terrain.mode === 'layered-paper') drawLayeredPaper(pen, state.topo, dem, Lnow, T);
+    const { project, mode } = terrain;
+    if (mode === '3d-relief') drawTopo3D(pen, state.topo, dem, Lnow, T);
+    else if (mode === 'layered-paper') drawLayeredPaper(pen, state.topo, dem, Lnow, T);
     else drawRidgeline(pen, state.topo, dem, Lnow, T);
     if (state.route) drawRouteOnTerrain(pen, state.route, project, dem, { color: trackColor, halo: T.bg, u: Lnow.u });
-    drawPeakLabels(pen, state.topo, dem, Lnow, T, labelHelpers, { project, avoid: busy(project) });
-    drawRouteMarkers(pen, markers, project, T.bg, Lnow.u);
+    const travel = state.travel?.showStops && state.travel.stops?.length;
+    if (mode !== '3d-relief' && !state.story && !state.places?.length && !travel && !state.marker) {
+      drawPeakLabels(pen, state.topo, dem, Lnow, T, labelHelpers, { project, avoid: busy(project) });
+      drawRouteMarkers(pen, markers, project, T.bg, Lnow.u);
+    } else drawTerrainPoints(pen, state, data, dem, Lnow, T, project, markers, labelHelpers);
     if (state.outdoor?.seriesId) drawOutdoorSeriesBadge(pen, state.outdoor, Lnow, T, labelHelpers);
     return;
   }

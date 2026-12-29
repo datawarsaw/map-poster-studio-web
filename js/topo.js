@@ -794,17 +794,18 @@ function meshLines(n) {
 /** Height of the surface as drawn in 3D (between the mesh corners), so that what lies on it, and what
  *  hides it, is the same ground the eye sees. fx, fy: 0..1 from the west and north edges. */
 function meshHeight(dem) {
-  const cols = meshLines(dem.cols), rows = meshLines(dem.rows);
-  const at = (lines, x) => {
-    const i = Math.min(lines.length - 2, Math.floor(x / (lines[1] - lines[0])));
-    return [lines[i], lines[i + 1], (x - lines[i]) / (lines[i + 1] - lines[i])];
-  };
+  const cols = meshLines(dem.cols), rows = meshLines(dem.rows), n = cols.length;
+  const v = new Float64Array(n * rows.length);
+  rows.forEach((r, j) => cols.forEach((c, i) => {
+    const h = dem.grid[r * dem.cols + c];
+    v[j * n + i] = Number.isFinite(h) ? h : dem.minE;
+  }));
+  const sx = cols[1] - cols[0], sy = rows[1] - rows[0];
   return (fx, fy) => {
-    const [c0, c1, dx] = at(cols, clamp(fx, 0, 1) * (dem.cols - 1));
-    const [r0, r1, dy] = at(rows, clamp(fy, 0, 1) * (dem.rows - 1));
-    const v = [dem.grid[r0 * dem.cols + c0], dem.grid[r0 * dem.cols + c1], dem.grid[r1 * dem.cols + c0], dem.grid[r1 * dem.cols + c1]]
-      .map((h) => (Number.isFinite(h) ? h : dem.minE));
-    return (v[0] * (1 - dx) + v[1] * dx) * (1 - dy) + (v[2] * (1 - dx) + v[3] * dx) * dy;
+    const x = clamp(fx, 0, 1) * (dem.cols - 1), y = clamp(fy, 0, 1) * (dem.rows - 1);
+    const i = Math.min(n - 2, Math.floor(x / sx)), j = Math.min(rows.length - 2, Math.floor(y / sy));
+    const dx = (x - cols[i]) / (cols[i + 1] - cols[i]), dy = (y - rows[j]) / (rows[j + 1] - rows[j]), a = j * n + i;
+    return (v[a] * (1 - dx) + v[a + 1] * dx) * (1 - dy) + (v[a + n] * (1 - dx) + v[a + n + 1] * dx) * dy;
   };
 }
 
@@ -861,7 +862,8 @@ export function view3D(topoRaw, dem, map, u) {
 
 /**
  * The 3D terrain as a place to put things on: (lat, lon) → { x, y, visible } or null off it. A point is
- * not visible when nearer ground stands in the line of sight to it.
+ * not visible when nearer ground stands in the line of sight to it. unproject(x, y) goes the other way:
+ * the ground seen at a spot of the sheet, or null where the sheet shows none.
  */
 export function terrainView(topoRaw, dem, map, fit) {
   const topo = validateTopo(topoRaw, { strict: false });
@@ -871,31 +873,104 @@ export function terrainView(topoRaw, dem, map, fit) {
   const cs = Math.cos(yawRad), sn = Math.sin(yawRad);
   // Towards the eye, the line of sight climbs this much (in lifted height) per unit of ground.
   const climb = Math.sin(pitchRad) / Math.cos(pitchRad * 0.7);
-  const step = 0.4 * Math.min(wide / 58, deep / 58), slack = 0.001;
+  const step = 0.25 * Math.min(wide / 58, deep / 58), slack = 0.0001;
   const zOf = (elev) => Math.max(0, (elev - dem.minE) / range) * lift;
-  return (lat, lon) => {
+  const project = (lat, lon) => {
     if (lat < south || lat > north || lon < west || lon > east) return null;
     const fx = (lon - west) / (east - west), fy = (north - lat) / (north - south);
     const elev = height(fx, fy), z = zOf(elev);
     const X = (fx - 0.5) * wide, Y = (fy - 0.5) * deep;
+    // How far towards the eye the sight line stays over the terrain; at its edge the side of the block
+    // still stands in the way.
+    const room = (from, per) => (per > 0 ? ((1 - from) / per) : per < 0 ? -from / per : Infinity);
+    const reach = Math.min(room(fx, sn / wide), room(fy, cs / deep));
     let visible = true;
-    for (let t = step; visible; t += step) {
+    for (let t = Math.min(step, reach); visible && t > 1e-9; t = t < reach ? Math.min(t + step, reach) : 0) {
       // t units nearer to the eye on the turned ground, turned back onto the map
       const gx = (X + t * sn) / wide + 0.5, gy = (Y + t * cs) / deep + 0.5, sight = z + t * climb;
-      if (gx < 0 || gx > 1 || gy < 0 || gy > 1 || sight > lift) break;
+      if (sight > lift) break;
       if (zOf(height(gx, gy)) > sight + slack) visible = false;
     }
     const p = projectPoint3D(lat, lon, elev, dem, topo, map, fit);
     return { x: p.x, y: p.y, visible };
   };
+  project.unproject = (x, y) => {
+    const span = Math.min(map.w, map.h) * 0.78;
+    const sx = fit ? fit.cx + (x - fit.x) / fit.s : x, sy = fit ? fit.cy + (y - fit.y) / fit.s : y;
+    const rx = (sx - map.x - map.w / 2) / span;
+    // Along this line of sight, from the eye backwards: the first ground that reaches up to it.
+    const ground = (ry) => {
+      const fx = (rx * cs + ry * sn) / wide + 0.5, fy = (ry * cs - rx * sn) / deep + 0.5;
+      if (fx < 0 || fx > 1 || fy < 0 || fy > 1) return null;
+      const need = (map.y + map.h * 0.56 + ry * span * Math.sin(pitchRad) - sy) / (span * Math.cos(pitchRad * 0.7));
+      return { fx, fy, above: zOf(height(fx, fy)) - need };
+    };
+    const far = 1.5, pace = step;
+    for (let ry = far; ry >= -far; ry -= pace) {
+      if (!(ground(ry)?.above >= -slack)) continue; // ground met edge-on counts, as it does for sight
+      let lo = ry, hi = ry + pace; // at lo the ground reaches the line, at hi it does not yet
+      for (let i = 0; i < 20; i++) {
+        const mid = (lo + hi) / 2;
+        if (ground(mid)?.above >= -slack) lo = mid; else hi = mid;
+      }
+      const g = ground(lo);
+      return { lat: north - g.fy * (north - south), lon: west + g.fx * (east - west) };
+    }
+    return null;
+  };
+  return project;
+}
+
+/** The lines drawn over the 3D terrain (every third row of the mesh), only where the eye can see them:
+ *  an array of polylines of [x, y]. */
+export function contourPieces(dem, project) {
+  const { west, south, east, north } = dem.bounds;
+  const cols = meshLines(dem.cols), rows = meshLines(dem.rows), pieces = [];
+  for (let ri = 0; ri < rows.length; ri += 3) {
+    const lat = north - (rows[ri] / (dem.rows - 1)) * (north - south);
+    const at = (c) => project(lat, Math.min(east, west + (c / (dem.cols - 1)) * (east - west)));
+    let piece = null, last = null;
+    // Where the line goes out of sight or comes back, between a seen and an unseen column.
+    const edge = (seen, unseen) => {
+      for (let i = 0; i < 8; i++) {
+        const mid = (seen + unseen) / 2;
+        if (at(mid).visible) seen = mid; else unseen = mid;
+      }
+      const q = at(seen);
+      return [q.x, q.y];
+    };
+    for (let ci = 0; ci < cols.length; ci++) {
+      const parts = ci ? 4 : 1;
+      for (let k = 1; k <= parts; k++) {
+        const c = ci ? cols[ci - 1] + ((cols[ci] - cols[ci - 1]) * k) / parts : cols[0];
+        const q = at(c);
+        if (q.visible) {
+          if (!piece) pieces.push(piece = last === null ? [[q.x, q.y]] : [edge(c, last), [q.x, q.y]]);
+          else if (k === parts) piece.push([q.x, q.y]);
+          piece.end = [q.x, q.y];
+        } else if (piece) {
+          const [x, y] = edge(last, c), tail = piece[piece.length - 1];
+          if (piece.end !== tail && (piece.end[0] !== tail[0] || piece.end[1] !== tail[1])) piece.push(piece.end);
+          piece.push([x, y]);
+          piece = null;
+        }
+        last = c;
+      }
+    }
+  }
+  return pieces.filter((p) => p.length > 1);
 }
 
 /** A plan of the terrain (layered paper): the DEM area laid on the map window, which has its proportions. */
 export function planView(dem, map) {
   const { west, south, east, north } = dem.bounds;
-  return (lat, lon) => (lat < south || lat > north || lon < west || lon > east ? null : {
+  const project = (lat, lon) => (lat < south || lat > north || lon < west || lon > east ? null : {
     x: map.x + ((lon - west) / (east - west)) * map.w, y: map.y + ((north - lat) / (north - south)) * map.h, visible: true,
   });
+  project.unproject = (x, y) => (x < map.x || x > map.x + map.w || y < map.y || y > map.y + map.h ? null : {
+    lat: north - ((y - map.y) / map.h) * (north - south), lon: west + ((x - map.x) / map.w) * (east - west),
+  });
+  return project;
 }
 
 /** How the ridgelines lie: one scale for east and north, centred, with room above for the lifted heights. */
@@ -911,11 +986,29 @@ function ridgeFrame(topo, dem, map, u) {
 export function ridgeView(topoRaw, dem, map, u) {
   const topo = validateTopo(topoRaw, { strict: false });
   const { west, south, east, north } = dem.bounds, f = ridgeFrame(topo, dem, map, u), range = Math.max(1, dem.maxE - dem.minE);
-  return (lat, lon) => {
+  const project = (lat, lon) => {
     if (lat < south || lat > north || lon < west || lon > east) return null;
     const elev = sampleGridElev(dem, lat, lon), norm = Number.isFinite(elev) ? (elev - dem.minE) / range : 0;
     return { x: f.x + ((lon - west) / (east - west)) * f.w, y: f.y + ((north - lat) / (north - south)) * f.h - norm * f.maxLift, visible: true };
   };
+  project.unproject = (x, y) => {
+    const lon = west + ((x - f.x) / f.w) * (east - west);
+    if (lon < west || lon > east) return null;
+    // From the front (south) backwards, the first ground drawn at or above the spot.
+    const drop = (lat) => project(lat, lon).y - y;
+    const pace = (north - south) / 400;
+    for (let lat = south; lat <= north; lat += pace) {
+      if (drop(lat) > 0) continue;
+      let lo = Math.max(south, lat - pace), hi = lat;
+      for (let i = 0; i < 20; i++) {
+        const mid = (lo + hi) / 2;
+        if (drop(mid) > 0) lo = mid; else hi = mid;
+      }
+      return Math.abs(drop(hi)) < u ? { lat: hi, lon } : null;
+    }
+    return null;
+  };
+  return project;
 }
 
 /**
@@ -1028,19 +1121,11 @@ export function drawTopo3D(pen, topoRaw, dem, L, T) {
     if (topo.contours) pen.stroke(q.col, 0.08 * u);
   }
 
-  // Soft wireframe contour highlight on elevated ridges
+  // Soft wireframe contour highlight on elevated ridges, left out where nearer ground hides it
   if (topo.contours) {
-    let any = false;
-    for (let ri = 0; ri < mRows.length; ri += 3) {
-      const r = mRows[ri];
-      for (let ci = 0; ci < mCols.length; ci++) {
-        const p = proj(mCols[ci], r);
-        if (ci === 0) pen.M(p.x, p.y);
-        else pen.L(p.x, p.y);
-        any = true;
-      }
-    }
-    if (any) pen.stroke(pal.contour, 0.1 * u);
+    const pieces = contourPieces(dem, terrainView(topo, dem, map, fit));
+    for (const piece of pieces) piece.forEach(([x, y], i) => { if (i) pen.L(x, y); else pen.M(x, y); });
+    if (pieces.length) pen.stroke(pal.contour, 0.1 * u);
   }
 }
 

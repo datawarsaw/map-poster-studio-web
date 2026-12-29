@@ -6,7 +6,7 @@ import { TRANSIT_PRESETS } from '../gallery/transit-presets.js';
 import { PRESETS } from '../gallery/presets.js';
 import {
   SIZES, THEMES, LETTERING, LAYOUTS, LAYERS, MIN_HALF, REGIONAL_MAX_HALF, loadData, layout, clampView, draw, canvasPen,
-  toLatLon, fromLatLon, missingGlyphs, scaleOf, coordinates, simplify, frameFor, WIDEST_BOX, themeOf, setLine,
+  terrainScene, toLatLon, fromLatLon, missingGlyphs, scaleOf, coordinates, simplify, frameFor, WIDEST_BOX, themeOf, setLine,
 } from './scene.js';
 import { makePNG, makePDF, makePrintPDF, makeSVG, makeSVGFile, pixelSize } from './export.js';
 import { PRINT_SIZES, ROOMS, FRAMES, DEFAULT_CUSTOM_ZONE, clampCustomZone, checkImageResolution, renderWallMockup, exportMockupPNG } from './mockup.js';
@@ -206,7 +206,8 @@ function render(quick) {
   }
   const t = performance.now();
   // The dot and story marker stay live above the cached map drawing.
-  draw(canvasPen(ctx, scale), { ...state, marker: false, story: null }, data);
+  const whole = Boolean(terrain()); // there the points are laid out together, with the drawing
+  draw(canvasPen(ctx, scale), whole ? state : { ...state, marker: false, story: null }, data);
   // The sheet can end inside the last row and column. Fill them last: a larger sheet fill first would
   // let the graphics card round pixels elsewhere differently from one repaint to the next.
   ctx.setTransform(1, 0, 0, 1, 0, 0);
@@ -215,7 +216,7 @@ function render(quick) {
   if (state.border) ctx.fillRect(canvas.width - 1, 0, 1, canvas.height);
   cache.width = canvas.width; cache.height = canvas.height;
   cache.getContext('2d', { alpha: false }).drawImage(canvas, 0, 0);
-  if (state.marker || state.story) draw(canvasPen(ctx, scale), state, data, null, { skipMap: true });
+  if (!whole && (state.marker || state.story)) draw(canvasPen(ctx, scale), state, data, null, { skipMap: true });
   cost = performance.now() - t;
   cached = { scale, layout: state.layout, half: state.half, cx: state.cx, cy: state.cy };
   save();
@@ -408,6 +409,41 @@ function partStory(lat, lon) {
 
 /* ---------- framing by hand ---------- */
 
+/** The terrain drawing on screen (3D, paper, ridgeline) as a projection, or null on a flat map. Kept
+ *  until the terrain, the view or the sheet changes: the pointer asks for it on every move. */
+let ground = { dem: null, key: '', project: null };
+function terrain() {
+  if (!data?.dem) return null;
+  const L = layout(state), key = JSON.stringify([state.topo, L.map, L.u]);
+  if (ground.dem !== data.dem || ground.key !== key) ground = { dem: data.dem, key, project: terrainScene(state, data, L).project };
+  return ground.project;
+}
+
+/** Where a geographic point stands on the sheet, in mm; null when the drawing does not reach it. */
+function onSheet(lat, lon) {
+  const project = terrain();
+  if (project) return project(lat, lon);
+  const { map } = layout(state), k = map.w / 2 / shown(), [wx, wy] = fromLatLon(data.meta.origin, lat, lon);
+  return { x: map.x + map.w / 2 + (wx - state.cx) * k, y: map.y + map.h / 2 - (wy - state.cy) * k };
+}
+
+/** The place seen at a spot of the sheet, in mm; null where a terrain drawing shows no ground. */
+function fromSheet(x, y) {
+  const project = terrain();
+  if (project) return project.unproject(x, y);
+  const { map } = layout(state), k = map.w / 2 / shown();
+  const [lat, lon] = toLatLon(data.meta.origin, state.cx + (x - (map.x + map.w / 2)) / k, state.cy - (y - (map.y + map.h / 2)) / k);
+  return { lat, lon };
+}
+
+/** Is (x, y), in sheet mm, on the symbol of a My Places marker? A pin's symbol stands above its point. */
+function onPlace(x, y, place) {
+  const q = onSheet(place.lat, place.lon), { u } = layout(state);
+  if (!q) return false;
+  const lift = terrain() && place.style === 'pin' && place.icon === 'pin' ? 2.2 * (PLACE_SIZES[place.size]?.scale || 1) * u : 0;
+  return Math.hypot(x - q.x, y - q.y + lift) <= 5.5 * u;
+}
+
 /** Ground half-width the map window shows: state.half, or more where a profile card takes room from it. */
 const shown = () => state.half * layout(state).zoom;
 
@@ -442,8 +478,10 @@ function setupFraming() {
     if (e.pointerType === 'mouse' && e.button !== 0) return;
     if (pickingStory && state.story && data) {
       e.preventDefault();
-      const [fx, fy] = at(e);
-      const [lat, lon] = toLatLon(data.meta.origin, state.cx + fx * shown(), state.cy + fy * shown());
+      const [fx, fy] = at(e), { map } = layout(state);
+      const spot = fromSheet(map.x + map.w / 2 + fx * (map.w / 2), map.y + map.h / 2 - fy * (map.w / 2));
+      if (!spot) return say('Point at the terrain to place the marker.');
+      const { lat, lon } = spot;
       const clampedLat = Math.max(-85, Math.min(85, lat));
       setPickingStory(false);
       updateStory({ lat: clampedLat, lon });
@@ -2256,12 +2294,9 @@ function setupPlaces() {
     const L = layout(state);
     const px = ((clientX - rect.left) / rect.width) * L.w;
     const py = ((clientY - rect.top) / rect.height) * L.h;
-    const { map } = L;
-    const k = map.w / 2 / shown();
-    const wx = state.cx + (px - (map.x + map.w / 2)) / k;
-    const wy = state.cy - (py - (map.y + map.h / 2)) / k;
-    const [lat, lon] = toLatLon(data.meta.origin, wx, wy);
-    return { lat: Math.max(-85, Math.min(85, lat)), lon };
+    const spot = fromSheet(px, py);
+    // As precise as a saved project keeps it (about 0.1 m), so a reopened poster is the same poster.
+    return spot && { lat: Number(Math.max(-85, Math.min(85, spot.lat)).toFixed(6)), lon: Number(spot.lon.toFixed(6)) };
   };
 
   const addPlace = ({ lat, lon, label = 'My place', date = '', icon = 'pin', color = '' }) => {
@@ -2406,15 +2441,10 @@ function setupPlaces() {
     const cur = validatePlaces(state.places, { strict: false });
     if (!cur.length) return;
     const rect = frameEl.getBoundingClientRect();
-    const L = layout(state), { map, u } = L, k = map.w / 2 / shown();
+    const L = layout(state);
     const px = ((e.clientX - rect.left) / rect.width) * L.w;
     const py = ((e.clientY - rect.top) / rect.height) * L.h;
-    const hit = cur.find((p) => {
-      const [wx, wy] = fromLatLon(data.meta.origin, p.lat, p.lon);
-      const mx = map.x + map.w / 2 + (wx - state.cx) * k;
-      const my = map.y + map.h / 2 - (wy - state.cy) * k;
-      return Math.hypot(px - mx, py - my) <= 5.5 * u;
-    });
+    const hit = cur.find((p) => onPlace(px, py, p));
     if (hit) {
       draggingId = hit.id;
       try { frameEl.setPointerCapture(e.pointerId); } catch { /* ignore */ }
@@ -2593,13 +2623,7 @@ function setupTypography() {
     const hitsPlacePin = (px, py, L) => {
       const cur = validatePlaces(state.places, { strict: false });
       if (!cur.length || !data) return false;
-      const { map, u } = L, k = map.w / 2 / shown();
-      return cur.some((p) => {
-        const [wx, wy] = fromLatLon(data.meta.origin, p.lat, p.lon);
-        const mx = map.x + map.w / 2 + (wx - state.cx) * k;
-        const my = map.y + map.h / 2 - (wy - state.cy) * k;
-        return Math.hypot(px - mx, py - my) <= 5.5 * u;
-      });
+      return cur.some((p) => onPlace(px, py, p));
     };
 
     const isPicking = () => frameEl.classList.contains('picking') || $('place-add-click')?.getAttribute('aria-pressed') === 'true';

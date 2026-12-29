@@ -158,7 +158,7 @@ function drawDisc(pen, x, y, r) {
   pen.Z();
 }
 
-function traceIcon(pen, icon, x, y, s) {
+export function traceIcon(pen, icon, x, y, s) {
   switch (icon) {
     case 'heart':
       pen.M(x, y + 0.88 * s);
