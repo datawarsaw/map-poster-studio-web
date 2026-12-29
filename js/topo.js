@@ -10,6 +10,8 @@
 //   by Canvas preview, PNG, SVG, PDF, Print PDF, and UHD Mockups.
 // - Explicit missing/NoData/offline/error handling — never synthesizes fake terrain.
 
+import { routeLines } from './route.js';
+
 export const DEM_SOURCE_URL = 'https://s3.amazonaws.com/elevation-tiles-prod/terrarium/{z}/{x}/{y}.png';
 export const DEM_INFO_URL = 'https://registry.opendata.aws/terrain-tiles/';
 export const DEM_ATTRIBUTION = 'Elevation © Mapzen/AWS Open Data (Terrarium, SRTM/GMTED/ETOPO1)';
@@ -770,7 +772,7 @@ export function sampleGridElev(dem, lat, lon) {
  * Pure shared 3D projection: maps geographic (lat, lon, elev) into poster (x, y) mm and depth.
  * Used identically by the 3D quad mesh, peak labels, GPX-on-3D track, and Start/Finish/Highest pins.
  */
-export function projectPoint3D(lat, lon, elev, dem, topo, map) {
+export function projectPoint3D(lat, lon, elev, dem, topo, map, fit = null) {
   const { west, south, east, north } = dem.bounds;
   const u = (lon - west) / Math.max(1e-9, east - west) - 0.5; // -0.5..+0.5
   const v = 0.5 - (lat - south) / Math.max(1e-9, north - south); // -0.5 (N)..+0.5 (S)
@@ -791,7 +793,55 @@ export function projectPoint3D(lat, lon, elev, dem, topo, map) {
   const zHeight = hNorm * span * 0.22 * exag;
   const sx = map.x + map.w / 2 + rx * span;
   const sy = map.y + map.h * 0.56 + ry * span * Math.sin(pitchRad) - zHeight * Math.cos(pitchRad * 0.7);
-  return { x: sx, y: sy, depth: ry, z: zHeight };
+  if (!fit) return { x: sx, y: sy, depth: ry, z: zHeight };
+  return { x: fit.x + (sx - fit.cx) * fit.s, y: fit.y + (sy - fit.cy) * fit.s, depth: ry, z: zHeight };
+}
+
+/**
+ * Scale and shift that hold the whole turned and tilted terrain, and so the track on it, inside the map
+ * above a card `reserve` mm high. Room is left over the summit for its label.
+ */
+export function view3D(topoRaw, dem, map, u, reserve = 0) {
+  const topo = validateTopo(topoRaw, { strict: false });
+  if (!topo || !dem?.grid || !dem.bounds) return null;
+  const { west, south, east, north } = dem.bounds;
+  let x0 = Infinity, x1 = -Infinity, y0 = Infinity, y1 = -Infinity;
+  for (let r = 0; r < dem.rows; r++) {
+    for (let c = 0; c < dem.cols; c++) {
+      const elev = dem.grid[r * dem.cols + c];
+      if (!Number.isFinite(elev)) continue;
+      const p = projectPoint3D(north - (r / (dem.rows - 1)) * (north - south), west + (c / (dem.cols - 1)) * (east - west), elev, dem, topo, map);
+      x0 = Math.min(x0, p.x); x1 = Math.max(x1, p.x); y0 = Math.min(y0, p.y); y1 = Math.max(y1, p.y);
+    }
+  }
+  if (!(x1 > x0 && y1 > y0)) return null;
+  const w = map.w - 6 * u, top = map.y + 8 * u, h = map.y + map.h - reserve - 3 * u - top;
+  const s = Math.min(w / (x1 - x0), h / (y1 - y0));
+  return { s, cx: (x0 + x1) / 2, cy: (y0 + y1) / 2, x: map.x + map.w / 2, y: top + h / 2 };
+}
+
+/** Where a geographic point stands on the 3D terrain, or null off it. */
+export function pointOnTerrain(lat, lon, dem, topoRaw, map, fit) {
+  const topo = validateTopo(topoRaw, { strict: false });
+  const { west, south, east, north } = dem.bounds;
+  if (lat < south || lat > north || lon < west || lon > east) return null;
+  const elev = sampleGridElev(dem, lat, lon);
+  return projectPoint3D(lat, lon, Number.isFinite(elev) ? elev : dem.minE, dem, topo, map, fit);
+}
+
+/** Start, finish and highest point. A start and finish on one spot are drawn one inside the other. */
+export function drawRouteMarkers(pen, metrics, project, bg, u) {
+  if (!metrics) return;
+  const at = (p) => (p ? project(p.lat, p.lon) : null);
+  const start = at(metrics.startPt), finish = at(metrics.finishPt), high = at(metrics.highestPt);
+  const diamond = (p, r, color) => {
+    pen.M(p.x + r, p.y); pen.L(p.x, p.y - r); pen.L(p.x - r, p.y); pen.L(p.x, p.y + r); pen.Z();
+    pen.fill(color);
+  };
+  const near = start && finish && Math.hypot(start.x - finish.x, start.y - finish.y) < 2.2 * u;
+  if (start) { diamond(start, (near ? 2.5 : 1.55) * u, bg); diamond(start, (near ? 2.1 : 1.15) * u, '#2D7D46'); }
+  if (finish) { diamond(finish, (near ? 1.3 : 1.55) * u, bg); diamond(finish, (near ? 0.95 : 1.15) * u, '#D93A1E'); }
+  if (high) { diamond(high, 1.75 * u, bg); diamond(high, 1.3 * u, '#1B1A17'); }
 }
 
 /**
@@ -825,7 +875,7 @@ export function drawTopo3D(pen, topoRaw, dem, L, T, overlay = {}) {
     const lat = north - (r / (dem.rows - 1)) * (north - south);
     const lon = west + (c / (dem.cols - 1)) * (east - west);
     const elev = dem.grid[r * dem.cols + c];
-    return projectPoint3D(lat, lon, elev, dem, topo, map);
+    return projectPoint3D(lat, lon, elev, dem, topo, map, overlay.fit);
   };
 
   // Build quad list sorted back-to-front by projected depth
@@ -872,61 +922,27 @@ export function drawTopo3D(pen, topoRaw, dem, L, T, overlay = {}) {
     if (any) pen.stroke(pal.contour, 0.1 * u);
   }
 
-  // P14: Drape GPX / Travel / Route track directly onto 3D elevation surface!
-  const segments = [];
-  if (overlay.travel?.segments?.length) {
-    for (const seg of overlay.travel.segments) {
-      const pts = Array.isArray(seg) ? seg : seg?.pts;
-      if (Array.isArray(pts) && pts.length >= 2) segments.push(pts);
-    }
-  } else if (overlay.route?.lines?.length) {
-    for (const seg of overlay.route.lines) {
-      if (Array.isArray(seg) && seg.length >= 2) segments.push(seg);
-    }
-  } else if (overlay.route?.pts?.length >= 2) {
-    segments.push(overlay.route.pts);
-  }
-  const routeColor = overlay.routeColor || '#D93A1E';
-  if (segments.length) {
-    const drawRoutePass = (color, width) => {
-      let drawn = false;
-      for (const seg of segments) {
+  // P14: the track lies on the terrain. Each part is its own line, followed cell by cell between its points.
+  const lines = routeLines(overlay.route);
+  if (lines.length) {
+    const cell = Math.min((east - west) / (dem.cols - 1), (north - south) / (dem.rows - 1));
+    const routeColor = overlay.routeColor || '#D93A1E';
+    for (const [color, width] of [[bg, 1.05 * u], [routeColor, 0.55 * u]]) {
+      for (const line of lines) {
         let open = false;
-        for (const p of seg) {
-          const lat = Array.isArray(p) ? p[0] : p.lat;
-          const lon = Array.isArray(p) ? p[1] : p.lon;
-          const rawEle = Array.isArray(p) ? (p.length >= 3 ? p[2] : NaN) : p.ele;
-          if (!Number.isFinite(lat) || !Number.isFinite(lon)) continue;
-          const demEle = sampleGridElev(dem, lat, lon);
-          const elev = Number.isFinite(demEle) ? demEle : (Number.isFinite(rawEle) ? rawEle : dem.minE);
-          const pt = projectPoint3D(lat, lon, elev, dem, topo, map);
-          if (!open) { pen.M(pt.x, pt.y); open = true; }
-          else pen.L(pt.x, pt.y);
-          drawn = true;
+        for (let i = 0; i < line.length; i++) {
+          const [lat, lon] = line[i], [plat, plon] = line[i - 1] || line[i];
+          const n = Math.max(1, Math.ceil(Math.hypot(lat - plat, lon - plon) / cell));
+          for (let j = i ? 1 : n; j <= n; j++) {
+            const q = pointOnTerrain(plat + ((lat - plat) * j) / n, plon + ((lon - plon) * j) / n, dem, topo, map, overlay.fit);
+            if (!q) open = false;
+            else if (!open) { pen.M(q.x, q.y); open = true; }
+            else pen.L(q.x, q.y);
+          }
         }
       }
-      if (drawn) pen.stroke(color, width);
-    };
-    drawRoutePass(bg, 1.05 * u);
-    drawRoutePass(routeColor, 0.55 * u);
-  }
-
-  // P14: Start / Finish / Highest markers in 3D
-  if (overlay.metrics && overlay.outdoor?.showMarkers !== false) {
-    const drawPin3D = (ptGeo, fillCol, radiusU) => {
-      if (!ptGeo) return;
-      const demEle = sampleGridElev(dem, ptGeo.lat, ptGeo.lon);
-      const elev = Number.isFinite(demEle) ? demEle : (ptGeo.ele ?? dem.minE);
-      const p = projectPoint3D(ptGeo.lat, ptGeo.lon, elev, dem, topo, map);
-      const r = radiusU * u;
-      pen.M(p.x + r * 1.4, p.y); pen.L(p.x, p.y - r * 1.4); pen.L(p.x - r * 1.4, p.y); pen.L(p.x, p.y + r * 1.4); pen.Z();
-      pen.fill(bg);
-      pen.M(p.x + r, p.y); pen.L(p.x, p.y - r); pen.L(p.x - r, p.y); pen.L(p.x, p.y + r); pen.Z();
-      pen.fill(fillCol);
-    };
-    drawPin3D(overlay.metrics.startPt, '#2D7D46', 1.1);
-    drawPin3D(overlay.metrics.finishPt, '#D93A1E', 1.1);
-    drawPin3D(overlay.metrics.highestPt, '#1B1A17', 1.3);
+      pen.stroke(color, width);
+    }
   }
 }
 
@@ -1070,7 +1086,7 @@ export function drawRidgeline(pen, topoRaw, dem, L, T) {
 /**
  * Draw summit peak labels (name, elevation m, coordinates) for 2D, 3D Relief, Layered Paper & Ridgeline.
  */
-export function drawPeakLabels(pen, topoRaw, dem, L, T, helpers) {
+export function drawPeakLabels(pen, topoRaw, dem, L, T, helpers, { fit = null, floor = null, avoid = [] } = {}) {
   const topo = validateTopo(topoRaw, { strict: false });
   if (!topo?.showPeaks || !topo.peaks?.length || !dem?.bounds || !helpers?.setLine || !helpers?.glyph) return;
   const { map, u } = L;
@@ -1082,6 +1098,8 @@ export function drawPeakLabels(pen, topoRaw, dem, L, T, helpers) {
   const placed = [];
   const pins = [];
   const labels = [];
+  const seen = [];
+  const bottom = floor ?? map.y + map.h;
 
   for (const pk of topo.peaks) {
     if (pk.lat < south || pk.lat > north || pk.lon < west || pk.lon > east) continue;
@@ -1089,7 +1107,7 @@ export function drawPeakLabels(pen, topoRaw, dem, L, T, helpers) {
     if (is3D) {
       const demEle = sampleGridElev(dem, pk.lat, pk.lon);
       const elev = Number.isFinite(demEle) ? demEle : (pk.elev ?? dem.minE);
-      const p3 = projectPoint3D(pk.lat, pk.lon, elev, dem, topo, map);
+      const p3 = projectPoint3D(pk.lat, pk.lon, elev, dem, topo, map, fit);
       px = p3.x; py = p3.y;
     } else if (dem.toPoster && (topo.mode || '2d') === '2d') {
       [px, py] = dem.toPoster(pk.lat, pk.lon);
@@ -1097,8 +1115,13 @@ export function drawPeakLabels(pen, topoRaw, dem, L, T, helpers) {
       px = map.x + ((pk.lon - west) / Math.max(1e-9, east - west)) * map.w;
       py = map.y + ((north - pk.lat) / Math.max(1e-9, north - south)) * map.h;
     }
-    if (px < map.x + 2 * u || px > map.x + map.w - 2 * u || py < map.y + 2 * u || py > map.y + map.h - 2 * u) continue;
+    if (px < map.x + 2 * u || px > map.x + map.w - 2 * u || py < map.y + 2 * u || py > bottom - 2 * u) continue;
     pins.push({ px, py });
+    seen.push({ pk, px, py });
+  }
+
+  // Every pin is known before the first label is placed, so that no label covers another summit.
+  for (const { pk, px, py } of seen) {
 
     const titleTxt = pk.elev ? `${pk.name} · ${pk.elev} m` : pk.name;
     const coordTxt = `${Math.abs(pk.lat).toFixed(2)}°${pk.lat >= 0 ? 'N' : 'S'} ${Math.abs(pk.lon).toFixed(2)}°${pk.lon >= 0 ? 'E' : 'W'}`;
@@ -1109,11 +1132,18 @@ export function drawPeakLabels(pen, topoRaw, dem, L, T, helpers) {
     const tSize = 2.0 * u, cSize = 1.3 * u;
     const boxW = Math.max(tSet.width * tSize, (cSet?.width || 0) * cSize) + 2.4 * u;
     const boxH = 5.4 * u;
-    const lx = Math.max(map.x + 2 * u, Math.min(map.x + map.w - boxW - 2 * u, px - boxW / 2));
-    let ly = py - boxH - 1.8 * u;
-    if (ly < map.y + 2 * u) ly = py + 2.0 * u;
-
-    if (placed.some((b) => !(lx + boxW < b.x || lx > b.x + b.w || ly + boxH < b.y || ly > b.y + b.h))) continue;
+    // Above the pin; below or beside it where that would hide a marker or another label.
+    const clampX = (x) => Math.max(map.x + 2 * u, Math.min(map.x + map.w - boxW - 2 * u, x));
+    const spots = [
+      [px - boxW / 2, py - boxH - 1.8 * u], [px - boxW / 2, py + 2.0 * u],
+      [px + 3 * u, py - boxH / 2], [px - boxW - 3 * u, py - boxH / 2], [px - boxW / 2, py - boxH - 6 * u],
+    ].map(([x, y]) => [clampX(x), y]).filter(([x, y]) => y >= map.y + 2 * u && y + boxH <= bottom - u
+      && !placed.some((b) => !(x + boxW < b.x || x > b.x + b.w || y + boxH < b.y || y > b.y + b.h)));
+    const others = pins.filter((q) => q.px !== px || q.py !== py).map((q) => [q.px, q.py, 1000]);
+    const hidden = ([x, y]) => [...avoid, ...others].filter(([ax, ay]) => ax > x - u && ax < x + boxW + u && ay > y - u && ay < y + boxH + u)
+      .reduce((n, a) => n + (a[2] || 1), 0);
+    if (!spots.length) continue;
+    const [lx, ly] = spots.reduce((best, s) => (hidden(s) < hidden(best) ? s : best));
     placed.push({ x: lx, y: ly, w: boxW, h: boxH });
     labels.push({ lx, ly, boxW, boxH, tSet, cSet, tSize, cSize });
   }

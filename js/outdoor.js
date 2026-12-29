@@ -5,6 +5,8 @@
 // - Start, Finish & Highest Point markers, elevation profile chart, and collector summit checklists
 //   (Seven Summits, Korona Gór Polski, or custom conquered summits).
 import { SUMMIT_SERIES } from './mountains.js';
+import { routeLines } from './route.js';
+import { profileRuns } from './travel-story.js';
 
 export const ACTIVITY_TYPES = {
   hiking: { name: 'Hiking', metric: 'pace', color: '#C94C2B' },
@@ -59,125 +61,46 @@ function haversineM(lat1, lon1, lat2, lon2) {
 }
 
 /**
- * Compute real outdoor metrics from a P12.2 travel track or P4 route.
- * Never fabricates missing elevation or timestamps; never joins disjoint segments.
+ * Outdoor metrics of the imported track. The drawn line is state.route (positions only); the figures,
+ * heights and times are those Travel Stories took from the file (state.travel). Nothing is invented:
+ * a route without them has a length and no profile, and separate parts are never joined.
  */
 export function computeOutdoorMetrics(travel, route, activity = 'hiking') {
-  const segments = [];
-  if (travel?.segments?.length) {
-    for (const seg of travel.segments) {
-      if (Array.isArray(seg) && seg.length >= 2) segments.push(seg);
-      else if (Array.isArray(seg?.pts) && seg.pts.length >= 2) segments.push(seg.pts);
-    }
-  } else if (route?.lines?.length) {
-    for (const seg of route.lines) {
-      if (Array.isArray(seg) && seg.length >= 2) segments.push(seg);
-    }
-  } else if (route?.pts?.length >= 2) {
-    segments.push(route.pts);
+  const lines = routeLines(route);
+  const num = (v) => (Number.isFinite(v) ? v : null);
+  let distanceM = travel?.distanceM > 0 ? travel.distanceM : 0;
+  if (!distanceM) {
+    for (const line of lines) for (let i = 1; i < line.length; i++) distanceM += haversineM(...line[i - 1], ...line[i]);
   }
-  if (!segments.length) return null;
+  if (!distanceM) return null;
 
-  let distM = 0;
-  let ascentM = 0;
-  let descentM = 0;
-  let hasEle = false;
-  let minEle = Infinity;
-  let maxEle = -Infinity;
-  let minTime = Infinity;
-  let maxTime = -Infinity;
-  let startPt = null;
-  let finishPt = null;
-  let highestPt = null;
-  const profile = [];
-
-  for (const seg of segments) {
-    for (let i = 0; i < seg.length; i++) {
-      const p = seg[i];
-      const lat = Array.isArray(p) ? p[0] : p.lat;
-      const lon = Array.isArray(p) ? p[1] : p.lon;
-      const ele = Array.isArray(p) ? (p.length >= 3 && Number.isFinite(p[2]) ? p[2] : NaN)
-        : (Number.isFinite(p.ele) ? p.ele : NaN);
-      const tRaw = Array.isArray(p) ? (p.length >= 4 ? p[3] : null) : p.time;
-      const tMs = tRaw != null ? (typeof tRaw === 'number' ? tRaw : Date.parse(tRaw)) : NaN;
-
-      if (!Number.isFinite(lat) || !Number.isFinite(lon)) continue;
-      if (!startPt) startPt = { lat, lon, ele: Number.isFinite(ele) ? ele : null };
-      finishPt = { lat, lon, ele: Number.isFinite(ele) ? ele : null };
-
-      if (i > 0) {
-        const prev = seg[i - 1];
-        const plat = Array.isArray(prev) ? prev[0] : prev.lat;
-        const plon = Array.isArray(prev) ? prev[1] : prev.lon;
-        const pele = Array.isArray(prev) ? (prev.length >= 3 && Number.isFinite(prev[2]) ? prev[2] : NaN)
-          : (Number.isFinite(prev.ele) ? prev.ele : NaN);
-        if (Number.isFinite(plat) && Number.isFinite(plon)) {
-          distM += haversineM(plat, plon, lat, lon);
-        }
-        if (Number.isFinite(ele) && Number.isFinite(pele)) {
-          const de = ele - pele;
-          if (de > 0) ascentM += de;
-          else descentM += -de;
-        }
-      }
-      if (Number.isFinite(ele)) {
-        hasEle = true;
-        if (ele < minEle) minEle = ele;
-        if (ele > maxEle) { maxEle = ele; highestPt = { lat, lon, ele }; }
-        profile.push({ dKm: distM / 1000, eleM: ele });
-      }
-      if (Number.isFinite(tMs)) {
-        if (tMs < minTime) minTime = tMs;
-        if (tMs > maxTime) maxTime = tMs;
-      }
-    }
-  }
-
-  if (!startPt) return null;
-  let distanceKm = distM / 1000;
-  let hasTime = Number.isFinite(minTime) && Number.isFinite(maxTime) && maxTime > minTime;
-  let durationSec = hasTime ? (maxTime - minTime) / 1000 : null;
-  // Pull honest precomputed stats/profile from P12.2 Travel Stories when present on state.travel
-  if (travel && !hasEle && Array.isArray(travel.profile) && travel.profile.length >= 2) {
-    hasEle = true;
-    minEle = Number.isFinite(travel.minEleM) ? travel.minEleM : Math.min(...travel.profile.map((p) => p[1]));
-    maxEle = Number.isFinite(travel.maxEleM) ? travel.maxEleM : Math.max(...travel.profile.map((p) => p[1]));
-    if (Number.isFinite(travel.elevationGainM)) ascentM = travel.elevationGainM;
-    if (Number.isFinite(travel.elevationLossM)) descentM = travel.elevationLossM;
-    if (Number.isFinite(travel.distanceM) && travel.distanceM > 0) distanceKm = travel.distanceM / 1000;
-    for (const [dm, em] of travel.profile) profile.push({ dKm: dm / 1000, eleM: em });
-  }
-  if (travel && !hasTime && Number.isFinite(travel.durationS) && travel.durationS > 0) {
-    hasTime = true;
-    durationSec = travel.durationS;
-  }
+  const hasEle = Number.isFinite(travel?.maxEleM) && Number.isFinite(travel?.minEleM);
+  const profile = hasEle && travel.profile?.length >= 2
+    ? travel.profile.map(([d, e]) => ({ dKm: d / 1000, eleM: e })) : [];
+  const distanceKm = distanceM / 1000;
+  const hasTime = travel?.durationS > 0;
+  const durationSec = hasTime ? travel.durationS : null;
   const act = ACTIVITY_TYPES[activity] || ACTIVITY_TYPES.hiking;
-  const paceMinPerKm = hasTime && distanceKm > 0 && act.metric === 'pace' ? (durationSec / 60) / distanceKm : null;
-  const speedKmh = hasTime && distanceKm > 0 && act.metric === 'speed' ? distanceKm / (durationSec / 3600) : null;
-
-  // Downsample profile cleanly to ≤ 120 points for compact vector exports
-  let compactProfile = profile;
-  if (profile.length > 120) {
-    const step = (profile.length - 1) / 119;
-    compactProfile = Array.from({ length: 120 }, (_, i) => profile[Math.round(i * step)]);
-  }
+  const point = (p) => (p ? { lat: p[0], lon: p[1] } : null);
+  const high = hasEle ? travel.highPoint : null;
 
   return {
     activity,
     distanceKm,
     hasEle,
-    ascentM: hasEle ? Math.round(ascentM) : null,
-    descentM: hasEle ? Math.round(descentM) : null,
-    minEle: hasEle ? Math.round(minEle) : null,
-    maxEle: hasEle ? Math.round(maxEle) : null,
+    ascentM: num(travel?.elevationGainM),
+    descentM: num(travel?.elevationLossM),
+    minEle: hasEle ? travel.minEleM : null,
+    maxEle: hasEle ? travel.maxEleM : null,
     hasTime,
     durationSec,
-    paceMinPerKm,
-    speedKmh,
-    startPt,
-    finishPt,
-    highestPt,
-    profile: compactProfile,
+    paceMinPerKm: hasTime && act.metric === 'pace' ? (durationSec / 60) / distanceKm : null,
+    speedKmh: hasTime && act.metric === 'speed' ? distanceKm / (durationSec / 3600) : null,
+    startPt: point(lines[0]?.[0]),
+    finishPt: point(lines.at(-1)?.at(-1)),
+    highestPt: high ? { lat: high[0], lon: high[1], ele: high[2] } : null,
+    profile,
+    profileBreaks: travel?.profileBreaks ?? [],
   };
 }
 
@@ -198,60 +121,74 @@ export function formatPace(minPerKm) {
 export function formatOutdoorStatsLine(metrics) {
   if (!metrics) return '';
   const act = ACTIVITY_TYPES[metrics.activity] || ACTIVITY_TYPES.hiking;
-  const parts = [act.name, `${metrics.distanceKm.toFixed(1)} km`];
+  const km = metrics.distanceKm;
+  const parts = [act.name, `${km.toFixed(km < 10 ? 2 : 1)} km`];
   if (metrics.hasEle && metrics.ascentM !== null) parts.push(`+${metrics.ascentM} m`);
-  if (metrics.hasEle && metrics.maxEle !== null) parts.push(`max ${metrics.maxEle} m`);
+  if (metrics.hasEle && metrics.descentM !== null) parts.push(`−${metrics.descentM} m`);
+  if (metrics.hasEle) parts.push(`${metrics.minEle}–${metrics.maxEle} m`);
   if (metrics.hasTime && metrics.durationSec) parts.push(formatDuration(metrics.durationSec));
   if (metrics.paceMinPerKm) parts.push(formatPace(metrics.paceMinPerKm));
   if (metrics.speedKmh) parts.push(`${metrics.speedKmh.toFixed(1)} km/h`);
   return parts.join(' · ');
 }
 
-/**
- * Draw compact Outdoor elevation profile strip at the bottom of the map box (works across SVG/PDF/PNG/UHD).
- */
-export function drawOutdoorProfile(pen, outdoor, metrics, L, T) {
-  if (!outdoor?.enabled || !outdoor.showProfile || !metrics?.hasEle || !metrics.profile?.length) return;
+/** The card at the foot of the map with the figures and the profile, or null when there is nothing to show. */
+export function outdoorPanel(outdoor, metrics, L) {
+  if (!outdoor?.enabled || !metrics) return null;
   const { map, u } = L;
-  const h = Math.min(18 * u, map.h * 0.17);
-  const w = map.w - 6 * u;
-  const x = map.x + 3 * u;
-  const y = map.y + map.h - h - 2.5 * u;
-  const padX = 2 * u, padY = 2 * u;
+  const stats = outdoor.showStats !== false;
+  const chart = outdoor.showProfile !== false && metrics.hasEle && metrics.profile.length >= 2;
+  if (!stats && !chart) return null;
+  const headH = stats ? 4.4 * u : 0;
+  const chartH = chart ? Math.min(14 * u, map.h * 0.14) : 0;
+  const h = headH + chartH + 1.6 * u;
+  return { x: map.x + 3 * u, y: map.y + map.h - h - 2.5 * u, w: map.w - 6 * u, h, headH, chartH, stats, chart };
+}
 
-  // Paper card backdrop
-  pen.M(x, y); pen.L(x + w, y); pen.L(x + w, y + h); pen.L(x, y + h); pen.Z();
-  pen.fill(T.bg);
-  pen.M(x, y); pen.L(x + w, y); pen.L(x + w, y + h); pen.L(x, y + h); pen.Z();
-  pen.stroke(T.text, 0.16 * u);
-
-  const prof = metrics.profile;
-  const dMax = Math.max(0.01, prof[prof.length - 1].dKm);
-  const eMin = metrics.minEle ?? 0;
-  const eSpan = Math.max(10, (metrics.maxEle ?? 10) - eMin);
-  const innerW = w - padX * 2;
-  const innerH = h - padY * 2;
+/**
+ * Draw the Outdoor card: figures and elevation profile (works across SVG/PDF/PNG/UHD).
+ */
+export function drawOutdoorProfile(pen, outdoor, metrics, L, T, helpers) {
+  const card = outdoorPanel(outdoor, metrics, L);
+  if (!card) return;
+  const { u } = L;
+  const { x, y, w, h, headH, chartH } = card;
+  const box = () => { pen.M(x, y); pen.L(x + w, y); pen.L(x + w, y + h); pen.L(x, y + h); pen.Z(); };
+  const padX = 2 * u;
   const actColor = (ACTIVITY_TYPES[outdoor.activity] || ACTIVITY_TYPES.hiking).color;
 
-  // Area polygon
-  pen.M(x + padX, y + h - padY);
-  for (const pt of prof) {
-    const px = x + padX + (pt.dKm / dMax) * innerW;
-    const py = y + h - padY - ((pt.eleM - eMin) / eSpan) * innerH;
-    pen.L(px, py);
-  }
-  pen.L(x + padX + innerW, y + h - padY);
-  pen.Z();
-  pen.fill(T.water || '#D8E0E4');
+  // Paper card backdrop
+  box(); pen.fill(T.bg);
+  box(); pen.stroke(T.text, 0.16 * u);
 
-  // Crisp ridge line on top
-  prof.forEach((pt, idx) => {
-    const px = x + padX + (pt.dKm / dMax) * innerW;
-    const py = y + h - padY - ((pt.eleM - eMin) / eSpan) * innerH;
-    if (idx === 0) pen.M(px, py);
-    else pen.L(px, py);
-  });
+  if (card.stats && helpers?.setLine) {
+    const set = helpers.setLine(helpers.face, formatOutdoorStatsLine(metrics), 0.02);
+    const size = Math.min(1.9 * u, set.width ? (w - padX * 2) / set.width : 1.9 * u);
+    const f = size / set.upm;
+    for (const [dx, path] of set.run) helpers.glyph(pen, path, x + padX + dx * f, y + 3.3 * u, f);
+    pen.fill(T.text);
+  }
+  if (!card.chart) return;
+
+  const prof = metrics.profile;
+  const dMax = Math.max(0.001, prof[prof.length - 1].dKm);
+  const eSpan = Math.max(1, metrics.maxEle - metrics.minEle);
+  const base = y + h - 1.2 * u, innerW = w - padX * 2, innerH = chartH - 0.8 * u;
+  const at = (pt) => [x + padX + (pt.dKm / dMax) * innerW, base - ((pt.eleM - metrics.minEle) / eSpan) * innerH];
+  const runs = profileRuns(prof, metrics.profileBreaks);
+
+  // Area under every unbroken stretch, then the ridge line on top
+  for (const run of runs) {
+    pen.M(at(run[0])[0], base);
+    for (const pt of run) pen.L(...at(pt));
+    pen.L(at(run.at(-1))[0], base);
+    pen.Z();
+  }
+  pen.fill(T.water || '#D8E0E4');
+  for (const run of runs) run.forEach((pt, i) => { if (i === 0) pen.M(...at(pt)); else pen.L(...at(pt)); });
   pen.stroke(actColor, 0.36 * u);
+  pen.M(x + padX, headH ? y + headH : y + 0.6 * u); pen.L(x + padX, base); pen.L(x + w - padX, base);
+  pen.stroke(T.text, 0.08 * u);
 }
 
 /**

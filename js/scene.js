@@ -3,11 +3,11 @@
 // The same draw() feeds the screen, the PNG, the PDF and the print sheet through a "pen".
 import { drawStory } from './story.js';
 import { drawPlaces } from './places.js';
-import { drawTravelOverlay } from './travel-story.js';
+import { drawTravelOverlay, travelStripHeight } from './travel-story.js';
 import { drawTypographyOverlay, getCustomFontFace, makeCustomFaceAdapter, getTitleOffset } from './typography.js';
-import { drawTopoSurface, drawTopoContours, drawTopo3D, drawLayeredPaper, drawRidgeline, drawPeakLabels, DEM_ATTRIBUTION } from './topo.js';
-import { computeOutdoorMetrics, drawOutdoorProfile, drawOutdoorSeriesBadge, ACTIVITY_TYPES } from './outdoor.js';
-import { drawRoute } from './route.js';
+import { drawTopoSurface, drawTopoContours, drawTopo3D, view3D, pointOnTerrain, drawRouteMarkers, drawLayeredPaper, drawRidgeline, drawPeakLabels, DEM_ATTRIBUTION } from './topo.js';
+import { computeOutdoorMetrics, outdoorPanel, drawOutdoorProfile, drawOutdoorSeriesBadge, ACTIVITY_TYPES } from './outdoor.js';
+import { drawRoute, routeLines } from './route.js';
 import { drawTransit } from './transit.js';
 import { recolour, GROUPS } from './style.js';
 
@@ -266,6 +266,7 @@ function setTitle(F, str, track, cap, width, height, hang) {
 export function draw(pen, state, data, view, { skipMap = false } = {}) {
   const L = layout(state), T = themeOf(state), { map, u } = L;
   const storyHelpers = { fromLatLon, setLine, glyph };
+  const outdoor = outdoorScene(state, data, L);
   view ||= { x: 0, y: 0, w: L.w, h: L.h };
   if (!skipMap) {
     const px = pen.px || 0;
@@ -275,7 +276,7 @@ export function draw(pen, state, data, view, { skipMap = false } = {}) {
     drawMap(pen, state, data, map, view, T, L.w);
     if (state.story) drawStory(pen, state, data, L, T, storyHelpers);
     if (state.places?.length) drawPlaces(pen, state, data, L, T, storyHelpers);
-    if (state.travel) drawTravelOverlay(pen, state, data, L, T, storyHelpers);
+    if (state.travel) drawTravelOverlay(pen, state, data, L, T, storyHelpers, outdoor.travel);
     if (state.typography) drawTypographyOverlay(pen, state, data, L, T, storyHelpers);
     pen.unclip();
     // A map that runs off the right edge fills the cut column too. (None runs off the bottom.)
@@ -288,7 +289,7 @@ export function draw(pen, state, data, view, { skipMap = false } = {}) {
       drawMap(pen, state, data, map, { ...view, x: cut, w }, T, L.w, cut + w);
       if (state.story) drawStory(pen, state, data, L, T, storyHelpers);
       if (state.places?.length) drawPlaces(pen, state, data, L, T, storyHelpers);
-      if (state.travel) drawTravelOverlay(pen, state, data, L, T, storyHelpers);
+      if (state.travel) drawTravelOverlay(pen, state, data, L, T, storyHelpers, outdoor.travel);
       if (state.typography) drawTypographyOverlay(pen, state, data, L, T, storyHelpers);
       pen.unclip();
     }
@@ -296,7 +297,7 @@ export function draw(pen, state, data, view, { skipMap = false } = {}) {
     pen.clip(map);
     if (state.story) drawStory(pen, state, data, L, T, storyHelpers);
     if (state.places?.length) drawPlaces(pen, state, data, L, T, storyHelpers);
-    if (state.travel) drawTravelOverlay(pen, state, data, L, T, storyHelpers);
+    if (state.travel) drawTravelOverlay(pen, state, data, L, T, storyHelpers, outdoor.travel);
     if (state.typography) drawTypographyOverlay(pen, state, data, L, T, storyHelpers);
     pen.unclip();
   }
@@ -306,6 +307,19 @@ export function draw(pen, state, data, view, { skipMap = false } = {}) {
     disc(pen, x, y, 1.3 * u); pen.fill(T.accent);
   }
   (TEXT[state.layout] || classicText)(pen, state, data, L, T);
+}
+
+/** What the Outdoor card and the 3D terrain ask of each other: the card, the fit that keeps terrain and
+ *  track above it, and how the Travel Stories layer follows (no second strip; stops on the terrain). */
+function outdoorScene(state, data, L) {
+  const metrics = state.outdoor?.enabled ? computeOutdoorMetrics(state.travel, state.route, state.outdoor.activity) : null;
+  const card = outdoorPanel(state.outdoor, metrics, L);
+  const is3D = Boolean(state.topo?.enabled && data.dem && state.topo.mode === '3d-relief');
+  const strip = card ? 0 : travelStripHeight(state.travel, L.u);
+  const reserve = card ? card.h + 2.5 * L.u : strip;
+  const fit = is3D && state.route ? view3D(state.topo, data.dem, L.map, L.u, reserve) : null;
+  const project = is3D ? (lat, lon) => pointOnTerrain(lat, lon, data.dem, state.topo, L.map, fit) : null;
+  return { metrics, card, fit, project, floor: card ? card.y : null, travel: { hideStrip: Boolean(card), project: fit ? project : null } };
 }
 
 function drawMap(pen, state, data, map, view, T, pageW, right = map.x + map.w) {
@@ -328,17 +342,22 @@ function drawMap(pen, state, data, map, view, T, pageW, right = map.x + map.w) {
     },
   } : null;
   const topoMode = state.topo?.mode || '2d';
-  const outdoorMetrics = state.outdoor?.enabled ? computeOutdoorMetrics(state.travel, state.route, state.outdoor.activity) : null;
   const Lnow = layout(state);
   const labelHelpers = { setLine, glyph, face: data.type.text };
+  const outdoor = outdoorScene(state, data, Lnow), outdoorMetrics = outdoor.metrics;
+  const markers = outdoorMetrics && state.outdoor?.showMarkers !== false ? outdoorMetrics : null;
+  // Where labels should not go: heavily the markers, lightly the track.
+  const busy = (project) => [
+    ...routeLines(state.route).flatMap((line) => line.map((p) => project(...p)).filter(Boolean).map((q) => [q.x, q.y, 1])),
+    ...[markers?.startPt, markers?.finishPt, markers?.highestPt].filter(Boolean)
+      .map((p) => project(p.lat, p.lon)).filter(Boolean).map((q) => [q.x, q.y, 1000]),
+  ];
 
   if (dem && (topoMode === '3d-relief' || topoMode === 'layered-paper' || topoMode === 'ridgeline')) {
     if (topoMode === '3d-relief') {
       drawTopo3D(pen, state.topo, dem, Lnow, T, {
-        travel: state.travel,
         route: state.route,
-        outdoor: state.outdoor,
-        metrics: outdoorMetrics,
+        fit: outdoor.fit,
         routeColor: (ACTIVITY_TYPES[state.outdoor?.activity] || ACTIVITY_TYPES.hiking).color,
       });
     } else if (topoMode === 'layered-paper') {
@@ -346,8 +365,11 @@ function drawMap(pen, state, data, map, view, T, pageW, right = map.x + map.w) {
     } else {
       drawRidgeline(pen, state.topo, dem, Lnow, T);
     }
-    drawPeakLabels(pen, state.topo, dem, Lnow, T, labelHelpers);
-    if (outdoorMetrics && state.outdoor?.enabled) drawOutdoorProfile(pen, state.outdoor, outdoorMetrics, Lnow, T);
+    const solid = topoMode === '3d-relief';
+    drawPeakLabels(pen, state.topo, dem, Lnow, T, labelHelpers,
+      { fit: outdoor.fit, floor: outdoor.floor, avoid: solid ? busy(outdoor.project) : [] });
+    if (solid) drawRouteMarkers(pen, markers, outdoor.project, T.bg, Lnow.u);
+    if (outdoorMetrics) drawOutdoorProfile(pen, state.outdoor, outdoorMetrics, Lnow, T, labelHelpers);
     if (state.outdoor?.seriesId) drawOutdoorSeriesBadge(pen, state.outdoor, Lnow, T, labelHelpers);
     return;
   }
@@ -426,8 +448,13 @@ function drawMap(pen, state, data, map, view, T, pageW, right = map.x + map.w) {
   }
   if (state.transit) drawTransit(pen, state.transit, { origin: data.meta.origin, X, Y, k, v, u: layout(state).u, T });
   if (state.route) drawRoute(pen, state.route, { origin: data.meta.origin, X, Y, k, v, u: layout(state).u, T });
-  if (dem) drawPeakLabels(pen, state.topo, dem, Lnow, T, labelHelpers);
-  if (outdoorMetrics && state.outdoor?.enabled) drawOutdoorProfile(pen, state.outdoor, outdoorMetrics, Lnow, T);
+  const flat = (lat, lon) => {
+    const [wx, wy] = fromLatLon(data.meta.origin, lat, lon);
+    return { x: wx * k + X, y: Y - wy * k };
+  };
+  if (dem) drawPeakLabels(pen, state.topo, dem, Lnow, T, labelHelpers, { floor: outdoor.floor, avoid: state.route ? busy(flat) : [] });
+  drawRouteMarkers(pen, markers, flat, T.bg, Lnow.u);
+  if (outdoorMetrics) drawOutdoorProfile(pen, state.outdoor, outdoorMetrics, Lnow, T, labelHelpers);
   if (state.outdoor?.seriesId) drawOutdoorSeriesBadge(pen, state.outdoor, Lnow, T, labelHelpers);
 }
 

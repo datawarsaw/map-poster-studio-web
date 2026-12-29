@@ -8,6 +8,7 @@ export const MAX_TRAVEL_BYTES = 15e6;
 export const MAX_TRAVEL_POINTS = 100000;
 export const MAX_STOPS = 20;
 export const MAX_PROFILE_PTS = 120;
+export const MAX_PROFILE_RUNS = 500; // separate stretches of heights a profile can show
 export const TRAVEL_LABEL_MAX = 36;
 
 export const TRAVEL_TYPES = {
@@ -42,11 +43,13 @@ export function computeTravelStats(segments) {
   let distanceM = 0;
   let hasEle = false, minEleM = Infinity, maxEleM = -Infinity, gainM = 0, lossM = 0;
   let hasTime = false, minTime = Infinity, maxTime = -Infinity;
-  const rawProfile = [];
+  const rawProfile = [], rawBreaks = [];
+  let highPoint = null;
 
   for (const seg of segments) {
     if (!Array.isArray(seg) || seg.length === 0) continue;
     let prev = null;
+    let open = false; // a new segment, or a point without a height, ends the stretch of profile
     for (const pt of seg) {
       if (prev) {
         distanceM += haversineM(prev.lat, prev.lon, pt.lat, pt.lon);
@@ -54,14 +57,16 @@ export function computeTravelStats(segments) {
       if (Number.isFinite(pt.ele)) {
         hasEle = true;
         if (pt.ele < minEleM) minEleM = pt.ele;
-        if (pt.ele > maxEleM) maxEleM = pt.ele;
+        if (pt.ele > maxEleM) { maxEleM = pt.ele; highPoint = [pt.lat, pt.lon, pt.ele]; }
         if (prev && Number.isFinite(prev.ele)) {
           const d = pt.ele - prev.ele;
           if (d > 0) gainM += d;
           else if (d < 0) lossM += -d;
         }
+        if (!open && rawProfile.length) rawBreaks.push(rawProfile.length);
+        open = true;
         rawProfile.push([distanceM, pt.ele]);
-      }
+      } else open = false;
       if (Number.isFinite(pt.time)) {
         hasTime = true;
         if (pt.time < minTime) minTime = pt.time;
@@ -71,18 +76,20 @@ export function computeTravelStats(segments) {
     }
   }
 
-  let profile = null;
-  if (hasEle && rawProfile.length >= 2) {
-    const step = Math.max(1, (rawProfile.length - 1) / (MAX_PROFILE_PTS - 1));
-    profile = [];
-    for (let i = 0; i < MAX_PROFILE_PTS; i++) {
-      const idx = Math.min(rawProfile.length - 1, Math.round(i * step));
-      const [d, e] = rawProfile[idx];
-      if (!profile.length || idx !== Math.round((i - 1) * step)) {
-        profile.push([Math.round(d), Math.round(e * 10) / 10]);
-      }
-      if (idx === rawProfile.length - 1) break;
-    }
+  // Sample evenly, but always keep the ends of every stretch and the highest and lowest heights.
+  let profile = null, profileBreaks = [];
+  if (hasEle && rawProfile.length >= 2 && rawBreaks.length < MAX_PROFILE_RUNS) {
+    const last = rawProfile.length - 1, keep = new Set([0, last]);
+    keep.add(rawProfile.findIndex((p) => p[1] === maxEleM));
+    keep.add(rawProfile.findIndex((p) => p[1] === minEleM));
+    for (const i of rawBreaks) { keep.add(i - 1); keep.add(i); }
+    const even = Math.max(0, MAX_PROFILE_PTS - keep.size);
+    for (let i = 0; i < even; i++) keep.add(Math.round((i * last) / Math.max(1, even - 1)));
+    const picked = [...keep].sort((x, y) => x - y), starts = new Set(rawBreaks);
+    profile = picked.map((idx, i) => {
+      if (starts.has(idx)) profileBreaks.push(i);
+      return [Math.round(rawProfile[idx][0]), Math.round(rawProfile[idx][1] * 10) / 10];
+    });
   }
 
   const durationS = hasTime && maxTime > minTime ? Math.round((maxTime - minTime) / 1000) : null;
@@ -94,6 +101,8 @@ export function computeTravelStats(segments) {
     minEleM: hasEle ? Math.round(minEleM) : null,
     maxEleM: hasEle ? Math.round(maxEleM) : null,
     profile,
+    profileBreaks,
+    highPoint,
     segmentCount: segments.filter((s) => s.length >= 2).length,
   };
 }
@@ -134,7 +143,7 @@ function parseGpxFallback(text) {
 
   const parsePts = (block, tag) => {
     const pts = [];
-    const re = new RegExp(`<${tag}\\b([^>]*?)(?:>([\\s\\S]*?)<\\/${tag}>|\\/>)`, 'gi');
+    const re = new RegExp(`<${tag}\\b([^>]*?)(?:\\/>|>([\\s\\S]*?)<\\/${tag}>)`, 'gi');
     let m;
     while ((m = re.exec(block))) {
       if (++count > MAX_TRAVEL_POINTS) bad(`More than ${MAX_TRAVEL_POINTS} points.`);
@@ -366,11 +375,18 @@ export function validateTravel(raw, { strict = false } = {}) {
   const minEleM = Number.isFinite(raw.minEleM) ? Math.round(raw.minEleM) : null;
   const maxEleM = Number.isFinite(raw.maxEleM) ? Math.round(raw.maxEleM) : null;
 
-  let profile = null;
-  if (Array.isArray(raw.profile) && raw.profile.length >= 2 && raw.profile.length <= MAX_PROFILE_PTS) {
+  let profile = null, profileBreaks = [];
+  const room = MAX_PROFILE_PTS + 2 * MAX_PROFILE_RUNS;
+  if (Array.isArray(raw.profile) && raw.profile.length >= 2 && raw.profile.length <= room) {
     const cleanP = raw.profile.filter((p) => Array.isArray(p) && p.length === 2 && Number.isFinite(p[0]) && Number.isFinite(p[1]));
     if (cleanP.length >= 2) profile = cleanP.map(([d, e]) => [Math.round(d), Math.round(e * 10) / 10]);
+    if (profile && cleanP.length === raw.profile.length && Array.isArray(raw.profileBreaks)) {
+      profileBreaks = raw.profileBreaks.filter((i) => Number.isInteger(i) && i > 0 && i < profile.length);
+    }
   }
+  const hp = raw.highPoint;
+  const highPoint = Array.isArray(hp) && hp.length === 3 && hp.every(Number.isFinite)
+    && Math.abs(hp[0]) <= 85.001 && Math.abs(hp[1]) <= 180 ? [...hp] : null;
 
   const stops = [];
   if (Array.isArray(raw.stops)) {
@@ -394,6 +410,8 @@ export function validateTravel(raw, { strict = false } = {}) {
     minEleM,
     maxEleM,
     profile,
+    ...(profileBreaks.length && { profileBreaks }),
+    ...(highPoint && { highPoint }),
     stops,
     showProfile: raw.showProfile !== false,
     showStops: raw.showStops !== false,
@@ -427,6 +445,19 @@ export function formatTravelStats(travel) {
   return parts.join(' · ');
 }
 
+/** A profile split where the track is: at segment ends and across missing heights. */
+export function profileRuns(profile, breaks = []) {
+  const cuts = [0, ...breaks, profile.length];
+  return cuts.slice(1).map((end, i) => profile.slice(cuts[i], end)).filter((run) => run.length);
+}
+
+/** Height of the bottom strip and whether it shows at all, so that others can keep clear of it. */
+export function travelStripHeight(travel, u) {
+  const hasProf = travel?.showProfile && travel.profile?.length >= 2;
+  const hasStats = travel?.showStats && formatTravelStats(travel);
+  return hasProf || hasStats ? (hasProf ? 11.5 * u : 0) + (hasStats ? 4.2 * u : 0) + 4.8 * u : 0;
+}
+
 function smallDisc(pen, x, y, r) {
   const n = 12, R = r / Math.cos(Math.PI / n);
   pen.M(x + r, y);
@@ -438,7 +469,7 @@ function smallDisc(pen, x, y, r) {
 }
 
 /** Draw numbered stops, stats plaque, and optional elevation profile strip inside map clip. */
-export function drawTravelOverlay(pen, state, data, L, T, helpers) {
+export function drawTravelOverlay(pen, state, data, L, T, helpers, { hideStrip = false, project = null } = {}) {
   const travel = validateTravel(state.travel, { strict: false });
   if (!travel) return;
   const { map, u } = L;
@@ -448,8 +479,8 @@ export function drawTravelOverlay(pen, state, data, L, T, helpers) {
   const accent = TRAVEL_TYPES[travel.type]?.accent || T.accent;
 
   // 1. Pre-compute elevation/stats strip rectangle so stop labels NEVER collide with it (MIC-455)
-  const hasProf = travel.showProfile && Array.isArray(travel.profile) && travel.profile.length >= 2;
-  const statsTxt = travel.showStats ? formatTravelStats(travel) : '';
+  const hasProf = !hideStrip && travel.showProfile && Array.isArray(travel.profile) && travel.profile.length >= 2;
+  const statsTxt = !hideStrip && travel.showStats ? formatTravelStats(travel) : '';
   const hasStrip = Boolean(hasProf || statsTxt);
   const pad = 2.6 * u;
   const stripW = Math.min(map.w - pad * 2, map.w * 0.92);
@@ -471,8 +502,9 @@ export function drawTravelOverlay(pen, state, data, L, T, helpers) {
 
     for (const s of travel.stops) {
       const [wx, wy] = fromLatLon(data.meta.origin, s.lat, s.lon);
-      const mx = map.x + map.w / 2 + (wx - state.cx) * k;
-      const my = map.y + map.h / 2 - (wy - state.cy) * k;
+      let mx = map.x + map.w / 2 + (wx - state.cx) * k;
+      let my = map.y + map.h / 2 - (wy - state.cy) * k;
+      if (project) { const q = project(s.lat, s.lon); if (!q) continue; mx = q.x; my = q.y; } // 3D terrain
       const id = `stop-${s.num}`;
       projected.push({ s, id, mx, my, r });
       if (s.label) {
@@ -542,20 +574,19 @@ export function drawTravelOverlay(pen, state, data, L, T, helpers) {
     pen.M(px, py + ph); pen.L(px + pw, py + ph);
     pen.stroke(T.text, 0.10 * u);
 
-    // Area + elevation line
-    pen.M(px, py + ph);
-    for (const [d, e] of travel.profile) {
-      pen.L(px + (d / maxD) * pw, py + ph - ((e - minE) / spanE) * ph);
+    // Area + elevation line, one stretch at a time
+    const at = ([d, e]) => [px + (d / maxD) * pw, py + ph - ((e - minE) / spanE) * ph];
+    const runs = profileRuns(travel.profile, travel.profileBreaks);
+    for (const run of runs) {
+      pen.M(at(run[0])[0], py + ph);
+      for (const pt of run) pen.L(...at(pt));
+      pen.L(at(run.at(-1))[0], py + ph);
+      pen.Z();
     }
-    pen.L(px + pw, py + ph);
-    pen.Z();
     pen.fill(accent);
 
     // Clean top contour line
-    travel.profile.forEach(([d, e], i) => {
-      const gx = px + (d / maxD) * pw, gy = py + ph - ((e - minE) / spanE) * ph;
-      if (i === 0) pen.M(gx, gy); else pen.L(gx, gy);
-    });
+    for (const run of runs) run.forEach((pt, i) => { if (i === 0) pen.M(...at(pt)); else pen.L(...at(pt)); });
     pen.stroke(T.text, 0.22 * u);
   }
 }

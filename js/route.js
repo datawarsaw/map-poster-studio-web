@@ -179,6 +179,13 @@ export function validateRoute(raw, { strict = false } = {}) {
 /** Where a route lies: its centre, and its width and height in metres. */
 export const routeBox = (route) => geometry(route).box;
 
+/** The unbroken lines of a route as arrays of [lat, lon]; separate parts stay separate. */
+export const routeLines = (route) => (route ? geometry(route)?.lines ?? [] : []).map((p) => {
+  const out = [];
+  for (let i = 0; i < p.length; i += 2) out.push([p[i], turn(p[i + 1])]);
+  return out;
+});
+
 /** "42 km", "7.3 km" */
 export function routeLength(route) {
   const km = geometry(route).metres / 1000;

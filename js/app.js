@@ -28,7 +28,7 @@ import {
   validateTypography, serializeTypography, hitTestTypography, OFFSET_LIMIT,
 } from './typography.js';
 import {
-  TOPO_STYLES, DEFAULT_TOPO, validateTopo, loadDemForFrame,
+  TOPO_STYLES, DEFAULT_TOPO, validateTopo, serializeTopo, loadDemForFrame,
 } from './topo.js';
 import { getMountainPreset, SUMMIT_SERIES } from './mountains.js';
 import {
@@ -56,8 +56,9 @@ const DEFAULTS = {
   title: 'Warszawa', subtitle: 'Śródmieście', autoSubtitle: true, layout: 'gallery', lettering: 'didone', theme: 'ivory',
   size: 'a3', landscape: false, border: true, marker: false, dpi: 300, lat: 52.2330, lon: 21.0160, half: 3000,
   story: null, places: [], travel: null, typography: null, route: null, transit: null, palette: null, hidden: [],
+  topo: null, outdoor: null,
 };
-const PLAIN = { places: [], travel: null, typography: null, route: null, transit: null, palette: null, hidden: [] }; // what a project without them means
+const PLAIN = { places: [], travel: null, typography: null, route: null, transit: null, palette: null, hidden: [], topo: null, outdoor: null }; // what a project without them means
 const ROUTE_NAME = 'My route'; // title and place name when a route leads somewhere new
 
 // home: the packaged Warsaw map, always there. data: the map on screen, null while there is none.
@@ -70,13 +71,15 @@ function restore() {
   let saved = {};
   try { saved = JSON.parse(localStorage.getItem(STORE)) || {}; } catch { /* private mode or damaged entry */ }
   const s = { ...DEFAULTS };
-  for (const k in s) if (!['story', 'places', 'travel', 'typography', 'route', 'transit', 'palette', 'hidden'].includes(k) && typeof saved[k] === typeof s[k]) s[k] = saved[k];
+  for (const k in s) if (!['story', 'places', 'travel', 'typography', 'route', 'transit', 'palette', 'hidden', 'topo', 'outdoor'].includes(k) && typeof saved[k] === typeof s[k]) s[k] = saved[k];
   s.story = validateStory(saved.story, { strict: false });
   s.places = validatePlaces(saved.places, { strict: false });
   s.travel = validateTravel(saved.travel, { strict: false });
   s.typography = validateTypography(saved.typography, { strict: false });
   s.route = validateRoute(saved.route);
   s.transit = validateTransit(saved.transit);
+  s.topo = serializeTopo(saved.topo);
+  s.outdoor = validateOutdoor(saved.outdoor);
   Object.assign(s, validateStyle(saved.style));
   if (!Object.hasOwn(SIZES, s.size)) s.size = DEFAULTS.size;
   if (!Object.hasOwn(THEMES, s.theme)) s.theme = DEFAULTS.theme;
@@ -101,9 +104,10 @@ const withXY = ({ lat, lon, ...s }) => {
 const centre = () => (data ? toLatLon(data.meta.origin, state.cx, state.cy) : [aim.lat, aim.lon]);
 
 function save() {
-  const { cx, cy, story, places, travel, typography, route, transit, palette, hidden, ...rest } = state, [lat, lon] = centre();
+  const { cx, cy, story, places, travel, typography, route, transit, palette, hidden, topo, outdoor, ...rest } = state, [lat, lon] = centre();
+  const cleanTopo = serializeTopo(topo), cleanOutdoor = validateOutdoor(outdoor);
   const cleanStory = serializeStory(story), cleanPlaces = serializePlaces(places), cleanTravel = serializeTravel(travel), cleanTypo = serializeTypography(typography), style = serializeStyle(state);
-  try { localStorage.setItem(STORE, JSON.stringify({ ...rest, lat, lon, place, ...(cleanStory && { story: cleanStory }), ...(cleanPlaces && { places: cleanPlaces }), ...(cleanTravel && { travel: cleanTravel }), ...(cleanTypo && { typography: cleanTypo }), ...(route && { route }), ...(transit && { transit }), ...(style && { style }) })); } catch { /* still usable unsaved */ }
+  try { localStorage.setItem(STORE, JSON.stringify({ ...rest, lat, lon, place, ...(cleanStory && { story: cleanStory }), ...(cleanPlaces && { places: cleanPlaces }), ...(cleanTravel && { travel: cleanTravel }), ...(cleanTypo && { typography: cleanTypo }), ...(route && { route }), ...(transit && { transit }), ...(cleanTopo && { topo: cleanTopo }), ...(cleanOutdoor && { outdoor: cleanOutdoor }), ...(style && { style }) })); } catch { /* still usable unsaved */ }
   myStudio?.scheduleAutosave();
 }
 
@@ -146,6 +150,7 @@ function syncOutputs(max) {
   if ($('glyph-note').textContent !== note) $('glyph-note').textContent = note;
   syncStory();
   syncRoute();
+  outdoorUi?.note();
   syncTransit();
   syncStyle();
   for (const o of $('dpi').options) {
@@ -262,6 +267,7 @@ function showMap(map) {
   $('loading').hidden = true;
   $('home-tools').hidden = !!map.meta.live;
   $('go-home').hidden = !(map.meta.live || map.meta.regional);
+  if (state.topo?.enabled) topoUi?.ensureDem(false); // a new map has no terrain yet
 }
 
 function mapNote(text, ...more) {
@@ -389,7 +395,7 @@ function partStory(lat, lon) {
   const { story, route, transit } = state, view = { lat, lon, half: DEFAULTS.half };
   const lost = {
     ...(story && !reaches(view, story) && { story: null }),
-    ...(route && !reaches(view, routeBox(route)) && { route: null }),
+    ...(route && !reaches(view, routeBox(route)) && { route: null, travel: null }), // its figures go with it
     ...(transit && !reaches(view, transitBox(transit)) && { transit: null }),
   };
   const what = ['story' in lost && 'personal story', 'route' in lost && 'route', 'transit' in lost && 'transit layer'].filter(Boolean).join(' and ');
@@ -728,9 +734,26 @@ function homeHolds({ lat, lon, half }) {
   return Math.hypot(fit.cx - cx, fit.cy - cy) < 1 && Math.abs(fit.half - half) < 1;
 }
 
+/** The box a route poster shows: the track, the poster's labelled summits next to it (a track can stop short
+ *  of the top it is named for) and, on a flat map, room under them for the Outdoor card. Where that is too
+ *  much for the sheet, the track alone. */
+function frameBox(route) {
+  const box = routeBox(route), topo = validateTopo(state.topo);
+  const M = 111195, mx = M * Math.cos((box.lat * Math.PI) / 180), reach = Math.max(3000, Math.max(box.w, box.h) / 2);
+  let x0 = -box.w / 2, x1 = box.w / 2, y0 = -box.h / 2, y1 = box.h / 2;
+  for (const pk of topo?.showPeaks ? topo.peaks || [] : []) {
+    const dLon = pk.lon - box.lon, x = (dLon - 360 * Math.round(dLon / 360)) * mx, y = (pk.lat - box.lat) * M;
+    if (Math.hypot(Math.max(0, Math.abs(x) - box.w / 2), Math.max(0, Math.abs(y) - box.h / 2)) > reach) continue;
+    x0 = Math.min(x0, x); x1 = Math.max(x1, x); y0 = Math.min(y0, y); y1 = Math.max(y1, y);
+  }
+  if (validateOutdoor(state.outdoor)?.enabled && !(topo && topo.mode === '3d-relief')) y0 -= (y1 - y0) * 0.3;
+  const wide = { lat: box.lat + (y0 + y1) / 2 / M, lon: box.lon + (x0 + x1) / 2 / mx, w: x1 - x0, h: y1 - y0 };
+  return frameFor(state, wide) ? wide : box;
+}
+
 /** Where a route would put the poster, and which map that takes: the packaged one, the one on screen, or a new one. */
 function planRoute(route) {
-  const box = routeBox(route), view = frameFor(state, box);
+  const box = routeBox(route), view = frameFor(state, frameBox(route));
   if (!view) {
     const { map } = layout(state), km = (m) => (m / 1000).toFixed(m < 1e5 ? 1 : 0);
     throw new RouteError(`It spans ${km(box.w)} × ${km(box.h)} km. With this layout and paper a poster holds up to ${Math.floor(WIDEST_BOX / 1000)} × ${Math.floor((WIDEST_BOX * map.h) / map.w / 1000)} km.`);
@@ -853,7 +876,7 @@ function setupRoute() {
   dialog.addEventListener('close', () => { job?.abort(); job = next = null; }); // Esc and the Back gesture end here too
 
   $('route-fit').addEventListener('click', () => {
-    const { route } = state, view = frameFor(state, routeBox(route));
+    const { route } = state, view = frameFor(state, frameBox(route));
     if (!view) return say('The route is too long for this layout and paper. Try another layout, or turn the sheet.');
     if (!data) return say('There is no map yet.');
     if (!place && !homeHolds(view)) return ask(route); // it takes a map from the network, so ask first
@@ -2955,7 +2978,7 @@ function setupOutdoor() {
   });
 
   sync();
-  return { sync };
+  return { sync, note: () => updateNote(validateOutdoor(state.outdoor) || DEFAULT_OUTDOOR) };
 }
 
 async function start() {
