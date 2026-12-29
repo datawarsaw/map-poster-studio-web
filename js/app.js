@@ -30,6 +30,10 @@ import {
 import {
   TOPO_STYLES, DEFAULT_TOPO, validateTopo, loadDemForFrame,
 } from './topo.js';
+import { getMountainPreset, SUMMIT_SERIES } from './mountains.js';
+import {
+  DEFAULT_OUTDOOR, validateOutdoor, computeOutdoorMetrics, formatOutdoorStatsLine,
+} from './outdoor.js';
 import {
   loadGtfsZip, buildTransit, validateTransit, transitBox, transitSummary,
   ROUTE_TYPES, TRANSIT_STYLES, TransitError, MAX_ZIP_BYTES, MAX_ROUTES,
@@ -58,7 +62,7 @@ const ROUTE_NAME = 'My route'; // title and place name when a route leads somewh
 
 // home: the packaged Warsaw map, always there. data: the map on screen, null while there is none.
 // place: the live place being shown or fetched, null for Warsaw. Only one of the two maps is ever drawn.
-let home, data = null, place = null, state, picker, exporting = false, myStudio = null, updater = null, placesUi = null, typoUi = null, topoUi = null;
+let home, data = null, place = null, state, picker, exporting = false, myStudio = null, updater = null, placesUi = null, typoUi = null, topoUi = null, outdoorUi = null;
 
 /* ---------- state ---------- */
 
@@ -1286,6 +1290,7 @@ function adopt({ poster, view, place: next }, map) {
   placesUi?.refresh();
   typoUi?.sync();
   topoUi?.sync();
+  outdoorUi?.sync();
   picker.clear(); picker.show(place);
   $('street').value = $('street-note').textContent = '';
   if (map) {
@@ -2146,6 +2151,7 @@ function applyPreset(preset) {
   placesUi?.refresh();
   typoUi?.sync();
   topoUi?.sync();
+  outdoorUi?.sync();
   picker.clear();
   $('street').value = $('street-note').textContent = '';
   say('');
@@ -2656,6 +2662,11 @@ function setupTopo() {
   const intSel = $('topo-interval');
   const intenIn = $('topo-intensity'), intenOut = $('topo-intensity-out');
   const azIn = $('topo-azimuth'), azOut = $('topo-azimuth-out');
+  const presetSel = $('topo-preset'), modeSel = $('topo-mode'), gridSel = $('topo-grid'), peaksIn = $('topo-peaks');
+  const sunAltIn = $('topo-sun-alt'), sunAltOut = $('topo-sun-alt-out');
+  const contrastIn = $('topo-contrast'), contrastOut = $('topo-contrast-out');
+  const yawIn = $('topo-yaw'), pitchIn = $('topo-pitch');
+  const exagIn = $('topo-exag'), exagOut = $('topo-exag-out');
   const noteEl = $('topo-note');
   if (!enIn) return null;
 
@@ -2680,13 +2691,15 @@ function setupTopo() {
     const [south, east] = toLatLon(data.meta.origin, state.cx + halfW, state.cy - halfH);
     const padLon = (east - west) * 0.04;
     const padLat = (north - south) * 0.04;
+    const gRes = Number(validateTopo(state.topo)?.gridRes) || 96;
     return {
       west: west - padLon,
       east: east + padLon,
       south: Math.max(-85, south - padLat),
       north: Math.min(85, north + padLat),
-      cellWidthM: (halfW * 2) / 96,
-      key: `${Number(data.meta.origin.lat).toFixed(4)},${Number(data.meta.origin.lon).toFixed(4)}:${Math.round(state.cx)},${Math.round(state.cy)},${Math.round(state.half)}:${state.size}:${state.landscape ? 1 : 0}`,
+      cellWidthM: (halfW * 2) / gRes,
+      gridRes: gRes,
+      key: `${Number(data.meta.origin.lat).toFixed(4)},${Number(data.meta.origin.lon).toFixed(4)}:${Math.round(state.cx)},${Math.round(state.cy)},${Math.round(state.half)}:${state.size}:${state.landscape ? 1 : 0}:g${gRes}`,
     };
   };
 
@@ -2709,7 +2722,7 @@ function setupTopo() {
       const ctrl = new AbortController();
       activeCtrl = ctrl;
       try {
-        const res = await loadDemForFrame(b, ctrl.signal);
+        const res = await loadDemForFrame(b, ctrl.signal, b.gridRes || 96);
         if (ctrl.signal.aborted || res.status === 'aborted') return;
         if (res.status === 'ready' || res.status === 'partial') {
           lastKey = b.key;
@@ -2746,6 +2759,17 @@ function setupTopo() {
     if (intenOut) intenOut.textContent = String(t.intensity);
     azIn.value = String(t.azimuth);
     if (azOut) azOut.textContent = String(t.azimuth);
+    if (modeSel) modeSel.value = t.mode || '2d';
+    if (gridSel) gridSel.value = String(t.gridRes || 96);
+    if (peaksIn) peaksIn.checked = Boolean(t.showPeaks);
+    if (sunAltIn) sunAltIn.value = String(t.sunAlt ?? 45);
+    if (sunAltOut) sunAltOut.textContent = String(t.sunAlt ?? 45);
+    if (contrastIn) contrastIn.value = String(t.contrast ?? 50);
+    if (contrastOut) contrastOut.textContent = String(t.contrast ?? 50);
+    if (yawIn) yawIn.value = String(t.yaw ?? 0);
+    if (pitchIn) pitchIn.value = String(t.pitch ?? 42);
+    if (exagIn) exagIn.value = String(t.exag ?? 1.8);
+    if (exagOut) exagOut.textContent = String(t.exag ?? 1.8);
     if (t.enabled) ensureDem(false);
     else {
       if (data && data.dem) data.dem = null;
@@ -2798,9 +2822,140 @@ function setupTopo() {
     apply({ enabled: true, azimuth: Number(azIn.value) || 0 }, { moving: true });
   });
   azIn.addEventListener('change', () => apply({ enabled: true, azimuth: Number(azIn.value) || 0 }));
+  modeSel?.addEventListener('change', () => apply({ enabled: true, mode: modeSel.value }));
+  gridSel?.addEventListener('change', () => { apply({ enabled: true, gridRes: Number(gridSel.value) || 96 }); ensureDem(true); });
+  peaksIn?.addEventListener('change', () => apply({ enabled: true, showPeaks: peaksIn.checked }));
+  sunAltIn?.addEventListener('input', () => {
+    if (sunAltOut) sunAltOut.textContent = sunAltIn.value;
+    apply({ enabled: true, sunAlt: Number(sunAltIn.value) || 45 }, { moving: true });
+  });
+  sunAltIn?.addEventListener('change', () => apply({ enabled: true, sunAlt: Number(sunAltIn.value) || 45 }));
+  contrastIn?.addEventListener('input', () => {
+    if (contrastOut) contrastOut.textContent = contrastIn.value;
+    apply({ enabled: true, contrast: Number(contrastIn.value) || 50 }, { moving: true });
+  });
+  contrastIn?.addEventListener('change', () => apply({ enabled: true, contrast: Number(contrastIn.value) || 50 }));
+  yawIn?.addEventListener('input', () => apply({ enabled: true, yaw: Number(yawIn.value) || 0 }, { moving: true }));
+  yawIn?.addEventListener('change', () => apply({ enabled: true, yaw: Number(yawIn.value) || 0 }));
+  pitchIn?.addEventListener('input', () => apply({ enabled: true, pitch: Number(pitchIn.value) || 42 }, { moving: true }));
+  pitchIn?.addEventListener('change', () => apply({ enabled: true, pitch: Number(pitchIn.value) || 42 }));
+  exagIn?.addEventListener('input', () => {
+    if (exagOut) exagOut.textContent = exagIn.value;
+    apply({ enabled: true, exag: Number(exagIn.value) || 1.8 }, { moving: true });
+  });
+  exagIn?.addEventListener('change', () => apply({ enabled: true, exag: Number(exagIn.value) || 1.8 }));
+
+  presetSel?.addEventListener('change', () => {
+    const preset = getMountainPreset(presetSel.value);
+    presetSel.value = '';
+    if (!preset) return;
+    const loaded = readProject(JSON.stringify({
+      format: FORMAT,
+      version: VERSION,
+      poster: {
+        title: preset.title,
+        subtitle: preset.subtitle,
+        autoSubtitle: false,
+        size: state.size || 'a3',
+        theme: preset.theme || 'ivory',
+        lettering: state.lettering || 'didone',
+        layout: state.layout || 'classic',
+        landscape: state.landscape || false,
+        border: true,
+        marker: false,
+        dpi: state.dpi || 300,
+      },
+      view: { lat: preset.lat, lon: preset.lon, half: preset.half },
+      place: { label: preset.title, country: preset.subtitle, regional: true },
+      topo: { ...preset.topo, peaks: preset.peaks },
+    }), home.meta);
+    applyPreset(loaded);
+    sync();
+    ensureDem(true);
+    say(`Mountain poster loaded: ${preset.title} (${preset.subtitle}).`);
+  });
 
   sync();
   return { sync, ensureDem };
+}
+
+function setupOutdoor() {
+  const enIn = $('outdoor-enabled'), actSel = $('outdoor-activity');
+  const profIn = $('outdoor-profile'), markIn = $('outdoor-markers');
+  const seriesSel = $('outdoor-series'), listEl = $('outdoor-checklist'), noteEl = $('outdoor-stats-note');
+  if (!enIn) return null;
+
+  const renderChecklist = (o) => {
+    if (!listEl) return;
+    listEl.replaceChildren();
+    const series = o.seriesId ? SUMMIT_SERIES[o.seriesId] : null;
+    if (!series) return;
+    const done = new Set(o.conquered || []);
+    for (const pk of series.peaks) {
+      const label = document.createElement('label');
+      label.className = 'check';
+      const cb = document.createElement('input');
+      cb.type = 'checkbox';
+      cb.checked = done.has(pk.id) || done.has(pk.name);
+      cb.addEventListener('change', () => {
+        const cur = validateOutdoor(state.outdoor) || { ...DEFAULT_OUTDOOR, enabled: true };
+        const setIds = new Set(cur.conquered || []);
+        if (cb.checked) setIds.add(pk.id);
+        else { setIds.delete(pk.id); setIds.delete(pk.name); }
+        apply({ conquered: [...setIds] });
+      });
+      const span = document.createElement('span');
+      span.textContent = `${pk.name} (${pk.elev} m)`;
+      label.append(cb, span);
+      listEl.append(label);
+    }
+  };
+
+  const updateNote = (o) => {
+    if (!noteEl) return;
+    const metrics = computeOutdoorMetrics(state.travel, state.route, o.activity);
+    if (metrics) {
+      noteEl.textContent = formatOutdoorStatsLine(metrics);
+    } else if (o.seriesId && SUMMIT_SERIES[o.seriesId]) {
+      const s = SUMMIT_SERIES[o.seriesId];
+      const count = s.peaks.filter((pk) => (o.conquered || []).includes(pk.id) || (o.conquered || []).includes(pk.name)).length;
+      noteEl.textContent = `${s.name}: ${count} / ${s.peaks.length} conquered.`;
+    } else if (o.enabled) {
+      noteEl.textContent = 'Import a GPX/KML/GeoJSON track under Travel Stories to display outdoor metrics & profile.';
+    } else {
+      noteEl.textContent = '';
+    }
+  };
+
+  const sync = () => {
+    const o = validateOutdoor(state.outdoor) || DEFAULT_OUTDOOR;
+    enIn.checked = Boolean(o.enabled);
+    actSel.value = o.activity;
+    profIn.checked = o.showProfile;
+    markIn.checked = o.showMarkers;
+    seriesSel.value = o.seriesId || '';
+    renderChecklist(o);
+    updateNote(o);
+  };
+
+  const apply = (patch) => {
+    const cur = validateOutdoor(state.outdoor) || { ...DEFAULT_OUTDOOR, enabled: true };
+    const next = validateOutdoor({ ...cur, ...patch });
+    set({ outdoor: next });
+    updateNote(next || DEFAULT_OUTDOOR);
+  };
+
+  enIn.addEventListener('change', () => apply({ enabled: enIn.checked }));
+  actSel.addEventListener('change', () => apply({ activity: actSel.value }));
+  profIn.addEventListener('change', () => apply({ showProfile: profIn.checked }));
+  markIn.addEventListener('change', () => apply({ showMarkers: markIn.checked }));
+  seriesSel.addEventListener('change', () => {
+    apply({ seriesId: seriesSel.value });
+    sync();
+  });
+
+  sync();
+  return { sync };
 }
 
 async function start() {
@@ -2835,7 +2990,7 @@ async function start() {
   if (preset) showPresetBanner(preset);
   syncInputs();
   markDistrict();
-  setupControls(); setupStories(); placesUi = setupPlaces(); setupMemoryTemplates(placesUi); typoUi = setupTypography(); topoUi = setupTopo(); setupRoute(); setupTransit(); setupFraming(); setupStreets(); setupProjects(); setupExport(); setupPrintStudio();
+  setupControls(); setupStories(); placesUi = setupPlaces(); setupMemoryTemplates(placesUi); typoUi = setupTypography(); topoUi = setupTopo(); outdoorUi = setupOutdoor(); setupRoute(); setupTransit(); setupFraming(); setupStreets(); setupProjects(); setupExport(); setupPrintStudio();
   myStudio = mountMyStudio({
     getCurrentProject: () => ({
       projectJson: projectText(state, ...centre(), place),

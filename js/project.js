@@ -10,6 +10,7 @@ import { validateRoute } from './route.js';
 import { validateTravel, serializeTravel } from './travel-story.js';
 import { validateTypography, serializeTypography } from './typography.js';
 import { validateTopo, serializeTopo } from './topo.js';
+import { validateOutdoor, serializeOutdoor } from './outdoor.js';
 import { validateTransit } from './transit.js';
 import { validateStyle, serializeStyle } from './style.js';
 
@@ -29,7 +30,7 @@ const tidy = (s) => s.replace(/\p{Cc}+/gu, ' ');
  *  Where the place itself was found is left out on purpose: the frame may have been moved away from a home address. */
 export function projectText(state, lat, lon, place) {
   const pick = (keys) => Object.fromEntries(keys.map((k) => [k, state[k]]));
-  const story = serializeStory(state.story), places = serializePlaces(state.places), travel = serializeTravel(state.travel), typography = serializeTypography(state.typography), topo = serializeTopo(state.topo), route = validateRoute(state.route), transit = validateTransit(state.transit), style = serializeStyle(state);
+  const story = serializeStory(state.story), places = serializePlaces(state.places), travel = serializeTravel(state.travel), typography = serializeTypography(state.typography), topo = serializeTopo(state.topo), outdoor = serializeOutdoor(state.outdoor), route = validateRoute(state.route), transit = validateTransit(state.transit), style = serializeStyle(state);
   return `${JSON.stringify({
     format: FORMAT,
     version: VERSION,
@@ -45,6 +46,7 @@ export function projectText(state, lat, lon, place) {
     ...(travel && { travel }),
     ...(typography && { typography }),
     ...(topo && { topo }),
+    ...(outdoor && { outdoor }),
     ...(route && { route }),
     ...(transit && { transit }),
     ...(style && { style }),
@@ -101,6 +103,9 @@ export function readProject(text, home) {
   }
   if (Object.hasOwn(file, 'topo') && file.topo !== null) {
     try { poster.topo = validateTopo(file.topo, { strict: true }); } catch (err) { bad(err.message); }
+  }
+  if (Object.hasOwn(file, 'outdoor') && file.outdoor !== null) {
+    try { poster.outdoor = validateOutdoor(file.outdoor, { strict: true }); } catch (err) { bad(err.message); }
   }
   if (Object.hasOwn(file, 'transit') && file.transit !== null) {
     try { poster.transit = validateTransit(file.transit, { strict: true }); } catch (err) { bad(err.message); }

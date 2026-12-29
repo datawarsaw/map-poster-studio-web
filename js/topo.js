@@ -160,8 +160,18 @@ export const TOPO_STYLES = {
   },
 };
 
+export const GRID_SIZES = [96, 192, 384];
+
+export const TOPO_MODES = {
+  '2d': { name: '2D Topographic', desc: 'Flat map with contours, hillshade & hypsometry.' },
+  '3d-relief': { name: '3D Relief', desc: 'Rotated & tilted 3D terrain model with sunlit facets.' },
+  'layered-paper': { name: 'Layered Paper', desc: 'Stacked cut-paper elevation bands with drop shadows.' },
+  ridgeline: { name: 'Ridgeline Art', desc: 'Stacked elevation ridge profiles with hidden-line occlusion.' },
+};
+
 export const DEFAULT_TOPO = {
   enabled: false,
+  mode: '2d',
   style: 'swiss-relief',
   palette: 'alpine',
   contours: true,
@@ -170,10 +180,31 @@ export const DEFAULT_TOPO = {
   interval: 50,
   intensity: 65,
   azimuth: 315,
+  sunAlt: 45,
+  contrast: 50,
+  yaw: 0,
+  pitch: 42,
+  exag: 1.8,
+  gridRes: 96,
+  showPeaks: false,
+  peaks: [],
 };
 
 const clamp = (v, lo, hi) => Math.max(lo, Math.min(hi, Number(v) || 0));
 const isObj = (v) => typeof v === 'object' && v !== null && !Array.isArray(v);
+
+function validatePeaks(raw) {
+  if (!Array.isArray(raw)) return [];
+  const out = [];
+  for (const p of raw.slice(0, 12)) {
+    if (!isObj(p)) continue;
+    const name = String(p.name ?? '').replace(/\p{Cc}+/gu, ' ').trim().slice(0, 48);
+    const lat = Number(p.lat), lon = Number(p.lon), elev = Number(p.elev);
+    if (!name || !Number.isFinite(lat) || !Number.isFinite(lon) || Math.abs(lat) > 90 || Math.abs(lon) > 180) continue;
+    out.push({ name, elev: Number.isFinite(elev) ? Math.round(elev) : null, lat, lon });
+  }
+  return out;
+}
 
 /** Validate and normalize a Topographic Art config object (null when inactive). */
 export function validateTopo(raw, { strict = false } = {}) {
@@ -181,6 +212,7 @@ export function validateTopo(raw, { strict = false } = {}) {
   if (raw === undefined || raw === null) return null;
   if (!isObj(raw)) return fail('Its topographic settings are damaged.');
   const enabled = Boolean(raw.enabled);
+  const mode = typeof raw.mode === 'string' && Object.hasOwn(TOPO_MODES, raw.mode) ? raw.mode : '2d';
   const style = typeof raw.style === 'string' && Object.hasOwn(TOPO_STYLES, raw.style) ? raw.style : DEFAULT_TOPO.style;
   const palette = typeof raw.palette === 'string' && Object.hasOwn(TOPO_PALETTES, raw.palette) ? raw.palette : TOPO_STYLES[style].palette;
   const contours = raw.contours !== undefined ? Boolean(raw.contours) : true;
@@ -190,8 +222,27 @@ export function validateTopo(raw, { strict = false } = {}) {
   const interval = CONTOUR_INTERVALS.includes(rawInt) ? rawInt : CONTOUR_INTERVALS.reduce((a, b) => (Math.abs(b - rawInt) < Math.abs(a - rawInt) ? b : a));
   const intensity = Math.round(clamp(raw.intensity ?? DEFAULT_TOPO.intensity, 0, 100));
   const azimuth = ((Math.round(Number(raw.azimuth ?? DEFAULT_TOPO.azimuth)) % 360) + 360) % 360;
+  const sunAlt = Math.round(clamp(raw.sunAlt ?? DEFAULT_TOPO.sunAlt, 10, 80));
+  const contrast = Math.round(clamp(raw.contrast ?? DEFAULT_TOPO.contrast, 0, 100));
+  const yaw = ((Math.round(Number(raw.yaw ?? DEFAULT_TOPO.yaw)) % 360) + 360) % 360;
+  const pitch = Math.round(clamp(raw.pitch ?? DEFAULT_TOPO.pitch, 10, 80));
+  const exag = Math.round(clamp(raw.exag ?? DEFAULT_TOPO.exag, 0.5, 4.0) * 10) / 10;
+  const rawGrid = Number(raw.gridRes) || 96;
+  const gridRes = GRID_SIZES.includes(rawGrid) ? rawGrid : 96;
+  const showPeaks = Boolean(raw.showPeaks);
+  const peaks = validatePeaks(raw.peaks);
   if (!enabled) return null;
-  return { enabled: true, style, palette, contours, hillshade, hypsometry, interval, intensity, azimuth };
+  const out = { enabled: true, style, palette, contours, hillshade, hypsometry, interval, intensity, azimuth };
+  if (mode !== '2d') out.mode = mode;
+  if (sunAlt !== 45) out.sunAlt = sunAlt;
+  if (contrast !== 50) out.contrast = contrast;
+  if (yaw !== 0) out.yaw = yaw;
+  if (pitch !== 42) out.pitch = pitch;
+  if (exag !== 1.8) out.exag = exag;
+  if (gridRes !== 96) out.gridRes = gridRes;
+  if (showPeaks) out.showPeaks = true;
+  if (peaks.length) out.peaks = peaks;
+  return out;
 }
 
 export function serializeTopo(raw) {
@@ -466,11 +517,12 @@ async function fetchOneTile(z, x, y, signal) {
  * Load real DEM tiles covering the geographic bounds of the framed poster map.
  * Returns { status: 'ready'|'partial'|'nodata'|'offline'|'error', z, bounds, tiles, grid, cols, rows, minE, maxE, fetched, failed, message }.
  */
-export async function loadDemForFrame(bounds, signal) {
+export async function loadDemForFrame(bounds, signal, gridRes = 96) {
   const { west, south, east, north, cellWidthM = 100 } = bounds;
   if (typeof navigator !== 'undefined' && navigator.onLine === false) {
     return { status: 'offline', message: 'Offline — elevation tiles cannot be fetched without a connection.' };
   }
+  const safeRes = GRID_SIZES.includes(Number(gridRes)) ? Number(gridRes) : 96;
   const z = chooseDemZoom(west, south, east, north, MAX_TOPO_TILES);
   const keys = tilesForBounds(west, south, east, north, z);
   const tiles = new Map();
@@ -503,10 +555,10 @@ export async function loadDemForFrame(bounds, signal) {
     return { status: 'error', message: 'Elevation data could not be loaded (network error or blocked source). No fake terrain was generated.' };
   }
 
-  // Sample regular grid aligned to exact poster bounds
+  // Sample regular grid aligned to exact poster bounds at requested grid resolution (96 / 192 / 384)
   const aspect = Math.max(0.4, Math.min(2.5, (north - south) / Math.max(1e-6, east - west) / Math.max(0.2, Math.cos((((north + south) * 0.5) * Math.PI) / 180))));
-  const cols = CONTOUR_COLS;
-  const rows = Math.max(32, Math.min(140, Math.round(cols * aspect)));
+  const cols = safeRes;
+  const rows = Math.max(32, Math.min(Math.round(safeRes * 1.45), Math.round(cols * aspect)));
   const grid = new Float32Array(cols * rows);
   let minE = Infinity, maxE = -Infinity, valid = 0;
 
@@ -532,8 +584,8 @@ export async function loadDemForFrame(bounds, signal) {
   const status = failed > 0 ? 'partial' : 'ready';
   const spanM = Math.round(maxE - minE);
   const message = status === 'partial'
-    ? `DEM partial (${fetched}/${keys.length} tiles, z${z}): ${Math.round(minE)}–${Math.round(maxE)} m (${spanM} m relief).`
-    : `DEM ready (z${z}, ${keys.length} tile${keys.length === 1 ? '' : 's'}): ${Math.round(minE)}–${Math.round(maxE)} m (${spanM} m relief).`;
+    ? `DEM partial (${fetched}/${keys.length} tiles, z${z}, grid ${cols}×${rows}): ${Math.round(minE)}–${Math.round(maxE)} m (${spanM} m relief).`
+    : `DEM ready (z${z}, ${keys.length} tile${keys.length === 1 ? '' : 's'}, grid ${cols}×${rows}): ${Math.round(minE)}–${Math.round(maxE)} m (${spanM} m relief).`;
 
   return {
     status,
@@ -563,14 +615,15 @@ function blendSurfaceColor(topo, normE, shade, bgHex) {
     [r, g, b] = hexToRgb(bgHex);
   }
   if (topo.hillshade && Number.isFinite(shade) && topo.intensity > 0) {
-    const strength = (topo.intensity / 100) * 0.48;
-    // Neutral illumination = 0.71 (45° sun on flat ground); brighten sunlit slopes, gently shade shadows
-    const delta = Math.max(-0.4, Math.min(0.26, (shade - 0.71) * 1.9 * strength));
+    const contrastBoost = 0.5 + ((topo.contrast ?? 50) / 100) * 1.1;
+    const strength = (topo.intensity / 100) * 0.52 * contrastBoost;
+    const alt = topo.sunAlt ?? 45;
+    const neutral = Math.sin((alt * Math.PI) / 180);
+    const delta = Math.max(-0.55, Math.min(0.32, (shade - neutral) * 1.9 * strength));
     r = r * (1 + delta);
     g = g * (1 + delta);
     b = b * (1 + delta);
   }
-  // Slight quantization keeps SVG/PDF compact while remaining smooth
   r = Math.round(Math.max(0, Math.min(255, r)) / 3) * 3;
   g = Math.round(Math.max(0, Math.min(255, g)) / 3) * 3;
   b = Math.round(Math.max(0, Math.min(255, b)) / 3) * 3;
@@ -588,8 +641,8 @@ export function drawTopoSurface(pen, topoRaw, dem, data, L, T, view) {
   const { map } = L;
   const { west, south, east, north } = dem.bounds;
   const range = Math.max(1, dem.maxE - dem.minE);
-  const stepX = 1;
-  const stepY = 1;
+  const stepX = Math.max(1, Math.round(dem.cols / 96));
+  const stepY = Math.max(1, Math.round(dem.rows / Math.round(96 * (dem.rows / dem.cols))));
 
   // Convert DEM cell bounds to poster mm using the passed projection helper `dem.toPoster`
   const toPoster = dem.toPoster;
@@ -630,8 +683,8 @@ export function drawTopoSurface(pen, topoRaw, dem, data, L, T, view) {
       if (!Number.isFinite(elev)) { flush(sc); continue; }
       const normE = (elev - dem.minE) / range;
       const shade = topo.hillshade
-        ? hornHillshade(dem.grid, dem.cols, dem.rows, gc, gr, dem.cellSizeX, dem.cellSizeY, topo.azimuth, 45, 1.6)
-        : 0.71;
+        ? hornHillshade(dem.grid, dem.cols, dem.rows, gc, gr, dem.cellSizeX, dem.cellSizeY, topo.azimuth, topo.sunAlt ?? 45, 1.6)
+        : Math.sin(((topo.sunAlt ?? 45) * Math.PI) / 180);
       const col = blendSurfaceColor(topo, normE, shade, T.land || T.bg);
       if (col !== runColor) { flush(sc); runColor = col; runStart = sc; }
     }
@@ -686,4 +739,404 @@ export function drawTopoContours(pen, topoRaw, dem, L, T) {
     }
   }
   if (hasMajor) pen.stroke(color, 0.28 * u);
+}
+
+/* ---------- P13.2 Mountain Art & 3D Relief + P14 GPX-on-3D ---------- */
+
+/** Bilinearly sample elevation (m) at (lat, lon) directly from the loaded DEM grid. */
+export function sampleGridElev(dem, lat, lon) {
+  if (!dem?.grid || !dem.bounds) return NaN;
+  const { west, south, east, north } = dem.bounds;
+  if (lat < south || lat > north || lon < west || lon > east) return NaN;
+  const fx = ((lon - west) / Math.max(1e-9, east - west)) * (dem.cols - 1);
+  const fy = ((north - lat) / Math.max(1e-9, north - south)) * (dem.rows - 1);
+  const x0 = Math.max(0, Math.min(dem.cols - 1, Math.floor(fx)));
+  const y0 = Math.max(0, Math.min(dem.rows - 1, Math.floor(fy)));
+  const x1 = Math.min(dem.cols - 1, x0 + 1);
+  const y1 = Math.min(dem.rows - 1, y0 + 1);
+  const dx = fx - x0, dy = fy - y0;
+  const v00 = dem.grid[y0 * dem.cols + x0];
+  const v10 = dem.grid[y0 * dem.cols + x1];
+  const v01 = dem.grid[y1 * dem.cols + x0];
+  const v11 = dem.grid[y1 * dem.cols + x1];
+  if (![v00, v10, v01, v11].every(Number.isFinite)) {
+    const valid = [v00, v10, v01, v11].filter(Number.isFinite);
+    return valid.length ? valid.reduce((a, b) => a + b, 0) / valid.length : NaN;
+  }
+  return (v00 * (1 - dx) + v10 * dx) * (1 - dy) + (v01 * (1 - dx) + v11 * dx) * dy;
+}
+
+/**
+ * Pure shared 3D projection: maps geographic (lat, lon, elev) into poster (x, y) mm and depth.
+ * Used identically by the 3D quad mesh, peak labels, GPX-on-3D track, and Start/Finish/Highest pins.
+ */
+export function projectPoint3D(lat, lon, elev, dem, topo, map) {
+  const { west, south, east, north } = dem.bounds;
+  const u = (lon - west) / Math.max(1e-9, east - west) - 0.5; // -0.5..+0.5
+  const v = 0.5 - (lat - south) / Math.max(1e-9, north - south); // -0.5 (N)..+0.5 (S)
+  const range = Math.max(10, dem.maxE - dem.minE);
+  const hNorm = Number.isFinite(elev) ? Math.max(0, (elev - dem.minE) / range) : 0;
+
+  const yawRad = (((topo.yaw ?? 0) * Math.PI) / 180);
+  const pitchRad = ((clamp(topo.pitch ?? 42, 10, 80) * Math.PI) / 180);
+  const exag = clamp(topo.exag ?? 1.8, 0.5, 4.0);
+
+  // Rotate around Z (vertical axis) by yaw
+  const cs = Math.cos(yawRad), sn = Math.sin(yawRad);
+  const rx = u * cs - v * sn;
+  const ry = u * sn + v * cs;
+
+  // Scale to fit comfortably inside the poster map frame
+  const span = Math.min(map.w, map.h) * 0.78;
+  const zHeight = hNorm * span * 0.22 * exag;
+  const sx = map.x + map.w / 2 + rx * span;
+  const sy = map.y + map.h * 0.56 + ry * span * Math.sin(pitchRad) - zHeight * Math.cos(pitchRad * 0.7);
+  return { x: sx, y: sy, depth: ry, z: zHeight };
+}
+
+/**
+ * Draw 3D Relief rotated & tilted terrain mesh (back-to-front painter's algorithm)
+ * with optional draped P14 GPX route, Start/Finish/Highest markers, and peak labels.
+ */
+export function drawTopo3D(pen, topoRaw, dem, L, T, overlay = {}) {
+  const topo = validateTopo(topoRaw, { strict: false });
+  if (!topo || !dem?.grid || !dem.bounds) return;
+  const { map, u } = L;
+  const { west, south, east, north } = dem.bounds;
+  const range = Math.max(1, dem.maxE - dem.minE);
+  const bg = topo.palette === 'ink-mono' ? '#14191F' : (T.bg || '#F5EFE0');
+
+  // Backdrop fill
+  pen.M(map.x - 1, map.y - 1); pen.L(map.x + map.w + 1, map.y - 1);
+  pen.L(map.x + map.w + 1, map.y + map.h + 1); pen.L(map.x - 1, map.y + map.h + 1); pen.Z();
+  pen.fill(bg);
+
+  // Cap rendered 3D mesh to ≤ 62 cols for silky-smooth SVG/PDF/UHD performance even when sampling 384
+  const stepX = Math.max(1, Math.ceil((dem.cols - 1) / 58));
+  const stepY = Math.max(1, Math.ceil((dem.rows - 1) / 58));
+  const mCols = [];
+  for (let c = 0; c < dem.cols; c += stepX) mCols.push(c);
+  if (mCols[mCols.length - 1] !== dem.cols - 1) mCols.push(dem.cols - 1);
+  const mRows = [];
+  for (let r = 0; r < dem.rows; r += stepY) mRows.push(r);
+  if (mRows[mRows.length - 1] !== dem.rows - 1) mRows.push(dem.rows - 1);
+
+  const proj = (c, r) => {
+    const lat = north - (r / (dem.rows - 1)) * (north - south);
+    const lon = west + (c / (dem.cols - 1)) * (east - west);
+    const elev = dem.grid[r * dem.cols + c];
+    return projectPoint3D(lat, lon, elev, dem, topo, map);
+  };
+
+  // Build quad list sorted back-to-front by projected depth
+  const quads = [];
+  for (let ri = 0; ri < mRows.length - 1; ri++) {
+    const r0 = mRows[ri], r1 = mRows[ri + 1];
+    for (let ci = 0; ci < mCols.length - 1; ci++) {
+      const c0 = mCols[ci], c1 = mCols[ci + 1];
+      const e00 = dem.grid[r0 * dem.cols + c0];
+      if (!Number.isFinite(e00)) continue;
+      const p00 = proj(c0, r0), p10 = proj(c1, r0), p11 = proj(c1, r1), p01 = proj(c0, r1);
+      const depth = (p00.depth + p10.depth + p11.depth + p01.depth) * 0.25;
+      const normE = (e00 - dem.minE) / range;
+      const shade = topo.hillshade
+        ? hornHillshade(dem.grid, dem.cols, dem.rows, c0, r0, dem.cellSizeX, dem.cellSizeY, topo.azimuth, topo.sunAlt ?? 45, 1.8)
+        : Math.sin(((topo.sunAlt ?? 45) * Math.PI) / 180);
+      const col = blendSurfaceColor(topo, normE, shade, topo.palette === 'ink-mono' ? '#36414C' : '#E7E0D0');
+      quads.push({ p00, p10, p11, p01, depth, col });
+    }
+  }
+  quads.sort((a, b) => a.depth - b.depth);
+
+  // Subtle plinth drop shadow underneath the front edge
+  const pal = TOPO_PALETTES[topo.palette] || TOPO_PALETTES.alpine;
+  for (const q of quads) {
+    pen.M(q.p00.x, q.p00.y); pen.L(q.p10.x, q.p10.y);
+    pen.L(q.p11.x, q.p11.y); pen.L(q.p01.x, q.p01.y); pen.Z();
+    pen.fill(q.col);
+    if (topo.contours) pen.stroke(q.col, 0.08 * u);
+  }
+
+  // Soft wireframe contour highlight on elevated ridges
+  if (topo.contours) {
+    let any = false;
+    for (let ri = 0; ri < mRows.length; ri += 3) {
+      const r = mRows[ri];
+      for (let ci = 0; ci < mCols.length; ci++) {
+        const p = proj(mCols[ci], r);
+        if (ci === 0) pen.M(p.x, p.y);
+        else pen.L(p.x, p.y);
+        any = true;
+      }
+    }
+    if (any) pen.stroke(pal.contour, 0.1 * u);
+  }
+
+  // P14: Drape GPX / Travel / Route track directly onto 3D elevation surface!
+  const segments = [];
+  if (overlay.travel?.segments?.length) {
+    for (const seg of overlay.travel.segments) {
+      const pts = Array.isArray(seg) ? seg : seg?.pts;
+      if (Array.isArray(pts) && pts.length >= 2) segments.push(pts);
+    }
+  } else if (overlay.route?.lines?.length) {
+    for (const seg of overlay.route.lines) {
+      if (Array.isArray(seg) && seg.length >= 2) segments.push(seg);
+    }
+  } else if (overlay.route?.pts?.length >= 2) {
+    segments.push(overlay.route.pts);
+  }
+  const routeColor = overlay.routeColor || '#D93A1E';
+  if (segments.length) {
+    const drawRoutePass = (color, width) => {
+      let drawn = false;
+      for (const seg of segments) {
+        let open = false;
+        for (const p of seg) {
+          const lat = Array.isArray(p) ? p[0] : p.lat;
+          const lon = Array.isArray(p) ? p[1] : p.lon;
+          const rawEle = Array.isArray(p) ? (p.length >= 3 ? p[2] : NaN) : p.ele;
+          if (!Number.isFinite(lat) || !Number.isFinite(lon)) continue;
+          const demEle = sampleGridElev(dem, lat, lon);
+          const elev = Number.isFinite(demEle) ? demEle : (Number.isFinite(rawEle) ? rawEle : dem.minE);
+          const pt = projectPoint3D(lat, lon, elev, dem, topo, map);
+          if (!open) { pen.M(pt.x, pt.y); open = true; }
+          else pen.L(pt.x, pt.y);
+          drawn = true;
+        }
+      }
+      if (drawn) pen.stroke(color, width);
+    };
+    drawRoutePass(bg, 1.05 * u);
+    drawRoutePass(routeColor, 0.55 * u);
+  }
+
+  // P14: Start / Finish / Highest markers in 3D
+  if (overlay.metrics && overlay.outdoor?.showMarkers !== false) {
+    const drawPin3D = (ptGeo, fillCol, radiusU) => {
+      if (!ptGeo) return;
+      const demEle = sampleGridElev(dem, ptGeo.lat, ptGeo.lon);
+      const elev = Number.isFinite(demEle) ? demEle : (ptGeo.ele ?? dem.minE);
+      const p = projectPoint3D(ptGeo.lat, ptGeo.lon, elev, dem, topo, map);
+      const r = radiusU * u;
+      pen.M(p.x + r * 1.4, p.y); pen.L(p.x, p.y - r * 1.4); pen.L(p.x - r * 1.4, p.y); pen.L(p.x, p.y + r * 1.4); pen.Z();
+      pen.fill(bg);
+      pen.M(p.x + r, p.y); pen.L(p.x, p.y - r); pen.L(p.x - r, p.y); pen.L(p.x, p.y + r); pen.Z();
+      pen.fill(fillCol);
+    };
+    drawPin3D(overlay.metrics.startPt, '#2D7D46', 1.1);
+    drawPin3D(overlay.metrics.finishPt, '#D93A1E', 1.1);
+    drawPin3D(overlay.metrics.highestPt, '#1B1A17', 1.3);
+  }
+}
+
+/**
+ * Draw Layered Paper cut-paper elevation bands with soft drop shadows.
+ */
+export function drawLayeredPaper(pen, topoRaw, dem, L, T) {
+  const topo = validateTopo(topoRaw, { strict: false });
+  if (!topo || !dem?.grid || !dem.bounds) return;
+  const { map, u } = L;
+  const { west, south, east, north } = dem.bounds;
+  const range = Math.max(1, dem.maxE - dem.minE);
+  const bands = 10;
+  const pal = TOPO_PALETTES[topo.palette] || TOPO_PALETTES.alpine;
+  const baseCol = topo.palette === 'ink-mono' ? '#1A2027' : (T.bg || '#F5EFE0');
+  const shadowCol = topo.palette === 'ink-mono' ? '#0B0F13' : '#C9C1B2';
+
+  pen.M(map.x - 1, map.y - 1); pen.L(map.x + map.w + 1, map.y - 1);
+  pen.L(map.x + map.w + 1, map.y + map.h + 1); pen.L(map.x - 1, map.y + map.h + 1); pen.Z();
+  pen.fill(baseCol);
+
+  const stepX = Math.max(1, Math.round(dem.cols / 76));
+  const stepY = Math.max(1, Math.round(dem.rows / Math.round(76 * (dem.rows / dem.cols))));
+  const sCols = Math.ceil(dem.cols / stepX);
+  const sRows = Math.ceil(dem.rows / stepY);
+  const cw = map.w / sCols, ch = map.h / sRows;
+  const shOff = 0.45 * u;
+
+  for (let b = 0; b < bands; b++) {
+    const threshold = dem.minE + (b / bands) * range;
+    const [r, g, bl] = samplePalette(topo.palette, b / Math.max(1, bands - 1));
+    const fillHex = rgbToHex(r, g, bl);
+
+    // Offset shadow pass
+    for (let sr = 0; sr < sRows; sr++) {
+      const gr = Math.min(dem.rows - 1, sr * stepY);
+      const ry = map.y + sr * ch + shOff;
+      let runStart = -1;
+      for (let sc = 0; sc <= sCols; sc++) {
+        const inside = sc < sCols && Number.isFinite(dem.grid[gr * dem.cols + Math.min(dem.cols - 1, sc * stepX)]) && dem.grid[gr * dem.cols + Math.min(dem.cols - 1, sc * stepX)] >= threshold;
+        if (inside && runStart < 0) runStart = sc;
+        if (!inside && runStart >= 0) {
+          const rx = map.x + runStart * cw + shOff;
+          const rw = (sc - runStart) * cw + 0.12;
+          pen.M(rx, ry); pen.L(rx + rw, ry); pen.L(rx + rw, ry + ch + 0.12); pen.L(rx, ry + ch + 0.12); pen.Z();
+          runStart = -1;
+        }
+      }
+    }
+    pen.fill(shadowCol);
+
+    // Paper sheet fill pass
+    for (let sr = 0; sr < sRows; sr++) {
+      const gr = Math.min(dem.rows - 1, sr * stepY);
+      const ry = map.y + sr * ch;
+      let runStart = -1;
+      for (let sc = 0; sc <= sCols; sc++) {
+        const inside = sc < sCols && Number.isFinite(dem.grid[gr * dem.cols + Math.min(dem.cols - 1, sc * stepX)]) && dem.grid[gr * dem.cols + Math.min(dem.cols - 1, sc * stepX)] >= threshold;
+        if (inside && runStart < 0) runStart = sc;
+        if (!inside && runStart >= 0) {
+          const rx = map.x + runStart * cw;
+          const rw = (sc - runStart) * cw + 0.12;
+          pen.M(rx, ry); pen.L(rx + rw, ry); pen.L(rx + rw, ry + ch + 0.12); pen.L(rx, ry + ch + 0.12); pen.Z();
+          runStart = -1;
+        }
+      }
+    }
+    pen.fill(fillHex);
+
+    // Crisp cut-paper edge contour
+    const contours = buildContours(dem.grid, dem.cols, dem.rows, Math.max(10, Math.round(range / bands)), 999);
+    let hasEdge = false;
+    const lvl = contours.find((c) => Math.abs(c.level - threshold) < range / bands);
+    if (lvl) {
+      const sx = map.w / Math.max(1, dem.cols - 1);
+      const sy = map.h / Math.max(1, dem.rows - 1);
+      for (const [x0, y0, x1, y1] of lvl.segments) {
+        pen.M(map.x + x0 * sx, map.y + y0 * sy);
+        pen.L(map.x + x1 * sx, map.y + y1 * sy);
+        hasEdge = true;
+      }
+      if (hasEdge) pen.stroke(pal.contour, 0.12 * u);
+    }
+  }
+}
+
+/**
+ * Draw Ridgeline Art: stacked elevation profiles with hidden-line occlusion fill.
+ */
+export function drawRidgeline(pen, topoRaw, dem, L, T) {
+  const topo = validateTopo(topoRaw, { strict: false });
+  if (!topo || !dem?.grid || !dem.bounds) return;
+  const { map, u } = L;
+  const isDark = topo.palette === 'ink-mono' || T.bg?.toLowerCase().startsWith('#1');
+  const bg = isDark ? '#14171C' : (T.bg || '#F5EFE0');
+  const strokeCol = isDark ? '#F0ECE2' : ((TOPO_PALETTES[topo.palette] || TOPO_PALETTES.alpine).contour || '#1B1A17');
+  const range = Math.max(1, dem.maxE - dem.minE);
+  const lines = 44;
+  const exag = clamp(topo.exag ?? 1.8, 0.5, 4.0);
+  const maxLift = (map.h / lines) * 2.8 * (0.6 + exag * 0.35);
+
+  pen.M(map.x - 1, map.y - 1); pen.L(map.x + map.w + 1, map.y - 1);
+  pen.L(map.x + map.w + 1, map.y + map.h + 1); pen.L(map.x - 1, map.y + map.h + 1); pen.Z();
+  pen.fill(bg);
+
+  const padX = map.w * 0.05;
+  const innerW = map.w - padX * 2;
+  const topY = map.y + maxLift * 0.8 + 4 * u;
+  const spanY = map.h - maxLift * 0.8 - 8 * u;
+
+  for (let i = 0; i < lines; i++) {
+    const gr = Math.min(dem.rows - 1, Math.round((i / (lines - 1)) * (dem.rows - 1)));
+    const baseY = topY + (i / (lines - 1)) * spanY;
+    const stepX = Math.max(1, Math.ceil(dem.cols / 84));
+    const pts = [];
+    for (let c = 0; c < dem.cols; c += stepX) {
+      const h = dem.grid[gr * dem.cols + c];
+      const norm = Number.isFinite(h) ? (h - dem.minE) / range : 0;
+      const px = map.x + padX + (c / Math.max(1, dem.cols - 1)) * innerW;
+      const py = baseY - norm * maxLift;
+      pts.push([px, py]);
+    }
+    if (pts.length < 2) continue;
+
+    // Occlusion mask below ridge line
+    pen.M(pts[0][0], baseY + 1.5 * u);
+    for (const [px, py] of pts) pen.L(px, py);
+    pen.L(pts[pts.length - 1][0], baseY + 1.5 * u);
+    pen.Z();
+    pen.fill(bg);
+
+    // Crisp ridge stroke
+    pts.forEach(([px, py], idx) => {
+      if (idx === 0) pen.M(px, py);
+      else pen.L(px, py);
+    });
+    pen.stroke(strokeCol, (isDark ? 0.32 : 0.28) * u);
+  }
+}
+
+/**
+ * Draw summit peak labels (name, elevation m, coordinates) for 2D, 3D Relief, Layered Paper & Ridgeline.
+ */
+export function drawPeakLabels(pen, topoRaw, dem, L, T, helpers) {
+  const topo = validateTopo(topoRaw, { strict: false });
+  if (!topo?.showPeaks || !topo.peaks?.length || !dem?.bounds || !helpers?.setLine || !helpers?.glyph) return;
+  const { map, u } = L;
+  const { west, south, east, north } = dem.bounds;
+  const is3D = (topo.mode || '2d') === '3d-relief';
+  const isDark = topo.palette === 'ink-mono' && (is3D || topo.mode === 'ridgeline');
+  const bg = isDark ? '#14191F' : (T.bg || '#F5EFE0');
+  const fg = isDark ? '#F3ECDC' : (T.text || '#1B1A17');
+  const placed = [];
+  const pins = [];
+  const labels = [];
+
+  for (const pk of topo.peaks) {
+    if (pk.lat < south || pk.lat > north || pk.lon < west || pk.lon > east) continue;
+    let px, py;
+    if (is3D) {
+      const demEle = sampleGridElev(dem, pk.lat, pk.lon);
+      const elev = Number.isFinite(demEle) ? demEle : (pk.elev ?? dem.minE);
+      const p3 = projectPoint3D(pk.lat, pk.lon, elev, dem, topo, map);
+      px = p3.x; py = p3.y;
+    } else if (dem.toPoster && (topo.mode || '2d') === '2d') {
+      [px, py] = dem.toPoster(pk.lat, pk.lon);
+    } else {
+      px = map.x + ((pk.lon - west) / Math.max(1e-9, east - west)) * map.w;
+      py = map.y + ((north - pk.lat) / Math.max(1e-9, north - south)) * map.h;
+    }
+    if (px < map.x + 2 * u || px > map.x + map.w - 2 * u || py < map.y + 2 * u || py > map.y + map.h - 2 * u) continue;
+    pins.push({ px, py });
+
+    const titleTxt = pk.elev ? `${pk.name} · ${pk.elev} m` : pk.name;
+    const coordTxt = `${Math.abs(pk.lat).toFixed(2)}°${pk.lat >= 0 ? 'N' : 'S'} ${Math.abs(pk.lon).toFixed(2)}°${pk.lon >= 0 ? 'E' : 'W'}`;
+    const tSet = helpers.setLine(helpers.face, titleTxt, 0.03);
+    const cSet = helpers.setLine(helpers.face, coordTxt, 0.02);
+    if (!tSet || !tSet.run.length) continue;
+
+    const tSize = 2.0 * u, cSize = 1.3 * u;
+    const boxW = Math.max(tSet.width * tSize, (cSet?.width || 0) * cSize) + 2.4 * u;
+    const boxH = 5.4 * u;
+    const lx = Math.max(map.x + 2 * u, Math.min(map.x + map.w - boxW - 2 * u, px - boxW / 2));
+    let ly = py - boxH - 1.8 * u;
+    if (ly < map.y + 2 * u) ly = py + 2.0 * u;
+
+    if (placed.some((b) => !(lx + boxW < b.x || lx > b.x + b.w || ly + boxH < b.y || ly > b.y + b.h))) continue;
+    placed.push({ x: lx, y: ly, w: boxW, h: boxH });
+    labels.push({ lx, ly, boxW, boxH, tSet, cSet, tSize, cSize });
+  }
+
+  // Pass 1: all summit triangles
+  const s = 1.15 * u;
+  for (const { px, py } of pins) {
+    pen.M(px, py - s * 1.4); pen.L(px + s * 1.2, py + s * 0.8); pen.L(px - s * 1.2, py + s * 0.8); pen.Z();
+    pen.fill(bg);
+    pen.M(px, py - s); pen.L(px + s * 0.85, py + s * 0.55); pen.L(px - s * 0.85, py + s * 0.55); pen.Z();
+    pen.fill('#D93A1E');
+  }
+  // Pass 2: all label boxes on top (zero overlap from neighboring triangles)
+  for (const { lx, ly, boxW, boxH, tSet, cSet, tSize, cSize } of labels) {
+    pen.M(lx, ly); pen.L(lx + boxW, ly); pen.L(lx + boxW, ly + boxH); pen.L(lx, ly + boxH); pen.Z();
+    pen.fill(bg);
+    const tf = tSize / tSet.upm;
+    for (const [dx, path] of tSet.run) helpers.glyph(pen, path, lx + 1.2 * u + dx * tf, ly + 2.6 * u, tf);
+    pen.fill(fg);
+    if (cSet?.run.length) {
+      const cf = cSize / cSet.upm;
+      for (const [dx, path] of cSet.run) helpers.glyph(pen, path, lx + 1.2 * u + dx * cf, ly + 4.4 * u, cf);
+      pen.fill(fg);
+    }
+  }
 }

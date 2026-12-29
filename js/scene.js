@@ -5,7 +5,8 @@ import { drawStory } from './story.js';
 import { drawPlaces } from './places.js';
 import { drawTravelOverlay } from './travel-story.js';
 import { drawTypographyOverlay, getCustomFontFace, makeCustomFaceAdapter, getTitleOffset } from './typography.js';
-import { drawTopoSurface, drawTopoContours, DEM_ATTRIBUTION } from './topo.js';
+import { drawTopoSurface, drawTopoContours, drawTopo3D, drawLayeredPaper, drawRidgeline, drawPeakLabels, DEM_ATTRIBUTION } from './topo.js';
+import { computeOutdoorMetrics, drawOutdoorProfile, drawOutdoorSeriesBadge, ACTIVITY_TYPES } from './outdoor.js';
 import { drawRoute } from './route.js';
 import { drawTransit } from './transit.js';
 import { recolour, GROUPS } from './style.js';
@@ -326,7 +327,32 @@ function drawMap(pen, state, data, map, view, T, pageW, right = map.x + map.w) {
       return [wx * k + X, Y - wy * k];
     },
   } : null;
-  if (dem) drawTopoSurface(pen, state.topo, dem, data, layout(state), T, v);
+  const topoMode = state.topo?.mode || '2d';
+  const outdoorMetrics = state.outdoor?.enabled ? computeOutdoorMetrics(state.travel, state.route, state.outdoor.activity) : null;
+  const Lnow = layout(state);
+  const labelHelpers = { setLine, glyph, face: data.type.text };
+
+  if (dem && (topoMode === '3d-relief' || topoMode === 'layered-paper' || topoMode === 'ridgeline')) {
+    if (topoMode === '3d-relief') {
+      drawTopo3D(pen, state.topo, dem, Lnow, T, {
+        travel: state.travel,
+        route: state.route,
+        outdoor: state.outdoor,
+        metrics: outdoorMetrics,
+        routeColor: (ACTIVITY_TYPES[state.outdoor?.activity] || ACTIVITY_TYPES.hiking).color,
+      });
+    } else if (topoMode === 'layered-paper') {
+      drawLayeredPaper(pen, state.topo, dem, Lnow, T);
+    } else {
+      drawRidgeline(pen, state.topo, dem, Lnow, T);
+    }
+    drawPeakLabels(pen, state.topo, dem, Lnow, T, labelHelpers);
+    if (outdoorMetrics && state.outdoor?.enabled) drawOutdoorProfile(pen, state.outdoor, outdoorMetrics, Lnow, T);
+    if (state.outdoor?.seriesId) drawOutdoorSeriesBadge(pen, state.outdoor, Lnow, T, labelHelpers);
+    return;
+  }
+
+  if (dem) drawTopoSurface(pen, state.topo, dem, data, Lnow, T, v);
 
   for (const [name, color] of [['parks', T.park], ['water', T.water]]) {
     if (off.has(name)) continue;
@@ -400,6 +426,9 @@ function drawMap(pen, state, data, map, view, T, pageW, right = map.x + map.w) {
   }
   if (state.transit) drawTransit(pen, state.transit, { origin: data.meta.origin, X, Y, k, v, u: layout(state).u, T });
   if (state.route) drawRoute(pen, state.route, { origin: data.meta.origin, X, Y, k, v, u: layout(state).u, T });
+  if (dem) drawPeakLabels(pen, state.topo, dem, Lnow, T, labelHelpers);
+  if (outdoorMetrics && state.outdoor?.enabled) drawOutdoorProfile(pen, state.outdoor, outdoorMetrics, Lnow, T);
+  if (state.outdoor?.seriesId) drawOutdoorSeriesBadge(pen, state.outdoor, Lnow, T, labelHelpers);
 }
 
 const titleFaceOf = (state, data) => {

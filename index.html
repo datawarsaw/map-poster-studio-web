@@ -255,7 +255,37 @@
       <section aria-labelledby="h-topo" id="topo-section">
         <h2 id="h-topo">Topographic Art</h2>
         <p class="note">Real elevation contours, hillshade relief and hypsometric tinting from public <a href="https://registry.opendata.aws/terrain-tiles/" target="_blank" rel="noopener noreferrer">Mapzen/AWS Open Data Terrarium DEM</a> (~30 m global, SRTM/GMTED/ETOPO1). Only tile indices are requested; no project data is sent.</p>
+        <label class="field"><span>Mountain Art preset</span>
+          <select id="topo-preset">
+            <option value="">Choose a mountain…</option>
+            <option value="tatry">Tatry Wysokie · 2499 m</option>
+            <option value="dolomity">Dolomity · 3343 m</option>
+            <option value="mont-blanc">Mont Blanc · 4806 m</option>
+            <option value="matterhorn">Matterhorn · 4478 m</option>
+            <option value="lofoty">Lofoty · 1029 m</option>
+            <option value="islandia">Islandia · 2110 m</option>
+            <option value="kilimandzaro">Kilimandżaro · 5895 m</option>
+            <option value="yllas">Ylläs · 719 m</option>
+          </select>
+        </label>
+        <label class="field"><span>Render mode</span>
+          <select id="topo-mode">
+            <option value="2d">2D Topographic</option>
+            <option value="3d-relief">3D Relief (rotated &amp; tilted)</option>
+            <option value="layered-paper">Layered Paper</option>
+            <option value="ridgeline">Ridgeline Art</option>
+          </select>
+        </label>
+        <label class="field"><span>Grid resolution</span>
+          <select id="topo-grid">
+            <option value="96" selected>96 (fast · ~10k pts)</option>
+            <option value="192">192 (detailed · ~40k pts)</option>
+            <option value="384">384 (ultra · ~150k pts)</option>
+          </select>
+        </label>
+        <p class="note">Grid resolution controls mesh smoothness; source AWS Terrarium DEM accuracy is ~30 m globally.</p>
         <label class="check"><input id="topo-enabled" type="checkbox"><span>Enable topographic terrain</span></label>
+        <label class="check"><input id="topo-peaks" type="checkbox"><span>Show peak labels (elevation &amp; coords)</span></label>
         <label class="field"><span>Artistic style</span>
           <select id="topo-style">
             <option value="swiss-relief">Swiss Relief</option>
@@ -297,7 +327,47 @@
         <label class="field"><span>Light direction (<output id="topo-azimuth-out">315</output>°)</span>
           <input id="topo-azimuth" type="range" min="0" max="360" step="5" value="315">
         </label>
+        <label class="field"><span>Sun altitude / shadow length (<output id="topo-sun-alt-out">45</output>°)</span>
+          <input id="topo-sun-alt" type="range" min="10" max="80" step="2" value="45">
+        </label>
+        <label class="field"><span>Relief contrast (<output id="topo-contrast-out">50</output>%)</span>
+          <input id="topo-contrast" type="range" min="0" max="100" step="5" value="50">
+        </label>
+        <div class="pair">
+          <label class="field"><span>3D yaw (°)</span><input id="topo-yaw" type="number" min="0" max="360" step="5" value="0"></label>
+          <label class="field"><span>3D tilt (°)</span><input id="topo-pitch" type="number" min="10" max="80" step="2" value="42"></label>
+        </div>
+        <label class="field"><span>3D exaggeration (<output id="topo-exag-out">1.8</output>×)</span>
+          <input id="topo-exag" type="range" min="0.5" max="4.0" step="0.1" value="1.8">
+        </label>
         <p class="note" id="topo-note" role="status"></p>
+      </section>
+
+      <section aria-labelledby="h-outdoor" id="outdoor-section">
+        <h2 id="h-outdoor">Outdoor &amp; Adventure</h2>
+        <p class="note">Drape imported GPX/routes onto 3D terrain, show elevation profile and honest metrics (only when present in file), or track summit series.</p>
+        <label class="check"><input id="outdoor-enabled" type="checkbox"><span>Enable Outdoor poster overlay</span></label>
+        <label class="field"><span>Activity</span>
+          <select id="outdoor-activity">
+            <option value="hiking">Hiking (pace min/km)</option>
+            <option value="cycling">Cycling (speed km/h)</option>
+            <option value="trail-running">Trail Running (pace min/km)</option>
+            <option value="skiing">Skiing (speed km/h)</option>
+          </select>
+        </label>
+        <div class="checks">
+          <label class="check"><input id="outdoor-profile" type="checkbox" checked><span>Elevation profile strip</span></label>
+          <label class="check"><input id="outdoor-markers" type="checkbox" checked><span>Start, Finish &amp; Highest point</span></label>
+        </div>
+        <label class="field"><span>Summit series checklist</span>
+          <select id="outdoor-series">
+            <option value="">None</option>
+            <option value="seven-summits">Seven Summits (7 peaks)</option>
+            <option value="korona-gor-polski">Korona Gór Polski (28 peaks)</option>
+          </select>
+        </label>
+        <div id="outdoor-checklist" class="checks"></div>
+        <p class="note" id="outdoor-stats-note" role="status"></p>
       </section>
 
       <section aria-labelledby="h-paper">
