@@ -11,6 +11,7 @@ import {
 import { makePNG, makePDF, makePrintPDF, makeSVG, makeSVGFile, pixelSize, dpiFor } from './export.js';
 import { setupRail } from './rail-ui.js';
 import { setupLine, library } from './line-ui.js';
+import { study } from './pilot-ui.js';
 import { LINE_PRESETS, presetLine } from '../gallery/lines.js';
 import { validateLine, lineCentre, lineSummary, autoTitle, autoSubtitle as lineSubtitle } from './line.js';
 import { validateRail, railBox, RailError } from './rail.js';
@@ -1625,6 +1626,7 @@ async function exportFile(kind, name, make) {
     const blob = await make(view, map);
     download(blob, name);
     say(`${name} is ready, ${(blob.size / 1e6).toFixed(1)} MB.`);
+    if (view.line) study.saved();
   } catch (err) {
     console.error(err);
     say(`The ${kind} could not be made. Try a smaller paper size${kind === 'PNG' ? ' or 150 dpi' : ''}, or close other tabs to free memory.`);
@@ -3322,6 +3324,7 @@ function adoptLine(line, { landscape }) {
 
 const lineApp = {
   line: () => state.line,
+  began: () => study.started('studio'),
   adopt: adoptLine,
   update(line) {
     if (!line || !state.line) return;
@@ -3349,6 +3352,7 @@ async function openLinePreset(preset, { landscape, wall, save }) {
     say('Reading the transit library…');
     const { line } = await presetLine(preset, library);
     adoptLine(line, { landscape });
+    study.started('gallery');
     const neat = (s, max) => [...simplify(home.type, s)].slice(0, max).join('').trim();
     Object.assign(state, { theme: preset.theme, lettering: preset.lettering, layout: 'classic', size: 'a3', border: true, palette: null, hidden: [], typography: null, title: neat(autoTitle(line), 40), subtitle: neat(lineSubtitle(line), 60) });
     set({});

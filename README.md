@@ -8,7 +8,8 @@ Formerly Map Poster Studio. File formats, storage keys and the cache prefix keep
 Make a street-map poster of any place on Earth. Search for it or give its
 coordinates, choose the framing, words, colours and paper size, then download a
 PNG, a vector PDF or an SVG. The poster is made in the browser: no account, no API key,
-no tracking, no build step.
+no tracking, no build step. (posters.wds.quest also asks about an optional paid set and counts answers
+only from visitors who agree: [docs/pilot.md](docs/pilot.md).)
 
 - **Warsaw** is packaged and works offline after the first visit.
 - **Everywhere else** is loaded live from OpenFreeMap's public vector tiles, so

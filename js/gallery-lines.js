@@ -15,13 +15,13 @@ const el = (tag, props = {}, ...children) => {
 const M = 111195.08, FRAME = [400, Math.round((400 * 420) / 297)];
 
 let typeData = null;
-const type = () => (typeData ??= fetch(new URL('../data/type.json', import.meta.url)).then((r) => {
+export const typeFace = () => (typeData ??= fetch(new URL('../data/type.json', import.meta.url)).then((r) => {
   if (!r.ok) throw new Error(`type: HTTP ${r.status}`);
   return r.json();
 }).catch((err) => { typeData = null; throw err; }));
 
 /** The poster a preset opens as, at A3. No street tiles: a line draws its own map. */
-function posterOf(preset, line, face, landscape) {
+export function posterOf(preset, line, face, landscape) {
   const neat = (s, max) => [...simplify(face, s)].slice(0, max).join('').trim();
   const { lat, lon } = lineCentre(line);
   const state = {
@@ -62,7 +62,7 @@ async function load(card) {
   card.note.textContent = 'Drawing the poster…';
   card.retry.hidden = true;
   try {
-    const [{ line }, face] = await Promise.all([presetLine(card.preset, library), type()]);
+    const [{ line }, face] = await Promise.all([presetLine(card.preset, library), typeFace()]);
     card.made = { line, face };
     paint(card);
     card.note.textContent = '';

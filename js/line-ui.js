@@ -64,7 +64,7 @@ function sourceList(node, source) {
 
 /* ---------- the panel and the dialog ---------- */
 
-/** app: { line(), adopt(line, { landscape }) , update(line), remove(), landscape(), setLandscape(v), preview(), myStudio(), say(text) } */
+/** app: { line(), began(), adopt(line, { landscape }) , update(line), remove(), landscape(), setLandscape(v), preview(), myStudio(), say(text) } */
 export function setupLine(app) {
   const dialog = $('liner'), yes = $('liner-yes'), note = $('liner-note');
   if (!dialog) return null;
@@ -172,6 +172,7 @@ export function setupLine(app) {
 
   async function open(opener) {
     const line = app.line();
+    if (!line) app.began?.();
     $('liner-orient').value = app.landscape() ? 'landscape' : 'portrait';
     yes.textContent = line ? 'Update poster' : 'Create poster';
     dialog.returnTo = opener;

@@ -13,7 +13,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - run: for f in js/*.js gallery/lines.js sw.js; do node --check "$f"; done
+      - run: for f in js/*.js gallery/lines.js server/*.js tools/*.mjs sw.js; do node --check "$f"; done
       - run: node --test tests/*.test.mjs
       - run: python3 -m py_compile tools/build_transit_data.py tools/refresh_transit.py tools/check_live.py
       - name: the service worker is stamped

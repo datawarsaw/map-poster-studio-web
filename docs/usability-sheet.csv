@@ -1,0 +1,11 @@
+﻿kod;data;miasto;urzadzenie;oferta_qa;czas_s;pdf_zapisany;wlasciwa_linia_i_przystanki;bez_podpowiedzi;zaliczone_TAK_NIE;gdzie_utknal;bledne_klikniecia;rozumie_ze_nic_nie_jest_sprzedawane;co_wiecej_niz_za_darmo;zapamietana_cena;czy_zaplacilby_i_dlaczego;uwagi
+P01;;Warszawa;telefon;A;;;;;;;;;;;;
+P02;;Helsinki;komputer;A;;;;;;;;;;;;
+P03;;Warszawa;komputer;A;;;;;;;;;;;;
+P04;;Helsinki;telefon;A;;;;;;;;;;;;
+P05;;Warszawa;telefon;A;;;;;;;;;;;;
+P06;;Helsinki;komputer;B;;;;;;;;;;;;
+P07;;Warszawa;komputer;B;;;;;;;;;;;;
+P08;;Helsinki;telefon;B;;;;;;;;;;;;
+P09;;Warszawa;telefon;B;;;;;;;;;;;;
+P10;;Helsinki;komputer;B;;;;;;;;;;;;

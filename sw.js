@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 // VERSION and FILES are written by tools/stamp.py. Each release is cached whole and
 // replaced whole, so an open page never mixes files from two versions.
-const VERSION = 'db32cc995281';
+const VERSION = '893cc6973ecc';
 const FILES = [
   './',
   'about.html',
@@ -99,6 +99,9 @@ const FILES = [
   'js/mockup.js',
   'js/mountains.js',
   'js/outdoor.js',
+  'js/pilot.js',
+  'js/pilot-card.js',
+  'js/pilot-ui.js',
   'js/places.js',
   'js/project.js',
   'js/route.js',
@@ -134,6 +137,7 @@ const FILES = [
   'mockups/room-plaster.webp',
   'mockups/SOURCES.md',
   'NOTICE.md',
+  'pilot.css',
   'search/NOTICE.md',
   'search/search.js',
   'stories.css',
@@ -208,6 +212,7 @@ async function transitFile(request) {
 
 self.addEventListener('fetch', (e) => {
   if (e.request.method !== 'GET' || !e.request.url.startsWith(self.registration.scope)) return;
+  if (e.request.url.startsWith(`${self.registration.scope}pilot/`)) return; // the study's switch: always asked afresh
   if (e.request.url.startsWith(`${self.registration.scope}transit/`)) { e.respondWith(transitFile(e.request)); return; }
   e.respondWith(caches.open(PREFIX + VERSION)
     .then(async (c) => {

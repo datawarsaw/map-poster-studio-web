@@ -1,0 +1,46 @@
+/* SPDX-License-Identifier: MIT */
+/* P17.3 the study of a paid set: invitation and offer. */
+
+.premium-card { display: grid; gap: .5rem; padding: 1rem 1.1rem; border: 1px solid var(--edge); border-left: 4px solid var(--red); background: var(--field); min-width: 0; }
+.premium-card h2, .premium-card h3 { margin: 0; font: 500 1.3rem/1.2 'Carto Display', 'Bodoni Moda', Didot, serif; }
+.premium-card h3 { font-size: 1.1rem; }
+.premium-card p { margin: 0; }
+.premium-card details { font-size: .8125rem; color: var(--soft); }
+.premium-card summary { cursor: pointer; min-height: 2.75rem; display: flex; align-items: center; gap: .4rem; width: fit-content; text-decoration: underline; text-underline-offset: .18em; }
+.premium-card summary::before { content: '+'; }
+.premium-card details[open] summary::before { content: '−'; }
+.premium-card ul { margin: 0; padding-left: 1.1rem; display: grid; gap: .25rem; }
+.gallery-page [data-pilot-slot] .premium-card { margin-bottom: 2rem; max-width: 46rem; }
+.premium-card.pending { visibility: hidden; }
+.premium-eyebrow { margin: 0; font-size: .75rem; letter-spacing: .06em; text-transform: uppercase; color: var(--red-deep); font-weight: 600; }
+
+.premium-actions { display: flex; flex-wrap: wrap; gap: .5rem; }
+.premium-actions button { min-height: 2.75rem; padding: .4rem 1rem; flex: 1 1 12rem; cursor: pointer; }
+.premium-actions button:disabled { opacity: .6; cursor: default; }
+.premium-counting:empty { display: none; }
+button.premium-link { min-height: 24px; padding: 0; border: 0; background: none; font: inherit; color: inherit; text-decoration: underline; text-underline-offset: .18em; cursor: pointer; }
+
+dialog.premium { width: min(44rem, 100vw - 1rem); max-height: calc(100dvh - 1rem); padding: 1.25rem; }
+dialog.premium[open] { grid-template-columns: minmax(0, 1fr); align-content: start; }
+dialog.premium p, dialog.premium ul { margin: 0; }
+.premium-top { display: flex; align-items: center; justify-content: space-between; gap: .75rem; }
+.premium-top .premium-eyebrow { min-width: 0; }
+.premium-close { flex: none; min-height: 2.75rem; padding: 0 .9rem; cursor: pointer; }
+.premium h2:focus { outline: none; }
+.premium-price { font-size: 1rem; }
+.premium-price strong { font: 500 1.75rem/1 'Carto Display', 'Bodoni Moda', Didot, serif; }
+.premium-price em { display: block; font-style: normal; color: var(--red-deep); }
+.premium-list { padding-left: 1.1rem; display: grid; gap: .25rem; }
+.premium-examples { display: grid; grid-template-columns: repeat(auto-fit, minmax(8.25rem, 1fr)); gap: .75rem; align-items: end; }
+.premium-example { margin: 0; display: grid; gap: .35rem; justify-items: center; min-width: 0; }
+.premium-example canvas { width: 100%; height: auto; display: block; outline: 1px solid var(--rule); background: var(--wall); }
+.premium-example.phone canvas { width: 62%; border: 4px solid var(--ink); border-radius: 14px; outline: 0; }
+.premium-example figcaption { font-size: .75rem; color: var(--soft); text-align: center; }
+.premium-gift { width: 100%; aspect-ratio: 3 / 2; display: grid; place-content: center; justify-items: center; gap: .15rem; padding: .5rem; text-align: center; background: var(--ink); color: var(--paper); font-size: .7rem; }
+.premium-gift strong { font: 500 2.4rem/1 'Carto Display', 'Bodoni Moda', Didot, serif; color: #f2b8a8; }
+.premium-scroll { min-width: 0; }
+.premium-table { width: 100%; border-collapse: collapse; font-size: .8125rem; table-layout: fixed; overflow-wrap: break-word; }
+.premium-table caption { text-align: left; font-weight: 650; font-size: .95rem; padding-bottom: .4rem; }
+.premium-table th, .premium-table td { border-top: 1px solid var(--rule); padding: .4rem .35rem; text-align: left; vertical-align: top; }
+.premium-table thead th { color: var(--soft); font-weight: 600; }
+.premium-table tbody th { font-weight: 600; }

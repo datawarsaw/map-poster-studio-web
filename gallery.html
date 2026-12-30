@@ -11,6 +11,8 @@
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="styles.css">
 <link rel="stylesheet" href="gallery.css">
+<link rel="stylesheet" href="pilot.css">
+<script type="module" src="js/pilot-ui.js"></script>
 <script type="module" src="js/gallery-lines.js"></script>
 <script type="module" src="js/gallery.js"></script>
 </head>
@@ -22,6 +24,8 @@
     <p class="gallery-intro">Ready-made transit posters and twelve city street maps. Each opens directly in the studio — no files needed.</p>
     <p class="byline">Cartographication · by Warsaw Digital Studio</p>
   </header>
+  <div data-pilot-slot="gallery"></div>
+  <script src="js/pilot-card.js"></script>
   <section id="my-line" aria-labelledby="h-my-line" class="transit-gallery-section">
     <h2 id="h-my-line">My Line posters</h2>
     <p class="gallery-intro">A tram, metro or bus line of Warszawa or Helsinki, drawn from the current timetable data. Open one, make it yours: stops, words, colours and paper.</p>
