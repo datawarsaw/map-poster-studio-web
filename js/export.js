@@ -5,12 +5,16 @@ import { draw, layout, paperSize, themeOf, canvasPen, owedFor, CITY_CREDIT } fro
 import { DEM_ATTRIBUTION } from './topo.js';
 import { cityData } from './city-scene.js';
 import { railCredits } from './rail.js';
+import { dateText } from './line.js';
 
 const enc = new TextEncoder();
 const owedBy = (data, state) => (state?.city ? CITY_CREDIT : owedFor(data, state));
 // Surveyed models and terrain of a city frame carry their own credits (and their licences).
 const also = (state) => (state?.city ? (cityData(state.city)?.credits || []).map((c) => `; ${c}`).join('') : '');
-const notice = (data, state) => `${owedBy(data, state).text}${owedBy(data, state).url ? `, https://${owedBy(data, state).url}` : ''}${state?.topo?.enabled ? `; ${DEM_ATTRIBUTION}` : ''}${also(state)}${railCredits(state?.rail).map((c) => `; ${c}`).join('')}`;
+/** My Line: source, dates, licences and what was changed, in every file. */
+const lineNotice = ({ source: s }) => [s.short, `Operator: ${s.operator}`, `Data produced ${dateText(s.produced)}, retrieved ${dateText(s.retrieved)} from ${s.url}`,
+  ...s.credits.map((c) => `${c.text}${c.url ? ` ${c.url}` : ''}`), ...s.licences.map((l) => `${l.name} ${l.url}`), s.modified].join('; ');
+const notice = (data, state) => (state?.line ? lineNotice(state.line) : `${owedBy(data, state).text}${owedBy(data, state).url ? `, https://${owedBy(data, state).url}` : ''}${state?.topo?.enabled ? `; ${DEM_ATTRIBUTION}` : ''}${also(state)}${railCredits(state?.rail).map((c) => `; ${c}`).join('')}`);
 const breathe = () => new Promise((r) => setTimeout(r));
 
 // A very large sheet at 300 dpi would be hundreds of megapixels, more than a browser can write; it gets

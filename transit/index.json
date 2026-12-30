@@ -1,0 +1,98 @@
+{
+ "format": "cartographication-transit",
+ "schema": 1,
+ "cities": {
+  "warsaw": {
+   "name": "Warszawa",
+   "country": "Poland",
+   "version": "20261230-e5fbb83b",
+   "path": "warsaw/20261230-e5fbb83b/",
+   "source": {
+    "operator": "Warszawski Transport Publiczny (ZTM Warszawa)",
+    "url": "https://mkuran.pl/gtfs/warsaw.zip",
+    "sha256": "254eb5c588c0ec249f2f08688b46b5a97ffd8550df16c2d17b7297854217193c",
+    "produced": "2026-12-30",
+    "retrieved": "2026-12-30",
+    "validFrom": "2026-12-30",
+    "validTo": "2027-01-29",
+    "licences": [
+     {
+      "name": "ZTM Warszawa terms for timetable data",
+      "url": "https://www.ztm.waw.pl/pliki-do-pobrania/dane-rozkladowe/",
+      "covers": "timetables, stops, lines"
+     },
+     {
+      "name": "Re-use of public sector information, ZTM Warszawa",
+      "url": "https://ztm.bip.warszawa.pl/ponowne-wykorzystanie-informacji",
+      "covers": "source and dates must be stated, processing declared"
+     },
+     {
+      "name": "ODbL 1.0",
+      "url": "https://opendatacommons.org/licenses/odbl/1-0/",
+      "covers": "route shapes derived from OpenStreetMap; this derived set is shared under the same licence for them"
+     }
+    ],
+    "credits": [
+     {
+      "text": "Data: Zarząd Transportu Miejskiego w Warszawie",
+      "url": "https://ztm.waw.pl"
+     },
+     {
+      "text": "GTFS: Mikołaj Kuranowski",
+      "url": "https://mkuran.pl/gtfs/"
+     },
+     {
+      "text": "Route shapes: © OpenStreetMap contributors (ODbL)",
+      "url": "https://www.openstreetmap.org/copyright"
+     }
+    ],
+    "short": "Data: Zarząd Transportu Miejskiego w Warszawie, produced and retrieved 30.12.2026, processed · GTFS: Mikołaj Kuranowski (mkuran.pl) · Route shapes © OpenStreetMap contributors (ODbL)",
+    "footer": "ZTM Warszawa · M. Kuranowski · © OpenStreetMap contributors (ODbL)",
+    "modified": "Processed for poster drawing: trips grouped into variants by their exact stop order; route shapes cut at the stops and simplified (about 3 m for a line, 25 m for the network); coordinates rounded to about 1 m; timetables reduced to service dates, trip counts and first and last departure."
+   },
+   "lines": 322,
+   "variants": 1961,
+   "files": 327,
+   "bytes": 3058931,
+   "digest": "e5fbb83b2c15cbf762f68dc80b81f8bc20677e15edf42792229e7d6a21a7fb05",
+   "older": []
+  },
+  "helsinki": {
+   "name": "Helsinki",
+   "country": "Finland",
+   "version": "20261230-4bba3fe8",
+   "path": "helsinki/20261230-4bba3fe8/",
+   "source": {
+    "operator": "Helsinki Region Transport (HSL)",
+    "url": "https://infopalvelut.storage.hsldev.com/gtfs/hsl.zip",
+    "sha256": "cc51121596b233ae70eabea13079bc40fbf467d54faa6ce6c0d903646bd523c7",
+    "produced": "2026-12-30",
+    "retrieved": "2026-12-30",
+    "validFrom": "2026-12-29",
+    "validTo": "2027-02-26",
+    "licences": [
+     {
+      "name": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "covers": "HSL open data (https://www.hsl.fi/en/opendata)"
+     }
+    ],
+    "credits": [
+     {
+      "text": "© HSL 2026",
+      "url": "https://www.hsl.fi/en/opendata"
+     }
+    ],
+    "short": "© HSL 2026, data delivered 30.12.2026, CC BY 4.0 (creativecommons.org/licenses/by/4.0), processed",
+    "footer": "© HSL 2026 · CC BY 4.0 · processed",
+    "modified": "Processed for poster drawing: trips grouped into variants by their exact stop order; route shapes cut at the stops and simplified (about 3 m for a line, 25 m for the network); coordinates rounded to about 1 m; timetables reduced to service dates, trip counts and first and last departure."
+   },
+   "lines": 454,
+   "variants": 1089,
+   "files": 460,
+   "bytes": 3033443,
+   "digest": "4bba3fe8a254dfbe7951211ff44f3322d150543cc3c75fefa6edcb3ab1889f29",
+   "older": []
+  }
+ }
+}

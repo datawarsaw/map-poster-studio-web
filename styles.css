@@ -320,3 +320,17 @@ dialog [aria-disabled=true] { opacity: .55; cursor: progress; }
 .rail-stop input[type="checkbox"] { width: 1.5rem; height: 1.5rem; flex: none; }
 .rail-stop input[type="text"] { flex: 1; min-width: 0; }
 #rail-stations li { margin-bottom: 0.45rem; }
+
+/* Transit Poster Studio (P17) */
+#line-open-top { justify-self: start; margin: .5rem 0 .25rem; min-height: 2.75rem; padding-inline: 1rem; }
+#liner { width: min(30rem, 100vw - 2rem); grid-template-columns: minmax(0, 1fr); }
+#liner select, #liner input, #line-editor input, #line-editor select { max-width: 100%; min-width: 0; }
+#line-empty button { width: 100%; min-height: 2.75rem; }
+#line-ink { min-height: 2.75rem; width: 100%; padding: .2rem; }
+#line-editor .pair > button { align-self: end; }
+#liner-sources, #line-sources { padding-left: 1.1rem; font-size: .8125rem; overflow-wrap: anywhere; }
+#liner .segments, #line-views { flex-wrap: wrap; }
+.stage.own-sheet :is(.tools, .help) { display: none; }
+#line-editor input[type=date] { font: inherit; min-height: 2.75rem; border: 1px solid var(--edge); background: var(--field); padding: 0 .5rem; }
+#liner-sources a, #line-sources a { display: inline-block; min-height: 24px; line-height: 24px; }
+#liner-sources li, #line-sources li { margin-block: .25rem; }

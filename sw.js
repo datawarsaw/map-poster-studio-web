@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 // VERSION and FILES are written by tools/stamp.py. Each release is cached whole and
 // replaced whole, so an open page never mixes files from two versions.
-const VERSION = 'c3c052f3e8b2';
+const VERSION = '7ecee73cc14b';
 const FILES = [
   './',
   'about.html',
@@ -69,6 +69,9 @@ const FILES = [
   'js/rail-poster.js',
   'js/rail-stock.js',
   'js/rail-ui.js',
+  'js/line.js',
+  'js/line-poster.js',
+  'js/line-ui.js',
   'maps/basemap.json',
   'rail/santa-claus.json',
   'rail/pendolino.json',
@@ -137,6 +140,8 @@ const FILES = [
   'ui/picker.js'
 ];
 const PREFIX = 'map-poster-studio-world-'; // github.io project sites share one origin
+// The transit library: kept as it is used, in a cache of its own that releases do not throw away.
+const DATA = 'map-poster-transit-data';
 
 function isOwnObsoleteCache(key, prefix = PREFIX, version = VERSION) {
   return typeof key === 'string' && key.startsWith(prefix) && key !== prefix + version;
@@ -168,8 +173,40 @@ self.addEventListener('message', (e) => {
   }
 });
 
+/** A versioned file never changes: from the cache once read. The index is asked for first, so that new
+ *  data arrives; without a connection the last one serves. Versions it no longer names are let go. */
+async function transitFile(request) {
+  const c = await caches.open(DATA);
+  const path = new URL(request.url).pathname;
+  if (path.endsWith('/transit/index.json')) {
+    try {
+      const answer = await fetch(request);
+      if (answer.status === 200) {
+        await c.put(request.url, answer.clone()).catch(() => {});
+        const index = await answer.clone().json();
+        const live = Object.values(index.cities).flatMap((city) => [city.version, ...(city.older || [])]);
+        for (const key of await c.keys()) {
+          const version = /\/transit\/[a-z]+\/([0-9a-f-]+)\//.exec(key.url)?.[1];
+          if (version && !live.includes(version)) await c.delete(key);
+        }
+      }
+      return answer;
+    } catch (err) {
+      const kept = await c.match(request.url);
+      if (kept) return kept;
+      throw err;
+    }
+  }
+  const hit = await c.match(request.url);
+  if (hit) return hit;
+  const answer = await fetch(request);
+  if (answer.status === 200) await c.put(request.url, answer.clone()).catch(() => {});
+  return answer;
+}
+
 self.addEventListener('fetch', (e) => {
   if (e.request.method !== 'GET' || !e.request.url.startsWith(self.registration.scope)) return;
+  if (e.request.url.startsWith(`${self.registration.scope}transit/`)) { e.respondWith(transitFile(e.request)); return; }
   e.respondWith(caches.open(PREFIX + VERSION)
     .then(async (c) => {
       // The place index is large, so its files are kept only once they have been used.

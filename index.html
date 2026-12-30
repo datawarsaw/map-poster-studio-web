@@ -50,6 +50,7 @@
       <h1>Cartographication</h1>
       <p><a href="gallery.html" class="gallery-link">Inspiration Gallery</a> · <button type="button" class="link-btn" id="memory-templates-open">Memory Maps</button></p>
       <p>Turn places into art.</p>
+      <button type="button" class="primary" id="line-open-top">Transit Poster Studio</button>
       <p class="byline">by Warsaw Digital Studio</p>
     </header>
 
@@ -125,6 +126,37 @@
           <div class="story-actions">
             <button type="button" class="quiet" id="story-remove">Remove marker</button>
           </div>
+        </div>
+      </section>
+
+      <section aria-labelledby="h-line" id="line-section">
+        <h2 id="h-line">Transit Poster Studio</h2>
+        <p class="note" id="line-about"><strong>My Line.</strong> The tram, metro, train, bus or ferry line that is yours, from your stop to your stop. Warsaw and Helsinki are built in from their timetable data: no file needed.</p>
+        <div id="line-empty"><button type="button" id="line-open" aria-describedby="line-about">Choose your line…</button></div>
+        <div class="story-box" id="line-editor" hidden>
+          <p class="story-coords-val" id="line-info"></p>
+          <p class="note" id="line-valid"></p>
+          <fieldset class="segments-set"><legend>What the poster shows</legend><div class="segments" id="line-views"></div></fieldset>
+          <label class="field"><span>Poster title</span><input id="line-title" type="text" maxlength="40" autocomplete="off"></label>
+          <label class="field"><span>Line beneath</span><input id="line-subtitle" type="text" maxlength="60" autocomplete="off"></label>
+          <label class="field"><span>Your date (a keepsake, not a timetable date)</span><input id="line-date" type="date"></label>
+          <label class="field"><span>Dedication</span><input id="line-dedication" type="text" autocomplete="off" placeholder="For example: every morning, to you"></label>
+          <div class="pair">
+            <label class="field"><span>Line colour</span><input id="line-ink" type="color"></label>
+            <button type="button" id="line-ink-theme">Theme’s colour</button>
+          </div>
+          <label class="field"><span>Paper</span><select id="line-orient"><option value="portrait">Portrait</option><option value="landscape">Landscape</option></select></label>
+          <label class="check"><input id="line-names" type="checkbox"><span>Stop names</span></label>
+          <label class="check"><input id="line-art" type="checkbox"><span>Vehicle illustration</span></label>
+          <p class="note" id="line-art-note">The illustration belongs to “Your stretch only”.</p>
+          <p class="note">Theme, lettering, layout and paper size are set further down, as for every poster.</p>
+          <div class="pair">
+            <button type="button" id="line-change">Change line or stops…</button>
+            <button type="button" id="line-preview">Preview on a wall…</button>
+            <button type="button" id="line-save">My Studio…</button>
+            <button type="button" class="quiet" id="line-remove">Remove line</button>
+          </div>
+          <details><summary>Sources and licences</summary><ul id="line-sources"></ul></details>
         </div>
       </section>
 
@@ -532,6 +564,27 @@
   <div class="pair">
     <button type="button" id="opener-no" autofocus>Cancel</button>
     <button type="button" class="primary" id="opener-yes">Open project</button>
+  </div>
+</dialog>
+<dialog id="liner" aria-labelledby="liner-title" aria-describedby="liner-about">
+  <h2 id="liner-title">Transit Poster Studio</h2>
+  <p id="liner-about">My Line: choose one ride without a change.</p>
+  <label class="field"><span>City</span><select id="liner-city"></select></label>
+  <p class="note" id="liner-valid"></p>
+  <fieldset class="segments-set"><legend>Transport</legend><div class="segments" id="liner-modes"></div></fieldset>
+  <label class="field"><span>Find a line</span><input id="liner-find" type="search" autocomplete="off" enterkeyhint="search" placeholder="Number or name"></label>
+  <label class="field"><span>Line</span><select id="liner-line"></select></label>
+  <label class="field"><span>Direction</span><select id="liner-dir"></select></label>
+  <label class="field"><span>Variant of the route</span><select id="liner-variant"></select></label>
+  <p class="note" id="liner-calendar"></p>
+  <label class="field"><span>From</span><select id="liner-from"></select></label>
+  <label class="field"><span>To</span><select id="liner-to"></select></label>
+  <label class="field"><span>Paper</span><select id="liner-orient"><option value="portrait">Portrait</option><option value="landscape">Landscape</option></select></label>
+  <p class="note warn" id="liner-note" role="status"></p>
+  <details><summary>Sources and licences</summary><ul id="liner-sources"></ul></details>
+  <div class="pair">
+    <button type="button" id="liner-no">Cancel</button>
+    <button type="button" class="primary" id="liner-yes" disabled>Create poster</button>
   </div>
 </dialog>
 <dialog id="railer" aria-labelledby="railer-title">

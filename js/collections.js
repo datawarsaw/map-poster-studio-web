@@ -107,9 +107,9 @@ export function collections(home, download, current) {
   /* ---------- maps ---------- */
 
   /** A print's settings, measured from a map's origin. */
-  function stateOf({ item: { poster, view: v, story = null, route = null, style } }, { meta }) {
+  function stateOf({ item: { poster, view: v, story = null, route = null, style, line = null } }, { meta }) {
     const [cx, cy] = fromLatLon(meta.origin, v.lat, v.lon);
-    return { ...poster, story, route, palette: style?.palette || null, hidden: style?.hidden || [], half: v.half, cx, cy };
+    return { ...poster, story, route, line, palette: style?.palette || null, hidden: style?.hidden || [], half: v.half, cx, cy };
   }
   const nowhere = Object.fromEntries(LAYERS.map((name) => [name, []]));
   /** Stands in until there is a map: the right place, no streets. */
@@ -129,7 +129,8 @@ export function collections(home, download, current) {
     }
     return atHome(home, p.item.view.lat, p.item.view.lon, s);
   }
-  const complete = (p) => !!p.map && (p.map === home ? packaged(p) : covers(p.map, stateOf(p, p.map)));
+  /** My Line draws its own map from the poster's data: no streets to wait for. */
+  const complete = (p) => !!p.map && (p.item.line ? true : p.map === home ? packaged(p) : covers(p.map, stateOf(p, p.map)));
   const loading = (p) => !!(p.job || p.wait);
 
   function rest(p) {
@@ -142,7 +143,9 @@ export function collections(home, download, current) {
   function want(p, delay = 0) {
     clearTimeout(p.wait); p.wait = 0;
     p.error = '';
-    if (packaged(p)) {
+    if (p.item.line) {
+      if (!p.map) { p.map = blank(p); paint(p); }
+    } else if (packaged(p)) {
       p.job?.abort(); p.job = null;
       if (p.map !== home) { p.map = home; paint(p); }
     } else if (!complete(p) && !p.job) p.wait = setTimeout(load, delay, p);

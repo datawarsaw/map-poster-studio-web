@@ -24,6 +24,17 @@ no tracking, no build step.
   TGV Sud-Est, EU07, ET22 and EN57: a large original drawing in three styles, sourced figures and a small map
   that can be hidden. The drawings are reconstructions; for a series the route is an example of its use.
 
+- **Transit Poster Studio · My Line**: a line of Warsaw or Helsinki from your stop to your stop on one trip,
+  with no file to fetch. The full network, your line on it, or only your stretch with a vehicle drawing.
+
+## Transit library
+
+`transit/` holds processed, versioned sets made from the full GTFS feeds. Refresh them with
+`python tools/build_transit_data.py` (downloads only what changed, keeps the set before for open pages),
+check them against the raw feeds with `node --max-old-space-size=8000 tools/verify_transit_data.mjs`, then
+run `node --test tests/*.test.mjs` and `python tools/stamp.py .`. `python tools/build_transit_data.py --check`
+says whether a published set is about to run out. Sources, terms and credits: `NOTICE.md`.
+
 ## Use it
 
 1. Search for a town, or paste coordinates such as `-33.9249, 18.4241`.
