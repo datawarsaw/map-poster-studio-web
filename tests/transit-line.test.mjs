@@ -83,6 +83,22 @@ test('every variant of both cities makes a valid poster, whole and in parts, sto
   assert.ok(n > 3000 && loops > 0 && night > 500 && repeats > 1000);
 });
 
+test('the Warsaw metro runs by frequency: minutes between trains and real hours, not a count of patterns', () => {
+  const c = cities.find((x) => x.key === 'warsaw');
+  for (const route of c.city.lines.filter((l) => l.mode === 'metro')) {
+    for (const v of c.files.get(route.id).variants) {
+      assert.ok(v.every && v.every[0] >= 1 && v.every[1] <= 30, `${route.short} every ${v.every}`);
+      assert.ok(v.trips > 500 && v.first !== v.last && Number(v.first.slice(0, 2)) >= 4 && Number(v.last.slice(0, 2)) >= 23);
+      assert.match(calendarText(v), /^Runs every \d+(–\d+)? min on /);
+      assert.deepEqual(make(c, route, v).every, v.every);
+    }
+  }
+});
+
+test('no variant claims to leave only at midnight', () => {
+  for (const c of cities) for (const [, file] of c.files) for (const v of file.variants) assert.ok(!(v.first === '00:00:00' && v.last === '00:00:00' && v.trips > 1));
+});
+
 test('times past 24:00 and weekday masks read as people say them', () => {
   assert.equal(clockText('25:10:00'), '01:10 (+1 day)');
   assert.equal(clockText('04:35:00'), '04:35');

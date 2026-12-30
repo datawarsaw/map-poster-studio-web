@@ -242,6 +242,10 @@ def seconds(text):
     return int(h) * 3600 + int(m) * 60 + int(s)
 
 
+def clock(total):
+    return f"{total // 3600:02d}:{total // 60 % 60:02d}:{total % 60:02d}"
+
+
 def number(text):
     try: return float(text)
     except (TypeError, ValueError): return None
@@ -268,6 +272,11 @@ def build_city(key, cfg, zpath, meta, out_root):
              for r in rows(zf, "trips.txt")}
     print(f"  {len(routes)} lines, {len(trips)} trips, {len(stops)} stops")
 
+    # trips run "every so many seconds" (the Warsaw metro): the trip in stop_times is only a pattern
+    frequencies = {}
+    for r in rows(zf, "frequencies.txt", required=False):
+        frequencies.setdefault(r["trip_id"], []).append((seconds(r["start_time"]), seconds(r["end_time"]), int(r["headway_secs"])))
+
     variants, seen = {}, set()
 
     def take(trip_id, calls):
@@ -280,17 +289,26 @@ def build_city(key, cfg, zpath, meta, out_root):
         ident = (route, direction, tuple(c[1] for c in calls))
         v = variants.get(ident)
         if v is None:
-            v = variants[ident] = {"trips": 0, "services": set(), "shapes": Counter(), "dists": {}, "heads": Counter(), "first": None, "last": None, "night": 0}
-        v["trips"] += 1
+            v = variants[ident] = {"trips": 0, "services": set(), "shapes": Counter(), "dists": {}, "heads": Counter(), "first": None, "last": None, "night": 0, "headways": set()}
         v["services"].add(service)
         v["shapes"][shape] += 1
         if shape not in v["dists"]: v["dists"][shape] = [c[2] for c in calls]
         v["heads"][headsign] += 1
         start, end = calls[0][3], calls[-1][4]
-        if start:
-            if v["first"] is None or seconds(start) < seconds(v["first"]): v["first"] = start
-            if v["last"] is None or seconds(start) > seconds(v["last"]): v["last"] = start
-        if end and seconds(end) >= 86400: v["night"] += 1
+        if trip_id in frequencies and start and end:
+            ride = seconds(end) - seconds(start)
+            departures = []
+            for first, until, headway in frequencies[trip_id]:
+                departures += range(first, until, headway)
+                v["headways"].add(headway)
+        else:
+            ride = seconds(end) - seconds(start) if start and end else 0
+            departures = [seconds(start)] if start else []
+        v["trips"] += len(departures) or 1
+        for d in departures:
+            if v["first"] is None or d < seconds(v["first"]): v["first"] = clock(d)
+            if v["last"] is None or d > seconds(v["last"]): v["last"] = clock(d)
+            if end and d + ride >= 86400: v["night"] += 1
 
     current, calls = None, []
     with zf.open("stop_times.txt") as raw:
@@ -372,6 +390,7 @@ def build_city(key, cfg, zpath, meta, out_root):
                 "days": {"from": min(days).isoformat(), "to": max(days).isoformat(), "n": len(days),
                          "dow": "".join("1" if any(d.weekday() == i for d in days) else "0" for i in range(7))},
                 "first": v["first"], "last": v["last"], "night": v["night"], "path": path, "at": at,
+                **({"every": [(min(v["headways"]) + 30) // 60, (max(v["headways"]) + 30) // 60]} if v["headways"] else {}),
             })
         name = f"{index}.json"
         (out / "lines" / name).write_text(json.dumps({"id": rid, "stops": line_stops, "variants": out_variants}, ensure_ascii=False, separators=(",", ":")), "utf-8")

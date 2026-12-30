@@ -45,6 +45,12 @@ for (const [key, entry] of Object.entries(index.cities)) {
   const stops = new Map();
   await rows('stops.txt', ['stop_id', 'stop_name', 'stop_lat', 'stop_lon'], (r) => stops.set(r.stop_id, r));
 
+  const frequencies = new Map();
+  await rows('frequencies.txt', ['trip_id', 'start_time', 'end_time', 'headway_secs'], (r) => {
+    if (!frequencies.has(r.trip_id)) frequencies.set(r.trip_id, []);
+    frequencies.get(r.trip_id).push([seconds(r.start_time), seconds(r.end_time), Number(r.headway_secs)]);
+  });
+
   // the variants as the raw feed has them
   const truth = new Map();
   let current = null, calls = [];
@@ -54,11 +60,15 @@ for (const [key, entry] of Object.entries(index.cities)) {
     calls.sort((a, b) => a[0] - b[0]);
     const ids = calls.map((c) => c[1]), id = [t.route_id, t.direction_id || '0', ...ids].join('\u0000');
     let v = truth.get(id);
-    if (!v) truth.set(id, v = { trips: 0, days: new Set(), first: Infinity, last: -Infinity, night: 0, shapes: new Set() });
-    v.trips++;
+    if (!v) truth.set(id, v = { trips: 0, days: new Set(), first: Infinity, last: -Infinity, night: 0, shapes: new Set(), headways: [] });
     for (const d of services.get(t.service_id)) v.days.add(d);
-    v.first = Math.min(v.first, seconds(calls[0][2])); v.last = Math.max(v.last, seconds(calls[0][2]));
-    if (seconds(calls.at(-1)[3]) >= 86400) v.night++;
+    const start = seconds(calls[0][2]), ride = seconds(calls.at(-1)[3]) - start, windows = frequencies.get(current);
+    const departures = windows ? [] : [start];
+    for (const [a, b, h] of windows || []) { v.headways.push(h); for (let d = a; d < b; d += h) departures.push(d); }
+    for (const d of departures) {
+      v.trips++; v.first = Math.min(v.first, d); v.last = Math.max(v.last, d);
+      if (d + ride >= 86400) v.night++;
+    }
     v.shapes.add(t.shape_id);
   };
   await rows('stop_times.txt', ['trip_id', 'stop_sequence', 'stop_id', 'departure_time', 'arrival_time'], (r) => {
@@ -78,7 +88,7 @@ for (const [key, entry] of Object.entries(index.cities)) {
   for (const [id, pts] of shapes) shapes.set(id, pts.sort((a, b) => a[0] - b[0]).map((p) => [p[1], p[2]]));
 
   const seen = new Set();
-  const stats = { variants: 0, schematic: 0, loops: 0, repeatedNames: 0, night: 0, maxOffShape: 0, maxStopGap: 0, far: 0, checkedVertices: 0, branches: 0 };
+  const stats = { variants: 0, schematic: 0, loops: 0, repeatedNames: 0, night: 0, maxOffShape: 0, maxStopGap: 0, far: 0, checkedVertices: 0, branches: 0, byFrequency: 0 };
   for (const route of city.lines) {
     const data = read(`${entry.path}${route.file}`);
     const perDir = new Map();
@@ -94,6 +104,9 @@ for (const [key, entry] of Object.entries(index.cities)) {
       if (v.days.from !== day(sorted[0]) || v.days.to !== day(sorted.at(-1)) || v.days.n !== sorted.length || v.days.dow !== dow) fail(`${label}: service days differ`);
       if (seconds(v.first) !== t.first || seconds(v.last) !== t.last) fail(`${label}: departures ${v.first}–${v.last}, feed ${t.first}–${t.last}`);
       if (v.night !== t.night) fail(`${label}: night trips ${v.night}, feed ${t.night}`);
+      const every = t.headways.length ? [Math.min(...t.headways), Math.max(...t.headways)].map((s) => Math.round(s / 60)) : undefined;
+      if (String(v.every) !== String(every)) fail(`${label}: frequency ${v.every}, feed ${every}`);
+      if (every) stats.byFrequency++;
       if (v.night) stats.night++;
       if (v.stops[0] === v.stops.at(-1)) stats.loops++;
       const names = v.stops.map((s) => data.stops[s][0]);

@@ -5,8 +5,8 @@
   "warsaw": {
    "name": "Warszawa",
    "country": "Poland",
-   "version": "20261230-e5fbb83b",
-   "path": "warsaw/20261230-e5fbb83b/",
+   "version": "20261230-f637060b",
+   "path": "warsaw/20261230-f637060b/",
    "source": {
     "operator": "Warszawski Transport Publiczny (ZTM Warszawa)",
     "url": "https://mkuran.pl/gtfs/warsaw.zip",
@@ -53,9 +53,11 @@
    "lines": 322,
    "variants": 1961,
    "files": 327,
-   "bytes": 3058931,
-   "digest": "e5fbb83b2c15cbf762f68dc80b81f8bc20677e15edf42792229e7d6a21a7fb05",
-   "older": []
+   "bytes": 3059063,
+   "digest": "f637060bc0c1b3c3bac9515709a78c8d2f9f2a240b63de4feba485699cefd380",
+   "older": [
+    "20261230-e5fbb83b"
+   ]
   },
   "helsinki": {
    "name": "Helsinki",

@@ -49,6 +49,9 @@ export function geometry(line) {
   return g;
 }
 
+/** [shortest, longest] minutes between trips of a line run by frequency, or null. */
+const everyOf = (v) => (Array.isArray(v) && v.length === 2 && int(v[0], 1, 1440) !== null && int(v[1], v[0], 1440) !== null ? [v[0], v[1]] : null);
+
 /** A clean copy, or null when there is none. strict: damaged data is an error. */
 export function validateLine(raw, { strict = false } = {}) {
   const fail = () => (strict ? bad('Its transit line is damaged.') : null);
@@ -86,7 +89,7 @@ export function validateLine(raw, { strict = false } = {}) {
     date: day(raw.date), dedication: tidy(raw.dedication, DEDICATION_MAX),
     ink: /^#[0-9A-F]{6}$/i.test(raw.ink) ? raw.ink.toUpperCase() : null,
     days: { from: day(days.from), to: day(days.to), n: int(days.n, 0, 2000) ?? 0, dow: /^[01]{7}$/.test(days.dow) ? days.dow : '' },
-    trips: int(raw.trips, 0, 1e7) ?? 0, first: time(raw.first), last: time(raw.last), night: int(raw.night, 0, 1e7) ?? 0,
+    trips: int(raw.trips, 0, 1e7) ?? 0, every: everyOf(raw.every), first: time(raw.first), last: time(raw.last), night: int(raw.night, 0, 1e7) ?? 0,
     net: [...net],
     source: {
       operator: tidy(src.operator, 80), short: tidy(src.short, 260), footer: tidy(src.footer, 120), modified: tidy(src.modified, 400), url: link(src.url),
@@ -107,7 +110,7 @@ export function buildLine({ key, city, route, file, variant, from, to, net, keep
     city: key, cityName: city.name, version: city.version, mode: route.mode, route: route.id, name: route.short || route.long, long: route.long, color: route.color,
     dir: variant.dir, variant: variant.key, headsign: variant.headsign, stops, path: variant.path, at: variant.at, from, to,
     view: keep?.view ?? 'line', art: keep?.art ?? true, names: keep?.names ?? true, date: keep?.date ?? '', dedication: keep?.dedication ?? '', ink: keep?.ink ?? null,
-    days: variant.days, trips: variant.trips, first: variant.first, last: variant.last, night: variant.night,
+    days: variant.days, trips: variant.trips, every: variant.every, first: variant.first, last: variant.last, night: variant.night,
     net, source: city.source,
   }, { strict: true });
 }
@@ -137,10 +140,16 @@ export function clockText(t) {
   return `${String(h % 24).padStart(2, '0')}:${String(m).padStart(2, '0')}${h >= 24 ? ' (+1 day)' : ''}`;
 }
 
+export const frequencyText = ([a, b]) => `every ${a === b ? a : `${a}–${b}`} min`;
+
 export function calendarText(v) {
   if (!v.days?.from) return '';
   const span = v.days.from === v.days.to ? dateText(v.days.from) : `${dateText(v.days.from)} – ${dateText(v.days.to)}`;
-  return `${v.trips} ${v.trips === 1 ? 'trip' : 'trips'} on ${v.days.n} ${v.days.n === 1 ? 'day' : 'days'} (${weekdays(v.days.dow)}), ${span}. Departures from the first stop ${clockText(v.first)} to ${clockText(v.last)}.`
+  const days = `${v.days.n} ${v.days.n === 1 ? 'day' : 'days'} (${weekdays(v.days.dow)}), ${span}`;
+  const from = `Departures from the first stop ${clockText(v.first)} to ${clockText(v.last)}.`;
+  // a line run by frequency has no fixed number of trips to count
+  if (v.every) return `Runs ${frequencyText(v.every)} on ${days}. ${from}${v.night ? ' Some trips end after midnight.' : ''}`;
+  return `${v.trips} ${v.trips === 1 ? 'trip' : 'trips'} on ${days}. ${from}`
     + (v.night ? ` ${v.night} ${v.night === 1 ? 'trip ends' : 'trips end'} after midnight.` : '');
 }
 
@@ -162,7 +171,7 @@ export function variantLabels(variants, stops) {
       const own = [...names(variants[i])].filter((n) => twins.some((j) => !names(variants[j]).has(n)));
       more = own.length ? ` · via ${own.slice(0, 2).join(', ')}` : ` · option ${twins.filter((j) => j < i).length + 1}`;
     }
-    return `${label}${more} · ${variants[i].trips} trips`;
+    return `${label}${more} · ${variants[i].every ? frequencyText(variants[i].every) : `${variants[i].trips} trips`}`;
   });
 }
 

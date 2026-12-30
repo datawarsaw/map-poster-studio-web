@@ -29,7 +29,7 @@ const RUN = 1000;
 const M_PER_DEG = 111195.08;
 const YIELD_EVERY = 25000;
 
-const WANTED_FILES = new Set(['agency.txt', 'routes.txt', 'trips.txt', 'shapes.txt', 'stops.txt', 'stop_times.txt', 'calendar.txt', 'calendar_dates.txt']); // the calendars: railway posters
+const WANTED_FILES = new Set(['agency.txt', 'routes.txt', 'trips.txt', 'shapes.txt', 'stops.txt', 'stop_times.txt', 'calendar.txt', 'calendar_dates.txt', 'frequencies.txt']); // calendars: railway posters; frequencies: tools/verify_transit_data.mjs
 
 /** Thrown with a message meant for people. */
 export class TransitError extends Error { name = 'TransitError'; }
