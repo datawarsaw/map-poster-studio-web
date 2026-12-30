@@ -1,0 +1,352 @@
+// SPDX-License-Identifier: MIT
+// P16.1: Railway Poster Studio. A journey by train: its number, operator and date, the stations in order,
+// distance, times and the line's heights, under the map that shows the track (state.route).
+// Pure module: nothing is invented here. What a file does not say stays empty; a straight line between
+// two stations is never presented as the railway.
+import { routeLines } from './route.js';
+import { profileRuns } from './travel-story.js';
+import { layoutPlaceLabels } from './places.js';
+
+export const SILHOUETTES = { none: 'No train', sleeper: 'Night train', highspeed: 'High-speed train', panoramic: 'Panoramic train' };
+export const RAIL_TEXT = { name: 60, number: 24, operator: 48, caption: 90 };
+export const MAX_STATIONS = 80;
+const MAX_PROFILE = 2400, STATION_NAME = 48;
+export const EXAMPLES = { 'santa-claus': 'Santa Claus Express', pendolino: 'Pendolino', glacier: 'Glacier Express' };
+const CLOCKS = { timetable: 'timetable', measured: 'running times' };
+const HEIGHTS = { measured: 'measured in the file', estimated: 'estimated from a terrain model' };
+const GEOMETRY = ['track', 'none']; // 'none': only stations are known, so no line is drawn
+
+export class RailError extends Error { name = 'RailError'; }
+const bad = (why) => { throw new RailError(why); };
+const tidy = (s, max) => String(s ?? '').replace(/\p{Cc}+/gu, ' ').trim().slice(0, max);
+const isObj = (v) => typeof v === 'object' && v !== null && !Array.isArray(v);
+const num = (v, lo, hi) => (Number.isFinite(v) && v >= lo && v <= hi ? v : null);
+const clock = (s) => (/^([01]\d|2[0-3]):[0-5]\d$/.test(s) ? s : '');
+const M = 111195.08;
+
+/* ---------- the data ---------- */
+
+/** A clean copy, or null when there is none. strict: damaged data is an error. */
+export function validateRail(raw, { strict = false } = {}) {
+  const fail = () => (strict ? bad('Its railway data is damaged.') : null);
+  if (raw === undefined || raw === null) return null;
+  if (!isObj(raw) || !Array.isArray(raw.stations) || raw.stations.length > MAX_STATIONS) return fail();
+  const stations = [];
+  for (const s of raw.stations) {
+    if (!isObj(s) || num(s.lat, -85.001, 85.001) === null || num(s.lon, -180, 180) === null) return fail();
+    stations.push({ name: tidy(s.name, STATION_NAME), lat: s.lat, lon: s.lon, km: num(s.km, 0, 40000), a: clock(s.a), d: clock(s.d) });
+  }
+  const profile = Array.isArray(raw.profile) && raw.profile.length >= 2 && raw.profile.length <= MAX_PROFILE
+    && raw.profile.every((p) => Array.isArray(p) && p.length === 2 && Number.isFinite(p[0]) && num(p[1], -500, 9000) !== null) ? raw.profile.map((p) => [p[0], p[1]]) : null;
+  const sources = Array.isArray(raw.sources) ? raw.sources.slice(0, 6).filter(isObj).map((s) => ({
+    what: tidy(s.what, 12), name: tidy(s.name, 200), licence: tidy(s.licence, 80), url: /^https:\/\/[^\s"<>()]{4,200}$/.test(s.url) ? s.url : '',
+  })) : [];
+  const show = isObj(raw.show) ? raw.show : {};
+  return {
+    name: tidy(raw.name, RAIL_TEXT.name),
+    number: tidy(raw.number, RAIL_TEXT.number),
+    operator: tidy(raw.operator, RAIL_TEXT.operator),
+    date: /^\d{4}-(0[1-9]|1[0-2])-(0[1-9]|[12]\d|3[01])$/.test(raw.date) ? raw.date : '',
+    caption: tidy(raw.caption, RAIL_TEXT.caption),
+    silhouette: Object.hasOwn(SILHOUETTES, raw.silhouette) ? raw.silhouette : 'none',
+    variant: tidy(raw.variant, 200),
+    stations,
+    distanceM: num(raw.distanceM, 0, 4e7),
+    durationMin: num(raw.durationMin, 1, 60 * 24 * 14),
+    clock: Object.hasOwn(CLOCKS, raw.clock) ? raw.clock : null,
+    profile,
+    profileBreaks: profile && Array.isArray(raw.profileBreaks) ? raw.profileBreaks.filter((i) => Number.isInteger(i) && i > 0 && i < profile.length) : [],
+    heights: profile && Object.hasOwn(HEIGHTS, raw.heights) ? raw.heights : null,
+    geometry: GEOMETRY.includes(raw.geometry) ? raw.geometry : 'none',
+    sources,
+    show: { stations: show.stations !== false, times: show.times !== false, profile: show.profile !== false },
+  };
+}
+
+/* ---------- geometry ---------- */
+
+const step = (a, b) => Math.hypot((b[0] - a[0]) * M, ((((b[1] - a[1]) % 360) + 540) % 360 - 180) * M * Math.cos(((a[0] + b[0]) * Math.PI) / 360));
+
+export const lengthOf = (lines) => lines.reduce((n, line) => n + line.reduce((m, p, i) => (i ? m + step(line[i - 1], p) : 0), 0), 0);
+
+/** Do these lines follow a track? Lines that hop from station to station do not: their points are
+ *  kilometres apart. */
+export function isTrack(lines) {
+  const hops = lines.flatMap((line) => line.slice(1).map((p, i) => step(line[i], p))).filter((d) => d > 0);
+  if (hops.length < 4) return false;
+  hops.sort((a, b) => a - b);
+  return hops[Math.floor(hops.length / 2)] <= 1000 && hops[Math.floor(hops.length * 0.9)] <= 8000;
+}
+
+/** Kilometres along the lines of the spot nearest to each station; null for one more than 1.5 km off.
+ *  Separate parts are counted one after another: a gap adds nothing. */
+export function placeStations(lines, stations) {
+  return stations.map((s) => {
+    let best = null, off = 1500, run = 0;
+    const kx = M * Math.cos((s.lat * Math.PI) / 180), px = s.lon * kx, py = s.lat * M;
+    for (const line of lines) {
+      for (let i = 1; i < line.length; i++) {
+        const a = line[i - 1], b = line[i], seg = step(a, b);
+        const ax = a[1] * kx, ay = a[0] * M, dx = b[1] * kx - ax, dy = b[0] * M - ay, len = dx * dx + dy * dy;
+        const t = len ? Math.max(0, Math.min(1, ((px - ax) * dx + (py - ay) * dy) / len)) : 0;
+        const d = Math.hypot(ax + t * dx - px, ay + t * dy - py);
+        if (d < off) { off = d; best = run + t * seg; }
+        run += seg;
+      }
+    }
+    return { ...s, km: best === null ? null : Math.round(best / 10) / 100 };
+  });
+}
+
+/** Stations in the order they are passed; those off the line keep their place in the list. */
+export function orderStations(stations) {
+  return stations.every((s) => s.km !== null) ? [...stations].sort((a, b) => a.km - b.km) : [...stations];
+}
+
+/**
+ * A journey from a GPX, KML or GeoJSON file as parsed by parseTravelFile: { lines, stats, stops }.
+ * Returns { rail, lines }; lines is empty when the file holds no track, only hops between stations.
+ */
+export function railFromFile(parsed, fileName = '') {
+  const track = isTrack(parsed.lines);
+  const lines = track ? parsed.lines : [];
+  // Stations are the file's points; without them none are made up.
+  let stations = (parsed.stops || []).map((s) => ({ name: s.label, lat: s.lat, lon: s.lon, a: '', d: '', km: null }));
+  if (track) stations = orderStations(placeStations(lines, stations));
+  if (!track && stations.length < 2) stations = parsed.lines.flatMap((l) => [l[0], l.at(-1)]).map(([lat, lon]) => ({ name: '', lat, lon, a: '', d: '', km: null }));
+  const s = parsed.stats;
+  const profile = track && s.profile?.length >= 2 ? s.profile : null;
+  const rail = validateRail({
+    name: '', number: '', operator: '', date: '', caption: '', silhouette: 'none',
+    stations: stations.slice(0, MAX_STATIONS),
+    distanceM: track ? s.distanceM : null,
+    durationMin: s.durationS ? Math.round(s.durationS / 60) : null,
+    clock: s.durationS ? 'measured' : null,
+    profile, profileBreaks: s.profileBreaks, heights: profile ? 'measured' : null,
+    geometry: track ? 'track' : 'none',
+    sources: [{ what: 'file', name: `Track, times and heights as recorded in the imported file`, licence: '', url: '' }],
+  });
+  return { rail, lines, fileName };
+}
+
+/* ---------- words ---------- */
+
+const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+export const dateText = (iso) => (iso ? `${Number(iso.slice(8))} ${MONTHS[Number(iso.slice(5, 7)) - 1]} ${iso.slice(0, 4)}` : '');
+export const durationText = (min) => (min ? `${min >= 60 ? `${Math.floor(min / 60)} h ` : ''}${min % 60} min` : '');
+export const headText = (r) => [r.number, r.operator, dateText(r.date)].filter(Boolean).join('  ·  ');
+
+/** Distance, time and clock times, each only when known, each saying where it is from. */
+export function statsText(rail) {
+  const first = rail.stations[0], last = rail.stations.at(-1), parts = [];
+  if (rail.distanceM) parts.push(`${(rail.distanceM / 1000).toFixed(rail.distanceM < 100000 ? 1 : 0)} km of track`);
+  if (rail.durationMin) parts.push(durationText(rail.durationMin));
+  if (rail.clock && first?.d && last?.a) parts.push(`${first.d} – ${last.a}${last.a <= first.d || rail.durationMin > 1440 ? ' next day' : ''}`);
+  if (rail.clock && rail.durationMin) parts.push(CLOCKS[rail.clock]);
+  return parts.join('  ·  ');
+}
+export function heightText(rail) {
+  if (!rail.profile) return '';
+  const h = rail.profile.map((p) => p[1]);
+  return `Height ${Math.round(Math.min(...h))}–${Math.round(Math.max(...h))} m, ${HEIGHTS[rail.heights] || 'source not stated'}`;
+}
+/** What must be printed with the poster, beside the map's own credit. */
+export const railCredits = (rail) => (rail ? rail.sources.map((s) => [s.name, s.licence].filter(Boolean).join(', ')) : []);
+
+/* ---------- the card under the map ---------- */
+
+// Heights of the card's rows, in the page unit, before any fitting.
+const ROW = { pad: 1.6, head: 5, line: 10.5, stats: 3.4, profile: 10, caption: 3.6, source: 1.7 };
+const rows = (rail) => [
+  ['head', headText(rail) || rail.silhouette !== 'none'],
+  ['line', rail.show.stations && rail.stations.length > 1 && rail.stations.some((s) => s.name)], // a diagram of unnamed points says nothing
+  ['stats', statsText(rail)],
+  ['profile', rail.show.profile && rail.profile],
+  ['caption', rail.caption],
+  ...rail.sources.map((_, i) => [`source${i}`, true]),
+].filter(([, on]) => on).map(([name]) => name);
+const heightOf = (name) => ROW[name] ?? ROW.source;
+
+/** The card's height and how much its rows are squeezed to leave the map its room. */
+export function railCard(rail, u, mapH, width = Infinity, beside = false) {
+  const names = rows(rail);
+  if (!names.length) return null;
+  const natural = (names.reduce((n, name) => n + heightOf(name), 0) + 2 * ROW.pad) * u;
+  // Under the map the card takes under half the window; beside it, it may grow to fill its column. Its rows
+  // are laid out for about 56 units of width.
+  const k = beside ? Math.min(1.35, (mapH * 0.94) / natural, width / (56 * u)) : Math.min(1, (mapH * 0.46) / natural, width / (64 * u));
+  return { h: natural * k, k, rows: names };
+}
+
+/** Lettering no wider than max. align: 0 from x, 0.5 centred, 1 ending at x. Returns its width. */
+function write(pen, helpers, text, x, y, size, color, align = 0, max = Infinity) {
+  if (!text) return 0;
+  const set = helpers.setLine(helpers.face, helpers.plain ? helpers.plain(text) : text, 0.02); // letters the typeface lacks lose their accent
+  const s = Math.min(size, set.width ? max / set.width : size), f = s / set.upm;
+  for (const [dx, path] of set.run) helpers.glyph(pen, path, x - set.width * s * align + dx * f, y, f);
+  if (set.run.length) pen.fill(color);
+  return set.width * s;
+}
+const rect = (pen, x, y, w, h) => { pen.M(x, y); pen.L(x + w, y); pen.L(x + w, y + h); pen.L(x, y + h); pen.Z(); };
+function disc(pen, x, y, r) {
+  const n = 12, R = r / Math.cos(Math.PI / n);
+  pen.M(x + r, y);
+  for (let i = 0; i < n; i++) {
+    const a = ((i + 0.5) * 2 * Math.PI) / n, b = ((i + 1) * 2 * Math.PI) / n;
+    pen.Q(x + R * Math.cos(a), y + R * Math.sin(a), x + r * Math.cos(b), y + r * Math.sin(b));
+  }
+  pen.Z();
+}
+
+/* Original train silhouettes, drawn for this studio, in a box 100 wide and 16 high, facing right. */
+function silhouette(pen, kind, x, y, w, color, paper) {
+  const s = w / 100;
+  const shape = (points) => { points.forEach(([px, py], i) => (i ? pen.L(x + px * s, y + py * s) : pen.M(x + px * s, y + py * s))); pen.Z(); };
+  const box = (px, py, pw, ph) => shape([[px, py], [px + pw, py], [px + pw, py + ph], [px, py + ph]]);
+  const wheels = (xs) => { for (const px of xs) disc(pen, x + px * s, y + 14.4 * s, 1.35 * s); };
+  if (kind === 'sleeper') { // two double-deck cars behind an electric locomotive
+    for (const at of [0, 33]) box(at, 2, 31.5, 11);
+    shape([[66, 13], [66, 3.5], [92, 3.5], [97, 7], [99, 13]]);
+    shape([[74, 3.5], [78, 0.4], [82, 3.5], [81, 3.5], [78, 1.4], [75, 3.5]]); // pantograph
+    wheels([4, 8, 23, 27, 37, 41, 56, 60, 70, 74, 90, 94]);
+    pen.fill(color);
+    for (const at of [0, 33]) for (let i = 0; i < 9; i++) { box(at + 2 + i * 3.2, 4, 2, 2.6); box(at + 2 + i * 3.2, 8.4, 2, 2.6); }
+    shape([[89, 5], [92, 5], [95.5, 7.6], [89, 7.6]]);
+    pen.fill(paper);
+  } else if (kind === 'highspeed') {
+    box(0, 5, 30, 8); box(31, 5, 30, 8);
+    shape([[62, 13], [62, 5], [76, 5], [88, 7.2], [96, 10], [100, 12.4], [98, 13]]);
+    shape([[10, 5], [14, 2.6], [18, 5], [17, 5], [14, 3.4], [11, 5]]);
+    wheels([5, 9, 22, 26, 36, 40, 53, 57, 67, 71, 86, 90]);
+    pen.fill(color);
+    for (const at of [2, 33]) box(at, 7, 26.5, 2.2);
+    box(64, 7, 11, 2.2); shape([[78, 6.2], [84, 7.4], [87, 8.8], [78, 8.8]]);
+    pen.fill(paper);
+  } else if (kind === 'panoramic') { // tall curved windows behind a narrow-gauge locomotive
+    for (const at of [0, 27, 54]) shape([[at, 13], [at, 4], [at + 2.5, 2], [at + 23.5, 2], [at + 26, 4], [at + 26, 13]]);
+    shape([[82, 13], [82, 4], [95, 4], [99, 8], [99, 13]]);
+    shape([[86, 4], [89.5, 1], [93, 4], [92, 4], [89.5, 2], [87, 4]]);
+    wheels([4, 8, 18, 22, 31, 35, 45, 49, 58, 62, 72, 76, 85, 89, 95]);
+    pen.fill(color);
+    for (const at of [0, 27, 54]) for (let i = 0; i < 5; i++) shape([[at + 2 + i * 4.6, 9], [at + 2 + i * 4.6, 4.6], [at + 3 + i * 4.6, 3.4], [at + 5.6 + i * 4.6, 3.4], [at + 5.6 + i * 4.6, 9]]);
+    box(90, 5.5, 4.5, 3.2);
+    pen.fill(paper);
+  }
+}
+
+/** The stations on a straight diagram, spaced as along the track when their places are known. */
+function stationLine(pen, rail, x, y, w, u, T, helpers) {
+  const list = rail.stations, placed = list.every((s) => s.km !== null) && list.at(-1).km > list[0].km;
+  const at = list.map((s, i) => x + w * (placed ? (s.km - list[0].km) / (list.at(-1).km - list[0].km) : i / (list.length - 1)));
+  const mid = y + 5 * u, size = 1.35 * u, small = 1.05 * u, ends = [0, list.length - 1];
+  pen.M(x, mid); pen.L(x + w, mid); pen.stroke(T.accent, 0.5 * u);
+  const when = (s, i) => (rail.show.times && rail.clock ? (i === 0 ? s.d : i === list.length - 1 ? s.a : s.d || s.a) : '');
+  // Names go alternately above and below; the two ends first, then whoever still has room.
+  const taken = [[], []];
+  const order = [...ends, ...list.map((_, i) => i).slice(1, -1).sort((a, b) => dwell(list[b]) - dwell(list[a]) || a - b)];
+  for (const i of order) {
+    const s = list[i];
+    if (!s.name) continue;
+    const wide = Math.max(helpers.setLine(helpers.face, s.name, 0.02).width * size, helpers.setLine(helpers.face, when(s, i), 0.02).width * small);
+    const align = i === 0 ? 0 : i === list.length - 1 ? 1 : 0.5;
+    const left = Math.max(x, Math.min(x + w - wide, at[i] - wide * align)), right = left + wide;
+    for (const side of i === 0 || i === list.length - 1 ? [0] : [1, 0]) {
+      if (taken[side].some(([a, b]) => left < b + 1.2 * u && right > a - 1.2 * u)) continue;
+      taken[side].push([left, right]);
+      const top = side === 0;
+      write(pen, helpers, s.name, left, mid + (top ? -2.2 : 2.9) * u, size, T.text);
+      write(pen, helpers, when(s, i), left, mid + (top ? -3.9 : 4.6) * u, small, T.text);
+      pen.M(at[i], mid + (top ? -0.7 : 0.7) * u); pen.L(at[i], mid + (top ? -1.5 : 1.5) * u);
+      pen.stroke(T.text, 0.12 * u);
+      break;
+    }
+  }
+  list.forEach((s, i) => {
+    const r = (ends.includes(i) ? 0.95 : 0.55) * u;
+    disc(pen, at[i], mid, r); pen.fill(T.bg);
+    disc(pen, at[i], mid, r); pen.stroke(T.text, 0.2 * u);
+  });
+}
+/** Minutes a train waits at a station: the longer the stop, the more the name matters. */
+function dwell(s) {
+  if (!s.a || !s.d) return 0;
+  const m = (t) => Number(t.slice(0, 2)) * 60 + Number(t.slice(3));
+  return (m(s.d) - m(s.a) + 1440) % 1440;
+}
+
+export function drawRailCard(pen, rail, L, T, helpers) {
+  const card = L.card?.rail ? L.card : null;
+  if (!card) return;
+  const { x, w } = card, u = L.u * card.k, left = x + 1.5 * L.u, inner = w - 3 * L.u;
+  let y = card.y + ROW.pad * u;
+  rect(pen, x, card.y, w, 0.16 * L.u); pen.fill(T.text);
+  for (const row of card.rows) {
+    if (row === 'head') {
+      const art = rail.silhouette === 'none' ? 0 : Math.min(30 * u, inner * 0.34);
+      write(pen, helpers, headText(rail), left, y + 3.4 * u, 2.2 * u, T.text, 0, inner - art - 2 * u);
+      if (art) silhouette(pen, rail.silhouette, left + inner - art, y + 4.2 * u - 0.16 * art, art, T.text, T.bg);
+    } else if (row === 'line') stationLine(pen, rail, left, y, inner, u, T, helpers);
+    else if (row === 'stats') write(pen, helpers, statsText(rail), left, y + 2.5 * u, 1.75 * u, T.text, 0, inner);
+    else if (row === 'profile') {
+      const total = rail.profile.at(-1)[0] || 1;
+      const hs = rail.profile.map((p) => p[1]), lo = Math.min(...hs), span = Math.max(50, Math.max(...hs) - lo);
+      const base = y + 9.4 * u, high = 6.6 * u;
+      const at = ([d, h]) => [left + (d / total) * inner, base - 0.3 * u - ((h - lo) / span) * high];
+      write(pen, helpers, heightText(rail), left, y + 1.7 * u, 1.2 * u, T.text, 0, inner);
+      const runs = profileRuns(rail.profile, rail.profileBreaks);
+      for (const run of runs) {
+        pen.M(at(run[0])[0], base);
+        for (const p of run) pen.L(...at(p));
+        pen.L(at(run.at(-1))[0], base); pen.Z();
+      }
+      pen.fill(T.water);
+      for (const run of runs) run.forEach((p, i) => (i ? pen.L(...at(p)) : pen.M(...at(p))));
+      pen.stroke(T.accent, 0.28 * u);
+      pen.M(left, base); pen.L(left + inner, base); pen.stroke(T.text, 0.1 * u);
+      for (const s of rail.stations) {
+        if (s.km === null || s.km * 1000 > total * 1.001) continue;
+        const px = left + Math.min(1, (s.km * 1000) / total) * inner;
+        pen.M(px, base); pen.L(px, base + 0.7 * u); pen.stroke(T.text, 0.14 * u);
+      }
+    } else if (row === 'caption') write(pen, helpers, rail.caption, x + w / 2, y + 2.7 * u, 1.9 * u, T.text, 0.5, inner);
+    else write(pen, helpers, railCredits(rail)[Number(row.slice(6))], left, y + 1.3 * u, 1.05 * u, T.text, 0, inner);
+    y += heightOf(row) * u;
+  }
+}
+
+/** The stations on the map: a ring on every one, names for the two ends and whatever else fits. */
+export function drawRailStations(pen, rail, map, u, T, project, helpers) {
+  if (!rail?.stations.length || !rail.show.stations) return;
+  const inside = (p) => p.x > map.x && p.x < map.x + map.w && p.y > map.y && p.y < map.y + map.h;
+  const points = rail.stations.map((s, i) => ({ s, i, ...project(s.lat, s.lon), end: i === 0 || i === rail.stations.length - 1 })).filter(inside);
+  const items = [], sets = new Map();
+  for (const p of [...points].sort((a, b) => Number(b.end) - Number(a.end) || dwell(b.s) - dwell(a.s) || a.i - b.i)) {
+    if (!p.s.name || (!p.end && items.length >= 12)) continue;
+    const size = (p.end ? 2 : 1.45) * u, set = helpers.setLine(helpers.face, p.s.name, 0.02);
+    items.push({ id: String(p.i), mx: p.x, my: p.y, r: 1.2 * u, w: set.width * size + 1.8 * u, h: size * 1.6 });
+    sets.set(String(p.i), { set, size });
+  }
+  for (const box of layoutPlaceLabels(items, map, 1.2 * u)) {
+    const { set, size } = sets.get(box.id), f = size / set.upm;
+    rect(pen, box.x, box.y, box.w, box.h); pen.fill(T.bg);
+    rect(pen, box.x, box.y, box.w, box.h); pen.stroke(T.text, 0.1 * u);
+    for (const [dx, path] of set.run) helpers.glyph(pen, path, box.x + 0.9 * u + dx * f, box.y + size * 1.15, f);
+    pen.fill(T.text);
+  }
+  for (const p of points) {
+    const r = (p.end ? 1.1 : 0.6) * u;
+    disc(pen, p.x, p.y, r); pen.fill(T.bg);
+    disc(pen, p.x, p.y, r); pen.stroke(T.accent, (p.end ? 0.42 : 0.3) * u);
+  }
+}
+
+/** Where a rail journey lies: its track, or without one its stations. */
+export function railBox(rail, route) {
+  const points = route ? routeLines(route).flat() : [];
+  for (const s of rail.stations) points.push([s.lat, s.lon]);
+  if (!points.length) return null;
+  let south = 90, north = -90, west = 180, east = -180;
+  for (const [lat, lon] of points) { south = Math.min(south, lat); north = Math.max(north, lat); west = Math.min(west, lon); east = Math.max(east, lon); }
+  const lat = (south + north) / 2;
+  return { lat, lon: (west + east) / 2, w: Math.max(1000, (east - west) * M * Math.cos((lat * Math.PI) / 180)), h: Math.max(1000, (north - south) * M) };
+}

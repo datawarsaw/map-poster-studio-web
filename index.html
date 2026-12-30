@@ -128,6 +128,47 @@
         </div>
       </section>
 
+      <section aria-labelledby="h-rail" id="rail-section">
+        <h2 id="h-rail">Railway Poster Studio</h2>
+        <p class="note" id="rail-about">A journey by train: its track, stations, distance, times and heights. Start from a checked example or your own GPX, KML, GeoJSON or GTFS ZIP. Files are read on this device and never uploaded.</p>
+        <div class="pair">
+          <button type="button" id="rail-open-santa-claus">Santa Claus Express</button>
+          <button type="button" id="rail-open-pendolino">Pendolino</button>
+          <button type="button" id="rail-open-glacier">Glacier Express</button>
+        </div>
+        <div class="pair">
+          <button type="button" id="rail-import" aria-describedby="rail-about">Import GPX / KML / GeoJSON…</button>
+          <button type="button" id="rail-gtfs" aria-describedby="rail-about">Choose a train from GTFS ZIP…</button>
+        </div>
+        <input id="rail-file" type="file" aria-label="GPX, KML or GeoJSON file of a train journey" hidden>
+        <input id="rail-zip" type="file" accept=".zip,application/zip" aria-label="GTFS ZIP file of a railway" hidden>
+        <p class="note" id="rail-note" role="status"></p>
+        <div class="story-box" id="rail-editor" hidden>
+          <p class="story-coords-val" id="rail-info"></p>
+          <p class="note" id="rail-variant"></p>
+          <div class="pair">
+            <label class="field"><span>Train number</span><input id="rail-number" type="text" maxlength="24" autocomplete="off"></label>
+            <label class="field"><span>Operator</span><input id="rail-operator" type="text" maxlength="48" autocomplete="off"></label>
+          </div>
+          <div class="pair">
+            <label class="field"><span>Date of travel</span><input id="rail-date" type="date"></label>
+            <label class="field"><span>Train silhouette</span><select id="rail-silhouette"></select></label>
+          </div>
+          <label class="field"><span>Your caption</span><input id="rail-caption" type="text" maxlength="90" autocomplete="off" placeholder="For example: our first night train north"></label>
+          <div class="checks">
+            <label class="check"><input id="rail-show-stations" type="checkbox"><span>Stations</span></label>
+            <label class="check"><input id="rail-show-times" type="checkbox"><span>Times at stations</span></label>
+            <label class="check"><input id="rail-show-profile" type="checkbox"><span>Height profile</span></label>
+          </div>
+          <details><summary>Stations in order</summary><ol id="rail-stations"></ol></details>
+          <details><summary>Sources and licences</summary><ul id="rail-sources"></ul></details>
+          <div class="pair">
+            <button type="button" id="rail-fit">Fit in frame</button>
+            <button type="button" class="quiet" id="rail-remove">Remove journey</button>
+          </div>
+        </div>
+      </section>
+
       <section aria-labelledby="h-route" id="route-section">
         <h2 id="h-route">Travel Stories</h2>
         <p class="note" id="route-about">Import GPX (track/route/waypoints), KML or GeoJSON locally. Files stay on this device and are never uploaded. Remote links inside files are ignored; missing elevation or times are never invented.</p>
@@ -414,6 +455,13 @@
       <section aria-labelledby="h-paper">
         <h2 id="h-paper">Paper</h2>
         <label class="field"><span>Size</span><select id="size"></select></label>
+        <div id="custom-size" hidden>
+          <div class="pair">
+            <label class="field"><span>Width, mm</span><input id="custom-w" type="number" min="100" max="1500" step="1" inputmode="numeric"></label>
+            <label class="field"><span>Height, mm</span><input id="custom-h" type="number" min="100" max="1500" step="1" inputmode="numeric"></label>
+          </div>
+          <p class="note warn" id="custom-note" role="status"></p>
+        </div>
         <div class="checks">
           <label class="check"><input id="landscape" type="checkbox"><span>Landscape</span></label>
           <label class="check"><input id="border" type="checkbox"><span>Border around the map</span></label>
@@ -464,6 +512,18 @@
     <button type="button" class="primary" id="opener-yes">Open project</button>
   </div>
 </dialog>
+<dialog id="railer" aria-labelledby="railer-title">
+  <h2 id="railer-title">Choose a train</h2>
+  <label class="field"><span>Find a line</span><input id="railer-find" type="search" autocomplete="off" placeholder="Number, name or operator"></label>
+  <label class="field"><span>Line</span><select id="railer-line"></select></label>
+  <label class="field"><span>Train</span><select id="railer-trip"></select></label>
+  <p class="note" id="railer-note" role="status"></p>
+  <div class="pair">
+    <button type="button" id="railer-no">Cancel</button>
+    <button type="button" class="primary" id="railer-yes" disabled>Put it on the poster</button>
+  </div>
+</dialog>
+
 <dialog id="router" aria-labelledby="router-title" aria-describedby="router-about router-warn">
   <h2 id="router-title">Put this route on the poster?</h2>
   <p id="router-about"></p>

@@ -5,10 +5,13 @@ import { mountMyStudio } from './studio-ui.js';
 import { TRANSIT_PRESETS } from '../gallery/transit-presets.js';
 import { PRESETS } from '../gallery/presets.js';
 import {
-  SIZES, THEMES, LETTERING, LAYOUTS, LAYERS, MIN_HALF, REGIONAL_MAX_HALF, loadData, layout, clampView, draw, canvasPen,
+  SIZES, CUSTOM_MM, validCustom, paperSize, THEMES, LETTERING, LAYOUTS, LAYERS, MIN_HALF, REGIONAL_MAX_HALF, loadData, layout, clampView, draw, canvasPen,
   terrainScene, glyph, toLatLon, fromLatLon, missingGlyphs, scaleOf, coordinates, simplify, frameFor, WIDEST_BOX, themeOf, setLine,
 } from './scene.js';
-import { makePNG, makePDF, makePrintPDF, makeSVG, makeSVGFile, pixelSize } from './export.js';
+import { makePNG, makePDF, makePrintPDF, makeSVG, makeSVGFile, pixelSize, dpiFor } from './export.js';
+import { setupRail } from './rail-ui.js';
+import { validateRail, railBox, RailError } from './rail.js';
+import { loadBasemap, haveBasemap } from './rail-base.js';
 import { PRINT_SIZES, ROOMS, FRAMES, DEFAULT_CUSTOM_ZONE, clampCustomZone, checkImageResolution, renderWallMockup, exportMockupPNG } from './mockup.js';
 import { projectText, readProject, ProjectError, MAX_BYTES, FORMAT, VERSION } from './project.js';
 import { loadWorld, covers, atHome, carry, explain, mountWorldPicker } from './world.js';
@@ -18,7 +21,7 @@ import {
   validatePlaces, serializePlaces,
 } from './places.js';
 import { MEMORY_TEMPLATES } from './memory-templates.js';
-import { readGPX, makeRoute, validateRoute, routeBox, routeLength, RouteError, MAX_GPX_BYTES } from './route.js';
+import { readGPX, makeRoute, validateRoute, routeBox, routeLines, routeLength, RouteError, MAX_GPX_BYTES } from './route.js';
 import {
   parseTravelFile, validateTravel, serializeTravel, formatTravelStats, TravelError, MAX_TRAVEL_BYTES,
 } from './travel-story.js';
@@ -58,16 +61,16 @@ const PLACES = [ // name, lat, lon, half width in metres
 const DEFAULTS = {
   city: null,
   title: 'Warszawa', subtitle: 'Śródmieście', autoSubtitle: true, layout: 'gallery', lettering: 'didone', theme: 'ivory',
-  size: 'a3', landscape: false, border: true, marker: false, dpi: 300, lat: 52.2330, lon: 21.0160, half: 3000,
+  size: 'a3', custom: { w: 300, h: 400 }, landscape: false, border: true, marker: false, dpi: 300, lat: 52.2330, lon: 21.0160, half: 3000,
   story: null, places: [], travel: null, typography: null, route: null, transit: null, palette: null, hidden: [],
-  topo: null, outdoor: null,
+  topo: null, outdoor: null, rail: null,
 };
-const PLAIN = { city: null, places: [], travel: null, typography: null, route: null, transit: null, palette: null, hidden: [], topo: null, outdoor: null }; // what a project without them means
+const PLAIN = { city: null, places: [], travel: null, typography: null, route: null, transit: null, palette: null, hidden: [], topo: null, outdoor: null, rail: null }; // what a project without them means
 const ROUTE_NAME = 'My route'; // title and place name when a route leads somewhere new
 
 // home: the packaged Warsaw map, always there. data: the map on screen, null while there is none.
 // place: the live place being shown or fetched, null for Warsaw. Only one of the two maps is ever drawn.
-let home, data = null, place = null, state, picker, exporting = false, myStudio = null, updater = null, placesUi = null, typoUi = null, topoUi = null, outdoorUi = null, cityUi = null;
+let home, data = null, place = null, state, picker, exporting = false, myStudio = null, updater = null, placesUi = null, typoUi = null, topoUi = null, outdoorUi = null, cityUi = null, railUi = null;
 
 /* ---------- state ---------- */
 
@@ -75,7 +78,7 @@ function restore() {
   let saved = {};
   try { saved = JSON.parse(localStorage.getItem(STORE)) || {}; } catch { /* private mode or damaged entry */ }
   const s = { ...DEFAULTS };
-  for (const k in s) if (!['story', 'places', 'travel', 'typography', 'route', 'transit', 'palette', 'hidden', 'topo', 'outdoor', 'city'].includes(k) && typeof saved[k] === typeof s[k]) s[k] = saved[k];
+  for (const k in s) if (!['story', 'places', 'travel', 'typography', 'route', 'transit', 'palette', 'hidden', 'topo', 'outdoor', 'city', 'rail'].includes(k) && typeof saved[k] === typeof s[k]) s[k] = saved[k];
   s.story = validateStory(saved.story, { strict: false });
   s.places = validatePlaces(saved.places, { strict: false });
   s.travel = validateTravel(saved.travel, { strict: false });
@@ -85,8 +88,10 @@ function restore() {
   s.topo = serializeTopo(saved.topo);
   s.outdoor = validateOutdoor(saved.outdoor);
   s.city = validateCity(saved.city);
+  s.rail = validateRail(saved.rail);
   Object.assign(s, validateStyle(saved.style));
   if (!Object.hasOwn(SIZES, s.size)) s.size = DEFAULTS.size;
+  s.custom = validCustom(saved.custom) || { ...DEFAULTS.custom };
   if (!Object.hasOwn(THEMES, s.theme)) s.theme = DEFAULTS.theme;
   if (!Object.hasOwn(LETTERING, s.lettering)) s.lettering = DEFAULTS.lettering;
   // Posters saved before there was a choice were all Classic, and stay so.
@@ -95,7 +100,7 @@ function restore() {
   if (![150, 300].includes(s.dpi)) s.dpi = DEFAULTS.dpi;
   const p = saved.place;
   if (p && Number.isFinite(p.lat) && Number.isFinite(p.lon) && Math.abs(p.lat) <= 90 && Math.abs(p.lon) <= 180) {
-    place = { lat: p.lat, lon: p.lon, label: String(p.label ?? ''), country: String(p.country ?? ''), ...(p.regional === true && (s.transit || s.city) && { regional: true }) };
+    place = { lat: p.lat, lon: p.lon, label: String(p.label ?? ''), country: String(p.country ?? ''), ...(p.regional === true && (s.transit || s.city || s.rail) && { regional: true }) };
   }
   return s;
 }
@@ -109,10 +114,10 @@ const withXY = ({ lat, lon, ...s }) => {
 const centre = () => (data ? toLatLon(data.meta.origin, state.cx, state.cy) : [aim.lat, aim.lon]);
 
 function save() {
-  const { cx, cy, story, places, travel, typography, route, transit, palette, hidden, topo, outdoor, city, ...rest } = state, [lat, lon] = centre();
+  const { cx, cy, story, places, travel, typography, route, transit, palette, hidden, topo, outdoor, city, rail, ...rest } = state, [lat, lon] = centre();
   const cleanTopo = serializeTopo(topo), cleanOutdoor = validateOutdoor(outdoor);
   const cleanStory = serializeStory(story), cleanPlaces = serializePlaces(places), cleanTravel = serializeTravel(travel), cleanTypo = serializeTypography(typography), style = serializeStyle(state);
-  try { localStorage.setItem(STORE, JSON.stringify({ ...rest, lat, lon, place, ...(cleanStory && { story: cleanStory }), ...(cleanPlaces && { places: cleanPlaces }), ...(cleanTravel && { travel: cleanTravel }), ...(cleanTypo && { typography: cleanTypo }), ...(route && { route }), ...(transit && { transit }), ...(cleanTopo && { topo: cleanTopo }), ...(cleanOutdoor && { outdoor: cleanOutdoor }), ...(city && { city }), ...(style && { style }) })); } catch { /* still usable unsaved */ }
+  try { localStorage.setItem(STORE, JSON.stringify({ ...rest, lat, lon, place, ...(cleanStory && { story: cleanStory }), ...(cleanPlaces && { places: cleanPlaces }), ...(cleanTravel && { travel: cleanTravel }), ...(cleanTypo && { typography: cleanTypo }), ...(route && { route }), ...(transit && { transit }), ...(cleanTopo && { topo: cleanTopo }), ...(cleanOutdoor && { outdoor: cleanOutdoor }), ...(city && { city }), ...(rail && { rail }), ...(style && { style }) })); } catch { /* still usable unsaved */ }
   myStudio?.scheduleAutosave();
 }
 
@@ -126,15 +131,62 @@ function set(change, { moving = false } = {}) {
   if (moving) $('place').value = $('street-note').textContent = '';
   if (state.city) Object.assign(state, cityCentre(state.city)); // the sheet's coordinates are the frame's
   syncOutputs(v.max);
-  const reframes = ['cx', 'cy', 'half', 'size', 'landscape', 'layout', 'border', 'route', 'travel', 'outdoor']; // the last three: room for the card
+  const reframes = ['cx', 'cy', 'half', 'custom', 'size', 'landscape', 'layout', 'border', 'route', 'travel', 'outdoor', 'rail']; // the last four: room for the card
   if (state.topo?.enabled && reframes.some((k) => k in change)) topoUi?.ensureDem(false);
   schedule(moving);
+}
+
+/** The ground that must not leave the sheet when its shape changes: the track, the network, the places. */
+function contentPoints() {
+  const out = [];
+  for (const line of routeLines(state.route)) for (let i = 0; i < line.length; i += Math.max(1, Math.floor(line.length / 200))) out.push(line[i]);
+  for (const line of routeLines(state.route)) out.push(line.at(-1));
+  if (state.transit) {
+    const b = transitBox(state.transit), dy = b.h / 2 / 111195, dx = b.w / 2 / (111195 * Math.cos((b.lat * Math.PI) / 180));
+    out.push([b.lat - dy, b.lon - dx], [b.lat + dy, b.lon + dx]);
+  }
+  for (const p of state.places || []) out.push([p.lat, p.lon]);
+  if (state.story) out.push([state.story.lat, state.story.lon]);
+  return out.map(([lat, lon]) => fromLatLon(data.meta.origin, lat, lon));
+}
+
+// The frame and the words' offsets as last set by hand: every change of format starts from them, so that
+// trying other shapes and coming back changes nothing.
+let framed = null, reshaped = null;
+
+/** Change the paper's size or shape. The sheet keeps showing the same ground (by area), and whatever of the
+ *  track, network and places was wholly on it stays wholly on it. */
+function setFormat(change) {
+  if (!data) return set(change);
+  const same = (v) => v && ['cx', 'cy', 'half'].every((k) => Math.abs(v[k] - state[k]) < 0.5) && v.offsets === offsetsKey();
+  const offsetsKey = () => `${state.typography?.titleOffsetX || 0} ${state.typography?.titleOffsetY || 0}`;
+  const formatOf = (s) => `${s.size} ${s.landscape} ${s.size === 'custom' ? `${s.custom.w}x${s.custom.h}` : ''} ${s.layout}`;
+  if (!same(reshaped)) {
+    const L = layout(state);
+    framed = { seen: new Map(), cx: state.cx, cy: state.cy, half: state.half, u: L.u, ground: state.half * L.zoom, ratio: L.map.h / L.map.w, typography: state.typography };
+    framed.holds = contentPoints().filter(([x, y]) => Math.abs(x - framed.cx) <= framed.ground && Math.abs(y - framed.cy) <= framed.ground * framed.ratio);
+  }
+  framed.seen.set(formatOf(state), state.half);
+  const next = layout({ ...state, ...change }), ratio = next.map.h / next.map.w;
+  let half = framed.ground * Math.sqrt(framed.ratio / ratio);
+  // with room for a marker's ring at the edge: a twelfth of the window, and never less than three marks' width
+  const room = (side) => Math.max(1.08, side / Math.max(1, side - 3 * next.u));
+  for (const [x, y] of framed.holds) half = Math.max(half, Math.abs(x - framed.cx) * room(next.map.w / 2), (Math.abs(y - framed.cy) / ratio) * room(next.map.h / 2));
+  const t = framed.typography, k = next.u / framed.u;
+  set({
+    // a shape already shown since the last change by hand gets exactly the frame it had
+    ...change, cx: framed.cx, cy: framed.cy, half: framed.seen.get(formatOf({ ...state, ...change })) ?? half / next.zoom,
+    ...(t && { typography: { ...t, titleOffsetX: (t.titleOffsetX || 0) * k, titleOffsetY: (t.titleOffsetY || 0) * k } }),
+  });
+  reshaped = { cx: state.cx, cy: state.cy, half: state.half, offsets: offsetsKey() };
+  syncInputs(); // choosing a panorama or a custom sheet also turns it
 }
 
 /** Change the layout without losing the place. Near the edge of the Warsaw map a layout may need the
  *  frame nudged; going on to another layout starts again from where the frame was put by hand. */
 let put = null, nudged = null;
 function setLayout(layout) {
+  if (state.rail) return setFormat({ layout }); // the whole journey stays on the sheet
   const same = (v) => v && ['cx', 'cy', 'half'].every((k) => v[k] === state[k]);
   if (!same(nudged)) put = { cx: state.cx, cy: state.cy, half: state.half };
   set({ layout, ...put });
@@ -157,18 +209,22 @@ function syncOutputs(max) {
   if ($('glyph-note').textContent !== note) $('glyph-note').textContent = note;
   syncStory();
   syncRoute();
+  railUi?.sync();
+  if (state.rail) railBase();
   outdoorUi?.note();
   cityUi?.sync();
   syncTransit();
   syncStyle();
+  $('custom-size').hidden = state.size !== 'custom';
   for (const o of $('dpi').options) {
-    const [w, h] = pixelSize(state, Number(o.value));
-    o.textContent = `${o.value} dpi · ${w} × ${h} px`;
+    const [w, h] = pixelSize(state, Number(o.value)), fine = dpiFor(state, Number(o.value));
+    o.textContent = `${fine} dpi · ${w} × ${h} px${fine < Number(o.value) ? ' (largest possible)' : ''}`;
   }
 }
 
 function syncInputs() {
   for (const id of ['title', 'subtitle', 'size', 'dpi']) $(id).value = state[id];
+  $('custom-w').value = state.custom.w; $('custom-h').value = state.custom.h;
   for (const id of ['landscape', 'border', 'marker']) $(id).checked = state[id];
   for (const id of ['layout', 'theme', 'lettering']) document.querySelector(`input[name=${id}][value=${state[id]}]`).checked = true;
   syncStory();
@@ -337,7 +393,7 @@ function describe() {
   gap = false;
   const { live, regional, snapshot, hasStreets } = data.meta;
   if (state.city) return mapNote('');
-  if (regional) return mapNote('Regional view: wide transit network drawn on a neutral vector canvas (no street tiles fetched).');
+  if (regional) return mapNote(state.rail ? 'Wide railway map: coasts, waters and borders, no street tiles.' : 'Regional view: wide transit network drawn on a neutral vector canvas (no street tiles fetched).');
   if (!live) return mapNote('');
   if (hasStreets === false) return mapNote('No streets are mapped here, so the poster shows only land and water.');
   const day = snapshot && new Date(`${snapshot}T00:00Z`).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
@@ -802,7 +858,7 @@ function setupStories() {
 /* ---------- travel route (P4) ---------- */
 
 function syncRoute() {
-  const { route, travel, half } = state;
+  const { travel, half } = state, route = state.rail ? null : state.route; // a railway's track has its own panel
   $('route-empty').hidden = !!route;
   $('route-editor').hidden = !route;
   if (!route) return;
@@ -878,7 +934,7 @@ function adoptRoute({ route, travel, view, from }, map) {
   backUp();
   stopLoading();
   put = nudged = null;
-  Object.assign(state, { route, travel, half: view.half, city: null }, lost && { story: null },
+  Object.assign(state, { route, travel, half: view.half, city: null, rail: null }, lost && { story: null },
     (!same || fresh) && { subtitle: routeLength(route), autoSubtitle: true }, !same && { title: ROUTE_NAME });
   aim = { lat: view.lat, lon: view.lon };
   if (from === 'home') showHome(view.lat, view.lon);
@@ -1056,7 +1112,7 @@ function adoptTransit({ transit, view, from }, map) {
   stopLoading();
   put = nudged = null;
   const sub = from === 'regional' ? `${transitSummary(transit)} · Regional` : transitSummary(transit);
-  Object.assign(state, { transit, half: view.half, city: null }, lost && { story: null },
+  Object.assign(state, { transit, half: view.half, city: null, rail: null }, lost && { story: null },
     (!same || fresh || from === 'regional') && { subtitle: sub, autoSubtitle: true }, !same && { title: titleName.slice(0, 40) });
   aim = { lat: view.lat, lon: view.lon };
   if (from === 'regional') {
@@ -1354,9 +1410,24 @@ function setupControls() {
   $('controls').addEventListener('submit', (e) => e.preventDefault());
   $('title').addEventListener('input', (e) => set({ title: e.target.value }));
   $('subtitle').addEventListener('input', (e) => set({ subtitle: e.target.value, autoSubtitle: false }));
-  $('size').addEventListener('change', (e) => set({ size: e.target.value }));
+  $('size').addEventListener('change', (e) => {
+    const size = e.target.value;
+    // A panorama is meant to lie; leaving one for another shape stands the sheet up again.
+    const turn = SIZES[size].lies ? { landscape: true } : SIZES[state.size].lies ? { landscape: false } : {};
+    const own = size === 'custom' ? { landscape: state.custom.w > state.custom.h } : {};
+    setFormat({ size, ...turn, ...own });
+  });
+  for (const id of ['custom-w', 'custom-h']) {
+    $(id).addEventListener('change', () => {
+      const custom = { w: Math.round(Number($('custom-w').value)), h: Math.round(Number($('custom-h').value)) };
+      const ok = validCustom(custom);
+      $('custom-note').textContent = ok ? '' : `Use ${CUSTOM_MM.min}–${CUSTOM_MM.max} mm, the longer side at most ${CUSTOM_MM.ratio} times the shorter.`;
+      for (const k of ['custom-w', 'custom-h']) $(k).setAttribute('aria-invalid', String(!ok));
+      if (ok) setFormat({ custom: ok, landscape: ok.w > ok.h });
+    });
+  }
   $('dpi').addEventListener('change', (e) => set({ dpi: Number(e.target.value) }));
-  for (const id of ['landscape', 'border', 'marker']) $(id).addEventListener('change', (e) => set({ [id]: e.target.checked }));
+  for (const id of ['landscape', 'border', 'marker']) $(id).addEventListener('change', (e) => (id === 'landscape' ? setFormat : set)({ [id]: e.target.checked }));
   $('lettering').addEventListener('change', (e) => set({ lettering: e.target.value }));
   $('themes').addEventListener('change', (e) => dropPalette({ theme: e.target.value }, 'Theme changed.'));
   $('layouts').addEventListener('change', (e) => setLayout(e.target.value));
@@ -1496,7 +1567,7 @@ const say = (text) => { if ($('status').textContent !== text) $('status').textCo
 const slug = () => fold(state.title).replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') || 'map-poster';
 
 function fileName(ext, extra = '') {
-  return `${slug()}-${state.size}${state.landscape ? '-landscape' : ''}${state.layout === 'classic' ? '' : `-${state.layout}`}${extra}.${ext}`;
+  return `${slug()}-${state.size === 'custom' ? paperSize(state).join('x') : state.size}${state.landscape ? '-landscape' : ''}${state.layout === 'classic' ? '' : `-${state.layout}`}${extra}.${ext}`;
 }
 
 function download(blob, name) {
@@ -1532,6 +1603,7 @@ async function exportFile(kind, name, make) {
   say(`Preparing the ${kind}…`);
   try {
     await new Promise((r) => setTimeout(r, 30)); // let the message paint
+    if (view.rail && map.meta.regional) await railBase();
     const blob = await make(view, map);
     download(blob, name);
     say(`${name} is ready, ${(blob.size / 1e6).toFixed(1)} MB.`);
@@ -1592,6 +1664,9 @@ function setupPrintStudio() {
   const thumbImages = new Map();
   const sourceCache = new Map(); // key -> { state, map, projectJson, ratio, label, isFallback }
 
+  const paperRatio = (json) => {
+    try { const [w, h] = paperSize(JSON.parse(json).poster); return w / h; } catch { return 297 / 420; }
+  };
   const staticChoices = () => [
     { value: 'current', label: 'Current poster (live UHD)' },
     ...studioProjects.map((p) => ({
@@ -1599,7 +1674,7 @@ function setupPrintStudio() {
       refId: p.id,
       label: `My Studio: ${p.name}`,
       projectJson: p.projectJson,
-      ratio: 297 / 420,
+      ratio: paperRatio(p.projectJson),
     })),
     ...TRANSIT_PRESETS.map((p) => ({
       value: `transit:${p.id}`,
@@ -1769,13 +1844,14 @@ function setupPrintStudio() {
     customZone: roomId === 'custom' ? clampCustomZone(customZone) : null,
     frameId,
     sizeId: sizeSel.value || 'a3',
+    paper: paperSize(state),
     landscape: Boolean(state.landscape && state.size !== 'square'),
     compare: compareCb.checked,
   });
 
   const refreshInfo = () => {
     const opts = currentOpts(), dim = PRINT_SIZES[opts.sizeId];
-    const w = opts.landscape ? dim.h : dim.w, h = opts.landscape ? dim.w : dim.h;
+    const [w, h] = opts.sizeId === 'poster' ? paperSize(state) : opts.landscape ? [dim.h, dim.w] : [dim.w, dim.h];
     const b = Math.max(0, Math.min(15, Number(bleedIn.value) || 0));
     const m = Math.max(0, Math.min(30, Number(marginIn.value) || 0));
     infoEl.textContent = `Trim ${w} × ${h} mm · Media/Bleed ${(w + 2 * b).toFixed(1)} × ${(h + 2 * b).toFixed(1)} mm · Margin ${m} mm.`;
@@ -2136,7 +2212,7 @@ function setupPrintStudio() {
 
   opener.addEventListener('click', async () => {
     if (notReady()) return say(notReady());
-    sizeSel.value = Object.hasOwn(PRINT_SIZES, state.size) ? state.size : 'a3';
+    sizeSel.value = Object.hasOwn(PRINT_SIZES, state.size) ? state.size : 'poster';
     refreshPreviewCache();
     await refreshStudioProjects();
     renderSlotControls();
@@ -3104,6 +3180,73 @@ function enterCity(city, { title, subtitle, country }) {
   say(`City art: ${title} ${subtitle}.`.trim());
 }
 
+/* ---------- railway posters (P16.1) ---------- */
+
+let baseAsked = false;
+/** The coasts under a wide railway; drawn as soon as they arrive. */
+function railBase() {
+  if (haveBasemap()) return Promise.resolve();
+  const first = !baseAsked;
+  baseAsked = true;
+  return loadBasemap(new URL('maps/basemap.json', BASE)).then(() => {
+    if (first && haveBasemap()) { cached = null; schedule(false); }
+    baseAsked = haveBasemap();
+  });
+}
+
+/** Put a journey on the poster and frame it. Short lines get streets; a long one a plain map with coasts. */
+async function adoptRail({ rail, route, title, subtitle, landscape }) {
+  const poster = { ...state, ...PLAIN, rail, route, palette: state.palette, hidden: state.hidden, typography: state.typography, landscape: landscape ?? state.landscape, marker: false };
+  const box = railBox(rail, route);
+  if (!box) throw new RailError('The journey has no places to show.');
+  const near = Math.max(box.w, box.h) <= 30000 ? frameFor(poster, box) : null;
+  const view = near || frameFor(poster, box, REGIONAL_MAX_HALF);
+  if (!view) throw new RailError('The journey is longer than a map can show.');
+  let map = null;
+  if (near && !homeHolds(view, poster)) map = await loadWorld({ ...view, view: poster });
+  else if (!near) await railBase();
+  backUp();
+  clearPreset();
+  stopLoading();
+  put = nudged = null;
+  Object.assign(state, poster, { story: null, title, subtitle, autoSubtitle: false, half: view.half });
+  aim = { lat: view.lat, lon: view.lon };
+  if (!near) {
+    place = { ...aim, label: title.slice(0, 300), country: '', regional: true };
+    showMap(makeRegionalMap(view));
+    set({ cx: 0, cy: 0 });
+  } else if (!map) showHome(view.lat, view.lon);
+  else {
+    place = { ...aim, label: title.slice(0, 300), country: '' };
+    showMap({ ...map, type: home.type });
+    set({ cx: 0, cy: 0 });
+  }
+  describe();
+  syncInputs();
+  placesUi?.refresh(); typoUi?.sync(); topoUi?.sync(); outdoorUi?.sync();
+  picker.clear(); picker.show(place);
+  $('place').value = $('street').value = $('street-note').textContent = '';
+  showBackup('Railway poster ready. Your previous poster is backed up.');
+  say(`Railway journey on the poster: ${title}.`);
+}
+
+const railApp = {
+  rail: () => state.rail,
+  adopt: adoptRail,
+  update(rail) { const next = validateRail(rail); if (next) set({ rail: next }); },
+  fit() {
+    const box = state.rail && railBox(state.rail, state.route);
+    if (!box || !data) return;
+    const view = frameFor(state, box, data.meta.regional ? REGIONAL_MAX_HALF : undefined);
+    if (!view) return say('The journey is too long for this map. Open it again to get the wide map.');
+    const [cx, cy] = fromLatLon(data.meta.origin, view.lat, view.lon);
+    set({ cx, cy, half: view.half }, { moving: true });
+    say('The whole journey is in the frame.');
+  },
+  remove() { set({ rail: null, route: null }); say('Railway journey removed.'); $('rail-open-santa-claus').focus(); },
+  say,
+};
+
 const cityApp = {
   city: () => state.city,
   update(patch, options) {
@@ -3157,7 +3300,7 @@ async function start() {
   if (preset) showPresetBanner(preset);
   syncInputs();
   markDistrict();
-  setupControls(); setupStories(); placesUi = setupPlaces(); setupMemoryTemplates(placesUi); typoUi = setupTypography(); topoUi = setupTopo(); outdoorUi = setupOutdoor(); cityUi = setupCity(cityApp); setupRoute(); setupTransit(); setupFraming(); setupStreets(); setupProjects(); setupExport(); setupPrintStudio();
+  setupControls(); setupStories(); placesUi = setupPlaces(); setupMemoryTemplates(placesUi); typoUi = setupTypography(); topoUi = setupTopo(); outdoorUi = setupOutdoor(); cityUi = setupCity(cityApp); railUi = setupRail(railApp); setupRoute(); setupTransit(); setupFraming(); setupStreets(); setupProjects(); setupExport(); setupPrintStudio();
   myStudio = mountMyStudio({
     getCurrentProject: () => ({
       projectJson: projectText(state, ...centre(), place),
@@ -3206,7 +3349,7 @@ async function start() {
       if (place) { picker.show(place); goLive(place, saved.lat, saved.lon); } else { showMap(home); set({}); }
       say('That transit poster could not be loaded. Your poster is unchanged.');
     }
-  } else if (place?.regional) { showMap(makeRegionalMap({ lat: restoredTabProject ? restoredTabProject.view.lat : saved.lat, lon: restoredTabProject ? restoredTabProject.view.lon : saved.lon, half: restoredTabProject ? restoredTabProject.view.half : saved.half })); set({}); describe(); }
+  } else if (place?.regional) { showMap(makeRegionalMap({ lat: restoredTabProject ? restoredTabProject.view.lat : saved.lat, lon: restoredTabProject ? restoredTabProject.view.lon : saved.lon, half: restoredTabProject ? restoredTabProject.view.half : saved.half })); set({ cx: 0, cy: 0 }); describe(); } // the frame's centre is the new map's origin
   else if (place) { picker.show(place); goLive(place, restoredTabProject ? restoredTabProject.view.lat : saved.lat, restoredTabProject ? restoredTabProject.view.lon : saved.lon); } else { showMap(home); set({}); }
   if (!restoredTabProject && !transitEntry && !preset) {
     let hasLocal = false;

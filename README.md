@@ -15,6 +15,9 @@ no tracking, no build step.
   it needs a connection. If a map cannot be loaded, the studio says so and shows
   no map. It never falls back to another place.
 
+- **Railway posters**: three checked journeys (Santa Claus Express, Pendolino, Glacier Express) or your own
+  GPX, KML, GeoJSON or GTFS ZIP, on any paper size from A5 to A1, 2:3, square, panorama or custom.
+
 ## Use it
 
 1. Search for a town, or paste coordinates such as `-33.9249, 18.4241`.

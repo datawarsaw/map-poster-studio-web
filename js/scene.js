@@ -11,15 +11,41 @@ import { computeOutdoorMetrics, outdoorCard, drawOutdoorProfile, drawOutdoorSeri
 import { drawRoute, routeLines } from './route.js';
 import { drawTransit } from './transit.js';
 import { recolour, GROUPS } from './style.js';
+import { railCard, drawRailCard, drawRailStations, railCredits } from './rail.js';
+import { drawBasemap, BASEMAP_CREDIT } from './rail-base.js';
 import { drawCity, cityData, CITY_STYLES, HIGHLIGHTS } from './city-scene.js';
 
+// w × h in portrait; the Landscape box turns the sheet. The panoramas are meant to lie, and choosing one ticks it.
 export const SIZES = {
+  a5: { label: 'A5 · 148 × 210 mm', w: 148, h: 210 },
   a4: { label: 'A4 · 210 × 297 mm', w: 210, h: 297 },
   a3: { label: 'A3 · 297 × 420 mm', w: 297, h: 420 },
   a2: { label: 'A2 · 420 × 594 mm', w: 420, h: 594 },
+  a1: { label: 'A1 · 594 × 841 mm', w: 594, h: 841 },
   '50x70': { label: '50 × 70 cm', w: 500, h: 700 },
+  '2x3': { label: '2:3 · 40 × 60 cm (3:2 when landscape)', w: 400, h: 600 },
   square: { label: 'Square · 300 × 300 mm', w: 300, h: 300 },
+  '21x9': { label: 'Panorama 21:9 · 700 × 300 mm', w: 300, h: 700, lies: true },
+  '3x1': { label: 'Panorama 3:1 · 900 × 300 mm', w: 300, h: 900, lies: true },
+  custom: { label: 'Custom size…', w: 300, h: 400 },
 };
+
+export const CUSTOM_MM = { min: 100, max: 1500, ratio: 4 };
+/** A custom sheet as whole millimetres within what the studio can set and print, or null. */
+export function validCustom(c) {
+  if (!c || ![c.w, c.h].every((v) => Number.isInteger(v) && v >= CUSTOM_MM.min && v <= CUSTOM_MM.max)) return null;
+  return Math.max(c.w, c.h) <= CUSTOM_MM.ratio * Math.min(c.w, c.h) ? { w: c.w, h: c.h } : null;
+}
+
+/** The sheet's width and height in mm, as it is turned. */
+export function paperSize(state) {
+  if (state.size === 'custom') {
+    const { w, h } = validCustom(state.custom) || SIZES.custom;
+    return state.landscape ? [Math.max(w, h), Math.min(w, h)] : [Math.min(w, h), Math.max(w, h)];
+  }
+  const { w, h } = SIZES[state.size];
+  return state.landscape ? [h, w] : [w, h];
+}
 
 // roads: motorway, trunk + primary, secondary, tertiary, local
 // Optional: land: the ground under the map, where it is not the paper; casing: an outline around every street;
@@ -59,11 +85,13 @@ export const themeOf = (state) => {
 /** Printed on every poster and written into every file. Live maps bring their own in meta.credit. */
 export const HOME_CREDIT = { text: 'Map data © OpenStreetMap contributors, ODbL', url: 'www.openstreetmap.org/copyright', links: [] };
 export const creditOf = (data) => data.meta.credit || HOME_CREDIT;
+/** A railway across a region has no streets under it: what is owed then is for its coasts and borders. */
+export const owedFor = (data, state) => (state?.rail && data.meta.regional ? { text: BASEMAP_CREDIT, url: '', links: [] } : creditOf(data));
 /** City art draws OpenStreetMap buildings, whatever map is loaded behind it. */
 export const CITY_CREDIT = { text: 'Buildings and streets © OpenStreetMap contributors, ODbL', url: 'www.openstreetmap.org/copyright', links: [] };
 export const MIN_HALF = 600;
 export const LIVE_MAX_HALF = 19500; // widest live map: 39 km across (matches maps/maps.js MAX_RADIUS = 20 km)
-export const REGIONAL_MAX_HALF = 250000; // neutral vector canvas for full metropolitan/suburban transit (no street tiles)
+export const REGIONAL_MAX_HALF = 2000000; // neutral vector canvas (no street tiles): transit across a region, long railways
 export const WIDEST_BOX = (2 * LIVE_MAX_HALF) / 1.03; // what fits in it without touching the edge
 const ROAD_MM = [2.05, 1.6, 1.15, 0.78, 0.46]; // at A3 width, 6 km across
 
@@ -123,8 +151,7 @@ function decode(b, at, count, step) {
 /* ---------- layout ---------- */
 
 export function layout(state) {
-  let { w, h } = SIZES[state.size];
-  if (state.landscape) [w, h] = [h, w];
+  const [w, h] = paperSize(state);
   const u = Math.min(w, h) / 100, tall = h > 1.2 * w; // square and landscape sheets have less height to share
   // m: side margin, head: from the top edge to the map, block: from the map to the bottom edge
   let m = 6 * u, head = 0, block = 28 * u;
@@ -142,6 +169,23 @@ export function layout(state) {
 function roomForCard(state, full, u) {
   const foot = full.y + full.h;
   if (state.city) return { map: full, card: null, zoom: 1, foot };
+  if (state.rail) { // the journey's card, sized so that the map keeps the larger part
+    // On a lying sheet the card stands beside the map, under an upright one.
+    const beside = full.w > 1.6 * full.h, width = beside ? Math.min(full.w * 0.4, Math.max(full.w * 0.3, 70 * u)) : full.w;
+    const rail = railCard(state.rail, u, full.h, width, beside);
+    if (rail && beside) {
+      const gap = 2.4 * u, edge = state.border ? 0 : 3 * u;
+      const map = { ...full, w: full.w - width - gap - edge };
+      const card = { ...rail, rail: true, x: map.x + map.w + gap, y: full.y + (full.h - rail.h) / 2, w: width };
+      return { map, card, zoom: 1, foot };
+    }
+    if (rail) {
+      const gap = 1.6 * u, edge = state.border ? 0 : 3 * u, under = state.border ? 0 : gap;
+      const map = { ...full, h: full.h - rail.h - gap - under };
+      const card = { ...rail, rail: true, x: full.x + edge, y: map.y + map.h + gap, w: full.w - 2 * edge };
+      return { map, card, zoom: full.h / map.h, foot };
+    }
+  }
   const outdoor = outdoorCard(state.outdoor, state.travel, state.route, u, full.h);
   const height = outdoor?.h ?? travelStripHeight(state.travel, u);
   if (!height) return { map: full, card: null, zoom: 1, foot };
@@ -330,7 +374,8 @@ export function draw(pen, state, data, view, { skipMap = false, draft = false } 
   }
   // Under the map, outside its clip: the figures and the profile.
   const metrics = L.card?.outdoor ? computeOutdoorMetrics(state.travel, state.route, state.outdoor.activity) : null;
-  if (metrics) drawOutdoorProfile(pen, state.outdoor, metrics, L, T, { setLine, glyph, face: data.type.text });
+  if (L.card?.rail) drawRailCard(pen, state.rail, L, T, { setLine, glyph, face: data.type.text, plain: (s) => simplify(data.type, s) });
+  else if (metrics) drawOutdoorProfile(pen, state.outdoor, metrics, L, T, { setLine, glyph, face: data.type.text });
   else if (state.travel && !state.city) drawTravelStrip(pen, state, data, L, T, storyHelpers);
   if (state.marker && !terrain.project && !state.city) {
     const x = map.x + map.w / 2, y = map.y + map.h / 2;
@@ -449,6 +494,15 @@ function drawMap(pen, state, data, map, view, T, pageW, right = map.x + map.w) {
 
   if (dem) drawTopoContours(pen, state.topo, dem, layout(state), T);
 
+  if (state.rail && data.meta.regional) {
+    const [north, west] = toLatLon(data.meta.origin, (map.x - X) / k, (Y - map.y) / k);
+    const [south, east] = toLatLon(data.meta.origin, (map.x + map.w - X) / k, (Y - map.y - map.h) / k);
+    drawBasemap(pen, map, { west, south, east, north }, (lat, lon) => {
+      const [wx, wy] = fromLatLon(data.meta.origin, lat, lon);
+      return [wx * k + X, Y - wy * k];
+    }, T, Lnow.u);
+  }
+
   const zoom = (pageW / 297) * (3000 / half) ** 0.72;
   const streets = (c, color, width) => {
     if (off.has(`road${c}`)) return;
@@ -479,7 +533,7 @@ function drawMap(pen, state, data, map, view, T, pageW, right = map.x + map.w) {
   if (T.casing) for (let c = 4; c >= 0; c--) streets(c, T.casing, ROAD_MM[c] * wide + 0.3 * zoom);
   for (let c = 4; c >= 0; c--) streets(c, T.roads[c], ROAD_MM[c] * wide);
   // Regional mode: clean neutral cartographic grid (zero street tiles fetched)
-  if (data.meta.regional) {
+  if (data.meta.regional && !state.rail) {
     const rawStep = (half * 2) / 6;
     const step = [5000, 10000, 20000, 50000, 100000].find((s) => s >= rawStep) || 100000;
     const xMin = Math.floor((v.x0 - X) / k / step) * step;
@@ -498,6 +552,12 @@ function drawMap(pen, state, data, map, view, T, pageW, right = map.x + map.w) {
   }
   if (state.transit) drawTransit(pen, state.transit, { origin: data.meta.origin, X, Y, k, v, u: layout(state).u, T });
   if (state.route) drawRoute(pen, state.route, { origin: data.meta.origin, X, Y, k, v, u: layout(state).u, T });
+  if (state.rail) {
+    drawRailStations(pen, state.rail, map, Lnow.u, T, (lat, lon) => {
+      const [wx, wy] = fromLatLon(data.meta.origin, lat, lon);
+      return { x: wx * k + X, y: Y - wy * k };
+    }, labelHelpers);
+  }
   const flat = (lat, lon) => {
     const [wx, wy] = fromLatLon(data.meta.origin, lat, lon);
     return { x: wx * k + X, y: Y - wy * k };
@@ -533,11 +593,11 @@ function creditLineText(data, state) {
     const data = cityData(state.city), owed = CITY_CREDIT;
     return { owed, printed: [owed.text, owed.url, ...(data?.asOf ? [`data of ${data.asOf}`] : []), ...(data?.credits || [])].join(' · ') };
   }
-  const owed = creditOf(data);
+  const owed = owedFor(data, state);
   const transit = state?.transit?.attribution ? ` · Transit: ${state.transit.attribution}` : '';
   const topo = state?.topo?.enabled ? ` · ${DEM_ATTRIBUTION}` : '';
   const url = owed.url ? ` · ${owed.url}` : '';
-  return { owed, printed: `${owed.text}${url}${transit}${topo}` };
+  return { owed, printed: `${owed.text}${url}${transit}${topo}` }; // a railway's own sources are on its card
 }
 
 function drawCredit(pen, data, T, size, max, x, y, state) {

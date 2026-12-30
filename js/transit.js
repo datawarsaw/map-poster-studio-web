@@ -29,7 +29,7 @@ const RUN = 1000;
 const M_PER_DEG = 111195.08;
 const YIELD_EVERY = 25000;
 
-const WANTED_FILES = new Set(['agency.txt', 'routes.txt', 'trips.txt', 'shapes.txt', 'stops.txt', 'stop_times.txt']);
+const WANTED_FILES = new Set(['agency.txt', 'routes.txt', 'trips.txt', 'shapes.txt', 'stops.txt', 'stop_times.txt', 'calendar.txt', 'calendar_dates.txt']); // the calendars: railway posters
 
 /** Thrown with a message meant for people. */
 export class TransitError extends Error { name = 'TransitError'; }
@@ -162,7 +162,7 @@ export async function indexGtfsZip(input, { maxZipBytes = MAX_ZIP_BYTES } = {}) 
 }
 
 /** Stream a single ZIP entry as decompressed byte chunks while strictly enforcing `maxBytes`. */
-async function openEntryStream(zip, entry, maxBytes) {
+export async function openEntryStream(zip, entry, maxBytes) {
   if (entry.uncompSize > maxBytes) bad(`${entry.base} exceeds the ${Math.round(maxBytes / 1048576)} MB safety limit.`);
   const { src } = zip;
   if (entry.localOff + 30 > src.size) bad(`Entry ${entry.base} is truncated.`);

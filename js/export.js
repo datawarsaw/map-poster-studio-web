@@ -1,20 +1,29 @@
 // SPDX-License-Identifier: MIT
 // PNG, PDF and SVG writers. No libraries: CompressionStream('deflate') is exactly the
 // zlib stream both PNG IDAT and PDF FlateDecode expect.
-import { draw, layout, canvasPen, creditOf, CITY_CREDIT } from './scene.js';
+import { draw, layout, paperSize, themeOf, canvasPen, owedFor, CITY_CREDIT } from './scene.js';
 import { DEM_ATTRIBUTION } from './topo.js';
 import { cityData } from './city-scene.js';
+import { railCredits } from './rail.js';
 
 const enc = new TextEncoder();
-const owedBy = (data, state) => (state?.city ? CITY_CREDIT : creditOf(data));
+const owedBy = (data, state) => (state?.city ? CITY_CREDIT : owedFor(data, state));
 // Surveyed models and terrain of a city frame carry their own credits (and their licences).
 const also = (state) => (state?.city ? (cityData(state.city)?.credits || []).map((c) => `; ${c}`).join('') : '');
-const notice = (data, state) => `${owedBy(data, state).text}, https://${owedBy(data, state).url}${state?.topo?.enabled ? `; ${DEM_ATTRIBUTION}` : ''}${also(state)}`;
+const notice = (data, state) => `${owedBy(data, state).text}${owedBy(data, state).url ? `, https://${owedBy(data, state).url}` : ''}${state?.topo?.enabled ? `; ${DEM_ATTRIBUTION}` : ''}${also(state)}${railCredits(state?.rail).map((c) => `; ${c}`).join('')}`;
 const breathe = () => new Promise((r) => setTimeout(r));
 
+// A very large sheet at 300 dpi would be hundreds of megapixels, more than a browser can write; it gets
+// the finest resolution that stays within this. Every A size up to A1 is well under it.
+export const MAX_PIXELS = 150e6;
+export const dpiFor = (state, dpi) => {
+  const [w, h] = paperSize(state);
+  return Math.min(dpi, Math.floor(Math.sqrt(MAX_PIXELS / ((w / 25.4) * (h / 25.4)))));
+};
+
 export function pixelSize(state, dpi) {
-  const { w, h } = layout(state);
-  return [Math.round((w / 25.4) * dpi), Math.round((h / 25.4) * dpi)];
+  const { w, h } = layout(state), fine = dpiFor(state, dpi);
+  return [Math.round((w / 25.4) * fine), Math.round((h / 25.4) * fine)];
 }
 
 /* ---------- PNG ---------- */
@@ -36,8 +45,8 @@ function chunk(name, body) {
 }
 
 /** Renders in strips, so the result never depends on the browser's canvas size limit. */
-export async function makePNG(state, data, dpi, onProgress = () => {}) {
-  const [W, H] = pixelSize(state, dpi), scale = dpi / 25.4, STRIP = 256;
+export async function makePNG(state, data, asked, onProgress = () => {}) {
+  const dpi = dpiFor(state, asked), [W, H] = pixelSize(state, dpi), scale = dpi / 25.4, STRIP = 256;
   const canvas = document.createElement('canvas');
   canvas.width = W; canvas.height = STRIP;
   const ctx = canvas.getContext('2d', { alpha: false, willReadFrequently: true });
@@ -142,6 +151,7 @@ export async function makePDF(state, data) {
 }
 
 const PRINT_MM = {
+  a5: [148, 210],
   a4: [210, 297],
   a3: [297, 420],
   a2: [420, 594],
@@ -154,7 +164,7 @@ const PRINT_MM = {
  * Fills the entire bleed area with the poster's paper colour and adds hairline crop marks outside TrimBox.
  */
 export async function makePrintPDF(state, data, { size = state.size, bleedMm = 3, marginMm = 0, cropMarks = true } = {}) {
-  const baseDim = PRINT_MM[size] || [layout(state).w, layout(state).h];
+  const baseDim = PRINT_MM[size] || paperSize(state); // 'poster': the sheet's own size
   const w = state.landscape ? Math.max(baseDim[0], baseDim[1]) : Math.min(baseDim[0], baseDim[1]);
   const h = state.landscape ? Math.min(baseDim[0], baseDim[1]) : Math.max(baseDim[0], baseDim[1]);
   const bleed = Math.max(0, Math.min(15, Number.isFinite(Number(bleedMm)) ? Number(bleedMm) : 0));
@@ -174,10 +184,7 @@ export async function makePrintPDF(state, data, { size = state.size, bleedMm = 3
   const sy = (y) => oy + y * scale;
 
   // Full bleed background fill using the poster's paper colour (from scene.js draw)
-  const bg = await (async () => {
-    const { themeOf } = await import('./scene.js');
-    return themeOf(state).bg;
-  })();
+  const bg = themeOf(state).bg;
   out.push(`${rgb(bg)} rg 0 0 ${n(fullW)} ${n(fullH)} re f`);
 
   draw({

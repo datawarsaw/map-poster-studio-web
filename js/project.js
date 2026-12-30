@@ -3,7 +3,7 @@
 // A file holds only what is listed in projectText(): no map data, searches or device details.
 // A personal story (marker position, date, dedication) and a travel route (its line) are in it only if the poster has them,
 // and so are its own colours and hidden map layers (style).
-import { SIZES, THEMES, LETTERING, LAYOUTS, MIN_HALF, LIVE_MAX_HALF, REGIONAL_MAX_HALF, clampView, fromLatLon } from './scene.js';
+import { SIZES, validCustom, THEMES, LETTERING, LAYOUTS, MIN_HALF, LIVE_MAX_HALF, REGIONAL_MAX_HALF, clampView, fromLatLon } from './scene.js';
 import { validateStory, serializeStory } from './story.js';
 import { validatePlaces, serializePlaces } from './places.js';
 import { validateRoute } from './route.js';
@@ -14,6 +14,7 @@ import { validateOutdoor, serializeOutdoor } from './outdoor.js';
 import { validateTransit } from './transit.js';
 import { validateStyle, serializeStyle } from './style.js';
 import { validateCity } from './city-scene.js';
+import { validateRail } from './rail.js';
 
 export const FORMAT = 'map-poster-studio-project';
 export const VERSION = 1; // raise only when older studios would misread a file; optional additions keep it
@@ -32,11 +33,12 @@ const tidy = (s) => s.replace(/\p{Cc}+/gu, ' ');
 export function projectText(state, lat, lon, place) {
   const pick = (keys) => Object.fromEntries(keys.map((k) => [k, state[k]]));
   const story = serializeStory(state.story), places = serializePlaces(state.places), travel = serializeTravel(state.travel), typography = serializeTypography(state.typography), topo = serializeTopo(state.topo), outdoor = serializeOutdoor(state.outdoor), route = validateRoute(state.route), transit = validateTransit(state.transit), style = serializeStyle(state);
+  const rail = validateRail(state.rail);
   const city = validateCity(state.city), own = city?.data.own; // building data goes in on one line, not indented
   const text = JSON.stringify({
     format: FORMAT,
     version: VERSION,
-    poster: { ...pick(['title', 'subtitle']), autoSubtitle: state.autoSubtitle, ...pick([...Object.keys(CHOICES), ...FLAGS, 'dpi']) },
+    poster: { ...pick(['title', 'subtitle']), autoSubtitle: state.autoSubtitle, ...pick([...Object.keys(CHOICES), ...FLAGS, 'dpi']), ...(state.size === 'custom' && { custom: validCustom(state.custom) }) },
     view: { lat, lon, half: state.half },
     place: place && {
       label: place.label.slice(0, 300),
@@ -52,6 +54,7 @@ export function projectText(state, lat, lon, place) {
     ...(route && { route }),
     ...(transit && { transit }),
     ...(style && { style }),
+    ...(rail && { rail }),
     ...(city && { city: own ? { ...city, data: { own: '__city_data__' } } : city }),
   }, null, 2);
   return `${own ? text.replace('"__city_data__"', () => JSON.stringify(own)) : text}\n`;
@@ -79,6 +82,10 @@ export function readProject(text, home) {
     const value = k === 'layout' && !Object.hasOwn(p, k) ? 'classic' : p[k];
     if (typeof value !== 'string' || !Object.hasOwn(options, value)) bad(`Its ${k} is not one this studio has.`);
     poster[k] = value;
+  }
+  if (poster.size === 'custom') {
+    poster.custom = validCustom(p.custom);
+    if (!poster.custom) bad('Its custom paper size is not one this studio can make.');
   }
   for (const k of FLAGS) {
     if (typeof p[k] !== 'boolean') bad(`Its ${k} setting is damaged.`);
@@ -118,6 +125,10 @@ export function readProject(text, home) {
     try { Object.assign(poster, validateStyle(file.style, { strict: true })); } catch (err) { bad(err.message); }
   }
 
+  if (Object.hasOwn(file, 'rail') && file.rail !== null) {
+    try { poster.rail = validateRail(file.rail, { strict: true }); } catch (err) { bad(err.message); }
+  }
+
   if (Object.hasOwn(file, 'city') && file.city !== null) {
     try { poster.city = validateCity(file.city, { strict: true }); } catch (err) { bad(err.message); }
   }
@@ -131,7 +142,7 @@ export function readProject(text, home) {
     return { poster, view, place: null };
   }
   if (!isObject(where) || ![where.label, where.country].every((s) => typeof s === 'string' && s.length <= 300)) bad('Its place is damaged.');
-  const isRegional = where.regional === true && Boolean(poster.transit || poster.city);
+  const isRegional = where.regional === true && Boolean(poster.transit || poster.city || poster.rail);
   const maxHalf = isRegional ? REGIONAL_MAX_HALF : LIVE_MAX_HALF;
   if (Math.abs(v.lat) > 85.001 || v.half < MIN_HALF || v.half > maxHalf) bad('Its map position is out of range.');
   return {

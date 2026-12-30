@@ -400,7 +400,7 @@ export function collections(home, download, current) {
       group('layout', ['Layout'], LAYOUTS),
       group('lettering', ['Lettering'], LETTERING),
       make('label', { className: 'cs-field' }, 'Paper size',
-        make('select', { id: 'cs-size', onchange: (e) => restyle('size', e.target.value) }, ...Object.entries(SIZES).map(([id, s]) => new Option(s.label, id)))),
+        make('select', { id: 'cs-size', onchange: (e) => restyle('size', e.target.value) }, ...Object.entries(SIZES).filter(([id]) => id !== 'custom').map(([id, s]) => new Option(s.label, id)))),
       make('p', { className: 'cs-hint', textContent: `Choose a colour to update all ${COUNT[n].toLowerCase()} prints. Each city keeps its crop and caption.` }),
       button('Edit individual prints', () => go(0), { className: 'cs-main' }),
     );

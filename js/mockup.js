@@ -4,6 +4,8 @@
 // and true direct-rendered UHD 3840×2160 PNG export (no upscaling of preview).
 
 export const PRINT_SIZES = {
+  poster: { label: 'As the poster' }, // its own width and height
+  a5: { label: 'A5 · 148 × 210 mm', w: 148, h: 210 },
   a4: { label: 'A4 · 210 × 297 mm', w: 210, h: 297 },
   a3: { label: 'A3 · 297 × 420 mm', w: 297, h: 420 },
   a2: { label: 'A2 · 420 × 594 mm', w: 420, h: 594 },
@@ -285,6 +287,7 @@ export function renderWallMockup(canvas, artworks, {
   customZone = null,
   frameId = 'black',
   sizeId = 'a3',
+  paper = null,
   landscape = false,
   compare = false,
 } = {}) {
@@ -299,7 +302,8 @@ export function renderWallMockup(canvas, artworks, {
       }
     : (ROOMS[roomId] || ROOMS.photo_plaster);
   const frame = FRAMES[frameId] || FRAMES.black;
-  const sz = PRINT_SIZES[sizeId] || PRINT_SIZES.a3;
+  // paper: the poster's own portrait size in mm, for 'poster'
+  const sz = sizeId === 'poster' && paper ? { w: Math.min(...paper), h: Math.max(...paper) } : PRINT_SIZES[sizeId]?.w ? PRINT_SIZES[sizeId] : PRINT_SIZES.a3;
   const W = canvas.width, H = canvas.height;
   const ctx = canvas.getContext('2d', { alpha: false });
   ctx.imageSmoothingEnabled = true;
@@ -355,7 +359,7 @@ export function renderWallMockup(canvas, artworks, {
       ctx.strokeStyle = room.guide; ctx.fillStyle = room.guide;
       ctx.font = `600 ${Math.round(Math.max(10, 26 * pxPerMm))}px sans-serif`;
       ctx.textAlign = 'right';
-      for (const [k, dim] of Object.entries(PRINT_SIZES)) {
+      for (const [k, dim] of Object.entries(PRINT_SIZES).filter(([, d]) => d.w)) {
         const gw = (landscape ? dim.h : dim.w) * pxPerMm;
         const gh = (landscape ? dim.w : dim.h) * pxPerMm;
         const gx = cx - gw / 2, gy = cy - gh / 2;
@@ -380,7 +384,7 @@ export function renderWallMockup(canvas, artworks, {
   ctx.fillStyle = room.dark ? 'rgba(244,238,228,0.74)' : 'rgba(28,24,20,0.62)';
   ctx.font = `500 ${Math.round(Math.max(11, W * 0.0115))}px sans-serif`;
   ctx.textAlign = 'right';
-  const countTxt = list.length === 1 ? `${sizeId.toUpperCase()} (${landscape ? 'landscape' : 'portrait'})` : `${list.length}-poster gallery wall`;
+  const countTxt = list.length === 1 ? `${sizeId === 'poster' ? `${landscape ? sz.h : sz.w} × ${landscape ? sz.w : sz.h} mm` : sizeId.toUpperCase()} (${landscape ? 'landscape' : 'portrait'})` : `${list.length}-poster gallery wall`;
   ctx.fillText(`${room.name} · ${frame.name} · ${countTxt}`, W - Math.round(W * 0.02), H - Math.round(H * 0.02));
   ctx.restore();
 }
