@@ -530,9 +530,8 @@ const scaleText = (state) => (state.city ? 'Axonometric' : `1:${scaleOf(state).t
 /** In the lettering's colour, unless that would be hard to read on the paper. */
 function creditLineText(data, state) {
   if (state?.city) {
-    const asOf = cityData(state.city)?.asOf;
-    const owed = CITY_CREDIT;
-    return { owed, printed: `${owed.text} · ${owed.url}${asOf ? ` · data of ${asOf}` : ''}` };
+    const data = cityData(state.city), owed = CITY_CREDIT;
+    return { owed, printed: [owed.text, owed.url, ...(data?.asOf ? [`data of ${data.asOf}`] : []), ...(data?.credits || [])].join(' · ') };
   }
   const owed = creditOf(data);
   const transit = state?.transit?.attribution ? ` · Transit: ${state.transit.attribution}` : '';

@@ -3,10 +3,13 @@
 // zlib stream both PNG IDAT and PDF FlateDecode expect.
 import { draw, layout, canvasPen, creditOf, CITY_CREDIT } from './scene.js';
 import { DEM_ATTRIBUTION } from './topo.js';
+import { cityData } from './city-scene.js';
 
 const enc = new TextEncoder();
 const owedBy = (data, state) => (state?.city ? CITY_CREDIT : creditOf(data));
-const notice = (data, state) => `${owedBy(data, state).text}, https://${owedBy(data, state).url}${state?.topo?.enabled ? `; ${DEM_ATTRIBUTION}` : ''}`;
+// Surveyed models and terrain of a city frame carry their own credits (and their licences).
+const also = (state) => (state?.city ? (cityData(state.city)?.credits || []).map((c) => `; ${c}`).join('') : '');
+const notice = (data, state) => `${owedBy(data, state).text}, https://${owedBy(data, state).url}${state?.topo?.enabled ? `; ${DEM_ATTRIBUTION}` : ''}${also(state)}`;
 const breathe = () => new Promise((r) => setTimeout(r));
 
 export function pixelSize(state, dpi) {

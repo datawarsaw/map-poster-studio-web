@@ -34,7 +34,7 @@ import { getMountainPreset, SUMMIT_SERIES } from './mountains.js';
 import {
   DEFAULT_OUTDOOR, validateOutdoor, computeOutdoorMetrics, formatOutdoorStatsLine,
 } from './outdoor.js';
-import { validateCity, cityData, drawCity } from './city-scene.js';
+import { validateCity, cityData, drawCity, hasDetail } from './city-scene.js';
 import { CITY_FRAMES, loadPackaged } from './city-data.js';
 import { setupCity } from './city-ui.js';
 import {
@@ -208,7 +208,7 @@ function cityLayer(L, scale) {
   ctx.restore();
 }
 
-function render(quick) {
+function render(quick, full = false) {
   if (!data) return;
   const { L, scale } = fit();
   if (quick && !state.city && cached && cached.scale === scale && cached.layout === state.layout) {
@@ -231,6 +231,14 @@ function render(quick) {
   if (quick && state.city) { // a lighter drawing while a control moves; the full one follows
     draw(canvasPen(ctx, scale), state, data, null, { draft: true });
     cached = null;
+    return;
+  }
+  // The first paint of a surveyed city: the light drawing at once, then the full one is worked out.
+  if (state.city && !full && !hasDetail(cityData(state.city))) {
+    draw(canvasPen(ctx, scale), state, data, null, { draft: true });
+    cached = null;
+    clearTimeout(settle);
+    requestAnimationFrame(() => { settle = setTimeout(() => render(false, true), 0); });
     return;
   }
   const t = performance.now();

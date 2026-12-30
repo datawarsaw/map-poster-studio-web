@@ -4,6 +4,9 @@
 | --- | --- | --- | --- |
 | Map data | `data/warsaw.bin`, `data/warsaw.json` | [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/), see `licenses/DATA-LICENSE.txt` | © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright) |
 | City art extracts | `city/warsaw.json`, `city/helsinki.json` (made with the query kept inside each file) | [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/) | © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright) |
+| City art, Helsinki 3D buildings and ground | inside `city/helsinki.json` (`model`, `terrain`), from the [3D city model](https://hri.fi/data/en_GB/dataset/helsingin-3d-kaupunkimalli) (LoD2) and the 1 m elevation model (Korkeusmalli 2021, N2000); simplified and matched to OSM footprints | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | © City of Helsinki |
+| City art, Warsaw ground and some roofs | inside `city/warsaw.json` (`model`, `terrain`), from GUGiK elevation model (NMT, KRON86-NH) and 3D building models (LoD2 2012, LoD1 2023) | open public data, free for any use (Polish Geodetic and Cartographic Law, art. 40a) | Główny Urząd Geodezji i Kartografii |
+| City art, ground of other places | loaded when a user builds one | as for Outdoor terrain (AWS Terrain Tiles) | Mapzen terrain tiles and their sources |
 | City art, other places | asked from `overpass-api.de` or `overpass.kumi.systems` when a user builds one | ODbL 1.0 | © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright) |
 | Live maps | loaded while the site is used, not part of these files | ODbL 1.0 (data), OpenMapTiles schema | [OpenFreeMap](https://openfreemap.org) [© OpenMapTiles](https://www.openmaptiles.org/) Data from [OpenStreetMap](https://www.openstreetmap.org/copyright) |
 | Place names | `search/data/` | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); turned into a search index | © [GeoNames](https://www.geonames.org/) |

@@ -6,10 +6,32 @@ import {
 import {
   CITY_STYLES, HIGHLIGHTS, DEFAULT_CITY, validateCity, cityData, cityStats, prepare, heightText, pickBuilding, shiftCity, viewOf,
 } from './city-scene.js';
+import { loadDemForFrame, sampleGridElev } from './topo.js';
 
 export const CITY_SIZES = { house: { name: 'House and neighbours', radius: 70 }, estate: { name: 'Housing estate or block', radius: 200 }, district: { name: 'District', radius: 420 } };
 const M_DEG = 111195.08;
 const $ = (id) => document.getElementById(id);
+
+/** The ground of a place of one's own, from the open terrain tiles also used by Topographic Art
+ *  (about 30 m, coarser than the packaged frames). null when they cannot be had: the ground is then level. */
+export async function liveTerrain(lat, lon, reach, signal, load = loadDemForFrame) {
+  const dLat = reach / M_DEG, dLon = reach / (M_DEG * Math.cos((lat * Math.PI) / 180));
+  let dem;
+  try { dem = await load({ west: lon - dLon, south: lat - dLat, east: lon + dLon, north: lat + dLat, cellWidthM: (2 * reach) / 96 }, signal, 96); } catch { return null; }
+  if (dem?.status !== 'ready') return null; // a grid with holes is not used
+  const step = 100, n = Math.ceil((reach * 10 * 2) / step) + 1, x0 = -Math.round((step * (n - 1)) / 2);
+  const heights = [];
+  for (let j = 0; j < n; j++) {
+    for (let i = 0; i < n; i++) {
+      const x = (x0 + i * step) / 10, y = (x0 + j * step) / 10;
+      const h = sampleGridElev(dem, Math.max(lat - dLat, Math.min(lat + dLat, lat + y / M_DEG)), Math.max(lon - dLon, Math.min(lon + dLon, lon + x / (M_DEG * Math.cos((lat * Math.PI) / 180)))));
+      if (!Number.isFinite(h)) return null;
+      heights.push(h);
+    }
+  }
+  const base = Math.floor(Math.min(...heights));
+  return { x0, y0: x0, step, nx: n, ny: n, base, z: heights.map((h) => Math.round((h - base) * 10)), source: 'AWS Terrain Tiles (about 30 m)', datum: 'approximate sea level' };
+}
 
 /** app: { city(), update(patch, { moving }), enter(city, words), leave(), centre() → [lat, lon], say(text), redraw() } */
 export function setupCity(app) {
@@ -74,6 +96,10 @@ export function setupCity(app) {
       let data = await fetchCity(lat, lon, reach, { signal: job.signal });
       if (building !== job) return;
       data = cropData(data, reach);
+      tell('Asking for the ground heights…');
+      const terrain = data.b.length ? await liveTerrain(data.o[0], data.o[1], reach, job.signal) : null;
+      if (building !== job) return;
+      if (terrain) data = { ...data, terrain, credits: ['Terrain: AWS Terrain Tiles (Mapzen; SRTM and other open sources)'] };
       if (!data.b.length) return tell('OpenStreetMap has no buildings mapped here. Nothing is made up; move the map and try again.', true);
       if (JSON.stringify(data).length > MAX_DATA_BYTES) return tell('This area is too dense to keep in one project. Choose a smaller size.', true);
       const city = validateCity({ ...DEFAULT_CITY, ...app.city(), lat, lon, radius: size.radius, selected: '', data: { own: data } });
@@ -82,7 +108,7 @@ export function setupCity(app) {
         const near = [...prepare(city.data.own).groups.values()].sort((a, b) => Math.hypot(a.cx, a.cy) - Math.hypot(b.cx, b.cy))[0];
         if (near) city.selected = near.id;
       }
-      tell('');
+      tell(terrain ? '' : 'The ground heights could not be loaded, so the ground is drawn level.', !terrain);
       app.enter(city, { title: size === CITY_SIZES.house ? 'Home' : 'Neighbourhood', subtitle: '', country: '' });
     } catch (err) {
       if (!job.signal.aborted) tell(`${err instanceof CityError ? err.message : 'The buildings could not be loaded.'} Your poster is unchanged.`, true);
@@ -153,8 +179,13 @@ export function setupCity(app) {
     for (const [id, on] of [['city-shadows', c.shadows], ['city-marks', c.marks], ['city-legend', c.legend]]) $(id).checked = on;
     const data = cityData(c);
     if (!data) return;
-    const st = cityStats(c, data), known = st.total ? Math.round((100 * (st.mapped + st.levels)) / st.total) : 0;
-    out('city-stats', `${st.total} buildings in the frame${st.parts ? ` (${st.parts} parts)` : ''}. Height: ${st.mapped} from data, ${st.levels} estimated from floors, ${st.unknown} unknown (${known}% covered). Data of ${data.asOf || 'unknown date'}.`);
+    const st = cityStats(c, data), known = st.total ? Math.round((100 * (st.surveyed + st.mapped + st.levels)) / st.total) : 0;
+    out('city-stats', `${st.total} buildings in the frame${st.parts ? ` (${st.parts} parts)` : ''}. Height: ${st.surveyed} surveyed, ${st.mapped} from OpenStreetMap, ${st.levels} estimated from floors, ${st.unknown} unknown (${known}% covered). ${st.roofs} with a roof shape. Data of ${data.asOf || 'unknown date'}.`);
+    out('city-limits', [
+      st.terrain ? `Ground: ${data.terrain.source}.` : 'No terrain data for this frame: the ground is drawn level.',
+      data.modelSource ? `Roofs and heights: ${data.modelSource}.` : 'Roofs follow OpenStreetMap tags where mapped, else they are flat.',
+      'Overhangs, roof windows below a metre and shadows of the terrain itself are not modelled.',
+    ].join(' '));
     const { groups } = prepare(data), g = groups.get(c.selected);
     // The list is the keyboard way to choose a building: named ones, the highest first.
     const key = `${data.o} ${data.b.length}`;
@@ -168,7 +199,7 @@ export function setupCity(app) {
     list.value = g ? g.id : '';
     $('city-selected').hidden = !g;
     if (g) {
-      out('city-selected-text', `${g.name || 'Building without a name'}: ${heightText(g)}.${g.rest ? ' Where it has no mapped parts it is drawn at the height of the whole.' : ''}`);
+      out('city-selected-text', `${g.name || 'Building without a name'}: ${heightText(g)}.${g.roofZ === null ? '' : ` Roof top at ${g.roofZ.toFixed(1)} m ${data.terrain?.datum || ''}`.trimEnd() + '.'} ${g.rest && g.roof !== 'surveyed' ? ' Where it has no mapped parts it is drawn at the height of the whole.' : ''}`);
       $('city-selected-link').href = `https://www.openstreetmap.org/${g.id[0] === 'w' ? 'way' : 'relation'}/${g.id.slice(1)}`;
     }
   }

@@ -49,6 +49,24 @@ export function heightOf(tags) {
   return { h, min, src };
 }
 
+export const ROOF_SHAPES = ['flat', 'gabled', 'hipped', 'pyramidal', 'skillion', 'half-hipped', 'gambrel', 'mansard', 'dome', 'onion', 'round', 'cone'];
+const COMPASS = { N: 0, NNE: 22, NE: 45, ENE: 67, E: 90, ESE: 112, SE: 135, SSE: 157, S: 180, SSW: 202, SW: 225, WSW: 247, W: 270, WNW: 292, NW: 315, NNW: 337 };
+
+/** The mapped roof: [shape, height in dm or 0, slope direction in degrees or -1, ridge across (0/1)], or
+ *  null for a flat or unmapped one. In OpenStreetMap "height" includes the roof; floors do not. */
+export function roofOf(tags) {
+  const shape = String(tags['roof:shape'] ?? '').trim().toLowerCase();
+  const at = ROOF_SHAPES.indexOf(shape);
+  if (at <= 0) return null;
+  let h = parseLength(tags['roof:height']);
+  if (!(h > 0 && h < 100)) {
+    const levels = Number(tags['roof:levels']);
+    h = levels > 0 && levels < 10 ? levels * LEVEL_M : 0;
+  }
+  const d = tags['roof:direction'], deg = Object.hasOwn(COMPASS, String(d).toUpperCase()) ? COMPASS[String(d).toUpperCase()] : Number(d);
+  return [at, Math.round(h * 10), d !== undefined && Number.isFinite(deg) ? ((Math.round(deg) % 360) + 360) % 360 : -1, tags['roof:orientation'] === 'across' ? 1 : 0];
+}
+
 /** Join the member ways of a relation into closed rings of [lat, lon]; open leftovers are dropped. */
 export function joinRings(ways) {
   const key = (p) => `${p[0].toFixed(7)},${p[1].toFixed(7)}`;
@@ -109,9 +127,11 @@ export function parseOverpass(json, lat, lon, radius) {
       if (tags.location === 'underground' || Number(tags.layer) < 0) continue;
       const rings = ringsOf(el).map(flat).filter((r) => r.length >= 6);
       if (!rings.length) continue;
-      const { h, min, src } = heightOf(tags);
+      let { h, min, src } = heightOf(tags);
+      const roof = roofOf(tags);
+      if (roof && src === HEIGHT_FROM_LEVELS) h += roof[1] / 10; // floors stop at the eaves
       const name = tidy(tags.name || [tags['addr:street'], tags['addr:housenumber']].filter(Boolean).join(' ')).slice(0, 60);
-      b.push([id, isBuilding ? 0 : 1, h === null ? null : Math.round(h * 10), src, Math.round(min * 10), name, rings]);
+      b.push([id, isBuilding ? 0 : 1, h === null ? null : Math.round(h * 10), src, Math.round(min * 10), name, rings, ...(roof ? [roof] : [])]);
     } else if (tags.highway && Object.hasOwn(ROADS, tags.highway) && el.type === 'way') {
       if (tags.tunnel && tags.tunnel !== 'no') continue;
       const line = flat(geom(el.geometry));
@@ -144,12 +164,44 @@ export function validateData(raw) {
     asOf: /^\d{4}-\d\d-\d\d$/.test(raw.asOf) ? raw.asOf : '',
     b: raw.b.map((e) => {
       if (!Array.isArray(e) || !/^[wr]\d{1,15}$/.test(e[0]) || ![0, 1].includes(e[1]) || ![0, 1, 2].includes(e[3])) bad();
-      return [e[0], e[1], height(e[2]), e[3], Number.isInteger(e[4]) && e[4] > 0 ? e[4] : 0, tidy(e[5]).slice(0, 60), rings(e[6])];
+      const r = e[7];
+      if (r !== undefined && !(Array.isArray(r) && r.length === 4 && r.every(Number.isInteger) && r[0] > 0 && r[0] < ROOF_SHAPES.length && r[1] >= 0 && r[1] < 1000)) bad();
+      return [e[0], e[1], height(e[2]), e[3], Number.isInteger(e[4]) && e[4] > 0 ? e[4] : 0, tidy(e[5]).slice(0, 60), rings(e[6]), ...(r ? [[...r]] : [])];
     }),
     roads: (Array.isArray(raw.roads) ? raw.roads : []).slice(0, 20000).map((e) => (Array.isArray(e) && [0, 1, 2, 3].includes(e[0]) && ints(e[1], 4) ? [e[0], [...e[1]]] : bad())),
     water: (Array.isArray(raw.water) ? raw.water : []).slice(0, 2000).map(rings),
     green: (Array.isArray(raw.green) ? raw.green : []).slice(0, 4000).map(rings),
+    ...(raw.terrain && { terrain: validTerrain(raw.terrain, bad) }),
+    ...(raw.model && { model: validModel(raw.model, rings, bad) }),
+    ...(Array.isArray(raw.credits) && { credits: raw.credits.slice(0, 6).map((c) => tidy(c).slice(0, 160)) }),
+    ...(typeof raw.modelSource === 'string' && { modelSource: tidy(raw.modelSource).slice(0, 160) }),
   };
+}
+
+export const MAX_TERRAIN_POINTS = 45000, MAX_FACETS = 40000;
+
+/** A grid of ground heights: z[row * nx + col] in dm above base (m); rows run south to north from (x0, y0). */
+function validTerrain(t, bad) {
+  const ok = t && [t.x0, t.y0, t.step, t.nx, t.ny].every(Number.isInteger) && t.step >= 10 && t.nx >= 2 && t.ny >= 2
+    && t.nx * t.ny <= MAX_TERRAIN_POINTS && Number.isFinite(t.base) && Array.isArray(t.z) && t.z.length === t.nx * t.ny
+    && t.z.every((v) => Number.isInteger(v) && v > -20000 && v < 100000);
+  if (!ok) bad();
+  return { x0: t.x0, y0: t.y0, step: t.step, nx: t.nx, ny: t.ny, base: t.base, z: [...t.z], source: tidy(t.source).slice(0, 160), datum: tidy(t.datum).slice(0, 40) };
+}
+
+/** Surveyed roofs: [building id, [[c, sx, sy, rings]]]; the top at (x, y) dm is c + (sx·x + sy·y) / 10000. */
+function validModel(model, rings, bad) {
+  let facets = 0;
+  if (!Array.isArray(model) || model.length > MAX_BUILDINGS) bad();
+  return model.map((e) => {
+    if (!Array.isArray(e) || !/^[wr]\d{1,15}$/.test(e[0]) || !Array.isArray(e[1])) bad();
+    facets += e[1].length;
+    if (facets > MAX_FACETS) bad();
+    return [e[0], e[1].map((f) => {
+      if (!Array.isArray(f) || ![f[0], f[1], f[2]].every((v) => Number.isInteger(v) && Math.abs(v) < 2e8)) bad();
+      return [f[0], f[1], f[2], rings(f[3])];
+    })];
+  });
 }
 
 /** Keep only what lies within reach metres of the data's centre (for a project file of reasonable size). */
