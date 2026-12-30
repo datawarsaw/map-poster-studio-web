@@ -68,7 +68,7 @@ export function setupLine(app) {
   if (!dialog) return null;
   const citySelect = $('liner-city'), modes = $('liner-modes'), find = $('liner-find'), lineSelect = $('liner-line');
   const dirSelect = $('liner-dir'), variantSelect = $('liner-variant'), fromSelect = $('liner-from'), toSelect = $('liner-to');
-  let index = null, city = null, entry = null, file = null, route = null, mode = '', turn = 0;
+  let index = null, city = null, entry = null, file = null, route = null, mode = '', turn = 0, touched = false;
 
   const say = (text, warn = false) => { note.textContent = text; note.classList.toggle('warn', warn); };
   const fill = (select, options, value) => {
@@ -175,12 +175,14 @@ export function setupLine(app) {
     dialog.returnTo = opener;
     if (!dialog.open) dialog.showModal();
     if (!index) say('Opening the transit library…');
+    touched = false;
     try {
       const next = await library.index();
       const changed = !index || JSON.stringify(Object.values(next.cities).map((c) => c.version)) !== JSON.stringify(Object.values(index.cities).map((c) => c.version));
       index = next;
       const same = line && line.city === citySelect.value && line.variant === variantSelect.value && String(line.from) === fromSelect.value && String(line.to) === toSelect.value;
-      if (changed || (line && !same)) {
+      // a choice made while the index was on its way is not to be undone
+      if (!(touched && city) && (changed || (line && !same))) {
         fill(citySelect, Object.entries(index.cities).map(([key, c]) => [key, c.name]), line?.city);
         await pickCity(line ? { mode: line.mode, route: line.route, dir: line.dir, variant: line.variant, from: line.from, to: line.to } : {});
       } else say('');
@@ -211,6 +213,7 @@ export function setupLine(app) {
     }
   }
 
+  for (const type of ['input', 'change']) dialog.addEventListener(type, (e) => { if (e.target.id !== 'liner-orient') touched = true; }, true);
   citySelect.addEventListener('change', () => pickCity());
   modes.addEventListener('change', (e) => pickMode(e.target.value));
   find.addEventListener('input', () => { listLines(lineSelect.value); if (lineSelect.value !== (route?.id || '')) pickLine(); });
