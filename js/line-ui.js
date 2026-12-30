@@ -176,13 +176,14 @@ export function setupLine(app) {
     if (!dialog.open) dialog.showModal();
     if (!index) say('Opening the transit library…');
     touched = false;
+    const had = Boolean(index); // before the first index there is nothing to choose from
     try {
       const next = await library.index();
       const changed = !index || JSON.stringify(Object.values(next.cities).map((c) => c.version)) !== JSON.stringify(Object.values(index.cities).map((c) => c.version));
       index = next;
       const same = line && line.city === citySelect.value && line.variant === variantSelect.value && String(line.from) === fromSelect.value && String(line.to) === toSelect.value;
       // a choice made while the index was on its way is not to be undone
-      if (!(touched && city) && (changed || (line && !same))) {
+      if (!(touched && had) && (changed || (line && !same))) {
         fill(citySelect, Object.entries(index.cities).map(([key, c]) => [key, c.name]), line?.city);
         await pickCity(line ? { mode: line.mode, route: line.route, dir: line.dir, variant: line.variant, from: line.from, to: line.to } : {});
       } else say('');
