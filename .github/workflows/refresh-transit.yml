@@ -8,9 +8,9 @@ on:
   workflow_dispatch:
     inputs:
       scenario:
-        description: live publishes; the others are rehearsals that never publish
+        description: live publishes; pipeline sends an empty commit the whole way; the others never publish
         type: choice
-        options: [live, unchanged, change, corrupt, shrunk]
+        options: [live, unchanged, change, corrupt, shrunk, pipeline]
         default: live
       rollback:
         description: take back the last published data and hold further publishing (transit/HOLD)
@@ -61,15 +61,21 @@ jobs:
           git add transit
           echo "MESSAGE=data(transit): roll back $last and hold" >> "$GITHUB_ENV"
           echo "PUBLISH=true" >> "$GITHUB_ENV"
+      - name: rehearse publishing and alerting with an empty commit (no data is changed)
+        if: env.SCENARIO == 'pipeline' && !inputs.rollback
+        run: |
+          gh issue create --title 'Transit data refresh needs attention' --body "Rehearsal of the alert; it closes itself when this run succeeds: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+          echo "PUBLISH=true" >> "$GITHUB_ENV"
+          echo "MESSAGE=chore(transit): rehearse the publication path, no data change" >> "$GITHUB_ENV"
       - name: download, build and judge
         id: refresh
-        if: ${{ !inputs.rollback }}
+        if: ${{ !inputs.rollback && inputs.scenario != 'pipeline' }}
         continue-on-error: true
         run: |
           keep=""; [ "$SCENARIO" = change ] && keep=--keep
           python tools/refresh_transit.py --scenario "$SCENARIO" $keep --report refresh-report.json
       - name: anything to publish
-        if: ${{ !inputs.rollback }}
+        if: ${{ !inputs.rollback && inputs.scenario != 'pipeline' }}
         run: |
           if [ -n "$(git status --porcelain transit)" ]; then
             echo "PUBLISH=true" >> "$GITHUB_ENV"
@@ -88,12 +94,12 @@ jobs:
           cp sw.js /tmp/sw.js && python3 tools/stamp.py . && diff /tmp/sw.js sw.js
           test -z "$(git status --porcelain -- . ':!transit' ':!refresh-report.json')"
       - name: commit, and wait for the tests workflow on that very commit
-        if: env.PUBLISH == 'true' && env.SCENARIO == 'live'
+        if: env.PUBLISH == 'true' && (env.SCENARIO == 'live' || env.SCENARIO == 'pipeline')
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add -A transit
-          git commit -m "$MESSAGE"
+          git commit --allow-empty -m "$MESSAGE"
           sha=$(git rev-parse HEAD)
           echo "SHA=$sha" >> "$GITHUB_ENV"
           git push --force origin HEAD:refs/heads/data/transit-refresh
@@ -106,14 +112,14 @@ jobs:
           test -n "$run"
           gh run watch "$run" --exit-status --interval 20
       - name: publish (main, then Pages)
-        if: env.PUBLISH == 'true' && env.SCENARIO == 'live'
+        if: env.PUBLISH == 'true' && (env.SCENARIO == 'live' || env.SCENARIO == 'pipeline')
         run: |
           # a fast-forward only: if main moved meanwhile this fails, and the next run starts from the new main
           git push origin "$SHA:refs/heads/main"
           gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds" --jq .status
       - name: check both sites serve it
         id: live
-        if: env.PUBLISH == 'true' && env.SCENARIO == 'live'
+        if: env.PUBLISH == 'true' && (env.SCENARIO == 'live' || env.SCENARIO == 'pipeline')
         run: |
           python tools/check_live.py "$PAGES_URL" --wait 900
           python tools/check_live.py "$SITE_URL" --wait 900
@@ -137,7 +143,7 @@ jobs:
         if: steps.refresh.outcome == 'failure'
         run: exit 1
       - name: tell, or clear, the standing alert
-        if: always() && env.SCENARIO == 'live'
+        if: always() && (env.SCENARIO == 'live' || env.SCENARIO == 'pipeline')
         run: |
           title='Transit data refresh needs attention'
           open=$(gh issue list --state open --search "in:title \"$title\"" --json number --jq '.[0].number')

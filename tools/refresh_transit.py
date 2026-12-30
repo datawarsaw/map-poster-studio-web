@@ -10,7 +10,7 @@ sound and worth publishing. A city that fails keeps its last good set.
 Exit codes: 0 all well (published or nothing to publish), 1 something needs a person.
 The rehearsals never leave the repository's transit/ changed unless --keep is given.
 """
-import argparse, csv, datetime as dt, hashlib, io, json, os, shutil, sys, tempfile, zipfile
+import argparse, csv, datetime as dt, hashlib, io, json, os, shutil, sys, tempfile, time, zipfile
 from pathlib import Path
 
 import build_transit_data as build
@@ -118,10 +118,22 @@ def renamed(n, row):
     return {**row, "stop_name": row["stop_name"] + " (test)"} if n % 100 == 0 else row
 
 
+def fetch(url, target, offline, tries=4):
+    """A server's passing trouble is no reason to lose a day: try again, later each time."""
+    for attempt in range(1, tries + 1):
+        try:
+            return build.download(url, target, offline)
+        except (OSError, SystemExit) as err:  # HTTP and connection errors, a download cut short
+            if attempt == tries:
+                raise
+            note("warning", f"download of {url} failed ({err}); attempt {attempt + 1} follows")
+            time.sleep(30 * attempt)
+
+
 def candidate(key, cfg, cache, work, scenario, published):
     """Download and build one city into work/. None when the feed is the one already published."""
     zpath = cache / f"{key}.zip"
-    meta = build.download(cfg["url"], zpath, scenario == "unchanged" and zpath.exists())
+    meta = fetch(cfg["url"], zpath, scenario == "unchanged" and zpath.exists())
     if scenario in ("corrupt", "shrunk", "change"):  # spoil a copy, never the cache
         spoilt = work / f"{key}.zip"
         shutil.copyfile(zpath, spoilt)
@@ -160,7 +172,7 @@ def refresh(root=ROOT, cache=None, scenario="live", keep=True, today=None, make=
             try:
                 if scenario == "unchanged":
                     new = None
-                    build.download(cfg["url"], cache / f"{key}.zip", (cache / f"{key}.zip").exists())
+                    fetch(cfg["url"], cache / f"{key}.zip", (cache / f"{key}.zip").exists())
                 else:
                     new = make(key, cfg, cache, work, scenario, old)
                 if new is None:
