@@ -6,15 +6,21 @@
 import { routeLines } from './route.js';
 import { profileRuns } from './travel-story.js';
 import { layoutPlaceLabels } from './places.js';
+import { ART_HEIGHT, ART_TRAINS, ART_VARIANTS, drawTrainArt } from './rail-art.js';
 
 export const SILHOUETTES = { none: 'No train', sleeper: 'Night train', highspeed: 'High-speed train', panoramic: 'Panoramic train' };
 export const RAIL_TEXT = { name: 60, number: 24, operator: 48, caption: 90 };
 export const MAX_STATIONS = 80;
 const MAX_PROFILE = 2400, STATION_NAME = 48;
 export const EXAMPLES = { 'santa-claus': 'Santa Claus Express', pendolino: 'Pendolino', glacier: 'Glacier Express' };
+/** The historical editions, each researched for one year (rail/history/<id>.json). */
+export const EDITIONS = { 'orient-express-1883': 'Orient Express 1883', 'flying-scotsman-1928': 'Flying Scotsman 1928', 'tee-gottardo-1961': 'TEE Gottardo 1961', 'luxtorpeda-1936': 'Luxtorpeda 1936' };
 const CLOCKS = { timetable: 'timetable', measured: 'running times' };
 const HEIGHTS = { measured: 'measured in the file', estimated: 'estimated from a terrain model' };
 const GEOMETRY = ['track', 'none']; // 'none': only stations are known, so no line is drawn
+/** What a part of a historical journey's line is, and what the key under the map calls it. */
+export const LINE_KINDS = { rail: 'Rail, on today\u2019s track', approx: 'Reconstruction', link: 'Link, course not mapped', ferry: 'Ferry', sea: 'Sea passage, schematic' };
+const MAX_PARTS = 40;
 
 export class RailError extends Error { name = 'RailError'; }
 const bad = (why) => { throw new RailError(why); };
@@ -34,7 +40,31 @@ export function validateRail(raw, { strict = false } = {}) {
   const stations = [];
   for (const s of raw.stations) {
     if (!isObj(s) || num(s.lat, -85.001, 85.001) === null || num(s.lon, -180, 180) === null) return fail();
-    stations.push({ name: tidy(s.name, STATION_NAME), lat: s.lat, lon: s.lon, km: num(s.km, 0, 40000), a: clock(s.a), d: clock(s.d) });
+    const today = tidy(s.today, STATION_NAME), note = tidy(s.note, 60);
+    stations.push({ name: tidy(s.name, STATION_NAME), lat: s.lat, lon: s.lon, km: num(s.km, 0, 40000), a: clock(s.a), d: clock(s.d),
+      ...(s.pass === true && { pass: true }), ...(s.off === true && { off: true }), ...(today && { today }), ...(note && { note }) });
+  }
+  // A historical edition: its year and rolling stock, what each part of the line is, and its illustration.
+  const extra = {};
+  if (raw.history !== undefined && raw.history !== null) {
+    const h = raw.history;
+    if (!isObj(h) || !Number.isInteger(h.year) || h.year < 1800 || h.year > 2100) return fail();
+    extra.history = {
+      id: tidy(h.id, 40), year: h.year, rolling: tidy(h.rolling, 120), timing: tidy(h.timing, 110), distance: h.distance === 'published' ? 'published' : 'mapped',
+      credit: (Array.isArray(h.credit) ? h.credit : []).slice(0, 3).map((c) => tidy(c, 150)).filter(Boolean),
+    };
+  }
+  if (raw.kinds !== undefined && raw.kinds !== null) {
+    if (!Array.isArray(raw.kinds) || raw.kinds.length > MAX_PARTS || !raw.kinds.every((k) => Object.hasOwn(LINE_KINDS, k))) return fail();
+    extra.kinds = [...raw.kinds];
+  }
+  if (raw.spans !== undefined && raw.spans !== null) {
+    if (!Array.isArray(raw.spans) || raw.spans.length > MAX_PARTS || !raw.spans.every((s) => Array.isArray(s) && s.length === 3 && num(s[0], 0, 40000) !== null && num(s[1], s[0], 40000) !== null && Object.hasOwn(LINE_KINDS, s[2]))) return fail();
+    extra.spans = raw.spans.map((s) => [s[0], s[1], s[2]]);
+  }
+  if (raw.art !== undefined && raw.art !== null) {
+    if (!isObj(raw.art) || !ART_TRAINS.includes(raw.art.train) || !Object.hasOwn(ART_VARIANTS, raw.art.variant)) return fail();
+    extra.art = { train: raw.art.train, variant: raw.art.variant };
   }
   const profile = Array.isArray(raw.profile) && raw.profile.length >= 2 && raw.profile.length <= MAX_PROFILE
     && raw.profile.every((p) => Array.isArray(p) && p.length === 2 && Number.isFinite(p[0]) && num(p[1], -500, 9000) !== null) ? raw.profile.map((p) => [p[0], p[1]]) : null;
@@ -49,7 +79,7 @@ export function validateRail(raw, { strict = false } = {}) {
     date: /^\d{4}-(0[1-9]|1[0-2])-(0[1-9]|[12]\d|3[01])$/.test(raw.date) ? raw.date : '',
     caption: tidy(raw.caption, RAIL_TEXT.caption),
     silhouette: Object.hasOwn(SILHOUETTES, raw.silhouette) ? raw.silhouette : 'none',
-    variant: tidy(raw.variant, 200),
+    variant: tidy(raw.variant, 600),
     stations,
     distanceM: num(raw.distanceM, 0, 4e7),
     durationMin: num(raw.durationMin, 1, 60 * 24 * 14),
@@ -60,6 +90,7 @@ export function validateRail(raw, { strict = false } = {}) {
     geometry: GEOMETRY.includes(raw.geometry) ? raw.geometry : 'none',
     sources,
     show: { stations: show.stations !== false, times: show.times !== false, profile: show.profile !== false },
+    ...extra,
   };
 }
 
@@ -136,8 +167,24 @@ export const dateText = (iso) => (iso ? `${Number(iso.slice(8))} ${MONTHS[Number
 export const durationText = (min) => (min ? `${min >= 60 ? `${Math.floor(min / 60)} h ` : ''}${min % 60} min` : '');
 export const headText = (r) => [r.number, r.operator, dateText(r.date)].filter(Boolean).join('  ·  ');
 
+const thousands = (n) => String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ' ');
+const kmOf = (spans, water) => spans.filter(([, , k]) => (k === 'ferry' || k === 'sea') === water).reduce((n, [a, b]) => n + b - a, 0);
+/** A historical edition quotes a published distance, or says it measured today's map, and keeps the printed timetable's words. */
+function historyStats(rail, timed = true) {
+  const h = rail.history, parts = [];
+  if (h.distance === 'published' && rail.distanceM) parts.push(`${thousands(Math.round(rail.distanceM / 1000))} km`);
+  else if (rail.spans?.length) {
+    const land = kmOf(rail.spans, false), water = kmOf(rail.spans, true);
+    parts.push(`about ${thousands(Math.round(land / 10) * 10)} km of line, measured on today\u2019s map`);
+    if (water) parts.push(`${thousands(Math.round(water / 10) * 10)} km by water`);
+  }
+  if (timed && h.timing) parts.push(h.timing);
+  return parts.join('  \u00b7  ');
+}
+
 /** Distance, time and clock times, each only when known, each saying where it is from. */
 export function statsText(rail) {
+  if (rail.history) return historyStats(rail);
   const first = rail.stations[0], last = rail.stations.at(-1), parts = [];
   if (rail.distanceM) parts.push(`${(rail.distanceM / 1000).toFixed(rail.distanceM < 100000 ? 1 : 0)} km of track`);
   if (rail.durationMin) parts.push(durationText(rail.durationMin));
@@ -155,26 +202,36 @@ export const railCredits = (rail) => (rail ? rail.sources.map((s) => [s.name, s.
 
 /* ---------- the card under the map ---------- */
 
-// Heights of the card's rows, in the page unit, before any fitting.
-const ROW = { pad: 1.6, head: 5, line: 10.5, stats: 3.4, profile: 10, caption: 3.6, source: 1.7 };
+// Heights of the card's rows, in the page unit, before any fitting. A historical edition sets larger small print.
+const ROW = { pad: 1.6, head: 5, line: 10.5, stats: 3.4, timing: 3, profile: 10, caption: 3.6, source: 1.7, key: 3, rolling: 2.8, credit: 2.1 };
+const shown = (rail) => rail.stations.filter((s) => !s.off);
+const artOn = (rail) => Boolean(rail.art && rail.art.variant !== 'none');
+/** The lines of small print at the foot of the card. */
+const credits = (rail) => (rail.history?.credit.length ? rail.history.credit : railCredits(rail));
 const rows = (rail) => [
   ['head', headText(rail) || rail.silhouette !== 'none'],
-  ['line', rail.show.stations && rail.stations.length > 1 && rail.stations.some((s) => s.name)], // a diagram of unnamed points says nothing
-  ['stats', statsText(rail)],
+  ['art', artOn(rail)],
+  ['line', rail.show.stations && shown(rail).length > 1 && shown(rail).some((s) => s.name)], // a diagram of unnamed points says nothing
+  ['stats', rail.history ? historyStats(rail, false) : statsText(rail)],
+  ['timing', rail.history?.timing],
+  ['key', rail.kinds?.some((k) => k !== 'rail')],
+  ['rolling', rail.history?.rolling],
   ['profile', rail.show.profile && rail.profile],
   ['caption', rail.caption],
-  ...rail.sources.map((_, i) => [`source${i}`, true]),
+  ...credits(rail).map((_, i) => [`source${i}`, true]),
 ].filter(([, on]) => on).map(([name]) => name);
-const heightOf = (name) => ROW[name] ?? ROW.source;
+const heightOf = (name, rail) => (name === 'art' ? ART_HEIGHT[rail.art.variant] + 1 : name === 'key' ? Math.ceil(new Set(rail.kinds).size / 2) * ROW.key
+  : ROW[name] ?? (rail.history ? ROW.credit : ROW.source));
 
 /** The card's height and how much its rows are squeezed to leave the map its room. */
 export function railCard(rail, u, mapH, width = Infinity, beside = false) {
   const names = rows(rail);
   if (!names.length) return null;
-  const natural = (names.reduce((n, name) => n + heightOf(name), 0) + 2 * ROW.pad) * u;
+  const natural = (names.reduce((n, name) => n + heightOf(name, rail), 0) + 2 * ROW.pad) * u;
   // Under the map the card takes under half the window; beside it, it may grow to fill its column. Its rows
   // are laid out for about 56 units of width.
-  const k = beside ? Math.min(1.35, (mapH * 0.94) / natural, width / (56 * u)) : Math.min(1, (mapH * 0.46) / natural, width / (64 * u));
+  // An illustrated card may take a little more, so that its small print stays readable.
+  const k = beside ? Math.min(1.35, (mapH * 0.94) / natural, width / (56 * u)) : Math.min(1, (mapH * (artOn(rail) ? 0.56 : 0.46)) / natural, width / (64 * u));
   return { h: natural * k, k, rows: names };
 }
 
@@ -236,14 +293,18 @@ function silhouette(pen, kind, x, y, w, color, paper) {
 
 /** The stations on a straight diagram, spaced as along the track when their places are known. */
 function stationLine(pen, rail, x, y, w, u, T, helpers) {
-  const list = rail.stations, placed = list.every((s) => s.km !== null) && list.at(-1).km > list[0].km;
+  const list = shown(rail), placed = list.every((s) => s.km !== null) && list.at(-1).km > list[0].km;
   const at = list.map((s, i) => x + w * (placed ? (s.km - list[0].km) / (list.at(-1).km - list[0].km) : i / (list.length - 1)));
-  const mid = y + 5 * u, size = 1.35 * u, small = 1.05 * u, ends = [0, list.length - 1];
-  pen.M(x, mid); pen.L(x + w, mid); pen.stroke(T.accent, 0.5 * u);
+  const big = rail.history ? 1.18 : 1, mid = y + 5 * u, size = 1.35 * big * u, small = 1.05 * big * u, ends = [0, list.length - 1];
+  if (placed && rail.spans?.length) {
+    // Each part of the line in its own manner, clipped to the stations that are shown.
+    const span = list.at(-1).km - list[0].km, px = (km) => x + w * Math.max(0, Math.min(1, (km - list[0].km) / span));
+    for (const [from, to, kind] of rail.spans) if (px(to) > px(from)) strokeKind(pen, [[px(from), mid], [px(to), mid]], kind, T, u * 0.8);
+  } else { pen.M(x, mid); pen.L(x + w, mid); pen.stroke(T.accent, 0.5 * u); }
   const when = (s, i) => (rail.show.times && rail.clock ? (i === 0 ? s.d : i === list.length - 1 ? s.a : s.d || s.a) : '');
   // Names go alternately above and below; the two ends first, then whoever still has room.
   const taken = [[], []];
-  const order = [...ends, ...list.map((_, i) => i).slice(1, -1).sort((a, b) => dwell(list[b]) - dwell(list[a]) || a - b)];
+  const order = [...ends, ...list.map((_, i) => i).slice(1, -1).sort((a, b) => Number(Boolean(list[a].pass)) - Number(Boolean(list[b].pass)) || Number(Boolean(list[b].a || list[b].d)) - Number(Boolean(list[a].a || list[a].d)) || dwell(list[b]) - dwell(list[a]) || a - b)];
   for (const i of order) {
     const s = list[i];
     if (!s.name) continue;
@@ -262,7 +323,7 @@ function stationLine(pen, rail, x, y, w, u, T, helpers) {
     }
   }
   list.forEach((s, i) => {
-    const r = (ends.includes(i) ? 0.95 : 0.55) * u;
+    const r = (ends.includes(i) ? 0.95 : s.pass ? 0.4 : 0.55) * u;
     disc(pen, at[i], mid, r); pen.fill(T.bg);
     disc(pen, at[i], mid, r); pen.stroke(T.text, 0.2 * u);
   });
@@ -281,12 +342,17 @@ export function drawRailCard(pen, rail, L, T, helpers) {
   let y = card.y + ROW.pad * u;
   rect(pen, x, card.y, w, 0.16 * L.u); pen.fill(T.text);
   for (const row of card.rows) {
-    if (row === 'head') {
+    if (row === 'art') {
+      drawTrainArt(pen, rail.art, { x: left, y: y + 0.3 * u, w: inner, h: ART_HEIGHT[rail.art.variant] * u }, T, u, helpers, rail.history?.year || rail.date.slice(0, 4));
+    } else if (row === 'key') drawKey(pen, rail, left, y, inner, u, T, helpers);
+    else if (row === 'rolling') write(pen, helpers, rail.history.rolling, left, y + 2 * u, 1.45 * u, T.text, 0, inner);
+    else if (row === 'head') {
       const art = rail.silhouette === 'none' ? 0 : Math.min(30 * u, inner * 0.34);
       write(pen, helpers, headText(rail), left, y + 3.4 * u, 2.2 * u, T.text, 0, inner - art - 2 * u);
       if (art) silhouette(pen, rail.silhouette, left + inner - art, y + 4.2 * u - 0.16 * art, art, T.text, T.bg);
     } else if (row === 'line') stationLine(pen, rail, left, y, inner, u, T, helpers);
-    else if (row === 'stats') write(pen, helpers, statsText(rail), left, y + 2.5 * u, 1.75 * u, T.text, 0, inner);
+    else if (row === 'stats') write(pen, helpers, rail.history ? historyStats(rail, false) : statsText(rail), left, y + 2.5 * u, 1.75 * u, T.text, 0, inner);
+    else if (row === 'timing') write(pen, helpers, rail.history.timing, left, y + 2 * u, 1.55 * u, T.text, 0, inner);
     else if (row === 'profile') {
       const total = rail.profile.at(-1)[0] || 1;
       const hs = rail.profile.map((p) => p[1]), lo = Math.min(...hs), span = Math.max(50, Math.max(...hs) - lo);
@@ -309,18 +375,80 @@ export function drawRailCard(pen, rail, L, T, helpers) {
         pen.M(px, base); pen.L(px, base + 0.7 * u); pen.stroke(T.text, 0.14 * u);
       }
     } else if (row === 'caption') write(pen, helpers, rail.caption, x + w / 2, y + 2.7 * u, 1.9 * u, T.text, 0.5, inner);
-    else write(pen, helpers, railCredits(rail)[Number(row.slice(6))], left, y + 1.3 * u, 1.05 * u, T.text, 0, inner);
-    y += heightOf(row) * u;
+    else write(pen, helpers, credits(rail)[Number(row.slice(6))], left, y + (rail.history ? 1.6 : 1.3) * u, (rail.history ? 1.35 : 1.05) * u, T.text, 0, inner);
+    y += heightOf(row, rail) * u;
   }
+}
+
+/* ---------- the parts of a historical line ---------- */
+
+/** Dashes of [on, off] along a polyline of page points; the pattern runs on round the corners. */
+export function dashes(points, on, off) {
+  const out = [];
+  let phase = 0, piece = null;
+  for (let i = 1; i < points.length; i++) {
+    const [ax, ay] = points[i - 1], [bx, by] = points[i], len = Math.hypot(bx - ax, by - ay);
+    const at = (d) => [ax + ((bx - ax) * d) / len, ay + ((by - ay) * d) / len];
+    for (let d = 0; d < len;) {
+      const inked = phase < on, take = Math.min((inked ? on : on + off) - phase, len - d);
+      if (inked) {
+        if (!piece) out.push(piece = [at(d)]);
+        piece.push(at(d + take));
+      }
+      d += take; phase += take;
+      if (phase >= on - 1e-9) piece = null;
+      if (phase >= on + off - 1e-9) phase = 0;
+    }
+  }
+  return out;
+}
+
+/** One part of the line: solid for track, dashed for what is reconstructed, dotted over water. */
+function strokeKind(pen, points, kind, T, u) {
+  const run = (lines) => { for (const l of lines) l.forEach(([x, y], i) => (i ? pen.L(x, y) : pen.M(x, y))); };
+  if (kind === 'rail') { run([points]); pen.stroke(T.accent, 0.72 * u); } else if (kind === 'approx') { run(dashes(points, 1.8 * u, 0.9 * u)); pen.stroke(T.accent, 0.72 * u); }
+  else if (kind === 'link') { run(dashes(points, 0.7 * u, 0.9 * u)); pen.stroke(T.accent, 0.5 * u); }
+  else if (kind === 'sea') { run(dashes(points, 2.6 * u, 1.2 * u)); pen.stroke(T.text, 0.34 * u); } else {
+    for (const l of dashes(points, 0.01 * u, 1.1 * u)) disc(pen, l[0][0], l[0][1], 0.34 * u);
+    pen.fill(T.text);
+  }
+}
+
+/** The line of a historical journey, part by part, in place of the plain route. parts: arrays of [lat, lon]. */
+export function drawRailParts(pen, rail, parts, u, T, project) {
+  const eps = Math.max(pen.eps || 0, 0.02 * u);
+  const paths = parts.map((line) => {
+    const out = [];
+    line.forEach(([lat, lon], i) => {
+      const p = project(lat, lon), last = out.at(-1);
+      if (!last || i === line.length - 1 || Math.abs(p.x - last[0]) + Math.abs(p.y - last[1]) >= eps) out.push([p.x, p.y]);
+    });
+    return out;
+  });
+  for (const path of paths) { path.forEach(([x, y], i) => (i ? pen.L(x, y) : pen.M(x, y))); }
+  pen.stroke(T.bg, 1.35 * u);
+  paths.forEach((path, i) => strokeKind(pen, path, rail.kinds[i] || 'link', T, u));
+}
+
+/** The key: only the manners of line this journey has. */
+function drawKey(pen, rail, x, y, w, u, T, helpers) {
+  const kinds = Object.keys(LINE_KINDS).filter((k) => rail.kinds.includes(k));
+  const size = 1.35 * u, sample = 4.5 * u;
+  kinds.forEach((k, i) => { // two columns, so that the card knows its height before any lettering is measured
+    const at = x + (i % 2) * (w / 2), mid = y + 1.5 * u + Math.floor(i / 2) * ROW.key * u;
+    strokeKind(pen, [[at, mid], [at + sample, mid]], k, T, u);
+    write(pen, helpers, LINE_KINDS[k], at + sample + 0.8 * u, mid + 0.5 * u, size, T.text, 0, w / 2 - sample - 2 * u);
+  });
 }
 
 /** The stations on the map: a ring on every one, names for the two ends and whatever else fits. */
 export function drawRailStations(pen, rail, map, u, T, project, helpers) {
   if (!rail?.stations.length || !rail.show.stations) return;
+  const list = shown(rail);
   const inside = (p) => p.x > map.x && p.x < map.x + map.w && p.y > map.y && p.y < map.y + map.h;
-  const points = rail.stations.map((s, i) => ({ s, i, ...project(s.lat, s.lon), end: i === 0 || i === rail.stations.length - 1 })).filter(inside);
+  const points = list.map((s, i) => ({ s, i, ...project(s.lat, s.lon), end: i === 0 || i === list.length - 1 })).filter(inside);
   const items = [], sets = new Map();
-  for (const p of [...points].sort((a, b) => Number(b.end) - Number(a.end) || dwell(b.s) - dwell(a.s) || a.i - b.i)) {
+  for (const p of [...points].sort((a, b) => Number(b.end) - Number(a.end) || Number(Boolean(a.s.pass)) - Number(Boolean(b.s.pass)) || dwell(b.s) - dwell(a.s) || a.i - b.i)) {
     if (!p.s.name || (!p.end && items.length >= 12)) continue;
     const size = (p.end ? 2 : 1.45) * u, set = helpers.setLine(helpers.face, p.s.name, 0.02);
     items.push({ id: String(p.i), mx: p.x, my: p.y, r: 1.2 * u, w: set.width * size + 1.8 * u, h: size * 1.6 });
@@ -334,7 +462,7 @@ export function drawRailStations(pen, rail, map, u, T, project, helpers) {
     pen.fill(T.text);
   }
   for (const p of points) {
-    const r = (p.end ? 1.1 : 0.6) * u;
+    const r = (p.end ? 1.1 : p.s.pass ? 0.45 : 0.6) * u;
     disc(pen, p.x, p.y, r); pen.fill(T.bg);
     disc(pen, p.x, p.y, r); pen.stroke(T.accent, (p.end ? 0.42 : 0.3) * u);
   }

@@ -136,6 +136,14 @@
           <button type="button" id="rail-open-pendolino">Pendolino</button>
           <button type="button" id="rail-open-glacier">Glacier Express</button>
         </div>
+        <h3 class="rail-sub" id="h-rail-history">Historic journeys</h3>
+        <p class="note" id="rail-history-about">Four journeys as they ran in one year, with their trains drawn for this studio. Dashed lines are reconstructions.</p>
+        <div class="pair" role="group" aria-labelledby="h-rail-history">
+          <button type="button" id="rail-open-orient-express-1883">Orient Express 1883</button>
+          <button type="button" id="rail-open-flying-scotsman-1928">Flying Scotsman 1928</button>
+          <button type="button" id="rail-open-luxtorpeda-1936">Luxtorpeda 1936</button>
+          <button type="button" id="rail-open-tee-gottardo-1961">TEE Gottardo 1961</button>
+        </div>
         <div class="pair">
           <button type="button" id="rail-import" aria-describedby="rail-about">Import GPX / KML / GeoJSON…</button>
           <button type="button" id="rail-gtfs" aria-describedby="rail-about">Choose a train from GTFS ZIP…</button>
@@ -146,13 +154,14 @@
         <div class="story-box" id="rail-editor" hidden>
           <p class="story-coords-val" id="rail-info"></p>
           <p class="note" id="rail-variant"></p>
+          <label class="field" id="rail-art-field" hidden><span>Train illustration</span><select id="rail-art"></select></label>
           <div class="pair">
             <label class="field"><span>Train number</span><input id="rail-number" type="text" maxlength="24" autocomplete="off"></label>
             <label class="field"><span>Operator</span><input id="rail-operator" type="text" maxlength="48" autocomplete="off"></label>
           </div>
           <div class="pair">
             <label class="field"><span>Date of travel</span><input id="rail-date" type="date"></label>
-            <label class="field"><span>Train silhouette</span><select id="rail-silhouette"></select></label>
+            <label class="field" id="rail-silhouette-field"><span>Train silhouette</span><select id="rail-silhouette"></select></label>
           </div>
           <label class="field"><span>Your caption</span><input id="rail-caption" type="text" maxlength="90" autocomplete="off" placeholder="For example: our first night train north"></label>
           <div class="checks">
@@ -160,7 +169,7 @@
             <label class="check"><input id="rail-show-times" type="checkbox"><span>Times at stations</span></label>
             <label class="check"><input id="rail-show-profile" type="checkbox"><span>Height profile</span></label>
           </div>
-          <details><summary>Stations in order</summary><ol id="rail-stations"></ol></details>
+          <details><summary>Stations in order</summary><p class="note">Rename a station, or untick it to leave it off the poster.</p><ol id="rail-stations"></ol></details>
           <details><summary>Sources and licences</summary><ul id="rail-sources"></ul></details>
           <div class="pair">
             <button type="button" id="rail-fit">Fit in frame</button>

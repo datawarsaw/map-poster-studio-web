@@ -11,7 +11,7 @@ import { computeOutdoorMetrics, outdoorCard, drawOutdoorProfile, drawOutdoorSeri
 import { drawRoute, routeLines } from './route.js';
 import { drawTransit } from './transit.js';
 import { recolour, GROUPS } from './style.js';
-import { railCard, drawRailCard, drawRailStations, railCredits } from './rail.js';
+import { railCard, drawRailCard, drawRailStations, drawRailParts, railCredits } from './rail.js';
 import { drawBasemap, BASEMAP_CREDIT } from './rail-base.js';
 import { drawCity, cityData, CITY_STYLES, HIGHLIGHTS } from './city-scene.js';
 
@@ -551,7 +551,14 @@ function drawMap(pen, state, data, map, view, T, pageW, right = map.x + map.w) {
     pen.stroke(T.water, 0.22 * layout(state).u);
   }
   if (state.transit) drawTransit(pen, state.transit, { origin: data.meta.origin, X, Y, k, v, u: layout(state).u, T });
-  if (state.route) drawRoute(pen, state.route, { origin: data.meta.origin, X, Y, k, v, u: layout(state).u, T });
+  // A historical edition draws its line part by part: track, reconstruction, ferry and sea differ.
+  const parts = state.route && state.rail?.kinds ? routeLines(state.route) : null;
+  if (parts && parts.length === state.rail.kinds.length) {
+    drawRailParts(pen, state.rail, parts, Lnow.u, T, (lat, lon) => {
+      const [wx, wy] = fromLatLon(data.meta.origin, lat, lon);
+      return { x: wx * k + X, y: Y - wy * k };
+    });
+  } else if (state.route) drawRoute(pen, state.route, { origin: data.meta.origin, X, Y, k, v, u: layout(state).u, T });
   if (state.rail) {
     drawRailStations(pen, state.rail, map, Lnow.u, T, (lat, lon) => {
       const [wx, wy] = fromLatLon(data.meta.origin, lat, lon);

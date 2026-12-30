@@ -17,6 +17,9 @@ no tracking, no build step.
 
 - **Railway posters**: three checked journeys (Santa Claus Express, Pendolino, Glacier Express) or your own
   GPX, KML, GeoJSON or GTFS ZIP, on any paper size from A5 to A1, 2:3, square, panorama or custom.
+- **Historic journeys**: Orient Express 1883, Flying Scotsman 1928, Luxtorpeda 1936 and TEE Gottardo 1961,
+  with stations under their names of the time, changes of vehicle, rolling stock and sources. Original vector
+  illustrations of each train as a side profile, a retro poster or a technical drawing, or none.
 
 ## Use it
 

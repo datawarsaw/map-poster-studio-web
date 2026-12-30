@@ -314,3 +314,9 @@ dialog [aria-disabled=true] { opacity: .55; cursor: progress; }
   .memory-grid { grid-template-columns: 1fr; }
   .place-card-row { grid-template-columns: 1fr; }
 }
+
+.rail-sub { margin: 0.9rem 0 0.2rem; font-size: 0.95rem; }
+.rail-stop { display: flex; align-items: center; gap: 0.4rem; }
+.rail-stop input[type="checkbox"] { width: 1.5rem; height: 1.5rem; flex: none; }
+.rail-stop input[type="text"] { flex: 1; min-width: 0; }
+#rail-stations li { margin-bottom: 0.45rem; }

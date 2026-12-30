@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 // VERSION and FILES are written by tools/stamp.py. Each release is cached whole and
 // replaced whole, so an open page never mixes files from two versions.
-const VERSION = 'd66c11a58359';
+const VERSION = 'f5ec1040a609';
 const FILES = [
   './',
   'about.html',
@@ -62,6 +62,7 @@ const FILES = [
   'js/city-model.js',
   'js/city-terrain.js',
   'js/rail.js',
+  'js/rail-art.js',
   'js/rail-base.js',
   'js/rail-gtfs.js',
   'js/rail-ui.js',
@@ -69,6 +70,10 @@ const FILES = [
   'rail/santa-claus.json',
   'rail/pendolino.json',
   'rail/glacier.json',
+  'rail/history/orient-express-1883.json',
+  'rail/history/flying-scotsman-1928.json',
+  'rail/history/luxtorpeda-1936.json',
+  'rail/history/tee-gottardo-1961.json',
   'js/city-scene.js',
   'js/city-ui.js',
   'js/collections.js',

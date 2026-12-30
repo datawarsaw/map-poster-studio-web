@@ -269,7 +269,7 @@ export function makeSVG(state, data, file = false) {
     Z: () => d.push('Z'),
     fill: (c, eo) => emit(`fill="${c}"${eo ? ' fill-rule="evenodd"' : ''}`),
     stroke: (c, width) => emit(`fill="none" stroke="${c}" stroke-width="${n(width)}"`),
-    clip: (r) => out.push(file ? `<clipPath id="map"><rect x="${n(r.x)}" y="${n(r.y)}" width="${n(r.w)}" height="${n(r.h)}"/></clipPath><g clip-path="url(#map)">` : `<svg x="${n(r.x)}" y="${n(r.y)}" width="${n(r.w)}" height="${n(r.h)}" viewBox="${n(r.x)} ${n(r.y)} ${n(r.w)} ${n(r.h)}">`),
+    clip: (r) => out.push(file ? `<clipPath id="${r.id || 'map'}"><rect x="${n(r.x)}" y="${n(r.y)}" width="${n(r.w)}" height="${n(r.h)}"/></clipPath><g clip-path="url(#${r.id || 'map'})">` : `<svg x="${n(r.x)}" y="${n(r.y)}" width="${n(r.w)}" height="${n(r.h)}" viewBox="${n(r.x)} ${n(r.y)} ${n(r.w)} ${n(r.h)}">`),
     unclip: () => out.push(file ? '</g>' : '</svg>'),
     ...(file && { link: (r, url) => links.push(`<a href="${xml(url)}"><rect x="${n(r.x)}" y="${n(r.y)}" width="${n(r.w)}" height="${n(r.h)}" fill="none" pointer-events="all"/></a>`) }),
   }, state, data);

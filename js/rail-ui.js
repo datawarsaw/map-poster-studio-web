@@ -3,7 +3,8 @@
 import { parseTravelFile, MAX_TRAVEL_BYTES, TravelError } from './travel-story.js';
 import { makeRoute, validateRoute, RouteError } from './route.js';
 import { TransitError } from './transit.js';
-import { EXAMPLES, SILHOUETTES, RailError, validateRail, railFromFile, statsText, heightText } from './rail.js';
+import { EXAMPLES, EDITIONS, SILHOUETTES, RailError, validateRail, railFromFile, statsText, heightText } from './rail.js';
+import { ART_VARIANTS } from './rail-art.js';
 import { openRailFeed, tripsOf, tripLabels, journeyOf } from './rail-gtfs.js';
 
 const $ = (id) => document.getElementById(id);
@@ -29,15 +30,16 @@ export function setupRail(app) {
     }
   }
 
-  for (const [id, name] of Object.entries(EXAMPLES)) {
+  const packaged = [...Object.entries(EXAMPLES).map(([id, name]) => [id, name, `../rail/${id}.json`]), ...Object.entries(EDITIONS).map(([id, name]) => [id, name, `../rail/history/${id}.json`])];
+  for (const [id, name, path] of packaged) {
     $(`rail-open-${id}`).addEventListener('click', async () => {
       const mine = ++turn;
       tell(`Opening ${name}…`);
       try {
-        const r = await fetch(new URL(`../rail/${id}.json`, import.meta.url));
+        const r = await fetch(new URL(path, import.meta.url));
         if (!r.ok) throw new Error(`HTTP ${r.status}`);
         const d = await r.json();
-        await adopt({ rail: validateRail(d.rail, { strict: true }), route: validateRoute(d.route, { strict: true }), title: d.title, subtitle: d.subtitle, landscape: id === 'glacier' }, mine);
+        await adopt({ rail: validateRail(d.rail, { strict: true }), route: validateRoute(d.route, { strict: true }), title: d.title, subtitle: d.subtitle, landscape: d.landscape ?? id === 'glacier' }, mine);
       } catch (err) {
         console.warn('Example not opened:', err);
         if (mine === turn) tell('The example could not be loaded. Your poster is unchanged.', true);
@@ -144,6 +146,37 @@ export function setupRail(app) {
   for (const [key, label] of Object.entries(SILHOUETTES)) $('rail-silhouette').add(new Option(label, key));
   $('rail-silhouette').addEventListener('change', (e) => change({ silhouette: e.target.value }));
   for (const key of ['stations', 'times', 'profile']) $(`rail-show-${key}`).addEventListener('change', (e) => { const rail = app.rail(); if (rail) change({ show: { ...rail.show, [key]: e.target.checked } }); });
+  for (const [key, label] of Object.entries(ART_VARIANTS)) $('rail-art').add(new Option(label, key));
+  $('rail-art').addEventListener('change', (e) => { const rail = app.rail(); if (rail?.art) change({ art: { ...rail.art, variant: e.target.value } }); });
+
+  /** One station of the list: whether it is on the poster, its name there, and what is known of it. */
+  function stationRow(i) {
+    const li = document.createElement('li'), on = document.createElement('input'), name = document.createElement('input'), more = document.createElement('span');
+    on.type = 'checkbox'; name.type = 'text'; name.maxLength = 48; name.autocomplete = 'off'; more.className = 'note';
+    on.name = `rail-stop-on-${i}`; name.name = `rail-stop-${i}`;
+    const patch = (p) => { const rail = app.rail(); if (rail?.stations[i]) change({ stations: rail.stations.map((s, at) => (at === i ? { ...s, ...p } : s)) }); };
+    on.addEventListener('change', () => patch({ off: !on.checked }));
+    name.addEventListener('input', () => patch({ name: name.value }));
+    const head = document.createElement('div');
+    head.className = 'rail-stop';
+    head.append(on, name);
+    li.append(head, more);
+    return li;
+  }
+  function syncStations(rail) {
+    const list = $('rail-stations');
+    while (list.children.length > rail.stations.length) list.lastChild.remove();
+    while (list.children.length < rail.stations.length) list.append(stationRow(list.children.length));
+    rail.stations.forEach((s, i) => {
+      const li = list.children[i], [on, name] = li.querySelectorAll('input');
+      on.checked = !s.off;
+      on.setAttribute('aria-label', `Show ${s.name || `point ${i + 1}`} on the poster`);
+      name.setAttribute('aria-label', `Name of station ${i + 1}`);
+      if (document.activeElement !== name) name.value = s.name;
+      li.querySelector('span').textContent = [s.today && s.today !== s.name ? `today ${s.today}` : '', s.pass ? 'passed, no stop' : '', s.note || '',
+        s.km === null ? '' : `${s.km.toFixed(s.km < 100 ? 1 : 0)} km`, [s.a && `arr ${s.a}`, s.d && `dep ${s.d}`].filter(Boolean).join(', ')].filter(Boolean).join(' · ');
+    });
+  }
   $('rail-fit').addEventListener('click', () => app.fit());
   $('rail-remove').addEventListener('click', () => { app.remove(); tell('Railway journey removed.'); });
 
@@ -153,16 +186,17 @@ export function setupRail(app) {
     if (!rail) return;
     for (const key of ['number', 'operator', 'date', 'caption', 'silhouette']) if (document.activeElement !== $(`rail-${key}`)) $(`rail-${key}`).value = rail[key];
     for (const key of ['stations', 'times', 'profile']) $(`rail-show-${key}`).checked = rail.show[key];
+    $('rail-art-field').hidden = !rail.art;
+    if (rail.art && document.activeElement !== $('rail-art')) $('rail-art').value = rail.art.variant;
+    $('rail-silhouette-field').hidden = Boolean(rail.art);
+    syncStations(rail);
     $('rail-show-profile').disabled = !rail.profile;
     const summary = [statsText(rail), heightText(rail) || 'No heights in this journey, so no profile', rail.geometry === 'track' ? '' : 'No track geometry: no line is drawn'].filter(Boolean).join('. ');
     if ($('rail-info').textContent !== summary) $('rail-info').textContent = summary;
     $('rail-variant').textContent = rail.variant;
-    const key = JSON.stringify([rail.stations, rail.sources]);
+    const key = JSON.stringify(rail.sources);
     if (key === listKey) return;
     listKey = key;
-    $('rail-stations').replaceChildren(...rail.stations.map((s) => Object.assign(document.createElement('li'), {
-      textContent: [s.name || 'Unnamed point', s.km === null ? '' : `${s.km.toFixed(s.km < 100 ? 1 : 0)} km`, [s.a && `arr ${s.a}`, s.d && `dep ${s.d}`].filter(Boolean).join(', ')].filter(Boolean).join(' · '),
-    })));
     $('rail-sources').replaceChildren(...rail.sources.map((s) => {
       const li = document.createElement('li');
       li.textContent = [s.name, s.licence].filter(Boolean).join(', ');
