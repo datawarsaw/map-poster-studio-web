@@ -7,6 +7,7 @@ import { routeLines } from './route.js';
 import { profileRuns } from './travel-story.js';
 import { layoutPlaceLabels } from './places.js';
 import { ART_HEIGHT, ART_TRAINS, ART_VARIANTS, drawTrainArt } from './rail-art.js';
+import { STOCK_IDS } from './rail-stock.js';
 
 export const SILHOUETTES = { none: 'No train', sleeper: 'Night train', highspeed: 'High-speed train', panoramic: 'Panoramic train' };
 export const RAIL_TEXT = { name: 60, number: 24, operator: 48, caption: 90 };
@@ -62,13 +63,24 @@ export function validateRail(raw, { strict = false } = {}) {
     if (!Array.isArray(raw.spans) || raw.spans.length > MAX_PARTS || !raw.spans.every((s) => Array.isArray(s) && s.length === 3 && num(s[0], 0, 40000) !== null && num(s[1], s[0], 40000) !== null && Object.hasOwn(LINE_KINDS, s[2]))) return fail();
     extra.spans = raw.spans.map((s) => [s[0], s[1], s[2]]);
   }
+  // A vehicle of the Railway Art Collection: its own composition, with its figures and sources.
+  if (raw.stock !== undefined && raw.stock !== null) {
+    const t = raw.stock;
+    if (!isObj(t) || !STOCK_IDS.includes(t.id) || !['train', 'series'].includes(t.kind) || raw.art?.train !== t.id
+      || !Array.isArray(t.specs) || t.specs.length > 12 || !t.specs.every((s) => Array.isArray(s) && s.length === 2)) return fail();
+    extra.stock = {
+      id: t.id, kind: t.kind, epoch: tidy(t.epoch, 40), formation: tidy(t.formation, 220), route: tidy(t.route, 220), note: tidy(t.note, 520),
+      specs: t.specs.map(([label, value]) => [tidy(label, 28), tidy(value, 48)]),
+      credit: (Array.isArray(t.credit) ? t.credit : []).slice(0, 3).map((c) => tidy(c, 150)).filter(Boolean),
+    };
+  }
   if (raw.art !== undefined && raw.art !== null) {
-    if (!isObj(raw.art) || !ART_TRAINS.includes(raw.art.train) || !Object.hasOwn(ART_VARIANTS, raw.art.variant)) return fail();
+    if (!isObj(raw.art) || !(ART_TRAINS.includes(raw.art.train) || raw.art.train === extra.stock?.id) || !Object.hasOwn(ART_VARIANTS, raw.art.variant)) return fail();
     extra.art = { train: raw.art.train, variant: raw.art.variant };
   }
   const profile = Array.isArray(raw.profile) && raw.profile.length >= 2 && raw.profile.length <= MAX_PROFILE
     && raw.profile.every((p) => Array.isArray(p) && p.length === 2 && Number.isFinite(p[0]) && num(p[1], -500, 9000) !== null) ? raw.profile.map((p) => [p[0], p[1]]) : null;
-  const sources = Array.isArray(raw.sources) ? raw.sources.slice(0, 6).filter(isObj).map((s) => ({
+  const sources = Array.isArray(raw.sources) ? raw.sources.slice(0, 8).filter(isObj).map((s) => ({
     what: tidy(s.what, 12), name: tidy(s.name, 200), licence: tidy(s.licence, 80), url: /^https:\/\/[^\s"<>()]{4,200}$/.test(s.url) ? s.url : '',
   })) : [];
   const show = isObj(raw.show) ? raw.show : {};
@@ -89,7 +101,7 @@ export function validateRail(raw, { strict = false } = {}) {
     heights: profile && Object.hasOwn(HEIGHTS, raw.heights) ? raw.heights : null,
     geometry: GEOMETRY.includes(raw.geometry) ? raw.geometry : 'none',
     sources,
-    show: { stations: show.stations !== false, times: show.times !== false, profile: show.profile !== false },
+    show: { stations: show.stations !== false, times: show.times !== false, profile: show.profile !== false, ...(extra.stock && { map: show.map !== false }) },
     ...extra,
   };
 }
@@ -184,6 +196,7 @@ function historyStats(rail, timed = true) {
 
 /** Distance, time and clock times, each only when known, each saying where it is from. */
 export function statsText(rail) {
+  if (rail.stock) return rail.stock.route;
   if (rail.history) return historyStats(rail);
   const first = rail.stations[0], last = rail.stations.at(-1), parts = [];
   if (rail.distanceM) parts.push(`${(rail.distanceM / 1000).toFixed(rail.distanceM < 100000 ? 1 : 0)} km of track`);
@@ -193,6 +206,7 @@ export function statsText(rail) {
   return parts.join('  ·  ');
 }
 export function heightText(rail) {
+  if (rail.stock) return rail.stock.formation;
   if (!rail.profile) return '';
   const h = rail.profile.map((p) => p[1]);
   return `Height ${Math.round(Math.min(...h))}–${Math.round(Math.max(...h))} m, ${HEIGHTS[rail.heights] || 'source not stated'}`;
@@ -236,7 +250,7 @@ export function railCard(rail, u, mapH, width = Infinity, beside = false) {
 }
 
 /** Lettering no wider than max. align: 0 from x, 0.5 centred, 1 ending at x. Returns its width. */
-function write(pen, helpers, text, x, y, size, color, align = 0, max = Infinity) {
+export function write(pen, helpers, text, x, y, size, color, align = 0, max = Infinity) {
   if (!text) return 0;
   const set = helpers.setLine(helpers.face, helpers.plain ? helpers.plain(text) : text, 0.02); // letters the typeface lacks lose their accent
   const s = Math.min(size, set.width ? max / set.width : size), f = s / set.upm;
@@ -245,7 +259,7 @@ function write(pen, helpers, text, x, y, size, color, align = 0, max = Infinity)
   return set.width * s;
 }
 const rect = (pen, x, y, w, h) => { pen.M(x, y); pen.L(x + w, y); pen.L(x + w, y + h); pen.L(x, y + h); pen.Z(); };
-function disc(pen, x, y, r) {
+export function disc(pen, x, y, r) {
   const n = 12, R = r / Math.cos(Math.PI / n);
   pen.M(x + r, y);
   for (let i = 0; i < n; i++) {

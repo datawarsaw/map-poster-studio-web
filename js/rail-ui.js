@@ -11,6 +11,9 @@ const $ = (id) => document.getElementById(id);
 const known = (err) => [RailError, RouteError, TravelError, TransitError].some((T) => err instanceof T);
 const why = (err) => (known(err) ? err.message : 'The file could not be read.');
 
+/** The Railway Art Collection (rail/stock/<id>.json). */
+export const COLLECTION = { transsiberian: 'Trans-Siberian Express', 'golden-arrow': 'Golden Arrow', century: '20th Century Limited', 'shinkansen-0': 'Shinkansen 0 Series', 'tgv-sud-est': 'TGV Sud-Est', eu07: 'EU07', et22: 'ET22', en57: 'EN57' };
+
 /** app: { rail(), route(), update(patch), adopt(journey) → Promise, remove(), fit(), say(text) } */
 export function setupRail(app) {
   if (!$('rail-section')) return null;
@@ -30,7 +33,7 @@ export function setupRail(app) {
     }
   }
 
-  const packaged = [...Object.entries(EXAMPLES).map(([id, name]) => [id, name, `../rail/${id}.json`]), ...Object.entries(EDITIONS).map(([id, name]) => [id, name, `../rail/history/${id}.json`])];
+  const packaged = [...Object.entries(EXAMPLES).map(([id, name]) => [id, name, `../rail/${id}.json`]), ...Object.entries(EDITIONS).map(([id, name]) => [id, name, `../rail/history/${id}.json`]), ...Object.entries(COLLECTION).map(([id, name]) => [id, name, `../rail/stock/${id}.json`])];
   for (const [id, name, path] of packaged) {
     $(`rail-open-${id}`).addEventListener('click', async () => {
       const mine = ++turn;
@@ -145,7 +148,7 @@ export function setupRail(app) {
   for (const key of ['number', 'operator', 'date', 'caption']) $(`rail-${key}`).addEventListener('input', (e) => change({ [key]: e.target.value }));
   for (const [key, label] of Object.entries(SILHOUETTES)) $('rail-silhouette').add(new Option(label, key));
   $('rail-silhouette').addEventListener('change', (e) => change({ silhouette: e.target.value }));
-  for (const key of ['stations', 'times', 'profile']) $(`rail-show-${key}`).addEventListener('change', (e) => { const rail = app.rail(); if (rail) change({ show: { ...rail.show, [key]: e.target.checked } }); });
+  for (const key of ['map', 'stations', 'times', 'profile']) $(`rail-show-${key}`).addEventListener('change', (e) => { const rail = app.rail(); if (rail) change({ show: { ...rail.show, [key]: e.target.checked } }); });
   for (const [key, label] of Object.entries(ART_VARIANTS)) $('rail-art').add(new Option(label, key));
   $('rail-art').addEventListener('change', (e) => { const rail = app.rail(); if (rail?.art) change({ art: { ...rail.art, variant: e.target.value } }); });
 
@@ -186,12 +189,17 @@ export function setupRail(app) {
     if (!rail) return;
     for (const key of ['number', 'operator', 'date', 'caption', 'silhouette']) if (document.activeElement !== $(`rail-${key}`)) $(`rail-${key}`).value = rail[key];
     for (const key of ['stations', 'times', 'profile']) $(`rail-show-${key}`).checked = rail.show[key];
+    const stock = Boolean(rail.stock);
+    $('rail-show-map-field').hidden = !stock;
+    if (stock) $('rail-show-map').checked = rail.show.map !== false;
+    for (const id of ['rail-show-times-field', 'rail-show-profile-field', 'rail-fit']) $(id).hidden = stock;
+    $('rail-show-stations').nextElementSibling.textContent = stock ? 'Station names on the map' : 'Stations';
     $('rail-art-field').hidden = !rail.art;
     if (rail.art && document.activeElement !== $('rail-art')) $('rail-art').value = rail.art.variant;
     $('rail-silhouette-field').hidden = Boolean(rail.art);
     syncStations(rail);
     $('rail-show-profile').disabled = !rail.profile;
-    const summary = [statsText(rail), heightText(rail) || 'No heights in this journey, so no profile', rail.geometry === 'track' ? '' : 'No track geometry: no line is drawn'].filter(Boolean).join('. ');
+    const summary = stock ? [rail.stock.route, rail.stock.formation].join(' ') : [statsText(rail), heightText(rail) || 'No heights in this journey, so no profile', rail.geometry === 'track' ? '' : 'No track geometry: no line is drawn'].filter(Boolean).join('. ');
     if ($('rail-info').textContent !== summary) $('rail-info').textContent = summary;
     $('rail-variant').textContent = rail.variant;
     const key = JSON.stringify(rail.sources);

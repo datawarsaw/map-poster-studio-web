@@ -13,6 +13,7 @@ import { drawTransit } from './transit.js';
 import { recolour, GROUPS } from './style.js';
 import { railCard, drawRailCard, drawRailStations, drawRailParts, railCredits } from './rail.js';
 import { drawBasemap, BASEMAP_CREDIT } from './rail-base.js';
+import { drawStockCard } from './rail-poster.js';
 import { drawCity, cityData, CITY_STYLES, HIGHLIGHTS } from './city-scene.js';
 
 // w × h in portrait; the Landscape box turns the sheet. The panoramas are meant to lie, and choosing one ticks it.
@@ -169,6 +170,10 @@ export function layout(state) {
 function roomForCard(state, full, u) {
   const foot = full.y + full.h;
   if (state.city) return { map: full, card: null, zoom: 1, foot };
+  if (state.rail?.stock) { // the collection's composition fills the window; its small map is its own
+    const edge = state.border ? 0 : 3 * u;
+    return { map: full, card: { rail: true, stock: true, x: full.x + edge, y: full.y + edge, w: full.w - 2 * edge, h: full.h - edge }, zoom: 1, foot };
+  }
   if (state.rail) { // the journey's card, sized so that the map keeps the larger part
     // On a lying sheet the card stands beside the map, under an upright one.
     const beside = full.w > 1.6 * full.h, width = beside ? Math.min(full.w * 0.4, Math.max(full.w * 0.3, 70 * u)) : full.w;
@@ -351,6 +356,9 @@ export function draw(pen, state, data, view, { skipMap = false, draft = false } 
   if (!skipMap) {
     const px = pen.px || 0;
     rect(pen, 0, 0, L.w + px, L.h + px); pen.fill(T.bg);
+  }
+  if (!skipMap && !L.card?.stock) {
+    const px = pen.px || 0;
     pen.clip(map);
     if (T.land) { rect(pen, map.x - 1, map.y - 1, map.w + 2, map.h + 2); pen.fill(T.land); } // the clip gives it its edge
     drawMap(pen, state, data, map, view, T, L.w);
@@ -367,17 +375,20 @@ export function draw(pen, state, data, view, { skipMap = false, draft = false } 
       overlays();
       pen.unclip();
     }
-  } else if (state.story || state.places?.length || state.travel || state.typography) {
+  } else if (skipMap && (state.story || state.places?.length || state.travel || state.typography)) {
     pen.clip(map);
     overlays();
     pen.unclip();
   }
   // Under the map, outside its clip: the figures and the profile.
   const metrics = L.card?.outdoor ? computeOutdoorMetrics(state.travel, state.route, state.outdoor.activity) : null;
-  if (L.card?.rail) drawRailCard(pen, state.rail, L, T, { setLine, glyph, face: data.type.text, plain: (s) => simplify(data.type, s) });
+  const railHelpers = { setLine, glyph, face: data.type.text, plain: (s) => simplify(data.type, s) };
+  if (L.card?.stock) drawStockCard(pen, state.rail, state.route, L, T, railHelpers);
+  else if (L.card?.rail) drawRailCard(pen, state.rail, L, T, railHelpers);
   else if (metrics) drawOutdoorProfile(pen, state.outdoor, metrics, L, T, { setLine, glyph, face: data.type.text });
   else if (state.travel && !state.city) drawTravelStrip(pen, state, data, L, T, storyHelpers);
-  if (state.marker && !terrain.project && !state.city) {
+  if (L.card?.stock && state.typography) drawTypographyOverlay(pen, state, data, L, T, storyHelpers);
+  if (state.marker && !terrain.project && !state.city && !L.card?.stock) {
     const x = map.x + map.w / 2, y = map.y + map.h / 2;
     disc(pen, x, y, 1.9 * u); pen.fill(T.bg);
     disc(pen, x, y, 1.3 * u); pen.fill(T.accent);
@@ -592,7 +603,7 @@ const liner = (pen, data, T) => (font, str, track, size, max, x, y, align = 0) =
   return { x: x0, y: y - s, w: t.width * s, h: s * 1.3 };
 };
 
-const scaleText = (state) => (state.city ? 'Axonometric' : `1:${scaleOf(state).toLocaleString('en-GB').replaceAll(',', ' ')}`);
+const scaleText = (state) => (state.rail?.stock ? '' : state.city ? 'Axonometric' : `1:${scaleOf(state).toLocaleString('en-GB').replaceAll(',', ' ')}`);
 
 /** In the lettering's colour, unless that would be hard to read on the paper. */
 function creditLineText(data, state) {
@@ -635,7 +646,7 @@ function galleryText(pen, state, data, L, T) {
 
   const sub = capitals(data.type.text, state.subtitle.trim()), [lat, lon] = toLatLon(data.meta.origin, state.cx, state.cy);
   if (sub) line('text', sub, 0.2, 2.2 * u, inner * 0.9, mid, at(20.8, 17), 0.5);
-  line('text', coordinates(lat, lon), 0.1, 1.75 * u, inner, mid, sub ? at(24.6, 20.4) : at(20.6, 16.8), 0.5);
+  if (!state.rail?.stock) line('text', coordinates(lat, lon), 0.1, 1.75 * u, inner, mid, sub ? at(24.6, 20.4) : at(20.6, 16.8), 0.5);
 
   // Credit and scale share one centred line.
   const { printed } = creditLineText(data, state), scale = scaleText(state), size = 1.25 * u, gap = 2.4 * u, y = h - (tall ? 5.6 : 4.2) * u;
@@ -657,7 +668,7 @@ function editorialText(pen, state, data, L, T) {
   const sub = state.subtitle.trim(), first = m + 3.9 * u, col = w > 1.2 * h ? 0.76 : 0.68;
   line('text', sub, 0.01, 2.5 * u, inner * (col - 0.06), m, first);
   const [lat, lon] = toLatLon(data.meta.origin, state.cx, state.cy), x = sub ? m + inner * col : m;
-  coordinates(lat, lon, '|').split('|').forEach((s, i) => line('text', s, 0.03, 1.9 * u, inner * (1 - col), x, first + i * 2.7 * u));
+  (state.rail?.stock ? '' : coordinates(lat, lon, '|')).split('|').forEach((s, i) => line('text', s, 0.03, 1.9 * u, inner * (1 - col), x, first + i * 2.7 * u));
 
   const base = head - (tall ? 4.6 : 3.8) * u, room = base - (first + (tall ? 6.4 : 5) * u);
   const set = setTitle(F, caps ? capitals(F, state.title) : state.title, track, (tall ? 11 : 8.4) * u, inner, room, (tall ? 2.4 : 1.8) * u);
@@ -683,7 +694,7 @@ function classicText(pen, state, data, L, T) {
 
   const [lat, lon] = toLatLon(data.meta.origin, state.cx, state.cy);
   line('text', state.subtitle, 0.01, 3 * u, inner * 0.6, m, top + 18.6 * u);
-  line('text', coordinates(lat, lon), 0.03, 2 * u, inner * 0.36, w - m, top + 18.6 * u, 1);
+  if (!state.rail?.stock) line('text', coordinates(lat, lon), 0.03, 2 * u, inner * 0.36, w - m, top + 18.6 * u, 1);
 
   drawCredit(pen, data, T, 1.3 * u, inner * 0.8, m, top + 23 * u, state);
   line('text', scaleText(state), 0.03, 1.3 * u, inner * 0.18, w - m, top + 23 * u, 1);

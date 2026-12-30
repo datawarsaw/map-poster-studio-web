@@ -11,6 +11,8 @@ import {
 import { makePNG, makePDF, makePrintPDF, makeSVG, makeSVGFile, pixelSize, dpiFor } from './export.js';
 import { setupRail } from './rail-ui.js';
 import { validateRail, railBox, RailError } from './rail.js';
+import { KINDS } from './rail-poster.js';
+import { ART_VARIANTS } from './rail-art.js';
 import { loadBasemap, haveBasemap } from './rail-base.js';
 import { PRINT_SIZES, ROOMS, FRAMES, DEFAULT_CUSTOM_ZONE, clampCustomZone, checkImageResolution, renderWallMockup, exportMockupPNG } from './mockup.js';
 import { projectText, readProject, ProjectError, MAX_BYTES, FORMAT, VERSION } from './project.js';
@@ -193,24 +195,27 @@ function setLayout(layout) {
   nudged = { cx: state.cx, cy: state.cy, half: state.half };
 }
 
+/** What a screen reader hears of a poster of the Railway Art Collection. */
+const stockLabel = ({ title, theme, rail: r }) => `Poster preview: “${title}”, ${THEMES[theme].name} theme. ${KINDS[r.stock.kind]}, ${r.stock.epoch}. ${ART_VARIANTS[r.art.variant]}. ${r.stock.route} ${r.show.map === false ? 'Small map hidden.' : 'With a small map of the route.'}`;
+
 function syncOutputs(max) {
   drawMinis();
   syncExport();
-  $('span').disabled = !data || Boolean(state.city); // City art has its own width
+  $('span').disabled = !data || Boolean(state.city) || Boolean(state.rail?.stock); // City art and the collection have no map width to set
   const km = (state.half * layout(state).zoom * 2) / 1000, text = `${km < 10 ? km.toFixed(1) : Math.round(km)} km`;
   if (data) $('span').value = (100 * Math.log(state.half / MIN_HALF)) / Math.log(max / MIN_HALF);
   $('span').setAttribute('aria-valuetext', text);
-  $('span-out').textContent = `${text} · 1:${scaleOf(state).toLocaleString('en-GB')}`;
+  $('span-out').textContent = state.rail?.stock ? 'Set by the route' : `${text} · 1:${scaleOf(state).toLocaleString('en-GB')}`;
   const [lat, lon] = data ? toLatLon(data.meta.origin, state.cx, state.cy) : [0, 0];
   const storyText = state.story ? ` ${STORY_SHAPES[state.story.shape].name} story marker${state.story.dedication ? ` “${state.story.dedication}”` : ''}.` : '';
-  $('poster').setAttribute('aria-label', !data ? 'Poster preview, no map loaded' : `Poster preview: “${state.title}”, ${THEMES[state.theme].name} theme${styleText(state) && ` (${styleText(state)})`}, ${state.layout === 'classic' ? '' : `${LAYOUTS[state.layout].name} layout, `}${text} of streets around ${coordinates(lat, lon, ', ')}.${state.route ? ` Travel route of ${routeLength(state.route)}.` : ''}${state.transit ? ` Transit: ${transitSummary(state.transit)}.` : ''}${storyText}`);
+  $('poster').setAttribute('aria-label', !data ? 'Poster preview, no map loaded' : state.rail?.stock ? stockLabel(state) : `Poster preview: “${state.title}”, ${THEMES[state.theme].name} theme${styleText(state) && ` (${styleText(state)})`}, ${state.layout === 'classic' ? '' : `${LAYOUTS[state.layout].name} layout, `}${text} of streets around ${coordinates(lat, lon, ', ')}.${state.route ? ` Travel route of ${routeLength(state.route)}.` : ''}${state.transit ? ` Transit: ${transitSummary(state.transit)}.` : ''}${storyText}`);
   const bad = missingGlyphs(home.type, state.title + state.subtitle);
   const note = bad.length ? `The poster typefaces have no ${bad.map((c) => `“${c}”`).join(', ')}, so ${bad.length > 1 ? 'they are' : 'it is'} left out. Latin letters, including Polish, all work.` : '';
   if ($('glyph-note').textContent !== note) $('glyph-note').textContent = note;
   syncStory();
   syncRoute();
   railUi?.sync();
-  if (state.rail) railBase();
+  if (state.rail && !state.rail.stock) railBase();
   outdoorUi?.note();
   cityUi?.sync();
   syncTransit();
@@ -393,6 +398,7 @@ function describe() {
   gap = false;
   const { live, regional, snapshot, hasStreets } = data.meta;
   if (state.city) return mapNote('');
+  if (state.rail?.stock) return mapNote('');
   if (regional) return mapNote(state.rail ? 'Wide railway map: coasts, waters and borders, no street tiles.' : 'Regional view: wide transit network drawn on a neutral vector canvas (no street tiles fetched).');
   if (!live) return mapNote('');
   if (hasStreets === false) return mapNote('No streets are mapped here, so the poster shows only land and water.');
@@ -3196,15 +3202,17 @@ function railBase() {
 
 /** Put a journey on the poster and frame it. Short lines get streets; a long one a plain map with coasts. */
 async function adoptRail({ rail, route, title, subtitle, landscape }) {
-  const poster = { ...state, ...PLAIN, rail, route, palette: state.palette, hidden: state.hidden, typography: state.typography, landscape: landscape ?? state.landscape, marker: false };
+  const poster = { ...state, ...PLAIN, rail, route, palette: state.palette, hidden: state.hidden, typography: state.typography, landscape: landscape ?? state.landscape, marker: false,
+    ...(rail.stock && { layout: 'classic' }) }; // the shortest title block: the illustration gets the room
   const box = railBox(rail, route);
   if (!box) throw new RailError('The journey has no places to show.');
-  const near = Math.max(box.w, box.h) <= 30000 ? frameFor(poster, box) : null;
-  const view = near || frameFor(poster, box, REGIONAL_MAX_HALF);
+  // A poster of the collection carries its own small map: the sheet's canvas stays plain and no tiles are fetched.
+  const near = !rail.stock && Math.max(box.w, box.h) <= 30000 ? frameFor(poster, box) : null;
+  const view = rail.stock ? { lat: box.lat, lon: box.lon, half: MIN_HALF } : near || frameFor(poster, box, REGIONAL_MAX_HALF);
   if (!view) throw new RailError('The journey is longer than a map can show.');
   let map = null;
   if (near && !homeHolds(view, poster)) map = await loadWorld({ ...view, view: poster });
-  else if (!near) await railBase();
+  else if (!near && !rail.stock) await railBase();
   backUp();
   clearPreset();
   stopLoading();
@@ -3235,7 +3243,7 @@ const railApp = {
   adopt: adoptRail,
   update(rail) { const next = validateRail(rail); if (next) set({ rail: next }); },
   fit() {
-    const box = state.rail && railBox(state.rail, state.route);
+    const box = state.rail && !state.rail.stock && railBox(state.rail, state.route);
     if (!box || !data) return;
     const view = frameFor(state, box, data.meta.regional ? REGIONAL_MAX_HALF : undefined);
     if (!view) return say('The journey is too long for this map. Open it again to get the wide map.');

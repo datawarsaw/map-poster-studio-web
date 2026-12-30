@@ -35,6 +35,12 @@ export function drawBasemap(pen, window, geo, project, T, u) {
   if (!base) return false;
   const covered = Math.max(0, Math.min(geo.east, base.box.east) - Math.max(geo.west, base.box.west)) * Math.max(0, Math.min(geo.north, base.box.north) - Math.max(geo.south, base.box.south));
   if (covered < 0.999 * (geo.east - geo.west) * (geo.north - geo.south)) return false;
+  paintLand(pen, base, window, geo, project, T, u);
+  return true;
+}
+
+/** The same for any clip of the same form, which the caller knows to cover the window. */
+export function paintLand(pen, base, window, geo, project, T, u) {
   const eps = Math.max(pen.eps || 0, 0.12);
   const trace = (list, close) => {
     const s = shape(list, base.scale), [x0, y0, x1, y1] = s.box;
@@ -56,5 +62,4 @@ export function drawBasemap(pen, window, geo, project, T, u) {
   if (base.lakes.map((r) => trace(r, true)).some(Boolean)) pen.fill(T.water);
   if (base.rivers.map((r) => trace(r, false)).some(Boolean)) pen.stroke(T.water, 0.22 * u);
   if (base.borders.map((r) => trace(r, false)).some(Boolean)) pen.stroke(T.roads[4], 0.16 * u);
-  return true;
 }

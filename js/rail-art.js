@@ -10,29 +10,29 @@ export const ART_HEIGHT = { profile: 13, poster: 28, technical: 22 };
 
 /* ---------- shapes ---------- */
 
-const poly = (pts, f, extra) => ({ t: 'p', pts, f, ...extra });
-const box = (x0, y0, x1, y1, f, extra) => poly([[x0, y0], [x1, y0], [x1, y1], [x0, y1]], f, extra);
-const line = (pts, w, f, extra) => ({ t: 'l', pts, w, f, ...extra });
-const wheel = (x, r, extra) => ({ t: 'w', x, y: r, r, spokes: 0, ...extra });
-const dot = (x, y, r, f, extra) => ({ t: 'c', x, y, r, f, ...extra });
-const word = (s, x, y, h, f, max) => ({ t: 's', s, x, y, h, f, max });
+export const poly = (pts, f, extra) => ({ t: 'p', pts, f, ...extra });
+export const box = (x0, y0, x1, y1, f, extra) => poly([[x0, y0], [x1, y0], [x1, y1], [x0, y1]], f, extra);
+export const line = (pts, w, f, extra) => ({ t: 'l', pts, w, f, ...extra });
+export const wheel = (x, r, extra) => ({ t: 'w', x, y: r, r, spokes: 0, ...extra });
+export const dot = (x, y, r, f, extra) => ({ t: 'c', x, y, r, f, ...extra });
+export const word = (s, x, y, h, f, max) => ({ t: 's', s, x, y, h, f, max });
 /** Points along an arc, angles in degrees. */
-const arc = (cx, cy, rx, ry, from, to, n = 10) => Array.from({ length: n + 1 }, (_, i) => {
+export const arc = (cx, cy, rx, ry, from, to, n = 10) => Array.from({ length: n + 1 }, (_, i) => {
   const a = ((from + ((to - from) * i) / n) * Math.PI) / 180;
   return [cx + rx * Math.cos(a), cy + ry * Math.sin(a)];
 });
 /** A window with a rounded or arched head. */
-const window_ = (x0, y0, x1, y1, r, f = 'glass') => {
+export const window_ = (x0, y0, x1, y1, r, f = 'glass') => {
   const k = Math.min(r, (x1 - x0) / 2, (y1 - y0) / 2);
   return poly([[x0, y0], [x1, y0], ...arc(x1 - k, y1 - k, k, k, 0, 90, 4), ...arc(x0 + k, y1 - k, k, k, 90, 180, 4)], f);
 };
-const bogie = (cx, half, r, extra = {}) => [
+export const bogie = (cx, half, r, extra = {}) => [
   box(cx - half - r * 0.6, r * 0.75, cx + half + r * 0.6, r * 1.45, 'under'),
   wheel(cx - half, r, { kind: 'carried', ...extra }), wheel(cx + half, r, { kind: 'carried', ...extra }),
   dot(cx, r * 1.1, r * 0.32, 'metal'),
   line([[cx - half, r], [cx, r * 1.25], [cx + half, r]], 0.07, 'metal'),
 ];
-const windows = (from, to, n, gap, y0, y1, r, f) => {
+export const windows = (from, to, n, gap, y0, y1, r, f) => {
   const w = (to - from - gap * (n - 1)) / n;
   return Array.from({ length: n }, (_, i) => window_(from + i * (w + gap), y0, from + i * (w + gap) + w, y1, r, f));
 };
@@ -222,10 +222,10 @@ export const trainArt = (id) => { if (!made.has(id)) made.set(id, BUILD[id]()); 
 
 /* ---------- drawing ---------- */
 
-const circle = (x, y, r, n = 20) => arc(x, y, r, r, 0, 360 - 360 / n, n - 1);
+export const circle = (x, y, r, n = 20) => arc(x, y, r, r, 0, 360 - 360 / n, n - 1);
 
 /** Trace a closed shape through a projection of metres to the page. */
-function trace(pen, pts, at, close = true) {
+export function trace(pen, pts, at, close = true) {
   pts.forEach((p, i) => { const [x, y] = at(p); if (i) pen.L(x, y); else pen.M(x, y); });
   if (close) pen.Z();
 }
@@ -236,7 +236,7 @@ const ring = (pen, x, y, r, at, n = 24) => trace(pen, circle(x, y, r, n), at);
  * The train, shape by shape. at: metres → page; scale(x): page units per metre at that place;
  * colour(role) → colour or null; edge: the outline every solid shape gets, or null. mono: a drawing in line.
  */
-function paint(pen, train, at, scale, colour, edge, thin, helpers, mono = false) {
+export function paint(pen, train, at, scale, colour, edge, thin, helpers, mono = false) {
   for (const s of train.shapes) {
     if (s.t === 'p') {
       const fill = s.f === 'none' ? null : colour(s.f);
@@ -271,8 +271,8 @@ function paint(pen, train, at, scale, colour, edge, thin, helpers, mono = false)
   }
 }
 
-const rectPath = (pen, x, y, w, h) => { pen.M(x, y); pen.L(x + w, y); pen.L(x + w, y + h); pen.L(x, y + h); pen.Z(); };
-const seg = (pen, x0, y0, x1, y1) => { pen.M(x0, y0); pen.L(x1, y1); };
+export const rectPath = (pen, x, y, w, h) => { pen.M(x, y); pen.L(x + w, y); pen.L(x + w, y + h); pen.L(x, y + h); pen.Z(); };
+export const seg = (pen, x0, y0, x1, y1) => { pen.M(x0, y0); pen.L(x1, y1); };
 
 function profile(pen, train, b, T, u, helpers) {
   const k = Math.min(b.w / train.length, (b.h - 1.6 * u) / train.height), x0 = b.x + (b.w - train.length * k) / 2, rail = b.y + b.h - 1.0 * u;

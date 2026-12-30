@@ -144,6 +144,18 @@
           <button type="button" id="rail-open-luxtorpeda-1936">Luxtorpeda 1936</button>
           <button type="button" id="rail-open-tee-gottardo-1961">TEE Gottardo 1961</button>
         </div>
+        <h3 class="rail-sub" id="h-rail-art">Railway Art Collection</h3>
+        <p class="note" id="rail-art-about">Eight posters: a large drawing of the train in three styles, its figures and a small map you can hide. The drawings are reconstructions made for this studio.</p>
+        <div class="pair" role="group" aria-labelledby="h-rail-art">
+          <button type="button" id="rail-open-transsiberian">Trans-Siberian Express</button>
+          <button type="button" id="rail-open-golden-arrow">Golden Arrow</button>
+          <button type="button" id="rail-open-century">20th Century Limited</button>
+          <button type="button" id="rail-open-shinkansen-0">Shinkansen 0 Series</button>
+          <button type="button" id="rail-open-tgv-sud-est">TGV Sud-Est</button>
+          <button type="button" id="rail-open-eu07">EU07</button>
+          <button type="button" id="rail-open-et22">ET22</button>
+          <button type="button" id="rail-open-en57">EN57</button>
+        </div>
         <div class="pair">
           <button type="button" id="rail-import" aria-describedby="rail-about">Import GPX / KML / GeoJSON…</button>
           <button type="button" id="rail-gtfs" aria-describedby="rail-about">Choose a train from GTFS ZIP…</button>
@@ -165,9 +177,10 @@
           </div>
           <label class="field"><span>Your caption</span><input id="rail-caption" type="text" maxlength="90" autocomplete="off" placeholder="For example: our first night train north"></label>
           <div class="checks">
+            <label class="check" id="rail-show-map-field" hidden><input id="rail-show-map" type="checkbox"><span>Small map</span></label>
             <label class="check"><input id="rail-show-stations" type="checkbox"><span>Stations</span></label>
-            <label class="check"><input id="rail-show-times" type="checkbox"><span>Times at stations</span></label>
-            <label class="check"><input id="rail-show-profile" type="checkbox"><span>Height profile</span></label>
+            <label class="check" id="rail-show-times-field"><input id="rail-show-times" type="checkbox"><span>Times at stations</span></label>
+            <label class="check" id="rail-show-profile-field"><input id="rail-show-profile" type="checkbox"><span>Height profile</span></label>
           </div>
           <details><summary>Stations in order</summary><p class="note">Rename a station, or untick it to leave it off the poster.</p><ol id="rail-stations"></ol></details>
           <details><summary>Sources and licences</summary><ul id="rail-sources"></ul></details>

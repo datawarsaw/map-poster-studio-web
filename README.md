@@ -20,6 +20,9 @@ no tracking, no build step.
 - **Historic journeys**: Orient Express 1883, Flying Scotsman 1928, Luxtorpeda 1936 and TEE Gottardo 1961,
   with stations under their names of the time, changes of vehicle, rolling stock and sources. Original vector
   illustrations of each train as a side profile, a retro poster or a technical drawing, or none.
+- **Railway Art Collection**: Trans-Siberian Express, Golden Arrow, 20th Century Limited, Shinkansen 0 Series,
+  TGV Sud-Est, EU07, ET22 and EN57: a large original drawing in three styles, sourced figures and a small map
+  that can be hidden. The drawings are reconstructions; for a series the route is an example of its use.
 
 ## Use it
 
