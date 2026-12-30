@@ -17,6 +17,9 @@ export const mix = (a, b, t) => `#${[0, 1, 2].map((i) => Math.round(channel(a, i
 const light = (hex) => { const lin = (v) => (v <= 0.04045 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4); return 0.2126 * lin(channel(hex, 0) / 255) + 0.7152 * lin(channel(hex, 1) / 255) + 0.0722 * lin(channel(hex, 2) / 255); };
 const ratio = (a, b) => { const x = light(a), y = light(b); return (Math.max(x, y) + 0.05) / (Math.min(x, y) + 0.05); };
 
+/** The smallest lettering of the stop list, and the least height the map keeps, both in units of the sheet. */
+export const LIST_LEAST = 0.9, MAP_LEAST = 30;
+
 export const inkOf = (line, T) => line.ink || T.accent;
 
 const setOf = (helpers, s) => helpers.setLine(helpers.face, helpers.plain(s), 0.02);
@@ -94,7 +97,7 @@ export function headWords(line) {
 }
 
 export function factWords(line) {
-  if (line.view === 'network') return `All ${MODES[line.mode].toLowerCase()} lines of ${line.cityName} in the timetable data. ${MODES[line.mode]} ${line.name} is one of them.`;
+  if (line.view === 'network') return `All ${MODES[line.mode].toLowerCase()} lines of ${line.cityName} in the timetable data. ${MODES[line.mode]} ${line.name} is marked in colour.`;
   const count = line.to - line.from + 1, parts = [`${count} stops, one ride without a change`];
   if (line.path) {
     const km = lengthOf(between(line)) / 1000;
@@ -118,34 +121,53 @@ export function smallPrint(line) {
 export function linePlan(line, card, u, helpers) {
   const pad = card.w > 0 ? 0.4 * u : 0;
   const x = card.x + pad, y = card.y + pad, w = card.w - 2 * pad, h = card.h - 2 * pad;
-  const wide = w > 1.45 * h;
+  // A column beside the map only for a list of stops; without one the map takes the whole width.
+  const wide = w > 1.45 * h && line.view === 'segment' && line.names;
   const head = { x, y, w, h: 8.4 * u };
   const dedication = line.dedication ? wrap(helpers, line.dedication, 1.9 * u, w, 2) : [];
   const top = y + head.h + (dedication.length ? dedication.length * 2.6 * u + 1.4 * u : 0) + 0.8 * u;
-  const side = wide ? Math.max(w * 0.3, Math.min(w * 0.4, 74 * u)) : w;
-  const notes = smallPrint(line).flatMap((s) => wrap(helpers, s, 1.2 * u, side, 3));
+  // a very long ride gets a wider column, so that its names need not be squeezed
+  const side = !wide ? w : line.to - line.from >= 60 ? w * 0.55 : Math.max(w * 0.3, Math.min(w * 0.4, 74 * u));
+  // as many lines as the words need: small print is never squeezed smaller to fit
+  const notes = smallPrint(line).flatMap((s) => wrap(helpers, s, 1.2 * u, side, 6));
   const footH = notes.length * 1.7 * u + 0.6 * u;
-  const facts = wrap(helpers, factWords(line), 1.7 * u, side, 3);
+  const facts = wrap(helpers, factWords(line), 1.7 * u, side, 4);
   const factsH = facts.length * 2.4 * u + 0.6 * u;
-  const artW = line.art && line.view === 'segment' ? Math.min(side, 46 * u, wide ? side : w * 0.62) : 0;
-  const artH = artW ? artW * 0.2 + 1.4 * u : 0;
+  let artW = line.art && line.view === 'segment' ? Math.min(side, 46 * u, wide ? side : w * 0.62) : 0;
+  let artH = artW ? artW * 0.2 + 1.4 * u : 0;
   const room = y + h - top; // what is left for map, list and foot
   const count = line.to - line.from + 1;
   let list = null;
   if (line.view === 'segment' && line.names) {
     // the list of stops: as large as fits, in as few columns as its longest name allows
-    const most = wide ? Math.max(10 * u, room - footH - factsH - artH - 1 * u) : Math.max(10 * u, room * 0.42);
+    const most = wide ? Math.max(10 * u, room - footH - factsH - artH - 1 * u) : Math.max(10 * u, room - footH - factsH - artH - 1.2 * u - MAP_LEAST * u);
+    const easy = wide ? most : Math.min(most, Math.max(10 * u, room * 0.42));
+    const names = line.stops.slice(line.from, line.to + 1).map((s, i) => `${i + 1}  ${s[0]}`);
     let best = null;
-    for (let size = 1.7 * u; size >= 0.62 * u - 1e-9; size -= 0.04 * u) {
+    for (let size = 1.7 * u; size >= LIST_LEAST * u - 1e-9; size -= 0.04 * u) {
       const step = size * 1.5;
-      const longest = Math.max(...line.stops.slice(line.from, line.to + 1).map((s, i) => widthOf(helpers, `${i + 1}  ${s[0]}`, size))) + 1.6 * u;
+      const longest = Math.max(...names.map((t) => widthOf(helpers, t, size))) + 1.6 * u;
       const cols = Math.max(1, Math.min(count, Math.floor(side / longest)));
       const rows = Math.ceil(count / cols);
-      best = { size, step, cols, rows, h: rows * step + 0.6 * u, fits: rows * step + 0.6 * u <= most };
+      // under the map the list first keeps to its usual share; a long line may take more of the sheet
+      best = { size, step, cols, rows, h: rows * step + 0.6 * u, fits: rows * step + 0.6 * u <= (size > 1.1 * u ? easy : most) };
       if (best.fits) break;
+    }
+    if (!best.fits) {
+      // very many stops: the smallest readable size, as many columns as nearly all names allow, and the
+      // rows they need. The map gives way; only the few longest names are set a little narrower.
+      const size = LIST_LEAST * u, step = size * 1.5;
+      const widths = names.map((t) => widthOf(helpers, t, size)).sort((a, b) => a - b);
+      const usual = widths[Math.floor((widths.length - 1) * 0.97)] + 1.6 * u;
+      const cols = Math.max(1, Math.min(count, Math.floor(side / usual))), rows = Math.ceil(count / cols);
+      best = { size, step, cols, rows, h: rows * step + 0.6 * u, fits: rows * step + 0.6 * u <= most };
     }
     list = best;
   }
+  // the drawing is the first to go when a very long list needs the room
+  const least = Math.min(MAP_LEAST, 14) * u;
+  const squeeze = list && !list.fits && (wide ? factsH + artH + list.h + footH + 1 * u > room : room - factsH - artH - list.h - footH - 1.2 * u < least);
+  if (squeeze) { artW = 0; artH = 0; }
   let map, info;
   if (wide) {
     const gap = 2.4 * u;
@@ -160,6 +182,22 @@ export function linePlan(line, card, u, helpers) {
 }
 
 /* ---------- the map ---------- */
+
+/* ---------- label collisions ---------- */
+
+/** Whether the straight piece a–b passes through the box grown by pad on every side. */
+export function crosses([ax, ay], [bx, by], box_, pad = 0) {
+  const x0 = box_.x - pad, y0 = box_.y - pad, x1 = box_.x + box_.w + pad, y1 = box_.y + box_.h + pad;
+  if ((ax < x0 && bx < x0) || (ax > x1 && bx > x1) || (ay < y0 && by < y0) || (ay > y1 && by > y1)) return false;
+  let lo = 0, hi = 1;
+  for (const [p, q] of [[ax - bx, ax - x0], [bx - ax, x1 - ax], [ay - by, ay - y0], [by - ay, y1 - ay]]) {
+    if (p === 0) { if (q < 0) return false; continue; }
+    const t = q / p;
+    if (p < 0) lo = Math.max(lo, t); else hi = Math.min(hi, t);
+    if (lo > hi) return false;
+  }
+  return true;
+}
 
 /** A projection that shows the box [south..north, west..east] whole inside the rectangle. */
 export function frame(bounds, b, pad) {
@@ -196,16 +234,21 @@ function dashed(pen, points, project, u) {
 export function placeNames(items, b, taken = []) {
   const placed = [], over = (a, c) => a.x < c.x + c.w && a.x + a.w > c.x && a.y < c.y + c.h && a.y + a.h > c.y;
   for (const it of items) {
-    const g = it.r + 0.5;
-    const spots = [[it.mx + g, it.my - it.h / 2], [it.mx - g - it.w, it.my - it.h / 2], [it.mx - it.w / 2, it.my + g], [it.mx - it.w / 2, it.my - g - it.h],
-      [it.mx + g * 0.7, it.my - g * 0.7 - it.h], [it.mx + g * 0.7, it.my + g * 0.7], [it.mx - g * 0.7 - it.w, it.my - g * 0.7 - it.h], [it.mx - g * 0.7 - it.w, it.my + g * 0.7]];
     let pick = null, score = Infinity;
-    spots.forEach(([sx, sy], i) => {
-      const box_ = { x: Math.max(b.x, Math.min(b.x + b.w - it.w, sx)), y: Math.max(b.y, Math.min(b.y + b.h - it.h, sy)), w: it.w, h: it.h };
-      if (placed.some((p) => over(box_, p)) || taken.some((p) => p.id !== it.id && over(box_, p))) return;
-      const n = i * 0.2 + Math.abs(box_.x - sx) + Math.abs(box_.y - sy) + (it.avoid?.(box_) || 0);
-      if (n < score) { score = n; pick = box_; }
-    });
+    // a name that must stand (an end of the ride) is tried farther out, and at last over the small stop dots
+    const tries = it.must ? [[1, true], [2.5, true], [4.5, true], [1, false], [2.5, false], [7, false]] : [[1, true]];
+    for (const [far, keepOff] of tries) {
+      const g = (it.r + (it.gap ?? 0.5)) * far;
+      const spots = [[it.mx + g, it.my - it.h / 2], [it.mx - g - it.w, it.my - it.h / 2], [it.mx - it.w / 2, it.my + g], [it.mx - it.w / 2, it.my - g - it.h],
+        [it.mx + g * 0.7, it.my - g * 0.7 - it.h], [it.mx + g * 0.7, it.my + g * 0.7], [it.mx - g * 0.7 - it.w, it.my - g * 0.7 - it.h], [it.mx - g * 0.7 - it.w, it.my + g * 0.7]];
+      spots.forEach(([sx, sy], i) => {
+        const box_ = { x: Math.max(b.x, Math.min(b.x + b.w - it.w, sx)), y: Math.max(b.y, Math.min(b.y + b.h - it.h, sy)), w: it.w, h: it.h };
+        if (placed.some((p) => over(box_, p)) || (keepOff && taken.some((p) => p.id !== it.id && over(box_, p)))) return;
+        const n = i * 0.2 + Math.abs(box_.x - sx) + Math.abs(box_.y - sy) + (it.avoid?.(box_) || 0);
+        if (n < score) { score = n; pick = box_; }
+      });
+      if (pick) break;
+    }
     if (pick) placed.push({ ...pick, id: it.id });
   }
   return placed;
@@ -221,7 +264,17 @@ function drawMap(pen, line, P, T, helpers) {
   pen.clip({ ...map, id: 'line-map' });
   if (line.view !== 'segment') {
     for (const piece of g.net) trace(pen, piece, project, view, eps);
-    pen.stroke(mix(T.bg, T.text, line.view === 'network' ? 0.72 : 0.3), (line.view === 'network' ? (line.mode === 'bus' ? 0.16 : 0.45) : 0.2) * u);
+    pen.stroke(mix(T.bg, T.text, line.view === 'network' ? 0.62 : 0.3), (line.view === 'network' ? (line.mode === 'bus' ? 0.14 : 0.4) : 0.2) * u);
+  }
+  if (line.view === 'network') { // the poster's own line, marked among the others
+    const own = () => (g.path ? trace(pen, whole, project, view, eps) : dashed(pen, whole, project, u));
+    own(); pen.stroke(T.bg, 1.5 * u);
+    own(); pen.stroke(ink, 0.75 * u);
+    for (const i of [0, line.stops.length - 1]) {
+      const [px, py] = project(g.path ? g.path[line.at[i]] : [line.stops[i][1], line.stops[i][2]]);
+      disc(pen, px, py, 0.9 * u); pen.fill(T.bg);
+      disc(pen, px, py, 0.9 * u); pen.stroke(T.text, 0.3 * u);
+    }
   }
   if (line.view !== 'network') {
     if (line.view === 'line') { // the rest of the variant, outside the chosen stretch
@@ -259,9 +312,15 @@ function drawMap(pen, line, P, T, helpers) {
       const spread = [...rest].sort((a, b) => spreadRank(a) - spreadRank(b));
       const order = [...new Set([line.from, line.to, ...shown.filter((i) => i === 0 || i === last), ...spread])];
       const markers = shown.map((i) => { const [px, py] = where(i), r = (end(i) ? 1.25 : 0.55) * u; return { id: String(i), x: px - r, y: py - r, w: 2 * r, h: 2 * r }; });
-      const dots = (g.path ? chosen : []).map(project);
-      const step = Math.max(1, Math.floor(dots.length / 400));
-      const along = dots.filter((_, i) => !(i % step));
+      // the line as drawn: a name may not lie on it (the two ends of the ride only where nothing else is free)
+      const ridden = (g.path ? chosen : shown.map((i) => [line.stops[i][1], line.stops[i][2]])).map(project);
+      const rest_ = line.view === 'line' ? (g.path ? whole : []).map(project) : [];
+      const hits = (b) => {
+        let n = 0;
+        for (let k = 1; k < ridden.length; k++) if (crosses(ridden[k - 1], ridden[k], b, 0.4 * u)) n++;
+        for (let k = 1; k < rest_.length; k++) if (crosses(rest_[k - 1], rest_[k], b, 0.2 * u)) n++;
+        return n;
+      };
       const items = [], sets = new Map(), named = new Set();
       let numbered = 0;
       for (const i of order) {
@@ -274,10 +333,12 @@ function drawMap(pen, line, P, T, helpers) {
         named.add(line.stops[i][0]);
         numbered++;
         const size = (ends ? 1.9 : listed ? 1.15 : 1.35) * u, set = setOf(helpers, text);
-        items.push({ id: String(i), mx: px, my: py, r: (ends ? 1.25 : 0.55) * u, w: set.width * size + 0.8 * u, h: size * 1.45, avoid: (b) => along.reduce((n, [x, y]) => n + (x > b.x && x < b.x + b.w && y > b.y && y < b.y + b.h ? 0.5 : 0), 0) });
+        items.push({ id: String(i), mx: px, my: py, r: (ends ? 1.25 : 0.55) * u, w: set.width * size + 0.8 * u, h: size * 1.45, gap: 0.45 * u, must: ends, avoid: ends ? (b) => hits(b) * 4 : (b) => (hits(b) ? Infinity : 0) });
         sets.set(String(i), { set, size, ends });
       }
-      for (const b of placeNames(items, map, markers)) {
+      const placed = placeNames(items, map, markers);
+      helpers.audit?.({ labels: placed.map((b) => ({ ...b, end: sets.get(b.id).ends, crossing: hits(b) })), wanted: items.length, map, markers });
+      for (const b of placed) {
         const { set, size, ends } = sets.get(b.id), f = size / set.upm;
         rect(pen, b.x, b.y, b.w, b.h); pen.fill(T.bg);
         if (ends) { rect(pen, b.x, b.y, b.w, b.h); pen.stroke(T.text, 0.14 * u); }
@@ -305,6 +366,7 @@ function spreadRank(i) {
 
 export function drawLineCard(pen, line, L, T, helpers) {
   const P = linePlan(line, L.card, L.u, helpers), { u, head, info } = P, ink = inkOf(line, T);
+  helpers.audit?.({ plan: P, card: L.card });
   const paperOn = ratio(ink, '#FFFFFF') > ratio(ink, '#141414') ? '#FFFFFF' : '#141414';
   // the badge: the line's number, or in the network view its mode
   const label = line.view === 'network' ? MODES[line.mode] : line.name;
@@ -345,6 +407,7 @@ export function drawLineCard(pen, line, L, T, helpers) {
       write(pen, helpers, line.stops[line.from + n][0], cx + Math.max(used + 0.45 * s, 1.55 * s), cy, s, T.text, 0, colW - Math.max(used + 0.45 * s, 1.55 * s) - 0.8 * u);
     }
   }
+  helpers.audit?.({ bottom: y + (P.list ? P.list.rows * P.list.step : 0), footTop: P.foot - P.footH });
   let fy = P.foot - P.footH + 0.6 * u;
   for (const s of P.notes) { fy += 1.7 * u; write(pen, helpers, s, info.x, fy - 0.5 * u, 1.2 * u, T.text, 0, info.w); }
 }

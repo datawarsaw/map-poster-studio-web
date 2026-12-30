@@ -17,7 +17,7 @@ UA = "cartographication-transit-data/1.0"
 SCHEMA = 1
 LEG_TOLERANCE = 3.0       # metres, the chosen line
 NET_TOLERANCE = 25.0      # metres, the network behind it
-KEEP_VERSIONS = 2         # the current set and the one before, for pages still open
+KEEP_VERSIONS = 3         # the current set and two before, for pages still open while it is refreshed daily
 M = 111195.08
 
 CITIES = {

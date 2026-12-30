@@ -65,3 +65,27 @@
 @media (max-width: 520px) {
   .transit-gallery-section .gallery-grid { grid-template-columns: 1fr; }
 }
+
+/* ---------- My Line posters (P17.2) ---------- */
+#my-line { scroll-margin-top: 1rem; }
+.line-filters { display: flex; flex-wrap: wrap; gap: .75rem 2rem; margin: 0 0 .5rem; }
+.line-filters fieldset, .line-orient { border: 0; padding: 0; margin: 0; min-width: 0; }
+.line-filters legend { font-size: .8rem; color: var(--soft); padding: 0; margin-bottom: .25rem; }
+.filter-row, .line-orient { display: flex; flex-wrap: wrap; gap: .4rem; }
+.filter-row label, .line-orient label { position: relative; cursor: pointer; }
+.filter-row input, .line-orient input { position: absolute; opacity: 0; width: 100%; height: 100%; margin: 0; cursor: pointer; }
+.filter-row span, .line-orient span { display: inline-flex; align-items: center; min-height: 2.75rem; padding: 0 .9rem; border: 1px solid var(--rule); border-radius: 6px; background: var(--field); font-size: .88rem; }
+.filter-row input:checked + span, .line-orient input:checked + span { background: #1b1a17; border-color: #1b1a17; color: #f5efe0; }
+.filter-row input:focus-visible + span, .line-orient input:focus-visible + span { outline: 2px solid #d93a1e; outline-offset: 2px; }
+.line-card[hidden] { display: none; }
+/* room kept for what the script builds, so that the page does not jump */
+.line-filters { min-height: 4.2rem; }
+#line-count { min-height: 1.5em; }
+#line-gallery-grid { min-height: 100vh; align-content: start; }
+.line-card .gallery-card-meta { flex-wrap: wrap; }
+.line-card .gallery-card-meta span { white-space: normal; }
+.line-actions { display: grid; gap: .4rem; }
+.line-actions .gallery-open-link.quiet { background: transparent; color: inherit; border: 1px solid var(--rule); }
+.line-orient { margin-bottom: .5rem; }
+.line-orient label { flex: 1; }
+.line-orient span { width: 100%; justify-content: center; }

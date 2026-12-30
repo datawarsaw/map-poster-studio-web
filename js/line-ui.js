@@ -40,7 +40,9 @@ export const library = {
 /** "valid from – to", and whether that has passed. */
 export function validity(source, today = new Date().toISOString().slice(0, 10)) {
   const span = `Timetable data of ${dateText(source.produced)}, for ${dateText(source.validFrom)} to ${dateText(source.validTo)}.`;
-  return today > source.validTo ? `${span} This snapshot has run out, so lines may have changed since.` : span;
+  if (today > source.validTo) return `${span} This snapshot has run out, so lines may have changed since.`;
+  const left = Math.round((Date.parse(source.validTo) - Date.parse(today)) / 864e5);
+  return left <= 7 ? `${span} It runs out ${left === 0 ? 'today' : left === 1 ? 'tomorrow' : `in ${left} days`}.` : span;
 }
 
 /** Who made the data, under what terms, when, and what was changed. */

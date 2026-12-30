@@ -10,7 +10,8 @@ import {
 } from './scene.js';
 import { makePNG, makePDF, makePrintPDF, makeSVG, makeSVGFile, pixelSize, dpiFor } from './export.js';
 import { setupRail } from './rail-ui.js';
-import { setupLine } from './line-ui.js';
+import { setupLine, library } from './line-ui.js';
+import { LINE_PRESETS, presetLine } from '../gallery/lines.js';
 import { validateLine, lineCentre, lineSummary, autoTitle, autoSubtitle as lineSubtitle } from './line.js';
 import { validateRail, railBox, RailError } from './rail.js';
 import { KINDS } from './rail-poster.js';
@@ -80,7 +81,8 @@ let home, data = null, place = null, state, picker, exporting = false, myStudio 
 
 function restore() {
   let saved = {};
-  try { saved = JSON.parse(localStorage.getItem(STORE)) || {}; } catch { /* private mode or damaged entry */ }
+  // a reloaded tab gets its own poster back, not the one another tab saved last
+  try { saved = JSON.parse(sessionStorage.getItem(STORE) || localStorage.getItem(STORE)) || {}; } catch { /* private mode or damaged entry */ }
   const s = { ...DEFAULTS };
   for (const k in s) if (!['story', 'places', 'travel', 'typography', 'route', 'transit', 'palette', 'hidden', 'topo', 'outdoor', 'city', 'rail', 'line'].includes(k) && typeof saved[k] === typeof s[k]) s[k] = saved[k];
   s.story = validateStory(saved.story, { strict: false });
@@ -122,7 +124,10 @@ function save() {
   const { cx, cy, story, places, travel, typography, route, transit, palette, hidden, topo, outdoor, city, rail, line, ...rest } = state, [lat, lon] = centre();
   const cleanTopo = serializeTopo(topo), cleanOutdoor = validateOutdoor(outdoor);
   const cleanStory = serializeStory(story), cleanPlaces = serializePlaces(places), cleanTravel = serializeTravel(travel), cleanTypo = serializeTypography(typography), style = serializeStyle(state);
-  try { localStorage.setItem(STORE, JSON.stringify({ ...rest, lat, lon, place, ...(cleanStory && { story: cleanStory }), ...(cleanPlaces && { places: cleanPlaces }), ...(cleanTravel && { travel: cleanTravel }), ...(cleanTypo && { typography: cleanTypo }), ...(route && { route }), ...(transit && { transit }), ...(cleanTopo && { topo: cleanTopo }), ...(cleanOutdoor && { outdoor: cleanOutdoor }), ...(city && { city }), ...(rail && { rail }), ...(line && { line }), ...(style && { style }) })); } catch { /* still usable unsaved */ }
+  const text = JSON.stringify({ ...rest, lat, lon, place, ...(cleanStory && { story: cleanStory }), ...(cleanPlaces && { places: cleanPlaces }), ...(cleanTravel && { travel: cleanTravel }), ...(cleanTypo && { typography: cleanTypo }), ...(route && { route }), ...(transit && { transit }), ...(cleanTopo && { topo: cleanTopo }), ...(cleanOutdoor && { outdoor: cleanOutdoor }), ...(city && { city }), ...(rail && { rail }), ...(line && { line }), ...(style && { style }) });
+  for (const box of ['localStorage', 'sessionStorage']) {
+    try { globalThis[box].setItem(STORE, text); } catch { /* still usable unsaved */ }
+  }
   myStudio?.scheduleAutosave();
 }
 
@@ -2426,7 +2431,8 @@ function undoPreset() {
     showMap(old.data);
     set({});
     describe();
-  } else goLive(place, aim.lat, aim.lon);
+  } else if (place?.regional) { showMap(makeRegionalMap({ lat: aim.lat, lon: aim.lon, half: state.half })); set({ cx: 0, cy: 0 }); describe(); }
+  else goLive(place, aim.lat, aim.lon);
   markDistrict();
 }
 
@@ -3337,6 +3343,26 @@ const lineApp = {
   say,
 };
 
+/** A ready-made line poster of the gallery: made from the current library, over a backed-up poster. */
+async function openLinePreset(preset, { landscape, wall, save }) {
+  try {
+    say('Reading the transit library…');
+    const { line } = await presetLine(preset, library);
+    adoptLine(line, { landscape });
+    const neat = (s, max) => [...simplify(home.type, s)].slice(0, max).join('').trim();
+    Object.assign(state, { theme: preset.theme, lettering: preset.lettering, layout: 'classic', size: 'a3', border: true, palette: null, hidden: [], typography: null, title: neat(autoTitle(line), 40), subtitle: neat(lineSubtitle(line), 60) });
+    set({});
+    syncInputs(); typoUi?.sync();
+    showBackup('My Line poster from the gallery. Your previous poster is backed up.');
+    say(`${lineSummary(line)}.`);
+    if (save) { await myStudio.saveNew(); $('my-studio-open').click(); }
+    else if (wall) $('print-studio').click();
+  } catch (err) {
+    console.warn('Line preset failed:', err);
+    say('That line poster could not be made. Check your connection and try again. Your poster is unchanged.');
+  }
+}
+
 async function start() {
   const offerRetry = (text) => {
     $('loading').replaceChildren(`${text} `, button('Try again', () => location.reload()));
@@ -3365,7 +3391,9 @@ async function start() {
   if (restoredTabProject) place = restoredTabProject.place;
   const transitId = new URLSearchParams(location.search).get('transit');
   const transitEntry = !restoredTabProject && transitId && TRANSIT_PRESETS.find((p) => p.id === transitId);
-  const preset = !restoredTabProject && !transitEntry && readPreset();
+  const query = new URLSearchParams(location.search);
+  const lineEntry = !restoredTabProject && !transitEntry && LINE_PRESETS.find((p) => p.id === query.get('line'));
+  const preset = !restoredTabProject && !transitEntry && !lineEntry && readPreset();
   if (preset) showPresetBanner(preset);
   syncInputs();
   markDistrict();
@@ -3420,7 +3448,11 @@ async function start() {
     }
   } else if (place?.regional) { showMap(makeRegionalMap({ lat: restoredTabProject ? restoredTabProject.view.lat : saved.lat, lon: restoredTabProject ? restoredTabProject.view.lon : saved.lon, half: restoredTabProject ? restoredTabProject.view.half : saved.half })); set({ cx: 0, cy: 0 }); describe(); } // the frame's centre is the new map's origin
   else if (place) { picker.show(place); goLive(place, restoredTabProject ? restoredTabProject.view.lat : saved.lat, restoredTabProject ? restoredTabProject.view.lon : saved.lon); } else { showMap(home); set({}); }
-  if (!restoredTabProject && !transitEntry && !preset) {
+  if (lineEntry) {
+    history.replaceState(null, '', location.pathname); // a reload keeps the poster as edited, not the preset anew
+    await openLinePreset(lineEntry, { landscape: query.get('o') === 'landscape', wall: query.has('wall'), save: query.has('save') });
+  }
+  if (!restoredTabProject && !transitEntry && !lineEntry && !preset) {
     let hasLocal = false;
     try { hasLocal = Boolean(localStorage.getItem(STORE)); } catch { hasLocal = false; }
     if (!hasLocal) {

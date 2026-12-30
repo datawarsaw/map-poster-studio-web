@@ -11,6 +11,7 @@
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="styles.css">
 <link rel="stylesheet" href="gallery.css">
+<script type="module" src="js/gallery-lines.js"></script>
 <script type="module" src="js/gallery.js"></script>
 </head>
 <body>
@@ -21,6 +22,23 @@
     <p class="gallery-intro">Ready-made transit posters and twelve city street maps. Each opens directly in the studio — no files needed.</p>
     <p class="byline">Cartographication · by Warsaw Digital Studio</p>
   </header>
+  <section id="my-line" aria-labelledby="h-my-line" class="transit-gallery-section">
+    <h2 id="h-my-line">My Line posters</h2>
+    <p class="gallery-intro">A tram, metro or bus line of Warszawa or Helsinki, drawn from the current timetable data. Open one, make it yours: stops, words, colours and paper.</p>
+    <div class="line-filters" id="line-filters">
+      <fieldset><legend>City</legend><div id="filter-city" class="filter-row"></div></fieldset>
+      <fieldset><legend>Transport</legend><div id="filter-mode" class="filter-row"></div></fieldset>
+    </div>
+    <p class="note" id="line-count" role="status"></p>
+    <div class="gallery-grid" id="line-gallery-grid" role="list" aria-label="My Line posters"></div>
+    <p class="gallery-intro" id="line-credits"></p>
+    <p class="gallery-intro">A3 print proofs (PDF, 3 mm bleed, timetable data of 30 December 2026):
+      <a href="proofs/warsaw-m2-A3-portrait-print.pdf" download>Warszawa M2</a> ·
+      <a href="proofs/warsaw-180-A3-portrait-print.pdf" download>Warszawa 180</a> ·
+      <a href="proofs/helsinki-m1-A3-portrait-print.pdf" download>Helsinki M1</a> ·
+      <a href="proofs/helsinki-4-A3-landscape-print.pdf" download>Helsinki 4</a>.
+      Checked digitally; not yet test-printed on paper.</p>
+  </section>
   <section aria-labelledby="h-transit-gallery" class="transit-gallery-section">
     <h2 id="h-transit-gallery">Transit Gallery</h2>
     <p class="gallery-intro">Real metro, tram and transit geometry across 8 European cities — Warszawa, Helsinki, Kraków, Gdańsk, Tampere, Turku, Berlin and Stockholm. One click opens an editable poster with selectable transit styles, no GTFS file needed.</p>

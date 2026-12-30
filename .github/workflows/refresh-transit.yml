@@ -1,0 +1,151 @@
+# P17.2: the transit library, refreshed from the operators' feeds. A sound change is tested, sent through
+# the tests workflow, moved to main and checked on the two sites. posters.wds.quest reads /transit/ from
+# GitHub Pages, so no other credential than the job's own token is used.
+name: transit data
+on:
+  schedule:
+    - cron: '17 4 * * *'
+  workflow_dispatch:
+    inputs:
+      scenario:
+        description: live publishes; the others are rehearsals that never publish
+        type: choice
+        options: [live, unchanged, change, corrupt, shrunk]
+        default: live
+      rollback:
+        description: take back the last published data and hold further publishing (transit/HOLD)
+        type: boolean
+        default: false
+permissions:
+  contents: write
+  actions: write
+  pages: write
+  issues: write
+concurrency:
+  group: transit-data
+  cancel-in-progress: false
+env:
+  SCENARIO: ${{ inputs.scenario || 'live' }}
+  GH_TOKEN: ${{ github.token }}
+  PAGES_URL: https://datawarsaw.github.io/map-poster-studio-web/
+  SITE_URL: https://posters.wds.quest/
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 20
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/cache@v4
+        with:
+          path: tools/.cache
+          key: gtfs-${{ github.run_id }}
+          restore-keys: gtfs-
+      - name: take back the last published data
+        if: inputs.rollback
+        run: |
+          last=$(git log --grep='^data(transit): refresh' -1 --format=%H)
+          test -n "$last"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git revert --no-commit "$last"
+          echo "Held after a rollback of $last. Delete this file to let the daily refresh publish again." > transit/HOLD
+          git add transit
+          echo "MESSAGE=data(transit): roll back $last and hold" >> "$GITHUB_ENV"
+          echo "PUBLISH=true" >> "$GITHUB_ENV"
+      - name: download, build and judge
+        id: refresh
+        if: ${{ !inputs.rollback }}
+        continue-on-error: true
+        run: |
+          keep=""; [ "$SCENARIO" = change ] && keep=--keep
+          python tools/refresh_transit.py --scenario "$SCENARIO" $keep --report refresh-report.json
+      - name: anything to publish
+        if: ${{ !inputs.rollback }}
+        run: |
+          if [ -n "$(git status --porcelain transit)" ]; then
+            echo "PUBLISH=true" >> "$GITHUB_ENV"
+            echo "MESSAGE=data(transit): refresh ${{ steps.refresh.outputs.publish }}" >> "$GITHUB_ENV"
+          else
+            echo "Nothing to publish: no commit, no deployment."
+          fi
+      - name: validate the candidate
+        if: env.PUBLISH == 'true'
+        run: |
+          node --test tests/*.test.mjs
+          # against the raw feeds themselves, for the cities just rebuilt from them
+          if [ "$SCENARIO" = live ] && [ -n "${{ steps.refresh.outputs.publish }}" ]; then
+            node --max-old-space-size=8000 tools/verify_transit_data.mjs tools/.cache "${{ steps.refresh.outputs.publish }}"
+          fi
+          cp sw.js /tmp/sw.js && python3 tools/stamp.py . && diff /tmp/sw.js sw.js
+          test -z "$(git status --porcelain -- . ':!transit' ':!refresh-report.json')"
+      - name: commit, and wait for the tests workflow on that very commit
+        if: env.PUBLISH == 'true' && env.SCENARIO == 'live'
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -A transit
+          git commit -m "$MESSAGE"
+          sha=$(git rev-parse HEAD)
+          echo "SHA=$sha" >> "$GITHUB_ENV"
+          git push --force origin HEAD:refs/heads/data/transit-refresh
+          gh workflow run test.yml --ref data/transit-refresh
+          for i in $(seq 30); do
+            run=$(gh run list --workflow test.yml --commit "$sha" --json databaseId --jq '.[0].databaseId')
+            [ -n "$run" ] && break
+            sleep 10
+          done
+          test -n "$run"
+          gh run watch "$run" --exit-status --interval 20
+      - name: publish (main, then Pages)
+        if: env.PUBLISH == 'true' && env.SCENARIO == 'live'
+        run: |
+          # a fast-forward only: if main moved meanwhile this fails, and the next run starts from the new main
+          git push origin "$SHA:refs/heads/main"
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds" --jq .status
+      - name: check both sites serve it
+        id: live
+        if: env.PUBLISH == 'true' && env.SCENARIO == 'live'
+        run: |
+          python tools/check_live.py "$PAGES_URL" --wait 900
+          python tools/check_live.py "$SITE_URL" --wait 900
+      - name: put the last good set back
+        if: failure() && steps.live.conclusion == 'failure'
+        run: |
+          git revert --no-edit "$SHA"
+          git push origin HEAD:main
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds" --jq .status
+      - name: what happened
+        if: always()
+        run: |
+          [ -f refresh-report.json ] && { echo '```json'; cat refresh-report.json; echo '```'; } >> "$GITHUB_STEP_SUMMARY" || true
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: refresh-report
+          path: refresh-report.json
+          if-no-files-found: ignore
+      - name: the result of the refresh
+        if: steps.refresh.outcome == 'failure'
+        run: exit 1
+      - name: tell, or clear, the standing alert
+        if: always() && env.SCENARIO == 'live'
+        run: |
+          title='Transit data refresh needs attention'
+          open=$(gh issue list --state open --search "in:title \"$title\"" --json number --jq '.[0].number')
+          run_url="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+          if [ "${{ job.status }}" = success ]; then
+            [ -z "$open" ] || gh issue close "$open" --comment "Refreshed without errors: $run_url"
+          else
+            body="The refresh failed or kept the last good set. Details: $run_url"
+            [ -f refresh-report.json ] && body="$body"$'\n\n'"$(python3 -c "import json;r=json.load(open('refresh-report.json'));print('\n'.join('- '+e for e in r['errors']+r['warnings']))")"
+            if [ -z "$open" ]; then gh issue create --title "$title" --body "$body"; else gh issue comment "$open" --body "$body"; fi
+          fi

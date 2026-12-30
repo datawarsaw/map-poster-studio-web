@@ -38,7 +38,7 @@ function themeSwatch(themeId) {
 }
 
 function buildCard(preset) {
-  const card = document.createElement('article');
+  const card = document.createElement('div');
   card.className = 'gallery-card';
   card.setAttribute('role', 'listitem');
   card.dataset.preset = preset.id;
@@ -87,7 +87,7 @@ function customize(preset) {
 }
 
 function buildTransitCard(preset) {
-  const card = document.createElement('article');
+  const card = document.createElement('div');
   card.className = 'gallery-card transit-card';
   card.setAttribute('role', 'listitem');
   card.dataset.transitPreset = preset.id;

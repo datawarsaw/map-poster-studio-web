@@ -179,7 +179,8 @@ export const autoTitle = (line) => `${MODES[line.mode]} ${line.name}`.slice(0, 4
 export const autoSubtitle = (line) => {
   const a = line.stops[line.from][0], b = line.stops[line.to][0];
   const text = a === b ? `A loop from ${a}` : `${a} – ${b}`;
-  return [...text].slice(0, 60).join('');
+  // two long names are not cut in the middle of one: the poster's head has them in full
+  return [...text].length <= 60 ? text : `${line.cityName} · ${line.to - line.from + 1} stops`;
 };
 
 /* ---------- geometry of the chosen part ---------- */

@@ -388,7 +388,7 @@ export function draw(pen, state, data, view, { skipMap = false, draft = false } 
   // Under the map, outside its clip: the figures and the profile.
   const metrics = L.card?.outdoor ? computeOutdoorMetrics(state.travel, state.route, state.outdoor.activity) : null;
   const railHelpers = { setLine, glyph, face: data.type.text, plain: (s) => simplify(data.type, s) };
-  if (L.card?.line) drawLineCard(pen, state.line, L, T, railHelpers);
+  if (L.card?.line) drawLineCard(pen, state.line, L, T, { ...railHelpers, audit: pen.audit });
   else if (L.card?.stock) drawStockCard(pen, state.rail, state.route, L, T, railHelpers);
   else if (L.card?.rail) drawRailCard(pen, state.rail, L, T, railHelpers);
   else if (metrics) drawOutdoorProfile(pen, state.outdoor, metrics, L, T, { setLine, glyph, face: data.type.text });

@@ -35,6 +35,30 @@ check them against the raw feeds with `node --max-old-space-size=8000 tools/veri
 run `node --test tests/*.test.mjs` and `python tools/stamp.py .`. `python tools/build_transit_data.py --check`
 says whether a published set is about to run out. Sources, terms and credits: `NOTICE.md`.
 
+### Refreshed every day
+
+The workflow **transit data** (`.github/workflows/refresh-transit.yml`, daily at 04:17 UTC and by hand) runs
+`tools/refresh_transit.py`. A new set replaces the published one only when it is sound (dates, licences,
+credits, no large loss of lines, variants or stops) and worth publishing: the network changed, the set is
+about to run out, or it is a week old. It is then tested, sent through the tests workflow on its commit, moved
+to `main`, and checked byte for byte on GitHub Pages and posters.wds.quest (which reads `/transit/` from
+Pages, with its own copy as a fallback). Otherwise there is no commit and no deployment. A failed or
+suspicious feed keeps the last good set and opens the issue *Transit data refresh needs attention*, which also
+warns when a set is within a week of running out.
+
+- Rehearsals that never publish: run it with `scenario` = `unchanged`, `change`, `corrupt` or `shrunk`
+  (the last two are meant to fail).
+- Roll back: run it with `rollback`. It reverts the last data commit and writes `transit/HOLD`; delete that
+  file to resume publishing.
+- GitHub switches scheduled workflows off after 60 days without any activity in a repository.
+- Saved posters and projects carry their own copy of the line, so no refresh changes them.
+
+## Transit gallery
+
+`gallery/lines.js` lists the ready-made My Line posters of `gallery.html`. A preset names a line, a ride and
+looks, not a data version; miniatures are drawn in the browser by the studio's own code.
+`node tools/audit_posters.mjs` draws every variant of both cities and fails on anything that would spoil a print.
+
 ## Use it
 
 1. Search for a town, or paste coordinates such as `-33.9249, 18.4241`.

@@ -2,7 +2,7 @@
 // Checks the published transit sets against the raw feeds they were made from, with a reader of its own
 // (the studio's GTFS ZIP reader, not the builder's Python): every variant's stop order, trip count, service
 // days, first and last departure, night trips and geometry.
-//   node tools/verify_transit_data.mjs [cache-dir]
+//   node tools/verify_transit_data.mjs [cache-dir] [city,city]   (only the cities whose feed is at hand)
 import { openAsBlob, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -12,6 +12,7 @@ import { decode } from '../js/line.js';
 
 const root = fileURLToPath(new URL('..', import.meta.url));
 const cache = process.argv[2] || join(root, 'tools', '.cache');
+const only = process.argv[3]?.split(',').filter(Boolean);
 const read = (p) => JSON.parse(readFileSync(join(root, 'transit', p), 'utf8'));
 const M = 111195.08;
 const toXY = (lat0) => ([lat, lon]) => [lon * M * Math.cos((lat0 * Math.PI) / 180), lat * M];
@@ -25,6 +26,7 @@ const fail = (why) => { if (failures++ < 25) console.log('FAIL', why); };
 
 const index = read('index.json');
 for (const [key, entry] of Object.entries(index.cities)) {
+  if (only?.length && !only.includes(key)) continue;
   const file = join(cache, `${key}.zip`);
   const blob = await openAsBlob(file);
   const zip = await indexGtfsZip(blob);

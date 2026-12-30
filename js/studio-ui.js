@@ -358,6 +358,8 @@ export function mountMyStudio({
     setActiveMeta: (meta) => {
       activeProject = meta?.id ? { id: meta.id, name: meta.name || 'Poster', rev: meta.rev || 1 } : null;
     },
+    /** The poster on screen as a new saved project; nothing saved before is written over. */
+    saveNew: () => saveCurrent({ asNew: true, reason: 'Saved from the gallery' }),
     restoreLastSession: async () => {
       try { return await store.getLastSession(); } catch { return null; }
     },
