@@ -70,8 +70,13 @@ export const P19_PRESETS = [
         "licence": "CC BY-SA 4.0"
       },
       {
-        "name": "Wikipedia (en), Finnish Steam Locomotive Class A3",
-        "url": "https://en.wikipedia.org/wiki/Finnish_Steam_Locomotive_Class_A3",
+        "name": "Wikipedia (fi), Riihimäki–Pietari-rata (opened 11 September 1870)",
+        "url": "https://fi.wikipedia.org/wiki/Riihim%C3%A4ki%E2%80%93Pietari-rata",
+        "licence": "CC BY-SA 4.0"
+      },
+      {
+        "name": "Wikipedia (en), List of Finnish locomotives (VR class A3, Dübs, 1869)",
+        "url": "https://en.wikipedia.org/wiki/List_of_Finnish_locomotives",
         "licence": "CC BY-SA 4.0"
       },
       {
@@ -99,7 +104,7 @@ export const P19_PRESETS = [
     "sources": [
       {
         "name": "Wikipedia (en), Le Train Bleu (train)",
-        "url": "https://en.wikipedia.org/wiki/Le_Train_Bleu_(train)",
+        "url": "https://en.wikipedia.org/wiki/Le_Train_Bleu_%28train%29",
         "licence": "CC BY-SA 4.0"
       },
       {
@@ -127,7 +132,7 @@ export const P19_PRESETS = [
     "sources": [
       {
         "name": "Wikipedia (en), California Zephyr (1949–1970)",
-        "url": "https://en.wikipedia.org/wiki/California_Zephyr_(1949%E2%80%931970)",
+        "url": "https://en.wikipedia.org/wiki/California_Zephyr_%281949%E2%80%931970%29",
         "licence": "CC BY-SA 4.0"
       }
     ]
@@ -149,7 +154,7 @@ export const P19_PRESETS = [
     "note": "7 lines · 1525 mm broad gauge. Schematic reconstruction.",
     "sources": [
       {
-        "name": "Trasbus, history of Warsaw tram lines 1, 2, 3, 4, 9, 10, 11 (1908)",
+        "name": "Trasbus, line histories 1, 2, 3, 4, 7, 9 and 22 (1908)",
         "url": "https://www.trasbus.com/",
         "licence": "historical archive reference"
       },
@@ -182,13 +187,13 @@ export const P19_PRESETS = [
     "note": "4 lines · 1000 mm metre gauge. Schematic reconstruction.",
     "sources": [
       {
-        "name": "Suomen Raitiotieseura (raitio.org), Helsinki tram colour lines 1908–1926",
-        "url": "https://www.raitio.org/",
+        "name": "Suomen Raitiotieseura (raitio.org), line histories of Helsinki tram routes",
+        "url": "https://www.raitio.org/suomen-raitiotiet-ja-raitiovaunut/helsingin-raitiolinjastohistoriikki/",
         "licence": "historical society reference"
       },
       {
-        "name": "Wikipedia (en), Trams in Helsinki",
-        "url": "https://en.wikipedia.org/wiki/Trams_in_Helsinki",
+        "name": "Wikipedia (en), History of trams in Helsinki",
+        "url": "https://en.wikipedia.org/wiki/History_of_trams_in_Helsinki",
         "licence": "CC BY-SA 4.0"
       }
     ]
@@ -207,7 +212,7 @@ export const P19_PRESETS = [
     "theme": "ivory",
     "lettering": "grotesk",
     "verified": "2026-12-31",
-    "note": "10 lines · 1435 mm standard gauge. Schematic reconstruction.",
+    "note": "9 lines · 1435 mm standard gauge. Schematic reconstruction.",
     "sources": [
       {
         "name": "Wikipedia (en), London Underground (1908 joint map & lines)",
@@ -222,6 +227,21 @@ export const P19_PRESETS = [
       {
         "name": "Wikipedia (en), Great Northern and City Railway",
         "url": "https://en.wikipedia.org/wiki/Great_Northern_and_City_Railway",
+        "licence": "CC BY-SA 4.0"
+      },
+      {
+        "name": "Wikipedia (en), Tube map (1908 joint map)",
+        "url": "https://en.wikipedia.org/wiki/Tube_map",
+        "licence": "CC BY-SA 4.0"
+      },
+      {
+        "name": "Wikipedia (en), Charing Cross, Euston and Hampstead Railway",
+        "url": "https://en.wikipedia.org/wiki/Charing_Cross%2C_Euston_and_Hampstead_Railway",
+        "licence": "CC BY-SA 4.0"
+      },
+      {
+        "name": "Wikipedia (en), Baker Street and Waterloo Railway",
+        "url": "https://en.wikipedia.org/wiki/Baker_Street_and_Waterloo_Railway",
         "licence": "CC BY-SA 4.0"
       }
     ]
@@ -255,6 +275,11 @@ export const P19_PRESETS = [
       {
         "name": "Wikipedia (en), Paris Métro Line 3 (May 1910 Pereire ext.)",
         "url": "https://en.wikipedia.org/wiki/Paris_M%C3%A9tro_Line_3",
+        "licence": "CC BY-SA 4.0"
+      },
+      {
+        "name": "Wikipedia (en), Paris Métro Line 5 (Étoile – Gare du Nord from 1907)",
+        "url": "https://en.wikipedia.org/wiki/Paris_M%C3%A9tro_Line_5",
         "licence": "CC BY-SA 4.0"
       }
     ]

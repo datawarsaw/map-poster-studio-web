@@ -184,9 +184,12 @@ export const histNetCentre = (net) => {
   return { lat: b.lat, lon: b.lon };
 };
 
+/** Lines as a rider counts them: a branch drawn apart carries the badge of its line. */
+export const histNetLineCount = (net) => new Set(net.lines.map((l) => l.badge || l.id)).size;
+
 export const histNetSummary = (net) => {
   const hubs = net.stations.filter((s) => s.hub).length;
-  return `${net.city} · ${net.year} · ${net.lines.length} lines · ${net.stations.length} stations (${hubs} hubs)${net.gauge ? ` · ${net.gauge}` : ''}`;
+  return `${net.city} · ${net.year} · ${histNetLineCount(net)} lines · ${net.stations.length} stations (${hubs} hubs)${net.gauge ? ` · ${net.gauge}` : ''}`;
 };
 
 export function histNetCredits(net) {
@@ -264,6 +267,15 @@ function placeNonOverlapping(items, box, pad, u) {
       if (pen < bestPenalty) { bestPenalty = pen; best = r; }
     }
     if (best) placed.push(best);
+  }
+  // Those left out get a second try further off, on a leader line. No label already set moves.
+  for (const it of items.filter((x) => !placed.some((p) => p.id === x.id))) {
+    const spots = [3.6, 5.4].flatMap((d) => [[1, 0], [-1, 0], [0, 1], [0, -1], [0.75, 0.75], [-0.75, 0.75], [0.75, -0.75], [-0.75, -0.75]].map(([dx, dy]) => {
+      const reach = it.r + d * u;
+      return { x: it.mx + dx * reach - (it.w * (1 - Math.sign(dx))) / 2, y: it.my + dy * reach - (it.h * (1 - Math.sign(dy))) / 2, w: it.w, h: it.h, id: it.id, mx: it.mx, my: it.my, leader: true };
+    }));
+    const free = spots.find((r) => inside(r) && !markerHits(r, it.id) && !placed.some((p) => hits(r, p)));
+    if (free) placed.push(free);
   }
   return placed;
 }
@@ -346,7 +358,21 @@ export function histNetPlan(net, card, u, helpers) {
     footLines * 1.32 +
     2.6
   ) * u;
-  const panelH = Math.min(h * 0.42, Math.max(12 * u, rawPanelH));
+  // What must not be cut off: the legend, the maker's own note, both descriptions and the source line, measured
+  // as they are drawn. Where that exceeds the usual share of the card (a square sheet with many lines), the map
+  // gives up some more room, up to half of the card.
+  const lines = (text, size, most) => (text ? wrap(helpers, text, size * u, w, most).length : 0);
+  const noteLines = lines(net.caption, 1.38, 2);
+  const snap = showNotice ? lines(net.snapshotNote, 1.02, 7) : 0, sch = showNotice ? lines(net.schematicNote, 0.96, 6) : 0;
+  const owedLines = creditLines.slice(net.verified ? 2 : 1).filter((c) => c !== net.schematicNote).reduce((n, c) => n + lines(c, 0.92, 4), 0);
+  const needed = (
+    (showLegend ? 3.5 + legendRows * 2.95 + Math.ceil((kinds.length + 1) / Math.min(3, kinds.length + 1)) * 2.15 + 0.6 : 1.8) +
+    (noteLines ? noteLines * 1.8 + 0.3 : 0) +
+    (snap ? snap * 1.38 + 0.35 : 0) +
+    (sch ? sch * 1.28 + 0.35 : 0) +
+    owedLines * 1.22 + 0.1
+  ) * u;
+  const panelH = Math.max(Math.min(h * 0.5, needed), Math.min(h * 0.42, Math.max(12 * u, rawPanelH)));
   const map = { x, y: y + headH + 0.8 * u, w, h: Math.max(20 * u, h - headH - 0.8 * u - gap - panelH) };
   const panel = { x, y: map.y + map.h + gap, w, h: panelH };
   return { beside, head: { x, y, w, h: headH }, map, panel, kinds, creditLines, showLegend, showNotice };
@@ -367,7 +393,7 @@ export function drawHistNetCard(pen, net, L, T, helpers) {
   write(pen, helpers, String(net.year), tx, head.y + 4.3 * u, 4.6 * u, T.accent, 0, 20 * u);
   const afterYear = tx + 13.5 * u;
   write(pen, helpers, NET_MODES[net.mode].toUpperCase(), afterYear, head.y + 2.2 * u, 1.5 * u, T.text, 0, head.w * 0.42);
-  const subMeta = [net.country, net.gauge, `${net.lines.length} lines`].filter(Boolean).join('  ·  ');
+  const subMeta = [net.country, net.gauge, `${histNetLineCount(net)} lines`].filter(Boolean).join('  ·  ');
   write(pen, helpers, subMeta, afterYear, head.y + 4.1 * u, 1.35 * u, muted, 0, head.w * 0.48);
   if (net.schematic) {
     const pillText = 'SCHEMATIC RECONSTRUCTION';
@@ -561,27 +587,34 @@ export function drawHistNetCard(pen, net, L, T, helpers) {
     py += 0.3 * u;
   }
 
+  // The source and licence line is owed on every sheet: the notes leave room for it, and where the whole foot
+  // does not fit, its first lines (they repeat the header and the date in the source line) give way.
+  const wrapFoot = (list) => list.filter((c) => c !== net.schematicNote).flatMap((c) => wrap(helpers, c, 0.92 * u, panel.w, 4));
+  const owed = wrapFoot(creditLines.slice(net.verified ? 2 : 1));
+  const notesEnd = panel.y + panel.h - (owed.length * 1.22 + 0.1) * u;
+
   if (P.showNotice && net.snapshotNote) {
     for (const s of wrap(helpers, net.snapshotNote, 1.02 * u, panel.w, 7)) {
-      if (py + 1.3 * u > panel.y + panel.h) break;
+      if (py + 1.3 * u > notesEnd) break;
       write(pen, helpers, s, panel.x, py + 0.85 * u, 1.02 * u, T.text, 0, panel.w);
       py += 1.38 * u;
     }
-    py += 0.35 * u;
+    py = Math.min(py + 0.35 * u, notesEnd);
   }
 
   if (P.showNotice && net.schematicNote) {
     for (const s of wrap(helpers, net.schematicNote, 0.96 * u, panel.w, 6)) {
-      if (py + 1.25 * u > panel.y + panel.h) break;
+      if (py + 1.25 * u > notesEnd) break;
       write(pen, helpers, s, panel.x, py + 0.8 * u, 0.96 * u, muted, 0, panel.w);
       py += 1.28 * u;
     }
-    py += 0.35 * u;
+    py = Math.min(py + 0.35 * u, notesEnd);
   }
 
   // Mandatory attribution & verification date
-  const footLines = creditLines.filter((c) => c !== net.schematicNote).flatMap((c) => wrap(helpers, c, 0.92 * u, panel.w, 4));
-  for (const s of footLines) {
+  let foot = wrapFoot(creditLines);
+  if (py + foot.length * 1.22 * u > panel.y + panel.h) foot = owed;
+  for (const s of foot) {
     if (py + 1.2 * u > panel.y + panel.h) break;
     write(pen, helpers, s, panel.x, py + 0.78 * u, 0.92 * u, muted, 0, panel.w);
     py += 1.22 * u;

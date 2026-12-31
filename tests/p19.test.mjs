@@ -12,12 +12,12 @@ import { SERIES_PRESETS } from '../gallery/metro-tram.js';
 import { EXAMPLES, EDITIONS, validateRail, railBox } from '../js/rail.js';
 import { COLLECTION } from '../js/rail-ui.js';
 import { validateRoute } from '../js/route.js';
-import { validateHistNet, histNetCentre, histNetCredits, usedNetKinds } from '../js/history-network.js';
+import { validateHistNet, histNetCentre, histNetCredits, usedNetKinds, drawHistNetCard, histNetLineCount } from '../js/history-network.js';
 import { HISTORY_ART_IDS, historyTrainArt } from '../js/history-art.js';
 import { setBasemap } from '../js/rail-base.js';
 import { projectText, readProject } from '../js/project.js';
 import { makeSVG } from '../js/export.js';
-import { layout, fromLatLon } from '../js/scene.js';
+import { layout, fromLatLon, setLine, simplify, SIZES } from '../js/scene.js';
 
 const read = (p) => JSON.parse(readFileSync(new URL(`../${p}`, import.meta.url), 'utf8'));
 const face = read('data/type.json');
@@ -108,6 +108,7 @@ test('Legendary Railways: station order, cumulative km, vehicle art, sources, an
     assert.equal(rail.history.id, preset.id);
     assert.equal(rail.history.year, preset.year);
     assert.equal(rail.history.verified, preset.verified);
+    for (const src of rail.sources) assert.ok(src.url, `${preset.id}: the link of "${src.name}" survives loading`);
     assert.ok(HISTORY_ART_IDS.includes(rail.art.train), `original art for ${preset.id}`);
     const spec = historyTrainArt(rail.art.train);
     assert.ok(spec && spec.shapes.length > 10 && spec.length > 10 && spec.height > 2, `detailed train shapes for ${preset.id}`);
@@ -161,6 +162,7 @@ test('Historical Networks: graph consistency, unique hubs, honest schematic flag
     assert.equal(net.id, preset.id);
     assert.equal(net.year, preset.year);
     assert.equal(net.verified, preset.verified);
+    for (const src of net.sources) assert.ok(src.url, `${preset.id}: the link of "${src.name}" survives loading`);
     assert.equal(net.schematic, true, `${preset.id} marked schematic`);
     assert.ok(net.schematicNote.length > 20, `${preset.id} explains schematic nature`);
     assert.ok(net.lines.length >= 4, `${preset.id} has >= 4 distinguishable lines`);
@@ -216,6 +218,37 @@ test('Historical Networks: graph consistency, unique hubs, honest schematic flag
   }
 });
 
+test('Historical Networks: descriptions and the source line are drawn on every paper size, never cut off', () => {
+  const noop = () => {};
+  const pen = { M: noop, L: noop, Q: noop, Z: noop, fill: noop, stroke: noop, clip: noop, unclip: noop };
+  const T = { bg: '#faf7ef', text: '#22201d', accent: '#9a1f2b', water: '#9bc0d0' };
+  const plain = (s) => simplify(face, s);
+  const words = (s) => plain(s).split(/\s+/).filter(Boolean);
+  for (const preset of P19_PRESETS.filter((p) => p.collection === 'historical-network')) {
+    const net = validateHistNet(read(preset.file).histNet, { strict: true });
+    for (const size of Object.keys(SIZES).filter((k) => SIZES[k].w)) {
+      for (const landscape of [false, true]) {
+        for (const caption of ['', 'W'.repeat(40) + ' ' + 'W'.repeat(45)]) {
+          const drawn = new Set();
+          const helpers = {
+            face: face.text, plain,
+            setLine: (F, str, track) => { const set = setLine(F, str, track); return { ...set, run: set.run.map(([dx]) => [dx, str]) }; },
+            glyph: (_, str) => drawn.add(str),
+          };
+          const own = { ...net, caption };
+          const L = layout(baseState({ size, landscape, histNet: own }));
+          drawHistNetCard(pen, own, L, T, helpers);
+          const bag = new Set([...drawn].join(' ').split(/\s+/));
+          for (const line of [...net.credit, net.snapshotNote, net.schematicNote]) {
+            const lost = words(line).filter((w) => !bag.has(w));
+            assert.deepEqual(lost, [], `${preset.id} ${size} ${landscape ? 'landscape' : 'portrait'}${caption ? ' with a note' : ''}: text cut`);
+          }
+        }
+      }
+    }
+  }
+});
+
 test('validation rejects damaged historical networks and preserves Warsaw 1908 / Paris 1910 honesty', () => {
   assert.throws(() => validateHistNet({ id: 'bad', year: 1908, era: '1900-1919', mode: 'tram', stations: [], lines: [] }, { strict: true }));
   const warsaw = read('history/p19/networks/warsaw-trams-1908.json').histNet;
@@ -228,6 +261,16 @@ test('validation rejects damaged historical networks and preserves Warsaw 1908 /
   const line6 = paris.lines.find((l) => l.id === 'm6');
   assert.deepEqual(line6.stations, ['italie', 'nation'], 'Paris 1910 Line 6 is Place d’Italie–Nation');
 
+  // Trasbus line histories: the 10th and 11th electric lines opened were numbers 7 and 22.
+  assert.deepEqual(warsaw.lines.map((l) => l.badge), ['1', '2', '3', '4', '7', '9', '22']);
+  assert.equal(warsaw.lines.find((l) => l.id === 'l9').stations.at(-1), 'unii', 'line 9 ran on to pl. Unii Lubelskiej in 1908');
+  assert.ok(line5.stations.includes('nord'), 'Paris 1910 Line 5 ran to Gare du Nord');
+  const helsinki = read('history/p19/networks/helsinki-trams-1913.json').histNet;
+  assert.equal(helsinki.lines.find((l) => l.id === 'kulosaari').opened, '1910');
+  assert.match(helsinki.snapshotNote, /Katajanokka.*omitted/);
   const london = read('history/p19/networks/london-underground-1908.json').histNet;
   assert.equal(london.lines.find((l) => l.id === 'wc').kind, 'uncertain', 'Waterloo & City marked independent/uncertain on 1908 joint map');
+  assert.ok(london.lines.find((l) => l.id === 'hamp').stations.includes('golders'), 'the Hampstead line ran to Golders Green from 1907');
+  assert.equal(london.lines.find((l) => l.id === 'bak').stations[0], 'edgware_rd', 'the Bakerloo reached Edgware Road in 1907');
+  assert.equal(histNetLineCount(validateHistNet(london, { strict: true })), 9, 'the Highgate branch is not a line of its own');
 });
