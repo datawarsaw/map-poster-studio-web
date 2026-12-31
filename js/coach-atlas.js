@@ -220,7 +220,7 @@ export function drawCoachAtlasCard(pen, atlas, L, T, helpers) {
   // Layout regions within the card
   const pad = 4 * u;
   const headH = 14 * u;
-  const legendH = 20 * u;
+  const legendH = 30 * u;
   const footH = 8 * u;
   const head = { x: card.x + pad, y: card.y + pad, w: card.w - 2 * pad, h: headH };
   const map = { x: card.x + pad, y: head.y + head.h + 2 * u, w: card.w - 2 * pad, h: card.h - headH - legendH - footH - 6 * u };
@@ -254,7 +254,7 @@ export function drawCoachAtlasCard(pen, atlas, L, T, helpers) {
 
   const RAD = Math.PI / 180;
   const cosLat = Math.cos(bounds.lat * RAD);
-  const padFracX = 0.04, padFracY = 0.06;
+  const padFracX = 0.02, padFracY = 0.03;
   const spanLon = Math.max(0.01, (bounds.east - bounds.west) * cosLat);
   const spanLat = Math.max(0.01, bounds.north - bounds.south);
   const sc = Math.min((map.w * (1 - 2 * padFracX)) / spanLon, (map.h * (1 - 2 * padFracY)) / spanLat);
@@ -315,19 +315,19 @@ export function drawCoachAtlasCard(pen, atlas, L, T, helpers) {
   const legendY = legend.y;
   write(pen, helpers, 'OPERATORS', legend.x, legendY + 2.5 * u, 1.8 * u, T.text, 0, legend.w * 0.2);
 
-  // Two-column legend for operator groups
+  // Three-column legend for operator groups
   const groups = Object.entries(GROUP_COLORS)
     .filter(([name]) => stats.groupCounts?.[name] > 0 || name === 'Other operators')
     .sort((a, b) => (stats.groupCounts?.[b[0]] ?? 0) - (stats.groupCounts?.[a[0]] ?? 0));
 
-  const colW = legend.w / 2;
+  const colW = legend.w / 3;
   const rowH = 2.8 * u;
   const maxRows = Math.floor((legend.h - 8 * u) / rowH);
 
   groups.forEach(([name, color], i) => {
     const col = Math.floor(i / maxRows);
     const row = i % maxRows;
-    if (col >= 2) return;
+    if (col >= 3) return;
     const gx = legend.x + col * colW;
     const gy = legendY + 5 * u + row * rowH;
     const count = stats.groupCounts?.[name] ?? 0;
