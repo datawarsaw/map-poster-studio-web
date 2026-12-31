@@ -69,6 +69,10 @@ export function check(state, data) {
     if (a.labels.slice(i + 1).some((q) => !apart(p.poly, q.poly))) problems.push(`name ${p.id} lies on another`);
     if (p.crossing && !a.must.includes(p.id)) problems.push(`name ${p.id} lies on a line`);
   }
+  for (const [i, row] of (a.rows || []).entries()) { // the ladder and the ticket: a row ends before the next begins
+    const next = a.rows[i + 1];
+    if (next && next.col === row.col && next.top < row.bottom + 0.15 * L.u) problems.push(`${row.stop} runs into ${next.stop}`);
+  }
   if (a.smallest !== undefined && a.smallest < 0.72 * L.u) problems.push(`a name set at ${(a.smallest / L.u).toFixed(2)}u`);
   return { problems, ink, audit: a, unit: L.u };
 }

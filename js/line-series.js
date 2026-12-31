@@ -326,12 +326,38 @@ function chosenStretch(line) {
   return [of[line.from], of[line.to]].filter((i) => i >= 0);
 }
 
-/** A numbered ladder of stations in as many columns as keep it readable. */
-function ladderShape(count, height, u, most) {
-  let cols = 1;
-  while (cols < most && height / Math.ceil(count / cols) < 2.75 * u) cols++;
-  const rows = Math.ceil(count / cols), step = Math.min(4.8 * u, height / rows);
-  return { cols, rows, step, size: Math.max(0.9 * u, Math.min(1.75 * u, step * 0.52)) };
+/**
+ * A ladder of stations. tall[n]: the station has a second line under its name, and so a taller row. As many
+ * columns as keep the lettering readable; where even those are too low for second lines, every row is equal
+ * and the words stand beside the name.
+ */
+function ladderShape(tall, height, u, most) {
+  const count = tall.length, TALL = 1.5;
+  const fit = (cols, weights) => {
+    const rows = Math.ceil(count / cols);
+    let heaviest = 1;
+    for (let c = 0; c < cols; c++) heaviest = Math.max(heaviest, weights.slice(c * rows, (c + 1) * rows).reduce((n, v) => n + v, 0));
+    return { cols, rows, unit: Math.min(4.6 * u, height / heaviest) };
+  };
+  const stacked = tall.map((t) => (t ? TALL : 1));
+  let shape = null;
+  for (let cols = 1; cols <= most && !shape; cols++) {
+    const f = fit(cols, stacked);
+    if (f.unit >= 2.6 * u) shape = { ...f, weights: stacked, two: true };
+  }
+  for (let cols = 1; !shape; cols++) {
+    const f = fit(cols, tall.map(() => 1));
+    if (f.unit >= 2.5 * u || cols === most) shape = { ...f, weights: tall.map(() => 1), two: false };
+  }
+  // where each row's middle is, from the head of its column
+  const at = [];
+  let y = 0;
+  shape.weights.forEach((w, n) => {
+    if (n % shape.rows === 0) y = 0;
+    at.push(y + (w * shape.unit) / 2);
+    y += w * shape.unit;
+  });
+  return { ...shape, at, bottom: Math.max(...at.map((v, n) => v + (shape.weights[n] * shape.unit) / 2)), size: Math.max(0.9 * u, Math.min(1.75 * u, shape.unit * 0.55)) };
 }
 
 /** As many of the numbers as fit, and how many more there are. */
@@ -354,8 +380,9 @@ function metroLine(pen, line, helpers, T, u, x, y, w, h) {
   const notes = notesOf(line, helpers, u, w);
   const keyH = 2.6 * u, bottom = y + h - notes.h - 1 * u;
   const area = { x, y: top, w: ladderW, h: bottom - top - keyH };
-  const L = ladderShape(count, area.h, u, wide ? 3 : 2), colW = area.w / L.cols;
-  const cy = (n) => area.y + (n % L.rows + 0.5) * L.step, cx = (n) => area.x + Math.floor(n / L.rows) * colW + 1.6 * u;
+  const nearby = Array.from({ length: count }, (_, n) => Boolean(of[first + n] >= 0 && data.near.get(of[first + n])));
+  const L = ladderShape(nearby, area.h, u, wide ? 3 : 2), colW = area.w / L.cols;
+  const cy = (n) => area.y + L.at[n], cx = (n) => area.x + Math.floor(n / L.rows) * colW + 1.6 * u;
 
   // the rail of each column, faint beyond the chosen stretch
   for (let c = 0; c < L.cols; c++) {
@@ -378,10 +405,11 @@ function metroLine(pen, line, helpers, T, u, x, y, w, h) {
     disc(pen, px, py, r); pen.fill(T.bg);
     disc(pen, px, py, r); pen.stroke(ride ? T.text : faded ? mix(T.bg, T.text, 0.5) : T.text, (ride ? 0.45 : on.length ? 0.34 : 0.2) * u);
     if (ride) { disc(pen, px, py, 0.5 * u); pen.fill(ink); }
-    const tx = px + 2.3 * u, room = colW - 4.6 * u, two = L.step >= 2.75 * u && Boolean(near);
-    const size = ride ? Math.min(L.size * 1.15, 1.9 * u) : L.size;
+    const tx = px + 2.3 * u, room = colW - 4.6 * u, two = L.two && Boolean(near);
+    const size = ride ? Math.min(L.size * 1.12, 1.9 * u) : L.size;
     const nameFace = face(helpers, ride ? 'grotesk' : 'text'), colour = faded ? mix(T.bg, T.text, 0.66) : T.text;
-    const by = two ? py - 0.2 * u : py + size * 0.34;
+    const small = Math.max(0.9 * u, size * 0.72);
+    const by = two ? py - small * 0.5 + size * 0.14 : py + size * 0.34; // the pair of lines is centred on the station
     const chips = on.map((li) => ({ li, w: widthOf(face(helpers, 'grotesk'), atlas.lines[li].n, size * 0.8) + 0.9 * size }));
     const chipsW = chips.reduce((s, c) => s + c.w + 0.4 * u, 0);
     const name = nameOf(line, i), nameW = write(pen, nameFace, name, tx, by, size, colour, 0, (two || !near ? room : room * 0.62) - chipsW);
@@ -393,13 +421,14 @@ function metroLine(pen, line, helpers, T, u, x, y, w, h) {
       at += c.w + 0.4 * u;
     }
     if (near) {
-      const small = Math.max(0.9 * u, size * 0.72), quiet = mix(T.bg, T.text, 0.74);
+      const quiet = mix(T.bg, T.text, 0.74);
       const where = two ? tx : at + 0.3 * u, wide_ = two ? room : tx + room - where;
       const parts = [near.tram.length ? { head: 'tram ', list: near.tram } : null, near.rail.length ? { head: 'train ', list: near.rail } : null].filter(Boolean);
       const texts = parts.map((p) => fitList(helpers, p.head, p.list, small, wide_ / parts.length - 0.6 * u));
-      if (wide_ > 6 * u) write(pen, helpers, texts.join('  ·  '), where, two ? py + small + 0.25 * u : by, small, quiet, 0, wide_);
+      if (wide_ > 6 * u) write(pen, helpers, texts.join('  ·  '), where, two ? by + small * 1.25 : by, small, quiet, 0, wide_);
     }
-    rows.push({ stop: name, station: k, lines: on.map((li) => atlas.lines[li].n), tram: near?.tram || [], rail: near?.rail || [] });
+    const second = near && two && room > 6 * u;
+    rows.push({ stop: name, station: k, lines: on.map((li) => atlas.lines[li].n), tram: near?.tram || [], rail: near?.rail || [], col: Math.floor(n / L.rows), top: by - size * (chips.length ? 0.92 : 0.76), bottom: second ? by + small * 1.5 : by + size * 0.24 });
   }
   write(pen, helpers, `Coloured tags: other metro lines. Tram and train: lines stopping within ${NEAR_M} m.`, area.x, bottom - 0.4 * u, 1.1 * u, mix(T.bg, T.text, 0.8), 0, area.w);
 
@@ -408,7 +437,7 @@ function metroLine(pen, line, helpers, T, u, x, y, w, h) {
   const facts = line.path ? lengthOf(between(line)) / 1000 : 0;
   const figures = [[String(line.to - line.from + 1), 'stations on this ride'], facts ? [facts.toFixed(facts < 10 ? 1 : 0), 'km, about'] : null].filter(Boolean);
   const figH = 8 * u;
-  const artW = line.art ? Math.min(sideW * (wide ? 0.6 : 0.78), bottom - top - figH - 16 * u) : 0;
+  const artW = line.art ? Math.min(sideW * (wide ? 0.46 : 0.78), bottom - top - figH - 16 * u) : 0;
   const map = { x: sx, y: top, w: sideW, h: Math.max(14 * u, bottom - top - artW - figH - 2 * u) };
   rounded(pen, map.x, map.y, map.w, map.h, 1.6 * u); pen.fill(mix(T.bg, T.text, 0.05));
   pen.clip({ ...map, id: 'series-map' });
@@ -443,7 +472,7 @@ function metroLine(pen, line, helpers, T, u, x, y, w, h) {
   sy += figH;
   if (artW > 10 * u) metroPortal(pen, sx + (sideW - artW) / 2, bottom - artW, artW, { ink, T, colors: colours, label: line.name, helpers: face(helpers, 'grotesk') });
   drawNotes(pen, helpers, notes, x, y + h - notes.h, u, mix(T.bg, T.text, 0.82), w);
-  helpers.audit?.({ series: { kind: 'metro-line', area: map, labels: placed, lost, wanted: items.length, must: items.map((i) => i.id), rows, smallest, ladder: L, bottom: area.y + L.rows * L.step, footTop: bottom - keyH + 0.2 * u } });
+  helpers.audit?.({ series: { kind: 'metro-line', area: map, labels: placed, lost, wanted: items.length, must: items.map((i) => i.id), rows, smallest, ladder: { cols: L.cols, rows: L.rows, two: L.two, unit: L.unit }, bottom: area.y + L.bottom, footTop: bottom - keyH + 0.2 * u } });
 }
 
 /* ================================ TRAM ================================ */
@@ -639,8 +668,10 @@ function tramNetwork(pen, line, helpers, T, u, x, y, w, h) {
   if (plain) { write(pen, helpers, atlas.lines.length > 2 ? 'The thicker the track, the more lines share it.' : 'A thicker track is shared by both lines.', fx, ky + 1.6 * u, 1.3 * u, T.text, 0, keyW); ky += 2 * u; }
   let at = fx + (!plain ? write(pen, helpers, words, fx, ky + 1.4 * u, 1.15 * u, T.text, 0, keyW * 0.5) + 1.2 * u : 0);
   for (const n of [...new Set([1, Math.max(1, Math.round(most / 2)), most])]) {
-    pen.M(at, ky + 1 * u); pen.L(at + 3.4 * u, ky + 1 * u); pen.stroke(mix(T.bg, T.text, Math.min(0.92, 0.55 + 0.08 * n)), weight(n));
-    at += 4 * u + write(pen, helpers, n === 1 ? '1 line' : `${n} lines`, at + 4 * u, ky + 1.4 * u, 1.1 * u, T.text) + 1.4 * u;
+    const cap = weight(n) / 2, end = at + cap + 2.8 * u; // the round ends reach half the width further
+    pen.M(at + cap, ky + 1 * u); pen.L(end, ky + 1 * u); pen.stroke(mix(T.bg, T.text, Math.min(0.92, 0.55 + 0.08 * n)), weight(n));
+    at = end + cap + 0.6 * u;
+    at += write(pen, helpers, n === 1 ? '1 line' : `${n} lines`, at, ky + 1.4 * u, 1.1 * u, T.text) + 1.4 * u;
   }
   if (plain) write(pen, helpers, 'Ring: junction, with the number of lines', fx, ky + 3.3 * u, 1.1 * u, mix(T.bg, T.text, 0.8), 0, keyW);
   fy = wide ? fy + keyH + 0.5 * u : fy + bandH + 1 * u;
@@ -736,7 +767,7 @@ function tramLine(pen, line, helpers, T, u, x, y, w, h) {
       const tx = two ? nx : nx + used + 0.6 * u, tw = two ? room : room - used - 0.6 * u;
       write(pen, helpers, fitList(helpers, '', transfers, small, tw), tx, two ? cy + small * 1.15 : cy, small, mix(T.bg, T.text, 0.68), 0, tw);
     }
-    list.push({ stop: name, station: k, lines: transfers });
+    list.push({ stop: name, station: k, lines: transfers, col: Math.floor(n / rows), top: cy - size * 0.76, bottom: transfers.length && two ? cy + small * 1.37 : cy + size * 0.24 });
   }
   if (artW) tramSide(pen, ticket.x + (ticket.w - artW) / 2, ticket.y + ticket.h - artH - 0.4 * u, artW, { ink, T, label: line.name, kind: 'modern', helpers: face(helpers, 'grotesk') });
   drawNotes(pen, helpers, notes, wide ? ticket.x : x, y + h - notes.h, u, mix(T.bg, T.text, 0.82), listW);
