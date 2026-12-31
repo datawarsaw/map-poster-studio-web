@@ -21,6 +21,7 @@ import { drawSchematicUS, SCHEMATIC_US_CREDIT } from './history-maps.js';
 import { drawCity, cityData, CITY_STYLES, HIGHLIGHTS } from './city-scene.js';
 import { journeyCard, drawJourneyCard, journeyBox } from './journey.js';
 import { drawVintageScene, drawVintageCard, VINTAGE_PALETTES } from './vintage.js';
+import { drawCoachAtlasCard, coachAtlasBounds } from './coach-atlas.js';
 
 // w × h in portrait; the Landscape box turns the sheet. The panoramas are meant to lie, and choosing one ticks it.
 export const SIZES = {
@@ -225,6 +226,10 @@ function roomForCard(state, full, u) {
     const edge = state.border ? 0 : 3 * u;
     return { map: full, card: { vintage: true, own: true, x: full.x + edge, y: full.y + edge, w: full.w - 2 * edge, h: full.h - edge }, zoom: 1, foot };
   }
+  if (state.coachAtlas) { // P20-C: coach atlas fills the window like histNet/vintage
+    const edge = state.border ? 0 : 3 * u;
+    return { map: full, card: { coachAtlas: true, own: true, x: full.x + edge, y: full.y + edge, w: full.w - 2 * edge, h: full.h - edge }, zoom: 1, foot };
+  }
   const outdoor = outdoorCard(state.outdoor, state.travel, state.route, u, full.h);
   const height = outdoor?.h ?? travelStripHeight(state.travel, u);
   if (!height) return { map: full, card: null, zoom: 1, foot };
@@ -418,6 +423,7 @@ export function draw(pen, state, data, view, { skipMap = false, draft = false } 
   const metrics = L.card?.outdoor ? computeOutdoorMetrics(state.travel, state.route, state.outdoor.activity) : null;
   const railHelpers = { setLine, glyph, face: data.type.text, plain: (s) => simplify(data.type, s) };
   if (L.card?.histNet) drawHistNetCard(pen, state.histNet, L, T, railHelpers);
+  else if (L.card?.coachAtlas) drawCoachAtlasCard(pen, state.coachAtlas, L, T, railHelpers);
   else if (L.card?.line && state.line.series) drawSeriesCard(pen, state.line, L, T, { ...railHelpers, faces: data.type, audit: pen.audit });
   else if (L.card?.line) drawLineCard(pen, state.line, L, T, { ...railHelpers, audit: pen.audit });
   else if (L.card?.stock) drawStockCard(pen, state.rail, state.route, L, T, railHelpers);
@@ -432,8 +438,8 @@ export function draw(pen, state, data, view, { skipMap = false, draft = false } 
     disc(pen, x, y, 1.9 * u); pen.fill(T.bg);
     disc(pen, x, y, 1.3 * u); pen.fill(T.accent);
   }
-  // P20-A: vintage cards are complete compositions with their own title block
-  if (!L.card?.vintage) (TEXT[state.layout] || classicText)(pen, state, data, L, T);
+  // P20-A/P20-C: vintage and coach atlas cards are complete compositions with their own title block
+  if (!L.card?.vintage && !L.card?.coachAtlas) (TEXT[state.layout] || classicText)(pen, state, data, L, T);
 }
 
 /** Where a point of the ground stands in a terrain drawing (3D, paper, ridgeline); project is null on a

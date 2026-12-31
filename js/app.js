@@ -55,6 +55,7 @@ import { setupJourney } from './journey-ui.js';
 import { JOURNEY_PRESETS } from '../gallery/journey.js';
 import { validateVintage, VINTAGE_PRESETS } from './vintage.js';
 import { setupVintage } from './vintage-ui.js';
+import { validateCoachAtlas, coachAtlasBounds, loadCoachAtlasIndex, loadCoachAtlas, COACH_ATLAS_PRESETS, CoachAtlasError } from './coach-atlas.js';
 import {
   loadGtfsZip, buildTransit, validateTransit, transitBox, transitSummary,
   ROUTE_TYPES, TRANSIT_STYLES, TransitError, MAX_ZIP_BYTES, MAX_ROUTES,
@@ -78,14 +79,14 @@ const DEFAULTS = {
   title: 'Warszawa', subtitle: 'Śródmieście', autoSubtitle: true, layout: 'gallery', lettering: 'didone', theme: 'ivory',
   size: 'a3', custom: { w: 300, h: 400 }, landscape: false, border: true, marker: false, dpi: 300, lat: 52.2330, lon: 21.0160, half: 3000,
   story: null, places: [], travel: null, typography: null, route: null, transit: null, palette: null, hidden: [],
-  topo: null, outdoor: null, rail: null, line: null, histNet: null, journey: null, vintage: null,
+  topo: null, outdoor: null, rail: null, line: null, histNet: null, journey: null, vintage: null, coachAtlas: null,
 };
-const PLAIN = { city: null, places: [], travel: null, typography: null, route: null, transit: null, palette: null, hidden: [], topo: null, outdoor: null, rail: null, line: null, histNet: null, journey: null, vintage: null }; // what a project without them means
+const PLAIN = { city: null, places: [], travel: null, typography: null, route: null, transit: null, palette: null, hidden: [], topo: null, outdoor: null, rail: null, line: null, histNet: null, journey: null, vintage: null, coachAtlas: null }; // what a project without them means
 const ROUTE_NAME = 'My route'; // title and place name when a route leads somewhere new
 
 // home: the packaged Warsaw map, always there. data: the map on screen, null while there is none.
 // place: the live place being shown or fetched, null for Warsaw. Only one of the two maps is ever drawn.
-let home, data = null, place = null, state, picker, exporting = false, myStudio = null, updater = null, placesUi = null, typoUi = null, topoUi = null, outdoorUi = null, cityUi = null, railUi = null, lineUi = null, p19Ui = null, journeyUi = null, vintageUi = null;
+let home, data = null, place = null, state, picker, exporting = false, myStudio = null, updater = null, placesUi = null, typoUi = null, topoUi = null, outdoorUi = null, cityUi = null, railUi = null, lineUi = null, p19Ui = null, journeyUi = null, vintageUi = null, coachAtlasUi = null;
 
 /* ---------- state ---------- */
 
@@ -94,7 +95,7 @@ function restore() {
   // a reloaded tab gets its own poster back, not the one another tab saved last
   try { saved = JSON.parse(sessionStorage.getItem(STORE) || localStorage.getItem(STORE)) || {}; } catch { /* private mode or damaged entry */ }
   const s = { ...DEFAULTS };
-  for (const k in s) if (!['story', 'places', 'travel', 'typography', 'route', 'transit', 'palette', 'hidden', 'topo', 'outdoor', 'city', 'rail', 'line', 'histNet', 'journey', 'vintage'].includes(k) && typeof saved[k] === typeof s[k]) s[k] = saved[k];
+  for (const k in s) if (!['story', 'places', 'travel', 'typography', 'route', 'transit', 'palette', 'hidden', 'topo', 'outdoor', 'city', 'rail', 'line', 'histNet', 'journey', 'vintage', 'coachAtlas'].includes(k) && typeof saved[k] === typeof s[k]) s[k] = saved[k];
   s.story = validateStory(saved.story, { strict: false });
   s.places = validatePlaces(saved.places, { strict: false });
   s.travel = validateTravel(saved.travel, { strict: false });
@@ -109,6 +110,7 @@ function restore() {
   s.histNet = validateHistNet(saved.histNet);
   s.journey = validateJourney(saved.journey);
   s.vintage = validateVintage(saved.vintage);
+  s.coachAtlas = validateCoachAtlas(saved.coachAtlas);
   Object.assign(s, validateStyle(saved.style));
   if (!Object.hasOwn(SIZES, s.size)) s.size = DEFAULTS.size;
   s.custom = validCustom(saved.custom) || { ...DEFAULTS.custom };
@@ -120,7 +122,7 @@ function restore() {
   if (![150, 300].includes(s.dpi)) s.dpi = DEFAULTS.dpi;
   const p = saved.place;
   if (p && Number.isFinite(p.lat) && Number.isFinite(p.lon) && Math.abs(p.lat) <= 90 && Math.abs(p.lon) <= 180) {
-    place = { lat: p.lat, lon: p.lon, label: String(p.label ?? ''), country: String(p.country ?? ''), ...(p.regional === true && (s.transit || s.city || s.rail || s.line || s.histNet) && { regional: true }) };
+    place = { lat: p.lat, lon: p.lon, label: String(p.label ?? ''), country: String(p.country ?? ''), ...(p.regional === true && (s.transit || s.city || s.rail || s.line || s.histNet || s.journey || s.vintage || s.coachAtlas) && { regional: true }) };
   }
   return s;
 }
@@ -242,7 +244,18 @@ function syncOutputs(max) {
   p19Ui?.sync();
   journeyUi?.sync();
   vintageUi?.sync();
-  $('stage').classList.toggle('own-sheet', Boolean(state.line || state.histNet || state.journey || state.vintage));
+  // Coach atlas editor panel sync
+  const caEditor = $('coach-atlas-editor');
+  if (caEditor) {
+    caEditor.hidden = !state.coachAtlas;
+    if (state.coachAtlas && !state.coachAtlas._ref) {
+      const info = $('coach-atlas-info');
+      if (info) info.textContent = `${state.coachAtlas.stats?.totalRoutes ?? '?'} routes · ${state.coachAtlas.stats?.totalAgencies ?? '?'} operators · feed ${state.coachAtlas.source?.produced ?? 'unknown'}`;
+      const sources = $('coach-atlas-sources');
+      if (sources) sources.textContent = (state.coachAtlas.sources || []).map((s) => `${s.name} (${s.licence})`).join(' · ');
+    }
+  }
+  $('stage').classList.toggle('own-sheet', Boolean(state.line || state.histNet || state.journey || state.vintage || state.coachAtlas));
   if (state.rail && !state.rail.stock) railBase();
   outdoorUi?.note();
   cityUi?.sync();
@@ -2385,6 +2398,22 @@ function applyPreset(preset) {
   put = nudged = null;
   // Not choosePlace: it would replace the preset's words and width with the place's own.
   Object.assign(state, PLAIN, poster, { half: view.half });
+  // Resolve coach atlas reference: load full data from server if we only have a version pointer
+  if (state.coachAtlas?._ref) {
+    const ref = state.coachAtlas;
+    state.coachAtlas = null; // prevent rendering with incomplete data
+    loadCoachAtlas(ref.version).then((full) => {
+      if (full && !full._ref) {
+        set({ coachAtlas: full });
+        say(`Coach atlas loaded: ${full.stats?.totalRoutes ?? '?'} routes.`);
+      } else {
+        say('Coach atlas data could not be loaded.');
+      }
+    }).catch((err) => {
+      console.warn('Coach atlas reference resolution failed:', err);
+      say('Coach atlas data could not be loaded. Your poster is unchanged.');
+    });
+  }
   syncInputs();
   placesUi?.refresh();
   typoUi?.sync();
@@ -3374,6 +3403,64 @@ const vintageApp = {
   say,
 };
 
+function adoptCoachAtlas({ coachAtlas, title, subtitle, landscape, theme, lettering }) {
+  const poster = { ...state, ...PLAIN, coachAtlas, palette: state.palette, hidden: state.hidden, typography: state.typography, landscape: landscape ?? state.landscape, marker: false,
+    ...(theme && { theme }), ...(lettering && { lettering }) };
+  backUp();
+  clearPreset();
+  stopLoading();
+  put = nudged = null;
+  Object.assign(state, poster, { story: null, title, subtitle, autoSubtitle: false });
+  // Coach atlas draws its own full-network map; no street tiles needed.
+  // Centre on Finland and use regional (wide) framing.
+  const bounds = coachAtlasBounds(coachAtlas);
+  const centre = bounds ? { lat: bounds.lat, lon: bounds.lon } : { lat: 64.0, lon: 26.0 };
+  place = { lat: centre.lat, lon: centre.lon, label: title.slice(0, 300), country: 'Finland', regional: true };
+  aim = { lat: centre.lat, lon: centre.lon };
+  showMap(makeRegionalMap({ lat: centre.lat, lon: centre.lon, half: REGIONAL_MAX_HALF }));
+  set({ cx: 0, cy: 0 });
+  describe();
+  syncInputs();
+  placesUi?.refresh(); typoUi?.sync(); journeyUi?.sync(); vintageUi?.sync();
+  picker.clear(); picker.show(place);
+  showBackup('Coach atlas ready. Your previous poster is backed up.');
+  say(`Coach atlas on the sheet: ${title}.`);
+}
+
+async function openCoachAtlasPreset(preset, { landscape, wall, save }) {
+  try {
+    say(`Loading ${preset.title}…`);
+    const index = await loadCoachAtlasIndex();
+    const version = index.latest;
+    if (!version) throw new CoachAtlasError('No coach atlas version available.');
+    const coachAtlas = await loadCoachAtlas(version);
+    if (!coachAtlas) throw new CoachAtlasError('Coach atlas data is damaged.');
+    const orient = landscape === 'landscape' ? true : landscape === 'portrait' ? false : Boolean(preset.landscape);
+    adoptCoachAtlas({
+      coachAtlas,
+      title: preset.title,
+      subtitle: preset.subtitle,
+      theme: preset.theme,
+      lettering: preset.lettering,
+      landscape: orient,
+    });
+    syncInputs(); typoUi?.sync();
+    if (save) { myStudio.saveNew().then(() => $('my-studio-open').click()); }
+    else if (wall) $('print-studio').click();
+  } catch (err) {
+    console.warn('Coach atlas preset failed:', err);
+    say('That coach atlas could not be loaded. Your poster is unchanged.');
+  }
+}
+
+const coachAtlasApp = {
+  coachAtlas: () => state.coachAtlas,
+  adopt: adoptCoachAtlas,
+  update(coachAtlas) { const next = validateCoachAtlas(coachAtlas); if (next) set({ coachAtlas: next }); },
+  remove() { set({ coachAtlas: null }); say('Coach atlas removed.'); },
+  say,
+};
+
 const cityApp = {
   city: () => state.city,
   update(patch, options) {
@@ -3628,6 +3715,14 @@ async function start() {
     ? withXY({ ...DEFAULTS, ...restoredTabProject.poster, lat: restoredTabProject.view.lat, lon: restoredTabProject.view.lon, half: restoredTabProject.view.half })
     : withXY(saved);
   if (restoredTabProject) place = restoredTabProject.place;
+  // Resolve coach atlas reference from restored session/project
+  if (state.coachAtlas?._ref) {
+    const ref = state.coachAtlas;
+    state.coachAtlas = null;
+    loadCoachAtlas(ref.version).then((full) => {
+      if (full && !full._ref) { set({ coachAtlas: full }); say(`Coach atlas restored: ${full.stats?.totalRoutes ?? '?'} routes.`); }
+    }).catch((err) => console.warn('Coach atlas restore failed:', err));
+  }
   const transitId = new URLSearchParams(location.search).get('transit');
   const transitEntry = !restoredTabProject && transitId && TRANSIT_PRESETS.find((p) => p.id === transitId);
   const query = new URLSearchParams(location.search);
@@ -3635,11 +3730,23 @@ async function start() {
   const p19Entry = !restoredTabProject && !transitEntry && !lineEntry && P19_PRESETS.find((p) => p.id === query.get('p19'));
   const journeyEntry = !restoredTabProject && !transitEntry && !lineEntry && !p19Entry && JOURNEY_PRESETS.find((p) => p.id === query.get('journey'));
   const vintageEntry = !restoredTabProject && !transitEntry && !lineEntry && !p19Entry && !journeyEntry && VINTAGE_PRESETS.find((p) => p.id === query.get('vintage'));
-  const preset = !restoredTabProject && !transitEntry && !lineEntry && !p19Entry && !journeyEntry && !vintageEntry && readPreset();
+  const coachAtlasEntry = !restoredTabProject && !transitEntry && !lineEntry && !p19Entry && !journeyEntry && !vintageEntry && COACH_ATLAS_PRESETS.find((p) => p.id === query.get('coach-atlas'));
+  const preset = !restoredTabProject && !transitEntry && !lineEntry && !p19Entry && !journeyEntry && !vintageEntry && !coachAtlasEntry && readPreset();
   if (preset) showPresetBanner(preset);
   syncInputs();
   markDistrict();
   setupControls(); setupStories(); placesUi = setupPlaces(); setupMemoryTemplates(placesUi); typoUi = setupTypography(); topoUi = setupTopo(); outdoorUi = setupOutdoor(); cityUi = setupCity(cityApp); railUi = setupRail(railApp); lineUi = setupLine(lineApp); p19Ui = setupP19(p19App); journeyUi = setupJourney(journeyApp); vintageUi = setupVintage(vintageApp); setupRoute(); setupTransit(); setupFraming(); setupStreets(); setupProjects(); setupExport(); setupPrintStudio();
+  // Coach atlas: single preset, wire button directly
+  $('coach-atlas-open-finland')?.addEventListener('click', () => {
+    const preset = COACH_ATLAS_PRESETS.find((p) => p.id === 'coach-atlas-finland');
+    if (preset) openCoachAtlasPreset(preset, {});
+  });
+  $('coach-atlas-remove')?.addEventListener('click', () => {
+    set({ coachAtlas: null });
+    const note = $('coach-atlas-note');
+    if (note) note.textContent = 'Coach atlas removed.';
+    say('Coach atlas removed.');
+  });
   myStudio = mountMyStudio({
     getCurrentProject: () => ({
       projectJson: projectText(state, ...centre(), place),
@@ -3706,7 +3813,11 @@ async function start() {
     history.replaceState(null, '', location.pathname);
     openVintagePreset(vintageEntry, { landscape: query.get('o'), wall: query.has('wall'), save: query.has('save') });
   }
-  if (!restoredTabProject && !transitEntry && !lineEntry && !p19Entry && !journeyEntry && !vintageEntry && !preset) {
+  if (coachAtlasEntry) {
+    history.replaceState(null, '', location.pathname);
+    await openCoachAtlasPreset(coachAtlasEntry, { landscape: query.get('o'), wall: query.has('wall'), save: query.has('save') });
+  }
+  if (!restoredTabProject && !transitEntry && !lineEntry && !p19Entry && !journeyEntry && !vintageEntry && !coachAtlasEntry && !preset) {
     let hasLocal = false;
     try { hasLocal = Boolean(localStorage.getItem(STORE)); } catch { hasLocal = false; }
     if (!hasLocal) {

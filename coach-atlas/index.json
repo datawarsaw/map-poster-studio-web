@@ -1,0 +1,15 @@
+{
+ "format": "cartographication-coach-atlas",
+ "schema": 1,
+ "latest": "20261231-7208fe69",
+ "versions": {
+  "20261231-7208fe69": {
+   "produced": "2026-12-31",
+   "retrieved": "2026-12-31",
+   "sha256": "7208fe69264df04cc159c1530ac10ecf1d87b4a9dba668b2e1db4816a5b94f6b",
+   "routes": 2868,
+   "sizeBytes": 1416406,
+   "digest": "5d6fe300907ebc1a7dbec27918f69dc9496a7f144ef95e238eee211feb60f0c7"
+  }
+ }
+}
