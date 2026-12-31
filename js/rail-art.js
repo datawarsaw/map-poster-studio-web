@@ -369,10 +369,10 @@ function technical(pen, train, b, T, u, helpers) {
   rectPath(pen, b.x, b.y, b.w, b.h); pen.stroke(T.text, 0.12 * u);
 }
 
-/** The illustration in box { x, y, w, h }. art: { train, variant }; u: the card's unit. */
-export function drawTrainArt(pen, art, b, T, u, helpers, year) {
-  if (!art || art.variant === 'none' || !BUILD[art.train]) return;
-  const train = trainArt(art.train);
+/** The illustration in box { x, y, w, h }. art: { train, variant }; u: the card's unit. spec: optional pre-built train description. */
+export function drawTrainArt(pen, art, b, T, u, helpers, year, spec = null) {
+  const train = spec || (art && BUILD[art.train] ? trainArt(art.train) : null);
+  if (!art || art.variant === 'none' || !train) return;
   if (art.variant === 'poster') poster(pen, train, b, T, u, helpers, { name: train.name.toUpperCase(), year: String(year || '') });
   else if (art.variant === 'technical') technical(pen, train, b, T, u, helpers);
   else profile(pen, train, b, T, u, helpers);

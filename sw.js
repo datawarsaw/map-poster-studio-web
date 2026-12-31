@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 // VERSION and FILES are written by tools/stamp.py. Each release is cached whole and
 // replaced whole, so an open page never mixes files from two versions.
-const VERSION = '192ab197b2ee';
+const VERSION = '758c2ddf0588';
 const FILES = [
   './',
   'about.html',
@@ -23,6 +23,7 @@ const FILES = [
   'gallery/presets.js',
   'gallery/lines.js',
   'gallery/metro-tram.js',
+  'gallery/p19.js',
   'gallery/thumbs/buenosaires.webp',
   'gallery/thumbs/capetown.webp',
   'gallery/thumbs/copenhagen.webp',
@@ -71,6 +72,20 @@ const FILES = [
   'js/rail-poster.js',
   'js/rail-stock.js',
   'js/rail-ui.js',
+  'js/history-art.js',
+  'js/history-maps.js',
+  'js/history-network.js',
+  'js/p19-ui.js',
+  'js/gallery-p19.js',
+  'history/p19/index.json',
+  'history/p19/legendary/warsaw-vienna-1848.json',
+  'history/p19/legendary/riihimaki-petersburg-1870.json',
+  'history/p19/legendary/train-bleu-1929.json',
+  'history/p19/legendary/california-zephyr-1949.json',
+  'history/p19/networks/warsaw-trams-1908.json',
+  'history/p19/networks/helsinki-trams-1913.json',
+  'history/p19/networks/london-underground-1908.json',
+  'history/p19/networks/paris-metro-1910.json',
   'js/line.js',
   'js/line-poster.js',
   'js/line-ui.js',

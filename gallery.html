@@ -13,6 +13,7 @@
 <link rel="stylesheet" href="gallery.css">
 <link rel="stylesheet" href="pilot.css">
 <script type="module" src="js/pilot-ui.js"></script>
+<script type="module" src="js/gallery-p19.js"></script>
 <script type="module" src="js/gallery-lines.js"></script>
 <script type="module" src="js/gallery.js"></script>
 </head>
@@ -26,6 +27,32 @@
   </header>
   <div data-pilot-slot="gallery"></div>
   <script src="js/pilot-card.js"></script>
+  <section id="legendary-railways" aria-labelledby="h-legendary-railways" class="transit-gallery-section">
+    <h2 id="h-legendary-railways">Legendary Railways &amp; Historical Networks</h2>
+    <p class="gallery-intro">Two historical collections independent from live GTFS updates. Every poster prints its year, verified sources, schematic/reconstruction markers and original studio vector artwork.</p>
+    <div class="line-filters">
+      <fieldset><legend>Collection</legend><div id="filter-p19-collection" class="filter-row"></div></fieldset>
+      <fieldset><legend>Era</legend><div id="filter-p19-era" class="filter-row"></div></fieldset>
+      <fieldset><legend>Country</legend><div id="filter-p19-country" class="filter-row"></div></fieldset>
+    </div>
+    <p class="note" id="p19-count" role="status"></p>
+    <section id="p19-legendary" class="series-block legendary" aria-labelledby="h-p19-legendary">
+      <h3 id="h-p19-legendary">Legendary Railways</h3>
+      <p class="gallery-intro">Famous rail journeys fixed to a specific year, with verified stations, route links and original locomotive/carriage illustrations.</p>
+      <div class="gallery-grid series-grid" id="p19-legendary-grid" role="list" aria-label="Legendary Railways posters"></div>
+    </section>
+    <section id="p19-historical-network" class="series-block historical-network" aria-labelledby="h-p19-historical-network">
+      <h3 id="h-p19-historical-network">Historical Networks</h3>
+      <p class="gallery-intro">Schematic snapshots of historic tram and metro systems — distinguishable lines, interchange hubs, line legends and explicit uncertainty markers.</p>
+      <div class="gallery-grid series-grid" id="p19-historical-network-grid" role="list" aria-label="Historical Networks posters"></div>
+    </section>
+    <p class="gallery-intro">A3 print proofs (PDF, 3 mm bleed):
+      <a href="proofs/warsaw-vienna-1848-A3-portrait-print.pdf" download>Warsaw–Vienna 1848</a> ·
+      <a href="proofs/riihimaki-petersburg-1870-A3-landscape-print.pdf" download>Riihimäki–St. Petersburg 1870</a> ·
+      <a href="proofs/warsaw-trams-1908-A3-portrait-print.pdf" download>Warsaw Trams 1908</a> ·
+      <a href="proofs/paris-metro-1910-A3-landscape-print.pdf" download>Paris Métro 1910</a>.
+      Checked digitally; not yet test-printed on paper.</p>
+  </section>
   <section id="metro-tram" aria-labelledby="h-metro-tram" class="transit-gallery-section">
     <h2 id="h-metro-tram">Metro &amp; Tram Collections</h2>
     <p class="gallery-intro">Two sets of posters drawn from timetable data: whole networks and single lines, with their stations, changes and vehicle drawings made for this studio. Open one, choose your line and stops, your words, colours and paper.</p>

@@ -16,6 +16,8 @@ import { drawBasemap, BASEMAP_CREDIT } from './rail-base.js';
 import { drawStockCard } from './rail-poster.js';
 import { drawLineCard } from './line-poster.js';
 import { drawSeriesCard } from './line-series.js';
+import { drawHistNetCard } from './history-network.js';
+import { drawSchematicUS, SCHEMATIC_US_CREDIT } from './history-maps.js';
 import { drawCity, cityData, CITY_STYLES, HIGHLIGHTS } from './city-scene.js';
 
 // w × h in portrait; the Landscape box turns the sheet. The panoramas are meant to lie, and choosing one ticks it.
@@ -89,7 +91,7 @@ export const themeOf = (state) => {
 export const HOME_CREDIT = { text: 'Map data © OpenStreetMap contributors, ODbL', url: 'www.openstreetmap.org/copyright', links: [] };
 export const creditOf = (data) => data.meta.credit || HOME_CREDIT;
 /** A railway across a region has no streets under it: what is owed then is for its coasts and borders. */
-export const owedFor = (data, state) => (state?.rail && data.meta.regional ? { text: BASEMAP_CREDIT, url: '', links: [] } : creditOf(data));
+export const owedFor = (data, state) => (state?.rail?.history?.region === 'us' ? { text: SCHEMATIC_US_CREDIT, url: '', links: [] } : state?.rail && data.meta.regional ? { text: BASEMAP_CREDIT, url: '', links: [] } : creditOf(data));
 /** City art draws OpenStreetMap buildings, whatever map is loaded behind it. */
 export const CITY_CREDIT = { text: 'Buildings and streets © OpenStreetMap contributors, ODbL', url: 'www.openstreetmap.org/copyright', links: [] };
 export const MIN_HALF = 600;
@@ -172,6 +174,10 @@ export function layout(state) {
 function roomForCard(state, full, u) {
   const foot = full.y + full.h;
   if (state.city) return { map: full, card: null, zoom: 1, foot };
+  if (state.histNet) { // P19 Historical Networks draw their own schematic poster in the window
+    const edge = state.border ? 0 : 3 * u;
+    return { map: full, card: { histNet: true, own: true, x: full.x + edge, y: full.y + edge, w: full.w - 2 * edge, h: full.h - edge }, zoom: 1, foot };
+  }
   if (state.line) { // My Line draws its own map in the window: no street tiles under it
     const edge = state.border ? 0 : 3 * u;
     return { map: full, card: { line: true, own: true, x: full.x + edge, y: full.y + edge, w: full.w - 2 * edge, h: full.h - edge }, zoom: 1, foot };
@@ -389,7 +395,8 @@ export function draw(pen, state, data, view, { skipMap = false, draft = false } 
   // Under the map, outside its clip: the figures and the profile.
   const metrics = L.card?.outdoor ? computeOutdoorMetrics(state.travel, state.route, state.outdoor.activity) : null;
   const railHelpers = { setLine, glyph, face: data.type.text, plain: (s) => simplify(data.type, s) };
-  if (L.card?.line && state.line.series) drawSeriesCard(pen, state.line, L, T, { ...railHelpers, faces: data.type, audit: pen.audit });
+  if (L.card?.histNet) drawHistNetCard(pen, state.histNet, L, T, railHelpers);
+  else if (L.card?.line && state.line.series) drawSeriesCard(pen, state.line, L, T, { ...railHelpers, faces: data.type, audit: pen.audit });
   else if (L.card?.line) drawLineCard(pen, state.line, L, T, { ...railHelpers, audit: pen.audit });
   else if (L.card?.stock) drawStockCard(pen, state.rail, state.route, L, T, railHelpers);
   else if (L.card?.rail) drawRailCard(pen, state.rail, L, T, railHelpers);
@@ -516,10 +523,12 @@ function drawMap(pen, state, data, map, view, T, pageW, right = map.x + map.w) {
   if (state.rail && data.meta.regional) {
     const [north, west] = toLatLon(data.meta.origin, (map.x - X) / k, (Y - map.y) / k);
     const [south, east] = toLatLon(data.meta.origin, (map.x + map.w - X) / k, (Y - map.y - map.h) / k);
-    drawBasemap(pen, map, { west, south, east, north }, (lat, lon) => {
+    const proj = (lat, lon) => {
       const [wx, wy] = fromLatLon(data.meta.origin, lat, lon);
       return [wx * k + X, Y - wy * k];
-    }, T, Lnow.u);
+    };
+    if (state.rail.history?.region === 'us') drawSchematicUS(pen, map, { west, south, east, north }, proj, T, Lnow.u);
+    else drawBasemap(pen, map, { west, south, east, north }, proj, T, Lnow.u);
   }
 
   const zoom = (pageW / 297) * (3000 / half) ** 0.72;

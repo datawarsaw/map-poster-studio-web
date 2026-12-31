@@ -166,6 +166,45 @@
         </div>
       </section>
 
+      <section aria-labelledby="h-p19" id="p19-section">
+        <h2 id="h-p19">Legendary Railways &amp; Historical Networks</h2>
+        <p class="note" id="p19-about">Two historical collections, independent from live GTFS updates. Every poster marks its year, sources, verification date and schematic/reconstructed parts. <a href="gallery.html#legendary-railways">Browse in the gallery</a>.</p>
+        <h3 class="rail-sub" id="h-p19-legendary">Legendary Railways</h3>
+        <div class="pair" role="group" aria-labelledby="h-p19-legendary">
+          <button type="button" id="p19-open-warsaw-vienna-1848">Warsaw–Vienna 1848</button>
+          <button type="button" id="p19-open-riihimaki-petersburg-1870">Riihimäki–St. Petersburg 1870</button>
+          <button type="button" id="p19-open-train-bleu-1929">Le Train Bleu 1929</button>
+          <button type="button" id="p19-open-california-zephyr-1949">California Zephyr 1949</button>
+        </div>
+        <h3 class="rail-sub" id="h-p19-networks">Historical Networks</h3>
+        <div class="pair" role="group" aria-labelledby="h-p19-networks">
+          <button type="button" id="p19-open-warsaw-trams-1908">Warsaw Trams 1908</button>
+          <button type="button" id="p19-open-helsinki-trams-1913">Helsinki Trams 1913</button>
+          <button type="button" id="p19-open-london-underground-1908">London Underground 1908</button>
+          <button type="button" id="p19-open-paris-metro-1910">Paris Métro 1910</button>
+        </div>
+        <p class="note" id="p19-note" role="status"></p>
+        <div class="story-box" id="p19-editor" hidden>
+          <p class="story-coords-val" id="p19-info"></p>
+          <p class="note" id="p19-verified"></p>
+          <label class="field"><span>Highlight line</span><select id="p19-highlight"></select></label>
+          <label class="field"><span>Your caption</span><input id="p19-caption" type="text" maxlength="90" autocomplete="off" placeholder="Optional note under the legend"></label>
+          <label class="field"><span>Paper</span><select id="p19-orient"><option value="portrait">Portrait</option><option value="landscape">Landscape</option></select></label>
+          <div class="checks">
+            <label class="check"><input id="p19-show-labels" type="checkbox" checked><span>Station labels</span></label>
+            <label class="check"><input id="p19-show-legend" type="checkbox" checked><span>Line legend &amp; key</span></label>
+            <label class="check"><input id="p19-show-notice" type="checkbox" checked><span>Historical &amp; schematic notes</span></label>
+            <label class="check"><input id="p19-show-water" type="checkbox" checked><span>River / sea outline</span></label>
+          </div>
+          <div class="pair">
+            <button type="button" id="p19-preview">Preview on a wall…</button>
+            <button type="button" id="p19-save">My Studio…</button>
+            <button type="button" class="quiet" id="p19-remove">Remove network</button>
+          </div>
+          <details><summary>Sources, licences &amp; verification date</summary><ul id="p19-sources"></ul></details>
+        </div>
+      </section>
+
       <section aria-labelledby="h-rail" id="rail-section">
         <h2 id="h-rail">Railway Poster Studio</h2>
         <p class="note" id="rail-about">A journey by train: its track, stations, distance, times and heights. Start from a checked example or your own GPX, KML, GeoJSON or GTFS ZIP. Files are read on this device and never uploaded.</p>

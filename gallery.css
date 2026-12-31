@@ -107,3 +107,13 @@
 #metro-tram .gallery-card-body .note { min-height: 1.4em; }
 #metro-tram .line-filters { margin-top: .9rem; }
 #series-credits { font-size: .8rem; max-width: 90ch; margin-top: 1rem; }
+
+/* ---------- Legendary Railways & Historical Networks (P19) ---------- */
+#legendary-railways { scroll-margin-top: 1rem; }
+.series-block.legendary > h3 { border-color: #18324a; }
+.series-block.historical-network > h3 { border-color: #8f4f20; }
+.p19-sources { font-size: .74rem; line-height: 1.35; overflow-wrap: anywhere; }
+.p19-sources a { color: inherit; text-decoration: underline; }
+#p19-count { min-height: 1.5em; }
+#legendary-railways .line-filters { margin-top: .9rem; }
+#legendary-railways .gallery-card-body .note { min-height: 1.2em; }

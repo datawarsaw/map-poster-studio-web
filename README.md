@@ -30,6 +30,12 @@ only from visitors who agree: [docs/pilot.md](docs/pilot.md).)
   stretch with a vehicle drawing.
 - **Metro and Tram Collections**: twelve editable posters in the gallery, and the same two drawings for any
   metro or tram line of the library.
+- **Legendary Railways & Historical Networks (P19)**: eight editable historical posters in two collections —
+  4 Legendary Railways (`Warsaw–Vienna 1848`, `Riihimäki–St. Petersburg 1870`, `Le Train Bleu 1929`,
+  `California Zephyr 1949`) and 4 Historical Networks (`Warsaw Electric Trams 1908`,
+  `Helsinki Electric Trams 1913`, `London Underground 1908`, `Paris Métro 1910`). Historical datasets live in
+  `history/p19/` and `gallery/p19.js`, completely separate from `transit/` automatic GTFS refreshes. Every
+  poster and export prints its year, verified sources (verified `2026-12-31`), and schematic/reconstruction markers.
 
 ## Transit library
 

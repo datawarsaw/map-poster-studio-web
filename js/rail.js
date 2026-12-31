@@ -7,6 +7,7 @@ import { routeLines } from './route.js';
 import { profileRuns } from './travel-story.js';
 import { layoutPlaceLabels } from './places.js';
 import { ART_HEIGHT, ART_TRAINS, ART_VARIANTS, drawTrainArt } from './rail-art.js';
+import { HISTORY_ART_IDS, historyTrainArt } from './history-art.js';
 import { STOCK_IDS } from './rail-stock.js';
 
 export const SILHOUETTES = { none: 'No train', sleeper: 'Night train', highspeed: 'High-speed train', panoramic: 'Panoramic train' };
@@ -51,8 +52,11 @@ export function validateRail(raw, { strict = false } = {}) {
     const h = raw.history;
     if (!isObj(h) || !Number.isInteger(h.year) || h.year < 1800 || h.year > 2100) return fail();
     extra.history = {
-      id: tidy(h.id, 40), year: h.year, rolling: tidy(h.rolling, 120), timing: tidy(h.timing, 110), distance: h.distance === 'published' ? 'published' : 'mapped',
-      credit: (Array.isArray(h.credit) ? h.credit : []).slice(0, 3).map((c) => tidy(c, 150)).filter(Boolean),
+      id: tidy(h.id, 40), year: h.year, rolling: tidy(h.rolling, 120), timing: tidy(h.timing, 120), distance: h.distance === 'published' ? 'published' : 'mapped',
+      ...(h.era && { era: tidy(h.era, 20) }),
+      ...(h.region && { region: tidy(h.region, 16) }),
+      ...(h.verified && /^\d{4}-(0[1-9]|1[0-2])-(0[1-9]|[12]\d|3[01])$/.test(h.verified) && { verified: h.verified }),
+      credit: (Array.isArray(h.credit) ? h.credit : []).slice(0, 3).map((c) => tidy(c, 160)).filter(Boolean),
     };
   }
   if (raw.kinds !== undefined && raw.kinds !== null) {
@@ -75,13 +79,14 @@ export function validateRail(raw, { strict = false } = {}) {
     };
   }
   if (raw.art !== undefined && raw.art !== null) {
-    if (!isObj(raw.art) || !(ART_TRAINS.includes(raw.art.train) || raw.art.train === extra.stock?.id) || !Object.hasOwn(ART_VARIANTS, raw.art.variant)) return fail();
+    if (!isObj(raw.art) || !(ART_TRAINS.includes(raw.art.train) || HISTORY_ART_IDS.includes(raw.art.train) || raw.art.train === extra.stock?.id) || !Object.hasOwn(ART_VARIANTS, raw.art.variant)) return fail();
     extra.art = { train: raw.art.train, variant: raw.art.variant };
   }
   const profile = Array.isArray(raw.profile) && raw.profile.length >= 2 && raw.profile.length <= MAX_PROFILE
     && raw.profile.every((p) => Array.isArray(p) && p.length === 2 && Number.isFinite(p[0]) && num(p[1], -500, 9000) !== null) ? raw.profile.map((p) => [p[0], p[1]]) : null;
   const sources = Array.isArray(raw.sources) ? raw.sources.slice(0, 8).filter(isObj).map((s) => ({
-    what: tidy(s.what, 12), name: tidy(s.name, 200), licence: tidy(s.licence, 80), url: /^https:\/\/[^\s"<>()]{4,200}$/.test(s.url) ? s.url : '',
+    what: tidy(s.what, 12), name: tidy(s.name, 200), licence: tidy(s.licence, 80), url: /^https:\/\/[^\s"<>()]{4,240}$/.test(s.url) ? s.url : '',
+    ...(s.verified && /^\d{4}-(0[1-9]|1[0-2])-(0[1-9]|[12]\d|3[01])$/.test(s.verified) && { verified: s.verified }),
   })) : [];
   const show = isObj(raw.show) ? raw.show : {};
   return {
@@ -187,7 +192,8 @@ function historyStats(rail, timed = true) {
   if (h.distance === 'published' && rail.distanceM) parts.push(`${thousands(Math.round(rail.distanceM / 1000))} km`);
   else if (rail.spans?.length) {
     const land = kmOf(rail.spans, false), water = kmOf(rail.spans, true);
-    parts.push(`about ${thousands(Math.round(land / 10) * 10)} km of line, measured on today\u2019s map`);
+    const hasTrack = rail.kinds?.includes('rail');
+    parts.push(`about ${thousands(Math.round(land / 10) * 10)} km${h.verified && !hasTrack ? ', schematic station-to-station links' : ' of line, measured on today\u2019s map'}`);
     if (water) parts.push(`${thousands(Math.round(water / 10) * 10)} km by water`);
   }
   if (timed && h.timing) parts.push(h.timing);
@@ -212,7 +218,14 @@ export function heightText(rail) {
   return `Height ${Math.round(Math.min(...h))}–${Math.round(Math.max(...h))} m, ${HEIGHTS[rail.heights] || 'source not stated'}`;
 }
 /** What must be printed with the poster, beside the map's own credit. */
-export const railCredits = (rail) => (rail ? rail.sources.map((s) => [s.name, s.licence].filter(Boolean).join(', ')) : []);
+export const railCredits = (rail) => {
+  if (!rail) return [];
+  const base = rail.sources.map((s) => [s.name, s.licence, s.verified && `verified ${s.verified}`].filter(Boolean).join(', '));
+  if (rail.history?.verified) {
+    return [`${rail.name} (${rail.history.year})`, ...rail.history.credit, ...base];
+  }
+  return base;
+};
 
 /* ---------- the card under the map ---------- */
 
@@ -357,7 +370,7 @@ export function drawRailCard(pen, rail, L, T, helpers) {
   rect(pen, x, card.y, w, 0.16 * L.u); pen.fill(T.text);
   for (const row of card.rows) {
     if (row === 'art') {
-      drawTrainArt(pen, rail.art, { x: left, y: y + 0.3 * u, w: inner, h: ART_HEIGHT[rail.art.variant] * u }, T, u, helpers, rail.history?.year || rail.date.slice(0, 4));
+      drawTrainArt(pen, rail.art, { x: left, y: y + 0.3 * u, w: inner, h: ART_HEIGHT[rail.art.variant] * u }, T, u, helpers, rail.history?.year || rail.date.slice(0, 4), historyTrainArt(rail.art.train));
     } else if (row === 'key') drawKey(pen, rail, left, y, inner, u, T, helpers);
     else if (row === 'rolling') write(pen, helpers, rail.history.rolling, left, y + 2 * u, 1.45 * u, T.text, 0, inner);
     else if (row === 'head') {
@@ -468,7 +481,10 @@ export function drawRailStations(pen, rail, map, u, T, project, helpers) {
     items.push({ id: String(p.i), mx: p.x, my: p.y, r: 1.2 * u, w: set.width * size + 1.8 * u, h: size * 1.6 });
     sets.set(String(p.i), { set, size });
   }
+  const drawn = [];
   for (const box of layoutPlaceLabels(items, map, 1.2 * u)) {
+    if (rail.history?.verified && drawn.some((d) => box.x < d.x + d.w + 0.5 * u && box.x + box.w + 0.5 * u > d.x && box.y < d.y + d.h + 0.4 * u && box.y + box.h + 0.4 * u > d.y)) continue;
+    drawn.push(box);
     const { set, size } = sets.get(box.id), f = size / set.upm;
     rect(pen, box.x, box.y, box.w, box.h); pen.fill(T.bg);
     rect(pen, box.x, box.y, box.w, box.h); pen.stroke(T.text, 0.1 * u);

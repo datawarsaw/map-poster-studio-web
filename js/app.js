@@ -11,6 +11,9 @@ import {
 import { makePNG, makePDF, makePrintPDF, makeSVG, makeSVGFile, pixelSize, dpiFor } from './export.js';
 import { setupRail } from './rail-ui.js';
 import { setupLine, library } from './line-ui.js';
+import { setupP19 } from './p19-ui.js';
+import { P19_PRESETS } from '../gallery/p19.js';
+import { validateHistNet, histNetCentre, histNetSummary } from './history-network.js';
 import { study } from './pilot-ui.js';
 import { LINE_PRESETS, presetLine } from '../gallery/lines.js';
 import { SERIES_PRESETS } from '../gallery/metro-tram.js';
@@ -70,14 +73,14 @@ const DEFAULTS = {
   title: 'Warszawa', subtitle: 'Śródmieście', autoSubtitle: true, layout: 'gallery', lettering: 'didone', theme: 'ivory',
   size: 'a3', custom: { w: 300, h: 400 }, landscape: false, border: true, marker: false, dpi: 300, lat: 52.2330, lon: 21.0160, half: 3000,
   story: null, places: [], travel: null, typography: null, route: null, transit: null, palette: null, hidden: [],
-  topo: null, outdoor: null, rail: null, line: null,
+  topo: null, outdoor: null, rail: null, line: null, histNet: null,
 };
-const PLAIN = { city: null, places: [], travel: null, typography: null, route: null, transit: null, palette: null, hidden: [], topo: null, outdoor: null, rail: null, line: null }; // what a project without them means
+const PLAIN = { city: null, places: [], travel: null, typography: null, route: null, transit: null, palette: null, hidden: [], topo: null, outdoor: null, rail: null, line: null, histNet: null }; // what a project without them means
 const ROUTE_NAME = 'My route'; // title and place name when a route leads somewhere new
 
 // home: the packaged Warsaw map, always there. data: the map on screen, null while there is none.
 // place: the live place being shown or fetched, null for Warsaw. Only one of the two maps is ever drawn.
-let home, data = null, place = null, state, picker, exporting = false, myStudio = null, updater = null, placesUi = null, typoUi = null, topoUi = null, outdoorUi = null, cityUi = null, railUi = null, lineUi = null;
+let home, data = null, place = null, state, picker, exporting = false, myStudio = null, updater = null, placesUi = null, typoUi = null, topoUi = null, outdoorUi = null, cityUi = null, railUi = null, lineUi = null, p19Ui = null;
 
 /* ---------- state ---------- */
 
@@ -86,7 +89,7 @@ function restore() {
   // a reloaded tab gets its own poster back, not the one another tab saved last
   try { saved = JSON.parse(sessionStorage.getItem(STORE) || localStorage.getItem(STORE)) || {}; } catch { /* private mode or damaged entry */ }
   const s = { ...DEFAULTS };
-  for (const k in s) if (!['story', 'places', 'travel', 'typography', 'route', 'transit', 'palette', 'hidden', 'topo', 'outdoor', 'city', 'rail', 'line'].includes(k) && typeof saved[k] === typeof s[k]) s[k] = saved[k];
+  for (const k in s) if (!['story', 'places', 'travel', 'typography', 'route', 'transit', 'palette', 'hidden', 'topo', 'outdoor', 'city', 'rail', 'line', 'histNet'].includes(k) && typeof saved[k] === typeof s[k]) s[k] = saved[k];
   s.story = validateStory(saved.story, { strict: false });
   s.places = validatePlaces(saved.places, { strict: false });
   s.travel = validateTravel(saved.travel, { strict: false });
@@ -98,6 +101,7 @@ function restore() {
   s.city = validateCity(saved.city);
   s.rail = validateRail(saved.rail);
   s.line = validateLine(saved.line);
+  s.histNet = validateHistNet(saved.histNet);
   Object.assign(s, validateStyle(saved.style));
   if (!Object.hasOwn(SIZES, s.size)) s.size = DEFAULTS.size;
   s.custom = validCustom(saved.custom) || { ...DEFAULTS.custom };
@@ -109,7 +113,7 @@ function restore() {
   if (![150, 300].includes(s.dpi)) s.dpi = DEFAULTS.dpi;
   const p = saved.place;
   if (p && Number.isFinite(p.lat) && Number.isFinite(p.lon) && Math.abs(p.lat) <= 90 && Math.abs(p.lon) <= 180) {
-    place = { lat: p.lat, lon: p.lon, label: String(p.label ?? ''), country: String(p.country ?? ''), ...(p.regional === true && (s.transit || s.city || s.rail || s.line) && { regional: true }) };
+    place = { lat: p.lat, lon: p.lon, label: String(p.label ?? ''), country: String(p.country ?? ''), ...(p.regional === true && (s.transit || s.city || s.rail || s.line || s.histNet) && { regional: true }) };
   }
   return s;
 }
@@ -123,10 +127,10 @@ const withXY = ({ lat, lon, ...s }) => {
 const centre = () => (data ? toLatLon(data.meta.origin, state.cx, state.cy) : [aim.lat, aim.lon]);
 
 function save() {
-  const { cx, cy, story, places, travel, typography, route, transit, palette, hidden, topo, outdoor, city, rail, line, ...rest } = state, [lat, lon] = centre();
+  const { cx, cy, story, places, travel, typography, route, transit, palette, hidden, topo, outdoor, city, rail, line, histNet, ...rest } = state, [lat, lon] = centre();
   const cleanTopo = serializeTopo(topo), cleanOutdoor = validateOutdoor(outdoor);
   const cleanStory = serializeStory(story), cleanPlaces = serializePlaces(places), cleanTravel = serializeTravel(travel), cleanTypo = serializeTypography(typography), style = serializeStyle(state);
-  const text = JSON.stringify({ ...rest, lat, lon, place, ...(cleanStory && { story: cleanStory }), ...(cleanPlaces && { places: cleanPlaces }), ...(cleanTravel && { travel: cleanTravel }), ...(cleanTypo && { typography: cleanTypo }), ...(route && { route }), ...(transit && { transit }), ...(cleanTopo && { topo: cleanTopo }), ...(cleanOutdoor && { outdoor: cleanOutdoor }), ...(city && { city }), ...(rail && { rail }), ...(line && { line }), ...(style && { style }) });
+  const text = JSON.stringify({ ...rest, lat, lon, place, ...(cleanStory && { story: cleanStory }), ...(cleanPlaces && { places: cleanPlaces }), ...(cleanTravel && { travel: cleanTravel }), ...(cleanTypo && { typography: cleanTypo }), ...(route && { route }), ...(transit && { transit }), ...(cleanTopo && { topo: cleanTopo }), ...(cleanOutdoor && { outdoor: cleanOutdoor }), ...(city && { city }), ...(rail && { rail }), ...(line && { line }), ...(histNet && { histNet }), ...(style && { style }) });
   for (const box of ['localStorage', 'sessionStorage']) {
     try { globalThis[box].setItem(STORE, text); } catch { /* still usable unsaved */ }
   }
@@ -200,6 +204,7 @@ let put = null, nudged = null;
 function setLayout(layout) {
   if (state.rail) return setFormat({ layout }); // the whole journey stays on the sheet
   if (state.line) return set({ layout }); // My Line frames itself
+  if (state.histNet) return set({ layout }); // Historical Networks frame themselves
   const same = (v) => v && ['cx', 'cy', 'half'].every((k) => v[k] === state[k]);
   if (!same(nudged)) put = { cx: state.cx, cy: state.cy, half: state.half };
   set({ layout, ...put });
@@ -212,14 +217,14 @@ const stockLabel = ({ title, theme, rail: r }) => `Poster preview: “${title}�
 function syncOutputs(max) {
   drawMinis();
   syncExport();
-  $('span').disabled = !data || Boolean(state.city) || Boolean(state.rail?.stock) || Boolean(state.line); // City art, My Line and the collection have no map width to set
+  $('span').disabled = !data || Boolean(state.city) || Boolean(state.rail?.stock) || Boolean(state.line) || Boolean(state.histNet); // City art, My Line, Historical Networks and the collection have no map width to set
   const km = (state.half * layout(state).zoom * 2) / 1000, text = `${km < 10 ? km.toFixed(1) : Math.round(km)} km`;
   if (data) $('span').value = (100 * Math.log(state.half / MIN_HALF)) / Math.log(max / MIN_HALF);
   $('span').setAttribute('aria-valuetext', text);
-  $('span-out').textContent = state.rail?.stock || state.line ? 'Set by the route' : `${text} · 1:${scaleOf(state).toLocaleString('en-GB')}`;
+  $('span-out').textContent = state.rail?.stock || state.line || state.histNet ? 'Set by the route' : `${text} · 1:${scaleOf(state).toLocaleString('en-GB')}`;
   const [lat, lon] = data ? toLatLon(data.meta.origin, state.cx, state.cy) : [0, 0];
   const storyText = state.story ? ` ${STORY_SHAPES[state.story.shape].name} story marker${state.story.dedication ? ` “${state.story.dedication}”` : ''}.` : '';
-  $('poster').setAttribute('aria-label', !data ? 'Poster preview, no map loaded' : state.line ? `Poster preview: “${state.title}”, ${THEMES[state.theme].name} theme. ${lineSummary(state.line)}.` : state.rail?.stock ? stockLabel(state) : `Poster preview: “${state.title}”, ${THEMES[state.theme].name} theme${styleText(state) && ` (${styleText(state)})`}, ${state.layout === 'classic' ? '' : `${LAYOUTS[state.layout].name} layout, `}${text} of streets around ${coordinates(lat, lon, ', ')}.${state.route ? ` Travel route of ${routeLength(state.route)}.` : ''}${state.transit ? ` Transit: ${transitSummary(state.transit)}.` : ''}${storyText}`);
+  $('poster').setAttribute('aria-label', !data ? 'Poster preview, no map loaded' : state.histNet ? `Poster preview: “${state.title}”, ${THEMES[state.theme].name} theme. ${histNetSummary(state.histNet)}.` : state.line ? `Poster preview: “${state.title}”, ${THEMES[state.theme].name} theme. ${lineSummary(state.line)}.` : state.rail?.stock ? stockLabel(state) : `Poster preview: “${state.title}”, ${THEMES[state.theme].name} theme${styleText(state) && ` (${styleText(state)})`}, ${state.layout === 'classic' ? '' : `${LAYOUTS[state.layout].name} layout, `}${text} of streets around ${coordinates(lat, lon, ', ')}.${state.route ? ` Travel route of ${routeLength(state.route)}.` : ''}${state.transit ? ` Transit: ${transitSummary(state.transit)}.` : ''}${storyText}`);
   const bad = missingGlyphs(home.type, state.title + state.subtitle);
   const note = bad.length ? `The poster typefaces have no ${bad.map((c) => `“${c}”`).join(', ')}, so ${bad.length > 1 ? 'they are' : 'it is'} left out. Latin letters, including Polish, all work.` : '';
   if ($('glyph-note').textContent !== note) $('glyph-note').textContent = note;
@@ -227,7 +232,8 @@ function syncOutputs(max) {
   syncRoute();
   railUi?.sync();
   lineUi?.sync(THEMES[state.theme].accent, state.title, state.subtitle);
-  $('stage').classList.toggle('own-sheet', Boolean(state.line));
+  p19Ui?.sync();
+  $('stage').classList.toggle('own-sheet', Boolean(state.line || state.histNet));
   if (state.rail && !state.rail.stock) railBase();
   outdoorUi?.note();
   cityUi?.sync();
@@ -411,6 +417,7 @@ function describe() {
   gap = false;
   const { live, regional, snapshot, hasStreets } = data.meta;
   if (state.city) return mapNote('');
+  if (state.histNet) return mapNote(`Historical network (${state.histNet.year}): schematic reconstruction, independent from live GTFS.`);
   if (state.rail?.stock) return mapNote('');
   if (state.line) return mapNote(`Drawn from ${state.line.cityName} timetable data. No street tiles are loaded.`);
   if (regional) return mapNote(state.rail ? 'Wide railway map: coasts, waters and borders, no street tiles.' : 'Regional view: wide transit network drawn on a neutral vector canvas (no street tiles fetched).');
@@ -3217,8 +3224,9 @@ function railBase() {
 }
 
 /** Put a journey on the poster and frame it. Short lines get streets; a long one a plain map with coasts. */
-async function adoptRail({ rail, route, title, subtitle, landscape }) {
+async function adoptRail({ rail, route, title, subtitle, landscape, theme, lettering }) {
   const poster = { ...state, ...PLAIN, rail, route, palette: state.palette, hidden: state.hidden, typography: state.typography, landscape: landscape ?? state.landscape, marker: false,
+    ...(theme && { theme }), ...(lettering && { lettering }),
     ...(rail.stock && { layout: 'classic' }) }; // the shortest title block: the illustration gets the room
   const box = railBox(rail, route);
   if (!box) throw new RailError('The journey has no places to show.');
@@ -3353,6 +3361,78 @@ const lineApp = {
   say,
 };
 
+async function adoptHistNet({ histNet, title, subtitle, theme, lettering, landscape }) {
+  const at = histNetCentre(histNet), view = { ...at, half: MIN_HALF };
+  const neat = (s, max) => [...simplify(home.type, s)].slice(0, max).join('').trim();
+  backUp();
+  clearPreset();
+  stopLoading();
+  put = nudged = null;
+  Object.assign(state, PLAIN, {
+    histNet, palette: null, hidden: [], typography: null, story: null, marker: false,
+    theme: theme && Object.hasOwn(THEMES, theme) ? theme : state.theme,
+    lettering: lettering && Object.hasOwn(LETTERING, lettering) ? lettering : state.lettering,
+    layout: 'classic', size: 'a3', border: true,
+    landscape: Boolean(landscape),
+    title: neat(title || histNet.city, 40),
+    subtitle: neat(subtitle || String(histNet.year), 60),
+    autoSubtitle: false,
+    half: view.half,
+  });
+  aim = at;
+  place = { ...at, label: state.title.slice(0, 300), country: histNet.country || '', regional: true };
+  showMap(makeRegionalMap(view));
+  set({ cx: 0, cy: 0 });
+  describe();
+  syncInputs();
+  placesUi?.refresh(); typoUi?.sync(); topoUi?.sync(); outdoorUi?.sync();
+  picker.clear(); picker.show(place);
+  $('place').value = $('street').value = $('street-note').textContent = '';
+  showBackup('Historical network poster ready. Your previous poster is backed up.');
+  say(`${histNetSummary(histNet)}.`);
+}
+
+const p19App = {
+  histNet: () => state.histNet,
+  updateNet(histNet) { const next = validateHistNet(histNet); if (next) set({ histNet: next }); },
+  adoptNet: adoptHistNet,
+  adoptRail,
+  removeNet() {
+    backUp();
+    clearPreset();
+    goHome();
+    showBackup('Historical network removed. Your previous poster is backed up.');
+    say('Historical network removed.');
+  },
+  landscape: () => Boolean(state.landscape),
+  setLandscape(value) { setFormat({ landscape: value }); },
+  preview() { $('print-studio').click(); },
+  myStudio() { $('my-studio-open').click(); },
+  say,
+};
+
+/** Open a P19 preset from the gallery or URL (?p19=<id>). */
+async function openP19Preset(preset, { landscape, wall, save }) {
+  try {
+    say(`Opening ${preset.title}…`);
+    const r = await fetch(new URL(preset.file, BASE));
+    if (!r.ok) throw new Error(`HTTP ${r.status}`);
+    const d = await r.json();
+    const orient = landscape === 'landscape' ? true : landscape === 'portrait' ? false : Boolean(d.landscape);
+    if (d.histNet) {
+      await adoptHistNet({ histNet: validateHistNet(d.histNet, { strict: true }), title: d.title, subtitle: d.subtitle, theme: preset.theme, lettering: preset.lettering, landscape: orient });
+    } else {
+      await adoptRail({ rail: validateRail(d.rail, { strict: true }), route: validateRoute(d.route, { strict: true }), title: d.title, subtitle: d.subtitle, theme: preset.theme, lettering: preset.lettering, landscape: orient });
+    }
+    syncInputs(); typoUi?.sync();
+    if (save) { await myStudio.saveNew(); $('my-studio-open').click(); }
+    else if (wall) $('print-studio').click();
+  } catch (err) {
+    console.warn('P19 preset failed:', err);
+    say('That historical poster could not be loaded. Your poster is unchanged.');
+  }
+}
+
 /** A ready-made line poster of the gallery: made from the current library, over a backed-up poster. */
 async function openLinePreset(preset, { landscape, wall, save }) {
   try {
@@ -3404,11 +3484,12 @@ async function start() {
   const transitEntry = !restoredTabProject && transitId && TRANSIT_PRESETS.find((p) => p.id === transitId);
   const query = new URLSearchParams(location.search);
   const lineEntry = !restoredTabProject && !transitEntry && [...LINE_PRESETS, ...SERIES_PRESETS].find((p) => p.id === query.get('line'));
-  const preset = !restoredTabProject && !transitEntry && !lineEntry && readPreset();
+  const p19Entry = !restoredTabProject && !transitEntry && !lineEntry && P19_PRESETS.find((p) => p.id === query.get('p19'));
+  const preset = !restoredTabProject && !transitEntry && !lineEntry && !p19Entry && readPreset();
   if (preset) showPresetBanner(preset);
   syncInputs();
   markDistrict();
-  setupControls(); setupStories(); placesUi = setupPlaces(); setupMemoryTemplates(placesUi); typoUi = setupTypography(); topoUi = setupTopo(); outdoorUi = setupOutdoor(); cityUi = setupCity(cityApp); railUi = setupRail(railApp); lineUi = setupLine(lineApp); setupRoute(); setupTransit(); setupFraming(); setupStreets(); setupProjects(); setupExport(); setupPrintStudio();
+  setupControls(); setupStories(); placesUi = setupPlaces(); setupMemoryTemplates(placesUi); typoUi = setupTypography(); topoUi = setupTopo(); outdoorUi = setupOutdoor(); cityUi = setupCity(cityApp); railUi = setupRail(railApp); lineUi = setupLine(lineApp); p19Ui = setupP19(p19App); setupRoute(); setupTransit(); setupFraming(); setupStreets(); setupProjects(); setupExport(); setupPrintStudio();
   myStudio = mountMyStudio({
     getCurrentProject: () => ({
       projectJson: projectText(state, ...centre(), place),
@@ -3463,7 +3544,11 @@ async function start() {
     history.replaceState(null, '', location.pathname); // a reload keeps the poster as edited, not the preset anew
     await openLinePreset(lineEntry, { landscape: query.get('o') === 'landscape', wall: query.has('wall'), save: query.has('save') });
   }
-  if (!restoredTabProject && !transitEntry && !lineEntry && !preset) {
+  if (p19Entry) {
+    history.replaceState(null, '', location.pathname);
+    await openP19Preset(p19Entry, { landscape: query.get('o'), wall: query.has('wall'), save: query.has('save') });
+  }
+  if (!restoredTabProject && !transitEntry && !lineEntry && !p19Entry && !preset) {
     let hasLocal = false;
     try { hasLocal = Boolean(localStorage.getItem(STORE)); } catch { hasLocal = false; }
     if (!hasLocal) {
