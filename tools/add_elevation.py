@@ -300,9 +300,10 @@ def process_route(route_key, journey_dir):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--route", help="process only this route")
+    ap.add_argument("--dir", default="journey", help="journey data directory (default: journey)")
     args = ap.parse_args()
-    
-    journey_dir = Path(__file__).parent.parent / "journey"
+
+    journey_dir = Path(__file__).parent.parent / args.dir
     
     with open(journey_dir / "index.json", "r", encoding="utf-8") as f:
         index = json.load(f)

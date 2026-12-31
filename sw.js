@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 // VERSION and FILES are written by tools/stamp.py. Each release is cached whole and
 // replaced whole, so an open page never mixes files from two versions.
-const VERSION = 'da8596b90744';
+const VERSION = '4406e5b8111d';
 const FILES = [
   './',
   'about.html',
@@ -91,6 +91,11 @@ const FILES = [
   'journey/helsinki-rovaniemi/20261231-f765f299/journey.json',
   'journey/helsinki-oulu/20261231-c42968c1/journey.json',
   'journey/helsinki-kuopio/20261231-1bda8e15/journey.json',
+  'journey/warszawa-krakow/20261230-950ac8dd/journey.json',
+  'journey/warszawa-wroclaw/20261230-950ac8dd/journey.json',
+  'journey/krakow-gdynia/20261230-950ac8dd/journey.json',
+  'journey/warszawa-szczecin/20261230-950ac8dd/journey.json',
+  'journey/gdynia-zakopane/20261230-950ac8dd/journey.json',
   'coach-atlas/index.json',
   'history/p19/index.json',
   'history/p19/legendary/warsaw-vienna-1848.json',
