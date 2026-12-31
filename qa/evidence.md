@@ -94,3 +94,54 @@ Stations: 9
 - `6226901` — fix drawVintageCard import
 - `fb34f71` — fix pen.arc → discPath/domePath
 - `977a1cd` — fix title block suppression + text overlap
+
+---
+
+## Production QA — 2026-12-31 (round 3, post-deploy)
+
+### Production deployment verified
+- CF version: `7e3c3de5-a222-4bfd-8eed-7a8506a15ca4` (project.js fix)
+- Main commit: `d20067a` (stamp `3ca119f1078e`)
+- URL: https://posters.wds.quest/
+
+### All 5 journey JSON endpoints (production)
+
+| Route | Version dir | Stations | Profile pts | Distance | Status |
+|---|---|---|---|---|---|
+| Helsinki–Tampere | `20261231-942c0908` | 9 | 443 | 176.9 km | HTTP 200 OK |
+| Helsinki–Turku | `20261231-ac0c3f0a` | 2 | 413 | 165.0 km | HTTP 200 OK |
+| Helsinki–Rovaniemi | `20261231-f765f299` | 22 | 2155 | 861.9 km | HTTP 200 OK |
+| Helsinki–Oulu | `20261231-c42968c1` | 18 | 1549 | 619.6 km | HTTP 200 OK |
+| Helsinki–Kuopio | `20261231-1bda8e15` | 13 | 1010 | 404.0 km | HTTP 200 OK |
+
+### My Studio save/load — journey (fresh isolated context `p20-mystudio-v3-fresh`)
+
+| Step | Result |
+|---|---|
+| Load `?journey=helsinki-tampere` | OK — "Intercity journey ready" alert, regional view active |
+| Open My Studio | OK — library empty (fresh context) |
+| Click "Save as new" | OK — Saved "Helsinki–Tampere — Intercity coach · Finland (copy)" (rev 1) |
+| Close dialog, reload page | OK |
+| Open My Studio | OK — project visible with WebP thumbnail |
+| Click "Open" | **OK — NO ERROR** — "Preset Helsinki–Tampere loaded" alert |
+| Console errors | **0** |
+| Poster render | OK — route line, 9-stop station ladder, elevation profile (443 pts), title block, attributions all visible (screenshot-verified) |
+
+**Root cause of prior "map position out of range" error:** stale IndexedDB data saved BEFORE the `project.js` fix (commit `d20067a`) was deployed. The fix adds `poster.journey \|\| poster.vintage` to the `isRegional` check at line 173, allowing journey/vintage projects to use `REGIONAL_MAX_HALF` instead of `LIVE_MAX_HALF`. Old saved projects lacked `regional: true` in their place object.
+
+### My Studio save/load — vintage (fresh isolated context `p20-vintage-test`)
+
+| Step | Result |
+|---|---|
+| Load `?vintage=vintage-helsinki` | OK — "Vintage poster ready" alert |
+| Open My Studio, "Save as new" | OK — Saved "Helsinki — Gateway to the Baltic (copy)" (rev 1) |
+| Close, reload, Open My Studio, "Open" | **OK — NO ERROR** — "Helsinki loaded" alert |
+| Console errors | **0** |
+
+### Export buttons (previously verified)
+- Save PNG / Save PDF / Save SVG: clicked successfully for both journey and vintage, no console errors
+- Mockup & Print… / Print…: not yet clicked (pending)
+
+### project.js fix verification
+- Served file check: `curl -s "https://posters.wds.quest/js/project.js" \| grep -n "isRegional"` confirms fix at line 173
+- Fix content: `const isRegional = where.regional === true && Boolean(poster.transit \|\| poster.city \|\| poster.rail \|\| poster.line \|\| poster.histNet \|\| poster.journey \|\| poster.vintage);`
