@@ -147,3 +147,44 @@ Stations: 9
 ### project.js fix verification
 - Served file check: `curl -s "https://posters.wds.quest/js/project.js" \| grep -n "isRegional"` confirms fix at line 173
 - Fix content: `const isRegional = where.regional === true && Boolean(poster.transit \|\| poster.city \|\| poster.rail \|\| poster.line \|\| poster.histNet \|\| poster.journey \|\| poster.vintage);`
+
+---
+
+## P20-C Coach Atlas — 2026-12-31
+
+### Data pipeline
+- Source: Fintraffic national GTFS feed (438 MB, CC BY 4.0)
+- Extracted: 2,868 bus routes with geometry (from 3,725 total bus routes)
+- Scope classification: 443 intercity (50+ km), 1,668 regional (10-50 km), 757 urban (<10 km)
+- Operator groups: 13 (OnniBus, Koiviston Auto, Savonlinja, FÖLI, Nysse, Länsilinjat, Waltti, Vekka, Ventoniemi, OSL, Pohjolan Liikenne, LS-Liikennelinjat, Other)
+- Geometry: 1.61M raw points → 177K simplified (11% retention, 50m Douglas-Peucker)
+- Output: 1.42 MB JSON at `coach-atlas/20261231-7208fe69/atlas.json`
+
+### Architecture: reference pattern for large data
+- Atlas data (1.42 MB) too large for project files (MAX_BYTES 2 MB)
+- `serializeCoachAtlas()` stores only `{ format: 'cartographication-coach-atlas-ref', version: '...' }` in project files
+- On load, `applyPreset()` and `start()` detect `_ref: true` and async-load full data from server
+- Verified: save → reload → open → "Coach atlas loaded: 2868 routes" (async resolution works)
+
+### Production deployment
+- CF version: `c1c725fb-b61f-4e67-96aa-cac60fc14c2d`
+- Main commits: `545916f` (initial), `b8f6cb5` (visual fixes)
+- Worker: COACH_ATLAS regex added, `/coach-atlas/*` in run_worker_first
+- Endpoints verified: index.json (HTTP 200, X-Transit-Source: pages), atlas.json (HTTP 200)
+
+### Browser tests (production, isolated context `p20c-prod-test`)
+| Test | Result |
+|---|---|
+| URL `?coach-atlas=coach-atlas-finland` | OK — loads, renders, zero console errors |
+| Map render | OK — Finland with 2,868 routes color-coded by operator |
+| Legend | OK — all 13 operator groups visible, scope weights shown |
+| Stats header | OK — "2868 routes · 168 operators · 443 intercity · 1668 regional · 757 urban" |
+| Save PNG / PDF / SVG | OK — all clicked, no errors |
+| My Studio save | OK — reference stored (small project file) |
+| My Studio load | OK — async reference resolution, "Coach atlas loaded: 2868 routes" |
+| Console errors | 0 |
+
+### Known visual characteristics
+- "Other operators" (1,598 routes, 56%) shown in grey — accurate but visually dominant
+- Routes concentrated in southern Finland (geographically accurate)
+- Map fills height but not width (Finland is tall/narrow, A3 portrait)
