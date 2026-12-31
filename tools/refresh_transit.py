@@ -113,9 +113,25 @@ def rewrite(path, table, change):
     part.replace(path)
 
 
-def renamed(n, row):
-    """Every hundredth stop gets a new name: a real, small change of the network."""
-    return {**row, "stop_name": row["stop_name"] + " (test)"} if n % 100 == 0 else row
+def renamed(used):
+    """Every hundredth stop and one that the city's trips call at get a new name: a real, small change of
+    the network, in a city of any size."""
+    return lambda n, row: {**row, "stop_name": row["stop_name"] + " *"} if n % 100 == 0 or row["stop_id"] == used else row
+
+
+def a_used_stop(zpath, only):
+    """A stop of the first trip of the kinds a city publishes."""
+    with zipfile.ZipFile(zpath) as zf:
+        kept = {r["route_id"] for r in build.rows(zf, "routes.txt") if not only or build.mode_of(r.get("route_type")) in only}
+        trips = {r["trip_id"] for r in build.rows(zf, "trips.txt") if r["route_id"] in kept}
+        return next(r["stop_id"] for r in build.rows(zf, "stop_times.txt") if r["trip_id"] in trips)
+
+
+def a_quarter_of_lines(zpath, only):
+    """Every fourth line of the kinds a city publishes, at least one: what the shrunk rehearsal loses."""
+    with zipfile.ZipFile(zpath) as zf:
+        ids = sorted(r["route_id"] for r in build.rows(zf, "routes.txt") if not only or build.mode_of(r.get("route_type")) in only)
+    return set(ids[::4])
 
 
 def fetch(url, target, offline, tries=4):
@@ -142,9 +158,10 @@ def candidate(key, cfg, cache, work, scenario, published):
             with zpath.open("r+b") as f:
                 f.truncate(zpath.stat().st_size // 2)
         elif scenario == "change":
-            rewrite(zpath, "stops.txt", renamed)
+            rewrite(zpath, "stops.txt", renamed(a_used_stop(zpath, cfg.get("only"))))
         else:  # a readable feed that has lost a quarter of its lines
-            rewrite(zpath, "trips.txt", lambda n, r: r if sum(map(ord, r["route_id"])) % 4 else None)
+            lost = a_quarter_of_lines(zpath, cfg.get("only"))
+            rewrite(zpath, "trips.txt", lambda n, r: None if r["route_id"] in lost else r)
     elif scenario == "live" and hashlib.sha256(zpath.read_bytes()).hexdigest() == published["source"]["sha256"]:
         return None
     return build.build_city(key, cfg, zpath, meta, work)

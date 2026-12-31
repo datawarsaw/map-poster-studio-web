@@ -15,6 +15,7 @@ import { railCard, drawRailCard, drawRailStations, drawRailParts, railCredits } 
 import { drawBasemap, BASEMAP_CREDIT } from './rail-base.js';
 import { drawStockCard } from './rail-poster.js';
 import { drawLineCard } from './line-poster.js';
+import { drawSeriesCard } from './line-series.js';
 import { drawCity, cityData, CITY_STYLES, HIGHLIGHTS } from './city-scene.js';
 
 // w × h in portrait; the Landscape box turns the sheet. The panoramas are meant to lie, and choosing one ticks it.
@@ -388,7 +389,8 @@ export function draw(pen, state, data, view, { skipMap = false, draft = false } 
   // Under the map, outside its clip: the figures and the profile.
   const metrics = L.card?.outdoor ? computeOutdoorMetrics(state.travel, state.route, state.outdoor.activity) : null;
   const railHelpers = { setLine, glyph, face: data.type.text, plain: (s) => simplify(data.type, s) };
-  if (L.card?.line) drawLineCard(pen, state.line, L, T, { ...railHelpers, audit: pen.audit });
+  if (L.card?.line && state.line.series) drawSeriesCard(pen, state.line, L, T, { ...railHelpers, faces: data.type, audit: pen.audit });
+  else if (L.card?.line) drawLineCard(pen, state.line, L, T, { ...railHelpers, audit: pen.audit });
   else if (L.card?.stock) drawStockCard(pen, state.rail, state.route, L, T, railHelpers);
   else if (L.card?.rail) drawRailCard(pen, state.rail, L, T, railHelpers);
   else if (metrics) drawOutdoorProfile(pen, state.outdoor, metrics, L, T, { setLine, glyph, face: data.type.text });

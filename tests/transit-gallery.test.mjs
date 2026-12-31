@@ -56,7 +56,7 @@ test('a name never lies on the line, and an end of the ride is still named among
   assert.equal(placeNames([{ ...item, must: true }], map, crowd).length, 1);
 });
 
-test('the longest trip of every line of both cities prints cleanly in four formats', () => {
+test('the longest trip of every line of every city prints cleanly in four formats', () => {
   const s = audit({ sample: true });
   assert.ok(s.posters > 6000, `${s.posters}`);
   assert.deepEqual(s.problems.filter(Boolean), []);

@@ -5,6 +5,7 @@
 import {
   MODES, VIEWS, DEDICATION_MAX, validateLine, buildLine, variantLabels, stopLabels, calendarText, dateText, lineSummary,
 } from './line.js';
+import { SERIES, asSeries } from './line-atlas.js';
 
 const $ = (id) => document.getElementById(id);
 const ROOT = new URL('../transit/', import.meta.url);
@@ -205,7 +206,10 @@ export function setupLine(app) {
     try {
       const net = await library.net(entry, city, route.mode);
       if (mine !== turn) return;
-      const line = buildLine({ key: citySelect.value, city, route, file, variant: v, from, to, net, keep: app.line() });
+      let line = buildLine({ key: citySelect.value, city, route, file, variant: v, from, to, net, keep: app.line() });
+      // a collection poster stays one for another line of the same kind of transport
+      if (app.line()?.series === line.mode) line = await asSeries(library, line, line.mode);
+      if (mine !== turn) return;
       app.adopt(line, { landscape: $('liner-orient').value === 'landscape' });
       say('');
       dialog.returnTo = $('line-change');
@@ -253,6 +257,25 @@ export function setupLine(app) {
   $('line-dedication').maxLength = DEDICATION_MAX;
   $('line-dedication').addEventListener('input', (e) => change({ dedication: e.target.value }));
   $('line-art').addEventListener('change', (e) => change({ art: e.target.checked }));
+  let drawing = 0;
+  $('line-series').addEventListener('change', async (e) => {
+    const line = app.line(), mine = ++drawing, series = e.target.value;
+    if (!line) return;
+    $('line-series-note').textContent = series ? 'Reading the network of this city…' : '';
+    try {
+      const next = await asSeries(library, line, series);
+      const now = app.line();
+      if (mine !== drawing || !next || !now) return;
+      if (now.city !== line.city || now.variant !== line.variant || now.from !== line.from || now.to !== line.to) return; // another line meanwhile
+      app.update(validateLine({ ...now, series: next.series, atlas: next.atlas }));
+      $('line-series-note').textContent = '';
+    } catch (err) {
+      console.warn('Collection drawing not made:', err);
+      if (mine !== drawing) return;
+      $('line-series-note').textContent = 'The network could not be loaded. Check your connection and choose it again.';
+      e.target.value = app.line()?.series || '';
+    }
+  });
   $('line-names').addEventListener('change', (e) => change({ names: e.target.checked }));
   $('line-ink').addEventListener('input', (e) => change({ ink: e.target.value }));
   $('line-ink-theme').addEventListener('click', () => change({ ink: null }));
@@ -274,11 +297,17 @@ export function setupLine(app) {
     for (const [id, value] of [['line-title', title], ['line-subtitle', subtitle], ['line-date', line.date], ['line-dedication', line.dedication]]) {
       if (document.activeElement !== $(id) && $(id).value !== value) $(id).value = value;
     }
+    const series = $('line-series'), kind = SERIES[line.mode] ? line.mode : '';
+    $('line-series-field').hidden = !kind;
+    const options = [['', 'My Line'], ...(kind ? [[kind, SERIES[kind]]] : [])];
+    if ([...series.options].map((o) => o.value).join() !== options.map((o) => o[0]).join()) fill(series, options);
+    series.disabled = false;
+    if (document.activeElement !== series) series.value = line.series || '';
     $('line-art').checked = line.art;
-    $('line-art').disabled = line.view !== 'segment';
-    $('line-art-note').hidden = line.view === 'segment';
+    $('line-art').disabled = line.view !== 'segment' && !line.series;
+    $('line-art-note').hidden = line.view === 'segment' || Boolean(line.series);
     $('line-names').checked = line.names;
-    $('line-names').disabled = line.view === 'network';
+    $('line-names').disabled = line.view === 'network' && !line.series;
     $('line-ink').value = (line.ink || accent).toLowerCase();
     $('line-ink-theme').disabled = !line.ink;
     $('line-orient').value = app.landscape() ? 'landscape' : 'portrait';

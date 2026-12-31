@@ -11,6 +11,7 @@ Standard library only. The feeds are streamed; stop_times.txt is read once, trip
 """
 import argparse, csv, datetime as dt, hashlib, io, json, math, shutil, sys, urllib.request, zipfile
 from collections import Counter
+from email.utils import parsedate_to_datetime
 from pathlib import Path
 
 UA = "cartographication-transit-data/1.0"
@@ -47,6 +48,27 @@ CITIES = {
         "footer": "© HSL {year} · CC BY 4.0 · processed",
         "least": {"routes": 250, "tram": 8, "metro": 2, "bus": 180},
     },
+    # P18: two tram cities. "only" keeps the trams of a feed that may hold other transport too.
+    "krakow": {
+        "name": "Kraków", "country": "Poland", "url": "https://gtfs.ztp.krakow.pl/GTFS_KRK_T.zip",
+        "operator": "Zarząd Transportu Publicznego w Krakowie (ZTP)",
+        "licences": [{"name": "CC BY 4.0", "url": "https://creativecommons.org/licenses/by/4.0/", "covers": "GTFS files of ZTP w Krakowie, as stated on gtfs.ztp.krakow.pl"}],
+        "credits": [{"text": "Źródło: ZTP w Krakowie - www.ztp.krakow.pl", "url": "https://gtfs.ztp.krakow.pl/"}],
+        "short": "Source: ZTP w Krakowie (www.ztp.krakow.pl), produced {date}, retrieved {retrieved}, CC BY 4.0 (creativecommons.org/licenses/by/4.0), processed",
+        "footer": "ZTP w Krakowie (ztp.krakow.pl) · CC BY 4.0 · processed",
+        "only": ["tram"],
+        "least": {"routes": 15, "tram": 15},
+    },
+    "tampere": {
+        "name": "Tampere", "country": "Finland", "url": "https://data.itsfactory.fi/journeys/files/gtfs/latest/gtfs_tampere.zip",
+        "operator": "Tampere regional transport (Nysse)",
+        "licences": [{"name": "CC BY 4.0", "url": "https://creativecommons.org/licenses/by/4.0/", "covers": "Tampereen joukkoliikenteen aikataulut ja reitit (GTFS), data.tampere.fi"}],
+        "credits": [{"text": "Tampereen joukkoliikenteen aikataulut ja reitit (GTFS), Nysse / City of Tampere", "url": "https://data.tampere.fi/data/fi/dataset/tampereen-joukkoliikenteen-aikataulut-ja-reitit-gtfs"}],
+        "short": "Source: Tampere public transport timetables and routes (GTFS), Nysse / City of Tampere, data of {date}, retrieved {retrieved} from data.tampere.fi, CC BY 4.0 (creativecommons.org/licenses/by/4.0), processed",
+        "footer": "Nysse / City of Tampere · CC BY 4.0 · processed",
+        "only": ["tram"],
+        "least": {"routes": 2, "tram": 2},
+    },
 }
 MODIFIED = ("Processed for poster drawing: trips grouped into variants by their exact stop order; "
             "route shapes cut at the stops and simplified (about 3 m for a line, 25 m for the network); "
@@ -62,6 +84,21 @@ def mode_of(route_type):
     if n == 2 or 100 <= n < 200 or 300 <= n < 400: return "rail"
     if n == 4 or 1000 <= n < 1100: return "ferry"
     return "bus"
+
+
+def produced_date(info, meta):
+    """The day the feed was made: its version where that is a date, else when the server last changed the
+    file, else the day it was fetched."""
+    version = (info.get("feed_version") or "").strip()
+    for text, form in ((version[:10], "%Y-%m-%d"), (version[:8], "%Y%m%d")):
+        try:
+            return dt.datetime.strptime(text, form).date().isoformat()
+        except ValueError:
+            pass
+    try:
+        return parsedate_to_datetime(meta["lastModified"]).date().isoformat()
+    except (KeyError, TypeError, ValueError):
+        return meta.get("retrieved") or dt.date.today().isoformat()
 
 
 def rows(zf, name, required=True):
@@ -255,8 +292,7 @@ def build_city(key, cfg, zpath, meta, out_root):
     zf = zipfile.ZipFile(zpath)
     sha = hashlib.sha256(zpath.read_bytes()).hexdigest()
     info = next(iter(rows(zf, "feed_info.txt", required=False)), {})
-    produced = (info.get("feed_version") or "")[:10]
-    if len(produced) != 10: produced = meta.get("retrieved") or dt.date.today().isoformat()
+    produced = produced_date(info, meta)
     retrieved = meta.get("retrieved") or produced
 
     routes = {}
@@ -265,11 +301,13 @@ def build_city(key, cfg, zpath, meta, out_root):
         routes[r["route_id"]] = {"id": r["route_id"], "short": (r.get("route_short_name") or "").strip(),
                                  "long": (r.get("route_long_name") or "").strip(), "mode": mode_of(r.get("route_type")),
                                  "color": f"#{color}" if len(color) == 6 else None}
+    only = cfg.get("only")
+    if only: routes = {key_: r for key_, r in routes.items() if r["mode"] in only}
     stops = {r["stop_id"]: (r["stop_name"].strip(), float(r["stop_lat"]), float(r["stop_lon"]), (r.get("stop_code") or "").strip())
              for r in rows(zf, "stops.txt") if r.get("stop_lat") and r.get("stop_lon")}
     services = service_dates(zf)
     trips = {r["trip_id"]: (r["route_id"], r.get("direction_id") or "0", r["service_id"], r.get("shape_id") or "", (r.get("trip_headsign") or "").strip())
-             for r in rows(zf, "trips.txt")}
+             for r in rows(zf, "trips.txt") if not only or r["route_id"] in routes}
     print(f"  {len(routes)} lines, {len(trips)} trips, {len(stops)} stops")
 
     # trips run "every so many seconds" (the Warsaw metro): the trip in stop_times is only a pattern
@@ -426,11 +464,12 @@ def build_city(key, cfg, zpath, meta, out_root):
     if info.get("feed_end_date"):
         valid_to = dt.datetime.strptime(info["feed_end_date"], "%Y%m%d").date().isoformat()
     year, day = produced[:4], dt.date.fromisoformat(produced).strftime("%d.%m.%Y")
+    fetched = dt.date.fromisoformat(retrieved).strftime("%d.%m.%Y")
     source = {
         "operator": cfg["operator"], "url": cfg["url"], "sha256": sha, "produced": produced, "retrieved": retrieved,
         "validFrom": valid_from, "validTo": valid_to, "licences": cfg["licences"],
         "credits": [{**c, "text": c["text"].format(year=year)} for c in cfg["credits"]],
-        "short": cfg["short"].format(year=year, date=day), "footer": cfg["footer"].format(year=year), "modified": MODIFIED,
+        "short": cfg["short"].format(year=year, date=day, retrieved=fetched), "footer": cfg["footer"].format(year=year), "modified": MODIFIED,
     }
     # the folder is named by what is in it, so a file once published never changes (the studio caches it for good)
     digest = hashlib.sha256(json.dumps([cfg["name"], source, listing, modes], sort_keys=True).encode())
@@ -445,7 +484,7 @@ def build_city(key, cfg, zpath, meta, out_root):
     size = sum(f.stat().st_size for f in out.rglob("*.json"))
     files = sum(1 for _ in out.rglob("*.json"))
     print(f"  wrote {out.relative_to(out_root)}: {files} files, {size / 1e6:.1f} MB, geometry {dict(how)}, lines {dict(counts)}")
-    return {"name": cfg["name"], "country": cfg["country"], "version": version, "path": f"{key}/{version}/", "source": source,
+    return {"name": cfg["name"], "country": cfg["country"], **({"only": only} if only else {}), "version": version, "path": f"{key}/{version}/", "source": source,
             "lines": len(listing), "variants": sum(r["variants"] for r in listing), "files": files, "bytes": size, "digest": digest.hexdigest()}
 
 

@@ -4,6 +4,8 @@
 // Pure module: no document, no network. Everything a poster needs is inside it, so a saved poster
 // stays as it was when the library is refreshed.
 
+import { SERIES, validateAtlas, stationName } from './line-atlas.js';
+
 export const VIEWS = { network: 'Full network', line: 'Line on the network', segment: 'Your stretch only' };
 export const MODES = { tram: 'Tram', metro: 'Metro', rail: 'Train', bus: 'Bus', ferry: 'Ferry' };
 export const DEDICATION_MAX = 90;
@@ -98,6 +100,12 @@ export function validateLine(raw, { strict = false } = {}) {
       licences: (Array.isArray(src.licences) ? src.licences : []).slice(0, 6).filter(isObject).map((c) => ({ name: tidy(c.name, 80), url: link(c.url), covers: tidy(c.covers, 160) })),
     },
   };
+  // a collection poster (P18) also carries its mode's network; a line without one is written as before
+  if (raw.series !== undefined && raw.series !== null) {
+    const atlas = raw.series === clean.mode && Object.hasOwn(SERIES, raw.series) ? validateAtlas(raw.atlas) : null;
+    if (atlas) Object.assign(clean, { series: raw.series, atlas });
+    else if (strict) bad('Its collection drawing is damaged.');
+  }
   return clean;
 }
 
@@ -175,9 +183,11 @@ export function variantLabels(variants, stops) {
   });
 }
 
-export const autoTitle = (line) => `${MODES[line.mode]} ${line.name}`.slice(0, 40);
+const networkSheet = (line) => Boolean(line.series) && line.view === 'network'; // a collection's poster of a whole network
+export const autoTitle = (line) => (networkSheet(line) ? line.cityName : `${MODES[line.mode]} ${line.name}`).slice(0, 40);
 export const autoSubtitle = (line) => {
-  const a = line.stops[line.from][0], b = line.stops[line.to][0];
+  if (networkSheet(line)) return `The ${MODES[line.mode].toLowerCase()} network`;
+  const [a, b] = [line.from, line.to].map((i) => (line.series ? stationName(line.city, line.stops[i][0]) : line.stops[i][0]));
   const text = a === b ? `A loop from ${a}` : `${a} – ${b}`;
   // two long names are not cut in the middle of one: the poster's head has them in full
   return [...text].length <= 60 ? text : `${line.cityName} · ${line.to - line.from + 1} stops`;
@@ -215,5 +225,6 @@ export function lineCentre(line) {
 }
 
 export function lineSummary(line) {
-  return `${MODES[line.mode]} ${line.name}, ${line.cityName}: ${line.stops[line.from][0]} to ${line.stops[line.to][0]}, ${line.to - line.from + 1} stops, ${VIEWS[line.view].toLowerCase()}${line.path ? '' : ', schematic'}`;
+  if (networkSheet(line)) return `${SERIES[line.series]}: the ${MODES[line.mode].toLowerCase()} network of ${line.cityName}, ${line.atlas.lines.length} lines and ${line.atlas.stations.length} stations`;
+  return (line.series ? `${SERIES[line.series]}. ` : '') + `${MODES[line.mode]} ${line.name}, ${line.cityName}: ${line.stops[line.from][0]} to ${line.stops[line.to][0]}, ${line.to - line.from + 1} stops, ${VIEWS[line.view].toLowerCase()}${line.path ? '' : ', schematic'}`;
 }

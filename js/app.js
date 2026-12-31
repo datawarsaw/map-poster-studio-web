@@ -13,6 +13,7 @@ import { setupRail } from './rail-ui.js';
 import { setupLine, library } from './line-ui.js';
 import { study } from './pilot-ui.js';
 import { LINE_PRESETS, presetLine } from '../gallery/lines.js';
+import { SERIES_PRESETS } from '../gallery/metro-tram.js';
 import { validateLine, lineCentre, lineSummary, autoTitle, autoSubtitle as lineSubtitle } from './line.js';
 import { validateRail, railBox, RailError } from './rail.js';
 import { KINDS } from './rail-poster.js';
@@ -3328,8 +3329,14 @@ const lineApp = {
   adopt: adoptLine,
   update(line) {
     if (!line || !state.line) return;
-    // the line beneath follows the view's stops as long as it was not typed over
-    set({ line });
+    // words that were not typed over follow the poster: a collection's network poster is headed by its city
+    const neat = (s, max) => [...simplify(home.type, s)].slice(0, max).join('').trim();
+    const words = {};
+    if (state.title === neat(autoTitle(state.line), 40)) words.title = neat(autoTitle(line), 40);
+    if (state.subtitle === neat(lineSubtitle(state.line), 60)) words.subtitle = neat(lineSubtitle(line), 60);
+    set({ line, ...words });
+    if (words.title !== undefined) $('title').value = state.title;
+    if (words.subtitle !== undefined) $('subtitle').value = state.subtitle;
   },
   words(patch) { set(patch.subtitle === undefined ? patch : { ...patch, autoSubtitle: false }); $('title').value = state.title; $('subtitle').value = state.subtitle; },
   remove() {
@@ -3396,7 +3403,7 @@ async function start() {
   const transitId = new URLSearchParams(location.search).get('transit');
   const transitEntry = !restoredTabProject && transitId && TRANSIT_PRESETS.find((p) => p.id === transitId);
   const query = new URLSearchParams(location.search);
-  const lineEntry = !restoredTabProject && !transitEntry && LINE_PRESETS.find((p) => p.id === query.get('line'));
+  const lineEntry = !restoredTabProject && !transitEntry && [...LINE_PRESETS, ...SERIES_PRESETS].find((p) => p.id === query.get('line'));
   const preset = !restoredTabProject && !transitEntry && !lineEntry && readPreset();
   if (preset) showPresetBanner(preset);
   syncInputs();

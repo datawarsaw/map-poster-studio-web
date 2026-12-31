@@ -132,12 +132,14 @@
 
       <section aria-labelledby="h-line" id="line-section">
         <h2 id="h-line">Transit Poster Studio</h2>
-        <p class="note" id="line-about"><strong>My Line.</strong> The tram, metro, train, bus or ferry line that is yours, from your stop to your stop. Warsaw and Helsinki are built in from their timetable data: no file needed.</p>
+        <p class="note" id="line-about"><strong>My Line.</strong> The tram, metro, train, bus or ferry line that is yours, from your stop to your stop. Warsaw and Helsinki are built in from their timetable data, and the trams of Kraków and Tampere: no file needed. Metro and tram lines can also be drawn as <a href="gallery.html#metro-tram">Metro and Tram Collection</a> posters.</p>
         <div id="line-empty"><button type="button" id="line-open" aria-describedby="line-about">Choose your line…</button></div>
         <p class="note"><a href="gallery.html#my-line">Ready-made line posters in the gallery</a></p>
         <div class="story-box" id="line-editor" hidden>
           <p class="story-coords-val" id="line-info"></p>
           <p class="note" id="line-valid"></p>
+          <div id="line-series-field" hidden><label class="field"><span>Drawing</span><select id="line-series"></select></label>
+          <p class="note" id="line-series-note" role="status"></p></div>
           <fieldset class="segments-set"><legend>What the poster shows</legend><div class="segments" id="line-views"></div></fieldset>
           <label class="field"><span>Poster title</span><input id="line-title" type="text" maxlength="40" autocomplete="off"></label>
           <label class="field"><span>Line beneath</span><input id="line-subtitle" type="text" maxlength="60" autocomplete="off"></label>

@@ -42,8 +42,14 @@ for (const [key, entry] of Object.entries(index.cities)) {
   await rows('calendar_dates.txt', ['service_id', 'date', 'exception_type'], (r) => {
     if (r.exception_type === '1') dates(r.service_id).add(iso(r.date)); else dates(r.service_id).delete(iso(r.date));
   });
+  // a city kept to some kinds of transport (entry.only) is compared with those trips of the feed alone
+  const kept = new Set();
+  if (entry.only) {
+    const kind = (n) => (n === 0 || (n >= 900 && n < 1000) ? 'tram' : n === 1 || (n >= 400 && n < 500) ? 'metro' : n === 2 || (n >= 100 && n < 200) || (n >= 300 && n < 400) ? 'rail' : n === 4 || (n >= 1000 && n < 1100) ? 'ferry' : 'bus');
+    await rows('routes.txt', ['route_id', 'route_type'], (r) => { if (entry.only.includes(kind(Number(r.route_type || 3)))) kept.add(r.route_id); });
+  }
   const trips = new Map();
-  await rows('trips.txt', ['trip_id', 'route_id', 'direction_id', 'service_id', 'shape_id'], (r) => trips.set(r.trip_id, r));
+  await rows('trips.txt', ['trip_id', 'route_id', 'direction_id', 'service_id', 'shape_id'], (r) => { if (!entry.only || kept.has(r.route_id)) trips.set(r.trip_id, r); });
   const stops = new Map();
   await rows('stops.txt', ['stop_id', 'stop_name', 'stop_lat', 'stop_lon'], (r) => stops.set(r.stop_id, r));
 
@@ -91,6 +97,8 @@ for (const [key, entry] of Object.entries(index.cities)) {
 
   const seen = new Set();
   const stats = { variants: 0, schematic: 0, loops: 0, repeatedNames: 0, night: 0, maxOffShape: 0, maxStopGap: 0, far: 0, checkedVertices: 0, branches: 0, byFrequency: 0 };
+  if (entry.only && city.lines.some((l) => !entry.only.includes(l.mode))) fail(`${key}: the set holds other transport than ${entry.only}`);
+  if (entry.only && city.lines.length !== kept.size) fail(`${key}: ${city.lines.length} lines in the set, ${kept.size} of these kinds in the feed`);
   for (const route of city.lines) {
     const data = read(`${entry.path}${route.file}`);
     const perDir = new Map();

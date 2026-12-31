@@ -25,12 +25,16 @@ only from visitors who agree: [docs/pilot.md](docs/pilot.md).)
   TGV Sud-Est, EU07, ET22 and EN57: a large original drawing in three styles, sourced figures and a small map
   that can be hidden. The drawings are reconstructions; for a series the route is an example of its use.
 
-- **Transit Poster Studio · My Line**: a line of Warsaw or Helsinki from your stop to your stop on one trip,
-  with no file to fetch. The full network, your line on it, or only your stretch with a vehicle drawing.
+- **Transit Poster Studio · My Line**: a line of Warsaw or Helsinki, or a tram of Kraków or Tampere, from
+  your stop to your stop on one trip, with no file to fetch. The full network, your line on it, or only your
+  stretch with a vehicle drawing.
+- **Metro and Tram Collections**: twelve editable posters in the gallery, and the same two drawings for any
+  metro or tram line of the library.
 
 ## Transit library
 
-`transit/` holds processed, versioned sets made from the full GTFS feeds. Refresh them with
+`transit/` holds processed, versioned sets made from the full GTFS feeds: Warsaw and Helsinki whole, and the
+trams of Kraków and Tampere (`only` in `transit/index.json`). Refresh them with
 `python tools/build_transit_data.py` (downloads only what changed, keeps the set before for open pages),
 check them against the raw feeds with `node --max-old-space-size=8000 tools/verify_transit_data.mjs`, then
 run `node --test tests/*.test.mjs` and `python tools/stamp.py .`. `python tools/build_transit_data.py --check`
@@ -56,9 +60,15 @@ warns when a set is within a week of running out.
 
 ## Transit gallery
 
-`gallery/lines.js` lists the ready-made My Line posters of `gallery.html`. A preset names a line, a ride and
-looks, not a data version; miniatures are drawn in the browser by the studio's own code.
-`node tools/audit_posters.mjs` draws every variant of both cities and fails on anything that would spoil a print.
+`gallery/lines.js` lists the ready-made My Line posters of `gallery.html`, and `gallery/metro-tram.js` those of
+the two collections. A preset names a line, a ride and looks, not a data version; miniatures are drawn in the
+browser by the studio's own code.
+`node tools/audit_posters.mjs` draws every variant of every city and fails on anything that would spoil a print;
+`node tools/audit_series.mjs` does the same for every collection poster on every kind of paper.
+
+A collection poster is a My Line poster with `series` and `atlas` (`js/line-atlas.js`): the regular lines of its
+mode, their stations and stretches, and for the metro the trams and trains that stop within 200 m. It is taken
+from the library when the poster is made and kept in it.
 
 ## Use it
 

@@ -3,6 +3,7 @@
 // version, so it is always made from the current library; once opened, a poster keeps its own copy of the
 // data. Pure module: the library is handed in.
 import { buildLine } from '../js/line.js';
+import { asSeries } from '../js/line-atlas.js';
 
 export const LINE_PRESETS = [
   { id: 'warsaw-17', city: 'warsaw', cityName: 'Warszawa', mode: 'tram', line: '17', view: 'network', theme: 'blueprint', lettering: 'didone', note: 'The whole tram network, with line 17 marked.' },
@@ -41,5 +42,5 @@ export async function presetLine(preset, library) {
   const [file, net] = await Promise.all([library.line(entry, route), library.net(entry, city, route.mode)]);
   const { variant, from, to, exact } = presetTrip(preset, file);
   const line = buildLine({ key: preset.city, city, route, file, variant, from, to, net, keep: { view: preset.view, art: true, names: true, date: '', dedication: '', ink: null } });
-  return { line, exact };
+  return { line: preset.series ? await asSeries(library, line, preset.series) : line, exact };
 }

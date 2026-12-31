@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 // VERSION and FILES are written by tools/stamp.py. Each release is cached whole and
 // replaced whole, so an open page never mixes files from two versions.
-const VERSION = '893cc6973ecc';
+const VERSION = '50917340a315';
 const FILES = [
   './',
   'about.html',
@@ -22,6 +22,7 @@ const FILES = [
   'gallery.html',
   'gallery/presets.js',
   'gallery/lines.js',
+  'gallery/metro-tram.js',
   'gallery/thumbs/buenosaires.webp',
   'gallery/thumbs/capetown.webp',
   'gallery/thumbs/copenhagen.webp',
@@ -73,6 +74,9 @@ const FILES = [
   'js/line.js',
   'js/line-poster.js',
   'js/line-ui.js',
+  'js/line-atlas.js',
+  'js/line-series.js',
+  'js/series-art.js',
   'maps/basemap.json',
   'rail/santa-claus.json',
   'rail/pendolino.json',

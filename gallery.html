@@ -21,14 +21,42 @@
   <header class="gallery-header">
     <p><a href="./">← Back to the studio</a></p>
     <h1>Inspiration Gallery</h1>
-    <p class="gallery-intro">Ready-made transit posters and twelve city street maps. Each opens directly in the studio — no files needed.</p>
+    <p class="gallery-intro">Metro and tram collections, ready-made transit posters and twelve city street maps. Each opens directly in the studio — no files needed.</p>
     <p class="byline">Cartographication · by Warsaw Digital Studio</p>
   </header>
   <div data-pilot-slot="gallery"></div>
   <script src="js/pilot-card.js"></script>
+  <section id="metro-tram" aria-labelledby="h-metro-tram" class="transit-gallery-section">
+    <h2 id="h-metro-tram">Metro &amp; Tram Collections</h2>
+    <p class="gallery-intro">Two sets of posters drawn from timetable data: whole networks and single lines, with their stations, changes and vehicle drawings made for this studio. Open one, choose your line and stops, your words, colours and paper.</p>
+    <div class="line-filters">
+      <fieldset><legend>Collection</legend><div id="filter-series" class="filter-row"></div></fieldset>
+      <fieldset><legend>City</legend><div id="filter-series-city" class="filter-row"></div></fieldset>
+    </div>
+    <p class="note" id="series-count" role="status"></p>
+    <section id="series-metro" class="series-block metro" aria-labelledby="h-series-metro">
+      <h3 id="h-series-metro">Metro Collection</h3>
+      <p class="gallery-intro">Night-dark sheets: each line in its own colour, every station, and where the lines meet. Warszawa and Helsinki.</p>
+      <div class="gallery-grid series-grid" id="series-metro-grid" role="list" aria-label="Metro Collection posters"></div>
+      <p class="note" id="series-metro-none" hidden>This city has no metro. Its posters are in the Tram Collection.</p>
+    </section>
+    <section id="series-tram" class="series-block tram" aria-labelledby="h-series-tram">
+      <h3 id="h-series-tram">Tram Collection</h3>
+      <p class="gallery-intro">Paper and enamel: a city’s lines as one weave with a timetable index, or one line stop by stop on a ticket. Warszawa, Helsinki, Kraków and Tampere.</p>
+      <div class="gallery-grid series-grid" id="series-tram-grid" role="list" aria-label="Tram Collection posters"></div>
+      <p class="note" id="series-tram-none" hidden>No poster of this collection for this city.</p>
+    </section>
+    <p class="gallery-intro" id="series-credits"></p>
+    <p class="gallery-intro">A3 print proofs (PDF, 3 mm bleed):
+      <a href="proofs/metro-warsaw-A3-portrait-print.pdf" download>Metro, Warszawa</a> ·
+      <a href="proofs/metro-helsinki-m1-A3-landscape-print.pdf" download>Metro, Helsinki M1</a> ·
+      <a href="proofs/tram-krakow-A3-portrait-print.pdf" download>Tram, Kraków</a> ·
+      <a href="proofs/tram-tampere-3-A3-portrait-print.pdf" download>Tram, Tampere 3</a>.
+      Checked digitally; not yet test-printed on paper.</p>
+  </section>
   <section id="my-line" aria-labelledby="h-my-line" class="transit-gallery-section">
     <h2 id="h-my-line">My Line posters</h2>
-    <p class="gallery-intro">A tram, metro or bus line of Warszawa or Helsinki, drawn from the current timetable data. Open one, make it yours: stops, words, colours and paper.</p>
+    <p class="gallery-intro">A tram, metro or bus line of Warszawa or Helsinki (the studio also has the trams of Kraków and Tampere), drawn from the current timetable data. Open one, make it yours: stops, words, colours and paper.</p>
     <div class="line-filters" id="line-filters">
       <fieldset><legend>City</legend><div id="filter-city" class="filter-row"></div></fieldset>
       <fieldset><legend>Transport</legend><div id="filter-mode" class="filter-row"></div></fieldset>

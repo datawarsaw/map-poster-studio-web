@@ -27,7 +27,7 @@ const make = (c, route, variant, from = 0, to = variant.stops.length - 1, keep =
   key: c.key, city: c.city, route, file: c.files.get(route.id), variant, from, to, net: c.nets[route.mode], keep,
 });
 
-export const SAMPLES = { warsaw: ['17', 'M2', '180'], helsinki: ['4', 'M1', '500'] };
+export const SAMPLES = { warsaw: ['17', 'M2', '180'], helsinki: ['4', 'M1', '500'], krakow: ['18'], tampere: ['3'] };
 /** The two directions' most used variants of a line. */
 function directions(c, short) {
   const route = c.city.lines.find((l) => l.short === short);
@@ -38,21 +38,22 @@ function directions(c, short) {
   return dirs.map((d) => ({ route, file, variant: file.variants.find((v) => v.dir === d) }));
 }
 
-test('both cities are in the library, with sources, licences, dates and every file', () => {
-  assert.deepEqual(cities.map((c) => c.key).sort(), ['helsinki', 'warsaw']);
+test('every city is in the library, with sources, licences, dates and every file', () => {
+  assert.deepEqual(cities.map((c) => c.key).sort(), ['helsinki', 'krakow', 'tampere', 'warsaw']);
   for (const c of cities) {
     const s = c.city.source;
     assert.equal(c.city.version, c.entry.version);
     for (const k of ['operator', 'url', 'produced', 'retrieved', 'validFrom', 'validTo', 'short', 'footer', 'modified', 'sha256']) assert.ok(s[k], `${c.key} ${k}`);
     assert.ok(s.validFrom <= s.validTo && s.licences.length && s.credits.length);
     for (const l of c.city.lines) assert.ok(existsSync(`${root}transit/${c.entry.path}${l.file}`));
-    assert.ok(c.city.lines.length > 300);
+    if (c.entry.only) assert.ok(c.city.lines.length >= 2 && c.city.lines.every((l) => c.entry.only.includes(l.mode)), c.key);
+    else assert.ok(c.city.lines.length > 300);
   }
   assert.match(cities.find((c) => c.key === 'warsaw').city.source.footer, /OpenStreetMap/);
   assert.match(cities.find((c) => c.key === 'helsinki').city.source.footer, /HSL \d{4}.*CC BY 4\.0/);
 });
 
-test('every variant of both cities makes a valid poster, whole and in parts, stops in order along the line', () => {
+test('every variant of every city makes a valid poster, whole and in parts, stops in order along the line', () => {
   let n = 0, loops = 0, night = 0, repeats = 0;
   for (const c of cities) {
     for (const route of c.city.lines) {
@@ -125,7 +126,7 @@ function record(state, data) {
   return pts;
 }
 
-test('24 compositions (3 lines × 2 directions × 2 orientations × 2 cities) in every view and layout stay on the sheet', () => {
+test('32 compositions (lines of four cities × 2 directions × 2 orientations) in every view and layout stay on the sheet', () => {
   let n = 0;
   for (const c of cities) {
     for (const short of SAMPLES[c.key]) {
@@ -145,7 +146,7 @@ test('24 compositions (3 lines × 2 directions × 2 orientations × 2 cities) in
       }
     }
   }
-  assert.equal(n, 24);
+  assert.equal(n, 32);
 });
 
 test('a trip without route geometry is drawn as a marked schematic', () => {
@@ -169,7 +170,8 @@ test('a poster survives saving and reopening, and every export carries source, l
     assert.deepEqual(back.poster.line, line);
     assert.equal(back.place.regional, true);
     const svg = makeSVG(state, mapFor(line), true);
-    for (const needle of [c.key === 'warsaw' ? 'Zarząd Transportu Miejskiego' : 'HSL', c.key === 'warsaw' ? 'OpenStreetMap' : 'creativecommons.org', 'Processed for poster drawing', line.source.url]) {
+    const owed = { warsaw: ['Zarząd Transportu Miejskiego', 'OpenStreetMap'], helsinki: ['HSL', 'creativecommons.org'], krakow: ['ZTP w Krakowie', 'creativecommons.org'], tampere: ['City of Tampere', 'creativecommons.org'] }[c.key];
+    for (const needle of [...owed, 'Processed for poster drawing', line.source.url]) {
       assert.ok(svg.includes(needle) || svg.includes(needle.replace(/[^\x20-\x7e]/g, (ch) => `&#${ch.charCodeAt(0)};`)), `${c.key} SVG says ${needle}`);
     }
     for (const blob of [await makePDF(state, mapFor(line)), await makePrintPDF(state, mapFor(line))]) assert.ok(blob.size > 5000);

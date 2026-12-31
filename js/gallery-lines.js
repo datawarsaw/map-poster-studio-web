@@ -1,7 +1,10 @@
 // SPDX-License-Identifier: MIT
-// P17.2 Transit Gallery: the My Line posters of the gallery page. Each miniature is the poster itself,
-// drawn by the same code as the studio and its files, from the current library.
+// P17.2 Transit Gallery: the My Line posters of the gallery page, and since P18 the Metro and Tram
+// Collections above them. Each miniature is the poster itself, drawn by the same code as the studio and
+// its files, from the current library.
 import { LINE_PRESETS, presetLine } from '../gallery/lines.js';
+import { SERIES_PRESETS } from '../gallery/metro-tram.js';
+import { SERIES } from './line-atlas.js';
 import { library } from './line-ui.js';
 import { draw, layout, canvasPen, simplify } from './scene.js';
 import { MODES, VIEWS, autoTitle, autoSubtitle, lineSummary, lineCentre } from './line.js';
@@ -13,6 +16,10 @@ const el = (tag, props = {}, ...children) => {
   return node;
 };
 const M = 111195.08, FRAME = [400, Math.round((400 * 420) / 297)];
+
+// Every miniature asks which data is current: once for the page is enough.
+let current = null;
+const shelf = { ...library, index: () => (current ??= library.index().catch((err) => { current = null; throw err; })) };
 
 let typeData = null;
 export const typeFace = () => (typeData ??= fetch(new URL('../data/type.json', import.meta.url)).then((r) => {
@@ -58,15 +65,20 @@ function links(card) {
   card.save.href = `${base}&save=1`;
 }
 
+/** What a card is called: a collection's network poster is of a city, the others of a line. */
+const heading = (preset, line) => (preset.series && preset.view === 'network'
+  ? `${MODES[preset.mode]} network · ${preset.cityName}`
+  : `${MODES[preset.mode]} ${line?.name ?? preset.line} · ${line?.cityName ?? preset.cityName}`);
+
 async function load(card) {
   card.note.textContent = 'Drawing the poster…';
   card.retry.hidden = true;
   try {
-    const [{ line }, face] = await Promise.all([presetLine(card.preset, library), typeFace()]);
+    const [{ line }, face] = await Promise.all([presetLine(card.preset, shelf), typeFace()]);
     card.made = { line, face };
     paint(card);
     card.note.textContent = '';
-    card.title.textContent = `${MODES[line.mode]} ${line.name} · ${line.cityName}`;
+    card.title.textContent = heading(card.preset, line);
   } catch (err) {
     console.warn('Gallery poster not drawn:', err);
     card.note.textContent = 'This preview could not be loaded. Check your connection.';
@@ -75,8 +87,8 @@ async function load(card) {
 }
 
 function build(preset) {
-  const card = { preset, landscape: false, made: null };
-  const title = el('h3', { className: 'gallery-card-city', textContent: `${MODES[preset.mode]} ${preset.line} · ${preset.cityName}` });
+  const card = { preset, landscape: Boolean(preset.landscape), made: null };
+  const title = el(preset.series ? 'h4' : 'h3', { className: 'gallery-card-city', textContent: heading(preset) });
   card.title = title;
   card.canvas = el('canvas', { width: FRAME[0], height: FRAME[1] });
   card.canvas.setAttribute('role', 'img');
@@ -87,7 +99,7 @@ function build(preset) {
   const orient = el('fieldset', { className: 'line-orient' });
   orient.setAttribute('aria-label', `Paper of ${title.textContent}`);
   for (const [value, label] of [['portrait', 'Portrait'], ['landscape', 'Landscape']]) {
-    const input = el('input', { type: 'radio', name: `orient-${preset.id}`, value, checked: value === 'portrait' });
+    const input = el('input', { type: 'radio', name: `orient-${preset.id}`, value, checked: (value === 'landscape') === card.landscape });
     input.addEventListener('change', () => { card.landscape = value === 'landscape'; links(card); paint(card); });
     orient.append(el('label', {}, input, el('span', { textContent: label })));
   }
@@ -100,7 +112,8 @@ function build(preset) {
   card.wall = action('Preview on a wall', true);
   card.save = action('Save to My Studio', true);
   links(card);
-  const meta = el('div', { className: 'gallery-card-meta' }, el('span', { textContent: VIEWS[preset.view] }), el('span', { textContent: preset.note }));
+  const shows = preset.series && preset.view === 'line' ? 'One line, every stop' : VIEWS[preset.view];
+  const meta = el('div', { className: 'gallery-card-meta' }, el('span', { textContent: shows }), el('span', { textContent: preset.note }));
   card.node = el('div', { className: 'gallery-card transit-card line-card' },
     card.canvas,
     el('div', { className: 'gallery-card-body' }, title, meta, card.note, card.retry),
@@ -108,6 +121,37 @@ function build(preset) {
   card.node.setAttribute('role', 'listitem');
   card.node.dataset.line = preset.id;
   return card;
+}
+
+/** One row of choices; exactly one is taken, '' for all. */
+function row(id, name, options, choose) {
+  for (const [value, label] of [['', 'All'], ...options]) {
+    const input = el('input', { type: 'radio', name, value, checked: value === '' });
+    input.addEventListener('change', () => choose(value));
+    $(id).append(el('label', {}, input, el('span', { textContent: label })));
+  }
+}
+const unique = (presets, key, label) => [...new Map(presets.map((p) => [p[key], label(p)]))];
+const posters = (n) => `${n} ${n === 1 ? 'poster' : 'posters'}`;
+
+/** The two collections: which of them, and which city. */
+function seriesFilters(cards) {
+  const chosen = { series: '', city: '' };
+  const apply = () => {
+    const shown = new Map(Object.keys(SERIES).map((k) => [k, 0]));
+    for (const c of cards) {
+      c.node.hidden = Boolean((chosen.series && c.preset.series !== chosen.series) || (chosen.city && c.preset.city !== chosen.city));
+      if (!c.node.hidden) shown.set(c.preset.series, shown.get(c.preset.series) + 1);
+    }
+    for (const [key, n] of shown) {
+      $(`series-${key}`).hidden = Boolean(chosen.series && chosen.series !== key);
+      $(`series-${key}-none`).hidden = n > 0;
+    }
+    $('series-count').textContent = posters([...shown.values()].reduce((a, b) => a + b, 0));
+  };
+  row('filter-series', 'filter-series', Object.entries(SERIES), (v) => { chosen.series = v; apply(); });
+  row('filter-series-city', 'filter-series-city', unique(SERIES_PRESETS, 'city', (p) => p.cityName), (v) => { chosen.city = v; apply(); });
+  apply();
 }
 
 function filters(cards) {
@@ -118,43 +162,37 @@ function filters(cards) {
       c.node.hidden = Boolean((chosen.city && c.preset.city !== chosen.city) || (chosen.mode && c.preset.mode !== chosen.mode));
       if (!c.node.hidden) n++;
     }
-    $('line-count').textContent = `${n} ${n === 1 ? 'poster' : 'posters'}`;
+    $('line-count').textContent = posters(n);
   };
-  const row = (id, key, options) => {
-    for (const [value, label] of [['', 'All'], ...options]) {
-      const input = el('input', { type: 'radio', name: `filter-${key}`, value, checked: value === '' });
-      input.addEventListener('change', () => { chosen[key] = value; apply(); });
-      $(id).append(el('label', {}, input, el('span', { textContent: label })));
-    }
-  };
-  const unique = (key, label) => [...new Map(LINE_PRESETS.map((p) => [p[key], label(p)]))];
-  row('filter-city', 'city', unique('city', (p) => p.cityName));
-  row('filter-mode', 'mode', unique('mode', (p) => MODES[p.mode]));
+  row('filter-city', 'filter-city', unique(LINE_PRESETS, 'city', (p) => p.cityName), (v) => { chosen.city = v; apply(); });
+  row('filter-mode', 'filter-mode', unique(LINE_PRESETS, 'mode', (p) => MODES[p.mode]), (v) => { chosen.mode = v; apply(); });
   apply();
 }
 
 /** Who made the data, under what terms: the current library says, not the page. */
 async function credits() {
   try {
-    const index = await library.index();
+    const index = await shelf.index();
     const parts = Object.values(index.cities).flatMap((c) => [`${c.name}: ${c.source.short}`]);
-    $('line-credits').textContent = parts.join(' · ');
+    for (const id of ['series-credits', 'line-credits']) $(id).textContent = parts.join(' · ');
   } catch (err) { console.warn('Credits not read:', err); }
 }
 
 const grid = $('line-gallery-grid');
 if (grid) {
-  const cards = LINE_PRESETS.map(build);
+  const cards = LINE_PRESETS.map(build), collected = SERIES_PRESETS.map(build);
   grid.append(...cards.map((c) => c.node));
+  for (const card of collected) $(`series-${card.preset.series}-grid`).append(card.node);
   filters(cards);
+  seriesFilters(collected);
   credits();
   const seen = new IntersectionObserver((entries) => {
     for (const e of entries) {
       if (!e.isIntersecting) continue;
       seen.unobserve(e.target);
-      load(cards.find((c) => c.node === e.target));
+      load([...cards, ...collected].find((c) => c.node === e.target));
     }
   }, { rootMargin: '600px' });
-  for (const c of cards) seen.observe(c.node);
-  if (location.hash === '#my-line') $('my-line').scrollIntoView();
+  for (const c of [...collected, ...cards]) seen.observe(c.node);
+  if (location.hash === '#my-line' || location.hash === '#metro-tram') $(location.hash.slice(1)).scrollIntoView();
 }
