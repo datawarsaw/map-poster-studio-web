@@ -1,0 +1,100 @@
+{
+ "title": "Wien–Salzburg",
+ "subtitle": "Westbahn · Austria",
+ "rail": {
+  "name": "Wien–Salzburg",
+  "number": "",
+  "operator": "ÖBB",
+  "date": "2026-12-31",
+  "caption": "",
+  "silhouette": "none",
+  "variant": "5 stops by timetable.",
+  "stations": [
+   {
+    "name": "Wien Hauptbahnhof",
+    "lat": 48.184871,
+    "lon": 16.378453,
+    "km": 0.0,
+    "a": "16:28",
+    "d": "16:28"
+   },
+   {
+    "name": "Wien Meidling",
+    "lat": 48.174466,
+    "lon": 16.333815,
+    "km": 3.51,
+    "a": "16:33",
+    "d": "16:35"
+   },
+   {
+    "name": "St. Pölten Hauptbahnhof",
+    "lat": 48.208343,
+    "lon": 15.625754,
+    "km": 56.13,
+    "a": "16:57",
+    "d": "16:59"
+   },
+   {
+    "name": "Linz/Donau Hauptbahnhof",
+    "lat": 48.290264,
+    "lon": 14.291828,
+    "km": 155.31,
+    "a": "17:43",
+    "d": "17:46"
+   },
+   {
+    "name": "Salzburg Hauptbahnhof",
+    "lat": 47.813151,
+    "lon": 13.045721,
+    "km": 262.05,
+    "a": "18:53",
+    "d": "18:53"
+   }
+  ],
+  "distanceM": 310278,
+  "durationMin": 145,
+  "clock": "timetable",
+  "profile": null,
+  "profileBreaks": [],
+  "heights": "estimated",
+  "geometry": "gbbeHg|}bBs@dJM~DBvEVvEd@tChCtLxB~HxG`YnCrNzGv[z@~HhBf_@^bEvAbK|A~GdFlOpA|FnFn\\xFje@rAzJlAtGbIr[fBxEpFpL`B~ExAdHl@`GRjGE`J_Ah`@q@|MsArMaQv{AcBjM}B~KoApEaB`FeHdPwJhRgcCh`E_PvX_C`FqFrMcCxEaDtEyL~N}BzD}BdFyAhEkArE_A~Eq@dFo@hI}Cpo@_AxNuBvSeCzPsLlo@mEpRqCrJuCxIqEtLqFrM}FdMwEhJmiJvnQuLnWmPdb@{GlRiF|QqEpRiFrWqDrT_DrUwCpXwB~WsAfVaAjWk@l\\aRfvQI~X`@xTj@jMbAvNzAnNdBbM`CzMfC`LxC`LjEvMtCpHrDlIfDxGzD|GjIxLr_@lg@pGzJbFfJvG|NhG~PfFbRrDfQrBbM|BjRfAvM|@hQ\\`NHlLWds@JfSf@`ShDhy@|AnTlBvPdDnSvDfQjFzQlGzPbF~KhVxe@`F`LhF|MvHrUlPbn@bFbPzBhGbE`Kh_@fy@bG`O~CfJ`DbL`C~JrBhKfCjPdBbOjAlOt@rOlEhoB`@rM|Gx~Cl@jQ|@pOvAjOlB~N`DtQ~D`QdD`LhEzLtFnMdDxGnDlG|LnS`a@no@tGbLfDvGlEtJ~DdKvBjGhDzKjExPfg@l`CxA|HfAzHx@tHn@rI^jIL|FB~OsBriA_A`ZKjJ?xLIhESdDa@jCeAlDqJvTuHvRaNz^_BbFcA|DgAtFo@hEe@nEc@fGQhGEvEDvERhG|@bLtA`JzAbHnKvb@|CbNdDrQjCbR|AdOnAbQp@rN|Bbq@~@nOhAvMbBbOlLn_Az@nJxe@rxDnD|U|j@viDxAxJfHfc@hBxMnBvRfAdRp@xTP`WQfmEGzQYtNo@rNeAjNyAdNyAzJ{AtIgBnI{BdJiCxIuCnI_D`IkDtHwDfH_DjFgEjGoDrEgI~Ise@`e@_HjIkHtKiDdGoDhH}CdHyCzHmBvFaDtKwBpIqBlJiClOqBxOwA~O{@vOk@~QsKnqEe@lMgGvnAo@nPUlLGbNDpLT`Nf@`Nt@|MfAvMlA|K~ClTxD`SdDdNzRvt@xDxP~ClPdDzStCrUvB~TzA~Tx@tQh@tRdBxrA|@zdAj@ngAvBtaCb@jOf@`LlAvPnAfM|CbUhD~QbF~SlFhQjHpRjg@hmA`F`LlGbMxGpLnG~J|EbHdHbJbKhL|i@pj@jPrQxq@ty@zR|WnHjL`F`JtSjd@xSjc@jEtKrDzKfDvLpC|LpC`OfRfhAlCtMdbAn}FzBpKhChK~N|f@pC`KxBfJjBnJ|Nv~@dBdNnAhNfAlSh@fUtN~iMv@b`@bBpzAtBpeA^|ZJnUh@~O|Br\\nIfeA`BzOjA|GfAvEzAfFvBzFpdAbbC`E~JbDbJ~FxRl}@rcD~DpMdFjNvEtKnFrKjdAzkBxNbXfKrS`Rr]xJpSfTnf@zFtOdFjQbEdR`DzRxBpRbBjUde@hoHp@pQVvPBbMOxP_@dMm@lMoHdgA}@jJwAvL}AvKcBtJoC~MuDlOmF~QkElMiFzMkFpLuF|KcGjKkGpJ}FzHkGnHwG~G_s@|m@{H~FcIdFaNvG_GxB_GhBwyAf\\qHpBwHlC_NjGmMdIqLrJ}ExEyEhFcKxMkJjOoItPoHzQqHtUk{@dxC{D|LsD|JwG|NgHhMeIlLoIvJ{JdJwJfH}KdGkLpEmFzA_HzAa|ArY}KxCuKjEo}BniA}d@tViQ~HgkAbl@aGzDsE|DiFbGgElGcEbIaD`IyCpJyBdJmBrKuHvh@iBtOqAbOe@nNGzMr@fo@pAxy@@lQOxJg@xK{@jKuAvKiClNgVzfAuFhUmFfWqh@p_CsIv^uG`[}b@xmBqP~v@_Mfi@eGhVsBrJuBjMqAtMkAjRo@tUcAjQ_AvGsBpJwAvIk@zB}GdR_HdMoD|D{]le@aB|A{B|AaCbAqEhAgGfAy|@tR}PxAiEt@{E|AuVzJiJ`CmRdEgCnAcB|AoAdB{MvS}BbFcBrGgAnHStEDtEt@xIfAxGvAtFxAvDhAjBdCfDtBrBhGpDnOfMhLrLrQbOhG~FbHxLtGvMpUdc@|BbFhChIrA~Gz@bHd@rIFnHPnbBNxJh@|LlAdNpBjNhC|LtDjMrBtFt}BhvFv^r}@|\\px@f_FzsLrX`p@n\\|x@~v@rkB~GfS`i@lpAfA`DfEfK~EhK|Yds@rCbG|B|GxEhL~BvHhGpZt@zE`Nlp@nFzTlnAxdGdCpKhClJxCrJhDpJvHlQjJlQlbAjcBxc@rv@lbDnrFxDhHjDpH`D`I~CbJvC|JpCnL~BzLbB~KrAhLdAtMn@tL^~MJjOKfOgG`mDEjIDvJPvJ^tJt@hMhAbMvAfLjBrLpCbNbCtJ~ClKfDjJ~GvO|HnNz{@trAxGzIzHfJf]d^rHlInHhJbHbKlIpN|Pn\\zHjNvn@tfAhg@fz@tWhe@lDxFfEdGtGbI~IbJrpBbjB|QxQzJbLjUlTvBnCvCdCz@jA~@hBjAvDj@hEdCtYZfJ@lIa@xKqIdpASfGAdGRvGd@nG`I~m@RfEAzDY~Dq@`E{ZluAeBxKq@~F]fHA`HX`IdAjJhh@`gDvA~Jt@hI^tIF`JS|Ie@jH_AbJy`@hfD_B|KwBtK_DfLcCfHiMv\\yDxLyDlPsApHaA~GoAjLes@nmHqAzQI|FD~E^vGt@zFnAzFdBnF|BvElC|DvCzCjD~BjFpBpFr@rhAjAzFb@fGnAhEvAxDjBtD`CvDbD~DzEzAxBpEvHtDzHzBhGfBhHxCnQbAvJVvEl@lRzCprAVrEl@nEr@~Cr@|BjApClAxBdCtCxVlVrB`D~AlE`AjFbJ~v@bG`c@~CdRvW`wA~@`Gb@jEXvEH|D@vEIxDStDe@xDm@bD_Q`p@eBlFqAfC_BxBiIzHgBtBeBrCyAnDgAfEs@lE]`FGnFP|Fn@xFjEdX|@dEdArDfAxCzAhD~DpGnD|DzPzNzAlBvAhCz@zBn@fCz@dGLfCDtCGnCQvC{@pF}A~E_LvXoa@taA{ApCiBhCmNlNqAhBmAbCsAvEq@tFMtFVxFf@pD`ArD|^rgAdEzOlN|p@lA~DrBrDzBzBzC|AvBf@tNhBjDn@bEpAjExBjE`DxD~DpCvD~O|UrCdDdDxCzCrBlCtAv\\lMzChBtAtApAfBfAtBx@|Bn@dCd@rCX`DJxCIdGo@jGwHtf@oAjGeBtGaDhJmdA|oCkAvDsBzIc@vCi@nGOxEB`FR~E`@pEv@`F|@xDtA`EdBxDjw@|{AxA`CzCdEzDjExM|Mld@nc@hCtDpBdFbAxEj@rGbAxSzHbmBhApRhJfeAf@~Ct@~C|@lClAhCxAxBxAbBjBzAfB`AzC~@vLxAzG`B~HhDpHdFnGpGdMjOzDfFvl@ps@vBbCbBvA|BnA|Br@tYpEhChAnC`CzArBfAxBz@|Bp@nCr@nFjA|Q`@pCl@lCtA|DhNv\\bAfBjAxAxApAvAx@zC~@jJrAhBp@|A~@xCzCrLdPvE|H|BhFbFjN`N~a@nGpQhA`CnAvBpD`EdBpAfB~@tBt@lB`@n|@lJzCNdD?zYsA~CPpCj@nBv@nBlAjB~AzAhBhCpErFxMvB~C`CfBtIbEnAbAnAxAvAdCbArCz@~Dn@zE\\nFH`EQpTD~Dj@rFd@pBn@lBz@fBfAzAlAlAxA~@|Bv@nOpCfBt@bBjArBxB`BjCzAvDvA~Ez@jEjAdIh@`GLvGUhR?tCv@|Kn@pFt@~CrAdDzIzMzArCnAxDz@pFPpEGdEYnDuAbLW`EB`F^~Dr@jDlAhDjM`XhB`DrA~AdAx@xAt@zA^`BLtAE`BYrAi@fBkAhC_CzEeGhDkGzIkSvAyBdBeBbBgA`Bq@hTsFtCYnCRxAd@tAx@|AxAjAbBnAnC`T|g@dDxFrDhE|ChCtRnLvIhHbQhKxRtJhIlDnDpB",
+  "sources": [
+   {
+    "name": "ÖBB Open Data / Mobilitätsverbünde Österreich OG",
+    "url": "https://data.oebb.at/",
+    "licence": "CC BY 4.0"
+   },
+   {
+    "name": "Route geometry © OpenStreetMap contributors",
+    "url": "https://www.openstreetmap.org/copyright",
+    "licence": "ODbL 1.0"
+   },
+   {
+    "name": "Heights estimated from AWS Terrain Tiles; tunnels and bridges interpolated",
+    "url": "https://registry.opendata.aws/terrain-tiles/",
+    "licence": "open data, see source"
+   }
+  ],
+  "show": {
+   "stations": true,
+   "times": true,
+   "profile": true
+  }
+ },
+ "route": {
+  "lines": [
+   "gbbeHg|}bBs@dJM~DBvEVvEd@tChCtLxB~HxG`YnCrNzGv[z@~HhBf_@^bEvAbK|A~GdFlOpA|FnFn\\xFje@rAzJlAtGbIr[fBxEpFpL`B~ExAdHl@`GRjGE`J_Ah`@q@|MsArMaQv{AcBjM}B~KoApEaB`FeHdPwJhRgcCh`E_PvX_C`FqFrMcCxEaDtEyL~N}BzD}BdFyAhEkArE_A~Eq@dFo@hI}Cpo@_AxNuBvSeCzPsLlo@mEpRqCrJuCxIqEtLqFrM}FdMwEhJmiJvnQuLnWmPdb@{GlRiF|QqEpRiFrWqDrT_DrUwCpXwB~WsAfVaAjWk@l\\aRfvQI~X`@xTj@jMbAvNzAnNdBbM`CzMfC`LxC`LjEvMtCpHrDlIfDxGzD|GjIxLr_@lg@pGzJbFfJvG|NhG~PfFbRrDfQrBbM|BjRfAvM|@hQ\\`NHlLWds@JfSf@`ShDhy@|AnTlBvPdDnSvDfQjFzQlGzPbF~KhVxe@`F`LhF|MvHrUlPbn@bFbPzBhGbE`Kh_@fy@bG`O~CfJ`DbL`C~JrBhKfCjPdBbOjAlOt@rOlEhoB`@rM|Gx~Cl@jQ|@pOvAjOlB~N`DtQ~D`QdD`LhEzLtFnMdDxGnDlG|LnS`a@no@tGbLfDvGlEtJ~DdKvBjGhDzKjExPfg@l`CxA|HfAzHx@tHn@rI^jIL|FB~OsBriA_A`ZKjJ?xLIhESdDa@jCeAlDqJvTuHvRaNz^_BbFcA|DgAtFo@hEe@nEc@fGQhGEvEDvERhG|@bLtA`JzAbHnKvb@|CbNdDrQjCbR|AdOnAbQp@rN|Bbq@~@nOhAvMbBbOlLn_Az@nJxe@rxDnD|U|j@viDxAxJfHfc@hBxMnBvRfAdRp@xTP`WQfmEGzQYtNo@rNeAjNyAdNyAzJ{AtIgBnI{BdJiCxIuCnI_D`IkDtHwDfH_DjFgEjGoDrEgI~Ise@`e@_HjIkHtKiDdGoDhH}CdHyCzHmBvFaDtKwBpIqBlJiClOqBxOwA~O{@vOk@~QsKnqEe@lMgGvnAo@nPUlLGbNDpLT`Nf@`Nt@|MfAvMlA|K~ClTxD`SdDdNzRvt@xDxP~ClPdDzStCrUvB~TzA~Tx@tQh@tRdBxrA|@zdAj@ngAvBtaCb@jOf@`LlAvPnAfM|CbUhD~QbF~SlFhQjHpRjg@hmA`F`LlGbMxGpLnG~J|EbHdHbJbKhL|i@pj@jPrQxq@ty@zR|WnHjL`F`JtSjd@xSjc@jEtKrDzKfDvLpC|LpC`OfRfhAlCtMdbAn}FzBpKhChK~N|f@pC`KxBfJjBnJ|Nv~@dBdNnAhNfAlSh@fUtN~iMv@b`@bBpzAtBpeA^|ZJnUh@~O|Br\\nIfeA`BzOjA|GfAvEzAfFvBzFpdAbbC`E~JbDbJ~FxRl}@rcD~DpMdFjNvEtKnFrKjdAzkBxNbXfKrS`Rr]xJpSfTnf@zFtOdFjQbEdR`DzRxBpRbBjUde@hoHp@pQVvPBbMOxP_@dMm@lMoHdgA}@jJwAvL}AvKcBtJoC~MuDlOmF~QkElMiFzMkFpLuF|KcGjKkGpJ}FzHkGnHwG~G_s@|m@{H~FcIdFaNvG_GxB_GhBwyAf\\qHpBwHlC_NjGmMdIqLrJ}ExEyEhFcKxMkJjOoItPoHzQqHtUk{@dxC{D|LsD|JwG|NgHhMeIlLoIvJ{JdJwJfH}KdGkLpEmFzA_HzAa|ArY}KxCuKjEo}BniA}d@tViQ~HgkAbl@aGzDsE|DiFbGgElGcEbIaD`IyCpJyBdJmBrKuHvh@iBtOqAbOe@nNGzMr@fo@pAxy@@lQOxJg@xK{@jKuAvKiClNgVzfAuFhUmFfWqh@p_CsIv^uG`[}b@xmBqP~v@_Mfi@eGhVsBrJuBjMqAtMkAjRo@tUcAjQ_AvGsBpJwAvIk@zB}GdR_HdMoD|D{]le@aB|A{B|AaCbAqEhAgGfAy|@tR}PxAiEt@{E|AuVzJiJ`CmRdEgCnAcB|AoAdB{MvS}BbFcBrGgAnHStEDtEt@xIfAxGvAtFxAvDhAjBdCfDtBrBhGpDnOfMhLrLrQbOhG~FbHxLtGvMpUdc@|BbFhChIrA~Gz@bHd@rIFnHPnbBNxJh@|LlAdNpBjNhC|LtDjMrBtFt}BhvFv^r}@|\\px@f_FzsLrX`p@n\\|x@~v@rkB~GfS`i@lpAfA`DfEfK~EhK|Yds@rCbG|B|GxEhL~BvHhGpZt@zE`Nlp@nFzTlnAxdGdCpKhClJxCrJhDpJvHlQjJlQlbAjcBxc@rv@lbDnrFxDhHjDpH`D`I~CbJvC|JpCnL~BzLbB~KrAhLdAtMn@tL^~MJjOKfOgG`mDEjIDvJPvJ^tJt@hMhAbMvAfLjBrLpCbNbCtJ~ClKfDjJ~GvO|HnNz{@trAxGzIzHfJf]d^rHlInHhJbHbKlIpN|Pn\\zHjNvn@tfAhg@fz@tWhe@lDxFfEdGtGbI~IbJrpBbjB|QxQzJbLjUlTvBnCvCdCz@jA~@hBjAvDj@hEdCtYZfJ@lIa@xKqIdpASfGAdGRvGd@nG`I~m@RfEAzDY~Dq@`E{ZluAeBxKq@~F]fHA`HX`IdAjJhh@`gDvA~Jt@hI^tIF`JS|Ie@jH_AbJy`@hfD_B|KwBtK_DfLcCfHiMv\\yDxLyDlPsApHaA~GoAjLes@nmHqAzQI|FD~E^vGt@zFnAzFdBnF|BvElC|DvCzCjD~BjFpBpFr@rhAjAzFb@fGnAhEvAxDjBtD`CvDbD~DzEzAxBpEvHtDzHzBhGfBhHxCnQbAvJVvEl@lRzCprAVrEl@nEr@~Cr@|BjApClAxBdCtCxVlVrB`D~AlE`AjFbJ~v@bG`c@~CdRvW`wA~@`Gb@jEXvEH|D@vEIxDStDe@xDm@bD_Q`p@eBlFqAfC_BxBiIzHgBtBeBrCyAnDgAfEs@lE]`FGnFP|Fn@xFjEdX|@dEdArDfAxCzAhD~DpGnD|DzPzNzAlBvAhCz@zBn@fCz@dGLfCDtCGnCQvC{@pF}A~E_LvXoa@taA{ApCiBhCmNlNqAhBmAbCsAvEq@tFMtFVxFf@pD`ArD|^rgAdEzOlN|p@lA~DrBrDzBzBzC|AvBf@tNhBjDn@bEpAjExBjE`DxD~DpCvD~O|UrCdDdDxCzCrBlCtAv\\lMzChBtAtApAfBfAtBx@|Bn@dCd@rCX`DJxCIdGo@jGwHtf@oAjGeBtGaDhJmdA|oCkAvDsBzIc@vCi@nGOxEB`FR~E`@pEv@`F|@xDtA`EdBxDjw@|{AxA`CzCdEzDjExM|Mld@nc@hCtDpBdFbAxEj@rGbAxSzHbmBhApRhJfeAf@~Ct@~C|@lClAhCxAxBxAbBjBzAfB`AzC~@vLxAzG`B~HhDpHdFnGpGdMjOzDfFvl@ps@vBbCbBvA|BnA|Br@tYpEhChAnC`CzArBfAxBz@|Bp@nCr@nFjA|Q`@pCl@lCtA|DhNv\\bAfBjAxAxApAvAx@zC~@jJrAhBp@|A~@xCzCrLdPvE|H|BhFbFjN`N~a@nGpQhA`CnAvBpD`EdBpAfB~@tBt@lB`@n|@lJzCNdD?zYsA~CPpCj@nBv@nBlAjB~AzAhBhCpErFxMvB~C`CfBtIbEnAbAnAxAvAdCbArCz@~Dn@zE\\nFH`EQpTD~Dj@rFd@pBn@lBz@fBfAzAlAlAxA~@|Bv@nOpCfBt@bBjArBxB`BjCzAvDvA~Ez@jEjAdIh@`GLvGUhR?tCv@|Kn@pFt@~CrAdDzIzMzArCnAxDz@pFPpEGdEYnDuAbLW`EB`F^~Dr@jDlAhDjM`XhB`DrA~AdAx@xAt@zA^`BLtAE`BYrAi@fBkAhC_CzEeGhDkGzIkSvAyBdBeBbBgA`Bq@hTsFtCYnCRxAd@tAx@|AxAjAbBnAnC`T|g@dDxFrDhE|ChCtRnLvIhHbQhKxRtJhIlDnDpB"
+  ]
+ },
+ "journey": {
+  "mode": "rail",
+  "country": "Austria",
+  "theme": "vistula",
+  "lettering": "didone",
+  "landscape": false,
+  "tripCount": 1,
+  "feedRouteId": "10-HU1-j27-1",
+  "feedRouteName": "Wien–Salzburg",
+  "agencyName": "ÖBB"
+ }
+}
