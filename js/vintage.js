@@ -6,6 +6,28 @@
 // geometric simplification, clever negative space. Inspired by Come to Finland project
 // (Erik Bruun, Rolf Christianson) — principles borrowed, no designs copied.
 
+/** Draw a filled circle using quadratic beziers (the pen has no arc method). */
+function discPath(pen, x, y, r) {
+  const n = 12, R = r / Math.cos(Math.PI / n);
+  pen.M(x + r, y);
+  for (let i = 0; i < n; i++) {
+    const a = ((i + 0.5) * 2 * Math.PI) / n, b = ((i + 1) * 2 * Math.PI) / n;
+    pen.Q(x + R * Math.cos(a), y + R * Math.sin(a), x + r * Math.cos(b), y + r * Math.sin(b));
+  }
+  pen.Z();
+}
+
+/** Draw a half-circle (dome) using quadratic beziers. */
+function domePath(pen, x, y, r) {
+  const n = 8, R = r / Math.cos(Math.PI / (2 * n));
+  pen.M(x - r, y);
+  for (let i = 0; i < n; i++) {
+    const a = Math.PI + ((i + 0.5) * Math.PI) / n, b = Math.PI + ((i + 1) * Math.PI) / n;
+    pen.Q(x + R * Math.cos(a), y + R * Math.sin(a), x + r * Math.cos(b), y + r * Math.sin(b));
+  }
+  pen.Z();
+}
+
 export const VINTAGE_COLLECTIONS = {
   nordic: 'Nordic Destination',
 };
@@ -192,8 +214,7 @@ function drawHarborScene(pen, b, pal, u) {
   
   // Sun
   const sunR = b.w * 0.08;
-  pen.M(b.x + b.w * 0.75 + sunR, b.y + b.h * 0.18);
-  pen.arc(b.x + b.w * 0.75, b.y + b.h * 0.18, sunR, 0, 2 * Math.PI);
+  discPath(pen, b.x + b.w * 0.75, b.y + b.h * 0.18, sunR);
   pen.fill(pal.sun);
   
   // Water
@@ -211,7 +232,7 @@ function drawHarborScene(pen, b, pal, u) {
   const cx = b.x + b.w * 0.5, cy = horizon;
   const domeW = b.w * 0.12, domeH = b.h * 0.08;
   // Dome
-  pen.M(cx - domeW / 2, cy); pen.arc(cx, cy, domeW / 2, Math.PI, 0); pen.Z();
+  domePath(pen, cx, cy, domeW / 2);
   pen.fill(pal.snow);
   // Cross
   pen.M(cx, cy - domeH - 2 * u); pen.L(cx, cy - domeH - 5 * u);
@@ -259,7 +280,7 @@ function drawArcticScene(pen, b, pal, u) {
   for (let i = 0; i < 12; i++) {
     const x = b.x + b.w * ((i * 37) % 100) / 100;
     const y = b.y + b.h * ((i * 53) % 40) / 100;
-    pen.M(x + 0.3 * u, y); pen.arc(x, y, 0.3 * u, 0, 2 * Math.PI);
+    discPath(pen, x, y, 0.3 * u);
     pen.fill(pal.snow);
   }
   
@@ -296,11 +317,11 @@ function drawArcticScene(pen, b, pal, u) {
   pen.fill(pal.sky);
   // Wheels
   for (const wx of [0.2, 0.8]) {
-    pen.M(bx + bw * wx + bh * 0.2, by + bh); pen.arc(bx + bw * wx, by + bh, bh * 0.2, 0, 2 * Math.PI);
+    discPath(pen, bx + bw * wx, by + bh, bh * 0.2);
     pen.fill(pal.ink);
   }
   // Headlight
-  pen.M(bx + bw - 0.5 * u, by + bh * 0.6); pen.arc(bx + bw, by + bh * 0.6, 0.5 * u, 0, 2 * Math.PI);
+  discPath(pen, bx + bw, by + bh * 0.6, 0.5 * u);
   pen.fill(pal.sun);
   
   // Arctic circle marker
@@ -316,8 +337,7 @@ function drawLakelandScene(pen, b, pal, u) {
   
   // Large sun
   const sunR = b.w * 0.1;
-  pen.M(b.x + b.w * 0.5 + sunR, b.y + b.h * 0.2);
-  pen.arc(b.x + b.w * 0.5, b.y + b.h * 0.2, sunR, 0, 2 * Math.PI);
+  discPath(pen, b.x + b.w * 0.5, b.y + b.h * 0.2, sunR);
   pen.fill(pal.sun);
   
   // Lake
@@ -347,7 +367,7 @@ function drawLakelandScene(pen, b, pal, u) {
     pen.M(fx + fw * 0.3, horizon - fh); pen.L(fx + fw * 0.3, horizon - fh - 3 * u); pen.L(fx + fw * 0.5, horizon - fh - 3 * u); pen.L(fx + fw * 0.5, horizon - fh); pen.Z();
     pen.fill(pal.ink);
     // Smoke
-    pen.M(fx + fw * 0.4 + 2 * u, horizon - fh - 4 * u); pen.arc(fx + fw * 0.4, horizon - fh - 4 * u, 2 * u, 0, 2 * Math.PI);
+    discPath(pen, fx + fw * 0.4, horizon - fh - 4 * u, 2 * u);
     pen.fill(pal.ink);
     pen.fillOpacity = 0.3;
     pen.fillOpacity = 1;
@@ -382,8 +402,7 @@ function drawRiverScene(pen, b, pal, u) {
   
   // Sun
   const sunR = b.w * 0.07;
-  pen.M(b.x + b.w * 0.2 + sunR, b.y + b.h * 0.15);
-  pen.arc(b.x + b.w * 0.2, b.y + b.h * 0.15, sunR, 0, 2 * Math.PI);
+  discPath(pen, b.x + b.w * 0.2, b.y + b.h * 0.15, sunR);
   pen.fill(pal.sun);
   
   // River (horizontal band)
@@ -427,8 +446,7 @@ function drawNorthernScene(pen, b, pal, u) {
   
   // Midnight sun (low on horizon)
   const sunR = b.w * 0.06;
-  pen.M(b.x + b.w * 0.7 + sunR, horizon - sunR * 0.5);
-  pen.arc(b.x + b.w * 0.7, horizon - sunR * 0.5, sunR, 0, 2 * Math.PI);
+  discPath(pen, b.x + b.w * 0.7, horizon - sunR * 0.5, sunR);
   pen.fill(pal.sun);
   
   // Sea (Bothnian bay)
