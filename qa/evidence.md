@@ -188,3 +188,48 @@ Stations: 9
 - "Other operators" (1,598 routes, 56%) shown in grey — accurate but visually dominant
 - Routes concentrated in southern Finland (geographically accurate)
 - Map fills height but not width (Finland is tall/narrow, A3 portrait)
+
+---
+
+## P21 Poland by Rail — 2026-12-31
+
+### Data source decision
+- **FlixBus GTFS (mdb-853)**: Rejected — commercial company data, unclear license for commercial poster use
+- **PKP PLK Open Data via mkuran.pl**: Selected — state infrastructure manager, Polish PSI Act explicitly allows commercial re-use with attribution, CC BY 4.0 for GTFS conversion
+- **Feed**: https://gtfs.kasznia.net/static/polish-trains.zip (206 MB, feed version 2026-12-30)
+
+### Routes extracted (all PKP Intercity, agency_id=IC)
+
+| Route | Type | Stops | Distance | Duration | Profile pts | Elevation |
+|---|---|---|---|---|---|---|
+| Warszawa–Kraków | IC | 13 | 323.2 km | 225 min | 808 | 74–398 m |
+| Warszawa–Wrocław | EIC | 8 | 469.8 km | 240 min | 1175 | 52–189 m |
+| Kraków–Gdynia | IC | 35 | 698.9 km | 492 min | 1748 | -2–337 m |
+| Warszawa–Szczecin | EIC | 8 | 518.0 km | 269 min | 1295 | -4–128 m |
+| Gdynia–Zakopane | TLK | 42 | 834.8 km | 723 min | 2087 | -2–838 m |
+
+### Trip selection logic
+- Prefer configured direction (from_city → to_city)
+- Prefer main stations (Centralna, Główny, Wschodnia)
+- Prefer more stops (capped at 15) for visual interest
+- Route type preference as tiebreaker
+
+### Production deployment
+- CF version: 28181797-cae6-4dfb-8c90-027eef8636b3
+- Commit: eefe14c
+- Backup: posters-backup-p21-20261231-180510
+- 10 total journey routes (5 Finnish + 5 Polish)
+
+### Browser tests (production, isolated context p21-prod-test)
+| Test | Result |
+|---|---|
+| URL ?journey=warszawa-krakow | OK — route line, 13-stop ladder, elevation profile, title |
+| URL ?journey=gdynia-zakopane | OK — landscape, 42-stop ladder, mountain elevation profile |
+| Journey index.json | OK — 10 routes, all Polish routes present |
+| Individual journey.json | OK — HTTP 200, X-Transit-Source: pages |
+| Console errors | 0 |
+
+### Known characteristics
+- Gdynia-Zakopane has 42 stops — station ladder text is small in landscape mode
+- Negative elevations (-2 to -4m) are correct for coastal areas below sea level
+- Distance from shape geometry is longer than station-to-station cumulative (rails curve)
