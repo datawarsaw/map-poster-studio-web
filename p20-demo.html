@@ -1,0 +1,725 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>P20 Demo — Intercity Journey & Vintage Destination Posters</title>
+<style>
+  :root {
+    --bg: #1a1a1a;
+    --panel: #2a2a2a;
+    --text: #e0e0e0;
+    --muted: #888;
+    --accent: #A83E36;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    padding: 40px 20px;
+    min-height: 100vh;
+  }
+  h1 { font-size: 24px; margin-bottom: 8px; }
+  .subtitle { color: var(--muted); font-size: 14px; margin-bottom: 32px; }
+  h2 { font-size: 18px; margin: 32px 0 16px; color: var(--accent); }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+    gap: 24px;
+    margin-bottom: 32px;
+  }
+  .card {
+    background: var(--panel);
+    border-radius: 8px;
+    overflow: hidden;
+    border: 1px solid #333;
+  }
+  .card-header {
+    padding: 12px 16px;
+    border-bottom: 1px solid #333;
+  }
+  .card-title { font-size: 14px; font-weight: 600; }
+  .card-meta { font-size: 11px; color: var(--muted); margin-top: 4px; }
+  .card-canvas {
+    display: block;
+    width: 100%;
+    background: #F3EAD3;
+  }
+  .card-footer {
+    padding: 10px 16px;
+    font-size: 10px;
+    color: var(--muted);
+    border-top: 1px solid #333;
+    line-height: 1.5;
+  }
+  .loading { color: var(--muted); font-style: italic; padding: 20px; text-align: center; }
+  .error { color: #ff6b6b; padding: 20px; text-align: center; font-size: 12px; }
+  .badge {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 4px;
+    font-size: 10px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+  }
+  .badge-bus { background: #1F4B6E; color: white; }
+  .badge-vintage { background: #8B6D2E; color: white; }
+  .stats { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 8px; }
+  .stat { font-size: 11px; color: var(--muted); }
+  .stat strong { color: var(--text); }
+</style>
+</head>
+<body>
+  <h1>P20 Demo — Intercity Journey & Vintage Destination</h1>
+  <div class="subtitle">
+    P20-B: 5 Finnish coach routes from Fintraffic GTFS (CC BY 4.0) ·
+    P20-A: 5 vintage destination posters ·
+    Rendered: <span id="render-time"></span>
+  </div>
+
+  <h2>P20-B · Intercity Journey <span class="badge badge-bus">GTFS Data</span></h2>
+  <div class="grid" id="journey-grid">
+    <div class="loading">Loading journey data...</div>
+  </div>
+
+  <h2>P20-A · Nordic Destination <span class="badge badge-vintage">Vintage Style</span></h2>
+  <div class="grid" id="vintage-grid">
+    <div class="loading">Loading vintage presets...</div>
+  </div>
+
+  <script type="module">
+    import { JOURNEY_PRESETS } from './gallery/journey.js';
+    import { VINTAGE_PRESETS, VINTAGE_PALETTES, drawVintageScene } from './js/vintage.js';
+    import { validateJourney, statsText, headText } from './js/journey.js';
+    import { decodePolyline } from './js/journey-poster.js';
+
+    document.getElementById('render-time').textContent = new Date().toISOString();
+
+    // ---------- Journey posters ----------
+    async function renderJourneys() {
+      const grid = document.getElementById('journey-grid');
+      grid.innerHTML = '';
+
+      for (const preset of JOURNEY_PRESETS) {
+        const card = document.createElement('div');
+        card.className = 'card';
+        card.innerHTML = `
+          <div class="card-header">
+            <div class="card-title">${preset.title}</div>
+            <div class="card-meta">${preset.subtitle}</div>
+            <div class="stats">
+              <span class="stat"><strong>${preset.distance}</strong></span>
+              <span class="stat"><strong>${preset.duration}</strong></span>
+              <span class="stat"><strong>${preset.stops}</strong> stops</span>
+            </div>
+          </div>
+          <canvas class="card-canvas" width="680" height="960"></canvas>
+          <div class="card-footer">${preset.note}</div>
+        `;
+        grid.appendChild(card);
+
+        const canvas = card.querySelector('canvas');
+        const ctx = canvas.getContext('2d');
+
+        try {
+          const res = await fetch(preset.file);
+          if (!res.ok) throw new Error(`HTTP ${res.status}`);
+          const raw = await res.json();
+          const journey = validateJourney(raw, { strict: true });
+          if (!journey) throw new Error('Invalid journey data');
+
+          drawJourneyCanvas(ctx, journey, canvas.width, canvas.height, preset);
+        } catch (err) {
+          const footer = card.querySelector('.card-footer');
+          footer.innerHTML = `<span class="error">Error: ${err.message}</span>`;
+        }
+      }
+    }
+
+    function drawJourneyCanvas(ctx, journey, W, H, preset) {
+      // Paper background
+      ctx.fillStyle = '#F3EAD3';
+      ctx.fillRect(0, 0, W, H);
+
+      const pad = 40;
+      const ink = '#2B2118';
+      const accent = '#A83E36';
+      const muted = '#8B7D6B';
+
+      // Header
+      ctx.fillStyle = ink;
+      ctx.font = 'bold 28px Georgia, serif';
+      ctx.textAlign = 'left';
+      ctx.fillText(journey.title || journey.name, pad, pad + 20);
+
+      ctx.font = '14px Helvetica, sans-serif';
+      ctx.fillStyle = accent;
+      ctx.fillText(journey.subtitle || '', pad, pad + 44);
+
+      ctx.font = '12px Helvetica, sans-serif';
+      ctx.fillStyle = muted;
+      const meta = [journey.operator, journey.date].filter(Boolean).join(' · ');
+      ctx.fillText(meta, pad, pad + 64);
+
+      // Map area
+      const mapY = pad + 90;
+      const mapH = 280;
+      drawMap(ctx, journey, pad, mapY, W - 2 * pad, mapH, ink, accent);
+
+      // Stats bar
+      const statsY = mapY + mapH + 20;
+      ctx.font = '13px Helvetica, sans-serif';
+      ctx.fillStyle = ink;
+      ctx.fillText(statsText(journey), pad, statsY);
+
+      // Station ladder
+      const ladderY = statsY + 30;
+      drawLadder(ctx, journey, pad, ladderY, W - 2 * pad, H - ladderY - 80, ink, accent, muted);
+
+      // Credits
+      ctx.font = '9px Helvetica, sans-serif';
+      ctx.fillStyle = muted;
+      ctx.textAlign = 'left';
+      const credits = journey.sources.map(s => `${s.name}, ${s.licence}`).join(' · ');
+      ctx.fillText(credits, pad, H - 20);
+    }
+
+    function drawMap(ctx, journey, x, y, w, h, ink, accent) {
+      // Background
+      ctx.fillStyle = '#E8E0D0';
+      ctx.fillRect(x, y, w, h);
+
+      // Decode route geometry
+      const lines = journey.route?.lines || [];
+      const allPts = [];
+      for (const line of lines) {
+        allPts.push(...decodePolyline(line));
+      }
+      // Also include stations
+      for (const s of journey.stations || []) {
+        allPts.push([s.lat, s.lon]);
+      }
+
+      if (!allPts.length) return;
+
+      // Compute bounds
+      let south = 90, north = -90, west = 180, east = -180;
+      for (const [lat, lon] of allPts) {
+        south = Math.min(south, lat); north = Math.max(north, lat);
+        west = Math.min(west, lon); east = Math.max(east, lon);
+      }
+
+      const margin = 0.1;
+      const latSpan = Math.max(0.01, (north - south) * (1 + margin));
+      const lonSpan = Math.max(0.01, (east - west) * (1 + margin));
+      const centerLat = (south + north) / 2;
+      const centerLon = (west + east) / 2;
+      const cosLat = Math.cos(centerLat * Math.PI / 180);
+
+      const scale = Math.min(w / (lonSpan * cosLat), h / latSpan) * 0.9;
+
+      const project = (lat, lon) => ({
+        x: x + w / 2 + (lon - centerLon) * cosLat * scale,
+        y: y + h / 2 - (lat - centerLat) * scale,
+      });
+
+      // Draw route line
+      ctx.strokeStyle = accent;
+      ctx.lineWidth = 3;
+      ctx.lineCap = 'round';
+      ctx.lineJoin = 'round';
+      for (const line of lines) {
+        const pts = decodePolyline(line);
+        if (pts.length < 2) continue;
+        ctx.beginPath();
+        for (let i = 0; i < pts.length; i++) {
+          const p = project(pts[i][0], pts[i][1]);
+          if (i === 0) ctx.moveTo(p.x, p.y);
+          else ctx.lineTo(p.x, p.y);
+        }
+        ctx.stroke();
+      }
+
+      // Draw station dots
+      const stations = (journey.stations || []).filter(s => !s.off);
+      for (let i = 0; i < stations.length; i++) {
+        const st = stations[i];
+        const p = project(st.lat, st.lon);
+        const isEndpoint = i === 0 || i === stations.length - 1;
+        ctx.beginPath();
+        ctx.arc(p.x, p.y, isEndpoint ? 6 : 4, 0, 2 * Math.PI);
+        ctx.fillStyle = isEndpoint ? accent : '#F3EAD3';
+        ctx.fill();
+        ctx.strokeStyle = ink;
+        ctx.lineWidth = 2;
+        ctx.stroke();
+      }
+
+      // Border
+      ctx.strokeStyle = ink;
+      ctx.lineWidth = 1;
+      ctx.strokeRect(x, y, w, h);
+    }
+
+    function drawLadder(ctx, journey, x, y, w, h, ink, accent, muted) {
+      const stations = (journey.stations || []).filter(s => !s.off && s.name);
+      if (stations.length < 2) return;
+
+      const lineH = Math.min(28, h / stations.length);
+      const dotX = x + 10;
+
+      // Vertical line
+      ctx.strokeStyle = ink;
+      ctx.lineWidth = 1.5;
+      ctx.beginPath();
+      ctx.moveTo(dotX, y + lineH / 2);
+      ctx.lineTo(dotX, y + (stations.length - 0.5) * lineH);
+      ctx.stroke();
+
+      for (let i = 0; i < stations.length; i++) {
+        const st = stations[i];
+        const cy = y + i * lineH + lineH / 2;
+        const isEndpoint = i === 0 || i === stations.length - 1;
+
+        // Dot
+        ctx.beginPath();
+        ctx.arc(dotX, cy, isEndpoint ? 5 : 3, 0, 2 * Math.PI);
+        ctx.fillStyle = isEndpoint ? accent : '#F3EAD3';
+        ctx.fill();
+        ctx.strokeStyle = ink;
+        ctx.lineWidth = 1.5;
+        ctx.stroke();
+
+        // Name
+        ctx.font = isEndpoint ? 'bold 12px Helvetica' : '11px Helvetica';
+        ctx.fillStyle = ink;
+        ctx.textAlign = 'left';
+        ctx.fillText(st.name, dotX + 16, cy + 4);
+
+        // KM
+        if (Number.isFinite(st.km)) {
+          ctx.font = '10px Helvetica';
+          ctx.fillStyle = muted;
+          ctx.textAlign = 'right';
+          ctx.fillText(`${st.km.toFixed(st.km < 100 ? 1 : 0)} km`, x + w - 60, cy + 4);
+        }
+
+        // Times
+        const timeStr = [st.a, st.d].filter(Boolean).join('/');
+        if (timeStr) {
+          ctx.font = '10px Helvetica';
+          ctx.fillStyle = accent;
+          ctx.textAlign = 'right';
+          ctx.fillText(timeStr, x + w, cy + 4);
+        }
+      }
+    }
+
+    // ---------- Vintage posters ----------
+    function renderVintage() {
+      const grid = document.getElementById('vintage-grid');
+      grid.innerHTML = '';
+
+      for (const preset of VINTAGE_PRESETS) {
+        const card = document.createElement('div');
+        card.className = 'card';
+        card.innerHTML = `
+          <div class="card-header">
+            <div class="card-title">${preset.title}</div>
+            <div class="card-meta">${preset.subtitle} · ${preset.country}</div>
+          </div>
+          <canvas class="card-canvas" width="680" height="${preset.landscape ? 480 : 960}"></canvas>
+          <div class="card-footer">${preset.note}</div>
+        `;
+        grid.appendChild(card);
+
+        const canvas = card.querySelector('canvas');
+        const ctx = canvas.getContext('2d');
+        drawVintageCanvas(ctx, preset, canvas.width, canvas.height);
+      }
+    }
+
+    function drawVintageCanvas(ctx, preset, W, H) {
+      const pal = VINTAGE_PALETTES[preset.palette] || VINTAGE_PALETTES.helsinki;
+      const pad = 40;
+
+      // Paper
+      ctx.fillStyle = pal.paper;
+      ctx.fillRect(0, 0, W, H);
+
+      // Scene area
+      const sceneY = pad + 60;
+      const sceneH = H - sceneY - 140;
+      drawVintageSceneCanvas(ctx, preset, pal, pad, sceneY, W - 2 * pad, sceneH);
+
+      // Title block
+      const titleY = H - 100;
+      ctx.fillStyle = pal.ink;
+      ctx.font = 'bold 42px Georgia, serif';
+      ctx.textAlign = 'left';
+      ctx.fillText(preset.title.toUpperCase(), pad, titleY);
+
+      ctx.font = '16px Helvetica, sans-serif';
+      ctx.fillStyle = pal.accent;
+      ctx.fillText(preset.subtitle.toUpperCase(), pad, titleY + 24);
+
+      ctx.font = 'italic 12px Georgia, serif';
+      ctx.fillStyle = pal.ink;
+      ctx.globalAlpha = 0.6;
+      ctx.fillText(preset.tagline, pad, titleY + 44);
+      ctx.globalAlpha = 1;
+
+      // Series marker
+      ctx.font = '10px Helvetica, sans-serif';
+      ctx.fillStyle = pal.ink;
+      ctx.globalAlpha = 0.5;
+      ctx.textAlign = 'right';
+      ctx.fillText('NORDIC SERIES', W - pad, pad + 10);
+      ctx.fillText(`No. ${String(VINTAGE_PRESETS.indexOf(preset) + 1).padStart(2, '0')}`, W - pad, pad + 24);
+      ctx.globalAlpha = 1;
+    }
+
+    function drawVintageSceneCanvas(ctx, preset, pal, x, y, w, h) {
+      const scene = preset.scene || 'harbor';
+
+      // Sky
+      ctx.fillStyle = pal.sky;
+      ctx.fillRect(x, y, w, h);
+
+      ctx.save();
+      ctx.beginPath();
+      ctx.rect(x, y, w, h);
+      ctx.clip();
+
+      if (scene === 'harbor') drawHarbor(ctx, pal, x, y, w, h);
+      else if (scene === 'arctic') drawArctic(ctx, pal, x, y, w, h);
+      else if (scene === 'lakeland') drawLakeland(ctx, pal, x, y, w, h);
+      else if (scene === 'river') drawRiver(ctx, pal, x, y, w, h);
+      else if (scene === 'northern') drawNorthern(ctx, pal, x, y, w, h);
+
+      ctx.restore();
+
+      // Border
+      ctx.strokeStyle = pal.ink;
+      ctx.lineWidth = 2;
+      ctx.strokeRect(x, y, w, h);
+    }
+
+    function drawHarbor(ctx, pal, x, y, w, h) {
+      const horizon = y + h * 0.55;
+
+      // Sun
+      ctx.beginPath();
+      ctx.arc(x + w * 0.75, y + h * 0.18, w * 0.08, 0, 2 * Math.PI);
+      ctx.fillStyle = pal.sun;
+      ctx.fill();
+
+      // Water
+      ctx.fillStyle = pal.water;
+      ctx.fillRect(x, horizon, w, y + h - horizon);
+
+      // Ripples
+      ctx.strokeStyle = pal.snow;
+      ctx.lineWidth = 1;
+      ctx.globalAlpha = 0.3;
+      for (let i = 0; i < 4; i++) {
+        const ry = horizon + (h * 0.45) * (0.15 + i * 0.2);
+        ctx.beginPath();
+        ctx.moveTo(x + w * 0.1, ry);
+        ctx.lineTo(x + w * 0.9, ry);
+        ctx.stroke();
+      }
+      ctx.globalAlpha = 1;
+
+      // Cathedral dome
+      const cx = x + w * 0.5, cy = horizon;
+      const domeW = w * 0.12;
+      ctx.beginPath();
+      ctx.arc(cx, cy, domeW / 2, Math.PI, 0);
+      ctx.fillStyle = pal.snow;
+      ctx.fill();
+      // Cross
+      ctx.strokeStyle = pal.secondary;
+      ctx.lineWidth = 2;
+      ctx.beginPath();
+      ctx.moveTo(cx, cy - domeW / 2 - 4);
+      ctx.lineTo(cx, cy - domeW / 2 - 12);
+      ctx.moveTo(cx - 4, cy - domeW / 2 - 8);
+      ctx.lineTo(cx + 4, cy - domeW / 2 - 8);
+      ctx.stroke();
+      // Columns
+      ctx.fillStyle = pal.snow;
+      for (let i = -2; i <= 2; i++) {
+        ctx.fillRect(cx + i * domeW * 0.2 - 2, cy, 4, 12);
+      }
+
+      // Ferry
+      const fx = x + w * 0.15, fy = horizon + h * 0.15;
+      const fw = w * 0.15, fh = h * 0.04;
+      ctx.beginPath();
+      ctx.moveTo(fx, fy);
+      ctx.lineTo(fx + fw, fy);
+      ctx.lineTo(fx + fw * 0.9, fy + fh);
+      ctx.lineTo(fx + fw * 0.1, fy + fh);
+      ctx.closePath();
+      ctx.fillStyle = pal.accent;
+      ctx.fill();
+      // Cabin
+      ctx.fillStyle = pal.snow;
+      ctx.fillRect(fx + fw * 0.2, fy - fh * 0.8, fw * 0.6, fh * 0.8);
+    }
+
+    function drawArctic(ctx, pal, x, y, w, h) {
+      const horizon = y + h * 0.6;
+
+      // Aurora
+      for (let band = 0; band < 3; band++) {
+        ctx.beginPath();
+        const yBase = y + h * (0.1 + band * 0.08);
+        for (let i = 0; i <= 20; i++) {
+          const px = x + (w * i) / 20;
+          const py = yBase + Math.sin(i * 0.5 + band) * h * 0.04;
+          if (i === 0) ctx.moveTo(px, py);
+          else ctx.lineTo(px, py);
+        }
+        ctx.strokeStyle = band === 1 ? pal.accent : pal.aurora;
+        ctx.lineWidth = 6 - band * 2;
+        ctx.globalAlpha = 0.6;
+        ctx.stroke();
+      }
+      ctx.globalAlpha = 1;
+
+      // Stars
+      ctx.fillStyle = pal.snow;
+      for (let i = 0; i < 12; i++) {
+        const sx = x + w * ((i * 37) % 100) / 100;
+        const sy = y + h * ((i * 53) % 40) / 100;
+        ctx.beginPath();
+        ctx.arc(sx, sy, 1.5, 0, 2 * Math.PI);
+        ctx.fill();
+      }
+
+      // Mountains
+      const mountains = [
+        { x: 0.1, w: 0.25, h: 0.18 },
+        { x: 0.35, w: 0.2, h: 0.14 },
+        { x: 0.6, w: 0.28, h: 0.2 },
+        { x: 0.85, w: 0.2, h: 0.12 },
+      ];
+      for (const m of mountains) {
+        const mx = x + w * m.x, mw = w * m.w, mh = h * m.h;
+        ctx.beginPath();
+        ctx.moveTo(mx, horizon);
+        ctx.lineTo(mx + mw / 2, horizon - mh);
+        ctx.lineTo(mx + mw, horizon);
+        ctx.closePath();
+        ctx.fillStyle = pal.water;
+        ctx.fill();
+        // Snow cap
+        ctx.beginPath();
+        ctx.moveTo(mx + mw * 0.35, horizon - mh * 0.6);
+        ctx.lineTo(mx + mw / 2, horizon - mh);
+        ctx.lineTo(mx + mw * 0.65, horizon - mh * 0.6);
+        ctx.closePath();
+        ctx.fillStyle = pal.snow;
+        ctx.fill();
+      }
+
+      // Snow ground
+      ctx.fillStyle = pal.snow;
+      ctx.fillRect(x, horizon, w, y + h - horizon);
+
+      // Post bus
+      const bx = x + w * 0.4, by = horizon + h * 0.12;
+      const bw = w * 0.2, bh = h * 0.06;
+      ctx.fillStyle = pal.accent;
+      ctx.fillRect(bx, by, bw, bh);
+      // Windows
+      ctx.fillStyle = pal.sky;
+      ctx.fillRect(bx + bw * 0.1, by + bh * 0.15, bw * 0.8, bh * 0.3);
+      // Wheels
+      ctx.fillStyle = pal.ink;
+      for (const wx of [0.2, 0.8]) {
+        ctx.beginPath();
+        ctx.arc(bx + bw * wx, by + bh, bh * 0.2, 0, 2 * Math.PI);
+        ctx.fill();
+      }
+
+      // Arctic circle dashes
+      ctx.strokeStyle = pal.snow;
+      ctx.lineWidth = 1;
+      ctx.globalAlpha = 0.5;
+      ctx.setLineDash([4, 4]);
+      ctx.beginPath();
+      ctx.moveTo(x, y + h * 0.3);
+      ctx.lineTo(x + w, y + h * 0.3);
+      ctx.stroke();
+      ctx.setLineDash([]);
+      ctx.globalAlpha = 1;
+    }
+
+    function drawLakeland(ctx, pal, x, y, w, h) {
+      const horizon = y + h * 0.5;
+
+      // Sun
+      ctx.beginPath();
+      ctx.arc(x + w * 0.5, y + h * 0.2, w * 0.1, 0, 2 * Math.PI);
+      ctx.fillStyle = pal.sun;
+      ctx.fill();
+
+      // Lake
+      ctx.fillStyle = pal.water;
+      ctx.fillRect(x, horizon, w, y + h - horizon);
+
+      // Factories
+      const factories = [
+        { x: 0.08, w: 0.1, h: 0.12 },
+        { x: 0.22, w: 0.07, h: 0.08 },
+      ];
+      ctx.fillStyle = pal.ink;
+      for (const f of factories) {
+        const fx = x + w * f.x, fw = w * f.w, fh = h * f.h;
+        ctx.fillRect(fx, horizon - fh, fw, fh);
+        // Chimney
+        ctx.fillRect(fx + fw * 0.3, horizon - fh - 12, fw * 0.2, 12);
+      }
+
+      // Church spire
+      const cx = x + w * 0.8, cy = horizon;
+      const cw = w * 0.06, ch = h * 0.1;
+      ctx.beginPath();
+      ctx.moveTo(cx - cw / 2, cy);
+      ctx.lineTo(cx, cy - ch);
+      ctx.lineTo(cx + cw / 2, cy);
+      ctx.closePath();
+      ctx.fillStyle = pal.snow;
+      ctx.fill();
+      ctx.fillRect(cx - cw, cy, cw * 2, 8);
+
+      // Sailboat
+      const sx = x + w * 0.65, sy = horizon + h * 0.2;
+      const sw = w * 0.1, sh = h * 0.03;
+      ctx.beginPath();
+      ctx.moveTo(sx, sy);
+      ctx.lineTo(sx + sw, sy);
+      ctx.lineTo(sx + sw * 0.85, sy + sh);
+      ctx.lineTo(sx + sw * 0.15, sy + sh);
+      ctx.closePath();
+      ctx.fillStyle = pal.snow;
+      ctx.fill();
+      // Mast + sail
+      ctx.strokeStyle = pal.ink;
+      ctx.lineWidth = 1.5;
+      ctx.beginPath();
+      ctx.moveTo(sx + sw * 0.5, sy);
+      ctx.lineTo(sx + sw * 0.5, sy - sh * 3);
+      ctx.stroke();
+      ctx.beginPath();
+      ctx.moveTo(sx + sw * 0.5, sy - sh * 3);
+      ctx.lineTo(sx + sw * 0.8, sy - sh * 1.5);
+      ctx.lineTo(sx + sw * 0.5, sy - sh * 0.5);
+      ctx.closePath();
+      ctx.fillStyle = pal.accent;
+      ctx.fill();
+    }
+
+    function drawRiver(ctx, pal, x, y, w, h) {
+      const horizon = y + h * 0.45;
+
+      // Sun
+      ctx.beginPath();
+      ctx.arc(x + w * 0.2, y + h * 0.15, w * 0.07, 0, 2 * Math.PI);
+      ctx.fillStyle = pal.sun;
+      ctx.fill();
+
+      // River
+      const riverTop = y + h * 0.55;
+      const riverBot = y + h * 0.75;
+      ctx.fillStyle = pal.water;
+      ctx.fillRect(x, riverTop, w, riverBot - riverTop);
+
+      // Banks
+      ctx.fillStyle = pal.land;
+      ctx.fillRect(x, horizon, w, riverTop - horizon);
+      ctx.fillRect(x, riverBot, w, y + h - riverBot);
+
+      // Castle
+      const kx = x + w * 0.15, ky = riverTop;
+      const kw = w * 0.15, kh = h * 0.12;
+      ctx.fillStyle = pal.ink;
+      ctx.fillRect(kx, ky - kh, kw, kh);
+      ctx.fillRect(kx + kw * 0.7, ky - kh - 12, kw * 0.2, 12);
+
+      // Cathedral
+      const cx = x + w * 0.7, cy = riverTop;
+      const cw = w * 0.05, ch = h * 0.15;
+      ctx.beginPath();
+      ctx.moveTo(cx - cw / 2, cy);
+      ctx.lineTo(cx, cy - ch);
+      ctx.lineTo(cx + cw / 2, cy);
+      ctx.closePath();
+      ctx.fillStyle = pal.snow;
+      ctx.fill();
+      ctx.fillRect(cx - cw, cy, cw * 2, 8);
+
+      // Boat
+      const bx = x + w * 0.45, by = riverTop + (riverBot - riverTop) * 0.4;
+      const bw = w * 0.12, bh = h * 0.03;
+      ctx.beginPath();
+      ctx.moveTo(bx, by);
+      ctx.lineTo(bx + bw, by);
+      ctx.lineTo(bx + bw * 0.9, by + bh);
+      ctx.lineTo(bx + bw * 0.1, by + bh);
+      ctx.closePath();
+      ctx.fillStyle = pal.accent;
+      ctx.fill();
+    }
+
+    function drawNorthern(ctx, pal, x, y, w, h) {
+      const horizon = y + h * 0.55;
+
+      // Midnight sun
+      ctx.beginPath();
+      ctx.arc(x + w * 0.7, horizon - w * 0.03, w * 0.06, 0, 2 * Math.PI);
+      ctx.fillStyle = pal.sun;
+      ctx.fill();
+
+      // Sea
+      ctx.fillStyle = pal.water;
+      ctx.fillRect(x, horizon, w, y + h - horizon);
+
+      // Ripples
+      ctx.strokeStyle = pal.snow;
+      ctx.lineWidth = 1;
+      ctx.globalAlpha = 0.2;
+      for (let i = 0; i < 4; i++) {
+        const ry = horizon + (h * 0.45) * (0.15 + i * 0.2);
+        ctx.beginPath();
+        ctx.moveTo(x + w * 0.05, ry);
+        ctx.lineTo(x + w * 0.95, ry);
+        ctx.stroke();
+      }
+      ctx.globalAlpha = 1;
+
+      // Modern building
+      const bx = x + w * 0.15, by = horizon;
+      const bw = w * 0.08, bh = h * 0.1;
+      ctx.fillStyle = pal.ink;
+      ctx.fillRect(bx, by - bh, bw, bh);
+      // Windows
+      ctx.fillStyle = pal.sun;
+      for (let r = 0; r < 3; r++) {
+        for (let c = 0; c < 2; c++) {
+          ctx.fillRect(bx + bw * (0.2 + c * 0.4), by - bh * (0.8 - r * 0.25), bw * 0.15, bh * 0.1);
+        }
+      }
+    }
+
+    // Start rendering
+    renderJourneys();
+    renderVintage();
+  </script>
+</body>
+</html>

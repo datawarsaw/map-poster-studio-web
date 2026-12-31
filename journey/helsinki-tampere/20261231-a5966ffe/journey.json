@@ -1,0 +1,132 @@
+{
+ "title": "Helsinki–Tampere",
+ "subtitle": "Intercity coach · Finland",
+ "rail": {
+  "name": "Helsinki–Tampere",
+  "number": "OB3",
+  "operator": "OnniBus (Onnibus.com Oy)",
+  "date": "2026-12-31",
+  "caption": "",
+  "silhouette": "none",
+  "variant": "OB3 by timetable (Tampere - Helsinki), 25 trips in feed.",
+  "stations": [
+   {
+    "name": "Tampere, linja-autoasema",
+    "lat": 61.493801,
+    "lon": 23.769645,
+    "km": 0.0,
+    "a": "10:45",
+    "d": "10:45"
+   },
+   {
+    "name": "Kuokkamaantie",
+    "lat": 61.483099,
+    "lon": 23.776376,
+    "km": 1.24,
+    "a": "10:48",
+    "d": "10:48"
+   },
+   {
+    "name": "Sääksjärvi liittymä E",
+    "lat": 61.418343,
+    "lon": 23.759609,
+    "km": 8.5,
+    "a": "10:55",
+    "d": "10:55"
+   },
+   {
+    "name": "Eureninkatu E",
+    "lat": 60.992995,
+    "lon": 24.455549,
+    "km": 68.72,
+    "a": "11:40",
+    "d": "11:40"
+   },
+   {
+    "name": "Keimola",
+    "lat": 60.313308,
+    "lon": 24.840703,
+    "km": 147.15,
+    "a": "12:35",
+    "d": "12:35"
+   },
+   {
+    "name": "Pirkkolantie",
+    "lat": 60.228063,
+    "lon": 24.90629,
+    "km": 157.3,
+    "a": "12:45",
+    "d": "12:45"
+   },
+   {
+    "name": "Ruskeasuon varikko",
+    "lat": 60.207043,
+    "lon": 24.898927,
+    "km": 159.67,
+    "a": "12:48",
+    "d": "12:48"
+   },
+   {
+    "name": "Töölöntulli",
+    "lat": 60.19182,
+    "lon": 24.91102,
+    "km": 161.49,
+    "a": "12:53",
+    "d": "12:53"
+   },
+   {
+    "name": "Kamppi kaukoliikenneterminaali",
+    "lat": 60.169788,
+    "lon": 24.933726,
+    "km": 164.24,
+    "a": "13:00",
+    "d": "13:00"
+   }
+  ],
+  "distanceM": 176910,
+  "durationMin": 135,
+  "clock": "timetable",
+  "profile": null,
+  "profileBreaks": [],
+  "heights": "estimated",
+  "geometry": "ioivJioapCCb@nCqBKgBtBs@dCWpDyL^kCNkDBqLj@{E^qBt@}Bt@sA\\GjB|@ZAtG|BzLbFxGrBdXzJ|JfCzJhAz\\x@xE|@rF`CrUdOtAr@`FxA~H`AnU~AnWxDdSzEdXbK|QhJrq@ha@pQxI|ItCpKjB~G`@nGGbFe@vE{@rDeAbEiB`BaA~F_F~@_@rIcIh@RPKPoBZiAfCqI`BwD`BeD~FuEbC_AtDm@tDApHb@tF[rCq@jDcBjBqAxDaE|CkEnFyJbP{]jLyTbEuGbJ}LbHiHrG{FxDsCfF}CrUaLzUsIvMsDjFm@zFQnFR|UjDtJn@pOJ|N_@bNoA~ZsEfNa@rFNxHx@l[`HnJzAxKbAvID~Ko@tI{AtEsArIeDjIqEdHgFrF}EhRmSnN_RlEsGni@az@|IcMvM_PhLkL|KeJbKuGfJyDfJwBlFa@tECjIr@xIvBzGpCbHpDzMxI|LrKrVvVtEzDpLlHlJ`E|JnC`Hr@bG@zBQrGeAhJgDfHmEdGqFrFuGrFsI|C_GrLuWbF{JdJyOpLqPbLmMvFoFpI_H~MyIxQ_I`QiEzFy@vLw@vDEjN`@xVdCvIh@~GXxMHhLO~Mu@rg@cG`TqAxOS`n@hAtGOzK_BzIwCpC}AdD{BvGqFnCuCtDaFjHeLfGoMhF_NvDgMnE{RrLap@`E_R|EkRzByHvHeVlLi[hHaThGqT|BaJ|C_NtD_RjE{VvPonAzGod@fH}c@jEaWbIka@zGeYhM}c@fDaNjEgThIme@fEsRhE{P|DkMvPqf@vGaUfFqRtt@eyCdHoZjDmQvCuS|ByTvAeQ`AsSd@sNVkPb@ojAr@sh@h@iTzAwd@hBg^jCkc@`G}p@vCsXnEu]dFe]|DmUbEyTbHg\\bM_g@vKy^tKw[dOm_@~Om\\lr@wnAbWsg@`Qy_@zQyc@xLg\\jJkYnCmJbEgP~GsZjHma@lEcUlDcOlCuJjFkPjCeHdEyJbLkV|HgSxCmJhDkMjDuOfE}UxBcPbCiUv@aJ`BkVz@kRj@mRZiTFaQWk`@s@{XoCqj@c@cLS{MGgNVkUh@mPrAoSjAgLpBsOrAkInBsJzAmGnIeZ|FqTxGoZ`EiTlD_U|AeL`LabAfBaNbCiPbHm`@jGeYja@idBhFoSvFaQfEeLpCuGhKuSpGgKrg@gs@pE_HfIePdG}OfCuIzMcj@vEePrE{M|JyWvHeQdLkUtRi]hLiQ`S{TfSyP|G_HbGsInBoD~D}IlE_MhEyOzH_b@pAeGnAuElA_EhMm]rE}NfCoKzB}LhF}_@fBsKnBgHz@yB|BiExDoErBcBv@IbCgAfD@hAUvRePlH}C|BoB~AyA`IcK`@y@rLoKl\\i`@fHiHtEyDpIkFpGqCf[{H|Bs@bGuCxImGpTySnMwJlO}J`HiGlHuI|F}IxCwF~HkR`Pch@jGqPfDaIzFoLrF}JxF_JxLeO`NwLtIiGrC}AhZkNhRiKzIgG|JgInOsNfH}H~R{VdI_MxKwQzLyUdTad@fLgS`FqH|G_JrIqJrJ_J|KcJ~NwJtN_IpScKvLaHtOmKpOwL`ZmXjQ}NhLqIfz@if@`GkExGyF~NwP~GwJbE}GzFyK`FyK`KkX|J_]zFgTj`AscExGwVrGmSlH}RpIoRvJkRpLmSrGsK|LyPnOaSnRmThYqXbFmExJoH`KkGpXwM`LaGjHmEvNkKlR}PjLcMdIwJ~cAusAvNiQnKgLpJ_J|KaJj`@gW|GcFzIiHb`@y^xIyGzI}FrFsCbKyDhIqBxGy@bL]tITbNfBpJnCfOjFlFpAbJ`BlJj@nGFpMU`Mu@pOeBxRkEbJ{CdJ{D`M}GbWeP`MwFtJqC|ViFtFyArW_JpMyFhKoF~LoHtKsHjL_JlIgHlHcH~OmRvMyRvFyJnG}LnJsS~s@}eBlJeTdGuL|EsI|L}QvKaNnTsU~e@uc@tJeIvKuHtIyEnFaC`IyCzP}DzToBtMc@~USbQJvQn@~O~@pFh@`PhC~JdCxJ`DtLbF`FdCpVrNlNfHrNpFvMrDhSfDjRnAtIFnFKhFc@rEs@dJiCrJiExJwGzHeHdK}LnVo]xOiRjQkQlGmFpUuQhIwHhFyFdH}IzVu_@jJoLbFeFlFuEjMoIfIwD`H}BfPkDzcG{kAhIiAzUgB~YIpUpApGr@h^xF|NjApFPtLGdc@mC~IO~LBtFVpRlB`OtCnJ~BnI~BpKrDrV~JdRlJ`TfM`HxEjTfPhWjUvMxKfLbI|LhGpOxFjHlBpM|BpPbA~VFrKb@jKpAtKdCnHbCzLxF|ExClYhS~FdDvDnBtNzErMbCvN~@nKEbXgB`IWzLHxOfAvMtBvMhDj`@bOjOtEbNfCzOzAtRHxKg@fVqCjSiEpSwH~KyG~]sVpQyJda@wRxKeH|BuBfG{G~e@sp@h@_@bM{MtKoPnDsElGmFvDqElDiCxLaG~FqB|VuGjHyChBoAlEoDpGkHdNuTtD_FxD{DtNqL|PmSvIiGnY{Q|q@}_@vCqB|EaFhF}G|CaDhCwA|D{@h[c@|IiA`KsCxGiCpLmGpFgEj}BwtBpIaG~JyJbD}DxRqQ|G}FbFyCnU_IdJ_CfCSrELfFhAtGjDhHfG|LvNrJpOnD~EzChC|@d@pCr@fVv@dZs@rBw@tIaHx@_@dOaAhBf@ZCPUdDuMlRmv@p@eCdHgSrC{ErI_J|IgMhUia@t@y@xE_CxPwGtKgMfRsQn@h@v@bBjE|OhFgIg@oB",
+  "sources": [
+   {
+    "name": "Fintraffic / Valtakunnallisen liikenteen koontipalvelu (national GTFS feed)",
+    "url": "https://mobility.mobility-database.fintraffic.fi/en",
+    "licence": "CC BY 4.0"
+   },
+   {
+    "name": "Route geometry © OpenStreetMap contributors",
+    "url": "https://www.openstreetmap.org/copyright",
+    "licence": "ODbL 1.0"
+   },
+   {
+    "name": "Heights estimated from AWS Terrain Tiles; tunnels and bridges interpolated",
+    "url": "https://registry.opendata.aws/terrain-tiles/",
+    "licence": "open data, see source"
+   }
+  ],
+  "show": {
+   "stations": true,
+   "times": true,
+   "profile": true
+  }
+ },
+ "route": {
+  "lines": [
+   "ioivJioapCCb@nCqBKgBtBs@dCWpDyL^kCNkDBqLj@{E^qBt@}Bt@sA\\GjB|@ZAtG|BzLbFxGrBdXzJ|JfCzJhAz\\x@xE|@rF`CrUdOtAr@`FxA~H`AnU~AnWxDdSzEdXbK|QhJrq@ha@pQxI|ItCpKjB~G`@nGGbFe@vE{@rDeAbEiB`BaA~F_F~@_@rIcIh@RPKPoBZiAfCqI`BwD`BeD~FuEbC_AtDm@tDApHb@tF[rCq@jDcBjBqAxDaE|CkEnFyJbP{]jLyTbEuGbJ}LbHiHrG{FxDsCfF}CrUaLzUsIvMsDjFm@zFQnFR|UjDtJn@pOJ|N_@bNoA~ZsEfNa@rFNxHx@l[`HnJzAxKbAvID~Ko@tI{AtEsArIeDjIqEdHgFrF}EhRmSnN_RlEsGni@az@|IcMvM_PhLkL|KeJbKuGfJyDfJwBlFa@tECjIr@xIvBzGpCbHpDzMxI|LrKrVvVtEzDpLlHlJ`E|JnC`Hr@bG@zBQrGeAhJgDfHmEdGqFrFuGrFsI|C_GrLuWbF{JdJyOpLqPbLmMvFoFpI_H~MyIxQ_I`QiEzFy@vLw@vDEjN`@xVdCvIh@~GXxMHhLO~Mu@rg@cG`TqAxOS`n@hAtGOzK_BzIwCpC}AdD{BvGqFnCuCtDaFjHeLfGoMhF_NvDgMnE{RrLap@`E_R|EkRzByHvHeVlLi[hHaThGqT|BaJ|C_NtD_RjE{VvPonAzGod@fH}c@jEaWbIka@zGeYhM}c@fDaNjEgThIme@fEsRhE{P|DkMvPqf@vGaUfFqRtt@eyCdHoZjDmQvCuS|ByTvAeQ`AsSd@sNVkPb@ojAr@sh@h@iTzAwd@hBg^jCkc@`G}p@vCsXnEu]dFe]|DmUbEyTbHg\\bM_g@vKy^tKw[dOm_@~Om\\lr@wnAbWsg@`Qy_@zQyc@xLg\\jJkYnCmJbEgP~GsZjHma@lEcUlDcOlCuJjFkPjCeHdEyJbLkV|HgSxCmJhDkMjDuOfE}UxBcPbCiUv@aJ`BkVz@kRj@mRZiTFaQWk`@s@{XoCqj@c@cLS{MGgNVkUh@mPrAoSjAgLpBsOrAkInBsJzAmGnIeZ|FqTxGoZ`EiTlD_U|AeL`LabAfBaNbCiPbHm`@jGeYja@idBhFoSvFaQfEeLpCuGhKuSpGgKrg@gs@pE_HfIePdG}OfCuIzMcj@vEePrE{M|JyWvHeQdLkUtRi]hLiQ`S{TfSyP|G_HbGsInBoD~D}IlE_MhEyOzH_b@pAeGnAuElA_EhMm]rE}NfCoKzB}LhF}_@fBsKnBgHz@yB|BiExDoErBcBv@IbCgAfD@hAUvRePlH}C|BoB~AyA`IcK`@y@rLoKl\\i`@fHiHtEyDpIkFpGqCf[{H|Bs@bGuCxImGpTySnMwJlO}J`HiGlHuI|F}IxCwF~HkR`Pch@jGqPfDaIzFoLrF}JxF_JxLeO`NwLtIiGrC}AhZkNhRiKzIgG|JgInOsNfH}H~R{VdI_MxKwQzLyUdTad@fLgS`FqH|G_JrIqJrJ_J|KcJ~NwJtN_IpScKvLaHtOmKpOwL`ZmXjQ}NhLqIfz@if@`GkExGyF~NwP~GwJbE}GzFyK`FyK`KkX|J_]zFgTj`AscExGwVrGmSlH}RpIoRvJkRpLmSrGsK|LyPnOaSnRmThYqXbFmExJoH`KkGpXwM`LaGjHmEvNkKlR}PjLcMdIwJ~cAusAvNiQnKgLpJ_J|KaJj`@gW|GcFzIiHb`@y^xIyGzI}FrFsCbKyDhIqBxGy@bL]tITbNfBpJnCfOjFlFpAbJ`BlJj@nGFpMU`Mu@pOeBxRkEbJ{CdJ{D`M}GbWeP`MwFtJqC|ViFtFyArW_JpMyFhKoF~LoHtKsHjL_JlIgHlHcH~OmRvMyRvFyJnG}LnJsS~s@}eBlJeTdGuL|EsI|L}QvKaNnTsU~e@uc@tJeIvKuHtIyEnFaC`IyCzP}DzToBtMc@~USbQJvQn@~O~@pFh@`PhC~JdCxJ`DtLbF`FdCpVrNlNfHrNpFvMrDhSfDjRnAtIFnFKhFc@rEs@dJiCrJiExJwGzHeHdK}LnVo]xOiRjQkQlGmFpUuQhIwHhFyFdH}IzVu_@jJoLbFeFlFuEjMoIfIwD`H}BfPkDzcG{kAhIiAzUgB~YIpUpApGr@h^xF|NjApFPtLGdc@mC~IO~LBtFVpRlB`OtCnJ~BnI~BpKrDrV~JdRlJ`TfM`HxEjTfPhWjUvMxKfLbI|LhGpOxFjHlBpM|BpPbA~VFrKb@jKpAtKdCnHbCzLxF|ExClYhS~FdDvDnBtNzErMbCvN~@nKEbXgB`IWzLHxOfAvMtBvMhDj`@bOjOtEbNfCzOzAtRHxKg@fVqCjSiEpSwH~KyG~]sVpQyJda@wRxKeH|BuBfG{G~e@sp@h@_@bM{MtKoPnDsElGmFvDqElDiCxLaG~FqB|VuGjHyChBoAlEoDpGkHdNuTtD_FxD{DtNqL|PmSvIiGnY{Q|q@}_@vCqB|EaFhF}G|CaDhCwA|D{@h[c@|IiA`KsCxGiCpLmGpFgEj}BwtBpIaG~JyJbD}DxRqQ|G}FbFyCnU_IdJ_CfCSrELfFhAtGjDhHfG|LvNrJpOnD~EzChC|@d@pCr@fVv@dZs@rBw@tIaHx@_@dOaAhBf@ZCPUdDuMlRmv@p@eCdHgSrC{ErI_J|IgMhUia@t@y@xE_CxPwGtKgMfRsQn@h@v@bBjE|OhFgIg@oB"
+  ]
+ },
+ "journey": {
+  "mode": "bus",
+  "country": "Finland",
+  "theme": "vistula",
+  "lettering": "didone",
+  "landscape": false,
+  "tripCount": 25,
+  "feedRouteId": "24555",
+  "feedRouteName": "Tampere - Helsinki",
+  "agencyName": "OnniBus"
+ }
+}

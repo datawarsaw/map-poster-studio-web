@@ -1,0 +1,204 @@
+{
+ "title": "Helsinki–Oulu",
+ "subtitle": "Intercity coach · Finland",
+ "rail": {
+  "name": "Helsinki–Oulu",
+  "number": "OB4",
+  "operator": "OnniBus (Onnibus.com Oy)",
+  "date": "2026-12-31",
+  "caption": "",
+  "silhouette": "none",
+  "variant": "OB4 by timetable (Helsinki - Jyväskylä - Oulu), 6 trips in feed.",
+  "stations": [
+   {
+    "name": "Helsinki, linja-autoasema, Kamppi",
+    "lat": 60.169754,
+    "lon": 24.933259,
+    "km": 0.0,
+    "a": "13:15",
+    "d": "13:15"
+   },
+   {
+    "name": "Paavalinkirkko",
+    "lat": 60.19922,
+    "lon": 24.96206,
+    "km": 3.64,
+    "a": "13:27",
+    "d": "13:27"
+   },
+   {
+    "name": "Viikki",
+    "lat": 60.22872,
+    "lon": 25.01358,
+    "km": 7.99,
+    "a": "13:35",
+    "d": "13:35"
+   },
+   {
+    "name": "Lahti Matkakeskus",
+    "lat": 60.976946,
+    "lon": 25.658768,
+    "km": 98.33,
+    "a": "14:45",
+    "d": "14:50"
+   },
+   {
+    "name": "Hartola valtatie 4",
+    "lat": 61.577339,
+    "lon": 26.006798,
+    "km": 167.63,
+    "a": "15:45",
+    "d": "15:45"
+   },
+   {
+    "name": "Joutsa th",
+    "lat": 61.745135,
+    "lon": 26.104081,
+    "km": 186.98,
+    "a": "16:00",
+    "d": "16:00"
+   },
+   {
+    "name": "Viisarimäki",
+    "lat": 62.073131,
+    "lon": 26.039637,
+    "km": 223.61,
+    "a": "16:23",
+    "d": "16:23"
+   },
+   {
+    "name": "Jyväskylä Matkakeskus 2",
+    "lat": 62.242248,
+    "lon": 25.755434,
+    "km": 247.52,
+    "a": "16:50",
+    "d": "17:10"
+   },
+   {
+    "name": "Äänekoski liittymä P",
+    "lat": 62.608987,
+    "lon": 25.692936,
+    "km": 288.42,
+    "a": "17:45",
+    "d": "17:45"
+   },
+   {
+    "name": "Viitasaaren linja-autoasema",
+    "lat": 63.073435,
+    "lon": 25.858236,
+    "km": 340.74,
+    "a": "18:25",
+    "d": "18:25"
+   },
+   {
+    "name": "Pihtipudas vt 4",
+    "lat": 63.368506,
+    "lon": 25.58677,
+    "km": 376.26,
+    "a": "18:55",
+    "d": "18:55"
+   },
+   {
+    "name": "Pyhäjärvi ABC",
+    "lat": 63.714898,
+    "lon": 25.919127,
+    "km": 418.15,
+    "a": "19:30",
+    "d": "19:30"
+   },
+   {
+    "name": "Kärsämäki",
+    "lat": 63.97979,
+    "lon": 25.758225,
+    "km": 448.64,
+    "a": "19:55",
+    "d": "19:55"
+   },
+   {
+    "name": "Pulkkila",
+    "lat": 64.272094,
+    "lon": 25.86674,
+    "km": 481.57,
+    "a": "20:20",
+    "d": "20:20"
+   },
+   {
+    "name": "Rantsila",
+    "lat": 64.50733,
+    "lon": 25.659231,
+    "km": 509.56,
+    "a": "20:40",
+    "d": "20:40"
+   },
+   {
+    "name": "Parras th P",
+    "lat": 64.812927,
+    "lon": 25.489015,
+    "km": 544.5,
+    "a": "21:10",
+    "d": "21:10"
+   },
+   {
+    "name": "Zeppelinin ramppi P",
+    "lat": 64.904454,
+    "lon": 25.536684,
+    "km": 554.92,
+    "a": "21:20",
+    "d": "21:20"
+   },
+   {
+    "name": "Linja-autoasema T",
+    "lat": 65.009251,
+    "lon": 25.484247,
+    "km": 566.83,
+    "a": "21:30",
+    "d": "21:30"
+   }
+  ],
+  "distanceM": 619569,
+  "durationMin": 495,
+  "clock": "timetable",
+  "profile": null,
+  "profileBreaks": [],
+  "heights": "estimated",
+  "geometry": "q|fnJawdwCNh@iFfIcCkJgAqDaBeE}EvEmFfE}CdDwEhGiDjD_CrAuN`Gy@@mDvAoF{Tk@u@}FaCe@g@iAgMaDgb@sDyLeAsEmGgKmEqJoAeDqEgIsIgQ{CuLkMy[kG{Ni@c@iDt@oDJ_BKkCq@wBeAaCmB}AeB_FwHaHoFyHeE_IwCeJuBuES{@]kNaLqHgI_C}D{CsCaKgLoC{EoFsL}DsKgByGyBcKiHef@cCcLwD}M{FiPuAyEqA_GsAsKa@sE{@oSWqM[wHw@gLcBaMmCkMuAiFsCoOcBcI}]itAkDkM}H{WoPih@yMy^yHoRsE}IuDkGcDsEuIaJoFmE_Q{Lih@u]_OeMsEeFyEwG}EeIiP_ZaFkH_D}DeFkFcKmIkLaIiE{BeFiCmJoDaO_EaP}Bqd@mCySiC}HqAkRkE{NcEsK_E{K_GaL{IuLwLwS{TcWe[kG}GoE_EuGwEwEkC_MsEyHuAyC[}HKyHj@oE~@_HbC{UrNkMrGqLdEcGxA_JzAaK`AiEJaKIwJw@}MeCmJaDsF_CyOgIkQoHwOuE_T{DmWsBeJIiMP{a@fCoKe@sKwBoMuEiMsHmH}FeRyQ{DwCgHmD{HiBwC[gNGk^hBsXfDwKlB{VxFeMrB}Jl@qKCoDWgG{@kZyFgPyAmPu@i\\e@sMAic@dAqODuK[yNsAeL{BuIeC{IkD_DcBaEaCsEkDaIcHeSkVyDgEmGoF_KiFmIiCqIaAaEEmGXaDb@aItB_StHwGjBwNvCoKlA_Qr@oOD_KU{DYoDm@cCs@aA{@s@aA[aBCeBTeBf@{@`A[tAd@fAlA|AaI~CeL`J{TxByGjAsEjEiUwK}FgSqJwv@wZuMoH{HkFqxDgaDuRiQ_KcKeTaVapAe|AcLkLq{@sz@sOgPcMaOyRcWwJaNkUu^_}@{|AcUq_@}MaQoz@q}@yGqHaFyGwGwLoD_I{FoO}IiZoQgs@_@nA]vBMvAU|IqAfMc@zAy@r@cDLgCi@kB_AeYuW{XoSmHuGuD{DkH}IwCiEyRa\\kKsOk_@_d@iPyTaFuHcLgRaRc^{HyPoJaU_I{SoL_^}IqZcEiOm`@}~AgFoRqHwVcHySkG}PmKqWcKkU}Pe]sEkI{IoNgJ{LuSsU{NyQcPgUkJcOwHwM{IkPgG_MqSoc@uNsX_HuLkOeVgFoHaKwMcIeJoFoFwI{HkG_FqKgHoUoMyH_FqYgTcWqQwT{L{TuJ_VsHo\\aIkN{FmMqH}OeMy`@ya@{KcKuQkOgF{EcJiJ{UoXgFgFwFaFaGkEqHqEaHiD{L_FuKuFsNuJyHwG{KmLkEoFmKiOuS_\\cLyNyFiGcNkM_UgQyJeGkMqGyFmDwD{CkGiHyDgGuEgJWeBcAmD{GmY}GqTo@{@_BsF{CuIwGmNcFyH}CqDcD_DcH}E_W_KwK_HqIqHaSiTkI}G}RsL_HkF{EmE{JgLmIwLiHuLmEqGaH_J}HmIwIcIeMeKiKmHc[gS}OaMmKqJeJiJka@se@{NyN{OuLwWaP}FcF{D_EeIyKoFgJwP_^gJkOgo@wz@yRqVcMuMiNmLqJqGgVcNoKwHcNcMsIyJeF}GeHkKaDqFiIyOoEyKmDcLgAgE}CmOwAuJkBgQoBgVaC{TeD}VaCwOoGo]_E_RiEwP_HqU}FcP}BwFqIsPaFaIuC{D{\\q_@yJeMiPeWiHuM{IuQkKoVcGaPiAmDiAiGk@iEI}BDaCVgCj@aBt@w@`@I|@N`AjAbElK_BpDoAnBuBnEyCrH_FzP}@hBuAlAMd@RhEKrCwDhWiAfMU|GMbO[`G[nDcPnnAq@hFs@bIW|D]xJi@jXoArcAf@l@pALJn@YvMJtE]hAMhAc@v@FxHVBJe@HoEQ_CLiAZw@ZmQAyDyBk@rAogA`@cTt@uPbBiP`NsdA`BkN^}GRiR\\}H`BuNnCwQHmDQ{ClBgDv@mBhC{Jz@gChGmMCgA{@{Bk@w@eFoCmAuA_HqQaCqFkGwJaAg@aImJqGsFmI{EsR{GoBiAoHiGoFkGeCuDmF_K_FgMuDiMmBgIiAeGaCaPcBmPsAaVyAmv@gAmUiAyNeBqOs@kFqDaSsBcJkEmOoGsRyMk]mGmSyEkR{Nur@iCsKkCkKeHwUeJmWmIaSoEgJgD}FsG_KaDmEyK_M{GqFsDuBwD}A_RkF_E_BoF_DuHoGiD{D}DuFgF}I_MaV_FwIgPwVeHaJoFgG_IaHqKcGiIgC{E{@m[cAoIqAeI}C}CkBaG{EmGcHiFgHmKuQeGkM_Vel@yJeTqH_OoHkMmMcSkR}VkPuOeNaKuGuDsI}DeMmEgV_FmHcCqDkBcEuCmIiIiDuEmDwF}Uyd@aG}JaHmKiNiQyWsWqK{LwJwNuM{UwFkJyImL_I}IoaAgz@_PkP_VqZ}GqLcGoMaF{L}Ncc@cHiQeFcK{FqJiRiXaE{GsEeJcHwPqCgIoC}I}FyTiEaOyE}LyFcLmEqGuJoKqFiEoHiEyD{AkEkAyIoAiIYcGF_MhA{StD_H|@uK`@wEY{Di@yFwAsF}BgRyJgLoEiG}AeHmAcMiAaI]wFRqVzBgHP}CMwD]iDq@qEoAaIgDyDoCeJ{HkI}IsMsPaD{EiLwSaDeH_t@wcByDwIyJoSgGmKsIqMyEkGqMwN{JyIiKcHwGyCiDkAsVcH{SsIy_Asg@wEcBuEgAqFq@mNo@sMmBqDaAuIkDsJmG}LoKwMuJkJeEoWuHw@cAgF_FmDuGkFqMu@mAoBmBcBo@w@GqBP{@^yC`CiCpCa@x@eXbY{DbFcCxD{EjJgBnEyg@~wAkFnLcExGoFbHaL|I_D~AgBj@}D`AuGdAcvAbSsGr@_I\\eIQ}Ee@iJcBul@iNyK{AwMq@qMBoJf@cHx@iYzEcFViFGaIoAuC_AcFaCkD}BqViScLwIqImF_GqBuFo@}C?uW|A_D?qu@{FqGP{ElAqfAdd@}m@hVsLjHuE~DqEzE{KpPuG|MyCrHm\\h~@aOxa@c@dBsApDkCvFcDtFaGfIiX`ZwHdKqGjKkl@`cAgFjG}LlJwExBi^fLuG`D_RvLoHvDiH~B{InAoR?cdAs@yLD{s@dD_UfB{o@FkDc@cEqA_FaDuGsHoSuXoHyIeD}Cy`@i\\c\\{Yc]_`@}C{CqB{AcIcE}MqDe|@sHyNYqD`@wQMa^}B_IOyFd@cE|@gFlB}KtFgErAiBVgEP}KCaDRuHnAkBA_RdCaGd@sCA_K{@}LwBe_@eJc@c@kCm@cL_CYDuTaFgIm@qGRce@pFeH`@}D?aG[ag@gEsGBeIhAsIzCaG`BoCb@yGZeES_Ei@oS_FeVyHkb@oIcFcB}l@m[}EuCsC}B}D_E_EmFoRm[mHgKcKuK}ImG}HmDgGcBkScCaKkBcc@eFgI}AuFeByDmBqEsC{HcHoRmUkIsK{HuL_JkQaG}JeAsAsEiEkEiDwSmL_RcLeHmCiOqEuFkAsCOeDJcDf@sIdDqHfBmG^yGYcEs@gh@mNqCiAaF}CyD_D_EsEuDuFkEmIgCmGIk@oQal@cEmKoGiMoCgEsnA{bB}DiEgBcBuFyDyCiBcGmCmb@}PsBsAqHyCeEoAcm@kV}DeAmDWwDLmCb@qCz@iiCxhAmHxBcHp@if@V_FRsi@xD}eAzI{GLoFSaHiAuIqCun@iUsC}@c@@wGoAyDSeGPk]hG_CX{GBej@eHaE}@g\\mE}FqAg[uKcFeAuCa@e~@iG}JiAiJ_CmCaAgpAqi@mLoDcVgDwnAqMoD[YNm]aDewAeAaMx@_g@xFih@lDqF`AupAd`@yF`CcCzA}EtEkCdDkClEw~@lgB}BjFqA|DaMta@kDfKoDzI_FzJ{HrL{FtG_@LoAlAoc@fd@_EpDiE`DcFtC_HfCs`@zKe@h@in@lQs}@~`@iGbDeSjMaAJeBdA}EhBcIrAiGDqVkCih@eBWNycAyFiE{@uAk@eKiG_DgAmEm@cn@}Bq]nAwEn@eDnAuA|@eOzLwDfCaCnAwPvGcDdBuw@rl@oDnC_EzDaHzIqCtEuBzD}CzGmDnJqDxKoC`Kid@`iByJj]gDdKyH~SsFdNaIdQeElIcGxK}E`IgM~QyNrQ{^lb@eJlMsFvIiLjScHlNyKrWcIrTeG|Q{CbKaG`UiErQgGlYEr@}Fl[sFx\\sHdg@_ClNqE`U{DdPsDnMeHxSmGtOkGjMaFpIcHjK{IpKkI~HaHdFoMfHwEdByJhCuKpAkEL{Qs@mLyBgEsAiKwEiF{Ce[kUoNsHeLkE}LsCqLwAqLYkOd@{JhA_MzC_F|AgOjHoIpFcKxIoJrKyJbM{HdIkF|EyFvDiFfCuFvBqKlCqQdCqMt@uMQ{F{@qFsA{FkCoF}CyDqCgo@ej@}BwA}GeCuE_@mC?yAPmBp@k@o@S@{@lB_@f@qF|CoG`GgIhKgExE{a@x[iE|D{@lA{AzCmAhDyAzFaAzHUfDqBr_@k@~F_EpTcAdCIt@Nv@nBfAdAjBnB`L|AbFjBdDhFlH|BjF`A|Dn@|Dt@~JHpGIzb@HhHxAzb@~@|p@r@xR`Cb^V~GTpL@rKGrH}@v[QjQBbVIbMY`M_B~YSrI?bEPpGvArSRxEFxEGvEOfE_AfJk@fDw@zC{@jCcHtNeF|LaFfQqB|I{AdJgAbJm@`MIdIX`WWdJWdDi@vDcCfKbEfI`JbVl@~@v@b@~B?fBbADg@NYAaA|BbBv@a@DYo@_CeAoCw@~BMjBOn@@f@iBgAyB@eAq@{JgWmBiEwBsD_EuFaCiFqAsGoAgN}@kHo@qDsAuFkEvAyBvAsElHgBrEm@hCqAfIuDr^cB`L}@bDaAlCiG|Lu@nBqBnGs@zCeAbHc@fEmAhQiAxKwBvMaBnHmEdNyFhNgIbPoAjBmCnCyCnBwDjAwz@bO_EtAq}Ap~@wGbDiG`Ck^~KeDrAwEtCcFjE_h@dm@_G~FiFlEyGpEmIlEmIzCoEjAgLbBkKXwIUwM{AiI}AuNaEs`@mO}GyB{Ds@kG_@sDBwEZ}JnBiaA`U{Ir@kJQquAwK_P}AeHiBcCcAaFoC_QoLuHaDuCy@}GgAoJQmEZeBdAeFfAcK`Ew|Azt@wAAk\\rP}G`CoGhAwF\\aHGqSmBaJBsJdAyIxB}r@dX{OlIqBtAstAjeAuRvNsE|B{GjAecAdIsGI{Fw@ifAmYaNuEmsBky@uk@cQ{Fm@uBE{ERySrDaNbD}xA|XmmBb`@qEhAwObGgI`Cum@bNcHp@aJI_J}AyFsBsBgAyGyE}HqIsGaKoCmFwC_HgFaO_DqLyCuMwAeFiBeF_EaIyB_D{BaC_HmFcHeDoIgBmDI}D\\cFdBqe@t\\oIlDcItAyGPyCOaMoBaEYiDAoIr@kGIkAi@w@oA_@{BF{D^wAl@{@vB[p@~@PKH]?e@Ym@}@\\eBHm@b@i@`AkCxLqAhEs@`BkApB}EtF}EvDmHdE}G|BoEt@sRnAaFFoGe@sG}AaLwAwf@k@uDJkLQ_CYyCkAaBiA}DaEaD}FkAwC}@}CeCyLm@_F{@eLiAcXe@_Fw@eGkB_JyFoQ_BcEwHaPwfBwiD{Y}k@_BiCwTgd@uFcKsCcEaBgBeFyD_DcBiC_A}Bc@_Da@aH?_EfAwMlHqDl@_DMmD}@{CwBkCmCwCeFwAiDgBgGqCoLgBmFqFsJcDsCwBgAsCw@uCK{CXil@jJ}JdBkAb@iExBa|@ds@uIrGyBdAgCp@qEf@}H]gD_AiDgBuHiImIoMkk@_`AuFsGoBeBuEoCqDaAizBib@mx@wNySiEse@gIgC_AgQwD}DkAwDeBkFiDeG{EiGeGsFuGoEoGeGyJqf@m|@{D_GoDqEwD}DcDsCkDyBgEkBcJ}BiDe@aRkAgGDkGx@{ZlJsFnB{W~K_Dl@_HWsA]oDaB_DeCwCoDcDgGsKcUoF_JmDiE_EsDwCwBaG}CoDgAoGk@aE?kEVezArK{[nCmnAvIyFp@ih@|DwINoqF_z@qCSoDBuGj@uG`B}DjBkG`E_FrEwChDmKjPoBnCgDxD{BhBcF|C_DhAoDr@{CR}CG{Dm@gD_AyDqB}HgGmk@ah@mJiGiIqE}B}@gJuC{GoA}LgAkK@uvA`MsMv@}OvAqIB}DQcMsAy`C{a@eIo@{a@aByDRcHfAiJdD{e@vVaaBn|@aEfBmF`AmE@gBS}GcCeC_BcF}FaOoUyCmFsPe^qCsEcHcIcSgMyBwBsByC{CeHkBsGoI_d@qEoRsC{IyC}G_EiHcDoEkDoDcRyM_DiD{JwOoL{OaHcHkB}BgCmE_J}QcAnEEzAMr@?\\h@xDeAz@@l@p@C\\g@MoAD_EIc@?_AXgBn@sBsF_KkBsCkDqEiFqDiCsAiBYqCDgEzA{NfKoF`DeIvCcNvDoAh@mEbD}D~EaCbEaO~XaErIwBjFkFnO}z@joCmL|`@sOve@kErPoF~WuHf]kHhXaDlKsK~YyEzKaQf^kDjIoBpF_JdZcEbKcDxF{CzDyClCmBrAgP`JsN|GiNhE{KpEoh@zZqKxF_DbAgEVwEYkL}B}GQoD`@_F|AiFlCeEdDgExE}CzEgHfNeC~DsObOoFzFoClDi\\be@eG|JcB`DeEnJcM|ZsUxa@{DtIcEzLyLv`@uDtKyCdGwBdD{KlM_CtDmCzFmB|E{BfH{I``@gBjFgBhEaEtGoH~IaIxKcc@rz@qE`IcExGoCvDmDlEeKzKyJ|Hid@~Y}FnFeCdDqBlDyJxUeAtBqG|JuB|BuEzD{BtA_FbBmEl@aDD{CQyCm@ss@qTiEk@yCHcB^yDdBkCnBcMpNeO~LyN~KiMtHuElDa\\p_@aCzBoEhC{ElAkUjAcGjA_{@~[sFfBcXvGuFdCsKpGwEdBkCd@kBDwEW}S}CkEaA_G]oFh@yE~AgCzAmG|FkHtKqH|JeCpCuvAbxAox@tx@kDpC{BlAcFzAmEN}d@kDsKDcD`@aG~AwHjDqRnO}CvAeDr@yOvAqH~AiDhAgFhCuUhPgQnG_HzDwDbDgWv[}B~BqH~FgF~C{RpJwH|B}C`@gFi@oCoAkBeB}AqBoBkDgQaf@cOqb@kF_Q}CaNcI}c@}F}^uLct@cSijAwD_OqCcIgB}DkEyH}DsE{DmDuE_C_Eu@}DU}HxAk_@vIsK|AebAjEaJhAgPdDcBNoD?eHe@{~@sZsCs@kD[oFd@uDv@mvAlc@oCl@cH`@wEYcGcAwc@{MaEiCuDsDgFyHeFuGeDiDaDoCsx@ca@}KgJ}HiJ_EeGaj@y~@{@wB}DaM{xB_~HuKi_@kEyLgG{KiBoBqJaIol@g^__@wUkE}DsOaPshAekAyScTgDyCaFiCwCo@_DCyGx@a_AfQmJNgEo@{GuC_FyDuC}CqDkFaF{IsE}G{CuDaDwByDqB{IyD{GeF_DeDqEeGsCyEqGkMqc@s_A}FsLeDyFiKeMkVeX_EkC{Am@{Cm@gDEeC^cDfAcDvBka@je@kWvRsL`L}E|D_FxBqIl@qb@cAqJG_N^_CSuBk@}FeDwEiFuBeDyDoI}C}JiC}LoAoJmDg\\_B_JeBeHeH_WyD_PqHq_@uReeA{DyQmlBu}G}DuLwCsG_A{AkFwGqIwH_z@kq@qlBo~A_N{JeDwCq}@{s@mEqByBi@aCQ{YdATmGl@qFiEgHi@~Bx@tBHhEIiEy@uBh@_CxDvGc@~Dg@pIkn@rEaLd@uIe@wEqAaDeBqHoFwEaEiDuDgL_PmKmTwDgGyE}J}OeZ_\\u_@}F_GeVyXgCaCmF_D{CgAsCk@uDUsETwk@dOgR|FeL|AqSbAcIbAyK~CyEzB_FrCsG`FqHnHuFzGqIvM{EbJ{MrXkHzLmEpGuGfIoLvKsI`GqNvGcIzBu`@`JuKbDgIzEmEvDmDvDoGlJiDhG}E|K}I|TcN`Ymi@v}@wFzJyCnGuYhq@gVbs@wLp^eDvHwBtDmDnEcaAncA}G`GyLzHyCnCwDbEcDrE}IfP{J~MyFbGuSlPiCjCcGpHuInMgHjNuFlMuCjIqL|^yCrHeDvG}CbFsDfFuB~BiaAb~@cEpCuKtEo`AlOaE?wEm@wk@qL{KsCmDmB{FcGsAiB}y@otA_EeFuBoBmBsAyGaDoLcFeEoAwDo@cFWeEH{GtA_J~DoHzFsStUah@hg@oB~AuOxOgE|F_HrL{DdJ_EjLyCvKyM`l@qDlKiCpGeD`HwmAl}BoElFgAh@WlBs@nCiBxCoBrBcBjA{C|@}@FsBhAy@PYGQa@S?yBxBq@\\aEzAgE|@uESk@kAmALiAmAcBw@iDmA}E_AmE_@_ITaJjC{EnCsKxHoFdCuEfAaG`@cYNgIo@sEgAafAkh@wP{I{CcCuGaHgcAcuAoGyHqGoFcmCovA{EoB{EkAeWaCeeB_Ks\\{Aw{D}DkIAuQj@g}BpMsq@jCa~BqK}K_AqNwBaJsBiUaGcCaAwJkCmNwCqFs@kJg@oi@yBsMuA_FsBkC_BqFuFi{BqdCiMaMcScOgzAq~@yM}Im|AyzAuCeB_g@sTgC{AeKwE_RsHuD}@Id@PnCHpE_F]cCFoD|AiANiHgAeDiBqBmB`@wGkEqCaEiEaCoD_ImOoCyC_DiBeC]cDX_DvA{BrBiLbO}h@xs@eIlJ_DxCuDrCuDzBoFzBkJhCkb@pGoI`AiGPsFGcE[qE}@eHeC}BkAsGaE_a@a]iC{AyGyCyFuAuDg@gVy@sMeBcI{BiGkCkToMmRkMgNoKcDyCyJaLib@aj@iEqEyHeGiGcDwGuBmDo@uF]uJRaGjA_GlB{EfCgIdG_JbKeEfGcDdGqG~MiFlOiF`QwNdh@mRbp@_Xf{@cCzGqGrNaHhK_EbEeFlEwjAbu@gFhCwSpFkHzDsFpFkCfDyC~EqBtE_EbLkNjg@_CfHcClGcMtWatD`sHkiBnqDolCdnFaMpVyErIiHlKaG`KoD`I_}@v}BiDdFmAhAsBnAaVpH}@FyKvC{A~@oQdFaEf@{Ca@aDuAyBeBsCuC_PeRcEwDsF{DyFeDsaEkbBwLyCsPoBgLSoFLgp@rH}a@bGoW`DgGlBwGvDcXdVc|@by@{D`Do}@ly@mWjVwI`G{CnAcEz@_dBzV{SvDoGzBqDdBkEfCqHtFgHzGiE`FcM`QuKtQaPvZoFhJaWl[_CxBuI`Lgo@fw@aVfY_G~EsBjAsHhCiFj@iZ`BsV`AgEf@wFtAyFzCgDlCoDnDiGhJex@hxAgGhKwJhNwJrJ{IbHk^hUyC~AqRrHsEx@oMv@kxAW}HMwPFqT[_DXyDbBas@~l@gDbDaAbA{LbT}[ja@wAbBsCtBaCr@yd@|Gk]D_f@eAa[PeFV_UlE}Br@aE~BoFpFoMlPyNzM{AzB_ArBqBnFcNld@au@dzBkIpUwG|ReL|]eUtu@aJlV}CxDsBdD[EoAsAcJmPqIcNem@w~@oEmFkG_GsGkEoH}CuIgBgG[sDDi\\tDaMJwJ{@sLmC_G_CiIsEkx@{k@wLyHuDmBoKkEwL{CyEu@cL{@}}B}GkEe@gGcBiF_CaEeCsHqGwC{CuGaJsOoX{DmFyL{NoBmDoAuCcDkJa@k@YKi@NoD~CwBlAmAd@wEz@yIAuFb@qV~EgD`@cG\\gJQiJqAeJiC_EeB{N{HoEqBuE}AsJyB{M_AoM\\eIhAeEdAsOpGwLfHiIfGwLtK_HhH_JnK_FrGsHnLkPbYeLbO{E~EaFfEmNdJuQjHoL`Dac@hGyMzCqIrDu]pQeIlDcGrBmHjBiL`B{CReMU_H}@qj@aK_G}BkBwAs@u@uIgMkC|NmAjJiAzKk@jHe@hJk@zWCnJNjYCbC]xFYdC{Gfg@cHeL",
+  "sources": [
+   {
+    "name": "Fintraffic / Valtakunnallisen liikenteen koontipalvelu (national GTFS feed)",
+    "url": "https://mobility.mobility-database.fintraffic.fi/en",
+    "licence": "CC BY 4.0"
+   },
+   {
+    "name": "Route geometry © OpenStreetMap contributors",
+    "url": "https://www.openstreetmap.org/copyright",
+    "licence": "ODbL 1.0"
+   },
+   {
+    "name": "Heights estimated from AWS Terrain Tiles; tunnels and bridges interpolated",
+    "url": "https://registry.opendata.aws/terrain-tiles/",
+    "licence": "open data, see source"
+   }
+  ],
+  "show": {
+   "stations": true,
+   "times": true,
+   "profile": true
+  }
+ },
+ "route": {
+  "lines": [
+   "q|fnJawdwCNh@iFfIcCkJgAqDaBeE}EvEmFfE}CdDwEhGiDjD_CrAuN`Gy@@mDvAoF{Tk@u@}FaCe@g@iAgMaDgb@sDyLeAsEmGgKmEqJoAeDqEgIsIgQ{CuLkMy[kG{Ni@c@iDt@oDJ_BKkCq@wBeAaCmB}AeB_FwHaHoFyHeE_IwCeJuBuES{@]kNaLqHgI_C}D{CsCaKgLoC{EoFsL}DsKgByGyBcKiHef@cCcLwD}M{FiPuAyEqA_GsAsKa@sE{@oSWqM[wHw@gLcBaMmCkMuAiFsCoOcBcI}]itAkDkM}H{WoPih@yMy^yHoRsE}IuDkGcDsEuIaJoFmE_Q{Lih@u]_OeMsEeFyEwG}EeIiP_ZaFkH_D}DeFkFcKmIkLaIiE{BeFiCmJoDaO_EaP}Bqd@mCySiC}HqAkRkE{NcEsK_E{K_GaL{IuLwLwS{TcWe[kG}GoE_EuGwEwEkC_MsEyHuAyC[}HKyHj@oE~@_HbC{UrNkMrGqLdEcGxA_JzAaK`AiEJaKIwJw@}MeCmJaDsF_CyOgIkQoHwOuE_T{DmWsBeJIiMP{a@fCoKe@sKwBoMuEiMsHmH}FeRyQ{DwCgHmD{HiBwC[gNGk^hBsXfDwKlB{VxFeMrB}Jl@qKCoDWgG{@kZyFgPyAmPu@i\\e@sMAic@dAqODuK[yNsAeL{BuIeC{IkD_DcBaEaCsEkDaIcHeSkVyDgEmGoF_KiFmIiCqIaAaEEmGXaDb@aItB_StHwGjBwNvCoKlA_Qr@oOD_KU{DYoDm@cCs@aA{@s@aA[aBCeBTeBf@{@`A[tAd@fAlA|AaI~CeL`J{TxByGjAsEjEiUwK}FgSqJwv@wZuMoH{HkFqxDgaDuRiQ_KcKeTaVapAe|AcLkLq{@sz@sOgPcMaOyRcWwJaNkUu^_}@{|AcUq_@}MaQoz@q}@yGqHaFyGwGwLoD_I{FoO}IiZoQgs@_@nA]vBMvAU|IqAfMc@zAy@r@cDLgCi@kB_AeYuW{XoSmHuGuD{DkH}IwCiEyRa\\kKsOk_@_d@iPyTaFuHcLgRaRc^{HyPoJaU_I{SoL_^}IqZcEiOm`@}~AgFoRqHwVcHySkG}PmKqWcKkU}Pe]sEkI{IoNgJ{LuSsU{NyQcPgUkJcOwHwM{IkPgG_MqSoc@uNsX_HuLkOeVgFoHaKwMcIeJoFoFwI{HkG_FqKgHoUoMyH_FqYgTcWqQwT{L{TuJ_VsHo\\aIkN{FmMqH}OeMy`@ya@{KcKuQkOgF{EcJiJ{UoXgFgFwFaFaGkEqHqEaHiD{L_FuKuFsNuJyHwG{KmLkEoFmKiOuS_\\cLyNyFiGcNkM_UgQyJeGkMqGyFmDwD{CkGiHyDgGuEgJWeBcAmD{GmY}GqTo@{@_BsF{CuIwGmNcFyH}CqDcD_DcH}E_W_KwK_HqIqHaSiTkI}G}RsL_HkF{EmE{JgLmIwLiHuLmEqGaH_J}HmIwIcIeMeKiKmHc[gS}OaMmKqJeJiJka@se@{NyN{OuLwWaP}FcF{D_EeIyKoFgJwP_^gJkOgo@wz@yRqVcMuMiNmLqJqGgVcNoKwHcNcMsIyJeF}GeHkKaDqFiIyOoEyKmDcLgAgE}CmOwAuJkBgQoBgVaC{TeD}VaCwOoGo]_E_RiEwP_HqU}FcP}BwFqIsPaFaIuC{D{\\q_@yJeMiPeWiHuM{IuQkKoVcGaPiAmDiAiGk@iEI}BDaCVgCj@aBt@w@`@I|@N`AjAbElK_BpDoAnBuBnEyCrH_FzP}@hBuAlAMd@RhEKrCwDhWiAfMU|GMbO[`G[nDcPnnAq@hFs@bIW|D]xJi@jXoArcAf@l@pALJn@YvMJtE]hAMhAc@v@FxHVBJe@HoEQ_CLiAZw@ZmQAyDyBk@rAogA`@cTt@uPbBiP`NsdA`BkN^}GRiR\\}H`BuNnCwQHmDQ{ClBgDv@mBhC{Jz@gChGmMCgA{@{Bk@w@eFoCmAuA_HqQaCqFkGwJaAg@aImJqGsFmI{EsR{GoBiAoHiGoFkGeCuDmF_K_FgMuDiMmBgIiAeGaCaPcBmPsAaVyAmv@gAmUiAyNeBqOs@kFqDaSsBcJkEmOoGsRyMk]mGmSyEkR{Nur@iCsKkCkKeHwUeJmWmIaSoEgJgD}FsG_KaDmEyK_M{GqFsDuBwD}A_RkF_E_BoF_DuHoGiD{D}DuFgF}I_MaV_FwIgPwVeHaJoFgG_IaHqKcGiIgC{E{@m[cAoIqAeI}C}CkBaG{EmGcHiFgHmKuQeGkM_Vel@yJeTqH_OoHkMmMcSkR}VkPuOeNaKuGuDsI}DeMmEgV_FmHcCqDkBcEuCmIiIiDuEmDwF}Uyd@aG}JaHmKiNiQyWsWqK{LwJwNuM{UwFkJyImL_I}IoaAgz@_PkP_VqZ}GqLcGoMaF{L}Ncc@cHiQeFcK{FqJiRiXaE{GsEeJcHwPqCgIoC}I}FyTiEaOyE}LyFcLmEqGuJoKqFiEoHiEyD{AkEkAyIoAiIYcGF_MhA{StD_H|@uK`@wEY{Di@yFwAsF}BgRyJgLoEiG}AeHmAcMiAaI]wFRqVzBgHP}CMwD]iDq@qEoAaIgDyDoCeJ{HkI}IsMsPaD{EiLwSaDeH_t@wcByDwIyJoSgGmKsIqMyEkGqMwN{JyIiKcHwGyCiDkAsVcH{SsIy_Asg@wEcBuEgAqFq@mNo@sMmBqDaAuIkDsJmG}LoKwMuJkJeEoWuHw@cAgF_FmDuGkFqMu@mAoBmBcBo@w@GqBP{@^yC`CiCpCa@x@eXbY{DbFcCxD{EjJgBnEyg@~wAkFnLcExGoFbHaL|I_D~AgBj@}D`AuGdAcvAbSsGr@_I\\eIQ}Ee@iJcBul@iNyK{AwMq@qMBoJf@cHx@iYzEcFViFGaIoAuC_AcFaCkD}BqViScLwIqImF_GqBuFo@}C?uW|A_D?qu@{FqGP{ElAqfAdd@}m@hVsLjHuE~DqEzE{KpPuG|MyCrHm\\h~@aOxa@c@dBsApDkCvFcDtFaGfIiX`ZwHdKqGjKkl@`cAgFjG}LlJwExBi^fLuG`D_RvLoHvDiH~B{InAoR?cdAs@yLD{s@dD_UfB{o@FkDc@cEqA_FaDuGsHoSuXoHyIeD}Cy`@i\\c\\{Yc]_`@}C{CqB{AcIcE}MqDe|@sHyNYqD`@wQMa^}B_IOyFd@cE|@gFlB}KtFgErAiBVgEP}KCaDRuHnAkBA_RdCaGd@sCA_K{@}LwBe_@eJc@c@kCm@cL_CYDuTaFgIm@qGRce@pFeH`@}D?aG[ag@gEsGBeIhAsIzCaG`BoCb@yGZeES_Ei@oS_FeVyHkb@oIcFcB}l@m[}EuCsC}B}D_E_EmFoRm[mHgKcKuK}ImG}HmDgGcBkScCaKkBcc@eFgI}AuFeByDmBqEsC{HcHoRmUkIsK{HuL_JkQaG}JeAsAsEiEkEiDwSmL_RcLeHmCiOqEuFkAsCOeDJcDf@sIdDqHfBmG^yGYcEs@gh@mNqCiAaF}CyD_D_EsEuDuFkEmIgCmGIk@oQal@cEmKoGiMoCgEsnA{bB}DiEgBcBuFyDyCiBcGmCmb@}PsBsAqHyCeEoAcm@kV}DeAmDWwDLmCb@qCz@iiCxhAmHxBcHp@if@V_FRsi@xD}eAzI{GLoFSaHiAuIqCun@iUsC}@c@@wGoAyDSeGPk]hG_CX{GBej@eHaE}@g\\mE}FqAg[uKcFeAuCa@e~@iG}JiAiJ_CmCaAgpAqi@mLoDcVgDwnAqMoD[YNm]aDewAeAaMx@_g@xFih@lDqF`AupAd`@yF`CcCzA}EtEkCdDkClEw~@lgB}BjFqA|DaMta@kDfKoDzI_FzJ{HrL{FtG_@LoAlAoc@fd@_EpDiE`DcFtC_HfCs`@zKe@h@in@lQs}@~`@iGbDeSjMaAJeBdA}EhBcIrAiGDqVkCih@eBWNycAyFiE{@uAk@eKiG_DgAmEm@cn@}Bq]nAwEn@eDnAuA|@eOzLwDfCaCnAwPvGcDdBuw@rl@oDnC_EzDaHzIqCtEuBzD}CzGmDnJqDxKoC`Kid@`iByJj]gDdKyH~SsFdNaIdQeElIcGxK}E`IgM~QyNrQ{^lb@eJlMsFvIiLjScHlNyKrWcIrTeG|Q{CbKaG`UiErQgGlYEr@}Fl[sFx\\sHdg@_ClNqE`U{DdPsDnMeHxSmGtOkGjMaFpIcHjK{IpKkI~HaHdFoMfHwEdByJhCuKpAkEL{Qs@mLyBgEsAiKwEiF{Ce[kUoNsHeLkE}LsCqLwAqLYkOd@{JhA_MzC_F|AgOjHoIpFcKxIoJrKyJbM{HdIkF|EyFvDiFfCuFvBqKlCqQdCqMt@uMQ{F{@qFsA{FkCoF}CyDqCgo@ej@}BwA}GeCuE_@mC?yAPmBp@k@o@S@{@lB_@f@qF|CoG`GgIhKgExE{a@x[iE|D{@lA{AzCmAhDyAzFaAzHUfDqBr_@k@~F_EpTcAdCIt@Nv@nBfAdAjBnB`L|AbFjBdDhFlH|BjF`A|Dn@|Dt@~JHpGIzb@HhHxAzb@~@|p@r@xR`Cb^V~GTpL@rKGrH}@v[QjQBbVIbMY`M_B~YSrI?bEPpGvArSRxEFxEGvEOfE_AfJk@fDw@zC{@jCcHtNeF|LaFfQqB|I{AdJgAbJm@`MIdIX`WWdJWdDi@vDcCfKbEfI`JbVl@~@v@b@~B?fBbADg@NYAaA|BbBv@a@DYo@_CeAoCw@~BMjBOn@@f@iBgAyB@eAq@{JgWmBiEwBsD_EuFaCiFqAsGoAgN}@kHo@qDsAuFkEvAyBvAsElHgBrEm@hCqAfIuDr^cB`L}@bDaAlCiG|Lu@nBqBnGs@zCeAbHc@fEmAhQiAxKwBvMaBnHmEdNyFhNgIbPoAjBmCnCyCnBwDjAwz@bO_EtAq}Ap~@wGbDiG`Ck^~KeDrAwEtCcFjE_h@dm@_G~FiFlEyGpEmIlEmIzCoEjAgLbBkKXwIUwM{AiI}AuNaEs`@mO}GyB{Ds@kG_@sDBwEZ}JnBiaA`U{Ir@kJQquAwK_P}AeHiBcCcAaFoC_QoLuHaDuCy@}GgAoJQmEZeBdAeFfAcK`Ew|Azt@wAAk\\rP}G`CoGhAwF\\aHGqSmBaJBsJdAyIxB}r@dX{OlIqBtAstAjeAuRvNsE|B{GjAecAdIsGI{Fw@ifAmYaNuEmsBky@uk@cQ{Fm@uBE{ERySrDaNbD}xA|XmmBb`@qEhAwObGgI`Cum@bNcHp@aJI_J}AyFsBsBgAyGyE}HqIsGaKoCmFwC_HgFaO_DqLyCuMwAeFiBeF_EaIyB_D{BaC_HmFcHeDoIgBmDI}D\\cFdBqe@t\\oIlDcItAyGPyCOaMoBaEYiDAoIr@kGIkAi@w@oA_@{BF{D^wAl@{@vB[p@~@PKH]?e@Ym@}@\\eBHm@b@i@`AkCxLqAhEs@`BkApB}EtF}EvDmHdE}G|BoEt@sRnAaFFoGe@sG}AaLwAwf@k@uDJkLQ_CYyCkAaBiA}DaEaD}FkAwC}@}CeCyLm@_F{@eLiAcXe@_Fw@eGkB_JyFoQ_BcEwHaPwfBwiD{Y}k@_BiCwTgd@uFcKsCcEaBgBeFyD_DcBiC_A}Bc@_Da@aH?_EfAwMlHqDl@_DMmD}@{CwBkCmCwCeFwAiDgBgGqCoLgBmFqFsJcDsCwBgAsCw@uCK{CXil@jJ}JdBkAb@iExBa|@ds@uIrGyBdAgCp@qEf@}H]gD_AiDgBuHiImIoMkk@_`AuFsGoBeBuEoCqDaAizBib@mx@wNySiEse@gIgC_AgQwD}DkAwDeBkFiDeG{EiGeGsFuGoEoGeGyJqf@m|@{D_GoDqEwD}DcDsCkDyBgEkBcJ}BiDe@aRkAgGDkGx@{ZlJsFnB{W~K_Dl@_HWsA]oDaB_DeCwCoDcDgGsKcUoF_JmDiE_EsDwCwBaG}CoDgAoGk@aE?kEVezArK{[nCmnAvIyFp@ih@|DwINoqF_z@qCSoDBuGj@uG`B}DjBkG`E_FrEwChDmKjPoBnCgDxD{BhBcF|C_DhAoDr@{CR}CG{Dm@gD_AyDqB}HgGmk@ah@mJiGiIqE}B}@gJuC{GoA}LgAkK@uvA`MsMv@}OvAqIB}DQcMsAy`C{a@eIo@{a@aByDRcHfAiJdD{e@vVaaBn|@aEfBmF`AmE@gBS}GcCeC_BcF}FaOoUyCmFsPe^qCsEcHcIcSgMyBwBsByC{CeHkBsGoI_d@qEoRsC{IyC}G_EiHcDoEkDoDcRyM_DiD{JwOoL{OaHcHkB}BgCmE_J}QcAnEEzAMr@?\\h@xDeAz@@l@p@C\\g@MoAD_EIc@?_AXgBn@sBsF_KkBsCkDqEiFqDiCsAiBYqCDgEzA{NfKoF`DeIvCcNvDoAh@mEbD}D~EaCbEaO~XaErIwBjFkFnO}z@joCmL|`@sOve@kErPoF~WuHf]kHhXaDlKsK~YyEzKaQf^kDjIoBpF_JdZcEbKcDxF{CzDyClCmBrAgP`JsN|GiNhE{KpEoh@zZqKxF_DbAgEVwEYkL}B}GQoD`@_F|AiFlCeEdDgExE}CzEgHfNeC~DsObOoFzFoClDi\\be@eG|JcB`DeEnJcM|ZsUxa@{DtIcEzLyLv`@uDtKyCdGwBdD{KlM_CtDmCzFmB|E{BfH{I``@gBjFgBhEaEtGoH~IaIxKcc@rz@qE`IcExGoCvDmDlEeKzKyJ|Hid@~Y}FnFeCdDqBlDyJxUeAtBqG|JuB|BuEzD{BtA_FbBmEl@aDD{CQyCm@ss@qTiEk@yCHcB^yDdBkCnBcMpNeO~LyN~KiMtHuElDa\\p_@aCzBoEhC{ElAkUjAcGjA_{@~[sFfBcXvGuFdCsKpGwEdBkCd@kBDwEW}S}CkEaA_G]oFh@yE~AgCzAmG|FkHtKqH|JeCpCuvAbxAox@tx@kDpC{BlAcFzAmEN}d@kDsKDcD`@aG~AwHjDqRnO}CvAeDr@yOvAqH~AiDhAgFhCuUhPgQnG_HzDwDbDgWv[}B~BqH~FgF~C{RpJwH|B}C`@gFi@oCoAkBeB}AqBoBkDgQaf@cOqb@kF_Q}CaNcI}c@}F}^uLct@cSijAwD_OqCcIgB}DkEyH}DsE{DmDuE_C_Eu@}DU}HxAk_@vIsK|AebAjEaJhAgPdDcBNoD?eHe@{~@sZsCs@kD[oFd@uDv@mvAlc@oCl@cH`@wEYcGcAwc@{MaEiCuDsDgFyHeFuGeDiDaDoCsx@ca@}KgJ}HiJ_EeGaj@y~@{@wB}DaM{xB_~HuKi_@kEyLgG{KiBoBqJaIol@g^__@wUkE}DsOaPshAekAyScTgDyCaFiCwCo@_DCyGx@a_AfQmJNgEo@{GuC_FyDuC}CqDkFaF{IsE}G{CuDaDwByDqB{IyD{GeF_DeDqEeGsCyEqGkMqc@s_A}FsLeDyFiKeMkVeX_EkC{Am@{Cm@gDEeC^cDfAcDvBka@je@kWvRsL`L}E|D_FxBqIl@qb@cAqJG_N^_CSuBk@}FeDwEiFuBeDyDoI}C}JiC}LoAoJmDg\\_B_JeBeHeH_WyD_PqHq_@uReeA{DyQmlBu}G}DuLwCsG_A{AkFwGqIwH_z@kq@qlBo~A_N{JeDwCq}@{s@mEqByBi@aCQ{YdATmGl@qFiEgHi@~Bx@tBHhEIiEy@uBh@_CxDvGc@~Dg@pIkn@rEaLd@uIe@wEqAaDeBqHoFwEaEiDuDgL_PmKmTwDgGyE}J}OeZ_\\u_@}F_GeVyXgCaCmF_D{CgAsCk@uDUsETwk@dOgR|FeL|AqSbAcIbAyK~CyEzB_FrCsG`FqHnHuFzGqIvM{EbJ{MrXkHzLmEpGuGfIoLvKsI`GqNvGcIzBu`@`JuKbDgIzEmEvDmDvDoGlJiDhG}E|K}I|TcN`Ymi@v}@wFzJyCnGuYhq@gVbs@wLp^eDvHwBtDmDnEcaAncA}G`GyLzHyCnCwDbEcDrE}IfP{J~MyFbGuSlPiCjCcGpHuInMgHjNuFlMuCjIqL|^yCrHeDvG}CbFsDfFuB~BiaAb~@cEpCuKtEo`AlOaE?wEm@wk@qL{KsCmDmB{FcGsAiB}y@otA_EeFuBoBmBsAyGaDoLcFeEoAwDo@cFWeEH{GtA_J~DoHzFsStUah@hg@oB~AuOxOgE|F_HrL{DdJ_EjLyCvKyM`l@qDlKiCpGeD`HwmAl}BoElFgAh@WlBs@nCiBxCoBrBcBjA{C|@}@FsBhAy@PYGQa@S?yBxBq@\\aEzAgE|@uESk@kAmALiAmAcBw@iDmA}E_AmE_@_ITaJjC{EnCsKxHoFdCuEfAaG`@cYNgIo@sEgAafAkh@wP{I{CcCuGaHgcAcuAoGyHqGoFcmCovA{EoB{EkAeWaCeeB_Ks\\{Aw{D}DkIAuQj@g}BpMsq@jCa~BqK}K_AqNwBaJsBiUaGcCaAwJkCmNwCqFs@kJg@oi@yBsMuA_FsBkC_BqFuFi{BqdCiMaMcScOgzAq~@yM}Im|AyzAuCeB_g@sTgC{AeKwE_RsHuD}@Id@PnCHpE_F]cCFoD|AiANiHgAeDiBqBmB`@wGkEqCaEiEaCoD_ImOoCyC_DiBeC]cDX_DvA{BrBiLbO}h@xs@eIlJ_DxCuDrCuDzBoFzBkJhCkb@pGoI`AiGPsFGcE[qE}@eHeC}BkAsGaE_a@a]iC{AyGyCyFuAuDg@gVy@sMeBcI{BiGkCkToMmRkMgNoKcDyCyJaLib@aj@iEqEyHeGiGcDwGuBmDo@uF]uJRaGjA_GlB{EfCgIdG_JbKeEfGcDdGqG~MiFlOiF`QwNdh@mRbp@_Xf{@cCzGqGrNaHhK_EbEeFlEwjAbu@gFhCwSpFkHzDsFpFkCfDyC~EqBtE_EbLkNjg@_CfHcClGcMtWatD`sHkiBnqDolCdnFaMpVyErIiHlKaG`KoD`I_}@v}BiDdFmAhAsBnAaVpH}@FyKvC{A~@oQdFaEf@{Ca@aDuAyBeBsCuC_PeRcEwDsF{DyFeDsaEkbBwLyCsPoBgLSoFLgp@rH}a@bGoW`DgGlBwGvDcXdVc|@by@{D`Do}@ly@mWjVwI`G{CnAcEz@_dBzV{SvDoGzBqDdBkEfCqHtFgHzGiE`FcM`QuKtQaPvZoFhJaWl[_CxBuI`Lgo@fw@aVfY_G~EsBjAsHhCiFj@iZ`BsV`AgEf@wFtAyFzCgDlCoDnDiGhJex@hxAgGhKwJhNwJrJ{IbHk^hUyC~AqRrHsEx@oMv@kxAW}HMwPFqT[_DXyDbBas@~l@gDbDaAbA{LbT}[ja@wAbBsCtBaCr@yd@|Gk]D_f@eAa[PeFV_UlE}Br@aE~BoFpFoMlPyNzM{AzB_ArBqBnFcNld@au@dzBkIpUwG|ReL|]eUtu@aJlV}CxDsBdD[EoAsAcJmPqIcNem@w~@oEmFkG_GsGkEoH}CuIgBgG[sDDi\\tDaMJwJ{@sLmC_G_CiIsEkx@{k@wLyHuDmBoKkEwL{CyEu@cL{@}}B}GkEe@gGcBiF_CaEeCsHqGwC{CuGaJsOoX{DmFyL{NoBmDoAuCcDkJa@k@YKi@NoD~CwBlAmAd@wEz@yIAuFb@qV~EgD`@cG\\gJQiJqAeJiC_EeB{N{HoEqBuE}AsJyB{M_AoM\\eIhAeEdAsOpGwLfHiIfGwLtK_HhH_JnK_FrGsHnLkPbYeLbO{E~EaFfEmNdJuQjHoL`Dac@hGyMzCqIrDu]pQeIlDcGrBmHjBiL`B{CReMU_H}@qj@aK_G}BkBwAs@u@uIgMkC|NmAjJiAzKk@jHe@hJk@zWCnJNjYCbC]xFYdC{Gfg@cHeL"
+  ]
+ },
+ "journey": {
+  "mode": "bus",
+  "country": "Finland",
+  "theme": "ivory",
+  "lettering": "grotesk",
+  "landscape": false,
+  "tripCount": 6,
+  "feedRouteId": "24519",
+  "feedRouteName": "Helsinki - Jyväskylä - Oulu",
+  "agencyName": "OnniBus"
+ }
+}

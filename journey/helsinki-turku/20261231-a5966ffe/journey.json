@@ -1,0 +1,76 @@
+{
+ "title": "Helsinki–Turku",
+ "subtitle": "Intercity coach · Finland",
+ "rail": {
+  "name": "Helsinki–Turku",
+  "number": "OB1",
+  "operator": "OnniBus (Onnibus.com Oy)",
+  "date": "2026-12-31",
+  "caption": "",
+  "silhouette": "none",
+  "variant": "OB1 by timetable (Helsinki - Turku), 3 trips in feed.",
+  "stations": [
+   {
+    "name": "Helsinki, linja-autoasema, Kamppi",
+    "lat": 60.16981,
+    "lon": 24.933418,
+    "km": 0.0,
+    "a": "15:50",
+    "d": "15:50"
+   },
+   {
+    "name": "Turku",
+    "lat": 60.456471,
+    "lon": 22.266585,
+    "km": 150.27,
+    "a": "17:49",
+    "d": "17:49"
+   }
+  ],
+  "distanceM": 165041,
+  "durationMin": 119,
+  "clock": "timetable",
+  "profile": null,
+  "profileBreaks": [],
+  "heights": "estimated",
+  "geometry": "{|fnJaxdwCXhAiFfIcCkJgAqDaBeE}EvEmFfE}CdDwEhGiDjD_CrAwU`KwBjDy@lBaHbMgL`RaEzF_JjJqC~EoGnQWxAO~Jc@n~@EvCMjBKv@iF`S}DjNkGlQgArDs@xDoDxY]M}@Lqa@~PLnCK~DqB`RK`BC~DLnP~Aj^LbGDzGGjIe@~Lc@vGy@fIqUzpBsE`b@cC`YyBf\\c@tNKhMZzSnBf]b@hMTdk@|A`v@nA|ZnE`r@|@~VRv\\Udx@BvXRbOp@lTbAzPfBpRnCfTxJzq@|BnRtAlOv@zKj@`Kh@tN`@pWDlMGjOOfK[pHs@hMm@xGiB~NuA`I_BfHaDzKaIfRqDfKuFjSmI`^{DvSmEz\\yBvMiVhpAiKhr@cCzLsG|WgC|MkAbI{AbPwBne@}AlT{AlNyCxTkAjLqAfSiA~[u@xJwAhL}EvUuArHo@lFc@xFsAdVa@~E{AvMaBlKkApFmF~R_DrJyFrNwEpJgHbLmCxCwL`KeBlBwCxDsD|FqF~K_EdKmG|RmDrNeCpNcBzMqAvO_BxXoAfQ}AdQ{ClXsChSmChPyLrm@aExUmGpc@iCtT}AlPu@zMOvEUdSa@lLy@hJuAbJaApEuHpYgE|SeBrHaDzKcD`JuDnIgOpXoA`DeB~F_CfLaEz]mAzIqBnLaKje@wJrk@yCdN_BrF}CfIoEdIyBtCmCjC_JhHoFdHaD~GmB`G_A|DkBpKuEfa@iFv]s@zFuAfOeBjVwA`LyBhLaApDiFdPyAhFqBvKm@zEy@`Ly@h[_AzL{@xGkC`Pm@hFuBnVaG``@gAzKi@zJUtJJj^e@`^?nLj@xYDzL_@vNqBnUk@tJQfGA~It@h`@~@fSvB~YpDt\\pAvNb@xLBbJa@`Nk@xHm@fFyHhd@{CfUeCxMwCzMkJpo@iGn[kBdMmBdQeA`NuBra@i@xHsEn^}@zMShJAlK\\pQ`A`ZTlLHvH?rXV|Rh@fMnIv|A`@vJJjJEjJYbKWlEkErj@{At\\y@za@B|_@ZpOl@rMv@jLbCzTjD|SzE~Rps@xhC`HzWlC|L|DrTnDxV~BbTbBtSzAhXfD`cAdEj{@`Af]R`TAfWK~Ik@lUWnGuAxR{@dIiAdIcDvQgLlf@eHj[}Ipd@sCjMqEdQqChJ{E`NaIlRiHjNqO~W_F|JqFrMsC~IqGzVgHr]oAjIoLtfA_WnzBqCdb@m@~P[jUCrT]v]k@lVeBvVmBdQeCdOsAhGeBpGsDzKcE|IoMvTeBhDiEpKsCfJgAfE_CfL{@bFyAxKiAdL_Dda@_AlJiC~PoA`HgDfNoA~DgD`JsEbJeBdCyF~GyR`PeEzEkEhGgGfKkEhJ{EdNsCfKqKjf@}DjOwDbM}FdPuCfHcEtImH|MiKpOoJxKw[tYyEzFuJfOiGxLmHpQeG|RoFhUcCnMsB`N}CdWqA`NsAzR{@jPq@nQuA|g@eArQcCtW{BbPwBrLgCfLoJp_@uBjKaDnSyA|Lm@xGw@bKq@tM}G~jBu@`PyAxTgFvi@oAtQaAzS[~KYfSAvSDfHv@v\\bApSf@hHxFpr@~Bl\\`Fx`ArAtTr@|IbCvV`E`ZhAdHvCtOnMrk@bGr[pCvPzCpTvArLlA|Nh@fL^lPBtJYh]CxPRvUt@z\\DlLGzJi@pReAjPgBvPeDdSiM~h@qb@xdBsG~XqC~M}D~V_CfRmBtRqHz_AyA~MoAbJy@jFsCfO_Kpa@mCvMwBnMqBbN}A|NgBnSaAtPiFnoAw@zYUz`@x@`_B`AxvAVjJz@rPn@|IhAbLjDhVpD`Q~AdGpB~GlCpH~Lf[lGfUrClN|ArJ|BzRvAlRd@`Kd@pSF|KCxH_F|oELh_@hBf}@dAtV|@fMz@rIx@zGhC|PtYnjBzAnLnAtLnAlMhAxN|@rNfAzVv@j_@HrNCrZOnN_@nPm@fQgFrkAeBt]_Dfk@iDjc@uCrWsExZ_DvPkErRqCvKiGpSyLd\\}DxLmGfVcF`XuAtJsC~V}@zKqI|qAgBbUmBvR{AfMkAnIyBvMaFzUaFvR_F`UwE`YyC~VmGbu@aD|V_CrNaF~UgHtXiJpa@kHn_@aFdZyEz\\qh@f}DoEj_@oC~Z_BrWeAbX{@tc@EjUDhOl@z]lEdxAj@v^Lxc@St^SnOaAv`@eBl`@gCf^yCnYuHji@wD~]oNteBqHdx@yA`Ry@`N_AjTg@fTo@ze@m@tXeAt]eBfa@wBd_@yGzcA}AtQqAbMiGvi@iAbMeBxW_A`SyDbrAk@lXO~UBbSNxLd@~Rj@zN|@xPxCla@rBb`@p@pQdBnp@|A|^`Cd^bItbAfAvQhBv_@fAf`@VnNVb^VfaBIbn@{@xbACnKHbSv@l_@tAb\\vA~b@f@pXf@zc@^tNb@pK`B|UrBlRnD|WvAhMx@|I~AxU`A|VTlJPr\\KfTk@pWsBfk@a@xVMz[a@vSk@|MuAzSq@dIkGxi@o@jHuAxSy@xRWrKQxNGtOPjTZnNf@fNfAnQ~BrXnInr@dArLz@hMz@`S^jNR|P?zRWtRk@jQgBxZuCbZsD|VsAjHgDxOuDfN_F`OkCtGmJ`T_DjIoCzI_DfMmBrJmC`Q{E|b@qEp\\sDtToFfX}CjQgDnW_BfQsApT_AhYYhRIjNQ|z@[bXm@vY_AlWe@tIgFnu@sAd_@_@h[CzOH~Ol@lb@@xKK~M[jN[jHmFh_Ay@lQe@nUAzVj@`ZlA|ZlCle@xCz`@xBhTrB|OvHhe@rCzSnCnYlD|g@`AjJ|AtLlDfStDzOpDvLrOpd@dHjUjIhZlJp_@nEfSnE|UhDfVtAxLhAdMzA~S|@lRb@dNZzTF~RCrTy@d_AIbSD|UPxQb@~Rz@bVhFvdAx@nU\\pQLzQArPUfT{@~YgBx^kA|OoAhLaCjOuD`P_EbM{E~KoH~McLjOyJvKw\\vZaMjOkH~KaIbOe]dx@sHrNmLvQqAnAsIlLWz@gBtBcFbFqLrH{BxBqEhHcD`Ha@dBWvBI`CFnCXpC|FlZVhDZrK?|DOpCc@dD}BxKKdBFjAtE`TpCpFVKpBsCj@|Av@nDr@mA@e@Mw@",
+  "sources": [
+   {
+    "name": "Fintraffic / Valtakunnallisen liikenteen koontipalvelu (national GTFS feed)",
+    "url": "https://mobility.mobility-database.fintraffic.fi/en",
+    "licence": "CC BY 4.0"
+   },
+   {
+    "name": "Route geometry © OpenStreetMap contributors",
+    "url": "https://www.openstreetmap.org/copyright",
+    "licence": "ODbL 1.0"
+   },
+   {
+    "name": "Heights estimated from AWS Terrain Tiles; tunnels and bridges interpolated",
+    "url": "https://registry.opendata.aws/terrain-tiles/",
+    "licence": "open data, see source"
+   }
+  ],
+  "show": {
+   "stations": true,
+   "times": true,
+   "profile": true
+  }
+ },
+ "route": {
+  "lines": [
+   "{|fnJaxdwCXhAiFfIcCkJgAqDaBeE}EvEmFfE}CdDwEhGiDjD_CrAwU`KwBjDy@lBaHbMgL`RaEzF_JjJqC~EoGnQWxAO~Jc@n~@EvCMjBKv@iF`S}DjNkGlQgArDs@xDoDxY]M}@Lqa@~PLnCK~DqB`RK`BC~DLnP~Aj^LbGDzGGjIe@~Lc@vGy@fIqUzpBsE`b@cC`YyBf\\c@tNKhMZzSnBf]b@hMTdk@|A`v@nA|ZnE`r@|@~VRv\\Udx@BvXRbOp@lTbAzPfBpRnCfTxJzq@|BnRtAlOv@zKj@`Kh@tN`@pWDlMGjOOfK[pHs@hMm@xGiB~NuA`I_BfHaDzKaIfRqDfKuFjSmI`^{DvSmEz\\yBvMiVhpAiKhr@cCzLsG|WgC|MkAbI{AbPwBne@}AlT{AlNyCxTkAjLqAfSiA~[u@xJwAhL}EvUuArHo@lFc@xFsAdVa@~E{AvMaBlKkApFmF~R_DrJyFrNwEpJgHbLmCxCwL`KeBlBwCxDsD|FqF~K_EdKmG|RmDrNeCpNcBzMqAvO_BxXoAfQ}AdQ{ClXsChSmChPyLrm@aExUmGpc@iCtT}AlPu@zMOvEUdSa@lLy@hJuAbJaApEuHpYgE|SeBrHaDzKcD`JuDnIgOpXoA`DeB~F_CfLaEz]mAzIqBnLaKje@wJrk@yCdN_BrF}CfIoEdIyBtCmCjC_JhHoFdHaD~GmB`G_A|DkBpKuEfa@iFv]s@zFuAfOeBjVwA`LyBhLaApDiFdPyAhFqBvKm@zEy@`Ly@h[_AzL{@xGkC`Pm@hFuBnVaG``@gAzKi@zJUtJJj^e@`^?nLj@xYDzL_@vNqBnUk@tJQfGA~It@h`@~@fSvB~YpDt\\pAvNb@xLBbJa@`Nk@xHm@fFyHhd@{CfUeCxMwCzMkJpo@iGn[kBdMmBdQeA`NuBra@i@xHsEn^}@zMShJAlK\\pQ`A`ZTlLHvH?rXV|Rh@fMnIv|A`@vJJjJEjJYbKWlEkErj@{At\\y@za@B|_@ZpOl@rMv@jLbCzTjD|SzE~Rps@xhC`HzWlC|L|DrTnDxV~BbTbBtSzAhXfD`cAdEj{@`Af]R`TAfWK~Ik@lUWnGuAxR{@dIiAdIcDvQgLlf@eHj[}Ipd@sCjMqEdQqChJ{E`NaIlRiHjNqO~W_F|JqFrMsC~IqGzVgHr]oAjIoLtfA_WnzBqCdb@m@~P[jUCrT]v]k@lVeBvVmBdQeCdOsAhGeBpGsDzKcE|IoMvTeBhDiEpKsCfJgAfE_CfL{@bFyAxKiAdL_Dda@_AlJiC~PoA`HgDfNoA~DgD`JsEbJeBdCyF~GyR`PeEzEkEhGgGfKkEhJ{EdNsCfKqKjf@}DjOwDbM}FdPuCfHcEtImH|MiKpOoJxKw[tYyEzFuJfOiGxLmHpQeG|RoFhUcCnMsB`N}CdWqA`NsAzR{@jPq@nQuA|g@eArQcCtW{BbPwBrLgCfLoJp_@uBjKaDnSyA|Lm@xGw@bKq@tM}G~jBu@`PyAxTgFvi@oAtQaAzS[~KYfSAvSDfHv@v\\bApSf@hHxFpr@~Bl\\`Fx`ArAtTr@|IbCvV`E`ZhAdHvCtOnMrk@bGr[pCvPzCpTvArLlA|Nh@fL^lPBtJYh]CxPRvUt@z\\DlLGzJi@pReAjPgBvPeDdSiM~h@qb@xdBsG~XqC~M}D~V_CfRmBtRqHz_AyA~MoAbJy@jFsCfO_Kpa@mCvMwBnMqBbN}A|NgBnSaAtPiFnoAw@zYUz`@x@`_B`AxvAVjJz@rPn@|IhAbLjDhVpD`Q~AdGpB~GlCpH~Lf[lGfUrClN|ArJ|BzRvAlRd@`Kd@pSF|KCxH_F|oELh_@hBf}@dAtV|@fMz@rIx@zGhC|PtYnjBzAnLnAtLnAlMhAxN|@rNfAzVv@j_@HrNCrZOnN_@nPm@fQgFrkAeBt]_Dfk@iDjc@uCrWsExZ_DvPkErRqCvKiGpSyLd\\}DxLmGfVcF`XuAtJsC~V}@zKqI|qAgBbUmBvR{AfMkAnIyBvMaFzUaFvR_F`UwE`YyC~VmGbu@aD|V_CrNaF~UgHtXiJpa@kHn_@aFdZyEz\\qh@f}DoEj_@oC~Z_BrWeAbX{@tc@EjUDhOl@z]lEdxAj@v^Lxc@St^SnOaAv`@eBl`@gCf^yCnYuHji@wD~]oNteBqHdx@yA`Ry@`N_AjTg@fTo@ze@m@tXeAt]eBfa@wBd_@yGzcA}AtQqAbMiGvi@iAbMeBxW_A`SyDbrAk@lXO~UBbSNxLd@~Rj@zN|@xPxCla@rBb`@p@pQdBnp@|A|^`Cd^bItbAfAvQhBv_@fAf`@VnNVb^VfaBIbn@{@xbACnKHbSv@l_@tAb\\vA~b@f@pXf@zc@^tNb@pK`B|UrBlRnD|WvAhMx@|I~AxU`A|VTlJPr\\KfTk@pWsBfk@a@xVMz[a@vSk@|MuAzSq@dIkGxi@o@jHuAxSy@xRWrKQxNGtOPjTZnNf@fNfAnQ~BrXnInr@dArLz@hMz@`S^jNR|P?zRWtRk@jQgBxZuCbZsD|VsAjHgDxOuDfN_F`OkCtGmJ`T_DjIoCzI_DfMmBrJmC`Q{E|b@qEp\\sDtToFfX}CjQgDnW_BfQsApT_AhYYhRIjNQ|z@[bXm@vY_AlWe@tIgFnu@sAd_@_@h[CzOH~Ol@lb@@xKK~M[jN[jHmFh_Ay@lQe@nUAzVj@`ZlA|ZlCle@xCz`@xBhTrB|OvHhe@rCzSnCnYlD|g@`AjJ|AtLlDfStDzOpDvLrOpd@dHjUjIhZlJp_@nEfSnE|UhDfVtAxLhAdMzA~S|@lRb@dNZzTF~RCrTy@d_AIbSD|UPxQb@~Rz@bVhFvdAx@nU\\pQLzQArPUfT{@~YgBx^kA|OoAhLaCjOuD`P_EbM{E~KoH~McLjOyJvKw\\vZaMjOkH~KaIbOe]dx@sHrNmLvQqAnAsIlLWz@gBtBcFbFqLrH{BxBqEhHcD`Ha@dBWvBI`CFnCXpC|FlZVhDZrK?|DOpCc@dD}BxKKdBFjAtE`TpCpFVKpBsCj@|Av@nDr@mA@e@Mw@"
+  ]
+ },
+ "journey": {
+  "mode": "bus",
+  "country": "Finland",
+  "theme": "ivory",
+  "lettering": "didone",
+  "landscape": true,
+  "tripCount": 3,
+  "feedRouteId": "24572",
+  "feedRouteName": "Helsinki - Turku",
+  "agencyName": "OnniBus"
+ }
+}

@@ -1,0 +1,164 @@
+{
+ "title": "Helsinki–Kuopio",
+ "subtitle": "Intercity coach · Finland",
+ "rail": {
+  "name": "Helsinki–Kuopio",
+  "number": "OB5",
+  "operator": "OnniBus (Onnibus.com Oy)",
+  "date": "2026-12-31",
+  "caption": "",
+  "silhouette": "none",
+  "variant": "OB5 by timetable (Helsinki - Kuopio), 17 trips in feed.",
+  "stations": [
+   {
+    "name": "Helsinki, linja-autoasema, Kamppi",
+    "lat": 60.169791,
+    "lon": 24.933365,
+    "km": 0.0,
+    "a": "09:30",
+    "d": "09:30"
+   },
+   {
+    "name": "Paavalinkirkko",
+    "lat": 60.19922,
+    "lon": 24.96206,
+    "km": 3.64,
+    "a": "09:42",
+    "d": "09:42"
+   },
+   {
+    "name": "Viikki",
+    "lat": 60.22872,
+    "lon": 25.01358,
+    "km": 7.98,
+    "a": "09:50",
+    "d": "09:50"
+   },
+   {
+    "name": "Lahti Matkakeskus",
+    "lat": 60.976946,
+    "lon": 25.658768,
+    "km": 98.32,
+    "a": "11:00",
+    "d": "11:05"
+   },
+   {
+    "name": "Kuortti th",
+    "lat": 61.417988,
+    "lon": 26.432,
+    "km": 162.52,
+    "a": "11:50",
+    "d": "11:50"
+   },
+   {
+    "name": "Vihantasalmi",
+    "lat": 61.441273,
+    "lon": 26.678491,
+    "km": 175.88,
+    "a": "12:00",
+    "d": "12:00"
+   },
+   {
+    "name": "Mikkeli laituri 7",
+    "lat": 61.687557,
+    "lon": 27.277325,
+    "km": 217.77,
+    "a": "12:35",
+    "d": "12:45"
+   },
+   {
+    "name": "Vehmaa th ramppi P",
+    "lat": 61.897551,
+    "lon": 27.803365,
+    "km": 253.96,
+    "a": "13:15",
+    "d": "13:15"
+   },
+   {
+    "name": "Joroinen liittymä, valtatie 5",
+    "lat": 62.176741,
+    "lon": 27.844817,
+    "km": 285.08,
+    "a": "13:40",
+    "d": "13:40"
+   },
+   {
+    "name": "Varkaus, Matkakeskus",
+    "lat": 62.312592,
+    "lon": 27.874369,
+    "km": 300.27,
+    "a": "13:55",
+    "d": "14:00"
+   },
+   {
+    "name": "Leppävirta Sorsakoski th",
+    "lat": 62.494819,
+    "lon": 27.75877,
+    "km": 321.39,
+    "a": "14:20",
+    "d": "14:20"
+   },
+   {
+    "name": "Leväsen ramppi P",
+    "lat": 62.861458,
+    "lon": 27.619845,
+    "km": 362.77,
+    "a": "14:50",
+    "d": "14:50"
+   },
+   {
+    "name": "Linja-autoasema saapuvat",
+    "lat": 62.898151,
+    "lon": 27.679339,
+    "km": 367.84,
+    "a": "15:00",
+    "d": "15:00"
+   }
+  ],
+  "distanceM": 403999,
+  "durationMin": 330,
+  "clock": "timetable",
+  "profile": null,
+  "profileBreaks": [],
+  "heights": "estimated",
+  "geometry": "w|fnJwwdwCT~@iFfIcCkJgAqDaBeE}EvEmFfE}CdDwEhGiDjD_CrAuN`Gy@@mDvAoF{Tk@u@}FaCe@g@iAgMaDgb@sDyLeAsEmGgKmEqJoAeDqEgIsIgQ{CuLkMy[kG{Ni@c@iDt@oDJ_BKkCq@wBeAaCmB}AeB_FwHaHoFyHeE_IwCeJuBuES{@]kNaLqHgI_C}D{CsCaKgLoC{EoFsL}DsKgByGyBcKiHef@cCcLwD}M{FiPuAyEqA_GsAsKa@sE{@oSWqM[wHw@gLcBaMmCkMuAiFsCoOcBcI}]itAkDkM}H{WoPih@yMy^yHoRsE}IuDkGcDsEuIaJoFmE_Q{Lih@u]_OeMsEeFyEwG}EeIiP_ZaFkH_D}DeFkFcKmIkLaIiE{BeFiCmJoDaO_EaP}Bqd@mCySiC}HqAkRkE{NcEsK_E{K_GaL{IuLwLwS{TcWe[kG}GoE_EuGwEwEkC_MsEyHuAyC[}HKyHj@oE~@_HbC{UrNkMrGqLdEcGxA_JzAaK`AiEJaKIwJw@}MeCmJaDsF_CyOgIkQoHwOuE_T{DmWsBeJIiMP{a@fCoKe@sKwBoMuEiMsHmH}FeRyQ{DwCgHmD{HiBwC[gNGk^hBsXfDwKlB{VxFeMrB}Jl@qKCoDWgG{@kZyFgPyAmPu@i\\e@sMAic@dAqODuK[yNsAeL{BuIeC{IkD_DcBaEaCsEkDaIcHeSkVyDgEmGoF_KiFmIiCqIaAaEEmGXaDb@aItB_StHwGjBwNvCoKlA_Qr@oOD_KU{DYoDm@cCs@aA{@s@aA[aBCeBTeBf@{@`A[tAd@fAlA|AaI~CeL`J{TxByGjAsEjEiUwK}FgSqJwv@wZuMoH{HkFqxDgaDuRiQ_KcKeTaVapAe|AcLkLq{@sz@sOgPcMaOyRcWwJaNkUu^_}@{|AcUq_@}MaQoz@q}@yGqHaFyGwGwLoD_I{FoO}IiZoQgs@_@nA]vBMvAU|IqAfMc@zAy@r@cDLgCi@kB_AeYuW{XoSmHuGuD{DkH}IwCiEyRa\\kKsOk_@_d@iPyTaFuHcLgRaRc^{HyPoJaU_I{SoL_^}IqZcEiOm`@}~AgFoRqHwVcHySkG}PmKqWcKkU}Pe]sEkI{IoNgJ{LuSsU{NyQcPgUkJcOwHwM{IkPgG_MqSoc@uNsX_HuLkOeVgFoHaKwMcIeJoFoFwI{HkG_FqKgHoUoMyH_FqYgTcWqQwT{L{TuJ_VsHo\\aIkN{FmMqH}OeMy`@ya@{KcKuQkOgF{EcJiJ{UoXgFgFwFaFaGkEqHqEaHiD{L_FuKuFsNuJyHwG{KmLkEoFmKiOuS_\\cLyNyFiGcNkM_UgQyJeGkMqGyFmDwD{CkGiHyDgGuEgJWeBcAmD{GmY}GqTo@{@_BsF{CuIwGmNcFyH}CqDcD_DcH}E_W_KwK_HqIqHaSiTkI}G}RsL_HkF{EmE{JgLmIwLiHuLmEqGaH_J}HmIwIcIeMeKiKmHc[gS}OaMmKqJeJiJka@se@{NyN{OuLwWaP}FcF{D_EeIyKoFgJwP_^gJkOgo@wz@yRqVcMuMiNmLqJqGgVcNoKwHcNcMsIyJeF}GeHkKaDqFiIyOoEyKmDcLgAgE}CmOwAuJkBgQoBgVaC{TeD}VaCwOoGo]_E_RiEwP_HqU}FcP}BwFqIsPaFaIuC{D{\\q_@yJeMiPeWiHuM{IuQkKoVcGaPiAmDiAiGk@iEI}BDaCVgCj@aBt@w@`@I|@N`AjAbElK_BpDoAnBuBnEyCrH_FzP}@hBuAlAMd@RhEKrCwDhWiAfMU|GMbO[`G[nDcPnnAq@hFs@bIW|D]xJi@jXoArcAf@l@pALJn@YvMJtE]hAMhAc@v@FxHVBJe@HoEQ_CLiAZw@ZmQAyDyBk@rAogA`@cTt@uPbBiP`NsdA`BkN^}GRiR\\}H`BuNnCwQHmDQ{ClBgDv@mBhC{Jz@gChGmMCgA{@{Bk@w@eFoCmAuA_HqQaCqFkGwJaAg@aImJqGsFmI{EsR{GoBiAoHiGoFkGeCuDmF_K_FgMuDiMmBgIiAeGaCaPcBmPsAaVyAmv@gAmUiAyNeBqOs@kFqDaSsBcJkEmOoGsRyMk]mGmSyEkR{Nur@iCsKkCkKeHwUeJmWmIaSoEgJgD}FsG_KaDmEyK_M{GqFsDuBwD}A_RkF_E_BoF_DuHoGiD{D}DuFgF}I_MaV_FwIgPwVeHaJoFgG_IaHqKcGiIgC{E{@m[cAoIqAeI}C}CkBaG{EmGcHiFgHmKuQeGkM_Vel@yJeTqH_OoHkMmMcSkR}VkPuOeNaKuGuDsI}DeMmEgV_FmHcCqDkBcEuCmIiIiDuEmDwF}Uyd@aG}JaHmKiNiQyWsWqK{LwJwNuM{UwFkJyImL_I}IoaAgz@_PkP_VqZ}GqLcGoMaF{L}Ncc@cHiQeFcK{FqJiRiXaE{GsEeJcHwPqCgIoC}I}FyTiEaOyE}LyFcLmEqGuJoKqFiEoHiEyD{AkEkAyIoAiIYcGF_MhA{StD_H|@uK`@wEY{Di@yFwAsF}BgRyJgLoEiG}AeHmAcMiAaI]wFRqVzBgHP}CMwD]iDq@qEoAaIgDyDoCeJ{HkI}IsMsPaD{EiLwSaDeH_t@wcByDwIyJoSgGmKyEqHsIkLqMwN{JyIiKcHwGyC}[oJ{SsIy_Asg@wEcBuEgAqFq@mNo@aGs@qEy@kJwC{CuAsJmG}LoKwMuJkJeEoWuHyHuDaHyDgEaDi_Asy@aLoLuCaEeF}IuDwImCyHmC{JwD_QWa@_qAqcHiA}FiFyT{DkMiD_JkD}H{HgNiJwLiW}WcCcDuDyGgBeEkBkFcB}FsA{FoUqhAyCcM_EiOgP{h@sHyWaIw\\kQcw@yNgm@aImWcm@mbBwFgQuGkViEqRcDoQ_DsSoCyTaC{VyA}R{AyXgB_d@iAsQkBqRoByNiB_L}D_SsC{L{EmPkBuFeFyLaE}H}E{HiPkSuIwL{CsFwEmKwD}JgBqGcCeK_FmWkBiOsBaUuAqZYg]Emu@Y}R}@iWaAqM{A}SwEg^uPkfAyFa\\sBiJ{BsIgDwKaD{IqGiN_QkZ{DwIoDiJyFyRyJqc@aCkJgGmRwDgJyVaf@wDgIcHoQcE_N_CeJ_EeRA{Aw@oGWsDIyDBqD_@sDc@qAsAmB_@gA}B{NmAkKgCoOgCoMcDiNoC}JyEuNoMg^mC_JoEuPcIo`@cg@wgCoA}HaAkIm@mI_@mHUaPdCk}ChBsl@Icn@jAwpAzDw}B^myA~Ac~AVkM|@uYjCei@d@uMRwMFaOKkOUgMmCc_As@{]GmKCajAIuH[sLaAeRsAiNmCkRyDiQmDkLoBaFqCuGqPu]uEwKmCiHaBiF_Qut@iDkMeEyMgRej@uIwTaG_MwFwJgm@i|@sFkI}GoLwGcNoCsGcF_NwPci@}EeMqFeKoP}V{E_JiBcEmCgHyDiMuXghAcFoP}EiMoFqK_o@ygAwPo\\cVcb@kGcK{Wa`@ePkWkGkMcFyM_CuHcF_Su\\cfBsXqqA_Myq@oJcl@}B}KsEiRqVqz@s^wwAkEaTeBuKoBkPuQ{pBoBoNeCqMsAyFmDsLaBuEqmAizCkGwPsJu[kIs]a~@yjEqCeL_BkFkF}MmDoH_BoCoIcLsD_EwMiPuC{EgEeJgCuH}Ik\\sJg\\g^gkA_CoIwEqNcFyJmJuN{FkFyFqCyDy@gCQiQXwQm@gE]oCi@{FmCcD}CsBiCw\\eg@wPeSeD_DiMcIcE{CeLmL}ImHgJwJqIuLsFyGwC{BmBcA}OeGgEiC_GkGoBuC{DwHoCsH_AiDwBeKkBsKo@eFgBcTcAcW_AiPiAeNgCmTmBqLwCaO_H_XsCuMkEcYcBiQaGyz@mBsRiGmi@uBqVm@mJ}Ak[YaMC_OViMj@}Jp@eItC_Yn@kKNgFLyOCkcAOmSOmF{@cQw@{KiB}NqE{UqG_XaDwP}B_SaHqv@}@aH}@oFyD{OaBoEiB_EcRgYiHmMeJmNuEgGsFqFyIsHqFcGiBmCcBkDgCaHaAqDu@aDwA_Jo@_G{@sLmJ}bByBs]yA{ZcAsMy@}GAkCRqA^o@n@c@`Bo@^Cj@`@b@xAZhBgEhDkBbAcJpAcBn@wB~AeC_Fg@oHw@}BgFgHcEyBBw@M_@uEyBYPI|AvCvAh@Ay@xMrFdCr@sIPeEDkPMkC`@_B`@{@jE_FtAkAzB]HrEM`CKn@_@n@UNm@GgAs@{B{EqCaIuAkFiAkF}AcLqE}f@cA}HqBuL}BkJeDkKyCaIiE_IgDqEwMiLuIkImCoDgCsEgC_G}BaHeZq~@kCkHkDaH{F_I_TcS{K}MiFaIqGgLaD{G}EsLkGwQeGuToIu_@yMop@aG}VaH{V}Lm`@iDcM{FmWqF{ZiBmMmCkUsBwUeAcOsAaXs@kUcAyd@_A}TaB}WaCqXgC{T{B{OeRwhAwGgb@sCqUoCyZuBe^m@qQa@cS[y`@@kd@MiPa@iRuAs]_@_H}Bg[}CoYoEw[aD_R{H{^uE_WgCsPsCiUaBsQ}B}\\oLetCeAsRkAePwCcZyCmUuAeJwFmZcDoN_GcTcFkO{GsPqJoRuEoH}JmMwJoJwIcGcDeB_JmDeMmCiXeAk{@yImw@qIoJ_BmHiBgDoA_I}DyIwFaM{K{JyL{HeL_H_MaLsWiz@{`Csm@s{AsIqToIgVcEoNcvBafIkfC{wJq^esAcDgKmB_FaHqOqH{LsIgKwEgEoWeSe@u@kD{CaBqB{D_GwC_BoJ`AgGBipBqRcKqAeH[kFNeeArLuLr@st@{AwQKkjDxK{mDnHkEPiFp@q[~IsEz@oE^{eCV}DQw_BkX_HkBgB{@o_Acj@k]cRqfBsv@_xBu`AujBma@uFe@iHAqyEvUeQCuPiAwJeBiMsDuIuDsHgEwEcFoAgBaAeBmGqNc@e@aCsA}F_@aEwBwEoDiPeQgMmLgMqIsGqCwHmBwYwEsCu@sC_AsGeDcIgGoIcJsSqWwoAeaBwOcSsEmFuO}NcHuE{GcDyGeCwHmBoGaAoGc@wFEoGNaFd@uIzAqF|AyM~FcMhIqzAlqAcc@r^{JbGoHdDiMjDiGz@}I^yGGsIaAaGcByEwBiGqEmRwSuFuEcFiCcDcAwG{@uC?aDRaFfAyDdBsCnBkFpFk^lc@uDfDsClBwDfByJdDcHZuEeAg@?{@b@kByKsAqGcEoO{D{I{IqOy@iC{GaZi@iEiG`VlAfCxA{FHo@As@I[UIY`AJhBgAxDy@gBwGnVoGtZoKre@rCxGj@bBbAhEjCpPpAdNsAdBuAzCsHzTYnA{OzZwG~KeHfKgZn`@oSl\\cGpIwGpHgGbFaEhC{FlC{GpBcGz@u]pDsEx@oE~Awi@`YsKtHsKbJwHrFiChAwF`BkFl@qFNgn@XgfAjAkI[oCm@kGoBoF}CqDqCk_A}`A_EgDqKaH}DaBeIoBmGk@uEOuFFaFZ_Gz@cKfDeGbDak@b^_v@|^uUhM_NfIiErDuB~BgHpJy}@pvA{EjHeGxH{E`EkGxDeJdCw^~E_EfBgFdD{C`D{HjJkQ~UsPfTsCrBeBhAqEfByh@hKem@zN}JbEyFfFuEpGuBvDuCfGuHnSoFzP}BtIoOns@kE`UoAzJu@nIeF`x@g@bGyB`QgBbJkC`Kqb@zgAuIbTmGtSoLdh@uN~k@{Pbu@_R|t@iHjWaJpXsFfNeF|KiY`i@kJlXiK~[iC~IuBtJ}Fb[yC|L_BrF}IrT{IdQqFzI{CrDqBbBiDpBaDpAwg@dRoFhAuDByC_@kEqAoJuDiE{@oBQuAFcFjAcFtDyCzDmAtBqCbH_F`QqClIeBbDaCxCmCrBsU~NyFtFwGpHoDdDcE|B{Ep@kEm@sD}AgEmC{E_BiDUa\\j@_OKsCUaHkAyEcB}F}CmDiCcE{DaGoHsEuHwGcNaFcMeFyNgCkFcCuDaCwC{C{B}IaD}E_@cGE}wAfJyBl@{CzA{EbEyo@~n@{HhHgDzBoDnAgs@`Rs|Abb@sDxAcBdAsFvEcFvHcaAbnBkD~FgFbGmExCg[`Nye@bUaF~AePrHsIdC_Er@kLfAyHBuKy@mLeCgIoCoCqAoGkDwi@}]}y@_j@eN}J}M{H}KeEyMcCqJq@cLTaI`A}LtC_KxE}N`IoInD}KhDsHfB_NhBuLt@iPGgJg@wRcDqN}DaOaGyKgGuO{KmQ}NaQaKkO{F}OkDyMeA_y@uBmNyBkLmDeGwCwM_JoLiLoHmJqRuZaEwFmGeGcKqGqGcBuHs@}HR_HlAaMlFeGtBqJbC_`AzM_G@}B[{Ai@yDaCyAuAiDqEuDqH_M{]aBaE}CkGcB_C}BeCkCkBsJmEuEuAwE}@wJUqGz@mTvHmFJkI}A}AJu@\\gElDoAf@qCTwM{@gN}CsNkEoF{BcFmCcCsBgBiBkEmGwEiKsJaXaD{G}BwD}FsHoH_GwDqBmFsAoHgA_F_BmD_CgEwEgBuCqBiEkBuFaIgYeHgT}Ny]sC}HuBaIwD{Xm@_DgM|KQsA@y@Jq@x@kBrCsDyBkq@kBmUvIgChBqAp@cAlDkHJsC\\iENMbAf@jAS",
+  "sources": [
+   {
+    "name": "Fintraffic / Valtakunnallisen liikenteen koontipalvelu (national GTFS feed)",
+    "url": "https://mobility.mobility-database.fintraffic.fi/en",
+    "licence": "CC BY 4.0"
+   },
+   {
+    "name": "Route geometry © OpenStreetMap contributors",
+    "url": "https://www.openstreetmap.org/copyright",
+    "licence": "ODbL 1.0"
+   },
+   {
+    "name": "Heights estimated from AWS Terrain Tiles; tunnels and bridges interpolated",
+    "url": "https://registry.opendata.aws/terrain-tiles/",
+    "licence": "open data, see source"
+   }
+  ],
+  "show": {
+   "stations": true,
+   "times": true,
+   "profile": true
+  }
+ },
+ "route": {
+  "lines": [
+   "w|fnJwwdwCT~@iFfIcCkJgAqDaBeE}EvEmFfE}CdDwEhGiDjD_CrAuN`Gy@@mDvAoF{Tk@u@}FaCe@g@iAgMaDgb@sDyLeAsEmGgKmEqJoAeDqEgIsIgQ{CuLkMy[kG{Ni@c@iDt@oDJ_BKkCq@wBeAaCmB}AeB_FwHaHoFyHeE_IwCeJuBuES{@]kNaLqHgI_C}D{CsCaKgLoC{EoFsL}DsKgByGyBcKiHef@cCcLwD}M{FiPuAyEqA_GsAsKa@sE{@oSWqM[wHw@gLcBaMmCkMuAiFsCoOcBcI}]itAkDkM}H{WoPih@yMy^yHoRsE}IuDkGcDsEuIaJoFmE_Q{Lih@u]_OeMsEeFyEwG}EeIiP_ZaFkH_D}DeFkFcKmIkLaIiE{BeFiCmJoDaO_EaP}Bqd@mCySiC}HqAkRkE{NcEsK_E{K_GaL{IuLwLwS{TcWe[kG}GoE_EuGwEwEkC_MsEyHuAyC[}HKyHj@oE~@_HbC{UrNkMrGqLdEcGxA_JzAaK`AiEJaKIwJw@}MeCmJaDsF_CyOgIkQoHwOuE_T{DmWsBeJIiMP{a@fCoKe@sKwBoMuEiMsHmH}FeRyQ{DwCgHmD{HiBwC[gNGk^hBsXfDwKlB{VxFeMrB}Jl@qKCoDWgG{@kZyFgPyAmPu@i\\e@sMAic@dAqODuK[yNsAeL{BuIeC{IkD_DcBaEaCsEkDaIcHeSkVyDgEmGoF_KiFmIiCqIaAaEEmGXaDb@aItB_StHwGjBwNvCoKlA_Qr@oOD_KU{DYoDm@cCs@aA{@s@aA[aBCeBTeBf@{@`A[tAd@fAlA|AaI~CeL`J{TxByGjAsEjEiUwK}FgSqJwv@wZuMoH{HkFqxDgaDuRiQ_KcKeTaVapAe|AcLkLq{@sz@sOgPcMaOyRcWwJaNkUu^_}@{|AcUq_@}MaQoz@q}@yGqHaFyGwGwLoD_I{FoO}IiZoQgs@_@nA]vBMvAU|IqAfMc@zAy@r@cDLgCi@kB_AeYuW{XoSmHuGuD{DkH}IwCiEyRa\\kKsOk_@_d@iPyTaFuHcLgRaRc^{HyPoJaU_I{SoL_^}IqZcEiOm`@}~AgFoRqHwVcHySkG}PmKqWcKkU}Pe]sEkI{IoNgJ{LuSsU{NyQcPgUkJcOwHwM{IkPgG_MqSoc@uNsX_HuLkOeVgFoHaKwMcIeJoFoFwI{HkG_FqKgHoUoMyH_FqYgTcWqQwT{L{TuJ_VsHo\\aIkN{FmMqH}OeMy`@ya@{KcKuQkOgF{EcJiJ{UoXgFgFwFaFaGkEqHqEaHiD{L_FuKuFsNuJyHwG{KmLkEoFmKiOuS_\\cLyNyFiGcNkM_UgQyJeGkMqGyFmDwD{CkGiHyDgGuEgJWeBcAmD{GmY}GqTo@{@_BsF{CuIwGmNcFyH}CqDcD_DcH}E_W_KwK_HqIqHaSiTkI}G}RsL_HkF{EmE{JgLmIwLiHuLmEqGaH_J}HmIwIcIeMeKiKmHc[gS}OaMmKqJeJiJka@se@{NyN{OuLwWaP}FcF{D_EeIyKoFgJwP_^gJkOgo@wz@yRqVcMuMiNmLqJqGgVcNoKwHcNcMsIyJeF}GeHkKaDqFiIyOoEyKmDcLgAgE}CmOwAuJkBgQoBgVaC{TeD}VaCwOoGo]_E_RiEwP_HqU}FcP}BwFqIsPaFaIuC{D{\\q_@yJeMiPeWiHuM{IuQkKoVcGaPiAmDiAiGk@iEI}BDaCVgCj@aBt@w@`@I|@N`AjAbElK_BpDoAnBuBnEyCrH_FzP}@hBuAlAMd@RhEKrCwDhWiAfMU|GMbO[`G[nDcPnnAq@hFs@bIW|D]xJi@jXoArcAf@l@pALJn@YvMJtE]hAMhAc@v@FxHVBJe@HoEQ_CLiAZw@ZmQAyDyBk@rAogA`@cTt@uPbBiP`NsdA`BkN^}GRiR\\}H`BuNnCwQHmDQ{ClBgDv@mBhC{Jz@gChGmMCgA{@{Bk@w@eFoCmAuA_HqQaCqFkGwJaAg@aImJqGsFmI{EsR{GoBiAoHiGoFkGeCuDmF_K_FgMuDiMmBgIiAeGaCaPcBmPsAaVyAmv@gAmUiAyNeBqOs@kFqDaSsBcJkEmOoGsRyMk]mGmSyEkR{Nur@iCsKkCkKeHwUeJmWmIaSoEgJgD}FsG_KaDmEyK_M{GqFsDuBwD}A_RkF_E_BoF_DuHoGiD{D}DuFgF}I_MaV_FwIgPwVeHaJoFgG_IaHqKcGiIgC{E{@m[cAoIqAeI}C}CkBaG{EmGcHiFgHmKuQeGkM_Vel@yJeTqH_OoHkMmMcSkR}VkPuOeNaKuGuDsI}DeMmEgV_FmHcCqDkBcEuCmIiIiDuEmDwF}Uyd@aG}JaHmKiNiQyWsWqK{LwJwNuM{UwFkJyImL_I}IoaAgz@_PkP_VqZ}GqLcGoMaF{L}Ncc@cHiQeFcK{FqJiRiXaE{GsEeJcHwPqCgIoC}I}FyTiEaOyE}LyFcLmEqGuJoKqFiEoHiEyD{AkEkAyIoAiIYcGF_MhA{StD_H|@uK`@wEY{Di@yFwAsF}BgRyJgLoEiG}AeHmAcMiAaI]wFRqVzBgHP}CMwD]iDq@qEoAaIgDyDoCeJ{HkI}IsMsPaD{EiLwSaDeH_t@wcByDwIyJoSgGmKyEqHsIkLqMwN{JyIiKcHwGyC}[oJ{SsIy_Asg@wEcBuEgAqFq@mNo@aGs@qEy@kJwC{CuAsJmG}LoKwMuJkJeEoWuHyHuDaHyDgEaDi_Asy@aLoLuCaEeF}IuDwImCyHmC{JwD_QWa@_qAqcHiA}FiFyT{DkMiD_JkD}H{HgNiJwLiW}WcCcDuDyGgBeEkBkFcB}FsA{FoUqhAyCcM_EiOgP{h@sHyWaIw\\kQcw@yNgm@aImWcm@mbBwFgQuGkViEqRcDoQ_DsSoCyTaC{VyA}R{AyXgB_d@iAsQkBqRoByNiB_L}D_SsC{L{EmPkBuFeFyLaE}H}E{HiPkSuIwL{CsFwEmKwD}JgBqGcCeK_FmWkBiOsBaUuAqZYg]Emu@Y}R}@iWaAqM{A}SwEg^uPkfAyFa\\sBiJ{BsIgDwKaD{IqGiN_QkZ{DwIoDiJyFyRyJqc@aCkJgGmRwDgJyVaf@wDgIcHoQcE_N_CeJ_EeRA{Aw@oGWsDIyDBqD_@sDc@qAsAmB_@gA}B{NmAkKgCoOgCoMcDiNoC}JyEuNoMg^mC_JoEuPcIo`@cg@wgCoA}HaAkIm@mI_@mHUaPdCk}ChBsl@Icn@jAwpAzDw}B^myA~Ac~AVkM|@uYjCei@d@uMRwMFaOKkOUgMmCc_As@{]GmKCajAIuH[sLaAeRsAiNmCkRyDiQmDkLoBaFqCuGqPu]uEwKmCiHaBiF_Qut@iDkMeEyMgRej@uIwTaG_MwFwJgm@i|@sFkI}GoLwGcNoCsGcF_NwPci@}EeMqFeKoP}V{E_JiBcEmCgHyDiMuXghAcFoP}EiMoFqK_o@ygAwPo\\cVcb@kGcK{Wa`@ePkWkGkMcFyM_CuHcF_Su\\cfBsXqqA_Myq@oJcl@}B}KsEiRqVqz@s^wwAkEaTeBuKoBkPuQ{pBoBoNeCqMsAyFmDsLaBuEqmAizCkGwPsJu[kIs]a~@yjEqCeL_BkFkF}MmDoH_BoCoIcLsD_EwMiPuC{EgEeJgCuH}Ik\\sJg\\g^gkA_CoIwEqNcFyJmJuN{FkFyFqCyDy@gCQiQXwQm@gE]oCi@{FmCcD}CsBiCw\\eg@wPeSeD_DiMcIcE{CeLmL}ImHgJwJqIuLsFyGwC{BmBcA}OeGgEiC_GkGoBuC{DwHoCsH_AiDwBeKkBsKo@eFgBcTcAcW_AiPiAeNgCmTmBqLwCaO_H_XsCuMkEcYcBiQaGyz@mBsRiGmi@uBqVm@mJ}Ak[YaMC_OViMj@}Jp@eItC_Yn@kKNgFLyOCkcAOmSOmF{@cQw@{KiB}NqE{UqG_XaDwP}B_SaHqv@}@aH}@oFyD{OaBoEiB_EcRgYiHmMeJmNuEgGsFqFyIsHqFcGiBmCcBkDgCaHaAqDu@aDwA_Jo@_G{@sLmJ}bByBs]yA{ZcAsMy@}GAkCRqA^o@n@c@`Bo@^Cj@`@b@xAZhBgEhDkBbAcJpAcBn@wB~AeC_Fg@oHw@}BgFgHcEyBBw@M_@uEyBYPI|AvCvAh@Ay@xMrFdCr@sIPeEDkPMkC`@_B`@{@jE_FtAkAzB]HrEM`CKn@_@n@UNm@GgAs@{B{EqCaIuAkFiAkF}AcLqE}f@cA}HqBuL}BkJeDkKyCaIiE_IgDqEwMiLuIkImCoDgCsEgC_G}BaHeZq~@kCkHkDaH{F_I_TcS{K}MiFaIqGgLaD{G}EsLkGwQeGuToIu_@yMop@aG}VaH{V}Lm`@iDcM{FmWqF{ZiBmMmCkUsBwUeAcOsAaXs@kUcAyd@_A}TaB}WaCqXgC{T{B{OeRwhAwGgb@sCqUoCyZuBe^m@qQa@cS[y`@@kd@MiPa@iRuAs]_@_H}Bg[}CoYoEw[aD_R{H{^uE_WgCsPsCiUaBsQ}B}\\oLetCeAsRkAePwCcZyCmUuAeJwFmZcDoN_GcTcFkO{GsPqJoRuEoH}JmMwJoJwIcGcDeB_JmDeMmCiXeAk{@yImw@qIoJ_BmHiBgDoA_I}DyIwFaM{K{JyL{HeL_H_MaLsWiz@{`Csm@s{AsIqToIgVcEoNcvBafIkfC{wJq^esAcDgKmB_FaHqOqH{LsIgKwEgEoWeSe@u@kD{CaBqB{D_GwC_BoJ`AgGBipBqRcKqAeH[kFNeeArLuLr@st@{AwQKkjDxK{mDnHkEPiFp@q[~IsEz@oE^{eCV}DQw_BkX_HkBgB{@o_Acj@k]cRqfBsv@_xBu`AujBma@uFe@iHAqyEvUeQCuPiAwJeBiMsDuIuDsHgEwEcFoAgBaAeBmGqNc@e@aCsA}F_@aEwBwEoDiPeQgMmLgMqIsGqCwHmBwYwEsCu@sC_AsGeDcIgGoIcJsSqWwoAeaBwOcSsEmFuO}NcHuE{GcDyGeCwHmBoGaAoGc@wFEoGNaFd@uIzAqF|AyM~FcMhIqzAlqAcc@r^{JbGoHdDiMjDiGz@}I^yGGsIaAaGcByEwBiGqEmRwSuFuEcFiCcDcAwG{@uC?aDRaFfAyDdBsCnBkFpFk^lc@uDfDsClBwDfByJdDcHZuEeAg@?{@b@kByKsAqGcEoO{D{I{IqOy@iC{GaZi@iEiG`VlAfCxA{FHo@As@I[UIY`AJhBgAxDy@gBwGnVoGtZoKre@rCxGj@bBbAhEjCpPpAdNsAdBuAzCsHzTYnA{OzZwG~KeHfKgZn`@oSl\\cGpIwGpHgGbFaEhC{FlC{GpBcGz@u]pDsEx@oE~Awi@`YsKtHsKbJwHrFiChAwF`BkFl@qFNgn@XgfAjAkI[oCm@kGoBoF}CqDqCk_A}`A_EgDqKaH}DaBeIoBmGk@uEOuFFaFZ_Gz@cKfDeGbDak@b^_v@|^uUhM_NfIiErDuB~BgHpJy}@pvA{EjHeGxH{E`EkGxDeJdCw^~E_EfBgFdD{C`D{HjJkQ~UsPfTsCrBeBhAqEfByh@hKem@zN}JbEyFfFuEpGuBvDuCfGuHnSoFzP}BtIoOns@kE`UoAzJu@nIeF`x@g@bGyB`QgBbJkC`Kqb@zgAuIbTmGtSoLdh@uN~k@{Pbu@_R|t@iHjWaJpXsFfNeF|KiY`i@kJlXiK~[iC~IuBtJ}Fb[yC|L_BrF}IrT{IdQqFzI{CrDqBbBiDpBaDpAwg@dRoFhAuDByC_@kEqAoJuDiE{@oBQuAFcFjAcFtDyCzDmAtBqCbH_F`QqClIeBbDaCxCmCrBsU~NyFtFwGpHoDdDcE|B{Ep@kEm@sD}AgEmC{E_BiDUa\\j@_OKsCUaHkAyEcB}F}CmDiCcE{DaGoHsEuHwGcNaFcMeFyNgCkFcCuDaCwC{C{B}IaD}E_@cGE}wAfJyBl@{CzA{EbEyo@~n@{HhHgDzBoDnAgs@`Rs|Abb@sDxAcBdAsFvEcFvHcaAbnBkD~FgFbGmExCg[`Nye@bUaF~AePrHsIdC_Er@kLfAyHBuKy@mLeCgIoCoCqAoGkDwi@}]}y@_j@eN}J}M{H}KeEyMcCqJq@cLTaI`A}LtC_KxE}N`IoInD}KhDsHfB_NhBuLt@iPGgJg@wRcDqN}DaOaGyKgGuO{KmQ}NaQaKkO{F}OkDyMeA_y@uBmNyBkLmDeGwCwM_JoLiLoHmJqRuZaEwFmGeGcKqGqGcBuHs@}HR_HlAaMlFeGtBqJbC_`AzM_G@}B[{Ai@yDaCyAuAiDqEuDqH_M{]aBaE}CkGcB_C}BeCkCkBsJmEuEuAwE}@wJUqGz@mTvHmFJkI}A}AJu@\\gElDoAf@qCTwM{@gN}CsNkEoF{BcFmCcCsBgBiBkEmGwEiKsJaXaD{G}BwD}FsHoH_GwDqBmFsAoHgA_F_BmD_CgEwEgBuCqBiEkBuFaIgYeHgT}Ny]sC}HuBaIwD{Xm@_DgM|KQsA@y@Jq@x@kBrCsDyBkq@kBmUvIgChBqAp@cAlDkHJsC\\iENMbAf@jAS"
+  ]
+ },
+ "journey": {
+  "mode": "bus",
+  "country": "Finland",
+  "theme": "vistula",
+  "lettering": "didone",
+  "landscape": true,
+  "tripCount": 17,
+  "feedRouteId": "24518",
+  "feedRouteName": "Helsinki - Kuopio",
+  "agencyName": "OnniBus"
+ }
+}
