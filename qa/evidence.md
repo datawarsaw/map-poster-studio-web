@@ -61,3 +61,36 @@ Stations: 9
 - P20-B: 5 journey cards rendered with maps, station ladders, stats
 - P20-A: 5 vintage poster cards rendered with stylized scenes
 - Console: 1x 404 (favicon.ico, harmless)
+---
+
+## Integration QA — 2026-12-31 (round 2)
+
+### Browser tests (Chrome, isolated context)
+
+| Test | URL | Result |
+|---|---|---|
+| Main page loads | `index.html` | OK — no console errors (favicon 404 only) |
+| Journey preset | `index.html?journey=helsinki-tampere` | OK — route line, station ladder (9 stops), km markers, times, stats bar all render |
+| Vintage preset | `index.html?vintage=vintage-helsinki` | OK — harbor scene, title block, no console errors |
+| Gallery page | `gallery.html` | OK — loads without errors |
+
+### Screenshot evidence
+- Journey poster (Helsinki-Tampere): route line on map, 9-stop station ladder with km/times, stats "177 km · 2h 15min · 10:45–13:00", sources at bottom, title block below
+- Vintage poster (Helsinki): harbor scene with sun/water/cathedral dome/ferry, "NORDIC SERIES" marker, title block with city name/subtitle/tagline
+
+### Fixes applied during integration
+1. `drawVintageCard` import missing from scene.js — added
+2. `pen.arc()` not supported by pen object — replaced with `discPath`/`domePath` (quadratic beziers, matching rail.js `disc()` pattern)
+3. Duplicate title block for vintage — suppressed standard `classicText` for vintage cards
+4. Text overlap in vintage title block — adjusted spacing, reduced scene to 55%
+
+### Syntax validation
+- `node --check` passes for: journey.js, journey-ui.js, journey-poster.js, vintage.js, vintage-ui.js, gallery.js, scene.js, app.js
+
+### Commits
+- `d5197af` — initial implementation (data pipeline, renderer modules, vintage posters)
+- `85a1e5d` — QA evidence (data integrity)
+- `a579ae8` — integration (scene.js, app.js, index.html, gallery)
+- `6226901` — fix drawVintageCard import
+- `fb34f71` — fix pen.arc → discPath/domePath
+- `977a1cd` — fix title block suppression + text overlap
