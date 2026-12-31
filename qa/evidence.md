@@ -233,3 +233,53 @@ Stations: 9
 - Gdynia-Zakopane has 42 stops — station ladder text is small in landscape mode
 - Negative elevations (-2 to -4m) are correct for coastal areas below sea level
 - Distance from shape geometry is longer than station-to-station cumulative (rails curve)
+
+---
+
+## P22 Austria by Rail — 2026-12-31
+
+### Data source
+- **ÖBB Open Data** (data.oebb.at), CC BY 4.0
+- Feed publisher: Mobilitätsverbünde Österreich OG
+- Feed: GTFS_Fahrplan_2027.zip (162 MB, valid 2026-12-13 to 2027-12-11)
+- Agency: ÖBB Personenverkehr AG (agency_id=01)
+
+### Switzerland assessment: NOT SUITABLE
+- Swiss GTFS feed (opentransportdata.swiss) **lacks shapes.txt** — no route geometry
+- Mountain routes (Gotthard, etc.) would render as straight lines between stops
+- 2.5 GB stop_times.txt, hundreds of agencies (including cable cars, boats)
+- Decision: skip Switzerland for journey posters
+
+### Routes extracted (all ÖBB, agency_id=01)
+
+| Route | Stops | Distance | Duration | Via constraint |
+|---|---|---|---|---|
+| Wien–Salzburg | 5 | 310.3 km | 145 min | Linz (Westbahn) |
+| Wien–Innsbruck | 9 | 505.0 km | 260 min | Salzburg (Arlberg) |
+| Wien–Graz | 8 | 210.6 km | 163 min | Bruck/Mur (Semmering) |
+| Salzburg–Innsbruck | 6 | 250.2 km | 190 min | — |
+| Wien–Bregenz | 15 | 695.0 km | 410 min | Innsbruck |
+
+### Key technical addition: via_city constraints
+- Route selection now supports `via_city` to ensure correct path
+- Without it, Wien–Salzburg picked a 556km detour via Graz instead of 310km Westbahn via Linz
+- Stop count preference: 5-12 stops ideal for posters (penalizes too few/too many)
+
+### Production deployment
+- CF version: 2bc40322-8f8a-41a8-830e-f4aa9662bf9b
+- Commit: 9b467e4
+- Backup: posters-backup-p22-20261231-182127
+- 15 total journey routes (5 FI + 5 PL + 5 AT)
+
+### Browser tests (production, isolated context p22-verify)
+| Test | Result |
+|---|---|
+| URL ?journey=wien-salzburg | OK — route line, 5-stop ladder, times, stats, attributions |
+| Journey index.json | OK — 15 routes, all AT routes present |
+| Individual journey.json | OK — HTTP 200 |
+| Console errors | 0 |
+
+### Known limitations
+- **Elevation profiles pending** for AT routes — AWS Terrain Tile fetching stalled (no new tiles for 1+ hour, network issue)
+- Posters render correctly without profiles (profile strip is optional)
+- Can add elevation incrementally when network improves
