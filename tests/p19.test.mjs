@@ -265,6 +265,7 @@ test('validation rejects damaged historical networks and preserves Warsaw 1908 /
   assert.deepEqual(warsaw.lines.map((l) => l.badge), ['1', '2', '3', '4', '7', '9', '22']);
   assert.equal(warsaw.lines.find((l) => l.id === 'l9').stations.at(-1), 'unii', 'line 9 ran on to pl. Unii Lubelskiej in 1908');
   assert.ok(line5.stations.includes('nord'), 'Paris 1910 Line 5 ran to Gare du Nord');
+  assert.equal(read('history/p19/legendary/riihimaki-petersburg-1870.json').rail.distanceM, 371000, 'the length of 1870, not of today (385 km)');
   const helsinki = read('history/p19/networks/helsinki-trams-1913.json').histNet;
   assert.equal(helsinki.lines.find((l) => l.id === 'kulosaari').opened, '1910');
   assert.match(helsinki.snapshotNote, /Katajanokka.*omitted/);
