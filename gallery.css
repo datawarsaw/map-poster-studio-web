@@ -99,7 +99,11 @@
 .series-block.metro .transit-card canvas { background: #17181b; }
 .series-grid { margin-top: .75rem; }
 .gallery-card h4.gallery-card-city { margin: 0; }
-/* room kept while the posters are drawn */
-.series-grid { min-height: 18rem; align-content: start; }
+/* Room kept until the script has built the cards, so that nothing in view jumps: the page may be painted
+   before the modules arrive, and a link to #metro-tram starts right here. */
+.series-grid { align-content: start; }
+.series-grid:empty { min-height: 100vh; }
+#series-count { min-height: 1.5em; }
+#metro-tram .gallery-card-body .note { min-height: 1.4em; }
 #metro-tram .line-filters { margin-top: .9rem; }
 #series-credits { font-size: .8rem; max-width: 90ch; margin-top: 1rem; }
