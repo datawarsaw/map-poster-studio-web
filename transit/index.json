@@ -62,16 +62,16 @@
   "helsinki": {
    "name": "Helsinki",
    "country": "Finland",
-   "version": "20261230-4bba3fe8",
-   "path": "helsinki/20261230-4bba3fe8/",
+   "version": "20261231-b5fe8631",
+   "path": "helsinki/20261231-b5fe8631/",
    "source": {
     "operator": "Helsinki Region Transport (HSL)",
     "url": "https://infopalvelut.storage.hsldev.com/gtfs/hsl.zip",
-    "sha256": "cc51121596b233ae70eabea13079bc40fbf467d54faa6ce6c0d903646bd523c7",
-    "produced": "2026-12-30",
-    "retrieved": "2026-12-30",
-    "validFrom": "2026-12-29",
-    "validTo": "2027-02-26",
+    "sha256": "b5407352d21af32231796801c10da5ff71bf7cd5018b7809fbf75d0f53e50c4b",
+    "produced": "2026-12-31",
+    "retrieved": "2026-12-31",
+    "validFrom": "2026-12-30",
+    "validTo": "2027-02-27",
     "licences": [
      {
       "name": "CC BY 4.0",
@@ -85,16 +85,18 @@
       "url": "https://www.hsl.fi/en/opendata"
      }
     ],
-    "short": "© HSL 2026, data delivered 30.12.2026, CC BY 4.0 (creativecommons.org/licenses/by/4.0), processed",
+    "short": "© HSL 2026, data delivered 31.12.2026, CC BY 4.0 (creativecommons.org/licenses/by/4.0), processed",
     "footer": "© HSL 2026 · CC BY 4.0 · processed",
     "modified": "Processed for poster drawing: trips grouped into variants by their exact stop order; route shapes cut at the stops and simplified (about 3 m for a line, 25 m for the network); coordinates rounded to about 1 m; timetables reduced to service dates, trip counts and first and last departure."
    },
    "lines": 454,
-   "variants": 1089,
+   "variants": 1088,
    "files": 460,
-   "bytes": 3033443,
-   "digest": "4bba3fe8a254dfbe7951211ff44f3322d150543cc3c75fefa6edcb3ab1889f29",
-   "older": []
+   "bytes": 3032588,
+   "digest": "b5fe86312e833845177e117d252b2a879cfa565fc95214ce2a1f4ae75c13d35c",
+   "older": [
+    "20261230-4bba3fe8"
+   ]
   },
   "krakow": {
    "name": "Kraków",
