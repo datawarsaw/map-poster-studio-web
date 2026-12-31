@@ -523,30 +523,30 @@ export function drawVintageCard(pen, vintage, L, T, helpers) {
   pen.fill(pal.paper);
 
   // Scene area (upper portion)
-  const sceneH = b.h * 0.62;
+  const sceneH = b.h * 0.55;
   const sceneBox = { x: b.x + 4 * u, y: b.y + 4 * u, w: b.w - 8 * u, h: sceneH };
   drawVintageScene(pen, vintage, sceneBox, T, u, helpers);
 
   // Title block (lower portion)
-  const titleY = b.y + sceneH + 12 * u;
+  const titleY = b.y + sceneH + 10 * u;
   const pad = 6 * u;
 
   // City name (large, uppercase)
   writeVintageText(pen, helpers, vintage.title.toUpperCase(), b.x + pad, titleY + 8 * u, 6.5 * u, pal.ink, 0, b.w - 2 * pad);
 
   // Subtitle (accent color, uppercase, letter-spaced)
-  writeVintageText(pen, helpers, vintage.subtitle.toUpperCase(), b.x + pad, titleY + 14 * u, 2.2 * u, pal.accent, 0, b.w - 2 * pad);
+  writeVintageText(pen, helpers, vintage.subtitle.toUpperCase(), b.x + pad, titleY + 15 * u, 2.2 * u, pal.accent, 0, b.w - 2 * pad);
 
   // Tagline (italic, muted)
-  writeVintageText(pen, helpers, vintage.tagline, b.x + pad, titleY + 20 * u, 1.6 * u, pal.ink, 0, b.w - 2 * pad);
+  writeVintageText(pen, helpers, vintage.tagline, b.x + pad, titleY + 21 * u, 1.6 * u, pal.ink, 0, b.w - 2 * pad);
 
   // Series marker (top right)
   writeVintageText(pen, helpers, 'NORDIC SERIES', b.x + b.w - pad, b.y + 6 * u, 1.2 * u, pal.ink, 1, 30 * u);
 
-  // Sources (bottom)
+  // Sources (bottom, well below tagline)
   const sources = (vintage.sources || []).map((s) => `${s.name}, ${s.licence}`).join(' · ');
   if (sources) {
-    writeVintageText(pen, helpers, sources, b.x + pad, b.y + b.h - 4 * u, 1.0 * u, pal.ink, 0, b.w - 2 * pad);
+    writeVintageText(pen, helpers, sources, b.x + pad, b.y + b.h - 3 * u, 0.9 * u, pal.ink, 0, b.w - 2 * pad);
   }
 }
 

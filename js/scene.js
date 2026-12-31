@@ -432,7 +432,8 @@ export function draw(pen, state, data, view, { skipMap = false, draft = false } 
     disc(pen, x, y, 1.9 * u); pen.fill(T.bg);
     disc(pen, x, y, 1.3 * u); pen.fill(T.accent);
   }
-  (TEXT[state.layout] || classicText)(pen, state, data, L, T);
+  // P20-A: vintage cards are complete compositions with their own title block
+  if (!L.card?.vintage) (TEXT[state.layout] || classicText)(pen, state, data, L, T);
 }
 
 /** Where a point of the ground stands in a terrain drawing (3D, paper, ridgeline); project is null on a
