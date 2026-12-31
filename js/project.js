@@ -17,6 +17,8 @@ import { validateCity } from './city-scene.js';
 import { validateRail } from './rail.js';
 import { validateLine } from './line.js';
 import { validateHistNet } from './history-network.js';
+import { validateJourney } from './journey.js';
+import { validateVintage } from './vintage.js';
 
 export const FORMAT = 'map-poster-studio-project';
 export const VERSION = 1; // raise only when older studios would misread a file; optional additions keep it
@@ -38,6 +40,8 @@ export function projectText(state, lat, lon, place) {
   const rail = validateRail(state.rail);
   const line = validateLine(state.line);
   const histNet = validateHistNet(state.histNet);
+  const journey = validateJourney(state.journey);
+  const vintage = validateVintage(state.vintage);
   const city = validateCity(state.city), own = city?.data.own; // building data goes in on one line, not indented
   const text = JSON.stringify({
     format: FORMAT,
@@ -61,6 +65,8 @@ export function projectText(state, lat, lon, place) {
     ...(rail && { rail }),
     ...(line && { line }),
     ...(histNet && { histNet }),
+    ...(journey && { journey }),
+    ...(vintage && { vintage }),
     ...(city && { city: own ? { ...city, data: { own: '__city_data__' } } : city }),
   }, null, 2);
   return `${own ? text.replace('"__city_data__"', () => JSON.stringify(own)) : text}\n`;
@@ -143,6 +149,14 @@ export function readProject(text, home) {
     try { poster.histNet = validateHistNet(file.histNet, { strict: true }); } catch (err) { bad(err.message); }
   }
 
+  if (Object.hasOwn(file, 'journey') && file.journey !== null) {
+    try { poster.journey = validateJourney(file.journey, { strict: true }); } catch (err) { bad(err.message); }
+  }
+
+  if (Object.hasOwn(file, 'vintage') && file.vintage !== null) {
+    try { poster.vintage = validateVintage(file.vintage, { strict: true }); } catch (err) { bad(err.message); }
+  }
+
   if (Object.hasOwn(file, 'city') && file.city !== null) {
     try { poster.city = validateCity(file.city, { strict: true }); } catch (err) { bad(err.message); }
   }
@@ -156,7 +170,7 @@ export function readProject(text, home) {
     return { poster, view, place: null };
   }
   if (!isObject(where) || ![where.label, where.country].every((s) => typeof s === 'string' && s.length <= 300)) bad('Its place is damaged.');
-  const isRegional = where.regional === true && Boolean(poster.transit || poster.city || poster.rail || poster.line || poster.histNet);
+  const isRegional = where.regional === true && Boolean(poster.transit || poster.city || poster.rail || poster.line || poster.histNet || poster.journey || poster.vintage);
   const maxHalf = isRegional ? REGIONAL_MAX_HALF : LIVE_MAX_HALF;
   if (Math.abs(v.lat) > 85.001 || v.half < MIN_HALF || v.half > maxHalf) bad('Its map position is out of range.');
   return {
