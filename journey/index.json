@@ -25,7 +25,9 @@
    "distanceM": 176910,
    "durationMin": 135,
    "tripCount": 25,
-   "digest": "3257c9906711347861b0fe9bffe2e8eb17a06cb3237a9c0a3ebaa836d915b3ad"
+   "digest": "4570423a7b35d8be4d52eb67e2bc3b5096ec3a2b0c2065d1a02fd5fdbaef4aaf",
+   "hasProfile": true,
+   "profilePoints": 443
   },
   "helsinki-turku": {
    "name": "Helsinki–Turku",
@@ -42,7 +44,9 @@
    "distanceM": 165041,
    "durationMin": 119,
    "tripCount": 3,
-   "digest": "60026521dcdcd8eecccb012406a6dae9d2473bb606892b8a9874003991e76ca1"
+   "digest": "4089941e20c482fa69a6c4184a16f32efa47713c9164d6f7c823cf881649193f",
+   "hasProfile": true,
+   "profilePoints": 413
   },
   "helsinki-rovaniemi": {
    "name": "Helsinki–Rovaniemi",
@@ -59,7 +63,9 @@
    "distanceM": 861920,
    "durationMin": 690,
    "tripCount": 3,
-   "digest": "ecdc6a34fe6bac6afae372db47d2a6ad87c24b642c2b531d937160c7c5348aee"
+   "digest": "ba4e5955fe28034635055402b498532b32e29da26a99f17ddd5a26c944aae7eb",
+   "hasProfile": true,
+   "profilePoints": 2155
   },
   "helsinki-oulu": {
    "name": "Helsinki–Oulu",
@@ -76,7 +82,9 @@
    "distanceM": 619569,
    "durationMin": 495,
    "tripCount": 6,
-   "digest": "097d36d03217aba37c600cf1feb1968ac4faedca9c077b62b25c0b0f388e62ba"
+   "digest": "fbf646bc6b81dc043b37f95f395a0d4ded3b67b625df4b584f5ff5b8e9dd3225",
+   "hasProfile": true,
+   "profilePoints": 1549
   },
   "helsinki-kuopio": {
    "name": "Helsinki–Kuopio",
@@ -93,7 +101,9 @@
    "distanceM": 403999,
    "durationMin": 330,
    "tripCount": 17,
-   "digest": "f0e7ea14ec5568004c2293eafe06d51357f0054fab8e39f903de6f00c32a4481"
+   "digest": "3ed65485bcc83eb5dcfd9a5d879f4725340d658bbf921c8d8e7f757e84915da0",
+   "hasProfile": true,
+   "profilePoints": 1010
   }
  }
 }
