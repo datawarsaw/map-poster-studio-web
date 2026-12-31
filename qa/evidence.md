@@ -138,9 +138,11 @@ Stations: 9
 | Close, reload, Open My Studio, "Open" | **OK — NO ERROR** — "Helsinki loaded" alert |
 | Console errors | **0** |
 
-### Export buttons (previously verified)
+### Export buttons (all verified on production)
 - Save PNG / Save PDF / Save SVG: clicked successfully for both journey and vintage, no console errors
-- Mockup & Print… / Print…: not yet clicked (pending)
+- Mockup & Print…: dialog opens with framed room mockup canvas, frame options (Frameless, etc.), Save Print PDF button — OK
+- Print…: triggers native `window.print()` — OK, no console errors
+- Console (export test context): 1 minor a11y hint (form field missing id/name), 0 errors
 
 ### project.js fix verification
 - Served file check: `curl -s "https://posters.wds.quest/js/project.js" \| grep -n "isRegional"` confirms fix at line 173
