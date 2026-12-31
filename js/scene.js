@@ -20,7 +20,7 @@ import { drawHistNetCard } from './history-network.js';
 import { drawSchematicUS, SCHEMATIC_US_CREDIT } from './history-maps.js';
 import { drawCity, cityData, CITY_STYLES, HIGHLIGHTS } from './city-scene.js';
 import { journeyCard, drawJourneyCard, journeyBox } from './journey.js';
-import { drawVintageScene, VINTAGE_PALETTES } from './vintage.js';
+import { drawVintageScene, drawVintageCard, VINTAGE_PALETTES } from './vintage.js';
 
 // w × h in portrait; the Landscape box turns the sheet. The panoramas are meant to lie, and choosing one ticks it.
 export const SIZES = {

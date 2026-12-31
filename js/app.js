@@ -53,7 +53,7 @@ import { setupCity } from './city-ui.js';
 import { validateJourney, journeyBox, JourneyError, loadJourneyIndex, loadJourney, statsText as journeyStatsText, headText as journeyHeadText } from './journey.js';
 import { setupJourney } from './journey-ui.js';
 import { JOURNEY_PRESETS } from '../gallery/journey.js';
-import { validateVintage, drawVintageCard, VINTAGE_PRESETS } from './vintage.js';
+import { validateVintage, VINTAGE_PRESETS } from './vintage.js';
 import { setupVintage } from './vintage-ui.js';
 import {
   loadGtfsZip, buildTransit, validateTransit, transitBox, transitSummary,
