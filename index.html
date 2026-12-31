@@ -205,6 +205,53 @@
         </div>
       </section>
 
+      <section aria-labelledby="h-journey" id="journey-section">
+        <h2 id="h-journey">Intercity Journey</h2>
+        <p class="note" id="journey-about">Real coach routes across Finland, extracted from the Fintraffic national GTFS feed (CC BY 4.0). Every poster shows the actual stops, distances and times from the timetable. Route geometry © OpenStreetMap contributors (ODbL). <a href="gallery.html#intercity-journeys">Browse in the gallery</a>.</p>
+        <div class="pair" role="group" aria-labelledby="h-journey">
+          <button type="button" id="journey-open-helsinki-tampere">Helsinki–Tampere</button>
+          <button type="button" id="journey-open-helsinki-turku">Helsinki–Turku</button>
+          <button type="button" id="journey-open-helsinki-rovaniemi">Helsinki–Rovaniemi</button>
+          <button type="button" id="journey-open-helsinki-oulu">Helsinki–Oulu</button>
+          <button type="button" id="journey-open-helsinki-kuopio">Helsinki–Kuopio</button>
+        </div>
+        <p class="note" id="journey-note" role="status"></p>
+        <div class="story-box" id="journey-editor" hidden>
+          <p class="story-coords-val" id="journey-info"></p>
+          <p class="note" id="journey-variant"></p>
+          <label class="field"><span>Your caption</span><input id="journey-caption" type="text" maxlength="90" autocomplete="off" placeholder="Optional note under the stats"></label>
+          <div class="checks">
+            <label class="check"><input id="journey-show-stations" type="checkbox" checked><span>Station ladder</span></label>
+            <label class="check"><input id="journey-show-times" type="checkbox" checked><span>Arrival / departure times</span></label>
+            <label class="check"><input id="journey-show-profile" type="checkbox" checked><span>Elevation profile</span></label>
+          </div>
+          <div class="pair">
+            <button type="button" class="quiet" id="journey-remove">Remove journey</button>
+          </div>
+          <details><summary>Sources &amp; licences</summary><ul id="journey-sources"></ul></details>
+        </div>
+      </section>
+
+      <section aria-labelledby="h-vintage" id="vintage-section">
+        <h2 id="h-vintage">Nordic Destination</h2>
+        <p class="note" id="vintage-about">Vintage-style travel posters of Finnish cities in mid-century Scandinavian screen-print manner. Flat colours, strong typography, geometric simplification. Design principles inspired by the Come to Finland project — no designs copied. <a href="gallery.html#nordic-destination">Browse in the gallery</a>.</p>
+        <div class="pair" role="group" aria-labelledby="h-vintage">
+          <button type="button" id="vintage-open-vintage-helsinki">Helsinki</button>
+          <button type="button" id="vintage-open-vintage-rovaniemi">Rovaniemi</button>
+          <button type="button" id="vintage-open-vintage-tampere">Tampere</button>
+          <button type="button" id="vintage-open-vintage-turku">Turku</button>
+          <button type="button" id="vintage-open-vintage-oulu">Oulu</button>
+        </div>
+        <p class="note" id="vintage-note" role="status"></p>
+        <div class="story-box" id="vintage-editor" hidden>
+          <p class="story-coords-val" id="vintage-info"></p>
+          <p class="note" id="vintage-sources"></p>
+          <div class="pair">
+            <button type="button" class="quiet" id="vintage-remove">Remove poster</button>
+          </div>
+        </div>
+      </section>
+
       <section aria-labelledby="h-rail" id="rail-section">
         <h2 id="h-rail">Railway Poster Studio</h2>
         <p class="note" id="rail-about">A journey by train: its track, stations, distance, times and heights. Start from a checked example or your own GPX, KML, GeoJSON or GTFS ZIP. Files are read on this device and never uploaded.</p>

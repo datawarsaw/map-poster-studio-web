@@ -50,6 +50,11 @@ import {
 import { validateCity, cityData, drawCity, hasDetail } from './city-scene.js';
 import { CITY_FRAMES, loadPackaged } from './city-data.js';
 import { setupCity } from './city-ui.js';
+import { validateJourney, journeyBox, JourneyError, loadJourneyIndex, loadJourney, statsText as journeyStatsText, headText as journeyHeadText } from './journey.js';
+import { setupJourney } from './journey-ui.js';
+import { JOURNEY_PRESETS } from '../gallery/journey.js';
+import { validateVintage, drawVintageCard, VINTAGE_PRESETS } from './vintage.js';
+import { setupVintage } from './vintage-ui.js';
 import {
   loadGtfsZip, buildTransit, validateTransit, transitBox, transitSummary,
   ROUTE_TYPES, TRANSIT_STYLES, TransitError, MAX_ZIP_BYTES, MAX_ROUTES,
@@ -73,14 +78,14 @@ const DEFAULTS = {
   title: 'Warszawa', subtitle: 'Śródmieście', autoSubtitle: true, layout: 'gallery', lettering: 'didone', theme: 'ivory',
   size: 'a3', custom: { w: 300, h: 400 }, landscape: false, border: true, marker: false, dpi: 300, lat: 52.2330, lon: 21.0160, half: 3000,
   story: null, places: [], travel: null, typography: null, route: null, transit: null, palette: null, hidden: [],
-  topo: null, outdoor: null, rail: null, line: null, histNet: null,
+  topo: null, outdoor: null, rail: null, line: null, histNet: null, journey: null, vintage: null,
 };
-const PLAIN = { city: null, places: [], travel: null, typography: null, route: null, transit: null, palette: null, hidden: [], topo: null, outdoor: null, rail: null, line: null, histNet: null }; // what a project without them means
+const PLAIN = { city: null, places: [], travel: null, typography: null, route: null, transit: null, palette: null, hidden: [], topo: null, outdoor: null, rail: null, line: null, histNet: null, journey: null, vintage: null }; // what a project without them means
 const ROUTE_NAME = 'My route'; // title and place name when a route leads somewhere new
 
 // home: the packaged Warsaw map, always there. data: the map on screen, null while there is none.
 // place: the live place being shown or fetched, null for Warsaw. Only one of the two maps is ever drawn.
-let home, data = null, place = null, state, picker, exporting = false, myStudio = null, updater = null, placesUi = null, typoUi = null, topoUi = null, outdoorUi = null, cityUi = null, railUi = null, lineUi = null, p19Ui = null;
+let home, data = null, place = null, state, picker, exporting = false, myStudio = null, updater = null, placesUi = null, typoUi = null, topoUi = null, outdoorUi = null, cityUi = null, railUi = null, lineUi = null, p19Ui = null, journeyUi = null, vintageUi = null;
 
 /* ---------- state ---------- */
 
@@ -89,7 +94,7 @@ function restore() {
   // a reloaded tab gets its own poster back, not the one another tab saved last
   try { saved = JSON.parse(sessionStorage.getItem(STORE) || localStorage.getItem(STORE)) || {}; } catch { /* private mode or damaged entry */ }
   const s = { ...DEFAULTS };
-  for (const k in s) if (!['story', 'places', 'travel', 'typography', 'route', 'transit', 'palette', 'hidden', 'topo', 'outdoor', 'city', 'rail', 'line', 'histNet'].includes(k) && typeof saved[k] === typeof s[k]) s[k] = saved[k];
+  for (const k in s) if (!['story', 'places', 'travel', 'typography', 'route', 'transit', 'palette', 'hidden', 'topo', 'outdoor', 'city', 'rail', 'line', 'histNet', 'journey', 'vintage'].includes(k) && typeof saved[k] === typeof s[k]) s[k] = saved[k];
   s.story = validateStory(saved.story, { strict: false });
   s.places = validatePlaces(saved.places, { strict: false });
   s.travel = validateTravel(saved.travel, { strict: false });
@@ -102,6 +107,8 @@ function restore() {
   s.rail = validateRail(saved.rail);
   s.line = validateLine(saved.line);
   s.histNet = validateHistNet(saved.histNet);
+  s.journey = validateJourney(saved.journey);
+  s.vintage = validateVintage(saved.vintage);
   Object.assign(s, validateStyle(saved.style));
   if (!Object.hasOwn(SIZES, s.size)) s.size = DEFAULTS.size;
   s.custom = validCustom(saved.custom) || { ...DEFAULTS.custom };
@@ -233,7 +240,9 @@ function syncOutputs(max) {
   railUi?.sync();
   lineUi?.sync(THEMES[state.theme].accent, state.title, state.subtitle);
   p19Ui?.sync();
-  $('stage').classList.toggle('own-sheet', Boolean(state.line || state.histNet));
+  journeyUi?.sync();
+  vintageUi?.sync();
+  $('stage').classList.toggle('own-sheet', Boolean(state.line || state.histNet || state.journey || state.vintage));
   if (state.rail && !state.rail.stock) railBase();
   outdoorUi?.note();
   cityUi?.sync();
@@ -3279,6 +3288,92 @@ const railApp = {
   say,
 };
 
+/* ---------- P20-B: Intercity Journey ---------- */
+
+async function adoptJourney({ journey, route, title, subtitle, landscape, theme, lettering }) {
+  const poster = { ...state, ...PLAIN, journey, route, palette: state.palette, hidden: state.hidden, typography: state.typography, landscape: landscape ?? state.landscape, marker: false,
+    ...(theme && { theme }), ...(lettering && { lettering }) };
+  const box = journeyBox(journey, route);
+  if (!box) throw new JourneyError('The journey has no places to show.');
+  const near = Math.max(box.w, box.h) <= 30000 ? frameFor(poster, box) : null;
+  const view = near || frameFor(poster, box, REGIONAL_MAX_HALF);
+  if (!view) throw new JourneyError('The journey is longer than a map can show.');
+  let map = null;
+  if (near && !homeHolds(view, poster)) map = await loadWorld({ ...view, view: poster });
+  else if (!near) await railBase();
+  backUp();
+  clearPreset();
+  stopLoading();
+  put = nudged = null;
+  Object.assign(state, poster, { story: null, title, subtitle, autoSubtitle: false, half: view.half });
+  aim = { lat: view.lat, lon: view.lon };
+  if (!near) {
+    place = { ...aim, label: title.slice(0, 300), country: '', regional: true };
+    showMap(makeRegionalMap(view));
+    set({ cx: 0, cy: 0 });
+  } else if (!map) showHome(view.lat, view.lon);
+  else {
+    place = { ...aim, label: title.slice(0, 300), country: '' };
+    showMap({ ...map, type: home.type });
+    set({ cx: 0, cy: 0 });
+  }
+  describe();
+  syncInputs();
+  placesUi?.refresh(); typoUi?.sync(); topoUi?.sync(); outdoorUi?.sync(); journeyUi?.sync(); vintageUi?.sync();
+  picker.clear(); picker.show(place);
+  $('place').value = $('street').value = $('street-note').textContent = '';
+  showBackup('Intercity journey ready. Your previous poster is backed up.');
+  say(`Intercity journey on the poster: ${title}.`);
+}
+
+const journeyApp = {
+  journey: () => state.journey,
+  adopt: adoptJourney,
+  update(journey) { const next = validateJourney(journey); if (next) set({ journey: next }); },
+  fit() {
+    const box = state.journey && journeyBox(state.journey, state.route);
+    if (!box || !data) return;
+    const view = frameFor(state, box, data.meta.regional ? REGIONAL_MAX_HALF : undefined);
+    if (!view) return say('The journey is too long for this map. Open it again to get the wide map.');
+    const [cx, cy] = fromLatLon(data.meta.origin, view.lat, view.lon);
+    set({ cx, cy, half: view.half }, { moving: true });
+    say('The whole journey is in the frame.');
+  },
+  remove() { set({ journey: null, route: null }); say('Intercity journey removed.'); },
+  say,
+};
+
+/* ---------- P20-A: Vintage Destination ---------- */
+
+function adoptVintage({ vintage, title, subtitle, landscape, theme, lettering }) {
+  const poster = { ...state, ...PLAIN, vintage, palette: state.palette, hidden: state.hidden, typography: state.typography, landscape: landscape ?? state.landscape, marker: false,
+    ...(theme && { theme }), ...(lettering && { lettering }) };
+  backUp();
+  clearPreset();
+  stopLoading();
+  put = nudged = null;
+  Object.assign(state, poster, { story: null, title, subtitle, autoSubtitle: false });
+  // Vintage posters draw their own scene; no map tiles needed
+  place = { lat: vintage.lat, lon: vintage.lon, label: title.slice(0, 300), country: vintage.country || '', regional: true };
+  aim = { lat: vintage.lat, lon: vintage.lon };
+  showMap(makeRegionalMap({ lat: vintage.lat, lon: vintage.lon, half: MIN_HALF }));
+  set({ cx: 0, cy: 0 });
+  describe();
+  syncInputs();
+  placesUi?.refresh(); typoUi?.sync(); journeyUi?.sync(); vintageUi?.sync();
+  picker.clear(); picker.show(place);
+  showBackup('Vintage poster ready. Your previous poster is backed up.');
+  say(`Vintage poster on the sheet: ${title}.`);
+}
+
+const vintageApp = {
+  vintage: () => state.vintage,
+  adopt: adoptVintage,
+  update(vintage) { const next = validateVintage(vintage); if (next) set({ vintage: next }); },
+  remove() { set({ vintage: null }); say('Vintage poster removed.'); },
+  say,
+};
+
 const cityApp = {
   city: () => state.city,
   update(patch, options) {
@@ -3433,6 +3528,59 @@ async function openP19Preset(preset, { landscape, wall, save }) {
   }
 }
 
+/** P20-B: open an intercity journey preset from the gallery. */
+async function openJourneyPreset(preset, { landscape, wall, save }) {
+  try {
+    say(`Opening ${preset.title}…`);
+    const r = await fetch(new URL(preset.file, BASE));
+    if (!r.ok) throw new Error(`HTTP ${r.status}`);
+    const d = await r.json();
+    const orient = landscape === 'landscape' ? true : landscape === 'portrait' ? false : Boolean(preset.landscape);
+    const journey = validateJourney(d, { strict: true });
+    if (!journey) throw new JourneyError('Damaged journey data.');
+    const route = d.route ? validateRoute(d.route, { strict: true }) : null;
+    await adoptJourney({
+      journey,
+      route,
+      title: d.title || preset.title,
+      subtitle: d.subtitle || preset.subtitle,
+      theme: preset.theme,
+      lettering: preset.lettering,
+      landscape: orient,
+    });
+    syncInputs(); typoUi?.sync(); journeyUi?.sync();
+    if (save) { await myStudio.saveNew(); $('my-studio-open').click(); }
+    else if (wall) $('print-studio').click();
+  } catch (err) {
+    console.warn('Journey preset failed:', err);
+    say('That journey could not be loaded. Your poster is unchanged.');
+  }
+}
+
+/** P20-A: open a vintage destination preset from the gallery. */
+function openVintagePreset(preset, { landscape, wall, save }) {
+  try {
+    say(`Opening ${preset.title}…`);
+    const vintage = validateVintage(preset, { strict: true });
+    if (!vintage) throw new Error('Unknown vintage preset.');
+    const orient = landscape === 'landscape' ? true : landscape === 'portrait' ? false : Boolean(preset.landscape);
+    adoptVintage({
+      vintage,
+      title: preset.title,
+      subtitle: preset.subtitle,
+      theme: preset.theme,
+      lettering: preset.lettering,
+      landscape: orient,
+    });
+    syncInputs(); typoUi?.sync(); vintageUi?.sync();
+    if (save) { myStudio.saveNew().then(() => $('my-studio-open').click()); }
+    else if (wall) $('print-studio').click();
+  } catch (err) {
+    console.warn('Vintage preset failed:', err);
+    say('That vintage poster could not be loaded. Your poster is unchanged.');
+  }
+}
+
 /** A ready-made line poster of the gallery: made from the current library, over a backed-up poster. */
 async function openLinePreset(preset, { landscape, wall, save }) {
   try {
@@ -3485,11 +3633,13 @@ async function start() {
   const query = new URLSearchParams(location.search);
   const lineEntry = !restoredTabProject && !transitEntry && [...LINE_PRESETS, ...SERIES_PRESETS].find((p) => p.id === query.get('line'));
   const p19Entry = !restoredTabProject && !transitEntry && !lineEntry && P19_PRESETS.find((p) => p.id === query.get('p19'));
-  const preset = !restoredTabProject && !transitEntry && !lineEntry && !p19Entry && readPreset();
+  const journeyEntry = !restoredTabProject && !transitEntry && !lineEntry && !p19Entry && JOURNEY_PRESETS.find((p) => p.id === query.get('journey'));
+  const vintageEntry = !restoredTabProject && !transitEntry && !lineEntry && !p19Entry && !journeyEntry && VINTAGE_PRESETS.find((p) => p.id === query.get('vintage'));
+  const preset = !restoredTabProject && !transitEntry && !lineEntry && !p19Entry && !journeyEntry && !vintageEntry && readPreset();
   if (preset) showPresetBanner(preset);
   syncInputs();
   markDistrict();
-  setupControls(); setupStories(); placesUi = setupPlaces(); setupMemoryTemplates(placesUi); typoUi = setupTypography(); topoUi = setupTopo(); outdoorUi = setupOutdoor(); cityUi = setupCity(cityApp); railUi = setupRail(railApp); lineUi = setupLine(lineApp); p19Ui = setupP19(p19App); setupRoute(); setupTransit(); setupFraming(); setupStreets(); setupProjects(); setupExport(); setupPrintStudio();
+  setupControls(); setupStories(); placesUi = setupPlaces(); setupMemoryTemplates(placesUi); typoUi = setupTypography(); topoUi = setupTopo(); outdoorUi = setupOutdoor(); cityUi = setupCity(cityApp); railUi = setupRail(railApp); lineUi = setupLine(lineApp); p19Ui = setupP19(p19App); journeyUi = setupJourney(journeyApp); vintageUi = setupVintage(vintageApp); setupRoute(); setupTransit(); setupFraming(); setupStreets(); setupProjects(); setupExport(); setupPrintStudio();
   myStudio = mountMyStudio({
     getCurrentProject: () => ({
       projectJson: projectText(state, ...centre(), place),
@@ -3548,7 +3698,15 @@ async function start() {
     history.replaceState(null, '', location.pathname);
     await openP19Preset(p19Entry, { landscape: query.get('o'), wall: query.has('wall'), save: query.has('save') });
   }
-  if (!restoredTabProject && !transitEntry && !lineEntry && !p19Entry && !preset) {
+  if (journeyEntry) {
+    history.replaceState(null, '', location.pathname);
+    await openJourneyPreset(journeyEntry, { landscape: query.get('o'), wall: query.has('wall'), save: query.has('save') });
+  }
+  if (vintageEntry) {
+    history.replaceState(null, '', location.pathname);
+    openVintagePreset(vintageEntry, { landscape: query.get('o'), wall: query.has('wall'), save: query.has('save') });
+  }
+  if (!restoredTabProject && !transitEntry && !lineEntry && !p19Entry && !journeyEntry && !vintageEntry && !preset) {
     let hasLocal = false;
     try { hasLocal = Boolean(localStorage.getItem(STORE)); } catch { hasLocal = false; }
     if (!hasLocal) {

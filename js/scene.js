@@ -19,6 +19,8 @@ import { drawSeriesCard } from './line-series.js';
 import { drawHistNetCard } from './history-network.js';
 import { drawSchematicUS, SCHEMATIC_US_CREDIT } from './history-maps.js';
 import { drawCity, cityData, CITY_STYLES, HIGHLIGHTS } from './city-scene.js';
+import { journeyCard, drawJourneyCard, journeyBox } from './journey.js';
+import { drawVintageScene, VINTAGE_PALETTES } from './vintage.js';
 
 // w × h in portrait; the Landscape box turns the sheet. The panoramas are meant to lie, and choosing one ticks it.
 export const SIZES = {
@@ -202,6 +204,26 @@ function roomForCard(state, full, u) {
       const card = { ...rail, rail: true, x: full.x + edge, y: map.y + map.h + gap, w: full.w - 2 * edge };
       return { map, card, zoom: full.h / map.h, foot };
     }
+  }
+  if (state.journey) { // P20-B: intercity coach journey, same card pattern as rail
+    const beside = full.w > 1.6 * full.h, width = beside ? Math.min(full.w * 0.4, Math.max(full.w * 0.3, 70 * u)) : full.w;
+    const jcard = journeyCard(state.journey, u, full.h, width, beside);
+    if (jcard && beside) {
+      const gap = 2.4 * u, edge = state.border ? 0 : 3 * u;
+      const map = { ...full, w: full.w - width - gap - edge };
+      const card = { ...jcard, journey: true, x: map.x + map.w + gap, y: full.y + (full.h - jcard.h) / 2, w: width };
+      return { map, card, zoom: 1, foot };
+    }
+    if (jcard) {
+      const gap = 1.6 * u, edge = state.border ? 0 : 3 * u, under = state.border ? 0 : gap;
+      const map = { ...full, h: full.h - jcard.h - gap - under };
+      const card = { ...jcard, journey: true, x: full.x + edge, y: map.y + map.h + gap, w: full.w - 2 * edge };
+      return { map, card, zoom: full.h / map.h, foot };
+    }
+  }
+  if (state.vintage) { // P20-A: vintage destination poster fills the window
+    const edge = state.border ? 0 : 3 * u;
+    return { map: full, card: { vintage: true, own: true, x: full.x + edge, y: full.y + edge, w: full.w - 2 * edge, h: full.h - edge }, zoom: 1, foot };
   }
   const outdoor = outdoorCard(state.outdoor, state.travel, state.route, u, full.h);
   const height = outdoor?.h ?? travelStripHeight(state.travel, u);
@@ -400,6 +422,8 @@ export function draw(pen, state, data, view, { skipMap = false, draft = false } 
   else if (L.card?.line) drawLineCard(pen, state.line, L, T, { ...railHelpers, audit: pen.audit });
   else if (L.card?.stock) drawStockCard(pen, state.rail, state.route, L, T, railHelpers);
   else if (L.card?.rail) drawRailCard(pen, state.rail, L, T, railHelpers);
+  else if (L.card?.journey) drawJourneyCard(pen, state.journey, L, T, railHelpers);
+  else if (L.card?.vintage) drawVintageCard(pen, state.vintage, L, T, railHelpers);
   else if (metrics) drawOutdoorProfile(pen, state.outdoor, metrics, L, T, { setLine, glyph, face: data.type.text });
   else if (state.travel && !state.city) drawTravelStrip(pen, state, data, L, T, storyHelpers);
   if (L.card?.own && state.typography) drawTypographyOverlay(pen, state, data, L, T, storyHelpers);

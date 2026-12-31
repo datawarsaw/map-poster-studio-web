@@ -467,3 +467,81 @@ function drawNorthernScene(pen, b, pal, u) {
     }
   }
 }
+
+/* ---------- card drawing (scene.js integration) ---------- */
+
+/** Validate a vintage preset into a clean state object. */
+export function validateVintage(raw, { strict = false } = {}) {
+  if (!raw || typeof raw !== 'object') return null;
+  const preset = VINTAGE_PRESETS.find((p) => p.id === raw.id);
+  if (!preset) return strict ? null : null;
+  return {
+    id: preset.id,
+    title: preset.title,
+    subtitle: preset.subtitle,
+    city: preset.city,
+    lat: preset.lat,
+    lon: preset.lon,
+    landscape: preset.landscape,
+    theme: preset.theme,
+    lettering: preset.lettering,
+    palette: preset.palette,
+    scene: preset.scene,
+    tagline: preset.tagline,
+    sources: preset.sources,
+  };
+}
+
+/** Draw the vintage poster card: scene + title block. Called from scene.js draw(). */
+export function drawVintageCard(pen, vintage, L, T, helpers) {
+  const card = L.card;
+  if (!card || !vintage) return;
+  const u = L.u;
+  const pal = VINTAGE_PALETTES[vintage.palette] || VINTAGE_PALETTES.helsinki;
+  const b = { x: card.x, y: card.y, w: card.w, h: card.h };
+
+  // Paper background
+  pen.M(b.x, b.y); pen.L(b.x + b.w, b.y); pen.L(b.x + b.w, b.y + b.h); pen.L(b.x, b.y + b.h); pen.Z();
+  pen.fill(pal.paper);
+
+  // Scene area (upper portion)
+  const sceneH = b.h * 0.62;
+  const sceneBox = { x: b.x + 4 * u, y: b.y + 4 * u, w: b.w - 8 * u, h: sceneH };
+  drawVintageScene(pen, vintage, sceneBox, T, u, helpers);
+
+  // Title block (lower portion)
+  const titleY = b.y + sceneH + 12 * u;
+  const pad = 6 * u;
+
+  // City name (large, uppercase)
+  writeVintageText(pen, helpers, vintage.title.toUpperCase(), b.x + pad, titleY + 8 * u, 6.5 * u, pal.ink, 0, b.w - 2 * pad);
+
+  // Subtitle (accent color, uppercase, letter-spaced)
+  writeVintageText(pen, helpers, vintage.subtitle.toUpperCase(), b.x + pad, titleY + 14 * u, 2.2 * u, pal.accent, 0, b.w - 2 * pad);
+
+  // Tagline (italic, muted)
+  writeVintageText(pen, helpers, vintage.tagline, b.x + pad, titleY + 20 * u, 1.6 * u, pal.ink, 0, b.w - 2 * pad);
+
+  // Series marker (top right)
+  writeVintageText(pen, helpers, 'NORDIC SERIES', b.x + b.w - pad, b.y + 6 * u, 1.2 * u, pal.ink, 1, 30 * u);
+
+  // Sources (bottom)
+  const sources = (vintage.sources || []).map((s) => `${s.name}, ${s.licence}`).join(' · ');
+  if (sources) {
+    writeVintageText(pen, helpers, sources, b.x + pad, b.y + b.h - 4 * u, 1.0 * u, pal.ink, 0, b.w - 2 * pad);
+  }
+}
+
+/** Write text using the helpers, following the rail.js write() pattern. */
+function writeVintageText(pen, helpers, text, x, y, size, color, align = 0, max = Infinity) {
+  if (!text) return 0;
+  try {
+    const set = helpers.setLine(helpers.face, helpers.plain ? helpers.plain(text) : text, 0.02);
+    const s = Math.min(size, set.width ? max / set.width : size), f = s / set.upm;
+    for (const [dx, path] of set.run) helpers.glyph(pen, path, x - set.width * s * align + dx * f, y, f);
+    if (set.run.length) pen.fill(color);
+    return set.width * s;
+  } catch {
+    return 0;
+  }
+}
