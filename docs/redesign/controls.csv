@@ -1,0 +1,308 @@
+﻿Lp.,Miejsce przed zmianą,Identyfikator lub źródło,Etykieta,Typ,Decyzja,Docelowa ścieżka,Uzasadnienie
+1,Nagłówek,Inspiration Gallery,Inspiration Gallery,a,przenieść,Gallery,Nawigacja przy nazwie produktu.
+2,Nagłówek,memory-templates-open,Memory Maps,button,przenieść,More collections → Memory Maps,Szablony wspomnień i punkty w jednym miejscu.
+3,Nagłówek,line-open-top,Transit Poster Studio,button,połączyć,More collections → My Line,Ujednolicić z drugim wejściem do tego samego kreatora.
+4,Location,world-tab-search,Place search,button,przenieść,Location → Search city or coordinates,"Jedno wejście do miasta, współrzędnych i szczegółowego wyboru w Warszawie."
+5,Location,world-tab-coords,Coordinates,button,przenieść,Location → Search city or coordinates,"Jedno wejście do miasta, współrzędnych i szczegółowego wyboru w Warszawie."
+6,Location,world-query,Find a place,search,przenieść,Location → Search city or coordinates,"Jedno wejście do miasta, współrzędnych i szczegółowego wyboru w Warszawie."
+7,Location,Clear search,Clear search,button,przenieść,Location → Search city or coordinates,"Jedno wejście do miasta, współrzędnych i szczegółowego wyboru w Warszawie."
+8,Location,Search,Search,button,przenieść,Location → Search city or coordinates,"Jedno wejście do miasta, współrzędnych i szczegółowego wyboru w Warszawie."
+9,Location,world-lat,Latitude (-90 to 90),text,przenieść,Location → Search city or coordinates,"Jedno wejście do miasta, współrzędnych i szczegółowego wyboru w Warszawie."
+10,Location,world-lon,Longitude (-180 to 180),text,przenieść,Location → Search city or coordinates,"Jedno wejście do miasta, współrzędnych i szczegółowego wyboru w Warszawie."
+11,Location,world-coord-label,Place label (optional),text,przenieść,Location → Search city or coordinates,"Jedno wejście do miasta, współrzędnych i szczegółowego wyboru w Warszawie."
+12,Location,Go to coordinates,Go to coordinates,button,przenieść,Location → Search city or coordinates,"Jedno wejście do miasta, współrzędnych i szczegółowego wyboru w Warszawie."
+13,Location,GeoNames,GeoNames,a,przenieść,Location → Search city or coordinates,"Jedno wejście do miasta, współrzędnych i szczegółowego wyboru w Warszawie."
+14,Location,CC BY 4.0,CC BY 4.0,a,przenieść,Location → Search city or coordinates,"Jedno wejście do miasta, współrzędnych i szczegółowego wyboru w Warszawie."
+15,Location,go-home,Back to Warsaw,button,przenieść,Location → Search city or coordinates,"Jedno wejście do miasta, współrzędnych i szczegółowego wyboru w Warszawie."
+16,Location,street,Find a street in Warsaw,search,przenieść,Location → Search city or coordinates,"Jedno wejście do miasta, współrzędnych i szczegółowego wyboru w Warszawie."
+17,Location,street-go,Go,button,przenieść,Location → Search city or coordinates,"Jedno wejście do miasta, współrzędnych i szczegółowego wyboru w Warszawie."
+18,Location,place,Or a district,select-one,przenieść,Location → Search city or coordinates,"Jedno wejście do miasta, współrzędnych i szczegółowego wyboru w Warszawie."
+19,Location,span,Map width,range,zachować,Location → Map width,Dokładna zmiana kadru obok mapy.
+20,Location,marker,Mark the centre with a dot,checkbox,do Advanced,Advanced settings → Map details,Kropka jest opcją dodatkową.
+21,My Places,place-add-input,Search Warsaw street or coordinates,search,kontekstowo,Memory Maps / Advanced → My Places,Wiele punktów i etykiet na mapie.
+22,My Places,place-add-search,Add,button,kontekstowo,Memory Maps / Advanced → My Places,Wiele punktów i etykiet na mapie.
+23,My Places,place-add-click,Add by clicking map,button,kontekstowo,Memory Maps / Advanced → My Places,Wiele punktów i etykiet na mapie.
+24,My Places,place-add-centre,Add at centre,button,kontekstowo,Memory Maps / Advanced → My Places,Wiele punktów i etykiet na mapie.
+25,Personal story,story-add,Add a story marker,button,kontekstowo,Memory Maps / Advanced → Personal story,"Pojedynczy znacznik, data i dedykacja."
+26,Personal story,Heart,Heart,radio,kontekstowo,Memory Maps / Advanced → Personal story,"Pojedynczy znacznik, data i dedykacja."
+27,Personal story,Home,Home,radio,kontekstowo,Memory Maps / Advanced → Personal story,"Pojedynczy znacznik, data i dedykacja."
+28,Personal story,Star,Star,radio,kontekstowo,Memory Maps / Advanced → Personal story,"Pojedynczy znacznik, data i dedykacja."
+29,Personal story,Pin,Pin,radio,kontekstowo,Memory Maps / Advanced → Personal story,"Pojedynczy znacznik, data i dedykacja."
+30,Personal story,story-pick,Pick on map,button,kontekstowo,Memory Maps / Advanced → Personal story,"Pojedynczy znacznik, data i dedykacja."
+31,Personal story,story-centre,Use centre,button,kontekstowo,Memory Maps / Advanced → Personal story,"Pojedynczy znacznik, data i dedykacja."
+32,Personal story,Edit coordinates,Edit coordinates,summary,kontekstowo,Memory Maps / Advanced → Personal story,"Pojedynczy znacznik, data i dedykacja."
+33,Personal story,story-lat,Latitude,text,kontekstowo,Memory Maps / Advanced → Personal story,"Pojedynczy znacznik, data i dedykacja."
+34,Personal story,story-lon,Longitude,text,kontekstowo,Memory Maps / Advanced → Personal story,"Pojedynczy znacznik, data i dedykacja."
+35,Personal story,story-coords-apply,Set position,button,kontekstowo,Memory Maps / Advanced → Personal story,"Pojedynczy znacznik, data i dedykacja."
+36,Personal story,story-date,Date (optional),text,kontekstowo,Memory Maps / Advanced → Personal story,"Pojedynczy znacznik, data i dedykacja."
+37,Personal story,story-dedication,Dedication (optional),text,kontekstowo,Memory Maps / Advanced → Personal story,"Pojedynczy znacznik, data i dedykacja."
+38,Personal story,story-remove,Remove marker,button,kontekstowo,Memory Maps / Advanced → Personal story,"Pojedynczy znacznik, data i dedykacja."
+39,Transit Poster Studio,Metro and Tram Collection,Metro and Tram Collection,a,kontekstowo,"More collections → My Line, Metro, Tram","Wybór przejazdu, przystanków i prezentacji dotyczy linii."
+40,Transit Poster Studio,line-open,Choose your line…,button,kontekstowo,"More collections → My Line, Metro, Tram","Wybór przejazdu, przystanków i prezentacji dotyczy linii."
+41,Transit Poster Studio,Ready-made line posters in the gallery,Ready-made line posters in the gallery,a,kontekstowo,"More collections → My Line, Metro, Tram","Wybór przejazdu, przystanków i prezentacji dotyczy linii."
+42,Transit Poster Studio,line-series,Drawing,select-one,kontekstowo,"More collections → My Line, Metro, Tram","Wybór przejazdu, przystanków i prezentacji dotyczy linii."
+43,Transit Poster Studio,Full network,Full network,radio,kontekstowo,"More collections → My Line, Metro, Tram","Wybór przejazdu, przystanków i prezentacji dotyczy linii."
+44,Transit Poster Studio,Line on the network,Line on the network,radio,kontekstowo,"More collections → My Line, Metro, Tram","Wybór przejazdu, przystanków i prezentacji dotyczy linii."
+45,Transit Poster Studio,Your stretch only,Your stretch only,radio,kontekstowo,"More collections → My Line, Metro, Tram","Wybór przejazdu, przystanków i prezentacji dotyczy linii."
+46,Transit Poster Studio,line-title,Poster title,text,połączyć,Odpowiednia akcja wspólna edytora,Ta sama zmiana nie wymaga dwóch miejsc w jednym panelu.
+47,Transit Poster Studio,line-subtitle,Line beneath,text,połączyć,Odpowiednia akcja wspólna edytora,Ta sama zmiana nie wymaga dwóch miejsc w jednym panelu.
+48,Transit Poster Studio,line-date,"Your date (a keepsake, not a timetable date)",date,kontekstowo,"More collections → My Line, Metro, Tram","Wybór przejazdu, przystanków i prezentacji dotyczy linii."
+49,Transit Poster Studio,line-dedication,Dedication,text,kontekstowo,"More collections → My Line, Metro, Tram","Wybór przejazdu, przystanków i prezentacji dotyczy linii."
+50,Transit Poster Studio,line-ink,Line colour,color,kontekstowo,"More collections → My Line, Metro, Tram","Wybór przejazdu, przystanków i prezentacji dotyczy linii."
+51,Transit Poster Studio,line-ink-theme,Theme’s colour,button,kontekstowo,"More collections → My Line, Metro, Tram","Wybór przejazdu, przystanków i prezentacji dotyczy linii."
+52,Transit Poster Studio,line-orient,Paper,select-one,połączyć,Odpowiednia akcja wspólna edytora,Ta sama zmiana nie wymaga dwóch miejsc w jednym panelu.
+53,Transit Poster Studio,line-names,Stop names,checkbox,kontekstowo,"More collections → My Line, Metro, Tram","Wybór przejazdu, przystanków i prezentacji dotyczy linii."
+54,Transit Poster Studio,line-art,Vehicle illustration,checkbox,kontekstowo,"More collections → My Line, Metro, Tram","Wybór przejazdu, przystanków i prezentacji dotyczy linii."
+55,Transit Poster Studio,line-change,Change line or stops…,button,kontekstowo,"More collections → My Line, Metro, Tram","Wybór przejazdu, przystanków i prezentacji dotyczy linii."
+56,Transit Poster Studio,line-preview,Preview on a wall…,button,połączyć,Odpowiednia akcja wspólna edytora,Ta sama zmiana nie wymaga dwóch miejsc w jednym panelu.
+57,Transit Poster Studio,line-save,My Studio…,button,połączyć,Odpowiednia akcja wspólna edytora,Ta sama zmiana nie wymaga dwóch miejsc w jednym panelu.
+58,Transit Poster Studio,line-remove,Remove line,button,kontekstowo,"More collections → My Line, Metro, Tram","Wybór przejazdu, przystanków i prezentacji dotyczy linii."
+59,Transit Poster Studio,Sources and licences,Sources and licences,summary,kontekstowo,"More collections → My Line, Metro, Tram","Wybór przejazdu, przystanków i prezentacji dotyczy linii."
+60,Legendary Railways & Historical Networks,Browse in the gallery,Browse in the gallery,a,kontekstowo,More collections → Legendary Railways / Historical Networks,"Zachować rok, rekonstrukcję, źródła i opcje wyświetlania."
+61,Legendary Railways & Historical Networks,p19-open-warsaw-vienna-1848,Warsaw–Vienna 1848,button,kontekstowo,More collections → Legendary Railways / Historical Networks,"Zachować rok, rekonstrukcję, źródła i opcje wyświetlania."
+62,Legendary Railways & Historical Networks,p19-open-riihimaki-petersburg-1870,Riihimäki–St. Petersburg 1870,button,kontekstowo,More collections → Legendary Railways / Historical Networks,"Zachować rok, rekonstrukcję, źródła i opcje wyświetlania."
+63,Legendary Railways & Historical Networks,p19-open-train-bleu-1929,Le Train Bleu 1929,button,kontekstowo,More collections → Legendary Railways / Historical Networks,"Zachować rok, rekonstrukcję, źródła i opcje wyświetlania."
+64,Legendary Railways & Historical Networks,p19-open-california-zephyr-1949,California Zephyr 1949,button,kontekstowo,More collections → Legendary Railways / Historical Networks,"Zachować rok, rekonstrukcję, źródła i opcje wyświetlania."
+65,Legendary Railways & Historical Networks,p19-open-warsaw-trams-1908,Warsaw Trams 1908,button,kontekstowo,More collections → Legendary Railways / Historical Networks,"Zachować rok, rekonstrukcję, źródła i opcje wyświetlania."
+66,Legendary Railways & Historical Networks,p19-open-helsinki-trams-1913,Helsinki Trams 1913,button,kontekstowo,More collections → Legendary Railways / Historical Networks,"Zachować rok, rekonstrukcję, źródła i opcje wyświetlania."
+67,Legendary Railways & Historical Networks,p19-open-london-underground-1908,London Underground 1908,button,kontekstowo,More collections → Legendary Railways / Historical Networks,"Zachować rok, rekonstrukcję, źródła i opcje wyświetlania."
+68,Legendary Railways & Historical Networks,p19-open-paris-metro-1910,Paris Métro 1910,button,kontekstowo,More collections → Legendary Railways / Historical Networks,"Zachować rok, rekonstrukcję, źródła i opcje wyświetlania."
+69,Legendary Railways & Historical Networks,p19-highlight,Highlight line,select-one,kontekstowo,More collections → Legendary Railways / Historical Networks,"Zachować rok, rekonstrukcję, źródła i opcje wyświetlania."
+70,Legendary Railways & Historical Networks,p19-caption,Your caption,text,kontekstowo,More collections → Legendary Railways / Historical Networks,"Zachować rok, rekonstrukcję, źródła i opcje wyświetlania."
+71,Legendary Railways & Historical Networks,p19-orient,Paper,select-one,połączyć,Odpowiednia akcja wspólna edytora,Ta sama zmiana nie wymaga dwóch miejsc w jednym panelu.
+72,Legendary Railways & Historical Networks,p19-show-labels,Station labels,checkbox,kontekstowo,More collections → Legendary Railways / Historical Networks,"Zachować rok, rekonstrukcję, źródła i opcje wyświetlania."
+73,Legendary Railways & Historical Networks,p19-show-legend,Line legend & key,checkbox,kontekstowo,More collections → Legendary Railways / Historical Networks,"Zachować rok, rekonstrukcję, źródła i opcje wyświetlania."
+74,Legendary Railways & Historical Networks,p19-show-notice,Historical & schematic notes,checkbox,kontekstowo,More collections → Legendary Railways / Historical Networks,"Zachować rok, rekonstrukcję, źródła i opcje wyświetlania."
+75,Legendary Railways & Historical Networks,p19-show-water,River / sea outline,checkbox,kontekstowo,More collections → Legendary Railways / Historical Networks,"Zachować rok, rekonstrukcję, źródła i opcje wyświetlania."
+76,Legendary Railways & Historical Networks,p19-preview,Preview on a wall…,button,połączyć,Odpowiednia akcja wspólna edytora,Ta sama zmiana nie wymaga dwóch miejsc w jednym panelu.
+77,Legendary Railways & Historical Networks,p19-save,My Studio…,button,połączyć,Odpowiednia akcja wspólna edytora,Ta sama zmiana nie wymaga dwóch miejsc w jednym panelu.
+78,Legendary Railways & Historical Networks,p19-remove,Remove network,button,kontekstowo,More collections → Legendary Railways / Historical Networks,"Zachować rok, rekonstrukcję, źródła i opcje wyświetlania."
+79,Legendary Railways & Historical Networks,"Sources, licences & verification date","Sources, licences & verification date",summary,kontekstowo,More collections → Legendary Railways / Historical Networks,"Zachować rok, rekonstrukcję, źródła i opcje wyświetlania."
+80,Intercity Journey,Browse in the gallery,Browse in the gallery,a,kontekstowo,More collections → Journey Posters,Gotowe przejazdy i dane o trasie.
+81,Intercity Journey,journey-open-helsinki-tampere,Helsinki–Tampere,button,kontekstowo,More collections → Journey Posters,Gotowe przejazdy i dane o trasie.
+82,Intercity Journey,journey-open-helsinki-turku,Helsinki–Turku,button,kontekstowo,More collections → Journey Posters,Gotowe przejazdy i dane o trasie.
+83,Intercity Journey,journey-open-helsinki-rovaniemi,Helsinki–Rovaniemi,button,kontekstowo,More collections → Journey Posters,Gotowe przejazdy i dane o trasie.
+84,Intercity Journey,journey-open-helsinki-oulu,Helsinki–Oulu,button,kontekstowo,More collections → Journey Posters,Gotowe przejazdy i dane o trasie.
+85,Intercity Journey,journey-open-helsinki-kuopio,Helsinki–Kuopio,button,kontekstowo,More collections → Journey Posters,Gotowe przejazdy i dane o trasie.
+86,Intercity Journey,journey-open-warszawa-krakow,Warszawa–Kraków,button,kontekstowo,More collections → Journey Posters,Gotowe przejazdy i dane o trasie.
+87,Intercity Journey,journey-open-warszawa-wroclaw,Warszawa–Wrocław,button,kontekstowo,More collections → Journey Posters,Gotowe przejazdy i dane o trasie.
+88,Intercity Journey,journey-open-krakow-gdynia,Kraków–Gdynia,button,kontekstowo,More collections → Journey Posters,Gotowe przejazdy i dane o trasie.
+89,Intercity Journey,journey-open-warszawa-szczecin,Warszawa–Szczecin,button,kontekstowo,More collections → Journey Posters,Gotowe przejazdy i dane o trasie.
+90,Intercity Journey,journey-open-gdynia-zakopane,Gdynia–Zakopane,button,kontekstowo,More collections → Journey Posters,Gotowe przejazdy i dane o trasie.
+91,Intercity Journey,journey-open-wien-salzburg,Wien–Salzburg,button,kontekstowo,More collections → Journey Posters,Gotowe przejazdy i dane o trasie.
+92,Intercity Journey,journey-open-wien-innsbruck,Wien–Innsbruck,button,kontekstowo,More collections → Journey Posters,Gotowe przejazdy i dane o trasie.
+93,Intercity Journey,journey-open-wien-graz,Wien–Graz,button,kontekstowo,More collections → Journey Posters,Gotowe przejazdy i dane o trasie.
+94,Intercity Journey,journey-open-salzburg-innsbruck,Salzburg–Innsbruck,button,kontekstowo,More collections → Journey Posters,Gotowe przejazdy i dane o trasie.
+95,Intercity Journey,journey-open-wien-bregenz,Wien–Bregenz,button,kontekstowo,More collections → Journey Posters,Gotowe przejazdy i dane o trasie.
+96,Intercity Journey,journey-caption,Your caption,text,kontekstowo,More collections → Journey Posters,Gotowe przejazdy i dane o trasie.
+97,Intercity Journey,journey-show-stations,Station ladder,checkbox,kontekstowo,More collections → Journey Posters,Gotowe przejazdy i dane o trasie.
+98,Intercity Journey,journey-show-times,Arrival / departure times,checkbox,kontekstowo,More collections → Journey Posters,Gotowe przejazdy i dane o trasie.
+99,Intercity Journey,journey-show-profile,Elevation profile,checkbox,kontekstowo,More collections → Journey Posters,Gotowe przejazdy i dane o trasie.
+100,Intercity Journey,journey-remove,Remove journey,button,kontekstowo,More collections → Journey Posters,Gotowe przejazdy i dane o trasie.
+101,Intercity Journey,Sources & licences,Sources & licences,summary,kontekstowo,More collections → Journey Posters,Gotowe przejazdy i dane o trasie.
+102,Nordic Destination,Browse in the gallery,Browse in the gallery,a,kontekstowo,More collections → Nordic Destination,Wybór ilustracji zamiast szukania ulic.
+103,Nordic Destination,vintage-open-vintage-helsinki,Helsinki,button,kontekstowo,More collections → Nordic Destination,Wybór ilustracji zamiast szukania ulic.
+104,Nordic Destination,vintage-open-vintage-rovaniemi,Rovaniemi,button,kontekstowo,More collections → Nordic Destination,Wybór ilustracji zamiast szukania ulic.
+105,Nordic Destination,vintage-open-vintage-tampere,Tampere,button,kontekstowo,More collections → Nordic Destination,Wybór ilustracji zamiast szukania ulic.
+106,Nordic Destination,vintage-open-vintage-turku,Turku,button,kontekstowo,More collections → Nordic Destination,Wybór ilustracji zamiast szukania ulic.
+107,Nordic Destination,vintage-open-vintage-oulu,Oulu,button,kontekstowo,More collections → Nordic Destination,Wybór ilustracji zamiast szukania ulic.
+108,Nordic Destination,vintage-remove,Remove poster,button,kontekstowo,More collections → Nordic Destination,Wybór ilustracji zamiast szukania ulic.
+109,Coach Atlas,coach-atlas-open-finland,Finland — full network,button,kontekstowo,More collections → Coach Atlas,Sieć dalekobieżna ma niezależne dane.
+110,Coach Atlas,coach-atlas-remove,Remove atlas,button,kontekstowo,More collections → Coach Atlas,Sieć dalekobieżna ma niezależne dane.
+111,Railway Poster Studio,rail-open-santa-claus,Santa Claus Express,button,kontekstowo,More collections → Railway,"Trasy historyczne, tabor, import i edycja stacji w jednym kontekście."
+112,Railway Poster Studio,rail-open-pendolino,Pendolino,button,kontekstowo,More collections → Railway,"Trasy historyczne, tabor, import i edycja stacji w jednym kontekście."
+113,Railway Poster Studio,rail-open-glacier,Glacier Express,button,kontekstowo,More collections → Railway,"Trasy historyczne, tabor, import i edycja stacji w jednym kontekście."
+114,Railway Poster Studio,rail-open-orient-express-1883,Orient Express 1883,button,kontekstowo,More collections → Railway,"Trasy historyczne, tabor, import i edycja stacji w jednym kontekście."
+115,Railway Poster Studio,rail-open-flying-scotsman-1928,Flying Scotsman 1928,button,kontekstowo,More collections → Railway,"Trasy historyczne, tabor, import i edycja stacji w jednym kontekście."
+116,Railway Poster Studio,rail-open-luxtorpeda-1936,Luxtorpeda 1936,button,kontekstowo,More collections → Railway,"Trasy historyczne, tabor, import i edycja stacji w jednym kontekście."
+117,Railway Poster Studio,rail-open-tee-gottardo-1961,TEE Gottardo 1961,button,kontekstowo,More collections → Railway,"Trasy historyczne, tabor, import i edycja stacji w jednym kontekście."
+118,Railway Poster Studio,rail-open-transsiberian,Trans-Siberian Express,button,kontekstowo,More collections → Railway,"Trasy historyczne, tabor, import i edycja stacji w jednym kontekście."
+119,Railway Poster Studio,rail-open-golden-arrow,Golden Arrow,button,kontekstowo,More collections → Railway,"Trasy historyczne, tabor, import i edycja stacji w jednym kontekście."
+120,Railway Poster Studio,rail-open-century,20th Century Limited,button,kontekstowo,More collections → Railway,"Trasy historyczne, tabor, import i edycja stacji w jednym kontekście."
+121,Railway Poster Studio,rail-open-shinkansen-0,Shinkansen 0 Series,button,kontekstowo,More collections → Railway,"Trasy historyczne, tabor, import i edycja stacji w jednym kontekście."
+122,Railway Poster Studio,rail-open-tgv-sud-est,TGV Sud-Est,button,kontekstowo,More collections → Railway,"Trasy historyczne, tabor, import i edycja stacji w jednym kontekście."
+123,Railway Poster Studio,rail-open-eu07,EU07,button,kontekstowo,More collections → Railway,"Trasy historyczne, tabor, import i edycja stacji w jednym kontekście."
+124,Railway Poster Studio,rail-open-et22,ET22,button,kontekstowo,More collections → Railway,"Trasy historyczne, tabor, import i edycja stacji w jednym kontekście."
+125,Railway Poster Studio,rail-open-en57,EN57,button,kontekstowo,More collections → Railway,"Trasy historyczne, tabor, import i edycja stacji w jednym kontekście."
+126,Railway Poster Studio,rail-import,Import GPX / KML / GeoJSON…,button,kontekstowo,More collections → Railway,"Trasy historyczne, tabor, import i edycja stacji w jednym kontekście."
+127,Railway Poster Studio,rail-gtfs,Choose a train from GTFS ZIP…,button,kontekstowo,More collections → Railway,"Trasy historyczne, tabor, import i edycja stacji w jednym kontekście."
+128,Railway Poster Studio,rail-file,"GPX, KML or GeoJSON file of a train journey",file,kontekstowo,More collections → Railway,"Trasy historyczne, tabor, import i edycja stacji w jednym kontekście."
+129,Railway Poster Studio,rail-zip,GTFS ZIP file of a railway,file,kontekstowo,More collections → Railway,"Trasy historyczne, tabor, import i edycja stacji w jednym kontekście."
+130,Railway Poster Studio,rail-art,Train illustration,select-one,kontekstowo,More collections → Railway,"Trasy historyczne, tabor, import i edycja stacji w jednym kontekście."
+131,Railway Poster Studio,rail-number,Train number,text,kontekstowo,More collections → Railway,"Trasy historyczne, tabor, import i edycja stacji w jednym kontekście."
+132,Railway Poster Studio,rail-operator,Operator,text,kontekstowo,More collections → Railway,"Trasy historyczne, tabor, import i edycja stacji w jednym kontekście."
+133,Railway Poster Studio,rail-date,Date of travel,date,kontekstowo,More collections → Railway,"Trasy historyczne, tabor, import i edycja stacji w jednym kontekście."
+134,Railway Poster Studio,rail-silhouette,Train silhouette,select-one,kontekstowo,More collections → Railway,"Trasy historyczne, tabor, import i edycja stacji w jednym kontekście."
+135,Railway Poster Studio,rail-caption,Your caption,text,kontekstowo,More collections → Railway,"Trasy historyczne, tabor, import i edycja stacji w jednym kontekście."
+136,Railway Poster Studio,rail-show-map,Small map,checkbox,kontekstowo,More collections → Railway,"Trasy historyczne, tabor, import i edycja stacji w jednym kontekście."
+137,Railway Poster Studio,rail-show-stations,Stations,checkbox,kontekstowo,More collections → Railway,"Trasy historyczne, tabor, import i edycja stacji w jednym kontekście."
+138,Railway Poster Studio,rail-show-times,Times at stations,checkbox,kontekstowo,More collections → Railway,"Trasy historyczne, tabor, import i edycja stacji w jednym kontekście."
+139,Railway Poster Studio,rail-show-profile,Height profile,checkbox,kontekstowo,More collections → Railway,"Trasy historyczne, tabor, import i edycja stacji w jednym kontekście."
+140,Railway Poster Studio,Stations in order,Stations in order,summary,kontekstowo,More collections → Railway,"Trasy historyczne, tabor, import i edycja stacji w jednym kontekście."
+141,Railway Poster Studio,Sources and licences,Sources and licences,summary,kontekstowo,More collections → Railway,"Trasy historyczne, tabor, import i edycja stacji w jednym kontekście."
+142,Railway Poster Studio,rail-fit,Fit in frame,button,kontekstowo,More collections → Railway,"Trasy historyczne, tabor, import i edycja stacji w jednym kontekście."
+143,Railway Poster Studio,rail-remove,Remove journey,button,kontekstowo,More collections → Railway,"Trasy historyczne, tabor, import i edycja stacji w jednym kontekście."
+144,Travel Stories,route-add,Import GPX / KML / GeoJSON…,button,kontekstowo,Travel Stories / Advanced → Travel Stories,Widoczne przy pracy ze śladem i danymi podróży.
+145,Travel Stories,travel-type,Activity type,select-one,kontekstowo,Travel Stories / Advanced → Travel Stories,Widoczne przy pracy ze śladem i danymi podróży.
+146,Travel Stories,travel-show-stops,Numbered stops,checkbox,kontekstowo,Travel Stories / Advanced → Travel Stories,Widoczne przy pracy ze śladem i danymi podróży.
+147,Travel Stories,travel-show-stats,Stats strip,checkbox,kontekstowo,Travel Stories / Advanced → Travel Stories,Widoczne przy pracy ze śladem i danymi podróży.
+148,Travel Stories,travel-show-profile,Elevation profile,checkbox,kontekstowo,Travel Stories / Advanced → Travel Stories,Widoczne przy pracy ze śladem i danymi podróży.
+149,Travel Stories,route-fit,Fit in frame,button,kontekstowo,Travel Stories / Advanced → Travel Stories,Widoczne przy pracy ze śladem i danymi podróży.
+150,Travel Stories,route-change,Change file…,button,kontekstowo,Travel Stories / Advanced → Travel Stories,Widoczne przy pracy ze śladem i danymi podróży.
+151,Travel Stories,route-remove,Remove route,button,kontekstowo,Travel Stories / Advanced → Travel Stories,Widoczne przy pracy ze śladem i danymi podróży.
+152,Travel Stories,route-file,"GPX, KML or GeoJSON file",file,kontekstowo,Travel Stories / Advanced → Travel Stories,Widoczne przy pracy ze śladem i danymi podróży.
+153,Transit art,transit-add,Import GTFS ZIP…,button,do Advanced,Advanced settings → Transit data,Import nie jest wymagany dla gotowej sieci.
+154,Transit art,Transit Gallery,Transit Gallery,a,kontekstowo,Transit Gallery → Network,Kontrola sieci pozostaje przy podglądzie.
+155,Transit art,Classic,Classic,radio,przenieść,Transit style,Styl sieci i paleta razem.
+156,Transit art,Metro,Metro,radio,przenieść,Transit style,Styl sieci i paleta razem.
+157,Transit art,Accent,Accent,radio,przenieść,Transit style,Styl sieci i paleta razem.
+158,Transit art,Technical,Technical,radio,przenieść,Transit style,Styl sieci i paleta razem.
+159,Transit art,transit-fit,Fit in frame,button,zachować,Network → Fit in frame,Powrót do kadru obejmującego linie.
+160,Transit art,transit-select,Select routes…,button,kontekstowo,Network → Select routes,Własny wybór tras z dostępnej sieci.
+161,Transit art,transit-change,Change ZIP…,button,do Advanced,Advanced settings → Transit data,Zastąpienie własnego pliku ZIP.
+162,Transit art,transit-remove,Remove transit,button,do Advanced,Advanced settings → Transit data,Odrębne od zmiany sieci.
+163,Transit art,transit-file,GTFS ZIP file,file,do Advanced,Advanced settings → Transit data,Lokalny import rozkładu.
+164,Architectural & City Art,Overpass,Overpass,a,kontekstowo,More collections → Architecture,"Sterowanie modelem budynków, słońcem i wyborem obiektu."
+165,Architectural & City Art,city-open-warsaw,Warsaw · Śródmieście,button,kontekstowo,More collections → Architecture,"Sterowanie modelem budynków, słońcem i wyborem obiektu."
+166,Architectural & City Art,city-open-helsinki,Helsinki · centre,button,kontekstowo,More collections → Architecture,"Sterowanie modelem budynków, słońcem i wyborem obiektu."
+167,Architectural & City Art,city-size,Area around the map centre,select-one,kontekstowo,More collections → Architecture,"Sterowanie modelem budynków, słońcem i wyborem obiektu."
+168,Architectural & City Art,city-build,Build from the current map centre,button,kontekstowo,More collections → Architecture,"Sterowanie modelem budynków, słońcem i wyborem obiektu."
+169,Architectural & City Art,city-style,Style,select-one,kontekstowo,More collections → Architecture,"Sterowanie modelem budynków, słońcem i wyborem obiektu."
+170,Architectural & City Art,city-yaw,Rotation (30°),range,kontekstowo,More collections → Architecture,"Sterowanie modelem budynków, słońcem i wyborem obiektu."
+171,Architectural & City Art,city-turn-left,Turn 45° left,button,kontekstowo,More collections → Architecture,"Sterowanie modelem budynków, słońcem i wyborem obiektu."
+172,Architectural & City Art,city-turn-right,Turn 45° right,button,kontekstowo,More collections → Architecture,"Sterowanie modelem budynków, słońcem i wyborem obiektu."
+173,Architectural & City Art,city-pitch,Tilt (40°),range,kontekstowo,More collections → Architecture,"Sterowanie modelem budynków, słońcem i wyborem obiektu."
+174,Architectural & City Art,city-sun-az,Sun direction (225° from north),range,kontekstowo,More collections → Architecture,"Sterowanie modelem budynków, słońcem i wyborem obiektu."
+175,Architectural & City Art,city-sun-alt,Sun height (38°),range,kontekstowo,More collections → Architecture,"Sterowanie modelem budynków, słońcem i wyborem obiektu."
+176,Architectural & City Art,city-radius,Frame radius (250 m),range,kontekstowo,More collections → Architecture,"Sterowanie modelem budynków, słońcem i wyborem obiektu."
+177,Architectural & City Art,city-shape,Frame shape,select-one,kontekstowo,More collections → Architecture,"Sterowanie modelem budynków, słońcem i wyborem obiektu."
+178,Architectural & City Art,city-shadows,Ground shadows,checkbox,kontekstowo,More collections → Architecture,"Sterowanie modelem budynków, słońcem i wyborem obiektu."
+179,Architectural & City Art,city-marks,Stripe estimated heights,checkbox,kontekstowo,More collections → Architecture,"Sterowanie modelem budynków, słońcem i wyborem obiektu."
+180,Architectural & City Art,city-legend,Height key on the poster,checkbox,kontekstowo,More collections → Architecture,"Sterowanie modelem budynków, słońcem i wyborem obiektu."
+181,Architectural & City Art,city-building,Highlighted building (or tap one on the poster),select-one,kontekstowo,More collections → Architecture,"Sterowanie modelem budynków, słońcem i wyborem obiektu."
+182,Architectural & City Art,city-highlight,Highlight colour,select-one,kontekstowo,More collections → Architecture,"Sterowanie modelem budynków, słońcem i wyborem obiektu."
+183,Architectural & City Art,city-selected-link,This building on OpenStreetMap,a,kontekstowo,More collections → Architecture,"Sterowanie modelem budynków, słońcem i wyborem obiektu."
+184,Architectural & City Art,city-frame-selected,Frame this building,button,kontekstowo,More collections → Architecture,"Sterowanie modelem budynków, słońcem i wyborem obiektu."
+185,Architectural & City Art,city-leave,Leave City art,button,kontekstowo,More collections → Architecture,"Sterowanie modelem budynków, słońcem i wyborem obiektu."
+186,Layout,Classic,Classic,radio,połączyć,Paper & layout,Układ i fizyczne proporcje wspólnie zmieniają kadr.
+187,Layout,Gallery,Gallery,radio,połączyć,Paper & layout,Układ i fizyczne proporcje wspólnie zmieniają kadr.
+188,Layout,Editorial,Editorial,radio,połączyć,Paper & layout,Układ i fizyczne proporcje wspólnie zmieniają kadr.
+189,Words,title,Title,text,uprościć,Title & caption,"Jedno miejsce na tytuł, podpis i krój."
+190,Words,subtitle,Line beneath,text,uprościć,Title & caption,"Jedno miejsce na tytuł, podpis i krój."
+191,Words,Didone,Didone,radio,uprościć,Title & caption,"Jedno miejsce na tytuł, podpis i krój."
+192,Words,Grotesk,Grotesk,radio,uprościć,Title & caption,"Jedno miejsce na tytuł, podpis i krój."
+193,Words,Condensed,Condensed,radio,uprościć,Title & caption,"Jedno miejsce na tytuł, podpis i krój."
+194,Map style,Ivory,Ivory,radio,zachować,Map style / Transit style,Motyw i paleta współdzielą dane projektu.
+195,Map style,Ink,Ink,radio,zachować,Map style / Transit style,Motyw i paleta współdzielą dane projektu.
+196,Map style,Vermillion,Vermillion,radio,zachować,Map style / Transit style,Motyw i paleta współdzielą dane projektu.
+197,Map style,Arteries,Arteries,radio,zachować,Map style / Transit style,Motyw i paleta współdzielą dane projektu.
+198,Map style,Vistula,Vistula,radio,zachować,Map style / Transit style,Motyw i paleta współdzielą dane projektu.
+199,Map style,Blueprint,Blueprint,radio,zachować,Map style / Transit style,Motyw i paleta współdzielą dane projektu.
+200,Map style,Atlas,Atlas,radio,zachować,Map style / Transit style,Motyw i paleta współdzielą dane projektu.
+201,Map style,Linocut,Linocut,radio,zachować,Map style / Transit style,Motyw i paleta współdzielą dane projektu.
+202,Map style,Your own colours,Your own colours,summary,zachować,Map style / Transit style,Motyw i paleta współdzielą dane projektu.
+203,Map style,hue-paper,"Paper, colour picker",color,kontekstowo,Style → Your own colours,Próbnik i kod HEX dla tej samej barwy.
+204,Map style,hex-paper,hex paper,text,kontekstowo,Style → Your own colours,Próbnik i kod HEX dla tej samej barwy.
+205,Map style,hue-land,"Land, colour picker",color,kontekstowo,Style → Your own colours,Próbnik i kod HEX dla tej samej barwy.
+206,Map style,hex-land,hex land,text,kontekstowo,Style → Your own colours,Próbnik i kod HEX dla tej samej barwy.
+207,Map style,hue-text,"Lettering, colour picker",color,kontekstowo,Style → Your own colours,Próbnik i kod HEX dla tej samej barwy.
+208,Map style,hex-text,hex text,text,kontekstowo,Style → Your own colours,Próbnik i kod HEX dla tej samej barwy.
+209,Map style,hue-water,"Water, colour picker",color,kontekstowo,Style → Your own colours,Próbnik i kod HEX dla tej samej barwy.
+210,Map style,hex-water,hex water,text,kontekstowo,Style → Your own colours,Próbnik i kod HEX dla tej samej barwy.
+211,Map style,hue-parks,"Parks, colour picker",color,kontekstowo,Style → Your own colours,Próbnik i kod HEX dla tej samej barwy.
+212,Map style,hex-parks,hex parks,text,kontekstowo,Style → Your own colours,Próbnik i kod HEX dla tej samej barwy.
+213,Map style,hue-main,"Main streets, colour picker",color,kontekstowo,Style → Your own colours,Próbnik i kod HEX dla tej samej barwy.
+214,Map style,hex-main,hex main,text,kontekstowo,Style → Your own colours,Próbnik i kod HEX dla tej samej barwy.
+215,Map style,hue-side,"Side streets, colour picker",color,kontekstowo,Style → Your own colours,Próbnik i kod HEX dla tej samej barwy.
+216,Map style,hex-side,hex side,text,kontekstowo,Style → Your own colours,Próbnik i kod HEX dla tej samej barwy.
+217,Map style,hue-accent,"Route and markers, colour picker",color,kontekstowo,Style → Your own colours,Próbnik i kod HEX dla tej samej barwy.
+218,Map style,hex-accent,hex accent,text,kontekstowo,Style → Your own colours,Próbnik i kod HEX dla tej samej barwy.
+219,Map style,hues-reset,hues reset,button,zachować,Map style / Transit style,Motyw i paleta współdzielą dane projektu.
+220,Map style,layer-water,Water,checkbox,do Advanced,Advanced settings → Map layers,Przełączniki warstw poza podstawowymi motywami.
+221,Map style,layer-parks,Parks and grass,checkbox,do Advanced,Advanced settings → Map layers,Przełączniki warstw poza podstawowymi motywami.
+222,Map style,layer-main,Main streets,checkbox,do Advanced,Advanced settings → Map layers,Przełączniki warstw poza podstawowymi motywami.
+223,Map style,layer-middle,Connecting streets,checkbox,do Advanced,Advanced settings → Map layers,Przełączniki warstw poza podstawowymi motywami.
+224,Map style,layer-side,Side streets,checkbox,do Advanced,Advanced settings → Map layers,Przełączniki warstw poza podstawowymi motywami.
+225,Creative Typography,typo-composition,Composition,select-one,do Advanced,Advanced settings → Creative Typography,"Krój własny, łuk i dokładne przesunięcia dopiero na żądanie."
+226,Creative Typography,typo-coord-style,Coordinates ornament,select-one,do Advanced,Advanced settings → Creative Typography,"Krój własny, łuk i dokładne przesunięcia dopiero na żądanie."
+227,Creative Typography,typo-arc-text,Curved banner text,text,do Advanced,Advanced settings → Creative Typography,"Krój własny, łuk i dokładne przesunięcia dopiero na żądanie."
+228,Creative Typography,typo-arc-curve,Arc curvature,range,do Advanced,Advanced settings → Creative Typography,"Krój własny, łuk i dokładne przesunięcia dopiero na żądanie."
+229,Creative Typography,typo-off-x,Banner X (mm),number,do Advanced,Advanced settings → Creative Typography,"Krój własny, łuk i dokładne przesunięcia dopiero na żądanie."
+230,Creative Typography,typo-off-y,Banner Y (mm),number,do Advanced,Advanced settings → Creative Typography,"Krój własny, łuk i dokładne przesunięcia dopiero na żądanie."
+231,Creative Typography,typo-title-off-x,Title X (mm),number,do Advanced,Advanced settings → Creative Typography,"Krój własny, łuk i dokładne przesunięcia dopiero na żądanie."
+232,Creative Typography,typo-title-off-y,Title Y (mm),number,do Advanced,Advanced settings → Creative Typography,"Krój własny, łuk i dokładne przesunięcia dopiero na żądanie."
+233,Creative Typography,typo-font-btn,Load local TTF/OTF…,button,do Advanced,Advanced settings → Creative Typography,"Krój własny, łuk i dokładne przesunięcia dopiero na żądanie."
+234,Creative Typography,typo-reset,Reset typography,button,do Advanced,Advanced settings → Creative Typography,"Krój własny, łuk i dokładne przesunięcia dopiero na żądanie."
+235,Creative Typography,typo-font-file,Custom TTF or OTF font file,file,do Advanced,Advanced settings → Creative Typography,"Krój własny, łuk i dokładne przesunięcia dopiero na żądanie."
+236,Topographic Art,Mapzen/AWS Open Data Terrarium DEM,Mapzen/AWS Open Data Terrarium DEM,a,kontekstowo,More collections → Terrain 3D,"Model terenu, poziomice, oświetlenie i rzeźba."
+237,Topographic Art,topo-preset,Mountain Art preset,select-one,kontekstowo,More collections → Terrain 3D,"Model terenu, poziomice, oświetlenie i rzeźba."
+238,Topographic Art,topo-mode,Render mode,select-one,kontekstowo,More collections → Terrain 3D,"Model terenu, poziomice, oświetlenie i rzeźba."
+239,Topographic Art,topo-grid,Grid resolution,select-one,kontekstowo,More collections → Terrain 3D,"Model terenu, poziomice, oświetlenie i rzeźba."
+240,Topographic Art,topo-enabled,Enable topographic terrain,checkbox,kontekstowo,More collections → Terrain 3D,"Model terenu, poziomice, oświetlenie i rzeźba."
+241,Topographic Art,topo-peaks,Show peak labels (elevation & coords),checkbox,kontekstowo,More collections → Terrain 3D,"Model terenu, poziomice, oświetlenie i rzeźba."
+242,Topographic Art,topo-style,Artistic style,select-one,kontekstowo,More collections → Terrain 3D,"Model terenu, poziomice, oświetlenie i rzeźba."
+243,Topographic Art,topo-palette,Hypsometric palette,select-one,kontekstowo,More collections → Terrain 3D,"Model terenu, poziomice, oświetlenie i rzeźba."
+244,Topographic Art,topo-contours,Contour lines (major & minor),checkbox,kontekstowo,More collections → Terrain 3D,"Model terenu, poziomice, oświetlenie i rzeźba."
+245,Topographic Art,topo-hillshade,Hillshade relief,checkbox,kontekstowo,More collections → Terrain 3D,"Model terenu, poziomice, oświetlenie i rzeźba."
+246,Topographic Art,topo-hypsometry,Hypsometric tint,checkbox,kontekstowo,More collections → Terrain 3D,"Model terenu, poziomice, oświetlenie i rzeźba."
+247,Topographic Art,topo-interval,Contour interval,select-one,kontekstowo,More collections → Terrain 3D,"Model terenu, poziomice, oświetlenie i rzeźba."
+248,Topographic Art,topo-intensity,Hillshade intensity (65%),range,kontekstowo,More collections → Terrain 3D,"Model terenu, poziomice, oświetlenie i rzeźba."
+249,Topographic Art,topo-azimuth,Light direction (315°),range,kontekstowo,More collections → Terrain 3D,"Model terenu, poziomice, oświetlenie i rzeźba."
+250,Topographic Art,topo-sun-alt,Sun altitude / shadow length (45°),range,kontekstowo,More collections → Terrain 3D,"Model terenu, poziomice, oświetlenie i rzeźba."
+251,Topographic Art,topo-contrast,Relief contrast (50%),range,kontekstowo,More collections → Terrain 3D,"Model terenu, poziomice, oświetlenie i rzeźba."
+252,Topographic Art,topo-yaw,3D yaw (°),number,kontekstowo,More collections → Terrain 3D,"Model terenu, poziomice, oświetlenie i rzeźba."
+253,Topographic Art,topo-pitch,3D tilt (°),number,kontekstowo,More collections → Terrain 3D,"Model terenu, poziomice, oświetlenie i rzeźba."
+254,Topographic Art,topo-exag,3D exaggeration (1.8×),range,kontekstowo,More collections → Terrain 3D,"Model terenu, poziomice, oświetlenie i rzeźba."
+255,Outdoor & Adventure,outdoor-enabled,Enable Outdoor poster overlay,checkbox,kontekstowo,More collections → Outdoor,"Statystyki aktywności, profil i lista szczytów."
+256,Outdoor & Adventure,outdoor-activity,Activity,select-one,kontekstowo,More collections → Outdoor,"Statystyki aktywności, profil i lista szczytów."
+257,Outdoor & Adventure,outdoor-profile,Elevation profile strip,checkbox,kontekstowo,More collections → Outdoor,"Statystyki aktywności, profil i lista szczytów."
+258,Outdoor & Adventure,outdoor-markers,"Start, Finish & Highest point",checkbox,kontekstowo,More collections → Outdoor,"Statystyki aktywności, profil i lista szczytów."
+259,Outdoor & Adventure,outdoor-series,Summit series checklist,select-one,kontekstowo,More collections → Outdoor,"Statystyki aktywności, profil i lista szczytów."
+260,Paper,size,Size,select-one,połączyć,Paper & layout,Jedno źródło rozmiaru i orientacji także dla eksportu.
+261,Paper,custom-w,"Width, mm",number,połączyć,Paper & layout,Jedno źródło rozmiaru i orientacji także dla eksportu.
+262,Paper,custom-h,"Height, mm",number,połączyć,Paper & layout,Jedno źródło rozmiaru i orientacji także dla eksportu.
+263,Paper,landscape,Landscape,checkbox,połączyć,Paper & layout,Jedno źródło rozmiaru i orientacji także dla eksportu.
+264,Paper,border,Border around the map,checkbox,połączyć,Paper & layout,Jedno źródło rozmiaru i orientacji także dla eksportu.
+265,Paper,dpi,PNG resolution,select-one,przenieść,Export → PNG,Rozdzielczość dotyczy obrazu rastrowego.
+266,Paper,reset,Start over,button,do Advanced,Advanced settings → Start over,Oddzielić od często używanych czynności i zabezpieczyć.
+267,Project,my-studio-open,My Studio,button,przenieść,My Studio,"Zapis w przeglądarce, zestaw i plik projektu mają odrębne nazwy."
+268,Project,collections,Collections,button,przenieść,My Studio,"Zapis w przeglądarce, zestaw i plik projektu mają odrębne nazwy."
+269,Project,project-save,Save project,button,przenieść,My Studio,"Zapis w przeglądarce, zestaw i plik projektu mają odrębne nazwy."
+270,Project,project-open,Open project…,button,przenieść,My Studio,"Zapis w przeglądarce, zestaw i plik projektu mają odrębne nazwy."
+271,Project,project-file,Project file,file,przenieść,My Studio → Open project,Lokalny plik JSON i walidacja przed zmianą.
+272,Stopka,OpenStreetMap contributors,OpenStreetMap contributors,a,przenieść,Advanced settings → Sources & updates,Licencje i wersja dostępne na żądanie. Atrybucje w pliku pozostają.
+273,Stopka,Open Database License,Open Database License,a,przenieść,Advanced settings → Sources & updates,Licencje i wersja dostępne na żądanie. Atrybucje w pliku pozostają.
+274,Stopka,OpenFreeMap,OpenFreeMap,a,przenieść,Advanced settings → Sources & updates,Licencje i wersja dostępne na żądanie. Atrybucje w pliku pozostają.
+275,Stopka,© OpenMapTiles,© OpenMapTiles,a,przenieść,Advanced settings → Sources & updates,Licencje i wersja dostępne na żądanie. Atrybucje w pliku pozostają.
+276,Stopka,OpenStreetMap,OpenStreetMap,a,przenieść,Advanced settings → Sources & updates,Licencje i wersja dostępne na żądanie. Atrybucje w pliku pozostają.
+277,Stopka,"About, printing tips and licences","About, printing tips and licences",a,przenieść,Advanced settings → Sources & updates,Licencje i wersja dostępne na żądanie. Atrybucje w pliku pozostają.
+278,Stopka,check-updates,Check for updates,button,przenieść,Advanced settings → Sources & updates,Nie ingerować w zachowanie kart.
+279,Eksport,png,Save PNG,button,przenieść,Export,Jedna akcja pobrania po wyborze formatu.
+280,Eksport,pdf,Save PDF,button,przenieść,Export,Jedna akcja pobrania po wyborze formatu.
+281,Eksport,svg,Save SVG,button,przenieść,Export,Jedna akcja pobrania po wyborze formatu.
+282,Eksport,print-studio,Mockup & Print…,button,uprościć,Preview on a wall / Export → Print settings,Zdjęcie wnętrza i PDF ze spadami to odrębne wyniki.
+283,Eksport,print,Print…,button,przenieść,Export,Jedna akcja pobrania po wyborze formatu.
+284,My Places,Dla każdego dodanego punktu,Usuń,dynamiczne,kontekstowo,Memory Maps / Advanced → My Places,Dla każdego dodanego punktu.
+285,My Places,Dla każdego dodanego punktu,etykieta,dynamiczne,kontekstowo,Memory Maps / Advanced → My Places,Dla każdego dodanego punktu.
+286,My Places,Dla każdego dodanego punktu,data,dynamiczne,kontekstowo,Memory Maps / Advanced → My Places,Dla każdego dodanego punktu.
+287,My Places,Dla każdego dodanego punktu,ikona,dynamiczne,kontekstowo,Memory Maps / Advanced → My Places,Dla każdego dodanego punktu.
+288,My Places,Dla każdego dodanego punktu,wielkość,dynamiczne,kontekstowo,Memory Maps / Advanced → My Places,Dla każdego dodanego punktu.
+289,My Places,Dla każdego dodanego punktu,styl,dynamiczne,kontekstowo,Memory Maps / Advanced → My Places,Dla każdego dodanego punktu.
+290,My Places,Dla każdego dodanego punktu,kolor,dynamiczne,kontekstowo,Memory Maps / Advanced → My Places,Dla każdego dodanego punktu.
+291,Railway Poster Studio,Dla każdej stacji pociągu,Widoczność stacji,dynamiczne,kontekstowo,More collections → Railway,Dla każdej stacji pociągu.
+292,Railway Poster Studio,Dla każdej stacji pociągu,nazwa stacji,dynamiczne,kontekstowo,More collections → Railway,Dla każdej stacji pociągu.
+293,Outdoor & Adventure,Dla każdej góry wybranej serii,Zaliczenie szczytu,dynamiczne,kontekstowo,More collections → Outdoor,Dla każdej góry wybranej serii.
+294,Transit art,Zależne od dostępnej sieci lub importu,Filtr typu,dynamiczne,kontekstowo,Transit Gallery → Network,Zależne od dostępnej sieci lub importu.
+295,Transit art,Zależne od dostępnej sieci lub importu,wybór linii,dynamiczne,kontekstowo,Transit Gallery → Network,Zależne od dostępnej sieci lub importu.
+296,Transit art,Zależne od dostępnej sieci lub importu,wszystkie widoczne,dynamiczne,kontekstowo,Transit Gallery → Network,Zależne od dostępnej sieci lub importu.
+297,Transit art,Zależne od dostępnej sieci lub importu,wyczyść wybór,dynamiczne,kontekstowo,Transit Gallery → Network,Zależne od dostępnej sieci lub importu.
+298,Location,Dla każdej znalezionej miejscowości,Wynik wyszukiwania,dynamiczne,kontekstowo,Location → Search city or coordinates,Dla każdej znalezionej miejscowości.
+299,Transit Poster Studio,Kreator przejazdu w oknie My Line,Miasto,dynamiczne,kontekstowo,"More collections → My Line, Metro, Tram",Kreator przejazdu w oknie My Line.
+300,Transit Poster Studio,Kreator przejazdu w oknie My Line,typ pojazdu,dynamiczne,kontekstowo,"More collections → My Line, Metro, Tram",Kreator przejazdu w oknie My Line.
+301,Transit Poster Studio,Kreator przejazdu w oknie My Line,wyszukiwanie,dynamiczne,kontekstowo,"More collections → My Line, Metro, Tram",Kreator przejazdu w oknie My Line.
+302,Transit Poster Studio,Kreator przejazdu w oknie My Line,numer linii,dynamiczne,kontekstowo,"More collections → My Line, Metro, Tram",Kreator przejazdu w oknie My Line.
+303,Transit Poster Studio,Kreator przejazdu w oknie My Line,kierunek,dynamiczne,kontekstowo,"More collections → My Line, Metro, Tram",Kreator przejazdu w oknie My Line.
+304,Transit Poster Studio,Kreator przejazdu w oknie My Line,wariant,dynamiczne,kontekstowo,"More collections → My Line, Metro, Tram",Kreator przejazdu w oknie My Line.
+305,Transit Poster Studio,Kreator przejazdu w oknie My Line,od,dynamiczne,kontekstowo,"More collections → My Line, Metro, Tram",Kreator przejazdu w oknie My Line.
+306,Transit Poster Studio,Kreator przejazdu w oknie My Line,do,dynamiczne,kontekstowo,"More collections → My Line, Metro, Tram",Kreator przejazdu w oknie My Line.
+307,Transit Poster Studio,Kreator przejazdu w oknie My Line,orientacja,dynamiczne,kontekstowo,"More collections → My Line, Metro, Tram",Kreator przejazdu w oknie My Line.
