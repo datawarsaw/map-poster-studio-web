@@ -5,16 +5,16 @@
   "warsaw": {
    "name": "Warszawa",
    "country": "Poland",
-   "version": "20261230-f637060b",
-   "path": "warsaw/20261230-f637060b/",
+   "version": "20270101-3888e4b4",
+   "path": "warsaw/20270101-3888e4b4/",
    "source": {
     "operator": "Warszawski Transport Publiczny (ZTM Warszawa)",
     "url": "https://mkuran.pl/gtfs/warsaw.zip",
-    "sha256": "254eb5c588c0ec249f2f08688b46b5a97ffd8550df16c2d17b7297854217193c",
-    "produced": "2026-12-30",
-    "retrieved": "2026-12-30",
-    "validFrom": "2026-12-30",
-    "validTo": "2027-01-29",
+    "sha256": "45e91e813ede1e183b07f3faf96321241b9f86596a545a7a1c0bf8667b554998",
+    "produced": "2027-01-01",
+    "retrieved": "2027-01-01",
+    "validFrom": "2027-01-01",
+    "validTo": "2027-01-31",
     "licences": [
      {
       "name": "ZTM Warszawa terms for timetable data",
@@ -46,32 +46,33 @@
       "url": "https://www.openstreetmap.org/copyright"
      }
     ],
-    "short": "Data: Zarząd Transportu Miejskiego w Warszawie, produced and retrieved 30.12.2026, processed · GTFS: Mikołaj Kuranowski (mkuran.pl) · Route shapes © OpenStreetMap contributors (ODbL)",
+    "short": "Data: Zarząd Transportu Miejskiego w Warszawie, produced and retrieved 01.01.2027, processed · GTFS: Mikołaj Kuranowski (mkuran.pl) · Route shapes © OpenStreetMap contributors (ODbL)",
     "footer": "ZTM Warszawa · M. Kuranowski · © OpenStreetMap contributors (ODbL)",
     "modified": "Processed for poster drawing: trips grouped into variants by their exact stop order; route shapes cut at the stops and simplified (about 3 m for a line, 25 m for the network); coordinates rounded to about 1 m; timetables reduced to service dates, trip counts and first and last departure."
    },
    "lines": 322,
-   "variants": 1961,
+   "variants": 1837,
    "files": 327,
-   "bytes": 3059063,
-   "digest": "f637060bc0c1b3c3bac9515709a78c8d2f9f2a240b63de4feba485699cefd380",
+   "bytes": 2936797,
+   "digest": "3888e4b45176b7ad43e0dd9e7bf7105fbfe40157ceecab5ee94a0e1a97ec73d6",
    "older": [
+    "20261230-f637060b",
     "20261230-e5fbb83b"
    ]
   },
   "helsinki": {
    "name": "Helsinki",
    "country": "Finland",
-   "version": "20261231-b5fe8631",
-   "path": "helsinki/20261231-b5fe8631/",
+   "version": "20270101-4904ae93",
+   "path": "helsinki/20270101-4904ae93/",
    "source": {
     "operator": "Helsinki Region Transport (HSL)",
     "url": "https://infopalvelut.storage.hsldev.com/gtfs/hsl.zip",
-    "sha256": "b5407352d21af32231796801c10da5ff71bf7cd5018b7809fbf75d0f53e50c4b",
-    "produced": "2026-12-31",
-    "retrieved": "2026-12-31",
-    "validFrom": "2026-12-30",
-    "validTo": "2027-02-27",
+    "sha256": "d91ab989d16bab0a18691d9538575afbb4bdc6083b3f994cef431605637008ea",
+    "produced": "2027-01-01",
+    "retrieved": "2027-01-01",
+    "validFrom": "2026-12-31",
+    "validTo": "2027-02-28",
     "licences": [
      {
       "name": "CC BY 4.0",
@@ -81,20 +82,21 @@
     ],
     "credits": [
      {
-      "text": "© HSL 2026",
+      "text": "© HSL 2027",
       "url": "https://www.hsl.fi/en/opendata"
      }
     ],
-    "short": "© HSL 2026, data delivered 31.12.2026, CC BY 4.0 (creativecommons.org/licenses/by/4.0), processed",
-    "footer": "© HSL 2026 · CC BY 4.0 · processed",
+    "short": "© HSL 2027, data delivered 01.01.2027, CC BY 4.0 (creativecommons.org/licenses/by/4.0), processed",
+    "footer": "© HSL 2027 · CC BY 4.0 · processed",
     "modified": "Processed for poster drawing: trips grouped into variants by their exact stop order; route shapes cut at the stops and simplified (about 3 m for a line, 25 m for the network); coordinates rounded to about 1 m; timetables reduced to service dates, trip counts and first and last departure."
    },
    "lines": 454,
    "variants": 1088,
    "files": 460,
-   "bytes": 3032588,
-   "digest": "b5fe86312e833845177e117d252b2a879cfa565fc95214ce2a1f4ae75c13d35c",
+   "bytes": 3032629,
+   "digest": "4904ae9325878675f04e8f95b5acdae0f708f7c8e92ecb4e604c9fb41fe7a883",
    "older": [
+    "20261231-b5fe8631",
     "20261230-4bba3fe8"
    ]
   },
