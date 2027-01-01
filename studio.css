@@ -1,0 +1,129 @@
+/* SPDX-License-Identifier: MIT */
+/* The studio and the printed artwork have independent palettes. See Figma 01. */
+:root {
+  --studio-ivory: #F6F2E8;
+  --studio-sheet: #FFFCF5;
+  --studio-ink: #191C1B;
+  --studio-muted: #605F58;
+  --studio-rule: #D6D1C6;
+  --studio-edge: #837E72;
+  --studio-vermilion: #B63B24;
+  --studio-hover: #952D1A;
+  --studio-blue: #173F52;
+  --studio-mist: #D9E4E2;
+  --studio-sand: #E7E0D3;
+  --studio-wall: #E6E4DC;
+  --studio-white: #FFF;
+  --studio-ok: #245337;
+  --studio-radius: .375rem;
+  --studio-card: .625rem;
+  --studio-drawer: 1.25rem;
+  --studio-target: 2.75rem;
+  --studio-action: 3.375rem;
+  --paper: var(--studio-ivory);
+  --field: var(--studio-sheet);
+  --wall: var(--studio-wall);
+  --ink: var(--studio-ink);
+  --soft: var(--studio-muted);
+  --red: var(--studio-vermilion);
+  --red-deep: var(--studio-hover);
+  --rule: var(--studio-rule);
+  --edge: var(--studio-edge);
+  --target: var(--studio-target);
+  --display: 'Carto Display', 'Bodoni Moda', Didot, serif;
+  --ui: 'DM Sans', Archivo, 'Helvetica Neue', Arial, sans-serif;
+  --type-title: 500 clamp(2.125rem, 3.9vw, 3.375rem)/1.22 var(--display);
+  --type-product: 500 2.125rem/1.23 var(--display);
+  --type-wordmark: 500 1.75rem/1.285 var(--display);
+  --type-mobile: 500 1.5rem/1.33 var(--display);
+  --type-lead: 400 1.125rem/1.45 var(--ui);
+  --type-action: 700 .9375rem/1.47 var(--ui);
+  --type-meta: 400 .875rem/1.43 var(--ui);
+  --type-label: 700 .75rem/1.5 var(--ui);
+  --print-shadow: 0 8px 16px -4px rgb(36 31 23 / 28%), 0 1px 3px rgb(36 31 23 / 10%);
+  --nav-height: 4.75rem;
+  --gutter: clamp(2rem,4.45vw,5.25rem);
+}
+@media screen {
+  :focus-visible { outline: 3px solid var(--studio-blue); outline-offset: 3px; box-shadow: 0 0 0 3px var(--studio-white); }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+      scroll-behavior: auto !important;
+      animation-duration: .01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: .01ms !important;
+    }
+  }
+  .skip-link {
+    position: fixed; top: .625rem; left: .625rem; z-index: 99;
+    padding: .8rem 1rem; background: var(--field); transform: translateY(-180%);
+  }
+  .skip-link:focus { transform: none; }
+  .app-bar {
+    display: flex; align-items: center; gap: clamp(.85rem,3vw,3rem);
+    width: 100%; min-height: var(--nav-height);
+    padding: .45rem max(1.125rem, min(3.333vw, 4.5rem), env(safe-area-inset-left));
+    background: var(--field); color: var(--ink); border-bottom: 1px solid var(--rule);
+    font: var(--type-action);
+  }
+  .app-bar > * { min-width: 0; }
+  .app-bar a { display: inline-flex; align-items: center; min-height: var(--target); text-decoration: none; }
+  .app-bar .brand { margin-right: auto; font: var(--type-wordmark); letter-spacing: -.025em; }
+  .app-bar a[aria-current], .app-bar :is(a,button):hover { color: var(--red-deep); text-decoration: underline; text-underline-offset: .35em; }
+  .app-bar .brand:hover, .app-bar .action:hover { text-decoration: none; }
+  .app-bar .brand:hover { color: var(--ink); }
+  .app-bar .action { min-width: 8.875rem; min-height: var(--target); }
+  .action, a.action, button.action {
+    display: inline-flex; align-items: center; justify-content: center; gap: .625rem;
+    min-height: 3rem; padding: .65rem 1.125rem;
+    border-radius: var(--studio-radius); border: 1px solid var(--edge);
+    background: var(--field); color: var(--ink); font: var(--type-action);
+    text-decoration: none; text-align: center; cursor: pointer;
+  }
+  .action:hover, button.action:hover { background: var(--studio-sand); border-color: var(--ink); color: var(--ink); }
+  .action.dark, .product-link .action { background: var(--ink); border-color: var(--ink); color: white; }
+  .action.dark:hover, .product-link:is(:hover, :focus-visible) .action, .action.selected {
+    background: var(--studio-blue); color: white; border-color: var(--studio-blue);
+  }
+  .action.primary { min-height: var(--studio-action); background: var(--red); border-color: var(--red); color: white; }
+  .action.primary:hover { background: var(--red-deep); border-color: var(--red-deep); color: white; }
+  .action:disabled, .action[aria-disabled=true], .action:disabled:hover {
+    background: var(--studio-wall); color: var(--soft); border-color: var(--rule); cursor: default;
+  }
+  .text-action, button.text-action {
+    display: inline-flex; align-items: center; justify-content: center; gap: .4rem;
+    padding: 0; min-height: var(--target); background: none; border: 0; color: var(--studio-blue);
+    text-decoration: none; font: var(--type-action); cursor: pointer;
+  }
+  .text-action:hover, button.text-action:hover { color: var(--red-deep); text-decoration: underline; text-underline-offset: .22em; }
+  button.text-action:disabled { color: var(--soft); opacity: .7; cursor: default; text-decoration: none; }
+  .eyebrow { font: var(--type-label); color: var(--red); letter-spacing: .12em; text-transform: uppercase; }
+  .studio-dialog {
+    background: var(--field); width: min(33rem,100% - 1.5rem); max-height: calc(100dvh - 2rem);
+    padding: clamp(1.125rem, 3vw, 2rem); color: var(--ink); border-color: var(--rule);
+    border-radius: var(--studio-card); box-shadow: 0 20px 70px #17151138;
+  }
+  .studio-dialog > header { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+  .studio-dialog :is(h1,h2) { font: var(--type-wordmark); }
+  .studio-dialog > header button { min-width: var(--target); }
+  .studio-dialog :where(button, select, input:not([type=checkbox],[type=radio])) { border-radius: var(--studio-radius); }
+  :where(.studio-dialog,.catalogue,.workspace) input::placeholder { color: var(--soft); opacity: 1; }
+  .studio-dialog > :is(footer, .dialog-actions) { display: flex; flex-wrap: wrap; gap: .75rem; align-items: center; justify-content: flex-end; }
+  .studio-dialog > .dialog-actions > * { flex: 1 1 8rem; }
+  .studio-dialog .note { font: var(--type-meta); }
+  :where(.studio-dialog, .app-bar, .catalogue, .workspace) :is(button,a,select,input) { touch-action: manipulation; }
+}
+@media screen and (max-width: 64rem) {
+  :root { --nav-height: 4.125rem; --gutter: 2rem; }
+  .app-bar .brand { font: var(--type-mobile); }
+}
+@media screen and (max-width: 43.75rem) {
+  :root { --nav-height: 3.875rem; --gutter: max(1.125rem, env(safe-area-inset-left)); }
+  .app-bar { gap: .5rem; padding-inline: var(--gutter); }
+  .app-bar .brand { font-size: clamp(1.125rem, 6.15vw, 1.5rem); }
+  .app-bar .action { min-width: var(--target); border-color: transparent; padding-inline: .2rem; }
+}
+@media (forced-colors: active) {
+  .action.selected, .action.primary, .action.dark, [aria-pressed=true], [aria-current] { outline: 2px solid Highlight; outline-offset: -4px; }
+  :focus-visible { outline: 3px solid Highlight; outline-offset: 3px; }
+}
