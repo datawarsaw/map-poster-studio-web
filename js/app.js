@@ -1,4 +1,7 @@
 // SPDX-License-Identifier: MIT
+import { mountWorkspace } from './workspace.js';
+import { local, hasDraft } from './navigation.js';
+let workspace;
 import { collections } from './collections.js';
 import { initSmartUpdates, getTabId, readTabSnapshot, clearTabSnapshot } from './updates.js';
 import { mountMyStudio } from './studio-ui.js';
@@ -260,6 +263,7 @@ function syncOutputs(max) {
   outdoorUi?.note();
   cityUi?.sync();
   syncTransit();
+  workspace?.sync();
   syncStyle();
   $('custom-size').hidden = state.size !== 'custom';
   for (const o of $('dpi').options) {
@@ -519,6 +523,7 @@ const leave = () => { goHome(); $('frame').focus({ preventScroll: true }); }; //
 
 /** A new place starts afresh: its own name and the starting width. Colours, lettering and paper stay. */
 function choosePlace(next) {
+  workspace?.closeSearch();
   partStory(next.lat, next.lon);
   const neat = (s, max) => [...simplify(home.type, s)].slice(0, max).join('').trim();
   Object.assign(state, { title: neat(next.label, 40), subtitle: neat(next.country, 60), autoSubtitle: true, half: DEFAULTS.half, city: null, line: null });
@@ -1364,6 +1369,7 @@ function setupTransit() {
       if (e.target.name !== 'transit-style' || !state.transit) return;
       const val = e.target.value;
       const next = validateTransit({ ...state.transit, style: val }, { strict: true });
+      next.routes = state.transit.routes; // style changes retain the same source selection
       set({ transit: next });
       say(`Transit style: ${TRANSIT_STYLES[val].name}.`);
     });
@@ -1492,6 +1498,8 @@ function setupControls() {
   });
   $('go-home').addEventListener('click', leave);
   $('reset').addEventListener('click', () => {
+    if (!confirm('Start over? Save your project first if you want to keep it.')) return;
+    myStudio?.setActiveMeta(null);
     state = withXY(DEFAULTS);
     goHome();
     say('Back to the starting poster.');
@@ -1525,6 +1533,8 @@ function saveProject() {
 /** Swap the poster on screen for a checked project. map: its live map, already loaded, or null for Warsaw. */
 function adopt({ poster, view, place: next }, map) {
   stopLoading();
+  myStudio?.setActiveMeta(null);
+  transitCatalog = null;
   dropUndo(); // Undo belongs to the preset, not to the project that replaces it
   place = next;
   aim = { lat: view.lat, lon: view.lon };
@@ -2389,10 +2399,12 @@ function showPresetBanner(preset) {
 }
 
 let before = null; // the poster a preset or a new place replaced, with its map, so Undo needs no connection
-const backUp = () => { before = { state: { ...state }, place, data, aim }; };
+const backUp = () => { before = { state: { ...state }, place, data, aim, transitCatalog, meta: myStudio?.getActiveMeta() }; };
 
 function applyPreset(preset) {
   backUp();
+  myStudio?.setActiveMeta(null);
+  transitCatalog = null;
   clearPreset();
   const { poster, view, place: next } = preset;
   put = nudged = null;
@@ -2469,7 +2481,8 @@ function undoPreset() {
   if (!old) return;
   dropUndo();
   stopLoading();
-  ({ place, aim } = old);
+  myStudio?.setActiveMeta(old.meta);
+  ({ place, aim, transitCatalog } = old);
   put = nudged = null;
   Object.assign(state, old.state);
   syncInputs();
@@ -2480,6 +2493,7 @@ function undoPreset() {
     set({});
     describe();
   } else if (place?.regional) { showMap(makeRegionalMap({ lat: aim.lat, lon: aim.lon, half: state.half })); set({ cx: 0, cy: 0 }); describe(); }
+  else if (!place) showHome(aim.lat, aim.lon);
   else goLive(place, aim.lat, aim.lon);
   markDistrict();
 }
@@ -3710,7 +3724,9 @@ async function start() {
   if (pendingTabSnap) {
     try { restoredTabProject = readProject(pendingTabSnap.projectJson, home.meta); } catch { restoredTabProject = null; }
   }
+  const hadDraft = hasDraft();
   const saved = restore();
+  aim = { lat: saved.lat, lon: saved.lon };
   state = restoredTabProject
     ? withXY({ ...DEFAULTS, ...restoredTabProject.poster, lat: restoredTabProject.view.lat, lon: restoredTabProject.view.lon, half: restoredTabProject.view.half })
     : withXY(saved);
@@ -3731,7 +3747,8 @@ async function start() {
   const journeyEntry = !restoredTabProject && !transitEntry && !lineEntry && !p19Entry && JOURNEY_PRESETS.find((p) => p.id === query.get('journey'));
   const vintageEntry = !restoredTabProject && !transitEntry && !lineEntry && !p19Entry && !journeyEntry && VINTAGE_PRESETS.find((p) => p.id === query.get('vintage'));
   const coachAtlasEntry = !restoredTabProject && !transitEntry && !lineEntry && !p19Entry && !journeyEntry && !vintageEntry && COACH_ATLAS_PRESETS.find((p) => p.id === query.get('coach-atlas'));
-  const preset = !restoredTabProject && !transitEntry && !lineEntry && !p19Entry && !journeyEntry && !vintageEntry && !coachAtlasEntry && readPreset();
+  const cityEntry = !restoredTabProject && !transitEntry && !lineEntry && !p19Entry && !journeyEntry && !vintageEntry && !coachAtlasEntry && PRESETS.find(p=>p.id === query.get('city'));
+  const preset = !cityEntry && !restoredTabProject && !transitEntry && !lineEntry && !p19Entry && !journeyEntry && !vintageEntry && !coachAtlasEntry && readPreset();
   if (preset) showPresetBanner(preset);
   syncInputs();
   markDistrict();
@@ -3782,14 +3799,28 @@ async function start() {
   picker = mountWorldPicker($('picker'), choosePlace);
   $('panel').inert = false;
   $('studio').removeAttribute('aria-busy');
-  if (transitEntry) {
-    try {
+  const cleanURL = () => history.replaceState(null, '', local('./?edit=1'));
+  if (cityEntry || transitEntry) {
+    // Capture the previous tab's actual map origin for Undo before replacing a draft.
+    if (!place) data = home;
+    if (hadDraft) {
+      try {
+        sessionStorage.setItem(STORE + ':previous', projectText(state, saved.lat, saved.lon, place));
+      } catch { /* Undo still works in memory when storage is unavailable. */ }
+    }
+    if (cityEntry) {
+      const p = cityEntry;
+      const loaded = readProject(JSON.stringify({ format: FORMAT, version: VERSION, poster: p, view: p,
+        place: { label: p.city, country: p.country } }), home.meta);
+      applyPreset(loaded);
+      cleanURL();
+    } else try {
       const resp = await fetch(new URL(transitEntry.file, BASE));
       if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
       const loaded = readProject(await resp.text(), home.meta);
-      history.replaceState(null, '', location.pathname);
+      cleanURL();
       applyPreset(loaded);
-      say(`Transit poster opened: ${transitEntry.city} — ${transitEntry.subtitle}.`);
+      say('');
     } catch (err) {
       console.warn('Transit preset failed:', err);
       if (place) { picker.show(place); goLive(place, saved.lat, saved.lon); } else { showMap(home); set({}); }
@@ -3798,26 +3829,26 @@ async function start() {
   } else if (place?.regional) { showMap(makeRegionalMap({ lat: restoredTabProject ? restoredTabProject.view.lat : saved.lat, lon: restoredTabProject ? restoredTabProject.view.lon : saved.lon, half: restoredTabProject ? restoredTabProject.view.half : saved.half })); set({ cx: 0, cy: 0 }); describe(); } // the frame's centre is the new map's origin
   else if (place) { picker.show(place); goLive(place, restoredTabProject ? restoredTabProject.view.lat : saved.lat, restoredTabProject ? restoredTabProject.view.lon : saved.lon); } else { showMap(home); set({}); }
   if (lineEntry) {
-    history.replaceState(null, '', location.pathname); // a reload keeps the poster as edited, not the preset anew
+    cleanURL(); // a reload keeps the poster as edited, not the preset anew
     await openLinePreset(lineEntry, { landscape: query.get('o') === 'landscape', wall: query.has('wall'), save: query.has('save') });
   }
   if (p19Entry) {
-    history.replaceState(null, '', location.pathname);
+    cleanURL();
     await openP19Preset(p19Entry, { landscape: query.get('o'), wall: query.has('wall'), save: query.has('save') });
   }
   if (journeyEntry) {
-    history.replaceState(null, '', location.pathname);
+    cleanURL();
     await openJourneyPreset(journeyEntry, { landscape: query.get('o'), wall: query.has('wall'), save: query.has('save') });
   }
   if (vintageEntry) {
-    history.replaceState(null, '', location.pathname);
+    cleanURL();
     openVintagePreset(vintageEntry, { landscape: query.get('o'), wall: query.has('wall'), save: query.has('save') });
   }
   if (coachAtlasEntry) {
-    history.replaceState(null, '', location.pathname);
+    cleanURL();
     await openCoachAtlasPreset(coachAtlasEntry, { landscape: query.get('o'), wall: query.has('wall'), save: query.has('save') });
   }
-  if (!restoredTabProject && !transitEntry && !lineEntry && !p19Entry && !journeyEntry && !vintageEntry && !coachAtlasEntry && !preset) {
+  if (!cityEntry && !restoredTabProject && !transitEntry && !lineEntry && !p19Entry && !journeyEntry && !vintageEntry && !coachAtlasEntry && !preset) {
     let hasLocal = false;
     try { hasLocal = Boolean(localStorage.getItem(STORE)); } catch { hasLocal = false; }
     if (!hasLocal) {
@@ -3832,6 +3863,24 @@ async function start() {
       }
     }
   }
+  if (!hadDraft && (cityEntry || transitEntry)) dropUndo();
+  if (query.has('collection') || query.has('studio') || query.has('search')) cleanURL();
+  workspace = mountWorkspace({
+    query, current: () => state, save: () => myStudio.saveCurrent(),
+    previous: () => {
+      try { return sessionStorage.getItem(STORE + ':previous'); } catch { return null; }
+    },
+    recover: text => {
+      try { applyPreset(readProject(text, home.meta)); }
+      catch { say('This draft could not be opened. Try a saved project in My Studio.'); }
+    },
+    imported: () => Boolean(transitCatalog),
+    routes: routes => {
+      const transit = validateTransit({ ...state.transit, routes }, { strict: true });
+      set({ transit });
+      return transit.routes;
+    },
+  });
   new ResizeObserver(() => { if (data) schedule(false); }).observe($('wall'));
   // The packaged city frames are in the offline cache anyway; with them in memory, saved city posters
   // draw at once wherever they are shown (My Studio, mockups, collections).

@@ -354,6 +354,7 @@ export function mountMyStudio({
   return {
     store,
     scheduleAutosave,
+    saveCurrent,
     getActiveMeta: () => activeProject ? { ...activeProject } : null,
     setActiveMeta: (meta) => {
       activeProject = meta?.id ? { id: meta.id, name: meta.name || 'Poster', rev: meta.rev || 1 } : null;
