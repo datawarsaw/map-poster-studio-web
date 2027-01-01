@@ -1,4 +1,5 @@
 // SPDX-License-Identifier: MIT
+import { local } from './navigation.js';
 // P17.2 Transit Gallery: the My Line posters of the gallery page, and since P18 the Metro and Tram
 // Collections above them. Each miniature is the poster itself, drawn by the same code as the studio and
 // its files, from the current library.
@@ -59,7 +60,7 @@ function paint(card) {
 }
 
 function links(card) {
-  const base = `./?line=${card.preset.id}${card.landscape ? '&o=landscape' : ''}`;
+  const base = local(`./?line=${card.preset.id}${card.landscape ? '&o=landscape' : ''}`);
   card.open.href = base;
   card.wall.href = `${base}&wall=1`;
   card.save.href = `${base}&save=1`;

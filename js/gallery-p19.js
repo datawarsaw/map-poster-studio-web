@@ -1,4 +1,5 @@
 // SPDX-License-Identifier: MIT
+import { local } from './navigation.js';
 // P19 gallery section: Legendary Railways & Historical Networks.
 // Draws faithful live thumbnails using the studio's own draw()/layout()/canvasPen() engine, with
 // collection, era and country filters, portrait/landscape switching, source credits and A3 proof links.
@@ -79,7 +80,7 @@ function paint(card) {
 }
 
 function links(card) {
-  const base = `./?p19=${card.preset.id}${card.landscape ? '&o=landscape' : '&o=portrait'}`;
+  const base = local(`./?p19=${card.preset.id}${card.landscape ? '&o=landscape' : '&o=portrait'}`);
   card.open.href = base;
   card.wall.href = `${base}&wall=1`;
   card.save.href = `${base}&save=1`;
