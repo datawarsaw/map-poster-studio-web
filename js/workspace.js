@@ -73,7 +73,7 @@ function routePicker(current, apply) {
   };
 }
 
-export function mountWorkspace({ current, save, routes, imported, query, previous, recover }) {
+export function mountWorkspace({ current, save, routes, imported, query, previous, recover, drawMinis }) {
   const studio = $('studio'), panel = $('panel'), form = $('controls'), stage = $('stage');
   studio.classList.add('workspace');
   const nav = bar();
@@ -160,6 +160,7 @@ export function mountWorkspace({ current, save, routes, imported, query, previou
     return { body,tab,label,hint };
   });
   function activate(i) {
+    if (i===3) drawMinis();
     settings.value = String(i);
     groups.forEach(({body,tab},j)=>{
       body.hidden = i!==j;
@@ -255,7 +256,7 @@ export function mountWorkspace({ current, save, routes, imported, query, previou
     next.hidden = form.hidden = mobile.hidden = on;
     download.hidden = edit.hidden = exportView.hidden = !on;
     if (on) { heading.prepend(edit); info.before(paper); }
-    else groups[3].body.prepend(paper);
+    else { groups[3].body.prepend(paper); if (!groups[3].body.hidden) drawMinis(); }
     for (const b of [personalise,forward]) b.removeAttribute('aria-current');
     (on ? forward : personalise).setAttribute('aria-current','step');
     selectFormat(format);

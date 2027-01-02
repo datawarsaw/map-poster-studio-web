@@ -231,7 +231,7 @@ function setLayout(layout) {
 const stockLabel = ({ title, theme, rail: r }) => `Poster preview: “${title}”, ${THEMES[theme].name} theme. ${KINDS[r.stock.kind]}, ${r.stock.epoch}. ${ART_VARIANTS[r.art.variant]}. ${r.stock.route} ${r.show.map === false ? 'Small map hidden.' : 'With a small map of the route.'}`;
 
 function syncOutputs(max) {
-  drawMinis();
+  if (workspace && !$('setting-3').hidden && !$('controls').hidden) drawMinis();
   syncExport();
   $('span').disabled = !data || Boolean(state.city) || Boolean(state.rail?.stock) || Boolean(state.line) || Boolean(state.histNet); // City art, My Line, Historical Networks and the collection have no map width to set
   const km = (state.half * layout(state).zoom * 2) / 1000, text = `${km < 10 ? km.toFixed(1) : Math.round(km)} km`;
@@ -3880,7 +3880,7 @@ async function start() {
   if (!hadDraft && (cityEntry || transitEntry)) dropUndo();
   if (query.has('collection') || query.has('studio') || query.has('search')) cleanURL();
   workspace = mountWorkspace({
-    query, current: () => state, save: () => myStudio.saveCurrent(),
+    query, current: () => state, save: () => myStudio.saveCurrent(), drawMinis,
     previous: () => {
       try { return sessionStorage.getItem(STORE + ':previous'); } catch { return null; }
     },
