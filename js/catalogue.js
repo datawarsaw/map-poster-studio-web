@@ -53,7 +53,7 @@ function landing() {
   const other = element('div','other');
   other.append(link('More collections →','gallery.html#more'),...collections.slice(0,6).map(collection));
   view.append(other);
-  if (!main.querySelector('footer')) view.append(link('About, printing tips and licences','about.html','credit'));
+  if (!main.querySelector('footer')) view.append(link('About, printing tips and licences','about.html','credit'),element('span','',' · '),link('Warsaw Digital Studio','https://wds.quest/cartographication/','credit'));
 }
 function choose(transit) {
   const presets = transit ? TRANSIT_PRESETS : PRESETS;

@@ -105,6 +105,7 @@ export function mountWorkspace({ current, save, routes, imported, query, previou
   studio.prepend(nav);
   const old = panel.querySelector('header');
   old.hidden = true;
+  panel.querySelector('.colophon').append(old.querySelector('.byline'));
   const wall = $('print-studio');
   wall.className = 'action';
   wall.textContent = 'Preview on a wall';

@@ -312,3 +312,7 @@
   .catalogue .gallery-card .action { width:100%; }
   .workspace #h-line, .workspace #line-about:has(+ #line-empty[hidden]) { display:none; }
 }
+.gallery-page:not(.catalogue) { visibility:hidden; }
+@media screen and (max-width:56rem) {
+  .catalogue .other a:first-child { justify-content:flex-start; }
+}
