@@ -76,6 +76,13 @@ function routePicker(current, apply) {
 export function mountWorkspace({ current, save, routes, imported, query, previous, recover, drawMinis }) {
   const studio = $('studio'), panel = $('panel'), form = $('controls'), stage = $('stage');
   studio.classList.add('workspace');
+  // The actual print uses embedded outlines. A first visit without a worker
+  // may lose the network before the optional lettering samples are fetched.
+  const connection = () => studio.classList.toggle('offline-samples',
+    !navigator.onLine && !navigator.serviceWorker?.controller);
+  connection();
+  window.addEventListener('offline', connection);
+  window.addEventListener('online', connection);
   const nav = bar();
   const back = link('Choose','gallery.html','step');
   const personalise = button('Personalise',()=>showExport(false),'step');

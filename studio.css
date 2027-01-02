@@ -317,3 +317,5 @@
 }
 /* Title and orientation are shared with the rest of the studio. */
 .workspace #line-editor .field:has(:is(#line-title,#line-subtitle,#line-orient)) { display:none; }
+.workspace.offline-samples .f-didone { font-family: Didot, serif; }
+.workspace.offline-samples :is(.f-grotesk,.f-condensed) { font-family: Arial, sans-serif; }
