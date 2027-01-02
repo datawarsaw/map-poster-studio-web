@@ -299,3 +299,16 @@
   }
   .workspace .move-menu .tools [data-pan] { display:grid; }
 }
+@media screen {
+  .studio[aria-busy] .panel { visibility:hidden; }
+  .studio[aria-busy] .loading {
+    position:fixed; inset:0; z-index:8; display:grid; place-content:center;
+    background:var(--paper); color:var(--ink); font:var(--type-wordmark);
+  }
+  .studio[aria-busy] .loading[hidden] { display:none; }
+  .studio-lib-toolbar button { border-radius:var(--studio-radius); }
+  .gallery-card-meta span { white-space:normal; }
+  .catalogue .gallery-card { border-radius:var(--studio-card); }
+  .catalogue .gallery-card .action { width:100%; }
+  .workspace #h-line, .workspace #line-about:has(+ #line-empty[hidden]) { display:none; }
+}

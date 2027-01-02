@@ -83,6 +83,14 @@ export function mountWorkspace({ current, save, routes, imported, query, previou
   const steps = element('div','flow-steps');
   steps.append(back,personalise,forward);
   const library = $('my-studio-open');
+  const studioTools = element('div','pair');
+  for (const [label,id] of [['Open project file…','project-open'],['Collections','collections']]) {
+    studioTools.append(button(label,()=>{
+      $('my-studio-modal').close();
+      $(id).click();
+    }));
+  }
+  $('my-studio-modal').querySelector('.studio-lib-toolbar').append(studioTools);
   library.className = 'text-action';
   const keep = button('Save to My Studio', async()=>{
     keep.disabled = true;
@@ -157,6 +165,9 @@ export function mountWorkspace({ current, save, routes, imported, query, previou
       tab.setAttribute('aria-expanded', String(i===j));
     });
     scroll.scrollTop = 0;
+    if (!narrow.matches && groups[i].tab === document.activeElement) {
+      scroll.scrollTop = groups[i].tab.getBoundingClientRect().top - scroll.getBoundingClientRect().top - 8;
+    }
   }
   settings.onchange = ()=>activate(Number(settings.value));
   const tools = element('select');
@@ -253,7 +264,8 @@ export function mountWorkspace({ current, save, routes, imported, query, previou
   function sync() {
     const s = current(), kind = productOf(s);
     if (kind!==inferred) { inferred = kind; configure(kind); return; }
-    title.textContent = exporting ? 'Export poster' : products.get(product);
+    const lineName = s.line?.series === 'metro' ? 'Metro' : s.line?.series === 'tram' ? 'Tram' : 'My Line';
+    title.textContent = exporting ? 'Export poster' : product==='line' ? lineName : products.get(product);
     step.textContent = exporting ? '03   /   Export' : '02   /   Personalise';
     subtitle.textContent = [s.title,s.subtitle].filter(Boolean).join(' · ');
     const count = s.transit?.routes.length;

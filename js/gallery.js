@@ -1,169 +1,84 @@
 // SPDX-License-Identifier: MIT
-import { local } from './navigation.js';
-// Supplementary journey and destination collections.
+// Supplementary collections use the same validated data and renderer as exports.
+// Load individual journeys only when they approach the viewport.
+import { element, link } from './navigation.js';
 import { JOURNEY_PRESETS } from '../gallery/journey.js';
-import { VINTAGE_PRESETS } from './vintage.js';
-import { THEMES } from './scene.js';
+import { validateJourney, journeyBox } from './journey.js';
+import { VINTAGE_PRESETS, validateVintage } from './vintage.js';
+import { validateRoute } from './route.js';
+import { canvasPen, draw, frameFor, layout, REGIONAL_MAX_HALF, THEMES } from './scene.js';
+import { loadBasemap } from './rail-base.js';
 
-const $ = (id) => document.getElementById(id);
-function themeSwatch(themeId) {
-  const t = THEMES[themeId];
-  const s = document.createElement('span');
-  s.className = 'gallery-card-swatch';
-  s.style.background = t.bg;
-  s.title = t.name;
-  return s;
+let face;
+async function json(path) {
+  const response = await fetch(new URL('../' + path, import.meta.url));
+  if (!response.ok) throw new Error('Missing poster data');
+  return response.json();
 }
 
-function start() {
-  const journeyGrid = $('journey-gallery-grid');
-  if (journeyGrid) for (const preset of JOURNEY_PRESETS) journeyGrid.append(buildJourneyCard(preset));
-  const vintageGrid = $('vintage-gallery-grid');
-  if (vintageGrid) for (const preset of VINTAGE_PRESETS) vintageGrid.append(buildVintageCard(preset));
-  const jc = $('journey-credits');
-  if (jc) jc.textContent = 'Data: Fintraffic / Valtakunnallisen liikenteen koontipalvelu, CC BY 4.0 · Route geometry © OpenStreetMap contributors, ODbL · Operator: OnniBus.';
-  const vc = $('vintage-credits');
-  if (vc) vc.textContent = 'City coordinates: Natural Earth / OpenStreetMap (ODbL) · Design principles: mid-century Scandinavian screen prints (style reference only, no designs copied).';
-}
-
-/** P20-B: build a journey preset card. */
-function buildJourneyCard(preset) {
-  const card = document.createElement('div');
-  card.className = 'gallery-card';
-  card.setAttribute('role', 'listitem');
-  card.dataset.preset = preset.id;
-
-  const canvas = document.createElement('canvas');
-  canvas.setAttribute('aria-hidden', 'true');
-  drawJourneyThumb(canvas, preset);
-
-  const body = document.createElement('div');
-  body.className = 'gallery-card-body';
-  const h3 = document.createElement('h3');
-  h3.className = 'gallery-card-city';
-  h3.textContent = preset.title;
-  const meta = document.createElement('div');
-  meta.className = 'gallery-card-meta';
-  const distSpan = document.createElement('span');
-  distSpan.textContent = `${preset.distance} · ${preset.duration}`;
-  const stopsSpan = document.createElement('span');
-  stopsSpan.textContent = `${preset.stops} stops`;
-  const themeSpan = document.createElement('span');
-  themeSpan.append(themeSwatch(preset.theme), THEMES[preset.theme].name);
-  meta.append(distSpan, stopsSpan, themeSpan);
-  body.append(h3, meta);
-
-  const actions = document.createElement('div');
-  actions.className = 'gallery-card-actions';
-  const link = document.createElement('a');
-  link.className = 'gallery-open-link';
-  link.href = local(`./?journey=${encodeURIComponent(preset.id)}`);
-  link.textContent = 'Open journey poster';
-  actions.append(link);
-
-  card.append(canvas, body, actions);
-  return card;
-}
-
-/** Draw a simple journey thumbnail: route line on paper background. */
-function drawJourneyThumb(canvas, preset) {
-  const W = 400, H = Math.round(W * 420 / 297);
-  canvas.width = W; canvas.height = H;
-  const ctx = canvas.getContext('2d', { alpha: false });
-  const T = THEMES[preset.theme];
-  ctx.fillStyle = T.bg; ctx.fillRect(0, 0, W, H);
-  // Simple route line placeholder (real thumbnails generated at build time)
-  ctx.strokeStyle = T.accent;
-  ctx.lineWidth = 3;
-  ctx.lineCap = 'round';
-  ctx.beginPath();
-  ctx.moveTo(W * 0.2, H * 0.8);
-  ctx.bezierCurveTo(W * 0.4, H * 0.6, W * 0.6, H * 0.4, W * 0.8, H * 0.2);
-  ctx.stroke();
-  // Endpoint dots
-  ctx.fillStyle = T.accent;
-  ctx.beginPath(); ctx.arc(W * 0.2, H * 0.8, 6, 0, 2 * Math.PI); ctx.fill();
-  ctx.beginPath(); ctx.arc(W * 0.8, H * 0.2, 6, 0, 2 * Math.PI); ctx.fill();
-  // Title
-  ctx.fillStyle = T.text;
-  ctx.font = `600 ${Math.round(W / 12)}px Archivo, sans-serif`;
-  ctx.textAlign = 'center';
-  ctx.fillText(preset.title, W / 2, H * 0.92);
-}
-
-/** P20-A: build a vintage preset card. */
-function buildVintageCard(preset) {
-  const card = document.createElement('div');
-  card.className = 'gallery-card';
-  card.setAttribute('role', 'listitem');
-  card.dataset.preset = preset.id;
-
-  const canvas = document.createElement('canvas');
-  canvas.setAttribute('aria-hidden', 'true');
-  drawVintageThumb(canvas, preset);
-
-  const body = document.createElement('div');
-  body.className = 'gallery-card-body';
-  const h3 = document.createElement('h3');
-  h3.className = 'gallery-card-city';
-  h3.textContent = preset.title;
-  const meta = document.createElement('div');
-  meta.className = 'gallery-card-meta';
-  const countrySpan = document.createElement('span');
-  countrySpan.textContent = preset.country;
-  const subSpan = document.createElement('span');
-  subSpan.textContent = preset.subtitle;
-  meta.append(countrySpan, subSpan);
-  body.append(h3, meta);
-
-  const actions = document.createElement('div');
-  actions.className = 'gallery-card-actions';
-  const link = document.createElement('a');
-  link.className = 'gallery-open-link';
-  link.href = local(`./?vintage=${encodeURIComponent(preset.id)}`);
-  link.textContent = 'Open vintage poster';
-  actions.append(link);
-
-  card.append(canvas, body, actions);
-  return card;
-}
-
-/** Draw a simple vintage thumbnail with palette colors. */
-function drawVintageThumb(canvas, preset) {
-  const W = 400, H = preset.landscape ? Math.round(W * 297 / 420) : Math.round(W * 420 / 297);
-  canvas.width = W; canvas.height = H;
-  const ctx = canvas.getContext('2d', { alpha: false });
-  // Use vintage palette
-  const palettes = {
-    helsinki: { paper: '#F3EAD3', sky: '#7FA8C9', water: '#4A7BA6', accent: '#A83E36', ink: '#2B2118', sun: '#E8B67C' },
-    rovaniemi: { paper: '#F3EAD3', sky: '#1E3A5F', water: '#2A4A6B', accent: '#A83E36', ink: '#2B2118', sun: '#E8B67C' },
-    tampere: { paper: '#F3EAD3', sky: '#E8B67C', water: '#4A7BA6', accent: '#A83E36', ink: '#2B2118', sun: '#A83E36' },
-    turku: { paper: '#F3EAD3', sky: '#7FA8C9', water: '#4A7BA6', accent: '#A83E36', ink: '#2B2118', sun: '#E8B67C' },
-    oulu: { paper: '#F3EAD3', sky: '#1E3A5F', water: '#2A4A6B', accent: '#A83E36', ink: '#2B2118', sun: '#E8B67C' },
+async function paint(canvas, preset, vintage) {
+  const type = await (face ||= json('data/type.json').catch(error=>{ face = null; throw error; }));
+  const state = {
+    title:preset.title, subtitle:preset.subtitle, theme:preset.theme, lettering:preset.lettering,
+    landscape: Boolean(preset.landscape), layout:'gallery', size:'a3', dpi:300, border:true,
+    places:[], hidden:[], cx:0, cy:0, half:3000,
   };
-  const pal = palettes[preset.palette] || palettes.helsinki;
-  ctx.fillStyle = pal.paper; ctx.fillRect(0, 0, W, H);
-  // Sky
-  ctx.fillStyle = pal.sky; ctx.fillRect(0, 0, W, H * 0.55);
-  // Sun
-  ctx.fillStyle = pal.sun;
-  ctx.beginPath(); ctx.arc(W * 0.7, H * 0.15, W * 0.08, 0, 2 * Math.PI); ctx.fill();
-  // Water/land
-  ctx.fillStyle = pal.water; ctx.fillRect(0, H * 0.55, W, H * 0.25);
-  // Title
-  ctx.fillStyle = pal.ink;
-  ctx.font = `bold ${Math.round(W / 10)}px Georgia, serif`;
-  ctx.textAlign = 'left';
-  ctx.fillText(preset.title.toUpperCase(), W * 0.08, H * 0.92);
-  ctx.font = `${Math.round(W / 25)}px Helvetica, sans-serif`;
-  ctx.fillStyle = pal.accent;
-  ctx.fillText(preset.subtitle.toUpperCase(), W * 0.08, H * 0.97);
+  let view = preset;
+  if (vintage) state.vintage = validateVintage(preset, {strict:true});
+  else {
+    const [data] = await Promise.all([json(preset.file), loadBasemap(new URL('../maps/basemap.json', import.meta.url))]);
+    state.journey = validateJourney(data, {strict:true});
+    state.route = validateRoute(data.route, {strict:true});
+    state.title = data.title || preset.title;
+    state.subtitle = data.subtitle || preset.subtitle;
+    view = frameFor(state, journeyBox(state.journey,state.route), REGIONAL_MAX_HALF);
+    state.half = view.half;
+  }
+  const { lat, lon } = view;
+  const origin = { lat, lon, mPerLat:111195.08, mPerLon:111195.08 * Math.cos(lat * Math.PI / 180) };
+  const meta = { regional:true, origin, half:REGIONAL_MAX_HALF, credit:{text:'',url:'',links:[]} };
+  const { w, h } = layout(state), scale = Math.min(canvas.width/w,canvas.height/h);
+  const sheet = element('canvas');
+  sheet.width = Math.round(w*scale);
+  sheet.height = Math.round(h*scale);
+  draw({...canvasPen(sheet.getContext('2d',{alpha:false}),scale),px:1/scale},state,{type,layers:{},meta});
+  canvas.getContext('2d').drawImage(sheet, Math.round((canvas.width-sheet.width)/2),Math.round((canvas.height-sheet.height)/2));
+  canvas.dataset.drawn = 'true';
 }
 
-try {
-  start();
-} catch (err) {
-  console.error('Gallery failed to start:', err);
-  const grid = $('gallery-grid');
-  if (grid) grid.innerHTML = '<p class="note warn">The gallery could not be loaded. Please refresh.</p>';
+const observer = new IntersectionObserver(entries=>{
+  for (const {target, isIntersecting} of entries) if (isIntersecting) {
+    observer.unobserve(target);
+    const vintage = target.dataset.kind === 'vintage';
+    const preset = (vintage ? VINTAGE_PRESETS : JOURNEY_PRESETS).find(p=>p.id===target.dataset.preset);
+    paint(target,preset,vintage).catch(()=>{
+      target.replaceWith(element('p','note','Preview unavailable. Open the poster to try again.'));
+    });
+  }
+},{rootMargin:'350px'});
+
+for (const [kind,presets] of [['journey',JOURNEY_PRESETS],['vintage',VINTAGE_PRESETS]]) {
+  const grid = document.getElementById(kind+'-gallery-grid');
+  for (const p of presets) {
+    const card = element('div','gallery-card');
+    card.setAttribute('role','listitem');
+    card.dataset.preset = p.id;
+    const canvas = element('canvas');
+    canvas.width = 480;
+    canvas.height = 679;
+    canvas.setAttribute('aria-hidden','true');
+    Object.assign(canvas.dataset,{ kind, preset:p.id });
+    const body = element('div','gallery-card-body');
+    const info = kind==='vintage' ? [p.country,p.subtitle] : [p.distance,p.duration,p.stops+' stops',THEMES[p.theme].name];
+    body.append(element('h3','gallery-card-city',p.title),element('p','gallery-card-meta',info.join(' · ')));
+    const actions = element('div','gallery-card-actions');
+    const open = link('Personalise →','./?'+kind+'='+p.id,'action dark');
+    open.setAttribute('aria-label','Personalise '+p.title);
+    actions.append(open);
+    card.append(canvas,body,actions);
+    grid.append(card);
+    observer.observe(canvas);
+  }
 }
+document.getElementById('journey-credits').textContent = 'Fintraffic, CC BY 4.0 · PKP PLK and mkuran.pl · ÖBB · Route geometry © OpenStreetMap contributors, ODbL. Full sources on each poster.';
+document.getElementById('vintage-credits').textContent = 'City coordinates from Natural Earth and OpenStreetMap contributors (ODbL). Original studio illustrations.';

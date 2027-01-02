@@ -6,7 +6,7 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' blob: data:; connect-src 'self' https://tiles.openfreemap.org; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <title>Inspiration Gallery · Cartographication</title>
-<meta name="description" content="Twelve ready-made street-map posters from cities around the world. Pick one and make it yours.">
+<meta name="description" content="Choose a city map or a public transport network and personalise a free print-ready poster.">
 <meta name="theme-color" content="#F6F2E8">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="styles.css">
@@ -20,7 +20,7 @@
 <main class="gallery-page">
   <div data-pilot-slot="gallery"></div>
   <script src="js/pilot-card.js"></script>
-  <section id="legendary-railways" aria-labelledby="h-legendary-railways" class="transit-gallery-section">
+  <section hidden id="legendary-railways" aria-labelledby="h-legendary-railways" class="transit-gallery-section">
     <h2 id="h-legendary-railways">Legendary Railways &amp; Historical Networks</h2>
     <p class="gallery-intro">Two historical collections independent from live GTFS updates. Every poster prints its year, verified sources, schematic/reconstruction markers and original studio vector artwork.</p>
     <div class="line-filters">
@@ -46,7 +46,7 @@
       <a href="proofs/paris-metro-1910-A3-landscape-print.pdf" download>Paris Métro 1910</a>.
       Checked digitally; not yet test-printed on paper.</p>
   </section>
-  <section id="metro-tram" aria-labelledby="h-metro-tram" class="transit-gallery-section">
+  <section hidden id="metro-tram" aria-labelledby="h-metro-tram" class="transit-gallery-section">
     <h2 id="h-metro-tram">Metro &amp; Tram Collections</h2>
     <p class="gallery-intro">Two sets of posters drawn from timetable data: whole networks and single lines, with their stations, changes and vehicle drawings made for this studio. Open one, choose your line and stops, your words, colours and paper.</p>
     <div class="line-filters">
@@ -74,7 +74,7 @@
       <a href="proofs/tram-tampere-3-A3-portrait-print.pdf" download>Tram, Tampere 3</a>.
       Checked digitally; not yet test-printed on paper.</p>
   </section>
-  <section id="my-line" aria-labelledby="h-my-line" class="transit-gallery-section">
+  <section hidden id="my-line" aria-labelledby="h-my-line" class="transit-gallery-section">
     <h2 id="h-my-line">My Line posters</h2>
     <p class="gallery-intro">A tram, metro or bus line of Warszawa or Helsinki (the studio also has the trams of Kraków and Tampere), drawn from the current timetable data. Open one, make it yours: stops, words, colours and paper.</p>
     <div class="line-filters" id="line-filters">
@@ -91,13 +91,13 @@
       <a href="proofs/helsinki-4-A3-landscape-print.pdf" download>Helsinki 4</a>.
       Checked digitally; not yet test-printed on paper.</p>
   </section>
-  <section id="intercity-journeys" aria-labelledby="h-intercity-journeys" class="transit-gallery-section">
+  <section hidden id="intercity-journeys" aria-labelledby="h-intercity-journeys" class="transit-gallery-section">
     <h2 id="h-intercity-journeys">Intercity Journeys</h2>
     <p class="gallery-intro">Real coach routes across Finland, extracted from the Fintraffic national GTFS feed (CC BY 4.0). Every poster shows actual stops, distances and times from the timetable. Route geometry © OpenStreetMap contributors (ODbL).</p>
     <div class="gallery-grid" id="journey-gallery-grid" role="list" aria-label="Intercity Journey posters"></div>
     <p class="gallery-intro" id="journey-credits"></p>
   </section>
-  <section id="nordic-destination" aria-labelledby="h-nordic-destination" class="transit-gallery-section">
+  <section hidden id="nordic-destination" aria-labelledby="h-nordic-destination" class="transit-gallery-section">
     <h2 id="h-nordic-destination">Nordic Destination</h2>
     <p class="gallery-intro">Vintage-style travel posters of Finnish cities in mid-century Scandinavian screen-print manner. Flat colours, strong typography, geometric simplification. Design principles inspired by the Come to Finland project — no designs copied.</p>
     <div class="gallery-grid" id="vintage-gallery-grid" role="list" aria-label="Nordic Destination posters"></div>

@@ -130,4 +130,7 @@ function render() {
   linkQA();
 }
 render();
+window.addEventListener('pageshow',event=>{
+  if (event.persisted && hasDraft() && !view.querySelector('.resume')) view.prepend(link('Resume editing →','./?edit=1','resume text-action'));
+});
 window.addEventListener('hashchange',()=>{ render(); main.focus({preventScroll:true}); scrollTo(0,0); });

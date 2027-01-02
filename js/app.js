@@ -138,15 +138,19 @@ const withXY = ({ lat, lon, ...s }) => {
 /** Centre of the frame. While there is no map, the centre that was asked for. */
 const centre = () => (data ? toLatLon(data.meta.origin, state.cx, state.cy) : [aim.lat, aim.lon]);
 
-function save() {
+function save(leaving = false) {
   const { cx, cy, story, places, travel, typography, route, transit, palette, hidden, topo, outdoor, city, rail, line, histNet, ...rest } = state, [lat, lon] = centre();
   const cleanTopo = serializeTopo(topo), cleanOutdoor = validateOutdoor(outdoor);
   const cleanStory = serializeStory(story), cleanPlaces = serializePlaces(places), cleanTravel = serializeTravel(travel), cleanTypo = serializeTypography(typography), style = serializeStyle(state);
   const text = JSON.stringify({ ...rest, lat, lon, place, ...(cleanStory && { story: cleanStory }), ...(cleanPlaces && { places: cleanPlaces }), ...(cleanTravel && { travel: cleanTravel }), ...(cleanTypo && { typography: cleanTypo }), ...(route && { route }), ...(transit && { transit }), ...(cleanTopo && { topo: cleanTopo }), ...(cleanOutdoor && { outdoor: cleanOutdoor }), ...(city && { city }), ...(rail && { rail }), ...(line && { line }), ...(histNet && { histNet }), ...(style && { style }) });
-  for (const box of ['localStorage', 'sessionStorage']) {
-    try { globalThis[box].setItem(STORE, text); } catch { /* still usable unsaved */ }
-  }
-  myStudio?.scheduleAutosave();
+  try { localStorage.setItem(STORE, text); } catch { /* still usable unsaved */ }
+  // Update identity and poster atomically. Never attach a library id to the shared fallback.
+  try {
+    const meta = myStudio?.getActiveMeta();
+    const draft = meta ? text.slice(0, -1) + ',"studioMeta":' + JSON.stringify(meta) + '}' : text;
+    sessionStorage.setItem(STORE, draft);
+  } catch { /* quota or private mode */ }
+  if (!leaving) myStudio?.scheduleAutosave();
 }
 
 /** Apply a change, keep the framing inside the data, refresh what depends on it. */
@@ -3790,6 +3794,13 @@ async function start() {
     download,
     onStatus: (msg) => say(msg),
   });
+  // Resume identity belongs only to the same tab and a matching draft.
+  if (!restoredTabProject && !lineEntry && !p19Entry && !journeyEntry && !vintageEntry && !coachAtlasEntry) {
+    try {
+      const resume = JSON.parse(sessionStorage.getItem(STORE))?.studioMeta;
+      if (typeof resume?.id === 'string' && Number.isInteger(resume.rev)) myStudio.setActiveMeta(resume);
+    } catch { /* Private mode and legacy drafts can still be edited. */ }
+  }
   if (pendingTabSnap && restoredTabProject) {
     myStudio.setActiveMeta(pendingTabSnap.meta);
     clearTabSnapshot(tabId);
@@ -3797,8 +3808,6 @@ async function start() {
   }
   collections(home, download, () => ({ text: projectText(state, ...centre(), place), map: data }));
   picker = mountWorldPicker($('picker'), choosePlace);
-  $('panel').inert = false;
-  $('studio').removeAttribute('aria-busy');
   const cleanURL = () => history.replaceState(null, '', local('./?edit=1'));
   if (cityEntry || transitEntry) {
     // Capture the previous tab's actual map origin for Undo before replacing a draft.
@@ -3823,7 +3832,12 @@ async function start() {
       say('');
     } catch (err) {
       console.warn('Transit preset failed:', err);
-      if (place) { picker.show(place); goLive(place, saved.lat, saved.lon); } else { showMap(home); set({}); }
+      if (place?.regional) {
+        showMap(makeRegionalMap(saved));
+        set({ cx: 0, cy: 0 });
+        describe();
+      } else if (place) { picker.show(place); goLive(place, saved.lat, saved.lon); }
+      else { showMap(home); set({}); }
       say('That transit poster could not be loaded. Your poster is unchanged.');
     }
   } else if (place?.regional) { showMap(makeRegionalMap({ lat: restoredTabProject ? restoredTabProject.view.lat : saved.lat, lon: restoredTabProject ? restoredTabProject.view.lon : saved.lon, half: restoredTabProject ? restoredTabProject.view.half : saved.half })); set({ cx: 0, cy: 0 }); describe(); } // the frame's centre is the new map's origin
@@ -3884,7 +3898,10 @@ async function start() {
   new ResizeObserver(() => { if (data) schedule(false); }).observe($('wall'));
   // The packaged city frames are in the offline cache anyway; with them in memory, saved city posters
   // draw at once wherever they are shown (My Studio, mockups, collections).
-  setTimeout(() => { for (const id of Object.keys(CITY_FRAMES)) loadPackaged(id).catch(() => {}); }, 1500);
+  setTimeout(() => { if (!navigator.onLine) return; for (const id of Object.keys(CITY_FRAMES)) loadPackaged(id).catch(() => {}); }, 1500);
+  $('panel').inert = false;
+  $('studio').removeAttribute('aria-busy');
+  window.addEventListener('pagehide', () => save(true));
   setupOffline();
 }
 start();
