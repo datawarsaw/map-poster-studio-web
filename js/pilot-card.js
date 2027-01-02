@@ -11,9 +11,10 @@
   };
   for (const slot of document.querySelectorAll('[data-pilot-slot]:empty')) {
     const surface = slot.dataset.pilotSlot, id = `premium-h-${surface}`;
-    const card = el('div', { className: 'premium-card pending' },
+    const summary = el('summary', { id, textContent: 'Optional research study' });
+    const body = el('div', { className: 'premium-body' },
       el('p', { className: 'premium-eyebrow', textContent: 'Research study · nothing is for sale' }),
-      el(surface === 'gallery' ? 'h2' : 'h3', { id, textContent: 'A paid poster set: would you want one?' }),
+      el(surface === 'gallery' ? 'h2' : 'h3', { textContent: 'A paid poster set: would you want one?' }),
       el('p', { textContent: 'We are testing an idea before building it. Nothing can be bought here, and everything free stays free.' }),
       el('div', { className: 'premium-actions' },
         el('button', { type: 'button', className: 'primary', textContent: 'Show me, and count my answer' }),
@@ -23,7 +24,9 @@
         el('ul', {},
           el('li', { textContent: 'Only if you choose to be counted: that you opened the idea, which of two offers you saw, whether you said you are interested, and whether a new My Line poster was saved within 3 minutes.' }),
           el('li', { textContent: 'With a random number made for this visit, kept in this browser and expiring after 30 minutes without use.' }),
-          el('li', { textContent: 'No name, email or internet address is stored, and no lines, stops, words or files.' }))),
+          el('li', { textContent: 'No name, email or internet address is stored, and no lines, stops, words or files.' }))));
+    const invitation = el('details', { className: 'premium-invitation' }, summary, body);
+    const card = el('div', { className: 'premium-card pending' }, invitation,
       el('p', { className: 'note premium-counting', role: 'status' }));
     card.setAttribute('role', 'group');
     card.setAttribute('aria-labelledby', id);

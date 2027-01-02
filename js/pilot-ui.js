@@ -271,6 +271,9 @@ function fill(card, message = '') {
     act('Show me, and count my answer', 'primary', true);
     act('Show me without counting', '', false);
   }
+  // Withdrawal stays accessible even when the invitation is collapsed.
+  const statusHost = s.consent === true || message ? card.node : card.node.querySelector('.premium-body');
+  if (counted.parentElement !== statusHost) statusHost.append(counted);
   counted.replaceChildren();
   if (s.qa) counted.append('Test visit, left out of the results. ');
   if (s.private) counted.textContent = 'Your browser asks not to be tracked, so nothing is counted.';
