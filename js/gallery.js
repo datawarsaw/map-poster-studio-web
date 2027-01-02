@@ -6,7 +6,7 @@ import { JOURNEY_PRESETS } from '../gallery/journey.js';
 import { validateJourney, journeyBox } from './journey.js';
 import { VINTAGE_PRESETS, validateVintage } from './vintage.js';
 import { validateRoute } from './route.js';
-import { canvasPen, draw, frameFor, layout, REGIONAL_MAX_HALF, THEMES } from './scene.js';
+import { canvasPen, draw, frameFor, layout, REGIONAL_MAX_HALF, LAYERS, THEMES } from './scene.js';
 import { loadBasemap } from './rail-base.js';
 
 let face;
@@ -41,7 +41,7 @@ async function paint(canvas, preset, vintage) {
   const sheet = element('canvas');
   sheet.width = Math.round(w*scale);
   sheet.height = Math.round(h*scale);
-  draw({...canvasPen(sheet.getContext('2d',{alpha:false}),scale),px:1/scale},state,{type,layers:{},meta});
+  draw({...canvasPen(sheet.getContext('2d',{alpha:false}),scale),px:1/scale},state,{type,layers:Object.fromEntries(LAYERS.map(name=>[name,[]])),meta});
   canvas.getContext('2d').drawImage(sheet, Math.round((canvas.width-sheet.width)/2),Math.round((canvas.height-sheet.height)/2));
   canvas.dataset.drawn = 'true';
 }

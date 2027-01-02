@@ -78,17 +78,23 @@ from the library when the poster is made and kept in it.
 
 ## Use it
 
-1. Search for a town, or paste coordinates such as `-33.9249, 18.4241`.
-2. Drag, scroll or pinch to frame it. Keyboard: focus the poster, then arrow
-   keys (Shift for bigger steps), `+`, `-`. The map grows as you move.
-3. Pick a layout, then set the title and the line beneath, the lettering, the
-   colours and the paper. Optionally add a personal story or a travel route.
-   Under **Map style**, change single colours or hide map layers.
-4. **Save PDF** for a print shop, **Save PNG** for screens and photo labs, or
-   **Save SVG** to keep working in a drawing program, or **Print…** for your own
-   printer.
-5. **Save project** keeps the poster's settings as a small file. **Open project…**
-   brings them back, here or on another device.
+1. Choose **City Maps** or **Transit Gallery**, select a print and choose **Personalise**.
+   **More collections** includes Metro, Tram, My Line, Railway, Memory Maps and the other tools.
+   **Resume editing** returns to the current draft. The direct editor address is `./?edit=1`.
+2. **Location** lets you search for a place or paste coordinates such as `-33.9249, 18.4241`.
+   Drag, scroll or pinch to frame the map. Focus it and use the arrow keys (Shift for
+   larger steps), plus or minus. On a small screen **Move** offers buttons as well.
+   With **Network**, select the routes you want to draw. Reopen the original network
+   to recover unselected routes after closing a project.
+3. Choose a style, title, caption, paper and layout. **Advanced settings** includes
+   layers, project files and additional tools. On a phone use the section menu and
+   **Hide tools** to see a larger print.
+4. **Save to My Studio** keeps an editable project in this browser. Use **My Studio**
+   for projects, history, collections and backups. You can also save a JSON project
+   and open it on another device.
+5. **Continue to export** offers PDF, PNG, SVG and browser printing. **Preview on a wall**
+   includes room and frame options, a separate image download and print preparation.
+   Use **Return to editing** to keep changing the poster.
 
 Choosing a new place sets the title, the line beneath and the map width afresh.
 Layout, colours, lettering and paper stay. A personal story or a route that would be off
