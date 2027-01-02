@@ -94,7 +94,8 @@ export function mountMyStudio({
       } catch (e) { handleErr(e); }
     });
 
-    row.append(saveCopy, openLatest, overwrite);
+    row.append(saveCopy);
+    if (err.latest) row.append(openLatest, overwrite);
     conflictEl.append(p, row);
   };
 
@@ -355,8 +356,23 @@ export function mountMyStudio({
     store,
     scheduleAutosave,
     saveCurrent,
+    getSavedJson: () => lastSavedJson,
     getActiveMeta: () => activeProject ? { ...activeProject } : null,
-    setActiveMeta: (meta) => {
+    resumeProject: async (meta) => {
+      if (!meta?.id) return;
+      try {
+        const saved = await store.getProject(meta.id);
+        // A stale tab can still edit and save a copy. Never resurrect a deleted project.
+        if (!saved || saved.rev !== meta.rev) {
+          onStatus('This project changed in another tab. Your draft will save as a new project.');
+          return;
+        }
+        activeProject = { id: saved.id, name: saved.name, rev: saved.rev };
+        lastSavedJson = saved.projectJson;
+      } catch (error) { handleErr(error); }
+    },
+    setActiveMeta: (meta, previousJson = null) => {
+      lastSavedJson = previousJson;
       activeProject = meta?.id ? { id: meta.id, name: meta.name || 'Poster', rev: meta.rev || 1 } : null;
     },
     /** The poster on screen as a new saved project; nothing saved before is written over. */

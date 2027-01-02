@@ -86,6 +86,22 @@ function openIdbBackend() {
         get: (store, key) => run(store, 'readonly', (os) => os.get(key)),
         getAll: (store) => run(store, 'readonly', (os) => os.getAll()),
         put: (store, val) => run(store, 'readwrite', (os) => { os.put(val); }),
+        // Compare and write in the same transaction, even if another tab saved
+        // between preparing the thumbnail and committing this version.
+        replaceProject: (value, rev) => new Promise((resolve, reject) => {
+          const tx = db.transaction('projects', 'readwrite');
+          const table = tx.objectStore('projects');
+          const read = table.get(value.id);
+          read.onsuccess = () => {
+            const latest = read.result;
+            if (latest?.rev !== rev) {
+              reject(new StudioConflictError(latest ? 'Another tab saved this project.' : 'This project was deleted.', latest));
+              tx.abort();
+            } else table.put(value);
+          };
+          tx.oncomplete = () => resolve();
+          tx.onabort = () => reject(mapStorageError(tx.error));
+        }),
         del: (store, key) => run(store, 'readwrite', (os) => { os.delete(key); }),
         close: () => { try { db.close(); } catch { /* ignore */ } },
       });
@@ -172,6 +188,9 @@ export function createStudioStore({ backend = null } = {}) {
     const cleanName = String(name || 'Untitled poster').trim().slice(0, 80) || 'Untitled poster';
     const existing = id ? await db.get('projects', id) : null;
 
+    if (id && expectedRev !== null && !existing) {
+      throw new StudioConflictError('This project was deleted. Save your draft as a copy.', null);
+    }
     if (existing && !force && expectedRev !== null && existing.rev !== expectedRev) {
       throw new StudioConflictError(`“${existing.name}” was modified in another tab (rev ${existing.rev}, yours ${expectedRev}).`, existing);
     }
@@ -189,9 +208,11 @@ export function createStudioStore({ backend = null } = {}) {
       updatedAt: now,
     };
     try {
-      await db.put('projects', saved);
+      if (existing && db.replaceProject) await db.replaceProject(saved, existing.rev);
+      else await db.put('projects', saved);
       if (recordHistory) await addHistoryInternal(db, saved.id, rev, projectJson, reason);
     } catch (err) {
+      if (err instanceof StudioConflictError) throw err;
       throw mapStorageError(err);
     }
     return saved;

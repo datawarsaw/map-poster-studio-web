@@ -36,3 +36,17 @@ test('a route from each featured network is a valid standalone layer with its so
     assert.equal(transit.routes.length,preset.routeCount);
   }
 });
+
+import { createStudioStore, createMemoryBackend, StudioConflictError } from '../js/studio-db.js';
+
+test('a stale editor cannot replace a newer revision or resurrect a deleted project', async () => {
+  const store = createStudioStore({ backend:createMemoryBackend() });
+  const a = await store.saveProject({ projectJson:'{"title":"A"}' });
+  const stale = { id:a.id, expectedRev:a.rev, projectJson:'{"title":"B"}' };
+  const b = await store.saveProject(stale);
+  await assert.rejects(store.saveProject(stale), StudioConflictError);
+  assert.equal((await store.getProject(a.id)).rev,b.rev);
+  await store.deleteProject(a.id);
+  await assert.rejects(store.saveProject(stale), StudioConflictError);
+  assert.equal(await store.getProject(a.id),null);
+});

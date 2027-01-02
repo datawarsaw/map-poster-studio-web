@@ -2403,7 +2403,7 @@ function showPresetBanner(preset) {
 }
 
 let before = null; // the poster a preset or a new place replaced, with its map, so Undo needs no connection
-const backUp = () => { before = { state: { ...state }, place, data, aim, transitCatalog, meta: myStudio?.getActiveMeta() }; };
+const backUp = () => { before = { state: { ...state }, place, data, aim, transitCatalog, meta: myStudio?.getActiveMeta(), savedJson: myStudio?.getSavedJson() }; };
 
 function applyPreset(preset) {
   backUp();
@@ -2485,7 +2485,7 @@ function undoPreset() {
   if (!old) return;
   dropUndo();
   stopLoading();
-  myStudio?.setActiveMeta(old.meta);
+  myStudio?.setActiveMeta(old.meta, old.savedJson);
   ({ place, aim, transitCatalog } = old);
   put = nudged = null;
   Object.assign(state, old.state);
@@ -3798,11 +3798,11 @@ async function start() {
   if (!restoredTabProject && !lineEntry && !p19Entry && !journeyEntry && !vintageEntry && !coachAtlasEntry) {
     try {
       const resume = JSON.parse(sessionStorage.getItem(STORE))?.studioMeta;
-      if (typeof resume?.id === 'string' && Number.isInteger(resume.rev)) myStudio.setActiveMeta(resume);
+      if (typeof resume?.id === 'string' && Number.isInteger(resume.rev)) await myStudio.resumeProject(resume);
     } catch { /* Private mode and legacy drafts can still be edited. */ }
   }
   if (pendingTabSnap && restoredTabProject) {
-    myStudio.setActiveMeta(pendingTabSnap.meta);
+    await myStudio.resumeProject(pendingTabSnap.meta);
     clearTabSnapshot(tabId);
     say(`Updated smoothly. Restored “${state.title}”.`);
   }
@@ -3871,7 +3871,7 @@ async function start() {
         try {
           const loaded = readProject(last.projectJson, home.meta);
           applyPreset(loaded);
-          myStudio.setActiveMeta({ id: last.projectId, name: last.name, rev: last.rev });
+          await myStudio.resumeProject({ id: last.projectId, name: last.name, rev: last.rev });
           say(`Restored last session: “${last.name || state.title}”.`);
         } catch { /* ignore damaged session */ }
       }
