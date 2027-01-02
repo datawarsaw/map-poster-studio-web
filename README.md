@@ -1,6 +1,6 @@
 # Cartographication
 
-Turn places into art. · by Warsaw Digital Studio
+Turn places into art. · by [Warsaw Digital Studio](https://wds.quest/cartographication/) · [Make a poster](https://posters.wds.quest/)
 
 Formerly Map Poster Studio. File formats, storage keys and the cache prefix keep their
 `map-poster-…` names on purpose, so saved posters, project files and sets still open.
